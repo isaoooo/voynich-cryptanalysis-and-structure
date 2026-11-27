@@ -3,13 +3,14 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24582518.svg)](https://doi.org/10.5281/zenodo.24582518)
 [![CI](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml/badge.svg)](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Reproducible](https://img.shields.io/badge/Reproducible-12%20Experiments%20%2B%20Tests-brightgreen.svg)](reproduce_all.py)
+[![Reproducible](https://img.shields.io/badge/Reproducible-16%20Experiments%20%2B%20Tests-brightgreen.svg)](reproduce_all.py)
 
-This repository provides a self-contained, reproducible empirical test suite (`python3 reproduce_all.py`) and automated integrity/Markov-calibration tests (`python3 -m unittest discover -s tests -v`) investigating twelve concrete questions on Yale Beinecke MS 408 (the Voynich Manuscript):
+This repository provides a self-contained, reproducible empirical test suite (`python3 reproduce_all.py`) and automated integrity/Markov-calibration tests (`python3 -m unittest discover -s tests -v`) investigating sixteen concrete questions on Yale Beinecke MS 408 (the Voynich Manuscript):
 
-1. **Discriminative Keyless Recovery Benchmarks (`exp1`–`exp2`)**: To what extent can verbose homophonic bigram/unigram substitution ciphers—specifically **Michael A. Greshko's (2025, *Cryptologia*) official Naibbe cipher**—as well as **3-slot tonal syllable scripts** and **Cappelli-style 15th-century Latin contractions** be partially recovered *keyless* (without cipher tables), and does MS 408 separate from a word-shuffled null under those same solvers?
-2. **Folio-Clustered Structural Regularities & Multi-Transcriber Robustness (`exp3`–`exp5`)**: Building on positional and inter-word observations by Tiltman (1967), Currier (1976), Smith & Ponzi (2020), and Bowern & Lindemann (2021), how consistent are adjacent word reduplication, minimal-pair coda contrasts (`-r` vs. `-l`), single-stroke positional shifts, and diagram-register differences under folio-level clustering, 280-hypothesis Bonferroni correction, and **four independent transcriptions spanning 50 years and three alphabets** (EVA, Friedman/FSG, Currier)?
-3. **Scribe-Hand De-Confounding (`LOHO`), Markov-1 Surrogate Audit, Open-Word-Vocabulary (`OOV`) Prediction & Regime-Specific Models (`exp6`–`exp12`)**: Can Currier A/B separation be reduced to paleographic scribe attribution (`$H=1..5`) or single-suffix (`-edy`) frequency? Does a constructive per-folio 1st-order Markov surrogate explain the pooled `Lag 2` residual? Do positional/domino gains hold on **unseen `OOV` words** over an open word vocabulary (without test-vocab peeking or human morpheme lists), and how do prose-only, label-only, and ring-only models compare in cross-entropy and perplexity?
+1. **Discriminative Keyless Recovery Benchmarks (`exp1`–`exp2`)**: Partial keyless lexical recovery on **Michael A. Greshko's (2025, *Cryptologia*) official Naibbe cipher**, **3-slot tonal syllable scripts**, and **Cappelli-style 15th-century Latin contractions** vs. shuffled-null equivalence on MS 408.
+2. **Folio-Clustered Regularities, Multi-Transcriber Robustness & Line-Break Reset (`exp3`–`exp6`, `exp13`)**: Within-folio word reduplication, exhaustive `342`-pair `-r` vs. `-l` contrasts, opposing single-stroke shifts across **four independent transcriptions (EVA, FSG, Currier)**, and **whether cross-word coupling survives mid-paragraph line wraps or resets completely at every line break (`exp13`)**.
+3. **Scribe-Hand (`Davis 2020`) & Conjoint Bifolio Codicology, Markov-1 Surrogates & Open-Word-Vocabulary `OOV` Models (`exp7`–`exp12`, `exp14`)**: Agnostic Nested LOFO/LOQO CV, Leave-One-Scribe-Out (`LOSO`) across Currier & Davis (2020) 5-scribe attributions, **conjoint parchment bifolio (`$Q, $B`) similarity**, unsupervised A/B bimodality, constructive Markov-1 surrogates, and open-word-vocabulary `OOV` evaluation.
+4. **Key-Table Outlier Diagnostics & 6-Axis Comparative Structural Fingerprinting (`exp15`–`exp16`)**: Character-inventory richness/periodicity/acrostic tests on `f57v`, `f49v`, and `f66r`; controlled decomposition of `@L` vs. `@P` perplexity; and unified 6-axis fingerprinting against natural languages, **15th-century Italian diplomatic nomenclator+null ciphers**, **abjad+transposition**, **Rugg-style Cardan grilles**, and **line-resetting domino FSTs**.
 
 ---
 
@@ -23,10 +24,10 @@ pip install -r requirements.txt   # or: pip install -r requirements-lock.txt
 # Run automated integrity & sequential Markov calibration unit tests (< 1s)
 python3 -m unittest discover -s tests -v
 
-# Structural reproduction (exp3–exp12 from scratch, ~2–4 min depending on CPU)
+# Structural reproduction (exp3–exp16 from scratch, ~2.5–4.5 min depending on CPU)
 python3 reproduce_all.py --fast-structural-only
 
-# Full 12-experiment reproduction including blind cipher solvers (~10–14 min)
+# Full 16-experiment reproduction including blind cipher solvers (~10–14 min)
 python3 reproduce_all.py
 ```
 
@@ -35,84 +36,69 @@ python3 reproduce_all.py
 ## Epistemic Status & Methodological Limitations
 
 > [!IMPORTANT]
-> - **Pre-peer-review empirical archive**: The Zenodo DOI (`10.5281/zenodo.24582518`) archives a deterministic software and data snapshot; it is not journal peer review, and **neither natural-language decipherment nor proof that Voynichese encodes a natural language is claimed**.
-> - **Cipher scope**: Negative results in `exp1`–`exp2` falsify only the specific cipher/script classes and solvers tested (Naibbe verbose substitution, 3-slot tonal syllabaries, and 3-slot scribal stem-inflection contractions), not arbitrary polyalphabetic systems or unattested languages.
-> - **Single-codex & paleographic caveats**: Because MS 408 is a single finite codex, split-half tests within MS 408 (`exp9`) mitigate researcher feature selection but cannot substitute for replication on an independent manuscript. Likewise, `$H` scribe labels in `ZL3b-n.txt` reflect scholarly paleographic attributions (Currier / D'Imperio; cf. Davis 2020) rather than ground-truth authorship, and `Hand 3`'s Currier-A sample is small (`n = 2` folios: `f58r, f58v`).
+> - **Pre-peer-review empirical archive**: The Zenodo DOI (`10.5281/zenodo.24582518`) archives a deterministic software and data snapshot; it is not journal peer review, and **neither natural-language decipherment nor proof that Voynichese encodes (or does not encode) a natural language is claimed**.
+> - **Cipher & generator scope**: Negative results in `exp1`–`exp2` and comparative distances in `exp16` apply strictly to the specific cipher parameterizations, solvers, and toy generative models tested (e.g., `Gen_LineReset_Domino_FST` demonstrates *mechanistic sufficiency* for reproducing the 6-axis summary profile, not identification of an actual historical device).
+> - **Single-codex & paleographic caveats**: Because MS 408 is a single finite codex, split-half tests within MS 408 (`exp9`) mitigate researcher feature selection but cannot substitute for an independent manuscript. Paleographic `$H` labels reflect scholarly attributions (Currier 1976; Davis 2020) rather than ground-truth authorship, and `Scribe 3`'s Currier-A sample comprises `n = 2` folios (`f58r, f58v`).
 
 ---
 
 ## Summary of Main Empirical Findings
 
-### 1. Partial Keyless Recovery Benchmark on Greshko's (2025) Official Naibbe Cipher (`src/exp1_official_naibbe_cryptanalysis.py`)
+### 1. Partial Keyless Recovery & Non-Alphabetic Controls (`exp1`–`exp2`)
 
-Without reading `naibbe_tables.csv` in the solver (verified by AST inspection in `tests/test_integrity_and_invariants.py`), our unsupervised bipartite segmenter + role-separated spectral Hellinger + 4-gram ICM solver achieves **partial lexical recovery** on official Naibbe ciphertexts—producing fragmentary but recognizable Latin/Italian words and `1.6–2.0` bits/char held-out log-likelihood gains over random—whereas MS 408 remains indistinguishable from word-shuffled noise:
-
-| Target Stream (Unseen Test Slice) | Held-Out 4-Gram LL (bits/char) | $\ge 5$-Char Attested Word Coverage | Unique $\ge 5$-Char Words | Sample Blind Output (Partial Lexical Recovery) |
-| :--- | :---: | :---: | :---: | :--- |
-| **Greshko Official Pliny Book XVI (`nathist_output_ciphertext_respaced.txt`)** | **`-3.627`** | **`21.8%`** *(out-of-domain Celsus med. lex.)* | **`65`** | `ea cui et ramosae at robori carnosa ero mora sua...` |
-| **Greshko Official Tables on Dante *Inferno* (`3%` space-deleted)** | **`-3.197`** | **`33.9%`** | **`104`** | `...in cui usa a[v]ari[z]ia il suo soperchio e io...` |
-| **Negative Control: Word-Shuffled Voynich $\to$ Latin** | `-5.164` | `1.3%` | `5` | Noise baseline |
-| **Voynich MS 408 (Full / Recipes-S / Herbal-A) $\to$ Latin** | **`-5.204` to `-5.270`** | **`0.5% – 0.8%`** | **`2 – 3`** | Indistinguishable from shuffled null |
-| **Voynich MS 408 (Full Corpus) $\to$ Old Italian** | **`-4.934`** | **`0.8%`** | **`3`** | Indistinguishable from shuffled null |
-
-### 2. Non-Alphabetic Syllable & Medieval Contraction Controls (`src/exp2_syllable_and_contraction_test.py`)
-
-- **3-Slot Tonal Syllable Benchmark (Mandarin *Bencao*)**: On encrypted unseen *Shennong Bencao Jing* (神農本草經), the keyless 3-slot solver reaches held-out bigram `LL = -5.986` and recovers **`85`** attested medical character bigrams (`身熱煩邪惡氣花主女人漏下赤白...`), whereas Voynich Herbal (`LL = -9.149`, `12` bigrams) and Recipes (`LL = -8.375`, `29` bigrams) match word-shuffled Voynich (`LL = -8.753`, `24` bigrams).
-- **Cappelli-Style 15th-Century Latin Contraction Benchmark**: On encrypted unseen Celsus *De Medicina* Book VI (`Initial × Root-Skeleton × Inflection`), the keyless solver reaches `LL = -5.746` and recovers **`65`** attested two-word phrases (`incidit illa quidem nihilo minus eodem deinde...`), whereas Voynich Recipes (`LL = -7.142`, `5` phrases) and Herbal (`LL = -6.934`, `5` phrases) match shuffled null (`LL = -7.207`, `7` phrases).
+- **Greshko's (2025) Official Naibbe Cipher (`src/exp1_official_naibbe_cryptanalysis.py`)**: Without reading `naibbe_tables.csv` in the solver, our unsupervised bipartite segmenter + role-separated spectral Hellinger + 4-gram ICM solver achieves **partial lexical recovery** on official Pliny Latin (`4gLL = -3.627`, **`21.8%`** out-of-domain Celsus $\ge 5$-char word coverage, `65` words: `ea cui et ramosae at robori carnosa...`) and Dante Italian (`4gLL = -3.197`, **`33.9%`**, `104` words: `...in cui usa a[v]ari[z]ia il suo soperchio e io...`), whereas MS 408 (`-5.204` to `-5.270`, **`0.5%–0.8%`**, `2–3` words) matches word-shuffled noise (`-5.164`, `1.3%`, `5` words).
+- **3-Slot Tonal Syllabary & Cappelli Contraction Controls (`src/exp2_syllable_and_contraction_test.py`)**: Keyless 3-slot solvers recover **`85`** attested medical character bigrams on unseen *Shennong Bencao Jing* (`LL = -5.986` vs. Voynich `12–29`, shuffled `24`) and **`65`** two-word phrases on Cappelli-contracted Celsus Book VI (`LL = -5.746` vs. Voynich `5`, shuffled `7`).
 
 ---
 
-### 3. Folio-Clustered Within-Line & Cross-Word Regularities (`exp3`) & Diagram Contrasts (`exp4`)
+### 2. Folio-Clustered Regularities, Multi-Transcriber Independence & The Mid-Paragraph Line-Break Reset (`exp3`–`exp6`, `exp13`)
 
-- **Adjacent Word Reduplication (`w_i == w_{i+1}`)**: Non-circular cross-word `Ending(u) -> Onset(v)` self-valence (`u != v`) correlates with observed-to-expected repeat ratios against a **500x Within-Folio Shuffled Null** (**Spearman $r = +0.562, p = 3.21\times 10^{-8}$**; `qokeedy` `2.63x`, `chol` `3.01x` vs. `aiin` `0/7.89 = 0.00x`).
-- **Exhaustive `342`-Pair `-r` vs. `-l` Coda Contrast & 280-Test Bonferroni Scan**: Across all `342` attested `(X+'r', X+'l')` minimal pairs (`n = 201` paired folios), `-r > -l` for next-word `a-` holds on **`115` vs. `7` folios** (mean diff **`+9.65%`**, 95% folio-block bootstrap CI `[+7.99%, +11.37%]`, paired Wilcoxon $p = 6.05\times 10^{-20}$). Across all $280$ coda-pair $\times$ initial hypotheses, `(-r vs -l) -> d-` ($p_{\text{Bonf}} = 1.3\times 10^{-17}$) and `(-r vs -l) -> a-` ($p_{\text{Bonf}} = 1.7\times 10^{-17}$) rank #1 and #2; blinded 50/50 split-half discovery on `Quires 1–12` (`125` folios) confirms on `Quires 13–20` (`81` folios) at `-7.05%` ($p = 4.81\times 10^{-12}$) and `+13.52%` ($p = 2.63\times 10^{-11}$, `exp9`).
-- **Opposing Single-Stroke Shifts, `c..h` Bench Closure & Diagram Contrasts**: Folio-clustered Wilcoxon tests confirm `k -> t` rightward shift (`+0.0626`, $p = 9.28\times 10^{-13}$), exhaustive `288`-pair `ch -> sh` leftward shift (`-0.0567`, $p = 7.62\times 10^{-11}$), `ckh/cth` immediate `-y/-ey` closure (`+42.86%`, $p = 6.77\times 10^{-31}$), same-folio Pharmaceutical `@Lc` vs. `@Lf` `-or/-ar` avoidance (`0.0%` vs. `14.9%`, `9` vs. `0` non-tied folios, $p = 0.0039$), and negative cross-folio botanical label/plant overlap (`exp4`, `exp10`).
+- **Within-Line Regularities Across 4 Independent Transcriptions (`exp3`, `exp5`)**:
+  - **Valence-Driven Word Reduplication**: Non-circular `Ending(u) -> Onset(v)` self-compatibility (`u != v`) predicts exact adjacent word repeats against a 500x Within-Folio Shuffled Null (**Spearman $r = +0.562, p = 3.21\times 10^{-8}$**; `qokeedy` `2.63x`, `chol` `3.01x` vs. `aiin` `0/7.89 = 0.00x`).
+  - **Multi-Transcriber Replication**: Exhaustive minimal-pair `(-r vs -l) -> a-` (`+9.65%`, `115` vs. `7` folios, $p = 6.1\times 10^{-20}$; 280-test Bonferroni #1/#2 alongside `-> d-`), `k -> t` rightward shift (`+0.0626`), exhaustive `288`-pair `ch -> sh` leftward shift (`-0.0567`), and `ckh/cth` immediate `-y/-ey` closure (`+42.9%`) replicate across Zandbergen (`ZL`), Takahashi (`IT`), Friedman/FSG (`FG`), and Currier (`CD`) ($p < 10^{-3}$ to $10^{-31}$).
+- **Complete Reset of Cross-Word Coupling at Mid-Paragraph Line Breaks (`src/exp13_line_break_reset_and_layout_constraints.py`)**:
+  - Testing consecutive lines **strictly inside continuous `@P` paragraphs** (`last word of line k -> first word of line k+1`, excluding paragraph breaks) reveals that MS 408's cross-word domino coupling **vanishes completely at line wraps**, unlike wrapped natural languages:
+
+| Transition Boundary Condition | Pairs $N$ | `Ending -> Onset` Excess MI | Sample-Matched Retention | Exhaustive `(-r vs -l) -> a-` Diff ($p$) |
+| :--- | :---: | :---: | :---: | :---: |
+| **MS 408 Within-Line Adjacent (`w_{k,i} -> w_{k,i+1}`)** | `30,645` | **`+0.1857` bits** *(matched-$N$: `+0.1700`b)* | `100.0%` | **`+15.39%`** (`18.29% vs 2.90%`, $p = 3.0\times 10^{-126}$) |
+| **MS 408 Across Mid-Line Plant Drawing Gap (`<->`)** | `725` | **`+0.0416` bits** ($z = +2.87, p = 0.005$) | `24.5%` | `+1.18%` (`2.38% vs 1.20%`, $p = 1.0$; `d-` restarts at `~16%`) |
+| **MS 408 Mid-Paragraph Right-Margin Line Wrap** | `3,374` | **`-0.0001` bits** ($z = -0.03, p = 0.489$) | **`-0.1%` (`~0%`)** | **`+0.47%`** (`0.47% vs 0.00%`, $p = 0.399$; `-> d-` `-0.25%`, $p = 1.0$) |
+| **Control: Celsus Latin / Dante Italian (9w Line Wrap)** | `2,590` | `+0.0500` / `+0.0259` bits ($p = 0.002$) | **`131.5%` / `65.1%`** | Continuous across line wraps |
+
+  - **Cutout Line-Width & Gallows Step-Function (`13B`–`13C`)**: On the same folio (`n = 22` paired folios, excluding paragraph-start/end lines), words on short illustration-cutout lines (`2–5`w) are **`+0.693` chars longer** than on full-width lines (`9–13`w, 95% CI `[+0.432, +0.976]`, Wilcoxon $p = 4.0\times 10^{-5}$), showing scribes did not compress word forms on short lines. Paragraph `p/f` gallows acts as a discrete **Line-1 step function** (`Line 1`: **`24.68%`** $\to$ `Line 2`: **`1.15%`** $\to$ `Line 3`: `0.93%` $\to$ `Line 4`: `1.17%` $\to$ `Line 5+`: `1.67%`).
 
 ---
 
-### 4. Transcriber & Alphabet Independence (`src/exp5_transcriber_robustness.py` & `exp11`)
+### 3. Within-Folio Markov Order, Codicology (`Davis 2020` & Conjoint Bifolios) & A/B Bimodality (`exp7`–`exp12`, `exp14`)
 
-Replicating across **four human transcriptions of MS 408 in three distinct alphabets** (EVA, Friedman's FSG where `ch=T, sh=S, ckh=DZ, cth=HZ` are atomic symbols, and Currier's 1970s alphabet) confirms that neither the positional/coda regularities nor Currier A/B `LOQO` separation are EVA segmentation artifacts:
+- **Constructive Resolution of `Lag 2` Memory (`exp6`, `exp9`, `exp12`)**: `Ending -> Onset` excess MI drops by `96.2%` from `Lag 1` (`0.1866`b) to `Lag 2` (`0.0070`b). While pooling triples across Currier B leaves a `+0.0089`-bit CMI residual ($p = 0.0030$), conditioning on **the folio itself `(folio, O_{i+1}, E_{i+1})`** reduces `Lag 2` excess CMI to **`+0.00013` bits ($p = 0.4870$, 95% Folio-Block Bootstrap CI `[-0.00459, +0.00516]`)**, and a synthetic **1st-order per-folio boundary-Markov surrogate corpus** (zero 2nd-order memory by construction) reproduces both the pooled residual (`+0.0125`b, $p = 0.0020$) and its within-folio collapse (`+0.0020`b, $p = 0.2275$).
+- **Scribe-Hand `LOSO` (`exp11`, `exp14`)**: Under Davis's (2020) 5-scribe attribution (`@P` tokens uniformly), holding out individual scribes yields **`93.5%` (`43/46`) on Scribe 2**, **`96.7%` (`29/30`) on Scribe 3** (`2/2` on Currier-A `f58r/f58v` [`-edy = 0.53%, 1.07%`] vs. `27/28` on Scribe 3's B folios [Quire-20 `-edy` median `14.05%`, min–max `7.52%–29.01%`, zero overlap]), and **`100.0%` (`7/7`) on Scribe 5** (also `100%` under Currier's `CD` `$H=5`), whereas holding out all `112` folios of **Scribe 1** leaves only `n = 2` starred-prose Currier-A training folios (`f58r/v`), dropping recall on Scribe 1's Herbal-A folios to `11.6%` (`13/112`). Deleting all `dy/qo/ol/or` words still leaves `83.2%` `LOQO` A/B separation.
+- **Conjoint Parchment Bifolio (`$Q, $B`) Sheet Similarity & Unsupervised Bimodality (`src/exp14_davis_scribes_bifolios_and_ab_continuity.py`)**:
+  - **100% Bifolio Dialect Concordance**: Across all **`47 / 47`** multi-leaf folded parchment bifolia (`$Q, $B`), conjoint leaves share the exact same Currier dialect (`0` mixed-dialect sheets, even in alternating-scribe Herbal Quires 4–7).
+  - **Sheet-Before-Gathering Signal**: Within the **same quire and same Currier dialect**, **non-adjacent conjoint bifolio partners** sharing the same physical skin (e.g., `f1` & `f8`, mean cosine **`0.5004`**, $n = 144$) are significantly closer in structural space than **adjacent reading-order pages on different sheets** (e.g., `f1v` & `f2r`, **`0.3552`**, $n = 202$, Mann-Whitney $p = 6.9\times 10^{-8}$) and distant unpaired sheets (`0.3639`, $p = 4.2\times 10^{-9}$), consistent with sheet-by-sheet production prior to quire gathering.
+  - **Discrete Unsupervised Bimodality**: Unsupervised `PC1` strongly favors a 2-component over a 1-component Gaussian model (**$\Delta\text{BIC} = +83.5$, Ashman's $D = 4.32 > 2.0$**, **`96.4%`** unsupervised agreement with Currier A/B), while isolating `8` intermediate folios—including Scribe 5's `f57r` ($P(B) = 0.389$) and `f66v`.
 
-| Transcription & Alphabet | Folios (`@P`) | `(-r vs -l) -> a-` ($p$) | `k -> t` $\Delta x$ ($p$) | `ch -> sh` $\Delta x$ ($p$) | Bench `-y` Diff ($p$) | Currier A/B `LOQO` |
+---
+
+### 4. Open-Word-Vocabulary `OOV` Models, Key-Table Outlier Diagnostics & 6-Axis Fingerprinting (`exp12`, `exp15`–`exp16`)
+
+- **Open-Word-Vocabulary `OOV` & Dedicated Regime Models (`exp12`)**: Over the training character inventory (`+ <UNK>` and `$`, zero held-out word peeking and zero human slot lists), adding line-zone + raw 2-char domino reduces held-out loss from `11.200 -> 10.805` bits/word (`+0.394`b/w overall: **`+0.453`b/w on Seen words** and **`+0.113`b/w on `326` unseen `OOV` words with known 3-char affixes**). Dedicated `@P` (`1.977`b/sym, `PPL=3.94`), `@L` (`2.370`b/sym, `PPL=5.17`), and `@R/@C` (`2.155`b/sym, `PPL=4.45`) models each win on their own regime.
+- **Key-Table / Inventory Diagnostics & `@L` Perplexity Decomposition (`src/exp15_key_table_and_label_asymmetry_tests.py`)**:
+  - Compared against `2,000` length-matched contiguous `@P` subsamples, **`f57v`** (`@R/@C` 4-ring wheel: `21` glyph types vs. `17.6` null, $p = 0.0045$; $H_1 = 4.005$b vs. `3.751`b, $p = 0.0005$; `61.9%` 1-char tokens; `24.4%` exact repeat at `lag = 13`) and **`f66r`** (`@L` column: `19` types vs. `16.1`, $p = 0.0095$; $H_1 = 3.955$b, $p = 0.0005$) exhibit **significantly elevated character-inventory coverage/evenness**, whereas **`f49v`** (`100%` 1-char column) draws from a **restricted 9-symbol subset** ($H_1 = 2.904$b, `30.0%` repeat at `lag = 10`). Neither `f49v` (`1/20`, $p = 0.66$) nor `f66r` (`1/32`, $p = 0.98$) aligns acrostically with adjacent `@P` line initials.
+  - Downsampling `@P` prose to the exact folio/token budget of `@L` shows that **`73.6%` (`+0.298` of `+0.405` bits/sym)** of the `@L` vs. `@P` cross-entropy gap reflects **intrinsic morphological diversity of diagram labels**, vs. `20.2%` (`+0.082`b/sym) from `f49v/f66r` marginal columns and only `6.2%` (`+0.025`b/sym) from smaller training sample size.
+- **Unified 6-Axis Structural Fingerprint Mapping (`src/exp16_structural_fingerprint_and_cipher_generators.py`)**:
+
+| Stream / Generative Mechanism | Dist to MS 408 | Char $H_2$ (bits) | `Lag 1` Edge MI | Line-Wrap Retention | Self-Valence Redup $r$ | `OOV` Pos+Dom Gain |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`ZL` (Zandbergen, EVA)** | `206` | **`+9.65%`** ($6.1\times 10^{-20}$) | **`+0.0626`** ($9.3\times 10^{-13}$) | **`-0.0567`** ($7.6\times 10^{-11}$) | **`+42.9%`** ($6.8\times 10^{-31}$) | **`98.5%`** |
-| **`IT` (Takahashi, EVA)** | `206` | **`+9.48%`** ($1.7\times 10^{-17}$) | **`+0.0649`** ($5.8\times 10^{-14}$) | **`-0.0598`** ($2.0\times 10^{-11}$) | **`+42.6%`** ($2.4\times 10^{-31}$) | **`99.0%`** |
-| **`FG` (Friedman, FSG)** | `202` | **`+8.37%`** ($1.3\times 10^{-17}$) | **`+0.0683`** ($8.1\times 10^{-16}$) | **`-0.0545`** ($1.3\times 10^{-9}$) | **`+45.7%`** ($8.8\times 10^{-32}$) | **`96.4%`** |
-| **`CD` (Currier, Currier)** | `131` | **`+5.84%`** ($1.3\times 10^{-9}$) | **`+0.0691`** ($1.9\times 10^{-9}$) | **`-0.0458`** ($2.2\times 10^{-4}$) | **`+40.7%`** ($5.7\times 10^{-20}$) | **`94.7%`** |
-
----
-
-### 5. Resolving Word-Boundary Memory Order via Within-Folio CPT & Markov-1 Surrogates (`exp6`, `exp9` & `exp12`)
-
-- **96.2% Single-Step Drop (`exp6`)**: Under `2,000` line-position-stratified within-folio shuffles, `Ending -> Onset` excess MI drops from **`0.1866` bits at `Lag 1`** ($z = +236.7$) to **`0.0070` bits at `Lag 2`** ($z = +8.3$) and **`0.0025` bits at `Lag 3`** (`96.7%–98.4%` drop across all four transcriptions in `exp9`).
-- **Why Pooled Dialect CMI Showed `+0.0089` Bits — Constructive Markov-1 Surrogate & Within-Folio Resolution (`src/exp12_block_markov_oov_and_stratum_models.py`)**:
-  - Conditioning on `(Currier Dialect, O_{i+1}, E_{i+1})` *pooled across folios* (`exp9`) left a small `+0.0089`-bit residual ($p = 0.0030$), concentrated in multi-genre Currier B (`+0.0106` bits, $p = 0.0020$ vs. Currier A `+0.0065` bits, $p = 0.1366$).
-  - However, conditioning on **the folio itself `(folio, O_{i+1}, E_{i+1})`** reduces the Lag-2 excess CMI to **`+0.00013` bits ($p = 0.4870$, 95% Folio-Block Bootstrap CI `[-0.00459, +0.00516]` bits)** (`+0.00392` bits, $p = 0.1206$ given `(folio, O_{i+1})`).
-  - **Constructive Markov-1 Surrogate Check**: Generating a synthetic manuscript strictly from each folio's 1st-order boundary chain $E_t \to O_{t+1} \to E_{t+1}$ (zero 2nd-order memory by construction) **reproduces the exact pooled residual (`+0.01253` bits, $p = 0.0020$) while collapsing within folios (`+0.00199` bits, $p = 0.2275$)**. Thus, strong 2nd-order within-line Markov syntax is unsupported; folio-to-folio vocabulary/style heterogeneity accounts for the pooled Lag-2 residual.
-
----
-
-### 6. Nested CV, Quire Confounding & `@P`-Aligned Scribe-Hand Audit (`exp7`, `exp9` & `exp11`)
-
-- **Agnostic Nested LOFO & Quire Confounding (`exp7`)**: Selecting Top-8 from 81 unlabeled affixes strictly inside each $N-1$ fold achieves **`34 / 34` (`100.0%`, two-sided perm $p = 0.0002$)** on `@L vs. @P` (vs. small-$N$ $p \gg N$ attenuation on `Pharma @Lc vs. @Lf` `83.3%`, perm $p = 0.1621$, and `Balneo Top vs. Bot` `68.4%`, perm $p = 0.3923$). Under `LOQO`, multi-quire tasks generalize (`Currier A/B` `98.5%`, `Herbal/Celestial` `89.2%`), whereas single-quire `Balneo vs. Recipes` collapses from `95.5%` LOFO to **`4.5%` LOQO**.
-- **Currier A/B Feature Decomposition & `@P`-Aligned Scribe-Hand Audit (`exp9` & `src/exp11_scribe_hand_confounding_and_ab_robustness.py`)**:
-  1. **Leave-One-Hand-Out (`LOHO`) & `@P`-Aligned `Hand 3` Comparison**: Under Currier/D'Imperio `$H` attributions (`@P` tokens uniformly across all metrics), training **exclusively on `Hand 1` (`112 A`) + `Hand 2` (`46 B`)** classifies **unseen `Hand 5` at `7/7` (`100.0%`)** and **unseen `Hand 3` at `29/30` (`96.7%`: `2/2` on `f58r, f58v` [`A`] and `27/28` on `Hand 3`'s `B` folios)**. Within `$H=3, $I=S` (`@P` tokens only), `-edy` is **`0.53%` on `f58r` and `1.07%` on `f58v`** vs. **median `14.05%` (IQR `[11.98%, 16.59%]`, min–max `[7.52%, 29.01%]` across all `22` Quire-20 `Hand 3` `B` folios—zero range overlap)**. Because `Hand 3`'s `A` sample is only `n = 2` folios and `$H` is a paleographic hypothesis, this does not prove distinct languages, but provides strong evidence against reducing A/B solely to personal scribal habit (whereas classifying `Hand 2` vs. `Hand 3` *within* Currier B reaches `31.1%` overall LOQO and `75.0%` [`15/20`] within Herbal-B).
-  2. **Progressive Word-Deletion Audit**: Deleting all `@P` words containing `edy` (`88.3%` LOQO), `dy` or `qo` (`86.2%` LOQO), or `dy/qo/ol/or` (`83.2%` LOQO) shows Currier A/B is broader than `-edy` alone (`Marginal-Normalized Transition PMI Only` = `96.4%` LOQO in `exp9`), though on `f58r/f58v` specifically, removing `-dy` words shifts classification (`0/2`) toward `Hand 3`'s B background.
-
----
-
-### 7. Open-Word-Vocabulary (`OOV`) String Models & Dedicated Regime Models (`exp8`, `exp10` & `exp12`)
-
-- **Open-Word-Vocabulary Character Autoregression (`12B`)**: Evaluating exact character-step distributions over the training character inventory (`+ <UNK_CHAR>` and `$`, zero held-out word-type peeking and zero human-defined morpheme slot lists) on the `2,392` held-out tokens reduces loss from **`11.200` (`Open_Char3g`) $\to$ `10.983` (`+ Line Zone`) $\to$ `10.805` bits/word (`+ Raw 2-Char Domino`, `+0.394` bits/word gain)**:
-  - **Seen `In-Vocabulary` tokens (`n = 2,060`, `86.1%`)**: `9.752 -> 9.299` bits/word (**`+0.453` bits/word gain**).
-  - **Unseen `OOV` tokens with known 3-char affixes (`n = 326`, `13.6%`)**: `20.113 -> 20.000` bits/word (**`+0.113` bits/word gain**).
-  - **Unseen `OOV` tokens with novel 3-char structure (`n = 6`, `0.3%`)**: `23.829 -> 28.455` bits/word (sample too small for standalone inference).
-- **3 × 3 Cross-Regime Matrix (`bits/symbol` & `Perplexity`) & Dedicated Regime Outliers (`12C`)**: Deriving character inventories strictly from active training folds (`+ <UNK_CHAR>`), dedicated Prose (`@P`), Label (`@L`), and Ring (`@R/@C`) character 3-gram models each achieve minimum cross-entropy and perplexity ($2^H$) on their own regime:
-  - **Tested on Prose (`@P`)**: **`1.977` bits/sym (`PPL = 3.94`)** on `@P`-model vs. `2.394` (`5.26`) on `@L` and `2.219` (`4.65`) on `@R/@C`.
-  - **Tested on Labels (`@L`)**: **`2.370` bits/sym (`PPL = 5.17`)** on `@L`-model vs. `2.575` (`5.96`) on `@P` and `2.515` (`5.72`) on `@R/@C`.
-  - **Tested on Rings (`@R/@C`)**: **`2.155` bits/sym (`PPL = 4.45`)** on `@R/@C`-model vs. `2.253` (`4.77`) on `@P` and `2.328` (`5.02`) on `@L`.
-  - Judged strictly by **their own regime-specific models**, **`f57v`** remains the top ring outlier (`z = +4.21` under the Ring-only model), and **`f49v` (`z = +4.45`)** and **`f66r` (`z = +2.81`)** remain the top label-stream outliers (isolating their vertical marginal single-glyph columns).
+| **`Voynich_MS408_Real` (`@P`)** | **`0.00`** | **`2.15`** | **`0.1193`** | **`0.07`** | **`+0.41`** | **`+0.241`** |
+| **`Gen_LineReset_Domino_FST`** *(mechanistic sufficiency)* | **`0.96`** | `2.00` | `0.1548` | `0.01` | `+0.45` | `+0.245` |
+| **`Natural_Chinese_Pinyin_Bencao`** | `2.94` | `2.10` | `0.0503` | `0.69` | `0.00` | `+0.014` |
+| **`Gen_Rugg_Cardan_Grille_Table`** *(uncoupled grille)* | `3.40` | `1.81` | `0.1318` | `0.00` | **`0.00`** | `+0.191` |
+| **`Latin_Plus_Scribal_Dittography`** | `3.78` | `3.33` | `0.0384` | `1.03` | `+0.34` | `-0.117` |
+| **`Natural_OldItalian_Dante` / `Natural_Latin_Celsus`** | `4.13` / `4.20` | `3.14` / `3.30` | `0.0399` / `0.0378` | `0.77` / `1.19` | `-0.28` / `+0.13` | `-0.069` / `-0.156` |
+| **`Cipher_Abjad_Plus_Transposition`** | `4.53` | `3.26` | `0.0203` | `0.81` | `-0.26` | `-0.131` |
+| **`Cipher_15c_Nomenclator_Plus_Nulls`** | `5.17` | `3.21` | `0.0220` | `1.38` | `-0.16` | `-0.263` |
 
 ---
 
@@ -120,10 +106,11 @@ Replicating across **four human transcriptions of MS 408 in three distinct alpha
 
 1. **Greshko, M. A.** (2025). The Naibbe cipher: a substitution cipher that encrypts Latin and Italian as Voynich Manuscript-like ciphertext. *Cryptologia*. https://doi.org/10.1080/01611194.2025.2566408 (See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
 2. **Zandbergen, R., & Landini, G.** (2025). Voynich MS IVTFF Transliteration Archive (`ZL3b-n.txt`, Takahashi `IT2a-n.txt`, First Study Group / Friedman / Reeds `FG2a-n.txt`, Currier & D'Imperio `CD2a-n.txt`). https://www.voynich.nu/transcr.html
-3. **Currier, P.** (1976). New research on the Voynich manuscript: Proceedings of a seminar.
-4. **Tiltman, J. H.** (1967). The Voynich Manuscript: "The Most Mysterious Manuscript in the World". *NSA Technical Journal*.
-5. **Smith, E. M., & Ponzi, M.** (2020). Glyph combinations across word breaks in the Voynich manuscript. *Cryptologia*.
-6. **Bowern, C., & Lindemann, L.** (2021). The Linguistics of the Voynich Manuscript. *Annual Review of Linguistics*, 7, 285–308.
+3. **Davis, L. F.** (2020). How Many Glyphs and How Many Scribes? Digital Paleography and the Voynich Manuscript. *Manuscript Studies*, 5(1), 164–180.
+4. **Currier, P.** (1976). New research on the Voynich manuscript: Proceedings of a seminar.
+5. **Tiltman, J. H.** (1967). The Voynich Manuscript: "The Most Mysterious Manuscript in the World". *NSA Technical Journal*.
+6. **Smith, E. M., & Ponzi, M.** (2020). Glyph combinations across word breaks in the Voynich manuscript. *Cryptologia*.
+7. **Bowern, C., & Lindemann, L.** (2021). The Linguistics of the Voynich Manuscript. *Annual Review of Linguistics*, 7, 285–308.
 
 ---
 
@@ -135,7 +122,7 @@ Replicating across **four human transcriptions of MS 408 in three distinct alpha
   title        = {{Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {1.4.1},
+  version      = {1.5.0},
   doi          = {10.5281/zenodo.24582518},
   url          = {https://doi.org/10.5281/zenodo.24582518}
 }

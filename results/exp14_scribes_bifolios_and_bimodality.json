@@ -1,0 +1,190 @@
+{
+  "14A_davis_vs_currier_scribe_loso": {
+    "Davis_2020_5Scribe_LOSO": {
+      "HoldOut_Davis_Scribe_1": {
+        "n_test_folios": 112,
+        "n_train_A": 2,
+        "n_train_B": 81,
+        "correct": 13,
+        "accuracy_pct": 11.6
+      },
+      "HoldOut_Davis_Scribe_2": {
+        "n_test_folios": 46,
+        "n_train_A": 114,
+        "n_train_B": 35,
+        "correct": 43,
+        "accuracy_pct": 93.5
+      },
+      "HoldOut_Davis_Scribe_3": {
+        "n_test_folios": 30,
+        "n_train_A": 112,
+        "n_train_B": 53,
+        "correct": 29,
+        "accuracy_pct": 96.7
+      },
+      "HoldOut_Davis_Scribe_5": {
+        "n_test_folios": 7,
+        "n_train_A": 114,
+        "n_train_B": 74,
+        "correct": 7,
+        "accuracy_pct": 100.0
+      },
+      "Overall_All4_Scribes_Pooled_LOSO": {
+        "correct": 92,
+        "total": 195,
+        "accuracy_pct": 47.2
+      }
+    },
+    "Currier_1970s_CD_Unseen_Hand5": {
+      "correct": 5,
+      "total": 5,
+      "accuracy_pct": 100.0
+    }
+  },
+  "14B_conjoint_bifolio_analysis": {
+    "conjoint_bifolio_dialect_concordance": {
+      "same_dialect_bifolios": 47,
+      "mixed_dialect_bifolios_count": 0,
+      "mixed_dialect_bifolios": []
+    },
+    "within_quire_same_dialect_cosine_similarity": {
+      "same_leaf_recto_vs_verso": {
+        "n_pairs": 117,
+        "mean_cos": 0.4782
+      },
+      "adjacent_reading_order_diff_sheet": {
+        "n_pairs": 202,
+        "mean_cos": 0.3552
+      },
+      "non_adjacent_conjoint_same_bifolio": {
+        "n_pairs": 144,
+        "mean_cos": 0.5004
+      },
+      "distant_unpaired_diff_sheet": {
+        "n_pairs": 662,
+        "mean_cos": 0.3639
+      },
+      "mannwhitney_p_conjoint_vs_distant_unpaired": 1.0859762128805524e-08,
+      "mannwhitney_p_reading_adj_vs_conjoint": 2.3031201059447632e-08
+    },
+    "most_divergent_same_dialect_conjoint_pairs": [
+      {
+        "f1": "f51v",
+        "f2": "f54r",
+        "quire": "G",
+        "bifolio": "3",
+        "cosine_sim": -0.1542
+      },
+      {
+        "f1": "f87r",
+        "f2": "f90r1",
+        "quire": "O",
+        "bifolio": "1",
+        "cosine_sim": 0.0035
+      },
+      {
+        "f1": "f51r",
+        "f2": "f54r",
+        "quire": "G",
+        "bifolio": "3",
+        "cosine_sim": 0.0958
+      },
+      {
+        "f1": "f18v",
+        "f2": "f23v",
+        "quire": "C",
+        "bifolio": "2",
+        "cosine_sim": 0.1254
+      },
+      {
+        "f1": "f26r",
+        "f2": "f31v",
+        "quire": "D",
+        "bifolio": "2",
+        "cosine_sim": 0.1429
+      },
+      {
+        "f1": "f87v",
+        "f2": "f90r1",
+        "quire": "O",
+        "bifolio": "1",
+        "cosine_sim": 0.1706
+      }
+    ]
+  },
+  "14C_unsupervised_ab_bimodality_and_transitions": {
+    "n_folios": 196,
+    "bic_1_gaussian": 1184.31,
+    "bic_2_gaussian": 1100.85,
+    "delta_bic_1_minus_2": 83.46,
+    "ashman_d_bimodality": 4.323,
+    "unsupervised_gmm_agreement_with_currier_pct": 96.4,
+    "n_intermediate_folios_prob_010_to_090": 8,
+    "intermediate_transitional_folios": [
+      {
+        "folio": "f46r",
+        "currier_label": "B",
+        "scribe_H": "2",
+        "section": "H",
+        "pc1_score": 1.566,
+        "unsupervised_prob_B": 0.46
+      },
+      {
+        "folio": "f102r2",
+        "currier_label": "A",
+        "scribe_H": "1",
+        "section": "P",
+        "pc1_score": 1.558,
+        "unsupervised_prob_B": 0.455
+      },
+      {
+        "folio": "f95r1",
+        "currier_label": "B",
+        "scribe_H": "3",
+        "section": "H",
+        "pc1_score": 1.538,
+        "unsupervised_prob_B": 0.443
+      },
+      {
+        "folio": "f57r",
+        "currier_label": "B",
+        "scribe_H": "5",
+        "section": "H",
+        "pc1_score": 1.449,
+        "unsupervised_prob_B": 0.389
+      },
+      {
+        "folio": "f66v",
+        "currier_label": "B",
+        "scribe_H": "5",
+        "section": "H",
+        "pc1_score": 2.075,
+        "unsupervised_prob_B": 0.741
+      },
+      {
+        "folio": "f102v2",
+        "currier_label": "A",
+        "scribe_H": "1",
+        "section": "P",
+        "pc1_score": 2.085,
+        "unsupervised_prob_B": 0.745
+      },
+      {
+        "folio": "f88v",
+        "currier_label": "A",
+        "scribe_H": "1",
+        "section": "P",
+        "pc1_score": 0.803,
+        "unsupervised_prob_B": 0.108
+      },
+      {
+        "folio": "f33v",
+        "currier_label": "B",
+        "scribe_H": "2",
+        "section": "H",
+        "pc1_score": 2.556,
+        "unsupervised_prob_B": 0.893
+      }
+    ]
+  }
+}

@@ -33,7 +33,7 @@ jobs:
       - name: Run integrity & sequential Markov calibration unit tests
         run: python -m unittest discover -s tests -v
 
-      - name: Run deterministic structural reproduction suite (exp3–exp12) & re-verify invariants
+      - name: Run deterministic structural reproduction suite (exp3–exp16) & re-verify invariants
         if: matrix.python-version == '3.11'
         run: |
           python reproduce_all.py --fast-structural-only

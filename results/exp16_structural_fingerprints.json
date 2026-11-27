@@ -1,0 +1,156 @@
+{
+  "metric_axes": [
+    "char_h2_bits",
+    "lag1_edge_excess_mi_bits",
+    "lag2_to_lag1_mi_ratio",
+    "line_wrap_retention_ratio",
+    "self_valence_redup_spearman_r",
+    "open_vocab_pos_domino_gain_bits"
+  ],
+  "ranked_by_proximity_to_voynich": [
+    {
+      "stream": "Voynich_MS408_Real",
+      "standardized_distance_to_voynich": 0.0,
+      "pca_2d": [
+        -2.421,
+        -1.042
+      ],
+      "metrics": {
+        "char_h2_bits": 2.147,
+        "lag1_edge_excess_mi_bits": 0.1193,
+        "lag2_to_lag1_mi_ratio": 0.184,
+        "line_wrap_retention_ratio": 0.069,
+        "self_valence_redup_spearman_r": 0.412,
+        "open_vocab_pos_domino_gain_bits": 0.241
+      }
+    },
+    {
+      "stream": "Gen_LineReset_Domino_FST",
+      "standardized_distance_to_voynich": 0.957,
+      "pca_2d": [
+        -2.854,
+        -1.576
+      ],
+      "metrics": {
+        "char_h2_bits": 2.005,
+        "lag1_edge_excess_mi_bits": 0.1548,
+        "lag2_to_lag1_mi_ratio": 0.0,
+        "line_wrap_retention_ratio": 0.015,
+        "self_valence_redup_spearman_r": 0.448,
+        "open_vocab_pos_domino_gain_bits": 0.245
+      }
+    },
+    {
+      "stream": "Natural_Chinese_Pinyin_Bencao",
+      "standardized_distance_to_voynich": 2.945,
+      "pca_2d": [
+        -0.339,
+        0.856
+      ],
+      "metrics": {
+        "char_h2_bits": 2.102,
+        "lag1_edge_excess_mi_bits": 0.0503,
+        "lag2_to_lag1_mi_ratio": 0.515,
+        "line_wrap_retention_ratio": 0.692,
+        "self_valence_redup_spearman_r": -0.003,
+        "open_vocab_pos_domino_gain_bits": 0.014
+      }
+    },
+    {
+      "stream": "Gen_Rugg_Cardan_Grille_Table",
+      "standardized_distance_to_voynich": 3.402,
+      "pca_2d": [
+        -2.88,
+        2.23
+      ],
+      "metrics": {
+        "char_h2_bits": 1.808,
+        "lag1_edge_excess_mi_bits": 0.1318,
+        "lag2_to_lag1_mi_ratio": 1.167,
+        "line_wrap_retention_ratio": 0.0,
+        "self_valence_redup_spearman_r": 0.0,
+        "open_vocab_pos_domino_gain_bits": 0.191
+      }
+    },
+    {
+      "stream": "Latin_Plus_Scribal_Dittography",
+      "standardized_distance_to_voynich": 3.784,
+      "pca_2d": [
+        1.164,
+        -0.989
+      ],
+      "metrics": {
+        "char_h2_bits": 3.333,
+        "lag1_edge_excess_mi_bits": 0.0384,
+        "lag2_to_lag1_mi_ratio": 0.199,
+        "line_wrap_retention_ratio": 1.027,
+        "self_valence_redup_spearman_r": 0.345,
+        "open_vocab_pos_domino_gain_bits": -0.117
+      }
+    },
+    {
+      "stream": "Natural_OldItalian_Dante",
+      "standardized_distance_to_voynich": 4.131,
+      "pca_2d": [
+        1.349,
+        0.381
+      ],
+      "metrics": {
+        "char_h2_bits": 3.137,
+        "lag1_edge_excess_mi_bits": 0.0399,
+        "lag2_to_lag1_mi_ratio": 0.13,
+        "line_wrap_retention_ratio": 0.765,
+        "self_valence_redup_spearman_r": -0.28,
+        "open_vocab_pos_domino_gain_bits": -0.069
+      }
+    },
+    {
+      "stream": "Natural_Latin_Celsus",
+      "standardized_distance_to_voynich": 4.195,
+      "pca_2d": [
+        1.65,
+        -0.494
+      ],
+      "metrics": {
+        "char_h2_bits": 3.299,
+        "lag1_edge_excess_mi_bits": 0.0378,
+        "lag2_to_lag1_mi_ratio": 0.188,
+        "line_wrap_retention_ratio": 1.191,
+        "self_valence_redup_spearman_r": 0.126,
+        "open_vocab_pos_domino_gain_bits": -0.156
+      }
+    },
+    {
+      "stream": "Cipher_Abjad_Plus_Transposition",
+      "standardized_distance_to_voynich": 4.526,
+      "pca_2d": [
+        1.757,
+        0.601
+      ],
+      "metrics": {
+        "char_h2_bits": 3.262,
+        "lag1_edge_excess_mi_bits": 0.0203,
+        "lag2_to_lag1_mi_ratio": 0.234,
+        "line_wrap_retention_ratio": 0.811,
+        "self_valence_redup_spearman_r": -0.263,
+        "open_vocab_pos_domino_gain_bits": -0.131
+      }
+    },
+    {
+      "stream": "Cipher_15c_Nomenclator_Plus_Nulls",
+      "standardized_distance_to_voynich": 5.173,
+      "pca_2d": [
+        2.573,
+        0.033
+      ],
+      "metrics": {
+        "char_h2_bits": 3.213,
+        "lag1_edge_excess_mi_bits": 0.022,
+        "lag2_to_lag1_mi_ratio": 0.094,
+        "line_wrap_retention_ratio": 1.38,
+        "self_valence_redup_spearman_r": -0.157,
+        "open_vocab_pos_domino_gain_bits": -0.263
+      }
+    }
+  ]
+}

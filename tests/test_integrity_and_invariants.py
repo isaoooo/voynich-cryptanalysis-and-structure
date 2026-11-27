@@ -150,8 +150,13 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 13):
+        for i in range(1, 17):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
+
+        r13 = json.loads((ROOT / "results/exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
+        self.assertLess(abs(r13["13A_line_break_reset_test"]["voynich_mid_paragraph_line_wrap_mi"]["excess_mi_bits"]), 0.01)
+        r14 = json.loads((ROOT / "results/exp14_scribes_bifolios_and_bimodality.json").read_text(encoding="utf-8"))
+        self.assertEqual(r14["14B_conjoint_bifolio_analysis"]["conjoint_bifolio_dialect_concordance"]["mixed_dialect_bifolios_count"], 0)
 
         for sub in ("src", "results", "tests"):
             for p in (ROOT / sub).glob("*"):

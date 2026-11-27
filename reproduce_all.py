@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v1.4.0)
-Executes all twelve verification experiments from scratch using only relative paths
+Master Reproducibility Runner (v1.5.0)
+Executes all sixteen verification experiments from scratch using only relative paths
 and writes machine-readable JSON outputs to `results/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs exp3–exp12 (~1–2 min) and reuses cached exp1–exp2 JSONs
+    python3 reproduce_all.py --fast-structural-only   # Runs exp3–exp16 (~2–4 min) and reuses cached exp1–exp2 JSONs
 """
 import argparse
 import json
@@ -27,6 +27,10 @@ from exp9_conditional_markov_and_currier_ab_decomposition import run_exp9
 from exp10_model_baselines_and_stratum_anomalies import run_exp10
 from exp11_scribe_hand_confounding_and_ab_robustness import run_exp11
 from exp12_block_markov_oov_and_stratum_models import run_exp12
+from exp13_line_break_reset_and_layout_constraints import run_exp13
+from exp14_davis_scribes_bifolios_and_ab_continuity import run_exp14
+from exp15_key_table_and_label_asymmetry_tests import run_exp15
+from exp16_structural_fingerprint_and_cipher_generators import run_exp16
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
 
@@ -36,13 +40,13 @@ def main():
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
-        help="Run structural experiments exp3–exp12 and reuse cached exp1–exp2 JSONs.",
+        help="Run structural experiments exp3–exp16 and reuse cached exp1–exp2 JSONs.",
     )
     args = parser.parse_args()
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.4.1)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.5.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -55,6 +59,10 @@ def main():
     r10 = run_exp10()
     r11 = run_exp11()
     r12 = run_exp12()
+    r13 = run_exp13()
+    r14 = run_exp14()
+    r15 = run_exp15()
+    r16 = run_exp16()
 
     if args.fast_structural_only:
         r1 = json.loads((ROOT / "results/exp1_official_naibbe.json").read_text(encoding="utf-8"))["results"]
@@ -64,7 +72,7 @@ def main():
         r2 = run_exp2()
 
     manifest = {
-        "version": "1.4.1",
+        "version": "1.5.0",
         "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -95,6 +103,13 @@ def main():
             "exp12_within_folio_lag2_cpt_p": r12["12A_within_folio_and_markov1_lag2_audit"]["within_folio_cpt_given_folio_and_Oi1_Ei1"]["empirical_perm_p"],
             "exp12_surrogate_pooled_excess_bits": r12["12A_within_folio_and_markov1_lag2_audit"]["per_folio_markov1_surrogate_corpus_check"]["surrogate_pooled_dialect_cpt"]["excess_bits"],
             "exp12_open_vocab_all_gain_bits": r12["12B_open_word_vocabulary_oov_evaluation"]["All_Heldout_Tokens"]["bits_per_word"]["gain_PosDomino_over_Char3g_bits_per_word"],
+            "exp13_line_wrap_mi_retention_pct": r13["13A_line_break_reset_test"]["voynich_wrap_retention_pct"],
+            "exp13_line_wrap_r_vs_l_p": r13["13A_line_break_reset_test"]["exhaustive_342_r_vs_l_across_line_wrap"]["fisher_p_a"],
+            "exp14_conjoint_bifolio_mean_cos": r14["14B_conjoint_bifolio_analysis"]["within_quire_same_dialect_cosine_similarity"]["non_adjacent_conjoint_same_bifolio"]["mean_cos"],
+            "exp14_ashman_d_bimodality": r14["14C_unsupervised_ab_bimodality_and_transitions"]["ashman_d_bimodality"],
+            "exp15_f57v_char_richness_p": r15["15A_outlier_key_inventory_and_periodicity"]["f57v_Ring_Stream_RC"]["char_type_richness_perm_p"],
+            "exp15_intrinsic_label_diversity_bits": r15["15B_label_vs_prose_perplexity_decomposition"]["decomposition_bits_per_symbol"]["residual_intrinsic_label_diversity_CleanL_minus_MatchedP"],
+            "exp16_closest_generator_stream": r16["ranked_by_proximity_to_voynich"][1]["stream"],
         },
     }
     (ROOT / "results/summary_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")

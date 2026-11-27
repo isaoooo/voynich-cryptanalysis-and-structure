@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
+  "version": "1.5.0",
   "mode": "fast_structural_cached_cryptanalysis",
-  "runtime_sec": 138.4,
+  "runtime_sec": 184.6,
   "headline_summary": {
     "exp1_greshko_pliny_cov_pct": 21.8,
     "exp1_greshko_dante_cov_pct": 33.9,
@@ -29,6 +29,13 @@
     "exp11_no_dy_no_qo_loqo_acc_pct": 86.2,
     "exp12_within_folio_lag2_cpt_p": 0.48701,
     "exp12_surrogate_pooled_excess_bits": 0.01253,
-    "exp12_open_vocab_all_gain_bits": 0.3943
+    "exp12_open_vocab_all_gain_bits": 0.3943,
+    "exp13_line_wrap_mi_retention_pct": -0.06,
+    "exp13_line_wrap_r_vs_l_p": 0.39924670433145004,
+    "exp14_conjoint_bifolio_mean_cos": 0.5004,
+    "exp14_ashman_d_bimodality": 4.323,
+    "exp15_f57v_char_richness_p": 0.0045,
+    "exp15_intrinsic_label_diversity_bits": 0.2977,
+    "exp16_closest_generator_stream": "Gen_LineReset_Domino_FST"
   }
 }
