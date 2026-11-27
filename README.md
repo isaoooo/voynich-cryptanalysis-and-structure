@@ -3,14 +3,15 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24582518.svg)](https://doi.org/10.5281/zenodo.24582518)
 [![CI](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml/badge.svg)](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Reproducible](https://img.shields.io/badge/Reproducible-16%20Experiments%20%2B%20Figures%20%2B%20Tests-brightgreen.svg)](reproduce_all.py)
+[![Reproducible](https://img.shields.io/badge/Reproducible-20%20Experiments%20%2B%204%20Figures%20%2B%20Tests-brightgreen.svg)](reproduce_all.py)
 
-This repository provides a self-contained, reproducible empirical test suite (`python3 reproduce_all.py`) and automated integrity/Markov-calibration tests (`python3 -m unittest discover -s tests -v`) investigating sixteen concrete questions on Yale Beinecke MS 408 (the Voynich Manuscript):
+This repository provides a self-contained, reproducible empirical test suite (`python3 reproduce_all.py`) and automated integrity/Markov-calibration tests (`python3 -m unittest discover -s tests -v`) investigating twenty concrete questions on Yale Beinecke MS 408 (the Voynich Manuscript):
 
 1. **Discriminative Keyless Recovery Benchmarks (`exp1`–`exp2`)**: Partial keyless lexical recovery on **Michael A. Greshko's (2025, *Cryptologia*) official Naibbe cipher**, **3-slot tonal syllable scripts**, and **Cappelli-style 15th-century Latin contractions** vs. shuffled-null equivalence on MS 408.
-2. **Folio-Clustered Regularities, Multi-Transcriber Robustness & Line-Break Reset (`exp3`–`exp6`, `exp13`)**: Within-folio word reduplication, exhaustive `342`-pair `-r` vs. `-l` contrasts, opposing single-stroke shifts across **four independent transcriptions (EVA, FSG, Currier)**, and **whether cross-word coupling survives mid-paragraph line wraps or resets completely at every line break (`exp13`)**.
-3. **Scribe-Hand (`Davis 2020`) & Conjoint Bifolio Codicology, Markov-1 Surrogates & Open-Word-Vocabulary `OOV` Models (`exp7`–`exp12`, `exp14`)**: Agnostic Nested LOFO/LOQO CV, Leave-One-Scribe-Out (`LOSO`) across Currier & Davis (2020) 5-scribe attributions, **conjoint parchment bifolio (`$Q, $B`) similarity**, unsupervised A/B bimodality, constructive Markov-1 surrogates, and open-word-vocabulary `OOV` evaluation.
+2. **Folio-Clustered Regularities, Multi-Transcriber Robustness & Dual-Scale Line Boundaries (`exp3`–`exp6`, `exp13`, `exp17`)**: Within-folio word reduplication, exhaustive `342`-pair `-r` vs. `-l` contrasts, opposing single-stroke shifts across **four independent transcriptions (EVA, FSG, Currier)**, **complete reset of orthographic `Ending -> Onset` coupling at mid-paragraph line wraps (`exp13`)**, and **survival of cross-line 1-edit stem/lexical priming (`exp17`)**.
+3. **Scribe-Hand (`Davis 2020`), Conjoint Bifolio Codicology, Lacunae & Within-Folio Markov Order (`exp7`–`exp12`, `exp14`, `exp20`)**: Agnostic Nested LOFO/LOQO CV, Leave-One-Scribe-Out (`LOSO`), **conjoint parchment bifolio (`$Q, $B`) similarity**, **within-quire leaf-lag flatness & physical lacunae (`exp20`)**, unsupervised A/B bimodality, constructive Markov-1 surrogates, and open-word-vocabulary `OOV` evaluation.
 4. **Key-Table Outlier Diagnostics & 6-Axis Comparative Structural Fingerprinting (`exp15`–`exp16`)**: Character-inventory richness/periodicity/acrostic tests on `f57v`, `f49v`, and `f66r`; controlled decomposition of `@L` vs. `@P` perplexity; and unified 6-axis fingerprinting against natural languages, **15th-century Italian diplomatic nomenclator+null ciphers**, **abjad+transposition**, **Rugg-style Cardan grilles**, and **line-resetting domino FSTs**.
+5. **High-Order Supra-Line Structure Breaking Memoryless Local FSTs (`exp17`–`exp20`)**: Intra-folio **paragraph coherence**, fixed-100-word-block **Katz/Church–Gale lexical burstiness** (refuting memoryless local FSTs and Rugg grilles even within a single scribe and quire), and **length-controlled boundary & 1-edit neighborhood anatomy of `4,773` hapax legomena**.
 
 ---
 
@@ -27,10 +28,10 @@ python3 -m unittest discover -s tests -v
 # Regenerate publication vector figures from results/*.json (< 0.1s, stdlib only)
 python3 src/generate_figures.py
 
-# Structural reproduction (exp3–exp16 + figures from scratch, ~2.5–4.5 min depending on CPU)
+# Structural reproduction (exp3–exp20 + figures from scratch, ~3–5 min depending on CPU)
 python3 reproduce_all.py --fast-structural-only
 
-# Full 16-experiment reproduction including blind cipher solvers (~10–14 min)
+# Full 20-experiment reproduction including blind cipher solvers (~11–15 min)
 python3 reproduce_all.py
 ```
 
@@ -114,6 +115,25 @@ python3 reproduce_all.py
 
 ---
 
+### 5. High-Order Lexical, Paragraph, Hapax & Leaf-Order Structure Beyond Local FSTs (`exp17`–`exp20`)
+
+While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary profile (`exp16`), testing higher-order lexical and codicological structure reveals four properties that **memoryless line-resetting FSTs and uncoupled Cardan grilles fail to reproduce**:
+
+- **Dual-Scale Line Boundary Separation — Stem Priming Survives Line Wraps (`src/exp17_cross_line_stem_and_lexical_priming.py`)**:
+  - Holding folio vocabulary, folio burstiness, and paragraph-initial `Line 1` fixed via **2,000x within-folio interior line-order permutations** (`n = 200,503` cross-line word pairs), adjacent paragraph lines (`Line k -> Line k+1`) exhibit highly significant local persistence of **exact word repeats** (`0.984%` vs. `0.844%` null, **`z = +6.36, p = 0.0005`**), **1-edit Levenshtein variants (`d = 1`, e.g. `qokedy/qokeedy`)** (`2.359%` vs. `1.996%`, **`z = +10.79, p = 0.0005`**; also elevated directly across slot-matched wrap pairs `w_{k,last} -> w_{k+1,0}`, `1.10%` vs. `0.74%`, `z = +2.67, p = 0.0050`), and **shared 4-char stems** (`3.908%` vs. `3.390%`, **`z = +10.95, p = 0.0005`**), decaying smoothly across `Lag 0 -> Lag 1 -> Lag 2 -> Lag 3 -> Lag 4+` within the same folio (whereas `Gen_LineReset_Domino_FST` scores `z = +0.06, -0.52, -1.39`). Thus, **surface orthographic `Ending -> Onset` coupling resets at every right margin (`exp13A`), whereas lexical/morphological stem selection carries across consecutive lines**.
+- **Intra-Folio Paragraph Coherence & Fixed-Block Lexical Burstiness (`src/exp18_paragraph_coherence_and_burstiness.py`)**:
+  - **Within-Folio Paragraph Clustering (`18A`)**: Across `155` multi-paragraph folios (`667` paragraphs), permuting words strictly within `(folio, is_line1, START/MID/END)` slots confirms significant within-paragraph clustering for both all words (`0.874%` same-paragraph vs. `0.618%` cross-paragraph on the same folio; slot-null `0.806%`, **`z = +7.05, p = 0.0005`**) and medium/rare words (`2 <= F <= 40`: `1.37x`, **`z = +4.02, p = 0.0010`**; note that in Quire 20's short starred paragraphs, high-frequency words cluster strongly [`z = +5.25`], while `2 <= F <= 40` rare words show a non-significant `1.29x` ratio [`z = +0.42, p = 0.342`]).
+  - **Natural-Language-Grade Document Burstiness (`18B`–`18C`)**: Sliced into exact `100`-word blocks (`zero` block-length variance), MS 408 exhibits strong Katz / Church–Gale burstiness—not only globally (`Fano = 1.100, z = +40.7`, conditional repeat boost `2.64x`), but **strictly inside Currier A (`Fano = 1.161, z = +22.2, boost = 1.68x`)**, **Currier B (`Fano = 1.085, z = +23.6, boost = 1.91x`)**, and **single-scribe Quire 20 (`Scribe 3`: `Fano = 1.090, z = +12.7, boost = 1.44x, p = 0.001`)**—matching Celsus Latin (`1.151`) and Dante Italian (`1.060`), whereas **`Gen_LineReset_Domino_FST` (`0.996, z = -0.60, boost = 0.98x`) and `Gen_Rugg_Cardan_Grille_Table` (`0.958, z = -3.09`) remain Poisson-flat (`~1.00`)**. Dispersion ranking (`18C`) separates folio-localized topical candidates (`ytedy, qokeody, chdy, qokedy` in B; `daiin, qoty, otaiin` in A) from evenly dispersed structural words (`lkar, qopchedy, otol, qotain` in B; `okol, ckhy, odaiin` in A).
+- **Anatomy & Domino Compliance of `4,773` Hapax Legomena (`src/exp19_hapax_legomena_anatomy.py`)**:
+  - **Length-Controlled Physical Boundary Concentration (`19A`)**: Compared against unsplit line-interior tokens (`10.55%` hapaxes; exact `len = 5`: `5.38%`), hapax rates jump sharply at **Paragraph-Start `Line 1, w_0`** (**`47.86%`**, within-folio diff `+34.12%`, Wilcoxon $p = 4.9\times 10^{-23}$; exact `len = 5`: **`28.23%`**), **Line-Final `w_last`** (**`22.62%`**, `+11.35%`, $p = 2.3\times 10^{-23}$; exact `len = 5`: **`16.75%`** despite *shorter* mean length `4.71` chars), and **Pre-Illustration `<->` Gaps** (**`19.18%`**, `+10.14%`, $p = 9.8\times 10^{-5}$; exact `len = 5`: **`17.97%`**), while returning to baseline immediately after `<->` (`12.43%`, $p = 0.294$).
+  - **Productive Variant Neighborhood & Grammar Obedience (`19B`–`19C`)**: Hapax words obey the exact same cross-word domino rules both as left triggers (`+0.1202`b, `-r vs -l -> a-` `+8.24%`, $p = 5.0\times 10^{-7}$) and right targets (`+0.1209`b, `+14.40%`, $p = 1.3\times 10^{-16}$), and **`46.3%`** of `len >= 4` hapaxes sit within **1 Levenshtein edit (`d = 1`) of a core frequent word (`freq >= 5`)**—far above length-matched Celsus Latin (`11.7%`), Dante Italian (`17.6%`), and an MS 408 Character-3-Gram null (`31.9%`).
+- **Lacunae Discontinuities, Centered Leaf-Lag Flatness & Absence of Page-Order Drift (`src/exp20_lacunae_jumps_and_sequential_drift.py`)**:
+  - Removing gathering-size Simpson's paradox via within-quire centering (`n = 829` non-conjoint pairs), **Same-Leaf (`recto/verso`: `+0.1774`)** and **Conjoint Same-Bifolio (`$B_1 = $B_2`: `+0.1651`)** pairs tower above a **completely flat non-conjoint leaf-distance curve** (`Lag 1 = +0.0044`, `Lag 2 = -0.0063`, `Lag 3 = -0.0361`, `Lag 4+ = +0.0133`; centered Spearman **`r = +0.043, p = 0.212`**). Strikingly, across Quire 20's missing innermost sheet (`f109–f110`), flanking pages **`f108v` and `f111r`** achieve **`cos = 0.9067`** (vs. Quire-20 intact cross-sheet neighbors `0.5126`) precisely because removing `B=7` brought the two conjoint halves of **physical bifolio `B=6`** face to face! Across homogeneous single-scribe runs (`Herbal-A Scribe 1`, `Balneo Q13 Scribe 2`, `Recipes Q20 Scribe 3`), monotonic leaf-order PC1 drift is null (`p = 0.172, 0.827, 0.889`).
+
+![Figure 4 — High-Order Structure Beyond Local FSTs](figures/fig4_exp17_20_high_order_structure.svg)
+
+---
+
 ## References & Attribution
 
 1. **Greshko, M. A.** (2025). The Naibbe cipher: a substitution cipher that encrypts Latin and Italian as Voynich Manuscript-like ciphertext. *Cryptologia*. https://doi.org/10.1080/01611194.2025.2566408 (See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
@@ -134,7 +154,7 @@ python3 reproduce_all.py
   title        = {{Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {1.5.3},
+  version      = {1.6.0},
   doi          = {10.5281/zenodo.24582518},
   url          = {https://doi.org/10.5281/zenodo.24582518}
 }

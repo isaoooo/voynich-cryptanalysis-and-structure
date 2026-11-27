@@ -1,0 +1,135 @@
+{
+  "19A_positional_and_gap_hapax_enrichment": {
+    "line_interior_unsplit_baseline": {
+      "n_tokens": 25172,
+      "global_hapax_pct": 10.55,
+      "mean_char_len": 4.975,
+      "exact_len5_hapax_pct": 5.38,
+      "exact_len6_hapax_pct": 10.78
+    },
+    "para_initial_line1_w0": {
+      "n_tokens": 723,
+      "global_hapax_pct": 47.86,
+      "mean_char_len": 6.357,
+      "exact_len5_hapax_pct": 28.23,
+      "exact_len6_hapax_pct": 43.67,
+      "n_paired_folios": 155,
+      "within_folio_diff_vs_interior_pct": 34.12,
+      "wilcoxon_p_vs_interior": 4.874476523327587e-23
+    },
+    "line_initial_cont_w0": {
+      "n_tokens": 3167,
+      "global_hapax_pct": 16.92,
+      "mean_char_len": 5.208,
+      "exact_len5_hapax_pct": 10.18,
+      "exact_len6_hapax_pct": 15.32,
+      "n_paired_folios": 206,
+      "within_folio_diff_vs_interior_pct": 6.41,
+      "wilcoxon_p_vs_interior": 1.069511007584624e-10
+    },
+    "line_final_w_last": {
+      "n_tokens": 3890,
+      "global_hapax_pct": 22.62,
+      "mean_char_len": 4.706,
+      "exact_len5_hapax_pct": 16.75,
+      "exact_len6_hapax_pct": 36.33,
+      "n_paired_folios": 206,
+      "within_folio_diff_vs_interior_pct": 11.35,
+      "wilcoxon_p_vs_interior": 2.254646213897852e-23
+    },
+    "pre_drawing_gap": {
+      "n_tokens": 735,
+      "global_hapax_pct": 19.18,
+      "mean_char_len": 4.278,
+      "exact_len5_hapax_pct": 17.97,
+      "exact_len6_hapax_pct": 26.14,
+      "n_paired_folios": 89,
+      "within_folio_diff_vs_interior_pct": 10.14,
+      "wilcoxon_p_vs_interior": 9.821668104883606e-05
+    },
+    "post_drawing_gap": {
+      "n_tokens": 563,
+      "global_hapax_pct": 12.43,
+      "mean_char_len": 4.837,
+      "exact_len5_hapax_pct": 3.92,
+      "exact_len6_hapax_pct": 20.0,
+      "n_paired_folios": 81,
+      "within_folio_diff_vs_interior_pct": 0.67,
+      "wilcoxon_p_vs_interior": 0.2935347157756424
+    }
+  },
+  "19B_hapax_domino_grammar_compliance": {
+    "Hapax_as_Left_Trigger_u_to_v": {
+      "n_pairs": 3821,
+      "excess_mi_bits": 0.12018,
+      "z_score": 43.87,
+      "perm_p": 0.001,
+      "r_to_a_pct": 11.58,
+      "l_to_a_pct": 3.33,
+      "r_minus_l_to_a_diff_pct": 8.24,
+      "fisher_p_r_vs_l_to_a": 4.97083636569711e-07
+    },
+    "Hapax_as_Right_Target_u_to_v": {
+      "n_pairs": 3821,
+      "excess_mi_bits": 0.12093,
+      "z_score": 43.78,
+      "perm_p": 0.001,
+      "r_to_a_pct": 17.33,
+      "l_to_a_pct": 2.94,
+      "r_minus_l_to_a_diff_pct": 14.4,
+      "fisher_p_r_vs_l_to_a": 1.3151035137447604e-16
+    },
+    "Core_FreqGe10_Matched_N_Control": {
+      "n_pairs": 3821,
+      "excess_mi_bits": 0.24309,
+      "z_score": 90.8,
+      "perm_p": 0.001,
+      "r_to_a_pct": 20.09,
+      "l_to_a_pct": 4.52,
+      "r_minus_l_to_a_diff_pct": 15.57,
+      "fisher_p_r_vs_l_to_a": 2.342471953726284e-19
+    }
+  },
+  "19C_comparative_hapax_and_lev1_neighborhood": {
+    "Voynich_MS408_Real_P": {
+      "n_tokens": 34826,
+      "n_types": 7015,
+      "n_hapax_types": 4773,
+      "hapax_pct_of_types": 68.04,
+      "hapax_pct_of_tokens": 13.71,
+      "pct_len4_hapax_within_lev1_of_core_ge5": 46.3,
+      "mean_hapax_char_len": 6.721,
+      "mean_core_ge5_char_len": 5.123
+    },
+    "Synthetic_MS408_Char3Gram_Null": {
+      "n_tokens": 34826,
+      "n_types": 7879,
+      "n_hapax_types": 5883,
+      "hapax_pct_of_types": 74.67,
+      "hapax_pct_of_tokens": 16.89,
+      "pct_len4_hapax_within_lev1_of_core_ge5": 31.94,
+      "mean_hapax_char_len": 7.859,
+      "mean_core_ge5_char_len": 4.944
+    },
+    "Natural_Latin_Celsus_MatchedN": {
+      "n_tokens": 34826,
+      "n_types": 7647,
+      "n_hapax_types": 4449,
+      "hapax_pct_of_types": 58.18,
+      "hapax_pct_of_tokens": 12.77,
+      "pct_len4_hapax_within_lev1_of_core_ge5": 11.73,
+      "mean_hapax_char_len": 8.32,
+      "mean_core_ge5_char_len": 6.196
+    },
+    "Natural_OldItalian_Dante_MatchedN": {
+      "n_tokens": 34826,
+      "n_types": 6224,
+      "n_hapax_types": 3785,
+      "hapax_pct_of_types": 60.81,
+      "hapax_pct_of_tokens": 10.87,
+      "pct_len4_hapax_within_lev1_of_core_ge5": 17.61,
+      "mean_hapax_char_len": 6.924,
+      "mean_core_ge5_char_len": 4.877
+    }
+  }
+}

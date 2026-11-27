@@ -151,7 +151,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 17):
+        for i in range(1, 21):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -183,17 +183,36 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         mant_adj = f"{p_adj:.2e}".split("e")[0]
         self.assertIn(mant_adj, readme)
 
-        # Verify all 3 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
+        # Verify all 4 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
         expected_svgs = [
             "figures/fig1_exp13_line_break_reset.svg",
             "figures/fig2_exp14_conjoint_bifolio_similarity.svg",
             "figures/fig3_exp16_structural_fingerprint_pca.svg",
+            "figures/fig4_exp17_20_high_order_structure.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
             svg_path = ROOT / rel_svg
             self.assertTrue(svg_path.is_file(), f"Missing {rel_svg}")
             ET.fromstring(svg_path.read_text(encoding="utf-8"))
+
+        # Verify exp17-exp20 invariants (FST negative controls at ~0 & non-rounded Wilcoxon p-values)
+        r17 = json.loads((ROOT / "results/exp17_cross_line_priming.json").read_text(encoding="utf-8"))
+        self.assertGreater(r17["Voynich_MS408_Real"]["within_folio_interior_adjacent_line_test"]["levenshtein_1_variant_d1"]["z_score"], 5.0)
+        self.assertLess(abs(r17["Controls"]["Gen_LineReset_Domino_FST"]["levenshtein_1_variant_d1"]["z_score"]), 2.0)
+
+        r18 = json.loads((ROOT / "results/exp18_paragraph_and_burstiness.json").read_text(encoding="utf-8"))
+        b18 = r18["18B_fixed_100word_block_burstiness_comparison"]
+        self.assertGreater(b18["Voynich_Quire20_SingleScribe3_Only"]["obs_mean_fano_dispersion"], 1.05)
+        self.assertLess(b18["Gen_LineReset_Domino_FST"]["obs_mean_fano_dispersion"], 1.02)
+
+        r19 = json.loads((ROOT / "results/exp19_hapax_anatomy.json").read_text(encoding="utf-8"))
+        p_para_hap = r19["19A_positional_and_gap_hapax_enrichment"]["para_initial_line1_w0"]["wilcoxon_p_vs_interior"]
+        self.assertGreater(p_para_hap, 0.0)
+        self.assertLess(p_para_hap, 1e-15)
+
+        r20 = json.loads((ROOT / "results/exp20_lacunae_and_drift.json").read_text(encoding="utf-8"))
+        self.assertIn("within_quire_centered_spearman_r", r20["20A_lacunae_and_leaf_lag_curve"]["non_conjoint_leaf_distance_spearman"])
 
         for sub in ("src", "results", "tests", "figures"):
             for p in (ROOT / sub).glob("*"):

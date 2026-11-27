@@ -1,6 +1,6 @@
 {
   "title": "Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)",
-  "version": "1.5.3",
+  "version": "1.6.0",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
@@ -15,8 +15,9 @@
     "Currier A and B",
     "scribe attribution",
     "codicology",
+    "burstiness",
     "computational linguistics",
     "MS 408"
   ],
-  "description": "Reproducible 16-experiment empirical verification suite and deterministic vector figure generator investigating (1) partial keyless lexical recovery on Greshko's (2025, Cryptologia) official Naibbe ciphertexts, 3-slot tonal syllable scripts, and medieval Latin contractions vs. shuffled-null equivalence on Voynich MS 408; (2) folio-clustered regularities across four independent transcriptions (EVA, Takahashi, Friedman/FSG, Currier) and complete mid-paragraph line-break reset of cross-word coupling; (3) Davis (2020) 5-scribe LOSO, conjoint parchment bifolio sheet similarity under 5,000x leaf-block permutation, within-folio Markov-1 surrogates, and open-vocabulary OOV models; and (4) key-table outlier diagnostics and 6-axis comparative structural fingerprinting."
+  "description": "Reproducible 20-experiment empirical verification suite and deterministic vector figure generator investigating (1) partial keyless lexical recovery on Greshko's (2025, Cryptologia) official Naibbe ciphertexts, 3-slot tonal syllable scripts, and medieval Latin contractions vs. shuffled-null equivalence on Voynich MS 408; (2) folio-clustered regularities across four independent transcriptions and mid-paragraph orthographic line-break reset vs. cross-line stem/variant priming; (3) Davis (2020) 5-scribe LOSO, conjoint parchment bifolio sheet similarity, lacunae/leaf-lag flatness, within-folio Markov-1 surrogates, and open-vocabulary OOV models; and (4) intra-folio paragraph coherence, fixed-block lexical burstiness (separating MS 408 from memoryless FSTs and Rugg grilles), hapax legomena boundary anatomy, key-table diagnostics, and 6-axis structural fingerprinting."
 }

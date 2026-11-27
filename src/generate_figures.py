@@ -2,13 +2,14 @@
 """
 Deterministic Publication-Grade Vector Figure Generator (`figures/*.svg`).
 
-Reads machine-readable JSON outputs in `results/` (`exp13`, `exp14`, `exp16`) and
-renders three self-contained SVG figures using only the Python standard library
+Reads machine-readable JSON outputs in `results/` (`exp13`, `exp14`, `exp16`, `exp17`–`exp20`) and
+renders four self-contained SVG figures using only the Python standard library
 (zero external plotting dependencies, light/dark-mode safe white canvas cards):
 
   1. `figures/fig1_exp13_line_break_reset.svg`
   2. `figures/fig2_exp14_conjoint_bifolio_similarity.svg`
   3. `figures/fig3_exp16_structural_fingerprint_pca.svg`
+  4. `figures/fig4_exp17_20_high_order_structure.svg`
 """
 from html import escape
 import json
@@ -431,16 +432,176 @@ def build_fig3_exp16(r16: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig4_exp17_20(r13: dict, r17: dict, r18: dict, r19: dict, r20: dict) -> str:
+    w, h = 920, 490
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 4: High-Order Lexical & Codicological Structure Beyond Memoryless Local FSTs (exp17–exp20)",
+    )
+    lines.append(
+        '  <text x="28" y="32" class="title">Fig. 4 — High-Order Structure Beyond Local FSTs: Stem Priming, Burstiness &amp; Hapaxes (exp17–20)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="50" class="note">Testing which supra-line properties survive line wraps, separate MS 408 from memoryless FSTs/grilles, generate hapaxes, and govern leaf order.</text>'
+    )
+
+    # ---------- Panel A (Top-Left): Cross-Line Stem Priming vs Orthographic Reset (exp17 vs exp13A) ----------
+    lines.append('  <rect x="24" y="62" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="84" class="subtitle">A. Cross-Line Memory z-Score (Line k → Line k+1, exp17)</text>')
+
+    vi = r17["Voynich_MS408_Real"]["within_folio_interior_adjacent_line_test"]
+    vf = r17["Controls"]["Gen_LineReset_Domino_FST"]
+    wrap_z = r13["13A_line_break_reset_test"]["voynich_mid_paragraph_line_wrap_mi"]["z_score"]
+
+    ax0 = 216.0
+    ascale = 14.5  # z from -2 to +11.5
+    lines.append(f'  <line x1="{ax0:.1f}" y1="96" x2="{ax0:.1f}" y2="226" stroke="#64748b" stroke-width="1.2"/>')
+    for zt in (0, 5, 10):
+        xz = ax0 + zt * ascale
+        if zt > 0:
+            lines.append(f'  <line x1="{xz:.1f}" y1="96" x2="{xz:.1f}" y2="226" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+        lines.append(f'  <text x="{xz:.1f}" y="240" text-anchor="middle" class="axis">z={zt}</text>')
+
+    rows_a = [
+        ("Orthographic Wrap", wrap_z, None, "#dc2626", f"z={wrap_z:+.2f} (Reset)"),
+        ("Exact Repeat (d=0)", vi["exact_word_repeat_d0"]["z_score"], vf["exact_word_repeat_d0"]["z_score"], "#2563eb", f"z=+{vi['exact_word_repeat_d0']['z_score']:.2f}"),
+        ("1-Edit Variant (d=1)", vi["levenshtein_1_variant_d1"]["z_score"], vf["levenshtein_1_variant_d1"]["z_score"], "#1d4ed8", f"z=+{vi['levenshtein_1_variant_d1']['z_score']:.2f}"),
+        ("Shared 4-Char Stem", vi["shared_4char_stem"]["z_score"], vf["shared_4char_stem"]["z_score"], "#1e40af", f"z=+{vi['shared_4char_stem']['z_score']:.2f}"),
+    ]
+    for idx, (lbl, zv, zfst, col, vtxt) in enumerate(rows_a):
+        yc = 112 + idx * 31
+        lines.append(f'  <text x="{ax0 - 28:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="fill:#1e293b;font-weight:500">{escape(lbl)}</text>')
+        bw = max(abs(zv) * ascale, 3.0)
+        bx = ax0 if zv >= 0 else ax0 - bw
+        lines.append(f'  <rect x="{bx:.1f}" y="{yc - 7}" width="{bw:.1f}" height="13" rx="3" fill="{col}"/>')
+        tx = (bx + bw + 5) if zv >= 0 else (ax0 + 6)
+        tcol = "#b91c1c" if idx == 0 else "#0f172a"
+        lines.append(f'  <text x="{tx:.1f}" y="{yc + 4}" class="val" style="font-size:10.2px;fill:{tcol}">{escape(vtxt)}</text>')
+        if zfst is not None:
+            xf = ax0 + zfst * ascale
+            lines.append(f'  <circle cx="{xf:.1f}" cy="{yc - 0.5:.1f}" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>')
+    lines.append('  <circle cx="262" cy="250" r="3.5" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>')
+    lines.append('  <text x="270" y="253" class="axis" style="font-size:9.8px">= LineReset Domino FST null (~0)</text>')
+
+    # ---------- Panel B (Top-Right): Fixed-100w-Block Burstiness Fano Factor (exp18B) ----------
+    lines.append('  <rect x="468" y="62" width="428" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="84" class="subtitle">B. 100-Word Block Lexical Burstiness (Fano Factor, exp18B)</text>')
+
+    bt = r18["18B_fixed_100word_block_burstiness_comparison"]
+    bx0 = 636.0
+    # Map Fano [0.92 .. 1.22] -> [636 .. 846]
+    def map_fano(fv: float) -> float:
+        return bx0 + (fv - 0.92) / 0.30 * 210.0
+
+    x_null = map_fano(1.00)
+    lines.append(f'  <line x1="{x_null:.1f}" y1="96" x2="{x_null:.1f}" y2="226" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>')
+    lines.append(f'  <text x="{x_null:.1f}" y="241" text-anchor="middle" class="axis" style="fill:#b91c1c;font-weight:600">1.00 (Memoryless)</text>')
+    for ft in (1.10, 1.20):
+        xf = map_fano(ft)
+        lines.append(f'  <line x1="{xf:.1f}" y1="96" x2="{xf:.1f}" y2="226" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+        lines.append(f'  <text x="{xf:.1f}" y="241" text-anchor="middle" class="axis">{ft:.2f}</text>')
+
+    rows_b = [
+        ("MS 408 Currier A Only", bt["Voynich_Currier_A_Only"]["obs_mean_fano_dispersion"], "#1d4ed8"),
+        ("Celsus Latin", bt["Natural_Latin_Celsus"]["obs_mean_fano_dispersion"], "#0f766e"),
+        ("MS 408 Single Scribe (Q20)", bt["Voynich_Quire20_SingleScribe3_Only"]["obs_mean_fano_dispersion"], "#2563eb"),
+        ("MS 408 Currier B Only", bt["Voynich_Currier_B_Only"]["obs_mean_fano_dispersion"], "#3b82f6"),
+        ("LineReset Domino FST*", bt["Gen_LineReset_Domino_FST"]["obs_mean_fano_dispersion"], "#94a3b8"),
+        ("Rugg Cardan Grille*", bt["Gen_Rugg_Cardan_Grille_Table"]["obs_mean_fano_dispersion"], "#cbd5e1"),
+    ]
+    for idx, (lbl, fv, col) in enumerate(rows_b):
+        yc = 107 + idx * 21
+        lines.append(f'  <text x="{bx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">{escape(lbl)}</text>')
+        xf = map_fano(fv)
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5.5:.1f}" width="{max(xf - bx0, 3.0):.1f}" height="11" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{xf + 5:.1f}" y="{yc + 4}" class="val" style="font-size:10px">{fv:.3f}</text>')
+
+    # ---------- Panel C (Bottom-Left): Hapax Slot Enrichment + Exact len=5 Control (exp19A) ----------
+    lines.append('  <rect x="24" y="270" width="430" height="186" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="292" class="subtitle">C. Hapax Legomena Rate by Layout Slot (exp19A)</text>')
+
+    s19 = r19["19A_positional_and_gap_hapax_enrichment"]
+    cx0 = 166.0
+    cscale = 3.25  # 0% to 50% -> 162.5px
+    for ct in (0, 20, 40):
+        xc = cx0 + ct * cscale
+        lines.append(f'  <line x1="{xc:.1f}" y1="304" x2="{xc:.1f}" y2="424" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+        lines.append(f'  <text x="{xc:.1f}" y="438" text-anchor="middle" class="axis">{ct}%</text>')
+
+    rows_c = [
+        ("Para-Start (L1, w0)", s19["para_initial_line1_w0"], "#b91c1c"),
+        ("Line-Final (w_last)", s19["line_final_w_last"], "#d97706"),
+        ("Pre-Drawing (<->)", s19["pre_drawing_gap"], "#ea580c"),
+        ("Line-Start (L2+, w0)", s19["line_initial_cont_w0"], "#2563eb"),
+        ("Interior Unsplit", s19["line_interior_unsplit_baseline"], "#64748b"),
+    ]
+    for idx, (lbl, d, col) in enumerate(rows_c):
+        yc = 315 + idx * 23
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.5px">{escape(lbl)}</text>')
+        bw = d["global_hapax_pct"] * cscale
+        bw5 = d["exact_len5_hapax_pct"] * cscale
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6:.1f}" width="{bw:.1f}" height="7" rx="2" fill="{col}"/>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc + 2:.1f}" width="{bw5:.1f}" height="5" rx="1.5" fill="#0ea5e9"/>')
+        lines.append(
+            f'  <text x="{cx0 + max(bw, bw5) + 5:.1f}" y="{yc + 4}" class="axis" style="font-size:9.8px;fill:#0f172a;font-weight:600">{d["global_hapax_pct"]:.1f}% (len5: {d["exact_len5_hapax_pct"]:.1f}%)</text>'
+        )
+    lines.append('  <text x="38" y="450" class="axis" style="font-size:9.6px">Top bar = all lengths; cyan sub-bar = exact 5-char words (zero length bias).</text>')
+
+    # ---------- Panel D (Bottom-Right): Within-Quire Centered Leaf-Lag Curve (exp20A) ----------
+    lines.append('  <rect x="468" y="270" width="428" height="186" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="292" class="subtitle">D. Same-Scribe Centered Similarity vs. Leaf Lag (exp20A)</text>')
+
+    c20 = r20["20A_lacunae_and_leaf_lag_curve"]["intra_quire_same_dialect_same_scribe_similarity_curve"]
+    sp20 = r20["20A_lacunae_and_leaf_lag_curve"]["non_conjoint_leaf_distance_spearman"]
+    dx0 = 670.0
+    dscale = 760.0  # -0.04 to +0.18 -> px
+    lines.append(f'  <line x1="{dx0:.1f}" y1="304" x2="{dx0:.1f}" y2="420" stroke="#64748b" stroke-width="1.2"/>')
+    lines.append(f'  <text x="{dx0:.1f}" y="434" text-anchor="middle" class="axis">0.00 (Quire Non-Conjoint Mean)</text>')
+
+    rows_d = [
+        ("Same Leaf (recto/verso)", c20["delta0_same_leaf_recto_verso"]["within_quire_centered_diff"], "#1d4ed8"),
+        ("Conjoint Bifolio ($B1=$B2)", c20["conjoint_same_bifolio_skin"]["within_quire_centered_diff"], "#0284c7"),
+        ("Diff. Skin: Leaf Lag 1", c20["non_conjoint_leaf_lag_1"]["within_quire_centered_diff"], "#94a3b8"),
+        ("Diff. Skin: Leaf Lag 2", c20["non_conjoint_leaf_lag_2"]["within_quire_centered_diff"], "#94a3b8"),
+        ("Diff. Skin: Leaf Lag 3", c20["non_conjoint_leaf_lag_3"]["within_quire_centered_diff"], "#94a3b8"),
+        ("Diff. Skin: Leaf Lag 4+", c20["non_conjoint_leaf_lag_4plus"]["within_quire_centered_diff"], "#94a3b8"),
+    ]
+    for idx, (lbl, dv, col) in enumerate(rows_d):
+        yc = 313 + idx * 18.5
+        lines.append(f'  <text x="{dx0 - 34:.1f}" y="{yc + 3.5:.1f}" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.2px">{escape(lbl)}</text>')
+        bw = max(abs(dv) * dscale, 2.5)
+        bx = dx0 if dv >= 0 else dx0 - bw
+        lines.append(f'  <rect x="{bx:.1f}" y="{yc - 5:.1f}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        tx = (bx + bw + 5) if dv >= 0 else (dx0 + 5)
+        lines.append(f'  <text x="{tx:.1f}" y="{yc + 3.5:.1f}" class="val" style="font-size:9.8px">{dv:+.3f}</text>')
+
+    lines.append(
+        f'  <text x="482" y="450" class="axis" style="font-size:9.6px">Non-conjoint lag trend: r = {sp20["within_quire_centered_spearman_r"]:+.3f} (p = {sp20["within_quire_centered_p_value"]:.2f}, flat); f108v–f111r B=6 = 0.907.</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="476" class="note">Summary: MS 408 combines per-line orthographic reset with cross-line stem priming, natural-language topic burstiness, boundary hapaxes, and sheet-level production.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
     r14 = json.loads((RESULTS_DIR / "exp14_scribes_bifolios_and_bimodality.json").read_text(encoding="utf-8"))
     r16 = json.loads((RESULTS_DIR / "exp16_structural_fingerprints.json").read_text(encoding="utf-8"))
+    r17 = json.loads((RESULTS_DIR / "exp17_cross_line_priming.json").read_text(encoding="utf-8"))
+    r18 = json.loads((RESULTS_DIR / "exp18_paragraph_and_burstiness.json").read_text(encoding="utf-8"))
+    r19 = json.loads((RESULTS_DIR / "exp19_hapax_anatomy.json").read_text(encoding="utf-8"))
+    r20 = json.loads((RESULTS_DIR / "exp20_lacunae_and_drift.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
         (FIGURES_DIR / "fig2_exp14_conjoint_bifolio_similarity.svg", build_fig2_exp14(r14)),
         (FIGURES_DIR / "fig3_exp16_structural_fingerprint_pca.svg", build_fig3_exp16(r16)),
+        (FIGURES_DIR / "fig4_exp17_20_high_order_structure.svg", build_fig4_exp17_20(r13, r17, r18, r19, r20)),
     ]
     written = []
     for path, content in outputs:

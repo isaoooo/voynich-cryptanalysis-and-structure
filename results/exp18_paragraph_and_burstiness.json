@@ -1,0 +1,461 @@
+{
+  "18A_within_folio_paragraph_coherence": {
+    "All_MultiParagraph_Folios": {
+      "n_multi_para_folios": 155,
+      "n_paragraphs": 667,
+      "n_same_para_word_pairs": 1108603,
+      "n_diff_para_same_folio_word_pairs": 3765022,
+      "all_words_cooccurrence": {
+        "same_para_pct": 0.8736,
+        "diff_para_same_folio_pct": 0.618,
+        "slot_stratified_null_same_para_pct": 0.8063,
+        "excess_same_para_pct": 0.0673,
+        "ratio_same_over_diff_para": 1.414,
+        "z_score": 7.05,
+        "perm_p": 0.0005
+      },
+      "rare_medium_words_2_to_40_cooccurrence": {
+        "same_para_pct": 0.0493,
+        "diff_para_same_folio_pct": 0.0359,
+        "slot_stratified_null_same_para_pct": 0.0415,
+        "excess_same_para_pct": 0.0078,
+        "ratio_same_over_diff_para": 1.373,
+        "z_score": 4.02,
+        "perm_p": 0.001
+      }
+    },
+    "Quire20_Starred_Recipes_Only": {
+      "n_multi_para_folios": 23,
+      "n_paragraphs": 285,
+      "n_same_para_word_pairs": 354843,
+      "n_diff_para_same_folio_word_pairs": 2240113,
+      "all_words_cooccurrence": {
+        "same_para_pct": 0.7119,
+        "diff_para_same_folio_pct": 0.4875,
+        "slot_stratified_null_same_para_pct": 0.6156,
+        "excess_same_para_pct": 0.0963,
+        "ratio_same_over_diff_para": 1.46,
+        "z_score": 5.25,
+        "perm_p": 0.0005
+      },
+      "rare_medium_words_2_to_40_cooccurrence": {
+        "same_para_pct": 0.0437,
+        "diff_para_same_folio_pct": 0.0339,
+        "slot_stratified_null_same_para_pct": 0.042,
+        "excess_same_para_pct": 0.0017,
+        "ratio_same_over_diff_para": 1.289,
+        "z_score": 0.42,
+        "perm_p": 0.34233
+      }
+    }
+  },
+  "18B_fixed_100word_block_burstiness_comparison": {
+    "Voynich_MS408_All_P": {
+      "n_100w_blocks": 348,
+      "n_evaluated_word_types": 802,
+      "obs_mean_fano_dispersion": 1.0999,
+      "shuffled_null_fano": 0.9996,
+      "fano_z_score": 40.69,
+      "fano_perm_p": 0.001,
+      "obs_church_gale_p_ge2_given_ge1_pct": 8.45,
+      "null_church_gale_p_ge2_given_ge1_pct": 3.2,
+      "church_gale_repeat_boost_ratio": 2.639
+    },
+    "Voynich_Currier_A_Only": {
+      "n_100w_blocks": 112,
+      "n_evaluated_word_types": 322,
+      "obs_mean_fano_dispersion": 1.1606,
+      "shuffled_null_fano": 0.9987,
+      "fano_z_score": 22.16,
+      "fano_perm_p": 0.001,
+      "obs_church_gale_p_ge2_given_ge1_pct": 15.26,
+      "null_church_gale_p_ge2_given_ge1_pct": 9.08,
+      "church_gale_repeat_boost_ratio": 1.68
+    },
+    "Voynich_Currier_B_Only": {
+      "n_100w_blocks": 230,
+      "n_evaluated_word_types": 551,
+      "obs_mean_fano_dispersion": 1.0853,
+      "shuffled_null_fano": 0.9996,
+      "fano_z_score": 23.64,
+      "fano_perm_p": 0.001,
+      "obs_church_gale_p_ge2_given_ge1_pct": 9.53,
+      "null_church_gale_p_ge2_given_ge1_pct": 4.99,
+      "church_gale_repeat_boost_ratio": 1.908
+    },
+    "Voynich_Quire20_SingleScribe3_Only": {
+      "n_100w_blocks": 108,
+      "n_evaluated_word_types": 319,
+      "obs_mean_fano_dispersion": 1.09,
+      "shuffled_null_fano": 0.9987,
+      "fano_z_score": 12.66,
+      "fano_perm_p": 0.001,
+      "obs_church_gale_p_ge2_given_ge1_pct": 13.69,
+      "null_church_gale_p_ge2_given_ge1_pct": 9.54,
+      "church_gale_repeat_boost_ratio": 1.435
+    },
+    "Natural_Latin_Celsus": {
+      "n_100w_blocks": 164,
+      "n_evaluated_word_types": 539,
+      "obs_mean_fano_dispersion": 1.1505,
+      "shuffled_null_fano": 0.9993,
+      "fano_z_score": 33.12,
+      "fano_perm_p": 0.001,
+      "obs_church_gale_p_ge2_given_ge1_pct": 11.23,
+      "null_church_gale_p_ge2_given_ge1_pct": 5.28,
+      "church_gale_repeat_boost_ratio": 2.125
+    },
+    "Natural_OldItalian_Dante": {
+      "n_100w_blocks": 164,
+      "n_evaluated_word_types": 431,
+      "obs_mean_fano_dispersion": 1.0602,
+      "shuffled_null_fano": 0.9997,
+      "fano_z_score": 12.16,
+      "fano_perm_p": 0.001,
+      "obs_church_gale_p_ge2_given_ge1_pct": 8.73,
+      "null_church_gale_p_ge2_given_ge1_pct": 6.08,
+      "church_gale_repeat_boost_ratio": 1.435
+    },
+    "Natural_Chinese_Pinyin_Bencao": {
+      "n_100w_blocks": 164,
+      "n_evaluated_word_types": 413,
+      "obs_mean_fano_dispersion": 1.2902,
+      "shuffled_null_fano": 0.9988,
+      "fano_z_score": 58.46,
+      "fano_perm_p": 0.001,
+      "obs_church_gale_p_ge2_given_ge1_pct": 15.45,
+      "null_church_gale_p_ge2_given_ge1_pct": 8.04,
+      "church_gale_repeat_boost_ratio": 1.923
+    },
+    "Gen_LineReset_Domino_FST": {
+      "n_100w_blocks": 162,
+      "n_evaluated_word_types": 506,
+      "obs_mean_fano_dispersion": 0.9956,
+      "shuffled_null_fano": 0.9986,
+      "fano_z_score": -0.6,
+      "fano_perm_p": 0.73526,
+      "obs_church_gale_p_ge2_given_ge1_pct": 8.5,
+      "null_church_gale_p_ge2_given_ge1_pct": 8.69,
+      "church_gale_repeat_boost_ratio": 0.978
+    },
+    "Gen_Rugg_Cardan_Grille_Table": {
+      "n_100w_blocks": 162,
+      "n_evaluated_word_types": 72,
+      "obs_mean_fano_dispersion": 0.9577,
+      "shuffled_null_fano": 0.9968,
+      "fano_z_score": -3.09,
+      "fano_perm_p": 0.999,
+      "obs_church_gale_p_ge2_given_ge1_pct": 14.66,
+      "null_church_gale_p_ge2_given_ge1_pct": 15.93,
+      "church_gale_repeat_boost_ratio": 0.92
+    }
+  },
+  "18C_unsupervised_function_vs_content_separation": {
+    "Currier_A": {
+      "n_folios": 114,
+      "n_words_freq_ge_12": 141,
+      "pct_words_significantly_bursty_p005": 34.0,
+      "top8_hyper_bursty_content_candidates": [
+        {
+          "word": "daiin",
+          "dialect_freq": 499,
+          "n_folios_present": 109,
+          "peak_folio": "f89r2",
+          "peak_folio_count": 18,
+          "dispersion_over_null_ratio": 2.694,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "qoty",
+          "dialect_freq": 29,
+          "n_folios_present": 22,
+          "peak_folio": "f28v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.559,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "otaiin",
+          "dialect_freq": 31,
+          "n_folios_present": 23,
+          "peak_folio": "f36v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.438,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "dchy",
+          "dialect_freq": 24,
+          "n_folios_present": 19,
+          "peak_folio": "f27v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.245,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "cthy",
+          "dialect_freq": 94,
+          "n_folios_present": 49,
+          "peak_folio": "f15r",
+          "peak_folio_count": 5,
+          "dispersion_over_null_ratio": 2.185,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "chaiin",
+          "dialect_freq": 38,
+          "n_folios_present": 27,
+          "peak_folio": "f35r",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 2.145,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "qotol",
+          "dialect_freq": 22,
+          "n_folios_present": 15,
+          "peak_folio": "f19v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.137,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "choty",
+          "dialect_freq": 24,
+          "n_folios_present": 19,
+          "peak_folio": "f21v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.08,
+          "burst_perm_p": 0.002
+        }
+      ],
+      "top8_evenly_dispersed_function_candidates": [
+        {
+          "word": "okol",
+          "dialect_freq": 40,
+          "n_folios_present": 29,
+          "peak_folio": "f89v1",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 0.818,
+          "burst_perm_p": 0.8723
+        },
+        {
+          "word": "ckhy",
+          "dialect_freq": 27,
+          "n_folios_present": 25,
+          "peak_folio": "f24r",
+          "peak_folio_count": 2,
+          "dispersion_over_null_ratio": 0.821,
+          "burst_perm_p": 0.8463
+        },
+        {
+          "word": "qokeey",
+          "dialect_freq": 40,
+          "n_folios_present": 24,
+          "peak_folio": "f58v",
+          "peak_folio_count": 6,
+          "dispersion_over_null_ratio": 0.832,
+          "burst_perm_p": 0.8204
+        },
+        {
+          "word": "okeey",
+          "dialect_freq": 32,
+          "n_folios_present": 17,
+          "peak_folio": "f99r",
+          "peak_folio_count": 5,
+          "dispersion_over_null_ratio": 0.835,
+          "burst_perm_p": 0.8104
+        },
+        {
+          "word": "odaiin",
+          "dialect_freq": 29,
+          "n_folios_present": 25,
+          "peak_folio": "f17v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 0.882,
+          "burst_perm_p": 0.6946
+        },
+        {
+          "word": "kol",
+          "dialect_freq": 28,
+          "n_folios_present": 25,
+          "peak_folio": "f21r",
+          "peak_folio_count": 2,
+          "dispersion_over_null_ratio": 0.924,
+          "burst_perm_p": 0.5968
+        },
+        {
+          "word": "char",
+          "dialect_freq": 33,
+          "n_folios_present": 25,
+          "peak_folio": "f58r",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 0.931,
+          "burst_perm_p": 0.6208
+        },
+        {
+          "word": "dair",
+          "dialect_freq": 46,
+          "n_folios_present": 36,
+          "peak_folio": "f89v2",
+          "peak_folio_count": 5,
+          "dispersion_over_null_ratio": 0.931,
+          "burst_perm_p": 0.6307
+        }
+      ]
+    },
+    "Currier_B": {
+      "n_folios": 82,
+      "n_words_freq_ge_12": 261,
+      "pct_words_significantly_bursty_p005": 21.8,
+      "top8_hyper_bursty_content_candidates": [
+        {
+          "word": "ytedy",
+          "dialect_freq": 23,
+          "n_folios_present": 15,
+          "peak_folio": "f26r",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 6.235,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "qokeody",
+          "dialect_freq": 14,
+          "n_folios_present": 9,
+          "peak_folio": "f66r",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 6.083,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "chdy",
+          "dialect_freq": 128,
+          "n_folios_present": 52,
+          "peak_folio": "f108r",
+          "peak_folio_count": 7,
+          "dispersion_over_null_ratio": 4.275,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "otchy",
+          "dialect_freq": 12,
+          "n_folios_present": 8,
+          "peak_folio": "f94v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 4.231,
+          "burst_perm_p": 0.01
+        },
+        {
+          "word": "qokedy",
+          "dialect_freq": 273,
+          "n_folios_present": 61,
+          "peak_folio": "f77v",
+          "peak_folio_count": 17,
+          "dispersion_over_null_ratio": 4.088,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "kar",
+          "dialect_freq": 50,
+          "n_folios_present": 36,
+          "peak_folio": "f50r",
+          "peak_folio_count": 5,
+          "dispersion_over_null_ratio": 3.698,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "okar",
+          "dialect_freq": 108,
+          "n_folios_present": 46,
+          "peak_folio": "f104r",
+          "peak_folio_count": 9,
+          "dispersion_over_null_ratio": 3.559,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "kchdy",
+          "dialect_freq": 19,
+          "n_folios_present": 15,
+          "peak_folio": "f84v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 3.528,
+          "burst_perm_p": 0.002
+        }
+      ],
+      "top8_evenly_dispersed_function_candidates": [
+        {
+          "word": "lkar",
+          "dialect_freq": 31,
+          "n_folios_present": 21,
+          "peak_folio": "f107v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 0.314,
+          "burst_perm_p": 0.996
+        },
+        {
+          "word": "qopchedy",
+          "dialect_freq": 31,
+          "n_folios_present": 21,
+          "peak_folio": "f104r",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 0.425,
+          "burst_perm_p": 0.988
+        },
+        {
+          "word": "chal",
+          "dialect_freq": 31,
+          "n_folios_present": 18,
+          "peak_folio": "f113r",
+          "peak_folio_count": 5,
+          "dispersion_over_null_ratio": 0.427,
+          "burst_perm_p": 0.982
+        },
+        {
+          "word": "otol",
+          "dialect_freq": 26,
+          "n_folios_present": 20,
+          "peak_folio": "f114v",
+          "peak_folio_count": 2,
+          "dispersion_over_null_ratio": 0.473,
+          "burst_perm_p": 0.9481
+        },
+        {
+          "word": "qotain",
+          "dialect_freq": 58,
+          "n_folios_present": 28,
+          "peak_folio": "f104v",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 0.511,
+          "burst_perm_p": 0.992
+        },
+        {
+          "word": "qoteey",
+          "dialect_freq": 32,
+          "n_folios_present": 22,
+          "peak_folio": "f115v",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 0.54,
+          "burst_perm_p": 0.9281
+        },
+        {
+          "word": "lor",
+          "dialect_freq": 34,
+          "n_folios_present": 24,
+          "peak_folio": "f115v",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 0.544,
+          "burst_perm_p": 0.9481
+        },
+        {
+          "word": "opchedy",
+          "dialect_freq": 49,
+          "n_folios_present": 35,
+          "peak_folio": "f103r",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 0.549,
+          "burst_perm_p": 0.982
+        }
+      ]
+    }
+  }
+}

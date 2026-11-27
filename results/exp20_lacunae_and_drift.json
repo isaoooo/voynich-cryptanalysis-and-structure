@@ -1,0 +1,246 @@
+{
+  "20A_lacunae_and_leaf_lag_curve": {
+    "all_prose_lacuna_transitions": [
+      {
+        "before_folio": "f11v",
+        "after_folio": "f13r",
+        "missing_leaves_est": 1,
+        "same_quire": true,
+        "same_dialect": true,
+        "same_scribe": true,
+        "conjoint_same_bifolio": false,
+        "bifolio_transition": "3->4",
+        "quire_transition": "B->B",
+        "dialect_transition": "A->A",
+        "cosine_sim": 0.5328,
+        "same_quire_intact_adj_mean_cos": 0.3571,
+        "same_quire_intact_adj_n": 5
+      },
+      {
+        "before_folio": "f58v",
+        "after_folio": "f65v",
+        "missing_leaves_est": 6,
+        "same_quire": true,
+        "same_dialect": false,
+        "same_scribe": true,
+        "conjoint_same_bifolio": true,
+        "bifolio_transition": "2->2",
+        "quire_transition": "H->H",
+        "dialect_transition": "A->?",
+        "cosine_sim": -0.1382
+      },
+      {
+        "before_folio": "f70r2",
+        "after_folio": "f75r",
+        "missing_leaves_est": 4,
+        "same_quire": false,
+        "same_dialect": false,
+        "same_scribe": false,
+        "conjoint_same_bifolio": false,
+        "bifolio_transition": "1->1",
+        "quire_transition": "J->M",
+        "dialect_transition": "?->B",
+        "cosine_sim": -0.1654
+      },
+      {
+        "before_folio": "f90v1",
+        "after_folio": "f93r",
+        "missing_leaves_est": 2,
+        "same_quire": false,
+        "same_dialect": true,
+        "same_scribe": true,
+        "conjoint_same_bifolio": false,
+        "bifolio_transition": "1->1",
+        "quire_transition": "O->Q",
+        "dialect_transition": "A->A",
+        "cosine_sim": 0.4058
+      },
+      {
+        "before_folio": "f96v",
+        "after_folio": "f99r",
+        "missing_leaves_est": 2,
+        "same_quire": false,
+        "same_dialect": true,
+        "same_scribe": true,
+        "conjoint_same_bifolio": false,
+        "bifolio_transition": "1->1",
+        "quire_transition": "Q->S",
+        "dialect_transition": "A->A",
+        "cosine_sim": 0.076
+      },
+      {
+        "before_folio": "f108v",
+        "after_folio": "f111r",
+        "missing_leaves_est": 2,
+        "same_quire": true,
+        "same_dialect": true,
+        "same_scribe": true,
+        "conjoint_same_bifolio": true,
+        "bifolio_transition": "6->6",
+        "quire_transition": "T->T",
+        "dialect_transition": "B->B",
+        "cosine_sim": 0.9067,
+        "same_quire_intact_adj_mean_cos": 0.5126,
+        "same_quire_intact_adj_n": 9
+      }
+    ],
+    "strict_intra_quire_same_scribe_lacunae": [
+      {
+        "before_folio": "f11v",
+        "after_folio": "f13r",
+        "missing_leaves_est": 1,
+        "same_quire": true,
+        "same_dialect": true,
+        "same_scribe": true,
+        "conjoint_same_bifolio": false,
+        "bifolio_transition": "3->4",
+        "quire_transition": "B->B",
+        "dialect_transition": "A->A",
+        "cosine_sim": 0.5328,
+        "same_quire_intact_adj_mean_cos": 0.3571,
+        "same_quire_intact_adj_n": 5
+      },
+      {
+        "before_folio": "f108v",
+        "after_folio": "f111r",
+        "missing_leaves_est": 2,
+        "same_quire": true,
+        "same_dialect": true,
+        "same_scribe": true,
+        "conjoint_same_bifolio": true,
+        "bifolio_transition": "6->6",
+        "quire_transition": "T->T",
+        "dialect_transition": "B->B",
+        "cosine_sim": 0.9067,
+        "same_quire_intact_adj_mean_cos": 0.5126,
+        "same_quire_intact_adj_n": 9
+      }
+    ],
+    "intra_quire_same_dialect_same_scribe_similarity_curve": {
+      "delta0_same_leaf_recto_verso": {
+        "n_pairs": 90,
+        "mean_cos": 0.4847,
+        "within_quire_centered_diff": 0.1774
+      },
+      "non_conjoint_leaf_lag_1": {
+        "n_pairs": 199,
+        "mean_cos": 0.3552,
+        "within_quire_centered_diff": 0.0044
+      },
+      "non_conjoint_leaf_lag_2": {
+        "n_pairs": 200,
+        "mean_cos": 0.3129,
+        "within_quire_centered_diff": -0.0063
+      },
+      "non_conjoint_leaf_lag_3": {
+        "n_pairs": 108,
+        "mean_cos": 0.3026,
+        "within_quire_centered_diff": -0.0361
+      },
+      "non_conjoint_leaf_lag_4plus": {
+        "n_pairs": 322,
+        "mean_cos": 0.4291,
+        "within_quire_centered_diff": 0.0133
+      },
+      "conjoint_same_bifolio_skin": {
+        "n_pairs": 160,
+        "mean_cos": 0.4813,
+        "within_quire_centered_diff": 0.1651
+      }
+    },
+    "non_conjoint_leaf_distance_spearman": {
+      "n_pairs": 829,
+      "within_quire_centered_spearman_r": 0.0434,
+      "within_quire_centered_p_value": 0.21154608707399714,
+      "pooled_uncentered_spearman_r_simpson_confounded": 0.1813,
+      "pooled_uncentered_p_value": 1.4681702630918455e-07
+    },
+    "recto_to_verso_vs_verso_to_next_recto": {
+      "recto_to_verso_same_leaf_n": 90,
+      "recto_to_verso_mean_cos": 0.4847,
+      "verso_to_next_recto_diff_skin_n": 46,
+      "verso_to_next_recto_mean_cos": 0.4009,
+      "mannwhitney_p_rv_gt_vnr": 0.026829629880694792
+    }
+  },
+  "20B_within_section_sequential_drift": {
+    "Herbal_A_Scribe1_f1_to_f56": {
+      "n_folios": 86,
+      "n_leaves": 43,
+      "first_half_mean_pc1": -4.392,
+      "second_half_mean_pc1": -3.809,
+      "folio_pc1_vs_page_order": {
+        "spearman_r": 0.1726,
+        "two_sided_perm_p": 0.116
+      },
+      "leaf_bundled_pc1_vs_leaf_order": {
+        "spearman_r": 0.2135,
+        "two_sided_perm_p": 0.172
+      },
+      "edy_pct_vs_page_order": {
+        "spearman_r": 0.208,
+        "two_sided_perm_p": 0.0512
+      },
+      "qo_pct_vs_page_order": {
+        "spearman_r": 0.1698,
+        "two_sided_perm_p": 0.1218
+      },
+      "mean_word_len_vs_page_order": {
+        "spearman_r": 0.0764,
+        "two_sided_perm_p": 0.4795
+      }
+    },
+    "Balneo_Q13_Scribe2_f75_to_f84": {
+      "n_folios": 20,
+      "n_leaves": 10,
+      "first_half_mean_pc1": 4.57,
+      "second_half_mean_pc1": 4.54,
+      "folio_pc1_vs_page_order": {
+        "spearman_r": 0.1143,
+        "two_sided_perm_p": 0.6339
+      },
+      "leaf_bundled_pc1_vs_leaf_order": {
+        "spearman_r": 0.0788,
+        "two_sided_perm_p": 0.827
+      },
+      "edy_pct_vs_page_order": {
+        "spearman_r": 0.1368,
+        "two_sided_perm_p": 0.5635
+      },
+      "qo_pct_vs_page_order": {
+        "spearman_r": -0.0602,
+        "two_sided_perm_p": 0.8114
+      },
+      "mean_word_len_vs_page_order": {
+        "spearman_r": 0.2836,
+        "two_sided_perm_p": 0.222
+      }
+    },
+    "StarredRecipes_Q20_Scribe3_f103_to_f116": {
+      "n_folios": 22,
+      "n_leaves": 12,
+      "first_half_mean_pc1": 4.895,
+      "second_half_mean_pc1": 4.795,
+      "folio_pc1_vs_page_order": {
+        "spearman_r": -0.1225,
+        "two_sided_perm_p": 0.5875
+      },
+      "leaf_bundled_pc1_vs_leaf_order": {
+        "spearman_r": -0.049,
+        "two_sided_perm_p": 0.8894
+      },
+      "edy_pct_vs_page_order": {
+        "spearman_r": 0.0548,
+        "two_sided_perm_p": 0.8096
+      },
+      "qo_pct_vs_page_order": {
+        "spearman_r": -0.1384,
+        "two_sided_perm_p": 0.5323
+      },
+      "mean_word_len_vs_page_order": {
+        "spearman_r": 0.1022,
+        "two_sided_perm_p": 0.6473
+      }
+    }
+  }
+}

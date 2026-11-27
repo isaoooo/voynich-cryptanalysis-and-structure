@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v1.5.3)
-Executes all sixteen verification experiments from scratch using only relative paths,
+Master Reproducibility Runner (v1.6.0)
+Executes all twenty verification experiments from scratch using only relative paths,
 writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs exp3–exp16 (~2–4 min) and reuses cached exp1–exp2 JSONs
+    python3 reproduce_all.py --fast-structural-only   # Runs exp3–exp20 (~3–5 min) and reuses cached exp1–exp2 JSONs
 """
 import argparse
 import json
@@ -31,6 +31,10 @@ from exp13_line_break_reset_and_layout_constraints import run_exp13
 from exp14_davis_scribes_bifolios_and_ab_continuity import run_exp14
 from exp15_key_table_and_label_asymmetry_tests import run_exp15
 from exp16_structural_fingerprint_and_cipher_generators import run_exp16
+from exp17_cross_line_stem_and_lexical_priming import run_exp17
+from exp18_paragraph_coherence_and_burstiness import run_exp18
+from exp19_hapax_legomena_anatomy import run_exp19
+from exp20_lacunae_jumps_and_sequential_drift import run_exp20
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
 from generate_figures import generate_figures
@@ -41,13 +45,13 @@ def main():
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
-        help="Run structural experiments exp3–exp16 and reuse cached exp1–exp2 JSONs.",
+        help="Run structural experiments exp3–exp20 and reuse cached exp1–exp2 JSONs.",
     )
     args = parser.parse_args()
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.5.3)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.6.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -64,6 +68,10 @@ def main():
     r14 = run_exp14()
     r15 = run_exp15()
     r16 = run_exp16()
+    r17 = run_exp17()
+    r18 = run_exp18()
+    r19 = run_exp19()
+    r20 = run_exp20()
 
     if args.fast_structural_only:
         r1 = json.loads((ROOT / "results/exp1_official_naibbe.json").read_text(encoding="utf-8"))["results"]
@@ -73,7 +81,7 @@ def main():
         r2 = run_exp2()
 
     manifest = {
-        "version": "1.5.3",
+        "version": "1.6.0",
         "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -112,6 +120,11 @@ def main():
             "exp15_f57v_char_richness_p": r15["15A_outlier_key_inventory_and_periodicity"]["f57v_Ring_Stream_RC"]["char_type_richness_perm_p"],
             "exp15_intrinsic_label_diversity_bits": r15["15B_label_vs_prose_perplexity_decomposition"]["decomposition_bits_per_symbol"]["residual_intrinsic_label_diversity_CleanL_minus_MatchedP"],
             "exp16_closest_generator_stream": r16["ranked_by_proximity_to_voynich"][1]["stream"],
+            "exp17_cross_line_lev1_z": r17["Voynich_MS408_Real"]["within_folio_interior_adjacent_line_test"]["levenshtein_1_variant_d1"]["z_score"],
+            "exp18_quire20_single_scribe_fano": r18["18B_fixed_100word_block_burstiness_comparison"]["Voynich_Quire20_SingleScribe3_Only"]["obs_mean_fano_dispersion"],
+            "exp19_para_start_hapax_pct": r19["19A_positional_and_gap_hapax_enrichment"]["para_initial_line1_w0"]["global_hapax_pct"],
+            "exp19_hapax_within_lev1_of_core_pct": r19["19C_comparative_hapax_and_lev1_neighborhood"]["Voynich_MS408_Real_P"]["pct_len4_hapax_within_lev1_of_core_ge5"],
+            "exp20_centered_non_conjoint_lag_spearman_p": r20["20A_lacunae_and_leaf_lag_curve"]["non_conjoint_leaf_distance_spearman"]["within_quire_centered_p_value"],
         },
     }
     (ROOT / "results/summary_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
