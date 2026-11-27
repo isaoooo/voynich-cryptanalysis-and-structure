@@ -42,10 +42,13 @@ THE SOFTWARE AND DATASETS.
 
 ---
 
-## 2. Voynich Manuscript IVTFF 2.0 Transliteration (`data/ZL3b-n.txt`)
+## 2. Voynich Manuscript IVTFF 2.0 Transliterations (`data/ZL3b-n.txt` & `data/transcriptions/`)
 
-Source: René Zandbergen & Gabriel Landini, *Voynich.nu* (Version 3b, May 2025, EVMT project).  
-URL: https://www.voynich.nu/transcr.html
+Source: *Voynich.nu* Interlinear / IVTFF 2.0 Archive curated by René Zandbergen & Gabriel Landini (https://www.voynich.nu/transcr.html):
+- **`ZL3b-n.txt`**: René Zandbergen & Gabriel Landini, EVA transliteration (Version 3b, May 2025, EVMT project).
+- **`IT2a-n.txt`**: Takeshi Takahashi (1999), independent complete manuscript visual transcription in EVA, converted to IVTFF 2.0 (`IT2a-n.txt`).
+- **`FG2a-n.txt`**: First Study Group / William F. Friedman team (1970s), transcribed in the native First Study Group (FSG) alphabet, digitized by Jim Reeds and converted to IVTFF 2.0 (`FG2a-n.txt`).
+- **`CD2a-n.txt`**: Prescott Currier & Mary D'Imperio (1970s), transcribed in the native Currier alphabet and converted to IVTFF 2.0 (`CD2a-n.txt`).
 
 ---
 

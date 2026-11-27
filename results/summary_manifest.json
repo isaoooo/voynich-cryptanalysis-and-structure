@@ -1,5 +1,5 @@
 {
-  "total_runtime_sec": 256.7,
+  "total_runtime_sec": 539.8,
   "headline_summary": {
     "exp1_greshko_pliny_cov_pct": 21.8,
     "exp1_greshko_dante_cov_pct": 33.9,
@@ -9,11 +9,16 @@
     "exp2_cappelli_latin_pos_bigrams": 65,
     "exp2_voynich_recipes_lat_bigrams": 5,
     "exp3_within_folio_self_rep_spearman_r": 0.5621,
-    "exp3_within_folio_self_rep_p": 3.2058125384016414e-08,
     "exp3_r_vs_l_folio_wilcoxon_p": 6.050365288957384e-20,
     "exp3_bench_y_closure_folio_wilcoxon_p": 6.767382891819398e-31,
     "exp4_lofo_label_vs_para_acc_pct": 97.1,
-    "exp4_lofo_balneo_top_bot_acc_pct": 78.9,
-    "exp4_lofo_pharma_lc_lf_acc_pct": 83.3
+    "exp5_friedman_fsg_r_vs_l_p": 1.33784313286684e-17,
+    "exp5_currier_cd_r_vs_l_p": 1.2860134279103103e-09,
+    "exp6_excess_mi_lag1_bits": 0.20316,
+    "exp6_excess_mi_lag2_bits": 0.00791,
+    "exp7_nested81_label_vs_para_acc_pct": 100.0,
+    "exp7_currier_ab_loqo_acc_pct": 98.5,
+    "exp8_heldout_ce_gain_bits_per_word": 0.441,
+    "exp8_top_morph_outlier_folio": "f57v"
   }
 }

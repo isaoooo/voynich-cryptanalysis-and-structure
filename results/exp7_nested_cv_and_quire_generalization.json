@@ -1,0 +1,188 @@
+{
+  "7A_nested_lofo_and_sign_flip_permutation": {
+    "Label_vs_Paragraph_81feat_NestedLOFO": {
+      "correct": 34,
+      "total_folios": 34,
+      "accuracy_pct": 100.0,
+      "two_sided_sign_flip_perm_p": 0.0002,
+      "perm_mode": "mc_5000_flips",
+      "fold0_selected_top8_features": [
+        "-ey",
+        "qo-",
+        "-hey",
+        "q-",
+        "qok-",
+        "sh-",
+        "che-",
+        "she-"
+      ]
+    },
+    "Balneo_Top_vs_Bot_81feat_NestedLOFO": {
+      "correct": 13,
+      "total_folios": 19,
+      "accuracy_pct": 68.4,
+      "two_sided_sign_flip_perm_p": 0.39292,
+      "perm_mode": "mc_5000_flips",
+      "fold0_selected_top8_features": [
+        "q-",
+        "qo-",
+        "-thy",
+        "-edy",
+        "qot-",
+        "-dy",
+        "qok-",
+        "-kal"
+      ]
+    },
+    "Pharma_Lc_vs_Lf_81feat_NestedLOFO": {
+      "correct": 10,
+      "total_folios": 12,
+      "accuracy_pct": 83.3,
+      "two_sided_sign_flip_perm_p": 0.16113,
+      "perm_mode": "exact_4096_flips",
+      "fold0_selected_top8_features": [
+        "-r",
+        "-ol",
+        "-ar",
+        "a-",
+        "-or",
+        "ch-",
+        "c-",
+        "-kol"
+      ]
+    }
+  },
+  "7B_folio_vs_quire_page_classification": {
+    "MultiQuire_Currier_A_vs_B": {
+      "n_folios": 196,
+      "n_quires": 14,
+      "majority_baseline_pct": 58.2,
+      "nested_LOFO": {
+        "correct": 195,
+        "total": 196,
+        "accuracy_pct": 99.5,
+        "balanced_accuracy_pct": 99.6,
+        "per_class_acc": {
+          "Currier_A": "113/114 (99.1%)",
+          "Currier_B": "82/82 (100.0%)"
+        }
+      },
+      "nested_LOQO_leave_one_quire_out": {
+        "correct": 193,
+        "total": 196,
+        "accuracy_pct": 98.5,
+        "balanced_accuracy_pct": 98.5,
+        "per_class_acc": {
+          "Currier_A": "112/114 (98.2%)",
+          "Currier_B": "81/82 (98.8%)"
+        }
+      }
+    },
+    "MultiQuire_Herbal_vs_Celestial": {
+      "n_folios": 158,
+      "n_quires": 15,
+      "majority_baseline_pct": 81.0,
+      "nested_LOFO": {
+        "correct": 149,
+        "total": 158,
+        "accuracy_pct": 94.3,
+        "balanced_accuracy_pct": 88.8,
+        "per_class_acc": {
+          "Celestial_ACZ": "24/30 (80.0%)",
+          "Herbal_H": "125/128 (97.7%)"
+        }
+      },
+      "nested_LOQO_leave_one_quire_out": {
+        "correct": 141,
+        "total": 158,
+        "accuracy_pct": 89.2,
+        "balanced_accuracy_pct": 81.9,
+        "per_class_acc": {
+          "Celestial_ACZ": "21/30 (70.0%)",
+          "Herbal_H": "120/128 (93.8%)"
+        }
+      }
+    },
+    "MultiQuire_Herbal_vs_Pharma": {
+      "n_folios": 144,
+      "n_quires": 11,
+      "majority_baseline_pct": 88.9,
+      "nested_LOFO": {
+        "correct": 127,
+        "total": 144,
+        "accuracy_pct": 88.2,
+        "balanced_accuracy_pct": 82.4,
+        "per_class_acc": {
+          "Herbal_H": "115/128 (89.8%)",
+          "Pharma_P": "12/16 (75.0%)"
+        }
+      },
+      "nested_LOQO_leave_one_quire_out": {
+        "correct": 127,
+        "total": 144,
+        "accuracy_pct": 88.2,
+        "balanced_accuracy_pct": 79.7,
+        "per_class_acc": {
+          "Herbal_H": "116/128 (90.6%)",
+          "Pharma_P": "11/16 (68.8%)"
+        }
+      }
+    },
+    "SingleQuireConfounded_Balneo_vs_Recipes": {
+      "n_folios": 44,
+      "n_quires": 3,
+      "majority_baseline_pct": 56.8,
+      "nested_LOFO": {
+        "correct": 42,
+        "total": 44,
+        "accuracy_pct": 95.5,
+        "balanced_accuracy_pct": 96.0,
+        "per_class_acc": {
+          "Balneo_B": "19/19 (100.0%)",
+          "Recipes_S": "23/25 (92.0%)"
+        }
+      },
+      "nested_LOQO_leave_one_quire_out": {
+        "correct": 2,
+        "total": 44,
+        "accuracy_pct": 4.5,
+        "balanced_accuracy_pct": 4.0,
+        "per_class_acc": {
+          "Balneo_B": "0/19 (0.0%)",
+          "Recipes_S": "2/25 (8.0%)"
+        }
+      }
+    },
+    "All_5Way_Thematic_Sections": {
+      "n_folios": 218,
+      "n_quires": 18,
+      "majority_baseline_pct": 58.7,
+      "nested_LOFO": {
+        "correct": 181,
+        "total": 218,
+        "accuracy_pct": 83.0,
+        "balanced_accuracy_pct": 82.3,
+        "per_class_acc": {
+          "Balneo_B": "18/19 (94.7%)",
+          "Celestial_ACZ": "23/30 (76.7%)",
+          "Herbal_H": "107/128 (83.6%)",
+          "Pharma_P": "11/16 (68.8%)",
+          "Recipes_S": "22/25 (88.0%)"
+        }
+      },
+      "nested_LOQO_leave_one_quire_out": {
+        "correct": 136,
+        "total": 218,
+        "accuracy_pct": 62.4,
+        "balanced_accuracy_pct": 43.6,
+        "per_class_acc": {
+          "Balneo_B": "0/19 (0.0%)",
+          "Celestial_ACZ": "21/30 (70.0%)",
+          "Herbal_H": "104/128 (81.2%)",
+          "Pharma_P": "10/16 (62.5%)",
+          "Recipes_S": "1/25 (4.0%)"
+        }
+      }
+    }
+  }
+}

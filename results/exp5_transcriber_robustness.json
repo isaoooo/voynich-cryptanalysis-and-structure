@@ -1,0 +1,122 @@
+{
+  "ZL_Zandbergen_EVA": {
+    "n_folios": 206,
+    "n_tokens": 34826,
+    "r_vs_l_to_a": {
+      "n_minimal_pairs": 342,
+      "n_paired_folios": 201,
+      "mean_diff_pct": 9.65,
+      "folio_wilcoxon_p": 6.050365288957384e-20
+    },
+    "r_vs_l_to_d": {
+      "mean_diff_pct": -10.57,
+      "folio_wilcoxon_p": 4.644980595907782e-20
+    },
+    "k_to_t_dx": {
+      "n_paired_folios": 193,
+      "mean_dx": 0.0626,
+      "folio_wilcoxon_p": 9.279660846648832e-13
+    },
+    "ch_to_sh_dx": {
+      "n_minimal_pairs": 288,
+      "n_paired_folios": 188,
+      "mean_dx": -0.0567,
+      "folio_wilcoxon_p": 7.62146795979007e-11
+    },
+    "bench_y_closure": {
+      "n_paired_folios": 190,
+      "mean_diff_pct": 42.86,
+      "folio_wilcoxon_p": 6.767382891819398e-31
+    }
+  },
+  "IT_Takahashi_EVA": {
+    "n_folios": 206,
+    "n_tokens": 34411,
+    "r_vs_l_to_a": {
+      "n_minimal_pairs": 358,
+      "n_paired_folios": 199,
+      "mean_diff_pct": 9.48,
+      "folio_wilcoxon_p": 1.6848796708678942e-17
+    },
+    "r_vs_l_to_d": {
+      "mean_diff_pct": -11.1,
+      "folio_wilcoxon_p": 8.57829330405214e-22
+    },
+    "k_to_t_dx": {
+      "n_paired_folios": 192,
+      "mean_dx": 0.0649,
+      "folio_wilcoxon_p": 5.808504149138709e-14
+    },
+    "ch_to_sh_dx": {
+      "n_minimal_pairs": 290,
+      "n_paired_folios": 193,
+      "mean_dx": -0.0598,
+      "folio_wilcoxon_p": 1.9508908906245575e-11
+    },
+    "bench_y_closure": {
+      "n_paired_folios": 192,
+      "mean_diff_pct": 42.56,
+      "folio_wilcoxon_p": 2.4224206737026103e-31
+    }
+  },
+  "FG_Friedman_FSG": {
+    "n_folios": 202,
+    "n_tokens": 33002,
+    "r_vs_l_to_a": {
+      "n_minimal_pairs": 337,
+      "n_paired_folios": 195,
+      "mean_diff_pct": 8.37,
+      "folio_wilcoxon_p": 1.33784313286684e-17
+    },
+    "r_vs_l_to_d": {
+      "mean_diff_pct": -10.29,
+      "folio_wilcoxon_p": 9.408295138142023e-19
+    },
+    "k_to_t_dx": {
+      "n_paired_folios": 188,
+      "mean_dx": 0.0683,
+      "folio_wilcoxon_p": 8.109253652256633e-16
+    },
+    "ch_to_sh_dx": {
+      "n_minimal_pairs": 262,
+      "n_paired_folios": 188,
+      "mean_dx": -0.0545,
+      "folio_wilcoxon_p": 1.3153642920778981e-09
+    },
+    "bench_y_closure": {
+      "n_paired_folios": 191,
+      "mean_diff_pct": 45.74,
+      "folio_wilcoxon_p": 8.768086013819024e-32
+    }
+  },
+  "CD_Currier_1970s": {
+    "n_folios": 131,
+    "n_tokens": 16088,
+    "r_vs_l_to_a": {
+      "n_minimal_pairs": 179,
+      "n_paired_folios": 126,
+      "mean_diff_pct": 5.84,
+      "folio_wilcoxon_p": 1.2860134279103103e-09
+    },
+    "r_vs_l_to_d": {
+      "mean_diff_pct": -11.3,
+      "folio_wilcoxon_p": 1.8410218587380543e-11
+    },
+    "k_to_t_dx": {
+      "n_paired_folios": 122,
+      "mean_dx": 0.0691,
+      "folio_wilcoxon_p": 1.9375059048320485e-09
+    },
+    "ch_to_sh_dx": {
+      "n_minimal_pairs": 150,
+      "n_paired_folios": 119,
+      "mean_dx": -0.0458,
+      "folio_wilcoxon_p": 0.0002207775035548909
+    },
+    "bench_y_closure": {
+      "n_paired_folios": 121,
+      "mean_diff_pct": 40.72,
+      "folio_wilcoxon_p": 5.675236711225502e-20
+    }
+  }
+}
