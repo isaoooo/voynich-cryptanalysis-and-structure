@@ -1,0 +1,126 @@
+{
+  "3A_within_folio_self_repetition": {
+    "spearman_r_within_folio_controlled": 0.5621,
+    "spearman_p": 3.2058125384016414e-08,
+    "self_compatible_obs_vs_wf_null": [
+      140,
+      61.83,
+      2.26
+    ],
+    "self_incompatible_obs_vs_wf_null": [
+      42,
+      60.89,
+      0.69
+    ],
+    "notable_words": {
+      "qokeedy": {
+        "freq": 307,
+        "obs_repeats": 18,
+        "within_folio_null": 6.84
+      },
+      "qokedy": {
+        "freq": 274,
+        "obs_repeats": 15,
+        "within_folio_null": 5.97
+      },
+      "chol": {
+        "freq": 378,
+        "obs_repeats": 24,
+        "within_folio_null": 7.96
+      },
+      "shol": {
+        "freq": 179,
+        "obs_repeats": 6,
+        "within_folio_null": 2.38
+      },
+      "daiin": {
+        "freq": 816,
+        "obs_repeats": 11,
+        "within_folio_null": 29.92
+      },
+      "aiin": {
+        "freq": 459,
+        "obs_repeats": 0,
+        "within_folio_null": 7.89
+      },
+      "shey": {
+        "freq": 269,
+        "obs_repeats": 0,
+        "within_folio_null": 3.34
+      },
+      "qokar": {
+        "freq": 157,
+        "obs_repeats": 0,
+        "within_folio_null": 1.13
+      }
+    }
+  },
+  "3B_r_vs_l_domino": {
+    "Train": {
+      "rate1_pct": 23.26,
+      "rate2_pct": 3.59,
+      "counts": [
+        340,
+        1122,
+        62,
+        1667
+      ],
+      "odds_ratio": 8.15,
+      "p": 4.0736013987078256e-66
+    },
+    "Blind_Heldout": {
+      "rate1_pct": 33.72,
+      "rate2_pct": 2.63,
+      "counts": [
+        29,
+        57,
+        3,
+        111
+      ],
+      "odds_ratio": 18.82,
+      "p": 1.4422447666338943e-09
+    }
+  },
+  "3CD_strokes_and_bench": {
+    "Train": {
+      "k_to_t_dx": 0.052,
+      "k_to_t_p": 2.3470184122520482e-24,
+      "ckh_to_cth_dx": 0.0661,
+      "ckh_to_cth_p": 6.523983068108415e-07,
+      "ch_to_sh_dx": -0.0375,
+      "ch_to_sh_p": 4.397003934862159e-05,
+      "bench_immediate_y_closure": {
+        "rate1_pct": 56.77,
+        "rate2_pct": 10.52,
+        "counts": [
+          931,
+          709,
+          1367,
+          11627
+        ],
+        "odds_ratio": 11.17,
+        "p": 0.0
+      }
+    },
+    "Blind_Heldout": {
+      "k_to_t_dx": 0.0489,
+      "k_to_t_p": 0.01408740311815481,
+      "ckh_to_cth_dx": -0.0359,
+      "ckh_to_cth_p": 0.5267153611656453,
+      "ch_to_sh_dx": -0.0963,
+      "ch_to_sh_p": 0.004264207731002617,
+      "bench_immediate_y_closure": {
+        "rate1_pct": 64.21,
+        "rate2_pct": 7.39,
+        "counts": [
+          61,
+          34,
+          77,
+          965
+        ],
+        "odds_ratio": 22.48,
+        "p": 5.394584909206439e-38
+      }
+    }
+  }
+}

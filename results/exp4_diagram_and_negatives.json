@@ -1,0 +1,181 @@
+{
+  "4A_same_folio_pharma_Lc_vs_Lf": {
+    "n_folios": 12,
+    "folios": [
+      "f102r1",
+      "f102r2",
+      "f102v1",
+      "f102v2",
+      "f88r",
+      "f88v",
+      "f89r1",
+      "f89r2",
+      "f89v1",
+      "f89v2",
+      "f99r",
+      "f99v"
+    ],
+    "same_folio_or_ar_final": {
+      "rate1_pct": 0.0,
+      "rate2_pct": 14.94,
+      "counts": [
+        0,
+        36,
+        23,
+        131
+      ],
+      "odds_ratio": 0.0,
+      "p": 0.009027576733792387
+    },
+    "same_folio_len_ge6": {
+      "rate1_pct": 86.11,
+      "rate2_pct": 48.7,
+      "counts": [
+        31,
+        5,
+        75,
+        79
+      ],
+      "odds_ratio": 6.53,
+      "p": 3.0426026395707292e-05
+    }
+  },
+  "4B_spatial_gradients": {
+    "Balneological_B": {
+      "top_vs_bot_qo": {
+        "rate1_pct": 27.08,
+        "rate2_pct": 21.74,
+        "counts": [
+          768,
+          2068,
+          565,
+          2034
+        ],
+        "odds_ratio": 1.34,
+        "p": 4.718101226548466e-06
+      },
+      "top_vs_bot_edy": {
+        "rate1_pct": 28.21,
+        "rate2_pct": 23.16,
+        "counts": [
+          800,
+          2036,
+          602,
+          1997
+        ],
+        "odds_ratio": 1.3,
+        "p": 2.411399905920375e-05
+      }
+    },
+    "Recipes_S_Control": {
+      "top_vs_bot_qo": {
+        "rate1_pct": 16.29,
+        "rate2_pct": 15.48,
+        "counts": [
+          689,
+          3540,
+          659,
+          3599
+        ],
+        "odds_ratio": 1.06,
+        "p": 0.3126686455961183
+      },
+      "top_vs_bot_edy": {
+        "rate1_pct": 13.74,
+        "rate2_pct": 11.48,
+        "counts": [
+          581,
+          3648,
+          489,
+          3769
+        ],
+        "odds_ratio": 1.23,
+        "p": 0.0018830111070596376
+      }
+    },
+    "AstroCosmo_InnerSpoke_vs_OuterRing_y": {
+      "rate1_pct": 52.94,
+      "rate2_pct": 34.0,
+      "counts": [
+        90,
+        80,
+        358,
+        695
+      ],
+      "odds_ratio": 2.18,
+      "p": 3.1371393238886083e-06
+    },
+    "AstroCosmo_OuterSpoke_y_pct": 44.4
+  },
+  "4C_full_f67_f68_panels": {
+    "f67r1": {
+      "n_all": 167,
+      "ee_eo_all_pct": 37.1,
+      "n_diagram": 126,
+      "ee_eo_diagram_pct": 37.3
+    },
+    "f67r2": {
+      "n_all": 190,
+      "ee_eo_all_pct": 11.1,
+      "n_diagram": 64,
+      "ee_eo_diagram_pct": 7.8
+    },
+    "f67v1": {
+      "n_all": 73,
+      "ee_eo_all_pct": 39.7,
+      "n_diagram": 73,
+      "ee_eo_diagram_pct": 39.7
+    },
+    "f67v2": {
+      "n_all": 59,
+      "ee_eo_all_pct": 11.9,
+      "n_diagram": 26,
+      "ee_eo_diagram_pct": 19.2
+    },
+    "f68r1": {
+      "n_all": 63,
+      "ee_eo_all_pct": 23.8,
+      "n_diagram": 32,
+      "ee_eo_diagram_pct": 9.4
+    },
+    "f68r2": {
+      "n_all": 80,
+      "ee_eo_all_pct": 42.5,
+      "n_diagram": 43,
+      "ee_eo_diagram_pct": 34.9
+    },
+    "f68r3": {
+      "n_all": 104,
+      "ee_eo_all_pct": 34.6,
+      "n_diagram": 104,
+      "ee_eo_diagram_pct": 34.6
+    },
+    "f68v1": {
+      "n_all": 96,
+      "ee_eo_all_pct": 36.5,
+      "n_diagram": 96,
+      "ee_eo_diagram_pct": 36.5
+    },
+    "f68v2": {
+      "n_all": 102,
+      "ee_eo_all_pct": 35.3,
+      "n_diagram": 58,
+      "ee_eo_diagram_pct": 25.9
+    },
+    "f68v3": {
+      "n_all": 167,
+      "ee_eo_all_pct": 28.7,
+      "n_diagram": 112,
+      "ee_eo_diagram_pct": 29.5
+    }
+  },
+  "4D_negative_semantic_controls": {
+    "n_herbal_headers": 128,
+    "global_hapax_headers": 71,
+    "multichar_matches_to_pharma_plant_labels": 0,
+    "same_plant_pairs_n": 11,
+    "same_plant_median_jaccard_pct": 5.07,
+    "unrelated_median_jaccard_pct": 4.79,
+    "same_plant_mannwhitney_p": 0.9406
+  }
+}

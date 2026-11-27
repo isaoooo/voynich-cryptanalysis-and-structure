@@ -1,0 +1,17 @@
+{
+  "total_runtime_sec": 256.7,
+  "headline_summary": {
+    "exp1_greshko_pliny_cov_pct": 21.8,
+    "exp1_greshko_dante_cov_pct": 33.9,
+    "exp1_voynich_full_latin_cov_pct": 0.8,
+    "exp2_shennong_bencao_pos_bigrams": 85,
+    "exp2_voynich_herbal_zh_bigrams": 12,
+    "exp2_cappelli_latin_pos_bigrams": 65,
+    "exp2_voynich_recipes_lat_bigrams": 5,
+    "exp3_within_folio_self_rep_spearman_r": 0.5621,
+    "exp3_within_folio_self_rep_p": 3.2058125384016414e-08,
+    "exp3_r_vs_l_blind_OR": 18.82,
+    "exp3_bench_y_closure_blind_OR": 22.48,
+    "exp4_same_folio_pharma_Lc_or_ar_p": 0.009027576733792387
+  }
+}

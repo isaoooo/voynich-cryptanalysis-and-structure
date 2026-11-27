@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+GUIDE_GITHUB_ZENODO_JA.md

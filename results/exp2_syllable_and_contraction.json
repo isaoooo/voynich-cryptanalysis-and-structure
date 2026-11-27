@@ -1,0 +1,45 @@
+{
+  "elapsed_sec": 91.9,
+  "results": {
+    "Mandarin_Bencao_PosCtrl_Shennong": {
+      "heldout_bi_ll": -5.986,
+      "unique_attested_bigrams": 85,
+      "sample_decoded": "身热烦邪恶气花主女人漏下赤白青身明目一名芥火一名肾火药览也阳一名"
+    },
+    "Mandarin_Bencao_NegCtrl_ShuffledVoy": {
+      "heldout_bi_ll": -8.753,
+      "unique_attested_bigrams": 24,
+      "sample_decoded": "此蜜逆上蔗?赤赤虫锻其但苦??便?上断攻畅日动末伤顺滴制雄虫虫?"
+    },
+    "Mandarin_Bencao_Voynich_Herbal": {
+      "heldout_bi_ll": -9.149,
+      "unique_attested_bigrams": 12,
+      "sample_decoded": "贝?滴此制之砒苦扁抵牛溺治皮止?谱史贝皮树皮女劈颗杵其皮介治治劈"
+    },
+    "Mandarin_Bencao_Voynich_Recipes": {
+      "heldout_bi_ll": -8.375,
+      "unique_attested_bigrams": 29,
+      "sample_decoded": "壮?病骨?鳖剂加家旧蘸起衄虫七洗破伏阴卷南蒜上专糜北壮解用温血茜"
+    },
+    "Cappelli_Latin_PosCtrl_CelsusBookVI": {
+      "heldout_bi_ll": -5.746,
+      "unique_attested_bigrams": 65,
+      "sample_decoded": "incidit illa quidem nihilo minus eodem deinde in siser simul exposita sunt cuti vero signum exiguum aliquid ex sed quae vehementer oportet accepta sunt vel inguinibus oleo balineo utendum est in adsumere"
+    },
+    "Cappelli_Latin_NegCtrl_ShuffledVoy": {
+      "heldout_bi_ll": -7.207,
+      "unique_attested_bigrams": 7,
+      "sample_decoded": "morborum horror nihil balineo adsumere imponere oportet vehementer corpus leviter citet genera igitur aetati attendere alvum coquitur aceto aliquis ? aceto artes vulnus auribus eo adicitur pluribus aeger conteruntur spiritus corpus ?"
+    },
+    "Cappelli_Latin_Voynich_Recipes": {
+      "heldout_bi_ll": -7.142,
+      "unique_attested_bigrams": 5,
+      "sample_decoded": "nihil sanguinem medicamentum ne carnem caput oportet croci constat movent primo ? oportet supra continet sed nervorum aeque corpori vel aceto ? dolorem croci alias ii miscentur vel morbos croci oportet finitus"
+    },
+    "Cappelli_Latin_Voynich_Herbal": {
+      "heldout_bi_ll": -6.934,
+      "unique_attested_bigrams": 5,
+      "sample_decoded": "oportet constat calet singulorum oportet constat constat summa scalpello solet id oportet oportet sed semper pro supra semper aegros pluribus frigida sed semper igitur caput salsa vel praecordiorum oportet aeger oportet constat"
+    }
+  }
+}

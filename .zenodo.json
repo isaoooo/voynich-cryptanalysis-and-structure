@@ -1,0 +1,20 @@
+{
+  "title": "Keyless Cryptanalysis of the Naibbe Cipher and Within-Folio Structural Constraints in the Voynich Manuscript (MS 408)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "isaoooo"
+    }
+  ],
+  "keywords": [
+    "Voynich Manuscript",
+    "Naibbe cipher",
+    "cryptanalysis",
+    "spectral clustering",
+    "homophonic substitution",
+    "computational linguistics",
+    "MS 408"
+  ],
+  "description": "Reproducible codebase and empirical verification package demonstrating (1) blind unsupervised keyless cryptanalysis of Greshko's (2025, Cryptologia) official Naibbe ciphertexts and negative results on Voynich MS 408; (2) positive-control decipherment falsification of monosyllabic tonal syllable scripts and Cappelli-style medieval Latin contractions; and (3) blind-validated structural laws in MS 408, including within-folio permutation proof that exact word reduplication arises from cross-word ending-to-onset valence self-compatibility."
+}

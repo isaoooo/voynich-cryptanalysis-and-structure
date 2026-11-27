@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or empirical analysis, please cite both this repository and Greshko (2025) for the Naibbe cipher benchmark."
+title: "Keyless Cryptanalysis of the Naibbe Cipher and Within-Folio Structural Constraints in the Voynich Manuscript (MS 408)"
+authors:
+  - name: "isaoooo"
+    email: "isaopokemon@gmail.com"
+repository-code: "https://github.com/isaoooo/voynich-cryptanalysis-and-structure"
+version: "1.0.0"
+date-released: "2026-11-27"
+license: "MIT"
+references:
+  - type: article
+    authors:
+      - family-names: "Greshko"
+        given-names: "Michael A."
+    title: "The Naibbe cipher: a substitution cipher that encrypts Latin and Italian as Voynich Manuscript-like ciphertext"
+    journal: "Cryptologia"
+    year: 2025
+    doi: "10.1080/01611194.2025.2566408"
