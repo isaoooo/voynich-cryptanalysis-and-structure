@@ -44,9 +44,11 @@ def main():
             "exp2_voynich_recipes_lat_bigrams": r2["Cappelli_Latin_Voynich_Recipes"]["unique_attested_bigrams"],
             "exp3_within_folio_self_rep_spearman_r": r3["3A_within_folio_self_repetition"]["spearman_r_within_folio_controlled"],
             "exp3_within_folio_self_rep_p": r3["3A_within_folio_self_repetition"]["spearman_p"],
-            "exp3_r_vs_l_blind_OR": r3["3B_r_vs_l_domino"]["Blind_Heldout"]["odds_ratio"],
-            "exp3_bench_y_closure_blind_OR": r3["3CD_strokes_and_bench"]["Blind_Heldout"]["bench_immediate_y_closure"]["odds_ratio"],
-            "exp4_same_folio_pharma_Lc_or_ar_p": r4["4A_same_folio_pharma_Lc_vs_Lf"]["same_folio_or_ar_final"]["p"],
+            "exp3_r_vs_l_folio_wilcoxon_p": r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"],
+            "exp3_bench_y_closure_folio_wilcoxon_p": r3["3CD_strokes_and_bench"]["folio_clustered_tests"]["bench_y_closure"]["wilcoxon_p"],
+            "exp4_lofo_label_vs_para_acc_pct": r4["4C_leave_one_folio_out_blind_prediction"]["LOFO_Label_vs_Paragraph"]["accuracy_pct"],
+            "exp4_lofo_balneo_top_bot_acc_pct": r4["4C_leave_one_folio_out_blind_prediction"]["LOFO_Balneo_TopInflow_vs_BottomPool"]["accuracy_pct"],
+            "exp4_lofo_pharma_lc_lf_acc_pct": r4["4C_leave_one_folio_out_blind_prediction"]["LOFO_Pharma_JarLc_vs_HerbLf"]["accuracy_pct"],
         },
     }
     (ROOT / "results/summary_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")

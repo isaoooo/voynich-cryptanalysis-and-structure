@@ -38,6 +38,12 @@
       ],
       "odds_ratio": 6.53,
       "p": 3.0426026395707292e-05
+    },
+    "per_folio_or_ar_sign_test": {
+      "lf_gt_lc_folios": 9,
+      "lc_gt_lf_folios": 0,
+      "tied_zero_folios": 3,
+      "two_sided_sign_p": 0.00391
     }
   },
   "4B_spatial_gradients": {
@@ -107,7 +113,27 @@
     },
     "AstroCosmo_OuterSpoke_y_pct": 44.4
   },
-  "4C_full_f67_f68_panels": {
+  "4C_leave_one_folio_out_blind_prediction": {
+    "LOFO_Label_vs_Paragraph": {
+      "correct": 33,
+      "total_folios": 34,
+      "accuracy_pct": 97.1,
+      "binom_p": 2.0372681319713593e-09
+    },
+    "LOFO_Balneo_TopInflow_vs_BottomPool": {
+      "correct": 15,
+      "total_folios": 19,
+      "accuracy_pct": 78.9,
+      "binom_p": 0.00960540771484375
+    },
+    "LOFO_Pharma_JarLc_vs_HerbLf": {
+      "correct": 10,
+      "total_folios": 12,
+      "accuracy_pct": 83.3,
+      "binom_p": 0.019287109375
+    }
+  },
+  "4D_full_f67_f68_panels": {
     "f67r1": {
       "n_all": 167,
       "ee_eo_all_pct": 37.1,
@@ -169,7 +195,7 @@
       "ee_eo_diagram_pct": 29.5
     }
   },
-  "4D_negative_semantic_controls": {
+  "4E_negative_semantic_controls": {
     "n_herbal_headers": 128,
     "global_hapax_headers": 71,
     "multichar_matches_to_pharma_plant_labels": 0,

@@ -10,8 +10,10 @@
     "exp2_voynich_recipes_lat_bigrams": 5,
     "exp3_within_folio_self_rep_spearman_r": 0.5621,
     "exp3_within_folio_self_rep_p": 3.2058125384016414e-08,
-    "exp3_r_vs_l_blind_OR": 18.82,
-    "exp3_bench_y_closure_blind_OR": 22.48,
-    "exp4_same_folio_pharma_Lc_or_ar_p": 0.009027576733792387
+    "exp3_r_vs_l_folio_wilcoxon_p": 6.050365288957384e-20,
+    "exp3_bench_y_closure_folio_wilcoxon_p": 6.767382891819398e-31,
+    "exp4_lofo_label_vs_para_acc_pct": 97.1,
+    "exp4_lofo_balneo_top_bot_acc_pct": 78.9,
+    "exp4_lofo_pharma_lc_lf_acc_pct": 83.3
   }
 }

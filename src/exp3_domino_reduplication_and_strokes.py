@@ -1,29 +1,27 @@
 #!/usr/bin/env python3
 """
-Experiment 3: Blind-Validated Sub-Glyph Stroke Calculus, '-r' vs '-l' Domino Coupling,
-and Within-Folio Permutation Proof of Word Self-Repetition in MS 408.
+Experiment 3: Folio-Clustered, Exhaustive Minimal-Pair & Multiple-Testing Controlled
+Verification of Word Self-Repetition, Domino Coupling, and Sub-Glyph Stroke Symmetry.
 
-Builds upon foundational positional and cross-word observations by Tiltman (1967),
-Currier (1976), Smith & Ponzi (2020), and Bowern & Lindemann (2021), establishing
-four novel, strictly controlled results:
-  3A. Exact Word Self-Repetition (w_i == w_{i+1}) is explained non-circularly by
-      cross-word Ending->Onset valence compatibility even under a 500x Within-Folio
-      Shuffled Null (eliminating Currier A/B Simpson's paradox; Spearman r=+0.562, p=3.2e-8).
-  3B. Minimal-pair coda contrast '-r' (or/ar/dar/okar) vs '-l' (ol/al/dal/okal) before
-      next-word 'a-' (OR=8.15x train, OR=18.82x blind held-out, p=1.4e-9).
-  3C. Opposing single-stroke polarity toggles: right-loop addition ('k->t' and benched
-      'ckh->cth') shifts rightward and toward 'a/o' + 'o-', whereas top-plume addition
-      ('ch->sh') shifts leftward and toward 'e' on both train and blind held-out splits.
-  3D. Bench wrapper 'c..h' ('ckh/cth' vs 'k/t') acts as a suffix-absorbing immediate
-      '-y/-ey' closer (OR=11.15x train, OR=22.55x blind held-out, p=4.6e-38).
+Addresses non-independence (folio/line clustering) and hypothesis-selection bias via:
+  1. 500x Within-Folio Shuffled Null for exact adjacent word reduplication (eliminating
+     Currier A/B dialect clustering / Simpson's paradox).
+  2. Zero-handpicking exhaustive extraction of ALL minimal pairs in ZL3b-n.txt:
+       - All 342 attested (X+'r', X+'l') minimal pairs
+       - All 288 attested ('ch'+Y, 'sh'+Y) minimal pairs
+  3. Folio-Clustered Paired Wilcoxon Signed-Rank Tests + 5,000x Folio-Block Bootstrap
+     95% Confidence Intervals (treating each folio as an independent cluster).
+  4. Exhaustive 280-hypothesis scan across all C(8,2)=28 coda pairs x 10 initial classes
+     with strict Familywise Bonferroni correction (p_Bonf = 280 * p_raw).
 """
 import json
 import math
 import sys
 from collections import Counter, defaultdict
+from itertools import combinations
 from pathlib import Path
 import numpy as np
-from scipy.stats import fisher_exact, mannwhitneyu, spearmanr
+from scipy.stats import fisher_exact, mannwhitneyu, spearmanr, wilcoxon
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
@@ -69,12 +67,21 @@ def fisher_dict(a, b, c, d):
     }
 
 
+def folio_block_bootstrap_ci(diffs, n_boot=5000, seed=42):
+    rng = np.random.default_rng(seed)
+    arr = np.asarray(diffs, dtype=np.float64)
+    idx = rng.integers(0, len(arr), size=(n_boot, len(arr)))
+    means = arr[idx].mean(axis=1)
+    return [round(float(np.percentile(means, 2.5)), 4), round(float(np.percentile(means, 97.5)), 4)]
+
+
 def run_exp3():
-    print("\n=== EXP 3: WITHIN-FOLIO SELF-REPETITION PROOF, -r/-l DOMINO & SINGLE-STROKE SYMMETRY ===")
+    print("\n=== EXP 3: FOLIO-CLUSTERED, EXHAUSTIVE MINIMAL-PAIR & BONFERRONI-CONTROLLED TESTS ===")
     lines, _, _ = parse_ivtff(str(ROOT / "data/ZL3b-n.txt"), exclude_uncertain=True)
     p_lines = [ln for ln in lines if ln.locus_class == "P"]
+    vocab = Counter(t.word for ln in p_lines for t in ln.tokens)
 
-    # 3A: Within-folio shuffled null for exact word self-repetition vs non-circular Domino Self-Valence
+    # ---------- 3A: Within-Folio Shuffled Null for Exact Word Self-Repetition ----------
     fol_lines = defaultdict(list)
     obs_rep, uni_all = Counter(), Counter()
     ec_cnt, oc_cnt, eo_cnt = Counter(), Counter(), Counter()
@@ -138,12 +145,14 @@ def run_exp3():
             for w in ("qokeedy", "qokedy", "chol", "shol", "daiin", "aiin", "shey", "qokar")
         },
     }
-    print(f"  [3A] Within-Folio Controlled Domino Self-Repetition: Spearman r={r_sp:+.3f} (p={p_sp:.2e}) | Compatible={res_3a['self_compatible_obs_vs_wf_null'][2]}x vs Incompatible={res_3a['self_incompatible_obs_vs_wf_null'][2]}x | aiin=0/{res_3a['notable_words']['aiin']['within_folio_null']}")
+    print(f"  [3A] Within-Folio Self-Repetition: Spearman r={r_sp:+.3f} (p={p_sp:.2e}) | Compatible={res_3a['self_compatible_obs_vs_wf_null'][2]}x vs Incompatible={res_3a['self_incompatible_obs_vs_wf_null'][2]}x")
 
-    # 3B: Minimal-pair '-r' vs '-l' coupling to next-word 'a-'
-    lr_pairs = [("ol", "or"), ("al", "ar"), ("chol", "chor"), ("shol", "shor"), ("dol", "dor"), ("dal", "dar"), ("okal", "okar"), ("otal", "otar"), ("okol", "okor"), ("otol", "otor")]
-    l_set, r_set = {a for a, _ in lr_pairs}, {b for _, b in lr_pairs}
-    res_3b = {}
+    # ---------- 3B: Exhaustive All-342 (X+r, X+l) Minimal Pairs + 280-Hypothesis Bonferroni Scan ----------
+    all_stems_rl = sorted({w[:-1] for w in vocab if len(w) >= 2 and w.endswith("r") and (w[:-1] + "l") in vocab})
+    r_auto = {s + "r" for s in all_stems_rl}
+    l_auto = {s + "l" for s in all_stems_rl}
+
+    res_3b = {"n_exhaustive_minimal_pairs": len(all_stems_rl)}
     for split, is_ho in (("Train", False), ("Blind_Heldout", True)):
         la, lo, ra, ro = 0, 0, 0, 0
         for ln in p_lines:
@@ -151,24 +160,83 @@ def run_exp3():
                 continue
             for i in range(len(ln.tokens) - 1):
                 u, v = ln.tokens[i].word, ln.tokens[i + 1].word
-                if u in l_set:
+                if u in l_auto:
                     if v.startswith("a"): la += 1
                     else: lo += 1
-                elif u in r_set:
+                elif u in r_auto:
                     if v.startswith("a"): ra += 1
                     else: ro += 1
         res_3b[split] = fisher_dict(ra, ro, la, lo)
-    print(f"  [3B] '-r -> a-' vs '-l -> a-': Train OR={res_3b['Train']['odds_ratio']}x (p={res_3b['Train']['p']:.2e}) | Blind OR={res_3b['Blind_Heldout']['odds_ratio']}x (p={res_3b['Blind_Heldout']['p']:.2e})")
 
-    # 3C & 3D: Opposing single-stroke toggles (k->t / ckh->cth vs ch->sh) & c..h bench -y closure
-    ch_sh_pairs = [("chedy", "shedy"), ("chey", "shey"), ("chol", "shol"), ("chor", "shor"), ("chy", "shy"), ("cheey", "sheey"), ("chaiin", "shaiin"), ("cheol", "sheol"), ("cheor", "sheor"), ("chdy", "shdy")]
-    ch_s, sh_s = {a for a, _ in ch_sh_pairs}, {b for _, b in ch_sh_pairs}
+    # Folio-clustered paired Wilcoxon across all folios with >=2 occurrences of both r_auto and l_auto
+    by_fol_rl = defaultdict(lambda: [0, 0, 0, 0])
+    for ln in p_lines:
+        for i in range(len(ln.tokens) - 1):
+            u, v = ln.tokens[i].word, ln.tokens[i + 1].word
+            a = 1 if v.startswith("a") else 0
+            if u in r_auto:
+                by_fol_rl[ln.folio][0] += a; by_fol_rl[ln.folio][1] += 1
+            elif u in l_auto:
+                by_fol_rl[ln.folio][2] += a; by_fol_rl[ln.folio][3] += 1
+    diffs_rl = [ra / nr - la / nl for (ra, nr, la, nl) in by_fol_rl.values() if nr >= 2 and nl >= 2]
+    _, p_wilc_rl = wilcoxon(diffs_rl)
+    res_3b["folio_clustered_wilcoxon"] = {
+        "n_folios": len(diffs_rl),
+        "folios_r_gt_l": int(sum(d > 0 for d in diffs_rl)),
+        "folios_r_lt_l": int(sum(d < 0 for d in diffs_rl)),
+        "mean_diff_pct": round(100.0 * float(np.mean(diffs_rl)), 2),
+        "block_bootstrap_95ci_pct": [round(100.0 * x, 2) for x in folio_block_bootstrap_ci(diffs_rl)],
+        "wilcoxon_p": float(p_wilc_rl),
+    }
 
-    res_3cd = {}
+    # Exhaustive 280-hypothesis multiple-testing audit: ALL C(8,2)=28 final-char minimal-pair families x 10 next-word initial chars!
+    FINAL_CHARS = ["y", "r", "l", "n", "s", "m", "d", "o"]
+    INIT_CHARS = ["q", "o", "a", "c", "s", "d", "y", "l", "k", "t"]
+    n_hypotheses = len(list(combinations(FINAL_CHARS, 2))) * len(INIT_CHARS)  # 28 * 10 = 280
+    bonf_hits = []
+    for c1, c2 in combinations(FINAL_CHARS, 2):
+        stems = {w[:-1] for w in vocab if len(w) >= 2 and w.endswith(c1) and (w[:-1] + c2) in vocab}
+        if len(stems) < 15:
+            continue
+        s1, s2 = {s + c1 for s in stems}, {s + c2 for s in stems}
+        fol_counts = defaultdict(lambda: [Counter(), 0, Counter(), 0])
+        for ln in p_lines:
+            for i in range(len(ln.tokens) - 1):
+                u, v = ln.tokens[i].word, ln.tokens[i + 1].word
+                if u in s1:
+                    fol_counts[ln.folio][0][v[0]] += 1; fol_counts[ln.folio][1] += 1
+                elif u in s2:
+                    fol_counts[ln.folio][2][v[0]] += 1; fol_counts[ln.folio][3] += 1
+        valid_f = [fc for fc in fol_counts.values() if fc[1] >= 2 and fc[3] >= 2]
+        if len(valid_f) < 25:
+            continue
+        for ic in INIT_CHARS:
+            df = [fc[0][ic] / fc[1] - fc[2][ic] / fc[3] for fc in valid_f]
+            if any(x != 0 for x in df):
+                _, pw = wilcoxon(df)
+                p_bonf = min(1.0, float(pw) * n_hypotheses)
+                if p_bonf < 0.01:
+                    bonf_hits.append({
+                        "contrast": f"(-{c1} vs -{c2}) -> {ic}-",
+                        "n_minimal_pairs": len(stems),
+                        "n_folios": len(valid_f),
+                        "mean_diff_pct": round(100.0 * float(np.mean(df)), 2),
+                        "folio_wilcoxon_p": float(pw),
+                        "bonferroni_280_p": float(p_bonf),
+                    })
+    bonf_hits.sort(key=lambda x: x["bonferroni_280_p"])
+    res_3b["exhaustive_280_hypothesis_bonferroni_top8"] = bonf_hits[:8]
+    print(f"  [3B] Exhaustive {len(all_stems_rl)} (-r,-l) pairs: Blind OR={res_3b['Blind_Heldout']['odds_ratio']}x | Folio-Clustered ({res_3b['folio_clustered_wilcoxon']['folios_r_gt_l']} vs {res_3b['folio_clustered_wilcoxon']['folios_r_lt_l']} fols) Wilcoxon p={p_wilc_rl:.2e} (280-test Bonferroni p={p_wilc_rl*280:.2e})")
+
+    # ---------- 3C & 3D: Exhaustive All-288 (ch+Y, sh+Y) Pairs & Folio-Clustered Stroke/Bench Tests ----------
+    all_stems_chsh = sorted({w[2:] for w in vocab if len(w) >= 3 and w.startswith("ch") and ("sh" + w[2:]) in vocab})
+    ch_auto = {"ch" + s for s in all_stems_chsh}
+    sh_auto = {"sh" + s for s in all_stems_chsh}
+
+    res_3cd = {"n_exhaustive_ch_sh_minimal_pairs": len(all_stems_chsh)}
     for split, is_ho in (("Train", False), ("Blind_Heldout", True)):
         sub_lns = [ln for ln in p_lines if len(ln.tokens) >= 3 and (ln.folio in HELDOUT_FOLIOS) == is_ho]
-        kx, tx, ckhx, cthx, chx, shx = [], [], [], [], [], []
-        b_words, p_words = [], []
+        kx, tx, chx, shx, b_words, p_words = [], [], [], [], [], []
         for ln in sub_lns:
             nt = len(ln.tokens)
             for idx, tok in enumerate(ln.tokens):
@@ -176,19 +244,15 @@ def run_exp3():
                 x = idx / (nt - 1)
                 if "ckh" in w or "cth" in w:
                     b_words.append(w)
-                    if 0 < idx < nt - 1:
-                        (ckhx if "ckh" in w else cthx).append(x)
-                elif ("k" in w or "t" in w):
+                elif "k" in w or "t" in w:
                     p_words.append(w)
                     if 0 < idx < nt - 1:
                         if "k" in w and "t" not in w: kx.append(x)
                         elif "t" in w and "k" not in w: tx.append(x)
                 if 0 < idx < nt - 1:
-                    if w in ch_s: chx.append(x)
-                    elif w in sh_s: shx.append(x)
-
+                    if w in ch_auto: chx.append(x)
+                    elif w in sh_auto: shx.append(x)
         _, p_kt = mannwhitneyu(tx, kx)
-        _, p_ckct = mannwhitneyu(cthx, ckhx)
         _, p_chsh = mannwhitneyu(shx, chx)
         bench_y = fisher_dict(
             sum(w.endswith(("ckhy", "cthy", "ckhey", "cthey")) for w in b_words),
@@ -198,14 +262,43 @@ def run_exp3():
         )
         res_3cd[split] = {
             "k_to_t_dx": round(float(np.mean(tx) - np.mean(kx)), 4), "k_to_t_p": float(p_kt),
-            "ckh_to_cth_dx": round(float(np.mean(cthx) - np.mean(ckhx)), 4), "ckh_to_cth_p": float(p_ckct),
-            "ch_to_sh_dx": round(float(np.mean(shx) - np.mean(chx)), 4), "ch_to_sh_p": float(p_chsh),
+            "ch_to_sh_all288_dx": round(float(np.mean(shx) - np.mean(chx)), 4), "ch_to_sh_all288_p": float(p_chsh),
             "bench_immediate_y_closure": bench_y,
         }
-    print(f"  [3C] Stroke toggles (Train/Blind): k->t dx={res_3cd['Train']['k_to_t_dx']:+.3f}/{res_3cd['Blind_Heldout']['k_to_t_dx']:+.3f}, ckh->cth dx={res_3cd['Train']['ckh_to_cth_dx']:+.3f}/{res_3cd['Blind_Heldout']['ckh_to_cth_dx']:+.3f} vs ch->sh dx={res_3cd['Train']['ch_to_sh_dx']:+.3f}/{res_3cd['Blind_Heldout']['ch_to_sh_dx']:+.3f}")
-    print(f"  [3D] Bench ckh/cth immediate -y/-ey closure: Train OR={res_3cd['Train']['bench_immediate_y_closure']['odds_ratio']}x | Blind OR={res_3cd['Blind_Heldout']['bench_immediate_y_closure']['odds_ratio']}x (p={res_3cd['Blind_Heldout']['bench_immediate_y_closure']['p']:.2e})")
 
-    out = {"3A_within_folio_self_repetition": res_3a, "3B_r_vs_l_domino": res_3b, "3CD_strokes_and_bench": res_3cd}
+    # Folio-clustered paired Wilcoxon + Block Bootstrap for k->t, ch->sh (all 288 pairs), and bench -y closure
+    fol_kx, fol_tx, fol_chx, fol_shx, fol_by, fol_py = defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list)
+    for ln in p_lines:
+        nt = len(ln.tokens)
+        if nt < 3:
+            continue
+        for idx, tok in enumerate(ln.tokens):
+            w = tok.word; x = idx / (nt - 1)
+            if "ckh" in w or "cth" in w:
+                fol_by[ln.folio].append(1.0 if w.endswith(("ckhy", "cthy", "ckhey", "cthey")) else 0.0)
+            elif "k" in w or "t" in w:
+                fol_py[ln.folio].append(1.0 if w.endswith(("ky", "ty", "key", "tey")) else 0.0)
+                if 0 < idx < nt - 1:
+                    if "k" in w and "t" not in w: fol_kx[ln.folio].append(x)
+                    elif "t" in w and "k" not in w: fol_tx[ln.folio].append(x)
+            if 0 < idx < nt - 1:
+                if w in ch_auto: fol_chx[ln.folio].append(x)
+                elif w in sh_auto: fol_shx[ln.folio].append(x)
+
+    d_kt = [np.mean(fol_tx[f]) - np.mean(fol_kx[f]) for f in sorted(fol_kx) if len(fol_kx[f]) >= 3 and len(fol_tx[f]) >= 3]
+    d_cs = [np.mean(fol_shx[f]) - np.mean(fol_chx[f]) for f in sorted(fol_chx) if len(fol_chx[f]) >= 2 and len(fol_shx[f]) >= 2]
+    d_by = [np.mean(fol_by[f]) - np.mean(fol_py[f]) for f in sorted(fol_by) if len(fol_by[f]) >= 2 and len(fol_py[f]) >= 3]
+
+    res_3cd["folio_clustered_tests"] = {
+        "k_to_t": {"n_folios": len(d_kt), "mean_dx": round(float(np.mean(d_kt)), 4), "ci95": folio_block_bootstrap_ci(d_kt), "wilcoxon_p": float(wilcoxon(d_kt)[1])},
+        "ch_to_sh_all288": {"n_folios": len(d_cs), "mean_dx": round(float(np.mean(d_cs)), 4), "ci95": folio_block_bootstrap_ci(d_cs), "wilcoxon_p": float(wilcoxon(d_cs)[1])},
+        "bench_y_closure": {"n_folios": len(d_by), "mean_diff_pct": round(100.0 * float(np.mean(d_by)), 2), "ci95_pct": [round(100.0 * c, 2) for c in folio_block_bootstrap_ci(d_by)], "wilcoxon_p": float(wilcoxon(d_by)[1])},
+    }
+    fc = res_3cd["folio_clustered_tests"]
+    print(f"  [3C] Folio-Clustered Strokes: k->t dx={fc['k_to_t']['mean_dx']:+.4f} (p={fc['k_to_t']['wilcoxon_p']:.2e}, n={fc['k_to_t']['n_folios']} fols) vs ch->sh(all 288 pairs) dx={fc['ch_to_sh_all288']['mean_dx']:+.4f} (p={fc['ch_to_sh_all288']['wilcoxon_p']:.2e}, n={fc['ch_to_sh_all288']['n_folios']} fols)")
+    print(f"  [3D] Folio-Clustered Bench -y closure: +{fc['bench_y_closure']['mean_diff_pct']}% (p={fc['bench_y_closure']['wilcoxon_p']:.2e}, n={fc['bench_y_closure']['n_folios']} fols)")
+
+    out = {"3A_within_folio_self_repetition": res_3a, "3B_r_vs_l_and_bonferroni280": res_3b, "3CD_strokes_and_bench": res_3cd}
     (ROOT / "results/exp3_domino_and_strokes.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
     return out
 

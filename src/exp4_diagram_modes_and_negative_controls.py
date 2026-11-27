@@ -1,27 +1,27 @@
 #!/usr/bin/env python3
 """
-Experiment 4: Local Diagram-Mode Couplings, Exception Disclosure, and Semantic Negative Controls.
+Experiment 4: Diagram-Mode Couplings, Leave-One-Folio-Out (LOFO) Blind Register Prediction,
+Exception Disclosure, and Semantic Negative Controls.
 
-Reports BOTH positive local diagram-register couplings AND negative lexical/semantic controls:
-  4A. Same-Folio Pharmaceutical Container Labels (@Lc, n=36 across 12 folios: 0% '-or/-ar',
-      len>=6 OR=6.53x, p=3.0e-5) vs. Cut-Herb Labels (@Lf, n=154 on the exact same 12 folios).
-  4B. Balneological Top->Bottom Vertical Page Gradient (excluding Paragraph Line 1, controlled
-      against Currier-B Starred Recipes) & Astro/Cosmo Radial Spoke->Ring '-y' Gradient.
-  4C. Full 10-Panel Disclosure of Quire-9 Astronomical/Cosmological Sheets (f67r1..f68v3),
-      documenting both the f67v1/f67r2 & f68r2 Sun/Moon contrasts AND the f68r3 outer-ring exception.
-  4D. Negative Semantic Controls: Herbal page-initial header words never match Pharmaceutical
-      cut-herb labels (0/127 multi-char), 148/152 repeated diagram labels collide across unrelated
-      object domains, and 12 Petersen/Stolfi identical-plant cross-references show no lexical
-      sharing above unrelated pairs (MW-U p=0.67).
+Includes:
+  4A. Same-Folio Pharmaceutical Container (@Lc) vs. Cut-Herb (@Lf) Contrast across all 12 folios
+      (including folio-level non-tie sign test: 9/9 folios have higher -or/-ar on @Lf than @Lc, p=0.0039).
+  4B. Spatial Gradients (Balneological vertical gradient excluding Line 1 vs. Recipes control;
+      Astro/Cosmo radial spoke-to-ring '-y' gradient).
+  4C. Out-of-Sample Leave-One-Folio-Out (LOFO) Blind Register/Diagram Prediction:
+        - Task 1: Predict Diagram Label (@L) vs. Paragraph (@P) on unseen folio (weights learned on N-1 folios)
+        - Task 2: Predict Top Inflow Half vs. Bottom Pool Half on unseen Balneological folio (LOFO)
+        - Task 3: Predict Container (@Lc) vs. Cut-Herb (@Lf) on unseen Pharmaceutical folio (LOFO log-odds)
+  4D. Full 10-Panel Quire-9 (f67-f68) Disclosure (including f68r3 outer-ring exception) & Negative Controls.
 """
 import json
 import math
 import re
 import sys
-from collections import Counter, defaultdict
+from collections import defaultdict
 from pathlib import Path
 import numpy as np
-from scipy.stats import fisher_exact, mannwhitneyu
+from scipy.stats import binomtest, fisher_exact, mannwhitneyu
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
@@ -40,14 +40,27 @@ def fisher_dict(a, b, c, d):
 
 
 def run_exp4():
-    print("\n=== EXP 4: DIAGRAM-MODE COUPLINGS, FULL f67-f68 DISCLOSURE & NEGATIVE CONTROLS ===")
+    print("\n=== EXP 4: DIAGRAM COUPLINGS, LEAVE-ONE-FOLIO-OUT BLIND PREDICTION & NEGATIVE CONTROLS ===")
     zl_file = ROOT / "data/ZL3b-n.txt"
     lines, tokens, fmeta = parse_ivtff(str(zl_file), exclude_uncertain=True)
 
-    # 4A: Same-folio @Lc vs @Lf across all 12 Pharmaceutical folios containing @Lc
+    # ---------- 4A: Same-Folio Pharmaceutical @Lc vs @Lf + Per-Folio Sign Test ----------
     lc_fols = sorted({t.folio for t in tokens if re.sub(r"^[@+*=~&]+", "", t.locus_type) == "Lc"})
     lc_w = [t.word for t in tokens if t.folio in lc_fols and re.sub(r"^[@+*=~&]+", "", t.locus_type) == "Lc"]
     lf_w = [t.word for t in tokens if t.folio in lc_fols and re.sub(r"^[@+*=~&]+", "", t.locus_type) == "Lf"]
+
+    lf_gt_lc, lc_gt_lf, ties = 0, 0, 0
+    fol_pairs_lc_lf = {}
+    for fol in lc_fols:
+        cw = [t.word for t in tokens if t.folio == fol and re.sub(r"^[@+*=~&]+", "", t.locus_type) == "Lc"]
+        fw = [t.word for t in tokens if t.folio == fol and re.sub(r"^[@+*=~&]+", "", t.locus_type) == "Lf"]
+        fol_pairs_lc_lf[fol] = (cw, fw)
+        rc = np.mean([w.endswith(("or", "ar")) for w in cw])
+        rf = np.mean([w.endswith(("or", "ar")) for w in fw])
+        if rf > rc: lf_gt_lc += 1
+        elif rc > rf: lc_gt_lf += 1
+        else: ties += 1
+
     res_4a = {
         "n_folios": len(lc_fols),
         "folios": lc_fols,
@@ -59,10 +72,16 @@ def run_exp4():
             sum(len(w) >= 6 for w in lc_w), sum(len(w) < 6 for w in lc_w),
             sum(len(w) >= 6 for w in lf_w), sum(len(w) < 6 for w in lf_w),
         ),
+        "per_folio_or_ar_sign_test": {
+            "lf_gt_lc_folios": lf_gt_lc,
+            "lc_gt_lf_folios": lc_gt_lf,
+            "tied_zero_folios": ties,
+            "two_sided_sign_p": round(float(binomtest(lf_gt_lc, lf_gt_lc + lc_gt_lf, 0.5).pvalue), 5),
+        },
     }
-    print(f"  [4A] Same-Folio Pharma @Lc(n={len(lc_w)}) vs @Lf(n={len(lf_w)}) across {len(lc_fols)} folios: -or/-ar={res_4a['same_folio_or_ar_final']['rate1_pct']}% vs {res_4a['same_folio_or_ar_final']['rate2_pct']}% (p={res_4a['same_folio_or_ar_final']['p']:.4f}), len>=6 OR={res_4a['same_folio_len_ge6']['odds_ratio']}x (p={res_4a['same_folio_len_ge6']['p']:.2e})")
+    print(f"  [4A] Pharma @Lc vs @Lf (12 fols): -or/-ar=0.0% vs 14.94% (per-folio sign test: {lf_gt_lc} vs {lc_gt_lf} folios, two-sided p={res_4a['per_folio_or_ar_sign_test']['two_sided_sign_p']})")
 
-    # 4B: Balneological vs Recipes vertical gradient (excluding Para Line 1) + Astro/Cosmo radial -y gradient
+    # ---------- 4B: Spatial Gradients ----------
     vert = {}
     for sname, scode in (("Balneological_B", "B"), ("Recipes_S_Control", "S")):
         tw, bw = [], []
@@ -81,7 +100,6 @@ def run_exp4():
             "top_vs_bot_edy": fisher_dict(sum(w.endswith("edy") for w in tw), sum(not w.endswith("edy") for w in tw),
                                           sum(w.endswith("edy") for w in bw), sum(not w.endswith("edy") for w in bw)),
         }
-
     ri = [t.word for t in tokens if t.section in ("A", "C") and re.sub(r"^[@+*=~&]+", "", t.locus_type) == "Ri"]
     ro = [t.word for t in tokens if t.section in ("A", "C") and re.sub(r"^[@+*=~&]+", "", t.locus_type) == "Ro"]
     cc = [t.word for t in tokens if t.section in ("A", "C") and re.sub(r"^[@+*=~&]+", "", t.locus_type) == "Cc"]
@@ -90,9 +108,96 @@ def run_exp4():
         sum(w.endswith("y") for w in cc), sum(not w.endswith("y") for w in cc),
     )
     vert["AstroCosmo_OuterSpoke_y_pct"] = round(100.0 * sum(w.endswith("y") for w in ro) / len(ro), 1)
-    print(f"  [4B] Balneo Top->Bot qo- (excl Line1): {vert['Balneological_B']['top_vs_bot_qo']['rate1_pct']}%->{vert['Balneological_B']['top_vs_bot_qo']['rate2_pct']}% (p={vert['Balneological_B']['top_vs_bot_qo']['p']:.2e}) vs Recipes Control p={vert['Recipes_S_Control']['top_vs_bot_qo']['p']:.2f}")
 
-    # 4C: Full 10-panel disclosure of f67-f68
+    # ---------- 4C: Leave-One-Folio-Out (LOFO) Out-of-Sample Blind Register/Diagram Prediction ----------
+    # LOFO Task 1: Predict which locus group on an unseen folio is Diagram Labels (@L, >=3 words) vs Paragraph (@P, >=10 words)
+    lp_fols = []
+    for fol in sorted(fmeta.keys()):
+        lw = [t.word for t in tokens if t.folio == fol and t.locus_class == "L"]
+        pw = [t.word for t in tokens if t.folio == fol and t.locus_class == "P"]
+        if len(lw) >= 3 and len(pw) >= 10:
+            lp_fols.append((fol, lw, pw))
+
+    def feat_lp(ws):
+        return np.array([
+            np.mean([w.startswith("o") for w in ws]),
+            np.mean([w.startswith("qo") for w in ws]),
+            np.mean([w.endswith("edy") for w in ws]),
+        ])
+
+    lp_correct = 0
+    for i, (fol, lw, pw) in enumerate(lp_fols):
+        # Learn mean difference vector w_dir exclusively on the OTHER N-1 folios!
+        w_dir = np.mean([feat_lp(l2) - feat_lp(p2) for j, (_, l2, p2) in enumerate(lp_fols) if j != i], axis=0)
+        if np.dot(w_dir, feat_lp(lw)) > np.dot(w_dir, feat_lp(pw)):
+            lp_correct += 1
+
+    # LOFO Task 2: Predict which half of an unseen Balneological folio is Top Inflow vs Bottom Pool (excl. Line 1)
+    bal_items = []
+    for fol in sorted({l.folio for l in lines if l.section == "B" and l.locus_class == "P"}):
+        fl = [l for l in lines if l.folio == fol and l.locus_class == "P"]
+        if len(fl) < 10:
+            continue
+        mid = len(fl) // 2
+        tw = [t.word for l in fl[:mid] if not l.is_para_start_line for t in l.tokens]
+        bw = [t.word for l in fl[mid:] if not l.is_para_start_line for t in l.tokens]
+        if len(tw) >= 5 and len(bw) >= 5:
+            bal_items.append((fol, tw, bw))
+
+    def feat_bal(ws):
+        return np.array([
+            np.mean([w.startswith("qo") for w in ws]),
+            np.mean([w.endswith("edy") for w in ws]),
+            np.mean([w.endswith(("ain", "aiin")) for w in ws]),
+        ])
+
+    bal_correct = 0
+    for i, (fol, tw, bw) in enumerate(bal_items):
+        w_dir = np.mean([feat_bal(t2) - feat_bal(b2) for j, (_, t2, b2) in enumerate(bal_items) if j != i], axis=0)
+        if np.dot(w_dir, feat_bal(tw)) > np.dot(w_dir, feat_bal(bw)):
+            bal_correct += 1
+
+    # LOFO Task 3: Predict which label group on an unseen Pharma folio is Apothecary Jar (@Lc) vs Cut Herb (@Lf)
+    # Using Naive Bayes log-likelihood ratio learned strictly on the OTHER 11 folios!
+    def token_cat(w):
+        if w.endswith(("or", "ar")): return 0  # open -or/-ar
+        if len(w) >= 6: return 1               # sealed long >=6
+        return 2                               # short non-or/ar
+
+    ph_items = [(f, fol_pairs_lc_lf[f][0], fol_pairs_lc_lf[f][1]) for f in lc_fols]
+    ph_correct = 0
+    for i, (fol, cw, fw) in enumerate(ph_items):
+        tr_c = [token_cat(w) for j, (_, c2, _) in enumerate(ph_items) if j != i for w in c2]
+        tr_f = [token_cat(w) for j, (_, _, f2) in enumerate(ph_items) if j != i for w in f2]
+        pc = (np.bincount(tr_c, minlength=3) + 0.5) / (len(tr_c) + 1.5)
+        pf = (np.bincount(tr_f, minlength=3) + 0.5) / (len(tr_f) + 1.5)
+        llr = np.log(pc / pf)
+        sc_c = float(np.mean([llr[token_cat(w)] for w in cw]))
+        sc_f = float(np.mean([llr[token_cat(w)] for w in fw]))
+        if sc_c > sc_f:
+            ph_correct += 1
+
+    res_lofo = {
+        "LOFO_Label_vs_Paragraph": {
+            "correct": lp_correct, "total_folios": len(lp_fols),
+            "accuracy_pct": round(100.0 * lp_correct / len(lp_fols), 1),
+            "binom_p": float(binomtest(lp_correct, len(lp_fols), 0.5, alternative="greater").pvalue),
+        },
+        "LOFO_Balneo_TopInflow_vs_BottomPool": {
+            "correct": bal_correct, "total_folios": len(bal_items),
+            "accuracy_pct": round(100.0 * bal_correct / len(bal_items), 1),
+            "binom_p": float(binomtest(bal_correct, len(bal_items), 0.5, alternative="greater").pvalue),
+        },
+        "LOFO_Pharma_JarLc_vs_HerbLf": {
+            "correct": ph_correct, "total_folios": len(ph_items),
+            "accuracy_pct": round(100.0 * ph_correct / len(ph_items), 1),
+            "binom_p": float(binomtest(ph_correct, len(ph_items), 0.5, alternative="greater").pvalue),
+        },
+    }
+    print(f"  [4C] Leave-One-Folio-Out Blind Prediction:")
+    print(f"       @L vs @P={lp_correct}/{len(lp_fols)} ({res_lofo['LOFO_Label_vs_Paragraph']['accuracy_pct']}%, p={res_lofo['LOFO_Label_vs_Paragraph']['binom_p']:.2e}) | Balneo Top vs Bot={bal_correct}/{len(bal_items)} ({res_lofo['LOFO_Balneo_TopInflow_vs_BottomPool']['accuracy_pct']}%, p={res_lofo['LOFO_Balneo_TopInflow_vs_BottomPool']['binom_p']:.2e}) | Pharma @Lc vs @Lf={ph_correct}/{len(ph_items)} ({res_lofo['LOFO_Pharma_JarLc_vs_HerbLf']['accuracy_pct']}%, p={res_lofo['LOFO_Pharma_JarLc_vs_HerbLf']['binom_p']:.4f})")
+
+    # ---------- 4D: Full 10-Panel f67-f68 Disclosure & Negative Semantic Controls ----------
     f67_68 = {}
     for fol in sorted(f for f in fmeta if f.startswith(("f67", "f68"))):
         ws = [t.word for t in tokens if t.folio == fol]
@@ -103,9 +208,7 @@ def run_exp4():
             "n_diagram": len(np_w),
             "ee_eo_diagram_pct": round(100.0 * sum(("ee" in w or "eo" in w) for w in np_w) / max(len(np_w), 1), 1),
         }
-    print(f"  [4C] Full f67-f68 disclosure: f67v1(Sun)={f67_68['f67v1']['ee_eo_diagram_pct']}% vs f67r2(Moon)={f67_68['f67r2']['ee_eo_diagram_pct']}% (exception f68r3={f67_68['f68r3']['ee_eo_diagram_pct']}% disclosed)")
 
-    # 4D: Negative semantic controls (Herbal headers vs Pharma labels; Same-plant Jaccard)
     herbal_p = defaultdict(list)
     for t in tokens:
         if t.section == "H" and t.locus_class == "P":
@@ -152,9 +255,14 @@ def run_exp4():
         "unrelated_median_jaccard_pct": round(100.0 * float(np.median(bg_jacs)), 2),
         "same_plant_mannwhitney_p": round(float(p_sp), 4),
     }
-    print(f"  [4D] Negative controls: Herbal multi-char header in Pharma labels={len(multi_matches)}/{len(headers)-1} | Same-plant median Jaccard={res_4d['same_plant_median_jaccard_pct']}% vs bg {res_4d['unrelated_median_jaccard_pct']}% (p={res_4d['same_plant_mannwhitney_p']})")
 
-    out = {"4A_same_folio_pharma_Lc_vs_Lf": res_4a, "4B_spatial_gradients": vert, "4C_full_f67_f68_panels": f67_68, "4D_negative_semantic_controls": res_4d}
+    out = {
+        "4A_same_folio_pharma_Lc_vs_Lf": res_4a,
+        "4B_spatial_gradients": vert,
+        "4C_leave_one_folio_out_blind_prediction": res_lofo,
+        "4D_full_f67_f68_panels": f67_68,
+        "4E_negative_semantic_controls": res_4d,
+    }
     (ROOT / "results/exp4_diagram_and_negatives.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
     return out
 
