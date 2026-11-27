@@ -21,7 +21,7 @@
       "correct": 13,
       "total_folios": 19,
       "accuracy_pct": 68.4,
-      "two_sided_sign_flip_perm_p": 0.39292,
+      "two_sided_sign_flip_perm_p": 0.39232,
       "perm_mode": "mc_5000_flips",
       "fold0_selected_top8_features": [
         "q-",
@@ -38,7 +38,7 @@
       "correct": 10,
       "total_folios": 12,
       "accuracy_pct": 83.3,
-      "two_sided_sign_flip_perm_p": 0.16113,
+      "two_sided_sign_flip_perm_p": 0.16211,
       "perm_mode": "exact_4096_flips",
       "fold0_selected_top8_features": [
         "-r",

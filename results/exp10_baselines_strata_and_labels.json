@@ -1,0 +1,446 @@
+{
+  "10A_assumption_free_model_baselines": {
+    "n_heldout_tokens": 2392,
+    "cross_entropy_bits_per_word": {
+      "B1_WordUnigram_Char1g_ZeroSlot": 12.5732,
+      "B2_WordUnigram_Char3g_ZeroSlot": 11.1653,
+      "B3_WordBigram_Interpolated_ZeroSlot": 11.1532,
+      "M3_Raw_Char3g_Plus_RawEdgePosition_ZeroSlot": 10.9884,
+      "M4_Raw_Char3g_Pos_Plus_Raw2CharDomino_ZeroSlot": 10.8229,
+      "gain_M4Raw_over_B2_bits_per_word": 0.3424,
+      "gain_M4Raw_over_WordBigram_B3_bits_per_word": 0.3303
+    },
+    "unseen_token_prediction_tasks": {
+      "next_word_initial_char_top3_acc_marginal_pct": 56.98,
+      "next_word_initial_char_top3_acc_M4Raw_pct": 63.16,
+      "line_final_token_mean_bits_gained": 0.4754,
+      "top8_highest_surprise_unseen_tokens": [
+        {
+          "folio": "f107r",
+          "line": "8",
+          "pos": 9,
+          "word": "okiroley",
+          "bits": 45.99
+        },
+        {
+          "folio": "f107r",
+          "line": "32",
+          "pos": 0,
+          "word": "salxar",
+          "bits": 40.59
+        },
+        {
+          "folio": "f88r",
+          "line": "10",
+          "pos": 8,
+          "word": "cheojam",
+          "bits": 39.96
+        },
+        {
+          "folio": "f111r",
+          "line": "31",
+          "pos": 2,
+          "word": "shkeyqokeaiin",
+          "bits": 39.02
+        },
+        {
+          "folio": "f107r",
+          "line": "24",
+          "pos": 9,
+          "word": "aiinpchod",
+          "bits": 37.48
+        },
+        {
+          "folio": "f107r",
+          "line": "49",
+          "pos": 9,
+          "word": "raithty",
+          "bits": 37.06
+        },
+        {
+          "folio": "f107r",
+          "line": "37",
+          "pos": 0,
+          "word": "ychklkaiin",
+          "bits": 36.59
+        },
+        {
+          "folio": "f107r",
+          "line": "45",
+          "pos": 4,
+          "word": "qokokil",
+          "bits": 33.92
+        }
+      ]
+    }
+  },
+  "10B_four_stratum_lofo_anomaly_scanner": {
+    "1_Pure_Prose_Pages_P": {
+      "n_folios": 162,
+      "top6_outliers": [
+        {
+          "folio": "f27v",
+          "section": "H",
+          "language": "A",
+          "quire": "D",
+          "n_tokens": 61,
+          "char3g_bits_per_char": 2.96,
+          "domino_violation_bits": 0.3137,
+          "within_stratum_char3g_z": 1.4,
+          "within_stratum_domino_z": 3.46,
+          "within_stratum_composite_z": 2.43
+        },
+        {
+          "folio": "f26r",
+          "section": "H",
+          "language": "B",
+          "quire": "D",
+          "n_tokens": 89,
+          "char3g_bits_per_char": 2.988,
+          "domino_violation_bits": -0.0625,
+          "within_stratum_char3g_z": 2.71,
+          "within_stratum_domino_z": 1.86,
+          "within_stratum_composite_z": 2.29
+        },
+        {
+          "folio": "f34r",
+          "section": "H",
+          "language": "B",
+          "quire": "E",
+          "n_tokens": 149,
+          "char3g_bits_per_char": 2.847,
+          "domino_violation_bits": -0.0128,
+          "within_stratum_char3g_z": 1.96,
+          "within_stratum_domino_z": 2.34,
+          "within_stratum_composite_z": 2.15
+        },
+        {
+          "folio": "f57r",
+          "section": "H",
+          "language": "B",
+          "quire": "H",
+          "n_tokens": 87,
+          "char3g_bits_per_char": 2.67,
+          "domino_violation_bits": 0.0203,
+          "within_stratum_char3g_z": 1.02,
+          "within_stratum_domino_z": 2.66,
+          "within_stratum_composite_z": 1.84
+        },
+        {
+          "folio": "f24v",
+          "section": "H",
+          "language": "A",
+          "quire": "C",
+          "n_tokens": 84,
+          "char3g_bits_per_char": 3.093,
+          "domino_violation_bits": -0.0295,
+          "within_stratum_char3g_z": 1.94,
+          "within_stratum_domino_z": 0.86,
+          "within_stratum_composite_z": 1.4
+        },
+        {
+          "folio": "f90r1",
+          "section": "H",
+          "language": "A",
+          "quire": "O",
+          "n_tokens": 69,
+          "char3g_bits_per_char": 2.746,
+          "domino_violation_bits": 0.1497,
+          "within_stratum_char3g_z": 0.54,
+          "within_stratum_domino_z": 2.22,
+          "within_stratum_composite_z": 1.38
+        }
+      ]
+    },
+    "2_Composite_Prose_And_Diagram_Pages": {
+      "n_folios": 44,
+      "top6_outliers": [
+        {
+          "folio": "f49v",
+          "section": "H",
+          "language": "A",
+          "quire": "G",
+          "n_tokens": 162,
+          "p_share": 0.88,
+          "char3g_bits_per_char": 3.317,
+          "domino_violation_bits": 0.0378,
+          "within_stratum_char3g_z": 2.21,
+          "within_stratum_domino_z": 1.3,
+          "within_stratum_composite_z": 1.76
+        },
+        {
+          "folio": "f11v",
+          "section": "H",
+          "language": "A",
+          "quire": "B",
+          "n_tokens": 49,
+          "p_share": 0.98,
+          "char3g_bits_per_char": 2.932,
+          "domino_violation_bits": 0.219,
+          "within_stratum_char3g_z": 1.03,
+          "within_stratum_domino_z": 2.12,
+          "within_stratum_composite_z": 1.58
+        },
+        {
+          "folio": "f66r",
+          "section": "T",
+          "language": "B",
+          "quire": "H",
+          "n_tokens": 345,
+          "p_share": 0.85,
+          "char3g_bits_per_char": 3.216,
+          "domino_violation_bits": -0.0642,
+          "within_stratum_char3g_z": 1.9,
+          "within_stratum_domino_z": 0.84,
+          "within_stratum_composite_z": 1.37
+        },
+        {
+          "folio": "f17r",
+          "section": "H",
+          "language": "A",
+          "quire": "C",
+          "n_tokens": 79,
+          "p_share": 0.97,
+          "char3g_bits_per_char": 3.04,
+          "domino_violation_bits": 0.052,
+          "within_stratum_char3g_z": 1.36,
+          "within_stratum_domino_z": 1.37,
+          "within_stratum_composite_z": 1.36
+        },
+        {
+          "folio": "f68r1",
+          "section": "A",
+          "language": "?",
+          "quire": "I",
+          "n_tokens": 63,
+          "p_share": 0.49,
+          "char3g_bits_per_char": 2.567,
+          "domino_violation_bits": 0.1642,
+          "within_stratum_char3g_z": -0.08,
+          "within_stratum_domino_z": 1.87,
+          "within_stratum_composite_z": 0.89
+        },
+        {
+          "folio": "f100v",
+          "section": "P",
+          "language": "A",
+          "quire": "S",
+          "n_tokens": 92,
+          "p_share": 0.85,
+          "char3g_bits_per_char": 2.733,
+          "domino_violation_bits": -0.0049,
+          "within_stratum_char3g_z": 0.43,
+          "within_stratum_domino_z": 1.11,
+          "within_stratum_composite_z": 0.77
+        }
+      ]
+    },
+    "3_Diagram_Label_Streams_L": {
+      "n_folios": 38,
+      "top6_outliers": [
+        {
+          "folio": "f49v",
+          "section": "H",
+          "language": "A",
+          "quire": "G",
+          "n_tokens": 20,
+          "char3g_bits_per_char": 9.644,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": 5.12,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": 5.12
+        },
+        {
+          "folio": "f66r",
+          "section": "T",
+          "language": "B",
+          "quire": "H",
+          "n_tokens": 51,
+          "char3g_bits_per_char": 6.631,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": 2.72,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": 2.72
+        },
+        {
+          "folio": "f68r3",
+          "section": "A",
+          "language": "?",
+          "quire": "I",
+          "n_tokens": 16,
+          "char3g_bits_per_char": 4.028,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": 0.65,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": 0.65
+        },
+        {
+          "folio": "f69r",
+          "section": "C",
+          "language": "?",
+          "quire": "J",
+          "n_tokens": 47,
+          "char3g_bits_per_char": 3.558,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": 0.28,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": 0.28
+        },
+        {
+          "folio": "f75v",
+          "section": "B",
+          "language": "B",
+          "quire": "M",
+          "n_tokens": 36,
+          "char3g_bits_per_char": 3.442,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": 0.18,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": 0.18
+        },
+        {
+          "folio": "f99r",
+          "section": "P",
+          "language": "A",
+          "quire": "S",
+          "n_tokens": 35,
+          "char3g_bits_per_char": 3.351,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": 0.11,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": 0.11
+        }
+      ]
+    },
+    "4_Circular_Ring_And_Symbol_Streams_RC": {
+      "n_folios": 27,
+      "top6_outliers": [
+        {
+          "folio": "f57v",
+          "section": "C",
+          "language": "?",
+          "quire": "H",
+          "n_tokens": 173,
+          "char3g_bits_per_char": 7.178,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": 4.81,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": 4.81
+        },
+        {
+          "folio": "f68r2",
+          "section": "A",
+          "language": "?",
+          "quire": "I",
+          "n_tokens": 19,
+          "char3g_bits_per_char": 3.822,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": 1.02,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": 1.02
+        },
+        {
+          "folio": "f67v2",
+          "section": "C",
+          "language": "?",
+          "quire": "I",
+          "n_tokens": 18,
+          "char3g_bits_per_char": 3.463,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": 0.62,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": 0.62
+        },
+        {
+          "folio": "f69v",
+          "section": "C",
+          "language": "?",
+          "quire": "J",
+          "n_tokens": 136,
+          "char3g_bits_per_char": 3.064,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": 0.17,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": 0.17
+        },
+        {
+          "folio": "f67r1",
+          "section": "A",
+          "language": "?",
+          "quire": "I",
+          "n_tokens": 126,
+          "char3g_bits_per_char": 2.93,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": 0.02,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": 0.02
+        },
+        {
+          "folio": "f72v1",
+          "section": "Z",
+          "language": "?",
+          "quire": "K",
+          "n_tokens": 72,
+          "char3g_bits_per_char": 2.885,
+          "domino_violation_bits": null,
+          "within_stratum_char3g_z": -0.03,
+          "within_stratum_domino_z": 0.0,
+          "within_stratum_composite_z": -0.03
+        }
+      ]
+    }
+  },
+  "10C_diagram_label_cross_folio_probe": {
+    "La": {
+      "n_folios": 1,
+      "mean_cross_folio_exact_word_jaccard_pct": 0.0,
+      "mean_cross_folio_3char_stem_jaccard_pct": 0.0,
+      "recurring_exact_labels": []
+    },
+    "Lc": {
+      "n_folios": 9,
+      "mean_cross_folio_exact_word_jaccard_pct": 0.0,
+      "mean_cross_folio_3char_stem_jaccard_pct": 8.0,
+      "recurring_exact_labels": []
+    },
+    "Lf": {
+      "n_folios": 13,
+      "mean_cross_folio_exact_word_jaccard_pct": 0.59,
+      "mean_cross_folio_3char_stem_jaccard_pct": 10.43,
+      "recurring_exact_labels": [
+        "okol (6 pairs)",
+        "otoldy (3 pairs)",
+        "chor (1 pairs)",
+        "otoky (1 pairs)",
+        "otor (1 pairs)",
+        "otaly (1 pairs)"
+      ]
+    },
+    "Ln": {
+      "n_folios": 6,
+      "mean_cross_folio_exact_word_jaccard_pct": 0.65,
+      "mean_cross_folio_3char_stem_jaccard_pct": 10.16,
+      "recurring_exact_labels": [
+        "otoly (1 pairs)",
+        "otedy (1 pairs)"
+      ]
+    },
+    "Lz": {
+      "n_folios": 12,
+      "mean_cross_folio_exact_word_jaccard_pct": 1.68,
+      "mean_cross_folio_3char_stem_jaccard_pct": 17.2,
+      "recurring_exact_labels": [
+        "otaly (6 pairs)",
+        "otal (6 pairs)",
+        "oky (6 pairs)",
+        "okeey (6 pairs)",
+        "okal (3 pairs)",
+        "okeody (3 pairs)"
+      ]
+    },
+    "CrossCategory_Lf_vs_Ln_Baseline": {
+      "mean_cross_folio_exact_word_jaccard_pct": 0.64,
+      "mean_cross_folio_3char_stem_jaccard_pct": 7.62
+    }
+  }
+}

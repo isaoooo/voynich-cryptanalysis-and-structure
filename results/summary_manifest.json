@@ -1,5 +1,7 @@
 {
-  "total_runtime_sec": 539.8,
+  "version": "1.3.0",
+  "mode": "fast_structural_cached_cryptanalysis",
+  "runtime_sec": 87.2,
   "headline_summary": {
     "exp1_greshko_pliny_cov_pct": 21.8,
     "exp1_greshko_dante_cov_pct": 33.9,
@@ -14,11 +16,15 @@
     "exp4_lofo_label_vs_para_acc_pct": 97.1,
     "exp5_friedman_fsg_r_vs_l_p": 1.33784313286684e-17,
     "exp5_currier_cd_r_vs_l_p": 1.2860134279103103e-09,
-    "exp6_excess_mi_lag1_bits": 0.20316,
-    "exp6_excess_mi_lag2_bits": 0.00791,
+    "exp6_excess_mi_lag1_bits": 0.18658,
+    "exp6_excess_mi_lag2_bits": 0.00698,
     "exp7_nested81_label_vs_para_acc_pct": 100.0,
     "exp7_currier_ab_loqo_acc_pct": 98.5,
     "exp8_heldout_ce_gain_bits_per_word": 0.441,
-    "exp8_top_morph_outlier_folio": "f57v"
+    "exp8_top_prose_outlier_folio": "f66r",
+    "exp9_cmi_given_word_state_excess_bits": 0.00894,
+    "exp9_currier_ab_suffix_only_loqo_pct": 98.5,
+    "exp9_currier_ab_herbal_only_loqo_pct": 100.0,
+    "exp10_zero_slot_m4raw_gain_bits": 0.3424
   }
 }

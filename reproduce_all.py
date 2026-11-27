@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """
 Master Reproducibility Runner
-Executes all eight verification experiments from scratch using only relative paths
+Executes all ten verification experiments from scratch using only relative paths
 and writes machine-readable JSON outputs to `results/`.
 
 Usage:
     python3 reproduce_all.py
+    python3 reproduce_all.py --fast-structural-only   # Runs exp3–exp10 (~45s) for CI checks
 """
+import argparse
 import json
 import sys
 import time
@@ -21,14 +23,24 @@ from exp5_transcriber_robustness import run_exp5
 from exp6_transition_matrix_memory_and_dialects import run_exp6
 from exp7_nested_cv_and_quire_generalization import run_exp7
 from exp8_generative_model_and_anomaly_ranking import run_exp8
+from exp9_conditional_markov_and_currier_ab_decomposition import run_exp9
+from exp10_model_baselines_and_stratum_anomalies import run_exp10
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite")
+    parser.add_argument(
+        "--fast-structural-only",
+        action="store_true",
+        help="Run structural experiments exp3–exp10 (~45s) and reuse cached exp1–exp2 JSONs.",
+    )
+    args = parser.parse_args()
+
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — FULL 8-EXPERIMENT REPRODUCIBILITY SUITE")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.3.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -37,11 +49,20 @@ def main():
     r6 = run_exp6()
     r7 = run_exp7()
     r8 = run_exp8()
-    r1 = run_exp1()
-    r2 = run_exp2()
+    r9 = run_exp9()
+    r10 = run_exp10()
+
+    if args.fast_structural_only:
+        r1 = json.loads((ROOT / "results/exp1_official_naibbe.json").read_text(encoding="utf-8"))["results"]
+        r2 = json.loads((ROOT / "results/exp2_syllable_and_contraction.json").read_text(encoding="utf-8"))["results"]
+    else:
+        r1 = run_exp1()
+        r2 = run_exp2()
 
     manifest = {
-        "total_runtime_sec": round(time.time() - t0, 1),
+        "version": "1.3.0",
+        "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
+        "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
             "exp1_greshko_pliny_cov_pct": r1["PosCtrl_GreshkoOfficial_Pliny_Latin"]["lex5_cov_pct"],
             "exp1_greshko_dante_cov_pct": r1["PosCtrl_GreshkoOfficial_Dante_Ital"]["lex5_cov_pct"],
@@ -61,12 +82,17 @@ def main():
             "exp7_nested81_label_vs_para_acc_pct": r7["7A_nested_lofo_and_sign_flip_permutation"]["Label_vs_Paragraph_81feat_NestedLOFO"]["accuracy_pct"],
             "exp7_currier_ab_loqo_acc_pct": r7["7B_folio_vs_quire_page_classification"]["MultiQuire_Currier_A_vs_B"]["nested_LOQO_leave_one_quire_out"]["accuracy_pct"],
             "exp8_heldout_ce_gain_bits_per_word": r8["8A_factored_generative_grammar"]["heldout_cross_entropy_bits_per_word"]["total_gain_bits_per_word"],
-            "exp8_top_morph_outlier_folio": r8["8B_manuscript_wide_anomaly_scanner"]["top12_morphological_outlier_folios"][0]["folio"],
+            "exp8_top_prose_outlier_folio": r8["8B_mode_and_dialect_separated_lofo_scanner"]["top10_prose_dominant_outliers"][0]["folio"],
+            "exp9_cmi_given_word_state_excess_bits": r9["9A_conditional_mutual_information"]["word_state_conditioned_CMI_I_Ei_Oi2_given_Oi1_Ei1"]["bias_corrected_excess_bits"],
+            "exp9_currier_ab_suffix_only_loqo_pct": r9["9B_currier_ab_feature_family_ablation"]["Suffixes_Only"]["loqo_accuracy_pct"],
+            "exp9_currier_ab_herbal_only_loqo_pct": r9["9B_herbal_only_currier_ab_loqo"]["loqo_accuracy_pct"],
+            "exp10_zero_slot_m4raw_gain_bits": r10["10A_assumption_free_model_baselines"]["cross_entropy_bits_per_word"]["gain_M4Raw_over_B2_bits_per_word"],
         },
     }
     (ROOT / "results/summary_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+
     print("\n" + "=" * 88)
-    print(f"ALL 8 EXPERIMENTS REPRODUCED CLEANLY IN {manifest['total_runtime_sec']}s -> results/summary_manifest.json")
+    print(f"SUITE COMPLETED CLEANLY IN {manifest['runtime_sec']}s -> results/summary_manifest.json")
     print("=" * 88)
 
 

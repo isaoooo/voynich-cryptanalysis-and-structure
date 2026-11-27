@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Experiment 6: Full Within-Folio-Controlled Ending->Onset Transition Matrix,
-Multi-Step Memory Decay (Lag 1 vs. Lag 2 vs. Lag 3), Line-Zone Invariance,
-and Currier A vs. Currier B Dialect Universality (Proposal 1).
+Experiment 6: Within-Folio Line-Position-Stratified Ending->Onset Transition Matrix,
+Multi-Step Memory Decay (Lag 1 vs. Lag 2 vs. Lag 3 with 2,000 Permutations),
+Line-Zone Invariance, and Currier A vs. Currier B Dialect Universality.
 """
 import json
 import math
@@ -22,82 +22,113 @@ END_CLASSES = ["-edy", "-Xy/-ey", "-y", "-dy", "-r", "-l", "-in/-aiin", "-s", "-
 ONS_CLASSES = ["qo-", "oK-", "o-", "ch-", "sh-", "a-", "d-", "l-", "y-", "s-"]
 
 
-def compute_mi_bits(pairs):
-    n = len(pairs)
-    if n == 0:
+def mi_from_2d_counts(counts_2d: np.ndarray) -> float:
+    n = float(counts_2d.sum())
+    if n <= 0:
         return 0.0
-    ca, cb, cab = Counter(), Counter(), Counter(pairs)
-    for a, b in pairs:
-        ca[a] += 1; cb[b] += 1
-    mi = 0.0
-    for (a, b), c in cab.items():
-        mi += (c / n) * math.log2((c * n) / (ca[a] * cb[b]))
-    return mi
+    p_xy = counts_2d / n
+    p_x = p_xy.sum(axis=1, keepdims=True)
+    p_y = p_xy.sum(axis=0, keepdims=True)
+    denom = p_x * p_y
+    nz = counts_2d > 0
+    return float(np.sum(p_xy[nz] * np.log2(p_xy[nz] / denom[nz])))
 
 
 def run_exp6():
-    print("\n=== EXP 6: TRANSITION MATRIX, MULTI-STEP MEMORY (LAGS 1-3) & CURRIER A/B UNIVERSALITY ===")
+    print("\n=== EXP 6: TRANSITION MATRIX, MULTI-STEP MEMORY (2,000 SHUFFLES) & CURRIER A/B UNIVERSALITY ===")
     lines, _, _ = parse_ivtff(str(ROOT / "data/ZL3b-n.txt"), exclude_uncertain=True)
     p_lines = [ln for ln in lines if ln.locus_class == "P" and len(ln.tokens) >= 4]
 
-    # ---------- 6A: Full 10x10 Ending -> Onset Transition Matrix vs. 300x Within-Folio Shuffled Null ----------
+    e_all = END_CLASSES + ["other"]
+    o_all = ONS_CLASSES + ["other"]
+    e2i = {c: i for i, c in enumerate(e_all)}
+    o2i = {c: i for i, c in enumerate(o_all)}
+    Ke, Ko = len(e_all), len(o_all)
+
+    # Map unique words to integer IDs once for fast 2,000x vectorized permutation
+    uniq_words = sorted({t.word for ln in p_lines for t in ln.tokens})
+    w2tid = {w: i for i, w in enumerate(uniq_words)}
+    tok_e = np.array([e2i.get(word_ending_class(w), Ke - 1) for w in uniq_words], dtype=np.int32)
+    tok_o = np.array([o2i.get(word_onset_class(w), Ko - 1) for w in uniq_words], dtype=np.int32)
+
     fol_lines = defaultdict(list)
-    obs_eo = Counter()
     for ln in p_lines:
-        ws = [t.word for t in ln.tokens]
-        fol_lines[ln.folio].append(ws)
-        for i in range(len(ws) - 1):
-            obs_eo[(word_ending_class(ws[i]), word_onset_class(ws[i + 1]))] += 1
+        fol_lines[ln.folio].append([w2tid[t.word] for t in ln.tokens])
 
-    rng = np.random.default_rng(42)
-    exp_eo = Counter()
-    n_shuf = 300
-    # Stratify shuffle WITHIN each folio by line role (Line-Initial idx==0, Line-Interior, Line-Final idx==L-1)
-    # so line-boundary marginals (e.g. line-final '-m', line-start 'd-/y-/s-') are 100% preserved in the null!
-    obs_lags = {1: [], 2: [], 3: []}
-    for ln in p_lines:
-        ws = [t.word for t in ln.tokens]
-        for lag in (1, 2, 3):
-            for i in range(len(ws) - lag):
-                obs_lags[lag].append((word_ending_class(ws[i]), word_onset_class(ws[i + lag])))
-    obs_mi = {lag: compute_mi_bits(obs_lags[lag]) for lag in (1, 2, 3)}
+    # Assign contiguous global slot indices across manuscript so lag pairs are simple index gathers
+    total_slots = sum(len(ws) for lns in fol_lines.values() for ws in lns)
+    obs_slot_tid = np.empty(total_slots, dtype=np.int32)
+    lag_src = {1: [], 2: [], 3: []}
+    lag_dst = {1: [], 2: [], 3: []}
+    fol_specs = []
 
-    fol_pools = {}
-    for fol, lns in fol_lines.items():
-        inits = np.array([ws[0] for ws in lns], dtype=object)
-        meds = np.array([w for ws in lns for w in ws[1:-1]], dtype=object)
-        fins = np.array([ws[-1] for ws in lns], dtype=object)
-        lens = [len(ws) for ws in lns]
-        fol_pools[fol] = (inits, meds, fins, lens)
-
-    null_mi_accum = {1: [], 2: [], 3: []}
-    for rep in range(n_shuf):
-        lag_pairs_rep = {1: [], 2: [], 3: []} if rep < 40 else None
-        for fol, (inits, meds, fins, lens) in fol_pools.items():
-            rng.shuffle(inits)
-            rng.shuffle(meds)
-            rng.shuffle(fins)
-            m_pos = 0
-            for li, L in enumerate(lens):
-                m_cnt = L - 2
-                seg = [inits[li], *meds[m_pos:m_pos + m_cnt], fins[li]]
-                m_pos += m_cnt
-                for i in range(L - 1):
-                    exp_eo[(word_ending_class(seg[i]), word_onset_class(seg[i + 1]))] += 1.0 / n_shuf
-                if lag_pairs_rep is not None:
-                    for lag in (1, 2, 3):
-                        for i in range(L - lag):
-                            lag_pairs_rep[lag].append((word_ending_class(seg[i]), word_onset_class(seg[i + lag])))
-        if lag_pairs_rep is not None:
+    cursor = 0
+    for fol in sorted(fol_lines):
+        lns = fol_lines[fol]
+        init_pos, med_pos, fin_pos = [], [], []
+        init_vals, med_vals, fin_vals = [], [], []
+        for ws in lns:
+            L = len(ws)
+            obs_slot_tid[cursor:cursor + L] = ws
+            init_pos.append(cursor); init_vals.append(ws[0])
+            fin_pos.append(cursor + L - 1); fin_vals.append(ws[-1])
+            for m_i in range(1, L - 1):
+                med_pos.append(cursor + m_i)
+                med_vals.append(ws[m_i])
             for lag in (1, 2, 3):
-                null_mi_accum[lag].append(compute_mi_bits(lag_pairs_rep[lag]))
+                for i in range(L - lag):
+                    lag_src[lag].append(cursor + i)
+                    lag_dst[lag].append(cursor + i + lag)
+            cursor += L
+        fol_specs.append((
+            np.array(init_pos, dtype=np.int32), np.array(init_vals, dtype=np.int32),
+            np.array(med_pos, dtype=np.int32), np.array(med_vals, dtype=np.int32),
+            np.array(fin_pos, dtype=np.int32), np.array(fin_vals, dtype=np.int32),
+        ))
+
+    lag_src = {k: np.array(v, dtype=np.int32) for k, v in lag_src.items()}
+    lag_dst = {k: np.array(v, dtype=np.int32) for k, v in lag_dst.items()}
+
+    obs_counts = {}
+    obs_mi = {}
+    for lag in (1, 2, 3):
+        ea = tok_e[obs_slot_tid[lag_src[lag]]]
+        oa = tok_o[obs_slot_tid[lag_dst[lag]]]
+        c2d = np.bincount(ea * Ko + oa, minlength=Ke * Ko).reshape(Ke, Ko)
+        obs_counts[lag] = c2d
+        obs_mi[lag] = mi_from_2d_counts(c2d)
+
+    # 2,000 iterations of Line-Position-Stratified Within-Folio Shuffle
+    n_shuf = 2000
+    rng = np.random.default_rng(42)
+    sim_slot_tid = np.empty(total_slots, dtype=np.int32)
+    exp_eo_2d = np.zeros((Ke, Ko), dtype=np.float64)
+    null_mi = {1: np.empty(n_shuf, dtype=np.float64), 2: np.empty(n_shuf, dtype=np.float64), 3: np.empty(n_shuf, dtype=np.float64)}
+
+    for rep in range(n_shuf):
+        for ip, iv, mp, mv, fp, fv in fol_specs:
+            rng.shuffle(iv)
+            rng.shuffle(mv)
+            rng.shuffle(fv)
+            sim_slot_tid[ip] = iv
+            sim_slot_tid[mp] = mv
+            sim_slot_tid[fp] = fv
+        for lag in (1, 2, 3):
+            ea = tok_e[sim_slot_tid[lag_src[lag]]]
+            oa = tok_o[sim_slot_tid[lag_dst[lag]]]
+            c2d = np.bincount(ea * Ko + oa, minlength=Ke * Ko).reshape(Ke, Ko)
+            if lag == 1:
+                exp_eo_2d += c2d / n_shuf
+            null_mi[lag][rep] = mi_from_2d_counts(c2d)
 
     matrix_table = {}
     for ec in END_CLASSES:
+        ei = e2i[ec]
         row = {}
         for oc in ONS_CLASSES:
-            ob = obs_eo[(ec, oc)]
-            ex = exp_eo[(ec, oc)]
+            oi = o2i[oc]
+            ob = int(obs_counts[1][ei, oi])
+            ex = float(exp_eo_2d[ei, oi])
             ratio = round(ob / max(ex, 0.5), 2)
             z = round((ob - ex) / math.sqrt(max(ex, 1.0)), 2)
             row[oc] = {"obs": ob, "within_folio_exp": round(ex, 1), "ratio": ratio, "z": z}
@@ -105,20 +136,24 @@ def run_exp6():
 
     memory_decay = {}
     for lag in (1, 2, 3):
-        nm = float(np.mean(null_mi_accum[lag]))
-        ns = float(np.std(null_mi_accum[lag])) + 1e-9
+        arr = null_mi[lag]
+        nm = float(arr.mean())
+        ns = float(arr.std()) + 1e-12
         excess = obs_mi[lag] - nm
+        emp_p = float((1 + int(np.sum(arr >= obs_mi[lag] - 1e-12))) / (n_shuf + 1))
         memory_decay[f"lag_{lag}"] = {
+            "n_permutations": n_shuf,
             "obs_mi_bits": round(obs_mi[lag], 5),
             "within_folio_null_mi_bits": round(nm, 5),
             "excess_mi_bits": round(excess, 5),
             "z_score": round(excess / ns, 2),
+            "empirical_perm_p": round(emp_p, 6),
         }
     print(
-        f"  [6A] Multi-step Ending->Onset Excess MI (above within-folio null): "
-        f"Lag1={memory_decay['lag_1']['excess_mi_bits']:.4f} bits (z={memory_decay['lag_1']['z_score']:+.1f}) -> "
-        f"Lag2={memory_decay['lag_2']['excess_mi_bits']:.4f} bits (z={memory_decay['lag_2']['z_score']:+.1f}) -> "
-        f"Lag3={memory_decay['lag_3']['excess_mi_bits']:.4f} bits (z={memory_decay['lag_3']['z_score']:+.1f})"
+        f"  [6A] Multi-step Ending->Onset Excess MI ({n_shuf}x stratified within-folio shuffles): "
+        f"Lag1={memory_decay['lag_1']['excess_mi_bits']:.4f} bits (z={memory_decay['lag_1']['z_score']:+.1f}, p={memory_decay['lag_1']['empirical_perm_p']:.4f}) -> "
+        f"Lag2={memory_decay['lag_2']['excess_mi_bits']:.4f} bits (z={memory_decay['lag_2']['z_score']:+.1f}, p={memory_decay['lag_2']['empirical_perm_p']:.4f}) -> "
+        f"Lag3={memory_decay['lag_3']['excess_mi_bits']:.4f} bits (z={memory_decay['lag_3']['z_score']:+.1f}, p={memory_decay['lag_3']['empirical_perm_p']:.4f})"
     )
 
     # ---------- 6B: Currier A vs. Currier B Universality & Line-Zone Invariance of -r vs -l ----------
@@ -152,7 +187,6 @@ def run_exp6():
         }
         print(f"  [6B] Currier {lang} (n={len(vf)} fols): (-r vs -l)->a = {dialect_res[f'Currier_{lang}']['r_vs_l_to_a_diff_pct']:+.2f}% (p={dialect_res[f'Currier_{lang}']['r_vs_l_to_a_wilcoxon_p']:.2e}) | ->d = {dialect_res[f'Currier_{lang}']['r_vs_l_to_d_diff_pct']:+.2f}% (p={dialect_res[f'Currier_{lang}']['r_vs_l_to_d_wilcoxon_p']:.2e})")
 
-    # Line-zone invariance: Early (x < 0.33), Middle (0.33 <= x < 0.67), Late (x >= 0.67)
     zone_res = {}
     for zname, lo, hi in (("Line_Early_0_33", 0.0, 0.334), ("Line_Mid_33_67", 0.334, 0.667), ("Line_Late_67_100", 0.667, 1.01)):
         ra, nr, la, nl = 0, 0, 0, 0

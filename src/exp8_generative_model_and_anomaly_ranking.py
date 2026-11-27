@@ -1,18 +1,17 @@
 #!/usr/bin/env python3
 """
-Experiment 8: Explicit 3-Layer Factored Generative Grammar & Manuscript-Wide
-Rule-Violation / Anomaly Folio Scanner (Proposal 5 & Final Research Vision).
+Experiment 8: Factored 3-Layer Generative Model & Mode-Separated Leave-One-Folio-Out
+Structural Anomaly Scanner.
 
-  8A. Fits a 3-layer factored probabilistic generator strictly on the 196 non-heldout @P folios:
-        - Layer 1 (3-Slot Sub-Glyph Morphology): Factored Onset x Medial x Coda grammar
-        - Layer 2 (2D Line/Paragraph Boundary Envelope): P(structural class | line zone)
-        - Layer 3 (Cross-Word Domino Transition Kernel): P(Onset(w_i) | Ending(w_{i-1}))
-      Evaluates progressive held-out cross-entropy reduction (bits/word) on the 10 locked
-      held-out folios AND benchmarks a 15,000-word synthetic stream against real MS 408.
-  8B. Scans EVERY folio in MS 408 (>=25 words) to compute its within-dialect standardized
-      Rule-Violation Z-Score across Morphological Slot Surprise, Domino Transition Violation,
-      and Line-Boundary Violation — pinpointing the exact anomalous folios that deviate most
-      strongly from the standard Voynich generative mechanism.
+  8A. Fits a 3-layer factored probabilistic generator strictly on the 196 non-heldout @P folios
+      (using an explicit 3-slot decomposition + 2D line/paragraph boundary envelope + cross-word
+      domino transition kernel). Evaluates progressive held-out cross-entropy reduction (bits/word)
+      on the 10 locked held-out folios AND compares a 15,000-word synthetic stream against real MS 408
+      (noting both closely matched metrics such as H2 and under-predicted boundary peak amplitudes).
+  8B. Evaluates Leave-One-Folio-Out (LOFO) structural surprise with Z-scores standardized strictly
+      WITHIN each (page-mode stratum, Currier dialect) group, cleanly separating running prose (@P)
+      outliers from non-prose diagram/ring symbol pages (such as f57v, which serves as a sanity check
+      for non-prose symbol sequences rather than a prose anomaly).
 """
 import json
 import math
@@ -20,7 +19,6 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 import numpy as np
-from scipy.stats import spearmanr
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
@@ -80,7 +78,7 @@ def char_h2(words):
 
 
 def run_exp8():
-    print("\n=== EXP 8: 3-LAYER GENERATIVE GRAMMAR & MANUSCRIPT-WIDE ANOMALY FOLIO SCANNER ===")
+    print("\n=== EXP 8: 3-LAYER GENERATIVE MODEL & DIALECT/MODE-SEPARATED LOFO ANOMALY SCANNER ===")
     lines, tokens, fmeta = parse_ivtff(str(ROOT / "data/ZL3b-n.txt"), exclude_uncertain=True)
     p_lines = [ln for ln in lines if ln.locus_class == "P" and len(ln.tokens) >= 2]
 
@@ -88,7 +86,6 @@ def run_exp8():
     hold_lines = [ln for ln in p_lines if ln.folio in HELDOUT_FOLIOS]
 
     # ---------- 8A: Fit 3-Layer Factored Generative Grammar on Train Folios ----------
-    # Layer 1: 3-slot Markov morphology P(ons) * P(med | ons) * P(cod | ons, med_class)
     ons_c, med_by_ons, cod_by_om = Counter(), defaultdict(Counter), defaultdict(Counter)
     all_meds, all_cods = set(), set()
     uni_c = Counter()
@@ -131,16 +128,13 @@ def run_exp8():
         pc = (cod_by_om[(o, m_cls)][c] + 0.2) / (denom_om + 0.2 * (len(all_cods) + 1))
         return po * pm * pc
 
-    # Candidate pool for exact partition-function normalization across held-out + train types
     cand_vocab = sorted(set(uni_c.keys()) | {t.word for ln in hold_lines for t in ln.tokens})
-    # Base mixture: 0.75 * empirical lexicon + 0.25 * 3-slot productive morphology (handles unseen OOV cleanly!)
     base_p = np.array([0.75 * (uni_c[w] / N_tr) + 0.25 * p_slot(w) for w in cand_vocab], dtype=np.float64)
     base_p /= base_p.sum()
     w2idx = {w: i for i, w in enumerate(cand_vocab)}
     cand_sigs = [token_env_signature(w) for w in cand_vocab]
     cand_ocs = [word_onset_class(w) for w in cand_vocab]
 
-    # Precompute Layer-2 Positional Multipliers L_pos(sig | z) = P(sig | z) / P(sig)
     zones = sorted(zone_tot.keys())
     pos_mult = {}
     pos_norm_dist = {}
@@ -155,7 +149,6 @@ def run_exp8():
         q = base_p * mult_vec
         pos_norm_dist[z] = q / q.sum()
 
-    # Precompute Layer-3 Domino Multipliers K(oc | ec_prev) = P(oc | ec_prev) / P(oc)
     ecs = sorted(ec_tot.keys()) + ["other"]
     dom_mult = {}
     n_ocs = len(oc_tot) + 1
@@ -167,14 +160,12 @@ def run_exp8():
             mult_vec[i] = p_cond / p_marg
         dom_mult[ec] = mult_vec
 
-    # Exact normalized distributions P(w | z, ec_prev) for Model 3
     full_dist = {}
     for z in zones:
         for ec in set(ecs):
             q = base_p * pos_mult[z] * dom_mult[ec]
             full_dist[(z, ec)] = q / q.sum()
 
-    # Evaluate exact cross-entropy (bits/word) on the 10 locked unseen held-out folios!
     ll_m0, ll_m2, ll_m3, n_ho = 0.0, 0.0, 0.0, 0
     for ln in hold_lines:
         ws = [t.word for t in ln.tokens]
@@ -197,7 +188,6 @@ def run_exp8():
     ce_m2 = ll_m2 / n_ho
     ce_m3 = ll_m3 / n_ho
 
-    # Sample synthetic lines matching empirical line geometry from Model 3!
     rng = np.random.default_rng(2026)
     syn_lines = []
     syn_words = []
@@ -216,9 +206,6 @@ def run_exp8():
             gen_ws.append(cand_vocab[wi])
         syn_lines.append((ln_tmpl.is_para_start_line, gen_ws))
         syn_words.extend(gen_ws)
-
-    # Compare synthetic stream vs real MS 408 on 5 structural benchmarks
-    real_words = [t.word for ln in train_lines for t in ln.tokens]
 
     def stream_metrics(line_tuples):
         ra, nr, la, nl, end_m, n_end, l1_pf, n_l1, other_pf, n_oth, adj_rep, n_adj = (0,) * 12
@@ -253,39 +240,52 @@ def run_exp8():
     real_bench = stream_metrics([(ln.is_para_start_line, [t.word for t in ln.tokens]) for ln in train_lines])
     syn_bench = stream_metrics(syn_lines)
     print(f"  [8A] Held-Out Cross-Entropy (10 locked fols, {n_ho}w): Unigram/3-Slot={ce_m0:.3f} -> +LineEnvelope={ce_m2:.3f} -> +Domino={ce_m3:.3f} bits/w (gain={ce_m0 - ce_m3:+.3f} bits/w)")
-    print(f"  [8A] Synthetic vs Real MS 408: H2={syn_bench['char_h2_bits']} vs {real_bench['char_h2_bits']} | -r/-l->a={syn_bench['r_to_a_pct']}%/{syn_bench['l_to_a_pct']}% vs {real_bench['r_to_a_pct']}%/{real_bench['l_to_a_pct']}% | LineEnd -m={syn_bench['line_end_m_pct']}% vs {real_bench['line_end_m_pct']}% | Line1 p/f={syn_bench['para_line1_pf_ratio']}x vs {real_bench['para_line1_pf_ratio']}x")
+    print(f"  [8A] Synthetic vs Real MS 408: H2={syn_bench['char_h2_bits']} vs {real_bench['char_h2_bits']} | -r/-l->a={syn_bench['r_to_a_pct']}%/{syn_bench['l_to_a_pct']}% vs {real_bench['r_to_a_pct']}%/{real_bench['l_to_a_pct']}% | LineEnd -m={syn_bench['line_end_m_pct']}% vs {real_bench['line_end_m_pct']}% (under-predicted) | Line1 p/f={syn_bench['para_line1_pf_ratio']}x vs {real_bench['para_line1_pf_ratio']}x (under-predicted)")
 
-    # ---------- 8B: Manuscript-Wide Rule-Violation & Anomaly Folio Scanner ----------
-    # Fit dialect-specific (Currier A, B, and global fallback) morphological & domino baselines so we
-    # identify genuine structural rule-breakers rather than merely flagging Currier A vs Currier B!
-    lang_slot, lang_eo, lang_ec, lang_oc, lang_zone, lang_ztot, lang_stot = (
-        defaultdict(lambda: [Counter(), defaultdict(Counter), defaultdict(Counter), 0]),
-        defaultdict(lambda: defaultdict(Counter)),
-        defaultdict(Counter),
-        defaultdict(Counter),
-        defaultdict(lambda: defaultdict(Counter)),
-        defaultdict(Counter),
-        defaultdict(Counter),
-    )
-    for ln in lines:
-        lg = ln.language if ln.language in ("A", "B") else "ALL"
-        ws = [t.word for t in ln.tokens]
-        for idx, w in enumerate(ws):
-            o, m, c = decompose_3slot(w)
-            m_cls = "BENCH" if ("ckh" in w or "cth" in w or m in ("ckh", "cth")) else (m[:2] if m else "EMPTY")
-            for key in (lg, "ALL"):
-                st = lang_slot[key]
-                st[0][o] += 1; st[1][o][m] += 1; st[2][(o, m_cls)][c] += 1; st[3] += 1
-                z = line_zone_tag(ln, idx) if ln.locus_class == "P" else "NON_P"
-                sig = token_env_signature(w)
-                lang_zone[key][z][sig] += 1; lang_ztot[key][z] += 1; lang_stot[key][sig] += 1
-                if idx > 0 and ln.locus_class == "P":
-                    ep, oc = word_ending_class(ws[idx - 1]), word_onset_class(w)
-                    lang_eo[key][ep][oc] += 1; lang_ec[key][ep] += 1; lang_oc[key][oc] += 1
-
+    # ---------- 8B: Strict Leave-One-Folio-Out (LOFO) & Dialect/Mode-Separated Anomaly Scanner ----------
+    # Build per-folio sufficient statistics so each folio is scored strictly against OTHER folios (LOFO)
+    # and Z-scores are computed strictly WITHIN each (page_mode, Currier_dialect) group!
     fol_lines_all = defaultdict(list)
     for ln in lines:
         fol_lines_all[ln.folio].append(ln)
+
+    def empty_stats():
+        return {
+            "ons": Counter(), "med": defaultdict(Counter), "cod": defaultdict(Counter), "n_tok": 0,
+            "zone": defaultdict(Counter), "ztot": Counter(), "stot": Counter(),
+            "eo": defaultdict(Counter), "ec": Counter(), "oc": Counter(),
+        }
+
+    tot_by_key = defaultdict(empty_stats)
+    fol_stats = {}
+
+    for fol, flns in fol_lines_all.items():
+        lg = fmeta.get(fol, {}).get("L", "?")
+        dkey = lg if lg in ("A", "B") else "ALL"
+        fs = empty_stats()
+        for ln in flns:
+            ws = [t.word for t in ln.tokens]
+            for idx, w in enumerate(ws):
+                o, m, c = decompose_3slot(w)
+                m_cls = "BENCH" if ("ckh" in w or "cth" in w or m in ("ckh", "cth")) else (m[:2] if m else "EMPTY")
+                fs["ons"][o] += 1; fs["med"][o][m] += 1; fs["cod"][(o, m_cls)][c] += 1; fs["n_tok"] += 1
+                if ln.locus_class == "P":
+                    z = line_zone_tag(ln, idx)
+                    sig = token_env_signature(w)
+                    fs["zone"][z][sig] += 1; fs["ztot"][z] += 1; fs["stot"][sig] += 1
+                    if idx > 0:
+                        ep, oc = word_ending_class(ws[idx - 1]), word_onset_class(w)
+                        fs["eo"][ep][oc] += 1; fs["ec"][ep] += 1; fs["oc"][oc] += 1
+        fol_stats[fol] = fs
+        for k in (dkey, "ALL"):
+            tk = tot_by_key[k]
+            tk["ons"].update(fs["ons"]); tk["n_tok"] += fs["n_tok"]
+            for o, mc in fs["med"].items(): tk["med"][o].update(mc)
+            for om, cc in fs["cod"].items(): tk["cod"][om].update(cc)
+            for z, sc in fs["zone"].items(): tk["zone"][z].update(sc)
+            tk["ztot"].update(fs["ztot"]); tk["stot"].update(fs["stot"])
+            for ep, occ in fs["eo"].items(): tk["eo"][ep].update(occ)
+            tk["ec"].update(fs["ec"]); tk["oc"].update(fs["oc"])
 
     raw_folio_scores = []
     for fol in sorted(fol_lines_all):
@@ -295,81 +295,103 @@ def run_exp8():
             continue
         meta = fmeta.get(fol, {})
         lg = meta.get("L", "?")
-        key = lg if lg in ("A", "B") else "ALL"
-        st = lang_slot[key]
+        dkey = lg if lg in ("A", "B") else "ALL"
+        tk = tot_by_key[dkey]
+        fs = fol_stats[fol]
+        n_tr_k = max(tk["n_tok"] - fs["n_tok"], 1)
+        n_p_tr = max(sum(tk["ztot"].values()) - sum(fs["ztot"].values()), 1)
+        tot_pairs_tr = max(sum(tk["ec"].values()) - sum(fs["ec"].values()), 1)
 
         morph_surp, dom_viol, pos_viol = [], [], []
-        exact_rep = 0
-        n_adj = 0
+        exact_rep, n_adj = 0, 0
         for ln in flns:
             ws = [t.word for t in ln.tokens]
             for idx, w in enumerate(ws):
                 o, m, c = decompose_3slot(w)
                 m_cls = "BENCH" if ("ckh" in w or "cth" in w or m in ("ckh", "cth")) else (m[:2] if m else "EMPTY")
-                po = (st[0][o] + 0.5) / (st[3] + 15.0)
-                pm = (st[1][o][m] + 0.2) / (st[0][o] + 20.0)
-                dom_c = sum(st[2][(o, m_cls)].values())
-                pc = (st[2][(o, m_cls)][c] + 0.2) / (dom_c + 10.0)
+                c_ons = tk["ons"][o] - fs["ons"][o]
+                c_med = tk["med"][o][m] - fs["med"][o][m]
+                c_cod = tk["cod"][(o, m_cls)][c] - fs["cod"][(o, m_cls)][c]
+                dom_c = sum(tk["cod"][(o, m_cls)].values()) - sum(fs["cod"][(o, m_cls)].values())
+                po = (c_ons + 0.5) / (n_tr_k + 15.0)
+                pm = (c_med + 0.2) / (max(c_ons, 0) + 20.0)
+                pc = (c_cod + 0.2) / (max(dom_c, 0) + 10.0)
                 morph_surp.append(-math.log2(po * pm * pc) / max(len(w), 1))
 
                 if ln.locus_class == "P":
                     z = line_zone_tag(ln, idx)
                     sig = token_env_signature(w)
-                    psz = (lang_zone[key][z][sig] + 0.5) / (lang_ztot[key][z] + 50.0)
-                    ps = (lang_stot[key][sig] + 0.5) / (st[3] + 50.0)
+                    c_zs = tk["zone"][z][sig] - fs["zone"][z][sig]
+                    c_zt = tk["ztot"][z] - fs["ztot"][z]
+                    c_st = tk["stot"][sig] - fs["stot"][sig]
+                    psz = (c_zs + 0.5) / (max(c_zt, 0) + 50.0)
+                    ps = (c_st + 0.5) / (n_p_tr + 50.0)
                     pos_viol.append(-math.log2(psz / ps))
                     if idx > 0:
                         n_adj += 1
                         if ws[idx - 1] == w:
                             exact_rep += 1
                         ep, oc = word_ending_class(ws[idx - 1]), word_onset_class(w)
-                        tot_p = sum(lang_ec[key].values())
-                        p_cond = (lang_eo[key][ep][oc] + 0.5) / (lang_ec[key][ep] + 8.0)
-                        p_marg = (lang_oc[key][oc] + 0.5) / (tot_p + 8.0)
+                        c_eo = tk["eo"][ep][oc] - fs["eo"][ep][oc]
+                        c_ec = tk["ec"][ep] - fs["ec"][ep]
+                        c_oc = tk["oc"][oc] - fs["oc"][oc]
+                        p_cond = (c_eo + 0.5) / (max(c_ec, 0) + 8.0)
+                        p_marg = (c_oc + 0.5) / (tot_pairs_tr + 8.0)
                         dom_viol.append(-math.log2(p_cond / p_marg))
 
+        p_share = sum(len(ln.tokens) for ln in flns if ln.locus_class == "P") / n_tok
+        mode_stratum = "Prose_Dominant" if p_share >= 0.8 else ("Composite_Prose_Diagram" if p_share > 0.0 else "NonProse_Diagram_Or_Ring")
         raw_folio_scores.append({
             "folio": fol,
             "section": meta.get("I", "?"),
             "language": lg,
             "quire": meta.get("Q", "?"),
+            "mode_stratum": mode_stratum,
             "n_tokens": n_tok,
-            "p_token_share": round(sum(len(ln.tokens) for ln in flns if ln.locus_class == "P") / n_tok, 2),
+            "p_token_share": round(p_share, 2),
             "morph_bits_per_char": float(np.mean(morph_surp)),
             "domino_violation_bits": float(np.mean(dom_viol)) if dom_viol else 0.0,
             "pos_violation_bits": float(np.mean(pos_viol)) if pos_viol else 0.0,
             "exact_repeat_pct": round(100.0 * exact_rep / max(n_adj, 1), 2),
         })
 
-    # Standardize across all >=25w folios AND across paragraph-dominant folios (p_token_share >= 0.5)
-    m_arr = np.array([r["morph_bits_per_char"] for r in raw_folio_scores])
-    p_fols = [r for r in raw_folio_scores if r["p_token_share"] >= 0.5]
-    dm_mu, dm_sd = np.mean([r["domino_violation_bits"] for r in p_fols]), np.std([r["domino_violation_bits"] for r in p_fols]) + 1e-9
-    pv_mu, pv_sd = np.mean([r["pos_violation_bits"] for r in p_fols]), np.std([r["pos_violation_bits"] for r in p_fols]) + 1e-9
-    mo_mu, mo_sd = float(m_arr.mean()), float(m_arr.std()) + 1e-9
-
+    # Standardize strictly WITHIN each (mode_stratum, language) group for Prose_Dominant,
+    # and within mode_stratum for Composite / NonProse (never pooling Diagram/Ring pages with Prose!)
+    groups = defaultdict(list)
     for r in raw_folio_scores:
-        z_m = (r["morph_bits_per_char"] - mo_mu) / mo_sd
-        z_d = (r["domino_violation_bits"] - dm_mu) / dm_sd if r["p_token_share"] >= 0.5 else 0.0
-        z_p = (r["pos_violation_bits"] - pv_mu) / pv_sd if r["p_token_share"] >= 0.5 else 0.0
-        r["morph_z"] = round(z_m, 2)
-        r["domino_z"] = round(z_d, 2)
-        r["pos_z"] = round(z_p, 2)
-        r["composite_anomaly_z"] = round((z_m + z_d + z_p) / (3.0 if r["p_token_share"] >= 0.5 else 1.0), 2)
-        r["morph_bits_per_char"] = round(r["morph_bits_per_char"], 3)
-        r["domino_violation_bits"] = round(r["domino_violation_bits"], 4)
-        r["pos_violation_bits"] = round(r["pos_violation_bits"], 4)
+        gkey = (r["mode_stratum"], r["language"] if r["mode_stratum"] == "Prose_Dominant" and r["language"] in ("A", "B") else "ALL")
+        groups[gkey].append(r)
 
-    top_all_anomalies = sorted(raw_folio_scores, key=lambda x: x["morph_z"], reverse=True)[:12]
-    top_paragraph_rule_breakers = sorted([r for r in raw_folio_scores if r["p_token_share"] >= 0.5], key=lambda x: x["composite_anomaly_z"], reverse=True)[:12]
-    most_prototypical_folios = sorted([r for r in raw_folio_scores if r["p_token_share"] >= 0.5], key=lambda x: x["composite_anomaly_z"])[:8]
+    for gkey, items in groups.items():
+        mo_mu = float(np.mean([x["morph_bits_per_char"] for x in items]))
+        mo_sd = float(np.std([x["morph_bits_per_char"] for x in items])) + 1e-9
+        dm_mu = float(np.mean([x["domino_violation_bits"] for x in items]))
+        dm_sd = float(np.std([x["domino_violation_bits"] for x in items])) + 1e-9
+        pv_mu = float(np.mean([x["pos_violation_bits"] for x in items]))
+        pv_sd = float(np.std([x["pos_violation_bits"] for x in items])) + 1e-9
+        for r in items:
+            zm = (r["morph_bits_per_char"] - mo_mu) / mo_sd
+            zd = (r["domino_violation_bits"] - dm_mu) / dm_sd if r["p_token_share"] > 0 else 0.0
+            zp = (r["pos_violation_bits"] - pv_mu) / pv_sd if r["p_token_share"] > 0 else 0.0
+            r["norm_group"] = f"{gkey[0]}:{gkey[1]}"
+            r["morph_z"] = round(zm, 2)
+            r["domino_z"] = round(zd, 2)
+            r["pos_z"] = round(zp, 2)
+            r["composite_anomaly_z"] = round((zm + zd + zp) / (3.0 if r["p_token_share"] > 0 else 1.0), 2)
+            r["morph_bits_per_char"] = round(r["morph_bits_per_char"], 3)
+            r["domino_violation_bits"] = round(r["domino_violation_bits"], 4)
+            r["pos_violation_bits"] = round(r["pos_violation_bits"], 4)
 
-    print("  [8B] Top Paragraph-Mode Rule-Breaking Folios (Composite Structural Violation Z):")
-    for r in top_paragraph_rule_breakers[:6]:
-        print(f"       {r['folio']:6s} (Sec={r['section']}, L={r['language']}, Q={r['quire']}, {r['n_tokens']:3d}w) | Composite Z={r['composite_anomaly_z']:+.2f} (MorphZ={r['morph_z']:+.2f}, DominoZ={r['domino_z']:+.2f}, PosZ={r['pos_z']:+.2f}, adjRep={r['exact_repeat_pct']}%)")
-    print("  [8B] Top Overall Morphological Outlier Folios (incl. Diagram/Key Pages):")
-    for r in top_all_anomalies[:5]:
-        print(f"       {r['folio']:6s} (Sec={r['section']}, L={r['language']}, P_share={r['p_token_share']:.2f}, {r['n_tokens']:3d}w) | MorphZ={r['morph_z']:+.2f} ({r['morph_bits_per_char']:.3f} bits/ch)")
+    prose_outliers = sorted([r for r in raw_folio_scores if r["mode_stratum"] == "Prose_Dominant"], key=lambda x: x["composite_anomaly_z"], reverse=True)[:10]
+    composite_outliers = sorted([r for r in raw_folio_scores if r["mode_stratum"] == "Composite_Prose_Diagram"], key=lambda x: x["composite_anomaly_z"], reverse=True)[:8]
+    nonprose_sanity = sorted([r for r in raw_folio_scores if r["mode_stratum"] == "NonProse_Diagram_Or_Ring"], key=lambda x: x["morph_bits_per_char"], reverse=True)[:8]
+
+    print("  [8B] Top Pure/Prose-Dominant Outliers (LOFO Within-Currier-Dialect Standardized):")
+    for r in prose_outliers[:5]:
+        print(f"       {r['folio']:6s} ({r['norm_group']}, Sec={r['section']}, {r['n_tokens']:3d}w) | Composite Z={r['composite_anomaly_z']:+.2f} (MorphZ={r['morph_z']:+.2f}, DominoZ={r['domino_z']:+.2f}, PosZ={r['pos_z']:+.2f})")
+    print("  [8B] Non-Prose Diagram/Ring Pages (Separated Sanity Check — NOT Pooled With Prose):")
+    for r in nonprose_sanity[:4]:
+        print(f"       {r['folio']:6s} (Sec={r['section']}, P_share={r['p_token_share']:.2f}, {r['n_tokens']:3d}w) | Within-NonProse MorphZ={r['morph_z']:+.2f} ({r['morph_bits_per_char']:.3f} bits/ch)")
 
     out = {
         "8A_factored_generative_grammar": {
@@ -382,13 +404,14 @@ def run_exp8():
             },
             "real_ms408_benchmarks": real_bench,
             "synthetic_model3_benchmarks": syn_bench,
+            "boundary_amplitude_note": "Model 3 matches H2 and -r/-l asymmetry closely and captures the direction of line-final -m and paragraph-initial p/f enrichment, while under-predicting their exact peak amplitudes due to multiplicative smoothing.",
             "sample_synthetic_lines": [" ".join(ws) for _, ws in syn_lines[:5]],
         },
-        "8B_manuscript_wide_anomaly_scanner": {
+        "8B_mode_and_dialect_separated_lofo_scanner": {
             "n_folios_scanned": len(raw_folio_scores),
-            "top12_paragraph_rule_breaking_folios": top_paragraph_rule_breakers,
-            "top12_morphological_outlier_folios": top_all_anomalies,
-            "top8_most_prototypical_folios": most_prototypical_folios,
+            "top10_prose_dominant_outliers": prose_outliers,
+            "top8_composite_page_outliers": composite_outliers,
+            "top8_nonprose_diagram_ring_sanity_check": nonprose_sanity,
         },
     }
     (ROOT / "results/exp8_generative_and_anomalies.json").write_text(json.dumps(out, indent=2), encoding="utf-8")

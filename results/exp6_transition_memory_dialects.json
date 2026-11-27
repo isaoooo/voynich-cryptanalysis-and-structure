@@ -3,57 +3,57 @@
     "-edy": {
       "qo-": {
         "obs": 1457,
-        "within_folio_exp": 740.6,
+        "within_folio_exp": 739.8,
         "ratio": 1.97,
-        "z": 26.33
+        "z": 26.37
       },
       "oK-": {
         "obs": 546,
-        "within_folio_exp": 518.1,
-        "ratio": 1.05,
-        "z": 1.23
+        "within_folio_exp": 517.2,
+        "ratio": 1.06,
+        "z": 1.27
       },
       "o-": {
         "obs": 179,
-        "within_folio_exp": 344.8,
+        "within_folio_exp": 345.6,
         "ratio": 0.52,
-        "z": -8.93
+        "z": -8.96
       },
       "ch-": {
         "obs": 423,
-        "within_folio_exp": 599.3,
+        "within_folio_exp": 598.3,
         "ratio": 0.71,
-        "z": -7.2
+        "z": -7.17
       },
       "sh-": {
         "obs": 196,
-        "within_folio_exp": 369.1,
+        "within_folio_exp": 370.8,
         "ratio": 0.53,
-        "z": -9.01
+        "z": -9.08
       },
       "a-": {
         "obs": 30,
-        "within_folio_exp": 228.0,
+        "within_folio_exp": 227.1,
         "ratio": 0.13,
-        "z": -13.11
+        "z": -13.08
       },
       "d-": {
         "obs": 220,
-        "within_folio_exp": 231.3,
+        "within_folio_exp": 231.4,
         "ratio": 0.95,
-        "z": -0.74
+        "z": -0.75
       },
       "l-": {
         "obs": 254,
-        "within_folio_exp": 232.9,
+        "within_folio_exp": 233.3,
         "ratio": 1.09,
-        "z": 1.38
+        "z": 1.36
       },
       "y-": {
         "obs": 76,
-        "within_folio_exp": 99.9,
+        "within_folio_exp": 100.5,
         "ratio": 0.76,
-        "z": -2.39
+        "z": -2.45
       },
       "s-": {
         "obs": 70,
@@ -65,107 +65,107 @@
     "-Xy/-ey": {
       "qo-": {
         "obs": 1432,
-        "within_folio_exp": 984.6,
-        "ratio": 1.45,
-        "z": 14.26
+        "within_folio_exp": 982.7,
+        "ratio": 1.46,
+        "z": 14.33
       },
       "oK-": {
         "obs": 819,
-        "within_folio_exp": 831.7,
+        "within_folio_exp": 832.0,
         "ratio": 0.98,
-        "z": -0.44
+        "z": -0.45
       },
       "o-": {
         "obs": 377,
-        "within_folio_exp": 520.6,
+        "within_folio_exp": 521.6,
         "ratio": 0.72,
-        "z": -6.3
+        "z": -6.33
       },
       "ch-": {
         "obs": 804,
-        "within_folio_exp": 1164.8,
+        "within_folio_exp": 1165.0,
         "ratio": 0.69,
-        "z": -10.57
+        "z": -10.58
       },
       "sh-": {
         "obs": 367,
-        "within_folio_exp": 644.6,
+        "within_folio_exp": 643.5,
         "ratio": 0.57,
-        "z": -10.93
+        "z": -10.9
       },
       "a-": {
         "obs": 60,
-        "within_folio_exp": 348.5,
+        "within_folio_exp": 349.1,
         "ratio": 0.17,
-        "z": -15.45
+        "z": -15.47
       },
       "d-": {
         "obs": 757,
-        "within_folio_exp": 583.8,
+        "within_folio_exp": 583.9,
         "ratio": 1.3,
-        "z": 7.17
+        "z": 7.16
       },
       "l-": {
         "obs": 473,
-        "within_folio_exp": 286.3,
-        "ratio": 1.65,
-        "z": 11.04
+        "within_folio_exp": 287.6,
+        "ratio": 1.64,
+        "z": 10.93
       },
       "y-": {
         "obs": 183,
-        "within_folio_exp": 245.3,
+        "within_folio_exp": 244.8,
         "ratio": 0.75,
-        "z": -3.98
+        "z": -3.95
       },
       "s-": {
         "obs": 230,
-        "within_folio_exp": 162.5,
-        "ratio": 1.42,
-        "z": 5.29
+        "within_folio_exp": 162.8,
+        "ratio": 1.41,
+        "z": 5.27
       }
     },
     "-y": {
       "qo-": {
         "obs": 29,
-        "within_folio_exp": 50.5,
-        "ratio": 0.57,
-        "z": -3.03
+        "within_folio_exp": 50.2,
+        "ratio": 0.58,
+        "z": -2.99
       },
       "oK-": {
         "obs": 25,
-        "within_folio_exp": 49.8,
+        "within_folio_exp": 50.0,
         "ratio": 0.5,
-        "z": -3.51
+        "z": -3.54
       },
       "o-": {
         "obs": 21,
-        "within_folio_exp": 29.9,
-        "ratio": 0.7,
-        "z": -1.62
+        "within_folio_exp": 29.7,
+        "ratio": 0.71,
+        "z": -1.6
       },
       "ch-": {
         "obs": 83,
-        "within_folio_exp": 64.8,
-        "ratio": 1.28,
-        "z": 2.26
+        "within_folio_exp": 65.2,
+        "ratio": 1.27,
+        "z": 2.2
       },
       "sh-": {
         "obs": 46,
-        "within_folio_exp": 31.8,
-        "ratio": 1.45,
-        "z": 2.53
+        "within_folio_exp": 31.6,
+        "ratio": 1.46,
+        "z": 2.56
       },
       "a-": {
         "obs": 2,
-        "within_folio_exp": 20.2,
+        "within_folio_exp": 20.0,
         "ratio": 0.1,
-        "z": -4.05
+        "z": -4.02
       },
       "d-": {
         "obs": 28,
-        "within_folio_exp": 35.5,
-        "ratio": 0.79,
-        "z": -1.26
+        "within_folio_exp": 36.0,
+        "ratio": 0.78,
+        "z": -1.33
       },
       "l-": {
         "obs": 7,
@@ -177,225 +177,225 @@
         "obs": 13,
         "within_folio_exp": 18.6,
         "ratio": 0.7,
-        "z": -1.3
+        "z": -1.29
       },
       "s-": {
         "obs": 10,
         "within_folio_exp": 9.7,
         "ratio": 1.03,
-        "z": 0.08
+        "z": 0.09
       }
     },
     "-dy": {
       "qo-": {
         "obs": 457,
-        "within_folio_exp": 254.7,
-        "ratio": 1.79,
-        "z": 12.67
+        "within_folio_exp": 254.5,
+        "ratio": 1.8,
+        "z": 12.7
       },
       "oK-": {
         "obs": 280,
-        "within_folio_exp": 244.3,
-        "ratio": 1.15,
-        "z": 2.28
+        "within_folio_exp": 245.7,
+        "ratio": 1.14,
+        "z": 2.19
       },
       "o-": {
         "obs": 81,
-        "within_folio_exp": 155.0,
+        "within_folio_exp": 154.9,
         "ratio": 0.52,
         "z": -5.94
       },
       "ch-": {
         "obs": 273,
-        "within_folio_exp": 321.0,
+        "within_folio_exp": 321.9,
         "ratio": 0.85,
-        "z": -2.68
+        "z": -2.73
       },
       "sh-": {
         "obs": 119,
-        "within_folio_exp": 166.6,
-        "ratio": 0.71,
-        "z": -3.69
+        "within_folio_exp": 166.2,
+        "ratio": 0.72,
+        "z": -3.66
       },
       "a-": {
         "obs": 21,
-        "within_folio_exp": 113.1,
+        "within_folio_exp": 113.0,
         "ratio": 0.19,
         "z": -8.66
       },
       "d-": {
         "obs": 203,
-        "within_folio_exp": 172.7,
+        "within_folio_exp": 171.8,
         "ratio": 1.18,
-        "z": 2.31
+        "z": 2.38
       },
       "l-": {
         "obs": 59,
-        "within_folio_exp": 62.4,
+        "within_folio_exp": 62.2,
         "ratio": 0.95,
-        "z": -0.43
+        "z": -0.4
       },
       "y-": {
         "obs": 73,
-        "within_folio_exp": 84.5,
+        "within_folio_exp": 84.6,
         "ratio": 0.86,
-        "z": -1.25
+        "z": -1.26
       },
       "s-": {
         "obs": 54,
         "within_folio_exp": 46.2,
         "ratio": 1.17,
-        "z": 1.16
+        "z": 1.14
       }
     },
     "-r": {
       "qo-": {
         "obs": 209,
-        "within_folio_exp": 572.2,
+        "within_folio_exp": 572.1,
         "ratio": 0.37,
         "z": -15.18
       },
       "oK-": {
         "obs": 532,
-        "within_folio_exp": 543.0,
+        "within_folio_exp": 543.1,
         "ratio": 0.98,
         "z": -0.47
       },
       "o-": {
         "obs": 511,
-        "within_folio_exp": 355.6,
+        "within_folio_exp": 355.5,
         "ratio": 1.44,
-        "z": 8.24
+        "z": 8.25
       },
       "ch-": {
         "obs": 850,
-        "within_folio_exp": 736.6,
+        "within_folio_exp": 738.7,
         "ratio": 1.15,
-        "z": 4.18
+        "z": 4.09
       },
       "sh-": {
         "obs": 525,
-        "within_folio_exp": 359.3,
+        "within_folio_exp": 358.4,
         "ratio": 1.46,
-        "z": 8.74
+        "z": 8.8
       },
       "a-": {
         "obs": 719,
-        "within_folio_exp": 251.1,
-        "ratio": 2.86,
-        "z": 29.52
+        "within_folio_exp": 250.4,
+        "ratio": 2.87,
+        "z": 29.61
       },
       "d-": {
         "obs": 188,
-        "within_folio_exp": 354.8,
+        "within_folio_exp": 356.4,
         "ratio": 0.53,
-        "z": -8.86
+        "z": -8.92
       },
       "l-": {
         "obs": 43,
-        "within_folio_exp": 154.5,
+        "within_folio_exp": 153.6,
         "ratio": 0.28,
-        "z": -8.97
+        "z": -8.92
       },
       "y-": {
         "obs": 183,
-        "within_folio_exp": 166.3,
+        "within_folio_exp": 165.7,
         "ratio": 1.1,
-        "z": 1.3
+        "z": 1.34
       },
       "s-": {
         "obs": 61,
-        "within_folio_exp": 102.6,
-        "ratio": 0.59,
-        "z": -4.11
+        "within_folio_exp": 101.7,
+        "ratio": 0.6,
+        "z": -4.04
       }
     },
     "-l": {
       "qo-": {
         "obs": 392,
-        "within_folio_exp": 697.1,
+        "within_folio_exp": 697.5,
         "ratio": 0.56,
-        "z": -11.55
+        "z": -11.57
       },
       "oK-": {
         "obs": 480,
-        "within_folio_exp": 594.4,
+        "within_folio_exp": 593.2,
         "ratio": 0.81,
-        "z": -4.69
+        "z": -4.65
       },
       "o-": {
         "obs": 405,
-        "within_folio_exp": 401.1,
+        "within_folio_exp": 401.2,
         "ratio": 1.01,
         "z": 0.19
       },
       "ch-": {
         "obs": 1015,
-        "within_folio_exp": 814.3,
+        "within_folio_exp": 813.1,
         "ratio": 1.25,
-        "z": 7.03
+        "z": 7.08
       },
       "sh-": {
         "obs": 572,
-        "within_folio_exp": 438.5,
+        "within_folio_exp": 439.0,
         "ratio": 1.3,
-        "z": 6.37
+        "z": 6.35
       },
       "a-": {
         "obs": 127,
-        "within_folio_exp": 242.4,
+        "within_folio_exp": 243.4,
         "ratio": 0.52,
-        "z": -7.41
+        "z": -7.46
       },
       "d-": {
         "obs": 585,
-        "within_folio_exp": 417.7,
+        "within_folio_exp": 418.2,
         "ratio": 1.4,
-        "z": 8.18
+        "z": 8.16
       },
       "l-": {
         "obs": 160,
-        "within_folio_exp": 180.5,
-        "ratio": 0.89,
-        "z": -1.53
+        "within_folio_exp": 181.1,
+        "ratio": 0.88,
+        "z": -1.57
       },
       "y-": {
         "obs": 125,
-        "within_folio_exp": 165.4,
+        "within_folio_exp": 164.7,
         "ratio": 0.76,
-        "z": -3.14
+        "z": -3.09
       },
       "s-": {
         "obs": 123,
-        "within_folio_exp": 123.2,
+        "within_folio_exp": 123.4,
         "ratio": 1.0,
-        "z": -0.02
+        "z": -0.03
       }
     },
     "-in/-aiin": {
       "qo-": {
         "obs": 374,
-        "within_folio_exp": 772.1,
+        "within_folio_exp": 774.8,
         "ratio": 0.48,
-        "z": -14.33
+        "z": -14.4
       },
       "oK-": {
         "obs": 907,
-        "within_folio_exp": 666.1,
+        "within_folio_exp": 667.2,
         "ratio": 1.36,
-        "z": 9.33
+        "z": 9.29
       },
       "o-": {
         "obs": 543,
-        "within_folio_exp": 409.4,
+        "within_folio_exp": 409.3,
         "ratio": 1.33,
-        "z": 6.6
+        "z": 6.61
       },
       "ch-": {
         "obs": 1239,
-        "within_folio_exp": 875.9,
-        "ratio": 1.41,
-        "z": 12.27
+        "within_folio_exp": 874.2,
+        "ratio": 1.42,
+        "z": 12.34
       },
       "sh-": {
         "obs": 642,
@@ -405,93 +405,93 @@
       },
       "a-": {
         "obs": 232,
-        "within_folio_exp": 320.1,
-        "ratio": 0.72,
-        "z": -4.92
+        "within_folio_exp": 319.2,
+        "ratio": 0.73,
+        "z": -4.88
       },
       "d-": {
         "obs": 352,
-        "within_folio_exp": 391.8,
+        "within_folio_exp": 390.9,
         "ratio": 0.9,
-        "z": -2.01
+        "z": -1.97
       },
       "l-": {
         "obs": 41,
-        "within_folio_exp": 236.6,
+        "within_folio_exp": 236.3,
         "ratio": 0.17,
-        "z": -12.72
+        "z": -12.7
       },
       "y-": {
         "obs": 249,
-        "within_folio_exp": 173.3,
-        "ratio": 1.44,
-        "z": 5.75
+        "within_folio_exp": 174.2,
+        "ratio": 1.43,
+        "z": 5.67
       },
       "s-": {
         "obs": 75,
-        "within_folio_exp": 107.2,
+        "within_folio_exp": 106.9,
         "ratio": 0.7,
-        "z": -3.11
+        "z": -3.08
       }
     },
     "-s": {
       "qo-": {
         "obs": 30,
-        "within_folio_exp": 126.5,
+        "within_folio_exp": 126.7,
         "ratio": 0.24,
-        "z": -8.58
+        "z": -8.59
       },
       "oK-": {
         "obs": 77,
-        "within_folio_exp": 117.9,
-        "ratio": 0.65,
-        "z": -3.77
+        "within_folio_exp": 116.4,
+        "ratio": 0.66,
+        "z": -3.65
       },
       "o-": {
         "obs": 158,
-        "within_folio_exp": 76.3,
-        "ratio": 2.07,
-        "z": 9.34
+        "within_folio_exp": 76.0,
+        "ratio": 2.08,
+        "z": 9.4
       },
       "ch-": {
         "obs": 159,
-        "within_folio_exp": 181.8,
+        "within_folio_exp": 182.9,
         "ratio": 0.87,
-        "z": -1.69
+        "z": -1.77
       },
       "sh-": {
         "obs": 92,
-        "within_folio_exp": 90.4,
+        "within_folio_exp": 90.2,
         "ratio": 1.02,
-        "z": 0.16
+        "z": 0.18
       },
       "a-": {
         "obs": 284,
-        "within_folio_exp": 56.3,
-        "ratio": 5.04,
-        "z": 30.34
+        "within_folio_exp": 57.5,
+        "ratio": 4.94,
+        "z": 29.85
       },
       "d-": {
         "obs": 28,
-        "within_folio_exp": 88.2,
+        "within_folio_exp": 88.4,
         "ratio": 0.32,
-        "z": -6.41
+        "z": -6.42
       },
       "l-": {
         "obs": 15,
-        "within_folio_exp": 30.8,
+        "within_folio_exp": 30.5,
         "ratio": 0.49,
-        "z": -2.85
+        "z": -2.81
       },
       "y-": {
         "obs": 56,
-        "within_folio_exp": 42.5,
-        "ratio": 1.32,
-        "z": 2.07
+        "within_folio_exp": 42.2,
+        "ratio": 1.33,
+        "z": 2.13
       },
       "s-": {
         "obs": 17,
-        "within_folio_exp": 35.4,
+        "within_folio_exp": 35.3,
         "ratio": 0.48,
         "z": -3.09
       }
@@ -499,83 +499,83 @@
     "-o": {
       "qo-": {
         "obs": 84,
-        "within_folio_exp": 134.0,
+        "within_folio_exp": 133.8,
         "ratio": 0.63,
-        "z": -4.32
+        "z": -4.3
       },
       "oK-": {
         "obs": 39,
-        "within_folio_exp": 125.6,
+        "within_folio_exp": 126.8,
         "ratio": 0.31,
-        "z": -7.73
+        "z": -7.8
       },
       "o-": {
         "obs": 41,
-        "within_folio_exp": 72.0,
+        "within_folio_exp": 71.8,
         "ratio": 0.57,
-        "z": -3.66
+        "z": -3.64
       },
       "ch-": {
         "obs": 104,
-        "within_folio_exp": 228.6,
-        "ratio": 0.45,
-        "z": -8.24
+        "within_folio_exp": 228.1,
+        "ratio": 0.46,
+        "z": -8.22
       },
       "sh-": {
         "obs": 43,
-        "within_folio_exp": 96.8,
-        "ratio": 0.44,
-        "z": -5.47
+        "within_folio_exp": 96.4,
+        "ratio": 0.45,
+        "z": -5.44
       },
       "a-": {
         "obs": 47,
-        "within_folio_exp": 54.4,
-        "ratio": 0.86,
-        "z": -1.0
+        "within_folio_exp": 53.9,
+        "ratio": 0.87,
+        "z": -0.93
       },
       "d-": {
         "obs": 114,
-        "within_folio_exp": 116.3,
-        "ratio": 0.98,
-        "z": -0.21
+        "within_folio_exp": 115.5,
+        "ratio": 0.99,
+        "z": -0.14
       },
       "l-": {
         "obs": 193,
-        "within_folio_exp": 39.1,
-        "ratio": 4.94,
-        "z": 24.61
+        "within_folio_exp": 39.0,
+        "ratio": 4.95,
+        "z": 24.65
       },
       "y-": {
         "obs": 29,
-        "within_folio_exp": 34.7,
-        "ratio": 0.84,
-        "z": -0.97
+        "within_folio_exp": 35.2,
+        "ratio": 0.82,
+        "z": -1.04
       },
       "s-": {
         "obs": 43,
-        "within_folio_exp": 31.5,
-        "ratio": 1.36,
-        "z": 2.04
+        "within_folio_exp": 31.7,
+        "ratio": 1.35,
+        "z": 2.0
       }
     },
     "-m": {
       "qo-": {
         "obs": 25,
-        "within_folio_exp": 31.5,
-        "ratio": 0.79,
-        "z": -1.16
+        "within_folio_exp": 31.1,
+        "ratio": 0.8,
+        "z": -1.1
       },
       "oK-": {
         "obs": 47,
-        "within_folio_exp": 36.5,
+        "within_folio_exp": 36.4,
         "ratio": 1.29,
-        "z": 1.74
+        "z": 1.76
       },
       "o-": {
         "obs": 23,
-        "within_folio_exp": 21.0,
-        "ratio": 1.1,
-        "z": 0.45
+        "within_folio_exp": 21.1,
+        "ratio": 1.09,
+        "z": 0.41
       },
       "ch-": {
         "obs": 70,
@@ -591,54 +591,60 @@
       },
       "a-": {
         "obs": 5,
-        "within_folio_exp": 18.3,
-        "ratio": 0.27,
-        "z": -3.11
+        "within_folio_exp": 18.1,
+        "ratio": 0.28,
+        "z": -3.08
       },
       "d-": {
         "obs": 22,
-        "within_folio_exp": 27.3,
-        "ratio": 0.81,
-        "z": -1.02
+        "within_folio_exp": 27.6,
+        "ratio": 0.8,
+        "z": -1.07
       },
       "l-": {
         "obs": 2,
-        "within_folio_exp": 6.2,
-        "ratio": 0.32,
-        "z": -1.69
+        "within_folio_exp": 6.4,
+        "ratio": 0.31,
+        "z": -1.74
       },
       "y-": {
         "obs": 13,
-        "within_folio_exp": 13.5,
+        "within_folio_exp": 13.6,
         "ratio": 0.96,
-        "z": -0.13
+        "z": -0.16
       },
       "s-": {
         "obs": 15,
-        "within_folio_exp": 10.7,
-        "ratio": 1.41,
-        "z": 1.33
+        "within_folio_exp": 10.6,
+        "ratio": 1.42,
+        "z": 1.37
       }
     }
   },
   "6A_multi_step_memory_decay": {
     "lag_1": {
-      "obs_mi_bits": 0.2157,
-      "within_folio_null_mi_bits": 0.01254,
-      "excess_mi_bits": 0.20316,
-      "z_score": 233.54
+      "n_permutations": 2000,
+      "obs_mi_bits": 0.19535,
+      "within_folio_null_mi_bits": 0.00876,
+      "excess_mi_bits": 0.18658,
+      "z_score": 236.66,
+      "empirical_perm_p": 0.0005
     },
     "lag_2": {
-      "obs_mi_bits": 0.0206,
-      "within_folio_null_mi_bits": 0.01268,
-      "excess_mi_bits": 0.00791,
-      "z_score": 8.3
+      "n_permutations": 2000,
+      "obs_mi_bits": 0.01593,
+      "within_folio_null_mi_bits": 0.00896,
+      "excess_mi_bits": 0.00698,
+      "z_score": 8.35,
+      "empirical_perm_p": 0.0005
     },
     "lag_3": {
-      "obs_mi_bits": 0.01582,
-      "within_folio_null_mi_bits": 0.01345,
-      "excess_mi_bits": 0.00238,
-      "z_score": 2.76
+      "n_permutations": 2000,
+      "obs_mi_bits": 0.01169,
+      "within_folio_null_mi_bits": 0.00918,
+      "excess_mi_bits": 0.00251,
+      "z_score": 2.72,
+      "empirical_perm_p": 0.003498
     }
   },
   "6B_currier_A_vs_B": {
