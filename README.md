@@ -1,5 +1,6 @@
 # Keyless Cryptanalysis of the Naibbe Cipher and Within-Folio Structural Constraints in the Voynich Manuscript (MS 408)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24582518.svg)](https://doi.org/10.5281/zenodo.24582518)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Reproducible](https://img.shields.io/badge/Reproducible-1%20Command-brightgreen.svg)](reproduce_all.py)
 
@@ -90,3 +91,20 @@ Prior studies established line-boundary glyph preferences (`p/f` on paragraph-in
 4. **Tiltman, J. H.** (1967). The Voynich Manuscript: "The Most Mysterious Manuscript in the World". *NSA Technical Journal*.
 5. **Smith, E. M., & Ponzi, M.** (2020). Glyph combinations across word breaks in the Voynich manuscript. *Cryptologia*.
 6. **Bowern, C., & Lindemann, L.** (2021). The Linguistics of the Voynich Manuscript. *Annual Review of Linguistics*, 7, 285–308.
+
+---
+
+## Citation
+
+```bibtex
+@software{isaoooo_2026_24582518,
+  author       = {isaoooo},
+  title        = {{Keyless Cryptanalysis of the Naibbe Cipher and Within-Folio Structural Constraints in the Voynich Manuscript (MS 408)}},
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.24582518},
+  url          = {https://doi.org/10.5281/zenodo.24582518}
+}
+```
+
