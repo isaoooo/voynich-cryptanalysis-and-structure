@@ -9,13 +9,21 @@
       "empirical_perm_p": 0.0005
     },
     "voynich_within_line_sample_matched_excess_mi_bits": 0.16998,
-    "voynich_mid_line_illustration_gap_mi": {
-      "n_pairs": 725,
-      "obs_mi_bits": 0.15587,
-      "within_folio_null_mi_bits": 0.11427,
-      "excess_mi_bits": 0.04159,
-      "z_score": 2.87,
-      "empirical_perm_p": 0.005
+    "voynich_mid_line_illustration_gap_slot_stratified_mi": {
+      "n_pairs": 724,
+      "obs_mi_bits": 0.15621,
+      "within_folio_null_mi_bits": 0.11512,
+      "excess_mi_bits": 0.0411,
+      "z_score": 2.78,
+      "empirical_perm_p": 0.008
+    },
+    "voynich_mid_line_illustration_gap_lag2_control_mi": {
+      "n_pairs": 633,
+      "obs_mi_bits": 0.13698,
+      "within_folio_null_mi_bits": 0.13777,
+      "excess_mi_bits": -0.00079,
+      "z_score": -0.05,
+      "empirical_perm_p": 0.50725
     },
     "voynich_mid_paragraph_line_wrap_mi": {
       "n_pairs": 3374,
@@ -93,17 +101,29 @@
     }
   },
   "13B_physical_line_width_cutout_test": {
-    "n_paired_folios_short2_5_vs_full9_13": 22,
-    "mean_word_len_diff_short_minus_full_chars": 0.6932,
-    "word_len_diff_95ci": [
-      0.432,
-      0.9763
-    ],
-    "word_len_wilcoxon_p": 4e-05,
-    "line_end_m_diff_pct": 1.56,
-    "line_end_m_wilcoxon_p": 0.69753,
-    "overall_y_ending_diff_pct": 0.9,
-    "overall_y_ending_wilcoxon_p": 0.67886
+    "methodological_note": "Replaces token-count stratification (which induces mechanical width/nt bias) with explicit `<->` illustration-split lines and pre/post-drawing boundary positions on the same folio.",
+    "split_vs_unsplit_lines_same_folio": {
+      "n_paired_folios": 42,
+      "mean_word_len_diff_chars": 0.0328,
+      "word_len_diff_95ci": [
+        -0.0927,
+        0.1633
+      ],
+      "word_len_wilcoxon_p": 0.70758,
+      "line_initial_w0_len_diff_chars": 0.051,
+      "line_initial_w0_wilcoxon_p": 0.56511
+    },
+    "pre_and_post_drawing_gap_boundary_effects": {
+      "n_paired_folios": 39,
+      "pre_gap_word_len_diff_vs_interior_chars": -0.2529,
+      "pre_gap_word_len_wilcoxon_p": 0.29307,
+      "pre_gap_m_ending_diff_pct": 2.08,
+      "pre_gap_m_ending_wilcoxon_p": 0.11485,
+      "pre_gap_y_ending_diff_pct": 9.57,
+      "pre_gap_y_ending_wilcoxon_p": 0.1526,
+      "post_gap_d_initial_diff_pct": 10.89,
+      "post_gap_d_initial_wilcoxon_p": 0.00964
+    }
   },
   "13C_paragraph_gallows_line_decay_curve": {
     "Line_1": {

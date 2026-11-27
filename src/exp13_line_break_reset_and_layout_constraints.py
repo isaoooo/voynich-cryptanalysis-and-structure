@@ -257,43 +257,113 @@ def run_exp13():
         f"Italian={wrap_controls['PosCtrl_Dante_Italian_Wrapped']['wrap_retention_pct']}%"
     )
 
-    # ---------- 13B: Illustration Cutout / Physical Line-Width Correlation ----------
-    # Compare short illustration-intruded non-final lines (2-5 words, excluding paragraph-final short lines!)
-    # vs. full-width lines (9-13 words) on the EXACT SAME FOLIO!
-    fol_short, fol_full = defaultdict(list), defaultdict(list)
-    for ln in p_lines:
-        if ln.is_para_end_line or ln.is_para_start_line:
-            continue  # Exclude paragraph-start and paragraph-final lines to avoid boundary confounds!
-        nt = len(ln.tokens)
-        ws = [t.word for t in ln.tokens]
-        if 2 <= nt <= 5:
-            fol_short[ln.folio].append(ws)
-        elif 9 <= nt <= 13:
-            fol_full[ln.folio].append(ws)
+    # ---------- 13B: Bias-Free Illustration Intrusion (`<->`) & Pre-Drawing Boundary Test ----------
+    # Note: Stratifying lines by token count (`2<=nt<=5` vs `9<=nt<=13`) creates a mechanical renewal
+    # bias (`mean_len ~ line_width / nt`: lines with longer words fit fewer tokens). To eliminate this
+    # denominator bias completely, we compare on the EXACT SAME FOLIO (excluding para-start/end lines):
+    #   (i)  Illustration-interrupted `<->` lines vs. unsplit continuous lines (`w_0` length & all-word length),
+    #   (ii) Words immediately BEFORE an illustration gap (`<->`) vs. normal interior words on the same folio!
+    import re
+    line_re_raw = re.compile(r"^<(f\d+[rv]\d?)\.([^,>]+),([^>]+)>\s*(.*)$")
+    fol_split_lns, fol_unsplit_lns = defaultdict(list), defaultdict(list)
+    fol_pre_gap_w, fol_post_gap_w, fol_int_w = defaultdict(list), defaultdict(list), defaultdict(list)
+    fol_plant_gap = defaultdict(list)
+    fol_plant_gap_lag2_ctrl = defaultdict(list)
 
-    paired_fols = [f for f in sorted(fol_short) if len(fol_short[f]) >= 2 and len(fol_full[f]) >= 2]
-    d_wlen, d_end_m, d_end_y = [], [], []
-    for f in paired_fols:
-        sw = [w for lws in fol_short[f] for w in lws]
-        fw = [w for lws in fol_full[f] for w in lws]
-        d_wlen.append(float(np.mean([len(w) for w in sw]) - np.mean([len(w) for w in fw])))
-        d_end_m.append(float(np.mean([lws[-1].endswith("m") for lws in fol_short[f]]) - np.mean([lws[-1].endswith("m") for lws in fol_full[f]])))
-        d_end_y.append(float(np.mean([w.endswith("y") for w in sw]) - np.mean([w.endswith("y") for w in fw])))
+    for raw in (ROOT / "data/ZL3b-n.txt").read_text(encoding="utf-8", errors="replace").splitlines():
+        if not raw or raw.startswith("#"):
+            continue
+        m = line_re_raw.match(raw)
+        if not m:
+            continue
+        fol, _, ltag, body = m.groups()
+        core = re.sub(r"^[@+*=~&]+", "", ltag)
+        if not core.startswith("P"):
+            continue
+        is_pstart = ("<%>" in body) or ltag.startswith(("@", "*"))
+        is_pend = "<$>" in body
+        s = re.sub(r"<!.*?>", "", body)
+        s = re.sub(r"@\d+;", "?", s)
+        s = re.sub(r"\[([^\]]+)\]", lambda x: x.group(1).split(":")[0], s)
+        s = s.replace("{", "").replace("}", "").replace("'", "")
+
+        if "<->" in s:
+            segs = s.split("<->")
+            seg_toks = []
+            for seg in segs:
+                ts = [re.sub(r"[^a-zA-Z?]", "", p).lower() for p in re.split(r"[.,\s]+", re.sub(r"<[^>]*>", " ", seg).strip())]
+                ts = [w for w in ts if w and "?" not in w]
+                if ts:
+                    seg_toks.append(ts)
+            for si in range(len(seg_toks) - 1):
+                u_gap, v_gap = seg_toks[si][-1], seg_toks[si + 1][0]
+                fol_plant_gap[fol].append((u_gap, v_gap))
+                if len(seg_toks[si]) >= 2:
+                    fol_plant_gap_lag2_ctrl[fol].append((seg_toks[si][-2], v_gap))
+                if not is_pstart and not is_pend:
+                    fol_pre_gap_w[fol].append(u_gap)
+                    fol_post_gap_w[fol].append(v_gap)
+            flat_ts = [w for ts in seg_toks for w in ts]
+            if not is_pstart and not is_pend and len(flat_ts) >= 3:
+                fol_split_lns[fol].append(flat_ts)
+        else:
+            ts = [re.sub(r"[^a-zA-Z?]", "", p).lower() for p in re.split(r"[.,\s]+", re.sub(r"<[^>]*>", " ", s).strip())]
+            ts = [w for w in ts if w and "?" not in w]
+            if not is_pstart and not is_pend and len(ts) >= 4:
+                fol_unsplit_lns[fol].append(ts)
+                for w in ts[1:-1]:
+                    fol_int_w[fol].append(w)
+
+    # Compare `<->` split lines vs unsplit lines on the same folio (bias-free!)
+    paired_split_fols = [f for f in sorted(fol_split_lns) if len(fol_split_lns[f]) >= 2 and len(fol_unsplit_lns[f]) >= 2]
+    d_split_wlen, d_split_w0len = [], []
+    for f in paired_split_fols:
+        sw = [w for lws in fol_split_lns[f] for w in lws]
+        uw = [w for lws in fol_unsplit_lns[f] for w in lws]
+        d_split_wlen.append(float(np.mean([len(w) for w in sw]) - np.mean([len(w) for w in uw])))
+        d_split_w0len.append(float(np.mean([len(lws[0]) for lws in fol_split_lns[f]]) - np.mean([len(lws[0]) for lws in fol_unsplit_lns[f]])))
+
+    # Compare words immediately BEFORE `<->` vs normal line-interior words on the same folio!
+    paired_gap_fols = [f for f in sorted(fol_pre_gap_w) if len(fol_pre_gap_w[f]) >= 3 and len(fol_int_w[f]) >= 5]
+    d_pregap_len, d_pregap_m, d_pregap_y, d_postgap_d = [], [], [], []
+    for f in paired_gap_fols:
+        pw, qw, iw = fol_pre_gap_w[f], fol_post_gap_w[f], fol_int_w[f]
+        d_pregap_len.append(float(np.mean([len(w) for w in pw]) - np.mean([len(w) for w in iw])))
+        d_pregap_m.append(float(np.mean([w.endswith("m") for w in pw]) - np.mean([w.endswith("m") for w in iw])))
+        d_pregap_y.append(float(np.mean([w.endswith("y") for w in pw]) - np.mean([w.endswith("y") for w in iw])))
+        d_postgap_d.append(float(np.mean([w.startswith("d") for w in qw]) - np.mean([w.startswith("d") for w in iw])))
 
     res_13b = {
-        "n_paired_folios_short2_5_vs_full9_13": len(paired_fols),
-        "mean_word_len_diff_short_minus_full_chars": round(float(np.mean(d_wlen)), 4),
-        "word_len_diff_95ci": folio_block_bootstrap_ci(d_wlen),
-        "word_len_wilcoxon_p": round(float(wilcoxon(d_wlen)[1]), 5),
-        "line_end_m_diff_pct": round(100.0 * float(np.mean(d_end_m)), 2),
-        "line_end_m_wilcoxon_p": round(float(wilcoxon(d_end_m)[1]), 5),
-        "overall_y_ending_diff_pct": round(100.0 * float(np.mean(d_end_y)), 2),
-        "overall_y_ending_wilcoxon_p": round(float(wilcoxon(d_end_y)[1]), 5),
+        "methodological_note": "Replaces token-count stratification (which induces mechanical width/nt bias) with explicit `<->` illustration-split lines and pre/post-drawing boundary positions on the same folio.",
+        "split_vs_unsplit_lines_same_folio": {
+            "n_paired_folios": len(paired_split_fols),
+            "mean_word_len_diff_chars": round(float(np.mean(d_split_wlen)), 4),
+            "word_len_diff_95ci": folio_block_bootstrap_ci(d_split_wlen),
+            "word_len_wilcoxon_p": round(float(wilcoxon(d_split_wlen)[1]), 5),
+            "line_initial_w0_len_diff_chars": round(float(np.mean(d_split_w0len)), 4),
+            "line_initial_w0_wilcoxon_p": round(float(wilcoxon(d_split_w0len)[1]), 5),
+        },
+        "pre_and_post_drawing_gap_boundary_effects": {
+            "n_paired_folios": len(paired_gap_fols),
+            "pre_gap_word_len_diff_vs_interior_chars": round(float(np.mean(d_pregap_len)), 4),
+            "pre_gap_word_len_wilcoxon_p": round(float(wilcoxon(d_pregap_len)[1]), 5),
+            "pre_gap_m_ending_diff_pct": round(100.0 * float(np.mean(d_pregap_m)), 2),
+            "pre_gap_m_ending_wilcoxon_p": round(float(wilcoxon(d_pregap_m)[1]), 5),
+            "pre_gap_y_ending_diff_pct": round(100.0 * float(np.mean(d_pregap_y)), 2),
+            "pre_gap_y_ending_wilcoxon_p": round(float(wilcoxon(d_pregap_y)[1]), 5),
+            "post_gap_d_initial_diff_pct": round(100.0 * float(np.mean(d_postgap_d)), 2),
+            "post_gap_d_initial_wilcoxon_p": round(float(wilcoxon(d_postgap_d)[1]), 5),
+        },
     }
+    sp = res_13b["split_vs_unsplit_lines_same_folio"]
+    pg = res_13b["pre_and_post_drawing_gap_boundary_effects"]
     print(
-        f"  [13B] Cutout Short Lines (2-5w) vs Full Lines (9-13w) on Same Folio (n={len(paired_fols)} fols, excl. para-start/end): "
-        f"dWordLen={res_13b['mean_word_len_diff_short_minus_full_chars']:+.3f} chars (p={res_13b['word_len_wilcoxon_p']:.4f}) | "
-        f"dLineEnd_m={res_13b['line_end_m_diff_pct']:+.2f}% (p={res_13b['line_end_m_wilcoxon_p']:.4f})"
+        f"  [13B] Bias-Free `<->` Split vs Unsplit Lines ({sp['n_paired_folios']} fols): "
+        f"dWordLen={sp['mean_word_len_diff_chars']:+.3f}ch (p={sp['word_len_wilcoxon_p']:.4f}) | "
+        f"Pre-`<->` vs Interior ({pg['n_paired_folios']} fols): dLen={pg['pre_gap_word_len_diff_vs_interior_chars']:+.3f}ch (p={pg['pre_gap_word_len_wilcoxon_p']:.4f}), "
+        f"Pre-`<->` -y={pg['pre_gap_y_ending_diff_pct']:+.2f}% (p={pg['pre_gap_y_ending_wilcoxon_p']:.4f}), "
+        f"Pre-`<->` -m={pg['pre_gap_m_ending_diff_pct']:+.2f}% (p={pg['pre_gap_m_ending_wilcoxon_p']:.4f}), "
+        f"Post-`<->` d-={pg['post_gap_d_initial_diff_pct']:+.2f}% (p={pg['post_gap_d_initial_wilcoxon_p']:.4f})"
     )
 
     # ---------- 13C: Paragraph-Initial Gallows (`p/f` and `k/t`) Line-by-Line Decay Curve ----------
@@ -321,39 +391,25 @@ def run_exp13():
         + " -> ".join(f"{bk}={decay_curve[bk]['pf_gallows_pct']}%" for bk in ("Line_1", "Line_2", "Line_3", "Line_4", "Line_5_plus"))
     )
 
-    # Also extract Mid-Line Illustration-Gap (`<->`) pairs directly from raw ZL3b-n.txt `@P` lines!
-    import re
-    fol_plant_gap = defaultdict(list)
-    line_re_raw = re.compile(r"^<(f\d+[rv]\d?)\.([^,>]+),([^>]+)>\s*(.*)$")
-    for raw in (ROOT / "data/ZL3b-n.txt").read_text(encoding="utf-8", errors="replace").splitlines():
-        if "<->" not in raw or raw.startswith("#"):
-            continue
-        m = line_re_raw.match(raw)
-        if not m:
-            continue
-        fol, _, ltag, body = m.groups()
-        if not re.sub(r"^[@+*=~&]+", "", ltag).startswith("P"):
-            continue
-        s = re.sub(r"<!.*?>", "", body)
-        s = re.sub(r"\[([^\]]+)\]", lambda x: x.group(1).split(":")[0], s)
-        s = s.replace("{", "").replace("}", "").replace("'", "")
-        segs = s.split("<->")
-        for si in range(len(segs) - 1):
-            left_toks = [re.sub(r"[^a-zA-Z?]", "", p).lower() for p in re.split(r"[.,\s]+", re.sub(r"<[^>]*>", " ", segs[si]).strip())]
-            right_toks = [re.sub(r"[^a-zA-Z?]", "", p).lower() for p in re.split(r"[.,\s]+", re.sub(r"<[^>]*>", " ", segs[si + 1]).strip())]
-            left_toks = [w for w in left_toks if w and "?" not in w]
-            right_toks = [w for w in right_toks if w and "?" not in w]
-            if left_toks and right_toks:
-                fol_plant_gap[fol].append((left_toks[-1], right_toks[0]))
-
+    # Position-slot-stratified within-folio MI across `<->` vs. Lag-2 skip control across `<->`!
+    # Note: `within_folio_pair_mi(fol_plant_gap)` strictly permutes `post-<->` words ONLY among `post-<->`
+    # slots on the SAME folio (eliminating positional marginal bias), while `fol_plant_gap_lag2_ctrl`
+    # checks `(two_words_left_of_gap, first_word_right_of_gap)` on those exact same gaps!
     mi_plant_gap = within_folio_pair_mi(fol_plant_gap, n_perm=2000, seed=19)
+    mi_plant_gap_lag2 = within_folio_pair_mi(fol_plant_gap_lag2_ctrl, n_perm=2000, seed=20)
     rl_plant_gap = eval_rl_pairs(fol_plant_gap)
+    print(
+        f"  [13A+] Mid-Line `<->` Gap Dissection (slot-stratified within-folio null): "
+        f"Immediate Across-`<->`={mi_plant_gap['excess_mi_bits']:+.4f}b (z={mi_plant_gap['z_score']:+.2f}, p={mi_plant_gap['empirical_perm_p']:.4f}) vs "
+        f"Skip-1 Across-`<->`={mi_plant_gap_lag2['excess_mi_bits']:+.4f}b (z={mi_plant_gap_lag2['z_score']:+.2f}, p={mi_plant_gap_lag2['empirical_perm_p']:.4f})"
+    )
 
     out = {
         "13A_line_break_reset_test": {
             "voynich_within_line_mi": mi_within_full,
             "voynich_within_line_sample_matched_excess_mi_bits": round(matched_within_mean, 5),
-            "voynich_mid_line_illustration_gap_mi": mi_plant_gap,
+            "voynich_mid_line_illustration_gap_slot_stratified_mi": mi_plant_gap,
+            "voynich_mid_line_illustration_gap_lag2_control_mi": mi_plant_gap_lag2,
             "voynich_mid_paragraph_line_wrap_mi": mi_wrap,
             "voynich_wrap_retention_pct": round(100.0 * mi_wrap["excess_mi_bits"] / max(matched_within_mean, 1e-6), 2),
             "exhaustive_342_r_vs_l_within_line": rl_within,

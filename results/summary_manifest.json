@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 184.6,
   "headline_summary": {
@@ -36,6 +36,7 @@
     "exp14_ashman_d_bimodality": 4.323,
     "exp15_f57v_char_richness_p": 0.0045,
     "exp15_intrinsic_label_diversity_bits": 0.2977,
-    "exp16_closest_generator_stream": "Gen_LineReset_Domino_FST"
+    "exp16_closest_generator_stream": "Gen_LineReset_Domino_FST",
+    "exp14_same_scribe_leaf_perm_p": 0.0002
   }
 }

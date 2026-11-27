@@ -194,28 +194,120 @@ def run_exp14():
         z = (raw_vecs[f] - mu_v) / sd_v
         norm_vecs[f] = z / (np.linalg.norm(z) + 1e-12)
 
-    sim_recto_verso, sim_conjoint_nonadj, sim_adj_diff_sheet, sim_distant_unpaired = [], [], [], []
-    divergent_conjoint = []
-    for f1, f2 in combinations(valid_fols, 2):
-        m1, m2 = fmeta[f1], fmeta[f2]
-        if m1.get("Q") != m2.get("Q") or m1.get("L") != m2.get("L"):
-            continue
-        cos = float(np.dot(norm_vecs[f1], norm_vecs[f2]))
-        l1, l2 = leaf_num(f1), leaf_num(f2)
-        b1, b2 = m1.get("B"), m2.get("B")
-        if l1 == l2:
-            sim_recto_verso.append(cos)
-        elif b1 == b2 and abs(l1 - l2) >= 2:
-            sim_conjoint_nonadj.append(cos)
-            divergent_conjoint.append((cos, f1, f2, m1.get("Q"), b1))
-        elif b1 != b2 and abs(l1 - l2) == 1:
-            sim_adj_diff_sheet.append(cos)
-        elif b1 != b2 and abs(l1 - l2) >= 2:
-            sim_distant_unpaired.append(cos)
+    def evaluate_bifolio_similarity(require_same_scribe=False, n_perm=5000, seed=14):
+        rv_s, conj_s, adj_s, dist_s = [], [], [], []
+        div_list = []
+        for f1, f2 in combinations(valid_fols, 2):
+            m1, m2 = fmeta[f1], fmeta[f2]
+            if m1.get("Q") != m2.get("Q") or m1.get("L") != m2.get("L"):
+                continue
+            if require_same_scribe and m1.get("H") != m2.get("H"):
+                continue
+            cos = float(np.dot(norm_vecs[f1], norm_vecs[f2]))
+            l1, l2 = leaf_num(f1), leaf_num(f2)
+            b1, b2 = m1.get("B"), m2.get("B")
+            if l1 == l2:
+                rv_s.append(cos)
+            elif b1 == b2 and abs(l1 - l2) >= 2:
+                conj_s.append(cos)
+                div_list.append((cos, f1, f2, m1.get("Q"), b1))
+            elif b1 != b2 and abs(l1 - l2) == 1:
+                adj_s.append(cos)
+            elif b1 != b2 and abs(l1 - l2) >= 2:
+                dist_s.append(cos)
+        div_list.sort()
+        _, p_cu = mannwhitneyu(conj_s, dist_s)
+        _, p_ac = mannwhitneyu(adj_s, conj_s)
 
-    divergent_conjoint.sort()
-    _, p_conj_vs_unpaired = mannwhitneyu(sim_conjoint_nonadj, sim_distant_unpaired)
-    _, p_adj_vs_conj = mannwhitneyu(sim_adj_diff_sheet, sim_conjoint_nonadj)
+        # Mantel-style Within-(Quire, Dialect[, Scribe]) Leaf-to-Bifolio ($B) Permutation Test (5,000x):
+        # Permutes `$B` sheet labels across physical leaves `leaf_num` within each homogeneous group,
+        # keeping recto & verso of the same leaf together so leaf-level non-independence is 100% preserved!
+        rng_b = np.random.default_rng(seed)
+        grp_leaves = defaultdict(lambda: defaultdict(list))
+        for f in valid_fols:
+            m = fmeta[f]
+            gk = (m.get("Q"), m.get("L"), m.get("H") if require_same_scribe else "ANY")
+            grp_leaves[gk][leaf_num(f)].append(f)
+
+        active_groups = []
+        for gk, ldict in sorted(grp_leaves.items()):
+            lnums = sorted(ldict.keys())
+            b_labels = [fmeta[ldict[ln_k][0]].get("B") for ln_k in lnums]
+            if len(lnums) < 4 or len(set(b_labels)) < 2:
+                continue
+            K_l = len(lnums)
+            pair_cos = np.zeros((K_l, K_l), dtype=np.float64)
+            is_nonadj = np.zeros((K_l, K_l), dtype=bool)
+            is_adj = np.zeros((K_l, K_l), dtype=bool)
+            for i in range(K_l):
+                for j in range(i + 1, K_l):
+                    cs = [float(np.dot(norm_vecs[fa], norm_vecs[fb])) for fa in ldict[lnums[i]] for fb in ldict[lnums[j]]]
+                    pair_cos[i, j] = float(np.mean(cs))
+                    if abs(lnums[i] - lnums[j]) >= 2:
+                        is_nonadj[i, j] = True
+                    elif abs(lnums[i] - lnums[j]) == 1:
+                        is_adj[i, j] = True
+            active_groups.append((np.array(b_labels, dtype=object), pair_cos, is_nonadj, is_adj))
+
+        def stat_from_assignments(assign_list):
+            c_vals, d_vals, a_vals = [], [], []
+            for b_arr, pcos, nonadj_m, adj_m in assign_list:
+                same_b = (b_arr[:, None] == b_arr[None, :])
+                iu = np.triu_indices(len(b_arr), k=1)
+                for i, j in zip(*iu):
+                    if same_b[i, j] and nonadj_m[i, j]:
+                        c_vals.append(pcos[i, j])
+                    elif (not same_b[i, j]) and nonadj_m[i, j]:
+                        d_vals.append(pcos[i, j])
+                    elif (not same_b[i, j]) and adj_m[i, j]:
+                        a_vals.append(pcos[i, j])
+            return float(np.mean(c_vals) - np.mean(d_vals)), float(np.mean(c_vals) - np.mean(a_vals))
+
+        obs_cd, obs_ca = stat_from_assignments(active_groups)
+        null_cd, null_ca = np.empty(n_perm), np.empty(n_perm)
+        for r in range(n_perm):
+            perm_groups = []
+            for b_arr, pcos, nonadj_m, adj_m in active_groups:
+                bp = b_arr.copy()
+                rng_b.shuffle(bp)
+                perm_groups.append((bp, pcos, nonadj_m, adj_m))
+            ncd, nca = stat_from_assignments(perm_groups)
+            null_cd[r] = ncd
+            null_ca[r] = nca
+
+        p_perm_cd = float((1 + int(np.sum(null_cd >= obs_cd - 1e-12))) / (n_perm + 1))
+        p_perm_ca = float((1 + int(np.sum(null_ca >= obs_ca - 1e-12))) / (n_perm + 1))
+        return {
+            "same_leaf_recto_vs_verso": {"n_pairs": len(rv_s), "mean_cos": round(float(np.mean(rv_s)), 4)},
+            "adjacent_reading_order_diff_sheet": {"n_pairs": len(adj_s), "mean_cos": round(float(np.mean(adj_s)), 4)},
+            "non_adjacent_conjoint_same_bifolio": {"n_pairs": len(conj_s), "mean_cos": round(float(np.mean(conj_s)), 4)},
+            "distant_unpaired_diff_sheet": {"n_pairs": len(dist_s), "mean_cos": round(float(np.mean(dist_s)), 4)},
+            "mannwhitney_p_conjoint_vs_distant_unpaired": float(p_cu),
+            "mannwhitney_p_reading_adj_vs_conjoint": float(p_ac),
+            "leaf_block_permutation_test_5000x": {
+                "n_permutable_quire_groups": len(active_groups),
+                "obs_leaf_diff_conjoint_minus_distant": round(obs_cd, 4),
+                "perm_p_conjoint_gt_distant": round(p_perm_cd, 5),
+                "obs_leaf_diff_conjoint_minus_reading_adj": round(obs_ca, 4),
+                "perm_p_conjoint_gt_reading_adj": round(p_perm_ca, 5),
+            },
+        }, div_list
+
+    sim_same_dialect, divergent_conjoint = evaluate_bifolio_similarity(require_same_scribe=False, n_perm=5000, seed=14)
+    sim_same_scribe, _ = evaluate_bifolio_similarity(require_same_scribe=True, n_perm=5000, seed=15)
+
+    fol_comments = {}
+    cbuf = []
+    for raw_ln in (ROOT / "data/ZL3b-n.txt").read_text(encoding="utf-8", errors="replace").splitlines():
+        if raw_ln.startswith("#"):
+            s = raw_ln.strip("# ").strip()
+            if s:
+                cbuf.append(s)
+        elif raw_ln.startswith("<f") and "," not in raw_ln.split(">")[0]:
+            mh = re.match(r"^<(f\d+[rv]\d?)>", raw_ln)
+            if mh:
+                fol_comments[mh.group(1)] = " | ".join(cbuf[-4:])
+            cbuf = []
 
     res_14b = {
         "conjoint_bifolio_dialect_concordance": {
@@ -223,25 +315,26 @@ def run_exp14():
             "mixed_dialect_bifolios_count": len(mixed_dialect_sheets),
             "mixed_dialect_bifolios": mixed_dialect_sheets,
         },
-        "within_quire_same_dialect_cosine_similarity": {
-            "same_leaf_recto_vs_verso": {"n_pairs": len(sim_recto_verso), "mean_cos": round(float(np.mean(sim_recto_verso)), 4)},
-            "adjacent_reading_order_diff_sheet": {"n_pairs": len(sim_adj_diff_sheet), "mean_cos": round(float(np.mean(sim_adj_diff_sheet)), 4)},
-            "non_adjacent_conjoint_same_bifolio": {"n_pairs": len(sim_conjoint_nonadj), "mean_cos": round(float(np.mean(sim_conjoint_nonadj)), 4)},
-            "distant_unpaired_diff_sheet": {"n_pairs": len(sim_distant_unpaired), "mean_cos": round(float(np.mean(sim_distant_unpaired)), 4)},
-            "mannwhitney_p_conjoint_vs_distant_unpaired": float(p_conj_vs_unpaired),
-            "mannwhitney_p_reading_adj_vs_conjoint": float(p_adj_vs_conj),
-        },
+        "within_quire_same_dialect_cosine_similarity": sim_same_dialect,
+        "within_quire_same_dialect_AND_same_scribe_cosine_similarity": sim_same_scribe,
         "most_divergent_same_dialect_conjoint_pairs": [
-            {"f1": f1, "f2": f2, "quire": q, "bifolio": b, "cosine_sim": round(c, 4)}
+            {
+                "f1": f1, "f2": f2, "quire": q, "bifolio": b, "cosine_sim": round(c, 4),
+                "f1_words": len(fol_p_words[f1]), "f2_words": len(fol_p_words[f2]),
+                "f1_archival_note": fol_comments.get(f1, ""),
+                "f2_archival_note": fol_comments.get(f2, ""),
+            }
             for c, f1, f2, q, b in divergent_conjoint[:6]
         ],
     }
+    perm_d = sim_same_dialect["leaf_block_permutation_test_5000x"]
+    perm_s = sim_same_scribe["leaf_block_permutation_test_5000x"]
     print(
-        f"  [14B] Conjoint Bifolios: Dialect Concordance={same_dialect_sheets}/{same_dialect_sheets+len(mixed_dialect_sheets)} sheets | "
-        f"Same-Quire Cosine: Recto/Verso={res_14b['within_quire_same_dialect_cosine_similarity']['same_leaf_recto_vs_verso']['mean_cos']:.3f}, "
-        f"Adj-Reading={res_14b['within_quire_same_dialect_cosine_similarity']['adjacent_reading_order_diff_sheet']['mean_cos']:.3f}, "
-        f"Conjoint-NonAdj={res_14b['within_quire_same_dialect_cosine_similarity']['non_adjacent_conjoint_same_bifolio']['mean_cos']:.3f}, "
-        f"Distant-Unpaired={res_14b['within_quire_same_dialect_cosine_similarity']['distant_unpaired_diff_sheet']['mean_cos']:.3f}"
+        f"  [14B] Conjoint Bifolios (47/47 same dialect): "
+        f"Same-Dialect Conjoint={sim_same_dialect['non_adjacent_conjoint_same_bifolio']['mean_cos']:.3f} vs Adj={sim_same_dialect['adjacent_reading_order_diff_sheet']['mean_cos']:.3f} "
+        f"(5000x leaf-perm p={perm_d['perm_p_conjoint_gt_reading_adj']:.4f}) | "
+        f"STRICT Same-Scribe Conjoint={sim_same_scribe['non_adjacent_conjoint_same_bifolio']['mean_cos']:.3f} vs Adj={sim_same_scribe['adjacent_reading_order_diff_sheet']['mean_cos']:.3f} "
+        f"(5000x leaf-perm p={perm_s['perm_p_conjoint_gt_reading_adj']:.4f}, vs Distant p={perm_s['perm_p_conjoint_gt_distant']:.4f})"
     )
 
     # ---------- 14C: Unsupervised Currier A/B Bimodality vs. Gradient Audit ----------

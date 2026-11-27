@@ -155,8 +155,14 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
 
         r13 = json.loads((ROOT / "results/exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
         self.assertLess(abs(r13["13A_line_break_reset_test"]["voynich_mid_paragraph_line_wrap_mi"]["excess_mi_bits"]), 0.01)
+        self.assertIn("split_vs_unsplit_lines_same_folio", r13["13B_physical_line_width_cutout_test"])
         r14 = json.loads((ROOT / "results/exp14_scribes_bifolios_and_bimodality.json").read_text(encoding="utf-8"))
         self.assertEqual(r14["14B_conjoint_bifolio_analysis"]["conjoint_bifolio_dialect_concordance"]["mixed_dialect_bifolios_count"], 0)
+        self.assertIn("within_quire_same_dialect_AND_same_scribe_cosine_similarity", r14["14B_conjoint_bifolio_analysis"])
+        p_adj = r14["14B_conjoint_bifolio_analysis"]["within_quire_same_dialect_cosine_similarity"]["mannwhitney_p_reading_adj_vs_conjoint"]
+        # Guard against README/JSON p-value transcription drift
+        mant_adj = f"{p_adj:.2e}".split("e")[0]
+        self.assertIn(mant_adj, readme)
 
         for sub in ("src", "results", "tests"):
             for p in (ROOT / sub).glob("*"):

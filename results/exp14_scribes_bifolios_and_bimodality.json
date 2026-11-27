@@ -65,7 +65,41 @@
         "mean_cos": 0.3639
       },
       "mannwhitney_p_conjoint_vs_distant_unpaired": 1.0859762128805524e-08,
-      "mannwhitney_p_reading_adj_vs_conjoint": 2.3031201059447632e-08
+      "mannwhitney_p_reading_adj_vs_conjoint": 2.3031201059447632e-08,
+      "leaf_block_permutation_test_5000x": {
+        "n_permutable_quire_groups": 13,
+        "obs_leaf_diff_conjoint_minus_distant": 0.1516,
+        "perm_p_conjoint_gt_distant": 0.0002,
+        "obs_leaf_diff_conjoint_minus_reading_adj": 0.1471,
+        "perm_p_conjoint_gt_reading_adj": 0.0002
+      }
+    },
+    "within_quire_same_dialect_AND_same_scribe_cosine_similarity": {
+      "same_leaf_recto_vs_verso": {
+        "n_pairs": 116,
+        "mean_cos": 0.4769
+      },
+      "adjacent_reading_order_diff_sheet": {
+        "n_pairs": 199,
+        "mean_cos": 0.355
+      },
+      "non_adjacent_conjoint_same_bifolio": {
+        "n_pairs": 142,
+        "mean_cos": 0.4981
+      },
+      "distant_unpaired_diff_sheet": {
+        "n_pairs": 630,
+        "mean_cos": 0.3656
+      },
+      "mannwhitney_p_conjoint_vs_distant_unpaired": 8.846702307767175e-08,
+      "mannwhitney_p_reading_adj_vs_conjoint": 5.940884673658904e-08,
+      "leaf_block_permutation_test_5000x": {
+        "n_permutable_quire_groups": 12,
+        "obs_leaf_diff_conjoint_minus_distant": 0.1539,
+        "perm_p_conjoint_gt_distant": 0.0002,
+        "obs_leaf_diff_conjoint_minus_reading_adj": 0.1526,
+        "perm_p_conjoint_gt_reading_adj": 0.0002
+      }
     },
     "most_divergent_same_dialect_conjoint_pairs": [
       {
@@ -73,42 +107,66 @@
         "f2": "f54r",
         "quire": "G",
         "bifolio": "3",
-        "cosine_sim": -0.1542
+        "cosine_sim": -0.1542,
+        "f1_words": 82,
+        "f2_words": 109,
+        "f1_archival_note": "page 99 | herbal | Currier's language A,  hand 1 | Plant ID: Mandrake (Manley)",
+        "f2_archival_note": "page 104 | herbal | Currier's language A,  hand 1"
       },
       {
         "f1": "f87r",
         "f2": "f90r1",
         "quire": "O",
         "bifolio": "1",
-        "cosine_sim": 0.0035
+        "cosine_sim": 0.0035,
+        "f1_words": 102,
+        "f2_words": 69,
+        "f1_archival_note": "SciAm | Brumbaugh p54, calls it f85r | \"coition'' | gathering mark  14",
+        "f2_archival_note": "page 186 | pharmaceutical | Currier's language A | two rows of plants, at top and bottom of page. 2 paras in between"
       },
       {
         "f1": "f51r",
         "f2": "f54r",
         "quire": "G",
         "bifolio": "3",
-        "cosine_sim": 0.0958
+        "cosine_sim": 0.0958,
+        "f1_words": 89,
+        "f2_words": 109,
+        "f1_archival_note": "page 98 | herbal | Currier's language B,  hand 2 | Plant ID: Umbellifera? (O'Neill), (coxcomb?)",
+        "f2_archival_note": "page 104 | herbal | Currier's language A,  hand 1"
       },
       {
         "f1": "f18v",
         "f2": "f23v",
         "quire": "C",
         "bifolio": "2",
-        "cosine_sim": 0.1254
+        "cosine_sim": 0.1254,
+        "f1_words": 68,
+        "f2_words": 94,
+        "f1_archival_note": "page 33 | herbal | Currier's language A, hand 1",
+        "f2_archival_note": "page 43 | herbal | Currier's language A, hand 1 | Same plant as f102r2[3,1] (FSG, GL)"
       },
       {
         "f1": "f26r",
         "f2": "f31v",
         "quire": "D",
         "bifolio": "2",
-        "cosine_sim": 0.1429
+        "cosine_sim": 0.1429,
+        "f1_words": 89,
+        "f2_words": 110,
+        "f1_archival_note": "page 48 | herbal | Currier's language A, hand 1 | Plant ID: Leontopodium Edelweiss + unreadable",
+        "f2_archival_note": "page 59 | herbal | Currier's language B, hand 2 | Plant ID: Hyrcio[unreadable] Arabum"
       },
       {
         "f1": "f87v",
         "f2": "f90r1",
         "quire": "O",
         "bifolio": "1",
-        "cosine_sim": 0.1706
+        "cosine_sim": 0.1706,
+        "f1_words": 91,
+        "f2_words": 69,
+        "f1_archival_note": "page 175 | herbal | Currier's language A, hand 4",
+        "f2_archival_note": "page 186 | pharmaceutical | Currier's language A | two rows of plants, at top and bottom of page. 2 paras in between"
       }
     ]
   },
