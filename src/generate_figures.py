@@ -287,9 +287,12 @@ def build_fig2_exp14(r14: dict) -> str:
     lines.append('  <text x="614" y="282" class="note">0 / 5,000 quire leaf-block shuffles exceed observed</text>')
     lines.append(f'  <text x="614" y="297" class="note">same-scribe gap (Mann-Whitney p = {p_mw:.2e}).</text>')
 
+    n_same_bi = conc["same_dialect_bifolios"]
+    n_total_bi = n_same_bi + conc["mixed_dialect_bifolios_count"]
+    pct_bi = (100.0 * n_same_bi / n_total_bi) if n_total_bi > 0 else 0.0
     lines.append('  <rect x="604" y="318" width="276" height="58" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>')
     lines.append(
-        f'  <text x="614" y="337" class="badge" style="fill:#166534">{conc["same_dialect_bifolios"]}/{conc["same_dialect_bifolios"]} (100%) Dialect-Concordant Bifolios</text>'
+        f'  <text x="614" y="337" class="badge" style="fill:#166534">{n_same_bi}/{n_total_bi} ({pct_bi:.0f}%) Dialect-Concordant Bifolios</text>'
     )
     lines.append(
         f'  <text x="614" y="354" class="note">Unsupervised PC1 bimodality: Ashman D = {bim["ashman_d_bimodality"]:.2f},</text>'
@@ -361,11 +364,11 @@ def build_fig3_exp16(r16: dict) -> str:
         ("Voynich_MS408_Real", "Voynich MS 408 (@P)", "#dc2626", "star", 10, -6, "start", True),
         ("Gen_LineReset_Domino_FST", "Synthetic LineReset+Domino FST*", "#2563eb", "hollow", 10, 14, "start", False),
         ("Gen_Rugg_Cardan_Grille_Table", "Rugg Cardan Grille (Redup r=0.00)", "#7c3aed", "rect", 10, 4, "start", False),
-        ("Natural_Chinese_Pinyin_Bencao", "Chinese Pinyin (Bencao)", "#059669", "circle", 9, -6, "start", False),
+        ("Natural_Chinese_Pinyin_Bencao", "Chinese Pinyin (Bencao)", "#059669", "circle", -9, 4, "end", False),
         ("Latin_Plus_Scribal_Dittography", "Latin + Scribal Dittography", "#475569", "circle", 0, 17, "middle", False),
         ("Natural_Latin_Celsus", "Celsus Latin", "#0f766e", "circle", -9, 4, "end", False),
         ("Natural_OldItalian_Dante", "Dante Italian", "#0f766e", "circle", -9, -5, "end", False),
-        ("Cipher_Abjad_Plus_Transposition", "Abjad + Transposition", "#ea580c", "rect", 9, -7, "start", False),
+        ("Cipher_Abjad_Plus_Transposition", "Abjad + Transposition", "#ea580c", "rect", 0, -11, "middle", False),
         ("Cipher_15c_Nomenclator_Plus_Nulls", "15c Nomenclator + Nulls", "#ea580c", "rect", -10, 18, "middle", False),
     ]
 

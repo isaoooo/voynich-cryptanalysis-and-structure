@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v1.5.2)
+Master Reproducibility Runner (v1.5.3)
 Executes all sixteen verification experiments from scratch using only relative paths,
 writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
@@ -47,7 +47,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.5.2)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.5.3)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -73,7 +73,7 @@ def main():
         r2 = run_exp2()
 
     manifest = {
-        "version": "1.5.2",
+        "version": "1.5.3",
         "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
