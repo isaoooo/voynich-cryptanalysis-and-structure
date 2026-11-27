@@ -40,30 +40,30 @@
   <text x="270" y="253" class="axis" style="font-size:9.8px">= LineReset Domino FST null (~0)</text>
   <rect x="468" y="62" width="428" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="482" y="84" class="subtitle">B. 100-Word Block Lexical Burstiness (Fano Factor, exp18B)</text>
-  <line x1="692.0" y1="96" x2="692.0" y2="226" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
-  <text x="692.0" y="241" text-anchor="middle" class="axis" style="fill:#b91c1c;font-weight:600">1.00 (Memoryless)</text>
-  <line x1="762.0" y1="96" x2="762.0" y2="226" stroke="#cbd5e1" stroke-dasharray="3,3"/>
-  <text x="762.0" y="241" text-anchor="middle" class="axis">1.10</text>
-  <line x1="832.0" y1="96" x2="832.0" y2="226" stroke="#cbd5e1" stroke-dasharray="3,3"/>
-  <text x="832.0" y="241" text-anchor="middle" class="axis">1.20</text>
-  <text x="630.0" y="111" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">MS 408 Currier A Only</text>
-  <rect x="636.0" y="101.5" width="168.4" height="11" rx="2.5" fill="#1d4ed8"/>
-  <text x="809.4" y="111" class="val" style="font-size:10px">1.161</text>
-  <text x="630.0" y="132" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">Celsus Latin</text>
-  <rect x="636.0" y="122.5" width="161.4" height="11" rx="2.5" fill="#0f766e"/>
-  <text x="802.4" y="132" class="val" style="font-size:10px">1.151</text>
-  <text x="630.0" y="153" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">MS 408 Single Scribe (Q20)</text>
-  <rect x="636.0" y="143.5" width="119.0" height="11" rx="2.5" fill="#2563eb"/>
-  <text x="760.0" y="153" class="val" style="font-size:10px">1.090</text>
-  <text x="630.0" y="174" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">MS 408 Currier B Only</text>
-  <rect x="636.0" y="164.5" width="115.7" height="11" rx="2.5" fill="#3b82f6"/>
-  <text x="756.7" y="174" class="val" style="font-size:10px">1.085</text>
-  <text x="630.0" y="195" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">LineReset Domino FST*</text>
-  <rect x="636.0" y="185.5" width="52.9" height="11" rx="2.5" fill="#94a3b8"/>
-  <text x="693.9" y="195" class="val" style="font-size:10px">0.996</text>
-  <text x="630.0" y="216" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">Rugg Cardan Grille*</text>
-  <rect x="636.0" y="206.5" width="26.4" height="11" rx="2.5" fill="#cbd5e1"/>
-  <text x="667.4" y="216" class="val" style="font-size:10px">0.958</text>
+  <line x1="696.4" y1="96" x2="696.4" y2="226" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <text x="696.4" y="241" text-anchor="middle" class="axis" style="fill:#b91c1c;font-weight:600">1.00 (Memoryless)</text>
+  <line x1="764.4" y1="96" x2="764.4" y2="226" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="764.4" y="241" text-anchor="middle" class="axis">1.10</text>
+  <line x1="832.4" y1="96" x2="832.4" y2="226" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="832.4" y="241" text-anchor="middle" class="axis">1.20</text>
+  <text x="636.0" y="111" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">MS 408 Currier A</text>
+  <rect x="642.0" y="101.5" width="163.6" height="11" rx="2.5" fill="#1d4ed8"/>
+  <text x="810.6" y="111" class="val" style="font-size:10px">1.161</text>
+  <text x="636.0" y="132" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">Celsus Latin</text>
+  <rect x="642.0" y="122.5" width="156.7" height="11" rx="2.5" fill="#0f766e"/>
+  <text x="803.7" y="132" class="val" style="font-size:10px">1.151</text>
+  <text x="636.0" y="153" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">MS 408 Quire 20 (Scribe 3)</text>
+  <rect x="642.0" y="143.5" width="115.6" height="11" rx="2.5" fill="#2563eb"/>
+  <text x="762.6" y="153" class="val" style="font-size:10px">1.090</text>
+  <text x="636.0" y="174" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">MS 408 Currier B</text>
+  <rect x="642.0" y="164.5" width="112.4" height="11" rx="2.5" fill="#3b82f6"/>
+  <text x="759.4" y="174" class="val" style="font-size:10px">1.085</text>
+  <text x="636.0" y="195" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">LineReset Domino FST*</text>
+  <rect x="642.0" y="185.5" width="51.4" height="11" rx="2.5" fill="#94a3b8"/>
+  <text x="698.4" y="195" class="val" style="font-size:10px">0.996</text>
+  <text x="636.0" y="216" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.4px">Rugg Cardan Grille*</text>
+  <rect x="642.0" y="206.5" width="25.6" height="11" rx="2.5" fill="#cbd5e1"/>
+  <text x="672.6" y="216" class="val" style="font-size:10px">0.958</text>
   <rect x="24" y="270" width="430" height="186" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="38" y="292" class="subtitle">C. Hapax Legomena Rate by Layout Slot (exp19A)</text>
   <line x1="166.0" y1="304" x2="166.0" y2="424" stroke="#cbd5e1" stroke-dasharray="3,3"/>

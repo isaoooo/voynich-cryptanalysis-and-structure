@@ -286,14 +286,19 @@ def extract_function_vs_content_candidates(lines, fmeta):
                 "burst_perm_p": round(p_burst, 4),
             })
 
-        ranked_bursty = sorted(ranked, key=lambda d: -d["dispersion_over_null_ratio"])
+        ranked_bursty_all = sorted(ranked, key=lambda d: -d["dispersion_over_null_ratio"])
+        ranked_bursty_med = sorted(
+            [d for d in ranked if 12 <= d["dialect_freq"] <= 80],
+            key=lambda d: -d["dispersion_over_null_ratio"],
+        )
         ranked_even = sorted([d for d in ranked if d["dialect_freq"] >= 25], key=lambda d: d["dispersion_over_null_ratio"])
         out[f"Currier_{dialect}"] = {
             "n_folios": len(fols),
             "n_words_freq_ge_12": len(cands),
-            "pct_words_significantly_bursty_p005": round(100.0 * sum(d["burst_perm_p"] < 0.05 for d in ranked) / max(len(ranked), 1), 1),
-            "top8_hyper_bursty_content_candidates": ranked_bursty[:8],
-            "top8_evenly_dispersed_function_candidates": ranked_even[:8],
+            "pct_words_significantly_folio_localized_p005": round(100.0 * sum(d["burst_perm_p"] < 0.05 for d in ranked) / max(len(ranked), 1), 1),
+            "top8_folio_localized_all_freq": ranked_bursty_all[:8],
+            "top8_folio_localized_medium_freq_12_to_80": ranked_bursty_med[:8],
+            "top8_evenly_dispersed_structural_candidates": ranked_even[:8],
         }
     return out
 

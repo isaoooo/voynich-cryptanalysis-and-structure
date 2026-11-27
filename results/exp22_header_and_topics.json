@@ -1,0 +1,300 @@
+{
+  "22A_paragraph_initial_header_anatomy": {
+    "gallows_allomorph_collapse_test": {
+      "n_para_start_hapaxes_len_ge4": 351,
+      "pct_starting_with_pf_gallows": 53.56,
+      "pct_pf_hapaxes_collapsing_to_attested_non_init_ge2": 44.68,
+      "pct_pf_hapaxes_collapsing_to_attested_non_init_ge5": 30.32,
+      "shuffled_tail_null_collapse_ge2_pct": 4.26,
+      "concrete_manuscript_examples": [
+        {
+          "para_initial_hapax": "fochor",
+          "stripped_core_word": "chor",
+          "non_initial_corpus_freq": 208
+        },
+        {
+          "para_initial_hapax": "foldaiin",
+          "stripped_core_word": "oldaiin",
+          "non_initial_corpus_freq": 10
+        },
+        {
+          "para_initial_hapax": "poror",
+          "stripped_core_word": "ror",
+          "non_initial_corpus_freq": 15
+        },
+        {
+          "para_initial_hapax": "pocheody",
+          "stripped_core_word": "cheody",
+          "non_initial_corpus_freq": 82
+        },
+        {
+          "para_initial_hapax": "fshody",
+          "stripped_core_word": "shody",
+          "non_initial_corpus_freq": 53
+        },
+        {
+          "para_initial_hapax": "pochaiin",
+          "stripped_core_word": "chaiin",
+          "non_initial_corpus_freq": 48
+        },
+        {
+          "para_initial_hapax": "pchaiin",
+          "stripped_core_word": "chaiin",
+          "non_initial_corpus_freq": 48
+        },
+        {
+          "para_initial_hapax": "fshor",
+          "stripped_core_word": "shor",
+          "non_initial_corpus_freq": 95
+        }
+      ]
+    },
+    "within_folio_title_to_body_echo_test": {
+      "n_multi_para_folios": 157,
+      "n_paragraphs": 677,
+      "own_para_stripped_or_lev1_echo_pct": 29.1,
+      "same_folio_other_para_null_pct": 28.01,
+      "echo_near_perm_p": 0.16992,
+      "own_para_4char_stem_echo_pct": 52.73,
+      "same_folio_other_para_4char_null_pct": 50.27,
+      "echo_4char_perm_p": 0.01199
+    },
+    "same_folio_header_to_diagram_label_test": {
+      "n_shared_lp_folios": 34,
+      "same_folio_match_pct": 17.65,
+      "cross_folio_null_pct": 15.1,
+      "perm_p": 0.41979
+    }
+  },
+  "22B_unsupervised_lexical_topic_clustering": {
+    "Full_Codex_5_Sections": {
+      "n_folios": 201,
+      "k_clusters": 5,
+      "n_vocab_features": 352,
+      "nmi": 0.4146,
+      "null_nmi_mean": 0.0316,
+      "nmi_perm_p": 0.0005,
+      "adjusted_rand_index": 0.187,
+      "majority_purity_pct": 73.1,
+      "clusters": [
+        {
+          "cluster_id": 0,
+          "n_folios": 44,
+          "dominant_section": "Herbal",
+          "section_breakdown": {
+            "Herbal": 42,
+            "AstroCosmo": 2
+          },
+          "top_signature_words": [
+            "cthy",
+            "cthor",
+            "qokchy",
+            "kchy",
+            "ykchy",
+            "okchor"
+          ]
+        },
+        {
+          "cluster_id": 1,
+          "n_folios": 30,
+          "dominant_section": "Balneo",
+          "section_breakdown": {
+            "Recipes": 9,
+            "AstroCosmo": 2,
+            "Balneo": 19
+          },
+          "top_signature_words": [
+            "lchedy",
+            "qotedy",
+            "qoteedy",
+            "qokey",
+            "sheedy",
+            "okeedy"
+          ]
+        },
+        {
+          "cluster_id": 2,
+          "n_folios": 36,
+          "dominant_section": "Herbal",
+          "section_breakdown": {
+            "Pharma": 16,
+            "Herbal": 17,
+            "AstroCosmo": 3
+          },
+          "top_signature_words": [
+            "qokeol",
+            "qokeody",
+            "okeol",
+            "ckhey",
+            "sheol",
+            "tol"
+          ]
+        },
+        {
+          "cluster_id": 3,
+          "n_folios": 50,
+          "dominant_section": "Herbal",
+          "section_breakdown": {
+            "Recipes": 16,
+            "Herbal": 29,
+            "AstroCosmo": 5
+          },
+          "top_signature_words": [
+            "air",
+            "kar",
+            "qokchdy",
+            "shdy",
+            "kchdy",
+            "ykar"
+          ]
+        },
+        {
+          "cluster_id": 4,
+          "n_folios": 41,
+          "dominant_section": "Herbal",
+          "section_breakdown": {
+            "Herbal": 40,
+            "AstroCosmo": 1
+          },
+          "top_signature_words": [
+            "sho",
+            "cho",
+            "chaiin",
+            "chotchy",
+            "chan",
+            "choty"
+          ]
+        }
+      ]
+    },
+    "Strictly_Within_Currier_B_4_Sections": {
+      "n_folios": 82,
+      "k_clusters": 4,
+      "n_vocab_features": 331,
+      "nmi": 0.5878,
+      "null_nmi_mean": 0.0451,
+      "nmi_perm_p": 0.0005,
+      "adjusted_rand_index": 0.5095,
+      "majority_purity_pct": 82.9,
+      "clusters": [
+        {
+          "cluster_id": 0,
+          "n_folios": 25,
+          "dominant_section": "Balneo",
+          "section_breakdown": {
+            "Recipes": 5,
+            "Balneo": 19,
+            "AstroCosmo": 1
+          },
+          "top_signature_words": [
+            "sol",
+            "shckhy",
+            "qokey",
+            "sheckhy",
+            "qoteedy",
+            "oly"
+          ]
+        },
+        {
+          "cluster_id": 1,
+          "n_folios": 19,
+          "dominant_section": "Herbal",
+          "section_breakdown": {
+            "Herbal": 17,
+            "AstroCosmo": 2
+          },
+          "top_signature_words": [
+            "kchdy",
+            "ykar",
+            "ody",
+            "oky",
+            "ykaiin",
+            "shody"
+          ]
+        },
+        {
+          "cluster_id": 2,
+          "n_folios": 16,
+          "dominant_section": "Herbal",
+          "section_breakdown": {
+            "Herbal": 14,
+            "AstroCosmo": 2
+          },
+          "top_signature_words": [
+            "ytedy",
+            "qokeody",
+            "ypchedy",
+            "keody",
+            "cheky",
+            "yteedy"
+          ]
+        },
+        {
+          "cluster_id": 3,
+          "n_folios": 22,
+          "dominant_section": "Recipes",
+          "section_breakdown": {
+            "Recipes": 18,
+            "Herbal": 1,
+            "AstroCosmo": 3
+          },
+          "top_signature_words": [
+            "cheo",
+            "qodaiin",
+            "otair",
+            "qokchedy",
+            "lkaiin",
+            "qotaiin"
+          ]
+        }
+      ]
+    },
+    "Strictly_Within_Currier_A_Herbal_vs_Pharma": {
+      "n_folios": 114,
+      "k_clusters": 2,
+      "n_vocab_features": 194,
+      "nmi": 0.3766,
+      "null_nmi_mean": 0.0273,
+      "nmi_perm_p": 0.0005,
+      "adjusted_rand_index": 0.4027,
+      "majority_purity_pct": 83.3,
+      "clusters": [
+        {
+          "cluster_id": 0,
+          "n_folios": 78,
+          "dominant_section": "Herbal",
+          "section_breakdown": {
+            "Herbal": 77,
+            "AstroCosmo": 1
+          },
+          "top_signature_words": [
+            "kchy",
+            "qotchy",
+            "qokchy",
+            "chaiin",
+            "otchy",
+            "shy"
+          ]
+        },
+        {
+          "cluster_id": 1,
+          "n_folios": 36,
+          "dominant_section": "Herbal",
+          "section_breakdown": {
+            "Pharma": 16,
+            "Herbal": 18,
+            "Recipes": 2
+          },
+          "top_signature_words": [
+            "qokeey",
+            "cheol",
+            "qokeol",
+            "sheol",
+            "okeol",
+            "cheody"
+          ]
+        }
+      ]
+    }
+  }
+}

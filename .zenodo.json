@@ -1,6 +1,6 @@
 {
   "title": "Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
@@ -19,5 +19,5 @@
     "computational linguistics",
     "MS 408"
   ],
-  "description": "Reproducible 20-experiment empirical verification suite and deterministic vector figure generator investigating (1) partial keyless lexical recovery on Greshko's (2025, Cryptologia) official Naibbe ciphertexts, 3-slot tonal syllable scripts, and medieval Latin contractions vs. shuffled-null equivalence on Voynich MS 408; (2) folio-clustered regularities across four independent transcriptions and mid-paragraph orthographic line-break reset vs. cross-line stem/variant priming; (3) Davis (2020) 5-scribe LOSO, conjoint parchment bifolio sheet similarity, lacunae/leaf-lag flatness, within-folio Markov-1 surrogates, and open-vocabulary OOV models; and (4) intra-folio paragraph coherence, fixed-block lexical burstiness (separating MS 408 from memoryless FSTs and Rugg grilles), hapax legomena boundary anatomy, key-table diagnostics, and 6-axis structural fingerprinting."
+  "description": "Reproducible 22-experiment empirical verification suite and deterministic vector figure generator investigating (1) partial keyless lexical recovery on Greshko's (2025, Cryptologia) official Naibbe ciphertexts, 3-slot tonal syllable scripts, and medieval Latin contractions vs. shuffled-null equivalence on Voynich MS 408; (2) folio-clustered regularities across four independent transcriptions and mid-paragraph orthographic line-break reset vs. cross-line stem/variant priming; (3) Davis (2020) 5-scribe LOSO, conjoint parchment bifolio sheet similarity, lacunae/leaf-lag flatness, within-folio Markov-1 surrogates, and open-vocabulary OOV models; (4) intra-folio paragraph coherence, fixed-block lexical burstiness, hapax legomena boundary anatomy, key-table diagnostics, and 6-axis fingerprinting; and (5) 9-gate constructive multi-scale sufficiency, residual entropy capacity (~94.5% retained), paragraph-initial gallows allomorph stripping, and blind text-only section topic recovery."
 }

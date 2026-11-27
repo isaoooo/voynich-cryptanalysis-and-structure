@@ -154,8 +154,8 @@
     "Currier_A": {
       "n_folios": 114,
       "n_words_freq_ge_12": 141,
-      "pct_words_significantly_bursty_p005": 34.0,
-      "top8_hyper_bursty_content_candidates": [
+      "pct_words_significantly_folio_localized_p005": 34.0,
+      "top8_folio_localized_all_freq": [
         {
           "word": "daiin",
           "dialect_freq": 499,
@@ -229,7 +229,81 @@
           "burst_perm_p": 0.002
         }
       ],
-      "top8_evenly_dispersed_function_candidates": [
+      "top8_folio_localized_medium_freq_12_to_80": [
+        {
+          "word": "qoty",
+          "dialect_freq": 29,
+          "n_folios_present": 22,
+          "peak_folio": "f28v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.559,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "otaiin",
+          "dialect_freq": 31,
+          "n_folios_present": 23,
+          "peak_folio": "f36v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.438,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "dchy",
+          "dialect_freq": 24,
+          "n_folios_present": 19,
+          "peak_folio": "f27v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.245,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "chaiin",
+          "dialect_freq": 38,
+          "n_folios_present": 27,
+          "peak_folio": "f35r",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 2.145,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "qotol",
+          "dialect_freq": 22,
+          "n_folios_present": 15,
+          "peak_folio": "f19v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.137,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "choty",
+          "dialect_freq": 24,
+          "n_folios_present": 19,
+          "peak_folio": "f21v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.08,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "tchy",
+          "dialect_freq": 23,
+          "n_folios_present": 20,
+          "peak_folio": "f19r",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 2.003,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "saiin",
+          "dialect_freq": 36,
+          "n_folios_present": 24,
+          "peak_folio": "f2r",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 1.981,
+          "burst_perm_p": 0.004
+        }
+      ],
+      "top8_evenly_dispersed_structural_candidates": [
         {
           "word": "okol",
           "dialect_freq": 40,
@@ -307,8 +381,8 @@
     "Currier_B": {
       "n_folios": 82,
       "n_words_freq_ge_12": 261,
-      "pct_words_significantly_bursty_p005": 21.8,
-      "top8_hyper_bursty_content_candidates": [
+      "pct_words_significantly_folio_localized_p005": 21.8,
+      "top8_folio_localized_all_freq": [
         {
           "word": "ytedy",
           "dialect_freq": 23,
@@ -382,7 +456,81 @@
           "burst_perm_p": 0.002
         }
       ],
-      "top8_evenly_dispersed_function_candidates": [
+      "top8_folio_localized_medium_freq_12_to_80": [
+        {
+          "word": "ytedy",
+          "dialect_freq": 23,
+          "n_folios_present": 15,
+          "peak_folio": "f26r",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 6.235,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "qokeody",
+          "dialect_freq": 14,
+          "n_folios_present": 9,
+          "peak_folio": "f66r",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 6.083,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "otchy",
+          "dialect_freq": 12,
+          "n_folios_present": 8,
+          "peak_folio": "f94v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 4.231,
+          "burst_perm_p": 0.01
+        },
+        {
+          "word": "kar",
+          "dialect_freq": 50,
+          "n_folios_present": 36,
+          "peak_folio": "f50r",
+          "peak_folio_count": 5,
+          "dispersion_over_null_ratio": 3.698,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "kchdy",
+          "dialect_freq": 19,
+          "n_folios_present": 15,
+          "peak_folio": "f84v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 3.528,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "cheky",
+          "dialect_freq": 45,
+          "n_folios_present": 33,
+          "peak_folio": "f34r",
+          "peak_folio_count": 4,
+          "dispersion_over_null_ratio": 3.166,
+          "burst_perm_p": 0.002
+        },
+        {
+          "word": "chdal",
+          "dialect_freq": 19,
+          "n_folios_present": 15,
+          "peak_folio": "f86v6",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.939,
+          "burst_perm_p": 0.012
+        },
+        {
+          "word": "chdaiin",
+          "dialect_freq": 16,
+          "n_folios_present": 11,
+          "peak_folio": "f114v",
+          "peak_folio_count": 3,
+          "dispersion_over_null_ratio": 2.921,
+          "burst_perm_p": 0.012
+        }
+      ],
+      "top8_evenly_dispersed_structural_candidates": [
         {
           "word": "lkar",
           "dialect_freq": 31,

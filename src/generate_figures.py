@@ -2,14 +2,15 @@
 """
 Deterministic Publication-Grade Vector Figure Generator (`figures/*.svg`).
 
-Reads machine-readable JSON outputs in `results/` (`exp13`, `exp14`, `exp16`, `exp17`–`exp20`) and
-renders four self-contained SVG figures using only the Python standard library
+Reads machine-readable JSON outputs in `results/` (`exp13`, `exp14`, `exp16`, `exp17`–`exp22`) and
+renders five self-contained SVG figures using only the Python standard library
 (zero external plotting dependencies, light/dark-mode safe white canvas cards):
 
   1. `figures/fig1_exp13_line_break_reset.svg`
   2. `figures/fig2_exp14_conjoint_bifolio_similarity.svg`
   3. `figures/fig3_exp16_structural_fingerprint_pca.svg`
   4. `figures/fig4_exp17_20_high_order_structure.svg`
+  5. `figures/fig5_exp21_22_constructive_and_topics.svg`
 """
 from html import escape
 import json
@@ -489,10 +490,10 @@ def build_fig4_exp17_20(r13: dict, r17: dict, r18: dict, r19: dict, r20: dict) -
     lines.append('  <text x="482" y="84" class="subtitle">B. 100-Word Block Lexical Burstiness (Fano Factor, exp18B)</text>')
 
     bt = r18["18B_fixed_100word_block_burstiness_comparison"]
-    bx0 = 636.0
-    # Map Fano [0.92 .. 1.22] -> [636 .. 846]
+    bx0 = 642.0
+    # Map Fano [0.92 .. 1.22] -> [642 .. 846]
     def map_fano(fv: float) -> float:
-        return bx0 + (fv - 0.92) / 0.30 * 210.0
+        return bx0 + (fv - 0.92) / 0.30 * 204.0
 
     x_null = map_fano(1.00)
     lines.append(f'  <line x1="{x_null:.1f}" y1="96" x2="{x_null:.1f}" y2="226" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>')
@@ -503,10 +504,10 @@ def build_fig4_exp17_20(r13: dict, r17: dict, r18: dict, r19: dict, r20: dict) -
         lines.append(f'  <text x="{xf:.1f}" y="241" text-anchor="middle" class="axis">{ft:.2f}</text>')
 
     rows_b = [
-        ("MS 408 Currier A Only", bt["Voynich_Currier_A_Only"]["obs_mean_fano_dispersion"], "#1d4ed8"),
+        ("MS 408 Currier A", bt["Voynich_Currier_A_Only"]["obs_mean_fano_dispersion"], "#1d4ed8"),
         ("Celsus Latin", bt["Natural_Latin_Celsus"]["obs_mean_fano_dispersion"], "#0f766e"),
-        ("MS 408 Single Scribe (Q20)", bt["Voynich_Quire20_SingleScribe3_Only"]["obs_mean_fano_dispersion"], "#2563eb"),
-        ("MS 408 Currier B Only", bt["Voynich_Currier_B_Only"]["obs_mean_fano_dispersion"], "#3b82f6"),
+        ("MS 408 Quire 20 (Scribe 3)", bt["Voynich_Quire20_SingleScribe3_Only"]["obs_mean_fano_dispersion"], "#2563eb"),
+        ("MS 408 Currier B", bt["Voynich_Currier_B_Only"]["obs_mean_fano_dispersion"], "#3b82f6"),
         ("LineReset Domino FST*", bt["Gen_LineReset_Domino_FST"]["obs_mean_fano_dispersion"], "#94a3b8"),
         ("Rugg Cardan Grille*", bt["Gen_Rugg_Cardan_Grille_Table"]["obs_mean_fano_dispersion"], "#cbd5e1"),
     ]
@@ -587,6 +588,158 @@ def build_fig4_exp17_20(r13: dict, r17: dict, r18: dict, r19: dict, r20: dict) -
     return "\n".join(lines) + "\n"
 
 
+def build_fig5_exp21_22(r21: dict, r22: dict) -> str:
+    w, h = 920, 490
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 5: Multi-Scale Sufficiency Scorecard, Channel Capacity, Header Allomorphs & Blind Topic Recovery (exp21–22)",
+    )
+    lines.append(
+        '  <text x="28" y="32" class="title">Fig. 5 — Multi-Scale Sufficiency, Channel Capacity, Header Allomorphs &amp; Topic Networks (exp21–22)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="50" class="note">Route A (exp21): 9-gate constructive sufficiency &amp; residual entropy capacity. Route B (exp22): p/f header stripping &amp; blind section clustering.</text>'
+    )
+
+    # ---------- Panel A (Top-Left): 9-Constraint Gate Matrix (exp21A) ----------
+    lines.append('  <rect x="24" y="62" width="464" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="84" class="subtitle">A. 9-Gate Joint Sufficiency Scorecard (exp21A)</text>')
+
+    sc = r21["21A_nine_constraint_joint_scorecard"]
+    gate_keys = [
+        ("C1_char_h2_in_185_245", "H2"),
+        ("C2_domino_mi_ge_008", "Dom"),
+        ("C3_wrap_reset_le_015", "Wrap"),
+        ("C4_self_redup_r_ge_025", "Rep"),
+        ("C5_oov_gain_ge_010", "OOV"),
+        ("C6_cross_line_lev1_z_ge_30", "Lev1"),
+        ("C7_burstiness_fano_ge_104", "Fano"),
+        ("C8_para_hapax_diff_ge_12pct", "Hap"),
+        ("C9_bifolio_gap_ge_005", "Skin"),
+    ]
+    gx0 = 202.0
+    gstep = 25.5
+    for gi, (_, glbl) in enumerate(gate_keys):
+        gx = gx0 + gi * gstep + 9.0
+        lines.append(f'  <text x="{gx:.1f}" y="102" text-anchor="middle" class="axis" style="font-size:9.3px;font-weight:600">{glbl}</text>')
+
+    models_a = [
+        ("Voynich MS 408 (@P)", "Voynich_MS408_Real", True),
+        ("Celsus Latin (seq.)", "Natural_Latin_Celsus_Sequential", False),
+        ("Rugg Cardan Grille", "Gen_Rugg_Cardan_Grille_Table", False),
+        ("LineReset Domino FST", "Gen_LineReset_Domino_FST", False),
+        ("3-Scale Sheet Automaton*", "Gen_Hierarchical_Sheet_Line_Automaton", False),
+        ("Stateful Latin Cipher*", "Cipher_LineReset_Stateful_Allomorphic_Latin", False),
+    ]
+    for ri, (mlbl, mkey, is_real) in enumerate(models_a):
+        yc = 118 + ri * 21.5
+        fw = "700" if is_real else "500"
+        fcol = "#0f172a" if is_real else ("#1e40af" if mlbl.endswith("*") else "#334155")
+        lines.append(f'  <text x="{gx0 - 7:.1f}" y="{yc + 4:.1f}" text-anchor="end" class="axis" style="fill:{fcol};font-weight:{fw};font-size:10.2px">{escape(mlbl)}</text>')
+        flags = sc[mkey]["gate_pass_flags"]
+        for gi, (gk, _) in enumerate(gate_keys):
+            ok = flags[gk]
+            gx = gx0 + gi * gstep
+            fill = ("#16a34a" if not mlbl.endswith("*") else "#2563eb") if ok else "#e2e8f0"
+            lines.append(f'  <rect x="{gx:.1f}" y="{yc - 6.5:.1f}" width="18" height="14" rx="3" fill="{fill}"/>')
+            sym = "✓" if ok else "–"
+            tcol = "#ffffff" if ok else "#94a3b8"
+            lines.append(f'  <text x="{gx + 9.0:.1f}" y="{yc + 4:.1f}" text-anchor="middle" class="axis" style="fill:{tcol};font-size:9.5px;font-weight:700">{sym}</text>')
+        passed = sc[mkey]["n_gates_passed"]
+        lines.append(f'  <text x="{gx0 + 9 * gstep + 6:.1f}" y="{yc + 4:.1f}" class="val" style="font-size:10.3px">{passed}/9</text>')
+    lines.append('  <text x="38" y="251" class="axis" style="font-size:9.4px">*Synthetic sufficiency / capacity probes (not historical mechanism claims).</text>')
+
+    # ---------- Panel B (Top-Right): Residual Capacity & Keyed vs Keyless Opacity (exp21B) ----------
+    lines.append('  <rect x="502" y="62" width="394" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="516" y="84" class="subtitle">B. Lexical Freedom &amp; Keyless Opacity (exp21B)</text>')
+
+    cap = r21["21B_channel_capacity_and_keyless_opacity"]["ms408_empirical_word_entropy_decomposition"]
+    prb = r21["21B_channel_capacity_and_keyless_opacity"]["stateful_allomorphic_latin_probe"]
+    bx0 = 678.0
+    # Top mini-chart: Word Entropy (0..12 bits -> 165px)
+    es = 165.0 / 12.0
+    hu = cap["unconditional_word_entropy_bits"]
+    hr = cap["bias_corrected_residual_word_entropy_bits"]
+    lines.append('  <text x="516" y="104" class="badge" style="fill:#334155">1. MS 408 Word Entropy Capacity (bits/word):</text>')
+    lines.append(f'  <text x="{bx0 - 6:.1f}" y="123" text-anchor="end" class="axis">Unconditional H(W)</text>')
+    lines.append(f'  <rect x="{bx0:.1f}" y="113" width="{hu * es:.1f}" height="12" rx="3" fill="#64748b"/>')
+    lines.append(f'  <text x="{bx0 + hu * es + 5:.1f}" y="123" class="val" style="font-size:10px">{hu:.2f}b (100%)</text>')
+
+    lines.append(f'  <text x="{bx0 - 6:.1f}" y="142" text-anchor="end" class="axis" style="font-weight:600;fill:#0f172a">Residual Free H(W|ctx)</text>')
+    lines.append(f'  <rect x="{bx0:.1f}" y="132" width="{hr * es:.1f}" height="12" rx="3" fill="#0f766e"/>')
+    lines.append(
+        f'  <text x="{bx0 + hr * es + 5:.1f}" y="142" class="val" style="font-size:10px;fill:#0f766e">{hr:.2f}b ({cap["pct_word_entropy_remaining_bias_corrected"]:.1f}%)</text>'
+    )
+
+    # Bottom mini-chart: Keyed vs Keyless Recovery on Stateful Latin Probe (0..100% -> 150px)
+    ps = 1.45
+    ka = prb["with_key_exact_word_recovery_pct"]
+    kla = prb["blind_keyless_4gram_icm_lex5_cov_pct"]
+    lines.append('  <text x="516" y="172" class="badge" style="fill:#334155">2. Stateful Allomorphic Latin Probe Recovery:</text>')
+    lines.append(f'  <text x="{bx0 - 6:.1f}" y="192" text-anchor="end" class="axis" style="font-weight:600;fill:#1e40af">With Key (Exact Word)</text>')
+    lines.append(f'  <rect x="{bx0:.1f}" y="182" width="{ka * ps:.1f}" height="12" rx="3" fill="#2563eb"/>')
+    lines.append(f'  <text x="{bx0 + ka * ps + 5:.1f}" y="192" class="val" style="font-size:10px;fill:#1d4ed8">{ka:.1f}%</text>')
+
+    lines.append(f'  <text x="{bx0 - 6:.1f}" y="212" text-anchor="end" class="axis">Blind Keyless 4g ICM</text>')
+    lines.append(f'  <rect x="{bx0:.1f}" y="202" width="{max(kla * ps, 3.0):.1f}" height="12" rx="3" fill="#dc2626"/>')
+    lines.append(f'  <text x="{bx0 + max(kla * ps, 3.0) + 5:.1f}" y="212" class="val" style="font-size:10px;fill:#b91c1c">{kla:.1f}% (MS408: 0.8%)</text>')
+    lines.append('  <text x="516" y="246" class="axis" style="font-size:9.4px">Line-resetting allomorphy preserves 100% keyed text while defeating 4g ICM.</text>')
+
+    # ---------- Panel C (Bottom-Left): Paragraph-Initial Header Anatomy (exp22A) ----------
+    lines.append('  <rect x="24" y="270" width="464" height="186" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="292" class="subtitle">C. Paragraph-Initial w0: Calligraphic Allomorph vs. Title (exp22A)</text>')
+
+    g22 = r22["22A_paragraph_initial_header_anatomy"]["gallows_allomorph_collapse_test"]
+    e22 = r22["22A_paragraph_initial_header_anatomy"]["within_folio_title_to_body_echo_test"]
+    l22 = r22["22A_paragraph_initial_header_anatomy"]["same_folio_header_to_diagram_label_test"]
+    cx0 = 224.0
+    cs = 3.6  # 0..50% -> 180px
+    rows_c = [
+        ("p/f-Strip → Attested Body Word", g22["pct_pf_hapaxes_collapsing_to_attested_non_init_ge2"], "#1d4ed8", f"{g22['pct_pf_hapaxes_collapsing_to_attested_non_init_ge2']:.1f}% (10.5x null)"),
+        ("Shuffled-Tail Strip Control", g22["shuffled_tail_null_collapse_ge2_pct"], "#cbd5e1", f"{g22['shuffled_tail_null_collapse_ge2_pct']:.1f}%"),
+        ("w0 Echo in Own Paragraph", e22["own_para_stripped_or_lev1_echo_pct"], "#64748b", f"{e22['own_para_stripped_or_lev1_echo_pct']:.1f}% (p={e22['echo_near_perm_p']:.2f} NS)"),
+        ("w0 Echo in Same-Folio Other Para", e22["same_folio_other_para_null_pct"], "#94a3b8", f"{e22['same_folio_other_para_null_pct']:.1f}%"),
+        ("w0 Match to Same-Folio @L Label", l22["same_folio_match_pct"], "#64748b", f"{l22['same_folio_match_pct']:.1f}% (null {l22['cross_folio_null_pct']:.1f}%, NS)"),
+    ]
+    for idx, (lbl, val, col, vtxt) in enumerate(rows_c):
+        yc = 315 + idx * 23
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4:.1f}" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.1px">{escape(lbl)}</text>')
+        bw = max(val * cs, 3.0)
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5.5:.1f}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4:.1f}" class="val" style="font-size:9.8px">{escape(vtxt)}</text>')
+    lines.append('  <text x="38" y="446" class="axis" style="font-size:9.5px">Examples: fochor→chor (208x), fshor→shor (95x), pocheody→cheody (82x).</text>')
+
+    # ---------- Panel D (Bottom-Right): Blind Text-Only Topic Clustering NMI (exp22B) ----------
+    lines.append('  <rect x="502" y="270" width="394" height="186" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="516" y="292" class="subtitle">D. Blind Text-Only Section Recovery NMI (exp22B)</text>')
+
+    t22 = r22["22B_unsupervised_lexical_topic_clustering"]
+    dx0 = 656.0
+    ds = 222.0  # NMI 0..0.65 -> ~144px
+    rows_d = [
+        ("Within Currier B (k=4)", t22["Strictly_Within_Currier_B_4_Sections"], "#1d4ed8"),
+        ("All @P Folios (k=5)", t22["Full_Codex_5_Sections"], "#0f766e"),
+        ("Within Currier A (k=2 H/P)", t22["Strictly_Within_Currier_A_Herbal_vs_Pharma"], "#2563eb"),
+    ]
+    for idx, (lbl, d, col) in enumerate(rows_d):
+        yc = 326 + idx * 36
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 2:.1f}" text-anchor="end" class="axis" style="fill:#1e293b;font-weight:600;font-size:10.3px">{escape(lbl)}</text>')
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 15:.1f}" text-anchor="end" class="axis" style="font-size:9.4px">n={d["n_folios"]}, purity={d["majority_purity_pct"]:.1f}%</text>')
+        bw = d["nmi"] * ds
+        bn = d["null_nmi_mean"] * ds
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 7:.1f}" width="{bw:.1f}" height="12" rx="3" fill="{col}"/>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc + 7:.1f}" width="{max(bn, 3.0):.1f}" height="7" rx="2" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 3:.1f}" class="val" style="font-size:10px">{d["nmi"]:.3f} (p=0.0005)</text>')
+    lines.append('  <text x="516" y="446" class="axis" style="font-size:9.5px">Colored = observed NMI (zero metadata); gray = 2,000x permuted null (~0.03).</text>')
+
+    lines.append(
+        '  <text x="28" y="476" class="note">Takeaway: MS 408 retains ~95% lexical capacity under line-resetting rules; w0 hapaxes are decorative gallows initials while body vocab clusters sections.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -596,12 +749,15 @@ def generate_figures() -> list[Path]:
     r18 = json.loads((RESULTS_DIR / "exp18_paragraph_and_burstiness.json").read_text(encoding="utf-8"))
     r19 = json.loads((RESULTS_DIR / "exp19_hapax_anatomy.json").read_text(encoding="utf-8"))
     r20 = json.loads((RESULTS_DIR / "exp20_lacunae_and_drift.json").read_text(encoding="utf-8"))
+    r21 = json.loads((RESULTS_DIR / "exp21_multiscale_generator_and_capacity.json").read_text(encoding="utf-8"))
+    r22 = json.loads((RESULTS_DIR / "exp22_header_and_topics.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
         (FIGURES_DIR / "fig2_exp14_conjoint_bifolio_similarity.svg", build_fig2_exp14(r14)),
         (FIGURES_DIR / "fig3_exp16_structural_fingerprint_pca.svg", build_fig3_exp16(r16)),
         (FIGURES_DIR / "fig4_exp17_20_high_order_structure.svg", build_fig4_exp17_20(r13, r17, r18, r19, r20)),
+        (FIGURES_DIR / "fig5_exp21_22_constructive_and_topics.svg", build_fig5_exp21_22(r21, r22)),
     ]
     written = []
     for path, content in outputs:

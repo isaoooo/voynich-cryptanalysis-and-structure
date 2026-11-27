@@ -1,0 +1,180 @@
+{
+  "epistemic_note": "Both constructive models test mechanistic and information-theoretic sufficiency across all 9 empirical gates; neither claims identification of MS 408's historical origin.",
+  "21A_nine_constraint_joint_scorecard": {
+    "Voynich_MS408_Real": {
+      "n_gates_passed": 9,
+      "total_gates": 9,
+      "metrics": {
+        "C1_char_h2_bits": 2.147,
+        "C2_within_line_domino_mi_bits": 0.1172,
+        "C3_line_wrap_retention_ratio": 0.086,
+        "C4_self_valence_redup_r": 0.431,
+        "C5_oov_pos_domino_gain_bits": 0.216,
+        "C6_cross_line_lev1_z": 11.44,
+        "C7_block100_fano_burstiness": 1.1063,
+        "C8_para_start_hapax_diff_pct": 36.87,
+        "C9_conjoint_bifolio_cos_gap": 0.1515
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true
+      }
+    },
+    "Natural_Latin_Celsus_Sequential": {
+      "n_gates_passed": 1,
+      "total_gates": 9,
+      "metrics": {
+        "C1_char_h2_bits": 3.3,
+        "C2_within_line_domino_mi_bits": 0.0373,
+        "C3_line_wrap_retention_ratio": 1.283,
+        "C4_self_valence_redup_r": 0.148,
+        "C5_oov_pos_domino_gain_bits": -0.163,
+        "C6_cross_line_lev1_z": -0.57,
+        "C7_block100_fano_burstiness": 1.1522,
+        "C8_para_start_hapax_diff_pct": 0.5,
+        "C9_conjoint_bifolio_cos_gap": -0.0925
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": false,
+        "C2_domino_mi_ge_008": false,
+        "C3_wrap_reset_le_015": false,
+        "C4_self_redup_r_ge_025": false,
+        "C5_oov_gain_ge_010": false,
+        "C6_cross_line_lev1_z_ge_30": false,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": false,
+        "C9_bifolio_gap_ge_005": false
+      }
+    },
+    "Gen_Rugg_Cardan_Grille_Table": {
+      "n_gates_passed": 3,
+      "total_gates": 9,
+      "metrics": {
+        "C1_char_h2_bits": 1.808,
+        "C2_within_line_domino_mi_bits": 0.1318,
+        "C3_line_wrap_retention_ratio": 0.0,
+        "C4_self_valence_redup_r": 0.0,
+        "C5_oov_pos_domino_gain_bits": 0.191,
+        "C6_cross_line_lev1_z": -0.67,
+        "C7_block100_fano_burstiness": 0.9577,
+        "C8_para_start_hapax_diff_pct": 0.0,
+        "C9_conjoint_bifolio_cos_gap": 0.0082
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": false,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": false,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": false,
+        "C7_burstiness_fano_ge_104": false,
+        "C8_para_hapax_diff_ge_12pct": false,
+        "C9_bifolio_gap_ge_005": false
+      }
+    },
+    "Gen_LineReset_Domino_FST": {
+      "n_gates_passed": 5,
+      "total_gates": 9,
+      "metrics": {
+        "C1_char_h2_bits": 2.005,
+        "C2_within_line_domino_mi_bits": 0.155,
+        "C3_line_wrap_retention_ratio": 0.012,
+        "C4_self_valence_redup_r": 0.448,
+        "C5_oov_pos_domino_gain_bits": 0.245,
+        "C6_cross_line_lev1_z": -0.49,
+        "C7_block100_fano_burstiness": 0.9956,
+        "C8_para_start_hapax_diff_pct": 0.0,
+        "C9_conjoint_bifolio_cos_gap": -0.0475
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": false,
+        "C7_burstiness_fano_ge_104": false,
+        "C8_para_hapax_diff_ge_12pct": false,
+        "C9_bifolio_gap_ge_005": false
+      }
+    },
+    "Gen_Hierarchical_Sheet_Line_Automaton": {
+      "n_gates_passed": 9,
+      "total_gates": 9,
+      "metrics": {
+        "C1_char_h2_bits": 1.922,
+        "C2_within_line_domino_mi_bits": 0.2027,
+        "C3_line_wrap_retention_ratio": 0.021,
+        "C4_self_valence_redup_r": 0.38,
+        "C5_oov_pos_domino_gain_bits": 0.358,
+        "C6_cross_line_lev1_z": 3.85,
+        "C7_block100_fano_burstiness": 1.1922,
+        "C8_para_start_hapax_diff_pct": 23.1,
+        "C9_conjoint_bifolio_cos_gap": 0.5422
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true
+      }
+    },
+    "Cipher_LineReset_Stateful_Allomorphic_Latin": {
+      "n_gates_passed": 7,
+      "total_gates": 9,
+      "metrics": {
+        "C1_char_h2_bits": 2.528,
+        "C2_within_line_domino_mi_bits": 0.1674,
+        "C3_line_wrap_retention_ratio": 0.0,
+        "C4_self_valence_redup_r": 0.0,
+        "C5_oov_pos_domino_gain_bits": 0.322,
+        "C6_cross_line_lev1_z": 3.6,
+        "C7_block100_fano_burstiness": 1.2552,
+        "C8_para_start_hapax_diff_pct": 39.94,
+        "C9_conjoint_bifolio_cos_gap": 0.3224
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": false,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": false,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true
+      }
+    }
+  },
+  "21B_channel_capacity_and_keyless_opacity": {
+    "ms408_empirical_word_entropy_decomposition": {
+      "n_tokens": 34278,
+      "unconditional_word_entropy_bits": 10.194,
+      "raw_plugin_given_dialect_slot_prev_ending_bits": 8.169,
+      "cell_size_matched_shuffled_null_bits": 8.728,
+      "bias_corrected_mi_consumed_by_surface_constraints_bits": 0.559,
+      "bias_corrected_residual_word_entropy_bits": 9.636,
+      "pct_word_entropy_remaining_bias_corrected": 94.5,
+      "heldout_open_vocab_cross_entropy_upper_bound_bits": 10.805,
+      "heldout_pct_word_surprisal_remaining": 96.5
+    },
+    "stateful_allomorphic_latin_probe": {
+      "with_key_exact_word_recovery_pct": 100.0,
+      "blind_keyless_4gram_icm_lex5_cov_pct": 0.6,
+      "blind_keyless_4gram_ll": -5.2421,
+      "blind_keyless_matched_words_count": 2
+    }
+  }
+}
