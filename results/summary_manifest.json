@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "mode": "fast_structural_cached_cryptanalysis",
-  "runtime_sec": 87.2,
+  "runtime_sec": 136.2,
   "headline_summary": {
     "exp1_greshko_pliny_cov_pct": 21.8,
     "exp1_greshko_dante_cov_pct": 33.9,
@@ -24,7 +24,10 @@
     "exp8_top_prose_outlier_folio": "f66r",
     "exp9_cmi_given_word_state_excess_bits": 0.00894,
     "exp9_currier_ab_suffix_only_loqo_pct": 98.5,
-    "exp9_currier_ab_herbal_only_loqo_pct": 100.0,
-    "exp10_zero_slot_m4raw_gain_bits": 0.3424
+    "exp10_zero_slot_m4raw_gain_bits": 0.3424,
+    "exp11_loho_unseen_hand3_acc_pct": 96.7,
+    "exp11_no_dy_no_qo_loqo_acc_pct": 85.7,
+    "exp12_within_folio_lag2_cpt_p": 0.48701,
+    "exp12_open_vocab_all_gain_bits": 0.3943
   }
 }

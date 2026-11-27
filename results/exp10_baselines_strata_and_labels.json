@@ -411,9 +411,9 @@
         "okol (6 pairs)",
         "otoldy (3 pairs)",
         "chor (1 pairs)",
+        "otaly (1 pairs)",
         "otoky (1 pairs)",
-        "otor (1 pairs)",
-        "otaly (1 pairs)"
+        "otor (1 pairs)"
       ]
     },
     "Ln": {
@@ -430,8 +430,8 @@
       "mean_cross_folio_exact_word_jaccard_pct": 1.68,
       "mean_cross_folio_3char_stem_jaccard_pct": 17.2,
       "recurring_exact_labels": [
-        "otaly (6 pairs)",
         "otal (6 pairs)",
+        "otaly (6 pairs)",
         "oky (6 pairs)",
         "okeey (6 pairs)",
         "okal (3 pairs)",

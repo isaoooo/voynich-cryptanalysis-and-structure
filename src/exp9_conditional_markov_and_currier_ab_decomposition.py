@@ -361,7 +361,10 @@ def run_exp9():
             "loqo_accuracy_pct": round(100.0 * correct / len(dataset), 1),
             "loqo_balanced_accuracy_pct": round(100.0 * bal, 1),
             "mean_quire_feature_jaccard": round(float(np.mean(jacs)), 3) if jacs else 1.0,
-            "top_selected_features_across_quires": [f"{nm} ({cnt}/{len(quires)})" for nm, cnt in feat_freq.most_common(8)],
+            "top_selected_features_across_quires": [
+                f"{nm} ({cnt}/{len(quires)})"
+                for nm, cnt in sorted(feat_freq.items(), key=lambda kv: (-kv[1], kv[0]))[:8]
+            ],
         }
 
     family_ablation = {

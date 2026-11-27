@@ -1,0 +1,187 @@
+{
+  "11A_leave_one_hand_out_and_hand3_experiment": {
+    "n_train_hand1_hand2_folios": 158,
+    "blind_test_unseen_hand3": {
+      "total_folios": 30,
+      "correct": 29,
+      "accuracy_pct": 96.7,
+      "currier_A_folios_in_hand3": "2/2 (f58r, f58v)",
+      "currier_B_folios_in_hand3": "27/28",
+      "f58r_f58v_predictions": [
+        [
+          "f58r",
+          "A",
+          "A",
+          15.19
+        ],
+        [
+          "f58v",
+          "A",
+          "A",
+          15.33
+        ]
+      ]
+    },
+    "blind_test_unseen_hand5": {
+      "total_folios": 7,
+      "correct": 7,
+      "accuracy_pct": 100.0
+    },
+    "within_hand3_same_genre_secS_natural_experiment": {
+      "Hand3_SecS_CurrierA_f58r_f58v": {
+        "n_words": 750,
+        "edy_pct": 0.8,
+        "qo_pct": 13.2,
+        "ol_or_al_ar_pct": 41.47,
+        "r_to_a_pct": 30.64,
+        "l_to_a_pct": 7.95
+      },
+      "Hand3_SecS_CurrierB_Quire20": {
+        "n_words": 10376,
+        "edy_pct": 14.53,
+        "qo_pct": 16.56,
+        "ol_or_al_ar_pct": 23.39,
+        "r_to_a_pct": 29.33,
+        "l_to_a_pct": 4.99
+      }
+    }
+  },
+  "11B_progressive_affix_deletion_audit": {
+    "Full_Vocabulary": {
+      "n_folios": 196,
+      "loqo_accuracy_pct": 98.5,
+      "loqo_balanced_accuracy_pct": 98.3,
+      "loho_hand3_accuracy_pct": 96.7,
+      "loho_hand3_currierA_f58_hits": "2/2",
+      "top_surviving_features": [
+        "-dy (14/14)",
+        "-edy (14/14)",
+        "-hdy (14/14)",
+        "-hol (14/14)"
+      ]
+    },
+    "No_edy_Words_Deleted": {
+      "n_folios": 196,
+      "loqo_accuracy_pct": 88.3,
+      "loqo_balanced_accuracy_pct": 87.7,
+      "loho_hand3_accuracy_pct": 93.3,
+      "loho_hand3_currierA_f58_hits": "0/2",
+      "top_surviving_features": [
+        "-hdy (14/14)",
+        "-hol (14/14)",
+        "a- (14/14)",
+        "cho- (14/14)"
+      ]
+    },
+    "No_dy_And_No_qo_Words_Deleted": {
+      "n_folios": 196,
+      "loqo_accuracy_pct": 85.7,
+      "loqo_balanced_accuracy_pct": 85.5,
+      "loho_hand3_accuracy_pct": 86.7,
+      "loho_hand3_currierA_f58_hits": "0/2",
+      "top_surviving_features": [
+        "-hol (14/14)",
+        "-hor (14/14)",
+        "a- (14/14)",
+        "cho- (14/14)"
+      ]
+    },
+    "No_dy_No_qo_No_ol_No_or_Deleted": {
+      "n_folios": 196,
+      "loqo_accuracy_pct": 82.1,
+      "loqo_balanced_accuracy_pct": 80.4,
+      "loho_hand3_accuracy_pct": 90.0,
+      "loho_hand3_currierA_f58_hits": "0/2",
+      "top_surviving_features": [
+        "-r (14/14)",
+        "a- (14/14)",
+        "ai- (14/14)",
+        "-ar (13/14)"
+      ]
+    }
+  },
+  "11B_within_currier_b_scribe_classification": {
+    "All_CurrierB_Hand2_vs_Hand3_LOQO": {
+      "correct": 23,
+      "total": 74,
+      "loqo_accuracy_pct": 31.1,
+      "loqo_balanced_accuracy_pct": 29.2,
+      "top_features": [
+        "d- (7/8)",
+        "da- (7/8)",
+        "lk- (7/8)",
+        "-in (6/8)",
+        "-n (6/8)",
+        "ota- (5/8)"
+      ]
+    },
+    "HerbalOnly_CurrierB_Hand2_vs_Hand3_LOQO": {
+      "correct": 15,
+      "total": 20,
+      "loqo_accuracy_pct": 75.0,
+      "loqo_balanced_accuracy_pct": 75.0,
+      "top_features": [
+        "-tar (4/5)",
+        "ai- (4/5)",
+        "t- (4/5)",
+        "-ain (3/5)",
+        "a- (3/5)",
+        "ota- (3/5)"
+      ]
+    }
+  },
+  "11C_four_transcriber_currier_ab_replication": {
+    "ZL_Zandbergen_EVA": {
+      "n_folios": 196,
+      "loqo_accuracy_pct": 98.5,
+      "loqo_balanced_accuracy_pct": 98.3,
+      "loho_hand3_accuracy_pct": 96.7,
+      "top_native_features": [
+        "-dy (14/14)",
+        "-edy (14/14)",
+        "-hdy (14/14)",
+        "-hol (14/14)",
+        "-hor (14/14)"
+      ]
+    },
+    "IT_Takahashi_EVA": {
+      "n_folios": 196,
+      "loqo_accuracy_pct": 99.0,
+      "loqo_balanced_accuracy_pct": 99.0,
+      "loho_hand3_accuracy_pct": 96.7,
+      "top_native_features": [
+        "-dy (14/14)",
+        "-edy (14/14)",
+        "-hdy (14/14)",
+        "-hol (14/14)",
+        "-hor (14/14)"
+      ]
+    },
+    "FG_Friedman_FSG": {
+      "n_folios": 194,
+      "loqo_accuracy_pct": 96.4,
+      "loqo_balanced_accuracy_pct": 95.7,
+      "loho_hand3_accuracy_pct": 96.6,
+      "top_native_features": [
+        "-8G (14/14)",
+        "-C8G (14/14)",
+        "TC8- (14/14)",
+        "TO- (14/14)",
+        "HZ- (12/14)"
+      ]
+    },
+    "CD_Currier_1970s": {
+      "n_folios": 131,
+      "loqo_accuracy_pct": 94.7,
+      "loqo_balanced_accuracy_pct": 92.2,
+      "loho_hand3_accuracy_pct": null,
+      "top_native_features": [
+        "-89 (9/9)",
+        "-C89 (9/9)",
+        "SO- (9/9)",
+        "SC8- (8/9)",
+        "ZC8- (8/9)"
+      ]
+    }
+  }
+}

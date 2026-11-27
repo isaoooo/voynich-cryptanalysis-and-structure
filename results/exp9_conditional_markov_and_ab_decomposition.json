@@ -54,12 +54,12 @@
       "loqo_balanced_accuracy_pct": 87.7,
       "mean_quire_feature_jaccard": 0.745,
       "top_selected_features_across_quires": [
-        "pre:ct- (14/14)",
         "pre:a- (14/14)",
+        "pre:cho- (14/14)",
+        "pre:ct- (14/14)",
         "pre:l- (14/14)",
         "pre:sho- (14/14)",
-        "pre:cho- (14/14)",
-        "pre:qok- (13/14)",
+        "pre:ai- (13/14)",
         "pre:c- (13/14)",
         "pre:d- (13/14)"
       ]
@@ -71,14 +71,14 @@
       "loqo_balanced_accuracy_pct": 98.5,
       "mean_quire_feature_jaccard": 0.778,
       "top_selected_features_across_quires": [
+        "suf:-dy (14/14)",
+        "suf:-edy (14/14)",
+        "suf:-hdy (14/14)",
+        "suf:-hol (14/14)",
         "suf:-hor (14/14)",
         "suf:-kar (14/14)",
-        "suf:-hdy (14/14)",
         "suf:-ol (14/14)",
-        "suf:-dy (14/14)",
-        "suf:-or (14/14)",
-        "suf:-hol (14/14)",
-        "suf:-edy (14/14)"
+        "suf:-or (14/14)"
       ]
     },
     "Length_And_Position_Only": {
@@ -88,14 +88,14 @@
       "loqo_balanced_accuracy_pct": 78.0,
       "mean_quire_feature_jaccard": 0.91,
       "top_selected_features_across_quires": [
+        "len<=3 (14/14)",
         "len>=6 (14/14)",
-        "xpos:o (14/14)",
+        "mean_len (14/14)",
+        "xpos:d (14/14)",
         "xpos:f (14/14)",
         "xpos:k (14/14)",
-        "len<=3 (14/14)",
-        "xpos:d (14/14)",
-        "mean_len (14/14)",
-        "xpos:r (14/14)"
+        "xpos:o (14/14)",
+        "xpos:q (14/14)"
       ]
     },
     "MarginalNormalized_TransitionPMI_Only": {
@@ -105,14 +105,14 @@
       "loqo_balanced_accuracy_pct": 96.4,
       "mean_quire_feature_jaccard": 0.866,
       "top_selected_features_across_quires": [
-        "pmi:-edy->a- (14/14)",
-        "pmi:-edy->sh- (14/14)",
-        "pmi:-in/-aiin->qo- (14/14)",
-        "pmi:-y->a- (14/14)",
         "pmi:-Xy/-ey->a- (14/14)",
         "pmi:-dy->a- (14/14)",
-        "pmi:-r->a- (14/14)",
-        "pmi:-edy->o- (14/14)"
+        "pmi:-edy->a- (14/14)",
+        "pmi:-edy->o- (14/14)",
+        "pmi:-edy->other (14/14)",
+        "pmi:-edy->sh- (14/14)",
+        "pmi:-in/-aiin->qo- (14/14)",
+        "pmi:-r->a- (14/14)"
       ]
     },
     "Combined_All": {
@@ -122,13 +122,13 @@
       "loqo_balanced_accuracy_pct": 98.7,
       "mean_quire_feature_jaccard": 0.778,
       "top_selected_features_across_quires": [
-        "suf:-hdy (14/14)",
         "pmi:-edy->a- (14/14)",
-        "suf:-dy (14/14)",
-        "suf:-hol (14/14)",
-        "suf:-edy (14/14)",
         "pmi:-edy->o- (14/14)",
         "pre:cho- (14/14)",
+        "suf:-dy (14/14)",
+        "suf:-edy (14/14)",
+        "suf:-hdy (14/14)",
+        "suf:-hol (14/14)",
         "suf:-hor (13/14)"
       ]
     }
@@ -164,8 +164,8 @@
       "mean_quire_feature_jaccard": 1.0,
       "top_selected_features_across_quires": [
         "pmi:-edy->a- (14/14)",
-        "suf:-edy (14/14)",
-        "suf:-dy (14/14)"
+        "suf:-dy (14/14)",
+        "suf:-edy (14/14)"
       ]
     },
     "K=5": {
@@ -176,8 +176,8 @@
       "mean_quire_feature_jaccard": 0.835,
       "top_selected_features_across_quires": [
         "pmi:-edy->a- (14/14)",
-        "suf:-dy (14/14)",
         "pmi:-edy->o- (14/14)",
+        "suf:-dy (14/14)",
         "suf:-edy (14/14)",
         "pre:cho- (10/14)",
         "suf:-hdy (2/14)",
@@ -193,12 +193,12 @@
       "mean_quire_feature_jaccard": 0.782,
       "top_selected_features_across_quires": [
         "pmi:-edy->a- (14/14)",
+        "pmi:-edy->o- (14/14)",
         "suf:-dy (14/14)",
         "suf:-edy (14/14)",
-        "pmi:-edy->o- (14/14)",
+        "pre:cho- (13/14)",
         "suf:-hdy (13/14)",
         "suf:-hol (13/14)",
-        "pre:cho- (13/14)",
         "suf:-hor (8/14)"
       ]
     },
@@ -209,13 +209,13 @@
       "loqo_balanced_accuracy_pct": 98.7,
       "mean_quire_feature_jaccard": 0.778,
       "top_selected_features_across_quires": [
-        "suf:-hdy (14/14)",
         "pmi:-edy->a- (14/14)",
-        "suf:-dy (14/14)",
-        "suf:-hol (14/14)",
-        "suf:-edy (14/14)",
         "pmi:-edy->o- (14/14)",
         "pre:cho- (14/14)",
+        "suf:-dy (14/14)",
+        "suf:-edy (14/14)",
+        "suf:-hdy (14/14)",
+        "suf:-hol (14/14)",
         "suf:-hor (13/14)"
       ]
     }
@@ -227,13 +227,13 @@
     "loqo_balanced_accuracy_pct": 100.0,
     "mean_quire_feature_jaccard": 0.842,
     "top_selected_features_across_quires": [
-      "suf:-hdy (10/10)",
-      "pmi:-edy->a- (10/10)",
-      "suf:-dy (10/10)",
-      "pre:a- (10/10)",
       "pmi:-dy->a- (10/10)",
+      "pmi:-edy->a- (10/10)",
       "pmi:-edy->o- (10/10)",
+      "pre:a- (10/10)",
+      "suf:-dy (10/10)",
       "suf:-edy (10/10)",
+      "suf:-hdy (10/10)",
       "suf:-kar (5/10)"
     ]
   },

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner
-Executes all ten verification experiments from scratch using only relative paths
+Master Reproducibility Runner (v1.4.0)
+Executes all twelve verification experiments from scratch using only relative paths
 and writes machine-readable JSON outputs to `results/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs exp3–exp10 (~45s) for CI checks
+    python3 reproduce_all.py --fast-structural-only   # Runs exp3–exp12 (~1–2 min) and reuses cached exp1–exp2 JSONs
 """
 import argparse
 import json
@@ -25,6 +25,8 @@ from exp7_nested_cv_and_quire_generalization import run_exp7
 from exp8_generative_model_and_anomaly_ranking import run_exp8
 from exp9_conditional_markov_and_currier_ab_decomposition import run_exp9
 from exp10_model_baselines_and_stratum_anomalies import run_exp10
+from exp11_scribe_hand_confounding_and_ab_robustness import run_exp11
+from exp12_block_markov_oov_and_stratum_models import run_exp12
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
 
@@ -34,13 +36,13 @@ def main():
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
-        help="Run structural experiments exp3–exp10 (~45s) and reuse cached exp1–exp2 JSONs.",
+        help="Run structural experiments exp3–exp12 and reuse cached exp1–exp2 JSONs.",
     )
     args = parser.parse_args()
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.3.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.4.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -51,6 +53,8 @@ def main():
     r8 = run_exp8()
     r9 = run_exp9()
     r10 = run_exp10()
+    r11 = run_exp11()
+    r12 = run_exp12()
 
     if args.fast_structural_only:
         r1 = json.loads((ROOT / "results/exp1_official_naibbe.json").read_text(encoding="utf-8"))["results"]
@@ -60,7 +64,7 @@ def main():
         r2 = run_exp2()
 
     manifest = {
-        "version": "1.3.0",
+        "version": "1.4.0",
         "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -85,8 +89,11 @@ def main():
             "exp8_top_prose_outlier_folio": r8["8B_mode_and_dialect_separated_lofo_scanner"]["top10_prose_dominant_outliers"][0]["folio"],
             "exp9_cmi_given_word_state_excess_bits": r9["9A_conditional_mutual_information"]["word_state_conditioned_CMI_I_Ei_Oi2_given_Oi1_Ei1"]["bias_corrected_excess_bits"],
             "exp9_currier_ab_suffix_only_loqo_pct": r9["9B_currier_ab_feature_family_ablation"]["Suffixes_Only"]["loqo_accuracy_pct"],
-            "exp9_currier_ab_herbal_only_loqo_pct": r9["9B_herbal_only_currier_ab_loqo"]["loqo_accuracy_pct"],
             "exp10_zero_slot_m4raw_gain_bits": r10["10A_assumption_free_model_baselines"]["cross_entropy_bits_per_word"]["gain_M4Raw_over_B2_bits_per_word"],
+            "exp11_loho_unseen_hand3_acc_pct": r11["11A_leave_one_hand_out_and_hand3_experiment"]["blind_test_unseen_hand3"]["accuracy_pct"],
+            "exp11_no_dy_no_qo_loqo_acc_pct": r11["11B_progressive_affix_deletion_audit"]["No_dy_And_No_qo_Words_Deleted"]["loqo_accuracy_pct"],
+            "exp12_within_folio_lag2_cpt_p": r12["12A_within_folio_and_markov1_lag2_audit"]["within_folio_cpt_given_folio_and_Oi1_Ei1"]["empirical_perm_p"],
+            "exp12_open_vocab_all_gain_bits": r12["12B_open_vocabulary_oov_evaluation"]["All_Heldout_Tokens"]["bits_per_word"]["gain_PosDomino_over_Char3g_bits_per_word"],
         },
     }
     (ROOT / "results/summary_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
