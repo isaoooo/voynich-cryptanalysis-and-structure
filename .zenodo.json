@@ -1,6 +1,6 @@
 {
   "title": "Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
@@ -14,8 +14,9 @@
     "cryptanalysis",
     "Currier A and B",
     "scribe attribution",
+    "codicology",
     "computational linguistics",
     "MS 408"
   ],
-  "description": "Reproducible empirical verification suite investigating (1) partial keyless lexical recovery on Greshko's (2025, Cryptologia) official Naibbe ciphertexts, 3-slot tonal syllable scripts, and medieval Latin contractions vs. shuffled-null equivalence on Voynich MS 408; (2) folio-clustered and multi-transcriber (EVA, FSG, Currier) tests of word self-reduplication, minimal-pair coda contrasts, and single-stroke positional shifts; and (3) Leave-One-Quire-Out, Leave-One-Hand-Out (Hand 3 natural experiment), within-folio Markov-1 surrogate, open-vocabulary OOV, and regime-separated generative evaluations."
+  "description": "Reproducible 16-experiment empirical verification suite and deterministic vector figure generator investigating (1) partial keyless lexical recovery on Greshko's (2025, Cryptologia) official Naibbe ciphertexts, 3-slot tonal syllable scripts, and medieval Latin contractions vs. shuffled-null equivalence on Voynich MS 408; (2) folio-clustered regularities across four independent transcriptions (EVA, Takahashi, Friedman/FSG, Currier) and complete mid-paragraph line-break reset of cross-word coupling; (3) Davis (2020) 5-scribe LOSO, conjoint parchment bifolio sheet similarity under 5,000x leaf-block permutation, within-folio Markov-1 surrogates, and open-vocabulary OOV models; and (4) key-table outlier diagnostics and 6-axis comparative structural fingerprinting."
 }

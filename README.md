@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24582518.svg)](https://doi.org/10.5281/zenodo.24582518)
 [![CI](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml/badge.svg)](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Reproducible](https://img.shields.io/badge/Reproducible-16%20Experiments%20%2B%20Tests-brightgreen.svg)](reproduce_all.py)
+[![Reproducible](https://img.shields.io/badge/Reproducible-16%20Experiments%20%2B%20Figures%20%2B%20Tests-brightgreen.svg)](reproduce_all.py)
 
 This repository provides a self-contained, reproducible empirical test suite (`python3 reproduce_all.py`) and automated integrity/Markov-calibration tests (`python3 -m unittest discover -s tests -v`) investigating sixteen concrete questions on Yale Beinecke MS 408 (the Voynich Manuscript):
 
@@ -24,7 +24,10 @@ pip install -r requirements.txt   # or: pip install -r requirements-lock.txt
 # Run automated integrity & sequential Markov calibration unit tests (< 1s)
 python3 -m unittest discover -s tests -v
 
-# Structural reproduction (exp3–exp16 from scratch, ~2.5–4.5 min depending on CPU)
+# Regenerate publication vector figures from results/*.json (< 0.1s, stdlib only)
+python3 src/generate_figures.py
+
+# Structural reproduction (exp3–exp16 + figures from scratch, ~2.5–4.5 min depending on CPU)
 python3 reproduce_all.py --fast-structural-only
 
 # Full 16-experiment reproduction including blind cipher solvers (~10–14 min)
@@ -62,9 +65,13 @@ python3 reproduce_all.py
 | Transition Boundary Condition | Pairs $N$ | `Ending -> Onset` Excess MI | Sample-Matched Retention | Exhaustive `(-r vs -l) -> a-` Diff ($p$) |
 | :--- | :---: | :---: | :---: | :---: |
 | **MS 408 Within-Line Adjacent (`w_{k,i} -> w_{k,i+1}`)** | `30,645` | **`+0.1857` bits** *(matched-$N$: `+0.1700`b)* | `100.0%` | **`+15.39%`** (`18.29% vs 2.90%`, $p = 3.0\times 10^{-126}$) |
-| **MS 408 Across Mid-Line Plant Gap (`<->`, slot-stratified)** | `725` | **`+0.0411` bits** ($z = +2.78, p = 0.0080$; skip-1: `-0.0008`b, $p = 0.507$) | `24.2%` | `+1.18%` (`2.38% vs 1.20%`, $p = 1.0$) |
+| **MS 408 Across Mid-Line Plant Gap (`<->`, slot-stratified)** | `724` | **`+0.0411` bits** ($z = +2.78, p = 0.0080$; skip-1: `-0.0008`b, $p = 0.507$) | `24.2%` | `+1.18%` (`2.38% vs 1.20%`, $p = 1.0$) |
 | **MS 408 Mid-Paragraph Right-Margin Line Wrap** | `3,374` | **`-0.0001` bits** ($z = -0.03, p = 0.489$) | **`-0.1%` (`~0%`)** | **`+0.47%`** (`0.47% vs 0.00%`, $p = 0.399$; `-> d-` `-0.25%`, $p = 1.0$) |
-| **Control: Celsus Latin / Dante Italian (9w Line Wrap)** | `2,590` | `+0.0500` / `+0.0259` bits ($p = 0.002$) | **`131.5%` / `65.1%`** | Continuous across line wraps |
+| **Control: Celsus Latin / Dante Italian (mechanical 9w wrap\*)** | `2,590` | `+0.0500` / `+0.0259` bits ($p = 0.002$) | **`131.5%` / `65.1%`** | Continuous across line wraps |
+
+  *\*Methodological note on external wrap controls*: The Latin and Italian comparison streams use mechanical 9-word line breaks rather than physical medieval manuscript lineation; crucially, MS 408's line-break reset does not rely on external controls, as it is established internally by comparing within-line (`+0.1857`b) vs. mid-paragraph line-wrap (`-0.0001`b) transitions on the exact same folios.
+
+![Figure 1 — Mid-Paragraph Line-Break Reset](figures/fig1_exp13_line_break_reset.svg)
 
   - **Bias-Free Illustration Intrusion (`<->`) & Gallows Step-Function (`13B`–`13C`)**: Avoiding token-count stratification (which induces mechanical `width / nt` bias), comparing illustration-interrupted `<->` lines vs. unsplit lines on the **same folio** (`n = 42` folios, excluding paragraph-start/end lines) shows **zero word-length shift** (`+0.033` chars, Wilcoxon $p = 0.708$; pre-`<->` words `-0.253` chars, $p = 0.293$), while **words immediately following `<->` exhibit a `+10.89%` jump in line-initial `d-` ($p = 0.0096$, `39` folios)**—indicating scribes partly treat post-drawing resumption as a fresh segment start while still carrying weak immediate 1-step domino state (`+0.0411`b vs. skip-1 `-0.0008`b). Paragraph `p/f` gallows acts as a discrete **Line-1 step function** (`Line 1`: **`24.68%`** $\to$ `Line 2`: **`1.15%`** $\to$ `Line 3`: `0.93%` $\to$ `Line 4`: `1.17%` $\to$ `Line 5+`: `1.67%`).
 
@@ -79,6 +86,8 @@ python3 reproduce_all.py
   - **Sheet-Before-Gathering Signal (Including Strict Same-Scribe & Leaf-Block Permutation Controls)**: Within the **same quire and same Currier dialect**, **non-adjacent conjoint bifolio partners** sharing the same physical skin (`f1` & `f8`, mean cosine **`0.5004`**, $n = 144$) are significantly closer than **adjacent reading-order pages on different sheets** (`f1v` & `f2r`, **`0.3552`**, $n = 202$, Mann-Whitney $p = 2.30\times 10^{-8}$, **5,000x within-quire leaf-block permutation $p = 0.0002$**) and distant unpaired sheets (`0.3639`, $n = 662$, $p = 1.09\times 10^{-8}$, leaf-perm $p = 0.0002$). Restricting further to **identical scribe (`$H_1 = $H_2`) + same quire + same dialect** preserves the effect unchanged (**`0.4981` vs. `0.3550`**, Mann-Whitney $p = 5.94\times 10^{-8}$, **5,000x leaf-block permutation $p = 0.0002$**). Furthermore, the most divergent same-dialect conjoint pairs correspond to documented codicological anomalies: `f87r–f90r1` (`cos = 0.0035`, Quire-15 outer wrapper pairing single-plant Herbal `f87r` with two-row Pharmaceutical-layout foldout `f90r1`) and `f51–f54r` / `f26r–f31v` (folios with archival Currier A/B & Hand attribution disagreements recorded in `ZL3b-n.txt`).
   - **Discrete Unsupervised Bimodality**: Unsupervised `PC1` strongly favors a 2-component over a 1-component Gaussian model (**$\Delta\text{BIC} = +83.5$, Ashman's $D = 4.32 > 2.0$**, **`96.4%`** unsupervised agreement with Currier A/B), while isolating `8` intermediate folios—including Scribe 5's `f57r` ($P(B) = 0.389$) and `f66v`.
 
+![Figure 2 — Conjoint Parchment Bifolio Similarity](figures/fig2_exp14_conjoint_bifolio_similarity.svg)
+
 ---
 
 ### 4. Open-Word-Vocabulary `OOV` Models, Key-Table Outlier Diagnostics & 6-Axis Fingerprinting (`exp12`, `exp15`–`exp16`)
@@ -87,18 +96,21 @@ python3 reproduce_all.py
 - **Key-Table / Inventory Diagnostics & `@L` Perplexity Decomposition (`src/exp15_key_table_and_label_asymmetry_tests.py`)**:
   - Compared against `2,000` length-matched contiguous `@P` subsamples, **`f57v`** (`@R/@C` 4-ring wheel: `21` glyph types vs. `17.6` null, $p = 0.0045$; $H_1 = 4.005$b vs. `3.751`b, $p = 0.0005$; `61.9%` 1-char tokens; `24.4%` exact repeat at `lag = 13`) and **`f66r`** (`@L` column: `19` types vs. `16.1`, $p = 0.0095$; $H_1 = 3.955$b, $p = 0.0005$) exhibit **significantly elevated character-inventory coverage/evenness**, whereas **`f49v`** (`100%` 1-char column) draws from a **restricted 9-symbol subset** ($H_1 = 2.904$b, `30.0%` repeat at `lag = 10`). Neither `f49v` (`1/20`, $p = 0.66$) nor `f66r` (`1/32`, $p = 0.98$) aligns acrostically with adjacent `@P` line initials.
   - Downsampling `@P` prose to the exact folio/token budget of `@L` shows that **`73.6%` (`+0.298` of `+0.405` bits/sym)** of the `@L` vs. `@P` cross-entropy gap reflects **intrinsic morphological diversity of diagram labels**, vs. `20.2%` (`+0.082`b/sym) from `f49v/f66r` marginal columns and only `6.2%` (`+0.025`b/sym) from smaller training sample size.
-- **Unified 6-Axis Structural Fingerprint Mapping (`src/exp16_structural_fingerprint_and_cipher_generators.py`)** *(note: `Line-Wrap Retention` in `exp16` evaluates raw 2-char edges across all consecutive lines globally [`0.07`] without paragraph/folio stratification so all 9 corpora are treated identically, whereas `exp13A` isolates within-folio mid-paragraph wraps [`-0.001`])*:
+- **Unified 6-Axis Structural Fingerprint Mapping (`src/exp16_structural_fingerprint_and_cipher_generators.py`)**:
+  - *Scope & non-circularity guardrail*: All 9 streams are evaluated identically (`Line-Wrap Retention` measures raw 2-char edges globally across consecutive lines [`0.07`], whereas `exp13A` isolates within-folio mid-paragraph wraps [`-0.001`]). In the table below, **external linguistic, historical cipher, and Rugg-grille candidates** are separated from **`Gen_LineReset_Domino_FST`**, which is a synthetic sufficiency check built directly from MS 408's observed properties (its proximity [`0.96`] confirms *mechanistic sufficiency*, **not** historical identification; the empirical discriminations are that uncoupled Rugg Cardan grilles fail word self-reduplication [`Redup r = 0.00`] and 15th-century nomenclator/abjad ciphers preserve cross-line coupling [`0.81–1.38`]):
 
-| Stream / Generative Mechanism | Dist to MS 408 | Char $H_2$ (bits) | `Lag 1` Edge MI | Line-Wrap Retention | Self-Valence Redup $r$ | `OOV` Pos+Dom Gain |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`Voynich_MS408_Real` (`@P`)** | **`0.00`** | **`2.15`** | **`0.1193`** | **`0.07`** | **`+0.41`** | **`+0.241`** |
-| **`Gen_LineReset_Domino_FST`** *(mechanistic sufficiency)* | **`0.96`** | `2.00` | `0.1548` | `0.01` | `+0.45` | `+0.245` |
-| **`Natural_Chinese_Pinyin_Bencao`** | `2.94` | `2.10` | `0.0503` | `0.69` | `0.00` | `+0.014` |
-| **`Gen_Rugg_Cardan_Grille_Table`** *(uncoupled grille)* | `3.40` | `1.81` | `0.1318` | `0.00` | **`0.00`** | `+0.191` |
-| **`Latin_Plus_Scribal_Dittography`** | `3.78` | `3.33` | `0.0384` | `1.03` | `+0.34` | `-0.117` |
-| **`Natural_OldItalian_Dante` / `Natural_Latin_Celsus`** | `4.13` / `4.20` | `3.14` / `3.30` | `0.0399` / `0.0378` | `0.77` / `1.19` | `-0.28` / `+0.13` | `-0.069` / `-0.156` |
-| **`Cipher_Abjad_Plus_Transposition`** | `4.53` | `3.26` | `0.0203` | `0.81` | `-0.26` | `-0.131` |
-| **`Cipher_15c_Nomenclator_Plus_Nulls`** | `5.17` | `3.21` | `0.0220` | `1.38` | `-0.16` | `-0.263` |
+| Category | Stream / Generative Mechanism | Dist to MS 408 | Char $H_2$ (bits) | `Lag 1` Edge MI | Line-Wrap Retention | Self-Valence Redup $r$ | `OOV` Pos+Dom Gain |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Target Manuscript** | **`Voynich_MS408_Real` (`@P`)** | **`0.00`** | **`2.15`** | **`0.1193`** | **`0.07`** | **`+0.41`** | **`+0.241`** |
+| **External Candidate** | **`Natural_Chinese_Pinyin_Bencao`** | `2.94` | `2.10` | `0.0503` | `0.69` | `0.00` | `+0.014` |
+| **External Candidate** | **`Gen_Rugg_Cardan_Grille_Table`** *(uncoupled grille)* | `3.40` | `1.81` | `0.1318` | `0.00` | **`0.00`** | `+0.191` |
+| **External Candidate** | **`Latin_Plus_Scribal_Dittography`** | `3.78` | `3.33` | `0.0384` | `1.03` | `+0.34` | `-0.117` |
+| **External Candidate** | **`Natural_OldItalian_Dante` / `Natural_Latin_Celsus`** | `4.13` / `4.20` | `3.14` / `3.30` | `0.0399` / `0.0378` | `0.77` / `1.19` | `-0.28` / `+0.13` | `-0.069` / `-0.156` |
+| **External Candidate** | **`Cipher_Abjad_Plus_Transposition`** | `4.53` | `3.26` | `0.0203` | `0.81` | `-0.26` | `-0.131` |
+| **External Candidate** | **`Cipher_15c_Nomenclator_Plus_Nulls`** | `5.17` | `3.21` | `0.0220` | `1.38` | `-0.16` | `-0.263` |
+| **Synthetic Sufficiency Check\*** | **`Gen_LineReset_Domino_FST`** *(built from axes; non-historical)* | **`0.96`** | `2.00` | `0.1548` | `0.01` | `+0.45` | `+0.245` |
+
+![Figure 3 — 6-Axis Structural Fingerprint Map](figures/fig3_exp16_structural_fingerprint_pca.svg)
 
 ---
 
@@ -122,7 +134,7 @@ python3 reproduce_all.py
   title        = {{Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {1.5.1},
+  version      = {1.5.2},
   doi          = {10.5281/zenodo.24582518},
   url          = {https://doi.org/10.5281/zenodo.24582518}
 }

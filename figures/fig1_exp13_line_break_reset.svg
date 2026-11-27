@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="Figure 1: Mid-Paragraph Line-Break Reset vs. Within-Line Coupling in Voynich MS 408 (exp13)">
+  <title>Figure 1: Mid-Paragraph Line-Break Reset vs. Within-Line Coupling in Voynich MS 408 (exp13)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="418" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 1 — Complete Reset of Cross-Word Coupling at Mid-Paragraph Line Breaks (exp13A)</text>
+  <text x="28" y="53" class="note">Testing consecutive word pairs strictly inside continuous @P paragraphs against 2,000x within-folio shuffled nulls.</text>
+  <rect x="24" y="68" width="486" height="308" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="92" class="subtitle">A. MS 408 Ending → Onset Excess MI (bits)</text>
+  <line x1="222.0" y1="108" x2="222.0" y2="328" stroke="#64748b" stroke-width="1.4"/>
+  <text x="222.0" y="345" text-anchor="middle" class="axis">0.00</text>
+  <line x1="272.7" y1="108" x2="272.7" y2="328" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="272.7" y="345" text-anchor="middle" class="axis">0.05</text>
+  <line x1="323.4" y1="108" x2="323.4" y2="328" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="323.4" y="345" text-anchor="middle" class="axis">0.10</text>
+  <line x1="374.1" y1="108" x2="374.1" y2="328" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="374.1" y="345" text-anchor="middle" class="axis">0.15</text>
+  <line x1="424.9" y1="108" x2="424.9" y2="328" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="424.9" y="345" text-anchor="middle" class="axis">0.20</text>
+  <text x="328.5" y="365" text-anchor="middle" class="axis">Within-Folio Bias-Corrected Excess MI (bits)</text>
+  <text x="212.0" y="130" text-anchor="end" class="label">Within-Line Adjacent</text>
+  <text x="212.0" y="145" text-anchor="end" class="axis">(n = 30,645, p = 0.0005)</text>
+  <rect x="222.0" y="118" width="188.3" height="24" rx="4" fill="#1d4ed8"/>
+  <text x="417.3" y="135" class="val" style="fill:#0f172a">+0.1857b</text>
+  <text x="212.0" y="184" text-anchor="end" class="label">Across Plant Gap &lt;-&gt;</text>
+  <text x="212.0" y="199" text-anchor="end" class="axis">(n = 724, slot-null p = 0.0080)</text>
+  <rect x="222.0" y="172" width="41.7" height="24" rx="4" fill="#d97706"/>
+  <text x="270.7" y="189" class="val" style="fill:#0f172a">+0.0411b</text>
+  <text x="212.0" y="238" text-anchor="end" class="label">Plant Gap &lt;-&gt; Skip-1</text>
+  <text x="212.0" y="253" text-anchor="end" class="axis">(n = 633, p = 0.507)</text>
+  <rect x="219.0" y="226" width="3.0" height="24" rx="4" fill="#94a3b8"/>
+  <text x="230.0" y="243" class="val" style="fill:#0f172a">-0.0008b</text>
+  <text x="212.0" y="292" text-anchor="end" class="label">Mid-Para Line Wrap</text>
+  <text x="212.0" y="307" text-anchor="end" class="axis">(n = 3,374, p = 0.489)</text>
+  <rect x="219.0" y="280" width="3.0" height="24" rx="4" fill="#dc2626"/>
+  <text x="230.0" y="297" class="val" style="fill:#b91c1c">-0.0001b (~0%)</text>
+  <line x1="394.4" y1="114" x2="394.4" y2="148" stroke="#0f172a" stroke-width="2" stroke-dasharray="2,2"/>
+  <text x="394.4" y="111" text-anchor="middle" class="axis" style="font-size:9.5px">matched-N (0.170b)</text>
+  <rect x="526" y="68" width="370" height="308" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="542" y="92" class="subtitle">B. Line-Wrap Coupling Retention (%)</text>
+  <line x1="692.0" y1="112" x2="692.0" y2="310" stroke="#64748b" stroke-width="1.1"/>
+  <text x="692.0" y="328" text-anchor="middle" class="axis">0%</text>
+  <line x1="745.6" y1="112" x2="745.6" y2="310" stroke="#cbd5e1" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <text x="745.6" y="328" text-anchor="middle" class="axis">50%</text>
+  <line x1="799.1" y1="112" x2="799.1" y2="310" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <text x="799.1" y="328" text-anchor="middle" class="axis">100%</text>
+  <line x1="842.0" y1="112" x2="842.0" y2="310" stroke="#cbd5e1" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <text x="842.0" y="328" text-anchor="middle" class="axis">140%</text>
+  <text x="711.0" y="350" text-anchor="middle" class="axis">Cross-Wrap MI / Sample-Matched Within-Line MI</text>
+  <text x="682.0" y="146" text-anchor="end" class="label">MS 408 (@P wraps)</text>
+  <text x="682.0" y="161" text-anchor="end" class="axis">n = 3,374 physical wraps</text>
+  <rect x="688.5" y="134" width="3.5" height="24" rx="4" fill="#dc2626"/>
+  <text x="699.0" y="151" class="val" style="fill:#b91c1c">-0.1% (Reset)</text>
+  <text x="682.0" y="210" text-anchor="end" class="label">Dante Italian*</text>
+  <text x="682.0" y="225" text-anchor="end" class="axis">n = 2,590 (9w wrap*)</text>
+  <rect x="692.0" y="198" width="69.7" height="24" rx="4" fill="#0f766e"/>
+  <text x="767.8" y="215" class="val" style="fill:#0f172a">65.1%</text>
+  <text x="682.0" y="274" text-anchor="end" class="label">Celsus Latin*</text>
+  <text x="682.0" y="289" text-anchor="end" class="axis">n = 2,590 (9w wrap*)</text>
+  <rect x="692.0" y="262" width="140.9" height="24" rx="4" fill="#0d9488"/>
+  <text x="838.9" y="279" class="val" style="fill:#0f172a">131.5%</text>
+  <text x="28" y="398" class="note">*External Latin/Italian controls use mechanical 9-word wraps; MS 408's reset (+0.1857b within-line → -0.0001b at wraps; (-r/-l)→a- p=0.399) holds internally.</text>
+</svg>

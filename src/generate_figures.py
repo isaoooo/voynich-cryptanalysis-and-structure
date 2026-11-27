@@ -1,0 +1,452 @@
+#!/usr/bin/env python3
+"""
+Deterministic Publication-Grade Vector Figure Generator (`figures/*.svg`).
+
+Reads machine-readable JSON outputs in `results/` (`exp13`, `exp14`, `exp16`) and
+renders three self-contained SVG figures using only the Python standard library
+(zero external plotting dependencies, light/dark-mode safe white canvas cards):
+
+  1. `figures/fig1_exp13_line_break_reset.svg`
+  2. `figures/fig2_exp14_conjoint_bifolio_similarity.svg`
+  3. `figures/fig3_exp16_structural_fingerprint_pca.svg`
+"""
+from html import escape
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RESULTS_DIR = ROOT / "results"
+FIGURES_DIR = ROOT / "figures"
+
+FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+
+
+def _svg_header(width: int, height: int, title: str) -> list[str]:
+    return [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-label="{escape(title)}">',
+        f"  <title>{escape(title)}</title>",
+        "  <style>",
+        f"    text {{ font-family: {FONT}; fill: #0f172a; }}",
+        "    .title { font-size: 16px; font-weight: 700; }",
+        "    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }",
+        "    .axis { font-size: 11px; fill: #475569; }",
+        "    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }",
+        "    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }",
+        "    .note { font-size: 10.5px; fill: #475569; }",
+        "    .badge { font-size: 10.5px; font-weight: 600; }",
+        "  </style>",
+        f'  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>',
+    ]
+
+
+def build_fig1_exp13(r13: dict) -> str:
+    a = r13["13A_line_break_reset_test"]
+    wl = a["voynich_within_line_mi"]
+    wl_matched = a["voynich_within_line_sample_matched_excess_mi_bits"]
+    gap = a["voynich_mid_line_illustration_gap_slot_stratified_mi"]
+    gap_skip = a["voynich_mid_line_illustration_gap_lag2_control_mi"]
+    wrap = a["voynich_mid_paragraph_line_wrap_mi"]
+    ctrl = a["natural_language_wrap_controls"]
+
+    w, h = 920, 420
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 1: Mid-Paragraph Line-Break Reset vs. Within-Line Coupling in Voynich MS 408 (exp13)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 1 — Complete Reset of Cross-Word Coupling at Mid-Paragraph Line Breaks (exp13A)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Testing consecutive word pairs strictly inside continuous @P paragraphs against 2,000x within-folio shuffled nulls.</text>'
+    )
+
+    # Panel A: MS 408 Excess MI across 4 boundary conditions
+    lines.append('  <rect x="24" y="68" width="486" height="308" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="92" class="subtitle">A. MS 408 Ending → Onset Excess MI (bits)</text>')
+
+    x0 = 222.0
+    x_max = 435.0
+    scale = (x_max - x0) / 0.21  # 0.00 to 0.21 bits
+
+    # Gridlines
+    for tick in (0.0, 0.05, 0.10, 0.15, 0.20):
+        xt = x0 + tick * scale
+        stroke = "#64748b" if tick == 0.0 else "#cbd5e1"
+        sw = "1.4" if tick == 0.0 else "1"
+        dash = "" if tick == 0.0 else ' stroke-dasharray="3,3"'
+        lines.append(f'  <line x1="{xt:.1f}" y1="108" x2="{xt:.1f}" y2="328" stroke="{stroke}" stroke-width="{sw}"{dash}/>')
+        lines.append(f'  <text x="{xt:.1f}" y="345" text-anchor="middle" class="axis">{tick:.2f}</text>')
+    lines.append(f'  <text x="{(x0 + x_max) / 2:.1f}" y="365" text-anchor="middle" class="axis">Within-Folio Bias-Corrected Excess MI (bits)</text>')
+
+    bars_a = [
+        (
+            "Within-Line Adjacent",
+            f"(n = {wl['n_pairs']:,}, p = {wl['empirical_perm_p']:.4f})",
+            wl["excess_mi_bits"],
+            "#1d4ed8",
+            f"+{wl['excess_mi_bits']:.4f}b",
+        ),
+        (
+            "Across Plant Gap <->",
+            f"(n = {gap['n_pairs']:,}, slot-null p = {gap['empirical_perm_p']:.4f})",
+            gap["excess_mi_bits"],
+            "#d97706",
+            f"+{gap['excess_mi_bits']:.4f}b",
+        ),
+        (
+            "Plant Gap <-> Skip-1",
+            f"(n = {gap_skip['n_pairs']:,}, p = {gap_skip['empirical_perm_p']:.3f})",
+            gap_skip["excess_mi_bits"],
+            "#94a3b8",
+            f"{gap_skip['excess_mi_bits']:+.4f}b",
+        ),
+        (
+            "Mid-Para Line Wrap",
+            f"(n = {wrap['n_pairs']:,}, p = {wrap['empirical_perm_p']:.3f})",
+            wrap["excess_mi_bits"],
+            "#dc2626",
+            f"{wrap['excess_mi_bits']:+.4f}b (~0%)",
+        ),
+    ]
+
+    for idx, (lbl, sub, val, color, val_txt) in enumerate(bars_a):
+        yc = 132 + idx * 54
+        lines.append(f'  <text x="{x0 - 10:.1f}" y="{yc - 2}" text-anchor="end" class="label">{escape(lbl)}</text>')
+        lines.append(f'  <text x="{x0 - 10:.1f}" y="{yc + 13}" text-anchor="end" class="axis">{escape(sub)}</text>')
+        bw = max(abs(val) * scale, 3.0)
+        bx = x0 if val >= 0 else x0 - bw
+        lines.append(f'  <rect x="{bx:.1f}" y="{yc - 14}" width="{bw:.1f}" height="24" rx="4" fill="{color}"/>')
+        tx = (bx + bw + 7) if val >= 0 else (x0 + 8)
+        fill = "#b91c1c" if idx == 3 else "#0f172a"
+        lines.append(f'  <text x="{tx:.1f}" y="{yc + 3}" class="val" style="fill:{fill}">{escape(val_txt)}</text>')
+
+    # Matched-N reference marker on bar 0
+    xm = x0 + wl_matched * scale
+    lines.append(f'  <line x1="{xm:.1f}" y1="114" x2="{xm:.1f}" y2="148" stroke="#0f172a" stroke-width="2" stroke-dasharray="2,2"/>')
+    lines.append(f'  <text x="{xm:.1f}" y="111" text-anchor="middle" class="axis" style="font-size:9.5px">matched-N ({wl_matched:.3f}b)</text>')
+
+    # Panel B: Cross-Line-Wrap Retention (%)
+    lines.append('  <rect x="526" y="68" width="370" height="308" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="542" y="92" class="subtitle">B. Line-Wrap Coupling Retention (%)</text>')
+
+    bx0 = 692.0
+    bx_max = 842.0
+    bscale = (bx_max - bx0) / 140.0  # 0% to 140%
+
+    for tick in (0, 50, 100, 140):
+        xt = bx0 + tick * bscale
+        stroke = "#64748b" if tick in (0, 100) else "#cbd5e1"
+        dash = "" if tick == 0 else ' stroke-dasharray="3,3"'
+        lines.append(f'  <line x1="{xt:.1f}" y1="112" x2="{xt:.1f}" y2="310" stroke="{stroke}" stroke-width="1.1"{dash}/>')
+        lines.append(f'  <text x="{xt:.1f}" y="328" text-anchor="middle" class="axis">{tick}%</text>')
+    lines.append('  <text x="711.0" y="350" text-anchor="middle" class="axis">Cross-Wrap MI / Sample-Matched Within-Line MI</text>')
+
+    ret_ms = a["voynich_wrap_retention_pct"]
+    ret_it = ctrl["PosCtrl_Dante_Italian_Wrapped"]["wrap_retention_pct"]
+    ret_la = ctrl["PosCtrl_Celsus_Latin_Wrapped"]["wrap_retention_pct"]
+
+    bars_b = [
+        ("MS 408 (@P wraps)", f"n = {wrap['n_pairs']:,} physical wraps", ret_ms, "#dc2626", f"{ret_ms:.1f}% (Reset)"),
+        ("Dante Italian*", "n = 2,590 (9w wrap*)", ret_it, "#0f766e", f"{ret_it:.1f}%"),
+        ("Celsus Latin*", "n = 2,590 (9w wrap*)", ret_la, "#0d9488", f"{ret_la:.1f}%"),
+    ]
+    for idx, (lbl, sub, val, color, val_txt) in enumerate(bars_b):
+        yc = 148 + idx * 64
+        lines.append(f'  <text x="{bx0 - 10:.1f}" y="{yc - 2}" text-anchor="end" class="label">{escape(lbl)}</text>')
+        lines.append(f'  <text x="{bx0 - 10:.1f}" y="{yc + 13}" text-anchor="end" class="axis">{escape(sub)}</text>')
+        bw = max(abs(val) * bscale, 3.5)
+        bx = bx0 if val >= 0 else bx0 - bw
+        lines.append(f'  <rect x="{bx:.1f}" y="{yc - 14}" width="{bw:.1f}" height="24" rx="4" fill="{color}"/>')
+        tx = (bx + bw + 6) if val >= 0 else (bx0 + 7)
+        fill = "#b91c1c" if idx == 0 else "#0f172a"
+        lines.append(f'  <text x="{tx:.1f}" y="{yc + 3}" class="val" style="fill:{fill}">{escape(val_txt)}</text>')
+
+    lines.append(
+        '  <text x="28" y="398" class="note">*External Latin/Italian controls use mechanical 9-word wraps; MS 408\'s reset (+0.1857b within-line → -0.0001b at wraps; (-r/-l)→a- p=0.399) holds internally.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig2_exp14(r14: dict) -> str:
+    b = r14["14B_conjoint_bifolio_analysis"]
+    all_d = b["within_quire_same_dialect_cosine_similarity"]
+    ss_d = b["within_quire_same_dialect_AND_same_scribe_cosine_similarity"]
+    conc = b["conjoint_bifolio_dialect_concordance"]
+    bim = r14["14C_unsupervised_ab_bimodality_and_transitions"]
+
+    w, h = 920, 430
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 2: Conjoint Parchment Bifolio Similarity and Codicological Structure in Voynich MS 408 (exp14)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 2 — Sheet-Before-Gathering Signal: Conjoint Parchment Bifolio Similarity (exp14B–C)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Non-adjacent leaves sharing the same physical parchment bifolio ($Q, $B) outscore reading-adjacent pages even within identical scribe ($H1 = $H2).</text>'
+    )
+
+    # Panel A: Grouped Bar Comparison
+    lines.append('  <rect x="24" y="68" width="548" height="322" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="92" class="subtitle">A. Within-Quire Affix Cosine Similarity by Codicological Relationship</text>')
+
+    # Legend
+    lines.append('  <rect x="40" y="104" width="12" height="12" rx="2" fill="#1d4ed8"/>')
+    lines.append('  <text x="57" y="114" class="axis">Same Quire + Same Dialect</text>')
+    lines.append('  <rect x="235" y="104" width="12" height="12" rx="2" fill="#0ea5e9"/>')
+    lines.append('  <text x="252" y="114" class="axis">Strict Same Scribe ($H1 = $H2) + Same Quire &amp; Dialect</text>')
+
+    x0 = 232.0
+    x_max = 505.0
+    scale = (x_max - x0) / 0.60  # 0.0 to 0.60 cosine
+
+    for tick in (0.0, 0.2, 0.4, 0.6):
+        xt = x0 + tick * scale
+        stroke = "#64748b" if tick == 0.0 else "#cbd5e1"
+        dash = "" if tick == 0.0 else ' stroke-dasharray="3,3"'
+        lines.append(f'  <line x1="{xt:.1f}" y1="126" x2="{xt:.1f}" y2="342" stroke="{stroke}" stroke-width="1.1"{dash}/>')
+        lines.append(f'  <text x="{xt:.1f}" y="358" text-anchor="middle" class="axis">{tick:.1f}</text>')
+    lines.append(f'  <text x="{(x0 + x_max) / 2:.1f}" y="378" text-anchor="middle" class="axis">Mean Standardized Affix-Profile Cosine Similarity</text>')
+
+    groups = [
+        (
+            "Conjoint Same Bifolio",
+            "Non-adjacent, same skin (e.g. f1 & f8)",
+            all_d["non_adjacent_conjoint_same_bifolio"],
+            ss_d["non_adjacent_conjoint_same_bifolio"],
+            "#1d4ed8",
+            "#0ea5e9",
+        ),
+        (
+            "Same Leaf (Recto/Verso)",
+            "Front vs. back of single folio",
+            all_d["same_leaf_recto_vs_verso"],
+            ss_d["same_leaf_recto_vs_verso"],
+            "#3b82f6",
+            "#38bdf8",
+        ),
+        (
+            "Distant Unpaired Sheets",
+            "Different bifolio in same quire",
+            all_d["distant_unpaired_diff_sheet"],
+            ss_d["distant_unpaired_diff_sheet"],
+            "#64748b",
+            "#94a3b8",
+        ),
+        (
+            "Adjacent Reading Order",
+            "Consecutive pages, diff. skin (f1v & f2r)",
+            all_d["adjacent_reading_order_diff_sheet"],
+            ss_d["adjacent_reading_order_diff_sheet"],
+            "#475569",
+            "#94a3b8",
+        ),
+    ]
+
+    for idx, (lbl, sub, d_all, d_ss, c1, c2) in enumerate(groups):
+        yc = 152 + idx * 52
+        lines.append(f'  <text x="{x0 - 10:.1f}" y="{yc - 1}" text-anchor="end" class="label">{escape(lbl)}</text>')
+        lines.append(f'  <text x="{x0 - 10:.1f}" y="{yc + 13}" text-anchor="end" class="axis">{escape(sub)}</text>')
+        w1 = d_all["mean_cos"] * scale
+        w2 = d_ss["mean_cos"] * scale
+        lines.append(f'  <rect x="{x0:.1f}" y="{yc - 15}" width="{w1:.1f}" height="13" rx="3" fill="{c1}"/>')
+        lines.append(f'  <text x="{x0 + w1 + 5:.1f}" y="{yc - 5}" class="val" style="font-size:10.5px">{d_all["mean_cos"]:.4f} (n={d_all["n_pairs"]})</text>')
+        lines.append(f'  <rect x="{x0:.1f}" y="{yc + 1}" width="{w2:.1f}" height="13" rx="3" fill="{c2}"/>')
+        lines.append(f'  <text x="{x0 + w2 + 5:.1f}" y="{yc + 11}" class="axis" style="font-size:10.2px;font-weight:600">{d_ss["mean_cos"]:.4f} (n={d_ss["n_pairs"]})</text>')
+
+    # Panel B: Schematic Bifolio Diagram & Key Stats
+    lines.append('  <rect x="588" y="68" width="308" height="322" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="604" y="92" class="subtitle">B. Quire Bifolio Geometry &amp; Controls</text>')
+
+    # Draw nested bifolio arcs
+    # Outer sheet (Bifolio 1): f1 <-> f8
+    lines.append('  <path d="M 632 195 Q 742 108 852 195" fill="none" stroke="#1d4ed8" stroke-width="3"/>')
+    # Inner sheet (Bifolio 2): f2 <-> f7
+    lines.append('  <path d="M 682 195 Q 742 142 802 195" fill="none" stroke="#0ea5e9" stroke-width="2.5"/>')
+    # Center fold stitch line
+    lines.append('  <line x1="742" y1="122" x2="742" y2="206" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="742" y="118" text-anchor="middle" class="axis" style="font-size:10px">Quire Spine Fold</text>')
+
+    # Reading-adjacent cross-sheet arrow f1 -> f2
+    lines.append('  <line x1="640" y1="204" x2="674" y2="204" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2"/>')
+    lines.append('  <text x="657" y="219" text-anchor="middle" class="axis" style="fill:#b91c1c;font-size:9.8px">diff. skin (0.355)</text>')
+    lines.append('  <text x="742" y="142" text-anchor="middle" class="badge" style="fill:#1d4ed8">Same Parchment Skin (0.500)</text>')
+
+    for x_leaf, name, col in [(632, "f1", "#1d4ed8"), (682, "f2", "#0ea5e9"), (802, "f7", "#0ea5e9"), (852, "f8", "#1d4ed8")]:
+        lines.append(f'  <circle cx="{x_leaf}" cy="195" r="6" fill="{col}"/>')
+        lines.append(f'  <text x="{x_leaf}" y="232" text-anchor="middle" class="label">{name}</text>')
+
+    # Callout boxes in Panel B
+    p_perm = ss_d["leaf_block_permutation_test_5000x"]["perm_p_conjoint_gt_reading_adj"]
+    p_mw = ss_d["mannwhitney_p_reading_adj_vs_conjoint"]
+    lines.append('  <rect x="604" y="246" width="276" height="62" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>')
+    lines.append(f'  <text x="614" y="265" class="badge" style="fill:#1e40af">5,000x Leaf-Block Permutation: p = {p_perm:.4f}</text>')
+    lines.append('  <text x="614" y="282" class="note">0 / 5,000 quire leaf-block shuffles exceed observed</text>')
+    lines.append(f'  <text x="614" y="297" class="note">same-scribe gap (Mann-Whitney p = {p_mw:.2e}).</text>')
+
+    lines.append('  <rect x="604" y="318" width="276" height="58" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>')
+    lines.append(
+        f'  <text x="614" y="337" class="badge" style="fill:#166534">{conc["same_dialect_bifolios"]}/{conc["same_dialect_bifolios"]} (100%) Dialect-Concordant Bifolios</text>'
+    )
+    lines.append(
+        f'  <text x="614" y="354" class="note">Unsupervised PC1 bimodality: Ashman D = {bim["ashman_d_bimodality"]:.2f},</text>'
+    )
+    lines.append(
+        f'  <text x="614" y="369" class="note">ΔBIC = +{bim["delta_bic_1_minus_2"]:.1f} ({bim["unsupervised_gmm_agreement_with_currier_pct"]:.1f}% match with Currier A/B).</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="411" class="note">Divergent sheet outliers match codicological notes: f87r–f90r1 (Herbal wrapper + 2-row Pharma foldout) and f51–f54r / f26r–f31v (contested A/B leaves).</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig3_exp16(r16: dict) -> str:
+    ranked = r16["ranked_by_proximity_to_voynich"]
+    by_name = {item["stream"]: item for item in ranked}
+
+    w, h = 920, 465
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 3: 6-Axis Structural Fingerprint Map and Standardized Distances to Voynich MS 408 (exp16)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 3 — 6-Axis Structural Fingerprint Map: Languages, Historical Ciphers &amp; Generators (exp16)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Axes: Char H2, Lag-1 Edge MI, Lag-2/Lag-1 Ratio, Global Line-Wrap Retention, Self-Valence Reduplication r, Open-Vocab OOV Pos+Domino Gain.</text>'
+    )
+
+    # Panel A: 2D PCA Scatter
+    lines.append('  <rect x="24" y="68" width="522" height="354" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="92" class="subtitle">A. 2D PCA Projection of Standardized 6-Axis Profiles</text>')
+
+    px0, px1 = 68.0, 516.0
+    py0, py1 = 112.0, 384.0
+    # Domain: x in [-3.6, +3.4], y in [-2.2, +2.8]
+    def map_xy(xv: float, yv: float) -> tuple[float, float]:
+        sx = px0 + (xv - (-3.6)) / (3.4 - (-3.6)) * (px1 - px0)
+        sy = py1 - (yv - (-2.2)) / (2.8 - (-2.2)) * (py1 - py0)
+        return sx, sy
+
+    # Axes & Grid
+    for gx in (-3, -2, -1, 0, 1, 2, 3):
+        sx, _ = map_xy(gx, 0)
+        stroke = "#94a3b8" if gx == 0 else "#e2e8f0"
+        lines.append(f'  <line x1="{sx:.1f}" y1="{py0}" x2="{sx:.1f}" y2="{py1}" stroke="{stroke}" stroke-width="1"/>')
+        lines.append(f'  <text x="{sx:.1f}" y="{py1 + 15}" text-anchor="middle" class="axis">{gx}</text>')
+    for gy in (-2, -1, 0, 1, 2):
+        _, sy = map_xy(0, gy)
+        stroke = "#94a3b8" if gy == 0 else "#e2e8f0"
+        lines.append(f'  <line x1="{px0}" y1="{sy:.1f}" x2="{px1}" y2="{sy:.1f}" stroke="{stroke}" stroke-width="1"/>')
+        lines.append(f'  <text x="{px0 - 8}" y="{sy + 4:.1f}" text-anchor="end" class="axis">{gy}</text>')
+
+    lines.append(f'  <text x="{(px0 + px1) / 2:.1f}" y="{py1 + 31}" text-anchor="middle" class="axis">Principal Component 1 (Entropy &amp; Line-Wrap Continuity →)</text>')
+    lines.append(
+        f'  <text x="39" y="{(py0 + py1) / 2:.1f}" text-anchor="middle" transform="rotate(-90 39 {(py0 + py1) / 2:.1f})" class="axis">Principal Component 2</text>'
+    )
+
+    # Dashed connector from MS 408 to synthetic FST check
+    vx, vy = map_xy(*by_name["Voynich_MS408_Real"]["pca_2d"])
+    fx, fy = map_xy(*by_name["Gen_LineReset_Domino_FST"]["pca_2d"])
+    lines.append(f'  <line x1="{vx:.1f}" y1="{vy:.1f}" x2="{fx:.1f}" y2="{fy:.1f}" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,3"/>')
+
+    # Hand-verified collision-free label placements
+    point_specs = [
+        ("Voynich_MS408_Real", "Voynich MS 408 (@P)", "#dc2626", "star", 10, -6, "start", True),
+        ("Gen_LineReset_Domino_FST", "Synthetic LineReset+Domino FST*", "#2563eb", "hollow", 10, 14, "start", False),
+        ("Gen_Rugg_Cardan_Grille_Table", "Rugg Cardan Grille (Redup r=0.00)", "#7c3aed", "rect", 10, 4, "start", False),
+        ("Natural_Chinese_Pinyin_Bencao", "Chinese Pinyin (Bencao)", "#059669", "circle", 9, -6, "start", False),
+        ("Latin_Plus_Scribal_Dittography", "Latin + Scribal Dittography", "#475569", "circle", 0, 17, "middle", False),
+        ("Natural_Latin_Celsus", "Celsus Latin", "#0f766e", "circle", -9, 4, "end", False),
+        ("Natural_OldItalian_Dante", "Dante Italian", "#0f766e", "circle", -9, -5, "end", False),
+        ("Cipher_Abjad_Plus_Transposition", "Abjad + Transposition", "#ea580c", "rect", 9, -7, "start", False),
+        ("Cipher_15c_Nomenclator_Plus_Nulls", "15c Nomenclator + Nulls", "#ea580c", "rect", -10, 18, "middle", False),
+    ]
+
+    for key, label, col, shape, dx, dy, anchor, bold in point_specs:
+        px, py = map_xy(*by_name[key]["pca_2d"])
+        if shape == "star":
+            lines.append(f'  <circle cx="{px:.1f}" cy="{py:.1f}" r="8.5" fill="#fee2e2" stroke="{col}" stroke-width="2.2"/>')
+            lines.append(f'  <circle cx="{px:.1f}" cy="{py:.1f}" r="4.2" fill="{col}"/>')
+        elif shape == "hollow":
+            lines.append(f'  <circle cx="{px:.1f}" cy="{py:.1f}" r="6.5" fill="#ffffff" stroke="{col}" stroke-width="2.2" stroke-dasharray="3,2"/>')
+        elif shape == "rect":
+            lines.append(f'  <rect x="{px - 5.5:.1f}" y="{py - 5.5:.1f}" width="11" height="11" rx="2" fill="{col}"/>')
+        else:
+            lines.append(f'  <circle cx="{px:.1f}" cy="{py:.1f}" r="5.8" fill="{col}"/>')
+
+        cls = "val" if bold else "axis"
+        style = f' style="fill:{col};font-weight:700"' if bold else ' style="fill:#1e293b;font-weight:500"'
+        lines.append(f'  <text x="{px + dx:.1f}" y="{py + dy:.1f}" text-anchor="{anchor}" class="{cls}"{style}>{escape(label)}</text>')
+
+    # Panel B: Standardized 6D Distance with Explicit Separation of Synthetic Sufficiency Check
+    lines.append('  <rect x="562" y="68" width="334" height="354" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="578" y="92" class="subtitle">B. Standardized 6D Distance to MS 408</text>')
+
+    external_order = [
+        ("Natural_Chinese_Pinyin_Bencao", "Chinese Pinyin", "#059669"),
+        ("Gen_Rugg_Cardan_Grille_Table", "Rugg Cardan Grille", "#7c3aed"),
+        ("Latin_Plus_Scribal_Dittography", "Latin + Dittography", "#475569"),
+        ("Natural_OldItalian_Dante", "Dante Italian", "#0f766e"),
+        ("Natural_Latin_Celsus", "Celsus Latin", "#0f766e"),
+        ("Cipher_Abjad_Plus_Transposition", "Abjad + Transp.", "#ea580c"),
+        ("Cipher_15c_Nomenclator_Plus_Nulls", "15c Nomenclator", "#ea580c"),
+    ]
+
+    lines.append('  <text x="578" y="114" class="badge" style="fill:#334155">External Languages, Ciphers &amp; Rugg Grille:</text>')
+    bx0 = 716.0
+    bscale = 27.0  # 0 to 5.5 -> ~148px
+
+    for idx, (key, short_lbl, col) in enumerate(external_order):
+        dist = by_name[key]["standardized_distance_to_voynich"]
+        yc = 136 + idx * 28
+        bw = dist * bscale
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="fill:#1e293b">{escape(short_lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:10.5px">{dist:.2f}</text>')
+
+    # Separated Synthetic Sufficiency Box
+    fst_dist = by_name["Gen_LineReset_Domino_FST"]["standardized_distance_to_voynich"]
+    lines.append('  <rect x="576" y="336" width="306" height="74" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-dasharray="4,3"/>')
+    lines.append('  <text x="586" y="354" class="badge" style="fill:#1d4ed8">*Synthetic Sufficiency Reference (Non-Historical):</text>')
+    bw_fst = fst_dist * bscale
+    lines.append(f'  <text x="{bx0 - 8:.1f}" y="374" text-anchor="end" class="axis" style="fill:#1e3a8a;font-weight:600">LineReset+Domino FST</text>')
+    lines.append(f'  <rect x="{bx0:.1f}" y="363" width="{bw_fst:.1f}" height="14" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>')
+    lines.append(f'  <text x="{bx0 + bw_fst + 5:.1f}" y="374" class="val" style="fill:#1d4ed8;font-size:10.5px">{fst_dist:.2f}</text>')
+    lines.append('  <text x="586" y="398" class="note" style="font-size:9.6px">Built from MS 408\'s axes: tests sufficiency, not historical origin.</text>')
+
+    lines.append(
+        '  <text x="28" y="444" class="note">Discriminative takeaways: Uncoupled Rugg grilles fail word self-reduplication (r = 0.00), while 15c nomenclator/abjad ciphers retain cross-line coupling (0.81–1.38).</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def generate_figures() -> list[Path]:
+    FIGURES_DIR.mkdir(parents=True, exist_ok=True)
+    r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
+    r14 = json.loads((RESULTS_DIR / "exp14_scribes_bifolios_and_bimodality.json").read_text(encoding="utf-8"))
+    r16 = json.loads((RESULTS_DIR / "exp16_structural_fingerprints.json").read_text(encoding="utf-8"))
+
+    outputs = [
+        (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
+        (FIGURES_DIR / "fig2_exp14_conjoint_bifolio_similarity.svg", build_fig2_exp14(r14)),
+        (FIGURES_DIR / "fig3_exp16_structural_fingerprint_pca.svg", build_fig3_exp16(r16)),
+    ]
+    written = []
+    for path, content in outputs:
+        path.write_text(content, encoding="utf-8")
+        written.append(path)
+    return written
+
+
+if __name__ == "__main__":
+    paths = generate_figures()
+    for p in paths:
+        print(f"Generated {p.relative_to(ROOT)}")

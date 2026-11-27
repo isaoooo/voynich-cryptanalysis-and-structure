@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v1.5.0)
-Executes all sixteen verification experiments from scratch using only relative paths
-and writes machine-readable JSON outputs to `results/`.
+Master Reproducibility Runner (v1.5.2)
+Executes all sixteen verification experiments from scratch using only relative paths,
+writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
@@ -33,6 +33,7 @@ from exp15_key_table_and_label_asymmetry_tests import run_exp15
 from exp16_structural_fingerprint_and_cipher_generators import run_exp16
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
+from generate_figures import generate_figures
 
 
 def main():
@@ -46,7 +47,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.5.1)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.5.2)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -72,7 +73,7 @@ def main():
         r2 = run_exp2()
 
     manifest = {
-        "version": "1.5.1",
+        "version": "1.5.2",
         "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -106,6 +107,7 @@ def main():
             "exp13_line_wrap_mi_retention_pct": r13["13A_line_break_reset_test"]["voynich_wrap_retention_pct"],
             "exp13_line_wrap_r_vs_l_p": r13["13A_line_break_reset_test"]["exhaustive_342_r_vs_l_across_line_wrap"]["fisher_p_a"],
             "exp14_conjoint_bifolio_mean_cos": r14["14B_conjoint_bifolio_analysis"]["within_quire_same_dialect_cosine_similarity"]["non_adjacent_conjoint_same_bifolio"]["mean_cos"],
+            "exp14_same_scribe_leaf_perm_p": r14["14B_conjoint_bifolio_analysis"]["within_quire_same_dialect_AND_same_scribe_cosine_similarity"]["leaf_block_permutation_test_5000x"]["perm_p_conjoint_gt_reading_adj"],
             "exp14_ashman_d_bimodality": r14["14C_unsupervised_ab_bimodality_and_transitions"]["ashman_d_bimodality"],
             "exp15_f57v_char_richness_p": r15["15A_outlier_key_inventory_and_periodicity"]["f57v_Ring_Stream_RC"]["char_type_richness_perm_p"],
             "exp15_intrinsic_label_diversity_bits": r15["15B_label_vs_prose_perplexity_decomposition"]["decomposition_bits_per_symbol"]["residual_intrinsic_label_diversity_CleanL_minus_MatchedP"],
@@ -113,9 +115,10 @@ def main():
         },
     }
     (ROOT / "results/summary_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    figs = generate_figures()
 
     print("\n" + "=" * 88)
-    print(f"SUITE COMPLETED CLEANLY IN {manifest['runtime_sec']}s -> results/summary_manifest.json")
+    print(f"SUITE COMPLETED CLEANLY IN {manifest['runtime_sec']}s -> results/summary_manifest.json + {len(figs)} SVG figures")
     print("=" * 88)
 
 

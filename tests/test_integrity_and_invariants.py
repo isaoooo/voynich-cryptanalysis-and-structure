@@ -22,6 +22,7 @@ import json
 import re
 import sys
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 import numpy as np
 
@@ -153,9 +154,27 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         for i in range(1, 17):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
+        # Guard against key drift between reproduce_all.py and results/summary_manifest.json
+        repro_src = (ROOT / "reproduce_all.py").read_text(encoding="utf-8")
+        repro_tree = ast.parse(repro_src)
+        repro_hs_keys = None
+        for node in ast.walk(repro_tree):
+            if isinstance(node, ast.Dict):
+                for k_node, v_node in zip(node.keys, node.values):
+                    if isinstance(k_node, ast.Constant) and k_node.value == "headline_summary" and isinstance(v_node, ast.Dict):
+                        repro_hs_keys = [
+                            ck.value for ck in v_node.keys if isinstance(ck, ast.Constant) and isinstance(ck.value, str)
+                        ]
+        self.assertIsNotNone(repro_hs_keys)
+        self.assertEqual(set(repro_hs_keys), set(hs.keys()))
+
         r13 = json.loads((ROOT / "results/exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
         self.assertLess(abs(r13["13A_line_break_reset_test"]["voynich_mid_paragraph_line_wrap_mi"]["excess_mi_bits"]), 0.01)
         self.assertIn("split_vs_unsplit_lines_same_folio", r13["13B_physical_line_width_cutout_test"])
+        gap_n = r13["13A_line_break_reset_test"]["voynich_mid_line_illustration_gap_slot_stratified_mi"]["n_pairs"]
+        self.assertIn(f"`{gap_n}`", readme)
+        self.assertNotIn("`725`", readme)
+
         r14 = json.loads((ROOT / "results/exp14_scribes_bifolios_and_bimodality.json").read_text(encoding="utf-8"))
         self.assertEqual(r14["14B_conjoint_bifolio_analysis"]["conjoint_bifolio_dialect_concordance"]["mixed_dialect_bifolios_count"], 0)
         self.assertIn("within_quire_same_dialect_AND_same_scribe_cosine_similarity", r14["14B_conjoint_bifolio_analysis"])
@@ -164,9 +183,21 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         mant_adj = f"{p_adj:.2e}".split("e")[0]
         self.assertIn(mant_adj, readme)
 
-        for sub in ("src", "results", "tests"):
+        # Verify all 3 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
+        expected_svgs = [
+            "figures/fig1_exp13_line_break_reset.svg",
+            "figures/fig2_exp14_conjoint_bifolio_similarity.svg",
+            "figures/fig3_exp16_structural_fingerprint_pca.svg",
+        ]
+        for rel_svg in expected_svgs:
+            self.assertIn(rel_svg, readme)
+            svg_path = ROOT / rel_svg
+            self.assertTrue(svg_path.is_file(), f"Missing {rel_svg}")
+            ET.fromstring(svg_path.read_text(encoding="utf-8"))
+
+        for sub in ("src", "results", "tests", "figures"):
             for p in (ROOT / sub).glob("*"):
-                if p.is_file() and p.suffix in {".py", ".json", ".md", ".cff"}:
+                if p.is_file() and p.suffix in {".py", ".json", ".md", ".cff", ".svg"}:
                     txt = p.read_text(encoding="utf-8", errors="ignore")
                     self.assertNotIn("/Users/" + "isaotakahashi", txt, f"Leaked local path in {p.name}")
 
