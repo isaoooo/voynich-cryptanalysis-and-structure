@@ -1,47 +1,30 @@
 #!/usr/bin/env python3
 """
-Experiment 11: Scribe/Hand Confounding Audit (Leave-One-Hand-Out & Within-Hand-3 Natural
-Experiment), Progressive `-edy/-dy/qo-` Deletion Ablation, Within-Dialect Scribe Separation,
+Experiment 11: Scribe/Hand Confounding Audit (Leave-One-Hand-Out & Within-Hand-3 `@P`
+Comparison), Progressive `-edy/-dy/qo-` Deletion Ablation, Within-Dialect Scribe Separation,
 and Multi-Transcriber Currier A/B Replication.
 
-Directly tests whether the 98.5% Leave-One-Quire-Out (LOQO) Currier A/B separation is merely
-an artifact of personal scribe habits ($H=1..5) or single-affix (`-edy`) dominance:
-  11A. Leave-One-Hand-Out (LOHO) & Hand-3 Natural Experiment:
-       Trains strictly on Hand 1 (112 Currier-A folios) vs. Hand 2 (46 Currier-B folios) — zero
-       exposure to Hand 3 or Hand 5 — and evaluates blind on all 30 folios of Hand 3 (2 Currier-A
-       starred-prose folios `f58r, f58v` + 28 Currier-B folios) and all 7 folios of Hand 5.
-       Also compares `f58r/f58v` ($H=3, $I=S, $L=A) directly against Hand 3's own $I=S Currier-B
-       folios, holding BOTH scribe ($H=3) and starred-paragraph genre ($I=S) constant!
-  11B. Single-Affix Dominance Audit (`-edy` / `-dy` / `qo-` Complete Word Deletion) & Within-B
-       Scribe Classification:
-       Tests LOQO and LOHO Currier A/B classification after deleting ALL words containing `edy`,
-       and after deleting ALL words containing `dy` OR `qo`. Also measures LOQO classification of
-       Hand 2 vs. Hand 3 strictly WITHIN Currier B ($L=B) to compare scribe-habit separability vs.
-       Currier A/B dialect separability.
-  11C. Multi-Transcriber Currier A/B LOQO & LOHO Replication across all 4 independent transcriptions
-       (ZL, Takahashi IT, Friedman/FSG FG, Currier CD).
+Note on Paleographic Attribution Scope:
+  `$H` hand labels in `ZL3b-n.txt` reflect scholarly paleographic attributions (Currier / D'Imperio;
+  cf. Davis 2020) rather than ground-truth authorship, and `Hand 3`'s Currier-A sample consists of
+  only 2 folios (`f58r`, `f58v`). Results are therefore reported both at the individual-folio level
+  (`f58r`, `f58v`) and against the full per-folio distribution (median, IQR, min–max) of `Hand 3`'s
+  Quire-20 `@P` folios, using `@P` paragraph tokens uniformly across all metrics.
 """
 import json
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 import numpy as np
-from scipy.stats import fisher_exact
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 from ivtff_parser import parse_ivtff
-from exp3_domino_reduplication_and_strokes import word_ending_class, word_onset_class
 from exp5_transcriber_robustness import ALPHABET_SPECS, parse_generic_ivtff_p_lines
 from exp7_nested_cv_and_quire_generalization import build_unlabeled_affix_bank, featurize_words
 
 
 def fit_and_predict_dlda(train_items, test_items, top_k=8):
-    """
-    train_items / test_items: list of (folio, quire, label, words)
-    Learns 81-affix bank strictly on unlabeled train_items, selects top_k by training F-stat,
-    and predicts test_items via balanced Diagonal LDA.
-    """
     pres, sufs = build_unlabeled_affix_bank([it[3] for it in train_items], n_pre=40, n_suf=40)
     names = [f"{p}-" for p in pres] + [f"-{s}" for s in sufs] + ["len>=6"]
     X_tr = np.array([featurize_words(it[3], pres, sufs) for it in train_items])
@@ -73,8 +56,7 @@ def run_loqo_binary(items, top_k=8):
     for q in quires:
         tr = [it for it in items if it[1] != q]
         te = [it for it in items if it[1] == q]
-        y_tr_set = {it[2] for it in tr}
-        if len(y_tr_set) < 2:
+        if len({it[2] for it in tr}) < 2:
             continue
         preds, tfs = fit_and_predict_dlda(tr, te, top_k=top_k)
         all_preds.extend(preds)
@@ -95,23 +77,55 @@ def run_loqo_binary(items, top_k=8):
     }
 
 
-def run_exp11():
-    print("\n=== EXP 11: SCRIBE CONFOUNDING AUDIT (LOHO & HAND 3), AFFIX DELETION & 4-TRANSCRIBER A/B ===")
-    lines, tokens, fmeta = parse_ivtff(str(ROOT / "data/ZL3b-n.txt"), exclude_uncertain=True)
+def profile_p_lines(p_lns):
+    """Computes ALL lexical and transition metrics strictly on the exact same `@P` paragraph lines."""
+    ws = [w for lws in p_lns for w in lws]
+    n = max(len(ws), 1)
+    ra, nr, la, nl = 0, 0, 0, 0
+    for lws in p_lns:
+        for i in range(len(lws) - 1):
+            ia = 1 if lws[i + 1].startswith("a") else 0
+            if lws[i].endswith("r"): ra += ia; nr += 1
+            elif lws[i].endswith("l"): la += ia; nl += 1
+    return {
+        "n_p_words": len(ws),
+        "edy_pct": round(100.0 * sum(w.endswith("edy") for w in ws) / n, 2),
+        "qo_pct": round(100.0 * sum(w.startswith("qo") for w in ws) / n, 2),
+        "ol_or_al_ar_pct": round(100.0 * sum(w.endswith(("ol", "or", "al", "ar")) for w in ws) / n, 2),
+        "r_to_a_pct": round(100.0 * ra / max(nr, 1), 2),
+        "l_to_a_pct": round(100.0 * la / max(nl, 1), 2),
+    }
 
-    fol_words = defaultdict(list)
+
+def summarize_folio_distribution(profiles):
+    out = {}
+    for key in ("edy_pct", "qo_pct", "ol_or_al_ar_pct", "r_to_a_pct", "l_to_a_pct"):
+        arr = np.array([p[key] for p in profiles], dtype=np.float64)
+        out[key] = {
+            "median": round(float(np.median(arr)), 2),
+            "iqr_25_75": [round(float(np.percentile(arr, 25)), 2), round(float(np.percentile(arr, 75)), 2)],
+            "min_max": [round(float(arr.min()), 2), round(float(arr.max()), 2)],
+        }
+    return out
+
+
+def run_exp11():
+    print("\n=== EXP 11: SCRIBE CONFOUNDING AUDIT (LOHO & @P-ALIGNED HAND 3), AFFIX DELETION & 4-TRANSCRIBER A/B ===")
+    lines, _, fmeta = parse_ivtff(str(ROOT / "data/ZL3b-n.txt"), exclude_uncertain=True)
+
+    # Strictly use `@P` paragraph lines/tokens across all Exp 11 analyses for uniform alignment!
     fol_p_lines = defaultdict(list)
-    for t in tokens:
-        fol_words[t.folio].append(t.word)
+    fol_p_words = defaultdict(list)
     for ln in lines:
         if ln.locus_class == "P":
-            fol_p_lines[ln.folio].append([t.word for t in ln.tokens])
+            lws = [t.word for t in ln.tokens]
+            fol_p_lines[ln.folio].append(lws)
+            fol_p_words[ln.folio].extend(lws)
 
-    # ---------- 11A: Leave-One-Hand-Out (LOHO) & Within-Hand-3 Natural Experiment ----------
-    # Train ONLY on Hand 1 (Currier A) + Hand 2 (Currier B); test blind on unseen Hand 3 & Hand 5!
+    # ---------- 11A: Leave-One-Hand-Out (LOHO) & `@P`-Aligned Within-Hand-3 Comparison ----------
     h12_train, h3_test, h5_test = [], [], []
     for fol in sorted(fmeta):
-        ws = fol_words[fol]
+        ws = fol_p_words[fol]
         m = fmeta[fol]
         h, lg, q = m.get("H", "?"), m.get("L", "?"), m.get("Q", "?")
         if len(ws) < 20 or lg not in ("A", "B") or q == "?":
@@ -124,7 +138,7 @@ def run_exp11():
         elif h == "5":
             h5_test.append(item)
 
-    h3_preds, h12_feats = fit_and_predict_dlda(h12_train, h3_test, top_k=8)
+    h3_preds, _ = fit_and_predict_dlda(h12_train, h3_test, top_k=8)
     h5_preds, _ = fit_and_predict_dlda(h12_train, h5_test, top_k=8)
 
     h3_a_hits = sum(lbl == "A" and pr == "A" for _, lbl, pr, _ in h3_preds)
@@ -133,45 +147,29 @@ def run_exp11():
     h3_b_tot = sum(lbl == "B" for _, lbl, _, _ in h3_preds)
     h5_b_hits = sum(lbl == "B" and pr == "B" for _, lbl, pr, _ in h5_preds)
 
-    # Controlled Natural Experiment WITHIN Hand 3 AND Starred-Paragraph Genre ($H=3, $I=S):
-    # f58r & f58v ($H=3, $I=S, $L=A) vs. Quire-20 Starred Recipes ($H=3, $I=S, $L=B)!
-    h3_secS_A_words, h3_secS_B_words = [], []
-    h3_secS_A_lines, h3_secS_B_lines = [], []
+    # Uniform `@P`-only comparison within Hand 3 & Starred-Paragraph Genre ($H=3, $I=S):
+    # Individual profiles for f58r and f58v vs. per-folio distribution across all Quire-20 $H=3,$I=S,$L=B folios!
+    h3_secS_A_by_fol = {}
+    h3_secS_B_fol_profiles = []
+    h3_secS_A_all_lines, h3_secS_B_all_lines = [], []
     for fol in sorted(fmeta):
         m = fmeta[fol]
-        if m.get("H") == "3" and m.get("I") == "S":
+        if m.get("H") == "3" and m.get("I") == "S" and len(fol_p_words[fol]) >= 20:
+            prof = profile_p_lines(fol_p_lines[fol])
             if m.get("L") == "A":
-                h3_secS_A_words.extend(fol_words[fol])
-                h3_secS_A_lines.extend(fol_p_lines[fol])
+                h3_secS_A_by_fol[fol] = prof
+                h3_secS_A_all_lines.extend(fol_p_lines[fol])
             elif m.get("L") == "B":
-                h3_secS_B_words.extend(fol_words[fol])
-                h3_secS_B_lines.extend(fol_p_lines[fol])
+                h3_secS_B_fol_profiles.append(prof)
+                h3_secS_B_all_lines.extend(fol_p_lines[fol])
 
-    def profile_stream(ws, p_lns):
-        n = max(len(ws), 1)
-        edy = round(100.0 * sum(w.endswith("edy") for w in ws) / n, 2)
-        qo = round(100.0 * sum(w.startswith("qo") for w in ws) / n, 2)
-        ol_or = round(100.0 * sum(w.endswith(("ol", "or", "al", "ar")) for w in ws) / n, 2)
-        # Cross-word (-r vs -l) -> a- inside this single scribe!
-        ra, nr, la, nl = 0, 0, 0, 0
-        for lws in p_lns:
-            for i in range(len(lws) - 1):
-                ia = 1 if lws[i + 1].startswith("a") else 0
-                if lws[i].endswith("r"): ra += ia; nr += 1
-                elif lws[i].endswith("l"): la += ia; nl += 1
-        return {
-            "n_words": len(ws),
-            "edy_pct": edy,
-            "qo_pct": qo,
-            "ol_or_al_ar_pct": ol_or,
-            "r_to_a_pct": round(100.0 * ra / max(nr, 1), 2),
-            "l_to_a_pct": round(100.0 * la / max(nl, 1), 2),
-        }
-
-    prof_h3_A = profile_stream(h3_secS_A_words, h3_secS_A_lines)
-    prof_h3_B = profile_stream(h3_secS_B_words, h3_secS_B_lines)
+    prof_h3_A_pooled = profile_p_lines(h3_secS_A_all_lines)
+    prof_h3_B_pooled = profile_p_lines(h3_secS_B_all_lines)
+    prof_h3_B_fol_dist = summarize_folio_distribution(h3_secS_B_fol_profiles)
 
     res_11a = {
+        "token_scope": "Strictly `@P` paragraph tokens across all metrics",
+        "paleographic_caveat": "`$H` labels reflect Currier/D'Imperio scholarly hand attributions; Hand-3 Currier-A comprises n=2 folios (f58r, f58v).",
         "n_train_hand1_hand2_folios": len(h12_train),
         "blind_test_unseen_hand3": {
             "total_folios": len(h3_preds),
@@ -186,27 +184,30 @@ def run_exp11():
             "correct": int(h5_b_hits),
             "accuracy_pct": round(100.0 * h5_b_hits / max(len(h5_preds), 1), 1),
         },
-        "within_hand3_same_genre_secS_natural_experiment": {
-            "Hand3_SecS_CurrierA_f58r_f58v": prof_h3_A,
-            "Hand3_SecS_CurrierB_Quire20": prof_h3_B,
+        "within_hand3_same_genre_secS_p_only_comparison": {
+            "Hand3_SecS_CurrierA_individual_folios": h3_secS_A_by_fol,
+            "Hand3_SecS_CurrierA_pooled": prof_h3_A_pooled,
+            "Hand3_SecS_CurrierB_n_folios": len(h3_secS_B_fol_profiles),
+            "Hand3_SecS_CurrierB_per_folio_distribution": prof_h3_B_fol_dist,
+            "Hand3_SecS_CurrierB_pooled": prof_h3_B_pooled,
         },
     }
     print(
-        f"  [11A] Leave-One-Hand-Out (Train Hand 1+2 only -> Test Unseen Hand 3 & Hand 5): "
+        f"  [11A] Leave-One-Hand-Out (@P-only, Train Hand 1+2 -> Test Hand 3 & 5): "
         f"Hand 3={h3_a_hits + h3_b_hits}/{len(h3_preds)} ({res_11a['blind_test_unseen_hand3']['accuracy_pct']}%; "
-        f"Hand-3 Currier-A f58r/f58v={h3_a_hits}/{h3_a_tot}, Hand-3 Currier-B={h3_b_hits}/{h3_b_tot}) | "
-        f"Hand 5={h5_b_hits}/{len(h5_preds)} ({res_11a['blind_test_unseen_hand5']['accuracy_pct']}%)"
+        f"f58r/v={h3_a_hits}/{h3_a_tot}, B={h3_b_hits}/{h3_b_tot}) | Hand 5={h5_b_hits}/{len(h5_preds)} ({res_11a['blind_test_unseen_hand5']['accuracy_pct']}%)"
     )
     print(
-        f"  [11A] Within-Hand-3 Controlled Genre ($H=3, $I=S): "
-        f"f58r/v(A): -edy={prof_h3_A['edy_pct']}%, qo-={prof_h3_A['qo_pct']}% vs "
-        f"Quire20(B): -edy={prof_h3_B['edy_pct']}%, qo-={prof_h3_B['qo_pct']}%"
+        f"  [11A] Within-Hand-3 @P-Only ($H=3, $I=S): "
+        f"f58r -edy={h3_secS_A_by_fol['f58r']['edy_pct']}%, f58v -edy={h3_secS_A_by_fol['f58v']['edy_pct']}% vs "
+        f"Quire20 B ({len(h3_secS_B_fol_profiles)} fols) median={prof_h3_B_fol_dist['edy_pct']['median']}% "
+        f"(min-max {prof_h3_B_fol_dist['edy_pct']['min_max']})"
     )
 
     # ---------- 11B: Progressive `-edy` / `-dy` / `qo-` Deletion Ablation & Within-B Scribe Test ----------
     all_ab = []
     for fol in sorted(fmeta):
-        ws = fol_words[fol]
+        ws = fol_p_words[fol]
         m = fmeta[fol]
         if len(ws) >= 20 and m.get("L") in ("A", "B") and m.get("Q", "?") != "?":
             all_ab.append((fol, m["Q"], m["L"], ws, m.get("H", "?"), m.get("I", "?")))
@@ -221,7 +222,6 @@ def run_exp11():
         filtered = [(f, q, lg, [w for w in ws if pred_fn(w)]) for f, q, lg, ws, _, _ in all_ab]
         filtered = [it for it in filtered if len(it[3]) >= 10]
         loqo_r = run_loqo_binary(filtered, top_k=8)
-        # Also test LOHO on Hand 3 under this exact word-deletion filter!
         tr_f = [(f, q, lg, [w for w in ws if pred_fn(w)]) for f, q, lg, ws, h, _ in all_ab if h in ("1", "2")]
         te_f = [(f, q, lg, [w for w in ws if pred_fn(w)]) for f, q, lg, ws, h, _ in all_ab if h == "3"]
         tr_f = [it for it in tr_f if len(it[3]) >= 10]
@@ -243,18 +243,12 @@ def run_exp11():
             f"Unseen Hand-3={h3_acc:5.1f}% (f58r/v={h3_a_ok}/2)"
         )
 
-    # Within-Currier-B Scribe Classification: Hand 2 vs. Hand 3 (holding $L=B strictly constant!)
     within_b_h23 = [(f, q, f"Hand_{h}", ws) for f, q, lg, ws, h, _ in all_ab if lg == "B" and h in ("2", "3")]
     within_b_herbal_h23 = [(f, q, f"Hand_{h}", ws) for f, q, lg, ws, h, sec in all_ab if lg == "B" and sec == "H" and h in ("2", "3")]
     scribe_within_b = {
         "All_CurrierB_Hand2_vs_Hand3_LOQO": run_loqo_binary(within_b_h23, top_k=8),
         "HerbalOnly_CurrierB_Hand2_vs_Hand3_LOQO": run_loqo_binary(within_b_herbal_h23, top_k=8),
     }
-    print(
-        f"  [11B] Within-Currier-B Scribe LOQO (Hand 2 vs Hand 3, $L=B fixed): "
-        f"All-B={scribe_within_b['All_CurrierB_Hand2_vs_Hand3_LOQO']['loqo_accuracy_pct']}% (bal={scribe_within_b['All_CurrierB_Hand2_vs_Hand3_LOQO']['loqo_balanced_accuracy_pct']}%) | "
-        f"Herbal-B Only={scribe_within_b['HerbalOnly_CurrierB_Hand2_vs_Hand3_LOQO']['loqo_accuracy_pct']}% (bal={scribe_within_b['HerbalOnly_CurrierB_Hand2_vs_Hand3_LOQO']['loqo_balanced_accuracy_pct']}%)"
-    )
 
     # ---------- 11C: Multi-Transcriber Currier A/B LOQO & Hand-3 LOHO Replication (ZL, IT, FG, CD) ----------
     trans_ab = {}
@@ -263,8 +257,7 @@ def run_exp11():
         fw = defaultdict(list)
         for fol, ws in raw_p:
             fw[fol].extend([w.lower() if spec["case"] == "lower" else w.upper() for w in ws])
-        t_items = []
-        t_h12, t_h3 = [], []
+        t_items, t_h12, t_h3 = [], [], []
         for fol, ws in sorted(fw.items()):
             m = fmeta.get(fol, {})
             lg, q, h = m.get("L", "?"), m.get("Q", "?"), m.get("H", "?")
@@ -286,10 +279,6 @@ def run_exp11():
             "loho_hand3_accuracy_pct": h3_acc,
             "top_native_features": loqo_t["top_features"][:5],
         }
-        print(
-            f"  [11C] {tname:18s} (n={len(t_items):3d}): Currier A/B LOQO={loqo_t['loqo_accuracy_pct']:5.1f}% "
-            f"(bal={loqo_t['loqo_balanced_accuracy_pct']:5.1f}%, Hand-3 LOHO={h3_acc}%) | Top={loqo_t['top_features'][:3]}"
-        )
 
     out = {
         "11A_leave_one_hand_out_and_hand3_experiment": res_11a,

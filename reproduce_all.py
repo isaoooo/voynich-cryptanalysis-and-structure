@@ -42,7 +42,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.4.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.4.1)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -64,7 +64,7 @@ def main():
         r2 = run_exp2()
 
     manifest = {
-        "version": "1.4.0",
+        "version": "1.4.1",
         "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -93,7 +93,8 @@ def main():
             "exp11_loho_unseen_hand3_acc_pct": r11["11A_leave_one_hand_out_and_hand3_experiment"]["blind_test_unseen_hand3"]["accuracy_pct"],
             "exp11_no_dy_no_qo_loqo_acc_pct": r11["11B_progressive_affix_deletion_audit"]["No_dy_And_No_qo_Words_Deleted"]["loqo_accuracy_pct"],
             "exp12_within_folio_lag2_cpt_p": r12["12A_within_folio_and_markov1_lag2_audit"]["within_folio_cpt_given_folio_and_Oi1_Ei1"]["empirical_perm_p"],
-            "exp12_open_vocab_all_gain_bits": r12["12B_open_vocabulary_oov_evaluation"]["All_Heldout_Tokens"]["bits_per_word"]["gain_PosDomino_over_Char3g_bits_per_word"],
+            "exp12_surrogate_pooled_excess_bits": r12["12A_within_folio_and_markov1_lag2_audit"]["per_folio_markov1_surrogate_corpus_check"]["surrogate_pooled_dialect_cpt"]["excess_bits"],
+            "exp12_open_vocab_all_gain_bits": r12["12B_open_word_vocabulary_oov_evaluation"]["All_Heldout_Tokens"]["bits_per_word"]["gain_PosDomino_over_Char3g_bits_per_word"],
         },
     }
     (ROOT / "results/summary_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")

@@ -42,15 +42,13 @@ def cmi_from_3d_counts(c_xyz: np.ndarray) -> float:
     n = float(c_xyz.sum())
     if n <= 0:
         return 0.0
-    # Marginals over Z
-    c_xz = c_xyz.sum(axis=1, keepdims=True)   # (Kx, 1, Kz)
-    c_yz = c_xyz.sum(axis=0, keepdims=True)   # (1, Ky, Kz)
-    c_z = c_xyz.sum(axis=(0, 1), keepdims=True)  # (1, 1, Kz)
-    nz = c_xyz > 0
-    ratio = (c_xyz[nz] * c_z.repeat(c_xyz.shape[0], 0).repeat(c_xyz.shape[1], 1)[nz]) / (
-        c_xz.repeat(c_xyz.shape[1], 1)[nz] * c_yz.repeat(c_xyz.shape[0], 0)[nz]
-    )
-    return float(np.sum((c_xyz[nz] / n) * np.log2(ratio)))
+    c_xz = c_xyz.sum(axis=1)       # (Kx, Kz)
+    c_yz = c_xyz.sum(axis=0)       # (Ky, Kz)
+    c_z = c_xyz.sum(axis=(0, 1))   # (Kz,)
+    ix, iy, iz = np.nonzero(c_xyz)
+    vals = c_xyz[ix, iy, iz]
+    ratio = (vals * c_z[iz]) / (c_xz[ix, iz] * c_yz[iy, iz])
+    return float(np.sum((vals / n) * np.log2(ratio)))
 
 
 def run_exp9():

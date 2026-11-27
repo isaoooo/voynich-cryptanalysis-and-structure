@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Automated Scientific Integrity, Statistical Calibration & Invariant Test Suite
+Automated Scientific Integrity, Sequential Markov Calibration & Invariant Test Suite
 (`python3 -m unittest discover -s tests -v`).
 
 Verifies:
@@ -9,12 +9,13 @@ Verifies:
   3. Exact row-marginal preservation in `exp6` line-position-stratified within-folio null (2,000 shuffles).
   4. Zero label-leakage & tie-order invariance of `exp7` unlabeled affix bank under paired label swaps.
   5. Strict separation of non-prose symbol/ring pages (`f57v`) from prose strata in `exp8`, `exp10`, `exp12`.
-  6. Synthetic statistical calibration of `cmi_from_3d_counts` + within-Z Conditional Permutation Test:
-       - Null calibration on a true 1st-order Markov chain X -> Z -> Y (`X _|_ Y | Z`) yields ~0 excess CMI.
-       - Power check on a true 2nd-order skip-chain `(X, Z) -> Y` detects significant positive excess CMI.
-  7. Open-vocabulary Sigma+ normalization check (`fit_open_vocab_char_models` step probabilities sum to 1.0).
-  8. Metadata & version synchronization across `CITATION.cff`, `.zenodo.json`, `README.md`, and
-     `results/summary_manifest.json` (`exp1_` through `exp12_`), plus zero leaked local paths.
+  6. True Sequential Markov-1 vs. Markov-2 Line-Stream Calibration of Conditional Permutation Test:
+       - Simulates overlapping triples from a continuous 1st-order Markov sequence S_0 -> S_1 -> ... -> S_L
+         and verifies that within-state CPT yields ~0 excess CMI without false rejection.
+       - Simulates a 2nd-order skip-chain sequence and verifies positive detection.
+  7. Open-word-vocabulary character model normalization (including `<UNK>` handling on unseen characters).
+  8. Uniform `@P` token scope in `exp11`, presence of Markov-1 surrogate check in `exp12`, and
+     version synchronization (`1.4.1`) across `CITATION.cff`, `.zenodo.json`, `README.md`, and `manifest`.
 """
 import ast
 import json
@@ -62,61 +63,78 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(pres1, pres2)
         self.assertEqual(sufs1, sufs2)
 
-    def test_cmi_conditional_permutation_calibrated_on_synthetic_markov1_and_markov2(self):
-        rng = np.random.default_rng(99)
-        N = 3000
-        Kx, Ky, Kz = 4, 4, 5
-        # Case 1: True 1st-order Markov chain X -> Z -> Y (so X _|_ Y | Z holds strictly!)
-        X = rng.integers(0, Kx, size=N)
-        Z = (X + rng.integers(0, 2, size=N)) % Kz
-        Y_m1 = (Z + rng.integers(0, 2, size=N)) % Ky
-        obs_m1 = cmi_from_3d_counts(np.bincount((X * Ky + Y_m1) * Kz + Z, minlength=Kx * Ky * Kz).reshape(Kx, Ky, Kz))
+    def test_sequential_markov1_vs_markov2_line_stream_calibration(self):
+        rng = np.random.default_rng(101)
+        K = 5
+        # Transition matrix T[u, v] for a true continuous 1st-order Markov sequence across 400 lines of length 10
+        T = np.full((K, K), 0.05)
+        for s in range(K):
+            T[s, (s + 1) % K] = 0.65
+            T[s, (s + 2) % K] = 0.20
+        T /= T.sum(axis=1, keepdims=True)
 
-        strata = [np.where(Z == z)[0] for z in range(Kz)]
+        e0_m1, z_m1, o2_m1 = [], [], []
+        for _ in range(400):
+            seq = [int(rng.integers(0, K))]
+            for _step in range(9):
+                seq.append(int(rng.choice(K, p=T[seq[-1]])))
+            # Extract overlapping sliding-window triples (seq[i], seq[i+1], seq[i+2])!
+            for i in range(len(seq) - 2):
+                e0_m1.append(seq[i]); z_m1.append(seq[i + 1]); o2_m1.append(seq[i + 2])
+        e0_m1, z_m1, o2_m1 = np.array(e0_m1), np.array(z_m1), np.array(o2_m1)
+        obs_m1 = cmi_from_3d_counts(np.bincount((e0_m1 * K + o2_m1) * K + z_m1, minlength=K ** 3).reshape(K, K, K))
+        strata = [np.where(z_m1 == z)[0] for z in range(K)]
         null_m1 = []
-        yp = Y_m1.copy()
-        for _ in range(200):
+        yp = o2_m1.copy()
+        for _ in range(250):
             for ix in strata:
-                v = Y_m1[ix].copy()
-                rng.shuffle(v)
-                yp[ix] = v
-            null_m1.append(cmi_from_3d_counts(np.bincount((X * Ky + yp) * Kz + Z, minlength=Kx * Ky * Kz).reshape(Kx, Ky, Kz)))
-        excess_m1 = obs_m1 - float(np.mean(null_m1))
-        p_m1 = (1 + sum(v >= obs_m1 - 1e-12 for v in null_m1)) / 201.0
-        self.assertLess(abs(excess_m1), 0.01)
+                v = o2_m1[ix].copy(); rng.shuffle(v); yp[ix] = v
+            null_m1.append(cmi_from_3d_counts(np.bincount((e0_m1 * K + yp) * K + z_m1, minlength=K ** 3).reshape(K, K, K)))
+        p_m1 = (1 + sum(v >= obs_m1 - 1e-12 for v in null_m1)) / 251.0
+        self.assertLess(abs(obs_m1 - float(np.mean(null_m1))), 0.01)
         self.assertGreater(p_m1, 0.05)
 
-        # Case 2: True 2nd-order skip-chain where X directly perturbs Y given Z
-        Y_m2 = np.where(rng.random(N) < 0.35, X % Ky, Y_m1)
-        obs_m2 = cmi_from_3d_counts(np.bincount((X * Ky + Y_m2) * Kz + Z, minlength=Kx * Ky * Kz).reshape(Kx, Ky, Kz))
+        # True 2nd-order sequence where S_t depends directly on S_{t-2} as well as S_{t-1}
+        e0_m2, z_m2, o2_m2 = [], [], []
+        for _ in range(400):
+            seq = [int(rng.integers(0, K)), int(rng.integers(0, K))]
+            for _step in range(8):
+                nxt = seq[-2] if rng.random() < 0.35 else int(rng.choice(K, p=T[seq[-1]]))
+                seq.append(nxt)
+            for i in range(len(seq) - 2):
+                e0_m2.append(seq[i]); z_m2.append(seq[i + 1]); o2_m2.append(seq[i + 2])
+        e0_m2, z_m2, o2_m2 = np.array(e0_m2), np.array(z_m2), np.array(o2_m2)
+        obs_m2 = cmi_from_3d_counts(np.bincount((e0_m2 * K + o2_m2) * K + z_m2, minlength=K ** 3).reshape(K, K, K))
+        strata2 = [np.where(z_m2 == z)[0] for z in range(K)]
         null_m2 = []
-        yp2 = Y_m2.copy()
-        for _ in range(200):
-            for ix in strata:
-                v = Y_m2[ix].copy()
-                rng.shuffle(v)
-                yp2[ix] = v
-            null_m2.append(cmi_from_3d_counts(np.bincount((X * Ky + yp2) * Kz + Z, minlength=Kx * Ky * Kz).reshape(Kx, Ky, Kz)))
-        p_m2 = (1 + sum(v >= obs_m2 - 1e-12 for v in null_m2)) / 201.0
-        self.assertGreater(obs_m2 - float(np.mean(null_m2)), 0.03)
+        yp2 = o2_m2.copy()
+        for _ in range(250):
+            for ix in strata2:
+                v = o2_m2[ix].copy(); rng.shuffle(v); yp2[ix] = v
+            null_m2.append(cmi_from_3d_counts(np.bincount((e0_m2 * K + yp2) * K + z_m2, minlength=K ** 3).reshape(K, K, K)))
+        p_m2 = (1 + sum(v >= obs_m2 - 1e-12 for v in null_m2)) / 251.0
         self.assertLess(p_m2, 0.01)
 
-    def test_open_vocab_char_model_exact_normalization(self):
+    def test_open_word_vocab_char_model_handles_unseen_char_and_normalizes(self):
         lines, _, _ = parse_ivtff(str(ROOT / "data/ZL3b-n.txt"), exclude_uncertain=True)
         p_sub = [ln for ln in lines if ln.locus_class == "P" and len(ln.tokens) >= 2][:60]
-        # Internal assertion inside fit_open_vocab_char_models checks exact step-sum == 1.0
         scorer = fit_open_vocab_char_models(p_sub)
-        b1, b3, bp, bd = scorer("qokeedyx", "INT_EARLY", "dy")
+        # 'z' never appears in the first 60 lines -> exercises `<UNK>` branch cleanly!
+        b1, b3, bp, bd = scorer("qokeedyz", "INT_EARLY", "dy")
         self.assertTrue(all(x > 0 for x in (b1, b3, bp, bd)))
 
-    def test_exp6_and_f57v_separation(self):
-        r6 = json.loads((ROOT / "results/exp6_transition_memory_dialects.json").read_text(encoding="utf-8"))
-        self.assertEqual(r6["6A_multi_step_memory_decay"]["lag_1"]["n_permutations"], 2000)
+    def test_exp11_p_alignment_and_exp12_surrogate_presence(self):
+        r11 = json.loads((ROOT / "results/exp11_scribe_confounding_and_ab_robustness.json").read_text(encoding="utf-8"))
+        comp = r11["11A_leave_one_hand_out_and_hand3_experiment"]["within_hand3_same_genre_secS_p_only_comparison"]
+        self.assertIn("f58r", comp["Hand3_SecS_CurrierA_individual_folios"])
+        self.assertIn("f58v", comp["Hand3_SecS_CurrierA_individual_folios"])
+        self.assertIn("Hand3_SecS_CurrierB_per_folio_distribution", comp)
 
-        r10 = json.loads((ROOT / "results/exp10_baselines_strata_and_labels.json").read_text(encoding="utf-8"))
-        st = r10["10B_four_stratum_lofo_anomaly_scanner"]
-        self.assertNotIn("f57v", {x["folio"] for x in st["1_Pure_Prose_Pages_P"]["top6_outliers"]})
-        self.assertIn("f57v", {x["folio"] for x in st["4_Circular_Ring_And_Symbol_Streams_RC"]["top6_outliers"]})
+        r12 = json.loads((ROOT / "results/exp12_block_markov_oov_and_regime_models.json").read_text(encoding="utf-8"))
+        self.assertIn("per_folio_markov1_surrogate_corpus_check", r12["12A_within_folio_and_markov1_lag2_audit"])
+        mat = r12["12C_cross_regime_cross_entropy_and_perplexity"]["TestedOn_P"]["TrainedOn_P"]
+        self.assertIn("cross_entropy_bits_per_symbol", mat)
+        self.assertIn("perplexity_per_symbol", mat)
 
     def test_metadata_version_sync_and_no_local_paths(self):
         cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")

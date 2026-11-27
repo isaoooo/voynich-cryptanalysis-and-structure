@@ -1,57 +1,70 @@
 {
   "12A_within_folio_and_markov1_lag2_audit": {
+    "pooled_dialect_folio_block_bootstrap_95ci_bits": [
+      0.15013,
+      0.21931
+    ],
     "non_overlapping_stride3_triples_cpt_given_dialect_Oi1_Ei1": {
       "n_triples": 10079,
-      "n_active_strata": 234,
-      "swappable_triples_pct": 99.5,
       "excess_bits": 0.01099,
       "z_score": 1.91,
       "empirical_perm_p": 0.03198
     },
     "within_folio_cpt_given_folio_and_Oi1": {
       "n_triples": 26470,
-      "n_active_strata": 1804,
-      "swappable_triples_pct": 99.2,
       "excess_bits": 0.00392,
       "z_score": 1.14,
       "empirical_perm_p": 0.12059
     },
     "within_folio_cpt_given_folio_and_Oi1_Ei1": {
       "n_triples": 26470,
-      "n_active_strata": 4661,
-      "swappable_triples_pct": 85.5,
       "excess_bits": 0.00013,
       "z_score": 0.05,
-      "empirical_perm_p": 0.48701
+      "empirical_perm_p": 0.48701,
+      "folio_block_bootstrap_95ci_bits": [
+        -0.00459,
+        0.00516
+      ]
     },
     "currier_split_pooled_cpt_given_Oi1_Ei1": {
       "Currier_A_Pooled": {
         "n_triples": 8034,
-        "n_active_strata": 107,
-        "swappable_triples_pct": 99.9,
         "excess_bits": 0.00653,
         "z_score": 1.06,
         "empirical_perm_p": 0.13658
       },
       "Currier_B_Pooled": {
         "n_triples": 18094,
-        "n_active_strata": 118,
-        "swappable_triples_pct": 100.0,
         "excess_bits": 0.01063,
         "z_score": 3.04,
         "empirical_perm_p": 0.002
       }
+    },
+    "per_folio_markov1_surrogate_corpus_check": {
+      "description": "Synthetic manuscript generated strictly from per-folio 1st-order P_f(w_{t+1}|w_t) (true zero 2nd-order memory)",
+      "surrogate_pooled_dialect_cpt": {
+        "n_triples": 26470,
+        "excess_bits": 0.01253,
+        "z_score": 3.86,
+        "empirical_perm_p": 0.002
+      },
+      "surrogate_within_folio_cpt": {
+        "n_triples": 26470,
+        "excess_bits": 0.00199,
+        "z_score": 0.73,
+        "empirical_perm_p": 0.22754
+      }
     }
   },
-  "12B_open_vocabulary_oov_evaluation": {
+  "12B_open_word_vocabulary_oov_evaluation": {
     "All_Heldout_Tokens": {
       "n_tokens": 2392,
       "share_pct": 100.0,
       "bits_per_word": {
         "Open_Char1g": 23.5077,
-        "Open_Char3g": 11.1994,
-        "Open_Char3g_Plus_Pos": 10.9829,
-        "Open_Char3g_Pos_Plus_Domino": 10.8051,
+        "Open_Char3g": 11.1995,
+        "Open_Char3g_Plus_Pos": 10.983,
+        "Open_Char3g_Pos_Plus_Domino": 10.8052,
         "gain_PosDomino_over_Char3g_bits_per_word": 0.3943
       },
       "bits_per_char_incl_eos": {
@@ -63,7 +76,7 @@
       "n_tokens": 2060,
       "share_pct": 86.1,
       "bits_per_word": {
-        "Open_Char1g": 22.3352,
+        "Open_Char1g": 22.3351,
         "Open_Char3g": 9.752,
         "Open_Char3g_Plus_Pos": 9.4963,
         "Open_Char3g_Pos_Plus_Domino": 9.2987,
@@ -78,10 +91,10 @@
       "n_tokens": 326,
       "share_pct": 13.6,
       "bits_per_word": {
-        "Open_Char1g": 31.0497,
-        "Open_Char3g": 20.113,
-        "Open_Char3g_Plus_Pos": 20.0589,
-        "Open_Char3g_Pos_Plus_Domino": 19.9996,
+        "Open_Char1g": 31.05,
+        "Open_Char3g": 20.1134,
+        "Open_Char3g_Plus_Pos": 20.0593,
+        "Open_Char3g_Pos_Plus_Domino": 20.0,
         "gain_PosDomino_over_Char3g_bits_per_word": 0.1134
       },
       "bits_per_char_incl_eos": {
@@ -89,37 +102,64 @@
         "Open_Char3g_Pos_Plus_Domino": 2.5429
       }
     },
-    "OOV_Novel_Structure": {
+    "OOV_Novel_Structure_SmallN": {
       "n_tokens": 6,
       "share_pct": 0.3,
       "bits_per_word": {
-        "Open_Char1g": 16.307,
-        "Open_Char3g": 23.8238,
-        "Open_Char3g_Plus_Pos": 28.2639,
-        "Open_Char3g_Pos_Plus_Domino": 28.45,
+        "Open_Char1g": 16.3124,
+        "Open_Char3g": 23.829,
+        "Open_Char3g_Plus_Pos": 28.2691,
+        "Open_Char3g_Pos_Plus_Domino": 28.4552,
         "gain_PosDomino_over_Char3g_bits_per_word": -4.6263
       },
       "bits_per_char_incl_eos": {
-        "Open_Char3g": 6.2149,
-        "Open_Char3g_Pos_Plus_Domino": 7.4217
+        "Open_Char3g": 6.2163,
+        "Open_Char3g_Pos_Plus_Domino": 7.4231
       }
     }
   },
-  "12C_cross_regime_perplexity_matrix": {
+  "12C_cross_regime_cross_entropy_and_perplexity": {
     "TestedOn_P": {
-      "TrainedOn_P": 1.9772,
-      "TrainedOn_L": 2.3938,
-      "TrainedOn_RC": 2.2187
+      "TrainedOn_P": {
+        "cross_entropy_bits_per_symbol": 1.9772,
+        "perplexity_per_symbol": 3.9373
+      },
+      "TrainedOn_L": {
+        "cross_entropy_bits_per_symbol": 2.3938,
+        "perplexity_per_symbol": 5.2554
+      },
+      "TrainedOn_RC": {
+        "cross_entropy_bits_per_symbol": 2.2187,
+        "perplexity_per_symbol": 4.6547
+      }
     },
     "TestedOn_L": {
-      "TrainedOn_P": 2.5749,
-      "TrainedOn_L": 2.3704,
-      "TrainedOn_RC": 2.5148
+      "TrainedOn_P": {
+        "cross_entropy_bits_per_symbol": 2.5749,
+        "perplexity_per_symbol": 5.9583
+      },
+      "TrainedOn_L": {
+        "cross_entropy_bits_per_symbol": 2.3704,
+        "perplexity_per_symbol": 5.1708
+      },
+      "TrainedOn_RC": {
+        "cross_entropy_bits_per_symbol": 2.5147,
+        "perplexity_per_symbol": 5.715
+      }
     },
     "TestedOn_RC": {
-      "TrainedOn_P": 2.2533,
-      "TrainedOn_L": 2.3277,
-      "TrainedOn_RC": 2.1553
+      "TrainedOn_P": {
+        "cross_entropy_bits_per_symbol": 2.2533,
+        "perplexity_per_symbol": 4.7678
+      },
+      "TrainedOn_L": {
+        "cross_entropy_bits_per_symbol": 2.3277,
+        "perplexity_per_symbol": 5.02
+      },
+      "TrainedOn_RC": {
+        "cross_entropy_bits_per_symbol": 2.1553,
+        "perplexity_per_symbol": 4.4546
+      }
     }
   },
   "12C_regime_specific_lofo_outliers": {
@@ -131,7 +171,8 @@
           "section": "H",
           "language": "A",
           "n_words": 56,
-          "own_regime_bpc": 2.3966,
+          "own_regime_bits_per_symbol": 2.3966,
+          "own_regime_perplexity": 5.266,
           "own_regime_z": 2.89
         },
         {
@@ -139,7 +180,8 @@
           "section": "H",
           "language": "A",
           "n_words": 61,
-          "own_regime_bpc": 2.3669,
+          "own_regime_bits_per_symbol": 2.3669,
+          "own_regime_perplexity": 5.158,
           "own_regime_z": 2.7
         },
         {
@@ -147,7 +189,8 @@
           "section": "H",
           "language": "A",
           "n_words": 91,
-          "own_regime_bpc": 2.3564,
+          "own_regime_bits_per_symbol": 2.3564,
+          "own_regime_perplexity": 5.121,
           "own_regime_z": 2.64
         },
         {
@@ -155,7 +198,8 @@
           "section": "H",
           "language": "A",
           "n_words": 84,
-          "own_regime_bpc": 2.337,
+          "own_regime_bits_per_symbol": 2.337,
+          "own_regime_perplexity": 5.053,
           "own_regime_z": 2.51
         },
         {
@@ -163,7 +207,8 @@
           "section": "H",
           "language": "A",
           "n_words": 77,
-          "own_regime_bpc": 2.3351,
+          "own_regime_bits_per_symbol": 2.3351,
+          "own_regime_perplexity": 5.046,
           "own_regime_z": 2.5
         },
         {
@@ -171,7 +216,8 @@
           "section": "H",
           "language": "B",
           "n_words": 114,
-          "own_regime_bpc": 2.1719,
+          "own_regime_bits_per_symbol": 2.1719,
+          "own_regime_perplexity": 4.506,
           "own_regime_z": 2.48
         }
       ]
@@ -184,7 +230,8 @@
           "section": "H",
           "language": "A",
           "n_words": 20,
-          "own_regime_bpc": 4.0876,
+          "own_regime_bits_per_symbol": 4.0875,
+          "own_regime_perplexity": 17.001,
           "own_regime_z": 4.45
         },
         {
@@ -192,7 +239,8 @@
           "section": "T",
           "language": "B",
           "n_words": 51,
-          "own_regime_bpc": 3.4557,
+          "own_regime_bits_per_symbol": 3.4557,
+          "own_regime_perplexity": 10.971,
           "own_regime_z": 2.81
         },
         {
@@ -200,7 +248,8 @@
           "section": "P",
           "language": "A",
           "n_words": 19,
-          "own_regime_bpc": 2.7645,
+          "own_regime_bits_per_symbol": 2.7645,
+          "own_regime_perplexity": 6.795,
           "own_regime_z": 1.02
         },
         {
@@ -208,7 +257,8 @@
           "section": "A",
           "language": "?",
           "n_words": 16,
-          "own_regime_bpc": 2.6741,
+          "own_regime_bits_per_symbol": 2.6741,
+          "own_regime_perplexity": 6.382,
           "own_regime_z": 0.79
         },
         {
@@ -216,7 +266,8 @@
           "section": "A",
           "language": "?",
           "n_words": 16,
-          "own_regime_bpc": 2.5966,
+          "own_regime_bits_per_symbol": 2.5965,
+          "own_regime_perplexity": 6.048,
           "own_regime_z": 0.59
         },
         {
@@ -224,7 +275,8 @@
           "section": "A",
           "language": "?",
           "n_words": 64,
-          "own_regime_bpc": 2.5539,
+          "own_regime_bits_per_symbol": 2.5539,
+          "own_regime_perplexity": 5.872,
           "own_regime_z": 0.48
         }
       ]
@@ -237,7 +289,8 @@
           "section": "C",
           "language": "?",
           "n_words": 173,
-          "own_regime_bpc": 3.8948,
+          "own_regime_bits_per_symbol": 3.8948,
+          "own_regime_perplexity": 14.875,
           "own_regime_z": 4.21
         },
         {
@@ -245,7 +298,8 @@
           "section": "C",
           "language": "?",
           "n_words": 18,
-          "own_regime_bpc": 2.9287,
+          "own_regime_bits_per_symbol": 2.9287,
+          "own_regime_perplexity": 7.614,
           "own_regime_z": 1.87
         },
         {
@@ -253,7 +307,8 @@
           "section": "A",
           "language": "?",
           "n_words": 19,
-          "own_regime_bpc": 2.6832,
+          "own_regime_bits_per_symbol": 2.6832,
+          "own_regime_perplexity": 6.423,
           "own_regime_z": 1.28
         },
         {
@@ -261,7 +316,8 @@
           "section": "C",
           "language": "B",
           "n_words": 139,
-          "own_regime_bpc": 2.2174,
+          "own_regime_bits_per_symbol": 2.2174,
+          "own_regime_perplexity": 4.651,
           "own_regime_z": 0.15
         },
         {
@@ -269,7 +325,8 @@
           "section": "C",
           "language": "?",
           "n_words": 110,
-          "own_regime_bpc": 2.1883,
+          "own_regime_bits_per_symbol": 2.1883,
+          "own_regime_perplexity": 4.558,
           "own_regime_z": 0.08
         },
         {
@@ -277,7 +334,8 @@
           "section": "Z",
           "language": "?",
           "n_words": 72,
-          "own_regime_bpc": 2.1726,
+          "own_regime_bits_per_symbol": 2.1726,
+          "own_regime_perplexity": 4.508,
           "own_regime_z": 0.04
         }
       ]

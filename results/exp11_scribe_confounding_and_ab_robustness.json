@@ -1,5 +1,7 @@
 {
   "11A_leave_one_hand_out_and_hand3_experiment": {
+    "token_scope": "Strictly `@P` paragraph tokens across all metrics",
+    "paleographic_caveat": "`$H` labels reflect Currier/D'Imperio scholarly hand attributions; Hand-3 Currier-A comprises n=2 folios (f58r, f58v).",
     "n_train_hand1_hand2_folios": 158,
     "blind_test_unseen_hand3": {
       "total_folios": 30,
@@ -12,13 +14,13 @@
           "f58r",
           "A",
           "A",
-          15.19
+          13.79
         ],
         [
           "f58v",
           "A",
           "A",
-          15.33
+          13.6
         ]
       ]
     },
@@ -27,17 +29,93 @@
       "correct": 7,
       "accuracy_pct": 100.0
     },
-    "within_hand3_same_genre_secS_natural_experiment": {
-      "Hand3_SecS_CurrierA_f58r_f58v": {
-        "n_words": 750,
+    "within_hand3_same_genre_secS_p_only_comparison": {
+      "Hand3_SecS_CurrierA_individual_folios": {
+        "f58r": {
+          "n_p_words": 377,
+          "edy_pct": 0.53,
+          "qo_pct": 7.43,
+          "ol_or_al_ar_pct": 43.24,
+          "r_to_a_pct": 34.52,
+          "l_to_a_pct": 6.49
+        },
+        "f58v": {
+          "n_p_words": 373,
+          "edy_pct": 1.07,
+          "qo_pct": 19.03,
+          "ol_or_al_ar_pct": 39.68,
+          "r_to_a_pct": 26.97,
+          "l_to_a_pct": 9.46
+        }
+      },
+      "Hand3_SecS_CurrierA_pooled": {
+        "n_p_words": 750,
         "edy_pct": 0.8,
         "qo_pct": 13.2,
         "ol_or_al_ar_pct": 41.47,
         "r_to_a_pct": 30.64,
         "l_to_a_pct": 7.95
       },
-      "Hand3_SecS_CurrierB_Quire20": {
-        "n_words": 10376,
+      "Hand3_SecS_CurrierB_n_folios": 22,
+      "Hand3_SecS_CurrierB_per_folio_distribution": {
+        "edy_pct": {
+          "median": 14.05,
+          "iqr_25_75": [
+            10.45,
+            16.96
+          ],
+          "min_max": [
+            7.52,
+            29.01
+          ]
+        },
+        "qo_pct": {
+          "median": 16.27,
+          "iqr_25_75": [
+            14.73,
+            19.21
+          ],
+          "min_max": [
+            7.77,
+            22.52
+          ]
+        },
+        "ol_or_al_ar_pct": {
+          "median": 22.98,
+          "iqr_25_75": [
+            20.87,
+            25.48
+          ],
+          "min_max": [
+            17.43,
+            30.86
+          ]
+        },
+        "r_to_a_pct": {
+          "median": 30.63,
+          "iqr_25_75": [
+            19.56,
+            34.73
+          ],
+          "min_max": [
+            15.38,
+            42.62
+          ]
+        },
+        "l_to_a_pct": {
+          "median": 4.62,
+          "iqr_25_75": [
+            2.85,
+            6.85
+          ],
+          "min_max": [
+            1.32,
+            12.5
+          ]
+        }
+      },
+      "Hand3_SecS_CurrierB_pooled": {
+        "n_p_words": 10376,
         "edy_pct": 14.53,
         "qo_pct": 16.56,
         "ol_or_al_ar_pct": 23.39,
@@ -64,7 +142,7 @@
       "n_folios": 196,
       "loqo_accuracy_pct": 88.3,
       "loqo_balanced_accuracy_pct": 87.7,
-      "loho_hand3_accuracy_pct": 93.3,
+      "loho_hand3_accuracy_pct": 90.0,
       "loho_hand3_currierA_f58_hits": "0/2",
       "top_surviving_features": [
         "-hdy (14/14)",
@@ -75,9 +153,9 @@
     },
     "No_dy_And_No_qo_Words_Deleted": {
       "n_folios": 196,
-      "loqo_accuracy_pct": 85.7,
-      "loqo_balanced_accuracy_pct": 85.5,
-      "loho_hand3_accuracy_pct": 86.7,
+      "loqo_accuracy_pct": 86.2,
+      "loqo_balanced_accuracy_pct": 85.9,
+      "loho_hand3_accuracy_pct": 90.0,
       "loho_hand3_currierA_f58_hits": "0/2",
       "top_surviving_features": [
         "-hol (14/14)",
@@ -88,31 +166,31 @@
     },
     "No_dy_No_qo_No_ol_No_or_Deleted": {
       "n_folios": 196,
-      "loqo_accuracy_pct": 82.1,
-      "loqo_balanced_accuracy_pct": 80.4,
+      "loqo_accuracy_pct": 83.2,
+      "loqo_balanced_accuracy_pct": 81.9,
       "loho_hand3_accuracy_pct": 90.0,
       "loho_hand3_currierA_f58_hits": "0/2",
       "top_surviving_features": [
         "-r (14/14)",
         "a- (14/14)",
-        "ai- (14/14)",
-        "-ar (13/14)"
+        "-ar (13/14)",
+        "l- (12/14)"
       ]
     }
   },
   "11B_within_currier_b_scribe_classification": {
     "All_CurrierB_Hand2_vs_Hand3_LOQO": {
-      "correct": 23,
+      "correct": 30,
       "total": 74,
-      "loqo_accuracy_pct": 31.1,
-      "loqo_balanced_accuracy_pct": 29.2,
+      "loqo_accuracy_pct": 40.5,
+      "loqo_balanced_accuracy_pct": 38.9,
       "top_features": [
         "d- (7/8)",
         "da- (7/8)",
         "lk- (7/8)",
+        "ot- (7/8)",
         "-in (6/8)",
-        "-n (6/8)",
-        "ota- (5/8)"
+        "-n (5/8)"
       ]
     },
     "HerbalOnly_CurrierB_Hand2_vs_Hand3_LOQO": {
