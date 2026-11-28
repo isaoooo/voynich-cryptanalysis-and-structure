@@ -58,7 +58,7 @@ def synthesize_chain_vs_slot_controls(seed=3901):
     ]
     roots_by_cls = []
     probs_by_cls = []
-    # Give classes متفاوت Zipf slopes / sizes for `Chain` so fan-in != fan-out!
+    # Give classes distinct Zipf slopes / sizes for `Chain` so fan-in != fan-out!
     cls_sizes = [25, 60, 110, 160, 220]
     alph = "eoaickthlsrnqd"
     for c in range(5):

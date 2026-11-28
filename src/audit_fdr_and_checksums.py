@@ -86,6 +86,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r38 = load("exp38_domino_free_ab_transfer.json")
     r39 = load("exp39_slot_vs_chain_templates.json")
     r40 = load("exp40_line_brackets_and_trigrams.json")
+    r42 = load("exp42_loqo_blind_prediction.json")
+    r44 = load("exp44_narrow_spaces_and_seams.json")
+    r45 = load("exp45_page_continuity_and_leaderboard.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -137,6 +140,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp40A_long_range_w0_wlast_root_class_bracket_perm", "null_result", float(r40["40A_long_range_line_bracket_coupling"]["root_class_w0_to_root_class_wlast"]["perm_p"])),
         ("exp40B_raw_supra_domino_trigram_idioms_perm", "positive_claim", float(r40["40B_supra_domino_trigram_idioms"]["Voynich_MS408_Raw_Surface"]["perm_p"])),
         ("exp40B_peeled_trigram_line_wrap_avoidance_fisher", "positive_claim", float(r40["40B_supra_domino_trigram_idioms"]["peeled_trigram_line_wrap_avoidance"]["fisher_p"])),
+        ("exp42A_zl_loqo_blind_slot_ll_gain_wilcoxon", "positive_claim", float(r42["42A_and_42D_four_transcriber_loqo_slot_prediction"]["ZL_Zandbergen_EVA"]["wilcoxon_p_ll_gain_gt_0"])),
+        ("exp42A_fg_friedman_loqo_slot_ll_gain_wilcoxon", "positive_claim", float(r42["42A_and_42D_four_transcriber_loqo_slot_prediction"]["FG_Friedman_FSG"]["wilcoxon_p_ll_gain_gt_0"])),
+        ("exp42C_loqo_unseen_quire_idiom_wrap_avoidance_fisher", "positive_claim", float(r42["42C_loqo_unseen_quire_idiom_generalization"]["fisher_p"])),
+        ("exp44A_narrow_comma_length_matched_fusion_fisher", "positive_claim", float(r44["44A_morpheme_seam_fusion_test"]["length_matched_5_to_7_chars"]["fisher_p"])),
+        ("exp44A_narrow_comma_left_proclitic_fisher", "positive_claim", float(r44["44A_morpheme_seam_fusion_test"]["left_proclitic_enrichment"]["fisher_p"])),
+        ("exp44B_narrow_comma_horizontal_zone_chi2", "positive_claim", float(r44["44B_three_column_horizontal_zone_profile"]["chi2_p"])),
+        ("exp45A_same_leaf_recto_verso_page_turn_lev1_perm", "null_result", float(r45["45A_cross_page_boundary_continuity"]["SameLeaf_Recto_to_Verso"]["lev1_perm_p"])),
+        ("exp45A_catalog_herbal_page_turn_lev1_perm", "null_result", float(r45["45A_cross_page_boundary_continuity"]["Catalog_Herbal_Pages"]["lev1_perm_p"])),
+        ("exp45A_continuous_balneo_recipes_page_turn_lev1_perm", "positive_claim", float(r45["45A_cross_page_boundary_continuity"]["Continuous_Balneo_and_Recipes"]["lev1_perm_p"])),
     ]
 
     raw_ps = [t[2] for t in tests]

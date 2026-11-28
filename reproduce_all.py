@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v2.3.0)
-Executes all forty-one verification experiments + FDR/SHA-256 audit from scratch using only
-relative paths, writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
+Master Reproducibility Runner (v2.4.0)
+Executes all forty-five verification experiments + FDR/SHA-256 audit + 14-gate `BENCHMARK.md` from scratch
+using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~8–11 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~9–13 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
 """
 import argparse
 import json
@@ -56,6 +56,10 @@ from exp38_domino_free_ab_equivalence_and_transfer import run_exp38
 from exp39_slot_record_vs_chain_and_line_templates import run_exp39
 from exp40_line_bracket_coupling_and_trigram_idioms import run_exp40
 from exp41_thirteen_gate_manual_model_showdown import run_exp41
+from exp42_blind_leave_quire_out_slot_prediction import run_exp42
+from exp43_de_novo_14gate_and_arrow_resolution import run_exp43
+from exp44_uncertain_spaces_and_morpheme_seams import run_exp44
+from exp45_cross_page_continuity_and_leaderboard import run_exp45
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -73,7 +77,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v2.3.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v2.4.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -114,6 +118,10 @@ def main():
     r39 = run_exp39()
     r40 = run_exp40()
     r41 = run_exp41()
+    r42 = run_exp42()
+    r43 = run_exp43()
+    r44 = run_exp44()
+    r45 = run_exp45()
 
     if args.fast_structural_only:
         r1 = json.loads((ROOT / "results/exp1_official_naibbe.json").read_text(encoding="utf-8"))["results"]
@@ -127,7 +135,7 @@ def main():
     fdr_audit = run_fdr_and_integrity_audit()
 
     manifest = {
-        "version": "2.3.0",
+        "version": "2.4.0",
         "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -205,6 +213,12 @@ def main():
             "exp40_w0_wlast_bracket_perm_p": r40["40A_long_range_line_bracket_coupling"]["onset_w0_to_ending_wlast"]["perm_p"],
             "exp40_trigram_wrap_avoidance_fisher_p": r40["40B_supra_domino_trigram_idioms"]["peeled_trigram_line_wrap_avoidance"]["fisher_p"],
             "exp41_workshop_15c_gates_of_13": r41["thirteen_gate_scorecards"]["Gen_SlotTemplate_Manual_Workshop_15c"]["n_gates_passed"],
+            "exp42_zl_loqo_template_r": r42["42A_and_42D_four_transcriber_loqo_slot_prediction"]["ZL_Zandbergen_EVA"]["mean_predicted_vs_obs_template_r"],
+            "exp42_loqo_pf_gallows_auroc": r42["42B_loqo_boundary_marker_prediction"]["initial_pf_gallows_auroc"],
+            "exp43_denovo_workshop_gates_of_14": r43["43C_fourteen_gate_comparison"]["Gen_DeNovo_15c_SlotMorpheme_Workshop"]["n_gates_passed_14"],
+            "exp43_denovo_arrow_z": r43["43A_arrow_of_time_residual_resolution"]["exp43_PrefixLayerDomino_DeNovo_arrow_z"],
+            "exp44_comma_fuses_ge5_pct": r44["44A_morpheme_seam_fusion_test"]["comma_fuses_to_clear_ge5_pct"],
+            "exp45_continuous_page_turn_lev1_p": r45["45A_cross_page_boundary_continuity"]["Continuous_Balneo_and_Recipes"]["lev1_perm_p"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

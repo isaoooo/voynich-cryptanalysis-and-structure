@@ -1,0 +1,117 @@
+{
+  "43A_arrow_of_time_residual_resolution": {
+    "Voynich_MS408_Real_arrow_z": 0.12,
+    "exp41_WholeWordDomino_BorrowedVocab_arrow_z": 6.23,
+    "exp43_PrefixLayerDomino_DeNovo_arrow_z": -1.23,
+    "mechanistic_explanation": "Filtering whole words left-to-right by initial letter (exp41) couples adjacent roots asymmetrically (Arrow z = +6.23). Separating doubly-stochastic detachable surface domino prefixes from thematic-grade slot-selected root+suffix stems (exp43) preserves strong surface domino MI while restoring root-level time symmetry (Arrow z = -1.23, matching MS 408's z = +0.12)."
+  },
+  "43B_denovo_root_suffix_paradigm_audit": {
+    "n_tokens": 34560,
+    "n_input_stem_types": 10086,
+    "n_discovered_productive_suffixes": 73,
+    "top10_productive_suffixes": [
+      "eor",
+      "ein",
+      "eol",
+      "ey",
+      "oin",
+      "ody",
+      "ady",
+      "iin",
+      "edy",
+      "eal"
+    ],
+    "n_final_unique_roots": 6769,
+    "root_compression_pct": 32.89,
+    "top40x12_submatrix_tokens": 8464,
+    "top40x12_fill_density_pct": 25.62,
+    "mean_distinct_suffixes_per_top40_root": 3.08,
+    "obs_root_suffix_mi_bits": 1.6751,
+    "excess_root_suffix_mi_bits": 1.6466,
+    "suffix_entropy_bits": 3.2911,
+    "normalized_paradigm_selectivity_U": 0.5003,
+    "perm_p": 0.001
+  },
+  "43C_fourteen_gate_comparison": {
+    "Voynich_MS408_Real": {
+      "n_gates_passed": 13,
+      "n_gates_total": 13,
+      "nine_gate_subtotal": 9,
+      "metrics": {
+        "C1_char_h2_bits": 2.167,
+        "C2_within_line_domino_mi_bits": 0.1038,
+        "C3_line_wrap_retention_ratio": 0.077,
+        "C4_self_valence_redup_r": 0.46,
+        "C5_oov_pos_domino_gain_bits": 0.159,
+        "C6_cross_line_lev1_z": 10.37,
+        "C7_block100_fano_burstiness": 1.0999,
+        "C8_para_start_hapax_diff_pct": 36.54,
+        "C9_conjoint_bifolio_cos_gap": 0.1498,
+        "C10_ppmi_clustering_ratio": 0.998,
+        "C11_ppmi_spectral_rank_ratio": 0.0592,
+        "C12_interior_pos_slot_syntax_z": 16.43,
+        "C13_supra_domino_idiom_z": 9.11,
+        "diagnostic_renyi2_arrow_z": 0.12,
+        "C14_renyi2_arrow_abs_z": 0.12
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true,
+        "C10_no_clique_le_150x": true,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": true,
+        "C13_supra_domino_idiom_z_ge_30": true,
+        "C14_time_symmetric_arrow_le_20": true
+      },
+      "n_gates_passed_14": 14,
+      "n_gates_total_14": 14
+    },
+    "Gen_DeNovo_15c_SlotMorpheme_Workshop": {
+      "n_gates_passed": 13,
+      "n_gates_total": 13,
+      "nine_gate_subtotal": 9,
+      "metrics": {
+        "C1_char_h2_bits": 2.211,
+        "C2_within_line_domino_mi_bits": 0.1981,
+        "C3_line_wrap_retention_ratio": 0.0,
+        "C4_self_valence_redup_r": 0.676,
+        "C5_oov_pos_domino_gain_bits": 0.382,
+        "C6_cross_line_lev1_z": 7.04,
+        "C7_block100_fano_burstiness": 1.197,
+        "C8_para_start_hapax_diff_pct": 24.49,
+        "C9_conjoint_bifolio_cos_gap": 0.141,
+        "C10_ppmi_clustering_ratio": 1.064,
+        "C11_ppmi_spectral_rank_ratio": 0.0689,
+        "C12_interior_pos_slot_syntax_z": 274.21,
+        "C13_supra_domino_idiom_z": 21.94,
+        "diagnostic_renyi2_arrow_z": -1.23,
+        "C14_renyi2_arrow_abs_z": 1.23
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true,
+        "C10_no_clique_le_150x": true,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": true,
+        "C13_supra_domino_idiom_z_ge_30": true,
+        "C14_time_symmetric_arrow_le_20": true
+      },
+      "n_gates_passed_14": 14,
+      "n_gates_total_14": 14
+    }
+  }
+}

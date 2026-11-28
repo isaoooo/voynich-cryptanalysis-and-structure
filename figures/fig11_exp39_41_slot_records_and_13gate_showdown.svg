@@ -52,23 +52,23 @@
   <text x="632.0" y="142" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:600">Voynich MS 408 (Target)</text>
   <rect x="640.0" y="132" width="158.6" height="13" rx="3" fill="#dc2626"/>
   <text x="804.6" y="142" class="val" style="font-size:10px;fill:#dc2626">13 / 13</text>
-  <text x="640.0" y="156" class="axis" style="font-size:8.6px">C10=1.00x | C11=0.059 | C12=+16.0 | C13=+9.1</text>
+  <text x="640.0" y="156" class="axis" style="font-size:8.6px">C10=1.00x | C11=0.059 | C12=+16.4 | C13=+9.1</text>
   <text x="632.0" y="196" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:600">15c Slot-Template Workshop*</text>
   <rect x="640.0" y="186" width="158.6" height="13" rx="3" fill="#059669"/>
   <text x="804.6" y="196" class="val" style="font-size:10px;fill:#059669">13 / 13</text>
-  <text x="640.0" y="210" class="axis" style="font-size:8.6px">C10=1.04x | C11=0.086 | C12=+5.1 | C13=+5.4</text>
+  <text x="640.0" y="210" class="axis" style="font-size:8.6px">C10=1.05x | C11=0.086 | C12=+5.5 | C13=+5.2</text>
   <text x="632.0" y="250" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:600">Section-Reg Self-Cit (exp37)</text>
   <rect x="640.0" y="240" width="122.0" height="13" rx="3" fill="#2563eb"/>
   <text x="768.0" y="250" class="val" style="font-size:10px;fill:#2563eb">10 / 13</text>
-  <text x="640.0" y="264" class="axis" style="font-size:8.6px">C10=1.10x | C11=0.073 | C12=+0.7 | C13=+0.2</text>
+  <text x="640.0" y="264" class="axis" style="font-size:8.6px">C10=1.07x | C11=0.073 | C12=+0.7 | C13=+0.3</text>
   <text x="632.0" y="304" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:600">Dirichlet Automaton (exp21)</text>
   <rect x="640.0" y="294" width="122.0" height="13" rx="3" fill="#d97706"/>
   <text x="768.0" y="304" class="val" style="font-size:10px;fill:#d97706">10 / 13</text>
-  <text x="640.0" y="318" class="axis" style="font-size:8.6px">C10=5.11x | C11=0.068 | C12=-0.7 | C13=+3.0</text>
+  <text x="640.0" y="318" class="axis" style="font-size:8.6px">C10=5.10x | C11=0.068 | C12=-0.7 | C13=+2.9</text>
   <text x="632.0" y="358" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:600">Memoryless Domino FST</text>
   <rect x="640.0" y="348" width="85.4" height="13" rx="3" fill="#64748b"/>
   <text x="731.4" y="358" class="val" style="font-size:10px;fill:#64748b">7 / 13</text>
-  <text x="640.0" y="372" class="axis" style="font-size:8.6px">C10=0.96x | C11=0.043 | C12=-1.1 | C13=-0.7</text>
+  <text x="640.0" y="372" class="axis" style="font-size:8.6px">C10=0.95x | C11=0.043 | C12=-1.1 | C13=-0.7</text>
   <rect x="480" y="408" width="402" height="46" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-dasharray="3,2"/>
   <text x="490" y="425" class="axis" style="font-size:8.9px;fill:#334155">*Sufficiency Reference: 4 section 3-column Vorlagen + 32 phrases + 3-line glance-back</text>
   <text x="490" y="441" class="axis" style="font-size:8.9px;fill:#334155">passes 13/13 gates without computer assistance (neither proving nor excluding codebook content).</text>

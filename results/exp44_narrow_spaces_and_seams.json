@@ -1,0 +1,150 @@
+{
+  "44A_morpheme_seam_fusion_test": {
+    "n_narrow_comma_gaps": 2433,
+    "n_clear_dot_spaces": 28159,
+    "comma_fuses_to_clear_ge2_pct": 32.96,
+    "dot_fuses_to_clear_ge2_pct": 3.63,
+    "comma_fuses_to_clear_ge5_pct": 23.06,
+    "dot_fuses_to_clear_ge5_pct": 2.0,
+    "fisher_p_fuses_ge5": 0.0,
+    "length_matched_5_to_7_chars": {
+      "n_comma": 1223,
+      "n_dot": 3785,
+      "comma_fuses_ge5_pct": 30.58,
+      "dot_fuses_ge5_pct": 9.46,
+      "fisher_p": 3.005894484018509e-65
+    },
+    "left_proclitic_enrichment": {
+      "comma_left_proclitic_pct": 35.68,
+      "dot_left_proclitic_pct": 5.45,
+      "fisher_p": 0.0
+    },
+    "top12_physical_morpheme_seams": [
+      {
+        "narrow_gap_pair": "s,aiin",
+        "fused_word": "saiin",
+        "narrow_gap_count": 27,
+        "clear_fused_word_freq": 118
+      },
+      {
+        "narrow_gap_pair": "or,aiin",
+        "fused_word": "oraiin",
+        "narrow_gap_count": 26,
+        "clear_fused_word_freq": 31
+      },
+      {
+        "narrow_gap_pair": "o,l",
+        "fused_word": "ol",
+        "narrow_gap_count": 15,
+        "clear_fused_word_freq": 358
+      },
+      {
+        "narrow_gap_pair": "r,aiin",
+        "fused_word": "raiin",
+        "narrow_gap_count": 10,
+        "clear_fused_word_freq": 54
+      },
+      {
+        "narrow_gap_pair": "ar,aiin",
+        "fused_word": "araiin",
+        "narrow_gap_count": 9,
+        "clear_fused_word_freq": 7
+      },
+      {
+        "narrow_gap_pair": "s,ar",
+        "fused_word": "sar",
+        "narrow_gap_count": 8,
+        "clear_fused_word_freq": 55
+      },
+      {
+        "narrow_gap_pair": "or,ain",
+        "fused_word": "orain",
+        "narrow_gap_count": 8,
+        "clear_fused_word_freq": 15
+      },
+      {
+        "narrow_gap_pair": "ol,shedy",
+        "fused_word": "olshedy",
+        "narrow_gap_count": 8,
+        "clear_fused_word_freq": 21
+      },
+      {
+        "narrow_gap_pair": "ol,aiin",
+        "fused_word": "olaiin",
+        "narrow_gap_count": 7,
+        "clear_fused_word_freq": 40
+      },
+      {
+        "narrow_gap_pair": "y,cheey",
+        "fused_word": "ycheey",
+        "narrow_gap_count": 7,
+        "clear_fused_word_freq": 19
+      },
+      {
+        "narrow_gap_pair": "ol,chedy",
+        "fused_word": "olchedy",
+        "narrow_gap_count": 6,
+        "clear_fused_word_freq": 34
+      },
+      {
+        "narrow_gap_pair": "r,ain",
+        "fused_word": "rain",
+        "narrow_gap_count": 6,
+        "clear_fused_word_freq": 18
+      }
+    ]
+  },
+  "44B_three_column_horizontal_zone_profile": {
+    "Early_Col1": {
+      "n_comma": 854,
+      "n_dot": 10709,
+      "comma_pct": 7.386
+    },
+    "Mid_Col2": {
+      "n_comma": 677,
+      "n_dot": 9539,
+      "comma_pct": 6.627
+    },
+    "Late_Col3": {
+      "n_comma": 902,
+      "n_dot": 7911,
+      "comma_pct": 10.235
+    },
+    "chi2": 92.31,
+    "chi2_p": 9.007893660750428e-21
+  },
+  "44C_five_scribe_narrow_gap_profile": {
+    "Scribe_1": {
+      "n_comma": 734,
+      "n_dot": 8215,
+      "comma_pct": 8.2,
+      "pct_comma_fusing_to_ge5": 21.12
+    },
+    "Scribe_2": {
+      "n_comma": 733,
+      "n_dot": 8823,
+      "comma_pct": 7.67,
+      "pct_comma_fusing_to_ge5": 27.01
+    },
+    "Scribe_3": {
+      "n_comma": 861,
+      "n_dot": 9622,
+      "comma_pct": 8.21,
+      "pct_comma_fusing_to_ge5": 21.6
+    },
+    "Scribe_4": {
+      "n_comma": 17,
+      "n_dot": 395,
+      "comma_pct": 4.13,
+      "pct_comma_fusing_to_ge5": 17.65
+    },
+    "Scribe_5": {
+      "n_comma": 59,
+      "n_dot": 719,
+      "comma_pct": 7.58,
+      "pct_comma_fusing_to_ge5": 16.95
+    },
+    "chi2": 11.13,
+    "chi2_p": 0.02511142805651602
+  }
+}

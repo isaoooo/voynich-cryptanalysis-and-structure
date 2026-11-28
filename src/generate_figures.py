@@ -1394,6 +1394,137 @@ def build_fig11_exp39_41(r39: dict, r40: dict, r41: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig12_exp42_45(r42: dict, r43: dict, r44: dict, r45: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 12: 4-Transcriber LOQO Blind Slot Prediction (exp42), De Novo 14-Gate & Arrow Resolution (exp43), Physical Morpheme-Seam Gaps (exp44), and Page-Turn Continuity & Leaderboard (exp45)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 12 — LOQO Blind Prediction (exp42), De Novo 14-Gate Workshop (exp43), Seam Gaps (exp44) &amp; Pages (exp45)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Out-of-quire generalization across 4 transcriptions, zero-Voynich-vocab 14-gate synthesis, physical &apos;,&apos; seam hesitations, and page-turn boundaries.</text>'
+    )
+
+    # Panel A (Top-Left): exp42 4-Transcriber LOQO Blind 5-Slot Prediction
+    lines.append('  <rect x="24" y="68" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 4-Transcriber LOQO Blind 5-Slot Prediction (exp42)</text>')
+    t42 = r42["42A_and_42D_four_transcriber_loqo_slot_prediction"]
+    b42 = r42["42B_loqo_boundary_marker_prediction"]
+    c42 = r42["42C_loqo_unseen_quire_idiom_generalization"]
+    rows_a = [
+        ("ZL (Zandbergen EVA)", t42["ZL_Zandbergen_EVA"], "#dc2626"),
+        ("IT (Takahashi EVA)", t42["IT_Takahashi_EVA"], "#059669"),
+        ("FG (Friedman FSG)", t42["FG_Friedman_FSG"], "#1d4ed8"),
+        ("CD (Currier 1970s)", t42["CD_Currier_1970s"], "#7c3aed"),
+    ]
+    ax0 = 166.0
+    for idx, (lbl, d, col) in enumerate(rows_a):
+        yc = 115 + idx * 25
+        rv = d["mean_predicted_vs_obs_template_r"]
+        bw = max(rv * 155.0, 4.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5.5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        info = f"r=+{rv:.3f} ({d['n_quires_succeeded']}/{d['n_evaluated_quires']} quires, +{d['mean_oos_ll_gain_bits_per_tok']:.3f}b)"
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.6px">{escape(info)}</text>')
+    lines.append('  <line x1="38" y1="212" x2="440" y2="212" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="230" class="axis" style="font-size:9.1px;fill:#1e293b">• LOQO Boundary AUROC: p/f = {b42["initial_pf_gallows_auroc"]:.3f} | Line-Final -m = {b42["terminal_m_auroc"]:.3f}</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="248" class="axis" style="font-size:9.1px;fill:#1e293b">• Unseen-Quire Idioms: {c42["within_line_oos_hit_pct"]:.2f}% in-line vs {c42["line_wrap_oos_hit_pct"]:.2f}% wrap (p=4.4e-40)</text>'
+    )
+
+    # Panel B (Bottom-Left): exp44 Physical Narrow ',' Gaps vs Clear '.' Spaces
+    lines.append('  <rect x="24" y="274" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="296" class="subtitle">B. Physical Narrow Spaces (&apos;,&apos;) at Morpheme Seams (exp44)</text>')
+    s44 = r44["44A_morpheme_seam_fusion_test"]
+    z44 = r44["44B_three_column_horizontal_zone_profile"]
+    rows_b = [
+        ("Fuses to ≥5x Word", s44["comma_fuses_to_clear_ge5_pct"], s44["dot_fuses_to_clear_ge5_pct"], 326),
+        ("Len-Matched (5..7c)", s44["length_matched_5_to_7_chars"]["comma_fuses_ge5_pct"], s44["length_matched_5_to_7_chars"]["dot_fuses_ge5_pct"], 362),
+        ("Left is Proclitic", s44["left_proclitic_enrichment"]["comma_left_proclitic_pct"], s44["left_proclitic_enrichment"]["dot_left_proclitic_pct"], 398),
+    ]
+    bx0 = 156.0
+    for lbl, vc, vd, yc in rows_b:
+        bwc = vc * 4.5
+        bwd = max(vd * 4.5, 2.5)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 2}" text-anchor="end" class="axis" style="font-size:9.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 9}" width="{bwc:.1f}" height="8.5" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{bx0 + bwc + 5:.1f}" y="{yc - 1}" class="val" style="font-size:8.7px">Narrow &apos;,&apos; {vc:.1f}%</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc + 1}" width="{bwd:.1f}" height="7.5" rx="2" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{bx0 + bwd + 5:.1f}" y="{yc + 9}" class="axis" style="font-size:8.5px">Clear &apos;.&apos; {vd:.1f}%</text>')
+    lines.append('  <line x1="38" y1="418" x2="440" y2="418" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="436" class="val" style="font-size:9.0px;fill:#334155">Top Seams: s,aiin→saiin (27x) | or,aiin→oraiin (26x) | ol,shedy→olshedy (8x)</text>')
+    lines.append(
+        f'  <text x="40" y="454" class="axis" style="font-size:9.0px">3-Zone &apos;,&apos; Share: Early {z44["Early_Col1"]["comma_pct"]:.2f}% → Mid {z44["Mid_Col2"]["comma_pct"]:.2f}% → Late {z44["Late_Col3"]["comma_pct"]:.2f}% (p=9.0e-21)</text>'
+    )
+
+    # Panel C (Top-Right): exp43 Zero-Vocab De Novo Generator & Rényi-2 Arrow Resolution
+    lines.append('  <rect x="466" y="68" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Zero-Vocab De Novo Synthesis &amp; Arrow Fix (exp43)</text>')
+    a43 = r43["43A_arrow_of_time_residual_resolution"]
+    p43 = r43["43B_denovo_root_suffix_paradigm_audit"]
+    dn_sc = r43["43C_fourteen_gate_comparison"]["Gen_DeNovo_15c_SlotMorpheme_Workshop"]
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:9.2px">Rényi-2 Directional Arrow |z| (Gate C14 target ≤ 2.00):</text>')
+    arr_rows = [
+        ("Voynich MS 408 (Real)", abs(a43["Voynich_MS408_Real_arrow_z"]), f"z={a43['Voynich_MS408_Real_arrow_z']:+.2f} (Symmetric)", "#dc2626"),
+        ("De Novo 15c Desk (exp43)", abs(a43["exp43_PrefixLayerDomino_DeNovo_arrow_z"]), f"z={a43['exp43_PrefixLayerDomino_DeNovo_arrow_z']:+.2f} (Prefix-Domino)", "#059669"),
+        ("Borrowed-Vocab (exp41)", abs(a43["exp41_WholeWordDomino_BorrowedVocab_arrow_z"]), f"z={a43['exp41_WholeWordDomino_BorrowedVocab_arrow_z']:+.2f} (Whole-Word Filter)", "#d97706"),
+    ]
+    cx0 = 626.0
+    for idx, (lbl, az, txt, col) in enumerate(arr_rows):
+        yc = 128 + idx * 24
+        bw = max(min(az, 7.5) * 18.0, 3.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5.5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.7px">{escape(txt)}</text>')
+    x_thr = cx0 + 2.0 * 18.0
+    lines.append(f'  <line x1="{x_thr:.1f}" y1="118" x2="{x_thr:.1f}" y2="192" stroke="#475569" stroke-width="1.2" stroke-dasharray="3,2"/>')
+    lines.append('  <line x1="480" y1="202" x2="882" y2="202" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="222" class="val" style="font-size:9.3px;fill:#059669">• De Novo Score (ZERO MS 408 words): {dn_sc["n_gates_passed_14"]} / 14 Gates Passed</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="242" class="axis" style="font-size:9.0px">• De Novo Paradigm Anatomy: {p43["n_final_unique_roots"]:,} surviving roots, Selectivity U = {p43["normalized_paradigm_selectivity_U"]:.3f}</text>'
+    )
+
+    # Panel D (Bottom-Right): exp45 Cross-Page Continuity & 14-Gate Leaderboard
+    lines.append('  <rect x="466" y="274" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="296" class="subtitle">D. Cross-Page Continuity &amp; 14-Gate Leaderboard (exp45)</text>')
+    p45 = r45["45A_cross_page_boundary_continuity"]
+    lb45 = {d["stream"]: d for d in r45["45B_fourteen_gate_leaderboard"]}
+    lines.append(
+        f'  <text x="482" y="316" class="axis" style="font-size:9.1px;fill:#1e293b">• Page-Turn d≤1 Continuity: Catalog Herbal z={p45["Catalog_Herbal_Pages"]["lev1_z_score"]:+.2f} (p={p45["Catalog_Herbal_Pages"]["lev1_perm_p"]:.3f} NS)</text>'
+    )
+    lines.append(
+        f'  <text x="492" y="332" class="val" style="font-size:9.1px;fill:#1d4ed8">vs. Continuous Balneo+Recipes z={p45["Continuous_Balneo_and_Recipes"]["lev1_z_score"]:+.2f} (p={p45["Continuous_Balneo_and_Recipes"]["lev1_perm_p"]:.3f})</text>'
+    )
+    lines.append('  <line x1="480" y1="344" x2="882" y2="344" stroke="#cbd5e1" stroke-width="1"/>')
+    lb_rows = [
+        ("Voynich MS 408 (Real)", lb45["Voynich_MS408_Real"]["gates_passed_14"], "#dc2626"),
+        ("De Novo 15c Desk (exp43)", lb45["Gen_DeNovo_15c_SlotMorpheme_Workshop"]["gates_passed_14"], "#059669"),
+        ("Borrowed-Vocab Desk (exp41)", lb45["Gen_SlotTemplate_Manual_Workshop_15c"]["gates_passed_14"], "#2563eb"),
+        ("7,500w Latin Codebook", lb45["Cipher_Stateful_Allomorphic_Latin_7500w"]["gates_passed_14"], "#7c3aed"),
+        ("Sequential Celsus Latin", lb45["Natural_Latin_Celsus"]["gates_passed_14"], "#64748b"),
+    ]
+    dx0 = 640.0
+    for idx, (lbl, g14, col) in enumerate(lb_rows):
+        yc = 364 + idx * 21
+        bw = max(g14 * 11.2, 3.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.8px">{g14} / 14</text>')
+
+    lines.append(
+        '  <text x="28" y="497" class="note">Takeaway: Slot templates &amp; idioms generalize out-of-quire across all 4 transcriptions; physical &apos;,&apos; gaps mark prefix–stem seams; de novo desk rules resolve C14.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -1424,6 +1555,10 @@ def generate_figures() -> list[Path]:
     r39 = json.loads((RESULTS_DIR / "exp39_slot_vs_chain_templates.json").read_text(encoding="utf-8"))
     r40 = json.loads((RESULTS_DIR / "exp40_line_brackets_and_trigrams.json").read_text(encoding="utf-8"))
     r41 = json.loads((RESULTS_DIR / "exp41_thirteen_gate_showdown.json").read_text(encoding="utf-8"))
+    r42 = json.loads((RESULTS_DIR / "exp42_loqo_blind_prediction.json").read_text(encoding="utf-8"))
+    r43 = json.loads((RESULTS_DIR / "exp43_denovo_14gate.json").read_text(encoding="utf-8"))
+    r44 = json.loads((RESULTS_DIR / "exp44_narrow_spaces_and_seams.json").read_text(encoding="utf-8"))
+    r45 = json.loads((RESULTS_DIR / "exp45_page_continuity_and_leaderboard.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -1437,6 +1572,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig9_exp32_34_roots_vertical_and_ab.svg", build_fig9_exp32_34(r32, r33, r34)),
         (FIGURES_DIR / "fig10_exp35_38_syntax_idioms_and_ab_transfer.svg", build_fig10_exp35_38(r35, r36, r37, r38)),
         (FIGURES_DIR / "fig11_exp39_41_slot_records_and_13gate_showdown.svg", build_fig11_exp39_41(r39, r40, r41)),
+        (FIGURES_DIR / "fig12_exp42_45_loqo_denovo_seams_and_pages.svg", build_fig12_exp42_45(r42, r43, r44, r45)),
     ]
     written = []
     for path, content in outputs:

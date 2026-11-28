@@ -54,6 +54,17 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                 self.assertNotIn("dom_prefs", seg)
                 self.assertNotIn("para0_prefs", seg)
 
+        src43 = (ROOT / "src/exp43_de_novo_14gate_and_arrow_resolution.py").read_text(encoding="utf-8")
+        tree43 = ast.parse(src43)
+        found_denovo = False
+        for node in ast.walk(tree43):
+            if isinstance(node, ast.FunctionDef) and node.name == "synthesize_denovo_15c_workshop_codex":
+                found_denovo = True
+                seg = ast.get_source_segment(src43, node) or ""
+                for forbidden in ("ZL3b", "parse_ivtff", "load_ms408_codex", "read_text", "open("):
+                    self.assertNotIn(forbidden, seg, f"De novo generator referenced {forbidden}!")
+        self.assertTrue(found_denovo)
+
     def test_ivtff_parser_determinism_and_uncertainty_filter(self):
         lines1, toks1, meta1 = parse_ivtff(str(ROOT / "data/ZL3b-n.txt"), exclude_uncertain=True)
         lines2, toks2, _ = parse_ivtff(str(ROOT / "data/ZL3b-n.txt"), exclude_uncertain=True)
@@ -161,7 +172,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 42):
+        for i in range(1, 46):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -206,6 +217,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig9_exp32_34_roots_vertical_and_ab.svg",
             "figures/fig10_exp35_38_syntax_idioms_and_ab_transfer.svg",
             "figures/fig11_exp39_41_slot_records_and_13gate_showdown.svg",
+            "figures/fig12_exp42_45_loqo_denovo_seams_and_pages.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -322,6 +334,29 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r41 = json.loads((ROOT / "results/exp41_thirteen_gate_showdown.json").read_text(encoding="utf-8"))
         self.assertEqual(r41["thirteen_gate_scorecards"]["Voynich_MS408_Real"]["n_gates_passed"], 13)
         self.assertEqual(r41["thirteen_gate_scorecards"]["Gen_SlotTemplate_Manual_Workshop_15c"]["n_gates_passed"], 13)
+        self.assertIn("diagnostic_renyi2_arrow_z", r41["thirteen_gate_scorecards"]["Gen_SlotTemplate_Manual_Workshop_15c"]["metrics"])
+
+        r42 = json.loads((ROOT / "results/exp42_loqo_blind_prediction.json").read_text(encoding="utf-8"))
+        self.assertEqual(
+            r42["42A_and_42D_four_transcriber_loqo_slot_prediction"]["ZL_Zandbergen_EVA"]["n_quires_succeeded"],
+            14,
+        )
+        self.assertGreater(r42["42B_loqo_boundary_marker_prediction"]["initial_pf_gallows_auroc"], 0.70)
+
+        r43 = json.loads((ROOT / "results/exp43_denovo_14gate.json").read_text(encoding="utf-8"))
+        self.assertEqual(r43["43C_fourteen_gate_comparison"]["Voynich_MS408_Real"]["n_gates_passed_14"], 14)
+        self.assertEqual(r43["43C_fourteen_gate_comparison"]["Gen_DeNovo_15c_SlotMorpheme_Workshop"]["n_gates_passed_14"], 14)
+        self.assertLessEqual(abs(r43["43A_arrow_of_time_residual_resolution"]["exp43_PrefixLayerDomino_DeNovo_arrow_z"]), 2.0)
+
+        r44 = json.loads((ROOT / "results/exp44_narrow_spaces_and_seams.json").read_text(encoding="utf-8"))
+        self.assertGreater(r44["44A_morpheme_seam_fusion_test"]["comma_fuses_to_clear_ge5_pct"], 20.0)
+        self.assertLess(r44["44A_morpheme_seam_fusion_test"]["dot_fuses_to_clear_ge5_pct"], 5.0)
+
+        r45 = json.loads((ROOT / "results/exp45_page_continuity_and_leaderboard.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(r45["45B_fourteen_gate_leaderboard"]), 8)
+        bench_md = ROOT / "BENCHMARK.md"
+        self.assertTrue(bench_md.is_file())
+        self.assertIn("14 / 14", bench_md.read_text(encoding="utf-8"))
 
         fdr = json.loads((ROOT / "results/fdr_and_integrity_audit.json").read_text(encoding="utf-8"))
         self.assertEqual(
@@ -344,6 +379,10 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                 if p.is_file() and p.suffix in {".py", ".json", ".md", ".cff", ".svg"}:
                     txt = p.read_text(encoding="utf-8", errors="ignore")
                     self.assertNotIn("/Users/" + "isaotakahashi", txt, f"Leaked local path in {p.name}")
+        for p in ROOT.glob("*"):
+            if p.is_file() and p.suffix in {".py", ".json", ".md", ".cff"}:
+                txt = p.read_text(encoding="utf-8", errors="ignore")
+                self.assertNotIn("/Users/" + "isaotakahashi", txt, f"Leaked local path in {p.name}")
 
 
 if __name__ == "__main__":

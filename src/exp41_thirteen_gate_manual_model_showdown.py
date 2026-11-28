@@ -54,8 +54,8 @@ def evaluate_13gate_scorecard(codex: list[dict], name: str, fast_perm: bool = Fa
     flat_lns = [ws for fobj in codex for p in fobj["paragraphs"] for ws in p]
     lns_with_fol = [(fobj["folio"], ws) for fobj in codex for p in fobj["paragraphs"] for ws in p]
 
-    n_null_ppmi = 12 if fast_perm else 20
-    n_perm_syn = 250 if fast_perm else 450
+    n_null_ppmi = 12 if fast_perm else 15
+    n_perm_syn = 250 if fast_perm else 300
 
     topo = build_ppmi_topology(flat_lns, top_v=200, window=4, target_density=0.05, n_null=n_null_ppmi, seed=seed + 100)
     syn = evaluate_syntax_and_arrow(lns_with_fol, name, k_classes=5, n_perm=n_perm_syn, seed=seed + 200)
@@ -65,6 +65,7 @@ def evaluate_13gate_scorecard(codex: list[dict], name: str, fast_perm: bool = Fa
     c11_val = topo["spectral_eff_rank_ratio"]
     c12_val = syn["interior_positional_slot_syntax"]["z_score"]
     c13_val = idiom["z_score"]
+    arrow_z = syn["renyi2_directional_arrow_of_time"]["z_score_vs_line_reversal"]
 
     f10 = bool(c10_val <= 1.50)
     f11 = bool(c11_val <= 0.105)
@@ -77,6 +78,7 @@ def evaluate_13gate_scorecard(codex: list[dict], name: str, fast_perm: bool = Fa
         "C11_ppmi_spectral_rank_ratio": c11_val,
         "C12_interior_pos_slot_syntax_z": c12_val,
         "C13_supra_domino_idiom_z": c13_val,
+        "diagnostic_renyi2_arrow_z": arrow_z,
     })
 
     flags = dict(sc9["gate_pass_flags"])

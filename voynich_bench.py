@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-Voynich 13-Gate & 6-Axis Structural Benchmark CLI (`voynich_bench.py`).
+Voynich 14-Gate & 6-Axis Structural Benchmark CLI (`voynich_bench.py`).
 
 A standalone, zero-extra-dependency evaluation harness allowing researchers to test any
 candidate plaintext, ciphertext, constructed language, or generative model stream against
-Yale Beinecke MS 408's thirteen empirical structural gates (`exp13`–`exp41`) and six standardized
-fingerprint axes (`exp16`).
+Yale Beinecke MS 408's fourteen empirical structural gates (`exp13`–`exp43`) and six standardized
+fingerprint axes (`exp16`). See `BENCHMARK.md` for the comparative 9-stream leaderboard.
 
 Usage:
     # Run built-in demonstration comparing Real MS 408 vs. a memoryless Domino FST:
@@ -27,10 +27,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from ivtff_parser import parse_ivtff
 from exp16_structural_fingerprint_and_cipher_generators import compute_6axis_fingerprint, synthesize_benchmark_streams
-from exp21_minimal_multiscale_generator_and_capacity import (
-    build_codex_from_flat_lines,
-    evaluate_9constraint_scorecard,
-)
+from exp21_minimal_multiscale_generator_and_capacity import build_codex_from_flat_lines
 from exp41_thirteen_gate_manual_model_showdown import evaluate_13gate_scorecard
 
 
@@ -159,28 +156,39 @@ def evaluate_candidate(name: str, codex: list[dict], has_bifolio_meta: bool) -> 
     fp = compute_standardized_6d_distance(codex)
     if not has_bifolio_meta:
         sc13["codicology_note"] = "Input lacked explicit IVTFF ($Q, $B) bifolio metadata; Gate C9 evaluated on default 4-bifolio quire folding."
+    arrow_z = float(sc13["metrics"]["diagnostic_renyi2_arrow_z"])
+    f14 = bool(abs(arrow_z) <= 2.00)
+    sc14 = {
+        "n_gates_passed": int(sc13["n_gates_passed"]) + (1 if f14 else 0),
+        "n_gates_total": 14,
+        "metrics": dict(sc13["metrics"]) | {"C14_renyi2_arrow_abs_z": round(abs(arrow_z), 2)},
+        "gate_pass_flags": dict(sc13["gate_pass_flags"]) | {"C14_time_symmetric_arrow_le_20": f14},
+    }
+    if "codicology_note" in sc13:
+        sc14["codicology_note"] = sc13["codicology_note"]
     return {
         "candidate_name": name,
         "n_folios": len(codex),
         "n_tokens": sum(len(ln) for f in codex for p in f["paragraphs"] for ln in p),
+        "fourteen_gate_scorecard": sc14,
         "thirteen_gate_scorecard": sc13,
         "nine_gate_scorecard": {
             "n_gates_passed": sc13["nine_gate_subtotal"],
-            "metrics": {k: v for k, v in sc13["metrics"].items() if int(k[1:].split("_")[0]) <= 9},
-            "gate_pass_flags": {k: v for k, v in sc13["gate_pass_flags"].items() if int(k[1:].split("_")[0]) <= 9},
+            "metrics": {k: v for k, v in sc13["metrics"].items() if k.startswith("C") and int(k[1:].split("_")[0]) <= 9},
+            "gate_pass_flags": {k: v for k, v in sc13["gate_pass_flags"].items() if k.startswith("C") and int(k[1:].split("_")[0]) <= 9},
         },
         "six_axis_fingerprint": fp,
     }
 
 
 def print_scorecard_report(rep: dict):
-    sc = rep["thirteen_gate_scorecard"]
+    sc = rep["fourteen_gate_scorecard"]
     m = sc["metrics"]
     fl = sc["gate_pass_flags"]
     dist = rep["six_axis_fingerprint"]["standardized_distance_to_ms408"]
-    n_eval = 13
+    n_eval = 14
     print("=" * 86)
-    print(f"VOYNICH 13-GATE BENCHMARK REPORT — {rep['candidate_name']} ({rep['n_folios']} fols, {rep['n_tokens']:,} tokens)")
+    print(f"VOYNICH 14-GATE BENCHMARK REPORT — {rep['candidate_name']} ({rep['n_folios']} fols, {rep['n_tokens']:,} tokens)")
     print("=" * 86)
     rows = [
         ("C1.  Char Conditional Entropy H2", f"{m['C1_char_h2_bits']:.3f} bits", "[1.85, 2.45]", fl["C1_char_h2_in_185_245"]),
@@ -196,6 +204,7 @@ def print_scorecard_report(rep: dict):
         ("C11. PPMI Spectral Eff. Rank", f"{m['C11_ppmi_spectral_rank_ratio']:.3f}", "<= 0.105", fl["C11_low_spectral_rank_le_0105"]),
         ("C12. Interior Pos-Slot Syntax z", f"{m['C12_interior_pos_slot_syntax_z']:+.2f}", ">= +3.00", fl["C12_pos_slot_syntax_z_ge_30"]),
         ("C13. Supra-Domino Idiom Excess z", f"{m['C13_supra_domino_idiom_z']:+.2f}", ">= +3.00", fl["C13_supra_domino_idiom_z_ge_30"]),
+        ("C14. Rényi-2 Arrow Symmetry |z|", f"{m['C14_renyi2_arrow_abs_z']:.2f} ({m['diagnostic_renyi2_arrow_z']:+.2f})", "<= 2.00", fl["C14_time_symmetric_arrow_le_20"]),
     ]
     for label, val, target, ok in rows:
         status = "PASS" if ok else "FAIL"
