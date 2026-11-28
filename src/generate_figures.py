@@ -2,8 +2,8 @@
 """
 Deterministic Publication-Grade Vector Figure Generator (`figures/*.svg`).
 
-Reads machine-readable JSON outputs in `results/` (`exp13`, `exp14`, `exp16`, `exp17`–`exp22`) and
-renders five self-contained SVG figures using only the Python standard library
+Reads machine-readable JSON outputs in `results/` (`exp13`, `exp14`, `exp16`, `exp17`–`exp26`) and
+renders six self-contained SVG figures using only the Python standard library
 (zero external plotting dependencies, light/dark-mode safe white canvas cards):
 
   1. `figures/fig1_exp13_line_break_reset.svg`
@@ -11,6 +11,7 @@ renders five self-contained SVG figures using only the Python standard library
   3. `figures/fig3_exp16_structural_fingerprint_pca.svg`
   4. `figures/fig4_exp17_20_high_order_structure.svg`
   5. `figures/fig5_exp21_22_constructive_and_topics.svg`
+  6. `figures/fig6_exp23_26_canonical_and_bridges.svg`
 """
 from html import escape
 import json
@@ -740,6 +741,154 @@ def build_fig5_exp21_22(r21: dict, r22: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig6_exp23_26(r23: dict, r24: dict, r25: dict, r26: dict) -> str:
+    w, h = 920, 490
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 6: Canonical Stem Peeling, 2-Stage Keyless Solver, Section Bridges & Ring Spoke Reset (exp23–26)",
+    )
+    lines.append(
+        '  <text x="28" y="32" class="title">Fig. 6 — Canonical Stem Peeling, 2-Stage Solver, Section Bridges &amp; Ring Anatomy (exp23–26)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="50" class="note">Peeling surface allomorphs (exp23), testing 2-stage keyless recovery (exp24), mapping bridges/twins (exp25), and auditing @R/@C &amp; @L (exp26).</text>'
+    )
+
+    # ---------- Panel A (Top-Left): Canonical Stem Peeling (exp23A) ----------
+    lines.append('  <rect x="24" y="62" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="84" class="subtitle">A. Unsupervised Surface Allomorph Peeling (exp23A)</text>')
+
+    v23 = r23["23A_vocabulary_and_zipf_under_peeling"]
+    sr = v23["Voynich_MS408_Raw_Surface"]
+    sb = v23["Voynich_MS408_Boundary_Normalized_L1_L2"]
+    sp = v23["Voynich_MS408_Commutation_Peeled_Core_L1_L2_L3"]
+
+    ax0 = 176.0
+    asc = 0.0172  # 0..7500 types -> ~129px
+    rows_a = [
+        ("MS 408 Raw Surface", sr["n_unique_types"], sr["hapax_pct_of_tokens"], "#64748b"),
+        ("Boundary Norm (L1+L2)", sb["n_unique_types"], sb["hapax_pct_of_tokens"], "#3b82f6"),
+        ("Peeled Core (L1+L2+L3)", sp["n_unique_types"], sp["hapax_pct_of_tokens"], "#1d4ed8"),
+    ]
+    lines.append('  <text x="38" y="105" class="badge" style="fill:#334155">Unique Stem Types &amp; Hapax Token Share (% of corpus):</text>')
+    for idx, (lbl, ntyp, htok, col) in enumerate(rows_a):
+        yc = 130 + idx * 34
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4:.1f}" text-anchor="end" class="axis" style="fill:#1e293b;font-weight:500">{escape(lbl)}</text>')
+        bw = ntyp * asc
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 7:.1f}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(
+            f'  <text x="{ax0 + bw + 6:.1f}" y="{yc + 4:.1f}" class="val" style="font-size:10px">{ntyp:,} types ({htok:.1f}% hapax)</text>'
+        )
+    q20p = r23["23C_peeled_core_burstiness"]["Quire20_SingleScribe_Peeled_Core"]
+    lines.append(
+        f'  <text x="38" y="244" class="axis" style="font-size:9.5px">4,876 core stems survive (-30.5%); Zipf α={sp["zipf_exponent_alpha"]:.2f}; Q20 peeled Fano={q20p["obs_mean_fano_dispersion"]:.3f} (z=+{q20p["fano_z_score"]:.1f}).</text>'
+    )
+
+    # ---------- Panel B (Top-Right): 1-Stage vs 2-Stage De-Allomorphing Solver (exp24) ----------
+    lines.append('  <rect x="468" y="62" width="428" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="84" class="subtitle">B. 1-Stage vs. 2-Stage Blind Keyless Solver (exp24)</text>')
+
+    bx0 = 646.0
+    max_cov = max(
+        r24["PosCtrl_StatefulArmor_Pliny_Naibbe_Latin"]["two_stage_deallomorph_solver"]["lex5_cov_pct"],
+        10.0,
+    )
+    bsc = 134.0 / max_cov
+
+    lines.append('  <rect x="482" y="94" width="10" height="8" rx="2" fill="#94a3b8"/>')
+    lines.append('  <text x="496" y="102" class="axis" style="font-size:9.6px">1-Stage (exp1)</text>')
+    lines.append('  <rect x="585" y="94" width="10" height="8" rx="2" fill="#0f766e"/>')
+    lines.append('  <text x="599" y="102" class="axis" style="font-size:9.6px">2-Stage De-Allomorphed (exp24, &gt;=5-char lex%)</text>')
+
+    rows_b = [
+        ("Armored Pliny Naibbe (+)", r24["PosCtrl_StatefulArmor_Pliny_Naibbe_Latin"], "#0f766e"),
+        ("7,500-Word Codebook (*)", r24["ScopeCtrl_7500Word_Codebook_Latin"], "#64748b"),
+        ("Voynich MS 408 (@P)", r24["Voynich_MS408_Full_P_Latin"], "#dc2626"),
+        ("Shuffled Voynich (-)", r24["NegCtrl_WordShuffled_Voynich_Latin"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, c2) in enumerate(rows_b):
+        yc = 123 + idx * 29
+        v1 = d["one_stage_exp1_solver"]["lex5_cov_pct"]
+        v2 = d["two_stage_deallomorph_solver"]["lex5_cov_pct"]
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4:.1f}" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.1px">{escape(lbl)}</text>')
+        w1 = max(v1 * bsc, 2.5)
+        w2 = max(v2 * bsc, 2.5)
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6.5:.1f}" width="{w1:.1f}" height="6" rx="1.5" fill="#94a3b8"/>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc + 0.5:.1f}" width="{w2:.1f}" height="7" rx="1.5" fill="{c2}"/>')
+        lines.append(f'  <text x="{bx0 + max(w1, w2) + 5:.1f}" y="{yc + 5:.1f}" class="val" style="font-size:9.8px">{v1:.1f}% → {v2:.1f}%</text>')
+    lines.append('  <text x="482" y="244" class="axis" style="font-size:9.4px">Stage-1 peeling breaks stateful Naibbe armor (+), while MS 408 stays at noise (~1%).</text>')
+
+    # ---------- Panel C (Bottom-Left): Cross-Section Bridges & Botanical Twins (exp25) ----------
+    lines.append('  <rect x="24" y="270" width="430" height="186" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="292" class="subtitle">C. Lexical Bridges &amp; Botanical Twin Audit (exp25)</text>')
+
+    ph_a = r25["25A_subcluster_confounder_dissection"]["Pharma_clustered_Herbal_A_folios"]
+    tw = r25["25B_archival_botanical_twin_test"]
+    br = r25["25C_cross_section_rare_stem_bridges"]["Currier_B_Herbal_to_Recipes_vs_Balneo"]
+
+    cx0 = 214.0
+    # Normalized display bars with exact labels
+    pct_late_in = 100.0 * ph_a["n_late_quires_f87_to_f96_in_cluster"] / max(ph_a["n_herbal_a_in_pharma_cluster"], 1)
+    lines.append('  <text x="38" y="313" class="badge" style="fill:#334155">1. Late Herbal-A (f87–96) Share in Pharma Cluster:</text>')
+    lines.append(f'  <text x="{cx0 - 8:.1f}" y="331" text-anchor="end" class="axis">Pharma-Clustered Herbal-A</text>')
+    lines.append(f'  <rect x="{cx0:.1f}" y="321" width="{pct_late_in * 1.9:.1f}" height="12" rx="2.5" fill="#1d4ed8"/>')
+    lines.append(f'  <text x="{cx0 + pct_late_in * 1.9 + 5:.1f}" y="331" class="val" style="font-size:9.8px">{pct_late_in:.1f}% (9/18, p=3.8e-7)</text>')
+
+    lines.append('  <text x="38" y="357" class="badge" style="fill:#334155">2. Rare Peeled-Stem Jaccard Overlap (%):</text>')
+    rows_c2 = [
+        ("Herbal-B ↔ Starred Recipes", br["herbal_b_to_recipes_rare_jaccard_pct"], "#0f766e", f"{br['herbal_b_to_recipes_rare_jaccard_pct']:.2f}% (p=0.002 vs Bal)"),
+        ("Herbal-B ↔ Balneological", br["herbal_b_to_balneo_rare_jaccard_pct"], "#94a3b8", f"{br['herbal_b_to_balneo_rare_jaccard_pct']:.2f}%"),
+        ("Botanical Twins (Same Plant)", tw["obs_rare_peeled_stem_jaccard_pct"], "#64748b", f"{tw['obs_rare_peeled_stem_jaccard_pct']:.2f}% (null {tw['unmatched_herbal_pharma_jaccard_pct']:.2f}%, NS)"),
+    ]
+    for idx, (lbl, val, col, vtxt) in enumerate(rows_c2):
+        yc = 376 + idx * 22
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4:.1f}" text-anchor="end" class="axis" style="font-size:10px;fill:#1e293b">{escape(lbl)}</text>')
+        bw = val * 26.0
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5.5:.1f}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4:.1f}" class="val" style="font-size:9.6px">{escape(vtxt)}</text>')
+
+    # ---------- Panel D (Bottom-Right): Circular Rings (@R/@C) & @L↔@P Dialect Control (exp26) ----------
+    lines.append('  <rect x="468" y="270" width="428" height="186" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="292" class="subtitle">D. Circular Ring Reset &amp; @L↔@P Dialect Control (exp26)</text>')
+
+    rg = r26["26A_ring_and_zodiac_anatomy"]["within_ring_vs_circle_closure_domino"]
+    lp_all = r26["26B_whole_body_prose_to_label_coupling"]["All_Shared_LP_Folios"]
+    lp_a = r26["26B_whole_body_prose_to_label_coupling"]["Within_Currier_A_Only"]
+
+    dx0 = 668.0
+    lines.append('  <text x="482" y="313" class="badge" style="fill:#334155">1. @R/@C Circular Rings Domino Excess MI:</text>')
+    w_ring = rg["within_ring_adjacent"]["excess_mi_bits"] * 680.0
+    lines.append(f'  <text x="{dx0 - 8:.1f}" y="331" text-anchor="end" class="axis">Within-Ring (w_i → w_i+1)</text>')
+    lines.append(f'  <rect x="{dx0:.1f}" y="321" width="{w_ring:.1f}" height="11" rx="2.5" fill="#1d4ed8"/>')
+    lines.append(f'  <text x="{dx0 + w_ring + 5:.1f}" y="331" class="val" style="font-size:9.8px">+{rg["within_ring_adjacent"]["excess_mi_bits"]:.3f}b (z=+29.6)</text>')
+
+    lines.append(f'  <text x="{dx0 - 8:.1f}" y="351" text-anchor="end" class="axis">Circle Wrap (w_last → w_0)</text>')
+    lines.append(f'  <rect x="{dx0 - 4:.1f}" y="341" width="4" height="11" rx="2" fill="#dc2626"/>')
+    lines.append(
+        f'  <text x="{dx0 + 5:.1f}" y="351" class="val" style="font-size:9.8px;fill:#b91c1c">{rg["circle_wrap_closure_w_last_to_w0"]["excess_mi_bits"]:+.3f}b (p=0.95 Reset)</text>'
+    )
+
+    lines.append('  <text x="482" y="375" class="badge" style="fill:#334155">2. Same-Folio @L Label in @P Body (Exact %):</text>')
+    rows_d2 = [
+        ("Pooled A+B (confounded)", lp_all["exact_label_in_same_folio_prose_pct"], "#d97706", f"{lp_all['exact_label_in_same_folio_prose_pct']:.1f}% vs {lp_all['exact_cross_folio_null_pct']:.1f}% (p=0.0015)"),
+        ("Within Currier A (Pharma)", lp_a["exact_label_in_same_folio_prose_pct"], "#64748b", f"{lp_a['exact_label_in_same_folio_prose_pct']:.1f}% vs {lp_a['exact_cross_folio_null_pct']:.1f}% (p=0.44 NS)"),
+    ]
+    for idx, (lbl, val, col, vtxt) in enumerate(rows_d2):
+        yc = 395 + idx * 22
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4:.1f}" text-anchor="end" class="axis" style="font-size:10px;fill:#1e293b">{escape(lbl)}</text>')
+        bw = val * 8.5
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5.5:.1f}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4:.1f}" class="val" style="font-size:9.6px">{escape(vtxt)}</text>')
+
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:9.4px">Zodiac neighbor medallions cos=+0.057 vs -0.119 distant (p=0.019).</text>')
+    lines.append(
+        '  <text x="28" y="476" class="note">Takeaway: Peeling allomorphs leaves 4,876 Zipfian stems &amp; breaks stateful Naibbe (+), while MS 408 resists 2-stage solving &amp; resets even on @R/@C circles.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -751,6 +900,10 @@ def generate_figures() -> list[Path]:
     r20 = json.loads((RESULTS_DIR / "exp20_lacunae_and_drift.json").read_text(encoding="utf-8"))
     r21 = json.loads((RESULTS_DIR / "exp21_multiscale_generator_and_capacity.json").read_text(encoding="utf-8"))
     r22 = json.loads((RESULTS_DIR / "exp22_header_and_topics.json").read_text(encoding="utf-8"))
+    r23 = json.loads((RESULTS_DIR / "exp23_canonical_peeling.json").read_text(encoding="utf-8"))
+    r24 = json.loads((RESULTS_DIR / "exp24_two_stage_keyless_solver.json").read_text(encoding="utf-8"))
+    r25 = json.loads((RESULTS_DIR / "exp25_lexical_bridges.json").read_text(encoding="utf-8"))
+    r26 = json.loads((RESULTS_DIR / "exp26_rings_and_labels.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -758,6 +911,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig3_exp16_structural_fingerprint_pca.svg", build_fig3_exp16(r16)),
         (FIGURES_DIR / "fig4_exp17_20_high_order_structure.svg", build_fig4_exp17_20(r13, r17, r18, r19, r20)),
         (FIGURES_DIR / "fig5_exp21_22_constructive_and_topics.svg", build_fig5_exp21_22(r21, r22)),
+        (FIGURES_DIR / "fig6_exp23_26_canonical_and_bridges.svg", build_fig6_exp23_26(r23, r24, r25, r26)),
     ]
     written = []
     for path, content in outputs:

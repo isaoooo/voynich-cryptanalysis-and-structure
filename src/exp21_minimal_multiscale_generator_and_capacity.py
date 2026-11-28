@@ -469,6 +469,16 @@ def measure_ms408_residual_channel_capacity(lines, fmeta):
     excess_mi_consumed = max(null_h_mean - h_dial_slot_dom, 0.0)
     bias_corrected_residual_h = h_uncond - excess_mi_consumed
 
+    # Load exp12B held-out open-vocabulary cross-entropy dynamically if available
+    exp12_path = ROOT / "results/exp12_block_markov_oov_and_regime_models.json"
+    if exp12_path.is_file():
+        r12_data = json.loads(exp12_path.read_text(encoding="utf-8"))
+        bw12 = r12_data["12B_open_word_vocabulary_oov_evaluation"]["All_Heldout_Tokens"]["bits_per_word"]
+        oov_base = float(bw12["Open_Char3g"])
+        oov_dom = float(bw12["Open_Char3g_Pos_Plus_Domino"])
+    else:
+        oov_base, oov_dom = 11.200, 10.805
+
     return {
         "n_tokens": len(records),
         "unconditional_word_entropy_bits": round(h_uncond, 3),
@@ -477,8 +487,8 @@ def measure_ms408_residual_channel_capacity(lines, fmeta):
         "bias_corrected_mi_consumed_by_surface_constraints_bits": round(excess_mi_consumed, 3),
         "bias_corrected_residual_word_entropy_bits": round(bias_corrected_residual_h, 3),
         "pct_word_entropy_remaining_bias_corrected": round(100.0 * bias_corrected_residual_h / h_uncond, 1),
-        "heldout_open_vocab_cross_entropy_upper_bound_bits": 10.805,
-        "heldout_pct_word_surprisal_remaining": round(100.0 * 10.805 / 11.200, 1),
+        "heldout_open_vocab_cross_entropy_upper_bound_bits": round(oov_dom, 3),
+        "heldout_pct_word_surprisal_remaining": round(100.0 * oov_dom / max(oov_base, 1e-9), 1),
     }
 
 

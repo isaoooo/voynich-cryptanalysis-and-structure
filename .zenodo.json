@@ -1,6 +1,6 @@
 {
   "title": "Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
@@ -16,8 +16,9 @@
     "scribe attribution",
     "codicology",
     "burstiness",
+    "benchmark",
     "computational linguistics",
     "MS 408"
   ],
-  "description": "Reproducible 22-experiment empirical verification suite and deterministic vector figure generator investigating (1) partial keyless lexical recovery on Greshko's (2025, Cryptologia) official Naibbe ciphertexts, 3-slot tonal syllable scripts, and medieval Latin contractions vs. shuffled-null equivalence on Voynich MS 408; (2) folio-clustered regularities across four independent transcriptions and mid-paragraph orthographic line-break reset vs. cross-line stem/variant priming; (3) Davis (2020) 5-scribe LOSO, conjoint parchment bifolio sheet similarity, lacunae/leaf-lag flatness, within-folio Markov-1 surrogates, and open-vocabulary OOV models; (4) intra-folio paragraph coherence, fixed-block lexical burstiness, hapax legomena boundary anatomy, key-table diagnostics, and 6-axis fingerprinting; and (5) 9-gate constructive multi-scale sufficiency, residual entropy capacity (~94.5% retained), paragraph-initial gallows allomorph stripping, and blind text-only section topic recovery."
+  "description": "Reproducible 26-experiment empirical verification suite, 9-gate standalone benchmark CLI (`voynich_bench.py`), and 6 deterministic vector figures investigating (1) partial keyless lexical recovery on Greshko's (2025, Cryptologia) official Naibbe ciphertexts, 2-stage de-allomorphing cryptanalysis on stateful line-resetting armor, 3-slot syllable scripts, and medieval Latin contractions vs. Voynich MS 408; (2) folio-clustered regularities across four independent transcriptions and mid-paragraph orthographic line-break reset vs. cross-line stem/variant priming; (3) Davis (2020) 5-scribe LOSO, conjoint parchment bifolio sheet similarity, lacunae/leaf-lag flatness, Markov-1 surrogates, and open-vocabulary OOV models; (4) paragraph coherence, fixed-block lexical burstiness, hapax legomena boundary anatomy, 9-gate multi-scale sufficiency & residual entropy capacity (~94.5%), and paragraph-initial gallows allomorph stripping; and (5) unsupervised canonical stem peeling, cross-section lexical bridges & archival botanical twins, circular ring (@R/@C) spoke resets, and within-dialect label (@L) controls."
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "mode": "fast_structural_cached_cryptanalysis",
-  "runtime_sec": 355.2,
+  "runtime_sec": 387.6,
   "headline_summary": {
     "exp1_greshko_pliny_cov_pct": 21.8,
     "exp1_greshko_dante_cov_pct": 33.9,
@@ -46,6 +46,13 @@
     "exp21_hierarchical_automaton_gates_passed": 9,
     "exp21_residual_lexical_freedom_pct": 94.5,
     "exp22_pf_hapax_collapse_pct": 44.68,
-    "exp22_within_currier_b_blind_topic_nmi": 0.5878
+    "exp22_within_currier_b_blind_topic_nmi": 0.5878,
+    "exp23_peeled_core_unique_stems": 4876,
+    "exp24_posctrl_armored_pliny_2stage_cov_pct": 19.0,
+    "exp24_voynich_2stage_cov_pct": 0.5,
+    "exp25_botanical_twin_perm_p": 0.65517,
+    "exp25_herbal_b_recipes_vs_balneo_perm_p": 0.002,
+    "exp26_ring_within_domino_mi_bits": 0.16179,
+    "exp26_circle_closure_mi_bits": -0.09653
   }
 }

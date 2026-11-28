@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v1.7.0)
-Executes all twenty-two verification experiments from scratch using only relative paths,
+Master Reproducibility Runner (v1.8.0)
+Executes all twenty-six verification experiments from scratch using only relative paths,
 writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs exp3–exp22 (~4–6 min) and reuses cached exp1–exp2 JSONs
+    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~4–6 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
 """
 import argparse
 import json
@@ -37,6 +37,10 @@ from exp19_hapax_legomena_anatomy import run_exp19
 from exp20_lacunae_jumps_and_sequential_drift import run_exp20
 from exp21_minimal_multiscale_generator_and_capacity import run_exp21
 from exp22_header_anatomy_and_topic_networks import run_exp22
+from exp23_canonical_stem_peeling_and_reanalysis import run_exp23
+from exp24_two_stage_deallomorph_keyless_solver import run_exp24
+from exp25_cross_section_lexical_bridges import run_exp25
+from exp26_diagram_labels_and_zodiac_rings import run_exp26
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
 from generate_figures import generate_figures
@@ -47,13 +51,13 @@ def main():
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
-        help="Run structural experiments exp3–exp22 and reuse cached exp1–exp2 JSONs.",
+        help="Run structural experiments from scratch and reuse cached cryptanalytic solver JSONs (exp1, exp2, exp24).",
     )
     args = parser.parse_args()
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.7.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.8.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -76,16 +80,21 @@ def main():
     r20 = run_exp20()
     r21 = run_exp21()
     r22 = run_exp22()
+    r23 = run_exp23()
+    r25 = run_exp25()
+    r26 = run_exp26()
 
     if args.fast_structural_only:
         r1 = json.loads((ROOT / "results/exp1_official_naibbe.json").read_text(encoding="utf-8"))["results"]
         r2 = json.loads((ROOT / "results/exp2_syllable_and_contraction.json").read_text(encoding="utf-8"))["results"]
+        r24 = json.loads((ROOT / "results/exp24_two_stage_keyless_solver.json").read_text(encoding="utf-8"))
     else:
         r1 = run_exp1()
         r2 = run_exp2()
+        r24 = run_exp24()
 
     manifest = {
-        "version": "1.7.0",
+        "version": "1.8.0",
         "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -133,6 +142,13 @@ def main():
             "exp21_residual_lexical_freedom_pct": r21["21B_channel_capacity_and_keyless_opacity"]["ms408_empirical_word_entropy_decomposition"]["pct_word_entropy_remaining_bias_corrected"],
             "exp22_pf_hapax_collapse_pct": r22["22A_paragraph_initial_header_anatomy"]["gallows_allomorph_collapse_test"]["pct_pf_hapaxes_collapsing_to_attested_non_init_ge2"],
             "exp22_within_currier_b_blind_topic_nmi": r22["22B_unsupervised_lexical_topic_clustering"]["Strictly_Within_Currier_B_4_Sections"]["nmi"],
+            "exp23_peeled_core_unique_stems": r23["23A_vocabulary_and_zipf_under_peeling"]["Voynich_MS408_Commutation_Peeled_Core_L1_L2_L3"]["n_unique_types"],
+            "exp24_posctrl_armored_pliny_2stage_cov_pct": r24["PosCtrl_StatefulArmor_Pliny_Naibbe_Latin"]["two_stage_deallomorph_solver"]["lex5_cov_pct"],
+            "exp24_voynich_2stage_cov_pct": r24["Voynich_MS408_Full_P_Latin"]["two_stage_deallomorph_solver"]["lex5_cov_pct"],
+            "exp25_botanical_twin_perm_p": r25["25B_archival_botanical_twin_test"]["perm_p"],
+            "exp25_herbal_b_recipes_vs_balneo_perm_p": r25["25C_cross_section_rare_stem_bridges"]["Currier_B_Herbal_to_Recipes_vs_Balneo"]["perm_p_herbal_closer_to_recipes_than_balneo"],
+            "exp26_ring_within_domino_mi_bits": r26["26A_ring_and_zodiac_anatomy"]["within_ring_vs_circle_closure_domino"]["within_ring_adjacent"]["excess_mi_bits"],
+            "exp26_circle_closure_mi_bits": r26["26A_ring_and_zodiac_anatomy"]["within_ring_vs_circle_closure_domino"]["circle_wrap_closure_w_last_to_w0"]["excess_mi_bits"],
         },
     }
     (ROOT / "results/summary_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")

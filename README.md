@@ -3,15 +3,16 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24582518.svg)](https://doi.org/10.5281/zenodo.24582518)
 [![CI](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml/badge.svg)](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Reproducible](https://img.shields.io/badge/Reproducible-22%20Experiments%20%2B%205%20Figures%20%2B%20Tests-brightgreen.svg)](reproduce_all.py)
+[![Reproducible](https://img.shields.io/badge/Reproducible-26%20Experiments%20%2B%206%20Figures%20%2B%20CLI%20Bench-brightgreen.svg)](reproduce_all.py)
 
-This repository provides a self-contained, reproducible empirical test suite (`python3 reproduce_all.py`) and automated integrity/Markov-calibration tests (`python3 -m unittest discover -s tests -v`) investigating twenty-two concrete questions on Yale Beinecke MS 408 (the Voynich Manuscript):
+This repository provides a self-contained, reproducible empirical test suite (`python3 reproduce_all.py`), standalone 9-gate benchmark CLI (`python3 voynich_bench.py`), and automated integrity/Markov-calibration tests (`python3 -m unittest discover -s tests -v`) investigating twenty-six concrete questions on Yale Beinecke MS 408 (the Voynich Manuscript):
 
 1. **Discriminative Keyless Recovery Benchmarks (`exp1`–`exp2`)**: Partial keyless lexical recovery on **Michael A. Greshko's (2025, *Cryptologia*) official Naibbe cipher**, **3-slot tonal syllable scripts**, and **Cappelli-style 15th-century Latin contractions** vs. shuffled-null equivalence on MS 408.
 2. **Folio-Clustered Regularities, Multi-Transcriber Robustness & Dual-Scale Line Boundaries (`exp3`–`exp6`, `exp13`, `exp17`)**: Within-folio word reduplication, exhaustive `342`-pair `-r` vs. `-l` contrasts, opposing single-stroke shifts across **four independent transcriptions (EVA, FSG, Currier)**, **complete reset of orthographic `Ending -> Onset` coupling at mid-paragraph line wraps (`exp13`)**, and **survival of cross-line 1-edit stem/lexical priming (`exp17`)**.
 3. **Scribe-Hand (`Davis 2020`), Conjoint Bifolio Codicology, Lacunae & Within-Folio Markov Order (`exp7`–`exp12`, `exp14`, `exp20`)**: Agnostic Nested LOFO/LOQO CV, Leave-One-Scribe-Out (`LOSO`), **conjoint parchment bifolio (`$Q, $B`) similarity**, **within-quire leaf-lag flatness & physical lacunae (`exp20`)**, unsupervised A/B bimodality, constructive Markov-1 surrogates, and open-word-vocabulary `OOV` evaluation.
 4. **Key-Table Outlier Diagnostics & 6-Axis Comparative Structural Fingerprinting (`exp15`–`exp16`)**: Character-inventory richness/periodicity/acrostic tests on `f57v`, `f49v`, and `f66r`; controlled decomposition of `@L` vs. `@P` perplexity; and unified 6-axis fingerprinting against natural languages, **15th-century Italian diplomatic nomenclator+null ciphers**, **abjad+transposition**, **Rugg-style Cardan grilles**, and **line-resetting domino FSTs**.
 5. **High-Order Supra-Line Structure, Multi-Scale Constructive Sufficiency & Blind Topic Networks (`exp17`–`exp22`)**: Intra-folio **paragraph coherence**, fixed-100-word-block **lexical burstiness**, **length-controlled boundary & 1-edit neighborhood anatomy of `4,773` hapax legomena**, **9-gate constructive multi-scale & channel-capacity sufficiency (`~94.5%` residual lexical freedom)**, **paragraph-initial `p/f` gallows allomorph stripping**, and **blind text-only recovery of illustration sections within Currier A and B**.
+6. **Canonical Allomorph Peeling, 2-Stage De-Allomorphing Cryptanalysis, Lexical Bridges & Ring Anatomy (`exp23`–`exp26` + `voynich_bench.py`)**: Unsupervised **commutation stem peeling (`4,876` core stems)**, a **blind 2-stage de-allomorphing 4-gram ICM solver** (recovering **`19.0%`** on stateful-armored Pliny Naibbe where 1-stage collapses to `1.0%`, vs. noise on MS 408), **cross-section bridges & archival botanical twin audits**, **circular ring (`@R/@C`) start-spoke resets**, and a standalone **9-Gate Benchmark CLI (`voynich_bench.py`)**.
 
 ---
 
@@ -25,13 +26,17 @@ pip install -r requirements.txt   # or: pip install -r requirements-lock.txt
 # Run automated integrity & sequential Markov calibration unit tests (< 1s)
 python3 -m unittest discover -s tests -v
 
+# Evaluate any external candidate plaintext/ciphertext/generator on the 9-Gate & 6-Axis Benchmark (< 3s)
+python3 voynich_bench.py --demo
+# or: python3 voynich_bench.py --input candidate.txt --name MyHypothesis --json-out report.json
+
 # Regenerate publication vector figures from results/*.json (< 0.1s, stdlib only)
 python3 src/generate_figures.py
 
-# Structural reproduction (exp3–exp22 + figures from scratch, ~4–6 min depending on CPU)
+# Structural reproduction (exp3–exp23, exp25–exp26 + figures from scratch, ~4–6 min depending on CPU)
 python3 reproduce_all.py --fast-structural-only
 
-# Full 22-experiment reproduction including blind cipher solvers (~12–16 min)
+# Full 26-experiment reproduction including all blind 1-stage & 2-stage cipher solvers (~16–22 min)
 python3 reproduce_all.py
 ```
 
@@ -138,12 +143,29 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 
 - **9-Gate Joint Sufficiency & Residual Channel Capacity (`src/exp21_minimal_multiscale_generator_and_capacity.py`)**:
   - **Constructive Multi-Scale Scorecard (`21A`)**: Evaluating all 9 empirical gates simultaneously (`Char H2`, `Within-Line Domino MI`, `Line-Wrap Reset`, `Self-Valence Reduplication`, `OOV Pos+Domino Gain`, `Cross-Line Lev-1 Priming`, `100w Block Burstiness`, `Para-Start Hapax Spike`, and `Conjoint Bifolio Gap`), sequential Latin (`1/9`), uncoupled Rugg Cardan grilles (`3/9`), and memoryless line-resetting domino FSTs (`5/9`) fail multiple supra-line gates, whereas a minimal **3-scale hierarchical sheet-line automaton** (`bifolio Dirichlet stem mixture + 1-line stem cache + per-line resetting surface domino + boundary p/f & -m allomorphs`) passes **`9 / 9` gates**, and a **100%-lossless stateful line-resetting allomorphic cipher over Celsus Latin** passes **`7 / 9` gates** (missing only `Char H2 = 2.53` vs. `2.45` cap and `Self-Redup r = 0.00` due to unrepeated Classical Latin words; *both models serve strictly as sufficiency/capacity probes, not historical identifications*).
-  - **Residual Lexical Freedom & Keyless 4-Gram Opacity (`21B`)**: Correcting plug-in conditional entropy for finite cell size via 200x cell-size-matched permutations shows that all discovered surface constraints (`Currier Dialect + Layout Slot + Previous Word's Ending Class`) consume only **`0.556` bits/word** of MS 408's `10.194` bits/word unconditional word entropy, leaving **`9.638` bits/word (`94.5%`; held-out OOV cross-entropy `96.5%`) of unconstrained lexical choice per token**. Consistently, our stateful allomorphic Latin probe achieves **`100.0%` exact word recovery with the key** while reducing `exp1`'s blind keyless 4-gram ICM solver to **`0.60%` coverage (`4gLL = -5.242`, matching MS 408's `0.5%–0.8%`)**.
+  - **Residual Lexical Freedom & Keyless 4-Gram Opacity (`21B`)**: Correcting plug-in conditional entropy for finite cell size via 200x cell-size-matched permutations shows that all discovered surface constraints (`Currier Dialect + Layout Slot + Previous Word's Ending Class`) consume only **`0.559` bits/word** of MS 408's `10.194` bits/word unconditional word entropy, leaving **`9.636` bits/word (`94.5%`; held-out OOV cross-entropy `96.5%`) of unconstrained lexical choice per token**. Consistently, our stateful allomorphic Latin probe (7,500-word codebook) achieves **`100.0%` exact word recovery with the key** while reducing `exp1`'s blind keyless 4-gram ICM solver to **`0.60%` coverage (`4gLL = -5.242`; `~0.2%–0.6%` across CPU BLAS float implementations, matching MS 408's `0.5%–0.8%`)**.
 - **Paragraph-Initial Calligraphic Allomorphs & Blind Text-Only Section Recovery (`src/exp22_header_anatomy_and_topic_networks.py`)**:
   - **Adjudicating `Line 1, w_0` Hapaxes (`22A`)**: `53.6%` (`188 / 351`) of `len >= 4` paragraph-initial hapaxes begin with `p/f` gallows, and stripping/normalizing that leading `p/f` immediately collapses **`44.7%` into attested non-initial Voynich words** (`30.3%` into `>= 5x` core words, e.g., `fochor -> chor [208x]`, `fshor -> shor [95x]`, `pocheody -> cheody [82x]`, `pochaiin/pchaiin -> chaiin [48x]`, vs. `4.3%` shuffled-tail null — **`10.5x` enrichment**). Conversely, stripped `w_0` stems show **no significant specific echo inside their own paragraph's body** above other paragraphs on the same folio (`29.10%` vs. `28.01%`, 2,000x within-folio header permutation **`p = 0.170`**; weak `+2.46%` on generic 4-char substrings, `p = 0.012`) and **no coupling to same-folio `@L` diagram labels** (`17.6%` vs. `15.1%`, **`p = 0.420`**)—establishing that `w_0` hapaxes act primarily as calligraphic paragraph-opening initials (*litterae notabiliores*) rather than topical paragraph titles.
-  - **Blind Text-Only Section & Sub-Topic Discovery (`22B`)**: Spectral k-means over medium-frequency `@P` TF-IDF vectors (**zero `$I, $L, $Q, $H` metadata**) blindly recovers paleographic illustration sections across the full codex (`n = 201`, `k = 5`: **`NMI = 0.415` vs. `0.032` null, `p = 0.0005`, `73.1%` purity**), **strictly within Currier B** (`n = 82`, `k = 4`: **`NMI = 0.588` vs. `0.045` null, `p = 0.0005`, `ARI = 0.510`, `82.9%` purity**, cleanly isolating Balneological `19/20`, Starred Recipes `18/23`, and two Herbal-B modules), and **strictly within Currier A** (`n = 114`, `k = 2`: **`NMI = 0.377` vs. `0.027` null, `p = 0.0005`, `83.3%` purity**, grouping `16/16` Pharmaceutical folios via `qokeey, cheol, qokeol, sheol, okeol`).
+  - **Blind Text-Only Section & Sub-Topic Discovery (`22B`)**: Spectral k-means over medium-frequency `@P` TF-IDF vectors (**zero `$I, $L, $Q, $H` metadata**) blindly recovers paleographic illustration sections across the full codex (`n = 201`, `k = 5`: **`NMI = 0.415` vs. `0.032` null, `p = 0.0005`, `ARI = 0.187`, `73.1%` purity**), **strictly within Currier B** (`n = 82`, `k = 4`: **`NMI = 0.588` vs. `0.045` null, `p = 0.0005`, `ARI = 0.510`, `82.9%` purity**, cleanly isolating Balneological `19/20`, Starred Recipes `18/23`, and two Herbal-B modules), and **strictly within Currier A** (`n = 114`, `k = 2`: **`NMI = 0.377` vs. `0.027` null, `p = 0.0005`, `ARI = 0.403`, `83.3%` purity**, grouping `16/16` Pharmaceutical folios via `qokeey, cheol, qokeol, sheol, okeol`).
 
 ![Figure 5 — Multi-Scale Sufficiency, Channel Capacity & Topic Networks](figures/fig5_exp21_22_constructive_and_topics.svg)
+
+---
+
+### 7. Canonical Stem Peeling, 2-Stage De-Allomorphing Cryptanalysis, Bridges & Circular Rings (`exp23`–`exp26`)
+
+- **Unsupervised Allomorph Peeling — "Canonicalized MS 408" (`src/exp23_canonical_stem_peeling_and_reanalysis.py`)**:
+  - Without hardcoded affix lists, peeling empirically enriched boundary markers (`L1+L2`: paragraph-initial `p/f` + line-final/pre-gap `-m`) and Greenberg/Harris commutation prefixes (`L3`: `qo-, ch-, sh-, da-, ok-, ot-`) compresses MS 408's `@P` vocabulary from **`7,015` surface types $\to$ `4,876` core stems (`-30.5%`)**, lowering corpus hapax token density from **`13.71%` $\to$ `10.34%`** (matching Dante Italian `10.87%`, Zipf $\alpha = 1.162, R^2 = 0.967$) while **`4,876` distinct core stems still survive** (ruling out small hidden Rugg tables) and preserving single-scribe Quire-20 burstiness (`Fano = 1.091, z = +11.06`). On Quire-20 Starred Recipes, peeling raises rare-stem (`2 <= F <= 40`) intra-paragraph clustering from `z = +0.39 (p = 0.340)` to a marginal `z = +1.65 (p = 0.0625)` (all-stems `z = +3.42, p = 0.0010`), confirming that Quire-20 topic variation remains predominantly folio/block-scale rather than paragraph-isolated.
+- **Two-Stage De-Allomorphing Blind Keyless Solver (`src/exp24_two_stage_deallomorph_keyless_solver.py`)**:
+  - Wrapping Greshko's (2025) official Pliny Naibbe ciphertext in MS 408-style **line-resetting domino state prefixes (`qo/da/ok/ch/sh/ot/sa/yk`), paragraph `poa/fob` gallows, and line-final `-m`** collapses `exp1`'s 1-stage blind solver to **`1.0%` coverage (`4gLL = -5.122`)**, whereas our AST-verified **2-stage blind commutation peeler + 4-gram ICM solver** automatically strips `92%+` of the state armor and recovers **`19.0%` Celsus `>= 5`-char lexicon coverage (`+18.0%` gain, `4gLL = -3.801`, `58` words: `...ab i[is] et i[n] quibusdam... arundin[is]...`)**! Applied identically to Real MS 408, coverage remains at shuffled noise (`Full @P`: **`0.5%`**, `Currier A`: **`0.5%`**, `Currier B`: **`2.5%`**, `Italian`: **`0.8%`** vs. shuffled **`1.6%`**)—extending `exp1`'s falsification to **stateful allomorph-armored Naibbe/homophonic substitution ciphers** (while `ScopeCtrl_7500Word_Codebook_Latin` [`0.5%`] confirms that full word-level codebooks remain outside character-solver reach).
+- **Cross-Section Bridges & Archival Botanical Twin Audit (`src/exp25_cross_section_lexical_bridges.py`)**:
+  - **Explaining `exp22B` Sub-Modules (`25A`)**: Half (`9 / 18 = 50.0%`) of the `Herbal-A` folios that clustered with `16/16` `Pharmaceutical` folios belong to **Late Herbal Quires 15 & 17 (`f87–f96`)** vs. `1 / 77` (`1.3%`) elsewhere (**Fisher exact $p = 3.75\times 10^{-7}$**), while `Herbal-B`'s 2-module split tracks **Quire (`NMI = 0.462`) and Davis Scribe (`NMI = 0.322`)**.
+  - **Botanical Twin Falsification vs. Recipe Stem Bridge (`25B`–`25C`)**: Across all `11` same-dialect visual plant-twin pairs recorded by Petersen, FSG, Landini, and Stolfi in `ZL3b-n.txt` (`# Same plant as f102r2...`), rare peeled-stem overlap is **indistinguishable from unmatched `(Herbal, Pharma)` pairs (`1.68%` vs. `2.00%`, permutation `p = 0.655`)**, whereas within Currier B, **`Herbal-B` shares significantly more rare peeled stems with `Quire 20 Starred Recipes` (`3.08%`) than with `Balneological` (`2.46%`, permutation `p = 0.0020`)**.
+- **Circular Ring (`@R/@C`) Spoke Reset & Within-Dialect `@L <-> @P` Control (`src/exp26_diagram_labels_and_zodiac_rings.py`)**:
+  - **Spoke Reset on Physical Circles (`26A`)**: Across `123` `@R/@C` astronomical/Zodiac ring lines (`2,050` tokens), adjacent words around the ring exhibit strong `Ending -> Onset` domino coupling (**`+0.1618` bits, `z = +29.59, p = 0.0005`**), yet **where the circle closes back onto its starting spoke (`w_{last} -> w_0`), domino coupling drops to zero (`-0.0965` bits, `p = 0.946`)**—proving scribes began and ended circular rings as discrete linear segments! Adjacent Zodiac calendar medallions (`f70v1..f73v`) also outscore distant medallions (`cos = +0.057` vs. `-0.119`, `p = 0.0185`).
+  - **Dialect Confounding in `@L <-> @P` Matching (`26B`)**: While pooling all `31` `@L+@P` folios creates an apparent same-folio `@L`-in-`@P` match (`9.92%` vs. `6.65%`, `p = 0.0015`) driven by Currier A/B separation, **controlling strictly within Currier A (`15` Pharma folios: `5.80%` vs. `5.63%`, `p = 0.437`; peeled stems `p = 0.700`) and within Currier B (`11` folios: `18.54%` vs. `16.00%`, `p = 0.114`) eliminates folio-specific label-to-prose stem matching**.
+
+![Figure 6 — Canonical Stem Peeling, 2-Stage Solver, Bridges & Rings](figures/fig6_exp23_26_canonical_and_bridges.svg)
 
 ---
 
@@ -167,7 +189,7 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   title        = {{Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {1.7.0},
+  version      = {1.8.0},
   doi          = {10.5281/zenodo.24582518},
   url          = {https://doi.org/10.5281/zenodo.24582518}
 }

@@ -1,0 +1,267 @@
+{
+  "25A_subcluster_confounder_dissection": {
+    "Herbal_B_two_modules": {
+      "n_folios": 32,
+      "nmi_with_davis_scribe_H": 0.322,
+      "nmi_with_quire_Q": 0.4618,
+      "nmi_with_early_vs_late_codex": 0.1274,
+      "modules": [
+        {
+          "module_id": 0,
+          "n_folios": 16,
+          "folios": [
+            "f26r",
+            "f26v",
+            "f31r",
+            "f31v",
+            "f34r",
+            "f34v",
+            "f41r",
+            "f41v",
+            "f43r",
+            "f43v",
+            "f46r",
+            "f46v",
+            "f48r",
+            "f48v",
+            "f57r",
+            "f66v"
+          ],
+          "scribe_counts": {
+            "2": 10,
+            "5": 6
+          },
+          "quire_counts": {
+            "D": 4,
+            "E": 2,
+            "F": 8,
+            "H": 2
+          },
+          "top_words": [
+            "ytedy",
+            "qotedy",
+            "yteedy",
+            "qokedy",
+            "cheos",
+            "cheody"
+          ]
+        },
+        {
+          "module_id": 1,
+          "n_folios": 16,
+          "folios": [
+            "f33r",
+            "f33v",
+            "f39r",
+            "f39v",
+            "f40r",
+            "f40v",
+            "f50r",
+            "f50v",
+            "f55r",
+            "f55v",
+            "f94r",
+            "f94v",
+            "f95r1",
+            "f95r2",
+            "f95v1",
+            "f95v2"
+          ],
+          "scribe_counts": {
+            "2": 10,
+            "3": 6
+          },
+          "quire_counts": {
+            "E": 6,
+            "G": 4,
+            "Q": 6
+          },
+          "top_words": [
+            "okar",
+            "okaiin",
+            "qokaiin",
+            "okain",
+            "okal",
+            "chdy"
+          ]
+        }
+      ]
+    },
+    "Pharma_clustered_Herbal_A_folios": {
+      "n_herbal_a_in_pharma_cluster": 18,
+      "folios": [
+        "f17v",
+        "f38v",
+        "f3r",
+        "f4v",
+        "f51r",
+        "f51v",
+        "f52v",
+        "f54r",
+        "f54v",
+        "f87r",
+        "f87v",
+        "f90r1",
+        "f90r2",
+        "f90v1",
+        "f90v2",
+        "f93r",
+        "f96r",
+        "f96v"
+      ],
+      "n_late_quires_f87_to_f96_in_cluster": 9,
+      "n_late_quires_f87_to_f96_outside_cluster": 1,
+      "fisher_p_late_codex_enrichment": 3.7481669410098553e-07
+    }
+  },
+  "25B_archival_botanical_twin_test": {
+    "n_same_dialect_botanical_pairs": 11,
+    "pairs": [
+      [
+        "f100r",
+        "f90v1"
+      ],
+      [
+        "f100r",
+        "f90v2"
+      ],
+      [
+        "f102r1",
+        "f1v"
+      ],
+      [
+        "f102r1",
+        "f37v"
+      ],
+      [
+        "f102r2",
+        "f18v"
+      ],
+      [
+        "f102r2",
+        "f23r"
+      ],
+      [
+        "f102r2",
+        "f32v"
+      ],
+      [
+        "f102r2",
+        "f47v"
+      ],
+      [
+        "f102v1",
+        "f19r"
+      ],
+      [
+        "f39r",
+        "f95r2"
+      ],
+      [
+        "f96v",
+        "f99r"
+      ]
+    ],
+    "obs_rare_peeled_stem_jaccard_pct": 1.6794,
+    "unmatched_herbal_pharma_jaccard_pct": 2.0031,
+    "perm_p": 0.65517,
+    "sample_archival_notes": [
+      {
+        "source": "f1v",
+        "target": "f102r1",
+        "note": "# Same plant as f102r1[3,2] (Petersen, Stolfi)"
+      },
+      {
+        "source": "f18v",
+        "target": "f102r2",
+        "note": "# Same plant as f102r2[3,1] ? (FSG, Stolfi)"
+      },
+      {
+        "source": "f19r",
+        "target": "f102v1",
+        "note": "# Same plant as f102v1[2,2] ? (Stolfi)"
+      },
+      {
+        "source": "f23r",
+        "target": "f102r2",
+        "note": "# Same plant as f102r2[3,1] (FSG, GL)"
+      },
+      {
+        "source": "f32v",
+        "target": "f102r2",
+        "note": "# Same plant as f102r2[1,2] ? (FSG, Stolfi)"
+      },
+      {
+        "source": "f37v",
+        "target": "f102r1",
+        "note": "# Same plant as f102r1[3,1] ? (Stolfi)"
+      },
+      {
+        "source": "f39r",
+        "target": "f95r2",
+        "note": "# Same plant as f95r2 ? (Stolfi)"
+      },
+      {
+        "source": "f47v",
+        "target": "f102r2",
+        "note": "# Same plant as f102r2[1,1] (Petersen)"
+      },
+      {
+        "source": "f48r",
+        "target": "f89v2",
+        "note": "# Same plant as f89v2[3,4] ? (Stolfi)"
+      },
+      {
+        "source": "f48v",
+        "target": "f89v1",
+        "note": "# Same plant as f89v[1,4] ? (Stolfi)"
+      }
+    ]
+  },
+  "25C_cross_section_rare_stem_bridges": {
+    "Currier_A_Herbal_to_Pharma": {
+      "n_rare_peeled_stems_shared_prose": 247,
+      "sample_shared_prose_stems": [
+        "aiiin",
+        "aiir",
+        "air",
+        "aldy",
+        "aly",
+        "araiin",
+        "aral",
+        "arody",
+        "ary",
+        "cfhy",
+        "cham",
+        "chdy",
+        "cheal",
+        "cheas",
+        "checkhey"
+      ],
+      "n_rare_peeled_stems_shared_with_pharma_L_labels": 33,
+      "shared_label_stems": [
+        "air",
+        "aldy",
+        "aly",
+        "aral",
+        "aram",
+        "arody",
+        "ary",
+        "chdy",
+        "ches",
+        "cpheor",
+        "dan",
+        "dary",
+        "kechy",
+        "keeos",
+        "ockhy"
+      ]
+    },
+    "Currier_B_Herbal_to_Recipes_vs_Balneo": {
+      "herbal_b_to_recipes_rare_jaccard_pct": 3.0795,
+      "herbal_b_to_balneo_rare_jaccard_pct": 2.4564,
+      "balneo_to_recipes_rare_jaccard_pct": 4.9119,
+      "perm_p_herbal_closer_to_recipes_than_balneo": 0.002
+    }
+  }
+}

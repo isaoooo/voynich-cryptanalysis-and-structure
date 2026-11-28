@@ -1,0 +1,384 @@
+{
+  "26A_ring_and_zodiac_anatomy": {
+    "ring_start_pos0_vs_interior": {
+      "n_rings": 123,
+      "n_ring_tokens": 2050,
+      "pos0_pf_gallows_pct": 4.88,
+      "interior_pf_gallows_pct": 2.02,
+      "fisher_p_pf_gallows": 0.04905645466717634,
+      "pos0_hapax_pct": 47.15,
+      "interior_hapax_pct": 39.13,
+      "fisher_p_hapax": 0.08686824894797801
+    },
+    "within_ring_vs_circle_closure_domino": {
+      "within_ring_adjacent": {
+        "n_pairs": 1927,
+        "obs_mi_bits": 0.20093,
+        "shuffled_null_mi_bits": 0.03915,
+        "excess_mi_bits": 0.16179,
+        "z_score": 29.59,
+        "perm_p": 0.0005
+      },
+      "within_ring_matched_N_excess_mi_bits": 0.0988,
+      "circle_wrap_closure_w_last_to_w0": {
+        "n_pairs": 68,
+        "obs_mi_bits": 0.46731,
+        "shuffled_null_mi_bits": 0.56384,
+        "excess_mi_bits": -0.09653,
+        "z_score": -1.51,
+        "perm_p": 0.94603
+      }
+    },
+    "zodiac_calendar_sequence_similarity": {
+      "n_zodiac_subfolios": 12,
+      "folios": [
+        "f70v2",
+        "f70v1",
+        "f71r",
+        "f71v",
+        "f72r1",
+        "f72r2",
+        "f72r3",
+        "f72v3",
+        "f72v2",
+        "f72v1",
+        "f73r",
+        "f73v"
+      ],
+      "adjacent_medallion_mean_cos": 0.0566,
+      "non_adjacent_medallion_mean_cos": -0.1188,
+      "perm_p_adjacent_gt_null": 0.01849
+    }
+  },
+  "26B_whole_body_prose_to_label_coupling": {
+    "All_Shared_LP_Folios": {
+      "n_folios": 31,
+      "exact_label_in_same_folio_prose_pct": 9.92,
+      "exact_cross_folio_null_pct": 6.65,
+      "exact_perm_p": 0.0015,
+      "specific_peeled_stem_same_folio_pct": 5.93,
+      "specific_peeled_stem_cross_folio_null_pct": 3.7,
+      "specific_stem_perm_p": 0.11344,
+      "sample_same_folio_matches": [
+        {
+          "folio": "f102v1",
+          "exact_matches": [
+            "okeody"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f102v2",
+          "exact_matches": [
+            "cheor"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f66r",
+          "exact_matches": [
+            "daiin",
+            "dary",
+            "qokal"
+          ],
+          "specific_stem_matches": [
+            "dary"
+          ]
+        },
+        {
+          "folio": "f67r2",
+          "exact_matches": [
+            "air",
+            "daiin",
+            "dal",
+            "ofar"
+          ],
+          "specific_stem_matches": [
+            "oaiin",
+            "odal",
+            "ofar"
+          ]
+        },
+        {
+          "folio": "f68r1",
+          "exact_matches": [
+            "otor"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f69r",
+          "exact_matches": [
+            "chey",
+            "daiin"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f75v",
+          "exact_matches": [
+            "dal",
+            "lol",
+            "olol",
+            "otedy",
+            "oteey"
+          ],
+          "specific_stem_matches": [
+            "lkar",
+            "olol"
+          ]
+        },
+        {
+          "folio": "f77r",
+          "exact_matches": [
+            "otedy"
+          ],
+          "specific_stem_matches": []
+        }
+      ]
+    },
+    "Pharmaceutical_Jar_Folios_Only": {
+      "n_folios": 15,
+      "exact_label_in_same_folio_prose_pct": 5.8,
+      "exact_cross_folio_null_pct": 5.6,
+      "exact_perm_p": 0.42679,
+      "specific_peeled_stem_same_folio_pct": 1.94,
+      "specific_peeled_stem_cross_folio_null_pct": 3.53,
+      "specific_stem_perm_p": 0.68866,
+      "sample_same_folio_matches": [
+        {
+          "folio": "f102v1",
+          "exact_matches": [
+            "okeody"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f102v2",
+          "exact_matches": [
+            "cheor"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f88r",
+          "exact_matches": [
+            "okol"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f89r1",
+          "exact_matches": [
+            "chol"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f89r2",
+          "exact_matches": [
+            "cheody",
+            "opcheor"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f89v2",
+          "exact_matches": [
+            "chody",
+            "sheol"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f99r",
+          "exact_matches": [
+            "dar",
+            "okeoly",
+            "okor"
+          ],
+          "specific_stem_matches": [
+            "okeoly"
+          ]
+        },
+        {
+          "folio": "f99v",
+          "exact_matches": [
+            "chor",
+            "dar",
+            "doldam",
+            "oldy"
+          ],
+          "specific_stem_matches": [
+            "oldam"
+          ]
+        }
+      ]
+    },
+    "Within_Currier_A_Only": {
+      "n_folios": 15,
+      "exact_label_in_same_folio_prose_pct": 5.8,
+      "exact_cross_folio_null_pct": 5.63,
+      "exact_perm_p": 0.43728,
+      "specific_peeled_stem_same_folio_pct": 1.94,
+      "specific_peeled_stem_cross_folio_null_pct": 3.56,
+      "specific_stem_perm_p": 0.70015,
+      "sample_same_folio_matches": [
+        {
+          "folio": "f102v1",
+          "exact_matches": [
+            "okeody"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f102v2",
+          "exact_matches": [
+            "cheor"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f88r",
+          "exact_matches": [
+            "okol"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f89r1",
+          "exact_matches": [
+            "chol"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f89r2",
+          "exact_matches": [
+            "cheody",
+            "opcheor"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f89v2",
+          "exact_matches": [
+            "chody",
+            "sheol"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f99r",
+          "exact_matches": [
+            "dar",
+            "okeoly",
+            "okor"
+          ],
+          "specific_stem_matches": [
+            "okeoly"
+          ]
+        },
+        {
+          "folio": "f99v",
+          "exact_matches": [
+            "chor",
+            "dar",
+            "doldam",
+            "oldy"
+          ],
+          "specific_stem_matches": [
+            "oldam"
+          ]
+        }
+      ]
+    },
+    "Within_Currier_B_Only": {
+      "n_folios": 11,
+      "exact_label_in_same_folio_prose_pct": 18.54,
+      "exact_cross_folio_null_pct": 16.0,
+      "exact_perm_p": 0.11444,
+      "specific_peeled_stem_same_folio_pct": 12.25,
+      "specific_peeled_stem_cross_folio_null_pct": 7.5,
+      "specific_stem_perm_p": 0.12544,
+      "sample_same_folio_matches": [
+        {
+          "folio": "f66r",
+          "exact_matches": [
+            "daiin",
+            "dary",
+            "qokal"
+          ],
+          "specific_stem_matches": [
+            "dary"
+          ]
+        },
+        {
+          "folio": "f75v",
+          "exact_matches": [
+            "dal",
+            "lol",
+            "olol",
+            "otedy",
+            "oteey"
+          ],
+          "specific_stem_matches": [
+            "lkar",
+            "olol"
+          ]
+        },
+        {
+          "folio": "f77r",
+          "exact_matches": [
+            "otedy"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f77v",
+          "exact_matches": [
+            "shedy"
+          ],
+          "specific_stem_matches": [
+            "chedal"
+          ]
+        },
+        {
+          "folio": "f78r",
+          "exact_matches": [
+            "dar"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f80r",
+          "exact_matches": [
+            "okaly",
+            "olky"
+          ],
+          "specific_stem_matches": [
+            "okan",
+            "olky"
+          ]
+        },
+        {
+          "folio": "f82r",
+          "exact_matches": [
+            "okal"
+          ],
+          "specific_stem_matches": []
+        },
+        {
+          "folio": "f82v",
+          "exact_matches": [
+            "okain",
+            "olkeedy",
+            "olkol",
+            "oteedy"
+          ],
+          "specific_stem_matches": []
+        }
+      ]
+    }
+  }
+}

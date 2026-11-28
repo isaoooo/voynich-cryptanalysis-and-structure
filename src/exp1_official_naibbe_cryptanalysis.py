@@ -213,6 +213,11 @@ def cluster_role_subset(role_indices, W, u_sym, V, rng):
     ctx = np.hstack([np.sqrt(rp), np.sqrt(cp)])
     ctx /= np.linalg.norm(ctx, axis=1, keepdims=True) + 1e-12
     U_svd, _, _ = np.linalg.svd(ctx, full_matrices=False)
+    # Canonicalize SVD column signs so cross-platform BLAS implementations (Accelerate vs OpenBLAS) match
+    max_abs_rows = np.argmax(np.abs(U_svd), axis=0)
+    col_signs = np.sign(U_svd[max_abs_rows, np.arange(U_svd.shape[1])])
+    col_signs[col_signs == 0] = 1.0
+    U_svd = U_svd * col_signs
     emb = U_svd[:, :min(V, m)]
     emb /= np.linalg.norm(emb, axis=1, keepdims=True) + 1e-12
 

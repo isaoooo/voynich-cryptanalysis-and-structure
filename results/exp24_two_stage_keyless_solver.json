@@ -1,0 +1,249 @@
+{
+  "PosCtrl_StatefulArmor_Pliny_Naibbe_Latin": {
+    "stage1_peeler_diagnostics": {
+      "n_tokens": 33750,
+      "pct_tokens_commutation_peeled": 96.7,
+      "discovered_p0_leads": [
+        "fob",
+        "fod",
+        "poa",
+        "poc",
+        "fo",
+        "po"
+      ],
+      "discovered_end_tails": [
+        "m"
+      ],
+      "n_discovered_commutation_prefixes": 7
+    },
+    "one_stage_exp1_solver": {
+      "lm4_bits": -5.1218,
+      "lex5_cov_pct": 1.0,
+      "unique_lex5": 4,
+      "sample": "uc c e n t e u e n c ac tum seu an t c u e re q eo in s ae in i m s t et",
+      "train_4g_obj": -4.8056
+    },
+    "two_stage_deallomorph_solver": {
+      "lm4_bits": -3.8006,
+      "lex5_cov_pct": 19.0,
+      "unique_lex5": 58,
+      "sample": "ab i et i quibusdam si m u re eo ut f ic os a r u n d in i l a o i m at n a et",
+      "train_4g_obj": -3.724
+    },
+    "lex5_coverage_gain_pct": 18.0
+  },
+  "ScopeCtrl_7500Word_Codebook_Latin": {
+    "stage1_peeler_diagnostics": {
+      "n_tokens": 9720,
+      "pct_tokens_commutation_peeled": 100.0,
+      "discovered_p0_leads": [
+        "fob",
+        "fod",
+        "fof",
+        "foh",
+        "poa",
+        "poc",
+        "poe",
+        "pog",
+        "fo",
+        "po"
+      ],
+      "discovered_end_tails": [
+        "m"
+      ],
+      "n_discovered_commutation_prefixes": 8
+    },
+    "one_stage_exp1_solver": {
+      "lm4_bits": -5.211,
+      "lex5_cov_pct": 0.8,
+      "unique_lex5": 3,
+      "sample": "a r o aes m n b o e s r i a p a p l f e s n o u a i a ea se s r",
+      "train_4g_obj": -4.8287
+    },
+    "two_stage_deallomorph_solver": {
+      "lm4_bits": -4.9973,
+      "lex5_cov_pct": 0.5,
+      "unique_lex5": 2,
+      "sample": "t i o ne d t c e e m ii de e vis p u tus n d r s t ac ae m c i o uri r",
+      "train_4g_obj": -4.8257
+    },
+    "lex5_coverage_gain_pct": -0.3
+  },
+  "Voynich_MS408_Full_P_Latin": {
+    "stage1_peeler_diagnostics": {
+      "n_tokens": 34826,
+      "pct_tokens_commutation_peeled": 58.3,
+      "discovered_p0_leads": [
+        "fch",
+        "kch",
+        "ksh",
+        "pch",
+        "pod",
+        "pol",
+        "psh",
+        "tch",
+        "tsh",
+        "fc"
+      ],
+      "discovered_end_tails": [
+        "g",
+        "m"
+      ],
+      "n_discovered_commutation_prefixes": 6
+    },
+    "one_stage_exp1_solver": {
+      "lm4_bits": -5.2821,
+      "lex5_cov_pct": 1.1,
+      "unique_lex5": 4,
+      "sample": "salute m p l se e l a i u q o t e d v u s s as t e g t as p t ei c u",
+      "train_4g_obj": -4.8309
+    },
+    "two_stage_deallomorph_solver": {
+      "lm4_bits": -5.2383,
+      "lex5_cov_pct": 0.5,
+      "unique_lex5": 2,
+      "sample": "u n s q t c u o u v u as q m s m q l c u g q e u a q o u n q",
+      "train_4g_obj": -4.8652
+    },
+    "lex5_coverage_gain_pct": -0.6
+  },
+  "Voynich_Currier_A_Only_Latin": {
+    "stage1_peeler_diagnostics": {
+      "n_tokens": 11231,
+      "pct_tokens_commutation_peeled": 60.6,
+      "discovered_p0_leads": [
+        "kch",
+        "pch",
+        "tch",
+        "tsh",
+        "kc",
+        "ko",
+        "ks",
+        "pc",
+        "po",
+        "tc"
+      ],
+      "discovered_end_tails": [
+        "d",
+        "g",
+        "m"
+      ],
+      "n_discovered_commutation_prefixes": 7
+    },
+    "one_stage_exp1_solver": {
+      "lm4_bits": -5.188,
+      "lex5_cov_pct": 0.0,
+      "unique_lex5": 0,
+      "sample": "i g n m is s o i o os ii u u l e e u g r t g l o l o ac vi l anc usum",
+      "train_4g_obj": -4.7921
+    },
+    "two_stage_deallomorph_solver": {
+      "lm4_bits": -5.2138,
+      "lex5_cov_pct": 0.5,
+      "unique_lex5": 2,
+      "sample": "an t t i t n c t i t s u g eit l t ea f v sint o l s l d n id s n l",
+      "train_4g_obj": -4.8061
+    },
+    "lex5_coverage_gain_pct": 0.5
+  },
+  "Voynich_Currier_B_Only_Latin": {
+    "stage1_peeler_diagnostics": {
+      "n_tokens": 23047,
+      "pct_tokens_commutation_peeled": 58.9,
+      "discovered_p0_leads": [
+        "kch",
+        "pch",
+        "pol",
+        "psh",
+        "tch",
+        "tsh",
+        "kc",
+        "pa",
+        "pc",
+        "pd"
+      ],
+      "discovered_end_tails": [
+        "g",
+        "m"
+      ],
+      "n_discovered_commutation_prefixes": 6
+    },
+    "one_stage_exp1_solver": {
+      "lm4_bits": -5.1217,
+      "lex5_cov_pct": 1.1,
+      "unique_lex5": 4,
+      "sample": "n n c e p r q at t g u s a i r n tam p p ic t e q r usus vi p u e n",
+      "train_4g_obj": -4.7577
+    },
+    "two_stage_deallomorph_solver": {
+      "lm4_bits": -5.0761,
+      "lex5_cov_pct": 2.5,
+      "unique_lex5": 8,
+      "sample": "o o t b os o ore m eas re e r o et is m e r ii e n m res m s n u e m o",
+      "train_4g_obj": -4.8389
+    },
+    "lex5_coverage_gain_pct": 1.4
+  },
+  "Voynich_MS408_Full_P_Italian": {
+    "stage1_peeler_diagnostics": {
+      "n_tokens": 34826,
+      "pct_tokens_commutation_peeled": 58.3,
+      "discovered_p0_leads": [
+        "fch",
+        "kch",
+        "ksh",
+        "pch",
+        "pod",
+        "pol",
+        "psh",
+        "tch",
+        "tsh",
+        "fc"
+      ],
+      "discovered_end_tails": [
+        "g",
+        "m"
+      ],
+      "n_discovered_commutation_prefixes": 6
+    },
+    "one_stage_exp1_solver": {
+      "lm4_bits": -4.9238,
+      "lex5_cov_pct": 0.3,
+      "unique_lex5": 1,
+      "sample": "h c r saio t r t o ir cos vo ai cor u r co ai ma d o tai c p e io or s s s v",
+      "train_4g_obj": -4.7058
+    },
+    "two_stage_deallomorph_solver": {
+      "lm4_bits": -4.9756,
+      "lex5_cov_pct": 0.8,
+      "unique_lex5": 3,
+      "sample": "r t m n gir u d r r p non n ir d t r po e ed n u r t o o n reo a e ad",
+      "train_4g_obj": -4.7187
+    },
+    "lex5_coverage_gain_pct": 0.5
+  },
+  "NegCtrl_WordShuffled_Voynich_Latin": {
+    "stage1_peeler_diagnostics": {
+      "n_tokens": 34826,
+      "pct_tokens_commutation_peeled": 56.7,
+      "discovered_p0_leads": [],
+      "discovered_end_tails": [],
+      "n_discovered_commutation_prefixes": 6
+    },
+    "one_stage_exp1_solver": {
+      "lm4_bits": -5.1457,
+      "lex5_cov_pct": 0.5,
+      "unique_lex5": 2,
+      "sample": "d sua ita o t a r et e et i r u sic suae i r o v ea a u si p u u e l sui u",
+      "train_4g_obj": -4.8433
+    },
+    "two_stage_deallomorph_solver": {
+      "lm4_bits": -5.2531,
+      "lex5_cov_pct": 1.6,
+      "unique_lex5": 6,
+      "sample": "a m is et f m r n m q e e q i si lu v m t is s a i os m e q e n c",
+      "train_4g_obj": -4.8945
+    },
+    "lex5_coverage_gain_pct": 1.1
+  }
+}

@@ -36,13 +36,22 @@ from exp12_block_markov_oov_and_stratum_models import fit_open_vocab_char_models
 
 
 class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
-    def test_exp1_solver_never_reads_naibbe_tables(self):
-        src = (ROOT / "src/exp1_official_naibbe_cryptanalysis.py").read_text(encoding="utf-8")
-        tree = ast.parse(src)
-        for node in ast.walk(tree):
-            if isinstance(node, ast.FunctionDef) and node.name in ("blind_segment_stream", "blind_solve_naibbe"):
-                seg = ast.get_source_segment(src, node) or ""
+    def test_exp1_and_exp24_solvers_never_read_cipher_tables(self):
+        src1 = (ROOT / "src/exp1_official_naibbe_cryptanalysis.py").read_text(encoding="utf-8")
+        tree1 = ast.parse(src1)
+        for node in ast.walk(tree1):
+            if isinstance(node, ast.FunctionDef) and node.name in ("unsupervised_naibbe_segment", "solve_bipartite_naibbe"):
+                seg = ast.get_source_segment(src1, node) or ""
                 self.assertNotIn("naibbe_tables", seg)
+
+        src24 = (ROOT / "src/exp24_two_stage_deallomorph_keyless_solver.py").read_text(encoding="utf-8")
+        tree24 = ast.parse(src24)
+        for node in ast.walk(tree24):
+            if isinstance(node, ast.FunctionDef) and node.name in ("blind_stage1_strip_state_armor", "blind_one_vs_two_stage_solve"):
+                seg = ast.get_source_segment(src24, node) or ""
+                self.assertNotIn("naibbe_tables", seg)
+                self.assertNotIn("dom_prefs", seg)
+                self.assertNotIn("para0_prefs", seg)
 
     def test_ivtff_parser_determinism_and_uncertainty_filter(self):
         lines1, toks1, meta1 = parse_ivtff(str(ROOT / "data/ZL3b-n.txt"), exclude_uncertain=True)
@@ -151,7 +160,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 23):
+        for i in range(1, 27):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -183,13 +192,14 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         mant_adj = f"{p_adj:.2e}".split("e")[0]
         self.assertIn(mant_adj, readme)
 
-        # Verify all 5 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
+        # Verify all 6 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
         expected_svgs = [
             "figures/fig1_exp13_line_break_reset.svg",
             "figures/fig2_exp14_conjoint_bifolio_similarity.svg",
             "figures/fig3_exp16_structural_fingerprint_pca.svg",
             "figures/fig4_exp17_20_high_order_structure.svg",
             "figures/fig5_exp21_22_constructive_and_topics.svg",
+            "figures/fig6_exp23_26_canonical_and_bridges.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -197,7 +207,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             self.assertTrue(svg_path.is_file(), f"Missing {rel_svg}")
             ET.fromstring(svg_path.read_text(encoding="utf-8"))
 
-        # Verify exp17-exp22 invariants
+        # Verify exp17-exp26 invariants & README exact entropy sync
         r17 = json.loads((ROOT / "results/exp17_cross_line_priming.json").read_text(encoding="utf-8"))
         self.assertGreater(r17["Voynich_MS408_Real"]["within_folio_interior_adjacent_line_test"]["levenshtein_1_variant_d1"]["z_score"], 5.0)
         self.assertLess(abs(r17["Controls"]["Gen_LineReset_Domino_FST"]["levenshtein_1_variant_d1"]["z_score"]), 2.0)
@@ -220,9 +230,28 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r21["21A_nine_constraint_joint_scorecard"]["Voynich_MS408_Real"]["n_gates_passed"], 9)
         self.assertEqual(r21["21A_nine_constraint_joint_scorecard"]["Gen_Hierarchical_Sheet_Line_Automaton"]["n_gates_passed"], 9)
         self.assertEqual(r21["21B_channel_capacity_and_keyless_opacity"]["stateful_allomorphic_latin_probe"]["with_key_exact_word_recovery_pct"], 100.0)
+        cap21 = r21["21B_channel_capacity_and_keyless_opacity"]["ms408_empirical_word_entropy_decomposition"]
+        self.assertIn(f"`{cap21['bias_corrected_mi_consumed_by_surface_constraints_bits']:.3f}`", readme)
+        self.assertIn(f"`{cap21['bias_corrected_residual_word_entropy_bits']:.3f}`", readme)
 
         r22 = json.loads((ROOT / "results/exp22_header_and_topics.json").read_text(encoding="utf-8"))
         self.assertGreater(r22["22B_unsupervised_lexical_topic_clustering"]["Strictly_Within_Currier_B_4_Sections"]["nmi"], 0.5)
+
+        r23 = json.loads((ROOT / "results/exp23_canonical_peeling.json").read_text(encoding="utf-8"))
+        self.assertLess(
+            r23["23A_vocabulary_and_zipf_under_peeling"]["Voynich_MS408_Commutation_Peeled_Core_L1_L2_L3"]["n_unique_types"],
+            r23["23A_vocabulary_and_zipf_under_peeling"]["Voynich_MS408_Raw_Surface"]["n_unique_types"],
+        )
+
+        r24 = json.loads((ROOT / "results/exp24_two_stage_keyless_solver.json").read_text(encoding="utf-8"))
+        self.assertGreater(
+            r24["PosCtrl_StatefulArmor_Pliny_Naibbe_Latin"]["two_stage_deallomorph_solver"]["lex5_cov_pct"],
+            r24["PosCtrl_StatefulArmor_Pliny_Naibbe_Latin"]["one_stage_exp1_solver"]["lex5_cov_pct"] + 5.0,
+        )
+
+        r26 = json.loads((ROOT / "results/exp26_rings_and_labels.json").read_text(encoding="utf-8"))
+        self.assertGreater(r26["26A_ring_and_zodiac_anatomy"]["within_ring_vs_circle_closure_domino"]["within_ring_adjacent"]["excess_mi_bits"], 0.10)
+        self.assertTrue((ROOT / "voynich_bench.py").is_file())
 
         for sub in ("src", "results", "tests", "figures"):
             for p in (ROOT / sub).glob("*"):

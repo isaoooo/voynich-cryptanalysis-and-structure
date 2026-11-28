@@ -223,17 +223,8 @@ def run_exp22():
     ]
     pf_pstart_haps = [w for w in pstart_haps if w[0] in ("p", "f")]
 
-    # Synthetic length-matched `p/f`-initial control words generated from MS 408 char 3-gram
+    # Shuffled-tail controls: preserve exact `p/f` prefix and character multiset of `pf_pstart_haps`
     rng = np.random.default_rng(2201)
-    non_pf_pool = [w for w in p_words if len(w) >= 3 and w[0] not in ("p", "f")]
-    # Null comparison: take random interior hapaxes (non-`p/f`) and prepend `'p'`, vs real `pf_pstart_haps`!
-    int_haps = [
-        t.word
-        for ln in p_lines
-        for idx, t in enumerate(ln.tokens)
-        if not (ln.is_para_start_line and idx == 0) and 0 < idx < len(ln.tokens) - 1 and t.word in hapax and len(t.word) >= 4
-    ]
-    # Also char-shuffled internal body of `pf_pstart_haps` (preserving `p/f` prefix and exact character multiset!)
     shuf_pf_controls = []
     for w in pf_pstart_haps:
         lead = w[:2] if w[:2] in ("po", "fo", "pc", "fc") else w[:1]

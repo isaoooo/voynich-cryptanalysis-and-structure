@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 490" width="920" height="490" role="img" aria-label="Figure 6: Canonical Stem Peeling, 2-Stage Keyless Solver, Section Bridges &amp; Ring Spoke Reset (exp23–26)">
+  <title>Figure 6: Canonical Stem Peeling, 2-Stage Keyless Solver, Section Bridges &amp; Ring Spoke Reset (exp23–26)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="488" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="32" class="title">Fig. 6 — Canonical Stem Peeling, 2-Stage Solver, Section Bridges &amp; Ring Anatomy (exp23–26)</text>
+  <text x="28" y="50" class="note">Peeling surface allomorphs (exp23), testing 2-stage keyless recovery (exp24), mapping bridges/twins (exp25), and auditing @R/@C &amp; @L (exp26).</text>
+  <rect x="24" y="62" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="84" class="subtitle">A. Unsupervised Surface Allomorph Peeling (exp23A)</text>
+  <text x="38" y="105" class="badge" style="fill:#334155">Unique Stem Types &amp; Hapax Token Share (% of corpus):</text>
+  <text x="168.0" y="134.0" text-anchor="end" class="axis" style="fill:#1e293b;font-weight:500">MS 408 Raw Surface</text>
+  <rect x="176.0" y="123.0" width="120.7" height="14" rx="3" fill="#64748b"/>
+  <text x="302.7" y="134.0" class="val" style="font-size:10px">7,015 types (13.7% hapax)</text>
+  <text x="168.0" y="168.0" text-anchor="end" class="axis" style="fill:#1e293b;font-weight:500">Boundary Norm (L1+L2)</text>
+  <rect x="176.0" y="157.0" width="116.8" height="14" rx="3" fill="#3b82f6"/>
+  <text x="298.8" y="168.0" class="val" style="font-size:10px">6,791 types (13.3% hapax)</text>
+  <text x="168.0" y="202.0" text-anchor="end" class="axis" style="fill:#1e293b;font-weight:500">Peeled Core (L1+L2+L3)</text>
+  <rect x="176.0" y="191.0" width="83.9" height="14" rx="3" fill="#1d4ed8"/>
+  <text x="265.9" y="202.0" class="val" style="font-size:10px">4,876 types (10.3% hapax)</text>
+  <text x="38" y="244" class="axis" style="font-size:9.5px">4,876 core stems survive (-30.5%); Zipf α=1.16; Q20 peeled Fano=1.091 (z=+11.1).</text>
+  <rect x="468" y="62" width="428" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="84" class="subtitle">B. 1-Stage vs. 2-Stage Blind Keyless Solver (exp24)</text>
+  <rect x="482" y="94" width="10" height="8" rx="2" fill="#94a3b8"/>
+  <text x="496" y="102" class="axis" style="font-size:9.6px">1-Stage (exp1)</text>
+  <rect x="585" y="94" width="10" height="8" rx="2" fill="#0f766e"/>
+  <text x="599" y="102" class="axis" style="font-size:9.6px">2-Stage De-Allomorphed (exp24, &gt;=5-char lex%)</text>
+  <text x="638.0" y="127.0" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.1px">Armored Pliny Naibbe (+)</text>
+  <rect x="646.0" y="116.5" width="7.1" height="6" rx="1.5" fill="#94a3b8"/>
+  <rect x="646.0" y="123.5" width="134.0" height="7" rx="1.5" fill="#0f766e"/>
+  <text x="785.0" y="128.0" class="val" style="font-size:9.8px">1.0% → 19.0%</text>
+  <text x="638.0" y="156.0" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.1px">7,500-Word Codebook (*)</text>
+  <rect x="646.0" y="145.5" width="5.6" height="6" rx="1.5" fill="#94a3b8"/>
+  <rect x="646.0" y="152.5" width="3.5" height="7" rx="1.5" fill="#64748b"/>
+  <text x="656.6" y="157.0" class="val" style="font-size:9.8px">0.8% → 0.5%</text>
+  <text x="638.0" y="185.0" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.1px">Voynich MS 408 (@P)</text>
+  <rect x="646.0" y="174.5" width="7.8" height="6" rx="1.5" fill="#94a3b8"/>
+  <rect x="646.0" y="181.5" width="3.5" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="658.8" y="186.0" class="val" style="font-size:9.8px">1.1% → 0.5%</text>
+  <text x="638.0" y="214.0" text-anchor="end" class="axis" style="fill:#1e293b;font-size:10.1px">Shuffled Voynich (-)</text>
+  <rect x="646.0" y="203.5" width="3.5" height="6" rx="1.5" fill="#94a3b8"/>
+  <rect x="646.0" y="210.5" width="11.3" height="7" rx="1.5" fill="#94a3b8"/>
+  <text x="662.3" y="215.0" class="val" style="font-size:9.8px">0.5% → 1.6%</text>
+  <text x="482" y="244" class="axis" style="font-size:9.4px">Stage-1 peeling breaks stateful Naibbe armor (+), while MS 408 stays at noise (~1%).</text>
+  <rect x="24" y="270" width="430" height="186" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="292" class="subtitle">C. Lexical Bridges &amp; Botanical Twin Audit (exp25)</text>
+  <text x="38" y="313" class="badge" style="fill:#334155">1. Late Herbal-A (f87–96) Share in Pharma Cluster:</text>
+  <text x="206.0" y="331" text-anchor="end" class="axis">Pharma-Clustered Herbal-A</text>
+  <rect x="214.0" y="321" width="95.0" height="12" rx="2.5" fill="#1d4ed8"/>
+  <text x="314.0" y="331" class="val" style="font-size:9.8px">50.0% (9/18, p=3.8e-7)</text>
+  <text x="38" y="357" class="badge" style="fill:#334155">2. Rare Peeled-Stem Jaccard Overlap (%):</text>
+  <text x="206.0" y="380.0" text-anchor="end" class="axis" style="font-size:10px;fill:#1e293b">Herbal-B ↔ Starred Recipes</text>
+  <rect x="214.0" y="370.5" width="80.1" height="11" rx="2" fill="#0f766e"/>
+  <text x="299.1" y="380.0" class="val" style="font-size:9.6px">3.08% (p=0.002 vs Bal)</text>
+  <text x="206.0" y="402.0" text-anchor="end" class="axis" style="font-size:10px;fill:#1e293b">Herbal-B ↔ Balneological</text>
+  <rect x="214.0" y="392.5" width="63.9" height="11" rx="2" fill="#94a3b8"/>
+  <text x="282.9" y="402.0" class="val" style="font-size:9.6px">2.46%</text>
+  <text x="206.0" y="424.0" text-anchor="end" class="axis" style="font-size:10px;fill:#1e293b">Botanical Twins (Same Plant)</text>
+  <rect x="214.0" y="414.5" width="43.7" height="11" rx="2" fill="#64748b"/>
+  <text x="262.7" y="424.0" class="val" style="font-size:9.6px">1.68% (null 2.00%, NS)</text>
+  <rect x="468" y="270" width="428" height="186" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="292" class="subtitle">D. Circular Ring Reset &amp; @L↔@P Dialect Control (exp26)</text>
+  <text x="482" y="313" class="badge" style="fill:#334155">1. @R/@C Circular Rings Domino Excess MI:</text>
+  <text x="660.0" y="331" text-anchor="end" class="axis">Within-Ring (w_i → w_i+1)</text>
+  <rect x="668.0" y="321" width="110.0" height="11" rx="2.5" fill="#1d4ed8"/>
+  <text x="783.0" y="331" class="val" style="font-size:9.8px">+0.162b (z=+29.6)</text>
+  <text x="660.0" y="351" text-anchor="end" class="axis">Circle Wrap (w_last → w_0)</text>
+  <rect x="664.0" y="341" width="4" height="11" rx="2" fill="#dc2626"/>
+  <text x="673.0" y="351" class="val" style="font-size:9.8px;fill:#b91c1c">-0.097b (p=0.95 Reset)</text>
+  <text x="482" y="375" class="badge" style="fill:#334155">2. Same-Folio @L Label in @P Body (Exact %):</text>
+  <text x="660.0" y="399.0" text-anchor="end" class="axis" style="font-size:10px;fill:#1e293b">Pooled A+B (confounded)</text>
+  <rect x="668.0" y="389.5" width="84.3" height="11" rx="2" fill="#d97706"/>
+  <text x="757.3" y="399.0" class="val" style="font-size:9.6px">9.9% vs 6.7% (p=0.0015)</text>
+  <text x="660.0" y="421.0" text-anchor="end" class="axis" style="font-size:10px;fill:#1e293b">Within Currier A (Pharma)</text>
+  <rect x="668.0" y="411.5" width="49.3" height="11" rx="2" fill="#64748b"/>
+  <text x="722.3" y="421.0" class="val" style="font-size:9.6px">5.8% vs 5.6% (p=0.44 NS)</text>
+  <text x="482" y="446" class="axis" style="font-size:9.4px">Zodiac neighbor medallions cos=+0.057 vs -0.119 distant (p=0.019).</text>
+  <text x="28" y="476" class="note">Takeaway: Peeling allomorphs leaves 4,876 Zipfian stems &amp; breaks stateful Naibbe (+), while MS 408 resists 2-stage solving &amp; resets even on @R/@C circles.</text>
+</svg>
