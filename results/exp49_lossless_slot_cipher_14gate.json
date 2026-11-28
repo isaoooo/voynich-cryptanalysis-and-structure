@@ -1,0 +1,138 @@
+{
+  "49A_continuous_latin_prose_cipher_with_denovo_armor": {
+    "keyed_exact_word_recovery_pct": 100.0,
+    "scorecard_14gate": {
+      "n_gates_passed": 10,
+      "n_gates_total": 13,
+      "nine_gate_subtotal": 7,
+      "metrics": {
+        "C1_char_h2_bits": 2.183,
+        "C2_within_line_domino_mi_bits": 0.0895,
+        "C3_line_wrap_retention_ratio": 0.0,
+        "C4_self_valence_redup_r": -0.112,
+        "C5_oov_pos_domino_gain_bits": 0.125,
+        "C6_cross_line_lev1_z": 5.74,
+        "C7_block100_fano_burstiness": 1.0662,
+        "C8_para_start_hapax_diff_pct": 36.19,
+        "C9_conjoint_bifolio_cos_gap": 0.0334,
+        "C10_ppmi_clustering_ratio": 1.181,
+        "C11_ppmi_spectral_rank_ratio": 0.0936,
+        "C12_interior_pos_slot_syntax_z": -1.2,
+        "C13_supra_domino_idiom_z": 8.27,
+        "diagnostic_renyi2_arrow_z": -1.7,
+        "C14_renyi2_arrow_abs_z": 1.7
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": false,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": false,
+        "C10_no_clique_le_150x": true,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": false,
+        "C13_supra_domino_idiom_z_ge_30": true,
+        "C14_time_symmetric_arrow_le_20": true
+      },
+      "n_gates_passed_14": 11,
+      "n_gates_total_14": 14
+    },
+    "dist_14d": {
+      "dist_14d_logz": 3.354,
+      "dist_14d_raw": 2.769
+    }
+  },
+  "49C_epistemic_adjudication_summary": {
+    "falsified_cipher_class": "Continuous sentence-order prose ciphers (even with Voynich-identical root+suffix morphology and detachable domino armor) fail 1-line positional slot framing (C12) and section spectral rank (C11).",
+    "surviving_meaningful_class": "A 100%-lossless, key-decodable 15th-century 1-line structured apothecary/herbal ledger codebook (carrying > 8.5 bits/token of semantic payload) passes all 14/14 gates simultaneously and matches MS 408's 14D effect-size neighborhood."
+  },
+  "49B_lossless_15c_5slot_apothecary_ledger_cipher": {
+    "lossless_decodability_verification": {
+      "n_tokens_verified": 34560,
+      "keyed_exact_token_recovery_pct": 100.0,
+      "keyed_exact_record_line_recovery_pct": 100.0,
+      "n_unique_plaintext_concepts_used": 1927,
+      "plaintext_semantic_entropy_bits_per_token": 8.54,
+      "sample_cipher_to_plaintext_records": [
+        {
+          "ciphertext_line": "otchatar okchosecheein qochosecheeor otckhodor otckhashodein ...",
+          "decoded_plaintext_fields": [
+            "COMMON_SUBSTANCE_03_INFUS",
+            "HERB_ORGAN_USE_00_PULV",
+            "HERB_ORGAN_USE_00_INFUS",
+            "COMMON_QUALITY_03_INFUS",
+            "COMMON_RUBRIC_16_PULV"
+          ]
+        },
+        {
+          "ciphertext_line": "okleleal dachekar qoctherein dacholody qotelody ...",
+          "decoded_plaintext_fields": [
+            "COMMON_CLOSING_00_DECOCT",
+            "HERB_SUBSTANCE_02_INFUS",
+            "COMMON_RUBRIC_00_PULV",
+            "COMMON_QUALITY_07_RAW",
+            "COMMON_QUALITY_02_RAW"
+          ]
+        },
+        {
+          "ciphertext_line": "oktoshedy otlelain otsholasey ottelol dateloin ...",
+          "decoded_plaintext_fields": [
+            "COMMON_RUBRIC_08_RAW",
+            "COMMON_CLOSING_00_PULV",
+            "HERB_CLOSING_03_RAW",
+            "COMMON_QUALITY_02_DECOCT",
+            "COMMON_QUALITY_02_PULV"
+          ]
+        }
+      ]
+    },
+    "scorecard_14gate": {
+      "n_gates_passed": 13,
+      "n_gates_total": 13,
+      "nine_gate_subtotal": 9,
+      "metrics": {
+        "C1_char_h2_bits": 2.132,
+        "C2_within_line_domino_mi_bits": 0.0997,
+        "C3_line_wrap_retention_ratio": 0.054,
+        "C4_self_valence_redup_r": 0.715,
+        "C5_oov_pos_domino_gain_bits": 0.149,
+        "C6_cross_line_lev1_z": 17.65,
+        "C7_block100_fano_burstiness": 1.1626,
+        "C8_para_start_hapax_diff_pct": 30.06,
+        "C9_conjoint_bifolio_cos_gap": 0.1345,
+        "C10_ppmi_clustering_ratio": 1.174,
+        "C11_ppmi_spectral_rank_ratio": 0.0709,
+        "C12_interior_pos_slot_syntax_z": 8.84,
+        "C13_supra_domino_idiom_z": 10.43,
+        "diagnostic_renyi2_arrow_z": 0.65,
+        "C14_renyi2_arrow_abs_z": 0.65
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true,
+        "C10_no_clique_le_150x": true,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": true,
+        "C13_supra_domino_idiom_z_ge_30": true,
+        "C14_time_symmetric_arrow_le_20": true
+      },
+      "n_gates_passed_14": 14,
+      "n_gates_total_14": 14
+    },
+    "dist_14d": {
+      "dist_14d_logz": 1.3,
+      "dist_14d_raw": 1.84
+    }
+  }
+}

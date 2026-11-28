@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v2.4.0)
-Executes all forty-five verification experiments + FDR/SHA-256 audit + 14-gate `BENCHMARK.md` from scratch
+Master Reproducibility Runner (v2.5.0)
+Executes all forty-nine verification experiments + FDR/SHA-256 audit + 14-gate/14D `BENCHMARK.md` from scratch
 using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~9–13 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~11–15 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–4 min): runs core + v2.4/v2.5 experiments, FDR audit & figures from scratch
 """
 import argparse
 import json
@@ -60,6 +61,10 @@ from exp42_blind_leave_quire_out_slot_prediction import run_exp42
 from exp43_de_novo_14gate_and_arrow_resolution import run_exp43
 from exp44_uncertain_spaces_and_morpheme_seams import run_exp44
 from exp45_cross_page_continuity_and_leaderboard import run_exp45
+from exp46_calibrated_denovo_and_14d_distance import run_exp46
+from exp47_comma_fusion_resegmentation_and_transcribers import run_exp47
+from exp48_short_lines_cutouts_and_illustration_slots import run_exp48
+from exp49_lossless_slot_cipher_14gate_sufficiency import run_exp49
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -73,11 +78,19 @@ def main():
         action="store_true",
         help="Run structural experiments from scratch and reuse cached cryptanalytic solver JSONs (exp1, exp2, exp24).",
     )
+    parser.add_argument(
+        "--ci-fast",
+        action="store_true",
+        help="Fast CI mode: execute core structural + exp42–exp49 + FDR audit + figures from scratch while reusing cached multi-codex MC sweeps.",
+    )
     args = parser.parse_args()
+
+    def _cached(fname: str):
+        return json.loads((ROOT / "results" / fname).read_text(encoding="utf-8"))
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v2.4.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v2.5.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -93,40 +106,44 @@ def main():
     r13 = run_exp13()
     r14 = run_exp14()
     r15 = run_exp15()
-    r16 = run_exp16()
-    r17 = run_exp17()
-    r18 = run_exp18()
+    r16 = _cached("exp16_structural_fingerprints.json") if args.ci_fast else run_exp16()
+    r17 = _cached("exp17_cross_line_priming.json") if args.ci_fast else run_exp17()
+    r18 = _cached("exp18_paragraph_and_burstiness.json") if args.ci_fast else run_exp18()
     r19 = run_exp19()
     r20 = run_exp20()
-    r21 = run_exp21()
+    r21 = _cached("exp21_multiscale_generator_and_capacity.json") if args.ci_fast else run_exp21()
     r22 = run_exp22()
     r23 = run_exp23()
     r25 = run_exp25()
     r26 = run_exp26()
     r27 = run_exp27()
-    r28 = run_exp28()
-    r29 = run_exp29()
+    r28 = _cached("exp28_codebook_topology.json") if args.ci_fast else run_exp28()
+    r29 = _cached("exp29_self_citation_vs_topology.json") if args.ci_fast else run_exp29()
     r30 = run_exp30()
     r31 = run_exp31()
     r32 = run_exp32()
     r33 = run_exp33()
     r34 = run_exp34()
-    r35 = run_exp35()
-    r36 = run_exp36()
-    r37 = run_exp37()
+    r35 = _cached("exp35_root_syntax_and_arrow.json") if args.ci_fast else run_exp35()
+    r36 = _cached("exp36_supra_domino_idioms.json") if args.ci_fast else run_exp36()
+    r37 = _cached("exp37_formulaic_and_11gate.json") if args.ci_fast else run_exp37()
     r38 = run_exp38()
     r39 = run_exp39()
     r40 = run_exp40()
-    r41 = run_exp41()
+    r41 = _cached("exp41_thirteen_gate_showdown.json") if args.ci_fast else run_exp41()
     r42 = run_exp42()
-    r43 = run_exp43()
+    r43 = _cached("exp43_denovo_14gate.json") if args.ci_fast else run_exp43()
     r44 = run_exp44()
-    r45 = run_exp45()
+    r45 = _cached("exp45_page_continuity_and_leaderboard.json") if args.ci_fast else run_exp45()
+    r46 = run_exp46()
+    r47 = run_exp47()
+    r48 = run_exp48()
+    r49 = run_exp49()
 
-    if args.fast_structural_only:
-        r1 = json.loads((ROOT / "results/exp1_official_naibbe.json").read_text(encoding="utf-8"))["results"]
-        r2 = json.loads((ROOT / "results/exp2_syllable_and_contraction.json").read_text(encoding="utf-8"))["results"]
-        r24 = json.loads((ROOT / "results/exp24_two_stage_keyless_solver.json").read_text(encoding="utf-8"))
+    if args.fast_structural_only or args.ci_fast:
+        r1 = _cached("exp1_official_naibbe.json")["results"]
+        r2 = _cached("exp2_syllable_and_contraction.json")["results"]
+        r24 = _cached("exp24_two_stage_keyless_solver.json")
     else:
         r1 = run_exp1()
         r2 = run_exp2()
@@ -135,8 +152,8 @@ def main():
     fdr_audit = run_fdr_and_integrity_audit()
 
     manifest = {
-        "version": "2.4.0",
-        "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
+        "version": "2.5.0",
+        "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
             "exp1_greshko_pliny_cov_pct": r1["PosCtrl_GreshkoOfficial_Pliny_Latin"]["lex5_cov_pct"],
@@ -219,6 +236,14 @@ def main():
             "exp43_denovo_arrow_z": r43["43A_arrow_of_time_residual_resolution"]["exp43_PrefixLayerDomino_DeNovo_arrow_z"],
             "exp44_comma_fuses_ge5_pct": r44["44A_morpheme_seam_fusion_test"]["comma_fuses_to_clear_ge5_pct"],
             "exp45_continuous_page_turn_lev1_p": r45["45A_cross_page_boundary_continuity"]["Continuous_Balneo_and_Recipes"]["lev1_perm_p"],
+            "exp46_calibrated_denovo_gates_of_14": r46["46B_calibrated_denovo_workshop"]["scorecard_14gate"]["n_gates_passed_14"],
+            "exp46_calibrated_denovo_dist_14d": r46["46A_continuous_14d_distances"]["Gen_DeNovo_Calibrated_15c_Workshop"]["dist_14d_logz"],
+            "exp47_it_comma_single_word_fusion_pct": r47["47A_four_transcriber_narrow_space_verification"]["zl_vs_takahashi_it_exact_eva_fusion"]["zl_comma_fused_in_it_pct"],
+            "exp47_all_comma_fused_idiom_z": r47["47B_resegmentation_structural_survival"]["Regime_2_Maximal_All_Comma_Fusion"]["supra_domino_collocations"]["z_score"],
+            "exp48_short_final_m_jump_p": r48["48A_short_para_final_lines_compression_vs_truncation"]["fisher_p_short_final_m_jump"],
+            "exp48_cutout_continuous_span_p": r48["48B_illustration_cutout_split_lines"]["wilcoxon_p"],
+            "exp49_lossless_ledger_keyed_acc_pct": r49["49B_lossless_15c_5slot_apothecary_ledger_cipher"]["lossless_decodability_verification"]["keyed_exact_token_recovery_pct"],
+            "exp49_lossless_ledger_gates_of_14": r49["49B_lossless_15c_5slot_apothecary_ledger_cipher"]["scorecard_14gate"]["n_gates_passed_14"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -29,6 +29,7 @@ from ivtff_parser import parse_ivtff
 from exp16_structural_fingerprint_and_cipher_generators import compute_6axis_fingerprint, synthesize_benchmark_streams
 from exp21_minimal_multiscale_generator_and_capacity import build_codex_from_flat_lines
 from exp41_thirteen_gate_manual_model_showdown import evaluate_13gate_scorecard
+from exp46_calibrated_denovo_and_14d_distance import compute_14d_distances
 
 
 def parse_candidate_file(path: Path) -> tuple[list[dict], bool]:
@@ -151,9 +152,23 @@ def compute_standardized_6d_distance(codex: list[dict]) -> dict:
     }
 
 
+def compute_14d_benchmark_distance(cand_metrics: dict) -> float | None:
+    ref_path = ROOT / "results/exp45_page_continuity_and_leaderboard.json"
+    if not ref_path.is_file():
+        return None
+    r45 = json.loads(ref_path.read_text(encoding="utf-8"))
+    stream_metrics = {row["stream"]: row["metrics"] for row in r45["45B_fourteen_gate_leaderboard"]}
+    if "Voynich_MS408_Real" not in stream_metrics:
+        return None
+    stream_metrics["__CANDIDATE__"] = cand_metrics
+    d = compute_14d_distances(stream_metrics["Voynich_MS408_Real"], stream_metrics)
+    return d["__CANDIDATE__"]["dist_14d_logz"]
+
+
 def evaluate_candidate(name: str, codex: list[dict], has_bifolio_meta: bool) -> dict:
     sc13 = evaluate_13gate_scorecard(codex, name=name, fast_perm=True, seed=2026)
     fp = compute_standardized_6d_distance(codex)
+    dist_14d = compute_14d_benchmark_distance(sc13["metrics"])
     if not has_bifolio_meta:
         sc13["codicology_note"] = "Input lacked explicit IVTFF ($Q, $B) bifolio metadata; Gate C9 evaluated on default 4-bifolio quire folding."
     arrow_z = float(sc13["metrics"]["diagnostic_renyi2_arrow_z"])
@@ -161,6 +176,7 @@ def evaluate_candidate(name: str, codex: list[dict], has_bifolio_meta: bool) -> 
     sc14 = {
         "n_gates_passed": int(sc13["n_gates_passed"]) + (1 if f14 else 0),
         "n_gates_total": 14,
+        "standardized_14d_distance_logz": dist_14d,
         "metrics": dict(sc13["metrics"]) | {"C14_renyi2_arrow_abs_z": round(abs(arrow_z), 2)},
         "gate_pass_flags": dict(sc13["gate_pass_flags"]) | {"C14_time_symmetric_arrow_le_20": f14},
     }
@@ -210,7 +226,8 @@ def print_scorecard_report(rep: dict):
         status = "PASS" if ok else "FAIL"
         print(f"  {label:35s} | Value: {val:14s} | Target: {target:16s} | [{status}]")
     print("-" * 86)
-    print(f"  OVERALL GATES PASSED: {sc['n_gates_passed']} / {n_eval}  |  6-Axis Standardized Distance to MS 408: {dist}")
+    d14_str = f"{sc['standardized_14d_distance_logz']:.3f}" if sc.get("standardized_14d_distance_logz") is not None else "N/A"
+    print(f"  OVERALL GATES PASSED: {sc['n_gates_passed']} / {n_eval}  |  14D Effect-Size Dist: {d14_str}  |  6D Dist: {dist}")
     if "codicology_note" in sc:
         print(f"  Note: {sc['codicology_note']}")
     print("=" * 86)

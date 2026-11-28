@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 13: 14D Scale-Calibrated De Novo Workshop (exp46), 4-Transcriber Narrow-Space Verification &amp; Re-Segmentation (exp47), Short-Line/Cutout Slot Mechanics (exp48), and 14/14 Lossless 15c Apothecary Ledger Cipher (exp49)">
+  <title>Figure 13: 14D Scale-Calibrated De Novo Workshop (exp46), 4-Transcriber Narrow-Space Verification &amp; Re-Segmentation (exp47), Short-Line/Cutout Slot Mechanics (exp48), and 14/14 Lossless 15c Apothecary Ledger Cipher (exp49)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 13 — 14D Calibration (exp46), 4-Transcriber &apos;,&apos; Proof (exp47), Cutouts (exp48) &amp; 14/14 Ledger Cipher (exp49)</text>
+  <text x="28" y="53" class="note">Matching effect-size magnitudes de novo, proving multi-transcriber &apos;,&apos; fusion, testing short/cutout lines, and separating prose ciphers from 14/14 5-slot ledgers.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 14D Effect-Size Distance &amp; Scale Calibration (exp46)</text>
+  <text x="172.0" y="118" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">Calibrated De Novo (exp46)</text>
+  <rect x="180.0" y="109" width="27.9" height="10" rx="2" fill="#059669"/>
+  <text x="212.9" y="118" class="val" style="font-size:8.5px">Dist=1.21 (14/14)</text>
+  <text x="172.0" y="140" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">Borrowed-Vocab (exp41)</text>
+  <rect x="180.0" y="131" width="97.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="282.5" y="140" class="val" style="font-size:8.5px">Dist=4.24 (13/14)</text>
+  <text x="172.0" y="162" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">Uncalibrated De Novo (exp43)</text>
+  <rect x="180.0" y="153" width="69.6" height="10" rx="2" fill="#d97706"/>
+  <text x="254.6" y="162" class="val" style="font-size:8.5px">Dist=3.03 (14/14)</text>
+  <text x="172.0" y="184" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">7,500w Latin Codebook</text>
+  <rect x="180.0" y="175" width="104.4" height="10" rx="2" fill="#7c3aed"/>
+  <text x="289.4" y="184" class="val" style="font-size:8.5px">Dist=4.54 (8/14)</text>
+  <text x="172.0" y="206" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">Sequential Celsus Latin</text>
+  <rect x="180.0" y="197" width="161.0" height="10" rx="2" fill="#64748b"/>
+  <text x="346.0" y="206" class="val" style="font-size:8.5px">Dist=7.08 (3/14)</text>
+  <line x1="38" y1="222" x2="440" y2="222" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="239" class="val" style="font-size:8.9px;fill:#059669">Calibrated vs MS 408: PosZ=+11.5 (+16.4) | IdiomZ=+10.3 (+9.1)</text>
+  <text x="40" y="255" class="axis" style="font-size:8.8px">C2=0.102b (0.104b) | Roots=3,559 (2,668) | U=0.451 (0.526)</text>
+  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. 4-Transcriber &apos;,&apos; Concordance &amp; Re-Segmentation (exp47)</text>
+  <text x="40" y="318" class="val" style="font-size:9.0px;fill:#dc2626">• Takahashi (IT) Reads Single Fused Word: 29.1% on ZL &apos;,&apos; vs 0.42% on &apos;.&apos; (70x!)</text>
+  <text x="158.0" y="344" text-anchor="end" class="axis" style="font-size:9.0px;fill:#1e293b">IT (Takahashi 1999)</text>
+  <rect x="166.0" y="335" width="109.2" height="9.5" rx="2" fill="#059669"/>
+  <text x="280.2" y="344" class="val" style="font-size:8.6px">Deficit r=+0.455 (p&lt;1e-160)</text>
+  <text x="158.0" y="365" text-anchor="end" class="axis" style="font-size:9.0px;fill:#1e293b">FG (Friedman FSG)</text>
+  <rect x="166.0" y="356" width="109.1" height="9.5" rx="2" fill="#1d4ed8"/>
+  <text x="280.1" y="365" class="val" style="font-size:8.6px">Deficit r=+0.455 (p&lt;1e-160)</text>
+  <text x="158.0" y="386" text-anchor="end" class="axis" style="font-size:9.0px;fill:#1e293b">CD (Currier 1970s)</text>
+  <rect x="166.0" y="377" width="134.4" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="305.4" y="386" class="val" style="font-size:8.6px">Deficit r=+0.560 (p&lt;1e-160)</text>
+  <line x1="38" y1="402" x2="440" y2="402" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="420" class="badge" style="fill:#334155">Even under 100% Maximal All-&apos;,&apos; Fusion (ONLY Clear &apos;.&apos; Spaces):</text>
+  <text x="40" y="438" class="axis" style="font-size:8.9px;fill:#1e293b">Domino MI = +0.1777b (Wrap +0.0070b, p=0.04)</text>
+  <text x="40" y="456" class="val" style="font-size:8.9px;fill:#1d4ed8">Clear-&apos;.&apos; Idioms SURVIVE: z=+7.22 (&apos;or.aiin&apos;=26x, &apos;oraiin&apos;=57x)</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Short Lines, &lt;-&gt; Cutouts &amp; Slot Variance (exp48)</text>
+  <text x="482" y="112" class="val" style="font-size:9.0px;fill:#1e293b">• Short Para-Final (3..5w, n=294): Elastic_Compression</text>
+  <text x="490" y="128" class="axis" style="font-size:8.8px">dLL(Comp−Trunc)=+0.0043b (p=2.78e-01) | Final -m=8.8% vs 0.7%</text>
+  <text x="482" y="150" class="val" style="font-size:9.0px;fill:#1e293b">• Drawing Cutouts &lt;-&gt; (n=278): Continuous_1Line_Span</text>
+  <text x="490" y="166" class="axis" style="font-size:8.8px">dLL(Dual−Span)=-0.0121b (p=2.50e-02) | Pre-&lt;-&gt; -m=2.9% vs 1.1%</text>
+  <line x1="480" y1="178" x2="882" y2="178" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="195" class="badge" style="fill:#334155">5-Section Illustration Variance by Slot (Edge/Mid = 1.57x, p=0.001):</text>
+  <rect x="516.0" y="233.6" width="32" height="12.4" rx="2" fill="#dc2626"/>
+  <text x="532.0" y="258.0" text-anchor="middle" class="axis" style="font-size:8.6px;font-weight:600">Slot 0</text>
+  <rect x="590.0" y="232.5" width="32" height="13.5" rx="2" fill="#2563eb"/>
+  <text x="606.0" y="258.0" text-anchor="middle" class="axis" style="font-size:8.6px;font-weight:600">Slot 1</text>
+  <rect x="664.0" y="232.0" width="32" height="14.0" rx="2" fill="#2563eb"/>
+  <text x="680.0" y="258.0" text-anchor="middle" class="axis" style="font-size:8.6px;font-weight:600">Slot 2</text>
+  <rect x="738.0" y="225.2" width="32" height="20.8" rx="2" fill="#2563eb"/>
+  <text x="754.0" y="258.0" text-anchor="middle" class="axis" style="font-size:8.6px;font-weight:600">Slot 3</text>
+  <rect x="812.0" y="208.0" width="32" height="38.0" rx="2" fill="#dc2626"/>
+  <text x="828.0" y="258.0" text-anchor="middle" class="axis" style="font-size:8.6px;font-weight:600">Slot 4</text>
+  <rect x="466" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. 100%-Lossless Meaning Test on 14 Gates (exp49)</text>
+  <text x="482" y="316" class="axis" style="font-size:9.0px">Both ciphers decode with 100.0% exact word accuracy when given the key:</text>
+  <text x="626.0" y="348" text-anchor="end" class="axis" style="font-size:9.2px;fill:#1e293b;font-weight:600">15c 5-Slot Apothecary Ledger</text>
+  <rect x="634.0" y="339" width="156.8" height="12" rx="2.5" fill="#059669"/>
+  <text x="795.8" y="348" class="val" style="font-size:9.3px;fill:#059669">14/14 (Dist 1.30)</text>
+  <text x="634.0" y="361" class="axis" style="font-size:8.6px">PosZ=+8.8, H_sem=8.5b</text>
+  <text x="626.0" y="394" text-anchor="end" class="axis" style="font-size:9.2px;fill:#1e293b;font-weight:600">Continuous Celsus Prose</text>
+  <rect x="634.0" y="385" width="123.2" height="12" rx="2.5" fill="#dc2626"/>
+  <text x="762.2" y="394" class="val" style="font-size:9.3px;fill:#dc2626">11/14 (Dist 3.35)</text>
+  <text x="634.0" y="407" class="axis" style="font-size:8.6px">FAILS PosZ=-1.2, Redup=-0.11</text>
+  <rect x="480" y="424" width="402" height="40" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-dasharray="3,2"/>
+  <text x="490" y="440" class="val" style="font-size:8.8px;fill:#1e293b">Keyed Recovery: 100.00% (34,560 toks) — Falsifies continuous prose</text>
+  <text x="490" y="455" class="axis" style="font-size:8.7px;fill:#334155">ciphers while proving a lossless 1-line structured 15c ledger satisfies all 14/14 gates.</text>
+  <text x="28" y="502" class="note">Takeaway: De novo rules match MS 408 effect sizes; 4 transcribers confirm &apos;,&apos; seams; and 14/14 separates continuous prose from 1-line 15c slot ledgers.</text>
+</svg>

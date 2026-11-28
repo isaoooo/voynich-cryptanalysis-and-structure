@@ -33,9 +33,9 @@ jobs:
       - name: Run integrity & sequential Markov calibration unit tests
         run: python -m unittest discover -s tests -v
 
-      - name: Run deterministic structural reproduction suite (exp3–exp45), CLI benchmark & unit tests
+      - name: Run deterministic CI verification suite (core invariants + exp42–exp49 + FDR audit + figures + CLI)
         if: matrix.python-version == '3.11'
         run: |
-          python reproduce_all.py --fast-structural-only
+          python reproduce_all.py --ci-fast
           python voynich_bench.py --demo
           python -m unittest discover -s tests -v

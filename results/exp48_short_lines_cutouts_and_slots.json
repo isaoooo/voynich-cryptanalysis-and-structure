@@ -1,0 +1,47 @@
+{
+  "48A_short_para_final_lines_compression_vs_truncation": {
+    "n_full_reference_lines_8_to_11w": 1509,
+    "n_short_para_final_lines_3_to_5w": 294,
+    "n_scored_short_lines": 283,
+    "mean_ll_elastic_compression_bits": -2.02326,
+    "mean_ll_left_truncation_bits": -2.02761,
+    "delta_ll_compression_minus_truncation_bits": 0.00435,
+    "wilcoxon_p": 0.2782695864524646,
+    "winning_model": "Elastic_Compression",
+    "short_line_final_m_pct": 8.84,
+    "short_line_penultimate_m_pct": 0.68,
+    "full_line_final_m_pct": 11.69,
+    "fisher_p_short_final_m_jump": 1.8476096082441414e-06
+  },
+  "48B_illustration_cutout_split_lines": {
+    "n_two_segment_cutout_lines": 278,
+    "n_scored_cutout_lines": 277,
+    "mean_ll_continuous_span_bits": -2.02029,
+    "mean_ll_dual_subline_reset_bits": -2.03235,
+    "delta_ll_dual_minus_span_bits": -0.01206,
+    "wilcoxon_p": 0.024977976486148603,
+    "winning_model": "Continuous_1Line_Span",
+    "pre_cutout_word_m_pct": 2.88,
+    "pre_cutout_penultimate_m_pct": 1.08,
+    "fisher_p_pre_cutout_m_jump": 0.22189203081598957
+  },
+  "48C_illustration_regime_five_slot_variance": {
+    "evaluated_sections": [
+      "Herbal_A",
+      "Pharma_A",
+      "Herbal_B",
+      "Balneo_B",
+      "Recipes_B"
+    ],
+    "n_folios": 185,
+    "slot_variance_across_5_sections": {
+      "Slot_0": 0.004309,
+      "Slot_1": 0.004667,
+      "Slot_2": 0.004832,
+      "Slot_3": 0.007216,
+      "Slot_4": 0.013162
+    },
+    "boundary_slots_0_4_vs_interior_1_3_variance_ratio": 1.568,
+    "folio_permutation_p_total_specialization": 0.001
+  }
+}

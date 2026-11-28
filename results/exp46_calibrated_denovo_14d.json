@@ -1,0 +1,135 @@
+{
+  "46A_continuous_14d_distances": {
+    "Voynich_MS408_Real": {
+      "dist_14d_logz": 0.0,
+      "dist_14d_raw": 0.0
+    },
+    "Gen_DeNovo_15c_SlotMorpheme_Workshop": {
+      "dist_14d_logz": 3.026,
+      "dist_14d_raw": 4.186
+    },
+    "Gen_SlotTemplate_Manual_Workshop_15c": {
+      "dist_14d_logz": 4.24,
+      "dist_14d_raw": 4.557
+    },
+    "Cipher_Stateful_Allomorphic_Latin_7500w": {
+      "dist_14d_logz": 4.539,
+      "dist_14d_raw": 4.438
+    },
+    "Gen_SectionRegister_Manual_SelfCitation": {
+      "dist_14d_logz": 3.966,
+      "dist_14d_raw": 3.685
+    },
+    "Gen_Hierarchical_Sheet_Line_Automaton": {
+      "dist_14d_logz": 4.472,
+      "dist_14d_raw": 4.303
+    },
+    "Gen_LineReset_Domino_FST": {
+      "dist_14d_logz": 4.841,
+      "dist_14d_raw": 4.138
+    },
+    "Gen_Rugg_Cardan_Grille_Table": {
+      "dist_14d_logz": 5.504,
+      "dist_14d_raw": 6.187
+    },
+    "Natural_Latin_Celsus": {
+      "dist_14d_logz": 7.081,
+      "dist_14d_raw": 6.947
+    },
+    "Gen_DeNovo_Calibrated_15c_Workshop": {
+      "dist_14d_logz": 1.212,
+      "dist_14d_raw": 1.127
+    }
+  },
+  "46B_calibrated_denovo_workshop": {
+    "scorecard_14gate": {
+      "n_gates_passed": 13,
+      "n_gates_total": 13,
+      "nine_gate_subtotal": 9,
+      "metrics": {
+        "C1_char_h2_bits": 2.192,
+        "C2_within_line_domino_mi_bits": 0.1022,
+        "C3_line_wrap_retention_ratio": 0.0,
+        "C4_self_valence_redup_r": 0.591,
+        "C5_oov_pos_domino_gain_bits": 0.112,
+        "C6_cross_line_lev1_z": 9.72,
+        "C7_block100_fano_burstiness": 1.158,
+        "C8_para_start_hapax_diff_pct": 25.12,
+        "C9_conjoint_bifolio_cos_gap": 0.1521,
+        "C10_ppmi_clustering_ratio": 1.205,
+        "C11_ppmi_spectral_rank_ratio": 0.0553,
+        "C12_interior_pos_slot_syntax_z": 11.52,
+        "C13_supra_domino_idiom_z": 10.35,
+        "diagnostic_renyi2_arrow_z": 1.16,
+        "C14_renyi2_arrow_abs_z": 1.16
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true,
+        "C10_no_clique_le_150x": true,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": true,
+        "C13_supra_domino_idiom_z_ge_30": true,
+        "C14_time_symmetric_arrow_le_20": true
+      },
+      "n_gates_passed_14": 14,
+      "n_gates_total_14": 14
+    },
+    "root_suffix_paradigm_audit": {
+      "n_tokens": 34560,
+      "n_input_stem_types": 6968,
+      "n_discovered_productive_suffixes": 73,
+      "top10_productive_suffixes": [
+        "eor",
+        "ein",
+        "eol",
+        "ody",
+        "ey",
+        "oin",
+        "ady",
+        "iin",
+        "ear",
+        "eal"
+      ],
+      "n_final_unique_roots": 3559,
+      "root_compression_pct": 48.92,
+      "top40x12_submatrix_tokens": 9767,
+      "top40x12_fill_density_pct": 36.04,
+      "mean_distinct_suffixes_per_top40_root": 4.33,
+      "obs_root_suffix_mi_bits": 1.3969,
+      "excess_root_suffix_mi_bits": 1.3736,
+      "suffix_entropy_bits": 3.0447,
+      "normalized_paradigm_selectivity_U": 0.4512,
+      "perm_p": 0.001
+    },
+    "dist_14d_improvement_vs_exp43": {
+      "exp43_uncalibrated_dist_14d_logz": 3.026,
+      "exp46_calibrated_dist_14d_logz": 1.212,
+      "pct_reduction_logz": 59.9,
+      "exp43_uncalibrated_dist_14d_raw": 4.186,
+      "exp46_calibrated_dist_14d_raw": 1.127,
+      "pct_reduction_raw": 73.1
+    }
+  },
+  "46C_degrees_of_freedom_audit": {
+    "n_calibrated_scalar_parameters": 7,
+    "calibrated_parameters": [
+      "base_root_inventory_size (800 roots -> ~2,600 split roots)",
+      "shared_vs_section_zipf_exponents (-1.24 / -1.02)",
+      "within_line_domino_adherence_prob (0.50)",
+      "interior_slot_schedule_bias_prob (0.095)",
+      "two_line_stem_glance_back_prob (0.165)",
+      "section_idiom_insertion_prob (0.009)",
+      "boundary_gallows_and_m_probs (0.58 / 0.21)"
+    ],
+    "n_joint_evaluated_observables": 16,
+    "epistemic_scope_note": "Calibrating 7 physical desk rates to match 16 joint observables (14 gates + surviving root count + paradigm selectivity U) demonstrates quantitative physical scale realism without vocabulary borrowing; out-of-sample predictive validation is established independently via Leave-One-Quire-Out CV in exp42."
+  }
+}

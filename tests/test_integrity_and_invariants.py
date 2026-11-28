@@ -54,16 +54,20 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                 self.assertNotIn("dom_prefs", seg)
                 self.assertNotIn("para0_prefs", seg)
 
-        src43 = (ROOT / "src/exp43_de_novo_14gate_and_arrow_resolution.py").read_text(encoding="utf-8")
-        tree43 = ast.parse(src43)
-        found_denovo = False
-        for node in ast.walk(tree43):
-            if isinstance(node, ast.FunctionDef) and node.name == "synthesize_denovo_15c_workshop_codex":
-                found_denovo = True
-                seg = ast.get_source_segment(src43, node) or ""
-                for forbidden in ("ZL3b", "parse_ivtff", "load_ms408_codex", "read_text", "open("):
-                    self.assertNotIn(forbidden, seg, f"De novo generator referenced {forbidden}!")
-        self.assertTrue(found_denovo)
+        for src_rel, fn_name in (
+            ("src/exp43_de_novo_14gate_and_arrow_resolution.py", "synthesize_denovo_15c_workshop_codex"),
+            ("src/exp46_calibrated_denovo_and_14d_distance.py", "synthesize_calibrated_denovo_15c_workshop_codex"),
+        ):
+            src_dn = (ROOT / src_rel).read_text(encoding="utf-8")
+            tree_dn = ast.parse(src_dn)
+            found_denovo = False
+            for node in ast.walk(tree_dn):
+                if isinstance(node, ast.FunctionDef) and node.name == fn_name:
+                    found_denovo = True
+                    seg = ast.get_source_segment(src_dn, node) or ""
+                    for forbidden in ("ZL3b", "parse_ivtff", "load_ms408_codex", "read_text", "open("):
+                        self.assertNotIn(forbidden, seg, f"{fn_name} referenced {forbidden}!")
+            self.assertTrue(found_denovo)
 
     def test_ivtff_parser_determinism_and_uncertainty_filter(self):
         lines1, toks1, meta1 = parse_ivtff(str(ROOT / "data/ZL3b-n.txt"), exclude_uncertain=True)
@@ -172,7 +176,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 46):
+        for i in range(1, 50):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -218,6 +222,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig10_exp35_38_syntax_idioms_and_ab_transfer.svg",
             "figures/fig11_exp39_41_slot_records_and_13gate_showdown.svg",
             "figures/fig12_exp42_45_loqo_denovo_seams_and_pages.svg",
+            "figures/fig13_exp46_49_calibration_reseg_cutouts_and_ledger.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -347,6 +352,10 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r43["43C_fourteen_gate_comparison"]["Voynich_MS408_Real"]["n_gates_passed_14"], 14)
         self.assertEqual(r43["43C_fourteen_gate_comparison"]["Gen_DeNovo_15c_SlotMorpheme_Workshop"]["n_gates_passed_14"], 14)
         self.assertLessEqual(abs(r43["43A_arrow_of_time_residual_resolution"]["exp43_PrefixLayerDomino_DeNovo_arrow_z"]), 2.0)
+        m43 = r43["43C_fourteen_gate_comparison"]["Gen_DeNovo_15c_SlotMorpheme_Workshop"]["metrics"]
+        self.assertIn(f"C5 = {m43['C5_oov_pos_domino_gain_bits']:+.3f}", readme)
+        self.assertIn(f"C8 = {m43['C8_para_start_hapax_diff_pct']:+.1f}%", readme)
+        self.assertIn(f"C9 = {m43['C9_conjoint_bifolio_cos_gap']:+.3f}", readme)
 
         r44 = json.loads((ROOT / "results/exp44_narrow_spaces_and_seams.json").read_text(encoding="utf-8"))
         self.assertGreater(r44["44A_morpheme_seam_fusion_test"]["comma_fuses_to_clear_ge5_pct"], 20.0)
@@ -354,9 +363,49 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
 
         r45 = json.loads((ROOT / "results/exp45_page_continuity_and_leaderboard.json").read_text(encoding="utf-8"))
         self.assertGreaterEqual(len(r45["45B_fourteen_gate_leaderboard"]), 8)
+
+        r46 = json.loads((ROOT / "results/exp46_calibrated_denovo_14d.json").read_text(encoding="utf-8"))
+        self.assertEqual(r46["46B_calibrated_denovo_workshop"]["scorecard_14gate"]["n_gates_passed_14"], 14)
+        self.assertLess(
+            r46["46A_continuous_14d_distances"]["Gen_DeNovo_Calibrated_15c_Workshop"]["dist_14d_logz"],
+            r46["46A_continuous_14d_distances"]["Gen_DeNovo_15c_SlotMorpheme_Workshop"]["dist_14d_logz"],
+        )
+
+        r47 = json.loads((ROOT / "results/exp47_comma_resegmentation.json").read_text(encoding="utf-8"))
+        self.assertGreater(
+            r47["47A_four_transcriber_narrow_space_verification"]["zl_vs_takahashi_it_exact_eva_fusion"]["enrichment_ratio"],
+            20.0,
+        )
+        self.assertGreater(
+            r47["47B_resegmentation_structural_survival"]["Regime_2_Maximal_All_Comma_Fusion"]["supra_domino_collocations"]["z_score"],
+            4.0,
+        )
+
+        r48 = json.loads((ROOT / "results/exp48_short_lines_cutouts_and_slots.json").read_text(encoding="utf-8"))
+        self.assertLess(
+            r48["48A_short_para_final_lines_compression_vs_truncation"]["fisher_p_short_final_m_jump"],
+            1e-4,
+        )
+        self.assertEqual(r48["48B_illustration_cutout_split_lines"]["winning_model"], "Continuous_1Line_Span")
+
+        r49 = json.loads((ROOT / "results/exp49_lossless_slot_cipher_14gate.json").read_text(encoding="utf-8"))
+        self.assertEqual(
+            r49["49B_lossless_15c_5slot_apothecary_ledger_cipher"]["lossless_decodability_verification"]["keyed_exact_token_recovery_pct"],
+            100.0,
+        )
+        self.assertEqual(
+            r49["49B_lossless_15c_5slot_apothecary_ledger_cipher"]["scorecard_14gate"]["n_gates_passed_14"],
+            14,
+        )
+        self.assertLess(
+            r49["49A_continuous_latin_prose_cipher_with_denovo_armor"]["scorecard_14gate"]["n_gates_passed_14"],
+            12,
+        )
+
         bench_md = ROOT / "BENCHMARK.md"
         self.assertTrue(bench_md.is_file())
         self.assertIn("14 / 14", bench_md.read_text(encoding="utf-8"))
+        self.assertIn("Dist_14D", bench_md.read_text(encoding="utf-8"))
 
         fdr = json.loads((ROOT / "results/fdr_and_integrity_audit.json").read_text(encoding="utf-8"))
         self.assertEqual(

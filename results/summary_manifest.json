@@ -1,5 +1,5 @@
 {
-  "version": "2.4.0",
+  "version": "2.5.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -59,7 +59,7 @@
     "exp28_ms408_peeled_clustering_ratio": 0.916,
     "exp28_automaton_clustering_ratio": 5.249,
     "exp28_codebook_spectral_rank_ratio": 0.1445,
-    "audit_positive_claims_surviving_bh_fdr_005": 42,
+    "audit_positive_claims_surviving_bh_fdr_005": 49,
     "exp29_self_citation_hybrid_gates_of_10": 8,
     "exp30_within_folio_fatigue_entropy_p": 0.00588085520345159,
     "exp30_right_margin_L1_m_pct": 16.98,
@@ -78,11 +78,19 @@
     "exp40_w0_wlast_bracket_perm_p": 0.54273,
     "exp40_trigram_wrap_avoidance_fisher_p": 2.267817245512271e-06,
     "exp41_workshop_15c_gates_of_13": 13,
-    "exp42_zl_loqo_template_r": 0.743,
+    "exp42_zl_loqo_template_r": 0.7434,
     "exp42_loqo_pf_gallows_auroc": 0.7765,
     "exp43_denovo_workshop_gates_of_14": 14,
     "exp43_denovo_arrow_z": -1.23,
     "exp44_comma_fuses_ge5_pct": 23.06,
-    "exp45_continuous_page_turn_lev1_p": 0.01399
+    "exp45_continuous_page_turn_lev1_p": 0.01399,
+    "exp46_calibrated_denovo_gates_of_14": 14,
+    "exp46_calibrated_denovo_dist_14d": 1.212,
+    "exp47_it_comma_single_word_fusion_pct": 29.11,
+    "exp47_all_comma_fused_idiom_z": 7.22,
+    "exp48_short_final_m_jump_p": 1.8476074059516395e-06,
+    "exp48_cutout_continuous_span_p": 0.024978102022988062,
+    "exp49_lossless_ledger_keyed_acc_pct": 100.0,
+    "exp49_lossless_ledger_gates_of_14": 14
   }
 }

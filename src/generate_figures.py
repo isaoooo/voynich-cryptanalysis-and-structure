@@ -1525,6 +1525,146 @@ def build_fig12_exp42_45(r42: dict, r43: dict, r44: dict, r45: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig13_exp46_49(r46: dict, r47: dict, r48: dict, r49: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 13: 14D Scale-Calibrated De Novo Workshop (exp46), 4-Transcriber Narrow-Space Verification & Re-Segmentation (exp47), Short-Line/Cutout Slot Mechanics (exp48), and 14/14 Lossless 15c Apothecary Ledger Cipher (exp49)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 13 — 14D Calibration (exp46), 4-Transcriber &apos;,&apos; Proof (exp47), Cutouts (exp48) &amp; 14/14 Ledger Cipher (exp49)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Matching effect-size magnitudes de novo, proving multi-transcriber &apos;,&apos; fusion, testing short/cutout lines, and separating prose ciphers from 14/14 5-slot ledgers.</text>'
+    )
+
+    # Panel A (Top-Left): exp46 14D Effect-Size Distance & Scale Calibration
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 14D Effect-Size Distance &amp; Scale Calibration (exp46)</text>')
+    d46 = r46["46A_continuous_14d_distances"]
+    b46 = r46["46B_calibrated_denovo_workshop"]
+    m46 = b46["scorecard_14gate"]["metrics"]
+    rs46 = b46["root_suffix_paradigm_audit"]
+    rows_a = [
+        ("Calibrated De Novo (exp46)", d46["Gen_DeNovo_Calibrated_15c_Workshop"]["dist_14d_logz"], f"{b46['scorecard_14gate']['n_gates_passed_14']}/14", "#059669"),
+        ("Borrowed-Vocab (exp41)", d46["Gen_SlotTemplate_Manual_Workshop_15c"]["dist_14d_logz"], "13/14", "#2563eb"),
+        ("Uncalibrated De Novo (exp43)", d46["Gen_DeNovo_15c_SlotMorpheme_Workshop"]["dist_14d_logz"], "14/14", "#d97706"),
+        ("7,500w Latin Codebook", d46["Cipher_Stateful_Allomorphic_Latin_7500w"]["dist_14d_logz"], "8/14", "#7c3aed"),
+        ("Sequential Celsus Latin", d46["Natural_Latin_Celsus"]["dist_14d_logz"], "3/14", "#64748b"),
+    ]
+    ax0 = 180.0
+    for idx, (lbl, dv, gstr, col) in enumerate(rows_a):
+        yc = 114 + idx * 22
+        bw = max(min(dv, 7.0) * 23.0, 4.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.5px">Dist={dv:.2f} ({gstr})</text>')
+    lines.append('  <line x1="38" y1="222" x2="440" y2="222" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="239" class="val" style="font-size:8.9px;fill:#059669">Calibrated vs MS 408: PosZ={m46["C12_interior_pos_slot_syntax_z"]:+.1f} (+16.4) | IdiomZ={m46["C13_supra_domino_idiom_z"]:+.1f} (+9.1)</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="255" class="axis" style="font-size:8.8px">C2={m46["C2_within_line_domino_mi_bits"]:.3f}b (0.104b) | Roots={rs46["n_final_unique_roots"]:,} (2,668) | U={rs46["normalized_paradigm_selectivity_U"]:.3f} (0.526)</text>'
+    )
+
+    # Panel B (Bottom-Left): exp47 4-Transcriber Narrow ',' Proof & Re-Segmentation Survival
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. 4-Transcriber &apos;,&apos; Concordance &amp; Re-Segmentation (exp47)</text>')
+    it47 = r47["47A_four_transcriber_narrow_space_verification"]["zl_vs_takahashi_it_exact_eva_fusion"]
+    df47 = r47["47A_four_transcriber_narrow_space_verification"]["cross_alphabet_line_word_count_deficits"]
+    rg47 = r47["47B_resegmentation_structural_survival"]["Regime_2_Maximal_All_Comma_Fusion"]
+    lines.append(
+        f'  <text x="40" y="318" class="val" style="font-size:9.0px;fill:#dc2626">• Takahashi (IT) Reads Single Fused Word: {it47["zl_comma_fused_in_it_pct"]:.1f}% on ZL &apos;,&apos; vs {it47["zl_dot_fused_in_it_pct"]:.2f}% on &apos;.&apos; ({it47["enrichment_ratio"]:.0f}x!)</text>'
+    )
+    t_bars = [
+        ("IT (Takahashi 1999)", df47["IT_Takahashi_1999"]["spearman_r_comma_count_vs_deficit"], "#059669"),
+        ("FG (Friedman FSG)", df47["FG_Friedman_FSG"]["spearman_r_comma_count_vs_deficit"], "#1d4ed8"),
+        ("CD (Currier 1970s)", df47["CD_Currier_1970s"]["spearman_r_comma_count_vs_deficit"], "#7c3aed"),
+    ]
+    bx0 = 166.0
+    for idx, (lbl, rv, col) in enumerate(t_bars):
+        yc = 340 + idx * 21
+        bw = rv * 240.0
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.6px">Deficit r=+{rv:.3f} (p&lt;1e-160)</text>')
+    lines.append('  <line x1="38" y1="402" x2="440" y2="402" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="420" class="badge" style="fill:#334155">Even under 100% Maximal All-&apos;,&apos; Fusion (ONLY Clear &apos;.&apos; Spaces):</text>')
+    lines.append(
+        f'  <text x="40" y="438" class="axis" style="font-size:8.9px;fill:#1e293b">Domino MI = +{rg47["domino_and_wrap_reset"]["within_line_excess_mi_bits"]:.4f}b (Wrap {rg47["domino_and_wrap_reset"]["mid_para_wrap_excess_mi_bits"]:+.4f}b, p={rg47["domino_and_wrap_reset"]["mid_para_wrap_perm_p"]:.2f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="456" class="val" style="font-size:8.9px;fill:#1d4ed8">Clear-&apos;.&apos; Idioms SURVIVE: z={rg47["supra_domino_collocations"]["z_score"]:+.2f} (&apos;or.aiin&apos;={rg47["supra_domino_collocations"]["or_dot_aiin_bigram_count"]}x, &apos;oraiin&apos;={rg47["supra_domino_collocations"]["oraiin_fused_unigram_count"]}x)</text>'
+    )
+
+    # Panel C (Top-Right): exp48 Short Lines, Cutouts (<->) & 5-Slot Variance
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Short Lines, &lt;-&gt; Cutouts &amp; Slot Variance (exp48)</text>')
+    a48 = r48["48A_short_para_final_lines_compression_vs_truncation"]
+    b48 = r48["48B_illustration_cutout_split_lines"]
+    c48 = r48["48C_illustration_regime_five_slot_variance"]
+    lines.append(
+        f'  <text x="482" y="112" class="val" style="font-size:9.0px;fill:#1e293b">• Short Para-Final (3..5w, n={a48["n_short_para_final_lines_3_to_5w"]}): {a48["winning_model"]}</text>'
+    )
+    lines.append(
+        f'  <text x="490" y="128" class="axis" style="font-size:8.8px">dLL(Comp−Trunc)={a48["delta_ll_compression_minus_truncation_bits"]:+.4f}b (p={a48["wilcoxon_p"]:.2e}) | Final -m={a48["short_line_final_m_pct"]:.1f}% vs {a48["short_line_penultimate_m_pct"]:.1f}%</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="150" class="val" style="font-size:9.0px;fill:#1e293b">• Drawing Cutouts &lt;-&gt; (n={b48["n_two_segment_cutout_lines"]}): {b48["winning_model"]}</text>'
+    )
+    lines.append(
+        f'  <text x="490" y="166" class="axis" style="font-size:8.8px">dLL(Dual−Span)={b48["delta_ll_dual_minus_span_bits"]:+.4f}b (p={b48["wilcoxon_p"]:.2e}) | Pre-&lt;-&gt; -m={b48["pre_cutout_word_m_pct"]:.1f}% vs {b48["pre_cutout_penultimate_m_pct"]:.1f}%</text>'
+    )
+    lines.append('  <line x1="480" y1="178" x2="882" y2="178" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="195" class="badge" style="fill:#334155">5-Section Illustration Variance by Slot (Edge/Mid = {c48["boundary_slots_0_4_vs_interior_1_3_variance_ratio"]:.2f}x, p={c48["folio_permutation_p_total_specialization"]:.3f}):</text>'
+    )
+    svs = [c48["slot_variance_across_5_sections"][f"Slot_{i}"] for i in range(5)]
+    vmax = max(max(svs), 1e-6)
+    for i, sv in enumerate(svs):
+        xc = 532 + i * 74
+        bh = max((sv / vmax) * 38.0, 3.0)
+        col = "#dc2626" if i in (0, 4) else "#2563eb"
+        lines.append(f'  <rect x="{xc - 16:.1f}" y="{246 - bh:.1f}" width="32" height="{bh:.1f}" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{xc:.1f}" y="{258:.1f}" text-anchor="middle" class="axis" style="font-size:8.6px;font-weight:600">Slot {i}</text>')
+
+    # Panel D (Bottom-Right): exp49 Continuous Prose Cipher Failure vs 14/14 Lossless 5-Slot Ledger Cipher
+    lines.append('  <rect x="466" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. 100%-Lossless Meaning Test on 14 Gates (exp49)</text>')
+    c49 = r49["49A_continuous_latin_prose_cipher_with_denovo_armor"]
+    l49 = r49["49B_lossless_15c_5slot_apothecary_ledger_cipher"]
+    dec = l49["lossless_decodability_verification"]
+    sc_c49 = c49["scorecard_14gate"]
+    sc_l49 = l49["scorecard_14gate"]
+    lines.append('  <text x="482" y="316" class="axis" style="font-size:9.0px">Both ciphers decode with 100.0% exact word accuracy when given the key:</text>')
+
+    rows_d = [
+        ("15c 5-Slot Apothecary Ledger", sc_l49["n_gates_passed_14"], l49["dist_14d"]["dist_14d_logz"], "#059669", f"PosZ={sc_l49['metrics']['C12_interior_pos_slot_syntax_z']:+.1f}, H_sem={dec['plaintext_semantic_entropy_bits_per_token']:.1f}b"),
+        ("Continuous Celsus Prose", sc_c49["n_gates_passed_14"], c49["dist_14d"]["dist_14d_logz"], "#dc2626", f"FAILS PosZ={sc_c49['metrics']['C12_interior_pos_slot_syntax_z']:+.1f}, Redup={sc_c49['metrics']['C4_self_valence_redup_r']:+.2f}"),
+    ]
+    dx0 = 634.0
+    for idx, (lbl, g14, d14, col, sub) in enumerate(rows_d):
+        yc = 348 + idx * 46
+        bw = g14 * 11.2
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc}" text-anchor="end" class="axis" style="font-size:9.2px;fill:#1e293b;font-weight:600">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 9}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc}" class="val" style="font-size:9.3px;fill:{col}">{g14}/14 (Dist {d14:.2f})</text>')
+        lines.append(f'  <text x="{dx0:.1f}" y="{yc + 13}" class="axis" style="font-size:8.6px">{escape(sub)}</text>')
+
+    lines.append('  <rect x="480" y="424" width="402" height="40" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-dasharray="3,2"/>')
+    lines.append(
+        f'  <text x="490" y="440" class="val" style="font-size:8.8px;fill:#1e293b">Keyed Recovery: {dec["keyed_exact_token_recovery_pct"]:.2f}% ({dec["n_tokens_verified"]:,} toks) — Falsifies continuous prose</text>'
+    )
+    lines.append('  <text x="490" y="455" class="axis" style="font-size:8.7px;fill:#334155">ciphers while proving a lossless 1-line structured 15c ledger satisfies all 14/14 gates.</text>')
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: De novo rules match MS 408 effect sizes; 4 transcribers confirm &apos;,&apos; seams; and 14/14 separates continuous prose from 1-line 15c slot ledgers.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -1559,6 +1699,10 @@ def generate_figures() -> list[Path]:
     r43 = json.loads((RESULTS_DIR / "exp43_denovo_14gate.json").read_text(encoding="utf-8"))
     r44 = json.loads((RESULTS_DIR / "exp44_narrow_spaces_and_seams.json").read_text(encoding="utf-8"))
     r45 = json.loads((RESULTS_DIR / "exp45_page_continuity_and_leaderboard.json").read_text(encoding="utf-8"))
+    r46 = json.loads((RESULTS_DIR / "exp46_calibrated_denovo_14d.json").read_text(encoding="utf-8"))
+    r47 = json.loads((RESULTS_DIR / "exp47_comma_resegmentation.json").read_text(encoding="utf-8"))
+    r48 = json.loads((RESULTS_DIR / "exp48_short_lines_cutouts_and_slots.json").read_text(encoding="utf-8"))
+    r49 = json.loads((RESULTS_DIR / "exp49_lossless_slot_cipher_14gate.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -1573,6 +1717,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig10_exp35_38_syntax_idioms_and_ab_transfer.svg", build_fig10_exp35_38(r35, r36, r37, r38)),
         (FIGURES_DIR / "fig11_exp39_41_slot_records_and_13gate_showdown.svg", build_fig11_exp39_41(r39, r40, r41)),
         (FIGURES_DIR / "fig12_exp42_45_loqo_denovo_seams_and_pages.svg", build_fig12_exp42_45(r42, r43, r44, r45)),
+        (FIGURES_DIR / "fig13_exp46_49_calibration_reseg_cutouts_and_ledger.svg", build_fig13_exp46_49(r46, r47, r48, r49)),
     ]
     written = []
     for path, content in outputs:

@@ -89,6 +89,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r42 = load("exp42_loqo_blind_prediction.json")
     r44 = load("exp44_narrow_spaces_and_seams.json")
     r45 = load("exp45_page_continuity_and_leaderboard.json")
+    r47 = load("exp47_comma_resegmentation.json")
+    r48 = load("exp48_short_lines_cutouts_and_slots.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -149,6 +151,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp45A_same_leaf_recto_verso_page_turn_lev1_perm", "null_result", float(r45["45A_cross_page_boundary_continuity"]["SameLeaf_Recto_to_Verso"]["lev1_perm_p"])),
         ("exp45A_catalog_herbal_page_turn_lev1_perm", "null_result", float(r45["45A_cross_page_boundary_continuity"]["Catalog_Herbal_Pages"]["lev1_perm_p"])),
         ("exp45A_continuous_balneo_recipes_page_turn_lev1_perm", "positive_claim", float(r45["45A_cross_page_boundary_continuity"]["Continuous_Balneo_and_Recipes"]["lev1_perm_p"])),
+        ("exp47A_takahashi_it_narrow_comma_single_word_fusion_fisher", "positive_claim", float(r47["47A_four_transcriber_narrow_space_verification"]["zl_vs_takahashi_it_exact_eva_fusion"]["fisher_p"])),
+        ("exp47A_friedman_fg_narrow_comma_word_deficit_spearman", "positive_claim", float(r47["47A_four_transcriber_narrow_space_verification"]["cross_alphabet_line_word_count_deficits"]["FG_Friedman_FSG"]["spearman_p"])),
+        ("exp47A_currier_cd_narrow_comma_word_deficit_spearman", "positive_claim", float(r47["47A_four_transcriber_narrow_space_verification"]["cross_alphabet_line_word_count_deficits"]["CD_Currier_1970s"]["spearman_p"])),
+        ("exp47B_all_comma_fused_clear_dot_idioms_perm", "positive_claim", float(r47["47B_resegmentation_structural_survival"]["Regime_2_Maximal_All_Comma_Fusion"]["supra_domino_collocations"]["perm_p"])),
+        ("exp48A_short_para_final_root_compression_vs_truncation_wilcoxon", "null_result", float(r48["48A_short_para_final_lines_compression_vs_truncation"]["wilcoxon_p"])),
+        ("exp48A_short_para_final_terminal_m_closing_fisher", "positive_claim", float(r48["48A_short_para_final_lines_compression_vs_truncation"]["fisher_p_short_final_m_jump"])),
+        ("exp48B_illustration_cutout_continuous_span_vs_dual_wilcoxon", "positive_claim", float(r48["48B_illustration_cutout_split_lines"]["wilcoxon_p"])),
+        ("exp48B_pre_cutout_m_closing_fisher", "null_result", float(r48["48B_illustration_cutout_split_lines"]["fisher_p_pre_cutout_m_jump"])),
+        ("exp48C_five_section_illustration_slot_specialization_perm", "positive_claim", float(r48["48C_illustration_regime_five_slot_variance"]["folio_permutation_p_total_specialization"])),
     ]
 
     raw_ps = [t[2] for t in tests]
