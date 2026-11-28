@@ -12,7 +12,7 @@ Solves the key open mystery from `exp28` and `exp29`:
 Why does MS 408 combine **zero clique over-clustering (`~1.0x`)** with **low PPMI spectral
 rank (`~0.063`)**? Here we test three concrete, historically grounded mechanisms across all
 **11 Simultaneous Gates** (`exp21`'s 9 gates + Gate 10 `No-Clique <= 1.50x` + Gate 11
-`Low Spectral Rank <= 0.100`):
+`Low Spectral Rank <= 0.105`):
   1. `Formulaic_Medieval_Herbarium_Latin`: Real Latin medical/botanical vocabulary arranged in
      repetitive medieval herbal/recipe formulaic slots across 4 broad macro-registers (Herbal,
      Balneo, Pharma, Recipes — without cipher armor).
@@ -91,7 +91,6 @@ def synthesize_formulaic_medieval_latin_codex(seed=3701):
                     paras.append(p_lines)
                 sheet_pages[(b, side)] = paras
 
-        order = [(b, 0) for b in range(1, 5)] + [(b, 1) for b in range(1, 5)]
         # Interleave properly by leaf
         order = []
         for b in range(1, 5):

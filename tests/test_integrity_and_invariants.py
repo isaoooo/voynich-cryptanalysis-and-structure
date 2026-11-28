@@ -161,7 +161,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 39):
+        for i in range(1, 42):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -193,7 +193,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         mant_adj = f"{p_adj:.2e}".split("e")[0]
         self.assertIn(mant_adj, readme)
 
-        # Verify all 10 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
+        # Verify all 11 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
         expected_svgs = [
             "figures/fig1_exp13_line_break_reset.svg",
             "figures/fig2_exp14_conjoint_bifolio_similarity.svg",
@@ -205,6 +205,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig8_exp29_31_ergonomics_and_workshop.svg",
             "figures/fig9_exp32_34_roots_vertical_and_ab.svg",
             "figures/fig10_exp35_38_syntax_idioms_and_ab_transfer.svg",
+            "figures/fig11_exp39_41_slot_records_and_13gate_showdown.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -311,6 +312,16 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r38["38A_domino_free_shared_vocab_alignment"]["z_score"], 6.0)
         self.assertGreater(r38["38A_domino_free_shared_vocab_alignment"]["pure_lag2_skip1_z_score"], 4.0)
         self.assertGreater(r38["38B_out_of_sample_bijective_ab_transfer"]["z_score"], 2.5)
+
+        r39 = json.loads((ROOT / "results/exp39_slot_vs_chain_templates.json").read_text(encoding="utf-8"))
+        self.assertGreater(r39["39B_section_five_slot_line_templates"]["mean_cross_section_template_r"], 0.50)
+
+        r40 = json.loads((ROOT / "results/exp40_line_brackets_and_trigrams.json").read_text(encoding="utf-8"))
+        self.assertGreater(r40["40A_long_range_line_bracket_coupling"]["onset_w0_to_ending_wlast"]["perm_p"], 0.10)
+
+        r41 = json.loads((ROOT / "results/exp41_thirteen_gate_showdown.json").read_text(encoding="utf-8"))
+        self.assertEqual(r41["thirteen_gate_scorecards"]["Voynich_MS408_Real"]["n_gates_passed"], 13)
+        self.assertEqual(r41["thirteen_gate_scorecards"]["Gen_SlotTemplate_Manual_Workshop_15c"]["n_gates_passed"], 13)
 
         fdr = json.loads((ROOT / "results/fdr_and_integrity_audit.json").read_text(encoding="utf-8"))
         self.assertEqual(

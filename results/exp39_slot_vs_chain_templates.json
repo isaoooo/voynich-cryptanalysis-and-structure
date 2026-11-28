@@ -1,0 +1,390 @@
+{
+  "39A_slot_record_vs_dependency_chain_2d_plane": {
+    "Voynich_MS408_Peeled_Core_Stems": {
+      "pos_slot_z": 25.42,
+      "renyi2_arrow_z": -1.81,
+      "supra_domino_class2g_z": 3.55
+    },
+    "Voynich_MS408_Raw_Surface": {
+      "pos_slot_z": 16.42,
+      "renyi2_arrow_z": 0.11,
+      "supra_domino_class2g_z": 6.77
+    },
+    "Natural_Celsus_Latin": {
+      "pos_slot_z": -0.82,
+      "renyi2_arrow_z": -3.25,
+      "supra_domino_class2g_z": 12.14
+    },
+    "Natural_Dante_Old_Italian": {
+      "pos_slot_z": 0.15,
+      "renyi2_arrow_z": -2.53,
+      "supra_domino_class2g_z": 5.4
+    },
+    "Gen_LineReset_Domino_FST": {
+      "pos_slot_z": -1.22,
+      "renyi2_arrow_z": 1.99,
+      "supra_domino_class2g_z": 0.67
+    },
+    "Synth_Asymmetric_Dependency_Chain": {
+      "pos_slot_z": 0.29,
+      "renyi2_arrow_z": 23.09,
+      "supra_domino_class2g_z": 20.08
+    },
+    "Synth_FixedSlot_Line_Record": {
+      "pos_slot_z": 404.44,
+      "renyi2_arrow_z": 1.11,
+      "supra_domino_class2g_z": 3.67
+    }
+  },
+  "39B_section_five_slot_line_templates": {
+    "class_definitions": [
+      {
+        "class_id": 0,
+        "n_roots": 48,
+        "signature_suffixes": [
+          "<BARE>",
+          "ol",
+          "ar"
+        ],
+        "sample_roots": [
+          "ol",
+          "qo",
+          "ar",
+          "or",
+          "al",
+          "s"
+        ]
+      },
+      {
+        "class_id": 1,
+        "n_roots": 15,
+        "signature_suffixes": [
+          "hy",
+          "in",
+          "eol"
+        ],
+        "sample_roots": [
+          "ct",
+          "ck",
+          "kc",
+          "tc",
+          "oc",
+          "cp"
+        ]
+      },
+      {
+        "class_id": 2,
+        "n_roots": 36,
+        "signature_suffixes": [
+          "iin",
+          "in",
+          "r"
+        ],
+        "sample_roots": [
+          "ka",
+          "da",
+          "ta",
+          "oi",
+          "ra",
+          "oda"
+        ]
+      },
+      {
+        "class_id": 3,
+        "n_roots": 38,
+        "signature_suffixes": [
+          "edy",
+          "ey",
+          "ol"
+        ],
+        "sample_roots": [
+          "ch",
+          "sh",
+          "ke",
+          "cth",
+          "ckh",
+          "kch"
+        ]
+      },
+      {
+        "class_id": 4,
+        "n_roots": 113,
+        "signature_suffixes": [
+          "ody",
+          "l",
+          "y"
+        ],
+        "sample_roots": [
+          "ai",
+          "ee",
+          "ok",
+          "ot",
+          "te",
+          "che"
+        ]
+      }
+    ],
+    "slot_names": [
+      "S1_LineStart",
+      "S2_EarlyInt",
+      "S3_MidInt",
+      "S4_LateInt",
+      "S5_LineFinal"
+    ],
+    "per_section_templates": {
+      "Herbal_A": {
+        "n_folios": 95,
+        "dominant_5slot_enriched_template": [
+          "C3(edy/ey)",
+          "C3(edy/ey)",
+          "C1(hy/in)",
+          "C0(<BARE>/ol)",
+          "C2(iin/in)"
+        ],
+        "slot_enrichment_bits": [
+          [
+            -0.541,
+            -0.015,
+            -0.082,
+            0.179,
+            0.065
+          ],
+          [
+            -0.225,
+            0.082,
+            -0.366,
+            0.316,
+            -0.194
+          ],
+          [
+            0.018,
+            0.124,
+            -0.158,
+            -0.033,
+            0.021
+          ],
+          [
+            0.128,
+            -0.012,
+            -0.004,
+            -0.053,
+            -0.01
+          ],
+          [
+            0.567,
+            -0.519,
+            0.87,
+            -1.448,
+            0.322
+          ]
+        ]
+      },
+      "Pharma_A": {
+        "n_folios": 16,
+        "dominant_5slot_enriched_template": [
+          "C2(iin/in)",
+          "C3(edy/ey)",
+          "C1(hy/in)",
+          "C0(<BARE>/ol)",
+          "C2(iin/in)"
+        ],
+        "slot_enrichment_bits": [
+          [
+            -0.922,
+            -1.189,
+            0.527,
+            -0.008,
+            0.217
+          ],
+          [
+            -0.092,
+            0.185,
+            -0.602,
+            0.247,
+            -0.105
+          ],
+          [
+            -0.093,
+            0.424,
+            -0.329,
+            0.052,
+            -0.008
+          ],
+          [
+            0.155,
+            -0.563,
+            0.099,
+            -0.172,
+            0.113
+          ],
+          [
+            0.692,
+            -0.175,
+            1.18,
+            -0.973,
+            -0.196
+          ]
+        ]
+      },
+      "Herbal_B": {
+        "n_folios": 32,
+        "dominant_5slot_enriched_template": [
+          "C3(edy/ey)",
+          "C3(edy/ey)",
+          "C1(hy/in)",
+          "C1(hy/in)",
+          "C0(<BARE>/ol)"
+        ],
+        "slot_enrichment_bits": [
+          [
+            -1.776,
+            -0.646,
+            0.335,
+            0.382,
+            0.078
+          ],
+          [
+            -0.199,
+            0.1,
+            -0.267,
+            0.256,
+            -0.052
+          ],
+          [
+            0.066,
+            0.129,
+            -0.204,
+            0.076,
+            -0.04
+          ],
+          [
+            0.139,
+            0.149,
+            0.045,
+            -0.319,
+            0.101
+          ],
+          [
+            0.803,
+            -0.805,
+            0.682,
+            -1.321,
+            -0.066
+          ]
+        ]
+      },
+      "Balneo_B": {
+        "n_folios": 19,
+        "dominant_5slot_enriched_template": [
+          "C3(edy/ey)",
+          "C3(edy/ey)",
+          "C1(hy/in)",
+          "C4(ody/l)",
+          "C0(<BARE>/ol)"
+        ],
+        "slot_enrichment_bits": [
+          [
+            -0.648,
+            -0.26,
+            -0.281,
+            0.246,
+            0.137
+          ],
+          [
+            -0.176,
+            0.046,
+            0.022,
+            0.132,
+            -0.089
+          ],
+          [
+            -0.147,
+            0.259,
+            0.051,
+            0.026,
+            -0.016
+          ],
+          [
+            -0.121,
+            0.019,
+            0.075,
+            -0.058,
+            0.089
+          ],
+          [
+            1.054,
+            -0.802,
+            -0.095,
+            -0.769,
+            -0.056
+          ]
+        ]
+      },
+      "Recipes_B": {
+        "n_folios": 23,
+        "dominant_5slot_enriched_template": [
+          "C2(iin/in)",
+          "C1(hy/in)",
+          "C1(hy/in)",
+          "C4(ody/l)",
+          "C0(<BARE>/ol)"
+        ],
+        "slot_enrichment_bits": [
+          [
+            -0.45,
+            -1.968,
+            0.175,
+            -0.01,
+            0.162
+          ],
+          [
+            -0.226,
+            0.224,
+            -0.175,
+            0.207,
+            -0.073
+          ],
+          [
+            -0.118,
+            0.298,
+            0.013,
+            0.013,
+            -0.007
+          ],
+          [
+            -0.022,
+            -0.136,
+            0.047,
+            -0.105,
+            0.081
+          ],
+          [
+            1.059,
+            -0.565,
+            0.2,
+            -0.668,
+            -0.142
+          ]
+        ]
+      }
+    },
+    "pairwise_template_correlations_r": {
+      "Herbal_A_vs_Pharma_A": 0.7158,
+      "Herbal_A_vs_Herbal_B": 0.8144,
+      "Herbal_A_vs_Balneo_B": 0.69,
+      "Herbal_A_vs_Recipes_B": 0.4718,
+      "Pharma_A_vs_Herbal_B": 0.8033,
+      "Pharma_A_vs_Balneo_B": 0.5269,
+      "Pharma_A_vs_Recipes_B": 0.7775,
+      "Herbal_B_vs_Balneo_B": 0.7749,
+      "Herbal_B_vs_Recipes_B": 0.6557,
+      "Balneo_B_vs_Recipes_B": 0.6639
+    },
+    "mean_cross_section_template_r": 0.6894,
+    "within_currier_b_balneo_vs_recipes_specialization": {
+      "obs_l2_template_distance": 1.8746,
+      "folio_perm_null_distance": 1.0231,
+      "perm_p": 0.01698
+    }
+  }
+}

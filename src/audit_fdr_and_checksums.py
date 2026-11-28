@@ -84,6 +84,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r35 = load("exp35_root_syntax_and_arrow.json")
     r36 = load("exp36_supra_domino_idioms.json")
     r38 = load("exp38_domino_free_ab_transfer.json")
+    r39 = load("exp39_slot_vs_chain_templates.json")
+    r40 = load("exp40_line_brackets_and_trigrams.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -130,6 +132,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp36B_peeled_collocation_line_wrap_avoidance_fisher", "positive_claim", float(r36["36B_peeled_collocation_line_wrap_avoidance"]["fisher_p_recurring_ge5"])),
         ("exp38A_domino_free_ab_shared_alignment_perm", "positive_claim", float(r38["38A_domino_free_shared_vocab_alignment"]["perm_p"])),
         ("exp38B_out_of_sample_bijective_ab_transfer_perm", "positive_claim", float(r38["38B_out_of_sample_bijective_ab_transfer"]["perm_p"])),
+        ("exp39B_within_currier_b_line_template_specialization_perm", "positive_claim", float(r39["39B_section_five_slot_line_templates"]["within_currier_b_balneo_vs_recipes_specialization"]["perm_p"])),
+        ("exp40A_long_range_w0_wlast_onset_end_bracket_perm", "null_result", float(r40["40A_long_range_line_bracket_coupling"]["onset_w0_to_ending_wlast"]["perm_p"])),
+        ("exp40A_long_range_w0_wlast_root_class_bracket_perm", "null_result", float(r40["40A_long_range_line_bracket_coupling"]["root_class_w0_to_root_class_wlast"]["perm_p"])),
+        ("exp40B_raw_supra_domino_trigram_idioms_perm", "positive_claim", float(r40["40B_supra_domino_trigram_idioms"]["Voynich_MS408_Raw_Surface"]["perm_p"])),
+        ("exp40B_peeled_trigram_line_wrap_avoidance_fisher", "positive_claim", float(r40["40B_supra_domino_trigram_idioms"]["peeled_trigram_line_wrap_avoidance"]["fisher_p"])),
     ]
 
     raw_ps = [t[2] for t in tests]

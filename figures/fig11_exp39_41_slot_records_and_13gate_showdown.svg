@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 505" width="920" height="505" role="img" aria-label="Figure 11: Fixed-Slot Record vs. Chain Grammar (exp39), Null w0&lt;-&gt;w_last Brackets &amp; 3-Word Idioms (exp40), and 13-Gate Manual Workshop Showdown (exp41)">
+  <title>Figure 11: Fixed-Slot Record vs. Chain Grammar (exp39), Null w0&lt;-&gt;w_last Brackets &amp; 3-Word Idioms (exp40), and 13-Gate Manual Workshop Showdown (exp41)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="503" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 11 — Slot-Record Anatomy (exp39–40) &amp; The 13-Gate Manual Workshop Showdown (exp41)</text>
+  <text x="28" y="53" class="note">Explaining Pos-Slot z=+25.4 vs. Zero Arrow via fixed-slot line records, testing w_0↔w_last independence, and reaching 13/13 gates with a 15c desk protocol.</text>
+  <rect x="24" y="68" width="430" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Fixed-Slot Record vs. Dependency Chain (exp39A)</text>
+  <text x="40" y="106" class="axis" style="font-size:9.3px">Blue = Interior Pos-Slot z (clipped at 30) | Purple = |Rényi-2 Arrow z|</text>
+  <text x="144.0" y="133" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">MS 408 Peeled</text>
+  <rect x="152.0" y="121" width="132.2" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="289.2" y="129" class="val" style="font-size:8.6px">Pos z=+25.4</text>
+  <rect x="152.0" y="131" width="11.2" height="8" rx="2" fill="#7c3aed"/>
+  <text x="168.2" y="139" class="val" style="font-size:8.6px">|Arrow z|=1.81</text>
+  <text x="144.0" y="165" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">Synth Slot-Record</text>
+  <rect x="152.0" y="153" width="156.0" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="313.0" y="161" class="val" style="font-size:8.6px">Pos z=+404.4</text>
+  <rect x="152.0" y="163" width="6.9" height="8" rx="2" fill="#7c3aed"/>
+  <text x="163.9" y="171" class="val" style="font-size:8.6px">|Arrow z|=1.11</text>
+  <text x="144.0" y="197" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">Celsus Latin</text>
+  <rect x="152.0" y="185" width="2.0" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="159.0" y="193" class="val" style="font-size:8.6px">Pos z=-0.8</text>
+  <rect x="152.0" y="195" width="20.2" height="8" rx="2" fill="#7c3aed"/>
+  <text x="177.2" y="203" class="val" style="font-size:8.6px">|Arrow z|=3.25</text>
+  <text x="144.0" y="229" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">Synth Dep-Chain</text>
+  <rect x="152.0" y="217" width="2.0" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="159.0" y="225" class="val" style="font-size:8.6px">Pos z=+0.3</text>
+  <rect x="152.0" y="227" width="143.2" height="8" rx="2" fill="#7c3aed"/>
+  <text x="300.2" y="235" class="val" style="font-size:8.6px">|Arrow z|=23.09</text>
+  <rect x="24" y="268" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="290" class="subtitle">B. Line Templates, Brackets &amp; 3-Word Idioms (exp39B–40)</text>
+  <text x="40" y="314" class="val" style="font-size:9.6px;fill:#059669">• Universal 5-Section Line Template Correlation: mean r = +0.689</text>
+  <text x="48" y="331" class="axis" style="font-size:9.1px">(Within-Currier-B Balneo vs. Recipes specialization p = 0.017)</text>
+  <text x="40" y="354" class="val" style="font-size:9.6px;fill:#475569">• Long-Range w_0 ↔ w_last Bracket Coupling (n=3341 lines): NULL</text>
+  <text x="48" y="371" class="axis" style="font-size:9.1px">Onset↔End z=-0.15 (p=0.54) | Class↔Class z=+0.47 (p=0.30)</text>
+  <line x1="38" y1="386" x2="440" y2="386" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="404" class="badge" style="fill:#334155">Peeled ≥3x Trigrams Respect Line Wraps (Fisher p=2.3e-6):</text>
+  <text x="156" y="425" text-anchor="end" class="axis">Within-Line</text><rect x="162" y="416" width="154.9" height="10" rx="2" fill="#1d4ed8"/><text x="321.9" y="425" class="val" style="font-size:9px">0.704% (z=+2.28)</text>
+  <text x="156" y="445" text-anchor="end" class="axis">Wrap-Straddling</text><rect x="162" y="436" width="51.2" height="10" rx="2" fill="#dc2626"/><text x="218.2" y="445" class="val" style="font-size:9px">0.233%</text>
+  <rect x="466" y="68" width="430" height="398" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 13-Gate Unified Benchmark Showdown (exp41)</text>
+  <text x="482" y="107" class="axis" style="font-size:9.3px">Joint evaluation across C1–C9 + C10(Clique) + C11(Rank) + C12(Slot) + C13(Idiom)</text>
+  <text x="632.0" y="142" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:600">Voynich MS 408 (Target)</text>
+  <rect x="640.0" y="132" width="158.6" height="13" rx="3" fill="#dc2626"/>
+  <text x="804.6" y="142" class="val" style="font-size:10px;fill:#dc2626">13 / 13</text>
+  <text x="640.0" y="156" class="axis" style="font-size:8.6px">C10=1.00x | C11=0.059 | C12=+16.0 | C13=+9.1</text>
+  <text x="632.0" y="196" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:600">15c Slot-Template Workshop*</text>
+  <rect x="640.0" y="186" width="158.6" height="13" rx="3" fill="#059669"/>
+  <text x="804.6" y="196" class="val" style="font-size:10px;fill:#059669">13 / 13</text>
+  <text x="640.0" y="210" class="axis" style="font-size:8.6px">C10=1.04x | C11=0.086 | C12=+5.1 | C13=+5.4</text>
+  <text x="632.0" y="250" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:600">Section-Reg Self-Cit (exp37)</text>
+  <rect x="640.0" y="240" width="122.0" height="13" rx="3" fill="#2563eb"/>
+  <text x="768.0" y="250" class="val" style="font-size:10px;fill:#2563eb">10 / 13</text>
+  <text x="640.0" y="264" class="axis" style="font-size:8.6px">C10=1.10x | C11=0.073 | C12=+0.7 | C13=+0.2</text>
+  <text x="632.0" y="304" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:600">Dirichlet Automaton (exp21)</text>
+  <rect x="640.0" y="294" width="122.0" height="13" rx="3" fill="#d97706"/>
+  <text x="768.0" y="304" class="val" style="font-size:10px;fill:#d97706">10 / 13</text>
+  <text x="640.0" y="318" class="axis" style="font-size:8.6px">C10=5.11x | C11=0.068 | C12=-0.7 | C13=+3.0</text>
+  <text x="632.0" y="358" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:600">Memoryless Domino FST</text>
+  <rect x="640.0" y="348" width="85.4" height="13" rx="3" fill="#64748b"/>
+  <text x="731.4" y="358" class="val" style="font-size:10px;fill:#64748b">7 / 13</text>
+  <text x="640.0" y="372" class="axis" style="font-size:8.6px">C10=0.96x | C11=0.043 | C12=-1.1 | C13=-0.7</text>
+  <rect x="480" y="408" width="402" height="46" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-dasharray="3,2"/>
+  <text x="490" y="425" class="axis" style="font-size:8.9px;fill:#334155">*Sufficiency Reference: 4 section 3-column Vorlagen + 32 phrases + 3-line glance-back</text>
+  <text x="490" y="441" class="axis" style="font-size:8.9px;fill:#334155">passes 13/13 gates without computer assistance (neither proving nor excluding codebook content).</text>
+  <text x="28" y="489" class="note">Takeaway: MS 408 lines act as locally filled 5-slot records (null w_0↔w_last brackets), and a 15c 3-column manual desk protocol satisfies all 13 gates.</text>
+</svg>

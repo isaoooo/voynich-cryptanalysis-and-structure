@@ -1,0 +1,240 @@
+{
+  "40A_long_range_line_bracket_coupling": {
+    "n_lines_ge6": 3341,
+    "onset_w0_to_ending_wlast": {
+      "obs_mi_bits": 0.02832,
+      "folio_line1_stratified_null_bits": 0.02887,
+      "excess_mi_bits": -0.00054,
+      "z_score": -0.15,
+      "perm_p": 0.54273
+    },
+    "root_class_w0_to_root_class_wlast": {
+      "obs_mi_bits": 0.00727,
+      "folio_line1_stratified_null_bits": 0.00645,
+      "excess_mi_bits": 0.00082,
+      "z_score": 0.47,
+      "perm_p": 0.29935
+    },
+    "gallows_w0_to_m_wlast": {
+      "obs_cooccurrences": 232,
+      "stratified_null_mean": 223.01,
+      "z_score": 1.14,
+      "perm_p_two_sided": 0.28486
+    }
+  },
+  "40B_supra_domino_trigram_idioms": {
+    "Voynich_MS408_Raw_Surface": {
+      "n_trigram_windows": 26615,
+      "obs_trigram_types_ge3": 11,
+      "null_trigram_types_ge3": 7.12,
+      "obs_trigram_tokens_ge3": 40,
+      "null_trigram_tokens_ge3": 23.6,
+      "z_score": 2.28,
+      "perm_p": 0.02163,
+      "top_recurring_trigrams": [
+        {
+          "trigram": "ol s aiin",
+          "count": 5
+        },
+        {
+          "trigram": "ol shedy qokedy",
+          "count": 5
+        },
+        {
+          "trigram": "chey qol chedy",
+          "count": 4
+        },
+        {
+          "trigram": "or aiin ol",
+          "count": 4
+        },
+        {
+          "trigram": "s aiin chey",
+          "count": 4
+        },
+        {
+          "trigram": "l s aiin",
+          "count": 3
+        },
+        {
+          "trigram": "ol chedy qol",
+          "count": 3
+        },
+        {
+          "trigram": "or aiin cheol",
+          "count": 3
+        },
+        {
+          "trigram": "shedy qokedy qokeedy",
+          "count": 3
+        },
+        {
+          "trigram": "sheedy qokedy chedy",
+          "count": 3
+        }
+      ]
+    },
+    "Voynich_MS408_Peeled_Core_Stems": {
+      "n_trigram_windows": 26615,
+      "obs_trigram_types_ge3": 48,
+      "null_trigram_types_ge3": 40.12,
+      "obs_trigram_tokens_ge3": 162,
+      "null_trigram_tokens_ge3": 130.66,
+      "z_score": 1.79,
+      "perm_p": 0.03827,
+      "top_recurring_trigrams": [
+        {
+          "trigram": "aiin eey kaiin",
+          "count": 5
+        },
+        {
+          "trigram": "chey qol chedy",
+          "count": 5
+        },
+        {
+          "trigram": "eedy kedy chedy",
+          "count": 5
+        },
+        {
+          "trigram": "ol s aiin",
+          "count": 5
+        },
+        {
+          "trigram": "ol shedy kedy",
+          "count": 5
+        },
+        {
+          "trigram": "aiin eey keey",
+          "count": 4
+        },
+        {
+          "trigram": "aiin shedy keedy",
+          "count": 4
+        },
+        {
+          "trigram": "ar aiin eey",
+          "count": 4
+        },
+        {
+          "trigram": "chey keey chedy",
+          "count": 4
+        },
+        {
+          "trigram": "chor chol aiin",
+          "count": 4
+        }
+      ]
+    },
+    "Natural_Celsus_Latin": {
+      "n_trigram_windows": 12831,
+      "obs_trigram_types_ge3": 8,
+      "null_trigram_types_ge3": 0.1,
+      "obs_trigram_tokens_ge3": 25,
+      "null_trigram_tokens_ge3": 0.32,
+      "z_score": 25.25,
+      "perm_p": 0.00166,
+      "top_recurring_trigrams": [
+        {
+          "trigram": "aqua inter cutem",
+          "count": 4
+        },
+        {
+          "trigram": "est ac ne",
+          "count": 3
+        },
+        {
+          "trigram": "in adversa valetudine",
+          "count": 3
+        },
+        {
+          "trigram": "in hoc morbo",
+          "count": 3
+        },
+        {
+          "trigram": "in iis quae",
+          "count": 3
+        },
+        {
+          "trigram": "intra septimum diem",
+          "count": 3
+        },
+        {
+          "trigram": "proximum est ut",
+          "count": 3
+        },
+        {
+          "trigram": "si post cibum",
+          "count": 3
+        }
+      ]
+    },
+    "Natural_Dante_Old_Italian": {
+      "n_trigram_windows": 12831,
+      "obs_trigram_types_ge3": 42,
+      "null_trigram_types_ge3": 0.58,
+      "obs_trigram_tokens_ge3": 167,
+      "null_trigram_tokens_ge3": 1.78,
+      "z_score": 74.53,
+      "perm_p": 0.00166,
+      "top_recurring_trigrams": [
+        {
+          "trigram": "ed elli me",
+          "count": 13
+        },
+        {
+          "trigram": "che da il",
+          "count": 8
+        },
+        {
+          "trigram": "in il mondo",
+          "count": 8
+        },
+        {
+          "trigram": "gi\u00f9 in il",
+          "count": 6
+        },
+        {
+          "trigram": "per ch io",
+          "count": 6
+        },
+        {
+          "trigram": "che in il",
+          "count": 5
+        },
+        {
+          "trigram": "con li occhi",
+          "count": 5
+        },
+        {
+          "trigram": "de li altri",
+          "count": 5
+        },
+        {
+          "trigram": "se ne va",
+          "count": 5
+        },
+        {
+          "trigram": "un di il",
+          "count": 5
+        }
+      ]
+    },
+    "Gen_LineReset_Domino_FST": {
+      "n_trigram_windows": 12600,
+      "obs_trigram_types_ge3": 0,
+      "null_trigram_types_ge3": 0.0,
+      "obs_trigram_tokens_ge3": 0,
+      "null_trigram_tokens_ge3": 0.01,
+      "z_score": -0.04,
+      "perm_p": 1.0,
+      "top_recurring_trigrams": []
+    },
+    "peeled_trigram_line_wrap_avoidance": {
+      "within_line_pct": 0.7043,
+      "wrap_straddling_pct": 0.2325,
+      "within_line_hits": 176,
+      "wrap_straddling_hits": 15,
+      "fisher_p": 2.267817245512271e-06
+    }
+  }
+}

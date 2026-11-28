@@ -1306,6 +1306,94 @@ def build_fig10_exp35_38(r35: dict, r36: dict, r37: dict, r38: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig11_exp39_41(r39: dict, r40: dict, r41: dict) -> str:
+    w, h = 920, 505
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 11: Fixed-Slot Record vs. Chain Grammar (exp39), Null w0<->w_last Brackets & 3-Word Idioms (exp40), and 13-Gate Manual Workshop Showdown (exp41)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 11 — Slot-Record Anatomy (exp39–40) &amp; The 13-Gate Manual Workshop Showdown (exp41)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Explaining Pos-Slot z=+25.4 vs. Zero Arrow via fixed-slot line records, testing w_0↔w_last independence, and reaching 13/13 gates with a 15c desk protocol.</text>'
+    )
+
+    # Panel A (Top-Left): exp39A Slot-Record vs Dependency-Chain 2D Quadrant
+    lines.append('  <rect x="24" y="68" width="430" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Fixed-Slot Record vs. Dependency Chain (exp39A)</text>')
+    lines.append('  <text x="40" y="106" class="axis" style="font-size:9.3px">Blue = Interior Pos-Slot z (clipped at 30) | Purple = |Rényi-2 Arrow z|</text>')
+    p39 = r39["39A_slot_record_vs_dependency_chain_2d_plane"]
+    rows_a = [
+        ("MS 408 Peeled", p39["Voynich_MS408_Peeled_Core_Stems"], 130),
+        ("Synth Slot-Record", p39["Synth_FixedSlot_Line_Record"], 162),
+        ("Celsus Latin", p39["Natural_Celsus_Latin"], 194),
+        ("Synth Dep-Chain", p39["Synth_Asymmetric_Dependency_Chain"], 226),
+    ]
+    ax0 = 152.0
+    for lbl, d, yc in rows_a:
+        pz = max(d["pos_slot_z"], 0.0)
+        az = abs(d["renyi2_arrow_z"])
+        bwp = min(pz, 30.0) * 5.2
+        bwa = min(az, 25.0) * 6.2
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 9}" width="{max(bwp, 2.0):.1f}" height="8" rx="2" fill="#1d4ed8"/>')
+        lines.append(f'  <text x="{ax0 + max(bwp, 2.0) + 5:.1f}" y="{yc - 1}" class="val" style="font-size:8.6px">Pos z={d["pos_slot_z"]:+.1f}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc + 1}" width="{max(bwa, 2.0):.1f}" height="8" rx="2" fill="#7c3aed"/>')
+        lines.append(f'  <text x="{ax0 + max(bwa, 2.0) + 5:.1f}" y="{yc + 9}" class="val" style="font-size:8.6px">|Arrow z|={az:.2f}</text>')
+
+    # Panel B (Bottom-Left): exp39B Cross-Section Template r + exp40A Null Line-Bracket Closure + 40B Trigrams
+    lines.append('  <rect x="24" y="268" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="290" class="subtitle">B. Line Templates, Brackets &amp; 3-Word Idioms (exp39B–40)</text>')
+    t39 = r39["39B_section_five_slot_line_templates"]
+    b40 = r40["40A_long_range_line_bracket_coupling"]
+    tr40 = r40["40B_supra_domino_trigram_idioms"]
+    lines.append(f'  <text x="40" y="314" class="val" style="font-size:9.6px;fill:#059669">• Universal 5-Section Line Template Correlation: mean r = +{t39["mean_cross_section_template_r"]:.3f}</text>')
+    lines.append(f'  <text x="48" y="331" class="axis" style="font-size:9.1px">(Within-Currier-B Balneo vs. Recipes specialization p = {t39["within_currier_b_balneo_vs_recipes_specialization"]["perm_p"]:.3f})</text>')
+    lines.append(f'  <text x="40" y="354" class="val" style="font-size:9.6px;fill:#475569">• Long-Range w_0 ↔ w_last Bracket Coupling (n={b40["n_lines_ge6"]} lines): NULL</text>')
+    lines.append(f'  <text x="48" y="371" class="axis" style="font-size:9.1px">Onset↔End z={b40["onset_w0_to_ending_wlast"]["z_score"]:+.2f} (p={b40["onset_w0_to_ending_wlast"]["perm_p"]:.2f}) | Class↔Class z={b40["root_class_w0_to_root_class_wlast"]["z_score"]:+.2f} (p={b40["root_class_w0_to_root_class_wlast"]["perm_p"]:.2f})</text>')
+    lines.append('  <line x1="38" y1="386" x2="440" y2="386" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="404" class="badge" style="fill:#334155">Peeled ≥3x Trigrams Respect Line Wraps (Fisher p=2.3e-6):</text>')
+    w_in = tr40["peeled_trigram_line_wrap_avoidance"]["within_line_pct"] * 220.0
+    w_wr = tr40["peeled_trigram_line_wrap_avoidance"]["wrap_straddling_pct"] * 220.0
+    lines.append(f'  <text x="156" y="425" text-anchor="end" class="axis">Within-Line</text><rect x="162" y="416" width="{w_in:.1f}" height="10" rx="2" fill="#1d4ed8"/><text x="{162 + w_in + 5:.1f}" y="425" class="val" style="font-size:9px">{tr40["peeled_trigram_line_wrap_avoidance"]["within_line_pct"]:.3f}% (z=+{tr40["Voynich_MS408_Raw_Surface"]["z_score"]:.2f})</text>')
+    lines.append(f'  <text x="156" y="445" text-anchor="end" class="axis">Wrap-Straddling</text><rect x="162" y="436" width="{w_wr:.1f}" height="10" rx="2" fill="#dc2626"/><text x="{162 + w_wr + 5:.1f}" y="445" class="val" style="font-size:9px">{tr40["peeled_trigram_line_wrap_avoidance"]["wrap_straddling_pct"]:.3f}%</text>')
+
+    # Panel C (Right): exp41 Full 13-Gate Unified Benchmark Showdown!
+    lines.append('  <rect x="466" y="68" width="430" height="398" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 13-Gate Unified Benchmark Showdown (exp41)</text>')
+    lines.append('  <text x="482" y="107" class="axis" style="font-size:9.3px">Joint evaluation across C1–C9 + C10(Clique) + C11(Rank) + C12(Slot) + C13(Idiom)</text>')
+    sc41 = r41["thirteen_gate_scorecards"]
+    models41 = [
+        ("Voynich MS 408 (Target)", sc41["Voynich_MS408_Real"], "#dc2626"),
+        ("15c Slot-Template Workshop*", sc41["Gen_SlotTemplate_Manual_Workshop_15c"], "#059669"),
+        ("Section-Reg Self-Cit (exp37)", sc41["Gen_SectionRegister_Manual_SelfCitation_exp37"], "#2563eb"),
+        ("Dirichlet Automaton (exp21)", sc41["Gen_Hierarchical_Sheet_Line_Automaton_exp21"], "#d97706"),
+        ("Memoryless Domino FST", sc41["Gen_LineReset_Domino_FST"], "#64748b"),
+    ]
+    cx0 = 640.0
+    for idx, (lbl, d, col) in enumerate(models41):
+        yc = 142 + idx * 54
+        g = d["n_gates_passed"]
+        m = d["metrics"]
+        bw = g * 12.2
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc}" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:600">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 10}" width="{bw:.1f}" height="13" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 6:.1f}" y="{yc}" class="val" style="font-size:10px;fill:{col}">{g} / 13</text>')
+        sub = f"C10={m['C10_ppmi_clustering_ratio']:.2f}x | C11={m['C11_ppmi_spectral_rank_ratio']:.3f} | C12={m['C12_interior_pos_slot_syntax_z']:+.1f} | C13={m['C13_supra_domino_idiom_z']:+.1f}"
+        lines.append(f'  <text x="{cx0:.1f}" y="{yc + 14}" class="axis" style="font-size:8.6px">{escape(sub)}</text>')
+
+    lines.append('  <rect x="480" y="408" width="402" height="46" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-dasharray="3,2"/>')
+    lines.append('  <text x="490" y="425" class="axis" style="font-size:8.9px;fill:#334155">*Sufficiency Reference: 4 section 3-column Vorlagen + 32 phrases + 3-line glance-back</text>')
+    lines.append('  <text x="490" y="441" class="axis" style="font-size:8.9px;fill:#334155">passes 13/13 gates without computer assistance (neither proving nor excluding codebook content).</text>')
+    lines.append(
+        '  <text x="28" y="489" class="note">Takeaway: MS 408 lines act as locally filled 5-slot records (null w_0↔w_last brackets), and a 15c 3-column manual desk protocol satisfies all 13 gates.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -1333,6 +1421,9 @@ def generate_figures() -> list[Path]:
     r36 = json.loads((RESULTS_DIR / "exp36_supra_domino_idioms.json").read_text(encoding="utf-8"))
     r37 = json.loads((RESULTS_DIR / "exp37_formulaic_and_11gate.json").read_text(encoding="utf-8"))
     r38 = json.loads((RESULTS_DIR / "exp38_domino_free_ab_transfer.json").read_text(encoding="utf-8"))
+    r39 = json.loads((RESULTS_DIR / "exp39_slot_vs_chain_templates.json").read_text(encoding="utf-8"))
+    r40 = json.loads((RESULTS_DIR / "exp40_line_brackets_and_trigrams.json").read_text(encoding="utf-8"))
+    r41 = json.loads((RESULTS_DIR / "exp41_thirteen_gate_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -1345,6 +1436,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig8_exp29_31_ergonomics_and_workshop.svg", build_fig8_exp29_31(r29, r30, r31)),
         (FIGURES_DIR / "fig9_exp32_34_roots_vertical_and_ab.svg", build_fig9_exp32_34(r32, r33, r34)),
         (FIGURES_DIR / "fig10_exp35_38_syntax_idioms_and_ab_transfer.svg", build_fig10_exp35_38(r35, r36, r37, r38)),
+        (FIGURES_DIR / "fig11_exp39_41_slot_records_and_13gate_showdown.svg", build_fig11_exp39_41(r39, r40, r41)),
     ]
     written = []
     for path, content in outputs:

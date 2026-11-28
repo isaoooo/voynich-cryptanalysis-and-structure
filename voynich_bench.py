@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-Voynich 9-Gate & 6-Axis Structural Benchmark CLI (`voynich_bench.py`).
+Voynich 13-Gate & 6-Axis Structural Benchmark CLI (`voynich_bench.py`).
 
 A standalone, zero-extra-dependency evaluation harness allowing researchers to test any
 candidate plaintext, ciphertext, constructed language, or generative model stream against
-Yale Beinecke MS 408's nine empirical structural gates (`exp13`–`exp21`) and six standardized
+Yale Beinecke MS 408's thirteen empirical structural gates (`exp13`–`exp41`) and six standardized
 fingerprint axes (`exp16`).
 
 Usage:
@@ -31,6 +31,7 @@ from exp21_minimal_multiscale_generator_and_capacity import (
     build_codex_from_flat_lines,
     evaluate_9constraint_scorecard,
 )
+from exp41_thirteen_gate_manual_model_showdown import evaluate_13gate_scorecard
 
 
 def parse_candidate_file(path: Path) -> tuple[list[dict], bool]:
@@ -154,38 +155,47 @@ def compute_standardized_6d_distance(codex: list[dict]) -> dict:
 
 
 def evaluate_candidate(name: str, codex: list[dict], has_bifolio_meta: bool) -> dict:
-    sc = evaluate_9constraint_scorecard(codex, seed=2026)
+    sc13 = evaluate_13gate_scorecard(codex, name=name, fast_perm=True, seed=2026)
     fp = compute_standardized_6d_distance(codex)
     if not has_bifolio_meta:
-        sc["codicology_note"] = "Input lacked explicit IVTFF ($Q, $B) bifolio metadata; Gate C9 evaluated on default 4-bifolio quire folding."
+        sc13["codicology_note"] = "Input lacked explicit IVTFF ($Q, $B) bifolio metadata; Gate C9 evaluated on default 4-bifolio quire folding."
     return {
         "candidate_name": name,
         "n_folios": len(codex),
         "n_tokens": sum(len(ln) for f in codex for p in f["paragraphs"] for ln in p),
-        "nine_gate_scorecard": sc,
+        "thirteen_gate_scorecard": sc13,
+        "nine_gate_scorecard": {
+            "n_gates_passed": sc13["nine_gate_subtotal"],
+            "metrics": {k: v for k, v in sc13["metrics"].items() if int(k[1:].split("_")[0]) <= 9},
+            "gate_pass_flags": {k: v for k, v in sc13["gate_pass_flags"].items() if int(k[1:].split("_")[0]) <= 9},
+        },
         "six_axis_fingerprint": fp,
     }
 
 
 def print_scorecard_report(rep: dict):
-    sc = rep["nine_gate_scorecard"]
+    sc = rep["thirteen_gate_scorecard"]
     m = sc["metrics"]
     fl = sc["gate_pass_flags"]
     dist = rep["six_axis_fingerprint"]["standardized_distance_to_ms408"]
-    n_eval = 9
+    n_eval = 13
     print("=" * 86)
-    print(f"VOYNICH 9-GATE BENCHMARK REPORT — {rep['candidate_name']} ({rep['n_folios']} fols, {rep['n_tokens']:,} tokens)")
+    print(f"VOYNICH 13-GATE BENCHMARK REPORT — {rep['candidate_name']} ({rep['n_folios']} fols, {rep['n_tokens']:,} tokens)")
     print("=" * 86)
     rows = [
-        ("C1. Char Conditional Entropy H2", f"{m['C1_char_h2_bits']:.3f} bits", "[1.85, 2.45]", fl["C1_char_h2_in_185_245"]),
-        ("C2. Within-Line Domino Excess MI", f"{m['C2_within_line_domino_mi_bits']:.4f} bits", ">= 0.0800", fl["C2_domino_mi_ge_008"]),
-        ("C3. Line-Wrap Domino Retention", f"{m['C3_line_wrap_retention_ratio']:.3f}", "<= 0.150 (Reset)", fl["C3_wrap_reset_le_015"]),
-        ("C4. Self-Valence Reduplication r", f"{m['C4_self_valence_redup_r']:+.3f}", ">= +0.250", fl["C4_self_redup_r_ge_025"]),
-        ("C5. Open-Vocab Pos+Domino Gain", f"{m['C5_oov_pos_domino_gain_bits']:+.3f} b/w", ">= +0.100", fl["C5_oov_gain_ge_010"]),
-        ("C6. Cross-Line 1-Edit Stem z", f"{m['C6_cross_line_lev1_z']:+.2f}", ">= +3.00", fl["C6_cross_line_lev1_z_ge_30"]),
-        ("C7. 100w-Block Burstiness Fano", f"{m['C7_block100_fano_burstiness']:.4f}", ">= 1.0400", fl["C7_burstiness_fano_ge_104"]),
-        ("C8. Para-Start Hapax Spike Diff", f"{m['C8_para_start_hapax_diff_pct']:+.2f}%", ">= +12.00%", fl["C8_para_hapax_diff_ge_12pct"]),
-        ("C9. Conjoint Bifolio Cosine Gap", f"{m['C9_conjoint_bifolio_cos_gap']:+.4f}", ">= +0.0500", fl["C9_bifolio_gap_ge_005"]),
+        ("C1.  Char Conditional Entropy H2", f"{m['C1_char_h2_bits']:.3f} bits", "[1.85, 2.45]", fl["C1_char_h2_in_185_245"]),
+        ("C2.  Within-Line Domino Excess MI", f"{m['C2_within_line_domino_mi_bits']:.4f} bits", ">= 0.0800", fl["C2_domino_mi_ge_008"]),
+        ("C3.  Line-Wrap Domino Retention", f"{m['C3_line_wrap_retention_ratio']:.3f}", "<= 0.150 (Reset)", fl["C3_wrap_reset_le_015"]),
+        ("C4.  Self-Valence Reduplication r", f"{m['C4_self_valence_redup_r']:+.3f}", ">= +0.250", fl["C4_self_redup_r_ge_025"]),
+        ("C5.  Open-Vocab Pos+Domino Gain", f"{m['C5_oov_pos_domino_gain_bits']:+.3f} b/w", ">= +0.100", fl["C5_oov_gain_ge_010"]),
+        ("C6.  Cross-Line 1-Edit Stem z", f"{m['C6_cross_line_lev1_z']:+.2f}", ">= +3.00", fl["C6_cross_line_lev1_z_ge_30"]),
+        ("C7.  100w-Block Burstiness Fano", f"{m['C7_block100_fano_burstiness']:.4f}", ">= 1.0400", fl["C7_burstiness_fano_ge_104"]),
+        ("C8.  Para-Start Hapax Spike Diff", f"{m['C8_para_start_hapax_diff_pct']:+.2f}%", ">= +12.00%", fl["C8_para_hapax_diff_ge_12pct"]),
+        ("C9.  Conjoint Bifolio Cosine Gap", f"{m['C9_conjoint_bifolio_cos_gap']:+.4f}", ">= +0.0500", fl["C9_bifolio_gap_ge_005"]),
+        ("C10. PPMI Co-Occur Clique Ratio", f"{m['C10_ppmi_clustering_ratio']:.2f}x null", "<= 1.50x", fl["C10_no_clique_le_150x"]),
+        ("C11. PPMI Spectral Eff. Rank", f"{m['C11_ppmi_spectral_rank_ratio']:.3f}", "<= 0.105", fl["C11_low_spectral_rank_le_0105"]),
+        ("C12. Interior Pos-Slot Syntax z", f"{m['C12_interior_pos_slot_syntax_z']:+.2f}", ">= +3.00", fl["C12_pos_slot_syntax_z_ge_30"]),
+        ("C13. Supra-Domino Idiom Excess z", f"{m['C13_supra_domino_idiom_z']:+.2f}", ">= +3.00", fl["C13_supra_domino_idiom_z_ge_30"]),
     ]
     for label, val, target, ok in rows:
         status = "PASS" if ok else "FAIL"

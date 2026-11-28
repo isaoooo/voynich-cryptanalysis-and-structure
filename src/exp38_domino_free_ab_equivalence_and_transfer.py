@@ -20,10 +20,10 @@ Addresses the central methodological caveat raised on `exp34`:
        Trains a smoothed positional + skip/adjacent transition model strictly on **Currier B** (`LM_B`).
        Maps the top `45` Currier-A-dominant words (`>= 2.5x` A-enriched) bijectively (1-to-1) onto
        the top `45` Currier-B-dominant words (`>= 2.5x` B-enriched) via **optimal domino-free
-       contextual cosine matching** (Hungarian / greedy rank-controlled bijection), and compares
+       contextual cosine matching** (Hungarian optimal bijection), and compares
        Currier-A's **conditional contextual log-likelihood gain on `LM_B`** against **`1,000`
-       frequency-rank-preserving random bijections** (mapping the exact same 45 A-words to the
-       exact same 45 B-words in shuffled pairing, so unigram frequency cannot contribute 0.000 bits!).
+       random bijections over the exact same 45-word set** (mapping the exact same 45 A-words to the
+       exact same 45 B-words in shuffled pairing, with `PMI_B` mathematically canceling unigram frequency!).
 """
 import json
 import math

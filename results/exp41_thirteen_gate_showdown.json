@@ -1,0 +1,180 @@
+{
+  "thirteen_gate_scorecards": {
+    "Voynich_MS408_Real": {
+      "n_gates_passed": 13,
+      "n_gates_total": 13,
+      "nine_gate_subtotal": 9,
+      "metrics": {
+        "C1_char_h2_bits": 2.167,
+        "C2_within_line_domino_mi_bits": 0.1038,
+        "C3_line_wrap_retention_ratio": 0.077,
+        "C4_self_valence_redup_r": 0.46,
+        "C5_oov_pos_domino_gain_bits": 0.159,
+        "C6_cross_line_lev1_z": 10.37,
+        "C7_block100_fano_burstiness": 1.0999,
+        "C8_para_start_hapax_diff_pct": 36.54,
+        "C9_conjoint_bifolio_cos_gap": 0.1498,
+        "C10_ppmi_clustering_ratio": 1.005,
+        "C11_ppmi_spectral_rank_ratio": 0.0592,
+        "C12_interior_pos_slot_syntax_z": 16.04,
+        "C13_supra_domino_idiom_z": 9.12
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true,
+        "C10_no_clique_le_150x": true,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": true,
+        "C13_supra_domino_idiom_z_ge_30": true
+      }
+    },
+    "Gen_LineReset_Domino_FST": {
+      "n_gates_passed": 7,
+      "n_gates_total": 13,
+      "nine_gate_subtotal": 5,
+      "metrics": {
+        "C1_char_h2_bits": 2.005,
+        "C2_within_line_domino_mi_bits": 0.155,
+        "C3_line_wrap_retention_ratio": 0.011,
+        "C4_self_valence_redup_r": 0.448,
+        "C5_oov_pos_domino_gain_bits": 0.245,
+        "C6_cross_line_lev1_z": -0.49,
+        "C7_block100_fano_burstiness": 0.9956,
+        "C8_para_start_hapax_diff_pct": 0.0,
+        "C9_conjoint_bifolio_cos_gap": -0.0475,
+        "C10_ppmi_clustering_ratio": 0.957,
+        "C11_ppmi_spectral_rank_ratio": 0.0434,
+        "C12_interior_pos_slot_syntax_z": -1.14,
+        "C13_supra_domino_idiom_z": -0.66
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": false,
+        "C7_burstiness_fano_ge_104": false,
+        "C8_para_hapax_diff_ge_12pct": false,
+        "C9_bifolio_gap_ge_005": false,
+        "C10_no_clique_le_150x": true,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": false,
+        "C13_supra_domino_idiom_z_ge_30": false
+      }
+    },
+    "Gen_Hierarchical_Sheet_Line_Automaton_exp21": {
+      "n_gates_passed": 10,
+      "n_gates_total": 13,
+      "nine_gate_subtotal": 9,
+      "metrics": {
+        "C1_char_h2_bits": 1.922,
+        "C2_within_line_domino_mi_bits": 0.2027,
+        "C3_line_wrap_retention_ratio": 0.025,
+        "C4_self_valence_redup_r": 0.38,
+        "C5_oov_pos_domino_gain_bits": 0.358,
+        "C6_cross_line_lev1_z": 3.95,
+        "C7_block100_fano_burstiness": 1.1922,
+        "C8_para_start_hapax_diff_pct": 23.1,
+        "C9_conjoint_bifolio_cos_gap": 0.5422,
+        "C10_ppmi_clustering_ratio": 5.107,
+        "C11_ppmi_spectral_rank_ratio": 0.0679,
+        "C12_interior_pos_slot_syntax_z": -0.65,
+        "C13_supra_domino_idiom_z": 2.98
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true,
+        "C10_no_clique_le_150x": false,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": false,
+        "C13_supra_domino_idiom_z_ge_30": false
+      }
+    },
+    "Gen_SectionRegister_Manual_SelfCitation_exp37": {
+      "n_gates_passed": 10,
+      "n_gates_total": 13,
+      "nine_gate_subtotal": 8,
+      "metrics": {
+        "C1_char_h2_bits": 2.051,
+        "C2_within_line_domino_mi_bits": 0.2229,
+        "C3_line_wrap_retention_ratio": 0.039,
+        "C4_self_valence_redup_r": 0.502,
+        "C5_oov_pos_domino_gain_bits": 0.078,
+        "C6_cross_line_lev1_z": 5.06,
+        "C7_block100_fano_burstiness": 2.1663,
+        "C8_para_start_hapax_diff_pct": 34.14,
+        "C9_conjoint_bifolio_cos_gap": 0.124,
+        "C10_ppmi_clustering_ratio": 1.103,
+        "C11_ppmi_spectral_rank_ratio": 0.0733,
+        "C12_interior_pos_slot_syntax_z": 0.73,
+        "C13_supra_domino_idiom_z": 0.24
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": false,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true,
+        "C10_no_clique_le_150x": true,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": false,
+        "C13_supra_domino_idiom_z_ge_30": false
+      }
+    },
+    "Gen_SlotTemplate_Manual_Workshop_15c": {
+      "n_gates_passed": 13,
+      "n_gates_total": 13,
+      "nine_gate_subtotal": 9,
+      "metrics": {
+        "C1_char_h2_bits": 2.026,
+        "C2_within_line_domino_mi_bits": 0.2623,
+        "C3_line_wrap_retention_ratio": 0.034,
+        "C4_self_valence_redup_r": 0.611,
+        "C5_oov_pos_domino_gain_bits": 0.288,
+        "C6_cross_line_lev1_z": 7.65,
+        "C7_block100_fano_burstiness": 2.1741,
+        "C8_para_start_hapax_diff_pct": 31.97,
+        "C9_conjoint_bifolio_cos_gap": 0.0956,
+        "C10_ppmi_clustering_ratio": 1.037,
+        "C11_ppmi_spectral_rank_ratio": 0.0857,
+        "C12_interior_pos_slot_syntax_z": 5.12,
+        "C13_supra_domino_idiom_z": 5.44
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true,
+        "C10_no_clique_le_150x": true,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": true,
+        "C13_supra_domino_idiom_z_ge_30": true
+      }
+    }
+  },
+  "epistemic_scope_note": "Gen_SlotTemplate_Manual_Workshop_15c demonstrates constructive sufficiency: a 15th-century scribe equipped with 4 section Vorlage sheets ruled into 3 horizontal line-zone columns, a short formulaic phrase list, 3-line visual glance-back on unbound bifolia, and line-resetting domino/boundary rules can jointly satisfy MS 408's 13 structural gates without computer assistance. As proved in exp21B (~94.5% residual lexical capacity), this neither rules out nor proves that the Vorlage entries themselves functioned as a cipher codebook or shorthand lexicon."
+}
