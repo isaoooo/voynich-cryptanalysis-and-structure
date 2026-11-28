@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 495" width="920" height="495" role="img" aria-label="Figure 8: Manual Self-Citation vs. 10-Gate Topology (exp29), Right-Margin Step &amp; Fatigue (exp30), and Workshop Scribe/AB Anatomy (exp31)">
+  <title>Figure 8: Manual Self-Citation vs. 10-Gate Topology (exp29), Right-Margin Step &amp; Fatigue (exp30), and Workshop Scribe/AB Anatomy (exp31)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="493" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 8 — 15th-Century Ergonomics: Self-Citation (exp29), Margin Step &amp; Fatigue (exp30), Workshop &amp; A/B Scan (exp31)</text>
+  <text x="28" y="53" class="note">Testing quill-and-parchment manual mechanisms, within-folio fatigue, discrete L-1 line closing, and shared-section Vorlage across scribes.</text>
+  <rect x="24" y="68" width="430" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 10-Gate Benchmark: Self-Citation vs. Automaton (exp29)</text>
+  <text x="168.0" y="122" text-anchor="end" class="axis" style="font-size:9.8px;fill:#1e293b">Voynich MS 408 (Real)</text>
+  <rect x="176.0" y="112" width="115.0" height="12" rx="2.5" fill="#dc2626"/>
+  <text x="296.0" y="122" class="val" style="font-size:9.0px">10/10 (Clust 0.92x, Rank 0.063)</text>
+  <text x="168.0" y="154" text-anchor="end" class="axis" style="font-size:9.8px;fill:#1e293b">9/9 Dirichlet Automaton</text>
+  <rect x="176.0" y="144" width="103.5" height="12" rx="2.5" fill="#d97706"/>
+  <text x="284.5" y="154" class="val" style="font-size:9.0px">9/10 (FAILS Clust 5.25x!)</text>
+  <text x="168.0" y="186" text-anchor="end" class="axis" style="font-size:9.8px;fill:#1e293b">Self-Citation + LineReset</text>
+  <rect x="176.0" y="176" width="92.0" height="12" rx="2.5" fill="#1d4ed8"/>
+  <text x="273.0" y="186" class="val" style="font-size:9.0px">8/10 (Clust 1.32x, Rank 0.160)</text>
+  <text x="168.0" y="218" text-anchor="end" class="axis" style="font-size:9.8px;fill:#1e293b">Pure Self-Citation (T&amp;S)</text>
+  <rect x="176.0" y="208" width="46.0" height="12" rx="2.5" fill="#64748b"/>
+  <text x="227.0" y="218" class="val" style="font-size:9.0px">4/10 (Clust 1.36x)</text>
+  <rect x="24" y="268" width="430" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="290" class="subtitle">B. Right-Margin Anticipation: Discrete L-1 Step (exp30B)</text>
+  <rect x="54.0" y="414.6" width="16" height="5.4" rx="2" fill="#94a3b8"/>
+  <text x="62.0" y="410.6" text-anchor="middle" class="val" style="font-size:8.8px">1.3%</text>
+  <rect x="74.0" y="381.4" width="16" height="38.6" rx="2" fill="#60a5fa"/>
+  <text x="82.0" y="377.4" text-anchor="middle" class="val" style="font-size:8.8px">9.2%</text>
+  <text x="72.0" y="434.0" text-anchor="middle" class="axis" style="font-weight:600">L-4</text>
+  <rect x="146.0" y="415.6" width="16" height="4.4" rx="2" fill="#94a3b8"/>
+  <text x="154.0" y="411.6" text-anchor="middle" class="val" style="font-size:8.8px">1.1%</text>
+  <rect x="166.0" y="382.6" width="16" height="37.4" rx="2" fill="#60a5fa"/>
+  <text x="174.0" y="378.6" text-anchor="middle" class="val" style="font-size:8.8px">8.9%</text>
+  <text x="164.0" y="434.0" text-anchor="middle" class="axis" style="font-weight:600">L-3</text>
+  <rect x="238.0" y="412.7" width="16" height="7.3" rx="2" fill="#94a3b8"/>
+  <text x="246.0" y="408.7" text-anchor="middle" class="val" style="font-size:8.8px">1.7%</text>
+  <rect x="258.0" y="381.7" width="16" height="38.3" rx="2" fill="#60a5fa"/>
+  <text x="266.0" y="377.7" text-anchor="middle" class="val" style="font-size:8.8px">9.1%</text>
+  <text x="256.0" y="434.0" text-anchor="middle" class="axis" style="font-weight:600">L-2</text>
+  <rect x="330.0" y="348.7" width="16" height="71.3" rx="2" fill="#dc2626"/>
+  <text x="338.0" y="344.7" text-anchor="middle" class="val" style="font-size:8.8px">17.0%</text>
+  <rect x="350.0" y="334.0" width="16" height="86.0" rx="2" fill="#1d4ed8"/>
+  <text x="358.0" y="330.0" text-anchor="middle" class="val" style="font-size:8.8px">20.5%</text>
+  <text x="348.0" y="434.0" text-anchor="middle" class="axis" style="font-weight:600">L-1 (Final)</text>
+  <text x="40" y="310" class="axis" style="font-size:9.3px">Red = -m ending % | Blue = Hapax % (n=2,662 lines ≥6w; zero ramp at L-2!)</text>
+  <text x="40" y="450" class="axis" style="font-size:9.2px">30A Fatigue (77 fols): Bottom half dH1=-0.060b (p=0.006), dLen=-0.116c (p=0.0006).</text>
+  <rect x="466" y="68" width="430" height="390" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Workshop Division &amp; A/B Intermediate Folios (exp31)</text>
+  <text x="482" y="112" class="badge" style="fill:#334155">1. Shared-Section Vorlage Beats Same-Scribe (Top-250 Cos):</text>
+  <text x="640.0" y="136" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">Herbal-B S2 vs Herbal-B S3</text>
+  <rect x="648.0" y="126.5" width="146.5" height="11" rx="2" fill="#059669"/>
+  <text x="799.5" y="136" class="val" style="font-size:9.3px">0.751</text>
+  <text x="640.0" y="160" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">S3 Herbal-B vs S3 Recipes</text>
+  <rect x="648.0" y="150.5" width="128.5" height="11" rx="2" fill="#2563eb"/>
+  <text x="781.5" y="160" class="val" style="font-size:9.3px">0.659</text>
+  <text x="640.0" y="184" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">S2 Herbal-B vs S2 Balneo</text>
+  <rect x="648.0" y="174.5" width="117.5" height="11" rx="2" fill="#2563eb"/>
+  <text x="770.5" y="184" class="val" style="font-size:9.3px">0.603</text>
+  <text x="640.0" y="208" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">Herbal-B S2 vs Herbal-A S1</text>
+  <rect x="648.0" y="198.5" width="104.0" height="11" rx="2" fill="#94a3b8"/>
+  <text x="757.0" y="208" class="val" style="font-size:9.3px">0.533</text>
+  <text x="482" y="232" class="axis" style="font-size:9.3px">Domino Matrix r: HB_S2 vs HB_S3 = 0.504 (S3 split-half = 0.400)</text>
+  <line x1="480" y1="248" x2="882" y2="248" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="268" class="badge" style="fill:#334155">2. Line-by-Line A/B LLR Scan of 8 Transitional Folios (31B):</text>
+  <text x="615" y="294" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">f57r (H5, 8B/3A)</text>
+  <line x1="715.0" y1="283" x2="715.0" y2="297" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="715.0" y="285" width="63.9" height="10" rx="2" fill="#059669"/>
+  <text x="802" y="294" class="val" style="font-size:9.0px">r=+0.44 (p=0.029)</text>
+  <text x="615" y="318" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">f46r (H2, 13B/2A)</text>
+  <line x1="715.0" y1="307" x2="715.0" y2="321" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="715.0" y="309" width="62.5" height="10" rx="2" fill="#059669"/>
+  <text x="802" y="318" class="val" style="font-size:9.0px">r=+0.43 (p=0.026)</text>
+  <text x="615" y="342" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">f88v (H1, 8B/9A)</text>
+  <line x1="715.0" y1="331" x2="715.0" y2="345" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="682.2" y="333" width="32.8" height="10" rx="2" fill="#dc2626"/>
+  <text x="802" y="342" class="val" style="font-size:9.0px">r=-0.23 (p=0.790)</text>
+  <text x="615" y="366" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">f66v (H5, 9B/4A)</text>
+  <line x1="715.0" y1="355" x2="715.0" y2="369" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="634.8" y="357" width="80.2" height="10" rx="2" fill="#dc2626"/>
+  <text x="802" y="366" class="val" style="font-size:9.0px">r=-0.55 (p=0.962)</text>
+  <text x="615" y="390" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">f102v2 (H1, 3B/14A)</text>
+  <line x1="715.0" y1="379" x2="715.0" y2="393" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="715.0" y="381" width="44.7" height="10" rx="2" fill="#64748b"/>
+  <text x="802" y="390" class="val" style="font-size:9.0px">r=+0.31 (p=0.059)</text>
+  <text x="615" y="414" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">f33v (H2, 9B/2A)</text>
+  <line x1="715.0" y1="403" x2="715.0" y2="417" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="657.9" y="405" width="57.1" height="10" rx="2" fill="#dc2626"/>
+  <text x="802" y="414" class="val" style="font-size:9.0px">r=-0.39 (p=0.818)</text>
+  <text x="482" y="444" class="axis" style="font-size:9.2px">Pooled 8 folios: mean Lag-1 r=+0.039 (p=0.098) — mix of shifts &amp; line-level blending.</text>
+  <text x="28" y="479" class="note">Takeaway: Manual self-citation fixes clique over-clustering (1.32x) yet misses MS 408 spectral rank; scribes show discrete L-1 steps, page fatigue &amp; shared Herbal-B Vorlage.</text>
+</svg>

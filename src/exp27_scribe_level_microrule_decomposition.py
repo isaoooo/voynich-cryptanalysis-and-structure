@@ -160,8 +160,10 @@ def run_exp27():
         rl_r_contingency.append([r_a, max(r_tot - r_a, 0)])
 
         # 5. Fixed 100-Word-Block Burstiness (`exp18B`; fallback to 50w blocks if scribe has < 500 @P tokens)
+        used_block_size = 100
         burst = evaluate_fixed_block_burstiness(s_words, block_size=100, min_freq=5, n_perm=500, seed=310 + int(h))
         if burst is None:
+            used_block_size = 50
             burst = evaluate_fixed_block_burstiness(s_words, block_size=50, min_freq=3, n_perm=500, seed=310 + int(h))
 
         scribe_results[f"Scribe_{h}"] = {
@@ -196,6 +198,7 @@ def run_exp27():
             },
             "fixed_100w_burstiness": (
                 {
+                    "block_size_words": used_block_size,
                     "n_blocks": burst["n_100w_blocks"],
                     "obs_mean_fano": burst["obs_mean_fano_dispersion"],
                     "null_mean_fano": burst["shuffled_null_fano"],

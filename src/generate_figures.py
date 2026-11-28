@@ -926,7 +926,8 @@ def build_fig7_exp27_28(r22: dict, r27: dict, r28: dict) -> str:
         wr_x = ax0 if wr_mi >= 0 else ax0 - bw_wr
         col_wr = "#dc2626" if wr_mi <= 0.01 else "#d97706"
         lines.append(f'  <rect x="{wr_x:.1f}" y="{yc + 2}" width="{bw_wr:.1f}" height="9" rx="2" fill="{col_wr}"/>')
-        lines.append(f'  <text x="{max(ax0 + bw_wr, ax0) + 5:.1f}" y="{yc + 10}" class="axis" style="font-size:9px;fill:{col_wr}">wrap {wr_mi:+.3f}b</text>')
+        lbl_x = (ax0 + bw_wr + 5) if wr_mi >= 0 else (ax0 + 5)
+        lines.append(f'  <text x="{lbl_x:.1f}" y="{yc + 10}" class="axis" style="font-size:9px;fill:{col_wr}">wrap {wr_mi:+.3f}b</text>')
 
     # Sub-box in Panel A: exp22A Length-Matched 1-Char Stripping Control
     tc = r22["22A_paragraph_initial_header_anatomy"]["gallows_allomorph_collapse_test"]["length_matched_truncation_controls"]
@@ -999,6 +1000,110 @@ def build_fig7_exp27_28(r22: dict, r27: dict, r28: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig8_exp29_31(r29: dict, r30: dict, r31: dict) -> str:
+    w, h = 920, 495
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 8: Manual Self-Citation vs. 10-Gate Topology (exp29), Right-Margin Step & Fatigue (exp30), and Workshop Scribe/AB Anatomy (exp31)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 8 — 15th-Century Ergonomics: Self-Citation (exp29), Margin Step &amp; Fatigue (exp30), Workshop &amp; A/B Scan (exp31)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Testing quill-and-parchment manual mechanisms, within-folio fatigue, discrete L-1 line closing, and shared-section Vorlage across scribes.</text>'
+    )
+
+    # Panel A (Top-Left): exp29 10-Gate Comparison (Self-Citation vs Toy Automaton vs MS 408)
+    lines.append('  <rect x="24" y="68" width="430" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 10-Gate Benchmark: Self-Citation vs. Automaton (exp29)</text>')
+    m29 = r29["29A_manual_self_citation_models"]
+    ref29 = r29["29B_reference_comparison"]
+    rows_a = [
+        ("Voynich MS 408 (Real)", ref29["Voynich_MS408_Real"]["total_gates_out_of_10"], "#dc2626", "10/10 (Clust 0.92x, Rank 0.063)"),
+        ("9/9 Dirichlet Automaton", ref29["Gen_Hierarchical_Sheet_Line_Automaton_exp21"]["total_gates_out_of_10"], "#d97706", "9/10 (FAILS Clust 5.25x!)"),
+        ("Self-Citation + LineReset", m29["Gen_SelfCitation_Plus_LineReset_Allomorphs"]["total_gates_out_of_10"], "#1d4ed8", f"{m29['Gen_SelfCitation_Plus_LineReset_Allomorphs']['total_gates_out_of_10']}/10 (Clust {m29['Gen_SelfCitation_Plus_LineReset_Allomorphs']['exp28_ppmi_topology']['clustering_enrichment_ratio']:.2f}x, Rank {m29['Gen_SelfCitation_Plus_LineReset_Allomorphs']['exp28_ppmi_topology']['spectral_eff_rank_ratio']:.3f})"),
+        ("Pure Self-Citation (T&S)", m29["Gen_Pure_SelfCitation_TimmSchinner"]["total_gates_out_of_10"], "#64748b", f"{m29['Gen_Pure_SelfCitation_TimmSchinner']['total_gates_out_of_10']}/10 (Clust {m29['Gen_Pure_SelfCitation_TimmSchinner']['exp28_ppmi_topology']['clustering_enrichment_ratio']:.2f}x)"),
+    ]
+    ax0 = 176.0
+    for idx, (lbl, val, col, txt) in enumerate(rows_a):
+        yc = 118 + idx * 32
+        bw = val * 11.5
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:9.0px">{escape(txt)}</text>')
+
+    # Panel B (Bottom-Left): exp30B Discrete Right-Margin Step Function (`L-4..L-1`)
+    lines.append('  <rect x="24" y="268" width="430" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="290" class="subtitle">B. Right-Margin Anticipation: Discrete L-1 Step (exp30B)</text>')
+    mp = r30["30B_right_margin_anticipation"]["slot_profiles"]
+    slot_keys = [("L_minus_4", "L-4"), ("L_minus_3", "L-3"), ("L_minus_2", "L-2"), ("L_minus_1_final", "L-1 (Final)")]
+    bx0 = 72.0
+    for idx, (sk, slbl) in enumerate(slot_keys):
+        xc = bx0 + idx * 92
+        m_pct = mp[sk]["ends_with_m_pct"]
+        h_pct = mp[sk]["global_hapax_pct"]
+        mh = m_pct * 4.2
+        hh = h_pct * 4.2
+        base_y = 420.0
+        col_m = "#dc2626" if idx == 3 else "#94a3b8"
+        col_h = "#1d4ed8" if idx == 3 else "#60a5fa"
+        lines.append(f'  <rect x="{xc - 18:.1f}" y="{base_y - mh:.1f}" width="16" height="{max(mh, 2.0):.1f}" rx="2" fill="{col_m}"/>')
+        lines.append(f'  <text x="{xc - 10:.1f}" y="{base_y - mh - 4:.1f}" text-anchor="middle" class="val" style="font-size:8.8px">{m_pct:.1f}%</text>')
+        lines.append(f'  <rect x="{xc + 2:.1f}" y="{base_y - hh:.1f}" width="16" height="{max(hh, 2.0):.1f}" rx="2" fill="{col_h}"/>')
+        lines.append(f'  <text x="{xc + 10:.1f}" y="{base_y - hh - 4:.1f}" text-anchor="middle" class="val" style="font-size:8.8px">{h_pct:.1f}%</text>')
+        lines.append(f'  <text x="{xc:.1f}" y="{base_y + 14:.1f}" text-anchor="middle" class="axis" style="font-weight:600">{escape(slbl)}</text>')
+    lines.append('  <text x="40" y="310" class="axis" style="font-size:9.3px">Red = -m ending % | Blue = Hapax % (n=2,662 lines ≥6w; zero ramp at L-2!)</text>')
+    fat = r30["30A_within_folio_scribal_fatigue"]["MS408_All_Long_Folios_ge120w"]
+    lines.append(f'  <text x="40" y="450" class="axis" style="font-size:9.2px">30A Fatigue (77 fols): Bottom half dH1={fat["word_entropy_H1_bits"]["delta_bot_minus_top"]:+.3f}b (p=0.006), dLen={fat["mean_word_len_chars"]["delta_bot_minus_top"]:+.3f}c (p=0.0006).</text>')
+
+    # Panel C (Right): exp31A Herbal-B Scribe 2 vs Scribe 3 + exp31B Intermediate A/B Scan
+    lines.append('  <rect x="466" y="68" width="430" height="390" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Workshop Division &amp; A/B Intermediate Folios (exp31)</text>')
+    vc = r31["31A_herbal_b_scribe2_vs_scribe3"]["top250_vocabulary_cosine"]
+    dm = r31["31A_herbal_b_scribe2_vs_scribe3"]["domino_interaction_matrix_pearson_r"]
+    lines.append('  <text x="482" y="112" class="badge" style="fill:#334155">1. Shared-Section Vorlage Beats Same-Scribe (Top-250 Cos):</text>')
+    rows_c1 = [
+        ("Herbal-B S2 vs Herbal-B S3", vc["HerbalB_Scribe2_vs_HerbalB_Scribe3"], "#059669"),
+        ("S3 Herbal-B vs S3 Recipes", vc["Scribe3_HerbalB_vs_Recipes"], "#2563eb"),
+        ("S2 Herbal-B vs S2 Balneo", vc["Scribe2_HerbalB_vs_Balneo"], "#2563eb"),
+        ("Herbal-B S2 vs Herbal-A S1", vc["HerbalB_S2_vs_HerbalA_S1"], "#94a3b8"),
+    ]
+    cx0 = 648.0
+    for idx, (lbl, val, col) in enumerate(rows_c1):
+        yc = 132 + idx * 24
+        bw = val * 195.0
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5.5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:9.3px">{val:.3f}</text>')
+    lines.append(f'  <text x="482" y="232" class="axis" style="font-size:9.3px">Domino Matrix r: HB_S2 vs HB_S3 = {dm["HerbalB_Scribe2_vs_HerbalB_Scribe3"]:.3f} (S3 split-half = {dm["Within_HerbalB_Scribe3_SplitHalf"]:.3f})</text>')
+
+    lines.append('  <line x1="480" y1="248" x2="882" y2="248" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="268" class="badge" style="fill:#334155">2. Line-by-Line A/B LLR Scan of 8 Transitional Folios (31B):</text>')
+    scans = r31["31B_intermediate_ab_folios_line_scan"]["per_folio_scans"]
+    show_fols = ["f57r", "f46r", "f88v", "f66v", "f102v2", "f33v"]
+    for idx, fol in enumerate(show_fols):
+        sc = scans[fol]
+        yc = 290 + idx * 24
+        r_val = sc["lag1_line_autocorr_r"]
+        mid_x = 715.0
+        bw = abs(r_val) * 145.0
+        bx = mid_x if r_val >= 0 else mid_x - bw
+        col = "#059669" if r_val > 0.35 else ("#dc2626" if r_val < -0.2 else "#64748b")
+        tag = f"{fol} (H{sc['declared_scribe']}, {sc['n_B_like_lines']}B/{sc['n_A_like_lines']}A)"
+        lines.append(f'  <text x="615" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">{escape(tag)}</text>')
+        lines.append(f'  <line x1="{mid_x:.1f}" y1="{yc - 7}" x2="{mid_x:.1f}" y2="{yc + 7}" stroke="#94a3b8" stroke-width="1"/>')
+        lines.append(f'  <rect x="{bx:.1f}" y="{yc - 5}" width="{max(bw, 2.0):.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="802" y="{yc + 4}" class="val" style="font-size:9.0px">r={r_val:+.2f} (p={sc["perm_p_contiguous_blocks"]:.3f})</text>')
+    pool = r31["31B_intermediate_ab_folios_line_scan"]["pooled_line_contiguity_test"]
+    lines.append(f'  <text x="482" y="444" class="axis" style="font-size:9.2px">Pooled 8 folios: mean Lag-1 r={pool["obs_mean_lag1_llr_r"]:+.3f} (p={pool["perm_p_contiguous_blocks"]:.3f}) — mix of shifts &amp; line-level blending.</text>')
+    lines.append(
+        '  <text x="28" y="479" class="note">Takeaway: Manual self-citation fixes clique over-clustering (1.32x) yet misses MS 408 spectral rank; scribes show discrete L-1 steps, page fatigue &amp; shared Herbal-B Vorlage.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -1016,6 +1121,9 @@ def generate_figures() -> list[Path]:
     r26 = json.loads((RESULTS_DIR / "exp26_rings_and_labels.json").read_text(encoding="utf-8"))
     r27 = json.loads((RESULTS_DIR / "exp27_scribe_microrules.json").read_text(encoding="utf-8"))
     r28 = json.loads((RESULTS_DIR / "exp28_codebook_topology.json").read_text(encoding="utf-8"))
+    r29 = json.loads((RESULTS_DIR / "exp29_self_citation_vs_topology.json").read_text(encoding="utf-8"))
+    r30 = json.loads((RESULTS_DIR / "exp30_scribal_ergonomics.json").read_text(encoding="utf-8"))
+    r31 = json.loads((RESULTS_DIR / "exp31_workshop_and_ab_boundary.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -1025,6 +1133,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig5_exp21_22_constructive_and_topics.svg", build_fig5_exp21_22(r21, r22)),
         (FIGURES_DIR / "fig6_exp23_26_canonical_and_bridges.svg", build_fig6_exp23_26(r23, r24, r25, r26)),
         (FIGURES_DIR / "fig7_exp27_28_scribes_and_topology.svg", build_fig7_exp27_28(r22, r27, r28)),
+        (FIGURES_DIR / "fig8_exp29_31_ergonomics_and_workshop.svg", build_fig8_exp29_31(r29, r30, r31)),
     ]
     written = []
     for path, content in outputs:

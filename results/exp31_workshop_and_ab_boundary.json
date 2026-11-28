@@ -1,0 +1,144 @@
+{
+  "31A_herbal_b_scribe2_vs_scribe3": {
+    "n_folios_herbal_b_scribe2": 20,
+    "n_folios_herbal_b_scribe3": 6,
+    "domino_interaction_matrix_pearson_r": {
+      "HerbalB_Scribe2_vs_HerbalB_Scribe3": 0.5037,
+      "Within_HerbalB_Scribe2_SplitHalf": 0.6952,
+      "Within_HerbalB_Scribe3_SplitHalf": 0.4002,
+      "Scribe2_HerbalB_vs_Balneo": 0.5262,
+      "Scribe3_HerbalB_vs_Recipes": 0.5659,
+      "CrossDialect_HerbalB_S2_vs_HerbalA_S1": 0.4966,
+      "CrossDialect_HerbalB_S3_vs_HerbalA_S1": 0.3161
+    },
+    "top250_vocabulary_cosine": {
+      "HerbalB_Scribe2_vs_HerbalB_Scribe3": 0.7512,
+      "Scribe2_HerbalB_vs_Balneo": 0.6027,
+      "Scribe3_HerbalB_vs_Recipes": 0.6589,
+      "HerbalB_S2_vs_HerbalA_S1": 0.5331,
+      "HerbalB_S3_vs_HerbalA_S1": 0.4512
+    }
+  },
+  "31B_intermediate_ab_folios_line_scan": {
+    "per_folio_scans": {
+      "f46r": {
+        "declared_dialect": "B",
+        "declared_scribe": "2",
+        "declared_section": "H",
+        "n_lines": 15,
+        "n_B_like_lines": 13,
+        "n_A_like_lines": 2,
+        "mean_llr_B_vs_A": 1.814,
+        "top_half_mean_llr": 2.259,
+        "bot_half_mean_llr": 1.425,
+        "sign_switches": 4,
+        "lag1_line_autocorr_r": 0.431,
+        "perm_p_contiguous_blocks": 0.02599
+      },
+      "f102r2": {
+        "declared_dialect": "A",
+        "declared_scribe": "1",
+        "declared_section": "P",
+        "n_lines": 15,
+        "n_B_like_lines": 0,
+        "n_A_like_lines": 15,
+        "mean_llr_B_vs_A": -1.389,
+        "top_half_mean_llr": -1.68,
+        "bot_half_mean_llr": -1.135,
+        "sign_switches": 0,
+        "lag1_line_autocorr_r": 0.131,
+        "perm_p_contiguous_blocks": 0.21889
+      },
+      "f95r1": {
+        "declared_dialect": "B",
+        "declared_scribe": "3",
+        "declared_section": "H",
+        "n_lines": 11,
+        "n_B_like_lines": 10,
+        "n_A_like_lines": 1,
+        "mean_llr_B_vs_A": 2.56,
+        "top_half_mean_llr": 1.712,
+        "bot_half_mean_llr": 3.266,
+        "sign_switches": 1,
+        "lag1_line_autocorr_r": 0.177,
+        "perm_p_contiguous_blocks": 0.18041
+      },
+      "f57r": {
+        "declared_dialect": "B",
+        "declared_scribe": "5",
+        "declared_section": "H",
+        "n_lines": 11,
+        "n_B_like_lines": 8,
+        "n_A_like_lines": 3,
+        "mean_llr_B_vs_A": 0.826,
+        "top_half_mean_llr": -0.905,
+        "bot_half_mean_llr": 2.269,
+        "sign_switches": 4,
+        "lag1_line_autocorr_r": 0.441,
+        "perm_p_contiguous_blocks": 0.02899
+      },
+      "f66v": {
+        "declared_dialect": "B",
+        "declared_scribe": "5",
+        "declared_section": "H",
+        "n_lines": 13,
+        "n_B_like_lines": 9,
+        "n_A_like_lines": 4,
+        "mean_llr_B_vs_A": 1.336,
+        "top_half_mean_llr": 0.804,
+        "bot_half_mean_llr": 1.793,
+        "sign_switches": 7,
+        "lag1_line_autocorr_r": -0.553,
+        "perm_p_contiguous_blocks": 0.96202
+      },
+      "f102v2": {
+        "declared_dialect": "A",
+        "declared_scribe": "1",
+        "declared_section": "P",
+        "n_lines": 17,
+        "n_B_like_lines": 3,
+        "n_A_like_lines": 14,
+        "mean_llr_B_vs_A": -1.048,
+        "top_half_mean_llr": -0.848,
+        "bot_half_mean_llr": -1.227,
+        "sign_switches": 4,
+        "lag1_line_autocorr_r": 0.308,
+        "perm_p_contiguous_blocks": 0.05897
+      },
+      "f88v": {
+        "declared_dialect": "A",
+        "declared_scribe": "1",
+        "declared_section": "P",
+        "n_lines": 17,
+        "n_B_like_lines": 8,
+        "n_A_like_lines": 9,
+        "mean_llr_B_vs_A": -0.19,
+        "top_half_mean_llr": -0.176,
+        "bot_half_mean_llr": -0.203,
+        "sign_switches": 11,
+        "lag1_line_autocorr_r": -0.226,
+        "perm_p_contiguous_blocks": 0.78961
+      },
+      "f33v": {
+        "declared_dialect": "B",
+        "declared_scribe": "2",
+        "declared_section": "H",
+        "n_lines": 11,
+        "n_B_like_lines": 9,
+        "n_A_like_lines": 2,
+        "mean_llr_B_vs_A": 1.994,
+        "top_half_mean_llr": 1.189,
+        "bot_half_mean_llr": 2.666,
+        "sign_switches": 3,
+        "lag1_line_autocorr_r": -0.394,
+        "perm_p_contiguous_blocks": 0.81809
+      }
+    },
+    "pooled_line_contiguity_test": {
+      "n_folios": 8,
+      "obs_mean_lag1_llr_r": 0.0392,
+      "within_folio_shuf_null_r": -0.0826,
+      "perm_p_contiguous_blocks": 0.09795
+    }
+  }
+}

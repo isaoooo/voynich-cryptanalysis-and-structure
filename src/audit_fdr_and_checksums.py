@@ -76,6 +76,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r25 = load("exp25_lexical_bridges.json")
     r26 = load("exp26_rings_and_labels.json")
     r27 = load("exp27_scribe_microrules.json")
+    r30 = load("exp30_scribal_ergonomics.json")
+    r31 = load("exp31_workshop_and_ab_boundary.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -87,7 +89,7 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp13A_mid_para_line_wrap_domino_reset", "null_result", float(r13["13A_line_break_reset_test"]["voynich_mid_paragraph_line_wrap_mi"]["empirical_perm_p"])),
         ("exp13A_r_vs_l_across_line_wrap_fisher", "null_result", float(r13["13A_line_break_reset_test"]["exhaustive_342_r_vs_l_across_line_wrap"]["fisher_p_a"])),
         ("exp14B_conjoint_bifolio_same_scribe_leaf_perm", "positive_claim", float(r14["14B_conjoint_bifolio_analysis"]["within_quire_same_dialect_AND_same_scribe_cosine_similarity"]["leaf_block_permutation_test_5000x"]["perm_p_conjoint_gt_reading_adj"])),
-        ("exp15A_f57v_char_type_richness_perm", "null_result", float(r15["15A_outlier_key_inventory_and_periodicity"]["f57v_Ring_Stream_RC"]["char_type_richness_perm_p"])),
+        ("exp15A_f57v_char_type_richness_perm", "positive_claim", float(r15["15A_outlier_key_inventory_and_periodicity"]["f57v_Ring_Stream_RC"]["char_type_richness_perm_p"])),
         ("exp17_cross_line_lev1_priming_perm", "positive_claim", float(r17["Voynich_MS408_Real"]["within_folio_interior_adjacent_line_test"]["levenshtein_1_variant_d1"]["perm_p"])),
         ("exp17_cross_line_stem4_priming_perm", "positive_claim", float(r17["Voynich_MS408_Real"]["within_folio_interior_adjacent_line_test"]["shared_4char_stem"]["perm_p"])),
         ("exp18A_within_folio_para_coherence_rare", "positive_claim", float(r18["18A_within_folio_paragraph_coherence"]["All_MultiParagraph_Folios"]["rare_medium_words_2_to_40_cooccurrence"]["perm_p"])),
@@ -106,6 +108,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp26A_zodiac_calendar_sequence_perm", "positive_claim", float(r26["26A_ring_and_zodiac_anatomy"]["zodiac_calendar_sequence_similarity"]["perm_p_adjacent_gt_null"])),
         ("exp27B_between_scribe_pf_heterogeneity", "positive_claim", float(r27["27B_protocol_universality_vs_scribe_heterogeneity"]["between_scribe_heterogeneity_tests"]["p0_pf_rate_p"])),
         ("exp27B_between_scribe_ra_heterogeneity", "positive_claim", float(r27["27B_protocol_universality_vs_scribe_heterogeneity"]["between_scribe_heterogeneity_tests"]["r_to_a_rate_p"])),
+        ("exp30A_within_folio_fatigue_entropy_wilcoxon", "positive_claim", float(r30["30A_within_folio_scribal_fatigue"]["MS408_All_Long_Folios_ge120w"]["word_entropy_H1_bits"]["wilcoxon_p"])),
+        ("exp30A_within_folio_fatigue_len_wilcoxon", "positive_claim", float(r30["30A_within_folio_scribal_fatigue"]["MS408_All_Long_Folios_ge120w"]["mean_word_len_chars"]["wilcoxon_p"])),
+        ("exp30B_right_margin_m_terminal_step_L1_vs_L2", "positive_claim", float(r30["30B_right_margin_anticipation"]["step_vs_ramp_fisher_tests"]["m_ending_L1_vs_L2_terminal_step_p"])),
+        ("exp30C_within_line_lag1_rhyme_perm", "positive_claim", float(r30["30C_oral_cadence_alliteration_rhyme"]["Voynich_MS408_P"]["lag1_rhyme_same_2char_suffix_pct"]["perm_p_two_sided"])),
+        ("exp31B_intermediate_ab_pooled_line_contiguity", "exploratory", float(r31["31B_intermediate_ab_folios_line_scan"]["pooled_line_contiguity_test"]["perm_p_contiguous_blocks"])),
     ]
 
     raw_ps = [t[2] for t in tests]

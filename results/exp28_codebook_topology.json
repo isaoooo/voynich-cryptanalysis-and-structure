@@ -111,6 +111,92 @@
       "topology_z_distance_to_ms408_peeled": 4.456
     }
   ],
+  "28C_matched_length_16497w_control": {
+    "Voynich_MS408_Peeled_Core_Stems": {
+      "n_tokens": 16497,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.1287,
+      "mean_clustering_shuf_null": 0.1141,
+      "clustering_enrichment_ratio": 1.128,
+      "degree_assortativity": -0.0638,
+      "spectral_eff_rank_ratio": 0.0896,
+      "spectral_norm_entropy": 0.778,
+      "mean_ppmi_window": 1.2183,
+      "mean_ppmi_cross_line": 0.967,
+      "cross_line_ppmi_excess_over_shuf": 0.1385,
+      "cross_line_ppmi_z": 26.7
+    },
+    "Voynich_MS408_Raw_Surface": {
+      "n_tokens": 16497,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.1392,
+      "mean_clustering_shuf_null": 0.1271,
+      "clustering_enrichment_ratio": 1.095,
+      "degree_assortativity": -0.0142,
+      "spectral_eff_rank_ratio": 0.0842,
+      "spectral_norm_entropy": 0.7715,
+      "mean_ppmi_window": 1.3039,
+      "mean_ppmi_cross_line": 1.0033,
+      "cross_line_ppmi_excess_over_shuf": 0.1379,
+      "cross_line_ppmi_z": 24.0
+    },
+    "ScopeCtrl_7500Word_Codebook_Latin_Peeled": {
+      "n_tokens": 16497,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.1329,
+      "mean_clustering_shuf_null": 0.0817,
+      "clustering_enrichment_ratio": 1.627,
+      "degree_assortativity": 0.0799,
+      "spectral_eff_rank_ratio": 0.2067,
+      "spectral_norm_entropy": 0.8469,
+      "mean_ppmi_window": 2.7934,
+      "mean_ppmi_cross_line": 2.0092,
+      "cross_line_ppmi_excess_over_shuf": 0.3431,
+      "cross_line_ppmi_z": 28.6
+    },
+    "Natural_Celsus_Latin": {
+      "n_tokens": 16497,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.1109,
+      "mean_clustering_shuf_null": 0.1031,
+      "clustering_enrichment_ratio": 1.076,
+      "degree_assortativity": 0.0335,
+      "spectral_eff_rank_ratio": 0.1381,
+      "spectral_norm_entropy": 0.8267,
+      "mean_ppmi_window": 1.5086,
+      "mean_ppmi_cross_line": 1.0898,
+      "cross_line_ppmi_excess_over_shuf": 0.0414,
+      "cross_line_ppmi_z": 6.59
+    },
+    "Natural_Dante_Old_Italian": {
+      "n_tokens": 16497,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.1045,
+      "mean_clustering_shuf_null": 0.1088,
+      "clustering_enrichment_ratio": 0.961,
+      "degree_assortativity": 0.0206,
+      "spectral_eff_rank_ratio": 0.1249,
+      "spectral_norm_entropy": 0.8196,
+      "mean_ppmi_window": 1.4321,
+      "mean_ppmi_cross_line": 1.0,
+      "cross_line_ppmi_excess_over_shuf": 0.0234,
+      "cross_line_ppmi_z": 3.4
+    },
+    "Gen_Hierarchical_Sheet_Line_Automaton": {
+      "n_tokens": 16497,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.3018,
+      "mean_clustering_shuf_null": 0.091,
+      "clustering_enrichment_ratio": 3.315,
+      "degree_assortativity": 0.1623,
+      "spectral_eff_rank_ratio": 0.0609,
+      "spectral_norm_entropy": 0.6981,
+      "mean_ppmi_window": 0.9145,
+      "mean_ppmi_cross_line": 0.7488,
+      "cross_line_ppmi_excess_over_shuf": 0.2273,
+      "cross_line_ppmi_z": 79.12
+    }
+  },
   "features_used": [
     "clustering_enrichment_ratio",
     "degree_assortativity",

@@ -11,7 +11,8 @@ Addresses the remaining cryptographic frontier from `exp21B` and `exp24`:
     underlying natural-language plaintext!
 
 Here we compare the windowed Positive Pointwise Mutual Information (PPMI) co-occurrence
-topology over the top `V = 300` core stems (`freq >= 10`) across six streams:
+topology over the top `V = 200` core stems (`freq >= 6`, strictly density-matched at `5%`
+edge density, plus a token-count-matched `16,497w` control) across six streams:
   1. `Voynich_MS408_Peeled_Core_Stems` (`exp23` unsupervised L1+L2+L3 core stems)
   2. `Voynich_MS408_Raw_Surface`
   3. `ScopeCtrl_7500Word_Codebook_Latin_Peeled` (`exp21` lossless 7,500-word Latin codebook,
@@ -30,7 +31,6 @@ a within-stream unigram-preserving word-order shuffle null):
 """
 import json
 import math
-import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -67,8 +67,6 @@ def build_ppmi_topology(lines_words: list[list[str]], top_v=200, window=4, targe
     def cooc_from_lines(lns: list[list[str]]) -> tuple[np.ndarray, float, float]:
         # Within-line ±window co-occurrence AND strictly cross-line (Line k <-> Line k+1)
         C = np.zeros((V, V), dtype=np.float64)
-        in_sum = 0.0
-        in_cnt = 0
         # Build flat token sequence with line ids to separate within-line vs cross-line
         seq_ids = []
         line_ids = []
@@ -271,9 +269,28 @@ def run_exp28():
         dists.append({"stream": name, "topology_z_distance_to_ms408_peeled": round(d, 3)})
     dists.sort(key=lambda x: x["topology_z_distance_to_ms408_peeled"])
 
+    # Reviewer-requested token-count-matched control (`16,497w`, matching Celsus Latin & Dante Italian!)
+    def truncate_lines_to_n(lns: list[list[str]], max_toks=16497) -> list[list[str]]:
+        out_lns, tot = [], 0
+        for ln in lns:
+            if tot >= max_toks:
+                break
+            take = ln[:max_toks - tot]
+            out_lns.append(take)
+            tot += len(take)
+        return out_lns
+
+    matched_len_results = {}
+    for idx, (name, lns) in enumerate(targets):
+        sub_lns = truncate_lines_to_n(lns, max_toks=16497)
+        matched_len_results[name] = build_ppmi_topology(
+            sub_lns, top_v=200, window=4, target_density=0.05, n_null=20, seed=380 + idx
+        )
+
     out = {
         "28A_ppmi_cooccurrence_topology": results,
         "28B_topological_distance_ranking": dists,
+        "28C_matched_length_16497w_control": matched_len_results,
         "features_used": feat_keys,
     }
     (ROOT / "results/exp28_codebook_topology.json").write_text(json.dumps(out, indent=2), encoding="utf-8")

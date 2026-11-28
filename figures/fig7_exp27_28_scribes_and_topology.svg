@@ -20,7 +20,7 @@
   <rect x="152.0" y="132" width="67.9" height="10" rx="2" fill="#1d4ed8"/>
   <text x="224.9" y="141" class="val" style="font-size:9.3px">+0.109b (-r→a 4.2%)</text>
   <rect x="149.0" y="144" width="3.0" height="9" rx="2" fill="#dc2626"/>
-  <text x="160.0" y="152" class="axis" style="font-size:9px;fill:#dc2626">wrap -0.001b</text>
+  <text x="157.0" y="152" class="axis" style="font-size:9px;fill:#dc2626">wrap -0.001b</text>
   <text x="144.0" y="189" text-anchor="end" class="axis" style="fill:#1e293b;font-weight:600">S2 (10806w)</text>
   <rect x="152.0" y="176" width="165.1" height="10" rx="2" fill="#1d4ed8"/>
   <text x="322.1" y="185" class="val" style="font-size:9.3px">+0.266b (-r→a 20.7%)</text>
@@ -30,7 +30,7 @@
   <rect x="152.0" y="220" width="145.0" height="10" rx="2" fill="#1d4ed8"/>
   <text x="302.0" y="229" class="val" style="font-size:9.3px">+0.234b (-r→a 28.4%)</text>
   <rect x="149.0" y="232" width="3.0" height="9" rx="2" fill="#dc2626"/>
-  <text x="160.0" y="240" class="axis" style="font-size:9px;fill:#dc2626">wrap -0.004b</text>
+  <text x="157.0" y="240" class="axis" style="font-size:9px;fill:#dc2626">wrap -0.004b</text>
   <text x="144.0" y="277" text-anchor="end" class="axis" style="fill:#1e293b;font-weight:600">S4 (503w)</text>
   <rect x="152.0" y="264" width="101.0" height="10" rx="2" fill="#1d4ed8"/>
   <text x="258.0" y="273" class="val" style="font-size:9.3px">+0.163b (-r→a 25.4%)</text>
@@ -40,7 +40,7 @@
   <rect x="152.0" y="308" width="84.8" height="10" rx="2" fill="#1d4ed8"/>
   <text x="241.8" y="317" class="val" style="font-size:9.3px">+0.137b (-r→a 19.5%)</text>
   <rect x="126.9" y="320" width="25.1" height="9" rx="2" fill="#dc2626"/>
-  <text x="182.1" y="328" class="axis" style="font-size:9px;fill:#dc2626">wrap -0.040b</text>
+  <text x="157.0" y="328" class="axis" style="font-size:9px;fill:#dc2626">wrap -0.040b</text>
   <line x1="38" y1="354" x2="440" y2="354" stroke="#cbd5e1" stroke-width="1"/>
   <text x="40" y="372" class="badge" style="fill:#334155">exp22A Pure 1-Char Strip Collapse to Attested ≥2x Stems:</text>
   <text x="164" y="393" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">t/k Para-Start</text>

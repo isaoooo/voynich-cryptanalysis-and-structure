@@ -161,7 +161,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 29):
+        for i in range(1, 32):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -193,7 +193,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         mant_adj = f"{p_adj:.2e}".split("e")[0]
         self.assertIn(mant_adj, readme)
 
-        # Verify all 7 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
+        # Verify all 8 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
         expected_svgs = [
             "figures/fig1_exp13_line_break_reset.svg",
             "figures/fig2_exp14_conjoint_bifolio_similarity.svg",
@@ -202,6 +202,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig5_exp21_22_constructive_and_topics.svg",
             "figures/fig6_exp23_26_canonical_and_bridges.svg",
             "figures/fig7_exp27_28_scribes_and_topology.svg",
+            "figures/fig8_exp29_31_ergonomics_and_workshop.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -258,6 +259,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
 
         r27 = json.loads((ROOT / "results/exp27_scribe_microrules.json").read_text(encoding="utf-8"))
         self.assertEqual(r27["27B_protocol_universality_vs_scribe_heterogeneity"]["n_scribes_with_significant_inline_domino_p_lt_001"], 5)
+        self.assertEqual(r27["27A_five_scribe_microrule_decomposition"]["Scribe_4"]["fixed_100w_burstiness"]["block_size_words"], 50)
 
         r28 = json.loads((ROOT / "results/exp28_codebook_topology.json").read_text(encoding="utf-8"))
         self.assertGreater(
@@ -268,6 +270,17 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             r28["28A_ppmi_cooccurrence_topology"]["Voynich_MS408_Peeled_Core_Stems"]["clustering_enrichment_ratio"],
             1.5,
         )
+        self.assertIn("28C_matched_length_16497w_control", r28)
+
+        r29 = json.loads((ROOT / "results/exp29_self_citation_vs_topology.json").read_text(encoding="utf-8"))
+        self.assertTrue(r29["29A_manual_self_citation_models"]["Gen_SelfCitation_Plus_LineReset_Allomorphs"]["passes_10th_no_clique_gate_le_150x"])
+
+        r30 = json.loads((ROOT / "results/exp30_scribal_ergonomics.json").read_text(encoding="utf-8"))
+        self.assertGreater(r30["30B_right_margin_anticipation"]["slot_profiles"]["L_minus_1_final"]["ends_with_m_pct"], 10.0)
+        self.assertLess(r30["30B_right_margin_anticipation"]["slot_profiles"]["L_minus_2"]["ends_with_m_pct"], 3.0)
+
+        r31 = json.loads((ROOT / "results/exp31_workshop_and_ab_boundary.json").read_text(encoding="utf-8"))
+        self.assertGreater(r31["31A_herbal_b_scribe2_vs_scribe3"]["top250_vocabulary_cosine"]["HerbalB_Scribe2_vs_HerbalB_Scribe3"], 0.70)
 
         fdr = json.loads((ROOT / "results/fdr_and_integrity_audit.json").read_text(encoding="utf-8"))
         self.assertEqual(

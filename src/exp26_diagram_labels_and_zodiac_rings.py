@@ -113,8 +113,8 @@ def run_exp26():
         matched_in_exs.append(sub_r["excess_mi_bits"])
     mi_circle_close = pair_domino_mi_test(circle_closure_pairs, n_perm=2000, seed=263)
 
-    # Reviewer-requested small-sample uncertainty quantification for `circle_closure_pairs` (N=123):
-    # Bootstrap 95% CI on excess MI (subtracting the exact N=123 permutation null mean) and retention upper bound!
+    # Reviewer-requested small-sample uncertainty quantification for `circle_closure_pairs` (N=68):
+    # Bootstrap 95% CI on excess MI (subtracting the exact N=68 permutation null mean) and retention upper bound!
     e_all = END_CLASSES + ["other"]
     o_all = ONS_CLASSES + ["other"]
     e2i = {c: i for i, c in enumerate(e_all)}

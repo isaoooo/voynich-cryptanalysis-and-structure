@@ -1,0 +1,106 @@
+{
+  "29A_manual_self_citation_models": {
+    "Gen_Pure_SelfCitation_TimmSchinner": {
+      "nine_gate_scorecard": {
+        "n_gates_passed": 3,
+        "total_gates": 9,
+        "metrics": {
+          "C1_char_h2_bits": 2.707,
+          "C2_within_line_domino_mi_bits": 0.0044,
+          "C3_line_wrap_retention_ratio": 1.5,
+          "C4_self_valence_redup_r": -0.26,
+          "C5_oov_pos_domino_gain_bits": -0.535,
+          "C6_cross_line_lev1_z": 13.28,
+          "C7_block100_fano_burstiness": 3.3033,
+          "C8_para_start_hapax_diff_pct": -1.42,
+          "C9_conjoint_bifolio_cos_gap": 0.3271
+        },
+        "gate_pass_flags": {
+          "C1_char_h2_in_185_245": false,
+          "C2_domino_mi_ge_008": false,
+          "C3_wrap_reset_le_015": false,
+          "C4_self_redup_r_ge_025": false,
+          "C5_oov_gain_ge_010": false,
+          "C6_cross_line_lev1_z_ge_30": true,
+          "C7_burstiness_fano_ge_104": true,
+          "C8_para_hapax_diff_ge_12pct": false,
+          "C9_bifolio_gap_ge_005": true
+        }
+      },
+      "exp28_ppmi_topology": {
+        "n_tokens": 24192,
+        "n_top_vocab": 200,
+        "mean_clustering_obs": 0.1534,
+        "mean_clustering_shuf_null": 0.1127,
+        "clustering_enrichment_ratio": 1.361,
+        "degree_assortativity": -0.0043,
+        "spectral_eff_rank_ratio": 0.1514,
+        "spectral_norm_entropy": 0.8262,
+        "mean_ppmi_window": 1.6412,
+        "mean_ppmi_cross_line": 1.3469,
+        "cross_line_ppmi_excess_over_shuf": 0.4508,
+        "cross_line_ppmi_z": 80.4
+      },
+      "passes_10th_no_clique_gate_le_150x": true,
+      "total_gates_out_of_10": 4
+    },
+    "Gen_SelfCitation_Plus_LineReset_Allomorphs": {
+      "nine_gate_scorecard": {
+        "n_gates_passed": 7,
+        "total_gates": 9,
+        "metrics": {
+          "C1_char_h2_bits": 2.604,
+          "C2_within_line_domino_mi_bits": 0.1699,
+          "C3_line_wrap_retention_ratio": 0.0,
+          "C4_self_valence_redup_r": 0.551,
+          "C5_oov_pos_domino_gain_bits": -0.423,
+          "C6_cross_line_lev1_z": 10.51,
+          "C7_block100_fano_burstiness": 3.3717,
+          "C8_para_start_hapax_diff_pct": 27.71,
+          "C9_conjoint_bifolio_cos_gap": 0.2727
+        },
+        "gate_pass_flags": {
+          "C1_char_h2_in_185_245": false,
+          "C2_domino_mi_ge_008": true,
+          "C3_wrap_reset_le_015": true,
+          "C4_self_redup_r_ge_025": true,
+          "C5_oov_gain_ge_010": false,
+          "C6_cross_line_lev1_z_ge_30": true,
+          "C7_burstiness_fano_ge_104": true,
+          "C8_para_hapax_diff_ge_12pct": true,
+          "C9_bifolio_gap_ge_005": true
+        }
+      },
+      "exp28_ppmi_topology": {
+        "n_tokens": 24192,
+        "n_top_vocab": 200,
+        "mean_clustering_obs": 0.1507,
+        "mean_clustering_shuf_null": 0.1142,
+        "clustering_enrichment_ratio": 1.319,
+        "degree_assortativity": 0.0594,
+        "spectral_eff_rank_ratio": 0.1603,
+        "spectral_norm_entropy": 0.828,
+        "mean_ppmi_window": 1.6729,
+        "mean_ppmi_cross_line": 1.3856,
+        "cross_line_ppmi_excess_over_shuf": 0.4777,
+        "cross_line_ppmi_z": 65.09
+      },
+      "passes_10th_no_clique_gate_le_150x": true,
+      "total_gates_out_of_10": 8
+    }
+  },
+  "29B_reference_comparison": {
+    "Voynich_MS408_Real": {
+      "nine_gates_passed": 9,
+      "ppmi_clustering_ratio": 0.916,
+      "ppmi_spectral_rank_ratio": 0.0633,
+      "total_gates_out_of_10": 10
+    },
+    "Gen_Hierarchical_Sheet_Line_Automaton_exp21": {
+      "nine_gates_passed": 9,
+      "ppmi_clustering_ratio": 5.249,
+      "ppmi_spectral_rank_ratio": 0.0679,
+      "total_gates_out_of_10": 9
+    }
+  }
+}
