@@ -1,0 +1,132 @@
+{
+  "37A_evaluated_models": {
+    "Formulaic_Medieval_Herbarium_Latin": {
+      "nine_gate_scorecard": {
+        "n_gates_passed": 3,
+        "total_gates": 9,
+        "metrics": {
+          "C1_char_h2_bits": 3.164,
+          "C2_within_line_domino_mi_bits": 0.0748,
+          "C3_line_wrap_retention_ratio": 0.0,
+          "C4_self_valence_redup_r": -0.311,
+          "C5_oov_pos_domino_gain_bits": -0.142,
+          "C6_cross_line_lev1_z": -0.67,
+          "C7_block100_fano_burstiness": 1.3584,
+          "C8_para_start_hapax_diff_pct": -0.63,
+          "C9_conjoint_bifolio_cos_gap": 0.0906
+        },
+        "gate_pass_flags": {
+          "C1_char_h2_in_185_245": false,
+          "C2_domino_mi_ge_008": false,
+          "C3_wrap_reset_le_015": true,
+          "C4_self_redup_r_ge_025": false,
+          "C5_oov_gain_ge_010": false,
+          "C6_cross_line_lev1_z_ge_30": false,
+          "C7_burstiness_fano_ge_104": true,
+          "C8_para_hapax_diff_ge_12pct": false,
+          "C9_bifolio_gap_ge_005": true
+        }
+      },
+      "ppmi_topology": {
+        "n_tokens": 20736,
+        "n_top_vocab": 200,
+        "mean_clustering_obs": 0.2897,
+        "mean_clustering_shuf_null": 0.1255,
+        "clustering_enrichment_ratio": 2.309,
+        "degree_assortativity": 0.0167,
+        "spectral_eff_rank_ratio": 0.061,
+        "spectral_norm_entropy": 0.6689,
+        "mean_ppmi_window": 1.1545,
+        "mean_ppmi_cross_line": 1.1046,
+        "cross_line_ppmi_excess_over_shuf": 0.3898,
+        "cross_line_ppmi_z": 80.0
+      },
+      "passes_gate10_no_clique_le_150x": false,
+      "passes_gate11_low_spectral_rank_le_0105": true,
+      "total_gates_out_of_11": 4
+    },
+    "Gen_SectionRegister_Manual_SelfCitation": {
+      "nine_gate_scorecard": {
+        "n_gates_passed": 8,
+        "total_gates": 9,
+        "metrics": {
+          "C1_char_h2_bits": 2.051,
+          "C2_within_line_domino_mi_bits": 0.2229,
+          "C3_line_wrap_retention_ratio": 0.05,
+          "C4_self_valence_redup_r": 0.502,
+          "C5_oov_pos_domino_gain_bits": 0.078,
+          "C6_cross_line_lev1_z": 4.89,
+          "C7_block100_fano_burstiness": 2.1663,
+          "C8_para_start_hapax_diff_pct": 34.14,
+          "C9_conjoint_bifolio_cos_gap": 0.124
+        },
+        "gate_pass_flags": {
+          "C1_char_h2_in_185_245": true,
+          "C2_domino_mi_ge_008": true,
+          "C3_wrap_reset_le_015": true,
+          "C4_self_redup_r_ge_025": true,
+          "C5_oov_gain_ge_010": false,
+          "C6_cross_line_lev1_z_ge_30": true,
+          "C7_burstiness_fano_ge_104": true,
+          "C8_para_hapax_diff_ge_12pct": true,
+          "C9_bifolio_gap_ge_005": true
+        }
+      },
+      "ppmi_topology": {
+        "n_tokens": 24192,
+        "n_top_vocab": 200,
+        "mean_clustering_obs": 0.1461,
+        "mean_clustering_shuf_null": 0.1307,
+        "clustering_enrichment_ratio": 1.117,
+        "degree_assortativity": -0.06,
+        "spectral_eff_rank_ratio": 0.0733,
+        "spectral_norm_entropy": 0.7526,
+        "mean_ppmi_window": 1.1013,
+        "mean_ppmi_cross_line": 0.886,
+        "cross_line_ppmi_excess_over_shuf": 0.2359,
+        "cross_line_ppmi_z": 52.46
+      },
+      "passes_gate10_no_clique_le_150x": true,
+      "passes_gate11_low_spectral_rank_le_0105": true,
+      "total_gates_out_of_11": 10
+    }
+  },
+  "37B_eleven_gate_summary_comparison": {
+    "Voynich_MS408_Real": {
+      "nine_gates": 9,
+      "clustering_ratio": 0.916,
+      "spectral_rank_ratio": 0.0633,
+      "total_gates_out_of_11": 11
+    },
+    "Gen_SectionRegister_Manual_SelfCitation": {
+      "nine_gates": 8,
+      "clustering_ratio": 1.117,
+      "spectral_rank_ratio": 0.0733,
+      "total_gates_out_of_11": 10
+    },
+    "Gen_Hierarchical_Sheet_Line_Automaton_exp21": {
+      "nine_gates": 9,
+      "clustering_ratio": 5.249,
+      "spectral_rank_ratio": 0.0679,
+      "total_gates_out_of_11": 10
+    },
+    "Gen_SelfCitation_Uniform_exp29": {
+      "nine_gates": 7,
+      "clustering_ratio": 1.319,
+      "spectral_rank_ratio": 0.1603,
+      "total_gates_out_of_11": 8
+    },
+    "Literary_Celsus_Latin_exp28": {
+      "nine_gates": 1,
+      "clustering_ratio": 1.059,
+      "spectral_rank_ratio": 0.1381,
+      "total_gates_out_of_11": 2
+    },
+    "Formulaic_Medieval_Herbarium_Latin": {
+      "nine_gates": 3,
+      "clustering_ratio": 2.309,
+      "spectral_rank_ratio": 0.061,
+      "total_gates_out_of_11": 4
+    }
+  }
+}

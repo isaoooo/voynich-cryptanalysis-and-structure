@@ -1193,6 +1193,119 @@ def build_fig9_exp32_34(r32: dict, r33: dict, r34: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig10_exp35_38(r35: dict, r36: dict, r37: dict, r38: dict) -> str:
+    w, h = 920, 505
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 10: Supra-Domino Root Syntax (exp35), Fixed Collocations (exp36), 11-Gate Spectral Rank Resolution (exp37), and Domino-Free Currier A/B Transfer (exp38)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 10 — Supra-Domino Syntax (exp35), Idioms (exp36), 11-Gate Model (exp37) &amp; Domino-Free A↔B (exp38)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Isolating syntax and fixed phrases beyond domino transitions, solving the 0.063 spectral-rank puzzle (10/11 gates), and proving domino-free A↔B equivalence.</text>'
+    )
+
+    # Panel A (Top-Left): exp35 Supra-Domino Class-Bigram & Positional Syntax z-scores
+    lines.append('  <rect x="24" y="68" width="430" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Unsupervised Root-Class Syntax z-Scores (exp35)</text>')
+    lines.append('  <text x="40" y="106" class="axis" style="font-size:9.3px">Blue = Interior Pos-Slot MI z | Green = Domino-Exact Class-Bigram MI z</text>')
+    rows_a = [
+        ("MS 408 Peeled", r35["Voynich_MS408_Peeled_Core_Stems"], 130),
+        ("MS 408 Raw", r35["Voynich_MS408_Raw_Surface"], 162),
+        ("Celsus Latin", r35["Natural_Celsus_Latin"], 194),
+        ("Domino FST (Calib.)", r35["Gen_LineReset_Domino_FST"], 226),
+    ]
+    ax0 = 152.0
+    for lbl, d, yc in rows_a:
+        zp = max(d["interior_positional_slot_syntax"]["z_score"], 0.0)
+        zs = max(d["domino_controlled_class_bigram_syntax"]["z_score"], 0.0)
+        bwp = min(zp * 6.5, 175.0)
+        bws = min(zs * 10.5, 175.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 9}" width="{max(bwp, 2.0):.1f}" height="8" rx="2" fill="#1d4ed8"/>')
+        lines.append(f'  <text x="{ax0 + max(bwp, 2.0) + 5:.1f}" y="{yc - 1}" class="val" style="font-size:8.6px">Pos z={d["interior_positional_slot_syntax"]["z_score"]:+.1f}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc + 1}" width="{max(bws, 2.0):.1f}" height="8" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{ax0 + max(bws, 2.0) + 5:.1f}" y="{yc + 9}" class="val" style="font-size:8.6px">Class2g z={d["domino_controlled_class_bigram_syntax"]["z_score"]:+.1f}</text>')
+
+    # Panel B (Bottom-Left): exp36 Supra-Domino Collocations & Line-Wrap Avoidance
+    lines.append('  <rect x="24" y="268" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="290" class="subtitle">B. Supra-Domino Collocations &amp; Wrap Avoidance (exp36)</text>')
+    c36 = r36["36A_supra_domino_collocation_audit"]
+    w36 = r36["36B_peeled_collocation_line_wrap_avoidance"]
+    rows_b = [
+        ("MS 408 Raw (or aiin 54x)", c36["Voynich_MS408_Raw_Surface"]["z_score"], "#dc2626"),
+        ("MS 408 Peeled Stems", c36["Voynich_MS408_Peeled_Core_Stems"]["z_score"], "#f97316"),
+        ("Domino FST (Null Check)", c36["Gen_LineReset_Domino_FST"]["z_score"], "#94a3b8"),
+    ]
+    bx0 = 186.0
+    for idx, (lbl, zv, col) in enumerate(rows_b):
+        yc = 318 + idx * 24
+        bw = max(zv, 0.2) * 18.0
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.9px">z={zv:+.2f}</text>')
+    lines.append('  <line x1="38" y1="386" x2="440" y2="386" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="404" class="badge" style="fill:#334155">Peeled ≥5x Collocations Respect Physical Line Wraps (p=5.3e-66):</text>')
+    in_w = w36["recurring_ge5_within_line_pct"] * 7.2
+    wr_w = w36["recurring_ge5_line_wrap_pct"] * 7.2
+    lines.append(f'  <text x="160" y="424" text-anchor="end" class="axis">Within-Line</text><rect x="166" y="415" width="{in_w:.1f}" height="10" rx="2" fill="#1d4ed8"/><text x="{166 + in_w + 5:.1f}" y="424" class="val" style="font-size:9px">{w36["recurring_ge5_within_line_pct"]:.1f}%</text>')
+    lines.append(f'  <text x="160" y="444" text-anchor="end" class="axis">Mid-Para Line Wrap</text><rect x="166" y="435" width="{wr_w:.1f}" height="10" rx="2" fill="#dc2626"/><text x="{166 + wr_w + 5:.1f}" y="444" class="val" style="font-size:9px">{w36["recurring_ge5_line_wrap_pct"]:.1f}%</text>')
+
+    # Panel C (Top-Right): exp37 11-Gate Benchmark (Resolving Low Spectral Rank + No Clique!)
+    lines.append('  <rect x="466" y="68" width="430" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 11-Gate Spectral-Rank &amp; Clique Resolution (exp37)</text>')
+    t37 = r37["37B_eleven_gate_summary_comparison"]
+    rows_c = [
+        ("Voynich MS 408 (Real)", t37["Voynich_MS408_Real"], "#dc2626"),
+        ("Section-Reg Self-Cit (Manual)", t37["Gen_SectionRegister_Manual_SelfCitation"], "#059669"),
+        ("Dirichlet Automaton (exp21)", t37["Gen_Hierarchical_Sheet_Line_Automaton_exp21"], "#d97706"),
+        ("Uniform Self-Cit (exp29)", t37["Gen_SelfCitation_Uniform_exp29"], "#2563eb"),
+        ("Formulaic Herbarium Latin", t37["Formulaic_Medieval_Herbarium_Latin"], "#64748b"),
+    ]
+    cx0 = 640.0
+    for idx, (lbl, d, col) in enumerate(rows_c):
+        yc = 116 + idx * 27
+        g = d["total_gates_out_of_11"]
+        bw = g * 10.5
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5.5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        info = f"{g}/11 (Clust {d['clustering_ratio']:.2f}x, Rank {d['spectral_rank_ratio']:.3f})"
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.6px">{escape(info)}</text>')
+
+    # Panel D (Bottom-Right): exp38 Strictly Domino-Free Currier A <-> B Equivalence & Bijective Transfer
+    lines.append('  <rect x="466" y="268" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="290" class="subtitle">D. Strictly Domino-Free Currier A ↔ B Alignment (exp38)</text>')
+    a38 = r38["38A_domino_free_shared_vocab_alignment"]
+    b38 = r38["38B_out_of_sample_bijective_ab_transfer"]
+    lines.append('  <text x="482" y="308" class="axis" style="font-size:9.3px">100 shared words (ZERO spelling &amp; ZERO Lag-1 domino features!):</text>')
+    rows_d = [
+        ("Combined (Zone + Lag-2)", a38["z_score"], "#059669", f"cos={a38['combined_zone_plus_lag2_self_cosine']:.3f} (z=+{a38['z_score']:.2f}, p=0.0005)"),
+        ("Line-Zone Only", a38["zone_only_z_score"], "#1d4ed8", f"cos={a38['zone_only_self_cosine']:.3f} (z=+{a38['zone_only_z_score']:.2f})"),
+        ("Pure Lag-2 Skip-1 Only", a38["pure_lag2_skip1_z_score"], "#7c3aed", f"cos={a38['pure_lag2_skip1_self_cosine']:.3f} (z=+{a38['pure_lag2_skip1_z_score']:.2f})"),
+    ]
+    dx0 = 626.0
+    for idx, (lbl, zv, col, txt) in enumerate(rows_d):
+        yc = 332 + idx * 24
+        bw = zv * 14.0
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.7px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="400" x2="882" y2="400" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="418" class="badge" style="fill:#334155">Out-of-Sample Bijective A→B Transfer on LM_B (38B):</text>')
+    lines.append(
+        f'  <text x="482" y="438" class="val" style="font-size:9.5px;fill:#059669">Net Structural Gain = +{b38["net_structural_transfer_gain_bits"]:.4f} bits/tok (z=+{b38["z_score"]:.2f}, p={b38["perm_p"]:.4f})</text>'
+    )
+    lines.append('  <text x="482" y="454" class="axis" style="font-size:9.0px">1,000x rank-preserving bijection null rules out unigram-frequency artifacts.</text>')
+    lines.append(
+        '  <text x="28" y="489" class="note">Takeaway: MS 408 exhibits supra-domino syntax &amp; line-bound idioms, 4-section register self-citation hits 10/11 gates (Rank 0.073, Assort -0.060), and A↔B holds domino-free.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -1216,6 +1329,10 @@ def generate_figures() -> list[Path]:
     r32 = json.loads((RESULTS_DIR / "exp32_root_suffix_paradigms.json").read_text(encoding="utf-8"))
     r33 = json.loads((RESULTS_DIR / "exp33_vertical_visual_priming.json").read_text(encoding="utf-8"))
     r34 = json.loads((RESULTS_DIR / "exp34_currier_ab_alignment.json").read_text(encoding="utf-8"))
+    r35 = json.loads((RESULTS_DIR / "exp35_root_syntax_and_arrow.json").read_text(encoding="utf-8"))
+    r36 = json.loads((RESULTS_DIR / "exp36_supra_domino_idioms.json").read_text(encoding="utf-8"))
+    r37 = json.loads((RESULTS_DIR / "exp37_formulaic_and_11gate.json").read_text(encoding="utf-8"))
+    r38 = json.loads((RESULTS_DIR / "exp38_domino_free_ab_transfer.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -1227,6 +1344,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig7_exp27_28_scribes_and_topology.svg", build_fig7_exp27_28(r22, r27, r28)),
         (FIGURES_DIR / "fig8_exp29_31_ergonomics_and_workshop.svg", build_fig8_exp29_31(r29, r30, r31)),
         (FIGURES_DIR / "fig9_exp32_34_roots_vertical_and_ab.svg", build_fig9_exp32_34(r32, r33, r34)),
+        (FIGURES_DIR / "fig10_exp35_38_syntax_idioms_and_ab_transfer.svg", build_fig10_exp35_38(r35, r36, r37, r38)),
     ]
     written = []
     for path, content in outputs:

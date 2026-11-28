@@ -1,0 +1,492 @@
+{
+  "36A_supra_domino_collocation_audit": {
+    "Voynich_MS408_Raw_Surface": {
+      "n_adjacent_pairs": 30707,
+      "obs_collocation_types_ge4": 487,
+      "null_collocation_types_ge4": 425.88,
+      "obs_collocation_tokens_ge4": 3163,
+      "null_collocation_tokens_ge4": 2722.75,
+      "obs_collocation_pct_of_bigrams": 10.301,
+      "excess_collocation_tokens": 440.25,
+      "z_score": 8.54,
+      "perm_p": 0.00125,
+      "top12_supra_domino_collocations": [
+        {
+          "collocation": "qotain oteedy",
+          "obs_count": 4,
+          "domino_folio_null_mean": 0.43,
+          "enrichment_ratio": 9.3,
+          "z_score": 4.08
+        },
+        {
+          "collocation": "or aiin",
+          "obs_count": 54,
+          "domino_folio_null_mean": 40.27,
+          "enrichment_ratio": 1.34,
+          "z_score": 3.69
+        },
+        {
+          "collocation": "chey keey",
+          "obs_count": 6,
+          "domino_folio_null_mean": 1.41,
+          "enrichment_ratio": 4.26,
+          "z_score": 3.49
+        },
+        {
+          "collocation": "qokaiin shckhy",
+          "obs_count": 5,
+          "domino_folio_null_mean": 0.91,
+          "enrichment_ratio": 5.52,
+          "z_score": 3.46
+        },
+        {
+          "collocation": "chy kchy",
+          "obs_count": 5,
+          "domino_folio_null_mean": 0.96,
+          "enrichment_ratio": 5.19,
+          "z_score": 3.44
+        },
+        {
+          "collocation": "chy taiin",
+          "obs_count": 4,
+          "domino_folio_null_mean": 0.68,
+          "enrichment_ratio": 5.93,
+          "z_score": 3.41
+        },
+        {
+          "collocation": "l keey",
+          "obs_count": 7,
+          "domino_folio_null_mean": 2.19,
+          "enrichment_ratio": 3.19,
+          "z_score": 3.39
+        },
+        {
+          "collocation": "ol sheey",
+          "obs_count": 11,
+          "domino_folio_null_mean": 4.65,
+          "enrichment_ratio": 2.37,
+          "z_score": 3.3
+        },
+        {
+          "collocation": "chey kain",
+          "obs_count": 6,
+          "domino_folio_null_mean": 1.58,
+          "enrichment_ratio": 3.8,
+          "z_score": 3.29
+        },
+        {
+          "collocation": "otain ar",
+          "obs_count": 7,
+          "domino_folio_null_mean": 2.31,
+          "enrichment_ratio": 3.04,
+          "z_score": 3.08
+        },
+        {
+          "collocation": "qoky daiin",
+          "obs_count": 11,
+          "domino_folio_null_mean": 4.74,
+          "enrichment_ratio": 2.32,
+          "z_score": 3.02
+        },
+        {
+          "collocation": "ol cheedy",
+          "obs_count": 6,
+          "domino_folio_null_mean": 1.75,
+          "enrichment_ratio": 3.44,
+          "z_score": 2.99
+        }
+      ]
+    },
+    "Voynich_MS408_Peeled_Core_Stems": {
+      "n_adjacent_pairs": 30707,
+      "obs_collocation_types_ge4": 924,
+      "null_collocation_types_ge4": 908.21,
+      "obs_collocation_tokens_ge4": 7700,
+      "null_collocation_tokens_ge4": 7399.61,
+      "obs_collocation_pct_of_bigrams": 25.076,
+      "excess_collocation_tokens": 300.39,
+      "z_score": 4.81,
+      "perm_p": 0.00125,
+      "top12_supra_domino_collocations": [
+        {
+          "collocation": "ain ar",
+          "obs_count": 18,
+          "domino_folio_null_mean": 5.56,
+          "enrichment_ratio": 3.24,
+          "z_score": 5.47
+        },
+        {
+          "collocation": "or aiiin",
+          "obs_count": 10,
+          "domino_folio_null_mean": 2.92,
+          "enrichment_ratio": 3.42,
+          "z_score": 3.9
+        },
+        {
+          "collocation": "eedy keedy",
+          "obs_count": 34,
+          "domino_folio_null_mean": 19.71,
+          "enrichment_ratio": 1.72,
+          "z_score": 3.79
+        },
+        {
+          "collocation": "otal kal",
+          "obs_count": 7,
+          "domino_folio_null_mean": 1.7,
+          "enrichment_ratio": 4.13,
+          "z_score": 3.75
+        },
+        {
+          "collocation": "ar oky",
+          "obs_count": 5,
+          "domino_folio_null_mean": 1.55,
+          "enrichment_ratio": 3.22,
+          "z_score": 3.6
+        },
+        {
+          "collocation": "chor cheky",
+          "obs_count": 4,
+          "domino_folio_null_mean": 0.67,
+          "enrichment_ratio": 5.95,
+          "z_score": 3.32
+        },
+        {
+          "collocation": "ol aiin",
+          "obs_count": 50,
+          "domino_folio_null_mean": 38.13,
+          "enrichment_ratio": 1.31,
+          "z_score": 3.2
+        },
+        {
+          "collocation": "tchy kchy",
+          "obs_count": 9,
+          "domino_folio_null_mean": 3.29,
+          "enrichment_ratio": 2.74,
+          "z_score": 3.13
+        },
+        {
+          "collocation": "keeody aiin",
+          "obs_count": 8,
+          "domino_folio_null_mean": 3.09,
+          "enrichment_ratio": 2.59,
+          "z_score": 2.99
+        },
+        {
+          "collocation": "rain ain",
+          "obs_count": 4,
+          "domino_folio_null_mean": 0.95,
+          "enrichment_ratio": 4.22,
+          "z_score": 2.98
+        },
+        {
+          "collocation": "ar aiiin",
+          "obs_count": 6,
+          "domino_folio_null_mean": 1.77,
+          "enrichment_ratio": 3.39,
+          "z_score": 2.89
+        },
+        {
+          "collocation": "chey keey",
+          "obs_count": 31,
+          "domino_folio_null_mean": 19.98,
+          "enrichment_ratio": 1.55,
+          "z_score": 2.78
+        }
+      ]
+    },
+    "Natural_Celsus_Latin": {
+      "n_adjacent_pairs": 14664,
+      "obs_collocation_types_ge4": 174,
+      "null_collocation_types_ge4": 67.97,
+      "obs_collocation_tokens_ge4": 1064,
+      "null_collocation_tokens_ge4": 378.5,
+      "obs_collocation_pct_of_bigrams": 7.256,
+      "excess_collocation_tokens": 685.5,
+      "z_score": 24.65,
+      "perm_p": 0.00125,
+      "top12_supra_domino_collocations": [
+        {
+          "collocation": "inter cutem",
+          "obs_count": 8,
+          "domino_folio_null_mean": 0.06,
+          "enrichment_ratio": 32.0,
+          "z_score": 15.64
+        },
+        {
+          "collocation": "ex his",
+          "obs_count": 13,
+          "domino_folio_null_mean": 0.39,
+          "enrichment_ratio": 33.77,
+          "z_score": 14.64
+        },
+        {
+          "collocation": "necesse est",
+          "obs_count": 11,
+          "domino_folio_null_mean": 0.41,
+          "enrichment_ratio": 27.16,
+          "z_score": 12.27
+        },
+        {
+          "collocation": "per se",
+          "obs_count": 8,
+          "domino_folio_null_mean": 0.17,
+          "enrichment_ratio": 32.0,
+          "z_score": 11.96
+        },
+        {
+          "collocation": "praeter haec",
+          "obs_count": 5,
+          "domino_folio_null_mean": 0.03,
+          "enrichment_ratio": 20.0,
+          "z_score": 11.82
+        },
+        {
+          "collocation": "graeci vocant",
+          "obs_count": 5,
+          "domino_folio_null_mean": 0.04,
+          "enrichment_ratio": 20.0,
+          "z_score": 11.45
+        },
+        {
+          "collocation": "post cibum",
+          "obs_count": 14,
+          "domino_folio_null_mean": 1.11,
+          "enrichment_ratio": 12.56,
+          "z_score": 10.23
+        },
+        {
+          "collocation": "contra consuetudinem",
+          "obs_count": 5,
+          "domino_folio_null_mean": 0.06,
+          "enrichment_ratio": 20.0,
+          "z_score": 10.23
+        },
+        {
+          "collocation": "graeci nominant",
+          "obs_count": 5,
+          "domino_folio_null_mean": 0.06,
+          "enrichment_ratio": 20.0,
+          "z_score": 9.98
+        },
+        {
+          "collocation": "in hoc",
+          "obs_count": 8,
+          "domino_folio_null_mean": 0.32,
+          "enrichment_ratio": 24.71,
+          "z_score": 9.78
+        },
+        {
+          "collocation": "ex toto",
+          "obs_count": 10,
+          "domino_folio_null_mean": 0.57,
+          "enrichment_ratio": 17.62,
+          "z_score": 9.76
+        },
+        {
+          "collocation": "si quis",
+          "obs_count": 11,
+          "domino_folio_null_mean": 0.73,
+          "enrichment_ratio": 15.07,
+          "z_score": 9.74
+        }
+      ]
+    },
+    "Natural_Dante_Old_Italian": {
+      "n_adjacent_pairs": 14664,
+      "obs_collocation_types_ge4": 266,
+      "null_collocation_types_ge4": 155.81,
+      "obs_collocation_tokens_ge4": 2070,
+      "null_collocation_tokens_ge4": 956.01,
+      "obs_collocation_pct_of_bigrams": 14.116,
+      "excess_collocation_tokens": 1113.99,
+      "z_score": 30.32,
+      "perm_p": 0.00125,
+      "top12_supra_domino_collocations": [
+        {
+          "collocation": "ed elli",
+          "obs_count": 18,
+          "domino_folio_null_mean": 0.15,
+          "enrichment_ratio": 72.0,
+          "z_score": 27.41
+        },
+        {
+          "collocation": "elli me",
+          "obs_count": 16,
+          "domino_folio_null_mean": 0.19,
+          "enrichment_ratio": 64.0,
+          "z_score": 23.19
+        },
+        {
+          "collocation": "di il",
+          "obs_count": 77,
+          "domino_folio_null_mean": 13.88,
+          "enrichment_ratio": 5.55,
+          "z_score": 16.55
+        },
+        {
+          "collocation": "un poco",
+          "obs_count": 17,
+          "domino_folio_null_mean": 0.66,
+          "enrichment_ratio": 25.66,
+          "z_score": 15.3
+        },
+        {
+          "collocation": "ch io",
+          "obs_count": 30,
+          "domino_folio_null_mean": 3.0,
+          "enrichment_ratio": 10.0,
+          "z_score": 14.59
+        },
+        {
+          "collocation": "buon maestro",
+          "obs_count": 7,
+          "domino_folio_null_mean": 0.05,
+          "enrichment_ratio": 28.0,
+          "z_score": 14.28
+        },
+        {
+          "collocation": "in il",
+          "obs_count": 54,
+          "domino_folio_null_mean": 10.52,
+          "enrichment_ratio": 5.14,
+          "z_score": 14.0
+        },
+        {
+          "collocation": "il mondo",
+          "obs_count": 19,
+          "domino_folio_null_mean": 1.25,
+          "enrichment_ratio": 15.25,
+          "z_score": 13.7
+        },
+        {
+          "collocation": "mi disse",
+          "obs_count": 14,
+          "domino_folio_null_mean": 0.66,
+          "enrichment_ratio": 21.13,
+          "z_score": 12.79
+        },
+        {
+          "collocation": "de la",
+          "obs_count": 45,
+          "domino_folio_null_mean": 8.79,
+          "enrichment_ratio": 5.12,
+          "z_score": 12.41
+        },
+        {
+          "collocation": "qua gi\u00f9",
+          "obs_count": 6,
+          "domino_folio_null_mean": 0.07,
+          "enrichment_ratio": 24.0,
+          "z_score": 11.84
+        },
+        {
+          "collocation": "da il",
+          "obs_count": 38,
+          "domino_folio_null_mean": 7.11,
+          "enrichment_ratio": 5.34,
+          "z_score": 11.38
+        }
+      ]
+    },
+    "Gen_LineReset_Domino_FST": {
+      "n_adjacent_pairs": 14400,
+      "obs_collocation_types_ge4": 11,
+      "null_collocation_types_ge4": 13.79,
+      "obs_collocation_tokens_ge4": 47,
+      "null_collocation_tokens_ge4": 57.9,
+      "obs_collocation_pct_of_bigrams": 0.326,
+      "excess_collocation_tokens": -10.9,
+      "z_score": -0.75,
+      "perm_p": 0.75531,
+      "top12_supra_domino_collocations": [
+        {
+          "collocation": "daaiin daeedy",
+          "obs_count": 4,
+          "domino_folio_null_mean": 0.56,
+          "enrichment_ratio": 7.1,
+          "z_score": 3.52
+        },
+        {
+          "collocation": "qoedy qockhaiin",
+          "obs_count": 4,
+          "domino_folio_null_mean": 0.83,
+          "enrichment_ratio": 4.84,
+          "z_score": 2.89
+        },
+        {
+          "collocation": "daeeaiin shdy",
+          "obs_count": 4,
+          "domino_folio_null_mean": 0.96,
+          "enrichment_ratio": 4.17,
+          "z_score": 2.83
+        },
+        {
+          "collocation": "daaiin okor",
+          "obs_count": 5,
+          "domino_folio_null_mean": 1.45,
+          "enrichment_ratio": 3.45,
+          "z_score": 2.71
+        },
+        {
+          "collocation": "saedy qody",
+          "obs_count": 4,
+          "domino_folio_null_mean": 1.63,
+          "enrichment_ratio": 2.45,
+          "z_score": 2.42
+        },
+        {
+          "collocation": "dady daor",
+          "obs_count": 4,
+          "domino_folio_null_mean": 1.46,
+          "enrichment_ratio": 2.75,
+          "z_score": 2.0
+        },
+        {
+          "collocation": "shor aredy",
+          "obs_count": 4,
+          "domino_folio_null_mean": 1.45,
+          "enrichment_ratio": 2.77,
+          "z_score": 1.97
+        },
+        {
+          "collocation": "chedy qoor",
+          "obs_count": 5,
+          "domino_folio_null_mean": 2.44,
+          "enrichment_ratio": 2.05,
+          "z_score": 1.63
+        },
+        {
+          "collocation": "qool shy",
+          "obs_count": 5,
+          "domino_folio_null_mean": 2.41,
+          "enrichment_ratio": 2.07,
+          "z_score": 1.56
+        },
+        {
+          "collocation": "daor araiin",
+          "obs_count": 4,
+          "domino_folio_null_mean": 1.76,
+          "enrichment_ratio": 2.27,
+          "z_score": 1.54
+        },
+        {
+          "collocation": "daedy qody",
+          "obs_count": 4,
+          "domino_folio_null_mean": 2.69,
+          "enrichment_ratio": 1.49,
+          "z_score": 0.83
+        }
+      ]
+    }
+  },
+  "36B_peeled_collocation_line_wrap_avoidance": {
+    "n_within_line_nonident_pairs": 30105,
+    "n_mid_para_wrap_nonident_pairs": 3350,
+    "recurring_ge5_within_line_pct": 22.857,
+    "recurring_ge5_line_wrap_pct": 10.836,
+    "fisher_p_recurring_ge5": 5.308032201527637e-66,
+    "top_supra_domino_within_line_hits": 186,
+    "top_supra_domino_line_wrap_hits": 10,
+    "fisher_p_top_supra_domino": 0.02236295620538721
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -59,7 +59,7 @@
     "exp28_ms408_peeled_clustering_ratio": 0.916,
     "exp28_automaton_clustering_ratio": 5.249,
     "exp28_codebook_spectral_rank_ratio": 0.1445,
-    "audit_positive_claims_surviving_bh_fdr_005": 26,
+    "audit_positive_claims_surviving_bh_fdr_005": 32,
     "exp29_self_citation_hybrid_gates_of_10": 8,
     "exp30_within_folio_fatigue_entropy_p": 0.00588085520345159,
     "exp30_right_margin_L1_m_pct": 16.98,
@@ -67,6 +67,12 @@
     "exp32_ms408_final_unique_roots": 2668,
     "exp32_ms408_paradigm_selectivity_U": 0.526,
     "exp33_vertical_lev1_perm_p": 0.01399,
-    "exp34_currier_ab_shared_context_z": 14.81
+    "exp34_currier_ab_shared_context_z": 14.81,
+    "exp35_peeled_pos_slot_syntax_z": 25.42,
+    "exp35_peeled_supra_domino_class2g_z": 3.55,
+    "exp36_raw_supra_domino_collocations_z": 8.54,
+    "exp37_section_register_self_citation_gates_of_11": 10,
+    "exp38_domino_free_ab_shared_z": 7.86,
+    "exp38_bijective_ab_transfer_z": 2.96
   }
 }

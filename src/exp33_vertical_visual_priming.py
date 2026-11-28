@@ -18,7 +18,7 @@ Strict Anti-Confounding Control:
   - Evaluates ONLY interior tokens (`1 <= pos <= L - 2`, excluding line-initial `pos == 0` and
     line-final `pos == L - 1` so line-start `d-/q-` and line-final `-m` NEVER create fake
     columnar similarity!).
-  - Null distribution: `2,000x` **within-line interior word-order permutation** on `Line k+1`
+  - Null distribution: `1,000x` **within-line interior word-order permutation** on `Line k+1`
     (holds `Line k` and `Line k+1`'s exact bag of words and cross-line similarity 100% constant,
     shuffling ONLY horizontal coordinates!).
 """

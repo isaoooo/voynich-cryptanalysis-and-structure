@@ -81,6 +81,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r32 = load("exp32_root_suffix_paradigms.json")
     r33 = load("exp33_vertical_visual_priming.json")
     r34 = load("exp34_currier_ab_alignment.json")
+    r35 = load("exp35_root_syntax_and_arrow.json")
+    r36 = load("exp36_supra_domino_idioms.json")
+    r38 = load("exp38_domino_free_ab_transfer.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -120,6 +123,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp32_root_suffix_paradigm_selectivity_perm", "positive_claim", float(r32["Voynich_MS408_Peeled_Core_Stems"]["perm_p"])),
         ("exp33_vertical_above_word_lev1_priming_perm", "exploratory", float(r33["levenshtein_1_variant_d1"]["perm_p_vertical_gt_null"])),
         ("exp34A_currier_ab_shared_context_invariance_perm", "positive_claim", float(r34["34A_shared_vocab_contextual_invariance"]["perm_p"])),
+        ("exp35A_peeled_root_positional_slot_syntax_perm", "positive_claim", float(r35["Voynich_MS408_Peeled_Core_Stems"]["interior_positional_slot_syntax"]["perm_p"])),
+        ("exp35A_peeled_supra_domino_class_bigram_perm", "positive_claim", float(r35["Voynich_MS408_Peeled_Core_Stems"]["domino_controlled_class_bigram_syntax"]["perm_p"])),
+        ("exp35B_raw_renyi2_directional_arrow_perm", "null_result", float(r35["Voynich_MS408_Raw_Surface"]["renyi2_directional_arrow_of_time"]["perm_p_two_sided"])),
+        ("exp36A_raw_supra_domino_collocations_perm", "positive_claim", float(r36["36A_supra_domino_collocation_audit"]["Voynich_MS408_Raw_Surface"]["perm_p"])),
+        ("exp36B_peeled_collocation_line_wrap_avoidance_fisher", "positive_claim", float(r36["36B_peeled_collocation_line_wrap_avoidance"]["fisher_p_recurring_ge5"])),
+        ("exp38A_domino_free_ab_shared_alignment_perm", "positive_claim", float(r38["38A_domino_free_shared_vocab_alignment"]["perm_p"])),
+        ("exp38B_out_of_sample_bijective_ab_transfer_perm", "positive_claim", float(r38["38B_out_of_sample_bijective_ab_transfer"]["perm_p"])),
     ]
 
     raw_ps = [t[2] for t in tests]

@@ -1,0 +1,552 @@
+{
+  "Voynich_MS408_Peeled_Core_Stems": {
+    "n_interior_lines_ge6": 3341,
+    "discovered_root_classes": [
+      {
+        "class_id": 0,
+        "n_roots": 48,
+        "signature_suffixes": [
+          "<BARE>",
+          "ol",
+          "ar"
+        ],
+        "sample_roots": [
+          "ol",
+          "qo",
+          "ar",
+          "or",
+          "al",
+          "s"
+        ]
+      },
+      {
+        "class_id": 1,
+        "n_roots": 15,
+        "signature_suffixes": [
+          "hy",
+          "in",
+          "eol"
+        ],
+        "sample_roots": [
+          "ct",
+          "ck",
+          "kc",
+          "tc",
+          "oc",
+          "cp"
+        ]
+      },
+      {
+        "class_id": 2,
+        "n_roots": 36,
+        "signature_suffixes": [
+          "iin",
+          "in",
+          "r"
+        ],
+        "sample_roots": [
+          "ka",
+          "da",
+          "ta",
+          "oi",
+          "ra",
+          "oda"
+        ]
+      },
+      {
+        "class_id": 3,
+        "n_roots": 38,
+        "signature_suffixes": [
+          "edy",
+          "ey",
+          "ol"
+        ],
+        "sample_roots": [
+          "ch",
+          "sh",
+          "ke",
+          "cth",
+          "ckh",
+          "kch"
+        ]
+      },
+      {
+        "class_id": 4,
+        "n_roots": 113,
+        "signature_suffixes": [
+          "ody",
+          "l",
+          "y"
+        ],
+        "sample_roots": [
+          "ai",
+          "ee",
+          "ok",
+          "ot",
+          "te",
+          "che"
+        ]
+      }
+    ],
+    "interior_positional_slot_syntax": {
+      "obs_mi_bits": 0.00376,
+      "excess_mi_bits": 0.00347,
+      "z_score": 25.42,
+      "perm_p": 0.00125
+    },
+    "domino_controlled_class_bigram_syntax": {
+      "obs_mi_bits": 0.00735,
+      "domino_folio_null_mi_bits": 0.00561,
+      "excess_mi_bits": 0.00175,
+      "z_score": 3.55,
+      "perm_p": 0.00125
+    },
+    "renyi2_directional_arrow_of_time": {
+      "renyi2_cond_entropy_L_to_R_bits": 3.7395,
+      "renyi2_cond_entropy_R_to_L_bits": 3.7148,
+      "delta_H2_bwd_minus_fwd_bits": -0.02468,
+      "z_score_vs_line_reversal": -1.81,
+      "perm_p_two_sided": 0.06617
+    }
+  },
+  "Voynich_MS408_Raw_Surface": {
+    "n_interior_lines_ge6": 3341,
+    "discovered_root_classes": [
+      {
+        "class_id": 0,
+        "n_roots": 47,
+        "signature_suffixes": [
+          "hey",
+          "in",
+          "or"
+        ],
+        "sample_roots": [
+          "ct",
+          "kc",
+          "tc",
+          "ck",
+          "dc",
+          "otc"
+        ]
+      },
+      {
+        "class_id": 1,
+        "n_roots": 34,
+        "signature_suffixes": [
+          "<BARE>",
+          "y",
+          "ol"
+        ],
+        "sample_roots": [
+          "qo",
+          "ol",
+          "or",
+          "ar",
+          "al",
+          "s"
+        ]
+      },
+      {
+        "class_id": 2,
+        "n_roots": 77,
+        "signature_suffixes": [
+          "edy",
+          "eey",
+          "eol"
+        ],
+        "sample_roots": [
+          "ch",
+          "sh",
+          "qok",
+          "ok",
+          "ot",
+          "qot"
+        ]
+      },
+      {
+        "class_id": 3,
+        "n_roots": 50,
+        "signature_suffixes": [
+          "iin",
+          "r",
+          "l"
+        ],
+        "sample_roots": [
+          "da",
+          "ai",
+          "sa",
+          "qoka",
+          "ka",
+          "do"
+        ]
+      },
+      {
+        "class_id": 4,
+        "n_roots": 42,
+        "signature_suffixes": [
+          "ody",
+          "ain",
+          "ar"
+        ],
+        "sample_roots": [
+          "che",
+          "chc",
+          "shec",
+          "cheo",
+          "choc",
+          "qokee"
+        ]
+      }
+    ],
+    "interior_positional_slot_syntax": {
+      "obs_mi_bits": 0.00242,
+      "excess_mi_bits": 0.00212,
+      "z_score": 16.42,
+      "perm_p": 0.00125
+    },
+    "domino_controlled_class_bigram_syntax": {
+      "obs_mi_bits": 0.01023,
+      "domino_folio_null_mi_bits": 0.00608,
+      "excess_mi_bits": 0.00415,
+      "z_score": 6.77,
+      "perm_p": 0.00125
+    },
+    "renyi2_directional_arrow_of_time": {
+      "renyi2_cond_entropy_L_to_R_bits": 4.0534,
+      "renyi2_cond_entropy_R_to_L_bits": 4.0552,
+      "delta_H2_bwd_minus_fwd_bits": 0.00182,
+      "z_score_vs_line_reversal": 0.11,
+      "perm_p_two_sided": 0.90387
+    }
+  },
+  "Natural_Celsus_Latin": {
+    "n_interior_lines_ge6": 1833,
+    "discovered_root_classes": [
+      {
+        "class_id": 0,
+        "n_roots": 73,
+        "signature_suffixes": [
+          "<BARE>",
+          "que",
+          "n"
+        ],
+        "sample_roots": [
+          "si",
+          "est",
+          "in",
+          "et",
+          "ne",
+          "ex"
+        ]
+      },
+      {
+        "class_id": 1,
+        "n_roots": 15,
+        "signature_suffixes": [
+          "s",
+          "bus",
+          "m"
+        ],
+        "sample_roots": [
+          "sangui",
+          "par",
+          "ii",
+          "hi",
+          "vi",
+          "re"
+        ]
+      },
+      {
+        "class_id": 2,
+        "n_roots": 133,
+        "signature_suffixes": [
+          "a",
+          "um",
+          "us"
+        ],
+        "sample_roots": [
+          "au",
+          "no",
+          "ve",
+          "quo",
+          "pos",
+          "feb"
+        ]
+      },
+      {
+        "class_id": 3,
+        "n_roots": 19,
+        "signature_suffixes": [
+          "i",
+          "is",
+          "o"
+        ],
+        "sample_roots": [
+          "qu",
+          "cu",
+          "su",
+          "morb",
+          "cib",
+          "ali"
+        ]
+      },
+      {
+        "class_id": 4,
+        "n_roots": 10,
+        "signature_suffixes": [
+          "e",
+          "is",
+          "n"
+        ],
+        "sample_roots": [
+          "ess",
+          "di",
+          "saep",
+          "maxim",
+          "fer",
+          "or"
+        ]
+      }
+    ],
+    "interior_positional_slot_syntax": {
+      "obs_mi_bits": 0.00035,
+      "excess_mi_bits": -0.00022,
+      "z_score": -0.82,
+      "perm_p": 0.79026
+    },
+    "domino_controlled_class_bigram_syntax": {
+      "obs_mi_bits": 0.00802,
+      "domino_folio_null_mi_bits": 0.00182,
+      "excess_mi_bits": 0.0062,
+      "z_score": 12.14,
+      "perm_p": 0.00125
+    },
+    "renyi2_directional_arrow_of_time": {
+      "renyi2_cond_entropy_L_to_R_bits": 3.3833,
+      "renyi2_cond_entropy_R_to_L_bits": 3.3084,
+      "delta_H2_bwd_minus_fwd_bits": -0.07489,
+      "z_score_vs_line_reversal": -3.25,
+      "perm_p_two_sided": 0.00125
+    }
+  },
+  "Natural_Dante_Old_Italian": {
+    "n_interior_lines_ge6": 1833,
+    "discovered_root_classes": [
+      {
+        "class_id": 0,
+        "n_roots": 33,
+        "signature_suffixes": [
+          "n",
+          "i",
+          "l"
+        ],
+        "sample_roots": [
+          "co",
+          "no",
+          "que",
+          "so",
+          "po",
+          "ta"
+        ]
+      },
+      {
+        "class_id": 1,
+        "n_roots": 98,
+        "signature_suffixes": [
+          "ra",
+          "r",
+          "di"
+        ],
+        "sample_roots": [
+          "pe",
+          "vi",
+          "qua",
+          "er",
+          "mo",
+          "fo"
+        ]
+      },
+      {
+        "class_id": 2,
+        "n_roots": 12,
+        "signature_suffixes": [
+          "\u00f2",
+          "tto",
+          "sse"
+        ],
+        "sample_roots": [
+          "per",
+          "cominci",
+          "and",
+          "am",
+          "parl",
+          "grid"
+        ]
+      },
+      {
+        "class_id": 3,
+        "n_roots": 87,
+        "signature_suffixes": [
+          "<BARE>",
+          "e",
+          "o"
+        ],
+        "sample_roots": [
+          "ch",
+          "di",
+          "la",
+          "il",
+          "mi",
+          "tu"
+        ]
+      },
+      {
+        "class_id": 4,
+        "n_roots": 20,
+        "signature_suffixes": [
+          "te",
+          "sse",
+          "i"
+        ],
+        "sample_roots": [
+          "al",
+          "par",
+          "vol",
+          "for",
+          "por",
+          "do"
+        ]
+      }
+    ],
+    "interior_positional_slot_syntax": {
+      "obs_mi_bits": 0.00059,
+      "excess_mi_bits": 4e-05,
+      "z_score": 0.15,
+      "perm_p": 0.38826
+    },
+    "domino_controlled_class_bigram_syntax": {
+      "obs_mi_bits": 0.00509,
+      "domino_folio_null_mi_bits": 0.00204,
+      "excess_mi_bits": 0.00305,
+      "z_score": 5.4,
+      "perm_p": 0.00125
+    },
+    "renyi2_directional_arrow_of_time": {
+      "renyi2_cond_entropy_L_to_R_bits": 3.474,
+      "renyi2_cond_entropy_R_to_L_bits": 3.4027,
+      "delta_H2_bwd_minus_fwd_bits": -0.07131,
+      "z_score_vs_line_reversal": -2.53,
+      "perm_p_two_sided": 0.01248
+    }
+  },
+  "Gen_LineReset_Domino_FST": {
+    "n_interior_lines_ge6": 1800,
+    "discovered_root_classes": [
+      {
+        "class_id": 0,
+        "n_roots": 61,
+        "signature_suffixes": [
+          "edy",
+          "am",
+          "ham"
+        ],
+        "sample_roots": [
+          "chke",
+          "daee",
+          "okcth",
+          "chee",
+          "date",
+          "chcth"
+        ]
+      },
+      {
+        "class_id": 1,
+        "n_roots": 84,
+        "signature_suffixes": [
+          "<BARE>",
+          "am",
+          "ham"
+        ],
+        "sample_roots": [
+          "daaiin",
+          "shaiin",
+          "chaiin",
+          "qoaiin",
+          "okaiin",
+          "otaiin"
+        ]
+      },
+      {
+        "class_id": 2,
+        "n_roots": 26,
+        "signature_suffixes": [
+          "hdy",
+          "hol",
+          "hor"
+        ],
+        "sample_roots": [
+          "dack",
+          "dact",
+          "qock",
+          "qoct",
+          "chck",
+          "chct"
+        ]
+      },
+      {
+        "class_id": 3,
+        "n_roots": 39,
+        "signature_suffixes": [
+          "eol",
+          "ey",
+          "eor"
+        ],
+        "sample_roots": [
+          "dak",
+          "dae",
+          "dat",
+          "she",
+          "chk",
+          "che"
+        ]
+      },
+      {
+        "class_id": 4,
+        "n_roots": 26,
+        "signature_suffixes": [
+          "y",
+          "dy",
+          "or"
+        ],
+        "sample_roots": [
+          "da",
+          "sh",
+          "qo",
+          "ch",
+          "ok",
+          "ot"
+        ]
+      }
+    ],
+    "interior_positional_slot_syntax": {
+      "obs_mi_bits": 0.00028,
+      "excess_mi_bits": -0.00032,
+      "z_score": -1.22,
+      "perm_p": 0.91011
+    },
+    "domino_controlled_class_bigram_syntax": {
+      "obs_mi_bits": 0.00189,
+      "domino_folio_null_mi_bits": 0.00166,
+      "excess_mi_bits": 0.00023,
+      "z_score": 0.67,
+      "perm_p": 0.23096
+    },
+    "renyi2_directional_arrow_of_time": {
+      "renyi2_cond_entropy_L_to_R_bits": 4.9034,
+      "renyi2_cond_entropy_R_to_L_bits": 4.9262,
+      "delta_H2_bwd_minus_fwd_bits": 0.02276,
+      "z_score_vs_line_reversal": 1.99,
+      "perm_p_two_sided": 0.04869
+    }
+  }
+}

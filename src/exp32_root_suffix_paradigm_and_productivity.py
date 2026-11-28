@@ -6,7 +6,7 @@ Experiment 32: Deep Root-by-Suffix Paradigm Anatomy of Peeled Core Stems
 Following `exp23` (which peeled boundary `p/f` & `-m` allomorphs and productive commutation
 prefixes to reduce MS 408 from `7,015` surface types to `4,876` core stems), this experiment
 peels one layer deeper via an **unsupervised Greenberg/Harris suffix commutation splitter**:
-  1. Discovers productive terminal suffixes (`len 1..3`) that attach to `>= 20` distinct
+  1. Discovers productive terminal suffixes (`len 1..3`) that attach to `>= 25` distinct
      roots (`len >= 2`) where the root combines with `>= 3` distinct suffixes (including null
      suffix `""`).
   2. Measures **Final Root Inventory Compression**: Does MS 408 collapse into a tiny
@@ -172,6 +172,7 @@ def run_exp32():
 
     out = {
         "Voynich_MS408_Peeled_Core_Stems": unsupervised_root_suffix_audit(ms_peeled, "Voynich_MS408_Peeled_Core_Stems", seed=321),
+        "Voynich_MS408_Peeled_Matched16497w": unsupervised_root_suffix_audit(ms_peeled[:16497], "Voynich_MS408_Peeled_Matched16497w", seed=326),
         "Natural_Celsus_Latin": unsupervised_root_suffix_audit(lat_toks, "Natural_Celsus_Latin", seed=322),
         "Natural_Dante_Old_Italian": unsupervised_root_suffix_audit(ita_toks, "Natural_Dante_Old_Italian", seed=323),
         "Gen_LineReset_Domino_FST": unsupervised_root_suffix_audit(fst_toks, "Gen_LineReset_Domino_FST", seed=324),

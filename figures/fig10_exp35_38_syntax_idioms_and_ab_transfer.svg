@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 505" width="920" height="505" role="img" aria-label="Figure 10: Supra-Domino Root Syntax (exp35), Fixed Collocations (exp36), 11-Gate Spectral Rank Resolution (exp37), and Domino-Free Currier A/B Transfer (exp38)">
+  <title>Figure 10: Supra-Domino Root Syntax (exp35), Fixed Collocations (exp36), 11-Gate Spectral Rank Resolution (exp37), and Domino-Free Currier A/B Transfer (exp38)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="503" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 10 — Supra-Domino Syntax (exp35), Idioms (exp36), 11-Gate Model (exp37) &amp; Domino-Free A↔B (exp38)</text>
+  <text x="28" y="53" class="note">Isolating syntax and fixed phrases beyond domino transitions, solving the 0.063 spectral-rank puzzle (10/11 gates), and proving domino-free A↔B equivalence.</text>
+  <rect x="24" y="68" width="430" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Unsupervised Root-Class Syntax z-Scores (exp35)</text>
+  <text x="40" y="106" class="axis" style="font-size:9.3px">Blue = Interior Pos-Slot MI z | Green = Domino-Exact Class-Bigram MI z</text>
+  <text x="144.0" y="133" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">MS 408 Peeled</text>
+  <rect x="152.0" y="121" width="165.2" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="322.2" y="129" class="val" style="font-size:8.6px">Pos z=+25.4</text>
+  <rect x="152.0" y="131" width="37.3" height="8" rx="2" fill="#059669"/>
+  <text x="194.3" y="139" class="val" style="font-size:8.6px">Class2g z=+3.5</text>
+  <text x="144.0" y="165" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">MS 408 Raw</text>
+  <rect x="152.0" y="153" width="106.7" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="263.7" y="161" class="val" style="font-size:8.6px">Pos z=+16.4</text>
+  <rect x="152.0" y="163" width="71.1" height="8" rx="2" fill="#059669"/>
+  <text x="228.1" y="171" class="val" style="font-size:8.6px">Class2g z=+6.8</text>
+  <text x="144.0" y="197" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">Celsus Latin</text>
+  <rect x="152.0" y="185" width="2.0" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="159.0" y="193" class="val" style="font-size:8.6px">Pos z=-0.8</text>
+  <rect x="152.0" y="195" width="127.5" height="8" rx="2" fill="#059669"/>
+  <text x="284.5" y="203" class="val" style="font-size:8.6px">Class2g z=+12.1</text>
+  <text x="144.0" y="229" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">Domino FST (Calib.)</text>
+  <rect x="152.0" y="217" width="2.0" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="159.0" y="225" class="val" style="font-size:8.6px">Pos z=-1.2</text>
+  <rect x="152.0" y="227" width="7.0" height="8" rx="2" fill="#059669"/>
+  <text x="164.0" y="235" class="val" style="font-size:8.6px">Class2g z=+0.7</text>
+  <rect x="24" y="268" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="290" class="subtitle">B. Supra-Domino Collocations &amp; Wrap Avoidance (exp36)</text>
+  <text x="178.0" y="322" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">MS 408 Raw (or aiin 54x)</text>
+  <rect x="186.0" y="313" width="153.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="344.7" y="322" class="val" style="font-size:8.9px">z=+8.54</text>
+  <text x="178.0" y="346" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">MS 408 Peeled Stems</text>
+  <rect x="186.0" y="337" width="86.6" height="10" rx="2" fill="#f97316"/>
+  <text x="277.6" y="346" class="val" style="font-size:8.9px">z=+4.81</text>
+  <text x="178.0" y="370" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">Domino FST (Null Check)</text>
+  <rect x="186.0" y="361" width="3.6" height="10" rx="2" fill="#94a3b8"/>
+  <text x="194.6" y="370" class="val" style="font-size:8.9px">z=-0.75</text>
+  <line x1="38" y1="386" x2="440" y2="386" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="404" class="badge" style="fill:#334155">Peeled ≥5x Collocations Respect Physical Line Wraps (p=5.3e-66):</text>
+  <text x="160" y="424" text-anchor="end" class="axis">Within-Line</text><rect x="166" y="415" width="164.6" height="10" rx="2" fill="#1d4ed8"/><text x="335.6" y="424" class="val" style="font-size:9px">22.9%</text>
+  <text x="160" y="444" text-anchor="end" class="axis">Mid-Para Line Wrap</text><rect x="166" y="435" width="78.0" height="10" rx="2" fill="#dc2626"/><text x="249.0" y="444" class="val" style="font-size:9px">10.8%</text>
+  <rect x="466" y="68" width="430" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 11-Gate Spectral-Rank &amp; Clique Resolution (exp37)</text>
+  <text x="632.0" y="120" text-anchor="end" class="axis" style="font-size:9.3px;fill:#1e293b">Voynich MS 408 (Real)</text>
+  <rect x="640.0" y="110.5" width="115.5" height="11" rx="2" fill="#dc2626"/>
+  <text x="760.5" y="120" class="val" style="font-size:8.6px">11/11 (Clust 0.92x, Rank 0.063)</text>
+  <text x="632.0" y="147" text-anchor="end" class="axis" style="font-size:9.3px;fill:#1e293b">Section-Reg Self-Cit (Manual)</text>
+  <rect x="640.0" y="137.5" width="105.0" height="11" rx="2" fill="#059669"/>
+  <text x="750.0" y="147" class="val" style="font-size:8.6px">10/11 (Clust 1.12x, Rank 0.073)</text>
+  <text x="632.0" y="174" text-anchor="end" class="axis" style="font-size:9.3px;fill:#1e293b">Dirichlet Automaton (exp21)</text>
+  <rect x="640.0" y="164.5" width="105.0" height="11" rx="2" fill="#d97706"/>
+  <text x="750.0" y="174" class="val" style="font-size:8.6px">10/11 (Clust 5.25x, Rank 0.068)</text>
+  <text x="632.0" y="201" text-anchor="end" class="axis" style="font-size:9.3px;fill:#1e293b">Uniform Self-Cit (exp29)</text>
+  <rect x="640.0" y="191.5" width="84.0" height="11" rx="2" fill="#2563eb"/>
+  <text x="729.0" y="201" class="val" style="font-size:8.6px">8/11 (Clust 1.32x, Rank 0.160)</text>
+  <text x="632.0" y="228" text-anchor="end" class="axis" style="font-size:9.3px;fill:#1e293b">Formulaic Herbarium Latin</text>
+  <rect x="640.0" y="218.5" width="42.0" height="11" rx="2" fill="#64748b"/>
+  <text x="687.0" y="228" class="val" style="font-size:8.6px">4/11 (Clust 2.31x, Rank 0.061)</text>
+  <rect x="466" y="268" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="290" class="subtitle">D. Strictly Domino-Free Currier A ↔ B Alignment (exp38)</text>
+  <text x="482" y="308" class="axis" style="font-size:9.3px">100 shared words (ZERO spelling &amp; ZERO Lag-1 domino features!):</text>
+  <text x="618.0" y="336" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">Combined (Zone + Lag-2)</text>
+  <rect x="626.0" y="327" width="110.0" height="10" rx="2" fill="#059669"/>
+  <text x="741.0" y="336" class="val" style="font-size:8.7px">cos=0.344 (z=+7.86, p=0.0005)</text>
+  <text x="618.0" y="360" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">Line-Zone Only</text>
+  <rect x="626.0" y="351" width="100.8" height="10" rx="2" fill="#1d4ed8"/>
+  <text x="731.8" y="360" class="val" style="font-size:8.7px">cos=0.458 (z=+7.20)</text>
+  <text x="618.0" y="384" text-anchor="end" class="axis" style="font-size:9.4px;fill:#1e293b">Pure Lag-2 Skip-1 Only</text>
+  <rect x="626.0" y="375" width="72.1" height="10" rx="2" fill="#7c3aed"/>
+  <text x="703.1" y="384" class="val" style="font-size:8.7px">cos=0.230 (z=+5.15)</text>
+  <line x1="480" y1="400" x2="882" y2="400" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="418" class="badge" style="fill:#334155">Out-of-Sample Bijective A→B Transfer on LM_B (38B):</text>
+  <text x="482" y="438" class="val" style="font-size:9.5px;fill:#059669">Net Structural Gain = +0.2091 bits/tok (z=+2.96, p=0.0010)</text>
+  <text x="482" y="454" class="axis" style="font-size:9.0px">1,000x rank-preserving bijection null rules out unigram-frequency artifacts.</text>
+  <text x="28" y="489" class="note">Takeaway: MS 408 exhibits supra-domino syntax &amp; line-bound idioms, 4-section register self-citation hits 10/11 gates (Rank 0.073, Assort -0.060), and A↔B holds domino-free.</text>
+</svg>

@@ -26,6 +26,33 @@
     "normalized_paradigm_selectivity_U": 0.526,
     "perm_p": 0.001
   },
+  "Voynich_MS408_Peeled_Matched16497w": {
+    "n_tokens": 16497,
+    "n_input_stem_types": 2756,
+    "n_discovered_productive_suffixes": 49,
+    "top10_productive_suffixes": [
+      "in",
+      "y",
+      "edy",
+      "dy",
+      "ey",
+      "ol",
+      "l",
+      "hy",
+      "or",
+      "r"
+    ],
+    "n_final_unique_roots": 1596,
+    "root_compression_pct": 42.09,
+    "top40x12_submatrix_tokens": 9858,
+    "top40x12_fill_density_pct": 37.08,
+    "mean_distinct_suffixes_per_top40_root": 4.45,
+    "obs_root_suffix_mi_bits": 1.8751,
+    "excess_root_suffix_mi_bits": 1.8427,
+    "suffix_entropy_bits": 3.4642,
+    "normalized_paradigm_selectivity_U": 0.5319,
+    "perm_p": 0.001
+  },
   "Natural_Celsus_Latin": {
     "n_tokens": 16497,
     "n_input_stem_types": 4627,

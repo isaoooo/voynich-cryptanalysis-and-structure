@@ -161,7 +161,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 35):
+        for i in range(1, 39):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -193,7 +193,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         mant_adj = f"{p_adj:.2e}".split("e")[0]
         self.assertIn(mant_adj, readme)
 
-        # Verify all 9 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
+        # Verify all 10 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
         expected_svgs = [
             "figures/fig1_exp13_line_break_reset.svg",
             "figures/fig2_exp14_conjoint_bifolio_similarity.svg",
@@ -204,6 +204,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig7_exp27_28_scribes_and_topology.svg",
             "figures/fig8_exp29_31_ergonomics_and_workshop.svg",
             "figures/fig9_exp32_34_roots_vertical_and_ab.svg",
+            "figures/fig10_exp35_38_syntax_idioms_and_ab_transfer.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -285,6 +286,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
 
         r32 = json.loads((ROOT / "results/exp32_root_suffix_paradigms.json").read_text(encoding="utf-8"))
         self.assertGreater(r32["Voynich_MS408_Peeled_Core_Stems"]["n_final_unique_roots"], 2000)
+        self.assertGreater(r32["Voynich_MS408_Peeled_Matched16497w"]["n_final_unique_roots"], 1400)
         self.assertGreater(r32["Voynich_MS408_Peeled_Core_Stems"]["normalized_paradigm_selectivity_U"], 0.45)
 
         r33 = json.loads((ROOT / "results/exp33_vertical_visual_priming.json").read_text(encoding="utf-8"))
@@ -293,11 +295,31 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r34 = json.loads((ROOT / "results/exp34_currier_ab_alignment.json").read_text(encoding="utf-8"))
         self.assertGreater(r34["34A_shared_vocab_contextual_invariance"]["z_score"], 10.0)
 
+        r35 = json.loads((ROOT / "results/exp35_root_syntax_and_arrow.json").read_text(encoding="utf-8"))
+        self.assertGreater(r35["Voynich_MS408_Peeled_Core_Stems"]["interior_positional_slot_syntax"]["z_score"], 15.0)
+        self.assertGreater(r35["Voynich_MS408_Peeled_Core_Stems"]["domino_controlled_class_bigram_syntax"]["z_score"], 3.0)
+        self.assertLess(abs(r35["Gen_LineReset_Domino_FST"]["domino_controlled_class_bigram_syntax"]["z_score"]), 2.0)
+
+        r36 = json.loads((ROOT / "results/exp36_supra_domino_idioms.json").read_text(encoding="utf-8"))
+        self.assertGreater(r36["36A_supra_domino_collocation_audit"]["Voynich_MS408_Raw_Surface"]["z_score"], 5.0)
+        self.assertLess(abs(r36["36A_supra_domino_collocation_audit"]["Gen_LineReset_Domino_FST"]["z_score"]), 2.0)
+
+        r37 = json.loads((ROOT / "results/exp37_formulaic_and_11gate.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(r37["37A_evaluated_models"]["Gen_SectionRegister_Manual_SelfCitation"]["total_gates_out_of_11"], 10)
+
+        r38 = json.loads((ROOT / "results/exp38_domino_free_ab_transfer.json").read_text(encoding="utf-8"))
+        self.assertGreater(r38["38A_domino_free_shared_vocab_alignment"]["z_score"], 6.0)
+        self.assertGreater(r38["38A_domino_free_shared_vocab_alignment"]["pure_lag2_skip1_z_score"], 4.0)
+        self.assertGreater(r38["38B_out_of_sample_bijective_ab_transfer"]["z_score"], 2.5)
+
         fdr = json.loads((ROOT / "results/fdr_and_integrity_audit.json").read_text(encoding="utf-8"))
         self.assertEqual(
             fdr["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
             fdr["multiple_testing_summary"]["n_positive_claims"],
         )
+        fdr_by_id = {t["test_id"]: t for t in fdr["tests"]}
+        self.assertIn(f"Holm `p = {fdr_by_id['exp26A_zodiac_calendar_sequence_perm']['holm_bonferroni_p']:.3f}`", readme)
+        self.assertIn(f"Holm `p = {fdr_by_id['exp30A_within_folio_fatigue_entropy_wilcoxon']['holm_bonferroni_p']:.3f}`", readme)
         sha_manifest = ROOT / "data/SHA256SUMS.txt"
         self.assertTrue(sha_manifest.is_file())
         sha_lines = [ln.strip() for ln in sha_manifest.read_text(encoding="utf-8").splitlines() if ln.strip()]

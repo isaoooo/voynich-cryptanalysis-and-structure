@@ -1,0 +1,77 @@
+{
+  "38A_domino_free_shared_vocab_alignment": {
+    "n_shared_words": 100,
+    "combined_zone_plus_lag2_self_cosine": 0.3442,
+    "perm_null_cosine": 0.028,
+    "z_score": 7.86,
+    "perm_p": 0.0005,
+    "top1_self_retrieval_pct": 6.0,
+    "top5_self_retrieval_pct": 13.0,
+    "mean_reciprocal_rank": 0.1274,
+    "zone_only_self_cosine": 0.4578,
+    "zone_only_z_score": 7.2,
+    "pure_lag2_skip1_self_cosine": 0.2298,
+    "pure_lag2_skip1_z_score": 5.15
+  },
+  "38B_out_of_sample_bijective_ab_transfer": {
+    "n_bijective_pairs": 45,
+    "n_heldout_currier_A_mapped_tokens": 1463,
+    "obs_lmB_positional_pmi_bits_per_token": -0.17032,
+    "random_bijection_null_bits_per_token": -0.37943,
+    "net_structural_transfer_gain_bits": 0.20911,
+    "z_score": 2.96,
+    "perm_p": 0.001,
+    "top10_domino_free_bijective_pairs": [
+      {
+        "currier_A_word": "choky",
+        "mapped_currier_B_word": "raiin",
+        "train_domino_free_cosine": 0.8595
+      },
+      {
+        "currier_A_word": "shor",
+        "mapped_currier_B_word": "sheedy",
+        "train_domino_free_cosine": 0.8567
+      },
+      {
+        "currier_A_word": "s",
+        "mapped_currier_B_word": "otedy",
+        "train_domino_free_cosine": 0.8263
+      },
+      {
+        "currier_A_word": "cheor",
+        "mapped_currier_B_word": "shedy",
+        "train_domino_free_cosine": 0.8226
+      },
+      {
+        "currier_A_word": "d",
+        "mapped_currier_B_word": "otain",
+        "train_domino_free_cosine": 0.808
+      },
+      {
+        "currier_A_word": "cho",
+        "mapped_currier_B_word": "qokey",
+        "train_domino_free_cosine": 0.7867
+      },
+      {
+        "currier_A_word": "chol",
+        "mapped_currier_B_word": "l",
+        "train_domino_free_cosine": 0.7815
+      },
+      {
+        "currier_A_word": "otchy",
+        "mapped_currier_B_word": "otal",
+        "train_domino_free_cosine": 0.7782
+      },
+      {
+        "currier_A_word": "dchor",
+        "mapped_currier_B_word": "sain",
+        "train_domino_free_cosine": 0.7778
+      },
+      {
+        "currier_A_word": "shol",
+        "mapped_currier_B_word": "qokaiin",
+        "train_domino_free_cosine": 0.7676
+      }
+    ]
+  }
+}

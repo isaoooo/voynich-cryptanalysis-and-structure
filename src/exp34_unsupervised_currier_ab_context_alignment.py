@@ -180,6 +180,11 @@ def run_exp34():
             "top1_self_retrieval_pct": round(100.0 * top1_hits / max(Ns, 1), 2),
             "top5_self_retrieval_pct": round(100.0 * top5_hits / max(Ns, 1), 2),
             "mean_reciprocal_rank": round(mrr, 4),
+            "methodological_note": (
+                "Lag-1 neighbor edge features (L_end, R_ons) combine shared positional distribution with shared "
+                "domino valence across A and B; non-cognate heteromorphic MNN pairs in 34B (e.g., dchor<->sain, "
+                "qokchy<->yteedy) and strictly domino-free Lag-2+Zone controls in exp38 isolate non-domino slot equivalence."
+            ),
         },
         "34B_dialect_specific_contextual_alignment": {
             "n_A_dominant_words": len(a_dom),
