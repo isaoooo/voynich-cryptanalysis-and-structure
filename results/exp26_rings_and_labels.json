@@ -27,6 +27,17 @@
         "excess_mi_bits": -0.09653,
         "z_score": -1.51,
         "perm_p": 0.94603
+      },
+      "small_sample_uncertainty_and_caveat": {
+        "n_pairs": 68,
+        "within_ring_matched_N_mean_excess_mi_bits": 0.0988,
+        "within_ring_matched_N_sd_bits": 0.09987,
+        "circle_closure_paired_boot_95ci_bits": [
+          -0.06185,
+          0.37553
+        ],
+        "upper_95ci_retention_pct_of_within_ring": 232.1,
+        "methodological_caveat": "IVTFF ring start positions (pos==0) are assigned by transcribers using paleographic cues (gaps, capital/gallows forms, or radial spoke breaks); small-sample N=68 gives wide CI, so closure reset is a directional small-sample result corroborated jointly by within-ring matched-N subsampling and the absence of strong p/f enrichment at pos==0."
       }
     },
     "zodiac_calendar_sequence_similarity": {

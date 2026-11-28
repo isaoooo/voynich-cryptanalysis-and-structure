@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -53,6 +53,12 @@
     "exp25_botanical_twin_perm_p": 0.65517,
     "exp25_herbal_b_recipes_vs_balneo_perm_p": 0.002,
     "exp26_ring_within_domino_mi_bits": 0.16179,
-    "exp26_circle_closure_mi_bits": -0.09653
+    "exp26_circle_closure_mi_bits": -0.09653,
+    "exp27_n_scribes_inline_domino_sig": 5,
+    "exp27_between_scribe_ra_het_p": 3.488025997586557e-70,
+    "exp28_ms408_peeled_clustering_ratio": 0.916,
+    "exp28_automaton_clustering_ratio": 5.249,
+    "exp28_codebook_spectral_rank_ratio": 0.1445,
+    "audit_positive_claims_surviving_bh_fdr_005": 19
   }
 }

@@ -18,6 +18,7 @@ Verifies:
      version synchronization (`1.4.1`) across `CITATION.cff`, `.zenodo.json`, `README.md`, and `manifest`.
 """
 import ast
+import hashlib
 import json
 import re
 import sys
@@ -160,7 +161,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 27):
+        for i in range(1, 29):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -192,7 +193,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         mant_adj = f"{p_adj:.2e}".split("e")[0]
         self.assertIn(mant_adj, readme)
 
-        # Verify all 6 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
+        # Verify all 7 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
         expected_svgs = [
             "figures/fig1_exp13_line_break_reset.svg",
             "figures/fig2_exp14_conjoint_bifolio_similarity.svg",
@@ -200,6 +201,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig4_exp17_20_high_order_structure.svg",
             "figures/fig5_exp21_22_constructive_and_topics.svg",
             "figures/fig6_exp23_26_canonical_and_bridges.svg",
+            "figures/fig7_exp27_28_scribes_and_topology.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -251,7 +253,34 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
 
         r26 = json.loads((ROOT / "results/exp26_rings_and_labels.json").read_text(encoding="utf-8"))
         self.assertGreater(r26["26A_ring_and_zodiac_anatomy"]["within_ring_vs_circle_closure_domino"]["within_ring_adjacent"]["excess_mi_bits"], 0.10)
+        self.assertIn("small_sample_uncertainty_and_caveat", r26["26A_ring_and_zodiac_anatomy"]["within_ring_vs_circle_closure_domino"])
         self.assertTrue((ROOT / "voynich_bench.py").is_file())
+
+        r27 = json.loads((ROOT / "results/exp27_scribe_microrules.json").read_text(encoding="utf-8"))
+        self.assertEqual(r27["27B_protocol_universality_vs_scribe_heterogeneity"]["n_scribes_with_significant_inline_domino_p_lt_001"], 5)
+
+        r28 = json.loads((ROOT / "results/exp28_codebook_topology.json").read_text(encoding="utf-8"))
+        self.assertGreater(
+            r28["28A_ppmi_cooccurrence_topology"]["Gen_Hierarchical_Sheet_Line_Automaton"]["clustering_enrichment_ratio"],
+            3.0,
+        )
+        self.assertLess(
+            r28["28A_ppmi_cooccurrence_topology"]["Voynich_MS408_Peeled_Core_Stems"]["clustering_enrichment_ratio"],
+            1.5,
+        )
+
+        fdr = json.loads((ROOT / "results/fdr_and_integrity_audit.json").read_text(encoding="utf-8"))
+        self.assertEqual(
+            fdr["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
+            fdr["multiple_testing_summary"]["n_positive_claims"],
+        )
+        sha_manifest = ROOT / "data/SHA256SUMS.txt"
+        self.assertTrue(sha_manifest.is_file())
+        sha_lines = [ln.strip() for ln in sha_manifest.read_text(encoding="utf-8").splitlines() if ln.strip()]
+        self.assertGreaterEqual(len(sha_lines), 10)
+        for ln in sha_lines:
+            digest, rel = ln.split(None, 1)
+            self.assertEqual(hashlib.sha256((ROOT / rel).read_bytes()).hexdigest(), digest, f"SHA-256 mismatch for {rel}")
 
         for sub in ("src", "results", "tests", "figures"):
             for p in (ROOT / sub).glob("*"):

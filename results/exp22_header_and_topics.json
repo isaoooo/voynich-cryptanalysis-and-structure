@@ -6,6 +6,43 @@
       "pct_pf_hapaxes_collapsing_to_attested_non_init_ge2": 44.68,
       "pct_pf_hapaxes_collapsing_to_attested_non_init_ge5": 30.32,
       "shuffled_tail_null_collapse_ge2_pct": 4.26,
+      "length_matched_truncation_controls": {
+        "pf_para_start_hapaxes": {
+          "n_hapaxes": 188,
+          "mean_len": 7.41,
+          "pure_1char_strip_ge2_hits": 66,
+          "pure_1char_strip_ge2_pct": 35.11,
+          "generalized_strip_sub_ge2_hits": 92,
+          "generalized_strip_sub_ge2_pct": 48.94
+        },
+        "tk_para_start_hapaxes": {
+          "n_hapaxes": 119,
+          "mean_len": 6.98,
+          "pure_1char_strip_ge2_hits": 49,
+          "pure_1char_strip_ge2_pct": 41.18,
+          "generalized_strip_sub_ge2_hits": 65,
+          "generalized_strip_sub_ge2_pct": 54.62
+        },
+        "ordinary_non_gallows_para_start_hapaxes": {
+          "n_hapaxes": 44,
+          "mean_len": 6.82,
+          "pure_1char_strip_ge2_hits": 7,
+          "pure_1char_strip_ge2_pct": 15.91,
+          "generalized_strip_sub_ge2_hits": 17,
+          "generalized_strip_sub_ge2_pct": 38.64
+        },
+        "length_matched_interior_hapaxes": {
+          "n_hapaxes": 188,
+          "mean_len": 7.41,
+          "pure_1char_strip_ge2_hits": 35,
+          "pure_1char_strip_ge2_pct": 18.62,
+          "generalized_strip_sub_ge2_hits": 71,
+          "generalized_strip_sub_ge2_pct": 37.77
+        },
+        "fisher_p_pf_vs_ordinary_pure1char": 0.018136489107869136,
+        "fisher_p_pf_vs_len_matched_interior_pure1char": 0.00044954155618414754,
+        "fisher_p_pf_vs_len_matched_interior_generalized": 0.03725365242822732
+      },
       "concrete_manuscript_examples": [
         {
           "para_initial_hapax": "fochor",

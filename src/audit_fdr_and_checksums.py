@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+"""
+Multiple-Testing Audit (Benjamini-Hochberg FDR & Holm-Bonferroni) and Bundled Data SHA-256 Manifest.
+
+1. Computes SHA-256 digests for every bundled dataset in `data/` and writes `data/SHA256SUMS.txt`.
+2. Extracts all primary inferential p-values across `exp3`..`exp28` directly from `results/*.json`,
+   computes both Benjamini-Hochberg FDR q-values and Holm-Bonferroni family-wise adjusted p-values,
+   and writes `results/fdr_and_integrity_audit.json`.
+"""
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def compute_data_sha256_manifest() -> dict[str, str]:
+    data_dir = ROOT / "data"
+    checksums = {}
+    lines = []
+    for p in sorted(data_dir.rglob("*")):
+        if p.is_file() and p.name != "SHA256SUMS.txt" and not p.name.startswith("."):
+            h = hashlib.sha256(p.read_bytes()).hexdigest()
+            rel = p.relative_to(ROOT).as_posix()
+            checksums[rel] = h
+            lines.append(f"{h}  {rel}")
+    (data_dir / "SHA256SUMS.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return checksums
+
+
+def benjamini_hochberg(pvals: list[float]) -> list[float]:
+    m = len(pvals)
+    order = sorted(range(m), key=lambda i: pvals[i])
+    q = [1.0] * m
+    prev = 1.0
+    for rank_rev, idx in enumerate(reversed(order)):
+        rank = m - rank_rev
+        val = min(prev, pvals[idx] * m / rank)
+        q[idx] = min(val, 1.0)
+        prev = q[idx]
+    return q
+
+
+def holm_bonferroni(pvals: list[float]) -> list[float]:
+    m = len(pvals)
+    order = sorted(range(m), key=lambda i: pvals[i])
+    adj = [1.0] * m
+    prev = 0.0
+    for k, idx in enumerate(order):
+        val = max(prev, pvals[idx] * (m - k))
+        adj[idx] = min(val, 1.0)
+        prev = adj[idx]
+    return adj
+
+
+def run_fdr_and_integrity_audit() -> dict:
+    print("\n=== AUDIT: DATA SHA-256 MANIFEST & CROSS-SUITE FDR / HOLM-BONFERRONI CORRECTION ===")
+    checksums = compute_data_sha256_manifest()
+
+    def load(name: str):
+        return json.loads((ROOT / "results" / name).read_text(encoding="utf-8"))
+
+    r3 = load("exp3_domino_and_strokes.json")
+    r5 = load("exp5_transcriber_robustness.json")
+    r6 = load("exp6_transition_memory_dialects.json")
+    r12 = load("exp12_block_markov_oov_and_regime_models.json")
+    r13 = load("exp13_line_break_and_layout.json")
+    r14 = load("exp14_scribes_bifolios_and_bimodality.json")
+    r15 = load("exp15_key_tables_and_label_decomposition.json")
+    r17 = load("exp17_cross_line_priming.json")
+    r18 = load("exp18_paragraph_and_burstiness.json")
+    r19 = load("exp19_hapax_anatomy.json")
+    r20 = load("exp20_lacunae_and_drift.json")
+    r22 = load("exp22_header_and_topics.json")
+    r23 = load("exp23_canonical_peeling.json")
+    r25 = load("exp25_lexical_bridges.json")
+    r26 = load("exp26_rings_and_labels.json")
+    r27 = load("exp27_scribe_microrules.json")
+
+    tests = [
+        ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
+        ("exp3CD_bench_y_closure_folio_wilcoxon", "positive_claim", float(r3["3CD_strokes_and_bench"]["folio_clustered_tests"]["bench_y_closure"]["wilcoxon_p"])),
+        ("exp5_friedman_fsg_r_vs_l_wilcoxon", "positive_claim", float(r5["FG_Friedman_FSG"]["r_vs_l_to_a"]["folio_wilcoxon_p"])),
+        ("exp5_currier_cd_r_vs_l_wilcoxon", "positive_claim", float(r5["CD_Currier_1970s"]["r_vs_l_to_a"]["folio_wilcoxon_p"])),
+        ("exp6A_domino_lag1_perm", "positive_claim", float(r6["6A_multi_step_memory_decay"]["lag_1"]["empirical_perm_p"])),
+        ("exp12A_within_folio_lag2_cpt", "null_result", float(r12["12A_within_folio_and_markov1_lag2_audit"]["within_folio_cpt_given_folio_and_Oi1_Ei1"]["empirical_perm_p"])),
+        ("exp13A_mid_para_line_wrap_domino_reset", "null_result", float(r13["13A_line_break_reset_test"]["voynich_mid_paragraph_line_wrap_mi"]["empirical_perm_p"])),
+        ("exp13A_r_vs_l_across_line_wrap_fisher", "null_result", float(r13["13A_line_break_reset_test"]["exhaustive_342_r_vs_l_across_line_wrap"]["fisher_p_a"])),
+        ("exp14B_conjoint_bifolio_same_scribe_leaf_perm", "positive_claim", float(r14["14B_conjoint_bifolio_analysis"]["within_quire_same_dialect_AND_same_scribe_cosine_similarity"]["leaf_block_permutation_test_5000x"]["perm_p_conjoint_gt_reading_adj"])),
+        ("exp15A_f57v_char_type_richness_perm", "null_result", float(r15["15A_outlier_key_inventory_and_periodicity"]["f57v_Ring_Stream_RC"]["char_type_richness_perm_p"])),
+        ("exp17_cross_line_lev1_priming_perm", "positive_claim", float(r17["Voynich_MS408_Real"]["within_folio_interior_adjacent_line_test"]["levenshtein_1_variant_d1"]["perm_p"])),
+        ("exp17_cross_line_stem4_priming_perm", "positive_claim", float(r17["Voynich_MS408_Real"]["within_folio_interior_adjacent_line_test"]["shared_4char_stem"]["perm_p"])),
+        ("exp18A_within_folio_para_coherence_rare", "positive_claim", float(r18["18A_within_folio_paragraph_coherence"]["All_MultiParagraph_Folios"]["rare_medium_words_2_to_40_cooccurrence"]["perm_p"])),
+        ("exp18B_quire20_single_scribe3_burstiness", "positive_claim", float(r18["18B_fixed_100word_block_burstiness_comparison"]["Voynich_Quire20_SingleScribe3_Only"]["fano_perm_p"])),
+        ("exp19A_para_start_hapax_wilcoxon", "positive_claim", float(r19["19A_positional_and_gap_hapax_enrichment"]["para_initial_line1_w0"]["wilcoxon_p_vs_interior"])),
+        ("exp20A_non_conjoint_leaf_lag_centered_spearman", "null_result", float(r20["20A_lacunae_and_leaf_lag_curve"]["non_conjoint_leaf_distance_spearman"]["within_quire_centered_p_value"])),
+        ("exp22A_pf_vs_len_matched_interior_pure1char", "positive_claim", float(r22["22A_paragraph_initial_header_anatomy"]["gallows_allomorph_collapse_test"]["length_matched_truncation_controls"]["fisher_p_pf_vs_len_matched_interior_pure1char"])),
+        ("exp22A_own_para_header_echo", "null_result", float(r22["22A_paragraph_initial_header_anatomy"]["within_folio_title_to_body_echo_test"]["echo_near_perm_p"])),
+        ("exp22B_within_currier_b_blind_topic_nmi", "positive_claim", float(r22["22B_unsupervised_lexical_topic_clustering"]["Strictly_Within_Currier_B_4_Sections"]["nmi_perm_p"])),
+        ("exp23B_quire20_peeled_rare_para_coherence", "exploratory", float(r23["23B_paragraph_coherence_raw_vs_peeled"]["Quire20_Recipes_Peeled_Core"]["rare_medium_words_2_to_40_cooccurrence"]["perm_p"])),
+        ("exp25A_pharma_herbal_late_quire_fisher", "positive_claim", float(r25["25A_subcluster_confounder_dissection"]["Pharma_clustered_Herbal_A_folios"]["fisher_p_late_codex_enrichment"])),
+        ("exp25B_archival_botanical_twins_perm", "null_result", float(r25["25B_archival_botanical_twin_test"]["perm_p"])),
+        ("exp25C_herbal_b_recipes_vs_balneo_perm", "positive_claim", float(r25["25C_cross_section_rare_stem_bridges"]["Currier_B_Herbal_to_Recipes_vs_Balneo"]["perm_p_herbal_closer_to_recipes_than_balneo"])),
+        ("exp26A_ring_within_domino_perm", "positive_claim", float(r26["26A_ring_and_zodiac_anatomy"]["within_ring_vs_circle_closure_domino"]["within_ring_adjacent"]["perm_p"])),
+        ("exp26A_circle_closure_domino_reset", "null_result", float(r26["26A_ring_and_zodiac_anatomy"]["within_ring_vs_circle_closure_domino"]["circle_wrap_closure_w_last_to_w0"]["perm_p"])),
+        ("exp26A_zodiac_calendar_sequence_perm", "positive_claim", float(r26["26A_ring_and_zodiac_anatomy"]["zodiac_calendar_sequence_similarity"]["perm_p_adjacent_gt_null"])),
+        ("exp27B_between_scribe_pf_heterogeneity", "positive_claim", float(r27["27B_protocol_universality_vs_scribe_heterogeneity"]["between_scribe_heterogeneity_tests"]["p0_pf_rate_p"])),
+        ("exp27B_between_scribe_ra_heterogeneity", "positive_claim", float(r27["27B_protocol_universality_vs_scribe_heterogeneity"]["between_scribe_heterogeneity_tests"]["r_to_a_rate_p"])),
+    ]
+
+    raw_ps = [t[2] for t in tests]
+    bh_qs = benjamini_hochberg(raw_ps)
+    holm_ps = holm_bonferroni(raw_ps)
+
+    table = []
+    for (name, kind, p), q, hp in zip(tests, bh_qs, holm_ps):
+        table.append({
+            "test_id": name,
+            "role": kind,
+            "raw_p": p,
+            "bh_fdr_q": round(q, 6) if q >= 1e-6 else float(f"{q:.3e}"),
+            "holm_bonferroni_p": round(hp, 6) if hp >= 1e-6 else float(f"{hp:.3e}"),
+            "survives_fdr_005": bool(q < 0.05),
+            "survives_holm_005": bool(hp < 0.05),
+        })
+
+    pos_tests = [row for row in table if row["role"] == "positive_claim"]
+    n_pos_fdr = sum(row["survives_fdr_005"] for row in pos_tests)
+    n_pos_holm = sum(row["survives_holm_005"] for row in pos_tests)
+
+    print(f"  SHA-256 manifest written for {len(checksums)} files -> data/SHA256SUMS.txt")
+    print(
+        f"  Multiple-testing audit across {len(table)} primary tests ({len(pos_tests)} positive claims): "
+        f"{n_pos_fdr}/{len(pos_tests)} survive BH-FDR < 0.05 | {n_pos_holm}/{len(pos_tests)} survive Holm-Bonferroni < 0.05"
+    )
+
+    out = {
+        "n_data_files_hashed": len(checksums),
+        "data_sha256_manifest": checksums,
+        "multiple_testing_summary": {
+            "n_total_tests": len(table),
+            "n_positive_claims": len(pos_tests),
+            "n_positive_claims_surviving_bh_fdr_005": n_pos_fdr,
+            "n_positive_claims_surviving_holm_005": n_pos_holm,
+        },
+        "tests": table,
+    }
+    (ROOT / "results/fdr_and_integrity_audit.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
+    return out
+
+
+if __name__ == "__main__":
+    run_fdr_and_integrity_audit()

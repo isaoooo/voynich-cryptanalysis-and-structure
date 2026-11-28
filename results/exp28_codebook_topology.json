@@ -1,0 +1,120 @@
+{
+  "28A_ppmi_cooccurrence_topology": {
+    "Voynich_MS408_Peeled_Core_Stems": {
+      "n_tokens": 34826,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.1287,
+      "mean_clustering_shuf_null": 0.1405,
+      "clustering_enrichment_ratio": 0.916,
+      "degree_assortativity": -0.0568,
+      "spectral_eff_rank_ratio": 0.0633,
+      "spectral_norm_entropy": 0.7383,
+      "mean_ppmi_window": 0.9594,
+      "mean_ppmi_cross_line": 0.7141,
+      "cross_line_ppmi_excess_over_shuf": 0.1312,
+      "cross_line_ppmi_z": 30.37
+    },
+    "Voynich_MS408_Raw_Surface": {
+      "n_tokens": 34826,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.1253,
+      "mean_clustering_shuf_null": 0.129,
+      "clustering_enrichment_ratio": 0.971,
+      "degree_assortativity": 0.0094,
+      "spectral_eff_rank_ratio": 0.0592,
+      "spectral_norm_entropy": 0.7323,
+      "mean_ppmi_window": 1.0048,
+      "mean_ppmi_cross_line": 0.7235,
+      "cross_line_ppmi_excess_over_shuf": 0.1229,
+      "cross_line_ppmi_z": 26.39
+    },
+    "ScopeCtrl_7500Word_Codebook_Latin_Peeled": {
+      "n_tokens": 25920,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.1417,
+      "mean_clustering_shuf_null": 0.085,
+      "clustering_enrichment_ratio": 1.667,
+      "degree_assortativity": 0.1321,
+      "spectral_eff_rank_ratio": 0.1445,
+      "spectral_norm_entropy": 0.8136,
+      "mean_ppmi_window": 2.3804,
+      "mean_ppmi_cross_line": 1.7106,
+      "cross_line_ppmi_excess_over_shuf": 0.3666,
+      "cross_line_ppmi_z": 35.89
+    },
+    "Natural_Celsus_Latin": {
+      "n_tokens": 16497,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.1109,
+      "mean_clustering_shuf_null": 0.1047,
+      "clustering_enrichment_ratio": 1.059,
+      "degree_assortativity": 0.0335,
+      "spectral_eff_rank_ratio": 0.1381,
+      "spectral_norm_entropy": 0.8267,
+      "mean_ppmi_window": 1.5086,
+      "mean_ppmi_cross_line": 1.0898,
+      "cross_line_ppmi_excess_over_shuf": 0.0428,
+      "cross_line_ppmi_z": 6.63
+    },
+    "Natural_Dante_Old_Italian": {
+      "n_tokens": 16497,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.1045,
+      "mean_clustering_shuf_null": 0.104,
+      "clustering_enrichment_ratio": 1.005,
+      "degree_assortativity": 0.0206,
+      "spectral_eff_rank_ratio": 0.1249,
+      "spectral_norm_entropy": 0.8196,
+      "mean_ppmi_window": 1.4321,
+      "mean_ppmi_cross_line": 1.0,
+      "cross_line_ppmi_excess_over_shuf": 0.0223,
+      "cross_line_ppmi_z": 4.4
+    },
+    "Gen_Hierarchical_Sheet_Line_Automaton": {
+      "n_tokens": 28512,
+      "n_top_vocab": 200,
+      "mean_clustering_obs": 0.4396,
+      "mean_clustering_shuf_null": 0.0837,
+      "clustering_enrichment_ratio": 5.249,
+      "degree_assortativity": 0.0703,
+      "spectral_eff_rank_ratio": 0.0679,
+      "spectral_norm_entropy": 0.6943,
+      "mean_ppmi_window": 0.8172,
+      "mean_ppmi_cross_line": 0.6482,
+      "cross_line_ppmi_excess_over_shuf": 0.2343,
+      "cross_line_ppmi_z": 86.49
+    }
+  },
+  "28B_topological_distance_ranking": [
+    {
+      "stream": "Voynich_MS408_Peeled_Core_Stems",
+      "topology_z_distance_to_ms408_peeled": 0.0
+    },
+    {
+      "stream": "Voynich_MS408_Raw_Surface",
+      "topology_z_distance_to_ms408_peeled": 1.156
+    },
+    {
+      "stream": "Natural_Dante_Old_Italian",
+      "topology_z_distance_to_ms408_peeled": 2.34
+    },
+    {
+      "stream": "Natural_Celsus_Latin",
+      "topology_z_distance_to_ms408_peeled": 2.678
+    },
+    {
+      "stream": "Gen_Hierarchical_Sheet_Line_Automaton",
+      "topology_z_distance_to_ms408_peeled": 3.657
+    },
+    {
+      "stream": "ScopeCtrl_7500Word_Codebook_Latin_Peeled",
+      "topology_z_distance_to_ms408_peeled": 4.456
+    }
+  ],
+  "features_used": [
+    "clustering_enrichment_ratio",
+    "degree_assortativity",
+    "spectral_eff_rank_ratio",
+    "cross_line_ppmi_excess_over_shuf"
+  ]
+}

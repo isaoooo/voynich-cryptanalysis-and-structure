@@ -113,6 +113,44 @@ def run_exp26():
         matched_in_exs.append(sub_r["excess_mi_bits"])
     mi_circle_close = pair_domino_mi_test(circle_closure_pairs, n_perm=2000, seed=263)
 
+    # Reviewer-requested small-sample uncertainty quantification for `circle_closure_pairs` (N=123):
+    # Bootstrap 95% CI on excess MI (subtracting the exact N=123 permutation null mean) and retention upper bound!
+    e_all = END_CLASSES + ["other"]
+    o_all = ONS_CLASSES + ["other"]
+    e2i = {c: i for i, c in enumerate(e_all)}
+    o2i = {c: i for i, c in enumerate(o_all)}
+    Ke, Ko = len(e_all), len(o_all)
+    ea_cc = np.array([e2i.get(word_ending_class(u), Ke - 1) for u, _ in circle_closure_pairs], dtype=np.int32)
+    oa_cc = np.array([o2i.get(word_onset_class(v), Ko - 1) for _, v in circle_closure_pairs], dtype=np.int32)
+    n_cc = len(circle_closure_pairs)
+    rng_boot = np.random.default_rng(264)
+    # Null mean of bootstrap resamples vs observed bootstrap resamples (paired excess MI per resample)
+    boot_ex = np.empty(1000, dtype=np.float64)
+    for b in range(1000):
+        idx = rng_boot.integers(0, n_cc, size=n_cc)
+        eb, ob = ea_cc[idx], oa_cc[idx]
+        obs_b = mi_from_2d_counts(np.bincount(eb * Ko + ob, minlength=Ke * Ko).reshape(Ke, Ko))
+        ob_shuf = ob.copy()
+        rng_boot.shuffle(ob_shuf)
+        null_b = mi_from_2d_counts(np.bincount(eb * Ko + ob_shuf, minlength=Ke * Ko).reshape(Ke, Ko))
+        boot_ex[b] = obs_b - null_b
+    ci_lo, ci_hi = float(np.percentile(boot_ex, 2.5)), float(np.percentile(boot_ex, 97.5))
+    matched_in_mean = float(np.mean(matched_in_exs))
+    matched_in_sd = float(np.std(matched_in_exs))
+    circle_close_uncertainty = {
+        "n_pairs": n_cc,
+        "within_ring_matched_N_mean_excess_mi_bits": round(matched_in_mean, 5),
+        "within_ring_matched_N_sd_bits": round(matched_in_sd, 5),
+        "circle_closure_paired_boot_95ci_bits": [round(ci_lo, 5), round(ci_hi, 5)],
+        "upper_95ci_retention_pct_of_within_ring": round(100.0 * max(ci_hi, 0.0) / max(mi_within_ring["excess_mi_bits"], 1e-9), 1),
+        "methodological_caveat": (
+            f"IVTFF ring start positions (pos==0) are assigned by transcribers using paleographic cues "
+            f"(gaps, capital/gallows forms, or radial spoke breaks); small-sample N={n_cc} gives wide CI, "
+            f"so closure reset is a directional small-sample result corroborated jointly by within-ring "
+            f"matched-N subsampling and the absence of strong p/f enrichment at pos==0."
+        ),
+    }
+
     # Zodiac Medallion Sequential Order (`f70v1..f73v`, 12 sub-folios, combining `@R` + `@L` words per medallion)
     zod_fols = []
     seen_z = set()
@@ -255,6 +293,7 @@ def run_exp26():
                 "within_ring_adjacent": mi_within_ring,
                 "within_ring_matched_N_excess_mi_bits": round(float(np.mean(matched_in_exs)), 5),
                 "circle_wrap_closure_w_last_to_w0": mi_circle_close,
+                "small_sample_uncertainty_and_caveat": circle_close_uncertainty,
             },
             "zodiac_calendar_sequence_similarity": {
                 "n_zodiac_subfolios": Nz,

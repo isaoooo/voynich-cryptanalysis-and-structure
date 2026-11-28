@@ -28,7 +28,6 @@ Evaluates 1-Stage (`exp1`) vs. 2-Stage (`exp24`) blind recovery across five cruc
      -> Tests whether peeling MS 408's surface allomorphs exposes a hidden Naibbe-class phonetic/
         homophonic Latin (or Italian) substitution layer, vs. `NegCtrl_WordShuffled_Voynich`.
 """
-import csv
 import json
 import sys
 from collections import Counter, defaultdict
@@ -188,7 +187,6 @@ def blind_stage1_strip_state_armor(paragraphs: list[list[list[str]]]) -> tuple[l
         pr for pr, sts in pref_stems.items()
         if len(sts) >= 60 and (pref_tok_cnt[pr] / tot_int_toks) >= 0.035
     }
-    valid_stems = {st for st, prs in stem_prefs.items() if len(prs) >= 2}
     attested_non_end_stems = Counter(
         (w[2:] if (not wp0 and len(w) >= 3 and w[:2] in comm_prefs) else w)
         for row in mid_lines

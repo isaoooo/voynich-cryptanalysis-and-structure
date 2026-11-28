@@ -889,6 +889,116 @@ def build_fig6_exp23_26(r23: dict, r24: dict, r25: dict, r26: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig7_exp27_28(r22: dict, r27: dict, r28: dict) -> str:
+    w, h = 920, 495
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 7: Five-Scribe Micro-Rule Decomposition, Length-Matched Gallows Control & Codebook Co-Occurrence Topology (exp22A, exp27, exp28)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 7 — Scribe-Level Universality (exp27), Gallows Controls (exp22A) &amp; Codebook Topology (exp28)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Separating manuscript-wide protocol invariants from scribe-specific amplitudes, and attacking the 7,500-word codebook &amp; 9/9 automaton via PPMI topology.</text>'
+    )
+
+    # Panel A (Left): Davis S1-S5 Micro-Rule Decomposition (Within-Line vs Wrap MI + -r->a amplitude)
+    lines.append('  <rect x="24" y="68" width="430" height="388" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="92" class="subtitle">A. Davis (2020) Five-Scribe Micro-Rules (exp27)</text>')
+    lines.append('  <text x="40" y="109" class="axis" style="font-size:10px">Within-Line Domino MI (blue) vs. Mid-Para Wrap MI (red) &amp; -r→a%</text>')
+
+    sc = r27["27A_five_scribe_microrule_decomposition"]
+    ax0 = 152.0
+    scale_mi = 620.0
+    for idx, sk in enumerate(["Scribe_1", "Scribe_2", "Scribe_3", "Scribe_4", "Scribe_5"]):
+        d = sc[sk]
+        yc = 142 + idx * 44
+        in_mi = d["line_break_reset"]["within_line_mi"]["excess_mi_bits"]
+        wr_mi = d["line_break_reset"]["mid_para_wrap_mi"]["excess_mi_bits"]
+        ra_pct = d["domino_r_vs_l_to_a"]["r_to_a_pct"]
+        lbl = f"S{idx+1} ({d['n_tokens']}w)"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="fill:#1e293b;font-weight:600">{escape(lbl)}</text>')
+        bw_in = max(in_mi * scale_mi, 2.0)
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 10}" width="{bw_in:.1f}" height="10" rx="2" fill="#1d4ed8"/>')
+        lines.append(f'  <text x="{ax0 + bw_in + 5:.1f}" y="{yc - 1}" class="val" style="font-size:9.3px">+{in_mi:.3f}b (-r→a {ra_pct:.1f}%)</text>')
+        bw_wr = max(abs(wr_mi) * scale_mi, 3.0)
+        wr_x = ax0 if wr_mi >= 0 else ax0 - bw_wr
+        col_wr = "#dc2626" if wr_mi <= 0.01 else "#d97706"
+        lines.append(f'  <rect x="{wr_x:.1f}" y="{yc + 2}" width="{bw_wr:.1f}" height="9" rx="2" fill="{col_wr}"/>')
+        lines.append(f'  <text x="{max(ax0 + bw_wr, ax0) + 5:.1f}" y="{yc + 10}" class="axis" style="font-size:9px;fill:{col_wr}">wrap {wr_mi:+.3f}b</text>')
+
+    # Sub-box in Panel A: exp22A Length-Matched 1-Char Stripping Control
+    tc = r22["22A_paragraph_initial_header_anatomy"]["gallows_allomorph_collapse_test"]["length_matched_truncation_controls"]
+    lines.append('  <line x1="38" y1="354" x2="440" y2="354" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="372" class="badge" style="fill:#334155">exp22A Pure 1-Char Strip Collapse to Attested ≥2x Stems:</text>')
+    t_rows = [
+        ("t/k Para-Start", tc["tk_para_start_hapaxes"]["pure_1char_strip_ge2_pct"], "#1d4ed8"),
+        ("p/f Para-Start", tc["pf_para_start_hapaxes"]["pure_1char_strip_ge2_pct"], "#059669"),
+        ("Len-Matched Interior", tc["length_matched_interior_hapaxes"]["pure_1char_strip_ge2_pct"], "#64748b"),
+        ("Ordinary Para-Start", tc["ordinary_non_gallows_para_start_hapaxes"]["pure_1char_strip_ge2_pct"], "#94a3b8"),
+    ]
+    for idx, (tlbl, tval, tcol) in enumerate(t_rows):
+        yc = 390 + idx * 17
+        bw = tval * 4.5
+        lines.append(f'  <text x="164" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:9.5px;fill:#1e293b">{escape(tlbl)}</text>')
+        lines.append(f'  <rect x="170" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{tcol}"/>')
+        lines.append(f'  <text x="{170 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:9.3px">{tval:.1f}%</text>')
+
+    # Panel B (Right): exp28 PPMI Co-Occurrence Topology Attack on 7,500-Word Codebook & 9/9 Automaton
+    lines.append('  <rect x="466" y="68" width="430" height="388" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="92" class="subtitle">B. PPMI Co-Occurrence Topology Attack (exp28)</text>')
+    lines.append('  <text x="482" y="109" class="axis" style="font-size:10px">Density-matched top-200 core stems: Clustering Ratio vs. Spectral Rank</text>')
+
+    tp = r28["28A_ppmi_cooccurrence_topology"]
+    px0, px1 = 532.0, 864.0
+    py0, py1 = 132.0, 360.0
+    # X: Spectral Effective Rank Ratio [0.03, 0.17]; Y: Clustering Enrichment Ratio [0.5, 5.6]
+    def mxy(sr: float, cr: float) -> tuple[float, float]:
+        sx = px0 + (sr - 0.03) / (0.17 - 0.03) * (px1 - px0)
+        sy = py1 - (cr - 0.5) / (5.6 - 0.5) * (py1 - py0)
+        return sx, sy
+
+    for gx in (0.05, 0.08, 0.11, 0.14):
+        sx, _ = mxy(gx, 1.0)
+        lines.append(f'  <line x1="{sx:.1f}" y1="{py0}" x2="{sx:.1f}" y2="{py1}" stroke="#e2e8f0" stroke-width="1"/>')
+        lines.append(f'  <text x="{sx:.1f}" y="{py1 + 14}" text-anchor="middle" class="axis">{gx:.2f}</text>')
+    for gy in (1.0, 2.0, 3.0, 4.0, 5.0):
+        _, sy = mxy(0.05, gy)
+        stroke = "#94a3b8" if gy == 1.0 else "#e2e8f0"
+        lines.append(f'  <line x1="{px0}" y1="{sy:.1f}" x2="{px1}" y2="{sy:.1f}" stroke="{stroke}" stroke-width="1"/>')
+        lines.append(f'  <text x="{px0 - 7}" y="{sy + 3.5:.1f}" text-anchor="end" class="axis">{gy:.1f}x</text>')
+
+    lines.append(f'  <text x="{(px0 + px1)/2:.1f}" y="{py1 + 30}" text-anchor="middle" class="axis">PPMI Effective Spectral Rank Ratio (PR / V →)</text>')
+    lines.append(
+        f'  <text x="486" y="{(py0 + py1)/2:.1f}" text-anchor="middle" transform="rotate(-90 486 {(py0 + py1)/2:.1f})" class="axis">Clustering / Shuffle Null</text>'
+    )
+
+    specs28 = [
+        ("Voynich_MS408_Peeled_Core_Stems", "MS 408 Peeled", "#dc2626", 9, -6, "start", True),
+        ("Voynich_MS408_Raw_Surface", "MS 408 Raw", "#f97316", 9, 12, "start", False),
+        ("ScopeCtrl_7500Word_Codebook_Latin_Peeled", "7,500w Latin Codebook", "#7c3aed", -9, -8, "end", False),
+        ("Natural_Celsus_Latin", "Celsus Latin", "#0f766e", -9, -5, "end", False),
+        ("Natural_Dante_Old_Italian", "Dante Italian", "#059669", -9, 13, "end", False),
+        ("Gen_Hierarchical_Sheet_Line_Automaton", "9/9 Toy Automaton (5.25x!)", "#2563eb", 9, 4, "start", False),
+    ]
+    for key, lbl, col, dx, dy, anchor, bold in specs28:
+        d = tp[key]
+        sx, sy = mxy(d["spectral_eff_rank_ratio"], d["clustering_enrichment_ratio"])
+        r_pt = 7.0 if bold else 5.5
+        lines.append(f'  <circle cx="{sx:.1f}" cy="{sy:.1f}" r="{r_pt}" fill="{col}" stroke="#ffffff" stroke-width="1.5"/>')
+        st = f' style="fill:{col};font-weight:700"' if bold else ' style="fill:#1e293b;font-weight:500"'
+        lines.append(f'  <text x="{sx + dx:.1f}" y="{sy + dy:.1f}" text-anchor="{anchor}" class="axis"{st}>{escape(lbl)}</text>')
+
+    lines.append('  <text x="482" y="416" class="axis" style="font-size:9.4px">• MS 408 Peeled (0.92x clust) falsifies 9/9 Toy Automaton (5.25x clique artifacts).</text>')
+    lines.append('  <text x="482" y="434" class="axis" style="font-size:9.4px">• Lower Spectral Rank (0.063 vs 0.144) separates MS 408 from 7,500w Latin Codebook.</text>')
+    lines.append(
+        '  <text x="28" y="479" class="note">Takeaway: Protocol architecture is shared across Scribes S1–S5 (amplitude varies by hand), while PPMI topology separates MS 408 from both toy automata &amp; codebooks.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -904,6 +1014,8 @@ def generate_figures() -> list[Path]:
     r24 = json.loads((RESULTS_DIR / "exp24_two_stage_keyless_solver.json").read_text(encoding="utf-8"))
     r25 = json.loads((RESULTS_DIR / "exp25_lexical_bridges.json").read_text(encoding="utf-8"))
     r26 = json.loads((RESULTS_DIR / "exp26_rings_and_labels.json").read_text(encoding="utf-8"))
+    r27 = json.loads((RESULTS_DIR / "exp27_scribe_microrules.json").read_text(encoding="utf-8"))
+    r28 = json.loads((RESULTS_DIR / "exp28_codebook_topology.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -912,6 +1024,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig4_exp17_20_high_order_structure.svg", build_fig4_exp17_20(r13, r17, r18, r19, r20)),
         (FIGURES_DIR / "fig5_exp21_22_constructive_and_topics.svg", build_fig5_exp21_22(r21, r22)),
         (FIGURES_DIR / "fig6_exp23_26_canonical_and_bridges.svg", build_fig6_exp23_26(r23, r24, r25, r26)),
+        (FIGURES_DIR / "fig7_exp27_28_scribes_and_topology.svg", build_fig7_exp27_28(r22, r27, r28)),
     ]
     written = []
     for path, content in outputs:

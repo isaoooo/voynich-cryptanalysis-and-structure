@@ -32,6 +32,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 import numpy as np
+from scipy.stats import fisher_exact
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
@@ -236,6 +237,70 @@ def run_exp22():
     collapse_ge5 = sum(any((c != w and c in attested_non_init_ge5) for c in strip_gallows_candidates(w)) for w in pf_pstart_haps)
     null_col_ge2 = sum(any((c != w and c in attested_non_init_ge2) for c in strip_gallows_candidates(w)) for w in shuf_pf_controls)
 
+    # Reviewer-requested length-matched base-rate truncation controls (pure 1-char stripping & full 1-char + substitution):
+    # Compare `p/f` para-start hapaxes against `t/k` para-start hapaxes, ordinary non-gallows para-start hapaxes,
+    # and length-matched non-initial interior hapaxes!
+    def generic_strip_cands(w: str) -> set[str]:
+        cands = {w[1:]}
+        for std_init in ("k", "t", "c", "s", "o", "d", "q"):
+            cands.add(std_init + w[1:])
+        if len(w) >= 5:
+            cands.add(w[2:])
+            for std_p2 in ("qo", "ch", "sh", "ok", "ot", "da", "ol"):
+                cands.add(std_p2 + w[2:])
+        cands.discard(w)
+        return {c for c in cands if len(c) >= 3}
+
+    tk_pstart_haps = [w for w in pstart_haps if w[0] in ("t", "k")]
+    ord_pstart_haps = [w for w in pstart_haps if w[0] not in ("p", "f", "t", "k")]
+    interior_haps = [
+        t.word
+        for ln in p_lines
+        for idx, t in enumerate(ln.tokens)
+        if not (ln.is_para_start_line and idx == 0) and t.word in hapax and len(t.word) >= 4
+    ]
+    int_by_len = defaultdict(list)
+    for w in interior_haps:
+        int_by_len[len(w)].append(w)
+
+    # Exact length-matched non-initial hapax sample (1-to-1 length distribution of `pf_pstart_haps`)
+    rng_lm = np.random.default_rng(2209)
+    len_matched_int_haps = []
+    for w in pf_pstart_haps:
+        pool = int_by_len.get(len(w), interior_haps)
+        len_matched_int_haps.append(pool[int(rng_lm.integers(0, len(pool)))])
+
+    def eval_truncation_group(words_grp: list[str]) -> dict:
+        n = max(len(words_grp), 1)
+        pure1 = sum((w[1:] in attested_non_init_ge2) for w in words_grp)
+        full_c = sum(any((c in attested_non_init_ge2) for c in generic_strip_cands(w)) for w in words_grp)
+        return {
+            "n_hapaxes": len(words_grp),
+            "mean_len": round(float(np.mean([len(w) for w in words_grp])) if words_grp else 0.0, 2),
+            "pure_1char_strip_ge2_hits": int(pure1),
+            "pure_1char_strip_ge2_pct": round(100.0 * pure1 / n, 2),
+            "generalized_strip_sub_ge2_hits": int(full_c),
+            "generalized_strip_sub_ge2_pct": round(100.0 * full_c / n, 2),
+        }
+
+    trunc_pf = eval_truncation_group(pf_pstart_haps)
+    trunc_tk = eval_truncation_group(tk_pstart_haps)
+    trunc_ord = eval_truncation_group(ord_pstart_haps)
+    trunc_int_lm = eval_truncation_group(len_matched_int_haps)
+
+    _, p_pf_vs_ord_pure1 = fisher_exact([
+        [trunc_pf["pure_1char_strip_ge2_hits"], trunc_pf["n_hapaxes"] - trunc_pf["pure_1char_strip_ge2_hits"]],
+        [trunc_ord["pure_1char_strip_ge2_hits"], trunc_ord["n_hapaxes"] - trunc_ord["pure_1char_strip_ge2_hits"]],
+    ])
+    _, p_pf_vs_intlm_pure1 = fisher_exact([
+        [trunc_pf["pure_1char_strip_ge2_hits"], trunc_pf["n_hapaxes"] - trunc_pf["pure_1char_strip_ge2_hits"]],
+        [trunc_int_lm["pure_1char_strip_ge2_hits"], trunc_int_lm["n_hapaxes"] - trunc_int_lm["pure_1char_strip_ge2_hits"]],
+    ])
+    _, p_pf_vs_intlm_full = fisher_exact([
+        [trunc_pf["generalized_strip_sub_ge2_hits"], trunc_pf["n_hapaxes"] - trunc_pf["generalized_strip_sub_ge2_hits"]],
+        [trunc_int_lm["generalized_strip_sub_ge2_hits"], trunc_int_lm["n_hapaxes"] - trunc_int_lm["generalized_strip_sub_ge2_hits"]],
+    ])
+
     example_collapses = []
     for w in pf_pstart_haps:
         matches = sorted(
@@ -412,6 +477,15 @@ def run_exp22():
                 "pct_pf_hapaxes_collapsing_to_attested_non_init_ge2": round(100.0 * collapse_ge2 / max(len(pf_pstart_haps), 1), 2),
                 "pct_pf_hapaxes_collapsing_to_attested_non_init_ge5": round(100.0 * collapse_ge5 / max(len(pf_pstart_haps), 1), 2),
                 "shuffled_tail_null_collapse_ge2_pct": round(100.0 * null_col_ge2 / max(len(pf_pstart_haps), 1), 2),
+                "length_matched_truncation_controls": {
+                    "pf_para_start_hapaxes": trunc_pf,
+                    "tk_para_start_hapaxes": trunc_tk,
+                    "ordinary_non_gallows_para_start_hapaxes": trunc_ord,
+                    "length_matched_interior_hapaxes": trunc_int_lm,
+                    "fisher_p_pf_vs_ordinary_pure1char": float(p_pf_vs_ord_pure1),
+                    "fisher_p_pf_vs_len_matched_interior_pure1char": float(p_pf_vs_intlm_pure1),
+                    "fisher_p_pf_vs_len_matched_interior_generalized": float(p_pf_vs_intlm_full),
+                },
                 "concrete_manuscript_examples": example_collapses,
             },
             "within_folio_title_to_body_echo_test": {

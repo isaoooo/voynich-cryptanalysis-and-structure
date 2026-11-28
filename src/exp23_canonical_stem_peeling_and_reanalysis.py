@@ -38,7 +38,6 @@ from exp18_paragraph_coherence_and_burstiness import (
     evaluate_fixed_block_burstiness,
     evaluate_within_folio_paragraph_coherence,
 )
-from exp22_header_anatomy_and_topic_networks import strip_gallows_candidates
 
 
 def learn_unsupervised_commutation_peeler(lines_with_meta):

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v1.8.0)
-Executes all twenty-six verification experiments from scratch using only relative paths,
-writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
+Master Reproducibility Runner (v1.9.0)
+Executes all twenty-eight verification experiments + FDR/SHA-256 audit from scratch using only
+relative paths, writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~4–6 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~5–7 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
 """
 import argparse
 import json
@@ -41,6 +41,9 @@ from exp23_canonical_stem_peeling_and_reanalysis import run_exp23
 from exp24_two_stage_deallomorph_keyless_solver import run_exp24
 from exp25_cross_section_lexical_bridges import run_exp25
 from exp26_diagram_labels_and_zodiac_rings import run_exp26
+from exp27_scribe_level_microrule_decomposition import run_exp27
+from exp28_codebook_cooccurrence_topology_attack import run_exp28
+from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
 from generate_figures import generate_figures
@@ -57,7 +60,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.8.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v1.9.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -83,6 +86,8 @@ def main():
     r23 = run_exp23()
     r25 = run_exp25()
     r26 = run_exp26()
+    r27 = run_exp27()
+    r28 = run_exp28()
 
     if args.fast_structural_only:
         r1 = json.loads((ROOT / "results/exp1_official_naibbe.json").read_text(encoding="utf-8"))["results"]
@@ -93,8 +98,10 @@ def main():
         r2 = run_exp2()
         r24 = run_exp24()
 
+    fdr_audit = run_fdr_and_integrity_audit()
+
     manifest = {
-        "version": "1.8.0",
+        "version": "1.9.0",
         "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -149,6 +156,12 @@ def main():
             "exp25_herbal_b_recipes_vs_balneo_perm_p": r25["25C_cross_section_rare_stem_bridges"]["Currier_B_Herbal_to_Recipes_vs_Balneo"]["perm_p_herbal_closer_to_recipes_than_balneo"],
             "exp26_ring_within_domino_mi_bits": r26["26A_ring_and_zodiac_anatomy"]["within_ring_vs_circle_closure_domino"]["within_ring_adjacent"]["excess_mi_bits"],
             "exp26_circle_closure_mi_bits": r26["26A_ring_and_zodiac_anatomy"]["within_ring_vs_circle_closure_domino"]["circle_wrap_closure_w_last_to_w0"]["excess_mi_bits"],
+            "exp27_n_scribes_inline_domino_sig": r27["27B_protocol_universality_vs_scribe_heterogeneity"]["n_scribes_with_significant_inline_domino_p_lt_001"],
+            "exp27_between_scribe_ra_het_p": r27["27B_protocol_universality_vs_scribe_heterogeneity"]["between_scribe_heterogeneity_tests"]["r_to_a_rate_p"],
+            "exp28_ms408_peeled_clustering_ratio": r28["28A_ppmi_cooccurrence_topology"]["Voynich_MS408_Peeled_Core_Stems"]["clustering_enrichment_ratio"],
+            "exp28_automaton_clustering_ratio": r28["28A_ppmi_cooccurrence_topology"]["Gen_Hierarchical_Sheet_Line_Automaton"]["clustering_enrichment_ratio"],
+            "exp28_codebook_spectral_rank_ratio": r28["28A_ppmi_cooccurrence_topology"]["ScopeCtrl_7500Word_Codebook_Latin_Peeled"]["spectral_eff_rank_ratio"],
+            "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
     (ROOT / "results/summary_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
