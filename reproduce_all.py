@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v2.0.0)
-Executes all thirty-one verification experiments + FDR/SHA-256 audit from scratch using only
+Master Reproducibility Runner (v2.1.0)
+Executes all thirty-four verification experiments + FDR/SHA-256 audit from scratch using only
 relative paths, writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~6–8 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~6–9 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
 """
 import argparse
 import json
@@ -46,6 +46,9 @@ from exp28_codebook_cooccurrence_topology_attack import run_exp28
 from exp29_self_citation_vs_topology_benchmark import run_exp29
 from exp30_scribal_ergonomics_fatigue_margin_and_rhythm import run_exp30
 from exp31_workshop_and_ab_boundary_anatomy import run_exp31
+from exp32_root_suffix_paradigm_and_productivity import run_exp32
+from exp33_vertical_visual_priming import run_exp33
+from exp34_unsupervised_currier_ab_context_alignment import run_exp34
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -63,7 +66,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v2.0.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v2.1.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -94,6 +97,9 @@ def main():
     r29 = run_exp29()
     r30 = run_exp30()
     r31 = run_exp31()
+    r32 = run_exp32()
+    r33 = run_exp33()
+    r34 = run_exp34()
 
     if args.fast_structural_only:
         r1 = json.loads((ROOT / "results/exp1_official_naibbe.json").read_text(encoding="utf-8"))["results"]
@@ -107,7 +113,7 @@ def main():
     fdr_audit = run_fdr_and_integrity_audit()
 
     manifest = {
-        "version": "2.0.0",
+        "version": "2.1.0",
         "mode": "fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch",
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -171,6 +177,10 @@ def main():
             "exp30_within_folio_fatigue_entropy_p": r30["30A_within_folio_scribal_fatigue"]["MS408_All_Long_Folios_ge120w"]["word_entropy_H1_bits"]["wilcoxon_p"],
             "exp30_right_margin_L1_m_pct": r30["30B_right_margin_anticipation"]["slot_profiles"]["L_minus_1_final"]["ends_with_m_pct"],
             "exp31_herbal_b_s2_vs_s3_vocab_cos": r31["31A_herbal_b_scribe2_vs_scribe3"]["top250_vocabulary_cosine"]["HerbalB_Scribe2_vs_HerbalB_Scribe3"],
+            "exp32_ms408_final_unique_roots": r32["Voynich_MS408_Peeled_Core_Stems"]["n_final_unique_roots"],
+            "exp32_ms408_paradigm_selectivity_U": r32["Voynich_MS408_Peeled_Core_Stems"]["normalized_paradigm_selectivity_U"],
+            "exp33_vertical_lev1_perm_p": r33["levenshtein_1_variant_d1"]["perm_p_vertical_gt_null"],
+            "exp34_currier_ab_shared_context_z": r34["34A_shared_vocab_contextual_invariance"]["z_score"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -157,12 +157,33 @@ def run_exp30():
     fc = Counter(p_words)
     hapax = {w for w, c in fc.items() if c == 1}
 
-    # ---------- 30A: Within-Folio Fatigue (Top Half vs. Bottom Half) ----------
+    # ---------- 30A: Within-Folio & Within-Paragraph Top-vs-Bottom Gradient ----------
     fol_words = defaultdict(list)
+    fol_words_no_l1 = defaultdict(list)
+    para_chunks_no_l1 = []
+    cur_p_no_l1 = []
+    prev_f = None
     for ln in p_lines:
-        fol_words[ln.folio].extend(t.word for t in ln.tokens)
+        ws = [t.word for t in ln.tokens]
+        fol_words[ln.folio].extend(ws)
+        if not ln.is_para_start_line:
+            fol_words_no_l1[ln.folio].extend(ws)
+        if ln.folio != prev_f or ln.is_para_start_line:
+            if len(cur_p_no_l1) >= 40:
+                para_chunks_no_l1.append(cur_p_no_l1)
+            cur_p_no_l1 = [] if ln.is_para_start_line else list(ws)
+            prev_f = ln.folio
+        else:
+            cur_p_no_l1.extend(ws)
+        if ln.is_para_end_line:
+            if len(cur_p_no_l1) >= 40:
+                para_chunks_no_l1.append(cur_p_no_l1)
+            cur_p_no_l1 = []
+    if len(cur_p_no_l1) >= 40:
+        para_chunks_no_l1.append(cur_p_no_l1)
 
     long_all = [ws for f, ws in sorted(fol_words.items()) if len(ws) >= 120]
+    long_no_l1 = [ws for f, ws in sorted(fol_words_no_l1.items()) if len(ws) >= 100]
     long_q13 = [ws for f, ws in sorted(fol_words.items()) if len(ws) >= 120 and fmeta.get(f, {}).get("Q") == "M"]
     long_q20 = [ws for f, ws in sorted(fol_words.items()) if len(ws) >= 120 and fmeta.get(f, {}).get("Q") == "T"]
 
@@ -173,16 +194,19 @@ def run_exp30():
     ita_chunks = [ita_flat[i:i + 250] for i in range(0, len(ita_flat) - 250, 250)]
 
     fat_all = eval_half_folio_fatigue(long_all)
+    fat_no_l1 = eval_half_folio_fatigue(long_no_l1)
+    fat_para_no_l1 = eval_half_folio_fatigue(para_chunks_no_l1)
     fat_q13 = eval_half_folio_fatigue(long_q13)
     fat_q20 = eval_half_folio_fatigue(long_q20)
     fat_lat = eval_half_folio_fatigue(lat_chunks)
     fat_ita = eval_half_folio_fatigue(ita_chunks)
 
     print(
-        f"  [30A] Top-vs-Bottom Fatigue (All >=120w, n={fat_all['n_folios_or_chunks']} fols): "
+        f"  [30A] Top-vs-Bottom Gradient (All >=120w, n={fat_all['n_folios_or_chunks']}): "
         f"dH1={fat_all['word_entropy_H1_bits']['delta_bot_minus_top']:+.4f}b (p={fat_all['word_entropy_H1_bits']['wilcoxon_p']:.4f}) | "
-        f"dTTR={fat_all['type_token_ratio_pct']['delta_bot_minus_top']:+.2f}% (p={fat_all['type_token_ratio_pct']['wilcoxon_p']:.4f}) | "
-        f"dLen={fat_all['mean_word_len_chars']['delta_bot_minus_top']:+.3f}c (p={fat_all['mean_word_len_chars']['wilcoxon_p']:.4f})"
+        f"No-Line1 Folios (n={fat_no_l1['n_folios_or_chunks']}): dH1={fat_no_l1['word_entropy_H1_bits']['delta_bot_minus_top']:+.4f}b (p={fat_no_l1['word_entropy_H1_bits']['wilcoxon_p']:.4f}), "
+        f"dLen={fat_no_l1['mean_word_len_chars']['delta_bot_minus_top']:+.3f}c (p={fat_no_l1['mean_word_len_chars']['wilcoxon_p']:.4f}) | "
+        f"Within-Para No-Line1 (n={fat_para_no_l1['n_folios_or_chunks']}): dH1={fat_para_no_l1['word_entropy_H1_bits']['delta_bot_minus_top']:+.4f}b (p={fat_para_no_l1['word_entropy_H1_bits']['wilcoxon_p']:.4f})"
     )
 
     # ---------- 30B: Right-Margin Visual Anticipation (`L-4 -> L-3 -> L-2 -> L-1`) ----------
@@ -229,23 +253,26 @@ def run_exp30():
         f"Hapax% = {[margin_profile[k]['global_hapax_pct'] for k in slots]}"
     )
 
-    # ---------- 30C: Oral-Reading Cadence, Alliteration & Rhyme ----------
+    # ---------- 30C: Oral-Reading Cadence, Alliteration & Rhyme (+ Domino FST Control!) ----------
     ms_lns = [[t.word for t in ln.tokens] for ln in p_lines if len(ln.tokens) >= 4]
     cad_ms = eval_cadence_and_rhyme(ms_lns, n_perm=400, seed=301)
     cad_lat = eval_cadence_and_rhyme([ln for ln in streams16["Natural_Latin_Celsus"] if len(ln) >= 4], n_perm=400, seed=302)
     cad_ita = eval_cadence_and_rhyme([ln for ln in streams16["Natural_OldItalian_Dante"] if len(ln) >= 4], n_perm=400, seed=303)
+    cad_fst = eval_cadence_and_rhyme([ln for ln in streams16["Gen_LineReset_Domino_FST"] if len(ln) >= 4], n_perm=400, seed=304)
 
     print(
         f"  [30C] Cadence & Sound (vs within-line shuffle): "
         f"MS408 len_r={cad_ms['lag1_word_length_autocorr']['obs']:+.4f} (z={cad_ms['lag1_word_length_autocorr']['z_score']:+.2f}), "
         f"Allit1={cad_ms['lag1_alliteration_same_initial_pct']['obs']:.2f}% (z={cad_ms['lag1_alliteration_same_initial_pct']['z_score']:+.2f}), "
         f"Rhyme1={cad_ms['lag1_rhyme_same_2char_suffix_pct']['obs']:.2f}% (z={cad_ms['lag1_rhyme_same_2char_suffix_pct']['z_score']:+.2f}) | "
-        f"Latin Rhyme1 z={cad_lat['lag1_rhyme_same_2char_suffix_pct']['z_score']:+.2f}, Italian Rhyme1 z={cad_ita['lag1_rhyme_same_2char_suffix_pct']['z_score']:+.2f}"
+        f"DominoFST Rhyme1 z={cad_fst['lag1_rhyme_same_2char_suffix_pct']['z_score']:+.2f}, Latin z={cad_lat['lag1_rhyme_same_2char_suffix_pct']['z_score']:+.2f}, Italian z={cad_ita['lag1_rhyme_same_2char_suffix_pct']['z_score']:+.2f}"
     )
 
     out = {
         "30A_within_folio_scribal_fatigue": {
             "MS408_All_Long_Folios_ge120w": fat_all,
+            "MS408_InteriorLines_NoLine1_ge100w": fat_no_l1,
+            "MS408_WithinParagraph_NoLine1_ge40w": fat_para_no_l1,
             "MS408_Quire13_Balneo_Scribe2": fat_q13,
             "MS408_Quire20_Recipes_Scribe3": fat_q20,
             "Control_Celsus_Latin_250w_Chunks": fat_lat,
@@ -257,6 +284,7 @@ def run_exp30():
         },
         "30C_oral_cadence_alliteration_rhyme": {
             "Voynich_MS408_P": cad_ms,
+            "Control_Gen_LineReset_Domino_FST": cad_fst,
             "Control_Celsus_Latin": cad_lat,
             "Control_Dante_Old_Italian": cad_ita,
         },

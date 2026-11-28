@@ -155,7 +155,6 @@ def run_exp31():
             by_fol_lines[ln.folio].append(ln)
 
     interm_scans = {}
-    pooled_obs_num = []
     pooled_line_seqs = []
     for fol in interm_folios:
         flns = by_fol_lines[fol]

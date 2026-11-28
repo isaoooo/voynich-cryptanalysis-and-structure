@@ -78,6 +78,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r27 = load("exp27_scribe_microrules.json")
     r30 = load("exp30_scribal_ergonomics.json")
     r31 = load("exp31_workshop_and_ab_boundary.json")
+    r32 = load("exp32_root_suffix_paradigms.json")
+    r33 = load("exp33_vertical_visual_priming.json")
+    r34 = load("exp34_currier_ab_alignment.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -109,10 +112,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp27B_between_scribe_pf_heterogeneity", "positive_claim", float(r27["27B_protocol_universality_vs_scribe_heterogeneity"]["between_scribe_heterogeneity_tests"]["p0_pf_rate_p"])),
         ("exp27B_between_scribe_ra_heterogeneity", "positive_claim", float(r27["27B_protocol_universality_vs_scribe_heterogeneity"]["between_scribe_heterogeneity_tests"]["r_to_a_rate_p"])),
         ("exp30A_within_folio_fatigue_entropy_wilcoxon", "positive_claim", float(r30["30A_within_folio_scribal_fatigue"]["MS408_All_Long_Folios_ge120w"]["word_entropy_H1_bits"]["wilcoxon_p"])),
+        ("exp30A_no_line1_folio_entropy_wilcoxon", "exploratory", float(r30["30A_within_folio_scribal_fatigue"]["MS408_InteriorLines_NoLine1_ge100w"]["word_entropy_H1_bits"]["wilcoxon_p"])),
         ("exp30A_within_folio_fatigue_len_wilcoxon", "positive_claim", float(r30["30A_within_folio_scribal_fatigue"]["MS408_All_Long_Folios_ge120w"]["mean_word_len_chars"]["wilcoxon_p"])),
         ("exp30B_right_margin_m_terminal_step_L1_vs_L2", "positive_claim", float(r30["30B_right_margin_anticipation"]["step_vs_ramp_fisher_tests"]["m_ending_L1_vs_L2_terminal_step_p"])),
         ("exp30C_within_line_lag1_rhyme_perm", "positive_claim", float(r30["30C_oral_cadence_alliteration_rhyme"]["Voynich_MS408_P"]["lag1_rhyme_same_2char_suffix_pct"]["perm_p_two_sided"])),
         ("exp31B_intermediate_ab_pooled_line_contiguity", "exploratory", float(r31["31B_intermediate_ab_folios_line_scan"]["pooled_line_contiguity_test"]["perm_p_contiguous_blocks"])),
+        ("exp32_root_suffix_paradigm_selectivity_perm", "positive_claim", float(r32["Voynich_MS408_Peeled_Core_Stems"]["perm_p"])),
+        ("exp33_vertical_above_word_lev1_priming_perm", "exploratory", float(r33["levenshtein_1_variant_d1"]["perm_p_vertical_gt_null"])),
+        ("exp34A_currier_ab_shared_context_invariance_perm", "positive_claim", float(r34["34A_shared_vocab_contextual_invariance"]["perm_p"])),
     ]
 
     raw_ps = [t[2] for t in tests]

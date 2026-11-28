@@ -16,18 +16,18 @@
     "data/transcriptions/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5"
   },
   "multiple_testing_summary": {
-    "n_total_tests": 33,
-    "n_positive_claims": 24,
-    "n_positive_claims_surviving_bh_fdr_005": 24,
-    "n_positive_claims_surviving_holm_005": 21
+    "n_total_tests": 37,
+    "n_positive_claims": 26,
+    "n_positive_claims_surviving_bh_fdr_005": 26,
+    "n_positive_claims_surviving_holm_005": 23
   },
   "tests": [
     {
       "test_id": "exp3B_r_vs_l_to_a_folio_wilcoxon",
       "role": "positive_claim",
       "raw_p": 6.050365288957384e-20,
-      "bh_fdr_q": 3.993e-19,
-      "holm_bonferroni_p": 1.755e-18,
+      "bh_fdr_q": 4.477e-19,
+      "holm_bonferroni_p": 1.997e-18,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -35,8 +35,8 @@
       "test_id": "exp3CD_bench_y_closure_folio_wilcoxon",
       "role": "positive_claim",
       "raw_p": 6.767382891819398e-31,
-      "bh_fdr_q": 7.444e-30,
-      "holm_bonferroni_p": 2.098e-29,
+      "bh_fdr_q": 8.346e-30,
+      "holm_bonferroni_p": 2.369e-29,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -44,8 +44,8 @@
       "test_id": "exp5_friedman_fsg_r_vs_l_wilcoxon",
       "role": "positive_claim",
       "raw_p": 1.33784313286684e-17,
-      "bh_fdr_q": 7.358e-17,
-      "holm_bonferroni_p": 3.746e-16,
+      "bh_fdr_q": 8.25e-17,
+      "holm_bonferroni_p": 4.281e-16,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -53,8 +53,8 @@
       "test_id": "exp5_currier_cd_r_vs_l_wilcoxon",
       "role": "positive_claim",
       "raw_p": 1.2860134279103103e-09,
-      "bh_fdr_q": 6.063e-09,
-      "holm_bonferroni_p": 3.472e-08,
+      "bh_fdr_q": 6.797e-09,
+      "holm_bonferroni_p": 3.987e-08,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -62,8 +62,8 @@
       "test_id": "exp6A_domino_lag1_perm",
       "role": "positive_claim",
       "raw_p": 0.0005,
-      "bh_fdr_q": 0.001031,
-      "holm_bonferroni_p": 0.011,
+      "bh_fdr_q": 0.001088,
+      "holm_bonferroni_p": 0.013,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -71,7 +71,7 @@
       "test_id": "exp12A_within_folio_lag2_cpt",
       "role": "null_result",
       "raw_p": 0.48701,
-      "bh_fdr_q": 0.520293,
+      "bh_fdr_q": 0.516689,
       "holm_bonferroni_p": 1.0,
       "survives_fdr_005": false,
       "survives_holm_005": false
@@ -80,7 +80,7 @@
       "test_id": "exp13A_mid_para_line_wrap_domino_reset",
       "role": "null_result",
       "raw_p": 0.48876,
-      "bh_fdr_q": 0.520293,
+      "bh_fdr_q": 0.516689,
       "holm_bonferroni_p": 1.0,
       "survives_fdr_005": false,
       "survives_holm_005": false
@@ -89,7 +89,7 @@
       "test_id": "exp13A_r_vs_l_across_line_wrap_fisher",
       "role": "null_result",
       "raw_p": 0.39924670433145004,
-      "bh_fdr_q": 0.454315,
+      "bh_fdr_q": 0.44764,
       "holm_bonferroni_p": 1.0,
       "survives_fdr_005": false,
       "survives_holm_005": false
@@ -98,8 +98,8 @@
       "test_id": "exp14B_conjoint_bifolio_same_scribe_leaf_perm",
       "role": "positive_claim",
       "raw_p": 0.0002,
-      "bh_fdr_q": 0.00066,
-      "holm_bonferroni_p": 0.0048,
+      "bh_fdr_q": 0.00074,
+      "holm_bonferroni_p": 0.0056,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -107,8 +107,8 @@
       "test_id": "exp15A_f57v_char_type_richness_perm",
       "role": "positive_claim",
       "raw_p": 0.0045,
-      "bh_fdr_q": 0.00675,
-      "holm_bonferroni_p": 0.054,
+      "bh_fdr_q": 0.006937,
+      "holm_bonferroni_p": 0.063,
       "survives_fdr_005": true,
       "survives_holm_005": false
     },
@@ -116,8 +116,8 @@
       "test_id": "exp17_cross_line_lev1_priming_perm",
       "role": "positive_claim",
       "raw_p": 0.0005,
-      "bh_fdr_q": 0.001031,
-      "holm_bonferroni_p": 0.011,
+      "bh_fdr_q": 0.001088,
+      "holm_bonferroni_p": 0.013,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -125,8 +125,8 @@
       "test_id": "exp17_cross_line_stem4_priming_perm",
       "role": "positive_claim",
       "raw_p": 0.0005,
-      "bh_fdr_q": 0.001031,
-      "holm_bonferroni_p": 0.011,
+      "bh_fdr_q": 0.001088,
+      "holm_bonferroni_p": 0.013,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -134,8 +134,8 @@
       "test_id": "exp18A_within_folio_para_coherence_rare",
       "role": "positive_claim",
       "raw_p": 0.001,
-      "bh_fdr_q": 0.001737,
-      "holm_bonferroni_p": 0.016,
+      "bh_fdr_q": 0.001762,
+      "holm_bonferroni_p": 0.019,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -143,8 +143,8 @@
       "test_id": "exp18B_quire20_single_scribe3_burstiness",
       "role": "positive_claim",
       "raw_p": 0.001,
-      "bh_fdr_q": 0.001737,
-      "holm_bonferroni_p": 0.016,
+      "bh_fdr_q": 0.001762,
+      "holm_bonferroni_p": 0.019,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -152,8 +152,8 @@
       "test_id": "exp19A_para_start_hapax_wilcoxon",
       "role": "positive_claim",
       "raw_p": 4.874476523327587e-23,
-      "bh_fdr_q": 4.021e-22,
-      "holm_bonferroni_p": 1.462e-21,
+      "bh_fdr_q": 4.509e-22,
+      "holm_bonferroni_p": 1.657e-21,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -161,7 +161,7 @@
       "test_id": "exp20A_non_conjoint_leaf_lag_centered_spearman",
       "role": "null_result",
       "raw_p": 0.21154608707399714,
-      "bh_fdr_q": 0.249322,
+      "bh_fdr_q": 0.2446,
       "holm_bonferroni_p": 1.0,
       "survives_fdr_005": false,
       "survives_holm_005": false
@@ -170,8 +170,8 @@
       "test_id": "exp22A_pf_vs_len_matched_interior_pure1char",
       "role": "positive_claim",
       "raw_p": 0.00044954155618414754,
-      "bh_fdr_q": 0.001031,
-      "holm_bonferroni_p": 0.010339,
+      "bh_fdr_q": 0.001088,
+      "holm_bonferroni_p": 0.012138,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -179,7 +179,7 @@
       "test_id": "exp22A_own_para_header_echo",
       "role": "null_result",
       "raw_p": 0.16992,
-      "bh_fdr_q": 0.20768,
+      "bh_fdr_q": 0.202808,
       "holm_bonferroni_p": 1.0,
       "survives_fdr_005": false,
       "survives_holm_005": false
@@ -188,8 +188,8 @@
       "test_id": "exp22B_within_currier_b_blind_topic_nmi",
       "role": "positive_claim",
       "raw_p": 0.0005,
-      "bh_fdr_q": 0.001031,
-      "holm_bonferroni_p": 0.011,
+      "bh_fdr_q": 0.001088,
+      "holm_bonferroni_p": 0.013,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -197,7 +197,7 @@
       "test_id": "exp23B_quire20_peeled_rare_para_coherence",
       "role": "exploratory",
       "raw_p": 0.06247,
-      "bh_fdr_q": 0.08246,
+      "bh_fdr_q": 0.079703,
       "holm_bonferroni_p": 0.56223,
       "survives_fdr_005": false,
       "survives_holm_005": false
@@ -206,8 +206,8 @@
       "test_id": "exp25A_pharma_herbal_late_quire_fisher",
       "role": "positive_claim",
       "raw_p": 3.7481669410098553e-07,
-      "bh_fdr_q": 1e-06,
-      "holm_bonferroni_p": 9e-06,
+      "bh_fdr_q": 2e-06,
+      "holm_bonferroni_p": 1.1e-05,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -215,7 +215,7 @@
       "test_id": "exp25B_archival_botanical_twins_perm",
       "role": "null_result",
       "raw_p": 0.65517,
-      "bh_fdr_q": 0.675644,
+      "bh_fdr_q": 0.673369,
       "holm_bonferroni_p": 1.0,
       "survives_fdr_005": false,
       "survives_holm_005": false
@@ -224,8 +224,8 @@
       "test_id": "exp25C_herbal_b_recipes_vs_balneo_perm",
       "role": "positive_claim",
       "raw_p": 0.002,
-      "bh_fdr_q": 0.0033,
-      "holm_bonferroni_p": 0.028,
+      "bh_fdr_q": 0.003364,
+      "holm_bonferroni_p": 0.032,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -233,8 +233,8 @@
       "test_id": "exp26A_ring_within_domino_perm",
       "role": "positive_claim",
       "raw_p": 0.0005,
-      "bh_fdr_q": 0.001031,
-      "holm_bonferroni_p": 0.011,
+      "bh_fdr_q": 0.001088,
+      "holm_bonferroni_p": 0.013,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -251,8 +251,8 @@
       "test_id": "exp26A_zodiac_calendar_sequence_perm",
       "role": "positive_claim",
       "raw_p": 0.01849,
-      "bh_fdr_q": 0.025424,
-      "holm_bonferroni_p": 0.1849,
+      "bh_fdr_q": 0.025338,
+      "holm_bonferroni_p": 0.20339,
       "survives_fdr_005": true,
       "survives_holm_005": false
     },
@@ -260,8 +260,8 @@
       "test_id": "exp27B_between_scribe_pf_heterogeneity",
       "role": "positive_claim",
       "raw_p": 1.3313046660617413e-08,
-      "bh_fdr_q": 5.492e-08,
-      "holm_bonferroni_p": 3.461e-07,
+      "bh_fdr_q": 6.157e-08,
+      "holm_bonferroni_p": 3.994e-07,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -269,8 +269,8 @@
       "test_id": "exp27B_between_scribe_ra_heterogeneity",
       "role": "positive_claim",
       "raw_p": 3.488025997586557e-70,
-      "bh_fdr_q": 5.755e-69,
-      "holm_bonferroni_p": 1.116e-68,
+      "bh_fdr_q": 6.453e-69,
+      "holm_bonferroni_p": 1.256e-68,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -278,8 +278,17 @@
       "test_id": "exp30A_within_folio_fatigue_entropy_wilcoxon",
       "role": "positive_claim",
       "raw_p": 0.00588085520345159,
-      "bh_fdr_q": 0.008438,
-      "holm_bonferroni_p": 0.064689,
+      "bh_fdr_q": 0.008704,
+      "holm_bonferroni_p": 0.076451,
+      "survives_fdr_005": true,
+      "survives_holm_005": false
+    },
+    {
+      "test_id": "exp30A_no_line1_folio_entropy_wilcoxon",
+      "role": "exploratory",
+      "raw_p": 0.03578278993187764,
+      "bh_fdr_q": 0.047284,
+      "holm_bonferroni_p": 0.357828,
       "survives_fdr_005": true,
       "survives_holm_005": false
     },
@@ -287,8 +296,8 @@
       "test_id": "exp30A_within_folio_fatigue_len_wilcoxon",
       "role": "positive_claim",
       "raw_p": 0.0005754280143040292,
-      "bh_fdr_q": 0.001117,
-      "holm_bonferroni_p": 0.011,
+      "bh_fdr_q": 0.001183,
+      "holm_bonferroni_p": 0.013,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -296,8 +305,8 @@
       "test_id": "exp30B_right_margin_m_terminal_step_L1_vs_L2",
       "role": "positive_claim",
       "raw_p": 2.6591700453045245e-92,
-      "bh_fdr_q": 8.775e-91,
-      "holm_bonferroni_p": 8.775e-91,
+      "bh_fdr_q": 9.839e-91,
+      "holm_bonferroni_p": 9.839e-91,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -305,8 +314,8 @@
       "test_id": "exp30C_within_line_lag1_rhyme_perm",
       "role": "positive_claim",
       "raw_p": 0.00249,
-      "bh_fdr_q": 0.003913,
-      "holm_bonferroni_p": 0.03237,
+      "bh_fdr_q": 0.004006,
+      "holm_bonferroni_p": 0.03735,
       "survives_fdr_005": true,
       "survives_holm_005": true
     },
@@ -314,10 +323,37 @@
       "test_id": "exp31B_intermediate_ab_pooled_line_contiguity",
       "role": "exploratory",
       "raw_p": 0.09795,
-      "bh_fdr_q": 0.124321,
+      "bh_fdr_q": 0.120805,
       "holm_bonferroni_p": 0.7836,
       "survives_fdr_005": false,
       "survives_holm_005": false
+    },
+    {
+      "test_id": "exp32_root_suffix_paradigm_selectivity_perm",
+      "role": "positive_claim",
+      "raw_p": 0.001,
+      "bh_fdr_q": 0.001762,
+      "holm_bonferroni_p": 0.019,
+      "survives_fdr_005": true,
+      "survives_holm_005": true
+    },
+    {
+      "test_id": "exp33_vertical_above_word_lev1_priming_perm",
+      "role": "exploratory",
+      "raw_p": 0.01399,
+      "bh_fdr_q": 0.019909,
+      "holm_bonferroni_p": 0.16788,
+      "survives_fdr_005": true,
+      "survives_holm_005": false
+    },
+    {
+      "test_id": "exp34A_currier_ab_shared_context_invariance_perm",
+      "role": "positive_claim",
+      "raw_p": 0.0005,
+      "bh_fdr_q": 0.001088,
+      "holm_bonferroni_p": 0.013,
+      "survives_fdr_005": true,
+      "survives_holm_005": true
     }
   ]
 }

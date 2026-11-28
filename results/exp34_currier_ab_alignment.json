@@ -1,0 +1,189 @@
+{
+  "34A_shared_vocab_contextual_invariance": {
+    "n_shared_words_ge12_both": 100,
+    "obs_self_context_cosine": 0.4296,
+    "perm_null_cosine": 0.0081,
+    "z_score": 14.81,
+    "perm_p": 0.0005,
+    "top1_self_retrieval_pct": 18.0,
+    "top5_self_retrieval_pct": 38.0,
+    "mean_reciprocal_rank": 0.2981
+  },
+  "34B_dialect_specific_contextual_alignment": {
+    "n_A_dominant_words": 47,
+    "n_B_dominant_words": 83,
+    "n_mutual_nearest_neighbors": 20,
+    "top_mutual_nearest_neighbors": [
+      {
+        "currier_A_word": "dchor",
+        "freq_A": 23,
+        "currier_B_word": "sain",
+        "freq_B": 56,
+        "context_cosine": 0.8604
+      },
+      {
+        "currier_A_word": "sy",
+        "freq_A": 26,
+        "currier_B_word": "otam",
+        "freq_B": 37,
+        "context_cosine": 0.8367
+      },
+      {
+        "currier_A_word": "qokchy",
+        "freq_A": 41,
+        "currier_B_word": "yteedy",
+        "freq_B": 27,
+        "context_cosine": 0.8209
+      },
+      {
+        "currier_A_word": "kchy",
+        "freq_A": 30,
+        "currier_B_word": "lkeey",
+        "freq_B": 38,
+        "context_cosine": 0.8151
+      },
+      {
+        "currier_A_word": "cthor",
+        "freq_A": 41,
+        "currier_B_word": "chckhy",
+        "freq_B": 121,
+        "context_cosine": 0.7914
+      },
+      {
+        "currier_A_word": "choty",
+        "freq_A": 24,
+        "currier_B_word": "lkeedy",
+        "freq_B": 37,
+        "context_cosine": 0.7569
+      },
+      {
+        "currier_A_word": "kol",
+        "freq_A": 28,
+        "currier_B_word": "raiin",
+        "freq_B": 59,
+        "context_cosine": 0.7398
+      },
+      {
+        "currier_A_word": "cheor",
+        "freq_A": 50,
+        "currier_B_word": "chedar",
+        "freq_B": 32,
+        "context_cosine": 0.737
+      },
+      {
+        "currier_A_word": "ckhey",
+        "freq_A": 26,
+        "currier_B_word": "shckhy",
+        "freq_B": 54,
+        "context_cosine": 0.7052
+      },
+      {
+        "currier_A_word": "daiin",
+        "freq_A": 499,
+        "currier_B_word": "lol",
+        "freq_B": 35,
+        "context_cosine": 0.685
+      },
+      {
+        "currier_A_word": "s",
+        "freq_A": 199,
+        "currier_B_word": "lkar",
+        "freq_B": 31,
+        "context_cosine": 0.6797
+      },
+      {
+        "currier_A_word": "kchor",
+        "freq_A": 19,
+        "currier_B_word": "qokeeey",
+        "freq_B": 25,
+        "context_cosine": 0.6758
+      }
+    ],
+    "top12_frequent_A_dominant_matches": [
+      {
+        "currier_A_word": "daiin",
+        "freq_A": 499,
+        "best_B_context_match": "lol",
+        "freq_B": 35,
+        "context_cosine": 0.685
+      },
+      {
+        "currier_A_word": "chol",
+        "freq_A": 275,
+        "best_B_context_match": "kain",
+        "freq_B": 42,
+        "context_cosine": 0.6714
+      },
+      {
+        "currier_A_word": "s",
+        "freq_A": 199,
+        "best_B_context_match": "lkar",
+        "freq_B": 31,
+        "context_cosine": 0.6797
+      },
+      {
+        "currier_A_word": "chor",
+        "freq_A": 177,
+        "best_B_context_match": "chedar",
+        "freq_B": 32,
+        "context_cosine": 0.7297
+      },
+      {
+        "currier_A_word": "shol",
+        "freq_A": 117,
+        "best_B_context_match": "sheedy",
+        "freq_B": 81,
+        "context_cosine": 0.623
+      },
+      {
+        "currier_A_word": "chy",
+        "freq_A": 110,
+        "best_B_context_match": "chdy",
+        "freq_B": 128,
+        "context_cosine": 0.6431
+      },
+      {
+        "currier_A_word": "sho",
+        "freq_A": 103,
+        "best_B_context_match": "dshedy",
+        "freq_B": 32,
+        "context_cosine": 0.6141
+      },
+      {
+        "currier_A_word": "cthy",
+        "freq_A": 94,
+        "best_B_context_match": "otam",
+        "freq_B": 37,
+        "context_cosine": 0.7579
+      },
+      {
+        "currier_A_word": "shor",
+        "freq_A": 69,
+        "best_B_context_match": "olkeey",
+        "freq_B": 36,
+        "context_cosine": 0.4224
+      },
+      {
+        "currier_A_word": "shy",
+        "freq_A": 63,
+        "best_B_context_match": "al",
+        "freq_B": 185,
+        "context_cosine": 0.5184
+      },
+      {
+        "currier_A_word": "dol",
+        "freq_A": 62,
+        "best_B_context_match": "kedy",
+        "freq_B": 47,
+        "context_cosine": 0.5946
+      },
+      {
+        "currier_A_word": "cho",
+        "freq_A": 56,
+        "best_B_context_match": "shckhy",
+        "freq_B": 54,
+        "context_cosine": 0.4509
+      }
+    ]
+  }
+}

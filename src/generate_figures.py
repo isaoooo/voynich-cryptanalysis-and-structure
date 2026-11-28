@@ -1104,6 +1104,95 @@ def build_fig8_exp29_31(r29: dict, r30: dict, r31: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig9_exp32_34(r32: dict, r33: dict, r34: dict) -> str:
+    w, h = 920, 495
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 9: Root-Suffix Paradigm Selectivity (exp32), Vertical Visual Priming (exp33), and Currier A/B Contextual Grammar Alignment (exp34)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 9 — Deep Root×Suffix Paradigms (exp32), Vertical Priming (exp33) &amp; Currier A↔B Alignment (exp34)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Ruling out free combinatorial tables (2,668 selective roots), separating line-wide memory from vertical eye-glance, and proving shared A↔B contextual grammar.</text>'
+    )
+
+    # Panel A (Top-Left): exp32 Root-Suffix Paradigm Selectivity U & Final Root Count
+    lines.append('  <rect x="24" y="68" width="430" height="205" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Root×Suffix Paradigm Selectivity U (exp32)</text>')
+    rows_a = [
+        ("Celsus Latin", r32["Natural_Celsus_Latin"], "#0f766e"),
+        ("Dante Old Italian", r32["Natural_Dante_Old_Italian"], "#059669"),
+        ("Voynich MS 408 Peeled", r32["Voynich_MS408_Peeled_Core_Stems"], "#dc2626"),
+        ("LineReset Domino FST", r32["Gen_LineReset_Domino_FST"], "#2563eb"),
+        ("Free-Product Table", r32["Synth_FreeProduct_Combinatorial"], "#94a3b8"),
+    ]
+    ax0 = 176.0
+    for idx, (lbl, d, col) in enumerate(rows_a):
+        yc = 118 + idx * 29
+        u_val = d["normalized_paradigm_selectivity_U"]
+        bw = max(u_val * 170.0, 2.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        txt = f"U={u_val:.3f} ({d['n_final_unique_roots']} roots, fill {d['top40x12_fill_density_pct']:.0f}%)"
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.9px">{escape(txt)}</text>')
+
+    # Panel B (Bottom-Left): exp33 Vertical Directly-Above vs. Distant Diagonal Priming
+    lines.append('  <rect x="24" y="283" width="430" height="175" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="305" class="subtitle">B. Vertical (&quot;Directly Above&quot;) vs. Distant Priming (exp33)</text>')
+    lines.append('  <text x="40" y="322" class="axis" style="font-size:9.3px">Interior tokens only (2,880 adjacent line pairs; zero boundary confounding)</text>')
+    rows_b = [
+        ("Exact Repeat", r33["exact_repeat"], 348),
+        ("Lev-1 Variant (d=1)", r33["levenshtein_1_variant_d1"], 384),
+        ("Shared 4-Char Stem", r33["shared_4char_stem"], 420),
+    ]
+    bx0 = 158.0
+    for lbl, d, yc in rows_b:
+        v_pct = d["vertically_aligned_dx_le_012_pct"]
+        n_pct = d["within_line_horiz_shuf_null_pct"]
+        bw_v = v_pct * 38.0
+        bw_n = n_pct * 38.0
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 2}" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 9}" width="{bw_v:.1f}" height="8.5" rx="2" fill="#1d4ed8"/>')
+        lines.append(f'  <text x="{bx0 + bw_v + 5:.1f}" y="{yc - 1}" class="val" style="font-size:8.9px">Vert {v_pct:.2f}% (z={d["z_score"]:+.2f}, p={d["perm_p_vertical_gt_null"]:.3f})</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc + 1}" width="{bw_n:.1f}" height="7.5" rx="2" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{bx0 + bw_n + 5:.1f}" y="{yc + 9}" class="axis" style="font-size:8.6px">Horiz Null {n_pct:.2f}%</text>')
+
+    # Panel C (Right): exp34 Currier A <-> B Shared Contextual Grammar & Translation Equivalents
+    lines.append('  <rect x="466" y="68" width="430" height="390" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Unsupervised Currier A ↔ B Context Alignment (exp34)</text>')
+    s34 = r34["34A_shared_vocab_contextual_invariance"]
+    lines.append('  <text x="482" y="112" class="badge" style="fill:#334155">1. Shared-Vocab Self-Alignment (100 words, ZERO spelling!):</text>')
+    cx0 = 612.0
+    bw_obs = s34["obs_self_context_cosine"] * 420.0
+    lines.append(f'  <text x="{cx0 - 8:.1f}" y="136" text-anchor="end" class="axis">Observed Self-Cosine</text>')
+    lines.append(f'  <rect x="{cx0:.1f}" y="126" width="{bw_obs:.1f}" height="12" rx="2.5" fill="#059669"/>')
+    lines.append(f'  <text x="{cx0 + bw_obs + 5:.1f}" y="136" class="val" style="font-size:9.3px">{s34["obs_self_context_cosine"]:.3f} (z={s34["z_score"]:+.1f})</text>')
+    lines.append(f'  <text x="{cx0 - 8:.1f}" y="158" text-anchor="end" class="axis">Permuted Null</text>')
+    lines.append(f'  <rect x="{cx0:.1f}" y="148" width="5" height="12" rx="2" fill="#94a3b8"/>')
+    lines.append(f'  <text x="{cx0 + 10:.1f}" y="158" class="axis" style="font-size:9.3px">{s34["perm_null_cosine"]:.4f} (p=0.0005)</text>')
+    lines.append(f'  <text x="482" y="182" class="axis" style="font-size:9.5px">Blind Self-Retrieval: Top-1 = {s34["top1_self_retrieval_pct"]:.0f}% (18x chance) | Top-5 = {s34["top5_self_retrieval_pct"]:.0f}% | MRR = {s34["mean_reciprocal_rank"]:.3f}</text>')
+
+    lines.append('  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="218" class="badge" style="fill:#334155">2. Top Cross-Dialect Mutual Nearest-Neighbor Equivalents (34B):</text>')
+    mnns = r34["34B_dialect_specific_contextual_alignment"]["top_mutual_nearest_neighbors"][:8]
+    for idx, mp in enumerate(mnns):
+        yc = 242 + idx * 24
+        pair_lbl = f"{mp['currier_A_word']} (A) ↔ {mp['currier_B_word']} (B)"
+        bw = mp["context_cosine"] * 175.0
+        lines.append(f'  <text x="646" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.6px;fill:#1e293b;font-weight:500">{escape(pair_lbl)}</text>')
+        lines.append(f'  <rect x="654" y="{yc - 5.5}" width="{bw:.1f}" height="11" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{654 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:9.1px">cos={mp["context_cosine"]:.2f}</text>')
+
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:9.2px">A-dominant -chy/-ty words map onto B-dominant -edy/-eey words in identical slots.</text>')
+    lines.append(
+        '  <text x="28" y="479" class="note">Takeaway: MS 408 keeps 2,668 selective roots (not a free table), combines line-wide memory with subtle vertical glancing, and shares one contextual grammar across A &amp; B.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -1124,6 +1213,9 @@ def generate_figures() -> list[Path]:
     r29 = json.loads((RESULTS_DIR / "exp29_self_citation_vs_topology.json").read_text(encoding="utf-8"))
     r30 = json.loads((RESULTS_DIR / "exp30_scribal_ergonomics.json").read_text(encoding="utf-8"))
     r31 = json.loads((RESULTS_DIR / "exp31_workshop_and_ab_boundary.json").read_text(encoding="utf-8"))
+    r32 = json.loads((RESULTS_DIR / "exp32_root_suffix_paradigms.json").read_text(encoding="utf-8"))
+    r33 = json.loads((RESULTS_DIR / "exp33_vertical_visual_priming.json").read_text(encoding="utf-8"))
+    r34 = json.loads((RESULTS_DIR / "exp34_currier_ab_alignment.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -1134,6 +1226,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig6_exp23_26_canonical_and_bridges.svg", build_fig6_exp23_26(r23, r24, r25, r26)),
         (FIGURES_DIR / "fig7_exp27_28_scribes_and_topology.svg", build_fig7_exp27_28(r22, r27, r28)),
         (FIGURES_DIR / "fig8_exp29_31_ergonomics_and_workshop.svg", build_fig8_exp29_31(r29, r30, r31)),
+        (FIGURES_DIR / "fig9_exp32_34_roots_vertical_and_ab.svg", build_fig9_exp32_34(r32, r33, r34)),
     ]
     written = []
     for path, content in outputs:

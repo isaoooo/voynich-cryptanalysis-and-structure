@@ -1,0 +1,29 @@
+{
+  "n_adjacent_interior_line_pairs": 2880,
+  "n_vertical_word_pairs_dx_le_012": 44745,
+  "n_distant_word_pairs_dx_ge_035": 54564,
+  "exact_repeat": {
+    "vertically_aligned_dx_le_012_pct": 1.1197,
+    "horizontally_distant_dx_ge_035_pct": 1.0373,
+    "within_line_horiz_shuf_null_pct": 1.0836,
+    "vertical_excess_over_null_pct": 0.0361,
+    "z_score": 0.96,
+    "perm_p_vertical_gt_null": 0.18382
+  },
+  "levenshtein_1_variant_d1": {
+    "vertically_aligned_dx_le_012_pct": 2.731,
+    "horizontally_distant_dx_ge_035_pct": 2.5896,
+    "within_line_horiz_shuf_null_pct": 2.603,
+    "vertical_excess_over_null_pct": 0.1281,
+    "z_score": 2.12,
+    "perm_p_vertical_gt_null": 0.01399
+  },
+  "shared_4char_stem": {
+    "vertically_aligned_dx_le_012_pct": 4.1167,
+    "horizontally_distant_dx_ge_035_pct": 3.7882,
+    "within_line_horiz_shuf_null_pct": 4.0103,
+    "vertical_excess_over_null_pct": 0.1064,
+    "z_score": 1.57,
+    "perm_p_vertical_gt_null": 0.06194
+  }
+}
