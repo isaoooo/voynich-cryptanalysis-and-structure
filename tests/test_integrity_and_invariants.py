@@ -58,6 +58,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             ("src/exp43_de_novo_14gate_and_arrow_resolution.py", "synthesize_denovo_15c_workshop_codex"),
             ("src/exp46_calibrated_denovo_and_14d_distance.py", "synthesize_calibrated_denovo_15c_workshop_codex"),
             ("src/exp54_compact_17gate_adversarial_rematch.py", "synthesize_compact_denovo_15c_workshop_codex"),
+            ("src/exp63_gate18_m_truncation_and_split_codex_auroc.py", "synthesize_gate18_denovo_15c_workshop_codex"),
         ):
             src_dn = (ROOT / src_rel).read_text(encoding="utf-8")
             tree_dn = ast.parse(src_dn)
@@ -177,7 +178,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 60):
+        for i in range(1, 64):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -227,6 +228,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig14_exp50_53_relational_critic_doubt_and_rosettes.svg",
             "figures/fig15_exp54_57_compact_17gate_lzma_labels_and_oos.svg",
             "figures/fig16_exp58_59_multimodal_pixels_and_pigments.svg",
+            "figures/fig17_exp60_63_ink_pharma_controls_and_gate18.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -235,12 +237,23 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             root_el = ET.fromstring(svg_path.read_text(encoding="utf-8"))
             vb = root_el.attrib.get("viewBox", "0 0 920 500").split()
             svg_w = float(vb[2])
+            has_two_col_gutter = any(
+                el.tag.split("}")[-1] == "rect" and el.attrib.get("x") == "24" and el.attrib.get("width") in ("424", "430")
+                for el in root_el.iter()
+            )
             for el in root_el.iter():
                 tag = el.tag.split("}")[-1]
                 if tag == "rect" and "x" in el.attrib and "width" in el.attrib:
                     rx = float(el.attrib["x"])
                     rw = float(el.attrib["width"])
                     self.assertLessEqual(rx + rw, svg_w + 0.5, f"SVG rect horizontal overflow in {rel_svg}: x={rx}, w={rw}")
+                    if has_two_col_gutter and 100.0 <= rx <= 320.0 and rel_svg in (
+                        "figures/fig14_exp50_53_relational_critic_doubt_and_rosettes.svg",
+                        "figures/fig15_exp54_57_compact_17gate_lzma_labels_and_oos.svg",
+                        "figures/fig16_exp58_59_multimodal_pixels_and_pigments.svg",
+                        "figures/fig17_exp60_63_ink_pharma_controls_and_gate18.svg",
+                    ):
+                        self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
                     tx = float(el.attrib["x"])
                     self.assertLessEqual(tx, svg_w - 8.0, f"SVG text x overflow in {rel_svg}: x={tx}")
@@ -474,7 +487,50 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r59["59B_stratified_botanical_trait_x_stem_fdr_scan"]["n_surviving_dialect_scribe_stratified_bh_fdr_005"], 0)
 
         vis_db = json.loads((ROOT / "data/ms408_folio_visual_descriptors.json").read_text(encoding="utf-8"))
-        self.assertGreaterEqual(vis_db["n_extracted_folios"], 130)
+        self.assertGreaterEqual(vis_db["n_extracted_folios"], 135)
+        self.assertIn("ink_shape_names_24d", vis_db)
+
+        r60 = json.loads((ROOT / "results/exp60_ink_silhouette_and_contrast.json").read_text(encoding="utf-8"))
+        self.assertGreater(
+            r60["60A_paint_stripped_ink_shape_mantel"]["Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified"]["perm_p_one_sided_pos"],
+            0.10,
+        )
+        self.assertGreater(
+            r60["60B_physical_text_ink_weber_contrast_and_gutter_audit"]["vertical_bottom_minus_top_weber_pct"]["wilcoxon_p_two_sided"],
+            0.10,
+        )
+
+        r61 = json.loads((ROOT / "results/exp61_pharma_labels_and_scans.json").read_text(encoding="utf-8"))
+        self.assertGreater(r61["61A_pharma_label_to_prose_cooccurrence"]["same_vs_cross_folio_perm_p"], 0.10)
+        self.assertGreater(r61["61C_lofo_cross_folio_lc_vs_lf_role_classifier"]["lofo_out_of_sample_auroc"], 0.60)
+        self.assertLess(r61["61C_lofo_cross_folio_lc_vs_lf_role_classifier"]["perm_p_auroc"], 0.01)
+
+        r62 = json.loads((ROOT / "results/exp62_formulaic_controls_and_quire_cv.json").read_text(encoding="utf-8"))
+        c62 = r62["62A_historical_medieval_genre_and_abjad_controls_17gate"]
+        self.assertLessEqual(c62["Control_Medieval_1Line_Latin_Pharmacopoeia"]["n_gates_passed_17"], 13)
+        self.assertGreater(c62["Control_Medieval_1Line_Latin_Pharmacopoeia"]["metrics"]["C1_char_h2_bits"], 2.70)
+        self.assertEqual(
+            r62["62B_strict_leave_one_quire_out_group_cv"]["n_quires_improved_out_of_total"],
+            r62["62B_strict_leave_one_quire_out_group_cv"]["n_quires_held_out"],
+        )
+        self.assertLess(r62["62B_strict_leave_one_quire_out_group_cv"]["quire_level_wilcoxon_p_M4_over_M0"], 1e-3)
+
+        r63 = json.loads((ROOT / "results/exp63_gate18_and_split_codex_auroc.json").read_text(encoding="utf-8"))
+        self.assertEqual(r63["63A_eighteen_gate_showdown"]["Voynich_MS408_Real"]["n_gates_passed_18"], 18)
+        self.assertEqual(r63["63A_eighteen_gate_showdown"]["Voynich_MS408_Blind_HeldOut_EvenQuires"]["n_gates_passed_18"], 18)
+        self.assertEqual(r63["63A_eighteen_gate_showdown"]["Gen_DeNovo_Gate18_15c_Workshop"]["n_gates_passed_18"], 18)
+        self.assertEqual(
+            r63["63A_eighteen_gate_showdown"]["Cipher_Gate18_Lossless_15c_Ledger"]["scorecard_18gate"]["n_gates_passed_18"],
+            18,
+        )
+        self.assertEqual(
+            r63["63A_eighteen_gate_showdown"]["Cipher_Gate18_Lossless_15c_Ledger"]["lossless_decodability_verification"]["keyed_exact_token_recovery_pct"],
+            100.0,
+        )
+
+        prior_md = ROOT / "PRIOR_ART_AND_NOVELTY.md"
+        self.assertTrue(prior_md.is_file())
+        self.assertIn("PRIOR_ART_AND_NOVELTY.md", readme)
 
         summary_md = ROOT / "SUMMARY.md"
         self.assertTrue(summary_md.is_file())
@@ -485,6 +541,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         btxt = bench_md.read_text(encoding="utf-8")
         self.assertIn("14 / 14", btxt)
         self.assertIn("17 / 17", btxt)
+        self.assertIn("18 / 18", btxt)
         self.assertIn("Dist_14D", btxt)
         self.assertIn("Maha_14D", btxt)
         self.assertIn("`1.22`", btxt)

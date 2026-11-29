@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v2.6.0)
-Executes all fifty-three verification experiments + FDR/SHA-256 audit + 14-gate/14D `BENCHMARK.md` from scratch
+Master Reproducibility Runner (v3.1.0)
+Executes all sixty-three verification experiments + FDR/SHA-256 audit + 17/18-gate `BENCHMARK.md` from scratch
 using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~13–18 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~3–5 min): runs core + v2.4–v2.6 experiments, FDR audit & figures from scratch
+    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~16–22 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~3–5 min): runs core + exp42–exp63, FDR audit & figures from scratch
 """
 import argparse
 import json
@@ -66,7 +66,7 @@ from exp47_comma_fusion_resegmentation_and_transcribers import run_exp47
 from exp48_short_lines_cutouts_and_illustration_slots import run_exp48
 from exp49_lossless_slot_cipher_14gate_sufficiency import run_exp49
 from exp50_relational_slot_coupling_tiebreaker import run_exp50
-from exp51_adversarial_gate15_critic_and_bootstrap_dist import run_exp51, sync_benchmark_v26
+from exp51_adversarial_gate15_critic_and_bootstrap_dist import run_exp51, sync_benchmark_v31
 from exp52_paleographic_glyph_doubt_and_confusion_map import run_exp52
 from exp53_rosettes_foldout_structural_diagnosis import run_exp53
 from exp54_compact_17gate_adversarial_rematch import run_exp54
@@ -75,6 +75,10 @@ from exp56_zodiac_nymphs_and_pharma_jar_labels import run_exp56
 from exp57_heldout_folio_joint_prediction import run_exp57
 from exp58_multimodal_herbal_visual_mantel import run_exp58
 from exp59_multimodal_pigment_root_and_balneo_grounding import run_exp59
+from exp60_ink_only_silhouette_and_optical_contrast import run_exp60
+from exp61_pharma_jar_plant_cooccurrence_and_scans import run_exp61
+from exp62_medieval_formulaic_abjad_controls_and_quire_cv import run_exp62
+from exp63_gate18_m_truncation_and_split_codex_auroc import run_exp63
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -100,7 +104,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v3.0.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v3.1.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -159,6 +163,10 @@ def main():
     r57 = run_exp57()
     r58 = run_exp58()
     r59 = run_exp59()
+    r60 = run_exp60()
+    r61 = run_exp61()
+    r62 = _cached("exp62_formulaic_controls_and_quire_cv.json") if args.ci_fast else run_exp62()
+    r63 = _cached("exp63_gate18_and_split_codex_auroc.json") if args.ci_fast else run_exp63()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -170,10 +178,10 @@ def main():
         r24 = run_exp24()
 
     fdr_audit = run_fdr_and_integrity_audit()
-    sync_benchmark_v26()
+    sync_benchmark_v31()
 
     manifest = {
-        "version": "3.0.0",
+        "version": "3.1.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -281,6 +289,14 @@ def main():
             "exp57_oos_m4_over_m0_gain_bpw": r57["57B_heldout_folio_generative_word_stack"]["total_oos_gain_M4_over_M0_bits_per_word"],
             "exp58_herbal_cross_quire_mantel_p": r58["58A_visual_to_lexical_mantel_hierarchy"]["16D_botanical_pigment_vector"]["Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified"]["perm_p_one_sided_pos"],
             "exp59_herbal_stratified_fdr_survivors": r59["59B_stratified_botanical_trait_x_stem_fdr_scan"]["n_surviving_dialect_scribe_stratified_bh_fdr_005"],
+            "exp60_ink_shape_cross_quire_mantel_p": r60["60A_paint_stripped_ink_shape_mantel"]["Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified"]["perm_p_one_sided_pos"],
+            "exp60_weber_right_minus_mid_p": r60["60B_physical_text_ink_weber_contrast_and_gutter_audit"]["horizontal_right_Lm1_minus_mid_weber_pct"]["wilcoxon_p_two_sided"],
+            "exp61_pharma_lofo_role_auroc": r61["61C_lofo_cross_folio_lc_vs_lf_role_classifier"]["lofo_out_of_sample_auroc"],
+            "exp62_latin_1line_pharma_gates_of_17": r62["62A_historical_medieval_genre_and_abjad_controls_17gate"]["Control_Medieval_1Line_Latin_Pharmacopoeia"]["n_gates_passed_17"],
+            "exp62_loqo_quire_wilcoxon_p": r62["62B_strict_leave_one_quire_out_group_cv"]["quire_level_wilcoxon_p_M4_over_M0"],
+            "exp63_gate18_denovo_gates_of_18": r63["63A_eighteen_gate_showdown"]["Gen_DeNovo_Gate18_15c_Workshop"]["n_gates_passed_18"],
+            "exp63_gate18_ledger_gates_of_18": r63["63A_eighteen_gate_showdown"]["Cipher_Gate18_Lossless_15c_Ledger"]["scorecard_18gate"]["n_gates_passed_18"],
+            "exp63_gate18_ledger_keyed_acc_pct": r63["63A_eighteen_gate_showdown"]["Cipher_Gate18_Lossless_15c_Ledger"]["lossless_decodability_verification"]["keyed_exact_token_recovery_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

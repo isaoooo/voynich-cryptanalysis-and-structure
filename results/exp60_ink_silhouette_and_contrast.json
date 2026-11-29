@@ -1,0 +1,117 @@
+{
+  "60A_paint_stripped_ink_shape_mantel": {
+    "n_herbal_folios": 112,
+    "n_pairs_total": 6216,
+    "Regime0_Naive_Uncontrolled": {
+      "n_pairs": 6216,
+      "mantel_r": 0.04386,
+      "null_mean_r": -0.00024,
+      "z_score": 3.46,
+      "perm_p_one_sided_pos": 0.0044
+    },
+    "Regime1_Dialect_And_Scribe_Stratified": {
+      "n_pairs": 6216,
+      "mantel_r": 0.04386,
+      "null_mean_r": 0.03318,
+      "z_score": 1.13,
+      "perm_p_one_sided_pos": 0.13395
+    },
+    "Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified": {
+      "n_pairs": 3380,
+      "mantel_r": 0.01669,
+      "null_mean_r": 0.01524,
+      "z_score": 0.1,
+      "perm_p_one_sided_pos": 0.45342
+    },
+    "top20_pure_shape_twins": {
+      "top20_rare_stem_jaccard_pct": 3.967,
+      "background_same_ds_jaccard_pct": 4.49,
+      "perm_p_twins_gt_background": 0.71851,
+      "top6_shape_pairs": [
+        {
+          "pair": "f36r<->f9r",
+          "shape_cos": 0.8999,
+          "rare_stem_jaccard_pct": 8.57
+        },
+        {
+          "pair": "f26v<->f39v",
+          "shape_cos": 0.8988,
+          "rare_stem_jaccard_pct": 11.54
+        },
+        {
+          "pair": "f10r<->f13r",
+          "shape_cos": 0.8751,
+          "rare_stem_jaccard_pct": 5.13
+        },
+        {
+          "pair": "f11r<->f3r",
+          "shape_cos": 0.8348,
+          "rare_stem_jaccard_pct": 6.25
+        },
+        {
+          "pair": "f22v<->f24v",
+          "shape_cos": 0.8271,
+          "rare_stem_jaccard_pct": 0.0
+        },
+        {
+          "pair": "f36v<->f87v",
+          "shape_cos": 0.8205,
+          "rare_stem_jaccard_pct": 2.04
+        }
+      ]
+    }
+  },
+  "60B_physical_text_ink_weber_contrast_and_gutter_audit": {
+    "n_folios_with_ge4_clean_prose_bands": 123,
+    "zone_mean_weber_contrast_pct": {
+      "left_L1_pct": 18.492,
+      "interior_mid_pct": 19.891,
+      "right_Lm1_pct": 20.21
+    },
+    "horizontal_right_Lm1_minus_mid_weber_pct": {
+      "all_folios_mean": 0.3183,
+      "recto_fore_edge_mean": -1.7947,
+      "verso_gutter_mean": 1.972,
+      "wilcoxon_p_two_sided": 0.338766320106034
+    },
+    "vertical_bottom_minus_top_weber_pct": {
+      "all_folios_mean": -0.108,
+      "scribe1_mean": 0.1847,
+      "scribe2_mean": -0.8419,
+      "wilcoxon_p_two_sided": 0.867696057267741
+    },
+    "recto_vs_verso_L1_transcriber_doubt_symmetry": {
+      "recto_fore_edge_right": {
+        "interior_doubt_pct": 1.543,
+        "line_final_L1_doubt_pct": 3.466,
+        "spike_ratio": 2.246,
+        "odds_ratio": 2.291,
+        "fisher_p": 2.4692781093958654e-07,
+        "counts_L1": [
+          62,
+          1789
+        ],
+        "counts_interior": [
+          181,
+          11731
+        ]
+      },
+      "verso_binding_gutter_right": {
+        "interior_doubt_pct": 1.565,
+        "line_final_L1_doubt_pct": 3.465,
+        "spike_ratio": 2.214,
+        "odds_ratio": 2.258,
+        "fisher_p": 1.1253945664780536e-06,
+        "counts_L1": [
+          56,
+          1616
+        ],
+        "counts_interior": [
+          161,
+          10287
+        ]
+      },
+      "fisher_p_recto_vs_verso_L1_rate": 1.0
+    }
+  }
+}

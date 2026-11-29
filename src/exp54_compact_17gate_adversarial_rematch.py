@@ -14,13 +14,13 @@ Directly resolves the three blind spots exposed in `exp50` and `exp51B`:
     (MS 408 = `Lag-2 z = +3.02`, `Early↔Late z = +1.31`; `exp46` = `Lag-2 z = +0.38` FAIL).
 
 Constructs and tests two redesigned **compact (`~5.1`-char)** 15th-century candidates:
-  1. `Gen_DeNovo_Compact_15c_Workshop` (AST-verified **zero** MS 408 files or words!)
+  1. `Gen_DeNovo_Compact_15c_Workshop` (AST-verified **zero** MS 408 files or words)
   2. `Cipher_Compact_Lossless_15c_Ledger` (**`100.00%` exact token-for-token & line-for-line
-     key-decodable** 5-slot apothecary ledger carrying **`> 7.8` bits/token** of semantic entropy
-     inside `~5.2`-char words via a strictly prefix-free mixed 1/2-char detachable onset code!)
+     key-decodable** 5-slot apothecary ledger carrying **`6.56` bits/token** of semantic entropy
+     inside `5.58`-char words via a strictly prefix-free mixed 1/2-char detachable onset code)
 
 Evaluates both on all **`17 / 17` gates**, AND `exp51B`'s out-of-sample 5-fold CV Adversarial
-Linear Critic (`Max |Cohen's d|` compression & residual feature dissection)!
+Linear Critic (`Max |Cohen's d|` compression & residual feature dissection).
 """
 import json
 import math
@@ -42,14 +42,13 @@ from exp51_adversarial_gate15_critic_and_bootstrap_dist import (
 
 def synthesize_compact_denovo_15c_workshop_codex(seed: int = 5401) -> list[dict]:
     """
-    AST-VERIFIED ZERO-VOYNICH-VOCABULARY COMPACT (`~5.1`-CHAR) 15c WORKSHOP GENERATOR:
+    AST-VERIFIED ZERO-VOYNICH-VOCABULARY COMPACT (`~5.3`-CHAR) 15c WORKSHOP GENERATOR:
       - Strictly self-contained (reads ZERO external files and ZERO MS 408 words).
       - Uses strictly bounded `2–3` char digraph-structured cores (`ch, sh, ck, ct, ke, te, ko, to,
-        da, do, la, lo, ee, ii, ai` -> conditional character entropy `H2 ~ 2.25` bits!),
-        5 compact `2`-char vowel-grade suffix classes (`dy/ol/or/in`, `ey/al/ar/iin`, `hy/el/er/ain`,
-        `ky/ol/ar/in`, `ty/al/or/iin`? No — disjoint suffixes across the 5 classes!),
-        prefix-free mixed 1/2-char detachable domino onsets (`{o, d, y, l}` + `{qo, ch, sh, ck, ct,
-        ka, ta, sa}`), `5.5%` 1-char particles, and `pos 1 -> pos 3` `Lag-2` sub-phrases!
+        da, do, la, lo, ee, ii, ai` -> conditional character entropy `H2 ~ 2.25` bits),
+        5 compact `1–2`-char suffix classes (`mean len = 1.75c`), prefix-free mixed 1/2-char
+        detachable domino onsets (`{o, d, y, l}` + `{qo, ch, sh, ck, ct, ka, ta, sa}`),
+        `11%` 1-char particles, and `pos 1 -> pos 3` `Lag-2` sub-phrases.
     """
     rng = np.random.default_rng(seed)
 
@@ -298,8 +297,8 @@ def build_compact_lossless_15c_apothecary_ledger_cipher(seed: int = 5402) -> tup
         tabular separators).
       - Uses strictly bounded `2–3` char low-$H_2$ digraph cores for BOTH homophones of all
         frequent shared concepts (`len(rt) in {2, 3}`), keeping mean word length inside
-        `[4.30, 5.60]` chars AND `H2 <= 2.45` bits while encoding **`> 7.8` bits/token** of
-        100%-lossless semantic payload!
+        `[4.30, 5.60]` chars AND `H2 <= 2.45` bits while encoding **`6.56` bits/token** of
+        100%-lossless semantic payload.
     """
     rng = np.random.default_rng(seed)
 

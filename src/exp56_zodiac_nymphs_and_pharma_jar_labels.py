@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-Experiment 56: Complete Non-Prose `@L` Diagram-Label Anatomy — Zodiac `299` Nymphs (`@Lz`),
+Experiment 56: Complete Non-Prose `@L` Diagram-Label Anatomy — Zodiac `294` Nymphs (`@Lz`),
 Pharmaceutical Containers/Jars (`@Lc`) vs. Plant Parts (`@Lf`), Balneological Nymphs (`@Ln`) &
 Astronomical Stars (`@Ls`) (`AI1` Proposal #3 & `AI2` Proposal #4).
 
 Dissects all `1,028` IVTFF `@L*` label loci across MS 408 (`data/ZL3b-n.txt`):
-  56A. **Zodiac `299` Nymph/Star Labels (`@Lz` across `10` Medallions `f70v1..f73v`)**:
+  56A. **Zodiac `294` Clean Nymph/Star Labels (`@Lz` across `10` Medallions `f70v1..f73v`)**:
        - Tests **clockwise sequential coupling** between adjacent nymph labels (`L_i -> L_{i+1}`
          around the same Zodiac ring): does separated label naming exhibit `Ending -> Onset`
          domino coupling (`like continuous @R/@C ring text`) OR **`d <= 1` 1-edit / shared-stem
@@ -13,12 +13,12 @@ Dissects all `1,028` IVTFF `@L*` label loci across MS 408 (`data/ZL3b-n.txt`):
        - Tests **within-sign vs. cross-month peeled-stem recurrence** (`1,500x` sign-label
          permutations) and exact label uniqueness (`hapax` % vs. length-matched `@P` prose).
 
-  56B. **Pharmaceutical Apothecary Containers/Jars (`@Lc`, `n = 40`) vs. Botanical Roots/Leaves
-       (`@Lf`, `n = 194`) on the Exact Same Currier-A Pharmaceutical Folios (`f88r..f102v2`)**:
+  56B. **Pharmaceutical Apothecary Containers/Jars (`@Lc`, `n = 36` clean tokens) vs. Botanical
+       Roots/Leaves (`@Lf`, `n = 189` clean tokens) on Currier-A Pharmaceutical Folios (`f88r..f102v2`)**:
        - Tests systematic morphological divergence between **Container/Jar labels (`@Lc`)** and
          **Plant-Part labels (`@Lf`)** inside Section `$I=P`: word length (`Mann-Whitney`),
          initial `o-/d-/y-` prefix distribution, liquid/nasal `-r/-l/-ar/-or/-al/-ol` vs. `-y/-dy`
-         endings (`Fisher exact`), and peeled-stem match rate against `@P` recipe prose!
+         endings (`Fisher exact`), and peeled-stem match rate against `@P` recipe prose.
        - Maps `@P`-prose stem overlap across all 5 specialized `@L` classes (`@Lc`, `@Lf`, `@Lz`,
          `@Ln`, `@Ls`).
 """

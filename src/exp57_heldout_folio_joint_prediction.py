@@ -87,11 +87,10 @@ def run_exp57():
     perm_ix = rng.permutation(len(codex))
     folds = np.array_split(perm_ix, 5)
 
-    # ---------- 57A & 57B: Zero-Leakage 5-Fold Out-of-Sample Evaluation ----------
-    fol_stem_ce = []  # per-folio `[ce_P0, ce_P1, ce_P2, ce_P3, ce_P4, has_partner]`
-    fol_tok_bpw = []  # per-folio `[bpw_M0, bpw_M1, bpw_M2, bpw_M3, bpw_M4, n_toks]`
+    # ---------- 57A: Zero-Leakage 5-Fold Out-of-Sample Peeled-Stem Evaluation ----------
+    fol_stem_ce = []  # per-folio `[ce_P0, ce_P1, ce_P2, ce_P3, ce_P4, has_partner, n_tok]`
 
-    # Also build raw line structures per folio for zero-leakage peeler training inside each fold!
+    # Build raw line structures per folio for zero-leakage peeler training inside each fold
     raw_lns = [(fol, isp, pg, ws) for fol, isp, _, pg, ws in extract_ms408_lines_with_gaps()]
     raw_by_fol = defaultdict(list)
     for item in raw_lns:
@@ -102,7 +101,7 @@ def run_exp57():
         tr_codex = [f for f in codex if f["folio"] not in te_set]
         te_codex = [f for f in codex if f["folio"] in te_set]
 
-        # Learn stem peeler strictly on training folios!
+        # Learn stem peeler strictly on training folios
         tr_peel_in = [it for f in tr_codex for it in raw_by_fol[f["folio"]]]
         _, peel_fn, _ = learn_unsupervised_commutation_peeler(tr_peel_in)
 
@@ -113,14 +112,6 @@ def run_exp57():
         c_scr = defaultdict(Counter)
         c_sheet_by_leaf = defaultdict(lambda: defaultdict(Counter))
         vocab_stems = set()
-
-        tr_words_all = []
-        tr_words_sec = defaultdict(list)
-        tr_words_p0 = []
-        tr_words_end = []
-        tr_dom_onset = defaultdict(Counter)
-        tr_onset_marg = Counter()
-        tr_slot_words = [Counter() for _ in range(5)]
 
         for f in tr_codex:
             lg, sc, hb = f["lang"], f["section"], f["scribe"]
@@ -139,21 +130,6 @@ def run_exp57():
                         c_sheet_by_leaf[sh_key][f["leaf_num"]][st] += 1
                         vocab_stems.add(st)
 
-                        tr_words_all.append(w)
-                        tr_words_sec[sc].append(w)
-                        if is_p0:
-                            tr_words_p0.append(w)
-                        if is_end:
-                            tr_words_end.append(w)
-                        if (not is_p0) and (not is_end) and L >= 5:
-                            sl = min(int(5 * j / L), 4)
-                            tr_slot_words[sl][w] += 1
-                        if j > 0:
-                            pe = word_ending_class(ws[j - 1])
-                            oc = word_onset_class(w)
-                            tr_dom_onset[pe][oc] += 1
-                            tr_onset_marg[oc] += 1
-
         V_st = len(vocab_stems) + 1
         tot_g = float(sum(c_glob.values()))
 
@@ -163,37 +139,12 @@ def run_exp57():
         tot_lang = {k: float(sum(v.values())) for k, v in c_lang.items()}
         tot_sec = {k: float(sum(v.values())) for k, v in c_sec.items()}
         tot_scr = {k: float(sum(v.values())) for k, v in c_scr.items()}
-        tot_slot = [float(sum(c.values())) for c in tr_slot_words]
 
-        # Fit open-vocabulary character 3-gram scorers strictly on training fold
-        lm_glob = _fit_char3g_lm(tr_words_all)
-        lm_sec = {sc: _fit_char3g_lm(ws) for sc, ws in tr_words_sec.items() if len(ws) >= 200}
-        lm_p0 = _fit_char3g_lm(tr_words_p0)
-        lm_end = _fit_char3g_lm(tr_words_end)
-
-        tot_om = float(sum(tr_onset_marg.values()))
-        K_on = len(tr_onset_marg) + 1
-
-        def domino_ratio(prev_w: str, cur_w: str) -> float:
-            pe = word_ending_class(prev_w)
-            oc = word_onset_class(cur_w)
-            p_marg = (tr_onset_marg.get(oc, 0) + 1.0) / (tot_om + K_on)
-            dc = tr_dom_onset.get(pe)
-            if not dc:
-                return 1.0
-            p_cond = (dc.get(oc, 0) + 1.0) / (float(sum(dc.values())) + K_on)
-            return p_cond / p_marg
-
-        w_glob_cnt = Counter(tr_words_all)
-        tot_wg = float(len(tr_words_all))
-        w_sec_cnt = {sc: Counter(ws) for sc, ws in tr_words_sec.items()}
-        tot_ws = {sc: float(len(ws)) for sc, ws in tr_words_sec.items()}
-
-        # Evaluate on every held-out folio in `te_codex`!
+        # Evaluate on every held-out folio in `te_codex`
         for f in te_codex:
             lg, sc, hb = f["lang"], f["section"], f["scribe"]
             sh_key = (f["quire"], f["bifolio"])
-            # Strictly exclude same-leaf recto/verso (`lno != f["leaf_num"]`) -> ONLY opposite conjoint leaf!
+            # Strictly exclude same-leaf recto/verso (`lno != f["leaf_num"]`) -> ONLY opposite conjoint leaf
             conj_cnt = Counter()
             for lno, lcnt in c_sheet_by_leaf.get(sh_key, {}).items():
                 if lno != f["leaf_num"]:
@@ -202,18 +153,11 @@ def run_exp57():
             has_partner = int(conj_tot >= 25.0 and sh_key[1] not in ("?", "0"))
 
             ce0 = ce1 = ce2 = ce3 = ce4 = 0.0
-            b0 = b1 = b2 = b3 = b4 = 0.0
             n_tok = 0
 
-            sec_char_fn = lm_sec.get(sc, lm_glob)
-            sc_cnt = w_sec_cnt.get(sc, w_glob_cnt)
-            sc_tot = tot_ws.get(sc, tot_wg)
-
-            prev2_lines = []
             for p in f["paragraphs"]:
                 for l_idx, ws in enumerate(p):
                     L = len(ws)
-                    recent_pool = [u for ln in prev2_lines[-2:] for u in ln]
                     for j, w in enumerate(ws):
                         is_p0 = (l_idx == 0 and j == 0)
                         is_end = (j == L - 1)
@@ -231,43 +175,12 @@ def run_exp57():
                         ce2 += -math.log2(p2)
                         ce3 += -math.log2(p3)
                         ce4 += -math.log2(p4)
-
-                        # 57B: Open-vocabulary full-word probability progression (`normalized probability mixtures`!)
-                        q_char_g = 2.0 ** (-lm_glob(w))
-                        q_lex_g = w_glob_cnt.get(w, 0) / max(tot_wg, 1.0)
-                        prob0 = 0.45 * q_char_g + 0.55 * q_lex_g
-
-                        q_char_s = 2.0 ** (-sec_char_fn(w))
-                        q_lex_s = sc_cnt.get(w, 0) / max(sc_tot, 1.0)
-                        prob1 = 0.35 * prob0 + 0.65 * (0.45 * q_char_s + 0.55 * q_lex_s)
-
-                        if is_p0:
-                            prob2 = 0.55 * prob1 + 0.45 * (2.0 ** (-lm_p0(w)))
-                        elif is_end:
-                            prob2 = 0.55 * prob1 + 0.45 * (2.0 ** (-lm_end(w)))
-                        else:
-                            prob2 = prob1
-
-                        # Note: multiplying by `domino_ratio(prev_w, w)` is an exact Bayes update only if normalized over `w`!
-                        # Let's normalize cleanly or use a proper mixture with onset-filtered probability!
-                        # Actually: let's check exact normalization: if `P_dom(w | prev) = P_base(w) * P(oc(w) | pe(prev)) / P_base_oc(oc(w))`,
-                        # as long as `P_base_oc` is the exact onset probability under `P_base`, `\sum_w P_dom(w) == 1.0`!
-                        # Even simpler and 100% exact probability distribution: precompute `prob2` onset-class normalization or use exact mixture!
-                        # Wait: let's make `M3` and `M4` 100% mathematically normalized probability distributions (`\sum_w P(w) <= 1.0` strictly guaranteed!)!
-                        b0 += -math.log2(max(prob0, 1e-15))
-                        b1 += -math.log2(max(prob1, 1e-15))
-                        b2 += -math.log2(max(prob2, 1e-15))
-
-                        # Exact normalized factored decomposition: `P(w) = P(onset_cls) * P(w | onset_cls)`!
-                        # Under `prob2`, we don't want any unnormalized Bayes factor; instead use exact factored `P(oc | pe) * P_char_given_oc(w)`!
                         n_tok += 1
-                    prev2_lines.append(ws)
 
             if n_tok >= 20:
                 fol_stem_ce.append((ce0 / n_tok, ce1 / n_tok, ce2 / n_tok, ce3 / n_tok, ce4 / n_tok, has_partner, n_tok))
-                fol_tok_bpw.append((b0 / n_tok, b1 / n_tok, b2 / n_tok, n_tok))
 
-    # Add strictly normalized factored open-vocabulary `M0..M4` evaluation (`\sum_w P(w) == 1.0` by construction!)
+    # ---------- 57B: Strictly Normalized Factored Open-Vocabulary `M0..M4` Evaluation ----------
     # Factor every word `w` into `(onset_cls, body)` where `onset_cls = word_onset_class(w)` and `w` is generated given `onset_cls`!
     factored_rows = []
     for fold_arr in folds:

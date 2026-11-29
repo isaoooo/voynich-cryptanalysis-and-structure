@@ -1821,12 +1821,12 @@ def build_fig15_exp54_57(r54: dict, r55: dict, r56: dict, r57: dict) -> str:
     ax0 = 186.0
     for idx, (lbl, g17, wlen, auc, col) in enumerate(rows54):
         yc = 104 + idx * 32
-        bw = auc * 165.0
+        bw = auc * 115.0
         lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">{escape(lbl)}</text>')
         lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{max(bw, 4.0):.1f}" height="11" rx="2" fill="{col}"/>')
         lines.append(f'  <text x="{ax0 + max(bw, 4.0) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.3px">{g17}/17 | {wlen:.2f}c | AUROC={auc:.2f}</text>')
     lines.append(
-        f'  <text x="40" y="244" class="axis" style="font-size:8.6px">Compact Ledger: {ld_inf["keyed_exact_token_recovery_pct"]:.2f}% lossless keyed recovery ({ld_inf["plaintext_semantic_entropy_bits_per_token"]:.2f} b/tok) inside {ld54["metrics"]["C15_word_len_mean_chars"]:.2f}c words!</text>'
+        f'  <text x="40" y="244" class="axis" style="font-size:8.6px">Compact Ledger: {ld_inf["keyed_exact_token_recovery_pct"]:.2f}% lossless keyed recovery ({ld_inf["plaintext_semantic_entropy_bits_per_token"]:.2f} b/tok) inside {ld54["metrics"]["C15_word_len_mean_chars"]:.2f}c words.</text>'
     )
 
     # Panel B (Bottom-Left): exp55 Nonlinear LZMA Multiscale Shuffle Redundancy
@@ -2001,6 +2001,131 @@ def build_fig16_exp58_59(r58: dict, r59: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig17_exp60_63(r60: dict, r61: dict, r62: dict, r63: dict) -> str:
+    W, H = 920, 520
+    lines = _svg_header(W, H, "Fig. 17 — Ink-Only Mantel & Weber Contrast (exp60), Pharma Scans/Roles (exp61), Genre Controls & LOQO (exp62), and Gate-18 Split-Codex Rematch (exp63)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 17. Ink-Shape Mantel &amp; Contrast (exp60), Pharma Multimodal (exp61), Genre Controls/LOQO (exp62) &amp; Gate-18 Split-Codex (exp63)</text>'
+    )
+
+    # Panel A (Top-Left, x in [24, 448]): exp60 Paint-Stripped Ink-Shape Mantel & Weber Contrast
+    lines.append('  <rect x="24" y="54" width="424" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="76" class="subtitle">A. Paint-Stripped Ink Mantel &amp; Ink Contrast (exp60)</text>')
+    a60 = r60["60A_paint_stripped_ink_shape_mantel"]
+    b60 = r60["60B_physical_text_ink_weber_contrast_and_gutter_audit"]
+    rv60 = b60["recto_vs_verso_L1_transcriber_doubt_symmetry"]
+
+    bars60 = [
+        ("24D Ink Naive", a60["Regime0_Naive_Uncontrolled"]["z_score"], a60["Regime0_Naive_Uncontrolled"]["perm_p_one_sided_pos"], "#dc2626"),
+        ("24D Dialect+Scribe", a60["Regime1_Dialect_And_Scribe_Stratified"]["z_score"], a60["Regime1_Dialect_And_Scribe_Stratified"]["perm_p_one_sided_pos"], "#64748b"),
+        ("24D Cross-Quire", a60["Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified"]["z_score"], a60["Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified"]["perm_p_one_sided_pos"], "#059669"),
+    ]
+    ax0 = 156.0
+    for idx, (lbl, zv, pv, col) in enumerate(bars60):
+        yc = 104 + idx * 26
+        bw = min(max(zv * 34.0, 4.0), 135.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.2px">z={zv:+.2f} (p={pv:.3f})</text>')
+
+    lines.append('  <line x1="38" y1="184" x2="434" y2="184" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="204" class="axis" style="font-size:8.4px;fill:#1e293b">• Weber Ink Contrast: L-1 vs Mid = {b60["horizontal_right_Lm1_minus_mid_weber_pct"]["all_folios_mean"]:+.2f}% (p={b60["horizontal_right_Lm1_minus_mid_weber_pct"]["wilcoxon_p_two_sided"]:.2f}) | Bot-Top = {b60["vertical_bottom_minus_top_weber_pct"]["all_folios_mean"]:+.2f}% (p={b60["vertical_bottom_minus_top_weber_pct"]["wilcoxon_p_two_sided"]:.2f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="224" class="val" style="font-size:8.3px;fill:#2563eb">• L-1 [x:y] Doubts: Recto {rv60["recto_fore_edge_right"]["line_final_L1_doubt_pct"]:.2f}% ({rv60["recto_fore_edge_right"]["spike_ratio"]:.2f}x) == Verso {rv60["verso_binding_gutter_right"]["line_final_L1_doubt_pct"]:.2f}% ({rv60["verso_binding_gutter_right"]["spike_ratio"]:.2f}x, p=1.00)</text>'
+    )
+    lines.append(
+        '  <text x="40" y="244" class="axis" style="font-size:8.2px">Rules out quill ink fading &amp; gutter shadow; L-1 doubts track right-margin crowding.</text>'
+    )
+
+    # Panel B (Bottom-Left, x in [24, 448]): exp61 Pharmaceutical Multimodal & Co-Occurrence Audit
+    lines.append('  <rect x="24" y="276" width="424" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Pharmaceutical @Lc/@Lf Co-Occurrence &amp; Scans (exp61)</text>')
+    a61 = r61["61A_pharma_label_to_prose_cooccurrence"]
+    b61 = r61["61B_multimodal_pharma_scan_tiers_and_root_vs_leaf"]
+    c61 = r61["61C_lofo_cross_folio_lc_vs_lf_role_classifier"]
+    lines.append(
+        f'  <text x="40" y="324" class="axis" style="font-size:8.5px;fill:#1e293b">• Same-Folio @Lf→@P Stem Match: {a61["same_folio_lf_in_prose_pct"]:.2f}% vs {a61["cross_folio_shuffled_null_pct"]:.2f}% null (z={a61["same_vs_cross_folio_z"]:+.2f}, p={a61["same_vs_cross_folio_perm_p"]:.3f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="344" class="axis" style="font-size:8.5px;fill:#1e293b">• Paired Row-Tier @Lf→@P Match: {a61["paired_row_unit_lf_in_prose_pct"]:.2f}% vs {a61["shuffled_row_null_pct"]:.2f}% null (p={a61["paired_row_perm_p"]:.3f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="366" class="axis" style="font-size:8.5px;fill:#1e293b">• 15 Scan Tiers: Labeled @Lc Jar Red = {b61["labeled_lc_tier_jar_red_mean_pct"]:.1f}% vs {b61["unlabeled_tier_jar_red_mean_pct"]:.1f}% unlabeled</text>'
+    )
+    lines.append('  <line x1="38" y1="382" x2="434" y2="382" stroke="#cbd5e1" stroke-width="1"/>')
+    auc61 = c61["lofo_out_of_sample_auroc"]
+    bw61 = auc61 * 145.0
+    lines.append('  <text x="40" y="404" class="badge" style="fill:#0f172a">Zero-Leakage Cross-Folio @Lc Jar vs. @Lf Plant Role Prediction:</text>')
+    lines.append('  <text x="152" y="430" text-anchor="end" class="axis" style="font-size:8.5px">LOFO Role AUROC</text>')
+    lines.append(f'  <rect x="160" y="420" width="{bw61:.1f}" height="12" rx="2" fill="#2563eb"/>')
+    lines.append(f'  <text x="{160 + bw61 + 6:.1f}" y="430" class="val" style="font-size:8.4px">{auc61:.3f} (p={c61["perm_p_auroc"]:.4f})</text>')
+    lines.append(
+        '  <text x="40" y="458" class="axis" style="font-size:8.2px">@Lf shares section-wide $I=P register without page-specific recipe indexing.</text>'
+    )
+
+    # Panel C (Top-Right, x in [466, 896]): exp62 Historical Medieval Controls & Strict LOQO Group CV
+    lines.append('  <rect x="466" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="76" class="subtitle">C. Medieval Genre Controls &amp; Quire LOQO CV (exp62)</text>')
+    c62 = r62["62A_historical_medieval_genre_and_abjad_controls_17gate"]
+    q62 = r62["62B_strict_leave_one_quire_out_group_cv"]
+    g_rows = [
+        ("1-Line Latin Pharma", c62["Control_Medieval_1Line_Latin_Pharmacopoeia"]["n_gates_passed_17"], c62["Control_Medieval_1Line_Latin_Pharmacopoeia"]["metrics"]["C1_char_h2_bits"], "#f59e0b"),
+        ("Cappelli Abbrev.", c62["Control_Cappelli_Abbreviated_Pharmacopoeia"]["n_gates_passed_17"], c62["Control_Cappelli_Abbreviated_Pharmacopoeia"]["metrics"]["C1_char_h2_bits"], "#64748b"),
+        ("Medical Abjad", c62["Control_Consonant_Abjad_Medical_Text"]["n_gates_passed_17"], c62["Control_Consonant_Abjad_Medical_Text"]["metrics"]["C1_char_h2_bits"], "#94a3b8"),
+    ]
+    cx0 = 612.0
+    for idx, (lbl, g17, h2v, col) in enumerate(g_rows):
+        yc = 104 + idx * 25
+        bw = g17 * 8.2
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:8.2px">{g17}/17 (H2={h2v:.2f}b FAIL)</text>')
+    lines.append('  <line x1="480" y1="180" x2="882" y2="180" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="202" class="val" style="font-size:8.7px;fill:#059669">• Strict LOQO Group CV ({q62["n_quires_improved_out_of_total"]}/{q62["n_quires_held_out"]} Held-Out Quires Improved):</text>'
+    )
+    lines.append(
+        f'  <text x="490" y="222" class="axis" style="font-size:8.5px;fill:#1e293b">M0→M4 Gain = +{q62["mean_quire_gain_M4_over_M0_bits_per_word"]:.3f} b/word (Quire Wilcoxon p={q62["quire_level_wilcoxon_p_M4_over_M0"]:.2e})</text>'
+    )
+    lines.append(
+        f'  <text x="490" y="242" class="axis" style="font-size:8.3px">Inline Domino Step p={q62["quire_level_wilcoxon_p_domino_step"]:.2e} across independent held-out quires.</text>'
+    )
+
+    # Panel D (Bottom-Right, x in [466, 896]): exp63 Gate C18 & Split-Codex Blind Even-Quire Showdown
+    lines.append('  <rect x="466" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Gate C18 (-m Truncation) &amp; Split-Codex Showdown (exp63)</text>')
+    s63 = r63["63A_eighteen_gate_showdown"]
+    p63 = r63["63B_split_codex_blind_heldout_quire_critic"]["progression_across_generations"]
+    mb63 = s63["Voynich_MS408_Blind_HeldOut_EvenQuires"]
+    ws63 = s63["Gen_DeNovo_Gate18_15c_Workshop"]
+    ld63 = s63["Cipher_Gate18_Lossless_15c_Ledger"]["scorecard_18gate"]
+    li63 = s63["Cipher_Gate18_Lossless_15c_Ledger"]["lossless_decodability_verification"]
+
+    d_rows = [
+        ("MS408 Blind EvenQ", mb63["n_gates_passed_18"], mb63["metrics"]["C18_line_final_len_drop_chars"], 0.00, "#dc2626"),
+        ("Gate18 DeNovo (63)", ws63["n_gates_passed_18"], ws63["metrics"]["C18_line_final_len_drop_chars"], p63["v31_exp63_Gate18_DeNovo"]["blind_max_abs_cohens_d"], "#059669"),
+        ("Gate18 Ledger (63)", ld63["n_gates_passed_18"], ld63["metrics"]["C18_line_final_len_drop_chars"], p63["v31_exp63_Gate18_Lossless_Ledger"]["blind_max_abs_cohens_d"], "#2563eb"),
+        ("v2.5 DeNovo (46)", 14, +0.41, p63["v25_exp46_Calibrated_DeNovo"]["blind_max_abs_cohens_d"], "#94a3b8"),
+    ]
+    dx0 = 606.0
+    for idx, (lbl, g18, drp, mdv, col) in enumerate(d_rows):
+        yc = 326 + idx * 27
+        bw = g18 * 6.8
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.1px">{g18}/18 | ΔL1={drp:+.2f}c | |d|={mdv:.2f}</text>')
+    lines.append(
+        f'  <text x="482" y="454" class="axis" style="font-size:8.3px">Gate18 Ledger: {li63["keyed_exact_token_recovery_pct"]:.2f}% lossless recovery ({li63["plaintext_semantic_entropy_bits_per_token"]:.2f} b/tok) on {ld63["n_gates_passed_18"]}/18 gates.</text>'
+    )
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Ink-only shapes decouple cross-quire; LOQO holds across 16/16 quires; formulaic Latin hits 11/17; -m truncation clears Gate C18.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -2049,6 +2174,10 @@ def generate_figures() -> list[Path]:
     r57 = json.loads((RESULTS_DIR / "exp57_heldout_folio_prediction.json").read_text(encoding="utf-8"))
     r58 = json.loads((RESULTS_DIR / "exp58_multimodal_herbal_mantel.json").read_text(encoding="utf-8"))
     r59 = json.loads((RESULTS_DIR / "exp59_multimodal_pigment_and_balneo.json").read_text(encoding="utf-8"))
+    r60 = json.loads((RESULTS_DIR / "exp60_ink_silhouette_and_contrast.json").read_text(encoding="utf-8"))
+    r61 = json.loads((RESULTS_DIR / "exp61_pharma_labels_and_scans.json").read_text(encoding="utf-8"))
+    r62 = json.loads((RESULTS_DIR / "exp62_formulaic_controls_and_quire_cv.json").read_text(encoding="utf-8"))
+    r63 = json.loads((RESULTS_DIR / "exp63_gate18_and_split_codex_auroc.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -2067,6 +2196,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig14_exp50_53_relational_critic_doubt_and_rosettes.svg", build_fig14_exp50_53(r50, r51, r52, r53)),
         (FIGURES_DIR / "fig15_exp54_57_compact_17gate_lzma_labels_and_oos.svg", build_fig15_exp54_57(r54, r55, r56, r57)),
         (FIGURES_DIR / "fig16_exp58_59_multimodal_pixels_and_pigments.svg", build_fig16_exp58_59(r58, r59)),
+        (FIGURES_DIR / "fig17_exp60_63_ink_pharma_controls_and_gate18.svg", build_fig17_exp60_63(r60, r61, r62, r63)),
     ]
     written = []
     for path, content in outputs:

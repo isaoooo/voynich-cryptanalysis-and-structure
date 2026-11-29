@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 17 — Ink-Only Mantel &amp; Weber Contrast (exp60), Pharma Scans/Roles (exp61), Genre Controls &amp; LOQO (exp62), and Gate-18 Split-Codex Rematch (exp63)">
+  <title>Fig. 17 — Ink-Only Mantel &amp; Weber Contrast (exp60), Pharma Scans/Roles (exp61), Genre Controls &amp; LOQO (exp62), and Gate-18 Split-Codex Rematch (exp63)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 17. Ink-Shape Mantel &amp; Contrast (exp60), Pharma Multimodal (exp61), Genre Controls/LOQO (exp62) &amp; Gate-18 Split-Codex (exp63)</text>
+  <rect x="24" y="54" width="424" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="76" class="subtitle">A. Paint-Stripped Ink Mantel &amp; Ink Contrast (exp60)</text>
+  <text x="148.0" y="108" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">24D Ink Naive</text>
+  <rect x="156.0" y="98" width="117.6" height="10" rx="2" fill="#dc2626"/>
+  <text x="278.6" y="108" class="val" style="font-size:8.2px">z=+3.46 (p=0.004)</text>
+  <text x="148.0" y="134" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">24D Dialect+Scribe</text>
+  <rect x="156.0" y="124" width="38.4" height="10" rx="2" fill="#64748b"/>
+  <text x="199.4" y="134" class="val" style="font-size:8.2px">z=+1.13 (p=0.134)</text>
+  <text x="148.0" y="160" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">24D Cross-Quire</text>
+  <rect x="156.0" y="150" width="4.0" height="10" rx="2" fill="#059669"/>
+  <text x="165.0" y="160" class="val" style="font-size:8.2px">z=+0.10 (p=0.453)</text>
+  <line x1="38" y1="184" x2="434" y2="184" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="204" class="axis" style="font-size:8.4px;fill:#1e293b">• Weber Ink Contrast: L-1 vs Mid = +0.32% (p=0.34) | Bot-Top = -0.11% (p=0.87)</text>
+  <text x="40" y="224" class="val" style="font-size:8.3px;fill:#2563eb">• L-1 [x:y] Doubts: Recto 3.47% (2.25x) == Verso 3.46% (2.21x, p=1.00)</text>
+  <text x="40" y="244" class="axis" style="font-size:8.2px">Rules out quill ink fading &amp; gutter shadow; L-1 doubts track right-margin crowding.</text>
+  <rect x="24" y="276" width="424" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Pharmaceutical @Lc/@Lf Co-Occurrence &amp; Scans (exp61)</text>
+  <text x="40" y="324" class="axis" style="font-size:8.5px;fill:#1e293b">• Same-Folio @Lf→@P Stem Match: 17.73% vs 17.69% null (z=+0.02, p=0.549)</text>
+  <text x="40" y="344" class="axis" style="font-size:8.5px;fill:#1e293b">• Paired Row-Tier @Lf→@P Match: 11.36% vs 10.79% null (p=0.376)</text>
+  <text x="40" y="366" class="axis" style="font-size:8.5px;fill:#1e293b">• 15 Scan Tiers: Labeled @Lc Jar Red = 17.0% vs 12.7% unlabeled</text>
+  <line x1="38" y1="382" x2="434" y2="382" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="404" class="badge" style="fill:#0f172a">Zero-Leakage Cross-Folio @Lc Jar vs. @Lf Plant Role Prediction:</text>
+  <text x="152" y="430" text-anchor="end" class="axis" style="font-size:8.5px">LOFO Role AUROC</text>
+  <rect x="160" y="420" width="98.0" height="12" rx="2" fill="#2563eb"/>
+  <text x="264.0" y="430" class="val" style="font-size:8.4px">0.676 (p=0.0004)</text>
+  <text x="40" y="458" class="axis" style="font-size:8.2px">@Lf shares section-wide $I=P register without page-specific recipe indexing.</text>
+  <rect x="466" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="76" class="subtitle">C. Medieval Genre Controls &amp; Quire LOQO CV (exp62)</text>
+  <text x="604.0" y="108" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">1-Line Latin Pharma</text>
+  <rect x="612.0" y="98" width="90.2" height="10" rx="2" fill="#f59e0b"/>
+  <text x="708.2" y="108" class="val" style="font-size:8.2px">11/17 (H2=3.06b FAIL)</text>
+  <text x="604.0" y="133" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">Cappelli Abbrev.</text>
+  <rect x="612.0" y="123" width="73.8" height="10" rx="2" fill="#64748b"/>
+  <text x="691.8" y="133" class="val" style="font-size:8.2px">9/17 (H2=3.15b FAIL)</text>
+  <text x="604.0" y="158" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">Medical Abjad</text>
+  <rect x="612.0" y="148" width="57.4" height="10" rx="2" fill="#94a3b8"/>
+  <text x="675.4" y="158" class="val" style="font-size:8.2px">7/17 (H2=3.22b FAIL)</text>
+  <line x1="480" y1="180" x2="882" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="202" class="val" style="font-size:8.7px;fill:#059669">• Strict LOQO Group CV (16/16 Held-Out Quires Improved):</text>
+  <text x="490" y="222" class="axis" style="font-size:8.5px;fill:#1e293b">M0→M4 Gain = +0.247 b/word (Quire Wilcoxon p=1.53e-05)</text>
+  <text x="490" y="242" class="axis" style="font-size:8.3px">Inline Domino Step p=1.53e-05 across independent held-out quires.</text>
+  <rect x="466" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Gate C18 (-m Truncation) &amp; Split-Codex Showdown (exp63)</text>
+  <text x="598.0" y="330" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">MS408 Blind EvenQ</text>
+  <rect x="606.0" y="320" width="122.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="733.4" y="330" class="val" style="font-size:8.1px">18/18 | ΔL1=-0.26c | |d|=0.00</text>
+  <text x="598.0" y="357" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">Gate18 DeNovo (63)</text>
+  <rect x="606.0" y="347" width="122.4" height="10" rx="2" fill="#059669"/>
+  <text x="733.4" y="357" class="val" style="font-size:8.1px">18/18 | ΔL1=-0.12c | |d|=1.79</text>
+  <text x="598.0" y="384" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">Gate18 Ledger (63)</text>
+  <rect x="606.0" y="374" width="122.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="733.4" y="384" class="val" style="font-size:8.1px">18/18 | ΔL1=-0.12c | |d|=1.79</text>
+  <text x="598.0" y="411" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">v2.5 DeNovo (46)</text>
+  <rect x="606.0" y="401" width="95.2" height="10" rx="2" fill="#94a3b8"/>
+  <text x="706.2" y="411" class="val" style="font-size:8.1px">14/18 | ΔL1=+0.41c | |d|=13.02</text>
+  <text x="482" y="454" class="axis" style="font-size:8.3px">Gate18 Ledger: 100.00% lossless recovery (6.56 b/tok) on 18/18 gates.</text>
+  <text x="28" y="502" class="note">Takeaway: Ink-only shapes decouple cross-quire; LOQO holds across 16/16 quires; formulaic Latin hits 11/17; -m truncation clears Gate C18.</text>
+</svg>

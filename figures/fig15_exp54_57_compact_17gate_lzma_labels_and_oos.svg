@@ -15,18 +15,18 @@
   <rect x="24" y="54" width="424" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="40" y="76" class="subtitle">A. 17-Gate Compact (~4.9c) Adversarial Rematch (exp54)</text>
   <text x="178.0" y="108" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">MS 408 Real (@P)</text>
-  <rect x="186.0" y="98" width="82.5" height="11" rx="2" fill="#dc2626"/>
-  <text x="273.5" y="108" class="val" style="font-size:8.3px">17/17 | 4.91c | AUROC=0.50</text>
+  <rect x="186.0" y="98" width="57.5" height="11" rx="2" fill="#dc2626"/>
+  <text x="248.5" y="108" class="val" style="font-size:8.3px">17/17 | 4.91c | AUROC=0.50</text>
   <text x="178.0" y="140" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">Compact DeNovo (exp54)</text>
-  <rect x="186.0" y="130" width="165.0" height="11" rx="2" fill="#059669"/>
-  <text x="356.0" y="140" class="val" style="font-size:8.3px">16/17 | 5.26c | AUROC=1.00</text>
+  <rect x="186.0" y="130" width="115.0" height="11" rx="2" fill="#059669"/>
+  <text x="306.0" y="140" class="val" style="font-size:8.3px">16/17 | 5.26c | AUROC=1.00</text>
   <text x="178.0" y="172" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">Compact Ledger (exp54)</text>
-  <rect x="186.0" y="162" width="164.7" height="11" rx="2" fill="#2563eb"/>
-  <text x="355.7" y="172" class="val" style="font-size:8.3px">17/17 | 5.58c | AUROC=1.00</text>
+  <rect x="186.0" y="162" width="114.8" height="11" rx="2" fill="#2563eb"/>
+  <text x="305.8" y="172" class="val" style="font-size:8.3px">17/17 | 5.58c | AUROC=1.00</text>
   <text x="178.0" y="204" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">Legacy exp46 (Long 9.1c)</text>
-  <rect x="186.0" y="194" width="165.0" height="11" rx="2" fill="#94a3b8"/>
-  <text x="356.0" y="204" class="val" style="font-size:8.3px">14/17 | 9.13c | AUROC=1.00</text>
-  <text x="40" y="244" class="axis" style="font-size:8.6px">Compact Ledger: 100.00% lossless keyed recovery (6.56 b/tok) inside 5.58c words!</text>
+  <rect x="186.0" y="194" width="115.0" height="11" rx="2" fill="#94a3b8"/>
+  <text x="306.0" y="204" class="val" style="font-size:8.3px">14/17 | 9.13c | AUROC=1.00</text>
+  <text x="40" y="244" class="axis" style="font-size:8.6px">Compact Ledger: 100.00% lossless keyed recovery (6.56 b/tok) inside 5.58c words.</text>
   <rect x="24" y="276" width="424" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="40" y="298" class="subtitle">B. Nonlinear LZMA Shuffle Redundancy Profile (exp55)</text>
   <text x="144.0" y="332" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">MS 408 Real</text>
