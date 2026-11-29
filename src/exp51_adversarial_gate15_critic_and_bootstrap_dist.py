@@ -8,17 +8,17 @@ Addresses two fundamental methodological challenges on `v2.5.0`:
        In `exp46`, `Dist_14D` standardized axes by the SD of the candidate leaderboard ensemble,
        which shifts slightly if candidates are added/removed and ignores inter-axis correlation.
        Here we estimate **MS 408's own intrinsic sampling mean and regularized covariance matrix**
-       directly via `B = 40` **quire/bifolio-preserving folio-bootstrap resamples of MS 408**:
+       directly via `B = 28` **quire/bifolio-preserving folio-bootstrap resamples of MS 408**:
          - Computes **Fixed-Anchor Diagonal Distance (`dist_14d_fixed_ms408`)** and
            **Shrinkage-Whitened Mahalanobis Distance (`dist_14d_mahalanobis`)**, BOTH 100%
            invariant to adding or removing external candidate models!
          - Reports **95% Bootstrap Confidence Intervals** for every stream's distance to MS 408.
 
   51B. **Out-of-Sample Adversarial ML Critic (`Gate 15 & Gate 16` Blind-Spot Discovery)**:
-       Trains a 5-fold cross-validated L2-regularized linear critic across **14 folio-level
-       micro-structural features NOT enforced by Gates `C1`–`C14`** to distinguish Real MS 408
+       Trains a 5-fold cross-validated L2-regularized linear critic across **12 folio-level
+       micro-structural features (`10` non-layout features) NOT enforced by Gates `C1`–`C14`** to distinguish Real MS 408
        folios (`>= 80w`) from `Gen_DeNovo_Calibrated_15c_Workshop` (`exp46`) and
-       `Cipher_Lossless_15c_5Slot_Apothecary_Ledger` (`exp49B`) — both with all 14 features and
+       `Cipher_Lossless_15c_5Slot_Apothecary_Ledger` (`exp49B`) — both with all 12 features and
        strictly excluding line-length variability (`non-layout orthographic/lexical features only`),
        automatically surfacing the exact residual blind spots (`Candidate Gate 15 & Gate 16`)!
 """
@@ -31,15 +31,12 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
-from exp16_structural_fingerprint_and_cipher_generators import compute_6axis_fingerprint
-from exp17_cross_line_stem_and_lexical_priming import evaluate_corpus_cross_line_priming
-from exp18_paragraph_coherence_and_burstiness import evaluate_fixed_block_burstiness
 from exp21_minimal_multiscale_generator_and_capacity import evaluate_9constraint_scorecard
 from exp28_codebook_cooccurrence_topology_attack import build_ppmi_topology
 from exp35_root_classes_syntax_and_directional_arrow import evaluate_syntax_and_arrow
 from exp36_supra_domino_collocations_and_idioms import audit_supra_domino_collocations
 from exp41_thirteen_gate_manual_model_showdown import load_ms408_codex
-from exp46_calibrated_denovo_and_14d_distance import AXES_14D, _tx_logz, synthesize_calibrated_denovo_15c_workshop_codex
+from exp46_calibrated_denovo_and_14d_distance import AXES_14D, _tx_logz, compute_14d_distances, synthesize_calibrated_denovo_15c_workshop_codex
 from exp49_lossless_slot_cipher_14gate_sufficiency import build_lossless_15c_5slot_apothecary_ledger_cipher
 
 
@@ -346,9 +343,11 @@ def sync_benchmark_v26() -> None:
     sc_cont = r49["49A_continuous_latin_prose_cipher_with_denovo_armor"]["scorecard_14gate"]
     sc_apoth = r49["49B_lossless_15c_5slot_apothecary_ledger_cipher"]["scorecard_14gate"]
 
-    d46 = dict(r46["46A_continuous_14d_distances"])
-    d46["Cipher_Continuous_Latin_DeNovoArmor"] = r49["49A_continuous_latin_prose_cipher_with_denovo_armor"]["dist_14d"]
-    d46["Cipher_Lossless_15c_5Slot_Apothecary_Ledger"] = r49["49B_lossless_15c_5slot_apothecary_ledger_cipher"]["dist_14d"]
+    stream_metrics = {row["stream"]: row["metrics"] for row in r45["45B_fourteen_gate_leaderboard"]}
+    stream_metrics["Gen_DeNovo_Calibrated_15c_Workshop"] = sc_cal["metrics"]
+    stream_metrics["Cipher_Continuous_Latin_DeNovoArmor"] = sc_cont["metrics"]
+    stream_metrics["Cipher_Lossless_15c_5Slot_Apothecary_Ledger"] = sc_apoth["metrics"]
+    d46 = compute_14d_distances(stream_metrics["Voynich_MS408_Real"], stream_metrics)
     d51 = r51["51A_fixed_anchor_and_mahalanobis_bootstrap_distances"]["streams"]
 
     entries = [
@@ -396,7 +395,7 @@ def sync_benchmark_v26() -> None:
         f"| **C13** | Supra-Domino Non-Identical Collocations $z$ (`{ms_m['C13_supra_domino_idiom_z']:+.1f}`) | `>= +3.00` | `exp36` |",
         f"| **C14** | Root-Level Rényi-2 Directional Arrow Symmetry `|z|` (`{ms_m['C14_renyi2_arrow_abs_z']:.2f}`) | `<= 2.00` (Symmetric) | `exp35B`, `exp43` |",
         "",
-        "## Comparative Leaderboard (`v2.6.0` — Ranked by Gates Passed & 14D Effect-Size Closeness)",
+        "## Comparative Leaderboard (`v3.0.0` — Ranked by Gates Passed & 14D Effect-Size Closeness)",
         "",
         "| Stream / Hypothesis | Category | Score (`/14`) | `Dist_14D` | `Maha_14D` (`51A`) | C1 $H_2$ | C2 Dom | C3 Wrap | C4 Redup | C6 d1-z | C7 Fano | C10 Cliq | C11 Rank | C12 Slot-z | C13 Idiom-z | C14 `|Arr-z|` |",
         "| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
@@ -411,11 +410,36 @@ def sync_benchmark_v26() -> None:
             f"`{m['C10_ppmi_clustering_ratio']:.2f}x` | `{m['C11_ppmi_spectral_rank_ratio']:.3f}` | "
             f"`{m['C12_interior_pos_slot_syntax_z']:+.1f}` | `{m['C13_supra_domino_idiom_z']:+.1f}` | `{m['C14_renyi2_arrow_abs_z']:.2f}` |"
         )
+
+    p54 = ROOT / "results/exp54_compact_17gate_rematch.json"
+    if p54.is_file():
+        r54 = json.loads(p54.read_text(encoding="utf-8"))
+        s54 = r54["54A_seventeen_gate_showdown"]
+        c54 = r54["54B_adversarial_critic_rematch"]
+        ms17 = s54["Voynich_MS408_Real"]
+        ws17 = s54["Gen_DeNovo_Compact_15c_Workshop"]
+        ld17 = s54["Cipher_Compact_Lossless_15c_Ledger"]["scorecard_17gate"]
+        ld_i = s54["Cipher_Compact_Lossless_15c_Ledger"]["lossless_decodability_verification"]
+        md.extend([
+            "",
+            "## Extended 17-Gate Compact (`~5c`) Adversarial Rematch (`v3.0.0`, `exp54`)",
+            "",
+            "Adds **`C15` Word-Length Compactness (`[4.30, 5.60]`c)**, **`C16` Prefix > Suffix 2-Char Entropy (`[+0.15, +1.15]`b) & Gallows `<= 52%`**, and **`C17` Short-Span `Lag-2` Coupling (`z >= +2.00`, `|Early↔Late z| <= 2.20`)**:",
+            "",
+            "| Stream / Hypothesis | Score (`/17`) | C15 Len (`c`) | C16 `ΔH(pre2-suf2)` | C16b Gal `%` | C17 `Lag-2 z` | Keyed Recovery | Max `|Cohen's d|` (`54B`) |",
+            "| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
+            f"| **`Voynich_MS408_Real`** | **`{ms17['n_gates_passed_17']} / 17`** | `{ms17['metrics']['C15_word_len_mean_chars']:.2f}` | `{ms17['metrics']['C16_pre2_minus_suf2_h1_bits']:+.2f}b` | `{ms17['metrics']['C16b_medial_gallows_pct']:.1f}%` | `{ms17['metrics']['C17_lag2_skip1_root_z']:+.2f}` | — | `0.00` |",
+            f"| **`Cipher_Compact_Lossless_15c_Ledger`** (`exp54`) | **`{ld17['n_gates_passed_17']} / 17`** | `{ld17['metrics']['C15_word_len_mean_chars']:.2f}` | `{ld17['metrics']['C16_pre2_minus_suf2_h1_bits']:+.2f}b` | `{ld17['metrics']['C16b_medial_gallows_pct']:.1f}%` | `{ld17['metrics']['C17_lag2_skip1_root_z']:+.2f}` | **`{ld_i['keyed_exact_token_recovery_pct']:.2f}%`** (`{ld_i['plaintext_semantic_entropy_bits_per_token']:.2f}` b/tok) | **`{c54['compact_ledger_non_layout_10_features']['top_blind_spot_features'][0]['abs_cohens_d']:.2f}`** (`vs 16.66 in exp49B`) |",
+            f"| **`Gen_DeNovo_Compact_15c_Workshop`** (`exp54`) | **`{ws17['n_gates_passed_17']} / 17`** | `{ws17['metrics']['C15_word_len_mean_chars']:.2f}` | `{ws17['metrics']['C16_pre2_minus_suf2_h1_bits']:+.2f}b` | `{ws17['metrics']['C16b_medial_gallows_pct']:.1f}%` | `{ws17['metrics']['C17_lag2_skip1_root_z']:+.2f}` | *De Novo* (`0` MS408 words) | **`{c54['compact_workshop_non_layout_10_features']['top_blind_spot_features'][0]['abs_cohens_d']:.2f}`** (`vs 12.91 in exp46`) |",
+            "| **`Gen_DeNovo_Calibrated_15c_Workshop`** (`exp46`) | `14 / 17` | `9.13` (FAIL) | `-0.87b` (FAIL) | `65.1%` | `+0.38` (FAIL) | *De Novo* (`0` MS408 words) | `12.91` |",
+            "| **`Cipher_Lossless_15c_5Slot_Apothecary_Ledger`** (`exp49B`) | `14 / 17` | `9.76` (FAIL) | `-0.77b` (FAIL) | `78.6%` | `+1.59` (FAIL) | `100.00%` (`8.54` b/tok) | `16.66` |",
+        ])
+
     md.extend([
         "",
-        "> **Epistemic Boundary & Next-Generation Blind Spots (`exp46`, `exp49`, `exp50`, `exp51`)**:",
-        "> 1. **What `C1`–`C14` Establish**: Continuous sentence-order prose ciphers fail `C12` (`z = -1.2`), `C4` (`r = -0.11`), and `C9` (`+0.033`) even with Voynich-identical morphology and detachable domino armor (`exp49A`). Conversely, **both** a scale-calibrated non-linguistic 15c desk protocol (`Gen_DeNovo_Calibrated_15c_Workshop`, `exp46`) **and** a **100%-lossless, key-decodable 15c 1-line apothecary/herbal ledger** (`Cipher_Lossless_15c_5Slot_Apothecary_Ledger`, `exp49B`, `8.54` b/tok semantic entropy) pass **`14 / 14` gates** and sit inside MS 408's own finite-codex bootstrap distance band (`Fixed_14D = 2.40` & `2.76` vs. MS 408 bootstrap 95% CI `[1.52, 3.53]`; model-set-invariant `Maha_14D = 2.74` & `3.36` vs. `7.48` uncalibrated `exp43`).",
-        "> 2. **Open Blind Spots (`Gate 15` / `Gate 16` Candidates)**: Passing `C1`–`C14` is still not complete orthographic identity with MS 408. Non-adjacent intra-line relational audits (`exp50`) reveal short-span **`Lag-2` skip-1 root coupling (`z = +3.02, p = 0.0020`)** in MS 408 (absent in independent-slot `exp46` `z = +0.38`, while long-range `Lag-3` `z = +0.25` and `Early <-> Late` `z = +1.31` are null), and an out-of-sample adversarial linear critic (`exp51B`, `AUROC = 1.0000`) pinpoints two unmodeled orthographic constraints for future `Gate 15/16` models: **compact word length (`word_len_mean = 4.91` chars in MS 408 vs. `9.13–9.76` chars in `exp46`/`exp49B`)** and **prefix-over-suffix 2-char entropy asymmetry (`+0.59` bits vs. `-0.87` bits)**.",
+        "> **Epistemic Boundary & Next-Generation Blind Spots (`exp46`, `exp49`, `exp50`, `exp51`, `exp54`)**:",
+        "> 1. **What `C1`–`C17` Establish**: Continuous sentence-order prose ciphers fail `C12` (`z = -1.2`), `C4` (`r = -0.11`), and `C9` (`+0.033`) (`exp49A`). Conversely, **even when compressed into MS 408's compact `<= 5.60`-character word envelope (`C15`) with prefix > suffix diversity (`C16`) and `Lag-2` phrase coupling (`C17`)**, a **`100.00%`-lossless, key-decodable 15c 5-slot apothecary ledger (`Cipher_Compact_Lossless_15c_Ledger`, `exp54`, `6.56` b/tok semantic payload)** clears **all `17 / 17` empirical gates simultaneously** while slashing worst-feature adversarial `|Cohen's d|` by **`> 83%` (`16.66 -> 2.83`)**, alongside `16 / 17` for `Gen_DeNovo_Compact_15c_Workshop` (`5.26`c).",
+        "> 2. **Candidate `Gate 18` (`exp54B`)**: Even at `17 / 17`, the out-of-sample adversarial linear critic (`AUROC = 0.9984`) automatically pinpoints the next subtle physical constraint: **`line_final_len_drop_chars`** — in Real MS 408 (`exp30B`), line-final `L-1` words **shrink (`-0.24` chars)** even as `-m` jumps to `17%` (because `-m` truncates/replaces endings rather than appending `+m` onto full stems).",
         "",
     ])
     (ROOT / "BENCHMARK.md").write_text("\n".join(md), encoding="utf-8")

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" width="920" height="480" role="img" aria-label="Fig. 16 — Multimodal v3.0: Primary RGB Scan Pixels vs. Peeled Stems across 132 Folios (exp58–59)">
+  <title>Fig. 16 — Multimodal v3.0: Primary RGB Scan Pixels vs. Peeled Stems across 132 Folios (exp58–59)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="478" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 16. Multimodal v3.0: Herbal Pixel-to-Stem Mantel Collapse &amp; Pigment/Pool Grounding Audit (exp58–59)</text>
+  <rect x="24" y="54" width="424" height="392" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="78" class="subtitle">A. 112-Folio Herbal Visual×Stem Mantel Hierarchy (6,216 Pairs, exp58)</text>
+  <text x="184.0" y="118" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">16D Naive (Uncontrolled)</text>
+  <rect x="192.0" y="108" width="148.2" height="12" rx="2" fill="#dc2626"/>
+  <text x="346.2" y="118" class="val" style="font-size:8.5px">z=+5.70 (p=0.0004)</text>
+  <text x="184.0" y="156" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">16D Dialect+Scribe Ctrl</text>
+  <rect x="192.0" y="146" width="48.6" height="12" rx="2" fill="#f59e0b"/>
+  <text x="246.6" y="156" class="val" style="font-size:8.5px">z=+1.87 (p=0.0392)</text>
+  <text x="184.0" y="194" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">16D Cross-Quire Strict</text>
+  <rect x="192.0" y="184" width="36.9" height="12" rx="2" fill="#059669"/>
+  <text x="234.9" y="194" class="val" style="font-size:8.5px">z=+1.42 (p=0.0848)</text>
+  <text x="184.0" y="232" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">32D Naive (Uncontrolled)</text>
+  <rect x="192.0" y="222" width="110.5" height="12" rx="2" fill="#dc2626"/>
+  <text x="308.5" y="232" class="val" style="font-size:8.5px">z=+4.25 (p=0.0016)</text>
+  <text x="184.0" y="270" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">32D Dialect+Scribe Ctrl</text>
+  <rect x="192.0" y="260" width="32.8" height="12" rx="2" fill="#64748b"/>
+  <text x="230.8" y="270" class="val" style="font-size:8.5px">z=+1.26 (p=0.1048)</text>
+  <text x="184.0" y="308" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">Slot-4 Dialect+Scribe Ctrl</text>
+  <rect x="192.0" y="298" width="20.5" height="12" rx="2" fill="#64748b"/>
+  <text x="218.5" y="308" class="val" style="font-size:8.5px">z=+0.79 (p=0.2167)</text>
+  <line x1="40" y1="350" x2="430" y2="350" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="374" class="val" style="font-size:9.0px;fill:#1e293b">• Top-20 Pixel Visual Twins (Same Dialect+Scribe, Diff Sheet):</text>
+  <text x="48" y="396" class="axis" style="font-size:8.9px">Rare Peeled-Stem Jaccard = 5.06% vs 4.48% bg (p = 0.244 NULL)</text>
+  <text x="48" y="420" class="axis" style="font-size:8.6px">Confirms exp25B (11 human twins, p=0.655) across all 6,216 computer-vision pairs!</text>
+  <rect x="466" y="54" width="430" height="392" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="78" class="subtitle">B. Palette Confound, 684-Test FDR Grid &amp; Balneo Pools (exp59)</text>
+  <text x="482" y="104" class="badge" style="fill:#dc2626">1. Why Naive Mantel Spikes: Physical Currier A vs B Palette Shift!</text>
+  <text x="490" y="126" class="axis" style="font-size:8.9px;fill:#1e293b">• Red/Crimson Paint: Currier A = 2.69% vs Currier B = 4.06% (+51%, p = 0.0059)</text>
+  <text x="490" y="146" class="axis" style="font-size:8.9px;fill:#1e293b">• Green Foliage Paint: Currier A = 3.23% vs Currier B = 3.45% (p = 0.900)</text>
+  <line x1="480" y1="164" x2="882" y2="164" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="188" class="badge" style="fill:#2563eb">2. 6 Botanical Traits × 114 Stems = 684 Multimodal Grounding Tests:</text>
+  <text x="652" y="216" text-anchor="end" class="axis">Uncontrolled p&lt;0.005</text><rect x="660" y="206" width="117.0" height="12" rx="2" fill="#f59e0b"/><text x="783.0" y="216" class="val" style="font-size:8.8px">13 apparent hits</text>
+  <text x="652" y="242" text-anchor="end" class="axis">Stratified BH-FDR&lt;0.05</text><rect x="660" y="232" width="4.0" height="12" rx="2" fill="#059669"/><text x="670" y="242" class="val" style="font-size:8.8px">0 / 684 survive (best q=0.34)</text>
+  <line x1="480" y1="268" x2="882" y2="268" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="292" class="badge" style="fill:#0f172a">3. Zero-Confound Quire-13 Balneological Pool Test (100% Scribe 2, B):</text>
+  <text x="490" y="316" class="axis" style="font-size:8.9px;fill:#1e293b">• Green Pool Coverage Range across 19 pages: 0.00% – 6.86%</text>
+  <text x="490" y="338" class="val" style="font-size:9.0px;fill:#059669">• Pool Color vs. Peeled-Stem Mantel r = -0.1122 (perm p = 0.778 NULL)</text>
+  <text x="490" y="368" class="axis" style="font-size:8.6px">Macro-sections govern Vorlagen, while page-level drawings decouple from prose stems</text>
+  <text x="490" y="386" class="axis" style="font-size:8.6px">(consistent with medieval workshop copying from text exemplars onto pre-drawn sheets).</text>
+  <text x="28" y="466" class="note">Takeaway: Primary scan pixels expose a real Currier A/B red-paint shift (p=0.0059); controlling dialect, scribe &amp; quire eliminates spurious visual-stem coupling.</text>
+</svg>

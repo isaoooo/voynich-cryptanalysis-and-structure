@@ -69,7 +69,6 @@ def synthesize_relational_ledger_positive_control(seed: int = 5001) -> list[dict
         for pfx, lst in late_by_init.items():
             top_late[pfx] = [w for w, _ in Counter(lst).most_common(24)]
 
-        rel_map = {}
         for fobj in sec_slice:
             for p in fobj["paragraphs"]:
                 for ws in p:
@@ -77,7 +76,6 @@ def synthesize_relational_ledger_positive_control(seed: int = 5001) -> list[dict
                         u1 = ws[1]
                         # Deterministically pair early word's core `u1[2:]` with a preferred target index
                         h_idx = sum(ord(ch) * (i + 3) for i, ch in enumerate(u1[2:]))
-                        rel_map[u1[2:]] = h_idx
                         if rng.random() < 0.38:
                             lag = 2 if rng.random() < 0.5 else 3
                             t_pos = 1 + lag

@@ -94,6 +94,10 @@ def run_fdr_and_integrity_audit() -> dict:
     r50 = load("exp50_relational_slot_tiebreaker.json")
     r52 = load("exp52_paleographic_doubt_and_confusion.json")
     r53 = load("exp53_rosettes_foldout_diagnosis.json")
+    r56 = load("exp56_zodiac_nymphs_and_jar_labels.json")
+    r57 = load("exp57_heldout_folio_prediction.json")
+    r58 = load("exp58_multimodal_herbal_mantel.json")
+    r59 = load("exp59_multimodal_pigment_and_balneo.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -174,6 +178,18 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp53A_fros_map_face_within_locus_domino_perm", "positive_claim", float(r53["53A_quire_n_and_fros_protocol_conformance"]["fRos_map_streams_within_locus_domino"]["perm_p"])),
         ("exp53B_fros_map_face_top_vorlage_bridge_perm", "positive_claim", float(r53["53B_rosettes_cross_section_lexical_bridges"]["fRos_9circle_map_face_H4"]["perm_p_top_bridge"])),
         ("exp53B_quire_n_prose_top_vorlage_bridge_perm", "positive_claim", float(r53["53B_rosettes_cross_section_lexical_bridges"]["QuireN_surrounding_prose_panels_H2"]["perm_p_top_bridge"])),
+        ("exp56A_zodiac_clockwise_adjacent_d1_priming_perm", "positive_claim", float(r56["56A_zodiac_nymph_labels_anatomy"]["clockwise_d1_perm_p"])),
+        ("exp56A_zodiac_within_sign_stem_localization_perm", "null_result", float(r56["56A_zodiac_nymph_labels_anatomy"]["within_sign_stem_localization_perm_p"])),
+        ("exp56B_pharma_lc_jars_vs_lf_plants_word_len_mw", "positive_claim", float(r56["56B_pharma_jar_vs_plant_and_label_classes"]["pharma_lc_jars_vs_lf_plants"]["mannwhitney_p_word_len"])),
+        ("exp56B_pharma_lc_jars_vs_lf_plants_rl_ending_fisher", "positive_claim", float(r56["56B_pharma_jar_vs_plant_and_label_classes"]["pharma_lc_jars_vs_lf_plants"]["fisher_p_ends_r_or_l"])),
+        ("exp57A_heldout_folio_vorlage_over_dialect_wilcoxon", "positive_claim", float(r57["57A_heldout_folio_stem_distribution_prediction"]["wilcoxon_p_vorlage_over_dialect"])),
+        ("exp57A_heldout_folio_opposite_conjoint_bifolio_wilcoxon", "positive_claim", float(r57["57A_heldout_folio_stem_distribution_prediction"]["conjoint_bifolio_partner_subset"]["wilcoxon_p"])),
+        ("exp57B_heldout_folio_generative_stack_M4_over_M0_wilcoxon", "positive_claim", float(r57["57B_heldout_folio_generative_word_stack"]["wilcoxon_p_M4_over_M0"])),
+        ("exp58A_multimodal_herbal_naive_uncontrolled_mantel_perm", "exploratory", float(r58["58A_visual_to_lexical_mantel_hierarchy"]["16D_botanical_pigment_vector"]["Regime0_Naive_Uncontrolled"]["perm_p_one_sided_pos"])),
+        ("exp58A_multimodal_herbal_cross_quire_controlled_mantel_perm", "null_result", float(r58["58A_visual_to_lexical_mantel_hierarchy"]["16D_botanical_pigment_vector"]["Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified"]["perm_p_one_sided_pos"])),
+        ("exp58B_multimodal_top20_pixel_twins_rare_stem_perm", "null_result", float(r58["58B_pixel_visual_twins_audit"]["perm_p_twins_gt_background"])),
+        ("exp59A_multimodal_currier_ab_red_pigment_shift_mw", "positive_claim", float(r59["59A_currier_ab_herbal_palette_confound_audit"]["traits"]["red_crimson_pct"]["mannwhitney_p"])),
+        ("exp59C_multimodal_quire13_balneo_pool_color_mantel_perm", "null_result", float(r59["59C_single_scribe_quire13_balneo_pool_mantel"]["perm_p"])),
     ]
 
     raw_ps = [t[2] for t in tests]

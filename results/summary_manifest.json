@@ -1,5 +1,5 @@
 {
-  "version": "2.6.0",
+  "version": "3.0.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -59,7 +59,7 @@
     "exp28_ms408_peeled_clustering_ratio": 0.916,
     "exp28_automaton_clustering_ratio": 5.249,
     "exp28_codebook_spectral_rank_ratio": 0.1445,
-    "audit_positive_claims_surviving_bh_fdr_005": 56,
+    "audit_positive_claims_surviving_bh_fdr_005": 63,
     "exp29_self_citation_hybrid_gates_of_10": 8,
     "exp30_within_folio_fatigue_entropy_p": 0.00588085520345159,
     "exp30_right_margin_L1_m_pct": 16.98,
@@ -98,6 +98,15 @@
     "exp51_non_layout_critic_auroc": 1.0,
     "exp52_morph_vs_paleo_indel_fisher_p": 2.4264557716501014e-140,
     "exp53_quire_n_blind_template_r": 0.6776,
-    "exp53_fros_closest_section": "Herbal_B"
+    "exp53_fros_closest_section": "Herbal_B",
+    "exp54_compact_denovo_gates_of_17": 16,
+    "exp54_compact_ledger_gates_of_17": 17,
+    "exp54_compact_ledger_keyed_acc_pct": 100.0,
+    "exp55_ms408_lzma_bpc": 2.392,
+    "exp56_zodiac_clockwise_d1_p": 0.002,
+    "exp56_pharma_jar_vs_plant_len_p": 4.1887243619627497e-05,
+    "exp57_oos_m4_over_m0_gain_bpw": 0.3129,
+    "exp58_herbal_cross_quire_mantel_p": 0.08477,
+    "exp59_herbal_stratified_fdr_survivors": 0
   }
 }

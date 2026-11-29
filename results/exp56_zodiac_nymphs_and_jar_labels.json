@@ -1,0 +1,76 @@
+{
+  "56A_zodiac_nymph_labels_anatomy": {
+    "n_zodiac_lz_labels": 294,
+    "n_medallions": 12,
+    "n_clockwise_adjacent_pairs": 282,
+    "clockwise_domino_excess_mi_bits": 0.04506,
+    "clockwise_domino_perm_p": 0.04863,
+    "clockwise_d1_variant_hits": 17,
+    "clockwise_d1_null_mean": 7.67,
+    "clockwise_d1_z": 3.59,
+    "clockwise_d1_perm_p": 0.002,
+    "clockwise_stem4_z": 2.96,
+    "clockwise_stem4_perm_p": 0.00866,
+    "zodiac_label_hapax_pct": 73.13,
+    "matched_length_prose_hapax_pct": 51.55,
+    "within_sign_minus_cross_sign_stem_match_pct": 0.107,
+    "within_sign_stem_localization_perm_p": 0.18654
+  },
+  "56B_pharma_jar_vs_plant_and_label_classes": {
+    "pharma_lc_jars_vs_lf_plants": {
+      "n_lc_jar_labels": 36,
+      "n_lf_plant_labels": 189,
+      "lc_mean_len_chars": 6.944,
+      "lf_mean_len_chars": 5.788,
+      "mannwhitney_p_word_len": 4.1887243619627497e-05,
+      "lc_ends_r_or_l_pct": 8.33,
+      "lf_ends_r_or_l_pct": 31.22,
+      "fisher_p_ends_r_or_l": 0.003958437147202164,
+      "lc_starts_o_pct": 52.78,
+      "lf_starts_o_pct": 53.44,
+      "fisher_p_starts_o": 1.0
+    },
+    "five_specialized_label_class_profiles": {
+      "Lz": {
+        "n_labels": 294,
+        "mean_len_chars": 5.959,
+        "starts_o_pct": 76.19,
+        "ends_r_or_l_pct": 23.13,
+        "ends_y_pct": 47.96,
+        "peeled_stem_in_prose_pct": 61.56
+      },
+      "Lf": {
+        "n_labels": 189,
+        "mean_len_chars": 5.788,
+        "starts_o_pct": 53.44,
+        "ends_r_or_l_pct": 31.22,
+        "ends_y_pct": 37.04,
+        "peeled_stem_in_prose_pct": 59.79
+      },
+      "Lc": {
+        "n_labels": 36,
+        "mean_len_chars": 6.944,
+        "starts_o_pct": 52.78,
+        "ends_r_or_l_pct": 8.33,
+        "ends_y_pct": 50.0,
+        "peeled_stem_in_prose_pct": 16.67
+      },
+      "Ls": {
+        "n_labels": 74,
+        "mean_len_chars": 6.0,
+        "starts_o_pct": 64.86,
+        "ends_r_or_l_pct": 41.89,
+        "ends_y_pct": 41.89,
+        "peeled_stem_in_prose_pct": 62.16
+      },
+      "Ln": {
+        "n_labels": 62,
+        "mean_len_chars": 5.113,
+        "starts_o_pct": 56.45,
+        "ends_r_or_l_pct": 33.87,
+        "ends_y_pct": 58.06,
+        "peeled_stem_in_prose_pct": 85.48
+      }
+    }
+  }
+}

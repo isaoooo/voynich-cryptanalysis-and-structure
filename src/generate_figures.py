@@ -1779,7 +1779,7 @@ def build_fig14_exp50_53(r50: dict, r51: dict, r52: dict, r53: dict) -> str:
     dx0 = 620.0
     for idx, (sn, jv) in enumerate(top4_secs):
         yc = 384 + idx * 20
-        bw = jv * 18.0
+        bw = jv * 11.5
         col = "#dc2626" if idx == 0 else "#2563eb"
         lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.9px;fill:#1e293b">{escape(sn)}</text>')
         lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{max(bw, 3.0):.1f}" height="9.5" rx="2" fill="{col}"/>')
@@ -1790,6 +1790,212 @@ def build_fig14_exp50_53(r50: dict, r51: dict, r52: dict, r53: dict) -> str:
 
     lines.append(
         '  <text x="28" y="502" class="note">Takeaway: MS 408 couples at Lag-2 (null Early↔Late); Critic isolates Gate 15/16; d=1 priming is morphological (not misreading); &lt;fRos&gt; obeys workshop rules.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig15_exp54_57(r54: dict, r55: dict, r56: dict, r57: dict) -> str:
+    W, H = 920, 520
+    lines = _svg_header(W, H, "Fig. 15 — 17-Gate Compact Rematch, LZMA Compression, @L Labels & OOS Folio Prediction (exp54–57)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 15. Compact 17-Gate Rematch (exp54), Multiscale LZMA Redundancy (exp55), @L Labels (exp56) &amp; Held-Out Prediction (exp57)</text>'
+    )
+
+    # Panel A (Top-Left): exp54 17-Gate Score & Adversarial Critic AUROC Drop
+    lines.append('  <rect x="24" y="54" width="424" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="76" class="subtitle">A. 17-Gate Compact (~4.9c) Adversarial Rematch (exp54)</text>')
+    s54 = r54["54A_seventeen_gate_showdown"]
+    c54 = r54["54B_adversarial_critic_rematch"]
+    ms54 = s54["Voynich_MS408_Real"]
+    ws54 = s54["Gen_DeNovo_Compact_15c_Workshop"]
+    ld54 = s54["Cipher_Compact_Lossless_15c_Ledger"]["scorecard_17gate"]
+    ld_inf = s54["Cipher_Compact_Lossless_15c_Ledger"]["lossless_decodability_verification"]
+
+    rows54 = [
+        ("MS 408 Real (@P)", ms54["n_gates_passed_17"], ms54["metrics"]["C15_word_len_mean_chars"], 0.500, "#dc2626"),
+        ("Compact DeNovo (exp54)", ws54["n_gates_passed_17"], ws54["metrics"]["C15_word_len_mean_chars"], c54["compact_workshop_non_layout_10_features"]["five_fold_cv_auroc"], "#059669"),
+        ("Compact Ledger (exp54)", ld54["n_gates_passed_17"], ld54["metrics"]["C15_word_len_mean_chars"], c54["compact_ledger_non_layout_10_features"]["five_fold_cv_auroc"], "#2563eb"),
+        ("Legacy exp46 (Long 9.1c)", 14, 9.127, c54["previous_exp46_non_layout_auroc"], "#94a3b8"),
+    ]
+    ax0 = 186.0
+    for idx, (lbl, g17, wlen, auc, col) in enumerate(rows54):
+        yc = 104 + idx * 32
+        bw = auc * 165.0
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{max(bw, 4.0):.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + max(bw, 4.0) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.3px">{g17}/17 | {wlen:.2f}c | AUROC={auc:.2f}</text>')
+    lines.append(
+        f'  <text x="40" y="244" class="axis" style="font-size:8.6px">Compact Ledger: {ld_inf["keyed_exact_token_recovery_pct"]:.2f}% lossless keyed recovery ({ld_inf["plaintext_semantic_entropy_bits_per_token"]:.2f} b/tok) inside {ld54["metrics"]["C15_word_len_mean_chars"]:.2f}c words!</text>'
+    )
+
+    # Panel B (Bottom-Left): exp55 Nonlinear LZMA Multiscale Shuffle Redundancy
+    lines.append('  <rect x="24" y="276" width="424" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Nonlinear LZMA Shuffle Redundancy Profile (exp55)</text>')
+    comp_rows = [
+        ("MS 408 Real", r55["Voynich_MS408_Real"], "#dc2626"),
+        ("Compact DeNovo", r55["Gen_DeNovo_Compact_15c_Workshop"], "#059669"),
+        ("Compact Ledger", r55["Cipher_Compact_Lossless_15c_Ledger"], "#2563eb"),
+        ("Celsus Latin", r55["Natural_Latin_Celsus"], "#64748b"),
+    ]
+    bx0 = 152.0
+    for idx, (lbl, d55, col) in enumerate(comp_rows):
+        yc = 328 + idx * 30
+        g55 = d55["redundancy_gains_lzma_bpc"]
+        bpc0 = d55["original_bpc"]["lzma_bpc"]
+        w_tot = min(max(g55["total_within_line_word_order_gain"] * 520.0, 4.0), 175.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{w_tot:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(
+            f'  <text x="{bx0 + w_tot + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.2px">LZMA {bpc0:.2f}b | WordΔ={g55["total_within_line_word_order_gain"]:+.3f}b</text>'
+        )
+    prox55 = r55["multiscale_lzma_profile_l2_distance_to_ms408"]
+    lines.append(
+        f'  <text x="40" y="460" class="axis" style="font-size:8.6px">4-Scale LZMA Profile L2 Dist to MS 408: DeNovo={prox55["Gen_DeNovo_Compact_15c_Workshop"]:.3f}, Ledger={prox55["Cipher_Compact_Lossless_15c_Ledger"]:.3f} vs Latin={prox55["Natural_Latin_Celsus"]:.3f}</text>'
+    )
+
+    # Panel C (Top-Right): exp56 Zodiac 294 Nymphs (@Lz) & Pharma Jars (@Lc) vs Plants (@Lf)
+    lines.append('  <rect x="466" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="76" class="subtitle">C. Non-Prose @L Labels: Zodiac Nymphs &amp; Pharma Jars (exp56)</text>')
+    a56 = r56["56A_zodiac_nymph_labels_anatomy"]
+    b56 = r56["56B_pharma_jar_vs_plant_and_label_classes"]
+    jp56 = b56["pharma_lc_jars_vs_lf_plants"]
+    cp56 = b56["five_specialized_label_class_profiles"]
+    lines.append(
+        f'  <text x="482" y="98" class="val" style="font-size:9.0px;fill:#059669">• Zodiac @Lz (n={a56["n_zodiac_lz_labels"]}): Clockwise d&lt;=1 z = {a56["clockwise_d1_z"]:+.2f} (p={a56["clockwise_d1_perm_p"]:.4f}), Hapax={a56["zodiac_label_hapax_pct"]:.1f}%</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="116" class="axis" style="font-size:8.8px;fill:#1e293b">• Pharma @Lc Jars ({jp56["lc_mean_len_chars"]:.2f}c, -r/-l {jp56["lc_ends_r_or_l_pct"]:.1f}%) vs @Lf Plants ({jp56["lf_mean_len_chars"]:.2f}c, -r/-l {jp56["lf_ends_r_or_l_pct"]:.1f}%, p={jp56["mannwhitney_p_word_len"]:.1e})</text>'
+    )
+    lines.append('  <line x1="480" y1="128" x2="882" y2="128" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="145" class="badge" style="fill:#334155">Peeled-Stem Attestation in @P Body Prose across @L Classes:</text>')
+    cx0 = 568.0
+    for idx, k_tag in enumerate(("Ln", "Ls", "Lz", "Lf", "Lc")):
+        if k_tag not in cp56:
+            continue
+        pct = cp56[k_tag]["peeled_stem_in_prose_pct"]
+        yc = 164 + idx * 18
+        bw = pct * 2.2
+        col = "#dc2626" if k_tag == "Lc" else "#2563eb"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:8.6px">@{k_tag}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{max(bw, 3.0):.1f}" height="8.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + max(bw, 3.0) + 5:.1f}" y="{yc + 3}" class="val" style="font-size:8.3px">{pct:.1f}% (n={cp56[k_tag]["n_labels"]})</text>')
+
+    # Panel D (Bottom-Right): exp57 Held-Out Folio Joint Predictive Stack (206 Unseen Folios)
+    lines.append('  <rect x="466" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Held-Out Folio Predictive Progression (206 Folios, exp57)</text>')
+    a57 = r57["57A_heldout_folio_stem_distribution_prediction"]
+    b57 = r57["57B_heldout_folio_generative_word_stack"]
+    ce57 = b57["cross_entropy_bits_per_word"]
+    m0_val = ce57["M0_Global_OpenVocab"]
+    steps57 = [
+        ("+Vorlage (M1)", m0_val - ce57["M1_Plus_Section_Vorlage"]),
+        ("+Slot/Bound (M2)", m0_val - ce57["M2_Plus_Slot_And_Boundaries"]),
+        ("+Inline Domino (M3)", m0_val - ce57["M3_Plus_Inline_Domino_Reset"]),
+        ("+2-Line Cache (M4)", m0_val - ce57["M4_Plus_2Line_Cache"]),
+    ]
+    dx0 = 612.0
+    for idx, (lbl, gain) in enumerate(steps57):
+        yc = 328 + idx * 24
+        bw = max(gain * 560.0, 4.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.4px">+{gain:.3f} b/word</text>')
+    cj = a57["conjoint_bifolio_partner_subset"]
+    lines.append(
+        f'  <text x="482" y="438" class="val" style="font-size:8.8px;fill:#2563eb">• Opposite Conjoint Bifolio Stem Gain (n={cj["n_folios_with_held_in_conjoint_partner"]}): +{cj["mean_gain_bits_per_stem"]:.3f} b/stem (p={cj["wilcoxon_p"]:.2e})</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="458" class="axis" style="font-size:8.6px">• Total Unseen-Folio Generative Gain (M0→M4): +{b57["total_oos_gain_M4_over_M0_bits_per_word"]:.3f} b/word (Wilcoxon p={b57["wilcoxon_p_M4_over_M0"]:.2e})</text>'
+    )
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Compact (~4.9c) workshop &amp; lossless ledger clear 17 gates; @Lc jars diverge from @Lf plants; every layer predicts unseen pages.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig16_exp58_59(r58: dict, r59: dict) -> str:
+    W, H = 920, 480
+    lines = _svg_header(W, H, "Fig. 16 — Multimodal v3.0: Primary RGB Scan Pixels vs. Peeled Stems across 132 Folios (exp58–59)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 16. Multimodal v3.0: Herbal Pixel-to-Stem Mantel Collapse &amp; Pigment/Pool Grounding Audit (exp58–59)</text>'
+    )
+
+    # Panel A (Left): exp58 6,216-Pair Herbal Mantel Collapse under Dialect/Scribe/Quire Controls
+    lines.append('  <rect x="24" y="54" width="424" height="392" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="78" class="subtitle">A. 112-Folio Herbal Visual×Stem Mantel Hierarchy (6,216 Pairs, exp58)</text>')
+    h58 = r58["58A_visual_to_lexical_mantel_hierarchy"]
+    v16 = h58["16D_botanical_pigment_vector"]
+    v32 = h58["32D_spatial_opponent_patch_embedding"]
+    s4 = h58["Slot4_line_closing_stems_dialect_scribe_stratified"]
+    tw = r58["58B_pixel_visual_twins_audit"]
+
+    m_bars = [
+        ("16D Naive (Uncontrolled)", v16["Regime0_Naive_Uncontrolled"]["z_score"], v16["Regime0_Naive_Uncontrolled"]["perm_p_one_sided_pos"], "#dc2626"),
+        ("16D Dialect+Scribe Ctrl", v16["Regime1_Dialect_And_Scribe_Stratified"]["z_score"], v16["Regime1_Dialect_And_Scribe_Stratified"]["perm_p_one_sided_pos"], "#f59e0b"),
+        ("16D Cross-Quire Strict", v16["Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified"]["z_score"], v16["Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified"]["perm_p_one_sided_pos"], "#059669"),
+        ("32D Naive (Uncontrolled)", v32["Regime0_Naive_Uncontrolled"]["z_score"], v32["Regime0_Naive_Uncontrolled"]["perm_p_one_sided_pos"], "#dc2626"),
+        ("32D Dialect+Scribe Ctrl", v32["Regime1_Dialect_And_Scribe_Stratified"]["z_score"], v32["Regime1_Dialect_And_Scribe_Stratified"]["perm_p_one_sided_pos"], "#64748b"),
+        ("Slot-4 Dialect+Scribe Ctrl", s4["z_score"], s4["perm_p_one_sided_pos"], "#64748b"),
+    ]
+    mx0 = 192.0
+    for idx, (lbl, zv, pv, col) in enumerate(m_bars):
+        yc = 114 + idx * 38
+        bw = max(zv * 26.0, 4.0)
+        lines.append(f'  <text x="{mx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{mx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{mx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:8.5px">z={zv:+.2f} (p={pv:.4f})</text>')
+
+    lines.append('  <line x1="40" y1="350" x2="430" y2="350" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="374" class="val" style="font-size:9.0px;fill:#1e293b">• Top-20 Pixel Visual Twins (Same Dialect+Scribe, Diff Sheet):</text>'
+    )
+    lines.append(
+        f'  <text x="48" y="396" class="axis" style="font-size:8.9px">Rare Peeled-Stem Jaccard = {tw["top20_rare_stem_jaccard_pct"]:.2f}% vs {tw["background_same_dialect_scribe_jaccard_pct"]:.2f}% bg (p = {tw["perm_p_twins_gt_background"]:.3f} NULL)</text>'
+    )
+    lines.append(
+        '  <text x="48" y="420" class="axis" style="font-size:8.6px">Confirms exp25B (11 human twins, p=0.655) across all 6,216 computer-vision pairs!</text>'
+    )
+
+    # Panel B (Right): exp59 Currier A/B Palette Confound, 684-Test FDR Grid & Quire-13 Balneo Pools
+    lines.append('  <rect x="466" y="54" width="430" height="392" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="78" class="subtitle">B. Palette Confound, 684-Test FDR Grid &amp; Balneo Pools (exp59)</text>')
+    p59 = r59["59A_currier_ab_herbal_palette_confound_audit"]["traits"]
+    g59 = r59["59B_stratified_botanical_trait_x_stem_fdr_scan"]
+    b59 = r59["59C_single_scribe_quire13_balneo_pool_mantel"]
+
+    lines.append('  <text x="482" y="104" class="badge" style="fill:#dc2626">1. Why Naive Mantel Spikes: Physical Currier A vs B Palette Shift!</text>')
+    lines.append(
+        f'  <text x="490" y="126" class="axis" style="font-size:8.9px;fill:#1e293b">• Red/Crimson Paint: Currier A = {p59["red_crimson_pct"]["currier_A_mean"]:.2f}% vs Currier B = {p59["red_crimson_pct"]["currier_B_mean"]:.2f}% (+51%, p = {p59["red_crimson_pct"]["mannwhitney_p"]:.4f})</text>'
+    )
+    lines.append(
+        f'  <text x="490" y="146" class="axis" style="font-size:8.9px;fill:#1e293b">• Green Foliage Paint: Currier A = {p59["green_foliage_pct"]["currier_A_mean"]:.2f}% vs Currier B = {p59["green_foliage_pct"]["currier_B_mean"]:.2f}% (p = {p59["green_foliage_pct"]["mannwhitney_p"]:.3f})</text>'
+    )
+    lines.append('  <line x1="480" y1="164" x2="882" y2="164" stroke="#cbd5e1" stroke-width="1"/>')
+
+    lines.append('  <text x="482" y="188" class="badge" style="fill:#2563eb">2. 6 Botanical Traits × 114 Stems = 684 Multimodal Grounding Tests:</text>')
+    n_raw = g59["n_uncontrolled_raw_p_lt_0005"]
+    n_fdr = g59["n_surviving_dialect_scribe_stratified_bh_fdr_005"]
+    lines.append(f'  <text x="652" y="216" text-anchor="end" class="axis">Uncontrolled p&lt;0.005</text><rect x="660" y="206" width="{max(n_raw * 9.0, 4.0):.1f}" height="12" rx="2" fill="#f59e0b"/><text x="{660 + max(n_raw * 9.0, 4.0) + 6:.1f}" y="216" class="val" style="font-size:8.8px">{n_raw} apparent hits</text>')
+    lines.append(f'  <text x="652" y="242" text-anchor="end" class="axis">Stratified BH-FDR&lt;0.05</text><rect x="660" y="232" width="{max(n_fdr * 9.0, 4.0):.1f}" height="12" rx="2" fill="#059669"/><text x="670" y="242" class="val" style="font-size:8.8px">{n_fdr} / 684 survive (best q={g59["top10_stratified_associations"][0]["bh_fdr_q"]:.2f})</text>')
+
+    lines.append('  <line x1="480" y1="268" x2="882" y2="268" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="292" class="badge" style="fill:#0f172a">3. Zero-Confound Quire-13 Balneological Pool Test (100% Scribe 2, B):</text>')
+    lines.append(
+        f'  <text x="490" y="316" class="axis" style="font-size:8.9px;fill:#1e293b">• Green Pool Coverage Range across {b59["n_balneo_folios"]} pages: {b59["green_pool_pct_range"][0]:.2f}% – {b59["green_pool_pct_range"][1]:.2f}%</text>'
+    )
+    lines.append(
+        f'  <text x="490" y="338" class="val" style="font-size:9.0px;fill:#059669">• Pool Color vs. Peeled-Stem Mantel r = {b59["pool_color_vs_stem_mantel_r"]:+.4f} (perm p = {b59["perm_p"]:.3f} NULL)</text>'
+    )
+    lines.append(
+        '  <text x="490" y="368" class="axis" style="font-size:8.6px">Macro-sections govern Vorlagen, while page-level drawings decouple from prose stems</text>'
+    )
+    lines.append(
+        '  <text x="490" y="386" class="axis" style="font-size:8.6px">(consistent with medieval workshop copying from text exemplars onto pre-drawn sheets).</text>'
+    )
+    lines.append(
+        '  <text x="28" y="466" class="note">Takeaway: Primary scan pixels expose a real Currier A/B red-paint shift (p=0.0059); controlling dialect, scribe &amp; quire eliminates spurious visual-stem coupling.</text>'
     )
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
@@ -1837,6 +2043,12 @@ def generate_figures() -> list[Path]:
     r51 = json.loads((RESULTS_DIR / "exp51_adversarial_critic_and_mahalanobis.json").read_text(encoding="utf-8"))
     r52 = json.loads((RESULTS_DIR / "exp52_paleographic_doubt_and_confusion.json").read_text(encoding="utf-8"))
     r53 = json.loads((RESULTS_DIR / "exp53_rosettes_foldout_diagnosis.json").read_text(encoding="utf-8"))
+    r54 = json.loads((RESULTS_DIR / "exp54_compact_17gate_rematch.json").read_text(encoding="utf-8"))
+    r55 = json.loads((RESULTS_DIR / "exp55_nonlinear_compression_audit.json").read_text(encoding="utf-8"))
+    r56 = json.loads((RESULTS_DIR / "exp56_zodiac_nymphs_and_jar_labels.json").read_text(encoding="utf-8"))
+    r57 = json.loads((RESULTS_DIR / "exp57_heldout_folio_prediction.json").read_text(encoding="utf-8"))
+    r58 = json.loads((RESULTS_DIR / "exp58_multimodal_herbal_mantel.json").read_text(encoding="utf-8"))
+    r59 = json.loads((RESULTS_DIR / "exp59_multimodal_pigment_and_balneo.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -1853,6 +2065,8 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig12_exp42_45_loqo_denovo_seams_and_pages.svg", build_fig12_exp42_45(r42, r43, r44, r45)),
         (FIGURES_DIR / "fig13_exp46_49_calibration_reseg_cutouts_and_ledger.svg", build_fig13_exp46_49(r46, r47, r48, r49)),
         (FIGURES_DIR / "fig14_exp50_53_relational_critic_doubt_and_rosettes.svg", build_fig14_exp50_53(r50, r51, r52, r53)),
+        (FIGURES_DIR / "fig15_exp54_57_compact_17gate_lzma_labels_and_oos.svg", build_fig15_exp54_57(r54, r55, r56, r57)),
+        (FIGURES_DIR / "fig16_exp58_59_multimodal_pixels_and_pigments.svg", build_fig16_exp58_59(r58, r59)),
     ]
     written = []
     for path, content in outputs:

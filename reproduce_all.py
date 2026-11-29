@@ -69,6 +69,12 @@ from exp50_relational_slot_coupling_tiebreaker import run_exp50
 from exp51_adversarial_gate15_critic_and_bootstrap_dist import run_exp51, sync_benchmark_v26
 from exp52_paleographic_glyph_doubt_and_confusion_map import run_exp52
 from exp53_rosettes_foldout_structural_diagnosis import run_exp53
+from exp54_compact_17gate_adversarial_rematch import run_exp54
+from exp55_nonlinear_compression_and_shuffle_audit import run_exp55
+from exp56_zodiac_nymphs_and_pharma_jar_labels import run_exp56
+from exp57_heldout_folio_joint_prediction import run_exp57
+from exp58_multimodal_herbal_visual_mantel import run_exp58
+from exp59_multimodal_pigment_root_and_balneo_grounding import run_exp59
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -85,7 +91,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode: execute core structural + exp42–exp53 + FDR audit + figures from scratch while reusing cached multi-codex MC sweeps.",
+        help="Fast CI mode: execute core structural + exp42–exp59 + FDR audit + figures from scratch while reusing cached multi-codex MC sweeps.",
     )
     args = parser.parse_args()
 
@@ -94,7 +100,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v2.6.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v3.0.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -147,6 +153,12 @@ def main():
     r51 = _cached("exp51_adversarial_critic_and_mahalanobis.json") if args.ci_fast else run_exp51()
     r52 = run_exp52()
     r53 = run_exp53()
+    r54 = _cached("exp54_compact_17gate_rematch.json") if args.ci_fast else run_exp54()
+    r55 = _cached("exp55_nonlinear_compression_audit.json") if args.ci_fast else run_exp55()
+    r56 = run_exp56()
+    r57 = run_exp57()
+    r58 = run_exp58()
+    r59 = run_exp59()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -161,7 +173,7 @@ def main():
     sync_benchmark_v26()
 
     manifest = {
-        "version": "2.6.0",
+        "version": "3.0.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -260,6 +272,15 @@ def main():
             "exp52_morph_vs_paleo_indel_fisher_p": r52["52B_transcriber_confusion_vs_morphological_d1"]["fisher_p_indel_vs_sub"],
             "exp53_quire_n_blind_template_r": r53["53A_quire_n_and_fros_protocol_conformance"]["quire_n_prose_blind_5slot_template_r"],
             "exp53_fros_closest_section": r53["53B_rosettes_cross_section_lexical_bridges"]["fRos_9circle_map_face_H4"]["closest_vorlage_section"],
+            "exp54_compact_denovo_gates_of_17": r54["54A_seventeen_gate_showdown"]["Gen_DeNovo_Compact_15c_Workshop"]["n_gates_passed_17"],
+            "exp54_compact_ledger_gates_of_17": r54["54A_seventeen_gate_showdown"]["Cipher_Compact_Lossless_15c_Ledger"]["scorecard_17gate"]["n_gates_passed_17"],
+            "exp54_compact_ledger_keyed_acc_pct": r54["54A_seventeen_gate_showdown"]["Cipher_Compact_Lossless_15c_Ledger"]["lossless_decodability_verification"]["keyed_exact_token_recovery_pct"],
+            "exp55_ms408_lzma_bpc": r55["Voynich_MS408_Real"]["original_bpc"]["lzma_bpc"],
+            "exp56_zodiac_clockwise_d1_p": r56["56A_zodiac_nymph_labels_anatomy"]["clockwise_d1_perm_p"],
+            "exp56_pharma_jar_vs_plant_len_p": r56["56B_pharma_jar_vs_plant_and_label_classes"]["pharma_lc_jars_vs_lf_plants"]["mannwhitney_p_word_len"],
+            "exp57_oos_m4_over_m0_gain_bpw": r57["57B_heldout_folio_generative_word_stack"]["total_oos_gain_M4_over_M0_bits_per_word"],
+            "exp58_herbal_cross_quire_mantel_p": r58["58A_visual_to_lexical_mantel_hierarchy"]["16D_botanical_pigment_vector"]["Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified"]["perm_p_one_sided_pos"],
+            "exp59_herbal_stratified_fdr_survivors": r59["59B_stratified_botanical_trait_x_stem_fdr_scan"]["n_surviving_dialect_scribe_stratified_bh_fdr_005"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

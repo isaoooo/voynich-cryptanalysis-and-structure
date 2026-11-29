@@ -1,0 +1,157 @@
+{
+  "59A_currier_ab_herbal_palette_confound_audit": {
+    "n_currier_A_herbal_scans": 87,
+    "n_currier_B_herbal_scans": 24,
+    "traits": {
+      "blue_pigment_pct": {
+        "currier_A_mean": 3.7713,
+        "currier_B_mean": 2.3833,
+        "mannwhitney_p": 0.004929329350138735
+      },
+      "red_crimson_pct": {
+        "currier_A_mean": 2.6904,
+        "currier_B_mean": 4.0624,
+        "mannwhitney_p": 0.005881615474961154
+      },
+      "green_foliage_pct": {
+        "currier_A_mean": 3.2327,
+        "currier_B_mean": 3.4509,
+        "mannwhitney_p": 0.9002395979592162
+      },
+      "root_to_canopy_ratio": {
+        "currier_A_mean": 1.6268,
+        "currier_B_mean": 2.5922,
+        "mannwhitney_p": 0.0013146430868324678
+      },
+      "leaf_edge_serration_ratio": {
+        "currier_A_mean": 34.5268,
+        "currier_B_mean": 31.8489,
+        "mannwhitney_p": 0.06615085314507546
+      },
+      "root_branching_edge_ratio": {
+        "currier_A_mean": 19.0801,
+        "currier_B_mean": 21.1784,
+        "mannwhitney_p": 0.25025996123537386
+      }
+    }
+  },
+  "59B_stratified_botanical_trait_x_stem_fdr_scan": {
+    "n_visual_traits": 6,
+    "n_candidate_peeled_stems_ge12_folios": 114,
+    "n_total_grid_tests": 684,
+    "n_uncontrolled_raw_p_lt_0005": 13,
+    "n_surviving_dialect_scribe_stratified_bh_fdr_005": 0,
+    "top10_stratified_associations": [
+      {
+        "visual_trait": "green_foliage_pct",
+        "peeled_stem": "ctho",
+        "n_herbal_folios_present": 18,
+        "uncontrolled_spearman_r": -0.1561,
+        "uncontrolled_p": 0.10021,
+        "stratified_rank_r": -0.3043,
+        "stratified_perm_p": 0.0005,
+        "bh_fdr_q": 0.34183
+      },
+      {
+        "visual_trait": "blue_pigment_pct",
+        "peeled_stem": "qoty",
+        "n_herbal_folios_present": 23,
+        "uncontrolled_spearman_r": 0.2936,
+        "uncontrolled_p": 0.00168,
+        "stratified_rank_r": 0.3078,
+        "stratified_perm_p": 0.002,
+        "bh_fdr_q": 0.34183
+      },
+      {
+        "visual_trait": "green_foliage_pct",
+        "peeled_stem": "teol",
+        "n_herbal_folios_present": 14,
+        "uncontrolled_spearman_r": -0.187,
+        "uncontrolled_p": 0.04832,
+        "stratified_rank_r": -0.2994,
+        "stratified_perm_p": 0.002,
+        "bh_fdr_q": 0.34183
+      },
+      {
+        "visual_trait": "green_foliage_pct",
+        "peeled_stem": "otol",
+        "n_herbal_folios_present": 29,
+        "uncontrolled_spearman_r": -0.1922,
+        "uncontrolled_p": 0.04237,
+        "stratified_rank_r": -0.3004,
+        "stratified_perm_p": 0.0025,
+        "bh_fdr_q": 0.34183
+      },
+      {
+        "visual_trait": "green_foliage_pct",
+        "peeled_stem": "otor",
+        "n_herbal_folios_present": 15,
+        "uncontrolled_spearman_r": -0.1065,
+        "uncontrolled_p": 0.26386,
+        "stratified_rank_r": -0.2946,
+        "stratified_perm_p": 0.0025,
+        "bh_fdr_q": 0.34183
+      },
+      {
+        "visual_trait": "green_foliage_pct",
+        "peeled_stem": "chos",
+        "n_herbal_folios_present": 14,
+        "uncontrolled_spearman_r": -0.0801,
+        "uncontrolled_p": 0.40108,
+        "stratified_rank_r": -0.2668,
+        "stratified_perm_p": 0.0035,
+        "bh_fdr_q": 0.35811
+      },
+      {
+        "visual_trait": "green_foliage_pct",
+        "peeled_stem": "char",
+        "n_herbal_folios_present": 33,
+        "uncontrolled_spearman_r": -0.1481,
+        "uncontrolled_p": 0.11915,
+        "stratified_rank_r": -0.2844,
+        "stratified_perm_p": 0.0045,
+        "bh_fdr_q": 0.35811
+      },
+      {
+        "visual_trait": "green_foliage_pct",
+        "peeled_stem": "cthol",
+        "n_herbal_folios_present": 32,
+        "uncontrolled_spearman_r": -0.1275,
+        "uncontrolled_p": 0.18043,
+        "stratified_rank_r": -0.2875,
+        "stratified_perm_p": 0.0055,
+        "bh_fdr_q": 0.35811
+      },
+      {
+        "visual_trait": "green_foliage_pct",
+        "peeled_stem": "sheo",
+        "n_herbal_folios_present": 15,
+        "uncontrolled_spearman_r": -0.1367,
+        "uncontrolled_p": 0.15056,
+        "stratified_rank_r": -0.2565,
+        "stratified_perm_p": 0.0065,
+        "bh_fdr_q": 0.35811
+      },
+      {
+        "visual_trait": "green_foliage_pct",
+        "peeled_stem": "chear",
+        "n_herbal_folios_present": 15,
+        "uncontrolled_spearman_r": -0.0492,
+        "uncontrolled_p": 0.60681,
+        "stratified_rank_r": -0.2554,
+        "stratified_perm_p": 0.0065,
+        "bh_fdr_q": 0.35811
+      }
+    ]
+  },
+  "59C_single_scribe_quire13_balneo_pool_mantel": {
+    "n_balneo_folios": 19,
+    "n_pairs": 171,
+    "green_pool_pct_range": [
+      0.0,
+      6.86
+    ],
+    "pool_color_vs_stem_mantel_r": -0.1122,
+    "perm_p": 0.77769
+  }
+}

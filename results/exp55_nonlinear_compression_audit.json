@@ -1,0 +1,219 @@
+{
+  "Voynich_MS408_Real": {
+    "n_evaluated_bytes": 140000,
+    "original_bpc": {
+      "zlib_bpc": 2.5711,
+      "bz2_bpc": 2.2995,
+      "lzma_bpc": 2.392
+    },
+    "folio_shuffled_bpc": {
+      "zlib_bpc": 2.5858,
+      "bz2_bpc": 2.2781,
+      "lzma_bpc": 2.4024
+    },
+    "within_folio_line_shuffled_bpc": {
+      "zlib_bpc": 2.573,
+      "bz2_bpc": 2.3023,
+      "lzma_bpc": 2.3967
+    },
+    "within_line_word_shuffled_bpc": {
+      "zlib_bpc": 2.656,
+      "bz2_bpc": 2.4054,
+      "lzma_bpc": 2.4783
+    },
+    "within_word_char_shuffled_bpc": {
+      "zlib_bpc": 4.0565,
+      "bz2_bpc": 3.7816,
+      "lzma_bpc": 3.8443
+    },
+    "redundancy_gains_lzma_bpc": {
+      "quire_section_folio_order_gain": 0.0104,
+      "within_folio_line_order_gain": 0.0047,
+      "within_line_word_order_gain_over_line_shuf": 0.0816,
+      "total_within_line_word_order_gain": 0.0863,
+      "internal_word_morphology_gain": 1.366,
+      "line_order_gain_z": 2.61,
+      "word_order_gain_z": 50.37
+    },
+    "redundancy_gains_bz2_bpc": {
+      "within_folio_line_order_gain": 0.0028,
+      "total_within_line_word_order_gain": 0.1059,
+      "internal_word_morphology_gain": 1.3762
+    }
+  },
+  "Gen_DeNovo_Compact_15c_Workshop": {
+    "n_evaluated_bytes": 140000,
+    "original_bpc": {
+      "zlib_bpc": 2.4572,
+      "bz2_bpc": 2.0343,
+      "lzma_bpc": 2.2807
+    },
+    "folio_shuffled_bpc": {
+      "zlib_bpc": 2.5101,
+      "bz2_bpc": 2.031,
+      "lzma_bpc": 2.3077
+    },
+    "within_folio_line_shuffled_bpc": {
+      "zlib_bpc": 2.4589,
+      "bz2_bpc": 2.0312,
+      "lzma_bpc": 2.2832
+    },
+    "within_line_word_shuffled_bpc": {
+      "zlib_bpc": 2.5464,
+      "bz2_bpc": 2.1055,
+      "lzma_bpc": 2.3636
+    },
+    "within_word_char_shuffled_bpc": {
+      "zlib_bpc": 4.1913,
+      "bz2_bpc": 3.8706,
+      "lzma_bpc": 3.941
+    },
+    "redundancy_gains_lzma_bpc": {
+      "quire_section_folio_order_gain": 0.027,
+      "within_folio_line_order_gain": 0.0025,
+      "within_line_word_order_gain_over_line_shuf": 0.0804,
+      "total_within_line_word_order_gain": 0.0829,
+      "internal_word_morphology_gain": 1.5774,
+      "line_order_gain_z": 1.78,
+      "word_order_gain_z": 28.91
+    },
+    "redundancy_gains_bz2_bpc": {
+      "within_folio_line_order_gain": -0.0031,
+      "total_within_line_word_order_gain": 0.0712,
+      "internal_word_morphology_gain": 1.7651
+    }
+  },
+  "Cipher_Compact_Lossless_15c_Ledger": {
+    "n_evaluated_bytes": 140000,
+    "original_bpc": {
+      "zlib_bpc": 2.3068,
+      "bz2_bpc": 1.8415,
+      "lzma_bpc": 2.125
+    },
+    "folio_shuffled_bpc": {
+      "zlib_bpc": 2.3512,
+      "bz2_bpc": 1.8497,
+      "lzma_bpc": 2.1496
+    },
+    "within_folio_line_shuffled_bpc": {
+      "zlib_bpc": 2.3071,
+      "bz2_bpc": 1.8426,
+      "lzma_bpc": 2.1282
+    },
+    "within_line_word_shuffled_bpc": {
+      "zlib_bpc": 2.3892,
+      "bz2_bpc": 1.9063,
+      "lzma_bpc": 2.2069
+    },
+    "within_word_char_shuffled_bpc": {
+      "zlib_bpc": 4.1634,
+      "bz2_bpc": 3.8625,
+      "lzma_bpc": 3.9126
+    },
+    "redundancy_gains_lzma_bpc": {
+      "quire_section_folio_order_gain": 0.0246,
+      "within_folio_line_order_gain": 0.0032,
+      "within_line_word_order_gain_over_line_shuf": 0.0787,
+      "total_within_line_word_order_gain": 0.0819,
+      "internal_word_morphology_gain": 1.7057,
+      "line_order_gain_z": 1.81,
+      "word_order_gain_z": 54.43
+    },
+    "redundancy_gains_bz2_bpc": {
+      "within_folio_line_order_gain": 0.0011,
+      "total_within_line_word_order_gain": 0.0648,
+      "internal_word_morphology_gain": 1.9562
+    }
+  },
+  "Gen_LineReset_Domino_FST": {
+    "n_evaluated_bytes": 140000,
+    "original_bpc": {
+      "zlib_bpc": 2.1028,
+      "bz2_bpc": 1.514,
+      "lzma_bpc": 1.5275
+    },
+    "folio_shuffled_bpc": {
+      "zlib_bpc": 2.1105,
+      "bz2_bpc": 1.517,
+      "lzma_bpc": 1.5278
+    },
+    "within_folio_line_shuffled_bpc": {
+      "zlib_bpc": 2.1039,
+      "bz2_bpc": 1.5173,
+      "lzma_bpc": 1.5271
+    },
+    "within_line_word_shuffled_bpc": {
+      "zlib_bpc": 2.171,
+      "bz2_bpc": 1.5682,
+      "lzma_bpc": 1.5747
+    },
+    "within_word_char_shuffled_bpc": {
+      "zlib_bpc": 4.0878,
+      "bz2_bpc": 3.4145,
+      "lzma_bpc": 3.0446
+    },
+    "redundancy_gains_lzma_bpc": {
+      "quire_section_folio_order_gain": 0.0003,
+      "within_folio_line_order_gain": -0.0004,
+      "within_line_word_order_gain_over_line_shuf": 0.0476,
+      "total_within_line_word_order_gain": 0.0472,
+      "internal_word_morphology_gain": 1.4699,
+      "line_order_gain_z": -0.22,
+      "word_order_gain_z": 25.11
+    },
+    "redundancy_gains_bz2_bpc": {
+      "within_folio_line_order_gain": 0.0033,
+      "total_within_line_word_order_gain": 0.0542,
+      "internal_word_morphology_gain": 1.8463
+    }
+  },
+  "Natural_Latin_Celsus": {
+    "n_evaluated_bytes": 140000,
+    "original_bpc": {
+      "zlib_bpc": 2.9345,
+      "bz2_bpc": 2.1854,
+      "lzma_bpc": 2.1045
+    },
+    "folio_shuffled_bpc": {
+      "zlib_bpc": 2.974,
+      "bz2_bpc": 2.1815,
+      "lzma_bpc": 2.1293
+    },
+    "within_folio_line_shuffled_bpc": {
+      "zlib_bpc": 2.9415,
+      "bz2_bpc": 2.1872,
+      "lzma_bpc": 2.1135
+    },
+    "within_line_word_shuffled_bpc": {
+      "zlib_bpc": 3.0224,
+      "bz2_bpc": 2.247,
+      "lzma_bpc": 2.1799
+    },
+    "within_word_char_shuffled_bpc": {
+      "zlib_bpc": 4.4611,
+      "bz2_bpc": 3.785,
+      "lzma_bpc": 3.2327
+    },
+    "redundancy_gains_lzma_bpc": {
+      "quire_section_folio_order_gain": 0.0248,
+      "within_folio_line_order_gain": 0.009,
+      "within_line_word_order_gain_over_line_shuf": 0.0664,
+      "total_within_line_word_order_gain": 0.0754,
+      "internal_word_morphology_gain": 1.0528,
+      "line_order_gain_z": 8.03,
+      "word_order_gain_z": 37.81
+    },
+    "redundancy_gains_bz2_bpc": {
+      "within_folio_line_order_gain": 0.0018,
+      "total_within_line_word_order_gain": 0.0616,
+      "internal_word_morphology_gain": 1.538
+    }
+  },
+  "multiscale_lzma_profile_l2_distance_to_ms408": {
+    "Voynich_MS408_Real": 0.0,
+    "Gen_DeNovo_Compact_15c_Workshop": 0.2121,
+    "Cipher_Compact_Lossless_15c_Ledger": 0.34,
+    "Gen_LineReset_Domino_FST": 0.1099,
+    "Natural_Latin_Celsus": 0.3139
+  }
+}

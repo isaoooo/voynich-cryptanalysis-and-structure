@@ -1,0 +1,33 @@
+{
+  "57A_heldout_folio_stem_distribution_prediction": {
+    "n_evaluated_folios": 206,
+    "cross_entropy_bits_per_stem": {
+      "P0_Global_Unigram": 9.4246,
+      "P1_Plus_Currier_Dialect": 9.1186,
+      "P2_Plus_Section_Vorlage": 9.0577,
+      "P3_Plus_Scribe_Hand": 9.0316
+    },
+    "wilcoxon_p_vorlage_over_dialect": 3.01440145326811e-15,
+    "conjoint_bifolio_partner_subset": {
+      "n_folios_with_held_in_conjoint_partner": 198,
+      "ce_before_bifolio_bits": 9.0301,
+      "ce_with_conjoint_partner_bits": 9.0008,
+      "mean_gain_bits_per_stem": 0.0294,
+      "wilcoxon_p": 4.3973737618394406e-07
+    }
+  },
+  "57B_heldout_folio_generative_word_stack": {
+    "n_evaluated_folios": 206,
+    "cross_entropy_bits_per_word": {
+      "M0_Global_OpenVocab": 11.7747,
+      "M1_Plus_Section_Vorlage": 11.6863,
+      "M2_Plus_Slot_And_Boundaries": 11.5954,
+      "M3_Plus_Inline_Domino_Reset": 11.4713,
+      "M4_Plus_2Line_Cache": 11.4618
+    },
+    "total_oos_gain_M4_over_M0_bits_per_word": 0.3129,
+    "wilcoxon_p_M4_over_M0": 7.283097431625845e-35,
+    "wilcoxon_p_domino_step": 6.877943613532319e-34,
+    "wilcoxon_p_2line_cache_step": 0.03460663169221231
+  }
+}

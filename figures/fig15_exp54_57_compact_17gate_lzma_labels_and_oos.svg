@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 15 — 17-Gate Compact Rematch, LZMA Compression, @L Labels &amp; OOS Folio Prediction (exp54–57)">
+  <title>Fig. 15 — 17-Gate Compact Rematch, LZMA Compression, @L Labels &amp; OOS Folio Prediction (exp54–57)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 15. Compact 17-Gate Rematch (exp54), Multiscale LZMA Redundancy (exp55), @L Labels (exp56) &amp; Held-Out Prediction (exp57)</text>
+  <rect x="24" y="54" width="424" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="76" class="subtitle">A. 17-Gate Compact (~4.9c) Adversarial Rematch (exp54)</text>
+  <text x="178.0" y="108" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">MS 408 Real (@P)</text>
+  <rect x="186.0" y="98" width="82.5" height="11" rx="2" fill="#dc2626"/>
+  <text x="273.5" y="108" class="val" style="font-size:8.3px">17/17 | 4.91c | AUROC=0.50</text>
+  <text x="178.0" y="140" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">Compact DeNovo (exp54)</text>
+  <rect x="186.0" y="130" width="165.0" height="11" rx="2" fill="#059669"/>
+  <text x="356.0" y="140" class="val" style="font-size:8.3px">16/17 | 5.26c | AUROC=1.00</text>
+  <text x="178.0" y="172" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">Compact Ledger (exp54)</text>
+  <rect x="186.0" y="162" width="164.7" height="11" rx="2" fill="#2563eb"/>
+  <text x="355.7" y="172" class="val" style="font-size:8.3px">17/17 | 5.58c | AUROC=1.00</text>
+  <text x="178.0" y="204" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">Legacy exp46 (Long 9.1c)</text>
+  <rect x="186.0" y="194" width="165.0" height="11" rx="2" fill="#94a3b8"/>
+  <text x="356.0" y="204" class="val" style="font-size:8.3px">14/17 | 9.13c | AUROC=1.00</text>
+  <text x="40" y="244" class="axis" style="font-size:8.6px">Compact Ledger: 100.00% lossless keyed recovery (6.56 b/tok) inside 5.58c words!</text>
+  <rect x="24" y="276" width="424" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Nonlinear LZMA Shuffle Redundancy Profile (exp55)</text>
+  <text x="144.0" y="332" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">MS 408 Real</text>
+  <rect x="152.0" y="322" width="44.9" height="11" rx="2" fill="#dc2626"/>
+  <text x="201.9" y="332" class="val" style="font-size:8.2px">LZMA 2.39b | WordΔ=+0.086b</text>
+  <text x="144.0" y="362" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">Compact DeNovo</text>
+  <rect x="152.0" y="352" width="43.1" height="11" rx="2" fill="#059669"/>
+  <text x="200.1" y="362" class="val" style="font-size:8.2px">LZMA 2.28b | WordΔ=+0.083b</text>
+  <text x="144.0" y="392" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">Compact Ledger</text>
+  <rect x="152.0" y="382" width="42.6" height="11" rx="2" fill="#2563eb"/>
+  <text x="199.6" y="392" class="val" style="font-size:8.2px">LZMA 2.12b | WordΔ=+0.082b</text>
+  <text x="144.0" y="422" text-anchor="end" class="axis" style="font-size:8.8px;fill:#1e293b">Celsus Latin</text>
+  <rect x="152.0" y="412" width="39.2" height="11" rx="2" fill="#64748b"/>
+  <text x="196.2" y="422" class="val" style="font-size:8.2px">LZMA 2.10b | WordΔ=+0.075b</text>
+  <text x="40" y="460" class="axis" style="font-size:8.6px">4-Scale LZMA Profile L2 Dist to MS 408: DeNovo=0.212, Ledger=0.340 vs Latin=0.314</text>
+  <rect x="466" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="76" class="subtitle">C. Non-Prose @L Labels: Zodiac Nymphs &amp; Pharma Jars (exp56)</text>
+  <text x="482" y="98" class="val" style="font-size:9.0px;fill:#059669">• Zodiac @Lz (n=294): Clockwise d&lt;=1 z = +3.59 (p=0.0020), Hapax=73.1%</text>
+  <text x="482" y="116" class="axis" style="font-size:8.8px;fill:#1e293b">• Pharma @Lc Jars (6.94c, -r/-l 8.3%) vs @Lf Plants (5.79c, -r/-l 31.2%, p=4.2e-05)</text>
+  <line x1="480" y1="128" x2="882" y2="128" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="145" class="badge" style="fill:#334155">Peeled-Stem Attestation in @P Body Prose across @L Classes:</text>
+  <text x="560.0" y="167" text-anchor="end" class="axis" style="font-size:8.6px">@Ln</text>
+  <rect x="568.0" y="159" width="188.1" height="8.5" rx="2" fill="#2563eb"/>
+  <text x="761.1" y="167" class="val" style="font-size:8.3px">85.5% (n=62)</text>
+  <text x="560.0" y="185" text-anchor="end" class="axis" style="font-size:8.6px">@Ls</text>
+  <rect x="568.0" y="177" width="136.8" height="8.5" rx="2" fill="#2563eb"/>
+  <text x="709.8" y="185" class="val" style="font-size:8.3px">62.2% (n=74)</text>
+  <text x="560.0" y="203" text-anchor="end" class="axis" style="font-size:8.6px">@Lz</text>
+  <rect x="568.0" y="195" width="135.4" height="8.5" rx="2" fill="#2563eb"/>
+  <text x="708.4" y="203" class="val" style="font-size:8.3px">61.6% (n=294)</text>
+  <text x="560.0" y="221" text-anchor="end" class="axis" style="font-size:8.6px">@Lf</text>
+  <rect x="568.0" y="213" width="131.5" height="8.5" rx="2" fill="#2563eb"/>
+  <text x="704.5" y="221" class="val" style="font-size:8.3px">59.8% (n=189)</text>
+  <text x="560.0" y="239" text-anchor="end" class="axis" style="font-size:8.6px">@Lc</text>
+  <rect x="568.0" y="231" width="36.7" height="8.5" rx="2" fill="#dc2626"/>
+  <text x="609.7" y="239" class="val" style="font-size:8.3px">16.7% (n=36)</text>
+  <rect x="466" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Held-Out Folio Predictive Progression (206 Folios, exp57)</text>
+  <text x="604.0" y="332" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">+Vorlage (M1)</text>
+  <rect x="612.0" y="323" width="49.5" height="10" rx="2" fill="#059669"/>
+  <text x="666.5" y="332" class="val" style="font-size:8.4px">+0.088 b/word</text>
+  <text x="604.0" y="356" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">+Slot/Bound (M2)</text>
+  <rect x="612.0" y="347" width="100.4" height="10" rx="2" fill="#059669"/>
+  <text x="717.4" y="356" class="val" style="font-size:8.4px">+0.179 b/word</text>
+  <text x="604.0" y="380" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">+Inline Domino (M3)</text>
+  <rect x="612.0" y="371" width="169.9" height="10" rx="2" fill="#059669"/>
+  <text x="786.9" y="380" class="val" style="font-size:8.4px">+0.303 b/word</text>
+  <text x="604.0" y="404" text-anchor="end" class="axis" style="font-size:8.7px;fill:#1e293b">+2-Line Cache (M4)</text>
+  <rect x="612.0" y="395" width="175.2" height="10" rx="2" fill="#059669"/>
+  <text x="792.2" y="404" class="val" style="font-size:8.4px">+0.313 b/word</text>
+  <text x="482" y="438" class="val" style="font-size:8.8px;fill:#2563eb">• Opposite Conjoint Bifolio Stem Gain (n=198): +0.029 b/stem (p=4.40e-07)</text>
+  <text x="482" y="458" class="axis" style="font-size:8.6px">• Total Unseen-Folio Generative Gain (M0→M4): +0.313 b/word (Wilcoxon p=7.28e-35)</text>
+  <text x="28" y="502" class="note">Takeaway: Compact (~4.9c) workshop &amp; lossless ledger clear 17 gates; @Lc jars diverge from @Lf plants; every layer predicts unseen pages.</text>
+</svg>

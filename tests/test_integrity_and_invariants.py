@@ -57,6 +57,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         for src_rel, fn_name in (
             ("src/exp43_de_novo_14gate_and_arrow_resolution.py", "synthesize_denovo_15c_workshop_codex"),
             ("src/exp46_calibrated_denovo_and_14d_distance.py", "synthesize_calibrated_denovo_15c_workshop_codex"),
+            ("src/exp54_compact_17gate_adversarial_rematch.py", "synthesize_compact_denovo_15c_workshop_codex"),
         ):
             src_dn = (ROOT / src_rel).read_text(encoding="utf-8")
             tree_dn = ast.parse(src_dn)
@@ -176,7 +177,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 54):
+        for i in range(1, 60):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -224,12 +225,25 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig12_exp42_45_loqo_denovo_seams_and_pages.svg",
             "figures/fig13_exp46_49_calibration_reseg_cutouts_and_ledger.svg",
             "figures/fig14_exp50_53_relational_critic_doubt_and_rosettes.svg",
+            "figures/fig15_exp54_57_compact_17gate_lzma_labels_and_oos.svg",
+            "figures/fig16_exp58_59_multimodal_pixels_and_pigments.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
             svg_path = ROOT / rel_svg
             self.assertTrue(svg_path.is_file(), f"Missing {rel_svg}")
-            ET.fromstring(svg_path.read_text(encoding="utf-8"))
+            root_el = ET.fromstring(svg_path.read_text(encoding="utf-8"))
+            vb = root_el.attrib.get("viewBox", "0 0 920 500").split()
+            svg_w = float(vb[2])
+            for el in root_el.iter():
+                tag = el.tag.split("}")[-1]
+                if tag == "rect" and "x" in el.attrib and "width" in el.attrib:
+                    rx = float(el.attrib["x"])
+                    rw = float(el.attrib["width"])
+                    self.assertLessEqual(rx + rw, svg_w + 0.5, f"SVG rect horizontal overflow in {rel_svg}: x={rx}, w={rw}")
+                elif tag == "text" and "x" in el.attrib:
+                    tx = float(el.attrib["x"])
+                    self.assertLessEqual(tx, svg_w - 8.0, f"SVG text x overflow in {rel_svg}: x={tx}")
 
         # Verify exp17-exp26 invariants & README exact entropy sync
         r17 = json.loads((ROOT / "results/exp17_cross_line_priming.json").read_text(encoding="utf-8"))
@@ -426,15 +440,54 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertLess(r53["53A_quire_n_and_fros_protocol_conformance"]["fRos_map_streams_within_locus_domino"]["perm_p"], 0.01)
         self.assertEqual(r53["53B_rosettes_cross_section_lexical_bridges"]["fRos_9circle_map_face_H4"]["closest_vorlage_section"], "Herbal_B")
 
+        r54 = json.loads((ROOT / "results/exp54_compact_17gate_rematch.json").read_text(encoding="utf-8"))
+        self.assertEqual(r54["54A_seventeen_gate_showdown"]["Voynich_MS408_Real"]["n_gates_passed_17"], 17)
+        self.assertEqual(
+            r54["54A_seventeen_gate_showdown"]["Cipher_Compact_Lossless_15c_Ledger"]["scorecard_17gate"]["n_gates_passed_17"],
+            17,
+        )
+        self.assertEqual(
+            r54["54A_seventeen_gate_showdown"]["Cipher_Compact_Lossless_15c_Ledger"]["lossless_decodability_verification"]["keyed_exact_token_recovery_pct"],
+            100.0,
+        )
+        self.assertGreaterEqual(r54["54A_seventeen_gate_showdown"]["Gen_DeNovo_Compact_15c_Workshop"]["n_gates_passed_17"], 16)
+
+        r55 = json.loads((ROOT / "results/exp55_nonlinear_compression_audit.json").read_text(encoding="utf-8"))
+        g55 = r55["Voynich_MS408_Real"]["redundancy_gains_lzma_bpc"]
+        self.assertGreater(g55["total_within_line_word_order_gain"], 5.0 * g55["within_folio_line_order_gain"])
+
+        r56 = json.loads((ROOT / "results/exp56_zodiac_nymphs_and_jar_labels.json").read_text(encoding="utf-8"))
+        self.assertLess(r56["56A_zodiac_nymph_labels_anatomy"]["clockwise_d1_perm_p"], 0.01)
+        self.assertLess(r56["56B_pharma_jar_vs_plant_and_label_classes"]["pharma_lc_jars_vs_lf_plants"]["mannwhitney_p_word_len"], 1e-3)
+
+        r57 = json.loads((ROOT / "results/exp57_heldout_folio_prediction.json").read_text(encoding="utf-8"))
+        self.assertGreater(r57["57B_heldout_folio_generative_word_stack"]["total_oos_gain_M4_over_M0_bits_per_word"], 0.25)
+        self.assertLess(r57["57A_heldout_folio_stem_distribution_prediction"]["conjoint_bifolio_partner_subset"]["wilcoxon_p"], 1e-4)
+
+        r58 = json.loads((ROOT / "results/exp58_multimodal_herbal_mantel.json").read_text(encoding="utf-8"))
+        v16_58 = r58["58A_visual_to_lexical_mantel_hierarchy"]["16D_botanical_pigment_vector"]
+        self.assertGreater(v16_58["Regime0_Naive_Uncontrolled"]["z_score"], 4.0)
+        self.assertGreater(v16_58["Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified"]["perm_p_one_sided_pos"], 0.05)
+
+        r59 = json.loads((ROOT / "results/exp59_multimodal_pigment_and_balneo.json").read_text(encoding="utf-8"))
+        self.assertLess(r59["59A_currier_ab_herbal_palette_confound_audit"]["traits"]["red_crimson_pct"]["mannwhitney_p"], 0.02)
+        self.assertEqual(r59["59B_stratified_botanical_trait_x_stem_fdr_scan"]["n_surviving_dialect_scribe_stratified_bh_fdr_005"], 0)
+
+        vis_db = json.loads((ROOT / "data/ms408_folio_visual_descriptors.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(vis_db["n_extracted_folios"], 130)
+
         summary_md = ROOT / "SUMMARY.md"
         self.assertTrue(summary_md.is_file())
         self.assertIn("SUMMARY.md", readme)
 
         bench_md = ROOT / "BENCHMARK.md"
         self.assertTrue(bench_md.is_file())
-        self.assertIn("14 / 14", bench_md.read_text(encoding="utf-8"))
-        self.assertIn("Dist_14D", bench_md.read_text(encoding="utf-8"))
-        self.assertIn("Maha_14D", bench_md.read_text(encoding="utf-8"))
+        btxt = bench_md.read_text(encoding="utf-8")
+        self.assertIn("14 / 14", btxt)
+        self.assertIn("17 / 17", btxt)
+        self.assertIn("Dist_14D", btxt)
+        self.assertIn("Maha_14D", btxt)
+        self.assertIn("`1.22`", btxt)
 
         fdr = json.loads((ROOT / "results/fdr_and_integrity_audit.json").read_text(encoding="utf-8"))
         self.assertEqual(

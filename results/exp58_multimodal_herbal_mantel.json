@@ -1,0 +1,122 @@
+{
+  "n_herbal_single_plant_folios": 112,
+  "n_total_herbal_pairs": 6216,
+  "58A_visual_to_lexical_mantel_hierarchy": {
+    "16D_botanical_pigment_vector": {
+      "Regime0_Naive_Uncontrolled": {
+        "n_pairs": 6216,
+        "mantel_r": 0.07138,
+        "null_mean_r": -0.00014,
+        "z_score": 5.7,
+        "perm_p_one_sided_pos": 0.0004,
+        "perm_p_two_sided": 0.0004
+      },
+      "Regime1_Dialect_And_Scribe_Stratified": {
+        "n_pairs": 6216,
+        "mantel_r": 0.07138,
+        "null_mean_r": 0.0525,
+        "z_score": 1.87,
+        "perm_p_one_sided_pos": 0.03918,
+        "perm_p_two_sided": 0.06437
+      },
+      "Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified": {
+        "n_pairs": 3380,
+        "mantel_r": 0.05447,
+        "null_mean_r": 0.03144,
+        "z_score": 1.42,
+        "perm_p_one_sided_pos": 0.08477,
+        "perm_p_two_sided": 0.15834
+      }
+    },
+    "32D_spatial_opponent_patch_embedding": {
+      "Regime0_Naive_Uncontrolled": {
+        "n_pairs": 6216,
+        "mantel_r": 0.05109,
+        "null_mean_r": 0.00011,
+        "z_score": 4.25,
+        "perm_p_one_sided_pos": 0.0016,
+        "perm_p_two_sided": 0.0016
+      },
+      "Regime1_Dialect_And_Scribe_Stratified": {
+        "n_pairs": 6216,
+        "mantel_r": 0.05109,
+        "null_mean_r": 0.03992,
+        "z_score": 1.26,
+        "perm_p_one_sided_pos": 0.10476,
+        "perm_p_two_sided": 0.20552
+      },
+      "Regime2_CrossQuire_Dialect_Scribe_Quire_Stratified": {
+        "n_pairs": 3380,
+        "mantel_r": 0.04581,
+        "null_mean_r": 0.03387,
+        "z_score": 0.89,
+        "perm_p_one_sided_pos": 0.18313,
+        "perm_p_two_sided": 0.36905
+      }
+    },
+    "Slot4_line_closing_stems_dialect_scribe_stratified": {
+      "n_pairs": 6216,
+      "mantel_r": 0.01884,
+      "null_mean_r": 0.00909,
+      "z_score": 0.79,
+      "perm_p_one_sided_pos": 0.21671,
+      "perm_p_two_sided": 0.42543
+    }
+  },
+  "58B_pixel_visual_twins_audit": {
+    "n_top_pixel_twins": 20,
+    "top20_rare_stem_jaccard_pct": 5.062,
+    "background_same_dialect_scribe_jaccard_pct": 4.484,
+    "perm_p_twins_gt_background": 0.2439,
+    "top8_pixel_visual_twins": [
+      {
+        "pair": "f25r<->f2v",
+        "lang": "A",
+        "visual_sim": 0.7839,
+        "rare_stem_jaccard_pct": 2.78
+      },
+      {
+        "pair": "f52v<->f56v",
+        "lang": "A",
+        "visual_sim": 0.7585,
+        "rare_stem_jaccard_pct": 4.0
+      },
+      {
+        "pair": "f17r<->f8v",
+        "lang": "A",
+        "visual_sim": 0.7378,
+        "rare_stem_jaccard_pct": 8.16
+      },
+      {
+        "pair": "f34v<->f43r",
+        "lang": "B",
+        "visual_sim": 0.7341,
+        "rare_stem_jaccard_pct": 14.47
+      },
+      {
+        "pair": "f11r<->f19r",
+        "lang": "A",
+        "visual_sim": 0.7207,
+        "rare_stem_jaccard_pct": 0.0
+      },
+      {
+        "pair": "f11v<->f38v",
+        "lang": "A",
+        "visual_sim": 0.7155,
+        "rare_stem_jaccard_pct": 3.12
+      },
+      {
+        "pair": "f10v<->f5v",
+        "lang": "A",
+        "visual_sim": 0.7151,
+        "rare_stem_jaccard_pct": 9.52
+      },
+      {
+        "pair": "f23r<->f5r",
+        "lang": "A",
+        "visual_sim": 0.7099,
+        "rare_stem_jaccard_pct": 3.45
+      }
+    ]
+  }
+}
