@@ -561,7 +561,7 @@ def run_exp49():
     print(
         f"  [49A] Cipher_Continuous_Latin_DeNovoArmor (Keyed Acc={cont_acc:.1f}%): PASSED {sc_cont['n_gates_passed_14']}/14 | "
         f"Dist_14D={dists['Cipher_Continuous_Latin_DeNovoArmor']['dist_14d_logz']:.3f} | "
-        f"FAILS C12_PosZ={mc['C12_interior_pos_slot_syntax_z']:+.2f}, C10={mc['C10_ppmi_clustering_ratio']:.2f}x, C11={mc['C11_ppmi_spectral_rank_ratio']:.3f}\n"
+        f"FAILS C12_PosZ={mc['C12_interior_pos_slot_syntax_z']:+.2f}, C4={mc['C4_self_valence_redup_r']:+.2f}, C9={mc['C9_conjoint_bifolio_cos_gap']:+.3f}\n"
         f"  [49B] Cipher_Lossless_15c_5Slot_Apothecary_Ledger (Keyed Acc={apoth_info['keyed_exact_token_recovery_pct']:.2f}%, "
         f"Semantic H1={apoth_info['plaintext_semantic_entropy_bits_per_token']:.2f} b/tok): "
         f"PASSED {sc_apoth['n_gates_passed_14']}/14 | Dist_14D={dists['Cipher_Lossless_15c_5Slot_Apothecary_Ledger']['dist_14d_logz']:.3f} | "
@@ -580,7 +580,7 @@ def run_exp49():
             "dist_14d": dists["Cipher_Lossless_15c_5Slot_Apothecary_Ledger"],
         },
         "49C_epistemic_adjudication_summary": {
-            "falsified_cipher_class": "Continuous sentence-order prose ciphers (even with Voynich-identical root+suffix morphology and detachable domino armor) fail 1-line positional slot framing (C12) and section spectral rank (C11).",
+            "falsified_cipher_class": "Continuous sentence-order prose ciphers (even with Voynich-identical root+suffix morphology and detachable domino armor) fail 1-line positional slot framing (C12), self-reduplication (C4), and conjoint bifolio sheet structure (C9).",
             "surviving_meaningful_class": "A 100%-lossless, key-decodable 15th-century 1-line structured apothecary/herbal ledger codebook (carrying > 8.5 bits/token of semantic payload) passes all 14/14 gates simultaneously and matches MS 408's 14D effect-size neighborhood.",
         },
     }

@@ -1,0 +1,288 @@
+{
+  "51A_fixed_anchor_and_mahalanobis_bootstrap_distances": {
+    "n_quire_bootstrap_replicates": 28,
+    "axes_14d": [
+      "C1_char_h2_bits",
+      "C2_within_line_domino_mi_bits",
+      "C3_line_wrap_retention_ratio",
+      "C4_self_valence_redup_r",
+      "C5_oov_pos_domino_gain_bits",
+      "C6_cross_line_lev1_z",
+      "C7_block100_fano_burstiness",
+      "C8_para_start_hapax_diff_pct",
+      "C9_conjoint_bifolio_cos_gap",
+      "C10_ppmi_clustering_ratio",
+      "C11_ppmi_spectral_rank_ratio",
+      "C12_interior_pos_slot_syntax_z",
+      "C13_supra_domino_idiom_z",
+      "diagnostic_renyi2_arrow_z"
+    ],
+    "fixed_anchor_scale_vector": [
+      0.1438,
+      0.1255,
+      0.1911,
+      0.1607,
+      0.1849,
+      0.4194,
+      0.1226,
+      8.8996,
+      0.125,
+      0.1594,
+      0.1209,
+      0.5032,
+      0.9698,
+      0.7218
+    ],
+    "streams": {
+      "Voynich_MS408_Real": {
+        "fixed_anchor_14d_dist": 0.0,
+        "fixed_anchor_95ci": [
+          1.516,
+          3.527
+        ],
+        "whitened_mahalanobis_14d_dist": 0.0
+      },
+      "Gen_DeNovo_15c_SlotMorpheme_Workshop": {
+        "fixed_anchor_14d_dist": 6.308,
+        "fixed_anchor_95ci": [
+          5.13,
+          7.984
+        ],
+        "whitened_mahalanobis_14d_dist": 7.484
+      },
+      "Gen_SlotTemplate_Manual_Workshop_15c": {
+        "fixed_anchor_14d_dist": 9.618,
+        "fixed_anchor_95ci": [
+          9.458,
+          10.631
+        ],
+        "whitened_mahalanobis_14d_dist": 13.188
+      },
+      "Cipher_Stateful_Allomorphic_Latin_7500w": {
+        "fixed_anchor_14d_dist": 9.897,
+        "fixed_anchor_95ci": [
+          8.887,
+          11.387
+        ],
+        "whitened_mahalanobis_14d_dist": 12.157
+      },
+      "Gen_SectionRegister_Manual_SelfCitation": {
+        "fixed_anchor_14d_dist": 10.442,
+        "fixed_anchor_95ci": [
+          9.962,
+          11.79
+        ],
+        "whitened_mahalanobis_14d_dist": 13.857
+      },
+      "Gen_Hierarchical_Sheet_Line_Automaton": {
+        "fixed_anchor_14d_dist": 27.039,
+        "fixed_anchor_95ci": [
+          25.962,
+          28.089
+        ],
+        "whitened_mahalanobis_14d_dist": 33.776
+      },
+      "Gen_LineReset_Domino_FST": {
+        "fixed_anchor_14d_dist": 11.363,
+        "fixed_anchor_95ci": [
+          10.582,
+          12.965
+        ],
+        "whitened_mahalanobis_14d_dist": 14.181
+      },
+      "Gen_Rugg_Cardan_Grille_Table": {
+        "fixed_anchor_14d_dist": 35.049,
+        "fixed_anchor_95ci": [
+          33.865,
+          36.165
+        ],
+        "whitened_mahalanobis_14d_dist": 42.872
+      },
+      "Natural_Latin_Celsus": {
+        "fixed_anchor_14d_dist": 15.315,
+        "fixed_anchor_95ci": [
+          13.975,
+          16.915
+        ],
+        "whitened_mahalanobis_14d_dist": 17.418
+      },
+      "Gen_DeNovo_Calibrated_15c_Workshop": {
+        "fixed_anchor_14d_dist": 2.403,
+        "fixed_anchor_95ci": [
+          2.054,
+          4.567
+        ],
+        "whitened_mahalanobis_14d_dist": 2.739
+      },
+      "Cipher_Continuous_Latin_DeNovoArmor": {
+        "fixed_anchor_14d_dist": 8.465,
+        "fixed_anchor_95ci": [
+          7.696,
+          10.53
+        ],
+        "whitened_mahalanobis_14d_dist": 10.007
+      },
+      "Cipher_Lossless_15c_5Slot_Apothecary_Ledger": {
+        "fixed_anchor_14d_dist": 2.76,
+        "fixed_anchor_95ci": [
+          2.628,
+          4.745
+        ],
+        "whitened_mahalanobis_14d_dist": 3.36
+      }
+    }
+  },
+  "51B_adversarial_critic_gate15_discovery": {
+    "all_12_features_vs_exp46_calibrated": {
+      "n_ms408_folios": 147,
+      "n_model_folios": 128,
+      "five_fold_cv_auroc": 1.0,
+      "top_blind_spot_features": [
+        {
+          "feature": "word_len_mean",
+          "ms408_mean": 4.9112,
+          "model_mean": 9.127,
+          "cohens_d_ms408_minus_model": -12.911,
+          "abs_cohens_d": 12.911
+        },
+        {
+          "feature": "line_len_std_words",
+          "ms408_mean": 2.0845,
+          "model_mean": 0.0,
+          "cohens_d_ms408_minus_model": 5.224,
+          "abs_cohens_d": 5.224
+        },
+        {
+          "feature": "prefix2_minus_suffix2_h1_bits",
+          "ms408_mean": 0.5864,
+          "model_mean": -0.8676,
+          "cohens_d_ms408_minus_model": 5.04,
+          "abs_cohens_d": 5.04
+        },
+        {
+          "feature": "medial_gallows_pct",
+          "ms408_mean": 40.9955,
+          "model_mean": 65.1476,
+          "cohens_d_ms408_minus_model": -3.895,
+          "abs_cohens_d": 3.895
+        },
+        {
+          "feature": "word_len_std",
+          "ms408_mean": 1.7524,
+          "model_mean": 1.4192,
+          "cohens_d_ms408_minus_model": 2.278,
+          "abs_cohens_d": 2.278
+        },
+        {
+          "feature": "single_char_word_pct",
+          "ms408_mean": 3.5746,
+          "model_mean": 0.0,
+          "cohens_d_ms408_minus_model": 2.261,
+          "abs_cohens_d": 2.261
+        }
+      ]
+    },
+    "non_layout_10_features_vs_exp46_calibrated": {
+      "n_ms408_folios": 147,
+      "n_model_folios": 128,
+      "five_fold_cv_auroc": 1.0,
+      "top_blind_spot_features": [
+        {
+          "feature": "word_len_mean",
+          "ms408_mean": 4.9112,
+          "model_mean": 9.127,
+          "cohens_d_ms408_minus_model": -12.911,
+          "abs_cohens_d": 12.911
+        },
+        {
+          "feature": "prefix2_minus_suffix2_h1_bits",
+          "ms408_mean": 0.5864,
+          "model_mean": -0.8676,
+          "cohens_d_ms408_minus_model": 5.04,
+          "abs_cohens_d": 5.04
+        },
+        {
+          "feature": "medial_gallows_pct",
+          "ms408_mean": 40.9955,
+          "model_mean": 65.1476,
+          "cohens_d_ms408_minus_model": -3.895,
+          "abs_cohens_d": 3.895
+        },
+        {
+          "feature": "word_len_std",
+          "ms408_mean": 1.7524,
+          "model_mean": 1.4192,
+          "cohens_d_ms408_minus_model": 2.278,
+          "abs_cohens_d": 2.278
+        },
+        {
+          "feature": "adj_1char_allit_pct",
+          "ms408_mean": 17.7263,
+          "model_mean": 25.9603,
+          "cohens_d_ms408_minus_model": -2.198,
+          "abs_cohens_d": 2.198
+        },
+        {
+          "feature": "adj_word_len_corr",
+          "ms408_mean": 0.1056,
+          "model_mean": 0.0088,
+          "cohens_d_ms408_minus_model": 1.204,
+          "abs_cohens_d": 1.204
+        }
+      ]
+    },
+    "non_layout_10_features_vs_exp49B_ledger": {
+      "n_ms408_folios": 147,
+      "n_model_folios": 128,
+      "five_fold_cv_auroc": 1.0,
+      "top_blind_spot_features": [
+        {
+          "feature": "word_len_mean",
+          "ms408_mean": 4.9112,
+          "model_mean": 9.7609,
+          "cohens_d_ms408_minus_model": -16.655,
+          "abs_cohens_d": 16.655
+        },
+        {
+          "feature": "medial_gallows_pct",
+          "ms408_mean": 40.9955,
+          "model_mean": 78.6343,
+          "cohens_d_ms408_minus_model": -6.021,
+          "abs_cohens_d": 6.021
+        },
+        {
+          "feature": "adj_1char_allit_pct",
+          "ms408_mean": 17.7263,
+          "model_mean": 38.1901,
+          "cohens_d_ms408_minus_model": -5.182,
+          "abs_cohens_d": 5.182
+        },
+        {
+          "feature": "prefix2_minus_suffix2_h1_bits",
+          "ms408_mean": 0.5864,
+          "model_mean": -0.7723,
+          "cohens_d_ms408_minus_model": 4.75,
+          "abs_cohens_d": 4.75
+        },
+        {
+          "feature": "double_ee_ii_pct",
+          "ms408_mean": 22.7152,
+          "model_mean": 30.6539,
+          "cohens_d_ms408_minus_model": -1.232,
+          "abs_cohens_d": 1.232
+        },
+        {
+          "feature": "adj_word_len_corr",
+          "ms408_mean": 0.1056,
+          "model_mean": 0.0174,
+          "cohens_d_ms408_minus_model": 1.131,
+          "abs_cohens_d": 1.131
+        }
+      ]
+    },
+    "proposed_next_generation_gates": {
+      "Gate_15_candidate": "word_len_mean",
+      "Gate_16_candidate": "prefix2_minus_suffix2_h1_bits"
+    }
+  }
+}

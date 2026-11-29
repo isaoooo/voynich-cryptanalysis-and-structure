@@ -91,6 +91,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r45 = load("exp45_page_continuity_and_leaderboard.json")
     r47 = load("exp47_comma_resegmentation.json")
     r48 = load("exp48_short_lines_cutouts_and_slots.json")
+    r50 = load("exp50_relational_slot_tiebreaker.json")
+    r52 = load("exp52_paleographic_doubt_and_confusion.json")
+    r53 = load("exp53_rosettes_foldout_diagnosis.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -160,6 +163,17 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp48B_illustration_cutout_continuous_span_vs_dual_wilcoxon", "positive_claim", float(r48["48B_illustration_cutout_split_lines"]["wilcoxon_p"])),
         ("exp48B_pre_cutout_m_closing_fisher", "null_result", float(r48["48B_illustration_cutout_split_lines"]["fisher_p_pre_cutout_m_jump"])),
         ("exp48C_five_section_illustration_slot_specialization_perm", "positive_claim", float(r48["48C_illustration_regime_five_slot_variance"]["folio_permutation_p_total_specialization"])),
+        ("exp50_ms408_lag2_skip1_root60_coupling_perm", "positive_claim", float(r50["Voynich_MS408_Real"]["lag2_skip1_root60_coupling"]["perm_p"])),
+        ("exp50_ms408_lag3_skip2_root60_coupling_perm", "null_result", float(r50["Voynich_MS408_Real"]["lag3_skip2_root60_coupling"]["perm_p"])),
+        ("exp50_ms408_early_to_late_slot_root60_perm", "null_result", float(r50["Voynich_MS408_Real"]["early_to_late_slot_root60_coupling"]["perm_p"])),
+        ("exp52A_line_final_L1_vs_interior_paleo_doubt_fisher", "positive_claim", float(r52["52A_paleographic_doubt_anatomy"]["line_slot_doubt_pct"]["fisher_p_L1_vs_interior"])),
+        ("exp52A_within_folio_top_vs_bottom_paleo_doubt_wilcoxon", "null_result", float(r52["52A_paleographic_doubt_anatomy"]["within_folio_top_vs_bottom_doubt"]["wilcoxon_p"])),
+        ("exp52B_cross_line_morph_vs_paleo_indel_fisher", "positive_claim", float(r52["52B_transcriber_confusion_vs_morphological_d1"]["fisher_p_indel_vs_sub"])),
+        ("exp53A_quire_n_prose_within_line_domino_perm", "positive_claim", float(r53["53A_quire_n_and_fros_protocol_conformance"]["quire_n_prose_within_line_domino"]["perm_p"])),
+        ("exp53A_quire_n_prose_line_wrap_domino_reset_perm", "null_result", float(r53["53A_quire_n_and_fros_protocol_conformance"]["quire_n_prose_line_wrap_domino_reset"]["perm_p"])),
+        ("exp53A_fros_map_face_within_locus_domino_perm", "positive_claim", float(r53["53A_quire_n_and_fros_protocol_conformance"]["fRos_map_streams_within_locus_domino"]["perm_p"])),
+        ("exp53B_fros_map_face_top_vorlage_bridge_perm", "positive_claim", float(r53["53B_rosettes_cross_section_lexical_bridges"]["fRos_9circle_map_face_H4"]["perm_p_top_bridge"])),
+        ("exp53B_quire_n_prose_top_vorlage_bridge_perm", "positive_claim", float(r53["53B_rosettes_cross_section_lexical_bridges"]["QuireN_surrounding_prose_panels_H2"]["perm_p_top_bridge"])),
     ]
 
     raw_ps = [t[2] for t in tests]

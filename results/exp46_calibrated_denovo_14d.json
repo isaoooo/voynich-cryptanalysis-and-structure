@@ -121,12 +121,12 @@
   "46C_degrees_of_freedom_audit": {
     "n_calibrated_scalar_parameters": 7,
     "calibrated_parameters": [
-      "base_root_inventory_size (800 roots -> ~2,600 split roots)",
+      "base_root_inventory_size (490 base roots -> 3,559 split roots)",
       "shared_vs_section_zipf_exponents (-1.24 / -1.02)",
       "within_line_domino_adherence_prob (0.50)",
-      "interior_slot_schedule_bias_prob (0.095)",
-      "two_line_stem_glance_back_prob (0.165)",
-      "section_idiom_insertion_prob (0.009)",
+      "interior_slot_schedule_bias_prob (0.058)",
+      "two_line_stem_glance_back_prob (0.255)",
+      "section_idiom_insertion_prob (0.0115)",
       "boundary_gallows_and_m_probs (0.58 / 0.21)"
     ],
     "n_joint_evaluated_observables": 16,

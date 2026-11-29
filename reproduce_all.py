@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v2.5.0)
-Executes all forty-nine verification experiments + FDR/SHA-256 audit + 14-gate/14D `BENCHMARK.md` from scratch
+Master Reproducibility Runner (v2.6.0)
+Executes all fifty-three verification experiments + FDR/SHA-256 audit + 14-gate/14D `BENCHMARK.md` from scratch
 using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~11–15 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–4 min): runs core + v2.4/v2.5 experiments, FDR audit & figures from scratch
+    python3 reproduce_all.py --fast-structural-only   # Runs structural suite (~13–18 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~3–5 min): runs core + v2.4–v2.6 experiments, FDR audit & figures from scratch
 """
 import argparse
 import json
@@ -65,6 +65,10 @@ from exp46_calibrated_denovo_and_14d_distance import run_exp46
 from exp47_comma_fusion_resegmentation_and_transcribers import run_exp47
 from exp48_short_lines_cutouts_and_illustration_slots import run_exp48
 from exp49_lossless_slot_cipher_14gate_sufficiency import run_exp49
+from exp50_relational_slot_coupling_tiebreaker import run_exp50
+from exp51_adversarial_gate15_critic_and_bootstrap_dist import run_exp51, sync_benchmark_v26
+from exp52_paleographic_glyph_doubt_and_confusion_map import run_exp52
+from exp53_rosettes_foldout_structural_diagnosis import run_exp53
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -81,7 +85,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode: execute core structural + exp42–exp49 + FDR audit + figures from scratch while reusing cached multi-codex MC sweeps.",
+        help="Fast CI mode: execute core structural + exp42–exp53 + FDR audit + figures from scratch while reusing cached multi-codex MC sweeps.",
     )
     args = parser.parse_args()
 
@@ -90,7 +94,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v2.5.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v2.6.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -135,10 +139,14 @@ def main():
     r43 = _cached("exp43_denovo_14gate.json") if args.ci_fast else run_exp43()
     r44 = run_exp44()
     r45 = _cached("exp45_page_continuity_and_leaderboard.json") if args.ci_fast else run_exp45()
-    r46 = run_exp46()
+    r46 = _cached("exp46_calibrated_denovo_14d.json") if args.ci_fast else run_exp46()
     r47 = run_exp47()
     r48 = run_exp48()
-    r49 = run_exp49()
+    r49 = _cached("exp49_lossless_slot_cipher_14gate.json") if args.ci_fast else run_exp49()
+    r50 = run_exp50()
+    r51 = _cached("exp51_adversarial_critic_and_mahalanobis.json") if args.ci_fast else run_exp51()
+    r52 = run_exp52()
+    r53 = run_exp53()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -150,9 +158,10 @@ def main():
         r24 = run_exp24()
 
     fdr_audit = run_fdr_and_integrity_audit()
+    sync_benchmark_v26()
 
     manifest = {
-        "version": "2.5.0",
+        "version": "2.6.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -244,6 +253,13 @@ def main():
             "exp48_cutout_continuous_span_p": r48["48B_illustration_cutout_split_lines"]["wilcoxon_p"],
             "exp49_lossless_ledger_keyed_acc_pct": r49["49B_lossless_15c_5slot_apothecary_ledger_cipher"]["lossless_decodability_verification"]["keyed_exact_token_recovery_pct"],
             "exp49_lossless_ledger_gates_of_14": r49["49B_lossless_15c_5slot_apothecary_ledger_cipher"]["scorecard_14gate"]["n_gates_passed_14"],
+            "exp50_ms408_lag2_root60_z": r50["Voynich_MS408_Real"]["lag2_skip1_root60_coupling"]["z_score"],
+            "exp50_ms408_early_late_slot_p": r50["Voynich_MS408_Real"]["early_to_late_slot_root60_coupling"]["perm_p"],
+            "exp51_calibrated_mahalanobis_14d": r51["51A_fixed_anchor_and_mahalanobis_bootstrap_distances"]["streams"]["Gen_DeNovo_Calibrated_15c_Workshop"]["whitened_mahalanobis_14d_dist"],
+            "exp51_non_layout_critic_auroc": r51["51B_adversarial_critic_gate15_discovery"]["non_layout_10_features_vs_exp46_calibrated"]["five_fold_cv_auroc"],
+            "exp52_morph_vs_paleo_indel_fisher_p": r52["52B_transcriber_confusion_vs_morphological_d1"]["fisher_p_indel_vs_sub"],
+            "exp53_quire_n_blind_template_r": r53["53A_quire_n_and_fros_protocol_conformance"]["quire_n_prose_blind_5slot_template_r"],
+            "exp53_fros_closest_section": r53["53B_rosettes_cross_section_lexical_bridges"]["fRos_9circle_map_face_H4"]["closest_vorlage_section"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

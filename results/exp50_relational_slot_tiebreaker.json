@@ -1,0 +1,126 @@
+{
+  "Voynich_MS408_Real": {
+    "n_interior_lines_ge6": 3341,
+    "lag2_skip1_root60_coupling": {
+      "n_pairs": 18385,
+      "obs_mi_bits": 0.17451,
+      "excess_mi_bits": 0.00678,
+      "z_score": 3.02,
+      "perm_p": 0.002
+    },
+    "lag3_skip2_root60_coupling": {
+      "n_pairs": 15044,
+      "obs_mi_bits": 0.18528,
+      "excess_mi_bits": 0.00064,
+      "z_score": 0.25,
+      "perm_p": 0.40719
+    },
+    "lag2_skip1_paradigm_class_coupling": {
+      "n_pairs": 18385,
+      "obs_mi_bits": 0.00379,
+      "excess_mi_bits": 0.00046,
+      "z_score": 1.06,
+      "perm_p": 0.1517
+    },
+    "early_to_late_slot_root60_coupling": {
+      "n_pairs": 3341,
+      "obs_mi_bits": 0.49637,
+      "excess_mi_bits": 0.0102,
+      "z_score": 1.31,
+      "perm_p": 0.10379
+    }
+  },
+  "Gen_DeNovo_Calibrated_15c_Workshop": {
+    "n_interior_lines_ge6": 3840,
+    "lag2_skip1_root60_coupling": {
+      "n_pairs": 19200,
+      "obs_mi_bits": 0.14588,
+      "excess_mi_bits": 0.00098,
+      "z_score": 0.38,
+      "perm_p": 0.36128
+    },
+    "lag3_skip2_root60_coupling": {
+      "n_pairs": 15360,
+      "obs_mi_bits": 0.1703,
+      "excess_mi_bits": -8e-05,
+      "z_score": -0.03,
+      "perm_p": 0.51697
+    },
+    "lag2_skip1_paradigm_class_coupling": {
+      "n_pairs": 19200,
+      "obs_mi_bits": 0.00128,
+      "excess_mi_bits": 0.0003,
+      "z_score": 1.17,
+      "perm_p": 0.11178
+    },
+    "early_to_late_slot_root60_coupling": {
+      "n_pairs": 3840,
+      "obs_mi_bits": 0.37361,
+      "excess_mi_bits": -0.0215,
+      "z_score": -2.58,
+      "perm_p": 0.99601
+    }
+  },
+  "PosCtrl_Relational_15c_Apothecary_Ledger": {
+    "n_interior_lines_ge6": 3840,
+    "lag2_skip1_root60_coupling": {
+      "n_pairs": 19200,
+      "obs_mi_bits": 0.14347,
+      "excess_mi_bits": 0.00419,
+      "z_score": 1.59,
+      "perm_p": 0.05589
+    },
+    "lag3_skip2_root60_coupling": {
+      "n_pairs": 15360,
+      "obs_mi_bits": 0.1635,
+      "excess_mi_bits": -0.00154,
+      "z_score": -0.5,
+      "perm_p": 0.68064
+    },
+    "lag2_skip1_paradigm_class_coupling": {
+      "n_pairs": 19200,
+      "obs_mi_bits": 0.00054,
+      "excess_mi_bits": -0.00056,
+      "z_score": -1.82,
+      "perm_p": 0.98802
+    },
+    "early_to_late_slot_root60_coupling": {
+      "n_pairs": 3840,
+      "obs_mi_bits": 0.41428,
+      "excess_mi_bits": 0.01636,
+      "z_score": 1.81,
+      "perm_p": 0.04192
+    }
+  },
+  "Natural_Celsus_Latin": {
+    "n_interior_lines_ge6": 1833,
+    "lag2_skip1_root60_coupling": {
+      "n_pairs": 9165,
+      "obs_mi_bits": 0.26711,
+      "excess_mi_bits": 0.04658,
+      "z_score": 11.87,
+      "perm_p": 0.002
+    },
+    "lag3_skip2_root60_coupling": {
+      "n_pairs": 7332,
+      "obs_mi_bits": 0.26,
+      "excess_mi_bits": 0.00854,
+      "z_score": 1.82,
+      "perm_p": 0.02196
+    },
+    "lag2_skip1_paradigm_class_coupling": {
+      "n_pairs": 9165,
+      "obs_mi_bits": 0.00223,
+      "excess_mi_bits": 0.00027,
+      "z_score": 0.5,
+      "perm_p": 0.29741
+    },
+    "early_to_late_slot_root60_coupling": {
+      "n_pairs": 1833,
+      "obs_mi_bits": 0.49778,
+      "excess_mi_bits": -0.00997,
+      "z_score": -0.62,
+      "perm_p": 0.71457
+    }
+  }
+}

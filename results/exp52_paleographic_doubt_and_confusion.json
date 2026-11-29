@@ -1,0 +1,148 @@
+{
+  "52A_paleographic_doubt_anatomy": {
+    "top10_bracketed_glyph_hesitations": [
+      {
+        "pair": "a<->o",
+        "count": 141
+      },
+      {
+        "pair": "r<->s",
+        "count": 91
+      },
+      {
+        "pair": "o<->y",
+        "count": 42
+      },
+      {
+        "pair": "ch<->ee",
+        "count": 24
+      },
+      {
+        "pair": "a<->y",
+        "count": 20
+      },
+      {
+        "pair": "g<->m",
+        "count": 19
+      },
+      {
+        "pair": "k<->t",
+        "count": 14
+      },
+      {
+        "pair": "?<->l",
+        "count": 12
+      },
+      {
+        "pair": "?<->y",
+        "count": 12
+      },
+      {
+        "pair": "?<->a",
+        "count": 12
+      }
+    ],
+    "line_slot_doubt_pct": {
+      "LineStart_w0": 3.347,
+      "Interior": 1.845,
+      "LineFinal_L1": 4.031,
+      "fisher_p_L1_vs_interior": 2.3111948740945296e-16
+    },
+    "within_word_zone_doubt_pct": {
+      "Initial": 0.455,
+      "Medial": 0.388,
+      "Final": 0.679,
+      "fisher_p_final_vs_medial": 1.338251992915934e-10
+    },
+    "within_folio_top_vs_bottom_doubt": {
+      "n_long_folios_ge120w": 77,
+      "top_half_doubt_pct": 1.975,
+      "bottom_half_doubt_pct": 2.068,
+      "wilcoxon_p": 0.20389628277463423
+    },
+    "five_scribe_doubt_pct": {
+      "Scribe_1": 3.02,
+      "Scribe_2": 1.9,
+      "Scribe_3": 1.84,
+      "Scribe_4": 2.6,
+      "Scribe_5": 4.12,
+      "chi2_p": 2.0816131264772945e-11
+    }
+  },
+  "52B_transcriber_confusion_vs_morphological_d1": {
+    "n_zl_it_d1_disagreements": 1107,
+    "n_cross_line_d1_pairs": 5315,
+    "zl_it_indel_pct": 16.53,
+    "cross_line_morph_indel_pct": 56.71,
+    "fisher_p_indel_vs_sub": 2.4264557716501014e-140,
+    "edit_profile_cosine_similarity": 0.3292,
+    "top8_zl_it_paleographic_confusions": [
+      {
+        "op": "SUB:a<->o",
+        "count": 301
+      },
+      {
+        "op": "SUB:r<->s",
+        "count": 133
+      },
+      {
+        "op": "INDEL:+i",
+        "count": 88
+      },
+      {
+        "op": "SUB:k<->t",
+        "count": 66
+      },
+      {
+        "op": "SUB:c<->s",
+        "count": 63
+      },
+      {
+        "op": "INDEL:+e",
+        "count": 46
+      },
+      {
+        "op": "SUB:o<->y",
+        "count": 38
+      },
+      {
+        "op": "SUB:e<->o",
+        "count": 35
+      }
+    ],
+    "top8_cross_line_morphological_edits": [
+      {
+        "op": "INDEL:+e",
+        "count": 679
+      },
+      {
+        "op": "INDEL:+d",
+        "count": 620
+      },
+      {
+        "op": "SUB:c<->s",
+        "count": 500
+      },
+      {
+        "op": "INDEL:+q",
+        "count": 414
+      },
+      {
+        "op": "SUB:k<->t",
+        "count": 364
+      },
+      {
+        "op": "INDEL:+i",
+        "count": 302
+      },
+      {
+        "op": "SUB:l<->r",
+        "count": 243
+      },
+      {
+        "op": "INDEL:+l",
+        "count": 226
+      }
+    ]
+  }
+}

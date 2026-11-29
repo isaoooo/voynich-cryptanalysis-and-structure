@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 14: Relational Lag-2/Lag-3 Slot Tie-Breaker (exp50), Fixed-Anchor Mahalanobis &amp; Adversarial Gate-15 Critic (exp51), Paleographic Doubt vs. Morphological d=1 (exp52), and Rosettes Foldout Diagnosis (exp53)">
+  <title>Figure 14: Relational Lag-2/Lag-3 Slot Tie-Breaker (exp50), Fixed-Anchor Mahalanobis &amp; Adversarial Gate-15 Critic (exp51), Paleographic Doubt vs. Morphological d=1 (exp52), and Rosettes Foldout Diagnosis (exp53)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 14 — Relational Slots (exp50), Mahalanobis &amp; Critic (exp51), Glyph Doubts (exp52) &amp; Rosettes (exp53)</text>
+  <text x="28" y="53" class="note">Testing non-adjacent intra-line joins, model-invariant bootstrap distances &amp; Gate-15 blind spots, [o:a] doubts vs. d=1 variants, and &lt;fRos&gt; bridges.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Intra-Line Non-Adjacent Coupling Tie-Breaker (exp50)</text>
+  <text x="40" y="106" class="axis" style="font-size:9.0px">Blue = Lag-2 Root60 z | Green = Early↔Late Slot z (folio+slot+domino null)</text>
+  <text x="168.0" y="133" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">Voynich MS 408 (Real)</text>
+  <rect x="176.0" y="121" width="18.7" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="199.7" y="129" class="val" style="font-size:8.5px">Lag-2 z=+3.02</text>
+  <rect x="176.0" y="131" width="8.1" height="8" rx="2" fill="#059669"/>
+  <text x="189.1" y="139" class="axis" style="font-size:8.5px">Early↔Late z=+1.31</text>
+  <text x="168.0" y="165" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">Calibrated De Novo (exp46)</text>
+  <rect x="176.0" y="153" width="2.4" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="183.4" y="161" class="val" style="font-size:8.5px">Lag-2 z=+0.38</text>
+  <rect x="176.0" y="163" width="1.2" height="8" rx="2" fill="#059669"/>
+  <text x="182.2" y="171" class="axis" style="font-size:8.5px">Early↔Late z=-2.58</text>
+  <text x="168.0" y="197" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">Relational Ledger (+Ctrl)</text>
+  <rect x="176.0" y="185" width="9.9" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="190.9" y="193" class="val" style="font-size:8.5px">Lag-2 z=+1.59</text>
+  <rect x="176.0" y="195" width="11.2" height="8" rx="2" fill="#059669"/>
+  <text x="192.2" y="203" class="axis" style="font-size:8.5px">Early↔Late z=+1.81</text>
+  <text x="168.0" y="229" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">Celsus Medical Latin</text>
+  <rect x="176.0" y="217" width="73.6" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="254.6" y="225" class="val" style="font-size:8.5px">Lag-2 z=+11.87</text>
+  <rect x="176.0" y="227" width="1.2" height="8" rx="2" fill="#059669"/>
+  <text x="182.2" y="235" class="axis" style="font-size:8.5px">Early↔Late z=-0.62</text>
+  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Fixed-Anchor Bootstrap Dist &amp; Gate-15 Critic (exp51)</text>
+  <text x="170.0" y="326" text-anchor="end" class="axis" style="font-size:8.9px;fill:#1e293b">Calibrated De Novo (exp46)</text>
+  <rect x="178.0" y="317" width="19.7" height="9.5" rx="2" fill="#059669"/>
+  <text x="202.7" y="326" class="val" style="font-size:8.3px">Fix=2.40 [2.054, 4.567] | Maha=2.74</text>
+  <text x="170.0" y="347" text-anchor="end" class="axis" style="font-size:8.9px;fill:#1e293b">Lossless 5-Slot Ledger (49B)</text>
+  <rect x="178.0" y="338" width="22.6" height="9.5" rx="2" fill="#1d4ed8"/>
+  <text x="205.6" y="347" class="val" style="font-size:8.3px">Fix=2.76 [2.628, 4.745] | Maha=3.36</text>
+  <text x="170.0" y="368" text-anchor="end" class="axis" style="font-size:8.9px;fill:#1e293b">Uncalibrated De Novo (exp43)</text>
+  <rect x="178.0" y="359" width="51.7" height="9.5" rx="2" fill="#d97706"/>
+  <text x="234.7" y="368" class="val" style="font-size:8.3px">Fix=6.31 [5.13, 7.984] | Maha=7.48</text>
+  <text x="170.0" y="389" text-anchor="end" class="axis" style="font-size:8.9px;fill:#1e293b">7,500w Latin Codebook</text>
+  <rect x="178.0" y="380" width="81.2" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="264.2" y="389" class="val" style="font-size:8.3px">Fix=9.90 [8.887, 11.387] | Maha=12.16</text>
+  <line x1="38" y1="402" x2="440" y2="402" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="420" class="badge" style="fill:#334155">Adversarial Critic (10 Non-Layout Features, CV AUROC=1.000):</text>
+  <text x="40" y="439" class="val" style="font-size:8.8px;fill:#dc2626">• Gate 15: word_len_mean (MS408=4.91 vs 9.13, d=-12.91)</text>
+  <text x="40" y="457" class="val" style="font-size:8.8px;fill:#1d4ed8">• Gate 16: prefix2_minus_suffix2_h1_bits (MS408=0.59 vs -0.87, d=+5.04)</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Paleographic Doubts vs. Morphological d=1 (exp52)</text>
+  <text x="482" y="112" class="axis" style="font-size:9.0px;fill:#1e293b">• Line-Slot Doubt %: w_0=3.35% | Int=1.84% | Final L-1=4.03% (p=2.31e-16)</text>
+  <text x="482" y="130" class="axis" style="font-size:9.0px;fill:#1e293b">• Folio Top vs Bottom Doubt %: Top=1.98% vs Bot=2.07% (p=0.204)</text>
+  <line x1="480" y1="142" x2="882" y2="142" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="160" class="badge" style="fill:#334155">Length-Changing INDEL Share (Separates Priming from Misreading!):</text>
+  <text x="632" y="184" text-anchor="end" class="axis">ZL↔IT Confusion</text><rect x="640" y="175" width="34.7" height="11" rx="2" fill="#94a3b8"/><text x="679.7" y="184" class="val" style="font-size:8.8px">16.5% INDEL (o↔a, s↔r)</text>
+  <text x="632" y="208" text-anchor="end" class="axis">Cross-Line d=1</text><rect x="640" y="199" width="119.1" height="11" rx="2" fill="#059669"/><text x="764.1" y="208" class="val" style="font-size:8.8px">56.7% INDEL (+e, +i)</text>
+  <text x="482" y="246" class="axis" style="font-size:8.8px">Edit-Vector Cosine = 0.329 (Fisher p=2.43e-140) — exp17 d=1 is morphological!</text>
+  <rect x="466" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Rosettes 9-Circle Foldout (&lt;fRos&gt; &amp; Quire N, exp53)</text>
+  <text x="482" y="318" class="val" style="font-size:9.0px;fill:#059669">• Quire-N Prose Blind 5-Slot r = +0.678 (+0.0137 b/tok)</text>
+  <text x="482" y="335" class="axis" style="font-size:8.8px">• Domino MI: Quire-N Prose +0.268b (Wrap +0.008b) | &lt;fRos&gt; Map +0.158b</text>
+  <line x1="480" y1="347" x2="882" y2="347" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="364" class="badge" style="fill:#334155">&lt;fRos&gt; Map Face (H=4, 528w) Rare Peeled-Stem Jaccard Bridges:</text>
+  <text x="612.0" y="388" text-anchor="end" class="axis" style="font-size:8.9px;fill:#1e293b">Herbal_B</text>
+  <rect x="620.0" y="379" width="305.7" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="930.7" y="388" class="val" style="font-size:8.5px">16.98%</text>
+  <text x="612.0" y="408" text-anchor="end" class="axis" style="font-size:8.9px;fill:#1e293b">Balneo_B</text>
+  <rect x="620.0" y="399" width="255.0" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="880.0" y="408" class="val" style="font-size:8.5px">14.16%</text>
+  <text x="612.0" y="428" text-anchor="end" class="axis" style="font-size:8.9px;fill:#1e293b">Astro_Cosmo_Z_C</text>
+  <rect x="620.0" y="419" width="238.3" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="863.3" y="428" class="val" style="font-size:8.5px">13.24%</text>
+  <text x="612.0" y="448" text-anchor="end" class="axis" style="font-size:8.9px;fill:#1e293b">Recipes_S</text>
+  <rect x="620.0" y="439" width="228.9" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="853.9" y="448" class="val" style="font-size:8.5px">12.72%</text>
+  <text x="482" y="464" class="axis" style="font-size:8.7px">Top Bridge: &lt;fRos&gt;→Herbal_B (p=0.0007) | Quire-N Prose→Herbal_B (p=0.0020)</text>
+  <text x="28" y="502" class="note">Takeaway: MS 408 couples at Lag-2 (null Early↔Late); Critic isolates Gate 15/16; d=1 priming is morphological (not misreading); &lt;fRos&gt; obeys workshop rules.</text>
+</svg>

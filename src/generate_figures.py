@@ -1665,6 +1665,136 @@ def build_fig13_exp46_49(r46: dict, r47: dict, r48: dict, r49: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig14_exp50_53(r50: dict, r51: dict, r52: dict, r53: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 14: Relational Lag-2/Lag-3 Slot Tie-Breaker (exp50), Fixed-Anchor Mahalanobis & Adversarial Gate-15 Critic (exp51), Paleographic Doubt vs. Morphological d=1 (exp52), and Rosettes Foldout Diagnosis (exp53)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 14 — Relational Slots (exp50), Mahalanobis &amp; Critic (exp51), Glyph Doubts (exp52) &amp; Rosettes (exp53)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Testing non-adjacent intra-line joins, model-invariant bootstrap distances &amp; Gate-15 blind spots, [o:a] doubts vs. d=1 variants, and &lt;fRos&gt; bridges.</text>'
+    )
+
+    # Panel A (Top-Left): exp50 Relational Slot Tie-Breaker (Lag-2 vs Lag-3 vs Early<->Late)
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Intra-Line Non-Adjacent Coupling Tie-Breaker (exp50)</text>')
+    lines.append('  <text x="40" y="106" class="axis" style="font-size:9.0px">Blue = Lag-2 Root60 z | Green = Early↔Late Slot z (folio+slot+domino null)</text>')
+    rows_a = [
+        ("Voynich MS 408 (Real)", r50["Voynich_MS408_Real"], 130),
+        ("Calibrated De Novo (exp46)", r50["Gen_DeNovo_Calibrated_15c_Workshop"], 162),
+        ("Relational Ledger (+Ctrl)", r50["PosCtrl_Relational_15c_Apothecary_Ledger"], 194),
+        ("Celsus Medical Latin", r50["Natural_Celsus_Latin"], 226),
+    ]
+    ax0 = 176.0
+    for lbl, d, yc in rows_a:
+        z2 = d["lag2_skip1_root60_coupling"]["z_score"]
+        ze = d["early_to_late_slot_root60_coupling"]["z_score"]
+        bw2 = min(max(z2, 0.2), 25.0) * 6.2
+        bwe = min(max(ze, 0.2), 25.0) * 6.2
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:9.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 9}" width="{bw2:.1f}" height="8" rx="2" fill="#1d4ed8"/>')
+        lines.append(f'  <text x="{ax0 + bw2 + 5:.1f}" y="{yc - 1}" class="val" style="font-size:8.5px">Lag-2 z={z2:+.2f}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc + 1}" width="{bwe:.1f}" height="8" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{ax0 + bwe + 5:.1f}" y="{yc + 9}" class="axis" style="font-size:8.5px">Early↔Late z={ze:+.2f}</text>')
+
+    # Panel B (Bottom-Left): exp51 Fixed-Anchor Mahalanobis + Adversarial Gate-15 Critic
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Fixed-Anchor Bootstrap Dist &amp; Gate-15 Critic (exp51)</text>')
+    s51 = r51["51A_fixed_anchor_and_mahalanobis_bootstrap_distances"]["streams"]
+    c51 = r51["51B_adversarial_critic_gate15_discovery"]["non_layout_10_features_vs_exp46_calibrated"]
+    d_rows = [
+        ("Calibrated De Novo (exp46)", s51["Gen_DeNovo_Calibrated_15c_Workshop"], "#059669"),
+        ("Lossless 5-Slot Ledger (49B)", s51["Cipher_Lossless_15c_5Slot_Apothecary_Ledger"], "#1d4ed8"),
+        ("Uncalibrated De Novo (exp43)", s51["Gen_DeNovo_15c_SlotMorpheme_Workshop"], "#d97706"),
+        ("7,500w Latin Codebook", s51["Cipher_Stateful_Allomorphic_Latin_7500w"], "#7c3aed"),
+    ]
+    bx0 = 178.0
+    for idx, (lbl, d, col) in enumerate(d_rows):
+        yc = 322 + idx * 21
+        fv = d["fixed_anchor_14d_dist"]
+        mv = d["whitened_mahalanobis_14d_dist"]
+        bw = min(fv, 18.0) * 8.2
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{max(bw, 3.0):.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + max(bw, 3.0) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.3px">Fix={fv:.2f} {d["fixed_anchor_95ci"]} | Maha={mv:.2f}</text>')
+    lines.append('  <line x1="38" y1="402" x2="440" y2="402" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="420" class="badge" style="fill:#334155">Adversarial Critic (10 Non-Layout Features, CV AUROC={c51["five_fold_cv_auroc"]:.3f}):</text>'
+    )
+    g15 = c51["top_blind_spot_features"][0]
+    g16 = c51["top_blind_spot_features"][1]
+    lines.append(
+        f'  <text x="40" y="439" class="val" style="font-size:8.8px;fill:#dc2626">• Gate 15: {escape(g15["feature"])} (MS408={g15["ms408_mean"]:.2f} vs {g15["model_mean"]:.2f}, d={g15["cohens_d_ms408_minus_model"]:+.2f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="457" class="val" style="font-size:8.8px;fill:#1d4ed8">• Gate 16: {escape(g16["feature"])} (MS408={g16["ms408_mean"]:.2f} vs {g16["model_mean"]:.2f}, d={g16["cohens_d_ms408_minus_model"]:+.2f})</text>'
+    )
+
+    # Panel C (Top-Right): exp52 Paleographic Doubt Anatomy vs Cross-Line d=1 Variants
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Paleographic Doubts vs. Morphological d=1 (exp52)</text>')
+    a52 = r52["52A_paleographic_doubt_anatomy"]
+    b52 = r52["52B_transcriber_confusion_vs_morphological_d1"]
+    ls52 = a52["line_slot_doubt_pct"]
+    tb52 = a52["within_folio_top_vs_bottom_doubt"]
+    lines.append(
+        f'  <text x="482" y="112" class="axis" style="font-size:9.0px;fill:#1e293b">• Line-Slot Doubt %: w_0={ls52["LineStart_w0"]:.2f}% | Int={ls52["Interior"]:.2f}% | Final L-1={ls52["LineFinal_L1"]:.2f}% (p={ls52["fisher_p_L1_vs_interior"]:.2e})</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="130" class="axis" style="font-size:9.0px;fill:#1e293b">• Folio Top vs Bottom Doubt %: Top={tb52["top_half_doubt_pct"]:.2f}% vs Bot={tb52["bottom_half_doubt_pct"]:.2f}% (p={tb52["wilcoxon_p"]:.3f})</text>'
+    )
+    lines.append('  <line x1="480" y1="142" x2="882" y2="142" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="160" class="badge" style="fill:#334155">Length-Changing INDEL Share (Separates Priming from Misreading!):</text>')
+    wt = b52["zl_it_indel_pct"] * 2.1
+    wm = b52["cross_line_morph_indel_pct"] * 2.1
+    lines.append(f'  <text x="632" y="184" text-anchor="end" class="axis">ZL↔IT Confusion</text><rect x="640" y="175" width="{max(wt, 3.0):.1f}" height="11" rx="2" fill="#94a3b8"/><text x="{640 + max(wt, 3.0) + 5:.1f}" y="184" class="val" style="font-size:8.8px">{b52["zl_it_indel_pct"]:.1f}% INDEL (o↔a, s↔r)</text>')
+    lines.append(f'  <text x="632" y="208" text-anchor="end" class="axis">Cross-Line d=1</text><rect x="640" y="199" width="{wm:.1f}" height="11" rx="2" fill="#059669"/><text x="{640 + wm + 5:.1f}" y="208" class="val" style="font-size:8.8px">{b52["cross_line_morph_indel_pct"]:.1f}% INDEL (+e, +i)</text>')
+    lines.append(
+        f'  <text x="482" y="246" class="axis" style="font-size:8.8px">Edit-Vector Cosine = {b52["edit_profile_cosine_similarity"]:.3f} (Fisher p={b52["fisher_p_indel_vs_sub"]:.2e}) — exp17 d=1 is morphological!</text>'
+    )
+
+    # Panel D (Bottom-Right): exp53 Rosettes Foldout (<fRos> + Quire N) Diagnosis
+    lines.append('  <rect x="466" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Rosettes 9-Circle Foldout (&lt;fRos&gt; &amp; Quire N, exp53)</text>')
+    a53 = r53["53A_quire_n_and_fros_protocol_conformance"]
+    b53 = r53["53B_rosettes_cross_section_lexical_bridges"]
+    fr_br = b53["fRos_9circle_map_face_H4"]
+    qn_br = b53["QuireN_surrounding_prose_panels_H2"]
+    lines.append(
+        f'  <text x="482" y="318" class="val" style="font-size:9.0px;fill:#059669">• Quire-N Prose Blind 5-Slot r = +{a53["quire_n_prose_blind_5slot_template_r"]:.3f} ({a53["quire_n_prose_oos_slot_ll_gain_bits"]:+.4f} b/tok)</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="335" class="axis" style="font-size:8.8px">• Domino MI: Quire-N Prose +{a53["quire_n_prose_within_line_domino"]["excess_mi_bits"]:.3f}b (Wrap {a53["quire_n_prose_line_wrap_domino_reset"]["excess_mi_bits"]:+.3f}b) | &lt;fRos&gt; Map +{a53["fRos_map_streams_within_locus_domino"]["excess_mi_bits"]:.3f}b</text>'
+    )
+    lines.append('  <line x1="480" y1="347" x2="882" y2="347" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="364" class="badge" style="fill:#334155">&lt;fRos&gt; Map Face (H=4, {a53["fRos_map_face_token_count"]}w) Rare Peeled-Stem Jaccard Bridges:</text>'
+    )
+    jdict = fr_br["jaccard_pct_by_section"]
+    top4_secs = sorted(jdict.items(), key=lambda kv: -kv[1])[:4]
+    dx0 = 620.0
+    for idx, (sn, jv) in enumerate(top4_secs):
+        yc = 384 + idx * 20
+        bw = jv * 18.0
+        col = "#dc2626" if idx == 0 else "#2563eb"
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.9px;fill:#1e293b">{escape(sn)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{max(bw, 3.0):.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + max(bw, 3.0) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.5px">{jv:.2f}%</text>')
+    lines.append(
+        f'  <text x="482" y="464" class="axis" style="font-size:8.7px">Top Bridge: &lt;fRos&gt;→{fr_br["closest_vorlage_section"]} (p={fr_br["perm_p_top_bridge"]:.4f}) | Quire-N Prose→{qn_br["closest_vorlage_section"]} (p={qn_br["perm_p_top_bridge"]:.4f})</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: MS 408 couples at Lag-2 (null Early↔Late); Critic isolates Gate 15/16; d=1 priming is morphological (not misreading); &lt;fRos&gt; obeys workshop rules.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -1703,6 +1833,10 @@ def generate_figures() -> list[Path]:
     r47 = json.loads((RESULTS_DIR / "exp47_comma_resegmentation.json").read_text(encoding="utf-8"))
     r48 = json.loads((RESULTS_DIR / "exp48_short_lines_cutouts_and_slots.json").read_text(encoding="utf-8"))
     r49 = json.loads((RESULTS_DIR / "exp49_lossless_slot_cipher_14gate.json").read_text(encoding="utf-8"))
+    r50 = json.loads((RESULTS_DIR / "exp50_relational_slot_tiebreaker.json").read_text(encoding="utf-8"))
+    r51 = json.loads((RESULTS_DIR / "exp51_adversarial_critic_and_mahalanobis.json").read_text(encoding="utf-8"))
+    r52 = json.loads((RESULTS_DIR / "exp52_paleographic_doubt_and_confusion.json").read_text(encoding="utf-8"))
+    r53 = json.loads((RESULTS_DIR / "exp53_rosettes_foldout_diagnosis.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -1718,6 +1852,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig11_exp39_41_slot_records_and_13gate_showdown.svg", build_fig11_exp39_41(r39, r40, r41)),
         (FIGURES_DIR / "fig12_exp42_45_loqo_denovo_seams_and_pages.svg", build_fig12_exp42_45(r42, r43, r44, r45)),
         (FIGURES_DIR / "fig13_exp46_49_calibration_reseg_cutouts_and_ledger.svg", build_fig13_exp46_49(r46, r47, r48, r49)),
+        (FIGURES_DIR / "fig14_exp50_53_relational_critic_doubt_and_rosettes.svg", build_fig14_exp50_53(r50, r51, r52, r53)),
     ]
     written = []
     for path, content in outputs:

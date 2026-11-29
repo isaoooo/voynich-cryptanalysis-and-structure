@@ -47,7 +47,7 @@
     }
   },
   "49C_epistemic_adjudication_summary": {
-    "falsified_cipher_class": "Continuous sentence-order prose ciphers (even with Voynich-identical root+suffix morphology and detachable domino armor) fail 1-line positional slot framing (C12) and section spectral rank (C11).",
+    "falsified_cipher_class": "Continuous sentence-order prose ciphers (even with Voynich-identical root+suffix morphology and detachable domino armor) fail 1-line positional slot framing (C12), self-reduplication (C4), and conjoint bifolio sheet structure (C9).",
     "surviving_meaningful_class": "A 100%-lossless, key-decodable 15th-century 1-line structured apothecary/herbal ledger codebook (carrying > 8.5 bits/token of semantic payload) passes all 14/14 gates simultaneously and matches MS 408's 14D effect-size neighborhood."
   },
   "49B_lossless_15c_5slot_apothecary_ledger_cipher": {

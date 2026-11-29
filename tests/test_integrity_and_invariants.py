@@ -176,7 +176,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 50):
+        for i in range(1, 54):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -223,6 +223,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig11_exp39_41_slot_records_and_13gate_showdown.svg",
             "figures/fig12_exp42_45_loqo_denovo_seams_and_pages.svg",
             "figures/fig13_exp46_49_calibration_reseg_cutouts_and_ledger.svg",
+            "figures/fig14_exp50_53_relational_critic_doubt_and_rosettes.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -401,11 +402,39 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             r49["49A_continuous_latin_prose_cipher_with_denovo_armor"]["scorecard_14gate"]["n_gates_passed_14"],
             12,
         )
+        self.assertIn("490 base roots", json.dumps(r46["46C_degrees_of_freedom_audit"]))
+        self.assertIn("117 / 28,148", readme)
+
+        r50 = json.loads((ROOT / "results/exp50_relational_slot_tiebreaker.json").read_text(encoding="utf-8"))
+        self.assertGreater(r50["Voynich_MS408_Real"]["lag2_skip1_root60_coupling"]["z_score"], 2.5)
+        self.assertGreater(r50["Voynich_MS408_Real"]["early_to_late_slot_root60_coupling"]["perm_p"], 0.05)
+
+        r51 = json.loads((ROOT / "results/exp51_adversarial_critic_and_mahalanobis.json").read_text(encoding="utf-8"))
+        st51 = r51["51A_fixed_anchor_and_mahalanobis_bootstrap_distances"]["streams"]
+        self.assertLess(st51["Gen_DeNovo_Calibrated_15c_Workshop"]["whitened_mahalanobis_14d_dist"], 4.0)
+        self.assertLess(st51["Cipher_Lossless_15c_5Slot_Apothecary_Ledger"]["whitened_mahalanobis_14d_dist"], 4.0)
+        self.assertGreater(st51["Gen_DeNovo_15c_SlotMorpheme_Workshop"]["whitened_mahalanobis_14d_dist"], 6.0)
+        self.assertGreater(r51["51B_adversarial_critic_gate15_discovery"]["non_layout_10_features_vs_exp46_calibrated"]["five_fold_cv_auroc"], 0.90)
+
+        r52 = json.loads((ROOT / "results/exp52_paleographic_doubt_and_confusion.json").read_text(encoding="utf-8"))
+        self.assertGreater(r52["52A_paleographic_doubt_anatomy"]["within_folio_top_vs_bottom_doubt"]["wilcoxon_p"], 0.05)
+        self.assertGreater(r52["52B_transcriber_confusion_vs_morphological_d1"]["cross_line_morph_indel_pct"], 50.0)
+        self.assertLess(r52["52B_transcriber_confusion_vs_morphological_d1"]["zl_it_indel_pct"], 25.0)
+
+        r53 = json.loads((ROOT / "results/exp53_rosettes_foldout_diagnosis.json").read_text(encoding="utf-8"))
+        self.assertGreater(r53["53A_quire_n_and_fros_protocol_conformance"]["quire_n_prose_blind_5slot_template_r"], 0.55)
+        self.assertLess(r53["53A_quire_n_and_fros_protocol_conformance"]["fRos_map_streams_within_locus_domino"]["perm_p"], 0.01)
+        self.assertEqual(r53["53B_rosettes_cross_section_lexical_bridges"]["fRos_9circle_map_face_H4"]["closest_vorlage_section"], "Herbal_B")
+
+        summary_md = ROOT / "SUMMARY.md"
+        self.assertTrue(summary_md.is_file())
+        self.assertIn("SUMMARY.md", readme)
 
         bench_md = ROOT / "BENCHMARK.md"
         self.assertTrue(bench_md.is_file())
         self.assertIn("14 / 14", bench_md.read_text(encoding="utf-8"))
         self.assertIn("Dist_14D", bench_md.read_text(encoding="utf-8"))
+        self.assertIn("Maha_14D", bench_md.read_text(encoding="utf-8"))
 
         fdr = json.loads((ROOT / "results/fdr_and_integrity_audit.json").read_text(encoding="utf-8"))
         self.assertEqual(

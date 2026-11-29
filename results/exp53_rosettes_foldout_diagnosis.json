@@ -1,0 +1,64 @@
+{
+  "53A_quire_n_and_fros_protocol_conformance": {
+    "quire_n_folios": [
+      "f85r1",
+      "f85r2",
+      "f86v3",
+      "f86v4",
+      "f86v5",
+      "f86v6",
+      "fRos"
+    ],
+    "fRos_map_face_loci_count": 155,
+    "fRos_map_face_token_count": 528,
+    "quire_n_prose_blind_5slot_template_r": 0.6776,
+    "quire_n_prose_oos_slot_ll_gain_bits": 0.01371,
+    "quire_n_prose_within_line_domino": {
+      "n_pairs": 1499,
+      "excess_mi_bits": 0.26826,
+      "perm_p": 0.001
+    },
+    "quire_n_prose_line_wrap_domino_reset": {
+      "n_pairs": 158,
+      "excess_mi_bits": 0.00814,
+      "perm_p": 0.42258
+    },
+    "fRos_map_streams_within_locus_domino": {
+      "n_pairs": 373,
+      "excess_mi_bits": 0.15785,
+      "perm_p": 0.001
+    },
+    "quire_n_narrow_comma_count": 173,
+    "quire_n_narrow_comma_fuses_ge2_pct": 41.62
+  },
+  "53B_rosettes_cross_section_lexical_bridges": {
+    "fRos_9circle_map_face_H4": {
+      "n_unique_medium_rare_peeled_stems": 122,
+      "jaccard_pct_by_section": {
+        "Astro_Cosmo_Z_C": 13.238,
+        "Balneo_B": 14.165,
+        "Recipes_S": 12.716,
+        "Pharma_P": 11.137,
+        "Herbal_B": 16.981,
+        "Herbal_A": 8.957
+      },
+      "closest_vorlage_section": "Herbal_B",
+      "runner_up_section": "Balneo_B",
+      "perm_p_top_bridge": 0.00067
+    },
+    "QuireN_surrounding_prose_panels_H2": {
+      "n_unique_medium_rare_peeled_stems": 248,
+      "jaccard_pct_by_section": {
+        "Astro_Cosmo_Z_C": 19.859,
+        "Balneo_B": 23.562,
+        "Recipes_S": 24.73,
+        "Pharma_P": 19.094,
+        "Herbal_B": 25.735,
+        "Herbal_A": 18.579
+      },
+      "closest_vorlage_section": "Herbal_B",
+      "runner_up_section": "Recipes_S",
+      "perm_p_top_bridge": 0.002
+    }
+  }
+}
