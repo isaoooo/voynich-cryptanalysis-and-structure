@@ -169,6 +169,11 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
         zenodo = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertLessEqual(len(readme.splitlines()), 200, "README.md must stay a concise 1-page overview (<= 200 lines)")
+        exp_doc_path = ROOT / "docs/EXPERIMENTS.md"
+        self.assertTrue(exp_doc_path.is_file(), "Missing docs/EXPERIMENTS.md")
+        exp_doc = exp_doc_path.read_text(encoding="utf-8")
+        doc_corpus = readme + "\n" + exp_doc.replace("](../figures/", "](figures/")
         m_cff = re.search(r'^version:\s*"([^"]+)"', cff, flags=re.M)
         m_bib = re.search(r'version\s*=\s*\{v?([^}]+)\}', readme)
         self.assertEqual(m_cff.group(1), zenodo["version"])
@@ -179,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 78):
+        for i in range(1, 83):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -200,18 +205,18 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertLess(abs(r13["13A_line_break_reset_test"]["voynich_mid_paragraph_line_wrap_mi"]["excess_mi_bits"]), 0.01)
         self.assertIn("split_vs_unsplit_lines_same_folio", r13["13B_physical_line_width_cutout_test"])
         gap_n = r13["13A_line_break_reset_test"]["voynich_mid_line_illustration_gap_slot_stratified_mi"]["n_pairs"]
-        self.assertIn(f"`{gap_n}`", readme)
-        self.assertNotIn("`725`", readme)
+        self.assertIn(f"`{gap_n}`", doc_corpus)
+        self.assertNotIn("`725`", doc_corpus)
 
         r14 = json.loads((ROOT / "results/exp14_scribes_bifolios_and_bimodality.json").read_text(encoding="utf-8"))
         self.assertEqual(r14["14B_conjoint_bifolio_analysis"]["conjoint_bifolio_dialect_concordance"]["mixed_dialect_bifolios_count"], 0)
         self.assertIn("within_quire_same_dialect_AND_same_scribe_cosine_similarity", r14["14B_conjoint_bifolio_analysis"])
         p_adj = r14["14B_conjoint_bifolio_analysis"]["within_quire_same_dialect_cosine_similarity"]["mannwhitney_p_reading_adj_vs_conjoint"]
-        # Guard against README/JSON p-value transcription drift
+        # Guard against README/EXPERIMENTS JSON p-value transcription drift
         mant_adj = f"{p_adj:.2e}".split("e")[0]
-        self.assertIn(mant_adj, readme)
+        self.assertIn(mant_adj, doc_corpus)
 
-        # Verify all 11 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md
+        # Verify all 21 SVG figures exist, parse cleanly as valid XML, and are embedded in README.md + docs/EXPERIMENTS.md
         expected_svgs = [
             "figures/fig1_exp13_line_break_reset.svg",
             "figures/fig2_exp14_conjoint_bifolio_similarity.svg",
@@ -233,9 +238,10 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig18_exp64_68_forensics_margins_roles_and_dinov2.svg",
             "figures/fig19_exp69_72_grayscale_roles_loso_flourish_and_mdl.svg",
             "figures/fig20_exp73_77_oov_twins_ceiling_and_singulions.svg",
+            "figures/fig21_exp78_82_marginalization_perplexity_rules_q20_and_anchors.svg",
         ]
         for rel_svg in expected_svgs:
-            self.assertIn(rel_svg, readme)
+            self.assertIn(rel_svg, doc_corpus)
             svg_path = ROOT / rel_svg
             self.assertTrue(svg_path.is_file(), f"Missing {rel_svg}")
             root_el = ET.fromstring(svg_path.read_text(encoding="utf-8"))
@@ -259,6 +265,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig18_exp64_68_forensics_margins_roles_and_dinov2.svg",
                         "figures/fig19_exp69_72_grayscale_roles_loso_flourish_and_mdl.svg",
                         "figures/fig20_exp73_77_oov_twins_ceiling_and_singulions.svg",
+                        "figures/fig21_exp78_82_marginalization_perplexity_rules_q20_and_anchors.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -289,8 +296,8 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r21["21A_nine_constraint_joint_scorecard"]["Gen_Hierarchical_Sheet_Line_Automaton"]["n_gates_passed"], 9)
         self.assertEqual(r21["21B_channel_capacity_and_keyless_opacity"]["stateful_allomorphic_latin_probe"]["with_key_exact_word_recovery_pct"], 100.0)
         cap21 = r21["21B_channel_capacity_and_keyless_opacity"]["ms408_empirical_word_entropy_decomposition"]
-        self.assertIn(f"`{cap21['bias_corrected_mi_consumed_by_surface_constraints_bits']:.3f}`", readme)
-        self.assertIn(f"`{cap21['bias_corrected_residual_word_entropy_bits']:.3f}`", readme)
+        self.assertIn(f"`{cap21['bias_corrected_mi_consumed_by_surface_constraints_bits']:.3f}`", doc_corpus)
+        self.assertIn(f"`{cap21['bias_corrected_residual_word_entropy_bits']:.3f}`", doc_corpus)
 
         r22 = json.loads((ROOT / "results/exp22_header_and_topics.json").read_text(encoding="utf-8"))
         self.assertGreater(r22["22B_unsupervised_lexical_topic_clustering"]["Strictly_Within_Currier_B_4_Sections"]["nmi"], 0.5)
@@ -388,9 +395,9 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r43["43C_fourteen_gate_comparison"]["Gen_DeNovo_15c_SlotMorpheme_Workshop"]["n_gates_passed_14"], 14)
         self.assertLessEqual(abs(r43["43A_arrow_of_time_residual_resolution"]["exp43_PrefixLayerDomino_DeNovo_arrow_z"]), 2.0)
         m43 = r43["43C_fourteen_gate_comparison"]["Gen_DeNovo_15c_SlotMorpheme_Workshop"]["metrics"]
-        self.assertIn(f"C5 = {m43['C5_oov_pos_domino_gain_bits']:+.3f}", readme)
-        self.assertIn(f"C8 = {m43['C8_para_start_hapax_diff_pct']:+.1f}%", readme)
-        self.assertIn(f"C9 = {m43['C9_conjoint_bifolio_cos_gap']:+.3f}", readme)
+        self.assertIn(f"C5 = {m43['C5_oov_pos_domino_gain_bits']:+.3f}", doc_corpus)
+        self.assertIn(f"C8 = {m43['C8_para_start_hapax_diff_pct']:+.1f}%", doc_corpus)
+        self.assertIn(f"C9 = {m43['C9_conjoint_bifolio_cos_gap']:+.3f}", doc_corpus)
 
         r44 = json.loads((ROOT / "results/exp44_narrow_spaces_and_seams.json").read_text(encoding="utf-8"))
         self.assertGreater(r44["44A_morpheme_seam_fusion_test"]["comma_fuses_to_clear_ge5_pct"], 20.0)
@@ -437,7 +444,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             12,
         )
         self.assertIn("490 base roots", json.dumps(r46["46C_degrees_of_freedom_audit"]))
-        self.assertIn("117 / 28,148", readme)
+        self.assertIn("117 / 28,148", doc_corpus)
 
         r50 = json.loads((ROOT / "results/exp50_relational_slot_tiebreaker.json").read_text(encoding="utf-8"))
         self.assertGreater(r50["Voynich_MS408_Real"]["lag2_skip1_root60_coupling"]["z_score"], 2.5)
@@ -602,8 +609,55 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r77 = json.loads((ROOT / "results/exp77_singulion_bifolium_order_audit.json").read_text(encoding="utf-8"))
         self.assertEqual(r77["77A_codicological_singulion_bifolium_audit"]["single_scribe_bifolia_count"], 50)
         self.assertEqual(r77["77A_codicological_singulion_bifolium_audit"]["n_extant_multipage_bifolia"], 52)
+        self.assertIn("Order5_LSA_Greedy_Singulions", r77["77A_codicological_singulion_bifolium_audit"]["scribe_switches_across_5_orderings"])
         self.assertGreater(r77["77B_exhaustive_lsa_singulion_reordering_and_winners_curse"]["Quire20_Starred_6Bifolia_720Perms"]["winners_curse_corrected_perm_p"], 0.20)
         self.assertGreater(r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_all_52_bifolia"]["mean_per_bifolium_stem_spearman_r"], 0.40)
+        self.assertLess(r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_all_52_bifolia"]["quire_or_bifolium_signflip_perm_p_5000x"], 0.005)
+
+        r78 = json.loads((ROOT / "results/exp78_segmentation_marginalization.json").read_text(encoding="utf-8"))
+        self.assertGreater(r78["cross_regime_stability_span"]["zeroshot_oov_stem_r"]["min_across_all_5_regimes"], 0.45)
+        self.assertLess(r78["cross_regime_stability_span"]["wrap_retention_ratio"]["max_across_all_5_regimes"], 0.10)
+
+        r79 = json.loads((ROOT / "results/exp79_holdout_19gate_and_perplexity.json").read_text(encoding="utf-8"))
+        sc79 = r79["79A_holdout_19gate_and_parameter_dof_audit"]["scorecards"]
+        self.assertEqual(sc79["Voynich_MS408_EvenQuires_BlindTest"]["n_gates_passed_19"], 19)
+        self.assertEqual(sc79["Cipher_Gate19_Productive_Slot_Ledger"]["n_gates_passed_19"], 19)
+        self.assertEqual(r79["79A_holdout_19gate_and_parameter_dof_audit"]["cipher_gate19_decodability"]["keyed_exact_token_recovery_pct"], 100.0)
+        self.assertGreater(r79["79B_gate_free_heldout_perplexity_and_mdl"]["Voynich_MS408_BlindEvenQuires"]["mdl_bic_net_bits_saved_LM2"], 1000.0)
+        self.assertEqual(r79["79B_gate_free_heldout_perplexity_and_mdl"]["Voynich_MS408_BlindEvenQuires"]["n_quires_improved_LM2"], 8)
+
+        r80 = json.loads((ROOT / "results/exp80_lexicon_stability_and_minimal_rules.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(r80["80A_lexicon_stability_polysemy_and_substitutability"]["n_gold_anchor_stems"], 80)
+        self.assertGreater(r80["80B_minimal_oov_spelling_rules"]["raw_oov_words"]["integer_8rule_pct_of_full_ridge"], 80.0)
+        lex_header = lex_csv.read_text(encoding="utf-8").splitlines()[0].split(",")
+        self.assertEqual(len(lex_header), 20)
+
+        r81 = json.loads((ROOT / "results/exp81_quire20_drift_decomposition.json").read_text(encoding="utf-8"))
+        self.assertGreater(r81["81A_rare_stem_topic_drift"]["top_vs_bottom_half_720perm_spearman_r"], 0.65)
+        self.assertGreater(r81["81B_scribe3_orthographic_habit_drift"]["top_vs_bottom_half_720perm_spearman_r"], 0.55)
+        self.assertGreater(r81["81C_topic_vs_orthography_cross_view_alignment"]["landscape_720perm_spearman_r"], 0.40)
+
+        r82 = json.loads((ROOT / "results/exp82_relational_and_one_root_challenge.json").read_text(encoding="utf-8"))
+        self.assertLess(r82["82A_celsus_pharmacopoeia_procedural_graph_alignment"]["exact_120perm_p_blind_even"], 0.02)
+        self.assertGreater(r82["82B_blind_loqo_botanical_part_to_stem_cluster"]["min_bh_fdr_q_across_9_clusters"], 0.10)
+        self.assertLess(r82["82C_preregistered_one_root_and_top5_anchor_challenge"]["top5_pooled_blind_even_L_perm_p"], 0.01)
+        self.assertGreater(r82["82C_preregistered_one_root_and_top5_anchor_challenge"]["candidates"][0]["blind_even_visual_one_sided_perm_p"], 0.05)
+
+        # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
+        cr_path = ROOT / "src/verify_core_claims_cleanroom.py"
+        cr_tree = ast.parse(cr_path.read_text(encoding="utf-8"))
+        src_mod_names = {p.stem for p in (ROOT / "src").glob("*.py") if p.name != "verify_core_claims_cleanroom.py"}
+        for node in ast.walk(cr_tree):
+            if isinstance(node, ast.Import):
+                for alias in node.names:
+                    self.assertNotIn(alias.name.split(".")[0], src_mod_names)
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                self.assertNotIn(node.module.split(".")[0], src_mod_names)
+        from verify_core_claims_cleanroom import run_cleanroom_verification
+        cr_res = run_cleanroom_verification()
+        self.assertEqual(cr_res["singulion_single_scribe"], "50/52")
+        self.assertLess(cr_res["wrap_retention_ratio"], 0.05)
+        self.assertGreater(cr_res["loso_mean_spearman_r"], 0.45)
 
         prior_md = ROOT / "PRIOR_ART_AND_NOVELTY.md"
         self.assertTrue(prior_md.is_file())
@@ -612,6 +666,11 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         summary_md = ROOT / "SUMMARY.md"
         self.assertTrue(summary_md.is_file())
         self.assertIn("SUMMARY.md", readme)
+        sum_txt = summary_md.read_text(encoding="utf-8")
+        for nickname in ("外部レビュー", "AI1", "AI2", "AI3"):
+            self.assertNotIn(nickname, sum_txt)
+            self.assertNotIn(nickname, readme)
+            self.assertNotIn(nickname, exp_doc)
 
         bench_md = ROOT / "BENCHMARK.md"
         self.assertTrue(bench_md.is_file())
@@ -619,6 +678,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertIn("14 / 14", btxt)
         self.assertIn("17 / 17", btxt)
         self.assertIn("18 / 18", btxt)
+        self.assertIn("19 / 19", btxt)
         self.assertIn("Dist_14D", btxt)
         self.assertIn("Maha_14D", btxt)
         self.assertIn("`1.22`", btxt)
@@ -629,8 +689,8 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             fdr["multiple_testing_summary"]["n_positive_claims"],
         )
         fdr_by_id = {t["test_id"]: t for t in fdr["tests"]}
-        self.assertIn(f"Holm `p = {fdr_by_id['exp26A_zodiac_calendar_sequence_perm']['holm_bonferroni_p']:.3f}`", readme)
-        self.assertIn(f"Holm `p = {fdr_by_id['exp30A_within_folio_fatigue_entropy_wilcoxon']['holm_bonferroni_p']:.3f}`", readme)
+        self.assertIn(f"Holm `p = {fdr_by_id['exp26A_zodiac_calendar_sequence_perm']['holm_bonferroni_p']:.3f}`", doc_corpus)
+        self.assertIn(f"Holm `p = {fdr_by_id['exp30A_within_folio_fatigue_entropy_wilcoxon']['holm_bonferroni_p']:.3f}`", doc_corpus)
         sha_manifest = ROOT / "data/SHA256SUMS.txt"
         self.assertTrue(sha_manifest.is_file())
         sha_lines = [ln.strip() for ln in sha_manifest.read_text(encoding="utf-8").splitlines() if ln.strip()]
@@ -639,7 +699,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             digest, rel = ln.split(None, 1)
             self.assertEqual(hashlib.sha256((ROOT / rel).read_bytes()).hexdigest(), digest, f"SHA-256 mismatch for {rel}")
 
-        for sub in ("src", "results", "tests", "figures"):
+        for sub in ("src", "results", "tests", "figures", "docs"):
             for p in (ROOT / sub).glob("*"):
                 if p.is_file() and p.suffix in {".py", ".json", ".md", ".cff", ".svg"}:
                     txt = p.read_text(encoding="utf-8", errors="ignore")

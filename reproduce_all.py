@@ -93,6 +93,11 @@ from exp74_cross_dialect_section_and_ring_role_invariance import run_exp74
 from exp75_unsupervised_stem_taxonomy_and_lexicon_export import run_exp75
 from exp76_authentic_medieval_corpora_and_identifiability_ceiling import run_exp76
 from exp77_singulion_bifolium_codicology_and_order_cv import run_exp77
+from exp78_probabilistic_segmentation_marginalization import run_exp78
+from exp79_holdout_19gate_perplexity_and_productive_cipher import run_exp79
+from exp80_lexicon_stability_substitutability_and_minimal_oov_rules import run_exp80
+from exp81_quire20_singulion_drift_decomposition import run_exp81
+from exp82_preregistered_relational_and_one_root_challenge import run_exp82
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -109,7 +114,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode: execute core structural + exp42–exp77 + FDR audit + figures from scratch while reusing cached multi-codex MC sweeps.",
+        help="Fast CI mode: execute core structural + exp42–exp82 + FDR audit + figures from scratch while reusing cached multi-codex MC sweeps.",
     )
     args = parser.parse_args()
 
@@ -118,7 +123,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v5.0.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v5.1.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -195,6 +200,11 @@ def main():
     r75 = run_exp75()
     r76 = _cached("exp76_medieval_and_identifiability_ceiling.json") if args.ci_fast else run_exp76()
     r77 = run_exp77()
+    r78 = _cached("exp78_segmentation_marginalization.json") if args.ci_fast else run_exp78()
+    r79 = _cached("exp79_holdout_19gate_and_perplexity.json") if args.ci_fast else run_exp79()
+    r80 = run_exp80()
+    r81 = run_exp81()
+    r82 = run_exp82()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -209,7 +219,7 @@ def main():
     sync_benchmark()
 
     manifest = {
-        "version": "5.0.0",
+        "version": "5.1.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -355,6 +365,14 @@ def main():
             "exp77_single_scribe_bifolia_count": r77["77A_codicological_singulion_bifolium_audit"]["single_scribe_bifolia_count"],
             "exp77_quire20_winners_curse_perm_p": r77["77B_exhaustive_lsa_singulion_reordering_and_winners_curse"]["Quire20_Starred_6Bifolia_720Perms"]["winners_curse_corrected_perm_p"],
             "exp77_lobo_52bifolia_stem_r": r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_all_52_bifolia"]["mean_per_bifolium_stem_spearman_r"],
+            "exp78_takahashi_marginal_oov_r": r78["regimes"]["Regime1_TakahashiPrior_29pct_Marginal"]["zeroshot_oov_stem_r_mean"],
+            "exp79_ms408_blind_even_gates_of_19": r79["79A_holdout_19gate_and_parameter_dof_audit"]["scorecards"]["Voynich_MS408_EvenQuires_BlindTest"]["n_gates_passed_19"],
+            "exp79_ms408_mdl_net_bits_saved": r79["79B_gate_free_heldout_perplexity_and_mdl"]["Voynich_MS408_BlindEvenQuires"]["mdl_bic_net_bits_saved_LM2"],
+            "exp80_gold_anchor_stem_count": r80["80A_lexicon_stability_polysemy_and_substitutability"]["n_gold_anchor_stems"],
+            "exp80_integer_8rule_raw_oov_r": r80["80B_minimal_oov_spelling_rules"]["raw_oov_words"]["integer_8rule_mental_checklist_oov_r"],
+            "exp81_quire20_topic_vs_habit_r": r81["81C_topic_vs_orthography_cross_view_alignment"]["landscape_720perm_spearman_r"],
+            "exp82_celsus_blind_even_graph_p": r82["82A_celsus_pharmacopoeia_procedural_graph_alignment"]["exact_120perm_p_blind_even"],
+            "exp82_top5_anchor_blind_even_L_perm_p": r82["82C_preregistered_one_root_and_top5_anchor_challenge"]["top5_pooled_blind_even_L_perm_p"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

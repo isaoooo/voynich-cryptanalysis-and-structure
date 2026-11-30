@@ -2464,7 +2464,7 @@ def build_fig20_exp73_77(r73: dict, r74: dict, r75: dict, r76: dict, r77: dict) 
         ("Lag-2 A↔B Twins (45p)", d74a["pure_lag2_bijective_45pair_twins"]["position_spearman_r"], "zero pos input", "#7c3aed"),
         ("LOSecO 5-Genre Mean", d74b["mean_loseco_spearman_r"], "all 5 p=0.0002", "#059669"),
         ("Currier A→B Shared", d74a["Currier_A_to_B_shared_stems"]["spearman_r"], "186 stems", "#2563eb"),
-        ("@R/@C Clockwise Slope", d74c["clockwise_pos_vs_prose_role_spearman_r"], "p=0.255 (list)", "#94a3b8"),
+        ("@R/@C Clockwise Slope", d74c["clockwise_pos_vs_prose_role_spearman_r"], "p=0.255, list", "#94a3b8"),
     ]
     bx0 = 186.0
     for idx, (lbl, rv, note, col) in enumerate(b_rows):
@@ -2553,6 +2553,148 @@ def build_fig20_exp73_77(r73: dict, r74: dict, r75: dict, r76: dict, r77: dict) 
     return "\n".join(lines) + "\n"
 
 
+def build_fig21_exp78_82(r78: dict, r79: dict, r80: dict, r81: dict, r82: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 21: Segmentation Marginalization (exp78), Gate-Free Held-Out Perplexity & Gate 19 (exp79), 8-Rule OOV Checklist & 569-Stem Stability (exp80), Quire 20 Drift Decomposition (exp81), and Pre-Registered Celsus & Gold-Anchor Challenge (exp82)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 21 — Segmentation Priors (exp78), Held-Out Perplexity (exp79), 8-Rule OOV (exp80), Quire 20 (exp81) &amp; Pre-Reg Anchors (exp82)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Marginalizing comma/doubt priors, gate-free even-quire bit savings, an 8-rule mental checklist, Scribe-3 habit vs. topic drift, and blind anchor tests.</text>'
+    )
+
+    # Panel A (Top-Left): exp78 Probabilistic Segmentation Marginalization + exp79B Gate-Free Perplexity
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Segmentation Priors &amp; Gate-Free Perplexity (exp78, exp79)</text>')
+    regs = r78["regimes"]
+    a_rows = [
+        ("0% Canonical Split", regs["Regime0_Canonical_Split_Primary"]["zeroshot_oov_stem_r_mean"], f"OOV r=+{regs['Regime0_Canonical_Split_Primary']['zeroshot_oov_stem_r_mean']:.3f}, Wrap={regs['Regime0_Canonical_Split_Primary']['wrap_retention_ratio_mean']:+.3f}", "#2563eb"),
+        ("29.1% Takahashi MC", regs["Regime1_TakahashiPrior_29pct_Marginal"]["zeroshot_oov_stem_r_mean"], f"OOV r=+{regs['Regime1_TakahashiPrior_29pct_Marginal']['zeroshot_oov_stem_r_mean']:.3f}, LOSO=+{regs['Regime1_TakahashiPrior_29pct_Marginal']['loso_5scribe_mean_r_mean']:.3f}", "#059669"),
+        ("100% All-Comma Fused", regs["Regime4_Maximal_100pct_CommaFused"]["zeroshot_oov_stem_r_mean"], f"OOV r=+{regs['Regime4_Maximal_100pct_CommaFused']['zeroshot_oov_stem_r_mean']:.3f}, Stem=+{regs['Regime4_Maximal_100pct_CommaFused']['odd_even_continuous_stem_r_mean']:.3f}", "#7c3aed"),
+    ]
+    ax0 = 166.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 24
+        bw = min(max(rv * 155.0, 4.0), 120.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5.5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.9px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="184" x2="440" y2="184" stroke="#cbd5e1" stroke-width="1"/>')
+    p79_v = r79["79B_gate_free_heldout_perplexity_and_mdl"]["Voynich_MS408_BlindEvenQuires"]
+    p79_c = r79["79B_gate_free_heldout_perplexity_and_mdl"]["Verbatim_Celsus_Latin_Wrapped"]
+    sc79 = r79["79A_holdout_19gate_and_parameter_dof_audit"]["scorecards"]
+    lines.append(
+        f'  <text x="40" y="203" class="val" style="font-size:8.3px;fill:#059669">• Blind Even-Quire Char LM (LM2 vs LM0): +{p79_v["raw_total_bits_saved_LM2"]:.0f}b raw / +{p79_v["mdl_bic_net_bits_saved_LM2"]:.0f}b MDL ({p79_v["n_quires_improved_LM2"]}/{p79_v["n_heldout_quires"]} quires, p={p79_v["quire_wilcoxon_p_LM2_over_LM0"]:.4f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="222" class="axis" style="font-size:8.2px;fill:#b91c1c">• Wrapped Celsus Latin Control: {p79_c["raw_total_bits_saved_LM2"]:+.0f}b raw / {p79_c["mdl_bic_net_bits_saved_LM2"]:+.0f}b MDL ({p79_c["n_quires_improved_LM2"]}/{p79_c["n_heldout_quires"]} quires, p={p79_c["quire_wilcoxon_p_LM2_over_LM0"]:.2f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="241" class="axis" style="font-size:8.2px;fill:#1d4ed8">• Holdout 19-Gate: MS 408 Blind Even {sc79["Voynich_MS408_EvenQuires_BlindTest"]["n_gates_passed_19"]}/19 | Productive Ledger {sc79["Cipher_Gate19_Productive_Slot_Ledger"]["n_gates_passed_19"]}/19 vs Gate18 {sc79["Cipher_Gate18_Arbitrary_Ledger"]["n_gates_passed_19"]}/19</text>'
+    )
+
+    # Panel B (Bottom-Left): exp80 569-Stem Stability Tiers & 8-Rule Mental OOV Checklist
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. 569-Stem Stability Tiers &amp; 8-Rule OOV Checklist (exp80)</text>')
+    s80a = r80["80A_lexicon_stability_polysemy_and_substitutability"]
+    p80b = r80["80B_minimal_oov_spelling_rules"]["peeled_oov_stems"]
+    w80b = r80["80B_minimal_oov_spelling_rules"]["raw_oov_words"]
+    b_rows = [
+        ("Full 368-D Ridge (Raw)", w80b["full_ridge_oov_spearman_r"], "100% baseline (p=0.0002)", "#2563eb"),
+        ("8-Rule Mental (Raw)", w80b["integer_8rule_mental_checklist_oov_r"], f"{w80b['integer_8rule_pct_of_full_ridge']:.1f}% of Ridge (p=0.0002)", "#059669"),
+        ("8-Rule Mental (Peeled)", p80b["integer_8rule_mental_checklist_oov_r"], f"{p80b['integer_8rule_pct_of_full_ridge']:.1f}% of Ridge (p=0.0002)", "#0d9488"),
+    ]
+    bx0 = 166.0
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 24
+        bw = min(max(rv * 155.0, 4.0), 120.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5.5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.9px">r=+{rv:.3f} ({escape(txt)})</text>')
+    lines.append('  <line x1="38" y1="396" x2="440" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    tc = s80a["stability_tier_counts"]
+    sub80 = s80a["substitutability_same_pos_test"]
+    lines.append(
+        f'  <text x="40" y="416" class="val" style="font-size:8.3px;fill:#1d4ed8">• 569 Stems: {tc["GOLD_ANCHOR"]} GOLD_ANCHOR, {tc["STABLE_ROLE"]} STABLE_ROLE, {tc["CONTEXT_SHIFT"]} CONTEXT_SHIFT, {tc["LOCAL_DOMAIN"]} LOCAL</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="435" class="axis" style="font-size:8.2px;fill:#1e293b">• Same-Pos Continuation JSD: Same-Terminal {sub80["mean_jsd_same_terminal"]:.4f} vs Diff {sub80["mean_jsd_diff_terminal"]:.4f} (p=2.1e-137)</text>'
+    )
+    lines.append(
+        '  <text x="40" y="454" class="axis" style="font-size:8.2px;fill:#059669">• 8 Integer Cues: -m (+2), sh (-1), ly (+3), ry (+3), ld (+2), InitGal (-1), -ydy (+2), yc- (-2)</text>'
+    )
+
+    # Panel C (Top-Right): exp81 Quire 20 Singulion Topic vs Scribe-3 Orthographic Drift
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Quire 20 Topic vs. Scribe-3 Habit Drift (exp81)</text>')
+    t81 = r81["81A_rare_stem_topic_drift"]
+    h81 = r81["81B_scribe3_orthographic_habit_drift"]
+    x81 = r81["81C_topic_vs_orthography_cross_view_alignment"]
+    c_rows = [
+        ("Rare-Stem Topic (524)", t81["top_vs_bottom_half_720perm_spearman_r"], f"r=+{t81['top_vs_bottom_half_720perm_spearman_r']:.3f} (OOS +{t81['out_of_sample_delta_over_current']:.3f})", "#2563eb"),
+        ("Scribe-3 Habits (12)", h81["top_vs_bottom_half_720perm_spearman_r"], f"r=+{h81['top_vs_bottom_half_720perm_spearman_r']:.3f} (OOS +{h81['out_of_sample_delta_over_current']:.3f})", "#059669"),
+        ("Topic ↔ Habit Align", x81["landscape_720perm_spearman_r"], f"r=+{x81['landscape_720perm_spearman_r']:.3f} (p=4.8e-48)", "#7c3aed"),
+    ]
+    cx0 = 618.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 116 + idx * 25
+        bw = min(max(rv * 150.0, 4.0), 128.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5.5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.9px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="190" x2="882" y2="190" stroke="#cbd5e1" stroke-width="1"/>')
+    traj = " → ".join(s.split("_")[0] for s in x81["best_joint_singulion_trajectory"])
+    lines.append(
+        '  <text x="482" y="210" class="axis" style="font-size:8.3px;fill:#1e293b">• Disjoint Top-Half vs Bottom-Half folio split across all 6! = 720 singulion permutations</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="229" class="val" style="font-size:8.3px;fill:#1d4ed8">• Joint Production Trajectory: {escape(traj)} (f103/116 → f108/111 → f104..f106)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="248" class="axis" style="font-size:8.2px;fill:#059669">• Closed-class Scribe-3 habits (-eedy, qo-, comma, -m) co-drift with rare recipe vocabulary</text>'
+    )
+
+    # Panel D (Bottom-Right): exp82 Pre-Registered Celsus Graph & One-Root ('ary') Challenge
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Celsus Procedural Graph &amp; One-Root Challenge (exp82)</text>')
+    g82 = r82["82A_celsus_pharmacopoeia_procedural_graph_alignment"]
+    b82 = r82["82B_blind_loqo_botanical_part_to_stem_cluster"]
+    c82 = r82["82C_preregistered_one_root_and_top5_anchor_challenge"]
+    ary = c82["candidates"][0]
+    d_rows = [
+        ("Celsus↔MS408 Blind Even", g82["blind_even_offdiag_pearson_r"], f"r=+{g82['blind_even_offdiag_pearson_r']:.3f} (1/120, p=0.0083)", "#059669"),
+        ("Primary Anchor 'ary' Pos", ary["blind_even_mean_pos"], f"Even pos={ary['blind_even_mean_pos']:.3f} (@L {ary['blind_even_L_enrichment_over_prose']:.1f}x)", "#2563eb"),
+        ("'ary' Blind Scan Corr", max(ary["blind_even_visual_spearman_r"], 0.03), f"r={ary['blind_even_visual_spearman_r']:+.3f} (p={ary['blind_even_visual_one_sided_perm_p']:.2f} NS)", "#dc2626"),
+    ]
+    dx0 = 626.0
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 324 + idx * 24
+        bw = min(max(rv * 125.0, 4.0), 120.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5.5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.9px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="396" x2="882" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="416" class="val" style="font-size:8.3px;fill:#059669">• Top-5 Odd @L Gold Anchors ({escape(", ".join(x["stem"] for x in c82["candidates"]))}): Blind Even @L = {c82["top5_pooled_blind_even_L_enrichment"]:.2f}x (p={c82["top5_pooled_blind_even_L_perm_p"]:.4f})</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="435" class="axis" style="font-size:8.2px;fill:#1e293b">• Blind LOQO Botanical-Part → K=9 Cluster: min BH-FDR q={b82["min_bh_fdr_q_across_9_clusters"]:.3f} (C1 raw r=+{b82["strongest_cluster"]["loqo_spearman_r"]:.2f}, NS)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="454" class="val" style="font-size:8.2px;fill:#b91c1c">• Empirical confirmation of Exp76B: grammar &amp; @L roles replicate blind; species scans do not</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Slot+domino saves +1,351 net MDL bits on 8/8 blind quires; 8 integer cues explain 85% of OOV roles; anchors replicate syntax, not species.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -2619,6 +2761,11 @@ def generate_figures() -> list[Path]:
     r75 = json.loads((RESULTS_DIR / "exp75_stem_taxonomy_and_lexicon.json").read_text(encoding="utf-8"))
     r76 = json.loads((RESULTS_DIR / "exp76_medieval_and_identifiability_ceiling.json").read_text(encoding="utf-8"))
     r77 = json.loads((RESULTS_DIR / "exp77_singulion_bifolium_order_audit.json").read_text(encoding="utf-8"))
+    r78 = json.loads((RESULTS_DIR / "exp78_segmentation_marginalization.json").read_text(encoding="utf-8"))
+    r79 = json.loads((RESULTS_DIR / "exp79_holdout_19gate_and_perplexity.json").read_text(encoding="utf-8"))
+    r80 = json.loads((RESULTS_DIR / "exp80_lexicon_stability_and_minimal_rules.json").read_text(encoding="utf-8"))
+    r81 = json.loads((RESULTS_DIR / "exp81_quire20_drift_decomposition.json").read_text(encoding="utf-8"))
+    r82 = json.loads((RESULTS_DIR / "exp82_relational_and_one_root_challenge.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -2641,6 +2788,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig18_exp64_68_forensics_margins_roles_and_dinov2.svg", build_fig18_exp64_68(r64, r65, r66, r67, r68)),
         (FIGURES_DIR / "fig19_exp69_72_grayscale_roles_loso_flourish_and_mdl.svg", build_fig19_exp69_72(r69, r70, r71, r72)),
         (FIGURES_DIR / "fig20_exp73_77_oov_twins_ceiling_and_singulions.svg", build_fig20_exp73_77(r73, r74, r75, r76, r77)),
+        (FIGURES_DIR / "fig21_exp78_82_marginalization_perplexity_rules_q20_and_anchors.svg", build_fig21_exp78_82(r78, r79, r80, r81, r82)),
     ]
     written = []
     for path, content in outputs:

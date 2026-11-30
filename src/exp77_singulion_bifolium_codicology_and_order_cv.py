@@ -44,7 +44,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 import numpy as np
-from scipy.stats import mannwhitneyu, spearmanr
+from scipy.stats import mannwhitneyu, spearmanr, wilcoxon
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
@@ -320,10 +320,32 @@ def run_exp77() -> dict:
         for f in fls
     ]
 
+    # Construct Order 5: Greedy LSA nearest-neighbor chain across all codex bifolia
+    qb_all_sorted = list(bifolia_sorted.keys())
+    bif_cnts = []
+    for qb in qb_all_sorted:
+        c_b = Counter()
+        for f in bifolia_sorted[qb]:
+            for l in lines:
+                if l.folio == f and l.locus_class == "P":
+                    c_b.update(t.word for t in l.tokens)
+        bif_cnts.append(c_b)
+    emb_bif = _build_lsa_embeddings(bif_cnts, k_svd=12)
+    sim_bif = emb_bif @ emb_bif.T
+    visited_b = [0]
+    rem_b = set(range(1, len(qb_all_sorted)))
+    while rem_b:
+        last_i = visited_b[-1]
+        nxt_i = max(rem_b, key=lambda j: (float(sim_bif[last_i, j]), -j))
+        visited_b.append(nxt_i)
+        rem_b.remove(nxt_i)
+    order5_lsa_greedy_singulions = [f for idx_b in visited_b for f in bifolia_sorted[qb_all_sorted[idx_b]]]
+
     sw1, tot1 = _count_scribe_switches(order1_current)
     sw2, tot2 = _count_scribe_switches(order2_singulion_blocks)
     sw3, tot3 = _count_scribe_switches(order3_scribe_singulions)
     sw4, tot4 = _count_scribe_switches(order4_dialect_sec_singulions)
+    sw5, tot5 = _count_scribe_switches(order5_lsa_greedy_singulions)
 
     print(f"\n[77A] Physical Bifolium ($Q,$B) Audit (Reproducing Layfield & Davis 2026 on ZL3b-n):")
     print(f"  Extant multi-page bifolia ($Q,$B): {len(multi_page_bifolia)} (4-page intact: {len(intact_4page_bifolia)})")
@@ -428,6 +450,7 @@ def run_exp77() -> dict:
         sub_lines = [rec for rec in p_lines if fol_to_qb.get(rec[0]) in allowed_set]
         tok_preds, tok_obs = [], []
         per_bif_rs = []
+        quire_bif_rs = defaultdict(list)
 
         for hold_qb in allowed_qbs:
             tr_l = [rec for rec in sub_lines if fol_to_qb.get(rec[0]) != hold_qb]
@@ -462,19 +485,42 @@ def run_exp77() -> dict:
                 rb, _ = spearmanr([tr_mean[s] for s in eval_st], [float(np.mean(te_st_pos[s])) for s in eval_st])
                 if not np.isnan(rb):
                     per_bif_rs.append(float(rb))
+                    quire_bif_rs[hold_qb[0]].append(float(rb))
 
-        r_tok, p_tok = spearmanr(tok_preds, tok_obs) if len(tok_preds) >= 30 else (0.0, 1.0)
+        r_tok, _ = spearmanr(tok_preds, tok_obs) if len(tok_preds) >= 30 else (0.0, 1.0)
+        # Cluster-valid bifolium-level Wilcoxon + Quire-block sign-flip permutation test (primary inference)
+        if len(per_bif_rs) >= 5:
+            _, p_wilc_bif = wilcoxon(per_bif_rs, alternative="greater")
+        else:
+            p_wilc_bif = 1.0
+        obs_mean_r = float(np.mean(per_bif_rs)) if per_bif_rs else 0.0
         rng_b = np.random.default_rng(7750)
-        tp_arr = np.array(tok_preds, dtype=np.float64)
-        to_arr = np.array(tok_obs, dtype=np.float64)
-        perm_hits = sum(1 for _ in range(2000) if spearmanr(rng_b.permutation(tp_arr), to_arr)[0] >= r_tok - 1e-12)
+        q_keys = sorted(quire_bif_rs.keys())
+        # Flip entire quires when >= 6 quires exist; otherwise flip individual bifolia
+        if len(q_keys) >= 6:
+            q_sums = np.array([sum(quire_bif_rs[q]) for q in q_keys], dtype=np.float64)
+            n_tot_b = max(len(per_bif_rs), 1)
+            flip_hits = sum(
+                1 for _ in range(5000)
+                if float(np.sum(q_sums * rng_b.choice([-1.0, 1.0], size=len(q_keys))) / n_tot_b) >= obs_mean_r - 1e-12
+            )
+        else:
+            bif_arr = np.array(per_bif_rs, dtype=np.float64)
+            flip_hits = sum(
+                1 for _ in range(5000)
+                if float(np.mean(bif_arr * rng_b.choice([-1.0, 1.0], size=len(bif_arr)))) >= obs_mean_r - 1e-12
+            )
+        perm_p_block = (1 + flip_hits) / 5001.0
         return {
             "n_bifolia_evaluated": len(per_bif_rs),
+            "n_quires_represented": len(q_keys),
             "n_scored_tokens": len(tok_preds),
-            "mean_per_bifolium_stem_spearman_r": round(float(np.mean(per_bif_rs)), 4) if per_bif_rs else 0.0,
+            "mean_per_bifolium_stem_spearman_r": round(obs_mean_r, 4),
+            "n_positive_bifolia": int(sum(1 for r in per_bif_rs if r > 0)),
+            "bifolium_wilcoxon_p": float(p_wilc_bif),
+            "quire_or_bifolium_signflip_perm_p_5000x": round(perm_p_block, 5),
             "pooled_token_spearman_r": round(float(r_tok), 4),
-            "pooled_token_analytic_p": float(p_tok),
-            "perm_p_2000x": round((1 + perm_hits) / 2001.0, 5),
+            "perm_p_2000x": round(perm_p_block, 5),
         }
 
     lobo_all52 = _run_lobo(qb_list)
@@ -508,6 +554,7 @@ def run_exp77() -> dict:
                 "Order2_Singulion_4Page_Blocks": {"switches": sw2, "transitions": tot2, "rate_pct": round(100.0 * sw2 / tot2, 2)},
                 "Order3_Scribe_Grouped_Singulions": {"switches": sw3, "transitions": tot3, "rate_pct": round(100.0 * sw3 / tot3, 2)},
                 "Order4_Dialect_Section_Singulions": {"switches": sw4, "transitions": tot4, "rate_pct": round(100.0 * sw4 / tot4, 2)},
+                "Order5_LSA_Greedy_Singulions": {"switches": sw5, "transitions": tot5, "rate_pct": round(100.0 * sw5 / tot5, 2)},
             },
         },
         "77B_exhaustive_lsa_singulion_reordering_and_winners_curse": {

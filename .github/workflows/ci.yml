@@ -33,9 +33,10 @@ jobs:
       - name: Run integrity & sequential Markov calibration unit tests
         run: python -m unittest discover -s tests -v
 
-      - name: Run deterministic CI verification suite (core invariants + exp42–exp77 + FDR audit + figures + CLI)
+      - name: Run deterministic CI verification suite (cleanroom + core invariants + exp42–exp82 + FDR audit + figures + CLI)
         if: matrix.python-version == '3.11'
         run: |
+          python src/verify_core_claims_cleanroom.py
           python reproduce_all.py --ci-fast
           python voynich_bench.py --demo
           python -m unittest discover -s tests -v

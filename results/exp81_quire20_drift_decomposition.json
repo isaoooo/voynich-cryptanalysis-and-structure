@@ -1,0 +1,200 @@
+{
+  "81A_rare_stem_topic_drift": {
+    "n_rare_medium_stems_2_to_25": 524,
+    "top_vs_bottom_half_720perm_spearman_r": 0.7428,
+    "top_vs_bottom_half_p": 3.1002821619355766e-127,
+    "out_of_sample_delta_over_current": 0.0324,
+    "best_topic_singulion_order": [
+      "T.4_f106_f113",
+      "T.2_f104_f115",
+      "T.3_f105_f114",
+      "T.5_f107_f112",
+      "T.1_f103_f116",
+      "T.6_f108_f111"
+    ]
+  },
+  "81B_scribe3_orthographic_habit_drift": {
+    "n_closed_class_features": 12,
+    "top_vs_bottom_half_720perm_spearman_r": 0.639,
+    "top_vs_bottom_half_p": 6.881826104923117e-84,
+    "out_of_sample_delta_over_current": 0.2359,
+    "best_orthographic_singulion_order": [
+      "T.1_f103_f116",
+      "T.6_f108_f111",
+      "T.2_f104_f115",
+      "T.3_f105_f114",
+      "T.5_f107_f112",
+      "T.4_f106_f113"
+    ],
+    "per_habit_singulion_profiles": [
+      {
+        "habit": "eedy_vowel_doubling_share",
+        "values_T1_to_T6": [
+          0.1852,
+          0.2478,
+          0.2508,
+          0.1937,
+          0.2454,
+          0.2656
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": -0.0857,
+        "quire_nesting_B1_to_B6_spearman_r": 0.5429
+      },
+      {
+        "habit": "qo_prefix_share",
+        "values_T1_to_T6": [
+          0.4539,
+          0.625,
+          0.4336,
+          0.4094,
+          0.4085,
+          0.5006
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": 0.2571,
+        "quire_nesting_B1_to_B6_spearman_r": -0.3143
+      },
+      {
+        "habit": "l_prefix_rate",
+        "values_T1_to_T6": [
+          0.0565,
+          0.0531,
+          0.02,
+          0.0568,
+          0.0357,
+          0.0726
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": 0.3143,
+        "quire_nesting_B1_to_B6_spearman_r": 0.3143
+      },
+      {
+        "habit": "narrow_comma_rate",
+        "values_T1_to_T6": [
+          0.0725,
+          0.0803,
+          0.077,
+          0.0916,
+          0.0828,
+          0.0815
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": 0.2571,
+        "quire_nesting_B1_to_B6_spearman_r": 0.7143
+      },
+      {
+        "habit": "line_end_m_rate",
+        "values_T1_to_T6": [
+          0.1933,
+          0.2682,
+          0.225,
+          0.2113,
+          0.2552,
+          0.2885
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": -0.5429,
+        "quire_nesting_B1_to_B6_spearman_r": 0.6
+      },
+      {
+        "habit": "para_pf_gallows_share",
+        "values_T1_to_T6": [
+          0.84,
+          0.5333,
+          0.5897,
+          0.6949,
+          0.7,
+          0.7812
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": 0.5429,
+        "quire_nesting_B1_to_B6_spearman_r": 0.1429
+      },
+      {
+        "habit": "mean_word_len",
+        "values_T1_to_T6": [
+          4.931,
+          5.3848,
+          5.3346,
+          5.3412,
+          5.1446,
+          5.2272
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": 0.3714,
+        "quire_nesting_B1_to_B6_spearman_r": -0.0286
+      },
+      {
+        "habit": "ch_over_ch_sh_share",
+        "values_T1_to_T6": [
+          0.5208,
+          0.8307,
+          0.8474,
+          0.7249,
+          0.818,
+          0.7079
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": 0.7714,
+        "quire_nesting_B1_to_B6_spearman_r": -0.0286
+      },
+      {
+        "habit": "aiin_double_i_share",
+        "values_T1_to_T6": [
+          0.3468,
+          0.6667,
+          0.8498,
+          0.7738,
+          0.6729,
+          0.4413
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": 0.7143,
+        "quire_nesting_B1_to_B6_spearman_r": 0.2
+      },
+      {
+        "habit": "paleo_doubt_rate",
+        "values_T1_to_T6": [
+          0.0245,
+          0.0134,
+          0.0215,
+          0.0142,
+          0.0177,
+          0.017
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": -0.4857,
+        "quire_nesting_B1_to_B6_spearman_r": -0.2571
+      },
+      {
+        "habit": "d_over_ds_onset_share",
+        "values_T1_to_T6": [
+          0.1949,
+          0.4065,
+          0.6193,
+          0.2213,
+          0.2768,
+          0.2848
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": 0.8117,
+        "quire_nesting_B1_to_B6_spearman_r": 0.1429
+      },
+      {
+        "habit": "adjacent_redup_rate",
+        "values_T1_to_T6": [
+          0.0102,
+          0.0099,
+          0.0035,
+          0.0047,
+          0.0076,
+          0.0127
+        ],
+        "left_vs_conjoint_right_leaf_spearman_r": 0.7714,
+        "quire_nesting_B1_to_B6_spearman_r": 0.0857
+      }
+    ]
+  },
+  "81C_topic_vs_orthography_cross_view_alignment": {
+    "landscape_720perm_spearman_r": 0.5059,
+    "landscape_720perm_p": 4.807171255242544e-48,
+    "best_joint_singulion_trajectory": [
+      "T.1_f103_f116",
+      "T.6_f108_f111",
+      "T.2_f104_f115",
+      "T.3_f105_f114",
+      "T.5_f107_f112",
+      "T.4_f106_f113"
+    ]
+  }
+}

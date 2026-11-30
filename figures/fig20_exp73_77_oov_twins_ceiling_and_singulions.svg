@@ -46,7 +46,7 @@
   <text x="293.7" y="370" class="val" style="font-size:8.1px">r=+0.570 (186 stems)</text>
   <text x="178.0" y="392" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">@R/@C Clockwise Slope</text>
   <rect x="186.0" y="382.5" width="5.7" height="10" rx="2" fill="#94a3b8"/>
-  <text x="196.7" y="392" class="val" style="font-size:8.1px">r=+0.032 (p=0.255 (list))</text>
+  <text x="196.7" y="392" class="val" style="font-size:8.1px">r=+0.032 (p=0.255, list)</text>
   <line x1="38" y1="408" x2="440" y2="408" stroke="#cbd5e1" stroke-width="1"/>
   <text x="40" y="427" class="val" style="font-size:8.4px;fill:#1d4ed8">• 8-D GMM BIC interior optimum K*=9; withheld @L label Kruskal H=37.2 (p=1.0e-5)</text>
   <text x="40" y="445" class="axis" style="font-size:8.3px;fill:#1e293b">• Withheld Section HHI p=0.10 NS &amp; Currier-B p=0.11 NS (pure syntax, not topic)</text>

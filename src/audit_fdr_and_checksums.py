@@ -114,6 +114,10 @@ def run_fdr_and_integrity_audit() -> dict:
     r75 = load("exp75_stem_taxonomy_and_lexicon.json")
     r76 = load("exp76_medieval_and_identifiability_ceiling.json")
     r77 = load("exp77_singulion_bifolium_order_audit.json")
+    r79 = load("exp79_holdout_19gate_and_perplexity.json")
+    r80 = load("exp80_lexicon_stability_and_minimal_rules.json")
+    r81 = load("exp81_quire20_drift_decomposition.json")
+    r82 = load("exp82_relational_and_one_root_challenge.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -255,8 +259,21 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp76A_verbatim_celsus_latin_prose_split_pos_null", "null_result", float(next(x["split_half_stem_pos_p"] for x in r76["76A_verbatim_historical_corpora_comparison"] if x["corpus"] == "Verbatim_Celsus_DeMedicina_Latin"))),
         ("exp77B_quire20_lsa_720perm_winners_curse_corrected_null", "null_result", float(r77["77B_exhaustive_lsa_singulion_reordering_and_winners_curse"]["Quire20_Starred_6Bifolia_720Perms"]["winners_curse_corrected_perm_p"])),
         ("exp77B_quire20_split_vocab_perm_landscape_spearman", "positive_claim", float(r77["77B_exhaustive_lsa_singulion_reordering_and_winners_curse"]["Quire20_Starred_6Bifolia_720Perms"]["split_vocab_perm_landscape_p"])),
-        ("exp77C_lobo_52bifolia_token_role_perm", "positive_claim", float(r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_all_52_bifolia"]["perm_p_2000x"])),
-        ("exp77C_lobo_within_scribe1_herbal_role_spearman", "positive_claim", float(r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_within_scribe1_herbal_A"]["pooled_token_analytic_p"])),
+        ("exp77C_lobo_52bifolia_token_role_perm", "positive_claim", float(r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_all_52_bifolia"]["quire_or_bifolium_signflip_perm_p_5000x"])),
+        ("exp77C_lobo_within_scribe1_herbal_role_perm", "positive_claim", float(r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_within_scribe1_herbal_A"]["quire_or_bifolium_signflip_perm_p_5000x"])),
+        ("exp77C_lobo_within_scribe3_starred_role_perm", "positive_claim", float(r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_within_scribe3_starred_B"]["quire_or_bifolium_signflip_perm_p_5000x"])),
+        ("exp79B_blind_even_quire_char_perplexity_slot_domino_wilcoxon", "positive_claim", float(r79["79B_gate_free_heldout_perplexity_and_mdl"]["Voynich_MS408_BlindEvenQuires"]["quire_wilcoxon_p_LM2_over_LM0"])),
+        ("exp79B_celsus_latin_wrapped_char_perplexity_slot_domino_null", "null_result", float(r79["79B_gate_free_heldout_perplexity_and_mdl"]["Verbatim_Celsus_Latin_Wrapped"]["quire_wilcoxon_p_LM2_over_LM0"])),
+        ("exp80A_same_pos_terminal_substitutability_jsd_mw", "positive_claim", float(r80["80A_lexicon_stability_polysemy_and_substitutability"]["substitutability_same_pos_test"]["mw_less_p"])),
+        ("exp80B_minimal_8rule_mental_checklist_peeled_oov_perm", "positive_claim", float(r80["80B_minimal_oov_spelling_rules"]["peeled_oov_stems"]["integer_8rule_perm_p_5000x"])),
+        ("exp80B_minimal_8rule_mental_checklist_raw_oov_perm", "positive_claim", float(r80["80B_minimal_oov_spelling_rules"]["raw_oov_words"]["integer_8rule_perm_p_5000x"])),
+        ("exp81A_quire20_rare_stem_topic_landscape_spearman", "positive_claim", float(r81["81A_rare_stem_topic_drift"]["top_vs_bottom_half_p"])),
+        ("exp81B_quire20_scribe3_orthographic_habit_landscape_spearman", "positive_claim", float(r81["81B_scribe3_orthographic_habit_drift"]["top_vs_bottom_half_p"])),
+        ("exp81C_quire20_topic_vs_orthography_cross_view_spearman", "positive_claim", float(r81["81C_topic_vs_orthography_cross_view_alignment"]["landscape_720perm_p"])),
+        ("exp82A_celsus_to_ms408_blind_even_5node_graph_exact_120perm", "positive_claim", float(r82["82A_celsus_pharmacopoeia_procedural_graph_alignment"]["exact_120perm_p_blind_even"])),
+        ("exp82B_blind_loqo_botanical_part_to_gmm_cluster_fdr_null", "null_result", float(r82["82B_blind_loqo_botanical_part_to_stem_cluster"]["min_bh_fdr_q_across_9_clusters"])),
+        ("exp82C_top5_gold_anchor_blind_even_label_L_enrichment_perm", "positive_claim", float(r82["82C_preregistered_one_root_and_top5_anchor_challenge"]["top5_pooled_blind_even_L_perm_p"])),
+        ("exp82C_one_root_ary_blind_even_visual_scan_null", "null_result", float(r82["82C_preregistered_one_root_and_top5_anchor_challenge"]["candidates"][0]["blind_even_visual_one_sided_perm_p"])),
     ]
 
     raw_ps = [t[2] for t in tests]

@@ -34,6 +34,7 @@ from exp21_minimal_multiscale_generator_and_capacity import build_codex_from_fla
 from exp41_thirteen_gate_manual_model_showdown import evaluate_13gate_scorecard
 from exp46_calibrated_denovo_and_14d_distance import AXES_14D, _tx_logz, compute_14d_distances
 from exp50_relational_slot_coupling_tiebreaker import evaluate_nonadjacent_relational_coupling
+from exp73_zeroshot_oov_morphology_slot_prediction import _evaluate_zeroshot_oov_split
 
 
 def parse_candidate_file(path: Path) -> tuple[list[dict], bool]:
@@ -277,10 +278,51 @@ def evaluate_candidate(name: str, codex: list[dict], has_bifolio_meta: bool) -> 
     if "codicology_note" in sc13:
         sc17["codicology_note"] = sc13["codicology_note"]
 
+    # Extended Gates C18 (`exp63` -m shortening) & C19 (`exp73` Zero-Shot OOV Morphology)
+    m_pct = 100.0 * sum(
+        ws[-1].endswith("m")
+        for f in codex for p in f["paragraphs"] for ws in p if len(ws) >= 4
+    ) / max(sum(1 for f in codex for p in f["paragraphs"] for ws in p if len(ws) >= 4), 1)
+    ok18 = bool((-0.55 <= l1_drop <= -0.04) and (m_pct >= 8.0))
+
+    quires = sorted({f.get("quire", "Q01") for f in codex})
+    if len(quires) >= 4:
+        odd_q = {q for i, q in enumerate(quires) if i % 2 == 0}
+        tr_sf = [("S", f) for f in codex if f.get("quire", "Q01") in odd_q]
+        te_sf = [("S", f) for f in codex if f.get("quire", "Q01") not in odd_q]
+    else:
+        mid_f = max(len(codex) // 2, 1)
+        tr_sf = [("S", f) for f in codex[:mid_f]]
+        te_sf = [("S", f) for f in codex[mid_f:]]
+    oov_eval = _evaluate_zeroshot_oov_split(tr_sf, te_sf, use_peeling=True, min_test_occ=3, seed=7301) if te_sf else {}
+    oov_r = float(oov_eval.get("oov_spearman_r", 0.0))
+    ok19 = bool(oov_r >= 0.25)
+
+    m19 = dict(m17) | {
+        "C18_line_final_len_drop_chars": round(l1_drop, 3),
+        "C18b_line_final_m_pct": round(m_pct, 2),
+        "C19_zeroshot_oov_stem_pos_r": round(oov_r, 4),
+    }
+    fl19 = dict(fl17) | {
+        "C18_line_final_shortening_and_m_closure": ok18,
+        "C19_zeroshot_oov_morphology_r_ge_025": ok19,
+    }
+    sc19 = {
+        "n_gates_passed": n17 + int(ok18) + int(ok19),
+        "n_gates_total": 19,
+        "n_gates_passed_18": n17 + int(ok18),
+        "standardized_14d_distance_logz": dist_14d,
+        "fixed_anchor_14d_distance": fixed_14d,
+        "mahalanobis_14d_distance": maha_14d,
+        "metrics": m19,
+        "gate_pass_flags": fl19,
+    }
+
     return {
         "candidate_name": name,
         "n_folios": len(codex),
         "n_tokens": sum(len(ln) for f in codex for p in f["paragraphs"] for ln in p),
+        "nineteen_gate_scorecard": sc19,
         "seventeen_gate_scorecard": sc17,
         "fourteen_gate_scorecard": sc14,
         "thirteen_gate_scorecard": sc13,
@@ -327,7 +369,13 @@ def print_scorecard_report(rep: dict):
     d14_s = f"{sc['standardized_14d_distance_logz']:.2f}" if sc.get("standardized_14d_distance_logz") is not None else "N/A"
     maha_s = f"{sc['mahalanobis_14d_distance']:.2f}" if sc.get("mahalanobis_14d_distance") is not None else "N/A"
     n14 = rep["fourteen_gate_scorecard"]["n_gates_passed"]
-    print(f"  GATES PASSED: {sc['n_gates_passed']}/17 ({n14}/14) | Dist_14D: {d14_s} | Maha_14D: {maha_s} | 6D Dist: {dist}")
+    sc19 = rep["nineteen_gate_scorecard"]
+    m19 = sc19["metrics"]
+    fl19 = sc19["gate_pass_flags"]
+    print(f"  {'C18. L-1 Drop & -m Closure':35s} | Value: {m19['C18_line_final_len_drop_chars']:+.2f}c, {m19['C18b_line_final_m_pct']:.1f}%   | Target: [-0.55,-0.04] & >=8%  | [{'PASS' if fl19['C18_line_final_shortening_and_m_closure'] else 'FAIL'}]")
+    print(f"  {'C19. Zero-Shot OOV Stem Pos r':35s} | Value: {m19['C19_zeroshot_oov_stem_pos_r']:+.3f}            | Target: >= +0.250             | [{'PASS' if fl19['C19_zeroshot_oov_morphology_r_ge_025'] else 'FAIL'}]")
+    print("-" * 92)
+    print(f"  GATES PASSED: {sc19['n_gates_passed']}/19 ({sc['n_gates_passed']}/17, {n14}/14) | Dist_14D: {d14_s} | Maha_14D: {maha_s} | 6D Dist: {dist}")
     if "codicology_note" in sc:
         print(f"  Note: {sc['codicology_note']}")
     print("=" * 92)

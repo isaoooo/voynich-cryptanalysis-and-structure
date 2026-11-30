@@ -71,6 +71,11 @@
         "switches": 10,
         "transitions": 224,
         "rate_pct": 4.46
+      },
+      "Order5_LSA_Greedy_Singulions": {
+        "switches": 15,
+        "transitions": 224,
+        "rate_pct": 6.7
       }
     }
   },
@@ -242,27 +247,36 @@
     "within_line_metrics_exact_order_invariance_delta": 0.0,
     "lobo_all_52_bifolia": {
       "n_bifolia_evaluated": 50,
+      "n_quires_represented": 16,
       "n_scored_tokens": 27653,
       "mean_per_bifolium_stem_spearman_r": 0.4602,
+      "n_positive_bifolia": 49,
+      "bifolium_wilcoxon_p": 1.7763568394002505e-15,
+      "quire_or_bifolium_signflip_perm_p_5000x": 0.0002,
       "pooled_token_spearman_r": 0.252,
-      "pooled_token_analytic_p": 0.0,
-      "perm_p_2000x": 0.0005
+      "perm_p_2000x": 0.0002
     },
     "lobo_within_scribe1_herbal_A": {
       "n_bifolia_evaluated": 27,
+      "n_quires_represented": 10,
       "n_scored_tokens": 6969,
       "mean_per_bifolium_stem_spearman_r": 0.4328,
+      "n_positive_bifolia": 26,
+      "bifolium_wilcoxon_p": 7.450580596923828e-08,
+      "quire_or_bifolium_signflip_perm_p_5000x": 0.0012,
       "pooled_token_spearman_r": 0.2727,
-      "pooled_token_analytic_p": 4.318199478375048e-119,
-      "perm_p_2000x": 0.0005
+      "perm_p_2000x": 0.0012
     },
     "lobo_within_scribe3_starred_B": {
       "n_bifolia_evaluated": 5,
+      "n_quires_represented": 2,
       "n_scored_tokens": 4779,
       "mean_per_bifolium_stem_spearman_r": 0.4657,
+      "n_positive_bifolia": 5,
+      "bifolium_wilcoxon_p": 0.03125,
+      "quire_or_bifolium_signflip_perm_p_5000x": 0.03259,
       "pooled_token_spearman_r": 0.231,
-      "pooled_token_analytic_p": 6.8119020645049625e-59,
-      "perm_p_2000x": 0.0005
+      "perm_p_2000x": 0.03259
     }
   }
 }

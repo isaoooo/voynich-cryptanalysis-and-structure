@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 21: Segmentation Marginalization (exp78), Gate-Free Held-Out Perplexity &amp; Gate 19 (exp79), 8-Rule OOV Checklist &amp; 569-Stem Stability (exp80), Quire 20 Drift Decomposition (exp81), and Pre-Registered Celsus &amp; Gold-Anchor Challenge (exp82)">
+  <title>Figure 21: Segmentation Marginalization (exp78), Gate-Free Held-Out Perplexity &amp; Gate 19 (exp79), 8-Rule OOV Checklist &amp; 569-Stem Stability (exp80), Quire 20 Drift Decomposition (exp81), and Pre-Registered Celsus &amp; Gold-Anchor Challenge (exp82)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 21 — Segmentation Priors (exp78), Held-Out Perplexity (exp79), 8-Rule OOV (exp80), Quire 20 (exp81) &amp; Pre-Reg Anchors (exp82)</text>
+  <text x="28" y="53" class="note">Marginalizing comma/doubt priors, gate-free even-quire bit savings, an 8-rule mental checklist, Scribe-3 habit vs. topic drift, and blind anchor tests.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Segmentation Priors &amp; Gate-Free Perplexity (exp78, exp79)</text>
+  <text x="158.0" y="118" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">0% Canonical Split</text>
+  <rect x="166.0" y="108.5" width="78.9" height="10" rx="2" fill="#2563eb"/>
+  <text x="249.9" y="118" class="val" style="font-size:7.9px">OOV r=+0.509, Wrap=-0.014</text>
+  <text x="158.0" y="142" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">29.1% Takahashi MC</text>
+  <rect x="166.0" y="132.5" width="83.2" height="10" rx="2" fill="#059669"/>
+  <text x="254.2" y="142" class="val" style="font-size:7.9px">OOV r=+0.537, LOSO=+0.569</text>
+  <text x="158.0" y="166" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">100% All-Comma Fused</text>
+  <rect x="166.0" y="156.5" width="97.7" height="10" rx="2" fill="#7c3aed"/>
+  <text x="268.7" y="166" class="val" style="font-size:7.9px">OOV r=+0.630, Stem=+0.702</text>
+  <line x1="38" y1="184" x2="440" y2="184" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="203" class="val" style="font-size:8.3px;fill:#059669">• Blind Even-Quire Char LM (LM2 vs LM0): +6813b raw / +1351b MDL (8/8 quires, p=0.0039)</text>
+  <text x="40" y="222" class="axis" style="font-size:8.2px;fill:#b91c1c">• Wrapped Celsus Latin Control: -4973b raw / -10551b MDL (0/8 quires, p=1.00)</text>
+  <text x="40" y="241" class="axis" style="font-size:8.2px;fill:#1d4ed8">• Holdout 19-Gate: MS 408 Blind Even 19/19 | Productive Ledger 19/19 vs Gate18 18/19</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. 569-Stem Stability Tiers &amp; 8-Rule OOV Checklist (exp80)</text>
+  <text x="158.0" y="328" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Full 368-D Ridge (Raw)</text>
+  <rect x="166.0" y="318.5" width="95.9" height="10" rx="2" fill="#2563eb"/>
+  <text x="266.9" y="328" class="val" style="font-size:7.9px">r=+0.619 (100% baseline (p=0.0002))</text>
+  <text x="158.0" y="352" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">8-Rule Mental (Raw)</text>
+  <rect x="166.0" y="342.5" width="81.6" height="10" rx="2" fill="#059669"/>
+  <text x="252.6" y="352" class="val" style="font-size:7.9px">r=+0.527 (85.1% of Ridge (p=0.0002))</text>
+  <text x="158.0" y="376" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">8-Rule Mental (Peeled)</text>
+  <rect x="166.0" y="366.5" width="70.9" height="10" rx="2" fill="#0d9488"/>
+  <text x="241.9" y="376" class="val" style="font-size:7.9px">r=+0.458 (84.6% of Ridge (p=0.0002))</text>
+  <line x1="38" y1="396" x2="440" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="416" class="val" style="font-size:8.3px;fill:#1d4ed8">• 569 Stems: 107 GOLD_ANCHOR, 170 STABLE_ROLE, 201 CONTEXT_SHIFT, 91 LOCAL</text>
+  <text x="40" y="435" class="axis" style="font-size:8.2px;fill:#1e293b">• Same-Pos Continuation JSD: Same-Terminal 0.0469 vs Diff 0.0895 (p=2.1e-137)</text>
+  <text x="40" y="454" class="axis" style="font-size:8.2px;fill:#059669">• 8 Integer Cues: -m (+2), sh (-1), ly (+3), ry (+3), ld (+2), InitGal (-1), -ydy (+2), yc- (-2)</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Quire 20 Topic vs. Scribe-3 Habit Drift (exp81)</text>
+  <text x="610.0" y="120" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Rare-Stem Topic (524)</text>
+  <rect x="618.0" y="110.5" width="111.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="734.4" y="120" class="val" style="font-size:7.9px">r=+0.743 (OOS +0.032)</text>
+  <text x="610.0" y="145" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Scribe-3 Habits (12)</text>
+  <rect x="618.0" y="135.5" width="95.9" height="10" rx="2" fill="#059669"/>
+  <text x="718.9" y="145" class="val" style="font-size:7.9px">r=+0.639 (OOS +0.236)</text>
+  <text x="610.0" y="170" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Topic ↔ Habit Align</text>
+  <rect x="618.0" y="160.5" width="75.9" height="10" rx="2" fill="#7c3aed"/>
+  <text x="698.9" y="170" class="val" style="font-size:7.9px">r=+0.506 (p=4.8e-48)</text>
+  <line x1="480" y1="190" x2="882" y2="190" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="210" class="axis" style="font-size:8.3px;fill:#1e293b">• Disjoint Top-Half vs Bottom-Half folio split across all 6! = 720 singulion permutations</text>
+  <text x="482" y="229" class="val" style="font-size:8.3px;fill:#1d4ed8">• Joint Production Trajectory: T.1 → T.6 → T.2 → T.3 → T.5 → T.4 (f103/116 → f108/111 → f104..f106)</text>
+  <text x="482" y="248" class="axis" style="font-size:8.2px;fill:#059669">• Closed-class Scribe-3 habits (-eedy, qo-, comma, -m) co-drift with rare recipe vocabulary</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Celsus Procedural Graph &amp; One-Root Challenge (exp82)</text>
+  <text x="618.0" y="328" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Celsus↔MS408 Blind Even</text>
+  <rect x="626.0" y="318.5" width="115.5" height="10" rx="2" fill="#059669"/>
+  <text x="746.5" y="328" class="val" style="font-size:7.9px">r=+0.924 (1/120, p=0.0083)</text>
+  <text x="618.0" y="352" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Primary Anchor &#x27;ary&#x27; Pos</text>
+  <rect x="626.0" y="342.5" width="112.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="743.6" y="352" class="val" style="font-size:7.9px">Even pos=0.901 (@L 3.6x)</text>
+  <text x="618.0" y="376" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">&#x27;ary&#x27; Blind Scan Corr</text>
+  <rect x="626.0" y="366.5" width="20.1" height="10" rx="2" fill="#dc2626"/>
+  <text x="651.1" y="376" class="val" style="font-size:7.9px">r=+0.161 (p=0.14 NS)</text>
+  <line x1="480" y1="396" x2="882" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="416" class="val" style="font-size:8.3px;fill:#059669">• Top-5 Odd @L Gold Anchors (ary, aly, aldy, okam, ols): Blind Even @L = 4.33x (p=0.0016)</text>
+  <text x="482" y="435" class="axis" style="font-size:8.2px;fill:#1e293b">• Blind LOQO Botanical-Part → K=9 Cluster: min BH-FDR q=0.288 (C1 raw r=+0.59, NS)</text>
+  <text x="482" y="454" class="val" style="font-size:8.2px;fill:#b91c1c">• Empirical confirmation of Exp76B: grammar &amp; @L roles replicate blind; species scans do not</text>
+  <text x="28" y="502" class="note">Takeaway: Slot+domino saves +1,351 net MDL bits on 8/8 blind quires; 8 integer cues explain 85% of OOV roles; anchors replicate syntax, not species.</text>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0",
+  "version": "5.1.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -134,7 +134,7 @@
     "exp71_terminal_mg_flourish_doubt_fisher_p": 0.0005200179493812132,
     "exp72_ms408_mdl_optimal_K": 6,
     "exp72_ms408_k5_hungarian_emission_cos": 0.7986,
-    "audit_positive_claims_surviving_bh_fdr_005": 95,
+    "audit_positive_claims_surviving_bh_fdr_005": 105,
     "exp73_ms408_peeled_oov_spearman_r": 0.4953,
     "exp73_cipher_gate18_oov_spearman_r": 0.0847,
     "exp74_pure_lag2_ab_twins_pos_r": 0.7839,
@@ -145,6 +145,14 @@
     "exp76_tier3_exact_species_acc": 0.1547,
     "exp77_single_scribe_bifolia_count": 50,
     "exp77_quire20_winners_curse_perm_p": 0.68263,
-    "exp77_lobo_52bifolia_stem_r": 0.4602
+    "exp77_lobo_52bifolia_stem_r": 0.4602,
+    "exp78_takahashi_marginal_oov_r": 0.5369,
+    "exp79_ms408_blind_even_gates_of_19": 19,
+    "exp79_ms408_mdl_net_bits_saved": 1350.8,
+    "exp80_gold_anchor_stem_count": 107,
+    "exp80_integer_8rule_raw_oov_r": 0.5266,
+    "exp81_quire20_topic_vs_habit_r": 0.5059,
+    "exp82_celsus_blind_even_graph_p": 0.00833,
+    "exp82_top5_anchor_blind_even_L_perm_p": 0.0016
   }
 }
