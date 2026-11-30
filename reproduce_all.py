@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v4.1.0)
-Executes all seventy-two verification experiments + FDR/SHA-256 audit + 17/18-gate `BENCHMARK.md` from scratch
+Master Reproducibility Runner (v5.0.0)
+Executes all seventy-seven verification experiments + open stem-role lexicon CSV + FDR/SHA-256 audit + 17/18-gate `BENCHMARK.md` from scratch
 using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~19–26 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~3–5 min): runs core + exp42–exp72, FDR audit & figures from scratch
+    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~21–28 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~3–6 min): runs core + exp42–exp77, FDR audit & figures from scratch
 """
 import argparse
 import json
@@ -66,7 +66,7 @@ from exp47_comma_fusion_resegmentation_and_transcribers import run_exp47
 from exp48_short_lines_cutouts_and_illustration_slots import run_exp48
 from exp49_lossless_slot_cipher_14gate_sufficiency import run_exp49
 from exp50_relational_slot_coupling_tiebreaker import run_exp50
-from exp51_adversarial_gate15_critic_and_bootstrap_dist import run_exp51, sync_benchmark_v31
+from exp51_adversarial_gate15_critic_and_bootstrap_dist import run_exp51, sync_benchmark
 from exp52_paleographic_glyph_doubt_and_confusion_map import run_exp52
 from exp53_rosettes_foldout_structural_diagnosis import run_exp53
 from exp54_compact_17gate_adversarial_rematch import run_exp54
@@ -88,6 +88,11 @@ from exp69_dinov2_grayscale_and_role_bridging import run_exp69
 from exp70_cross_scribe_loso_and_open_closed_roles import run_exp70
 from exp71_margin_double_dissociation_m_vs_doubt import run_exp71
 from exp72_hmm_state_competition_and_mdl_elbow import run_exp72
+from exp73_zeroshot_oov_morphology_slot_prediction import run_exp73
+from exp74_cross_dialect_section_and_ring_role_invariance import run_exp74
+from exp75_unsupervised_stem_taxonomy_and_lexicon_export import run_exp75
+from exp76_authentic_medieval_corpora_and_identifiability_ceiling import run_exp76
+from exp77_singulion_bifolium_codicology_and_order_cv import run_exp77
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -104,7 +109,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode: execute core structural + exp42–exp59 + FDR audit + figures from scratch while reusing cached multi-codex MC sweeps.",
+        help="Fast CI mode: execute core structural + exp42–exp77 + FDR audit + figures from scratch while reusing cached multi-codex MC sweeps.",
     )
     args = parser.parse_args()
 
@@ -113,7 +118,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v4.1.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v5.0.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -185,6 +190,11 @@ def main():
     r70 = run_exp70()
     r71 = run_exp71()
     r72 = _cached("exp72_hmm_mdl_and_stability.json") if args.ci_fast else run_exp72()
+    r73 = _cached("exp73_zeroshot_oov_slot_prediction.json") if args.ci_fast else run_exp73()
+    r74 = run_exp74()
+    r75 = run_exp75()
+    r76 = _cached("exp76_medieval_and_identifiability_ceiling.json") if args.ci_fast else run_exp76()
+    r77 = run_exp77()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -196,10 +206,10 @@ def main():
         r24 = run_exp24()
 
     fdr_audit = run_fdr_and_integrity_audit()
-    sync_benchmark_v31()
+    sync_benchmark()
 
     manifest = {
-        "version": "4.1.0",
+        "version": "5.0.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -334,6 +344,17 @@ def main():
             "exp71_terminal_mg_flourish_doubt_fisher_p": r71["71C_terminal_mg_flourish_vs_margin_resolution"]["fisher_p_mg_vs_other_L1"],
             "exp72_ms408_mdl_optimal_K": r72["72A_state_count_competition_and_mdl"]["Voynich_MS408_Real"]["optimal_K_by_MDL_BIC"],
             "exp72_ms408_k5_hungarian_emission_cos": r72["72B_multiseed_hungarian_reproducibility_ms408"]["K_5"]["mean_hungarian_emission_cosine"],
+            "exp73_ms408_peeled_oov_spearman_r": r73["Voynich_MS408_Peeled_Stems"]["oov_spearman_r"],
+            "exp73_cipher_gate18_oov_spearman_r": r73["Cipher_Gate18_Lossless_Ledger_Peeled"]["oov_spearman_r"],
+            "exp74_pure_lag2_ab_twins_pos_r": r74["74A_cross_dialect_currier_ab_and_lag2_twins"]["pure_lag2_bijective_45pair_twins"]["position_spearman_r"],
+            "exp74_mean_loseco_section_role_r": r74["74B_leave_one_section_out_genre_invariance"]["mean_loseco_spearman_r"],
+            "exp75_gmm_bic_optimal_K": r75["75A_model_free_stem_vector_taxonomy"]["optimal_K_by_GMM_BIC"],
+            "exp75_exported_lexicon_stems_ge5": r75["75B_open_stem_role_lexicon_csv"]["n_exported_stems_ge5"],
+            "exp76_tier1_macro_role_acc": r76["76B_blind_semantic_identifiability_ceiling"]["tier1_macro_5slot_role_recovery"]["mean_accuracy"],
+            "exp76_tier3_exact_species_acc": r76["76B_blind_semantic_identifiability_ceiling"]["tier3_exact_32species_plaintext_recovery_without_cribs"]["mean_accuracy"],
+            "exp77_single_scribe_bifolia_count": r77["77A_codicological_singulion_bifolium_audit"]["single_scribe_bifolia_count"],
+            "exp77_quire20_winners_curse_perm_p": r77["77B_exhaustive_lsa_singulion_reordering_and_winners_curse"]["Quire20_Starred_6Bifolia_720Perms"]["winners_curse_corrected_perm_p"],
+            "exp77_lobo_52bifolia_stem_r": r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_all_52_bifolia"]["mean_per_bifolium_stem_spearman_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

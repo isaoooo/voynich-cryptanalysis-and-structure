@@ -6,7 +6,7 @@ authors:
     email: "isaopokemon@gmail.com"
 repository-code: "https://github.com/isaoooo/voynich-cryptanalysis-and-structure"
 doi: "10.5281/zenodo.24582518"
-version: "4.1.0"
+version: "5.0.0"
 date-released: "2026-11-30"
 license: "MIT"
 references:
@@ -18,3 +18,13 @@ references:
     journal: "Cryptologia"
     year: 2025
     doi: "10.1080/01611194.2025.2566408"
+  - type: article
+    authors:
+      - family-names: "Layfield"
+        given-names: "Colin"
+      - family-names: "Davis"
+        given-names: "Lisa Fagin"
+    title: "Singulion Structure and the Voynich Manuscript"
+    journal: "Digital Medievalist"
+    volume: 19
+    year: 2026

@@ -241,7 +241,8 @@ def _evaluate_corpus_competition(tr_s: list[np.ndarray], te_s: list[np.ndarray],
         ll2_te, ll2_te_rev = _eval_hmm(pi, A, B, te_s)
         ce_te = -ll2_te / max(n_te_tok, 1)
         asym_te = (ll2_te - ll2_te_rev) / max(len(te_s), 1)
-        # Transition + start + effective core emission parameters for MDL/BIC
+        # Transition + start + sparse effective core emission DOF (`45` high-mass stems/state rather than full `V-1 = 200`,
+        # preventing over-penalization of Zipf-tail rare stems; unpenalized `optimal_K_by_Blind_Even_CE` is reported alongside)
         n_params = (K - 1) + K * (K - 1) + K * 45
         mdl_bits_per_tok = (-ll2_tr + 0.5 * n_params * math.log2(max(n_tr_tok, 2))) / max(n_tr_tok, 1)
         if mdl_bits_per_tok < best_mdl:

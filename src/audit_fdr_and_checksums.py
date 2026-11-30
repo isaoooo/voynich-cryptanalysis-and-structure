@@ -109,6 +109,11 @@ def run_fdr_and_integrity_audit() -> dict:
     r69 = load("exp69_dinov2_grayscale_and_roles.json")
     r70 = load("exp70_scribe_loso_and_role_anatomy.json")
     r71 = load("exp71_margin_double_dissociation.json")
+    r73 = load("exp73_zeroshot_oov_slot_prediction.json")
+    r74 = load("exp74_dialect_section_ring_roles.json")
+    r75 = load("exp75_stem_taxonomy_and_lexicon.json")
+    r76 = load("exp76_medieval_and_identifiability_ceiling.json")
+    r77 = load("exp77_singulion_bifolium_order_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -236,6 +241,22 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp70B_top50_deleted_blind_even_role_pos_spearman", "positive_claim", float(r70["70B_zero_5slot_assumption_and_rare_stem_audit"]["top50_frequent_stems_deleted_blind_even"]["role_spearman_p"])),
         ("exp71B_late_paleo_doubt_vs_physical_margin_slack_wilcoxon", "null_result", float(r71["71_validated_synced_pages_r_ge_040"]["doubt_axis"]["wilcoxon_p_within_folio_late_doubt_tighter"])),
         ("exp71C_terminal_mg_flourish_L1_paleo_doubt_enrichment_fisher", "positive_claim", float(r71["71C_terminal_mg_flourish_vs_margin_resolution"]["fisher_p_mg_vs_other_L1"])),
+        ("exp73_zeroshot_oov_peeled_stem_pos_perm", "positive_claim", float(r73["Voynich_MS408_Peeled_Stems"]["oov_perm_p_5000x"])),
+        ("exp73_zeroshot_oov_raw_word_pos_perm", "positive_claim", float(r73["Voynich_MS408_Raw_Surface_Words"]["oov_perm_p_5000x"])),
+        ("exp73_arbitrary_spelling_codebook_oov_null", "null_result", float(r73["Control_Arbitrary_Spelling_Codebook"]["oov_perm_p_5000x"])),
+        ("exp73_cipher_gate18_ledger_oov_null", "null_result", float(r73["Cipher_Gate18_Lossless_Ledger_Peeled"]["oov_perm_p_5000x"])),
+        ("exp74A_currier_A_to_B_stem_role_transfer_perm", "positive_claim", float(r74["74A_cross_dialect_currier_ab_and_lag2_twins"]["Currier_A_to_B_shared_stems"]["perm_p_5000x"])),
+        ("exp74A_pure_lag2_bijective_ab_twins_pos_spearman", "positive_claim", float(r74["74A_cross_dialect_currier_ab_and_lag2_twins"]["pure_lag2_bijective_45pair_twins"]["analytic_p"])),
+        ("exp74B_loseco_heldout_balneo_role_perm", "positive_claim", float(r74["74B_leave_one_section_out_genre_invariance"]["per_heldout_section"]["Balneological_I_B"]["perm_p_5000x"])),
+        ("exp74C_circular_ring_clockwise_prose_slope_null", "null_result", float(r74["74C_circular_rings_without_page_margins"]["clockwise_pos_vs_prose_role_p"])),
+        ("exp74C_circular_ring_nominal_register_shift_mw", "positive_claim", float(r74["74C_circular_rings_without_page_margins"]["mw_p_ring_late_nominal_shift_gt_prose"])),
+        ("exp75A_withheld_label_L_share_across_gmm_clusters_kruskal", "positive_claim", float(r75["75A_model_free_stem_vector_taxonomy"]["out_of_view_external_validation"]["withheld_label_L_share_kruskal_p"])),
+        ("exp75A_withheld_section_hhi_across_gmm_clusters_null", "null_result", float(r75["75A_model_free_stem_vector_taxonomy"]["out_of_view_external_validation"]["withheld_section_HHI_kruskal_p"])),
+        ("exp76A_verbatim_celsus_latin_prose_split_pos_null", "null_result", float(next(x["split_half_stem_pos_p"] for x in r76["76A_verbatim_historical_corpora_comparison"] if x["corpus"] == "Verbatim_Celsus_DeMedicina_Latin"))),
+        ("exp77B_quire20_lsa_720perm_winners_curse_corrected_null", "null_result", float(r77["77B_exhaustive_lsa_singulion_reordering_and_winners_curse"]["Quire20_Starred_6Bifolia_720Perms"]["winners_curse_corrected_perm_p"])),
+        ("exp77B_quire20_split_vocab_perm_landscape_spearman", "positive_claim", float(r77["77B_exhaustive_lsa_singulion_reordering_and_winners_curse"]["Quire20_Starred_6Bifolia_720Perms"]["split_vocab_perm_landscape_p"])),
+        ("exp77C_lobo_52bifolia_token_role_perm", "positive_claim", float(r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_all_52_bifolia"]["perm_p_2000x"])),
+        ("exp77C_lobo_within_scribe1_herbal_role_spearman", "positive_claim", float(r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_within_scribe1_herbal_A"]["pooled_token_analytic_p"])),
     ]
 
     raw_ps = [t[2] for t in tests]

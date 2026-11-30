@@ -1,0 +1,357 @@
+{
+  "Voynich_MS408_Peeled_Stems": {
+    "n_odd_train_types": 783,
+    "n_morphology_features": 368,
+    "n_blind_iv_types": 504,
+    "iv_lookup_spearman_r": 0.4006,
+    "iv_morphology_only_spearman_r": 0.5917,
+    "n_blind_zeroshot_oov_types": 124,
+    "oov_spearman_r": 0.4953,
+    "oov_pearson_r": 0.5693,
+    "oov_analytic_p": 4.952797467910012e-09,
+    "oov_perm_p_5000x": 0.0002,
+    "oov_folio_bootstrap_95ci": [
+      0.3243,
+      0.5316
+    ],
+    "sample_earliest_predicted_oov": [
+      {
+        "stem": "qockheey",
+        "pred_pos": 0.266,
+        "obs_even_pos": 0.438
+      },
+      {
+        "stem": "qokshd",
+        "pred_pos": 0.303,
+        "obs_even_pos": 0.577
+      },
+      {
+        "stem": "shokey",
+        "pred_pos": 0.315,
+        "obs_even_pos": 0.83
+      },
+      {
+        "stem": "cheokaiin",
+        "pred_pos": 0.32,
+        "obs_even_pos": 0.501
+      },
+      {
+        "stem": "choar",
+        "pred_pos": 0.328,
+        "obs_even_pos": 0.528
+      }
+    ],
+    "sample_latest_predicted_oov": [
+      {
+        "stem": "opary",
+        "pred_pos": 0.827,
+        "obs_even_pos": 1.0
+      },
+      {
+        "stem": "alkam",
+        "pred_pos": 0.831,
+        "obs_even_pos": 1.0
+      },
+      {
+        "stem": "dalam",
+        "pred_pos": 0.859,
+        "obs_even_pos": 0.88
+      },
+      {
+        "stem": "orom",
+        "pred_pos": 0.908,
+        "obs_even_pos": 1.0
+      },
+      {
+        "stem": "raram",
+        "pred_pos": 1.026,
+        "obs_even_pos": 1.0
+      }
+    ]
+  },
+  "Voynich_MS408_Raw_Surface_Words": {
+    "n_odd_train_types": 1197,
+    "n_morphology_features": 415,
+    "n_blind_iv_types": 791,
+    "iv_lookup_spearman_r": 0.4743,
+    "iv_morphology_only_spearman_r": 0.6674,
+    "n_blind_zeroshot_oov_types": 165,
+    "oov_spearman_r": 0.604,
+    "oov_pearson_r": 0.6834,
+    "oov_analytic_p": 8.825080447403778e-18,
+    "oov_perm_p_5000x": 0.0002,
+    "oov_folio_bootstrap_95ci": [
+      0.4376,
+      0.6141
+    ],
+    "sample_earliest_predicted_oov": [
+      {
+        "stem": "ysheedy",
+        "pred_pos": 0.102,
+        "obs_even_pos": 0.1
+      },
+      {
+        "stem": "pcho",
+        "pred_pos": 0.181,
+        "obs_even_pos": 0.107
+      },
+      {
+        "stem": "pcheo",
+        "pred_pos": 0.208,
+        "obs_even_pos": 0.233
+      },
+      {
+        "stem": "pchedaiin",
+        "pred_pos": 0.234,
+        "obs_even_pos": 0.0
+      },
+      {
+        "stem": "pdaiin",
+        "pred_pos": 0.236,
+        "obs_even_pos": 0.2
+      }
+    ],
+    "sample_latest_predicted_oov": [
+      {
+        "stem": "opary",
+        "pred_pos": 0.853,
+        "obs_even_pos": 1.0
+      },
+      {
+        "stem": "alkam",
+        "pred_pos": 0.889,
+        "obs_even_pos": 1.0
+      },
+      {
+        "stem": "orom",
+        "pred_pos": 0.927,
+        "obs_even_pos": 1.0
+      },
+      {
+        "stem": "lkam",
+        "pred_pos": 0.941,
+        "obs_even_pos": 1.0
+      },
+      {
+        "stem": "raram",
+        "pred_pos": 1.059,
+        "obs_even_pos": 1.0
+      }
+    ]
+  },
+  "Control_Arbitrary_Spelling_Codebook": {
+    "n_odd_train_types": 791,
+    "n_morphology_features": 423,
+    "n_blind_iv_types": 512,
+    "iv_lookup_spearman_r": 0.4082,
+    "iv_morphology_only_spearman_r": 0.3849,
+    "n_blind_zeroshot_oov_types": 123,
+    "oov_spearman_r": -0.1397,
+    "oov_pearson_r": -0.1821,
+    "oov_analytic_p": 0.12326999261803696,
+    "oov_perm_p_5000x": 0.93841,
+    "oov_folio_bootstrap_95ci": [
+      -0.2547,
+      -0.0132
+    ],
+    "sample_earliest_predicted_oov": [
+      {
+        "stem": "kararo",
+        "pred_pos": 0.164,
+        "obs_even_pos": 0.78
+      },
+      {
+        "stem": "arodaim",
+        "pred_pos": 0.293,
+        "obs_even_pos": 0.969
+      },
+      {
+        "stem": "otedyar",
+        "pred_pos": 0.295,
+        "obs_even_pos": 1.0
+      },
+      {
+        "stem": "qokold",
+        "pred_pos": 0.33,
+        "obs_even_pos": 0.374
+      },
+      {
+        "stem": "kain",
+        "pred_pos": 0.332,
+        "obs_even_pos": 0.408
+      }
+    ],
+    "sample_latest_predicted_oov": [
+      {
+        "stem": "dain",
+        "pred_pos": 0.661,
+        "obs_even_pos": 0.618
+      },
+      {
+        "stem": "dair",
+        "pred_pos": 0.664,
+        "obs_even_pos": 0.067
+      },
+      {
+        "stem": "chckhes",
+        "pred_pos": 0.675,
+        "obs_even_pos": 0.174
+      },
+      {
+        "stem": "qockhhey",
+        "pred_pos": 0.677,
+        "obs_even_pos": 0.548
+      },
+      {
+        "stem": "aiichy",
+        "pred_pos": 0.714,
+        "obs_even_pos": 0.586
+      }
+    ]
+  },
+  "Gen_CompactLen18_DeNovo_Peeled": {
+    "n_odd_train_types": 1132,
+    "n_morphology_features": 484,
+    "n_blind_iv_types": 623,
+    "iv_lookup_spearman_r": 0.4314,
+    "iv_morphology_only_spearman_r": 0.5744,
+    "n_blind_zeroshot_oov_types": 80,
+    "oov_spearman_r": 0.4301,
+    "oov_pearson_r": 0.5181,
+    "oov_analytic_p": 6.82990537892334e-05,
+    "oov_perm_p_5000x": 0.0004,
+    "oov_folio_bootstrap_95ci": [
+      0.2029,
+      0.5521
+    ],
+    "sample_earliest_predicted_oov": [
+      {
+        "stem": "kefan",
+        "pred_pos": 0.306,
+        "obs_even_pos": 0.446
+      },
+      {
+        "stem": "kedokey",
+        "pred_pos": 0.328,
+        "obs_even_pos": 0.532
+      },
+      {
+        "stem": "shshchl",
+        "pred_pos": 0.339,
+        "obs_even_pos": 0.495
+      },
+      {
+        "stem": "chtetar",
+        "pred_pos": 0.366,
+        "obs_even_pos": 0.531
+      },
+      {
+        "stem": "sheqon",
+        "pred_pos": 0.378,
+        "obs_even_pos": 0.596
+      }
+    ],
+    "sample_latest_predicted_oov": [
+      {
+        "stem": "ldotor",
+        "pred_pos": 0.874,
+        "obs_even_pos": 0.417
+      },
+      {
+        "stem": "ordm",
+        "pred_pos": 0.903,
+        "obs_even_pos": 1.0
+      },
+      {
+        "stem": "eelm",
+        "pred_pos": 0.969,
+        "obs_even_pos": 1.0
+      },
+      {
+        "stem": "tolm",
+        "pred_pos": 0.972,
+        "obs_even_pos": 1.0
+      },
+      {
+        "stem": "toem",
+        "pred_pos": 0.98,
+        "obs_even_pos": 1.0
+      }
+    ]
+  },
+  "Cipher_Gate18_Lossless_Ledger_Peeled": {
+    "n_odd_train_types": 1031,
+    "n_morphology_features": 403,
+    "n_blind_iv_types": 514,
+    "iv_lookup_spearman_r": 0.3693,
+    "iv_morphology_only_spearman_r": 0.556,
+    "n_blind_zeroshot_oov_types": 49,
+    "oov_spearman_r": 0.0847,
+    "oov_pearson_r": 0.0775,
+    "oov_analytic_p": 0.56261739112009,
+    "oov_perm_p_5000x": 0.27674,
+    "oov_folio_bootstrap_95ci": [
+      -0.1434,
+      0.2885
+    ],
+    "sample_earliest_predicted_oov": [
+      {
+        "stem": "qochtal",
+        "pred_pos": 0.352,
+        "obs_even_pos": 0.352
+      },
+      {
+        "stem": "qosheorin",
+        "pred_pos": 0.358,
+        "obs_even_pos": 0.347
+      },
+      {
+        "stem": "shteaial",
+        "pred_pos": 0.362,
+        "obs_even_pos": 0.649
+      },
+      {
+        "stem": "qokeodor",
+        "pred_pos": 0.366,
+        "obs_even_pos": 0.713
+      },
+      {
+        "stem": "keeorn",
+        "pred_pos": 0.383,
+        "obs_even_pos": 0.643
+      }
+    ],
+    "sample_latest_predicted_oov": [
+      {
+        "stem": "doeean",
+        "pred_pos": 0.62,
+        "obs_even_pos": 0.417
+      },
+      {
+        "stem": "lkeechin",
+        "pred_pos": 0.634,
+        "obs_even_pos": 0.77
+      },
+      {
+        "stem": "dkeody",
+        "pred_pos": 0.639,
+        "obs_even_pos": 0.524
+      },
+      {
+        "stem": "keeeechan",
+        "pred_pos": 0.653,
+        "obs_even_pos": 0.371
+      },
+      {
+        "stem": "lcheean",
+        "pred_pos": 0.69,
+        "obs_even_pos": 0.52
+      }
+    ]
+  },
+  "Control_Medieval_1Line_Latin_Pharma": {
+    "n_oov_types": 4,
+    "oov_spearman_r": 0.0,
+    "oov_perm_p": 1.0
+  }
+}

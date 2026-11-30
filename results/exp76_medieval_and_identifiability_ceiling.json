@@ -1,0 +1,130 @@
+{
+  "76A_verbatim_historical_corpora_comparison": [
+    {
+      "corpus": "Voynich_MS408_Real",
+      "n_lines": 4092,
+      "n_tokens": 34799,
+      "ttr_first_20k": 0.2254,
+      "split_half_stem_pos_r": 0.6208,
+      "split_half_stem_pos_p": 4.845659206695626e-33,
+      "n_shared_stems": 297,
+      "zeroshot_oov_stem_pos_r": 0.5424,
+      "zeroshot_oov_perm_p": 0.0002,
+      "n_oov_stems": 107,
+      "top3_line_end_char_share": 0.6999,
+      "mean_fano_100w": 1.7772
+    },
+    {
+      "corpus": "Gen_CompactLen18_DeNovo",
+      "n_lines": 3456,
+      "n_tokens": 29944,
+      "ttr_first_20k": 0.1495,
+      "split_half_stem_pos_r": 0.6286,
+      "split_half_stem_pos_p": 2.7018512388047976e-42,
+      "n_shared_stems": 372,
+      "zeroshot_oov_stem_pos_r": 0.4761,
+      "zeroshot_oov_perm_p": 0.0002,
+      "n_oov_stems": 82,
+      "top3_line_end_char_share": 0.6195,
+      "mean_fano_100w": 1.1003
+    },
+    {
+      "corpus": "Verbatim_Dante_Inferno_Verse",
+      "n_lines": 1602,
+      "n_tokens": 11493,
+      "ttr_first_20k": 0.2632,
+      "split_half_stem_pos_r": 0.58,
+      "split_half_stem_pos_p": 6.031341914433012e-16,
+      "n_shared_stems": 162,
+      "zeroshot_oov_stem_pos_r": 0.3866,
+      "zeroshot_oov_perm_p": 0.03519,
+      "n_oov_stems": 24,
+      "top3_line_end_char_share": 0.8471,
+      "mean_fano_100w": 1.1002
+    },
+    {
+      "corpus": "Verbatim_Celsus_DeMedicina_Latin",
+      "n_lines": 4000,
+      "n_tokens": 36000,
+      "ttr_first_20k": 0.2666,
+      "split_half_stem_pos_r": 0.0447,
+      "split_half_stem_pos_p": 0.31734205999985843,
+      "n_shared_stems": 503,
+      "zeroshot_oov_stem_pos_r": 0.085,
+      "zeroshot_oov_perm_p": 0.16077,
+      "n_oov_stems": 142,
+      "top3_line_end_char_share": 0.4915,
+      "mean_fano_100w": 1.3298
+    },
+    {
+      "corpus": "Verbatim_OldItalian_Prose",
+      "n_lines": 4000,
+      "n_tokens": 36000,
+      "ttr_first_20k": 0.2188,
+      "split_half_stem_pos_r": 0.0656,
+      "split_half_stem_pos_p": 0.2015240659292882,
+      "n_shared_stems": 381,
+      "zeroshot_oov_stem_pos_r": 0.221,
+      "zeroshot_oov_perm_p": 0.03419,
+      "n_oov_stems": 68,
+      "top3_line_end_char_share": 0.558,
+      "mean_fano_100w": 1.1125
+    },
+    {
+      "corpus": "Verbatim_Bencao_Pharmacopoeia",
+      "n_lines": 3599,
+      "n_tokens": 32391,
+      "ttr_first_20k": 0.0229,
+      "split_half_stem_pos_r": -0.0208,
+      "split_half_stem_pos_p": 0.6746122675280497,
+      "n_shared_stems": 408,
+      "zeroshot_oov_stem_pos_r": 0.0,
+      "zeroshot_oov_perm_p": 1.0,
+      "n_oov_stems": 0,
+      "top3_line_end_char_share": 0.4523,
+      "mean_fano_100w": 1.279
+    },
+    {
+      "corpus": "Verbatim_Pliny_Naibbe_Cipher",
+      "n_lines": 3750,
+      "n_tokens": 33750,
+      "ttr_first_20k": 0.2423,
+      "split_half_stem_pos_r": 0.0641,
+      "split_half_stem_pos_p": 0.22668895434279582,
+      "n_shared_stems": 358,
+      "zeroshot_oov_stem_pos_r": 0.0326,
+      "zeroshot_oov_perm_p": 0.38532,
+      "n_oov_stems": 85,
+      "top3_line_end_char_share": 0.7219,
+      "mean_fano_100w": 0.9745
+    }
+  ],
+  "76B_blind_semantic_identifiability_ceiling": {
+    "n_monte_carlo_cipher_keys": 20,
+    "ledger_design": {
+      "n_entries_per_codex": 3600,
+      "n_total_concepts": 66,
+      "n_herb_species": 32,
+      "n_humoral_guilds": 4,
+      "herbs_per_guild": 8
+    },
+    "tier1_macro_5slot_role_recovery": {
+      "mean_accuracy": 0.6992,
+      "sd_accuracy": 0.0407,
+      "mean_ARI": 0.6082,
+      "chance_baseline": 0.2
+    },
+    "tier2_humoral_4guild_recovery": {
+      "mean_accuracy": 1.0,
+      "sd_accuracy": 0.0,
+      "mean_ARI": 1.0,
+      "chance_baseline": 0.25
+    },
+    "tier3_exact_32species_plaintext_recovery_without_cribs": {
+      "mean_accuracy": 0.1547,
+      "sd_accuracy": 0.0621,
+      "within_guild_symmetry_ceiling": 0.125,
+      "unconstrained_random_chance": 0.0312
+    }
+  }
+}

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 20: Zero-Shot OOV Morphology (exp73), Cross-Dialect Twins &amp; Genre/Ring Invariance (exp74), Unsupervised K=9 Stem Taxonomy &amp; Lexicon (exp75), Semantic Identifiability Ceiling (exp76), and Singulion Bifolium Audit (exp77)">
+  <title>Figure 20: Zero-Shot OOV Morphology (exp73), Cross-Dialect Twins &amp; Genre/Ring Invariance (exp74), Unsupervised K=9 Stem Taxonomy &amp; Lexicon (exp75), Semantic Identifiability Ceiling (exp76), and Singulion Bifolium Audit (exp77)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 20 — Zero-Shot OOV (exp73), A↔B Twins (exp74), K=9 Taxonomy (exp75), Ceiling (exp76) &amp; Singulions (exp77)</text>
+  <text x="28" y="53" class="note">Productive sub-stem morphology breaks arbitrary-codebook ciphers; A↔B Lag-2 twins align at r=+0.784; singulion LSA +20% gains reflect selection bias.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Zero-Shot OOV Sub-Stem Position Prediction (exp73)</text>
+  <text x="178.0" y="118" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">MS 408 Raw OOV (165)</text>
+  <rect x="186.0" y="108.5" width="126.8" height="10" rx="2" fill="#dc2626"/>
+  <text x="317.8" y="118" class="val" style="font-size:8.1px">r=+0.604 (p=0.0002)</text>
+  <text x="178.0" y="140" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">MS 408 Peeled OOV (124)</text>
+  <rect x="186.0" y="130.5" width="104.0" height="10" rx="2" fill="#b91c1c"/>
+  <text x="295.0" y="140" class="val" style="font-size:8.1px">r=+0.495 (p=0.0002)</text>
+  <text x="178.0" y="162" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">De Novo 18-Gate OOV</text>
+  <rect x="186.0" y="152.5" width="90.3" height="10" rx="2" fill="#059669"/>
+  <text x="281.3" y="162" class="val" style="font-size:8.1px">r=+0.430 (p=0.0004)</text>
+  <text x="178.0" y="184" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">Gate-18 Cipher OOV</text>
+  <rect x="186.0" y="174.5" width="17.8" height="10" rx="2" fill="#d97706"/>
+  <text x="208.8" y="184" class="val" style="font-size:8.1px">r=+0.085 (p=0.277 NS)</text>
+  <text x="178.0" y="206" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">Scrambled Codebook</text>
+  <rect x="186.0" y="196.5" width="4.2" height="10" rx="2" fill="#64748b"/>
+  <text x="195.2" y="206" class="val" style="font-size:8.1px">r=-0.140 (p=0.938 NS)</text>
+  <line x1="38" y1="220" x2="440" y2="220" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="238" class="val" style="font-size:8.5px;fill:#b91c1c">• 100% unseen Even-Quire stems (count_odd = 0) predicted from sub-stem glyphs</text>
+  <text x="40" y="254" class="axis" style="font-size:8.3px;fill:#334155">• Falsifies arbitrary root-to-slot lookup tables (Gate-18 Cipher collapses to r=+0.085)</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. A↔B Twins, 5-Genre LOSecO &amp; K=9 Taxonomy (exp74–75)</text>
+  <text x="178.0" y="326" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">Lag-2 A↔B Twins (45p)</text>
+  <rect x="186.0" y="316.5" width="141.1" height="10" rx="2" fill="#7c3aed"/>
+  <text x="332.1" y="326" class="val" style="font-size:8.1px">r=+0.784 (zero pos input)</text>
+  <text x="178.0" y="348" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">LOSecO 5-Genre Mean</text>
+  <rect x="186.0" y="338.5" width="105.2" height="10" rx="2" fill="#059669"/>
+  <text x="296.2" y="348" class="val" style="font-size:8.1px">r=+0.585 (all 5 p=0.0002)</text>
+  <text x="178.0" y="370" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">Currier A→B Shared</text>
+  <rect x="186.0" y="360.5" width="102.7" height="10" rx="2" fill="#2563eb"/>
+  <text x="293.7" y="370" class="val" style="font-size:8.1px">r=+0.570 (186 stems)</text>
+  <text x="178.0" y="392" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">@R/@C Clockwise Slope</text>
+  <rect x="186.0" y="382.5" width="5.7" height="10" rx="2" fill="#94a3b8"/>
+  <text x="196.7" y="392" class="val" style="font-size:8.1px">r=+0.032 (p=0.255 (list))</text>
+  <line x1="38" y1="408" x2="440" y2="408" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="427" class="val" style="font-size:8.4px;fill:#1d4ed8">• 8-D GMM BIC interior optimum K*=9; withheld @L label Kruskal H=37.2 (p=1.0e-5)</text>
+  <text x="40" y="445" class="axis" style="font-size:8.3px;fill:#1e293b">• Withheld Section HHI p=0.10 NS &amp; Currier-B p=0.11 NS (pure syntax, not topic)</text>
+  <text x="40" y="463" class="axis" style="font-size:8.3px;fill:#059669">• Open Lexicon CSV: 569 stems covering 84.0% of peeled @P tokens</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Blind Identifiability Ceiling &amp; Verbatim Corpora (exp76)</text>
+  <text x="618.0" y="122" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">Tier 2: 4 Humoral Guilds</text>
+  <rect x="626.0" y="112" width="135.0" height="11" rx="2" fill="#059669"/>
+  <text x="766.0" y="122" class="val" style="font-size:8.1px">100.0% (Chance 25%)</text>
+  <text x="618.0" y="148" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">Tier 1: 5 Macro Roles</text>
+  <rect x="626.0" y="138" width="94.4" height="11" rx="2" fill="#2563eb"/>
+  <text x="725.4" y="148" class="val" style="font-size:8.1px">69.9% (ARI=0.61)</text>
+  <text x="618.0" y="174" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">Tier 3: 32 Exact Species</text>
+  <rect x="626.0" y="164" width="20.9" height="11" rx="2" fill="#dc2626"/>
+  <text x="651.9" y="174" class="val" style="font-size:8.1px">15.5% (1/8 ceil=12.5%)</text>
+  <line x1="480" y1="196" x2="882" y2="196" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="216" class="axis" style="font-size:8.4px;fill:#1e293b">• Verbatim Prose Split-Pos: Celsus Latin r=+0.045 | Bencao r=-0.021</text>
+  <text x="482" y="234" class="axis" style="font-size:8.4px;fill:#1e293b">• Pliny Naibbe r=+0.064 vs Dante Verse r=+0.580 (Fano 1.10 vs MS 408 1.78)</text>
+  <text x="482" y="252" class="val" style="font-size:8.3px;fill:#b91c1c">• Keyless analysis recovers slots &amp; guilds, not species names without cribs</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Singulion Bifolia, Winner&apos;s-Curse LSA &amp; LOBO (exp77)</text>
+  <text x="610.0" y="328" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">Q20 Obs Best-of-720</text>
+  <rect x="618.0" y="318.5" width="60.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="683.6" y="328" class="val" style="font-size:7.9px">+17.8% (corr p=0.68 NS)</text>
+  <text x="610.0" y="352" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">Q20 Shuffled Null 720</text>
+  <rect x="618.0" y="342.5" width="81.9" height="10" rx="2" fill="#94a3b8"/>
+  <text x="704.9" y="352" class="val" style="font-size:7.9px">+24.1% (Winner&#x27;s Curse)</text>
+  <text x="610.0" y="376" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">Q13 Obs Best-of-120</text>
+  <rect x="618.0" y="366.5" width="111.9" height="10" rx="2" fill="#7c3aed"/>
+  <text x="734.9" y="376" class="val" style="font-size:7.9px">+32.9% vs Null +26.6% (p=0.38)</text>
+  <line x1="480" y1="396" x2="882" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="416" class="val" style="font-size:8.4px;fill:#059669">• Single-Scribe Bifolia: 50/52 (96.2%) | Single-Dialect: 48/48 (100%)</text>
+  <text x="482" y="435" class="axis" style="font-size:8.3px;fill:#1e293b">• Split-Vocab OOS Landscape: Quire 20 r=+0.633 vs Herbal Scribe-1 r=-0.025</text>
+  <text x="482" y="454" class="axis" style="font-size:8.3px;fill:#1d4ed8">• 52-Bifolium LOBO Role Transfer: Stem r=+0.460, Token r=+0.252 (p=0.0005)</text>
+  <text x="28" y="502" class="note">Takeaway: Productive sub-stem slots hold OOV, across dialects/genres, and across 52 singulion bifolia; +20% LSA reordering gains match Winner&apos;s-Curse nulls.</text>
+</svg>

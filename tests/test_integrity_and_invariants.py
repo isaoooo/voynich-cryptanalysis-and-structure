@@ -179,7 +179,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 73):
+        for i in range(1, 78):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -232,6 +232,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig17_exp60_63_ink_pharma_controls_and_gate18.svg",
             "figures/fig18_exp64_68_forensics_margins_roles_and_dinov2.svg",
             "figures/fig19_exp69_72_grayscale_roles_loso_flourish_and_mdl.svg",
+            "figures/fig20_exp73_77_oov_twins_ceiling_and_singulions.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -257,6 +258,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig17_exp60_63_ink_pharma_controls_and_gate18.svg",
                         "figures/fig18_exp64_68_forensics_margins_roles_and_dinov2.svg",
                         "figures/fig19_exp69_72_grayscale_roles_loso_flourish_and_mdl.svg",
+                        "figures/fig20_exp73_77_oov_twins_ceiling_and_singulions.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -576,6 +578,32 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r72 = json.loads((ROOT / "results/exp72_hmm_mdl_and_stability.json").read_text(encoding="utf-8"))
         self.assertIn("Voynich_MS408_Real", r72["72A_state_count_competition_and_mdl"])
         self.assertGreater(r72["72B_multiseed_hungarian_reproducibility_ms408"]["K_5"]["mean_hungarian_emission_cosine"], 0.50)
+
+        r73 = json.loads((ROOT / "results/exp73_zeroshot_oov_slot_prediction.json").read_text(encoding="utf-8"))
+        self.assertGreater(r73["Voynich_MS408_Peeled_Stems"]["oov_spearman_r"], 0.40)
+        self.assertLess(r73["Voynich_MS408_Peeled_Stems"]["oov_perm_p_5000x"], 0.001)
+        self.assertGreater(r73["Cipher_Gate18_Lossless_Ledger_Peeled"]["oov_perm_p_5000x"], 0.10)
+
+        r74 = json.loads((ROOT / "results/exp74_dialect_section_ring_roles.json").read_text(encoding="utf-8"))
+        self.assertGreater(r74["74A_cross_dialect_currier_ab_and_lag2_twins"]["pure_lag2_bijective_45pair_twins"]["position_spearman_r"], 0.70)
+        self.assertGreater(r74["74B_leave_one_section_out_genre_invariance"]["mean_loseco_spearman_r"], 0.50)
+        self.assertLess(r74["74C_circular_rings_without_page_margins"]["mw_p_ring_late_nominal_shift_gt_prose"], 1e-8)
+
+        r75 = json.loads((ROOT / "results/exp75_stem_taxonomy_and_lexicon.json").read_text(encoding="utf-8"))
+        self.assertLess(r75["75A_model_free_stem_vector_taxonomy"]["out_of_view_external_validation"]["withheld_label_L_share_kruskal_p"], 1e-4)
+        lex_csv = ROOT / "data/ms408_stem_role_lexicon.csv"
+        self.assertTrue(lex_csv.is_file())
+        self.assertGreaterEqual(len(lex_csv.read_text(encoding="utf-8").splitlines()), 500)
+
+        r76 = json.loads((ROOT / "results/exp76_medieval_and_identifiability_ceiling.json").read_text(encoding="utf-8"))
+        self.assertGreater(r76["76B_blind_semantic_identifiability_ceiling"]["tier1_macro_5slot_role_recovery"]["mean_accuracy"], 0.60)
+        self.assertLess(r76["76B_blind_semantic_identifiability_ceiling"]["tier3_exact_32species_plaintext_recovery_without_cribs"]["mean_accuracy"], 0.25)
+
+        r77 = json.loads((ROOT / "results/exp77_singulion_bifolium_order_audit.json").read_text(encoding="utf-8"))
+        self.assertEqual(r77["77A_codicological_singulion_bifolium_audit"]["single_scribe_bifolia_count"], 50)
+        self.assertEqual(r77["77A_codicological_singulion_bifolium_audit"]["n_extant_multipage_bifolia"], 52)
+        self.assertGreater(r77["77B_exhaustive_lsa_singulion_reordering_and_winners_curse"]["Quire20_Starred_6Bifolia_720Perms"]["winners_curse_corrected_perm_p"], 0.20)
+        self.assertGreater(r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_all_52_bifolia"]["mean_per_bifolium_stem_spearman_r"], 0.40)
 
         prior_md = ROOT / "PRIOR_ART_AND_NOVELTY.md"
         self.assertTrue(prior_md.is_file())

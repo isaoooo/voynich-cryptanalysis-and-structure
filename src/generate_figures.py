@@ -2413,6 +2413,146 @@ def build_fig19_exp69_72(r69: dict, r70: dict, r71: dict, r72: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig20_exp73_77(r73: dict, r74: dict, r75: dict, r76: dict, r77: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 20: Zero-Shot OOV Morphology (exp73), Cross-Dialect Twins & Genre/Ring Invariance (exp74), Unsupervised K=9 Stem Taxonomy & Lexicon (exp75), Semantic Identifiability Ceiling (exp76), and Singulion Bifolium Audit (exp77)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 20 — Zero-Shot OOV (exp73), A↔B Twins (exp74), K=9 Taxonomy (exp75), Ceiling (exp76) &amp; Singulions (exp77)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Productive sub-stem morphology breaks arbitrary-codebook ciphers; A↔B Lag-2 twins align at r=+0.784; singulion LSA +20% gains reflect selection bias.</text>'
+    )
+
+    # Panel A (Top-Left): exp73 Zero-Shot OOV Sub-Stem Morphology vs Memorized Codebooks
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Zero-Shot OOV Sub-Stem Position Prediction (exp73)</text>')
+    a_rows = [
+        ("MS 408 Raw OOV (165)", r73["Voynich_MS408_Raw_Surface_Words"]["oov_spearman_r"], "p=0.0002", "#dc2626"),
+        ("MS 408 Peeled OOV (124)", r73["Voynich_MS408_Peeled_Stems"]["oov_spearman_r"], "p=0.0002", "#b91c1c"),
+        ("De Novo 18-Gate OOV", r73["Gen_CompactLen18_DeNovo_Peeled"]["oov_spearman_r"], "p=0.0004", "#059669"),
+        ("Gate-18 Cipher OOV", r73["Cipher_Gate18_Lossless_Ledger_Peeled"]["oov_spearman_r"], "p=0.277 NS", "#d97706"),
+        ("Scrambled Codebook", r73["Control_Arbitrary_Spelling_Codebook"]["oov_spearman_r"], "p=0.938 NS", "#64748b"),
+    ]
+    ax0 = 186.0
+    for idx, (lbl, rv, pstr, col) in enumerate(a_rows):
+        yc = 114 + idx * 22
+        bw = min(max(max(rv, 0.02) * 210.0, 4.0), 145.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5.5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.1px">r={rv:+.3f} ({escape(pstr)})</text>')
+    lines.append('  <line x1="38" y1="220" x2="440" y2="220" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="40" y="238" class="val" style="font-size:8.5px;fill:#b91c1c">• 100% unseen Even-Quire stems (count_odd = 0) predicted from sub-stem glyphs</text>'
+    )
+    lines.append(
+        '  <text x="40" y="254" class="axis" style="font-size:8.3px;fill:#334155">• Falsifies arbitrary root-to-slot lookup tables (Gate-18 Cipher collapses to r=+0.085)</text>'
+    )
+
+    # Panel B (Bottom-Left): exp74 Cross-Dialect Twins / LOSecO / Rings & exp75 K=9 Taxonomy
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. A↔B Twins, 5-Genre LOSecO &amp; K=9 Taxonomy (exp74–75)</text>')
+    d74a = r74["74A_cross_dialect_currier_ab_and_lag2_twins"]
+    d74b = r74["74B_leave_one_section_out_genre_invariance"]
+    d74c = r74["74C_circular_rings_without_page_margins"]
+    t75 = r75["75A_model_free_stem_vector_taxonomy"]
+    l75 = r75["75B_open_stem_role_lexicon_csv"]
+    b_rows = [
+        ("Lag-2 A↔B Twins (45p)", d74a["pure_lag2_bijective_45pair_twins"]["position_spearman_r"], "zero pos input", "#7c3aed"),
+        ("LOSecO 5-Genre Mean", d74b["mean_loseco_spearman_r"], "all 5 p=0.0002", "#059669"),
+        ("Currier A→B Shared", d74a["Currier_A_to_B_shared_stems"]["spearman_r"], "186 stems", "#2563eb"),
+        ("@R/@C Clockwise Slope", d74c["clockwise_pos_vs_prose_role_spearman_r"], "p=0.255 (list)", "#94a3b8"),
+    ]
+    bx0 = 186.0
+    for idx, (lbl, rv, note, col) in enumerate(b_rows):
+        yc = 322 + idx * 22
+        bw = min(max(max(rv, 0.02) * 180.0, 4.0), 148.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5.5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.1px">r={rv:+.3f} ({escape(note)})</text>')
+    lines.append('  <line x1="38" y1="408" x2="440" y2="408" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="427" class="val" style="font-size:8.4px;fill:#1d4ed8">• 8-D GMM BIC interior optimum K*={t75["optimal_K_by_GMM_BIC"]}; withheld @L label Kruskal H={t75["out_of_view_external_validation"]["withheld_label_L_share_kruskal_H"]:.1f} (p=1.0e-5)</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="445" class="axis" style="font-size:8.3px;fill:#1e293b">• Withheld Section HHI p={t75["out_of_view_external_validation"]["withheld_section_HHI_kruskal_p"]:.2f} NS &amp; Currier-B p={t75["out_of_view_external_validation"]["withheld_currier_B_share_kruskal_p"]:.2f} NS (pure syntax, not topic)</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="463" class="axis" style="font-size:8.3px;fill:#059669">• Open Lexicon CSV: {l75["n_exported_stems_ge5"]} stems covering {l75["token_coverage_pct"]:.1f}% of peeled @P tokens</text>'
+    )
+
+    # Panel C (Top-Right): exp76 Verbatim Historical Corpora & Blind Identifiability Ceiling
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Blind Identifiability Ceiling &amp; Verbatim Corpora (exp76)</text>')
+    c76 = r76["76B_blind_semantic_identifiability_ceiling"]
+    t1 = c76["tier1_macro_5slot_role_recovery"]
+    t2 = c76["tier2_humoral_4guild_recovery"]
+    t3 = c76["tier3_exact_32species_plaintext_recovery_without_cribs"]
+    c_rows = [
+        ("Tier 2: 4 Humoral Guilds", t2["mean_accuracy"], f"{t2['mean_accuracy']*100:.1f}% (Chance 25%)", "#059669"),
+        ("Tier 1: 5 Macro Roles", t1["mean_accuracy"], f"{t1['mean_accuracy']*100:.1f}% (ARI={t1['mean_ARI']:.2f})", "#2563eb"),
+        ("Tier 3: 32 Exact Species", t3["mean_accuracy"], f"{t3['mean_accuracy']*100:.1f}% (1/8 ceil=12.5%)", "#dc2626"),
+    ]
+    cx0 = 626.0
+    for idx, (lbl, acc, txt, col) in enumerate(c_rows):
+        yc = 118 + idx * 26
+        bw = min(max(acc * 135.0, 4.0), 138.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.1px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="196" x2="882" y2="196" stroke="#cbd5e1" stroke-width="1"/>')
+    corp_map = {d["corpus"]: d for d in r76["76A_verbatim_historical_corpora_comparison"]}
+    lines.append(
+        f'  <text x="482" y="216" class="axis" style="font-size:8.4px;fill:#1e293b">• Verbatim Prose Split-Pos: Celsus Latin r={corp_map["Verbatim_Celsus_DeMedicina_Latin"]["split_half_stem_pos_r"]:+.3f} | Bencao r={corp_map["Verbatim_Bencao_Pharmacopoeia"]["split_half_stem_pos_r"]:+.3f}</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="234" class="axis" style="font-size:8.4px;fill:#1e293b">• Pliny Naibbe r={corp_map["Verbatim_Pliny_Naibbe_Cipher"]["split_half_stem_pos_r"]:+.3f} vs Dante Verse r={corp_map["Verbatim_Dante_Inferno_Verse"]["split_half_stem_pos_r"]:+.3f} (Fano {corp_map["Verbatim_Dante_Inferno_Verse"]["mean_fano_100w"]:.2f} vs MS 408 {corp_map["Voynich_MS408_Real"]["mean_fano_100w"]:.2f})</text>'
+    )
+    lines.append(
+        '  <text x="482" y="252" class="val" style="font-size:8.3px;fill:#b91c1c">• Keyless analysis recovers slots &amp; guilds, not species names without cribs</text>'
+    )
+
+    # Panel D (Bottom-Right): exp77 Layfield & Davis (2026) Singulion Bifolium & Winner's-Curse Audit
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Singulion Bifolia, Winner&apos;s-Curse LSA &amp; LOBO (exp77)</text>')
+    s77a = r77["77A_codicological_singulion_bifolium_audit"]
+    q20 = r77["77B_exhaustive_lsa_singulion_reordering_and_winners_curse"]["Quire20_Starred_6Bifolia_720Perms"]
+    q13 = r77["77B_exhaustive_lsa_singulion_reordering_and_winners_curse"]["Quire13_Balneo_5Bifolia_120Perms"]
+    hs1 = r77["77B_exhaustive_lsa_singulion_reordering_and_winners_curse"]["Herbal_Scribe1_6Bifolia_720Perms"]
+    lobo = r77["77C_conjoint_continuity_and_lobo_role_invariance"]["lobo_all_52_bifolia"]
+    d_rows = [
+        ("Q20 Obs Best-of-720", q20["shifted_similarity_gain_pct"], f"+{q20['shifted_similarity_gain_pct']:.1f}% (corr p={q20['winners_curse_corrected_perm_p']:.2f} NS)", "#2563eb"),
+        ("Q20 Shuffled Null 720", q20["null_winners_curse_mean_gain_pct"], f"+{q20['null_winners_curse_mean_gain_pct']:.1f}% (Winner's Curse)", "#94a3b8"),
+        ("Q13 Obs Best-of-120", q13["shifted_similarity_gain_pct"], f"+{q13['shifted_similarity_gain_pct']:.1f}% vs Null +{q13['null_winners_curse_mean_gain_pct']:.1f}% (p={q13['winners_curse_corrected_perm_p']:.2f})", "#7c3aed"),
+    ]
+    dx0 = 618.0
+    for idx, (lbl, gpct, txt, col) in enumerate(d_rows):
+        yc = 324 + idx * 24
+        bw = min(max(gpct * 3.4, 4.0), 125.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5.5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.9px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="396" x2="882" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="416" class="val" style="font-size:8.4px;fill:#059669">• Single-Scribe Bifolia: {s77a["single_scribe_bifolia_count"]}/{s77a["n_extant_multipage_bifolia"]} ({s77a["single_scribe_bifolia_pct"]:.1f}%) | Single-Dialect: {s77a["single_dialect_bifolia_count"]}/{s77a["known_dialect_bifolia_count"]} (100%)</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="435" class="axis" style="font-size:8.3px;fill:#1e293b">• Split-Vocab OOS Landscape: Quire 20 r={q20["split_vocab_perm_landscape_spearman_r"]:+.3f} vs Herbal Scribe-1 r={hs1["split_vocab_perm_landscape_spearman_r"]:+.3f}</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="454" class="axis" style="font-size:8.3px;fill:#1d4ed8">• 52-Bifolium LOBO Role Transfer: Stem r={lobo["mean_per_bifolium_stem_spearman_r"]:+.3f}, Token r={lobo["pooled_token_spearman_r"]:+.3f} (p=0.0005)</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Productive sub-stem slots hold OOV, across dialects/genres, and across 52 singulion bifolia; +20% LSA reordering gains match Winner&apos;s-Curse nulls.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -2474,6 +2614,11 @@ def generate_figures() -> list[Path]:
     r70 = json.loads((RESULTS_DIR / "exp70_scribe_loso_and_role_anatomy.json").read_text(encoding="utf-8"))
     r71 = json.loads((RESULTS_DIR / "exp71_margin_double_dissociation.json").read_text(encoding="utf-8"))
     r72 = json.loads((RESULTS_DIR / "exp72_hmm_mdl_and_stability.json").read_text(encoding="utf-8"))
+    r73 = json.loads((RESULTS_DIR / "exp73_zeroshot_oov_slot_prediction.json").read_text(encoding="utf-8"))
+    r74 = json.loads((RESULTS_DIR / "exp74_dialect_section_ring_roles.json").read_text(encoding="utf-8"))
+    r75 = json.loads((RESULTS_DIR / "exp75_stem_taxonomy_and_lexicon.json").read_text(encoding="utf-8"))
+    r76 = json.loads((RESULTS_DIR / "exp76_medieval_and_identifiability_ceiling.json").read_text(encoding="utf-8"))
+    r77 = json.loads((RESULTS_DIR / "exp77_singulion_bifolium_order_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -2495,6 +2640,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig17_exp60_63_ink_pharma_controls_and_gate18.svg", build_fig17_exp60_63(r60, r61, r62, r63)),
         (FIGURES_DIR / "fig18_exp64_68_forensics_margins_roles_and_dinov2.svg", build_fig18_exp64_68(r64, r65, r66, r67, r68)),
         (FIGURES_DIR / "fig19_exp69_72_grayscale_roles_loso_flourish_and_mdl.svg", build_fig19_exp69_72(r69, r70, r71, r72)),
+        (FIGURES_DIR / "fig20_exp73_77_oov_twins_ceiling_and_singulions.svg", build_fig20_exp73_77(r73, r74, r75, r76, r77)),
     ]
     written = []
     for path, content in outputs:

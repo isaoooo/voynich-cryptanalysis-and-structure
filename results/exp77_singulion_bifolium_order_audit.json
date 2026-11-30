@@ -1,0 +1,268 @@
+{
+  "77A_codicological_singulion_bifolium_audit": {
+    "n_extant_multipage_bifolia": 52,
+    "n_intact_4page_bifolia": 42,
+    "single_scribe_bifolia_count": 50,
+    "single_scribe_bifolia_pct": 96.15,
+    "mixed_scribe_exceptions": [
+      {
+        "quire_bifolium": "H.1",
+        "folios": [
+          "f57r",
+          "f57v",
+          "f66r",
+          "f66v"
+        ],
+        "hands": [
+          "5",
+          "1",
+          "5",
+          "5"
+        ],
+        "dialects": [
+          "B",
+          "?",
+          "B",
+          "B"
+        ]
+      },
+      {
+        "quire_bifolium": "T.2",
+        "folios": [
+          "f104r",
+          "f104v",
+          "f115r",
+          "f115v"
+        ],
+        "hands": [
+          "3",
+          "3",
+          "@",
+          "3"
+        ],
+        "dialects": [
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      }
+    ],
+    "single_dialect_bifolia_count": 48,
+    "known_dialect_bifolia_count": 48,
+    "single_dialect_bifolia_pct": 100.0,
+    "scribe_switches_across_5_orderings": {
+      "Order1_Current_Binding": {
+        "switches": 29,
+        "transitions": 224,
+        "rate_pct": 12.95
+      },
+      "Order2_Singulion_4Page_Blocks": {
+        "switches": 20,
+        "transitions": 224,
+        "rate_pct": 8.93
+      },
+      "Order3_Scribe_Grouped_Singulions": {
+        "switches": 6,
+        "transitions": 224,
+        "rate_pct": 2.68
+      },
+      "Order4_Dialect_Section_Singulions": {
+        "switches": 10,
+        "transitions": 224,
+        "rate_pct": 4.46
+      }
+    }
+  },
+  "77B_exhaustive_lsa_singulion_reordering_and_winners_curse": {
+    "Quire20_Starred_6Bifolia_720Perms": {
+      "n_singulions": 6,
+      "n_permutations_searched": 720,
+      "current_order_lsa_score": 0.0217,
+      "best_exhaustive_lsa_score": 0.2038,
+      "raw_lsa_delta": 0.1821,
+      "shifted_similarity_gain_pct": 17.83,
+      "null_winners_curse_mean_delta": 0.226,
+      "null_winners_curse_mean_gain_pct": 24.08,
+      "winners_curse_corrected_perm_p": 0.68263,
+      "best_singulion_order_folios": [
+        [
+          "f108r",
+          "f108v",
+          "f111r",
+          "f111v"
+        ],
+        [
+          "f103r",
+          "f103v",
+          "f116r",
+          "f116v"
+        ],
+        [
+          "f105r",
+          "f105v",
+          "f114r",
+          "f114v"
+        ],
+        [
+          "f104r",
+          "f104v",
+          "f115r",
+          "f115v"
+        ],
+        [
+          "f106r",
+          "f106v",
+          "f113r",
+          "f113v"
+        ],
+        [
+          "f107r",
+          "f107v",
+          "f112r",
+          "f112v"
+        ]
+      ],
+      "split_vocab_insample_delta": 0.2386,
+      "split_vocab_out_of_sample_delta": 0.1697,
+      "split_vocab_perm_landscape_spearman_r": 0.6328,
+      "split_vocab_perm_landscape_p": 7.979404749132402e-82
+    },
+    "Quire13_Balneo_5Bifolia_120Perms": {
+      "n_singulions": 5,
+      "n_permutations_searched": 120,
+      "current_order_lsa_score": -0.1328,
+      "best_exhaustive_lsa_score": 0.1525,
+      "raw_lsa_delta": 0.2853,
+      "shifted_similarity_gain_pct": 32.9,
+      "null_winners_curse_mean_delta": 0.259,
+      "null_winners_curse_mean_gain_pct": 26.57,
+      "winners_curse_corrected_perm_p": 0.37725,
+      "best_singulion_order_folios": [
+        [
+          "f76r",
+          "f76v",
+          "f83r",
+          "f83v"
+        ],
+        [
+          "f77r",
+          "f77v",
+          "f82r",
+          "f82v"
+        ],
+        [
+          "f79r",
+          "f79v",
+          "f80r",
+          "f80v"
+        ],
+        [
+          "f75r",
+          "f75v",
+          "f84r",
+          "f84v"
+        ],
+        [
+          "f78r",
+          "f78v",
+          "f81r",
+          "f81v"
+        ]
+      ],
+      "split_vocab_insample_delta": 0.1878,
+      "split_vocab_out_of_sample_delta": 0.0024,
+      "split_vocab_perm_landscape_spearman_r": 0.3192,
+      "split_vocab_perm_landscape_p": 0.00037975643041681116
+    },
+    "Herbal_Scribe1_6Bifolia_720Perms": {
+      "n_singulions": 6,
+      "n_permutations_searched": 720,
+      "current_order_lsa_score": -0.0075,
+      "best_exhaustive_lsa_score": 0.1246,
+      "raw_lsa_delta": 0.1321,
+      "shifted_similarity_gain_pct": 13.31,
+      "null_winners_curse_mean_delta": 0.1869,
+      "null_winners_curse_mean_gain_pct": 19.62,
+      "winners_curse_corrected_perm_p": 0.71657,
+      "best_singulion_order_folios": [
+        [
+          "f4r",
+          "f4v",
+          "f5r",
+          "f5v"
+        ],
+        [
+          "f10r",
+          "f10v",
+          "f15r",
+          "f15v"
+        ],
+        [
+          "f9r",
+          "f9v",
+          "f16r",
+          "f16v"
+        ],
+        [
+          "f2r",
+          "f2v",
+          "f7r",
+          "f7v"
+        ],
+        [
+          "f3r",
+          "f3v",
+          "f6r",
+          "f6v"
+        ],
+        [
+          "f1r",
+          "f1v",
+          "f8r",
+          "f8v"
+        ]
+      ],
+      "split_vocab_insample_delta": 0.1365,
+      "split_vocab_out_of_sample_delta": -0.0105,
+      "split_vocab_perm_landscape_spearman_r": -0.025,
+      "split_vocab_perm_landscape_p": 0.5035317300639763
+    }
+  },
+  "77C_conjoint_continuity_and_lobo_role_invariance": {
+    "same_scribe_non_centerfold_conjoint_vs_current": {
+      "n_bifolia_compared": 21,
+      "conjoint_p2_to_p3_mean_cosine": 0.7967,
+      "current_binding_p2_to_next_mean_cosine": 0.7211,
+      "mw_greater_p": 0.16327815821348113,
+      "conjoint_boundary_d_le_1_hits": 0,
+      "current_boundary_d_le_1_hits": 0,
+      "n_boundary_transitions": 21
+    },
+    "within_line_metrics_exact_order_invariance_delta": 0.0,
+    "lobo_all_52_bifolia": {
+      "n_bifolia_evaluated": 50,
+      "n_scored_tokens": 27653,
+      "mean_per_bifolium_stem_spearman_r": 0.4602,
+      "pooled_token_spearman_r": 0.252,
+      "pooled_token_analytic_p": 0.0,
+      "perm_p_2000x": 0.0005
+    },
+    "lobo_within_scribe1_herbal_A": {
+      "n_bifolia_evaluated": 27,
+      "n_scored_tokens": 6969,
+      "mean_per_bifolium_stem_spearman_r": 0.4328,
+      "pooled_token_spearman_r": 0.2727,
+      "pooled_token_analytic_p": 4.318199478375048e-119,
+      "perm_p_2000x": 0.0005
+    },
+    "lobo_within_scribe3_starred_B": {
+      "n_bifolia_evaluated": 5,
+      "n_scored_tokens": 4779,
+      "mean_per_bifolium_stem_spearman_r": 0.4657,
+      "pooled_token_spearman_r": 0.231,
+      "pooled_token_analytic_p": 6.8119020645049625e-59,
+      "perm_p_2000x": 0.0005
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "version": "4.1.0",
+  "version": "5.0.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -134,6 +134,17 @@
     "exp71_terminal_mg_flourish_doubt_fisher_p": 0.0005200179493812132,
     "exp72_ms408_mdl_optimal_K": 6,
     "exp72_ms408_k5_hungarian_emission_cos": 0.7986,
-    "audit_positive_claims_surviving_bh_fdr_005": 85
+    "audit_positive_claims_surviving_bh_fdr_005": 95,
+    "exp73_ms408_peeled_oov_spearman_r": 0.4953,
+    "exp73_cipher_gate18_oov_spearman_r": 0.0847,
+    "exp74_pure_lag2_ab_twins_pos_r": 0.7839,
+    "exp74_mean_loseco_section_role_r": 0.5846,
+    "exp75_gmm_bic_optimal_K": 9,
+    "exp75_exported_lexicon_stems_ge5": 569,
+    "exp76_tier1_macro_role_acc": 0.6992,
+    "exp76_tier3_exact_species_acc": 0.1547,
+    "exp77_single_scribe_bifolia_count": 50,
+    "exp77_quire20_winners_curse_perm_p": 0.68263,
+    "exp77_lobo_52bifolia_stem_r": 0.4602
   }
 }

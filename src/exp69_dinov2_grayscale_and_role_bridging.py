@@ -21,9 +21,9 @@ it support blind out-of-quire lexical prediction without post-hoc feature select
       early-medial operator stems) vs. `R3–R4` (late/closing nominal stems, where `82.5%` of `@L`
       labels land) and compares layout-partialed cross-quire `DINOv2` Mantel across both layers.
 
-  [69C] Strict Leave-One-Quire-Out (`LOQO`) Same-Dialect Visual -> Stem Blind Prediction (`AI1` `Exp70`):
+  [69C] Strict Leave-One-Quire-Out (`LOQO`) Same-Dialect Prose-Erased Grayscale Visual -> Stem Blind Prediction (`AI1` `Exp70`):
     - Within each Currier dialect (`A+S1` across Quires 1–7, `B+S2` across Currier-B Herbal quires),
-      holds out an entire quire at a time, fits an L2 ridge map from grayscale `(root + foliage)`
+      holds out an entire quire at a time, fits an L2 ridge map from prose-erased grayscale `(root + foliage)`
       `DINOv2` embeddings to TF-IDF stem vectors strictly on training quires, and tests on unseen
       held-out folios whether `cos(y_pred_i, y_true_i) > mean_{j != i} cos(y_pred_i, y_true_j)`.
 """
@@ -285,7 +285,7 @@ def run_exp69() -> dict:
     win_pct = 100.0 * float(np.mean(margins_arr > 0.0))
 
     print(
-        f"\n[69C] Strict LOQO Same-Dialect Grayscale (Root+Foliage) -> Stem Blind Prediction ({evaluated_folios} folios):\n"
+        f"\n[69C] Strict LOQO Same-Dialect Prose-Erased Grayscale (Root+Foliage) -> Stem Blind Prediction ({evaluated_folios} folios):\n"
         f"  Mean Self-minus-Background Cosine Gain = {margins_arr.mean():+.5f} ({win_pct:.1f}% > 0, Wilcoxon p={p_wilc_loqo:.4f})"
     )
 

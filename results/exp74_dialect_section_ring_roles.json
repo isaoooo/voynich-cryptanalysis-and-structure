@@ -1,0 +1,196 @@
+{
+  "74A_cross_dialect_currier_ab_and_lag2_twins": {
+    "Currier_A_to_B_shared_stems": {
+      "n_test_lines": 2452,
+      "n_shared_stems": 186,
+      "spearman_r": 0.5704,
+      "pearson_r": 0.6163,
+      "analytic_p": 1.9192743203070383e-17,
+      "perm_p_5000x": 0.0002,
+      "stem_bootstrap_95ci": [
+        0.4416,
+        0.6861
+      ],
+      "token_spearman_r": 0.2074,
+      "token_folio_bootstrap_95ci": [
+        0.1897,
+        0.2257
+      ]
+    },
+    "Currier_B_to_A_shared_stems": {
+      "n_test_lines": 1550,
+      "n_shared_stems": 205,
+      "spearman_r": 0.543,
+      "pearson_r": 0.6041,
+      "analytic_p": 4.081426700659173e-17,
+      "perm_p_5000x": 0.0002,
+      "stem_bootstrap_95ci": [
+        0.4138,
+        0.652
+      ],
+      "token_spearman_r": 0.2298,
+      "token_folio_bootstrap_95ci": [
+        0.2075,
+        0.2533
+      ]
+    },
+    "pure_lag2_bijective_45pair_twins": {
+      "n_bijective_pairs": 45,
+      "position_spearman_r": 0.7839,
+      "analytic_p": 1.9102436866999178e-10,
+      "perm_p_5000x": 0.0002,
+      "sample_pairs": [
+        {
+          "word_A": "daiin",
+          "pos_A": 0.578,
+          "word_B": "lchedy",
+          "pos_B": 0.545
+        },
+        {
+          "word_A": "chol",
+          "pos_A": 0.43,
+          "word_B": "qokain",
+          "pos_B": 0.475
+        },
+        {
+          "word_A": "s",
+          "pos_A": 0.6,
+          "word_B": "otal",
+          "pos_B": 0.609
+        },
+        {
+          "word_A": "chor",
+          "pos_A": 0.424,
+          "word_B": "qokeey",
+          "pos_B": 0.441
+        },
+        {
+          "word_A": "dy",
+          "pos_A": 0.722,
+          "word_B": "chedy",
+          "pos_B": 0.558
+        },
+        {
+          "word_A": "shol",
+          "pos_A": 0.392,
+          "word_B": "qokey",
+          "pos_B": 0.439
+        },
+        {
+          "word_A": "chy",
+          "pos_A": 0.49,
+          "word_B": "qokedy",
+          "pos_B": 0.468
+        },
+        {
+          "word_A": "sho",
+          "pos_A": 0.313,
+          "word_B": "qokeedy",
+          "pos_B": 0.442
+        }
+      ]
+    }
+  },
+  "74B_leave_one_section_out_genre_invariance": {
+    "mean_loseco_spearman_r": 0.5846,
+    "per_heldout_section": {
+      "Herbal_I_H": {
+        "n_test_lines": 1603,
+        "n_shared_stems": 257,
+        "spearman_r": 0.5693,
+        "pearson_r": 0.6264,
+        "analytic_p": 1.7824477703640364e-23,
+        "perm_p_5000x": 0.0002,
+        "stem_bootstrap_95ci": [
+          0.4703,
+          0.6568
+        ],
+        "token_spearman_r": 0.2314,
+        "token_folio_bootstrap_95ci": [
+          0.2111,
+          0.2515
+        ]
+      },
+      "Pharmaceutical_I_P": {
+        "n_test_lines": 224,
+        "n_shared_stems": 115,
+        "spearman_r": 0.5995,
+        "pearson_r": 0.5818,
+        "analytic_p": 1.4477862049896537e-12,
+        "perm_p_5000x": 0.0002,
+        "stem_bootstrap_95ci": [
+          0.4459,
+          0.7235
+        ],
+        "token_spearman_r": 0.2281,
+        "token_folio_bootstrap_95ci": [
+          0.1793,
+          0.2817
+        ]
+      },
+      "Balneological_I_B": {
+        "n_test_lines": 732,
+        "n_shared_stems": 195,
+        "spearman_r": 0.6604,
+        "pearson_r": 0.7218,
+        "analytic_p": 8.375176929066023e-26,
+        "perm_p_5000x": 0.0002,
+        "stem_bootstrap_95ci": [
+          0.5604,
+          0.7514
+        ],
+        "token_spearman_r": 0.233,
+        "token_folio_bootstrap_95ci": [
+          0.2114,
+          0.258
+        ]
+      },
+      "StarredRecipes_I_S": {
+        "n_test_lines": 1163,
+        "n_shared_stems": 289,
+        "spearman_r": 0.5613,
+        "pearson_r": 0.6314,
+        "analytic_p": 2.1715730822895927e-25,
+        "perm_p_5000x": 0.0002,
+        "stem_bootstrap_95ci": [
+          0.4616,
+          0.6548
+        ],
+        "token_spearman_r": 0.22,
+        "token_folio_bootstrap_95ci": [
+          0.2011,
+          0.239
+        ]
+      },
+      "AstroCosmo_I_ACZ": {
+        "n_test_lines": 146,
+        "n_shared_stems": 66,
+        "spearman_r": 0.5325,
+        "pearson_r": 0.7191,
+        "analytic_p": 4.186614569820214e-06,
+        "perm_p_5000x": 0.0002,
+        "stem_bootstrap_95ci": [
+          0.3244,
+          0.7061
+        ],
+        "token_spearman_r": 0.3247,
+        "token_folio_bootstrap_95ci": [
+          0.2715,
+          0.4034
+        ]
+      }
+    }
+  },
+  "74C_circular_rings_without_page_margins": {
+    "n_circular_rings_ge6": 75,
+    "n_scored_ring_tokens": 1289,
+    "clockwise_pos_vs_prose_role_spearman_r": 0.0317,
+    "clockwise_pos_vs_prose_role_p": 0.2547693127100592,
+    "spoke0_mean_prose_role_score": 0.4785,
+    "mid_ring_mean_prose_role_score": 0.5111,
+    "spoke_end_mean_prose_role_score": 0.5999,
+    "ring_overall_mean_prose_role_score": 0.5129,
+    "prose_interior_mean_role_score": 0.4892,
+    "mw_p_ring_late_nominal_shift_gt_prose": 6.956981171231148e-16
+  }
+}

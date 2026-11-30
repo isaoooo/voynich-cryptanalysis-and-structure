@@ -1,0 +1,280 @@
+{
+  "75A_model_free_stem_vector_taxonomy": {
+    "n_clustered_stems_ge10": 366,
+    "feature_names_8d": [
+      "mean_rel_pos",
+      "sd_rel_pos",
+      "p0_rate",
+      "end_rate",
+      "left_ctx_norm_H",
+      "right_ctx_norm_H",
+      "suffix_H_bits",
+      "stem_char_len"
+    ],
+    "optimal_K_by_GMM_BIC": 9,
+    "k_sweep_2_to_10": [
+      {
+        "K": 2,
+        "gmm_logL": -3460.28,
+        "gmm_BIC": 7115.35,
+        "gmm_AIC": 6986.56,
+        "kmeans_silhouette": 0.4211,
+        "gmm_subsample_ARI_stability": 0.9433
+      },
+      {
+        "K": 3,
+        "gmm_logL": -3237.78,
+        "gmm_BIC": 6770.69,
+        "gmm_AIC": 6575.56,
+        "kmeans_silhouette": 0.2386,
+        "gmm_subsample_ARI_stability": 0.7017
+      },
+      {
+        "K": 4,
+        "gmm_logL": -3064.67,
+        "gmm_BIC": 6524.82,
+        "gmm_AIC": 6263.35,
+        "kmeans_silhouette": 0.196,
+        "gmm_subsample_ARI_stability": 0.8639
+      },
+      {
+        "K": 5,
+        "gmm_logL": -2942.59,
+        "gmm_BIC": 6381.0,
+        "gmm_AIC": 6053.18,
+        "kmeans_silhouette": 0.2043,
+        "gmm_subsample_ARI_stability": 0.7294
+      },
+      {
+        "K": 6,
+        "gmm_logL": -2831.2,
+        "gmm_BIC": 6258.57,
+        "gmm_AIC": 5864.4,
+        "kmeans_silhouette": 0.2,
+        "gmm_subsample_ARI_stability": 0.6895
+      },
+      {
+        "K": 7,
+        "gmm_logL": -2735.48,
+        "gmm_BIC": 6167.47,
+        "gmm_AIC": 5706.96,
+        "kmeans_silhouette": 0.184,
+        "gmm_subsample_ARI_stability": 0.8145
+      },
+      {
+        "K": 8,
+        "gmm_logL": -2671.6,
+        "gmm_BIC": 6140.05,
+        "gmm_AIC": 5613.19,
+        "kmeans_silhouette": 0.1871,
+        "gmm_subsample_ARI_stability": 0.7035
+      },
+      {
+        "K": 9,
+        "gmm_logL": -2614.57,
+        "gmm_BIC": 6126.34,
+        "gmm_AIC": 5533.14,
+        "kmeans_silhouette": 0.1956,
+        "gmm_subsample_ARI_stability": 0.7104
+      },
+      {
+        "K": 10,
+        "gmm_logL": -2571.71,
+        "gmm_BIC": 6140.97,
+        "gmm_AIC": 5481.42,
+        "kmeans_silhouette": 0.1866,
+        "gmm_subsample_ARI_stability": 0.6742
+      }
+    ],
+    "cluster_profiles_at_K_opt": [
+      {
+        "cluster_id": "C0",
+        "n_stems": 15,
+        "mean_rel_pos": 0.2551,
+        "p0_rate": 0.5433,
+        "end_rate": 0.0435,
+        "suffix_H_bits": 1.171,
+        "withheld_label_L_share": 0.0089,
+        "withheld_section_HHI": 0.4324,
+        "withheld_currier_B_share": 0.5859,
+        "top_exemplars": [
+          "cheey",
+          "sar",
+          "sain",
+          "sol",
+          "tor",
+          "sor"
+        ]
+      },
+      {
+        "cluster_id": "C1",
+        "n_stems": 41,
+        "mean_rel_pos": 0.3378,
+        "p0_rate": 0.2612,
+        "end_rate": 0.0264,
+        "suffix_H_bits": 1.52,
+        "withheld_label_L_share": 0.0071,
+        "withheld_section_HHI": 0.4262,
+        "withheld_currier_B_share": 0.6055,
+        "top_exemplars": [
+          "chor",
+          "cheol",
+          "shol",
+          "sho",
+          "oiin",
+          "sheol"
+        ]
+      },
+      {
+        "cluster_id": "C2",
+        "n_stems": 74,
+        "mean_rel_pos": 0.4459,
+        "p0_rate": 0.0912,
+        "end_rate": 0.0268,
+        "suffix_H_bits": 1.5295,
+        "withheld_label_L_share": 0.0172,
+        "withheld_section_HHI": 0.3979,
+        "withheld_currier_B_share": 0.7034,
+        "top_exemplars": [
+          "keody",
+          "cthey",
+          "shdy",
+          "teol",
+          "kchdy",
+          "kchedy"
+        ]
+      },
+      {
+        "cluster_id": "C3",
+        "n_stems": 54,
+        "mean_rel_pos": 0.4733,
+        "p0_rate": 0.2093,
+        "end_rate": 0.1214,
+        "suffix_H_bits": 1.7112,
+        "withheld_label_L_share": 0.0267,
+        "withheld_section_HHI": 0.4174,
+        "withheld_currier_B_share": 0.5744,
+        "top_exemplars": [
+          "dar",
+          "dain",
+          "daiin",
+          "cheo",
+          "cheody",
+          "dair"
+        ]
+      },
+      {
+        "cluster_id": "C4",
+        "n_stems": 46,
+        "mean_rel_pos": 0.4874,
+        "p0_rate": 0.0776,
+        "end_rate": 0.0569,
+        "suffix_H_bits": 1.6657,
+        "withheld_label_L_share": 0.0149,
+        "withheld_section_HHI": 0.3546,
+        "withheld_currier_B_share": 0.7136,
+        "top_exemplars": [
+          "aiin",
+          "chedy",
+          "eey",
+          "chey",
+          "shedy",
+          "ol"
+        ]
+      },
+      {
+        "cluster_id": "C5",
+        "n_stems": 28,
+        "mean_rel_pos": 0.5006,
+        "p0_rate": 0.0057,
+        "end_rate": 0.0415,
+        "suffix_H_bits": 0.0317,
+        "withheld_label_L_share": 0.0102,
+        "withheld_section_HHI": 0.4125,
+        "withheld_currier_B_share": 0.6274,
+        "top_exemplars": [
+          "checkhy",
+          "otey",
+          "lkar",
+          "sheky",
+          "checthy",
+          "ky"
+        ]
+      },
+      {
+        "cluster_id": "C6",
+        "n_stems": 60,
+        "mean_rel_pos": 0.592,
+        "p0_rate": 0.0366,
+        "end_rate": 0.174,
+        "suffix_H_bits": 1.1631,
+        "withheld_label_L_share": 0.0267,
+        "withheld_section_HHI": 0.4308,
+        "withheld_currier_B_share": 0.6212,
+        "top_exemplars": [
+          "dal",
+          "cthy",
+          "ody",
+          "al",
+          "qoky",
+          "oty"
+        ]
+      },
+      {
+        "cluster_id": "C7",
+        "n_stems": 25,
+        "mean_rel_pos": 0.6884,
+        "p0_rate": 0.0745,
+        "end_rate": 0.4235,
+        "suffix_H_bits": 1.4068,
+        "withheld_label_L_share": 0.0623,
+        "withheld_section_HHI": 0.341,
+        "withheld_currier_B_share": 0.653,
+        "top_exemplars": [
+          "dy",
+          "oldy",
+          "aly",
+          "lol",
+          "daly",
+          "sy"
+        ]
+      },
+      {
+        "cluster_id": "C8",
+        "n_stems": 23,
+        "mean_rel_pos": 0.8892,
+        "p0_rate": 0.0101,
+        "end_rate": 0.7407,
+        "suffix_H_bits": 1.014,
+        "withheld_label_L_share": 0.0734,
+        "withheld_section_HHI": 0.3871,
+        "withheld_currier_B_share": 0.7,
+        "top_exemplars": [
+          "dam",
+          "oly",
+          "am",
+          "ldy",
+          "ary",
+          "ory"
+        ]
+      }
+    ],
+    "out_of_view_external_validation": {
+      "withheld_label_L_share_kruskal_H": 37.2373,
+      "withheld_label_L_share_kruskal_p": 1.0407767632022274e-05,
+      "pos_vs_label_L_share_spearman_r": 0.2377,
+      "pos_vs_label_L_share_spearman_p": 4.272145590834443e-06,
+      "withheld_section_HHI_kruskal_H": 13.3409,
+      "withheld_section_HHI_kruskal_p": 0.10064709767448957,
+      "withheld_currier_B_share_kruskal_H": 12.9412,
+      "withheld_currier_B_share_kruskal_p": 0.11388730638832355
+    }
+  },
+  "75B_open_stem_role_lexicon_csv": {
+    "path": "data/ms408_stem_role_lexicon.csv",
+    "n_exported_stems_ge5": 569,
+    "covered_peeled_p_tokens": 28315,
+    "total_peeled_p_tokens": 33692,
+    "token_coverage_pct": 84.04
+  }
+}
