@@ -179,7 +179,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 69):
+        for i in range(1, 73):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -231,6 +231,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig16_exp58_59_multimodal_pixels_and_pigments.svg",
             "figures/fig17_exp60_63_ink_pharma_controls_and_gate18.svg",
             "figures/fig18_exp64_68_forensics_margins_roles_and_dinov2.svg",
+            "figures/fig19_exp69_72_grayscale_roles_loso_flourish_and_mdl.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -255,6 +256,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig16_exp58_59_multimodal_pixels_and_pigments.svg",
                         "figures/fig17_exp60_63_ink_pharma_controls_and_gate18.svg",
                         "figures/fig18_exp64_68_forensics_margins_roles_and_dinov2.svg",
+                        "figures/fig19_exp69_72_grayscale_roles_loso_flourish_and_mdl.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -558,6 +560,22 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             r68["68B_dinov2_visual_twins_and_page_clustered_pharma"]["pharma_15_tiers_page_clustered_audit"]["dinov2_root_vs_leafy_lofo_auroc"],
             0.75,
         )
+
+        r69 = json.loads((ROOT / "results/exp69_dinov2_grayscale_and_roles.json").read_text(encoding="utf-8"))
+        self.assertLess(r69["69A_grayscale_hue_stripped_dinov2_mantel"]["root_gray_dinov2"]["layout_partial_cross_quire"]["perm_p_one_sided_pos"], 0.01)
+        self.assertGreater(r69["69B_role_separated_multimodal_bridging"]["root_gray_vs_R3_R4_nominals"]["perm_p_one_sided_pos"], 0.15)
+
+        r70 = json.loads((ROOT / "results/exp70_scribe_loso_and_role_anatomy.json").read_text(encoding="utf-8"))
+        self.assertGreater(r70["70A_leave_one_scribe_out_role_transfer"]["mean_loso_spearman_r"], 0.45)
+        self.assertGreater(r70["70B_zero_5slot_assumption_and_rare_stem_audit"]["unclustered_continuous_odd_to_even"]["spearman_r"], 0.70)
+
+        r71 = json.loads((ROOT / "results/exp71_margin_double_dissociation.json").read_text(encoding="utf-8"))
+        self.assertGreater(r71["71_validated_synced_pages_r_ge_040"]["doubt_axis"]["wilcoxon_p_within_folio_late_doubt_tighter"], 0.15)
+        self.assertLess(r71["71C_terminal_mg_flourish_vs_margin_resolution"]["fisher_p_mg_vs_other_L1"], 0.005)
+
+        r72 = json.loads((ROOT / "results/exp72_hmm_mdl_and_stability.json").read_text(encoding="utf-8"))
+        self.assertIn("Voynich_MS408_Real", r72["72A_state_count_competition_and_mdl"])
+        self.assertGreater(r72["72B_multiseed_hungarian_reproducibility_ms408"]["K_5"]["mean_hungarian_emission_cosine"], 0.50)
 
         prior_md = ROOT / "PRIOR_ART_AND_NOVELTY.md"
         self.assertTrue(prior_md.is_file())

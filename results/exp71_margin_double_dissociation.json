@@ -1,0 +1,84 @@
+{
+  "71_validated_synced_pages_r_ge_040": {
+    "n_mid_para_lines": 388,
+    "m_axis": {
+      "m_mean_slack_pct": 16.306,
+      "non_m_mean_slack_pct": 15.57,
+      "mw_p_m_tighter": 0.06280590653345654,
+      "tight_lt12_m_pct": 26.03,
+      "comfort_ge18_m_pct": 27.06,
+      "fisher_or_tight_vs_comfort_m": 0.949,
+      "fisher_p_tight_gt_comfort_m": 0.6321244962741646
+    },
+    "doubt_axis": {
+      "n_late_doubt_lines": 44,
+      "n_last_word_doubt_lines": 18,
+      "late_doubt_mean_slack_pct": 15.921,
+      "clean_mean_slack_pct": 15.73,
+      "mw_p_late_doubt_tighter": 0.38648734310223465,
+      "mw_p_late_doubt_two_sided": 0.7729746862044693,
+      "paired_folios_count": 10,
+      "mean_within_folio_slack_diff_pct": 0.428,
+      "wilcoxon_p_within_folio_late_doubt_tighter": 0.5,
+      "last_word_doubt_mean_slack_pct": 18.162,
+      "mw_p_last_word_doubt_tighter": 0.9152181965217558,
+      "tight_lt12_late_doubt_pct": 11.57,
+      "comfort_ge18_late_doubt_pct": 8.24,
+      "fisher_or_tight_vs_comfort_doubt": 1.458,
+      "fisher_p_tight_gt_comfort_doubt": 0.26257162082576335,
+      "last_word_doubt_end_transitions": 8.085,
+      "clean_end_transitions": 7.517,
+      "mw_p_last_word_end_crowding_gt": 0.05586374944649374
+    }
+  },
+  "71_all_26_prose_pages_unfiltered": {
+    "n_mid_para_lines": 914,
+    "m_axis": {
+      "m_mean_slack_pct": 20.582,
+      "non_m_mean_slack_pct": 20.677,
+      "mw_p_m_tighter": 0.16015796591648768,
+      "tight_lt12_m_pct": 28.26,
+      "comfort_ge18_m_pct": 28.73,
+      "fisher_or_tight_vs_comfort_m": 0.977,
+      "fisher_p_tight_gt_comfort_m": 0.5896006007374244
+    },
+    "doubt_axis": {
+      "n_late_doubt_lines": 89,
+      "n_last_word_doubt_lines": 36,
+      "late_doubt_mean_slack_pct": 20.06,
+      "clean_mean_slack_pct": 20.715,
+      "mw_p_late_doubt_tighter": 0.6943034155309019,
+      "mw_p_late_doubt_two_sided": 0.6116896264524181,
+      "paired_folios_count": 24,
+      "mean_within_folio_slack_diff_pct": 0.84,
+      "wilcoxon_p_within_folio_late_doubt_tighter": 0.7364704608917236,
+      "last_word_doubt_mean_slack_pct": 18.041,
+      "mw_p_last_word_doubt_tighter": 0.8234750853996275,
+      "tight_lt12_late_doubt_pct": 9.42,
+      "comfort_ge18_late_doubt_pct": 8.96,
+      "fisher_or_tight_vs_comfort_doubt": 1.057,
+      "fisher_p_tight_gt_comfort_doubt": 0.4701574741632212,
+      "last_word_doubt_end_transitions": 7.318,
+      "clean_end_transitions": 7.287,
+      "mw_p_last_word_end_crowding_gt": 0.4227528018528824
+    }
+  },
+  "71C_terminal_mg_flourish_vs_margin_resolution": {
+    "interior_token_doubt_pct": 2.05,
+    "L1_ending_in_m_or_g_doubt_pct": 6.49,
+    "L1_ending_in_m_or_g_hits_total": [
+      47,
+      724
+    ],
+    "L1_other_endings_doubt_pct": 3.5,
+    "L1_other_endings_hits_total": [
+      118,
+      3369
+    ],
+    "fisher_or_mg_vs_other_L1": 1.913,
+    "fisher_p_mg_vs_other_L1": 0.0005200179493812132,
+    "short_para_end_2_5w_doubt_pct": 2.62,
+    "long_mid_para_ge9w_doubt_pct": 4.36,
+    "fisher_p_short_para_end_vs_long_mid_para": 0.14424418312223786
+  }
+}

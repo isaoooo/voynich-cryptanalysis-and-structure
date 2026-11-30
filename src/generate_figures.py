@@ -2272,6 +2272,147 @@ def build_fig18_exp64_68(r64: dict, r65: dict, r66: dict, r67: dict, r68: dict) 
     return "\n".join(lines) + "\n"
 
 
+def build_fig19_exp69_72(r69: dict, r70: dict, r71: dict, r72: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 19: Grayscale & Prose-Erased DINOv2 x Stem Roles (exp69), Leave-One-Scribe-Out & K-Free Role Transfer (exp70), Physical Margin vs. -m/-g Flourish Audit (exp71), and HMM State/MDL Competition (exp72)",
+    )
+    lines.append(
+        '  <text x="28" y="26" class="title">Fig. 19 — Grayscale/Text-Erased DINOv2 × Roles (69), 5-Scribe LOSO (70), Margin Flourish (71) &amp; HMM MDL (72)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="43" class="note">Hue- &amp; prose-stripped DINOv2 dissection, cross-scribe functional role transfer, L-1 -m/-g flourish doubts, and unsupervised HMM state selection.</text>'
+    )
+
+    # Panel A (Top-Left, x in [24, 454], left bars rx+rw <= 355): exp69 Grayscale & Prose-Erased DINOv2 x Roles
+    lines.append('  <rect x="24" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="76" class="subtitle">A. Grayscale &amp; Prose-Erased DINOv2 × Roles (exp69)</text>')
+    g69 = r69["69A_grayscale_hue_stripped_dinov2_mantel"]
+    b69 = r69["69B_role_separated_multimodal_bridging"]
+    c69 = r69["69C_strict_loqo_visual_to_stem_blind_prediction"]
+
+    a_rows = [
+        ("Root Gray (Rect)", g69["root_gray_dinov2"]["layout_partial_cross_quire"], "#059669"),
+        ("Root vs R0-R2 Ops", b69["root_gray_vs_R0_R2_operators"], "#2563eb"),
+        ("Root Text-Erased", g69["root_texterased_gray_dinov2"]["layout_partial_cross_quire"], "#d97706"),
+        ("Root vs R3-R4 Nom", b69["root_gray_vs_R3_R4_nominals"], "#94a3b8"),
+    ]
+    ax0 = 152.0
+    for idx, (lbl, mrec, col) in enumerate(a_rows):
+        yc = 100 + idx * 24
+        rv = float(mrec["mantel_r"])
+        pv = float(mrec["perm_p_one_sided_pos"])
+        bw = min(max(max(rv, 0.0) * 1850.0, 4.0), 175.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.0px">r={rv:+.4f} (p={pv:.4f})</text>')
+    lines.append('  <line x1="38" y1="194" x2="440" y2="194" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="213" class="axis" style="font-size:8.2px;fill:#1e293b">• RGB↔Gray cos r={g69["rgb_vs_grayscale_cosine_matrix_r"]["root_rhizome_crop"]:.3f}; R3–R4 Nominals (@L layer) r={b69["root_gray_vs_R3_R4_nominals"]["mantel_r"]:+.4f} NS</text>'
+    )
+    lines.append(
+        '  <text x="40" y="230" class="axis" style="font-size:8.2px;fill:#1e293b">• Erasing flanking @P prose halves root r (+0.081 → +0.041), exposing prose-texture bleed.</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="247" class="val" style="font-size:8.2px;fill:#dc2626">• Blind LOQO Same-Quire Retrieval Gain: {c69["mean_self_minus_background_cos_gain"]:+.4f} (Wilcoxon p={c69["wilcoxon_p_greater"]:.3f} NS)</text>'
+    )
+
+    # Panel B (Bottom-Left, x in [24, 454], left bars rx+rw <= 355): exp70 5-Scribe LOSO & K-Free Audit
+    lines.append('  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="296" class="subtitle">B. Leave-One-Scribe-Out &amp; K-Free Role Audit (exp70)</text>')
+    s70 = r70["70A_leave_one_scribe_out_role_transfer"]["per_scribe"]
+    z70 = r70["70B_zero_5slot_assumption_and_rare_stem_audit"]
+
+    b_rows = [
+        ("Hold-Out Scribe 1", s70["Scribe_1"]["blind_spearman_r"], "#dc2626"),
+        ("Hold-Out Scribe 2", s70["Scribe_2"]["blind_spearman_r"], "#2563eb"),
+        ("Hold-Out Scribe 3", s70["Scribe_3"]["blind_spearman_r"], "#059669"),
+        ("Hold-Out Scribe 4/5", 0.5 * (s70["Scribe_4"]["blind_spearman_r"] + s70["Scribe_5"]["blind_spearman_r"]), "#7c3aed"),
+    ]
+    bx0 = 152.0
+    for idx, (lbl, rv, col) in enumerate(b_rows):
+        yc = 320 + idx * 23
+        bw = min(max(rv * 260.0, 4.0), 175.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.0px">r=+{rv:.3f} (p&lt;0.001)</text>')
+    lines.append('  <line x1="38" y1="412" x2="440" y2="412" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="432" class="val" style="font-size:8.3px;fill:#059669">• K-Free Unclustered Odd→Even Stem Pos: Spearman r=+{z70["unclustered_continuous_odd_to_even"]["spearman_r"]:.4f} (p=3.6e-43)</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="452" class="axis" style="font-size:8.3px;fill:#1e293b">• Top-50 Stems Deleted (n={z70["top50_frequent_stems_deleted_blind_even"]["n_remaining_medium_low_freq_stems"]}): Role r=+{z70["top50_frequent_stems_deleted_blind_even"]["role_spearman_r"]:.3f} (p=6.1e-22); K=3..8 all r≥+0.49</text>'
+    )
+
+    # Panel C (Top-Right, x in [466, 896]): exp71 Physical Margin Slack vs. -m/-g Flourish Doubts
+    lines.append('  <rect x="466" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="76" class="subtitle">C. Margin Slack vs. -m/-g Closing Flourish Doubts (exp71)</text>')
+    v71 = r71["71_validated_synced_pages_r_ge_040"]
+    f71 = r71["71C_terminal_mg_flourish_vs_margin_resolution"]
+
+    c_rows = [
+        ("L-1 -m/-g Doubt%", f71["L1_ending_in_m_or_g_doubt_pct"], f"{f71['L1_ending_in_m_or_g_doubt_pct']:.2f}% (OR={f71['fisher_or_mg_vs_other_L1']:.2f}x, p=5.2e-4)", "#dc2626"),
+        ("L-1 Other Doubt%", f71["L1_other_endings_doubt_pct"], f"{f71['L1_other_endings_doubt_pct']:.2f}% (Non-m/g closers)", "#d97706"),
+        ("Short Para-End L-1", f71["short_para_end_2_5w_doubt_pct"], f"{f71['short_para_end_2_5w_doubt_pct']:.2f}% (2–5w wide blank margin)", "#2563eb"),
+        ("Interior Token %", f71["interior_token_doubt_pct"], f"{f71['interior_token_doubt_pct']:.2f}% (Mid-line baseline)", "#64748b"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, pct_v, txt, col) in enumerate(c_rows):
+        yc = 100 + idx * 24
+        bw = max(pct_v * 18.0, 4.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.0px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="194" x2="882" y2="194" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="214" class="axis" style="font-size:8.3px;fill:#1e293b">• Synced Right-Margin Slack: Late [x:y] {v71["doubt_axis"]["late_doubt_mean_slack_pct"]:.2f}% vs Clean {v71["doubt_axis"]["clean_mean_slack_pct"]:.2f}% (Wilc p={v71["doubt_axis"]["wilcoxon_p_within_folio_late_doubt_tighter"]:.2f} NS)</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="233" class="axis" style="font-size:8.3px;fill:#1e293b">• End Stroke Crowding: L-1 Doubt {v71["doubt_axis"]["last_word_doubt_end_transitions"]:.2f} vs Clean {v71["doubt_axis"]["clean_end_transitions"]:.2f} trans/100px (p={v71["doubt_axis"]["mw_p_last_word_end_crowding_gt"]:.3f})</text>'
+    )
+    lines.append(
+        '  <text x="482" y="250" class="val" style="font-size:8.2px;fill:#059669">• L-1 [x:y] doubts arise from cursive -m/-g closing flourishes, not parchment edge collision.</text>'
+    )
+
+    # Panel D (Bottom-Right, x in [466, 896]): exp72 HMM State Competition & Multi-Seed Reproducibility
+    lines.append('  <rect x="466" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="296" class="subtitle">D. HMM State/MDL Competition &amp; Seed Stability (exp72)</text>')
+    ms72 = r72["72A_state_count_competition_and_mdl"]["Voynich_MS408_Real"]
+    st72 = r72["72B_multiseed_hungarian_reproducibility_ms408"]
+    b72 = ms72["baselines_blind_even"]
+    opt_k_str = f"K_{ms72['optimal_K_by_Blind_Even_CE']}"
+    opt_k_gain = ms72["hmm_state_sweep"][opt_k_str]["blind_gain_over_unigram_bpt"]
+
+    d_rows = [
+        ("Fixed 5-Slot (S5)", b72["S5_gain_over_M0_bpt"], f"{b72['S5_gain_over_M0_bpt']:+.4f} b/tok (Fwd-Rev +{b72['S5_fwd_minus_rev_bpl']:.2f}b)", "#059669"),
+        (f"Opt OOS HMM ({opt_k_str})", opt_k_gain, f"{opt_k_gain:+.4f} b/tok (Unsupervised EM)", "#2563eb"),
+        ("HMM K=5", ms72["hmm_state_sweep"]["K_5"]["blind_gain_over_unigram_bpt"], f"{ms72['hmm_state_sweep']['K_5']['blind_gain_over_unigram_bpt']:+.4f} b/tok (Fwd-Rev +{ms72['hmm_state_sweep']['K_5']['blind_fwd_minus_rev_bpl']:.2f}b)", "#7c3aed"),
+        ("Bigram Markov (M1)", b72["M1_gain_over_M0_bpt"], f"{b72['M1_gain_over_M0_bpt']:+.4f} b/tok (Direct stem chain)", "#64748b"),
+    ]
+    dx0 = 594.0
+    for idx, (lbl, gn, txt, col) in enumerate(d_rows):
+        yc = 322 + idx * 24
+        bw = min(max(max(gn + 0.02, 0.002) * 1400.0, 4.0), 145.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.0px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="414" x2="882" y2="414" stroke="#cbd5e1" stroke-width="1"/>')
+    k5s = st72["K_5"]
+    lines.append(
+        f'  <text x="482" y="434" class="val" style="font-size:8.3px;fill:#1d4ed8">• 5-Seed Hungarian Stability (K=5): Emission cos={k5s["mean_hungarian_emission_cosine"]:.3f}, Viterbi Rank r=+{k5s["mean_blind_viterbi_rank_spearman_r"]:.3f}</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="454" class="axis" style="font-size:8.3px;fill:#1e293b">• MDL Optimal K*={ms72["optimal_K_by_MDL_BIC"]}; Fwd-Rev = +{k5s["blind_fwd_minus_rev_bpl_mean"]:.3f} ± {k5s["blind_fwd_minus_rev_bpl_sd"]:.3f} b/line across random EM seeds.</text>'
+    )
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Functional stem roles transfer across all 5 scribes (LOSO) and without K=5; prose-texture bleed explains half of DINOv2 root r.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -2329,6 +2470,10 @@ def generate_figures() -> list[Path]:
     r66 = json.loads((RESULTS_DIR / "exp66_tiebreaker_and_latent_hmm.json").read_text(encoding="utf-8"))
     r67 = json.loads((RESULTS_DIR / "exp67_functional_root_roles.json").read_text(encoding="utf-8"))
     r68 = json.loads((RESULTS_DIR / "exp68_dinov2_multimodal_audit.json").read_text(encoding="utf-8"))
+    r69 = json.loads((RESULTS_DIR / "exp69_dinov2_grayscale_and_roles.json").read_text(encoding="utf-8"))
+    r70 = json.loads((RESULTS_DIR / "exp70_scribe_loso_and_role_anatomy.json").read_text(encoding="utf-8"))
+    r71 = json.loads((RESULTS_DIR / "exp71_margin_double_dissociation.json").read_text(encoding="utf-8"))
+    r72 = json.loads((RESULTS_DIR / "exp72_hmm_mdl_and_stability.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -2349,6 +2494,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig16_exp58_59_multimodal_pixels_and_pigments.svg", build_fig16_exp58_59(r58, r59)),
         (FIGURES_DIR / "fig17_exp60_63_ink_pharma_controls_and_gate18.svg", build_fig17_exp60_63(r60, r61, r62, r63)),
         (FIGURES_DIR / "fig18_exp64_68_forensics_margins_roles_and_dinov2.svg", build_fig18_exp64_68(r64, r65, r66, r67, r68)),
+        (FIGURES_DIR / "fig19_exp69_72_grayscale_roles_loso_flourish_and_mdl.svg", build_fig19_exp69_72(r69, r70, r71, r72)),
     ]
     written = []
     for path, content in outputs:

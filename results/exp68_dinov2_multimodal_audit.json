@@ -5,6 +5,8 @@
     "herbal_canopy_112": 0.998114,
     "herbal_foliage_112": 0.998745,
     "herbal_root_112": 0.998584,
+    "herbal_foliage_gray_112": 0.99851,
+    "herbal_root_gray_112": 0.998628,
     "pharma_tiers_15": 1.0
   },
   "68A_dinov2_herbal_whole_and_part_crop_mantel": {

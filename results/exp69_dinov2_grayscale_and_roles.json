@@ -1,0 +1,136 @@
+{
+  "69A_grayscale_hue_stripped_dinov2_mantel": {
+    "rgb_vs_grayscale_cosine_matrix_r": {
+      "root_rhizome_crop": 0.9063,
+      "foliage_leaf_crop": 0.9223
+    },
+    "root_gray_dinov2": {
+      "naive": {
+        "n_pairs": 6216,
+        "mantel_r": 0.08162,
+        "null_mean_r": -8e-05,
+        "z_score": 7.17,
+        "perm_p_one_sided_pos": 0.0004
+      },
+      "cross_quire_same_ds": {
+        "n_pairs": 3380,
+        "mantel_r": 0.08139,
+        "null_mean_r": 0.03191,
+        "z_score": 3.73,
+        "perm_p_one_sided_pos": 0.0004
+      },
+      "layout_partial_cross_quire": {
+        "n_pairs": 3380,
+        "mantel_r": 0.08071,
+        "null_mean_r": 0.03244,
+        "z_score": 3.64,
+        "perm_p_one_sided_pos": 0.0004
+      }
+    },
+    "foliage_gray_dinov2": {
+      "naive": {
+        "n_pairs": 6216,
+        "mantel_r": 0.11038,
+        "null_mean_r": -0.00054,
+        "z_score": 9.64,
+        "perm_p_one_sided_pos": 0.0004
+      },
+      "cross_quire_same_ds": {
+        "n_pairs": 3380,
+        "mantel_r": 0.06318,
+        "null_mean_r": 0.02583,
+        "z_score": 2.56,
+        "perm_p_one_sided_pos": 0.006
+      },
+      "layout_partial_cross_quire": {
+        "n_pairs": 3380,
+        "mantel_r": 0.06177,
+        "null_mean_r": 0.02675,
+        "z_score": 2.33,
+        "perm_p_one_sided_pos": 0.0104
+      }
+    },
+    "root_texterased_gray_dinov2": {
+      "cross_quire_same_ds": {
+        "n_pairs": 3380,
+        "mantel_r": 0.04182,
+        "null_mean_r": 0.01424,
+        "z_score": 2.07,
+        "perm_p_one_sided_pos": 0.01879
+      },
+      "layout_partial_cross_quire": {
+        "n_pairs": 3380,
+        "mantel_r": 0.04098,
+        "null_mean_r": 0.01423,
+        "z_score": 2.01,
+        "perm_p_one_sided_pos": 0.02519
+      }
+    },
+    "foliage_texterased_gray_dinov2": {
+      "cross_quire_same_ds": {
+        "n_pairs": 3380,
+        "mantel_r": 0.04259,
+        "null_mean_r": 0.01525,
+        "z_score": 2.01,
+        "perm_p_one_sided_pos": 0.01959
+      },
+      "layout_partial_cross_quire": {
+        "n_pairs": 3380,
+        "mantel_r": 0.04155,
+        "null_mean_r": 0.01499,
+        "z_score": 1.95,
+        "perm_p_one_sided_pos": 0.02999
+      }
+    }
+  },
+  "69B_role_separated_multimodal_bridging": {
+    "root_rgb_vs_R0_R2_operators": {
+      "n_pairs": 3380,
+      "mantel_r": 0.072,
+      "null_mean_r": 0.02831,
+      "z_score": 3.07,
+      "perm_p_one_sided_pos": 0.0032
+    },
+    "root_rgb_vs_R3_R4_nominals": {
+      "n_pairs": 3380,
+      "mantel_r": -0.01397,
+      "null_mean_r": -0.00586,
+      "z_score": -0.53,
+      "perm_p_one_sided_pos": 0.69812
+    },
+    "root_gray_vs_R0_R2_operators": {
+      "n_pairs": 3380,
+      "mantel_r": 0.07951,
+      "null_mean_r": 0.02636,
+      "z_score": 3.87,
+      "perm_p_one_sided_pos": 0.0004
+    },
+    "root_gray_vs_R3_R4_nominals": {
+      "n_pairs": 3380,
+      "mantel_r": -0.01949,
+      "null_mean_r": -0.00446,
+      "z_score": -1.03,
+      "perm_p_one_sided_pos": 0.85606
+    },
+    "foliage_gray_vs_R0_R2_operators": {
+      "n_pairs": 3380,
+      "mantel_r": 0.06301,
+      "null_mean_r": 0.02161,
+      "z_score": 2.69,
+      "perm_p_one_sided_pos": 0.004
+    },
+    "foliage_gray_vs_R3_R4_nominals": {
+      "n_pairs": 3380,
+      "mantel_r": -0.01524,
+      "null_mean_r": -0.00096,
+      "z_score": -0.81,
+      "perm_p_one_sided_pos": 0.78928
+    }
+  },
+  "69C_strict_loqo_visual_to_stem_blind_prediction": {
+    "n_evaluated_herbal_folios": 105,
+    "mean_self_minus_background_cos_gain": 0.00382,
+    "positive_margin_folio_pct": 58.1,
+    "wilcoxon_p_greater": 0.1604501532689333
+  }
+}

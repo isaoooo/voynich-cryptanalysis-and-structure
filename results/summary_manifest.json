@@ -1,5 +1,5 @@
 {
-  "version": "4.0.0",
+  "version": "4.1.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -126,6 +126,14 @@
     "exp67_four_transcriber_folio_role_r": 0.7622,
     "exp68_dinov2_root_crop_partial_mantel_p": 0.0016,
     "exp68_dinov2_pharma_root_lofo_auroc": 0.86,
-    "audit_positive_claims_surviving_bh_fdr_005": 77
+    "exp69_grayscale_root_partial_mantel_p": 0.0004,
+    "exp69_root_vs_R3_R4_nominals_mantel_p": 0.85606,
+    "exp70_mean_loso_scribe_role_r": 0.5281,
+    "exp70_kfree_continuous_odd_even_r": 0.7564,
+    "exp71_late_doubt_margin_slack_wilcoxon_p": 0.5,
+    "exp71_terminal_mg_flourish_doubt_fisher_p": 0.0005200179493812132,
+    "exp72_ms408_mdl_optimal_K": 6,
+    "exp72_ms408_k5_hungarian_emission_cos": 0.7986,
+    "audit_positive_claims_surviving_bh_fdr_005": 85
   }
 }

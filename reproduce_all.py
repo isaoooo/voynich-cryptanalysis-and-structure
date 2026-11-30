@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v4.0.0)
-Executes all sixty-eight verification experiments + FDR/SHA-256 audit + 17/18-gate `BENCHMARK.md` from scratch
+Master Reproducibility Runner (v4.1.0)
+Executes all seventy-two verification experiments + FDR/SHA-256 audit + 17/18-gate `BENCHMARK.md` from scratch
 using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~18–25 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~3–5 min): runs core + exp42–exp68, FDR audit & figures from scratch
+    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~19–26 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~3–5 min): runs core + exp42–exp72, FDR audit & figures from scratch
 """
 import argparse
 import json
@@ -84,6 +84,10 @@ from exp65_line_by_line_margin_slack_and_truncation import run_exp65
 from exp66_breaking_18gate_tie_and_latent_bottleneck import run_exp66
 from exp67_functional_root_roles_and_transcriber_stability import run_exp67
 from exp68_dinov2_foundation_and_part_crops_audit import run_exp68
+from exp69_dinov2_grayscale_and_role_bridging import run_exp69
+from exp70_cross_scribe_loso_and_open_closed_roles import run_exp70
+from exp71_margin_double_dissociation_m_vs_doubt import run_exp71
+from exp72_hmm_state_competition_and_mdl_elbow import run_exp72
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -109,7 +113,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v4.0.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v4.1.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -177,6 +181,10 @@ def main():
     r66 = _cached("exp66_tiebreaker_and_latent_hmm.json") if args.ci_fast else run_exp66()
     r67 = run_exp67()
     r68 = run_exp68()
+    r69 = run_exp69()
+    r70 = run_exp70()
+    r71 = run_exp71()
+    r72 = _cached("exp72_hmm_mdl_and_stability.json") if args.ci_fast else run_exp72()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -191,8 +199,8 @@ def main():
     sync_benchmark_v31()
 
     manifest = {
-        "version": "4.0.0",
-        "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch"),
+        "version": "4.1.0",
+        "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
             "exp1_greshko_pliny_cov_pct": r1["PosCtrl_GreshkoOfficial_Pliny_Latin"]["lex5_cov_pct"],
@@ -318,6 +326,14 @@ def main():
             "exp67_four_transcriber_folio_role_r": r67["67B_four_transcriber_multi_alphabet_role_stability"]["mean_pairwise_folio_role_pearson_r"],
             "exp68_dinov2_root_crop_partial_mantel_p": r68["68A_dinov2_herbal_whole_and_part_crop_mantel"]["views"]["root_rhizome_crop"]["regime2_partial_controlling_textlen_and_illust_area"]["perm_p_one_sided_pos"],
             "exp68_dinov2_pharma_root_lofo_auroc": r68["68B_dinov2_visual_twins_and_page_clustered_pharma"]["pharma_15_tiers_page_clustered_audit"]["dinov2_root_vs_leafy_lofo_auroc"],
+            "exp69_grayscale_root_partial_mantel_p": r69["69A_grayscale_hue_stripped_dinov2_mantel"]["root_gray_dinov2"]["layout_partial_cross_quire"]["perm_p_one_sided_pos"],
+            "exp69_root_vs_R3_R4_nominals_mantel_p": r69["69B_role_separated_multimodal_bridging"]["root_gray_vs_R3_R4_nominals"]["perm_p_one_sided_pos"],
+            "exp70_mean_loso_scribe_role_r": r70["70A_leave_one_scribe_out_role_transfer"]["mean_loso_spearman_r"],
+            "exp70_kfree_continuous_odd_even_r": r70["70B_zero_5slot_assumption_and_rare_stem_audit"]["unclustered_continuous_odd_to_even"]["spearman_r"],
+            "exp71_late_doubt_margin_slack_wilcoxon_p": r71["71_validated_synced_pages_r_ge_040"]["doubt_axis"]["wilcoxon_p_within_folio_late_doubt_tighter"],
+            "exp71_terminal_mg_flourish_doubt_fisher_p": r71["71C_terminal_mg_flourish_vs_margin_resolution"]["fisher_p_mg_vs_other_L1"],
+            "exp72_ms408_mdl_optimal_K": r72["72A_state_count_competition_and_mdl"]["Voynich_MS408_Real"]["optimal_K_by_MDL_BIC"],
+            "exp72_ms408_k5_hungarian_emission_cos": r72["72B_multiseed_hungarian_reproducibility_ms408"]["K_5"]["mean_hungarian_emission_cosine"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

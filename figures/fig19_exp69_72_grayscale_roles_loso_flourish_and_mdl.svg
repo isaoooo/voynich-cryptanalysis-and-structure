@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 19: Grayscale &amp; Prose-Erased DINOv2 x Stem Roles (exp69), Leave-One-Scribe-Out &amp; K-Free Role Transfer (exp70), Physical Margin vs. -m/-g Flourish Audit (exp71), and HMM State/MDL Competition (exp72)">
+  <title>Figure 19: Grayscale &amp; Prose-Erased DINOv2 x Stem Roles (exp69), Leave-One-Scribe-Out &amp; K-Free Role Transfer (exp70), Physical Margin vs. -m/-g Flourish Audit (exp71), and HMM State/MDL Competition (exp72)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="26" class="title">Fig. 19 — Grayscale/Text-Erased DINOv2 × Roles (69), 5-Scribe LOSO (70), Margin Flourish (71) &amp; HMM MDL (72)</text>
+  <text x="28" y="43" class="note">Hue- &amp; prose-stripped DINOv2 dissection, cross-scribe functional role transfer, L-1 -m/-g flourish doubts, and unsupervised HMM state selection.</text>
+  <rect x="24" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="76" class="subtitle">A. Grayscale &amp; Prose-Erased DINOv2 × Roles (exp69)</text>
+  <text x="144.0" y="104" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Root Gray (Rect)</text>
+  <rect x="152.0" y="94" width="149.3" height="10" rx="2" fill="#059669"/>
+  <text x="306.3" y="104" class="val" style="font-size:8.0px">r=+0.0807 (p=0.0004)</text>
+  <text x="144.0" y="128" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Root vs R0-R2 Ops</text>
+  <rect x="152.0" y="118" width="147.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="304.1" y="128" class="val" style="font-size:8.0px">r=+0.0795 (p=0.0004)</text>
+  <text x="144.0" y="152" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Root Text-Erased</text>
+  <rect x="152.0" y="142" width="75.8" height="10" rx="2" fill="#d97706"/>
+  <text x="232.8" y="152" class="val" style="font-size:8.0px">r=+0.0410 (p=0.0252)</text>
+  <text x="144.0" y="176" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Root vs R3-R4 Nom</text>
+  <rect x="152.0" y="166" width="4.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="161.0" y="176" class="val" style="font-size:8.0px">r=-0.0195 (p=0.8561)</text>
+  <line x1="38" y1="194" x2="440" y2="194" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="213" class="axis" style="font-size:8.2px;fill:#1e293b">• RGB↔Gray cos r=0.906; R3–R4 Nominals (@L layer) r=-0.0195 NS</text>
+  <text x="40" y="230" class="axis" style="font-size:8.2px;fill:#1e293b">• Erasing flanking @P prose halves root r (+0.081 → +0.041), exposing prose-texture bleed.</text>
+  <text x="40" y="247" class="val" style="font-size:8.2px;fill:#dc2626">• Blind LOQO Same-Quire Retrieval Gain: +0.0038 (Wilcoxon p=0.160 NS)</text>
+  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="296" class="subtitle">B. Leave-One-Scribe-Out &amp; K-Free Role Audit (exp70)</text>
+  <text x="144.0" y="324" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Hold-Out Scribe 1</text>
+  <rect x="152.0" y="314" width="138.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="295.4" y="324" class="val" style="font-size:8.0px">r=+0.532 (p&lt;0.001)</text>
+  <text x="144.0" y="347" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Hold-Out Scribe 2</text>
+  <rect x="152.0" y="337" width="145.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="302.6" y="347" class="val" style="font-size:8.0px">r=+0.560 (p&lt;0.001)</text>
+  <text x="144.0" y="370" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Hold-Out Scribe 3</text>
+  <rect x="152.0" y="360" width="138.6" height="10" rx="2" fill="#059669"/>
+  <text x="295.6" y="370" class="val" style="font-size:8.0px">r=+0.533 (p&lt;0.001)</text>
+  <text x="144.0" y="393" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Hold-Out Scribe 4/5</text>
+  <rect x="152.0" y="383" width="132.0" height="10" rx="2" fill="#7c3aed"/>
+  <text x="289.0" y="393" class="val" style="font-size:8.0px">r=+0.508 (p&lt;0.001)</text>
+  <line x1="38" y1="412" x2="440" y2="412" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="432" class="val" style="font-size:8.3px;fill:#059669">• K-Free Unclustered Odd→Even Stem Pos: Spearman r=+0.7564 (p=3.6e-43)</text>
+  <text x="40" y="452" class="axis" style="font-size:8.3px;fill:#1e293b">• Top-50 Stems Deleted (n=176): Role r=+0.643 (p=6.1e-22); K=3..8 all r≥+0.49</text>
+  <rect x="466" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="76" class="subtitle">C. Margin Slack vs. -m/-g Closing Flourish Doubts (exp71)</text>
+  <text x="586.0" y="104" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">L-1 -m/-g Doubt%</text>
+  <rect x="594.0" y="94" width="116.8" height="10" rx="2" fill="#dc2626"/>
+  <text x="715.8" y="104" class="val" style="font-size:8.0px">6.49% (OR=1.91x, p=5.2e-4)</text>
+  <text x="586.0" y="128" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">L-1 Other Doubt%</text>
+  <rect x="594.0" y="118" width="63.0" height="10" rx="2" fill="#d97706"/>
+  <text x="662.0" y="128" class="val" style="font-size:8.0px">3.50% (Non-m/g closers)</text>
+  <text x="586.0" y="152" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Short Para-End L-1</text>
+  <rect x="594.0" y="142" width="47.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="646.2" y="152" class="val" style="font-size:8.0px">2.62% (2–5w wide blank margin)</text>
+  <text x="586.0" y="176" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Interior Token %</text>
+  <rect x="594.0" y="166" width="36.9" height="10" rx="2" fill="#64748b"/>
+  <text x="635.9" y="176" class="val" style="font-size:8.0px">2.05% (Mid-line baseline)</text>
+  <line x1="480" y1="194" x2="882" y2="194" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="214" class="axis" style="font-size:8.3px;fill:#1e293b">• Synced Right-Margin Slack: Late [x:y] 15.92% vs Clean 15.73% (Wilc p=0.50 NS)</text>
+  <text x="482" y="233" class="axis" style="font-size:8.3px;fill:#1e293b">• End Stroke Crowding: L-1 Doubt 8.09 vs Clean 7.52 trans/100px (p=0.056)</text>
+  <text x="482" y="250" class="val" style="font-size:8.2px;fill:#059669">• L-1 [x:y] doubts arise from cursive -m/-g closing flourishes, not parchment edge collision.</text>
+  <rect x="466" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="296" class="subtitle">D. HMM State/MDL Competition &amp; Seed Stability (exp72)</text>
+  <text x="586.0" y="326" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Fixed 5-Slot (S5)</text>
+  <rect x="594.0" y="316" width="80.2" height="10" rx="2" fill="#059669"/>
+  <text x="679.2" y="326" class="val" style="font-size:8.0px">+0.0373 b/tok (Fwd-Rev +1.00b)</text>
+  <text x="586.0" y="350" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Opt OOS HMM (K_10)</text>
+  <rect x="594.0" y="340" width="83.7" height="10" rx="2" fill="#2563eb"/>
+  <text x="682.7" y="350" class="val" style="font-size:8.0px">+0.0398 b/tok (Unsupervised EM)</text>
+  <text x="586.0" y="374" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">HMM K=5</text>
+  <rect x="594.0" y="364" width="66.4" height="10" rx="2" fill="#7c3aed"/>
+  <text x="665.4" y="374" class="val" style="font-size:8.0px">+0.0274 b/tok (Fwd-Rev +0.22b)</text>
+  <text x="586.0" y="398" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Bigram Markov (M1)</text>
+  <rect x="594.0" y="388" width="95.9" height="10" rx="2" fill="#64748b"/>
+  <text x="694.9" y="398" class="val" style="font-size:8.0px">+0.0485 b/tok (Direct stem chain)</text>
+  <line x1="480" y1="414" x2="882" y2="414" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="434" class="val" style="font-size:8.3px;fill:#1d4ed8">• 5-Seed Hungarian Stability (K=5): Emission cos=0.799, Viterbi Rank r=+0.072</text>
+  <text x="482" y="454" class="axis" style="font-size:8.3px;fill:#1e293b">• MDL Optimal K*=6; Fwd-Rev = +0.298 ± 0.142 b/line across random EM seeds.</text>
+  <text x="28" y="502" class="note">Takeaway: Functional stem roles transfer across all 5 scribes (LOSO) and without K=5; prose-texture bleed explains half of DINOv2 root r.</text>
+</svg>

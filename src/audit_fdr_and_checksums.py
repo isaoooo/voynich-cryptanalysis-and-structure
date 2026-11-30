@@ -106,6 +106,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r66 = load("exp66_tiebreaker_and_latent_hmm.json")
     r67 = load("exp67_functional_root_roles.json")
     r68 = load("exp68_dinov2_multimodal_audit.json")
+    r69 = load("exp69_dinov2_grayscale_and_roles.json")
+    r70 = load("exp70_scribe_loso_and_role_anatomy.json")
+    r71 = load("exp71_margin_double_dissociation.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -222,6 +225,17 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp68A_dinov2_foliage_crop_layout_partial_cross_quire_mantel_perm", "positive_claim", float(r68["68A_dinov2_herbal_whole_and_part_crop_mantel"]["views"]["foliage_leaf_crop"]["regime2_partial_controlling_textlen_and_illust_area"]["perm_p_one_sided_pos"])),
         ("exp68B_dinov2_canopy_twins_rare_stem_jaccard_perm", "positive_claim", float(r68["68B_dinov2_visual_twins_and_page_clustered_pharma"]["herbal_top20_same_ds_nonconjoint_twins"]["canopy_blossom_crop"]["perm_p_one_sided_pos"])),
         ("exp68B_pharma_page_clustered_dinov2_vs_lf_label_perm", "null_result", float(r68["68B_dinov2_visual_twins_and_page_clustered_pharma"]["pharma_15_tiers_page_clustered_audit"]["page_clustered_exact_5fact_perm_p"])),
+        ("exp69A_grayscale_root_layout_partial_cross_quire_mantel_perm", "positive_claim", float(r69["69A_grayscale_hue_stripped_dinov2_mantel"]["root_gray_dinov2"]["layout_partial_cross_quire"]["perm_p_one_sided_pos"])),
+        ("exp69A_texterased_gray_foliage_layout_partial_mantel_perm", "positive_claim", float(r69["69A_grayscale_hue_stripped_dinov2_mantel"]["foliage_texterased_gray_dinov2"]["layout_partial_cross_quire"]["perm_p_one_sided_pos"])),
+        ("exp69B_grayscale_root_vs_R3_R4_nominals_mantel_perm", "null_result", float(r69["69B_role_separated_multimodal_bridging"]["root_gray_vs_R3_R4_nominals"]["perm_p_one_sided_pos"])),
+        ("exp69C_strict_loqo_within_quire_visual_stem_retrieval_wilcoxon", "null_result", float(r69["69C_strict_loqo_visual_to_stem_blind_prediction"]["wilcoxon_p_greater"])),
+        ("exp70A_loso_unseen_scribe1_role_transfer_perm", "positive_claim", float(r70["70A_leave_one_scribe_out_role_transfer"]["per_scribe"]["Scribe_1"]["perm_p_3000x"])),
+        ("exp70A_loso_unseen_scribe2_role_transfer_perm", "positive_claim", float(r70["70A_leave_one_scribe_out_role_transfer"]["per_scribe"]["Scribe_2"]["perm_p_3000x"])),
+        ("exp70A_loso_unseen_scribe5_role_transfer_perm", "positive_claim", float(r70["70A_leave_one_scribe_out_role_transfer"]["per_scribe"]["Scribe_5"]["perm_p_3000x"])),
+        ("exp70B_unclustered_kfree_odd_to_even_stem_pos_spearman", "positive_claim", float(r70["70B_zero_5slot_assumption_and_rare_stem_audit"]["unclustered_continuous_odd_to_even"]["spearman_p"])),
+        ("exp70B_top50_deleted_blind_even_role_pos_spearman", "positive_claim", float(r70["70B_zero_5slot_assumption_and_rare_stem_audit"]["top50_frequent_stems_deleted_blind_even"]["role_spearman_p"])),
+        ("exp71B_late_paleo_doubt_vs_physical_margin_slack_wilcoxon", "null_result", float(r71["71_validated_synced_pages_r_ge_040"]["doubt_axis"]["wilcoxon_p_within_folio_late_doubt_tighter"])),
+        ("exp71C_terminal_mg_flourish_L1_paleo_doubt_enrichment_fisher", "positive_claim", float(r71["71C_terminal_mg_flourish_vs_margin_resolution"]["fisher_p_mg_vs_other_L1"])),
     ]
 
     raw_ps = [t[2] for t in tests]

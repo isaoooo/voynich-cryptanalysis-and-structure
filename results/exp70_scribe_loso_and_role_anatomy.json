@@ -1,0 +1,141 @@
+{
+  "70A_leave_one_scribe_out_role_transfer": {
+    "mean_loso_spearman_r": 0.5281,
+    "per_scribe": {
+      "Scribe_1": {
+        "n_heldout_lines": 1470,
+        "n_evaluated_stems": 192,
+        "blind_spearman_r": 0.5325,
+        "analytic_p": 1.885545196236321e-15,
+        "perm_p_3000x": 0.00033,
+        "forward_nondecreasing_pct": 78.38
+      },
+      "Scribe_2": {
+        "n_heldout_lines": 1214,
+        "n_evaluated_stems": 230,
+        "blind_spearman_r": 0.5599,
+        "analytic_p": 2.2176722630128465e-20,
+        "perm_p_3000x": 0.00033,
+        "forward_nondecreasing_pct": 80.47
+      },
+      "Scribe_3": {
+        "n_heldout_lines": 1185,
+        "n_evaluated_stems": 237,
+        "blind_spearman_r": 0.533,
+        "analytic_p": 8.487622440077505e-19,
+        "perm_p_3000x": 0.00033,
+        "forward_nondecreasing_pct": 81.7
+      },
+      "Scribe_4": {
+        "n_heldout_lines": 84,
+        "n_evaluated_stems": 37,
+        "blind_spearman_r": 0.521,
+        "analytic_p": 0.0009454374365696177,
+        "perm_p_3000x": 0.00033,
+        "forward_nondecreasing_pct": 78.67
+      },
+      "Scribe_5": {
+        "n_heldout_lines": 94,
+        "n_evaluated_stems": 63,
+        "blind_spearman_r": 0.4941,
+        "analytic_p": 3.859167697137903e-05,
+        "perm_p_3000x": 0.00067,
+        "forward_nondecreasing_pct": 84.16
+      }
+    }
+  },
+  "70B_zero_5slot_assumption_and_rare_stem_audit": {
+    "unclustered_continuous_odd_to_even": {
+      "n_evaluated_stems": 226,
+      "spearman_r": 0.7564,
+      "spearman_p": 3.5825035303576324e-43,
+      "pearson_r": 0.7974
+    },
+    "top50_frequent_stems_deleted_blind_even": {
+      "n_remaining_medium_low_freq_stems": 176,
+      "role_spearman_r": 0.6433,
+      "role_spearman_p": 6.11712740863363e-22,
+      "continuous_spearman_r": 0.7492,
+      "continuous_spearman_p": 5.979270500924436e-33
+    },
+    "cluster_count_sweep_K3_to_K8": {
+      "K_3": {
+        "blind_spearman_r": 0.4894,
+        "analytic_p": 5.1328212544836955e-15
+      },
+      "K_4": {
+        "blind_spearman_r": 0.6273,
+        "analytic_p": 4.0366661031485404e-26
+      },
+      "K_5": {
+        "blind_spearman_r": 0.6521,
+        "analytic_p": 9.466158435978098e-29
+      },
+      "K_6": {
+        "blind_spearman_r": 0.5924,
+        "analytic_p": 8.475433503565727e-23
+      },
+      "K_7": {
+        "blind_spearman_r": 0.5999,
+        "analytic_p": 1.7801854200937917e-23
+      },
+      "K_8": {
+        "blind_spearman_r": 0.6195,
+        "analytic_p": 2.39089027489115e-25
+      }
+    }
+  },
+  "70C_role_lexical_anatomy": {
+    "roles": {
+      "Role_0_Header_Opener": {
+        "n_unique_stems": 174,
+        "n_tokens": 8651,
+        "mean_tokens_per_stem": 49.72,
+        "type_token_ratio": 0.0201,
+        "currier_ab_shared_stem_pct": 86.21,
+        "mean_section_specificity_index": 0.3172
+      },
+      "Role_1_Early_Nominal": {
+        "n_unique_stems": 38,
+        "n_tokens": 506,
+        "mean_tokens_per_stem": 13.32,
+        "type_token_ratio": 0.0751,
+        "currier_ab_shared_stem_pct": 65.79,
+        "mean_section_specificity_index": 0.3176
+      },
+      "Role_2_Medial_Core": {
+        "n_unique_stems": 220,
+        "n_tokens": 17328,
+        "mean_tokens_per_stem": 78.76,
+        "type_token_ratio": 0.0127,
+        "currier_ab_shared_stem_pct": 81.36,
+        "mean_section_specificity_index": 0.2581
+      },
+      "Role_3_Late_Operator": {
+        "n_unique_stems": 19,
+        "n_tokens": 294,
+        "mean_tokens_per_stem": 15.47,
+        "type_token_ratio": 0.0646,
+        "currier_ab_shared_stem_pct": 78.95,
+        "mean_section_specificity_index": 0.3692
+      },
+      "Role_4_Line_Closer": {
+        "n_unique_stems": 58,
+        "n_tokens": 1236,
+        "mean_tokens_per_stem": 21.31,
+        "type_token_ratio": 0.0469,
+        "currier_ab_shared_stem_pct": 86.21,
+        "mean_section_specificity_index": 0.2821
+      }
+    },
+    "early_R0_R1_vs_late_R3_R4_comparison": {
+      "early_mean_section_specificity": 0.3172,
+      "late_mean_section_specificity": 0.3036,
+      "mannwhitney_p_two_sided": 0.23791372614163953,
+      "early_ab_shared_pct": 82.55,
+      "late_ab_shared_pct": 84.42,
+      "fisher_or_ab_shared": 0.873,
+      "fisher_p_two_sided": 0.8594372670928012
+    }
+  }
+}

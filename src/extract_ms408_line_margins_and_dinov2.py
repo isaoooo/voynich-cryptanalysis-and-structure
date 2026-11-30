@@ -187,6 +187,9 @@ def _extract_prose_page_line_geometry(rgb: np.ndarray, p_lns: list, raw_comma_ma
             "is_para_start": bool(ln_obj.is_para_start_line),
             "is_para_end": bool(ln_obj.is_para_end_line),
             "has_late_narrow_comma": bool(raw_comma_map.get(loc_key, False)),
+            "has_any_doubt": bool(any(t.uncertain or ("?" in t.word) for t in ln_obj.tokens)),
+            "has_late_doubt": bool(any(t.uncertain or ("?" in t.word) for t in ln_obj.tokens[len(ln_obj.tokens) // 2:])),
+            "last_word_doubt": bool(ln_obj.tokens[-1].uncertain or ("?" in ln_obj.tokens[-1].word)),
             "scan_line_width_pct": round(wid_pct, 3),
             "right_margin_slack_pct": round(slack_pct, 3),
             "mid_transitions_per_100px": round(tr_mid, 3),
@@ -203,8 +206,8 @@ def _extract_prose_page_line_geometry(rgb: np.ndarray, p_lns: list, raw_comma_ma
 
 
 def _crop_illustration_zones_for_dinov2(rgb: np.ndarray) -> dict[str, "Image.Image"]:
-    """Crops parchment-trimmed whole leaf + 3 botanical vertical zones (`canopy, foliage, root`)."""
-    from PIL import Image
+    """Crops parchment-trimmed whole leaf + 3 botanical vertical zones (`canopy, foliage, root`) + text-erased masks."""
+    from PIL import Image, ImageFilter
 
     pil_im = Image.fromarray(rgb).resize((512, 680), resample=Image.Resampling.BILINEAR)
     arr = np.asarray(pil_im, dtype=np.float64)
@@ -218,7 +221,6 @@ def _crop_illustration_zones_for_dinov2(rgb: np.ndarray) -> dict[str, "Image.Ima
     leaf = pil_im.crop((x0, y0, x1, y1))
     W, H = leaf.size
 
-    # Locate active botanical bounding box so part crops center on the actual plant!
     crop_np = arr[y0:y1, x0:x1]
     R, G, B = crop_np[:, :, 0], crop_np[:, :, 1], crop_np[:, :, 2]
     bg_R, bg_G, bg_B = float(np.median(R)), float(np.median(G)), float(np.median(B))
@@ -228,6 +230,14 @@ def _crop_illustration_zones_for_dinov2(rgb: np.ndarray) -> dict[str, "Image.Ima
     is_green = ((dG - dR) > 9.5) & ((dG - dB) > 7.5) & (R < bg_R - 16.0)
     is_dark = (R < bg_R - 34.0) & (G < bg_G - 34.0) & (B < bg_B - 34.0) & (~is_blue) & (~is_red) & (~is_green)
     paint = is_blue | is_red | is_green | _box_erode_dilate_open_5x5(is_dark)
+
+    # Text-erased botanical leaf: dilate botanical mask by 7px (15x15 window) to retain plant outlines while replacing flanking prose text with median parchment
+    dil = np.asarray(Image.fromarray((paint * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(15))) > 0
+    clean_np = crop_np.copy()
+    clean_np[~dil, 0] = bg_R
+    clean_np[~dil, 1] = bg_G
+    clean_np[~dil, 2] = bg_B
+    clean_gray_leaf = Image.fromarray(clean_np.astype(np.uint8)).convert("L").convert("RGB")
 
     py, px = np.where(paint)
     if len(py) >= 60:
@@ -248,6 +258,8 @@ def _crop_illustration_zones_for_dinov2(rgb: np.ndarray) -> dict[str, "Image.Ima
         "canopy": leaf.crop((bx0, by0, bx1, by0 + int(0.38 * bh))),
         "foliage": leaf.crop((bx0, by0 + int(0.30 * bh), bx1, by0 + int(0.70 * bh))),
         "root": leaf.crop((bx0, by0 + int(0.64 * bh), bx1, by1)),
+        "foliage_texterased_gray": clean_gray_leaf.crop((bx0, by0 + int(0.30 * bh), bx1, by0 + int(0.70 * bh))),
+        "root_texterased_gray": clean_gray_leaf.crop((bx0, by0 + int(0.64 * bh), bx1, by1)),
     }
 
 
@@ -335,7 +347,7 @@ def extract_all(pdf_path: Path, out_json: Path) -> dict:
     herbal_fols = [r["folio"] for r in table if r["group"] == "Herbal_SinglePlant"]
 
     whole_imgs = []
-    herbal_crops = {"canopy": [], "foliage": [], "root": []}
+    herbal_crops = {"canopy": [], "foliage": [], "root": [], "foliage_te": [], "root_te": []}
     pharma_tier_meta = []
     pharma_tier_imgs = []
 
@@ -349,6 +361,8 @@ def extract_all(pdf_path: Path, out_json: Path) -> dict:
             herbal_crops["canopy"].append(zones["canopy"])
             herbal_crops["foliage"].append(zones["foliage"])
             herbal_crops["root"].append(zones["root"])
+            herbal_crops["foliage_te"].append(zones["foliage_texterased_gray"])
+            herbal_crops["root_te"].append(zones["root_texterased_gray"])
         if fol in PHARMA_SINGLE_LEAF_TIER_BANDS:
             leaf = zones["whole"]
             lw, lh = leaf.size
@@ -360,12 +374,20 @@ def extract_all(pdf_path: Path, out_json: Path) -> dict:
     emb_can_384 = _embed_pil_batch(herbal_crops["canopy"])
     emb_fol_384 = _embed_pil_batch(herbal_crops["foliage"])
     emb_rot_384 = _embed_pil_batch(herbal_crops["root"])
+    emb_fol_gray_384 = _embed_pil_batch([im.convert("L").convert("RGB") for im in herbal_crops["foliage"]])
+    emb_rot_gray_384 = _embed_pil_batch([im.convert("L").convert("RGB") for im in herbal_crops["root"]])
+    emb_fol_te_384 = _embed_pil_batch(herbal_crops["foliage_te"])
+    emb_rot_te_384 = _embed_pil_batch(herbal_crops["root_te"])
     emb_ptier_384 = _embed_pil_batch(pharma_tier_imgs)
 
     whole_64, r_whole = _svd_compress_l2(emb_whole_384, rank=64)
     can_64, r_can = _svd_compress_l2(emb_can_384, rank=64)
     fol_64, r_fol = _svd_compress_l2(emb_fol_384, rank=64)
     rot_64, r_rot = _svd_compress_l2(emb_rot_384, rank=64)
+    fol_gray_64, r_fol_g = _svd_compress_l2(emb_fol_gray_384, rank=64)
+    rot_gray_64, r_rot_g = _svd_compress_l2(emb_rot_gray_384, rank=64)
+    fol_te_64, _ = _svd_compress_l2(emb_fol_te_384, rank=64)
+    rot_te_64, _ = _svd_compress_l2(emb_rot_te_384, rank=64)
     ptier_14, r_pt = _svd_compress_l2(emb_ptier_384, rank=14)
 
     dino_records = {}
@@ -380,6 +402,10 @@ def extract_all(pdf_path: Path, out_json: Path) -> dict:
             rec["canopy_dinov2_64d"] = [round(float(v), 5) for v in can_64[h_idx]]
             rec["foliage_dinov2_64d"] = [round(float(v), 5) for v in fol_64[h_idx]]
             rec["root_dinov2_64d"] = [round(float(v), 5) for v in rot_64[h_idx]]
+            rec["foliage_gray_dinov2_64d"] = [round(float(v), 5) for v in fol_gray_64[h_idx]]
+            rec["root_gray_dinov2_64d"] = [round(float(v), 5) for v in rot_gray_64[h_idx]]
+            rec["foliage_texterased_gray_dinov2_64d"] = [round(float(v), 5) for v in fol_te_64[h_idx]]
+            rec["root_texterased_gray_dinov2_64d"] = [round(float(v), 5) for v in rot_te_64[h_idx]]
             h_idx += 1
         dino_records[fol] = rec
 
@@ -399,6 +425,8 @@ def extract_all(pdf_path: Path, out_json: Path) -> dict:
             "herbal_canopy_112": round(r_can, 6),
             "herbal_foliage_112": round(r_fol, 6),
             "herbal_root_112": round(r_rot, 6),
+            "herbal_foliage_gray_112": round(r_fol_g, 6),
+            "herbal_root_gray_112": round(r_rot_g, 6),
             "pharma_tiers_15": round(r_pt, 6),
         },
         "prose_line_margin_pages": prose_margin_pages,
