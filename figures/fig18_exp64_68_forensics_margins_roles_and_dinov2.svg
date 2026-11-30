@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 18: Copying-Error Forensics (exp64), Line-by-Line Physical Margin Sync (exp65), Cross-Section Tie-Breaker &amp; Inverse HMM (exp66), Blind Functional Root Roles (exp67), and DINOv2 Botanical Part-Crop Mantel Audit (exp68)">
+  <title>Figure 18: Copying-Error Forensics (exp64), Line-by-Line Physical Margin Sync (exp65), Cross-Section Tie-Breaker &amp; Inverse HMM (exp66), Blind Functional Root Roles (exp67), and DINOv2 Botanical Part-Crop Mantel Audit (exp68)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="26" class="title">Fig. 18 — Copying Forensics (64), Line Margin Sync (65), Tie-Breakers/HMM (66), Root Roles (67) &amp; DINOv2 Crops (68)</text>
+  <text x="28" y="43" class="note">Route A (physical line/scribal forensics), Route B (blind even-quire tie-breakers &amp; functional stem roles), and Route C (self-supervised DINOv2 ViT-S/14 part crops).</text>
+  <rect x="24" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="76" class="subtitle">A. Copying Forensics &amp; Physical Line-Margin Sync (exp64–65)</text>
+  <text x="144.0" y="104" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Para-End Slack</text>
+  <rect x="152.0" y="94" width="141.4" height="10" rx="2" fill="#059669"/>
+  <text x="298.4" y="104" class="val" style="font-size:8.1px">33.7% (p=2.3e-22)</text>
+  <text x="144.0" y="128" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Mid-Para -m Slack</text>
+  <rect x="152.0" y="118" width="68.5" height="10" rx="2" fill="#dc2626"/>
+  <text x="225.5" y="128" class="val" style="font-size:8.1px">16.31% (Wilc p=0.90 NS)</text>
+  <text x="144.0" y="152" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Mid-Para non-m</text>
+  <rect x="152.0" y="142" width="65.4" height="10" rx="2" fill="#64748b"/>
+  <text x="222.4" y="152" class="val" style="font-size:8.1px">15.57% (No squeeze)</text>
+  <text x="144.0" y="176" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Late &#x27;,&#x27; Line Slack</text>
+  <rect x="152.0" y="166" width="64.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="221.8" y="176" class="val" style="font-size:8.1px">15.43% (Wilc p=0.32 NS)</text>
+  <line x1="38" y1="192" x2="440" y2="192" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="210" class="axis" style="font-size:8.3px;fill:#1e293b">• Zero-Width-Leakage Sync (521 lines): r=+0.538 (p=2.2e-40); ≥35%-slack -m len 4.77 vs 5.79c (p=0.022)</text>
+  <text x="40" y="228" class="axis" style="font-size:8.3px;fill:#1e293b">• Eyeskip Null: Vert 6.58% vs Dist 5.77% (p=0.312)</text>
+  <text x="40" y="246" class="val" style="font-size:8.3px;fill:#059669">• Deliberate Redup: Exact repeats carry 4.5x fewer [x:y] doubts (0.85% vs 3.82%, p=0.0097)</text>
+  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="296" class="subtitle">B. Cross-Section Pair Tie-Breaker &amp; Inverse HMM (exp66)</text>
+  <text x="148.0" y="326" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Global Ledger (+Ctrl)</text>
+  <rect x="156.0" y="316" width="147.6" height="10" rx="2" fill="#dc2626"/>
+  <text x="308.6" y="326" class="val" style="font-size:8.1px">4.34x (z=+15.5, p=0.002)</text>
+  <text x="148.0" y="350" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Sec-Local Ledger</text>
+  <rect x="156.0" y="340" width="43.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="204.6" y="350" class="val" style="font-size:8.1px">1.28x (z=+1.26, p=0.106 NS)</text>
+  <text x="148.0" y="374" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Voynich MS 408</text>
+  <rect x="156.0" y="364" width="36.0" height="10" rx="2" fill="#059669"/>
+  <text x="197.0" y="374" class="val" style="font-size:8.1px">1.06x (z=+1.10, p=0.148 NS)</text>
+  <text x="148.0" y="398" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">DeNovo Compact18</text>
+  <rect x="156.0" y="388" width="29.2" height="10" rx="2" fill="#64748b"/>
+  <text x="190.2" y="398" class="val" style="font-size:8.1px">0.86x (z=-0.61, p=0.778 NS)</text>
+  <line x1="38" y1="414" x2="440" y2="414" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="434" class="val" style="font-size:8.3px;fill:#1d4ed8">• Unsupervised K=6 Inverse HMM (Blind EvenQ): Fwd-Rev = +0.339 b/line (58.4%), Slot r=+0.149</text>
+  <text x="40" y="454" class="axis" style="font-size:8.3px;fill:#1e293b">• 5 Uncherry-Picked Seeds (6601–6605): mean 17.00/18 (max 18/18); Compact18 Max |d|=1.72</text>
+  <rect x="466" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="76" class="subtitle">C. Blind Functional Root Roles &amp; 4 Transcribers (exp67)</text>
+  <text x="586.0" y="102" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">R0 Header Opener</text>
+  <rect x="594.0" y="93" width="68.7" height="9" rx="2" fill="#7c3aed"/>
+  <text x="667.7" y="102" class="val" style="font-size:8.0px">Blind Pos=0.361</text>
+  <text x="586.0" y="122" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">R1 Early Operator</text>
+  <rect x="594.0" y="113" width="78.7" height="9" rx="2" fill="#2563eb"/>
+  <text x="677.7" y="122" class="val" style="font-size:8.0px">Blind Pos=0.414</text>
+  <text x="586.0" y="142" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">R2 Medial Core</text>
+  <rect x="594.0" y="133" width="79.5" height="9" rx="2" fill="#059669"/>
+  <text x="678.5" y="142" class="val" style="font-size:8.0px">Blind Pos=0.418</text>
+  <text x="586.0" y="162" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">R3 Late Nominal</text>
+  <rect x="594.0" y="153" width="96.1" height="9" rx="2" fill="#d97706"/>
+  <text x="695.1" y="162" class="val" style="font-size:8.0px">Blind Pos=0.506</text>
+  <text x="586.0" y="182" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">R4 Line Closer</text>
+  <rect x="594.0" y="173" width="141.3" height="9" rx="2" fill="#dc2626"/>
+  <text x="740.3" y="182" class="val" style="font-size:8.0px">Blind Pos=0.744</text>
+  <line x1="480" y1="196" x2="882" y2="196" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="214" class="val" style="font-size:8.4px;fill:#059669">• Odd→Blind EvenQ Stem Pos r=+0.642 (p=8.7e-28); 80.6% Fwd Non-Decreasing</text>
+  <text x="482" y="232" class="axis" style="font-size:8.3px;fill:#1e293b">• Unseen @L Labels: 47/57 (82.5%) in R3+R4 Late Nominals (0 in R0 Header)</text>
+  <text x="482" y="249" class="axis" style="font-size:8.3px;fill:#1e293b">• 4-Transcriber (ZL/IT/FG/CD): Folio Role r=+0.762 | Exact Token r=+0.594</text>
+  <rect x="466" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="296" class="subtitle">D. DINOv2-ViT-S/14 Whole-Leaf vs. Part-Crop Mantel (exp68)</text>
+  <text x="590.0" y="326" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Root/Rhizome Crop</text>
+  <rect x="598.0" y="316" width="124.8" height="10" rx="2" fill="#059669"/>
+  <text x="727.8" y="326" class="val" style="font-size:8.1px">r=+0.0756 (Partial p=0.0016 SIG)</text>
+  <text x="590.0" y="350" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Foliage/Leaf Crop</text>
+  <rect x="598.0" y="340" width="103.5" height="10" rx="2" fill="#10b981"/>
+  <text x="706.5" y="350" class="val" style="font-size:8.1px">r=+0.0627 (Partial p=0.0072 SIG)</text>
+  <text x="590.0" y="374" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Whole Leaf (DINOv2)</text>
+  <rect x="598.0" y="364" width="71.2" height="10" rx="2" fill="#94a3b8"/>
+  <text x="674.2" y="374" class="val" style="font-size:8.1px">r=+0.0431 (Partial p=0.2403 NS)</text>
+  <text x="590.0" y="398" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Canopy/Flower Crop</text>
+  <rect x="598.0" y="388" width="62.1" height="10" rx="2" fill="#64748b"/>
+  <text x="665.1" y="398" class="val" style="font-size:8.1px">r=+0.0376 (Partial p=0.3047 NS)</text>
+  <line x1="480" y1="414" x2="882" y2="414" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="434" class="val" style="font-size:8.3px;fill:#059669">• Top-20 DINOv2 Canopy Twins Rare-Stem Jaccard: 0.0535 vs 0.0341 (p=0.0040)</text>
+  <text x="482" y="454" class="axis" style="font-size:8.3px;fill:#1e293b">• Pharma 15-Tier DINOv2 Root LOFO AUROC=0.86; Cross-Folio @Lf Page-Clustered p=0.733 NS</text>
+  <text x="28" y="502" class="note">Takeaway: -m/comma decouple from right-margin slack; MS 408 rejects global cross-section pairs; DINOv2 root &amp; foliage crops retain modest cross-quire signal.</text>
+</svg>

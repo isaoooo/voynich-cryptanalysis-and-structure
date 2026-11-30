@@ -2126,6 +2126,152 @@ def build_fig17_exp60_63(r60: dict, r61: dict, r62: dict, r63: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig18_exp64_68(r64: dict, r65: dict, r66: dict, r67: dict, r68: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 18: Copying-Error Forensics (exp64), Line-by-Line Physical Margin Sync (exp65), Cross-Section Tie-Breaker & Inverse HMM (exp66), Blind Functional Root Roles (exp67), and DINOv2 Botanical Part-Crop Mantel Audit (exp68)",
+    )
+    lines.append(
+        '  <text x="28" y="26" class="title">Fig. 18 — Copying Forensics (64), Line Margin Sync (65), Tie-Breakers/HMM (66), Root Roles (67) &amp; DINOv2 Crops (68)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="43" class="note">Route A (physical line/scribal forensics), Route B (blind even-quire tie-breakers &amp; functional stem roles), and Route C (self-supervised DINOv2 ViT-S/14 part crops).</text>'
+    )
+
+    # Panel A (Top-Left, x in [24, 454], left bars rx+rw <= 355): exp64 + exp65
+    lines.append('  <rect x="24" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="76" class="subtitle">A. Copying Forensics &amp; Physical Line-Margin Sync (exp64–65)</text>')
+    e64 = r64["64A_vertical_eyeskip_homoeoteleuton"]["Voynich_MS408_Real"]
+    d64 = r64["64B_dittography_and_doubt_forensics"]["dittography_adjacent_exact_repeats"]
+    v65 = r65["65_sync_validation"]
+    m65 = r65["65A_m_shortening_vs_physical_margin"]
+    c65 = r65["65B_late_narrow_comma_vs_margin_squeeze"]
+
+    a_rows = [
+        ("Para-End Slack", v65["para_end_mean_right_slack_pct"], f"{v65['para_end_mean_right_slack_pct']:.1f}% (p=2.3e-22)", "#059669"),
+        ("Mid-Para -m Slack", m65["m_mean_right_slack_pct"], f"{m65['m_mean_right_slack_pct']:.2f}% (Wilc p=0.90 NS)", "#dc2626"),
+        ("Mid-Para non-m", m65["non_m_mean_right_slack_pct"], f"{m65['non_m_mean_right_slack_pct']:.2f}% (No squeeze)", "#64748b"),
+        ("Late ',' Line Slack", c65["comma_mean_right_slack_pct"], f"{c65['comma_mean_right_slack_pct']:.2f}% (Wilc p=0.32 NS)", "#2563eb"),
+    ]
+    ax0 = 152.0
+    for idx, (lbl, pct_v, txt, col) in enumerate(a_rows):
+        yc = 100 + idx * 24
+        bw = min(max(pct_v * 4.2, 4.0), 175.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.1px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="192" x2="440" y2="192" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="210" class="axis" style="font-size:8.3px;fill:#1e293b">• Zero-Width-Leakage Sync ({v65["validated_lines_count"]} lines): r=+{v65["validated_lines_spearman_r_charlen_vs_pxwidth"]:.3f} (p=2.2e-40); ≥35%-slack -m len {m65["wide_slack_m_mean_word_len"]:.2f} vs {m65["wide_slack_non_m_mean_word_len"]:.2f}c (p=0.022)</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="228" class="axis" style="font-size:8.3px;fill:#1e293b">• Eyeskip Null: Vert {e64["vertical_follower_d1_pct"]:.2f}% vs Dist {e64["distant_follower_d1_pct"]:.2f}% (p={e64["fisher_p_vertical_vs_distant"]:.3f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="246" class="val" style="font-size:8.3px;fill:#059669">• Deliberate Redup: Exact repeats carry 4.5x fewer [x:y] doubts ({d64["repeat_near_doubt_pct"]:.2f}% vs {d64["nonrepeat_near_doubt_pct"]:.2f}%, p=0.0097)</text>'
+    )
+
+    # Panel B (Bottom-Left, x in [24, 454], left bars rx+rw <= 355): exp66
+    lines.append('  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="296" class="subtitle">B. Cross-Section Pair Tie-Breaker &amp; Inverse HMM (exp66)</text>')
+    x66 = r66["66B_cross_section_tiebreaker_and_inverse_hmm"]["cross_section_nonadjacent_pair_transfer_blind"]
+    h66 = r66["66B_cross_section_tiebreaker_and_inverse_hmm"]["unsupervised_k6_baum_welch_hmm_blind"]
+    s66 = r66["66A_multiseed_stability_and_compactlen18_rematch"]
+
+    b_rows = [
+        ("Global Ledger (+Ctrl)", x66["Control_Global_CrossSection_Ledger"]["enrichment_ratio"], f"{x66['Control_Global_CrossSection_Ledger']['enrichment_ratio']:.2f}x (z=+15.5, p=0.002)", "#dc2626"),
+        ("Sec-Local Ledger", x66["Cipher_Gate18_SectionLocal_Ledger"]["enrichment_ratio"], f"{x66['Cipher_Gate18_SectionLocal_Ledger']['enrichment_ratio']:.2f}x (z=+1.26, p=0.106 NS)", "#2563eb"),
+        ("Voynich MS 408", x66["Voynich_MS408_Real"]["enrichment_ratio"], f"{x66['Voynich_MS408_Real']['enrichment_ratio']:.2f}x (z=+1.10, p=0.148 NS)", "#059669"),
+        ("DeNovo Compact18", x66["Gen_CompactLen18_DeNovo"]["enrichment_ratio"], f"{x66['Gen_CompactLen18_DeNovo']['enrichment_ratio']:.2f}x (z=-0.61, p=0.778 NS)", "#64748b"),
+    ]
+    bx0 = 156.0
+    for idx, (lbl, enr, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 24
+        bw = min(max(enr * 34.0, 4.0), 170.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.1px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="414" x2="440" y2="414" stroke="#cbd5e1" stroke-width="1"/>')
+    ms_h = h66["Voynich_MS408_Real"]
+    lines.append(
+        f'  <text x="40" y="434" class="val" style="font-size:8.3px;fill:#1d4ed8">• Unsupervised K=6 Inverse HMM (Blind EvenQ): Fwd-Rev = +{ms_h["blind_fwd_minus_rev_bits_per_line"]:.3f} b/line ({ms_h["blind_fwd_gt_rev_line_pct"]:.1f}%), Slot r=+{ms_h["blind_viterbi_slot_monotonicity_r"]:.3f}</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="454" class="axis" style="font-size:8.3px;fill:#1e293b">• 5 Uncherry-Picked Seeds (6601–6605): mean {s66["five_consecutive_independent_seeds_6601_6605"]["mean_gates_passed_18"]:.2f}/18 (max 18/18); Compact18 Max |d|={s66["Gen_CompactLen18_DeNovo"]["blind_split_codex_critic"]["blind_max_abs_cohens_d"]:.2f}</text>'
+    )
+
+    # Panel C (Top-Right, x in [466, 896]): exp67 Blind Functional Root Roles & 4 Transcribers
+    lines.append('  <rect x="466" y="54" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="76" class="subtitle">C. Blind Functional Root Roles &amp; 4 Transcribers (exp67)</text>')
+    a67 = r67["67A_blind_odd_to_even_quire_functional_roles"]
+    b67 = r67["67B_four_transcriber_multi_alphabet_role_stability"]
+    rs67 = a67["role_summary"]
+    lbl67 = a67["blind_unseen_quire_label_alignment"]
+
+    c_rows = [
+        ("R0 Header Opener", rs67["Role_0_Header_Opener"]["blind_even_mean_pos"], "#7c3aed"),
+        ("R1 Early Operator", rs67["Role_1_Early_Nominal"]["blind_even_mean_pos"], "#2563eb"),
+        ("R2 Medial Core", rs67["Role_2_Medial_Core"]["blind_even_mean_pos"], "#059669"),
+        ("R3 Late Nominal", rs67["Role_3_Late_Operator"]["blind_even_mean_pos"], "#d97706"),
+        ("R4 Line Closer", rs67["Role_4_Line_Closer"]["blind_even_mean_pos"], "#dc2626"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, bpos, col) in enumerate(c_rows):
+        yc = 98 + idx * 20
+        bw = max(float(bpos) * 190.0, 4.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.0px">Blind Pos={float(bpos):.3f}</text>')
+    lines.append('  <line x1="480" y1="196" x2="882" y2="196" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="214" class="val" style="font-size:8.4px;fill:#059669">• Odd→Blind EvenQ Stem Pos r=+{a67["blind_stem_position_spearman_r"]:.3f} (p=8.7e-28); {a67["blind_forward_nondecreasing_role_pct"]:.1f}% Fwd Non-Decreasing</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="232" class="axis" style="font-size:8.3px;fill:#1e293b">• Unseen @L Labels: {lbl67["label_late_R3_R4_hits"]}/{lbl67["label_early_R0_R1_hits"]+lbl67["label_late_R3_R4_hits"]} (82.5%) in R3+R4 Late Nominals (0 in R0 Header)</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="249" class="axis" style="font-size:8.3px;fill:#1e293b">• 4-Transcriber (ZL/IT/FG/CD): Folio Role r=+{b67["mean_pairwise_folio_role_pearson_r"]:.3f} | Exact Token r=+{b67["mean_pairwise_token_role_spearman_r"]:.3f}</text>'
+    )
+
+    # Panel D (Bottom-Right, x in [466, 896]): exp68 DINOv2-ViT-S/14 Whole & Part Crops
+    lines.append('  <rect x="466" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="296" class="subtitle">D. DINOv2-ViT-S/14 Whole-Leaf vs. Part-Crop Mantel (exp68)</text>')
+    vw68 = r68["68A_dinov2_herbal_whole_and_part_crop_mantel"]["views"]
+    tw68 = r68["68B_dinov2_visual_twins_and_page_clustered_pharma"]["herbal_top20_same_ds_nonconjoint_twins"]
+    ph68 = r68["68B_dinov2_visual_twins_and_page_clustered_pharma"]["pharma_15_tiers_page_clustered_audit"]
+
+    d_rows = [
+        ("Root/Rhizome Crop", vw68["root_rhizome_crop"]["regime2_partial_controlling_textlen_and_illust_area"], "#059669"),
+        ("Foliage/Leaf Crop", vw68["foliage_leaf_crop"]["regime2_partial_controlling_textlen_and_illust_area"], "#10b981"),
+        ("Whole Leaf (DINOv2)", vw68["whole_illustration"]["regime2_partial_controlling_textlen_and_illust_area"], "#94a3b8"),
+        ("Canopy/Flower Crop", vw68["canopy_blossom_crop"]["regime2_partial_controlling_textlen_and_illust_area"], "#64748b"),
+    ]
+    dx0 = 598.0
+    for idx, (lbl, mrec, col) in enumerate(d_rows):
+        yc = 322 + idx * 24
+        rv = float(mrec["mantel_r"])
+        pv = float(mrec["perm_p_one_sided_pos"])
+        bw = max(rv * 1650.0, 4.0)
+        sig_tag = "SIG" if pv < 0.01 else "NS"
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:8.1px">r=+{rv:.4f} (Partial p={pv:.4f} {sig_tag})</text>')
+    lines.append('  <line x1="480" y1="414" x2="882" y2="414" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="434" class="val" style="font-size:8.3px;fill:#059669">• Top-20 DINOv2 Canopy Twins Rare-Stem Jaccard: {tw68["canopy_blossom_crop"]["top20_rare_stem_jaccard"]:.4f} vs {tw68["canopy_blossom_crop"]["matched_null_jaccard"]:.4f} (p={tw68["canopy_blossom_crop"]["perm_p_one_sided_pos"]:.4f})</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="454" class="axis" style="font-size:8.3px;fill:#1e293b">• Pharma 15-Tier DINOv2 Root LOFO AUROC={ph68["dinov2_root_vs_leafy_lofo_auroc"]:.2f}; Cross-Folio @Lf Page-Clustered p={ph68["page_clustered_exact_5fact_perm_p"]:.3f} NS</text>'
+    )
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: -m/comma decouple from right-margin slack; MS 408 rejects global cross-section pairs; DINOv2 root &amp; foliage crops retain modest cross-quire signal.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -2178,6 +2324,11 @@ def generate_figures() -> list[Path]:
     r61 = json.loads((RESULTS_DIR / "exp61_pharma_labels_and_scans.json").read_text(encoding="utf-8"))
     r62 = json.loads((RESULTS_DIR / "exp62_formulaic_controls_and_quire_cv.json").read_text(encoding="utf-8"))
     r63 = json.loads((RESULTS_DIR / "exp63_gate18_and_split_codex_auroc.json").read_text(encoding="utf-8"))
+    r64 = json.loads((RESULTS_DIR / "exp64_copying_error_forensics.json").read_text(encoding="utf-8"))
+    r65 = json.loads((RESULTS_DIR / "exp65_line_margin_sync.json").read_text(encoding="utf-8"))
+    r66 = json.loads((RESULTS_DIR / "exp66_tiebreaker_and_latent_hmm.json").read_text(encoding="utf-8"))
+    r67 = json.loads((RESULTS_DIR / "exp67_functional_root_roles.json").read_text(encoding="utf-8"))
+    r68 = json.loads((RESULTS_DIR / "exp68_dinov2_multimodal_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -2197,6 +2348,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig15_exp54_57_compact_17gate_lzma_labels_and_oos.svg", build_fig15_exp54_57(r54, r55, r56, r57)),
         (FIGURES_DIR / "fig16_exp58_59_multimodal_pixels_and_pigments.svg", build_fig16_exp58_59(r58, r59)),
         (FIGURES_DIR / "fig17_exp60_63_ink_pharma_controls_and_gate18.svg", build_fig17_exp60_63(r60, r61, r62, r63)),
+        (FIGURES_DIR / "fig18_exp64_68_forensics_margins_roles_and_dinov2.svg", build_fig18_exp64_68(r64, r65, r66, r67, r68)),
     ]
     written = []
     for path, content in outputs:

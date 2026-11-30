@@ -20,10 +20,10 @@ Directly addresses two core academic referee critiques (`AI4` & `AI1`):
 
   62B. **Strict Leave-One-Quire-Out (`LOQO`) Group Cross-Validation of `exp57`'s Predictive Stack**:
        Eliminates all same-quire and conjoint-sheet proximity from training by holding out each of
-       MS 408's `18` `@P` quires (`100%` of the quire's folios and bifolios) one at a time, fitting
+       MS 408's `16` `@P` quires (`100%` of the quire's folios and bifolios) one at a time, fitting
        both the stem peeler and factored generative stack (`M0 -> M1 -> M2 -> M3 -> M4`) strictly
-       on the remaining `17` quires, and testing significance via **quire-level paired Wilcoxon**
-       (`n = 18` independent quires).
+       on the remaining `15` quires, and testing significance via **quire-level paired Wilcoxon**
+       (`n = 16` independent quires).
 """
 import json
 import math

@@ -101,6 +101,11 @@ def run_fdr_and_integrity_audit() -> dict:
     r60 = load("exp60_ink_silhouette_and_contrast.json")
     r61 = load("exp61_pharma_labels_and_scans.json")
     r62 = load("exp62_formulaic_controls_and_quire_cv.json")
+    r64 = load("exp64_copying_error_forensics.json")
+    r65 = load("exp65_line_margin_sync.json")
+    r66 = load("exp66_tiebreaker_and_latent_hmm.json")
+    r67 = load("exp67_functional_root_roles.json")
+    r68 = load("exp68_dinov2_multimodal_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -200,6 +205,23 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp61C_pharma_lofo_lc_vs_lf_role_auroc_perm", "positive_claim", float(r61["61C_lofo_cross_folio_lc_vs_lf_role_classifier"]["perm_p_auroc"])),
         ("exp62B_strict_loqo_quire_level_M4_over_M0_wilcoxon", "positive_claim", float(r62["62B_strict_leave_one_quire_out_group_cv"]["quire_level_wilcoxon_p_M4_over_M0"])),
         ("exp62B_strict_loqo_quire_level_domino_step_wilcoxon", "positive_claim", float(r62["62B_strict_leave_one_quire_out_group_cv"]["quire_level_wilcoxon_p_domino_step"])),
+        ("exp64A_vertical_vs_distant_homoeoteleuton_eyeskip_fisher", "null_result", float(r64["64A_vertical_eyeskip_homoeoteleuton"]["Voynich_MS408_Real"]["fisher_p_vertical_vs_distant"])),
+        ("exp64B_dittography_repeat_vs_paleo_doubt_depletion_fisher", "positive_claim", float(r64["64B_dittography_and_doubt_forensics"]["dittography_adjacent_exact_repeats"]["fisher_p"])),
+        ("exp64B_doubtful_word_vertical_suffix_echo_depletion_fisher", "positive_claim", float(r64["64B_dittography_and_doubt_forensics"]["vertical_above_2char_suffix_echo_on_doubtful_words"]["fisher_p"])),
+        ("exp65_zero_width_leakage_line_sync_validation_spearman", "positive_claim", float(r65["65_sync_validation"]["validated_lines_spearman_p"])),
+        ("exp65A_mid_para_m_vs_non_m_physical_margin_slack_wilcoxon", "null_result", float(r65["65A_m_shortening_vs_physical_margin"]["wilcoxon_p_within_folio_slack"])),
+        ("exp65A_wide_open_slack_m_word_shortening_mw", "positive_claim", float(r65["65A_m_shortening_vs_physical_margin"]["mw_p_wide_slack_m_shorter"])),
+        ("exp65B_late_narrow_comma_vs_physical_margin_slack_wilcoxon", "null_result", float(r65["65B_late_narrow_comma_vs_margin_squeeze"]["wilcoxon_p_within_folio_comma_tighter"])),
+        ("exp66B_ms408_cross_section_stem_pair_transfer_perm", "null_result", float(r66["66B_cross_section_tiebreaker_and_inverse_hmm"]["cross_section_nonadjacent_pair_transfer_blind"]["Voynich_MS408_Real"]["perm_p"])),
+        ("exp66B_posctrl_global_ledger_cross_section_pair_perm", "positive_claim", float(r66["66B_cross_section_tiebreaker_and_inverse_hmm"]["cross_section_nonadjacent_pair_transfer_blind"]["Control_Global_CrossSection_Ledger"]["perm_p"])),
+        ("exp66B_ms408_unsupervised_hmm_blind_slot_monotonicity_spearman", "positive_claim", float(r66["66B_cross_section_tiebreaker_and_inverse_hmm"]["unsupervised_k6_baum_welch_hmm_blind"]["Voynich_MS408_Real"]["blind_viterbi_slot_monotonicity_p"])),
+        ("exp67A_blind_odd_to_even_quire_functional_role_slot_perm", "positive_claim", float(r67["67A_blind_odd_to_even_quire_functional_roles"]["blind_stem_position_perm_p"])),
+        ("exp67B_zl_vs_friedman_fg_token_role_concordance_spearman", "positive_claim", float(r67["67B_four_transcriber_multi_alphabet_role_stability"]["pairwise_comparisons"]["ZL_EVA__vs__FG_Friedman_FSG"]["token_role_spearman_p"])),
+        ("exp68A_dinov2_whole_leaf_cross_quire_mantel_perm", "null_result", float(r68["68A_dinov2_herbal_whole_and_part_crop_mantel"]["views"]["whole_illustration"]["regime2_cross_quire_same_dialect_scribe"]["perm_p_one_sided_pos"])),
+        ("exp68A_dinov2_root_crop_layout_partial_cross_quire_mantel_perm", "positive_claim", float(r68["68A_dinov2_herbal_whole_and_part_crop_mantel"]["views"]["root_rhizome_crop"]["regime2_partial_controlling_textlen_and_illust_area"]["perm_p_one_sided_pos"])),
+        ("exp68A_dinov2_foliage_crop_layout_partial_cross_quire_mantel_perm", "positive_claim", float(r68["68A_dinov2_herbal_whole_and_part_crop_mantel"]["views"]["foliage_leaf_crop"]["regime2_partial_controlling_textlen_and_illust_area"]["perm_p_one_sided_pos"])),
+        ("exp68B_dinov2_canopy_twins_rare_stem_jaccard_perm", "positive_claim", float(r68["68B_dinov2_visual_twins_and_page_clustered_pharma"]["herbal_top20_same_ds_nonconjoint_twins"]["canopy_blossom_crop"]["perm_p_one_sided_pos"])),
+        ("exp68B_pharma_page_clustered_dinov2_vs_lf_label_perm", "null_result", float(r68["68B_dinov2_visual_twins_and_page_clustered_pharma"]["pharma_15_tiers_page_clustered_audit"]["page_clustered_exact_5fact_perm_p"])),
     ]
 
     raw_ps = [t[2] for t in tests]

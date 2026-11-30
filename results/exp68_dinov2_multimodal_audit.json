@@ -1,0 +1,237 @@
+{
+  "vision_backbone": "facebookresearch/dinov2:dinov2_vits14 (384D ViT-S/14, ImageNet/LVD-142M self-supervised)",
+  "svd_cosine_fidelity_vs_384d": {
+    "whole_137": 0.998462,
+    "herbal_canopy_112": 0.998114,
+    "herbal_foliage_112": 0.998745,
+    "herbal_root_112": 0.998584,
+    "pharma_tiers_15": 1.0
+  },
+  "68A_dinov2_herbal_whole_and_part_crop_mantel": {
+    "n_herbal_folios": 112,
+    "n_total_pairs": 6216,
+    "n_cross_quire_same_ds_pairs": 3380,
+    "views": {
+      "whole_illustration": {
+        "regime0_naive_uncontrolled": {
+          "n_pairs": 6216,
+          "mantel_r": 0.08703,
+          "null_mean_r": -0.00029,
+          "z_score": 7.59,
+          "perm_p_one_sided_pos": 0.0004,
+          "perm_p_two_sided": 0.0004
+        },
+        "regime1_dialect_scribe_stratified": {
+          "n_pairs": 6216,
+          "mantel_r": 0.08703,
+          "null_mean_r": 0.0669,
+          "z_score": 2.35,
+          "perm_p_one_sided_pos": 0.0092,
+          "perm_p_two_sided": 0.01919
+        },
+        "regime2_cross_quire_same_dialect_scribe": {
+          "n_pairs": 3380,
+          "mantel_r": 0.04466,
+          "null_mean_r": 0.03349,
+          "z_score": 0.83,
+          "perm_p_one_sided_pos": 0.20232,
+          "perm_p_two_sided": 0.41144
+        },
+        "regime2_partial_controlling_textlen_and_illust_area": {
+          "n_pairs": 3380,
+          "mantel_r": 0.04313,
+          "null_mean_r": 0.0334,
+          "z_score": 0.71,
+          "perm_p_one_sided_pos": 0.2403,
+          "perm_p_two_sided": 0.48141
+        },
+        "regime2_cross_quire_late_nominal_slots": {
+          "n_pairs": 3380,
+          "mantel_r": 0.01103,
+          "null_mean_r": 0.02113,
+          "z_score": -0.64,
+          "perm_p_one_sided_pos": 0.73331,
+          "perm_p_two_sided": 0.52539
+        }
+      },
+      "canopy_blossom_crop": {
+        "regime0_naive_uncontrolled": {
+          "n_pairs": 6216,
+          "mantel_r": 0.08322,
+          "null_mean_r": 0.00018,
+          "z_score": 7.21,
+          "perm_p_one_sided_pos": 0.0004,
+          "perm_p_two_sided": 0.0004
+        },
+        "regime1_dialect_scribe_stratified": {
+          "n_pairs": 6216,
+          "mantel_r": 0.08322,
+          "null_mean_r": 0.0602,
+          "z_score": 2.72,
+          "perm_p_one_sided_pos": 0.0044,
+          "perm_p_two_sided": 0.006
+        },
+        "regime2_cross_quire_same_dialect_scribe": {
+          "n_pairs": 3380,
+          "mantel_r": 0.03896,
+          "null_mean_r": 0.03139,
+          "z_score": 0.57,
+          "perm_p_one_sided_pos": 0.28309,
+          "perm_p_two_sided": 0.57617
+        },
+        "regime2_partial_controlling_textlen_and_illust_area": {
+          "n_pairs": 3380,
+          "mantel_r": 0.03764,
+          "null_mean_r": 0.03101,
+          "z_score": 0.49,
+          "perm_p_one_sided_pos": 0.30468,
+          "perm_p_two_sided": 0.61535
+        },
+        "regime2_cross_quire_late_nominal_slots": {
+          "n_pairs": 3380,
+          "mantel_r": -0.00056,
+          "null_mean_r": 0.02065,
+          "z_score": -1.38,
+          "perm_p_one_sided_pos": 0.91963,
+          "perm_p_two_sided": 0.16673
+        }
+      },
+      "foliage_leaf_crop": {
+        "regime0_naive_uncontrolled": {
+          "n_pairs": 6216,
+          "mantel_r": 0.10822,
+          "null_mean_r": 0.00023,
+          "z_score": 9.24,
+          "perm_p_one_sided_pos": 0.0004,
+          "perm_p_two_sided": 0.0004
+        },
+        "regime1_dialect_scribe_stratified": {
+          "n_pairs": 6216,
+          "mantel_r": 0.10822,
+          "null_mean_r": 0.08015,
+          "z_score": 2.77,
+          "perm_p_one_sided_pos": 0.0036,
+          "perm_p_two_sided": 0.0056
+        },
+        "regime2_cross_quire_same_dialect_scribe": {
+          "n_pairs": 3380,
+          "mantel_r": 0.06407,
+          "null_mean_r": 0.02447,
+          "z_score": 2.67,
+          "perm_p_one_sided_pos": 0.0036,
+          "perm_p_two_sided": 0.0072
+        },
+        "regime2_partial_controlling_textlen_and_illust_area": {
+          "n_pairs": 3380,
+          "mantel_r": 0.06272,
+          "null_mean_r": 0.02469,
+          "z_score": 2.51,
+          "perm_p_one_sided_pos": 0.0072,
+          "perm_p_two_sided": 0.01399
+        },
+        "regime2_cross_quire_late_nominal_slots": {
+          "n_pairs": 3380,
+          "mantel_r": -0.00201,
+          "null_mean_r": 0.01265,
+          "z_score": -0.86,
+          "perm_p_one_sided_pos": 0.79768,
+          "perm_p_two_sided": 0.39984
+        }
+      },
+      "root_rhizome_crop": {
+        "regime0_naive_uncontrolled": {
+          "n_pairs": 6216,
+          "mantel_r": 0.08451,
+          "null_mean_r": -0.00024,
+          "z_score": 7.44,
+          "perm_p_one_sided_pos": 0.0004,
+          "perm_p_two_sided": 0.0004
+        },
+        "regime1_dialect_scribe_stratified": {
+          "n_pairs": 6216,
+          "mantel_r": 0.08451,
+          "null_mean_r": 0.04926,
+          "z_score": 4.07,
+          "perm_p_one_sided_pos": 0.0004,
+          "perm_p_two_sided": 0.0004
+        },
+        "regime2_cross_quire_same_dialect_scribe": {
+          "n_pairs": 3380,
+          "mantel_r": 0.07623,
+          "null_mean_r": 0.03439,
+          "z_score": 3.09,
+          "perm_p_one_sided_pos": 0.0016,
+          "perm_p_two_sided": 0.0032
+        },
+        "regime2_partial_controlling_textlen_and_illust_area": {
+          "n_pairs": 3380,
+          "mantel_r": 0.07562,
+          "null_mean_r": 0.03433,
+          "z_score": 3.07,
+          "perm_p_one_sided_pos": 0.0016,
+          "perm_p_two_sided": 0.004
+        },
+        "regime2_cross_quire_late_nominal_slots": {
+          "n_pairs": 3380,
+          "mantel_r": 0.03481,
+          "null_mean_r": 0.02213,
+          "z_score": 0.83,
+          "perm_p_one_sided_pos": 0.19432,
+          "perm_p_two_sided": 0.39384
+        }
+      }
+    }
+  },
+  "68B_dinov2_visual_twins_and_page_clustered_pharma": {
+    "herbal_top20_same_ds_nonconjoint_twins": {
+      "whole_illustration": {
+        "top20_mean_dinov2_cos": 0.5283,
+        "top20_rare_stem_jaccard": 0.0411,
+        "matched_null_jaccard": 0.03423,
+        "perm_p_one_sided_pos": 0.16433,
+        "top5_pairs": [
+          "f29r-f5r",
+          "f34v-f43r",
+          "f27r-f42v",
+          "f16r-f6v",
+          "f21v-f54r"
+        ]
+      },
+      "canopy_blossom_crop": {
+        "top20_mean_dinov2_cos": 0.606,
+        "top20_rare_stem_jaccard": 0.05348,
+        "matched_null_jaccard": 0.03407,
+        "perm_p_one_sided_pos": 0.004,
+        "top5_pairs": [
+          "f43r-f55r",
+          "f46r-f55r",
+          "f16v-f23v",
+          "f20r-f45r",
+          "f21r-f45r"
+        ]
+      },
+      "root_rhizome_crop": {
+        "top20_mean_dinov2_cos": 0.7176,
+        "top20_rare_stem_jaccard": 0.04312,
+        "matched_null_jaccard": 0.03395,
+        "perm_p_one_sided_pos": 0.10516,
+        "top5_pairs": [
+          "f42r-f8r",
+          "f42r-f49v",
+          "f42r-f49r",
+          "f49v-f8r",
+          "f42v-f49v"
+        ]
+      }
+    },
+    "pharma_15_tiers_page_clustered_audit": {
+      "n_pharma_folios": 5,
+      "n_horizontal_plant_tiers": 15,
+      "n_cross_folio_tier_pairs": 88,
+      "dinov2_root_vs_leafy_lofo_auroc": 0.86,
+      "cross_folio_dinov2_vs_lf_label_r": -0.10133,
+      "page_clustered_exact_5fact_null_mean_r": -0.01457,
+      "page_clustered_exact_5fact_perm_p": 0.73333
+    }
+  }
+}

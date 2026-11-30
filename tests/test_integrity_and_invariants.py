@@ -59,6 +59,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             ("src/exp46_calibrated_denovo_and_14d_distance.py", "synthesize_calibrated_denovo_15c_workshop_codex"),
             ("src/exp54_compact_17gate_adversarial_rematch.py", "synthesize_compact_denovo_15c_workshop_codex"),
             ("src/exp63_gate18_m_truncation_and_split_codex_auroc.py", "synthesize_gate18_denovo_15c_workshop_codex"),
+            ("src/exp66_breaking_18gate_tie_and_latent_bottleneck.py", "synthesize_compactlen18_denovo_codex"),
         ):
             src_dn = (ROOT / src_rel).read_text(encoding="utf-8")
             tree_dn = ast.parse(src_dn)
@@ -178,7 +179,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 64):
+        for i in range(1, 69):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -229,6 +230,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig15_exp54_57_compact_17gate_lzma_labels_and_oos.svg",
             "figures/fig16_exp58_59_multimodal_pixels_and_pigments.svg",
             "figures/fig17_exp60_63_ink_pharma_controls_and_gate18.svg",
+            "figures/fig18_exp64_68_forensics_margins_roles_and_dinov2.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, readme)
@@ -252,6 +254,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig15_exp54_57_compact_17gate_lzma_labels_and_oos.svg",
                         "figures/fig16_exp58_59_multimodal_pixels_and_pigments.svg",
                         "figures/fig17_exp60_63_ink_pharma_controls_and_gate18.svg",
+                        "figures/fig18_exp64_68_forensics_margins_roles_and_dinov2.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -526,6 +529,34 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(
             r63["63A_eighteen_gate_showdown"]["Cipher_Gate18_Lossless_15c_Ledger"]["lossless_decodability_verification"]["keyed_exact_token_recovery_pct"],
             100.0,
+        )
+
+        r64 = json.loads((ROOT / "results/exp64_copying_error_forensics.json").read_text(encoding="utf-8"))
+        self.assertGreater(r64["64A_vertical_eyeskip_homoeoteleuton"]["Voynich_MS408_Real"]["fisher_p_vertical_vs_distant"], 0.10)
+        self.assertLess(r64["64B_dittography_and_doubt_forensics"]["dittography_adjacent_exact_repeats"]["fisher_p"], 0.02)
+
+        r65 = json.loads((ROOT / "results/exp65_line_margin_sync.json").read_text(encoding="utf-8"))
+        self.assertGreater(r65["65_sync_validation"]["validated_lines_spearman_r_charlen_vs_pxwidth"], 0.45)
+        self.assertGreater(r65["65A_m_shortening_vs_physical_margin"]["wilcoxon_p_within_folio_slack"], 0.20)
+        self.assertGreater(r65["65B_late_narrow_comma_vs_margin_squeeze"]["wilcoxon_p_within_folio_comma_tighter"], 0.15)
+
+        r66 = json.loads((ROOT / "results/exp66_tiebreaker_and_latent_hmm.json").read_text(encoding="utf-8"))
+        self.assertEqual(r66["66A_multiseed_stability_and_compactlen18_rematch"]["five_consecutive_independent_seeds_6601_6605"]["max_gates_passed_18"], 18)
+        x66 = r66["66B_cross_section_tiebreaker_and_inverse_hmm"]["cross_section_nonadjacent_pair_transfer_blind"]
+        self.assertGreater(x66["Voynich_MS408_Real"]["perm_p"], 0.05)
+        self.assertLess(x66["Control_Global_CrossSection_Ledger"]["perm_p"], 0.01)
+
+        r67 = json.loads((ROOT / "results/exp67_functional_root_roles.json").read_text(encoding="utf-8"))
+        self.assertGreater(r67["67A_blind_odd_to_even_quire_functional_roles"]["blind_stem_position_spearman_r"], 0.55)
+        self.assertGreater(r67["67B_four_transcriber_multi_alphabet_role_stability"]["mean_pairwise_folio_role_pearson_r"], 0.65)
+
+        r68 = json.loads((ROOT / "results/exp68_dinov2_multimodal_audit.json").read_text(encoding="utf-8"))
+        vw68 = r68["68A_dinov2_herbal_whole_and_part_crop_mantel"]["views"]
+        self.assertGreater(vw68["whole_illustration"]["regime2_partial_controlling_textlen_and_illust_area"]["perm_p_one_sided_pos"], 0.10)
+        self.assertLess(vw68["root_rhizome_crop"]["regime2_partial_controlling_textlen_and_illust_area"]["perm_p_one_sided_pos"], 0.01)
+        self.assertGreater(
+            r68["68B_dinov2_visual_twins_and_page_clustered_pharma"]["pharma_15_tiers_page_clustered_audit"]["dinov2_root_vs_leafy_lofo_auroc"],
+            0.75,
         )
 
         prior_md = ROOT / "PRIOR_ART_AND_NOVELTY.md"

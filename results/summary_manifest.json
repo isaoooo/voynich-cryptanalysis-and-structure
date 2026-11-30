@@ -1,5 +1,5 @@
 {
-  "version": "3.1.0",
+  "version": "4.0.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -59,7 +59,6 @@
     "exp28_ms408_peeled_clustering_ratio": 0.916,
     "exp28_automaton_clustering_ratio": 5.249,
     "exp28_codebook_spectral_rank_ratio": 0.1445,
-    "audit_positive_claims_surviving_bh_fdr_005": 66,
     "exp29_self_citation_hybrid_gates_of_10": 8,
     "exp30_within_folio_fatigue_entropy_p": 0.00588085520345159,
     "exp30_right_margin_L1_m_pct": 16.98,
@@ -115,6 +114,18 @@
     "exp62_loqo_quire_wilcoxon_p": 1.52587890625e-05,
     "exp63_gate18_denovo_gates_of_18": 18,
     "exp63_gate18_ledger_gates_of_18": 18,
-    "exp63_gate18_ledger_keyed_acc_pct": 100.0
+    "exp63_gate18_ledger_keyed_acc_pct": 100.0,
+    "exp64_vertical_eyeskip_vs_distant_fisher_p": 0.31168,
+    "exp64_exact_repeat_near_doubt_fisher_p": 0.009711978347129403,
+    "exp65_validated_line_sync_spearman_r": 0.5378,
+    "exp65_mid_para_m_slack_wilcoxon_p": 0.8984375,
+    "exp66_multiseed_mean_gates_of_18": 17.0,
+    "exp66_ms408_cross_section_pair_perm_p": 0.1477,
+    "exp66_ms408_inverse_hmm_fwd_rev_bpl": 0.339,
+    "exp67_blind_even_quire_role_pos_r": 0.6422,
+    "exp67_four_transcriber_folio_role_r": 0.7622,
+    "exp68_dinov2_root_crop_partial_mantel_p": 0.0016,
+    "exp68_dinov2_pharma_root_lofo_auroc": 0.86,
+    "audit_positive_claims_surviving_bh_fdr_005": 77
   }
 }

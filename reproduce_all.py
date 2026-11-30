@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v3.1.0)
-Executes all sixty-three verification experiments + FDR/SHA-256 audit + 17/18-gate `BENCHMARK.md` from scratch
+Master Reproducibility Runner (v4.0.0)
+Executes all sixty-eight verification experiments + FDR/SHA-256 audit + 17/18-gate `BENCHMARK.md` from scratch
 using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~16–22 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~3–5 min): runs core + exp42–exp63, FDR audit & figures from scratch
+    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~18–25 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~3–5 min): runs core + exp42–exp68, FDR audit & figures from scratch
 """
 import argparse
 import json
@@ -79,6 +79,11 @@ from exp60_ink_only_silhouette_and_optical_contrast import run_exp60
 from exp61_pharma_jar_plant_cooccurrence_and_scans import run_exp61
 from exp62_medieval_formulaic_abjad_controls_and_quire_cv import run_exp62
 from exp63_gate18_m_truncation_and_split_codex_auroc import run_exp63
+from exp64_copying_error_forensics_eyeskip_and_dittography import run_exp64
+from exp65_line_by_line_margin_slack_and_truncation import run_exp65
+from exp66_breaking_18gate_tie_and_latent_bottleneck import run_exp66
+from exp67_functional_root_roles_and_transcriber_stability import run_exp67
+from exp68_dinov2_foundation_and_part_crops_audit import run_exp68
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -104,7 +109,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v3.1.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v4.0.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -167,6 +172,11 @@ def main():
     r61 = run_exp61()
     r62 = _cached("exp62_formulaic_controls_and_quire_cv.json") if args.ci_fast else run_exp62()
     r63 = _cached("exp63_gate18_and_split_codex_auroc.json") if args.ci_fast else run_exp63()
+    r64 = run_exp64()
+    r65 = run_exp65()
+    r66 = _cached("exp66_tiebreaker_and_latent_hmm.json") if args.ci_fast else run_exp66()
+    r67 = run_exp67()
+    r68 = run_exp68()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -181,7 +191,7 @@ def main():
     sync_benchmark_v31()
 
     manifest = {
-        "version": "3.1.0",
+        "version": "4.0.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -297,6 +307,17 @@ def main():
             "exp63_gate18_denovo_gates_of_18": r63["63A_eighteen_gate_showdown"]["Gen_DeNovo_Gate18_15c_Workshop"]["n_gates_passed_18"],
             "exp63_gate18_ledger_gates_of_18": r63["63A_eighteen_gate_showdown"]["Cipher_Gate18_Lossless_15c_Ledger"]["scorecard_18gate"]["n_gates_passed_18"],
             "exp63_gate18_ledger_keyed_acc_pct": r63["63A_eighteen_gate_showdown"]["Cipher_Gate18_Lossless_15c_Ledger"]["lossless_decodability_verification"]["keyed_exact_token_recovery_pct"],
+            "exp64_vertical_eyeskip_vs_distant_fisher_p": r64["64A_vertical_eyeskip_homoeoteleuton"]["Voynich_MS408_Real"]["fisher_p_vertical_vs_distant"],
+            "exp64_exact_repeat_near_doubt_fisher_p": r64["64B_dittography_and_doubt_forensics"]["dittography_adjacent_exact_repeats"]["fisher_p"],
+            "exp65_validated_line_sync_spearman_r": r65["65_sync_validation"]["validated_lines_spearman_r_charlen_vs_pxwidth"],
+            "exp65_mid_para_m_slack_wilcoxon_p": r65["65A_m_shortening_vs_physical_margin"]["wilcoxon_p_within_folio_slack"],
+            "exp66_multiseed_mean_gates_of_18": r66["66A_multiseed_stability_and_compactlen18_rematch"]["five_consecutive_independent_seeds_6601_6605"]["mean_gates_passed_18"],
+            "exp66_ms408_cross_section_pair_perm_p": r66["66B_cross_section_tiebreaker_and_inverse_hmm"]["cross_section_nonadjacent_pair_transfer_blind"]["Voynich_MS408_Real"]["perm_p"],
+            "exp66_ms408_inverse_hmm_fwd_rev_bpl": r66["66B_cross_section_tiebreaker_and_inverse_hmm"]["unsupervised_k6_baum_welch_hmm_blind"]["Voynich_MS408_Real"]["blind_fwd_minus_rev_bits_per_line"],
+            "exp67_blind_even_quire_role_pos_r": r67["67A_blind_odd_to_even_quire_functional_roles"]["blind_stem_position_spearman_r"],
+            "exp67_four_transcriber_folio_role_r": r67["67B_four_transcriber_multi_alphabet_role_stability"]["mean_pairwise_folio_role_pearson_r"],
+            "exp68_dinov2_root_crop_partial_mantel_p": r68["68A_dinov2_herbal_whole_and_part_crop_mantel"]["views"]["root_rhizome_crop"]["regime2_partial_controlling_textlen_and_illust_area"]["perm_p_one_sided_pos"],
+            "exp68_dinov2_pharma_root_lofo_auroc": r68["68B_dinov2_visual_twins_and_page_clustered_pharma"]["pharma_15_tiers_page_clustered_audit"]["dinov2_root_vs_leafy_lofo_auroc"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

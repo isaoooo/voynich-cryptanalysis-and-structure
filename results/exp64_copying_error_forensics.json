@@ -1,0 +1,47 @@
+{
+  "64A_vertical_eyeskip_homoeoteleuton": {
+    "Voynich_MS408_Real": {
+      "n_adjacent_interior_line_pairs": 2886,
+      "vertical_aligned_anchors_dx_le_015": 2099,
+      "vertical_follower_d1_hits": 138,
+      "vertical_follower_d1_pct": 6.575,
+      "within_line_perm_null_pct": 5.746,
+      "z_vs_within_line_perm": 1.74,
+      "perm_p_vertical_eyeskip": 0.04496,
+      "distant_anchors_dx_ge_035": 1698,
+      "distant_follower_d1_hits": 98,
+      "distant_follower_d1_pct": 5.771,
+      "fisher_p_vertical_vs_distant": 0.31168
+    },
+    "Control_Gen_DeNovo_Gate18": {
+      "n_adjacent_interior_line_pairs": 2304,
+      "vertical_aligned_anchors_dx_le_015": 1058,
+      "vertical_follower_d1_hits": 50,
+      "vertical_follower_d1_pct": 4.726,
+      "within_line_perm_null_pct": 3.948,
+      "z_vs_within_line_perm": 1.3,
+      "perm_p_vertical_eyeskip": 0.1018,
+      "distant_anchors_dx_ge_035": 816,
+      "distant_follower_d1_hits": 36,
+      "distant_follower_d1_pct": 4.412,
+      "fisher_p_vertical_vs_distant": 0.82399
+    }
+  },
+  "64B_dittography_and_doubt_forensics": {
+    "dittography_adjacent_exact_repeats": {
+      "total_adjacent_repeats": 236,
+      "repeat_near_doubt_pct": 0.85,
+      "nonrepeat_near_doubt_pct": 3.82,
+      "odds_ratio": 0.215,
+      "fisher_p": 0.009711978347129403
+    },
+    "vertical_above_2char_suffix_echo_on_doubtful_words": {
+      "doubtful_interior_tokens": 315,
+      "doubtful_vertical_suf2_match_pct": 10.79,
+      "clean_interior_tokens": 18776,
+      "clean_vertical_suf2_match_pct": 17.12,
+      "odds_ratio": 0.586,
+      "fisher_p": 0.002407638366638027
+    }
+  }
+}

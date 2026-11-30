@@ -6,8 +6,8 @@ authors:
     email: "isaopokemon@gmail.com"
 repository-code: "https://github.com/isaoooo/voynich-cryptanalysis-and-structure"
 doi: "10.5281/zenodo.24582518"
-version: "3.1.0"
-date-released: "2026-11-29"
+version: "4.0.0"
+date-released: "2026-11-30"
 license: "MIT"
 references:
   - type: article
