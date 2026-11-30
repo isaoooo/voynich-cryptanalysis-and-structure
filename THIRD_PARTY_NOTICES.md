@@ -56,5 +56,12 @@ Source: *Voynich.nu* Interlinear / IVTFF 2.0 Archive curated by René Zandbergen
 
 - **Latin Medical Prose (`celsus_latin_words.txt`)**: Tokenized from Aulus Cornelius Celsus, *De Medicina* (Books IV–VI), Perseus Digital Library (CC BY-SA 3.0 / Public Domain classical text).
 - **Old Italian (`italian_old_words.txt`)**: Tokenized from Universal Dependencies `UD_Italian-Old` (Dante Alighieri, *Divina Commedia* / early Florentine texts, CC BY-NC-SA 4.0 / Public Domain classical text).
-- **Mandarin Syllable Readings (`pinyin_mandarin.tsv`)**: Derived from `mozillazg/pinyin-data` (MIT License) and Unicode Unihan Database (`Unihan_Readings.txt`, Unicode License v3).
+- **Mandarin Syllable Readings (`pinyin_mandarin.tsv`)**: Derived from `mozglazg/pinyin-data` / `mozillazg/pinyin-data` (MIT License) and Unicode Unihan Database (`Unihan_Readings.txt`, Unicode License v3).
 - **Classical Chinese Materia Medica (`bencao_train.txt`, `shennong_test.txt`)**: Public-domain classical texts *Shennong Bencao Jing* (神農本草經), *Bencao Gangmu* (本草綱目), and *Shanghan Zabing Lun* (傷寒雜病論).
+- **Medieval Herbal, Recipe & Architectural Control Latin (`medieval_herbal_and_recipe_latin.json`)**: Tokenized from public-domain Latin editions hosted on Latin Wikisource (`https://la.wikisource.org`, Public Domain / CC BY-SA 4.0): Odo Magdunensis (*Macer Floridus*, *De viribus herbarum*, 11th c.), Pliny the Elder (*Naturalis Historia*, Books XXV–XXVI), Isidore of Seville (*Etymologiae*, Book XVII), Apicius (*De Re Coquinaria*, Books I–III), and Vitruvius (*De Architectura*, Book II).
+
+---
+
+## 4. Yale Beinecke MS 408 Digital Facsimile Derived Descriptors (`data/ms408_*.json`)
+
+- **`ms408_folio_visual_descriptors.json` & `ms408_line_margins_and_dinov2.json`**: Extracted from the public-domain high-resolution digital facsimile of MS 408 (*The Voynich Manuscript*) courtesy of Yale University's Beinecke Rare Book and Manuscript Library (`https://collections.library.yale.edu/catalog/2002046`, Public Domain). `DINOv2-ViT-S/14` visual features were computed using Meta AI's open `dinov2_vits14` weights (Apache-2.0 License).

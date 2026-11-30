@@ -50,7 +50,7 @@ from exp66_breaking_18gate_tie_and_latent_bottleneck import (
 from exp73_zeroshot_oov_morphology_slot_prediction import _evaluate_zeroshot_oov_split
 
 
-def build_gate19_productive_lossless_slot_ledger(seed: int = 5402) -> tuple[list[dict], dict]:
+def build_gate19_productive_lossless_slot_ledger(seed: int = 5402, return_decoder: bool = False):
     """
     Constructs a `100.00%`-lossless, key-decodable 5-slot ledger (`19 / 19` gates) by equipping
     `exp63`'s `18/18` compact ledger (`seed=5402`) with **position-indexed quire-local sub-stem allomorphy**:
@@ -470,6 +470,8 @@ def build_gate19_productive_lossless_slot_ledger(seed: int = 5402) -> tuple[list
         "n_distinct_plaintext_concepts_used": len(pt_counter),
         "plaintext_semantic_entropy_bits_per_token": round(sem_h1, 3),
     }
+    if return_decoder:
+        return codex, info, decode_line_with_key
     return codex, info
 
 

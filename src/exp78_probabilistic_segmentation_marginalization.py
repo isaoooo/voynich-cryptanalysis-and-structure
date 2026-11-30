@@ -7,8 +7,8 @@ Propagates word-segmentation uncertainty at narrow `,` gaps and bracketed `[x:y]
 reading doubts across the full `@P` corpus via Monte Carlo marginalization:
   - Regime 0: Canonical Split (`p_fuse = 0.00`, primary `[x]` reading)
   - Regime 1: Empirical Paleographer Prior (`p_fuse = 0.2911` matching Takahashi `IT` fusion rate,
-              plus `50/50` stochastic `[x:y]` reading across `M = 40` corpus realizations)
-  - Regime 2: Maximum-Entropy Segmentation Prior (`p_fuse = 0.50`, `50/50` `[x:y]`, `M = 40` draws)
+              plus `50/50` stochastic `[x:y]` reading across `M = 25` corpus realizations)
+  - Regime 2: Maximum-Entropy Segmentation Prior (`p_fuse = 0.50`, `50/50` `[x:y]`, `M = 25` draws)
   - Regime 3: Alternate Paleographic Reading (`p_fuse = 0.00`, `100%` secondary `[:y]` reading)
   - Regime 4: Maximal Comma Fusion + Secondary Reading (`p_fuse = 1.00`, `100%` `[:y]` reading)
 

@@ -1,0 +1,38 @@
+{
+  "n_folios_evaluated": 206,
+  "n_quires_evaluated": 16,
+  "n_illustrated_folios_with_scans": 136,
+  "T1_functional_5role_mix": {
+    "m0_global_jsd_bits": 0.02492,
+    "m1_illustration_section_jsd_bits": 0.02578,
+    "m2_section_dialect_scribe_jsd_bits": 0.02106,
+    "jsd_error_reduction_pct": 15.47,
+    "wilcoxon_p_m1_vs_m0": 0.6897961096569177,
+    "wilcoxon_p_m2_vs_m0": 1.4211896952035067e-05,
+    "quire_level_wilcoxon_p_m2_vs_m0": 0.1164895540906074,
+    "n_quires_improved": 9
+  },
+  "T2_boundary_opener_closer_10d": {
+    "m0_global_jsd_bits": 0.11429,
+    "m1_illustration_section_jsd_bits": 0.11796,
+    "m2_section_dialect_scribe_jsd_bits": 0.11392,
+    "jsd_error_reduction_pct": 0.33,
+    "wilcoxon_p_m2_vs_m0": 0.10942669332962413
+  },
+  "T3_k9_cluster_mixture": {
+    "m0_global_jsd_bits": 0.03805,
+    "m1_illustration_section_jsd_bits": 0.0388,
+    "m2_section_dialect_scribe_jsd_bits": 0.03557,
+    "jsd_error_reduction_pct": 6.51,
+    "wilcoxon_p_m2_vs_m0": 0.00023907905855878307
+  },
+  "T4_rare_medium_content_stems_250d": {
+    "m0_global_cosine": 0.4579,
+    "m1_illustration_section_cosine": 0.4639,
+    "m2_section_dialect_scribe_cosine": 0.4816,
+    "wilcoxon_p_m2_vs_m0": 4.7642491120621695e-07,
+    "illustrated_m2_cosine": 0.5042,
+    "illustrated_m3_plus_visual_scan_cosine": 0.456,
+    "wilcoxon_p_visual_scan_gain": 0.9999999999999996
+  }
+}

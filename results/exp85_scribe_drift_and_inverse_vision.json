@@ -1,0 +1,66 @@
+{
+  "85A_cross_scribe_singulion_drift": {
+    "Scribe3_Quire20_StarredRecipes_6Sing": {
+      "n_singulions": 6,
+      "n_permutations": 720,
+      "n_rare_medium_stems": 525,
+      "topic_top_vs_bot_spearman_r": 0.8278,
+      "topic_top_vs_bot_p": 2.2140853161827176e-182,
+      "habit_top_vs_bot_spearman_r": 0.368,
+      "habit_top_vs_bot_p": 1.6520861962301485e-24,
+      "habit_oos_delta_over_current": 0.0661,
+      "cross_view_topic_vs_habit_r": 0.591,
+      "cross_view_topic_vs_habit_p": 5.229576403359944e-69
+    },
+    "Scribe2_Quire13_Balneological_5Sing": {
+      "n_singulions": 5,
+      "n_permutations": 120,
+      "n_rare_medium_stems": 279,
+      "topic_top_vs_bot_spearman_r": 0.6176,
+      "topic_top_vs_bot_p": 5.761436946365805e-14,
+      "habit_top_vs_bot_spearman_r": 0.7704,
+      "habit_top_vs_bot_p": 8.1657511601490945e-25,
+      "habit_oos_delta_over_current": 0.3039,
+      "cross_view_topic_vs_habit_r": 0.1448,
+      "cross_view_topic_vs_habit_p": 0.1146902939842641
+    },
+    "Scribe1_HerbalA_EarlyQuires_6Sing": {
+      "n_singulions": 6,
+      "n_permutations": 720,
+      "n_rare_medium_stems": 174,
+      "topic_top_vs_bot_spearman_r": 0.3194,
+      "topic_top_vs_bot_p": 1.5553623143510136e-18,
+      "habit_top_vs_bot_spearman_r": 0.6965,
+      "habit_top_vs_bot_p": 1.415351338033552e-105,
+      "habit_oos_delta_over_current": 0.1277,
+      "cross_view_topic_vs_habit_r": 0.3731,
+      "cross_view_topic_vs_habit_p": 3.325651827728444e-25
+    },
+    "Scribe1_HerbalA_MidQuires_6Sing": {
+      "n_singulions": 6,
+      "n_permutations": 720,
+      "n_rare_medium_stems": 176,
+      "topic_top_vs_bot_spearman_r": 0.2882,
+      "topic_top_vs_bot_p": 3.0632581400195463e-15,
+      "habit_top_vs_bot_spearman_r": 0.137,
+      "habit_top_vs_bot_p": 0.00022797832945867743,
+      "habit_oos_delta_over_current": -0.1981,
+      "cross_view_topic_vs_habit_r": 0.2005,
+      "cross_view_topic_vs_habit_p": 5.762519401026731e-08
+    }
+  },
+  "85B_inverse_visual_archetype_loqo": {
+    "n_herbal_folios": 112,
+    "n_loqo_scored_folios": 106,
+    "mean_visual_archetype_cosine_gain": -0.01642,
+    "wilcoxon_p_greater": 0.9999806235544277,
+    "n_frequent_stems_tested": 110,
+    "n_stems_surviving_stratified_bh_fdr_005": 0,
+    "min_bh_fdr_q": 0.5664,
+    "top_uncorrected_stem": {
+      "stem": "aiir",
+      "spearman_r": 0.2882,
+      "stratified_perm_p": 0.00599
+    }
+  }
+}

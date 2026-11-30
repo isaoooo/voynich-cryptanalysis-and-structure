@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 23: Blind Folio LOQO Prediction (exp87), Multi-Cue Decipherability MI Budget (exp88), Strata Allomorphy vs. Synonymy (exp89), and Procedural Generative Comparison (exp90)">
+  <title>Figure 23: Blind Folio LOQO Prediction (exp87), Multi-Cue Decipherability MI Budget (exp88), Strata Allomorphy vs. Synonymy (exp89), and Procedural Generative Comparison (exp90)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 23 — Blind Folio LOQO (exp87), MI Budget (exp88), Strata Multiplicity (exp89) &amp; Generative MDL (exp90)</text>
+  <text x="28" y="53" class="note">Universal 5-role folio grammar, sub-stem spelling MI dominance, intra-scribe ~16% twin rate, and 8/8 blind Even-Quire procedural compression.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Blind LOQO Folio Structure vs. Species (exp87)</text>
+  <text x="152.0" y="118" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">5-Role Mix (-JSD%)</text>
+  <rect x="160.0" y="109" width="116.0" height="9.5" rx="2" fill="#059669"/>
+  <text x="281.0" y="118" class="val" style="font-size:7.7px">-15.5% (0.0249→0.0211b, p=1.4e-5)</text>
+  <text x="152.0" y="142" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">K=9 Mix (-JSD%)</text>
+  <rect x="160.0" y="133" width="48.8" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="213.8" y="142" class="val" style="font-size:7.7px">-6.5% (0.0381→0.0356b, p=2.4e-4)</text>
+  <text x="152.0" y="166" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Content250 Cos</text>
+  <rect x="160.0" y="157" width="72.2" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="237.2" y="166" class="val" style="font-size:7.7px">Cos 0.458→0.482 (p=4.8e-7)</text>
+  <text x="152.0" y="190" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">+Visual Scan Gain</text>
+  <rect x="160.0" y="181" width="4.5" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="169.5" y="190" class="val" style="font-size:7.7px">Cos 0.504→0.456 (p=1.00 NS)</text>
+  <line x1="38" y1="212" x2="438" y2="212" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="231" class="val" style="font-size:8.2px;fill:#059669">• Unseen Folio 5-Role JSD is already 0.025b globally (&gt;97% codex-wide role balance)</text>
+  <text x="40" y="250" class="axis" style="font-size:8.1px;fill:#1e293b">• Boundary Opener/Closer grammar is universal across sections (JSD 0.114b, p=0.11)</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Multi-Cue Decipherability MI Budget (exp88)</text>
+  <text x="152.0" y="326" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">MS 408 K=9 (39.2%)</text>
+  <rect x="160.0" y="317" width="60.4" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="225.4" y="326" class="val" style="font-size:7.7px">0.857b (Sub=0.69b, Aff=0.24b, Pos=0.07b)</text>
+  <text x="152.0" y="349" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Celsus 5-Cat (64.7%)</text>
+  <rect x="160.0" y="340" width="76.6" height="9.5" rx="2" fill="#059669"/>
+  <text x="241.6" y="349" class="val" style="font-size:7.7px">1.087b (Aff=1.01b, Sub=0.61b, Pos=0.00b)</text>
+  <text x="152.0" y="372" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Gate19 Roles (84.2%)</text>
+  <rect x="160.0" y="363" width="71.9" height="9.5" rx="2" fill="#0284c7"/>
+  <text x="236.9" y="372" class="val" style="font-size:7.7px">1.948/2.31b (Resid=0.37b)</text>
+  <text x="152.0" y="395" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Gate19 300-Concept</text>
+  <rect x="160.0" y="386" width="105.9" height="9.5" rx="2" fill="#d97706"/>
+  <text x="270.9" y="395" class="val" style="font-size:7.7px">4.168/6.06b (1.90b Unrecovered Resid)</text>
+  <line x1="38" y1="414" x2="438" y2="414" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="433" class="val" style="font-size:8.2px;fill:#1d4ed8">• Sub-stem spelling (0.693b) &gt; Affix (0.243b) &gt; Line Pos (0.066b; Latin Pos = 0.000b)</text>
+  <text x="40" y="452" class="axis" style="font-size:8.1px;fill:#b91c1c">• Quantifies exact information gap: roles/guilds recoverable (84%), ~1.9b lexical residual</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Intra-Scribe Twins &amp; @L Multiplicity (exp89)</text>
+  <text x="604.0" y="118" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Pooled All 5 Scribes</text>
+  <rect x="612.0" y="109" width="108.6" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="725.6" y="118" class="val" style="font-size:7.7px">28.6% Context Twins (cos&gt;=0.75)</text>
+  <text x="604.0" y="141" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Single Hand S1 Herb-A</text>
+  <rect x="612.0" y="132" width="59.8" height="9.5" rx="2" fill="#059669"/>
+  <text x="676.9" y="141" class="val" style="font-size:7.7px">15.8% Twins (intra-scribe)</text>
+  <text x="604.0" y="164" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Single Hand S2 Balneo</text>
+  <rect x="612.0" y="155" width="66.4" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="683.4" y="164" class="val" style="font-size:7.7px">17.5% Twins (intra-scribe)</text>
+  <text x="604.0" y="187" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Single Hand S3 Q20</text>
+  <rect x="612.0" y="178" width="61.4" height="9.5" rx="2" fill="#0284c7"/>
+  <text x="678.4" y="187" class="val" style="font-size:7.7px">16.1% Twins (matches Naibbe 16.8%)</text>
+  <line x1="480" y1="206" x2="882" y2="206" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="225" class="val" style="font-size:8.2px;fill:#059669">• @L Diagram Stems: 91.3% (199/218) single-domain; cross-domain slot std p=0.14 NS</text>
+  <text x="482" y="244" class="axis" style="font-size:8.1px;fill:#1e293b">• Currier A↔B Near ED(1..2) vs Far ED(&gt;=4) Bridge Cos: 0.782 vs 0.785 (p=0.75 NS)</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Exact-Normalized Generative Showdown (exp90)</text>
+  <text x="594.0" y="328" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">M1 Surface Bigram</text>
+  <rect x="602.0" y="318.5" width="14.4" height="10" rx="2" fill="#d97706"/>
+  <text x="621.4" y="328" class="val" style="font-size:7.7px">12.1341 b/t (MDL 16.90, +12828p)</text>
+  <text x="594.0" y="352" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">M2 Static 5-Slot</text>
+  <rect x="602.0" y="342.5" width="36.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="643.1" y="352" class="val" style="font-size:7.7px">12.1064 b/t (+868b vs Unigram)</text>
+  <text x="594.0" y="376" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">M3 Procedural Graph</text>
+  <rect x="602.0" y="366.5" width="113.9" height="10" rx="2" fill="#059669"/>
+  <text x="720.9" y="376" class="val" style="font-size:7.7px">12.0071 b/t (MDL 12.43, +1130p)</text>
+  <line x1="480" y1="396" x2="882" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="416" class="val" style="font-size:8.2px;fill:#059669">• M3 beats M1 Surface Bigram on 8/8 Even Quires (+2386.3b raw, p=0.0039)</text>
+  <text x="482" y="435" class="val" style="font-size:8.2px;fill:#1d4ed8">• M3 Procedural Graph+Domino beats M2 Static Slot on 8/8 Quires (+1865.3b, p=0.0039)</text>
+  <text x="482" y="454" class="axis" style="font-size:8.1px;fill:#1e293b">• Zero-Param Macer 11c PMI Graph: Rank 10/120 vs scrambled bijections (p=0.0833)</text>
+  <text x="28" y="502" class="note">Takeaway: Procedural 5-role + morphology + domino compresses 8/8 blind Even Quires (+2,386b vs Bigram, 11x fewer params) while bounding exact lexical residual.</text>
+</svg>

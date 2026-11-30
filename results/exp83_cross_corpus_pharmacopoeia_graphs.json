@@ -1,0 +1,188 @@
+{
+  "frozen_calibration_bijection": [
+    2,
+    0,
+    1,
+    3,
+    4
+  ],
+  "calibration_source": "Celsus_BookV_SimpleDrugs x Voynich_MS408_OddQuires",
+  "blind_target": "Voynich_MS408_EvenQuires",
+  "corpora": {
+    "Celsus_BookVI_OrganRemedies": {
+      "frozen_odd_bijection_pearson_r": 0.9425,
+      "frozen_bijection_rank_of_120": 1,
+      "exact_120perm_p_frozen_bijection": 0.00833,
+      "marginal_controlled_pmi_r": 0.5279,
+      "marginal_controlled_pmi_rank_of_120": 7,
+      "marginal_controlled_pmi_exact_p": 0.05833,
+      "best_unconstrained_r": 0.9425,
+      "best_unconstrained_perm": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "fwd_over_bwd_flow_ratio": 1.0849,
+      "group": "positive_pharma",
+      "language": "latin",
+      "n_tagged_transitions": 7017
+    },
+    "Macer_Floridus_DeViribusHerbarum_11c": {
+      "frozen_odd_bijection_pearson_r": 0.9594,
+      "frozen_bijection_rank_of_120": 3,
+      "exact_120perm_p_frozen_bijection": 0.025,
+      "marginal_controlled_pmi_r": 0.7328,
+      "marginal_controlled_pmi_rank_of_120": 4,
+      "marginal_controlled_pmi_exact_p": 0.03333,
+      "best_unconstrained_r": 0.9669,
+      "best_unconstrained_perm": [
+        4,
+        0,
+        1,
+        3,
+        2
+      ],
+      "fwd_over_bwd_flow_ratio": 0.9922,
+      "group": "positive_pharma",
+      "language": "latin",
+      "n_tagged_transitions": 4117
+    },
+    "Pliny_NaturalisHistoria_XXV_XXVI": {
+      "frozen_odd_bijection_pearson_r": 0.9348,
+      "frozen_bijection_rank_of_120": 1,
+      "exact_120perm_p_frozen_bijection": 0.00833,
+      "marginal_controlled_pmi_r": 0.4657,
+      "marginal_controlled_pmi_rank_of_120": 9,
+      "marginal_controlled_pmi_exact_p": 0.075,
+      "best_unconstrained_r": 0.9348,
+      "best_unconstrained_perm": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "fwd_over_bwd_flow_ratio": 1.0106,
+      "group": "positive_pharma",
+      "language": "latin",
+      "n_tagged_transitions": 6472
+    },
+    "Apicius_DeReCoquinaria_LibriI_III": {
+      "frozen_odd_bijection_pearson_r": 0.8712,
+      "frozen_bijection_rank_of_120": 1,
+      "exact_120perm_p_frozen_bijection": 0.00833,
+      "marginal_controlled_pmi_r": 0.4684,
+      "marginal_controlled_pmi_rank_of_120": 15,
+      "marginal_controlled_pmi_exact_p": 0.125,
+      "best_unconstrained_r": 0.8712,
+      "best_unconstrained_perm": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "fwd_over_bwd_flow_ratio": 0.9801,
+      "group": "positive_pharma",
+      "language": "latin",
+      "n_tagged_transitions": 1133
+    },
+    "Chinese_Shennong_And_Bencao_Pharmacopoeia": {
+      "frozen_odd_bijection_pearson_r": 0.35,
+      "frozen_bijection_rank_of_120": 23,
+      "exact_120perm_p_frozen_bijection": 0.19167,
+      "marginal_controlled_pmi_r": 0.1712,
+      "marginal_controlled_pmi_rank_of_120": 26,
+      "marginal_controlled_pmi_exact_p": 0.21667,
+      "best_unconstrained_r": 0.8358,
+      "best_unconstrained_perm": [
+        4,
+        3,
+        1,
+        2,
+        0
+      ],
+      "fwd_over_bwd_flow_ratio": 0.9564,
+      "group": "positive_pharma",
+      "language": "chinese",
+      "n_tagged_transitions": 30859
+    },
+    "Celsus_BooksVII_VIII_Surgery_NegCtrl": {
+      "frozen_odd_bijection_pearson_r": 0.885,
+      "frozen_bijection_rank_of_120": 1,
+      "exact_120perm_p_frozen_bijection": 0.00833,
+      "marginal_controlled_pmi_r": 0.1752,
+      "marginal_controlled_pmi_rank_of_120": 31,
+      "marginal_controlled_pmi_exact_p": 0.25833,
+      "best_unconstrained_r": 0.885,
+      "best_unconstrained_perm": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "fwd_over_bwd_flow_ratio": 1.0736,
+      "group": "negative_control",
+      "language": "latin",
+      "n_tagged_transitions": 6989
+    },
+    "Isidore_Etymologiae_LiberXVII_NegCtrl": {
+      "frozen_odd_bijection_pearson_r": 0.8794,
+      "frozen_bijection_rank_of_120": 3,
+      "exact_120perm_p_frozen_bijection": 0.025,
+      "marginal_controlled_pmi_r": 0.3301,
+      "marginal_controlled_pmi_rank_of_120": 17,
+      "marginal_controlled_pmi_exact_p": 0.14167,
+      "best_unconstrained_r": 0.8869,
+      "best_unconstrained_perm": [
+        4,
+        3,
+        1,
+        0,
+        2
+      ],
+      "fwd_over_bwd_flow_ratio": 1.0765,
+      "group": "negative_control",
+      "language": "latin",
+      "n_tagged_transitions": 2820
+    },
+    "Vitruvius_DeArchitectura_LiberII_NegCtrl": {
+      "frozen_odd_bijection_pearson_r": 0.8636,
+      "frozen_bijection_rank_of_120": 1,
+      "exact_120perm_p_frozen_bijection": 0.00833,
+      "marginal_controlled_pmi_r": -0.0313,
+      "marginal_controlled_pmi_rank_of_120": 68,
+      "marginal_controlled_pmi_exact_p": 0.56667,
+      "best_unconstrained_r": 0.8636,
+      "best_unconstrained_perm": [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      "fwd_over_bwd_flow_ratio": 1.0754,
+      "group": "negative_control",
+      "language": "latin",
+      "n_tagged_transitions": 2010
+    }
+  },
+  "group_comparison": {
+    "n_positive_pharma_corpora": 5,
+    "n_positive_pharma_sig_005": 4,
+    "mean_positive_pharma_frozen_r": 0.8116,
+    "n_negative_control_corpora": 3,
+    "n_negative_control_sig_005": 3,
+    "mean_negative_control_frozen_r": 0.876,
+    "mw_p_pharma_gt_negctrl": 0.2857142857142857,
+    "mean_positive_pharma_pmi_r": 0.4732,
+    "mean_latin_pharma_pmi_r": 0.5487,
+    "mean_negative_control_pmi_r": 0.158,
+    "mw_p_pmi_pharma_gt_negctrl": 0.07142857142857142,
+    "mw_p_latin_pharma_pmi_gt_negctrl": 0.02857142857142857,
+    "non_celsus_4pharma_fisher_combined_p": 0.0002262105244481742
+  }
+}

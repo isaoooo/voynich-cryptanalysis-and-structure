@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 22: Cross-Corpus Pharmacopoeia PMI Graphs (exp83), Pre-Registered &#x27;ary&#x27; Discrimination &amp; 569-Stem Ledger (exp84), Cross-Scribe Drift &amp; Inverse Vision (exp85), and Dante Verse OMP Sparsity (exp86)">
+  <title>Figure 22: Cross-Corpus Pharmacopoeia PMI Graphs (exp83), Pre-Registered &#x27;ary&#x27; Discrimination &amp; 569-Stem Ledger (exp84), Cross-Scribe Drift &amp; Inverse Vision (exp85), and Dante Verse OMP Sparsity (exp86)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 22 — Herbal PMI Graphs (exp83), &apos;ary&apos; &amp; 569-Stem Ledger (exp84), Scribe Drift (exp85) &amp; Dante Sparsity (exp86)</text>
+  <text x="28" y="53" class="note">Marginal-controlled Transition PMI removes Latin noun-hub inflation; astro/ring labels falsify plant-organ &apos;ary&apos;; k=1 separates MS 408 from Dante verse.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Marginal-Controlled Transition PMI vs. Controls (exp83)</text>
+  <text x="154.0" y="116" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Macer Floridus 11c</text>
+  <rect x="162.0" y="107" width="128.2" height="9.5" rx="2" fill="#059669"/>
+  <text x="295.2" y="116" class="val" style="font-size:7.8px">PMI r=+0.733 (p=0.033)</text>
+  <text x="154.0" y="137" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Celsus VI Remedies</text>
+  <rect x="162.0" y="128" width="92.4" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="259.4" y="137" class="val" style="font-size:7.8px">PMI r=+0.528 (raw +0.943)</text>
+  <text x="154.0" y="158" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Apicius / Pliny Avg</text>
+  <rect x="162.0" y="149" width="81.7" height="9.5" rx="2" fill="#0284c7"/>
+  <text x="248.7" y="158" class="val" style="font-size:7.8px">PMI r=+0.467 (+0.468/+0.466)</text>
+  <text x="154.0" y="179" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Celsus Surgery Ctrl</text>
+  <rect x="162.0" y="170" width="30.7" height="9.5" rx="2" fill="#d97706"/>
+  <text x="197.7" y="179" class="val" style="font-size:7.8px">PMI r=+0.175 (p=0.258 NS)</text>
+  <text x="154.0" y="200" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Vitruvius Arch Ctrl</text>
+  <rect x="162.0" y="191" width="5.2" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="172.2" y="200" class="val" style="font-size:7.8px">PMI r=-0.031 (p=0.567 NS)</text>
+  <line x1="38" y1="218" x2="438" y2="218" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="236" class="val" style="font-size:8.2px;fill:#059669">• Latin Pharma vs Non-Recipe Controls: PMI r=+0.549 vs +0.158 (MW p=0.0286)</text>
+  <text x="40" y="253" class="axis" style="font-size:8.1px;fill:#1e293b">• Exposes raw P(b|a) Latin noun-hub confound (Vitruvius raw +0.864 → PMI -0.031)</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. &apos;ary&apos; 4-Way Discrimination &amp; 569-Stem Ledger (exp84)</text>
+  <text x="148.0" y="328" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">&#x27;ary&#x27; Astro+Ring</text>
+  <rect x="156.0" y="318.5" width="54.0" height="10" rx="2" fill="#059669"/>
+  <text x="215.0" y="328" class="val" style="font-size:7.9px">12x (@Lz=9, @RC=3) — H4 Survives</text>
+  <text x="148.0" y="352" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">&#x27;ary&#x27; Plant @Lf</text>
+  <rect x="156.0" y="342.5" width="9.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="170.0" y="352" class="val" style="font-size:7.9px">2x (@Lc=0) — H1/H3 Falsified</text>
+  <text x="148.0" y="376" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">&#x27;aly&#x27; Astro+Ring</text>
+  <rect x="156.0" y="366.5" width="130.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="291.5" y="376" class="val" style="font-size:7.9px">29x (@Lz=14, @RC=15 vs @Lf=2)</text>
+  <line x1="38" y1="396" x2="438" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="416" class="val" style="font-size:8.2px;fill:#1d4ed8">• Ledger (569 Stems): 97 Tier-A, 158 Tier-B, 273 Tier-C, 41 Tier-D</text>
+  <text x="40" y="435" class="axis" style="font-size:8.2px;fill:#1e293b">• Hard Epistemic Cap: 85.0/100 absent bilingual cribs (0 exact species IDs claimed)</text>
+  <text x="40" y="454" class="axis" style="font-size:8.1px;fill:#059669">• Explains Exp82C: &apos;ary&apos; (Even pos=0.901) &amp; &apos;aly&apos; (0.710) are cross-domain closers</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Cross-Scribe Habit Drift &amp; Inverse Vision Null (exp85)</text>
+  <text x="582.0" y="119" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">S3 Q20 Recipes</text>
+  <rect x="590.0" y="108" width="103.5" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="590.0" y="116" width="46.0" height="6" rx="1.5" fill="#059669"/>
+  <text x="699.5" y="119" class="val" style="font-size:7.8px">Topic +0.828 &gt; Habit +0.368</text>
+  <text x="582.0" y="146" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">S2 Q13 Balneo</text>
+  <rect x="590.0" y="135" width="77.2" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="590.0" y="143" width="96.3" height="6" rx="1.5" fill="#059669"/>
+  <text x="692.3" y="146" class="val" style="font-size:7.8px">Habit +0.770 &gt; Topic +0.618</text>
+  <text x="582.0" y="173" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">S1 Herbal Early</text>
+  <rect x="590.0" y="162" width="39.9" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="590.0" y="170" width="87.1" height="6" rx="1.5" fill="#059669"/>
+  <text x="683.1" y="173" class="val" style="font-size:7.8px">Habit +0.697 &gt; Topic +0.319</text>
+  <line x1="480" y1="194" x2="882" y2="194" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="212" class="axis" style="font-size:8.2px;fill:#1e293b">• Blue = Rare-Stem Topic Top↔Bot r | Green = Disjoint 12-Feature Habit Top↔Bot r</text>
+  <text x="482" y="231" class="val" style="font-size:8.2px;fill:#b91c1c">• Blind LOQO K=4 Visual Archetype Gain: -0.0164 (n=106, p=1.00 NS)</text>
+  <text x="482" y="250" class="axis" style="font-size:8.1px;fill:#1e293b">• Stratified Visual Root Scan: 0/110 Herbal stems survive BH-FDR &lt; 0.05 (min q=0.566)</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Dante Verse Sparsity &amp; Slot Substitutability (exp86)</text>
+  <text x="610.0" y="328" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">MS 408 OMP k=1 Rule</text>
+  <rect x="618.0" y="318.5" width="84.9" height="10" rx="2" fill="#059669"/>
+  <text x="707.9" y="328" class="val" style="font-size:7.8px">r=+0.447 (89.5% of Full Ridge)</text>
+  <text x="610.0" y="352" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">Dante Verse OMP k=1</text>
+  <rect x="618.0" y="342.5" width="4.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="627.0" y="352" class="val" style="font-size:7.8px">r=+0.000 (0.0% at k=1; k=8: +0.213)</text>
+  <text x="610.0" y="376" text-anchor="end" class="axis" style="font-size:8.3px;fill:#1e293b">Currier A↔B Subst r</text>
+  <rect x="618.0" y="366.5" width="51.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="674.2" y="376" class="val" style="font-size:7.8px">r=+0.269 (p=2.8e-111, n=116)</text>
+  <line x1="480" y1="396" x2="882" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="416" class="val" style="font-size:8.2px;fill:#059669">• Exact Same-Slot (|dPos|&lt;=0.03) Bilateral JSD: Same-Coda 0.4534b vs 0.4855b (p=1.3e-09)</text>
+  <text x="482" y="435" class="axis" style="font-size:8.2px;fill:#1e293b">• Natural poetic rhyme (Dante) spreads weak cues across dozens of endings (0% at k=1)</text>
+  <text x="482" y="454" class="axis" style="font-size:8.1px;fill:#1d4ed8">• MS 408 concentrates 89.5% of OOV positional variance into a single productive rule</text>
+  <text x="28" y="502" class="note">Takeaway: Transition PMI isolates 11c herbal procedure; &apos;ary&apos; is a cross-domain closer; S1/S2 habits drift; k=1 separates MS 408 from Dante verse.</text>
+</svg>

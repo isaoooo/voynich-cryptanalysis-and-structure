@@ -118,6 +118,12 @@ def run_fdr_and_integrity_audit() -> dict:
     r80 = load("exp80_lexicon_stability_and_minimal_rules.json")
     r81 = load("exp81_quire20_drift_decomposition.json")
     r82 = load("exp82_relational_and_one_root_challenge.json")
+    r83 = load("exp83_cross_corpus_pharmacopoeia_graphs.json")
+    r85 = load("exp85_scribe_drift_and_inverse_vision.json")
+    r86 = load("exp86_dante_sparsity_substitutability_and_allomorphy.json")
+    r87 = load("exp87_blind_folio_content_prediction.json")
+    r89 = load("exp89_synonymy_vs_polysemy_strata.json")
+    r90 = load("exp90_semantic_generative_comparison.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -274,6 +280,22 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp82B_blind_loqo_botanical_part_to_gmm_cluster_fdr_null", "null_result", float(r82["82B_blind_loqo_botanical_part_to_stem_cluster"]["min_bh_fdr_q_across_9_clusters"])),
         ("exp82C_top5_gold_anchor_blind_even_label_L_enrichment_perm", "positive_claim", float(r82["82C_preregistered_one_root_and_top5_anchor_challenge"]["top5_pooled_blind_even_L_perm_p"])),
         ("exp82C_one_root_ary_blind_even_visual_scan_null", "null_result", float(r82["82C_preregistered_one_root_and_top5_anchor_challenge"]["candidates"][0]["blind_even_visual_one_sided_perm_p"])),
+        ("exp83B_macer_floridus_11c_marginal_pmi_graph_120perm", "positive_claim", float(r83["corpora"]["Macer_Floridus_DeViribusHerbarum_11c"]["marginal_controlled_pmi_exact_p"])),
+        ("exp83B_latin_pharma_vs_negctrl_pmi_mw", "positive_claim", float(r83["group_comparison"]["mw_p_latin_pharma_pmi_gt_negctrl"])),
+        ("exp83B_vitruvius_architecture_pmi_negctrl_null", "null_result", float(r83["corpora"]["Vitruvius_DeArchitectura_LiberII_NegCtrl"]["marginal_controlled_pmi_exact_p"])),
+        ("exp85A_scribe2_quire13_orthographic_habit_landscape_spearman", "positive_claim", float(r85["85A_cross_scribe_singulion_drift"]["Scribe2_Quire13_Balneological_5Sing"]["habit_top_vs_bot_p"])),
+        ("exp85A_scribe1_herbal_early_orthographic_habit_landscape_spearman", "positive_claim", float(r85["85A_cross_scribe_singulion_drift"]["Scribe1_HerbalA_EarlyQuires_6Sing"]["habit_top_vs_bot_p"])),
+        ("exp85B_blind_loqo_visual_archetype_stem_gain_null", "null_result", float(r85["85B_inverse_visual_archetype_loqo"]["wilcoxon_p_greater"])),
+        ("exp85B_herbal_110stems_visual_root_stratified_fdr_null", "null_result", float(r85["85B_inverse_visual_archetype_loqo"]["min_bh_fdr_q"])),
+        ("exp86B_same_slot_coda_context_substitutability_mw", "positive_claim", float(r86["86B_same_slot_bilateral_substitutability"]["mw_p_same_coda_lt_diff_coda"])),
+        ("exp86B_currier_ab_pairwise_substitutability_spearman", "positive_claim", float(r86["86B_same_slot_bilateral_substitutability"]["currier_ab_substitutability_p"])),
+        ("exp87_loqo_folio_5role_mix_codicological_wilcoxon", "positive_claim", float(r87["T1_functional_5role_mix"]["wilcoxon_p_m2_vs_m0"])),
+        ("exp87_loqo_folio_k9_cluster_mix_codicological_wilcoxon", "positive_claim", float(r87["T3_k9_cluster_mixture"]["wilcoxon_p_m2_vs_m0"])),
+        ("exp87_loqo_folio_visual_scan_content_stem_gain_null", "null_result", float(r87["T4_rare_medium_content_stems_250d"]["wilcoxon_p_visual_scan_gain"])),
+        ("exp89A_currier_ab_orthographic_minimal_pair_allomorph_null", "null_result", float(r89["89A_cross_dialect_allomorph_twins"]["mw_p_near_gt_far"])),
+        ("exp89B_multidomain_diagram_label_prose_slot_dispersion_null", "null_result", float(r89["89B_diagram_label_multiplicity"]["mw_p_two_sided_pos_std"])),
+        ("exp90A_procedural_role_graph_vs_surface_bigram_even_quires_wilcoxon", "positive_claim", float(r90["even_quire_comparisons"]["M3_vs_M1_wilcoxon_p"])),
+        ("exp90A_procedural_role_graph_vs_static_slot_even_quires_wilcoxon", "positive_claim", float(r90["even_quire_comparisons"]["M3_vs_M2_wilcoxon_p"])),
     ]
 
     raw_ps = [t[2] for t in tests]

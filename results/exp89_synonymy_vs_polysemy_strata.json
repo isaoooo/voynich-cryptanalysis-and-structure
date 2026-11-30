@@ -1,0 +1,134 @@
+{
+  "89A_cross_dialect_allomorph_twins": {
+    "n_currier_a_biased_stems": 26,
+    "n_currier_b_biased_stems": 124,
+    "n_bridge_context_stems": 50,
+    "mean_bridge_cos_near_orthographic_ed1_2": 0.7821,
+    "mean_bridge_cos_far_orthographic_ed_ge4": 0.7849,
+    "n_near_pairs": 63,
+    "n_far_pairs": 778,
+    "mw_p_near_gt_far": 0.7458112813531225,
+    "top_10_allomorph_candidates": [
+      {
+        "stem_A": "sho",
+        "stem_B": "shey",
+        "edit_dist": 2,
+        "bridge_cos": 0.9416,
+        "pos_A": 0.309,
+        "pos_B": 0.387
+      },
+      {
+        "stem_A": "chol",
+        "stem_B": "ol",
+        "edit_dist": 2,
+        "bridge_cos": 0.9312,
+        "pos_A": 0.414,
+        "pos_B": 0.49
+      },
+      {
+        "stem_A": "chol",
+        "stem_B": "qol",
+        "edit_dist": 2,
+        "bridge_cos": 0.9105,
+        "pos_A": 0.414,
+        "pos_B": 0.43
+      },
+      {
+        "stem_A": "tchy",
+        "stem_B": "teey",
+        "edit_dist": 2,
+        "bridge_cos": 0.8925,
+        "pos_A": 0.408,
+        "pos_B": 0.441
+      },
+      {
+        "stem_A": "okchy",
+        "stem_B": "kechy",
+        "edit_dist": 2,
+        "bridge_cos": 0.8856,
+        "pos_A": 0.454,
+        "pos_B": 0.387
+      },
+      {
+        "stem_A": "cthody",
+        "stem_B": "chedy",
+        "edit_dist": 2,
+        "bridge_cos": 0.8625,
+        "pos_A": 0.564,
+        "pos_B": 0.502
+      },
+      {
+        "stem_A": "cthody",
+        "stem_B": "chdy",
+        "edit_dist": 2,
+        "bridge_cos": 0.8619,
+        "pos_A": 0.564,
+        "pos_B": 0.575
+      },
+      {
+        "stem_A": "dan",
+        "stem_B": "kam",
+        "edit_dist": 2,
+        "bridge_cos": 0.8563,
+        "pos_A": 0.879,
+        "pos_B": 0.891
+      },
+      {
+        "stem_A": "choy",
+        "stem_B": "shey",
+        "edit_dist": 2,
+        "bridge_cos": 0.8556,
+        "pos_A": 0.365,
+        "pos_B": 0.387
+      },
+      {
+        "stem_A": "tchol",
+        "stem_B": "chl",
+        "edit_dist": 2,
+        "bridge_cos": 0.852,
+        "pos_A": 0.494,
+        "pos_B": 0.479
+      }
+    ]
+  },
+  "89B_diagram_label_multiplicity": {
+    "domain_distinct_stem_counts": {
+      "Botanical_Lf": 165,
+      "ApothecaryJar_Lc": 34,
+      "AstroZodiac_LzLa": 38
+    },
+    "n_total_distinct_label_stems": 218,
+    "n_single_domain_stems": 199,
+    "n_multi_domain_stems": 19,
+    "pct_single_domain": 91.28,
+    "mean_prose_pos_std_single_domain": 0.2944,
+    "mean_prose_pos_std_multi_domain": 0.2804,
+    "mw_p_two_sided_pos_std": 0.14391189388210857
+  },
+  "89C_within_scribe_vs_pooled_twins": {
+    "Pooled_All5Scribes_FullCodex": {
+      "n_frequent_types": 280,
+      "mean_nearest_neighbor_ctx_cos": 0.6552,
+      "pct_high_synonym_twins_cos_ge_075": 28.57,
+      "mean_normalized_context_entropy": 0.6503
+    },
+    "SingleHand_Scribe1_HerbalA": {
+      "n_frequent_types": 127,
+      "mean_nearest_neighbor_ctx_cos": 0.5967,
+      "pct_high_synonym_twins_cos_ge_075": 15.75,
+      "mean_normalized_context_entropy": 0.5717
+    },
+    "SingleHand_Scribe2_BalneologicalB": {
+      "n_frequent_types": 103,
+      "mean_nearest_neighbor_ctx_cos": 0.6161,
+      "pct_high_synonym_twins_cos_ge_075": 17.48,
+      "mean_normalized_context_entropy": 0.6001
+    },
+    "SingleHand_Scribe3_Quire20_Recipes": {
+      "n_frequent_types": 161,
+      "mean_nearest_neighbor_ctx_cos": 0.6147,
+      "pct_high_synonym_twins_cos_ge_075": 16.15,
+      "mean_normalized_context_entropy": 0.5795
+    }
+  }
+}

@@ -32,13 +32,13 @@
   <text x="40" y="298" class="subtitle">B. 569-Stem Stability Tiers &amp; 8-Rule OOV Checklist (exp80)</text>
   <text x="158.0" y="328" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">Full 368-D Ridge (Raw)</text>
   <rect x="166.0" y="318.5" width="95.9" height="10" rx="2" fill="#2563eb"/>
-  <text x="266.9" y="328" class="val" style="font-size:7.9px">r=+0.619 (100% baseline (p=0.0002))</text>
+  <text x="266.9" y="328" class="val" style="font-size:7.9px">r=+0.619 (100% baseline, p=0.0002)</text>
   <text x="158.0" y="352" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">8-Rule Mental (Raw)</text>
   <rect x="166.0" y="342.5" width="81.6" height="10" rx="2" fill="#059669"/>
-  <text x="252.6" y="352" class="val" style="font-size:7.9px">r=+0.527 (85.1% of Ridge (p=0.0002))</text>
+  <text x="252.6" y="352" class="val" style="font-size:7.9px">r=+0.527 (85.1% of Ridge, p=0.0002)</text>
   <text x="158.0" y="376" text-anchor="end" class="axis" style="font-size:8.4px;fill:#1e293b">8-Rule Mental (Peeled)</text>
   <rect x="166.0" y="366.5" width="70.9" height="10" rx="2" fill="#0d9488"/>
-  <text x="241.9" y="376" class="val" style="font-size:7.9px">r=+0.458 (84.6% of Ridge (p=0.0002))</text>
+  <text x="241.9" y="376" class="val" style="font-size:7.9px">r=+0.458 (84.6% of Ridge, p=0.0002)</text>
   <line x1="38" y1="396" x2="440" y2="396" stroke="#cbd5e1" stroke-width="1"/>
   <text x="40" y="416" class="val" style="font-size:8.3px;fill:#1d4ed8">• 569 Stems: 107 GOLD_ANCHOR, 170 STABLE_ROLE, 201 CONTEXT_SHIFT, 91 LOCAL</text>
   <text x="40" y="435" class="axis" style="font-size:8.2px;fill:#1e293b">• Same-Pos Continuation JSD: Same-Terminal 0.0469 vs Diff 0.0895 (p=2.1e-137)</text>
@@ -56,7 +56,7 @@
   <text x="698.9" y="170" class="val" style="font-size:7.9px">r=+0.506 (p=4.8e-48)</text>
   <line x1="480" y1="190" x2="882" y2="190" stroke="#cbd5e1" stroke-width="1"/>
   <text x="482" y="210" class="axis" style="font-size:8.3px;fill:#1e293b">• Disjoint Top-Half vs Bottom-Half folio split across all 6! = 720 singulion permutations</text>
-  <text x="482" y="229" class="val" style="font-size:8.3px;fill:#1d4ed8">• Joint Production Trajectory: T.1 → T.6 → T.2 → T.3 → T.5 → T.4 (f103/116 → f108/111 → f104..f106)</text>
+  <text x="482" y="229" class="val" style="font-size:8.3px;fill:#1d4ed8">• Joint Trajectory: T.1 → T.6 → T.2 → T.3 → T.5 → T.4 (f103/116 .. f106/113)</text>
   <text x="482" y="248" class="axis" style="font-size:8.2px;fill:#059669">• Closed-class Scribe-3 habits (-eedy, qo-, comma, -m) co-drift with rare recipe vocabulary</text>
   <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="482" y="298" class="subtitle">D. Celsus Procedural Graph &amp; One-Root Challenge (exp82)</text>

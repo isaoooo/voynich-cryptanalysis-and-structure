@@ -1,0 +1,175 @@
+{
+  "86A_omp_oov_sparsity_vs_dante_verse": {
+    "Voynich_MS408_Real": {
+      "n_train_types": 498,
+      "n_blind_oov_types": 122,
+      "n_candidate_features": 225,
+      "full_ridge_oov_r": 0.4991,
+      "omp_curve": [
+        {
+          "k_rules": 1,
+          "oov_spearman_r": 0.4468,
+          "pct_of_full_ridge": 89.5
+        },
+        {
+          "k_rules": 2,
+          "oov_spearman_r": 0.473,
+          "pct_of_full_ridge": 94.8
+        },
+        {
+          "k_rules": 3,
+          "oov_spearman_r": 0.4461,
+          "pct_of_full_ridge": 89.4
+        },
+        {
+          "k_rules": 5,
+          "oov_spearman_r": 0.4705,
+          "pct_of_full_ridge": 94.3
+        },
+        {
+          "k_rules": 8,
+          "oov_spearman_r": 0.4439,
+          "pct_of_full_ridge": 88.9
+        },
+        {
+          "k_rules": 15,
+          "oov_spearman_r": 0.4602,
+          "pct_of_full_ridge": 92.2
+        },
+        {
+          "k_rules": 40,
+          "oov_spearman_r": 0.4545,
+          "pct_of_full_ridge": 91.1
+        }
+      ]
+    },
+    "Dante_Inferno_Authentic_Verse": {
+      "n_train_types": 360,
+      "n_blind_oov_types": 24,
+      "n_candidate_features": 240,
+      "full_ridge_oov_r": 0.297,
+      "omp_curve": [
+        {
+          "k_rules": 1,
+          "oov_spearman_r": 0.0,
+          "pct_of_full_ridge": 0.0
+        },
+        {
+          "k_rules": 2,
+          "oov_spearman_r": 0.0762,
+          "pct_of_full_ridge": 25.7
+        },
+        {
+          "k_rules": 3,
+          "oov_spearman_r": 0.0762,
+          "pct_of_full_ridge": 25.7
+        },
+        {
+          "k_rules": 5,
+          "oov_spearman_r": 0.3848,
+          "pct_of_full_ridge": 129.5
+        },
+        {
+          "k_rules": 8,
+          "oov_spearman_r": 0.2135,
+          "pct_of_full_ridge": 71.9
+        },
+        {
+          "k_rules": 15,
+          "oov_spearman_r": 0.2005,
+          "pct_of_full_ridge": 67.5
+        },
+        {
+          "k_rules": 40,
+          "oov_spearman_r": 0.1935,
+          "pct_of_full_ridge": 65.2
+        }
+      ]
+    },
+    "Celsus_Latin_Wrapped_Prose": {
+      "n_train_types": 1125,
+      "n_blind_oov_types": 116,
+      "n_candidate_features": 553,
+      "full_ridge_oov_r": -0.0222,
+      "omp_curve": [
+        {
+          "k_rules": 1,
+          "oov_spearman_r": 0.0,
+          "pct_of_full_ridge": 0.0
+        },
+        {
+          "k_rules": 2,
+          "oov_spearman_r": 0.0,
+          "pct_of_full_ridge": 0.0
+        },
+        {
+          "k_rules": 3,
+          "oov_spearman_r": 0.0,
+          "pct_of_full_ridge": 0.0
+        },
+        {
+          "k_rules": 5,
+          "oov_spearman_r": -0.0421,
+          "pct_of_full_ridge": -189.6
+        },
+        {
+          "k_rules": 8,
+          "oov_spearman_r": -0.1335,
+          "pct_of_full_ridge": -600.5
+        },
+        {
+          "k_rules": 15,
+          "oov_spearman_r": -0.0328,
+          "pct_of_full_ridge": -147.6
+        },
+        {
+          "k_rules": 40,
+          "oov_spearman_r": -0.0444,
+          "pct_of_full_ridge": -199.6
+        }
+      ]
+    }
+  },
+  "86B_same_slot_bilateral_substitutability": {
+    "n_frequent_stems_ge25": 186,
+    "mean_jsd_same_slot_same_coda_bits": 0.4534,
+    "mean_jsd_same_slot_diff_coda_bits": 0.4855,
+    "mean_jsd_distant_slot_bits": 0.5487,
+    "mw_p_same_coda_lt_diff_coda": 1.2647722600729287e-09,
+    "n_shared_currier_ab_stems": 116,
+    "currier_ab_substitutability_spearman_r": 0.2694,
+    "currier_ab_substitutability_p": 2.75929392501811e-111
+  },
+  "86C_homophony_vs_polysemy_comparison": {
+    "Voynich_MS408_Peeled_Stems": {
+      "n_frequent_types": 280,
+      "mean_nearest_neighbor_ctx_cos": 0.6552,
+      "pct_high_synonym_twins_cos_ge_075": 28.57,
+      "mean_normalized_context_entropy": 0.6503
+    },
+    "Voynich_MS408_Raw_Words": {
+      "n_frequent_types": 341,
+      "mean_nearest_neighbor_ctx_cos": 0.5635,
+      "pct_high_synonym_twins_cos_ge_075": 10.26,
+      "mean_normalized_context_entropy": 0.5903
+    },
+    "Celsus_Medical_Latin": {
+      "n_frequent_types": 328,
+      "mean_nearest_neighbor_ctx_cos": 0.6292,
+      "pct_high_synonym_twins_cos_ge_075": 20.43,
+      "mean_normalized_context_entropy": 0.4848
+    },
+    "Pliny_Naibbe_Verbose_Homophonic": {
+      "n_frequent_types": 238,
+      "mean_nearest_neighbor_ctx_cos": 0.5634,
+      "pct_high_synonym_twins_cos_ge_075": 16.81,
+      "mean_normalized_context_entropy": 0.5963
+    },
+    "Cipher_Gate19_Productive_Ledger": {
+      "n_frequent_types": 243,
+      "mean_nearest_neighbor_ctx_cos": 0.6793,
+      "pct_high_synonym_twins_cos_ge_075": 29.22,
+      "mean_normalized_context_entropy": 0.6453
+    }
+  }
+}

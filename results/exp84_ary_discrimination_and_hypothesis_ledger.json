@@ -1,0 +1,144 @@
+{
+  "84A_preregistered_4way_anchor_discrimination": {
+    "primary_stem": "ary",
+    "ary_nonbotanical_astro_ring_count": 12,
+    "anchors": {
+      "ary": {
+        "blind_even_P_count": 23,
+        "blind_even_L_count": 1,
+        "blind_even_mean_pos": 0.9006,
+        "blind_even_L_enrichment": 3.58,
+        "locus_breakdown": {
+          "plant_labels_Lf_bot": 2,
+          "container_labels_Lc": 0,
+          "astro_zodiac_labels_LzLa": 9,
+          "circular_rings_RC": 3,
+          "prose_herbal_H": 11,
+          "prose_pharma_P": 1,
+          "prose_recipes_S": 17,
+          "prose_balneo_B": 6
+        },
+        "hypothesis_tests": {
+          "H1_Botanical_Organ_Specific": "FALSIFIED: blind Even visual scan p=0.144 (r=+0.161) & astro/zodiac labels=9 vs plant labels=2",
+          "H2_Compounded_Recipe_Ingredient": "FALSIFIED: Blind Even mean_pos=0.901 (>0.70 closer zone) & @L enrichment=3.58x",
+          "H3_Apothecary_Container_Noun": "FALSIFIED: @Lc container labels=0/12",
+          "H4_CrossDomain_Nominal_Entry_Closer": "SUPPORTED: Blind Even pos=0.901, cross-domain @L (plant=2, astro/zodiac=9, rings=3), blind @L enrich=3.58x"
+        },
+        "surviving_hypotheses": [
+          "H4_CrossDomain_Nominal_Closer"
+        ]
+      },
+      "aly": {
+        "blind_even_P_count": 35,
+        "blind_even_L_count": 4,
+        "blind_even_mean_pos": 0.7099,
+        "blind_even_L_enrichment": 9.41,
+        "locus_breakdown": {
+          "plant_labels_Lf_bot": 2,
+          "container_labels_Lc": 0,
+          "astro_zodiac_labels_LzLa": 14,
+          "circular_rings_RC": 15,
+          "prose_herbal_H": 12,
+          "prose_pharma_P": 1,
+          "prose_recipes_S": 32,
+          "prose_balneo_B": 13
+        },
+        "hypothesis_tests": {
+          "H1_Botanical_Organ_Specific": "FALSIFIED: blind Even visual scan p=0.969 (r=-0.272) & astro/zodiac labels=14 vs plant labels=2",
+          "H2_Compounded_Recipe_Ingredient": "FALSIFIED: Blind Even mean_pos=0.710 (>0.70 closer zone) & @L enrichment=9.41x",
+          "H3_Apothecary_Container_Noun": "FALSIFIED: @Lc container labels=0/19",
+          "H4_CrossDomain_Nominal_Entry_Closer": "SUPPORTED: Blind Even pos=0.710, cross-domain @L (plant=2, astro/zodiac=14, rings=15), blind @L enrich=9.41x"
+        },
+        "surviving_hypotheses": [
+          "H4_CrossDomain_Nominal_Closer"
+        ]
+      },
+      "aldy": {
+        "blind_even_P_count": 26,
+        "blind_even_L_count": 1,
+        "blind_even_mean_pos": 0.7348,
+        "blind_even_L_enrichment": 3.17,
+        "locus_breakdown": {
+          "plant_labels_Lf_bot": 1,
+          "container_labels_Lc": 1,
+          "astro_zodiac_labels_LzLa": 4,
+          "circular_rings_RC": 5,
+          "prose_herbal_H": 13,
+          "prose_pharma_P": 4,
+          "prose_recipes_S": 8,
+          "prose_balneo_B": 6
+        },
+        "hypothesis_tests": {
+          "H1_Botanical_Organ_Specific": "FALSIFIED: blind Even visual scan p=0.393 (r=+0.046) & astro/zodiac labels=4 vs plant labels=1",
+          "H2_Compounded_Recipe_Ingredient": "FALSIFIED: Blind Even mean_pos=0.735 (>0.70 closer zone) & @L enrichment=3.17x",
+          "H3_Apothecary_Container_Noun": "FALSIFIED: @Lc container labels=1/7",
+          "H4_CrossDomain_Nominal_Entry_Closer": "SUPPORTED: Blind Even pos=0.735, cross-domain @L (plant=1, astro/zodiac=4, rings=5), blind @L enrich=3.17x"
+        },
+        "surviving_hypotheses": [
+          "H4_CrossDomain_Nominal_Closer"
+        ]
+      },
+      "okam": {
+        "blind_even_P_count": 20,
+        "blind_even_L_count": 0,
+        "blind_even_mean_pos": 0.8215,
+        "blind_even_L_enrichment": 0.0,
+        "locus_breakdown": {
+          "plant_labels_Lf_bot": 2,
+          "container_labels_Lc": 0,
+          "astro_zodiac_labels_LzLa": 2,
+          "circular_rings_RC": 1,
+          "prose_herbal_H": 17,
+          "prose_pharma_P": 0,
+          "prose_recipes_S": 12,
+          "prose_balneo_B": 0
+        },
+        "hypothesis_tests": {
+          "H1_Botanical_Organ_Specific": "FALSIFIED: blind Even visual scan p=0.540 (r=-0.019) & astro/zodiac labels=2 vs plant labels=2",
+          "H2_Compounded_Recipe_Ingredient": "FALSIFIED: Blind Even mean_pos=0.822 (>0.70 closer zone) & @L enrichment=0.00x",
+          "H3_Apothecary_Container_Noun": "FALSIFIED: @Lc container labels=0/4",
+          "H4_CrossDomain_Nominal_Entry_Closer": "SUPPORTED: Blind Even pos=0.822, cross-domain @L (plant=2, astro/zodiac=2, rings=1), blind @L enrich=0.00x"
+        },
+        "surviving_hypotheses": [
+          "H4_CrossDomain_Nominal_Closer"
+        ]
+      },
+      "ols": {
+        "blind_even_P_count": 10,
+        "blind_even_L_count": 0,
+        "blind_even_mean_pos": 0.7577,
+        "blind_even_L_enrichment": 0.0,
+        "locus_breakdown": {
+          "plant_labels_Lf_bot": 2,
+          "container_labels_Lc": 0,
+          "astro_zodiac_labels_LzLa": 2,
+          "circular_rings_RC": 0,
+          "prose_herbal_H": 10,
+          "prose_pharma_P": 5,
+          "prose_recipes_S": 5,
+          "prose_balneo_B": 4
+        },
+        "hypothesis_tests": {
+          "H1_Botanical_Organ_Specific": "FALSIFIED: blind Even visual scan p=0.044 (r=+0.254) & astro/zodiac labels=2 vs plant labels=2",
+          "H2_Compounded_Recipe_Ingredient": "FALSIFIED: Blind Even mean_pos=0.758 (>0.70 closer zone) & @L enrichment=0.00x",
+          "H3_Apothecary_Container_Noun": "FALSIFIED: @Lc container labels=0/4",
+          "H4_CrossDomain_Nominal_Entry_Closer": "SUPPORTED: Blind Even pos=0.758, cross-domain @L (plant=2, astro/zodiac=2, rings=0), blind @L enrich=0.00x"
+        },
+        "surviving_hypotheses": [
+          "H4_CrossDomain_Nominal_Closer"
+        ]
+      }
+    }
+  },
+  "84B_569stem_epistemic_hypothesis_ledger": {
+    "csv_path": "data/ms408_stem_hypothesis_ledger.csv",
+    "n_stems_scored": 569,
+    "hard_epistemic_cap_without_crib": 85.0,
+    "confidence_grade_counts": {
+      "TIER_A_STRUCTURAL_ANCHOR": 97,
+      "TIER_B_REPLICATED_ROLE": 158,
+      "TIER_C_CONTEXT_DEPENDENT": 273,
+      "TIER_D_LOCAL_UNCONFIRMED": 41
+    }
+  }
+}

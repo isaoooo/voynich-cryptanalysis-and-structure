@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v5.0.0)
-Executes all seventy-seven verification experiments + open stem-role lexicon CSV + FDR/SHA-256 audit + 17/18-gate `BENCHMARK.md` from scratch
-using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates vector SVGs in `figures/`.
+Master Reproducibility Runner (v5.2.0)
+Executes all ninety verification experiments + open stem-role & hypothesis ledger CSVs + FDR/SHA-256 audit + 19-gate `BENCHMARK.md` from scratch
+using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 23 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~21–28 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~3–6 min): runs core + exp42–exp77, FDR audit & figures from scratch
+    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~22–30 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~4–7 min): runs core + fast exp42–exp90, FDR/SHA-256 audit & 23 figures from scratch while reusing cached multi-codex sweeps
 """
 import argparse
 import json
@@ -98,6 +98,14 @@ from exp79_holdout_19gate_perplexity_and_productive_cipher import run_exp79
 from exp80_lexicon_stability_substitutability_and_minimal_oov_rules import run_exp80
 from exp81_quire20_singulion_drift_decomposition import run_exp81
 from exp82_preregistered_relational_and_one_root_challenge import run_exp82
+from exp83_cross_corpus_pharmacopoeia_graph_generalization import run_exp83
+from exp84_ary_hypothesis_discrimination_and_569stem_ledger import run_exp84
+from exp85_cross_scribe_orthographic_drift_and_inverse_vision import run_exp85
+from exp86_dante_omp_sparsity_substitutability_and_allomorphy import run_exp86
+from exp87_blind_folio_structural_content_prediction import run_exp87
+from exp88_information_theoretic_decipherability_budget import run_exp88
+from exp89_synonymy_homophony_vs_polysemy_across_strata import run_exp89
+from exp90_semantic_pharmacopoeia_generative_comparison import run_exp90
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -205,6 +213,14 @@ def main():
     r80 = run_exp80()
     r81 = run_exp81()
     r82 = run_exp82()
+    r83 = run_exp83()
+    r84 = run_exp84()
+    r85 = run_exp85()
+    r86 = run_exp86()
+    r87 = run_exp87()
+    r88 = run_exp88()
+    r89 = run_exp89()
+    r90 = run_exp90()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -219,7 +235,7 @@ def main():
     sync_benchmark()
 
     manifest = {
-        "version": "5.1.0",
+        "version": "5.2.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -373,6 +389,18 @@ def main():
             "exp81_quire20_topic_vs_habit_r": r81["81C_topic_vs_orthography_cross_view_alignment"]["landscape_720perm_spearman_r"],
             "exp82_celsus_blind_even_graph_p": r82["82A_celsus_pharmacopoeia_procedural_graph_alignment"]["exact_120perm_p_blind_even"],
             "exp82_top5_anchor_blind_even_L_perm_p": r82["82C_preregistered_one_root_and_top5_anchor_challenge"]["top5_pooled_blind_even_L_perm_p"],
+            "exp83_macer_floridus_11c_pmi_r": r83["corpora"]["Macer_Floridus_DeViribusHerbarum_11c"]["marginal_controlled_pmi_r"],
+            "exp83_vitruvius_negctrl_pmi_r": r83["corpora"]["Vitruvius_DeArchitectura_LiberII_NegCtrl"]["marginal_controlled_pmi_r"],
+            "exp84_tier_a_structural_anchor_count": r84["84B_569stem_epistemic_hypothesis_ledger"]["confidence_grade_counts"]["TIER_A_STRUCTURAL_ANCHOR"],
+            "exp85_scribe2_q13_habit_spearman_r": r85["85A_cross_scribe_singulion_drift"]["Scribe2_Quire13_Balneological_5Sing"]["habit_top_vs_bot_spearman_r"],
+            "exp85_herbal_fdr_surviving_stems": r85["85B_inverse_visual_archetype_loqo"]["n_stems_surviving_stratified_bh_fdr_005"],
+            "exp86_ms408_omp_k1_pct_of_ridge": r86["86A_omp_oov_sparsity_vs_dante_verse"]["Voynich_MS408_Real"]["omp_curve"][0]["pct_of_full_ridge"],
+            "exp86_dante_omp_k1_pct_of_ridge": r86["86A_omp_oov_sparsity_vs_dante_verse"]["Dante_Inferno_Authentic_Verse"]["omp_curve"][0]["pct_of_full_ridge"],
+            "exp87_loqo_folio_5role_jsd_red_pct": r87["T1_functional_5role_mix"]["jsd_error_reduction_pct"],
+            "exp88_ms408_k9_joint_mi_bits": r88["budgets"]["Voynich_MS408_K9Clusters"]["mi_joint_all4_bits"],
+            "exp89_single_hand_s1_twin_pct": r89["89C_within_scribe_vs_pooled_twins"]["SingleHand_Scribe1_HerbalA"]["pct_high_synonym_twins_cos_ge_075"],
+            "exp90_m3_vs_m1_even_quire_bit_savings": r90["even_quire_comparisons"]["M3_vs_M1_total_bit_savings"],
+            "exp90_m3_vs_m1_wilcoxon_p": r90["even_quire_comparisons"]["M3_vs_M1_wilcoxon_p"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

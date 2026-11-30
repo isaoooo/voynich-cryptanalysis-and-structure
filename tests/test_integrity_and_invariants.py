@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 83):
+        for i in range(1, 91):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -239,6 +239,8 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig19_exp69_72_grayscale_roles_loso_flourish_and_mdl.svg",
             "figures/fig20_exp73_77_oov_twins_ceiling_and_singulions.svg",
             "figures/fig21_exp78_82_marginalization_perplexity_rules_q20_and_anchors.svg",
+            "figures/fig22_exp83_86_pharma_pmi_ledger_scribe_drift_and_dante.svg",
+            "figures/fig23_exp87_90_folio_loqo_mi_budget_strata_and_generative.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -266,6 +268,8 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig19_exp69_72_grayscale_roles_loso_flourish_and_mdl.svg",
                         "figures/fig20_exp73_77_oov_twins_ceiling_and_singulions.svg",
                         "figures/fig21_exp78_82_marginalization_perplexity_rules_q20_and_anchors.svg",
+                        "figures/fig22_exp83_86_pharma_pmi_ledger_scribe_drift_and_dante.svg",
+                        "figures/fig23_exp87_90_folio_loqo_mi_budget_strata_and_generative.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -642,6 +646,46 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r82["82B_blind_loqo_botanical_part_to_stem_cluster"]["min_bh_fdr_q_across_9_clusters"], 0.10)
         self.assertLess(r82["82C_preregistered_one_root_and_top5_anchor_challenge"]["top5_pooled_blind_even_L_perm_p"], 0.01)
         self.assertGreater(r82["82C_preregistered_one_root_and_top5_anchor_challenge"]["candidates"][0]["blind_even_visual_one_sided_perm_p"], 0.05)
+
+        r83 = json.loads((ROOT / "results/exp83_cross_corpus_pharmacopoeia_graphs.json").read_text(encoding="utf-8"))
+        self.assertGreater(r83["corpora"]["Macer_Floridus_DeViribusHerbarum_11c"]["marginal_controlled_pmi_r"], 0.60)
+        self.assertLess(r83["corpora"]["Vitruvius_DeArchitectura_LiberII_NegCtrl"]["marginal_controlled_pmi_r"], 0.10)
+        self.assertLess(r83["group_comparison"]["mw_p_latin_pharma_pmi_gt_negctrl"], 0.05)
+
+        r84 = json.loads((ROOT / "results/exp84_ary_discrimination_and_hypothesis_ledger.json").read_text(encoding="utf-8"))
+        self.assertEqual(r84["84B_569stem_epistemic_hypothesis_ledger"]["n_stems_scored"], 569)
+        hyp_csv = ROOT / "data/ms408_stem_hypothesis_ledger.csv"
+        self.assertTrue(hyp_csv.is_file())
+        hyp_lines = hyp_csv.read_text(encoding="utf-8").splitlines()
+        self.assertEqual(len(hyp_lines), 570)
+        self.assertEqual(len(hyp_lines[0].split(",")), 12)
+
+        r85 = json.loads((ROOT / "results/exp85_scribe_drift_and_inverse_vision.json").read_text(encoding="utf-8"))
+        self.assertGreater(r85["85A_cross_scribe_singulion_drift"]["Scribe2_Quire13_Balneological_5Sing"]["habit_top_vs_bot_spearman_r"], 0.65)
+        self.assertGreater(r85["85A_cross_scribe_singulion_drift"]["Scribe1_HerbalA_EarlyQuires_6Sing"]["habit_top_vs_bot_spearman_r"], 0.60)
+        self.assertEqual(r85["85B_inverse_visual_archetype_loqo"]["n_stems_surviving_stratified_bh_fdr_005"], 0)
+
+        r86 = json.loads((ROOT / "results/exp86_dante_sparsity_substitutability_and_allomorphy.json").read_text(encoding="utf-8"))
+        self.assertGreater(r86["86A_omp_oov_sparsity_vs_dante_verse"]["Voynich_MS408_Real"]["omp_curve"][0]["pct_of_full_ridge"], 75.0)
+        self.assertLess(r86["86A_omp_oov_sparsity_vs_dante_verse"]["Dante_Inferno_Authentic_Verse"]["omp_curve"][0]["pct_of_full_ridge"], 15.0)
+        self.assertLess(r86["86B_same_slot_bilateral_substitutability"]["mw_p_same_coda_lt_diff_coda"], 1e-6)
+
+        r87 = json.loads((ROOT / "results/exp87_blind_folio_content_prediction.json").read_text(encoding="utf-8"))
+        self.assertLess(r87["T1_functional_5role_mix"]["wilcoxon_p_m2_vs_m0"], 1e-4)
+        self.assertGreater(r87["T4_rare_medium_content_stems_250d"]["wilcoxon_p_visual_scan_gain"], 0.20)
+
+        r88 = json.loads((ROOT / "results/exp88_decipherability_information_budget.json").read_text(encoding="utf-8"))
+        self.assertGreater(r88["budgets"]["Voynich_MS408_K9Clusters"]["mi_substem_spelling_bits"], r88["budgets"]["Voynich_MS408_K9Clusters"]["mi_affix_frame_bits"])
+        self.assertGreater(r88["budgets"]["Gate19_Ledger_300ExactConcepts_GroundTruth"]["unrecovered_residual_bits"], 1.0)
+
+        r89 = json.loads((ROOT / "results/exp89_synonymy_vs_polysemy_strata.json").read_text(encoding="utf-8"))
+        self.assertGreater(r89["89A_cross_dialect_allomorph_twins"]["mw_p_near_gt_far"], 0.20)
+        self.assertLess(r89["89C_within_scribe_vs_pooled_twins"]["SingleHand_Scribe1_HerbalA"]["pct_high_synonym_twins_cos_ge_075"], 20.0)
+
+        r90 = json.loads((ROOT / "results/exp90_semantic_generative_comparison.json").read_text(encoding="utf-8"))
+        self.assertEqual(r90["even_quire_comparisons"]["M3_vs_M1_quires_won"], 8)
+        self.assertEqual(r90["even_quire_comparisons"]["M3_vs_M2_quires_won"], 8)
+        self.assertLess(r90["even_quire_comparisons"]["M3_vs_M1_wilcoxon_p"], 0.01)
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
         cr_path = ROOT / "src/verify_core_claims_cleanroom.py"

@@ -1,0 +1,102 @@
+{
+  "budgets": {
+    "Voynich_MS408_5Roles": {
+      "n_classes": 5,
+      "n_blind_eval_tokens": 13550,
+      "prior_entropy_bits": 2.1309,
+      "mi_position_bits": 0.0657,
+      "mi_affix_frame_bits": 0.093,
+      "mi_bilateral_context_bits": 0.0392,
+      "mi_substem_spelling_bits": 0.4859,
+      "mi_joint_all4_bits": 0.5836,
+      "pct_class_entropy_resolved": 27.39,
+      "unrecovered_residual_bits": 1.5474,
+      "cue_redundancy_bits": 0.1003,
+      "blind_top1_accuracy": 0.5899
+    },
+    "Voynich_MS408_K9Clusters": {
+      "n_classes": 9,
+      "n_blind_eval_tokens": 13550,
+      "prior_entropy_bits": 2.1837,
+      "mi_position_bits": 0.0658,
+      "mi_affix_frame_bits": 0.2428,
+      "mi_bilateral_context_bits": 0.0,
+      "mi_substem_spelling_bits": 0.6934,
+      "mi_joint_all4_bits": 0.8568,
+      "pct_class_entropy_resolved": 39.24,
+      "unrecovered_residual_bits": 1.3269,
+      "cue_redundancy_bits": 0.1452,
+      "blind_top1_accuracy": 0.7232
+    },
+    "Celsus_Latin_5Categories": {
+      "n_classes": 5,
+      "n_blind_eval_tokens": 5951,
+      "prior_entropy_bits": 1.6802,
+      "mi_position_bits": 0.0,
+      "mi_affix_frame_bits": 1.0127,
+      "mi_bilateral_context_bits": 0.04,
+      "mi_substem_spelling_bits": 0.6049,
+      "mi_joint_all4_bits": 1.0869,
+      "pct_class_entropy_resolved": 64.69,
+      "unrecovered_residual_bits": 0.5934,
+      "cue_redundancy_bits": 0.5708,
+      "blind_top1_accuracy": 0.9232
+    },
+    "Macer_Floridus_11c_5Categories": {
+      "n_classes": 5,
+      "n_blind_eval_tokens": 2622,
+      "prior_entropy_bits": 1.6336,
+      "mi_position_bits": 0.0,
+      "mi_affix_frame_bits": 0.8072,
+      "mi_bilateral_context_bits": 0.0,
+      "mi_substem_spelling_bits": 0.556,
+      "mi_joint_all4_bits": 0.8072,
+      "pct_class_entropy_resolved": 49.41,
+      "unrecovered_residual_bits": 0.8264,
+      "cue_redundancy_bits": 0.556,
+      "blind_top1_accuracy": 0.96
+    },
+    "Gate19_Ledger_5Roles_GroundTruth": {
+      "n_classes": 5,
+      "n_blind_eval_tokens": 12902,
+      "prior_entropy_bits": 2.3132,
+      "mi_position_bits": 0.0197,
+      "mi_affix_frame_bits": 1.3742,
+      "mi_bilateral_context_bits": 0.0089,
+      "mi_substem_spelling_bits": 1.1525,
+      "mi_joint_all4_bits": 1.948,
+      "pct_class_entropy_resolved": 84.21,
+      "unrecovered_residual_bits": 0.3652,
+      "cue_redundancy_bits": 0.6074,
+      "blind_top1_accuracy": 0.9472
+    },
+    "Gate19_Ledger_15SubGuilds_GroundTruth": {
+      "n_classes": 20,
+      "n_blind_eval_tokens": 12902,
+      "prior_entropy_bits": 4.3083,
+      "mi_position_bits": 0.0213,
+      "mi_affix_frame_bits": 3.001,
+      "mi_bilateral_context_bits": 0.0365,
+      "mi_substem_spelling_bits": 1.1212,
+      "mi_joint_all4_bits": 3.5852,
+      "pct_class_entropy_resolved": 83.22,
+      "unrecovered_residual_bits": 0.7231,
+      "cue_redundancy_bits": 0.5948,
+      "blind_top1_accuracy": 0.9368
+    },
+    "Gate19_Ledger_300ExactConcepts_GroundTruth": {
+      "n_classes": 300,
+      "n_blind_eval_tokens": 12217,
+      "prior_entropy_bits": 6.0646,
+      "mi_position_bits": 0.0,
+      "mi_affix_frame_bits": 2.9532,
+      "mi_bilateral_context_bits": 0.0,
+      "mi_substem_spelling_bits": 2.268,
+      "mi_joint_all4_bits": 4.1685,
+      "pct_class_entropy_resolved": 68.73,
+      "unrecovered_residual_bits": 1.8961,
+      "cue_redundancy_bits": 1.0528,
+      "blind_top1_accuracy": 0.8245
+    }
+  }
+}

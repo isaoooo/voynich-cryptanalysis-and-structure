@@ -88,16 +88,11 @@ def run_cleanroom_verification() -> dict:
 
     # Claim 1: Mid-paragraph line-wrap Ending -> Onset MI reset (Folio-block bootstrap)
     in_pairs, wrap_pairs, prev_fol, prev_last = [], [], None, None
-    fol_in, fol_wrap = defaultdict(list), defaultdict(list)
     for fol, is_ps, ws in p_lines:
         for i in range(len(ws) - 1):
-            pair = (ws[i][-1], ws[i + 1][0])
-            in_pairs.append(pair)
-            fol_in[fol].append(pair)
+            in_pairs.append((ws[i][-1], ws[i + 1][0]))
         if fol == prev_fol and not is_ps and prev_last is not None:
-            wp = (prev_last[-1], ws[0][0])
-            wrap_pairs.append(wp)
-            fol_wrap[fol].append(wp)
+            wrap_pairs.append((prev_last[-1], ws[0][0]))
         prev_fol, prev_last = fol, ws[-1]
     rng = np.random.default_rng(2026)
     in_shuf = float(np.mean([_mutual_info_bits(list(zip([a for a, _ in in_pairs], rng.permutation([b for _, b in in_pairs])))) for _ in range(200)]))
@@ -115,7 +110,7 @@ def run_cleanroom_verification() -> dict:
     known_l = [ms for ms in multi_bifs if sum(1 for m in ms if m.get("L") in ("A", "B")) >= 2]
     same_l = sum(1 for ms in known_l if len({m["L"] for m in ms if m.get("L") in ("A", "B")}) == 1)
 
-    # Claim 3: Narrow ',' seam fusion into >=5x clear '.' words (Folio-block bootstrap 95% CI)
+    # Claim 3: Narrow ',' seam fusion into >=5x clear '.' words vs. clear '.' baseline
     attested_ge5 = {w for w, c in clear_dot_words.items() if c >= 5}
     comma_rate = sum(1 for _, uv in comma_pairs if uv in attested_ge5) / max(len(comma_pairs), 1)
     dot_rate = sum(1 for _, uv in dot_pairs if uv in attested_ge5) / max(len(dot_pairs), 1)

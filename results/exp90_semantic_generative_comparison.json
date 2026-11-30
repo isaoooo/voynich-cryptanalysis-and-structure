@@ -1,0 +1,92 @@
+{
+  "n_odd_train_tokens": 15886,
+  "n_even_test_tokens": 18799,
+  "n_even_quires_evaluated": 8,
+  "odd_validated_bigram_lambda": 0.03,
+  "blind_even_quire_bits_per_token": {
+    "M0_Unigram": 12.15252,
+    "M1_SurfaceBigram": 12.13409,
+    "M2_StaticSlotMorph": 12.10637,
+    "M3_ProceduralRoleDomino": 12.00715,
+    "M3_Macer11c_GraphOnly": 12.11254
+  },
+  "bic_mdl_bits_per_token": {
+    "M1_SurfaceBigram": 16.89553,
+    "M3_ProceduralRoleDomino": 12.42658,
+    "extra_params_M1": 12828,
+    "extra_params_M3": 1130
+  },
+  "even_quire_comparisons": {
+    "M3_vs_M0_total_bit_savings": 2732.86,
+    "M3_vs_M0_wilcoxon_p": 0.00390625,
+    "M3_vs_M1_total_bit_savings": 2386.35,
+    "M3_vs_M1_quires_won": 8,
+    "M3_vs_M1_wilcoxon_p": 0.00390625,
+    "M3_vs_M2_total_bit_savings": 1865.26,
+    "M3_vs_M2_quires_won": 8,
+    "M3_vs_M2_wilcoxon_p": 0.00390625,
+    "Macer11c_vs_M2_bit_savings": -116.08,
+    "Macer11c_vs_M2_wilcoxon_p": 0.98046875,
+    "Macer11c_frozen_bijection_rank_120": 10,
+    "Macer11c_frozen_bijection_perm_p": 0.0833,
+    "Macer11c_mean_scrambled_bpt": 12.1256
+  },
+  "per_even_quire_bpt": {
+    "B": {
+      "M0_Unigram": 11.5109,
+      "M1_SurfaceBigram": 11.4793,
+      "M2_StaticSlotMorph": 11.5288,
+      "M3_ProceduralRoleDomino": 11.4786,
+      "M3_Macer11c_GraphOnly": 11.5297
+    },
+    "D": {
+      "M0_Unigram": 11.6643,
+      "M1_SurfaceBigram": 11.646,
+      "M2_StaticSlotMorph": 11.6338,
+      "M3_ProceduralRoleDomino": 11.5761,
+      "M3_Macer11c_GraphOnly": 11.65
+    },
+    "F": {
+      "M0_Unigram": 12.1419,
+      "M1_SurfaceBigram": 12.1257,
+      "M2_StaticSlotMorph": 12.0896,
+      "M3_ProceduralRoleDomino": 12.0285,
+      "M3_Macer11c_GraphOnly": 12.0918
+    },
+    "H": {
+      "M0_Unigram": 13.196,
+      "M1_SurfaceBigram": 13.1924,
+      "M2_StaticSlotMorph": 13.204,
+      "M3_ProceduralRoleDomino": 13.1516,
+      "M3_Macer11c_GraphOnly": 13.1994
+    },
+    "J": {
+      "M0_Unigram": 12.1461,
+      "M1_SurfaceBigram": 12.1489,
+      "M2_StaticSlotMorph": 12.0704,
+      "M3_ProceduralRoleDomino": 11.9951,
+      "M3_Macer11c_GraphOnly": 12.0704
+    },
+    "N": {
+      "M0_Unigram": 11.9575,
+      "M1_SurfaceBigram": 11.9427,
+      "M2_StaticSlotMorph": 11.9293,
+      "M3_ProceduralRoleDomino": 11.8055,
+      "M3_Macer11c_GraphOnly": 11.9401
+    },
+    "Q": {
+      "M0_Unigram": 12.5017,
+      "M1_SurfaceBigram": 12.4867,
+      "M2_StaticSlotMorph": 12.4847,
+      "M3_ProceduralRoleDomino": 12.429,
+      "M3_Macer11c_GraphOnly": 12.4929
+    },
+    "T": {
+      "M0_Unigram": 12.1483,
+      "M1_SurfaceBigram": 12.1279,
+      "M2_StaticSlotMorph": 12.0839,
+      "M3_ProceduralRoleDomino": 11.9635,
+      "M3_Macer11c_GraphOnly": 12.0905
+    }
+  }
+}

@@ -3,15 +3,15 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24582518.svg)](https://doi.org/10.5281/zenodo.24582518)
 [![CI](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml/badge.svg)](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Reproducible](https://img.shields.io/badge/Reproducible-82%20Experiments%20%2B%2021%20Figures%20%2B%20Cleanroom%20%2B%20Lexicon%20CSV-brightgreen.svg)](reproduce_all.py)
+[![Reproducible](https://img.shields.io/badge/Reproducible-90%20Experiments%20%2B%2023%20Figures%20%2B%20Cleanroom%20%2B%202%20Lexicon%20CSVs-brightgreen.svg)](reproduce_all.py)
 
-> **Scope & Navigation (`v5.1.0`)**: *"Partial Keyless Recovery of the Naibbe Cipher"* refers strictly to `exp1`'s keyless recovery on **Greshko's (2025, *Cryptologia*) unmodified official Pliny/Dante Naibbe reference ciphertexts** (used as positive controls), **not** to decipherment of Yale Beinecke MS 408. **Zero historical plaintext words are claimed for MS 408.**
+> **Scope & Navigation (`v5.2.0`)**: *"Partial Keyless Recovery of the Naibbe Cipher"* refers strictly to `exp1`'s keyless recovery on **Greshko's (2025, *Cryptologia*) unmodified official Pliny/Dante Naibbe reference ciphertexts** (used as positive controls), **not** to decipherment of Yale Beinecke MS 408. **Zero historical plaintext words are claimed for MS 408.**
 >
 > - **[SUMMARY.md](SUMMARY.md)** — Bilingual (English & Japanese) 5-minute executive roadmap
-> - **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)** — Complete 22-section technical catalog (`exp1`–`exp82`, `Fig. 1`–`Fig. 21`)
-> - **[BENCHMARK.md](BENCHMARK.md)** — Holdout `19`-Gate + Free-Parameter (`DOF`) + Perplexity + `Mahalanobis-14D` leaderboard (`voynich_bench.py`)
+> - **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)** — Complete 24-section technical catalog (`exp1`–`exp90`, `Fig. 1`–`Fig. 23`)
+> - **[BENCHMARK.md](BENCHMARK.md)** — Primary Holdout `19`-Gate + `DOF` + Character/Word Perplexity + `Mahalanobis-14D` leaderboard (`voynich_bench.py`)
 > - **[PRIOR_ART_AND_NOVELTY.md](PRIOR_ART_AND_NOVELTY.md)** — Explicit attribution table separating prior Voynich scholarship from original findings
-> - **[data/ms408_stem_role_lexicon.csv](data/ms408_stem_role_lexicon.csv)** — Open `569`-stem, `20`-column functional role & stability lexicon (`84.04%` `@P` coverage)
+> - **[data/ms408_stem_role_lexicon.csv](data/ms408_stem_role_lexicon.csv)** & **[data/ms408_stem_hypothesis_ledger.csv](data/ms408_stem_hypothesis_ledger.csv)** — Open `569`-stem functional role lexicon (`20` cols) & falsifiable hypothesis scoring ledger (`12` cols, hard cap `<= 85/100` absent cribs)
 
 ---
 
@@ -21,23 +21,23 @@ All four foundational regularities can be verified without importing any project
 
 1. **The Physical Line Is an Autonomous Syntactic Record (`exp13`, `exp48`, `exp62B`, `exp65`, `exp71`, `exp79B`)**:
    - Within-line cross-word `Ending -> Onset` mutual information (`+0.1857` bits) **resets completely at mid-paragraph right-margin line wraps** (`-0.0001` bits, `-0.1%` retention, $p = 0.489$; clean-room raw `2.04%` retention), spans across `<->` botanical cutouts (`724` pairs, $p = 0.025$), is independent of physical right-margin slack (`exp65`, `exp71`: $p = 0.319..0.898$), and **saves `+6,813.1` raw bits (`+1,350.8` net MDL/BIC bits) on a normalized Character 4-gram LM across `8 / 8` unseen Even Quires (`Wilcoxon p = 0.00391`, `exp79B`)**, whereas wrapped `Celsus De Medicina` Latin loses `-4,972.6` bits (`0 / 8` quires).
-2. **Productive Sub-Stem Slot Grammar Shared Across Scribes, Dialects, Genres & Bifolia (`exp67`, `exp70`, `exp73`, `exp74`, `exp80`)**:
-   - Known peeled stems predict continuous line positions blind from Odd to Even Quires (`Spearman r = +0.756`, $p = 3.6\times 10^{-43}$), across all **`5 / 5` Davis scribal hands (`LOSO mean r = +0.528`, all perm $p \le 0.00067$)**, across all **`5` illustration genres (`LOSecO mean r = +0.585`, all perm $p = 0.00020$)**, and across **`45` zero-position `Lag-2` Currier `A ↔ B` bijective twins (`r = +0.784`, $p = 1.91\times 10^{-10}$)**.
-   - On **`100%` unseen Even-Quire Out-of-Vocabulary (`OOV`) types**, Odd-Quire sub-stem morphology predicts blind line position at **`r = +0.495` peeled / `r = +0.604` raw (`perm p = 0.00020`, `exp73`)**—falsifying arbitrary-spelling root codebooks (`r = -0.140`) and `Cipher_Gate18` (`r = +0.085`)—and **`85.3%` of that `368`-feature `OOV` signal is captured by an `8`-rule integer mental checklist (`r = +0.527`, perm $p = 0.00020$, `exp80B`)**.
-3. **Singulion Codicology (`Layfield & Davis 2026`), Segmentation Robustness & `Quire 20` Drift (`exp14`, `exp47`, `exp77`, `exp78`, `exp81`)**:
-   - Reproduces Layfield & Davis's (2026) exact **`50 / 52` (`96.15%`) single-scribe** and **`48 / 48` (`100%`) single-dialect** physical `($Q, $B)` singulions, with `52`-bifolium `LOBO` role transfer holding at `mean stem r = +0.460` (`49 / 50` bifolia, quire-block sign-flip perm $p = 0.00020$).
-   - Shows via `500x` Winner's-Curse controls that `+18%`–`+33%` exhaustive LSA reordering gains match paragraph-shuffled nulls (`corrected p = 0.377..0.717`), while zero-leakage Top/Bottom-Half CV in `Quire 20` (`exp81`) isolates co-aligned **rare-stem recipe drift (`r = +0.743`)** and **Scribe-3 closed-class orthographic habit drift (`r = +0.639`, cross-view `r = +0.506`, $p = 4.8\times 10^{-48}$)**. All architectural invariants survive `0%`–`100%` Monte Carlo `,` + `[x:y]` segmentation marginalization (`exp78`).
-4. **Multimodal Scan Nulls, Procedural Graph Alignment & Keyless Species Ceiling (`exp58`–`exp61`, `exp68`, `exp69`, `exp76`, `exp82`)**:
-   - Across `163` Yale Beinecke RGB scans, whole-leaf colorimetry, paint-stripped `24D` pen-ink silhouettes, grayscale/prose-erased `DINOv2-ViT-S/14` part crops, and blind `LOQO` cluster regressions (`min BH-FDR q = 0.288`, `exp82B`) show **no folio-specific botanical species captioning** (`R3–R4` nominal vs. root `r = -0.020, p = 0.856`).
-   - Conversely, MS 408's `5`-state procedural transition graph aligns blind on Even Quires with **Celsus Books V–VI Pharmacopoeia at `r = +0.924` (`exact 120-perm p = 0.00833 = 1/120`, `exp82A`)**, and pre-registered Odd-Quire Top-5 `@L` Gold Anchors (`primary: 'ary'`) replicate blind late-nominal positions (`0.901`) and **`4.33x` `@L` label enrichment (`perm p = 0.00160`)** while failing blind botanical scan prediction (`'ary' p = 0.144`, `exp82C`)—matching `exp76B`'s model-conditional keyless exchangeability bound.
+2. **Productive Sub-Stem Slot Grammar Shared Across Scribes, Dialects, Genres & Bifolia (`exp67`, `exp70`, `exp73`, `exp74`, `exp80`, `exp86`, `exp88`, `exp89`)**:
+   - Known peeled stems predict continuous line positions blind from Odd to Even Quires (`Spearman r = +0.756`, $p = 3.6\times 10^{-43}$), across all **`5 / 5` Davis scribal hands (`LOSO mean r = +0.528`, all perm $p \le 0.00067$)**, across all **`5` illustration genres (`LOSecO mean r = +0.585`, all perm $p = 0.00020$)**, and across **`45` zero-position `Lag-2` Currier `A ↔ B` bijective twins (`r = +0.784`, $p = 1.91\times 10^{-10}$)** (`~16%` intra-scribe context twins vs. `28.6%` pooled across 5 hands, `exp89C`).
+   - On **`100%` unseen Even-Quire Out-of-Vocabulary (`OOV`) types**, Odd-Quire sub-stem morphology predicts blind line position at **`r = +0.495` peeled / `r = +0.604` raw (`perm p = 0.00020`, `exp73`)**: **a single `OMP` rule (`k = 1`) captures `89.5%` on MS 408 vs. `0.0%` on Dante's *Inferno* authentic verse (`exp86A`)**, **`8` integer rules capture `85.3%` (`exp80B`)**, and out-of-sample MI budgets confirm sub-stem spelling (`0.693`b) as MS 408's primary functional cue (`exp88`).
+3. **Singulion Codicology (`Layfield & Davis 2026`), Segmentation Robustness & Cross-Scribe Habit Drift (`exp14`, `exp47`, `exp77`, `exp78`, `exp81`, `exp85A`)**:
+   - Reproduces Layfield & Davis's (2026) exact **`50 / 52` (`96.15%`) single-scribe** and **`48 / 48` (`100%`) single-dialect** physical `($Q, $B)` singulions (`52`-bifolium `LOBO` role transfer `mean r = +0.460`, perm $p = 0.00020$), while `500x` Winner's-Curse controls show `+18%`–`+33%` exhaustive LSA reordering gains match randomized nulls (`p = 0.377..0.717`).
+   - Zero-leakage Top/Bottom-Half folio splits isolate **topic-dominant drift in Scribe 3 `Quire 20` (`Topic r = +0.828` vs. `Habit r = +0.368`)** against **closed-class orthographic habit drift in Scribe 2 `Quire 13` (`Habit r = +0.770`, $p = 8.2\times 10^{-25}$) and Scribe 1 `Herbal-A` early quires (`Habit r = +0.697`, $p = 1.4\times 10^{-105}` vs. `Topic r = +0.319`, `exp85A`)**. All core invariants survive `0%`–`100%` `,` + `[x:y]` marginalization (`exp78`).
+4. **Multimodal Scan Nulls, Herbal Transition PMI, `'ary'` Discrimination & Procedural Generative Compression (`exp58`–`exp69`, `exp76`, `exp82`–`exp90`)**:
+   - Across `163` Yale Beinecke scans, grayscale/prose-erased `DINOv2` crops, blind `LOQO` folio content predictors (`exp87`: `5-Role Mix JSD -15.5%, p = 1.4e-5`, visual scan gain `p = 1.0`), and inverse visual archetypes (`exp85B`: **`0 / 110` Herbal stems surviving `BH-FDR < 0.05`**) show **no folio-specific botanical species captioning**; pre-registered `'ary'` & `'aly'` occur predominantly in **`@Lz/@La` Astro/Zodiac & `@RC` rings (`12x` & `29x` vs. `2x` `@Lf` plant labels, `@Lc = 0`, `exp84A`)**, falsifying plant-organ meanings and supporting cross-domain nominal/entry closers (`H4`).
+   - Controlling out raw Latin noun-hub marginals (`Vitruvius Architecture` raw `r = +0.864 -> PMI r = -0.031, p = 0.567`), **Transition PMI (`exp83B`)** aligns blind Even Quires with **11th-century *Macer Floridus* (`De viribus herbarum`) at `PMI r = +0.733` (`p = 0.0333`; Latin pharma vs. non-recipe controls `MW p = 0.0286`)**, and an **exact-normalized Procedural 5-Role + Morphology + Domino generative model (`exp90`)** beats an unstructured Surface Word-Bigram LM across **`8 / 8` unseen Even Quires (`+2,386.3` raw bits, `BIC-MDL 12.43 vs. 16.90` b/tok, `11x` fewer parameters, `p = 0.0039`)**.
 
 ![Figure 1 — Mid-Paragraph Line-Break Reset](figures/fig1_exp13_line_break_reset.svg)
 
 ---
 
-## Holdout `19`-Gate, Free-Parameter (`DOF`) & Blind Perplexity Summary (`exp79`)
+## Holdout `19`-Gate, Free-Parameter (`DOF`) & Blind Perplexity Summary (`exp79`, `exp90`)
 
-Synthetic `"workshop"` and `"ledger"` generators are evaluated strictly as **constructive sufficiency probes** (not historical identifications). Across `154` primary tests in `results/fdr_and_integrity_audit.json`, **`105 / 105` positive claims survive Benjamini–Hochberg FDR < 0.05** (`64 / 105` survive Holm–Bonferroni < 0.05).
+Synthetic `"workshop"` and `"ledger"` generators are evaluated strictly as **constructive sufficiency probes** (not historical identifications). Across `170` primary tests in `results/fdr_and_integrity_audit.json`, **`115 / 115` positive claims survive Benjamini–Hochberg FDR < 0.05** (`62 / 115` survive Holm–Bonferroni < 0.05).
 
 | Stream / Constructive Probe | Holdout Gates (`/19`) | `Gate C19` (`OOV r`) | Continuous Rates (`DOF`) | Discrete Vocab / Rules | Blind Even-Quire Char LM (`LM2 vs LM0`) |
 | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -48,17 +48,17 @@ Synthetic `"workshop"` and `"ledger"` generators are evaluated strictly as **con
 | **`Control_Medieval_1Line_Latin_Pharma`** | `11 / 19` | `+0.0000` *(FAIL)* | `0` | `3,111` Latin types | Wrapped Celsus Latin: `-4,972.6`b raw (`0/8` quires, `p = 1.0`) |
 | **`Gen_LineReset_Domino_FST`** | `8 / 19` | `+0.0000` *(FAIL)* | `12` | `64` state rules | Memoryless line-resetting character/word FST |
 
-![Figure 20 — Zero-Shot OOV Morphology, Cross-Dialect Lag-2 Twins, K=9 Stem Taxonomy, Identifiability Ceiling & Singulion Bifolium Audit](figures/fig20_exp73_77_oov_twins_ceiling_and_singulions.svg)
+![Figure 22 — Herbal PMI Graphs, 'ary' 4-Way Discrimination & 569-Stem Ledger, Cross-Scribe Drift & Dante Verse OMP Sparsity](figures/fig22_exp83_86_pharma_pmi_ledger_scribe_drift_and_dante.svg)
 
-![Figure 21 — Segmentation Priors, Gate-Free Perplexity & Gate 19, 8-Rule OOV Checklist, Quire 20 Drift Decomposition & Pre-Registered One-Root Challenge](figures/fig21_exp78_82_marginalization_perplexity_rules_q20_and_anchors.svg)
+![Figure 23 — Blind Folio LOQO Prediction, Multi-Cue Decipherability MI Budget, Intra-Scribe Multiplicity & Procedural Generative Showdown](figures/fig23_exp87_90_folio_loqo_mi_budget_strata_and_generative.svg)
 
-*(All 21 publication vector figures `Fig. 1`–`Fig. 21` and experiment-by-experiment derivations are documented in **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)**.)*
+*(All 23 publication vector figures `Fig. 1`–`Fig. 23` and experiment-by-experiment derivations are documented in **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)**.)*
 
 ---
 
 ## Quick Start & Automated Verification
 
-Only Python 3.10+ with `numpy` and `scipy` is required (`5.0 MB` bundled in `data/`, SHA-256 verified via `data/SHA256SUMS.txt`, zero network calls):
+Only Python 3.10+ with `numpy` and `scipy` is required (`5.6 MB` bundled in `data/`, `18` files SHA-256 verified via `data/SHA256SUMS.txt`, zero network calls):
 
 ```bash
 pip install -r requirements.txt   # exact lockfile: pip install -r requirements-lock.txt
@@ -72,10 +72,10 @@ python3 -m unittest discover -s tests -v
 # 3. Evaluate any external candidate text/generator on the 19-Gate & Mahalanobis-14D CLI (~8s)
 python3 voynich_bench.py --demo
 
-# 4. Fast CI verification (core invariants + exp42–exp82 + FDR audit + 21 figures, ~4–7 min)
+# 4. Fast CI verification (~4–7 min: runs core + fast exp42–exp90, FDR/SHA-256 audit & 23 figures from scratch; reuses cached multi-codex sweeps)
 python3 reproduce_all.py --ci-fast
 
-# 5. Full 82-experiment reproduction from scratch including blind 1-stage & 2-stage cipher solvers
+# 5. Full 90-experiment reproduction from scratch (no cached JSONs; includes blind 1-stage/2-stage solvers & multi-codex sweeps)
 python3 reproduce_all.py
 ```
 
@@ -111,7 +111,7 @@ python3 reproduce_all.py
   title        = {{Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {5.1.0},
+  version      = {5.2.0},
   doi          = {10.5281/zenodo.24582518},
   url          = {https://doi.org/10.5281/zenodo.24582518}
 }
