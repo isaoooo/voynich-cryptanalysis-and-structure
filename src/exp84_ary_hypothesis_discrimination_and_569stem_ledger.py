@@ -204,7 +204,7 @@ def run_exp84() -> dict:
     ledger_rows = []
     grade_counts = Counter()
     role_hyp_map = {
-        "R0_OPENER": ("Line/Clause-InitialProcedural Opener", "Mean rel_pos < 0.38 on held-out quires/scribes", "Reject if unseen-quire mean_pos > 0.52"),
+        "R0_OPENER": ("Line/Clause-Initial Procedural Opener", "Mean rel_pos < 0.38 on held-out quires/scribes", "Reject if unseen-quire mean_pos > 0.52"),
         "R1_EARLY": ("Early-Slot Substance/Operator Stem", "Mean rel_pos in [0.32, 0.52] & stable left-context", "Reject if unseen-quire mean_pos > 0.62"),
         "R2_MEDIAL": ("Core Medial Relational/Action Operator", "Interior rel_pos in [0.42, 0.58] & cross-section recurrence", "Reject if boundary rate (P0+End) > 0.45"),
         "R3_LATE": ("Late-Slot Qualifier/Attribute Stem", "Mean rel_pos in [0.48, 0.68] & elevated nominal/ring share", "Reject if unseen-quire mean_pos < 0.38"),

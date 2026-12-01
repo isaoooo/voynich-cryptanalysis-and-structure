@@ -1,0 +1,107 @@
+{
+  "98A_clustered_inference_and_M1000_rdof_audit": {
+    "n_claims_tested": 8,
+    "n_surviving_M1000_bonferroni_005": 6,
+    "claims": [
+      {
+        "claim_id": "FolioClustered_r_vs_l_to_a_Domino",
+        "cluster_unit": "195 folios",
+        "clustered_raw_p": 5.552311255817216e-21,
+        "bonferroni_p_at_M1000_rdof": 5.5523112558172156e-18,
+        "survives_M1000_bonferroni_005": true
+      },
+      {
+        "claim_id": "FolioClustered_LineFinal_m_Closure_Step",
+        "cluster_unit": "203 folios",
+        "clustered_raw_p": 1.055148540931304e-28,
+        "bonferroni_p_at_M1000_rdof": 1.055148540931304e-25,
+        "survives_M1000_bonferroni_005": true
+      },
+      {
+        "claim_id": "FolioClustered_ParaStart_pf_Gallows_Step",
+        "cluster_unit": "158 folios",
+        "clustered_raw_p": 4.0208211272130383e-22,
+        "bonferroni_p_at_M1000_rdof": 4.020821127213038e-19,
+        "survives_M1000_bonferroni_005": true
+      },
+      {
+        "claim_id": "BifoliumClustered_50Singulion_LOBO_RoleTransfer",
+        "cluster_unit": "50 bifolia",
+        "clustered_raw_p": 1.7763568394002505e-15,
+        "bonferroni_p_at_M1000_rdof": 1.7763568394002505e-12,
+        "survives_M1000_bonferroni_005": true
+      },
+      {
+        "claim_id": "FolioClustered_LOQO_206Folio_5RoleMix_Prediction",
+        "cluster_unit": "206 folios (16Q LOQO)",
+        "clustered_raw_p": 1.4211896952035067e-05,
+        "bonferroni_p_at_M1000_rdof": 0.014211896952035067,
+        "survives_M1000_bonferroni_005": true
+      },
+      {
+        "claim_id": "QuireClustered_16Quire_LOQO_FullWord_Gain",
+        "cluster_unit": "16 quires",
+        "clustered_raw_p": 1.52587890625e-05,
+        "bonferroni_p_at_M1000_rdof": 0.0152587890625,
+        "survives_M1000_bonferroni_005": true
+      },
+      {
+        "claim_id": "QuireClustered_8EvenQuires_CharLM_SlotDomino_MDL",
+        "cluster_unit": "8 unseen Even quires (min exact p=0.00391)",
+        "clustered_raw_p": 0.00390625,
+        "bonferroni_p_at_M1000_rdof": 1.0,
+        "survives_M1000_bonferroni_005": false
+      },
+      {
+        "claim_id": "QuireClustered_8EvenQuires_M3_ProceduralWord_MDL",
+        "cluster_unit": "8 unseen Even quires (min exact p=0.00391)",
+        "clustered_raw_p": 0.00390625,
+        "bonferroni_p_at_M1000_rdof": 1.0,
+        "survives_M1000_bonferroni_005": false
+      }
+    ]
+  },
+  "98B_odd_calibrated_macer_transition_blending": {
+    "odd_validated_tau_macer": 0.0,
+    "odd_validated_tau_ms408": 0.25,
+    "g0_static_bpt": 12.09168,
+    "g1_macer_only_bpt": 12.09168,
+    "g2_ms408_only_bpt": 12.09133,
+    "g3_combined_blend_bpt": 12.09124,
+    "macer_savings_bits_vs_static": 0.0,
+    "ms408_savings_bits_vs_static": 6.55,
+    "blend_savings_bits_vs_static": 8.35,
+    "macer_probe_rank_of_30_vs_scrambled": 11
+  },
+  "98C_four_model_synthesis": {
+    "Model_A_Meaningless_Surface_Markov": {
+      "representative": "M1_SurfaceBigram / Gen_LineReset_Domino_FST",
+      "holdout_19gates": "8/19",
+      "even_quire_word_mdl_bpt": 16.89553,
+      "zeroshot_oov_r": 0.0,
+      "status": "FALSIFIED: fails interior slot syntax, OOV morphology, burstiness, and loses by +4.47 BIC-MDL b/tok to procedural role factorization"
+    },
+    "Model_B_Static_Positional_Morphology_NoProcedure": {
+      "representative": "M2_StaticSlotMorph (independent 5-slot template)",
+      "holdout_19gates": "15/19 (no procedural transition / supra-domino idioms)",
+      "even_quire_raw_bpt": 12.10637,
+      "zeroshot_oov_r": 0.43,
+      "status": "SUPERSEDED: captures static 5-slot & OOV morphology, but beaten on 8/8 unseen Even Quires (+1,865.3 bits, p=0.0039) by procedural role transitions + domino"
+    },
+    "Model_C_Procedural_Slot_Register_Without_Encryption": {
+      "representative": "M3_ProceduralRoleDomino / Gen_CompactLen18_DeNovo",
+      "holdout_19gates": "18/19 (synthetic probe; 19/19 with section-local productive roots)",
+      "even_quire_word_mdl_bpt": 12.42658,
+      "zeroshot_oov_r": 0.43,
+      "status": "COMPATIBLE (Constructive Sufficiency Family 1): artificial or heavily regularized procedural notation without underlying natural-language plaintext"
+    },
+    "Model_D_Productive_Slot_Indexed_Lossless_Cipher_Ledger": {
+      "representative": "Cipher_Gate19_Productive_Slot_Ledger (100.00% lossless keyed recovery)",
+      "holdout_19gates": "19/19",
+      "even_quire_word_mdl_bpt": 12.42658,
+      "zeroshot_oov_r": 0.309,
+      "status": "COMPATIBLE (Constructive Sufficiency Family 2): 1-line structured apothecary/astrological ledger encoded via slot-productive sub-stem morphology"
+    },
+    "epistemic_undecidability_theorem": "Internal statistical, information-theoretic, and multimodal tests cleanly separate {Model C, Model D} from {Model A, Model B, arbitrary-root codebooks, wrapped prose, and naive homophonic ciphers}, but CANNOT uniquely adjudicate between Model C and Model D without an external bilingual/archival crib, because any lossless bijection over symmetric semantic sub-guilds preserves exact surface likelihoods and 19-gate invariants (Exp76B, Exp88)."
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "96A_zodiac_medallion_anchor_audit": {
+    "n_extant_zodiac_signs": 10,
+    "total_lz_tokens": 342,
+    "within_sign_repeat_pairs_obs": 34,
+    "within_sign_repeat_pairs_null_mean": 27.05,
+    "within_sign_perm_p_5000x": 0.10018,
+    "calendar_adjacent_cos_mean": 0.3414,
+    "calendar_distant_cos_mean": 0.3251,
+    "calendar_adjacency_mw_p": 0.22330113394057427,
+    "losigno_substem_pos_spearman_mean": 0.0658,
+    "within_sign_recurring_lz_anchors": [
+      {
+        "sign": "Pisces",
+        "month_idx": 1,
+        "stem": "oty",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Pisces",
+        "month_idx": 1,
+        "stem": "ody",
+        "count_in_sign": 3
+      },
+      {
+        "sign": "Pisces",
+        "month_idx": 1,
+        "stem": "otar",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Aries",
+        "month_idx": 2,
+        "stem": "otal",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Taurus",
+        "month_idx": 3,
+        "stem": "char",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Taurus",
+        "month_idx": 3,
+        "stem": "aiin",
+        "count_in_sign": 3
+      },
+      {
+        "sign": "Taurus",
+        "month_idx": 3,
+        "stem": "otar",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Taurus",
+        "month_idx": 3,
+        "stem": "ar",
+        "count_in_sign": 3
+      },
+      {
+        "sign": "Taurus",
+        "month_idx": 3,
+        "stem": "ary",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Gemini",
+        "month_idx": 4,
+        "stem": "okal",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Gemini",
+        "month_idx": 4,
+        "stem": "aly",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Gemini",
+        "month_idx": 4,
+        "stem": "ary",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Cancer",
+        "month_idx": 5,
+        "stem": "aiin",
+        "count_in_sign": 3
+      },
+      {
+        "sign": "Leo",
+        "month_idx": 6,
+        "stem": "aly",
+        "count_in_sign": 4
+      },
+      {
+        "sign": "Virgo",
+        "month_idx": 7,
+        "stem": "cheoldy",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Virgo",
+        "month_idx": 7,
+        "stem": "eedy",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Scorpio",
+        "month_idx": 9,
+        "stem": "aly",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Scorpio",
+        "month_idx": 9,
+        "stem": "eedy",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Sagittarius",
+        "month_idx": 10,
+        "stem": "teody",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Sagittarius",
+        "month_idx": 10,
+        "stem": "keody",
+        "count_in_sign": 2
+      },
+      {
+        "sign": "Sagittarius",
+        "month_idx": 10,
+        "stem": "ykey",
+        "count_in_sign": 2
+      }
+    ]
+  },
+  "96B_astro_5hypothesis_test_ary_aly": {
+    "ary": {
+      "total_astro_ring_hits": 10,
+      "n_astro_folios": 7,
+      "n_folios_with_multiple_hits": 3,
+      "max_hits_single_folio": 2,
+      "standalone_1word_label_hits": 4,
+      "multi_token_hits": 6,
+      "multi_token_terminal_hits": 5,
+      "multi_token_mean_rel_pos": 0.9583,
+      "terminator_binom_p": 0.0136,
+      "zodiac_month_spearman_r": -0.1557,
+      "zodiac_month_p": 0.6675,
+      "hypothesis_verdicts": {
+        "H1_Unique_ProperName_1PerDiagram": "FALSIFIED: recurs >=2x on 3 astro/Zodiac folios (max=2 on a single folio)",
+        "H2_Recurring_Category_or_Attribute_Tag": "SUPPORTED: attested 10x across 7 astro/ring folios (4 standalone @Lz/@La tags)",
+        "H3_MultiToken_String_or_Spoke_Terminator": "SUPPORTED (p=0.0136): 5/6 multi-token astro/ring hits at terminal/late position (mean rel_pos=0.958)",
+        "H4_Single_Glyph_Index_Letter": "FALSIFIED: 3-char morphologically structured stem ('ary') carrying productive -ry/-ly coda",
+        "H5_Zodiac_Month_Number_Sequence": "FALSIFIED: Zodiac month 1..10 correlation r=-0.156 (p=0.668 NS)"
+      }
+    },
+    "aly": {
+      "total_astro_ring_hits": 28,
+      "n_astro_folios": 14,
+      "n_folios_with_multiple_hits": 8,
+      "max_hits_single_folio": 5,
+      "standalone_1word_label_hits": 10,
+      "multi_token_hits": 18,
+      "multi_token_terminal_hits": 4,
+      "multi_token_mean_rel_pos": 0.7133,
+      "terminator_binom_p": 0.41009,
+      "zodiac_month_spearman_r": 0.0127,
+      "zodiac_month_p": 0.9723,
+      "hypothesis_verdicts": {
+        "H1_Unique_ProperName_1PerDiagram": "FALSIFIED: recurs >=2x on 8 astro/Zodiac folios (max=5 on a single folio)",
+        "H2_Recurring_Category_or_Attribute_Tag": "SUPPORTED: attested 28x across 14 astro/ring folios (10 standalone @Lz/@La tags)",
+        "H3_MultiToken_String_or_Spoke_Terminator": "SUPPORTED (p=0.4101): 4/18 multi-token astro/ring hits at terminal/late position (mean rel_pos=0.713)",
+        "H4_Single_Glyph_Index_Letter": "FALSIFIED: 3-char morphologically structured stem ('aly') carrying productive -ry/-ly coda",
+        "H5_Zodiac_Month_Number_Sequence": "FALSIFIED: Zodiac month 1..10 correlation r=+0.013 (p=0.972 NS)"
+      }
+    }
+  }
+}

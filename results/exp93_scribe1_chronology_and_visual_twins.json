@@ -1,0 +1,45 @@
+{
+  "93A_scribe1_27singulion_spectral_seriation": {
+    "n_intact_herbal_a_singulions": 21,
+    "n_pages": 84,
+    "top_vs_bottom_fiedler_spearman_r": -0.0143,
+    "top_vs_bottom_perm_p_5000x": 0.94701,
+    "correlate_quire_order_r": 0.1422,
+    "correlate_quire_order_p": 0.5386128996800835,
+    "correlate_lines_per_page_r": 0.3616,
+    "correlate_lines_per_page_p": 0.10729418836215443,
+    "correlate_blue_pigment_r": 0.1377,
+    "correlate_blue_pigment_p": 0.5518008406047312,
+    "correlate_green_pigment_r": -0.4974,
+    "correlate_umber_pigment_r": -0.1364,
+    "reconstructed_singulion_habit_sequence": [
+      "D.3_f27r",
+      "D.1_f25r",
+      "B.3_f11r",
+      "B.2_f10r",
+      "E.4_f36r",
+      "A.2_f2r",
+      "G.1_f49r",
+      "E.3_f35r",
+      "F.4_f44r",
+      "F.2_f42r",
+      "C.4_f20r",
+      "C.2_f18r",
+      "B.1_f9r",
+      "A.4_f4r",
+      "D.4_f28r",
+      "C.3_f19r",
+      "Q.1_f93r",
+      "C.1_f17r",
+      "A.3_f3r",
+      "G.3_f51r",
+      "G.4_f52r"
+    ]
+  },
+  "93B_heldout_visual_twins_rare_stem_test": {
+    "n_heldout_folios_with_stratum_peers": 44,
+    "visual_nearest_twin_rare_jaccard": 0.04897,
+    "same_stratum_nontwin_rare_jaccard": 0.044,
+    "mw_p_twins_gt_nontwins": 0.4109027168213132
+  }
+}

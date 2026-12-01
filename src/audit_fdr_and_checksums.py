@@ -124,6 +124,14 @@ def run_fdr_and_integrity_audit() -> dict:
     r87 = load("exp87_blind_folio_content_prediction.json")
     r89 = load("exp89_synonymy_vs_polysemy_strata.json")
     r90 = load("exp90_semantic_generative_comparison.json")
+    r91 = load("exp91_macer_frozen_and_line_controls.json")
+    r92 = load("exp92_label_prose_system_and_ary_aly.json")
+    r93 = load("exp93_scribe1_chronology_and_visual_twins.json")
+    r94 = load("exp94_interior_omp_and_contrastive_pairs.json")
+    r95 = load("exp95_stem_network_and_continuum_audit.json")
+    r96 = load("exp96_zodiac_anchors_and_ary_5hypotheses.json")
+    r97 = load("exp97_subclause_viterbi_and_word_order.json")
+    r98 = load("exp98_vault_holdout_and_4model_synthesis.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -296,6 +304,20 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp89B_multidomain_diagram_label_prose_slot_dispersion_null", "null_result", float(r89["89B_diagram_label_multiplicity"]["mw_p_two_sided_pos_std"])),
         ("exp90A_procedural_role_graph_vs_surface_bigram_even_quires_wilcoxon", "positive_claim", float(r90["even_quire_comparisons"]["M3_vs_M1_wilcoxon_p"])),
         ("exp90A_procedural_role_graph_vs_static_slot_even_quires_wilcoxon", "positive_claim", float(r90["even_quire_comparisons"]["M3_vs_M2_wilcoxon_p"])),
+        ("exp91A_macer_hard_frozen_exp82_bijection_120perm", "positive_claim", float(r91["91A_three_regime_bijection_and_chapter_bootstrap"]["corpora"]["Macer_Floridus_DeViribusHerbarum_11c"]["tier1_exact_120perm_p"])),
+        ("exp91A_macer_leave_one_corpus_out_loco_120perm", "positive_claim", float(r91["91A_three_regime_bijection_and_chapter_bootstrap"]["corpora"]["Macer_Floridus_DeViribusHerbarum_11c"]["tier2_loco_exact_120perm_p"])),
+        ("exp92A_astro_zodiac_labels_8rule_prose_system_mw", "positive_claim", float(r92["92A_label_vs_prose_system_equivalence"]["AstroZodiac_Label_LzLa"]["mw_p_8rule_gt_prose_mean"])),
+        ("exp92B_ary_vs_aly_line_final_fisher", "positive_claim", float(r92["92B_ary_vs_aly_grammatical_separation"]["fisher_p_line_final_ary_vs_aly"])),
+        ("exp92B_ary_vs_aly_bilateral_ctx_perm", "positive_claim", float(r92["92B_ary_vs_aly_grammatical_separation"]["bilateral_ctx_perm_p"])),
+        ("exp93A_scribe1_global_21singulion_seriation_null", "null_result", float(r93["93A_scribe1_27singulion_spectral_seriation"]["top_vs_bottom_perm_p_5000x"])),
+        ("exp93B_heldout_visual_twins_rare_stem_null", "null_result", float(r93["93B_heldout_visual_twins_rare_stem_test"]["mw_p_twins_gt_nontwins"])),
+        ("exp94A_pure_interior_m_free_oov_ridge_perm", "positive_claim", float(r94["94A_pure_interior_m_free_omp_sparsity"]["Voynich_MS408_PureInterior_NoMG"]["full_ridge_perm_p_5000x"])),
+        ("exp94B_oov_substem_to_section_pos_controlled_spearman", "positive_claim", float(r94["94B_substem_domain_vs_slot_and_contrastive_pairs"]["oov_substem_to_section_p"])),
+        ("exp95A_blind_odd_communities_on_even_network_perm", "positive_claim", float(r95["95A_scribe_controlled_569stem_network"]["blind_even_modularity_perm_p"])),
+        ("exp96A_zodiac_within_sign_lz_repeat_null", "null_result", float(r96["96A_zodiac_medallion_anchor_audit"]["within_sign_perm_p_5000x"])),
+        ("exp96B_ary_zodiac_month_sequence_null", "null_result", float(r96["96B_astro_5hypothesis_test_ary_aly"]["ary"]["zodiac_month_p"])),
+        ("exp97A_viterbi_subclause_reset_comma_null", "null_result", float(r97["97A_blind_even_viterbi_subclause_architecture"]["fisher_p_comma_at_reset"])),
+        ("exp98A_folio_clustered_line_final_m_step_wilcoxon", "positive_claim", float(r98["98A_clustered_inference_and_M1000_rdof_audit"]["claims"][1]["clustered_raw_p"])),
     ]
 
     raw_ps = [t[2] for t in tests]

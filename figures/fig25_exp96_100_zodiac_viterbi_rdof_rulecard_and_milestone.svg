@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 25: Zodiac Semantic Anchor &amp; 5-Hypothesis Astro Test (exp96), Viterbi Sub-Clause Parsing (exp97), Clustered M=1000 RDOF &amp; 4-Model Synthesis (exp98), 1-Page Human Rule Card (exp99), and 6-State Ledger &amp; Exemplar Folio Reading (exp100)">
+  <title>Figure 25: Zodiac Semantic Anchor &amp; 5-Hypothesis Astro Test (exp96), Viterbi Sub-Clause Parsing (exp97), Clustered M=1000 RDOF &amp; 4-Model Synthesis (exp98), 1-Page Human Rule Card (exp99), and 6-State Ledger &amp; Exemplar Folio Reading (exp100)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 25 — Zodiac Test (exp96), Sub-Clauses (exp97), M=1000 RDOF (exp98), Rule Card (exp99) &amp; Folio Parse (exp100)</text>
+  <text x="28" y="53" class="note">Astro/Zodiac 5-hypothesis audit, 1.57 sub-clauses/line, 6/8 claims surviving M=1000 RDOF, 28-item human rule card, and 3-folio structural parse.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Astro 5-Hypotheses (exp96) &amp; Sub-Clauses (exp97)</text>
+  <text x="144.0" y="118" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">Astro &#x27;ary&#x27; Pos</text>
+  <rect x="152.0" y="109" width="125.0" height="9.5" rx="2" fill="#059669"/>
+  <text x="282.0" y="118" class="val" style="font-size:7.6px">pos=0.958 (5/6 final; month r=-0.16 NS)</text>
+  <text x="144.0" y="142" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">Astro &#x27;aly&#x27; Pos</text>
+  <rect x="152.0" y="133" width="96.3" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="253.3" y="142" class="val" style="font-size:7.6px">pos=0.713 (28 hits / 14 fols; H2+H3)</text>
+  <text x="144.0" y="166" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">Monotone R_t&gt;=R_t-1</text>
+  <rect x="152.0" y="157" width="95.4" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="252.4" y="166" class="val" style="font-size:7.6px">70.6% (Macer 74.2%, Celsus 68.3%)</text>
+  <line x1="38" y1="190" x2="438" y2="190" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="210" class="val" style="font-size:8.0px;fill:#059669">• Viterbi Sub-Clauses/Line: 4-6w=1.26 → 7-10w=1.57 → &gt;=11w=1.78</text>
+  <text x="40" y="229" class="axis" style="font-size:8.0px;fill:#1e293b">• Obligatory Clause Core on Short Lines: R2 (82% present) &amp; R1 (77%) vs optional R4 (47%)</text>
+  <text x="40" y="248" class="axis" style="font-size:8.0px;fill:#b91c1c">• Zodiac Within-Sign @Lz Repeat p=0.100 NS; H1 (1-per-star) &amp; H5 (month #) falsified</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Clustered M=1,000 RDOF &amp; 4-Model Boundary (exp98)</text>
+  <text x="142.0" y="324" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">L-1 -m Step (203f)</text>
+  <rect x="150.0" y="315" width="118.8" height="9" rx="2" fill="#059669"/>
+  <text x="273.8" y="324" class="val" style="font-size:7.5px">Folio Wilcoxon p=1.1e-28 (M1000: 1.1e-25)</text>
+  <text x="142.0" y="345" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">P0 p/f Step (158f)</text>
+  <rect x="150.0" y="336" width="106.2" height="9" rx="2" fill="#059669"/>
+  <text x="261.2" y="345" class="val" style="font-size:7.5px">Folio Wilcoxon p=4.0e-22 (M1000: 4.0e-19)</text>
+  <text x="142.0" y="366" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">-r/-l→a- (195f)</text>
+  <rect x="150.0" y="357" width="100.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="255.0" y="366" class="val" style="font-size:7.5px">Folio Wilcoxon p=5.6e-21 (M1000: 5.6e-18)</text>
+  <text x="142.0" y="387" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">50-Bifolia LOBO</text>
+  <rect x="150.0" y="378" width="81.2" height="9" rx="2" fill="#0284c7"/>
+  <text x="236.2" y="387" class="val" style="font-size:7.5px">Bifolium Wilc p=1.8e-15 (M1000: 1.8e-12)</text>
+  <line x1="38" y1="406" x2="438" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="424" class="val" style="font-size:8.0px;fill:#059669">• 6/8 zero-pair-independence clustered tests survive M=1,000 Bonferroni (&lt;5e-5)</text>
+  <text x="40" y="442" class="axis" style="font-size:8.0px;fill:#1e293b">• Remaining 2 are N=8 Even-Quire sign-flips (8/8 won; exact floor 1/2^8 = 0.00391)</text>
+  <text x="40" y="460" class="axis" style="font-size:7.9px;fill:#b91c1c">• Formal Boundary: {Model C Procedural, Model D Cipher} beat {A,B}; C vs D needs external crib</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 1-Page Human Rule Card (28 Items) Benchmark (exp99)</text>
+  <text x="582.0" y="117" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">@L vs P0 AUROC</text>
+  <rect x="590.0" y="106.5" width="104.9" height="5.5" rx="1.5" fill="#059669"/>
+  <rect x="590.0" y="113.5" width="106.9" height="5.5" rx="1.5" fill="#2563eb"/>
+  <text x="702.9" y="117" class="val" style="font-size:7.6px">0.899 vs 0.909 (97.7%)</text>
+  <text x="582.0" y="140" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">OOV Order 2AFC</text>
+  <rect x="590.0" y="129.5" width="72.5" height="5.5" rx="1.5" fill="#059669"/>
+  <rect x="590.0" y="136.5" width="96.2" height="5.5" rx="1.5" fill="#2563eb"/>
+  <text x="692.2" y="140" class="val" style="font-size:7.6px">0.745 vs 0.858 (68.5%)</text>
+  <text x="582.0" y="163" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Slot1/End 2AFC</text>
+  <rect x="590.0" y="152.5" width="70.2" height="5.5" rx="1.5" fill="#059669"/>
+  <rect x="590.0" y="159.5" width="82.4" height="5.5" rx="1.5" fill="#2563eb"/>
+  <text x="678.4" y="163" class="val" style="font-size:7.6px">0.734 vs 0.792 (80.2%)</text>
+  <text x="582.0" y="186" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Closer AUROC</text>
+  <rect x="590.0" y="175.5" width="64.8" height="5.5" rx="1.5" fill="#059669"/>
+  <rect x="590.0" y="182.5" width="72.1" height="5.5" rx="1.5" fill="#2563eb"/>
+  <text x="668.1" y="186" class="val" style="font-size:7.6px">0.709 vs 0.743 (85.7%)</text>
+  <line x1="480" y1="205" x2="882" y2="205" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="224" class="axis" style="font-size:8.0px;fill:#1e293b">• Green = 28-Item Mental-Arithmetic Card | Blue = Full 368-Feature Ridge+Lookup</text>
+  <text x="482" y="244" class="val" style="font-size:8.0px;fill:#059669">• Proves slot &amp; boundary rules are compact human-executable heuristics, not black-box overfits</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. 6-State Ledger &amp; Out-of-Quire Folio Parse (exp100)</text>
+  <text x="590.0" y="328" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">f2r Herbal-A (Q1)</text>
+  <rect x="598.0" y="319" width="111.7" height="9.5" rx="2" fill="#059669"/>
+  <text x="714.7" y="328" class="val" style="font-size:7.5px">Post=0.894 (25 sub-clauses, Cov 75.2%)</text>
+  <text x="590.0" y="352" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">f72v3 Zodiac (Q11)</text>
+  <rect x="598.0" y="343" width="100.4" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="703.4" y="352" class="val" style="font-size:7.5px">Post=0.803 (42 tags/clauses, Cov 61.7%)</text>
+  <text x="590.0" y="376" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">f103r Recipes (Q20)</text>
+  <rect x="598.0" y="367" width="113.3" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="716.3" y="376" class="val" style="font-size:7.5px">Post=0.906 (89 sub-clauses, Cov 82.4%)</text>
+  <line x1="480" y1="396" x2="882" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="416" class="val" style="font-size:8.0px;fill:#1d4ed8">• 569 Stems: 134 REPLICATED, 116 SUPPORTED, 178 CANDIDATE, 86 UNTESTED</text>
+  <text x="482" y="435" class="val" style="font-size:8.0px;fill:#b91c1c">• Falsified/Shifted Tracked Explicitly: 37 CONTRADICTED, 18 REJECTED (H1 Botanical)</text>
+  <text x="482" y="454" class="axis" style="font-size:8.0px;fill:#1e293b">• Out-of-quire structural role parse achieves 0.80–0.91 posterior; 0 plaintext words claimed</text>
+  <text x="28" y="502" class="note">Takeaway: 100 experiments establish a replicable, human-executable procedural slot grammar while bounding undecidable lexical identity absent cribs.</text>
+</svg>

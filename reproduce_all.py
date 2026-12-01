@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v5.2.0)
-Executes all ninety verification experiments + open stem-role & hypothesis ledger CSVs + FDR/SHA-256 audit + 19-gate `BENCHMARK.md` from scratch
-using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 23 vector SVGs in `figures/`.
+Master Reproducibility Runner (v6.0.0)
+Executes all one hundred verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + FDR/SHA-256 audit + 19-gate `BENCHMARK.md` from scratch
+using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 25 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~22–30 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~4–7 min): runs core + fast exp42–exp90, FDR/SHA-256 audit & 23 figures from scratch while reusing cached multi-codex sweeps
+    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~24–32 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~4–7 min): runs core + fast exp42–exp100, FDR/SHA-256 audit & 25 figures from scratch while reusing cached multi-codex sweeps
 """
 import argparse
 import json
@@ -106,6 +106,16 @@ from exp87_blind_folio_structural_content_prediction import run_exp87
 from exp88_information_theoretic_decipherability_budget import run_exp88
 from exp89_synonymy_homophony_vs_polysemy_across_strata import run_exp89
 from exp90_semantic_pharmacopoeia_generative_comparison import run_exp90
+from exp91_macer_frozen_loco_and_authentic_verse_recipe_controls import run_exp91
+from exp92_label_vs_prose_system_and_ary_aly_separation import run_exp92
+from exp93_scribe1_herbal_chronology_and_visual_twins import run_exp93
+from exp94_interior_m_free_omp_and_contrastive_pairs import run_exp94
+from exp95_confound_controlled_569stem_network_and_continuum_audit import run_exp95
+from exp96_zodiac_astro_anchor_and_ary_5hypothesis_test import run_exp96
+from exp97_viterbi_subclause_parsing_and_word_order_grammar import run_exp97
+from exp98_unseen_vault_holdout_and_4model_mdl_synthesis import run_exp98
+from exp99_human_rule_card_blind_decodability_challenge import run_exp99
+from exp100_exemplar_folio_structural_reading_and_6state_ledger import run_exp100
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -113,7 +123,7 @@ from generate_figures import generate_figures
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.0.0 — 100 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -122,7 +132,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode: execute core structural + exp42–exp82 + FDR audit + figures from scratch while reusing cached multi-codex MC sweeps.",
+        help="Fast CI mode: execute core structural + exp42–exp100 + FDR audit + 25 figures from scratch while reusing cached multi-codex MC sweeps.",
     )
     args = parser.parse_args()
 
@@ -131,7 +141,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — REPRODUCIBILITY SUITE (v5.1.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 100-EXPERIMENT REPRODUCIBILITY SUITE (v6.0.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -221,6 +231,16 @@ def main():
     r88 = run_exp88()
     r89 = run_exp89()
     r90 = run_exp90()
+    r91 = run_exp91()
+    r92 = run_exp92()
+    r93 = run_exp93()
+    r94 = run_exp94()
+    r95 = run_exp95()
+    r96 = run_exp96()
+    r97 = run_exp97()
+    r98 = run_exp98()
+    r99 = run_exp99()
+    r100 = run_exp100()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -235,7 +255,7 @@ def main():
     sync_benchmark()
 
     manifest = {
-        "version": "5.2.0",
+        "version": "6.0.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -401,6 +421,18 @@ def main():
             "exp89_single_hand_s1_twin_pct": r89["89C_within_scribe_vs_pooled_twins"]["SingleHand_Scribe1_HerbalA"]["pct_high_synonym_twins_cos_ge_075"],
             "exp90_m3_vs_m1_even_quire_bit_savings": r90["even_quire_comparisons"]["M3_vs_M1_total_bit_savings"],
             "exp90_m3_vs_m1_wilcoxon_p": r90["even_quire_comparisons"]["M3_vs_M1_wilcoxon_p"],
+            "exp91_macer_loco_blind_even_pmi_r": r91["91A_three_regime_bijection_and_chapter_bootstrap"]["corpora"]["Macer_Floridus_DeViribusHerbarum_11c"]["tier2_loco_blind_even_pmi_r"],
+            "exp92_ary_vs_aly_line_final_fisher_p": r92["92B_ary_vs_aly_grammatical_separation"]["fisher_p_line_final_ary_vs_aly"],
+            "exp93_scribe1_global_seriation_r": r93["93A_scribe1_27singulion_spectral_seriation"]["top_vs_bottom_fiedler_spearman_r"],
+            "exp94_interior_m_free_oov_ridge_r": r94["94A_pure_interior_m_free_omp_sparsity"]["Voynich_MS408_PureInterior_NoMG"]["full_ridge_oov_r"],
+            "exp94_oov_substem_section_r": r94["94B_substem_domain_vs_slot_and_contrastive_pairs"]["oov_substem_to_section_pos_controlled_r"],
+            "exp95_tibshirani_continuum_k": r95["95B_continuum_vs_cluster_and_oos_coverage"]["tibshirani_1se_optimal_k"],
+            "exp95_loqo_oos_coverage_pct": r95["95B_continuum_vs_cluster_and_oos_coverage"]["loqo_mean_coverage_pct"],
+            "exp96_astro_ary_multi_token_pos": r96["96B_astro_5hypothesis_test_ary_aly"]["ary"]["multi_token_mean_rel_pos"],
+            "exp97_mean_subclauses_per_line": r97["97B_cross_corpus_procedural_sequence_comparison"]["Voynich_MS408_BlindEvenQuires_Viterbi"]["mean_subclauses_per_line"],
+            "exp98_surviving_M1000_bonferroni": r98["98A_clustered_inference_and_M1000_rdof_audit"]["n_surviving_M1000_bonferroni_005"],
+            "exp99_human_card_label_vs_p0_auroc": r99["blind_even_quire_benchmark"]["Task3_DiagramLabel_vs_ParaHeader_AUROC"]["human_28item_card_auroc"],
+            "exp100_replicated_stem_count": r100["100A_six_state_569stem_ledger_summary"]["status_6state_counts"]["REPLICATED"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

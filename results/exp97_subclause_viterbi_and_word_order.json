@@ -1,0 +1,169 @@
+{
+  "97A_blind_even_viterbi_subclause_architecture": {
+    "mean_subclauses_by_line_length": {
+      "short_4_6w": 1.26,
+      "standard_7_10w": 1.567,
+      "long_ge11w": 1.778
+    },
+    "midline_reset_particle_pct": 11.09,
+    "nonreset_particle_pct": 20.0,
+    "fisher_p_particle_at_reset": 2.5291537342869216e-15,
+    "midline_reset_comma_pct": 7.34,
+    "nonreset_comma_pct": 7.81,
+    "fisher_p_comma_at_reset": 0.7106347435884921
+  },
+  "97B_cross_corpus_procedural_sequence_comparison": {
+    "Voynich_MS408_BlindEvenQuires_Viterbi": {
+      "n_sequences": 1998,
+      "n_tokens": 18622,
+      "monotone_non_decreasing_pct": 70.64,
+      "strict_forward_step_pct": 41.65,
+      "same_role_self_loop_pct": 28.99,
+      "subclause_resets_per_9_tokens": 0.571,
+      "mean_subclauses_per_line": 1.591,
+      "short_line_4_6w_omission_pct": {
+        "R0": 41.4,
+        "R1": 23.4,
+        "R2": 18.0,
+        "R3": 46.2,
+        "R4": 52.7
+      },
+      "top5_role_trigrams": [
+        [
+          "R2->R2->R2",
+          581
+        ],
+        [
+          "R1->R2->R2",
+          465
+        ],
+        [
+          "R1->R1->R2",
+          434
+        ],
+        [
+          "R1->R1->R1",
+          431
+        ],
+        [
+          "R2->R1->R2",
+          402
+        ]
+      ]
+    },
+    "Macer_Floridus_11c_Hexameters_Mapped": {
+      "n_sequences": 981,
+      "n_tokens": 3500,
+      "monotone_non_decreasing_pct": 74.24,
+      "strict_forward_step_pct": 38.55,
+      "same_role_self_loop_pct": 35.69,
+      "subclause_resets_per_9_tokens": 0.17,
+      "mean_subclauses_per_line": 1.067,
+      "short_line_4_6w_omission_pct": {
+        "R0": 81.6,
+        "R1": 26.4,
+        "R2": 5.8,
+        "R3": 37.8,
+        "R4": 96.6
+      },
+      "top5_role_trigrams": [
+        [
+          "R2->R2->R2",
+          224
+        ],
+        [
+          "R1->R2->R2",
+          144
+        ],
+        [
+          "R2->R2->R3",
+          113
+        ],
+        [
+          "R2->R1->R2",
+          105
+        ],
+        [
+          "R2->R3->R2",
+          87
+        ]
+      ]
+    },
+    "Apicius_Recipe_Clauses_Mapped": {
+      "n_sequences": 121,
+      "n_tokens": 569,
+      "monotone_non_decreasing_pct": 79.46,
+      "strict_forward_step_pct": 31.25,
+      "same_role_self_loop_pct": 48.21,
+      "subclause_resets_per_9_tokens": 0.158,
+      "mean_subclauses_per_line": 1.083,
+      "short_line_4_6w_omission_pct": {
+        "R0": 97.4,
+        "R1": 31.2,
+        "R2": 0.0,
+        "R3": 51.9,
+        "R4": 97.4
+      },
+      "top5_role_trigrams": [
+        [
+          "R2->R2->R2",
+          98
+        ],
+        [
+          "R1->R2->R2",
+          38
+        ],
+        [
+          "R2->R1->R2",
+          34
+        ],
+        [
+          "R2->R2->R1",
+          20
+        ],
+        [
+          "R2->R2->R3",
+          15
+        ]
+      ]
+    },
+    "Celsus_BookVI_Remedies_Mapped": {
+      "n_sequences": 1880,
+      "n_tokens": 7885,
+      "monotone_non_decreasing_pct": 68.26,
+      "strict_forward_step_pct": 35.09,
+      "same_role_self_loop_pct": 33.17,
+      "subclause_resets_per_9_tokens": 0.613,
+      "mean_subclauses_per_line": 1.286,
+      "short_line_4_6w_omission_pct": {
+        "R0": 97.7,
+        "R1": 15.9,
+        "R2": 6.5,
+        "R3": 34.8,
+        "R4": 90.2
+      },
+      "top5_role_trigrams": [
+        [
+          "R2->R2->R2",
+          378
+        ],
+        [
+          "R1->R2->R2",
+          336
+        ],
+        [
+          "R2->R1->R2",
+          309
+        ],
+        [
+          "R2->R2->R1",
+          251
+        ],
+        [
+          "R1->R2->R1",
+          194
+        ]
+      ]
+    }
+  }
+}

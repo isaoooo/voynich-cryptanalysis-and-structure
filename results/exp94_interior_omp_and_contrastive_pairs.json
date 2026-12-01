@@ -1,0 +1,221 @@
+{
+  "94A_pure_interior_m_free_omp_sparsity": {
+    "Voynich_MS408_PureInterior_NoMG": {
+      "n_train_types": 373,
+      "n_oov_types": 102,
+      "full_ridge_oov_r": 0.2168,
+      "full_ridge_perm_p_5000x": 0.0144,
+      "top5_interior_features": [
+        "BG:sh",
+        "BG:qo",
+        "PRE3:che",
+        "BG:ar",
+        "SUF2:dy"
+      ],
+      "omp_curve": [
+        {
+          "k_rules": 1,
+          "oov_spearman_r": 0.2542,
+          "pct_of_full_ridge": 117.3
+        },
+        {
+          "k_rules": 2,
+          "oov_spearman_r": 0.1332,
+          "pct_of_full_ridge": 61.5
+        },
+        {
+          "k_rules": 3,
+          "oov_spearman_r": 0.1631,
+          "pct_of_full_ridge": 75.3
+        },
+        {
+          "k_rules": 5,
+          "oov_spearman_r": 0.0946,
+          "pct_of_full_ridge": 43.6
+        },
+        {
+          "k_rules": 8,
+          "oov_spearman_r": 0.1204,
+          "pct_of_full_ridge": 55.6
+        },
+        {
+          "k_rules": 15,
+          "oov_spearman_r": 0.2467,
+          "pct_of_full_ridge": 113.8
+        },
+        {
+          "k_rules": 40,
+          "oov_spearman_r": 0.1637,
+          "pct_of_full_ridge": 75.5
+        }
+      ]
+    },
+    "Macer_11c_Hexameter_Interior": {
+      "n_train_types": 382,
+      "n_oov_types": 40,
+      "full_ridge_oov_r": 0.1735,
+      "full_ridge_perm_p_5000x": 0.14337,
+      "top5_interior_features": [
+        "SUF1:e",
+        "SUF1:a",
+        "SUF2:ae",
+        "BG:it",
+        "SUF3:bus"
+      ],
+      "omp_curve": [
+        {
+          "k_rules": 1,
+          "oov_spearman_r": 0.2538,
+          "pct_of_full_ridge": 146.3
+        },
+        {
+          "k_rules": 2,
+          "oov_spearman_r": 0.4221,
+          "pct_of_full_ridge": 243.3
+        },
+        {
+          "k_rules": 3,
+          "oov_spearman_r": 0.4855,
+          "pct_of_full_ridge": 279.9
+        },
+        {
+          "k_rules": 5,
+          "oov_spearman_r": 0.4843,
+          "pct_of_full_ridge": 279.2
+        },
+        {
+          "k_rules": 8,
+          "oov_spearman_r": 0.4276,
+          "pct_of_full_ridge": 246.5
+        },
+        {
+          "k_rules": 15,
+          "oov_spearman_r": 0.4458,
+          "pct_of_full_ridge": 257.0
+        },
+        {
+          "k_rules": 40,
+          "oov_spearman_r": 0.4175,
+          "pct_of_full_ridge": 240.7
+        }
+      ]
+    },
+    "Dante_Inferno_Verse_Interior": {
+      "n_train_types": 276,
+      "n_oov_types": 17,
+      "full_ridge_oov_r": 0.0601,
+      "full_ridge_perm_p_5000x": 0.39912,
+      "top5_interior_features": [
+        "SUF2:se",
+        "SUF1:i",
+        "BG:ta",
+        "SUF2:le",
+        "PRE2:ci"
+      ],
+      "omp_curve": [
+        {
+          "k_rules": 1,
+          "oov_spearman_r": 0.0,
+          "pct_of_full_ridge": 0.0
+        },
+        {
+          "k_rules": 2,
+          "oov_spearman_r": 0.3064,
+          "pct_of_full_ridge": 509.9
+        },
+        {
+          "k_rules": 3,
+          "oov_spearman_r": 0.3064,
+          "pct_of_full_ridge": 509.9
+        },
+        {
+          "k_rules": 5,
+          "oov_spearman_r": 0.3064,
+          "pct_of_full_ridge": 509.9
+        },
+        {
+          "k_rules": 8,
+          "oov_spearman_r": 0.3064,
+          "pct_of_full_ridge": 509.9
+        },
+        {
+          "k_rules": 15,
+          "oov_spearman_r": 0.468,
+          "pct_of_full_ridge": 778.9
+        },
+        {
+          "k_rules": 40,
+          "oov_spearman_r": 0.0581,
+          "pct_of_full_ridge": 96.8
+        }
+      ]
+    },
+    "Synthetic_Agglutinative_SOV_Interior": {
+      "n_train_types": 866,
+      "n_oov_types": 882,
+      "full_ridge_oov_r": 0.9798,
+      "full_ridge_perm_p_5000x": 0.0002,
+      "top5_interior_features": [
+        "SUF1:k",
+        "SUF1:a",
+        "BG:de",
+        "END_RLN:0",
+        "LEN:6"
+      ],
+      "omp_curve": [
+        {
+          "k_rules": 1,
+          "oov_spearman_r": 0.8645,
+          "pct_of_full_ridge": 88.2
+        },
+        {
+          "k_rules": 2,
+          "oov_spearman_r": 0.8969,
+          "pct_of_full_ridge": 91.5
+        },
+        {
+          "k_rules": 3,
+          "oov_spearman_r": 0.9463,
+          "pct_of_full_ridge": 96.6
+        },
+        {
+          "k_rules": 5,
+          "oov_spearman_r": 0.9966,
+          "pct_of_full_ridge": 101.7
+        },
+        {
+          "k_rules": 8,
+          "oov_spearman_r": 0.9936,
+          "pct_of_full_ridge": 101.4
+        },
+        {
+          "k_rules": 15,
+          "oov_spearman_r": 0.9845,
+          "pct_of_full_ridge": 100.5
+        },
+        {
+          "k_rules": 40,
+          "oov_spearman_r": 0.9814,
+          "pct_of_full_ridge": 100.2
+        }
+      ]
+    }
+  },
+  "94B_substem_domain_vs_slot_and_contrastive_pairs": {
+    "n_blind_oov_stems": 82,
+    "oov_substem_to_section_pos_controlled_r": 0.3131,
+    "oov_substem_to_section_p": 0.004178862281437591,
+    "n_contrastive_minimal_frame_pairs": 1,
+    "top_10_contrastive_pairs": [
+      {
+        "stem_1": "cheody",
+        "dom_sec_1": "S",
+        "stem_2": "cthor",
+        "dom_sec_2": "H",
+        "slot_pos": 0.5,
+        "frame_cos": 0.7843,
+        "section_jsd_bits": 0.4472
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "printable_1page_rule_card": {
+    "total_memorizable_items": 28,
+    "surface_boundary_rules": [
+      "initial p-/f-: -4",
+      "initial qo-/sh-: -2",
+      "terminal -m/-g: +4"
+    ],
+    "substem_8_integer_rules": [
+      "-m: +2",
+      "sh: -1",
+      "ly: +3",
+      "ry: +3",
+      "ld: +2",
+      "init_gallows: -1",
+      "-ydy: +2",
+      "yc-: -2"
+    ],
+    "early_10_anchor_stems_minus3": [
+      "sor",
+      "sol",
+      "sho",
+      "cheey",
+      "shor",
+      "tol",
+      "oiin",
+      "shol",
+      "sheor",
+      "sheol"
+    ],
+    "late_10_anchor_stems_plus3": [
+      "oly",
+      "dam",
+      "oldy",
+      "dy",
+      "otar",
+      "raiin",
+      "oky",
+      "oty",
+      "lol",
+      "dal"
+    ]
+  },
+  "blind_even_quire_benchmark": {
+    "Task1_OOV_Pairwise_RoleOrder_2AFC": {
+      "n_pairs": 6401,
+      "chance": 0.5,
+      "human_28item_card_acc": 0.7454,
+      "full_statistical_model_acc": 0.8583
+    },
+    "Task2_IntraLine_Slot1_vs_Final_2AFC": {
+      "n_lines": 1792,
+      "chance": 0.5,
+      "human_28item_card_acc": 0.7344,
+      "full_statistical_model_acc": 0.7924
+    },
+    "Task3_DiagramLabel_vs_ParaHeader_AUROC": {
+      "n_tokens": 638,
+      "chance": 0.5,
+      "human_28item_card_auroc": 0.8994,
+      "full_statistical_model_auroc": 0.9089
+    },
+    "Task4_Blind_LineCloser_Detection_AUROC": {
+      "n_tokens": 18799,
+      "chance": 0.5,
+      "human_28item_card_auroc": 0.7085,
+      "full_statistical_model_auroc": 0.7432
+    }
+  }
+}

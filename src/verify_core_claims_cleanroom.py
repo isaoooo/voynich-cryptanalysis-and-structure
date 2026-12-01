@@ -86,7 +86,7 @@ def run_cleanroom_verification() -> dict:
         if len(words) >= 2:
             p_lines.append((fol, is_pstart, words))
 
-    # Claim 1: Mid-paragraph line-wrap Ending -> Onset MI reset (Folio-block bootstrap)
+    # Claim 1: Mid-paragraph line-wrap Ending -> Onset MI reset (200x permutation excess MI)
     in_pairs, wrap_pairs, prev_fol, prev_last = [], [], None, None
     for fol, is_ps, ws in p_lines:
         for i in range(len(ws) - 1):

@@ -315,7 +315,7 @@ def run_exp88() -> dict:
         "Celsus_Latin_5Categories": cel_budget,
         "Macer_Floridus_11c_5Categories": mac_budget,
         "Gate19_Ledger_5Roles_GroundTruth": cip_role_budget,
-        "Gate19_Ledger_15SubGuilds_GroundTruth": cip_guild_budget,
+        "Gate19_Ledger_20SubGuilds_GroundTruth": cip_guild_budget,
         "Gate19_Ledger_300ExactConcepts_GroundTruth": cip_concept_budget,
     }
 

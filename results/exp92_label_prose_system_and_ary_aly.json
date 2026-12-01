@@ -1,0 +1,111 @@
+{
+  "92A_label_vs_prose_system_equivalence": {
+    "Prose_P": {
+      "n_tokens_ge2": 33719,
+      "n_distinct_stems": 4890,
+      "token_overlap_with_prose_pct": 100.0,
+      "type_overlap_with_prose_pct": 100.0,
+      "char_matched_null_type_overlap_pct": 1.81,
+      "overlap_enrichment_z": 126.61,
+      "pct_carrying_prose_commutation_affixes": 43.51,
+      "mean_8rule_nominal_closer_score": -0.1812,
+      "prose_unseen_label_stems_mean_8rule_score": 0.0,
+      "mw_p_8rule_gt_prose_mean": 1.0
+    },
+    "Botanical_Label_Lf": {
+      "n_tokens_ge2": 203,
+      "n_distinct_stems": 166,
+      "token_overlap_with_prose_pct": 62.07,
+      "type_overlap_with_prose_pct": 53.61,
+      "char_matched_null_type_overlap_pct": 1.72,
+      "overlap_enrichment_z": 53.87,
+      "pct_carrying_prose_commutation_affixes": 29.06,
+      "mean_8rule_nominal_closer_score": 0.5616,
+      "prose_unseen_label_stems_mean_8rule_score": 0.6234,
+      "mw_p_8rule_gt_prose_mean": 1.4118291127034207e-23
+    },
+    "Container_Label_Lc": {
+      "n_tokens_ge2": 36,
+      "n_distinct_stems": 36,
+      "token_overlap_with_prose_pct": 19.44,
+      "type_overlap_with_prose_pct": 19.44,
+      "char_matched_null_type_overlap_pct": 0.46,
+      "overlap_enrichment_z": 17.21,
+      "pct_carrying_prose_commutation_affixes": 19.44,
+      "mean_8rule_nominal_closer_score": 0.6667,
+      "prose_unseen_label_stems_mean_8rule_score": 0.5862,
+      "mw_p_8rule_gt_prose_mean": 6.351918979650775e-05
+    },
+    "AstroZodiac_Label_LzLa": {
+      "n_tokens_ge2": 351,
+      "n_distinct_stems": 246,
+      "token_overlap_with_prose_pct": 64.67,
+      "type_overlap_with_prose_pct": 51.63,
+      "char_matched_null_type_overlap_pct": 1.5,
+      "overlap_enrichment_z": 69.73,
+      "pct_carrying_prose_commutation_affixes": 34.76,
+      "mean_8rule_nominal_closer_score": 0.5413,
+      "prose_unseen_label_stems_mean_8rule_score": 0.6048,
+      "mw_p_8rule_gt_prose_mean": 9.982357566177226e-34
+    },
+    "Circular_Ring_RC": {
+      "n_tokens_ge2": 2166,
+      "n_distinct_stems": 874,
+      "token_overlap_with_prose_pct": 78.16,
+      "type_overlap_with_prose_pct": 48.17,
+      "char_matched_null_type_overlap_pct": 1.42,
+      "overlap_enrichment_z": 122.35,
+      "pct_carrying_prose_commutation_affixes": 29.96,
+      "mean_8rule_nominal_closer_score": 0.0115,
+      "prose_unseen_label_stems_mean_8rule_score": 0.186,
+      "mw_p_8rule_gt_prose_mean": 3.908070667980175e-35
+    }
+  },
+  "92B_ary_vs_aly_grammatical_separation": {
+    "ary_prose_n": 39,
+    "aly_prose_n": 62,
+    "ary_prose_mean_pos": 0.9157,
+    "aly_prose_mean_pos": 0.7083,
+    "ary_strict_line_final_pct": 79.49,
+    "aly_strict_line_final_pct": 30.65,
+    "fisher_p_line_final_ary_vs_aly": 1.835861987079181e-06,
+    "mw_p_prose_pos_ary_vs_aly": 8.708826425399633e-06,
+    "ary_lz_vs_rc": [
+      7,
+      3
+    ],
+    "aly_lz_vs_rc": [
+      13,
+      15
+    ],
+    "fisher_p_lz_vs_rc": 0.27784625559931453,
+    "bilateral_ctx_jsd_bits": 0.3724,
+    "bilateral_ctx_perm_p": 0.0128,
+    "bilateral_ctx_non_eos_jsd_bits": 0.5818,
+    "bilateral_ctx_non_eos_perm_p": 0.04919,
+    "per_scribe_comparison": {
+      "Scribe_1": {
+        "ary_n": 6,
+        "ary_mean_pos": 0.786,
+        "aly_n": 2,
+        "aly_mean_pos": 0.729,
+        "ary_gt_aly": true
+      },
+      "Scribe_2": {
+        "ary_n": 13,
+        "ary_mean_pos": 0.988,
+        "aly_n": 23,
+        "aly_mean_pos": 0.709,
+        "ary_gt_aly": true
+      },
+      "Scribe_3": {
+        "ary_n": 17,
+        "ary_mean_pos": 0.891,
+        "aly_n": 34,
+        "aly_mean_pos": 0.707,
+        "ary_gt_aly": true
+      }
+    },
+    "grammatical_verdict": "GRAMMATICAL_FINALITY_COMPLEMENTARITY: 'ary' is a strict clause/line-terminal closer, whereas 'aly' functions in both pre-final prose slots and continuous @RC rings across all scribal hands"
+  }
+}

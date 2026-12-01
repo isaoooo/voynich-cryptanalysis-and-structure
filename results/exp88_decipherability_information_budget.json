@@ -70,7 +70,7 @@
       "cue_redundancy_bits": 0.6074,
       "blind_top1_accuracy": 0.9472
     },
-    "Gate19_Ledger_15SubGuilds_GroundTruth": {
+    "Gate19_Ledger_20SubGuilds_GroundTruth": {
       "n_classes": 20,
       "n_blind_eval_tokens": 12902,
       "prior_entropy_bits": 4.3083,

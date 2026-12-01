@@ -1,0 +1,196 @@
+{
+  "91A_three_regime_bijection_and_chapter_bootstrap": {
+    "hard_frozen_exp82_bijection": [
+      2,
+      0,
+      1,
+      3,
+      4
+    ],
+    "corpora": {
+      "Celsus_BookVI_OrganRemedies": {
+        "group": "positive_latin",
+        "tier1_hard_frozen_exp82_pmi_r": 0.5498,
+        "tier1_exact_120perm_p": 0.05,
+        "tier2_loco_selected_perm": [
+          4,
+          3,
+          1,
+          0,
+          2
+        ],
+        "tier2_loco_blind_even_pmi_r": 0.4181,
+        "tier2_loco_exact_120perm_p": 0.1,
+        "tier3_unconstrained_ceiling_pmi_r": 0.775
+      },
+      "Macer_Floridus_DeViribusHerbarum_11c": {
+        "group": "positive_latin",
+        "tier1_hard_frozen_exp82_pmi_r": 0.745,
+        "tier1_exact_120perm_p": 0.025,
+        "tier2_loco_selected_perm": [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        "tier2_loco_blind_even_pmi_r": 0.5945,
+        "tier2_loco_exact_120perm_p": 0.04167,
+        "tier3_unconstrained_ceiling_pmi_r": 0.8298
+      },
+      "Pliny_NaturalisHistoria_XXV_XXVI": {
+        "group": "positive_latin",
+        "tier1_hard_frozen_exp82_pmi_r": 0.5074,
+        "tier1_exact_120perm_p": 0.04167,
+        "tier2_loco_selected_perm": [
+          0,
+          3,
+          1,
+          4,
+          2
+        ],
+        "tier2_loco_blind_even_pmi_r": 0.4506,
+        "tier2_loco_exact_120perm_p": 0.075,
+        "tier3_unconstrained_ceiling_pmi_r": 0.7348
+      },
+      "Apicius_DeReCoquinaria_LibriI_III": {
+        "group": "positive_latin",
+        "tier1_hard_frozen_exp82_pmi_r": 0.4518,
+        "tier1_exact_120perm_p": 0.11667,
+        "tier2_loco_selected_perm": [
+          3,
+          0,
+          1,
+          4,
+          2
+        ],
+        "tier2_loco_blind_even_pmi_r": 0.5245,
+        "tier2_loco_exact_120perm_p": 0.09167,
+        "tier3_unconstrained_ceiling_pmi_r": 0.7612
+      },
+      "Chinese_Shennong_And_Bencao": {
+        "group": "positive_chinese",
+        "tier1_hard_frozen_exp82_pmi_r": 0.1958,
+        "tier1_exact_120perm_p": 0.15833,
+        "tier2_loco_selected_perm": [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        "tier2_loco_blind_even_pmi_r": -0.0077,
+        "tier2_loco_exact_120perm_p": 0.50833,
+        "tier3_unconstrained_ceiling_pmi_r": 0.5219
+      },
+      "Celsus_BooksVII_VIII_Surgery_NegCtrl": {
+        "group": "negative_latin",
+        "tier1_hard_frozen_exp82_pmi_r": 0.1943,
+        "tier1_exact_120perm_p": 0.23333,
+        "tier2_loco_selected_perm": [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        "tier2_loco_blind_even_pmi_r": 0.3119,
+        "tier2_loco_exact_120perm_p": 0.11667,
+        "tier3_unconstrained_ceiling_pmi_r": 0.5932
+      },
+      "Isidore_Etymologiae_LiberXVII_NegCtrl": {
+        "group": "negative_latin",
+        "tier1_hard_frozen_exp82_pmi_r": 0.3423,
+        "tier1_exact_120perm_p": 0.14167,
+        "tier2_loco_selected_perm": [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        "tier2_loco_blind_even_pmi_r": 0.4679,
+        "tier2_loco_exact_120perm_p": 0.06667,
+        "tier3_unconstrained_ceiling_pmi_r": 0.658
+      },
+      "Vitruvius_DeArchitectura_LiberII_NegCtrl": {
+        "group": "negative_latin",
+        "tier1_hard_frozen_exp82_pmi_r": -0.0222,
+        "tier1_exact_120perm_p": 0.55833,
+        "tier2_loco_selected_perm": [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        "tier2_loco_blind_even_pmi_r": 0.2891,
+        "tier2_loco_exact_120perm_p": 0.09167,
+        "tier3_unconstrained_ceiling_pmi_r": 0.3656
+      }
+    },
+    "macer_76chapter_split_and_bootstrap": {
+      "n_valid_chapters": 74,
+      "heldout_even_chapters_hard_frozen_pmi_r": 0.6857,
+      "heldout_even_chapters_odd_calibrated_pmi_r": 0.3137,
+      "chapter_bootstrap_2000x_95ci": [
+        0.28,
+        0.7129
+      ],
+      "chapter_bootstrap_p_le_0": 0.0
+    }
+  },
+  "91B_authentic_line_structured_medieval_controls": {
+    "line_diagnostics": {
+      "Voynich_MS408_Authentic_P_Lines": {
+        "n_authentic_lines": 4035,
+        "mean_words_per_line": 8.6,
+        "mean_word_len_chars": 4.99,
+        "char_h2_bits": 2.104,
+        "within_line_domino_excess_mi_bits": 0.18798,
+        "line_wrap_domino_excess_mi_bits": 0.00325,
+        "wrap_retention_pct": 1.73,
+        "adjacent_exact_word_repeat_pct": 0.936
+      },
+      "Macer_Floridus_11c_Authentic_Hexameter_Lines": {
+        "n_authentic_lines": 2268,
+        "mean_words_per_line": 6.16,
+        "mean_word_len_chars": 5.85,
+        "char_h2_bits": 3.31,
+        "within_line_domino_excess_mi_bits": 0.26541,
+        "line_wrap_domino_excess_mi_bits": 0.02686,
+        "wrap_retention_pct": 10.12,
+        "adjacent_exact_word_repeat_pct": 0.0
+      },
+      "Apicius_Authentic_Recipe_Clause_Lines": {
+        "n_authentic_lines": 204,
+        "mean_words_per_line": 7.75,
+        "mean_word_len_chars": 5.61,
+        "char_h2_bits": 3.198,
+        "within_line_domino_excess_mi_bits": 0.13806,
+        "line_wrap_domino_excess_mi_bits": 0.10442,
+        "wrap_retention_pct": 75.63,
+        "adjacent_exact_word_repeat_pct": 0.0
+      },
+      "Dante_Inferno_Authentic_Verse_Lines": {
+        "n_authentic_lines": 1602,
+        "mean_words_per_line": 7.17,
+        "mean_word_len_chars": 3.93,
+        "char_h2_bits": 3.1718,
+        "within_line_domino_excess_mi_bits": 0.18599,
+        "line_wrap_domino_excess_mi_bits": 0.00976,
+        "wrap_retention_pct": 5.25,
+        "adjacent_exact_word_repeat_pct": 0.02
+      }
+    },
+    "authentic_macer_hexameter_char_lm_slot_domino_test": {
+      "n_test_chars": 48508,
+      "n_blocks": 8,
+      "n_blocks_improved": 8,
+      "lm0_bpc": 2.313,
+      "lm2_slot_domino_bpc": 2.2661,
+      "raw_bits_saved_lm2_over_lm0": 2271.77,
+      "block_wilcoxon_p": 0.00390625
+    }
+  }
+}

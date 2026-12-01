@@ -1,0 +1,70 @@
+{
+  "95A_scribe_controlled_569stem_network": {
+    "n_nodes": 569,
+    "full_modularity_q_k6": 0.1132,
+    "macer_569lemma_modularity_q_k6": 0.047,
+    "blind_odd_communities_on_even_graph_q": 0.0209,
+    "null_perm_mean_q": -0.0016,
+    "blind_even_modularity_perm_p": 0.001,
+    "odd_vs_even_community_ari": 0.024,
+    "community_sizes_full": {
+      "0": 85,
+      "1": 127,
+      "2": 92,
+      "3": 80,
+      "4": 105,
+      "5": 80
+    }
+  },
+  "95B_continuum_vs_cluster_and_oos_coverage": {
+    "gaussian_continuum_gap_curve": {
+      "1": {
+        "gap": 0.0013,
+        "se": 0.0268
+      },
+      "2": {
+        "gap": -0.0116,
+        "se": 0.0246
+      },
+      "3": {
+        "gap": 0.0334,
+        "se": 0.0257
+      },
+      "4": {
+        "gap": 0.0592,
+        "se": 0.0248
+      },
+      "5": {
+        "gap": 0.1014,
+        "se": 0.027
+      },
+      "6": {
+        "gap": 0.0855,
+        "se": 0.0242
+      },
+      "7": {
+        "gap": 0.2371,
+        "se": 0.0222
+      },
+      "8": {
+        "gap": 0.2022,
+        "se": 0.024
+      },
+      "9": {
+        "gap": 0.1855,
+        "se": 0.022
+      },
+      "10": {
+        "gap": 0.2845,
+        "se": 0.0249
+      }
+    },
+    "tibshirani_1se_optimal_k": 1,
+    "bootstrap_stability_ari_k5_mean": 0.6431,
+    "bootstrap_stability_ari_k9_mean": 0.511,
+    "in_sample_lexicon_coverage_pct": 84.04,
+    "blind_odd_to_even_coverage_pct": 72.04,
+    "loqo_mean_coverage_pct": 80.03,
+    "loqo_sd_coverage_pct": 3.9
+  }
+}

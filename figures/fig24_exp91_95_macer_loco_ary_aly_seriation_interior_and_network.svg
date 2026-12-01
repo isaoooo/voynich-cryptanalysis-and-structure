@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 24: Hard-Frozen &amp; LOCO Macer Audit + Authentic Hexameter Controls (exp91), Label-Prose Equivalence &amp; &#x27;ary&#x27;/&#x27;aly&#x27; Separation (exp92), Scribe-1 21-Singulion Seriation Null (exp93), Interior -m-Free OMP (exp94), and 569-Stem Network &amp; Continuum Audit (exp95)">
+  <title>Figure 24: Hard-Frozen &amp; LOCO Macer Audit + Authentic Hexameter Controls (exp91), Label-Prose Equivalence &amp; &#x27;ary&#x27;/&#x27;aly&#x27; Separation (exp92), Scribe-1 21-Singulion Seriation Null (exp93), Interior -m-Free OMP (exp94), and 569-Stem Network &amp; Continuum Audit (exp95)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 24 — Frozen/LOCO Macer &amp; Verse (exp91), &apos;ary&apos;/&apos;aly&apos; (exp92), Seriation (exp93), Interior OMP (exp94) &amp; Network (exp95)</text>
+  <text x="28" y="53" class="note">Hard-frozen &amp; LOCO herbal PMI, authentic Latin hexameter controls, &apos;ary&apos; vs &apos;aly&apos; finality, interior -m-free OOV rules, and continuum Gap(K*=1).</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Hard-Frozen / LOCO Macer &amp; Authentic Verse (exp91)</text>
+  <text x="144.0" y="118" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">Macer Tier1 Frozen</text>
+  <rect x="152.0" y="109" width="115.5" height="9.5" rx="2" fill="#059669"/>
+  <text x="272.5" y="118" class="val" style="font-size:7.6px">r=+0.745 (p=0.025, [2,0,1,3,4])</text>
+  <text x="144.0" y="142" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">Macer Tier2 LOCO</text>
+  <rect x="152.0" y="133" width="92.1" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="249.1" y="142" class="val" style="font-size:7.6px">r=+0.595 (p=0.042, zero Macer)</text>
+  <text x="144.0" y="166" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">Even-Chap Frozen</text>
+  <rect x="152.0" y="157" width="106.3" height="9.5" rx="2" fill="#0284c7"/>
+  <text x="263.3" y="166" class="val" style="font-size:7.6px">r=+0.686 (Boot CI [+0.28,+0.71])</text>
+  <line x1="38" y1="190" x2="438" y2="190" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="210" class="axis" style="font-size:8.0px;fill:#1e293b">• Authentic Macer Hexameters (2,268 lines): CharLM Slot+Domino saves +2,272b (8/8 blocks)</text>
+  <text x="40" y="229" class="val" style="font-size:8.0px;fill:#b91c1c">• Separated on H2 (3.31b vs MS408 2.10b), Redup (0.00% vs 0.94%)</text>
+  <text x="40" y="248" class="axis" style="font-size:8.0px;fill:#1e293b">• Apicius Authentic Recipe Clauses (204 lines): Wrap Retention = 75.6% vs MS408 1.7%</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Shared @L/@P System &amp; &apos;ary&apos; vs &apos;aly&apos; Split (exp92)</text>
+  <text x="144.0" y="328" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">&#x27;ary&#x27; Strict L-1%</text>
+  <rect x="152.0" y="319" width="119.2" height="9.5" rx="2" fill="#059669"/>
+  <text x="276.2" y="328" class="val" style="font-size:7.6px">79.5% final (pos=0.916, n=39)</text>
+  <text x="144.0" y="352" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">&#x27;aly&#x27; Strict L-1%</text>
+  <rect x="152.0" y="343" width="46.0" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="203.0" y="352" class="val" style="font-size:7.6px">30.6% final (pos=0.708, Fisher p=1.8e-6)</text>
+  <text x="144.0" y="376" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">@Lz OOV 8-Rule</text>
+  <rect x="152.0" y="367" width="90.7" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="247.7" y="376" class="val" style="font-size:7.6px">+0.605 vs @P -0.181 (p=1.0e-33)</text>
+  <line x1="38" y1="396" x2="438" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="416" class="val" style="font-size:8.1px;fill:#059669">• @Lf/@Lc/@Lz/@RC share @P stems (Type z=+17..+122) &amp; OOV nominal 8-rule scores (+0.59..+0.62)</text>
+  <text x="40" y="435" class="axis" style="font-size:8.1px;fill:#1e293b">• &apos;ary&apos; vs &apos;aly&apos; Bilateral Context JSD = 0.372b (perm p=0.0128; non-EOS p=0.0492)</text>
+  <text x="40" y="454" class="axis" style="font-size:8.0px;fill:#1d4ed8">• Consistent across S1/S2/S3: &apos;ary&apos; = strict line terminator; &apos;aly&apos; = pre-final &amp; @RC ring nominal</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Global Seriation Null (exp93) &amp; Interior OMP (exp94)</text>
+  <text x="594.0" y="118" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">Interior No-m Ridge</text>
+  <rect x="602.0" y="109" width="60.7" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="667.7" y="118" class="val" style="font-size:7.6px">r=+0.217 (p=0.0144, n=102)</text>
+  <text x="594.0" y="142" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">Interior No-m k=1</text>
+  <rect x="602.0" y="133" width="71.2" height="9.5" rx="2" fill="#059669"/>
+  <text x="678.2" y="142" class="val" style="font-size:7.6px">r=+0.254 (j=0, L-1, and -m/-g 100% removed)</text>
+  <text x="594.0" y="166" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">OOV Spell→Section</text>
+  <rect x="602.0" y="157" width="87.7" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="694.7" y="166" class="val" style="font-size:7.6px">r=+0.313 (p=0.0042, pos-controlled)</text>
+  <line x1="480" y1="190" x2="882" y2="190" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="210" class="val" style="font-size:8.0px;fill:#b91c1c">• Scribe-1 Global 21-Singulion Fiedler Seriation: Top↔Bot r=-0.014 (p=0.947 NS)</text>
+  <text x="482" y="229" class="axis" style="font-size:8.0px;fill:#1e293b">• Local 6-sheet habit drift (exp85A) does NOT form a single monotone 7-quire timeline</text>
+  <text x="482" y="248" class="axis" style="font-size:8.0px;fill:#059669">• Contrastive same-slot pair: &apos;cheody&apos; (Recipes S) vs &apos;cthor&apos; (Herbal H) @ pos=0.500 (Cos=0.784)</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. 569-Stem Network &amp; Continuum Gap Audit (exp95)</text>
+  <text x="594.0" y="328" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">LOQO OOS Coverage</text>
+  <rect x="602.0" y="319" width="108.0" height="9.5" rx="2" fill="#059669"/>
+  <text x="715.0" y="328" class="val" style="font-size:7.6px">80.0% ± 3.9% (Odd→Even 72.0%)</text>
+  <text x="594.0" y="352" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">Bootstrap ARI K=5</text>
+  <rect x="602.0" y="343" width="86.8" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="693.8" y="352" class="val" style="font-size:7.6px">ARI=0.643 (vs K=9 ARI=0.511)</text>
+  <text x="594.0" y="376" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">Network Mod Q (K=6)</text>
+  <rect x="602.0" y="367" width="53.5" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="660.5" y="376" class="val" style="font-size:7.6px">Q=0.113 (Blind Even p=0.0010)</text>
+  <line x1="480" y1="396" x2="882" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="416" class="val" style="font-size:8.1px;fill:#b91c1c">• Gaussian Continuum Gap Statistic: Tibshirani 1-SE K* = 1 (continuous graded manifold)</text>
+  <text x="482" y="435" class="axis" style="font-size:8.0px;fill:#1e293b">• Confirms K=5/K=9 are convenient quantile/BIC discretizations of a continuous slot spectrum</text>
+  <text x="482" y="454" class="axis" style="font-size:8.0px;fill:#059669">• Scribe-controlled 569-stem communities replicate significantly onto Held-Out Even Quires</text>
+  <text x="28" y="502" class="note">Takeaway: Macer PMI holds under LOCO (p=0.042); @L &amp; @P share one morphological system; interior -m-free OOV holds; 8D stem space is a continuum.</text>
+</svg>

@@ -1,0 +1,140 @@
+{
+  "100A_six_state_569stem_ledger_summary": {
+    "csv_path": "data/ms408_stem_hypothesis_ledger.csv",
+    "n_columns": 13,
+    "n_stems": 569,
+    "status_6state_counts": {
+      "REPLICATED": 134,
+      "SUPPORTED": 116,
+      "CANDIDATE": 178,
+      "REJECTED": 18,
+      "CONTRADICTED": 37,
+      "UNTESTED": 86
+    }
+  },
+  "100B_out_of_quire_exemplar_folio_structural_readings": {
+    "f2r": {
+      "heldout_quire": "A",
+      "section": "H",
+      "currier_dialect": "A",
+      "scribe_hand": "1",
+      "n_lines_parsed": 15,
+      "n_tokens_parsed": 105,
+      "n_subclauses_detected": 25,
+      "pct_tokens_in_569stem_ledger": 75.24,
+      "mean_role_posterior_confidence": 0.8936,
+      "structural_role_distribution": {
+        "OPENER": 18.1,
+        "HEAD_SUBST": 16.2,
+        "PREP_OPER": 33.3,
+        "QUAL_ATTR": 15.2,
+        "CLOSER_TERM": 17.1
+      },
+      "plaintext_words_claimed": 0,
+      "sample_parsed_lines": [
+        {
+          "locus": "@P0",
+          "structural_gloss": "kydainy[HEAD_SUBST:0.38] ypchol[HEAD_SUBST:0.96] daiin[PREP_OPER:1.00] otchal[QUAL_ATTR:1.00] ypchaiin[PREP_OPER:0.76] ckholsy[CLOSER_TERM:0.42]"
+        },
+        {
+          "locus": "+P0",
+          "structural_gloss": "dorchory[HEAD_SUBST:0.37] chkar[PREP_OPER:1.00] s[QUAL_ATTR:1.00] | shor[OPENER:0.99] cthy[QUAL_ATTR:1.00] | cto[OPENER:0.55]"
+        },
+        {
+          "locus": "+P0",
+          "structural_gloss": "qotaiin[QUAL_ATTR:0.99] cthey[PREP_OPER:0.99] y[HEAD_SUBST:1.00] chor[OPENER:1.00] chy[PREP_OPER:1.00] ydy[CLOSER_TERM:0.98] chaiin[PREP_OPER:1.00]"
+        },
+        {
+          "locus": "+P0",
+          "structural_gloss": "coaiidy[HEAD_SUBST:0.36] chtod[OPENER:0.40] dy[CLOSER_TERM:0.99] cphy[PREP_OPER:0.99] dals[CLOSER_TERM:0.90] chokaiin[PREP_OPER:0.99] d[CLOSER_TERM:1.00]"
+        },
+        {
+          "locus": "+P0",
+          "structural_gloss": "otochor[OPENER:0.97] al[QUAL_ATTR:0.99] | shodaiin[HEAD_SUBST:0.99] chol[HEAD_SUBST:1.00] dan[CLOSER_TERM:0.90] | ytchaiin[HEAD_SUBST:0.96] dan[CLOSER_TERM:0.99]"
+        }
+      ]
+    },
+    "f72v3": {
+      "heldout_quire": "K",
+      "section": "Z",
+      "currier_dialect": "?",
+      "scribe_hand": "4",
+      "n_lines_parsed": 33,
+      "n_tokens_parsed": 115,
+      "n_subclauses_detected": 42,
+      "pct_tokens_in_569stem_ledger": 61.74,
+      "mean_role_posterior_confidence": 0.8033,
+      "structural_role_distribution": {
+        "OPENER": 17.4,
+        "HEAD_SUBST": 27.0,
+        "PREP_OPER": 19.1,
+        "QUAL_ATTR": 17.4,
+        "CLOSER_TERM": 19.1
+      },
+      "plaintext_words_claimed": 0,
+      "sample_parsed_lines": [
+        {
+          "locus": "@Cc",
+          "structural_gloss": "soees[OPENER:0.99] otchs[PREP_OPER:0.97] otedar[CLOSER_TERM:0.71] oteody[PREP_OPER:0.99] oteodal[CLOSER_TERM:0.40] oteos[QUAL_ATTR:0.93] oteody[PREP_OPER:0.99] sheokeey[HEAD_SUBST:0.81] sheody[OPENER:0.99] shedykeal[HEAD_SUBST:0.30] ckhodys[QUAL_ATTR:0.34] | okoleeolar[OPENER:0.31] okeey[HEAD_SUBST:1.00] shedy[HEAD_SUBST:1.00] otey[QUAL_ATTR:0.99] | sho[OPENER:1.00] shol[OPENER:1.00] teody[PREP_OPER:0.99] okolshey[OPENER:0.85] y[HEAD_SUBST:1.00] okechdy[HEAD_SUBST:0.97] olaiin[PREP_OPER:1.00] shokeedy[CLOSER_TERM:0.81] | chol[HEAD_SUBST:1.00] choepchey[PREP_OPER:0.33] teey[HEAD_SUBST:0.99] teody[PREP_OPER:0.99] ches[PREP_OPER:0.99] okechedy[QUAL_ATTR:0.98] otechol[QUAL_ATTR:0.32] | cheor[OPENER:0.99] cheey[HEAD_SUBST:1.00] daiin[PREP_OPER:1.00] oyteeedar[QUAL_ATTR:0.38] shecthy[QUAL_ATTR:0.98] otycheedy[CLOSER_TERM:0.48] oteeoly[CLOSER_TERM:0.51] chokary[CLOSER_TERM:0.47]"
+        },
+        {
+          "locus": "@Lz",
+          "structural_gloss": "ocham[CLOSER_TERM:0.97]"
+        },
+        {
+          "locus": "&Lz",
+          "structural_gloss": "orchey[HEAD_SUBST:1.00]"
+        },
+        {
+          "locus": "&Lz",
+          "structural_gloss": "okam[CLOSER_TERM:0.98]"
+        },
+        {
+          "locus": "&Lz",
+          "structural_gloss": "okey[PREP_OPER:0.99]"
+        }
+      ]
+    },
+    "f103r": {
+      "heldout_quire": "T",
+      "section": "S",
+      "currier_dialect": "B",
+      "scribe_hand": "3",
+      "n_lines_parsed": 54,
+      "n_tokens_parsed": 523,
+      "n_subclauses_detected": 89,
+      "pct_tokens_in_569stem_ledger": 82.41,
+      "mean_role_posterior_confidence": 0.9062,
+      "structural_role_distribution": {
+        "OPENER": 8.8,
+        "HEAD_SUBST": 36.9,
+        "PREP_OPER": 31.5,
+        "QUAL_ATTR": 13.6,
+        "CLOSER_TERM": 9.2
+      },
+      "plaintext_words_claimed": 0,
+      "sample_parsed_lines": [
+        {
+          "locus": "@P0",
+          "structural_gloss": "pchedal[HEAD_SUBST:0.96] shdy[HEAD_SUBST:1.00] ytechypchy[HEAD_SUBST:0.39] otey[QUAL_ATTR:0.98] | qoteey[HEAD_SUBST:0.99] qotal[QUAL_ATTR:0.99] | shedy[HEAD_SUBST:1.00] yshdal[PREP_OPER:0.35] dain[PREP_OPER:1.00] okal[QUAL_ATTR:1.00] daldy[CLOSER_TERM:1.00]"
+        },
+        {
+          "locus": "+P0",
+          "structural_gloss": "dain[PREP_OPER:1.00] shek[QUAL_ATTR:0.87] | chcphhdy[HEAD_SUBST:0.37] daloky[HEAD_SUBST:0.38] opchedy[PREP_OPER:1.00] peshol[HEAD_SUBST:0.33] chep[OPENER:0.88] ar[QUAL_ATTR:1.00] otchy[PREP_OPER:1.00] sal[PREP_OPER:0.99] lkeey[HEAD_SUBST:1.00] sar[PREP_OPER:0.99] ain[QUAL_ATTR:1.00] chedy[PREP_OPER:1.00]"
+        },
+        {
+          "locus": "+P0",
+          "structural_gloss": "yshdain[PREP_OPER:0.51] sheek[OPENER:0.93] cheoty[CLOSER_TERM:0.30] | eeokal[HEAD_SUBST:0.33] chedy[PREP_OPER:1.00] chckhy[PREP_OPER:1.00] or[HEAD_SUBST:1.00] orol[CLOSER_TERM:0.92] okaiin[PREP_OPER:1.00] eeal[PREP_OPER:0.33] ot[CLOSER_TERM:0.96] kar[PREP_OPER:1.00] otar[QUAL_ATTR:1.00] chal[CLOSER_TERM:1.00]"
+        },
+        {
+          "locus": "+P0",
+          "structural_gloss": "ychedy[PREP_OPER:1.00] qokedy[PREP_OPER:1.00] okedy[PREP_OPER:1.00] qokeey[HEAD_SUBST:1.00] okey[PREP_OPER:0.99] chdar[QUAL_ATTR:1.00] ol[PREP_OPER:1.00] loty[PREP_OPER:0.31] chedaraly[CLOSER_TERM:0.46]"
+        },
+        {
+          "locus": "+P0",
+          "structural_gloss": "pocharal[OPENER:0.32] okedar[CLOSER_TERM:0.44] | shedy[HEAD_SUBST:1.00] oteey[HEAD_SUBST:1.00] qokey[HEAD_SUBST:1.00] lkar[CLOSER_TERM:0.91] sheeky[PREP_OPER:0.97] okalor[QUAL_ATTR:0.99] | shedy[HEAD_SUBST:1.00] rkar[QUAL_ATTR:0.29] okdy[CLOSER_TERM:0.47]"
+        }
+      ]
+    }
+  }
+}
