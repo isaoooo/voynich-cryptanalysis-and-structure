@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """
-Experiment 93: Spectral Seriation of Scribe 1's `27`-Singulion (`108`-Page `Herbal-A`)
+Experiment 93: Spectral Seriation of Scribe 1's `21`-Singulion (`84`-Page `Herbal-A`)
 Production Chronology + Train/Test-Disjoint Repeated Visual Layout Twins.
 
 Addresses two complementary codicological & visual-repetition hypotheses:
-  [93A] Zero-Leakage Spectral Seriation of Scribe 1 Across All `27` `Herbal-A` Singulions:
+  [93A] Zero-Leakage Spectral Seriation of Scribe 1 Across All `21` `Herbal-A` Singulions:
     - Building on `Exp85A`'s discovery of closed-class orthographic habit drift in Scribe 1,
-      we extract all `27` intact 4-page Scribe-1 `Herbal-A` singulions (`108` pages).
+      we extract all `21` intact 4-page Scribe-1 `Herbal-A` singulions (`84` pages).
     - Computes `12` strictly closed-class orthographic micro-habit features (`zero content stems`)
       **separately on Top-Half lines and Bottom-Half lines** of every singulion.
     - Runs 1-D Graph Laplacian Spectral Seriation (`Fiedler eigenvector v_2`) independently on
-      the Top-Half `27 x 27` similarity graph and the Bottom-Half `27 x 27` similarity graph,
+      the Top-Half `21 x 21` similarity graph and the Bottom-Half `21 x 21` similarity graph,
       testing **zero-leakage Top <-> Bottom chronological rank correlation (`5,000x` perm `p`)**.
     - Correlates Scribe 1's consensus orthographic timeline against physical codicological axes:
-        (i) current quire/binding order (`Quires 1–8`),
+        (i) current quire/binding order (`Quires 1–7`),
         (ii) physical `@P` line density per folio, and
         (iii) `exp59A` RGB pigment palette shares (`blue`, `green`, `dark umber`).
 
@@ -56,7 +56,7 @@ def _spectral_fiedler_order(X: np.ndarray, orient_ref: np.ndarray) -> np.ndarray
 
 def run_exp93() -> dict:
     print("=" * 72)
-    print("EXP 93: SCRIBE-1 27-SINGULION CHRONOLOGY & DISJOINT VISUAL TWINS")
+    print("EXP 93: SCRIBE-1 21-SINGULION CHRONOLOGY & DISJOINT VISUAL TWINS")
     print("=" * 72)
 
     lines, _, fmeta = parse_ivtff(str(ROOT / "data/ZL3b-n.txt"), exclude_uncertain=True)
@@ -224,7 +224,7 @@ def run_exp93() -> dict:
     print(f"  Visual Nearest-Twin Rare-Stem Jaccard = {np.mean(twin_jacc):.4f} (n={len(twin_jacc)}) vs. Same-Stratum Non-Twins = {np.mean(nontwin_jacc):.4f} (MW p={p_vis_twins:.4f})")
 
     out = {
-        "93A_scribe1_27singulion_spectral_seriation": {
+        "93A_scribe1_21singulion_spectral_seriation": {
             "n_intact_herbal_a_singulions": N_s,
             "n_pages": N_s * 4,
             "top_vs_bottom_fiedler_spearman_r": round(float(r_tb_ser), 4),

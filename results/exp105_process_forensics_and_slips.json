@@ -1,0 +1,58 @@
+{
+  "105A_surprisal_vs_palaeographic_hesitation": {
+    "n_altered_or_uncertain_tokens": 702,
+    "n_clean_tokens": 34178,
+    "altered_mean_bits_per_char": 3.6687,
+    "clean_mean_bits_per_char": 2.6367,
+    "mw_p_altered_gt_clean": 1.2676459573159237e-83,
+    "clean_predecessor_before_alter_bpc": 2.6932,
+    "clean_predecessor_baseline_bpc": 2.5832,
+    "mw_p_clean_predecessor_before_alter": 0.008498847338938752,
+    "n_comma_gap_tokens": 2419,
+    "n_dot_gap_tokens": 27832,
+    "comma_gap_mean_surprisal_bits": 10.5442,
+    "dot_gap_mean_surprisal_bits": 11.6369,
+    "mw_p_comma_lt_dot_fluent_chunking": 1.2844304349897593e-29,
+    "n_lines_with_margin_metrics": 1165,
+    "right_margin_vs_final_surprisal_r": -0.0838,
+    "right_margin_vs_final_surprisal_p": 0.004184218189318898
+  },
+  "105B_scribe_d1_near_duplicate_forensics": {
+    "by_scribe": {
+      "Scribe_1": {
+        "n_d1_local_pairs": 4432,
+        "slot_inflection_concordance_rate": 0.5765,
+        "visual_minim_same_slot_share": 0.0485,
+        "immediate_inline_echo_share": 0.0842
+      },
+      "Scribe_2": {
+        "n_d1_local_pairs": 7802,
+        "slot_inflection_concordance_rate": 0.5964,
+        "visual_minim_same_slot_share": 0.035,
+        "immediate_inline_echo_share": 0.0618
+      },
+      "Scribe_3": {
+        "n_d1_local_pairs": 7341,
+        "slot_inflection_concordance_rate": 0.5689,
+        "visual_minim_same_slot_share": 0.0398,
+        "immediate_inline_echo_share": 0.0636
+      },
+      "Scribe_4": {
+        "n_d1_local_pairs": 78,
+        "slot_inflection_concordance_rate": 0.5962,
+        "visual_minim_same_slot_share": 0.0769,
+        "immediate_inline_echo_share": 0.0641
+      },
+      "Scribe_5": {
+        "n_d1_local_pairs": 397,
+        "slot_inflection_concordance_rate": 0.6245,
+        "visual_minim_same_slot_share": 0.0327,
+        "immediate_inline_echo_share": 0.0655
+      }
+    },
+    "blind_even_quire_d1_slot_concordance_hits": 3928,
+    "blind_even_quire_d1_slot_concordance_total": 6924,
+    "blind_even_quire_d1_slot_concordance_rate": 0.5673,
+    "blind_even_quire_d1_binom_p": 1.9199624894856814e-29
+  }
+}

@@ -3,11 +3,11 @@
 Experiment 99: Blind Human-Executable `1`-Page Rule-Card Decodability Benchmark.
 
 Provides a deterministic, zero-leakage computational benchmark for **human rule usability**:
-constructs a **1-page printable rule card (`28` items total: `8` integer sub-stem character
-rules + `20` frequent anchor stems)** learned **100% from MS 408 Odd Quires** (requiring only
-mental addition of small integers `-2..+3`, zero matrix algebra), and tests its blind accuracy
-on **Held-Out Even Quires** against `(i)` a full `368`-feature statistical model and `(ii)`
-random/frequency baselines across four concrete analyst tasks:
+constructs a **1-page printable rule card (`31` items total: `3` surface boundary cues + `8`
+integer sub-stem character rules + `20` frequent anchor stems)** learned **100% from MS 408
+Odd Quires** (requiring only mental addition of small integers `-4..+4`, zero matrix algebra),
+and tests its blind accuracy on **Held-Out Even Quires** against `(i)` a full `368`-feature
+statistical model and `(ii)` random/frequency baselines across four concrete analyst tasks:
 
   - `Task 1 (Unseen Stem Role Ordering)`: ranking `100%` unseen Even-Quire `OOV` stems from
     Clause-Opener to Entry-Closer (`2AFC` pairwise ordering accuracy & Spearman `r`).
@@ -91,7 +91,7 @@ def run_exp99() -> dict:
     anchor_20.update({s: +3 for s, _, _ in late_10})
 
     def _human_card_word_score(w: str) -> int:
-        """Pure mental-arithmetic 1-Page Rule Card (`8` spelling cues + `2` surface boundary cues + `20` anchors)."""
+        """Pure mental-arithmetic 1-Page Rule Card (`3` surface boundary cues + `8` sub-stem cues + `20` anchors = `31` items)."""
         sc = 0
         # Surface prefix/boundary cues
         if w[0] in ("p", "f"):
@@ -209,39 +209,39 @@ def run_exp99() -> dict:
         "Task1_OOV_Pairwise_RoleOrder_2AFC": {
             "n_pairs": t1_tot,
             "chance": 0.5000,
-            "human_28item_card_acc": round(t1_hum_ok / max(t1_tot, 1), 4),
+            "human_31item_card_acc": round(t1_hum_ok / max(t1_tot, 1), 4),
             "full_statistical_model_acc": round(t1_stat_ok / max(t1_tot, 1), 4),
         },
         "Task2_IntraLine_Slot1_vs_Final_2AFC": {
             "n_lines": t2_tot,
             "chance": 0.5000,
-            "human_28item_card_acc": round(t2_hum_ok / max(t2_tot, 1), 4),
+            "human_31item_card_acc": round(t2_hum_ok / max(t2_tot, 1), 4),
             "full_statistical_model_acc": round(t2_stat_ok / max(t2_tot, 1), 4),
         },
         "Task3_DiagramLabel_vs_ParaHeader_AUROC": {
             "n_tokens": int(len(t3_y)),
             "chance": 0.5000,
-            "human_28item_card_auroc": round(auroc_t3_hum, 4),
+            "human_31item_card_auroc": round(auroc_t3_hum, 4),
             "full_statistical_model_auroc": round(auroc_t3_stat, 4),
         },
         "Task4_Blind_LineCloser_Detection_AUROC": {
             "n_tokens": int(len(t4_y)),
             "chance": 0.5000,
-            "human_28item_card_auroc": round(auroc_t4_hum, 4),
+            "human_31item_card_auroc": round(auroc_t4_hum, 4),
             "full_statistical_model_auroc": round(auroc_t4_stat, 4),
         },
     }
 
-    print("\n[99A] 1-Page Printable Human Rule Card (28 Items) vs. Full Model on Held-Out Even Quires:")
+    print("\n[99A] 1-Page Printable Human Rule Card (31 Items) vs. Full Model on Held-Out Even Quires:")
     for tname, td in tasks.items():
-        h_val = td.get("human_28item_card_acc", td.get("human_28item_card_auroc"))
+        h_val = td.get("human_31item_card_acc", td.get("human_31item_card_auroc"))
         s_val = td.get("full_statistical_model_acc", td.get("full_statistical_model_auroc"))
         pct_ret = 100.0 * (h_val - 0.5) / max(s_val - 0.5, 1e-6)
         print(f"  {tname:42s} | HumanCard={h_val:.4f} vs FullModel={s_val:.4f} (Chance=0.5000 | {pct_ret:5.1f}% of excess signal retained)")
 
     out = {
         "printable_1page_rule_card": {
-            "total_memorizable_items": 28,
+            "total_memorizable_items": 31,
             "surface_boundary_rules": ["initial p-/f-: -4", "initial qo-/sh-: -2", "terminal -m/-g: +4"],
             "substem_8_integer_rules": ["-m: +2", "sh: -1", "ly: +3", "ry: +3", "ld: +2", "init_gallows: -1", "-ydy: +2", "yc-: -2"],
             "early_10_anchor_stems_minus3": [s for s, _, _ in early_10],

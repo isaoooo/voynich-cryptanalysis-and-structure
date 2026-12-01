@@ -132,6 +132,12 @@ def run_fdr_and_integrity_audit() -> dict:
     r96 = load("exp96_zodiac_anchors_and_ary_5hypotheses.json")
     r97 = load("exp97_subclause_viterbi_and_word_order.json")
     r98 = load("exp98_vault_holdout_and_4model_synthesis.json")
+    r101 = load("exp101_ary_aly_blind_terminator_challenge.json")
+    r102 = load("exp102_substem_2d_axes_and_differential_semantics.json")
+    r103 = load("exp103_local_diagram_topology.json")
+    r104 = load("exp104_internal_rosetta_plant_twins.json")
+    r105 = load("exp105_process_forensics_and_slips.json")
+    r107 = load("exp107_crib_propagation_and_botanical_ids.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -309,7 +315,7 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp92A_astro_zodiac_labels_8rule_prose_system_mw", "positive_claim", float(r92["92A_label_vs_prose_system_equivalence"]["AstroZodiac_Label_LzLa"]["mw_p_8rule_gt_prose_mean"])),
         ("exp92B_ary_vs_aly_line_final_fisher", "positive_claim", float(r92["92B_ary_vs_aly_grammatical_separation"]["fisher_p_line_final_ary_vs_aly"])),
         ("exp92B_ary_vs_aly_bilateral_ctx_perm", "positive_claim", float(r92["92B_ary_vs_aly_grammatical_separation"]["bilateral_ctx_perm_p"])),
-        ("exp93A_scribe1_global_21singulion_seriation_null", "null_result", float(r93["93A_scribe1_27singulion_spectral_seriation"]["top_vs_bottom_perm_p_5000x"])),
+        ("exp93A_scribe1_global_21singulion_seriation_null", "null_result", float(r93["93A_scribe1_21singulion_spectral_seriation"]["top_vs_bottom_perm_p_5000x"])),
         ("exp93B_heldout_visual_twins_rare_stem_null", "null_result", float(r93["93B_heldout_visual_twins_rare_stem_test"]["mw_p_twins_gt_nontwins"])),
         ("exp94A_pure_interior_m_free_oov_ridge_perm", "positive_claim", float(r94["94A_pure_interior_m_free_omp_sparsity"]["Voynich_MS408_PureInterior_NoMG"]["full_ridge_perm_p_5000x"])),
         ("exp94B_oov_substem_to_section_pos_controlled_spearman", "positive_claim", float(r94["94B_substem_domain_vs_slot_and_contrastive_pairs"]["oov_substem_to_section_p"])),
@@ -318,6 +324,23 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp96B_ary_zodiac_month_sequence_null", "null_result", float(r96["96B_astro_5hypothesis_test_ary_aly"]["ary"]["zodiac_month_p"])),
         ("exp97A_viterbi_subclause_reset_comma_null", "null_result", float(r97["97A_blind_even_viterbi_subclause_architecture"]["fisher_p_comma_at_reset"])),
         ("exp98A_folio_clustered_line_final_m_step_wilcoxon", "positive_claim", float(r98["98A_clustered_inference_and_M1000_rdof_audit"]["claims"][1]["clustered_raw_p"])),
+        ("exp101A_blind_even_quire_ary_vs_aly_eos_fisher", "positive_claim", float(r101["101A_blind_even_quire_ary_vs_aly_prediction"]["even_prose_eos_fisher_p"])),
+        ("exp101A_midline_ary_post_reset_null", "null_result", float(r101["101A_blind_even_quire_ary_vs_aly_prediction"]["midline_post_reset_mw_p"])),
+        ("exp101B_apicius_recipe_closer_vs_ingredient_eos_fisher", "positive_claim", float(r101["101B_medieval_terminator_parallel"]["apicius_fisher_p"])),
+        ("exp102A_axis1_slot_zeroshot_oov_spearman", "positive_claim", float(r102["102A_orthogonal_2d_substem_decomposition"]["axis1_slot_oov_p"])),
+        ("exp102A_axis2_domain_orth_pos_dialect_controlled_oov_perm", "positive_claim", float(r102["102A_orthogonal_2d_substem_decomposition"]["axis2_domain_perm_p_5000x"])),
+        ("exp102B_odd_to_even_569stem_context_persistence_spearman", "positive_claim", float(r102["102B_differential_569stem_meaning_taxonomy"]["odd_to_even_context_similarity_p"])),
+        ("exp103A_pharma_intrapage_band_specificity_null", "null_result", float(r103["103A_pharma_local_horizontal_band_correspondence"]["intrapage_band_specificity_perm_p"])),
+        ("exp103B_rosettes_9disc_planar_mantel_null", "null_result", float(r103["103B_rosettes_9disc_and_balneo_topology"]["rosette_mantel_perm_p_5000x"])),
+        ("exp103B_balneo_quire13_nymph_same_page_null", "null_result", float(r103["103B_rosettes_9disc_and_balneo_topology"]["balneo_same_page_perm_p_5000x"])),
+        ("exp104A_petersen_stolfi_plant_twins_rare_jaccard_null", "null_result", float(r104["104A_petersen_stolfi_botanical_twins_rosetta_test"]["perm_p_rare_jaccard_5000x"])),
+        ("exp104B_deconfounded_nonstart_clock_sector_null", "null_result", float(r104["104B_circular_diagram_clock_cardinal_alignment"]["deconfounded_nonstart_rotation_perm_p_2000x"])),
+        ("exp105A_altered_vs_clean_surprisal_per_char_mw", "positive_claim", float(r105["105A_surprisal_vs_palaeographic_hesitation"]["mw_p_altered_gt_clean"])),
+        ("exp105A_clean_predecessor_before_alteration_mw", "positive_claim", float(r105["105A_surprisal_vs_palaeographic_hesitation"]["mw_p_clean_predecessor_before_alter"])),
+        ("exp105A_comma_gap_fluent_chunking_mw", "positive_claim", float(r105["105A_surprisal_vs_palaeographic_hesitation"]["mw_p_comma_lt_dot_fluent_chunking"])),
+        ("exp105A_right_margin_slack_vs_final_surprisal_spearman", "positive_claim", float(r105["105A_surprisal_vs_palaeographic_hesitation"]["right_margin_vs_final_surprisal_p"])),
+        ("exp105B_blind_even_d1_slot_inflection_concordance_binom", "positive_claim", float(r105["105B_scribe_d1_near_duplicate_forensics"]["blind_even_quire_d1_binom_p"])),
+        ("exp107B_published_botanical_id_macer_propagation_null", "null_result", float(r107["107B_published_botanical_id_propagation_test"]["mantel_perm_p_5000x"])),
     ]
 
     raw_ps = [t[2] for t in tests]

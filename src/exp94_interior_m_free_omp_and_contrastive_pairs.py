@@ -130,7 +130,7 @@ def _interior_omp_curve(
     curve = []
     top_rules = []
     for step in range(1, min(max(ks), D) + 1):
-        corrs = np.abs(Z_tr.T @ resid)
+        corrs = np.round(np.abs(Z_tr.T @ resid), 12) - np.arange(D, dtype=np.float64) * 1e-15
         for si in selected:
             corrs[si] = -1.0
         bj = int(np.argmax(corrs))
@@ -312,7 +312,7 @@ def run_exp94() -> dict:
             if sc in sec_idx:
                 st_sec_dist[st][sec_idx[sc]] += 1.0
 
-    top50 = [s for s, _ in st_tot.most_common(50)]
+    top50 = [s for s, _ in sorted(st_tot.items(), key=lambda kv: (-kv[1], kv[0]))[:50]]
     t50_i = {s: i for i, s in enumerate(top50)}
     freq_s = sorted([s for s, c in st_tot.items() if c >= 25])
     fs_i = {s: i for i, s in enumerate(freq_s)}

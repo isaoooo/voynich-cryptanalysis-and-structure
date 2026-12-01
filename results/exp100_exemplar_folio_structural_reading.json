@@ -23,6 +23,9 @@
       "n_subclauses_detected": 25,
       "pct_tokens_in_569stem_ledger": 75.24,
       "mean_role_posterior_confidence": 0.8936,
+      "position_blind_quintile_acc": 0.2277,
+      "position_blind_calibration_ece": 0.683,
+      "position_blind_brier_score": 0.2809,
       "structural_role_distribution": {
         "OPENER": 18.1,
         "HEAD_SUBST": 16.2,
@@ -64,6 +67,9 @@
       "n_subclauses_detected": 42,
       "pct_tokens_in_569stem_ledger": 61.74,
       "mean_role_posterior_confidence": 0.8033,
+      "position_blind_quintile_acc": null,
+      "position_blind_calibration_ece": null,
+      "position_blind_brier_score": null,
       "structural_role_distribution": {
         "OPENER": 17.4,
         "HEAD_SUBST": 27.0,
@@ -105,6 +111,9 @@
       "n_subclauses_detected": 89,
       "pct_tokens_in_569stem_ledger": 82.41,
       "mean_role_posterior_confidence": 0.9062,
+      "position_blind_quintile_acc": 0.2383,
+      "position_blind_calibration_ece": 0.6666,
+      "position_blind_brier_score": 0.2789,
       "structural_role_distribution": {
         "OPENER": 8.8,
         "HEAD_SUBST": 36.9,

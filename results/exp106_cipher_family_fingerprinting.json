@@ -1,0 +1,173 @@
+{
+  "invariant_names": [
+    "H2_char_cond_bits",
+    "inline_domino_mi_bits",
+    "wrap_retention_ratio",
+    "exact_adj_redup_pct",
+    "zeroshot_oov_slot_r",
+    "crossline_d1_echo_pct",
+    "block100_burstiness_fano",
+    "mean_word_char_len"
+  ],
+  "ms408_even_quire_bootstrap_sd": {
+    "H2_char_cond_bits": 0.06,
+    "inline_domino_mi_bits": 0.015,
+    "wrap_retention_ratio": 0.0388,
+    "exact_adj_redup_pct": 0.15,
+    "zeroshot_oov_slot_r": 0.1848,
+    "crossline_d1_echo_pct": 0.8,
+    "block100_burstiness_fano": 0.0465,
+    "mean_word_char_len": 0.15
+  },
+  "cipher_family_fingerprints": {
+    "Voynich_MS408_BlindEvenQuires_Target": {
+      "invariants": {
+        "H2_char_cond_bits": 2.1582,
+        "inline_domino_mi_bits": 0.2006,
+        "wrap_retention_ratio": 0.1847,
+        "exact_adj_redup_pct": 0.8768,
+        "zeroshot_oov_slot_r": 0.505,
+        "crossline_d1_echo_pct": 16.6486,
+        "block100_burstiness_fano": 1.6944,
+        "mean_word_char_len": 5.0851
+      },
+      "std_8d_dist": 0.0,
+      "n_invariants_excluded_gt3sd": 0,
+      "excluded_axes": []
+    },
+    "F0_Unencrypted_Macer_Hexameter": {
+      "invariants": {
+        "H2_char_cond_bits": 3.3828,
+        "inline_domino_mi_bits": 0.2692,
+        "wrap_retention_ratio": 0.1043,
+        "exact_adj_redup_pct": 0.0,
+        "zeroshot_oov_slot_r": 0.1777,
+        "crossline_d1_echo_pct": 0.3921,
+        "block100_burstiness_fano": 1.0334,
+        "mean_word_char_len": 5.8458
+      },
+      "std_8d_dist": 11.832,
+      "n_invariants_excluded_gt3sd": 6,
+      "excluded_axes": [
+        "H2_char_cond_bits",
+        "inline_domino_mi_bits",
+        "exact_adj_redup_pct",
+        "crossline_d1_echo_pct",
+        "block100_burstiness_fano",
+        "mean_word_char_len"
+      ]
+    },
+    "F1_Simple_Monoalphabetic": {
+      "invariants": {
+        "H2_char_cond_bits": 3.3828,
+        "inline_domino_mi_bits": 0.2692,
+        "wrap_retention_ratio": 0.1043,
+        "exact_adj_redup_pct": 0.0,
+        "zeroshot_oov_slot_r": 0.1807,
+        "crossline_d1_echo_pct": 0.3921,
+        "block100_burstiness_fano": 1.0334,
+        "mean_word_char_len": 5.8458
+      },
+      "std_8d_dist": 11.832,
+      "n_invariants_excluded_gt3sd": 6,
+      "excluded_axes": [
+        "H2_char_cond_bits",
+        "inline_domino_mi_bits",
+        "exact_adj_redup_pct",
+        "crossline_d1_echo_pct",
+        "block100_burstiness_fano",
+        "mean_word_char_len"
+      ]
+    },
+    "F2_Verbose_Homophonic": {
+      "invariants": {
+        "H2_char_cond_bits": 2.6382,
+        "inline_domino_mi_bits": 0.0066,
+        "wrap_retention_ratio": 1.3349,
+        "exact_adj_redup_pct": 0.0342,
+        "zeroshot_oov_slot_r": 0.043,
+        "crossline_d1_echo_pct": 0.8966,
+        "block100_burstiness_fano": 1.0097,
+        "mean_word_char_len": 6.3037
+      },
+      "std_8d_dist": 15.086,
+      "n_invariants_excluded_gt3sd": 7,
+      "excluded_axes": [
+        "H2_char_cond_bits",
+        "inline_domino_mi_bits",
+        "wrap_retention_ratio",
+        "exact_adj_redup_pct",
+        "crossline_d1_echo_pct",
+        "block100_burstiness_fano",
+        "mean_word_char_len"
+      ]
+    },
+    "F3_Polyalphabetic_Alberti": {
+      "invariants": {
+        "H2_char_cond_bits": 4.6084,
+        "inline_domino_mi_bits": 0.059,
+        "wrap_retention_ratio": 2.2786,
+        "exact_adj_redup_pct": 0.0,
+        "zeroshot_oov_slot_r": -0.191,
+        "crossline_d1_echo_pct": 0.0,
+        "block100_burstiness_fano": 1.0,
+        "mean_word_char_len": 5.8458
+      },
+      "std_8d_dist": 25.996,
+      "n_invariants_excluded_gt3sd": 8,
+      "excluded_axes": [
+        "H2_char_cond_bits",
+        "inline_domino_mi_bits",
+        "wrap_retention_ratio",
+        "exact_adj_redup_pct",
+        "zeroshot_oov_slot_r",
+        "crossline_d1_echo_pct",
+        "block100_burstiness_fano",
+        "mean_word_char_len"
+      ]
+    },
+    "F4_Arbitrary_Nomenclator_Codebook": {
+      "invariants": {
+        "H2_char_cond_bits": 2.1976,
+        "inline_domino_mi_bits": 0.0014,
+        "wrap_retention_ratio": 0.0,
+        "exact_adj_redup_pct": 0.0513,
+        "zeroshot_oov_slot_r": -0.0061,
+        "crossline_d1_echo_pct": 4.4327,
+        "block100_burstiness_fano": 1.0306,
+        "mean_word_char_len": 5.7238
+      },
+      "std_8d_dist": 9.305,
+      "n_invariants_excluded_gt3sd": 6,
+      "excluded_axes": [
+        "inline_domino_mi_bits",
+        "wrap_retention_ratio",
+        "exact_adj_redup_pct",
+        "crossline_d1_echo_pct",
+        "block100_burstiness_fano",
+        "mean_word_char_len"
+      ]
+    },
+    "F5_Position_Indexed_Hybrid_Ledger": {
+      "invariants": {
+        "H2_char_cond_bits": 2.4517,
+        "inline_domino_mi_bits": 0.1974,
+        "wrap_retention_ratio": 0.0175,
+        "exact_adj_redup_pct": 2.5418,
+        "zeroshot_oov_slot_r": 0.3947,
+        "crossline_d1_echo_pct": 8.5085,
+        "block100_burstiness_fano": 1.0999,
+        "mean_word_char_len": 5.4782
+      },
+      "std_8d_dist": 7.418,
+      "n_invariants_excluded_gt3sd": 5,
+      "excluded_axes": [
+        "H2_char_cond_bits",
+        "wrap_retention_ratio",
+        "exact_adj_redup_pct",
+        "crossline_d1_echo_pct",
+        "block100_burstiness_fano"
+      ]
+    }
+  }
+}

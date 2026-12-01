@@ -102,9 +102,11 @@ def learn_unsupervised_commutation_peeler(lines_with_meta):
     )
 
     attested_int = {w for w, c in int_words.items() if c >= 2}
-    # Common onset initials in interior words (top 6 1-char and top 6 2-char) for gallows substitution normalization
-    top_int_1 = [k for k, _ in Counter(w[0] for w in int_words.elements() if len(w) >= 3).most_common(6)]
-    top_int_2 = [k for k, _ in Counter(w[:2] for w in int_words.elements() if len(w) >= 4).most_common(6)]
+    # Common onset initials in interior words (top 6 1-char and top 6 2-char, deterministic alphabetical tie-break)
+    c1_int = Counter(w[0] for w in int_words.elements() if len(w) >= 3)
+    c2_int = Counter(w[:2] for w in int_words.elements() if len(w) >= 4)
+    top_int_1 = [k for k, _ in sorted(c1_int.items(), key=lambda kv: (-kv[1], kv[0]))[:6]]
+    top_int_2 = [k for k, _ in sorted(c2_int.items(), key=lambda kv: (-kv[1], kv[0]))[:6]]
 
     def normalize_boundary_only(w: str, is_p0: bool, is_end: bool) -> str:
         cur = w

@@ -2,11 +2,11 @@
   "95A_scribe_controlled_569stem_network": {
     "n_nodes": 569,
     "full_modularity_q_k6": 0.1132,
-    "macer_569lemma_modularity_q_k6": 0.047,
+    "macer_569lemma_modularity_q_k6": 0.0484,
     "blind_odd_communities_on_even_graph_q": 0.0209,
     "null_perm_mean_q": -0.0016,
     "blind_even_modularity_perm_p": 0.001,
-    "odd_vs_even_community_ari": 0.024,
+    "odd_vs_even_community_ari": 0.023,
     "community_sizes_full": {
       "0": 85,
       "1": 127,

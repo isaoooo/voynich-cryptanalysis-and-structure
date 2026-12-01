@@ -3041,7 +3041,7 @@ def build_fig24_exp91_95(r91: dict, r92: dict, r93: dict, r94: dict, r95: dict) 
     # Panel C (Top-Right): exp93 Scribe-1 Global Seriation Falsification & exp94 Interior -m-Free OMP
     lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
     lines.append('  <text x="482" y="90" class="subtitle">C. Global Seriation Null (exp93) &amp; Interior OMP (exp94)</text>')
-    s93 = r93["93A_scribe1_27singulion_spectral_seriation"]
+    s93 = r93["93A_scribe1_21singulion_spectral_seriation"]
     i94 = r94["94A_pure_interior_m_free_omp_sparsity"]["Voynich_MS408_PureInterior_NoMG"]
     b94 = r94["94B_substem_domain_vs_slot_and_contrastive_pairs"]
     k1_94 = i94["omp_curve"][0]["oov_spearman_r"]
@@ -3114,7 +3114,7 @@ def build_fig25_exp96_100(r96: dict, r97: dict, r98: dict, r99: dict, r100: dict
         '  <text x="28" y="34" class="title">Fig. 25 — Zodiac Test (exp96), Sub-Clauses (exp97), M=1000 RDOF (exp98), Rule Card (exp99) &amp; Folio Parse (exp100)</text>'
     )
     lines.append(
-        '  <text x="28" y="53" class="note">Astro/Zodiac 5-hypothesis audit, 1.57 sub-clauses/line, 6/8 claims surviving M=1000 RDOF, 28-item human rule card, and 3-folio structural parse.</text>'
+        '  <text x="28" y="53" class="note">Astro/Zodiac 5-hypothesis audit, 1.59 sub-clauses/line, 6/8 claims surviving M=1000 RDOF, 31-item human rule card, and calibrated 3-folio parse.</text>'
     )
 
     # Panel A (Top-Left): exp96 Zodiac Anchor Audit & exp97 Viterbi Sub-Clause Architecture
@@ -3174,15 +3174,15 @@ def build_fig25_exp96_100(r96: dict, r97: dict, r98: dict, r99: dict, r100: dict
         '  <text x="40" y="460" class="axis" style="font-size:7.9px;fill:#b91c1c">• Formal Boundary: {Model C Procedural, Model D Cipher} beat {A,B}; C vs D needs external crib</text>'
     )
 
-    # Panel C (Top-Right): exp99 1-Page Human Rule Card (28 Items) vs Full 368-Feature Model
+    # Panel C (Top-Right): exp99 1-Page Human Rule Card (31 Items) vs Full 368-Feature Model
     lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
-    lines.append('  <text x="482" y="90" class="subtitle">C. 1-Page Human Rule Card (28 Items) Benchmark (exp99)</text>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 1-Page Human Rule Card (31 Items) Benchmark (exp99)</text>')
     t99 = r99["blind_even_quire_benchmark"]
     c_rows = [
-        ("@L vs P0 AUROC", t99["Task3_DiagramLabel_vs_ParaHeader_AUROC"]["human_28item_card_auroc"], t99["Task3_DiagramLabel_vs_ParaHeader_AUROC"]["full_statistical_model_auroc"], "0.899 vs 0.909 (97.7%)"),
-        ("OOV Order 2AFC", t99["Task1_OOV_Pairwise_RoleOrder_2AFC"]["human_28item_card_acc"], t99["Task1_OOV_Pairwise_RoleOrder_2AFC"]["full_statistical_model_acc"], "0.745 vs 0.858 (68.5%)"),
-        ("Slot1/End 2AFC", t99["Task2_IntraLine_Slot1_vs_Final_2AFC"]["human_28item_card_acc"], t99["Task2_IntraLine_Slot1_vs_Final_2AFC"]["full_statistical_model_acc"], "0.734 vs 0.792 (80.2%)"),
-        ("Closer AUROC", t99["Task4_Blind_LineCloser_Detection_AUROC"]["human_28item_card_auroc"], t99["Task4_Blind_LineCloser_Detection_AUROC"]["full_statistical_model_auroc"], "0.709 vs 0.743 (85.7%)"),
+        ("@L vs P0 AUROC", t99["Task3_DiagramLabel_vs_ParaHeader_AUROC"]["human_31item_card_auroc"], t99["Task3_DiagramLabel_vs_ParaHeader_AUROC"]["full_statistical_model_auroc"], "0.899 vs 0.909 (97.7%)"),
+        ("OOV Order 2AFC", t99["Task1_OOV_Pairwise_RoleOrder_2AFC"]["human_31item_card_acc"], t99["Task1_OOV_Pairwise_RoleOrder_2AFC"]["full_statistical_model_acc"], "0.745 vs 0.858 (68.5%)"),
+        ("Slot1/End 2AFC", t99["Task2_IntraLine_Slot1_vs_Final_2AFC"]["human_31item_card_acc"], t99["Task2_IntraLine_Slot1_vs_Final_2AFC"]["full_statistical_model_acc"], "0.734 vs 0.792 (80.2%)"),
+        ("Closer AUROC", t99["Task4_Blind_LineCloser_Detection_AUROC"]["human_31item_card_auroc"], t99["Task4_Blind_LineCloser_Detection_AUROC"]["full_statistical_model_auroc"], "0.709 vs 0.743 (85.7%)"),
     ]
     cx0 = 590.0
     for idx, (lbl, vh, vs, txt) in enumerate(c_rows):
@@ -3195,7 +3195,7 @@ def build_fig25_exp96_100(r96: dict, r97: dict, r98: dict, r99: dict, r100: dict
         lines.append(f'  <text x="{cx0 + max(bwh, bws) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{escape(txt)}</text>')
     lines.append('  <line x1="480" y1="205" x2="882" y2="205" stroke="#cbd5e1" stroke-width="1"/>')
     lines.append(
-        '  <text x="482" y="224" class="axis" style="font-size:8.0px;fill:#1e293b">• Green = 28-Item Mental-Arithmetic Card | Blue = Full 368-Feature Ridge+Lookup</text>'
+        '  <text x="482" y="224" class="axis" style="font-size:8.0px;fill:#1e293b">• Green = 31-Item Mental-Arithmetic Card | Blue = Full 368-Feature Ridge+Lookup</text>'
     )
     lines.append(
         '  <text x="482" y="244" class="val" style="font-size:8.0px;fill:#059669">• Proves slot &amp; boundary rules are compact human-executable heuristics, not black-box overfits</text>'
@@ -3231,6 +3231,279 @@ def build_fig25_exp96_100(r96: dict, r97: dict, r98: dict, r99: dict, r100: dict
 
     lines.append(
         '  <text x="28" y="502" class="note">Takeaway: 100 experiments establish a replicable, human-executable procedural slot grammar while bounding undecidable lexical identity absent cribs.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig26_exp101_104(r101: dict, r102: dict, r103: dict, r104: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 26: Pre-Registered Blind 'ary' vs 'aly' Terminator Forecast (exp101), 2D Orthogonal Sub-Stem Grammar vs Domain Decomposition (exp102), Local Diagram Band/Graph Topology (exp103), and Internal Rosetta Plant-Twin & Sector Audit (exp104)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 26 — Blind &apos;ary&apos;/&apos;aly&apos; Forecast (exp101), 2D Sub-Stem Axes (exp102), Topology (exp103) &amp; Rosetta Audit (exp104)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Even-Quire terminator Brier drop, Core-Domain vs Coda-Grammar localization, and rigorous falsification of diagram-plant Rosetta links.</text>'
+    )
+
+    # Panel A: exp101 Pre-Registered Blind 'ary' vs 'aly' Terminator Prediction & Medieval Parallel
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Blind &apos;ary&apos; vs &apos;aly&apos; Terminator Challenge (exp101)</text>')
+    a101 = r101["101A_blind_even_quire_ary_vs_aly_prediction"]
+    b101 = r101["101B_medieval_terminator_parallel"]
+    ms101 = a101["models_blind_scores"]
+    a_rows = [
+        ("Even 'ary' <EOS>", a101["even_prose_ary_eos_rate"], f"{100*a101['even_prose_ary_eos_rate']:.1f}% vs 'aly' {100*a101['even_prose_aly_eos_rate']:.1f}% (Fisher p={a101['even_prose_eos_fisher_p']:.4f})", "#059669"),
+        ("Apicius Closers", b101["apicius_closers_eos_rate"], f"{100*b101['apicius_closers_eos_rate']:.1f}% vs Ingred {100*b101['apicius_ingredients_eos_rate']:.1f}% (p={b101['apicius_fisher_p']:.1e})", "#2563eb"),
+        ("Macer Outcomes", b101["macer_outcomes_eos_rate"], f"{100*b101['macer_outcomes_eos_rate']:.1f}% vs Parts {100*b101['macer_plantparts_eos_rate']:.1f}% (p={b101['macer_fisher_p']:.1e})", "#7c3aed"),
+    ]
+    ax0 = 148.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 24
+        bw = min(max(rv * 140.0, 4.0), 125.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="190" x2="438" y2="190" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="210" class="val" style="font-size:8.0px;fill:#059669">• Blind Even Brier: M0=0.250 → M1={ms101["M1_Odd_Marginal_BaseRate"]["brier_score"]:.3f} → M2={ms101["M2_Continuous_Position_Only"]["brier_score"]:.3f} → M3={ms101["M3_PreReg_Terminator_PostReset_Locus"]["brier_score"]:.3f} (AUROC {ms101["M3_PreReg_Terminator_PostReset_Locus"]["auroc"]:.3f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="229" class="axis" style="font-size:8.0px;fill:#1e293b">• Mid-line post-reset after -ary vs -aly: {a101["midline_ary_family_next_pos"]:.3f} vs {a101["midline_aly_family_next_pos"]:.3f} (MW p={a101["midline_post_reset_mw_p"]:.3f} NS)</text>'
+    )
+    lines.append(
+        '  <text x="40" y="248" class="axis" style="font-size:8.0px;fill:#1d4ed8">• Parallels medieval Latin recipe/herbal clause-closing verbs vs medial ingredient nouns</text>'
+    )
+
+    # Panel B: exp102 2D Orthogonal Sub-Stem Decomposition & Intra-Stem Localization
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. 2D Orthogonal Sub-Stem Axes: Grammar ⊥ Domain (exp102)</text>')
+    d102 = r102["102A_orthogonal_2d_substem_decomposition"]
+    z102 = d102["intrastem_zone_energy_localization"]
+    b_rows = [
+        ("CORE → Domain", z102["CORE"]["axis2_domain_energy_pct"] / 100.0, f"{z102['CORE']['axis2_domain_energy_pct']:.1f}% Domain vs {z102['CORE']['axis1_slot_energy_pct']:.1f}% Slot (+16.4% Core tilt)", "#7c3aed"),
+        ("CODA → Grammar", z102["CODA"]["axis1_slot_energy_pct"] / 100.0, f"{z102['CODA']['axis1_slot_energy_pct']:.1f}% Slot vs {z102['CODA']['axis2_domain_energy_pct']:.1f}% Domain (+17.9% Coda tilt)", "#059669"),
+        ("ONSET (Initial)", z102["ONSET"]["axis1_slot_energy_pct"] / 100.0, f"{z102['ONSET']['axis1_slot_energy_pct']:.1f}% Slot vs {z102['ONSET']['axis2_domain_energy_pct']:.1f}% Domain (balanced)", "#2563eb"),
+    ]
+    bx0 = 148.0
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 23
+        bw = min(max(rv * 160.0, 4.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="396" x2="438" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="416" class="val" style="font-size:8.0px;fill:#059669">• Axis 1 (Grammar) OOV r=+{d102["axis1_slot_oov_spearman_r"]:.3f} (p={d102["axis1_slot_oov_p"]:.2e}) | w_slot · w_dom = 0.00</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="435" class="val" style="font-size:8.0px;fill:#7c3aed">• Axis 2 (Domain ⊥ Grammar, Pos+Dialect Controlled) OOV r=+{d102["axis2_domain_pos_dialect_controlled_oov_r"]:.3f} (p={d102["axis2_domain_perm_p_5000x"]:.4f})</text>'
+    )
+    lines.append(
+        '  <text x="40" y="454" class="axis" style="font-size:7.9px;fill:#1e293b">• Stems factorize spatially into [Domain-Root Core] + [Grammatical-Slot Coda]</text>'
+    )
+
+    # Panel C: exp103 Local Diagram Band & Planar Graph Topology Falsification
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Local Diagram Bands &amp; Graph Topology Nulls (exp103)</text>')
+    a103 = r103["103A_pharma_local_horizontal_band_correspondence"]
+    b103 = r103["103B_rosettes_9disc_and_balneo_topology"]
+    c_rows = [
+        ("Pharma Same Band", a103["intrapage_same_band_1edit_match"], f"{100*a103['intrapage_same_band_1edit_match']:.1f}% vs Other Band {100*a103['intrapage_other_band_1edit_match']:.1f}% (p={a103['intrapage_band_specificity_perm_p']:.3f} NS)", "#64748b"),
+        ("Balneo Same Page", b103["balneo_same_page_1edit_match"], f"{100*b103['balneo_same_page_1edit_match']:.1f}% vs Other Q13 {100*b103['balneo_other_quire13_page_1edit_match']:.1f}% (p={b103['balneo_same_page_perm_p_5000x']:.3f} NS)", "#64748b"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 118 + idx * 28
+        bw = min(max(rv * 155.0, 4.0), 110.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="184" x2="882" y2="184" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="205" class="val" style="font-size:8.0px;fill:#b91c1c">• Pharma @Lf Count ↔ @P Tokens r={a103["label_count_to_prose_tokens_r"]:+.3f} (p={a103["label_count_to_prose_tokens_p"]:.3f} NS)</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="225" class="val" style="font-size:8.0px;fill:#b91c1c">• Rosettes 3×3 Planar 9-Disc Mantel r={b103["rosette_3x3_mantel_spearman_r"]:+.3f} (p={b103["rosette_mantel_perm_p_5000x"]:.3f} NS)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="245" class="axis" style="font-size:8.0px;fill:#1e293b">• Diagram topology does NOT mirror prose clause counts or disc adjacency</text>'
+    )
+
+    # Panel D: exp104 Internal Rosetta Stone Audit (Petersen-Stolfi Twins & Deconfounded Clock Sectors)
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Internal Rosetta Twins &amp; Clock Confound (exp104)</text>')
+    a104 = r104["104A_petersen_stolfi_botanical_twins_rosetta_test"]
+    b104 = r104["104B_circular_diagram_clock_cardinal_alignment"]
+    d_rows = [
+        ("14 Plant Twins Jacc", a104["observed_rare_stem_jaccard"] * 8.0, f"{a104['observed_rare_stem_jaccard']:.4f} vs Null {a104['dialect_matched_null_jaccard']:.4f} (p={a104['perm_p_rare_jaccard_5000x']:.3f} NS)", "#64748b"),
+        ("Raw Clock 0° Sim", b104["raw_same_sector_0deg_1edit_sim"] * 5.0, f"{100*b104['raw_same_sector_0deg_1edit_sim']:.2f}% vs {100*b104['raw_nonaligned_ge90deg_1edit_sim']:.2f}% (raw p={b104['raw_circular_rotation_perm_p_2000x']:.4f})", "#d97706"),
+        ("Deconfounded Spokes", b104["deconfounded_nonstart_same_sector_1edit_sim"] * 5.0, f"{100*b104['deconfounded_nonstart_same_sector_1edit_sim']:.2f}% vs {100*b104['deconfounded_nonstart_nonaligned_1edit_sim']:.2f}% (p={b104['deconfounded_nonstart_rotation_perm_p_2000x']:.3f} NS)", "#b91c1c"),
+    ]
+    dx0 = 602.0
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 324 + idx * 24
+        bw = min(max(rv * 130.0, 4.0), 108.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="396" x2="882" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="416" class="val" style="font-size:8.0px;fill:#b91c1c">• Petersen–Stolfi Herbal↔Pharma plant twins show zero excess caption/header sharing</text>'
+    )
+    lines.append(
+        '  <text x="482" y="435" class="axis" style="font-size:8.0px;fill:#1e293b">• Raw clock alignment (p=0.0005) is a 10:30/12:00 ring-entry convention; interior spokes null</text>'
+    )
+    lines.append(
+        '  <text x="482" y="454" class="axis" style="font-size:8.0px;fill:#059669">• Exposes &amp; eliminates false-positive diagram Rosetta artifacts via deconfounding</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Sub-stems split orthogonally into Core-Domain &amp; Coda-Grammar, while cross-folio visual plant twins &amp; diagram topologies do not cross-index stems.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig27_exp105_108(r105: dict, r106: dict, r107: dict, r108: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 27: Scribal Process Forensics & Cognitive Load (exp105), 5-Family Cipher Fingerprinting (exp106), Anchor-Count Phase Transition & Plant-ID Falsification (exp107), and Reading-Order Record Hierarchy & 4-Specialist Brier Tournament (exp108)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 27 — Process Forensics (exp105), Cipher Families (exp106), Crib Curve (exp107) &amp; Brier Tournament (exp108)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Pre-alteration surprisal load, d=1 slot inflection across 5 hands, cipher family exclusions, anchor recovery curve, and 1-line record proof.</text>'
+    )
+
+    # Panel A: exp105 Scribal Process Forensics (Surprisal, Hesitation, Narrow Comma & d=1 Inflection)
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Scribal Process Forensics &amp; Cognitive Load (exp105)</text>')
+    a105 = r105["105A_surprisal_vs_palaeographic_hesitation"]
+    b105 = r105["105B_scribe_d1_near_duplicate_forensics"]
+    a_rows = [
+        ("Pre-Alter Clean w_j-1", a105["clean_predecessor_before_alter_bpc"] / 4.0, f"{a105['clean_predecessor_before_alter_bpc']:.3f} vs {a105['clean_predecessor_baseline_bpc']:.3f} b/ch (p={a105['mw_p_clean_predecessor_before_alter']:.4f})", "#dc2626"),
+        ("Comma ',' vs '.' Surp", a105["comma_gap_mean_surprisal_bits"] / 15.0, f"{a105['comma_gap_mean_surprisal_bits']:.2f}b vs '.' {a105['dot_gap_mean_surprisal_bits']:.2f}b (p={a105['mw_p_comma_lt_dot_fluent_chunking']:.1e})", "#059669"),
+        ("Even d=1 Slot Infl.", b105["blind_even_quire_d1_slot_concordance_rate"], f"{100*b105['blind_even_quire_d1_slot_concordance_rate']:.2f}% (3928/6924, p={b105['blind_even_quire_d1_binom_p']:.1e})", "#2563eb"),
+    ]
+    ax0 = 158.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 24
+        bw = min(max(rv * 135.0, 4.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="190" x2="438" y2="190" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="210" class="val" style="font-size:8.0px;fill:#059669">• Right-Margin Slack % ↔ Line-Final Clean Surprisal r={a105["right_margin_vs_final_surprisal_r"]:+.3f} (p={a105["right_margin_vs_final_surprisal_p"]:.4f}, n={a105["n_lines_with_margin_metrics"]})</text>'
+    )
+    lines.append(
+        '  <text x="40" y="229" class="axis" style="font-size:8.0px;fill:#1e293b">• Visual minim slips (e/c, a/o, i/n) are only 3.3–7.7% of local d=1 pairs across S1–S5</text>'
+    )
+    lines.append(
+        '  <text x="40" y="248" class="axis" style="font-size:8.0px;fill:#1d4ed8">• Clean words right before scribe alterations show genuine pre-error cognitive load</text>'
+    )
+
+    # Panel B: exp106 Cipher-Mechanism Fingerprinting & exp107 Anchor Phase-Transition Curve
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Cipher Exclusion (exp106) &amp; Anchor Curve (exp107)</text>')
+    f106 = r106["cipher_family_fingerprints"]
+    c107 = r107["107A_anchor_count_phase_transition_curves"]
+    p107 = r107["107B_published_botanical_id_propagation_test"]
+    b_rows = [
+        ("F5 Slot-Ledger Cipher", 1.0 - f106["F5_Position_Indexed_Hybrid_Ledger"]["std_8d_dist"] / 28.0, f"Dist8D={f106['F5_Position_Indexed_Hybrid_Ledger']['std_8d_dist']:.2f} (OOV r=+0.395; closest cipher)", "#059669"),
+        ("F4 Nomenclator Codebk", 1.0 - f106["F4_Arbitrary_Nomenclator_Codebook"]["std_8d_dist"] / 28.0, f"Dist8D={f106['F4_Arbitrary_Nomenclator_Codebook']['std_8d_dist']:.2f} (OOV r=-0.006, Dom=0.001)", "#d97706"),
+        ("F2 Verbose Homophonic", 1.0 - f106["F2_Verbose_Homophonic"]["std_8d_dist"] / 28.0, f"Dist8D={f106['F2_Verbose_Homophonic']['std_8d_dist']:.2f} | F3 Alberti Dist8D={f106['F3_Polyalphabetic_Alberti']['std_8d_dist']:.1f}", "#dc2626"),
+    ]
+    bx0 = 158.0
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 22
+        bw = min(max(rv * 120.0, 6.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="392" x2="438" y2="392" stroke="#cbd5e1" stroke-width="1"/>')
+    m_k40 = c107["Macer_Floridus_11c_SplitHalves"]["curve"]["k=40"]
+    v_k40 = c107["Voynich_MS408_OddEven_PeeledStems"]["curve"]["k=40"]
+    lines.append(
+        f'  <text x="40" y="412" class="val" style="font-size:8.0px;fill:#2563eb">• Crib Curve (k=40/180): Macer Top5={m_k40["top5_candidate_recall_pct"]:.1f}% (Top1={m_k40["top1_exact_recovery_pct"]:.1f}%) | MS408 Top5={v_k40["top5_candidate_recall_pct"]:.1f}%</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="431" class="val" style="font-size:8.0px;fill:#b91c1c">• 17 Published # Plant IDs ↔ Macer Chapters Mantel r={p107["mantel_spearman_r"]:+.3f} (p={p107["mantel_perm_p_5000x"]:.3f} NS)</text>'
+    )
+    lines.append(
+        '  <text x="40" y="450" class="axis" style="font-size:7.9px;fill:#1e293b">• Rules out monoalphabetic, Alberti &amp; unindexed codebooks; falsifies classical species IDs</text>'
+    )
+
+    # Panel C: exp108A Reading-Order Geometry & 1-Line Record Shuffle Hierarchy
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Horizontal vs Columnar MI &amp; Record Unit (exp108A)</text>')
+    a108 = r108["108A_reading_order_and_record_hierarchy"]
+    sh108 = a108["even_quire_record_shuffle_bpc"]
+    c_rows = [
+        ("Horizontal L→R MI", a108["horizontal_stem_mi_bits"], f"{a108['horizontal_stem_mi_bits']:.4f} bits (primary generative axis)", "#059669"),
+        ("Vertical Slot-Col MI", a108["vertical_slot_column_stem_mi_bits"], f"{a108['vertical_slot_column_stem_mi_bits']:.4f} bits (3.0x wrap; para topic priming)", "#2563eb"),
+        ("Line-Wrap MI", a108["line_wrap_stem_mi_bits"], f"{a108['line_wrap_stem_mi_bits']:.4f} bits (12.1% retention: line reset)", "#dc2626"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 114 + idx * 24
+        bw = min(max(rv * 950.0, 4.0), 115.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="190" x2="882" y2="190" stroke="#cbd5e1" stroke-width="1"/>')
+    d_lp = sh108["G2_Shuffle_Lines_Within_Paragraph"] - sh108["G0_Intact_Order"]
+    d_wl = sh108["G4_Shuffle_Words_Within_Line"] - sh108["G0_Intact_Order"]
+    d_rv = sh108["G3_Reverse_Words_Within_Line"] - sh108["G0_Intact_Order"]
+    lines.append(
+        f'  <text x="482" y="210" class="val" style="font-size:8.0px;fill:#059669">• Shuffle Lines in Para: +{d_lp:.5f} b/ch vs Shuffle Words in Line: +{d_wl:.5f} b/ch (165× larger!)</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="229" class="axis" style="font-size:8.0px;fill:#1e293b">• Reverse Words (R→L): +{d_rv:.5f} b/ch | Proves self-contained L→R 1-line record structure</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="248" class="axis" style="font-size:8.0px;fill:#7c3aed">• Rényi-2 Arrow ΔH2: MS408 Line={a108["renyi2_arrow_asymmetry_bits"]["Voynich_Line"]:+.3f}b vs Macer={a108["renyi2_arrow_asymmetry_bits"]["Macer_11c_Hexameter_Line"]:+.3f}b</text>'
+    )
+
+    # Panel D: exp108B 4-Specialist Proper-Scoring Blind Hypothesis Tournament
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. 4-Specialist Blind Brier/LogLoss Tournament (exp108B)</text>')
+    t108 = r108["108B_four_specialist_proper_scoring_tournament"]["specialist_scores"]
+    sp_a = t108["Specialist_A_Procedural_SubStem_Linguist"]
+    sp_b = t108["Specialist_B_Homophonic_Surface_Cipher"]
+    sp_c = t108["Specialist_C_Medieval_Herbal_Transfer"]
+    sp_d = t108["Specialist_D_MaxEnt_Marginal_Skeptic"]
+    d_rows = [
+        ("A: SubStem+Role", sp_a["accuracy"], f"Brier={sp_a['brier_multiclass']:.4f}, LL={sp_a['logloss_bits']:.3f}b, Acc={100*sp_a['accuracy']:.1f}%, ECE={sp_a['calibration_ece']:.3f}", "#059669"),
+        ("B: Surface Cipher", sp_b["accuracy"], f"Brier={sp_b['brier_multiclass']:.4f}, LL={sp_b['logloss_bits']:.3f}b, Acc={100*sp_b['accuracy']:.1f}%, ECE={sp_b['calibration_ece']:.3f}", "#2563eb"),
+        ("C: Herbal Prior", sp_c["accuracy"], f"Brier={sp_c['brier_multiclass']:.4f}, LL={sp_c['logloss_bits']:.3f}b, Acc={100*sp_c['accuracy']:.1f}%", "#7c3aed"),
+        ("D: MaxEnt Skeptic", sp_d["accuracy"], f"Brier={sp_d['brier_multiclass']:.4f}, LL={sp_d['logloss_bits']:.3f}b, Acc={100*sp_d['accuracy']:.1f}% (Null)", "#64748b"),
+    ]
+    dx0 = 584.0
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 320 + idx * 21
+        bw = min(max(rv * 250.0, 4.0), 102.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="425" class="val" style="font-size:8.0px;fill:#059669">• Evaluated on 18,286 unseen Even-Quire tokens with line position completely hidden</text>'
+    )
+    lines.append(
+        '  <text x="482" y="445" class="axis" style="font-size:8.0px;fill:#1e293b">• Procedural Sub-Stem + Bidirectional Role Grammar wins on Brier, Log-Loss &amp; Accuracy</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Process forensics &amp; Brier scoring confirm productive L→R 1-line slot grammar while quantifying k≈20–40 cribs needed to break meaning.</text>'
     )
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
@@ -3325,6 +3598,14 @@ def generate_figures() -> list[Path]:
     r98 = json.loads((RESULTS_DIR / "exp98_vault_holdout_and_4model_synthesis.json").read_text(encoding="utf-8"))
     r99 = json.loads((RESULTS_DIR / "exp99_human_rule_card_challenge.json").read_text(encoding="utf-8"))
     r100 = json.loads((RESULTS_DIR / "exp100_exemplar_folio_structural_reading.json").read_text(encoding="utf-8"))
+    r101 = json.loads((RESULTS_DIR / "exp101_ary_aly_blind_terminator_challenge.json").read_text(encoding="utf-8"))
+    r102 = json.loads((RESULTS_DIR / "exp102_substem_2d_axes_and_differential_semantics.json").read_text(encoding="utf-8"))
+    r103 = json.loads((RESULTS_DIR / "exp103_local_diagram_topology.json").read_text(encoding="utf-8"))
+    r104 = json.loads((RESULTS_DIR / "exp104_internal_rosetta_plant_twins.json").read_text(encoding="utf-8"))
+    r105 = json.loads((RESULTS_DIR / "exp105_process_forensics_and_slips.json").read_text(encoding="utf-8"))
+    r106 = json.loads((RESULTS_DIR / "exp106_cipher_family_fingerprinting.json").read_text(encoding="utf-8"))
+    r107 = json.loads((RESULTS_DIR / "exp107_crib_propagation_and_botanical_ids.json").read_text(encoding="utf-8"))
+    r108 = json.loads((RESULTS_DIR / "exp108_reading_order_and_brier_tournament.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -3352,6 +3633,8 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig23_exp87_90_folio_loqo_mi_budget_strata_and_generative.svg", build_fig23_exp87_90(r87, r88, r89, r90)),
         (FIGURES_DIR / "fig24_exp91_95_macer_loco_ary_aly_seriation_interior_and_network.svg", build_fig24_exp91_95(r91, r92, r93, r94, r95)),
         (FIGURES_DIR / "fig25_exp96_100_zodiac_viterbi_rdof_rulecard_and_milestone.svg", build_fig25_exp96_100(r96, r97, r98, r99, r100)),
+        (FIGURES_DIR / "fig26_exp101_104_ary_blind_2d_axes_topology_and_rosetta.svg", build_fig26_exp101_104(r101, r102, r103, r104)),
+        (FIGURES_DIR / "fig27_exp105_108_process_forensics_cipher_cribs_and_tournament.svg", build_fig27_exp105_108(r105, r106, r107, r108)),
     ]
     written = []
     for path, content in outputs:

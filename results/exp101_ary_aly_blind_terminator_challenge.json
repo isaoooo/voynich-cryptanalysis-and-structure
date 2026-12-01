@@ -1,0 +1,48 @@
+{
+  "101A_blind_even_quire_ary_vs_aly_prediction": {
+    "n_odd_train_tokens": 61,
+    "n_even_blind_test_tokens": 65,
+    "models_blind_scores": {
+      "M0_Uniform_Random": {
+        "brier_score": 0.25,
+        "logloss_bits": 1.0,
+        "accuracy": 0.3692,
+        "auroc": 0.5
+      },
+      "M1_Odd_Marginal_BaseRate": {
+        "brier_score": 0.233,
+        "logloss_bits": 0.9503,
+        "accuracy": 0.6308,
+        "auroc": 0.5
+      },
+      "M2_Continuous_Position_Only": {
+        "brier_score": 0.2082,
+        "logloss_bits": 0.8687,
+        "accuracy": 0.6308,
+        "auroc": 0.7012
+      },
+      "M3_PreReg_Terminator_PostReset_Locus": {
+        "brier_score": 0.2038,
+        "logloss_bits": 0.8552,
+        "accuracy": 0.6923,
+        "auroc": 0.7144
+      }
+    },
+    "even_prose_ary_eos_rate": 0.6957,
+    "even_prose_aly_eos_rate": 0.3429,
+    "even_prose_eos_fisher_p": 0.008723038159013341,
+    "midline_ary_family_next_pos": 0.4911,
+    "midline_aly_family_next_pos": 0.5003,
+    "midline_post_reset_mw_p": 0.2774148241278221
+  },
+  "101B_medieval_terminator_parallel": {
+    "apicius_closers_eos_rate": 0.8182,
+    "apicius_ingredients_eos_rate": 0.1518,
+    "apicius_midclause_reset_after_closer": 0.25,
+    "apicius_midclause_reset_after_ingredient": 0.1684,
+    "apicius_fisher_p": 1.974851808108908e-09,
+    "macer_outcomes_eos_rate": 0.5879,
+    "macer_plantparts_eos_rate": 0.1258,
+    "macer_fisher_p": 6.384973204301713e-19
+  }
+}

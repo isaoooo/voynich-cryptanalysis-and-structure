@@ -130,11 +130,19 @@ def _build_scribe_controlled_stem_network(lines_sub: list, fmeta: dict, peel_fn,
 
 def _spectral_k_communities(A: np.ndarray, K: int = 6) -> np.ndarray:
     deg = A.sum(axis=1)
-    d_is = 1.0 / np.maximum(np.sqrt(deg), 1e-8)
+    d_is = np.where(deg > 1e-8, 1.0 / np.sqrt(np.maximum(deg, 1e-8)), 0.0)
     M_norm = d_is[:, None] * A * d_is[None, :]
+    # Tiny deterministic diagonal index perturbation breaks exact zero-degree / degenerate eigenvalue ties across BLAS backends
+    M_norm = M_norm + np.diag(np.arange(len(A), dtype=np.float64) * 1e-12)
     vals, vecs = np.linalg.eigh(M_norm)
-    emb = vecs[:, -K:]
-    emb = emb / np.maximum(np.linalg.norm(emb, axis=1, keepdims=True), 1e-8)
+    emb = vecs[:, -K:].copy()
+    # Canonicalize eigenvector signs so largest-magnitude entry is strictly positive on every OS/LAPACK
+    for j in range(emb.shape[1]):
+        imax = int(np.argmax(np.abs(emb[:, j])))
+        if emb[imax, j] < 0:
+            emb[:, j] = -emb[:, j]
+    norms = np.linalg.norm(emb, axis=1, keepdims=True)
+    emb = np.where(norms > 1e-8, emb / np.maximum(norms, 1e-8), 0.0)
     lbl, _ = _kmeans_deterministic(emb, K=K, n_iter=30)
     return lbl
 
@@ -180,7 +188,7 @@ def run_exp95() -> dict:
     med_db = json.loads((ROOT / "data/corpora_compact/medieval_herbal_and_recipe_latin.json").read_text(encoding="utf-8"))
     mac_chaps = med_db["corpora"]["Macer_Floridus_DeViribusHerbarum_11c"]["chapters"]
     mac_cnt = Counter(w for ch in mac_chaps for ln in ch["lines"] for w in ln if len(w) >= 3)
-    mac_569 = [w for w, _ in mac_cnt.most_common(569)]
+    mac_569 = [w for w, _ in sorted(mac_cnt.items(), key=lambda kv: (-kv[1], kv[0]))[:569]]
     m_idx = {w: i for i, w in enumerate(mac_569)}
     M_mac = np.zeros((len(mac_569), len(mac_569)), dtype=np.float64)
     for ch in mac_chaps:

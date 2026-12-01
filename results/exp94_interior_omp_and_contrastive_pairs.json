@@ -185,18 +185,18 @@
         },
         {
           "k_rules": 8,
-          "oov_spearman_r": 0.9936,
-          "pct_of_full_ridge": 101.4
+          "oov_spearman_r": 0.9872,
+          "pct_of_full_ridge": 100.8
         },
         {
           "k_rules": 15,
-          "oov_spearman_r": 0.9845,
-          "pct_of_full_ridge": 100.5
+          "oov_spearman_r": 0.9831,
+          "pct_of_full_ridge": 100.3
         },
         {
           "k_rules": 40,
-          "oov_spearman_r": 0.9814,
-          "pct_of_full_ridge": 100.2
+          "oov_spearman_r": 0.9803,
+          "pct_of_full_ridge": 100.0
         }
       ]
     }

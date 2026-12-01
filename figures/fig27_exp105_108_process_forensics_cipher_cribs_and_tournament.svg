@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 27: Scribal Process Forensics &amp; Cognitive Load (exp105), 5-Family Cipher Fingerprinting (exp106), Anchor-Count Phase Transition &amp; Plant-ID Falsification (exp107), and Reading-Order Record Hierarchy &amp; 4-Specialist Brier Tournament (exp108)">
+  <title>Figure 27: Scribal Process Forensics &amp; Cognitive Load (exp105), 5-Family Cipher Fingerprinting (exp106), Anchor-Count Phase Transition &amp; Plant-ID Falsification (exp107), and Reading-Order Record Hierarchy &amp; 4-Specialist Brier Tournament (exp108)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 27 — Process Forensics (exp105), Cipher Families (exp106), Crib Curve (exp107) &amp; Brier Tournament (exp108)</text>
+  <text x="28" y="53" class="note">Pre-alteration surprisal load, d=1 slot inflection across 5 hands, cipher family exclusions, anchor recovery curve, and 1-line record proof.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Scribal Process Forensics &amp; Cognitive Load (exp105)</text>
+  <text x="150.0" y="118" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Pre-Alter Clean w_j-1</text>
+  <rect x="158.0" y="109" width="90.9" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="253.9" y="118" class="val" style="font-size:7.5px">2.693 vs 2.583 b/ch (p=0.0085)</text>
+  <text x="150.0" y="142" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Comma &#x27;,&#x27; vs &#x27;.&#x27; Surp</text>
+  <rect x="158.0" y="133" width="94.9" height="9.5" rx="2" fill="#059669"/>
+  <text x="257.9" y="142" class="val" style="font-size:7.5px">10.54b vs &#x27;.&#x27; 11.64b (p=1.3e-29)</text>
+  <text x="150.0" y="166" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Even d=1 Slot Infl.</text>
+  <rect x="158.0" y="157" width="76.6" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="239.6" y="166" class="val" style="font-size:7.5px">56.73% (3928/6924, p=1.9e-29)</text>
+  <line x1="38" y1="190" x2="438" y2="190" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="210" class="val" style="font-size:8.0px;fill:#059669">• Right-Margin Slack % ↔ Line-Final Clean Surprisal r=-0.084 (p=0.0042, n=1165)</text>
+  <text x="40" y="229" class="axis" style="font-size:8.0px;fill:#1e293b">• Visual minim slips (e/c, a/o, i/n) are only 3.3–7.7% of local d=1 pairs across S1–S5</text>
+  <text x="40" y="248" class="axis" style="font-size:8.0px;fill:#1d4ed8">• Clean words right before scribe alterations show genuine pre-error cognitive load</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Cipher Exclusion (exp106) &amp; Anchor Curve (exp107)</text>
+  <text x="150.0" y="326" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">F5 Slot-Ledger Cipher</text>
+  <rect x="158.0" y="317" width="88.2" height="9" rx="2" fill="#059669"/>
+  <text x="251.2" y="326" class="val" style="font-size:7.4px">Dist8D=7.42 (OOV r=+0.395; closest cipher)</text>
+  <text x="150.0" y="348" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">F4 Nomenclator Codebk</text>
+  <rect x="158.0" y="339" width="80.1" height="9" rx="2" fill="#d97706"/>
+  <text x="243.1" y="348" class="val" style="font-size:7.4px">Dist8D=9.30 (OOV r=-0.006, Dom=0.001)</text>
+  <text x="150.0" y="370" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">F2 Verbose Homophonic</text>
+  <rect x="158.0" y="361" width="55.3" height="9" rx="2" fill="#dc2626"/>
+  <text x="218.3" y="370" class="val" style="font-size:7.4px">Dist8D=15.09 | F3 Alberti Dist8D=26.0</text>
+  <line x1="38" y1="392" x2="438" y2="392" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="412" class="val" style="font-size:8.0px;fill:#2563eb">• Crib Curve (k=40/180): Macer Top5=45.2% (Top1=23.9%) | MS408 Top5=33.0%</text>
+  <text x="40" y="431" class="val" style="font-size:8.0px;fill:#b91c1c">• 17 Published # Plant IDs ↔ Macer Chapters Mantel r=-0.175 (p=0.873 NS)</text>
+  <text x="40" y="450" class="axis" style="font-size:7.9px;fill:#1e293b">• Rules out monoalphabetic, Alberti &amp; unindexed codebooks; falsifies classical species IDs</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Horizontal vs Columnar MI &amp; Record Unit (exp108A)</text>
+  <text x="586.0" y="118" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Horizontal L→R MI</text>
+  <rect x="594.0" y="109" width="104.3" height="9.5" rx="2" fill="#059669"/>
+  <text x="703.3" y="118" class="val" style="font-size:7.6px">0.1098 bits (primary generative axis)</text>
+  <text x="586.0" y="142" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Vertical Slot-Col MI</text>
+  <rect x="594.0" y="133" width="37.0" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="636.0" y="142" class="val" style="font-size:7.6px">0.0389 bits (3.0x wrap; para topic priming)</text>
+  <text x="586.0" y="166" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Line-Wrap MI</text>
+  <rect x="594.0" y="157" width="12.6" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="611.6" y="166" class="val" style="font-size:7.6px">0.0133 bits (12.1% retention: line reset)</text>
+  <line x1="480" y1="190" x2="882" y2="190" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="210" class="val" style="font-size:8.0px;fill:#059669">• Shuffle Lines in Para: +0.00095 b/ch vs Shuffle Words in Line: +0.15694 b/ch (165× larger!)</text>
+  <text x="482" y="229" class="axis" style="font-size:8.0px;fill:#1e293b">• Reverse Words (R→L): +0.19087 b/ch | Proves self-contained L→R 1-line record structure</text>
+  <text x="482" y="248" class="axis" style="font-size:8.0px;fill:#7c3aed">• Rényi-2 Arrow ΔH2: MS408 Line=-0.021b vs Macer=+0.030b</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. 4-Specialist Blind Brier/LogLoss Tournament (exp108B)</text>
+  <text x="576.0" y="324" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">A: SubStem+Role</text>
+  <rect x="584.0" y="315" width="93.8" height="8.5" rx="2" fill="#059669"/>
+  <text x="682.8" y="324" class="val" style="font-size:7.3px">Brier=0.7233, LL=2.069b, Acc=37.5%, ECE=0.029</text>
+  <text x="576.0" y="345" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">B: Surface Cipher</text>
+  <rect x="584.0" y="336" width="78.8" height="8.5" rx="2" fill="#2563eb"/>
+  <text x="667.8" y="345" class="val" style="font-size:7.3px">Brier=0.7866, LL=2.290b, Acc=31.5%, ECE=0.073</text>
+  <text x="576.0" y="366" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">C: Herbal Prior</text>
+  <rect x="584.0" y="357" width="78.3" height="8.5" rx="2" fill="#7c3aed"/>
+  <text x="667.3" y="366" class="val" style="font-size:7.3px">Brier=0.8127, LL=2.393b, Acc=31.3%</text>
+  <text x="576.0" y="387" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">D: MaxEnt Skeptic</text>
+  <rect x="584.0" y="378" width="60.6" height="8.5" rx="2" fill="#64748b"/>
+  <text x="649.6" y="387" class="val" style="font-size:7.3px">Brier=0.7973, LL=2.312b, Acc=24.2% (Null)</text>
+  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="425" class="val" style="font-size:8.0px;fill:#059669">• Evaluated on 18,286 unseen Even-Quire tokens with line position completely hidden</text>
+  <text x="482" y="445" class="axis" style="font-size:8.0px;fill:#1e293b">• Procedural Sub-Stem + Bidirectional Role Grammar wins on Brier, Log-Loss &amp; Accuracy</text>
+  <text x="28" y="502" class="note">Takeaway: Process forensics &amp; Brier scoring confirm productive L→R 1-line slot grammar while quantifying k≈20–40 cribs needed to break meaning.</text>
+</svg>

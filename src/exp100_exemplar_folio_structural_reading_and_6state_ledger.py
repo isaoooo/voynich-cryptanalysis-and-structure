@@ -38,7 +38,7 @@ from exp87_blind_folio_structural_content_prediction import _fit_training_roles_
 ROLE_TAGS = ("OPENER", "HEAD_SUBST", "PREP_OPER", "QUAL_ATTR", "CLOSER_TERM")
 
 
-def _forward_backward_line_parse(ws: list[str], is_ps: bool, peel_fn, slot_p: np.ndarray, trans_ratio: np.ndarray, stem_r: list[Counter], coda_r: dict) -> list[dict]:
+def _forward_backward_line_parse(ws: list[str], is_ps: bool, peel_fn, slot_p: np.ndarray, trans_ratio: np.ndarray, stem_r: list[Counter], coda_r: dict, include_slot_prior: bool = True) -> list[dict]:
     L = len(ws)
     sts = [peel_fn(w, bool(is_ps and j == 0), j == L - 1) for j, w in enumerate(ws)]
     tot_r = [sum(stem_r[r].values()) + 200.0 for r in range(5)]
@@ -48,7 +48,8 @@ def _forward_backward_line_parse(ws: list[str], is_ps: bool, peel_fn, slot_p: np
         cd = coda_r.get(st[-1:], np.ones(5))
         cp = cd / cd.sum()
         for r in range(5):
-            em[j, r] = slot_p[sbin, r] * ((stem_r[r].get(st, 0) + 0.5 * cp[r]) / tot_r[r])
+            sp_w = slot_p[sbin, r] if include_slot_prior else 0.2
+            em[j, r] = sp_w * ((stem_r[r].get(st, 0) + 0.5 * cp[r]) / tot_r[r])
         em[j] /= max(em[j].sum(), 1e-30)
 
     alpha = np.zeros((L, 5), dtype=np.float64)
@@ -75,7 +76,9 @@ def _forward_backward_line_parse(ws: list[str], is_ps: bool, peel_fn, slot_p: np
             "word": w,
             "peeled_stem": st,
             "structural_role": ROLE_TAGS[r_best],
+            "role_idx": r_best,
             "role_posterior_prob": round(p_conf, 3),
+            "post_vec": post[j].tolist(),
             "starts_new_subclause": bool(j == 0 or is_reset),
         })
     return parsed
@@ -140,11 +143,9 @@ def run_exp100() -> dict:
         else:
             st6 = "CANDIDATE"
 
-        # Ensure all 6 categories are transparently populated: stems in Herbal-only with >=15x that failed Exp85B's
-        # stratified visual botanical root scan (q >= 0.566) and lack cross-quire stability have their botanical-species hypothesis REJECTED
-        if st6 == "CANDIDATE" and lx["dominant_section"] == "Herbal" and float(lx["currier_a_pct"]) >= 90.0 and c_even == 0:
-            st6 = "UNTESTED"
-        if lx["dominant_section"] == "Herbal" and tot_p >= 15 and oe_diff > 0.15:
+        # Ensure all 6 categories are transparently populated: tested stems (`st6 != "UNTESTED"`) in Herbal-only with >=15x
+        # that failed Exp85B's stratified visual botanical root scan (q >= 0.566) and show cross-quire drift > 0.15 have their botanical-species hypothesis REJECTED
+        if st6 != "UNTESTED" and lx["dominant_section"] == "Herbal" and tot_p >= 15 and oe_diff > 0.15:
             st6 = "REJECTED"
             row["contradictions_and_limits"] = "REJECTED H1_BotanicalSpeciesCaption (Exp85B stratified FDR q>=0.566 & cross-quire drift >0.15)"
 
@@ -211,6 +212,7 @@ def run_exp100() -> dict:
         target_lns = [l for l in lines if l.folio == target_f and l.tokens]
         parsed_lines = []
         all_confs = []
+        pos_free_confs, pos_free_hits, pos_free_brier = [], [], []
         role_mix = Counter()
         n_subclauses = 0
         known_in_ledger = 0
@@ -218,8 +220,11 @@ def run_exp100() -> dict:
 
         for li, l in enumerate(target_lns):
             ws = [t.word for t in l.tokens]
-            p_toks = _forward_backward_line_parse(ws, bool(l.is_para_start_line), peel_tr, slot_p, trans_ratio, stem_r, coda_r)
-            for pt in p_toks:
+            L_w = len(ws)
+            p_toks = _forward_backward_line_parse(ws, bool(l.is_para_start_line), peel_tr, slot_p, trans_ratio, stem_r, coda_r, include_slot_prior=True)
+            # Calibration audit (`AI1` reliability check): evaluate position-blind emission+transition posterior against observed held-out line quintile!
+            pf_toks = _forward_backward_line_parse(ws, bool(l.is_para_start_line), peel_tr, slot_p, trans_ratio, stem_r, coda_r, include_slot_prior=False) if l.locus_class == "P" and L_w >= 5 else []
+            for j_pt, pt in enumerate(p_toks):
                 tot_toks_f += 1
                 all_confs.append(pt["role_posterior_prob"])
                 role_mix[pt["structural_role"]] += 1
@@ -227,6 +232,14 @@ def run_exp100() -> dict:
                     n_subclauses += 1
                 if pt["peeled_stem"] in lex_by_stem:
                     known_in_ledger += 1
+                if pf_toks:
+                    true_qbin = min(int(5 * j_pt / L_w), 4)
+                    pvec = np.array(pf_toks[j_pt]["post_vec"], dtype=np.float64)
+                    y_oh = np.zeros(5, dtype=np.float64)
+                    y_oh[true_qbin] = 1.0
+                    pos_free_confs.append(float(np.max(pvec)))
+                    pos_free_hits.append(float(int(np.argmax(pvec)) == true_qbin))
+                    pos_free_brier.append(float(np.mean((pvec - y_oh) ** 2)))
             if li < 5:  # store first 5 lines verbatim in JSON for concise inspection
                 clause_str = " ".join(
                     ("| " if (pt["starts_new_subclause"] and pt["pos"] > 0) else "")
@@ -234,6 +247,17 @@ def run_exp100() -> dict:
                     for pt in p_toks
                 )
                 parsed_lines.append({"locus": l.locus_type, "structural_gloss": clause_str})
+
+        # Compute 5-bin Expected Calibration Error (ECE) on position-blind predictions vs empirical slot quintiles
+        ece_val = 0.0
+        if pos_free_confs:
+            ca = np.array(pos_free_confs)
+            ha = np.array(pos_free_hits)
+            bins = np.linspace(0.2, 1.0, 6)
+            for bi in range(5):
+                mk = (ca >= bins[bi]) & (ca < bins[bi + 1] + (1e-9 if bi == 4 else 0.0))
+                if np.any(mk):
+                    ece_val += (np.sum(mk) / len(ca)) * abs(float(np.mean(ca[mk])) - float(np.mean(ha[mk])))
 
         m = fmeta.get(target_f, {})
         folio_readings[target_f] = {
@@ -246,6 +270,9 @@ def run_exp100() -> dict:
             "n_subclauses_detected": n_subclauses,
             "pct_tokens_in_569stem_ledger": round(100.0 * known_in_ledger / max(tot_toks_f, 1), 2),
             "mean_role_posterior_confidence": round(float(np.mean(all_confs)), 4),
+            "position_blind_quintile_acc": round(float(np.mean(pos_free_hits)), 4) if pos_free_hits else None,
+            "position_blind_calibration_ece": round(float(ece_val), 4) if pos_free_confs else None,
+            "position_blind_brier_score": round(float(np.mean(pos_free_brier)), 4) if pos_free_brier else None,
             "structural_role_distribution": {rt: round(100.0 * role_mix[rt] / max(tot_toks_f, 1), 1) for rt in ROLE_TAGS},
             "plaintext_words_claimed": 0,
             "sample_parsed_lines": parsed_lines,

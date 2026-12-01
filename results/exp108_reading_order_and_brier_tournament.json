@@ -1,0 +1,50 @@
+{
+  "108A_reading_order_and_record_hierarchy": {
+    "horizontal_stem_mi_bits": 0.1098,
+    "vertical_slot_column_stem_mi_bits": 0.0389,
+    "line_wrap_stem_mi_bits": 0.0133,
+    "renyi2_arrow_asymmetry_bits": {
+      "Voynich_Line": -0.0205,
+      "Voynich_Paragraph_Entry": -0.0197,
+      "Voynich_Vertical_SlotColumn": -0.0309,
+      "Macer_11c_Hexameter_Line": 0.0296,
+      "Apicius_Recipe_Clause": 0.0275
+    },
+    "even_quire_record_shuffle_bpc": {
+      "G0_Intact_Order": 1.96224,
+      "G1_Shuffle_Paragraphs_Within_Folio": 1.96236,
+      "G2_Shuffle_Lines_Within_Paragraph": 1.96319,
+      "G3_Reverse_Words_Within_Line": 2.15311,
+      "G4_Shuffle_Words_Within_Line": 2.11918
+    }
+  },
+  "108B_four_specialist_proper_scoring_tournament": {
+    "n_blind_even_quire_tokens": 18286,
+    "specialist_scores": {
+      "Specialist_A_Procedural_SubStem_Linguist": {
+        "brier_multiclass": 0.7233,
+        "logloss_bits": 2.0691,
+        "accuracy": 0.3751,
+        "calibration_ece": 0.0289
+      },
+      "Specialist_B_Homophonic_Surface_Cipher": {
+        "brier_multiclass": 0.7866,
+        "logloss_bits": 2.2897,
+        "accuracy": 0.3151,
+        "calibration_ece": 0.0734
+      },
+      "Specialist_C_Medieval_Herbal_Transfer": {
+        "brier_multiclass": 0.8127,
+        "logloss_bits": 2.3934,
+        "accuracy": 0.3131,
+        "calibration_ece": 0.1921
+      },
+      "Specialist_D_MaxEnt_Marginal_Skeptic": {
+        "brier_multiclass": 0.7973,
+        "logloss_bits": 2.3124,
+        "accuracy": 0.2423,
+        "calibration_ece": 0.003
+      }
+    }
+  }
+}

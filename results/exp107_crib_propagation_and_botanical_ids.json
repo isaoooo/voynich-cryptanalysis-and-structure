@@ -1,0 +1,300 @@
+{
+  "107A_anchor_count_phase_transition_curves": {
+    "Macer_Floridus_11c_SplitHalves": {
+      "vocab_evaluated": 180,
+      "curve": {
+        "k=0": {
+          "n_anchors": 0,
+          "n_unknown_targets": 180,
+          "chance_top1_pct": 0.556,
+          "top1_exact_recovery_pct": 7.22,
+          "top5_candidate_recall_pct": 22.78
+        },
+        "k=1": {
+          "n_anchors": 1,
+          "n_unknown_targets": 179,
+          "chance_top1_pct": 0.559,
+          "top1_exact_recovery_pct": 8.83,
+          "top5_candidate_recall_pct": 23.85
+        },
+        "k=2": {
+          "n_anchors": 2,
+          "n_unknown_targets": 178,
+          "chance_top1_pct": 0.562,
+          "top1_exact_recovery_pct": 8.43,
+          "top5_candidate_recall_pct": 23.01
+        },
+        "k=5": {
+          "n_anchors": 5,
+          "n_unknown_targets": 175,
+          "chance_top1_pct": 0.571,
+          "top1_exact_recovery_pct": 8.94,
+          "top5_candidate_recall_pct": 25.34
+        },
+        "k=10": {
+          "n_anchors": 10,
+          "n_unknown_targets": 170,
+          "chance_top1_pct": 0.588,
+          "top1_exact_recovery_pct": 11.62,
+          "top5_candidate_recall_pct": 28.41
+        },
+        "k=20": {
+          "n_anchors": 20,
+          "n_unknown_targets": 160,
+          "chance_top1_pct": 0.625,
+          "top1_exact_recovery_pct": 15.75,
+          "top5_candidate_recall_pct": 34.06
+        },
+        "k=40": {
+          "n_anchors": 40,
+          "n_unknown_targets": 140,
+          "chance_top1_pct": 0.714,
+          "top1_exact_recovery_pct": 23.86,
+          "top5_candidate_recall_pct": 45.21
+        },
+        "k=80": {
+          "n_anchors": 80,
+          "n_unknown_targets": 100,
+          "chance_top1_pct": 1.0,
+          "top1_exact_recovery_pct": 36.05,
+          "top5_candidate_recall_pct": 58.15
+        },
+        "k=120": {
+          "n_anchors": 120,
+          "n_unknown_targets": 60,
+          "chance_top1_pct": 1.667,
+          "top1_exact_recovery_pct": 42.92,
+          "top5_candidate_recall_pct": 65.83
+        }
+      }
+    },
+    "Cipher_PositionIndexed_Hybrid_Ledger": {
+      "vocab_evaluated": 180,
+      "curve": {
+        "k=0": {
+          "n_anchors": 0,
+          "n_unknown_targets": 180,
+          "chance_top1_pct": 0.556,
+          "top1_exact_recovery_pct": 2.22,
+          "top5_candidate_recall_pct": 11.67
+        },
+        "k=1": {
+          "n_anchors": 1,
+          "n_unknown_targets": 179,
+          "chance_top1_pct": 0.559,
+          "top1_exact_recovery_pct": 3.35,
+          "top5_candidate_recall_pct": 11.73
+        },
+        "k=2": {
+          "n_anchors": 2,
+          "n_unknown_targets": 178,
+          "chance_top1_pct": 0.562,
+          "top1_exact_recovery_pct": 3.71,
+          "top5_candidate_recall_pct": 12.13
+        },
+        "k=5": {
+          "n_anchors": 5,
+          "n_unknown_targets": 175,
+          "chance_top1_pct": 0.571,
+          "top1_exact_recovery_pct": 3.49,
+          "top5_candidate_recall_pct": 12.46
+        },
+        "k=10": {
+          "n_anchors": 10,
+          "n_unknown_targets": 170,
+          "chance_top1_pct": 0.588,
+          "top1_exact_recovery_pct": 2.68,
+          "top5_candidate_recall_pct": 12.18
+        },
+        "k=20": {
+          "n_anchors": 20,
+          "n_unknown_targets": 160,
+          "chance_top1_pct": 0.625,
+          "top1_exact_recovery_pct": 3.72,
+          "top5_candidate_recall_pct": 13.37
+        },
+        "k=40": {
+          "n_anchors": 40,
+          "n_unknown_targets": 140,
+          "chance_top1_pct": 0.714,
+          "top1_exact_recovery_pct": 4.86,
+          "top5_candidate_recall_pct": 19.04
+        },
+        "k=80": {
+          "n_anchors": 80,
+          "n_unknown_targets": 100,
+          "chance_top1_pct": 1.0,
+          "top1_exact_recovery_pct": 8.15,
+          "top5_candidate_recall_pct": 27.35
+        },
+        "k=120": {
+          "n_anchors": 120,
+          "n_unknown_targets": 60,
+          "chance_top1_pct": 1.667,
+          "top1_exact_recovery_pct": 11.58,
+          "top5_candidate_recall_pct": 36.17
+        }
+      }
+    },
+    "Voynich_MS408_OddEven_PeeledStems": {
+      "vocab_evaluated": 180,
+      "curve": {
+        "k=0": {
+          "n_anchors": 0,
+          "n_unknown_targets": 180,
+          "chance_top1_pct": 0.556,
+          "top1_exact_recovery_pct": 2.78,
+          "top5_candidate_recall_pct": 13.89
+        },
+        "k=1": {
+          "n_anchors": 1,
+          "n_unknown_targets": 179,
+          "chance_top1_pct": 0.559,
+          "top1_exact_recovery_pct": 4.3,
+          "top5_candidate_recall_pct": 15.67
+        },
+        "k=2": {
+          "n_anchors": 2,
+          "n_unknown_targets": 178,
+          "chance_top1_pct": 0.562,
+          "top1_exact_recovery_pct": 4.8,
+          "top5_candidate_recall_pct": 15.56
+        },
+        "k=5": {
+          "n_anchors": 5,
+          "n_unknown_targets": 175,
+          "chance_top1_pct": 0.571,
+          "top1_exact_recovery_pct": 4.86,
+          "top5_candidate_recall_pct": 16.86
+        },
+        "k=10": {
+          "n_anchors": 10,
+          "n_unknown_targets": 170,
+          "chance_top1_pct": 0.588,
+          "top1_exact_recovery_pct": 7.0,
+          "top5_candidate_recall_pct": 21.0
+        },
+        "k=20": {
+          "n_anchors": 20,
+          "n_unknown_targets": 160,
+          "chance_top1_pct": 0.625,
+          "top1_exact_recovery_pct": 8.03,
+          "top5_candidate_recall_pct": 25.16
+        },
+        "k=40": {
+          "n_anchors": 40,
+          "n_unknown_targets": 140,
+          "chance_top1_pct": 0.714,
+          "top1_exact_recovery_pct": 12.39,
+          "top5_candidate_recall_pct": 33.0
+        },
+        "k=80": {
+          "n_anchors": 80,
+          "n_unknown_targets": 100,
+          "chance_top1_pct": 1.0,
+          "top1_exact_recovery_pct": 15.9,
+          "top5_candidate_recall_pct": 39.2
+        },
+        "k=120": {
+          "n_anchors": 120,
+          "n_unknown_targets": 60,
+          "chance_top1_pct": 1.667,
+          "top1_exact_recovery_pct": 20.67,
+          "top5_candidate_recall_pct": 45.83
+        }
+      }
+    }
+  },
+  "107B_published_botanical_id_propagation_test": {
+    "n_matched_herbal_folios": 17,
+    "n_same_dialect_distinct_herb_pairs": 87,
+    "mantel_spearman_r": -0.1753,
+    "mantel_perm_p_5000x": 0.87323,
+    "sample_matched_folios": [
+      {
+        "folio": "f1v",
+        "macer_chapter_idx": 59,
+        "macer_chapter_title": "LX.  Maurella.",
+        "dialect": "A",
+        "raw_plant_id": "Plant ID: uva lupi, aterpa belladonn[a], solatrum d[iv|w]ale, solanum nigrum=morella"
+      },
+      {
+        "folio": "f2r",
+        "macer_chapter_idx": 52,
+        "macer_chapter_title": "LIII.  Centaurea.",
+        "dialect": "A",
+        "raw_plant_id": "Plant ID: Cyanus segelis coeruleus (Kornblume), centaurea (cf. Holm)"
+      },
+      {
+        "folio": "f4r",
+        "macer_chapter_idx": 52,
+        "macer_chapter_title": "LIII.  Centaurea.",
+        "dialect": "A",
+        "raw_plant_id": "Plant ID: Hypericum; Centaurium Erythaea (O'Neill)"
+      },
+      {
+        "folio": "f5v",
+        "macer_chapter_idx": 3,
+        "macer_chapter_title": "IV.  Urtica.",
+        "dialect": "A",
+        "raw_plant_id": "Plant ID: Paretaria Urtica (O'Neill)"
+      },
+      {
+        "folio": "f8r",
+        "macer_chapter_idx": 27,
+        "macer_chapter_title": "XXVIII.  Atriplex.",
+        "dialect": "A",
+        "raw_plant_id": "Plant ID: Praenanthes (O'Neill), Atriplex hastata (spinach?)(Voynich)"
+      },
+      {
+        "folio": "f9r",
+        "macer_chapter_idx": 51,
+        "macer_chapter_title": "LII.  Chelidonia.",
+        "dialect": "A",
+        "raw_plant_id": "Plant ID: Chelidonium Majus, Sallkraut (sp?)"
+      },
+      {
+        "folio": "f9v",
+        "macer_chapter_idx": 39,
+        "macer_chapter_title": "XL.  Violae.",
+        "dialect": "A",
+        "raw_plant_id": "Plant ID: Herba Trinitatis, Freyschamkraut(sp?) (O'Neill)"
+      },
+      {
+        "folio": "f10v",
+        "macer_chapter_idx": 56,
+        "macer_chapter_title": "LVII.  Elleborus niger.",
+        "dialect": "A",
+        "raw_plant_id": "Plant ID: Hellebore? orientalis"
+      },
+      {
+        "folio": "f25r",
+        "macer_chapter_idx": 3,
+        "macer_chapter_title": "IV.  Urtica.",
+        "dialect": "A",
+        "raw_plant_id": "Plant ID: too many to list here but mostly nettle- or mint-like"
+      },
+      {
+        "folio": "f26r",
+        "macer_chapter_idx": 0,
+        "macer_chapter_title": "I.  Artemisia.",
+        "dialect": "B",
+        "raw_plant_id": "Plant ID: Flower like artemisium absinth / wermuth but leaves are not"
+      },
+      {
+        "folio": "f26v",
+        "macer_chapter_idx": 57,
+        "macer_chapter_title": "LVIII.  Verbena.",
+        "dialect": "B",
+        "raw_plant_id": "Plant ID: Verbena foenica"
+      },
+      {
+        "folio": "f27r",
+        "macer_chapter_idx": 45,
+        "macer_chapter_title": "XLVI.  Asarum.",
+        "dialect": "A",
+        "raw_plant_id": "Plant ID: (small one:) Asarium Europeum (Haselwurz)"
+      }
+    ]
+  }
+}

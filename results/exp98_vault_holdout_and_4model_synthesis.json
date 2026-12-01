@@ -63,14 +63,14 @@
   },
   "98B_odd_calibrated_macer_transition_blending": {
     "odd_validated_tau_macer": 0.0,
-    "odd_validated_tau_ms408": 0.25,
+    "odd_validated_tau_ms408": 0.15,
     "g0_static_bpt": 12.09168,
     "g1_macer_only_bpt": 12.09168,
-    "g2_ms408_only_bpt": 12.09133,
+    "g2_ms408_only_bpt": 12.09126,
     "g3_combined_blend_bpt": 12.09124,
     "macer_savings_bits_vs_static": 0.0,
-    "ms408_savings_bits_vs_static": 6.55,
-    "blend_savings_bits_vs_static": 8.35,
+    "ms408_savings_bits_vs_static": 8.02,
+    "blend_savings_bits_vs_static": 8.34,
     "macer_probe_rank_of_30_vs_scrambled": 11
   },
   "98C_four_model_synthesis": {

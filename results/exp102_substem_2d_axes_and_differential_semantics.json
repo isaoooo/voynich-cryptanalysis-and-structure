@@ -1,0 +1,318 @@
+{
+  "102A_orthogonal_2d_substem_decomposition": {
+    "n_odd_train_stems": 388,
+    "n_even_blind_oov_stems": 77,
+    "orthogonality_dot_cosine": 0.0,
+    "axis1_slot_oov_spearman_r": 0.3798,
+    "axis1_slot_oov_p": 0.0006570601058103393,
+    "axis1_to_domain_crossleak_r": 0.2252,
+    "axis2_domain_pos_dialect_controlled_oov_r": 0.1932,
+    "axis2_domain_perm_p_5000x": 0.04579,
+    "intrastem_zone_energy_localization": {
+      "ONSET": {
+        "n_features": 66,
+        "axis1_slot_energy_pct": 19.11,
+        "axis2_domain_energy_pct": 20.6,
+        "coda_vs_core_tilt": -1.49
+      },
+      "CORE": {
+        "n_features": 73,
+        "axis1_slot_energy_pct": 41.88,
+        "axis2_domain_energy_pct": 58.26,
+        "coda_vs_core_tilt": -16.38
+      },
+      "CODA": {
+        "n_features": 58,
+        "axis1_slot_energy_pct": 39.01,
+        "axis2_domain_energy_pct": 21.14,
+        "coda_vs_core_tilt": 17.87
+      }
+    },
+    "top6_axis1_slot_features": [
+      "SUF2:ol",
+      "BG:sh",
+      "BG:or",
+      "SUF1:n",
+      "BG:tc",
+      "BG:ro"
+    ],
+    "top6_axis2_domain_features": [
+      "BG:eo",
+      "BG:hd",
+      "LEN:6",
+      "BG:ch",
+      "BG:kh",
+      "SUF1:s"
+    ]
+  },
+  "102B_differential_569stem_meaning_taxonomy": {
+    "n_evaluated_stem_pairs": 22578,
+    "odd_to_even_context_similarity_r": 0.3775,
+    "odd_to_even_context_similarity_p": 0.0,
+    "relation_class_counts": {
+      "Class4_Nested_Hypernym_Hyponym": 89,
+      "Class1_IntraDialect_Allographs": 36,
+      "Class2_CrossDialect_Cognates": 6,
+      "Class3_SameSlot_Contrastive_CoHyponyms": 3
+    },
+    "top_exemplars_by_class": {
+      "Class4_Nested_Hypernym_Hyponym": [
+        {
+          "stem_a": "aiin",
+          "stem_b": "dain",
+          "ctx_cos": 0.8909,
+          "slot_sim": 0.9941,
+          "edit_sim": 0.5,
+          "sec_jsd_bits": 0.0159,
+          "dialect_gap": 0.057,
+          "hypernym": "aiin",
+          "hyponym": "dain",
+          "context_inclusion_rate": 1.0
+        },
+        {
+          "stem_a": "aiin",
+          "stem_b": "chy",
+          "ctx_cos": 0.8505,
+          "slot_sim": 0.993,
+          "edit_sim": 0.0,
+          "sec_jsd_bits": 0.0944,
+          "dialect_gap": 0.321,
+          "hypernym": "aiin",
+          "hyponym": "chy",
+          "context_inclusion_rate": 0.9848
+        },
+        {
+          "stem_a": "aiin",
+          "stem_b": "ol",
+          "ctx_cos": 0.8438,
+          "slot_sim": 0.9868,
+          "edit_sim": 0.0,
+          "sec_jsd_bits": 0.1212,
+          "dialect_gap": 0.182,
+          "hypernym": "aiin",
+          "hyponym": "ol",
+          "context_inclusion_rate": 0.9867
+        },
+        {
+          "stem_a": "aiin",
+          "stem_b": "dar",
+          "ctx_cos": 0.8369,
+          "slot_sim": 0.9687,
+          "edit_sim": 0.0,
+          "sec_jsd_bits": 0.0226,
+          "dialect_gap": 0.06,
+          "hypernym": "aiin",
+          "hyponym": "dar",
+          "context_inclusion_rate": 0.9865
+        },
+        {
+          "stem_a": "aiin",
+          "stem_b": "ain",
+          "ctx_cos": 0.8356,
+          "slot_sim": 0.9776,
+          "edit_sim": 0.75,
+          "sec_jsd_bits": 0.0792,
+          "dialect_gap": 0.282,
+          "hypernym": "aiin",
+          "hyponym": "ain",
+          "context_inclusion_rate": 0.9863
+        },
+        {
+          "stem_a": "or",
+          "stem_b": "ches",
+          "ctx_cos": 0.8338,
+          "slot_sim": 0.937,
+          "edit_sim": 0.0,
+          "sec_jsd_bits": 0.0619,
+          "dialect_gap": 0.144,
+          "hypernym": "or",
+          "hyponym": "ches",
+          "context_inclusion_rate": 0.9615
+        },
+        {
+          "stem_a": "or",
+          "stem_b": "os",
+          "ctx_cos": 0.8253,
+          "slot_sim": 0.9806,
+          "edit_sim": 0.5,
+          "sec_jsd_bits": 0.0717,
+          "dialect_gap": 0.349,
+          "hypernym": "or",
+          "hyponym": "os",
+          "context_inclusion_rate": 0.8462
+        },
+        {
+          "stem_a": "or",
+          "stem_b": "eees",
+          "ctx_cos": 0.8233,
+          "slot_sim": 0.9318,
+          "edit_sim": 0.0,
+          "sec_jsd_bits": 0.1303,
+          "dialect_gap": 0.265,
+          "hypernym": "or",
+          "hyponym": "eees",
+          "context_inclusion_rate": 1.0
+        }
+      ],
+      "Class1_IntraDialect_Allographs": [
+        {
+          "stem_a": "kain",
+          "stem_b": "kaiin",
+          "ctx_cos": 0.8989,
+          "slot_sim": 0.979,
+          "edit_sim": 0.8,
+          "sec_jsd_bits": 0.061,
+          "dialect_gap": 0.084
+        },
+        {
+          "stem_a": "keedy",
+          "stem_b": "teedy",
+          "ctx_cos": 0.8738,
+          "slot_sim": 0.9679,
+          "edit_sim": 0.8,
+          "sec_jsd_bits": 0.0087,
+          "dialect_gap": 0.0
+        },
+        {
+          "stem_a": "chol",
+          "stem_b": "chor",
+          "ctx_cos": 0.8717,
+          "slot_sim": 0.9514,
+          "edit_sim": 0.75,
+          "sec_jsd_bits": 0.0119,
+          "dialect_gap": 0.074
+        },
+        {
+          "stem_a": "okal",
+          "stem_b": "otal",
+          "ctx_cos": 0.8548,
+          "slot_sim": 0.9524,
+          "edit_sim": 0.75,
+          "sec_jsd_bits": 0.0065,
+          "dialect_gap": 0.123
+        },
+        {
+          "stem_a": "otar",
+          "stem_b": "otal",
+          "ctx_cos": 0.8416,
+          "slot_sim": 0.9769,
+          "edit_sim": 0.75,
+          "sec_jsd_bits": 0.0029,
+          "dialect_gap": 0.064
+        },
+        {
+          "stem_a": "keey",
+          "stem_b": "key",
+          "ctx_cos": 0.8402,
+          "slot_sim": 0.9856,
+          "edit_sim": 0.75,
+          "sec_jsd_bits": 0.0346,
+          "dialect_gap": 0.056
+        },
+        {
+          "stem_a": "aiin",
+          "stem_b": "daiin",
+          "ctx_cos": 0.831,
+          "slot_sim": 0.9715,
+          "edit_sim": 0.8,
+          "sec_jsd_bits": 0.0417,
+          "dialect_gap": 0.041
+        },
+        {
+          "stem_a": "or",
+          "stem_b": "lor",
+          "ctx_cos": 0.8296,
+          "slot_sim": 0.9562,
+          "edit_sim": 0.6667,
+          "sec_jsd_bits": 0.104,
+          "dialect_gap": 0.108
+        }
+      ],
+      "Class2_CrossDialect_Cognates": [
+        {
+          "stem_a": "cheody",
+          "stem_b": "cthor",
+          "ctx_cos": 0.7989,
+          "slot_sim": 0.998,
+          "edit_sim": 0.3333,
+          "sec_jsd_bits": 0.4472,
+          "dialect_gap": 0.617
+        },
+        {
+          "stem_a": "cthor",
+          "stem_b": "chky",
+          "ctx_cos": 0.7887,
+          "slot_sim": 0.9449,
+          "edit_sim": 0.4,
+          "sec_jsd_bits": 0.1228,
+          "dialect_gap": 0.638
+        },
+        {
+          "stem_a": "ckhy",
+          "stem_b": "cthor",
+          "ctx_cos": 0.785,
+          "slot_sim": 0.9933,
+          "edit_sim": 0.4,
+          "sec_jsd_bits": 0.2537,
+          "dialect_gap": 0.681
+        },
+        {
+          "stem_a": "cthol",
+          "stem_b": "chky",
+          "ctx_cos": 0.7843,
+          "slot_sim": 0.9964,
+          "edit_sim": 0.4,
+          "sec_jsd_bits": 0.0967,
+          "dialect_gap": 0.65
+        },
+        {
+          "stem_a": "cheky",
+          "stem_b": "cthor",
+          "ctx_cos": 0.7754,
+          "slot_sim": 0.98,
+          "edit_sim": 0.2,
+          "sec_jsd_bits": 0.187,
+          "dialect_gap": 0.712
+        },
+        {
+          "stem_a": "okal",
+          "stem_b": "cthor",
+          "ctx_cos": 0.7642,
+          "slot_sim": 0.9383,
+          "edit_sim": 0.0,
+          "sec_jsd_bits": 0.3701,
+          "dialect_gap": 0.65
+        }
+      ],
+      "Class3_SameSlot_Contrastive_CoHyponyms": [
+        {
+          "stem_a": "shy",
+          "stem_b": "keeody",
+          "ctx_cos": 0.7946,
+          "slot_sim": 0.9714,
+          "edit_sim": 0.1667,
+          "sec_jsd_bits": 0.3006,
+          "dialect_gap": 0.401
+        },
+        {
+          "stem_a": "keol",
+          "stem_b": "shy",
+          "ctx_cos": 0.7367,
+          "slot_sim": 0.9991,
+          "edit_sim": 0.0,
+          "sec_jsd_bits": 0.2862,
+          "dialect_gap": 0.061
+        },
+        {
+          "stem_a": "ckhey",
+          "stem_b": "cthor",
+          "ctx_cos": 0.7276,
+          "slot_sim": 0.9778,
+          "edit_sim": 0.4,
+          "sec_jsd_bits": 0.3384,
+          "dialect_gap": 0.453
+        }
+      ]
+    }
+  }
+}

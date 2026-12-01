@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v6.0.0)
-Executes all one hundred verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + FDR/SHA-256 audit + 19-gate `BENCHMARK.md` from scratch
-using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 25 vector SVGs in `figures/`.
+Master Reproducibility Runner (v6.1.0)
+Executes all 108 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + FDR/SHA-256 audit + 19-gate `BENCHMARK.md` from scratch
+using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 27 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
-    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~24–32 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~4–7 min): runs core + fast exp42–exp100, FDR/SHA-256 audit & 25 figures from scratch while reusing cached multi-codex sweeps
+    python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~25–34 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~4–8 min): runs core + fast exp42–exp108, FDR/SHA-256 audit & 27 figures from scratch while reusing cached multi-codex sweeps
 """
 import argparse
 import json
@@ -116,6 +116,14 @@ from exp97_viterbi_subclause_parsing_and_word_order_grammar import run_exp97
 from exp98_unseen_vault_holdout_and_4model_mdl_synthesis import run_exp98
 from exp99_human_rule_card_blind_decodability_challenge import run_exp99
 from exp100_exemplar_folio_structural_reading_and_6state_ledger import run_exp100
+from exp101_preregistered_ary_aly_blind_terminator_challenge import run_exp101
+from exp102_substem_2d_axes_and_differential_semantics import run_exp102
+from exp103_local_diagram_topology_and_spatial_correspondence import run_exp103
+from exp104_internal_rosetta_cross_folio_plant_twins import run_exp104
+from exp105_process_forensics_cognitive_load_and_slips import run_exp105
+from exp106_cipher_family_fingerprinting_and_cross_scribe_invariants import run_exp106
+from exp107_crib_propagation_curve_and_botanical_id_falsification import run_exp107
+from exp108_reading_order_columnar_arrow_and_brier_tournament import run_exp108
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -123,7 +131,7 @@ from generate_figures import generate_figures
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.0.0 — 100 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.1.0 — 108 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -132,7 +140,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode: execute core structural + exp42–exp100 + FDR audit + 25 figures from scratch while reusing cached multi-codex MC sweeps.",
+        help="Fast CI mode: execute core structural + exp42–exp108 + FDR audit + 27 figures from scratch while reusing cached multi-codex MC sweeps.",
     )
     args = parser.parse_args()
 
@@ -141,7 +149,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 100-EXPERIMENT REPRODUCIBILITY SUITE (v6.0.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 108-EXPERIMENT REPRODUCIBILITY SUITE (v6.1.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -241,6 +249,14 @@ def main():
     r98 = run_exp98()
     r99 = run_exp99()
     r100 = run_exp100()
+    r101 = run_exp101()
+    r102 = run_exp102()
+    r103 = run_exp103()
+    r104 = run_exp104()
+    r105 = run_exp105()
+    r106 = run_exp106()
+    r107 = run_exp107()
+    r108 = run_exp108()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -255,7 +271,7 @@ def main():
     sync_benchmark()
 
     manifest = {
-        "version": "6.0.0",
+        "version": "6.1.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -423,7 +439,7 @@ def main():
             "exp90_m3_vs_m1_wilcoxon_p": r90["even_quire_comparisons"]["M3_vs_M1_wilcoxon_p"],
             "exp91_macer_loco_blind_even_pmi_r": r91["91A_three_regime_bijection_and_chapter_bootstrap"]["corpora"]["Macer_Floridus_DeViribusHerbarum_11c"]["tier2_loco_blind_even_pmi_r"],
             "exp92_ary_vs_aly_line_final_fisher_p": r92["92B_ary_vs_aly_grammatical_separation"]["fisher_p_line_final_ary_vs_aly"],
-            "exp93_scribe1_global_seriation_r": r93["93A_scribe1_27singulion_spectral_seriation"]["top_vs_bottom_fiedler_spearman_r"],
+            "exp93_scribe1_global_seriation_r": r93["93A_scribe1_21singulion_spectral_seriation"]["top_vs_bottom_fiedler_spearman_r"],
             "exp94_interior_m_free_oov_ridge_r": r94["94A_pure_interior_m_free_omp_sparsity"]["Voynich_MS408_PureInterior_NoMG"]["full_ridge_oov_r"],
             "exp94_oov_substem_section_r": r94["94B_substem_domain_vs_slot_and_contrastive_pairs"]["oov_substem_to_section_pos_controlled_r"],
             "exp95_tibshirani_continuum_k": r95["95B_continuum_vs_cluster_and_oos_coverage"]["tibshirani_1se_optimal_k"],
@@ -431,8 +447,16 @@ def main():
             "exp96_astro_ary_multi_token_pos": r96["96B_astro_5hypothesis_test_ary_aly"]["ary"]["multi_token_mean_rel_pos"],
             "exp97_mean_subclauses_per_line": r97["97B_cross_corpus_procedural_sequence_comparison"]["Voynich_MS408_BlindEvenQuires_Viterbi"]["mean_subclauses_per_line"],
             "exp98_surviving_M1000_bonferroni": r98["98A_clustered_inference_and_M1000_rdof_audit"]["n_surviving_M1000_bonferroni_005"],
-            "exp99_human_card_label_vs_p0_auroc": r99["blind_even_quire_benchmark"]["Task3_DiagramLabel_vs_ParaHeader_AUROC"]["human_28item_card_auroc"],
+            "exp99_human_card_label_vs_p0_auroc": r99["blind_even_quire_benchmark"]["Task3_DiagramLabel_vs_ParaHeader_AUROC"]["human_31item_card_auroc"],
             "exp100_replicated_stem_count": r100["100A_six_state_569stem_ledger_summary"]["status_6state_counts"]["REPLICATED"],
+            "exp101_blind_even_ary_eos_fisher_p": r101["101A_blind_even_quire_ary_vs_aly_prediction"]["even_prose_eos_fisher_p"],
+            "exp102_axis2_domain_orth_oov_r": r102["102A_orthogonal_2d_substem_decomposition"]["axis2_domain_pos_dialect_controlled_oov_r"],
+            "exp103_rosette_9disc_mantel_r": r103["103B_rosettes_9disc_and_balneo_topology"]["rosette_3x3_mantel_spearman_r"],
+            "exp104_deconfounded_clock_perm_p": r104["104B_circular_diagram_clock_cardinal_alignment"]["deconfounded_nonstart_rotation_perm_p_2000x"],
+            "exp105_blind_even_d1_slot_concordance": r105["105B_scribe_d1_near_duplicate_forensics"]["blind_even_quire_d1_slot_concordance_rate"],
+            "exp106_f5_hybrid_ledger_dist8d": r106["cipher_family_fingerprints"]["F5_Position_Indexed_Hybrid_Ledger"]["std_8d_dist"],
+            "exp107_ms408_k40_top5_recall_pct": r107["107A_anchor_count_phase_transition_curves"]["Voynich_MS408_OddEven_PeeledStems"]["curve"]["k=40"]["top5_candidate_recall_pct"],
+            "exp108_specialist_a_brier": r108["108B_four_specialist_proper_scoring_tournament"]["specialist_scores"]["Specialist_A_Procedural_SubStem_Linguist"]["brier_multiclass"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

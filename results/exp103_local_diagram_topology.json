@@ -1,0 +1,25 @@
+{
+  "103A_pharma_local_horizontal_band_correspondence": {
+    "n_pharma_folios": 15,
+    "n_total_bands": 34,
+    "n_multiband_folios": 12,
+    "intrapage_same_band_exact_match": 0.0655,
+    "intrapage_other_band_exact_match": 0.0498,
+    "intrapage_same_band_1edit_match": 0.1684,
+    "intrapage_other_band_1edit_match": 0.1309,
+    "intrapage_band_specificity_perm_p": 0.33193,
+    "label_count_to_prose_tokens_r": -0.025,
+    "label_count_to_prose_tokens_p": 0.8882156739026582,
+    "label_count_to_subclauses_r": -0.14,
+    "label_count_to_subclauses_p": 0.42980626027306523
+  },
+  "103B_rosettes_9disc_and_balneo_topology": {
+    "n_active_rosette_discs": 8,
+    "rosette_3x3_mantel_spearman_r": -0.013,
+    "rosette_mantel_perm_p_5000x": 0.5029,
+    "n_balneo_nymph_labeled_folios": 8,
+    "balneo_same_page_1edit_match": 0.5375,
+    "balneo_other_quire13_page_1edit_match": 0.5363,
+    "balneo_same_page_perm_p_5000x": 0.4969
+  }
+}
