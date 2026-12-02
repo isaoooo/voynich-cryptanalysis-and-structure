@@ -1,0 +1,200 @@
+{
+  "gpu_device": "Tesla T4",
+  "147A_authentic_9corpus_typology_and_grammar": {
+    "MS408_Voynich": {
+      "family": "target_ms408",
+      "sha256_16": "03da4fcf22a1a1ce",
+      "bpc": 2.0445,
+      "effective_rank": 14.215,
+      "intraline_shuf_bpc": 2.1078,
+      "intraline_shuf_delta_bpc": 0.0633,
+      "vocab_size": 27,
+      "n_chars": 55000,
+      "agglutination_6metrics": {
+        "paradigm_fill_ratio": 0.2894,
+        "mi_stem_suffix_bits": 2.5902,
+        "suffix_order_entropy_bits": 1.2253,
+        "cross_role_versatility": 0.8823,
+        "bare_stem_drop_rate": 0.4625,
+        "word_line_pos_r": 0.4928,
+        "line_pos_freedom": 0.5072
+      },
+      "dist_to_ms408_neural_2d": 0.0,
+      "dist_to_ms408_grammatical_6d": 0.0
+    },
+    "Turkish_Agglutinative_Real": {
+      "family": "real_agglutinative",
+      "sha256_16": "c04a96e4a952556b",
+      "bpc": 3.0191,
+      "effective_rank": 29.346,
+      "intraline_shuf_bpc": 3.0241,
+      "intraline_shuf_delta_bpc": 0.005,
+      "vocab_size": 53,
+      "n_chars": 55000,
+      "agglutination_6metrics": {
+        "paradigm_fill_ratio": 0.0362,
+        "mi_stem_suffix_bits": 6.2567,
+        "suffix_order_entropy_bits": 2.3451,
+        "cross_role_versatility": 0.8817,
+        "bare_stem_drop_rate": 0.175,
+        "word_line_pos_r": -0.1211,
+        "line_pos_freedom": 1.0
+      },
+      "dist_to_ms408_neural_2d": 3.6771,
+      "dist_to_ms408_grammatical_6d": 5.883
+    },
+    "Finnish_Agglutinative_Real": {
+      "family": "real_agglutinative",
+      "sha256_16": "81c9316eaec419b3",
+      "bpc": 3.2228,
+      "effective_rank": 26.293,
+      "intraline_shuf_bpc": 3.2337,
+      "intraline_shuf_delta_bpc": 0.0109,
+      "vocab_size": 32,
+      "n_chars": 55000,
+      "agglutination_6metrics": {
+        "paradigm_fill_ratio": 0.0612,
+        "mi_stem_suffix_bits": 5.1634,
+        "suffix_order_entropy_bits": 1.768,
+        "cross_role_versatility": 0.8426,
+        "bare_stem_drop_rate": 0.1125,
+        "word_line_pos_r": -0.0079,
+        "line_pos_freedom": 1.0
+      },
+      "dist_to_ms408_neural_2d": 3.6354,
+      "dist_to_ms408_grammatical_6d": 5.2568
+    },
+    "Hungarian_Agglutinative_Real": {
+      "family": "real_agglutinative",
+      "sha256_16": "2380003fb66cbb4f",
+      "bpc": 3.1544,
+      "effective_rank": 31.457,
+      "intraline_shuf_bpc": 3.1882,
+      "intraline_shuf_delta_bpc": 0.0338,
+      "vocab_size": 46,
+      "n_chars": 55000,
+      "agglutination_6metrics": {
+        "paradigm_fill_ratio": 0.0394,
+        "mi_stem_suffix_bits": 6.4749,
+        "suffix_order_entropy_bits": 2.5454,
+        "cross_role_versatility": 0.8329,
+        "bare_stem_drop_rate": 0.2875,
+        "word_line_pos_r": 0.0468,
+        "line_pos_freedom": 0.9532
+      },
+      "dist_to_ms408_neural_2d": 4.1891,
+      "dist_to_ms408_grammatical_6d": 5.739
+    },
+    "Arabic_Abjad_Real": {
+      "family": "real_abjad",
+      "sha256_16": "838669052a3a9ae3",
+      "bpc": 3.1689,
+      "effective_rank": 28.412,
+      "intraline_shuf_bpc": 3.1869,
+      "intraline_shuf_delta_bpc": 0.018,
+      "vocab_size": 61,
+      "n_chars": 53073,
+      "agglutination_6metrics": {
+        "paradigm_fill_ratio": 0.0369,
+        "mi_stem_suffix_bits": 6.5763,
+        "suffix_order_entropy_bits": 3.1609,
+        "cross_role_versatility": 0.8965,
+        "bare_stem_drop_rate": 0.2625,
+        "word_line_pos_r": 0.1794,
+        "line_pos_freedom": 0.8206
+      },
+      "dist_to_ms408_neural_2d": 3.7971,
+      "dist_to_ms408_grammatical_6d": 6.2606
+    },
+    "Hebrew_Abjad_Real": {
+      "family": "real_abjad",
+      "sha256_16": "67575cb324f9ba95",
+      "bpc": 3.2735,
+      "effective_rank": 27.574,
+      "intraline_shuf_bpc": 3.2895,
+      "intraline_shuf_delta_bpc": 0.016,
+      "vocab_size": 55,
+      "n_chars": 55000,
+      "agglutination_6metrics": {
+        "paradigm_fill_ratio": 0.0688,
+        "mi_stem_suffix_bits": 5.6103,
+        "suffix_order_entropy_bits": 2.5676,
+        "cross_role_versatility": 0.8859,
+        "bare_stem_drop_rate": 0.25,
+        "word_line_pos_r": -0.2255,
+        "line_pos_freedom": 1.0
+      },
+      "dist_to_ms408_neural_2d": 3.8812,
+      "dist_to_ms408_grammatical_6d": 5.2421
+    },
+    "Esperanto_Constructed_Real": {
+      "family": "real_constructed",
+      "sha256_16": "be40946cd5959fb1",
+      "bpc": 2.696,
+      "effective_rank": 21.759,
+      "intraline_shuf_bpc": 2.7592,
+      "intraline_shuf_delta_bpc": 0.0631,
+      "vocab_size": 45,
+      "n_chars": 55000,
+      "agglutination_6metrics": {
+        "paradigm_fill_ratio": 0.0781,
+        "mi_stem_suffix_bits": 4.9023,
+        "suffix_order_entropy_bits": 1.5932,
+        "cross_role_versatility": 0.8767,
+        "bare_stem_drop_rate": 0.0875,
+        "word_line_pos_r": -0.0824,
+        "line_pos_freedom": 1.0
+      },
+      "dist_to_ms408_neural_2d": 2.1137,
+      "dist_to_ms408_grammatical_6d": 5.1
+    },
+    "Macer_Latin_Inflected_Real": {
+      "family": "real_inflected_latin",
+      "sha256_16": "0e2511f70d6076bd",
+      "bpc": 2.6322,
+      "effective_rank": 27.594,
+      "intraline_shuf_bpc": 2.7889,
+      "intraline_shuf_delta_bpc": 0.1567,
+      "vocab_size": 26,
+      "n_chars": 55000,
+      "agglutination_6metrics": {
+        "paradigm_fill_ratio": 0.0881,
+        "mi_stem_suffix_bits": 4.8986,
+        "suffix_order_entropy_bits": 2.072,
+        "cross_role_versatility": 0.6513,
+        "bare_stem_drop_rate": 0.1875,
+        "word_line_pos_r": 0.8713,
+        "line_pos_freedom": 0.1287
+      },
+      "dist_to_ms408_neural_2d": 2.8701,
+      "dist_to_ms408_grammatical_6d": 5.3363
+    },
+    "Apicius_Latin_Recipes_Real": {
+      "family": "real_inflected_latin",
+      "sha256_16": "ab623c4220b1b421",
+      "bpc": 2.3284,
+      "effective_rank": 33.401,
+      "intraline_shuf_bpc": 2.6232,
+      "intraline_shuf_delta_bpc": 0.2948,
+      "vocab_size": 25,
+      "n_chars": 10449,
+      "agglutination_6metrics": {
+        "paradigm_fill_ratio": 0.0631,
+        "mi_stem_suffix_bits": 4.616,
+        "suffix_order_entropy_bits": 1.7084,
+        "cross_role_versatility": 0.7014,
+        "bare_stem_drop_rate": 0.075,
+        "word_line_pos_r": 0.0,
+        "line_pos_freedom": 1.0
+      },
+      "dist_to_ms408_neural_2d": 3.6389,
+      "dist_to_ms408_grammatical_6d": 5.6495
+    }
+  },
+  "nearest_real_language_neural_2d": "Esperanto_Constructed_Real",
+  "nearest_real_language_neural_2d_dist": 2.1137,
+  "nearest_real_language_grammatical_6d": "Esperanto_Constructed_Real",
+  "nearest_real_language_grammatical_6d_dist": 5.1,
+  "ms408_line_pos_freedom": 0.5072,
+  "real_agglutinative_mean_line_pos_freedom": 0.9844
+}

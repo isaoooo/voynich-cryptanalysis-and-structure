@@ -1,0 +1,26 @@
+{
+  "gpu_device": "Tesla T4",
+  "148_inductive_zero_eva_cache_and_hapax": {
+    "n_odd_glyphs_fit": 3668,
+    "odd_frozen_k40_centroid_sha256_16": "2fa90f0b15b4801f",
+    "n_blind_even_pages": 14,
+    "lag_jaccard_by_line_distance": {
+      "lag_1": 0.01105,
+      "lag_2": 0.016,
+      "lag_3": 0.01374,
+      "lag_4": 0.01721,
+      "lag_6": 0.01577,
+      "lag_8": 0.02547,
+      "lag_10": 0.01389,
+      "lag_12": 0.0
+    },
+    "cross_folio_baseline_jaccard": 0.01276,
+    "p_lag1_gt_cross_folio": 0.3806338922138059,
+    "p_lag1_gt_lag10": 0.6771648667413422,
+    "estimated_half_life_lines": 10.32,
+    "visual_folio_hapax_mean": 0.8941,
+    "cross_page_null_hapax_mean": 0.9189
+  },
+  "p_lag1_gt_cross_folio": 0.3806338922138059,
+  "lag1_over_cross_ratio": 0.866
+}

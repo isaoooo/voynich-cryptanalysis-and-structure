@@ -125,14 +125,20 @@ def run_exp142() -> dict:
                     tot += 1
                     if q_map_top1[cw] == dec.get(cw): h1 += 1
                     if dec.get(cw) in q_map_top3[cw]: h3 += 1
+        eval_types = [cw for cw in cv if dec.get(cw) in pv]
+        th1 = sum(1 for cw in eval_types if q_map_top1[cw] == dec.get(cw))
+        th3 = sum(1 for cw in eval_types if dec.get(cw) in q_map_top3[cw])
         ent = float(np.mean([-np.sum(r * np.log2(r + 1e-12)) for r in Q]))
         res_142a[mode] = {
             "heldout_token_n": tot,
             "heldout_top1_pct": round(100.0 * h1 / max(tot, 1), 2),
             "heldout_top3_pct": round(100.0 * h3 / max(tot, 1), 2),
+            "heldout_type_n": len(eval_types),
+            "heldout_type_top1_pct": round(100.0 * th1 / max(len(eval_types), 1), 2),
+            "heldout_type_top3_pct": round(100.0 * th3 / max(len(eval_types), 1), 2),
             "mean_posterior_entropy_bits": round(ent, 3),
         }
-        print(f"  [142A Held-Out {mode:16s}] n={tot:4d} toks | Top-1={res_142a[mode]['heldout_top1_pct']:5.1f}% | Top-3={res_142a[mode]['heldout_top3_pct']:5.1f}% | Ent={ent:.2f}b")
+        print(f"  [142A Held-Out {mode:16s}] n={tot:4d} toks | TokTop1={res_142a[mode]['heldout_top1_pct']:5.1f}% TokTop3={res_142a[mode]['heldout_top3_pct']:5.1f}% | TypeTop3={res_142a[mode]['heldout_type_top3_pct']:5.1f}% | Ent={ent:.2f}b")
 
     # [142B] Anchor-Count x Role-Diversity Phase Transition (Unanchored held-out words only!)
     ctr_bij = _enc_lines(c_tr_plain, "bijective")

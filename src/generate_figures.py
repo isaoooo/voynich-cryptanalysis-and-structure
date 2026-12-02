@@ -4405,6 +4405,115 @@ def build_fig34_exp139_143(r139: dict, r140: dict, r141: dict, r142: dict, r143:
     return "\n".join(lines) + "\n"
 
 
+def build_fig35_exp144_148(r144: dict, r145: dict, r146: dict, r147: dict, r148: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 35: Hapax Graduation Re-Exam (exp144), Semantic-vs-Meaningless LOCO (exp145), Slot-Free Pure Topics (exp146), Real-Language Typology (exp147), and Zero-EVA Cache Ceiling (exp148)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 35 — Hapax Re-Exam (exp144), LOCO Semantic Limit (exp145), Pure Topics (exp146) &amp; Real-Language Map (exp147–148)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Replacing synthetic language probes with 9 real corpora, orthogonalizing line slots out of topic axes, and testing folio-hapax generation.</text>'
+    )
+
+    # Panel A (Top-Left): exp144 6-Tier Inside-CV & Neural Critic
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Hapax Graduation Re-Exam (exp144, Inside-CV + CNN)</text>')
+    lad = r144["144B_six_tier_generative_graduation_reexam_inside_cv"]
+    cnn = r144["144C_colab_gpu_neural_productive_lm_and_cnn_critic"]["neural_critic_5fold_auroc"]
+    a_rows = [
+        ("M0 Unigram (Lin)", lad["M0_Unigram"]["inside_cv_10feat_auroc"], f"AUROC={lad['M0_Unigram']['inside_cv_10feat_auroc']:.3f}", "#94a3b8"),
+        ("M1 Dialect+5Slot", lad["M1_Dialect_5Slot"]["inside_cv_10feat_auroc"], f"AUROC={lad['M1_Dialect_5Slot']['inside_cv_10feat_auroc']:.3f} (hapax d={lad['M1_Dialect_5Slot']['hapax_ratio_cohen_d']:.2f})", "#059669"),
+        ("M2 +13.2L Cache", lad["M2_Slot_Cache13"]["inside_cv_10feat_auroc"], f"AUROC={lad['M2_Slot_Cache13']['inside_cv_10feat_auroc']:.3f} (hapax d={lad['M2_Slot_Cache13']['hapax_ratio_cohen_d']:.2f})", "#2563eb"),
+        ("M3 +TopicDraw", lad["M3_TopicDraw_Cache"]["inside_cv_10feat_auroc"], f"AUROC={lad['M3_TopicDraw_Cache']['inside_cv_10feat_auroc']:.3f} (hapax d={lad['M3_TopicDraw_Cache']['hapax_ratio_cohen_d']:.2f})", "#d97706"),
+        ("M4 +PitmanYor", lad["M4_PitmanYor_Productive_Cache"]["inside_cv_10feat_auroc"], f"AUROC={lad['M4_PitmanYor_Productive_Cache']['inside_cv_10feat_auroc']:.3f} (H2 spike!)", "#dc2626"),
+        ("M5 NeuralLM (CNN)", cnn["M5_Neural_Productive_LM_Cache"], f"1D-CNN={cnn['M5_Neural_Productive_LM_Cache']:.4f}", "#7c3aed"),
+    ]
+    ax0 = 152.0
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 21
+        bw = min(max(val * 110.0, 5.0), 112.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{escape(txt)}</text>')
+    tax = r144["144A_folio_hapax_taxonomy_and_blind_predictability"]
+    lines.append(
+        f'  <text x="40" y="252" class="axis" style="font-size:7.6px;fill:#1e293b">Even Hapax ({tax["total_folio_hapax_types"]}): {tax["oov_morph_innovation_pct_of_fhapax"]:.1f}% MorphInnov | Sec partial r={tax["section_partial_r_beyond_len_dialect"]:+.3f} (p={tax["section_partial_p"]:.3f})</text>'
+    )
+
+    # Panel B (Bottom-Left): exp147 Authentic Real-World 9-Language Typology Map
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Authentic Real-World Typology (exp147, Zero Synthetic)</text>')
+    t147 = r147["147A_authentic_9corpus_typology_and_grammar"]
+    b_rows = [
+        ("MS 408 Voynich", t147["MS408_Voynich"], "#dc2626"),
+        ("Esperanto (Real)", t147["Esperanto_Constructed_Real"], "#7c3aed"),
+        ("Turkish (Real Aggl)", t147["Turkish_Agglutinative_Real"], "#2563eb"),
+        ("Finnish (Real Aggl)", t147["Finnish_Agglutinative_Real"], "#2563eb"),
+        ("Hungarian (Real Agg)", t147["Hungarian_Agglutinative_Real"], "#2563eb"),
+        ("Arabic (Real Abjad)", t147["Arabic_Abjad_Real"], "#d97706"),
+        ("Apicius Latin (Real)", t147["Apicius_Latin_Recipes_Real"], "#059669"),
+    ]
+    bx0 = 152.0
+    for idx, (lbl, v, col) in enumerate(b_rows):
+        yc = 320 + idx * 21
+        rk = v["effective_rank"]
+        agg = v["agglutination_6metrics"]
+        bw = min(max((rk / 36.0) * 115.0, 5.0), 118.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">Rk={rk:.1f} BPC={v["bpc"]:.2f} Fill={agg["paradigm_fill_ratio"]:.3f} MI={agg["mi_stem_suffix_bits"]:.1f}b</text>')
+
+    # Panel C (Top-Right): exp146 Slot-Orthogonalized Pure Residual Topic Axes
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Slot-Free Pure Currier-B Topic Axes (exp146, Odd Vocab)</text>')
+    ax146 = r146["146A_slot_orthogonalized_pure_topic_axes"]
+    c_rows = [
+        ("Pure Axis 1 (1:1 |r|)", ax146["pure_axis_1"]["even_1to1_axis_abs_r"], f"|r|={ax146['pure_axis_1']['even_1to1_axis_abs_r']:.3f} z={ax146['pure_axis_1']['even_fixed_axis_z']:+.1f} (slot r={ax146['pure_axis_1']['slot_pos_spearman_r']:+.3f})", "#059669"),
+        ("Pure Axis 2 (1:1 |r|)", ax146["pure_axis_2"]["even_1to1_axis_abs_r"], f"|r|={ax146['pure_axis_2']['even_1to1_axis_abs_r']:.3f} z={ax146['pure_axis_2']['even_fixed_axis_z']:+.1f} (H vs S p={ax146['pure_axis_2']['blind_even_herbal_b_vs_recipes_p']:.1e})", "#2563eb"),
+        ("Pure Axis 3 (1:1 |r|)", ax146["pure_axis_3"]["even_1to1_axis_abs_r"], f"|r|={ax146['pure_axis_3']['even_1to1_axis_abs_r']:.3f} z={ax146['pure_axis_3']['even_fixed_axis_z']:+.1f} (p={ax146['pure_axis_3']['even_fixed_axis_perm_p']:.3f})", "#7c3aed"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 116 + idx * 25
+        bw = min(max(rv * 115.0, 5.0), 118.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="196" x2="882" y2="196" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="216" class="val" style="font-size:7.8px;fill:#059669">• Strictly Odd-only vocab + OLS projection of pos &amp; pos² (|slot_r| ≤ 0.034)</text>')
+    lines.append('  <text x="482" y="236" class="axis" style="font-size:7.8px;fill:#1e293b">• Pure Axis 2 blindly separates Herbal-B (-0.010) vs Starred Recipes (+0.018)</text>')
+
+    # Panel D (Bottom-Right): exp145 & exp148 Honest Methodological Boundaries
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Honest Boundaries: LOCO Semantic (exp145) &amp; Pixel Cache (exp148)</text>')
+    g148 = r148["148_inductive_zero_eva_cache_and_hapax"]
+    d_rows = [
+        ("Exp145 LOCO AUROC", r145["145A_loco_semantic_vs_meaningless_auroc"], f"AUROC={r145['145A_loco_semantic_vs_meaningless_auroc']:.4f} (chance!)", "#dc2626"),
+        ("MS408 P(semantic)", r145["145B_ms408_blind_even_projection"]["all_mean_p_semantic"], f"All={r145['145B_ms408_blind_even_projection']['all_mean_p_semantic']:.3f} (A={r145['145B_ms408_blind_even_projection']['currier_a_mean_p_semantic']:.2f}, B={r145['145B_ms408_blind_even_projection']['currier_b_mean_p_semantic']:.2f})", "#64748b"),
+        ("Exp148 ZeroEVA Lag1", g148["lag_jaccard_by_line_distance"]["lag_1"] * 40.0, f"Lag1={g148['lag_jaccard_by_line_distance']['lag_1']:.4f} vs Cross={g148['cross_folio_baseline_jaccard']:.4f} (p={g148['p_lag1_gt_cross_folio']:.2f})", "#d97706"),
+    ]
+    dx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 324 + idx * 25
+        bw = min(max(rv * 110.0, 5.0), 112.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="426" class="val" style="font-size:7.8px;fill:#dc2626">• Exp145 proves surface stats alone CANNOT separate real vs synthetic meaning</text>')
+    lines.append('  <text x="482" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• Exp148 shows 2-glyph K=40 pixel noise still masks lexical cache (p=0.38)</text>')
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: MS 408 is NOT like real agglutinative languages (4x–8x denser fill, half MI); pure slot-free topics replicate blind; surface stats alone cannot prove meaning.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -4537,6 +4646,11 @@ def generate_figures() -> list[Path]:
     r141 = json.loads((RESULTS_DIR / "exp141_rank_normalized_gw_and_residual_topics.json").read_text(encoding="utf-8"))
     r142 = json.loads((RESULTS_DIR / "exp142_multicipher_blind_soft_em_and_anchor_diversity.json").read_text(encoding="utf-8"))
     r143 = json.loads((RESULTS_DIR / "exp143_final_graduation_generator_and_adversarial_critic.json").read_text(encoding="utf-8"))
+    r144 = json.loads((RESULTS_DIR / "exp144_folio_hapax_anatomy_and_graduation_reexam.json").read_text(encoding="utf-8"))
+    r145 = json.loads((RESULTS_DIR / "exp145_semantic_vs_meaningless_loco_benchmark.json").read_text(encoding="utf-8"))
+    r146 = json.loads((RESULTS_DIR / "exp146_slot_orthogonalized_pure_topics_and_external_alignment.json").read_text(encoding="utf-8"))
+    r147 = json.loads((RESULTS_DIR / "exp147_authentic_natural_language_typology_and_agglutination.json").read_text(encoding="utf-8"))
+    r148 = json.loads((RESULTS_DIR / "exp148_inductive_zero_eva_cache_and_visual_hapax.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -4573,6 +4687,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg", build_fig32_exp129_134(r129, r130, r131, r132, r133, r134)),
         (FIGURES_DIR / "fig33_exp135_138_binarized_zero_eva_gw_rope_window_and_pigment_em.svg", build_fig33_exp135_138(r135, r136, r137, r138)),
         (FIGURES_DIR / "fig34_exp139_143_inductive_zero_eva_typology_norm_gw_anchors_and_graduation.svg", build_fig34_exp139_143(r139, r140, r141, r142, r143)),
+        (FIGURES_DIR / "fig35_exp144_148_hapax_reexam_loco_pure_topics_real_typology_and_pixel_cache.svg", build_fig35_exp144_148(r144, r145, r146, r147, r148)),
     ]
     written = []
     for path, content in outputs:

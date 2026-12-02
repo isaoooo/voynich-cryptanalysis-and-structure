@@ -20,20 +20,21 @@ We present a deterministic, \NumExperiments{}-experiment computational, codicolo
 \section{Introduction and Prior Scholarship}
 Computational studies of MS 408 have established Currier's A/B dialect split and line-boundary anomalies \citep{currier1976new}, word-internal slot templates and low conditional entropy \citep{reddy2011what}, five scribal hands \citep{davis2020how}, self-citation dynamics \citep{timm2020possible,bowern2021linguistics}, mechanical Cardan-grille baselines \citep{rugg2004elegant}, the verbose homophonic Naibbe cipher \citep{greshko2025naibbe}, and singulion bifolium codicology \citep{layfield2026singulion}. This archive separates reproducible structural invariants from undecidable historical identifications across \NumExperiments{} scripted experiments (\texttt{reproduce\_all.py}), explicitly recording honest self-corrections (e.g., non-circular falsification of interior post-\texttt{-m/-g} resets at $p = \ExpOneTwoOneNullP{}$, Exp.~121B, and paint-free text-band 5-scribe LOQO dropping from \ExpOneTwoFourAcc{} to \ExpOneTwoNineTextBandAcc{}, Exp.~129B).
 
-\section{Zero-Transcription Visual Verification (Exp.~129 \& 135)}
-To eliminate human transliteration bias, we segmented ink glyphs directly from horizontal text bands of the public-domain Yale Beinecke MS 408 PDF and quantized \texttt{DINOv2-ViT-S/14} embeddings into $K=40$ visual clusters (Table~\ref{tab:zeroeva}). Crucially, Exp.~135 applies per-folio adaptive binarization (pure black-on-white) and fixed-height normalization ($140$\,px centered on a $224\times 224$ canvas), physically eliminating illumination, parchment tint, and line-height continuity leaks. Even under strict binarization, within-line coupling matches EVA's exact magnitude ($+\ExpOneThreeFiveInLineMI{}$\,b, $p=0.0025$), line-wrap coupling collapses to statistical null ($+\ExpOneThreeFiveWrapMI{}$\,b, $p=\ExpOneThreeFiveWrapP{}$), and visual word morphology trained on Odd Quires predicts blind Even-Quire line position ($r=\ExpOneThreeFiveSlotR{}$, $p=0.0154$).
+\section{Zero-Transcription Visual Verification (Exp.~129, 135, 139 \& 148)}
+To eliminate human transliteration bias, we segmented ink glyphs directly from horizontal text bands of the public-domain Yale Beinecke MS 408 PDF and quantized \texttt{DINOv2-ViT-S/14} embeddings into visual clusters (Table~\ref{tab:zeroeva}). Crucially, Exp.~135 applies per-folio adaptive binarization (pure black-on-white) and fixed-height normalization ($140$\,px centered on a $224\times 224$ canvas), physically eliminating illumination, parchment tint, and line-height continuity leaks. Exp.~139 further removes transductive clustering leakage by fitting $K \in \{25, 40, 60\}$ K-means centroids \emph{strictly on Odd Quires only} (SHA-256 frozen) and assigning unseen Even-Quire glyphs blind: both mid-paragraph line-break reset ($K=40$: In-Line $+\ExpOneThreeNineKFortyInLine{}$\,b vs.\ Wrap null $p=0.284$) and blind visual word-slot transfer ($r=\ExpOneThreeNineKFortySlotR{}$, $p=0.0096$) survive across all $K$. Conversely, Exp.~148 establishes an honest pixel-only ceiling: 2-glyph $K=40$ visual tokens remain too noisy to recover the subtle lexical 13.2-line cache decay ($p=0.381$).
 
 \begin{table}[t]
 \centering
-\caption{Zero-EVA raw-pixel vs.\ strictly binarized visual glyph invariants ($K=40$, zero human transcription).}
+\caption{Zero-EVA raw-pixel, binarized, and strictly inductive Odd-only visual glyph invariants ($K=40$, zero human transcription).}
 \label{tab:zeroeva}
 \footnotesize
 \begin{tabular}{@{}lccc@{}}
 \toprule
-Regime & In-Line MI & Wrap MI ($p$) & Retention \\
+Regime & In-Line MI & Wrap MI ($p$) & Slot $r$ \\
 \midrule
-Raw RGB Patches (Exp.~129A) & $+1.0208$\,b & $+0.0246$\,b ($0.302$) & \ExpOneTwoNineKFortyRet{} \\
-Binarized + Norm.\ (Exp.~135) & $+\ExpOneThreeFiveInLineMI{}$\,b & $+\ExpOneThreeFiveWrapMI{}$\,b ($\ExpOneThreeFiveWrapP{}$) & $22.3\%$ \\
+Raw RGB Patches (Exp.~129A) & $+1.0208$\,b & $+0.0246$\,b ($0.302$) & --- \\
+Binarized + Norm.\ (Exp.~135) & $+\ExpOneThreeFiveInLineMI{}$\,b & $+\ExpOneThreeFiveWrapMI{}$\,b ($\ExpOneThreeFiveWrapP{}$) & $\ExpOneThreeFiveSlotR{}$ \\
+Inductive Odd-Only (Exp.~139) & $+\ExpOneThreeNineKFortyInLine{}$\,b & $+0.0182$\,b ($0.284$) & $\ExpOneThreeNineKFortySlotR{}$ \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -61,8 +62,8 @@ Scribe-1 Herbal Pigment Palette vs.\ Top-50 Stems & $0/50$ BH-FDR ($\min q = \Ex
 \end{tabular}
 \end{table}
 
-\section{Epistemic Boundary and Open Reproducibility}
-Combining all known structural priors into Hungarian-EM (Exp.~134) and many-to-many soft Sinkhorn-EM (Exp.~138B) reliably recovers plaintext on encrypted \emph{Macer Floridus} controls yet remains diffuse on MS 408. Meanwhile, Scribe-1 Herbal pigment palettes show zero FDR-surviving associations with content stems (Exp.~138A). Structural regularity is indisputable across text, neural circuits, and raw binarized pixels; lexical decipherment remains formally underdetermined absent external bilingual cribs. All code, SHA-256 manifests (\texttt{data/SHA256SUMS.txt}), interactive explorer (\texttt{docs/index.html}), and verification scripts are openly archived under the MIT license.
+\section{Epistemic Boundary, Authentic Typology \& Open Reproducibility (Exp.~143--148)}
+Combining all known structural priors into Hungarian-EM (Exp.~134) and strictly disjoint 3-way soft Sinkhorn-EM (Exp.~142) reliably recovers plaintext on encrypted \emph{Macer Floridus} controls yet remains diffuse on MS 408. Meanwhile, Scribe-1 Herbal pigment palettes show zero FDR-surviving associations with content stems (Exp.~138A). Replacing synthetic typology probes with 9 authentic real-world corpora (Turkish, Finnish, Hungarian, unvocalized Arabic/Hebrew, Esperanto, Macer, Apicius, MS 408; Exp.~147) demonstrates that MS 408 (Effective Rank $\ExpOneFourSevenMSEffRank{}$, paradigm fill $\ExpOneFourSevenMSFill{}$, stem--suffix MI $2.59$\,b) is \emph{not} like natural agglutinative languages (Effective Rank $26.3$--$31.5$, fill $0.036$--$0.061$, MI $5.16$--$6.47$\,b). Orthogonalizing line-slot position out of Currier-B co-occurrence recovers strictly slot-free topic axes replicating blind Odd$\to$Even (Pure Axis 1 $|r|=\ExpOneFourSixAxisOneR{}$, $z=+39.4$; Pure Axis 2 separating Herbal-B vs.\ Recipes at $p=\ExpOneFourSixAxisTwoP{}$, Exp.~146). Yet adversarial graduation critics still separate synthetic generators from real MS 408 (linear inside-CV AUROC $\ExpOneFourFourBestLinAUROC{}$, GPU 1D-CNN $\ge 0.973$, Exp.~143--144), and a leave-one-corpus-out benchmark confirms that surface distributional features alone cannot distinguish semantic from structure-matched meaningless texts (LOCO AUROC $\ExpOneFourFiveLOCOAUROC{}$, Exp.~145). Structural regularity is indisputable across text, neural circuits, and raw binarized pixels; lexical decipherment remains formally underdetermined absent external bilingual cribs. All code, SHA-256 manifests (\texttt{data/SHA256SUMS.txt}), interactive explorer (\texttt{docs/index.html}), and verification scripts are openly archived under the MIT license.
 
 \bibliographystyle{plainnat}
 \bibliography{references}

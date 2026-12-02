@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 144):
+        for i in range(1, 149):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -252,6 +252,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg",
             "figures/fig33_exp135_138_binarized_zero_eva_gw_rope_window_and_pigment_em.svg",
             "figures/fig34_exp139_143_inductive_zero_eva_typology_norm_gw_anchors_and_graduation.svg",
+            "figures/fig35_exp144_148_hapax_reexam_loco_pure_topics_real_typology_and_pixel_cache.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -919,6 +920,18 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertLess(
             r143["adversarial_critic_5fold_auroc"]["Final_Graduation_SubClause_Cache13"]["auroc"],
             r143["adversarial_critic_5fold_auroc"]["Memoryless_Unigram_Baseline"]["auroc"],
+        )
+        r144 = json.loads((ROOT / "results/exp144_folio_hapax_anatomy_and_graduation_reexam.json").read_text(encoding="utf-8"))
+        self.assertLess(r144["144A_folio_hapax_taxonomy_and_blind_predictability"]["section_partial_p"], 0.05)
+
+        r146 = json.loads((ROOT / "results/exp146_slot_orthogonalized_pure_topics_and_external_alignment.json").read_text(encoding="utf-8"))
+        self.assertLess(abs(r146["axis1_slot_pos_r"]), 0.10)
+        self.assertGreater(r146["axis1_even_energy_z"], 10.0)
+
+        r147 = json.loads((ROOT / "results/exp147_authentic_natural_language_typology_and_agglutination.json").read_text(encoding="utf-8"))
+        self.assertLess(
+            r147["147A_authentic_9corpus_typology_and_grammar"]["MS408_Voynich"]["effective_rank"],
+            r147["147A_authentic_9corpus_typology_and_grammar"]["Turkish_Agglutinative_Real"]["effective_rank"] - 8.0,
         )
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 

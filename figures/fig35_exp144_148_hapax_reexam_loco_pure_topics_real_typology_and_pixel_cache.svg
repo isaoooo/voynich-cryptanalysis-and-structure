@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 35: Hapax Graduation Re-Exam (exp144), Semantic-vs-Meaningless LOCO (exp145), Slot-Free Pure Topics (exp146), Real-Language Typology (exp147), and Zero-EVA Cache Ceiling (exp148)">
+  <title>Figure 35: Hapax Graduation Re-Exam (exp144), Semantic-vs-Meaningless LOCO (exp145), Slot-Free Pure Topics (exp146), Real-Language Typology (exp147), and Zero-EVA Cache Ceiling (exp148)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 35 — Hapax Re-Exam (exp144), LOCO Semantic Limit (exp145), Pure Topics (exp146) &amp; Real-Language Map (exp147–148)</text>
+  <text x="28" y="53" class="note">Replacing synthetic language probes with 9 real corpora, orthogonalizing line slots out of topic axes, and testing folio-hapax generation.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Hapax Graduation Re-Exam (exp144, Inside-CV + CNN)</text>
+  <text x="144.0" y="116" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">M0 Unigram (Lin)</text>
+  <rect x="152.0" y="107" width="106.5" height="9" rx="2" fill="#94a3b8"/>
+  <text x="263.5" y="116" class="val" style="font-size:7.2px">AUROC=0.969</text>
+  <text x="144.0" y="137" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">M1 Dialect+5Slot</text>
+  <rect x="152.0" y="128" width="88.1" height="9" rx="2" fill="#059669"/>
+  <text x="245.1" y="137" class="val" style="font-size:7.2px">AUROC=0.801 (hapax d=0.10)</text>
+  <text x="144.0" y="158" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">M2 +13.2L Cache</text>
+  <rect x="152.0" y="149" width="99.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="256.6" y="158" class="val" style="font-size:7.2px">AUROC=0.906 (hapax d=0.79)</text>
+  <text x="144.0" y="179" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">M3 +TopicDraw</text>
+  <rect x="152.0" y="170" width="104.3" height="9" rx="2" fill="#d97706"/>
+  <text x="261.3" y="179" class="val" style="font-size:7.2px">AUROC=0.948 (hapax d=0.97)</text>
+  <text x="144.0" y="200" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">M4 +PitmanYor</text>
+  <rect x="152.0" y="191" width="109.1" height="9" rx="2" fill="#dc2626"/>
+  <text x="266.1" y="200" class="val" style="font-size:7.2px">AUROC=0.991 (H2 spike!)</text>
+  <text x="144.0" y="221" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">M5 NeuralLM (CNN)</text>
+  <rect x="152.0" y="212" width="109.7" height="9" rx="2" fill="#7c3aed"/>
+  <text x="266.7" y="221" class="val" style="font-size:7.2px">1D-CNN=0.9976</text>
+  <text x="40" y="252" class="axis" style="font-size:7.6px;fill:#1e293b">Even Hapax (9694): 36.7% MorphInnov | Sec partial r=+0.225 (p=0.042)</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Authentic Real-World Typology (exp147, Zero Synthetic)</text>
+  <text x="144.0" y="324" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">MS 408 Voynich</text>
+  <rect x="152.0" y="315" width="45.4" height="9" rx="2" fill="#dc2626"/>
+  <text x="202.4" y="324" class="val" style="font-size:7.1px">Rk=14.2 BPC=2.04 Fill=0.289 MI=2.6b</text>
+  <text x="144.0" y="345" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Esperanto (Real)</text>
+  <rect x="152.0" y="336" width="69.5" height="9" rx="2" fill="#7c3aed"/>
+  <text x="226.5" y="345" class="val" style="font-size:7.1px">Rk=21.8 BPC=2.70 Fill=0.078 MI=4.9b</text>
+  <text x="144.0" y="366" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Turkish (Real Aggl)</text>
+  <rect x="152.0" y="357" width="93.7" height="9" rx="2" fill="#2563eb"/>
+  <text x="250.7" y="366" class="val" style="font-size:7.1px">Rk=29.3 BPC=3.02 Fill=0.036 MI=6.3b</text>
+  <text x="144.0" y="387" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Finnish (Real Aggl)</text>
+  <rect x="152.0" y="378" width="84.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="241.0" y="387" class="val" style="font-size:7.1px">Rk=26.3 BPC=3.22 Fill=0.061 MI=5.2b</text>
+  <text x="144.0" y="408" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Hungarian (Real Agg)</text>
+  <rect x="152.0" y="399" width="100.5" height="9" rx="2" fill="#2563eb"/>
+  <text x="257.5" y="408" class="val" style="font-size:7.1px">Rk=31.5 BPC=3.15 Fill=0.039 MI=6.5b</text>
+  <text x="144.0" y="429" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Arabic (Real Abjad)</text>
+  <rect x="152.0" y="420" width="90.8" height="9" rx="2" fill="#d97706"/>
+  <text x="247.8" y="429" class="val" style="font-size:7.1px">Rk=28.4 BPC=3.17 Fill=0.037 MI=6.6b</text>
+  <text x="144.0" y="450" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Apicius Latin (Real)</text>
+  <rect x="152.0" y="441" width="106.7" height="9" rx="2" fill="#059669"/>
+  <text x="263.7" y="450" class="val" style="font-size:7.1px">Rk=33.4 BPC=2.33 Fill=0.063 MI=4.6b</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Slot-Free Pure Currier-B Topic Axes (exp146, Odd Vocab)</text>
+  <text x="586.0" y="120" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Pure Axis 1 (1:1 |r|)</text>
+  <rect x="594.0" y="111" width="81.1" height="9" rx="2" fill="#059669"/>
+  <text x="680.1" y="120" class="val" style="font-size:7.1px">|r|=0.706 z=+39.4 (slot r=-0.034)</text>
+  <text x="586.0" y="145" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Pure Axis 2 (1:1 |r|)</text>
+  <rect x="594.0" y="136" width="73.1" height="9" rx="2" fill="#2563eb"/>
+  <text x="672.1" y="145" class="val" style="font-size:7.1px">|r|=0.635 z=+6.0 (H vs S p=4.3e-04)</text>
+  <text x="586.0" y="170" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Pure Axis 3 (1:1 |r|)</text>
+  <rect x="594.0" y="161" width="48.6" height="9" rx="2" fill="#7c3aed"/>
+  <text x="647.6" y="170" class="val" style="font-size:7.1px">|r|=0.423 z=+3.5 (p=0.014)</text>
+  <line x1="480" y1="196" x2="882" y2="196" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="216" class="val" style="font-size:7.8px;fill:#059669">• Strictly Odd-only vocab + OLS projection of pos &amp; pos² (|slot_r| ≤ 0.034)</text>
+  <text x="482" y="236" class="axis" style="font-size:7.8px;fill:#1e293b">• Pure Axis 2 blindly separates Herbal-B (-0.010) vs Starred Recipes (+0.018)</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Honest Boundaries: LOCO Semantic (exp145) &amp; Pixel Cache (exp148)</text>
+  <text x="586.0" y="328" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Exp145 LOCO AUROC</text>
+  <rect x="594.0" y="319" width="51.0" height="9" rx="2" fill="#dc2626"/>
+  <text x="650.0" y="328" class="val" style="font-size:7.1px">AUROC=0.4636 (chance!)</text>
+  <text x="586.0" y="353" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">MS408 P(semantic)</text>
+  <rect x="594.0" y="344" width="46.0" height="9" rx="2" fill="#64748b"/>
+  <text x="645.0" y="353" class="val" style="font-size:7.1px">All=0.418 (A=0.34, B=0.45)</text>
+  <text x="586.0" y="378" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Exp148 ZeroEVA Lag1</text>
+  <rect x="594.0" y="369" width="48.6" height="9" rx="2" fill="#d97706"/>
+  <text x="647.6" y="378" class="val" style="font-size:7.1px">Lag1=0.0111 vs Cross=0.0128 (p=0.38)</text>
+  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="426" class="val" style="font-size:7.8px;fill:#dc2626">• Exp145 proves surface stats alone CANNOT separate real vs synthetic meaning</text>
+  <text x="482" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• Exp148 shows 2-glyph K=40 pixel noise still masks lexical cache (p=0.38)</text>
+  <text x="28" y="502" class="note">Takeaway: MS 408 is NOT like real agglutinative languages (4x–8x denser fill, half MI); pure slot-free topics replicate blind; surface stats alone cannot prove meaning.</text>
+</svg>

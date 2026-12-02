@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v6.8.0)
+Master Reproducibility Runner (v6.9.0)
 Executes all 143 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `docs/index.html` + `paper/numbers.tex` from scratch
 using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 34 vector SVGs in `figures/`.
 
@@ -159,6 +159,11 @@ from exp140_cross_typological_writing_system_map import run_exp140
 from exp141_rank_normalized_gw_and_residual_topics import run_exp141
 from exp142_multicipher_blind_soft_em_and_anchor_diversity import run_exp142
 from exp143_final_graduation_generator_and_adversarial_critic import run_exp143
+from exp144_folio_hapax_anatomy_and_graduation_reexam import run_exp144
+from exp145_semantic_vs_meaningless_loco_benchmark import run_exp145
+from exp146_slot_orthogonalized_pure_topics_and_external_alignment import run_exp146
+from exp147_authentic_natural_language_typology_and_agglutination import run_exp147
+from exp148_inductive_zero_eva_cache_and_visual_hapax import run_exp148
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -168,7 +173,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.8.0 — 143 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.9.0 — 148 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -177,7 +182,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp143 + FDR audit + 34 figures + viewer/paper sync from scratch.",
+        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp148 + FDR audit + 35 figures + viewer/paper sync from scratch.",
     )
     args = parser.parse_args()
 
@@ -186,7 +191,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 143-EXPERIMENT REPRODUCIBILITY SUITE (v6.8.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 148-EXPERIMENT REPRODUCIBILITY SUITE (v6.9.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -329,6 +334,11 @@ def main():
     r141 = run_exp141()
     r142 = run_exp142()
     r143 = run_exp143()
+    r144 = run_exp144()
+    r145 = run_exp145()
+    r146 = run_exp146()
+    r147 = run_exp147()
+    r148 = run_exp148()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -345,7 +355,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "6.8.0",
+        "version": "6.9.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -567,6 +577,11 @@ def main():
             "exp141_rank_norm_gw_closest": r141["closest_corpus_rank_norm_gw"],
             "exp142_bijective_heldout_top3_pct": r142["142A_strictly_heldout_multicipher_soft_em"]["bijective"]["heldout_top3_pct"],
             "exp143_graduation_auroc": r143["adversarial_critic_5fold_auroc"]["Final_Graduation_SubClause_Cache13"]["auroc"],
+            "exp144_best_linear_inside_cv_auroc": r144["best_linear_inside_cv_auroc"],
+            "exp145_loco_semantic_vs_meaningless_auroc": r145["145A_loco_semantic_vs_meaningless_auroc"],
+            "exp146_pure_axis1_even_1to1_r": r146["146A_slot_orthogonalized_pure_topic_axes"]["pure_axis_1"]["even_1to1_axis_abs_r"],
+            "exp147_nearest_real_language_neural": r147["nearest_real_language_neural_2d"],
+            "exp148_zero_eva_cache_p": r148["p_lag1_gt_cross_folio"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

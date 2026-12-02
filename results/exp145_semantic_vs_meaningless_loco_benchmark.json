@@ -1,0 +1,59 @@
+{
+  "gpu_device": "Tesla T4",
+  "145A_loco_semantic_vs_meaningless_auroc": 0.4636,
+  "145A_per_corpus_loco": {
+    "Macer_Floridus_DeViribusHerbarum_11c": {
+      "true_label": 1,
+      "mean_semantic_prob": 0.1722,
+      "n_folios": 14
+    },
+    "Pliny_NaturalisHistoria_XXV_XXVI": {
+      "true_label": 1,
+      "mean_semantic_prob": 0.3051,
+      "n_folios": 14
+    },
+    "Isidore_Etymologiae_LiberXVII_Herbs": {
+      "true_label": 1,
+      "mean_semantic_prob": 0.7687,
+      "n_folios": 14
+    },
+    "Apicius_DeReCoquinaria_LibriI_III": {
+      "true_label": 1,
+      "mean_semantic_prob": 0.914,
+      "n_folios": 8
+    },
+    "Vitruvius_DeArchitectura_LiberII_NegCtrl": {
+      "true_label": 1,
+      "mean_semantic_prob": 0.9232,
+      "n_folios": 14
+    },
+    "Meaningless_WordShuf_Macer": {
+      "true_label": 0,
+      "mean_semantic_prob": 0.7283,
+      "n_folios": 14
+    },
+    "Meaningless_5Slot_Asemic": {
+      "true_label": 0,
+      "mean_semantic_prob": 0.7771,
+      "n_folios": 12
+    },
+    "Meaningless_PitmanYor_Cache": {
+      "true_label": 0,
+      "mean_semantic_prob": 0.3612,
+      "n_folios": 12
+    },
+    "Meaningless_WordShuf_Other": {
+      "true_label": 0,
+      "mean_semantic_prob": 0.8598,
+      "n_folios": 14
+    }
+  },
+  "145B_ms408_blind_even_projection": {
+    "all_mean_p_semantic": 0.4185,
+    "all_std": 0.3259,
+    "currier_a_mean_p_semantic": 0.3376,
+    "currier_b_mean_p_semantic": 0.4518,
+    "n_even_folios": 72
+  },
+  "interpretation_note": "Measures where MS 408 falls on an alphabet-agnostic distributional axis separating authentic semantic texts from structure-matched meaningless generators; this is a distributional diagnostic and NOT a plaintext decipherment proof."
+}

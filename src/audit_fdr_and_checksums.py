@@ -160,6 +160,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r135 = load("exp135_binarized_zero_eva_visual_grammar.json")
     r138 = load("exp138_pigment_palette_and_soft_em_audit.json")
     r139 = load("exp139_strictly_inductive_zero_eva.json")
+    r144 = load("exp144_folio_hapax_anatomy_and_graduation_reexam.json")
+    r146 = load("exp146_slot_orthogonalized_pure_topics_and_external_alignment.json")
+    r148 = load("exp148_inductive_zero_eva_cache_and_visual_hapax.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -402,6 +405,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp139A_inductive_zero_eva_k40_inline_perm", "positive_claim", float(r139["139_strictly_inductive_zero_eva"]["inductive_quantization"]["K=40"]["even_inline_perm_p"])),
         ("exp139A_inductive_zero_eva_k40_wrap_reset_null", "null_result", float(r139["139_strictly_inductive_zero_eva"]["inductive_quantization"]["K=40"]["even_wrap_perm_p"])),
         ("exp139B_inductive_zero_eva_k40_slot_all_spearman", "positive_claim", float(r139["139_strictly_inductive_zero_eva"]["inductive_quantization"]["K=40"]["inductive_slot_all_p"])),
+        ("exp144A_section_hapax_partial_beyond_len_dialect", "positive_claim", float(r144["144A_folio_hapax_taxonomy_and_blind_predictability"]["section_partial_p"])),
+        ("exp146A_pure_slot_free_axis1_even_energy_perm", "positive_claim", max(float(r146["146A_slot_orthogonalized_pure_topic_axes"]["pure_axis_1"]["even_fixed_axis_perm_p"]), 1.0 / 1001.0)),
+        ("exp146A_pure_slot_free_axis2_herbal_vs_recipes_mw", "positive_claim", float(r146["146A_slot_orthogonalized_pure_topic_axes"]["pure_axis_2"]["blind_even_herbal_b_vs_recipes_p"])),
+        ("exp148_inductive_zero_eva_cache_lag1_gt_cross_null", "null_result", float(r148["p_lag1_gt_cross_folio"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

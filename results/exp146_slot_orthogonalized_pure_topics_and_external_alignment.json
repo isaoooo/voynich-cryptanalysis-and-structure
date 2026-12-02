@@ -1,0 +1,96 @@
+{
+  "odd_only_vocab_size": 107,
+  "even_observed_subset_size": 107,
+  "146A_slot_orthogonalized_pure_topic_axes": {
+    "pure_axis_1": {
+      "slot_pos_spearman_r": -0.0342,
+      "even_fixed_axis_energy": 21.3629,
+      "even_fixed_axis_z": 39.44,
+      "even_fixed_axis_perm_p": 0.0,
+      "even_1to1_axis_abs_r": 0.7056,
+      "even_top3_best_abs_r": 0.7056,
+      "blind_even_section_means": {
+        "C": -0.0568,
+        "H": -0.0516,
+        "S": -0.0456,
+        "T": -0.0439
+      },
+      "blind_even_herbal_b_vs_recipes_p": 0.40660505129530145,
+      "pos_pole_stems": [
+        "sheor",
+        "pchdy",
+        "lor",
+        "fchedy",
+        "daiin"
+      ],
+      "neg_pole_stems": [
+        "chedy",
+        "kain",
+        "shedy",
+        "keedy",
+        "ol"
+      ]
+    },
+    "pure_axis_2": {
+      "slot_pos_spearman_r": -0.0233,
+      "even_fixed_axis_energy": 4.4922,
+      "even_fixed_axis_z": 6.01,
+      "even_fixed_axis_perm_p": 0.002,
+      "even_1to1_axis_abs_r": 0.6354,
+      "even_top3_best_abs_r": 0.6354,
+      "blind_even_section_means": {
+        "C": 0.0268,
+        "H": -0.0101,
+        "S": 0.0181,
+        "T": -0.0023
+      },
+      "blind_even_herbal_b_vs_recipes_p": 0.00042655074972362334,
+      "pos_pole_stems": [
+        "ain",
+        "r",
+        "oly",
+        "cheey",
+        "al"
+      ],
+      "neg_pole_stems": [
+        "otal",
+        "dy",
+        "tchedy",
+        "chdy",
+        "kol"
+      ]
+    },
+    "pure_axis_3": {
+      "slot_pos_spearman_r": -0.0156,
+      "even_fixed_axis_energy": 2.8324,
+      "even_fixed_axis_z": 3.5,
+      "even_fixed_axis_perm_p": 0.014,
+      "even_1to1_axis_abs_r": 0.423,
+      "even_top3_best_abs_r": 0.423,
+      "blind_even_section_means": {
+        "C": -0.0335,
+        "H": -0.0137,
+        "S": -0.0102,
+        "T": -0.0293
+      },
+      "blind_even_herbal_b_vs_recipes_p": 0.5836673142120433,
+      "pos_pole_stems": [
+        "teedy",
+        "dol",
+        "qokey",
+        "ldy",
+        "sheedy"
+      ],
+      "neg_pole_stems": [
+        "sor",
+        "ar",
+        "chdy",
+        "okar",
+        "chol"
+      ]
+    }
+  },
+  "axis1_slot_pos_r": -0.0342,
+  "axis1_even_energy_z": 39.44,
+  "axis1_herbal_b_vs_recipes_p": 0.40660505129530145
+}
