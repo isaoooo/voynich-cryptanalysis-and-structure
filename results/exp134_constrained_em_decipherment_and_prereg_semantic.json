@@ -1,0 +1,89 @@
+{
+  "134A_constrained_em_decipherment_attempt": {
+    "PosCtrl_Encrypted_Macer_k30": {
+      "exact_top1_recovery_pct": 63.33,
+      "relational_z": 13.46,
+      "relational_perm_p": 0.005,
+      "slot_r": 0.96,
+      "composite_z": 14.19,
+      "verdict": "PASS (Statistically coherent crib set)"
+    },
+    "Real_MS408_BlindEven_vs_Macer_k30": {
+      "relational_z": 0.56,
+      "relational_perm_p": 0.2537,
+      "slot_r": 0.6489,
+      "composite_z": 3.48,
+      "verdict": "BORDERLINE (Partial structural signal; needs more cribs)"
+    }
+  },
+  "134B_sha256_preregistered_blind_forecast": {
+    "manifest_sha256": "196c63e246b419387b7d781ad2d4b2dfa3b28ba67645df31d5b15894d1fc038d",
+    "n_preregistered_stems": 10,
+    "blind_even_brier_late_slot": 0.2309,
+    "blind_even_brier_eos": 0.0807,
+    "blind_even_brier_herbal": 0.1736,
+    "uninformative_brier_baseline": 0.25,
+    "manifest": [
+      {
+        "stem": "shey",
+        "pred_p_late_slot": 0.2424,
+        "pred_p_eos": 0.0354,
+        "pred_p_herbal": 0.1616
+      },
+      {
+        "stem": "dar",
+        "pred_p_late_slot": 0.4536,
+        "pred_p_eos": 0.1598,
+        "pred_p_herbal": 0.4845
+      },
+      {
+        "stem": "ckhy",
+        "pred_p_late_slot": 0.3806,
+        "pred_p_eos": 0.0968,
+        "pred_p_herbal": 0.4065
+      },
+      {
+        "stem": "ain",
+        "pred_p_late_slot": 0.451,
+        "pred_p_eos": 0.1176,
+        "pred_p_herbal": 0.281
+      },
+      {
+        "stem": "kaiin",
+        "pred_p_late_slot": 0.2745,
+        "pred_p_eos": 0.0654,
+        "pred_p_herbal": 0.3007
+      },
+      {
+        "stem": "dal",
+        "pred_p_late_slot": 0.5563,
+        "pred_p_eos": 0.2119,
+        "pred_p_herbal": 0.3444
+      },
+      {
+        "stem": "dy",
+        "pred_p_late_slot": 0.6828,
+        "pred_p_eos": 0.4069,
+        "pred_p_herbal": 0.5034
+      },
+      {
+        "stem": "dain",
+        "pred_p_late_slot": 0.4255,
+        "pred_p_eos": 0.1418,
+        "pred_p_herbal": 0.4326
+      },
+      {
+        "stem": "tedy",
+        "pred_p_late_slot": 0.3972,
+        "pred_p_eos": 0.0638,
+        "pred_p_herbal": 0.0851
+      },
+      {
+        "stem": "kal",
+        "pred_p_late_slot": 0.3704,
+        "pred_p_eos": 0.1037,
+        "pred_p_herbal": 0.1037
+      }
+    ]
+  }
+}

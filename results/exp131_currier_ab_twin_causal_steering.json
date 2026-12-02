@@ -1,0 +1,28 @@
+{
+  "gpu_device": "Tesla T4",
+  "131_word_level_currier_ab_twin_steering": {
+    "n_odd_twin_pairs": 13,
+    "n_blind_even_eval_positions": 466,
+    "alpha_0_base": {
+      "twin_logp": -7.87495,
+      "nontwin_b_logp": -8.76522,
+      "twin_minus_nontwin": 0.89026
+    },
+    "alpha_pos2_currierB": {
+      "twin_logp": -7.26508,
+      "nontwin_b_logp": -8.07438,
+      "twin_minus_nontwin": 0.8093,
+      "specific_twin_lift": -0.08096
+    },
+    "alpha_neg2_currierA": {
+      "twin_logp": -8.4468,
+      "nontwin_b_logp": -9.41491,
+      "twin_minus_nontwin": 0.96812
+    },
+    "alpha_pos2_random_ctrl": {
+      "twin_logp": -7.80296,
+      "nontwin_b_logp": -8.66555,
+      "twin_minus_nontwin": 0.86259
+    }
+  }
+}

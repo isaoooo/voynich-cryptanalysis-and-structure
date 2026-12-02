@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 129):
+        for i in range(1, 135):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -249,6 +249,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg",
             "figures/fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg",
             "figures/fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg",
+            "figures/fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -286,6 +287,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg",
                         "figures/fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg",
                         "figures/fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg",
+                        "figures/fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -861,6 +863,30 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r128 = json.loads((ROOT / "results/exp128_crib_stress_and_top10_forecast.json").read_text(encoding="utf-8"))
         self.assertTrue(r128["128A_crib_cli_stress_calibration"]["4_CrossAuthor_Pliny_vs_Macer"]["verdict"].startswith("PASS"))
         self.assertTrue(r128["128A_crib_cli_stress_calibration"]["3_WordOrder_Reversed_Macer"]["verdict"].startswith("REJECT"))
+
+        r129 = json.loads((ROOT / "results/exp129_zero_eva_dinov2_visual_glyphs.json").read_text(encoding="utf-8"))
+        self.assertLess(r129["129A_zero_eva_dinov2_visual_glyphs"]["quantization"]["K=40"]["wrap_retention_pct"], 10.0)
+        self.assertGreater(r129["129B_pure_textband_only_loqo_5scribe"]["quire_perm_p_3000x"], 0.10)
+
+        r130 = json.loads((ROOT / "results/exp130_full_page_deep_transformer_horizon.json").read_text(encoding="utf-8"))
+        self.assertLess(r130["models"]["ctx_64"]["blind_even_intact_bpc"], 2.05)
+
+        r131 = json.loads((ROOT / "results/exp131_currier_ab_twin_causal_steering.json").read_text(encoding="utf-8"))
+        self.assertGreater(r131["131_word_level_currier_ab_twin_steering"]["alpha_0_base"]["twin_minus_nontwin"], 0.50)
+
+        r132 = json.loads((ROOT / "results/exp132_unsupervised_dinov2_botanical_twins.json").read_text(encoding="utf-8"))
+        self.assertGreater(r132["132_unsupervised_dinov2_botanical_twins"]["foliage_texterased_gray"]["perm_p_5000x"], 0.05)
+
+        r133 = json.loads((ROOT / "results/exp133_residual_semantic_space_and_cka_geometry.json").read_text(encoding="utf-8"))
+        self.assertGreater(r133["133A_position_dialect_controlled_residual_semantic_persistence"]["odd_to_even_residual_spearman_r"], 0.25)
+
+        r134 = json.loads((ROOT / "results/exp134_constrained_em_decipherment_and_prereg_semantic.json").read_text(encoding="utf-8"))
+        self.assertTrue(r134["134A_constrained_em_decipherment_attempt"]["PosCtrl_Encrypted_Macer_k30"]["verdict"].startswith("PASS"))
+        self.assertGreater(r134["134A_constrained_em_decipherment_attempt"]["Real_MS408_BlindEven_vs_Macer_k30"]["relational_perm_p"], 0.05)
+
+        self.assertTrue((ROOT / "docs/index.html").is_file())
+        self.assertTrue((ROOT / "paper/main.tex").is_file())
+        self.assertTrue((ROOT / "paper/numbers.tex").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
         cr_path = ROOT / "src/verify_core_claims_cleanroom.py"

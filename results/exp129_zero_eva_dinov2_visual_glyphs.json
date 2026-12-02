@@ -1,0 +1,48 @@
+{
+  "gpu_device": "Tesla T4",
+  "129A_zero_eva_dinov2_visual_glyphs": {
+    "n_visual_glyphs_embedded": 2627,
+    "n_dense_prose_folios_segmented": 45,
+    "quantization": {
+      "K=25": {
+        "n_visual_glyphs": 2627,
+        "n_within_line_word_pairs": 1520,
+        "n_line_wrap_pairs": 154,
+        "visual_glyph_H2_bits": 2.6664,
+        "within_line_ending_onset_excess_mi_bits": 0.87096,
+        "within_line_perm_p": 0.00249,
+        "line_wrap_ending_onset_excess_mi_bits": 0.04246,
+        "line_wrap_perm_p": 0.24439,
+        "wrap_retention_pct": 4.88
+      },
+      "K=40": {
+        "n_visual_glyphs": 2627,
+        "n_within_line_word_pairs": 1520,
+        "n_line_wrap_pairs": 154,
+        "visual_glyph_H2_bits": 2.7224,
+        "within_line_ending_onset_excess_mi_bits": 1.02076,
+        "within_line_perm_p": 0.00249,
+        "line_wrap_ending_onset_excess_mi_bits": 0.02458,
+        "line_wrap_perm_p": 0.30175,
+        "wrap_retention_pct": 2.41
+      },
+      "K=60": {
+        "n_visual_glyphs": 2627,
+        "n_within_line_word_pairs": 1520,
+        "n_line_wrap_pairs": 154,
+        "visual_glyph_H2_bits": 2.8068,
+        "within_line_ending_onset_excess_mi_bits": 0.76187,
+        "within_line_perm_p": 0.00249,
+        "line_wrap_ending_onset_excess_mi_bits": 0.01881,
+        "line_wrap_perm_p": 0.29676,
+        "wrap_retention_pct": 2.47
+      }
+    }
+  },
+  "129B_pure_textband_only_loqo_5scribe": {
+    "n_folios_evaluated": 136,
+    "n_quires": 11,
+    "loqo_5scribe_accuracy_pct": 30.15,
+    "quire_perm_p_3000x": 0.35088
+  }
+}

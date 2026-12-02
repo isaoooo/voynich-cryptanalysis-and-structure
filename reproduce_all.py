@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v6.5.0)
-Executes all 122 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` from scratch
-using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 30 vector SVGs in `figures/`.
+Master Reproducibility Runner (v6.6.0)
+Executes all 134 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` from scratch
+using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 32 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
     python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~25–34 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~4–8 min): runs core + fast exp42–exp122, FDR/SHA-256 audit & 30 figures from scratch while reusing cached multi-codex sweeps
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~4–8 min): runs core + fast exp42–exp134, FDR/SHA-256 audit & 32 figures from scratch while reusing cached multi-codex sweeps
 """
 import argparse
 import json
@@ -144,6 +144,12 @@ from exp125_global_first_occurrence_oov import run_exp125
 from exp126_lexical_cache_spatial_decay import run_exp126
 from exp127_counterfactual_mutation_and_masking import run_exp127
 from exp128_crib_stress_and_top10_forecast import run_exp128
+from exp129_zero_eva_dinov2_visual_glyphs import run_exp129
+from exp130_full_page_deep_transformer_horizon import run_exp130
+from exp131_currier_ab_twin_causal_steering import run_exp131
+from exp132_unsupervised_dinov2_botanical_twins import run_exp132
+from exp133_residual_semantic_space_and_cka_geometry import run_exp133
+from exp134_constrained_em_decipherment_and_prereg_semantic import run_exp134
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -151,7 +157,7 @@ from generate_figures import generate_figures
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.5.0 — 128 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.6.0 — 134 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -160,7 +166,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode: execute core structural + exp42–exp128 + FDR audit + 31 figures from scratch while reusing cached multi-codex MC sweeps.",
+        help="Fast CI mode: execute core structural + exp42–exp134 + FDR audit + 32 figures from scratch while reusing cached multi-codex MC sweeps.",
     )
     args = parser.parse_args()
 
@@ -169,7 +175,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 128-EXPERIMENT REPRODUCIBILITY SUITE (v6.5.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 134-EXPERIMENT REPRODUCIBILITY SUITE (v6.6.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -297,6 +303,12 @@ def main():
     r126 = run_exp126()
     r127 = run_exp127()
     r128 = run_exp128()
+    r129 = run_exp129()
+    r130 = run_exp130()
+    r131 = run_exp131()
+    r132 = run_exp132()
+    r133 = run_exp133()
+    r134 = run_exp134()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -311,7 +323,7 @@ def main():
     sync_benchmark()
 
     manifest = {
-        "version": "6.5.0",
+        "version": "6.6.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -518,6 +530,12 @@ def main():
             "exp126_cache_half_life_lines": r126["126A_within_folio_line_lag_decay"]["exponential_half_life_lines"],
             "exp127_coda_gt_core_slot_wilcoxon_p": r127["127A_counterfactual_oov_mutation"]["wilcoxon_p_coda_gt_core_on_slot"],
             "exp128_top10_blind_slot_r": r128["128B_preregistered_top10_stem_blind_forecast"]["slot_spearman_r"],
+            "exp129_zero_eva_k40_wrap_retention_pct": r129["129A_zero_eva_dinov2_visual_glyphs"]["quantization"]["K=40"]["wrap_retention_pct"],
+            "exp130_ctx1024_intact_bpc": r130["models"]["ctx_1024"]["blind_even_intact_bpc"],
+            "exp131_currier_b_specific_twin_lift": r131["131_word_level_currier_ab_twin_steering"]["alpha_pos2_currierB"]["specific_twin_lift"],
+            "exp132_dinov2_canopy_twins_perm_p": r132["132_unsupervised_dinov2_botanical_twins"]["canopy"]["perm_p_5000x"],
+            "exp133_residual_semantic_r": r133["133A_position_dialect_controlled_residual_semantic_persistence"]["odd_to_even_residual_spearman_r"],
+            "exp134_ms408_blind_em_rel_z": r134["134A_constrained_em_decipherment_attempt"]["Real_MS408_BlindEven_vs_Macer_k30"]["relational_z"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

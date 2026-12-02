@@ -153,6 +153,10 @@ def run_fdr_and_integrity_audit() -> dict:
     r125 = load("exp125_global_first_occurrence_oov.json")
     r126 = load("exp126_lexical_cache_spatial_decay.json")
     r127 = load("exp127_counterfactual_mutation_and_masking.json")
+    r129 = load("exp129_zero_eva_dinov2_visual_glyphs.json")
+    r132 = load("exp132_unsupervised_dinov2_botanical_twins.json")
+    r133 = load("exp133_residual_semantic_space_and_cka_geometry.json")
+    r134 = load("exp134_constrained_em_decipherment_and_prereg_semantic.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -381,6 +385,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp125_global_first_occ_raw_oov_perm", "positive_claim", float(r125["strict_global_first_occurrence_raw_oov"]["perm_p_3000x"])),
         ("exp126A_lexical_cache_line_lag_decay_spearman", "positive_claim", float(r126["126A_within_folio_line_lag_decay"]["decay_spearman_p"])),
         ("exp127A_counterfactual_coda_gt_core_slot_wilcoxon", "positive_claim", float(r127["127A_counterfactual_oov_mutation"]["wilcoxon_p_coda_gt_core_on_slot"])),
+        ("exp129A_zero_eva_k40_inline_domino_perm", "positive_claim", float(r129["129A_zero_eva_dinov2_visual_glyphs"]["quantization"]["K=40"]["within_line_perm_p"])),
+        ("exp129A_zero_eva_k40_line_wrap_reset_null", "null_result", float(r129["129A_zero_eva_dinov2_visual_glyphs"]["quantization"]["K=40"]["line_wrap_perm_p"])),
+        ("exp129B_pure_textband_only_loqo_5scribe_null", "null_result", float(r129["129B_pure_textband_only_loqo_5scribe"]["quire_perm_p_3000x"])),
+        ("exp132_dinov2_canopy_unsupervised_twins_perm", "positive_claim", float(r132["132_unsupervised_dinov2_botanical_twins"]["canopy"]["perm_p_5000x"])),
+        ("exp132_dinov2_foliage_texterased_gray_twins_null", "null_result", float(r132["132_unsupervised_dinov2_botanical_twins"]["foliage_texterased_gray"]["perm_p_5000x"])),
+        ("exp133A_residual_same_slot_currierB_semantic_spearman", "positive_claim", float(r133["133A_position_dialect_controlled_residual_semantic_persistence"]["odd_to_even_residual_p"])),
+        ("exp134A_ms408_blind_em_decipherment_rel_null", "null_result", float(r134["134A_constrained_em_decipherment_attempt"]["Real_MS408_BlindEven_vs_Macer_k30"]["relational_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,5 +1,5 @@
 {
-  "version": "6.5.0",
+  "version": "6.6.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -177,7 +177,7 @@
     "exp98_surviving_M1000_bonferroni": 6,
     "exp99_human_card_label_vs_p0_auroc": 0.8994,
     "exp100_replicated_stem_count": 134,
-    "audit_positive_claims_surviving_bh_fdr_005": 146,
+    "audit_positive_claims_surviving_bh_fdr_005": 148,
     "exp101_blind_even_ary_eos_fisher_p": 0.008723038159013341,
     "exp102_axis2_domain_orth_oov_r": 0.1932,
     "exp103_rosette_9disc_mantel_r": -0.013,
@@ -206,6 +206,12 @@
     "exp125_global_first_occ_peeled_oov_r": 0.3967,
     "exp126_cache_half_life_lines": 13.19,
     "exp127_coda_gt_core_slot_wilcoxon_p": 3.773763217844037e-19,
-    "exp128_top10_blind_slot_r": 0.697
+    "exp128_top10_blind_slot_r": 0.697,
+    "exp129_zero_eva_k40_wrap_retention_pct": 2.41,
+    "exp130_ctx1024_intact_bpc": 2.19077,
+    "exp131_currier_b_specific_twin_lift": -0.08096,
+    "exp132_dinov2_canopy_twins_perm_p": 0.0014,
+    "exp133_residual_semantic_r": 0.5735,
+    "exp134_ms408_blind_em_rel_z": 0.56
   }
 }

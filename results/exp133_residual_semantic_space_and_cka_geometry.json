@@ -1,0 +1,52 @@
+{
+  "133A_position_dialect_controlled_residual_semantic_persistence": {
+    "n_shared_currierB_stems": 98,
+    "n_same_slot_pairs_dpos_le_005": 1131,
+    "odd_to_even_residual_spearman_r": 0.5735,
+    "odd_to_even_residual_p": 6.892292507171686e-100
+  },
+  "133B_multicorpus_transformer_geometry": {
+    "MS408_Voynich": {
+      "effective_rank": 13.35,
+      "top10_var_share": 0.8893,
+      "spectral_cosine_vs_ms408": 1.0,
+      "linear_cka_vs_ms408": 1.0
+    },
+    "Macer_Floridus_11c_Latin": {
+      "effective_rank": 24.84,
+      "top10_var_share": 0.7061,
+      "spectral_cosine_vs_ms408": 0.9646,
+      "linear_cka_vs_ms408": 0.0098
+    },
+    "Apicius_DeReCoquinaria_Latin": {
+      "effective_rank": 30.98,
+      "top10_var_share": 0.6331,
+      "spectral_cosine_vs_ms408": 0.9569,
+      "linear_cka_vs_ms408": 0.0083
+    },
+    "Pliny_NaturalisHistoria_Latin": {
+      "effective_rank": 21.79,
+      "top10_var_share": 0.7471,
+      "spectral_cosine_vs_ms408": 0.969,
+      "linear_cka_vs_ms408": 0.0077
+    },
+    "Old_Italian_Prose": {
+      "effective_rank": 14.17,
+      "top10_var_share": 0.8346,
+      "spectral_cosine_vs_ms408": 0.9461,
+      "linear_cka_vs_ms408": 0.0046
+    },
+    "Synthetic_15c_Tabular_Probe": {
+      "effective_rank": 20.79,
+      "top10_var_share": 0.7819,
+      "spectral_cosine_vs_ms408": 0.9796,
+      "linear_cka_vs_ms408": 0.0073
+    },
+    "Constructed_Asemic_Book": {
+      "effective_rank": 10.29,
+      "top10_var_share": 0.9236,
+      "spectral_cosine_vs_ms408": 0.9525,
+      "linear_cka_vs_ms408": 0.0043
+    }
+  }
+}

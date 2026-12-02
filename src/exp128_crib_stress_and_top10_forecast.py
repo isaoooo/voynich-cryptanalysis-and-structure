@@ -95,11 +95,14 @@ def run_exp128() -> dict:
 
     op, oe, oh = _stem_cues(odd_p)
     ep, ee, eh = _stem_cues(even_p)
-    # Pre-register top-10 stems with >= 25 occ in Odd and >= 10 in Even (chosen strictly by Odd count + diversity)
-    cand10 = sorted([s for s in op if len(op[s]) >= 25 and len(ep[s]) >= 10 and len(oh[s]) >= 10 and len(eh[s]) >= 5], key=lambda s: (-len(op[s]), s))[:10]
-    p_pos_o, p_pos_e = [float(np.mean(op[s])) for s in cand10], [float(np.mean(ep[s])) for s in cand10]
-    p_eos_o, p_eos_e = [float(np.mean(oe[s])) for s in cand10], [float(np.mean(ee[s])) for s in cand10]
-    p_hrb_o, p_hrb_e = [float(np.mean(oh[s])) for s in cand10], [float(np.mean(eh[s])) for s in cand10]
+    # Pre-register top-10 stems STRICTLY from Odd Quires only (zero Even-Quire selection filter!)
+    cand10 = sorted([s for s in op if len(op[s]) >= 40], key=lambda s: (-len(op[s]), s))[:10]
+    p_pos_o = [float(np.mean(op[s])) for s in cand10]
+    p_pos_e = [float(np.mean(ep[s])) if ep[s] else 0.5 for s in cand10]
+    p_eos_o = [float(np.mean(oe[s])) for s in cand10]
+    p_eos_e = [float(np.mean(ee[s])) if ee[s] else 0.0 for s in cand10]
+    p_hrb_o = [float(np.mean(oh[s])) for s in cand10]
+    p_hrb_e = [float(np.mean(eh[s])) if eh[s] else 0.0 for s in cand10]
 
     r_pos10 = float(spearmanr(p_pos_o, p_pos_e)[0])
     r_eos10 = float(spearmanr(p_eos_o, p_eos_e)[0])

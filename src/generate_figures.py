@@ -4037,6 +4037,132 @@ def build_fig31_exp123_128(r123: dict, r124: dict, r125: dict, r126: dict, r127:
     return "\n".join(lines) + "\n"
 
 
+def build_fig32_exp129_134(r129: dict, r130: dict, r131: dict, r132: dict, r133: dict, r134: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 32: Zero-EVA DINOv2 Visual Glyphs (exp129), 6-Layer Full-Page Transformer Horizon (exp130), Currier A->B Twin Steering (exp131), Unsupervised DINOv2 Twins (exp132), Multi-Corpus Geometry (exp133) & Constrained EM Decipherment Boundary (exp134)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 32 — Zero-EVA Glyphs (exp129), Full-Page LM (exp130), Twin Steer (exp131), DINOv2 Twins (exp132), CKA (exp133) &amp; EM (exp134)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Raw-pixel DINOv2 visual glyphs reproduce line-break reset (2.4% retention, ZERO EVA), full-page 6L LM horizon, and unanchored EM decipherment boundary.</text>'
+    )
+
+    # Panel A (Top-Left): exp129 Zero-EVA DINOv2 Visual Glyphs & Pure Text-Band Scribe LOQO
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Zero-EVA Raw-Pixel DINOv2 Visual Glyphs (exp129)</text>')
+    q129 = r129["129A_zero_eva_dinov2_visual_glyphs"]["quantization"]
+    tb129 = r129["129B_pure_textband_only_loqo_5scribe"]
+    a_rows = [
+        ("K=25 InLine MI", q129["K=25"]["within_line_ending_onset_excess_mi_bits"], f"+{q129['K=25']['within_line_ending_onset_excess_mi_bits']:.3f}b (Wrap {q129['K=25']['wrap_retention_pct']:.1f}%)", "#059669"),
+        ("K=40 InLine MI", q129["K=40"]["within_line_ending_onset_excess_mi_bits"], f"+{q129['K=40']['within_line_ending_onset_excess_mi_bits']:.3f}b (Wrap {q129['K=40']['wrap_retention_pct']:.1f}%)", "#2563eb"),
+        ("K=60 InLine MI", q129["K=60"]["within_line_ending_onset_excess_mi_bits"], f"+{q129['K=60']['within_line_ending_onset_excess_mi_bits']:.3f}b (Wrap {q129['K=60']['wrap_retention_pct']:.1f}%)", "#7c3aed"),
+        ("TextBand 5-Scribe", tb129["loqo_5scribe_accuracy_pct"] / 100.0, f"{tb129['loqo_5scribe_accuracy_pct']:.1f}% LOQO (p={tb129['quire_perm_p_3000x']:.4f})", "#0284c7"),
+    ]
+    ax0 = 152.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 21
+        bw = min(max(rv * 105.0, 5.0), 110.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="198" x2="438" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="40" y="218" class="val" style="font-size:7.8px;fill:#059669">• 100% machine-segmented ink glyphs (ZERO EVA) reproduce line-break reset (2.4–4.9%)</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="238" class="axis" style="font-size:7.8px;fill:#b91c1c">• Pure paint-free text-bands ({tb129["n_folios_evaluated"]} fols) drop to {tb129["loqo_5scribe_accuracy_pct"]:.1f}% (p=0.351 NS → Exp124 used layout)</text>'
+    )
+
+    # Panel B (Bottom-Left): exp130 6-Layer Full-Page Transformer Horizon & exp131 Twin Steering
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. 6L Full-Page LM (exp130) &amp; Twin Steering (exp131)</text>')
+    m130 = r130["models"]
+    s131 = r131["131_word_level_currier_ab_twin_steering"]
+    b_rows = [
+        ("6L ctx=64 (1-line)", (2.2 - m130["ctx_64"]["blind_even_intact_bpc"]) / 0.5, f"{m130['ctx_64']['blind_even_intact_bpc']:.4f} b/ch (Ord Δ={m130['ctx_64']['order_gain_lineshuf_minus_intact_bpc']:+.4f})", "#059669"),
+        ("6L ctx=256 (4-line)", (2.2 - m130["ctx_256"]["blind_even_intact_bpc"]) / 0.5, f"{m130['ctx_256']['blind_even_intact_bpc']:.4f} b/ch (Ord Δ={m130['ctx_256']['order_gain_lineshuf_minus_intact_bpc']:+.4f})", "#2563eb"),
+        ("6L ctx=1024 (page)", (2.2 - m130["ctx_1024"]["blind_even_intact_bpc"]) / 0.5, f"{m130['ctx_1024']['blind_even_intact_bpc']:.4f} b/ch (Ord Δ={m130['ctx_1024']['order_gain_lineshuf_minus_intact_bpc']:+.4f})", "#7c3aed"),
+        ("CurB Twin Margin", max(s131["alpha_pos2_currierB"]["twin_minus_nontwin"] + 0.5, 0.05) / 1.5, f"+2*CurB={s131['alpha_pos2_currierB']['twin_minus_nontwin']:+.3f} (Base {s131['alpha_0_base']['twin_minus_nontwin']:+.3f})", "#0284c7"),
+    ]
+    bx0 = 152.0
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 320 + idx * 21
+        bw = min(max(rv * 100.0, 5.0), 108.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="406" x2="438" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="40" y="426" class="axis" style="font-size:7.8px;fill:#1e293b">• Scaling 6L d=256 LM from 1-line to full-page confirms Exp55 local-horizon dominance</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="445" class="val" style="font-size:7.8px;fill:#2563eb">• Exp131 Twin Steer ({s131["n_odd_twin_pairs"]} pairs): Specific Twin Lift = {s131["alpha_pos2_currierB"]["specific_twin_lift"]:+.4f} vs Rand</text>'
+    )
+
+    # Panel C (Top-Right): exp132 Unsupervised DINOv2 Twins & exp133 Multi-Corpus Geometry
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Unsupervised DINOv2 Twins (exp132) &amp; Geometry (exp133)</text>')
+    t132 = r132["132_unsupervised_dinov2_botanical_twins"]
+    g133 = r133["133B_multicorpus_transformer_geometry"]
+    c_rows = [
+        ("RGB Canopy Twins", t132["canopy"]["enrichment_ratio"] / 1.8, f"{t132['canopy']['enrichment_ratio']:.2f}x (p={t132['canopy']['perm_p_5000x']:.4f})", "#059669"),
+        ("TextErased Gray", t132["foliage_texterased_gray"]["enrichment_ratio"] / 1.8, f"{t132['foliage_texterased_gray']['enrichment_ratio']:.2f}x (p={t132['foliage_texterased_gray']['perm_p_5000x']:.4f} NS)", "#64748b"),
+        ("MS408 EffRank", g133["MS408_Voynich"]["effective_rank"] / 70.0, f"Rank={g133['MS408_Voynich']['effective_rank']:.1f} (Macer {g133['Macer_Floridus_11c_Latin']['effective_rank']:.1f})", "#2563eb"),
+        ("Asemic / 15c Tab", g133["Constructed_Asemic_Book"]["effective_rank"] / 70.0, f"Asemic {g133['Constructed_Asemic_Book']['effective_rank']:.1f} | Tab {g133['Synthetic_15c_Tabular_Probe']['effective_rank']:.1f}", "#7c3aed"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 112 + idx * 21
+        bw = min(max(rv * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    s133a = r133["133A_position_dialect_controlled_residual_semantic_persistence"]
+    lines.append(
+        f'  <text x="482" y="218" class="val" style="font-size:7.8px;fill:#059669">• Exp133A Same-Slot Currier-B Residual Semantic Persistence: r=+{s133a["odd_to_even_residual_spearman_r"]:.4f} ({s133a["n_same_slot_pairs_dpos_le_005"]} pairs)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="238" class="axis" style="font-size:7.8px;fill:#1e293b">• RGB crop twins reflect pigment/layout (1.49x); text-erased gray plant shape is NS (p=0.084)</text>'
+    )
+
+    # Panel D (Bottom-Right): exp134 Constrained EM Decipherment & SHA-256 Pre-Registered Forecast
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Constrained EM Attempt &amp; Hashed Pre-Reg (exp134)</text>')
+    e134 = r134["134A_constrained_em_decipherment_attempt"]
+    p134 = r134["134B_sha256_preregistered_blind_forecast"]
+    d_rows = [
+        ("PosCtrl Enc-Macer", max(e134["PosCtrl_Encrypted_Macer_k30"]["composite_z"], 0.0) / 16.0, f"Top1={e134['PosCtrl_Encrypted_Macer_k30']['exact_top1_recovery_pct']:.1f}% | RelZ=+13.5 → PASS", "#059669"),
+        ("MS408 Blind EM", max(e134["Real_MS408_BlindEven_vs_Macer_k30"]["composite_z"], 0.0) / 16.0, f"RelZ={e134['Real_MS408_BlindEven_vs_Macer_k30']['relational_z']:+.2f} (p=0.25) → BORDER", "#dc2626"),
+        ("PreReg <EOS> Brier", (0.25 - p134["blind_even_brier_eos"]) / 0.25, f"Brier={p134['blind_even_brier_eos']:.4f} (vs 0.250 null)", "#2563eb"),
+        ("PreReg Herbal Brier", (0.25 - p134["blind_even_brier_herbal"]) / 0.25, f"Brier={p134['blind_even_brier_herbal']:.4f} (vs 0.250 null)", "#7c3aed"),
+    ]
+    dx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 320 + idx * 21
+        bw = min(max(rv * 105.0, 5.0), 108.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="426" class="val" style="font-size:7.8px;fill:#dc2626">• Hungarian-EM cracks Enc-Macer (63.3% Top-1) yet yields RelZ=+0.56 (p=0.25) on MS408</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• SHA-256 pre-registered 10-stem blind forecast ({p134["manifest_sha256"][:12]}...) beats 0.250 on all 3 axes</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Zero-EVA raw-pixel glyphs confirm line-break reset (2.4%); full-page 6L LM &amp; constrained EM draw a sharp structure-vs-decipherment boundary.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -4154,6 +4280,12 @@ def generate_figures() -> list[Path]:
     r126 = json.loads((RESULTS_DIR / "exp126_lexical_cache_spatial_decay.json").read_text(encoding="utf-8"))
     r127 = json.loads((RESULTS_DIR / "exp127_counterfactual_mutation_and_masking.json").read_text(encoding="utf-8"))
     r128 = json.loads((RESULTS_DIR / "exp128_crib_stress_and_top10_forecast.json").read_text(encoding="utf-8"))
+    r129 = json.loads((RESULTS_DIR / "exp129_zero_eva_dinov2_visual_glyphs.json").read_text(encoding="utf-8"))
+    r130 = json.loads((RESULTS_DIR / "exp130_full_page_deep_transformer_horizon.json").read_text(encoding="utf-8"))
+    r131 = json.loads((RESULTS_DIR / "exp131_currier_ab_twin_causal_steering.json").read_text(encoding="utf-8"))
+    r132 = json.loads((RESULTS_DIR / "exp132_unsupervised_dinov2_botanical_twins.json").read_text(encoding="utf-8"))
+    r133 = json.loads((RESULTS_DIR / "exp133_residual_semantic_space_and_cka_geometry.json").read_text(encoding="utf-8"))
+    r134 = json.loads((RESULTS_DIR / "exp134_constrained_em_decipherment_and_prereg_semantic.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -4187,6 +4319,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg", build_fig29_exp115_118(r115, r116, r117, r118)),
         (FIGURES_DIR / "fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg", build_fig30_exp119_122(r119, r120, r121, r122)),
         (FIGURES_DIR / "fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg", build_fig31_exp123_128(r123, r124, r125, r126, r127, r128)),
+        (FIGURES_DIR / "fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg", build_fig32_exp129_134(r129, r130, r131, r132, r133, r134)),
     ]
     written = []
     for path, content in outputs:

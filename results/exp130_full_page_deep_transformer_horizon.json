@@ -1,0 +1,28 @@
+{
+  "gpu_device": "Tesla T4",
+  "models": {
+    "ctx_64": {
+      "n_params": 4777002,
+      "blind_even_intact_bpc": 1.91775,
+      "blind_even_lineshuf_bpc": 1.92566,
+      "order_gain_lineshuf_minus_intact_bpc": 0.0079
+    },
+    "ctx_256": {
+      "n_params": 4826154,
+      "blind_even_intact_bpc": 1.95815,
+      "blind_even_lineshuf_bpc": 1.96936,
+      "order_gain_lineshuf_minus_intact_bpc": 0.01122
+    },
+    "ctx_1024": {
+      "n_params": 5022762,
+      "blind_even_intact_bpc": 2.19077,
+      "blind_even_lineshuf_bpc": 2.19783,
+      "order_gain_lineshuf_minus_intact_bpc": 0.00706
+    }
+  },
+  "context_expansion_gains_bpc": {
+    "ctx64_to_ctx256_gain_bpc": -0.0404,
+    "ctx256_to_ctx1024_gain_bpc": -0.23262,
+    "ctx64_to_ctx1024_total_gain_bpc": -0.27302
+  }
+}

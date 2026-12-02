@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 32: Zero-EVA DINOv2 Visual Glyphs (exp129), 6-Layer Full-Page Transformer Horizon (exp130), Currier A-&gt;B Twin Steering (exp131), Unsupervised DINOv2 Twins (exp132), Multi-Corpus Geometry (exp133) &amp; Constrained EM Decipherment Boundary (exp134)">
+  <title>Figure 32: Zero-EVA DINOv2 Visual Glyphs (exp129), 6-Layer Full-Page Transformer Horizon (exp130), Currier A-&gt;B Twin Steering (exp131), Unsupervised DINOv2 Twins (exp132), Multi-Corpus Geometry (exp133) &amp; Constrained EM Decipherment Boundary (exp134)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 32 — Zero-EVA Glyphs (exp129), Full-Page LM (exp130), Twin Steer (exp131), DINOv2 Twins (exp132), CKA (exp133) &amp; EM (exp134)</text>
+  <text x="28" y="53" class="note">Raw-pixel DINOv2 visual glyphs reproduce line-break reset (2.4% retention, ZERO EVA), full-page 6L LM horizon, and unanchored EM decipherment boundary.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Zero-EVA Raw-Pixel DINOv2 Visual Glyphs (exp129)</text>
+  <text x="144.0" y="116" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">K=25 InLine MI</text>
+  <rect x="152.0" y="107" width="91.5" height="9" rx="2" fill="#059669"/>
+  <text x="248.5" y="116" class="val" style="font-size:7.3px">+0.871b (Wrap 4.9%)</text>
+  <text x="144.0" y="137" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">K=40 InLine MI</text>
+  <rect x="152.0" y="128" width="107.2" height="9" rx="2" fill="#2563eb"/>
+  <text x="264.2" y="137" class="val" style="font-size:7.3px">+1.021b (Wrap 2.4%)</text>
+  <text x="144.0" y="158" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">K=60 InLine MI</text>
+  <rect x="152.0" y="149" width="80.0" height="9" rx="2" fill="#7c3aed"/>
+  <text x="237.0" y="158" class="val" style="font-size:7.3px">+0.762b (Wrap 2.5%)</text>
+  <text x="144.0" y="179" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">TextBand 5-Scribe</text>
+  <rect x="152.0" y="170" width="31.7" height="9" rx="2" fill="#0284c7"/>
+  <text x="188.7" y="179" class="val" style="font-size:7.3px">30.1% LOQO (p=0.3509)</text>
+  <line x1="38" y1="198" x2="438" y2="198" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="218" class="val" style="font-size:7.8px;fill:#059669">• 100% machine-segmented ink glyphs (ZERO EVA) reproduce line-break reset (2.4–4.9%)</text>
+  <text x="40" y="238" class="axis" style="font-size:7.8px;fill:#b91c1c">• Pure paint-free text-bands (136 fols) drop to 30.1% (p=0.351 NS → Exp124 used layout)</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. 6L Full-Page LM (exp130) &amp; Twin Steering (exp131)</text>
+  <text x="144.0" y="324" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">6L ctx=64 (1-line)</text>
+  <rect x="152.0" y="315" width="56.5" height="9" rx="2" fill="#059669"/>
+  <text x="213.5" y="324" class="val" style="font-size:7.3px">1.9178 b/ch (Ord Δ=+0.0079)</text>
+  <text x="144.0" y="345" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">6L ctx=256 (4-line)</text>
+  <rect x="152.0" y="336" width="48.4" height="9" rx="2" fill="#2563eb"/>
+  <text x="205.4" y="345" class="val" style="font-size:7.3px">1.9582 b/ch (Ord Δ=+0.0112)</text>
+  <text x="144.0" y="366" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">6L ctx=1024 (page)</text>
+  <rect x="152.0" y="357" width="5.0" height="9" rx="2" fill="#7c3aed"/>
+  <text x="162.0" y="366" class="val" style="font-size:7.3px">2.1908 b/ch (Ord Δ=+0.0071)</text>
+  <text x="144.0" y="387" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">CurB Twin Margin</text>
+  <rect x="152.0" y="378" width="87.3" height="9" rx="2" fill="#0284c7"/>
+  <text x="244.3" y="387" class="val" style="font-size:7.3px">+2*CurB=+0.809 (Base +0.890)</text>
+  <line x1="38" y1="406" x2="438" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="426" class="axis" style="font-size:7.8px;fill:#1e293b">• Scaling 6L d=256 LM from 1-line to full-page confirms Exp55 local-horizon dominance</text>
+  <text x="40" y="445" class="val" style="font-size:7.8px;fill:#2563eb">• Exp131 Twin Steer (13 pairs): Specific Twin Lift = -0.0810 vs Rand</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Unsupervised DINOv2 Twins (exp132) &amp; Geometry (exp133)</text>
+  <text x="586.0" y="116" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">RGB Canopy Twins</text>
+  <rect x="594.0" y="107" width="95.3" height="9" rx="2" fill="#059669"/>
+  <text x="694.3" y="116" class="val" style="font-size:7.3px">1.49x (p=0.0014)</text>
+  <text x="586.0" y="137" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">TextErased Gray</text>
+  <rect x="594.0" y="128" width="76.4" height="9" rx="2" fill="#64748b"/>
+  <text x="675.4" y="137" class="val" style="font-size:7.3px">1.20x (p=0.0842 NS)</text>
+  <text x="586.0" y="158" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">MS408 EffRank</text>
+  <rect x="594.0" y="149" width="21.9" height="9" rx="2" fill="#2563eb"/>
+  <text x="620.9" y="158" class="val" style="font-size:7.3px">Rank=13.3 (Macer 24.8)</text>
+  <text x="586.0" y="179" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Asemic / 15c Tab</text>
+  <rect x="594.0" y="170" width="16.9" height="9" rx="2" fill="#7c3aed"/>
+  <text x="615.9" y="179" class="val" style="font-size:7.3px">Asemic 10.3 | Tab 20.8</text>
+  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="218" class="val" style="font-size:7.8px;fill:#059669">• Exp133A Same-Slot Currier-B Residual Semantic Persistence: r=+0.5735 (1131 pairs)</text>
+  <text x="482" y="238" class="axis" style="font-size:7.8px;fill:#1e293b">• RGB crop twins reflect pigment/layout (1.49x); text-erased gray plant shape is NS (p=0.084)</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Constrained EM Attempt &amp; Hashed Pre-Reg (exp134)</text>
+  <text x="586.0" y="324" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">PosCtrl Enc-Macer</text>
+  <rect x="594.0" y="315" width="93.1" height="9" rx="2" fill="#059669"/>
+  <text x="692.1" y="324" class="val" style="font-size:7.3px">Top1=63.3% | RelZ=+13.5 → PASS</text>
+  <text x="586.0" y="345" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">MS408 Blind EM</text>
+  <rect x="594.0" y="336" width="22.8" height="9" rx="2" fill="#dc2626"/>
+  <text x="621.8" y="345" class="val" style="font-size:7.3px">RelZ=+0.56 (p=0.25) → BORDER</text>
+  <text x="586.0" y="366" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">PreReg &lt;EOS&gt; Brier</text>
+  <rect x="594.0" y="357" width="71.1" height="9" rx="2" fill="#2563eb"/>
+  <text x="670.1" y="366" class="val" style="font-size:7.3px">Brier=0.0807 (vs 0.250 null)</text>
+  <text x="586.0" y="387" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">PreReg Herbal Brier</text>
+  <rect x="594.0" y="378" width="32.1" height="9" rx="2" fill="#7c3aed"/>
+  <text x="631.1" y="387" class="val" style="font-size:7.3px">Brier=0.1736 (vs 0.250 null)</text>
+  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="426" class="val" style="font-size:7.8px;fill:#dc2626">• Hungarian-EM cracks Enc-Macer (63.3% Top-1) yet yields RelZ=+0.56 (p=0.25) on MS408</text>
+  <text x="482" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• SHA-256 pre-registered 10-stem blind forecast (196c63e246b4...) beats 0.250 on all 3 axes</text>
+  <text x="28" y="502" class="note">Takeaway: Zero-EVA raw-pixel glyphs confirm line-break reset (2.4%); full-page 6L LM &amp; constrained EM draw a sharp structure-vs-decipherment boundary.</text>
+</svg>
