@@ -255,7 +255,7 @@ def main():
     r72 = _cached("exp72_hmm_mdl_and_stability.json") if args.ci_fast else run_exp72()
     r73 = _cached("exp73_zeroshot_oov_slot_prediction.json") if args.ci_fast else run_exp73()
     r74 = run_exp74()
-    r75 = run_exp75()
+    r75 = _cached("exp75_stem_taxonomy_and_lexicon.json") if args.ci_fast else run_exp75()
     r76 = _cached("exp76_medieval_and_identifiability_ceiling.json") if args.ci_fast else run_exp76()
     r77 = run_exp77()
     r78 = _cached("exp78_segmentation_marginalization.json") if args.ci_fast else run_exp78()
