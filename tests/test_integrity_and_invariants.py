@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 123):
+        for i in range(1, 129):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -248,6 +248,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg",
             "figures/fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg",
             "figures/fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg",
+            "figures/fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -284,6 +285,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg",
                         "figures/fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg",
                         "figures/fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg",
+                        "figures/fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -831,11 +833,34 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r120["120C_cache_masked_oov_ridge"]["oov_ridge_spearman_r"], 0.45)
 
         r121 = json.loads((ROOT / "results/exp121_subclause_syntactic_archetypes.json").read_text(encoding="utf-8"))
-        self.assertLess(r121["121B_line_interior_clause_final_terminators"]["fisher_p_interior_clause_final_m"], 1e-5)
+        self.assertGreater(r121["121B_line_interior_clause_final_terminators"]["non_circular_post_m_reset_mw_p"], 0.10)
 
         r122 = json.loads((ROOT / "results/exp122_published_glossary_screening.json").read_text(encoding="utf-8"))
         self.assertTrue(r122["screened_glossary_proposals"]["PositiveControl_25_True_Macer_Cribs"]["verdict"].startswith("PASS"))
         self.assertTrue(r122["screened_glossary_proposals"]["ProposalA_LatinRomance_FunctionAndHerbal_Glosses"]["verdict"].startswith("REJECT"))
+
+        r123 = json.loads((ROOT / "results/exp123_sae_causal_steering_and_ablation.json").read_text(encoding="utf-8"))
+        self.assertGreater(
+            r123["123A_causal_sae_ablation"]["ablate_rel_pos"]["delta_bpc_vs_sae_passthrough"],
+            r123["123A_causal_sae_ablation"]["ablate_random_12_ctrl"]["delta_bpc_vs_sae_passthrough"] * 10.0,
+        )
+
+        r124 = json.loads((ROOT / "results/exp124_dinov2_handwriting_manifold.json").read_text(encoding="utf-8"))
+        self.assertLess(r124["124A_zero_text_loqo_5scribe_classification"]["quire_perm_p_3000x"], 0.01)
+        self.assertLess(r124["124B_handwriting_vs_lexical_mantel"]["all_prose_mantel_p_2000x"], 0.01)
+
+        r125 = json.loads((ROOT / "results/exp125_global_first_occurrence_oov.json").read_text(encoding="utf-8"))
+        self.assertGreater(r125["strict_global_first_occurrence_peeled_oov"]["global_first_occ_spearman_r"], 0.30)
+
+        r126 = json.loads((ROOT / "results/exp126_lexical_cache_spatial_decay.json").read_text(encoding="utf-8"))
+        self.assertLess(r126["126A_within_folio_line_lag_decay"]["decay_spearman_r"], -0.80)
+
+        r127 = json.loads((ROOT / "results/exp127_counterfactual_mutation_and_masking.json").read_text(encoding="utf-8"))
+        self.assertLess(r127["127A_counterfactual_oov_mutation"]["wilcoxon_p_coda_gt_core_on_slot"], 1e-10)
+
+        r128 = json.loads((ROOT / "results/exp128_crib_stress_and_top10_forecast.json").read_text(encoding="utf-8"))
+        self.assertTrue(r128["128A_crib_cli_stress_calibration"]["4_CrossAuthor_Pliny_vs_Macer"]["verdict"].startswith("PASS"))
+        self.assertTrue(r128["128A_crib_cli_stress_calibration"]["3_WordOrder_Reversed_Macer"]["verdict"].startswith("REJECT"))
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
         cr_path = ROOT / "src/verify_core_claims_cleanroom.py"

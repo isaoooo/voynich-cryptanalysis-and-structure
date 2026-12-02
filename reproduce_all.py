@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v6.4.0)
+Master Reproducibility Runner (v6.5.0)
 Executes all 122 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` from scratch
 using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 30 vector SVGs in `figures/`.
 
@@ -138,6 +138,12 @@ from exp119_m3_cache_closure_and_sae_mechanistic import run_exp119
 from exp120_cache_masked_novel_token_generalization import run_exp120
 from exp121_subclause_syntactic_archetypes_vs_medieval_recipes import run_exp121
 from exp122_published_decipherment_proposals_screening import run_exp122
+from exp123_sae_causal_steering_and_ablation import run_exp123
+from exp124_dinov2_handwriting_manifold import run_exp124
+from exp125_global_first_occurrence_oov import run_exp125
+from exp126_lexical_cache_spatial_decay import run_exp126
+from exp127_counterfactual_mutation_and_masking import run_exp127
+from exp128_crib_stress_and_top10_forecast import run_exp128
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -145,7 +151,7 @@ from generate_figures import generate_figures
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.4.0 — 122 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.5.0 — 128 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -154,7 +160,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode: execute core structural + exp42–exp122 + FDR audit + 30 figures from scratch while reusing cached multi-codex MC sweeps.",
+        help="Fast CI mode: execute core structural + exp42–exp128 + FDR audit + 31 figures from scratch while reusing cached multi-codex MC sweeps.",
     )
     args = parser.parse_args()
 
@@ -163,7 +169,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 122-EXPERIMENT REPRODUCIBILITY SUITE (v6.4.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 128-EXPERIMENT REPRODUCIBILITY SUITE (v6.5.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -285,6 +291,12 @@ def main():
     r120 = run_exp120()
     r121 = run_exp121()
     r122 = run_exp122()
+    r123 = run_exp123()
+    r124 = run_exp124()
+    r125 = run_exp125()
+    r126 = run_exp126()
+    r127 = run_exp127()
+    r128 = run_exp128()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -299,7 +311,7 @@ def main():
     sync_benchmark()
 
     manifest = {
-        "version": "6.4.0",
+        "version": "6.5.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -498,8 +510,14 @@ def main():
             "exp118_crib_cli_k20_auroc": r118["calibration_by_crib_count"]["k=20"]["auroc_true_vs_bogus_ms408"],
             "exp119_sae_reconstruction_r2": r119["119B_colab_gpu_sae_mechanistic_audit"]["sae_reconstruction_r2"],
             "exp120_cache_masked_oov_ridge_r": r120["120C_cache_masked_oov_ridge"]["oov_ridge_spearman_r"],
-            "exp121_interior_clause_final_m_p": r121["121B_line_interior_clause_final_terminators"]["fisher_p_interior_clause_final_m"],
+            "exp121_non_circular_post_m_reset_mw_p": r121["121B_line_interior_clause_final_terminators"]["non_circular_post_m_reset_mw_p"],
             "exp122_posctrl_macer_comp_z": r122["screened_glossary_proposals"]["PositiveControl_25_True_Macer_Cribs"]["composite_z"],
+            "exp123_ablate_rel_pos_delta_bpc": r123["123A_causal_sae_ablation"]["ablate_rel_pos"]["delta_bpc_vs_sae_passthrough"],
+            "exp124_dinov2_loqo_5scribe_acc_pct": r124["124A_zero_text_loqo_5scribe_classification"]["loqo_5scribe_accuracy_pct"],
+            "exp125_global_first_occ_peeled_oov_r": r125["strict_global_first_occurrence_peeled_oov"]["global_first_occ_spearman_r"],
+            "exp126_cache_half_life_lines": r126["126A_within_folio_line_lag_decay"]["exponential_half_life_lines"],
+            "exp127_coda_gt_core_slot_wilcoxon_p": r127["127A_counterfactual_oov_mutation"]["wilcoxon_p_coda_gt_core_on_slot"],
+            "exp128_top10_blind_slot_r": r128["128B_preregistered_top10_stem_blind_forecast"]["slot_spearman_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -6,13 +6,12 @@ Applies our calibrated (`AUROC = 1.000` at `k >= 20`, `exp118`) automated glossa
 to real-world published decipherment proposals alongside positive and negative controls:
   1. **Positive Control (True Ground-Truth Cribs)**: `25` true Latin word pairs across split
      halves of 11th-century *Macer Floridus*.
-  2. **Proposal A — Proto-Romance / Medieval Latin Gloss Mapping (Cheshire 2019-style high-freq
-     function & herbal glosses)**: Frequently proposed high-frequency EVA-to-Latin/Romance
-     function-word & herbal glosses (`daiin -> de/in`, `ol -> oleum/et`, `chedy -> calidus/herba`,
-     `qokeedy -> coquitur/aqua`, `shedy -> sed/est`, `aiin -> in/cum`, `ar -> ad`, `or -> per`,
-     `chol -> caulis/radix`, `chor -> cor/flos`, `shol -> sol/folia`, `otal -> talis/aqua`, etc.).
-  3. **Proposal B — Botanical & Proper-Noun Seed Mapping (Bax 2014-style / Herb-Name proposals)**:
-     Evaluating recurring Voynich stems mapped onto Latin herbal/botanical nouns in *Macer*.
+  2. **Proposal A — Representative Latin/Romance Function & Herbal Gloss Test Set**:
+     A representative test set of frequently proposed high-frequency EVA-to-Latin/Romance
+     function-word & herbal glosses (not a verbatim reproduction of any single author's full
+     decipherment system).
+  3. **Proposal B — Representative Botanical Content Noun/Verb Gloss Test Set**:
+     A representative test set mapping recurring Voynich stems onto Latin herbal nouns/verbs in *Macer*.
   4. **Proposal C — Random High-Frequency Voynich-to-Latin Baseline**: `25` randomly paired
      top-frequency MS 408 stems and *Macer* Latin words.
 
@@ -57,7 +56,7 @@ def run_exp122() -> dict:
         ("qokain", "si"), ("qokeey", "vel"), ("chol", "radix"), ("chor", "folia"), ("shol", "flos"),
         ("dar", "dat"), ("dal", "sed"), ("dy", "de"), ("chey", "hoc"), ("shey", "quod"),
         ("otar", "aut"), ("okar", "ut"), ("oty", "non"), ("oky", "pro"), ("cheol", "oleum"),
-        ("shor", "dolor"), ("otar", "valet"), ("qokal", "potus"), ("oteey", "bibitur"), ("okeey", "solet"),
+        ("shor", "dolor"), ("otal", "valet"), ("qokal", "potus"), ("oteey", "bibitur"), ("okeey", "solet"),
     ]
     prop_a = [(a, b) for a, b in prop_a_raw if a in top_ms and b in top_mc]
     res_prop_a = evaluate_crib_glossary(prop_a, ms_fols, macer, n_perm=500, seed=12202)

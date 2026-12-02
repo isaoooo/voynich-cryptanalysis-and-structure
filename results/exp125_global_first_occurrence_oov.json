@@ -1,0 +1,22 @@
+{
+  "strict_global_first_occurrence_peeled_oov": {
+    "n_globally_novel_first_tokens": 2694,
+    "n_even_folios": 83,
+    "global_first_occ_spearman_r": 0.3967,
+    "perm_p_3000x": 0.00033,
+    "folio_clustered_bootstrap_95ci": [
+      0.3523,
+      0.4393
+    ]
+  },
+  "strict_global_first_occurrence_raw_oov": {
+    "n_globally_novel_first_tokens": 3030,
+    "n_even_folios": 83,
+    "global_first_occ_spearman_r": 0.4513,
+    "perm_p_3000x": 0.00033,
+    "folio_clustered_bootstrap_95ci": [
+      0.4138,
+      0.4881
+    ]
+  }
+}

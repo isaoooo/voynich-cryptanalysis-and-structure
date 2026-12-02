@@ -3870,13 +3870,13 @@ def build_fig30_exp119_122(r119: dict, r120: dict, r121: dict, r122: dict) -> st
         lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
     lines.append('  <line x1="480" y1="190" x2="882" y2="190" stroke="#cbd5e1" stroke-width="1"/>')
     lines.append(
-        '  <text x="482" y="210" class="val" style="font-size:7.9px;fill:#059669">• Even excluding 100% of line-final tokens, interior clause-final -m/-g jumps 3.94x!</text>'
+        '  <text x="482" y="210" class="val" style="font-size:7.9px;fill:#b91c1c">• Non-circular post-interior -m/-g next-word reset: NULL (pos-matched Δ=+0.044, p=0.957)</text>'
     )
     lines.append(
         '  <text x="482" y="229" class="axis" style="font-size:7.9px;fill:#1e293b">• Top MS408 clause templates: R1→R4 (110), R1→R3 (86), R0→R3 (72), R1→R2 (67)</text>'
     )
     lines.append(
-        '  <text x="482" y="248" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Dissociates -m/-g (interior + line-end closer) from -ary (whole-line/entry closer)</text>'
+        '  <text x="482" y="248" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Raw 3.94x Viterbi interior -m/-g spike was emission circularity; -m/-g is line-final</text>'
     )
 
     # Panel D (Bottom-Right): exp122 Published Glossary Screening via voynich_crib_test.py
@@ -3905,7 +3905,133 @@ def build_fig30_exp119_122(r119: dict, r120: dict, r121: dict, r122: dict) -> st
     )
 
     lines.append(
-        '  <text x="28" y="502" class="note">Takeaway: GPU SAE confirms slot/coda self-organization; cache-masked OOV strengthens (+0.550); interior clause-final -m/-g jumps 3.94x; published glossaries test null.</text>'
+        '  <text x="28" y="502" class="note">Takeaway: GPU SAE confirms slot/coda self-organization; cache-masked OOV holds (+0.550); non-circular interior -m/-g reset is null (p=0.957); glossaries test null.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig31_exp123_128(r123: dict, r124: dict, r125: dict, r126: dict, r127: dict, r128: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 31: GPU SAE Causal Activation Steering (exp123), Zero-Text DINOv2 Handwriting Manifold (exp124), Global 1st-Occurrence OOV (exp125), Cache Spatial Decay (exp126), Counterfactual Mutation & Masking (exp127), and Crib CLI Stress Calibration (exp128)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 31 — GPU SAE Causal Steering (exp123), DINOv2 Ink (exp124), Global OOV (exp125), Cache Decay (exp126), Mutation (exp127) &amp; Stress (exp128)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Causal SAE steering (+1.5*v_pos lifts P(&apos;m&apos;) 1.37x &amp; P(\\n) 1.62x), zero-text DINOv2 5-scribe LOQO (p=0.00033), 13.2-line cache half-life, and 5/5 crib calibration.</text>'
+    )
+
+    # Panel A (Top-Left): exp123 GPU SAE Causal Ablation & Line-End Activation Steering
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. GPU SAE Causal Ablation &amp; Line-End Steering (exp123)</text>')
+    a123 = r123["123A_causal_sae_ablation"]
+    a_rows = [
+        ("Ablate rel_pos (12)", a123["ablate_rel_pos"]["delta_bpc_vs_sae_passthrough"] / 0.07, f"Δ=+{a123['ablate_rel_pos']['delta_bpc_vs_sae_passthrough']:.4f} b/ch (22.0x rand)", "#dc2626"),
+        ("Ablate CurrierB (8)", a123["ablate_currier_B"]["delta_bpc_vs_sae_passthrough"] / 0.07, f"Δ=+{a123['ablate_currier_B']['delta_bpc_vs_sae_passthrough']:.4f} b/ch (11.0x rand)", "#7c3aed"),
+        ("Ablate -m/-g (6)", a123["ablate_ends_m_g"]["delta_bpc_vs_sae_passthrough"] / 0.07, f"Δ=+{a123['ablate_ends_m_g']['delta_bpc_vs_sae_passthrough']:.4f} b/ch (7.7x rand)", "#2563eb"),
+        ("Ablate Rand Ctrl (12)", a123["ablate_random_12_ctrl"]["delta_bpc_vs_sae_passthrough"] / 0.07, f"Δ=+{a123['ablate_random_12_ctrl']['delta_bpc_vs_sae_passthrough']:.4f} b/ch (control)", "#64748b"),
+    ]
+    ax0 = 152.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 21
+        bw = min(max(rv * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="198" x2="438" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="218" class="val" style="font-size:7.8px;fill:#059669">• +1.5*v_pos Steer: P(&apos;m&apos;) 0.0059→0.0080 (1.37x) | P(\\n) 0.0299→0.0484 (1.62x, 2.80x vs -1.5)</text>'
+    )
+    lines.append(
+        '  <text x="40" y="238" class="axis" style="font-size:7.8px;fill:#1e293b">• CurrierB Steer shifts P(&apos;y&apos;|&apos;d&apos;) 0.184 (+1.5) vs 0.249 (-1.5) while rand stays flat (0.215)</text>'
+    )
+
+    # Panel B (Bottom-Left): exp124 DINOv2 Zero-Text Ink Manifold & exp125 Global 1st-Occ OOV
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. DINOv2 Ink Manifold (exp124) &amp; Global OOV (exp125)</text>')
+    d124a = r124["124A_zero_text_loqo_5scribe_classification"]
+    d124b = r124["124B_handwriting_vs_lexical_mantel"]
+    p125 = r125["strict_global_first_occurrence_peeled_oov"]
+    r125_raw = r125["strict_global_first_occurrence_raw_oov"]
+    b_rows = [
+        ("DINOv2 5-Scribe LOQO", d124a["loqo_5scribe_accuracy_pct"] / 100.0, f"{d124a['loqo_5scribe_accuracy_pct']:.1f}% (137 fols, p=0.00033)", "#059669"),
+        ("Ink↔EVA All 136 Fols", d124b["all_prose_mantel_r"], f"Mantel r=+{d124b['all_prose_mantel_r']:.3f} (p=0.00050)", "#2563eb"),
+        ("Global 1st-Occ Peeled", p125["global_first_occ_spearman_r"], f"r=+{p125['global_first_occ_spearman_r']:.3f} (CI [0.35,0.44])", "#7c3aed"),
+        ("Global 1st-Occ Raw", r125_raw["global_first_occ_spearman_r"], f"r=+{r125_raw['global_first_occ_spearman_r']:.3f} (n=3,030, p=0.00033)", "#0284c7"),
+    ]
+    bx0 = 152.0
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 320 + idx * 21
+        bw = min(max(rv * 185.0, 5.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="406" x2="438" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="426" class="axis" style="font-size:7.8px;fill:#1e293b">• Within Scribe-1 Herbal (87 fols): Ink↔EVA r=+{d124b["within_scribe1_herbal_mantel_r"]:.3f} (p=0.075 NS → cross-scribe driven)</text>'
+    )
+    lines.append(
+        '  <text x="40" y="445" class="val" style="font-size:7.8px;fill:#059669">• Global 1st-occ OOV (0 Odd appearances, 83 blind folios) survives folio-cluster bootstrap!</text>'
+    )
+
+    # Panel C (Top-Right): exp126 Lexical Cache Spatial Decay Curve
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Lexical Cache Spatial Decay &amp; Half-Life (exp126)</text>')
+    lags126 = r126["126A_within_folio_line_lag_decay"]["lags"]
+    c_rows = [
+        ("Lag 1 line", lags126["lag_1"]["enrichment_vs_cross_quire"] / 3.4, f"{lags126['lag_1']['enrichment_vs_cross_quire']:.2f}x null (J=0.00701)", "#059669"),
+        ("Lag 3 lines", lags126["lag_3"]["enrichment_vs_cross_quire"] / 3.4, f"{lags126['lag_3']['enrichment_vs_cross_quire']:.2f}x null (J=0.00653)", "#10b981"),
+        ("Lag 8 lines", lags126["lag_8"]["enrichment_vs_cross_quire"] / 3.4, f"{lags126['lag_8']['enrichment_vs_cross_quire']:.2f}x null (J=0.00549)", "#2563eb"),
+        ("Lag 12 lines", lags126["lag_12"]["enrichment_vs_cross_quire"] / 3.4, f"{lags126['lag_12']['enrichment_vs_cross_quire']:.2f}x null (J=0.00399)", "#6366f1"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 112 + idx * 21
+        bw = min(max(rv * 120.0, 5.0), 120.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="218" class="val" style="font-size:7.8px;fill:#059669">• Monotonic Decay r={r126["126A_within_folio_line_lag_decay"]["decay_spearman_r"]:+.3f} (p=0.0025) | Half-Life = {r126["126A_within_folio_line_lag_decay"]["exponential_half_life_lines"]:.1f} lines</text>'
+    )
+    m126 = r126["126B_codicological_scale_decay"]
+    lines.append(
+        f'  <text x="482" y="238" class="axis" style="font-size:7.8px;fill:#1e293b">• Macro Scale: Recto↔Verso {m126["SameLeaf_Recto_Verso"]["enrichment_vs_diff_quire"]:.2f}x | Conjoint {m126["SameBifolio_Conjoint_Sheet"]["enrichment_vs_diff_quire"]:.2f}x | SameQuire {m126["SameQuire_NonConjoint"]["enrichment_vs_diff_quire"]:.2f}x</text>'
+    )
+
+    # Panel D (Bottom-Right): exp127 Counterfactual Mutation / Masking & exp128 Stress Calibration
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Mutation/Masking (exp127) &amp; Crib Stress (exp128)</text>')
+    s128 = r128["128A_crib_cli_stress_calibration"]
+    d_rows = [
+        ("1. Exact Macer (25)", max(s128["1_SameCorpus_Macer_Exact"]["composite_z"], 0.0) / 16.0, f"CompZ={s128['1_SameCorpus_Macer_Exact']['composite_z']:+.2f} → PASS", "#059669"),
+        ("2. 50% Noisy Macer", max(s128["2_Noisy_50pct_Corrupted_Macer"]["composite_z"], 0.0) / 16.0, f"CompZ={s128['2_Noisy_50pct_Corrupted_Macer']['composite_z']:+.2f} → PASS", "#10b981"),
+        ("4. Pliny→Macer Cross", max(s128["4_CrossAuthor_Pliny_vs_Macer"]["composite_z"], 0.0) / 16.0, f"CompZ={s128['4_CrossAuthor_Pliny_vs_Macer']['composite_z']:+.2f} → PASS", "#2563eb"),
+        ("3. Reversed / 5. Rand", 0.05, f"CompZ={s128['3_WordOrder_Reversed_Macer']['composite_z']:+.2f} / {s128['5_NegativeControl_Random25']['composite_z']:+.2f} → REJECT", "#dc2626"),
+    ]
+    dx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 320 + idx * 21
+        bw = min(max(rv * 110.0, 5.0), 110.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="426" class="val" style="font-size:7.8px;fill:#7c3aed">• Exp127: Coda mutates slot 1.48x &gt; Core (p=3.8e-19); Masking Prefix+Core drops acc -16.5 pp</text>'
+    )
+    f128 = r128["128B_preregistered_top10_stem_blind_forecast"]
+    lines.append(
+        f'  <text x="482" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• Exp128B Top-10 Blind Forecast: Slot r=+{f128["slot_spearman_r"]:.3f} | &lt;EOS&gt; r=+{f128["eos_spearman_r"]:.3f} | Herbal r=+{f128["herbal_share_spearman_r"]:.3f}</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Causal SAE steering, zero-text DINOv2 ink manifold, global 1st-occ OOV, 13.2-line cache half-life, and 5/5 crib calibration all converge.</text>'
     )
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
@@ -4022,6 +4148,12 @@ def generate_figures() -> list[Path]:
     r120 = json.loads((RESULTS_DIR / "exp120_cache_masked_generalization.json").read_text(encoding="utf-8"))
     r121 = json.loads((RESULTS_DIR / "exp121_subclause_syntactic_archetypes.json").read_text(encoding="utf-8"))
     r122 = json.loads((RESULTS_DIR / "exp122_published_glossary_screening.json").read_text(encoding="utf-8"))
+    r123 = json.loads((RESULTS_DIR / "exp123_sae_causal_steering_and_ablation.json").read_text(encoding="utf-8"))
+    r124 = json.loads((RESULTS_DIR / "exp124_dinov2_handwriting_manifold.json").read_text(encoding="utf-8"))
+    r125 = json.loads((RESULTS_DIR / "exp125_global_first_occurrence_oov.json").read_text(encoding="utf-8"))
+    r126 = json.loads((RESULTS_DIR / "exp126_lexical_cache_spatial_decay.json").read_text(encoding="utf-8"))
+    r127 = json.loads((RESULTS_DIR / "exp127_counterfactual_mutation_and_masking.json").read_text(encoding="utf-8"))
+    r128 = json.loads((RESULTS_DIR / "exp128_crib_stress_and_top10_forecast.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -4054,6 +4186,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg", build_fig28_exp109_114(r109, r110, r111, r112, r113, r114)),
         (FIGURES_DIR / "fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg", build_fig29_exp115_118(r115, r116, r117, r118)),
         (FIGURES_DIR / "fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg", build_fig30_exp119_122(r119, r120, r121, r122)),
+        (FIGURES_DIR / "fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg", build_fig31_exp123_128(r123, r124, r125, r126, r127, r128)),
     ]
     written = []
     for path, content in outputs:

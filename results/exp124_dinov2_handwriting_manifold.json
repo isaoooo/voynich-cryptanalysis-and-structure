@@ -1,0 +1,19 @@
+{
+  "gpu_device": "Tesla T4",
+  "n_raw_ink_patches_embedded": 1639,
+  "124A_zero_text_loqo_5scribe_classification": {
+    "n_folios_evaluated": 137,
+    "n_quires": 11,
+    "loqo_5scribe_accuracy_pct": 45.99,
+    "loqo_s1_s2_accuracy_pct": 48.09,
+    "quire_perm_p_3000x": 0.00033
+  },
+  "124B_handwriting_vs_lexical_mantel": {
+    "all_prose_n_folios": 136,
+    "all_prose_mantel_r": 0.2044,
+    "all_prose_mantel_p_2000x": 0.0005,
+    "within_scribe1_herbal_n_folios": 87,
+    "within_scribe1_herbal_mantel_r": 0.038,
+    "within_scribe1_herbal_mantel_p_2000x": 0.07546
+  }
+}

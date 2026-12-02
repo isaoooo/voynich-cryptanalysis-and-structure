@@ -1,0 +1,72 @@
+{
+  "gpu_device": "Tesla T4",
+  "123A_causal_sae_ablation": {
+    "baseline_no_sae_bpc": 1.85941,
+    "sae_passthrough_bpc": 1.85657,
+    "ablate_rel_pos": {
+      "n_features_ablated": 12,
+      "bpc": 1.92041,
+      "delta_bpc_vs_sae_passthrough": 0.06384
+    },
+    "ablate_currier_B": {
+      "n_features_ablated": 8,
+      "bpc": 1.88861,
+      "delta_bpc_vs_sae_passthrough": 0.03203
+    },
+    "ablate_ends_y_dy": {
+      "n_features_ablated": 12,
+      "bpc": 1.87106,
+      "delta_bpc_vs_sae_passthrough": 0.01448
+    },
+    "ablate_ends_m_g": {
+      "n_features_ablated": 6,
+      "bpc": 1.87901,
+      "delta_bpc_vs_sae_passthrough": 0.02243
+    },
+    "ablate_random_12_ctrl": {
+      "n_features_ablated": 12,
+      "bpc": 1.85947,
+      "delta_bpc_vs_sae_passthrough": 0.0029
+    }
+  },
+  "123B_currierA_to_B_steering": {
+    "alpha_0_baseline": {
+      "p_d_after_e": 0.04909,
+      "p_y_after_d": 0.21533
+    },
+    "alpha_pos1_5_currierB": {
+      "p_d_after_e": 0.04464,
+      "p_y_after_d": 0.18362
+    },
+    "alpha_neg1_5_currierA": {
+      "p_d_after_e": 0.05355,
+      "p_y_after_d": 0.24857
+    },
+    "alpha_pos1_5_random_ctrl": {
+      "p_d_after_e": 0.04998,
+      "p_y_after_d": 0.2154
+    },
+    "currierB_ed_lift_ratio": 0.909,
+    "currierB_vs_neg_ed_ratio": 0.834
+  },
+  "123C_rel_pos_line_end_steering": {
+    "alpha_0_baseline": {
+      "mean_p_m": 0.00586,
+      "mean_p_newline": 0.02987
+    },
+    "alpha_pos1_5_toward_line_end": {
+      "mean_p_m": 0.00803,
+      "mean_p_newline": 0.04837
+    },
+    "alpha_neg1_5_toward_line_start": {
+      "mean_p_m": 0.00422,
+      "mean_p_newline": 0.0173
+    },
+    "alpha_pos1_5_random_ctrl": {
+      "mean_p_m": 0.00573,
+      "mean_p_newline": 0.02732
+    },
+    "line_end_m_lift_ratio": 1.37,
+    "line_end_newline_lift_ratio": 1.619
+  }
+}

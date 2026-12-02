@@ -1,0 +1,67 @@
+{
+  "126A_within_folio_line_lag_decay": {
+    "cross_quire_line_baseline_jaccard": 0.00227,
+    "lags": {
+      "lag_1": {
+        "n_line_pairs": 3547,
+        "mean_content_jaccard": 0.00701,
+        "enrichment_vs_cross_quire": 3.08
+      },
+      "lag_2": {
+        "n_line_pairs": 3344,
+        "mean_content_jaccard": 0.00652,
+        "enrichment_vs_cross_quire": 2.87
+      },
+      "lag_3": {
+        "n_line_pairs": 3154,
+        "mean_content_jaccard": 0.00653,
+        "enrichment_vs_cross_quire": 2.87
+      },
+      "lag_5": {
+        "n_line_pairs": 2782,
+        "mean_content_jaccard": 0.0062,
+        "enrichment_vs_cross_quire": 2.73
+      },
+      "lag_8": {
+        "n_line_pairs": 2264,
+        "mean_content_jaccard": 0.00549,
+        "enrichment_vs_cross_quire": 2.42
+      },
+      "lag_12": {
+        "n_line_pairs": 1684,
+        "mean_content_jaccard": 0.00399,
+        "enrichment_vs_cross_quire": 1.76
+      },
+      "lag_18": {
+        "n_line_pairs": 1198,
+        "mean_content_jaccard": 0.00459,
+        "enrichment_vs_cross_quire": 2.02
+      }
+    },
+    "decay_spearman_r": -0.9286,
+    "decay_spearman_p": 0.0025194724037946874,
+    "exponential_half_life_lines": 13.19
+  },
+  "126B_codicological_scale_decay": {
+    "SameLeaf_Recto_Verso": {
+      "n_pairs": 117,
+      "mean_jaccard": 0.05618,
+      "enrichment_vs_diff_quire": 2.03
+    },
+    "SameBifolio_Conjoint_Sheet": {
+      "n_pairs": 200,
+      "mean_jaccard": 0.05084,
+      "enrichment_vs_diff_quire": 1.83
+    },
+    "SameQuire_NonConjoint": {
+      "n_pairs": 864,
+      "mean_jaccard": 0.05353,
+      "enrichment_vs_diff_quire": 1.93
+    },
+    "DiffQuire_SameDialect_Baseline": {
+      "n_pairs": 8581,
+      "mean_jaccard": 0.02774,
+      "enrichment_vs_diff_quire": 1.0
+    }
+  }
+}

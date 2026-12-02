@@ -1,0 +1,79 @@
+{
+  "128A_crib_cli_stress_calibration": {
+    "1_SameCorpus_Macer_Exact": {
+      "n_valid_cribs": 25,
+      "relational_alignment_score": 0.8139,
+      "relational_perm_z": 15.29,
+      "relational_perm_p": 0.005,
+      "slot_concordance_r": 0.8338,
+      "slot_concordance_p": 0.0,
+      "eos_alignment_r": 0.96,
+      "composite_z": 14.49,
+      "verdict": "PASS (Statistically coherent crib set)"
+    },
+    "2_Noisy_50pct_Corrupted_Macer": {
+      "n_valid_cribs": 25,
+      "relational_alignment_score": 0.6367,
+      "relational_perm_z": 8.63,
+      "relational_perm_p": 0.005,
+      "slot_concordance_r": 0.3546,
+      "slot_concordance_p": 0.082,
+      "eos_alignment_r": 0.524,
+      "composite_z": 7.86,
+      "verdict": "PASS (Statistically coherent crib set)"
+    },
+    "3_WordOrder_Reversed_Macer": {
+      "n_valid_cribs": 25,
+      "relational_alignment_score": 0.4229,
+      "relational_perm_z": -0.13,
+      "relational_perm_p": 0.4328,
+      "slot_concordance_r": -0.8338,
+      "slot_concordance_p": 0.0,
+      "eos_alignment_r": -0.4381,
+      "composite_z": -3.57,
+      "verdict": "REJECT (Indistinguishable from random glossary)"
+    },
+    "4_CrossAuthor_Pliny_vs_Macer": {
+      "n_valid_cribs": 25,
+      "relational_alignment_score": 0.5473,
+      "relational_perm_z": 4.16,
+      "relational_perm_p": 0.005,
+      "slot_concordance_r": 0.3623,
+      "slot_concordance_p": 0.0751,
+      "eos_alignment_r": 0.0783,
+      "composite_z": 4.04,
+      "verdict": "PASS (Statistically coherent crib set)"
+    },
+    "5_NegativeControl_Random25": {
+      "n_valid_cribs": 25,
+      "relational_alignment_score": 0.422,
+      "relational_perm_z": -0.56,
+      "relational_perm_p": 0.6816,
+      "slot_concordance_r": 0.1862,
+      "slot_concordance_p": 0.373,
+      "eos_alignment_r": -0.0859,
+      "composite_z": 0.16,
+      "verdict": "REJECT (Indistinguishable from random glossary)"
+    }
+  },
+  "128B_preregistered_top10_stem_blind_forecast": {
+    "stems": [
+      "aiin",
+      "chedy",
+      "ol",
+      "shedy",
+      "kedy",
+      "chol",
+      "chey",
+      "keedy",
+      "eey",
+      "kain"
+    ],
+    "slot_spearman_r": 0.697,
+    "slot_mae": 0.0274,
+    "eos_spearman_r": 0.5152,
+    "eos_mae": 0.0234,
+    "herbal_share_spearman_r": 0.4424,
+    "herbal_share_mae": 0.1197
+  }
+}

@@ -122,6 +122,37 @@ def run_exp121() -> dict:
     _, p_cf_m = fisher_exact([[cf_m, cf_nonm], [cm_m, cm_nonm]], alternative="greater")
     _, p_cf_ary = fisher_exact([[cf_ary, cf_nonary], [cm_ary, cm_nonary]], alternative="greater")
 
+    # Non-circular post-`-m/-g` slot-reset test (ZERO Viterbi boundaries used!):
+    # Does the word `w_{j+1}` immediately following a strictly line-interior `-m/-g` token (`0 < j < L-2`)
+    # reset to an EARLIER Odd-learned stem slot than `w_{j+1}` after a position-matched non-`-m/-g` token?
+    from scipy.stats import mannwhitneyu
+    odd_mean_pos = {s: float(np.mean(ps)) for s, ps in st_pos.items() if len(ps) >= 3}
+    post_m_slots, post_nonm_slots = [], []
+    post_m_by_bin, post_nonm_by_bin = defaultdict(list), defaultdict(list)
+    for _, ps, ws in even_lines:
+        L = len(ws)
+        if L < 5:
+            continue
+        for j in range(1, L - 2):
+            nxt_st = peel_odd(ws[j + 1], False, (j + 1) == L - 1)
+            if nxt_st not in odd_mean_pos:
+                continue
+            nxt_p = odd_mean_pos[nxt_st]
+            qbin = min(int(5 * j / L), 4)
+            if ws[j].endswith(("m", "g")):
+                post_m_slots.append(nxt_p)
+                post_m_by_bin[qbin].append(nxt_p)
+            else:
+                post_nonm_slots.append(nxt_p)
+                post_nonm_by_bin[qbin].append(nxt_p)
+    _, p_noncirc_m = mannwhitneyu(post_m_slots, post_nonm_slots, alternative="less") if (post_m_slots and post_nonm_slots) else (0.0, 1.0)
+    # Position-bin-matched difference (controlling for where in the line `-m/-g` occurs!)
+    bin_diffs = []
+    for b in range(5):
+        if len(post_m_by_bin[b]) >= 5 and len(post_nonm_by_bin[b]) >= 20:
+            bin_diffs.append(float(np.mean(post_m_by_bin[b]) - np.mean(post_nonm_by_bin[b])))
+    pos_matched_delta = float(np.mean(bin_diffs)) if bin_diffs else 0.0
+
     # Compare internal role ordering against Macer & Apicius using Exp82/91 hard-frozen bijection `[2, 0, 1, 3, 4]`
     # Latin classes: 0=PREP/CONN, 1=PLANT/INGRED, 2=ACTION/VERB, 3=DISEASE/BODY, 4=DOSE/EFFECT -> mapped via `[2,0,1,3,4]`
     med_db = json.loads((ROOT / "data/corpora_compact/medieval_herbal_and_recipe_latin.json").read_text(encoding="utf-8"))["corpora"]
@@ -161,6 +192,7 @@ def run_exp121() -> dict:
     print(f"  MS 408 Top-5 Templates: {ms_templates.most_common(5)}")
     print(f"\n[121B] Strictly Line-Interior Clause-Final Closing Morphology (Zero Line-Final Confound):")
     print(f"  Interior Clause-Final -m/-g: {100*cf_m/max(cf_m+cf_nonm,1):.2f}% vs Medial {100*cm_m/max(cm_m+cm_nonm,1):.2f}% (Fisher p={p_cf_m:.4e})")
+    print(f"  Non-Circular Post-Interior-`-m/-g` Next-Word Slot (ZERO Viterbi): {np.mean(post_m_slots):.4f} vs Non-m {np.mean(post_nonm_slots):.4f} (pos-matched Δ={pos_matched_delta:+.4f}, MW p={p_noncirc_m:.4f}, n={len(post_m_slots)})")
     print(f"  Interior Clause-Final -ary : {100*cf_ary/max(cf_ary+cf_nonary,1):.2f}% vs Medial {100*cm_ary/max(cm_ary+cm_nonary,1):.2f}% (Fisher p={p_cf_ary:.4e})")
 
     out = {
@@ -180,6 +212,11 @@ def run_exp121() -> dict:
             "interior_clause_final_m_rate": round(cf_m / max(cf_m + cf_nonm, 1), 4),
             "interior_clause_medial_m_rate": round(cm_m / max(cm_m + cm_nonm, 1), 4),
             "fisher_p_interior_clause_final_m": float(p_cf_m),
+            "non_circular_post_m_n_tokens": len(post_m_slots),
+            "non_circular_post_m_next_slot_mean": round(float(np.mean(post_m_slots)), 4) if post_m_slots else 0.0,
+            "non_circular_post_nonm_next_slot_mean": round(float(np.mean(post_nonm_slots)), 4) if post_nonm_slots else 0.0,
+            "non_circular_pos_matched_delta": round(pos_matched_delta, 4),
+            "non_circular_post_m_reset_mw_p": float(p_noncirc_m),
             "interior_clause_final_ary_rate": round(cf_ary / max(cf_ary + cf_nonary, 1), 4),
             "interior_clause_medial_ary_rate": round(cm_ary / max(cm_ary + cm_nonary, 1), 4),
             "fisher_p_interior_clause_final_ary": float(p_cf_ary),

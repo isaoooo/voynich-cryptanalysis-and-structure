@@ -58,6 +58,11 @@
     "interior_clause_final_m_rate": 0.0284,
     "interior_clause_medial_m_rate": 0.0072,
     "fisher_p_interior_clause_final_m": 5.0993066573173577e-08,
+    "non_circular_post_m_n_tokens": 69,
+    "non_circular_post_m_next_slot_mean": 0.5316,
+    "non_circular_post_nonm_next_slot_mean": 0.4988,
+    "non_circular_pos_matched_delta": 0.0442,
+    "non_circular_post_m_reset_mw_p": 0.9567784663256789,
     "interior_clause_final_ary_rate": 0.0022,
     "interior_clause_medial_ary_rate": 0.0012,
     "fisher_p_interior_clause_final_ary": 0.32944900239427516

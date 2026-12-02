@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 31: GPU SAE Causal Activation Steering (exp123), Zero-Text DINOv2 Handwriting Manifold (exp124), Global 1st-Occurrence OOV (exp125), Cache Spatial Decay (exp126), Counterfactual Mutation &amp; Masking (exp127), and Crib CLI Stress Calibration (exp128)">
+  <title>Figure 31: GPU SAE Causal Activation Steering (exp123), Zero-Text DINOv2 Handwriting Manifold (exp124), Global 1st-Occurrence OOV (exp125), Cache Spatial Decay (exp126), Counterfactual Mutation &amp; Masking (exp127), and Crib CLI Stress Calibration (exp128)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 31 — GPU SAE Causal Steering (exp123), DINOv2 Ink (exp124), Global OOV (exp125), Cache Decay (exp126), Mutation (exp127) &amp; Stress (exp128)</text>
+  <text x="28" y="53" class="note">Causal SAE steering (+1.5*v_pos lifts P(&apos;m&apos;) 1.37x &amp; P(\n) 1.62x), zero-text DINOv2 5-scribe LOQO (p=0.00033), 13.2-line cache half-life, and 5/5 crib calibration.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. GPU SAE Causal Ablation &amp; Line-End Steering (exp123)</text>
+  <text x="144.0" y="116" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Ablate rel_pos (12)</text>
+  <rect x="152.0" y="107" width="104.9" height="9" rx="2" fill="#dc2626"/>
+  <text x="261.9" y="116" class="val" style="font-size:7.3px">Δ=+0.0638 b/ch (22.0x rand)</text>
+  <text x="144.0" y="137" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Ablate CurrierB (8)</text>
+  <rect x="152.0" y="128" width="52.6" height="9" rx="2" fill="#7c3aed"/>
+  <text x="209.6" y="137" class="val" style="font-size:7.3px">Δ=+0.0320 b/ch (11.0x rand)</text>
+  <text x="144.0" y="158" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Ablate -m/-g (6)</text>
+  <rect x="152.0" y="149" width="36.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="193.8" y="158" class="val" style="font-size:7.3px">Δ=+0.0224 b/ch (7.7x rand)</text>
+  <text x="144.0" y="179" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Ablate Rand Ctrl (12)</text>
+  <rect x="152.0" y="170" width="5.0" height="9" rx="2" fill="#64748b"/>
+  <text x="162.0" y="179" class="val" style="font-size:7.3px">Δ=+0.0029 b/ch (control)</text>
+  <line x1="38" y1="198" x2="438" y2="198" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="218" class="val" style="font-size:7.8px;fill:#059669">• +1.5*v_pos Steer: P(&apos;m&apos;) 0.0059→0.0080 (1.37x) | P(\n) 0.0299→0.0484 (1.62x, 2.80x vs -1.5)</text>
+  <text x="40" y="238" class="axis" style="font-size:7.8px;fill:#1e293b">• CurrierB Steer shifts P(&apos;y&apos;|&apos;d&apos;) 0.184 (+1.5) vs 0.249 (-1.5) while rand stays flat (0.215)</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. DINOv2 Ink Manifold (exp124) &amp; Global OOV (exp125)</text>
+  <text x="144.0" y="324" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">DINOv2 5-Scribe LOQO</text>
+  <rect x="152.0" y="315" width="85.1" height="9" rx="2" fill="#059669"/>
+  <text x="242.1" y="324" class="val" style="font-size:7.3px">46.0% (137 fols, p=0.00033)</text>
+  <text x="144.0" y="345" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Ink↔EVA All 136 Fols</text>
+  <rect x="152.0" y="336" width="37.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="194.8" y="345" class="val" style="font-size:7.3px">Mantel r=+0.204 (p=0.00050)</text>
+  <text x="144.0" y="366" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Global 1st-Occ Peeled</text>
+  <rect x="152.0" y="357" width="73.4" height="9" rx="2" fill="#7c3aed"/>
+  <text x="230.4" y="366" class="val" style="font-size:7.3px">r=+0.397 (CI [0.35,0.44])</text>
+  <text x="144.0" y="387" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Global 1st-Occ Raw</text>
+  <rect x="152.0" y="378" width="83.5" height="9" rx="2" fill="#0284c7"/>
+  <text x="240.5" y="387" class="val" style="font-size:7.3px">r=+0.451 (n=3,030, p=0.00033)</text>
+  <line x1="38" y1="406" x2="438" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="426" class="axis" style="font-size:7.8px;fill:#1e293b">• Within Scribe-1 Herbal (87 fols): Ink↔EVA r=+0.038 (p=0.075 NS → cross-scribe driven)</text>
+  <text x="40" y="445" class="val" style="font-size:7.8px;fill:#059669">• Global 1st-occ OOV (0 Odd appearances, 83 blind folios) survives folio-cluster bootstrap!</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Lexical Cache Spatial Decay &amp; Half-Life (exp126)</text>
+  <text x="586.0" y="116" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Lag 1 line</text>
+  <rect x="594.0" y="107" width="108.7" height="9" rx="2" fill="#059669"/>
+  <text x="707.7" y="116" class="val" style="font-size:7.3px">3.08x null (J=0.00701)</text>
+  <text x="586.0" y="137" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Lag 3 lines</text>
+  <rect x="594.0" y="128" width="101.3" height="9" rx="2" fill="#10b981"/>
+  <text x="700.3" y="137" class="val" style="font-size:7.3px">2.87x null (J=0.00653)</text>
+  <text x="586.0" y="158" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Lag 8 lines</text>
+  <rect x="594.0" y="149" width="85.4" height="9" rx="2" fill="#2563eb"/>
+  <text x="684.4" y="158" class="val" style="font-size:7.3px">2.42x null (J=0.00549)</text>
+  <text x="586.0" y="179" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Lag 12 lines</text>
+  <rect x="594.0" y="170" width="62.1" height="9" rx="2" fill="#6366f1"/>
+  <text x="661.1" y="179" class="val" style="font-size:7.3px">1.76x null (J=0.00399)</text>
+  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="218" class="val" style="font-size:7.8px;fill:#059669">• Monotonic Decay r=-0.929 (p=0.0025) | Half-Life = 13.2 lines</text>
+  <text x="482" y="238" class="axis" style="font-size:7.8px;fill:#1e293b">• Macro Scale: Recto↔Verso 2.03x | Conjoint 1.83x | SameQuire 1.93x</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Mutation/Masking (exp127) &amp; Crib Stress (exp128)</text>
+  <text x="586.0" y="324" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">1. Exact Macer (25)</text>
+  <rect x="594.0" y="315" width="99.6" height="9" rx="2" fill="#059669"/>
+  <text x="698.6" y="324" class="val" style="font-size:7.3px">CompZ=+14.49 → PASS</text>
+  <text x="586.0" y="345" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">2. 50% Noisy Macer</text>
+  <rect x="594.0" y="336" width="54.0" height="9" rx="2" fill="#10b981"/>
+  <text x="653.0" y="345" class="val" style="font-size:7.3px">CompZ=+7.86 → PASS</text>
+  <text x="586.0" y="366" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">4. Pliny→Macer Cross</text>
+  <rect x="594.0" y="357" width="27.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="626.8" y="366" class="val" style="font-size:7.3px">CompZ=+4.04 → PASS</text>
+  <text x="586.0" y="387" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">3. Reversed / 5. Rand</text>
+  <rect x="594.0" y="378" width="5.5" height="9" rx="2" fill="#dc2626"/>
+  <text x="604.5" y="387" class="val" style="font-size:7.3px">CompZ=-3.57 / +0.16 → REJECT</text>
+  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="426" class="val" style="font-size:7.8px;fill:#7c3aed">• Exp127: Coda mutates slot 1.48x &gt; Core (p=3.8e-19); Masking Prefix+Core drops acc -16.5 pp</text>
+  <text x="482" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• Exp128B Top-10 Blind Forecast: Slot r=+0.697 | &lt;EOS&gt; r=+0.515 | Herbal r=+0.442</text>
+  <text x="28" y="502" class="note">Takeaway: Causal SAE steering, zero-text DINOv2 ink manifold, global 1st-occ OOV, 13.2-line cache half-life, and 5/5 crib calibration all converge.</text>
+</svg>

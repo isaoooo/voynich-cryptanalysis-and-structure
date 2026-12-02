@@ -1,0 +1,25 @@
+{
+  "127A_counterfactual_oov_mutation": {
+    "n_oov_stems_mutated": 300,
+    "mean_abs_delta_slot": {
+      "prefix": 0.0407,
+      "core": 0.0347,
+      "coda": 0.0515
+    },
+    "mean_abs_delta_domain": {
+      "prefix": 0.0571,
+      "core": 0.064,
+      "coda": 0.0804
+    },
+    "wilcoxon_p_coda_gt_core_on_slot": 3.773763217844037e-19,
+    "wilcoxon_p_core_gt_coda_on_domain": 0.9999999990073654
+  },
+  "127B_information_channel_masking_role_acc_pct": {
+    "All_4_Channels": 58.86,
+    "Mask_Coda_Ending": 60.43,
+    "Mask_Prefix_Core": 42.32,
+    "Mask_PrevWord_Context": 60.27,
+    "Mask_Line_Position": 59.84,
+    "Morphology_Only_NoPos_NoCtx": 60.68
+  }
+}

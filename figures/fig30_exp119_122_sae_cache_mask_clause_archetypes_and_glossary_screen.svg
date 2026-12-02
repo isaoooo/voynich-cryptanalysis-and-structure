@@ -55,9 +55,9 @@
   <rect x="594.0" y="155" width="60.8" height="9" rx="2" fill="#2563eb"/>
   <text x="659.8" y="164" class="val" style="font-size:7.1px">MS408=6.40w | Macer=6.27w | Apicius=9.22w</text>
   <line x1="480" y1="190" x2="882" y2="190" stroke="#cbd5e1" stroke-width="1"/>
-  <text x="482" y="210" class="val" style="font-size:7.9px;fill:#059669">• Even excluding 100% of line-final tokens, interior clause-final -m/-g jumps 3.94x!</text>
+  <text x="482" y="210" class="val" style="font-size:7.9px;fill:#b91c1c">• Non-circular post-interior -m/-g next-word reset: NULL (pos-matched Δ=+0.044, p=0.957)</text>
   <text x="482" y="229" class="axis" style="font-size:7.9px;fill:#1e293b">• Top MS408 clause templates: R1→R4 (110), R1→R3 (86), R0→R3 (72), R1→R2 (67)</text>
-  <text x="482" y="248" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Dissociates -m/-g (interior + line-end closer) from -ary (whole-line/entry closer)</text>
+  <text x="482" y="248" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Raw 3.94x Viterbi interior -m/-g spike was emission circularity; -m/-g is line-final</text>
   <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="482" y="298" class="subtitle">D. Real-World Glossary Screening via Crib CLI (exp122)</text>
   <text x="586.0" y="324" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">PosCtrl: True Macer</text>
@@ -75,5 +75,5 @@
   <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>
   <text x="482" y="426" class="val" style="font-size:7.9px;fill:#059669">• True cribs score CompZ=+15.60 (PASS); tested Latin/botanical glosses score &lt;0 (REJECT)</text>
   <text x="482" y="445" class="axis" style="font-size:7.9px;fill:#1e293b">• Objective, zero-bias screening ready for any future community decipherment proposal</text>
-  <text x="28" y="502" class="note">Takeaway: GPU SAE confirms slot/coda self-organization; cache-masked OOV strengthens (+0.550); interior clause-final -m/-g jumps 3.94x; published glossaries test null.</text>
+  <text x="28" y="502" class="note">Takeaway: GPU SAE confirms slot/coda self-organization; cache-masked OOV holds (+0.550); non-circular interior -m/-g reset is null (p=0.957); glossaries test null.</text>
 </svg>

@@ -149,6 +149,10 @@ def run_fdr_and_integrity_audit() -> dict:
     r120 = load("exp120_cache_masked_generalization.json")
     r121 = load("exp121_subclause_syntactic_archetypes.json")
     r122 = load("exp122_published_glossary_screening.json")
+    r124 = load("exp124_dinov2_handwriting_manifold.json")
+    r125 = load("exp125_global_first_occurrence_oov.json")
+    r126 = load("exp126_lexical_cache_spatial_decay.json")
+    r127 = load("exp127_counterfactual_mutation_and_masking.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -368,8 +372,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp119A_m3_plus_folio_cache_closure_wilcoxon", "positive_claim", float(r119["119A_m3_plus_folio_cache_closure"]["quire_wilcoxon_p"])),
         ("exp120A_cache_masked_first_occ_slot_spearman", "positive_claim", float(r120["120A_cache_masked_role_transfer"]["first_occurrence_slot_p"])),
         ("exp120C_cache_masked_oov_ridge_perm", "positive_claim", float(r120["120C_cache_masked_oov_ridge"]["perm_p_3000x"])),
-        ("exp121B_interior_clause_final_m_fisher", "positive_claim", float(r121["121B_line_interior_clause_final_terminators"]["fisher_p_interior_clause_final_m"])),
+        ("exp121B_non_circular_post_m_reset_null", "null_result", float(r121["121B_line_interior_clause_final_terminators"]["non_circular_post_m_reset_mw_p"])),
         ("exp122_proposal_a_latin_romance_glossary_null", "null_result", float(r122["screened_glossary_proposals"]["ProposalA_LatinRomance_FunctionAndHerbal_Glosses"]["relational_perm_p"])),
+        ("exp124A_dinov2_zero_text_loqo_5scribe_perm", "positive_claim", float(r124["124A_zero_text_loqo_5scribe_classification"]["quire_perm_p_3000x"])),
+        ("exp124B_dinov2_ink_vs_eva_lexical_mantel_perm", "positive_claim", float(r124["124B_handwriting_vs_lexical_mantel"]["all_prose_mantel_p_2000x"])),
+        ("exp124B_dinov2_within_scribe1_herbal_mantel_null", "null_result", float(r124["124B_handwriting_vs_lexical_mantel"]["within_scribe1_herbal_mantel_p_2000x"])),
+        ("exp125_global_first_occ_peeled_oov_perm", "positive_claim", float(r125["strict_global_first_occurrence_peeled_oov"]["perm_p_3000x"])),
+        ("exp125_global_first_occ_raw_oov_perm", "positive_claim", float(r125["strict_global_first_occurrence_raw_oov"]["perm_p_3000x"])),
+        ("exp126A_lexical_cache_line_lag_decay_spearman", "positive_claim", float(r126["126A_within_folio_line_lag_decay"]["decay_spearman_p"])),
+        ("exp127A_counterfactual_coda_gt_core_slot_wilcoxon", "positive_claim", float(r127["127A_counterfactual_oov_mutation"]["wilcoxon_p_coda_gt_core_on_slot"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
