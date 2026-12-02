@@ -5007,6 +5007,131 @@ def build_fig42_exp169_170(r169: dict, r170: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig43_exp171_173(r171: dict, r172: dict, r173: dict) -> str:
+    w, h = 920, 510
+    lines = _svg_header(
+        w, h,
+        "Figure 43: 2D Torus Grid & Axis Semantics (exp171), Non-Equilibrium Probability Current (exp172) & Modulation Spectrum / Hurst (exp173)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 43 — 2D Torus Grid (exp171), Non-Equilibrium Probability Current (exp172) &amp; Modulation Spectrum / Hurst (exp173)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 shows highest torus grid harmonic (0.656, axis2~word_len p=0.004), 7x lower entropy production with 70 3-cycles, and persistent Hurst H=0.616.</text>')
+
+    # Panel A (Top-Left): exp171 2D Torus Grid Discreteness
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 2D Torus Grid Harmonic R_k (64 Words, exp171)</text>')
+    ax0 = 192.0
+    for idx, k in enumerate(("MS408_Voynich", "Real_Nottingham_ABC_Music", "Real_SMILES_Chemical", "Macer_Latin_Inflected")):
+        v = r171["corpora"][k]
+        yc = 118 + idx * 30
+        gr = v["mean_grid_harmonic_R"]
+        bw = min(max((gr / 0.75) * 125.0, 8.0), 130.0)
+        col = "#dc2626" if "MS408" in k else ("#059669" if "ABC" in k else ("#2563eb" if "SMILES" in k else "#94a3b8"))
+        nm = k.replace("_Inflected", "").replace("Real_Nottingham_", "Real ")[:19]
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">R={gr:.3f} (T2={v["t2_stress"]:.3f})</text>')
+    lines.append(f'  <text x="40" y="246" class="val" style="font-size:7.5px;fill:#dc2626">• MS 408 Axis 2 correlates with word length (R={r171["ms408_strongest_axis_R"]:.3f}, p={r171["ms408_strongest_axis_p"]:.4f})</text>')
+
+    # Panel B (Bottom-Left): exp173 Modulation Spectrum & DFA Hurst Exponent
+    lines.append('  <rect x="24" y="276" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Word-Length DFA Hurst H &amp; PSD Peak (exp173)</text>')
+    for idx, k in enumerate(("Real_Nottingham_ABC_Music", "MS408_Voynich", "Real_SMILES_Chemical", "Macer_Latin_Inflected")):
+        v = r173["corpora"][k]
+        yc = 326 + idx * 30
+        hv = v["hurst_word_len_dfa"]
+        bw = min(max((hv / 0.80) * 125.0, 8.0), 130.0)
+        col = "#dc2626" if "MS408" in k else ("#059669" if "ABC" in k else ("#2563eb" if "SMILES" in k else "#94a3b8"))
+        nm = k.replace("_Inflected", "").replace("Real_Nottingham_", "Real ")[:19]
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">H={hv:.3f} | Peak={v["psd_peak_to_mean_ratio"]:.1f}x</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:7.4px;fill:#1e293b">• MS 408 (H=0.616, LF/HF=1.11) sits between ABC Music (0.722) &amp; Latin (0.481)</text>')
+
+    # Panel C (Right): exp172 Non-Equilibrium Entropy Production & 3-Word Cycles
+    lines.append('  <rect x="466" y="68" width="430" height="406" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Non-Equilibrium Entropy Production &amp; 3-Cycles (exp172)</text>')
+    bx0 = 626.0
+    for idx, k in enumerate(("Macer_Latin_Inflected", "Real_SMILES_Chemical", "Real_Nottingham_ABC_Music", "MS408_Voynich")):
+        v = r172["corpora"][k]
+        yc = 130 + idx * 54
+        sig = v["excess_entropy_production_sigma"]
+        bw = min(max((sig / 0.62) * 145.0, 10.0), 150.0)
+        col = "#dc2626" if "MS408" in k else ("#059669" if "ABC" in k else ("#2563eb" if "SMILES" in k else "#94a3b8"))
+        nm = k.replace("_Inflected", "").replace("Real_Nottingham_", "Real ")[:19]
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">sigma={sig:+.4f}</text>')
+        lines.append(f'  <text x="{bx0:.1f}" y="{yc + 20}" class="axis" style="font-size:7.2px;fill:#475569">Asym={v["net_current_asymmetry_ratio"]:.3f} | Directed 3-Cycles={v["n_positive_3cycles_top25"]}</text>')
+    lines.append('  <text x="482" y="374" class="val" style="font-size:7.6px;fill:#dc2626">• MS 408 has 7.0x LOWER entropy production than Latin (0.080 vs 0.560)</text>')
+    lines.append('  <text x="482" y="396" class="val" style="font-size:7.6px;fill:#059669">• Yet 70 directed 3-word cycles (vs ABC 4, SMILES 16, Latin 27)!</text>')
+    lines.append('  <text x="482" y="418" class="axis" style="font-size:7.4px;fill:#1e293b">• Signature of a dense, near-reversible cyclic state/table traversal</text>')
+
+    lines.append('  <text x="28" y="494" class="note">Takeaway: Physics &amp; signal diagnostics converge — MS 408 behaves like a near-reversible cyclic tabular/state network with persistent H=0.616 modulation.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig44_exp174_175(r174: dict, r175: dict) -> str:
+    w, h = 920, 505
+    lines = _svg_header(
+        w, h,
+        "Figure 44: Rosettes 6-Panel Fold-State Information Archaeology (exp174) & Phylogenetic Splits Network Quartet Delta-Score (exp175)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 44 — Rosettes 6-Panel Fold-State Archaeology (exp174) &amp; Phylogenetic Splits Network Delta-Score (exp175)</text>')
+    lines.append('  <text x="28" y="53" class="note">Rosettes 2x2 half-unfold preserves 56.2% of edges vs 41.8% null (p=0.0145); MS 408 globally is more tree-like (delta=0.334) than Macer Latin (0.472).</text>')
+
+    # Panel A (Left): exp174 Rosettes 6-Panel Fold-State Visibility Curve
+    lines.append('  <rect x="24" y="68" width="430" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Rosettes 6-Panel Fold-State Edge Visibility (exp174)</text>')
+    ax0 = 196.0
+    fs = r174["fold_states"]
+    a_rows = [
+        ("1P Closed (P00)", fs["S0_Closed_SinglePanel_P00"]["intact_edge_pct"], "#94a3b8"),
+        ("2P Vert Col (Mid)", fs["S1_VerticalOpen_MidCol_2P"]["intact_edge_pct"], "#64748b"),
+        ("3P Horiz Strip (Top)", fs["S2_HorizontalStrip_TopRow_3P"]["intact_edge_pct"], "#2563eb"),
+        ("4P Half-Unfold (2x2)", fs["S2_FourPanel_Left2x2_4P"]["intact_edge_pct"], "#059669"),
+        ("6P Full Unfold", fs["S3_FullUnfold_All6Panels_6P"]["intact_edge_pct"], "#dc2626"),
+    ]
+    for idx, (lbl, pct, col) in enumerate(a_rows):
+        yc = 128 + idx * 46
+        bw = min(max((pct / 100.0) * 145.0, 4.0), 150.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{pct:.1f}% edges</text>')
+    s174 = r174["summary_vs_2000x_panel_permutation_null"]
+    lines.append(f'  <text x="40" y="378" class="val" style="font-size:7.6px;fill:#059669">• 4P (2x2) Half-Unfold: {s174["obs_4panel_2x2_intact_edge_pct"]:.1f}% vs null {s174["null_4panel_2x2_intact_edge_pct"]:.1f}% (p={s174["p_4panel_2x2_gt_null"]:.4f})</text>')
+    lines.append(f'  <text x="40" y="400" class="axis" style="font-size:7.5px;fill:#1e293b">• 10/16 (62.5%) causeways cross creases; 87.5% hidden in &lt;=3 panels</text>')
+    lines.append('  <text x="40" y="422" class="axis" style="font-size:7.5px;fill:#1e293b">• Layout optimizes 2x2 half-open legibility while gating full hub view</text>')
+
+    # Panel B (Right): exp175 Phylogenetic Quartet Delta-Score (Tree vs Reticulation)
+    lines.append('  <rect x="466" y="68" width="430" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Phylogenetic Quartet Delta-Score (0=Tree, 0.5=Web, exp175)</text>')
+    bx0 = 626.0
+    bs = r175["by_section"]
+    b_rows = [
+        ("MS 408 All (201f)", r175["ms408_all_folios_mean_delta"], "#059669"),
+        ("Starred Recipes B", bs["Starred_Recipes_B"]["mean_delta_score"], "#2563eb"),
+        ("Balneological B", bs["Balneological_B"]["mean_delta_score"], "#2563eb"),
+        ("Shuffled Null", r175["random_metric_null_mean_delta"], "#94a3b8"),
+        ("Herbal B", bs["Herbal_B"]["mean_delta_score"], "#7c3aed"),
+        ("Herbal A", bs["Herbal_A"]["mean_delta_score"], "#7c3aed"),
+        ("Macer Latin Herbal", r175["macer_latin_herbal_mean_delta"], "#dc2626"),
+    ]
+    for idx, (lbl, dl, col) in enumerate(b_rows):
+        yc = 122 + idx * 34
+        bw = min(max((dl / 0.52) * 155.0, 8.0), 160.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">delta={dl:.4f}</text>')
+    lines.append('  <text x="482" y="382" class="val" style="font-size:7.5px;fill:#059669">• Global MS 408 (0.334) is strongly clade-structured vs Macer (0.472)</text>')
+    lines.append('  <text x="482" y="404" class="axis" style="font-size:7.4px;fill:#1e293b">• Within Herbal-A/B, folios are highly reticulated (0.432-0.441)</text>')
+    lines.append('  <text x="482" y="426" class="axis" style="font-size:7.4px;fill:#1e293b">• Cleanest tree leaves: f78v/f78r (0.225); most hybrid: f113r (0.425)</text>')
+
+    lines.append('  <text x="28" y="490" class="note">Takeaway: Rosettes foldout optimizes 2x2 half-unfold coherence (p=0.0145); MS 408 shows sharp macro-clades with reticulated within-section herbal recombination.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -5166,6 +5291,11 @@ def generate_figures() -> list[Path]:
     r168 = json.loads((RESULTS_DIR / "exp168_physical_ink_seams_vs_lexical_seams.json").read_text(encoding="utf-8"))
     r169 = json.loads((RESULTS_DIR / "exp169_minimal_discrete_pfst_discovery.json").read_text(encoding="utf-8"))
     r170 = json.loads((RESULTS_DIR / "exp170_rosettes_topological_archaeology.json").read_text(encoding="utf-8"))
+    r171 = json.loads((RESULTS_DIR / "exp171_torus_coordinate_grid_and_axes.json").read_text(encoding="utf-8"))
+    r172 = json.loads((RESULTS_DIR / "exp172_nonequilibrium_probability_current.json").read_text(encoding="utf-8"))
+    r173 = json.loads((RESULTS_DIR / "exp173_modulation_spectrum_and_hurst.json").read_text(encoding="utf-8"))
+    r174 = json.loads((RESULTS_DIR / "exp174_rosettes_fold_state_archaeology.json").read_text(encoding="utf-8"))
+    r175 = json.loads((RESULTS_DIR / "exp175_phylogenetic_splits_network_reticulation.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -5210,6 +5340,8 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig40_exp163_165_quire20_msa_domino_pairs_and_ensemble.svg", build_fig40_exp163_165(r163, r164, r165)),
         (FIGURES_DIR / "fig41_exp166_168_torus_tda_and_physical_seams.svg", build_fig41_exp166_168(r166, r167, r168)),
         (FIGURES_DIR / "fig42_exp169_170_minimal_pfst_and_rosettes_topology.svg", build_fig42_exp169_170(r169, r170)),
+        (FIGURES_DIR / "fig43_exp171_173_torus_grid_noneq_current_and_modulation.svg", build_fig43_exp171_173(r171, r172, r173)),
+        (FIGURES_DIR / "fig44_exp174_175_fold_state_and_phylogenetic_splits.svg", build_fig44_exp174_175(r174, r175)),
     ]
     written = []
     for path, content in outputs:

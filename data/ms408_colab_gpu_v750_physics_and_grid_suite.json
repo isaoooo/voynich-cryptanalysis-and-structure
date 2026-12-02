@@ -1,0 +1,259 @@
+{
+  "gpu_device": "Tesla T4",
+  "elapsed_sec": 27.0,
+  "GPU_171_torus_grid_and_axes": {
+    "MS408_Voynich": {
+      "n_words": 64,
+      "t2_stress": 0.3976,
+      "axis1_best_k": 6,
+      "axis1_harmonic_R": 0.7221,
+      "axis2_best_k": 10,
+      "axis2_harmonic_R": 0.5901,
+      "mean_grid_harmonic_R": 0.6561,
+      "uniform_null_mean_R": 0.2112,
+      "grid_discreteness_perm_p": 0.002,
+      "ms408_axis_semantics": {
+        "axis1_vs_line_pos": {
+          "R": 0.3507,
+          "p": 0.02
+        },
+        "axis2_vs_line_pos": {
+          "R": 0.142,
+          "p": 0.519
+        },
+        "axis1_vs_currierB": {
+          "R": 0.3038,
+          "p": 0.0459
+        },
+        "axis2_vs_currierB": {
+          "R": 0.0354,
+          "p": 0.9641
+        },
+        "axis1_vs_word_len": {
+          "R": 0.1601,
+          "p": 0.4571
+        },
+        "axis2_vs_word_len": {
+          "R": 0.3937,
+          "p": 0.004
+        },
+        "axis1_vs_ends_y": {
+          "R": 0.3787,
+          "p": 0.014
+        },
+        "axis2_vs_ends_y": {
+          "R": 0.3527,
+          "p": 0.024
+        }
+      }
+    },
+    "Real_Nottingham_ABC_Music": {
+      "n_words": 64,
+      "t2_stress": 0.4433,
+      "axis1_best_k": 8,
+      "axis1_harmonic_R": 0.731,
+      "axis2_best_k": 8,
+      "axis2_harmonic_R": 0.5358,
+      "mean_grid_harmonic_R": 0.6334,
+      "uniform_null_mean_R": 0.2137,
+      "grid_discreteness_perm_p": 0.002
+    },
+    "Real_SMILES_Chemical": {
+      "n_words": 64,
+      "t2_stress": 0.4517,
+      "axis1_best_k": 4,
+      "axis1_harmonic_R": 0.8342,
+      "axis2_best_k": 12,
+      "axis2_harmonic_R": 0.3068,
+      "mean_grid_harmonic_R": 0.5705,
+      "uniform_null_mean_R": 0.2111,
+      "grid_discreteness_perm_p": 0.002
+    },
+    "Macer_Latin_Inflected": {
+      "n_words": 64,
+      "t2_stress": 0.4582,
+      "axis1_best_k": 10,
+      "axis1_harmonic_R": 0.1085,
+      "axis2_best_k": 4,
+      "axis2_harmonic_R": 0.9972,
+      "mean_grid_harmonic_R": 0.5528,
+      "uniform_null_mean_R": 0.2141,
+      "grid_discreteness_perm_p": 0.002
+    }
+  },
+  "GPU_172_nonequilibrium_probability_current": {
+    "MS408_Voynich": {
+      "n_top50_transitions": 911,
+      "obs_entropy_production_sigma": 0.36515,
+      "shuffle_null_sigma": 0.28562,
+      "excess_entropy_production_sigma": 0.07954,
+      "perm_p_200x": 0.005,
+      "net_current_asymmetry_ratio": 0.6422,
+      "n_positive_3cycles_top25": 70,
+      "top5_3word_cycles": [
+        {
+          "cycle": "daiin -> or -> chor -> daiin",
+          "min_edge_current_x1e3": 2.1954,
+          "sum_cycle_current_x1e3": 8.7816
+        },
+        {
+          "cycle": "daiin -> or -> chey -> daiin",
+          "min_edge_current_x1e3": 2.1954,
+          "sum_cycle_current_x1e3": 8.7816
+        },
+        {
+          "cycle": "daiin -> dar -> ar -> daiin",
+          "min_edge_current_x1e3": 2.1954,
+          "sum_cycle_current_x1e3": 8.7816
+        },
+        {
+          "cycle": "daiin -> dar -> chey -> daiin",
+          "min_edge_current_x1e3": 2.1954,
+          "sum_cycle_current_x1e3": 7.6839
+        },
+        {
+          "cycle": "daiin -> cthy -> dy -> daiin",
+          "min_edge_current_x1e3": 2.1954,
+          "sum_cycle_current_x1e3": 8.7816
+        }
+      ]
+    },
+    "Real_Nottingham_ABC_Music": {
+      "n_top50_transitions": 283,
+      "obs_entropy_production_sigma": 0.35595,
+      "shuffle_null_sigma": 0.17166,
+      "excess_entropy_production_sigma": 0.1843,
+      "perm_p_200x": 0.005,
+      "net_current_asymmetry_ratio": 0.9505,
+      "n_positive_3cycles_top25": 4,
+      "top5_3word_cycles": [
+        {
+          "cycle": "\"D\"d3 -> A3 -> e3 -> \"D\"d3",
+          "min_edge_current_x1e3": 7.0671,
+          "sum_cycle_current_x1e3": 24.735
+        },
+        {
+          "cycle": "\"D\"d3 -> fed -> edc -> \"D\"d3",
+          "min_edge_current_x1e3": 3.5336,
+          "sum_cycle_current_x1e3": 28.2686
+        },
+        {
+          "cycle": "fed -> edc -> \"G\"BAG -> fed",
+          "min_edge_current_x1e3": 3.5336,
+          "sum_cycle_current_x1e3": 17.6678
+        },
+        {
+          "cycle": "fed -> \"G\"Bcd -> def -> fed",
+          "min_edge_current_x1e3": 3.5336,
+          "sum_cycle_current_x1e3": 14.1343
+        }
+      ]
+    },
+    "Real_SMILES_Chemical": {
+      "n_top50_transitions": 658,
+      "obs_entropy_production_sigma": 0.62043,
+      "shuffle_null_sigma": 0.20987,
+      "excess_entropy_production_sigma": 0.41056,
+      "perm_p_200x": 0.005,
+      "net_current_asymmetry_ratio": 0.8237,
+      "n_positive_3cycles_top25": 16,
+      "top5_3word_cycles": [
+        {
+          "cycle": "Cl -> CC -> c1ccc -> Cl",
+          "min_edge_current_x1e3": 4.5593,
+          "sum_cycle_current_x1e3": 25.8359
+        },
+        {
+          "cycle": "Cl -> c1 -> Clc1ccc -> Cl",
+          "min_edge_current_x1e3": 4.5593,
+          "sum_cycle_current_x1e3": 45.5927
+        },
+        {
+          "cycle": "CC -> c1ccc -> cc1 -> CC",
+          "min_edge_current_x1e3": 4.5593,
+          "sum_cycle_current_x1e3": 18.2371
+        },
+        {
+          "cycle": "CC -> c1ccccc1 -> c2ccccc2 -> CC",
+          "min_edge_current_x1e3": 3.0395,
+          "sum_cycle_current_x1e3": 15.1976
+        },
+        {
+          "cycle": "Cl -> CC -> Clc1ccc -> Cl",
+          "min_edge_current_x1e3": 1.5198,
+          "sum_cycle_current_x1e3": 15.1976
+        }
+      ]
+    },
+    "Macer_Latin_Inflected": {
+      "n_top50_transitions": 640,
+      "obs_entropy_production_sigma": 0.79032,
+      "shuffle_null_sigma": 0.22985,
+      "excess_entropy_production_sigma": 0.56047,
+      "perm_p_200x": 0.005,
+      "net_current_asymmetry_ratio": 0.9344,
+      "n_positive_3cycles_top25": 27,
+      "top5_3word_cycles": [
+        {
+          "cycle": "si -> cum -> vino -> si",
+          "min_edge_current_x1e3": 4.6875,
+          "sum_cycle_current_x1e3": 137.5
+        },
+        {
+          "cycle": "si -> saepe -> solet -> si",
+          "min_edge_current_x1e3": 3.125,
+          "sum_cycle_current_x1e3": 29.6875
+        },
+        {
+          "cycle": "et -> sic -> juvat -> et",
+          "min_edge_current_x1e3": 3.125,
+          "sum_cycle_current_x1e3": 28.125
+        },
+        {
+          "cycle": "cum -> vino -> curat -> cum",
+          "min_edge_current_x1e3": 3.125,
+          "sum_cycle_current_x1e3": 128.125
+        },
+        {
+          "cycle": "hoc -> saepe -> solet -> hoc",
+          "min_edge_current_x1e3": 3.125,
+          "sum_cycle_current_x1e3": 15.625
+        }
+      ]
+    }
+  },
+  "GPU_173_modulation_spectrum_and_hurst": {
+    "MS408_Voynich": {
+      "n_words_sig": 4096,
+      "hurst_word_len_dfa": 0.6159,
+      "hurst_char_surprisal_dfa": 0.4525,
+      "psd_normalized_spectral_entropy": 0.9405,
+      "psd_peak_to_mean_ratio": 11.13,
+      "psd_low_to_high_freq_ratio": 1.11
+    },
+    "Real_Nottingham_ABC_Music": {
+      "n_words_sig": 4096,
+      "hurst_word_len_dfa": 0.7219,
+      "hurst_char_surprisal_dfa": 0.5114,
+      "psd_normalized_spectral_entropy": 0.9156,
+      "psd_peak_to_mean_ratio": 23.16,
+      "psd_low_to_high_freq_ratio": 1.341
+    },
+    "Real_SMILES_Chemical": {
+      "n_words_sig": 4096,
+      "hurst_word_len_dfa": 0.541,
+      "hurst_char_surprisal_dfa": 0.5999,
+      "psd_normalized_spectral_entropy": 0.945,
+      "psd_peak_to_mean_ratio": 9.9,
+      "psd_low_to_high_freq_ratio": 1.022
+    },
+    "Macer_Latin_Inflected": {
+      "n_words_sig": 4096,
+      "hurst_word_len_dfa": 0.4811,
+      "hurst_char_surprisal_dfa": 0.4381,
+      "psd_normalized_spectral_entropy": 0.9467,
+      "psd_peak_to_mean_ratio": 7.5,
+      "psd_low_to_high_freq_ratio": 0.899
+    }
+  }
+}

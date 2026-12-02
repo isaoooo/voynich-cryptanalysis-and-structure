@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 510" width="920" height="510" role="img" aria-label="Figure 43: 2D Torus Grid &amp; Axis Semantics (exp171), Non-Equilibrium Probability Current (exp172) &amp; Modulation Spectrum / Hurst (exp173)">
+  <title>Figure 43: 2D Torus Grid &amp; Axis Semantics (exp171), Non-Equilibrium Probability Current (exp172) &amp; Modulation Spectrum / Hurst (exp173)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="508" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 43 — 2D Torus Grid (exp171), Non-Equilibrium Probability Current (exp172) &amp; Modulation Spectrum / Hurst (exp173)</text>
+  <text x="28" y="53" class="note">MS 408 shows highest torus grid harmonic (0.656, axis2~word_len p=0.004), 7x lower entropy production with 70 3-cycles, and persistent Hurst H=0.616.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 2D Torus Grid Harmonic R_k (64 Words, exp171)</text>
+  <text x="184.0" y="122" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">MS408_Voynich</text>
+  <rect x="192.0" y="113" width="109.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="306.4" y="122" class="val" style="font-size:7.2px">R=0.656 (T2=0.398)</text>
+  <text x="184.0" y="152" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Real ABC_Music</text>
+  <rect x="192.0" y="143" width="105.6" height="10" rx="2" fill="#059669"/>
+  <text x="302.6" y="152" class="val" style="font-size:7.2px">R=0.633 (T2=0.443)</text>
+  <text x="184.0" y="182" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Real_SMILES_Chemica</text>
+  <rect x="192.0" y="173" width="95.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="292.1" y="182" class="val" style="font-size:7.2px">R=0.571 (T2=0.452)</text>
+  <text x="184.0" y="212" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Macer_Latin</text>
+  <rect x="192.0" y="203" width="92.1" height="10" rx="2" fill="#94a3b8"/>
+  <text x="289.1" y="212" class="val" style="font-size:7.2px">R=0.553 (T2=0.458)</text>
+  <text x="40" y="246" class="val" style="font-size:7.5px;fill:#dc2626">• MS 408 Axis 2 correlates with word length (R=0.394, p=0.0040)</text>
+  <rect x="24" y="276" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Word-Length DFA Hurst H &amp; PSD Peak (exp173)</text>
+  <text x="184.0" y="330" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Real ABC_Music</text>
+  <rect x="192.0" y="321" width="112.8" height="10" rx="2" fill="#059669"/>
+  <text x="309.8" y="330" class="val" style="font-size:7.2px">H=0.722 | Peak=23.2x</text>
+  <text x="184.0" y="360" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">MS408_Voynich</text>
+  <rect x="192.0" y="351" width="96.2" height="10" rx="2" fill="#dc2626"/>
+  <text x="293.2" y="360" class="val" style="font-size:7.2px">H=0.616 | Peak=11.1x</text>
+  <text x="184.0" y="390" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Real_SMILES_Chemica</text>
+  <rect x="192.0" y="381" width="84.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="281.5" y="390" class="val" style="font-size:7.2px">H=0.541 | Peak=9.9x</text>
+  <text x="184.0" y="420" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Macer_Latin</text>
+  <rect x="192.0" y="411" width="75.2" height="10" rx="2" fill="#94a3b8"/>
+  <text x="272.2" y="420" class="val" style="font-size:7.2px">H=0.481 | Peak=7.5x</text>
+  <text x="40" y="454" class="axis" style="font-size:7.4px;fill:#1e293b">• MS 408 (H=0.616, LF/HF=1.11) sits between ABC Music (0.722) &amp; Latin (0.481)</text>
+  <rect x="466" y="68" width="430" height="406" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Non-Equilibrium Entropy Production &amp; 3-Cycles (exp172)</text>
+  <text x="618.0" y="134" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Macer_Latin</text>
+  <rect x="626.0" y="124" width="131.1" height="12" rx="2" fill="#94a3b8"/>
+  <text x="763.1" y="134" class="val" style="font-size:7.3px">sigma=+0.5605</text>
+  <text x="626.0" y="150" class="axis" style="font-size:7.2px;fill:#475569">Asym=0.934 | Directed 3-Cycles=27</text>
+  <text x="618.0" y="188" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Real_SMILES_Chemica</text>
+  <rect x="626.0" y="178" width="96.0" height="12" rx="2" fill="#2563eb"/>
+  <text x="728.0" y="188" class="val" style="font-size:7.3px">sigma=+0.4106</text>
+  <text x="626.0" y="204" class="axis" style="font-size:7.2px;fill:#475569">Asym=0.824 | Directed 3-Cycles=16</text>
+  <text x="618.0" y="242" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Real ABC_Music</text>
+  <rect x="626.0" y="232" width="43.1" height="12" rx="2" fill="#059669"/>
+  <text x="675.1" y="242" class="val" style="font-size:7.3px">sigma=+0.1843</text>
+  <text x="626.0" y="258" class="axis" style="font-size:7.2px;fill:#475569">Asym=0.951 | Directed 3-Cycles=4</text>
+  <text x="618.0" y="296" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408_Voynich</text>
+  <rect x="626.0" y="286" width="18.6" height="12" rx="2" fill="#dc2626"/>
+  <text x="650.6" y="296" class="val" style="font-size:7.3px">sigma=+0.0795</text>
+  <text x="626.0" y="312" class="axis" style="font-size:7.2px;fill:#475569">Asym=0.642 | Directed 3-Cycles=70</text>
+  <text x="482" y="374" class="val" style="font-size:7.6px;fill:#dc2626">• MS 408 has 7.0x LOWER entropy production than Latin (0.080 vs 0.560)</text>
+  <text x="482" y="396" class="val" style="font-size:7.6px;fill:#059669">• Yet 70 directed 3-word cycles (vs ABC 4, SMILES 16, Latin 27)!</text>
+  <text x="482" y="418" class="axis" style="font-size:7.4px;fill:#1e293b">• Signature of a dense, near-reversible cyclic state/table traversal</text>
+  <text x="28" y="494" class="note">Takeaway: Physics &amp; signal diagnostics converge — MS 408 behaves like a near-reversible cyclic tabular/state network with persistent H=0.616 modulation.</text>
+</svg>

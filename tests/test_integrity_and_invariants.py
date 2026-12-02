@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 171):
+        for i in range(1, 176):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -260,6 +260,8 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig40_exp163_165_quire20_msa_domino_pairs_and_ensemble.svg",
             "figures/fig41_exp166_168_torus_tda_and_physical_seams.svg",
             "figures/fig42_exp169_170_minimal_pfst_and_rosettes_topology.svg",
+            "figures/fig43_exp171_173_torus_grid_noneq_current_and_modulation.svg",
+            "figures/fig44_exp174_175_fold_state_and_phylogenetic_splits.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -308,6 +310,8 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig40_exp163_165_quire20_msa_domino_pairs_and_ensemble.svg",
                         "figures/fig41_exp166_168_torus_tda_and_physical_seams.svg",
                         "figures/fig42_exp169_170_minimal_pfst_and_rosettes_topology.svg",
+                        "figures/fig43_exp171_173_torus_grid_noneq_current_and_modulation.svg",
+                        "figures/fig44_exp174_175_fold_state_and_phylogenetic_splits.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -990,6 +994,16 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertLess(r169["s16_even_bpc"], 2.0)
         r170 = json.loads((ROOT / "results/exp170_rosettes_topological_archaeology.json").read_text(encoding="utf-8"))
         self.assertLess(r170["rosettes_centralization_vs_er_p"], 0.01)
+        r171 = json.loads((ROOT / "results/exp171_torus_coordinate_grid_and_axes.json").read_text(encoding="utf-8"))
+        self.assertLess(r171["ms408_grid_perm_p"], 0.01)
+        r172 = json.loads((ROOT / "results/exp172_nonequilibrium_probability_current.json").read_text(encoding="utf-8"))
+        self.assertGreater(r172["ms408_n_positive_3cycles"], 50)
+        r173 = json.loads((ROOT / "results/exp173_modulation_spectrum_and_hurst.json").read_text(encoding="utf-8"))
+        self.assertGreater(r173["ms408_hurst_word_len"], 0.55)
+        r174 = json.loads((ROOT / "results/exp174_rosettes_fold_state_archaeology.json").read_text(encoding="utf-8"))
+        self.assertLess(r174["p_4panel_2x2_gt_null"], 0.05)
+        r175 = json.loads((ROOT / "results/exp175_phylogenetic_splits_network_reticulation.json").read_text(encoding="utf-8"))
+        self.assertTrue(r175["ms408_more_tree_like_than_macer"])
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

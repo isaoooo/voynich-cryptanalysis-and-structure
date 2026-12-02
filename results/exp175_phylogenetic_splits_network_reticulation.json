@@ -1,0 +1,156 @@
+{
+  "n_folios_evaluated": 201,
+  "ms408_all_folios_mean_delta": 0.3338,
+  "ms408_all_folios_sd_delta": 0.2692,
+  "macer_latin_herbal_mean_delta": 0.4715,
+  "macer_latin_herbal_sd_delta": 0.2741,
+  "random_metric_null_mean_delta": 0.4241,
+  "additive_tree_theoretical_delta": 0.0,
+  "ms408_more_tree_like_than_macer": true,
+  "by_section": {
+    "Herbal_A": {
+      "n_folios": 95,
+      "mean_delta_score": 0.4409,
+      "sd_delta": 0.277
+    },
+    "Herbal_B": {
+      "n_folios": 32,
+      "mean_delta_score": 0.4321,
+      "sd_delta": 0.2791
+    },
+    "Balneological_B": {
+      "n_folios": 19,
+      "mean_delta_score": 0.4128,
+      "sd_delta": 0.2716
+    },
+    "Starred_Recipes_B": {
+      "n_folios": 25,
+      "mean_delta_score": 0.3777,
+      "sd_delta": 0.2802
+    }
+  },
+  "top10_most_reticulated_seam_folios": [
+    {
+      "folio": "f113r",
+      "section": "S",
+      "dialect": "B",
+      "delta_score": 0.4254
+    },
+    {
+      "folio": "f51v",
+      "section": "H",
+      "dialect": "A",
+      "delta_score": 0.4202
+    },
+    {
+      "folio": "f54v",
+      "section": "H",
+      "dialect": "A",
+      "delta_score": 0.4179
+    },
+    {
+      "folio": "f56v",
+      "section": "H",
+      "dialect": "A",
+      "delta_score": 0.4121
+    },
+    {
+      "folio": "f27v",
+      "section": "H",
+      "dialect": "A",
+      "delta_score": 0.4099
+    },
+    {
+      "folio": "f44r",
+      "section": "H",
+      "dialect": "A",
+      "delta_score": 0.4051
+    },
+    {
+      "folio": "f58r",
+      "section": "S",
+      "dialect": "A",
+      "delta_score": 0.404
+    },
+    {
+      "folio": "f89r2",
+      "section": "P",
+      "dialect": "A",
+      "delta_score": 0.4033
+    },
+    {
+      "folio": "f95r2",
+      "section": "H",
+      "dialect": "B",
+      "delta_score": 0.4027
+    },
+    {
+      "folio": "f38r",
+      "section": "H",
+      "dialect": "A",
+      "delta_score": 0.4008
+    }
+  ],
+  "top10_most_tree_like_folios": [
+    {
+      "folio": "f78v",
+      "section": "B",
+      "dialect": "B",
+      "delta_score": 0.225
+    },
+    {
+      "folio": "f78r",
+      "section": "B",
+      "dialect": "B",
+      "delta_score": 0.2301
+    },
+    {
+      "folio": "f108v",
+      "section": "S",
+      "dialect": "B",
+      "delta_score": 0.2447
+    },
+    {
+      "folio": "f83r",
+      "section": "B",
+      "dialect": "B",
+      "delta_score": 0.247
+    },
+    {
+      "folio": "f106r",
+      "section": "S",
+      "dialect": "B",
+      "delta_score": 0.2498
+    },
+    {
+      "folio": "f107r",
+      "section": "S",
+      "dialect": "B",
+      "delta_score": 0.2524
+    },
+    {
+      "folio": "f76v",
+      "section": "B",
+      "dialect": "B",
+      "delta_score": 0.253
+    },
+    {
+      "folio": "f84r",
+      "section": "B",
+      "dialect": "B",
+      "delta_score": 0.2561
+    },
+    {
+      "folio": "f80r",
+      "section": "B",
+      "dialect": "B",
+      "delta_score": 0.2594
+    },
+    {
+      "folio": "f83v",
+      "section": "B",
+      "dialect": "B",
+      "delta_score": 0.2599
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "gpu_device": "Tesla T4",
+  "corpora": {
+    "MS408_Voynich": {
+      "n_words": 64,
+      "t2_stress": 0.3976,
+      "axis1_best_k": 6,
+      "axis1_harmonic_R": 0.7221,
+      "axis2_best_k": 10,
+      "axis2_harmonic_R": 0.5901,
+      "mean_grid_harmonic_R": 0.6561,
+      "uniform_null_mean_R": 0.2112,
+      "grid_discreteness_perm_p": 0.002,
+      "ms408_axis_semantics": {
+        "axis1_vs_line_pos": {
+          "R": 0.3507,
+          "p": 0.02
+        },
+        "axis2_vs_line_pos": {
+          "R": 0.142,
+          "p": 0.519
+        },
+        "axis1_vs_currierB": {
+          "R": 0.3038,
+          "p": 0.0459
+        },
+        "axis2_vs_currierB": {
+          "R": 0.0354,
+          "p": 0.9641
+        },
+        "axis1_vs_word_len": {
+          "R": 0.1601,
+          "p": 0.4571
+        },
+        "axis2_vs_word_len": {
+          "R": 0.3937,
+          "p": 0.004
+        },
+        "axis1_vs_ends_y": {
+          "R": 0.3787,
+          "p": 0.014
+        },
+        "axis2_vs_ends_y": {
+          "R": 0.3527,
+          "p": 0.024
+        }
+      }
+    },
+    "Real_Nottingham_ABC_Music": {
+      "n_words": 64,
+      "t2_stress": 0.4433,
+      "axis1_best_k": 8,
+      "axis1_harmonic_R": 0.731,
+      "axis2_best_k": 8,
+      "axis2_harmonic_R": 0.5358,
+      "mean_grid_harmonic_R": 0.6334,
+      "uniform_null_mean_R": 0.2137,
+      "grid_discreteness_perm_p": 0.002
+    },
+    "Real_SMILES_Chemical": {
+      "n_words": 64,
+      "t2_stress": 0.4517,
+      "axis1_best_k": 4,
+      "axis1_harmonic_R": 0.8342,
+      "axis2_best_k": 12,
+      "axis2_harmonic_R": 0.3068,
+      "mean_grid_harmonic_R": 0.5705,
+      "uniform_null_mean_R": 0.2111,
+      "grid_discreteness_perm_p": 0.002
+    },
+    "Macer_Latin_Inflected": {
+      "n_words": 64,
+      "t2_stress": 0.4582,
+      "axis1_best_k": 10,
+      "axis1_harmonic_R": 0.1085,
+      "axis2_best_k": 4,
+      "axis2_harmonic_R": 0.9972,
+      "mean_grid_harmonic_R": 0.5528,
+      "uniform_null_mean_R": 0.2141,
+      "grid_discreteness_perm_p": 0.002
+    }
+  },
+  "ms408_grid_harmonic_R": 0.6561,
+  "ms408_grid_perm_p": 0.002,
+  "ms408_strongest_axis_feature": "axis2_vs_word_len",
+  "ms408_strongest_axis_R": 0.3937,
+  "ms408_strongest_axis_p": 0.004
+}

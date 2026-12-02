@@ -172,6 +172,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r165 = load("exp165_zodiac_rosettes_and_4transcriber_ensemble.json")
     r168 = load("exp168_physical_ink_seams_vs_lexical_seams.json")
     r170 = load("exp170_rosettes_topological_archaeology.json")
+    r171 = load("exp171_torus_coordinate_grid_and_axes.json")
+    r172 = load("exp172_nonequilibrium_probability_current.json")
+    r174 = load("exp174_rosettes_fold_state_archaeology.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -436,6 +439,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp168_conjoint_bifolio_ink_unity_null", "null_result", float(r168["conjoint_ink_unity_mw_p"])),
         ("exp170A_rosettes_centralization_vs_erdos_renyi_perm", "positive_claim", float(r170["rosettes_centralization_vs_er_p"])),
         ("exp170C_rosettes_graph_degree_vs_wordlen_null", "null_result", float(r170["graph_degree_vs_wordlen_p"])),
+        ("exp171_torus_grid_harmonic_vs_uniform_perm", "positive_claim", float(r171["ms408_grid_perm_p"])),
+        ("exp171_torus_axis2_vs_wordlen_perm", "positive_claim", float(r171["ms408_strongest_axis_p"])),
+        ("exp172_noneq_entropy_production_sigma_perm", "positive_claim", float(r172["ms408_sigma_perm_p"])),
+        ("exp174_rosettes_4panel_half_unfold_coherence_perm", "positive_claim", float(r174["p_4panel_2x2_gt_null"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
