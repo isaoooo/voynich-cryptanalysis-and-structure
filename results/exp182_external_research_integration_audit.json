@@ -1,0 +1,109 @@
+{
+  "experiment": "Exp182_External_Research_Direct_Integration_Audit",
+  "182A_timm_schinner_2020_official_self_citation": {
+    "source": "TorstenTimm/SelfCitationTextgenerator (MIT License, official generated_text.txt, 1,200 lines)",
+    "MS408_1200_lines": {
+      "n_lines": 1189,
+      "n_words": 8114,
+      "inline_ending_onset_mi_bits": 0.1797,
+      "wrap_ending_onset_mi_bits": 0.0856,
+      "wrap_mi_retention_pct": 47.63,
+      "line_final_m_ary_enrich": 4.123,
+      "schnakenberg_sigma": 1.9238,
+      "directed_3word_cycles": 310,
+      "cross_half_slot_r_pos": 0.6318,
+      "n_shared_slot_words": 117,
+      "ecc_5gram": {
+        "erasure_top1_pct": 67.81,
+        "blind_sub_detect_pct": 70.39,
+        "blind_sub_correct_pct": 50.21
+      }
+    },
+    "Timm_Schinner_Official": {
+      "n_lines": 1189,
+      "n_words": 10810,
+      "inline_ending_onset_mi_bits": 0.0239,
+      "wrap_ending_onset_mi_bits": 0.0469,
+      "wrap_mi_retention_pct": 196.26,
+      "line_final_m_ary_enrich": 4.731,
+      "schnakenberg_sigma": 1.5294,
+      "directed_3word_cycles": 686,
+      "cross_half_slot_r_pos": 0.5266,
+      "n_shared_slot_words": 142,
+      "ecc_5gram": {
+        "erasure_top1_pct": 78.57,
+        "blind_sub_detect_pct": 69.33,
+        "blind_sub_correct_pct": 54.2
+      }
+    }
+  },
+  "182B_antenore_voynich_toolkit_replication": {
+    "source": "antenore/voynich-toolkit (MIT License)",
+    "simple_gallows_tkpf": {
+      "para_start_pct": 52.43,
+      "para_cont_pct": 44.96,
+      "z_score": 6.839,
+      "p_value": 7.966e-12
+    },
+    "split_gallows_cth_ckh_cph_cfh": {
+      "para_start_pct": 6.96,
+      "para_cont_pct": 5.77,
+      "z_score": 2.312,
+      "p_value": 0.02075
+    },
+    "unattributed_hand_question_section_C_text_bigram_cos": {
+      "Hand_1": 0.0,
+      "Hand_2": 0.0,
+      "Hand_3": 0.0,
+      "Hand_4": 0.0,
+      "Hand_5": 0.0
+    },
+    "best_text_match_for_unknown_section_C": "Hand_1"
+  },
+  "182C_averyanov_2026_zodiac_2letter_sigla": {
+    "source": "Vitaly Averyanov (2026, Paper II: Thirty Names per Sign, Zenodo 21761982)",
+    "n_zodiac_labels": 327,
+    "top5_2letter_sigla": [
+      [
+        "ot",
+        83
+      ],
+      [
+        "ok",
+        73
+      ],
+      [
+        "ch",
+        19
+      ],
+      [
+        "ar",
+        14
+      ],
+      [
+        "oe",
+        14
+      ]
+    ],
+    "zodiac_top5_sigla_share_pct": 62.08,
+    "prose_top5_prefix_share_pct": 53.71,
+    "clockwise_adjacent_sigla_match_pct": 15.87,
+    "within_folio_shuffle_null_pct": 17.06,
+    "clockwise_sigla_priming_perm_p": 0.79207
+  },
+  "headline_metrics": {
+    "ms408_5gram_ecc_pct": 50.21,
+    "timm_official_5gram_ecc_pct": 54.2,
+    "timm_official_wrap_retention_pct": 196.26,
+    "ms408_wrap_retention_pct": 47.63,
+    "timm_official_line_final_m_enrich": 4.731,
+    "ms408_line_final_m_enrich": 4.123,
+    "timm_official_slot_r_pos": 0.5266,
+    "ms408_slot_r_pos": 0.6318,
+    "simple_gallows_para_start_z": 6.839,
+    "split_gallows_para_start_z": 2.312,
+    "unknown_section_C_best_hand": "Hand_1",
+    "zodiac_top5_sigla_share_pct": 62.08,
+    "zodiac_clockwise_sigla_perm_p": 0.79207
+  }
+}

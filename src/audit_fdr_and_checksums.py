@@ -178,6 +178,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r177 = load("exp177_conservation_laws_and_ledger_balance.json")
     r179 = load("exp179_ecc_audit_and_self_repair.json")
     r181 = load("exp181_parchment_provenance_archaeology.json")
+    r182 = load("exp182_external_research_integration_audit.json")
+    r183 = load("exp183_parchment_block_audit_and_skin_order.json")
+    r184 = load("exp184_codex_event_stratigraphy.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -452,6 +455,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp181_parchment_recto_verso_perm", "positive_claim", float(r181["headline_metrics"]["recto_verso_perm_p"])),
         ("exp181_parchment_conjoint_bifolio_within_quire_perm", "positive_claim", float(r181["headline_metrics"]["conjoint_bifolio_within_quire_perm_p"])),
         ("exp181_parchment_batch_vs_currier_nmi_perm", "positive_claim", float(r181["headline_metrics"]["batch_vs_currier_perm_p"])),
+        ("exp182B_simple_gallows_para_start_z", "positive_claim", float(r182["182B_antenore_voynich_toolkit_replication"]["simple_gallows_tkpf"]["p_value"])),
+        ("exp182C_zodiac_clockwise_sigla_null", "null_result", float(r182["headline_metrics"]["zodiac_clockwise_sigla_perm_p"])),
+        ("exp183A_parchment_rv_leaf_block_perm", "positive_claim", float(r183["headline_metrics"]["rv_leaf_block_p"])),
+        ("exp183A_parchment_conjoint_leaf_block_perm", "positive_claim", float(r183["headline_metrics"]["conjoint_leaf_block_p"])),
+        ("exp183A_parchment_grayscale6d_conjoint_leaf_block_perm", "positive_claim", float(r183["headline_metrics"]["grayscale_6d_conjoint_leaf_block_p"])),
+        ("exp183C_cross_quire_skin_vs_lex_mantel_null", "null_result", float(r183["headline_metrics"]["cross_quire_skin_vs_lex_p"])),
+        ("exp184A_facing_page_mirror_offset_block_perm", "positive_claim", float(r184["headline_metrics"]["mirror_offset_block_p"])),
+        ("exp184B_all_folios_paint_over_ink_null", "null_result", float(r184["headline_metrics"]["paint_over_ink_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 182):
+        for i in range(1, 185):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -264,6 +264,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig44_exp174_175_fold_state_and_phylogenetic_splits.svg",
             "figures/fig45_exp176_178_ecc_conservation_and_manuscript_genesis.svg",
             "figures/fig46_exp179_181_ecc_repair_5workshops_and_parchment.svg",
+            "figures/fig47_exp182_184_external_integration_leafblock_and_stratigraphy.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -316,6 +317,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig44_exp174_175_fold_state_and_phylogenetic_splits.svg",
                         "figures/fig45_exp176_178_ecc_conservation_and_manuscript_genesis.svg",
             "figures/fig46_exp179_181_ecc_repair_5workshops_and_parchment.svg",
+            "figures/fig47_exp182_184_external_integration_leafblock_and_stratigraphy.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1023,6 +1025,12 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r181 = json.loads((ROOT / "results/exp181_parchment_provenance_archaeology.json").read_text(encoding="utf-8"))
         self.assertLess(r181["headline_metrics"]["recto_verso_perm_p"], 0.01)
         self.assertLess(r181["headline_metrics"]["conjoint_bifolio_within_quire_perm_p"], 0.05)
+        r182 = json.loads((ROOT / "results/exp182_external_research_integration_audit.json").read_text(encoding="utf-8"))
+        self.assertGreater(r182["headline_metrics"]["timm_official_wrap_retention_pct"], 100.0)
+        r183 = json.loads((ROOT / "results/exp183_parchment_block_audit_and_skin_order.json").read_text(encoding="utf-8"))
+        self.assertLess(r183["headline_metrics"]["conjoint_leaf_block_p"], 0.01)
+        r184 = json.loads((ROOT / "results/exp184_codex_event_stratigraphy.json").read_text(encoding="utf-8"))
+        self.assertLess(r184["headline_metrics"]["mirror_offset_block_p"], 0.01)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

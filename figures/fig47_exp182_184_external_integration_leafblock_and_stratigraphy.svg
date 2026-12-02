@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 47: External Research Integration (exp182), Parchment Leaf-Block Audit &amp; Skin-Order Collision (exp183) &amp; Codex Event Stratigraphy (exp184)">
+  <title>Figure 47: External Research Integration (exp182), Parchment Leaf-Block Audit &amp; Skin-Order Collision (exp183) &amp; Codex Event Stratigraphy (exp184)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 47 — External Integration (exp182), Leaf-Block Parchment &amp; Skin-Order (exp183) &amp; Event Stratigraphy (exp184)</text>
+  <text x="28" y="53" class="note">Timm official output fails wrap-reset (196.3% vs 47.6%); leaf-block conjoint survives even grayscale-6D (p=0.021); facing mirror-offset z=+3.46 (p=0.00033).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Official Timm-Schinner (2020) vs MS 408 (exp182A)</text>
+  <text x="38" y="120" class="axis" style="font-size:7.5px;fill:#1e293b">5-gram ECC: MS 408</text>
+  <rect x="190" y="109" width="77.8" height="14" rx="3" fill="#2563eb"/>
+  <text x="272.8" y="120" class="val" style="font-size:7.3px">50.2%</text>
+  <text x="38" y="147" class="axis" style="font-size:7.5px;fill:#1e293b">5-gram ECC: Timm Official</text>
+  <rect x="190" y="136" width="84.0" height="14" rx="3" fill="#059669"/>
+  <text x="279.0" y="147" class="val" style="font-size:7.3px">54.2%</text>
+  <text x="38" y="174" class="axis" style="font-size:7.5px;fill:#1e293b">Wrap MI Retent.: MS 408</text>
+  <rect x="190" y="163" width="35.2" height="14" rx="3" fill="#2563eb"/>
+  <text x="230.2" y="174" class="val" style="font-size:7.3px">47.6% (reset)</text>
+  <text x="38" y="201" class="axis" style="font-size:7.5px;fill:#1e293b">Wrap MI Retent.: Timm Off.</text>
+  <rect x="190" y="190" width="144.9" height="14" rx="3" fill="#dc2626"/>
+  <text x="339.9" y="201" class="val" style="font-size:7.3px">196.3% (FAIL!)</text>
+  <text x="38" y="228" class="axis" style="font-size:7.5px;fill:#1e293b">Antenore Simple Gallows z</text>
+  <rect x="190" y="217" width="106.0" height="14" rx="3" fill="#7c3aed"/>
+  <text x="301.0" y="228" class="val" style="font-size:7.3px">z=+6.84 (split +2.31)</text>
+  <text x="38" y="256" class="note" style="font-size:7.3px">Averyanov Zodiac 2-char top-5 sigla=62.1% (clockwise adj. null p=0.792).</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Parchment Leaf-Block Permutation Audit (exp183A)</text>
+  <text x="480" y="120" class="axis" style="font-size:7.5px;fill:#1e293b">Recto-Verso (Comb 70:30)</text>
+  <rect x="632" y="109" width="136.9" height="14" rx="3" fill="#2563eb"/>
+  <text x="773.9" y="120" class="val" style="font-size:7.2px">z=+9.44, p=0.00033</text>
+  <text x="480" y="147" class="axis" style="font-size:7.5px;fill:#1e293b">Conjoint Bifolio (70:30)</text>
+  <rect x="632" y="136" width="43.8" height="14" rx="3" fill="#059669"/>
+  <text x="680.8" y="147" class="val" style="font-size:7.2px">z=+3.02, p=0.00267</text>
+  <text x="480" y="174" class="axis" style="font-size:7.5px;fill:#1e293b">Conjoint (DINOv2 Only)</text>
+  <rect x="632" y="163" width="13.8" height="14" rx="3" fill="#0284c7"/>
+  <text x="650.8" y="174" class="val" style="font-size:7.2px">z=+0.95, p=0.1776</text>
+  <text x="480" y="201" class="axis" style="font-size:7.5px;fill:#1e293b">Conjoint (Grayscale-6D)</text>
+  <rect x="632" y="190" width="30.3" height="14" rx="3" fill="#7c3aed"/>
+  <text x="667.3" y="201" class="val" style="font-size:7.2px">z=+2.09, p=0.0213</text>
+  <text x="480" y="228" class="axis" style="font-size:7.5px;fill:#1e293b">k=3..10 Currier NMI Min</text>
+  <rect x="632" y="217" width="69.5" height="14" rx="3" fill="#d97706"/>
+  <text x="706.5" y="228" class="val" style="font-size:7.2px">NMI&gt;=0.192 (all p&lt;=0.001)</text>
+  <text x="480" y="256" class="note" style="font-size:7.3px">Zero pair-independence assumption: leaf/bifolio labels permuted strictly inside quires.</text>
+  <rect x="24" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Skin Order vs. Current Binding Order (exp183C)</text>
+  <text x="38" y="338" class="axis" style="font-size:7.6px;fill:#1e293b">Current Binding Order</text>
+  <rect x="190" y="327" width="164.7" height="15" rx="3" fill="#2563eb"/>
+  <text x="359.7" y="338" class="val" style="font-size:7.4px">adj cos=0.3205</text>
+  <text x="38" y="368" class="axis" style="font-size:7.6px;fill:#1e293b">Spectral Skin Order (1D)</text>
+  <rect x="190" y="357" width="149.6" height="15" rx="3" fill="#059669"/>
+  <text x="344.6" y="368" class="val" style="font-size:7.4px">adj cos=0.2911</text>
+  <text x="38" y="398" class="axis" style="font-size:7.6px;fill:#1e293b">Greedy Nearest-Skin Path</text>
+  <rect x="190" y="387" width="141.9" height="15" rx="3" fill="#0284c7"/>
+  <text x="336.9" y="398" class="val" style="font-size:7.4px">adj cos=0.2762</text>
+  <text x="38" y="428" class="axis" style="font-size:7.6px;fill:#1e293b">Random Folio Order Null</text>
+  <rect x="190" y="417" width="118.6" height="15" rx="3" fill="#94a3b8"/>
+  <text x="313.6" y="428" class="val" style="font-size:7.4px">adj cos=0.2307</text>
+  <text x="38" y="470" class="note" style="font-size:7.3px">Skin-only order beats random (p=0.0005), but Binding Order wins; X-quire Mantel r=+0.052 (p=0.086).</text>
+  <rect x="466" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. Codex Event Stratigraphy: Mirror Offset &amp; Ink-Paint (exp184)</text>
+  <text x="480" y="334" class="axis" style="font-size:7.5px;fill:#1e293b">Facing Mirror-Offset (z)</text>
+  <rect x="634" y="323" width="99.8" height="14" rx="3" fill="#2563eb"/>
+  <text x="738.8" y="334" class="val" style="font-size:7.2px">z=+3.46, p=0.00033 (68 pairs)</text>
+  <text x="480" y="361" class="axis" style="font-size:7.5px;fill:#1e293b">Paint/Ink: Balneo (n=19)</text>
+  <rect x="634" y="350" width="97.3" height="14" rx="3" fill="#059669"/>
+  <text x="736.3" y="361" class="val" style="font-size:7.2px">84.2% pos (+2.82 chr)</text>
+  <text x="480" y="388" class="axis" style="font-size:7.5px;fill:#1e293b">Paint/Ink: Herbal A (n=87)</text>
+  <rect x="634" y="377" width="77.1" height="14" rx="3" fill="#0284c7"/>
+  <text x="716.1" y="388" class="val" style="font-size:7.2px">66.7% pos (+0.46 chr)</text>
+  <text x="480" y="415" class="axis" style="font-size:7.5px;fill:#1e293b">Paint/Ink: Herbal B (n=24)</text>
+  <rect x="634" y="404" width="52.9" height="14" rx="3" fill="#f59e0b"/>
+  <text x="691.9" y="415" class="val" style="font-size:7.2px">45.8% pos (-0.02 chr)</text>
+  <text x="480" y="442" class="axis" style="font-size:7.5px;fill:#1e293b">Paint/Ink: All 164 Leaves</text>
+  <rect x="634" y="431" width="71.2" height="14" rx="3" fill="#64748b"/>
+  <text x="710.2" y="442" class="val" style="font-size:7.2px">61.6% pos (global p=0.204)</text>
+  <text x="480" y="470" class="note" style="font-size:7.3px">Facing mirror-offset independently validates physical leaf adjacency; Balneo shows strong paint-over-ink.</text>
+  <text x="28" y="505" class="note">Takeaway: External benchmarks pinpoint line-wrap reset as Timm-Schinner's Achilles heel; leaf-block &amp; mirror-offset physics confirm MS 408's bound quire structure.</text>
+</svg>

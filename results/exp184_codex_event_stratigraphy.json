@@ -1,0 +1,167 @@
+{
+  "experiment": "Exp184_Codex_Event_Stratigraphy_MirrorOffset_and_InkPaintOrder",
+  "184A_facing_page_mirror_offset_transfer": {
+    "n_facing_openings": 68,
+    "n_within_quire_nonfacing_pairs": 526,
+    "mean_facing_mirror_corr": 0.0641,
+    "mean_nonfacing_mirror_corr": 0.03289,
+    "delta": 0.03121,
+    "within_quire_block_z": 3.455,
+    "within_quire_block_perm_p": 0.00033,
+    "top5_strongest_openings": [
+      {
+        "quire": "B",
+        "verso": "f15v",
+        "recto": "f16r",
+        "verso_num": 15,
+        "recto_num": 16,
+        "is_facing_opening": true,
+        "mirror_offset_corr": 0.25343
+      },
+      {
+        "quire": "C",
+        "verso": "f23v",
+        "recto": "f24r",
+        "verso_num": 23,
+        "recto_num": 24,
+        "is_facing_opening": true,
+        "mirror_offset_corr": 0.20683
+      },
+      {
+        "quire": "A",
+        "verso": "f5v",
+        "recto": "f6r",
+        "verso_num": 5,
+        "recto_num": 6,
+        "is_facing_opening": true,
+        "mirror_offset_corr": 0.19252
+      },
+      {
+        "quire": "D",
+        "verso": "f29v",
+        "recto": "f30r",
+        "verso_num": 29,
+        "recto_num": 30,
+        "is_facing_opening": true,
+        "mirror_offset_corr": 0.19088
+      },
+      {
+        "quire": "G",
+        "verso": "f55v",
+        "recto": "f56r",
+        "verso_num": 55,
+        "recto_num": 56,
+        "is_facing_opening": true,
+        "mirror_offset_corr": 0.18303
+      }
+    ],
+    "bottom5_weakest_openings": [
+      {
+        "quire": "M",
+        "verso": "f83v",
+        "recto": "f84r",
+        "verso_num": 83,
+        "recto_num": 84,
+        "is_facing_opening": true,
+        "mirror_offset_corr": -0.08432
+      },
+      {
+        "quire": "G",
+        "verso": "f49v",
+        "recto": "f50r",
+        "verso_num": 49,
+        "recto_num": 50,
+        "is_facing_opening": true,
+        "mirror_offset_corr": -0.09968
+      },
+      {
+        "quire": "E",
+        "verso": "f39v",
+        "recto": "f40r",
+        "verso_num": 39,
+        "recto_num": 40,
+        "is_facing_opening": true,
+        "mirror_offset_corr": -0.10721
+      },
+      {
+        "quire": "E",
+        "verso": "f34v",
+        "recto": "f35r",
+        "verso_num": 34,
+        "recto_num": 35,
+        "is_facing_opening": true,
+        "mirror_offset_corr": -0.10847
+      },
+      {
+        "quire": "F",
+        "verso": "f42v",
+        "recto": "f43r",
+        "verso_num": 42,
+        "recto_num": 43,
+        "is_facing_opening": true,
+        "mirror_offset_corr": -0.17734
+      }
+    ]
+  },
+  "184B_ink_vs_paint_overlap_stratigraphy": {
+    "n_illustrated_folios": 164,
+    "mean_chroma_excess_ov_minus_clean": 0.299,
+    "pct_folios_paint_over_ink_positive": 61.59,
+    "mean_bleed_ratio": -1.1712,
+    "sign_flip_perm_p": 0.20376,
+    "by_section": {
+      "B": {
+        "n_folios": 19,
+        "mean_chroma_excess": 2.817,
+        "pct_folios_positive_excess": 84.2,
+        "mean_bleed_ratio": 0.2273
+      },
+      "H_?": {
+        "n_folios": 2,
+        "mean_chroma_excess": -5.615,
+        "pct_folios_positive_excess": 0.0,
+        "mean_bleed_ratio": -5.5408
+      },
+      "H_A": {
+        "n_folios": 87,
+        "mean_chroma_excess": 0.46,
+        "pct_folios_positive_excess": 66.7,
+        "mean_bleed_ratio": -1.3059
+      },
+      "H_B": {
+        "n_folios": 24,
+        "mean_chroma_excess": -0.019,
+        "pct_folios_positive_excess": 45.8,
+        "mean_bleed_ratio": -1.2637
+      },
+      "P": {
+        "n_folios": 5,
+        "mean_chroma_excess": -6.713,
+        "pct_folios_positive_excess": 20.0,
+        "mean_bleed_ratio": -6.9035
+      },
+      "S": {
+        "n_folios": 25,
+        "mean_chroma_excess": 0.095,
+        "pct_folios_positive_excess": 56.0,
+        "mean_bleed_ratio": -0.2068
+      },
+      "T": {
+        "n_folios": 2,
+        "mean_chroma_excess": -0.81,
+        "pct_folios_positive_excess": 50.0,
+        "mean_bleed_ratio": -0.8378
+      }
+    }
+  },
+  "headline_metrics": {
+    "n_facing_openings": 68,
+    "mirror_offset_delta": 0.03121,
+    "mirror_offset_block_z": 3.455,
+    "mirror_offset_block_p": 0.00033,
+    "n_overlap_folios": 164,
+    "paint_over_ink_mean_chroma_excess": 0.299,
+    "paint_over_ink_pct_positive": 61.59,
+    "paint_over_ink_perm_p": 0.20376
+  }
+}

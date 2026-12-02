@@ -65,3 +65,10 @@ Source: *Voynich.nu* Interlinear / IVTFF 2.0 Archive curated by René Zandbergen
 ## 4. Yale Beinecke MS 408 Digital Facsimile Derived Descriptors (`data/ms408_*.json`)
 
 - **`ms408_folio_visual_descriptors.json` & `ms408_line_margins_and_dinov2.json`**: Extracted from the public-domain high-resolution digital facsimile of MS 408 (*The Voynich Manuscript*) courtesy of Yale University's Beinecke Rare Book and Manuscript Library (`https://collections.library.yale.edu/catalog/2002046`, Public Domain). `DINOv2-ViT-S/14` visual features were computed using Meta AI's open `dinov2_vits14` weights (Apache-2.0 License).
+
+### Torsten Timm & Andreas Schinner — Self-Citation Text Generator Official Output (`data/external_benchmarks/timm_schinner_official_generated_text.txt`)
+- **Source**: `https://github.com/TorstenTimm/SelfCitationTextgenerator` (`executable/generate/generated_text.txt`), accompanying Timm, T. & Schinner, A. (2020), *A possible generating algorithm of the Voynich manuscript*, *Cryptologia* 44(1), 1–19.
+- **License**: MIT License. Used strictly as an unmodified external benchmark corpus in `exp182`.
+
+### Antenore — `voynich-toolkit` & Vitaly Averyanov (2026) — `voynich.site`
+- **Sources**: `https://github.com/antenore/voynich-toolkit` (MIT License) and Vitaly Averyanov (2026), Zenodo DOIs `10.5281/zenodo.21761191` & `10.5281/zenodo.21761982`. Referenced for independent cross-team hypothesis verification (gallows paragraph markers, unattributed Hand `?` Section C attribution, and zodiac 2-letter sigla hypothesis) in `exp182`.

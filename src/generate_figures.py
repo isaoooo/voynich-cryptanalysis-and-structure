@@ -5298,6 +5298,96 @@ def build_fig46_exp179_181(r179: dict, r180: dict, r181: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig47_exp182_184(r182: dict, r183: dict, r184: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 47: External Research Integration (exp182), Parchment Leaf-Block Audit & Skin-Order Collision (exp183) & Codex Event Stratigraphy (exp184)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 47 — External Integration (exp182), Leaf-Block Parchment &amp; Skin-Order (exp183) &amp; Event Stratigraphy (exp184)</text>')
+    lines.append('  <text x="28" y="53" class="note">Timm official output fails wrap-reset (196.3% vs 47.6%); leaf-block conjoint survives even grayscale-6D (p=0.021); facing mirror-offset z=+3.46 (p=0.00033).</text>')
+
+    # Panel A (Top-Left): exp182A Timm & Schinner Official Output vs MS 408
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Official Timm-Schinner (2020) vs MS 408 (exp182A)</text>')
+    hm82 = r182["headline_metrics"]
+    rows_a = [
+        ("5-gram ECC: MS 408", hm82["ms408_5gram_ecc_pct"], 100.0, f"{hm82['ms408_5gram_ecc_pct']:.1f}%", "#2563eb"),
+        ("5-gram ECC: Timm Official", hm82["timm_official_5gram_ecc_pct"], 100.0, f"{hm82['timm_official_5gram_ecc_pct']:.1f}%", "#059669"),
+        ("Wrap MI Retent.: MS 408", hm82["ms408_wrap_retention_pct"], 210.0, f"{hm82['ms408_wrap_retention_pct']:.1f}% (reset)", "#2563eb"),
+        ("Wrap MI Retent.: Timm Off.", hm82["timm_official_wrap_retention_pct"], 210.0, f"{hm82['timm_official_wrap_retention_pct']:.1f}% (FAIL!)", "#dc2626"),
+        ("Antenore Simple Gallows z", hm82["simple_gallows_para_start_z"], 10.0, f"z=+{hm82['simple_gallows_para_start_z']:.2f} (split +{hm82['split_gallows_para_start_z']:.2f})", "#7c3aed"),
+    ]
+    for idx, (lbl, val, vmax, txt, col) in enumerate(rows_a):
+        yc = 116 + idx * 27
+        bw = min(max((val / vmax) * 155.0, 8.0), 160.0)
+        lines.append(f'  <text x="38" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="190" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{190 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{txt}</text>')
+    lines.append(f'  <text x="38" y="256" class="note" style="font-size:7.3px">Averyanov Zodiac 2-char top-5 sigla={hm82["zodiac_top5_sigla_share_pct"]:.1f}% (clockwise adj. null p={hm82["zodiac_clockwise_sigla_perm_p"]:.3f}).</text>')
+
+    # Panel B (Top-Right): exp183A Strict Leaf-Block Permutation Audit
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Parchment Leaf-Block Permutation Audit (exp183A)</text>')
+    ba = r183["183A_leaf_block_permutation_and_ablation"]
+    rows_b = [
+        ("Recto-Verso (Comb 70:30)", ba["Combined_70_30"]["recto_verso_leaf_block"]["block_z"], 10.0, f"z=+{ba['Combined_70_30']['recto_verso_leaf_block']['block_z']:.2f}, p={ba['Combined_70_30']['recto_verso_leaf_block']['leaf_block_perm_p']:.5f}", "#2563eb"),
+        ("Conjoint Bifolio (70:30)", ba["Combined_70_30"]["conjoint_bifolio_within_quire_leaf_block"]["leaf_block_z"], 10.0, f"z=+{ba['Combined_70_30']['conjoint_bifolio_within_quire_leaf_block']['leaf_block_z']:.2f}, p={ba['Combined_70_30']['conjoint_bifolio_within_quire_leaf_block']['leaf_block_perm_p']:.5f}", "#059669"),
+        ("Conjoint (DINOv2 Only)", ba["DINOv2_Only_384D"]["conjoint_bifolio_within_quire_leaf_block"]["leaf_block_z"], 10.0, f"z=+{ba['DINOv2_Only_384D']['conjoint_bifolio_within_quire_leaf_block']['leaf_block_z']:.2f}, p={ba['DINOv2_Only_384D']['conjoint_bifolio_within_quire_leaf_block']['leaf_block_perm_p']:.4f}", "#0284c7"),
+        ("Conjoint (Grayscale-6D)", ba["Grayscale_Texture_6D_ColorStripped"]["conjoint_bifolio_within_quire_leaf_block"]["leaf_block_z"], 10.0, f"z=+{ba['Grayscale_Texture_6D_ColorStripped']['conjoint_bifolio_within_quire_leaf_block']['leaf_block_z']:.2f}, p={ba['Grayscale_Texture_6D_ColorStripped']['conjoint_bifolio_within_quire_leaf_block']['leaf_block_perm_p']:.4f}", "#7c3aed"),
+        ("k=3..10 Currier NMI Min", r183["headline_metrics"]["k_sweep_currier_min_nmi"] * 25.0, 10.0, f"NMI&gt;={r183['headline_metrics']['k_sweep_currier_min_nmi']:.3f} (all p&lt;=0.001)", "#d97706"),
+    ]
+    for idx, (lbl, val, vmax, txt, col) in enumerate(rows_b):
+        yc = 116 + idx * 27
+        bw = min(max((max(val, 0.2) / vmax) * 145.0, 10.0), 150.0)
+        lines.append(f'  <text x="480" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="632" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{632 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{txt}</text>')
+    lines.append('  <text x="480" y="256" class="note" style="font-size:7.3px">Zero pair-independence assumption: leaf/bifolio labels permuted strictly inside quires.</text>')
+
+    # Panel C (Bottom-Left): exp183C Skin Order vs Current Binding Order
+    lines.append('  <rect x="24" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Skin Order vs. Current Binding Order (exp183C)</text>')
+    hm83 = r183["headline_metrics"]
+    rows_c = [
+        ("Current Binding Order", hm83["binding_order_adj_lex"], "#2563eb"),
+        ("Spectral Skin Order (1D)", hm83["spectral_skin_order_adj_lex"], "#059669"),
+        ("Greedy Nearest-Skin Path", hm83["greedy_skin_order_adj_lex"], "#0284c7"),
+        ("Random Folio Order Null", hm83["random_order_adj_lex"], "#94a3b8"),
+    ]
+    for idx, (lbl, val, col) in enumerate(rows_c):
+        yc = 334 + idx * 30
+        bw = min(max((val / 0.36) * 185.0, 10.0), 190.0)
+        lines.append(f'  <text x="38" y="{yc + 4}" class="axis" style="font-size:7.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="190" y="{yc - 7}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{190 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">adj cos={val:.4f}</text>')
+    lines.append(f'  <text x="38" y="470" class="note" style="font-size:7.3px">Skin-only order beats random (p=0.0005), but Binding Order wins; X-quire Mantel r={hm83["cross_quire_skin_vs_lex_r"]:+.3f} (p={hm83["cross_quire_skin_vs_lex_p"]:.3f}).</text>')
+
+    # Panel D (Bottom-Right): exp184 Codex Event Stratigraphy
+    lines.append('  <rect x="466" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Codex Event Stratigraphy: Mirror Offset &amp; Ink-Paint (exp184)</text>')
+    hm84 = r184["headline_metrics"]
+    sec84 = r184["184B_ink_vs_paint_overlap_stratigraphy"]["by_section"]
+    rows_d = [
+        ("Facing Mirror-Offset (z)", hm84["mirror_offset_block_z"], 4.5, f"z=+{hm84['mirror_offset_block_z']:.2f}, p={hm84['mirror_offset_block_p']:.5f} (68 pairs)", "#2563eb"),
+        ("Paint/Ink: Balneo (n=19)", sec84["B"]["pct_folios_positive_excess"] / 25.0, 4.5, f"{sec84['B']['pct_folios_positive_excess']:.1f}% pos (+{sec84['B']['mean_chroma_excess']:.2f} chr)", "#059669"),
+        ("Paint/Ink: Herbal A (n=87)", sec84["H_A"]["pct_folios_positive_excess"] / 25.0, 4.5, f"{sec84['H_A']['pct_folios_positive_excess']:.1f}% pos (+{sec84['H_A']['mean_chroma_excess']:.2f} chr)", "#0284c7"),
+        ("Paint/Ink: Herbal B (n=24)", sec84["H_B"]["pct_folios_positive_excess"] / 25.0, 4.5, f"{sec84['H_B']['pct_folios_positive_excess']:.1f}% pos ({sec84['H_B']['mean_chroma_excess']:+.2f} chr)", "#f59e0b"),
+        ("Paint/Ink: All 164 Leaves", hm84["paint_over_ink_pct_positive"] / 25.0, 4.5, f"{hm84['paint_over_ink_pct_positive']:.1f}% pos (global p={hm84['paint_over_ink_perm_p']:.3f})", "#64748b"),
+    ]
+    for idx, (lbl, val, vmax, txt, col) in enumerate(rows_d):
+        yc = 330 + idx * 27
+        bw = min(max((val / vmax) * 130.0, 10.0), 135.0)
+        lines.append(f'  <text x="480" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="634" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{634 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{txt}</text>')
+    lines.append('  <text x="480" y="470" class="note" style="font-size:7.3px">Facing mirror-offset independently validates physical leaf adjacency; Balneo shows strong paint-over-ink.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Takeaway: External benchmarks pinpoint line-wrap reset as Timm-Schinner\'s Achilles heel; leaf-block &amp; mirror-offset physics confirm MS 408\'s bound quire structure.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -5468,6 +5558,9 @@ def generate_figures() -> list[Path]:
     r179 = json.loads((RESULTS_DIR / "exp179_ecc_audit_and_self_repair.json").read_text(encoding="utf-8"))
     r180 = json.loads((RESULTS_DIR / "exp180_five_workshop_showdown.json").read_text(encoding="utf-8"))
     r181 = json.loads((RESULTS_DIR / "exp181_parchment_provenance_archaeology.json").read_text(encoding="utf-8"))
+    r182 = json.loads((RESULTS_DIR / "exp182_external_research_integration_audit.json").read_text(encoding="utf-8"))
+    r183 = json.loads((RESULTS_DIR / "exp183_parchment_block_audit_and_skin_order.json").read_text(encoding="utf-8"))
+    r184 = json.loads((RESULTS_DIR / "exp184_codex_event_stratigraphy.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -5516,6 +5609,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig44_exp174_175_fold_state_and_phylogenetic_splits.svg", build_fig44_exp174_175(r174, r175)),
         (FIGURES_DIR / "fig45_exp176_178_ecc_conservation_and_manuscript_genesis.svg", build_fig45_exp176_178(r176, r177, r178)),
         (FIGURES_DIR / "fig46_exp179_181_ecc_repair_5workshops_and_parchment.svg", build_fig46_exp179_181(r179, r180, r181)),
+        (FIGURES_DIR / "fig47_exp182_184_external_integration_leafblock_and_stratigraphy.svg", build_fig47_exp182_184(r182, r183, r184)),
     ]
     written = []
     for path, content in outputs:
