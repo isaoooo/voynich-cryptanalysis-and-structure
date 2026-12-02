@@ -1,0 +1,58 @@
+{
+  "gpu_device": "Tesla T4",
+  "total_runtime_sec": 97.4,
+  "GPU_135_binarized_zero_eva_visual_grammar": {
+    "n_binarized_glyphs": 3495,
+    "n_folios": 64,
+    "K": 40,
+    "within_line_excess_mi_bits": 0.15271,
+    "within_line_perm_p": 0.00249,
+    "line_wrap_excess_mi_bits": 0.03412,
+    "line_wrap_perm_p": 0.1596,
+    "wrap_retention_pct": 22.34,
+    "visual_slot_all_even_n": 1095,
+    "visual_slot_all_even_r": 0.0732,
+    "visual_slot_all_even_p": 0.015388867996187043,
+    "visual_slot_oov_even_n": 280,
+    "visual_slot_oov_even_r": 0.1157,
+    "visual_slot_oov_even_p": 0.05315113028751333
+  },
+  "GPU_136_gromov_wasserstein_graph_geometry": {
+    "Macer_Floridus_11c": {
+      "gw_distance_vs_ms408": 0.192523,
+      "mean_pairwise_dist": 0.668
+    },
+    "Apicius_Recipes": {
+      "gw_distance_vs_ms408": 0.237971,
+      "mean_pairwise_dist": 0.707
+    },
+    "Pliny_NatHist": {
+      "gw_distance_vs_ms408": 0.067149,
+      "mean_pairwise_dist": 0.438
+    },
+    "Isidore_Herbs": {
+      "gw_distance_vs_ms408": 0.145028,
+      "mean_pairwise_dist": 0.5912
+    },
+    "Vitruvius_Arch_NegCtrl": {
+      "gw_distance_vs_ms408": 0.0945,
+      "mean_pairwise_dist": 0.5188
+    },
+    "Null_Shuffled_MS408": {
+      "gw_distance_vs_ms408": 0.036861,
+      "mean_pairwise_dist": 0.166
+    }
+  },
+  "GPU_137_rope_single_model_window_scaling": {
+    "n_params": 1793706,
+    "window_bpc": {
+      "W=16": 1.94831,
+      "W=32": 1.9213,
+      "W=64": 1.89536,
+      "W=128": 1.88158,
+      "W=256": 1.87424,
+      "W=512": 1.86942,
+      "W=1024": 1.93327
+    }
+  }
+}

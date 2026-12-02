@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 135):
+        for i in range(1, 139):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -250,6 +250,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg",
             "figures/fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg",
             "figures/fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg",
+            "figures/fig33_exp135_138_binarized_zero_eva_gw_rope_window_and_pigment_em.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -288,6 +289,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg",
                         "figures/fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg",
                         "figures/fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg",
+                        "figures/fig33_exp135_138_binarized_zero_eva_gw_rope_window_and_pigment_em.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -885,8 +887,22 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r134["134A_constrained_em_decipherment_attempt"]["Real_MS408_BlindEven_vs_Macer_k30"]["relational_perm_p"], 0.05)
 
         self.assertTrue((ROOT / "docs/index.html").is_file())
+        self.assertIn("<option>R3_LATE</option>", (ROOT / "docs/index.html").read_text(encoding="utf-8"))
         self.assertTrue((ROOT / "paper/main.tex").is_file())
         self.assertTrue((ROOT / "paper/numbers.tex").is_file())
+        self.assertTrue((ROOT / "paper/references.bib").is_file())
+
+        r135 = json.loads((ROOT / "results/exp135_binarized_zero_eva_visual_grammar.json").read_text(encoding="utf-8"))
+        self.assertLess(r135["135_binarized_zero_eva_visual_grammar"]["within_line_perm_p"], 0.01)
+        self.assertGreater(r135["135_binarized_zero_eva_visual_grammar"]["line_wrap_perm_p"], 0.05)
+
+        r137 = json.loads((ROOT / "results/exp137_rope_single_model_window_scaling.json").read_text(encoding="utf-8"))
+        self.assertLess(r137["window_bpc"]["W=64"], r137["window_bpc"]["W=16"])
+        self.assertLess(r137["window_bpc"]["W=512"], r137["window_bpc"]["W=64"])
+
+        r138 = json.loads((ROOT / "results/exp138_pigment_palette_and_soft_em_audit.json").read_text(encoding="utf-8"))
+        self.assertEqual(r138["138A_scribe1_herbal_pigment_palette_audit"]["n_top50_stems_surviving_bh_fdr_005"], 0)
+        self.assertGreater(r138["138B_many_to_many_soft_sinkhorn_em"]["PosCtrl_Encrypted_Macer"]["top3_recall_pct"], 45.0)
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
         cr_path = ROOT / "src/verify_core_claims_cleanroom.py"

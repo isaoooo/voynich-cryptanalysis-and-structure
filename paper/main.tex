@@ -1,8 +1,9 @@
 \documentclass[11pt,twocolumn]{article}
-\usepackage[margin=0.85in]{geometry}
+\usepackage[margin=0.8in]{geometry}
 \usepackage{booktabs}
 \usepackage{hyperref}
 \usepackage{amsmath}
+\usepackage{natbib}
 \input{numbers.tex}
 
 \title{\textbf{Autonomous Line-Level Structure, Causal Neural Circuits, and Zero-Transcription Visual Invariants in the Voynich Manuscript (MS 408)}}
@@ -13,23 +14,56 @@
 \maketitle
 
 \begin{abstract}
-We present a deterministic, \NumExperiments{}-experiment computational, codicological, mechanistic-interpretability, and computer-vision verification suite on Yale Beinecke MS 408 (the Voynich Manuscript), accompanied by \NumFigures{} vector figures, a standalone zero-import clean-room verifier, and an automated crib-screening CLI. Across \NumPrimaryTests{} primary inferential tests (\NumPosGlobalFDR{}/\NumPosClaims{} positive claims surviving global BH-FDR $< 0.05$, \NumPosFamilyFDR{}/\NumPosClaims{} surviving hierarchical claim-family BH-FDR $< 0.05$, and 20/20 surviving both BH-FDR and Holm--Bonferroni $< 0.05$ in a frozen core registry), we establish four converging regularities while claiming \emph{zero} historical plaintext words: (1) the physical line functions as an autonomous left-to-right syntactic record whose cross-word boundary coupling resets at mid-paragraph line wraps---an invariant we reproduce directly from raw Yale Beinecke PDF ink pixels quantized by \texttt{DINOv2-ViT-S/14} with zero human EVA transcription (\ExpOneTwoNineKFortyRet{} wrap retention at $K=40$, Exp.~129); (2) sub-stem morphology generalizes blindly to globally first-occurrence singletons on unseen Even Quires ($r = +\ExpOneTwoFivePeeledR{}$ peeled / $+\ExpOneTwoFiveRawR{}$ raw, Exp.~125) and is causally wired inside a trained Transformer's Sparse Autoencoder (ablating 12 \texttt{rel\_pos} features degrades loss by $+\ExpOneTwoThreeAblatePos{}$ vs.\ $+\ExpOneTwoThreeAblateRand{}$ b/ch for random controls, Exp.~123); (3) full-folio \texttt{DINOv2} ink manifolds classify Davis's five scribes blind (\ExpOneTwoFourAcc{}, Exp.~124), whereas restricting strictly to low-saturation text-only bands collapses accuracy to null (\ExpOneTwoNineTextBandAcc{}, Exp.~129B), exposing illustration/section confounds in page-level visual scribe attribution; and (4) scaling a 6-layer Transformer from 1-line (\ExpOneThreeZeroCtxSixFour{} b/ch) to full-page context (\ExpOneThreeZeroCtxTenTwoFour{} b/ch, Exp.~130) alongside a constrained structural-prior EM decipherment attempt (Positive Control: \ExpOneThreeFourPosAcc{} Top-1 recovery vs.\ MS 408 blind relational $z = \ExpOneThreeFourMSRelZ{}$, Exp.~134) defines a sharp epistemic boundary: structural regularity is indisputable, whereas lexical decipherment remains formally underdetermined absent external bilingual cribs.
+We present a deterministic, \NumExperiments{}-experiment computational, codicological, mechanistic-interpretability, and computer-vision verification suite on Yale Beinecke MS 408 (the Voynich Manuscript), accompanied by \NumFigures{} vector figures, a standalone zero-import clean-room verifier, an interactive browser explorer (\texttt{docs/index.html}), and an automated crib-screening CLI. Across \NumPrimaryTests{} primary inferential tests (\NumPosGlobalFDR{}/\NumPosClaims{} positive claims surviving global BH-FDR $< 0.05$, \NumPosFamilyFDR{}/\NumPosClaims{} surviving hierarchical claim-family BH-FDR $< 0.05$, and 20/20 surviving both BH-FDR and Holm--Bonferroni $< 0.05$ in a frozen core registry), we establish four converging regularities while claiming \emph{zero} historical plaintext words: (1) the physical line acts as an autonomous left-to-right syntactic record whose cross-word boundary coupling resets at mid-paragraph line wraps---reproduced directly from raw Yale Beinecke PDF ink pixels quantized by \texttt{DINOv2-ViT-S/14} with zero human EVA transcription (\ExpOneTwoNineKFortyRet{} raw retention, Exp.~129A), and confirmed under strict black-and-white binarization and fixed-height normalization (In-Line MI $+\ExpOneThreeFiveInLineMI{}$\,b, $p=0.0025$ vs.\ Wrap MI $+\ExpOneThreeFiveWrapMI{}$\,b, $p=\ExpOneThreeFiveWrapP{}$; Odd$\to$Even visual word slot $r=\ExpOneThreeFiveSlotR{}$, Exp.~135); (2) sub-stem morphology generalizes blindly to globally first-occurrence singletons ($r = +\ExpOneTwoFivePeeledR{}$ peeled / $+\ExpOneTwoFiveRawR{}$ raw, Exp.~125), is causally wired inside a Sparse Autoencoder (ablating 12 \texttt{rel\_pos} features degrades loss by $+\ExpOneTwoThreeAblatePos{}$ vs.\ $+\ExpOneTwoThreeAblateRand{}$\,b/ch random, Exp.~123), and preserves same-slot residual co-occurrence ($r=+\ExpOneThreeThreeNodeR{}$, 2,000$\times$ stem-node Mantel $p=\ExpOneThreeThreeNodeP{}$, Exp.~133A); (3) single-model RoPE inference-window scaling confirms that 67\% of predictive gain occurs within one line ($W=16 \to 64$: $\ExpOneThreeSevenWSixteen{} \to \ExpOneThreeSevenWSixtyFour{}$\,b/ch) with modest caching out to $W=512$ ($\ExpOneThreeSevenWFiveTwelve{}$\,b/ch, matching Exp.~126's \ExpOneTwoSixHalfLife{}-line half-life); and (4) constrained Hungarian-EM and soft Sinkhorn-EM decipherment attempts crack encrypted \emph{Macer Floridus} (\ExpOneThreeFourPosAcc{} Top-1, \ExpOneThreeEightPosTopThree{} Top-3) while remaining diffuse on blind MS 408 ($z = \ExpOneThreeFourMSRelZ{}$, Exp.~134/138), while dominant pigment palettes show 0/50 FDR hits on Herbal stems ($\min q = \ExpOneThreeEightPigMinQ{}$, Exp.~138A).
 \end{abstract}
 
-\section{Introduction and Epistemic Scope}
-Prior computational studies of MS 408 have established distinctive character entropy, line-boundary anomalies, Currier A/B dialect splits, Davis's five scribal hands, and Layfield \& Davis's singulion codicology. Yet two methodological gaps have persisted: (i) reliance on human transliterations (EVA) without pixel-level verification, and (ii) conflation of statistical fit with plaintext decipherment. This archive separates reproducible structural invariants from undecidable historical identifications across \NumExperiments{} scripted experiments (\texttt{reproduce\_all.py}), explicitly recording both strong positive replications and honest self-corrections (e.g., our non-circular falsification of line-interior post-\texttt{-m/-g} slot resets at $p = \ExpOneTwoOneNullP{}$ in Exp.~121B).
+\section{Introduction and Prior Scholarship}
+Computational studies of MS 408 have established Currier's A/B dialect split and line-boundary anomalies \citep{currier1976new}, word-internal slot templates and low conditional entropy \citep{reddy2011what}, five scribal hands \citep{davis2020how}, self-citation dynamics \citep{timm2020possible,bowern2021linguistics}, mechanical Cardan-grille baselines \citep{rugg2004elegant}, the verbose homophonic Naibbe cipher \citep{greshko2025naibbe}, and singulion bifolium codicology \citep{layfield2026singulion}. This archive separates reproducible structural invariants from undecidable historical identifications across \NumExperiments{} scripted experiments (\texttt{reproduce\_all.py}), explicitly recording honest self-corrections (e.g., non-circular falsification of interior post-\texttt{-m/-g} resets at $p = \ExpOneTwoOneNullP{}$, Exp.~121B, and paint-free text-band 5-scribe LOQO dropping from \ExpOneTwoFourAcc{} to \ExpOneTwoNineTextBandAcc{}, Exp.~129B).
 
-\section{Core Empirical Findings}
-\subsection{Line Autonomy Confirmed Without Human Transcription}
-On held-out Even Quires, conditioning a normalized character 4-gram model on 5-slot line position and within-line domino transitions saves $+\ExpSeventyNineMDLSaved{}$ net MDL/BIC bits across 8/8 quires (Exp.~79B), while a normalized procedural role-graph model saves $+\ExpNinetyBitsSaved{}$ raw bits over a word bigram LM (Exp.~90). Crucially, Exp.~129 eliminates transliteration bias altogether: segmenting raw ink glyphs directly from pure text bands of the public-domain Yale Beinecke MS 408 PDF and quantizing \texttt{DINOv2-ViT-S/14} embeddings into $K \in \{25, 40, 60\}$ visual alphabets reproduces the mid-paragraph line-break reset directly on raw pixels (\ExpOneTwoNineKFortyRet{} wrap retention at $K=40$).
+\section{Zero-Transcription Visual Verification (Exp.~129 \& 135)}
+To eliminate human transliteration bias, we segmented ink glyphs directly from horizontal text bands of the public-domain Yale Beinecke MS 408 PDF and quantized \texttt{DINOv2-ViT-S/14} embeddings into $K=40$ visual clusters (Table~\ref{tab:zeroeva}). Crucially, Exp.~135 applies per-folio adaptive binarization (pure black-on-white) and fixed-height normalization ($140$\,px centered on a $224\times 224$ canvas), physically eliminating illumination, parchment tint, and line-height continuity leaks. Even under strict binarization, within-line coupling matches EVA's exact magnitude ($+\ExpOneThreeFiveInLineMI{}$\,b, $p=0.0025$), line-wrap coupling collapses to statistical null ($+\ExpOneThreeFiveWrapMI{}$\,b, $p=\ExpOneThreeFiveWrapP{}$), and visual word morphology trained on Odd Quires predicts blind Even-Quire line position ($r=\ExpOneThreeFiveSlotR{}$, $p=0.0154$).
 
-\subsection{Productive Sub-Stem Generalization and Causal SAE Circuits}
-Restricting evaluation to globally first-occurrence singletons appearing for the first time in MS 408 on Blind Even Quires yields $r = +\ExpOneTwoFivePeeledR{}$ (peeled) and $r = +\ExpOneTwoFiveRawR{}$ (raw, folio-clustered bootstrap 95\% CI, Exp.~125). Within-folio lexical caching decays monotonically with line lag at an exponential half-life of \ExpOneTwoSixHalfLife{} lines (Exp.~126). Mechanistically, zero-ablating 12 \texttt{rel\_pos} features in a $128 \to 512$ Sparse Autoencoder degrades cross-entropy by $+\ExpOneTwoThreeAblatePos{}$ b/ch (22.0$\times$ random controls $+\ExpOneTwoThreeAblateRand{}$), and activation steering causally lifts both \texttt{-m} and newline probabilities (Exp.~123).
+\begin{table}[t]
+\centering
+\caption{Zero-EVA raw-pixel vs.\ strictly binarized visual glyph invariants ($K=40$, zero human transcription).}
+\label{tab:zeroeva}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Regime & In-Line MI & Wrap MI ($p$) & Retention \\
+\midrule
+Raw RGB Patches (Exp.~129A) & $+1.0208$\,b & $+0.0246$\,b ($0.302$) & \ExpOneTwoNineKFortyRet{} \\
+Binarized + Norm.\ (Exp.~135) & $+\ExpOneThreeFiveInLineMI{}$\,b & $+\ExpOneThreeFiveWrapMI{}$\,b ($\ExpOneThreeFiveWrapP{}$) & $22.3\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
 
-\subsection{Full-Page Context Horizon and Constrained Decipherment Boundary}
-Scaling a 6-layer $d=256$ Causal Transformer from \texttt{ctx=64} (\ExpOneThreeZeroCtxSixFour{} b/ch) to \texttt{ctx=1024} (\ExpOneThreeZeroCtxTenTwoFour{} b/ch, Exp.~130) directly tests long-range page structure beyond local caching. Finally, combining all known structural priors into a Hungarian--EM decipherment solver recovers \ExpOneThreeFourPosAcc{} exact Top-1 plaintext words on encrypted \emph{Macer Floridus} controls while yielding only relational $z = \ExpOneThreeFourMSRelZ{}$ on blind MS 408 (Exp.~134), confirming that unanchored statistical alignment cannot cross the semantic barrier without external bilingual cribs.
+\section{Causal SAE Circuits, RoPE Horizon \& Residual Semantics}
+On held-out Even Quires, conditioning a normalized character 4-gram LM on 5-slot line position and within-line domino transitions saves $+\ExpSeventyNineMDLSaved{}$ net MDL/BIC bits (Exp.~79B), while a normalized procedural role-graph model saves $+\ExpNinetyBitsSaved{}$ raw bits over a word bigram LM (Exp.~90). Globally first-occurrence singletons on Blind Even Quires preserve sub-stem predictability ($r = +\ExpOneTwoFivePeeledR{}$ peeled / $+\ExpOneTwoFiveRawR{}$ raw, Exp.~125). Zero-ablating 12 \texttt{rel\_pos} features in a $128 \to 512$ Sparse Autoencoder degrades cross-entropy by $+\ExpOneTwoThreeAblatePos{}$\,b/ch ($22.0\times$ random controls $+\ExpOneTwoThreeAblateRand{}$, Exp.~123).
 
-\section{Reproducibility and Open Artifacts}
-All code, SHA-256-verified datasets (\texttt{data/SHA256SUMS.txt}), interactive browser explorer (\texttt{docs/index.html}), clean-room verifier (\texttt{src/verify\_core\_claims\_cleanroom.py}), and crib-screening CLI (\texttt{voynich\_crib\_test.py}) are archived under the MIT license.
+To resolve training-budget confounds in Exp.~130 (\ExpOneThreeZeroCtxSixFour{} vs.\ \ExpOneThreeZeroCtxTenTwoFour{}\,b/ch), Exp.~137 trains a single 4-layer $d=192$ RoPE Causal Transformer and evaluates inference windows $W \in \{16,\dots,1024\}$ on identical weights (Table~\ref{tab:rope}): 67\% of total improvement occurs inside a single line ($W=16 \to 64$), with diminishing lexical-cache gains out to $W=512$ ($\ExpOneThreeSevenWFiveTwelve{}$\,b/ch, consistent with Exp.~126's \ExpOneTwoSixHalfLife{}-line half-life). After controlling both slot ($|\Delta\text{pos}| \le 0.05$) and dialect (Currier B), stem-pair co-occurrence still persists blind ($r = +\ExpOneThreeThreeNodeR{}$, 2,000$\times$ stem-node Mantel $p = \ExpOneThreeThreeNodeP{}$, Exp.~133A).
 
+\begin{table}[t]
+\centering
+\caption{Single-model RoPE inference-window scaling (Exp.~137) and constrained EM decipherment boundary (Exp.~134 \& 138).}
+\label{tab:rope}
+\footnotesize
+\begin{tabular}{@{}lc@{}}
+\toprule
+Metric (Blind Even Quires) & Value \\
+\midrule
+RoPE Single Model $W=16 \to 64 \to 512$ & $\ExpOneThreeSevenWSixteen{} \to \ExpOneThreeSevenWSixtyFour{} \to \ExpOneThreeSevenWFiveTwelve{}$\,b/ch \\
+Hungarian-EM PosCtrl (Enc.\ Macer, held-out) & \ExpOneThreeFourPosAcc{} Top-1, $\text{RelZ}=+6.99$ (PASS) \\
+Hungarian-EM Real MS 408 (Blind Even) & $\text{RelZ}=\ExpOneThreeFourMSRelZ{}$ ($p=0.254$, BORDER) \\
+Soft Sinkhorn-EM PosCtrl Top-3 Recall & \ExpOneThreeEightPosTopThree{} (Ent.\ $3.47$\,b vs.\ MS408 $4.13$\,b) \\
+Scribe-1 Herbal Pigment Palette vs.\ Top-50 Stems & $0/50$ BH-FDR ($\min q = \ExpOneThreeEightPigMinQ{}$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Epistemic Boundary and Open Reproducibility}
+Combining all known structural priors into Hungarian-EM (Exp.~134) and many-to-many soft Sinkhorn-EM (Exp.~138B) reliably recovers plaintext on encrypted \emph{Macer Floridus} controls yet remains diffuse on MS 408. Meanwhile, Scribe-1 Herbal pigment palettes show zero FDR-surviving associations with content stems (Exp.~138A). Structural regularity is indisputable across text, neural circuits, and raw binarized pixels; lexical decipherment remains formally underdetermined absent external bilingual cribs. All code, SHA-256 manifests (\texttt{data/SHA256SUMS.txt}), interactive explorer (\texttt{docs/index.html}), and verification scripts are openly archived under the MIT license.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
 \end{document}

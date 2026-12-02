@@ -122,11 +122,13 @@ def run_exp134() -> dict:
     dec_true = {v: k for k, v in enc_map.items()}
     enc_macer_even = [[enc_map[w] for w in ln] for ln in macer_even]
 
-    # Run identical constrained Hungarian-EM solver on BOTH:
-    # (1) Positive Control: Encrypted Macer Even <-> Macer Odd (fit on Odd/Even, score blind with voynich_crib_test!)
-    pos_pairs = _constrained_hungarian_em(enc_macer_even, macer_odd, top_k=30, n_em=5)
+    # Run identical constrained Hungarian-EM solver on BOTH with STRICTLY SYMMETRIC HELD-OUT SPLITS:
+    # (1) Positive Control: Fit on first half of enc_macer_even <-> macer_odd, score STRICTLY BLIND on second half!
+    mid_e = len(enc_macer_even) // 2
+    mid_o = len(macer_odd) // 2
+    pos_pairs = _constrained_hungarian_em(enc_macer_even[:mid_e], macer_odd[:mid_o], top_k=30, n_em=5)
     pos_exact_acc = sum(1 for c, p in pos_pairs if dec_true.get(c) == p) / len(pos_pairs)
-    pos_eval = evaluate_crib_glossary(pos_pairs, [enc_macer_even], [macer_odd], n_perm=200, seed=13401)
+    pos_eval = evaluate_crib_glossary(pos_pairs, [enc_macer_even[mid_e:]], [macer_odd[mid_o:]], n_perm=200, seed=13401)
 
     # (2) Real MS 408: Fit Hungarian-EM on Odd Quires <-> Macer Odd, then score STRICTLY BLIND on Even Quires <-> Macer Even!
     ms_pairs = _constrained_hungarian_em(ms_odd_lines, macer_odd, top_k=30, n_em=5)

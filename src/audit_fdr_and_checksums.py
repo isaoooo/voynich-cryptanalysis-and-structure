@@ -157,6 +157,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r132 = load("exp132_unsupervised_dinov2_botanical_twins.json")
     r133 = load("exp133_residual_semantic_space_and_cka_geometry.json")
     r134 = load("exp134_constrained_em_decipherment_and_prereg_semantic.json")
+    r135 = load("exp135_binarized_zero_eva_visual_grammar.json")
+    r138 = load("exp138_pigment_palette_and_soft_em_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -390,8 +392,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp129B_pure_textband_only_loqo_5scribe_null", "null_result", float(r129["129B_pure_textband_only_loqo_5scribe"]["quire_perm_p_3000x"])),
         ("exp132_dinov2_canopy_unsupervised_twins_perm", "positive_claim", float(r132["132_unsupervised_dinov2_botanical_twins"]["canopy"]["perm_p_5000x"])),
         ("exp132_dinov2_foliage_texterased_gray_twins_null", "null_result", float(r132["132_unsupervised_dinov2_botanical_twins"]["foliage_texterased_gray"]["perm_p_5000x"])),
-        ("exp133A_residual_same_slot_currierB_semantic_spearman", "positive_claim", float(r133["133A_position_dialect_controlled_residual_semantic_persistence"]["odd_to_even_residual_p"])),
+        ("exp133A_residual_same_slot_currierB_semantic_node_mantel", "positive_claim", float(r133["133A_position_dialect_controlled_residual_semantic_persistence"]["stem_node_mantel_perm_p_2000x"])),
         ("exp134A_ms408_blind_em_decipherment_rel_null", "null_result", float(r134["134A_constrained_em_decipherment_attempt"]["Real_MS408_BlindEven_vs_Macer_k30"]["relational_perm_p"])),
+        ("exp135A_binarized_zero_eva_inline_domino_perm", "positive_claim", float(r135["135_binarized_zero_eva_visual_grammar"]["within_line_perm_p"])),
+        ("exp135A_binarized_zero_eva_line_wrap_reset_null", "null_result", float(r135["135_binarized_zero_eva_visual_grammar"]["line_wrap_perm_p"])),
+        ("exp135B_binarized_zero_eva_visual_slot_spearman", "positive_claim", float(r135["135_binarized_zero_eva_visual_grammar"]["visual_slot_all_even_p"])),
+        ("exp138A_scribe1_herbal_pigment_palette_fdr_null", "null_result", float(r138["138A_scribe1_herbal_pigment_palette_audit"]["min_bh_fdr_q"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

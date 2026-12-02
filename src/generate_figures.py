@@ -4163,6 +4163,127 @@ def build_fig32_exp129_134(r129: dict, r130: dict, r131: dict, r132: dict, r133:
     return "\n".join(lines) + "\n"
 
 
+def build_fig33_exp135_138(r135: dict, r136: dict, r137: dict, r138: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 33: Binarized Height-Normalized Zero-EVA Visual Grammar (exp135), Gromov-Wasserstein Graph Geometry (exp136), Single RoPE Window Scaling (exp137), and Pigment Palette & Soft Sinkhorn-EM Audit (exp138)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 33 — Binarized Zero-EVA (exp135), Gromov-Wasserstein (exp136), RoPE Window Scaling (exp137) &amp; Pigment/Soft-EM (exp138)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Strict black-on-white height-normalized glyphs confirm line-break reset &amp; visual slot transfer; RoPE single-model curve isolates 1-line vs cache gain.</text>'
+    )
+
+    # Panel A (Top-Left): exp135 Strictly Binarized & Height-Normalized Zero-EVA
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Binarized &amp; Height-Norm Zero-EVA Glyphs (exp135)</text>')
+    g135 = r135["135_binarized_zero_eva_visual_grammar"]
+    a_rows = [
+        ("Binarized InLine MI", g135["within_line_excess_mi_bits"] / 0.20, f"+{g135['within_line_excess_mi_bits']:.4f}b (p={g135['within_line_perm_p']:.4f})", "#059669"),
+        ("Binarized Wrap MI", max(g135["line_wrap_excess_mi_bits"], 0.005) / 0.20, f"+{g135['line_wrap_excess_mi_bits']:.4f}b (p={g135['line_wrap_perm_p']:.4f} NS)", "#64748b"),
+        ("Visual Slot (All)", g135["visual_slot_all_even_r"] / 0.15, f"r=+{g135['visual_slot_all_even_r']:.4f} (p=0.0154, n=1,095)", "#2563eb"),
+        ("Visual OOV Slot", g135["visual_slot_oov_even_r"] / 0.15, f"r=+{g135['visual_slot_oov_even_r']:.4f} (p=0.0532, n=280)", "#7c3aed"),
+    ]
+    ax0 = 152.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 21
+        bw = min(max(rv * 110.0, 5.0), 112.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="198" x2="438" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="40" y="218" class="val" style="font-size:7.8px;fill:#059669">• Pure black-on-white + 140px height-norm strips illumination/height leak → MI=+0.153b ≈ EVA</text>'
+    )
+    lines.append(
+        '  <text x="40" y="238" class="axis" style="font-size:7.8px;fill:#1e293b">• Zero-EVA visual word morphology transfers blind Odd→Even (r=+0.073, p=0.0154)</text>'
+    )
+
+    # Panel B (Bottom-Left): exp137 Single RoPE Model Inference-Window Scaling
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Single RoPE Model Window Scaling W=16..1024 (exp137)</text>')
+    wb = r137["window_bpc"]
+    b_rows = [
+        ("W =   16 chars", (2.00 - wb["W=16"]) / 0.15, f"{wb['W=16']:.5f} b/ch (sub-line)", "#64748b"),
+        ("W =   64 chars", (2.00 - wb["W=64"]) / 0.15, f"{wb['W=64']:.5f} b/ch (-0.0530: 67% gain)", "#059669"),
+        ("W =  256 chars", (2.00 - wb["W=256"]) / 0.15, f"{wb['W=256']:.5f} b/ch (-0.0211: cache)", "#2563eb"),
+        ("W =  512 chars", (2.00 - wb["W=512"]) / 0.15, f"{wb['W=512']:.5f} b/ch (best; ~10 lines)", "#7c3aed"),
+    ]
+    bx0 = 152.0
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 320 + idx * 21
+        bw = min(max(rv * 110.0, 5.0), 112.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="406" x2="438" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="40" y="426" class="val" style="font-size:7.8px;fill:#059669">• Identical weights (ZERO training-budget confound): 67% of gain is inside 1 line (W=16→64)</text>'
+    )
+    lines.append(
+        '  <text x="40" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• Remaining 33% (W=64→512) decays over ~10 lines, matching Exp126 13.2-line half-life</text>'
+    )
+
+    # Panel C (Top-Right): exp136 Gromov-Wasserstein Optimal Transport Graph Geometry
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Gromov-Wasserstein Graph Geometry (exp136)</text>')
+    gw = r136["136_gromov_wasserstein_graph_geometry"]
+    c_rows = [
+        ("Shuffled MS408", gw["Null_Shuffled_MS408"]["gw_distance_vs_ms408"] / 0.26, f"GW={gw['Null_Shuffled_MS408']['gw_distance_vs_ms408']:.4f} (mean_D=0.17)", "#64748b"),
+        ("Pliny / Vitruvius", gw["Pliny_NatHist"]["gw_distance_vs_ms408"] / 0.26, f"GW={gw['Pliny_NatHist']['gw_distance_vs_ms408']:.4f} / {gw['Vitruvius_Arch_NegCtrl']['gw_distance_vs_ms408']:.4f}", "#2563eb"),
+        ("Macer Floridus", gw["Macer_Floridus_11c"]["gw_distance_vs_ms408"] / 0.26, f"GW={gw['Macer_Floridus_11c']['gw_distance_vs_ms408']:.4f} (mean_D=0.67)", "#7c3aed"),
+        ("Apicius Recipes", gw["Apicius_Recipes"]["gw_distance_vs_ms408"] / 0.26, f"GW={gw['Apicius_Recipes']['gw_distance_vs_ms408']:.4f} (mean_D=0.71)", "#dc2626"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 112 + idx * 21
+        bw = min(max(rv * 110.0, 5.0), 112.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="218" class="axis" style="font-size:7.8px;fill:#1e293b">• Unnormalized GW tracks graph density (mean_D) and does NOT uniquely select Macer</text>'
+    )
+    lines.append(
+        '  <text x="482" y="238" class="val" style="font-size:7.8px;fill:#059669">• Exp133A 2,000x stem-node Mantel confirms residual co-occurrence r=+0.574 (p=0.0005)</text>'
+    )
+
+    # Panel D (Bottom-Right): exp138 Pigment Palette Audit & Many-to-Many Soft Sinkhorn-EM
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Pigment Palette (0/50) &amp; Soft Sinkhorn-EM (exp138)</text>')
+    p138 = r138["138A_scribe1_herbal_pigment_palette_audit"]
+    e138 = r138["138B_many_to_many_soft_sinkhorn_em"]
+    d_rows = [
+        ("Pigment↔50 Stems", 0.05, f"0/50 BH-FDR (min q={p138['min_bh_fdr_q']:.3f} NULL)", "#dc2626"),
+        ("Soft-EM EncMacer", e138["PosCtrl_Encrypted_Macer"]["top3_recall_pct"] / 100.0, f"Top3={e138['PosCtrl_Encrypted_Macer']['top3_recall_pct']:.1f}% | MaxP={e138['PosCtrl_Encrypted_Macer']['mean_max_posterior']:.3f}", "#059669"),
+        ("Soft-EM MS408", e138["Real_MS408_vs_Macer"]["mean_max_posterior"], f"MaxP={e138['Real_MS408_vs_Macer']['mean_max_posterior']:.3f} | Ent={e138['Real_MS408_vs_Macer']['mean_posterior_entropy_bits']:.2f}b (flat)", "#64748b"),
+    ]
+    dx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 324 + idx * 24
+        bw = min(max(rv * 110.0, 5.0), 112.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="426" class="val" style="font-size:7.8px;fill:#dc2626">• Within Scribe-1 Herbal-A (87 fols), 4 pigment palettes show 0/50 stem associations</text>'
+    )
+    lines.append(
+        '  <text x="482" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• Soft many-to-many EM peaks on Enc-Macer (56.7% Top-3) yet stays flat on MS408 (4.13b)</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Binarized zero-EVA glyphs &amp; single-model RoPE lock in local 1-line+cache structure, while pigment &amp; soft-EM audits seal the semantic boundary.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -4286,6 +4407,10 @@ def generate_figures() -> list[Path]:
     r132 = json.loads((RESULTS_DIR / "exp132_unsupervised_dinov2_botanical_twins.json").read_text(encoding="utf-8"))
     r133 = json.loads((RESULTS_DIR / "exp133_residual_semantic_space_and_cka_geometry.json").read_text(encoding="utf-8"))
     r134 = json.loads((RESULTS_DIR / "exp134_constrained_em_decipherment_and_prereg_semantic.json").read_text(encoding="utf-8"))
+    r135 = json.loads((RESULTS_DIR / "exp135_binarized_zero_eva_visual_grammar.json").read_text(encoding="utf-8"))
+    r136 = json.loads((RESULTS_DIR / "exp136_gromov_wasserstein_graph_geometry.json").read_text(encoding="utf-8"))
+    r137 = json.loads((RESULTS_DIR / "exp137_rope_single_model_window_scaling.json").read_text(encoding="utf-8"))
+    r138 = json.loads((RESULTS_DIR / "exp138_pigment_palette_and_soft_em_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -4320,6 +4445,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg", build_fig30_exp119_122(r119, r120, r121, r122)),
         (FIGURES_DIR / "fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg", build_fig31_exp123_128(r123, r124, r125, r126, r127, r128)),
         (FIGURES_DIR / "fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg", build_fig32_exp129_134(r129, r130, r131, r132, r133, r134)),
+        (FIGURES_DIR / "fig33_exp135_138_binarized_zero_eva_gw_rope_window_and_pigment_em.svg", build_fig33_exp135_138(r135, r136, r137, r138)),
     ]
     written = []
     for path, content in outputs:

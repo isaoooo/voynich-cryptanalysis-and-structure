@@ -1,0 +1,25 @@
+{
+  "138A_scribe1_herbal_pigment_palette_audit": {
+    "n_scribe1_herbalA_folios": 87,
+    "palette_counts": {
+      "Blue_Teal": 28,
+      "Green_Foliage": 22,
+      "Red_Crimson": 17,
+      "Dark_Umber": 20
+    },
+    "n_top50_stems_surviving_bh_fdr_005": 0,
+    "min_bh_fdr_q": 0.6507
+  },
+  "138B_many_to_many_soft_sinkhorn_em": {
+    "PosCtrl_Encrypted_Macer": {
+      "top1_recall_pct": 40.0,
+      "top3_recall_pct": 56.67,
+      "mean_max_posterior": 0.2753,
+      "mean_posterior_entropy_bits": 3.465
+    },
+    "Real_MS408_vs_Macer": {
+      "mean_max_posterior": 0.1426,
+      "mean_posterior_entropy_bits": 4.127
+    }
+  }
+}

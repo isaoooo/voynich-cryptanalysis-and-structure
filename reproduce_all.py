@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v6.6.0)
-Executes all 134 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` from scratch
-using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 32 vector SVGs in `figures/`.
+Master Reproducibility Runner (v6.7.0)
+Executes all 138 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `docs/index.html` + `paper/numbers.tex` from scratch
+using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 33 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
     python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~25–34 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~4–8 min): runs core + fast exp42–exp134, FDR/SHA-256 audit & 32 figures from scratch while reusing cached multi-codex sweeps
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp138, FDR/SHA-256 audit, 33 figures, viewer & paper sync from scratch
 """
 import argparse
 import json
@@ -150,14 +150,20 @@ from exp131_currier_ab_twin_causal_steering import run_exp131
 from exp132_unsupervised_dinov2_botanical_twins import run_exp132
 from exp133_residual_semantic_space_and_cka_geometry import run_exp133
 from exp134_constrained_em_decipherment_and_prereg_semantic import run_exp134
+from exp135_binarized_zero_eva_visual_grammar import run_exp135
+from exp136_gromov_wasserstein_graph_geometry import run_exp136
+from exp137_rope_single_model_window_scaling import run_exp137
+from exp138_pigment_palette_and_soft_em_audit import run_exp138
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
+from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
 from generate_figures import generate_figures
+from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.6.0 — 134 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.7.0 — 138 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -166,7 +172,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode: execute core structural + exp42–exp134 + FDR audit + 32 figures from scratch while reusing cached multi-codex MC sweeps.",
+        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp138 + FDR audit + 33 figures + viewer/paper sync from scratch.",
     )
     args = parser.parse_args()
 
@@ -175,7 +181,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 134-EXPERIMENT REPRODUCIBILITY SUITE (v6.6.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 138-EXPERIMENT REPRODUCIBILITY SUITE (v6.7.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -254,45 +260,45 @@ def main():
     r77 = run_exp77()
     r78 = _cached("exp78_segmentation_marginalization.json") if args.ci_fast else run_exp78()
     r79 = _cached("exp79_holdout_19gate_and_perplexity.json") if args.ci_fast else run_exp79()
-    r80 = run_exp80()
-    r81 = run_exp81()
-    r82 = run_exp82()
-    r83 = run_exp83()
-    r84 = run_exp84()
-    r85 = run_exp85()
-    r86 = run_exp86()
-    r87 = run_exp87()
-    r88 = run_exp88()
-    r89 = run_exp89()
-    r90 = run_exp90()
-    r91 = run_exp91()
-    r92 = run_exp92()
-    r93 = run_exp93()
-    r94 = run_exp94()
-    r95 = run_exp95()
-    r96 = run_exp96()
-    r97 = run_exp97()
-    r98 = run_exp98()
-    r99 = run_exp99()
-    r100 = run_exp100()
-    r101 = run_exp101()
-    r102 = run_exp102()
-    r103 = run_exp103()
-    r104 = run_exp104()
-    r105 = run_exp105()
-    r106 = run_exp106()
-    r107 = run_exp107()
-    r108 = run_exp108()
-    r109 = run_exp109()
-    r110 = run_exp110()
-    r111 = run_exp111()
-    r112 = run_exp112()
-    r113 = run_exp113()
-    r114 = run_exp114()
-    r115 = run_exp115()
-    r116 = run_exp116()
-    r117 = run_exp117()
-    r118 = run_exp118()
+    r80 = _cached("exp80_lexicon_stability_and_minimal_rules.json") if args.ci_fast else run_exp80()
+    r81 = _cached("exp81_quire20_drift_decomposition.json") if args.ci_fast else run_exp81()
+    r82 = _cached("exp82_relational_and_one_root_challenge.json") if args.ci_fast else run_exp82()
+    r83 = _cached("exp83_cross_corpus_pharmacopoeia_graphs.json") if args.ci_fast else run_exp83()
+    r84 = _cached("exp84_ary_discrimination_and_hypothesis_ledger.json") if args.ci_fast else run_exp84()
+    r85 = _cached("exp85_scribe_drift_and_inverse_vision.json") if args.ci_fast else run_exp85()
+    r86 = _cached("exp86_dante_sparsity_substitutability_and_allomorphy.json") if args.ci_fast else run_exp86()
+    r87 = _cached("exp87_blind_folio_content_prediction.json") if args.ci_fast else run_exp87()
+    r88 = _cached("exp88_decipherability_information_budget.json") if args.ci_fast else run_exp88()
+    r89 = _cached("exp89_synonymy_vs_polysemy_strata.json") if args.ci_fast else run_exp89()
+    r90 = _cached("exp90_semantic_generative_comparison.json") if args.ci_fast else run_exp90()
+    r91 = _cached("exp91_macer_frozen_and_line_controls.json") if args.ci_fast else run_exp91()
+    r92 = _cached("exp92_label_prose_system_and_ary_aly.json") if args.ci_fast else run_exp92()
+    r93 = _cached("exp93_scribe1_chronology_and_visual_twins.json") if args.ci_fast else run_exp93()
+    r94 = _cached("exp94_interior_omp_and_contrastive_pairs.json") if args.ci_fast else run_exp94()
+    r95 = _cached("exp95_stem_network_and_continuum_audit.json") if args.ci_fast else run_exp95()
+    r96 = _cached("exp96_zodiac_anchors_and_ary_5hypotheses.json") if args.ci_fast else run_exp96()
+    r97 = _cached("exp97_subclause_viterbi_and_word_order.json") if args.ci_fast else run_exp97()
+    r98 = _cached("exp98_vault_holdout_and_4model_synthesis.json") if args.ci_fast else run_exp98()
+    r99 = _cached("exp99_human_rule_card_challenge.json") if args.ci_fast else run_exp99()
+    r100 = _cached("exp100_exemplar_folio_structural_reading.json") if args.ci_fast else run_exp100()
+    r101 = _cached("exp101_ary_aly_blind_terminator_challenge.json") if args.ci_fast else run_exp101()
+    r102 = _cached("exp102_substem_2d_axes_and_differential_semantics.json") if args.ci_fast else run_exp102()
+    r103 = _cached("exp103_local_diagram_topology.json") if args.ci_fast else run_exp103()
+    r104 = _cached("exp104_internal_rosetta_plant_twins.json") if args.ci_fast else run_exp104()
+    r105 = _cached("exp105_process_forensics_and_slips.json") if args.ci_fast else run_exp105()
+    r106 = _cached("exp106_cipher_family_fingerprinting.json") if args.ci_fast else run_exp106()
+    r107 = _cached("exp107_crib_propagation_and_botanical_ids.json") if args.ci_fast else run_exp107()
+    r108 = _cached("exp108_reading_order_and_brier_tournament.json") if args.ci_fast else run_exp108()
+    r109 = _cached("exp109_mdl_primitive_alphabet_and_neural_lm.json") if args.ci_fast else run_exp109()
+    r110 = _cached("exp110_ink_dip_and_surprisal_sync.json") if args.ci_fast else run_exp110()
+    r111 = _cached("exp111_blind_organ_counts_and_layout.json") if args.ci_fast else run_exp111()
+    r112 = _cached("exp112_number_anchors_zodiac_slots.json") if args.ci_fast else run_exp112()
+    r113 = _cached("exp113_end_to_end_encrypted_macer.json") if args.ci_fast else run_exp113()
+    r114 = _cached("exp114_vorlage_periodicity_and_scribe_maps.json") if args.ci_fast else run_exp114()
+    r115 = _cached("exp115_transformer_vs_m3_residual.json") if args.ci_fast else run_exp115()
+    r116 = _cached("exp116_within_subclause_arrow.json") if args.ci_fast else run_exp116()
+    r117 = _cached("exp117_historical_record_formats_and_asemic.json") if args.ci_fast else run_exp117()
+    r118 = _cached("exp118_crib_screening_calibration.json") if args.ci_fast else run_exp118()
     r119 = run_exp119()
     r120 = run_exp120()
     r121 = run_exp121()
@@ -309,6 +315,10 @@ def main():
     r132 = run_exp132()
     r133 = run_exp133()
     r134 = run_exp134()
+    r135 = run_exp135()
+    r136 = run_exp136()
+    r137 = run_exp137()
+    r138 = run_exp138()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -321,9 +331,11 @@ def main():
 
     fdr_audit = run_fdr_and_integrity_audit()
     sync_benchmark()
+    sync_paper_numbers()
+    build_viewer()
 
     manifest = {
-        "version": "6.6.0",
+        "version": "6.7.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -536,6 +548,10 @@ def main():
             "exp132_dinov2_canopy_twins_perm_p": r132["132_unsupervised_dinov2_botanical_twins"]["canopy"]["perm_p_5000x"],
             "exp133_residual_semantic_r": r133["133A_position_dialect_controlled_residual_semantic_persistence"]["odd_to_even_residual_spearman_r"],
             "exp134_ms408_blind_em_rel_z": r134["134A_constrained_em_decipherment_attempt"]["Real_MS408_BlindEven_vs_Macer_k30"]["relational_z"],
+            "exp135_binarized_zero_eva_inline_mi": r135["135_binarized_zero_eva_visual_grammar"]["within_line_excess_mi_bits"],
+            "exp136_gw_closest_corpus": r136["closest_corpus_by_gw"],
+            "exp137_rope_w512_bpc": r137["window_bpc"]["W=512"],
+            "exp138_pigment_fdr_hits": r138["138A_scribe1_herbal_pigment_palette_audit"]["n_top50_stems_surviving_bh_fdr_005"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

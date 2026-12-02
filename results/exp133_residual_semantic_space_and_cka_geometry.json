@@ -3,7 +3,8 @@
     "n_shared_currierB_stems": 98,
     "n_same_slot_pairs_dpos_le_005": 1131,
     "odd_to_even_residual_spearman_r": 0.5735,
-    "odd_to_even_residual_p": 6.892292507171686e-100
+    "odd_to_even_residual_p": 6.892292507171686e-100,
+    "stem_node_mantel_perm_p_2000x": 0.0005
   },
   "133B_multicorpus_transformer_geometry": {
     "MS408_Voynich": {

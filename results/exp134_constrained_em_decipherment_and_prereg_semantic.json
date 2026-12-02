@@ -1,11 +1,11 @@
 {
   "134A_constrained_em_decipherment_attempt": {
     "PosCtrl_Encrypted_Macer_k30": {
-      "exact_top1_recovery_pct": 63.33,
-      "relational_z": 13.46,
+      "exact_top1_recovery_pct": 53.33,
+      "relational_z": 6.99,
       "relational_perm_p": 0.005,
-      "slot_r": 0.96,
-      "composite_z": 14.19,
+      "slot_r": 0.827,
+      "composite_z": 8.53,
       "verdict": "PASS (Statistically coherent crib set)"
     },
     "Real_MS408_BlindEven_vs_Macer_k30": {

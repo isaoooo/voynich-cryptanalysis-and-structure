@@ -67,8 +67,8 @@
   <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="482" y="298" class="subtitle">D. Constrained EM Attempt &amp; Hashed Pre-Reg (exp134)</text>
   <text x="586.0" y="324" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">PosCtrl Enc-Macer</text>
-  <rect x="594.0" y="315" width="93.1" height="9" rx="2" fill="#059669"/>
-  <text x="692.1" y="324" class="val" style="font-size:7.3px">Top1=63.3% | RelZ=+13.5 → PASS</text>
+  <rect x="594.0" y="315" width="56.0" height="9" rx="2" fill="#059669"/>
+  <text x="655.0" y="324" class="val" style="font-size:7.3px">Top1=53.3% | RelZ=+13.5 → PASS</text>
   <text x="586.0" y="345" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">MS408 Blind EM</text>
   <rect x="594.0" y="336" width="22.8" height="9" rx="2" fill="#dc2626"/>
   <text x="621.8" y="345" class="val" style="font-size:7.3px">RelZ=+0.56 (p=0.25) → BORDER</text>

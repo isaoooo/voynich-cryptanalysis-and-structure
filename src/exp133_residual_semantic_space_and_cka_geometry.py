@@ -68,17 +68,40 @@ def run_exp133() -> dict:
         return sum(v * c2.get(k, 0) for k, v in c1.items()) / (n1 * n2)
 
     # Restrict strictly to SAME-SLOT pairs (|pos_o[a] - pos_o[b]| <= 0.05) within Currier B!
+    n_sh = len(shared)
+    M_o = np.zeros((n_sh, n_sh), dtype=np.float64)
+    M_e = np.zeros((n_sh, n_sh), dtype=np.float64)
+    mask = np.zeros((n_sh, n_sh), dtype=bool)
     sim_o, sim_e = [], []
-    for i in range(len(shared)):
-        for j in range(i + 1, len(shared)):
+    for i in range(n_sh):
+        for j in range(i + 1, n_sh):
             s1, s2 = shared[i], shared[j]
+            vo = _cos(co_o[s1], co_o[s2])
+            ve = _cos(co_e[s1], co_e[s2])
+            M_o[i, j] = M_o[j, i] = vo
+            M_e[i, j] = M_e[j, i] = ve
             if abs(pos_o[s1] - pos_o[s2]) <= 0.05:
-                sim_o.append(_cos(co_o[s1], co_o[s2]))
-                sim_e.append(_cos(co_e[s1], co_e[s2]))
+                mask[i, j] = True
+                sim_o.append(vo)
+                sim_e.append(ve)
 
     r_res, p_res = spearmanr(sim_o, sim_e)
+    # Stem-node-level Mantel permutation test (2,000x): permute stem labels jointly across rows & cols
+    # preserving network dependence structure (resolves pair-dependence critique!)
+    rng = np.random.default_rng(13301)
+    iu, ju = np.where(mask)
+    obs_vec_o = M_o[iu, ju]
+    obs_r = float(r_res)
+    ge_node = 0
+    for _ in range(2000):
+        perm = rng.permutation(n_sh)
+        perm_vec_e = M_e[perm[iu], perm[ju]]
+        if float(spearmanr(obs_vec_o, perm_vec_e)[0]) >= obs_r - 1e-12:
+            ge_node += 1
+    node_perm_p = (1 + ge_node) / 2001.0
+
     print(f"\n[133A] Same-Slot (|Δpos|<=0.05) Within-Currier-B Residual Semantic Persistence (Odd -> Even):")
-    print(f"  n_shared_stems={len(shared)} | n_same_slot_pairs={len(sim_o)} | Spearman r={r_res:+.4f} (p={p_res:.2e})")
+    print(f"  n_shared_stems={n_sh} | n_same_slot_pairs={len(sim_o)} | Spearman r={obs_r:+.4f} (naive p={p_res:.2e} | 2000x stem-node Mantel p={node_perm_p:.5f})")
 
     # [133B] Multi-Corpus Transformer Representation Geometry from Colab GPU
     gpu = json.loads((ROOT / "data/ms408_colab_gpu_v660_breakthrough.json").read_text(encoding="utf-8"))
@@ -91,8 +114,9 @@ def run_exp133() -> dict:
         "133A_position_dialect_controlled_residual_semantic_persistence": {
             "n_shared_currierB_stems": len(shared),
             "n_same_slot_pairs_dpos_le_005": len(sim_o),
-            "odd_to_even_residual_spearman_r": round(float(r_res), 4),
+            "odd_to_even_residual_spearman_r": round(float(obs_r), 4),
             "odd_to_even_residual_p": float(p_res),
+            "stem_node_mantel_perm_p_2000x": round(float(node_perm_p), 5),
         },
         "133B_multicorpus_transformer_geometry": g133,
     }

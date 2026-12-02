@@ -1,0 +1,19 @@
+{
+  "gpu_device": "Tesla T4",
+  "135_binarized_zero_eva_visual_grammar": {
+    "n_binarized_glyphs": 3495,
+    "n_folios": 64,
+    "K": 40,
+    "within_line_excess_mi_bits": 0.15271,
+    "within_line_perm_p": 0.00249,
+    "line_wrap_excess_mi_bits": 0.03412,
+    "line_wrap_perm_p": 0.1596,
+    "wrap_retention_pct": 22.34,
+    "visual_slot_all_even_n": 1095,
+    "visual_slot_all_even_r": 0.0732,
+    "visual_slot_all_even_p": 0.015388867996187043,
+    "visual_slot_oov_even_n": 280,
+    "visual_slot_oov_even_r": 0.1157,
+    "visual_slot_oov_even_p": 0.05315113028751333
+  }
+}
