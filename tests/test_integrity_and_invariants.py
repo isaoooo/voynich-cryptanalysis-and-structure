@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 166):
+        for i in range(1, 171):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -258,6 +258,8 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig38_exp156_160_phase8_causal_vae_real_notation_p0_header_and_5fold_clip.svg",
             "figures/fig39_exp161_162_formal_grammar_temp1_domino_and_unified_medieval_notation.svg",
             "figures/fig40_exp163_165_quire20_msa_domino_pairs_and_ensemble.svg",
+            "figures/fig41_exp166_168_torus_tda_and_physical_seams.svg",
+            "figures/fig42_exp169_170_minimal_pfst_and_rosettes_topology.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -304,6 +306,8 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig38_exp156_160_phase8_causal_vae_real_notation_p0_header_and_5fold_clip.svg",
                         "figures/fig39_exp161_162_formal_grammar_temp1_domino_and_unified_medieval_notation.svg",
                         "figures/fig40_exp163_165_quire20_msa_domino_pairs_and_ensemble.svg",
+                        "figures/fig41_exp166_168_torus_tda_and_physical_seams.svg",
+                        "figures/fig42_exp169_170_minimal_pfst_and_rosettes_topology.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -976,6 +980,16 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r165 = json.loads((ROOT / "results/exp165_zodiac_rosettes_and_4transcriber_ensemble.json").read_text(encoding="utf-8"))
         self.assertGreater(r165["zodiac_ring_vs_label_lofo_auroc"], 0.65)
         self.assertGreater(r165["ensemble_slot_r_mean"], 0.50)
+        r166 = json.loads((ROOT / "results/exp166_torus_manifold_physical_table.json").read_text(encoding="utf-8"))
+        self.assertEqual(r166["lowest_t2_stress_corpus"], "MS408_Voynich")
+        r167 = json.loads((ROOT / "results/exp167_tda_persistent_homology.json").read_text(encoding="utf-8"))
+        self.assertGreater(r167["abc_h1_to_h0_ratio"], r167["ms408_h1_to_h0_ratio"])
+        r168 = json.loads((ROOT / "results/exp168_physical_ink_seams_vs_lexical_seams.json").read_text(encoding="utf-8"))
+        self.assertGreater(r168["within_stratum_ink_vs_vocab_p"], 0.05)
+        r169 = json.loads((ROOT / "results/exp169_minimal_discrete_pfst_discovery.json").read_text(encoding="utf-8"))
+        self.assertLess(r169["s16_even_bpc"], 2.0)
+        r170 = json.loads((ROOT / "results/exp170_rosettes_topological_archaeology.json").read_text(encoding="utf-8"))
+        self.assertLess(r170["rosettes_centralization_vs_er_p"], 0.01)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

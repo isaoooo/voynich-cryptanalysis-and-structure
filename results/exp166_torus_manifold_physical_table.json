@@ -1,0 +1,103 @@
+{
+  "gpu_device": "Tesla T4",
+  "manifolds": {
+    "MS408_Voynich": {
+      "S1_Circle": {
+        "weighted_stress": 0.4098,
+        "dist_pearson_r": 0.0996
+      },
+      "R2_Plane": {
+        "weighted_stress": 0.3813,
+        "dist_pearson_r": 0.1527
+      },
+      "T2_Torus": {
+        "weighted_stress": 0.3088,
+        "dist_pearson_r": 0.2126
+      },
+      "torus_advantage_over_plane": 0.0725,
+      "n_nodes": 40
+    },
+    "Real_Nottingham_ABC_Music": {
+      "S1_Circle": {
+        "weighted_stress": 0.4976,
+        "dist_pearson_r": 0.0151
+      },
+      "R2_Plane": {
+        "weighted_stress": 0.5077,
+        "dist_pearson_r": 0.0957
+      },
+      "T2_Torus": {
+        "weighted_stress": 0.4105,
+        "dist_pearson_r": 0.1193
+      },
+      "torus_advantage_over_plane": 0.0972,
+      "n_nodes": 40
+    },
+    "Real_SMILES_Chemical": {
+      "S1_Circle": {
+        "weighted_stress": 0.4513,
+        "dist_pearson_r": 0.11
+      },
+      "R2_Plane": {
+        "weighted_stress": 0.4656,
+        "dist_pearson_r": 0.1446
+      },
+      "T2_Torus": {
+        "weighted_stress": 0.3629,
+        "dist_pearson_r": 0.203
+      },
+      "torus_advantage_over_plane": 0.1027,
+      "n_nodes": 40
+    },
+    "Macer_Latin_Inflected": {
+      "S1_Circle": {
+        "weighted_stress": 0.5041,
+        "dist_pearson_r": 0.0346
+      },
+      "R2_Plane": {
+        "weighted_stress": 0.5337,
+        "dist_pearson_r": 0.0342
+      },
+      "T2_Torus": {
+        "weighted_stress": 0.4178,
+        "dist_pearson_r": 0.0171
+      },
+      "torus_advantage_over_plane": 0.1159,
+      "n_nodes": 40
+    }
+  },
+  "ranked_by_t2_stress": [
+    {
+      "corpus": "MS408_Voynich",
+      "t2_stress": 0.3088,
+      "t2_r": 0.2126,
+      "r2_stress": 0.3813,
+      "s1_stress": 0.4098
+    },
+    {
+      "corpus": "Real_SMILES_Chemical",
+      "t2_stress": 0.3629,
+      "t2_r": 0.203,
+      "r2_stress": 0.4656,
+      "s1_stress": 0.4513
+    },
+    {
+      "corpus": "Real_Nottingham_ABC_Music",
+      "t2_stress": 0.4105,
+      "t2_r": 0.1193,
+      "r2_stress": 0.5077,
+      "s1_stress": 0.4976
+    },
+    {
+      "corpus": "Macer_Latin_Inflected",
+      "t2_stress": 0.4178,
+      "t2_r": 0.0171,
+      "r2_stress": 0.5337,
+      "s1_stress": 0.5041
+    }
+  ],
+  "lowest_t2_stress_corpus": "MS408_Voynich",
+  "ms408_t2_stress": 0.3088,
+  "macer_t2_stress": 0.4178,
+  "ms408_stress_reduction_vs_latin_pct": 26.1
+}

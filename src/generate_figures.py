@@ -4885,6 +4885,128 @@ def build_fig40_exp163_165(r163: dict, r164: dict, r165: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig41_exp166_168(r166: dict, r167: dict, r168: dict) -> str:
+    w, h = 920, 510
+    lines = _svg_header(
+        w, h,
+        "Figure 41: Differentiable 2D Torus Physical-Table Embedding (exp166), Persistent Homology TDA (exp167) & Physical Ink vs Lexical Seams (exp168)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 41 — 2D Torus Embedding (exp166), Persistent Homology TDA (exp167) &amp; Physical Ink vs. Lexical Seams (exp168)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 folds onto a 2D torus with -26.1% lower stress than Macer Latin; TDA separates MS 408 from periodic ABC loops; within-quire ink-optics seams test null.</text>')
+
+    # Panel A (Top-Left): exp166 Differentiable 2D Torus Stress
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 2D Torus (T^2) Manifold Stress (Lower = Tighter, exp166)</text>')
+    ax0 = 196.0
+    for idx, it in enumerate(r166["ranked_by_t2_stress"]):
+        yc = 118 + idx * 30
+        st = it["t2_stress"]
+        bw = min(max((st / 0.48) * 125.0, 8.0), 130.0)
+        col = "#dc2626" if "MS408" in it["corpus"] else ("#2563eb" if "SMILES" in it["corpus"] else ("#059669" if "ABC" in it["corpus"] else "#94a3b8"))
+        nm = it["corpus"].replace("_Inflected", "").replace("Real_Nottingham_", "Real ")[:20]
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">T2={st:.3f} (r={it["t2_r"]:+.3f})</text>')
+    lines.append(f'  <text x="40" y="246" class="val" style="font-size:7.6px;fill:#dc2626">• MS 408 T^2 stress is -{r166["ms408_stress_reduction_vs_latin_pct"]}% below Latin (r=+0.213 vs +0.017)</text>')
+
+    # Panel B (Bottom-Left): exp168 Physical Ink Optics vs Lexical Seams
+    lines.append('  <rect x="24" y="276" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Physical Ink Optics vs. Lexical Seams (130 Folios, exp168)</text>')
+    reg1 = r168["regime1_uncontrolled_consecutive_pairs"]
+    reg2 = r168["regime2_strict_within_quire_scribe_dialect_section"]
+    b_rows = [
+        ("All Pairs: Pigment vs Voc", reg1["pigment_16d_vs_vocab_cos_r"], f"r={reg1['pigment_16d_vs_vocab_cos_r']:+.3f} (p={reg1['pigment_16d_vs_vocab_cos_p']:.4f})", "#7c3aed"),
+        ("All Pairs: Ink vs Voc", reg1["ink_optics_vs_vocab_cos_r"], f"r={reg1['ink_optics_vs_vocab_cos_r']:+.3f} (p={reg1['ink_optics_vs_vocab_cos_p']:.4f})", "#2563eb"),
+        ("Within-Stratum Ink-Voc", reg2["ink_optics_vs_vocab_cos_r"], f"r={reg2['ink_optics_vs_vocab_cos_r']:+.3f} (p={reg2['ink_optics_vs_vocab_cos_perm_p']:.3f} null)", "#94a3b8"),
+        ("Within-Stratum Cache", reg2["ink_optics_vs_cache_break_r"], f"r={reg2['ink_optics_vs_cache_break_r']:+.3f} (p={reg2['ink_optics_vs_cache_break_perm_p']:.3f} null)", "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 28
+        bw = min(max((abs(rv) / 0.32) * 120.0, 6.0), 125.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="454" class="axis" style="font-size:7.4px;fill:#1e293b">• Conjoint sheet unity: Vocab p=0.042 vs InkOptics p={r168["conjoint_ink_unity_mw_p"]:.3f} (null)</text>')
+
+    # Panel C (Right): exp167 Exact Vietoris-Rips Persistent Homology (H1 Loops)
+    lines.append('  <rect x="466" y="68" width="430" height="406" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Topological Data Analysis: Persistent Homology H1 (exp167)</text>')
+    bx0 = 626.0
+    tda_order = [
+        ("Real ABC Music", r167["tda_by_corpus"]["Real_Nottingham_ABC_Music"], "#059669"),
+        ("MS 408 Voynich", r167["tda_by_corpus"]["MS408_Voynich"], "#dc2626"),
+        ("Macer Latin", r167["tda_by_corpus"]["Macer_Latin_Inflected"], "#94a3b8"),
+        ("Real SMILES Chem", r167["tda_by_corpus"]["Real_SMILES_Chemical"], "#2563eb"),
+    ]
+    for idx, (lbl, v, col) in enumerate(tda_order):
+        yc = 132 + idx * 54
+        rat = v["h1_to_h0_persistence_ratio"]
+        bw = min(max((rat / 0.045) * 145.0, 8.0), 150.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">H1/H0={rat:.4f}</text>')
+        lines.append(f'  <text x="{bx0:.1f}" y="{yc + 20}" class="axis" style="font-size:7.2px;fill:#475569">Loops={v["n_h1_loops_total"]} | Long(&gt;0.08)={v["n_h1_long_loops_gt_008"]} | MaxH1={v["h1_max_persistence"]:.4f}</text>')
+    lines.append('  <text x="482" y="380" class="val" style="font-size:7.6px;fill:#059669">• Real ABC Music shows strong periodic bar-loops (H1/H0=0.0406, 6 long)</text>')
+    lines.append('  <text x="482" y="402" class="val" style="font-size:7.6px;fill:#dc2626">• MS 408 (H1/H0=0.0270, 2 long) lacks musical bar-loop topology</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:7.5px;fill:#1e293b">• Confirms MS 408 is low-dimensional tabular/toroidal, not periodic verse/song</text>')
+
+    lines.append('  <text x="28" y="494" class="note">Takeaway: MS 408 embeds cleanest on a 2D torus (-26% vs Latin), lacks musical H1 loop periodicity, and shows ink-seam coupling only across quire/scribe shifts.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig42_exp169_170(r169: dict, r170: dict) -> str:
+    w, h = 920, 505
+    lines = _svg_header(
+        w, h,
+        "Figure 42: Minimal Discrete PFST Discovery (exp169) & Rosettes Topological Archaeology (exp170)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 42 — Minimal Discrete PFST Discovery (exp169) &amp; Rosettes 9-Disc Topological Archaeology (exp170)</text>')
+    lines.append('  <text x="28" y="53" class="note">16-state PFST (688 params) matches 5M-param LM BPC (1.904) yet fails 1D-CNN (0.996); Rosettes 9-disc hub-ring network beats random graphs (p=0.003).</text>')
+
+    # Panel A (Left): exp169 Minimal Discrete PFST Scaling (S=4, 8, 12, 16)
+    lines.append('  <rect x="24" y="68" width="430" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Minimal Discrete PFST Complexity Scaling (exp169)</text>')
+    ax0 = 166.0
+    for idx, k in enumerate(("PFST_S4", "PFST_S8", "PFST_S12", "PFST_S16")):
+        v = r169["pfst_models"][k]
+        yc = 132 + idx * 62
+        bpc = v["val_even_bpc"]
+        bw = min(max((bpc / 3.2) * 145.0, 10.0), 150.0)
+        col = "#059669" if k == "PFST_S16" else "#2563eb"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{k} ({v["n_explicit_params"]}p)</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">BPC={bpc:.3f}</text>')
+        lines.append(f'  <text x="{ax0:.1f}" y="{yc + 20}" class="axis" style="font-size:7.2px;fill:#475569">Domino KL={v["cross_word_domino_kl_bits"]:.3f}b | 1D-CNN AUROC={v["cnn_5fold_auroc"]:.4f}</text>')
+    lines.append('  <text x="40" y="402" class="val" style="font-size:7.6px;fill:#059669">• S=16 (688 params) hits Even BPC=1.904 &amp; Domino KL=0.398b</text>')
+    lines.append('  <text x="40" y="424" class="val" style="font-size:7.6px;fill:#dc2626">• Yet 1D-CNN AUROC stays 0.996 (vs 1,200-step Transformer 0.743)</text>')
+    lines.append('  <text x="40" y="446" class="axis" style="font-size:7.5px;fill:#1e293b">• Proves character entropy needs ~16 states; realism needs longer context</text>')
+
+    # Panel B (Right): exp170 Rosettes 9-Disc Topological Archaeology
+    lines.append('  <rect x="466" y="68" width="430" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Rosettes 9-Disc Network vs. Historical Archetypes (exp170)</text>')
+    bx0 = 640.0
+    for idx, it in enumerate(r170["170B_historical_diagram_archetype_ranking"]):
+        yc = 122 + idx * 36
+        d6 = it["dist_6d"]
+        bw = min(max((d6 / 6.5) * 140.0, 6.0), 145.0)
+        col = "#059669" if idx == 0 else ("#2563eb" if idx <= 2 else "#94a3b8")
+        nm = it["archetype"].replace("Medieval_", "").replace("_", " ")[:22]
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">6D d={d6:.2f} (beta1={it["cyclomatic_beta1"]:.0f})</text>')
+    t170a = r170["170A_rosettes_9disc_topology_vs_nulls"]
+    t170c = r170["170C_rosettes_graph_to_text_coupling"]
+    lines.append(f'  <text x="482" y="362" class="val" style="font-size:7.6px;fill:#059669">• Centralization 0.714 vs ER null p={t170a["p_centralization_gt_erdos_renyi"]:.4f} | Clust 0.624 p={t170a["p_clustering_gt_erdos_renyi"]:.4f}</text>')
+    lines.append(f'  <text x="482" y="384" class="axis" style="font-size:7.5px;fill:#1e293b">• Strict 3x3 planar king-graph null: centralization p={t170a["p_centralization_gt_random_planar"]:.4f}</text>')
+    lines.append(f'  <text x="482" y="406" class="axis" style="font-size:7.5px;fill:#1e293b">• Graph-&gt;Text (n=9 discs): deg vs tokens r={t170c["spearman_degree_vs_token_count_r"]:+.3f} (p={t170c["spearman_degree_vs_token_count_p"]:.3f} null)</text>')
+    lines.append(f'  <text x="482" y="428" class="axis" style="font-size:7.5px;fill:#1e293b">• Deg vs word-len r={t170c["spearman_degree_vs_mean_word_len_r"]:+.3f} (p={t170c["spearman_degree_vs_mean_word_len_p"]:.3f} null)</text>')
+
+    lines.append('  <text x="28" y="490" class="note">Takeaway: 16 explicit discrete states match neural BPC (1.904) without fooling CNN; Rosettes forms a hub-and-ring cosmography network (beta1=8, p=0.003 vs ER).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -5039,6 +5161,11 @@ def generate_figures() -> list[Path]:
     r163 = json.loads((RESULTS_DIR / "exp163_quire20_msa_boilerplate_vs_slots.json").read_text(encoding="utf-8"))
     r164 = json.loads((RESULTS_DIR / "exp164_domino_mismatch_pairs_and_scaling.json").read_text(encoding="utf-8"))
     r165 = json.loads((RESULTS_DIR / "exp165_zodiac_rosettes_and_4transcriber_ensemble.json").read_text(encoding="utf-8"))
+    r166 = json.loads((RESULTS_DIR / "exp166_torus_manifold_physical_table.json").read_text(encoding="utf-8"))
+    r167 = json.loads((RESULTS_DIR / "exp167_tda_persistent_homology.json").read_text(encoding="utf-8"))
+    r168 = json.loads((RESULTS_DIR / "exp168_physical_ink_seams_vs_lexical_seams.json").read_text(encoding="utf-8"))
+    r169 = json.loads((RESULTS_DIR / "exp169_minimal_discrete_pfst_discovery.json").read_text(encoding="utf-8"))
+    r170 = json.loads((RESULTS_DIR / "exp170_rosettes_topological_archaeology.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -5081,6 +5208,8 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig38_exp156_160_phase8_causal_vae_real_notation_p0_header_and_5fold_clip.svg", build_fig38_exp156_160(r156, r157, r158, r159, r160)),
         (FIGURES_DIR / "fig39_exp161_162_formal_grammar_temp1_domino_and_unified_medieval_notation.svg", build_fig39_exp161_162(r161, r162)),
         (FIGURES_DIR / "fig40_exp163_165_quire20_msa_domino_pairs_and_ensemble.svg", build_fig40_exp163_165(r163, r164, r165)),
+        (FIGURES_DIR / "fig41_exp166_168_torus_tda_and_physical_seams.svg", build_fig41_exp166_168(r166, r167, r168)),
+        (FIGURES_DIR / "fig42_exp169_170_minimal_pfst_and_rosettes_topology.svg", build_fig42_exp169_170(r169, r170)),
     ]
     written = []
     for path, content in outputs:

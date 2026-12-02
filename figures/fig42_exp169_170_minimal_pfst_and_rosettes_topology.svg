@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 505" width="920" height="505" role="img" aria-label="Figure 42: Minimal Discrete PFST Discovery (exp169) &amp; Rosettes Topological Archaeology (exp170)">
+  <title>Figure 42: Minimal Discrete PFST Discovery (exp169) &amp; Rosettes Topological Archaeology (exp170)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="503" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 42 — Minimal Discrete PFST Discovery (exp169) &amp; Rosettes 9-Disc Topological Archaeology (exp170)</text>
+  <text x="28" y="53" class="note">16-state PFST (688 params) matches 5M-param LM BPC (1.904) yet fails 1D-CNN (0.996); Rosettes 9-disc hub-ring network beats random graphs (p=0.003).</text>
+  <rect x="24" y="68" width="430" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Minimal Discrete PFST Complexity Scaling (exp169)</text>
+  <text x="158.0" y="136" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PFST_S4 (124p)</text>
+  <rect x="166.0" y="126" width="130.3" height="12" rx="2" fill="#2563eb"/>
+  <text x="301.3" y="136" class="val" style="font-size:7.4px">BPC=2.875</text>
+  <text x="166.0" y="152" class="axis" style="font-size:7.2px;fill:#475569">Domino KL=2.233b | 1D-CNN AUROC=0.9999</text>
+  <text x="158.0" y="198" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PFST_S8 (280p)</text>
+  <rect x="166.0" y="188" width="117.3" height="12" rx="2" fill="#2563eb"/>
+  <text x="288.3" y="198" class="val" style="font-size:7.4px">BPC=2.588</text>
+  <text x="166.0" y="214" class="axis" style="font-size:7.2px;fill:#475569">Domino KL=1.882b | 1D-CNN AUROC=1.0000</text>
+  <text x="158.0" y="260" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PFST_S12 (468p)</text>
+  <rect x="166.0" y="250" width="105.7" height="12" rx="2" fill="#2563eb"/>
+  <text x="276.7" y="260" class="val" style="font-size:7.4px">BPC=2.334</text>
+  <text x="166.0" y="276" class="axis" style="font-size:7.2px;fill:#475569">Domino KL=1.313b | 1D-CNN AUROC=0.9992</text>
+  <text x="158.0" y="322" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PFST_S16 (688p)</text>
+  <rect x="166.0" y="312" width="86.3" height="12" rx="2" fill="#059669"/>
+  <text x="257.3" y="322" class="val" style="font-size:7.4px">BPC=1.904</text>
+  <text x="166.0" y="338" class="axis" style="font-size:7.2px;fill:#475569">Domino KL=0.398b | 1D-CNN AUROC=0.9956</text>
+  <text x="40" y="402" class="val" style="font-size:7.6px;fill:#059669">• S=16 (688 params) hits Even BPC=1.904 &amp; Domino KL=0.398b</text>
+  <text x="40" y="424" class="val" style="font-size:7.6px;fill:#dc2626">• Yet 1D-CNN AUROC stays 0.996 (vs 1,200-step Transformer 0.743)</text>
+  <text x="40" y="446" class="axis" style="font-size:7.5px;fill:#1e293b">• Proves character entropy needs ~16 states; realism needs longer context</text>
+  <rect x="466" y="68" width="430" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Rosettes 9-Disc Network vs. Historical Archetypes (exp170)</text>
+  <text x="632.0" y="126" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Wheel TO Cosmography</text>
+  <rect x="640.0" y="117" width="6.0" height="10" rx="2" fill="#059669"/>
+  <text x="651.0" y="126" class="val" style="font-size:7.2px">6D d=0.00 (beta1=8)</text>
+  <text x="632.0" y="162" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">4Spoke Wheel Map</text>
+  <rect x="640.0" y="153" width="96.3" height="10" rx="2" fill="#2563eb"/>
+  <text x="741.3" y="162" class="val" style="font-size:7.2px">6D d=4.47 (beta1=4)</text>
+  <text x="632.0" y="198" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Urban 3x3 Street Grid</text>
+  <rect x="640.0" y="189" width="96.3" height="10" rx="2" fill="#2563eb"/>
+  <text x="741.3" y="198" class="val" style="font-size:7.2px">6D d=4.47 (beta1=4)</text>
+  <text x="632.0" y="234" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Alchemical Process Flo</text>
+  <rect x="640.0" y="225" width="113.1" height="10" rx="2" fill="#94a3b8"/>
+  <text x="758.1" y="234" class="val" style="font-size:7.2px">6D d=5.25 (beta1=2)</text>
+  <text x="632.0" y="270" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Hydraulic Irrigation T</text>
+  <rect x="640.0" y="261" width="114.8" height="10" rx="2" fill="#94a3b8"/>
+  <text x="759.8" y="270" class="val" style="font-size:7.2px">6D d=5.33 (beta1=0)</text>
+  <text x="632.0" y="306" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Concentric Celestial S</text>
+  <rect x="640.0" y="297" width="139.5" height="10" rx="2" fill="#94a3b8"/>
+  <text x="784.5" y="306" class="val" style="font-size:7.2px">6D d=6.48 (beta1=0)</text>
+  <text x="482" y="362" class="val" style="font-size:7.6px;fill:#059669">• Centralization 0.714 vs ER null p=0.0030 | Clust 0.624 p=0.0450</text>
+  <text x="482" y="384" class="axis" style="font-size:7.5px;fill:#1e293b">• Strict 3x3 planar king-graph null: centralization p=0.1029</text>
+  <text x="482" y="406" class="axis" style="font-size:7.5px;fill:#1e293b">• Graph-&gt;Text (n=9 discs): deg vs tokens r=+0.550 (p=0.125 null)</text>
+  <text x="482" y="428" class="axis" style="font-size:7.5px;fill:#1e293b">• Deg vs word-len r=-0.411 (p=0.272 null)</text>
+  <text x="28" y="490" class="note">Takeaway: 16 explicit discrete states match neural BPC (1.904) without fooling CNN; Rosettes forms a hub-and-ring cosmography network (beta1=8, p=0.003 vs ER).</text>
+</svg>

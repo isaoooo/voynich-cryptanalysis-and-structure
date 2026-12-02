@@ -1,0 +1,198 @@
+{
+  "170A_rosettes_9disc_topology_vs_nulls": {
+    "rosettes_invariants": {
+      "n_edges": 16,
+      "mean_degree": 3.5556,
+      "degree_centralization": 0.7143,
+      "mean_clustering": 0.6243,
+      "cyclomatic_beta1": 8.0,
+      "algebraic_connectivity_lam2": 1.5858,
+      "max_to_mean_betweenness": 7.2,
+      "node_degrees": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        3,
+        3,
+        3,
+        3
+      ],
+      "node_betweenness": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        16.0,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "erdos_renyi_null_mean": {
+      "degree_centralization": 0.3123,
+      "mean_clustering": 0.4204,
+      "cyclomatic_beta1": 8.037
+    },
+    "random_planar_3x3_null_mean": {
+      "degree_centralization": 0.4583,
+      "mean_clustering": 0.5708,
+      "cyclomatic_beta1": 8.007
+    },
+    "p_centralization_gt_erdos_renyi": 0.003,
+    "p_clustering_gt_erdos_renyi": 0.045,
+    "p_centralization_gt_random_planar": 0.1029
+  },
+  "170B_historical_diagram_archetype_ranking": [
+    {
+      "archetype": "Medieval_Wheel_TO_Cosmography",
+      "dist_6d": 0.0,
+      "mean_degree": 3.5556,
+      "degree_centralization": 0.7143,
+      "mean_clustering": 0.6243,
+      "cyclomatic_beta1": 8.0,
+      "lam2": 1.5858
+    },
+    {
+      "archetype": "Medieval_4Spoke_Wheel_Map",
+      "dist_6d": 4.4716,
+      "mean_degree": 2.6667,
+      "degree_centralization": 0.2143,
+      "mean_clustering": 0.0,
+      "cyclomatic_beta1": 4.0,
+      "lam2": 1.0
+    },
+    {
+      "archetype": "Urban_3x3_Street_Grid",
+      "dist_6d": 4.4716,
+      "mean_degree": 2.6667,
+      "degree_centralization": 0.2143,
+      "mean_clustering": 0.0,
+      "cyclomatic_beta1": 4.0,
+      "lam2": 1.0
+    },
+    {
+      "archetype": "Alchemical_Process_Flowchart",
+      "dist_6d": 5.2533,
+      "mean_degree": 2.2222,
+      "degree_centralization": 0.125,
+      "mean_clustering": 0.3704,
+      "cyclomatic_beta1": 2.0,
+      "lam2": 0.1783
+    },
+    {
+      "archetype": "Hydraulic_Irrigation_Tree",
+      "dist_6d": 5.33,
+      "mean_degree": 1.7778,
+      "degree_centralization": 0.3571,
+      "mean_clustering": 0.0,
+      "cyclomatic_beta1": 0.0,
+      "lam2": 0.2679
+    },
+    {
+      "archetype": "Concentric_Celestial_Spheres",
+      "dist_6d": 6.4787,
+      "mean_degree": 1.7778,
+      "degree_centralization": 0.0357,
+      "mean_clustering": 0.0,
+      "cyclomatic_beta1": 0.0,
+      "lam2": 0.1206
+    }
+  ],
+  "170C_rosettes_graph_to_text_coupling": {
+    "n_discs_with_ge5_tokens": 9,
+    "per_disc_stats": [
+      {
+        "disc_id": 1,
+        "graph_degree": 3,
+        "graph_betweenness": 0.5,
+        "n_tokens": 15,
+        "mean_word_len": 5.2,
+        "ttr": 1.0,
+        "o_initial_rate": 0.4
+      },
+      {
+        "disc_id": 2,
+        "graph_degree": 3,
+        "graph_betweenness": 0.5,
+        "n_tokens": 15,
+        "mean_word_len": 5.267,
+        "ttr": 1.0,
+        "o_initial_rate": 0.6
+      },
+      {
+        "disc_id": 3,
+        "graph_degree": 3,
+        "graph_betweenness": 0.5,
+        "n_tokens": 33,
+        "mean_word_len": 4.606,
+        "ttr": 0.879,
+        "o_initial_rate": 0.667
+      },
+      {
+        "disc_id": 4,
+        "graph_degree": 3,
+        "graph_betweenness": 0.5,
+        "n_tokens": 17,
+        "mean_word_len": 3.941,
+        "ttr": 1.0,
+        "o_initial_rate": 0.412
+      },
+      {
+        "disc_id": 5,
+        "graph_degree": 8,
+        "graph_betweenness": 16.0,
+        "n_tokens": 101,
+        "mean_word_len": 4.347,
+        "ttr": 0.851,
+        "o_initial_rate": 0.604
+      },
+      {
+        "disc_id": 6,
+        "graph_degree": 3,
+        "graph_betweenness": 0.5,
+        "n_tokens": 50,
+        "mean_word_len": 4.66,
+        "ttr": 0.84,
+        "o_initial_rate": 0.66
+      },
+      {
+        "disc_id": 7,
+        "graph_degree": 3,
+        "graph_betweenness": 0.5,
+        "n_tokens": 91,
+        "mean_word_len": 4.747,
+        "ttr": 0.813,
+        "o_initial_rate": 0.538
+      },
+      {
+        "disc_id": 8,
+        "graph_degree": 3,
+        "graph_betweenness": 0.5,
+        "n_tokens": 9,
+        "mean_word_len": 4.444,
+        "ttr": 1.0,
+        "o_initial_rate": 0.667
+      },
+      {
+        "disc_id": 9,
+        "graph_degree": 3,
+        "graph_betweenness": 0.5,
+        "n_tokens": 6,
+        "mean_word_len": 4.5,
+        "ttr": 1.0,
+        "o_initial_rate": 0.5
+      }
+    ],
+    "spearman_degree_vs_mean_word_len_r": -0.4108,
+    "spearman_degree_vs_mean_word_len_p": 0.2721,
+    "spearman_degree_vs_token_count_r": 0.55,
+    "spearman_degree_vs_token_count_p": 0.125
+  },
+  "rosettes_cyclomatic_beta1": 8.0,
+  "rosettes_centralization_vs_er_p": 0.003,
+  "closest_non_identical_archetype": "Medieval_4Spoke_Wheel_Map",
+  "graph_degree_vs_wordlen_p": 0.2721
+}

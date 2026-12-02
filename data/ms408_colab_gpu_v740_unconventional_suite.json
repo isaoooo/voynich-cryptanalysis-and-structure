@@ -1,0 +1,682 @@
+{
+  "gpu_device": "Tesla T4",
+  "elapsed_sec": 69.4,
+  "GPU_166_torus_manifold_embedding": {
+    "MS408_Voynich": {
+      "S1_Circle": {
+        "weighted_stress": 0.4098,
+        "dist_pearson_r": 0.0996
+      },
+      "R2_Plane": {
+        "weighted_stress": 0.3813,
+        "dist_pearson_r": 0.1527
+      },
+      "T2_Torus": {
+        "weighted_stress": 0.3088,
+        "dist_pearson_r": 0.2126
+      },
+      "torus_advantage_over_plane": 0.0725,
+      "n_nodes": 40
+    },
+    "Real_Nottingham_ABC_Music": {
+      "S1_Circle": {
+        "weighted_stress": 0.4976,
+        "dist_pearson_r": 0.0151
+      },
+      "R2_Plane": {
+        "weighted_stress": 0.5077,
+        "dist_pearson_r": 0.0957
+      },
+      "T2_Torus": {
+        "weighted_stress": 0.4105,
+        "dist_pearson_r": 0.1193
+      },
+      "torus_advantage_over_plane": 0.0972,
+      "n_nodes": 40
+    },
+    "Real_SMILES_Chemical": {
+      "S1_Circle": {
+        "weighted_stress": 0.4513,
+        "dist_pearson_r": 0.11
+      },
+      "R2_Plane": {
+        "weighted_stress": 0.4656,
+        "dist_pearson_r": 0.1446
+      },
+      "T2_Torus": {
+        "weighted_stress": 0.3629,
+        "dist_pearson_r": 0.203
+      },
+      "torus_advantage_over_plane": 0.1027,
+      "n_nodes": 40
+    },
+    "Macer_Latin_Inflected": {
+      "S1_Circle": {
+        "weighted_stress": 0.5041,
+        "dist_pearson_r": 0.0346
+      },
+      "R2_Plane": {
+        "weighted_stress": 0.5337,
+        "dist_pearson_r": 0.0342
+      },
+      "T2_Torus": {
+        "weighted_stress": 0.4178,
+        "dist_pearson_r": 0.0171
+      },
+      "torus_advantage_over_plane": 0.1159,
+      "n_nodes": 40
+    }
+  },
+  "GPU_167_tda_persistent_homology": {
+    "MS408_Voynich": {
+      "n_h1_loops_total": 46,
+      "n_h1_long_loops_gt_008": 2,
+      "h1_max_persistence": 0.1026,
+      "h1_total_persistence": 0.8318,
+      "h0_total_persistence": 30.8488,
+      "h1_to_h0_persistence_ratio": 0.027
+    },
+    "Real_Nottingham_ABC_Music": {
+      "n_h1_loops_total": 84,
+      "n_h1_long_loops_gt_008": 6,
+      "h1_max_persistence": 0.2235,
+      "h1_total_persistence": 2.7448,
+      "h0_total_persistence": 67.5592,
+      "h1_to_h0_persistence_ratio": 0.0406
+    },
+    "Real_SMILES_Chemical": {
+      "n_h1_loops_total": 62,
+      "n_h1_long_loops_gt_008": 1,
+      "h1_max_persistence": 0.1347,
+      "h1_total_persistence": 0.9342,
+      "h0_total_persistence": 38.2457,
+      "h1_to_h0_persistence_ratio": 0.0244
+    },
+    "Macer_Latin_Inflected": {
+      "n_h1_loops_total": 55,
+      "n_h1_long_loops_gt_008": 4,
+      "h1_max_persistence": 0.1358,
+      "h1_total_persistence": 1.01,
+      "h0_total_persistence": 40.5838,
+      "h1_to_h0_persistence_ratio": 0.0249
+    }
+  },
+  "GPU_169_minimal_discrete_pfst": {
+    "PFST_S4": {
+      "n_states": 4,
+      "n_explicit_params": 124,
+      "val_even_bpc": 2.8751,
+      "cnn_5fold_auroc": 0.9999,
+      "cross_word_domino_kl_bits": 2.2333,
+      "sample_lines": [
+        "kcl yr l oyc qooocco akhqrsa",
+        "tyininnnnm",
+        "ccosyoodrre kedhkykocro t hc h"
+      ],
+      "state_rules": [
+        {
+          "state": "S0",
+          "top_emits": [
+            "'d':0.27",
+            "'k':0.20",
+            "'q':0.13",
+            "'t':0.12"
+          ],
+          "top_next": [
+            "S2:0.65",
+            "S1:0.34"
+          ]
+        },
+        {
+          "state": "S1",
+          "top_emits": [
+            "'a':0.47",
+            "'y':0.44",
+            "'o':0.02",
+            "'\\n':0.01"
+          ],
+          "top_next": [
+            "S2:0.62",
+            "S3:0.38"
+          ]
+        },
+        {
+          "state": "S2",
+          "top_emits": [
+            "' ':0.24",
+            "'o':0.18",
+            "'h':0.14",
+            "'e':0.13"
+          ],
+          "top_next": [
+            "S2:0.62",
+            "S0:0.34"
+          ]
+        },
+        {
+          "state": "S3",
+          "top_emits": [
+            "'\\n':0.80",
+            "'i':0.12",
+            "'n':0.06",
+            "' ':0.00"
+          ],
+          "top_next": [
+            "S3:0.94",
+            "S2:0.06"
+          ]
+        }
+      ]
+    },
+    "PFST_S8": {
+      "n_states": 8,
+      "n_explicit_params": 280,
+      "val_even_bpc": 2.5877,
+      "cnn_5fold_auroc": 1.0,
+      "cross_word_domino_kl_bits": 1.8819,
+      "sample_lines": [
+        "oh soeenicoolo lnko  kh y",
+        "lecao shchlkh to l ria",
+        "socoejnikhron"
+      ],
+      "state_rules": [
+        {
+          "state": "S0",
+          "top_emits": [
+            "'\\n':0.99",
+            "' ':0.00",
+            "'o':0.00",
+            "'m':0.00"
+          ],
+          "top_next": [
+            "S0:1.00",
+            "S4:0.00"
+          ]
+        },
+        {
+          "state": "S1",
+          "top_emits": [
+            "' ':0.27",
+            "'e':0.15",
+            "'o':0.13",
+            "'i':0.10"
+          ],
+          "top_next": [
+            "S1:0.55",
+            "S2:0.32"
+          ]
+        },
+        {
+          "state": "S2",
+          "top_emits": [
+            "'c':0.26",
+            "'d':0.24",
+            "'q':0.13",
+            "'s':0.13"
+          ],
+          "top_next": [
+            "S5:0.96",
+            "S2:0.03"
+          ]
+        },
+        {
+          "state": "S3",
+          "top_emits": [
+            "'\\n':0.11",
+            "' ':0.09",
+            "'o':0.08",
+            "'y':0.07"
+          ],
+          "top_next": [
+            "S1:0.70",
+            "S5:0.10"
+          ]
+        },
+        {
+          "state": "S4",
+          "top_emits": [
+            "'n':0.47",
+            "'y':0.35",
+            "'d':0.03",
+            "' ':0.02"
+          ],
+          "top_next": [
+            "S1:0.82",
+            "S0:0.16"
+          ]
+        },
+        {
+          "state": "S5",
+          "top_emits": [
+            "'h':0.41",
+            "'a':0.21",
+            "'o':0.20",
+            "'y':0.17"
+          ],
+          "top_next": [
+            "S1:0.92",
+            "S2:0.06"
+          ]
+        },
+        {
+          "state": "S6",
+          "top_emits": [
+            "'\\n':0.12",
+            "' ':0.11",
+            "'o':0.10",
+            "'y':0.08"
+          ],
+          "top_next": [
+            "S1:0.69",
+            "S4:0.09"
+          ]
+        },
+        {
+          "state": "S7",
+          "top_emits": [
+            "'s':0.19",
+            "'q':0.16",
+            "'o':0.14",
+            "'y':0.12"
+          ],
+          "top_next": [
+            "S5:0.43",
+            "S2:0.30"
+          ]
+        }
+      ]
+    },
+    "PFST_S12": {
+      "n_states": 12,
+      "n_explicit_params": 468,
+      "val_even_bpc": 2.3337,
+      "cnn_5fold_auroc": 0.9992,
+      "cross_word_domino_kl_bits": 1.3127,
+      "sample_lines": [
+        "oecdhryy kheylechkalhk soeqo letodylyldan co eoledy",
+        "qos ch",
+        "sh qhr yesoctyk eehyy y cy dainkh coo dhkrcodaeco  d"
+      ],
+      "state_rules": [
+        {
+          "state": "S0",
+          "top_emits": [
+            "'q':0.43",
+            "'s':0.19",
+            "'k':0.12",
+            "'t':0.09"
+          ],
+          "top_next": [
+            "S6:0.99",
+            "S3:0.01"
+          ]
+        },
+        {
+          "state": "S1",
+          "top_emits": [
+            "'\\n':0.99",
+            "'m':0.00",
+            "' ':0.00",
+            "'i':0.00"
+          ],
+          "top_next": [
+            "S1:1.00",
+            "S2:0.00"
+          ]
+        },
+        {
+          "state": "S2",
+          "top_emits": [
+            "'i':0.87",
+            "'\\n':0.06",
+            "'n':0.04",
+            "' ':0.00"
+          ],
+          "top_next": [
+            "S11:0.58",
+            "S2:0.24"
+          ]
+        },
+        {
+          "state": "S3",
+          "top_emits": [
+            "'a':0.98",
+            "'o':0.01",
+            "'\\n':0.00",
+            "'i':0.00"
+          ],
+          "top_next": [
+            "S5:0.52",
+            "S11:0.28"
+          ]
+        },
+        {
+          "state": "S4",
+          "top_emits": [
+            "'s':0.59",
+            "'c':0.37",
+            "'e':0.01",
+            "'d':0.01"
+          ],
+          "top_next": [
+            "S6:0.72",
+            "S9:0.16"
+          ]
+        },
+        {
+          "state": "S5",
+          "top_emits": [
+            "'i':0.98",
+            "'\\n':0.01",
+            "' ':0.00",
+            "'r':0.00"
+          ],
+          "top_next": [
+            "S11:0.60",
+            "S5:0.38"
+          ]
+        },
+        {
+          "state": "S6",
+          "top_emits": [
+            "'h':0.35",
+            "'o':0.35",
+            "'y':0.27",
+            "'a':0.01"
+          ],
+          "top_next": [
+            "S9:0.44",
+            "S10:0.39"
+          ]
+        },
+        {
+          "state": "S7",
+          "top_emits": [
+            "'c':0.94",
+            "'s':0.04",
+            "'d':0.01",
+            "'q':0.00"
+          ],
+          "top_next": [
+            "S6:0.99",
+            "S9:0.01"
+          ]
+        },
+        {
+          "state": "S8",
+          "top_emits": [
+            "'d':0.81",
+            "'e':0.14",
+            "'c':0.01",
+            "'s':0.01"
+          ],
+          "top_next": [
+            "S6:0.68",
+            "S3:0.28"
+          ]
+        },
+        {
+          "state": "S9",
+          "top_emits": [
+            "' ':0.52",
+            "'e':0.25",
+            "'l':0.07",
+            "'r':0.05"
+          ],
+          "top_next": [
+            "S6:0.22",
+            "S8:0.18"
+          ]
+        },
+        {
+          "state": "S10",
+          "top_emits": [
+            "'k':0.31",
+            "'l':0.19",
+            "'o':0.14",
+            "'t':0.12"
+          ],
+          "top_next": [
+            "S9:0.49",
+            "S3:0.21"
+          ]
+        },
+        {
+          "state": "S11",
+          "top_emits": [
+            "'n':0.60",
+            "'r':0.36",
+            "'\\n':0.01",
+            "' ':0.01"
+          ],
+          "top_next": [
+            "S9:0.86",
+            "S1:0.12"
+          ]
+        }
+      ]
+    },
+    "PFST_S16": {
+      "n_states": 16,
+      "n_explicit_params": 688,
+      "val_even_bpc": 1.9038,
+      "cnn_5fold_auroc": 0.9956,
+      "cross_word_domino_kl_bits": 0.3977,
+      "sample_lines": [
+        "o ol chaiy qo dein doin edy chokel ol ctchy qhar cha",
+        "qoccchckhy talr",
+        "sodeer shy lodkaoy chn shaal shor chodeienodn okn"
+      ],
+      "state_rules": [
+        {
+          "state": "S0",
+          "top_emits": [
+            "'c':0.72",
+            "'s':0.27",
+            "' ':0.00",
+            "'\\n':0.00"
+          ],
+          "top_next": [
+            "S4:1.00",
+            "S3:0.00"
+          ]
+        },
+        {
+          "state": "S1",
+          "top_emits": [
+            "'l':0.51",
+            "'r':0.33",
+            "'y':0.07",
+            "'s':0.05"
+          ],
+          "top_next": [
+            "S7:0.68",
+            "S0:0.07"
+          ]
+        },
+        {
+          "state": "S2",
+          "top_emits": [
+            "'o':0.90",
+            "'y':0.07",
+            "'l':0.01",
+            "'p':0.01"
+          ],
+          "top_next": [
+            "S11:0.59",
+            "S1:0.30"
+          ]
+        },
+        {
+          "state": "S3",
+          "top_emits": [
+            "'t':0.41",
+            "'s':0.29",
+            "'p':0.19",
+            "'c':0.06"
+          ],
+          "top_next": [
+            "S0:0.41",
+            "S4:0.38"
+          ]
+        },
+        {
+          "state": "S4",
+          "top_emits": [
+            "'h':0.97",
+            "'a':0.01",
+            "'o':0.01",
+            "'e':0.00"
+          ],
+          "top_next": [
+            "S14:0.49",
+            "S2:0.23"
+          ]
+        },
+        {
+          "state": "S5",
+          "top_emits": [
+            "' ':0.84",
+            "'d':0.07",
+            "'\\n':0.03",
+            "'y':0.01"
+          ],
+          "top_next": [
+            "S0:0.29",
+            "S14:0.28"
+          ]
+        },
+        {
+          "state": "S6",
+          "top_emits": [
+            "'\\n':0.99",
+            "'m':0.00",
+            "'i':0.00",
+            "'n':0.00"
+          ],
+          "top_next": [
+            "S6:1.00",
+            "S12:0.00"
+          ]
+        },
+        {
+          "state": "S7",
+          "top_emits": [
+            "' ':0.99",
+            "'\\n':0.00",
+            "'y':0.00",
+            "'o':0.00"
+          ],
+          "top_next": [
+            "S0:0.27",
+            "S2:0.24"
+          ]
+        },
+        {
+          "state": "S8",
+          "top_emits": [
+            "'y':0.31",
+            "'a':0.26",
+            "'\\n':0.19",
+            "'d':0.07"
+          ],
+          "top_next": [
+            "S6:0.69",
+            "S1:0.24"
+          ]
+        },
+        {
+          "state": "S9",
+          "top_emits": [
+            "'c':0.98",
+            "'k':0.01",
+            "' ':0.00",
+            "'s':0.00"
+          ],
+          "top_next": [
+            "S3:0.52",
+            "S15:0.45"
+          ]
+        },
+        {
+          "state": "S10",
+          "top_emits": [
+            "'q':0.86",
+            "'s':0.07",
+            "'d':0.04",
+            "'c':0.01"
+          ],
+          "top_next": [
+            "S2:0.93",
+            "S14:0.04"
+          ]
+        },
+        {
+          "state": "S11",
+          "top_emits": [
+            "'k':0.41",
+            "'d':0.26",
+            "'t':0.21",
+            "'l':0.04"
+          ],
+          "top_next": [
+            "S14:0.76",
+            "S0:0.14"
+          ]
+        },
+        {
+          "state": "S12",
+          "top_emits": [
+            "'y':0.66",
+            "'n':0.29",
+            "'r':0.02",
+            "'m':0.01"
+          ],
+          "top_next": [
+            "S7:0.86",
+            "S6:0.10"
+          ]
+        },
+        {
+          "state": "S13",
+          "top_emits": [
+            "'i':0.51",
+            "'d':0.29",
+            "'e':0.14",
+            "'o':0.02"
+          ],
+          "top_next": [
+            "S12:0.69",
+            "S13:0.28"
+          ]
+        },
+        {
+          "state": "S14",
+          "top_emits": [
+            "'e':0.46",
+            "'a':0.38",
+            "'o':0.14",
+            "' ':0.00"
+          ],
+          "top_next": [
+            "S13:0.45",
+            "S1:0.32"
+          ]
+        },
+        {
+          "state": "S15",
+          "top_emits": [
+            "'k':0.98",
+            "'c':0.01",
+            "'t':0.00",
+            "'d':0.00"
+          ],
+          "top_next": [
+            "S4:1.00",
+            "S14:0.00"
+          ]
+        }
+      ]
+    }
+  }
+}

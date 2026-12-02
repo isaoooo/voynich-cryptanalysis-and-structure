@@ -170,6 +170,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r159 = load("exp159_stratified_clip_and_diagram_topology.json")
     r163 = load("exp163_quire20_msa_boilerplate_vs_slots.json")
     r165 = load("exp165_zodiac_rosettes_and_4transcriber_ensemble.json")
+    r168 = load("exp168_physical_ink_seams_vs_lexical_seams.json")
+    r170 = load("exp170_rosettes_topological_archaeology.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -430,6 +432,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp163_quire20_para_msa_vs_within_para_shuffle_null", "null_result", float(r163["blind_heldout_validation"]["perm_p_over_within_para_shuffle"])),
         ("exp165A_zodiac_ring_vs_label_lofo_auroc_perm", "positive_claim", float(r165["165A_zodiac_and_rosettes_confound_controlled"]["zodiac_ring_vs_label_lofo"]["perm_p_1000x"])),
         ("exp165A_rosettes_within_locus_cohesion_null", "null_result", float(r165["165A_zodiac_and_rosettes_confound_controlled"]["rosettes_fRos_within_locus_cohesion"]["perm_p_500x"])),
+        ("exp168_within_stratum_ink_optics_vs_vocab_null", "null_result", float(r168["within_stratum_ink_vs_vocab_p"])),
+        ("exp168_conjoint_bifolio_ink_unity_null", "null_result", float(r168["conjoint_ink_unity_mw_p"])),
+        ("exp170A_rosettes_centralization_vs_erdos_renyi_perm", "positive_claim", float(r170["rosettes_centralization_vs_er_p"])),
+        ("exp170C_rosettes_graph_degree_vs_wordlen_null", "null_result", float(r170["graph_degree_vs_wordlen_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,0 +1,46 @@
+{
+  "n_valid_folios_with_optics_and_prose": 130,
+  "n_consecutive_pairs_all": 129,
+  "n_consecutive_pairs_strict_within_stratum": 102,
+  "regime1_uncontrolled_consecutive_pairs": {
+    "ink_optics_vs_vocab_cos_r": 0.2005,
+    "ink_optics_vs_vocab_cos_p": 0.0227,
+    "ink_optics_vs_cache_break_r": 0.0837,
+    "ink_optics_vs_cache_break_p": 0.3459,
+    "pigment_16d_vs_vocab_cos_r": 0.2645,
+    "pigment_16d_vs_vocab_cos_p": 0.0025
+  },
+  "regime2_strict_within_quire_scribe_dialect_section": {
+    "ink_optics_vs_vocab_cos_r": 0.1754,
+    "ink_optics_vs_vocab_cos_perm_p": 0.2269,
+    "ink_optics_vs_cache_break_r": 0.0074,
+    "ink_optics_vs_cache_break_perm_p": 0.8436,
+    "pigment_16d_vs_vocab_cos_r": 0.1781,
+    "pigment_16d_vs_vocab_cos_perm_p": 0.3818,
+    "changepoint_top25pct_table": [
+      [
+        8,
+        18
+      ],
+      [
+        20,
+        56
+      ]
+    ],
+    "changepoint_fisher_odds_ratio": 1.244,
+    "changepoint_fisher_p": 0.4197
+  },
+  "regime3_conjoint_bifolio_sheet_unity": {
+    "n_conjoint_pairs": 112,
+    "n_nonconjoint_same_quire_scribe_pairs": 488,
+    "conjoint_mean_ink_optics_dist": 2.4369,
+    "nonconjoint_mean_ink_optics_dist": 2.4255,
+    "ink_optics_conjoint_lt_nonconj_mw_p": 0.42794,
+    "conjoint_mean_vocab_cos_dist": 0.6022,
+    "nonconjoint_mean_vocab_cos_dist": 0.6283,
+    "vocab_conjoint_lt_nonconj_mw_p": 0.04224
+  },
+  "within_stratum_ink_vs_vocab_r": 0.1754,
+  "within_stratum_ink_vs_vocab_p": 0.2269,
+  "conjoint_ink_unity_mw_p": 0.42794
+}

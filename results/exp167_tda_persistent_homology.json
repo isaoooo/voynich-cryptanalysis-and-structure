@@ -1,0 +1,41 @@
+{
+  "gpu_device": "Tesla T4",
+  "tda_by_corpus": {
+    "MS408_Voynich": {
+      "n_h1_loops_total": 46,
+      "n_h1_long_loops_gt_008": 2,
+      "h1_max_persistence": 0.1026,
+      "h1_total_persistence": 0.8318,
+      "h0_total_persistence": 30.8488,
+      "h1_to_h0_persistence_ratio": 0.027
+    },
+    "Real_Nottingham_ABC_Music": {
+      "n_h1_loops_total": 84,
+      "n_h1_long_loops_gt_008": 6,
+      "h1_max_persistence": 0.2235,
+      "h1_total_persistence": 2.7448,
+      "h0_total_persistence": 67.5592,
+      "h1_to_h0_persistence_ratio": 0.0406
+    },
+    "Real_SMILES_Chemical": {
+      "n_h1_loops_total": 62,
+      "n_h1_long_loops_gt_008": 1,
+      "h1_max_persistence": 0.1347,
+      "h1_total_persistence": 0.9342,
+      "h0_total_persistence": 38.2457,
+      "h1_to_h0_persistence_ratio": 0.0244
+    },
+    "Macer_Latin_Inflected": {
+      "n_h1_loops_total": 55,
+      "n_h1_long_loops_gt_008": 4,
+      "h1_max_persistence": 0.1358,
+      "h1_total_persistence": 1.01,
+      "h0_total_persistence": 40.5838,
+      "h1_to_h0_persistence_ratio": 0.0249
+    }
+  },
+  "highest_h1_loop_corpus": "Real_Nottingham_ABC_Music",
+  "ms408_h1_to_h0_ratio": 0.027,
+  "abc_h1_to_h0_ratio": 0.0406,
+  "ms408_max_h1": 0.1026
+}
