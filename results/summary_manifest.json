@@ -1,5 +1,5 @@
 {
-  "version": "7.1.0",
+  "version": "7.2.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -238,6 +238,8 @@
     "exp157_closest_real_system": "Real_Nottingham_ABC_Music",
     "exp158_p0_header_section_p": 0.3765820062827249,
     "exp159_scribe1_gray_clip_p": 0.0939,
-    "exp160_unseen_7th_hybrid_dict_pct": 21.13
+    "exp160_unseen_7th_hybrid_dict_pct": 21.13,
+    "exp161_t100_domino_kl": 0.1604,
+    "exp162_closest_unified_system": "Medieval_Alfonsine_Ephemeris_Table"
   }
 }

@@ -1,16 +1,16 @@
-# Voynich Manuscript (MS 408) — 5-Minute Executive Summary & 160-Experiment Phase 7–8 Discovery Roadmap (`v7.1.0`)
+# Voynich Manuscript (MS 408) — 5-Minute Executive Summary & 162-Experiment Preprint Freeze Roadmap (`v7.2.0`)
 
-> **Scope & Methodological Note**: This document provides a concise entry point to the **160 reproducible experiments** ([`reproduce_all.py`](reproduce_all.py), detailed in [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md)), **interactive browser explorer** ([`docs/index.html`](docs/index.html)), **plain-Japanese continuation guide (Ch. 23–43)** ([`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md)), **submission-ready LaTeX preprint** ([`paper/main.tex`](paper/main.tex), [`paper/references.bib`](paper/references.bib)), **zero-import clean-room verifier** ([`src/verify_core_claims_cleanroom.py`](src/verify_core_claims_cleanroom.py)), **open machine-readable 569-stem lexicon & 6-state ledger**, **38 vector figures** (`figures/`), **Primary Holdout 19-Gate Benchmark** ([`BENCHMARK.md`](BENCHMARK.md)), and **Automated Crib CLI** ([`voynich_crib_test.py`](voynich_crib_test.py)). Synthetic models serve strictly as century-agnostic formal sufficiency probes; **zero historical plaintext words are claimed.**
+> **Scope & Methodological Note**: This document provides a concise entry point to the **162 reproducible experiments** ([`reproduce_all.py`](reproduce_all.py), detailed in [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md)), **interactive browser explorer** ([`docs/index.html`](docs/index.html)), **plain-Japanese continuation guide (Ch. 23–44)** ([`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md)), **submission-ready LaTeX preprint** ([`paper/main.tex`](paper/main.tex), [`paper/references.bib`](paper/references.bib)), **zero-import clean-room verifier** ([`src/verify_core_claims_cleanroom.py`](src/verify_core_claims_cleanroom.py)), **open machine-readable 569-stem lexicon & 6-state ledger**, **39 vector figures** (`figures/`), **Primary Holdout 19-Gate Benchmark** ([`BENCHMARK.md`](BENCHMARK.md)), and **Automated Crib CLI** ([`voynich_crib_test.py`](voynich_crib_test.py)). Synthetic models serve strictly as century-agnostic formal sufficiency probes; **zero historical plaintext words are claimed.**
 
 ---
 
 ## 1. One-Paragraph Takeaway
 
-Across **160 reproducible experiments** (`253` primary statistical tests; **`158 / 164` positive claims surviving global & family BH-FDR < 0.05**, **`20 / 20` Frozen Core**), **100% authentic public-domain non-linguistic recording corpora (*Real Nottingham ABC Music* `4D d = 1.805, BPC = 2.006, Fill = 0.221` & *Real SMILES Chemistry* `d = 2.647, EffRank = 11.60`, `exp157`)** beat ALL 9 real natural languages (`Esperanto 3.768`, `Turkish 5.407`) in proximity to MS 408; strictly Odd-only Gram-Schmidt slot-orthogonalized pure topic axes replicate blind in **both Currier A (`z = +50.00`) and Currier B (`z = +37.44`, `exp146`, `exp150B`)**; honest padding-free re-measurement puts `HierLineVAE` at `1.9261 b/ch` (matching `Byte 1.9279`, `exp156`); `@P0` topical header claims test null (`p = 0.377`) while unsupervised latent roles `K = 4..16` transfer Currier A→B (`r = +0.57..+0.58`, `exp158`); high-power 5-fold Quire-CV CLIP across all `136` folios (`p = 0.0010`) drops to null strictly within Scribe-1 (`n = 92, p = 0.094`, `exp159`); and 1,000x Monte Carlo structured evidence ranks **`{H5, H3}` Top-2 in `99.9%` of draws (`exp154`)** while claiming zero plaintext words.
+Across **162 reproducible experiments** (`253` primary statistical tests; **`158 / 164` positive claims surviving global & family BH-FDR < 0.05**, **`20 / 20` Frozen Core**), under **100% unified training conditions (`seq_len = 128, steps = 240`, `exp147`, `exp162`)**, ALL THREE non-linguistic recording/tabular/notation systems — ***Medieval Alfonsine Ephemeris Tables* (`4D d = 1.758, Fill = 0.281`), *Real Nottingham ABC Music* (`d = 2.299`), and *Real SMILES Chemistry* (`d = 2.350`)** — decisively beat all 9 real natural languages (`Esperanto 3.465`, `Macer 3.812`, `Turkish 4.9+`); formal grammar diagnostics place MS 408 (`SSM Bar = 1.84x`, `NestMI = +0.029b`) between ABC Music and Latin while unbiased `T = 1.00` confirms genuine cross-word domino KL (`0.160b, CNN = 0.974`, `exp161`); strictly Odd-only Gram-Schmidt slot-orthogonalized pure topic axes replicate blind in **both Currier A (`z = +50.00`) and Currier B (`z = +37.44`, `exp146`, `exp150B`)**; and 1,000x Monte Carlo structured evidence ranks **`{H5, H3}` Top-2 in `99.9%` of draws (`exp154`)** while claiming zero plaintext words.
 
 ---
 
-## 2. What Is Empirically Ruled Out vs. What Remains Statistically Compatible (`v7.1.0`)
+## 2. What Is Empirically Ruled Out vs. What Remains Statistically Compatible (`v7.2.0`)
 
 | Hypothesis Family | Key Experiments | Benchmark / OOS Test | Empirical Verdict |
 | :--- | :--- | :---: | :--- |
@@ -24,7 +24,7 @@ Across **160 reproducible experiments** (`253` primary statistical tests; **`158
 
 ---
 
-## 3. Quick Navigation Map (`exp1`–`exp160` & `Fig. 1`–`Fig. 38`)
+## 3. Quick Navigation Map (`exp1`–`exp162` & `Fig. 1`–`Fig. 39`)
 
 | Research Phase | Experiments | Vector Figures | Key Focus |
 | :--- | :--- | :--- | :--- |
@@ -45,10 +45,11 @@ Across **160 reproducible experiments** (`253` primary statistical tests; **`158
 | **XXIX. Logit kNN-LM Saliency, Shorthand/Notation Typology & Currier-A Pure Topics** | `exp149`–`exp150` | `Fig. 36` | Logit-space continuous `kNN-LM` + 1D-CNN saliency (`pche/ypch/pcho`), *ABC Musical Notation* (`d = 0.806`) & *Tironian Shorthand* (`d = 0.939`) matching MS 408's 4D coordinate, and Currier-A pure slot-free topic axes (`z = +48.61, |r| = 0.655`) |
 | **XXX. Phase 7: 202-Model GPU Discovery Farm (Track A/B/C) & Structured Evidence `H1`–`H6`** | `exp151`–`exp155` | `Fig. 37` | Strict 3-way split (`TRAIN / VAL / LOCKED_TEST`): Track A (`72` models), Track B (`80` cipher trials, MS408 `6.3%` vs null `5.8%`), Track C (`50` CLIP runs), and 1,000x Monte Carlo structured evidence (`{H5, H3}` Top-2 in `99.9%` of draws) |
 | **XXXI. Phase 8: Real Notation Corpora, Causal HierVAE Fix, `@P0` Header & 5-Fold Quire-CV CLIP** | `exp156`–`exp160` | `Fig. 38` | Padding-free `HierVAE` correction (`1.9261 b/ch`) & strictly causal `HierVAE` (`1.9217` vs `Line-Only GRU 1.9028`), 100% real *Nottingham ABC Music* (`d = 1.805`) & *SMILES Chemistry* (`d = 2.647`) beating all 9 real languages, `@P0` topical header null (`p = 0.377`) + `K = 4..16` A→B roles, 136-folio 5-fold Quire-CV CLIP (`Scribe-1 p = 0.094` null), and 7-cipher meta-cryptanalyst |
+| **XXXII. Final Capstone: Formal Grammar, `T = 1.00` Domino Audit & Unified `128/240` Medieval Map** | `exp161`–`exp162` | `Fig. 39` | MS 408 (`SSM Bar = 1.84x`, `NestMI = +0.029b`) between ABC Music & Latin, unbiased `T = 1.00` domino KL (`0.160b, CNN = 0.974`), and 100% unified `128/240` map where *Medieval Alfonsine Ephemeris* (`d = 1.758`), *Real ABC* (`2.299`), and *Real SMILES* (`2.350`) beat all 9 natural languages |
 
 ---
 
-# 日本語 5分ガイド（全160実験：Phase 7–8 100%実在記譜コーパス・因果VAE修正・高検出力CLIP完結版 `v7.1.0`）
+# 日本語 5分ガイド（全162実験：完全統一条件 中世非散文・記譜マップ＆プレプリント凍結版 `v7.2.0`）
 
 ### 1. ひとことで言うと何がわかったのか？
 
@@ -117,4 +118,6 @@ Across **160 reproducible experiments** (`253` primary statistical tests; **`158
 18. **Phase 8：パディング完全除去・100%実在記譜コーパス・`@P0` 見出し反証・全136葉 5分割 CLIP（`Exp156`–`Exp160`）**：
    - **パディング修正＆厳密因果 HierVAE（`Exp156`）**：`Exp151` のパディング希釈を除くと非因果 `HierVAE` は `1.9261 b/ch`（`Byte 1.9279` と同等）へ正直に修正され、厳密因果でも行単体 GRU（`1.9028`）が優位な一方、過去行 `z` は Currier A/B を `AUROC = 0.643` で符号化。
    - **100% 実在の非言語記録コーパスが全自然言語を圧倒（`Exp157`）**：合成プローブを廃し、**本物のノッティンガム ABC 楽譜（`d = 1.805, BPC = 2.006, 充填率 = 0.221`）**と**本物の SMILES 化学式（`d = 2.647, EffRank = 11.60`）**で検証すると、**2つとも実在9自然言語すべてより MS 408 に近接**することが確定。
-   - **`@P0` 見出し仮説の反証・全136葉 CLIP・7暗号メタ解読（`Exp158`–`Exp160`）**：未知404段落で `@P0` 語はセクション（`p = 0.377`）・方言（`p = 0.249`）とも内部語を上回らず見出し仮説を反証する一方、潜在役割 `K = 4〜16` は A→B へ `r = +0.57〜+0.58` 転移。全136葉 5分割 Quire-CV CLIP（`p = 0.0010`）も Scribe 1 単一統制（92葉）で `p = 0.094` 帰無へ落ち、7暗号メタ解読もシャッフル帰無と同等（`37.2%` vs `37.8%`）と確認されました。やさしい解説（第23〜43章）は [`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md) に収録しています。
+   - **`@P0` 見出し仮説の反証・全136葉 CLIP・7暗号メタ解読（`Exp158`–`Exp160`）**：未知404段落で `@P0` 語はセクション（`p = 0.377`）・方言（`p = 0.249`）とも内部語を上回らず見出し仮説を反証する一方、潜在役割 `K = 4〜16` は A→B へ `r = +0.57〜+0.58` 転移。全136葉 5分割 Quire-CV CLIP（`p = 0.0010`）も Scribe 1 単一統制（92葉）で `p = 0.094` 帰無へ落ち、7暗号メタ解読もシャッフル帰無と同等（`37.2%` vs `37.8%`）と確認されました。
+19. **最終仕上げ：形式文法・`T=1.00` 無バイアス監査・完全統一 `128/240` 中世非散文マップ（`Exp161`–`Exp162`）**：
+   - MS 408 の小節リフレイン周期（`1.84x`）と長距離開閉ネスト MI（`+0.029b`）は ABC 楽譜（`3.98x, +0.135b`）とラテン語（`0.84x, -0.043b`）の中間に位置し、完全無バイアス `T = 1.00` サンプリングでも語境界ドミノ KL `0.160b`・1D-CNN `AUROC = 0.974` が残存（`Exp161`）。さらに `Exp147` と完全同一条件（`seq_len=128, steps=240`）で再訓練すると、**`#1 Medieval_Alfonsine_Ephemeris_Table (d = 1.758, 充填率 0.281)`・`#2 Real_Nottingham_ABC_Music (2.299)`・`#3 Real_SMILES_Chemical (2.350)` の非言語記録系3種すべてが実在9自然言語すべてを上回りました**（`Exp162`）。やさしい解説（第23〜44章）は [`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md) に収録しています。

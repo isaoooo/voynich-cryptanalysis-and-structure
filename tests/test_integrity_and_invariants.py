@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 161):
+        for i in range(1, 163):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -256,6 +256,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig36_exp149_150_logit_knn_saliency_shorthand_notation_and_currier_a_topics.svg",
             "figures/fig37_exp151_155_phase7_202model_farm_and_bayesian_mdl_tournament.svg",
             "figures/fig38_exp156_160_phase8_causal_vae_real_notation_p0_header_and_5fold_clip.svg",
+            "figures/fig39_exp161_162_formal_grammar_temp1_domino_and_unified_medieval_notation.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -300,6 +301,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig36_exp149_150_logit_knn_saliency_shorthand_notation_and_currier_a_topics.svg",
                         "figures/fig37_exp151_155_phase7_202model_farm_and_bayesian_mdl_tournament.svg",
                         "figures/fig38_exp156_160_phase8_causal_vae_real_notation_p0_header_and_5fold_clip.svg",
+                        "figures/fig39_exp161_162_formal_grammar_temp1_domino_and_unified_medieval_notation.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -954,6 +956,15 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
 
         r159 = json.loads((ROOT / "results/exp159_stratified_clip_and_diagram_topology.json").read_text(encoding="utf-8"))
         self.assertGreater(r159["scribe1_gray_clip_perm_p"], 0.05)
+        r161 = json.loads((ROOT / "results/exp161_formal_grammar_nesting_and_temp1_domino.json").read_text(encoding="utf-8"))
+        self.assertLess(
+            r161["161B_temp1_vs_temp09_domino_audit"]["T1.00_lam0.00"]["cross_word_domino_kl_bits"],
+            r161["161B_temp1_vs_temp09_domino_audit"]["T0.90_lam0.20"]["cross_word_domino_kl_bits"],
+        )
+        self.assertGreater(r161["161B_temp1_vs_temp09_domino_audit"]["T1.00_lam0.00"]["cnn_5fold_auroc"], 0.95)
+        r162 = json.loads((ROOT / "results/exp162_unified_medieval_nonprose_typology.json").read_text(encoding="utf-8"))
+        self.assertEqual(r162["closest_unified_system"], "Medieval_Alfonsine_Ephemeris_Table")
+        self.assertLess(r162["closest_unified_dist_4d"], 2.0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

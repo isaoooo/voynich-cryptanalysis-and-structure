@@ -4727,6 +4727,70 @@ def build_fig38_exp156_160(r156: dict, r157: dict, r158: dict, r159: dict, r160:
     return "\n".join(lines) + "\n"
 
 
+def build_fig39_exp161_162(r161: dict, r162: dict) -> str:
+    w, h = 920, 505
+    lines = _svg_header(
+        w, h,
+        "Figure 39: Formal Grammar Diagnostics & T=1.00 Domino Audit (exp161) + 100% Unified (128/240) Medieval Non-Prose & Real Notation Typology (exp162)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 39 — Formal Grammar &amp; T=1.00 Domino Audit (exp161) + Unified 128/240 Medieval Notation Map (exp162)</text>')
+    lines.append('  <text x="28" y="53" class="note">Under 100% identical training (seq_len=128, steps=240), ALL THREE non-linguistic recording systems beat every natural language; T=1.00 confirms real cross-word domino KL.</text>')
+
+    # Panel A (Left): exp162 Unified 128/240 4D Distance Leaderboard
+    lines.append('  <rect x="24" y="68" width="430" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Unified (128/240) 4D Distance to MS 408 (exp162)</text>')
+    ranked = r162["ranked_all_13_unified_corpora"][:10]
+    ax0 = 186.0
+    for idx, it in enumerate(ranked):
+        yc = 116 + idx * 33
+        d = it["dist_4d"]
+        bw = min(max((d / 5.5) * 165.0, 6.0), 170.0)
+        col = "#059669" if idx < 3 else ("#7c3aed" if idx == 3 else "#94a3b8")
+        nm = it["system"].replace("_Real", "").replace("Real_", "").replace("_128", "")[:22]
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">d={d:.2f} (Fill={it["fill"]:.3f})</text>')
+
+    # Panel B (Top-Right): exp161A Formal Grammar (Nesting MI & SSM Bar Periodicity)
+    lines.append('  <rect x="466" y="68" width="430" height="195" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Formal Grammar: Nesting MI &amp; Bar Periodicity (exp161A)</text>')
+    fg = r161["161A_formal_grammar_diagnostics"]
+    bx0 = 610.0
+    b_rows = [
+        ("Real ABC Music", fg["Real_Nottingham_ABC_Music"], "#059669"),
+        ("MS 408 Voynich", fg["MS408_Voynich"], "#dc2626"),
+        ("Real SMILES Chem", fg["Real_SMILES_Chemical_Notation"], "#2563eb"),
+        ("Macer Latin", fg["Macer_Latin_Inflected_Real"], "#94a3b8"),
+    ]
+    for idx, (lbl, v, col) in enumerate(b_rows):
+        yc = 116 + idx * 28
+        bar = v["ssm_bar_periodicity_ratio"]
+        bw = min(max((bar / 4.2) * 105.0, 6.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">Bar={bar:.2f}x | Nest={v["mean_nesting_excess_mi_d2_4"]:+.3f}b | LZ={v["lzma_bpc"]:.2f}</text>')
+    lines.append('  <text x="482" y="242" class="val" style="font-size:7.5px;fill:#2563eb">• MS 408 sits between ABC Music (3.98x) &amp; Latin (0.84x) at Bar=1.84x</text>')
+
+    # Panel C (Bottom-Right): exp161B Pure T=1.00 Unbiased Sampling vs T=0.90 Domino Audit
+    lines.append('  <rect x="466" y="273" width="430" height="195" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="295" class="subtitle">C. Pure T=1.00 vs T=0.90 Cross-Word Domino Audit (exp161B)</text>')
+    tb = r161["161B_temp1_vs_temp09_domino_audit"]
+    for idx, (k, v) in enumerate(tb.items()):
+        yc = 324 + idx * 28
+        auc = v["cnn_5fold_auroc"]
+        bw = min(max(auc * 105.0, 6.0), 110.0)
+        col = "#059669" if "T1.00_lam0.00" in k else "#7c3aed"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(k)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">CNN={auc:.4f} | Domino KL={v["cross_word_domino_kl_bits"]:.4f}b</text>')
+    lines.append('  <text x="482" y="424" class="val" style="font-size:7.6px;fill:#dc2626">• Pure T=1.00 lowers Domino KL (0.201-&gt;0.160b) yet CNN stays 0.974</text>')
+    lines.append('  <text x="482" y="444" class="axis" style="font-size:7.5px;fill:#1e293b">• Confirms genuine cross-word domino residual beyond sampling sharpness</text>')
+
+    lines.append('  <text x="28" y="490" class="note">Takeaway: Under identical 128/240 conditions, Medieval Ephemeris (d=1.76), Real ABC Music (2.30) &amp; SMILES (2.35) all beat every natural language (3.47–5.41).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -4876,6 +4940,8 @@ def generate_figures() -> list[Path]:
     r158 = json.loads((RESULTS_DIR / "exp158_p0_header_and_latent_role_discovery.json").read_text(encoding="utf-8"))
     r159 = json.loads((RESULTS_DIR / "exp159_stratified_clip_and_diagram_topology.json").read_text(encoding="utf-8"))
     r160 = json.loads((RESULTS_DIR / "exp160_meta_cryptanalyst_7cipher_transfer.json").read_text(encoding="utf-8"))
+    r161 = json.loads((RESULTS_DIR / "exp161_formal_grammar_nesting_and_temp1_domino.json").read_text(encoding="utf-8"))
+    r162 = json.loads((RESULTS_DIR / "exp162_unified_medieval_nonprose_typology.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -4916,6 +4982,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig36_exp149_150_logit_knn_saliency_shorthand_notation_and_currier_a_topics.svg", build_fig36_exp149_150(r149, r150)),
         (FIGURES_DIR / "fig37_exp151_155_phase7_202model_farm_and_bayesian_mdl_tournament.svg", build_fig37_exp151_155(r151, r152, r153, r154, r155)),
         (FIGURES_DIR / "fig38_exp156_160_phase8_causal_vae_real_notation_p0_header_and_5fold_clip.svg", build_fig38_exp156_160(r156, r157, r158, r159, r160)),
+        (FIGURES_DIR / "fig39_exp161_162_formal_grammar_temp1_domino_and_unified_medieval_notation.svg", build_fig39_exp161_162(r161, r162)),
     ]
     written = []
     for path, content in outputs:

@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v7.1.0)
-Executes all 160 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `docs/index.html` + `paper/numbers.tex` from scratch
-using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 38 vector SVGs in `figures/`.
+Master Reproducibility Runner (v7.2.0)
+Executes all 162 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `docs/index.html` + `paper/numbers.tex` from scratch
+using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 39 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
     python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~25–34 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp160, FDR/SHA-256 audit, 38 figures, viewer & paper sync from scratch
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp162, FDR/SHA-256 audit, 39 figures, viewer & paper sync from scratch
 """
 import argparse
 import json
@@ -176,6 +176,8 @@ from exp157_authentic_real_notation_typology import run_exp157
 from exp158_p0_header_and_latent_role_discovery import run_exp158
 from exp159_stratified_clip_and_diagram_topology import run_exp159
 from exp160_meta_cryptanalyst_7cipher_transfer import run_exp160
+from exp161_formal_grammar_nesting_and_temp1_domino import run_exp161
+from exp162_unified_medieval_nonprose_typology import run_exp162
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -185,7 +187,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v7.1.0 — 160 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v7.2.0 — 162 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -194,7 +196,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp160 + FDR audit + 38 figures + viewer/paper sync from scratch.",
+        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp162 + FDR audit + 39 figures + viewer/paper sync from scratch.",
     )
     args = parser.parse_args()
 
@@ -203,7 +205,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 160-EXPERIMENT REPRODUCIBILITY SUITE (v7.1.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 162-EXPERIMENT REPRODUCIBILITY SUITE (v7.2.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -363,6 +365,8 @@ def main():
     r158 = run_exp158()
     r159 = run_exp159()
     r160 = run_exp160()
+    r161 = run_exp161()
+    r162 = run_exp162()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -379,7 +383,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "7.1.0",
+        "version": "7.2.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -618,6 +622,8 @@ def main():
             "exp158_p0_header_section_p": r158["158B_p0_paragraph_header_functional_test"]["section_header_vs_interior_fisher_p"],
             "exp159_scribe1_gray_clip_p": r159["scribe1_gray_clip_perm_p"],
             "exp160_unseen_7th_hybrid_dict_pct": r160["unseen_7th_hybrid_cipher"]["latin_dict_hit_pct"],
+            "exp161_t100_domino_kl": r161["161B_temp1_vs_temp09_domino_audit"]["T1.00_lam0.00"]["cross_word_domino_kl_bits"],
+            "exp162_closest_unified_system": r162["closest_unified_system"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

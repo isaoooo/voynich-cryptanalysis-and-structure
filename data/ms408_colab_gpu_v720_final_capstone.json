@@ -1,0 +1,112 @@
+{
+  "gpu_device": "Tesla T4",
+  "GPU_161_formal_grammar_and_temp1_audit": {
+    "161A_formal_grammar_diagnostics": {
+      "MS408_Voynich": {
+        "nesting_open_close_excess_mi": {
+          "lag_2_excess_mi": 0.0293,
+          "lag_3_excess_mi": 0.0245,
+          "lag_4_excess_mi": 0.0338
+        },
+        "mean_nesting_excess_mi_d2_4": 0.0292,
+        "ssm_bar_periodicity_ratio": 1.836,
+        "ssm_lag1_jaccard": 0.023,
+        "ssm_lag4_jaccard": 0.0216,
+        "lzma_bpc": 2.6982,
+        "char3gram_state_density": 0.07789
+      },
+      "Real_Nottingham_ABC_Music": {
+        "nesting_open_close_excess_mi": {
+          "lag_2_excess_mi": 0.1507,
+          "lag_3_excess_mi": 0.1048,
+          "lag_4_excess_mi": 0.1483
+        },
+        "mean_nesting_excess_mi_d2_4": 0.1346,
+        "ssm_bar_periodicity_ratio": 3.978,
+        "ssm_lag1_jaccard": 0.1134,
+        "ssm_lag4_jaccard": 0.036,
+        "lzma_bpc": 2.3488,
+        "char3gram_state_density": 0.02205
+      },
+      "Real_SMILES_Chemical_Notation": {
+        "nesting_open_close_excess_mi": {
+          "lag_2_excess_mi": 0.2096,
+          "lag_3_excess_mi": 0.0067,
+          "lag_4_excess_mi": 0.1791
+        },
+        "mean_nesting_excess_mi_d2_4": 0.1318,
+        "ssm_bar_periodicity_ratio": 0.973,
+        "ssm_lag1_jaccard": 0.1577,
+        "ssm_lag4_jaccard": 0.1498,
+        "lzma_bpc": 2.2056,
+        "char3gram_state_density": 0.02941
+      },
+      "Macer_Latin_Inflected_Real": {
+        "nesting_open_close_excess_mi": {
+          "lag_2_excess_mi": -0.0568,
+          "lag_3_excess_mi": 0.0166,
+          "lag_4_excess_mi": -0.0891
+        },
+        "mean_nesting_excess_mi_d2_4": -0.0431,
+        "ssm_bar_periodicity_ratio": 0.838,
+        "ssm_lag1_jaccard": 0.0139,
+        "ssm_lag4_jaccard": 0.0138,
+        "lzma_bpc": 2.9939,
+        "char3gram_state_density": 0.13587
+      }
+    },
+    "161B_temp1_vs_temp09_domino_audit": {
+      "T0.90_lam0.20": {
+        "cnn_5fold_auroc": 0.9822,
+        "cross_word_domino_kl_bits": 0.2014
+      },
+      "T1.00_lam0.00": {
+        "cnn_5fold_auroc": 0.9744,
+        "cross_word_domino_kl_bits": 0.1604
+      },
+      "T1.00_lam0.15": {
+        "cnn_5fold_auroc": 0.9836,
+        "cross_word_domino_kl_bits": 0.1867
+      }
+    }
+  },
+  "GPU_162_unified_128_medieval_nonprose_typology": {
+    "Real_Nottingham_ABC_Music_128": {
+      "sha256_16": "63bf6e94fcdf6f1d",
+      "n_chars": 50000,
+      "bpc": 1.9139,
+      "effective_rank": 24.957,
+      "grammar": {
+        "paradigm_fill_ratio": 0.2213,
+        "mi_stem_suffix_bits": 4.0662,
+        "word_line_pos_r": 0.6926,
+        "line_pos_freedom": 0.3074
+      }
+    },
+    "Real_SMILES_Chemical_128": {
+      "sha256_16": "910df026b6456811",
+      "n_chars": 22590,
+      "bpc": 1.8954,
+      "effective_rank": 15.045,
+      "grammar": {
+        "paradigm_fill_ratio": 0.0975,
+        "mi_stem_suffix_bits": 3.6983,
+        "word_line_pos_r": 0.1321,
+        "line_pos_freedom": 0.8679
+      }
+    },
+    "Medieval_Alfonsine_Ephemeris_Table": {
+      "sha256_16": "35766918a2818ec9",
+      "n_chars": 50000,
+      "bpc": 1.2206,
+      "effective_rank": 16.681,
+      "grammar": {
+        "paradigm_fill_ratio": 0.2806,
+        "mi_stem_suffix_bits": 3.8922,
+        "word_line_pos_r": 0.0,
+        "line_pos_freedom": 1.0
+      }
+    }
+  },
+  "total_runtime_sec": 339.1
+}

@@ -1,0 +1,74 @@
+{
+  "gpu_device": "Tesla T4",
+  "161A_formal_grammar_diagnostics": {
+    "MS408_Voynich": {
+      "nesting_open_close_excess_mi": {
+        "lag_2_excess_mi": 0.0293,
+        "lag_3_excess_mi": 0.0245,
+        "lag_4_excess_mi": 0.0338
+      },
+      "mean_nesting_excess_mi_d2_4": 0.0292,
+      "ssm_bar_periodicity_ratio": 1.836,
+      "ssm_lag1_jaccard": 0.023,
+      "ssm_lag4_jaccard": 0.0216,
+      "lzma_bpc": 2.6982,
+      "char3gram_state_density": 0.07789
+    },
+    "Real_Nottingham_ABC_Music": {
+      "nesting_open_close_excess_mi": {
+        "lag_2_excess_mi": 0.1507,
+        "lag_3_excess_mi": 0.1048,
+        "lag_4_excess_mi": 0.1483
+      },
+      "mean_nesting_excess_mi_d2_4": 0.1346,
+      "ssm_bar_periodicity_ratio": 3.978,
+      "ssm_lag1_jaccard": 0.1134,
+      "ssm_lag4_jaccard": 0.036,
+      "lzma_bpc": 2.3488,
+      "char3gram_state_density": 0.02205
+    },
+    "Real_SMILES_Chemical_Notation": {
+      "nesting_open_close_excess_mi": {
+        "lag_2_excess_mi": 0.2096,
+        "lag_3_excess_mi": 0.0067,
+        "lag_4_excess_mi": 0.1791
+      },
+      "mean_nesting_excess_mi_d2_4": 0.1318,
+      "ssm_bar_periodicity_ratio": 0.973,
+      "ssm_lag1_jaccard": 0.1577,
+      "ssm_lag4_jaccard": 0.1498,
+      "lzma_bpc": 2.2056,
+      "char3gram_state_density": 0.02941
+    },
+    "Macer_Latin_Inflected_Real": {
+      "nesting_open_close_excess_mi": {
+        "lag_2_excess_mi": -0.0568,
+        "lag_3_excess_mi": 0.0166,
+        "lag_4_excess_mi": -0.0891
+      },
+      "mean_nesting_excess_mi_d2_4": -0.0431,
+      "ssm_bar_periodicity_ratio": 0.838,
+      "ssm_lag1_jaccard": 0.0139,
+      "ssm_lag4_jaccard": 0.0138,
+      "lzma_bpc": 2.9939,
+      "char3gram_state_density": 0.13587
+    }
+  },
+  "161B_temp1_vs_temp09_domino_audit": {
+    "T0.90_lam0.20": {
+      "cnn_5fold_auroc": 0.9822,
+      "cross_word_domino_kl_bits": 0.2014
+    },
+    "T1.00_lam0.00": {
+      "cnn_5fold_auroc": 0.9744,
+      "cross_word_domino_kl_bits": 0.1604
+    },
+    "T1.00_lam0.15": {
+      "cnn_5fold_auroc": 0.9836,
+      "cross_word_domino_kl_bits": 0.1867
+    }
+  },
+  "ms408_mean_nesting_mi": 0.0292,
+  "t100_lam015_cnn_auroc": 0.9836,
+  "t100_lam015_domino_kl": 0.1867
+}

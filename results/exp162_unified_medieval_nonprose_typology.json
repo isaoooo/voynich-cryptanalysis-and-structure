@@ -1,0 +1,134 @@
+{
+  "gpu_device": "Tesla T4",
+  "unified_conditions": "seq_len=128, steps=240, d=128, L=3, H=4 (100% identical to Exp147)",
+  "medieval_and_real_notation_128": {
+    "Real_Nottingham_ABC_Music_128": {
+      "sha256_16": "63bf6e94fcdf6f1d",
+      "n_chars": 50000,
+      "bpc": 1.9139,
+      "effective_rank": 24.957,
+      "grammar": {
+        "paradigm_fill_ratio": 0.2213,
+        "mi_stem_suffix_bits": 4.0662,
+        "word_line_pos_r": 0.6926,
+        "line_pos_freedom": 0.3074
+      }
+    },
+    "Real_SMILES_Chemical_128": {
+      "sha256_16": "910df026b6456811",
+      "n_chars": 22590,
+      "bpc": 1.8954,
+      "effective_rank": 15.045,
+      "grammar": {
+        "paradigm_fill_ratio": 0.0975,
+        "mi_stem_suffix_bits": 3.6983,
+        "word_line_pos_r": 0.1321,
+        "line_pos_freedom": 0.8679
+      }
+    },
+    "Medieval_Alfonsine_Ephemeris_Table": {
+      "sha256_16": "35766918a2818ec9",
+      "n_chars": 50000,
+      "bpc": 1.2206,
+      "effective_rank": 16.681,
+      "grammar": {
+        "paradigm_fill_ratio": 0.2806,
+        "mi_stem_suffix_bits": 3.8922,
+        "word_line_pos_r": 0.0,
+        "line_pos_freedom": 1.0
+      }
+    }
+  },
+  "ranked_all_13_unified_corpora": [
+    {
+      "system": "Medieval_Alfonsine_Ephemeris_Table",
+      "dist_4d": 1.7581,
+      "bpc": 1.2206,
+      "eff_rank": 16.681,
+      "fill": 0.2806,
+      "mi": 3.8922
+    },
+    {
+      "system": "Real_Nottingham_ABC_Music_128",
+      "dist_4d": 2.2986,
+      "bpc": 1.9139,
+      "eff_rank": 24.957,
+      "fill": 0.2213,
+      "mi": 4.0662
+    },
+    {
+      "system": "Real_SMILES_Chemical_128",
+      "dist_4d": 2.35,
+      "bpc": 1.8954,
+      "eff_rank": 15.045,
+      "fill": 0.0975,
+      "mi": 3.6983
+    },
+    {
+      "system": "Esperanto_Constructed_Real",
+      "dist_4d": 3.465,
+      "bpc": 2.696,
+      "eff_rank": 21.759,
+      "fill": 0.0781,
+      "mi": 4.9023
+    },
+    {
+      "system": "Macer_Latin_Inflected_Real",
+      "dist_4d": 3.8119,
+      "bpc": 2.6322,
+      "eff_rank": 27.594,
+      "fill": 0.0881,
+      "mi": 4.8986
+    },
+    {
+      "system": "Finnish_Agglutinative_Real",
+      "dist_4d": 4.3123,
+      "bpc": 3.2228,
+      "eff_rank": 26.293,
+      "fill": 0.0612,
+      "mi": 5.1634
+    },
+    {
+      "system": "Apicius_Latin_Recipes_Real",
+      "dist_4d": 4.3949,
+      "bpc": 2.3284,
+      "eff_rank": 33.401,
+      "fill": 0.0631,
+      "mi": 4.616
+    },
+    {
+      "system": "Hebrew_Abjad_Real",
+      "dist_4d": 4.6025,
+      "bpc": 3.2735,
+      "eff_rank": 27.574,
+      "fill": 0.0688,
+      "mi": 5.6103
+    },
+    {
+      "system": "Turkish_Agglutinative_Real",
+      "dist_4d": 5.1222,
+      "bpc": 3.0191,
+      "eff_rank": 29.346,
+      "fill": 0.0362,
+      "mi": 6.2567
+    },
+    {
+      "system": "Arabic_Abjad_Real",
+      "dist_4d": 5.2956,
+      "bpc": 3.1689,
+      "eff_rank": 28.412,
+      "fill": 0.0369,
+      "mi": 6.5763
+    },
+    {
+      "system": "Hungarian_Agglutinative_Real",
+      "dist_4d": 5.4554,
+      "bpc": 3.1544,
+      "eff_rank": 31.457,
+      "fill": 0.0394,
+      "mi": 6.4749
+    }
+  ],
+  "closest_unified_system": "Medieval_Alfonsine_Ephemeris_Table",
+  "closest_unified_dist_4d": 1.7581
+}

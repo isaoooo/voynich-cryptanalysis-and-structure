@@ -1,6 +1,6 @@
-# Complete Technical Experiment Catalog (`exp1`–`exp160` & `Fig. 1`–`Fig. 38`, `v7.1.0`)
+# Complete Technical Experiment Catalog (`exp1`–`exp162` & `Fig. 1`–`Fig. 39`, `v7.2.0`)
 
-> **Navigation**: For a concise 1-page overview of the repository, core claims, holdout benchmark, and quick-start commands, see **[../README.md](../README.md)**. For an interactive browser explorer, see **[index.html](index.html)**; for the plain-Japanese continuation guide (Ch. 23–43), see **[PLAIN_GUIDE_JA.md](PLAIN_GUIDE_JA.md)**; for the submission-ready LaTeX preprint, see **[../paper/main.tex](../paper/main.tex)**; for a bilingual 5-minute executive summary, see **[../SUMMARY.md](../SUMMARY.md)**; for prior-art attribution, see **[../PRIOR_ART_AND_NOVELTY.md](../PRIOR_ART_AND_NOVELTY.md)**; and for the auto-generated comparative benchmark tables, see **[../BENCHMARK.md](../BENCHMARK.md)**. Synthetic `"workshop"` and `"apothecary ledger"` generators throughout `exp41`–`exp160` serve strictly as **century-agnostic formal sufficiency probes**, not historical identifications.
+> **Navigation**: For a concise 1-page overview of the repository, core claims, holdout benchmark, and quick-start commands, see **[../README.md](../README.md)**. For an interactive browser explorer, see **[index.html](index.html)**; for the plain-Japanese continuation guide (Ch. 23–44), see **[PLAIN_GUIDE_JA.md](PLAIN_GUIDE_JA.md)**; for the submission-ready LaTeX preprint, see **[../paper/main.tex](../paper/main.tex)**; for a bilingual 5-minute executive summary, see **[../SUMMARY.md](../SUMMARY.md)**; for prior-art attribution, see **[../PRIOR_ART_AND_NOVELTY.md](../PRIOR_ART_AND_NOVELTY.md)**; and for the auto-generated comparative benchmark tables, see **[../BENCHMARK.md](../BENCHMARK.md)**. Synthetic `"workshop"` and `"apothecary ledger"` generators throughout `exp41`–`exp162` serve strictly as **century-agnostic formal sufficiency probes**, not historical identifications.
 
 ---
 
@@ -694,3 +694,14 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Trained on 6 cipher families, the Meta-Cryptanalyst transfers identically to an unseen 7th Hybrid cipher (`23.88%` char acc, `21.13%` dict hit), while blind Locked-Test MS 408 (`37.24%`) equals Shuffled Null (`37.75%`).
 
 ![Figure 38 — Phase 8: Padding-Free Causal HierVAE Fix, 100% Real Notation Corpora, @P0 Header Test & High-Power 5-Fold Quire-CV CLIP](../figures/fig38_exp156_160_phase8_causal_vae_real_notation_p0_header_and_5fold_clip.svg)
+
+---
+
+### 40. Final Capstone: Formal Grammar Diagnostics, Pure `T = 1.00` Domino Audit & Unified `128/240` Medieval Non-Prose Typology (`exp161`–`exp162`)
+
+- **Formal Grammar (Nesting & Bar Periodicity) & Pure `T = 1.00` Unbiased Domino Audit (`src/exp161_formal_grammar_nesting_and_temp1_domino.py`)**:
+  - Comparing MS 408 (`SSM Bar Periodicity = 1.84x`, `Nesting MI = +0.0292b`, `LZMA = 2.698b`) against `Real_Nottingham_ABC_Music` (`3.98x, +0.1346b, 2.349b`), `Real_SMILES_Chemical_Notation` (`0.97x, +0.1318b, 2.206b`), and `Macer_Latin` (`0.84x, -0.0431b, 2.994b`) places MS 408 directly between structured musical/chemical notation and natural Latin. Removing temperature sharpening (`T = 1.00, λ = 0.00`) lowers cross-word domino KL (`0.2014 -> 0.1604 bits`) yet retains 1D-CNN **`AUROC = 0.9744`** (`T = 1.00, λ = 0.15: 0.9836, KL = 0.1867b`), proving the cross-word domino residual is genuine rather than a sampling-temperature artifact.
+- **100% Unified-Condition (`seq_len = 128, steps = 240`) Medieval Non-Prose & Real Notation Map (`src/exp162_unified_medieval_nonprose_typology.py`)**:
+  - Eliminating `Exp157`'s `96/200` micro-difference by training under **100% identical conditions to `Exp147` (`seq_len = 128, steps = 240, d = 128, L = 3, H = 4`)**, ALL THREE non-linguistic recording/tabular/notation systems — **`#1 Medieval_Alfonsine_Ephemeris_Table` (`4D Dist = 1.758, Fill = 0.281, EffRank = 16.68`)**, **`#2 Real_Nottingham_ABC_Music` (`2.299, BPC = 1.914, Fill = 0.221`)**, and **`#3 Real_SMILES_Chemical` (`2.350, BPC = 1.895, EffRank = 15.04`)** — decisively beat **every real natural language** (`Esperanto 3.465`, `Macer 3.812`, `Finnish 4.312`, `Apicius 4.395`, `Hebrew 4.603`, etc.).
+
+![Figure 39 — Formal Grammar & T=1.00 Domino Audit + Unified 128/240 Medieval Notation Map](../figures/fig39_exp161_162_formal_grammar_temp1_domino_and_unified_medieval_notation.svg)
