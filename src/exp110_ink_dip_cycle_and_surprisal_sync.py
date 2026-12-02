@@ -95,6 +95,7 @@ def run_exp110() -> dict:
         dip_surp, nodip_surp = [], []
         all_darks, all_surps = [], []
         inter_dip_chars = []
+        page_clusters = []  # list of (is_dip_arr, is_reset_arr, bpc_arr) per page for page-clustered permutation
         n_pages_used = 0
 
         for fol, pdata in sorted(ink_pages.items()):
@@ -114,6 +115,7 @@ def run_exp110() -> dict:
             chars_since_dip = 0
             q_fol = fmeta.get(fol, {}).get("Q", "?")
             scorer = score_on_even if q_fol in even_q else score_on_odd
+            pg_dips, pg_resets, pg_bpcs = [], [], []
 
             for ld in pdata["lines"]:
                 l_obj = zl_by_key.get((fol, ld["line_id"]))
@@ -132,6 +134,9 @@ def run_exp110() -> dict:
                     is_dip = (dk[j] - dk[j - 1]) >= thr_dip
                     is_reset = bool(parsed[j]["starts_new_subclause"])
                     bpc = surps[j] / max(len(ws[j]), 1)
+                    pg_dips.append(1 if is_dip else 0)
+                    pg_resets.append(1 if is_reset else 0)
+                    pg_bpcs.append(bpc)
                     all_darks.append(dk[j])
                     all_surps.append(bpc)
                     if is_dip:
@@ -149,11 +154,35 @@ def run_exp110() -> dict:
                             nodip_at_reset += 1
                         else:
                             nodip_non_reset += 1
+            if pg_dips:
+                page_clusters.append((np.array(pg_dips, dtype=np.int8), np.array(pg_resets, dtype=np.int8), np.array(pg_bpcs, dtype=np.float64)))
 
         n_dips = dip_at_reset + dip_non_reset
         n_nodips = nodip_at_reset + nodip_non_reset
         _, p_dip_reset = fisher_exact([[dip_at_reset, dip_non_reset], [nodip_at_reset, nodip_non_reset]], alternative="greater") if (n_dips and n_nodips) else (1.0, 1.0)
         _, p_dip_surp = mannwhitneyu(dip_surp, nodip_surp, alternative="greater") if (dip_surp and nodip_surp) else (0.0, 1.0)
+
+        # Page-clustered block permutation (2,000x): permute dip indicators strictly WITHIN each page
+        obs_surp_diff = (float(np.mean(dip_surp)) - float(np.mean(nodip_surp))) if (dip_surp and nodip_surp) else 0.0
+        obs_reset_diff = (dip_at_reset / max(n_dips, 1)) - (nodip_at_reset / max(n_nodips, 1))
+        rng_p = np.random.default_rng(11023 if min_sync_r > 0 else 11029)
+        ge_surp = ge_reset = 0
+        for _ in range(2000):
+            ds = ns = dr = nr = d_n = nd_n = 0.0
+            for pdip, pres, pbpc in page_clusters:
+                sh = rng_p.permutation(pdip)
+                m1 = sh == 1
+                m0 = ~m1
+                ds += float(pbpc[m1].sum()); d_n += float(m1.sum())
+                ns += float(pbpc[m0].sum()); nd_n += float(m0.sum())
+                dr += float(pres[m1].sum()); nr += float(pres[m0].sum())
+            if (ds / max(d_n, 1.0) - ns / max(nd_n, 1.0)) >= obs_surp_diff - 1e-12:
+                ge_surp += 1
+            if (dr / max(d_n, 1.0) - nr / max(nd_n, 1.0)) >= obs_reset_diff - 1e-12:
+                ge_reset += 1
+        p_clust_surp = (1 + ge_surp) / 2001.0
+        p_clust_reset = (1 + ge_reset) / 2001.0
+
         r_dk_sp, p_dk_sp = spearmanr(all_darks, all_surps) if len(all_darks) >= 20 else (0.0, 1.0)
         cv_chars = float(np.std(inter_dip_chars) / max(float(np.mean(inter_dip_chars)), 1e-6)) if len(inter_dip_chars) >= 10 else 0.0
         return {
@@ -163,9 +192,11 @@ def run_exp110() -> dict:
             "dip_rate_at_subclause_boundary": round(dip_at_reset / max(n_dips, 1), 4),
             "baseline_subclause_boundary_rate": round(nodip_at_reset / max(n_nodips, 1), 4),
             "fisher_p_dip_at_subclause_reset": float(p_dip_reset),
+            "page_clustered_perm_p_dip_at_reset": round(p_clust_reset, 4),
             "dip_mean_surprisal_bpc": round(float(np.mean(dip_surp)), 4) if dip_surp else 0.0,
             "nodip_mean_surprisal_bpc": round(float(np.mean(nodip_surp)), 4) if nodip_surp else 0.0,
             "mw_p_dip_surprisal_gt_nodip": float(p_dip_surp),
+            "page_clustered_perm_p_dip_surprisal": round(p_clust_surp, 4),
             "darkness_vs_surprisal_spearman_r": round(float(r_dk_sp), 4),
             "darkness_vs_surprisal_p": float(p_dk_sp),
             "mean_chars_between_dips": round(float(np.mean(inter_dip_chars)), 1) if inter_dip_chars else 0.0,

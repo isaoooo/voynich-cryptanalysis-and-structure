@@ -49,21 +49,21 @@
   <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="482" y="90" class="subtitle">C. Encrypted Macer Ground-Truth Patients (exp113)</text>
   <text x="580.0" y="116" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">P1 Monoalphabetic</text>
-  <rect x="588.0" y="107" width="53.2" height="9" rx="2" fill="#2563eb"/>
-  <text x="646.2" y="116" class="val" style="font-size:7.0px">T1=78.7% | OOV=+0.28 | k=0:6.0% → k=40:24.2%</text>
+  <rect x="588.0" y="107" width="68.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="661.0" y="116" class="val" style="font-size:7.0px">T1=90.2% | OOV=+0.28 | k=0:19.6% → k=40:38.1%</text>
   <text x="580.0" y="137" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">P2 Slot-Indexed</text>
-  <rect x="588.0" y="128" width="48.9" height="9" rx="2" fill="#059669"/>
-  <text x="641.9" y="137" class="val" style="font-size:7.0px">T1=85.3% | OOV=+0.92 | k=0:5.3% → k=40:22.2%</text>
+  <rect x="588.0" y="128" width="68.0" height="9" rx="2" fill="#059669"/>
+  <text x="661.0" y="137" class="val" style="font-size:7.0px">T1=90.7% | OOV=+0.58 | k=0:14.8% → k=40:37.2%</text>
   <text x="580.0" y="158" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">P3 Nomenclator</text>
-  <rect x="588.0" y="149" width="53.2" height="9" rx="2" fill="#d97706"/>
-  <text x="646.2" y="158" class="val" style="font-size:7.0px">T1=78.7% | OOV=-0.05 | k=0:6.0% → k=40:24.2%</text>
+  <rect x="588.0" y="149" width="68.0" height="9" rx="2" fill="#d97706"/>
+  <text x="661.0" y="158" class="val" style="font-size:7.0px">T1=90.6% | OOV=-0.05 | k=0:25.9% → k=40:37.3%</text>
   <text x="580.0" y="179" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">P4 Homophonic 2:1</text>
-  <rect x="588.0" y="170" width="35.9" height="9" rx="2" fill="#dc2626"/>
-  <text x="628.9" y="179" class="val" style="font-size:7.0px">T1=80.7% | OOV=+0.31 | k=0:4.7% → k=40:16.3%</text>
+  <rect x="588.0" y="170" width="36.6" height="9" rx="2" fill="#dc2626"/>
+  <text x="629.6" y="179" class="val" style="font-size:7.0px">T1=88.2% | OOV=+0.09 | k=0:7.3% → k=40:16.6%</text>
   <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>
-  <text x="482" y="216" class="val" style="font-size:7.9px;fill:#059669">• Pipeline recovers Tier-1 Roles at 78.7–85.3% even at k=0 cribs across all 4 ciphers</text>
-  <text x="482" y="234" class="axis" style="font-size:7.9px;fill:#1e293b">• Tier-2 OOV r cleanly separates Nomenclator (-0.05) vs Mono (+0.28) vs Slot (+0.92)</text>
-  <text x="482" y="252" class="axis" style="font-size:7.9px;fill:#b91c1c">• Tier-3 zero-crib exact plaintext is capped at 4.7–6.0%; k=40 cribs lift to 22–24%</text>
+  <text x="482" y="216" class="val" style="font-size:7.9px;fill:#059669">• Strict 3-party blind decoder: T1 Roles 88–91% on P1–P4 (69.6% on P5 Alberti)</text>
+  <text x="482" y="234" class="axis" style="font-size:7.9px;fill:#1e293b">• Odd-only T2 OOV r: Nomenclator (-0.05) vs Mono (+0.28) vs Slot (+0.58 ≈ MS408)</text>
+  <text x="482" y="252" class="axis" style="font-size:7.9px;fill:#b91c1c">• Blind Top-1 (k=0→40): Bijective 15–26%→37–38% | Hom 7→17% | Alberti 0.7→4.9%</text>
   <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="482" y="298" class="subtitle">D. Vorlage Line-Width &amp; Cross-Scribe Key Audit (exp114)</text>
   <text x="586.0" y="324" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Scribe 1 Peak Lag</text>

@@ -3602,13 +3602,13 @@ def build_fig28_exp109_114(r109: dict, r110: dict, r111: dict, r112: dict, r113:
         lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
     lines.append('  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
     lines.append(
-        '  <text x="482" y="216" class="val" style="font-size:7.9px;fill:#059669">• Pipeline recovers Tier-1 Roles at 78.7–85.3% even at k=0 cribs across all 4 ciphers</text>'
+        '  <text x="482" y="216" class="val" style="font-size:7.9px;fill:#059669">• Strict 3-party blind decoder: T1 Roles 88–91% on P1–P4 (69.6% on P5 Alberti)</text>'
     )
     lines.append(
-        '  <text x="482" y="234" class="axis" style="font-size:7.9px;fill:#1e293b">• Tier-2 OOV r cleanly separates Nomenclator (-0.05) vs Mono (+0.28) vs Slot (+0.92)</text>'
+        '  <text x="482" y="234" class="axis" style="font-size:7.9px;fill:#1e293b">• Odd-only T2 OOV r: Nomenclator (-0.05) vs Mono (+0.28) vs Slot (+0.58 ≈ MS408)</text>'
     )
     lines.append(
-        '  <text x="482" y="252" class="axis" style="font-size:7.9px;fill:#b91c1c">• Tier-3 zero-crib exact plaintext is capped at 4.7–6.0%; k=40 cribs lift to 22–24%</text>'
+        '  <text x="482" y="252" class="axis" style="font-size:7.9px;fill:#b91c1c">• Blind Top-1 (k=0→40): Bijective 15–26%→37–38% | Hom 7→17% | Alberti 0.7→4.9%</text>'
     )
 
     # Panel D (Bottom-Right): exp114 Vorlage Line-Width Periodicity & Cross-Scribe Key Conversion
@@ -3644,6 +3644,136 @@ def build_fig28_exp109_114(r109: dict, r110: dict, r111: dict, r112: dict, r113:
 
     lines.append(
         '  <text x="28" y="502" class="note">Takeaway: Deep MS 408 predictability survives BPE-35 H2-matching on GPU; ink-dip/organs/Zodiac-days/key-swaps yield honest nulls; Macer patients calibrate exact k-crib ceilings.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig29_exp115_118(r115: dict, r116: dict, r117: dict, r118: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 29: GPU Transformer vs Human M3 Residual & Attention Head Anatomy (exp115), Within-Subclause Directional Arrow of Time (exp116), Historical 1-Line Record Formats & Constructed Asemic Book Benchmark (exp117), and Automated Crib-Screening CLI Calibration (exp118)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 29 — GPU Transformer Residual (exp115), Sub-Clause Arrow (exp116), Record Formats (exp117) &amp; Crib CLI (exp118)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Dissecting neural vs M3 residuals &amp; attention heads, isolating intra-subclause time asymmetry, mapping record formats, and calibrating voynich_crib_test.py.</text>'
+    )
+
+    # Panel A (Top-Left): exp115 GPU Transformer vs M3 Residual & Attention Mass
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. GPU Transformer vs. M3 Residual &amp; Attention (exp115)</text>')
+    a115 = r115["115A_transformer_vs_m3_residual_anatomy"]
+    b115 = r115["115B_attention_head_mass_pct_by_layer"]
+    a_rows = [
+        ("L0 Same-Word Morph", b115["L0"]["same_word"] / 55.0, f"{b115['L0']['same_word']:.1f}% mass (intra-word sub-stem)", "#059669"),
+        ("L1 Prev 2-4 Local", b115["L1"]["prev2_4_local"] / 55.0, f"{b115['L1']['prev2_4_local']:.1f}% (&gt; Prev1 Domino {b115['L1']['prev1_domino']:.1f}%)", "#2563eb"),
+        ("L2 Cross-Line Cache", (b115["L2"]["prev_line_same_slot"] + b115["L2"]["prev_line_other"] + b115["L2"]["earlier_lines"]) / 55.0, f"{b115['L2']['prev_line_same_slot']+b115['L2']['prev_line_other']+b115['L2']['earlier_lines']:.1f}% (page-level topic cache)", "#7c3aed"),
+    ]
+    ax0 = 158.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 23
+        bw = min(max(rv * 110.0, 6.0), 108.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="190" x2="438" y2="190" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="210" class="val" style="font-size:8.0px;fill:#059669">• Token Surprisal Corr (M3 ↔ GPU Tr, n={a115["n_even_tokens_paired"]:,}): r={a115["token_surprisal_spearman_r"]:+.4f}</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="229" class="axis" style="font-size:7.9px;fill:#1e293b">• Folio Cache Gain: Tr {a115["cached_tokens_tr_bpc"]:.3f} vs M3 {a115["cached_tokens_m3_bpc"]:.3f} b/ch (MW p={a115["mw_p_transformer_cache_advantage"]:.1e})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="248" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Top-200 Neural-Wins Tokens: {a115["top200_residual_same_folio_cache_pct"]:.1f}% same-folio cache (vs {a115["baseline_same_folio_cache_pct"]:.1f}% base)</text>'
+    )
+
+    # Panel B (Bottom-Left): exp116 Within-Subclause Directional Arrow of Time
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Within-Subclause Directional Arrow of Time (exp116)</text>')
+    a116 = r116["116A_within_subclause_renyi2_arrow"]
+    b116 = r116["116B_exact_markov_directional_ce"]
+    b_rows = [
+        ("MS408 Intra-Clause", abs(a116["MS408_BlindEven_IntraSubclause"]["arrow_fwd_minus_rev_bits"]) / 0.30, f"ΔH2={a116['MS408_BlindEven_IntraSubclause']['arrow_fwd_minus_rev_bits']:+.4f}b (z=+{a116['MS408_BlindEven_IntraSubclause']['z_score_vs_reversal_null']:.2f}, p=0.001)", "#059669"),
+        ("MS408 Whole Lines", abs(a116["MS408_BlindEven_WholeLines"]["arrow_fwd_minus_rev_bits"]) / 0.30, f"ΔH2={a116['MS408_BlindEven_WholeLines']['arrow_fwd_minus_rev_bits']:+.4f}b (z=+{a116['MS408_BlindEven_WholeLines']['z_score_vs_reversal_null']:.2f}; diluted)", "#2563eb"),
+        ("MS408 Cross-Clause", abs(a116["MS408_BlindEven_CrossSubclauseBoundary"]["arrow_fwd_minus_rev_bits"]) / 0.30, f"ΔH2={a116['MS408_BlindEven_CrossSubclauseBoundary']['arrow_fwd_minus_rev_bits']:+.4f}b (OPPOSITE SIGN!)", "#dc2626"),
+        ("Macer 11c Hexameter", abs(a116["Macer_11c_Hexameter_Even"]["arrow_fwd_minus_rev_bits"]) / 0.30, f"ΔH2={a116['Macer_11c_Hexameter_Even']['arrow_fwd_minus_rev_bits']:+.4f}b (z=+{a116['Macer_11c_Hexameter_Even']['z_score_vs_reversal_null']:.2f})", "#d97706"),
+    ]
+    bx0 = 158.0
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 320 + idx * 21
+        bw = min(max(rv * 105.0, 6.0), 104.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="406" x2="438" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="426" class="val" style="font-size:7.9px;fill:#059669">• Markov Directional CE (Intra-Clause): MS408 Δ={b116["MS408_IntraSubclause"]["fwd_minus_rev_bits"]:+.4f}b (p={b116["MS408_IntraSubclause"]["wilcoxon_p_two_sided"]:.1e})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="445" class="axis" style="font-size:7.9px;fill:#1e293b">• Matches 11c Latin Macer Δ={b116["Macer_11c_Hexameters"]["fwd_minus_rev_bits"]:+.4f}b; reset boundaries cancelled whole-line arrow</text>'
+    )
+
+    # Panel C (Top-Right): exp117 Historical 1-Line Record Formats & Constructed Asemic Book
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Historical Record Formats vs. Asemic Book (exp117)</text>')
+    f117 = r117["format_comparison_matrix"]
+    c_rows = [
+        ("15c Tabular Ledger", f117["Medieval_15c_Tabular_Ledger"]["gpu_tr_intact_bpc"] / 3.2, f"Tr={f117['Medieval_15c_Tabular_Ledger']['gpu_tr_intact_bpc']:.3f}b | OOV={f117['Medieval_15c_Tabular_Ledger']['oov_char_to_slot_r']:+.2f} (extreme slot rigidity)", "#7c3aed"),
+        ("Voynich MS 408", f117["Voynich_MS408_BlindEven"]["gpu_tr_intact_bpc"] / 3.2, f"Tr={f117['Voynich_MS408_BlindEven']['gpu_tr_intact_bpc']:.3f}b | OOV={f117['Voynich_MS408_BlindEven']['oov_char_to_slot_r']:+.3f} (2.3x intra/inter)", "#059669"),
+        ("Macer 11c Latin", f117["Macer_Floridus_11c_Latin_Verse"]["gpu_tr_intact_bpc"] / 3.2, f"Tr={f117['Macer_Floridus_11c_Latin_Verse']['gpu_tr_intact_bpc']:.3f}b | OOV={f117['Macer_Floridus_11c_Latin_Verse']['oov_char_to_slot_r']:+.3f} (natural verse)", "#2563eb"),
+        ("Asemic Script Book", f117["Constructed_Asemic_Phonotactic_Book"]["gpu_tr_intact_bpc"] / 3.2, f"Tr={f117['Constructed_Asemic_Phonotactic_Book']['gpu_tr_intact_bpc']:.3f}b | OOV=0.000 (0 syntax penalty)", "#dc2626"),
+    ]
+    cx0 = 588.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 112 + idx * 21
+        bw = min(max(rv * 100.0, 6.0), 96.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="216" class="val" style="font-size:7.9px;fill:#059669">• MS 408 sits squarely between rigid 15c Ledgers (0.50b) &amp; Latin Verse (2.44b)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="234" class="axis" style="font-size:7.9px;fill:#b91c1c">• Clearly separated from Asemic Phonotactic Books (2.73b, 0 shuffle penalty, OOV=0)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="252" class="axis" style="font-size:7.9px;fill:#1e293b">• Multi-line GPU Tr reveals both 1-line syntax (+0.21b) &amp; page cache (+0.09b)</text>'
+    )
+
+    # Panel D (Bottom-Right): exp118 voynich_crib_test.py Calibration (TPR / FPR / AUROC)
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Automated Crib-Screening CLI Calibration (exp118)</text>')
+    k118 = r118["calibration_by_crib_count"]
+    d_rows = [
+        ("k = 10 Cribs", k118["k=10"]["auroc_true_vs_bogus_ms408"], f"AUROC={k118['k=10']['auroc_true_vs_bogus_ms408']:.4f} | TPR={k118['k=10']['true_positive_rate_pct']:.1f}% | FPR={k118['k=10']['false_positive_rate_ms408_pct']:.1f}%", "#2563eb"),
+        ("k = 20 Cribs", k118["k=20"]["auroc_true_vs_bogus_ms408"], f"AUROC={k118['k=20']['auroc_true_vs_bogus_ms408']:.4f} | TPR={k118['k=20']['true_positive_rate_pct']:.1f}% | FPR={k118['k=20']['false_positive_rate_ms408_pct']:.1f}%", "#059669"),
+        ("k = 35 Cribs", k118["k=35"]["auroc_true_vs_bogus_ms408"], f"AUROC={k118['k=35']['auroc_true_vs_bogus_ms408']:.4f} | TPR={k118['k=35']['true_positive_rate_pct']:.1f}% | FPR={k118['k=35']['false_positive_rate_ms408_pct']:.1f}%", "#047857"),
+    ]
+    dx0 = 576.0
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 322 + idx * 23
+        bw = min(max(rv * 95.0, 6.0), 95.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="396" x2="882" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="416" class="val" style="font-size:7.9px;fill:#059669">• voynich_crib_test.py cleanly separates real cribs (Z=+6.8..+13.1) from random (Z≈0)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="435" class="axis" style="font-size:7.9px;fill:#1e293b">• Zero-dependency CLI screens any proposed Voynich↔Plaintext glossary CSV</text>'
+    )
+    lines.append(
+        '  <text x="482" y="454" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Frozen 20-Claim Core Registry: 20/20 BH-FDR &amp; 20/20 Holm &lt; 0.05</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: GPU residuals isolate folio caching + 2–4w syntax; intra-subclause arrow matches Macer (+0.33b); MS 408 separates from asemic books; crib CLI hits 1.00 AUROC.</text>'
     )
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
@@ -3752,6 +3882,10 @@ def generate_figures() -> list[Path]:
     r112 = json.loads((RESULTS_DIR / "exp112_number_anchors_zodiac_slots.json").read_text(encoding="utf-8"))
     r113 = json.loads((RESULTS_DIR / "exp113_end_to_end_encrypted_macer.json").read_text(encoding="utf-8"))
     r114 = json.loads((RESULTS_DIR / "exp114_vorlage_periodicity_and_scribe_maps.json").read_text(encoding="utf-8"))
+    r115 = json.loads((RESULTS_DIR / "exp115_transformer_vs_m3_residual.json").read_text(encoding="utf-8"))
+    r116 = json.loads((RESULTS_DIR / "exp116_within_subclause_arrow.json").read_text(encoding="utf-8"))
+    r117 = json.loads((RESULTS_DIR / "exp117_historical_record_formats_and_asemic.json").read_text(encoding="utf-8"))
+    r118 = json.loads((RESULTS_DIR / "exp118_crib_screening_calibration.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -3782,6 +3916,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig26_exp101_104_ary_blind_2d_axes_topology_and_rosetta.svg", build_fig26_exp101_104(r101, r102, r103, r104)),
         (FIGURES_DIR / "fig27_exp105_108_process_forensics_cipher_cribs_and_tournament.svg", build_fig27_exp105_108(r105, r106, r107, r108)),
         (FIGURES_DIR / "fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg", build_fig28_exp109_114(r109, r110, r111, r112, r113, r114)),
+        (FIGURES_DIR / "fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg", build_fig29_exp115_118(r115, r116, r117, r118)),
     ]
     written = []
     for path, content in outputs:

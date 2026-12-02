@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v6.2.0)
-Executes all 114 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + FDR/SHA-256 audit + 19-gate `BENCHMARK.md` from scratch
-using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 28 vector SVGs in `figures/`.
+Master Reproducibility Runner (v6.3.0)
+Executes all 118 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` from scratch
+using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 29 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
     python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~25–34 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~4–8 min): runs core + fast exp42–exp114, FDR/SHA-256 audit & 28 figures from scratch while reusing cached multi-codex sweeps
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~4–8 min): runs core + fast exp42–exp118, FDR/SHA-256 audit & 29 figures from scratch while reusing cached multi-codex sweeps
 """
 import argparse
 import json
@@ -130,6 +130,10 @@ from exp111_blind_organ_counts_and_page_layout_geometry import run_exp111
 from exp112_number_anchors_zodiac_day_slots import run_exp112
 from exp113_end_to_end_encrypted_macer_benchmark import run_exp113
 from exp114_vorlage_line_width_periodicity_and_scribe_maps import run_exp114
+from exp115_transformer_vs_m3_residual_and_attention_anatomy import run_exp115
+from exp116_within_subclause_arrow_of_time_and_predictability import run_exp116
+from exp117_historical_record_formats_and_asemic_comparison import run_exp117
+from exp118_blind_crib_screening_and_glossary_benchmark import run_exp118
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from exp1_official_naibbe_cryptanalysis import run_exp1
 from exp2_syllable_and_contraction_test import run_exp2
@@ -137,7 +141,7 @@ from generate_figures import generate_figures
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.2.0 — 114 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.3.0 — 118 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -146,7 +150,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode: execute core structural + exp42–exp114 + FDR audit + 28 figures from scratch while reusing cached multi-codex MC sweeps.",
+        help="Fast CI mode: execute core structural + exp42–exp118 + FDR audit + 29 figures from scratch while reusing cached multi-codex MC sweeps.",
     )
     args = parser.parse_args()
 
@@ -155,7 +159,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 114-EXPERIMENT REPRODUCIBILITY SUITE (v6.2.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 118-EXPERIMENT REPRODUCIBILITY SUITE (v6.3.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -269,6 +273,10 @@ def main():
     r112 = run_exp112()
     r113 = run_exp113()
     r114 = run_exp114()
+    r115 = run_exp115()
+    r116 = run_exp116()
+    r117 = run_exp117()
+    r118 = run_exp118()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -283,7 +291,7 @@ def main():
     sync_benchmark()
 
     manifest = {
-        "version": "6.2.0",
+        "version": "6.3.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -476,6 +484,10 @@ def main():
             "exp112_zodiac_day_slot_perm_p": r112["112A_zodiac_30day_nymph_slot_alignment"]["circular_shift_perm_p_3000x"],
             "exp113_patient2_slot_oov_r": r113["end_to_end_known_ground_truth_patients"]["Patient2_SlotIndexed_Bijective_Macer"]["tier2_oov_char_to_slot_r"],
             "exp114_scribe1_vs_2_1char_swap_share": r114["114B_cross_scribe_key_conversion_audit"]["Scribe1_vs_Scribe2"]["share_explained_by_1char_key_substitution"],
+            "exp115_m3_vs_gpu_tr_token_corr_r": r115["115A_transformer_vs_m3_residual_anatomy"]["token_surprisal_spearman_r"],
+            "exp116_intra_subclause_markov_arrow_bits": r116["116B_exact_markov_directional_ce"]["MS408_IntraSubclause"]["fwd_minus_rev_bits"],
+            "exp117_ms408_gpu_tr_intact_bpc": r117["format_comparison_matrix"]["Voynich_MS408_BlindEven"]["gpu_tr_intact_bpc"],
+            "exp118_crib_cli_k20_auroc": r118["calibration_by_crib_count"]["k=20"]["auroc_true_vs_bogus_ms408"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

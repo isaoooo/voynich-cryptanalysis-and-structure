@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 29: GPU Transformer vs Human M3 Residual &amp; Attention Head Anatomy (exp115), Within-Subclause Directional Arrow of Time (exp116), Historical 1-Line Record Formats &amp; Constructed Asemic Book Benchmark (exp117), and Automated Crib-Screening CLI Calibration (exp118)">
+  <title>Figure 29: GPU Transformer vs Human M3 Residual &amp; Attention Head Anatomy (exp115), Within-Subclause Directional Arrow of Time (exp116), Historical 1-Line Record Formats &amp; Constructed Asemic Book Benchmark (exp117), and Automated Crib-Screening CLI Calibration (exp118)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 29 — GPU Transformer Residual (exp115), Sub-Clause Arrow (exp116), Record Formats (exp117) &amp; Crib CLI (exp118)</text>
+  <text x="28" y="53" class="note">Dissecting neural vs M3 residuals &amp; attention heads, isolating intra-subclause time asymmetry, mapping record formats, and calibrating voynich_crib_test.py.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. GPU Transformer vs. M3 Residual &amp; Attention (exp115)</text>
+  <text x="150.0" y="118" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">L0 Same-Word Morph</text>
+  <rect x="158.0" y="109" width="67.0" height="9" rx="2" fill="#059669"/>
+  <text x="230.0" y="118" class="val" style="font-size:7.4px">33.5% mass (intra-word sub-stem)</text>
+  <text x="150.0" y="141" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">L1 Prev 2-4 Local</text>
+  <rect x="158.0" y="132" width="35.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="198.8" y="141" class="val" style="font-size:7.4px">17.9% (&amp;gt; Prev1 Domino 15.2%)</text>
+  <text x="150.0" y="164" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">L2 Cross-Line Cache</text>
+  <rect x="158.0" y="155" width="101.8" height="9" rx="2" fill="#7c3aed"/>
+  <text x="264.8" y="164" class="val" style="font-size:7.4px">50.9% (page-level topic cache)</text>
+  <line x1="38" y1="190" x2="438" y2="190" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="210" class="val" style="font-size:8.0px;fill:#059669">• Token Surprisal Corr (M3 ↔ GPU Tr, n=17,227): r=+0.7898</text>
+  <text x="40" y="229" class="axis" style="font-size:7.9px;fill:#1e293b">• Folio Cache Gain: Tr 1.722 vs M3 2.285 b/ch (MW p=1.7e-14)</text>
+  <text x="40" y="248" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Top-200 Neural-Wins Tokens: 47.5% same-folio cache (vs 32.4% base)</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Within-Subclause Directional Arrow of Time (exp116)</text>
+  <text x="150.0" y="324" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">MS408 Intra-Clause</text>
+  <rect x="158.0" y="315" width="46.1" height="9" rx="2" fill="#059669"/>
+  <text x="209.1" y="324" class="val" style="font-size:7.3px">ΔH2=+0.1316b (z=+7.11, p=0.001)</text>
+  <text x="150.0" y="345" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">MS408 Whole Lines</text>
+  <rect x="158.0" y="336" width="29.7" height="9" rx="2" fill="#2563eb"/>
+  <text x="192.7" y="345" class="val" style="font-size:7.3px">ΔH2=+0.0849b (z=+5.15; diluted)</text>
+  <text x="150.0" y="366" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">MS408 Cross-Clause</text>
+  <rect x="158.0" y="357" width="57.0" height="9" rx="2" fill="#dc2626"/>
+  <text x="220.1" y="366" class="val" style="font-size:7.3px">ΔH2=-0.1630b (OPPOSITE SIGN!)</text>
+  <text x="150.0" y="387" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Macer 11c Hexameter</text>
+  <rect x="158.0" y="378" width="90.0" height="9" rx="2" fill="#d97706"/>
+  <text x="253.0" y="387" class="val" style="font-size:7.3px">ΔH2=+0.2571b (z=+11.99)</text>
+  <line x1="38" y1="406" x2="438" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="426" class="val" style="font-size:7.9px;fill:#059669">• Markov Directional CE (Intra-Clause): MS408 Δ=+0.3325b (p=6.0e-14)</text>
+  <text x="40" y="445" class="axis" style="font-size:7.9px;fill:#1e293b">• Matches 11c Latin Macer Δ=+0.3256b; reset boundaries cancelled whole-line arrow</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Historical Record Formats vs. Asemic Book (exp117)</text>
+  <text x="580.0" y="116" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">15c Tabular Ledger</text>
+  <rect x="588.0" y="107" width="15.5" height="9" rx="2" fill="#7c3aed"/>
+  <text x="608.5" y="116" class="val" style="font-size:7.1px">Tr=0.498b | OOV=+0.18 (extreme slot rigidity)</text>
+  <text x="580.0" y="137" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Voynich MS 408</text>
+  <rect x="588.0" y="128" width="57.3" height="9" rx="2" fill="#059669"/>
+  <text x="650.3" y="137" class="val" style="font-size:7.1px">Tr=1.834b | OOV=+0.604 (2.3x intra/inter)</text>
+  <text x="580.0" y="158" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Macer 11c Latin</text>
+  <rect x="588.0" y="149" width="76.1" height="9" rx="2" fill="#2563eb"/>
+  <text x="669.1" y="158" class="val" style="font-size:7.1px">Tr=2.436b | OOV=+0.276 (natural verse)</text>
+  <text x="580.0" y="179" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Asemic Script Book</text>
+  <rect x="588.0" y="170" width="85.3" height="9" rx="2" fill="#dc2626"/>
+  <text x="678.3" y="179" class="val" style="font-size:7.1px">Tr=2.730b | OOV=0.000 (0 syntax penalty)</text>
+  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="216" class="val" style="font-size:7.9px;fill:#059669">• MS 408 sits squarely between rigid 15c Ledgers (0.50b) &amp; Latin Verse (2.44b)</text>
+  <text x="482" y="234" class="axis" style="font-size:7.9px;fill:#b91c1c">• Clearly separated from Asemic Phonotactic Books (2.73b, 0 shuffle penalty, OOV=0)</text>
+  <text x="482" y="252" class="axis" style="font-size:7.9px;fill:#1e293b">• Multi-line GPU Tr reveals both 1-line syntax (+0.21b) &amp; page cache (+0.09b)</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Automated Crib-Screening CLI Calibration (exp118)</text>
+  <text x="568.0" y="326" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">k = 10 Cribs</text>
+  <rect x="576.0" y="317" width="93.5" height="9" rx="2" fill="#2563eb"/>
+  <text x="674.5" y="326" class="val" style="font-size:7.3px">AUROC=0.9844 | TPR=70.0% | FPR=3.3%</text>
+  <text x="568.0" y="349" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">k = 20 Cribs</text>
+  <rect x="576.0" y="340" width="95.0" height="9" rx="2" fill="#059669"/>
+  <text x="676.0" y="349" class="val" style="font-size:7.3px">AUROC=1.0000 | TPR=96.7% | FPR=6.7%</text>
+  <text x="568.0" y="372" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">k = 35 Cribs</text>
+  <rect x="576.0" y="363" width="95.0" height="9" rx="2" fill="#047857"/>
+  <text x="676.0" y="372" class="val" style="font-size:7.3px">AUROC=1.0000 | TPR=100.0% | FPR=0.0%</text>
+  <line x1="480" y1="396" x2="882" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="416" class="val" style="font-size:7.9px;fill:#059669">• voynich_crib_test.py cleanly separates real cribs (Z=+6.8..+13.1) from random (Z≈0)</text>
+  <text x="482" y="435" class="axis" style="font-size:7.9px;fill:#1e293b">• Zero-dependency CLI screens any proposed Voynich↔Plaintext glossary CSV</text>
+  <text x="482" y="454" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Frozen 20-Claim Core Registry: 20/20 BH-FDR &amp; 20/20 Holm &lt; 0.05</text>
+  <text x="28" y="502" class="note">Takeaway: GPU residuals isolate folio caching + 2–4w syntax; intra-subclause arrow matches Macer (+0.33b); MS 408 separates from asemic books; crib CLI hits 1.00 AUROC.</text>
+</svg>

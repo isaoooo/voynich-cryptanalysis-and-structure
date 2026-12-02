@@ -1,98 +1,133 @@
 {
+  "protocol": "Strict 3-party zero-leakage blind decoder (Party B receives only plain_odd + opaque enc_even + k cribs; Party C grades frozen predictions against withheld secret_key)",
   "end_to_end_known_ground_truth_patients": {
     "Patient1_Monoalphabetic_Macer": {
-      "n_vocab_evaluated": 150,
-      "tier1_slot_rank_r": 0.6915,
-      "tier1_adjacent_role_acc_pct": 78.67,
+      "n_plain_vocab": 150,
+      "n_cipher_vocab": 150,
+      "n_overlap_in_topN": 112,
+      "tier1_slot_rank_r": 0.8164,
+      "tier1_adjacent_role_acc_pct": 90.18,
       "tier2_oov_char_to_slot_r": 0.2761,
       "tier3_plaintext_recovery_by_cribs": {
         "k=0": {
-          "top1_exact_plaintext_pct": 6.0,
-          "top5_candidate_plaintext_pct": 24.67
+          "top1_exact_plaintext_pct": 19.64,
+          "top5_candidate_plaintext_pct": 43.75
         },
         "k=10": {
-          "top1_exact_plaintext_pct": 11.1,
-          "top5_candidate_plaintext_pct": 28.43
+          "top1_exact_plaintext_pct": 25.69,
+          "top5_candidate_plaintext_pct": 48.24
         },
         "k=20": {
-          "top1_exact_plaintext_pct": 14.21,
-          "top5_candidate_plaintext_pct": 34.46
+          "top1_exact_plaintext_pct": 29.71,
+          "top5_candidate_plaintext_pct": 50.94
         },
         "k=40": {
-          "top1_exact_plaintext_pct": 24.18,
-          "top5_candidate_plaintext_pct": 47.82
+          "top1_exact_plaintext_pct": 38.06,
+          "top5_candidate_plaintext_pct": 59.91
         }
       }
     },
     "Patient2_SlotIndexed_Bijective_Macer": {
-      "n_vocab_evaluated": 150,
-      "tier1_slot_rank_r": 0.7805,
-      "tier1_adjacent_role_acc_pct": 85.33,
-      "tier2_oov_char_to_slot_r": 0.919,
+      "n_plain_vocab": 150,
+      "n_cipher_vocab": 150,
+      "n_overlap_in_topN": 108,
+      "tier1_slot_rank_r": 0.8376,
+      "tier1_adjacent_role_acc_pct": 90.74,
+      "tier2_oov_char_to_slot_r": 0.5822,
       "tier3_plaintext_recovery_by_cribs": {
         "k=0": {
-          "top1_exact_plaintext_pct": 5.33,
-          "top5_candidate_plaintext_pct": 21.33
+          "top1_exact_plaintext_pct": 14.81,
+          "top5_candidate_plaintext_pct": 38.89
         },
         "k=10": {
-          "top1_exact_plaintext_pct": 9.33,
-          "top5_candidate_plaintext_pct": 27.33
+          "top1_exact_plaintext_pct": 21.02,
+          "top5_candidate_plaintext_pct": 44.9
         },
         "k=20": {
-          "top1_exact_plaintext_pct": 14.67,
-          "top5_candidate_plaintext_pct": 32.77
+          "top1_exact_plaintext_pct": 24.85,
+          "top5_candidate_plaintext_pct": 50.15
         },
         "k=40": {
-          "top1_exact_plaintext_pct": 22.24,
-          "top5_candidate_plaintext_pct": 41.27
+          "top1_exact_plaintext_pct": 37.25,
+          "top5_candidate_plaintext_pct": 58.04
         }
       }
     },
     "Patient3_Nomenclator_Codebook_Macer": {
-      "n_vocab_evaluated": 150,
-      "tier1_slot_rank_r": 0.6915,
-      "tier1_adjacent_role_acc_pct": 78.67,
+      "n_plain_vocab": 150,
+      "n_cipher_vocab": 150,
+      "n_overlap_in_topN": 85,
+      "tier1_slot_rank_r": 0.861,
+      "tier1_adjacent_role_acc_pct": 90.59,
       "tier2_oov_char_to_slot_r": -0.0453,
       "tier3_plaintext_recovery_by_cribs": {
         "k=0": {
-          "top1_exact_plaintext_pct": 6.0,
-          "top5_candidate_plaintext_pct": 24.67
+          "top1_exact_plaintext_pct": 25.88,
+          "top5_candidate_plaintext_pct": 45.88
         },
         "k=10": {
-          "top1_exact_plaintext_pct": 11.1,
-          "top5_candidate_plaintext_pct": 28.43
+          "top1_exact_plaintext_pct": 26.49,
+          "top5_candidate_plaintext_pct": 49.6
         },
         "k=20": {
-          "top1_exact_plaintext_pct": 14.21,
-          "top5_candidate_plaintext_pct": 34.46
+          "top1_exact_plaintext_pct": 29.03,
+          "top5_candidate_plaintext_pct": 53.44
         },
         "k=40": {
-          "top1_exact_plaintext_pct": 24.18,
-          "top5_candidate_plaintext_pct": 47.82
+          "top1_exact_plaintext_pct": 37.33,
+          "top5_candidate_plaintext_pct": 59.7
         }
       }
     },
     "Patient4_Homophonic_2to1_Macer": {
-      "n_vocab_evaluated": 150,
-      "tier1_slot_rank_r": 0.633,
-      "tier1_adjacent_role_acc_pct": 80.67,
-      "tier2_oov_char_to_slot_r": 0.3065,
+      "n_plain_vocab": 150,
+      "n_cipher_vocab": 150,
+      "n_overlap_in_topN": 136,
+      "tier1_slot_rank_r": 0.7961,
+      "tier1_adjacent_role_acc_pct": 88.24,
+      "tier2_oov_char_to_slot_r": 0.0861,
       "tier3_plaintext_recovery_by_cribs": {
         "k=0": {
-          "top1_exact_plaintext_pct": 4.67,
-          "top5_candidate_plaintext_pct": 15.33
+          "top1_exact_plaintext_pct": 7.35,
+          "top5_candidate_plaintext_pct": 29.41
         },
         "k=10": {
-          "top1_exact_plaintext_pct": 6.57,
-          "top5_candidate_plaintext_pct": 19.95
+          "top1_exact_plaintext_pct": 10.83,
+          "top5_candidate_plaintext_pct": 31.59
         },
         "k=20": {
-          "top1_exact_plaintext_pct": 8.0,
-          "top5_candidate_plaintext_pct": 24.0
+          "top1_exact_plaintext_pct": 13.41,
+          "top5_candidate_plaintext_pct": 34.69
         },
         "k=40": {
-          "top1_exact_plaintext_pct": 16.3,
-          "top5_candidate_plaintext_pct": 33.39
+          "top1_exact_plaintext_pct": 16.62,
+          "top5_candidate_plaintext_pct": 39.16
+        }
+      }
+    },
+    "Patient5_Polyalphabetic_Alberti_Macer": {
+      "n_plain_vocab": 150,
+      "n_cipher_vocab": 150,
+      "n_overlap_in_topN": 148,
+      "tier1_slot_rank_r": 0.5807,
+      "tier1_adjacent_role_acc_pct": 69.59,
+      "tier2_oov_char_to_slot_r": -0.278,
+      "tier3_plaintext_recovery_by_cribs": {
+        "k=0": {
+          "top1_exact_plaintext_pct": 0.68,
+          "top5_candidate_plaintext_pct": 6.76
+        },
+        "k=10": {
+          "top1_exact_plaintext_pct": 1.54,
+          "top5_candidate_plaintext_pct": 3.19
+        },
+        "k=20": {
+          "top1_exact_plaintext_pct": 3.14,
+          "top5_candidate_plaintext_pct": 3.89
+        },
+        "k=40": {
+          "top1_exact_plaintext_pct": 4.86,
+          "top5_candidate_plaintext_pct": 6.66
         }
       }
     }

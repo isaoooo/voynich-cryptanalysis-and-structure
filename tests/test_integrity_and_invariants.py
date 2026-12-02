@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 115):
+        for i in range(1, 119):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -246,6 +246,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig26_exp101_104_ary_blind_2d_axes_topology_and_rosetta.svg",
             "figures/fig27_exp105_108_process_forensics_cipher_cribs_and_tournament.svg",
             "figures/fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg",
+            "figures/fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -280,6 +281,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig26_exp101_104_ary_blind_2d_axes_topology_and_rosetta.svg",
                         "figures/fig27_exp105_108_process_forensics_cipher_cribs_and_tournament.svg",
                         "figures/fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg",
+                        "figures/fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -804,6 +806,22 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             0.05,
         )
 
+        r115 = json.loads((ROOT / "results/exp115_transformer_vs_m3_residual.json").read_text(encoding="utf-8"))
+        self.assertGreater(r115["115A_transformer_vs_m3_residual_anatomy"]["token_surprisal_spearman_r"], 0.70)
+        self.assertLess(r115["115A_transformer_vs_m3_residual_anatomy"]["mw_p_transformer_cache_advantage"], 1e-6)
+
+        r116 = json.loads((ROOT / "results/exp116_within_subclause_arrow.json").read_text(encoding="utf-8"))
+        self.assertGreater(r116["116A_within_subclause_renyi2_arrow"]["MS408_BlindEven_IntraSubclause"]["z_score_vs_reversal_null"], 5.0)
+        self.assertLess(r116["116A_within_subclause_renyi2_arrow"]["MS408_BlindEven_CrossSubclauseBoundary"]["arrow_fwd_minus_rev_bits"], 0.0)
+
+        r117 = json.loads((ROOT / "results/exp117_historical_record_formats_and_asemic.json").read_text(encoding="utf-8"))
+        fm117 = r117["format_comparison_matrix"]
+        self.assertLess(fm117["Voynich_MS408_BlindEven"]["gpu_tr_intact_bpc"], fm117["Constructed_Asemic_Phonotactic_Book"]["gpu_tr_intact_bpc"])
+
+        r118 = json.loads((ROOT / "results/exp118_crib_screening_calibration.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(r118["calibration_by_crib_count"]["k=20"]["auroc_true_vs_bogus_ms408"], 0.95)
+        self.assertTrue((ROOT / "voynich_crib_test.py").is_file())
+
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
         cr_path = ROOT / "src/verify_core_claims_cleanroom.py"
         cr_tree = ast.parse(cr_path.read_text(encoding="utf-8"))
@@ -848,6 +866,10 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreaterEqual(
             fdr["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
             fdr["multiple_testing_summary"]["n_positive_claims"] - 6,
+        )
+        self.assertEqual(
+            fdr["frozen_core_claim_registry"]["n_surviving_core_bh_fdr_005"],
+            fdr["frozen_core_claim_registry"]["n_frozen_core_claims"],
         )
         fdr_by_id = {t["test_id"]: t for t in fdr["tests"]}
         self.assertIn(f"Holm `p = {fdr_by_id['exp26A_zodiac_calendar_sequence_perm']['holm_bonferroni_p']:.3f}`", doc_corpus)

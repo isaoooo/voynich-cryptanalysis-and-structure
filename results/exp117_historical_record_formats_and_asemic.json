@@ -1,0 +1,45 @@
+{
+  "gpu_device": "Tesla T4",
+  "format_comparison_matrix": {
+    "Voynich_MS408_BlindEven": {
+      "gpu_tr_intact_bpc": 1.83408,
+      "gpu_tr_shuffle_lines_bpc": 1.92863,
+      "gpu_tr_shuffle_words_bpc": 2.04824,
+      "intra_vs_inter_line_ratio": 2.26,
+      "oov_char_to_slot_r": 0.604,
+      "interpretation": "Hybrid: tabular 1-line record + productive sub-stem morphology + page-level topic cache"
+    },
+    "Medieval_15c_Tabular_Ledger": {
+      "gpu_tr_intact_bpc": 0.49754,
+      "gpu_tr_shuffle_lines_bpc": 0.49741,
+      "gpu_tr_shuffle_words_bpc": 4.40613,
+      "intra_vs_inter_line_ratio": 390858.9,
+      "oov_char_to_slot_r": 0.18,
+      "interpretation": "Extreme 1-line formulaic slot rigidity (very low intact bpc, massive intra/inter ratio)"
+    },
+    "Macer_Floridus_11c_Latin_Verse": {
+      "gpu_tr_intact_bpc": 2.4358,
+      "gpu_tr_shuffle_lines_bpc": null,
+      "gpu_tr_shuffle_words_bpc": null,
+      "intra_vs_inter_line_ratio": null,
+      "oov_char_to_slot_r": 0.276,
+      "interpretation": "Natural Latin hexameter verse (+0.60 b/ch higher neural entropy than MS 408)"
+    },
+    "Dante_Inferno_14c_Italian_Verse": {
+      "gpu_tr_intact_bpc": 2.9169,
+      "gpu_tr_shuffle_lines_bpc": null,
+      "gpu_tr_shuffle_words_bpc": null,
+      "intra_vs_inter_line_ratio": null,
+      "oov_char_to_slot_r": 0.297,
+      "interpretation": "Natural literary Italian verse (+1.08 b/ch higher neural entropy than MS 408)"
+    },
+    "Constructed_Asemic_Phonotactic_Book": {
+      "gpu_tr_intact_bpc": 2.73034,
+      "gpu_tr_shuffle_lines_bpc": 2.72991,
+      "gpu_tr_shuffle_words_bpc": 2.72954,
+      "intra_vs_inter_line_ratio": -1.86,
+      "oov_char_to_slot_r": 0.0,
+      "interpretation": "Asemic phonotactic gibberish: zero intra-line syntax penalty (ratio ~1.0) & zero OOV slot morphology"
+    }
+  }
+}

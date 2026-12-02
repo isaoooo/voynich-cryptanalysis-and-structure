@@ -143,6 +143,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r111 = load("exp111_blind_organ_counts_and_layout.json")
     r112 = load("exp112_number_anchors_zodiac_slots.json")
     r114 = load("exp114_vorlage_periodicity_and_scribe_maps.json")
+    r115 = load("exp115_transformer_vs_m3_residual.json")
+    r116 = load("exp116_within_subclause_arrow.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -347,39 +349,124 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp105B_blind_even_d1_slot_inflection_concordance_binom", "positive_claim", float(r105["105B_scribe_d1_near_duplicate_forensics"]["blind_even_quire_d1_binom_p"])),
         ("exp107B_published_botanical_id_macer_propagation_null", "null_result", float(r107["107B_published_botanical_id_propagation_test"]["mantel_perm_p_5000x"])),
         ("exp109B_primitive_bpe35_oov_ridge_perm", "positive_claim", float(r109["109B_primitive_glyph_bpe35_structural_invariance"]["primitive_oov_perm_p_5000x"])),
-        ("exp110A_ink_dip_at_viterbi_reset_null", "null_result", float(r110["110A_validated_sync_pages_ink_dip_audit"]["fisher_p_dip_at_subclause_reset"])),
-        ("exp110A_ink_dip_elevated_m3_surprisal_mw", "positive_claim", float(r110["110A_validated_sync_pages_ink_dip_audit"]["mw_p_dip_surprisal_gt_nodip"])),
+        ("exp110A_ink_dip_at_viterbi_reset_null", "null_result", float(r110["110A_validated_sync_pages_ink_dip_audit"]["page_clustered_perm_p_dip_at_reset"])),
+        ("exp110A_ink_dip_elevated_m3_surprisal_page_clustered_perm", "positive_claim", float(r110["110A_validated_sync_pages_ink_dip_audit"]["page_clustered_perm_p_dip_surprisal"])),
         ("exp111A_blind_organ_counts_vs_tokens_null", "null_result", float(r111["111A_blind_herbal_organ_counts"]["total_organ_count_vs_tokens_p"])),
         ("exp111B_close_wrap_layout_vs_words_per_line_spearman", "positive_claim", float(r111["111B_page_layout_geometry"]["close_wrap_vs_words_per_line_p"])),
         ("exp112A_zodiac_30day_nymph_slot_alignment_null", "null_result", float(r112["112A_zodiac_30day_nymph_slot_alignment"]["circular_shift_perm_p_3000x"])),
         ("exp112B_countable_elements_vs_label_ttr_spearman", "positive_claim", float(r112["112B_countable_diagram_elements_vs_labels"]["element_count_vs_ttr_p"])),
         ("exp114A_scribe1_vorlage_line_width_periodicity_null", "null_result", float(r114["114A_vorlage_line_width_periodicity"]["Scribe_1"]["max_lag_corrected_perm_p"])),
+        ("exp115A_transformer_cache_advantage_mw", "positive_claim", float(r115["115A_transformer_vs_m3_residual_anatomy"]["mw_p_transformer_cache_advantage"])),
+        ("exp115A_transformer_prevline_d1_echo_mw", "positive_claim", float(r115["115A_transformer_vs_m3_residual_anatomy"]["mw_p_transformer_prevline_d1_echo_advantage"])),
+        ("exp116A_within_subclause_renyi2_arrow_perm", "positive_claim", float(r116["116A_within_subclause_renyi2_arrow"]["MS408_BlindEven_IntraSubclause"]["perm_p_two_sided"])),
+        ("exp116B_within_subclause_markov_arrow_wilcoxon", "positive_claim", float(r116["116B_exact_markov_directional_ce"]["MS408_IntraSubclause"]["wilcoxon_p_two_sided"])),
     ]
+
+    def _assign_claim_family(tid: str) -> str:
+        if any(k in tid for k in ("multimodal", "dinov2", "grayscale", "organ", "rosette", "pharma_intra", "balneo", "petersen", "clock", "zodiac_30day", "botanical_id", "visual", "ink_silhouette", "close_wrap", "countable")):
+            return "F5_Multimodal_and_Diagram_Anchors"
+        if any(k in tid for k in ("macer", "celsus", "apicius", "vitruvius", "cipher", "dante", "procedural_role_graph", "pharma_pmi")):
+            return "F4_CrossCorpus_Herbal_and_Ciphers"
+        if any(k in tid for k in ("scribe", "bifolio", "singulion", "quire20", "fatigue", "doubt", "altered", "predecessor", "ink_dip", "vorlage", "dittography", "eyeskip", "d1_slot", "seriation")):
+            return "F3_Codicology_Scribes_and_Process"
+        if any(k in tid for k in ("oov", "role", "stem", "root", "ary", "aly", "substem", "currier", "affix", "allomorph", "label", "paradigm", "network", "axis", "anchor")):
+            return "F2_Morphology_OOV_and_Roles"
+        return "F1_Line_Record_and_Domino"
+
+    FROZEN_CORE_IDS = {
+        "exp3B_r_vs_l_to_a_folio_wilcoxon",
+        "exp5_friedman_fsg_r_vs_l_wilcoxon",
+        "exp6A_domino_lag1_perm",
+        "exp14B_conjoint_bifolio_same_scribe_leaf_perm",
+        "exp17_cross_line_lev1_priming_perm",
+        "exp18B_quire20_single_scribe3_burstiness",
+        "exp30B_right_margin_m_terminal_step_L1_vs_L2",
+        "exp35A_peeled_root_positional_slot_syntax_perm",
+        "exp42A_zl_loqo_blind_slot_ll_gain_wilcoxon",
+        "exp67A_blind_odd_to_even_quire_functional_role_slot_perm",
+        "exp70A_loso_unseen_scribe1_role_transfer_perm",
+        "exp73_zeroshot_oov_peeled_stem_pos_perm",
+        "exp77C_lobo_52bifolia_token_role_perm",
+        "exp79B_blind_even_quire_char_perplexity_slot_domino_wilcoxon",
+        "exp90A_procedural_role_graph_vs_surface_bigram_even_quires_wilcoxon",
+        "exp91A_macer_hard_frozen_exp82_bijection_120perm",
+        "exp101A_blind_even_quire_ary_vs_aly_eos_fisher",
+        "exp105B_blind_even_d1_slot_inflection_concordance_binom",
+        "exp109B_primitive_bpe35_oov_ridge_perm",
+        "exp116B_within_subclause_markov_arrow_wilcoxon",
+    }
 
     raw_ps = [t[2] for t in tests]
     bh_qs = benjamini_hochberg(raw_ps)
     holm_ps = holm_bonferroni(raw_ps)
 
+    # Family-stratified BH-FDR
+    fam_indices = {}
+    for idx, (name, _, _) in enumerate(tests):
+        fam = _assign_claim_family(name)
+        fam_indices.setdefault(fam, []).append(idx)
+    fam_qs = [1.0] * len(tests)
+    fam_summary = {}
+    for fam, idxs in sorted(fam_indices.items()):
+        sub_qs = benjamini_hochberg([raw_ps[i] for i in idxs])
+        for i, qv in zip(idxs, sub_qs):
+            fam_qs[i] = qv
+        pos_in_fam = [i for i in idxs if tests[i][1] == "positive_claim"]
+        fam_summary[fam] = {
+            "n_tests": len(idxs),
+            "n_positive_claims": len(pos_in_fam),
+            "n_positive_surviving_family_fdr_005": sum(1 for i in pos_in_fam if fam_qs[i] < 0.05),
+        }
+
+    # Frozen 20-Claim Core Registry BH-FDR & Holm
+    core_idxs = [i for i, (name, _, _) in enumerate(tests) if name in FROZEN_CORE_IDS]
+    core_qs = benjamini_hochberg([raw_ps[i] for i in core_idxs])
+    core_hs = holm_bonferroni([raw_ps[i] for i in core_idxs])
+    core_registry = {
+        "n_frozen_core_claims": len(core_idxs),
+        "n_surviving_core_bh_fdr_005": sum(1 for qv in core_qs if qv < 0.05),
+        "n_surviving_core_holm_005": sum(1 for hv in core_hs if hv < 0.05),
+        "claims": [
+            {
+                "test_id": tests[i][0],
+                "raw_p": raw_ps[i],
+                "core_bh_fdr_q": round(qv, 6) if qv >= 1e-6 else float(f"{qv:.3e}"),
+                "core_holm_p": round(hv, 6) if hv >= 1e-6 else float(f"{hv:.3e}"),
+            }
+            for i, qv, hv in zip(core_idxs, core_qs, core_hs)
+        ],
+    }
+
     table = []
-    for (name, kind, p), q, hp in zip(tests, bh_qs, holm_ps):
+    for idx, ((name, kind, p), q, hp) in enumerate(zip(tests, bh_qs, holm_ps)):
+        fq = fam_qs[idx]
         table.append({
             "test_id": name,
+            "family": _assign_claim_family(name),
             "role": kind,
             "raw_p": p,
             "bh_fdr_q": round(q, 6) if q >= 1e-6 else float(f"{q:.3e}"),
+            "family_bh_fdr_q": round(fq, 6) if fq >= 1e-6 else float(f"{fq:.3e}"),
             "holm_bonferroni_p": round(hp, 6) if hp >= 1e-6 else float(f"{hp:.3e}"),
             "survives_fdr_005": bool(q < 0.05),
+            "survives_family_fdr_005": bool(fq < 0.05),
             "survives_holm_005": bool(hp < 0.05),
         })
 
     pos_tests = [row for row in table if row["role"] == "positive_claim"]
     n_pos_fdr = sum(row["survives_fdr_005"] for row in pos_tests)
+    n_pos_fam_fdr = sum(row["survives_family_fdr_005"] for row in pos_tests)
     n_pos_holm = sum(row["survives_holm_005"] for row in pos_tests)
 
     print(f"  SHA-256 manifest written for {len(checksums)} files -> data/SHA256SUMS.txt")
     print(
-        f"  Multiple-testing audit across {len(table)} primary tests ({len(pos_tests)} positive claims): "
-        f"{n_pos_fdr}/{len(pos_tests)} survive BH-FDR < 0.05 | {n_pos_holm}/{len(pos_tests)} survive Holm-Bonferroni < 0.05"
+        f"  Global multiple-testing audit across {len(table)} primary tests ({len(pos_tests)} positive claims): "
+        f"{n_pos_fdr}/{len(pos_tests)} survive global BH-FDR < 0.05 | {n_pos_fam_fdr}/{len(pos_tests)} survive family BH-FDR < 0.05 | "
+        f"{n_pos_holm}/{len(pos_tests)} survive Holm-Bonferroni < 0.05"
+    )
+    print(
+        f"  Frozen 20-Claim Core Registry: {core_registry['n_surviving_core_bh_fdr_005']}/{core_registry['n_frozen_core_claims']} BH-FDR < 0.05 | "
+        f"{core_registry['n_surviving_core_holm_005']}/{core_registry['n_frozen_core_claims']} Holm < 0.05"
     )
 
     out = {
@@ -389,8 +476,11 @@ def run_fdr_and_integrity_audit() -> dict:
             "n_total_tests": len(table),
             "n_positive_claims": len(pos_tests),
             "n_positive_claims_surviving_bh_fdr_005": n_pos_fdr,
+            "n_positive_claims_surviving_family_bh_fdr_005": n_pos_fam_fdr,
             "n_positive_claims_surviving_holm_005": n_pos_holm,
         },
+        "family_stratified_fdr": fam_summary,
+        "frozen_core_claim_registry": core_registry,
         "tests": table,
     }
     (ROOT / "results/fdr_and_integrity_audit.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
