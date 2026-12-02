@@ -1,16 +1,16 @@
-# Voynich Manuscript (MS 408) — 5-Minute Executive Summary & 175-Experiment Preprint Freeze Roadmap (`v7.5.0`)
+# Voynich Manuscript (MS 408) — 5-Minute Executive Summary & 178-Experiment Preprint Freeze Roadmap (`v7.6.0`)
 
-> **Scope & Methodological Note**: This document provides a concise entry point to the **175 reproducible experiments** ([`reproduce_all.py`](reproduce_all.py), detailed in [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md)), **interactive browser explorer** ([`docs/index.html`](docs/index.html)), **plain-Japanese continuation guide (Ch. 23–47)** ([`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md)), **submission-ready LaTeX preprint** ([`paper/main.tex`](paper/main.tex), [`paper/references.bib`](paper/references.bib)), **zero-import clean-room verifier** ([`src/verify_core_claims_cleanroom.py`](src/verify_core_claims_cleanroom.py)), **open machine-readable 569-stem lexicon, Quire 20 MSA template ledger & 6-state ledger**, **44 vector figures** (`figures/`), **Primary Holdout 19-Gate Benchmark** ([`BENCHMARK.md`](BENCHMARK.md)), and **Automated Crib CLI** ([`voynich_crib_test.py`](voynich_crib_test.py)). Synthetic models serve strictly as century-agnostic formal sufficiency probes; **zero historical plaintext words are claimed.**
+> **Scope & Methodological Note**: This document provides a concise entry point to the **178 reproducible experiments** ([`reproduce_all.py`](reproduce_all.py), detailed in [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md)), **interactive browser explorer** ([`docs/index.html`](docs/index.html)), **plain-Japanese continuation guide (Ch. 23–48)** ([`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md)), **submission-ready LaTeX preprint** ([`paper/main.tex`](paper/main.tex), [`paper/references.bib`](paper/references.bib)), **zero-import clean-room verifier** ([`src/verify_core_claims_cleanroom.py`](src/verify_core_claims_cleanroom.py)), **open machine-readable 569-stem lexicon, Quire 20 MSA template ledger & 6-state ledger**, **45 vector figures** (`figures/`), **Primary Holdout 19-Gate Benchmark** ([`BENCHMARK.md`](BENCHMARK.md)), and **Automated Crib CLI** ([`voynich_crib_test.py`](voynich_crib_test.py)). Synthetic models serve strictly as century-agnostic formal sufficiency probes; **zero historical plaintext words are claimed.**
 
 ---
 
 ## 1. One-Paragraph Takeaway
 
-Across **175 reproducible experiments** (`266` primary statistical tests; **`166 / 172` positive claims surviving global & family BH-FDR < 0.05**, **`20 / 20` Frozen Core**), MS 408's structural profile now spans text, neural circuits, raw pixels, topology, physics, signal processing, fold-state geometry, and phylogenetics: **2D torus (`T^2`) embedding** folds MS 408 with `-26.1%` lower stress than *Macer* Latin (`exp166`) and the highest angular grid harmonic (`GridR = 0.656, p = 0.0020`, `Axis 2 ~ word_len p = 0.0040`, `exp171`); **non-equilibrium statistical mechanics (`exp172`)** reveals `7.0x` lower Schnakenberg entropy production than Latin (`+0.0795` vs. `+0.5605`) yet **`70` directed 3-word probability-current cycles** (vs. ABC `4`, SMILES `16`, Latin `27`); **modulation spectroscopy (`exp173`)** places MS 408 (`H_wlen = 0.616, PSD Peak = 11.1x`) between ABC Music (`0.722`) and Latin (`0.481`); **Rosettes 6-panel fold-state archaeology (`exp174`)** proves `2x2` half-unfold preserves `56.2%` of causeways vs. `41.8%` null (`p = 0.0145`); and **phylogenetic quartet `delta`-scores (`exp175`)** confirm sharp macro-clades (`0.334` vs. *Macer* `0.472`) with reticulated within-section herbal recombination (`0.432–0.441`), while claiming zero plaintext words.
+Across **178 reproducible experiments** (`268` primary statistical tests; **`166 / 172` positive claims surviving global & family BH-FDR < 0.05**, **`20 / 20` Frozen Core**), functional coding-theory, physics, and manuscript-genesis audits converge on MS 408 as a high-redundancy structured formal recording system: **coding-theory ECC testing (`exp176`)** shows MS 408 blindly detects `80.80%` and uniquely auto-corrects **`51.60%` of single-character substitution errors (`8.1x` *Macer* Latin `6.40%`, beating Real ABC `17.60%` and Real SMILES `42.40%`)** with `60.47%` 1-char erasure recovery; **accounting debit-credit conservation (`exp177`)** tests honestly null (`min p = 0.308`); **4-workshop Experimental Manuscript Genesis (`exp178`)** ranks `WorkshopC_Evolved_Structured_Notation_Scribe` #1 on blind Locked Test Quires (`9D d = 1.833`, beating Natural Language `5.740`, Homophonic Cipher `20.453`, and Asemic Self-Citation `35.951` by `3.1x–19.6x`); alongside **2D torus grid embedding (`exp166`, `exp171`)**, **`7.0x` lower entropy production with `70` directed 3-word cycles (`exp172`)**, and **Rosettes `2x2` half-unfold coherence (`p = 0.0145`, `exp174`)**, while claiming zero plaintext words.
 
 ---
 
-## 2. What Is Empirically Ruled Out vs. What Remains Statistically Compatible (`v7.5.0`)
+## 2. What Is Empirically Ruled Out vs. What Remains Statistically Compatible (`v7.6.0`)
 
 | Hypothesis Family | Key Experiments | Benchmark / OOS Test | Empirical Verdict |
 | :--- | :--- | :---: | :--- |
@@ -24,7 +24,7 @@ Across **175 reproducible experiments** (`266` primary statistical tests; **`166
 
 ---
 
-## 3. Quick Navigation Map (`exp1`–`exp175` & `Fig. 1`–`Fig. 44`)
+## 3. Quick Navigation Map (`exp1`–`exp178` & `Fig. 1`–`Fig. 45`)
 
 | Research Phase | Experiments | Vector Figures | Key Focus |
 | :--- | :--- | :--- | :--- |
@@ -49,14 +49,15 @@ Across **175 reproducible experiments** (`266` primary statistical tests; **`166
 | **XXXIII. Quire 20 MSA, `T = 1.00` Scaling & Top-20 Pairs, Zodiac & 4-Transcriber Ensemble** | `exp163`–`exp165` | `Fig. 40` | Quire 20 MSA line scaffold (`z = +3.28`) vs. absent verbatim boilerplate (`91.8%` variable slots), 1,200-step `T = 1.00` CNN AUROC drop (`0.934 -> 0.743`) & `y -> q` pair extraction, Zodiac Ring/Label LOFO (`0.713`), and 4-transcriber (`ZL/IT/FG/CD`) consensus (`Slot r = +0.576, CV = 11.2%`) |
 | **XXXIV. Unconventional Geometry, TDA, Physical Seams, Minimal PFST & Rosettes Archaeology** | `exp166`–`exp170` | `Fig. 41`–`Fig. 42` | 2D Torus `T^2` embedding (`-26.1%` stress vs. Latin), exact Vietoris-Rips `H1` persistent homology (`MS408 0.027` vs. `ABC 0.041`), within-stratum physical ink-optics seam null (`p = 0.227 / 0.844`), minimal 16-state PFST (`BPC 1.904`, `CNN 0.996`), and Rosettes 9-disc hub-ring topology (`p = 0.003` vs. ER) |
 | **XXXV. Torus Grid, Non-Equilibrium Current, Modulation Spectrum, Fold-State & Phylogenetics** | `exp171`–`exp175` | `Fig. 43`–`Fig. 44` | 2D Torus angular grid harmonic (`0.656`, `Axis 2 ~ word_len p = 0.004`), `7.0x` lower Schnakenberg entropy production with `70` directed 3-word cycles, DFA Hurst `H = 0.616` & PSD `11.1x`, Rosettes `2x2` half-unfold coherence (`56.2%` vs. `41.8%`, `p = 0.0145`), and phylogenetic quartet `delta = 0.334` vs. *Macer* `0.472` |
+| **XXXVI. Functional Audits: Error-Correcting Code, Conservation Laws & 4-Workshop Genesis** | `exp176`–`exp178` | `Fig. 45` | Blind 1-char error correction `51.6%` (`8.1x` Latin `6.4%`, erasure `60.5%`), null facing-opening debit-credit conservation (`p = 0.308`), and Evolved Structured Notation Workshop winning Locked Test (`9D d = 1.833` vs. `5.74–35.95`) |
 
 ---
 
-# 日本語 5分ガイド（全175実験：トーラス格子・非平衡確率流・変調スペクトル・折り畳み考古学・系統網 `v7.5.0`）
+# 日本語 5分ガイド（全178実験：誤り訂正符号 ECC・会計保存則・4工房制作指紋対決 `v7.6.0`）
 
 ### 1. ひとことで言うと何がわかったのか？
 
-全 **175 実験**（主要統計検定 `266` 件のうち **肯定的主張 `166 / 172` 件が全体・ファミリー別 BH-FDR < 0.05 通過**、**凍結20コア台帳 `20 / 20` 全件通過**）・**やさしい解説 第23〜47章 [`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md)**・**対話型ビューア [`docs/index.html`](docs/index.html)**・**投稿レディ LaTeX プレプリント [`paper/main.tex`](paper/main.tex)**・**44枚のベクター図表** により、MS 408 の構造規則と認識論的限界が総括されました（※**平文解読や15世紀制作法の証明を主張するものではありません**）。
+全 **178 実験**（主要統計検定 `268` 件のうち **肯定的主張 `166 / 172` 件が全体・ファミリー別 BH-FDR < 0.05 通過**、**凍結20コア台帳 `20 / 20` 全件通過**）・**やさしい解説 第23〜48章 [`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md)**・**対話型ビューア [`docs/index.html`](docs/index.html)**・**投稿レディ LaTeX プレプリント [`paper/main.tex`](paper/main.tex)**・**45枚のベクター図表** により、MS 408 の構造規則と認識論的限界が総括されました（※**平文解読や15世紀制作法の証明を主張するものではありません**）。
 
 1. **クリーンルーム独立検証と分節化（`,`・`[x:y]`）マージナライゼーション（`verify_core_claims_cleanroom.py`, `Exp78`）**：
    - `src/` の既存パーサを一切読み込まない約150行の独立スクリプトだけで、(a) 段落途中の改行における `Ending -> Onset` 結合の消失（保持率 `2.04%`）、(b) **Layfield & Davis (2026)** の `50 / 52`（`96.15%`）単一書記・`48 / 48`（`100%`）単一方言 Singulion、(c) 狭スペース `,` の単語融合濃縮（`11.54倍`）、(d) 生テキストでの5書記 `LOSO` 位置転移（平均 `r = +0.513`）が3秒未満で再現されます。さらに `,` 融合確率（`0%`・高橋 `IT` 経験事前確率 `29.1%`・`50%`・`100%` 全融合）と `[x:y]` 判読揺れをモンテカルロ周辺化しても（`Exp78`）、語彙数や孤立語率は動く一方、**改行リセット・未知折丁転移（`r = +0.702〜+0.770`）・未知語 `OOV` 予測（`r = +0.500〜+0.630`）・5書記 `LOSO`（`r = +0.561〜+0.583`）はすべての事前分布で不変** でした。
@@ -129,4 +130,6 @@ Across **175 reproducible experiments** (`266` primary statistical tests; **`166
 21. **異形アプローチ5本柱：2Dトーラス・永続ホモロジー TDA・物質の継ぎ目・最小16状態 PFST・ロゼッタ空間考古学（`Exp166`–`Exp170`）**：
    - 微分可能 2D トーラス埋め込み（`Exp166`）で MS 408 は Macer ラテン語比 **`-26.1%` 低歪み（`0.3088, r = +0.213` vs `0.4178, r = +0.017`）**を示し、厳密永続ホモロジー TDA（`Exp167`）では実楽譜 ABC の周期ループ（`H1/H0 = 0.0406`）と明確に分離（MS 408 `0.0270`）。130葉のインク光学特徴 vs 語彙・キャッシュ継ぎ目は厳密統制下で正直に帰無（`p = 0.227 / 0.844`, `Exp168`）、最小16状態 PFST（`688` パラメータ、`Exp169`）は 500万パラメータ LM 並みの `BPC = 1.9038` に達しつつ 1D-CNN は騙せず（`0.9956`）、ロゼッタ9円環空間ネットワーク（`Exp170`）はランダムグラフ比で有意な中心化度（`0.714, p = 0.0030`）を示しました。
 22. **物理学・信号処理・折り畳み状態考古学・進化系統ネットワーク（`Exp171`–`Exp175`）**：
-   - 2D トーラス格子解読（`Exp171`）で MS 408 は最大高調波（`GridR = 0.656, p = 0.0020`, 第2軸〜語長 `R = 0.394, p = 0.0040`）、非平衡統計力学（`Exp172`）では Macer ラテン語の `1/7` のエントロピー生成率（`+0.0795` vs `+0.5605`）で最多の **`70` 有向3語サイクル**、変調スペクトル（`Exp173`）では持続的 Hurst 指数 `H = 0.616`・PSD ピーク `11.1x`、ロゼッタ6パネル `2×2` 半展開では `56.2%` の接続線保持（帰無 `41.8%, p = 0.0145`, `Exp174`）、進化系統 Quartet $\delta$-score（`Exp175`）では大分類木構造（`0.334` vs Macer `0.472`）と薬草セクション内の網目合流（`0.432–0.441`）を確認しました。やさしい解説（第23〜47章）は [`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md) に収録しています。
+   - 2D トーラス格子解読（`Exp171`）で MS 408 は最大高調波（`GridR = 0.656, p = 0.0020`, 第2軸〜語長 `R = 0.394, p = 0.0040`）、非平衡統計力学（`Exp172`）では Macer ラテン語の `1/7` のエントロピー生成率（`+0.0795` vs `+0.5605`）で最多の **`70` 有向3語サイクル**、変調スペクトル（`Exp173`）では持続的 Hurst 指数 `H = 0.616`・PSD ピーク `11.1x`、ロゼッタ6パネル `2×2` 半展開では `56.2%` の接続線保持（帰無 `41.8%, p = 0.0145`, `Exp174`）、進化系統 Quartet $\delta$-score（`Exp175`）では大分類木構造（`0.334` vs Macer `0.472`）と薬草セクション内の網目合流（`0.432–0.441`）を確認しました。
+23. **機能面の直接検証：誤り訂正符号 ECC・会計保存則・4工房制作指紋対決（`Exp176`–`Exp178`）**：
+   - 符号理論監査（`Exp176`）では、MS 408 がブラインド1文字誤記の **`80.8%` を検出し `51.6%` を一意自動訂正（Macer ラテン語 `6.4%` の `8.1倍`、実楽譜 ABC `17.6%`・実 SMILES `42.4%` を上回る；1文字欠損復元 `60.5%`）**という高い自己訂正能力を実証。会計保存則（`Exp177`）は見開き・行クォータとも正直に帰無（`p = 0.308 / 1.000`）。厳密3分割の4工房ブラインド対決（`Exp178`）では**進化型「構造化記法工房 C」（9D距離 `1.833`, CNN `0.9355`）**が自然言語（`5.740`）・暗号（`20.453`）・無意味自己引用（`35.951`）を `3.1〜19.6倍` 圧倒しました。やさしい解説（第23〜48章）は [`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md) に収録しています。

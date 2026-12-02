@@ -175,6 +175,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r171 = load("exp171_torus_coordinate_grid_and_axes.json")
     r172 = load("exp172_nonequilibrium_probability_current.json")
     r174 = load("exp174_rosettes_fold_state_archaeology.json")
+    r177 = load("exp177_conservation_laws_and_ledger_balance.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -443,6 +444,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp171_torus_axis2_vs_wordlen_perm", "positive_claim", float(r171["ms408_strongest_axis_p"])),
         ("exp172_noneq_entropy_production_sigma_perm", "positive_claim", float(r172["ms408_sigma_perm_p"])),
         ("exp174_rosettes_4panel_half_unfold_coherence_perm", "positive_claim", float(r174["p_4panel_2x2_gt_null"])),
+        ("exp177A_facing_opening_debit_credit_conservation_null", "null_result", float(r177["facing_opening_min_conservation_p"])),
+        ("exp177C_line_level_sub_poisson_quota_null", "null_result", float(r177["ms408_m_ary_sub_poisson_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

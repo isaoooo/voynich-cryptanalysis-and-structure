@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 176):
+        for i in range(1, 179):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -262,6 +262,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig42_exp169_170_minimal_pfst_and_rosettes_topology.svg",
             "figures/fig43_exp171_173_torus_grid_noneq_current_and_modulation.svg",
             "figures/fig44_exp174_175_fold_state_and_phylogenetic_splits.svg",
+            "figures/fig45_exp176_178_ecc_conservation_and_manuscript_genesis.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -312,6 +313,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig42_exp169_170_minimal_pfst_and_rosettes_topology.svg",
                         "figures/fig43_exp171_173_torus_grid_noneq_current_and_modulation.svg",
                         "figures/fig44_exp174_175_fold_state_and_phylogenetic_splits.svg",
+                        "figures/fig45_exp176_178_ecc_conservation_and_manuscript_genesis.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1004,6 +1006,13 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertLess(r174["p_4panel_2x2_gt_null"], 0.05)
         r175 = json.loads((ROOT / "results/exp175_phylogenetic_splits_network_reticulation.json").read_text(encoding="utf-8"))
         self.assertTrue(r175["ms408_more_tree_like_than_macer"])
+        r176 = json.loads((ROOT / "results/exp176_error_correcting_code_audit.json").read_text(encoding="utf-8"))
+        self.assertGreater(r176["ms408_blind_sub_correct_pct"], 40.0)
+        self.assertGreater(r176["ms408_blind_sub_correct_pct"], 5.0 * r176["macer_blind_sub_correct_pct"])
+        r177 = json.loads((ROOT / "results/exp177_conservation_laws_and_ledger_balance.json").read_text(encoding="utf-8"))
+        self.assertGreater(r177["facing_opening_min_conservation_p"], 0.10)
+        r178 = json.loads((ROOT / "results/exp178_manuscript_genesis_4workshops.json").read_text(encoding="utf-8"))
+        self.assertEqual(r178["winning_workshop_locked_test"], "WorkshopC_Evolved_Structured_Notation_Scribe")
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

@@ -1,5 +1,5 @@
 {
-  "version": "7.5.0",
+  "version": "7.6.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -253,6 +253,9 @@
     "exp172_ms408_n_positive_3cycles": 70,
     "exp173_ms408_hurst_word_len": 0.6159,
     "exp174_p_4panel_half_unfold": 0.0145,
-    "exp175_ms408_all_delta": 0.3338
+    "exp175_ms408_all_delta": 0.3338,
+    "exp176_ms408_blind_sub_correct_pct": 51.6,
+    "exp177_facing_opening_min_cons_p": 0.3077,
+    "exp178_winning_workshop_locked_test": "WorkshopC_Evolved_Structured_Notation_Scribe"
   }
 }

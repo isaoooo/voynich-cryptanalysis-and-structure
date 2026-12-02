@@ -1,0 +1,55 @@
+{
+  "gpu_device": "Tesla T4",
+  "corpora": {
+    "MS408_Voynich": {
+      "n_erasure_trials": 516,
+      "erasure_top1_recovery_pct": 60.47,
+      "erasure_top3_recovery_pct": 89.34,
+      "mean_masked_char_entropy_bits": 1.4304,
+      "n_blind_sub_trials": 250,
+      "blind_sub_error_detection_pct": 80.8,
+      "blind_sub_full_correction_pct": 51.6,
+      "lexical_invalid_codeword_detect_pct": 93.88,
+      "lexical_1char_collision_pct": 6.12
+    },
+    "Real_Nottingham_ABC_Music": {
+      "n_erasure_trials": 501,
+      "erasure_top1_recovery_pct": 26.75,
+      "erasure_top3_recovery_pct": 36.13,
+      "mean_masked_char_entropy_bits": 3.9878,
+      "n_blind_sub_trials": 250,
+      "blind_sub_error_detection_pct": 70.0,
+      "blind_sub_full_correction_pct": 17.6,
+      "lexical_invalid_codeword_detect_pct": 95.25,
+      "lexical_1char_collision_pct": 4.75
+    },
+    "Real_SMILES_Chemical": {
+      "n_erasure_trials": 439,
+      "erasure_top1_recovery_pct": 54.44,
+      "erasure_top3_recovery_pct": 85.65,
+      "mean_masked_char_entropy_bits": 1.9751,
+      "n_blind_sub_trials": 250,
+      "blind_sub_error_detection_pct": 78.4,
+      "blind_sub_full_correction_pct": 42.4,
+      "lexical_invalid_codeword_detect_pct": 95.88,
+      "lexical_1char_collision_pct": 4.12
+    },
+    "Macer_Latin_Inflected": {
+      "n_erasure_trials": 504,
+      "erasure_top1_recovery_pct": 12.9,
+      "erasure_top3_recovery_pct": 41.87,
+      "mean_masked_char_entropy_bits": 3.8215,
+      "n_blind_sub_trials": 250,
+      "blind_sub_error_detection_pct": 45.6,
+      "blind_sub_full_correction_pct": 6.4,
+      "lexical_invalid_codeword_detect_pct": 99.12,
+      "lexical_1char_collision_pct": 0.88
+    }
+  },
+  "ms408_erasure_top1_pct": 60.47,
+  "macer_erasure_top1_pct": 12.9,
+  "ms408_blind_sub_detect_pct": 80.8,
+  "ms408_blind_sub_correct_pct": 51.6,
+  "macer_blind_sub_correct_pct": 6.4,
+  "ms408_invalid_codeword_detect_pct": 93.88
+}

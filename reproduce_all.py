@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v7.5.0)
-Executes all 175 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + Quire 20 MSA templates CSV + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `docs/index.html` + `paper/numbers.tex` from scratch
-using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 44 vector SVGs in `figures/`.
+Master Reproducibility Runner (v7.6.0)
+Executes all 178 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + Quire 20 MSA templates CSV + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `docs/index.html` + `paper/numbers.tex` from scratch
+using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 45 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
     python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~25–34 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp175, FDR/SHA-256 audit, 44 figures, viewer & paper sync from scratch
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp178, FDR/SHA-256 audit, 45 figures, viewer & paper sync from scratch
 """
 import argparse
 import json
@@ -191,6 +191,9 @@ from exp172_nonequilibrium_probability_current import run_exp172
 from exp173_modulation_spectrum_and_hurst import run_exp173
 from exp174_rosettes_fold_state_archaeology import run_exp174
 from exp175_phylogenetic_splits_network_reticulation import run_exp175
+from exp176_error_correcting_code_audit import run_exp176
+from exp177_conservation_laws_and_ledger_balance import run_exp177
+from exp178_manuscript_genesis_4workshops import run_exp178
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -200,7 +203,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v7.5.0 — 175 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v7.6.0 — 178 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -209,7 +212,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp175 + FDR audit + 44 figures + viewer/paper sync from scratch.",
+        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp178 + FDR audit + 45 figures + viewer/paper sync from scratch.",
     )
     args = parser.parse_args()
 
@@ -218,7 +221,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 175-EXPERIMENT REPRODUCIBILITY SUITE (v7.5.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 178-EXPERIMENT REPRODUCIBILITY SUITE (v7.6.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -393,6 +396,9 @@ def main():
     r173 = run_exp173()
     r174 = run_exp174()
     r175 = run_exp175()
+    r176 = run_exp176()
+    r177 = run_exp177()
+    r178 = run_exp178()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -409,7 +415,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "7.5.0",
+        "version": "7.6.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -663,6 +669,9 @@ def main():
             "exp173_ms408_hurst_word_len": r173["ms408_hurst_word_len"],
             "exp174_p_4panel_half_unfold": r174["p_4panel_2x2_gt_null"],
             "exp175_ms408_all_delta": r175["ms408_all_folios_mean_delta"],
+            "exp176_ms408_blind_sub_correct_pct": r176["ms408_blind_sub_correct_pct"],
+            "exp177_facing_opening_min_cons_p": r177["facing_opening_min_conservation_p"],
+            "exp178_winning_workshop_locked_test": r178["winning_workshop_locked_test"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

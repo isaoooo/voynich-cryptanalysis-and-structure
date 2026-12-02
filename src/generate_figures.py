@@ -5132,6 +5132,79 @@ def build_fig44_exp174_175(r174: dict, r175: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig45_exp176_178(r176: dict, r177: dict, r178: dict) -> str:
+    import math
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 45: Error-Correcting Code Audit (exp176), Accounting Conservation Laws (exp177) & 4-Workshop Manuscript Genesis Showdown (exp178)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 45 — Error-Correcting Code Audit (exp176), Ledger Conservation (exp177) &amp; 4-Workshop Genesis (exp178)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 auto-corrects 51.6% of blind 1-char errors (8.1x Latin); accounting conservation is null; Evolved Structured Notation Workshop wins Locked Test (1.83 vs 5.74-35.95).</text>')
+
+    # Panel A (Top-Left): exp176 Coding Theory — Blind 1-Char Error Correction & Erasure Recovery
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Blind 1-Char Error Correction &amp; Erasure Recovery (exp176)</text>')
+    ax0 = 192.0
+    for idx, k in enumerate(("MS408_Voynich", "Real_SMILES_Chemical", "Real_Nottingham_ABC_Music", "Macer_Latin_Inflected")):
+        v = r176["corpora"][k]
+        yc = 118 + idx * 30
+        corr = v["blind_sub_full_correction_pct"]
+        bw = min(max((corr / 60.0) * 125.0, 6.0), 130.0)
+        col = "#dc2626" if "MS408" in k else ("#2563eb" if "SMILES" in k else ("#059669" if "ABC" in k else "#94a3b8"))
+        nm = k.replace("_Inflected", "").replace("Real_Nottingham_", "Real ")[:19]
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">Corr={corr:.1f}% | Er={v["erasure_top1_recovery_pct"]:.1f}%</text>')
+    lines.append('  <text x="40" y="248" class="val" style="font-size:7.5px;fill:#dc2626">• MS 408 detects 80.8% &amp; corrects 51.6% of blind 1-char errors (8.1x Latin!)</text>')
+
+    # Panel B (Bottom-Left): exp177 Accounting Conservation Laws (Facing Openings & Line Fano)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Accounting Conservation &amp; Line-Quota Audit (exp177)</text>')
+    op = r177["177A_facing_opening_balance"]["by_class"]
+    b_rows = [
+        ("Opening qo- r (pos!)", op["qo_prefix"]["spearman_r_verso_recto"], f"r={op['qo_prefix']['spearman_r_verso_recto']:+.3f} (p_cons={op['qo_prefix']['conservation_perm_p_lower_var']:.2f})", "#2563eb"),
+        ("Opening -y r (pos!)", op["dy_y_ending"]["spearman_r_verso_recto"], f"r={op['dy_y_ending']['spearman_r_verso_recto']:+.3f} (p_cons={op['dy_y_ending']['conservation_perm_p_lower_var']:.2f})", "#2563eb"),
+        ("Opening -m/-ary", op["m_ary_terminator"]["spearman_r_verso_recto"], f"r={op['m_ary_terminator']['spearman_r_verso_recto']:+.3f} (p_cons={op['m_ary_terminator']['conservation_perm_p_lower_var']:.2f})", "#94a3b8"),
+        ("Line -m/-ary Fano", r177["ms408_m_ary_line_fano"] / 2.0, f"Fano={r177['ms408_m_ary_line_fano']:.3f} &gt; null 0.991 (super-Poisson)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 328 + idx * 28
+        bw = min(max((abs(rv) / 0.70) * 115.0, 8.0), 120.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:7.4px;fill:#1e293b">• Zero debit-credit conservation (min p=0.308); facing pages co-vary positively</text>')
+
+    # Panel C (Right): exp178 Experimental Manuscript Genesis — 4-Workshop Blind Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 4-Workshop Genesis Blind Showdown (Locked Test, exp178)</text>')
+    bx0 = 636.0
+    ws178 = r178["workshops"]
+    c_rows = [
+        ("C: Evolved Notation", ws178["WorkshopC_Evolved_Structured_Notation_Scribe"], "#059669"),
+        ("A: Natural Latin", ws178["WorkshopA_Natural_Language_Scribe"], "#2563eb"),
+        ("B: Homophonic Cipher", ws178["WorkshopB_Homophonic_Cipher_Scribe"], "#7c3aed"),
+        ("D: Asemic Self-Cite", ws178["WorkshopD_Asemic_SelfCitation_Scribe"], "#dc2626"),
+    ]
+    for idx, (lbl, v, col) in enumerate(c_rows):
+        yc = 132 + idx * 58
+        d9 = v["locked_test_9d_fingerprint_dist"]
+        bw = min(max((math.log1p(d9) / math.log1p(38.0)) * 145.0, 10.0), 150.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">9D d={d9:.2f}</text>')
+        lines.append(f'  <text x="{bx0:.1f}" y="{yc + 20}" class="axis" style="font-size:7.2px;fill:#475569">1D-CNN AUROC={v["locked_test_1d_cnn_auroc"]:.4f} | H2={v["fingerprint"]["char_h2"]:.2f} | Fill={v["fingerprint"]["paradigm_fill"]:.2f}</text>')
+    gbest = r178["evolved_workshopC_best_genome"]
+    lines.append(f'  <text x="482" y="382" class="val" style="font-size:7.6px;fill:#059669">• Workshop C (Evolved Notation) wins Locked Test by 3.1x-19.6x (d=1.83)</text>')
+    lines.append(f'  <text x="482" y="404" class="axis" style="font-size:7.4px;fill:#1e293b">• Evolved genome (VAL-only): beta={gbest["domino_beta"]}, cache={gbest["cache_prob"]}, mut={gbest["morph_mutation_prob"]}, W={gbest["cache_window_lines"]}</text>')
+    lines.append('  <text x="482" y="426" class="axis" style="font-size:7.4px;fill:#1e293b">• Strict 3-way split: TRAIN -&gt; VAL evolution -&gt; LOCKED_TEST {J,L,N,P,R,S,T}</text>')
+
+    lines.append('  <text x="28" y="498" class="note">Takeaway: MS 408 acts as a high-redundancy self-correcting formal code (8.1x Latin ECC) without accounting debit-credit conservation, best matched by Workshop C.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -5296,6 +5369,9 @@ def generate_figures() -> list[Path]:
     r173 = json.loads((RESULTS_DIR / "exp173_modulation_spectrum_and_hurst.json").read_text(encoding="utf-8"))
     r174 = json.loads((RESULTS_DIR / "exp174_rosettes_fold_state_archaeology.json").read_text(encoding="utf-8"))
     r175 = json.loads((RESULTS_DIR / "exp175_phylogenetic_splits_network_reticulation.json").read_text(encoding="utf-8"))
+    r176 = json.loads((RESULTS_DIR / "exp176_error_correcting_code_audit.json").read_text(encoding="utf-8"))
+    r177 = json.loads((RESULTS_DIR / "exp177_conservation_laws_and_ledger_balance.json").read_text(encoding="utf-8"))
+    r178 = json.loads((RESULTS_DIR / "exp178_manuscript_genesis_4workshops.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -5342,6 +5418,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig42_exp169_170_minimal_pfst_and_rosettes_topology.svg", build_fig42_exp169_170(r169, r170)),
         (FIGURES_DIR / "fig43_exp171_173_torus_grid_noneq_current_and_modulation.svg", build_fig43_exp171_173(r171, r172, r173)),
         (FIGURES_DIR / "fig44_exp174_175_fold_state_and_phylogenetic_splits.svg", build_fig44_exp174_175(r174, r175)),
+        (FIGURES_DIR / "fig45_exp176_178_ecc_conservation_and_manuscript_genesis.svg", build_fig45_exp176_178(r176, r177, r178)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,86 @@
+{
+  "gpu_device": "Tesla T4",
+  "locked_test_real_ms408_fingerprint": {
+    "char_h2": 2.0972,
+    "inline_domino_mi": 0.2475,
+    "wrap_retention": 0.4198,
+    "mean_word_len": 5.1622,
+    "hapax_ratio": 0.6934,
+    "cross_line_echo": 0.059,
+    "fano_burstiness": 1.6008,
+    "paradigm_fill": 0.4622,
+    "adj_repeat_rate": 0.0083
+  },
+  "evolved_workshopC_best_genome": {
+    "domino_beta": 4.399,
+    "cache_prob": 0.347,
+    "morph_mutation_prob": 0.064,
+    "cache_window_lines": 11,
+    "val_9d_dist": 2.1725
+  },
+  "workshops": {
+    "WorkshopA_Natural_Language_Scribe": {
+      "locked_test_9d_fingerprint_dist": 5.7405,
+      "locked_test_1d_cnn_auroc": 1.0,
+      "fingerprint": {
+        "char_h2": 3.3762,
+        "inline_domino_mi": 0.2937,
+        "wrap_retention": 0.4079,
+        "mean_word_len": 5.8022,
+        "hapax_ratio": 0.6031,
+        "cross_line_echo": 0.0252,
+        "fano_burstiness": 1.0213,
+        "paradigm_fill": 0.1044,
+        "adj_repeat_rate": 0.0
+      }
+    },
+    "WorkshopB_Homophonic_Cipher_Scribe": {
+      "locked_test_9d_fingerprint_dist": 20.4534,
+      "locked_test_1d_cnn_auroc": 1.0,
+      "fingerprint": {
+        "char_h2": 2.456,
+        "inline_domino_mi": 0.0133,
+        "wrap_retention": 5.3208,
+        "mean_word_len": 6.6059,
+        "hapax_ratio": 0.4076,
+        "cross_line_echo": 0.0045,
+        "fano_burstiness": 0.9743,
+        "paradigm_fill": 0.4867,
+        "adj_repeat_rate": 0.0003
+      }
+    },
+    "WorkshopC_Evolved_Structured_Notation_Scribe": {
+      "locked_test_9d_fingerprint_dist": 1.8328,
+      "locked_test_1d_cnn_auroc": 0.9355,
+      "fingerprint": {
+        "char_h2": 2.1484,
+        "inline_domino_mi": 0.2177,
+        "wrap_retention": 0.5313,
+        "mean_word_len": 5.3192,
+        "hapax_ratio": 0.4843,
+        "cross_line_echo": 0.077,
+        "fano_burstiness": 1.5331,
+        "paradigm_fill": 0.3333,
+        "adj_repeat_rate": 0.0076
+      }
+    },
+    "WorkshopD_Asemic_SelfCitation_Scribe": {
+      "locked_test_9d_fingerprint_dist": 35.9514,
+      "locked_test_1d_cnn_auroc": 1.0,
+      "fingerprint": {
+        "char_h2": 3.6851,
+        "inline_domino_mi": 0.0826,
+        "wrap_retention": 2.9032,
+        "mean_word_len": 3.0905,
+        "hapax_ratio": 0.4064,
+        "cross_line_echo": 0.3911,
+        "fano_burstiness": 6.6033,
+        "paradigm_fill": 0.3867,
+        "adj_repeat_rate": 0.056
+      }
+    }
+  },
+  "winning_workshop_locked_test": "WorkshopC_Evolved_Structured_Notation_Scribe",
+  "winning_workshop_9d_dist": 1.8328,
+  "winning_workshop_cnn_auroc": 0.9355
+}

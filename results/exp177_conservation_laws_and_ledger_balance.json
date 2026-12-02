@@ -1,0 +1,86 @@
+{
+  "177A_facing_opening_balance": {
+    "n_facing_openings": 55,
+    "by_class": {
+      "qo_prefix": {
+        "spearman_r_verso_recto": 0.6042,
+        "sum_variance_ratio_vs_null": 1.0349,
+        "conservation_perm_p_lower_var": 0.7912
+      },
+      "dy_y_ending": {
+        "spearman_r_verso_recto": 0.4783,
+        "sum_variance_ratio_vs_null": 1.0971,
+        "conservation_perm_p_lower_var": 0.9351
+      },
+      "aiin_in_ending": {
+        "spearman_r_verso_recto": 0.1548,
+        "sum_variance_ratio_vs_null": 1.0144,
+        "conservation_perm_p_lower_var": 0.5415
+      },
+      "m_ary_terminator": {
+        "spearman_r_verso_recto": 0.1224,
+        "sum_variance_ratio_vs_null": 0.9571,
+        "conservation_perm_p_lower_var": 0.4366
+      },
+      "gallows_init": {
+        "spearman_r_verso_recto": 0.1591,
+        "sum_variance_ratio_vs_null": 0.9611,
+        "conservation_perm_p_lower_var": 0.3077
+      }
+    },
+    "min_conservation_perm_p": 0.3077
+  },
+  "177C_line_level_sub_poisson_quota_conservation": {
+    "n_ms408_8word_lines": 2658,
+    "n_macer_8word_lines": 1745,
+    "ms408_fano_by_class": {
+      "m_ary_terminator": {
+        "mean_per_8w_line": 0.0835,
+        "fano_factor": 1.2228,
+        "null_fano": 0.9913,
+        "p_sub_poisson": 1.0
+      },
+      "gallows_init": {
+        "mean_per_8w_line": 0.6772,
+        "fano_factor": 1.0117,
+        "null_fano": 0.9143,
+        "p_sub_poisson": 1.0
+      },
+      "qo_prefix": {
+        "mean_per_8w_line": 1.3307,
+        "fano_factor": 1.0841,
+        "null_fano": 0.8312,
+        "p_sub_poisson": 1.0
+      },
+      "dy_y_ending": {
+        "mean_per_8w_line": 3.4161,
+        "fano_factor": 0.8599,
+        "null_fano": 0.5738,
+        "p_sub_poisson": 1.0
+      }
+    },
+    "macer_latin_fano_by_class": {
+      "latin_us_um_ending": {
+        "mean_per_8w_line": 1.2287,
+        "fano_factor": 0.9439,
+        "null_fano": 0.8483,
+        "p_sub_poisson": 1.0
+      },
+      "latin_et_in_func": {
+        "mean_per_8w_line": 0.5009,
+        "fano_factor": 0.8012,
+        "null_fano": 0.9366,
+        "p_sub_poisson": 0.0025
+      },
+      "latin_a_e_ending": {
+        "mean_per_8w_line": 1.859,
+        "fano_factor": 0.7069,
+        "null_fano": 0.7674,
+        "p_sub_poisson": 0.0025
+      }
+    }
+  },
+  "facing_opening_min_conservation_p": 0.3077,
+  "ms408_m_ary_line_fano": 1.2228,
+  "ms408_m_ary_sub_poisson_p": 1.0
+}
