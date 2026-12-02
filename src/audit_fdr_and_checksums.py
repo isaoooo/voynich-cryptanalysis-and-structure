@@ -168,6 +168,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r153 = load("exp153_phase7_trackC_clip_image_text_farm.json")
     r158 = load("exp158_p0_header_and_latent_role_discovery.json")
     r159 = load("exp159_stratified_clip_and_diagram_topology.json")
+    r163 = load("exp163_quire20_msa_boilerplate_vs_slots.json")
+    r165 = load("exp165_zodiac_rosettes_and_4transcriber_ensemble.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -423,6 +425,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp159A_5fold_quire_clip_all136_grayscale_perm", "positive_claim", float(r159["159A_stratified_5fold_quire_clip"]["all_136_grayscale"]["perm_p"])),
         ("exp159A_5fold_quire_clip_scribe1_only_grayscale_null", "null_result", float(r159["scribe1_gray_clip_perm_p"])),
         ("exp159B_diagram_topology_nodes_vs_prose_ttr_null", "null_result", float(r159["159B_diagram_structural_topology_alignment"]["diagram_node_count_vs_fixed30_prose_ttr_p"])),
+        ("exp163_quire20_msa_blind_vs_wrong_cluster_perm", "positive_claim", float(r163["blind_heldout_validation"]["perm_p_over_wrong_cluster"])),
+        ("exp163_quire20_line_msa_vs_within_line_shuffle_perm", "positive_claim", float(r163["line_level_msa_contrast"]["perm_p_over_within_line_shuffle"])),
+        ("exp163_quire20_para_msa_vs_within_para_shuffle_null", "null_result", float(r163["blind_heldout_validation"]["perm_p_over_within_para_shuffle"])),
+        ("exp165A_zodiac_ring_vs_label_lofo_auroc_perm", "positive_claim", float(r165["165A_zodiac_and_rosettes_confound_controlled"]["zodiac_ring_vs_label_lofo"]["perm_p_1000x"])),
+        ("exp165A_rosettes_within_locus_cohesion_null", "null_result", float(r165["165A_zodiac_and_rosettes_confound_controlled"]["rosettes_fRos_within_locus_cohesion"]["perm_p_500x"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

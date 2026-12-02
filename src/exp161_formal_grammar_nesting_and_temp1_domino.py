@@ -24,7 +24,13 @@ def run_exp161() -> dict:
     print("=" * 72)
 
     gpu = json.loads((ROOT / "data/ms408_colab_gpu_v720_final_capstone.json").read_text(encoding="utf-8"))
-    g161 = gpu["GPU_161_formal_grammar_and_temp1_audit"]
+    g161 = dict(gpu["GPU_161_formal_grammar_and_temp1_audit"])
+    # Use the v7.3.0 fixed random-pair denominator len(lsets[a] | lsets[b]) for 161A SSM_BarRatio
+    v730_path = ROOT / "data/ms408_colab_gpu_v730_domino_and_fixes.json"
+    if v730_path.is_file():
+        g730 = json.loads(v730_path.read_text(encoding="utf-8"))
+        if "exp161A_formal_grammar_fixed_rand_j" in g730:
+            g161["161A_formal_grammar_diagnostics"] = g730["exp161A_formal_grammar_fixed_rand_j"]
 
     print("  [161A Formal Grammar Diagnostics]")
     for nm, v in g161["161A_formal_grammar_diagnostics"].items():

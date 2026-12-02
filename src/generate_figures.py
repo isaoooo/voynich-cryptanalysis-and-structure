@@ -4745,8 +4745,9 @@ def build_fig39_exp161_162(r161: dict, r162: dict) -> str:
         yc = 116 + idx * 33
         d = it["dist_4d"]
         bw = min(max((d / 5.5) * 165.0, 6.0), 170.0)
-        col = "#059669" if idx < 3 else ("#7c3aed" if idx == 3 else "#94a3b8")
-        nm = it["system"].replace("_Real", "").replace("Real_", "").replace("_128", "")[:22]
+        is_probe = it.get("corpus_type") == "deterministic_synthetic_probe"
+        col = "#d97706" if is_probe else ("#059669" if idx < 3 else ("#7c3aed" if idx == 3 else "#94a3b8"))
+        nm = "Alfonsine Probe*" if is_probe else it["system"].replace("_Real", "").replace("Real_", "").replace("_128", "")[:22]
         lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(nm)}</text>')
         lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
         lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">d={d:.2f} (Fill={it["fill"]:.3f})</text>')
@@ -4765,11 +4766,14 @@ def build_fig39_exp161_162(r161: dict, r162: dict) -> str:
     for idx, (lbl, v, col) in enumerate(b_rows):
         yc = 116 + idx * 28
         bar = v["ssm_bar_periodicity_ratio"]
-        bw = min(max((bar / 4.2) * 105.0, 6.0), 110.0)
+        bw = min(max((bar / 5.2) * 105.0, 6.0), 110.0)
         lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
         lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
         lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">Bar={bar:.2f}x | Nest={v["mean_nesting_excess_mi_d2_4"]:+.3f}b | LZ={v["lzma_bpc"]:.2f}</text>')
-    lines.append('  <text x="482" y="242" class="val" style="font-size:7.5px;fill:#2563eb">• MS 408 sits between ABC Music (3.98x) &amp; Latin (0.84x) at Bar=1.84x</text>')
+    ms_bar = fg["MS408_Voynich"]["ssm_bar_periodicity_ratio"]
+    abc_bar = fg["Real_Nottingham_ABC_Music"]["ssm_bar_periodicity_ratio"]
+    lat_bar = fg["Macer_Latin_Inflected_Real"]["ssm_bar_periodicity_ratio"]
+    lines.append(f'  <text x="482" y="242" class="val" style="font-size:7.5px;fill:#2563eb">• MS 408 sits between ABC Music ({abc_bar:.2f}x) &amp; Latin ({lat_bar:.2f}x) at Bar={ms_bar:.2f}x</text>')
 
     # Panel C (Bottom-Right): exp161B Pure T=1.00 Unbiased Sampling vs T=0.90 Domino Audit
     lines.append('  <rect x="466" y="273" width="430" height="195" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
@@ -4786,7 +4790,97 @@ def build_fig39_exp161_162(r161: dict, r162: dict) -> str:
     lines.append('  <text x="482" y="424" class="val" style="font-size:7.6px;fill:#dc2626">• Pure T=1.00 lowers Domino KL (0.201-&gt;0.160b) yet CNN stays 0.974</text>')
     lines.append('  <text x="482" y="444" class="axis" style="font-size:7.5px;fill:#1e293b">• Confirms genuine cross-word domino residual beyond sampling sharpness</text>')
 
-    lines.append('  <text x="28" y="490" class="note">Takeaway: Under identical 128/240 conditions, Medieval Ephemeris (d=1.76), Real ABC Music (2.30) &amp; SMILES (2.35) all beat every natural language (3.47–5.41).</text>')
+    lines.append('  <text x="28" y="490" class="note">Takeaway: Among 100% real corpora (128/240), Real ABC Music (d=2.30) &amp; SMILES (2.35) beat all 9 natural languages (3.47-5.46); *Alfonsine Probe (1.76) is synthetic.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig40_exp163_165(r163: dict, r164: dict, r165: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 40: Quire 20 MSA Boilerplate vs Variable Slots (exp163), T=1.00 Domino Top-20 Pairs & 1200-Step Scaling (exp164), Zodiac/Rosettes & 4-Transcriber Ensemble (exp165)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 40 — Quire 20 MSA (exp163), T=1.00 Domino Scaling &amp; Pairs (exp164), Zodiac &amp; 4-Transcriber Ensemble (exp165)</text>')
+    lines.append('  <text x="28" y="53" class="note">Line-level MSA beats shuffle (z=+3.28) while paragraphs lack verbatim boilerplate; 1,200 steps cuts CNN AUROC 0.934-&gt;0.743; all 4 transcriptions confirm invariants.</text>')
+
+    # Panel A (Top-Left): exp163 Quire 20 MSA Paragraph vs Line-Level Double Dissociation
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Quire 20 MSA: Line Scaffold vs Paragraph Slots (exp163)</text>')
+    bv = r163["blind_heldout_validation"]
+    lm = r163["line_level_msa_contrast"]
+    ax0 = 196.0
+    a_rows = [
+        ("Blind vs Wrong Cluster", bv["z_over_wrong_cluster"], f"z={bv['z_over_wrong_cluster']:+.2f} (p={bv['perm_p_over_wrong_cluster']:.4f})", "#059669"),
+        ("Line MSA vs Shuffle", lm["z_over_within_line_shuffle"], f"z={lm['z_over_within_line_shuffle']:+.2f} (p={lm['perm_p_over_within_line_shuffle']:.4f})", "#2563eb"),
+        ("Para MSA vs Shuffle", bv["z_over_within_para_shuffle"], f"z={bv['z_over_within_para_shuffle']:+.2f} (p={bv['perm_p_over_within_para_shuffle']:.3f} null)", "#94a3b8"),
+    ]
+    for idx, (lbl, zv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 30
+        bw = min(max((abs(zv) / 4.0) * 125.0, 8.0), 130.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="218" class="val" style="font-size:7.6px;fill:#dc2626">• Columns: {r163["n_variable_slot_columns"]}/{r163["total_msa_columns_classified"]} VARIABLE_SLOT ({r163["variable_slot_share_pct"]}%) vs {r163["n_fixed_frame_columns"]} FIXED_FRAME ({r163["fixed_frame_share_pct"]}%)</text>')
+    lines.append('  <text x="40" y="238" class="axis" style="font-size:7.5px;fill:#1e293b">• Structure lives in 1-line slot scaffold + lexical clusters, not verbatim frames</text>')
+
+    # Panel B (Bottom-Left): exp165B 4-Transcriber Ensemble (ZL, IT, FG, CD)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 4-Transcriber Ensemble &amp; Zodiac LOFO (exp165)</text>')
+    pt = r165["165B_four_transcriber_ensemble_audit"]["per_transcription"]
+    t_rows = [
+        ("ZL (Zandbergen)", pt["ZL_Zandbergen_EVA"], "#059669"),
+        ("IT (Takahashi)", pt["IT_Takahashi_EVA"], "#2563eb"),
+        ("FG (Friedman)", pt["FG_Friedman_FSG"], "#7c3aed"),
+        ("CD (Currier)", pt["CD_Currier_1970s"], "#d97706"),
+    ]
+    for idx, (lbl, v, col) in enumerate(t_rows):
+        yc = 328 + idx * 26
+        sr = v["odd_to_even_word_slot_r"]
+        bw = min(max(sr * 175.0, 8.0), 130.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">r={sr:+.3f} | MI={v["inline_excess_mi_bits"]:.3f}b</text>')
+    lines.append(f'  <text x="40" y="440" class="val" style="font-size:7.5px;fill:#059669">• Consensus Slot r={r165["ensemble_slot_r_mean"]:+.3f} (CV={r165["ensemble_slot_r_cv_pct"]}%) | Zodiac Ring/Label LOFO={r165["zodiac_ring_vs_label_lofo_auroc"]:.3f}</text>')
+    lines.append(f'  <text x="40" y="458" class="axis" style="font-size:7.4px;fill:#1e293b">• Rosettes fRos within-locus cohesion: z={r165["rosettes_within_locus_z"]:+.2f} (p=0.128 null)</text>')
+
+    # Panel C (Top-Right): exp164 300 -> 1200 Step Scaling Under Pure T=1.00
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. T=1.00 Scaling: 300 vs 1,200 Steps (exp164)</text>')
+    m164 = r164["models"]
+    bx0 = 612.0
+    c_rows = [
+        ("L4 300 steps", m164["L4_300steps_T1.00"], "#dc2626"),
+        ("L4 1200 steps", m164["L4_1200steps_T1.00"], "#059669"),
+        ("L6 1200 steps", m164["L6_1200steps_T1.00"], "#2563eb"),
+    ]
+    for idx, (lbl, v, col) in enumerate(c_rows):
+        yc = 118 + idx * 30
+        auc = v["cnn_5fold_auroc"]
+        bw = min(max(auc * 115.0, 8.0), 118.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">CNN={auc:.4f} | KL={v["cross_word_domino_kl_bits"]:.4f}b | BPC={v["val_even_bpc"]:.3f}</text>')
+    lines.append(f'  <text x="482" y="218" class="val" style="font-size:7.6px;fill:#059669">• 4x training cuts CNN AUROC 0.934 -&gt; 0.743 (-19.1pp) &amp; KL -{r164["kl_reduction_300_to_1200_pct"]}%!</text>')
+    lines.append('  <text x="482" y="238" class="axis" style="font-size:7.5px;fill:#1e293b">• Most of earlier 0.97+ gap was under-training; 0.161b residual persists</text>')
+
+    # Panel D (Bottom-Right): exp164 Top-5 Domino Mismatch Pairs in L4_1200steps
+    lines.append('  <rect x="466" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="302" class="subtitle">D. Top-5 Residual Domino Pairs at 1,200 Steps (exp164)</text>')
+    top5 = r164["top5_residual_pairs_best_model"]
+    for idx, d in enumerate(top5):
+        yc = 328 + idx * 25
+        klc = abs(d["kl_contrib_bits"])
+        bw = min(max((klc / 0.06) * 110.0, 6.0), 115.0)
+        over = d["syn_prob_pct"] > d["real_prob_pct"]
+        col = "#dc2626" if over else "#2563eb"
+        tag = "OVER" if over else "UNDER"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(d["pair"])}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">Real {d["real_prob_pct"]:.2f}% vs LM {d["syn_prob_pct"]:.2f}% ({tag})</text>')
+    lines.append('  <text x="482" y="460" class="axis" style="font-size:7.5px;fill:#1e293b">• LM over-produces y-&gt;q (2.06x) while under-producing y-&gt;c/d/o/k</text>')
+
+    lines.append('  <text x="28" y="498" class="note">Takeaway: Quire 20 aligns at line-slot level (not verbatim frames); 1,200-step LM slashes critic AUROC to 0.743 (pinpointing y-&gt;q/c/d); 4 transcriptions confirm invariants.</text>')
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
@@ -4942,6 +5036,9 @@ def generate_figures() -> list[Path]:
     r160 = json.loads((RESULTS_DIR / "exp160_meta_cryptanalyst_7cipher_transfer.json").read_text(encoding="utf-8"))
     r161 = json.loads((RESULTS_DIR / "exp161_formal_grammar_nesting_and_temp1_domino.json").read_text(encoding="utf-8"))
     r162 = json.loads((RESULTS_DIR / "exp162_unified_medieval_nonprose_typology.json").read_text(encoding="utf-8"))
+    r163 = json.loads((RESULTS_DIR / "exp163_quire20_msa_boilerplate_vs_slots.json").read_text(encoding="utf-8"))
+    r164 = json.loads((RESULTS_DIR / "exp164_domino_mismatch_pairs_and_scaling.json").read_text(encoding="utf-8"))
+    r165 = json.loads((RESULTS_DIR / "exp165_zodiac_rosettes_and_4transcriber_ensemble.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -4983,6 +5080,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig37_exp151_155_phase7_202model_farm_and_bayesian_mdl_tournament.svg", build_fig37_exp151_155(r151, r152, r153, r154, r155)),
         (FIGURES_DIR / "fig38_exp156_160_phase8_causal_vae_real_notation_p0_header_and_5fold_clip.svg", build_fig38_exp156_160(r156, r157, r158, r159, r160)),
         (FIGURES_DIR / "fig39_exp161_162_formal_grammar_temp1_domino_and_unified_medieval_notation.svg", build_fig39_exp161_162(r161, r162)),
+        (FIGURES_DIR / "fig40_exp163_165_quire20_msa_domino_pairs_and_ensemble.svg", build_fig40_exp163_165(r163, r164, r165)),
     ]
     written = []
     for path, content in outputs:

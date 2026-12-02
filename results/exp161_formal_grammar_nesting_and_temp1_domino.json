@@ -8,11 +8,12 @@
         "lag_4_excess_mi": 0.0338
       },
       "mean_nesting_excess_mi_d2_4": 0.0292,
-      "ssm_bar_periodicity_ratio": 1.836,
+      "ssm_bar_periodicity_ratio": 1.178,
+      "ssm_rand_baseline_jaccard": 0.02402,
       "ssm_lag1_jaccard": 0.023,
       "ssm_lag4_jaccard": 0.0216,
-      "lzma_bpc": 2.6982,
-      "char3gram_state_density": 0.07789
+      "lzma_bpc": 2.697,
+      "char3gram_state_density": 0.07755
     },
     "Real_Nottingham_ABC_Music": {
       "nesting_open_close_excess_mi": {
@@ -21,7 +22,8 @@
         "lag_4_excess_mi": 0.1483
       },
       "mean_nesting_excess_mi_d2_4": 0.1346,
-      "ssm_bar_periodicity_ratio": 3.978,
+      "ssm_bar_periodicity_ratio": 4.934,
+      "ssm_rand_baseline_jaccard": 0.01572,
       "ssm_lag1_jaccard": 0.1134,
       "ssm_lag4_jaccard": 0.036,
       "lzma_bpc": 2.3488,
@@ -34,7 +36,8 @@
         "lag_4_excess_mi": 0.1791
       },
       "mean_nesting_excess_mi_d2_4": 0.1318,
-      "ssm_bar_periodicity_ratio": 0.973,
+      "ssm_bar_periodicity_ratio": 0.968,
+      "ssm_rand_baseline_jaccard": 0.15472,
       "ssm_lag1_jaccard": 0.1577,
       "ssm_lag4_jaccard": 0.1498,
       "lzma_bpc": 2.2056,
@@ -47,7 +50,8 @@
         "lag_4_excess_mi": -0.0891
       },
       "mean_nesting_excess_mi_d2_4": -0.0431,
-      "ssm_bar_periodicity_ratio": 0.838,
+      "ssm_bar_periodicity_ratio": 0.975,
+      "ssm_rand_baseline_jaccard": 0.01694,
       "ssm_lag1_jaccard": 0.0139,
       "ssm_lag4_jaccard": 0.0138,
       "lzma_bpc": 2.9939,

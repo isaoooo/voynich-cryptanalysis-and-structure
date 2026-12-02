@@ -230,7 +230,8 @@ def formal_grammar_diagnostics(txt: str) -> dict:
         vs = [len(lsets[i] & lsets[i + d]) / max(len(lsets[i] | lsets[i + d]), 1) for i in range(len(lsets) - d)]
         return float(np.mean(vs)) if vs else 0.0
     j_lags = {d: _mean_j(d) for d in (1, 2, 3, 4, 6, 8)}
-    rand_j = float(np.mean([len(lsets[int(rng.integers(0, len(lsets)))] & lsets[int(rng.integers(0, len(lsets)))]) / max(len(lsets[0] | lsets[1]), 1) for _ in range(400)]))
+    rand_pairs = [(int(rng.integers(0, len(lsets))), int(rng.integers(0, len(lsets)))) for _ in range(400)]
+    rand_j = float(np.mean([len(lsets[a] & lsets[b]) / max(len(lsets[a] | lsets[b]), 1) for a, b in rand_pairs]))
     bar_peak = max(j_lags[2], j_lags[4], j_lags[8])
     ssm_ratio = round(bar_peak / max(rand_j, 1e-5), 3)
 

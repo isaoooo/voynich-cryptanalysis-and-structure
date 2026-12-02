@@ -41,7 +41,8 @@
   },
   "ranked_all_13_unified_corpora": [
     {
-      "system": "Medieval_Alfonsine_Ephemeris_Table",
+      "system": "Deterministic_Alfonsine_Style_Ephemeris_Probe",
+      "corpus_type": "deterministic_synthetic_probe",
       "dist_4d": 1.7581,
       "bpc": 1.2206,
       "eff_rank": 16.681,
@@ -50,6 +51,7 @@
     },
     {
       "system": "Real_Nottingham_ABC_Music_128",
+      "corpus_type": "authentic_real_corpus",
       "dist_4d": 2.2986,
       "bpc": 1.9139,
       "eff_rank": 24.957,
@@ -58,6 +60,7 @@
     },
     {
       "system": "Real_SMILES_Chemical_128",
+      "corpus_type": "authentic_real_corpus",
       "dist_4d": 2.35,
       "bpc": 1.8954,
       "eff_rank": 15.045,
@@ -66,6 +69,7 @@
     },
     {
       "system": "Esperanto_Constructed_Real",
+      "corpus_type": "authentic_real_corpus",
       "dist_4d": 3.465,
       "bpc": 2.696,
       "eff_rank": 21.759,
@@ -74,6 +78,7 @@
     },
     {
       "system": "Macer_Latin_Inflected_Real",
+      "corpus_type": "authentic_real_corpus",
       "dist_4d": 3.8119,
       "bpc": 2.6322,
       "eff_rank": 27.594,
@@ -82,6 +87,7 @@
     },
     {
       "system": "Finnish_Agglutinative_Real",
+      "corpus_type": "authentic_real_corpus",
       "dist_4d": 4.3123,
       "bpc": 3.2228,
       "eff_rank": 26.293,
@@ -90,6 +96,7 @@
     },
     {
       "system": "Apicius_Latin_Recipes_Real",
+      "corpus_type": "authentic_real_corpus",
       "dist_4d": 4.3949,
       "bpc": 2.3284,
       "eff_rank": 33.401,
@@ -98,6 +105,7 @@
     },
     {
       "system": "Hebrew_Abjad_Real",
+      "corpus_type": "authentic_real_corpus",
       "dist_4d": 4.6025,
       "bpc": 3.2735,
       "eff_rank": 27.574,
@@ -106,6 +114,7 @@
     },
     {
       "system": "Turkish_Agglutinative_Real",
+      "corpus_type": "authentic_real_corpus",
       "dist_4d": 5.1222,
       "bpc": 3.0191,
       "eff_rank": 29.346,
@@ -114,6 +123,7 @@
     },
     {
       "system": "Arabic_Abjad_Real",
+      "corpus_type": "authentic_real_corpus",
       "dist_4d": 5.2956,
       "bpc": 3.1689,
       "eff_rank": 28.412,
@@ -122,6 +132,7 @@
     },
     {
       "system": "Hungarian_Agglutinative_Real",
+      "corpus_type": "authentic_real_corpus",
       "dist_4d": 5.4554,
       "bpc": 3.1544,
       "eff_rank": 31.457,
@@ -129,6 +140,10 @@
       "mi": 6.4749
     }
   ],
-  "closest_unified_system": "Medieval_Alfonsine_Ephemeris_Table",
-  "closest_unified_dist_4d": 1.7581
+  "closest_unified_system": "Deterministic_Alfonsine_Style_Ephemeris_Probe",
+  "closest_unified_dist_4d": 1.7581,
+  "closest_100pct_real_corpus": "Real_Nottingham_ABC_Music_128",
+  "closest_100pct_real_dist_4d": 2.2986,
+  "second_100pct_real_corpus": "Real_SMILES_Chemical_128",
+  "second_100pct_real_dist_4d": 2.35
 }

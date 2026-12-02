@@ -35,7 +35,8 @@ def run_exp162() -> dict:
             pts[k] = (v["bpc"], v["effective_rank"], gg["paradigm_fill_ratio"], gg["mi_stem_suffix_bits"])
     for k, v in g162.items():
         gg = v["grammar"]
-        pts[k] = (v["bpc"], v["effective_rank"], gg["paradigm_fill_ratio"], gg["mi_stem_suffix_bits"])
+        lbl = "Deterministic_Alfonsine_Style_Ephemeris_Probe" if k == "Medieval_Alfonsine_Ephemeris_Table" else k
+        pts[lbl] = (v["bpc"], v["effective_rank"], gg["paradigm_fill_ratio"], gg["mi_stem_suffix_bits"])
 
     arr = np.array(list(pts.values()), dtype=np.float64)
     sd = arr.std(axis=0) + 1e-8
@@ -44,11 +45,22 @@ def run_exp162() -> dict:
     for k, val in pts.items():
         d = float(np.linalg.norm((np.array(val) - ms_v) / sd))
         if k != "MS408_Voynich":
-            ranked.append({"system": k, "dist_4d": round(d, 4), "bpc": val[0], "eff_rank": val[1], "fill": val[2], "mi": val[3]})
+            is_probe = (k == "Deterministic_Alfonsine_Style_Ephemeris_Probe")
+            ranked.append({
+                "system": k,
+                "corpus_type": "deterministic_synthetic_probe" if is_probe else "authentic_real_corpus",
+                "dist_4d": round(d, 4),
+                "bpc": val[0],
+                "eff_rank": val[1],
+                "fill": val[2],
+                "mi": val[3],
+            })
     ranked.sort(key=lambda x: x["dist_4d"])
+    real_only = [it for it in ranked if it["corpus_type"] == "authentic_real_corpus"]
 
     for rk, it in enumerate(ranked[:8], 1):
-        print(f"  #{rk:2d} {it['system']:36s} | 4D Dist={it['dist_4d']:.3f} | BPC={it['bpc']:.3f} EffRk={it['eff_rank']:5.2f} Fill={it['fill']:.3f} MI={it['mi']:.2f}b")
+        tag = "[PROBE]" if it["corpus_type"] != "authentic_real_corpus" else "[REAL] "
+        print(f"  #{rk:2d} {tag} {it['system']:44s} | 4D Dist={it['dist_4d']:.3f} | BPC={it['bpc']:.3f} EffRk={it['eff_rank']:5.2f} Fill={it['fill']:.3f} MI={it['mi']:.2f}b")
 
     out = {
         "gpu_device": gpu["gpu_device"],
@@ -57,6 +69,10 @@ def run_exp162() -> dict:
         "ranked_all_13_unified_corpora": ranked,
         "closest_unified_system": ranked[0]["system"],
         "closest_unified_dist_4d": ranked[0]["dist_4d"],
+        "closest_100pct_real_corpus": real_only[0]["system"],
+        "closest_100pct_real_dist_4d": real_only[0]["dist_4d"],
+        "second_100pct_real_corpus": real_only[1]["system"],
+        "second_100pct_real_dist_4d": real_only[1]["dist_4d"],
     }
     (ROOT / "results/exp162_unified_medieval_nonprose_typology.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
     print("Saved -> results/exp162_unified_medieval_nonprose_typology.json")

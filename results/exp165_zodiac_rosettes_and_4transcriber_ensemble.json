@@ -1,0 +1,121 @@
+{
+  "165A_zodiac_and_rosettes_confound_controlled": {
+    "zodiac_ring_vs_label_lofo": {
+      "n_folios": 11,
+      "n_tokens_evaluated": 1206,
+      "lofo_auroc": 0.7125,
+      "perm_p_1000x": 0.001
+    },
+    "zodiac_compartment_count_vs_lexical_structure": {
+      "n_folios": 11,
+      "spearman_r_count_vs_fixed12_ttr": 0.0069,
+      "p_count_vs_fixed12_ttr": 0.9838,
+      "spearman_r_count_vs_clockwise_d1": 0.051,
+      "p_count_vs_clockwise_d1": 0.8815
+    },
+    "rosettes_fRos_within_locus_cohesion": {
+      "n_loci": 58,
+      "n_tokens": 454,
+      "within_locus_exact_or_d1_pct": 4.75,
+      "null_cross_locus_pct": 4.31,
+      "z_score": 1.18,
+      "perm_p_500x": 0.1277
+    }
+  },
+  "165B_four_transcriber_ensemble_audit": {
+    "per_transcription": {
+      "ZL_Zandbergen_EVA": {
+        "transcription": "ZL_Zandbergen_EVA",
+        "n_prose_lines": 4092,
+        "n_inline_pairs": 29600,
+        "n_wrap_pairs": 3350,
+        "inline_excess_mi_bits": 0.1572,
+        "inline_perm_p": 0.0033,
+        "wrap_excess_mi_bits": 0.0027,
+        "wrap_perm_p": 0.1894,
+        "wrap_retention_pct": 1.7,
+        "odd_to_even_word_slot_r": 0.5989,
+        "n_shared_words_ge5": 392,
+        "stem_suffix_fill_ratio_40x20": 0.4487
+      },
+      "IT_Takahashi_EVA": {
+        "transcription": "IT_Takahashi_EVA",
+        "n_prose_lines": 4090,
+        "n_inline_pairs": 29732,
+        "n_wrap_pairs": 3316,
+        "inline_excess_mi_bits": 0.164,
+        "inline_perm_p": 0.0033,
+        "wrap_excess_mi_bits": 0.0031,
+        "wrap_perm_p": 0.1694,
+        "wrap_retention_pct": 1.9,
+        "odd_to_even_word_slot_r": 0.6411,
+        "n_shared_words_ge5": 396,
+        "stem_suffix_fill_ratio_40x20": 0.445
+      },
+      "FG_Friedman_FSG": {
+        "transcription": "FG_Friedman_FSG",
+        "n_prose_lines": 3945,
+        "n_inline_pairs": 28363,
+        "n_wrap_pairs": 3206,
+        "inline_excess_mi_bits": 0.0789,
+        "inline_perm_p": 0.0033,
+        "wrap_excess_mi_bits": 0.0053,
+        "wrap_perm_p": 0.0698,
+        "wrap_retention_pct": 6.7,
+        "odd_to_even_word_slot_r": 0.5744,
+        "n_shared_words_ge5": 337,
+        "stem_suffix_fill_ratio_40x20": 0.66
+      },
+      "CD_Currier_1970s": {
+        "transcription": "CD_Currier_1970s",
+        "n_prose_lines": 2168,
+        "n_inline_pairs": 12575,
+        "n_wrap_pairs": 1918,
+        "inline_excess_mi_bits": 0.0826,
+        "inline_perm_p": 0.0033,
+        "wrap_excess_mi_bits": 0.0303,
+        "wrap_perm_p": 0.0033,
+        "wrap_retention_pct": 36.7,
+        "odd_to_even_word_slot_r": 0.4879,
+        "n_shared_words_ge5": 180,
+        "stem_suffix_fill_ratio_40x20": 0.5625
+      }
+    },
+    "ensemble_consensus": {
+      "inline_excess_mi_bits": {
+        "mean": 0.1207,
+        "sd": 0.0462,
+        "cv_pct": 38.3,
+        "min": 0.0789,
+        "max": 0.164
+      },
+      "wrap_retention_pct": {
+        "mean": 11.75,
+        "sd": 16.7932,
+        "cv_pct": 142.9,
+        "min": 1.7,
+        "max": 36.7
+      },
+      "odd_to_even_word_slot_r": {
+        "mean": 0.5756,
+        "sd": 0.0646,
+        "cv_pct": 11.2,
+        "min": 0.4879,
+        "max": 0.6411
+      },
+      "stem_suffix_fill_ratio_40x20": {
+        "mean": 0.5291,
+        "sd": 0.1029,
+        "cv_pct": 19.5,
+        "min": 0.445,
+        "max": 0.66
+      },
+      "all_4_transcriptions_inline_sig_p_lt_001": true,
+      "all_4_transcriptions_wrap_null_p_gt_005": false
+    }
+  },
+  "zodiac_ring_vs_label_lofo_auroc": 0.7125,
+  "rosettes_within_locus_z": 1.18,
+  "ensemble_slot_r_mean": 0.5756,
+  "ensemble_slot_r_cv_pct": 11.2
+}

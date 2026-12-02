@@ -15,8 +15,8 @@
   <text x="28" y="53" class="note">Under 100% identical training (seq_len=128, steps=240), ALL THREE non-linguistic recording systems beat every natural language; T=1.00 confirms real cross-word domino KL.</text>
   <rect x="24" y="68" width="430" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="40" y="90" class="subtitle">A. Unified (128/240) 4D Distance to MS 408 (exp162)</text>
-  <text x="178.0" y="120" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Medieval_Alfonsine_Eph</text>
-  <rect x="186.0" y="111" width="52.7" height="10" rx="2" fill="#059669"/>
+  <text x="178.0" y="120" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Alfonsine Probe*</text>
+  <rect x="186.0" y="111" width="52.7" height="10" rx="2" fill="#d97706"/>
   <text x="243.7" y="120" class="val" style="font-size:7.3px">d=1.76 (Fill=0.281)</text>
   <text x="178.0" y="153" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Nottingham_ABC_Music</text>
   <rect x="186.0" y="144" width="69.0" height="10" rx="2" fill="#059669"/>
@@ -48,18 +48,18 @@
   <rect x="466" y="68" width="430" height="195" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="482" y="90" class="subtitle">B. Formal Grammar: Nesting MI &amp; Bar Periodicity (exp161A)</text>
   <text x="602.0" y="120" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Real ABC Music</text>
-  <rect x="610.0" y="111" width="99.5" height="10" rx="2" fill="#059669"/>
-  <text x="714.5" y="120" class="val" style="font-size:7.2px">Bar=3.98x | Nest=+0.135b | LZ=2.35</text>
+  <rect x="610.0" y="111" width="99.6" height="10" rx="2" fill="#059669"/>
+  <text x="714.6" y="120" class="val" style="font-size:7.2px">Bar=4.93x | Nest=+0.135b | LZ=2.35</text>
   <text x="602.0" y="148" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">MS 408 Voynich</text>
-  <rect x="610.0" y="139" width="45.9" height="10" rx="2" fill="#dc2626"/>
-  <text x="660.9" y="148" class="val" style="font-size:7.2px">Bar=1.84x | Nest=+0.029b | LZ=2.70</text>
+  <rect x="610.0" y="139" width="23.8" height="10" rx="2" fill="#dc2626"/>
+  <text x="638.8" y="148" class="val" style="font-size:7.2px">Bar=1.18x | Nest=+0.029b | LZ=2.70</text>
   <text x="602.0" y="176" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Real SMILES Chem</text>
-  <rect x="610.0" y="167" width="24.3" height="10" rx="2" fill="#2563eb"/>
-  <text x="639.3" y="176" class="val" style="font-size:7.2px">Bar=0.97x | Nest=+0.132b | LZ=2.21</text>
+  <rect x="610.0" y="167" width="19.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="634.5" y="176" class="val" style="font-size:7.2px">Bar=0.97x | Nest=+0.132b | LZ=2.21</text>
   <text x="602.0" y="204" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Macer Latin</text>
-  <rect x="610.0" y="195" width="20.9" height="10" rx="2" fill="#94a3b8"/>
-  <text x="636.0" y="204" class="val" style="font-size:7.2px">Bar=0.84x | Nest=-0.043b | LZ=2.99</text>
-  <text x="482" y="242" class="val" style="font-size:7.5px;fill:#2563eb">• MS 408 sits between ABC Music (3.98x) &amp; Latin (0.84x) at Bar=1.84x</text>
+  <rect x="610.0" y="195" width="19.7" height="10" rx="2" fill="#94a3b8"/>
+  <text x="634.7" y="204" class="val" style="font-size:7.2px">Bar=0.97x | Nest=-0.043b | LZ=2.99</text>
+  <text x="482" y="242" class="val" style="font-size:7.5px;fill:#2563eb">• MS 408 sits between ABC Music (4.93x) &amp; Latin (0.97x) at Bar=1.18x</text>
   <rect x="466" y="273" width="430" height="195" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
   <text x="482" y="295" class="subtitle">C. Pure T=1.00 vs T=0.90 Cross-Word Domino Audit (exp161B)</text>
   <text x="602.0" y="328" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">T0.90_lam0.20</text>
@@ -73,5 +73,5 @@
   <text x="718.3" y="384" class="val" style="font-size:7.3px">CNN=0.9836 | Domino KL=0.1867b</text>
   <text x="482" y="424" class="val" style="font-size:7.6px;fill:#dc2626">• Pure T=1.00 lowers Domino KL (0.201-&gt;0.160b) yet CNN stays 0.974</text>
   <text x="482" y="444" class="axis" style="font-size:7.5px;fill:#1e293b">• Confirms genuine cross-word domino residual beyond sampling sharpness</text>
-  <text x="28" y="490" class="note">Takeaway: Under identical 128/240 conditions, Medieval Ephemeris (d=1.76), Real ABC Music (2.30) &amp; SMILES (2.35) all beat every natural language (3.47–5.41).</text>
+  <text x="28" y="490" class="note">Takeaway: Among 100% real corpora (128/240), Real ABC Music (d=2.30) &amp; SMILES (2.35) beat all 9 natural languages (3.47-5.46); *Alfonsine Probe (1.76) is synthetic.</text>
 </svg>
