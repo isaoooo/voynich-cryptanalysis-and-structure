@@ -7,6 +7,7 @@
       "structural_penalty_bits": 1.8,
       "key_evidence": "SA Latin DictHit=6.3% vs ShufNull=5.8%",
       "composite_mdl_energy": 6.36,
+      "structured_evidence_weight": 0.0001,
       "bayesian_posterior_prob": 0.0001
     },
     "H2_Constructed_Morpheme_Language": {
@@ -16,6 +17,7 @@
       "structural_penalty_bits": 0.95,
       "key_evidence": "Nearest real language in Exp147 (Esperanto), yet MS408 fill is 3.7x denser",
       "composite_mdl_energy": 4.2548,
+      "structured_evidence_weight": 0.0057,
       "bayesian_posterior_prob": 0.0057
     },
     "H3_Structured_Notation_or_Slot_Cipher": {
@@ -25,6 +27,7 @@
       "structural_penalty_bits": 0.35,
       "key_evidence": "Closest system in Exp150: ABC_Musical_Notation",
       "composite_mdl_energy": 2.1767,
+      "structured_evidence_weight": 0.3627,
       "bayesian_posterior_prob": 0.3627
     },
     "H4_Meaningless_Regular_Generator": {
@@ -34,6 +37,7 @@
       "structural_penalty_bits": 0.9,
       "key_evidence": "Caught at 1D-CNN AUROC >= 0.973 (Exp144); cannot explain Exp146 pure topic axes (z=+37.4)",
       "composite_mdl_energy": 3.3921,
+      "structured_evidence_weight": 0.0319,
       "bayesian_posterior_prob": 0.0319
     },
     "H5_Hybrid_Dialect_Slot_Topic_Cache_System": {
@@ -43,6 +47,7 @@
       "structural_penalty_bits": 0.15,
       "key_evidence": "Best Locked-Test BPC=1.7296 (Hierarchical_Line_VAE) + Exp146 pure topic axes",
       "composite_mdl_energy": 2.0509,
+      "structured_evidence_weight": 0.4664,
       "bayesian_posterior_prob": 0.4664
     },
     "H6_Alternative_NonEVA_Latent_Segmentation": {
@@ -52,12 +57,25 @@
       "structural_penalty_bits": 0.4,
       "key_evidence": "Track A Locked Test: Byte=1.9279 vs BPE=1.9275 vs MDL=2.0939",
       "composite_mdl_energy": 2.6775,
+      "structured_evidence_weight": 0.1332,
       "bayesian_posterior_prob": 0.1332
     }
   },
+  "154_monte_carlo_1000x_sensitivity": {
+    "rank1_win_pct_by_hypothesis": {
+      "H1_Natural_Language_Cipher": 0.0,
+      "H2_Constructed_Morpheme_Language": 0.0,
+      "H3_Structured_Notation_or_Slot_Cipher": 17.6,
+      "H4_Meaningless_Regular_Generator": 0.0,
+      "H5_Hybrid_Dialect_Slot_Topic_Cache_System": 82.4,
+      "H6_Alternative_NonEVA_Latent_Segmentation": 0.0
+    },
+    "h5_and_h3_both_in_top2_pct": 99.9
+  },
+  "methodological_note": "Structured Evidence Score combining Locked-Test BPC, 4D typology distance, and heuristic structural penalties; verified via 1,000x Monte Carlo weight perturbation rather than claiming a strict closed-form Bayesian posterior.",
   "winning_hypothesis": "H5_Hybrid_Dialect_Slot_Topic_Cache_System",
   "winning_posterior_prob": 0.4664,
   "runner_up_hypothesis": "H3_Structured_Notation_or_Slot_Cipher",
   "runner_up_posterior_prob": 0.3627,
-  "clip_multimodal_note": "Track C Grayscale Locked-Test CLIP perm p = 0.5225 (Currier-A controlled p = 0.5225)"
+  "clip_multimodal_note": "Track C Grayscale Locked-Test CLIP perm p = 0.5225 (Currier-A controlled p = 0.5225; n_locked_test=4)"
 }

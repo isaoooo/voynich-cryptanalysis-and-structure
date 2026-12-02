@@ -96,13 +96,13 @@
   "150B_currier_a_pure_topic_axes": {
     "currierA_pure_axis_1": {
       "slot_r": 0.0177,
-      "even_energy_z": 48.61,
+      "even_energy_z": 50.0,
       "even_energy_perm_p": 0.001,
       "even_1to1_abs_r": 0.6546
     },
     "currierA_pure_axis_2": {
       "slot_r": -0.0196,
-      "even_energy_z": 19.69,
+      "even_energy_z": 19.89,
       "even_energy_perm_p": 0.001,
       "even_1to1_abs_r": 0.1484
     }

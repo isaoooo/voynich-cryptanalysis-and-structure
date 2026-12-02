@@ -1,0 +1,34 @@
+{
+  "gpu_device": "Tesla T4",
+  "159A_stratified_5fold_quire_clip": {
+    "all_136_rgb": {
+      "n_blind_folios": 136,
+      "mrr": 0.1909,
+      "null_mrr": 0.1415,
+      "r5": 0.2721,
+      "perm_p": 0.004
+    },
+    "all_136_grayscale": {
+      "n_blind_folios": 136,
+      "mrr": 0.2509,
+      "null_mrr": 0.1424,
+      "r5": 0.3162,
+      "perm_p": 0.001
+    },
+    "scribe1_only_grayscale": {
+      "n_blind_folios": 92,
+      "mrr": 0.2197,
+      "null_mrr": 0.1878,
+      "r5": 0.3261,
+      "perm_p": 0.0939
+    }
+  },
+  "159B_diagram_structural_topology_alignment": {
+    "n_diagram_plus_prose_folios": 40,
+    "diagram_node_count_vs_fixed30_prose_ttr_r": 0.0224,
+    "diagram_node_count_vs_fixed30_prose_ttr_p": 0.8906506509323958,
+    "diagram_node_count_vs_prose_wordlen_r": 0.0632,
+    "diagram_node_count_vs_prose_wordlen_p": 0.6986544501054548
+  },
+  "scribe1_gray_clip_perm_p": 0.0939
+}

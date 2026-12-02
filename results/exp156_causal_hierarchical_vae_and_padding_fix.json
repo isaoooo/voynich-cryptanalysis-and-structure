@@ -1,0 +1,12 @@
+{
+  "gpu_device": "Tesla T4",
+  "n_locked_test_real_chars": 67538,
+  "noncausal_hier_vae_padding_free_elbo_bpc": 1.9261,
+  "noncausal_hier_vae_padding_free_rec_bpc": 1.9258,
+  "causal_line_only_baseline_bpc": 1.9028,
+  "causal_hier_vae_best_cfg": "z=64_s=1",
+  "causal_hier_vae_locked_test_bpc": 1.9217,
+  "causal_hier_gain_over_line_only_bpc": -0.0189,
+  "causal_z_blind_currier_ab_auroc": 0.643,
+  "n_causal_configs_swept": 12
+}

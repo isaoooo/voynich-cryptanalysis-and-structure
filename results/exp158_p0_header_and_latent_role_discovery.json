@@ -1,0 +1,91 @@
+{
+  "gpu_device": "Tesla T4",
+  "158A_p0_conditioned_knn_lm": {
+    "p0_conditioned_knn_cnn_auroc": 0.9927,
+    "top_remaining_saliency_4grams": [
+      {
+        "ngram": "shy ",
+        "count": 32
+      },
+      {
+        "ngram": "sho ",
+        "count": 10
+      },
+      {
+        "ngram": "r ch",
+        "count": 7
+      },
+      {
+        "ngram": "khy ",
+        "count": 6
+      },
+      {
+        "ngram": "hy d",
+        "count": 6
+      },
+      {
+        "ngram": "y ch",
+        "count": 5
+      },
+      {
+        "ngram": "hy c",
+        "count": 5
+      },
+      {
+        "ngram": "y sh",
+        "count": 4
+      },
+      {
+        "ngram": "r sh",
+        "count": 4
+      },
+      {
+        "ngram": "ir c",
+        "count": 4
+      }
+    ]
+  },
+  "158B_p0_paragraph_header_functional_test": {
+    "n_blind_even_paragraphs": 404,
+    "p0_word_section_acc_pct": 16.34,
+    "interior_word_section_acc_pct": 13.86,
+    "section_header_vs_interior_fisher_p": 0.3765820062827249,
+    "p0_word_dialect_acc_pct": 68.07,
+    "interior_word_dialect_acc_pct": 72.03,
+    "dialect_header_vs_interior_fisher_p": 0.2492625042812743
+  },
+  "158C_unsupervised_latent_roles_A_to_B_sweep": {
+    "K=2": {
+      "currierA_to_blind_even_B_spearman_r": 0.494,
+      "p_value": 8.557289747967574e-08
+    },
+    "K=4": {
+      "currierA_to_blind_even_B_spearman_r": 0.5705,
+      "p_value": 2.110462929934883e-10
+    },
+    "K=6": {
+      "currierA_to_blind_even_B_spearman_r": 0.5775,
+      "p_value": 1.1185807679084576e-10
+    },
+    "K=8": {
+      "currierA_to_blind_even_B_spearman_r": 0.5752,
+      "p_value": 1.385015066969995e-10
+    },
+    "K=12": {
+      "currierA_to_blind_even_B_spearman_r": 0.5912,
+      "p_value": 3.152647425735162e-11
+    },
+    "K=16": {
+      "currierA_to_blind_even_B_spearman_r": 0.5841,
+      "p_value": 6.10251128866384e-11
+    },
+    "K=24": {
+      "currierA_to_blind_even_B_spearman_r": 0.5965,
+      "p_value": 1.8921867601182435e-11
+    },
+    "K=32": {
+      "currierA_to_blind_even_B_spearman_r": 0.5877,
+      "p_value": 4.364346425048661e-11
+    }
+  }
+}

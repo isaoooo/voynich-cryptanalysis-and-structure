@@ -1,5 +1,5 @@
 {
-  "version": "7.0.0",
+  "version": "7.1.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -177,7 +177,7 @@
     "exp98_surviving_M1000_bonferroni": 6,
     "exp99_human_card_label_vs_p0_auroc": 0.8994,
     "exp100_replicated_stem_count": 134,
-    "audit_positive_claims_surviving_bh_fdr_005": 156,
+    "audit_positive_claims_surviving_bh_fdr_005": 158,
     "exp101_blind_even_ary_eos_fisher_p": 0.008723038159013341,
     "exp102_axis2_domain_orth_oov_r": 0.1932,
     "exp103_rosette_9disc_mantel_r": -0.013,
@@ -233,6 +233,11 @@
     "exp152_ms408_sa_dict_hit_pct": 6.32,
     "exp153_gray_locked_perm_p": 0.5225,
     "exp154_winning_hypothesis": "H5_Hybrid_Dialect_Slot_Topic_Cache_System",
-    "exp155_total_phase7_gpu_runs": 202
+    "exp155_total_phase7_gpu_runs": 202,
+    "exp156_padfree_hier_vae_bpc": 1.9261,
+    "exp157_closest_real_system": "Real_Nottingham_ABC_Music",
+    "exp158_p0_header_section_p": 0.3765820062827249,
+    "exp159_scribe1_gray_clip_p": 0.0939,
+    "exp160_unseen_7th_hybrid_dict_pct": 21.13
   }
 }

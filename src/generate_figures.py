@@ -4643,6 +4643,90 @@ def build_fig37_exp151_155(r151: dict, r152: dict, r153: dict, r154: dict, r155:
     return "\n".join(lines) + "\n"
 
 
+def build_fig38_exp156_160(r156: dict, r157: dict, r158: dict, r159: dict, r160: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 38: Phase 8 — Padding-Free Causal HierVAE (exp156), 100% Real Notation Corpora (exp157), @P0 Header Test & Roles (exp158), 5-Fold Quire-CV CLIP (exp159) & Meta-Cryptanalyst (exp160)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 38 — Phase 8: Causal HierVAE Fix (exp156), Real Notation (exp157), @P0 Header (exp158) &amp; 5-Fold CLIP (exp159–160)</text>')
+    lines.append('  <text x="28" y="53" class="note">100% authentic Nottingham ABC Music (d=1.81) &amp; SMILES Chemistry (d=2.65) beat ALL 9 real natural languages; padding fix corrects HierVAE to 1.926 b/ch; @P0 header test is null.</text>')
+
+    # Panel A (Top-Left): exp156 Padding-Free Audit & Causal HierVAE
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Padding-Free Audit &amp; Strictly Causal HierVAE (exp156)</text>')
+    a_rows = [
+        ("Line-Only Causal GRU", r156["causal_line_only_baseline_bpc"], f"{r156['causal_line_only_baseline_bpc']:.4f} b/ch (best causal)", "#059669"),
+        ("Causal HierVAE z=64", r156["causal_hier_vae_locked_test_bpc"], f"{r156['causal_hier_vae_locked_test_bpc']:.4f} b/ch (z A/B AUC={r156['causal_z_blind_currier_ab_auroc']:.3f})", "#2563eb"),
+        ("NonCausal Pad-Free", r156["noncausal_hier_vae_padding_free_elbo_bpc"], f"{r156['noncausal_hier_vae_padding_free_elbo_bpc']:.4f} b/ch (fixes Exp151 1.73)", "#d97706"),
+    ]
+    ax0 = 166.0
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max((val / 2.2) * 110.0, 6.0), 114.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="218" class="val" style="font-size:7.6px;fill:#dc2626">• Honest fix: Exp151 1.730 was padding dilution; true real-char ELBO = 1.926</text>')
+    lines.append('  <text x="40" y="238" class="axis" style="font-size:7.6px;fill:#1e293b">• Past-line causal z still blindly encodes Currier A/B dialect (AUROC=0.643)</text>')
+
+    # Panel B (Bottom-Left): exp157 100% Authentic Real-World Notation vs 9 Real Languages
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. 100% Authentic Real Notation vs Real Languages (exp157)</text>')
+    r157_list = r157["ranked_all_real_corpora_4d"][:6]
+    for idx, it in enumerate(r157_list):
+        yc = 322 + idx * 24
+        d = it["dist_4d"]
+        bw = min(max((d / 6.0) * 115.0, 6.0), 118.0)
+        col = "#059669" if "Nottingham" in it["system"] or "SMILES" in it["system"] else ("#7c3aed" if "Esperanto" in it["system"] else "#94a3b8")
+        nm = it["system"].replace("_Real", "").replace("Real_", "")[:22]
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">d={d:.2f} (BPC={it["bpc"]:.2f} Fill={it["fill"]:.3f})</text>')
+
+    # Panel C (Top-Right): exp158 @P0 Header Test & Latent Roles K=2..32
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. @P0 Header Functional Test &amp; Latent Roles (exp158)</text>')
+    h158 = r158["158B_p0_paragraph_header_functional_test"]
+    ro = r158["158C_unsupervised_latent_roles_A_to_B_sweep"]
+    cx0 = 602.0
+    c_rows = [
+        ("@P0 Section Acc", h158["p0_word_section_acc_pct"] / 100.0, f"@P0={h158['p0_word_section_acc_pct']:.1f}% vs Int={h158['interior_word_section_acc_pct']:.1f}% (p={h158['section_header_vs_interior_fisher_p']:.2f} null)", "#dc2626"),
+        ("@P0 Dialect Acc", h158["p0_word_dialect_acc_pct"] / 100.0, f"@P0={h158['p0_word_dialect_acc_pct']:.1f}% vs Int={h158['interior_word_dialect_acc_pct']:.1f}% (p={h158['dialect_header_vs_interior_fisher_p']:.2f} null)", "#64748b"),
+        ("Latent Role K=8 A->B", ro["K=8"]["currierA_to_blind_even_B_spearman_r"], f"r={ro['K=8']['currierA_to_blind_even_B_spearman_r']:+.4f} (K=16: {ro['K=16']['currierA_to_blind_even_B_spearman_r']:+.4f})", "#059669"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 116 + idx * 26
+        bw = min(max(rv * 105.0, 6.0), 110.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="216" class="val" style="font-size:7.6px;fill:#2563eb">• @P0 kNN-LM wipes out pche/ypch saliency -&gt; shifts to domino (r ch, y ch)</text>')
+    lines.append('  <text x="482" y="236" class="axis" style="font-size:7.6px;fill:#1e293b">• @P0 words are structural openers, NOT topical section headers (p=0.38)</text>')
+
+    # Panel D (Bottom-Right): exp159 5-Fold Quire-CV CLIP (136 Folios) & exp160 Meta-Cryptanalyst
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. 5-Fold Quire-CV CLIP (exp159) &amp; Meta-Crypt (exp160)</text>')
+    g159 = r159["159A_stratified_5fold_quire_clip"]
+    d_rows = [
+        ("CLIP All136 Gray", g159["all_136_grayscale"]["mrr"], f"MRR={g159['all_136_grayscale']['mrr']:.3f} (p={g159['all_136_grayscale']['perm_p']:.4f}, layout)", "#2563eb"),
+        ("CLIP Scribe1 Gray", g159["scribe1_only_grayscale"]["mrr"], f"MRR={g159['scribe1_only_grayscale']['mrr']:.3f} (p={g159['scribe1_only_grayscale']['perm_p']:.3f} NULL)", "#dc2626"),
+        ("MetaCrypt 7th Hyb", r160["unseen_7th_hybrid_cipher"]["latin_dict_hit_pct"] / 100.0, f"Unseen7th={r160['unseen_7th_hybrid_cipher']['latin_dict_hit_pct']:.1f}% | MS408={r160['ms408_locked_test']['latin_dict_hit_pct']:.1f}% vs Shuf={r160['ms408_shuffled_null']['latin_dict_hit_pct']:.1f}%", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 324 + idx * 28
+        bw = min(max(rv * 110.0, 6.0), 112.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="426" class="val" style="font-size:7.6px;fill:#dc2626">• CLIP signal (p=0.001) disappears within Scribe-1 (p=0.094) = scribe/layout</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:7.6px;fill:#1e293b">• Diagram node count vs prose TTR/WordLen = null (p=0.89 / 0.70)</text>')
+
+    lines.append('  <text x="28" y="504" class="note">Takeaway: Authentic non-linguistic notation corpora (Real ABC Music &amp; SMILES) beat all 9 natural languages; padding fix, @P0 header null &amp; Scribe-1 CLIP null seal Phase 8.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -4787,6 +4871,11 @@ def generate_figures() -> list[Path]:
     r153 = json.loads((RESULTS_DIR / "exp153_phase7_trackC_clip_image_text_farm.json").read_text(encoding="utf-8"))
     r154 = json.loads((RESULTS_DIR / "exp154_phase7_bayesian_mdl_tournament.json").read_text(encoding="utf-8"))
     r155 = json.loads((RESULTS_DIR / "exp155_phase7_capstone_registry.json").read_text(encoding="utf-8"))
+    r156 = json.loads((RESULTS_DIR / "exp156_causal_hierarchical_vae_and_padding_fix.json").read_text(encoding="utf-8"))
+    r157 = json.loads((RESULTS_DIR / "exp157_authentic_real_notation_typology.json").read_text(encoding="utf-8"))
+    r158 = json.loads((RESULTS_DIR / "exp158_p0_header_and_latent_role_discovery.json").read_text(encoding="utf-8"))
+    r159 = json.loads((RESULTS_DIR / "exp159_stratified_clip_and_diagram_topology.json").read_text(encoding="utf-8"))
+    r160 = json.loads((RESULTS_DIR / "exp160_meta_cryptanalyst_7cipher_transfer.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -4826,6 +4915,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig35_exp144_148_hapax_reexam_loco_pure_topics_real_typology_and_pixel_cache.svg", build_fig35_exp144_148(r144, r145, r146, r147, r148)),
         (FIGURES_DIR / "fig36_exp149_150_logit_knn_saliency_shorthand_notation_and_currier_a_topics.svg", build_fig36_exp149_150(r149, r150)),
         (FIGURES_DIR / "fig37_exp151_155_phase7_202model_farm_and_bayesian_mdl_tournament.svg", build_fig37_exp151_155(r151, r152, r153, r154, r155)),
+        (FIGURES_DIR / "fig38_exp156_160_phase8_causal_vae_real_notation_p0_header_and_5fold_clip.svg", build_fig38_exp156_160(r156, r157, r158, r159, r160)),
     ]
     written = []
     for path, content in outputs:

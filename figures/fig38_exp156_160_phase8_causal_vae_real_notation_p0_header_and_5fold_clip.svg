@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 38: Phase 8 — Padding-Free Causal HierVAE (exp156), 100% Real Notation Corpora (exp157), @P0 Header Test &amp; Roles (exp158), 5-Fold Quire-CV CLIP (exp159) &amp; Meta-Cryptanalyst (exp160)">
+  <title>Figure 38: Phase 8 — Padding-Free Causal HierVAE (exp156), 100% Real Notation Corpora (exp157), @P0 Header Test &amp; Roles (exp158), 5-Fold Quire-CV CLIP (exp159) &amp; Meta-Cryptanalyst (exp160)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 38 — Phase 8: Causal HierVAE Fix (exp156), Real Notation (exp157), @P0 Header (exp158) &amp; 5-Fold CLIP (exp159–160)</text>
+  <text x="28" y="53" class="note">100% authentic Nottingham ABC Music (d=1.81) &amp; SMILES Chemistry (d=2.65) beat ALL 9 real natural languages; padding fix corrects HierVAE to 1.926 b/ch; @P0 header test is null.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Padding-Free Audit &amp; Strictly Causal HierVAE (exp156)</text>
+  <text x="158.0" y="120" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Line-Only Causal GRU</text>
+  <rect x="166.0" y="111" width="95.1" height="10" rx="2" fill="#059669"/>
+  <text x="266.1" y="120" class="val" style="font-size:7.3px">1.9028 b/ch (best causal)</text>
+  <text x="158.0" y="148" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Causal HierVAE z=64</text>
+  <rect x="166.0" y="139" width="96.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="267.1" y="148" class="val" style="font-size:7.3px">1.9217 b/ch (z A/B AUC=0.643)</text>
+  <text x="158.0" y="176" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">NonCausal Pad-Free</text>
+  <rect x="166.0" y="167" width="96.3" height="10" rx="2" fill="#d97706"/>
+  <text x="267.3" y="176" class="val" style="font-size:7.3px">1.9261 b/ch (fixes Exp151 1.73)</text>
+  <text x="40" y="218" class="val" style="font-size:7.6px;fill:#dc2626">• Honest fix: Exp151 1.730 was padding dilution; true real-char ELBO = 1.926</text>
+  <text x="40" y="238" class="axis" style="font-size:7.6px;fill:#1e293b">• Past-line causal z still blindly encodes Currier A/B dialect (AUROC=0.643)</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. 100% Authentic Real Notation vs Real Languages (exp157)</text>
+  <text x="158.0" y="326" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Nottingham_ABC_Music</text>
+  <rect x="166.0" y="317" width="34.6" height="9" rx="2" fill="#059669"/>
+  <text x="205.6" y="326" class="val" style="font-size:7.1px">d=1.80 (BPC=2.01 Fill=0.221)</text>
+  <text x="158.0" y="350" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">SMILES_Chemical_Notati</text>
+  <rect x="166.0" y="341" width="50.7" height="9" rx="2" fill="#059669"/>
+  <text x="221.7" y="350" class="val" style="font-size:7.1px">d=2.65 (BPC=1.97 Fill=0.098)</text>
+  <text x="158.0" y="374" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Esperanto_Constructed</text>
+  <rect x="166.0" y="365" width="72.2" height="9" rx="2" fill="#7c3aed"/>
+  <text x="243.2" y="374" class="val" style="font-size:7.1px">d=3.77 (BPC=2.70 Fill=0.078)</text>
+  <text x="158.0" y="398" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Macer_Latin_Inflected</text>
+  <rect x="166.0" y="389" width="76.6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="247.6" y="398" class="val" style="font-size:7.1px">d=4.00 (BPC=2.63 Fill=0.088)</text>
+  <text x="158.0" y="422" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Apicius_Latin_Recipes</text>
+  <rect x="166.0" y="413" width="85.9" height="9" rx="2" fill="#94a3b8"/>
+  <text x="256.9" y="422" class="val" style="font-size:7.1px">d=4.48 (BPC=2.33 Fill=0.063)</text>
+  <text x="158.0" y="446" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Finnish_Agglutinative</text>
+  <rect x="166.0" y="437" width="90.4" height="9" rx="2" fill="#94a3b8"/>
+  <text x="261.4" y="446" class="val" style="font-size:7.1px">d=4.72 (BPC=3.22 Fill=0.061)</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. @P0 Header Functional Test &amp; Latent Roles (exp158)</text>
+  <text x="594.0" y="120" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">@P0 Section Acc</text>
+  <rect x="602.0" y="111" width="17.2" height="9" rx="2" fill="#dc2626"/>
+  <text x="624.2" y="120" class="val" style="font-size:7.1px">@P0=16.3% vs Int=13.9% (p=0.38 null)</text>
+  <text x="594.0" y="146" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">@P0 Dialect Acc</text>
+  <rect x="602.0" y="137" width="71.5" height="9" rx="2" fill="#64748b"/>
+  <text x="678.5" y="146" class="val" style="font-size:7.1px">@P0=68.1% vs Int=72.0% (p=0.25 null)</text>
+  <text x="594.0" y="172" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Latent Role K=8 A-&gt;B</text>
+  <rect x="602.0" y="163" width="60.4" height="9" rx="2" fill="#059669"/>
+  <text x="667.4" y="172" class="val" style="font-size:7.1px">r=+0.5752 (K=16: +0.5841)</text>
+  <text x="482" y="216" class="val" style="font-size:7.6px;fill:#2563eb">• @P0 kNN-LM wipes out pche/ypch saliency -&gt; shifts to domino (r ch, y ch)</text>
+  <text x="482" y="236" class="axis" style="font-size:7.6px;fill:#1e293b">• @P0 words are structural openers, NOT topical section headers (p=0.38)</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. 5-Fold Quire-CV CLIP (exp159) &amp; Meta-Crypt (exp160)</text>
+  <text x="594.0" y="328" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">CLIP All136 Gray</text>
+  <rect x="602.0" y="319" width="27.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="634.6" y="328" class="val" style="font-size:7.1px">MRR=0.251 (p=0.0010, layout)</text>
+  <text x="594.0" y="356" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">CLIP Scribe1 Gray</text>
+  <rect x="602.0" y="347" width="24.2" height="9" rx="2" fill="#dc2626"/>
+  <text x="631.2" y="356" class="val" style="font-size:7.1px">MRR=0.220 (p=0.094 NULL)</text>
+  <text x="594.0" y="384" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">MetaCrypt 7th Hyb</text>
+  <rect x="602.0" y="375" width="23.2" height="9" rx="2" fill="#7c3aed"/>
+  <text x="630.2" y="384" class="val" style="font-size:7.1px">Unseen7th=21.1% | MS408=37.2% vs Shuf=37.8%</text>
+  <text x="482" y="426" class="val" style="font-size:7.6px;fill:#dc2626">• CLIP signal (p=0.001) disappears within Scribe-1 (p=0.094) = scribe/layout</text>
+  <text x="482" y="446" class="axis" style="font-size:7.6px;fill:#1e293b">• Diagram node count vs prose TTR/WordLen = null (p=0.89 / 0.70)</text>
+  <text x="28" y="504" class="note">Takeaway: Authentic non-linguistic notation corpora (Real ABC Music &amp; SMILES) beat all 9 natural languages; padding fix, @P0 header null &amp; Scribe-1 CLIP null seal Phase 8.</text>
+</svg>

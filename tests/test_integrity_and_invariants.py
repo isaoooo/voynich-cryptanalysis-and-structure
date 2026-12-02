@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 156):
+        for i in range(1, 161):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -255,6 +255,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig35_exp144_148_hapax_reexam_loco_pure_topics_real_typology_and_pixel_cache.svg",
             "figures/fig36_exp149_150_logit_knn_saliency_shorthand_notation_and_currier_a_topics.svg",
             "figures/fig37_exp151_155_phase7_202model_farm_and_bayesian_mdl_tournament.svg",
+            "figures/fig38_exp156_160_phase8_causal_vae_real_notation_p0_header_and_5fold_clip.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -298,6 +299,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig35_exp144_148_hapax_reexam_loco_pure_topics_real_typology_and_pixel_cache.svg",
                         "figures/fig36_exp149_150_logit_knn_saliency_shorthand_notation_and_currier_a_topics.svg",
                         "figures/fig37_exp151_155_phase7_202model_farm_and_bayesian_mdl_tournament.svg",
+                        "figures/fig38_exp156_160_phase8_causal_vae_real_notation_p0_header_and_5fold_clip.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -943,6 +945,15 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
 
         r155 = json.loads((ROOT / "results/exp155_phase7_capstone_registry.json").read_text(encoding="utf-8"))
         self.assertGreaterEqual(r155["total_phase7_gpu_runs"], 200)
+
+        r156 = json.loads((ROOT / "results/exp156_causal_hierarchical_vae_and_padding_fix.json").read_text(encoding="utf-8"))
+        self.assertGreater(r156["noncausal_hier_vae_padding_free_elbo_bpc"], 1.85)
+
+        r157 = json.loads((ROOT / "results/exp157_authentic_real_notation_typology.json").read_text(encoding="utf-8"))
+        self.assertEqual(r157["closest_real_system_overall"], "Real_Nottingham_ABC_Music")
+
+        r159 = json.loads((ROOT / "results/exp159_stratified_clip_and_diagram_topology.json").read_text(encoding="utf-8"))
+        self.assertGreater(r159["scribe1_gray_clip_perm_p"], 0.05)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

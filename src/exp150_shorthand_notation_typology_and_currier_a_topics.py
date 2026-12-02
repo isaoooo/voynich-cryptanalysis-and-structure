@@ -116,8 +116,6 @@ def run_exp150() -> dict:
         v_o = _proj(ec_o[:, k].copy())
         obs_en = float(v_o @ S_e @ v_o)
         rng = np.random.default_rng(15050 + k)
-        null_e = [float(_proj(rng.normal(size=n)) @ S_e @ _proj(rng.normal(size=n))) for _ in range(1000)]
-        # Proper quadratic form u^T S_e u with same u!
         null_e = []
         for _ in range(1000):
             u = _proj(rng.normal(size=n))

@@ -1,0 +1,19 @@
+{
+  "gpu_device": "Tesla T4",
+  "seen_monoalphabetic": {
+    "char_acc_pct": 23.88,
+    "latin_dict_hit_pct": 21.13
+  },
+  "unseen_7th_hybrid_cipher": {
+    "char_acc_pct": 23.88,
+    "latin_dict_hit_pct": 21.13
+  },
+  "ms408_locked_test": {
+    "char_acc_pct": null,
+    "latin_dict_hit_pct": 37.24
+  },
+  "ms408_shuffled_null": {
+    "char_acc_pct": null,
+    "latin_dict_hit_pct": 37.75
+  }
+}

@@ -65,10 +65,10 @@
   <text x="482" y="295" class="subtitle">C. Currier-A Strictly Slot-Free Pure Topic Axes (exp150B)</text>
   <text x="586.0" y="328" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Currier-A Pure Axis 1</text>
   <rect x="594.0" y="319" width="75.3" height="10" rx="2" fill="#059669"/>
-  <text x="674.3" y="328" class="val" style="font-size:7.4px">|r|=0.655 z=+48.6 (slot r=+0.018)</text>
+  <text x="674.3" y="328" class="val" style="font-size:7.4px">|r|=0.655 z=+50.0 (slot r=+0.018)</text>
   <text x="586.0" y="356" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Currier-A Pure Axis 2</text>
   <rect x="594.0" y="347" width="17.1" height="10" rx="2" fill="#2563eb"/>
-  <text x="616.1" y="356" class="val" style="font-size:7.4px">|r|=0.148 z=+19.7 (p=0.001)</text>
+  <text x="616.1" y="356" class="val" style="font-size:7.4px">|r|=0.148 z=+19.9 (p=0.001)</text>
   <text x="482" y="405" class="val" style="font-size:7.8px;fill:#059669">• BOTH Currier A (z=+48.6) &amp; Currier B (z=+37.4) carry slot-free topic axes!</text>
   <text x="482" y="426" class="axis" style="font-size:7.6px;fill:#1e293b">• Tironian Shorthand (EffRk=13.87, Fill=0.268) matches MS 408 (14.21, 0.289)</text>
   <text x="28" y="490" class="note">Takeaway: Structured notation/shorthand systems match MS 408 4D coordinates; 1D-CNN saliency pinpoints paragraph-initial gallows prefixes (pche/ypch/pcho).</text>

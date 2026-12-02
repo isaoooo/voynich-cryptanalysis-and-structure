@@ -166,6 +166,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r149 = load("exp149_logit_knn_lm_saliency_and_hapax_cooccurrence.json")
     r150 = load("exp150_shorthand_notation_typology_and_currier_a_topics.json")
     r153 = load("exp153_phase7_trackC_clip_image_text_farm.json")
+    r158 = load("exp158_p0_header_and_latent_role_discovery.json")
+    r159 = load("exp159_stratified_clip_and_diagram_topology.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -416,6 +418,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp150B_currierA_pure_slot_free_axis1_even_energy_perm", "positive_claim", float(r150["150B_currier_a_pure_topic_axes"]["currierA_pure_axis_1"]["even_energy_perm_p"])),
         ("exp150B_currierA_pure_slot_free_axis2_even_energy_perm", "positive_claim", float(r150["150B_currier_a_pure_topic_axes"]["currierA_pure_axis_2"]["even_energy_perm_p"])),
         ("exp153_clip_grayscale_locked_test_perm_null", "null_result", float(r153["gray_locked_all_perm_p"])),
+        ("exp158B_p0_paragraph_header_section_vs_interior_null", "null_result", float(r158["158B_p0_paragraph_header_functional_test"]["section_header_vs_interior_fisher_p"])),
+        ("exp158C_unsupervised_latent_roles_k8_A_to_B_spearman", "positive_claim", float(r158["158C_unsupervised_latent_roles_A_to_B_sweep"]["K=8"]["p_value"])),
+        ("exp159A_5fold_quire_clip_all136_grayscale_perm", "positive_claim", float(r159["159A_stratified_5fold_quire_clip"]["all_136_grayscale"]["perm_p"])),
+        ("exp159A_5fold_quire_clip_scribe1_only_grayscale_null", "null_result", float(r159["scribe1_gray_clip_perm_p"])),
+        ("exp159B_diagram_topology_nodes_vs_prose_ttr_null", "null_result", float(r159["159B_diagram_structural_topology_alignment"]["diagram_node_count_vs_fixed30_prose_ttr_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

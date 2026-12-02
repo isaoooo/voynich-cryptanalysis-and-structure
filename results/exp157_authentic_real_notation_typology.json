@@ -1,0 +1,113 @@
+{
+  "gpu_device": "Tesla T4",
+  "authentic_real_notation_corpora": {
+    "Real_Nottingham_ABC_Music": {
+      "sha256_16": "63bf6e94fcdf6f1d",
+      "n_chars": 50000,
+      "bpc": 2.0059,
+      "effective_rank": 20.602,
+      "grammar": {
+        "paradigm_fill_ratio": 0.2213,
+        "mi_stem_suffix_bits": 4.0662,
+        "word_line_pos_r": 0.6926,
+        "line_pos_freedom": 0.3074
+      }
+    },
+    "Real_SMILES_Chemical_Notation": {
+      "sha256_16": "9b69e8e7d54c73fc",
+      "n_chars": 21821,
+      "bpc": 1.9674,
+      "effective_rank": 11.598,
+      "grammar": {
+        "paradigm_fill_ratio": 0.0975,
+        "mi_stem_suffix_bits": 3.6203,
+        "word_line_pos_r": -0.0236,
+        "line_pos_freedom": 1.0
+      }
+    }
+  },
+  "ranked_all_real_corpora_4d": [
+    {
+      "system": "Real_Nottingham_ABC_Music",
+      "dist_4d": 1.8048,
+      "bpc": 2.0059,
+      "eff_rank": 20.602,
+      "fill": 0.2213,
+      "mi": 4.0662
+    },
+    {
+      "system": "Real_SMILES_Chemical_Notation",
+      "dist_4d": 2.6473,
+      "bpc": 1.9674,
+      "eff_rank": 11.598,
+      "fill": 0.0975,
+      "mi": 3.6203
+    },
+    {
+      "system": "Esperanto_Constructed_Real",
+      "dist_4d": 3.7676,
+      "bpc": 2.696,
+      "eff_rank": 21.759,
+      "fill": 0.0781,
+      "mi": 4.9023
+    },
+    {
+      "system": "Macer_Latin_Inflected_Real",
+      "dist_4d": 3.9955,
+      "bpc": 2.6322,
+      "eff_rank": 27.594,
+      "fill": 0.0881,
+      "mi": 4.8986
+    },
+    {
+      "system": "Apicius_Latin_Recipes_Real",
+      "dist_4d": 4.4817,
+      "bpc": 2.3284,
+      "eff_rank": 33.401,
+      "fill": 0.0631,
+      "mi": 4.616
+    },
+    {
+      "system": "Finnish_Agglutinative_Real",
+      "dist_4d": 4.7179,
+      "bpc": 3.2228,
+      "eff_rank": 26.293,
+      "fill": 0.0612,
+      "mi": 5.1634
+    },
+    {
+      "system": "Hebrew_Abjad_Real",
+      "dist_4d": 4.9719,
+      "bpc": 3.2735,
+      "eff_rank": 27.574,
+      "fill": 0.0688,
+      "mi": 5.6103
+    },
+    {
+      "system": "Turkish_Agglutinative_Real",
+      "dist_4d": 5.4072,
+      "bpc": 3.0191,
+      "eff_rank": 29.346,
+      "fill": 0.0362,
+      "mi": 6.2567
+    },
+    {
+      "system": "Arabic_Abjad_Real",
+      "dist_4d": 5.6193,
+      "bpc": 3.1689,
+      "eff_rank": 28.412,
+      "fill": 0.0369,
+      "mi": 6.5763
+    },
+    {
+      "system": "Hungarian_Agglutinative_Real",
+      "dist_4d": 5.7314,
+      "bpc": 3.1544,
+      "eff_rank": 31.457,
+      "fill": 0.0394,
+      "mi": 6.4749
+    }
+  ],
+  "closest_real_system_overall": "Real_Nottingham_ABC_Music",
+  "closest_real_system_dist_4d": 1.8048
+}

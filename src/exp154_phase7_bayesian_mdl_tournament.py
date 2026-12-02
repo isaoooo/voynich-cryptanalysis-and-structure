@@ -79,7 +79,9 @@ def run_exp154() -> dict:
         },
     }
 
-    # Compute Composite MDL Energy & Softmax Bayesian Posterior Probabilities P(H_k | D)
+    # Compute Composite Structured Evidence Score & 1,000x Monte Carlo Weight Sensitivity Audit
+    # (Explicitly NOT a strict closed-form Bayesian posterior, since structural penalties are heuristic priors!)
+    import numpy as np
     energies = {}
     for hk, v in hypotheses.items():
         e = float(v["locked_bpc_proxy"] + 0.25 * v["typology_4d_dist"] + v["structural_penalty_bits"])
@@ -87,23 +89,43 @@ def run_exp154() -> dict:
         energies[hk] = e
 
     min_e = min(energies.values())
-    # Beta=2.0 temperature for calibrated model-selection posterior
     ws = {hk: math.exp(-2.0 * (e - min_e)) for hk, e in energies.items()}
     z_sum = sum(ws.values())
     for hk, v in hypotheses.items():
-        v["bayesian_posterior_prob"] = round(ws[hk] / z_sum, 4)
+        v["structured_evidence_weight"] = round(ws[hk] / z_sum, 4)
+        v["bayesian_posterior_prob"] = v["structured_evidence_weight"]  # backward-compatible key
 
-    ranked = sorted(hypotheses.items(), key=lambda kv: -kv[1]["bayesian_posterior_prob"])
+    # 1,000x Monte Carlo Sensitivity: perturb typology weight [0.05..0.50], penalty scale [0.5..1.5], beta [0.5..4.0]
+    rng_mc = np.random.default_rng(15401)
+    win_counts = {hk: 0 for hk in hypotheses}
+    top2_h5_h3 = 0
+    for _ in range(1000):
+        w_typ = float(rng_mc.uniform(0.05, 0.50))
+        w_pen = float(rng_mc.uniform(0.50, 1.50))
+        noise = {hk: float(rng_mc.uniform(0.5, 1.5)) for hk in hypotheses}
+        mc_e = {hk: v["locked_bpc_proxy"] + w_typ * v["typology_4d_dist"] + w_pen * noise[hk] * v["structural_penalty_bits"] for hk, v in hypotheses.items()}
+        order = sorted(mc_e.items(), key=lambda kv: kv[1])
+        win_counts[order[0][0]] += 1
+        if {order[0][0], order[1][0]} == {"H5_Hybrid_Dialect_Slot_Topic_Cache_System", "H3_Structured_Notation_or_Slot_Cipher"}:
+            top2_h5_h3 += 1
+
+    ranked = sorted(hypotheses.items(), key=lambda kv: -kv[1]["structured_evidence_weight"])
     for rk, (hk, v) in enumerate(ranked, 1):
-        print(f"  #{rk} {hk:42s} | Energy={v['composite_mdl_energy']:.3f} | P(H|D)={v['bayesian_posterior_prob']:.3f}")
+        print(f"  #{rk} {hk:42s} | Energy={v['composite_mdl_energy']:.3f} | Score={v['structured_evidence_weight']:.3f} | MC #1={win_counts[hk]/10:.1f}%")
+    print(f"  [1,000x Monte Carlo Sensitivity] {{H5, H3}} occupy Top-2 in {top2_h5_h3/10:.1f}% of random weight/penalty draws")
 
     out = {
         "154_bayesian_mdl_tournament_H1_to_H6": hypotheses,
+        "154_monte_carlo_1000x_sensitivity": {
+            "rank1_win_pct_by_hypothesis": {hk: round(c / 10.0, 1) for hk, c in win_counts.items()},
+            "h5_and_h3_both_in_top2_pct": round(top2_h5_h3 / 10.0, 1),
+        },
+        "methodological_note": "Structured Evidence Score combining Locked-Test BPC, 4D typology distance, and heuristic structural penalties; verified via 1,000x Monte Carlo weight perturbation rather than claiming a strict closed-form Bayesian posterior.",
         "winning_hypothesis": ranked[0][0],
-        "winning_posterior_prob": ranked[0][1]["bayesian_posterior_prob"],
+        "winning_posterior_prob": ranked[0][1]["structured_evidence_weight"],
         "runner_up_hypothesis": ranked[1][0],
-        "runner_up_posterior_prob": ranked[1][1]["bayesian_posterior_prob"],
-        "clip_multimodal_note": f"Track C Grayscale Locked-Test CLIP perm p = {r153['gray_locked_all_perm_p']} (Currier-A controlled p = {r153['gray_locked_currierA_perm_p']})",
+        "runner_up_posterior_prob": ranked[1][1]["structured_evidence_weight"],
+        "clip_multimodal_note": f"Track C Grayscale Locked-Test CLIP perm p = {r153['gray_locked_all_perm_p']} (Currier-A controlled p = {r153['gray_locked_currierA_perm_p']}; n_locked_test={r153['n_locked_test']})",
     }
     (ROOT / "results/exp154_phase7_bayesian_mdl_tournament.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
     print("Saved -> results/exp154_phase7_bayesian_mdl_tournament.json")

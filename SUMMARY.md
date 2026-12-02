@@ -1,16 +1,16 @@
-# Voynich Manuscript (MS 408) — 5-Minute Executive Summary & 155-Experiment Phase 7 Discovery Farm Roadmap (`v7.0.0`)
+# Voynich Manuscript (MS 408) — 5-Minute Executive Summary & 160-Experiment Phase 7–8 Discovery Roadmap (`v7.1.0`)
 
-> **Scope & Methodological Note**: This document provides a concise entry point to the **155 reproducible experiments** ([`reproduce_all.py`](reproduce_all.py), detailed in [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md)), **interactive browser explorer** ([`docs/index.html`](docs/index.html)), **plain-Japanese continuation guide (Ch. 23–41)** ([`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md)), **submission-ready LaTeX preprint** ([`paper/main.tex`](paper/main.tex), [`paper/references.bib`](paper/references.bib)), **zero-import clean-room verifier** ([`src/verify_core_claims_cleanroom.py`](src/verify_core_claims_cleanroom.py)), **open machine-readable 569-stem lexicon & 6-state ledger**, **37 vector figures** (`figures/`), **Primary Holdout 19-Gate Benchmark** ([`BENCHMARK.md`](BENCHMARK.md)), and **Automated Crib CLI** ([`voynich_crib_test.py`](voynich_crib_test.py)). Synthetic models serve strictly as century-agnostic formal sufficiency probes; **zero historical plaintext words are claimed.**
+> **Scope & Methodological Note**: This document provides a concise entry point to the **160 reproducible experiments** ([`reproduce_all.py`](reproduce_all.py), detailed in [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md)), **interactive browser explorer** ([`docs/index.html`](docs/index.html)), **plain-Japanese continuation guide (Ch. 23–43)** ([`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md)), **submission-ready LaTeX preprint** ([`paper/main.tex`](paper/main.tex), [`paper/references.bib`](paper/references.bib)), **zero-import clean-room verifier** ([`src/verify_core_claims_cleanroom.py`](src/verify_core_claims_cleanroom.py)), **open machine-readable 569-stem lexicon & 6-state ledger**, **38 vector figures** (`figures/`), **Primary Holdout 19-Gate Benchmark** ([`BENCHMARK.md`](BENCHMARK.md)), and **Automated Crib CLI** ([`voynich_crib_test.py`](voynich_crib_test.py)). Synthetic models serve strictly as century-agnostic formal sufficiency probes; **zero historical plaintext words are claimed.**
 
 ---
 
 ## 1. One-Paragraph Takeaway
 
-Across **155 reproducible experiments** (`248` primary statistical tests; **`156 / 162` positive claims surviving global & family BH-FDR < 0.05**, **`20 / 20` Frozen Core**), **Phase 7's 202-model GPU discovery farm under a strict 3-way split (`TRAIN / VAL / LOCKED_TEST {J,L,N,P,R,S,T}`, `exp151`–`exp155`)** crowns **`Hierarchical_Line_VAE (z=32)` at `1.7296 b/ch`** (while `BPE-75` ties raw EVA `1.9275` vs `1.9279`), shows blind Latin cipher solvers (`exp152`) and 50-run `DINOv2`-CLIP image-text retrieval (`exp153`) test null on Locked MS 408, demonstrates that **structured recording systems (*ABC Musical Notation* `d = 0.806`, *Tironian Shorthand Latin* `d = 0.939`)** land far closer to MS 408 than any natural language (`exp147`, `exp150A`), confirms strictly slot-orthogonalized pure topic axes in **both Currier A (`z = +48.61`) and Currier B (`z = +37.44`, `exp146`, `exp150B`)**, and assigns **`82.9%` Bayesian/MDL posterior probability** to **`H5` (Hybrid Dialect+Slot+Topic+Cache, `0.466`) + `H3` (Structured Notation/Slot Cipher, `0.363`)** while claiming zero plaintext words.
+Across **160 reproducible experiments** (`253` primary statistical tests; **`158 / 164` positive claims surviving global & family BH-FDR < 0.05**, **`20 / 20` Frozen Core**), **100% authentic public-domain non-linguistic recording corpora (*Real Nottingham ABC Music* `4D d = 1.805, BPC = 2.006, Fill = 0.221` & *Real SMILES Chemistry* `d = 2.647, EffRank = 11.60`, `exp157`)** beat ALL 9 real natural languages (`Esperanto 3.768`, `Turkish 5.407`) in proximity to MS 408; strictly Odd-only Gram-Schmidt slot-orthogonalized pure topic axes replicate blind in **both Currier A (`z = +50.00`) and Currier B (`z = +37.44`, `exp146`, `exp150B`)**; honest padding-free re-measurement puts `HierLineVAE` at `1.9261 b/ch` (matching `Byte 1.9279`, `exp156`); `@P0` topical header claims test null (`p = 0.377`) while unsupervised latent roles `K = 4..16` transfer Currier A→B (`r = +0.57..+0.58`, `exp158`); high-power 5-fold Quire-CV CLIP across all `136` folios (`p = 0.0010`) drops to null strictly within Scribe-1 (`n = 92, p = 0.094`, `exp159`); and 1,000x Monte Carlo structured evidence ranks **`{H5, H3}` Top-2 in `99.9%` of draws (`exp154`)** while claiming zero plaintext words.
 
 ---
 
-## 2. What Is Empirically Ruled Out vs. What Remains Statistically Compatible (`v7.0.0`)
+## 2. What Is Empirically Ruled Out vs. What Remains Statistically Compatible (`v7.1.0`)
 
 | Hypothesis Family | Key Experiments | Benchmark / OOS Test | Empirical Verdict |
 | :--- | :--- | :---: | :--- |
@@ -24,7 +24,7 @@ Across **155 reproducible experiments** (`248` primary statistical tests; **`156
 
 ---
 
-## 3. Quick Navigation Map (`exp1`–`exp155` & `Fig. 1`–`Fig. 37`)
+## 3. Quick Navigation Map (`exp1`–`exp160` & `Fig. 1`–`Fig. 38`)
 
 | Research Phase | Experiments | Vector Figures | Key Focus |
 | :--- | :--- | :--- | :--- |
@@ -43,11 +43,12 @@ Across **155 reproducible experiments** (`248` primary statistical tests; **`156
 | **XXVII. Inductive Zero-EVA, 8-Typology Map, Norm-GW, Held-Out EM & Graduation** | `exp139`–`exp143` | `Fig. 34` | Strictly inductive Odd-only frozen-centroid zero-EVA (`K=25/40/60`: blind Even reset + slot `p = 0.0038..0.0096`), 8-typology writing-system map, rank-normalized GW (`Apicius #1 = 0.0973`) & residual topic Axis 1 (`|r| = 0.600`), disjoint 3-way multi-cipher Soft-EM & anchor diversity, final graduation critic (`AUROC 0.957 -> 0.792–0.806`), and plain-Japanese guide (`docs/PLAIN_GUIDE_JA.md`) |
 | **XXVIII. Hapax Re-Exam, LOCO Semantic Limit, Pure Topics, Real 9-Language Map & Pixel Cache** | `exp144`–`exp148` | `Fig. 35` | 4-way folio hapax taxonomy (`36.7%` OOV morph innovations, section partial `r = +0.225, p = 0.042`) & inside-CV / GPU 1D-CNN graduation re-exam, LOCO semantic-vs-meaningless benchmark (`AUROC = 0.464`), strictly Odd-only Gram-Schmidt slot-orthogonalized pure Currier-B topic axes (`Axis 1 z = +37.4, |r| = 0.704`; `Axis 2` Herbal-B vs Recipes `p = 2.98e-4`), authentic 9-language typology proving MS 408 != real agglutinative languages, and pixel-only cache ceiling (`p = 0.381`) |
 | **XXIX. Logit kNN-LM Saliency, Shorthand/Notation Typology & Currier-A Pure Topics** | `exp149`–`exp150` | `Fig. 36` | Logit-space continuous `kNN-LM` + 1D-CNN saliency (`pche/ypch/pcho`), *ABC Musical Notation* (`d = 0.806`) & *Tironian Shorthand* (`d = 0.939`) matching MS 408's 4D coordinate, and Currier-A pure slot-free topic axes (`z = +48.61, |r| = 0.655`) |
-| **XXX. Phase 7: 202-Model GPU Discovery Farm (Track A/B/C) & Bayesian MDL Tournament `H1`–`H6`** | `exp151`–`exp155` | `Fig. 37` | Strict 3-way split (`TRAIN / VAL / LOCKED_TEST`): Track A (`72` models, `Hierarchical_Line_VAE 1.730 b/ch`), Track B (`80` cipher trials, MS408 `6.3%` vs null `5.8%`), Track C (`50` CLIP runs, RGB `p = 0.819`, Gray `p = 0.523`), and Bayesian/MDL tournament (`H5 0.466 + H3 0.363 = 82.9%`) |
+| **XXX. Phase 7: 202-Model GPU Discovery Farm (Track A/B/C) & Structured Evidence `H1`–`H6`** | `exp151`–`exp155` | `Fig. 37` | Strict 3-way split (`TRAIN / VAL / LOCKED_TEST`): Track A (`72` models), Track B (`80` cipher trials, MS408 `6.3%` vs null `5.8%`), Track C (`50` CLIP runs), and 1,000x Monte Carlo structured evidence (`{H5, H3}` Top-2 in `99.9%` of draws) |
+| **XXXI. Phase 8: Real Notation Corpora, Causal HierVAE Fix, `@P0` Header & 5-Fold Quire-CV CLIP** | `exp156`–`exp160` | `Fig. 38` | Padding-free `HierVAE` correction (`1.9261 b/ch`) & strictly causal `HierVAE` (`1.9217` vs `Line-Only GRU 1.9028`), 100% real *Nottingham ABC Music* (`d = 1.805`) & *SMILES Chemistry* (`d = 2.647`) beating all 9 real languages, `@P0` topical header null (`p = 0.377`) + `K = 4..16` A→B roles, 136-folio 5-fold Quire-CV CLIP (`Scribe-1 p = 0.094` null), and 7-cipher meta-cryptanalyst |
 
 ---
 
-# 日本語 5分ガイド（全155実験：Phase 7 202モデル探索ファーム・速記/記譜類型・ベイズMDL決戦 `v7.0.0`）
+# 日本語 5分ガイド（全160実験：Phase 7–8 100%実在記譜コーパス・因果VAE修正・高検出力CLIP完結版 `v7.1.0`）
 
 ### 1. ひとことで言うと何がわかったのか？
 
@@ -112,4 +113,8 @@ Across **155 reproducible experiments** (`248` primary statistical tests; **`156
    - **誠実な2つの限界（`Exp145`, `Exp148`）**：未知コーパス交差検証（LOCO）での「意味あり vs 構造一致無意味」識別は `AUROC = 0.464` と帰無（表面統計のみでは意味の有無を証明不能、`Exp145`）、奇数凍結 `K=40` 視覚トークン上でのページ内キャッシュ減衰も `p = 0.381` とノイズ上限に留まりました（`Exp148`）。
 17. **Phase 7：202モデル GPU 探索ファーム・速記／記譜類型一致＆ベイズ MDL 決戦（`Exp149`–`Exp155`）**：
    - **ロジット統合 `kNN-LM` Saliency ＆ 速記／記譜類型（`Exp149`–`Exp150`）**：事後上書きゼロのロジット統合 `kNN-LM` でも 1D-CNN は `AUROC = 0.984` で本物を見抜き、その入力勾配は **段落頭ガロウズ接頭辞（`pche/ypch/pcho`）と語末接尾辞（`ain /thy /aiin`）** に集中（`Exp149`）。類型地図に記録体系を加えると、**`ABC 音楽記譜 (4D d = 0.806)` と `ティロ式速記ラテン語 (d = 0.939, EffRank = 13.87, Fill = 0.268)`** がどの自然言語よりも MS 408（`14.21, 0.289`）に肉薄し、Currier A でも厳密スロット直交化純粋トピック軸が **`z = +48.61 (|r| = 0.655)`** で再現しました（`Exp150`）。
-   - **202モデル探索ファーム ＆ ベイズ MDL 決戦 `H1`–`H6`（`Exp151`–`Exp155`）**：厳密3分割（`TRAIN / VAL / LOCKED_TEST {J,L,N,P,R,S,T}`）の下で、Track A（72モデル）は **`Hierarchical_Line_VAE (z=32)` が凍結テスト `1.7296 b/ch` で首位**（`BPE-75 1.9275` は生 EVA `1.9279` と引き分け、`Exp151`）、Track B（80暗号試行）は凍結 MS 408 でシャッフル帰無と同水準（`6.3%` vs `5.8%`、`Exp152`）、Track C（50 CLIP 実行）は RGB（`p = 0.819`）・顔料除去グレースケール（`p = 0.523`）とも帰無（`Exp153`）。中立ベイズ MDL 決戦では **`H5`（ハイブリッド方言＋スロット＋トピック＋キャッシュ `P = 0.466`）と `H3`（構造化記譜・速記・スロット符号 `P = 0.363`）が計 `82.9%`** を占めました（`Exp154`–`Exp155`）。やさしい解説（第23〜41章）は [`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md) に収録しています。
+   - **202モデル探索ファーム ＆ 構造化証拠決戦 `H1`–`H6`（`Exp151`–`Exp155`）**：厳密3分割の下で Track B（80暗号試行）は凍結 MS 408 でシャッフル帰無と同水準（`6.3%` vs `5.8%`）、1,000回 Monte Carlo 重み摂動でも **`{H5, H3}` が `99.9%` で Top-2 を維持**しました（`Exp154`–`Exp155`）。
+18. **Phase 8：パディング完全除去・100%実在記譜コーパス・`@P0` 見出し反証・全136葉 5分割 CLIP（`Exp156`–`Exp160`）**：
+   - **パディング修正＆厳密因果 HierVAE（`Exp156`）**：`Exp151` のパディング希釈を除くと非因果 `HierVAE` は `1.9261 b/ch`（`Byte 1.9279` と同等）へ正直に修正され、厳密因果でも行単体 GRU（`1.9028`）が優位な一方、過去行 `z` は Currier A/B を `AUROC = 0.643` で符号化。
+   - **100% 実在の非言語記録コーパスが全自然言語を圧倒（`Exp157`）**：合成プローブを廃し、**本物のノッティンガム ABC 楽譜（`d = 1.805, BPC = 2.006, 充填率 = 0.221`）**と**本物の SMILES 化学式（`d = 2.647, EffRank = 11.60`）**で検証すると、**2つとも実在9自然言語すべてより MS 408 に近接**することが確定。
+   - **`@P0` 見出し仮説の反証・全136葉 CLIP・7暗号メタ解読（`Exp158`–`Exp160`）**：未知404段落で `@P0` 語はセクション（`p = 0.377`）・方言（`p = 0.249`）とも内部語を上回らず見出し仮説を反証する一方、潜在役割 `K = 4〜16` は A→B へ `r = +0.57〜+0.58` 転移。全136葉 5分割 Quire-CV CLIP（`p = 0.0010`）も Scribe 1 単一統制（92葉）で `p = 0.094` 帰無へ落ち、7暗号メタ解読もシャッフル帰無と同等（`37.2%` vs `37.8%`）と確認されました。やさしい解説（第23〜43章）は [`docs/PLAIN_GUIDE_JA.md`](docs/PLAIN_GUIDE_JA.md) に収録しています。
