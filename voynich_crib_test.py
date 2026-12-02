@@ -6,16 +6,16 @@ Objectively evaluates ANY proposed `voynich_stem,plaintext_word` glossary CSV ag
 Yale Beinecke MS 408 and a historical reference corpus (default: 11th-century *Macer
 Floridus*) across 4 pre-registered, zero-circularity statistical gates:
 
-  Gate 1 — Sinkhorn Relational Propagation Lift (`200x` random-glossary permutation `p`):
-           Do the proposed cribs improve relational alignment of the REMAINING unanchored
-           vocabulary above random pairings of the same size `k`?
+  Gate 1 — Anchor-Submatrix Relational Alignment (`200x` random-bijection permutation `p`):
+           Do the proposed cribs align the off-diagonal transition (`0.6`) and folio co-occurrence
+           (`0.4`) submatrices significantly above random bijections on the exact same anchor set?
   Gate 2 — Positional Slot Concordance (`Spearman r` & `p`):
            Do the proposed Voynich stems occupy the same relative line-slot quintiles as
            their proposed reference-corpus translations?
-  Gate 3 — Line-Final `<EOS>` Terminator Alignment (`Spearman r`):
+  Gate 3 — Line-Final `<EOS>` Terminator Alignment (`Spearman r` & permutation `z`):
            Do proposed clause/entry terminators (`-ary`, `-m`, etc.) align with `<EOS>`-
            enriched words in the reference corpus?
-  Gate 4 — Overall Composite Verdict (`PASS / BORDERLINE / REJECT`) with calibrated `p`.
+  Gate 4 — Overall Composite Verdict (`PASS / BORDERLINE / REJECT`) combining all 3 gates.
 
 Usage:
     python3 voynich_crib_test.py --demo
@@ -28,7 +28,6 @@ import sys
 from collections import Counter
 from pathlib import Path
 import numpy as np
-from scipy.optimize import linear_sum_assignment
 from scipy.stats import spearmanr
 
 ROOT = Path(__file__).resolve().parent
@@ -95,7 +94,7 @@ def evaluate_crib_glossary(
 
     # Permutation null (`n_perm` random bijections on the SAME anchor sets -> zero frequency bias!)
     rng = np.random.default_rng(seed)
-    null_rels, null_slots = [], []
+    null_rels, null_slots, null_eos = [], [], []
     for _ in range(n_perm):
         perm_r = rng.permutation(anch_r)
         nt = _off_cos(sub_Tt, Tr[np.ix_(perm_r, perm_r)])
@@ -103,13 +102,17 @@ def evaluate_crib_glossary(
         null_rels.append(0.6 * nt + 0.4 * nc)
         rs = spearmanr(pos_t[anch_t], pos_r[perm_r])[0]
         null_slots.append(0.0 if np.isnan(rs) else float(rs))
+        re_s = spearmanr(It[anch_t, 3], Ir[perm_r, 3])[0]
+        null_eos.append(0.0 if np.isnan(re_s) else float(re_s))
 
     arr_r = np.array(null_rels, dtype=np.float64)
     arr_s = np.array(null_slots, dtype=np.float64)
+    arr_e = np.array(null_eos, dtype=np.float64)
     z_rel = float((obs_rel - arr_r.mean()) / max(arr_r.std(), 1e-6))
     p_rel = float((1 + np.sum(arr_r >= obs_rel - 1e-12)) / (n_perm + 1))
     z_slot = float((r_slot - arr_s.mean()) / max(arr_s.std(), 1e-6))
-    comp_z = float((z_rel + z_slot) / np.sqrt(2.0))
+    z_eos = float((r_eos - arr_e.mean()) / max(arr_e.std(), 1e-6))
+    comp_z = float((z_rel + z_slot + 0.5 * z_eos) / np.sqrt(2.25))
 
     if comp_z >= 2.5 and p_rel < 0.05 and r_slot > 0.25:
         verdict = "PASS (Statistically coherent crib set)"

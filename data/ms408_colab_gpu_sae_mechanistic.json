@@ -1,0 +1,163 @@
+{
+  "gpu_device": "Tesla T4",
+  "runtime_sec": 75.1,
+  "n_even_tokens_analyzed": 17228,
+  "sae_dict_size": 512,
+  "sae_reconstruction_r2": 0.9985,
+  "sae_mean_l0_active_features_per_token": 135.94,
+  "n_active_sae_features_ge30_firings": 443,
+  "n_explained_strong_abs_r_ge_025": 42,
+  "n_explained_moderate_abs_r_015_to_025": 43,
+  "n_unexplained_residual_features_lt_015": 358,
+  "pct_active_features_mapped_to_known_grammar": 19.2,
+  "known_concept_feature_counts": {
+    "rel_pos": 15,
+    "ends_y": 12,
+    "ends_n": 4,
+    "currier_B": 4,
+    "ends_dy": 4,
+    "ends_m": 3
+  },
+  "sample_top10_unexplained_sae_features": [
+    {
+      "feature_id": 207,
+      "n_firings": 7915,
+      "max_known_abs_r": 0.105,
+      "closest_known": "starts_ch",
+      "top_firing_words": [
+        "chep",
+        "olan",
+        "opchekan",
+        "cheos",
+        "otan",
+        "llsan"
+      ]
+    },
+    {
+      "feature_id": 425,
+      "n_firings": 7914,
+      "max_known_abs_r": 0.116,
+      "closest_known": "rel_pos",
+      "top_firing_words": [
+        "sho",
+        "dainsho",
+        "okeol",
+        "ol",
+        "cheeo",
+        "teo"
+      ]
+    },
+    {
+      "feature_id": 110,
+      "n_firings": 7896,
+      "max_known_abs_r": 0.133,
+      "closest_known": "prev_ends_y",
+      "top_firing_words": [
+        "chpal",
+        "ytapy",
+        "poral",
+        "chdar",
+        "opchal",
+        "opcheof"
+      ]
+    },
+    {
+      "feature_id": 234,
+      "n_firings": 7893,
+      "max_known_abs_r": 0.134,
+      "closest_known": "rel_pos",
+      "top_firing_words": [
+        "dsho",
+        "qoeeda",
+        "o",
+        "l",
+        "o",
+        "l"
+      ]
+    },
+    {
+      "feature_id": 471,
+      "n_firings": 7890,
+      "max_known_abs_r": 0.099,
+      "closest_known": "ends_n",
+      "top_firing_words": [
+        "r",
+        "r",
+        "r",
+        "lor",
+        "r",
+        "orar"
+      ]
+    },
+    {
+      "feature_id": 408,
+      "n_firings": 7846,
+      "max_known_abs_r": 0.105,
+      "closest_known": "prev_ends_y",
+      "top_firing_words": [
+        "ar",
+        "o",
+        "or",
+        "chotyr",
+        "qor",
+        "qor"
+      ]
+    },
+    {
+      "feature_id": 483,
+      "n_firings": 7814,
+      "max_known_abs_r": 0.139,
+      "closest_known": "ends_n",
+      "top_firing_words": [
+        "y",
+        "e",
+        "qo",
+        "y",
+        "y",
+        "o"
+      ]
+    },
+    {
+      "feature_id": 171,
+      "n_firings": 7795,
+      "max_known_abs_r": 0.116,
+      "closest_known": "ends_y",
+      "top_firing_words": [
+        "sheep",
+        "s",
+        "shep",
+        "shx",
+        "s",
+        "chokolg"
+      ]
+    },
+    {
+      "feature_id": 155,
+      "n_firings": 7772,
+      "max_known_abs_r": 0.113,
+      "closest_known": "rel_pos",
+      "top_firing_words": [
+        "o",
+        "o",
+        "y",
+        "l",
+        "ol",
+        "ol"
+      ]
+    },
+    {
+      "feature_id": 203,
+      "n_firings": 7665,
+      "max_known_abs_r": 0.15,
+      "closest_known": "ends_y",
+      "top_firing_words": [
+        "sheed",
+        "shed",
+        "shed",
+        "lkeeed",
+        "oteed",
+        "chees"
+      ]
+    }
+  ]
+}

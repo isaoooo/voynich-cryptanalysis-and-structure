@@ -145,6 +145,10 @@ def run_fdr_and_integrity_audit() -> dict:
     r114 = load("exp114_vorlage_periodicity_and_scribe_maps.json")
     r115 = load("exp115_transformer_vs_m3_residual.json")
     r116 = load("exp116_within_subclause_arrow.json")
+    r119 = load("exp119_m3_cache_closure_and_sae.json")
+    r120 = load("exp120_cache_masked_generalization.json")
+    r121 = load("exp121_subclause_syntactic_archetypes.json")
+    r122 = load("exp122_published_glossary_screening.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -359,7 +363,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp115A_transformer_cache_advantage_mw", "positive_claim", float(r115["115A_transformer_vs_m3_residual_anatomy"]["mw_p_transformer_cache_advantage"])),
         ("exp115A_transformer_prevline_d1_echo_mw", "positive_claim", float(r115["115A_transformer_vs_m3_residual_anatomy"]["mw_p_transformer_prevline_d1_echo_advantage"])),
         ("exp116A_within_subclause_renyi2_arrow_perm", "positive_claim", float(r116["116A_within_subclause_renyi2_arrow"]["MS408_BlindEven_IntraSubclause"]["perm_p_two_sided"])),
-        ("exp116B_within_subclause_markov_arrow_wilcoxon", "positive_claim", float(r116["116B_exact_markov_directional_ce"]["MS408_IntraSubclause"]["wilcoxon_p_two_sided"])),
+        ("exp116A_viterbi_on_reversed_selection_bias_null", "null_result", float(r116["116A_within_subclause_renyi2_arrow"]["SelectionBiasCtrl_ViterbiOnTimeReversedEven"]["perm_p_two_sided"])),
+        ("exp116B_within_subclause_markov_arrow_wilcoxon", "positive_claim", float(r116["116B_exact_markov_directional_ce"]["MS408_IntraSubclause"]["folio_clustered_wilcoxon_p"])),
+        ("exp119A_m3_plus_folio_cache_closure_wilcoxon", "positive_claim", float(r119["119A_m3_plus_folio_cache_closure"]["quire_wilcoxon_p"])),
+        ("exp120A_cache_masked_first_occ_slot_spearman", "positive_claim", float(r120["120A_cache_masked_role_transfer"]["first_occurrence_slot_p"])),
+        ("exp120C_cache_masked_oov_ridge_perm", "positive_claim", float(r120["120C_cache_masked_oov_ridge"]["perm_p_3000x"])),
+        ("exp121B_interior_clause_final_m_fisher", "positive_claim", float(r121["121B_line_interior_clause_final_terminators"]["fisher_p_interior_clause_final_m"])),
+        ("exp122_proposal_a_latin_romance_glossary_null", "null_result", float(r122["screened_glossary_proposals"]["ProposalA_LatinRomance_FunctionAndHerbal_Glosses"]["relational_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

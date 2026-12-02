@@ -1,0 +1,21 @@
+{
+  "120A_cache_masked_role_transfer": {
+    "n_first_occurrence_tokens": 7569,
+    "first_occurrence_slot_spearman_r": 0.2732,
+    "first_occurrence_slot_p": 1.2217576433085903e-129,
+    "n_repeated_tokens": 5639,
+    "repeated_slot_spearman_r": 0.1485
+  },
+  "120B_cache_masked_m3_vs_m1_compression": {
+    "n_first_occurrence_tokens": 12141,
+    "n_even_quires_won": 5,
+    "n_even_quires_total": 7,
+    "m3_vs_m1_bit_savings_novel_only": 112.5,
+    "quire_wilcoxon_p": 0.40625
+  },
+  "120C_cache_masked_oov_ridge": {
+    "n_unseen_oov_stems": 99,
+    "oov_ridge_spearman_r": 0.5498,
+    "perm_p_3000x": 0.00033
+  }
+}

@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 119):
+        for i in range(1, 123):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -247,6 +247,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig27_exp105_108_process_forensics_cipher_cribs_and_tournament.svg",
             "figures/fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg",
             "figures/fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg",
+            "figures/fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -282,6 +283,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig27_exp105_108_process_forensics_cipher_cribs_and_tournament.svg",
                         "figures/fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg",
                         "figures/fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg",
+                        "figures/fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -821,6 +823,19 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r118 = json.loads((ROOT / "results/exp118_crib_screening_calibration.json").read_text(encoding="utf-8"))
         self.assertGreaterEqual(r118["calibration_by_crib_count"]["k=20"]["auroc_true_vs_bogus_ms408"], 0.95)
         self.assertTrue((ROOT / "voynich_crib_test.py").is_file())
+
+        r119 = json.loads((ROOT / "results/exp119_m3_cache_closure_and_sae.json").read_text(encoding="utf-8"))
+        self.assertGreater(r119["119B_colab_gpu_sae_mechanistic_audit"]["sae_reconstruction_r2"], 0.95)
+
+        r120 = json.loads((ROOT / "results/exp120_cache_masked_generalization.json").read_text(encoding="utf-8"))
+        self.assertGreater(r120["120C_cache_masked_oov_ridge"]["oov_ridge_spearman_r"], 0.45)
+
+        r121 = json.loads((ROOT / "results/exp121_subclause_syntactic_archetypes.json").read_text(encoding="utf-8"))
+        self.assertLess(r121["121B_line_interior_clause_final_terminators"]["fisher_p_interior_clause_final_m"], 1e-5)
+
+        r122 = json.loads((ROOT / "results/exp122_published_glossary_screening.json").read_text(encoding="utf-8"))
+        self.assertTrue(r122["screened_glossary_proposals"]["PositiveControl_25_True_Macer_Cribs"]["verdict"].startswith("PASS"))
+        self.assertTrue(r122["screened_glossary_proposals"]["ProposalA_LatinRomance_FunctionAndHerbal_Glosses"]["verdict"].startswith("REJECT"))
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
         cr_path = ROOT / "src/verify_core_claims_cleanroom.py"

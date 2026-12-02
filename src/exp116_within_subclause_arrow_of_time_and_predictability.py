@@ -205,6 +205,35 @@ def run_exp116() -> dict:
     odd_whole, odd_clauses, _ = _segment_clauses(odd_lines)
     even_whole, even_clauses, even_cross = _segment_clauses(even_lines)
 
+    # Selection-bias control (AI2): run the EXACT SAME Odd-trained Viterbi parser on TIME-REVERSED Even lines (`ws[::-1]`)!
+    even_lines_rev = [(f, ps, list(reversed(ws))) for f, ps, ws in even_lines]
+    _, rev_viterbi_clauses, rev_viterbi_cross = _segment_clauses(even_lines_rev)
+    res_rev_ctrl = _perm_arrow_test(rev_viterbi_clauses, n_perm=1000, seed=11609)
+    ce_rev_ctrl = _markov_dir_ce(odd_clauses, rev_viterbi_clauses)
+
+    # Folio-clustered Wilcoxon on Intra-Subclause Markov directional CE (aggregating clauses per Even folio!)
+    even_by_fol = defaultdict(list)
+    for f, ps, ws in even_lines:
+        L = len(ws)
+        sts = [peel_odd(w, bool(ps and j == 0), j == L - 1) for j, w in enumerate(ws)]
+        parsed = _forward_backward_line_parse(ws, ps, peel_odd, slot_p, trans_ratio, stem_r, coda_r)
+        cur = [sts[0]]
+        for j in range(1, L):
+            if parsed[j]["starts_new_subclause"]:
+                if len(cur) >= 3:
+                    even_by_fol[f].append(cur)
+                cur = [sts[j]]
+            else:
+                cur.append(sts[j])
+        if len(cur) >= 3:
+            even_by_fol[f].append(cur)
+    fol_deltas = []
+    for f, fcl in sorted(even_by_fol.items()):
+        if len(fcl) >= 3:
+            r_f = _markov_dir_ce(odd_clauses, fcl)
+            fol_deltas.append(r_f["fwd_minus_rev_bits"])
+    _, p_fol_clust = wilcoxon(fol_deltas) if len(fol_deltas) >= 10 else (0.0, 1.0)
+
     # Rényi-2 directional arrow tests on Blind Even Quires
     res_whole = _perm_arrow_test(even_whole, n_perm=1000, seed=11601)
     res_clause = _perm_arrow_test(even_clauses, n_perm=1000, seed=11602)
@@ -214,6 +243,9 @@ def run_exp116() -> dict:
     # Exact-normalized Markov directional cross-entropy (Odd -> Blind Even)
     ce_whole = _markov_dir_ce(odd_whole, even_whole)
     ce_clause = _markov_dir_ce(odd_clauses, even_clauses)
+    ce_clause["folio_clustered_n_folios"] = len(fol_deltas)
+    ce_clause["folio_clustered_mean_delta_bits"] = round(float(np.mean(fol_deltas)), 5) if fol_deltas else 0.0
+    ce_clause["folio_clustered_wilcoxon_p"] = float(p_fol_clust)
 
     # Historical Controls: Macer Floridus & Apicius
     med_db = json.loads((ROOT / "data/corpora_compact/medieval_herbal_and_recipe_latin.json").read_text(encoding="utf-8"))["corpora"]
@@ -228,18 +260,19 @@ def run_exp116() -> dict:
     print(f"\n[116A] Blind Even-Quire Rényi-2 Arrow (H2_fwd - H2_rev):")
     print(f"  MS 408 Whole Lines ({res_whole['n_sequences']:4d}): ΔH2={res_whole['arrow_fwd_minus_rev_bits']:+.5f}b (z={res_whole['z_score_vs_reversal_null']:+.2f}, p={res_whole['perm_p_two_sided']:.4f})")
     print(f"  MS 408 Intra-Clause ({res_clause['n_sequences']:4d}): ΔH2={res_clause['arrow_fwd_minus_rev_bits']:+.5f}b (z={res_clause['z_score_vs_reversal_null']:+.2f}, p={res_clause['perm_p_two_sided']:.4f})")
+    print(f"  Viterbi-on-Reversed Ctrl : ΔH2={res_rev_ctrl['arrow_fwd_minus_rev_bits']:+.5f}b (z={res_rev_ctrl['z_score_vs_reversal_null']:+.2f}, p={res_rev_ctrl['perm_p_two_sided']:.4f})")
     print(f"  MS 408 Cross-Clause ({res_cross['n_cross_clause_pairs']:4d}): ΔH2={res_cross['arrow_fwd_minus_rev_bits']:+.5f}b")
     print(f"  Macer 11c Hexameters    : ΔH2={res_macer['arrow_fwd_minus_rev_bits']:+.5f}b (z={res_macer['z_score_vs_reversal_null']:+.2f}, p={res_macer['perm_p_two_sided']:.4f})")
-    print(f"  Apicius Recipe Clauses  : ΔH2={res_apic['arrow_fwd_minus_rev_bits']:+.5f}b (z={res_apic['z_score_vs_reversal_null']:+.2f}, p={res_apic['perm_p_two_sided']:.4f})")
-    print(f"\n[116B] Exact-Normalized 1st-Order Stem Markov Directional CE (Fwd - Rev, <0 means Fwd easier):")
-    print(f"  MS 408 Whole Lines : Fwd={ce_whole['fwd_mean_bits_per_step']:.4f} vs Rev={ce_whole['rev_mean_bits_per_step']:.4f} (Δ={ce_whole['fwd_minus_rev_bits']:+.5f}b, Wilcoxon p={ce_whole['wilcoxon_p_two_sided']:.2e})")
-    print(f"  MS 408 Intra-Clause: Fwd={ce_clause['fwd_mean_bits_per_step']:.4f} vs Rev={ce_clause['rev_mean_bits_per_step']:.4f} (Δ={ce_clause['fwd_minus_rev_bits']:+.5f}b, Wilcoxon p={ce_clause['wilcoxon_p_two_sided']:.2e})")
-    print(f"  Macer 11c Hexameter: Fwd={ce_macer['fwd_mean_bits_per_step']:.4f} vs Rev={ce_macer['rev_mean_bits_per_step']:.4f} (Δ={ce_macer['fwd_minus_rev_bits']:+.5f}b, Wilcoxon p={ce_macer['wilcoxon_p_two_sided']:.2e})")
+    print(f"\n[116B] Exact-Normalized 1st-Order Stem Markov Directional CE (Fwd - Rev):")
+    print(f"  MS 408 Intra-Clause: Δ={ce_clause['fwd_minus_rev_bits']:+.5f}b (clause p={ce_clause['wilcoxon_p_two_sided']:.2e} | folio-clustered n={len(fol_deltas)} p={p_fol_clust:.2e})")
+    print(f"  Viterbi-on-Reversed: Δ={ce_rev_ctrl['fwd_minus_rev_bits']:+.5f}b (p={ce_rev_ctrl['wilcoxon_p_two_sided']:.2e})")
+    print(f"  Macer 11c Hexameter: Δ={ce_macer['fwd_minus_rev_bits']:+.5f}b (p={ce_macer['wilcoxon_p_two_sided']:.2e})")
 
     out = {
         "116A_within_subclause_renyi2_arrow": {
             "MS408_BlindEven_WholeLines": res_whole,
             "MS408_BlindEven_IntraSubclause": res_clause,
+            "SelectionBiasCtrl_ViterbiOnTimeReversedEven": res_rev_ctrl,
             "MS408_BlindEven_CrossSubclauseBoundary": res_cross,
             "Macer_11c_Hexameter_Even": res_macer,
             "Apicius_Recipe_Clauses": res_apic,
@@ -247,6 +280,7 @@ def run_exp116() -> dict:
         "116B_exact_markov_directional_ce": {
             "MS408_WholeLines": ce_whole,
             "MS408_IntraSubclause": ce_clause,
+            "SelectionBiasCtrl_ViterbiOnTimeReversedEven": ce_rev_ctrl,
             "Macer_11c_Hexameters": ce_macer,
         },
     }

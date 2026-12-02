@@ -3722,7 +3722,7 @@ def build_fig29_exp115_118(r115: dict, r116: dict, r117: dict, r118: dict) -> st
     lines.append('  <text x="482" y="90" class="subtitle">C. Historical Record Formats vs. Asemic Book (exp117)</text>')
     f117 = r117["format_comparison_matrix"]
     c_rows = [
-        ("15c Tabular Ledger", f117["Medieval_15c_Tabular_Ledger"]["gpu_tr_intact_bpc"] / 3.2, f"Tr={f117['Medieval_15c_Tabular_Ledger']['gpu_tr_intact_bpc']:.3f}b | OOV={f117['Medieval_15c_Tabular_Ledger']['oov_char_to_slot_r']:+.2f} (extreme slot rigidity)", "#7c3aed"),
+        ("15c Tabular Probe", f117["Synthetic_15c_Tabular_Ledger_Probe"]["gpu_tr_intact_bpc"] / 3.2, f"Tr={f117['Synthetic_15c_Tabular_Ledger_Probe']['gpu_tr_intact_bpc']:.3f}b | OOV={f117['Synthetic_15c_Tabular_Ledger_Probe']['oov_char_to_slot_r']:+.2f} (synthetic 9-slot)", "#7c3aed"),
         ("Voynich MS 408", f117["Voynich_MS408_BlindEven"]["gpu_tr_intact_bpc"] / 3.2, f"Tr={f117['Voynich_MS408_BlindEven']['gpu_tr_intact_bpc']:.3f}b | OOV={f117['Voynich_MS408_BlindEven']['oov_char_to_slot_r']:+.3f} (2.3x intra/inter)", "#059669"),
         ("Macer 11c Latin", f117["Macer_Floridus_11c_Latin_Verse"]["gpu_tr_intact_bpc"] / 3.2, f"Tr={f117['Macer_Floridus_11c_Latin_Verse']['gpu_tr_intact_bpc']:.3f}b | OOV={f117['Macer_Floridus_11c_Latin_Verse']['oov_char_to_slot_r']:+.3f} (natural verse)", "#2563eb"),
         ("Asemic Script Book", f117["Constructed_Asemic_Phonotactic_Book"]["gpu_tr_intact_bpc"] / 3.2, f"Tr={f117['Constructed_Asemic_Phonotactic_Book']['gpu_tr_intact_bpc']:.3f}b | OOV=0.000 (0 syntax penalty)", "#dc2626"),
@@ -3774,6 +3774,138 @@ def build_fig29_exp115_118(r115: dict, r116: dict, r117: dict, r118: dict) -> st
 
     lines.append(
         '  <text x="28" y="502" class="note">Takeaway: GPU residuals isolate folio caching + 2–4w syntax; intra-subclause arrow matches Macer (+0.33b); MS 408 separates from asemic books; crib CLI hits 1.00 AUROC.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig30_exp119_122(r119: dict, r120: dict, r121: dict, r122: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 30: M3+Cache Closure & GPU Sparse Autoencoder Audit (exp119), Cache-Masked First-Occurrence Generalization (exp120), Line-Interior Sub-Clause Terminators & Archetypes (exp121), and Published Glossary Screening via voynich_crib_test.py (exp122)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 30 — GPU SAE &amp; Cache Closure (exp119), Cache-Masked OOV (exp120), Clause Archetypes (exp121) &amp; Glossary Screen (exp122)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Mechanistic interpretability on Tesla T4 GPU, zero-cache novel-token transfer, line-interior clause-final -m/-g, and automated screening of published glossaries.</text>'
+    )
+
+    # Panel A (Top-Left): exp119 M3+Cache Closure & Colab GPU SAE Concepts
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. GPU Sparse Autoencoder (128→512) &amp; Cache Closure (exp119)</text>')
+    a119 = r119["119A_m3_plus_folio_cache_closure"]
+    b119 = r119["119B_colab_gpu_sae_mechanistic_audit"]
+    cc = b119["known_concept_feature_counts"]
+    a_rows = [
+        ("SAE: rel_pos (Slot)", cc.get("rel_pos", 0) / 18.0, f"{cc.get('rel_pos', 0)} strong monosemantic features (|r|≥0.25)", "#059669"),
+        ("SAE: ends_y / -dy", (cc.get("ends_y", 0) + cc.get("ends_dy", 0)) / 18.0, f"{cc.get('ends_y', 0)} (-y) + {cc.get('ends_dy', 0)} (-dy) coda features", "#2563eb"),
+        ("SAE: -n / -m / CurB", (cc.get("ends_n", 0) + cc.get("ends_m", 0) + cc.get("currier_B", 0)) / 18.0, f"{cc.get('ends_n', 0)} (-n) + {cc.get('ends_m', 0)} (-m) + {cc.get('currier_B', 0)} (Currier B)", "#7c3aed"),
+    ]
+    ax0 = 158.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 23
+        bw = min(max(rv * 110.0, 6.0), 108.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="190" x2="438" y2="190" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="210" class="val" style="font-size:8.0px;fill:#059669">• M3 + 1-Param Folio Cache (λ={a119["cache_lambda"]}): +{a119["total_bit_savings"]:,.1f} bits ({a119["n_even_quires_won"]}/{a119["n_even_quires_total"]} quires, p={a119["quire_wilcoxon_p"]:.4f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="229" class="axis" style="font-size:7.9px;fill:#1e293b">• GPU SAE ({b119["n_even_tokens_analyzed"]:,} tokens, R²={b119["sae_reconstruction_r2"]:.4f}): {b119["n_active_sae_features_ge30_firings"]} active features</text>'
+    )
+    lines.append(
+        '  <text x="40" y="248" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Layer-2 residual stream self-organizes around slot position, codas &amp; Currier B</text>'
+    )
+
+    # Panel B (Bottom-Left): exp120 Cache-Masked First-Occurrence-Only Generalization
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Cache-Masked First-Occurrence Generalization (exp120)</text>')
+    a120 = r120["120A_cache_masked_role_transfer"]
+    b120 = r120["120B_cache_masked_m3_vs_m1_compression"]
+    c120 = r120["120C_cache_masked_oov_ridge"]
+    b_rows = [
+        ("Novel OOV Ridge r", c120["oov_ridge_spearman_r"] / 0.70, f"r={c120['oov_ridge_spearman_r']:+.4f} (n={c120['n_unseen_oov_stems']} unseen, p={c120['perm_p_3000x']:.5f})", "#059669"),
+        ("Novel-Only Slot r", a120["first_occurrence_slot_spearman_r"] / 0.70, f"r={a120['first_occurrence_slot_spearman_r']:+.4f} ({a120['n_first_occurrence_tokens']:,} 1st-occ, p={a120['first_occurrence_slot_p']:.1e})", "#2563eb"),
+        ("Repeated-Only Slot r", a120["repeated_slot_spearman_r"] / 0.70, f"r={a120['repeated_slot_spearman_r']:+.4f} ({a120['n_repeated_tokens']:,} repeated; LOWER than novel!)", "#64748b"),
+    ]
+    bx0 = 158.0
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 23
+        bw = min(max(rv * 105.0, 6.0), 104.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="396" x2="438" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="40" y="416" class="val" style="font-size:7.9px;fill:#059669">• Masking 100% of same-folio repeats STRENGTHENS slot &amp; OOV transfer (+0.550)</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="435" class="axis" style="font-size:7.9px;fill:#1e293b">• Novel-only M3 vs M1: +{b120["m3_vs_m1_bit_savings_novel_only"]:,.1f}b ({b120["n_even_quires_won"]}/{b120["n_even_quires_total"]} quires, p={b120["quire_wilcoxon_p"]:.3f})</text>'
+    )
+    lines.append(
+        '  <text x="40" y="454" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Proves sub-stem positional grammar is NOT an artifact of page-copying memory</text>'
+    )
+
+    # Panel C (Top-Right): exp121 Sub-Clause Syntactic Archetypes & Line-Interior Clause-Final -m/-g
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Line-Interior Clause-Final -m/-g &amp; Archetypes (exp121)</text>')
+    a121 = r121["121A_clause_archetypes_and_role_progression"]
+    b121 = r121["121B_line_interior_clause_final_terminators"]
+    c_rows = [
+        ("Interior Cl-Final -m", b121["interior_clause_final_m_rate"] / 0.04, f"{100*b121['interior_clause_final_m_rate']:.2f}% vs Medial {100*b121['interior_clause_medial_m_rate']:.2f}% (3.94x, p={b121['fisher_p_interior_clause_final_m']:.1e})", "#059669"),
+        ("Interior Cl-Final -ary", b121["interior_clause_final_ary_rate"] / 0.04, f"{100*b121['interior_clause_final_ary_rate']:.2f}% vs Medial {100*b121['interior_clause_medial_ary_rate']:.2f}% (p={b121['fisher_p_interior_clause_final_ary']:.2f} NS; line-end only)", "#d97706"),
+        ("Clause Len vs Macer", a121["ms408_mean_clause_len"] / 10.0, f"MS408={a121['ms408_mean_clause_len']:.2f}w | Macer={a121['macer_mean_clause_len']:.2f}w | Apicius={a121['apicius_mean_clause_len']:.2f}w", "#2563eb"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 114 + idx * 23
+        bw = min(max(rv * 95.0, 6.0), 92.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="190" x2="882" y2="190" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="210" class="val" style="font-size:7.9px;fill:#059669">• Even excluding 100% of line-final tokens, interior clause-final -m/-g jumps 3.94x!</text>'
+    )
+    lines.append(
+        '  <text x="482" y="229" class="axis" style="font-size:7.9px;fill:#1e293b">• Top MS408 clause templates: R1→R4 (110), R1→R3 (86), R0→R3 (72), R1→R2 (67)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="248" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Dissociates -m/-g (interior + line-end closer) from -ary (whole-line/entry closer)</text>'
+    )
+
+    # Panel D (Bottom-Right): exp122 Published Glossary Screening via voynich_crib_test.py
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Real-World Glossary Screening via Crib CLI (exp122)</text>')
+    g122 = r122["screened_glossary_proposals"]
+    d_rows = [
+        ("PosCtrl: True Macer", max(g122["PositiveControl_25_True_Macer_Cribs"]["composite_z"], 0.0) / 17.0, f"CompZ={g122['PositiveControl_25_True_Macer_Cribs']['composite_z']:+.2f} (p=0.002) → PASS", "#059669"),
+        ("Prop A: Lat/Rom Gloss", 0.04, f"CompZ={g122['ProposalA_LatinRomance_FunctionAndHerbal_Glosses']['composite_z']:+.2f} (p={g122['ProposalA_LatinRomance_FunctionAndHerbal_Glosses']['relational_perm_p']:.2f}) → REJECT", "#dc2626"),
+        ("Prop B: Botan Gloss", 0.04, f"CompZ={g122['ProposalB_BotanicalContent_NounVerb_Glosses']['composite_z']:+.2f} (p={g122['ProposalB_BotanicalContent_NounVerb_Glosses']['relational_perm_p']:.2f}) → REJECT", "#dc2626"),
+        ("NegCtrl: Random 25", 0.04, f"CompZ={g122['NegativeControl_25_Random_MS408_Latin_Pairs']['composite_z']:+.2f} (p={g122['NegativeControl_25_Random_MS408_Latin_Pairs']['relational_perm_p']:.2f}) → REJECT", "#64748b"),
+    ]
+    dx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 320 + idx * 21
+        bw = min(max(rv * 95.0, 5.0), 92.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="426" class="val" style="font-size:7.9px;fill:#059669">• True cribs score CompZ=+15.60 (PASS); tested Latin/botanical glosses score &lt;0 (REJECT)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="445" class="axis" style="font-size:7.9px;fill:#1e293b">• Objective, zero-bias screening ready for any future community decipherment proposal</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: GPU SAE confirms slot/coda self-organization; cache-masked OOV strengthens (+0.550); interior clause-final -m/-g jumps 3.94x; published glossaries test null.</text>'
     )
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
@@ -3886,6 +4018,10 @@ def generate_figures() -> list[Path]:
     r116 = json.loads((RESULTS_DIR / "exp116_within_subclause_arrow.json").read_text(encoding="utf-8"))
     r117 = json.loads((RESULTS_DIR / "exp117_historical_record_formats_and_asemic.json").read_text(encoding="utf-8"))
     r118 = json.loads((RESULTS_DIR / "exp118_crib_screening_calibration.json").read_text(encoding="utf-8"))
+    r119 = json.loads((RESULTS_DIR / "exp119_m3_cache_closure_and_sae.json").read_text(encoding="utf-8"))
+    r120 = json.loads((RESULTS_DIR / "exp120_cache_masked_generalization.json").read_text(encoding="utf-8"))
+    r121 = json.loads((RESULTS_DIR / "exp121_subclause_syntactic_archetypes.json").read_text(encoding="utf-8"))
+    r122 = json.loads((RESULTS_DIR / "exp122_published_glossary_screening.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -3917,6 +4053,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig27_exp105_108_process_forensics_cipher_cribs_and_tournament.svg", build_fig27_exp105_108(r105, r106, r107, r108)),
         (FIGURES_DIR / "fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg", build_fig28_exp109_114(r109, r110, r111, r112, r113, r114)),
         (FIGURES_DIR / "fig29_exp115_118_gpu_residual_subclause_arrow_formats_and_crib_cli.svg", build_fig29_exp115_118(r115, r116, r117, r118)),
+        (FIGURES_DIR / "fig30_exp119_122_sae_cache_mask_clause_archetypes_and_glossary_screen.svg", build_fig30_exp119_122(r119, r120, r121, r122)),
     ]
     written = []
     for path, content in outputs:

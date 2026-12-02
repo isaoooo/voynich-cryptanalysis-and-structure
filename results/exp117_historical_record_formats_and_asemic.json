@@ -9,21 +9,21 @@
       "oov_char_to_slot_r": 0.604,
       "interpretation": "Hybrid: tabular 1-line record + productive sub-stem morphology + page-level topic cache"
     },
-    "Medieval_15c_Tabular_Ledger": {
+    "Synthetic_15c_Tabular_Ledger_Probe": {
       "gpu_tr_intact_bpc": 0.49754,
       "gpu_tr_shuffle_lines_bpc": 0.49741,
       "gpu_tr_shuffle_words_bpc": 4.40613,
       "intra_vs_inter_line_ratio": 390858.9,
-      "oov_char_to_slot_r": 0.18,
-      "interpretation": "Extreme 1-line formulaic slot rigidity (very low intact bpc, massive intra/inter ratio)"
+      "oov_char_to_slot_r": 0.7477,
+      "interpretation": "Synthetic 15c-style 9-slot tabular ledger probe (extreme slot rigidity, very low intact bpc)"
     },
     "Macer_Floridus_11c_Latin_Verse": {
       "gpu_tr_intact_bpc": 2.4358,
       "gpu_tr_shuffle_lines_bpc": null,
       "gpu_tr_shuffle_words_bpc": null,
       "intra_vs_inter_line_ratio": null,
-      "oov_char_to_slot_r": 0.276,
-      "interpretation": "Natural Latin hexameter verse (+0.60 b/ch higher neural entropy than MS 408)"
+      "oov_char_to_slot_r": 0.3222,
+      "interpretation": "Authentic 11c Latin hexameter verse (+0.60 b/ch higher neural entropy than MS 408)"
     },
     "Dante_Inferno_14c_Italian_Verse": {
       "gpu_tr_intact_bpc": 2.9169,

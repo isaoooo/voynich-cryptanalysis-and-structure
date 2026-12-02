@@ -141,7 +141,59 @@ def _oov_char_slot_r(enc_folios: list[list[list[str]]], seed: int = 11321) -> fl
     return 0.0 if np.isnan(r_val) else round(r_val, 4)
 
 
-def _blind_decode_and_grade(
+def party_b_blind_decoder(
+    v_plain: list[str],
+    Ta: np.ndarray,
+    Ca: np.ndarray,
+    Ia: np.ndarray,
+    v_cipher: list[str],
+    Tb: np.ndarray,
+    Cb: np.ndarray,
+    Ib: np.ndarray,
+    crib_pairs_p_to_c: list[tuple[str, str]],
+) -> tuple[dict[str, str], dict[str, list[str]]]:
+    """
+    Party B (Strict Blind Decoder): receives ONLY precomputed single-corpus matrices for
+    `plain_odd` and opaque `enc_even` plus explicit `(plain_w, cipher_w)` crib pairs.
+    NEVER receives `true_c_to_p` or `plain_even` as an argument!
+    """
+    pi_map = {w: i for i, w in enumerate(v_plain)}
+    ci_map = {w: i for i, w in enumerate(v_cipher)}
+    anch_p = np.array([pi_map[pw] for pw, cw in crib_pairs_p_to_c if pw in pi_map and cw in ci_map], dtype=int)
+    anch_c = np.array([ci_map[cw] for pw, cw in crib_pairs_p_to_c if pw in pi_map and cw in ci_map], dtype=int)
+    set_ap, set_ac = set(anch_p.tolist()), set(anch_c.tolist())
+    unk_p = np.array([i for i in range(len(v_plain)) if i not in set_ap], dtype=int)
+    unk_c = np.array([i for i in range(len(v_cipher)) if i not in set_ac], dtype=int)
+
+    if len(anch_p) == 0:
+        Fa, Fb = Ia[unk_p], Ib[unk_c]
+    else:
+        Fa = np.hstack([Ia[unk_p], Ta[np.ix_(unk_p, anch_p)] * 2.5, Ta[np.ix_(anch_p, unk_p)].T * 2.5, Ca[np.ix_(unk_p, anch_p)] * 1.5])
+        Fb = np.hstack([Ib[unk_c], Tb[np.ix_(unk_c, anch_c)] * 2.5, Tb[np.ix_(anch_c, unk_c)].T * 2.5, Cb[np.ix_(unk_c, anch_c)] * 1.5])
+    Fa /= np.maximum(np.linalg.norm(Fa, axis=1, keepdims=True), 1e-8)
+    Fb /= np.maximum(np.linalg.norm(Fb, axis=1, keepdims=True), 1e-8)
+    S = Fb @ Fa.T
+    P_soft = np.exp(8.0 * (S - S.max(axis=1, keepdims=True)))
+    P_soft /= P_soft.sum(axis=1, keepdims=True)
+    S_prop = (
+        0.55 * S
+        + 0.25 * (Tb[np.ix_(unk_c, unk_c)] @ P_soft @ Ta[np.ix_(unk_p, unk_p)].T)
+        + 0.20 * (Cb[np.ix_(unk_c, unk_c)] @ P_soft @ Ca[np.ix_(unk_p, unk_p)].T)
+    )
+    K_sk = np.exp(8.0 * (S_prop - S_prop.max(axis=1, keepdims=True)))
+    for _ in range(8):
+        K_sk /= np.maximum(K_sk.sum(axis=1, keepdims=True), 1e-12)
+        K_sk /= np.maximum(K_sk.sum(axis=0, keepdims=True), 1e-12)
+    rc, rp = linear_sum_assignment(-np.log(np.maximum(K_sk, 1e-15)))
+    pred_map = {v_cipher[unk_c[ci_u]]: v_plain[unk_p[pi_u]] for ci_u, pi_u in zip(rc, rp)}
+    pred_top5 = {
+        v_cipher[unk_c[u]]: [v_plain[unk_p[j]] for j in np.argsort(-K_sk[u])[:5]]
+        for u in range(len(unk_c))
+    }
+    return pred_map, pred_top5
+
+
+def party_c_independent_grader(
     plain_odd: list[list[list[str]]],
     enc_even: list[list[list[str]]],
     true_c_to_p: dict[str, str],
@@ -149,11 +201,9 @@ def _blind_decode_and_grade(
     seed: int = 11301,
 ) -> dict:
     """
-    Party B (Blind Decoder) builds independent top-N vocabularies from `plain_odd` and `enc_even`
-    with ZERO access to `true_c_to_p` (except the k supplied crib pairs).
-    Party C (Grader) grades the frozen predictions AFTER Party B finishes.
+    Party C (Independent Grader): invokes `party_b_blind_decoder` without ever passing `true_c_to_p`,
+    then grades Party B's frozen predictions against the withheld secret key.
     """
-    # --- PARTY B (BLIND DECODER): Independent top-N vocabularies ---
     cp_odd = Counter(w for fl in plain_odd for ws in fl for w in ws)
     ce_ev = Counter(w for fl in enc_even for ws in fl for w in ws)
     v_plain = [w for w, _ in cp_odd.most_common(N)]
@@ -173,12 +223,9 @@ def _blind_decode_and_grade(
 
     Ta, Ca, Ia, pos_a = _build_single_corpus_relational(plain_odd, v_plain)
     Tb, Cb, Ib, pos_b = _build_single_corpus_relational(enc_even, v_cipher)
-
-    # Party B Tier-1 blind role predictions (5 unsupervised slot quintiles on enc_even alone)
     q_plain_pred = np.digitize(pos_a, np.quantile(pos_a, [0.2, 0.4, 0.6, 0.8]))
     q_cipher_pred = np.digitize(pos_b, np.quantile(pos_b, [0.2, 0.4, 0.6, 0.8]))
 
-    # --- PARTY C (GRADER): Evaluate Tier-1 role accuracy on cipher tokens whose true plaintext is in v_plain ---
     p_idx = {w: i for i, w in enumerate(v_plain)}
     eval_pairs = [(ci, p_idx[true_c_to_p[cw]]) for ci, cw in enumerate(v_cipher) if true_c_to_p.get(cw) in p_idx]
     if len(eval_pairs) >= 10:
@@ -187,8 +234,6 @@ def _blind_decode_and_grade(
     else:
         r_slot, t1_acc = 0.0, 0.0
 
-    # --- PARTY B (BLIND DECODER) + PARTY C (GRADER) for Tier-3 at k = 0, 10, 20, 40 ---
-    # Note: Valid crib pool consists ONLY of (plain_idx, cipher_idx) pairs present in both top-N lists
     rng = np.random.default_rng(seed)
     curves = {}
     for k in (0, 10, 20, 40):
@@ -196,48 +241,20 @@ def _blind_decode_and_grade(
         n_tr = 1 if k == 0 else 15
         for _ in range(n_tr):
             if k == 0:
-                anch_p = np.array([], dtype=int)
-                anch_c = np.array([], dtype=int)
+                crib_list = []
+                set_ac, set_ap = set(), set()
             else:
                 if len(eval_pairs) <= k + 5:
                     t1s.append(0.0); t5s.append(0.0)
                     continue
                 chosen = rng.choice(len(eval_pairs), size=k, replace=False)
-                anch_c = np.array([eval_pairs[idx][0] for idx in chosen], dtype=int)
-                anch_p = np.array([eval_pairs[idx][1] for idx in chosen], dtype=int)
+                crib_list = [(v_plain[eval_pairs[idx][1]], v_cipher[eval_pairs[idx][0]]) for idx in chosen]
+                set_ac = {eval_pairs[idx][0] for idx in chosen}
+                set_ap = {eval_pairs[idx][1] for idx in chosen}
 
-            # Party B receives ONLY (anch_p, anch_c) — zero knowledge of remaining mapping!
-            set_ap, set_ac = set(anch_p.tolist()), set(anch_c.tolist())
-            unk_p = np.array([i for i in range(len(v_plain)) if i not in set_ap], dtype=int)
-            unk_c = np.array([i for i in range(len(v_cipher)) if i not in set_ac], dtype=int)
+            # Invoke strictly separated Party B blind decoder (zero access to `true_c_to_p`!)
+            pred_map, pred_top5 = party_b_blind_decoder(v_plain, Ta, Ca, Ia, v_cipher, Tb, Cb, Ib, crib_list)
 
-            if k == 0:
-                Fa, Fb = Ia[unk_p], Ib[unk_c]
-            else:
-                Fa = np.hstack([Ia[unk_p], Ta[np.ix_(unk_p, anch_p)] * 2.5, Ta[np.ix_(anch_p, unk_p)].T * 2.5, Ca[np.ix_(unk_p, anch_p)] * 1.5])
-                Fb = np.hstack([Ib[unk_c], Tb[np.ix_(unk_c, anch_c)] * 2.5, Tb[np.ix_(anch_c, unk_c)].T * 2.5, Cb[np.ix_(unk_c, anch_c)] * 1.5])
-            Fa /= np.maximum(np.linalg.norm(Fa, axis=1, keepdims=True), 1e-8)
-            Fb /= np.maximum(np.linalg.norm(Fb, axis=1, keepdims=True), 1e-8)
-            S = Fb @ Fa.T  # shape (len(unk_c), len(unk_p))
-            P_soft = np.exp(8.0 * (S - S.max(axis=1, keepdims=True)))
-            P_soft /= P_soft.sum(axis=1, keepdims=True)
-            S_prop = (
-                0.55 * S
-                + 0.25 * (Tb[np.ix_(unk_c, unk_c)] @ P_soft @ Ta[np.ix_(unk_p, unk_p)].T)
-                + 0.20 * (Cb[np.ix_(unk_c, unk_c)] @ P_soft @ Ca[np.ix_(unk_p, unk_p)].T)
-            )
-            K_sk = np.exp(8.0 * (S_prop - S_prop.max(axis=1, keepdims=True)))
-            for _ in range(8):
-                K_sk /= np.maximum(K_sk.sum(axis=1, keepdims=True), 1e-12)
-                K_sk /= np.maximum(K_sk.sum(axis=0, keepdims=True), 1e-12)
-            rc, rp = linear_sum_assignment(-np.log(np.maximum(K_sk, 1e-15)))
-            pred_map = {v_cipher[unk_c[ci_u]]: v_plain[unk_p[pi_u]] for ci_u, pi_u in zip(rc, rp)}
-            pred_top5 = {
-                v_cipher[unk_c[u]]: [v_plain[unk_p[j]] for j in np.argsort(-K_sk[u])[:5]]
-                for u in range(len(unk_c))
-            }
-
-            # --- PARTY C (GRADER): Grade frozen predictions on unanchored overlap tokens ---
             unk_eval = [(ci, pi) for ci, pi in eval_pairs if ci not in set_ac and pi not in set_ap]
             if not unk_eval:
                 t1s.append(0.0); t5s.append(0.0)
@@ -328,7 +345,7 @@ def run_exp113() -> dict:
     res_all = {}
     for pname, enc_ev in patients.items():
         secret_key = _extract_secret_key(plain_even, enc_ev)
-        r = _blind_decode_and_grade(plain_odd, enc_ev, secret_key, N=150)
+        r = party_c_independent_grader(plain_odd, enc_ev, secret_key, N=150)
         res_all[pname] = r
         c0 = r["tier3_plaintext_recovery_by_cribs"]["k=0"]
         c20 = r["tier3_plaintext_recovery_by_cribs"]["k=20"]

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 30: M3+Cache Closure &amp; GPU Sparse Autoencoder Audit (exp119), Cache-Masked First-Occurrence Generalization (exp120), Line-Interior Sub-Clause Terminators &amp; Archetypes (exp121), and Published Glossary Screening via voynich_crib_test.py (exp122)">
+  <title>Figure 30: M3+Cache Closure &amp; GPU Sparse Autoencoder Audit (exp119), Cache-Masked First-Occurrence Generalization (exp120), Line-Interior Sub-Clause Terminators &amp; Archetypes (exp121), and Published Glossary Screening via voynich_crib_test.py (exp122)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 30 — GPU SAE &amp; Cache Closure (exp119), Cache-Masked OOV (exp120), Clause Archetypes (exp121) &amp; Glossary Screen (exp122)</text>
+  <text x="28" y="53" class="note">Mechanistic interpretability on Tesla T4 GPU, zero-cache novel-token transfer, line-interior clause-final -m/-g, and automated screening of published glossaries.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. GPU Sparse Autoencoder (128→512) &amp; Cache Closure (exp119)</text>
+  <text x="150.0" y="118" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">SAE: rel_pos (Slot)</text>
+  <rect x="158.0" y="109" width="91.7" height="9" rx="2" fill="#059669"/>
+  <text x="254.7" y="118" class="val" style="font-size:7.4px">15 strong monosemantic features (|r|≥0.25)</text>
+  <text x="150.0" y="141" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">SAE: ends_y / -dy</text>
+  <rect x="158.0" y="132" width="97.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="260.8" y="141" class="val" style="font-size:7.4px">12 (-y) + 4 (-dy) coda features</text>
+  <text x="150.0" y="164" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">SAE: -n / -m / CurB</text>
+  <rect x="158.0" y="155" width="67.2" height="9" rx="2" fill="#7c3aed"/>
+  <text x="230.2" y="164" class="val" style="font-size:7.4px">4 (-n) + 3 (-m) + 4 (Currier B)</text>
+  <line x1="38" y1="190" x2="438" y2="190" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="210" class="val" style="font-size:8.0px;fill:#059669">• M3 + 1-Param Folio Cache (λ=0.14): +1,878.2 bits (7/7 quires, p=0.0078)</text>
+  <text x="40" y="229" class="axis" style="font-size:7.9px;fill:#1e293b">• GPU SAE (17,228 tokens, R²=0.9985): 443 active features</text>
+  <text x="40" y="248" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Layer-2 residual stream self-organizes around slot position, codas &amp; Currier B</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Cache-Masked First-Occurrence Generalization (exp120)</text>
+  <text x="150.0" y="326" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Novel OOV Ridge r</text>
+  <rect x="158.0" y="317" width="82.5" height="9" rx="2" fill="#059669"/>
+  <text x="245.5" y="326" class="val" style="font-size:7.3px">r=+0.5498 (n=99 unseen, p=0.00033)</text>
+  <text x="150.0" y="349" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Novel-Only Slot r</text>
+  <rect x="158.0" y="340" width="41.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="204.0" y="349" class="val" style="font-size:7.3px">r=+0.2732 (7,569 1st-occ, p=1.2e-129)</text>
+  <text x="150.0" y="372" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Repeated-Only Slot r</text>
+  <rect x="158.0" y="363" width="22.3" height="9" rx="2" fill="#64748b"/>
+  <text x="185.3" y="372" class="val" style="font-size:7.3px">r=+0.1485 (5,639 repeated; LOWER than novel!)</text>
+  <line x1="38" y1="396" x2="438" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="416" class="val" style="font-size:7.9px;fill:#059669">• Masking 100% of same-folio repeats STRENGTHENS slot &amp; OOV transfer (+0.550)</text>
+  <text x="40" y="435" class="axis" style="font-size:7.9px;fill:#1e293b">• Novel-only M3 vs M1: +112.5b (5/7 quires, p=0.406)</text>
+  <text x="40" y="454" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Proves sub-stem positional grammar is NOT an artifact of page-copying memory</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Line-Interior Clause-Final -m/-g &amp; Archetypes (exp121)</text>
+  <text x="586.0" y="118" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Interior Cl-Final -m</text>
+  <rect x="594.0" y="109" width="67.5" height="9" rx="2" fill="#059669"/>
+  <text x="666.5" y="118" class="val" style="font-size:7.1px">2.84% vs Medial 0.72% (3.94x, p=5.1e-08)</text>
+  <text x="586.0" y="141" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Interior Cl-Final -ary</text>
+  <rect x="594.0" y="132" width="6.0" height="9" rx="2" fill="#d97706"/>
+  <text x="605.0" y="141" class="val" style="font-size:7.1px">0.22% vs Medial 0.12% (p=0.33 NS; line-end only)</text>
+  <text x="586.0" y="164" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Clause Len vs Macer</text>
+  <rect x="594.0" y="155" width="60.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="659.8" y="164" class="val" style="font-size:7.1px">MS408=6.40w | Macer=6.27w | Apicius=9.22w</text>
+  <line x1="480" y1="190" x2="882" y2="190" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="210" class="val" style="font-size:7.9px;fill:#059669">• Even excluding 100% of line-final tokens, interior clause-final -m/-g jumps 3.94x!</text>
+  <text x="482" y="229" class="axis" style="font-size:7.9px;fill:#1e293b">• Top MS408 clause templates: R1→R4 (110), R1→R3 (86), R0→R3 (72), R1→R2 (67)</text>
+  <text x="482" y="248" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Dissociates -m/-g (interior + line-end closer) from -ary (whole-line/entry closer)</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Real-World Glossary Screening via Crib CLI (exp122)</text>
+  <text x="586.0" y="324" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">PosCtrl: True Macer</text>
+  <rect x="594.0" y="315" width="87.2" height="9" rx="2" fill="#059669"/>
+  <text x="686.2" y="324" class="val" style="font-size:7.3px">CompZ=+15.60 (p=0.002) → PASS</text>
+  <text x="586.0" y="345" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Prop A: Lat/Rom Gloss</text>
+  <rect x="594.0" y="336" width="5.0" height="9" rx="2" fill="#dc2626"/>
+  <text x="604.0" y="345" class="val" style="font-size:7.3px">CompZ=-1.79 (p=0.80) → REJECT</text>
+  <text x="586.0" y="366" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Prop B: Botan Gloss</text>
+  <rect x="594.0" y="357" width="5.0" height="9" rx="2" fill="#dc2626"/>
+  <text x="604.0" y="366" class="val" style="font-size:7.3px">CompZ=-1.39 (p=0.53) → REJECT</text>
+  <text x="586.0" y="387" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">NegCtrl: Random 25</text>
+  <rect x="594.0" y="378" width="5.0" height="9" rx="2" fill="#64748b"/>
+  <text x="604.0" y="387" class="val" style="font-size:7.3px">CompZ=-1.34 (p=0.96) → REJECT</text>
+  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="426" class="val" style="font-size:7.9px;fill:#059669">• True cribs score CompZ=+15.60 (PASS); tested Latin/botanical glosses score &lt;0 (REJECT)</text>
+  <text x="482" y="445" class="axis" style="font-size:7.9px;fill:#1e293b">• Objective, zero-bias screening ready for any future community decipherment proposal</text>
+  <text x="28" y="502" class="note">Takeaway: GPU SAE confirms slot/coda self-organization; cache-masked OOV strengthens (+0.550); interior clause-final -m/-g jumps 3.94x; published glossaries test null.</text>
+</svg>
