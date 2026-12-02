@@ -1,0 +1,180 @@
+{
+  "experiment": "Exp179_ECC_Mechanism_Audit_and_MS408_Self_Repair",
+  "gpu_device": "NVIDIA L4 (Exp179-180) + Tesla T4 (Exp181)",
+  "179A_zero_leakage_quire_holdout": {
+    "MS408_Real_Locked_Test": {
+      "n_erasure": 392,
+      "erasure_top1_pct": 72.96,
+      "n_sub": 392,
+      "blind_sub_detect_pct": 92.86,
+      "blind_sub_correct_pct": 68.37,
+      "oov_n": 59,
+      "oov_erasure_top1_pct": 55.93,
+      "oov_blind_sub_correct_pct": 45.76
+    },
+    "MS408_Slot_Independent_Null": {
+      "n_erasure": 393,
+      "erasure_top1_pct": 54.45,
+      "n_sub": 393,
+      "blind_sub_detect_pct": 86.51,
+      "blind_sub_correct_pct": 48.09
+    },
+    "MS408_WithinWord_Permuted_Null": {
+      "n_erasure": 392,
+      "erasure_top1_pct": 34.44,
+      "n_sub": 392,
+      "blind_sub_detect_pct": 68.11,
+      "blind_sub_correct_pct": 23.72
+    }
+  },
+  "179A_excess_over_slot_null_pp": 20.28,
+  "179A_excess_over_permuted_null_pp": 44.65,
+  "179A_char_5gram_non_transformer_control": {
+    "MS408_Locked_Test": {
+      "n_trials": 392,
+      "erasure_top1_pct": 77.3,
+      "blind_sub_detect_pct": 80.1,
+      "blind_sub_correct_pct": 61.73
+    },
+    "MS408_Slot_Independent_Null": {
+      "n_trials": 393,
+      "erasure_top1_pct": 57.0,
+      "blind_sub_detect_pct": 72.26,
+      "blind_sub_correct_pct": 40.46
+    },
+    "MS408_WithinWord_Permuted_Null": {
+      "n_trials": 392,
+      "erasure_top1_pct": 42.6,
+      "blind_sub_detect_pct": 48.47,
+      "blind_sub_correct_pct": 23.72
+    },
+    "Celsus_Latin": {
+      "n_trials": 399,
+      "erasure_top1_pct": 81.95,
+      "blind_sub_detect_pct": 55.14,
+      "blind_sub_correct_pct": 45.36
+    },
+    "Old_Italian": {
+      "n_trials": 345,
+      "erasure_top1_pct": 76.23,
+      "blind_sub_detect_pct": 50.14,
+      "blind_sub_correct_pct": 38.84
+    }
+  },
+  "179B_real_ms408_self_repair": {
+    "inter_transcriber_zl_vs_it_locked_test": {
+      "n_sites": 317,
+      "ecc_prefers_modern_zl_pct": 60.57,
+      "char_freq_baseline_pct": 41.01,
+      "random_baseline_pct": 50.0,
+      "ecc_choice_in_train_vocab_pct": 66.88,
+      "alt_choice_in_train_vocab_pct": 47.32,
+      "mean_logp_margin_zl_minus_it": 0.808,
+      "exact_binom_p_vs_random": 0.0001996,
+      "examples": [
+        {
+          "folio": "f69r",
+          "line": 1,
+          "zl_word": "qokeeyshdy",
+          "it_word": "qokeeashdy",
+          "zl_char": "y",
+          "it_char": "a",
+          "ecc_prefers_zl": true,
+          "logp_margin_zl_minus_it": 3.689
+        },
+        {
+          "folio": "f69r",
+          "line": 6,
+          "zl_word": "odair",
+          "it_word": "odain",
+          "zl_char": "r",
+          "it_char": "n",
+          "ecc_prefers_zl": false,
+          "logp_margin_zl_minus_it": -1.815
+        },
+        {
+          "folio": "f69r",
+          "line": 8,
+          "zl_word": "okeey",
+          "it_word": "okeeo",
+          "zl_char": "y",
+          "it_char": "o",
+          "ecc_prefers_zl": true,
+          "logp_margin_zl_minus_it": 1.479
+        },
+        {
+          "folio": "f69r",
+          "line": 19,
+          "zl_word": "otalam",
+          "it_word": "otolam",
+          "zl_char": "a",
+          "it_char": "o",
+          "ecc_prefers_zl": true,
+          "logp_margin_zl_minus_it": 1.004
+        },
+        {
+          "folio": "f69r",
+          "line": 27,
+          "zl_word": "daly",
+          "it_word": "dalo",
+          "zl_char": "y",
+          "it_char": "o",
+          "ecc_prefers_zl": true,
+          "logp_margin_zl_minus_it": 3.395
+        },
+        {
+          "folio": "f69r",
+          "line": 32,
+          "zl_word": "sairam",
+          "it_word": "dairam",
+          "zl_char": "s",
+          "it_char": "d",
+          "ecc_prefers_zl": false,
+          "logp_margin_zl_minus_it": -3.043
+        },
+        {
+          "folio": "f69r",
+          "line": 35,
+          "zl_word": "ald",
+          "it_word": "alg",
+          "zl_char": "d",
+          "it_char": "g",
+          "ecc_prefers_zl": true,
+          "logp_margin_zl_minus_it": 0.564
+        },
+        {
+          "folio": "f69r",
+          "line": 39,
+          "zl_word": "sair",
+          "it_word": "soir",
+          "zl_char": "a",
+          "it_char": "o",
+          "ecc_prefers_zl": true,
+          "logp_margin_zl_minus_it": 1.716
+        }
+      ]
+    },
+    "zl_uncertain_brackets_locked_test": {
+      "n_brackets": 135,
+      "ecc_choice_in_train_vocab_pct": 60.74,
+      "alt_choice_in_train_vocab_pct": 39.26,
+      "mean_logp_confidence_gap": 2.3787
+    }
+  },
+  "headline_metrics": {
+    "locked_test_blind_sub_correct_pct": 68.37,
+    "oov_blind_sub_correct_pct": 45.76,
+    "slot_null_blind_sub_correct_pct": 48.09,
+    "permuted_null_blind_sub_correct_pct": 23.72,
+    "fivegram_ms408_blind_sub_correct_pct": 61.73,
+    "fivegram_latin_blind_sub_correct_pct": 45.36,
+    "fivegram_italian_blind_sub_correct_pct": 38.84,
+    "inter_transcriber_zl_vs_it_n_sites": 317,
+    "inter_transcriber_zl_vs_it_ecc_prefers_zl_pct": 60.57,
+    "inter_transcriber_zl_vs_it_ecc_vocab_pct": 66.88,
+    "inter_transcriber_zl_vs_it_alt_vocab_pct": 47.32,
+    "inter_transcriber_zl_vs_it_binom_p": 0.0001996,
+    "zl_bracket_ecc_vocab_pct": 60.74,
+    "zl_bracket_alt_vocab_pct": 39.26
+  }
+}

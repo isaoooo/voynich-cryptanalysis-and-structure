@@ -176,6 +176,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r172 = load("exp172_nonequilibrium_probability_current.json")
     r174 = load("exp174_rosettes_fold_state_archaeology.json")
     r177 = load("exp177_conservation_laws_and_ledger_balance.json")
+    r179 = load("exp179_ecc_audit_and_self_repair.json")
+    r181 = load("exp181_parchment_provenance_archaeology.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -446,6 +448,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp174_rosettes_4panel_half_unfold_coherence_perm", "positive_claim", float(r174["p_4panel_2x2_gt_null"])),
         ("exp177A_facing_opening_debit_credit_conservation_null", "null_result", float(r177["facing_opening_min_conservation_p"])),
         ("exp177C_line_level_sub_poisson_quota_null", "null_result", float(r177["ms408_m_ary_sub_poisson_p"])),
+        ("exp179B_inter_transcriber_zl_vs_it_ecc_binom", "positive_claim", float(r179["headline_metrics"]["inter_transcriber_zl_vs_it_binom_p"])),
+        ("exp181_parchment_recto_verso_perm", "positive_claim", float(r181["headline_metrics"]["recto_verso_perm_p"])),
+        ("exp181_parchment_conjoint_bifolio_within_quire_perm", "positive_claim", float(r181["headline_metrics"]["conjoint_bifolio_within_quire_perm_p"])),
+        ("exp181_parchment_batch_vs_currier_nmi_perm", "positive_claim", float(r181["headline_metrics"]["batch_vs_currier_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

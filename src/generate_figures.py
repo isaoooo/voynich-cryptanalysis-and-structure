@@ -5205,6 +5205,99 @@ def build_fig45_exp176_178(r176: dict, r177: dict, r178: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig46_exp179_181(r179: dict, r180: dict, r181: dict) -> str:
+    import math
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 46: ECC Audit & MS 408 Self-Repair (exp179), 5-Workshop Showdown w/ 6-Table Cipher (exp180) & Parchment Provenance Archaeology (exp181)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 46 — ECC Audit &amp; Self-Repair (exp179), 5-Workshop Showdown (exp180) &amp; Parchment Archaeology (exp181)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 exceeds Slot-Null by +20.3 pp &amp; self-repairs 317 ZL-vs-IT sites (p=0.0002); Workshop C beats 6-Table Cipher; pure parchment DINOv2 recovers conjoint bifolia (p=0.0092).</text>')
+
+    # Panel A (Top-Left): exp179A ECC Decomposition (Zero-Leakage Locked Test)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Zero-Leakage ECC Decomposition &amp; 5-gram Control (exp179A)</text>')
+    hm79 = r179["headline_metrics"]
+    bars_a = [
+        ("MS408 Locked Test (Transf.)", hm79["locked_test_blind_sub_correct_pct"], "#2563eb"),
+        ("MS408 OOV-Only (Transf.)", hm79["oov_blind_sub_correct_pct"], "#3b82f6"),
+        ("Slot-Independent Null", hm79["slot_null_blind_sub_correct_pct"], "#f59e0b"),
+        ("Within-Word Permuted Null", hm79["permuted_null_blind_sub_correct_pct"], "#94a3b8"),
+        ("5-gram: MS408 vs Latin", hm79["fivegram_ms408_blind_sub_correct_pct"], "#059669"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_a):
+        yc = 116 + idx * 27
+        bw = max(8.0, (val / 100.0) * 195.0)
+        lines.append(f'  <text x="38" y="{yc + 4}" class="axis" style="font-size:7.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="196" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        extra = f" (Latin {hm79['fivegram_latin_blind_sub_correct_pct']:.1f}%)" if idx == 4 else ""
+        lines.append(f'  <text x="{196 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{val:.1f}%{extra}</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:7.4px">Excess beyond Slot-Null: +20.28 pp (rules out mere tight-slot byproduct).</text>')
+
+    # Panel B (Top-Right): exp179B Real MS 408 Self-Repair
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Blind Self-Repair on Real MS 408 Disagreements (exp179B)</text>')
+    bars_b = [
+        ("ZL vs IT (n=317): ECC->ZL", hm79["inter_transcriber_zl_vs_it_ecc_prefers_zl_pct"], "#2563eb"),
+        ("ZL vs IT: ECC in Train Vocab", hm79["inter_transcriber_zl_vs_it_ecc_vocab_pct"], "#059669"),
+        ("ZL vs IT: Alt in Train Vocab", hm79["inter_transcriber_zl_vs_it_alt_vocab_pct"], "#94a3b8"),
+        ("ZL [a:o] Bracket: ECC Vocab", hm79["zl_bracket_ecc_vocab_pct"], "#7c3aed"),
+        ("ZL [a:o] Bracket: Alt Vocab", hm79["zl_bracket_alt_vocab_pct"], "#cbd5e1"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_b):
+        yc = 116 + idx * 27
+        bw = max(8.0, (val / 100.0) * 195.0)
+        lines.append(f'  <text x="480" y="{yc + 4}" class="axis" style="font-size:7.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="640" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{640 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{val:.1f}%</text>')
+    lines.append(f'  <text x="480" y="256" class="note" style="font-size:7.4px">Exact binomial p={hm79["inter_transcriber_zl_vs_it_binom_p"]:.5f} vs 50%; +19.6 to +21.5 pp vocab coherence gain.</text>')
+
+    # Panel C (Bottom-Left): exp180 5-Workshop Showdown (including 6-Table Verbose Cipher)
+    lines.append('  <rect x="24" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. 5-Workshop Showdown w/ 6-Table Verbose Cipher (exp180)</text>')
+    ws_order = [
+        ("WorkshopC_Evolved_Structured_Notation", "C: Evolved Notation (#1)", "#059669"),
+        ("WorkshopA_Natural_Language", "A: Natural Latin (#2)", "#3b82f6"),
+        ("WorkshopB_Homophonic_Cipher", "B: Homophonic Cipher (#3)", "#f59e0b"),
+        ("WorkshopE_6Table_Verbose_Cipher", "E: 6-Table Cipher (#4)", "#d97706"),
+        ("WorkshopD_Asemic_SelfCitation", "D: Asemic Copy (#5)", "#dc2626"),
+    ]
+    for idx, (k, lbl, col) in enumerate(ws_order):
+        v = r180["workshops"][k]
+        d9 = v["locked_9d_dist"]
+        ecc_p = v["ecc_blind_sub_correct_pct"]
+        yc = 330 + idx * 27
+        bw = min(max((math.log1p(d9) / math.log1p(45.0)) * 135.0, 10.0), 140.0)
+        lines.append(f'  <text x="38" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="178" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{178 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">9D={d9:.2f} | ECC={ecc_p:.1f}%</text>')
+    lines.append(f'  <text x="38" y="470" class="note" style="font-size:7.4px">Real MS 408 ref: ECC={r180["real_ms408_locked_test_reference"]["ecc_blind_sub_correct_pct"]:.1f}%, BPC={r180["real_ms408_locked_test_reference"]["char_3gram_bpc"]:.2f} (Workshop C closely tracks ECC).</text>')
+
+    # Panel D (Bottom-Right): exp181 Parchment Provenance Archaeology (164 Folios)
+    lines.append('  <rect x="466" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Parchment Provenance Archaeology (exp181, 164 Leaves)</text>')
+    hm81 = r181["headline_metrics"]
+    rows_d = [
+        ("Recto-Verso Same Leaf (d)", hm81["recto_verso_cohens_d"], 1.2, f"d=+{hm81['recto_verso_cohens_d']:.2f}, p={hm81['recto_verso_perm_p']:.4f}", "#2563eb"),
+        ("Within-Quire Conjoint Bifolio (d)", hm81["conjoint_bifolio_within_quire_cohens_d"], 1.2, f"d=+{hm81['conjoint_bifolio_within_quire_cohens_d']:.2f}, p={hm81['conjoint_bifolio_within_quire_perm_p']:.4f}", "#059669"),
+        ("Within vs Cross-Quire (d)", hm81["within_vs_cross_quire_cohens_d"], 1.2, f"d=+{hm81['within_vs_cross_quire_cohens_d']:.2f}, p={hm81['within_vs_cross_quire_perm_p']:.4f}", "#0284c7"),
+        ("Material Batch vs Currier A/B", hm81["batch_vs_currier_nmi"], 0.4, f"NMI={hm81['batch_vs_currier_nmi']:.3f}, p={hm81['batch_vs_currier_perm_p']:.4f}", "#7c3aed"),
+        ("Material Batch vs Scribe Hand", hm81["batch_vs_scribe_nmi"], 0.4, f"NMI={hm81['batch_vs_scribe_nmi']:.3f}, p={hm81['batch_vs_scribe_perm_p']:.4f}", "#d97706"),
+    ]
+    for idx, (lbl, val, vmax, txt, col) in enumerate(rows_d):
+        yc = 330 + idx * 27
+        bw = min(max((val / vmax) * 125.0, 10.0), 130.0)
+        lines.append(f'  <text x="480" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="650" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{650 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{txt}</text>')
+    lines.append('  <text x="480" y="470" class="note" style="font-size:7.4px">Text/paint-free substrate patches (2.8% impurity); narrows batches prior to ZooMS/DNA.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Takeaway: MS 408 ECC redundancy actively self-repairs real transcription disagreements; pure parchment optical fingerprints recover physical bifolia &amp; Currier batches.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -5372,6 +5465,9 @@ def generate_figures() -> list[Path]:
     r176 = json.loads((RESULTS_DIR / "exp176_error_correcting_code_audit.json").read_text(encoding="utf-8"))
     r177 = json.loads((RESULTS_DIR / "exp177_conservation_laws_and_ledger_balance.json").read_text(encoding="utf-8"))
     r178 = json.loads((RESULTS_DIR / "exp178_manuscript_genesis_4workshops.json").read_text(encoding="utf-8"))
+    r179 = json.loads((RESULTS_DIR / "exp179_ecc_audit_and_self_repair.json").read_text(encoding="utf-8"))
+    r180 = json.loads((RESULTS_DIR / "exp180_five_workshop_showdown.json").read_text(encoding="utf-8"))
+    r181 = json.loads((RESULTS_DIR / "exp181_parchment_provenance_archaeology.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -5419,6 +5515,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig43_exp171_173_torus_grid_noneq_current_and_modulation.svg", build_fig43_exp171_173(r171, r172, r173)),
         (FIGURES_DIR / "fig44_exp174_175_fold_state_and_phylogenetic_splits.svg", build_fig44_exp174_175(r174, r175)),
         (FIGURES_DIR / "fig45_exp176_178_ecc_conservation_and_manuscript_genesis.svg", build_fig45_exp176_178(r176, r177, r178)),
+        (FIGURES_DIR / "fig46_exp179_181_ecc_repair_5workshops_and_parchment.svg", build_fig46_exp179_181(r179, r180, r181)),
     ]
     written = []
     for path, content in outputs:

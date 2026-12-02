@@ -1,0 +1,96 @@
+{
+  "experiment": "Exp180_Five_Workshop_Blind_Showdown_w_6Table_Verbose_Cipher",
+  "gpu_device": "NVIDIA L4 (Exp179-180) + Tesla T4 (Exp181)",
+  "real_ms408_locked_test_reference": {
+    "char_3gram_bpc": 1.9742,
+    "ttr": 0.263,
+    "hapax_rate": 0.6841,
+    "line_final_m_ary_enrich": 7.901,
+    "ecc_erasure_top1_pct": 71.54,
+    "ecc_blind_sub_correct_pct": 65.45
+  },
+  "workshopC_best_genome": {
+    "p_bg": 0.592,
+    "p_mut": 0.139,
+    "p_lf": 0.209
+  },
+  "workshopE_best_params": {
+    "pref_p": 0.867,
+    "suf_p": 0.631,
+    "reuse_p": 0.099,
+    "sandhi_p": 0.451,
+    "lf_m_p": 0.133,
+    "scribe_bias": 0.201
+  },
+  "workshops": {
+    "WorkshopA_Natural_Language": {
+      "locked_9d_dist": 11.8379,
+      "cnn_auroc": 1.0,
+      "char_3gram_bpc": 2.8421,
+      "ttr": 0.3405,
+      "hapax_rate": 0.6494,
+      "line_final_m_ary_enrich": 0.97,
+      "ecc_erasure_top1_pct": 14.8,
+      "ecc_blind_sub_correct_pct": 6.4
+    },
+    "WorkshopB_Homophonic_Cipher": {
+      "locked_9d_dist": 19.131,
+      "cnn_auroc": 1.0,
+      "char_3gram_bpc": 1.5813,
+      "ttr": 0.0063,
+      "hapax_rate": 0.0,
+      "line_final_m_ary_enrich": 0.0,
+      "ecc_erasure_top1_pct": 20.8,
+      "ecc_blind_sub_correct_pct": 5.2
+    },
+    "WorkshopC_Evolved_Structured_Notation": {
+      "locked_9d_dist": 3.4321,
+      "cnn_auroc": 0.9129,
+      "char_3gram_bpc": 2.092,
+      "ttr": 0.2835,
+      "hapax_rate": 0.6073,
+      "line_final_m_ary_enrich": 4.854,
+      "ecc_erasure_top1_pct": 75.0,
+      "ecc_blind_sub_correct_pct": 67.92
+    },
+    "WorkshopD_Asemic_SelfCitation": {
+      "locked_9d_dist": 43.45,
+      "cnn_auroc": 1.0,
+      "char_3gram_bpc": 2.494,
+      "ttr": 0.0198,
+      "hapax_rate": 0.2263,
+      "line_final_m_ary_enrich": 0.0,
+      "ecc_erasure_top1_pct": 17.2,
+      "ecc_blind_sub_correct_pct": 12.4
+    },
+    "WorkshopE_6Table_Verbose_Cipher": {
+      "locked_9d_dist": 21.6405,
+      "cnn_auroc": 0.9994,
+      "char_3gram_bpc": 2.0259,
+      "ttr": 0.0352,
+      "hapax_rate": 0.3383,
+      "line_final_m_ary_enrich": 3.253,
+      "ecc_erasure_top1_pct": 58.37,
+      "ecc_blind_sub_correct_pct": 40.82
+    }
+  },
+  "ranking_by_locked_9d_dist": [
+    "WorkshopC_Evolved_Structured_Notation",
+    "WorkshopA_Natural_Language",
+    "WorkshopB_Homophonic_Cipher",
+    "WorkshopE_6Table_Verbose_Cipher",
+    "WorkshopD_Asemic_SelfCitation"
+  ],
+  "winner_locked_test": "WorkshopC_Evolved_Structured_Notation",
+  "headline_metrics": {
+    "winner": "WorkshopC_Evolved_Structured_Notation",
+    "workshopC_9d_dist": 3.4321,
+    "workshopE_6table_9d_dist": 21.6405,
+    "workshopC_ecc_correct_pct": 67.92,
+    "workshopE_6table_ecc_correct_pct": 40.82,
+    "real_ms408_ecc_correct_pct": 65.45,
+    "workshopC_bpc": 2.092,
+    "workshopE_6table_bpc": 2.0259,
+    "real_ms408_bpc": 1.9742
+  }
+}

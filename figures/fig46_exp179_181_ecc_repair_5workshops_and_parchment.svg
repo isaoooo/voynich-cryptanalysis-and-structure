@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 46: ECC Audit &amp; MS 408 Self-Repair (exp179), 5-Workshop Showdown w/ 6-Table Cipher (exp180) &amp; Parchment Provenance Archaeology (exp181)">
+  <title>Figure 46: ECC Audit &amp; MS 408 Self-Repair (exp179), 5-Workshop Showdown w/ 6-Table Cipher (exp180) &amp; Parchment Provenance Archaeology (exp181)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 46 — ECC Audit &amp; Self-Repair (exp179), 5-Workshop Showdown (exp180) &amp; Parchment Archaeology (exp181)</text>
+  <text x="28" y="53" class="note">MS 408 exceeds Slot-Null by +20.3 pp &amp; self-repairs 317 ZL-vs-IT sites (p=0.0002); Workshop C beats 6-Table Cipher; pure parchment DINOv2 recovers conjoint bifolia (p=0.0092).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Zero-Leakage ECC Decomposition &amp; 5-gram Control (exp179A)</text>
+  <text x="38" y="120" class="axis" style="font-size:7.6px;fill:#1e293b">MS408 Locked Test (Transf.)</text>
+  <rect x="196" y="109" width="133.3" height="14" rx="3" fill="#2563eb"/>
+  <text x="334.3" y="120" class="val" style="font-size:7.4px">68.4%</text>
+  <text x="38" y="147" class="axis" style="font-size:7.6px;fill:#1e293b">MS408 OOV-Only (Transf.)</text>
+  <rect x="196" y="136" width="89.2" height="14" rx="3" fill="#3b82f6"/>
+  <text x="290.2" y="147" class="val" style="font-size:7.4px">45.8%</text>
+  <text x="38" y="174" class="axis" style="font-size:7.6px;fill:#1e293b">Slot-Independent Null</text>
+  <rect x="196" y="163" width="93.8" height="14" rx="3" fill="#f59e0b"/>
+  <text x="294.8" y="174" class="val" style="font-size:7.4px">48.1%</text>
+  <text x="38" y="201" class="axis" style="font-size:7.6px;fill:#1e293b">Within-Word Permuted Null</text>
+  <rect x="196" y="190" width="46.3" height="14" rx="3" fill="#94a3b8"/>
+  <text x="247.3" y="201" class="val" style="font-size:7.4px">23.7%</text>
+  <text x="38" y="228" class="axis" style="font-size:7.6px;fill:#1e293b">5-gram: MS408 vs Latin</text>
+  <rect x="196" y="217" width="120.4" height="14" rx="3" fill="#059669"/>
+  <text x="321.4" y="228" class="val" style="font-size:7.4px">61.7% (Latin 45.4%)</text>
+  <text x="38" y="256" class="note" style="font-size:7.4px">Excess beyond Slot-Null: +20.28 pp (rules out mere tight-slot byproduct).</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Blind Self-Repair on Real MS 408 Disagreements (exp179B)</text>
+  <text x="480" y="120" class="axis" style="font-size:7.6px;fill:#1e293b">ZL vs IT (n=317): ECC->ZL</text>
+  <rect x="640" y="109" width="118.1" height="14" rx="3" fill="#2563eb"/>
+  <text x="763.1" y="120" class="val" style="font-size:7.4px">60.6%</text>
+  <text x="480" y="147" class="axis" style="font-size:7.6px;fill:#1e293b">ZL vs IT: ECC in Train Vocab</text>
+  <rect x="640" y="136" width="130.4" height="14" rx="3" fill="#059669"/>
+  <text x="775.4" y="147" class="val" style="font-size:7.4px">66.9%</text>
+  <text x="480" y="174" class="axis" style="font-size:7.6px;fill:#1e293b">ZL vs IT: Alt in Train Vocab</text>
+  <rect x="640" y="163" width="92.3" height="14" rx="3" fill="#94a3b8"/>
+  <text x="737.3" y="174" class="val" style="font-size:7.4px">47.3%</text>
+  <text x="480" y="201" class="axis" style="font-size:7.6px;fill:#1e293b">ZL [a:o] Bracket: ECC Vocab</text>
+  <rect x="640" y="190" width="118.4" height="14" rx="3" fill="#7c3aed"/>
+  <text x="763.4" y="201" class="val" style="font-size:7.4px">60.7%</text>
+  <text x="480" y="228" class="axis" style="font-size:7.6px;fill:#1e293b">ZL [a:o] Bracket: Alt Vocab</text>
+  <rect x="640" y="217" width="76.6" height="14" rx="3" fill="#cbd5e1"/>
+  <text x="721.6" y="228" class="val" style="font-size:7.4px">39.3%</text>
+  <text x="480" y="256" class="note" style="font-size:7.4px">Exact binomial p=0.00020 vs 50%; +19.6 to +21.5 pp vocab coherence gain.</text>
+  <rect x="24" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. 5-Workshop Showdown w/ 6-Table Verbose Cipher (exp180)</text>
+  <text x="38" y="334" class="axis" style="font-size:7.5px;fill:#1e293b">C: Evolved Notation (#1)</text>
+  <rect x="178" y="323" width="52.5" height="14" rx="3" fill="#059669"/>
+  <text x="235.5" y="334" class="val" style="font-size:7.2px">9D=3.43 | ECC=67.9%</text>
+  <text x="38" y="361" class="axis" style="font-size:7.5px;fill:#1e293b">A: Natural Latin (#2)</text>
+  <rect x="178" y="350" width="90.0" height="14" rx="3" fill="#3b82f6"/>
+  <text x="273.0" y="361" class="val" style="font-size:7.2px">9D=11.84 | ECC=6.4%</text>
+  <text x="38" y="388" class="axis" style="font-size:7.5px;fill:#1e293b">B: Homophonic Cipher (#3)</text>
+  <rect x="178" y="377" width="105.9" height="14" rx="3" fill="#f59e0b"/>
+  <text x="288.9" y="388" class="val" style="font-size:7.2px">9D=19.13 | ECC=5.2%</text>
+  <text x="38" y="415" class="axis" style="font-size:7.5px;fill:#1e293b">E: 6-Table Cipher (#4)</text>
+  <rect x="178" y="404" width="110.0" height="14" rx="3" fill="#d97706"/>
+  <text x="293.0" y="415" class="val" style="font-size:7.2px">9D=21.64 | ECC=40.8%</text>
+  <text x="38" y="442" class="axis" style="font-size:7.5px;fill:#1e293b">D: Asemic Copy (#5)</text>
+  <rect x="178" y="431" width="133.8" height="14" rx="3" fill="#dc2626"/>
+  <text x="316.8" y="442" class="val" style="font-size:7.2px">9D=43.45 | ECC=12.4%</text>
+  <text x="38" y="470" class="note" style="font-size:7.4px">Real MS 408 ref: ECC=65.5%, BPC=1.97 (Workshop C closely tracks ECC).</text>
+  <rect x="466" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. Parchment Provenance Archaeology (exp181, 164 Leaves)</text>
+  <text x="480" y="334" class="axis" style="font-size:7.5px;fill:#1e293b">Recto-Verso Same Leaf (d)</text>
+  <rect x="650" y="323" width="113.1" height="14" rx="3" fill="#2563eb"/>
+  <text x="768.1" y="334" class="val" style="font-size:7.2px">d=+1.09, p=0.0002</text>
+  <text x="480" y="361" class="axis" style="font-size:7.5px;fill:#1e293b">Within-Quire Conjoint Bifolio (d)</text>
+  <rect x="650" y="350" width="22.0" height="14" rx="3" fill="#059669"/>
+  <text x="677.0" y="361" class="val" style="font-size:7.2px">d=+0.21, p=0.0092</text>
+  <text x="480" y="388" class="axis" style="font-size:7.5px;fill:#1e293b">Within vs Cross-Quire (d)</text>
+  <rect x="650" y="377" width="86.7" height="14" rx="3" fill="#0284c7"/>
+  <text x="741.7" y="388" class="val" style="font-size:7.2px">d=+0.83, p=0.0002</text>
+  <text x="480" y="415" class="axis" style="font-size:7.5px;fill:#1e293b">Material Batch vs Currier A/B</text>
+  <rect x="650" y="404" width="72.1" height="14" rx="3" fill="#7c3aed"/>
+  <text x="727.1" y="415" class="val" style="font-size:7.2px">NMI=0.231, p=0.0005</text>
+  <text x="480" y="442" class="axis" style="font-size:7.5px;fill:#1e293b">Material Batch vs Scribe Hand</text>
+  <rect x="650" y="431" width="73.4" height="14" rx="3" fill="#d97706"/>
+  <text x="728.4" y="442" class="val" style="font-size:7.2px">NMI=0.235, p=0.0005</text>
+  <text x="480" y="470" class="note" style="font-size:7.4px">Text/paint-free substrate patches (2.8% impurity); narrows batches prior to ZooMS/DNA.</text>
+  <text x="28" y="505" class="note">Takeaway: MS 408 ECC redundancy actively self-repairs real transcription disagreements; pure parchment optical fingerprints recover physical bifolia &amp; Currier batches.</text>
+</svg>
