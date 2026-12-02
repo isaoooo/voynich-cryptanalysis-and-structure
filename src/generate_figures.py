@@ -4514,6 +4514,135 @@ def build_fig35_exp144_148(r144: dict, r145: dict, r146: dict, r147: dict, r148:
     return "\n".join(lines) + "\n"
 
 
+def build_fig36_exp149_150(r149: dict, r150: dict) -> str:
+    w, h = 920, 505
+    lines = _svg_header(
+        w, h,
+        "Figure 36: Logit-Space Neural kNN-LM & 1D-CNN Saliency (exp149), Shorthand/Notation Typology & Currier-A Pure Topics (exp150)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 36 — Logit kNN-LM Saliency (exp149) &amp; Shorthand/Notation Map + Currier-A Pure Topics (exp150)</text>')
+    lines.append('  <text x="28" y="53" class="note">ABC Musical Notation (d=0.81) &amp; Tironian Shorthand (d=0.94) match MS 408 far closer than any natural language; Currier-A pure topic axis replicates at z=+48.6.</text>')
+
+    # Panel A (Left): exp150A 4D Typology Distance to MS 408 (Notation/Shorthand vs Real Languages)
+    lines.append('  <rect x="24" y="68" width="430" height="400" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 4D Distance to MS 408: Notation vs Real Languages (exp150A)</text>')
+    ranked = r150["150A_ranked_4d_distances_to_ms408"][:11]
+    ax0 = 186.0
+    for idx, item in enumerate(ranked):
+        yc = 116 + idx * 30
+        nm = item["system"].replace("_Real", "").replace("_Latin", " Lat")[:22]
+        d = item["dist_4d"]
+        bw = min(max((d / 4.2) * 180.0, 6.0), 185.0)
+        col = "#059669" if d < 1.1 else ("#2563eb" if d < 2.2 else "#94a3b8")
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">d={d:.3f}</text>')
+
+    # Panel B (Top-Right): exp149 Logit kNN-LM + Top Saliency 4-grams
+    lines.append('  <rect x="466" y="68" width="430" height="195" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Logit-Space Neural kNN-LM &amp; 1D-CNN Saliency (exp149)</text>')
+    lad = r149["149A_logit_knn_lm_and_cnn_saliency"]["logit_knn_lm_ladder"]
+    bx0 = 594.0
+    for idx, (k, v) in enumerate(lad.items()):
+        yc = 114 + idx * 24
+        auc = v["cnn_critic_5fold_auroc"]
+        bw = min(max(auc * 115.0, 6.0), 118.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(k)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="#7c3aed"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">CNN={auc:.4f} | hapax={v["syn_mean_hapax_ratio"]:.3f} H2={v["syn_mean_char_H2"]:.2f}</text>')
+    sals = ", ".join(x["ngram"] for x in r149["149A_logit_knn_lm_and_cnn_saliency"]["top_cnn_saliency_4grams"][:7])
+    lines.append(f'  <text x="482" y="206" class="val" style="font-size:7.6px;fill:#dc2626">Top 1D-CNN Saliency 4-grams: {escape(sals)}</text>')
+    lines.append(f'  <text x="482" y="228" class="axis" style="font-size:7.6px;fill:#1e293b">149B Blind OOV morph-&gt;neighbor context: r={r149["149B_oov_hapax_contextual_cluster_prediction"]["oov_morph_to_known_neighbor_context_r"]:+.4f} (p={r149["149B_oov_hapax_contextual_cluster_prediction"]["oov_morph_to_known_neighbor_context_p"]:.3f} null)</text>')
+
+    # Panel C (Bottom-Right): exp150B Currier-A Pure Slot-Free Topic Axes
+    lines.append('  <rect x="466" y="273" width="430" height="195" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="295" class="subtitle">C. Currier-A Strictly Slot-Free Pure Topic Axes (exp150B)</text>')
+    ca = r150["150B_currier_a_pure_topic_axes"]
+    c_rows = [
+        ("Currier-A Pure Axis 1", ca["currierA_pure_axis_1"]["even_1to1_abs_r"], f"|r|={ca['currierA_pure_axis_1']['even_1to1_abs_r']:.3f} z={ca['currierA_pure_axis_1']['even_energy_z']:+.1f} (slot r={ca['currierA_pure_axis_1']['slot_r']:+.3f})", "#059669"),
+        ("Currier-A Pure Axis 2", ca["currierA_pure_axis_2"]["even_1to1_abs_r"], f"|r|={ca['currierA_pure_axis_2']['even_1to1_abs_r']:.3f} z={ca['currierA_pure_axis_2']['even_energy_z']:+.1f} (p={ca['currierA_pure_axis_2']['even_energy_perm_p']:.3f})", "#2563eb"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 324 + idx * 28
+        bw = min(max(rv * 115.0, 6.0), 118.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="405" class="val" style="font-size:7.8px;fill:#059669">• BOTH Currier A (z=+48.6) &amp; Currier B (z=+37.4) carry slot-free topic axes!</text>')
+    lines.append('  <text x="482" y="426" class="axis" style="font-size:7.6px;fill:#1e293b">• Tironian Shorthand (EffRk=13.87, Fill=0.268) matches MS 408 (14.21, 0.289)</text>')
+
+    lines.append('  <text x="28" y="490" class="note">Takeaway: Structured notation/shorthand systems match MS 408 4D coordinates; 1D-CNN saliency pinpoints paragraph-initial gallows prefixes (pche/ypch/pcho).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig37_exp151_155(r151: dict, r152: dict, r153: dict, r154: dict, r155: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 37: Phase 7 202-Model GPU Discovery Farm — Track A Latent Script (exp151), Track B Cipher Farm (exp152), Track C CLIP (exp153) & Bayesian MDL Tournament H1-H6 (exp154-155)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 37 — Phase 7: 202-Model GPU Discovery Farm (Track A/B/C) &amp; Bayesian MDL Tournament H1–H6 (exp151–155)</text>')
+    lines.append('  <text x="28" y="53" class="note">Strict 3-way split (Train / Val / Locked Test {J,L,N,P,R,S,T}): Hierarchical Line VAE wins Track A (1.730 b/ch); Track B &amp; C test null on MS 408; H5+H3 capture 83% posterior.</text>')
+
+    # Panel A (Top-Left): Track A 72-Model Locked-Test BPC
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Track A: 72 Latent-Script Models (Locked Test BPC, exp151)</text>')
+    w151 = sorted(r151["family_winners_locked_test"].items(), key=lambda kv: kv[1]["locked_test_bpc"])
+    ax0 = 166.0
+    for idx, (fam, v) in enumerate(w151):
+        yc = 112 + idx * 22
+        bpc = v["locked_test_bpc"]
+        bw = min(max((bpc / 4.2) * 115.0, 6.0), 118.0)
+        col = "#059669" if idx == 0 else ("#2563eb" if idx <= 2 else "#94a3b8")
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(fam[:22])}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">Test={bpc:.4f} (Val={v["val_bpc"]:.3f})</text>')
+
+    # Panel B (Bottom-Left): Track B 80-Trial Cipher Farm & Track C 50-Run CLIP
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Track B Cipher Farm (exp152) &amp; Track C CLIP (exp153)</text>')
+    mat = r152["cipher_x_solver_matrix"]
+    bm = r152["blind_ms408_vs_shuffled_null"]
+    b_rows = [
+        ("Monoalpha CharAcc", max(v["mean_char_acc_pct"] for v in mat["monoalphabetic"].values()) / 100.0, f"{max(v['mean_char_acc_pct'] for v in mat['monoalphabetic'].values()):.1f}% (GA)", "#059669"),
+        ("Homophonic CharAcc", max(v["mean_char_acc_pct"] for v in mat["homophonic_2to1"].values()) / 100.0, f"{max(v['mean_char_acc_pct'] for v in mat['homophonic_2to1'].values()):.1f}% (GA)", "#2563eb"),
+        ("MS408 SA DictHit", bm["ms408_locked_test_SA"]["latin_dict_hit_pct"] / 100.0, f"MS408={bm['ms408_locked_test_SA']['latin_dict_hit_pct']:.1f}% vs Shuf={bm['ms408_shuffled_null_SA']['latin_dict_hit_pct']:.1f}%", "#dc2626"),
+        ("CLIP RGB Locked MRR", r153["RGB_Full"]["locked_test_all"]["mrr"], f"MRR={r153['RGB_Full']['locked_test_all']['mrr']:.3f} (p={r153['RGB_Full']['locked_test_all']['perm_p']:.2f} null)", "#d97706"),
+        ("CLIP Gray Locked MRR", r153["Grayscale_PaintStripped"]["locked_test_all"]["mrr"], f"MRR={r153['Grayscale_PaintStripped']['locked_test_all']['mrr']:.3f} (p={r153['Grayscale_PaintStripped']['locked_test_all']['perm_p']:.2f} null)", "#64748b"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 24
+        bw = min(max(rv * 110.0, 6.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{escape(txt)}</text>')
+
+    # Panel C (Right): exp154 Agnostic Bayesian / MDL Tournament Across H1–H6
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Agnostic Bayesian / MDL Tournament H1–H6 (exp154–155)</text>')
+    h_ranked = sorted(r154["154_bayesian_mdl_tournament_H1_to_H6"].items(), key=lambda kv: -kv[1]["bayesian_posterior_prob"])
+    cx0 = 618.0
+    for idx, (hk, v) in enumerate(h_ranked):
+        yc = 122 + idx * 38
+        pr = v["bayesian_posterior_prob"]
+        bw = min(max(pr * 210.0, 4.0), 210.0)
+        col = "#059669" if idx == 0 else ("#2563eb" if idx == 1 else ("#7c3aed" if idx == 2 else "#94a3b8"))
+        short = hk.replace("_", " ")[:24]
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(short)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">P={pr:.3f} (E={v["composite_mdl_energy"]:.2f})</text>')
+    lines.append('  <line x1="480" y1="364" x2="882" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="388" class="val" style="font-size:8.0px;fill:#059669">• Phase 7 Farm Total: {r155["total_phase7_gpu_runs"]} GPU runs (72 A + 80 B + 50 C)</text>')
+    lines.append('  <text x="482" y="408" class="axis" style="font-size:7.8px;fill:#1e293b">• H5 (Hybrid Slot+Topic+Cache) + H3 (Notation/Slot Cipher) = 82.9% posterior</text>')
+    lines.append('  <text x="482" y="428" class="axis" style="font-size:7.8px;fill:#1e293b">• H1 (Standard Natural-Language Cipher) &amp; H2 (Constructed Lang) &lt; 1%</text>')
+    lines.append('  <text x="482" y="448" class="val" style="font-size:7.8px;fill:#2563eb">• Val-&gt;LockedTest gap = +0.021 b/ch (zero search overfitting)</text>')
+
+    lines.append('  <text x="28" y="504" class="note">Takeaway: Line-level latent VAE wins Track A (1.730 b/ch); blind Latin decipherment &amp; CLIP retrieval test null; hybrid structured/notation hypotheses dominate MDL.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -4651,6 +4780,13 @@ def generate_figures() -> list[Path]:
     r146 = json.loads((RESULTS_DIR / "exp146_slot_orthogonalized_pure_topics_and_external_alignment.json").read_text(encoding="utf-8"))
     r147 = json.loads((RESULTS_DIR / "exp147_authentic_natural_language_typology_and_agglutination.json").read_text(encoding="utf-8"))
     r148 = json.loads((RESULTS_DIR / "exp148_inductive_zero_eva_cache_and_visual_hapax.json").read_text(encoding="utf-8"))
+    r149 = json.loads((RESULTS_DIR / "exp149_logit_knn_lm_saliency_and_hapax_cooccurrence.json").read_text(encoding="utf-8"))
+    r150 = json.loads((RESULTS_DIR / "exp150_shorthand_notation_typology_and_currier_a_topics.json").read_text(encoding="utf-8"))
+    r151 = json.loads((RESULTS_DIR / "exp151_phase7_trackA_latent_script_farm.json").read_text(encoding="utf-8"))
+    r152 = json.loads((RESULTS_DIR / "exp152_phase7_trackB_neural_cipher_farm.json").read_text(encoding="utf-8"))
+    r153 = json.loads((RESULTS_DIR / "exp153_phase7_trackC_clip_image_text_farm.json").read_text(encoding="utf-8"))
+    r154 = json.loads((RESULTS_DIR / "exp154_phase7_bayesian_mdl_tournament.json").read_text(encoding="utf-8"))
+    r155 = json.loads((RESULTS_DIR / "exp155_phase7_capstone_registry.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -4688,6 +4824,8 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig33_exp135_138_binarized_zero_eva_gw_rope_window_and_pigment_em.svg", build_fig33_exp135_138(r135, r136, r137, r138)),
         (FIGURES_DIR / "fig34_exp139_143_inductive_zero_eva_typology_norm_gw_anchors_and_graduation.svg", build_fig34_exp139_143(r139, r140, r141, r142, r143)),
         (FIGURES_DIR / "fig35_exp144_148_hapax_reexam_loco_pure_topics_real_typology_and_pixel_cache.svg", build_fig35_exp144_148(r144, r145, r146, r147, r148)),
+        (FIGURES_DIR / "fig36_exp149_150_logit_knn_saliency_shorthand_notation_and_currier_a_topics.svg", build_fig36_exp149_150(r149, r150)),
+        (FIGURES_DIR / "fig37_exp151_155_phase7_202model_farm_and_bayesian_mdl_tournament.svg", build_fig37_exp151_155(r151, r152, r153, r154, r155)),
     ]
     written = []
     for path, content in outputs:

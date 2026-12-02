@@ -3,25 +3,25 @@
   "even_observed_subset_size": 107,
   "146A_slot_orthogonalized_pure_topic_axes": {
     "pure_axis_1": {
-      "slot_pos_spearman_r": -0.0342,
-      "even_fixed_axis_energy": 21.3629,
-      "even_fixed_axis_z": 39.44,
-      "even_fixed_axis_perm_p": 0.0,
-      "even_1to1_axis_abs_r": 0.7056,
-      "even_top3_best_abs_r": 0.7056,
+      "slot_pos_spearman_r": -0.0221,
+      "even_fixed_axis_energy": 20.3925,
+      "even_fixed_axis_z": 37.44,
+      "even_fixed_axis_perm_p": 0.001,
+      "even_1to1_axis_abs_r": 0.7044,
+      "even_top3_best_abs_r": 0.7044,
       "blind_even_section_means": {
-        "C": -0.0568,
-        "H": -0.0516,
-        "S": -0.0456,
-        "T": -0.0439
+        "C": -0.0885,
+        "H": -0.0821,
+        "S": -0.0765,
+        "T": -0.0741
       },
-      "blind_even_herbal_b_vs_recipes_p": 0.40660505129530145,
+      "blind_even_herbal_b_vs_recipes_p": 0.4810483233330789,
       "pos_pole_stems": [
         "sheor",
         "pchdy",
         "lor",
-        "fchedy",
-        "daiin"
+        "chedar",
+        "rain"
       ],
       "neg_pole_stems": [
         "chedy",
@@ -32,19 +32,19 @@
       ]
     },
     "pure_axis_2": {
-      "slot_pos_spearman_r": -0.0233,
-      "even_fixed_axis_energy": 4.4922,
-      "even_fixed_axis_z": 6.01,
-      "even_fixed_axis_perm_p": 0.002,
-      "even_1to1_axis_abs_r": 0.6354,
-      "even_top3_best_abs_r": 0.6354,
+      "slot_pos_spearman_r": -0.0483,
+      "even_fixed_axis_energy": 4.3633,
+      "even_fixed_axis_z": 5.92,
+      "even_fixed_axis_perm_p": 0.003,
+      "even_1to1_axis_abs_r": 0.6522,
+      "even_top3_best_abs_r": 0.6522,
       "blind_even_section_means": {
-        "C": 0.0268,
-        "H": -0.0101,
-        "S": 0.0181,
-        "T": -0.0023
+        "C": 0.0292,
+        "H": -0.0082,
+        "S": 0.0204,
+        "T": -0.0002
       },
-      "blind_even_herbal_b_vs_recipes_p": 0.00042655074972362334,
+      "blind_even_herbal_b_vs_recipes_p": 0.0002979954701326429,
       "pos_pole_stems": [
         "ain",
         "r",
@@ -55,30 +55,30 @@
       "neg_pole_stems": [
         "otal",
         "dy",
-        "tchedy",
         "chdy",
+        "tchedy",
         "kol"
       ]
     },
     "pure_axis_3": {
-      "slot_pos_spearman_r": -0.0156,
-      "even_fixed_axis_energy": 2.8324,
-      "even_fixed_axis_z": 3.5,
-      "even_fixed_axis_perm_p": 0.014,
-      "even_1to1_axis_abs_r": 0.423,
-      "even_top3_best_abs_r": 0.423,
+      "slot_pos_spearman_r": -0.0447,
+      "even_fixed_axis_energy": 2.8032,
+      "even_fixed_axis_z": 3.4,
+      "even_fixed_axis_perm_p": 0.02,
+      "even_1to1_axis_abs_r": 0.4267,
+      "even_top3_best_abs_r": 0.4267,
       "blind_even_section_means": {
-        "C": -0.0335,
-        "H": -0.0137,
-        "S": -0.0102,
-        "T": -0.0293
+        "C": -0.0354,
+        "H": -0.0161,
+        "S": -0.0121,
+        "T": -0.0316
       },
-      "blind_even_herbal_b_vs_recipes_p": 0.5836673142120433,
+      "blind_even_herbal_b_vs_recipes_p": 0.520883048117011,
       "pos_pole_stems": [
         "teedy",
         "dol",
-        "qokey",
         "ldy",
+        "qokey",
         "sheedy"
       ],
       "neg_pole_stems": [
@@ -90,7 +90,7 @@
       ]
     }
   },
-  "axis1_slot_pos_r": -0.0342,
-  "axis1_even_energy_z": 39.44,
-  "axis1_herbal_b_vs_recipes_p": 0.40660505129530145
+  "axis1_slot_pos_r": -0.0221,
+  "axis1_even_energy_z": 37.44,
+  "axis1_herbal_b_vs_recipes_p": 0.4810483233330789
 }

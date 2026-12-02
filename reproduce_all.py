@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v6.9.0)
-Executes all 143 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `docs/index.html` + `paper/numbers.tex` from scratch
-using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 34 vector SVGs in `figures/`.
+Master Reproducibility Runner (v7.0.0)
+Executes all 155 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `docs/index.html` + `paper/numbers.tex` from scratch
+using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 37 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
     python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~25–34 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp143, FDR/SHA-256 audit, 34 figures, viewer & paper sync from scratch
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp155, FDR/SHA-256 audit, 37 figures, viewer & paper sync from scratch
 """
 import argparse
 import json
@@ -164,6 +164,13 @@ from exp145_semantic_vs_meaningless_loco_benchmark import run_exp145
 from exp146_slot_orthogonalized_pure_topics_and_external_alignment import run_exp146
 from exp147_authentic_natural_language_typology_and_agglutination import run_exp147
 from exp148_inductive_zero_eva_cache_and_visual_hapax import run_exp148
+from exp149_logit_knn_lm_saliency_and_hapax_cooccurrence import run_exp149
+from exp150_shorthand_notation_typology_and_currier_a_topics import run_exp150
+from exp151_phase7_trackA_latent_script_farm import run_exp151
+from exp152_phase7_trackB_neural_cipher_farm import run_exp152
+from exp153_phase7_trackC_clip_image_text_farm import run_exp153
+from exp154_phase7_bayesian_mdl_tournament import run_exp154
+from exp155_phase7_capstone_registry import run_exp155
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -173,7 +180,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v6.9.0 — 148 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v7.0.0 — 155 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -182,7 +189,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp148 + FDR audit + 35 figures + viewer/paper sync from scratch.",
+        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp155 + FDR audit + 37 figures + viewer/paper sync from scratch.",
     )
     args = parser.parse_args()
 
@@ -191,7 +198,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 148-EXPERIMENT REPRODUCIBILITY SUITE (v6.9.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 155-EXPERIMENT REPRODUCIBILITY SUITE (v7.0.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -339,6 +346,13 @@ def main():
     r146 = run_exp146()
     r147 = run_exp147()
     r148 = run_exp148()
+    r149 = run_exp149()
+    r150 = run_exp150()
+    r151 = run_exp151()
+    r152 = run_exp152()
+    r153 = run_exp153()
+    r154 = run_exp154()
+    r155 = run_exp155()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -355,7 +369,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "6.9.0",
+        "version": "7.0.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -582,6 +596,13 @@ def main():
             "exp146_pure_axis1_even_1to1_r": r146["146A_slot_orthogonalized_pure_topic_axes"]["pure_axis_1"]["even_1to1_axis_abs_r"],
             "exp147_nearest_real_language_neural": r147["nearest_real_language_neural_2d"],
             "exp148_zero_eva_cache_p": r148["p_lag1_gt_cross_folio"],
+            "exp149_best_logit_knn_cnn_auroc": r149["best_logit_knn_cnn_auroc"],
+            "exp150_closest_system_overall": r150["closest_system_overall"],
+            "exp151_winning_latent_family": r151["winning_latent_family"],
+            "exp152_ms408_sa_dict_hit_pct": r152["ms408_sa_dict_hit_pct"],
+            "exp153_gray_locked_perm_p": r153["gray_locked_all_perm_p"],
+            "exp154_winning_hypothesis": r154["winning_hypothesis"],
+            "exp155_total_phase7_gpu_runs": r155["total_phase7_gpu_runs"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

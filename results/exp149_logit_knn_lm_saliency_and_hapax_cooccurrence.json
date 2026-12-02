@@ -1,0 +1,78 @@
+{
+  "gpu_device": "Tesla T4",
+  "149A_logit_knn_lm_and_cnn_saliency": {
+    "logit_knn_lm_ladder": {
+      "lambda_0.00": {
+        "cnn_critic_5fold_auroc": 0.9896,
+        "syn_mean_hapax_ratio": 0.84,
+        "syn_mean_char_H2": 1.7246
+      },
+      "lambda_0.20": {
+        "cnn_critic_5fold_auroc": 0.9851,
+        "syn_mean_hapax_ratio": 0.8524,
+        "syn_mean_char_H2": 1.7652
+      },
+      "lambda_0.35": {
+        "cnn_critic_5fold_auroc": 0.9843,
+        "syn_mean_hapax_ratio": 0.8458,
+        "syn_mean_char_H2": 1.7704
+      }
+    },
+    "top_cnn_saliency_4grams": [
+      {
+        "ngram": "pche",
+        "count": 22
+      },
+      {
+        "ngram": "ypch",
+        "count": 20
+      },
+      {
+        "ngram": "pcho",
+        "count": 13
+      },
+      {
+        "ngram": "ain ",
+        "count": 9
+      },
+      {
+        "ngram": "qoka",
+        "count": 8
+      },
+      {
+        "ngram": "thy ",
+        "count": 7
+      },
+      {
+        "ngram": "d sh",
+        "count": 7
+      },
+      {
+        "ngram": "aiin",
+        "count": 7
+      },
+      {
+        "ngram": "ytch",
+        "count": 7
+      },
+      {
+        "ngram": "kain",
+        "count": 7
+      },
+      {
+        "ngram": "kor ",
+        "count": 7
+      },
+      {
+        "ngram": "kol ",
+        "count": 6
+      }
+    ]
+  },
+  "149B_oov_hapax_contextual_cluster_prediction": {
+    "n_blind_even_oov_tokens_evaluated": 2510,
+    "oov_morph_to_known_neighbor_context_r": 0.0281,
+    "oov_morph_to_known_neighbor_context_p": 0.15922505678920032
+  },
+  "best_logit_knn_cnn_auroc": 0.9843
+}

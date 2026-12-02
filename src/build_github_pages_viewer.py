@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Builds `docs/index.html` — a single-file, zero-dependency GitHub Pages interactive viewer
-for the Voynich MS 408 Reproducibility Suite (v6.9.0):
+for the Voynich MS 408 Reproducibility Suite (v7.0.0):
   1. 569-Stem 6-State Hypothesis Ledger Explorer (searchable, filterable)
   2. Exp99 31-Item Human Rule Card Live Word Scorer
   3. Exp100 Calibrated 3-Folio Structural Reader (f2r, f72v3, f103r)
@@ -41,7 +41,7 @@ def build_viewer() -> Path:
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Voynich MS 408 — Interactive Structural Explorer (v6.9.0)</title>
+<title>Voynich MS 408 — Interactive Structural Explorer (v7.0.0)</title>
 <style>
 :root{{--bg:#0f172a;--card:#1e293b;--bd:#334155;--tx:#f1f5f9;--mut:#94a3b8;--acc:#38bdf8;--ok:#34d399;--warn:#fbbf24;--err:#f87171}}
 *{{box-sizing:border-box}} body{{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.55}}
@@ -73,7 +73,7 @@ a{{color:var(--acc);text-decoration:none}} a:hover{{text-decoration:underline}}
 <body>
 <div class="wrap">
   <h1>Voynich Manuscript (MS 408) — Interactive Structural Explorer</h1>
-  <p class="sub">v6.9.0 · 148 Reproducible Experiments · 35 Vector Figures · Zenodo DOI <a href="https://doi.org/10.5281/zenodo.24582518">10.5281/zenodo.24582518</a> · <a href="https://github.com/isaoooo/voynich-cryptanalysis-and-structure">GitHub Repository</a></p>
+  <p class="sub">v7.0.0 · 155 Reproducible Experiments · 37 Vector Figures · Zenodo DOI <a href="https://doi.org/10.5281/zenodo.24582518">10.5281/zenodo.24582518</a> · <a href="https://github.com/isaoooo/voynich-cryptanalysis-and-structure">GitHub Repository</a></p>
   <div class="banner"><strong>Epistemic Boundary:</strong> This interactive archive presents reproducible structural, codicological, neural-causal, and visual-glyph findings on Yale Beinecke MS 408. <strong>Zero historical plaintext words are claimed</strong>; all ledger confidence scores are hard-capped at <code>85/100</code> absent external bilingual cribs.</div>
 
   <div class="tabs">

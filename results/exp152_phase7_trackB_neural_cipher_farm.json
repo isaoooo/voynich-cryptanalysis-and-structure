@@ -1,0 +1,138 @@
+{
+  "gpu_device": "Tesla T4",
+  "n_trials": 80,
+  "cipher_x_solver_matrix": {
+    "monoalphabetic": {
+      "Simulated_Annealing": {
+        "mean_char_acc_pct": 32.39,
+        "mean_latin_dict_hit_pct": 0.83,
+        "mean_decoded_latin_bpc": 4.168
+      },
+      "Genetic_Algorithm": {
+        "mean_char_acc_pct": 59.69,
+        "mean_latin_dict_hit_pct": 4.34,
+        "mean_decoded_latin_bpc": 3.839
+      },
+      "Beam_Search_LM": {
+        "mean_char_acc_pct": 34.08,
+        "mean_latin_dict_hit_pct": 1.24,
+        "mean_decoded_latin_bpc": 4.18
+      },
+      "Soft_Sinkhorn_EM": {
+        "mean_char_acc_pct": 54.67,
+        "mean_latin_dict_hit_pct": 0.83,
+        "mean_decoded_latin_bpc": 4.407
+      },
+      "Neural_Cryptanalyst_Tr": {
+        "mean_char_acc_pct": 35.61,
+        "mean_latin_dict_hit_pct": 0.41,
+        "mean_decoded_latin_bpc": 4.762
+      }
+    },
+    "vigenere_p3": {
+      "Simulated_Annealing": {
+        "mean_char_acc_pct": 23.22,
+        "mean_latin_dict_hit_pct": 0.0,
+        "mean_decoded_latin_bpc": 5.315
+      },
+      "Genetic_Algorithm": {
+        "mean_char_acc_pct": 26.08,
+        "mean_latin_dict_hit_pct": 0.83,
+        "mean_decoded_latin_bpc": 5.123
+      },
+      "Beam_Search_LM": {
+        "mean_char_acc_pct": 27.58,
+        "mean_latin_dict_hit_pct": 0.41,
+        "mean_decoded_latin_bpc": 5.357
+      },
+      "Soft_Sinkhorn_EM": {
+        "mean_char_acc_pct": 26.78,
+        "mean_latin_dict_hit_pct": 0.0,
+        "mean_decoded_latin_bpc": 5.803
+      },
+      "Neural_Cryptanalyst_Tr": {
+        "mean_char_acc_pct": 20.39,
+        "mean_latin_dict_hit_pct": 0.41,
+        "mean_decoded_latin_bpc": 5.625
+      }
+    },
+    "homophonic_2to1": {
+      "Simulated_Annealing": {
+        "mean_char_acc_pct": 42.5,
+        "mean_latin_dict_hit_pct": 1.45,
+        "mean_decoded_latin_bpc": 4.114
+      },
+      "Genetic_Algorithm": {
+        "mean_char_acc_pct": 57.47,
+        "mean_latin_dict_hit_pct": 6.61,
+        "mean_decoded_latin_bpc": 3.854
+      },
+      "Beam_Search_LM": {
+        "mean_char_acc_pct": 52.81,
+        "mean_latin_dict_hit_pct": 3.93,
+        "mean_decoded_latin_bpc": 3.905
+      },
+      "Soft_Sinkhorn_EM": {
+        "mean_char_acc_pct": 54.67,
+        "mean_latin_dict_hit_pct": 0.83,
+        "mean_decoded_latin_bpc": 4.407
+      },
+      "Neural_Cryptanalyst_Tr": {
+        "mean_char_acc_pct": 30.86,
+        "mean_latin_dict_hit_pct": 0.21,
+        "mean_decoded_latin_bpc": 4.864
+      }
+    },
+    "slot_morpheme": {
+      "Simulated_Annealing": {
+        "mean_char_acc_pct": 7.32,
+        "mean_latin_dict_hit_pct": 0.6,
+        "mean_decoded_latin_bpc": 4.974
+      },
+      "Genetic_Algorithm": {
+        "mean_char_acc_pct": 7.99,
+        "mean_latin_dict_hit_pct": 0.81,
+        "mean_decoded_latin_bpc": 4.876
+      },
+      "Beam_Search_LM": {
+        "mean_char_acc_pct": 7.62,
+        "mean_latin_dict_hit_pct": 1.01,
+        "mean_decoded_latin_bpc": 4.642
+      },
+      "Soft_Sinkhorn_EM": {
+        "mean_char_acc_pct": 8.41,
+        "mean_latin_dict_hit_pct": 1.61,
+        "mean_decoded_latin_bpc": 4.992
+      },
+      "Neural_Cryptanalyst_Tr": {
+        "mean_char_acc_pct": 7.15,
+        "mean_latin_dict_hit_pct": 0.4,
+        "mean_decoded_latin_bpc": 5.213
+      }
+    }
+  },
+  "blind_ms408_vs_shuffled_null": {
+    "real_macer_latin_reference": {
+      "latin_bpc": 3.357,
+      "latin_dict_hit_pct": 63.64
+    },
+    "ms408_locked_test_SA": {
+      "latin_bpc": 3.884,
+      "latin_dict_hit_pct": 6.32
+    },
+    "ms408_shuffled_null_SA": {
+      "latin_bpc": 3.776,
+      "latin_dict_hit_pct": 5.79
+    },
+    "ms408_locked_test_Neural": {
+      "latin_bpc": 4.765,
+      "latin_dict_hit_pct": 1.58
+    },
+    "ms408_shuffled_null_Neural": {
+      "latin_bpc": 4.548,
+      "latin_dict_hit_pct": 0.53
+    }
+  },
+  "monoalphabetic_best_dict_hit_pct": 4.34,
+  "ms408_sa_dict_hit_pct": 6.32
+}

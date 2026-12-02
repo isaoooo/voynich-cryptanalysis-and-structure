@@ -1,0 +1,15 @@
+{
+  "total_phase7_gpu_runs": 202,
+  "trackA_runs": 72,
+  "trackB_trials": 80,
+  "trackC_clip_runs": 50,
+  "trackA_winner": "Hierarchical_Line_VAE",
+  "trackA_val_to_locked_test_gap_bpc": 0.0213,
+  "trackB_mono_vs_ms408_dict_hit": {
+    "monoalphabetic_latin_pct": 4.34,
+    "ms408_locked_sa_pct": 6.32
+  },
+  "trackC_gray_locked_perm_p": 0.5225,
+  "bayesian_mdl_winner": "H5_Hybrid_Dialect_Slot_Topic_Cache_System",
+  "bayesian_mdl_winner_prob": 0.4664
+}

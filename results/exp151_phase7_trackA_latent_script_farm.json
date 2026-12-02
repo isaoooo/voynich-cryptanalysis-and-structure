@@ -1,0 +1,66 @@
+{
+  "gpu_device": "Tesla T4",
+  "strict_3way_split": {
+    "TRAIN_Q": [
+      "A",
+      "C",
+      "E",
+      "G",
+      "I",
+      "K",
+      "M",
+      "O",
+      "Q"
+    ],
+    "VAL_Q": [
+      "B",
+      "D",
+      "F",
+      "H"
+    ],
+    "LOCKED_TEST_Q": [
+      "J",
+      "L",
+      "N",
+      "P",
+      "R",
+      "S",
+      "T"
+    ]
+  },
+  "n_gpu_runs": 72,
+  "family_winners_locked_test": {
+    "Byte_Char_Transformer": {
+      "best_cfg": "d=192_L=3_s=1",
+      "val_bpc": 2.0753,
+      "locked_test_bpc": 1.9279
+    },
+    "BPE_Subword_LM": {
+      "best_cfg": "merges=75_V=101_s=2",
+      "val_bpc": 2.0563,
+      "locked_test_bpc": 1.9275
+    },
+    "Discrete_VQVAE_Glyphs": {
+      "best_cfg": "K=64_s=1",
+      "val_bpc": 3.4173,
+      "locked_test_bpc": 3.2702
+    },
+    "MDL_Segmental_Morpheme_LM": {
+      "best_cfg": "minc=120_s=2",
+      "val_bpc": 2.1433,
+      "locked_test_bpc": 2.0939
+    },
+    "Hierarchical_Line_VAE": {
+      "best_cfg": "z=32_s=2",
+      "val_bpc": 1.7083,
+      "locked_test_bpc": 1.7296
+    },
+    "Neural_HMM": {
+      "best_cfg": "K=6_s=1",
+      "val_bpc": 3.8458,
+      "locked_test_bpc": 4.0109
+    }
+  },
+  "winning_latent_family": "Hierarchical_Line_VAE",
+  "winning_locked_test_bpc": 1.7296
+}

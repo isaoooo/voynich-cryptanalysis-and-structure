@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 149):
+        for i in range(1, 156):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -253,6 +253,8 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig33_exp135_138_binarized_zero_eva_gw_rope_window_and_pigment_em.svg",
             "figures/fig34_exp139_143_inductive_zero_eva_typology_norm_gw_anchors_and_graduation.svg",
             "figures/fig35_exp144_148_hapax_reexam_loco_pure_topics_real_typology_and_pixel_cache.svg",
+            "figures/fig36_exp149_150_logit_knn_saliency_shorthand_notation_and_currier_a_topics.svg",
+            "figures/fig37_exp151_155_phase7_202model_farm_and_bayesian_mdl_tournament.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -293,6 +295,9 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg",
                         "figures/fig33_exp135_138_binarized_zero_eva_gw_rope_window_and_pigment_em.svg",
                         "figures/fig34_exp139_143_inductive_zero_eva_typology_norm_gw_anchors_and_graduation.svg",
+                        "figures/fig35_exp144_148_hapax_reexam_loco_pure_topics_real_typology_and_pixel_cache.svg",
+                        "figures/fig36_exp149_150_logit_knn_saliency_shorthand_notation_and_currier_a_topics.svg",
+                        "figures/fig37_exp151_155_phase7_202model_farm_and_bayesian_mdl_tournament.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -933,6 +938,11 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             r147["147A_authentic_9corpus_typology_and_grammar"]["MS408_Voynich"]["effective_rank"],
             r147["147A_authentic_9corpus_typology_and_grammar"]["Turkish_Agglutinative_Real"]["effective_rank"] - 8.0,
         )
+        r150 = json.loads((ROOT / "results/exp150_shorthand_notation_typology_and_currier_a_topics.json").read_text(encoding="utf-8"))
+        self.assertGreater(r150["150B_currier_a_pure_topic_axes"]["currierA_pure_axis_1"]["even_energy_z"], 10.0)
+
+        r155 = json.loads((ROOT / "results/exp155_phase7_capstone_registry.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(r155["total_phase7_gpu_runs"], 200)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

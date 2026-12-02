@@ -163,6 +163,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r144 = load("exp144_folio_hapax_anatomy_and_graduation_reexam.json")
     r146 = load("exp146_slot_orthogonalized_pure_topics_and_external_alignment.json")
     r148 = load("exp148_inductive_zero_eva_cache_and_visual_hapax.json")
+    r149 = load("exp149_logit_knn_lm_saliency_and_hapax_cooccurrence.json")
+    r150 = load("exp150_shorthand_notation_typology_and_currier_a_topics.json")
+    r153 = load("exp153_phase7_trackC_clip_image_text_farm.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -409,6 +412,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp146A_pure_slot_free_axis1_even_energy_perm", "positive_claim", max(float(r146["146A_slot_orthogonalized_pure_topic_axes"]["pure_axis_1"]["even_fixed_axis_perm_p"]), 1.0 / 1001.0)),
         ("exp146A_pure_slot_free_axis2_herbal_vs_recipes_mw", "positive_claim", float(r146["146A_slot_orthogonalized_pure_topic_axes"]["pure_axis_2"]["blind_even_herbal_b_vs_recipes_p"])),
         ("exp148_inductive_zero_eva_cache_lag1_gt_cross_null", "null_result", float(r148["p_lag1_gt_cross_folio"])),
+        ("exp149B_oov_morph_to_known_neighbor_context_null", "null_result", float(r149["149B_oov_hapax_contextual_cluster_prediction"]["oov_morph_to_known_neighbor_context_p"])),
+        ("exp150B_currierA_pure_slot_free_axis1_even_energy_perm", "positive_claim", float(r150["150B_currier_a_pure_topic_axes"]["currierA_pure_axis_1"]["even_energy_perm_p"])),
+        ("exp150B_currierA_pure_slot_free_axis2_even_energy_perm", "positive_claim", float(r150["150B_currier_a_pure_topic_axes"]["currierA_pure_axis_2"]["even_energy_perm_p"])),
+        ("exp153_clip_grayscale_locked_test_perm_null", "null_result", float(r153["gray_locked_all_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

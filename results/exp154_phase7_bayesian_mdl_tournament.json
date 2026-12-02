@@ -1,0 +1,63 @@
+{
+  "154_bayesian_mdl_tournament_H1_to_H6": {
+    "H1_Natural_Language_Cipher": {
+      "description": "Natural medieval language (Latin/Vernacular) encrypted via substitution/polyalphabetic/homophonic cipher",
+      "locked_bpc_proxy": 3.884,
+      "typology_4d_dist": 2.704,
+      "structural_penalty_bits": 1.8,
+      "key_evidence": "SA Latin DictHit=6.3% vs ShufNull=5.8%",
+      "composite_mdl_energy": 6.36,
+      "bayesian_posterior_prob": 0.0001
+    },
+    "H2_Constructed_Morpheme_Language": {
+      "description": "Constructed / planned agglutinative or morpheme-regular language (Esperanto-like)",
+      "locked_bpc_proxy": 2.696,
+      "typology_4d_dist": 2.4353,
+      "structural_penalty_bits": 0.95,
+      "key_evidence": "Nearest real language in Exp147 (Esperanto), yet MS408 fill is 3.7x denser",
+      "composite_mdl_energy": 4.2548,
+      "bayesian_posterior_prob": 0.0057
+    },
+    "H3_Structured_Notation_or_Slot_Cipher": {
+      "description": "Structured symbolic recording / shorthand / taxonomic code / slot-indexed productive ledger cipher",
+      "locked_bpc_proxy": 1.6252,
+      "typology_4d_dist": 0.8061,
+      "structural_penalty_bits": 0.35,
+      "key_evidence": "Closest system in Exp150: ABC_Musical_Notation",
+      "composite_mdl_energy": 2.1767,
+      "bayesian_posterior_prob": 0.3627
+    },
+    "H4_Meaningless_Regular_Generator": {
+      "description": "Meaningless rule-based generator (5-slot + 13.2-line cache + Pitman-Yor hapax)",
+      "locked_bpc_proxy": 2.0796,
+      "typology_4d_dist": 1.65,
+      "structural_penalty_bits": 0.9,
+      "key_evidence": "Caught at 1D-CNN AUROC >= 0.973 (Exp144); cannot explain Exp146 pure topic axes (z=+37.4)",
+      "composite_mdl_energy": 3.3921,
+      "bayesian_posterior_prob": 0.0319
+    },
+    "H5_Hybrid_Dialect_Slot_Topic_Cache_System": {
+      "description": "Hybrid multi-mechanism system: 2 dialects + autonomous 1-line 5-slot + productive sub-stems + slot-free topic axes + local cache",
+      "locked_bpc_proxy": 1.7296,
+      "typology_4d_dist": 0.6852,
+      "structural_penalty_bits": 0.15,
+      "key_evidence": "Best Locked-Test BPC=1.7296 (Hierarchical_Line_VAE) + Exp146 pure topic axes",
+      "composite_mdl_energy": 2.0509,
+      "bayesian_posterior_prob": 0.4664
+    },
+    "H6_Alternative_NonEVA_Latent_Segmentation": {
+      "description": "EVA segmentation itself is suboptimal; an unsupervised latent unit (BPE / VQ-VAE / MDL / Neural-HMM) yields cleaner encoding",
+      "locked_bpc_proxy": 1.9275,
+      "typology_4d_dist": 1.4,
+      "structural_penalty_bits": 0.4,
+      "key_evidence": "Track A Locked Test: Byte=1.9279 vs BPE=1.9275 vs MDL=2.0939",
+      "composite_mdl_energy": 2.6775,
+      "bayesian_posterior_prob": 0.1332
+    }
+  },
+  "winning_hypothesis": "H5_Hybrid_Dialect_Slot_Topic_Cache_System",
+  "winning_posterior_prob": 0.4664,
+  "runner_up_hypothesis": "H3_Structured_Notation_or_Slot_Cipher",
+  "runner_up_posterior_prob": 0.3627,
+  "clip_multimodal_note": "Track C Grayscale Locked-Test CLIP perm p = 0.5225 (Currier-A controlled p = 0.5225)"
+}

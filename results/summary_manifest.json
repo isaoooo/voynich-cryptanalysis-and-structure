@@ -1,5 +1,5 @@
 {
-  "version": "6.9.0",
+  "version": "7.0.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -177,7 +177,7 @@
     "exp98_surviving_M1000_bonferroni": 6,
     "exp99_human_card_label_vs_p0_auroc": 0.8994,
     "exp100_replicated_stem_count": 134,
-    "audit_positive_claims_surviving_bh_fdr_005": 154,
+    "audit_positive_claims_surviving_bh_fdr_005": 156,
     "exp101_blind_even_ary_eos_fisher_p": 0.008723038159013341,
     "exp102_axis2_domain_orth_oov_r": 0.1932,
     "exp103_rosette_9disc_mantel_r": -0.013,
@@ -226,6 +226,13 @@
     "exp145_loco_semantic_vs_meaningless_auroc": 0.4636,
     "exp146_pure_axis1_even_1to1_r": 0.7056,
     "exp147_nearest_real_language_neural": "Esperanto_Constructed_Real",
-    "exp148_zero_eva_cache_p": 0.3806338922138059
+    "exp148_zero_eva_cache_p": 0.3806338922138059,
+    "exp149_best_logit_knn_cnn_auroc": 0.9843,
+    "exp150_closest_system_overall": "ABC_Musical_Notation",
+    "exp151_winning_latent_family": "Hierarchical_Line_VAE",
+    "exp152_ms408_sa_dict_hit_pct": 6.32,
+    "exp153_gray_locked_perm_p": 0.5225,
+    "exp154_winning_hypothesis": "H5_Hybrid_Dialect_Slot_Topic_Cache_System",
+    "exp155_total_phase7_gpu_runs": 202
   }
 }

@@ -1,0 +1,50 @@
+{
+  "gpu_device": "Tesla T4",
+  "n_clip_runs": 50,
+  "n_paired_folios": 136,
+  "n_locked_test": 4,
+  "RGB_Full": {
+    "n_runs": 25,
+    "best_cfg": "dp=64_tau=0.3_s=0",
+    "val_mrr": 0.173,
+    "locked_test_all": {
+      "n": 4,
+      "r1": 0.0,
+      "r5": 1.0,
+      "mrr": 0.375,
+      "null_mrr": 0.5166,
+      "perm_p": 0.8192
+    },
+    "locked_test_currierA_controlled": {
+      "n": 4,
+      "r1": 0.0,
+      "r5": 1.0,
+      "mrr": 0.375,
+      "null_mrr": 0.5166,
+      "perm_p": 0.8192
+    }
+  },
+  "Grayscale_PaintStripped": {
+    "n_runs": 25,
+    "best_cfg": "dp=64_tau=0.3_s=0",
+    "val_mrr": 0.1628,
+    "locked_test_all": {
+      "n": 4,
+      "r1": 0.25,
+      "r5": 1.0,
+      "mrr": 0.5208,
+      "null_mrr": 0.5257,
+      "perm_p": 0.5225
+    },
+    "locked_test_currierA_controlled": {
+      "n": 4,
+      "r1": 0.25,
+      "r5": 1.0,
+      "mrr": 0.5208,
+      "null_mrr": 0.5257,
+      "perm_p": 0.5225
+    }
+  },
+  "gray_locked_all_perm_p": 0.5225,
+  "gray_locked_currierA_perm_p": 0.5225
+}

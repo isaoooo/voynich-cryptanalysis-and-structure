@@ -95,7 +95,15 @@ def run_exp146() -> dict:
     cov_e = np.column_stack([pos_vec_e, pos_vec_e ** 2])
     S_e = _pure_sim(co_e, cov_e)
 
-    # First check: project out pos from the eigenvectors themselves via Gram-Schmidt if needed
+    # Explicit Gram-Schmidt orthogonalization helper against [1, pos, pos^2]
+    X_orth_o = np.column_stack([np.ones(n), pos_vec_o, pos_vec_o ** 2])
+    Q_orth_o, _ = np.linalg.qr(X_orth_o)
+
+    def _project_orth(v: np.ndarray) -> np.ndarray:
+        v_o = v - Q_orth_o @ (Q_orth_o.T @ v)
+        nrm = float(np.linalg.norm(v_o))
+        return v_o / (nrm + 1e-12)
+
     evals_o, evecs_o = np.linalg.eigh(S_o)
     evecs_o = evecs_o[:, np.argsort(evals_o)[::-1]]
     evals_e, evecs_e = np.linalg.eigh(S_e)
@@ -106,23 +114,25 @@ def run_exp146() -> dict:
 
     axes_res = {}
     for k in range(3):
-        v_o = evecs_o[:, k].copy()
+        # Strictly Gram-Schmidt orthogonalize eigenvector against [1, pos, pos^2]!
+        v_o = _project_orth(evecs_o[:, k].copy())
         # Exact linear+quadratic slot correlation check
         r_pos_o = float(spearmanr(v_o, pos_vec_o)[0])
-        # Direct fixed-axis Rayleigh / projection replication: how well does Odd axis k explain Even co-occurrence variance?
-        # Compare v_o^T S_e v_o against 1,000 random unit vectors orthogonal to pos!
+        # Direct fixed-axis Rayleigh / projection replication against 1,000 random unit vectors
+        # ALSO strictly orthogonalized to [1, pos, pos^2] (zero null-distribution mismatch!)
         obs_energy = float(v_o @ S_e @ v_o)
         rng = np.random.default_rng(14600 + k)
         null_e = []
         for _ in range(1000):
-            u = rng.normal(size=n); u /= np.linalg.norm(u)
+            u = _project_orth(rng.normal(size=n))
             null_e.append(float(u @ S_e @ u))
         z_energy = (obs_energy - float(np.mean(null_e))) / (float(np.std(null_e)) + 1e-8)
-        p_energy = float(np.mean([ne >= obs_energy for ne in null_e]))
+        p_energy = float((sum(1 for ne in null_e if ne >= obs_energy) + 1) / (len(null_e) + 1))
 
-        # Direct 1-to-1 alignment with Even's top-3 axes (on Odd-selected stems observed in Even)
-        r_1to1 = abs(float(spearmanr(v_o[obs_e_mask], evecs_e[obs_e_mask, k])[0]))
-        best_r3 = max(abs(float(spearmanr(v_o[obs_e_mask], evecs_e[obs_e_mask, j])[0])) for j in range(3))
+        # Direct 1-to-1 alignment with Even's strictly orthogonalized top-3 axes
+        v_e_k = _project_orth(evecs_e[:, k].copy())
+        r_1to1 = abs(float(spearmanr(v_o[obs_e_mask], v_e_k[obs_e_mask])[0]))
+        best_r3 = max(abs(float(spearmanr(v_o[obs_e_mask], _project_orth(evecs_e[:, j])[obs_e_mask])[0])) for j in range(3))
 
         # Section mapping on Blind Even folios (Balneo vs Recipes vs Herbal-B)!
         sec_scores = defaultdict(list)
