@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 34: Strictly Inductive Zero-EVA Visual Grammar (exp139), Cross-Typological Writing-System Map (exp140), Rank-Normalized GW &amp; Residual Topics (exp141), Multi-Cipher Soft-EM &amp; Anchor Diversity (exp142), and Final Graduation Critic (exp143)">
+  <title>Figure 34: Strictly Inductive Zero-EVA Visual Grammar (exp139), Cross-Typological Writing-System Map (exp140), Rank-Normalized GW &amp; Residual Topics (exp141), Multi-Cipher Soft-EM &amp; Anchor Diversity (exp142), and Final Graduation Critic (exp143)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 34 — Inductive Zero-EVA (exp139), Typology Map (exp140), Norm-GW (exp141), Soft-EM Anchors (exp142) &amp; Graduation Critic (exp143)</text>
+  <text x="28" y="53" class="note">Odd-only frozen DINOv2 visual clusters, 8-typology writing-system map, rank-normalized GW, held-out multi-cipher EM, and final adversarial critic.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Strictly Inductive Odd-Only Zero-EVA (exp139)</text>
+  <text x="144.0" y="116" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">K=25 Blind InLine</text>
+  <rect x="152.0" y="107" width="76.9" height="9" rx="2" fill="#059669"/>
+  <text x="233.9" y="116" class="val" style="font-size:7.3px">+0.1747b (Wrap p=0.60)</text>
+  <text x="144.0" y="137" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">K=40 Blind InLine</text>
+  <rect x="152.0" y="128" width="39.1" height="9" rx="2" fill="#2563eb"/>
+  <text x="196.1" y="137" class="val" style="font-size:7.3px">+0.0889b (Wrap p=0.28)</text>
+  <text x="144.0" y="158" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">K=40 Blind Slot</text>
+  <rect x="152.0" y="149" width="40.2" height="9" rx="2" fill="#7c3aed"/>
+  <text x="197.2" y="158" class="val" style="font-size:7.3px">r=+0.0658 (p=9.6e-03)</text>
+  <text x="144.0" y="179" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">K=40 Visual OOV</text>
+  <rect x="152.0" y="170" width="47.1" height="9" rx="2" fill="#0284c7"/>
+  <text x="204.1" y="179" class="val" style="font-size:7.3px">r=+0.0771 (n=352)</text>
+  <line x1="38" y1="198" x2="438" y2="198" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="218" class="val" style="font-size:7.8px;fill:#059669">• Odd-only frozen K=40 centroids (sha=6bc601e1a7): ZERO Even exposure</text>
+  <text x="40" y="238" class="axis" style="font-size:7.8px;fill:#1e293b">• Zero-EVA K=40 Neural BPC: Intact=4.090 | WordShuf=4.139 | LineShuf=4.141</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. 8-Typology Writing-System Map (exp140)</text>
+  <text x="144.0" y="324" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">MS408 Voynich</text>
+  <rect x="152.0" y="315" width="42.6" height="9" rx="2" fill="#059669"/>
+  <text x="199.6" y="324" class="val" style="font-size:7.3px">BPC=1.961 | Rank=13.6</text>
+  <text x="144.0" y="345" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Medieval Abbreviat</text>
+  <rect x="152.0" y="336" width="73.9" height="9" rx="2" fill="#2563eb"/>
+  <text x="230.9" y="345" class="val" style="font-size:7.3px">BPC=3.125 | Rank=23.5</text>
+  <text x="144.0" y="366" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Semitic Abjad Cons</text>
+  <rect x="152.0" y="357" width="61.4" height="9" rx="2" fill="#2563eb"/>
+  <text x="218.4" y="366" class="val" style="font-size:7.3px">BPC=3.110 | Rank=19.5</text>
+  <text x="144.0" y="387" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Macer Latin Inflec</text>
+  <rect x="152.0" y="378" width="76.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="233.6" y="387" class="val" style="font-size:7.3px">BPC=2.995 | Rank=24.4</text>
+  <line x1="38" y1="406" x2="438" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="426" class="val" style="font-size:7.8px;fill:#2563eb">• Nearest non-MS408 typology in (BPC, EffRank) space: Constructed_Asemic_Book</text>
+  <text x="40" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• Includes real Mandarin Pinyin, Chinese Bencao, Abbreviated Latin, Abjad &amp; Agglutinative</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Held-Out Multi-Cipher Soft-EM &amp; Anchors (exp142)</text>
+  <text x="586.0" y="116" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Bijective HeldOut</text>
+  <rect x="594.0" y="107" width="67.4" height="9" rx="2" fill="#059669"/>
+  <text x="666.4" y="116" class="val" style="font-size:7.3px">Top3=61.3% (Top1=26.1%)</text>
+  <text x="586.0" y="137" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Homophonic 2:1</text>
+  <rect x="594.0" y="128" width="72.7" height="9" rx="2" fill="#2563eb"/>
+  <text x="671.7" y="137" class="val" style="font-size:7.3px">Top3=66.0% (Top1=50.1%)</text>
+  <text x="586.0" y="158" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Random Null</text>
+  <rect x="594.0" y="149" width="46.2" height="9" rx="2" fill="#64748b"/>
+  <text x="645.2" y="158" class="val" style="font-size:7.3px">Top3=42.0% (Top1=6.6%)</text>
+  <text x="586.0" y="179" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">k=5 Anchors (Unanc)</text>
+  <rect x="594.0" y="170" width="76.7" height="9" rx="2" fill="#7c3aed"/>
+  <text x="675.7" y="179" class="val" style="font-size:7.3px">Single=69.8% | Div=67.5%</text>
+  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="218" class="axis" style="font-size:7.8px;fill:#1e293b">• Exp141 Rank-Norm GW (mean_D=0.500): Closest = Apicius_Recipes</text>
+  <text x="482" y="238" class="val" style="font-size:7.8px;fill:#059669">• Strictly disjoint 3-way Soft-EM separates real ciphers (61–66% Top-3) from null (42%)</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Final Graduation Adversarial Critic (exp143)</text>
+  <text x="586.0" y="328" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Memoryless Unigram</text>
+  <rect x="594.0" y="319" width="105.2" height="9" rx="2" fill="#dc2626"/>
+  <text x="704.2" y="328" class="val" style="font-size:7.3px">AUROC=0.9565 (easy to spot)</text>
+  <text x="586.0" y="352" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Dialect + 5-Slot</text>
+  <rect x="594.0" y="343" width="87.1" height="9" rx="2" fill="#2563eb"/>
+  <text x="686.1" y="352" class="val" style="font-size:7.3px">AUROC=0.7922 (-0.164 drop!)</text>
+  <text x="586.0" y="376" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Grad: Slot+13.2L Cch</text>
+  <rect x="594.0" y="367" width="88.6" height="9" rx="2" fill="#059669"/>
+  <text x="687.6" y="376" class="val" style="font-size:7.3px">AUROC=0.8055 (resid: hapax)</text>
+  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="426" class="val" style="font-size:7.8px;fill:#2563eb">• Dialect+5-Slot+Cache closes H2 &amp; Lag-1 cache, leaving folio hapax novelty (d=0.74)</text>
+  <text x="482" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• Honest graduation verdict: structural laws explain most variance; open-class novelty remains</text>
+  <text x="28" y="502" class="note">Takeaway: Strictly inductive Odd-only Zero-EVA confirms visual invariants; graduation critic pins remaining residual to folio-specific hapax novelty.</text>
+</svg>

@@ -1,0 +1,125 @@
+{
+  "gpu_device": "Tesla T4",
+  "total_runtime_sec": 112.2,
+  "GPU_139_strictly_inductive_zero_eva": {
+    "n_odd_binarized_glyphs": 5182,
+    "n_even_binarized_glyphs": 2371,
+    "inductive_quantization": {
+      "K=25": {
+        "frozen_odd_centroids_sha256": "2e0912ea79adb0ac",
+        "even_inline_excess_mi_bits": 0.17475,
+        "even_inline_perm_p": 0.00249,
+        "even_wrap_excess_mi_bits": -0.01317,
+        "even_wrap_perm_p": 0.5985,
+        "even_wrap_retention_pct": -7.54,
+        "inductive_slot_all_n": 1547,
+        "inductive_slot_all_r": 0.0682,
+        "inductive_slot_all_p": 0.007329479474581551,
+        "inductive_slot_oov_n": 275,
+        "inductive_slot_oov_r": 0.06,
+        "inductive_slot_oov_p": 0.32140671643749846
+      },
+      "K=40": {
+        "frozen_odd_centroids_sha256": "6bc601e1a793fb76",
+        "even_inline_excess_mi_bits": 0.08894,
+        "even_inline_perm_p": 0.00249,
+        "even_wrap_excess_mi_bits": 0.01823,
+        "even_wrap_perm_p": 0.28429,
+        "even_wrap_retention_pct": 20.5,
+        "inductive_slot_all_n": 1547,
+        "inductive_slot_all_r": 0.0658,
+        "inductive_slot_all_p": 0.00962554499663595,
+        "inductive_slot_oov_n": 352,
+        "inductive_slot_oov_r": 0.0771,
+        "inductive_slot_oov_p": 0.14860862073089198
+      },
+      "K=60": {
+        "frozen_odd_centroids_sha256": "ff3b152e49b4ef70",
+        "even_inline_excess_mi_bits": 0.06985,
+        "even_inline_perm_p": 0.00249,
+        "even_wrap_excess_mi_bits": 0.02579,
+        "even_wrap_perm_p": 0.24688,
+        "even_wrap_retention_pct": 36.92,
+        "inductive_slot_all_n": 1547,
+        "inductive_slot_all_r": 0.0735,
+        "inductive_slot_all_p": 0.0038324334304070617,
+        "inductive_slot_oov_n": 424,
+        "inductive_slot_oov_r": 0.0506,
+        "inductive_slot_oov_p": 0.2986468602761187
+      }
+    },
+    "zero_eva_k40_neural_bpc": {
+      "blind_even_intact_bpc": 4.09,
+      "intra_line_word_shuf_bpc": 4.1393,
+      "inter_line_shuf_bpc": 4.1405
+    }
+  },
+  "GPU_140_cross_typological_map": {
+    "MS408_Voynich": {
+      "vocab_size": 42,
+      "blind_bpc": 1.9606,
+      "effective_rank": 13.55
+    },
+    "Macer_Latin_Inflected": {
+      "vocab_size": 26,
+      "blind_bpc": 2.9953,
+      "effective_rank": 24.38
+    },
+    "Medieval_Abbreviated_Latin": {
+      "vocab_size": 27,
+      "blind_bpc": 3.1246,
+      "effective_rank": 23.52
+    },
+    "Semitic_Abjad_Consonantal": {
+      "vocab_size": 23,
+      "blind_bpc": 3.1101,
+      "effective_rank": 19.53
+    },
+    "Agglutinative_Suffix_Stack": {
+      "vocab_size": 15,
+      "blind_bpc": 1.4945,
+      "effective_rank": 11.29
+    },
+    "Mandarin_Pinyin_Syllabic": {
+      "vocab_size": 20926,
+      "blind_bpc": 10.4386,
+      "effective_rank": 2.04
+    },
+    "Chinese_Bencao_Logographic": {
+      "vocab_size": 3094,
+      "blind_bpc": 7.4151,
+      "effective_rank": 67.79
+    },
+    "Constructed_Asemic_Book": {
+      "vocab_size": 22,
+      "blind_bpc": 1.9651,
+      "effective_rank": 10.86
+    }
+  },
+  "GPU_141_rank_normalized_gw": {
+    "Macer_Floridus_11c": {
+      "rank_norm_gw_dist": 0.114704,
+      "mean_D": 0.4889
+    },
+    "Apicius_Recipes": {
+      "rank_norm_gw_dist": 0.097311,
+      "mean_D": 0.4889
+    },
+    "Pliny_NatHist": {
+      "rank_norm_gw_dist": 0.108185,
+      "mean_D": 0.4889
+    },
+    "Isidore_Herbs": {
+      "rank_norm_gw_dist": 0.108426,
+      "mean_D": 0.4889
+    },
+    "Vitruvius_Arch_NegCtrl": {
+      "rank_norm_gw_dist": 0.108022,
+      "mean_D": 0.4889
+    },
+    "Null_Shuffled_MS408": {
+      "rank_norm_gw_dist": 0.108576,
+      "mean_D": 0.4889
+    }
+  }
+}

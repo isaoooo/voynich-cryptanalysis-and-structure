@@ -1,0 +1,74 @@
+{
+  "142A_strictly_heldout_multicipher_soft_em": {
+    "bijective": {
+      "heldout_token_n": 924,
+      "heldout_top1_pct": 26.08,
+      "heldout_top3_pct": 61.26,
+      "mean_posterior_entropy_bits": 3.708
+    },
+    "homophonic_2to1": {
+      "heldout_token_n": 645,
+      "heldout_top1_pct": 50.08,
+      "heldout_top3_pct": 66.05,
+      "mean_posterior_entropy_bits": 3.762
+    },
+    "random_null": {
+      "heldout_token_n": 926,
+      "heldout_top1_pct": 6.59,
+      "heldout_top3_pct": 42.01,
+      "mean_posterior_entropy_bits": 4.262
+    }
+  },
+  "142B_anchor_diversity_phase_transition": {
+    "k=0": {
+      "single_role": {
+        "unanchored_top1_pct": 26.08,
+        "unanchored_top3_pct": 61.26
+      },
+      "role_diverse": {
+        "unanchored_top1_pct": 26.08,
+        "unanchored_top3_pct": 61.26
+      }
+    },
+    "k=2": {
+      "single_role": {
+        "unanchored_top1_pct": 24.66,
+        "unanchored_top3_pct": 61.93
+      },
+      "role_diverse": {
+        "unanchored_top1_pct": 44.92,
+        "unanchored_top3_pct": 59.6
+      }
+    },
+    "k=5": {
+      "single_role": {
+        "unanchored_top1_pct": 26.36,
+        "unanchored_top3_pct": 69.77
+      },
+      "role_diverse": {
+        "unanchored_top1_pct": 34.03,
+        "unanchored_top3_pct": 67.51
+      }
+    },
+    "k=10": {
+      "single_role": {
+        "unanchored_top1_pct": 44.53,
+        "unanchored_top3_pct": 68.59
+      },
+      "role_diverse": {
+        "unanchored_top1_pct": 62.57,
+        "unanchored_top3_pct": 65.36
+      }
+    },
+    "k=15": {
+      "single_role": {
+        "unanchored_top1_pct": 50.89,
+        "unanchored_top3_pct": 50.89
+      },
+      "role_diverse": {
+        "unanchored_top1_pct": 50.89,
+        "unanchored_top3_pct": 50.89
+      }
+    }
+  }
+}

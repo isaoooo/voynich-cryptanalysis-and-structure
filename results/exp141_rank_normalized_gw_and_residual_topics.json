@@ -1,0 +1,110 @@
+{
+  "gpu_device": "Tesla T4",
+  "141A_rank_normalized_gw": {
+    "Macer_Floridus_11c": {
+      "rank_norm_gw_dist": 0.114704,
+      "mean_D": 0.4889
+    },
+    "Apicius_Recipes": {
+      "rank_norm_gw_dist": 0.097311,
+      "mean_D": 0.4889
+    },
+    "Pliny_NatHist": {
+      "rank_norm_gw_dist": 0.108185,
+      "mean_D": 0.4889
+    },
+    "Isidore_Herbs": {
+      "rank_norm_gw_dist": 0.108426,
+      "mean_D": 0.4889
+    },
+    "Vitruvius_Arch_NegCtrl": {
+      "rank_norm_gw_dist": 0.108022,
+      "mean_D": 0.4889
+    },
+    "Null_Shuffled_MS408": {
+      "rank_norm_gw_dist": 0.108576,
+      "mean_D": 0.4889
+    }
+  },
+  "closest_corpus_rank_norm_gw": "Apicius_Recipes",
+  "141B_residual_currierB_topic_axes": {
+    "n_shared_stems": 96,
+    "axes": {
+      "axis_1": {
+        "max_abs_spearman_vs_even_top5": 0.6003,
+        "pos_pole": [
+          "ain",
+          "al",
+          "aiiin",
+          "cheor"
+        ],
+        "neg_pole": [
+          "oty",
+          "qoty",
+          "kam",
+          "otal"
+        ]
+      },
+      "axis_2": {
+        "max_abs_spearman_vs_even_top5": 0.3525,
+        "pos_pole": [
+          "qo",
+          "rain",
+          "ldy",
+          "lol"
+        ],
+        "neg_pole": [
+          "sheor",
+          "pchdy",
+          "chdy",
+          "dam"
+        ]
+      },
+      "axis_3": {
+        "max_abs_spearman_vs_even_top5": 0.2646,
+        "pos_pole": [
+          "chedar",
+          "oiin",
+          "fchedy",
+          "keed"
+        ],
+        "neg_pole": [
+          "cheor",
+          "aiin",
+          "kam",
+          "kaiin"
+        ]
+      },
+      "axis_4": {
+        "max_abs_spearman_vs_even_top5": 0.2476,
+        "pos_pole": [
+          "sheckhy",
+          "raiin",
+          "oiin",
+          "okey"
+        ],
+        "neg_pole": [
+          "rain",
+          "kshedy",
+          "kair",
+          "char"
+        ]
+      },
+      "axis_5": {
+        "max_abs_spearman_vs_even_top5": 0.2276,
+        "pos_pole": [
+          "pchdy",
+          "sheor",
+          "lor",
+          "oiin"
+        ],
+        "neg_pole": [
+          "ody",
+          "kair",
+          "cheky",
+          "sheckhy"
+        ]
+      }
+    }
+  }
+}

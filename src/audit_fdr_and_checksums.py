@@ -159,6 +159,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r134 = load("exp134_constrained_em_decipherment_and_prereg_semantic.json")
     r135 = load("exp135_binarized_zero_eva_visual_grammar.json")
     r138 = load("exp138_pigment_palette_and_soft_em_audit.json")
+    r139 = load("exp139_strictly_inductive_zero_eva.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -398,6 +399,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp135A_binarized_zero_eva_line_wrap_reset_null", "null_result", float(r135["135_binarized_zero_eva_visual_grammar"]["line_wrap_perm_p"])),
         ("exp135B_binarized_zero_eva_visual_slot_spearman", "positive_claim", float(r135["135_binarized_zero_eva_visual_grammar"]["visual_slot_all_even_p"])),
         ("exp138A_scribe1_herbal_pigment_palette_fdr_null", "null_result", float(r138["138A_scribe1_herbal_pigment_palette_audit"]["min_bh_fdr_q"])),
+        ("exp139A_inductive_zero_eva_k40_inline_perm", "positive_claim", float(r139["139_strictly_inductive_zero_eva"]["inductive_quantization"]["K=40"]["even_inline_perm_p"])),
+        ("exp139A_inductive_zero_eva_k40_wrap_reset_null", "null_result", float(r139["139_strictly_inductive_zero_eva"]["inductive_quantization"]["K=40"]["even_wrap_perm_p"])),
+        ("exp139B_inductive_zero_eva_k40_slot_all_spearman", "positive_claim", float(r139["139_strictly_inductive_zero_eva"]["inductive_quantization"]["K=40"]["inductive_slot_all_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

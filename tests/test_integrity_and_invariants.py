@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 139):
+        for i in range(1, 144):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -251,6 +251,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg",
             "figures/fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg",
             "figures/fig33_exp135_138_binarized_zero_eva_gw_rope_window_and_pigment_em.svg",
+            "figures/fig34_exp139_143_inductive_zero_eva_typology_norm_gw_anchors_and_graduation.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -290,6 +291,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg",
                         "figures/fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg",
                         "figures/fig33_exp135_138_binarized_zero_eva_gw_rope_window_and_pigment_em.svg",
+                        "figures/fig34_exp139_143_inductive_zero_eva_typology_norm_gw_anchors_and_graduation.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -903,6 +905,22 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r138 = json.loads((ROOT / "results/exp138_pigment_palette_and_soft_em_audit.json").read_text(encoding="utf-8"))
         self.assertEqual(r138["138A_scribe1_herbal_pigment_palette_audit"]["n_top50_stems_surviving_bh_fdr_005"], 0)
         self.assertGreater(r138["138B_many_to_many_soft_sinkhorn_em"]["PosCtrl_Encrypted_Macer"]["top3_recall_pct"], 45.0)
+
+        r139 = json.loads((ROOT / "results/exp139_strictly_inductive_zero_eva.json").read_text(encoding="utf-8"))
+        self.assertLess(r139["139_strictly_inductive_zero_eva"]["inductive_quantization"]["K=40"]["even_inline_perm_p"], 0.01)
+
+        r142 = json.loads((ROOT / "results/exp142_multicipher_blind_soft_em_and_anchor_diversity.json").read_text(encoding="utf-8"))
+        self.assertGreater(
+            r142["142A_strictly_heldout_multicipher_soft_em"]["bijective"]["heldout_top3_pct"],
+            r142["142A_strictly_heldout_multicipher_soft_em"]["random_null"]["heldout_top3_pct"] + 10.0,
+        )
+
+        r143 = json.loads((ROOT / "results/exp143_final_graduation_generator_and_adversarial_critic.json").read_text(encoding="utf-8"))
+        self.assertLess(
+            r143["adversarial_critic_5fold_auroc"]["Final_Graduation_SubClause_Cache13"]["auroc"],
+            r143["adversarial_critic_5fold_auroc"]["Memoryless_Unigram_Baseline"]["auroc"],
+        )
+        self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
         cr_path = ROOT / "src/verify_core_claims_cleanroom.py"

@@ -1,5 +1,5 @@
 {
-  "version": "6.7.0",
+  "version": "6.8.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -177,7 +177,7 @@
     "exp98_surviving_M1000_bonferroni": 6,
     "exp99_human_card_label_vs_p0_auroc": 0.8994,
     "exp100_replicated_stem_count": 134,
-    "audit_positive_claims_surviving_bh_fdr_005": 150,
+    "audit_positive_claims_surviving_bh_fdr_005": 152,
     "exp101_blind_even_ary_eos_fisher_p": 0.008723038159013341,
     "exp102_axis2_domain_orth_oov_r": 0.1932,
     "exp103_rosette_9disc_mantel_r": -0.013,
@@ -216,6 +216,11 @@
     "exp135_binarized_zero_eva_inline_mi": 0.15271,
     "exp136_gw_closest_corpus": "Null_Shuffled_MS408",
     "exp137_rope_w512_bpc": 1.86942,
-    "exp138_pigment_fdr_hits": 0
+    "exp138_pigment_fdr_hits": 0,
+    "exp139_inductive_k40_inline_mi": 0.08894,
+    "exp140_nearest_typology": "Constructed_Asemic_Book",
+    "exp141_rank_norm_gw_closest": "Apicius_Recipes",
+    "exp142_bijective_heldout_top3_pct": 61.26,
+    "exp143_graduation_auroc": 0.8055
   }
 }

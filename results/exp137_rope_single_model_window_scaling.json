@@ -1,6 +1,7 @@
 {
   "gpu_device": "Tesla T4",
   "n_params": 1793706,
+  "train_ctx_len": 512,
   "window_bpc": {
     "W=16": 1.94831,
     "W=32": 1.9213,
@@ -12,7 +13,7 @@
   },
   "marginal_gains_bpc": {
     "W16_to_W64": 0.05295,
-    "W64_to_W256": 0.02112,
-    "W256_to_W1024": -0.05903
+    "W64_to_W512": 0.02594,
+    "W512_to_W1024_extrapolation_beyond_train_ctx": -0.06385
   }
 }

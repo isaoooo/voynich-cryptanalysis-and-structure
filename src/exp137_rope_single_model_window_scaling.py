@@ -24,18 +24,19 @@ def run_exp137() -> dict:
         print(f"  {k:6s} -> Blind Even BPC = {v:.5f} b/ch")
 
     g_16_to_64 = round(wb["W=16"] - wb["W=64"], 5)
-    g_64_to_256 = round(wb["W=64"] - wb["W=256"], 5)
-    g_256_to_1024 = round(wb["W=256"] - wb["W=1024"], 5)
-    print(f"  Marginal Gains: 16->64 = {g_16_to_64:+.5f} | 64->256 = {g_64_to_256:+.5f} | 256->1024 = {g_256_to_1024:+.5f} b/ch")
+    g_64_to_512 = round(wb["W=64"] - wb["W=512"], 5)
+    g_512_to_1024 = round(wb["W=512"] - wb["W=1024"], 5)
+    print(f"  Marginal Gains: 16->64 = {g_16_to_64:+.5f} | 64->512 = {g_64_to_512:+.5f} | 512->1024 (RoPE extrapolation beyond ctx=512) = {g_512_to_1024:+.5f} b/ch")
 
     out = {
         "gpu_device": gpu["gpu_device"],
         "n_params": g["n_params"],
+        "train_ctx_len": 512,
         "window_bpc": wb,
         "marginal_gains_bpc": {
             "W16_to_W64": g_16_to_64,
-            "W64_to_W256": g_64_to_256,
-            "W256_to_W1024": g_256_to_1024,
+            "W64_to_W512": g_64_to_512,
+            "W512_to_W1024_extrapolation_beyond_train_ctx": g_512_to_1024,
         },
     }
     (ROOT / "results/exp137_rope_single_model_window_scaling.json").write_text(json.dumps(out, indent=2), encoding="utf-8")

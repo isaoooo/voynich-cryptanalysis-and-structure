@@ -1,0 +1,69 @@
+{
+  "n_blind_even_folios": 74,
+  "adversarial_critic_5fold_auroc": {
+    "Memoryless_Unigram_Baseline": {
+      "auroc": 0.9565,
+      "top_residual_cohen_d": [
+        [
+          "line_final_m_pct",
+          1.259
+        ],
+        [
+          "char_H2",
+          1.009
+        ],
+        [
+          "cache_lag1_jaccard",
+          0.712
+        ],
+        [
+          "adj_exact_repeat",
+          0.686
+        ]
+      ]
+    },
+    "FiveSlot_Procedural_NoCache": {
+      "auroc": 0.7922,
+      "top_residual_cohen_d": [
+        [
+          "line_final_m_pct",
+          0.939
+        ],
+        [
+          "adj_exact_repeat",
+          0.426
+        ],
+        [
+          "hapax_ratio",
+          0.284
+        ],
+        [
+          "ttr",
+          0.175
+        ]
+      ]
+    },
+    "Final_Graduation_SubClause_Cache13": {
+      "auroc": 0.8055,
+      "top_residual_cohen_d": [
+        [
+          "hapax_ratio",
+          0.742
+        ],
+        [
+          "line_final_m_pct",
+          0.688
+        ],
+        [
+          "ttr",
+          0.4
+        ],
+        [
+          "cache_lag1_jaccard",
+          0.255
+        ]
+      ]
+    }
+  },
+  "auroc_reduction_vs_slot_only": -0.0133
+}

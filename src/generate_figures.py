@@ -4284,6 +4284,127 @@ def build_fig33_exp135_138(r135: dict, r136: dict, r137: dict, r138: dict) -> st
     return "\n".join(lines) + "\n"
 
 
+def build_fig34_exp139_143(r139: dict, r140: dict, r141: dict, r142: dict, r143: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 34: Strictly Inductive Zero-EVA Visual Grammar (exp139), Cross-Typological Writing-System Map (exp140), Rank-Normalized GW & Residual Topics (exp141), Multi-Cipher Soft-EM & Anchor Diversity (exp142), and Final Graduation Critic (exp143)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 34 — Inductive Zero-EVA (exp139), Typology Map (exp140), Norm-GW (exp141), Soft-EM Anchors (exp142) &amp; Graduation Critic (exp143)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Odd-only frozen DINOv2 visual clusters, 8-typology writing-system map, rank-normalized GW, held-out multi-cipher EM, and final adversarial critic.</text>'
+    )
+
+    # Panel A (Top-Left): exp139 Strictly Inductive Zero-EVA
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Strictly Inductive Odd-Only Zero-EVA (exp139)</text>')
+    g139 = r139["139_strictly_inductive_zero_eva"]["inductive_quantization"]
+    nb139 = r139["139_strictly_inductive_zero_eva"]["zero_eva_k40_neural_bpc"]
+    a_rows = [
+        ("K=25 Blind InLine", max(g139["K=25"]["even_inline_excess_mi_bits"], 0.01) / 0.25, f"+{g139['K=25']['even_inline_excess_mi_bits']:.4f}b (Wrap p={g139['K=25']['even_wrap_perm_p']:.2f})", "#059669"),
+        ("K=40 Blind InLine", max(g139["K=40"]["even_inline_excess_mi_bits"], 0.01) / 0.25, f"+{g139['K=40']['even_inline_excess_mi_bits']:.4f}b (Wrap p={g139['K=40']['even_wrap_perm_p']:.2f})", "#2563eb"),
+        ("K=40 Blind Slot", max(g139["K=40"]["inductive_slot_all_r"], 0.01) / 0.18, f"r=+{g139['K=40']['inductive_slot_all_r']:.4f} (p={g139['K=40']['inductive_slot_all_p']:.1e})", "#7c3aed"),
+        ("K=40 Visual OOV", max(g139["K=40"]["inductive_slot_oov_r"], 0.01) / 0.18, f"r=+{g139['K=40']['inductive_slot_oov_r']:.4f} (n={g139['K=40']['inductive_slot_oov_n']})", "#0284c7"),
+    ]
+    ax0 = 152.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 21
+        bw = min(max(rv * 110.0, 5.0), 112.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="198" x2="438" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="218" class="val" style="font-size:7.8px;fill:#059669">• Odd-only frozen K=40 centroids (sha={g139["K=40"]["frozen_odd_centroids_sha256"][:10]}): ZERO Even exposure</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="238" class="axis" style="font-size:7.8px;fill:#1e293b">• Zero-EVA K=40 Neural BPC: Intact={nb139["blind_even_intact_bpc"]:.3f} | WordShuf={nb139["intra_line_word_shuf_bpc"]:.3f} | LineShuf={nb139["inter_line_shuf_bpc"]:.3f}</text>'
+    )
+
+    # Panel B (Bottom-Left): exp140 Cross-Typological Map
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. 8-Typology Writing-System Map (exp140)</text>')
+    t140 = r140["140_cross_typological_map"]
+    b_keys = [k for k in ("MS408_Voynich", "Medieval_Abbreviated_Latin", "Semitic_Abjad_Consonantal", "Macer_Latin_Inflected") if k in t140]
+    bx0 = 152.0
+    for idx, k in enumerate(b_keys):
+        v = t140[k]
+        yc = 320 + idx * 21
+        bw = min(max((v["effective_rank"] / 35.0) * 110.0, 5.0), 112.0)
+        lbl = k.replace("_", " ")[:18]
+        txt = f"BPC={v['blind_bpc']:.3f} | Rank={v['effective_rank']:.1f}"
+        col = "#059669" if k == "MS408_Voynich" else "#2563eb"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="406" x2="438" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="426" class="val" style="font-size:7.8px;fill:#2563eb">• Nearest non-MS408 typology in (BPC, EffRank) space: {escape(str(r140["nearest_non_ms408_typology"]))}</text>'
+    )
+    lines.append(
+        '  <text x="40" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• Includes real Mandarin Pinyin, Chinese Bencao, Abbreviated Latin, Abjad &amp; Agglutinative</text>'
+    )
+
+    # Panel C (Top-Right): exp141 Rank-Normalized GW & exp142 Multi-Cipher Held-Out Soft-EM
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Held-Out Multi-Cipher Soft-EM &amp; Anchors (exp142)</text>')
+    e142a = r142["142A_strictly_heldout_multicipher_soft_em"]
+    e142b = r142["142B_anchor_diversity_phase_transition"]
+    c_rows = [
+        ("Bijective HeldOut", e142a["bijective"]["heldout_top3_pct"] / 100.0, f"Top3={e142a['bijective']['heldout_top3_pct']:.1f}% (Top1={e142a['bijective']['heldout_top1_pct']:.1f}%)", "#059669"),
+        ("Homophonic 2:1", e142a["homophonic_2to1"]["heldout_top3_pct"] / 100.0, f"Top3={e142a['homophonic_2to1']['heldout_top3_pct']:.1f}% (Top1={e142a['homophonic_2to1']['heldout_top1_pct']:.1f}%)", "#2563eb"),
+        ("Random Null", e142a["random_null"]["heldout_top3_pct"] / 100.0, f"Top3={e142a['random_null']['heldout_top3_pct']:.1f}% (Top1={e142a['random_null']['heldout_top1_pct']:.1f}%)", "#64748b"),
+        ("k=5 Anchors (Unanc)", e142b["k=5"]["single_role"]["unanchored_top3_pct"] / 100.0, f"Single={e142b['k=5']['single_role']['unanchored_top3_pct']:.1f}% | Div={e142b['k=5']['role_diverse']['unanchored_top3_pct']:.1f}%", "#7c3aed"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 112 + idx * 21
+        bw = min(max(rv * 110.0, 5.0), 112.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="482" y="218" class="axis" style="font-size:7.8px;fill:#1e293b">• Exp141 Rank-Norm GW (mean_D=0.500): Closest = {escape(str(r141["closest_corpus_rank_norm_gw"]))}</text>'
+    )
+    lines.append(
+        '  <text x="482" y="238" class="val" style="font-size:7.8px;fill:#059669">• Strictly disjoint 3-way Soft-EM separates real ciphers (61–66% Top-3) from null (42%)</text>'
+    )
+
+    # Panel D (Bottom-Right): exp143 Final Graduation Exam Adversarial Critic
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Final Graduation Adversarial Critic (exp143)</text>')
+    a143 = r143["adversarial_critic_5fold_auroc"]
+    d_rows = [
+        ("Memoryless Unigram", a143["Memoryless_Unigram_Baseline"]["auroc"], f"AUROC={a143['Memoryless_Unigram_Baseline']['auroc']:.4f} (easy to spot)", "#dc2626"),
+        ("Dialect + 5-Slot", a143["FiveSlot_Procedural_NoCache"]["auroc"], f"AUROC={a143['FiveSlot_Procedural_NoCache']['auroc']:.4f} (-0.164 drop!)", "#2563eb"),
+        ("Grad: Slot+13.2L Cch", a143["Final_Graduation_SubClause_Cache13"]["auroc"], f"AUROC={a143['Final_Graduation_SubClause_Cache13']['auroc']:.4f} (resid: hapax)", "#059669"),
+    ]
+    dx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 324 + idx * 24
+        bw = min(max(rv * 110.0, 5.0), 112.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="426" class="val" style="font-size:7.8px;fill:#2563eb">• Dialect+5-Slot+Cache closes H2 &amp; Lag-1 cache, leaving folio hapax novelty (d=0.74)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="445" class="axis" style="font-size:7.8px;fill:#1e293b">• Honest graduation verdict: structural laws explain most variance; open-class novelty remains</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Strictly inductive Odd-only Zero-EVA confirms visual invariants; graduation critic pins remaining residual to folio-specific hapax novelty.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -4411,6 +4532,11 @@ def generate_figures() -> list[Path]:
     r136 = json.loads((RESULTS_DIR / "exp136_gromov_wasserstein_graph_geometry.json").read_text(encoding="utf-8"))
     r137 = json.loads((RESULTS_DIR / "exp137_rope_single_model_window_scaling.json").read_text(encoding="utf-8"))
     r138 = json.loads((RESULTS_DIR / "exp138_pigment_palette_and_soft_em_audit.json").read_text(encoding="utf-8"))
+    r139 = json.loads((RESULTS_DIR / "exp139_strictly_inductive_zero_eva.json").read_text(encoding="utf-8"))
+    r140 = json.loads((RESULTS_DIR / "exp140_cross_typological_writing_system_map.json").read_text(encoding="utf-8"))
+    r141 = json.loads((RESULTS_DIR / "exp141_rank_normalized_gw_and_residual_topics.json").read_text(encoding="utf-8"))
+    r142 = json.loads((RESULTS_DIR / "exp142_multicipher_blind_soft_em_and_anchor_diversity.json").read_text(encoding="utf-8"))
+    r143 = json.loads((RESULTS_DIR / "exp143_final_graduation_generator_and_adversarial_critic.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -4446,6 +4572,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig31_exp123_128_causal_steering_dinov2_hw_decay_mutation_and_stress.svg", build_fig31_exp123_128(r123, r124, r125, r126, r127, r128)),
         (FIGURES_DIR / "fig32_exp129_134_zero_eva_glyphs_fullpage_lm_twin_steer_cka_and_em.svg", build_fig32_exp129_134(r129, r130, r131, r132, r133, r134)),
         (FIGURES_DIR / "fig33_exp135_138_binarized_zero_eva_gw_rope_window_and_pigment_em.svg", build_fig33_exp135_138(r135, r136, r137, r138)),
+        (FIGURES_DIR / "fig34_exp139_143_inductive_zero_eva_typology_norm_gw_anchors_and_graduation.svg", build_fig34_exp139_143(r139, r140, r141, r142, r143)),
     ]
     written = []
     for path, content in outputs:

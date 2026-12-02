@@ -1,0 +1,54 @@
+{
+  "gpu_device": "Tesla T4",
+  "140_cross_typological_map": {
+    "MS408_Voynich": {
+      "vocab_size": 42,
+      "blind_bpc": 1.9606,
+      "effective_rank": 13.55,
+      "dist_2d_to_ms408": 0.0
+    },
+    "Macer_Latin_Inflected": {
+      "vocab_size": 26,
+      "blind_bpc": 2.9953,
+      "effective_rank": 24.38,
+      "dist_2d_to_ms408": 2.9957
+    },
+    "Medieval_Abbreviated_Latin": {
+      "vocab_size": 27,
+      "blind_bpc": 3.1246,
+      "effective_rank": 23.52,
+      "dist_2d_to_ms408": 3.0652
+    },
+    "Semitic_Abjad_Consonantal": {
+      "vocab_size": 23,
+      "blind_bpc": 3.1101,
+      "effective_rank": 19.53,
+      "dist_2d_to_ms408": 2.5915
+    },
+    "Agglutinative_Suffix_Stack": {
+      "vocab_size": 15,
+      "blind_bpc": 1.4945,
+      "effective_rank": 11.29,
+      "dist_2d_to_ms408": 1.036
+    },
+    "Mandarin_Pinyin_Syllabic": {
+      "vocab_size": 20926,
+      "blind_bpc": 10.4386,
+      "effective_rank": 2.04,
+      "dist_2d_to_ms408": 17.1115
+    },
+    "Chinese_Bencao_Logographic": {
+      "vocab_size": 3094,
+      "blind_bpc": 7.4151,
+      "effective_rank": 67.79,
+      "dist_2d_to_ms408": 15.3846
+    },
+    "Constructed_Asemic_Book": {
+      "vocab_size": 22,
+      "blind_bpc": 1.9651,
+      "effective_rank": 10.86,
+      "dist_2d_to_ms408": 0.5381
+    }
+  },
+  "nearest_non_ms408_typology": "Constructed_Asemic_Book"
+}
