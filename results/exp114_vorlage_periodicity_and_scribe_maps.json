@@ -1,0 +1,148 @@
+{
+  "114A_vorlage_line_width_periodicity": {
+    "Scribe_1": {
+      "n_paragraphs_ge25w": 209,
+      "lag1_immediate_cluster_z": -0.62,
+      "peak_vorlage_lag_4_to_18": 12,
+      "peak_vorlage_z": 2.74,
+      "max_lag_corrected_perm_p": 0.0919
+    },
+    "Scribe_2": {
+      "n_paragraphs_ge25w": 149,
+      "lag1_immediate_cluster_z": -0.6,
+      "peak_vorlage_lag_4_to_18": 8,
+      "peak_vorlage_z": 1.81,
+      "max_lag_corrected_perm_p": 0.5185
+    },
+    "Scribe_3": {
+      "n_paragraphs_ge25w": 232,
+      "lag1_immediate_cluster_z": 3.25,
+      "peak_vorlage_lag_4_to_18": 15,
+      "peak_vorlage_z": 1.39,
+      "max_lag_corrected_perm_p": 0.8152
+    }
+  },
+  "114B_cross_scribe_key_conversion_audit": {
+    "Scribe1_vs_Scribe2": {
+      "n_matched_functional_twins_cos_ge_045": 86,
+      "share_explained_by_1char_key_substitution": 0.0116,
+      "top_1char_substitutions": [
+        {
+          "rule": "o->e",
+          "count": 1
+        }
+      ],
+      "sample_twins": [
+        {
+          "from": "cfhy",
+          "to": "shedaiin",
+          "ctx_cos": 0.828,
+          "edit_dist": 8
+        },
+        {
+          "from": "chain",
+          "to": "sheey",
+          "ctx_cos": 0.459,
+          "edit_dist": 4
+        },
+        {
+          "from": "chan",
+          "to": "otey",
+          "ctx_cos": 0.584,
+          "edit_dist": 4
+        },
+        {
+          "from": "char",
+          "to": "tar",
+          "ctx_cos": 0.497,
+          "edit_dist": 2
+        },
+        {
+          "from": "chear",
+          "to": "ol",
+          "ctx_cos": 0.662,
+          "edit_dist": 5
+        }
+      ]
+    },
+    "Scribe2_vs_Scribe3": {
+      "n_matched_functional_twins_cos_ge_045": 36,
+      "share_explained_by_1char_key_substitution": 0.0,
+      "top_1char_substitutions": [],
+      "sample_twins": [
+        {
+          "from": "checkhy",
+          "to": "air",
+          "ctx_cos": 0.56,
+          "edit_dist": 7
+        },
+        {
+          "from": "cheeky",
+          "to": "air",
+          "ctx_cos": 0.555,
+          "edit_dist": 6
+        },
+        {
+          "from": "cheky",
+          "to": "air",
+          "ctx_cos": 0.485,
+          "edit_dist": 5
+        },
+        {
+          "from": "ckhdy",
+          "to": "cheody",
+          "ctx_cos": 0.628,
+          "edit_dist": 3
+        },
+        {
+          "from": "cphey",
+          "to": "al",
+          "ctx_cos": 0.496,
+          "edit_dist": 5
+        }
+      ]
+    },
+    "Scribe1_vs_Scribe3": {
+      "n_matched_functional_twins_cos_ge_045": 79,
+      "share_explained_by_1char_key_substitution": 0.0253,
+      "top_1char_substitutions": [
+        {
+          "rule": "d->l",
+          "count": 1
+        }
+      ],
+      "sample_twins": [
+        {
+          "from": "cfhy",
+          "to": "sheeky",
+          "ctx_cos": 0.899,
+          "edit_dist": 5
+        },
+        {
+          "from": "chan",
+          "to": "ar",
+          "ctx_cos": 0.625,
+          "edit_dist": 3
+        },
+        {
+          "from": "cheodal",
+          "to": "arol",
+          "ctx_cos": 0.629,
+          "edit_dist": 5
+        },
+        {
+          "from": "cheor",
+          "to": "kedar",
+          "ctx_cos": 0.512,
+          "edit_dist": 4
+        },
+        {
+          "from": "cho",
+          "to": "shedain",
+          "ctx_cos": 0.601,
+          "edit_dist": 6
+        }
+      ]
+    }
+  }
+}

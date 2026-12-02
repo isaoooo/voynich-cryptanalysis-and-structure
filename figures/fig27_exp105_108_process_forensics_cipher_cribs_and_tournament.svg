@@ -18,9 +18,9 @@
   <text x="150.0" y="118" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Pre-Alter Clean w_j-1</text>
   <rect x="158.0" y="109" width="90.9" height="9.5" rx="2" fill="#dc2626"/>
   <text x="253.9" y="118" class="val" style="font-size:7.5px">2.693 vs 2.583 b/ch (p=0.0085)</text>
-  <text x="150.0" y="142" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Comma &#x27;,&#x27; vs &#x27;.&#x27; Surp</text>
-  <rect x="158.0" y="133" width="94.9" height="9.5" rx="2" fill="#059669"/>
-  <text x="257.9" y="142" class="val" style="font-size:7.5px">10.54b vs &#x27;.&#x27; 11.64b (p=1.3e-29)</text>
+  <text x="150.0" y="142" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Comma 4-5c Matched</text>
+  <rect x="158.0" y="133" width="76.6" height="9.5" rx="2" fill="#64748b"/>
+  <text x="239.6" y="142" class="val" style="font-size:7.5px">2.271 vs &#x27;.&#x27; 2.266 b/ch (p=0.238 NS)</text>
   <text x="150.0" y="166" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Even d=1 Slot Infl.</text>
   <rect x="158.0" y="157" width="76.6" height="9.5" rx="2" fill="#2563eb"/>
   <text x="239.6" y="166" class="val" style="font-size:7.5px">56.73% (3928/6924, p=1.9e-29)</text>

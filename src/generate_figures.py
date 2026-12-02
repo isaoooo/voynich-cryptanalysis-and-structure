@@ -3390,7 +3390,7 @@ def build_fig27_exp105_108(r105: dict, r106: dict, r107: dict, r108: dict) -> st
     b105 = r105["105B_scribe_d1_near_duplicate_forensics"]
     a_rows = [
         ("Pre-Alter Clean w_j-1", a105["clean_predecessor_before_alter_bpc"] / 4.0, f"{a105['clean_predecessor_before_alter_bpc']:.3f} vs {a105['clean_predecessor_baseline_bpc']:.3f} b/ch (p={a105['mw_p_clean_predecessor_before_alter']:.4f})", "#dc2626"),
-        ("Comma ',' vs '.' Surp", a105["comma_gap_mean_surprisal_bits"] / 15.0, f"{a105['comma_gap_mean_surprisal_bits']:.2f}b vs '.' {a105['dot_gap_mean_surprisal_bits']:.2f}b (p={a105['mw_p_comma_lt_dot_fluent_chunking']:.1e})", "#059669"),
+        ("Comma 4-5c Matched", a105["comma_len45_matched_bpc"] / 4.0, f"{a105['comma_len45_matched_bpc']:.3f} vs '.' {a105['dot_len45_matched_bpc']:.3f} b/ch (p={a105['mw_p_comma_len45_bpc_lt_dot']:.3f} NS)", "#64748b"),
         ("Even d=1 Slot Infl.", b105["blind_even_quire_d1_slot_concordance_rate"], f"{100*b105['blind_even_quire_d1_slot_concordance_rate']:.2f}% (3928/6924, p={b105['blind_even_quire_d1_binom_p']:.1e})", "#2563eb"),
     ]
     ax0 = 158.0
@@ -3509,6 +3509,146 @@ def build_fig27_exp105_108(r105: dict, r106: dict, r107: dict, r108: dict) -> st
     return "\n".join(lines) + "\n"
 
 
+def build_fig28_exp109_114(r109: dict, r110: dict, r111: dict, r112: dict, r113: dict, r114: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 28: GPU Causal Transformer Primitive BPE Audit (exp109), Quill Ink-Dip Cycle & Blind Organ Counts (exp110-111), Zodiac 30-Day Number Anchors (exp112), Encrypted Macer Ground-Truth Patients (exp113), and Vorlage Periodicity & Cross-Scribe Key Conversion (exp114)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 28 — GPU Transformer BPE (exp109), Ink-Dip &amp; Organs (exp110-111), Numbers (exp112), Patients (exp113) &amp; Vorlage (exp114)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Colab T4 neural tokenization audit, physical ink-dip &amp; blind organ counts, Zodiac 30-day slots, encrypted Macer calibration, and exemplar/scribe audits.</text>'
+    )
+
+    # Panel A (Top-Left): exp109 GPU Causal Transformer BPE MDL Sweep & Primitive OOV
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. GPU Transformer BPE Sweep &amp; Primitive Glyph Audit (exp109)</text>')
+    a109 = r109["109A_colab_gpu_transformer_bpe_sweep"]
+    b109 = r109["109B_primitive_glyph_bpe35_structural_invariance"]
+    a_rows = [
+        ("MS 408 Raw EVA (m=0)", a109["ms408_raw_eva_tr_bpc"] / 3.2, f"Tr={a109['ms408_raw_eva_tr_bpc']:.4f} b/ch (H2=2.14b; lowest)", "#059669"),
+        ("MS 408 BPE-35 (H2=Lat)", a109["ms408_bpe35_tr_bpc"] / 3.2, f"Tr={a109['ms408_bpe35_tr_bpc']:.4f} b/ch (H2=3.38b == Macer)", "#2563eb"),
+        ("Macer Latin Best (m=110)", a109["macer_best_bpe110_tr_bpc"] / 3.2, f"Tr={a109['macer_best_bpe110_tr_bpc']:.4f} b/ch (+0.49b over MS408)", "#d97706"),
+        ("Dante Italian (m=110)", a109["dante_best_bpe110_tr_bpc"] / 3.2, f"Tr={a109['dante_best_bpe110_tr_bpc']:.4f} b/ch (+0.97b over MS408)", "#dc2626"),
+    ]
+    ax0 = 158.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 21
+        bw = min(max(rv * 110.0, 6.0), 108.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="198" x2="438" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="216" class="val" style="font-size:8.0px;fill:#059669">• H2-Matched BPE-35 OOV Ridge r={b109["primitive_oov_ridge_r"]:+.4f} (p={b109["primitive_oov_perm_p_5000x"]:.5f}) | OMP k=1={b109["primitive_omp"]["k=1"]["pct_of_full"]:.1f}%</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="234" class="axis" style="font-size:7.9px;fill:#1e293b">• BPE-35 Exact CE: Intact {b109["primitive_intact_bpc"]:.4f} vs Shuf {b109["primitive_shuf_words_bpc"]:.4f} vs Rev {b109["primitive_rev_words_bpc"]:.4f} b/raw_ch</text>'
+    )
+    lines.append(
+        '  <text x="40" y="252" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Low MS 408 neural b/ch is NOT an EVA over-segmentation artifact (Tesla T4 GPU)</text>'
+    )
+
+    # Panel B (Bottom-Left): exp110 Ink-Dip, exp111 Blind Organs & exp112 Zodiac Number Anchors
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Ink-Dip (exp110), Blind Organs (exp111) &amp; Numbers (exp112)</text>')
+    a110 = r110["110A_validated_sync_pages_ink_dip_audit"]
+    a111 = r111["111A_blind_herbal_organ_counts"]
+    b111 = r111["111B_page_layout_geometry"]
+    a112 = r112["112A_zodiac_30day_nymph_slot_alignment"]
+    b112 = r112["112B_countable_diagram_elements_vs_labels"]
+    b_rows = [
+        ("Dip M3 Surprisal", a110["dip_mean_surprisal_bpc"] / 3.5, f"{a110['dip_mean_surprisal_bpc']:.3f} vs {a110['nodip_mean_surprisal_bpc']:.3f} b/ch (p={a110['mw_p_dip_surprisal_gt_nodip']:.4f})", "#2563eb"),
+        ("Close-Wrap vs W/Line", abs(b111["close_wrap_vs_words_per_line_r"]), f"r={b111['close_wrap_vs_words_per_line_r']:+.3f} (p={b111['close_wrap_vs_words_per_line_p']:.4f}) | -m NS", "#059669"),
+        ("Count vs Label TTR", abs(b112["element_count_vs_ttr_r"]), f"r={b112['element_count_vs_ttr_r']:+.3f} (p={b112['element_count_vs_ttr_p']:.4f}) | Len p={b112['element_count_vs_mean_word_len_p']:.3f}", "#7c3aed"),
+    ]
+    bx0 = 158.0
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 320 + idx * 22
+        bw = min(max(rv * 110.0, 6.0), 108.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="390" x2="438" y2="390" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="409" class="val" style="font-size:7.9px;fill:#b91c1c">• Quill Ink-Dip at Viterbi Reset: {100*a110["dip_rate_at_subclause_boundary"]:.2f}% vs {100*a110["baseline_subclause_boundary_rate"]:.2f}% (p={a110["fisher_p_dip_at_subclause_reset"]:.3f} NS)</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="428" class="axis" style="font-size:7.9px;fill:#1e293b">• Blind Herbal Organ Counts (85 folios): 0/{a111["n_stem_x_organ_tests"]} stems survive BH-FDR (min q={a111["min_bh_fdr_q"]:.3f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="447" class="axis" style="font-size:7.9px;fill:#1e293b">• Zodiac ~30-Day Nymph Slots (294 labels): same-day sim p={a112["circular_shift_perm_p_3000x"]:.3f} NS (no day numerals)</text>'
+    )
+
+    # Panel C (Top-Right): exp113 End-to-End Encrypted Macer Ground-Truth Patients
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Encrypted Macer Ground-Truth Patients (exp113)</text>')
+    p113 = r113["end_to_end_known_ground_truth_patients"]
+    c_rows = [
+        ("P1 Monoalphabetic", p113["Patient1_Monoalphabetic_Macer"]["tier3_plaintext_recovery_by_cribs"]["k=40"]["top1_exact_plaintext_pct"] / 100.0, f"T1={p113['Patient1_Monoalphabetic_Macer']['tier1_adjacent_role_acc_pct']:.1f}% | OOV={p113['Patient1_Monoalphabetic_Macer']['tier2_oov_char_to_slot_r']:+.2f} | k=0:{p113['Patient1_Monoalphabetic_Macer']['tier3_plaintext_recovery_by_cribs']['k=0']['top1_exact_plaintext_pct']:.1f}% → k=40:{p113['Patient1_Monoalphabetic_Macer']['tier3_plaintext_recovery_by_cribs']['k=40']['top1_exact_plaintext_pct']:.1f}%", "#2563eb"),
+        ("P2 Slot-Indexed", p113["Patient2_SlotIndexed_Bijective_Macer"]["tier3_plaintext_recovery_by_cribs"]["k=40"]["top1_exact_plaintext_pct"] / 100.0, f"T1={p113['Patient2_SlotIndexed_Bijective_Macer']['tier1_adjacent_role_acc_pct']:.1f}% | OOV={p113['Patient2_SlotIndexed_Bijective_Macer']['tier2_oov_char_to_slot_r']:+.2f} | k=0:{p113['Patient2_SlotIndexed_Bijective_Macer']['tier3_plaintext_recovery_by_cribs']['k=0']['top1_exact_plaintext_pct']:.1f}% → k=40:{p113['Patient2_SlotIndexed_Bijective_Macer']['tier3_plaintext_recovery_by_cribs']['k=40']['top1_exact_plaintext_pct']:.1f}%", "#059669"),
+        ("P3 Nomenclator", p113["Patient3_Nomenclator_Codebook_Macer"]["tier3_plaintext_recovery_by_cribs"]["k=40"]["top1_exact_plaintext_pct"] / 100.0, f"T1={p113['Patient3_Nomenclator_Codebook_Macer']['tier1_adjacent_role_acc_pct']:.1f}% | OOV={p113['Patient3_Nomenclator_Codebook_Macer']['tier2_oov_char_to_slot_r']:+.2f} | k=0:{p113['Patient3_Nomenclator_Codebook_Macer']['tier3_plaintext_recovery_by_cribs']['k=0']['top1_exact_plaintext_pct']:.1f}% → k=40:{p113['Patient3_Nomenclator_Codebook_Macer']['tier3_plaintext_recovery_by_cribs']['k=40']['top1_exact_plaintext_pct']:.1f}%", "#d97706"),
+        ("P4 Homophonic 2:1", p113["Patient4_Homophonic_2to1_Macer"]["tier3_plaintext_recovery_by_cribs"]["k=40"]["top1_exact_plaintext_pct"] / 100.0, f"T1={p113['Patient4_Homophonic_2to1_Macer']['tier1_adjacent_role_acc_pct']:.1f}% | OOV={p113['Patient4_Homophonic_2to1_Macer']['tier2_oov_char_to_slot_r']:+.2f} | k=0:{p113['Patient4_Homophonic_2to1_Macer']['tier3_plaintext_recovery_by_cribs']['k=0']['top1_exact_plaintext_pct']:.1f}% → k=40:{p113['Patient4_Homophonic_2to1_Macer']['tier3_plaintext_recovery_by_cribs']['k=40']['top1_exact_plaintext_pct']:.1f}%", "#dc2626"),
+    ]
+    cx0 = 588.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 112 + idx * 21
+        bw = min(max(rv * 220.0, 6.0), 68.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="482" y="216" class="val" style="font-size:7.9px;fill:#059669">• Pipeline recovers Tier-1 Roles at 78.7–85.3% even at k=0 cribs across all 4 ciphers</text>'
+    )
+    lines.append(
+        '  <text x="482" y="234" class="axis" style="font-size:7.9px;fill:#1e293b">• Tier-2 OOV r cleanly separates Nomenclator (-0.05) vs Mono (+0.28) vs Slot (+0.92)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="252" class="axis" style="font-size:7.9px;fill:#b91c1c">• Tier-3 zero-crib exact plaintext is capped at 4.7–6.0%; k=40 cribs lift to 22–24%</text>'
+    )
+
+    # Panel D (Bottom-Right): exp114 Vorlage Line-Width Periodicity & Cross-Scribe Key Conversion
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">D. Vorlage Line-Width &amp; Cross-Scribe Key Audit (exp114)</text>')
+    a114 = r114["114A_vorlage_line_width_periodicity"]
+    b114 = r114["114B_cross_scribe_key_conversion_audit"]
+    d_rows = [
+        ("Scribe 1 Peak Lag", a114["Scribe_1"]["peak_vorlage_z"] / 4.0, f"Lag={a114['Scribe_1']['peak_vorlage_lag_4_to_18']}w (z=+{a114['Scribe_1']['peak_vorlage_z']:.2f}, corr p={a114['Scribe_1']['max_lag_corrected_perm_p']:.3f} NS)", "#2563eb"),
+        ("Scribe 2 Peak Lag", a114["Scribe_2"]["peak_vorlage_z"] / 4.0, f"Lag={a114['Scribe_2']['peak_vorlage_lag_4_to_18']}w (z=+{a114['Scribe_2']['peak_vorlage_z']:.2f}, corr p={a114['Scribe_2']['max_lag_corrected_perm_p']:.3f} NS)", "#64748b"),
+        ("Scribe 3 Lag-1 Smudge", a114["Scribe_3"]["lag1_immediate_cluster_z"] / 4.0, f"Lag-1 z=+{a114['Scribe_3']['lag1_immediate_cluster_z']:.2f} | Exemplar lag p={a114['Scribe_3']['max_lag_corrected_perm_p']:.3f} NS", "#dc2626"),
+    ]
+    dx0 = 594.0
+    for idx, (lbl, rv, txt, col) in enumerate(d_rows):
+        yc = 320 + idx * 22
+        bw = min(max(rv * 105.0, 6.0), 96.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="390" x2="882" y2="390" stroke="#cbd5e1" stroke-width="1"/>')
+    s12 = b114["Scribe1_vs_Scribe2"]
+    s23 = b114["Scribe2_vs_Scribe3"]
+    s13 = b114["Scribe1_vs_Scribe3"]
+    lines.append(
+        f'  <text x="482" y="409" class="val" style="font-size:7.9px;fill:#b91c1c">• Cross-Scribe 1-Char Key Swap Share: S1↔S2={100*s12["share_explained_by_1char_key_substitution"]:.1f}% ({s12["n_matched_functional_twins_cos_ge_045"]} twins)</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="428" class="axis" style="font-size:7.9px;fill:#1e293b">• S2↔S3={100*s23["share_explained_by_1char_key_substitution"]:.1f}% ({s23["n_matched_functional_twins_cos_ge_045"]} twins) | S1↔S3={100*s13["share_explained_by_1char_key_substitution"]:.1f}% ({s13["n_matched_functional_twins_cos_ge_045"]} twins)</text>'
+    )
+    lines.append(
+        '  <text x="482" y="447" class="axis" style="font-size:7.9px;fill:#059669">• Falsifies simple 1-letter cipher-key swaps &amp; fixed-width exemplar periodicity</text>'
+    )
+
+    lines.append(
+        '  <text x="28" y="502" class="note">Takeaway: Deep MS 408 predictability survives BPE-35 H2-matching on GPU; ink-dip/organs/Zodiac-days/key-swaps yield honest nulls; Macer patients calibrate exact k-crib ceilings.</text>'
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -3606,6 +3746,12 @@ def generate_figures() -> list[Path]:
     r106 = json.loads((RESULTS_DIR / "exp106_cipher_family_fingerprinting.json").read_text(encoding="utf-8"))
     r107 = json.loads((RESULTS_DIR / "exp107_crib_propagation_and_botanical_ids.json").read_text(encoding="utf-8"))
     r108 = json.loads((RESULTS_DIR / "exp108_reading_order_and_brier_tournament.json").read_text(encoding="utf-8"))
+    r109 = json.loads((RESULTS_DIR / "exp109_mdl_primitive_alphabet_and_neural_lm.json").read_text(encoding="utf-8"))
+    r110 = json.loads((RESULTS_DIR / "exp110_ink_dip_and_surprisal_sync.json").read_text(encoding="utf-8"))
+    r111 = json.loads((RESULTS_DIR / "exp111_blind_organ_counts_and_layout.json").read_text(encoding="utf-8"))
+    r112 = json.loads((RESULTS_DIR / "exp112_number_anchors_zodiac_slots.json").read_text(encoding="utf-8"))
+    r113 = json.loads((RESULTS_DIR / "exp113_end_to_end_encrypted_macer.json").read_text(encoding="utf-8"))
+    r114 = json.loads((RESULTS_DIR / "exp114_vorlage_periodicity_and_scribe_maps.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -3635,6 +3781,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig25_exp96_100_zodiac_viterbi_rdof_rulecard_and_milestone.svg", build_fig25_exp96_100(r96, r97, r98, r99, r100)),
         (FIGURES_DIR / "fig26_exp101_104_ary_blind_2d_axes_topology_and_rosetta.svg", build_fig26_exp101_104(r101, r102, r103, r104)),
         (FIGURES_DIR / "fig27_exp105_108_process_forensics_cipher_cribs_and_tournament.svg", build_fig27_exp105_108(r105, r106, r107, r108)),
+        (FIGURES_DIR / "fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg", build_fig28_exp109_114(r109, r110, r111, r112, r113, r114)),
     ]
     written = []
     for path, content in outputs:

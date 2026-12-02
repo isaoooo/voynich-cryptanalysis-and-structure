@@ -1,0 +1,349 @@
+{
+  "109A_colab_gpu_transformer_bpe_sweep": {
+    "gpu_device": "Tesla T4",
+    "ms408_raw_eva_tr_bpc": 1.9437,
+    "ms408_bpe35_h2_sym": 3.3821,
+    "ms408_bpe35_tr_bpc": 1.9905,
+    "macer_raw_h2_sym": 3.3831,
+    "macer_best_bpe110_tr_bpc": 2.4358,
+    "dante_best_bpe110_tr_bpc": 2.9169,
+    "raw_eva_gap_vs_macer_bpc": 0.4921,
+    "full_sweep": {
+      "Voynich_MS408": {
+        "merges_0": {
+          "vocab_size": 30,
+          "test_total_symbols": 112592,
+          "transformer_test_bits_per_symbol": 1.9437,
+          "transformer_test_bits_per_raw_char": 1.9437,
+          "test_symbol_cond_H2_bits": 2.1413,
+          "n_bpe_merges": 0,
+          "top12_merged_glyphs": []
+        },
+        "merges_15": {
+          "vocab_size": 45,
+          "test_total_symbols": 76101,
+          "transformer_test_bits_per_symbol": 2.9159,
+          "transformer_test_bits_per_raw_char": 1.9709,
+          "test_symbol_cond_H2_bits": 2.9445,
+          "n_bpe_merges": 15,
+          "top12_merged_glyphs": [
+            "ch",
+            "ol",
+            "dy",
+            "ok",
+            "ai",
+            "sh",
+            "che",
+            "in",
+            "qok",
+            "ee",
+            "aiin",
+            "or"
+          ]
+        },
+        "merges_35": {
+          "vocab_size": 64,
+          "test_total_symbols": 64459,
+          "transformer_test_bits_per_symbol": 3.4768,
+          "transformer_test_bits_per_raw_char": 1.9905,
+          "test_symbol_cond_H2_bits": 3.3821,
+          "n_bpe_merges": 35,
+          "top12_merged_glyphs": [
+            "ch",
+            "ol",
+            "dy",
+            "ok",
+            "ai",
+            "sh",
+            "che",
+            "in",
+            "qok",
+            "ee",
+            "aiin",
+            "or"
+          ]
+        },
+        "merges_70": {
+          "vocab_size": 98,
+          "test_total_symbols": 57906,
+          "transformer_test_bits_per_symbol": 3.9112,
+          "transformer_test_bits_per_raw_char": 2.0115,
+          "test_symbol_cond_H2_bits": 3.6837,
+          "n_bpe_merges": 70,
+          "top12_merged_glyphs": [
+            "ch",
+            "ol",
+            "dy",
+            "ok",
+            "ai",
+            "sh",
+            "che",
+            "in",
+            "qok",
+            "ee",
+            "aiin",
+            "or"
+          ]
+        },
+        "merges_110": {
+          "vocab_size": 138,
+          "test_total_symbols": 54688,
+          "transformer_test_bits_per_symbol": 4.1792,
+          "transformer_test_bits_per_raw_char": 2.0299,
+          "test_symbol_cond_H2_bits": 3.8569,
+          "n_bpe_merges": 110,
+          "top12_merged_glyphs": [
+            "ch",
+            "ol",
+            "dy",
+            "ok",
+            "ai",
+            "sh",
+            "che",
+            "in",
+            "qok",
+            "ee",
+            "aiin",
+            "or"
+          ]
+        }
+      },
+      "Macer_11c_Latin": {
+        "merges_0": {
+          "vocab_size": 29,
+          "test_total_symbols": 48508,
+          "transformer_test_bits_per_symbol": 2.6289,
+          "transformer_test_bits_per_raw_char": 2.6289,
+          "test_symbol_cond_H2_bits": 3.3831,
+          "n_bpe_merges": 0,
+          "top12_merged_glyphs": []
+        },
+        "merges_15": {
+          "vocab_size": 43,
+          "test_total_symbols": 40690,
+          "transformer_test_bits_per_symbol": 3.036,
+          "transformer_test_bits_per_raw_char": 2.5467,
+          "test_symbol_cond_H2_bits": 3.717,
+          "n_bpe_merges": 15,
+          "top12_merged_glyphs": [
+            "um",
+            "it",
+            "is",
+            "er",
+            "us",
+            "qu",
+            "ic",
+            "at",
+            "in",
+            "ur",
+            "en",
+            "es"
+          ]
+        },
+        "merges_35": {
+          "vocab_size": 63,
+          "test_total_symbols": 36309,
+          "transformer_test_bits_per_symbol": 3.347,
+          "transformer_test_bits_per_raw_char": 2.5053,
+          "test_symbol_cond_H2_bits": 3.8815,
+          "n_bpe_merges": 35,
+          "top12_merged_glyphs": [
+            "um",
+            "it",
+            "is",
+            "er",
+            "us",
+            "qu",
+            "ic",
+            "at",
+            "in",
+            "ur",
+            "en",
+            "es"
+          ]
+        },
+        "merges_70": {
+          "vocab_size": 98,
+          "test_total_symbols": 32539,
+          "transformer_test_bits_per_symbol": 3.6803,
+          "transformer_test_bits_per_raw_char": 2.4687,
+          "test_symbol_cond_H2_bits": 3.9669,
+          "n_bpe_merges": 70,
+          "top12_merged_glyphs": [
+            "um",
+            "it",
+            "is",
+            "er",
+            "us",
+            "qu",
+            "ic",
+            "at",
+            "in",
+            "ur",
+            "en",
+            "es"
+          ]
+        },
+        "merges_110": {
+          "vocab_size": 138,
+          "test_total_symbols": 30154,
+          "transformer_test_bits_per_symbol": 3.9183,
+          "transformer_test_bits_per_raw_char": 2.4358,
+          "test_symbol_cond_H2_bits": 3.9995,
+          "n_bpe_merges": 110,
+          "top12_merged_glyphs": [
+            "um",
+            "it",
+            "is",
+            "er",
+            "us",
+            "qu",
+            "ic",
+            "at",
+            "in",
+            "ur",
+            "en",
+            "es"
+          ]
+        }
+      },
+      "Dante_Inferno": {
+        "merges_0": {
+          "vocab_size": 33,
+          "test_total_symbols": 28092,
+          "transformer_test_bits_per_symbol": 2.9401,
+          "transformer_test_bits_per_raw_char": 2.9401,
+          "test_symbol_cond_H2_bits": 3.23,
+          "n_bpe_merges": 0,
+          "top12_merged_glyphs": []
+        },
+        "merges_15": {
+          "vocab_size": 47,
+          "test_total_symbols": 24337,
+          "transformer_test_bits_per_symbol": 3.4257,
+          "transformer_test_bits_per_raw_char": 2.9678,
+          "test_symbol_cond_H2_bits": 3.529,
+          "n_bpe_merges": 15,
+          "top12_merged_glyphs": [
+            "ch",
+            "er",
+            "co",
+            "di",
+            "an",
+            "en",
+            "la",
+            "no",
+            "to",
+            "che",
+            "te",
+            "qu"
+          ]
+        },
+        "merges_35": {
+          "vocab_size": 67,
+          "test_total_symbols": 21593,
+          "transformer_test_bits_per_symbol": 3.8248,
+          "transformer_test_bits_per_raw_char": 2.9399,
+          "test_symbol_cond_H2_bits": 3.7696,
+          "n_bpe_merges": 35,
+          "top12_merged_glyphs": [
+            "ch",
+            "er",
+            "co",
+            "di",
+            "an",
+            "en",
+            "la",
+            "no",
+            "to",
+            "che",
+            "te",
+            "qu"
+          ]
+        },
+        "merges_70": {
+          "vocab_size": 102,
+          "test_total_symbols": 19347,
+          "transformer_test_bits_per_symbol": 4.2548,
+          "transformer_test_bits_per_raw_char": 2.9303,
+          "test_symbol_cond_H2_bits": 3.9533,
+          "n_bpe_merges": 70,
+          "top12_merged_glyphs": [
+            "ch",
+            "er",
+            "co",
+            "di",
+            "an",
+            "en",
+            "la",
+            "no",
+            "to",
+            "che",
+            "te",
+            "qu"
+          ]
+        },
+        "merges_110": {
+          "vocab_size": 142,
+          "test_total_symbols": 18274,
+          "transformer_test_bits_per_symbol": 4.4841,
+          "transformer_test_bits_per_raw_char": 2.9169,
+          "test_symbol_cond_H2_bits": 4.0122,
+          "n_bpe_merges": 110,
+          "top12_merged_glyphs": [
+            "ch",
+            "er",
+            "co",
+            "di",
+            "an",
+            "en",
+            "la",
+            "no",
+            "to",
+            "che",
+            "te",
+            "qu"
+          ]
+        }
+      }
+    }
+  },
+  "109B_primitive_glyph_bpe35_structural_invariance": {
+    "n_bpe_merges": 35,
+    "top15_primitive_ligatures": [
+      "ch",
+      "ol",
+      "dy",
+      "ok",
+      "ai",
+      "sh",
+      "che",
+      "in",
+      "qok",
+      "ee",
+      "aiin",
+      "or",
+      "ot",
+      "she",
+      "al"
+    ],
+    "n_oov_stems": 125,
+    "primitive_oov_ridge_r": 0.5044,
+    "primitive_oov_perm_p_5000x": 0.0002,
+    "primitive_omp": {
+      "k=1": {
+        "r": 0.4481,
+        "pct_of_full": 88.8,
+        "top_feat": "PG:a"
+      },
+      "k=5": {
+        "r": 0.3953,
+        "pct_of_full": 78.4,
+        "top_feat": "PG:a"
+      }
+    },
+    "primitive_intact_bpc": 2.01823,
+    "primitive_shuf_words_bpc": 2.10952,
+    "primitive_rev_words_bpc": 2.14126
+  }
+}

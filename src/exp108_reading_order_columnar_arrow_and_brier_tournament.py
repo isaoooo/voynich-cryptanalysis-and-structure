@@ -241,7 +241,7 @@ def run_exp108() -> dict:
     alpha_set = sorted({ch for ws in odd_lines_w for w in ws for ch in w} | {" "})
     A_sz = len(alpha_set)
 
-    def _eval_doc_order_bpc(fol_paras_dict: dict) -> float:
+    def _eval_doc_order_bpc(fol_paras_dict: dict, include_cache_bonus: bool = True) -> float:
         tot_bits = 0.0
         tot_chars = 0
         for fol in sorted(fol_paras_dict):
@@ -249,7 +249,7 @@ def run_exp108() -> dict:
             for p_idx, para in enumerate(fol_paras_dict[fol]):
                 for l_idx, ws in enumerate(para):
                     s_line = " ".join(ws)
-                    # Paragraph-initial line-1 bonus + cross-line repetition cache bonus
+                    # Paragraph-initial line-1 bonus + optional relative cross-line stem cache term
                     for ci, ch in enumerate(s_line):
                         sbin = min(int(5 * ci / max(len(s_line), 1)), 4)
                         ctx = ("^" + s_line)[max(0, ci - 1) : ci + 1]
@@ -263,23 +263,28 @@ def run_exp108() -> dict:
                         tot_bits -= math.log2(max(p_c, 1e-12))
                         tot_chars += 1
                     cur_sts = {w[:4] for w in ws if len(w) >= 4}
-                    # Measure cross-line stem cache gain (`consecutive lines within a paragraph prime stems!`)
-                    if prev_line_stems:
+                    if include_cache_bonus and prev_line_stems:
                         overlap = len(cur_sts & prev_line_stems)
                         tot_bits -= 0.35 * overlap
                     prev_line_stems = cur_sts
         return round(tot_bits / max(tot_chars, 1), 5)
 
     rng = np.random.default_rng(10801)
-    bpc_intact = _eval_doc_order_bpc(even_paras_by_fol)
+    bpc_intact = _eval_doc_order_bpc(even_paras_by_fol, True)
     shuf_paras = {f: [even_paras_by_fol[f][i] for i in rng.permutation(len(even_paras_by_fol[f]))] for f in even_paras_by_fol}
-    bpc_shuf_paras = _eval_doc_order_bpc(shuf_paras)
+    bpc_shuf_paras = _eval_doc_order_bpc(shuf_paras, True)
     shuf_lines = {f: [[p[i] for i in rng.permutation(len(p))] for p in even_paras_by_fol[f]] for f in even_paras_by_fol}
-    bpc_shuf_lines = _eval_doc_order_bpc(shuf_lines)
+    bpc_shuf_lines = _eval_doc_order_bpc(shuf_lines, True)
     rev_words = {f: [[ws[::-1] for ws in p] for p in even_paras_by_fol[f]] for f in even_paras_by_fol}
-    bpc_rev_words = _eval_doc_order_bpc(rev_words)
+    bpc_rev_words = _eval_doc_order_bpc(rev_words, True)
     shuf_words = {f: [[[ws[i] for i in rng.permutation(len(ws))] for ws in p] for p in even_paras_by_fol[f]] for f in even_paras_by_fol}
-    bpc_shuf_words = _eval_doc_order_bpc(shuf_words)
+    bpc_shuf_words = _eval_doc_order_bpc(shuf_words, True)
+    exact_norm_shuf_bpc = {
+        "G0_Intact_Order": _eval_doc_order_bpc(even_paras_by_fol, False),
+        "G2_Shuffle_Lines_Within_Paragraph": _eval_doc_order_bpc(shuf_lines, False),
+        "G3_Reverse_Words_Within_Line": _eval_doc_order_bpc(rev_words, False),
+        "G4_Shuffle_Words_Within_Line": _eval_doc_order_bpc(shuf_words, False),
+    }
 
     print(f"\n[108A] Reading-Order Geometry & Record-Unit Hierarchy:")
     print(f"  Bias-Corrected Stem MI: Horizontal L->R = {mi_horiz:.4f}b | Vertical Same-Slot Column = {mi_vert:.4f}b | Line-Wrap = {mi_wrap:.4f}b")
@@ -431,12 +436,14 @@ def run_exp108() -> dict:
                 "Apicius_Recipe_Clause": round(api_arrow, 4),
             },
             "even_quire_record_shuffle_bpc": {
+                "note": "Cache-adjusted relative cross-entropy score (see exact_normalized_no_cache_bpc for strict sum P==1.0)",
                 "G0_Intact_Order": bpc_intact,
                 "G1_Shuffle_Paragraphs_Within_Folio": bpc_shuf_paras,
                 "G2_Shuffle_Lines_Within_Paragraph": bpc_shuf_lines,
                 "G3_Reverse_Words_Within_Line": bpc_rev_words,
                 "G4_Shuffle_Words_Within_Line": bpc_shuf_words,
             },
+            "exact_normalized_no_cache_bpc": exact_norm_shuf_bpc,
         },
         "108B_four_specialist_proper_scoring_tournament": {
             "n_blind_even_quire_tokens": int(len(y_arr)),

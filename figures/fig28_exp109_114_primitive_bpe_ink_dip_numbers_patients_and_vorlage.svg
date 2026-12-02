@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 28: GPU Causal Transformer Primitive BPE Audit (exp109), Quill Ink-Dip Cycle &amp; Blind Organ Counts (exp110-111), Zodiac 30-Day Number Anchors (exp112), Encrypted Macer Ground-Truth Patients (exp113), and Vorlage Periodicity &amp; Cross-Scribe Key Conversion (exp114)">
+  <title>Figure 28: GPU Causal Transformer Primitive BPE Audit (exp109), Quill Ink-Dip Cycle &amp; Blind Organ Counts (exp110-111), Zodiac 30-Day Number Anchors (exp112), Encrypted Macer Ground-Truth Patients (exp113), and Vorlage Periodicity &amp; Cross-Scribe Key Conversion (exp114)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 28 — GPU Transformer BPE (exp109), Ink-Dip &amp; Organs (exp110-111), Numbers (exp112), Patients (exp113) &amp; Vorlage (exp114)</text>
+  <text x="28" y="53" class="note">Colab T4 neural tokenization audit, physical ink-dip &amp; blind organ counts, Zodiac 30-day slots, encrypted Macer calibration, and exemplar/scribe audits.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. GPU Transformer BPE Sweep &amp; Primitive Glyph Audit (exp109)</text>
+  <text x="150.0" y="116" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">MS 408 Raw EVA (m=0)</text>
+  <rect x="158.0" y="107" width="66.8" height="9" rx="2" fill="#059669"/>
+  <text x="229.8" y="116" class="val" style="font-size:7.3px">Tr=1.9437 b/ch (H2=2.14b; lowest)</text>
+  <text x="150.0" y="137" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">MS 408 BPE-35 (H2=Lat)</text>
+  <rect x="158.0" y="128" width="68.4" height="9" rx="2" fill="#2563eb"/>
+  <text x="231.4" y="137" class="val" style="font-size:7.3px">Tr=1.9905 b/ch (H2=3.38b == Macer)</text>
+  <text x="150.0" y="158" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Macer Latin Best (m=110)</text>
+  <rect x="158.0" y="149" width="83.7" height="9" rx="2" fill="#d97706"/>
+  <text x="246.7" y="158" class="val" style="font-size:7.3px">Tr=2.4358 b/ch (+0.49b over MS408)</text>
+  <text x="150.0" y="179" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Dante Italian (m=110)</text>
+  <rect x="158.0" y="170" width="100.3" height="9" rx="2" fill="#dc2626"/>
+  <text x="263.3" y="179" class="val" style="font-size:7.3px">Tr=2.9169 b/ch (+0.97b over MS408)</text>
+  <line x1="38" y1="198" x2="438" y2="198" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="216" class="val" style="font-size:8.0px;fill:#059669">• H2-Matched BPE-35 OOV Ridge r=+0.5044 (p=0.00020) | OMP k=1=88.8%</text>
+  <text x="40" y="234" class="axis" style="font-size:7.9px;fill:#1e293b">• BPE-35 Exact CE: Intact 2.0182 vs Shuf 2.1095 vs Rev 2.1413 b/raw_ch</text>
+  <text x="40" y="252" class="axis" style="font-size:7.9px;fill:#1d4ed8">• Low MS 408 neural b/ch is NOT an EVA over-segmentation artifact (Tesla T4 GPU)</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Ink-Dip (exp110), Blind Organs (exp111) &amp; Numbers (exp112)</text>
+  <text x="150.0" y="324" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Dip M3 Surprisal</text>
+  <rect x="158.0" y="315" width="88.5" height="9" rx="2" fill="#2563eb"/>
+  <text x="251.5" y="324" class="val" style="font-size:7.4px">2.815 vs 2.463 b/ch (p=0.0213)</text>
+  <text x="150.0" y="346" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Close-Wrap vs W/Line</text>
+  <rect x="158.0" y="337" width="28.2" height="9" rx="2" fill="#059669"/>
+  <text x="191.2" y="346" class="val" style="font-size:7.4px">r=-0.256 (p=0.0179) | -m NS</text>
+  <text x="150.0" y="368" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Count vs Label TTR</text>
+  <rect x="158.0" y="359" width="40.8" height="9" rx="2" fill="#7c3aed"/>
+  <text x="203.8" y="368" class="val" style="font-size:7.4px">r=-0.371 (p=0.0402) | Len p=0.042</text>
+  <line x1="38" y1="390" x2="438" y2="390" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="409" class="val" style="font-size:7.9px;fill:#b91c1c">• Quill Ink-Dip at Viterbi Reset: 3.70% vs 6.11% (p=0.876 NS)</text>
+  <text x="40" y="428" class="axis" style="font-size:7.9px;fill:#1e293b">• Blind Herbal Organ Counts (85 folios): 0/240 stems survive BH-FDR (min q=0.601)</text>
+  <text x="40" y="447" class="axis" style="font-size:7.9px;fill:#1e293b">• Zodiac ~30-Day Nymph Slots (294 labels): same-day sim p=0.255 NS (no day numerals)</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Encrypted Macer Ground-Truth Patients (exp113)</text>
+  <text x="580.0" y="116" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">P1 Monoalphabetic</text>
+  <rect x="588.0" y="107" width="53.2" height="9" rx="2" fill="#2563eb"/>
+  <text x="646.2" y="116" class="val" style="font-size:7.0px">T1=78.7% | OOV=+0.28 | k=0:6.0% → k=40:24.2%</text>
+  <text x="580.0" y="137" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">P2 Slot-Indexed</text>
+  <rect x="588.0" y="128" width="48.9" height="9" rx="2" fill="#059669"/>
+  <text x="641.9" y="137" class="val" style="font-size:7.0px">T1=85.3% | OOV=+0.92 | k=0:5.3% → k=40:22.2%</text>
+  <text x="580.0" y="158" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">P3 Nomenclator</text>
+  <rect x="588.0" y="149" width="53.2" height="9" rx="2" fill="#d97706"/>
+  <text x="646.2" y="158" class="val" style="font-size:7.0px">T1=78.7% | OOV=-0.05 | k=0:6.0% → k=40:24.2%</text>
+  <text x="580.0" y="179" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">P4 Homophonic 2:1</text>
+  <rect x="588.0" y="170" width="35.9" height="9" rx="2" fill="#dc2626"/>
+  <text x="628.9" y="179" class="val" style="font-size:7.0px">T1=80.7% | OOV=+0.31 | k=0:4.7% → k=40:16.3%</text>
+  <line x1="480" y1="198" x2="882" y2="198" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="216" class="val" style="font-size:7.9px;fill:#059669">• Pipeline recovers Tier-1 Roles at 78.7–85.3% even at k=0 cribs across all 4 ciphers</text>
+  <text x="482" y="234" class="axis" style="font-size:7.9px;fill:#1e293b">• Tier-2 OOV r cleanly separates Nomenclator (-0.05) vs Mono (+0.28) vs Slot (+0.92)</text>
+  <text x="482" y="252" class="axis" style="font-size:7.9px;fill:#b91c1c">• Tier-3 zero-crib exact plaintext is capped at 4.7–6.0%; k=40 cribs lift to 22–24%</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">D. Vorlage Line-Width &amp; Cross-Scribe Key Audit (exp114)</text>
+  <text x="586.0" y="324" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Scribe 1 Peak Lag</text>
+  <rect x="594.0" y="315" width="71.9" height="9" rx="2" fill="#2563eb"/>
+  <text x="670.9" y="324" class="val" style="font-size:7.3px">Lag=12w (z=+2.74, corr p=0.092 NS)</text>
+  <text x="586.0" y="346" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Scribe 2 Peak Lag</text>
+  <rect x="594.0" y="337" width="47.5" height="9" rx="2" fill="#64748b"/>
+  <text x="646.5" y="346" class="val" style="font-size:7.3px">Lag=8w (z=+1.81, corr p=0.518 NS)</text>
+  <text x="586.0" y="368" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Scribe 3 Lag-1 Smudge</text>
+  <rect x="594.0" y="359" width="85.3" height="9" rx="2" fill="#dc2626"/>
+  <text x="684.3" y="368" class="val" style="font-size:7.3px">Lag-1 z=+3.25 | Exemplar lag p=0.815 NS</text>
+  <line x1="480" y1="390" x2="882" y2="390" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="409" class="val" style="font-size:7.9px;fill:#b91c1c">• Cross-Scribe 1-Char Key Swap Share: S1↔S2=1.2% (86 twins)</text>
+  <text x="482" y="428" class="axis" style="font-size:7.9px;fill:#1e293b">• S2↔S3=0.0% (36 twins) | S1↔S3=2.5% (79 twins)</text>
+  <text x="482" y="447" class="axis" style="font-size:7.9px;fill:#059669">• Falsifies simple 1-letter cipher-key swaps &amp; fixed-width exemplar periodicity</text>
+  <text x="28" y="502" class="note">Takeaway: Deep MS 408 predictability survives BPE-35 H2-matching on GPU; ink-dip/organs/Zodiac-days/key-swaps yield honest nulls; Macer patients calibrate exact k-crib ceilings.</text>
+</svg>

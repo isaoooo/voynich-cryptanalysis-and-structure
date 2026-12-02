@@ -1,5 +1,5 @@
 {
-  "version": "6.1.0",
+  "version": "6.2.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -185,6 +185,13 @@
     "exp105_blind_even_d1_slot_concordance": 0.5673,
     "exp106_f5_hybrid_ledger_dist8d": 7.418,
     "exp107_ms408_k40_top5_recall_pct": 33.0,
-    "exp108_specialist_a_brier": 0.7233
+    "exp108_specialist_a_brier": 0.7233,
+    "exp109_ms408_raw_eva_tr_bpc": 1.9437,
+    "exp109_bpe35_oov_ridge_r": 0.5044,
+    "exp110_dip_surprisal_mw_p": 0.02128342360978364,
+    "exp111_organ_stem_fdr_hits": 0,
+    "exp112_zodiac_day_slot_perm_p": 0.25525,
+    "exp113_patient2_slot_oov_r": 0.919,
+    "exp114_scribe1_vs_2_1char_swap_share": 0.0116
   }
 }

@@ -138,6 +138,11 @@ def run_fdr_and_integrity_audit() -> dict:
     r104 = load("exp104_internal_rosetta_plant_twins.json")
     r105 = load("exp105_process_forensics_and_slips.json")
     r107 = load("exp107_crib_propagation_and_botanical_ids.json")
+    r109 = load("exp109_mdl_primitive_alphabet_and_neural_lm.json")
+    r110 = load("exp110_ink_dip_and_surprisal_sync.json")
+    r111 = load("exp111_blind_organ_counts_and_layout.json")
+    r112 = load("exp112_number_anchors_zodiac_slots.json")
+    r114 = load("exp114_vorlage_periodicity_and_scribe_maps.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -337,10 +342,18 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp104B_deconfounded_nonstart_clock_sector_null", "null_result", float(r104["104B_circular_diagram_clock_cardinal_alignment"]["deconfounded_nonstart_rotation_perm_p_2000x"])),
         ("exp105A_altered_vs_clean_surprisal_per_char_mw", "positive_claim", float(r105["105A_surprisal_vs_palaeographic_hesitation"]["mw_p_altered_gt_clean"])),
         ("exp105A_clean_predecessor_before_alteration_mw", "positive_claim", float(r105["105A_surprisal_vs_palaeographic_hesitation"]["mw_p_clean_predecessor_before_alter"])),
-        ("exp105A_comma_gap_fluent_chunking_mw", "positive_claim", float(r105["105A_surprisal_vs_palaeographic_hesitation"]["mw_p_comma_lt_dot_fluent_chunking"])),
+        ("exp105A_comma_len45_matched_bpc_null", "null_result", float(r105["105A_surprisal_vs_palaeographic_hesitation"]["mw_p_comma_len45_bpc_lt_dot"])),
         ("exp105A_right_margin_slack_vs_final_surprisal_spearman", "positive_claim", float(r105["105A_surprisal_vs_palaeographic_hesitation"]["right_margin_vs_final_surprisal_p"])),
         ("exp105B_blind_even_d1_slot_inflection_concordance_binom", "positive_claim", float(r105["105B_scribe_d1_near_duplicate_forensics"]["blind_even_quire_d1_binom_p"])),
         ("exp107B_published_botanical_id_macer_propagation_null", "null_result", float(r107["107B_published_botanical_id_propagation_test"]["mantel_perm_p_5000x"])),
+        ("exp109B_primitive_bpe35_oov_ridge_perm", "positive_claim", float(r109["109B_primitive_glyph_bpe35_structural_invariance"]["primitive_oov_perm_p_5000x"])),
+        ("exp110A_ink_dip_at_viterbi_reset_null", "null_result", float(r110["110A_validated_sync_pages_ink_dip_audit"]["fisher_p_dip_at_subclause_reset"])),
+        ("exp110A_ink_dip_elevated_m3_surprisal_mw", "positive_claim", float(r110["110A_validated_sync_pages_ink_dip_audit"]["mw_p_dip_surprisal_gt_nodip"])),
+        ("exp111A_blind_organ_counts_vs_tokens_null", "null_result", float(r111["111A_blind_herbal_organ_counts"]["total_organ_count_vs_tokens_p"])),
+        ("exp111B_close_wrap_layout_vs_words_per_line_spearman", "positive_claim", float(r111["111B_page_layout_geometry"]["close_wrap_vs_words_per_line_p"])),
+        ("exp112A_zodiac_30day_nymph_slot_alignment_null", "null_result", float(r112["112A_zodiac_30day_nymph_slot_alignment"]["circular_shift_perm_p_3000x"])),
+        ("exp112B_countable_elements_vs_label_ttr_spearman", "positive_claim", float(r112["112B_countable_diagram_elements_vs_labels"]["element_count_vs_ttr_p"])),
+        ("exp114A_scribe1_vorlage_line_width_periodicity_null", "null_result", float(r114["114A_vorlage_line_width_periodicity"]["Scribe_1"]["max_lag_corrected_perm_p"])),
     ]
 
     raw_ps = [t[2] for t in tests]

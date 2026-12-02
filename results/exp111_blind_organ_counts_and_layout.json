@@ -1,0 +1,18 @@
+{
+  "111A_blind_herbal_organ_counts": {
+    "n_herbal_a_folios": 85,
+    "total_organ_count_vs_tokens_r": -0.0374,
+    "total_organ_count_vs_tokens_p": 0.734066028160586,
+    "total_organ_count_vs_paras_r": 0.1534,
+    "total_organ_count_vs_paras_p": 0.16114954129262074,
+    "n_stem_x_organ_tests": 240,
+    "n_surviving_bh_fdr_005": 0,
+    "min_bh_fdr_q": 0.6009
+  },
+  "111B_page_layout_geometry": {
+    "close_wrap_vs_words_per_line_r": -0.2563,
+    "close_wrap_vs_words_per_line_p": 0.01791543988420667,
+    "close_wrap_vs_line_final_m_r": -0.1309,
+    "close_wrap_vs_line_final_m_p": 0.23241756099171615
+  }
+}

@@ -11,11 +11,18 @@
       "Apicius_Recipe_Clause": 0.0275
     },
     "even_quire_record_shuffle_bpc": {
+      "note": "Cache-adjusted relative cross-entropy score (see exact_normalized_no_cache_bpc for strict sum P==1.0)",
       "G0_Intact_Order": 1.96224,
       "G1_Shuffle_Paragraphs_Within_Folio": 1.96236,
       "G2_Shuffle_Lines_Within_Paragraph": 1.96319,
       "G3_Reverse_Words_Within_Line": 2.15311,
       "G4_Shuffle_Words_Within_Line": 2.11918
+    },
+    "exact_normalized_no_cache_bpc": {
+      "G0_Intact_Order": 1.96698,
+      "G2_Shuffle_Lines_Within_Paragraph": 1.96768,
+      "G3_Reverse_Words_Within_Line": 2.15785,
+      "G4_Shuffle_Words_Within_Line": 2.12392
     }
   },
   "108B_four_specialist_proper_scoring_tournament": {

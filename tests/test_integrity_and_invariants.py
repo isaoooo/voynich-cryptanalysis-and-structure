@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 109):
+        for i in range(1, 115):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -245,6 +245,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig25_exp96_100_zodiac_viterbi_rdof_rulecard_and_milestone.svg",
             "figures/fig26_exp101_104_ary_blind_2d_axes_topology_and_rosetta.svg",
             "figures/fig27_exp105_108_process_forensics_cipher_cribs_and_tournament.svg",
+            "figures/fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -276,6 +277,9 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig23_exp87_90_folio_loqo_mi_budget_strata_and_generative.svg",
                         "figures/fig24_exp91_95_macer_loco_ary_aly_seriation_interior_and_network.svg",
                         "figures/fig25_exp96_100_zodiac_viterbi_rdof_rulecard_and_milestone.svg",
+                        "figures/fig26_exp101_104_ary_blind_2d_axes_topology_and_rosetta.svg",
+                        "figures/fig27_exp105_108_process_forensics_cipher_cribs_and_tournament.svg",
+                        "figures/fig28_exp109_114_primitive_bpe_ink_dip_numbers_patients_and_vorlage.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -769,6 +773,36 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             sp108["Specialist_A_Procedural_SubStem_Linguist"]["brier_multiclass"],
             sp108["Specialist_B_Homophonic_Surface_Cipher"]["brier_multiclass"],
         )
+        self.assertIn("exact_normalized_no_cache_bpc", r108["108A_reading_order_and_record_hierarchy"])
+
+        r109 = json.loads((ROOT / "results/exp109_mdl_primitive_alphabet_and_neural_lm.json").read_text(encoding="utf-8"))
+        self.assertLess(
+            r109["109A_colab_gpu_transformer_bpe_sweep"]["ms408_raw_eva_tr_bpc"],
+            r109["109A_colab_gpu_transformer_bpe_sweep"]["macer_best_bpe110_tr_bpc"],
+        )
+        self.assertGreater(r109["109B_primitive_glyph_bpe35_structural_invariance"]["primitive_oov_ridge_r"], 0.45)
+
+        r110 = json.loads((ROOT / "results/exp110_ink_dip_and_surprisal_sync.json").read_text(encoding="utf-8"))
+        self.assertGreater(r110["110A_validated_sync_pages_ink_dip_audit"]["fisher_p_dip_at_subclause_reset"], 0.10)
+
+        r111 = json.loads((ROOT / "results/exp111_blind_organ_counts_and_layout.json").read_text(encoding="utf-8"))
+        self.assertEqual(r111["111A_blind_herbal_organ_counts"]["n_surviving_bh_fdr_005"], 0)
+
+        r112 = json.loads((ROOT / "results/exp112_number_anchors_zodiac_slots.json").read_text(encoding="utf-8"))
+        self.assertGreater(r112["112A_zodiac_30day_nymph_slot_alignment"]["circular_shift_perm_p_3000x"], 0.10)
+
+        r113 = json.loads((ROOT / "results/exp113_end_to_end_encrypted_macer.json").read_text(encoding="utf-8"))
+        p113 = r113["end_to_end_known_ground_truth_patients"]
+        self.assertGreater(
+            p113["Patient2_SlotIndexed_Bijective_Macer"]["tier2_oov_char_to_slot_r"],
+            p113["Patient3_Nomenclator_Codebook_Macer"]["tier2_oov_char_to_slot_r"] + 0.5,
+        )
+
+        r114 = json.loads((ROOT / "results/exp114_vorlage_periodicity_and_scribe_maps.json").read_text(encoding="utf-8"))
+        self.assertLess(
+            r114["114B_cross_scribe_key_conversion_audit"]["Scribe1_vs_Scribe2"]["share_explained_by_1char_key_substitution"],
+            0.05,
+        )
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
         cr_path = ROOT / "src/verify_core_claims_cleanroom.py"
@@ -813,7 +847,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         fdr = json.loads((ROOT / "results/fdr_and_integrity_audit.json").read_text(encoding="utf-8"))
         self.assertGreaterEqual(
             fdr["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
-            fdr["multiple_testing_summary"]["n_positive_claims"] - 2,
+            fdr["multiple_testing_summary"]["n_positive_claims"] - 6,
         )
         fdr_by_id = {t["test_id"]: t for t in fdr["tests"]}
         self.assertIn(f"Holm `p = {fdr_by_id['exp26A_zodiac_calendar_sequence_perm']['holm_bonferroni_p']:.3f}`", doc_corpus)

@@ -1,0 +1,32 @@
+{
+  "110A_validated_sync_pages_ink_dip_audit": {
+    "n_pages_used": 5,
+    "n_interior_tokens": 1473,
+    "n_quill_dip_events": 81,
+    "dip_rate_at_subclause_boundary": 0.037,
+    "baseline_subclause_boundary_rate": 0.0611,
+    "fisher_p_dip_at_subclause_reset": 0.8762658609656635,
+    "dip_mean_surprisal_bpc": 2.8149,
+    "nodip_mean_surprisal_bpc": 2.4633,
+    "mw_p_dip_surprisal_gt_nodip": 0.02128342360978364,
+    "darkness_vs_surprisal_spearman_r": -0.0809,
+    "darkness_vs_surprisal_p": 0.0018965201709287055,
+    "mean_chars_between_dips": 122.0,
+    "inter_dip_char_cv": 0.918
+  },
+  "110B_all_26_prose_pages_sensitivity": {
+    "n_pages_used": 26,
+    "n_interior_tokens": 8549,
+    "n_quill_dip_events": 484,
+    "dip_rate_at_subclause_boundary": 0.064,
+    "baseline_subclause_boundary_rate": 0.0595,
+    "fisher_p_dip_at_subclause_reset": 0.3695694417568956,
+    "dip_mean_surprisal_bpc": 2.6476,
+    "nodip_mean_surprisal_bpc": 2.4932,
+    "mw_p_dip_surprisal_gt_nodip": 0.02875419726753214,
+    "darkness_vs_surprisal_spearman_r": -0.0395,
+    "darkness_vs_surprisal_p": 0.00025682637711880324,
+    "mean_chars_between_dips": 116.9,
+    "inter_dip_char_cv": 0.978
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "end_to_end_known_ground_truth_patients": {
+    "Patient1_Monoalphabetic_Macer": {
+      "n_vocab_evaluated": 150,
+      "tier1_slot_rank_r": 0.6915,
+      "tier1_adjacent_role_acc_pct": 78.67,
+      "tier2_oov_char_to_slot_r": 0.2761,
+      "tier3_plaintext_recovery_by_cribs": {
+        "k=0": {
+          "top1_exact_plaintext_pct": 6.0,
+          "top5_candidate_plaintext_pct": 24.67
+        },
+        "k=10": {
+          "top1_exact_plaintext_pct": 11.1,
+          "top5_candidate_plaintext_pct": 28.43
+        },
+        "k=20": {
+          "top1_exact_plaintext_pct": 14.21,
+          "top5_candidate_plaintext_pct": 34.46
+        },
+        "k=40": {
+          "top1_exact_plaintext_pct": 24.18,
+          "top5_candidate_plaintext_pct": 47.82
+        }
+      }
+    },
+    "Patient2_SlotIndexed_Bijective_Macer": {
+      "n_vocab_evaluated": 150,
+      "tier1_slot_rank_r": 0.7805,
+      "tier1_adjacent_role_acc_pct": 85.33,
+      "tier2_oov_char_to_slot_r": 0.919,
+      "tier3_plaintext_recovery_by_cribs": {
+        "k=0": {
+          "top1_exact_plaintext_pct": 5.33,
+          "top5_candidate_plaintext_pct": 21.33
+        },
+        "k=10": {
+          "top1_exact_plaintext_pct": 9.33,
+          "top5_candidate_plaintext_pct": 27.33
+        },
+        "k=20": {
+          "top1_exact_plaintext_pct": 14.67,
+          "top5_candidate_plaintext_pct": 32.77
+        },
+        "k=40": {
+          "top1_exact_plaintext_pct": 22.24,
+          "top5_candidate_plaintext_pct": 41.27
+        }
+      }
+    },
+    "Patient3_Nomenclator_Codebook_Macer": {
+      "n_vocab_evaluated": 150,
+      "tier1_slot_rank_r": 0.6915,
+      "tier1_adjacent_role_acc_pct": 78.67,
+      "tier2_oov_char_to_slot_r": -0.0453,
+      "tier3_plaintext_recovery_by_cribs": {
+        "k=0": {
+          "top1_exact_plaintext_pct": 6.0,
+          "top5_candidate_plaintext_pct": 24.67
+        },
+        "k=10": {
+          "top1_exact_plaintext_pct": 11.1,
+          "top5_candidate_plaintext_pct": 28.43
+        },
+        "k=20": {
+          "top1_exact_plaintext_pct": 14.21,
+          "top5_candidate_plaintext_pct": 34.46
+        },
+        "k=40": {
+          "top1_exact_plaintext_pct": 24.18,
+          "top5_candidate_plaintext_pct": 47.82
+        }
+      }
+    },
+    "Patient4_Homophonic_2to1_Macer": {
+      "n_vocab_evaluated": 150,
+      "tier1_slot_rank_r": 0.633,
+      "tier1_adjacent_role_acc_pct": 80.67,
+      "tier2_oov_char_to_slot_r": 0.3065,
+      "tier3_plaintext_recovery_by_cribs": {
+        "k=0": {
+          "top1_exact_plaintext_pct": 4.67,
+          "top5_candidate_plaintext_pct": 15.33
+        },
+        "k=10": {
+          "top1_exact_plaintext_pct": 6.57,
+          "top5_candidate_plaintext_pct": 19.95
+        },
+        "k=20": {
+          "top1_exact_plaintext_pct": 8.0,
+          "top5_candidate_plaintext_pct": 24.0
+        },
+        "k=40": {
+          "top1_exact_plaintext_pct": 16.3,
+          "top5_candidate_plaintext_pct": 33.39
+        }
+      }
+    }
+  }
+}

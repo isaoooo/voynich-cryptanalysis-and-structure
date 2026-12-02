@@ -1,0 +1,34 @@
+{
+  "112A_zodiac_30day_nymph_slot_alignment": {
+    "n_zodiac_signs": 10,
+    "n_total_nymph_labels": 294,
+    "nymphs_per_sign": {
+      "Pisces": 29,
+      "Aries": 30,
+      "Taurus": 30,
+      "Gemini": 29,
+      "Cancer": 29,
+      "Leo": 30,
+      "Virgo": 30,
+      "Libra": 28,
+      "Scorpio": 30,
+      "Sagittarius": 29
+    },
+    "same_day_slot_sim": 0.00904,
+    "distant_day_slot_sim": 0.00802,
+    "circular_shift_perm_p_3000x": 0.25525,
+    "day_index_vs_word_len_r": -0.0896,
+    "day_index_vs_word_len_p": 0.12535123356120995,
+    "day_index_vs_ok_prefix_r": -0.0267,
+    "day_index_vs_ok_prefix_p": 0.6488558764144378,
+    "day_index_vs_ot_prefix_r": -0.0052,
+    "day_index_vs_ot_prefix_p": 0.9292066359420678
+  },
+  "112B_countable_diagram_elements_vs_labels": {
+    "n_labeled_folios": 31,
+    "element_count_vs_mean_word_len_r": -0.3676,
+    "element_count_vs_mean_word_len_p": 0.0419191379835373,
+    "element_count_vs_ttr_r": -0.3706,
+    "element_count_vs_ttr_p": 0.040152469183441494
+  }
+}

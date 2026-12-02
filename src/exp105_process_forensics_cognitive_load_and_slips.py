@@ -215,6 +215,8 @@ def run_exp105() -> dict:
     pre_alter_clean_bpc, non_pre_alter_clean_bpc = [], []
     dot_surp, comma_surp = [], []
     dot_bpc, comma_bpc = [], []
+    dot_len45_bpc, comma_len45_bpc = [], []
+    dot_lens, comma_lens = [], []
     line_end_bpc, line_rmargin = [], []
 
     for rec in raw_recs:
@@ -223,7 +225,8 @@ def run_exp105() -> dict:
         surps = scorer(ws)
         L_rec = len(rec["tokens"])
         for j, (tk, sp) in enumerate(zip(rec["tokens"], surps)):
-            bpc = sp / max(len(tk["word"]), 1)
+            wlen = max(len(tk["word"]), 1)
+            bpc = sp / wlen
             if tk["has_alter_or_doubt"]:
                 alter_bpc.append(bpc)
             else:
@@ -238,9 +241,15 @@ def run_exp105() -> dict:
                     if tk["prev_comma"]:
                         comma_surp.append(sp)
                         comma_bpc.append(bpc)
+                        comma_lens.append(wlen)
+                        if wlen in (4, 5):
+                            comma_len45_bpc.append(bpc)
                     else:
                         dot_surp.append(sp)
                         dot_bpc.append(bpc)
+                        dot_lens.append(wlen)
+                        if wlen in (4, 5):
+                            dot_len45_bpc.append(bpc)
         mkey = f"{rec['folio']}.{rec['line_id']}"
         if mkey in margin_lookup and not rec["tokens"][-1]["has_alter_or_doubt"]:
             line_end_bpc.append(surps[-1] / max(len(ws[-1]), 1))
@@ -249,12 +258,14 @@ def run_exp105() -> dict:
     _, p_alter_gt_clean = mannwhitneyu(alter_bpc, clean_bpc, alternative="greater")
     _, p_pre_alter = mannwhitneyu(pre_alter_clean_bpc, non_pre_alter_clean_bpc, alternative="greater") if pre_alter_clean_bpc else (0.0, 1.0)
     _, p_comma_lt_dot = mannwhitneyu(comma_surp, dot_surp, alternative="less")
+    _, p_comma_bpc_two = mannwhitneyu(comma_bpc, dot_bpc, alternative="two-sided")
+    _, p_comma_len45_lt = mannwhitneyu(comma_len45_bpc, dot_len45_bpc, alternative="less") if comma_len45_bpc else (0.0, 1.0)
     r_marg_surp, p_marg_surp = spearmanr(line_rmargin, line_end_bpc) if len(line_rmargin) >= 20 else (0.0, 1.0)
 
     print(f"\n[105A] Out-of-Sample M3 Surprisal vs. Primary Palaeographic Anomalies ({len(raw_recs)} @P lines):")
     print(f"  Altered/Uncertain Tokens ([a:b]/?/<!corr?>, n={len(alter_bpc)}): {np.mean(alter_bpc):.4f} b/ch vs Clean (n={len(clean_bpc)}): {np.mean(clean_bpc):.4f} b/ch (MW p={p_alter_gt_clean:.3e})")
     print(f"  Zero-Typo Predecessor Check (clean w_{{j-1}} before alteration, n={len(pre_alter_clean_bpc)}): {np.mean(pre_alter_clean_bpc):.4f} b/ch vs Baseline {np.mean(non_pre_alter_clean_bpc):.4f} b/ch (MW p={p_pre_alter:.4f})")
-    print(f"  Narrow Comma ',' Gap Tokens (n={len(comma_surp)}): {np.mean(comma_surp):.3f} bits vs Standard '.' Gap (n={len(dot_surp)}): {np.mean(dot_surp):.3f} bits, MW p(comma < dot)={p_comma_lt_dot:.3e}")
+    print(f"  Narrow Comma ',' Gap Tokens (n={len(comma_surp)}, mean_len={np.mean(comma_lens):.2f}c): {np.mean(comma_surp):.3f} bits ({np.mean(comma_bpc):.3f} b/ch) vs Standard '.' Gap (n={len(dot_surp)}, len={np.mean(dot_lens):.2f}c): {np.mean(dot_surp):.3f} bits ({np.mean(dot_bpc):.3f} b/ch) | raw p={p_comma_lt_dot:.3e} | len-matched 4-5c b/ch: {np.mean(comma_len45_bpc):.3f} vs {np.mean(dot_len45_bpc):.3f} (p={p_comma_len45_lt:.4f})")
     print(f"  Right-Margin Slack % <-> Line-Final Clean Surprisal/char r = {r_marg_surp:+.4f} (p = {p_marg_surp:.4f}, n={len(line_rmargin)})")
 
     # ------------------------------------------------------------------
@@ -367,7 +378,15 @@ def run_exp105() -> dict:
             "n_dot_gap_tokens": len(dot_surp),
             "comma_gap_mean_surprisal_bits": round(float(np.mean(comma_surp)), 4),
             "dot_gap_mean_surprisal_bits": round(float(np.mean(dot_surp)), 4),
+            "comma_gap_mean_bpc": round(float(np.mean(comma_bpc)), 4),
+            "dot_gap_mean_bpc": round(float(np.mean(dot_bpc)), 4),
+            "comma_gap_mean_word_len": round(float(np.mean(comma_lens)), 3),
+            "dot_gap_mean_word_len": round(float(np.mean(dot_lens)), 3),
+            "comma_len45_matched_bpc": round(float(np.mean(comma_len45_bpc)), 4) if comma_len45_bpc else None,
+            "dot_len45_matched_bpc": round(float(np.mean(dot_len45_bpc)), 4) if dot_len45_bpc else None,
+            "mw_p_comma_len45_bpc_lt_dot": float(p_comma_len45_lt),
             "mw_p_comma_lt_dot_fluent_chunking": float(p_comma_lt_dot),
+            "mw_p_comma_bpc_two_sided": float(p_comma_bpc_two),
             "n_lines_with_margin_metrics": len(line_rmargin),
             "right_margin_vs_final_surprisal_r": round(float(r_marg_surp), 4),
             "right_margin_vs_final_surprisal_p": float(p_marg_surp),
