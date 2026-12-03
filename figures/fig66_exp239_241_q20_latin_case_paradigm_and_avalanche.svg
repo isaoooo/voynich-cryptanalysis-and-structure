@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 66: Q20 5-Zone Latin Recipe Alignment (exp239), 10x10 Circumfix vs Latin Case Paradigm Falsification (exp240) &amp; Anchored Q20 Avalanche Test (exp241)">
+  <title>Figure 66: Q20 5-Zone Latin Recipe Alignment (exp239), 10x10 Circumfix vs Latin Case Paradigm Falsification (exp240) &amp; Anchored Q20 Avalanche Test (exp241)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 66 — Q20 5-Zone Latin Alignment (exp239), 10x10 Case Paradigm Audit (exp240) &amp; Anchored Avalanche Test (exp241)</text>
+  <text x="28" y="53" class="note">Q20 recipe zones match Latin (z=+7.0..+7.3), yet 10x10 circumfixes are NOT naive Latin Prep x Case (p=0.070 vs PosCtrl 40-50%); anchored avalanche z=+2.63.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Q20 5-Zone + Transition Joint QAP vs Latin (exp239)</text>
+  <text x="148.0" y="120" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl1 Split Cels</text>
+  <rect x="156.0" y="111" width="148.9" height="9.5" rx="2" fill="#059669"/>
+  <text x="309.9" y="120" class="val" style="font-size:7.4px">z=+8.27 (Top-1=16%, p=0.0033)</text>
+  <text x="148.0" y="144" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl2 Cels-&gt;Apic</text>
+  <rect x="156.0" y="135" width="102.0" height="9.5" rx="2" fill="#0891b2"/>
+  <text x="263.0" y="144" class="val" style="font-size:7.4px">z=+5.67 (Top-1=12.5%)</text>
+  <text x="148.0" y="168" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 Q20 vs Celsus</text>
+  <rect x="156.0" y="159" width="130.6" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="291.6" y="168" class="val" style="font-size:7.4px">z=+7.26 (p=0.00332)</text>
+  <text x="148.0" y="192" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 Q20 vs Macer</text>
+  <rect x="156.0" y="183" width="128.2" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="289.2" y="192" class="val" style="font-size:7.4px">z=+7.12 (Apicius +6.97)</text>
+  <line x1="38" y1="214" x2="440" y2="214" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="233" class="val" style="font-size:7.8px;fill:#2563eb">Q20 frames match Latin recipe flow (z=+7.0..+7.3), beating cross-author PosCtrl.</text>
+  <text x="40" y="250" class="axis" style="font-size:7.5px;fill:#334155">Honest check: individual word matches still vary across Apicius/Celsus/Macer.</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. 10x10 Circumfix vs Prep x Case Paradigm (exp240)</text>
+  <text x="148.0" y="334" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl Lat Cels-&gt;Mac</text>
+  <rect x="156.0" y="325" width="133.3" height="10" rx="2" fill="#059669"/>
+  <text x="294.3" y="334" class="val" style="font-size:7.4px">z=+3.17 (p=0.0066 | 40% Prep, 50% Case!)</text>
+  <text x="148.0" y="362" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Latin 10x10</text>
+  <rect x="156.0" y="353" width="68.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="229.7" y="362" class="val" style="font-size:7.4px">z=+1.64 (p=0.070 NULL)</text>
+  <text x="148.0" y="390" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Ital. 10x10</text>
+  <rect x="156.0" y="381" width="60.8" height="10" rx="2" fill="#f59e0b"/>
+  <text x="221.8" y="390" class="val" style="font-size:7.4px">z=+1.45 (p=0.073 NULL)</text>
+  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="446" class="val" style="font-size:7.8px;fill:#dc2626">Falsifies naive 1:1 Voynich Prefix=Latin Prep &amp; Suffix=Latin Case mapping!</text>
+  <text x="40" y="463" class="axis" style="font-size:7.5px;fill:#334155">Cross-author Latin recovers 40-50% blind; MS 408 circumfixes are non-Latin.</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Anchored Quire 20 Avalanche Litmus Test (exp241)</text>
+  <text x="482" y="108" class="axis" style="font-size:7.8px;fill:#334155">Unanchored N-k vocabulary cosine vs 200x Scrambled-Anchor Null (k=12)</text>
+  <text x="484" y="136" class="val" style="font-size:7.6px;fill:#475569">Test Stream (k=12 Anchors)      Top-1    Top-5    Aval. z   Perm p</text>
+  <line x1="480" y1="142" x2="884" y2="142" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="480" y="157" width="404" height="32" rx="3" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="176" class="val" style="font-size:7.5px;fill:#059669">PosCtrl1 Split Celsus</text>
+  <text x="668" y="176" class="val" style="font-size:7.6px;fill:#0f172a">57.1%</text>
+  <text x="722" y="176" class="axis" style="font-size:7.6px;fill:#0f172a">89.3%</text>
+  <text x="778" y="176" class="val" style="font-size:7.7px;fill:#059669">+5.32</text>
+  <text x="832" y="176" class="axis" style="font-size:7.6px;fill:#0f172a">0.0050</text>
+  <rect x="480" y="201" width="404" height="32" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="220" class="val" style="font-size:7.5px;fill:#0891b2">PosCtrl2 Cels-&gt;Macer</text>
+  <text x="668" y="220" class="val" style="font-size:7.6px;fill:#0f172a">14.3%</text>
+  <text x="722" y="220" class="axis" style="font-size:7.6px;fill:#0f172a">21.4%</text>
+  <text x="778" y="220" class="val" style="font-size:7.7px;fill:#0891b2">+2.25</text>
+  <text x="832" y="220" class="axis" style="font-size:7.6px;fill:#0f172a">0.0050</text>
+  <rect x="480" y="245" width="404" height="32" rx="3" fill="#eff6ff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="264" class="val" style="font-size:7.5px;fill:#2563eb">MS408 Q20 (Exp239 Anch)</text>
+  <text x="668" y="264" class="val" style="font-size:7.6px;fill:#0f172a">N/A*</text>
+  <text x="722" y="264" class="axis" style="font-size:7.6px;fill:#0f172a">N/A*</text>
+  <text x="778" y="264" class="val" style="font-size:7.7px;fill:#2563eb">+2.63</text>
+  <text x="832" y="264" class="axis" style="font-size:7.6px;fill:#0f172a">0.0050</text>
+  <line x1="480" y1="316" x2="884" y2="316" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="484" y="342" class="val" style="font-size:8.0px;fill:#059669">Decipherment Diagnostic Summary (Exp239–241):</text>
+  <text x="484" y="366" class="axis" style="font-size:7.7px;fill:#0f172a">• Same-author k=12 anchors trigger 57.1% Top-1 / 89.3% Top-5 avalanche.</text>
+  <text x="484" y="387" class="axis" style="font-size:7.7px;fill:#0f172a">• Exp239 exploratory anchors lift Q20 unanchored cos 0.319 -&gt; 0.415 (z=+2.63).</text>
+  <text x="484" y="408" class="axis" style="font-size:7.7px;fill:#0f172a">• Caveat: 13/28 unanchored frames overlapped Exp239 Top-25; next test =</text>
+  <text x="484" y="427" class="axis" style="font-size:7.7px;fill:#2563eb">  strictly disjoint Odd-&gt;Even folio holdout on ranks 26..60 (v9.8.0).</text>
+  <text x="484" y="452" class="axis" style="font-size:7.5px;fill:#64748b">*0 unproven historical plaintext words claimed.</text>
+  <text x="28" y="505" class="note">Fig. 66 (v9.7.0 — 241-Exp Suite): Q20 5-zone alignment (z=+7.26), naive Latin Prep x Case falsification (p=0.070), and anchored avalanche litmus test (z=+2.63).</text>
+</svg>

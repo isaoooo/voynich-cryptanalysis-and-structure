@@ -217,6 +217,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r233 = load("exp233_currier_ab_unified_normalization_test.json")
     r237 = load("exp237_normalized_ab_cross_dialect_crib_attack.json")
     r238 = load("exp238_quire20_recipe_template_and_csv.json")
+    r239 = load("exp239_q20_recipe_zone_latin_alignment.json")
+    r240 = load("exp240_circumfix_case_paradigm_inversion.json")
+    r241 = load("exp241_anchored_q20_recipe_avalanche_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -564,6 +567,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp237_bridge40_vs_macer_graphlet_perm", "positive_claim", float(r237["headline_metrics"]["bridge40_vs_macer_p"])),
         ("exp238_q20_recipe_zone_x_frame_chi2", "positive_claim", float(r238["headline_metrics"]["q20_zone_p"])),
         ("exp238_q20_odd_even_zone_profile_spearman", "positive_claim", float(r238["headline_metrics"]["q20_odd_even_zone_p"])),
+        ("exp239_q20_5zone_vs_celsus_qap_perm", "positive_claim", float(r239["headline_metrics"]["ms408_q20_vs_celsus_p"])),
+        ("exp239_q20_5zone_vs_apicius_qap_perm", "positive_claim", float(r239["headline_metrics"]["ms408_q20_vs_apicius_p"])),
+        ("exp240_posctrl_latin_prep_case_bipartite_perm", "positive_claim", float(r240["headline_metrics"]["posctrl_latin_bipartite_p"])),
+        ("exp240_ms408_circumfix_vs_latin_bipartite_null", "null_result", float(r240["headline_metrics"]["ms408_vs_latin_bipartite_p"])),
+        ("exp240_ms408_circumfix_vs_italian_bipartite_null", "null_result", float(r240["headline_metrics"]["ms408_vs_italian_bipartite_p"])),
+        ("exp241_ms408_exp239_k12_avalanche_exploratory", "exploratory", float(r241["headline_metrics"]["ms408_exp239_k12_avalanche_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

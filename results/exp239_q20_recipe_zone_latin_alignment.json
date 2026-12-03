@@ -1,0 +1,159 @@
+{
+  "experiment": "Exp239_Quire20_5Zone_Latin_Recipe_Alignment",
+  "positive_controls": {
+    "PosCtrl1_Celsus_SplitHalf_Top25": {
+      "joint_score": 0.5445,
+      "zone_profile_score": 0.6672,
+      "directed_trans_score": 0.4218,
+      "null_mean": -0.001,
+      "rel_z": 8.27,
+      "perm_p": 0.00332,
+      "exact_top1_pct": 16.0
+    },
+    "PosCtrl2_CrossAuthor_Celsus_to_Apicius_Shared25": {
+      "joint_score": 0.4193,
+      "zone_profile_score": 0.3783,
+      "directed_trans_score": 0.4604,
+      "null_mean": 0.0023,
+      "rel_z": 5.667,
+      "perm_p": 0.00332,
+      "exact_top1_pct": 12.5
+    }
+  },
+  "ms408_q20_top25_frames_vs_latin": {
+    "vs_Apicius_Authentic_Recipes": {
+      "joint_score": 0.4244,
+      "zone_profile_score": 0.6214,
+      "directed_trans_score": 0.2274,
+      "null_mean": -0.0037,
+      "rel_z": 6.974,
+      "perm_p": 0.00332
+    },
+    "vs_Celsus_Medical_Remedies": {
+      "joint_score": 0.4429,
+      "zone_profile_score": 0.634,
+      "directed_trans_score": 0.2518,
+      "null_mean": -0.002,
+      "rel_z": 7.258,
+      "perm_p": 0.00332
+    },
+    "vs_Macer_Herbal_Chapters": {
+      "joint_score": 0.387,
+      "zone_profile_score": 0.6281,
+      "directed_trans_score": 0.1459,
+      "null_mean": -0.0077,
+      "rel_z": 7.121,
+      "perm_p": 0.00332
+    }
+  },
+  "top12_exploratory_frame_pairings": [
+    {
+      "ms408_q20_frame": "NONE-...-in",
+      "q20_count": 384,
+      "exploratory_apicius_match": "et",
+      "exploratory_celsus_match": "est",
+      "exploratory_macer_match": "solet",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    },
+    {
+      "ms408_q20_frame": "qo-...-edy",
+      "q20_count": 374,
+      "exploratory_apicius_match": "diu",
+      "exploratory_celsus_match": "in",
+      "exploratory_macer_match": "purgat",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    },
+    {
+      "ms408_q20_frame": "o-...-edy",
+      "q20_count": 361,
+      "exploratory_apicius_match": "sic",
+      "exploratory_celsus_match": "et",
+      "exploratory_macer_match": "ejus",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    },
+    {
+      "ms408_q20_frame": "o-...-ey",
+      "q20_count": 359,
+      "exploratory_apicius_match": "piper",
+      "exploratory_celsus_match": "si",
+      "exploratory_macer_match": "et",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    },
+    {
+      "ms408_q20_frame": "qo-...-ey",
+      "q20_count": 333,
+      "exploratory_apicius_match": "ut",
+      "exploratory_celsus_match": "vel",
+      "exploratory_macer_match": "in",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    },
+    {
+      "ms408_q20_frame": "ch-...-ey",
+      "q20_count": 294,
+      "exploratory_apicius_match": "liquamen",
+      "exploratory_celsus_match": "neque",
+      "exploratory_macer_match": "est",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    },
+    {
+      "ms408_q20_frame": "o-...-aiin",
+      "q20_count": 288,
+      "exploratory_apicius_match": "liquamine",
+      "exploratory_celsus_match": "ut",
+      "exploratory_macer_match": "si",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    },
+    {
+      "ms408_q20_frame": "ch-...-edy",
+      "q20_count": 263,
+      "exploratory_apicius_match": "ligusticum",
+      "exploratory_celsus_match": "quod",
+      "exploratory_macer_match": "sic",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    },
+    {
+      "ms408_q20_frame": "qo-...-aiin",
+      "q20_count": 230,
+      "exploratory_apicius_match": "mel",
+      "exploratory_celsus_match": "sunt",
+      "exploratory_macer_match": "dicunt",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    },
+    {
+      "ms408_q20_frame": "NONE-...-edy",
+      "q20_count": 203,
+      "exploratory_apicius_match": "ex",
+      "exploratory_celsus_match": "qui",
+      "exploratory_macer_match": "vel",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    },
+    {
+      "ms408_q20_frame": "o-...-al",
+      "q20_count": 202,
+      "exploratory_apicius_match": "acetum",
+      "exploratory_celsus_match": "esse",
+      "exploratory_macer_match": "esse",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    },
+    {
+      "ms408_q20_frame": "ch-...-y",
+      "q20_count": 197,
+      "exploratory_apicius_match": "aceto",
+      "exploratory_celsus_match": "sed",
+      "exploratory_macer_match": "succus",
+      "epistemic_status": "EXPLORATORY_CANDIDATE_NOT_PROVEN"
+    }
+  ],
+  "headline_metrics": {
+    "posctrl1_split_top1_pct": 16.0,
+    "posctrl1_split_z": 8.27,
+    "posctrl2_cross_author_top1_pct": 12.5,
+    "posctrl2_cross_author_z": 5.667,
+    "ms408_q20_vs_apicius_z": 6.974,
+    "ms408_q20_vs_apicius_p": 0.00332,
+    "ms408_q20_vs_celsus_z": 7.258,
+    "ms408_q20_vs_celsus_p": 0.00332,
+    "ms408_q20_vs_macer_z": 7.121,
+    "ms408_q20_vs_macer_p": 0.00332
+  }
+}

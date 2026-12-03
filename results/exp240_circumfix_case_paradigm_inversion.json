@@ -1,0 +1,81 @@
+{
+  "experiment": "Exp240_Circumfix_Case_Paradigm_Inversion",
+  "positive_control_cross_author_latin": {
+    "bipartite_corr": 0.6977,
+    "null_mean": 0.5853,
+    "rel_z": 3.174,
+    "perm_p": 0.00664,
+    "exact_prep_top1_pct": 40.0,
+    "exact_case_top1_pct": 50.0
+  },
+  "ms408_circumfix_10x10_vs_medieval_latin": {
+    "bipartite_corr": 0.5738,
+    "null_mean": 0.5082,
+    "rel_z": 1.636,
+    "perm_p": 0.06977,
+    "exploratory_prefix_map": {
+      "o": "cum",
+      "ch": "pro",
+      "qo": "ex",
+      "d": "ad",
+      "sh": "de",
+      "y": "in",
+      "k": "per",
+      "t": "et",
+      "p": "vel",
+      "f": "ab"
+    },
+    "exploratory_suffix_map": {
+      "edy": "is",
+      "ey": "us",
+      "y": "em",
+      "ol": "os",
+      "aiin": "e",
+      "in": "um",
+      "ar": "a",
+      "or": "am",
+      "al": "ae",
+      "ain": "o"
+    }
+  },
+  "ms408_circumfix_10x10_vs_old_italian": {
+    "bipartite_corr": 0.5607,
+    "null_mean": 0.5117,
+    "rel_z": 1.448,
+    "perm_p": 0.07309,
+    "exploratory_prefix_map": {
+      "o": "a",
+      "ch": "con",
+      "qo": "il",
+      "d": "la",
+      "sh": "da",
+      "y": "che",
+      "k": "non",
+      "t": "di",
+      "p": "in",
+      "f": "per"
+    },
+    "exploratory_suffix_map": {
+      "edy": "li",
+      "ey": "i",
+      "y": "te",
+      "ol": "si",
+      "aiin": "to",
+      "in": "a",
+      "ar": "no",
+      "or": "e",
+      "al": "re",
+      "ain": "o"
+    }
+  },
+  "headline_metrics": {
+    "posctrl_latin_bipartite_z": 3.174,
+    "posctrl_latin_bipartite_p": 0.00664,
+    "posctrl_exact_prep_pct": 40.0,
+    "posctrl_exact_case_pct": 50.0,
+    "ms408_vs_latin_bipartite_z": 1.636,
+    "ms408_vs_latin_bipartite_p": 0.06977,
+    "ms408_vs_italian_bipartite_z": 1.448,
+    "ms408_vs_italian_bipartite_p": 0.07309
+  }
+}
