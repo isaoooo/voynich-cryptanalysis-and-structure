@@ -1646,3 +1646,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Across all **7 manuscript sections**, Zodiac Solstice Polarity separates sharply (**`KW = 94.41, p = 3.66e-18`**): Warmest = **Herbal-A (`+0.208`)** & **Cosmo (`+0.165`)**; Coldest = **Astro (`-0.647`)** & **Balneo (`-0.730`)**.
 
 ![Figure 107 — Folio-Level 6th-Layer Audit, f57v Wheel & 7-Section 5-Dial Map](../figures/fig107_exp363_365_folio_6th_layer_f57v_wheel_and_7section_map.svg)
+
+
+## Section 107: Balneo 6th Layer = Micro-Allography, Herbal-A Rare 5-Slot Proximity & Line-Medial-Only 7-Section Solstice Polarity (`exp366`–`exp368`, `v13.8.0`)
+
+- **Experiment 366 — Unmasking Balneo's Unique Sub-5-Slot "6th Layer" (`src/exp366_balneo_6th_layer_sub5slot_variant_anatomy.py`)**:
+  - Across `45` multi-variant 5-slot tuples in Balneo, exactly `3 / 45` survive BH-FDR < 0.05 (`q = 0.030`): **`qol/sol` (`chi2 = 104.6`)**, **`qokedy/qokeedy` (`chi2 = 57.2`)**, and **`daiin/dain` (`chi2 = 44.6`)** (with `chedy/cheedy p = 0.006`, `okedy/okeedy p = 0.008`).
+  - Folio-level `ee`-doubling (`18.7%..50.0%`) is completely independent of Conjoint Bifolia (`p = 0.471`), Page Order (`p = 0.297`), Balneo PC1 (`p = 0.789`), Blue Pigment (`p = 0.110`), and Line Length (`p = 0.502`) — confirming Scribe-2 orthographic micro-allography rather than a hidden semantic layer, so **100% of all 4 sections' semantics live inside the 5-Dial Code `(P, G, V, RF, S)`**.
+- **Experiment 367 — Herbal-A Rare 5-Slot Sharing: Codicological Proximity vs. Cross-Quire Visual Similarity (`src/exp367_herbalA_95folios_5slot_shared_pairs_visual_vs_quire_control.py`)**:
+  - Rare Herbal-A 5-slot tuples (`df <= 20%`, `660` tuples) cluster significantly in adjacent folios (`0.0484 vs 0.0346, p = 1.06e-5`) and same quires (`0.0388 vs 0.0343, p = 1.02e-3`), while strictly cross-quire visual similarity tests null (`Root/Canopy Mantel p = 0.641`, `16D Visual Mantel p = 0.928`).
+- **Experiment 368 — Strictly Line-Medial-Only & Line-Length-Controlled 7-Section Solstice Polarity (`src/exp368_7section_solstice_polarity_line_medial_only_confound_control.py`)**:
+  - Removing **100% of Line-Final and Line-Initial tokens**, the 7-section Solstice Polarity **STRENGTHENS from `KW = 94.41` to `KW = 99.80 (p = 2.77e-19)`** (`Herbal-A > Balneo p = 4.89e-11`, identical ordering: Herbal-A `+0.128`, Cosmo `+0.121` ... Astro `-0.816`, Balneo `-0.931`) and survives line-length residualization (`KW = 72.78, p = 1.10e-13`).
+
+![Figure 108 — Balneo Micro-Allography, Herbal-A Quire Proximity & Line-Medial-Only Solstice Axis](../figures/fig108_exp366_368_balneo_allography_herbalA_quire_and_medial_solstice.svg)

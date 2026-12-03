@@ -243,6 +243,9 @@ def sync_paper_numbers() -> Path:
     r363 = load("exp363_folio_level_6th_layer_causal_sufficiency_across_all_sections.json")
     r364 = load("exp364_f57v_4ring_wheel_vs_5dial_orthogonality_and_slot_mapping.json")
     r365 = load("exp365_blind_5dial_decoder_full_manuscript_pharma_cosmo_astro_map.json")
+    r366 = load("exp366_balneo_6th_layer_sub5slot_variant_anatomy.json")
+    r367 = load("exp367_herbalA_95folios_5slot_shared_pairs_visual_vs_quire_control.json")
+    r368 = load("exp368_7section_solstice_polarity_line_medial_only_confound_control.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -566,6 +569,10 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpThreeSixThreeBalRareP}}{{{r363['sections']['Balneo']['df20_rare_emp_p_6th_layer']:.4f}}}",
         f"\\newcommand{{\\ExpThreeSixFourWheelIndep}}{{{r364['partB_wheel_simulation_vs_ms408_and_latin']['Sim2_4Ring_Wheel_with_RFS_Coupling']['independence_ratio']*100:.1f}\\%}}",
         f"\\newcommand{{\\ExpThreeSixFiveKwStat}}{{{r365['partB_7section_zodiac_solstice_polarity_map']['kruskal_stat']:.1f}}}",
+        f"\\newcommand{{\\ExpThreeSixSixFdrPairs}}{{{r366['partA_sub5slot_folio_locked_tuples']['n_fdr_lt_005']}}}",
+        f"\\newcommand{{\\ExpThreeSixSevenVisP}}{{{r367['partB_cross_quire_visual_similarity']['rare_jaccard_vs_16d_visual_mantel_p']:.3f}}}",
+        f"\\newcommand{{\\ExpThreeSixEightMedKw}}{{{r368['partA_strictly_line_medial_only']['kruskal_stat']:.1f}}}",
+        f"\\newcommand{{\\ExpThreeSixEightResKw}}{{{r368['partB_line_length_residualization']['residualized_7section_kruskal_stat']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

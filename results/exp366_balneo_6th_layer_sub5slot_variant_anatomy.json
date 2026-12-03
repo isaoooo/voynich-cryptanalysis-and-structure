@@ -1,0 +1,277 @@
+{
+  "experiment": "Exp366",
+  "n_balneo_folios": 19,
+  "partA_sub5slot_folio_locked_tuples": {
+    "n_multivariant_tuples_tested": 45,
+    "n_fdr_lt_005": 3,
+    "top_12_folio_locked_tuples": [
+      {
+        "tuple_5slot": "P:NONE|G:NONE|V:o|RF:o|S:l",
+        "n_tokens": 172,
+        "top_variants": [
+          [
+            "qol",
+            104
+          ],
+          [
+            "sol",
+            37
+          ],
+          [
+            "lol",
+            20
+          ]
+        ],
+        "pair_class": "sub_qs",
+        "chi2": 104.58,
+        "perm_p": 0.002,
+        "q_fdr": 0.03
+      },
+      {
+        "tuple_5slot": "P:qo|G:k|V:o|RF:k|S:edy",
+        "n_tokens": 306,
+        "top_variants": [
+          [
+            "qokedy",
+            158
+          ],
+          [
+            "qokeedy",
+            148
+          ]
+        ],
+        "pair_class": "ee_vs_e",
+        "chi2": 57.19,
+        "perm_p": 0.002,
+        "q_fdr": 0.03
+      },
+      {
+        "tuple_5slot": "P:d|G:NONE|V:a|RF:a|S:in",
+        "n_tokens": 121,
+        "top_variants": [
+          [
+            "daiin",
+            81
+          ],
+          [
+            "dain",
+            40
+          ]
+        ],
+        "pair_class": "ii_vs_i",
+        "chi2": 44.56,
+        "perm_p": 0.002,
+        "q_fdr": 0.03
+      },
+      {
+        "tuple_5slot": "P:ch|G:NONE|V:NONE|RF:h|S:edy",
+        "n_tokens": 208,
+        "top_variants": [
+          [
+            "chedy",
+            184
+          ],
+          [
+            "cheedy",
+            24
+          ]
+        ],
+        "pair_class": "ee_vs_e",
+        "chi2": 35.62,
+        "perm_p": 0.00599,
+        "q_fdr": 0.06739
+      },
+      {
+        "tuple_5slot": "P:o|G:k|V:o|RF:k|S:edy",
+        "n_tokens": 111,
+        "top_variants": [
+          [
+            "okedy",
+            40
+          ],
+          [
+            "okeedy",
+            36
+          ],
+          [
+            "olkedy",
+            19
+          ]
+        ],
+        "pair_class": "ee_vs_e",
+        "chi2": 73.16,
+        "perm_p": 0.00798,
+        "q_fdr": 0.07182
+      },
+      {
+        "tuple_5slot": "P:NONE|G:NONE|V:NONE|RF:y|S:NONE",
+        "n_tokens": 108,
+        "top_variants": [
+          [
+            "dy",
+            50
+          ],
+          [
+            "y",
+            42
+          ],
+          [
+            "ly",
+            8
+          ]
+        ],
+        "pair_class": "other_micro",
+        "chi2": 112.6,
+        "perm_p": 0.00998,
+        "q_fdr": 0.07485
+      },
+      {
+        "tuple_5slot": "P:o|G:NONE|V:o|RF:f|S:or",
+        "n_tokens": 19,
+        "top_variants": [
+          [
+            "olor",
+            16
+          ],
+          [
+            "oror",
+            3
+          ]
+        ],
+        "pair_class": "sub_lr",
+        "chi2": 19.0,
+        "perm_p": 0.01996,
+        "q_fdr": 0.12831
+      },
+      {
+        "tuple_5slot": "P:NONE|G:NONE|V:a|RF:a|S:in",
+        "n_tokens": 67,
+        "top_variants": [
+          [
+            "saiin",
+            30
+          ],
+          [
+            "sain",
+            21
+          ],
+          [
+            "raiin",
+            12
+          ]
+        ],
+        "pair_class": "ii_vs_i",
+        "chi2": 68.1,
+        "perm_p": 0.05988,
+        "q_fdr": 0.2919
+      },
+      {
+        "tuple_5slot": "P:k|G:k|V:e|RF:e|S:edy",
+        "n_tokens": 20,
+        "top_variants": [
+          [
+            "keedy",
+            17
+          ],
+          [
+            "keeedy",
+            3
+          ]
+        ],
+        "pair_class": "ee_vs_e",
+        "chi2": 20.0,
+        "perm_p": 0.06188,
+        "q_fdr": 0.2919
+      },
+      {
+        "tuple_5slot": "P:t|G:t|V:NONE|RF:h|S:edy",
+        "n_tokens": 15,
+        "top_variants": [
+          [
+            "tchedy",
+            11
+          ],
+          [
+            "tshedy",
+            4
+          ]
+        ],
+        "pair_class": "sub_cs",
+        "chi2": 15.0,
+        "perm_p": 0.06587,
+        "q_fdr": 0.2919
+      },
+      {
+        "tuple_5slot": "P:sh|G:NONE|V:e|RF:e|S:ol",
+        "n_tokens": 29,
+        "top_variants": [
+          [
+            "sheol",
+            25
+          ],
+          [
+            "sheeol",
+            4
+          ]
+        ],
+        "pair_class": "ee_vs_e",
+        "chi2": 16.99,
+        "perm_p": 0.07585,
+        "q_fdr": 0.2919
+      },
+      {
+        "tuple_5slot": "P:NONE|G:NONE|V:a|RF:i|S:in",
+        "n_tokens": 41,
+        "top_variants": [
+          [
+            "aiin",
+            35
+          ],
+          [
+            "aiiin",
+            6
+          ]
+        ],
+        "pair_class": "ii_vs_i",
+        "chi2": 22.32,
+        "perm_p": 0.07784,
+        "q_fdr": 0.2919
+      }
+    ]
+  },
+  "partB_orthographic_taxonomy": {
+    "sig_fdr_class_counts": {
+      "sub_qs": 1,
+      "ee_vs_e": 1,
+      "ii_vs_i": 1
+    },
+    "all_tested_class_counts": {
+      "sub_qs": 1,
+      "ee_vs_e": 13,
+      "ii_vs_i": 4,
+      "other_micro": 10,
+      "sub_lr": 7,
+      "sub_cs": 7,
+      "sub_ls": 2,
+      "sub_rs": 1
+    }
+  },
+  "partC_ee_doubling_physical_correlates": {
+    "ee_rate_mean": 0.2783,
+    "ee_rate_min_max": [
+      0.187,
+      0.5
+    ],
+    "conjoint_bifolium_abs_diff_mean": 0.0968,
+    "nonconjoint_abs_diff_mean": 0.0921,
+    "conjoint_bifolium_mw_p_less": 0.47132,
+    "vs_page_order_r": -0.2527,
+    "vs_page_order_p": 0.2965,
+    "vs_balneo_pc1_r": 0.0658,
+    "vs_balneo_pc1_p": 0.78892,
+    "vs_blue_pigment_r": -0.3782,
+    "vs_blue_pigment_p": 0.11032,
+    "vs_mean_line_len_r": -0.1641,
+    "vs_mean_line_len_p": 0.50201
+  }
+}

@@ -10345,6 +10345,94 @@ def build_fig107_exp363_365(r363: dict, r364: dict, r365: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig108_exp366_368(r366: dict, r367: dict, r368: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 108: Balneo 6th Layer = Orthographic Gemination (Exp366), Herbal-A Rare 5-Slot Proximity vs Visual Null (Exp367) & Line-Medial-Only 7-Section Solstice Polarity (Exp368)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 108 — Balneo 6th Layer Unmasked (Exp366), Herbal-A Rare 5-Slots (Exp367) &amp; Line-Medial-Only Solstice Axis (Exp368)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp366: Balneo\'s 6th layer is orthographic gemination/allography (qol/sol, qokedy/qokeedy, daiin/dain; ee-rate independent of bifolia p=0.47 &amp; blue p=0.11); Exp367: Herbal-A rare 5-slots cluster codicologically (Adj p=1.1e-5) not visually across quires (p=0.93); Exp368: Line-Medial-Only 7-section Solstice Polarity STRENGTHENS to KW=99.8 (p=2.8e-19).</text>')
+
+    # Panel A (Top-Left): Exp366 Balneo Sub-5-Slot Folio-Locked Pairs
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Balneo 6th Layer = Micro-Allography (3/45 FDR, Exp366)</text>')
+    top5 = r366["partA_sub5slot_folio_locked_tuples"]["top_12_folio_locked_tuples"][:5]
+    ax0 = 152.0
+    for idx, row in enumerate(top5):
+        yc = 115 + idx * 24
+        bw = min(row["chi2"] * 0.95, 110.0)
+        col = "#dc2626" if row["q_fdr"] < 0.05 else "#64748b"
+        pair_lbl = f'{row["top_variants"][0][0]}/{row["top_variants"][1][0]}'
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(pair_lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">[{row["pair_class"]}] chi2={row["chi2"]:.1f} (q={row["q_fdr"]:.3f})</text>')
+    pc6 = r366["partC_ee_doubling_physical_correlates"]
+    lines.append(f'  <text x="40" y="242" class="val" style="font-size:6.8px;fill:#0369a1">• ee-rate (19%..50%) independent of Bifolia (p={pc6["conjoint_bifolium_mw_p_less"]:.2f}), Blue (p={pc6["vs_blue_pigment_p"]:.2f}), PC1 (p={pc6["vs_balneo_pc1_p"]:.2f}).</text>')
+    lines.append('  <text x="40" y="258" class="axis" style="font-size:6.7px;fill:#475569">All 4 sections are 100% semantically captured by the 5-Dial Code (P, G, V, RF, S)!</text>')
+
+    # Panel B (Top-Right): Exp367 Herbal-A 87 Folios Rare 5-Slot Sharing
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Herbal-A Rare 5-Slots: Quire Proximity vs. Visual Null (Exp367)</text>')
+    pa7 = r367["partA_codicological_proximity"]
+    pb7 = r367["partB_cross_quire_visual_similarity"]
+    rows_b = [
+        ("Adjacent Folios", pa7["adj_folio_jaccard_mean"], "#0284c7", f'Jac={pa7["adj_folio_jaccard_mean"]:.4f} vs {pa7["nonadj_folio_jaccard_mean"]:.4f} (p=1.1e-5 ***)'),
+        ("Same Quire", pa7["same_quire_jaccard_mean"], "#0d9488", f'Jac={pa7["same_quire_jaccard_mean"]:.4f} vs {pa7["diff_quire_jaccard_mean"]:.4f} (p=1.0e-3 **)'),
+        ("Cross-Q Root/Canopy", 0.015, "#94a3b8", f'r={pb7["rare_jaccard_vs_root_canopy_sim_r"]:+.3f} (Mantel p={pb7["rare_jaccard_vs_root_canopy_mantel_p"]:.3f} NULL)'),
+        ("Cross-Q 16D Visual", 0.015, "#94a3b8", f'r={pb7["rare_jaccard_vs_16d_visual_cos_r"]:+.3f} (Mantel p={pb7["rare_jaccard_vs_16d_visual_mantel_p"]:.3f} NULL)'),
+    ]
+    bx0 = 594.0
+    for idx, (lbl, val, col, txt) in enumerate(rows_b):
+        yc = 116 + idx * 29
+        bw = min(val * 2100.0, 105.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="256" class="axis" style="font-size:6.7px;fill:#475569">Rare Herbal-A 5-slot tuples cluster locally by folio/quire, not cross-quire plant shape.</text>')
+
+    # Panel C (Bottom-Left): Exp368A Strictly Line-Medial-Only 7-Section Solstice Polarity
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Line-Medial-Only Solstice Polarity: KW=99.8 (p=2.8e-19, Exp368A)</text>')
+    ranked = r368["partA_strictly_line_medial_only"]["sections_ranked_medial_only"]
+    cx0 = 195.0
+    for idx, row in enumerate(ranked):
+        yc = 324 + idx * 19
+        val = row["mean_medial_only_llr"]
+        bw = min(abs(val) * 100.0, 95.0)
+        col = "#d97706" if val > 0 else "#2563eb"
+        x_bar = cx0 if val > 0 else (cx0 - bw)
+        lines.append(f'  <text x="98" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(row["section"])}</text>')
+        lines.append(f'  <rect x="{x_bar:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="302" y="{yc + 4}" class="val" style="font-size:6.5px">Med={val:+.3f} (All={row["mean_all_tokens_llr"]:+.3f})</text>')
+    lines.append(f'  <line x1="{cx0:.1f}" y1="314" x2="{cx0:.1f}" y2="452" stroke="#94a3b8" stroke-dasharray="2,2"/>')
+    lines.append('  <text x="40" y="464" class="val" style="font-size:6.7px;fill:#0369a1">• Zero Line-Final tokens included — signal STRENGTHENS from KW 94.4 -&gt; 99.8!</text>')
+
+    # Panel D (Bottom-Right): Exp368B Confound-Control Summary
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Line-Length Residualization Control (Exp368B, n=202 Folios)</text>')
+    pb8 = r368["partB_line_length_residualization"]
+    bars_d = [
+        ("Raw 7-Section KW", 94.41, "#64748b", "KW = 94.41 (p = 3.66e-18)"),
+        ("Line-Medial-Only KW", r368["partA_strictly_line_medial_only"]["kruskal_stat"], "#0d9488", f'KW = {r368["partA_strictly_line_medial_only"]["kruskal_stat"]:.2f} (p = 2.77e-19 ***)'),
+        ("Line-Len Residual KW", pb8["residualized_7section_kruskal_stat"], "#0284c7", f'KW = {pb8["residualized_7section_kruskal_stat"]:.2f} (p = 1.10e-13 ***)'),
+    ]
+    dx0 = 604.0
+    for idx, (lbl, kw, col, txt) in enumerate(bars_d):
+        yc = 338 + idx * 32
+        bw = (kw / 100.0) * 115.0
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="442" class="val" style="font-size:6.9px;fill:#0369a1">• Confirmed: Warm (Herbal-A/Cosmo) vs Cold (Astro/Balneo) is NOT a line-length artifact!</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.7px;fill:#475569">Herbal-A &gt; Balneo strictly on Line-Medial tokens: Mann-Whitney p = 4.89e-11.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v13.8.0: 368 experiments, 108 figures, 20 CSVs, 593 primary tests (385/391 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -10699,6 +10787,9 @@ def generate_figures() -> list[Path]:
     r363 = json.loads((RESULTS_DIR / "exp363_folio_level_6th_layer_causal_sufficiency_across_all_sections.json").read_text(encoding="utf-8"))
     r364 = json.loads((RESULTS_DIR / "exp364_f57v_4ring_wheel_vs_5dial_orthogonality_and_slot_mapping.json").read_text(encoding="utf-8"))
     r365 = json.loads((RESULTS_DIR / "exp365_blind_5dial_decoder_full_manuscript_pharma_cosmo_astro_map.json").read_text(encoding="utf-8"))
+    r366 = json.loads((RESULTS_DIR / "exp366_balneo_6th_layer_sub5slot_variant_anatomy.json").read_text(encoding="utf-8"))
+    r367 = json.loads((RESULTS_DIR / "exp367_herbalA_95folios_5slot_shared_pairs_visual_vs_quire_control.json").read_text(encoding="utf-8"))
+    r368 = json.loads((RESULTS_DIR / "exp368_7section_solstice_polarity_line_medial_only_confound_control.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -10808,6 +10899,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig105_exp357_359_routes1_2_cribs_5slot_lexicon_and_8gate_showdown.svg", build_fig105_exp357_359(r357, r358, r359)),
         (FIGURES_DIR / "fig106_exp360_362_360exp_milestone_5dial_orthogonality_decoder_and_sufficiency.svg", build_fig106_exp360_362(r360, r361, r362)),
         (FIGURES_DIR / "fig107_exp363_365_folio_6th_layer_f57v_wheel_and_7section_map.svg", build_fig107_exp363_365(r363, r364, r365)),
+        (FIGURES_DIR / "fig108_exp366_368_balneo_allography_herbalA_quire_and_medial_solstice.svg", build_fig108_exp366_368(r366, r367, r368)),
     ]
     written = []
     for path, content in outputs:

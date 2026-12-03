@@ -1,0 +1,61 @@
+{
+  "experiment": "Exp368",
+  "n_folios_total": 202,
+  "partA_strictly_line_medial_only": {
+    "kruskal_stat": 99.8,
+    "kruskal_p": 2.7650001624340493e-19,
+    "herbalA_gt_balneo_medial_mw_p": 4.8864537497573135e-11,
+    "sections_ranked_medial_only": [
+      {
+        "section": "Herbal-A",
+        "n_folios": 95,
+        "mean_medial_only_llr": 0.1276,
+        "mean_all_tokens_llr": 0.2082
+      },
+      {
+        "section": "Cosmo",
+        "n_folios": 10,
+        "mean_medial_only_llr": 0.1211,
+        "mean_all_tokens_llr": 0.1653
+      },
+      {
+        "section": "Herbal-B",
+        "n_folios": 32,
+        "mean_medial_only_llr": -0.4593,
+        "mean_all_tokens_llr": -0.311
+      },
+      {
+        "section": "Q20-Recipes",
+        "n_folios": 23,
+        "mean_medial_only_llr": -0.6575,
+        "mean_all_tokens_llr": -0.4851
+      },
+      {
+        "section": "Pharma",
+        "n_folios": 16,
+        "mean_medial_only_llr": -0.7932,
+        "mean_all_tokens_llr": -0.5999
+      },
+      {
+        "section": "Astro",
+        "n_folios": 7,
+        "mean_medial_only_llr": -0.816,
+        "mean_all_tokens_llr": -0.6469
+      },
+      {
+        "section": "Balneo",
+        "n_folios": 19,
+        "mean_medial_only_llr": -0.9307,
+        "mean_all_tokens_llr": -0.7297
+      }
+    ]
+  },
+  "partB_line_length_residualization": {
+    "inv_line_len_vs_all_llr_r": 0.3744,
+    "inv_line_len_vs_all_llr_p": 4.0275547658697535e-08,
+    "inv_line_len_vs_med_llr_r": 0.3626,
+    "inv_line_len_vs_med_llr_p": 1.1359127936590694e-07,
+    "residualized_7section_kruskal_stat": 72.78,
+    "residualized_7section_kruskal_p": 1.0975906493941109e-13
+  }
+}

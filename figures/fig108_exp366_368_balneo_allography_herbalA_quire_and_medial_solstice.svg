@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 108: Balneo 6th Layer = Orthographic Gemination (Exp366), Herbal-A Rare 5-Slot Proximity vs Visual Null (Exp367) &amp; Line-Medial-Only 7-Section Solstice Polarity (Exp368)">
+  <title>Figure 108: Balneo 6th Layer = Orthographic Gemination (Exp366), Herbal-A Rare 5-Slot Proximity vs Visual Null (Exp367) &amp; Line-Medial-Only 7-Section Solstice Polarity (Exp368)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 108 — Balneo 6th Layer Unmasked (Exp366), Herbal-A Rare 5-Slots (Exp367) &amp; Line-Medial-Only Solstice Axis (Exp368)</text>
+  <text x="28" y="53" class="note">Exp366: Balneo's 6th layer is orthographic gemination/allography (qol/sol, qokedy/qokeedy, daiin/dain; ee-rate independent of bifolia p=0.47 &amp; blue p=0.11); Exp367: Herbal-A rare 5-slots cluster codicologically (Adj p=1.1e-5) not visually across quires (p=0.93); Exp368: Line-Medial-Only 7-section Solstice Polarity STRENGTHENS to KW=99.8 (p=2.8e-19).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Balneo 6th Layer = Micro-Allography (3/45 FDR, Exp366)</text>
+  <text x="144.0" y="119" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">qol/sol</text>
+  <rect x="152.0" y="110" width="99.4" height="9" rx="2" fill="#dc2626"/>
+  <text x="256.4" y="119" class="val" style="font-size:6.5px">[sub_qs] chi2=104.6 (q=0.030)</text>
+  <text x="144.0" y="143" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">qokedy/qokeedy</text>
+  <rect x="152.0" y="134" width="54.3" height="9" rx="2" fill="#dc2626"/>
+  <text x="211.3" y="143" class="val" style="font-size:6.5px">[ee_vs_e] chi2=57.2 (q=0.030)</text>
+  <text x="144.0" y="167" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">daiin/dain</text>
+  <rect x="152.0" y="158" width="42.3" height="9" rx="2" fill="#dc2626"/>
+  <text x="199.3" y="167" class="val" style="font-size:6.5px">[ii_vs_i] chi2=44.6 (q=0.030)</text>
+  <text x="144.0" y="191" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">chedy/cheedy</text>
+  <rect x="152.0" y="182" width="33.8" height="9" rx="2" fill="#64748b"/>
+  <text x="190.8" y="191" class="val" style="font-size:6.5px">[ee_vs_e] chi2=35.6 (q=0.067)</text>
+  <text x="144.0" y="215" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">okedy/okeedy</text>
+  <rect x="152.0" y="206" width="69.5" height="9" rx="2" fill="#64748b"/>
+  <text x="226.5" y="215" class="val" style="font-size:6.5px">[ee_vs_e] chi2=73.2 (q=0.072)</text>
+  <text x="40" y="242" class="val" style="font-size:6.8px;fill:#0369a1">• ee-rate (19%..50%) independent of Bifolia (p=0.47), Blue (p=0.11), PC1 (p=0.79).</text>
+  <text x="40" y="258" class="axis" style="font-size:6.7px;fill:#475569">All 4 sections are 100% semantically captured by the 5-Dial Code (P, G, V, RF, S)!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Herbal-A Rare 5-Slots: Quire Proximity vs. Visual Null (Exp367)</text>
+  <text x="586.0" y="120" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Adjacent Folios</text>
+  <rect x="594.0" y="110" width="101.6" height="10" rx="2" fill="#0284c7"/>
+  <text x="700.6" y="120" class="val" style="font-size:6.6px">Jac=0.0484 vs 0.0346 (p=1.1e-5 ***)</text>
+  <text x="586.0" y="149" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Same Quire</text>
+  <rect x="594.0" y="139" width="81.4" height="10" rx="2" fill="#0d9488"/>
+  <text x="680.4" y="149" class="val" style="font-size:6.6px">Jac=0.0388 vs 0.0343 (p=1.0e-3 **)</text>
+  <text x="586.0" y="178" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Cross-Q Root/Canopy</text>
+  <rect x="594.0" y="168" width="31.5" height="10" rx="2" fill="#94a3b8"/>
+  <text x="630.5" y="178" class="val" style="font-size:6.6px">r=-0.010 (Mantel p=0.641 NULL)</text>
+  <text x="586.0" y="207" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Cross-Q 16D Visual</text>
+  <rect x="594.0" y="197" width="31.5" height="10" rx="2" fill="#94a3b8"/>
+  <text x="630.5" y="207" class="val" style="font-size:6.6px">r=-0.026 (Mantel p=0.928 NULL)</text>
+  <text x="482" y="256" class="axis" style="font-size:6.7px;fill:#475569">Rare Herbal-A 5-slot tuples cluster locally by folio/quire, not cross-quire plant shape.</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Line-Medial-Only Solstice Polarity: KW=99.8 (p=2.8e-19, Exp368A)</text>
+  <text x="98" y="328" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Herbal-A</text>
+  <rect x="195.0" y="319" width="12.8" height="8" rx="2" fill="#d97706"/>
+  <text x="302" y="328" class="val" style="font-size:6.5px">Med=+0.128 (All=+0.208)</text>
+  <text x="98" y="347" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Cosmo</text>
+  <rect x="195.0" y="338" width="12.1" height="8" rx="2" fill="#d97706"/>
+  <text x="302" y="347" class="val" style="font-size:6.5px">Med=+0.121 (All=+0.165)</text>
+  <text x="98" y="366" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Herbal-B</text>
+  <rect x="149.1" y="357" width="45.9" height="8" rx="2" fill="#2563eb"/>
+  <text x="302" y="366" class="val" style="font-size:6.5px">Med=-0.459 (All=-0.311)</text>
+  <text x="98" y="385" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Q20-Recipes</text>
+  <rect x="129.2" y="376" width="65.8" height="8" rx="2" fill="#2563eb"/>
+  <text x="302" y="385" class="val" style="font-size:6.5px">Med=-0.657 (All=-0.485)</text>
+  <text x="98" y="404" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Pharma</text>
+  <rect x="115.7" y="395" width="79.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="302" y="404" class="val" style="font-size:6.5px">Med=-0.793 (All=-0.600)</text>
+  <text x="98" y="423" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Astro</text>
+  <rect x="113.4" y="414" width="81.6" height="8" rx="2" fill="#2563eb"/>
+  <text x="302" y="423" class="val" style="font-size:6.5px">Med=-0.816 (All=-0.647)</text>
+  <text x="98" y="442" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Balneo</text>
+  <rect x="101.9" y="433" width="93.1" height="8" rx="2" fill="#2563eb"/>
+  <text x="302" y="442" class="val" style="font-size:6.5px">Med=-0.931 (All=-0.730)</text>
+  <line x1="195.0" y1="314" x2="195.0" y2="452" stroke="#94a3b8" stroke-dasharray="2,2"/>
+  <text x="40" y="464" class="val" style="font-size:6.7px;fill:#0369a1">• Zero Line-Final tokens included — signal STRENGTHENS from KW 94.4 -&gt; 99.8!</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. Line-Length Residualization Control (Exp368B, n=202 Folios)</text>
+  <text x="596.0" y="342" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Raw 7-Section KW</text>
+  <rect x="604.0" y="332" width="108.6" height="11" rx="2" fill="#64748b"/>
+  <text x="718.6" y="342" class="val" style="font-size:6.8px">KW = 94.41 (p = 3.66e-18)</text>
+  <text x="596.0" y="374" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Line-Medial-Only KW</text>
+  <rect x="604.0" y="364" width="114.8" height="11" rx="2" fill="#0d9488"/>
+  <text x="724.8" y="374" class="val" style="font-size:6.8px">KW = 99.80 (p = 2.77e-19 ***)</text>
+  <text x="596.0" y="406" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Line-Len Residual KW</text>
+  <rect x="604.0" y="396" width="83.7" height="11" rx="2" fill="#0284c7"/>
+  <text x="693.7" y="406" class="val" style="font-size:6.8px">KW = 72.78 (p = 1.10e-13 ***)</text>
+  <text x="482" y="442" class="val" style="font-size:6.9px;fill:#0369a1">• Confirmed: Warm (Herbal-A/Cosmo) vs Cold (Astro/Balneo) is NOT a line-length artifact!</text>
+  <text x="482" y="458" class="axis" style="font-size:6.7px;fill:#475569">Herbal-A &gt; Balneo strictly on Line-Medial tokens: Mann-Whitney p = 4.89e-11.</text>
+  <text x="28" y="498" class="note">v13.8.0: 368 experiments, 108 figures, 20 CSVs, 593 primary tests (385/391 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

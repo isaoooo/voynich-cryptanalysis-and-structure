@@ -326,6 +326,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r363 = load("exp363_folio_level_6th_layer_causal_sufficiency_across_all_sections.json")
     r364 = load("exp364_f57v_4ring_wheel_vs_5dial_orthogonality_and_slot_mapping.json")
     r365 = load("exp365_blind_5dial_decoder_full_manuscript_pharma_cosmo_astro_map.json")
+    r366 = load("exp366_balneo_6th_layer_sub5slot_variant_anatomy.json")
+    r367 = load("exp367_herbalA_95folios_5slot_shared_pairs_visual_vs_quire_control.json")
+    r368 = load("exp368_7section_solstice_polarity_line_medial_only_confound_control.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -915,6 +918,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp363_balneo_folio_6th_layer_rare_emp_p", "positive_claim", float(r363["sections"]["Balneo"]["df20_rare_emp_p_6th_layer"])),
         ("exp365_unmapped_currierAB_3domain_fisher", "positive_claim", float(r365["partA_unmapped_sections_blind_3domain_projection"]["currierA_to_HerbalA_vs_currierB_to_BQ20"]["fisher_p"])),
         ("exp365_7section_zodiac_solstice_kruskal", "positive_claim", float(r365["partB_7section_zodiac_solstice_polarity_map"]["kruskal_p"])),
+        ("exp366_balneo_qokedy_qokeedy_folio_lock_perm", "positive_claim", float(r366["partA_sub5slot_folio_locked_tuples"]["top_12_folio_locked_tuples"][1]["perm_p"])),
+        ("exp366_balneo_ee_rate_vs_bifolium_null_check", "null_result", float(r366["partC_ee_doubling_physical_correlates"]["conjoint_bifolium_mw_p_less"])),
+        ("exp367_herbalA_adj_folio_rare_5slot_mw", "positive_claim", float(r367["partA_codicological_proximity"]["adj_vs_nonadj_mw_p"])),
+        ("exp367_herbalA_cross_quire_16d_visual_null_check", "null_result", float(r367["partB_cross_quire_visual_similarity"]["rare_jaccard_vs_16d_visual_mantel_p"])),
+        ("exp368_7section_solstice_medial_only_kruskal", "positive_claim", float(r368["partA_strictly_line_medial_only"]["kruskal_p"])),
+        ("exp368_7section_solstice_linelen_resid_kruskal", "positive_claim", float(r368["partB_line_length_residualization"]["residualized_7section_kruskal_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

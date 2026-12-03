@@ -1,5 +1,5 @@
 {
-  "version": "13.7.0",
+  "version": "13.8.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -453,6 +453,10 @@
     "exp363_herbalA_rare_6th_layer_p": 0.7647,
     "exp363_balneo_rare_6th_layer_p": 0.0196,
     "exp364_4ring_wheel_indep": 0.8825,
-    "exp365_7section_zodiac_kw": 94.41
+    "exp365_7section_zodiac_kw": 94.41,
+    "exp366_balneo_fdr_allograph_pairs": 3,
+    "exp367_herbalA_cross_quire_vis_p": 0.9281,
+    "exp368_7section_medial_only_kw": 99.8,
+    "exp368_7section_linelen_resid_kw": 72.78
   }
 }

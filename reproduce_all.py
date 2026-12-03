@@ -381,6 +381,9 @@ from exp362_residual_semantic_information_beyond_5dials_stress_test import run_e
 from exp363_folio_level_6th_layer_causal_sufficiency_across_all_sections import run_exp363
 from exp364_f57v_4ring_wheel_vs_5dial_orthogonality_and_slot_mapping import run_exp364
 from exp365_blind_5dial_decoder_full_manuscript_pharma_cosmo_astro_map import run_exp365
+from exp366_balneo_6th_layer_sub5slot_variant_anatomy import run_exp366
+from exp367_herbalA_95folios_5slot_shared_pairs_visual_vs_quire_control import run_exp367
+from exp368_7section_solstice_polarity_line_medial_only_confound_control import run_exp368
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -390,7 +393,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v13.7.0 — 365 Experiments, 107 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v13.8.0 — 368 Experiments, 108 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -773,6 +776,9 @@ def main():
     r363 = run_exp363()
     r364 = run_exp364()
     r365 = run_exp365()
+    r366 = run_exp366()
+    r367 = run_exp367()
+    r368 = run_exp368()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -789,7 +795,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "13.7.0",
+        "version": "13.8.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1243,6 +1249,10 @@ def main():
             "exp363_balneo_rare_6th_layer_p": r363["sections"]["Balneo"]["df20_rare_emp_p_6th_layer"],
             "exp364_4ring_wheel_indep": r364["partB_wheel_simulation_vs_ms408_and_latin"]["Sim2_4Ring_Wheel_with_RFS_Coupling"]["independence_ratio"],
             "exp365_7section_zodiac_kw": r365["partB_7section_zodiac_solstice_polarity_map"]["kruskal_stat"],
+            "exp366_balneo_fdr_allograph_pairs": r366["partA_sub5slot_folio_locked_tuples"]["n_fdr_lt_005"],
+            "exp367_herbalA_cross_quire_vis_p": r367["partB_cross_quire_visual_similarity"]["rare_jaccard_vs_16d_visual_mantel_p"],
+            "exp368_7section_medial_only_kw": r368["partA_strictly_line_medial_only"]["kruskal_stat"],
+            "exp368_7section_linelen_resid_kw": r368["partB_line_length_residualization"]["residualized_7section_kruskal_stat"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

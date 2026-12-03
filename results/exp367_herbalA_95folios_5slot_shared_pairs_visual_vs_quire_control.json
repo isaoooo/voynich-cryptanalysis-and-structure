@@ -1,0 +1,102 @@
+{
+  "experiment": "Exp367",
+  "n_herbalA_scribe1_visual_folios": 87,
+  "n_rare_5slot_tuples_df_le_20pct": 660,
+  "partA_codicological_proximity": {
+    "same_quire_jaccard_mean": 0.03878,
+    "diff_quire_jaccard_mean": 0.03428,
+    "same_vs_diff_quire_mw_p": 0.0010206931310620378,
+    "adj_folio_jaccard_mean": 0.0484,
+    "nonadj_folio_jaccard_mean": 0.03457,
+    "adj_vs_nonadj_mw_p": 1.0582880822606977e-05
+  },
+  "partB_cross_quire_visual_similarity": {
+    "n_cross_quire_pairs": 3236,
+    "rare_jaccard_vs_root_canopy_sim_r": -0.01,
+    "rare_jaccard_vs_root_canopy_mantel_p": 0.6414,
+    "rare_jaccard_vs_16d_visual_cos_r": -0.0259,
+    "rare_jaccard_vs_16d_visual_mantel_p": 0.9281,
+    "top_8_cross_quire_shared_pairs": [
+      {
+        "f1": "f15v",
+        "f2": "f23v",
+        "q1": "B",
+        "q2": "C",
+        "n_shared_rare_5slots": 9,
+        "jaccard": 0.1915,
+        "vert_diff": 0.0047,
+        "vis16_cos": 0.2155
+      },
+      {
+        "f1": "f27r",
+        "f2": "f56r",
+        "q1": "D",
+        "q2": "G",
+        "n_shared_rare_5slots": 9,
+        "jaccard": 0.1475,
+        "vert_diff": 0.0224,
+        "vis16_cos": -0.2574
+      },
+      {
+        "f1": "f20r",
+        "f2": "f49r",
+        "q1": "C",
+        "q2": "G",
+        "n_shared_rare_5slots": 11,
+        "jaccard": 0.1375,
+        "vert_diff": 0.279,
+        "vis16_cos": -0.4963
+      },
+      {
+        "f1": "f21r",
+        "f2": "f4v",
+        "q1": "C",
+        "q2": "A",
+        "n_shared_rare_5slots": 10,
+        "jaccard": 0.1351,
+        "vert_diff": 0.0147,
+        "vis16_cos": 0.5945
+      },
+      {
+        "f1": "f14v",
+        "f2": "f36v",
+        "q1": "B",
+        "q2": "E",
+        "n_shared_rare_5slots": 8,
+        "jaccard": 0.1311,
+        "vert_diff": 0.0168,
+        "vis16_cos": -0.0843
+      },
+      {
+        "f1": "f18r",
+        "f2": "f3v",
+        "q1": "C",
+        "q2": "A",
+        "n_shared_rare_5slots": 8,
+        "jaccard": 0.129,
+        "vert_diff": 0.02,
+        "vis16_cos": 0.3189
+      },
+      {
+        "f1": "f3r",
+        "f2": "f54v",
+        "q1": "A",
+        "q2": "G",
+        "n_shared_rare_5slots": 9,
+        "jaccard": 0.1286,
+        "vert_diff": 0.0848,
+        "vis16_cos": 0.4744
+      },
+      {
+        "f1": "f21v",
+        "f2": "f9r",
+        "q1": "C",
+        "q2": "B",
+        "n_shared_rare_5slots": 6,
+        "jaccard": 0.1277,
+        "vert_diff": 0.1506,
+        "vis16_cos": 0.1
+      }
+    ]
+  }
+}
