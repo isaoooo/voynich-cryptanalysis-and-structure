@@ -301,6 +301,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig81_exp284_286_suffix_anatomy_minimal_pairs_and_2block_code.svg",
             "figures/fig82_exp287_289_block_grammar_routeA_astro_and_routeB_propagation.svg",
             "figures/fig83_exp290_292_290exp_milestone_f57v_ablation_catalog_and_mdl.svg",
+            "figures/fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -390,6 +391,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig81_exp284_286_suffix_anatomy_minimal_pairs_and_2block_code.svg",
             "figures/fig82_exp287_289_block_grammar_routeA_astro_and_routeB_propagation.svg",
             "figures/fig83_exp290_292_290exp_milestone_f57v_ablation_catalog_and_mdl.svg",
+            "figures/fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1367,6 +1369,12 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r291["headline_metrics"]["macer_stem4_76herb_z"], 4.0)
         r292 = json.loads((ROOT / "results/exp292_block0_block1_syntax_mdl_compression_and_290_milestone.json").read_text(encoding="utf-8"))
         self.assertGreater(r292["headline_metrics"]["M1_bits_saved_total"], 4000.0)
+        r293 = json.loads((ROOT / "results/exp293_stage2_root_internal_semantic_classifier_test.json").read_text(encoding="utf-8"))
+        self.assertGreater(r293["headline_metrics"]["currierA_root_final_z"], 7.0)
+        r294 = json.loads((ROOT / "results/exp294_gallows_4letters_ktpf_functional_dissection.json").read_text(encoding="utf-8"))
+        self.assertGreater(r294["headline_metrics"]["gallows_28cell_odd_even_r"], 0.80)
+        r295 = json.loads((ROOT / "results/exp295_3layer_hierarchy_prefix_root_suffix_information_tree.json").read_text(encoding="utf-8"))
+        self.assertGreater(r295["headline_metrics"]["ms408_PS_retention_after_R0_pct"], 100.0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

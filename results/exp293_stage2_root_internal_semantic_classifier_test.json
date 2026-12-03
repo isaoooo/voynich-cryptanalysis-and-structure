@@ -1,0 +1,95 @@
+{
+  "experiment": "Exp293_Stage2_Root_Internal_Semantic_Classifier_Test",
+  "currierB_root_internal": {
+    "root_initial_char": {
+      "n_types": 163,
+      "obs_same_minus_diff": 0.03574,
+      "z": 5.93,
+      "p": 0.002
+    },
+    "root_final_char": {
+      "n_types": 163,
+      "obs_same_minus_diff": 0.04545,
+      "z": 7.71,
+      "p": 0.002
+    },
+    "gallows_class": {
+      "n_types": 163,
+      "obs_same_minus_diff": 0.01648,
+      "z": 4.49,
+      "p": 0.002
+    },
+    "dominant_vowel": {
+      "n_types": 163,
+      "obs_same_minus_diff": 0.03026,
+      "z": 7.16,
+      "p": 0.002
+    }
+  },
+  "currierA_root_internal": {
+    "root_initial_char": {
+      "n_types": 148,
+      "obs_same_minus_diff": 0.02406,
+      "z": 5.75,
+      "p": 0.002
+    },
+    "root_final_char": {
+      "n_types": 148,
+      "obs_same_minus_diff": 0.04326,
+      "z": 10.22,
+      "p": 0.002
+    },
+    "gallows_class": {
+      "n_types": 148,
+      "obs_same_minus_diff": 0.01537,
+      "z": 5.11,
+      "p": 0.002
+    },
+    "dominant_vowel": {
+      "n_types": 148,
+      "obs_same_minus_diff": 0.03672,
+      "z": 11.6,
+      "p": 0.002
+    }
+  },
+  "latin_celsus_stem4_control": {
+    "root_initial_char": {
+      "n_types": 1421,
+      "obs_same_minus_diff": 0.00387,
+      "z": 7.27,
+      "p": 0.002
+    },
+    "root_final_char": {
+      "n_types": 1421,
+      "obs_same_minus_diff": 0.00077,
+      "z": 1.72,
+      "p": 0.05389
+    },
+    "dominant_vowel": {
+      "n_types": 1421,
+      "obs_same_minus_diff": 0.00123,
+      "z": 4.63,
+      "p": 0.002
+    }
+  },
+  "headline_metrics": {
+    "currierB_root_init_z": 5.93,
+    "currierB_root_init_p": 0.002,
+    "currierB_root_final_z": 7.71,
+    "currierB_root_final_p": 0.002,
+    "currierB_gallows_z": 4.49,
+    "currierB_gallows_p": 0.002,
+    "currierB_vowel_z": 7.16,
+    "currierB_vowel_p": 0.002,
+    "currierA_root_init_z": 5.75,
+    "currierA_root_init_p": 0.002,
+    "currierA_root_final_z": 10.22,
+    "currierA_root_final_p": 0.002,
+    "currierA_gallows_z": 5.11,
+    "currierA_vowel_z": 11.6,
+    "latin_stem_init_z": 7.27,
+    "latin_stem_final_z": 1.72,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Stage-2 Root-Internal Semantic Classifier Audit (Zero Dialect Confound): Currier B Root-Init z=+5.93, Root-Final z=+7.71, Gallows z=+4.49, Vowel z=+7.16; Currier A Root-Init z=+5.75, Root-Final z=+10.22, Gallows z=+5.11, Vowel z=+11.60 (vs. Latin Stem-Init z=+7.27, Stem-Final z=+1.72)."
+}

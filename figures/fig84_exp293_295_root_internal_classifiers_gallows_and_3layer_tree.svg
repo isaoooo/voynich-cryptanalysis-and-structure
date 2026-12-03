@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 84: Root-Internal Semantic Classifiers (Exp293), Gallows k/t/p/f Dissection (Exp294) &amp; 3-Layer Information Tree (Exp295)">
+  <title>Figure 84: Root-Internal Semantic Classifiers (Exp293), Gallows k/t/p/f Dissection (Exp294) &amp; 3-Layer Information Tree (Exp295)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 84 — Root-Internal Classifiers (Exp293), Gallows k/t/p/f (Exp294) &amp; 3-Layer Information Tree (Exp295)</text>
+  <text x="28" y="53" class="note">Right-side root chars &amp; vowels encode folio topics (z=+7.2..+11.6 vs Latin +1.7 NS); k/t/p/f replicate r=+0.885; 18.0% vs Latin 29.2% redundancy.</text>
+  <rect x="24" y="68" width="424" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp293: Stage-2 Root-Internal Topic Z-Score</text>
+  <text x="38" y="116" class="small">Currier A: Dominant Vowel</text>
+  <rect x="230" y="104" width="111.5" height="15" rx="3" fill="#0f766e"/>
+  <text x="346.5" y="116" class="small">z=+11.60</text>
+  <text x="38" y="143" class="small">Currier A: Root-Final R[-1]</text>
+  <rect x="230" y="131" width="98.3" height="15" rx="3" fill="#16a34a"/>
+  <text x="333.3" y="143" class="small">z=+10.22</text>
+  <text x="38" y="170" class="small">Currier B: Root-Final R[-1]</text>
+  <rect x="230" y="158" width="74.1" height="15" rx="3" fill="#2563eb"/>
+  <text x="309.1" y="170" class="small">z=+7.71</text>
+  <text x="38" y="197" class="small">Currier B: Dominant Vowel</text>
+  <rect x="230" y="185" width="68.8" height="15" rx="3" fill="#0284c7"/>
+  <text x="303.8" y="197" class="small">z=+7.16</text>
+  <text x="38" y="224" class="small">Latin Celsus: Stem-Final (NS)</text>
+  <rect x="230" y="212" width="16.5" height="15" rx="3" fill="#dc2626"/>
+  <text x="251.5" y="224" class="small">z=+1.72</text>
+  <text x="38" y="256" class="small">MS 408 encodes topic through the RIGHT half of roots (Latin z=+1.72 NS)!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp294: 4 Gallows {k,t,p,f} (Odd-&gt;Even r=+0.885)</text>
+  <text x="480" y="120" class="small">p: Line-Start (2.27x | S=+0.61)</text>
+  <rect x="700" y="108" width="113.3" height="15" rx="3" fill="#7c3aed"/>
+  <text x="818.3" y="120" class="small">2.27x</text>
+  <text x="480" y="150" class="small">t: Line-Start (1.15x | H=+0.40)</text>
+  <rect x="700" y="138" width="57.7" height="15" rx="3" fill="#2563eb"/>
+  <text x="762.7" y="150" class="small">1.15x</text>
+  <text x="480" y="180" class="small">f: Herbal-rich (0.97x | H=+0.87)</text>
+  <rect x="700" y="168" width="48.6" height="15" rx="3" fill="#16a34a"/>
+  <text x="753.6" y="180" class="small">0.97x</text>
+  <text x="480" y="210" class="small">k: Balneo/Rec (0.79x | B=+0.22)</text>
+  <rect x="700" y="198" width="39.3" height="15" rx="3" fill="#d97706"/>
+  <text x="744.3" y="210" class="small">0.79x</text>
+  <text x="480" y="256" class="small">k vs t domain chi2=288.5 (p=3.0e-62); B folio r=-0.904.</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp295: 3-Layer Information Tree (Prefix P, Root-Head R0, Suffix S) vs. Medieval Latin</text>
+  <text x="38" y="337" class="label">MS 408: I(P; R0) bits</text>
+  <rect x="220" y="324" width="111.5" height="16" rx="3" fill="#0f766e"/>
+  <text x="337.5" y="337" class="small">0.992</text>
+  <text x="38" y="365" class="label">MS 408: I(P; S | R0) (135.8% synergy!)</text>
+  <rect x="220" y="352" width="59.2" height="16" rx="3" fill="#2563eb"/>
+  <text x="285.2" y="365" class="small">0.527</text>
+  <text x="38" y="393" class="label">MS 408: I(P; S) bits</text>
+  <rect x="220" y="380" width="43.6" height="16" rx="3" fill="#0284c7"/>
+  <text x="269.6" y="393" class="small">0.388</text>
+  <text x="38" y="421" class="label">MS 408: I(R0; S) bits</text>
+  <rect x="220" y="408" width="27.7" height="16" rx="3" fill="#7c3aed"/>
+  <text x="253.7" y="421" class="small">0.247</text>
+  <text x="38" y="449" class="label">Total Redundancy: MS 18.0% vs Lat 29.2%</text>
+  <rect x="220" y="436" width="101.4" height="16" rx="3" fill="#16a34a"/>
+  <text x="327.4" y="449" class="small">0.902</text>
+  <text x="455" y="352" class="label">Word-Generation Architecture Verdict:</text>
+  <text x="455" y="378" class="small">1. Conditioning on R0 INCREASES P&lt;-&gt;S coupling</text>
+  <text x="455" y="398" class="small">   (0.388 -&gt; 0.527b, 135.8% = synergistic 3-coord code).</text>
+  <text x="455" y="422" class="small">2. Total 3-way redundancy is much LOWER than Latin</text>
+  <text x="455" y="442" class="small">   (18.0% vs 29.2%) — freer combinatorial code table!</text>
+  <text x="38" y="486" class="small">v11.5.0: 295 experiments, 84 figures, 443 primary tests (288/292 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

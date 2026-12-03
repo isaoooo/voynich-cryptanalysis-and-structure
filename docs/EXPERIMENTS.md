@@ -1288,3 +1288,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Across **`15,458` 100% unseen Even-Quire tokens (`13` quires)**, MS 408's normalized Block 0/1 4-class syntax + 3-zone protocol (`M1`) saves **`+4,770.1` bits (`+0.3086 b/tok`, `13/13` quires, Wilcoxon `p = 0.00012`)** over Unigram (`10.5645 -> 10.2559 b/tok`), and section-conditioned `M2` saves **`+8,237.5` bits (`+0.5329 b/tok`, `13/13` quires, `p = 0.00012`, `10.0316 b/tok`)** (`0` historical plaintext words claimed).
 
 ![Figure 83 — 290-Experiment Milestone: f57v Ablation, Catalog Modularity Audit & Block 0/1 MDL](../figures/fig83_exp290_292_290exp_milestone_f57v_ablation_catalog_and_mdl.svg)
+
+---
+
+### 83. Cracking the Stage-2 Root Black Box: Root-Internal Classifiers, Gallows `{k,t,p,f}` & 3-Layer Information Tree (`exp293`–`exp295`, `v11.5.0`)
+
+- **Stage-2 Root-Internal Semantic Classifier Test (`src/exp293_stage2_root_internal_semantic_classifier_test.py`)**:
+  - Applying `Exp283`'s zero-dialect-confound folio-topic coherence test directly to Stage-2 root types reveals that **even inside the Stage-2 root itself**, the right half encodes folio topics: **Root-Final char `R[-1]` (`Currier A z = +10.22, Currier B z = +7.71, p = 0.002` vs. Medieval Latin `z = +1.72, p = 0.054` NULL!)**, **Dominant Vowel `{e, o, a, NONE}` (`A z = +11.60, B z = +7.16`)**, and **Gallows Class (`A z = +5.11, B z = +4.49`)**.
+- **Functional & Topical Dissection of the 4 Gallows `{k, t, p, f}` (`src/exp294_gallows_4letters_ktpf_functional_dissection.py`)**:
+  - Across 28 functional cells (`4 gallows × 7 axes`), blind Odd→Even replication reaches **`r = +0.8845` (`p = 4.27e-10`)**. `p` is a `2.27×` Line-Start / Starred-Recipes (`S = +0.61`) marker, `f` is Herbal-enriched (`H = +0.87, B = -1.09`), and `k` vs. `t` are strongly opposed across domains (**`chi2 = 288.5, p = 3.03e-62`**) and across Currier B folios (**`r = -0.9039, p = 2.90e-28`**).
+- **3-Layer `(Prefix, Root-Head, Suffix)` Information Tree (`src/exp295_3layer_hierarchy_prefix_root_suffix_information_tree.py`)**:
+  - Conditioning on Root-Head `R0` **increases** `Prefix <-> Suffix` mutual information from `0.3878b -> 0.5266b` (**`135.78%` retention, negative co-information `-0.1388b` = synergistic 3-coordinate coding**), while MS 408's total 3-way redundancy (`18.03%`) is far lower than Medieval Latin (`29.20%`) — confirming a freer combinatorial code table (`0` historical plaintext words claimed).
+
+![Figure 84 — Root-Internal Semantic Classifiers, Gallows k/t/p/f & 3-Layer Information Tree](../figures/fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg)

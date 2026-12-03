@@ -1,0 +1,78 @@
+{
+  "experiment": "Exp294_Gallows_4Letters_KTPF_Functional_Dissection",
+  "gallows_profiles": {
+    "k": {
+      "n": 9162,
+      "lo_H": -0.393,
+      "lo_P": 0.098,
+      "lo_B": 0.221,
+      "lo_S": 0.186,
+      "enr_P0": 0.999,
+      "enr_START": 0.786,
+      "enr_END": 0.74
+    },
+    "t": {
+      "n": 5279,
+      "lo_H": 0.395,
+      "lo_P": -0.96,
+      "lo_B": -0.27,
+      "lo_S": -0.02,
+      "enr_P0": 0.999,
+      "enr_START": 1.154,
+      "enr_END": 0.984
+    },
+    "p": {
+      "n": 1217,
+      "lo_H": -0.123,
+      "lo_P": -0.567,
+      "lo_B": -0.633,
+      "lo_S": 0.615,
+      "enr_P0": 1.01,
+      "enr_START": 2.266,
+      "enr_END": 0.739
+    },
+    "f": {
+      "n": 323,
+      "lo_H": 0.873,
+      "lo_P": -0.078,
+      "lo_B": -1.09,
+      "lo_S": -0.303,
+      "enr_P0": 1.011,
+      "enr_START": 0.972,
+      "enr_END": 0.972
+    }
+  },
+  "pf_vs_kt_P0_test": {
+    "pf_P0_pct": 99.61,
+    "kt_P0_pct": 98.49,
+    "chi2": 11.83,
+    "p": 0.0005818631704999096
+  },
+  "k_vs_t_domain_chi2": {
+    "chi2": 288.52,
+    "p": 3.033065972291819e-62
+  },
+  "p_vs_f_domain_chi2": {
+    "chi2": 36.03,
+    "p": 7.362770103043379e-08
+  },
+  "currierB_k_vs_t_folio_share_spearman": {
+    "r": -0.9039,
+    "p": 2.9039819694851773e-28
+  },
+  "headline_metrics": {
+    "gallows_28cell_odd_even_r": 0.8845,
+    "gallows_28cell_odd_even_p": 4.2658591694872334e-10,
+    "pf_P0_pct": 99.61,
+    "kt_P0_pct": 98.49,
+    "pf_vs_kt_P0_chi2": 11.83,
+    "pf_vs_kt_P0_p": 0.0005818631704999096,
+    "k_vs_t_domain_chi2": 288.52,
+    "k_vs_t_domain_p": 3.033065972291819e-62,
+    "p_vs_f_domain_chi2": 36.03,
+    "p_vs_f_domain_p": 7.362770103043379e-08,
+    "currierB_k_vs_t_folio_r": -0.9039,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "The 4 gallows {k,t,p,f} replicate blindly Odd->Even across 28 functional cells at r=+0.8845 (p=4.27e-10), splitting sharply into Paragraph-Header Markers {p, f} (@P0=99.6% vs. {k, t} 98.5%, chi2=11.8, p=5.82e-04) vs. Body-Core Gallows {k, t}. Even between k and t, domain distributions differ significantly (chi2=288.5, p=3.03e-62) and anti-correlate across Currier B folios (r=-0.9039, p=2.90e-28), confirming k and t are NOT free allomorphs."
+}

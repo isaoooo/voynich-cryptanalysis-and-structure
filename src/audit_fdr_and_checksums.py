@@ -264,6 +264,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r290 = load("exp290_f57v_ring3_vs_zodiac_12signs_dissection.json")
     r291 = load("exp291_shennong_catalog_propagation_anatomy_and_latin_catalog_control.json")
     r292 = load("exp292_block0_block1_syntax_mdl_compression_and_290_milestone.json")
+    r293 = load("exp293_stage2_root_internal_semantic_classifier_test.json")
+    r294 = load("exp294_gallows_4letters_ktpf_functional_dissection.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -703,6 +705,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp291_macer_stem4_76herb_catalog_perm", "positive_claim", float(r291["propagation_and_ablation_table"]["Macer_Latin_76Herb_Stem4"]["p"])),
         ("exp292_block01_syntax_even_quires_wilcoxon", "positive_claim", float(r292["headline_metrics"]["M1_quire_wilcoxon_p"])),
         ("exp292_block01_section_even_quires_wilcoxon", "positive_claim", float(r292["headline_metrics"]["M2_quire_wilcoxon_p"])),
+        ("exp293_currierA_root_final_topic_perm", "positive_claim", float(r293["headline_metrics"]["currierA_root_final_p"])),
+        ("exp293_currierB_root_final_topic_perm", "positive_claim", float(r293["headline_metrics"]["currierB_root_final_p"])),
+        ("exp293_currierB_vowel_topic_perm", "positive_claim", float(r293["headline_metrics"]["currierB_vowel_p"])),
+        ("exp293_latin_stem_final_null_check", "null_result", float(r293["latin_celsus_stem4_control"]["root_final_char"]["p"])),
+        ("exp294_gallows_28cell_odd_even_spearman", "positive_claim", float(r294["headline_metrics"]["gallows_28cell_odd_even_p"])),
+        ("exp294_k_vs_t_domain_chi2", "positive_claim", float(r294["headline_metrics"]["k_vs_t_domain_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

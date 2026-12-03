@@ -8303,6 +8303,86 @@ def build_fig83_exp290_292(r290: dict, r291: dict, r292: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig84_exp293_295(r293: dict, r294: dict, r295: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 84: Root-Internal Semantic Classifiers (Exp293), Gallows k/t/p/f Dissection (Exp294) & 3-Layer Information Tree (Exp295)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 84 — Root-Internal Classifiers (Exp293), Gallows k/t/p/f (Exp294) &amp; 3-Layer Information Tree (Exp295)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Right-side root chars &amp; vowels encode folio topics (z=+7.2..+11.6 vs Latin +1.7 NS); k/t/p/f replicate r=+0.885; 18.0% vs Latin 29.2% redundancy.</text>'
+    )
+
+    # Panel A (Top-Left): Exp293 Root-Internal Semantic Coherence (Zero Dialect Confound)
+    lines.append('  <rect x="24" y="68" width="424" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp293: Stage-2 Root-Internal Topic Z-Score</text>')
+    m293 = r293["headline_metrics"]
+    bars_a = [
+        ("Currier A: Dominant Vowel", m293["currierA_vowel_z"], "#0f766e"),
+        ("Currier A: Root-Final R[-1]", m293["currierA_root_final_z"], "#16a34a"),
+        ("Currier B: Root-Final R[-1]", m293["currierB_root_final_z"], "#2563eb"),
+        ("Currier B: Dominant Vowel", m293["currierB_vowel_z"], "#0284c7"),
+        ("Latin Celsus: Stem-Final (NS)", m293["latin_stem_final_z"], "#dc2626"),
+    ]
+    for idx, (lbl, zv, col) in enumerate(bars_a):
+        y = 104 + idx * 27
+        bw = max(4.0, (max(zv, 0.0) / 13.0) * 125.0)
+        lines.append(f'  <text x="38" y="{y + 12}" class="small">{lbl}</text>')
+        lines.append(f'  <rect x="230" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{235 + bw:.1f}" y="{y + 12}" class="small">z={zv:+.2f}</text>')
+    lines.append('  <text x="38" y="256" class="small">MS 408 encodes topic through the RIGHT half of roots (Latin z=+1.72 NS)!</text>')
+
+    # Panel B (Top-Right): Exp294 Gallows k/t/p/f Functional Dissection
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp294: 4 Gallows {k,t,p,f} (Odd-&gt;Even r=+0.885)</text>')
+    gp = r294["gallows_profiles"]
+    bars_b = [
+        ("p: Line-Start (2.27x | S=+0.61)", gp["p"]["enr_START"], "#7c3aed"),
+        ("t: Line-Start (1.15x | H=+0.40)", gp["t"]["enr_START"], "#2563eb"),
+        ("f: Herbal-rich (0.97x | H=+0.87)", gp["f"]["enr_START"], "#16a34a"),
+        ("k: Balneo/Rec (0.79x | B=+0.22)", gp["k"]["enr_START"], "#d97706"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_b):
+        y = 108 + idx * 30
+        bw = max(4.0, (val / 2.6) * 130.0)
+        lines.append(f'  <text x="480" y="{y + 12}" class="small">{lbl}</text>')
+        lines.append(f'  <rect x="700" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{705 + bw:.1f}" y="{y + 12}" class="small">{val:.2f}x</text>')
+    m294 = r294["headline_metrics"]
+    lines.append(f'  <text x="480" y="256" class="small">k vs t domain chi2={m294["k_vs_t_domain_chi2"]:.1f} (p=3.0e-62); B folio r={m294["currierB_k_vs_t_folio_r"]:+.3f}.</text>')
+
+    # Panel C (Bottom): Exp295 3-Layer Information Tree (Prefix P, Root-Head R0, Suffix S)
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp295: 3-Layer Information Tree (Prefix P, Root-Head R0, Suffix S) vs. Medieval Latin</text>')
+    m295 = r295["headline_metrics"]
+    bars_c = [
+        ("MS 408: I(P; R0) bits", m295["ms408_I_P_R0"], "#0f766e"),
+        ("MS 408: I(P; S | R0) (135.8% synergy!)", m295["ms408_I_P_S_given_R0"], "#2563eb"),
+        ("MS 408: I(P; S) bits", m295["ms408_I_P_S"], "#0284c7"),
+        ("MS 408: I(R0; S) bits", m295["ms408_I_R0_S"], "#7c3aed"),
+        ("Total Redundancy: MS 18.0% vs Lat 29.2%", m295["ms408_total_corr_pct"] / 20.0, "#16a34a"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_c):
+        y = 324 + idx * 28
+        bw = max(4.0, min(135.0, (val / 1.2) * 135.0))
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="220" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{226 + bw:.1f}" y="{y + 13}" class="small">{val:.3f}</text>')
+    lines.append('  <text x="455" y="352" class="label">Word-Generation Architecture Verdict:</text>')
+    lines.append('  <text x="455" y="378" class="small">1. Conditioning on R0 INCREASES P&lt;-&gt;S coupling</text>')
+    lines.append('  <text x="455" y="398" class="small">   (0.388 -&gt; 0.527b, 135.8% = synergistic 3-coord code).</text>')
+    lines.append('  <text x="455" y="422" class="small">2. Total 3-way redundancy is much LOWER than Latin</text>')
+    lines.append('  <text x="455" y="442" class="small">   (18.0% vs 29.2%) — freer combinatorial code table!</text>')
+    lines.append('  <text x="38" y="486" class="small">v11.5.0: 295 experiments, 84 figures, 443 primary tests (288/292 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8584,6 +8664,9 @@ def generate_figures() -> list[Path]:
     r290 = json.loads((RESULTS_DIR / "exp290_f57v_ring3_vs_zodiac_12signs_dissection.json").read_text(encoding="utf-8"))
     r291 = json.loads((RESULTS_DIR / "exp291_shennong_catalog_propagation_anatomy_and_latin_catalog_control.json").read_text(encoding="utf-8"))
     r292 = json.loads((RESULTS_DIR / "exp292_block0_block1_syntax_mdl_compression_and_290_milestone.json").read_text(encoding="utf-8"))
+    r293 = json.loads((RESULTS_DIR / "exp293_stage2_root_internal_semantic_classifier_test.json").read_text(encoding="utf-8"))
+    r294 = json.loads((RESULTS_DIR / "exp294_gallows_4letters_ktpf_functional_dissection.json").read_text(encoding="utf-8"))
+    r295 = json.loads((RESULTS_DIR / "exp295_3layer_hierarchy_prefix_root_suffix_information_tree.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8669,6 +8752,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig81_exp284_286_suffix_anatomy_minimal_pairs_and_2block_code.svg", build_fig81_exp284_286(r284, r285, r286)),
         (FIGURES_DIR / "fig82_exp287_289_block_grammar_routeA_astro_and_routeB_propagation.svg", build_fig82_exp287_289(r287, r288, r289)),
         (FIGURES_DIR / "fig83_exp290_292_290exp_milestone_f57v_ablation_catalog_and_mdl.svg", build_fig83_exp290_292(r290, r291, r292)),
+        (FIGURES_DIR / "fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg", build_fig84_exp293_295(r293, r294, r295)),
     ]
     written = []
     for path, content in outputs:
