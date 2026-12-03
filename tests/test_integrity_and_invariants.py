@@ -340,6 +340,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig120_exp401_403_cappelli_expansion_anchors_and_bigram_dissociation.svg",
             "figures/fig121_exp404_406_cappelli_interior_bigrams_ligatures_and_abjad.svg",
             "figures/fig122_exp407_409_transposition_bijective_mcmc_and_5lang_fingerprint.svg",
+            "figures/fig123_exp410_412_410exp_milestone_polyalphabetic_homophonic_and_scorecard.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)

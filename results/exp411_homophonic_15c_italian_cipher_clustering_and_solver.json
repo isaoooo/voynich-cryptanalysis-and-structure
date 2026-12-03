@@ -1,0 +1,84 @@
+{
+  "experiment": "Exp411",
+  "entropy_signature_bits": {
+    "Raw_Macer_Latin": {
+      "H1_unigram": 4.0724,
+      "H2_cond_bigram": 3.2901
+    },
+    "PosCtrl_28Sym_Homophonic_Latin": {
+      "H1_unigram": 4.7107,
+      "H2_cond_bigram": 3.7935
+    },
+    "MS408_Voynich": {
+      "H1_unigram": 3.8528,
+      "H2_cond_bigram": 2.1504
+    }
+  },
+  "homophone_merge_plus_bijective_sa": {
+    "PosCtrl_28Sym_Homophonic_Latin": {
+      "blind_dict4_hit_pct": 100.0,
+      "blind_char_bigram_ll": -2.2981,
+      "unique_dict4_types_hit": 874,
+      "top5_hits": [
+        {
+          "src": "GBPC",
+          "decoded": "vino",
+          "count": 43
+        },
+        {
+          "src": "NAMFLE",
+          "decoded": "sumpta",
+          "count": 18
+        },
+        {
+          "src": "HBIAPL",
+          "decoded": "dicunt",
+          "count": 14
+        },
+        {
+          "src": "RACH",
+          "decoded": "quod",
+          "count": 14
+        },
+        {
+          "src": "DNND",
+          "decoded": "esse",
+          "count": 13
+        }
+      ]
+    },
+    "MS408_Voynich_22to18_Merged": {
+      "blind_dict4_hit_pct": 11.2,
+      "blind_char_bigram_ll": -2.5716,
+      "unique_dict4_types_hit": 31,
+      "top5_hits": [
+        {
+          "src": "MROPF",
+          "decoded": "quies",
+          "count": 472
+        },
+        {
+          "src": "MROF",
+          "decoded": "quis",
+          "count": 280
+        },
+        {
+          "src": "MRQE",
+          "decoded": "quam",
+          "count": 276
+        },
+        {
+          "src": "QKOOF",
+          "decoded": "aliis",
+          "count": 125
+        },
+        {
+          "src": "NQKAC",
+          "decoded": "calor",
+          "count": 119
+        }
+      ]
+    }
+  },
+  "verdict": "HOMOPHONIC_CIPHER_FALSIFIED"
+}

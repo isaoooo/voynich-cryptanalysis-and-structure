@@ -1,5 +1,5 @@
 {
-  "version": "15.3.0",
+  "version": "15.4.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -514,6 +514,11 @@
     "exp408_posctrl_bijective_hit_pct": 100.0,
     "exp408_ms408_bijective_latin_pct": 8.81,
     "exp409_cappelli15_top_mean_z": 2.69,
-    "exp409_raw13_pinyin_bigram_r": -0.1284
+    "exp409_raw13_pinyin_bigram_r": -0.1284,
+    "exp410_ms408_ioc_peak_ratio": 1.002,
+    "exp410_3pos_ms408_hit_pct": 7.82,
+    "exp411_homophonic_posctrl_hit_pct": 100.0,
+    "exp411_homophonic_ms408_hit_pct": 11.2,
+    "exp412_classical_ciphers_falsified": 7
   }
 }

@@ -11560,6 +11560,79 @@ def build_fig122_exp407_409(r407: dict, r408: dict, r409: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig123_exp410_412(r410: dict, r411: dict, r412: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 123 (410-Experiment Milestone): Polyalphabetic/Alberti IoC & 3-Pos SA (Exp410), 15c Homophonic Cipher Clustering (Exp411) & 7/7 Classical Cipher Elimination Scorecard (Exp412)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 123 (410-Exp Milestone) — Polyalphabetic (Exp410), Homophonic (Exp411) &amp; 7/7 Cipher Elimination (Exp412)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 has flat IoC (1.002x vs Vig/Alberti 1.54-1.67x) &amp; opposite entropy to homophonic (H2|1 2.15b vs 3.79b; solver cracks Homophonic28 at 100.0% vs MS408 11.2%)!</text>')
+
+    # Panel A (Top-Left): Exp410 Friedman IoC Periodic Scan & 3-Pos Bijective SA
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Polyalphabetic / Alberti Disk IoC &amp; 3-Pos SA (Exp410)</text>')
+    ia = r410["partA_friedman_ioc_periodic_scan_p1_to_20"]
+    a_rows = [
+        ("PosCtrl Alberti p=7", ia["PosCtrl_Alberti_Period7_Macer"]["peak_to_base_ratio"], f"{ia['PosCtrl_Alberti_Period7_Macer']['peak_to_base_ratio']:.3f}x spike at p*=7!", "#059669"),
+        ("PosCtrl Vigenere p=5", ia["PosCtrl_Vigenere_Period5_Macer"]["peak_to_base_ratio"], f"{ia['PosCtrl_Vigenere_Period5_Macer']['peak_to_base_ratio']:.3f}x spike at p*=15!", "#059669"),
+        ("Raw Macer Latin", ia["Raw_Macer_Latin"]["peak_to_base_ratio"], f"{ia['Raw_Macer_Latin']['peak_to_base_ratio']:.3f}x (flat baseline)", "#94a3b8"),
+        ("MS 408 Voynich", ia["MS408_Voynich"]["peak_to_base_ratio"], f"{ia['MS408_Voynich']['peak_to_base_ratio']:.3f}x (flat, IoC=0.0789)", "#dc2626"),
+    ]
+    ax0 = 186.0
+    for idx, (lbl, rat, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 26
+        bw = min(max((rat / 1.8) * 115.0, 8.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    pb10 = r410["partB_position_dependent_3alphabet_bijective_sa"]
+    lines.append(f'  <text x="40" y="232" class="val" style="font-size:7.2px;fill:#2563eb">• 3-Pos Bijective SA: PosCtrl 3-Key Macer={pb10["PosCtrl_3Key_Encrypted_Macer_Latin"]["blind_even_dict4_hit_pct"]:.1f}% vs MS408={pb10["MS408_Voynich_to_Latin"]["blind_even_dict4_hit_pct"]:.2f}%</text>')
+    lines.append('  <text x="40" y="252" class="axis" style="font-size:7.1px;fill:#1e293b">• Falsifies Vigenere, Alberti Disk &amp; position-dependent substitution</text>')
+
+    # Panel B (Bottom-Left): Exp411 15c Homophonic Cipher Entropy & Merge+SA Solver
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 15c Homophonic Cipher Entropy &amp; Solver (Exp411)</text>')
+    e11 = r411["entropy_signature_bits"]
+    s11 = r411["homophone_merge_plus_bijective_sa"]
+    b_rows = [
+        ("Homophonic28 H2|1", e11["PosCtrl_28Sym_Homophonic_Latin"]["H2_cond_bigram"], f"H1={e11['PosCtrl_28Sym_Homophonic_Latin']['H1_unigram']:.2f}b | H2|1={e11['PosCtrl_28Sym_Homophonic_Latin']['H2_cond_bigram']:.2f}b (HIGH)", "#d97706"),
+        ("Raw Macer Latin H2|1", e11["Raw_Macer_Latin"]["H2_cond_bigram"], f"H1={e11['Raw_Macer_Latin']['H1_unigram']:.2f}b | H2|1={e11['Raw_Macer_Latin']['H2_cond_bigram']:.2f}b", "#94a3b8"),
+        ("MS 408 Voynich H2|1", e11["MS408_Voynich"]["H2_cond_bigram"], f"H1={e11['MS408_Voynich']['H1_unigram']:.2f}b | H2|1={e11['MS408_Voynich']['H2_cond_bigram']:.2f}b (LOW!)", "#dc2626"),
+    ]
+    for idx, (lbl, h2, txt, col) in enumerate(b_rows):
+        yc = 328 + idx * 28
+        bw = min(max((h2 / 4.2) * 105.0, 8.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="426" class="val" style="font-size:7.2px;fill:#059669">• Context-Merge + SA cracks Homophonic28 at {s11["PosCtrl_28Sym_Homophonic_Latin"]["blind_dict4_hit_pct"]:.1f}% (874 words!)</text>')
+    lines.append(f'  <text x="40" y="448" class="val" style="font-size:7.2px;fill:#dc2626">• Exact same solver on MS 408 hits only {s11["MS408_Voynich_22to18_Merged"]["blind_dict4_hit_pct"]:.2f}% (31 types) -&gt; FALSIFIED!</text>')
+
+    # Panel C (Right): Exp412 410-Exp Milestone 8-Class Cipher Elimination Scorecard
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 410-Exp Scorecard: 7/7 Classical Ciphers Falsified (Exp412)</text>')
+    bx0 = 648.0
+    for idx, row in enumerate(r412["cipher_elimination_scorecard"]):
+        yc = 122 + idx * 38
+        ms_p = row["ms408_pct"]
+        pc_p = row["pos_ctrl_pct"]
+        is_win = row["verdict"].startswith("SURVIVES")
+        col = "#059669" if is_win else "#dc2626"
+        bw = min(max((ms_p / 100.0) * 105.0, 4.0), 105.0)
+        nm = row["mechanism"][3:27]
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        tag = "SURVIVES!" if is_win else "FALSIFIED"
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px;fill:{col}">MS={ms_p:.1f}% vs Ctrl={pc_p:.0f}% ({tag})</text>')
+    lines.append('  <text x="482" y="438" class="val" style="font-size:7.2px;fill:#059669">• Surviving Class: 15c European-Orthography Table-Bound 5-Dial Code</text>')
+    lines.append('  <text x="482" y="456" class="axis" style="font-size:7.0px;fill:#1e293b">  (d5D=1.145, 205/206 folios LOFO, 0 historical plaintext words claimed)</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.4.0 (410-Exp Milestone): 7/7 classical cipher &amp; shorthand families falsified with 47-100% positive controls; only Table-Bound 5-Dial Code survives.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def build_fig119_exp399_400(r399: dict, r400: dict) -> str:
     w, h = 920, 515
     lines = _svg_header(
@@ -11884,6 +11957,79 @@ def build_fig122_exp407_409(r407: dict, r408: dict, r409: dict) -> str:
     lines.append('  <text x="482" y="458" class="axis" style="font-size:7.1px;fill:#1e293b">  vs Non-European orthographic split is the rock-solid signal.</text>')
 
     lines.append('  <text x="28" y="498" class="note">v15.3.0 (Exp407-409): Bijective 1:1 SA cracks encrypted Macer 100% (18/18) vs MS408 8.8%; ALL 4 European alphabets beat Pinyin (-0.128); 0 plaintext words claimed.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig123_exp410_412(r410: dict, r411: dict, r412: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 123 (410-Experiment Milestone): Polyalphabetic/Alberti IoC & 3-Pos SA (Exp410), 15c Homophonic Cipher Clustering (Exp411) & 7/7 Classical Cipher Elimination Scorecard (Exp412)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 123 (410-Exp Milestone) — Polyalphabetic (Exp410), Homophonic (Exp411) &amp; 7/7 Cipher Elimination (Exp412)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 has flat IoC (1.002x vs Vig/Alberti 1.54-1.67x) &amp; opposite entropy to homophonic (H2|1 2.15b vs 3.79b; solver cracks Homophonic28 at 100.0% vs MS408 11.2%)!</text>')
+
+    # Panel A (Top-Left): Exp410 Friedman IoC Periodic Scan & 3-Pos Bijective SA
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Polyalphabetic / Alberti Disk IoC &amp; 3-Pos SA (Exp410)</text>')
+    ia = r410["partA_friedman_ioc_periodic_scan_p1_to_20"]
+    a_rows = [
+        ("PosCtrl Alberti p=7", ia["PosCtrl_Alberti_Period7_Macer"]["peak_to_base_ratio"], f"{ia['PosCtrl_Alberti_Period7_Macer']['peak_to_base_ratio']:.3f}x spike at p*=7!", "#059669"),
+        ("PosCtrl Vigenere p=5", ia["PosCtrl_Vigenere_Period5_Macer"]["peak_to_base_ratio"], f"{ia['PosCtrl_Vigenere_Period5_Macer']['peak_to_base_ratio']:.3f}x spike at p*=15!", "#059669"),
+        ("Raw Macer Latin", ia["Raw_Macer_Latin"]["peak_to_base_ratio"], f"{ia['Raw_Macer_Latin']['peak_to_base_ratio']:.3f}x (flat baseline)", "#94a3b8"),
+        ("MS 408 Voynich", ia["MS408_Voynich"]["peak_to_base_ratio"], f"{ia['MS408_Voynich']['peak_to_base_ratio']:.3f}x (flat, IoC=0.0789)", "#dc2626"),
+    ]
+    ax0 = 186.0
+    for idx, (lbl, rat, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 26
+        bw = min(max((rat / 1.8) * 115.0, 8.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    pb10 = r410["partB_position_dependent_3alphabet_bijective_sa"]
+    lines.append(f'  <text x="40" y="232" class="val" style="font-size:7.2px;fill:#2563eb">• 3-Pos Bijective SA: PosCtrl 3-Key Macer={pb10["PosCtrl_3Key_Encrypted_Macer_Latin"]["blind_even_dict4_hit_pct"]:.1f}% vs MS408={pb10["MS408_Voynich_to_Latin"]["blind_even_dict4_hit_pct"]:.2f}%</text>')
+    lines.append('  <text x="40" y="252" class="axis" style="font-size:7.1px;fill:#1e293b">• Falsifies Vigenere, Alberti Disk &amp; position-dependent substitution</text>')
+
+    # Panel B (Bottom-Left): Exp411 15c Homophonic Cipher Entropy & Merge+SA Solver
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 15c Homophonic Cipher Entropy &amp; Solver (Exp411)</text>')
+    e11 = r411["entropy_signature_bits"]
+    s11 = r411["homophone_merge_plus_bijective_sa"]
+    b_rows = [
+        ("Homophonic28 H2|1", e11["PosCtrl_28Sym_Homophonic_Latin"]["H2_cond_bigram"], f"H1={e11['PosCtrl_28Sym_Homophonic_Latin']['H1_unigram']:.2f}b | H2|1={e11['PosCtrl_28Sym_Homophonic_Latin']['H2_cond_bigram']:.2f}b (HIGH)", "#d97706"),
+        ("Raw Macer Latin H2|1", e11["Raw_Macer_Latin"]["H2_cond_bigram"], f"H1={e11['Raw_Macer_Latin']['H1_unigram']:.2f}b | H2|1={e11['Raw_Macer_Latin']['H2_cond_bigram']:.2f}b", "#94a3b8"),
+        ("MS 408 Voynich H2|1", e11["MS408_Voynich"]["H2_cond_bigram"], f"H1={e11['MS408_Voynich']['H1_unigram']:.2f}b | H2|1={e11['MS408_Voynich']['H2_cond_bigram']:.2f}b (LOW!)", "#dc2626"),
+    ]
+    for idx, (lbl, h2, txt, col) in enumerate(b_rows):
+        yc = 328 + idx * 28
+        bw = min(max((h2 / 4.2) * 105.0, 8.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="426" class="val" style="font-size:7.2px;fill:#059669">• Context-Merge + SA cracks Homophonic28 at {s11["PosCtrl_28Sym_Homophonic_Latin"]["blind_dict4_hit_pct"]:.1f}% (874 words!)</text>')
+    lines.append(f'  <text x="40" y="448" class="val" style="font-size:7.2px;fill:#dc2626">• Exact same solver on MS 408 hits only {s11["MS408_Voynich_22to18_Merged"]["blind_dict4_hit_pct"]:.2f}% (31 types) -&gt; FALSIFIED!</text>')
+
+    # Panel C (Right): Exp412 410-Exp Milestone 8-Class Cipher Elimination Scorecard
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 410-Exp Scorecard: 7/7 Classical Ciphers Falsified (Exp412)</text>')
+    bx0 = 648.0
+    for idx, row in enumerate(r412["cipher_elimination_scorecard"]):
+        yc = 122 + idx * 38
+        ms_p = row["ms408_pct"]
+        pc_p = row["pos_ctrl_pct"]
+        is_win = row["verdict"].startswith("SURVIVES")
+        col = "#059669" if is_win else "#dc2626"
+        bw = min(max((ms_p / 100.0) * 105.0, 4.0), 105.0)
+        nm = row["mechanism"][3:27]
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        tag = "SURVIVES!" if is_win else "FALSIFIED"
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px;fill:{col}">MS={ms_p:.1f}% vs Ctrl={pc_p:.0f}% ({tag})</text>')
+    lines.append('  <text x="482" y="438" class="val" style="font-size:7.2px;fill:#059669">• Surviving Class: 15c European-Orthography Table-Bound 5-Dial Code</text>')
+    lines.append('  <text x="482" y="456" class="axis" style="font-size:7.0px;fill:#1e293b">  (d5D=1.145, 205/206 folios LOFO, 0 historical plaintext words claimed)</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.4.0 (410-Exp Milestone): 7/7 classical cipher &amp; shorthand families falsified with 47-100% positive controls; only Table-Bound 5-Dial Code survives.</text>')
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
@@ -12286,6 +12432,9 @@ def generate_figures() -> list[Path]:
     r407 = json.loads((RESULTS_DIR / "exp407_transposition_reversal_anagram_cappelli_test.json").read_text(encoding="utf-8"))
     r408 = json.loads((RESULTS_DIR / "exp408_strictly_bijective_mcmc_cipher_solver_3languages.json").read_text(encoding="utf-8"))
     r409 = json.loads((RESULTS_DIR / "exp409_cappelli_interior_bigram_language_family_fingerprint.json").read_text(encoding="utf-8"))
+    r410 = json.loads((RESULTS_DIR / "exp410_410exp_milestone_polyalphabetic_alberti_ioc_and_pos_mcmc.json").read_text(encoding="utf-8"))
+    r411 = json.loads((RESULTS_DIR / "exp411_homophonic_15c_italian_cipher_clustering_and_solver.json").read_text(encoding="utf-8"))
+    r412 = json.loads((RESULTS_DIR / "exp412_5dial_taxonomic_hierarchy_vs_medieval_pharmacopoeia_tree.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -12410,6 +12559,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig120_exp401_403_cappelli_expansion_anchors_and_bigram_dissociation.svg", build_fig120_exp401_403(r401, r402, r403)),
         (FIGURES_DIR / "fig121_exp404_406_cappelli_interior_bigrams_ligatures_and_abjad.svg", build_fig121_exp404_406(r404, r405, r406)),
         (FIGURES_DIR / "fig122_exp407_409_transposition_bijective_mcmc_and_5lang_fingerprint.svg", build_fig122_exp407_409(r407, r408, r409)),
+        (FIGURES_DIR / "fig123_exp410_412_410exp_milestone_polyalphabetic_homophonic_and_scorecard.svg", build_fig123_exp410_412(r410, r411, r412)),
     ]
     written = []
     for path, content in outputs:

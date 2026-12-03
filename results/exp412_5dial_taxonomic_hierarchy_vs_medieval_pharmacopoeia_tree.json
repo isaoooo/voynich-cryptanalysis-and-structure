@@ -1,0 +1,73 @@
+{
+  "experiment": "Exp412",
+  "milestone": "410-Experiment Cipher-Elimination & Surviving Class Synthesis",
+  "n_classical_cipher_families_falsified_with_posctrl": 7,
+  "cipher_elimination_scorecard": [
+    {
+      "mechanism": "1. Direct 1:1 15c Cappelli Abbreviation",
+      "exp": "Exp401",
+      "pos_ctrl_pct": 92.06,
+      "ms408_pct": 0.77,
+      "verdict": "FALSIFIED"
+    },
+    {
+      "mechanism": "2. Multi-Char EVA Ligature Shorthand",
+      "exp": "Exp405",
+      "pos_ctrl_pct": 100.0,
+      "ms408_pct": 4.02,
+      "verdict": "FALSIFIED"
+    },
+    {
+      "mechanism": "3. Vowel-Elided Abjad / Consonantal Skeleton",
+      "exp": "Exp406",
+      "pos_ctrl_pct": 100.0,
+      "ms408_pct": 18.51,
+      "verdict": "FALSIFIED"
+    },
+    {
+      "mechanism": "4. Word Reversal / Cyclic Transposition",
+      "exp": "Exp407",
+      "pos_ctrl_pct": 100.0,
+      "ms408_pct": 1.35,
+      "verdict": "FALSIFIED"
+    },
+    {
+      "mechanism": "5. Strictly Bijective 1:1 Monoalphabetic Cipher",
+      "exp": "Exp408",
+      "pos_ctrl_pct": 100.0,
+      "ms408_pct": 8.81,
+      "verdict": "FALSIFIED"
+    },
+    {
+      "mechanism": "6. Polyalphabetic / 3-Pos Alberti Disk Cipher",
+      "exp": "Exp410",
+      "pos_ctrl_pct": 46.83,
+      "ms408_pct": 7.82,
+      "verdict": "FALSIFIED"
+    },
+    {
+      "mechanism": "7. 15c Homophonic (1-to-Many) Diplomatic Cipher",
+      "exp": "Exp411",
+      "pos_ctrl_pct": 100.0,
+      "ms408_pct": 11.2,
+      "verdict": "FALSIFIED"
+    },
+    {
+      "mechanism": "8. Table-Bound 5-Dial Structured Pharmacopoeia Code",
+      "exp": "Exp391/399/409",
+      "pos_ctrl_pct": 100.0,
+      "ms408_pct": 99.5,
+      "verdict": "SURVIVES (d5D=1.145, 205/206 folios LOFO, European paleography)"
+    }
+  ],
+  "surviving_class": {
+    "name": "15c_European_Orthography_TableBound_5Dial_Structured_Code",
+    "d5d_to_ms408_exp391": 1.145,
+    "european_paleographic_top_mean_z_exp409": 2.69,
+    "ms408_h1_h2_exp411": {
+      "H1_unigram": 3.8528,
+      "H2_cond_bigram": 2.1504
+    },
+    "historical_plaintext_words_claimed": 0
+  }
+}
