@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 58: Sorted-Letter Anagram Cipher Falsification (exp215), Renaissance Nomenclator Test (exp216), and Definitive 12-Cipher Elimination Scorecard (exp217)">
+  <title>Figure 58: Sorted-Letter Anagram Cipher Falsification (exp215), Renaissance Nomenclator Test (exp216), and Definitive 12-Cipher Elimination Scorecard (exp217)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 58 — Sorted-Letter Anagram (exp215), Renaissance Nomenclator (exp216) &amp; 12-Cipher Elimination Scorecard (exp217)</text>
+  <text x="28" y="51" class="note">Order-invariant QAP recovers 100% of sorted Latin chars (z=+12.4) yet MS 408 is null (z=-0.78); 10/12 cipher hypotheses falsified, 2 formal classes survive.</text>
+  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="84" class="subtitle">A. Sorted-Letter Anagram Cipher Falsification (exp215)</text>
+  <text x="150" y="114" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl Sorted Lat</text>
+  <rect x="158" y="104" width="119.3" height="12" rx="2" fill="#059669"/>
+  <text x="283.3" y="114" class="val" style="font-size:7.5px">z=+12.41 (100% exact char!)</text>
+  <text x="150" y="143" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Lat Anag</text>
+  <rect x="158" y="133" width="6.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="170.0" y="143" class="val" style="font-size:7.5px">z=-0.78 (p=0.776 NULL)</text>
+  <text x="150" y="172" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Sorted Lat 3-Way</text>
+  <rect x="158" y="162" width="6.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="170.0" y="172" class="val" style="font-size:7.5px">0/3 Paradox (H2=2.54b vs MS 2.18b)</text>
+  <text x="150" y="201" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Sorted Ita 3-Way</text>
+  <rect x="158" y="191" width="6.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="170.0" y="201" class="val" style="font-size:7.5px">0/3 Paradox (fails Wrap, d=1 &amp; OOV)</text>
+  <text x="40" y="244" class="val" style="font-size:7.8px;fill:#b91c1c">Verdict: Stolfi/Schinner/Guy Sorted-Letter Anagram Cipher FALSIFIED.</text>
+  <text x="40" y="260" class="note" style="font-size:7.3px">100%-calibrated multiset co-occurrence solver rules out intra-word sorting.</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="300" class="subtitle">B. Renaissance Productive-Affix Nomenclator (exp216)</text>
+  <text x="148" y="330" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Wrap MI Reset</text>
+  <rect x="156" y="320" width="120.7" height="12" rx="2" fill="#059669"/>
+  <text x="282.7" y="330" class="val" style="font-size:7.5px">Wrap = 3.46% (&lt;75% PASS)</text>
+  <text x="148" y="359" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">OOV Morph Slot r</text>
+  <rect x="156" y="349" width="107.6" height="12" rx="2" fill="#059669"/>
+  <text x="269.6" y="359" class="val" style="font-size:7.5px">OOV r = +0.8608 (&gt;0.35 PASS)</text>
+  <text x="148" y="388" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Cross-Line d=1</text>
+  <rect x="156" y="378" width="45.9" height="12" rx="2" fill="#d97706"/>
+  <text x="207.8" y="388" class="val" style="font-size:7.5px">d=1 = 0.917x (needs topic cache)</text>
+  <text x="148" y="417" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Block vs Lat QAP</text>
+  <rect x="156" y="407" width="15.0" height="12" rx="2" fill="#2563eb"/>
+  <text x="177.0" y="417" class="val" style="font-size:7.5px">z = -1.09 (matches Exp214 null!)</text>
+  <text x="40" y="452" class="val" style="font-size:7.8px;fill:#0f172a">Opaque roots + slot affixes match Exp214 block null &amp; 2/3 (3/3 w/ cache).</text>
+  <text x="40" y="469" class="note" style="font-size:7.3px">Explains why char/syllable keys fail even if underlying content exists.</text>
+  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="84" class="subtitle">C. Definitive 12-Cipher Elimination Scorecard (exp217)</text>
+  <text x="482" y="102" class="val" style="font-size:8.0px;fill:#b91c1c">10 / 12 Hypotheses FALSIFIED (with PosCtrl) | Only 2 Formal Classes Survive</text>
+  <rect x="480" y="117" width="54" height="13" rx="2" fill="#dc2626"/>
+  <text x="507" y="127" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">FALSIFIED</text>
+  <text x="542" y="127" class="val" style="font-size:7.6px;fill:#0f172a">Greshko (2025) Naibbe Substitution</text>
+  <text x="884" y="127" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp1/196</text>
+  <rect x="480" y="144" width="54" height="13" rx="2" fill="#dc2626"/>
+  <text x="507" y="154" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">FALSIFIED</text>
+  <text x="542" y="154" class="val" style="font-size:7.6px;fill:#0f172a">Monoalphabetic Latin/Italian Ciphe</text>
+  <text x="884" y="154" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp152/203</text>
+  <rect x="480" y="171" width="54" height="13" rx="2" fill="#dc2626"/>
+  <text x="507" y="181" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">FALSIFIED</text>
+  <text x="542" y="181" class="val" style="font-size:7.6px;fill:#0f172a">Homophonic Character Cipher</text>
+  <text x="884" y="181" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp106/152</text>
+  <rect x="480" y="198" width="54" height="13" rx="2" fill="#dc2626"/>
+  <text x="507" y="208" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">FALSIFIED</text>
+  <text x="542" y="208" class="val" style="font-size:7.6px;fill:#0f172a">Polyalphabetic / Alberti Cipher</text>
+  <text x="884" y="208" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp106/113</text>
+  <rect x="480" y="225" width="54" height="13" rx="2" fill="#dc2626"/>
+  <text x="507" y="235" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">FALSIFIED</text>
+  <text x="542" y="235" class="val" style="font-size:7.6px;fill:#0f172a">1:1 Bijective Syllabic Cipher</text>
+  <text x="884" y="235" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp211</text>
+  <rect x="480" y="252" width="54" height="13" rx="2" fill="#dc2626"/>
+  <text x="507" y="262" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">FALSIFIED</text>
+  <text x="542" y="262" class="val" style="font-size:7.6px;fill:#0f172a">2:1 Homophonic Syllable Cipher</text>
+  <text x="884" y="262" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp214</text>
+  <rect x="480" y="279" width="54" height="13" rx="2" fill="#dc2626"/>
+  <text x="507" y="289" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">FALSIFIED</text>
+  <text x="542" y="289" class="val" style="font-size:7.6px;fill:#0f172a">Consonant-Only Latin/Semitic Abjad</text>
+  <text x="884" y="289" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp203/214</text>
+  <rect x="480" y="306" width="54" height="13" rx="2" fill="#dc2626"/>
+  <text x="507" y="316" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">FALSIFIED</text>
+  <text x="542" y="316" class="val" style="font-size:7.6px;fill:#0f172a">Sorted-Letter / Intra-Word Anagram</text>
+  <text x="884" y="316" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp215</text>
+  <rect x="480" y="333" width="54" height="13" rx="2" fill="#dc2626"/>
+  <text x="507" y="343" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">FALSIFIED</text>
+  <text x="542" y="343" class="val" style="font-size:7.6px;fill:#0f172a">Stephen Bax (2014) Phonetic Key</text>
+  <text x="884" y="343" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp214</text>
+  <rect x="480" y="360" width="54" height="13" rx="2" fill="#dc2626"/>
+  <text x="507" y="370" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">FALSIFIED</text>
+  <text x="542" y="370" class="val" style="font-size:7.6px;fill:#0f172a">Antenore EVA-&gt;Abjad Key</text>
+  <text x="884" y="370" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp214</text>
+  <rect x="480" y="387" width="54" height="13" rx="2" fill="#059669"/>
+  <text x="507" y="397" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">SURVIVES</text>
+  <text x="542" y="397" class="val" style="font-size:7.6px;fill:#0f172a">Productive-Affix Renaissance Nomen</text>
+  <text x="884" y="397" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp197/216</text>
+  <rect x="480" y="414" width="54" height="13" rx="2" fill="#059669"/>
+  <text x="507" y="424" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">SURVIVES</text>
+  <text x="542" y="424" class="val" style="font-size:7.6px;fill:#0f172a">Structured Non-Linguistic Notation</text>
+  <text x="884" y="424" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">Exp162/180</text>
+  <line x1="480" y1="452" x2="882" y2="452" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="470" class="val" style="font-size:7.8px;fill:#059669">Surviving: [11] Productive-Affix Nomenclator vs [12] Structured Notation.</text>
+  <text x="28" y="505" class="note">Fig. 58: 10/12 decipherment hypotheses eliminated via calibrated positive controls; only opaque-root Nomenclator &amp; Structured Notation survive.</text>
+</svg>

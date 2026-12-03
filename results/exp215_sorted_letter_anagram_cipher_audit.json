@@ -1,0 +1,60 @@
+{
+  "experiment": "Exp215_Sorted_Letter_Anagram_Cipher_Audit",
+  "part1_structural_and_3way_paradox": {
+    "MS408_Real": {
+      "char_H2_bits": 2.18,
+      "ecc_5gram_pct": 0.0,
+      "wrap_mi_retention_pct": 47.6,
+      "cross_line_d1_ratio": 1.45,
+      "oov_morph_slot_r": 0.6205,
+      "paradox_gates_of_3": 3
+    },
+    "Sorted_Letter_Medieval_Latin": {
+      "char_H2_bits": 2.54,
+      "ecc_5gram_pct": 0.0,
+      "wrap_mi_retention_pct": 425.18,
+      "cross_line_d1_ratio": 1.014,
+      "oov_morph_slot_r": -0.0043,
+      "paradox_gates_of_3": 0
+    },
+    "Sorted_Letter_Old_Italian": {
+      "char_H2_bits": 2.679,
+      "ecc_5gram_pct": 0.0,
+      "wrap_mi_retention_pct": 262.82,
+      "cross_line_d1_ratio": 1.047,
+      "oov_morph_slot_r": -0.0291,
+      "paradox_gates_of_3": 0
+    }
+  },
+  "part2_order_invariant_anagram_char_qap": {
+    "Positive_Control_Sorted_Encrypted_Latin": {
+      "anagram_cooc_score": 0.9747,
+      "null_mean": 0.3392,
+      "rel_z": 12.406,
+      "perm_p": 0.002,
+      "exact_char_recovery_pct": 100.0
+    },
+    "MS408_vs_Medieval_Latin_Unordered": {
+      "anagram_cooc_score": 0.2509,
+      "null_mean": 0.297,
+      "rel_z": -0.779,
+      "perm_p": 0.77645
+    },
+    "MS408_vs_Old_Italian_Unordered": {
+      "anagram_cooc_score": 0.2378,
+      "null_mean": 0.2436,
+      "rel_z": -0.1,
+      "perm_p": 0.48902
+    }
+  },
+  "headline_metrics": {
+    "ms408_char_H2": 2.18,
+    "sorted_latin_char_H2": 2.54,
+    "sorted_latin_paradox_of_3": 0,
+    "sorted_italian_paradox_of_3": 0,
+    "posctrl_anagram_char_recovery_pct": 100.0,
+    "posctrl_anagram_z": 12.406,
+    "ms408_vs_latin_anagram_z": -0.779,
+    "ms408_vs_latin_anagram_p": 0.77645
+  }
+}

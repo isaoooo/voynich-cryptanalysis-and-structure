@@ -6313,6 +6313,88 @@ def build_fig57_exp212_214(r212: dict, r213: dict, r214: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig58_exp215_217(r215: dict, r216: dict, r217: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 58: Sorted-Letter Anagram Cipher Falsification (exp215), Renaissance Nomenclator Test (exp216), and Definitive 12-Cipher Elimination Scorecard (exp217)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 58 — Sorted-Letter Anagram (exp215), Renaissance Nomenclator (exp216) &amp; 12-Cipher Elimination Scorecard (exp217)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Order-invariant QAP recovers 100% of sorted Latin chars (z=+12.4) yet MS 408 is null (z=-0.78); 10/12 cipher hypotheses falsified, 2 formal classes survive.</text>'
+    )
+
+    # Panel A (Top-Left): Exp215 Sorted-Letter Anagram Cipher Audit
+    lines.append('  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="84" class="subtitle">A. Sorted-Letter Anagram Cipher Falsification (exp215)</text>')
+    h215 = r215["headline_metrics"]
+    a_rows = [
+        ("PosCtrl Sorted Lat", h215["posctrl_anagram_z"], f"z=+{h215['posctrl_anagram_z']:.2f} ({h215['posctrl_anagram_char_recovery_pct']:.0f}% exact char!)", "#059669"),
+        ("MS408 vs Lat Anag", 0.2, f"z={h215['ms408_vs_latin_anagram_z']:+.2f} (p={h215['ms408_vs_latin_anagram_p']:.3f} NULL)", "#dc2626"),
+        ("Sorted Lat 3-Way", 0.2, f"{h215['sorted_latin_paradox_of_3']}/3 Paradox (H2={h215['sorted_latin_char_H2']:.2f}b vs MS {h215['ms408_char_H2']:.2f}b)", "#dc2626"),
+        ("Sorted Ita 3-Way", 0.2, f"{h215['sorted_italian_paradox_of_3']}/3 Paradox (fails Wrap, d=1 &amp; OOV)", "#dc2626"),
+    ]
+    for i, (lbl, zv, txt, col) in enumerate(a_rows):
+        yc = 110 + i * 29
+        bw = min(max(max(zv, 0.2) / 13.0 * 125.0, 6.0), 125.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="158" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{158 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">{txt}</text>')
+    lines.append(
+        '  <text x="40" y="244" class="val" style="font-size:7.8px;fill:#b91c1c">Verdict: Stolfi/Schinner/Guy Sorted-Letter Anagram Cipher FALSIFIED.</text>'
+    )
+    lines.append(
+        '  <text x="40" y="260" class="note" style="font-size:7.3px">100%-calibrated multiset co-occurrence solver rules out intra-word sorting.</text>'
+    )
+
+    # Panel B (Bottom-Left): Exp216 Renaissance Productive-Affix Nomenclator
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. Renaissance Productive-Affix Nomenclator (exp216)</text>')
+    h216 = r216["headline_metrics"]
+    b_rows = [
+        ("Wrap MI Reset", 100.0 - h216["nomenclator_wrap_pct"], f"Wrap = {h216['nomenclator_wrap_pct']:.2f}% (&lt;75% PASS)", "#059669"),
+        ("OOV Morph Slot r", h216["nomenclator_oov_r"] * 100.0, f"OOV r = +{h216['nomenclator_oov_r']:.4f} (&gt;0.35 PASS)", "#059669"),
+        ("Cross-Line d=1", h216["nomenclator_d1_ratio"] * 40.0, f"d=1 = {h216['nomenclator_d1_ratio']:.3f}x (needs topic cache)", "#d97706"),
+        ("Block vs Lat QAP", 12.0, f"z = {h216['nomenclator_block_vs_latin_z']:+.2f} (matches Exp214 null!)", "#2563eb"),
+    ]
+    for i, (lbl, vv, txt, col) in enumerate(b_rows):
+        yc = 326 + i * 29
+        bw = min(max(vv * 1.25, 6.0), 125.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">{txt}</text>')
+    lines.append(
+        '  <text x="40" y="452" class="val" style="font-size:7.8px;fill:#0f172a">Opaque roots + slot affixes match Exp214 block null &amp; 2/3 (3/3 w/ cache).</text>'
+    )
+    lines.append(
+        '  <text x="40" y="469" class="note" style="font-size:7.3px">Explains why char/syllable keys fail even if underlying content exists.</text>'
+    )
+
+    # Panel C (Right): Exp217 Definitive 12-Cipher Elimination Scorecard
+    lines.append('  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="84" class="subtitle">C. Definitive 12-Cipher Elimination Scorecard (exp217)</text>')
+    lines.append('  <text x="482" y="102" class="val" style="font-size:8.0px;fill:#b91c1c">10 / 12 Hypotheses FALSIFIED (with PosCtrl) | Only 2 Formal Classes Survive</text>')
+    sc = r217["scorecard"]
+    for i, row in enumerate(sc):
+        yc = 126 + i * 27
+        is_surv = row["status"] == "SURVIVING_COMPATIBLE"
+        col = "#059669" if is_surv else "#dc2626"
+        tag = "SURVIVES" if is_surv else "FALSIFIED"
+        lines.append(f'  <rect x="480" y="{yc - 9}" width="54" height="13" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="507" y="{yc + 1}" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#ffffff">{tag}</text>')
+        lines.append(f'  <text x="542" y="{yc + 1}" class="val" style="font-size:7.6px;fill:#0f172a">{escape(row["hypothesis"][:34])}</text>')
+        lines.append(f'  <text x="884" y="{yc + 1}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#475569">{escape(row["exp"])}</text>')
+    lines.append('  <line x1="480" y1="452" x2="882" y2="452" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="470" class="val" style="font-size:7.8px;fill:#059669">Surviving: [11] Productive-Affix Nomenclator vs [12] Structured Notation.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 58: 10/12 decipherment hypotheses eliminated via calibrated positive controls; only opaque-root Nomenclator &amp; Structured Notation survive.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -6516,6 +6598,9 @@ def generate_figures() -> list[Path]:
     r212 = json.loads((RESULTS_DIR / "exp212_axis2_cross_section_blind_transfer.json").read_text(encoding="utf-8"))
     r213 = json.loads((RESULTS_DIR / "exp213_golden_hub_role_anatomy.json").read_text(encoding="utf-8"))
     r214 = json.loads((RESULTS_DIR / "exp214_external_keys_and_homophonic_multiscript_showdown.json").read_text(encoding="utf-8"))
+    r215 = json.loads((RESULTS_DIR / "exp215_sorted_letter_anagram_cipher_audit.json").read_text(encoding="utf-8"))
+    r216 = json.loads((RESULTS_DIR / "exp216_renaissance_nomenclator_cipher_test.json").read_text(encoding="utf-8"))
+    r217 = json.loads((RESULTS_DIR / "exp217_12cipher_elimination_scorecard.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -6575,6 +6660,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg", build_fig55_exp206_208(r206, r207, r208)),
         (FIGURES_DIR / "fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg", build_fig56_exp209_211(r209, r210, r211)),
         (FIGURES_DIR / "fig57_exp212_214_axis2_transfer_hub_roles_and_external_key_showdown.svg", build_fig57_exp212_214(r212, r213, r214)),
+        (FIGURES_DIR / "fig58_exp215_217_sorted_anagram_nomenclator_and_12cipher_scorecard.svg", build_fig58_exp215_217(r215, r216, r217)),
     ]
     written = []
     for path, content in outputs:

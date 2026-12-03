@@ -275,6 +275,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg",
             "figures/fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg",
             "figures/fig57_exp212_214_axis2_transfer_hub_roles_and_external_key_showdown.svg",
+            "figures/fig58_exp215_217_sorted_anagram_nomenclator_and_12cipher_scorecard.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -338,6 +339,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg",
             "figures/fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg",
             "figures/fig57_exp212_214_axis2_transfer_hub_roles_and_external_key_showdown.svg",
+            "figures/fig58_exp215_217_sorted_anagram_nomenclator_and_12cipher_scorecard.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1118,6 +1120,17 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r214 = json.loads((ROOT / "results/exp214_external_keys_and_homophonic_multiscript_showdown.json").read_text(encoding="utf-8"))
         self.assertGreater(r214["headline_metrics"]["posctrl_key_hit_pct"], 90.0)
         self.assertLess(r214["headline_metrics"]["bax_2014_latin_hit_pct"], 5.0)
+        r215 = json.loads((ROOT / "results/exp215_sorted_letter_anagram_cipher_audit.json").read_text(encoding="utf-8"))
+        self.assertEqual(r215["headline_metrics"]["posctrl_anagram_char_recovery_pct"], 100.0)
+        self.assertEqual(r215["headline_metrics"]["sorted_latin_paradox_of_3"], 0)
+        self.assertLess(r215["headline_metrics"]["ms408_vs_latin_anagram_z"], 1.5)
+        r216 = json.loads((ROOT / "results/exp216_renaissance_nomenclator_cipher_test.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(r216["headline_metrics"]["nomenclator_paradox_of_3"], 2)
+        self.assertLess(r216["headline_metrics"]["nomenclator_block_vs_latin_z"], 1.5)
+        r217 = json.loads((ROOT / "results/exp217_12cipher_elimination_scorecard.json").read_text(encoding="utf-8"))
+        self.assertEqual(r217["headline_metrics"]["n_hypotheses_audited"], 12)
+        self.assertEqual(r217["headline_metrics"]["n_falsified"], 10)
+        self.assertEqual(r217["headline_metrics"]["n_surviving_compatible"], 2)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

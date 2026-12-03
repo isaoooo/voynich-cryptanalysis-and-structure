@@ -1,0 +1,28 @@
+{
+  "experiment": "Exp216_Renaissance_ProductiveAffix_Nomenclator_Test",
+  "paradox_3way_audit": {
+    "wrap_mi_retention_pct": 3.46,
+    "ecc_5gram_pct": 0.0,
+    "cross_line_d1_ratio": 0.917,
+    "oov_morph_slot_r": 0.8608,
+    "pass_wrap_reset": true,
+    "pass_cross_line_d1": false,
+    "pass_oov_slot": true,
+    "paradox_gates_of_3": 2
+  },
+  "directed_block_vs_latin_syllable_qap": {
+    "directed_transition_score": 0.12,
+    "null_mean": 0.1533,
+    "rel_z": -1.086,
+    "perm_p": 0.88372
+  },
+  "headline_metrics": {
+    "nomenclator_paradox_of_3": 2,
+    "nomenclator_wrap_pct": 3.46,
+    "nomenclator_d1_ratio": 0.917,
+    "nomenclator_oov_r": 0.8608,
+    "nomenclator_ecc_pct": 0.0,
+    "nomenclator_block_vs_latin_z": -1.086,
+    "nomenclator_block_vs_latin_p": 0.88372
+  }
+}

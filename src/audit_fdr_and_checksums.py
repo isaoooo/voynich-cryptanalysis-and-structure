@@ -203,6 +203,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r211 = load("exp211_full_corpus_block_syllable_qap.json")
     r212 = load("exp212_axis2_cross_section_blind_transfer.json")
     r214 = load("exp214_external_keys_and_homophonic_multiscript_showdown.json")
+    r215 = load("exp215_sorted_letter_anagram_cipher_audit.json")
+    r216 = load("exp216_renaissance_nomenclator_cipher_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -523,6 +525,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp214_bax2014_key_vs_latin_null", "null_result", float(r214["headline_metrics"]["bax_2014_latin_p"])),
         ("exp214_antenore_abjad_vs_latin_null", "null_result", float(r214["headline_metrics"]["antenore_abjad_p"])),
         ("exp214_ms408_vs_latin_abjad_null", "null_result", float(r214["headline_metrics"]["ms408_vs_latin_abjad_p"])),
+        ("exp215_sorted_anagram_ms408_vs_latin_null", "null_result", float(r215["headline_metrics"]["ms408_vs_latin_anagram_p"])),
+        ("exp216_nomenclator_block_vs_latin_null", "null_result", float(r216["headline_metrics"]["nomenclator_block_vs_latin_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
