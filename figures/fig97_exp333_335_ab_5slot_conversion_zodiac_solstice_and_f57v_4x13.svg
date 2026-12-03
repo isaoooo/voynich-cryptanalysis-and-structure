@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 97: Currier A&lt;-&gt;B 5-Slot Conversion Table (Exp333), Exact 12-Month Zodiac Solstice Crossover &amp; Flat Decans (Exp334) &amp; f57v Ring-3 Period-13 Motif (Exp335)">
+  <title>Figure 97: Currier A&lt;-&gt;B 5-Slot Conversion Table (Exp333), Exact 12-Month Zodiac Solstice Crossover &amp; Flat Decans (Exp334) &amp; f57v Ring-3 Period-13 Motif (Exp335)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 97 — Currier A&lt;-&gt;B 5-Slot Conversion (Exp333), Zodiac 12-Month Solstice Flip (Exp334) &amp; f57v Ring-3 4x13 Motif (Exp335)</text>
+  <text x="28" y="53" class="note">Exp333: Same-root A-&gt;B keeps V/RF 100% &amp; G 93% while flipping Suffix ol/or-&gt;edy (60.9%); Exp334: Cancer f72r3 is exact zero-crossing (-2.6pp) &amp; within-month is flat; Exp335: f57v Ring-3 = 4x13 motif (92.3%, p=0.0005).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Same-Root Currier-A -&gt; B 5-Slot Preservation (Exp333C, n=87 roots)</text>
+  <text x="118.0" y="120" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">V (Vowel)</text>
+  <rect x="126.0" y="111" width="145.0" height="10" rx="2" fill="#059669"/>
+  <text x="276.0" y="120" class="val" style="font-size:7.0px">100.0% preserved (0 shifts!)</text>
+  <text x="118.0" y="145" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">RF (RootFinal)</text>
+  <rect x="126.0" y="136" width="145.0" height="10" rx="2" fill="#059669"/>
+  <text x="276.0" y="145" class="val" style="font-size:7.0px">100.0% preserved (0 shifts!)</text>
+  <text x="118.0" y="170" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">G (Gallows)</text>
+  <rect x="126.0" y="161" width="135.0" height="10" rx="2" fill="#10b981"/>
+  <text x="266.0" y="170" class="val" style="font-size:7.0px">93.1% preserved (p-&gt;NONE: 4)</text>
+  <text x="118.0" y="195" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">P (Prefix)</text>
+  <rect x="126.0" y="186" width="111.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="242.6" y="195" class="val" style="font-size:7.0px">77.0% (NONE-&gt;ch: 6, ch-&gt;o: 3)</text>
+  <text x="118.0" y="220" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">S (Suffix)</text>
+  <rect x="126.0" y="211" width="88.3" height="10" rx="2" fill="#dc2626"/>
+  <text x="219.3" y="220" class="val" style="font-size:7.0px">60.9% (ol-&gt;edy: 8, or-&gt;edy: 3!)</text>
+  <text x="40" y="254" class="axis" style="font-size:7.0px;fill:#475569">H_A vs H_B: 16/22 slots shift (G:k +13pp, S:edy +12.6pp) | Herbal-B visual scan: 0/22 FDR (null).</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Zodiac 12-Month (V:a - V:e) Trajectory: Solstice Crossover (Exp334)</text>
+  <line x1="670.0" y1="104" x2="670.0" y2="246" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="546" y="112" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M03 f70v2</text>
+  <rect x="670.0" y="105" width="48.5" height="8" rx="1.5" fill="#d97706"/>
+  <text x="722.5" y="112" class="val" style="font-size:6.5px;fill:#334155">+29.4pp (edy 0%)</text>
+  <text x="546" y="124" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M04 f70v1</text>
+  <rect x="670.0" y="117" width="39.6" height="8" rx="1.5" fill="#d97706"/>
+  <text x="713.6" y="124" class="val" style="font-size:6.5px;fill:#334155">+24.0pp (edy 0%)</text>
+  <text x="546" y="136" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M04 f71r</text>
+  <rect x="641.0" y="129" width="29.0" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="674.0" y="136" class="val" style="font-size:6.5px;fill:#334155">-17.6pp (edy 0%)</text>
+  <text x="546" y="148" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M05 f71v</text>
+  <rect x="670.0" y="141" width="67.5" height="8" rx="1.5" fill="#d97706"/>
+  <text x="741.5" y="148" class="val" style="font-size:6.5px;fill:#334155">+40.9pp (edy 0%)</text>
+  <text x="546" y="160" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M05 f72r1</text>
+  <rect x="670.0" y="153" width="64.5" height="8" rx="1.5" fill="#d97706"/>
+  <text x="738.5" y="160" class="val" style="font-size:6.5px;fill:#334155">+39.1pp (edy 0%)</text>
+  <text x="546" y="172" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M06 f72r2</text>
+  <rect x="670.0" y="165" width="53.3" height="8" rx="1.5" fill="#d97706"/>
+  <text x="727.3" y="172" class="val" style="font-size:6.5px;fill:#334155">+32.3pp (edy 0%)</text>
+  <text x="546" y="184" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M07 f72r3</text>
+  <rect x="665.7" y="177" width="4.3" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="674.0" y="184" class="val" style="font-size:6.5px;fill:#334155">-2.6pp (edy 0%)</text>
+  <text x="546" y="196" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M08 f72v3</text>
+  <rect x="621.5" y="189" width="48.5" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="674.0" y="196" class="val" style="font-size:6.5px;fill:#334155">-29.4pp (edy 3%)</text>
+  <text x="546" y="208" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M09 f72v2</text>
+  <rect x="568.9" y="201" width="101.1" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="674.0" y="208" class="val" style="font-size:6.5px;fill:#334155">-61.3pp (edy 6%)</text>
+  <text x="546" y="220" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M10 f72v1</text>
+  <rect x="587.5" y="213" width="82.5" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="674.0" y="220" class="val" style="font-size:6.5px;fill:#334155">-50.0pp (edy 7%)</text>
+  <text x="546" y="232" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M11 f73r</text>
+  <rect x="609.4" y="225" width="60.6" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="674.0" y="232" class="val" style="font-size:6.5px;fill:#334155">-36.7pp (edy 13%)</text>
+  <text x="546" y="244" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">M12 f73v</text>
+  <rect x="576.4" y="237" width="93.6" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="674.0" y="244" class="val" style="font-size:6.5px;fill:#334155">-56.7pp (edy 7%)</text>
+  <text x="482" y="261" class="axis" style="font-size:6.9px;fill:#475569">Cancer f72r3 (-2.6pp) = exact Recto/Verso &amp; Solstice flip! Within-month H1 vs H2 = FLAT (p=0.90).</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. f57v Ring-3 Exact 4-Fold Period-13 Key Motif (Exp335A, n=52)</text>
+  <text x="104.0" y="332" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Lag 13</text>
+  <rect x="112.0" y="323" width="180.0" height="9" rx="2" fill="#059669"/>
+  <text x="298.0" y="332" class="val" style="font-size:7.0px">92.3% circular match</text>
+  <text x="104.0" y="353" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Lag 26</text>
+  <rect x="112.0" y="344" width="172.5" height="9" rx="2" fill="#059669"/>
+  <text x="290.5" y="353" class="val" style="font-size:7.0px">88.5% circular match</text>
+  <text x="104.0" y="374" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Lag 6</text>
+  <rect x="112.0" y="365" width="15.0" height="9" rx="2" fill="#94a3b8"/>
+  <text x="133.0" y="374" class="val" style="font-size:7.0px">7.7% circular match</text>
+  <text x="104.0" y="395" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Lag 7</text>
+  <rect x="112.0" y="386" width="15.0" height="9" rx="2" fill="#94a3b8"/>
+  <text x="133.0" y="395" class="val" style="font-size:7.0px">7.7% circular match</text>
+  <text x="104.0" y="416" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Lag 19</text>
+  <rect x="112.0" y="407" width="15.0" height="9" rx="2" fill="#94a3b8"/>
+  <text x="133.0" y="416" class="val" style="font-size:7.0px">7.7% circular match</text>
+  <text x="40" y="446" class="val" style="font-size:7.4px;fill:#059669">Consensus 13-Glyph Motif (4x13=52, p=0.0005): o l d r v x k m f t r y c</text>
+  <text x="40" y="463" class="axis" style="font-size:7.0px;fill:#475569">Exact 4-quadrant Lullian-style cyclic index ring (lag 13 = 92.3%, lag 26 = 88.5%).</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. Ring-3 Motif vs. MS 408 Freq &amp; Bigram Order (Exp335B/C)</text>
+  <text x="586.0" y="332" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Freq vs Zodiac Lz</text>
+  <rect x="594.0" y="323" width="76.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="675.6" y="332" class="val" style="font-size:6.9px">r=+0.365 (p=0.200 NS, highest)</text>
+  <text x="586.0" y="354" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Freq vs Astro Ls</text>
+  <rect x="594.0" y="345" width="41.7" height="9" rx="2" fill="#64748b"/>
+  <text x="640.7" y="354" class="val" style="font-size:6.9px">r=+0.199 (p=0.496 NS)</text>
+  <text x="586.0" y="376" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Freq vs Herbal-A</text>
+  <rect x="594.0" y="367" width="18.9" height="9" rx="2" fill="#dc2626"/>
+  <text x="617.9" y="376" class="val" style="font-size:6.9px">r=-0.090 (p=0.760 NULL)</text>
+  <text x="586.0" y="398" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Bigram vs Prose</text>
+  <rect x="594.0" y="389" width="16.8" height="9" rx="2" fill="#dc2626"/>
+  <text x="615.8" y="398" class="val" style="font-size:6.9px">z=+0.24 (p=0.392 NULL)</text>
+  <text x="586.0" y="420" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Bigram vs Zodiac</text>
+  <rect x="594.0" y="411" width="10.5" height="9" rx="2" fill="#dc2626"/>
+  <text x="609.5" y="420" class="val" style="font-size:6.9px">z=+0.03 (p=0.457 NULL)</text>
+  <text x="482" y="454" class="val" style="font-size:7.1px;fill:#b91c1c">Verdict: Ring-3 is a 4x13 cyclic index/key alphabet, NOT a word bigram chain.</text>
+  <text x="28" y="498" class="note">v12.11.0: 335 experiments, 97 figures, 514 primary tests (339/343 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>
+</svg>

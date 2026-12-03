@@ -1,0 +1,83 @@
+{
+  "experiment": "Exp335_f57v_Ring3_17Char_Periodicity_Vs_Zodiac_Lz_Direct_Mapping",
+  "ring3_n_tokens": 52,
+  "ring3_exact_sequence": "o l d r v x k m f t r y i o l d r v x k m f t r y c o l d r v x k m p t r y c o l d r v x k m p t r y c",
+  "best_circular_period_lag": 13,
+  "best_period_match_rate": 0.9231,
+  "best_period_perm_p": 0.0004997501249375312,
+  "consensus_repeating_motif": "o l d r v x k m f t r y c",
+  "top_5_lags": [
+    [
+      "13",
+      0.9231
+    ],
+    [
+      "26",
+      0.8846
+    ],
+    [
+      "6",
+      0.0769
+    ],
+    [
+      "7",
+      0.0769
+    ],
+    [
+      "19",
+      0.0769
+    ]
+  ],
+  "ring3_14char_freq_alignment_by_section": {
+    "Zodiac_Lz_All": {
+      "spearman_r_14chars": 0.3647,
+      "p": 0.19987152513138348
+    },
+    "Zodiac_Lz_Warm": {
+      "spearman_r_14chars": 0.3338,
+      "p": 0.24340529572532982
+    },
+    "Zodiac_Lz_Cold": {
+      "spearman_r_14chars": 0.2054,
+      "p": 0.48106085837145307
+    },
+    "Astro_Ls": {
+      "spearman_r_14chars": 0.1986,
+      "p": 0.4960659848956298
+    },
+    "H_A": {
+      "spearman_r_14chars": -0.0898,
+      "p": 0.7601912054389024
+    },
+    "H_B": {
+      "spearman_r_14chars": 0.0949,
+      "p": 0.7468853705023557
+    },
+    "B": {
+      "spearman_r_14chars": 0.1361,
+      "p": 0.6426848156989305
+    },
+    "P": {
+      "spearman_r_14chars": 0.0437,
+      "p": 0.8821953389318247
+    },
+    "S": {
+      "spearman_r_14chars": -0.0539,
+      "p": 0.8548772785155752
+    }
+  },
+  "ring3_adjacent_bigram_order_test": {
+    "vs_MS408_All_Prose": {
+      "obs_rate": 0.003896,
+      "null_mean": 0.003642,
+      "z_score": 0.24,
+      "perm_p": 0.392303848075962
+    },
+    "vs_Zodiac_Lz_Labels": {
+      "obs_rate": 0.004192,
+      "null_mean": 0.004152,
+      "z_score": 0.03,
+      "perm_p": 0.4567716141929036
+    }
+  }
+}

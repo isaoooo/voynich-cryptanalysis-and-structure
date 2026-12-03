@@ -348,6 +348,9 @@ from exp329_calibrated_lullian_wheel_5d_victory_and_f57v_ring_map import run_exp
 from exp330_zodiac_warm_cold_vowel_axis_cross_section_and_humoral_test import run_exp330
 from exp331_herbal_t_root_markers_blind_pharma_lf_cross_validation import run_exp331
 from exp332_f57v_4ring_volvelle_combinatorial_generation_test import run_exp332
+from exp333_currier_a_vs_b_5slot_conversion_table_and_herbal_b_visual_audit import run_exp333
+from exp334_zodiac_12month_trajectory_and_within_month_decan_vowel_audit import run_exp334
+from exp335_f57v_ring3_17char_periodicity_vs_zodiac_lz_direct_mapping import run_exp335
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -357,7 +360,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.10.0 — 332 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.11.0 — 335 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -707,6 +710,9 @@ def main():
     r330 = run_exp330()
     r331 = run_exp331()
     r332 = run_exp332()
+    r333 = run_exp333()
+    r334 = run_exp334()
+    r335 = run_exp335()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -723,7 +729,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "12.10.0",
+        "version": "12.11.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1134,6 +1140,9 @@ def main():
             "exp330_balneo_va_pct": r330["section_profiles"]["B"]["V_a_pct"],
             "exp331_pharma_f88r_rc_diff": r331["testA_zandbergen_f88r_roots_vs_f89_complete_plants"]["score_diff_root_minus_leaf"],
             "exp332_f57v_4ring_prose_cov_pct": r332["full_4ring_union_inventory"]["all_prose_word_coverage_pct"],
+            "exp333_ab_suffix_pres_pct": r333["partC_same_root_AB_5slot_preservation"]["S"]["same_dominant_value_pct"],
+            "exp334_cancer_f72r3_diff_pp": r334["monthly_trajectory"][6]["a_minus_e_pp"],
+            "exp335_ring3_lag13_match": r335["best_period_match_rate"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

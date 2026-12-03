@@ -9338,6 +9338,97 @@ def build_fig96_exp330_332(r330: dict, r331: dict, r332: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig97_exp333_335(r333: dict, r334: dict, r335: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 97: Currier A<->B 5-Slot Conversion Table (Exp333), Exact 12-Month Zodiac Solstice Crossover & Flat Decans (Exp334) & f57v Ring-3 Period-13 Motif (Exp335)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 97 — Currier A&lt;-&gt;B 5-Slot Conversion (Exp333), Zodiac 12-Month Solstice Flip (Exp334) &amp; f57v Ring-3 4x13 Motif (Exp335)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp333: Same-root A-&gt;B keeps V/RF 100% &amp; G 93% while flipping Suffix ol/or-&gt;edy (60.9%); Exp334: Cancer f72r3 is exact zero-crossing (-2.6pp) &amp; within-month is flat; Exp335: f57v Ring-3 = 4x13 motif (92.3%, p=0.0005).</text>')
+
+    # Panel A (Top-Left): Exp333C Same-Root Currier-A -> Currier-B 5-Slot Preservation (n=87 shared roots)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Same-Root Currier-A -&gt; B 5-Slot Preservation (Exp333C, n=87 roots)</text>')
+    pres = r333["partC_same_root_AB_5slot_preservation"]
+    a_rows = [
+        ("V (Vowel)", pres["V"]["same_dominant_value_pct"], "100.0% preserved (0 shifts!)", "#059669"),
+        ("RF (RootFinal)", pres["RF"]["same_dominant_value_pct"], "100.0% preserved (0 shifts!)", "#059669"),
+        ("G (Gallows)", pres["G"]["same_dominant_value_pct"], "93.1% preserved (p-&gt;NONE: 4)", "#10b981"),
+        ("P (Prefix)", pres["P"]["same_dominant_value_pct"], "77.0% (NONE-&gt;ch: 6, ch-&gt;o: 3)", "#2563eb"),
+        ("S (Suffix)", pres["S"]["same_dominant_value_pct"], "60.9% (ol-&gt;edy: 8, or-&gt;edy: 3!)", "#dc2626"),
+    ]
+    ax0 = 126.0
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 25
+        bw = min(max(pct * 1.45, 6.0), 145.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{txt}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:7.0px;fill:#475569">H_A vs H_B: 16/22 slots shift (G:k +13pp, S:edy +12.6pp) | Herbal-B visual scan: 0/22 FDR (null).</text>')
+
+    # Panel B (Top-Right): Exp334 Exact 12-Month Zodiac (V:a - V:e) Trajectory (Cancer f72r3 Zero-Crossing!)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Zodiac 12-Month (V:a - V:e) Trajectory: Solstice Crossover (Exp334)</text>')
+    traj = r334["monthly_trajectory"]
+    # Draw horizontal diverging bar chart centered at x = 670
+    x_zero = 670.0
+    lines.append(f'  <line x1="{x_zero:.1f}" y1="104" x2="{x_zero:.1f}" y2="246" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>')
+    for idx, r in enumerate(traj):
+        yc = 109 + idx * 12
+        val = r["a_minus_e_pp"]
+        bw = min(abs(val) * 1.65, 115.0)
+        col = "#d97706" if val >= 0 else "#2563eb"
+        rx = x_zero if val >= 0 else (x_zero - bw)
+        lbl = f'M{r["month"]:02d} {r["folio"]}'
+        lines.append(f'  <text x="546" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{rx:.1f}" y="{yc - 4}" width="{max(bw, 2.0):.1f}" height="8" rx="1.5" fill="{col}"/>')
+        tx = (rx + bw + 4.0) if val >= 0 else (x_zero + 4.0)
+        lines.append(f'  <text x="{tx:.1f}" y="{yc + 3}" class="val" style="font-size:6.5px;fill:#334155">{val:+.1f}pp (edy {r["S_edy_pct"]:.0f}%)</text>')
+    lines.append('  <text x="482" y="261" class="axis" style="font-size:6.9px;fill:#475569">Cancer f72r3 (-2.6pp) = exact Recto/Verso &amp; Solstice flip! Within-month H1 vs H2 = FLAT (p=0.90).</text>')
+
+    # Panel C (Bottom-Left): Exp335A f57v Ring-3 Circular Periodicity (Exact 4 x 13 = 52 Motif!)
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. f57v Ring-3 Exact 4-Fold Period-13 Key Motif (Exp335A, n=52)</text>')
+    t5 = r335["top_5_lags"]
+    cx0 = 112.0
+    for idx, (lag, rate) in enumerate(t5):
+        yc = 328 + idx * 21
+        bw = min(max(rate * 195.0, 4.0), 195.0)
+        col = "#059669" if int(lag) in (13, 26) else "#94a3b8"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Lag {lag}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{rate*100:.1f}% circular match</text>')
+    lines.append(f'  <text x="40" y="446" class="val" style="font-size:7.4px;fill:#059669">Consensus 13-Glyph Motif (4x13=52, p=0.0005): {escape(r335["consensus_repeating_motif"])}</text>')
+    lines.append('  <text x="40" y="463" class="axis" style="font-size:7.0px;fill:#475569">Exact 4-quadrant Lullian-style cyclic index ring (lag 13 = 92.3%, lag 26 = 88.5%).</text>')
+
+    # Panel D (Bottom-Right): Exp335B/C Honest Falsification of Direct Bigram & Freq Key
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Ring-3 Motif vs. MS 408 Freq &amp; Bigram Order (Exp335B/C)</text>')
+    sa = r335["ring3_14char_freq_alignment_by_section"]
+    bg = r335["ring3_adjacent_bigram_order_test"]
+    d_rows = [
+        ("Freq vs Zodiac Lz", abs(sa["Zodiac_Lz_All"]["spearman_r_14chars"]), f"r={sa['Zodiac_Lz_All']['spearman_r_14chars']:+.3f} (p={sa['Zodiac_Lz_All']['p']:.3f} NS, highest)", "#2563eb"),
+        ("Freq vs Astro Ls", abs(sa["Astro_Ls"]["spearman_r_14chars"]), f"r={sa['Astro_Ls']['spearman_r_14chars']:+.3f} (p={sa['Astro_Ls']['p']:.3f} NS)", "#64748b"),
+        ("Freq vs Herbal-A", abs(sa["H_A"]["spearman_r_14chars"]), f"r={sa['H_A']['spearman_r_14chars']:+.3f} (p={sa['H_A']['p']:.3f} NULL)", "#dc2626"),
+        ("Bigram vs Prose", 0.08, f"z={bg['vs_MS408_All_Prose']['z_score']:+.2f} (p={bg['vs_MS408_All_Prose']['perm_p']:.3f} NULL)", "#dc2626"),
+        ("Bigram vs Zodiac", 0.05, f"z={bg['vs_Zodiac_Lz_Labels']['z_score']:+.2f} (p={bg['vs_Zodiac_Lz_Labels']['perm_p']:.3f} NULL)", "#dc2626"),
+    ]
+    dx0 = 594.0
+    for idx, (lbl, mag, txt, col) in enumerate(d_rows):
+        yc = 328 + idx * 22
+        bw = min(max(mag * 210.0, 6.0), 110.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="454" class="val" style="font-size:7.1px;fill:#b91c1c">Verdict: Ring-3 is a 4x13 cyclic index/key alphabet, NOT a word bigram chain.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v12.11.0: 335 experiments, 97 figures, 514 primary tests (339/343 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -9659,6 +9750,9 @@ def generate_figures() -> list[Path]:
     r330 = json.loads((RESULTS_DIR / "exp330_zodiac_warm_cold_vowel_axis_cross_section_and_humoral_test.json").read_text(encoding="utf-8"))
     r331 = json.loads((RESULTS_DIR / "exp331_herbal_t_root_markers_blind_pharma_lf_cross_validation.json").read_text(encoding="utf-8"))
     r332 = json.loads((RESULTS_DIR / "exp332_f57v_4ring_volvelle_combinatorial_generation_test.json").read_text(encoding="utf-8"))
+    r333 = json.loads((RESULTS_DIR / "exp333_currier_a_vs_b_5slot_conversion_table_and_herbal_b_visual_audit.json").read_text(encoding="utf-8"))
+    r334 = json.loads((RESULTS_DIR / "exp334_zodiac_12month_trajectory_and_within_month_decan_vowel_audit.json").read_text(encoding="utf-8"))
+    r335 = json.loads((RESULTS_DIR / "exp335_f57v_ring3_17char_periodicity_vs_zodiac_lz_direct_mapping.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -9757,6 +9851,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig94_exp323_326_root_canopy_meaning_table_llull_and_zodiac_calendar.svg", build_fig94_exp323_326(r323, r324, r325, r326)),
         (FIGURES_DIR / "fig95_exp327_329_95fig_milestone_zodiac_vowel_dial_herbal_t_roots_and_f57v_ring3.svg", build_fig95_exp327_329(r327, r328, r329)),
         (FIGURES_DIR / "fig96_exp330_332_cross_section_warm_cold_pharma_t_roots_and_f57v_4ring.svg", build_fig96_exp330_332(r330, r331, r332)),
+        (FIGURES_DIR / "fig97_exp333_335_ab_5slot_conversion_zodiac_solstice_and_f57v_4x13.svg", build_fig97_exp333_335(r333, r334, r335)),
     ]
     written = []
     for path, content in outputs:

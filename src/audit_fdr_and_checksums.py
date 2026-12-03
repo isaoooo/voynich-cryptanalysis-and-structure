@@ -295,6 +295,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r330 = load("exp330_zodiac_warm_cold_vowel_axis_cross_section_and_humoral_test.json")
     r331 = load("exp331_herbal_t_root_markers_blind_pharma_lf_cross_validation.json")
     r332 = load("exp332_f57v_4ring_volvelle_combinatorial_generation_test.json")
+    r333 = load("exp333_currier_a_vs_b_5slot_conversion_table_and_herbal_b_visual_audit.json")
+    r334 = load("exp334_zodiac_12month_trajectory_and_within_month_decan_vowel_audit.json")
+    r335 = load("exp335_f57v_ring3_17char_periodicity_vs_zodiac_lz_direct_mapping.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -805,6 +808,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp331_pharma_15tiers_root_score_null_check", "null_result", float(r331["testB_objective_15_pharma_scan_tiers"]["mw_p_one_sided_root_gt_leaf"])),
         ("exp331_herbalB_root_score_null_check", "null_result", float(r331["testC_unseen_currierB_herbalB_folios"]["rc_score_vs_vert_centroid"]["p"])),
         ("exp332_f57v_ring3_prose_skeleton_null_check", "null_result", float(r332["ring3_consonantal_skeleton_coverage"]["MS408_All_Prose"]["perm_p"])),
+        ("exp333_herbal_ab_gk_shift_fisher", "positive_claim", float(r333["partA_top10_herbal_AB_5slot_shifts"][0]["fisher_p"])),
+        ("exp333_herbal_ab_sedy_shift_fisher", "positive_claim", float(r333["partA_top10_herbal_AB_5slot_shifts"][1]["fisher_p"])),
+        ("exp333_herbalB_visual_min_q_null_check", "null_result", float(r333["partB_herbalB_visual_top5"][0]["q_root_bh"])),
+        ("exp334_zodiac_within_month_half1_vs_half2_null_check", "null_result", float(r334["within_month_half1_vs_half2"]["Va_fisher_p"])),
+        ("exp335_f57v_ring3_lag13_periodicity_perm", "positive_claim", float(r335["best_period_perm_p"])),
+        ("exp335_f57v_ring3_bigram_order_null_check", "null_result", float(r335["ring3_adjacent_bigram_order_test"]["vs_MS408_All_Prose"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

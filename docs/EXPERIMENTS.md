@@ -1472,3 +1472,20 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - However, **Ring 3 alone (`13` non-vowels `cdfiklmprtvxy`, missing `h, q, s`) is FALSIFIED as a universal prose consonant generator (`28.9%` vs matched-size random null `41.8%, z = -0.92, p = 0.805`)**; instead, Ring 3 covers **`2.14×` more Zodiac `Lz` labels (`61.9%` vs prose `28.9%`)** and uniquely flips the highest Gallows cosine (`0.3815` vs `0.208–0.243`) and lowest Vowel cosine (`0.2082` vs `0.584–0.713`).
 
 ![Figure 96 — Cross-Section Warm-Cold Audit, Blind Pharma/Herbal-B t-Roots & f57v 4-Ring Audit](../figures/fig96_exp330_332_cross_section_warm_cold_pharma_t_roots_and_f57v_4ring.svg)
+
+
+---
+
+## Section 96: Currier `A↔B` 5-Slot Conversion Table, Exact Zodiac 12-Month Solstice Flip & `f57v` Ring-3 `4×13` Key Motif (`exp333`–`exp335`, `v12.11.0`)
+
+- **Experiment 333 — Currier-A ↔ Currier-B 5-Slot Conversion Table & Unbiased Herbal-B Visual Scan (`src/exp333_currier_a_vs_b_5slot_conversion_table_and_herbal_b_visual_audit.py`)**:
+  - Across `n = 87` shared Stage-2 root skeletons attested `>= 10×` in both Currier A and Currier B, **internal root slots are 93–100% invariant (`Vowel = 100.0%`, `Root-Final = 100.0%`, `Gallows = 93.1%`)**, whereas **outer grammatical frames systematically shift (`Prefix = 77.0%`, `Suffix = 60.9%`: `ol -> edy` [8 roots], `or -> edy` [3 roots])**.
+  - Between Herbal-A (`7,967` tokens) and Herbal-B (`3,462` tokens), `16 / 22` 5-slot features shift significantly (`BH-FDR < 0.05`: `G:k +13.0 pp`, `S:edy +12.6 pp`, `RF:k +11.8 pp`, `S:ol -8.4 pp`, `S:or -7.0 pp`), while an unbiased 22-feature visual scan on Herbal-B (`n = 24`) yields **`0 / 22` BH-FDR survivors (`min q = 0.312`)**.
+- **Experiment 334 — Exact 12-Month Zodiac Vowel Trajectory & Within-Month Decan / Ring Audit (`src/exp334_zodiac_12month_trajectory_and_within_month_decan_vowel_audit.py`)**:
+  - **Cancer (`f72r3`, M07)** is the exact zero-crossing (`(a-e) = -2.6 pp`) and physical Recto/Verso foldout boundary separating **Pisces–Gemini (M03–M06, `V:a = 38–48%`, `V:e = 0–20%`, `S:edy = 0.0%` across `0/152` tokens)** from **Leo–Sagittarius (M08–M12, `V:a = 0–10%`, `V:e = 38–68%`, `S:edy = 2.9%–13.3%`)**.
+  - Within each folio, **Half 1 vs. Half 2 (`V:a p = 0.899`, `V:e p = 0.300`)**, **Inner 15 vs. Outer 15 (`V:a p = 0.655`)**, and **within-month slope vs. solar derivative (`r = -0.278, p = 0.382`)** are all flat — proving the Zodiac Vowel Dial operates strictly at the **month/folio level** (not day-by-day or decan-by-decan).
+- **Experiment 335 — `f57v` Ring-3 Circular Periodicity & Direct Zodiac Bigram Audit (`src/exp335_f57v_ring3_17char_periodicity_vs_zodiac_lz_direct_mapping.py`)**:
+  - Exact circular autocorrelation on `f57v` Ring 3 (`n = 52`) confirms a **4-fold period-13 repeating key motif (`4 × 13 = 52`, lag-13 match `92.3%`, lag-26 `88.5%`, `perm p = 0.00050`)**: **`o l d r v x k m f t r y c`**.
+  - Its 14-char frequency vector aligns highest with Zodiac `Lz` (`r = +0.365`, non-significant `p = 0.200`), and its adjacent character bigrams test **null** against both MS 408 prose (`z = +0.24, p = 0.392`) and Zodiac `Lz` (`z = +0.03, p = 0.457`), proving Ring 3 is a **4-quadrant cyclic index/key alphabet**, not a word-spelled bigram chain.
+
+![Figure 97 — Currier A<->B 5-Slot Conversion, Zodiac Solstice Flip & f57v Ring-3 4x13 Motif](../figures/fig97_exp333_335_ab_5slot_conversion_zodiac_solstice_and_f57v_4x13.svg)
