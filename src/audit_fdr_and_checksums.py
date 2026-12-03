@@ -272,6 +272,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r299 = load("exp299_zero_dict_28slot_vs_natural_latin_3genre_control.json")
     r302 = load("exp302_balneo_visual_water_nymphs_vs_5slot_code.json")
     r303 = load("exp303_pharma_jar_plant_counts_vs_5slot_code.json")
+    r305 = load("exp305_all_label_types_5slot_physical_taxonomy.json")
+    r306 = load("exp306_physical_label_to_prose_and_recipe_tracking.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -726,6 +728,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp299_same_author_latin_28slot_null_check", "null_result", float(r299["headline_metrics"]["latin_same_author_celsus_perm_p"])),
         ("exp302_balneo_visual_vs_5slot_min_q_null_check", "null_result", float(r302["headline_metrics"]["min_bh_fdr_q"])),
         ("exp303_pharma_jar_vs_plant_lofo_5slot_perm", "positive_claim", float(r303["headline_metrics"]["lofo_perm_p"])),
+        ("exp305_all6_physical_labels_lofo_5slot_perm", "positive_claim", float(r305["global_6class_lofo"]["perm_p"])),
+        ("exp305_celestial_stars_vs_zodiac_lofo_perm", "positive_claim", float(r305["within_section_contrasts"]["Celestial_Ls_Stars_vs_Lz_Zodiac"]["perm_p"])),
+        ("exp305_balneo_nymphs_vs_tubes_lofo_null_check", "null_result", float(r305["within_section_contrasts"]["Balneo_Ln_Nymphs_vs_Lt_Tubes_Scribe2_CurrierB"]["perm_p"])),
+        ("exp306_lc_jars_vs_lf_plants_recipe_flow_fisher", "positive_claim", float(r306["cross_section_flow_contrasts"]["Lc_Jars_vs_Lf_Plants_in_Recipes_S"]["p"])),
+        ("exp306_lc_vs_lf_word_length_mwu", "positive_claim", float(r306["word_length_profile"]["lc_vs_lf_mannwhitney_p"])),
+        ("exp306_same_folio_lf_prose_recurrence_null_check", "null_result", float(r306["same_folio_label_to_prose_recurrence"]["Pharma_Lf_PlantParts_to_OwnFolio_Prose"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

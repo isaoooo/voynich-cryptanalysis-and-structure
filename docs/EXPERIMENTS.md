@@ -1340,3 +1340,18 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Across MS 408's 4 smoking-gun invariants (`Suffix-Topic z = +14.65`, `Root-Final z = +10.22`, `Zero-Dict Domain Acc = 91.4%`, `3-Layer Redundancy = 18.0%`), **A Priori Wilkins 5-Slot Code (`d4D = 1.503`)** decisively beats BOTH **Semitic Templatic Language (`d4D = 4.171`, failing suffix `z = -0.83` & root-final `+1.56`)** AND **Real Medieval Latin (`d4D = 4.264`)** by **`2.78×`** (`0` historical plaintext words claimed).
 
 ![Figure 87 — Balneo Visuals, Pharma Jars vs Plants & Semitic vs Wilkins 4D Showdown](../figures/fig87_exp302_304_balneo_visuals_pharma_jars_and_semitic_vs_wilkins.svg)
+
+---
+
+### 87. Full-Manuscript 6-Class Physical Label Taxonomy, Jar vs. Plant Recipe Flow & 5D Historical Code Showdown (`exp305`–`exp307`, `v12.2.0`)
+
+- **Full-Manuscript 6-Class Physical-Object Label 5-Slot Taxonomy (`src/exp305_all_label_types_5slot_physical_taxonomy.py`)**:
+  - Across all 6 objective illustrated physical-object label classes in MS 408 (`Lc` Pharma Jars `n = 36`, `Lf` Pharma Plant Parts `205`, `Ln` Balneo Nymphs `64`, `Lt` Balneo Tubes `56`, `Ls` Astro Stars `84`, `Lz` Zodiac Star-Nymphs `344`), strict Leave-One-Folio-Out (`LOFO`) 5-slot-only classification achieves **`24.70%` balanced accuracy vs. `16.67%` chance (`z = +4.86, p = 0.0010`)**, **`30.44%` OOV accuracy**, and **macro OvR `AUROC = 0.6284`**, with **`20/240` Slot × Physical-Object enrichments surviving BH-FDR < 0.05**.
+  - Controlled pairwise contrasts show **Astro Stars (`Ls`) vs. Zodiac (`Lz`)** separates at **`LOFO AUROC = 0.6770` (`OOV = 0.6542, z = +5.00, p = 0.0005`)** and **Pharma Jars (`Lc`) vs. Plant Parts (`Lf`)** at **`0.6612` (`p = 0.0025`)**, whereas **Within-Balneo Scribe-2 Nymphs (`Ln`) vs. Tubes (`Lt`)** tests honestly null (`AUROC = 0.5248, p = 0.311`).
+- **Tracking Physical-Object Labels into Same-Folio Prose & Quire-20 Recipes (`src/exp306_physical_label_to_prose_and_recipe_tracking.py`)**:
+  - **Pharma Jar labels (`Lc`) are uniquely longer (`6.94` vs. `5.67` chars for `Lf` Plant Parts, Mann-Whitney `p = 1.29e-5`) and `7.3×` rarer in Quire-20 Recipes `S` (`5.6%` vs. `40.6%`, `OR = 0.09, p = 1.54e-5`) and `0.0%` (`0/36`) in Pharma prose `P`** — holding even when strictly length-matched at `len >= 6` (`3.2%` vs. `19.4%`, `OR = 0.14, p = 0.0428`), matching compound/finished preparation names on vessels vs. reusable raw plant ingredients.
+  - Meanwhile, Balneo labels (`Ln + Lt`) flood Quire-20 Recipes (`58.2%` vs. Celestial `40.6%`, `p = 1.42e-3`), while same-folio exact-word label→prose echo tests honestly null across all classes (`1.02×–1.15×, p > 0.21`).
+- **5D Historical Code Showdown: Real Wilkins (1668) vs. Medieval Pharmacopoeia vs. Semitic vs. Latin (`src/exp307_historical_wilkins_and_pharmacopoeia_code_showdown.py`)**:
+  - Adding `Exp301`'s 5th invariant (`H(Word | 5-Slot) = 0.6571 b/tok`), **Real John Wilkins (1668) 40-Genus Real Character (`d5D = 3.979`)** beats **Real Medieval Latin (*Celsus*, `4.991`)**, **Medieval Antidotarium/Pharmacopoeia Code (`5.197`, failing `rf_z = +0.02` vs. MS 408 `+10.22`)**, and **Semitic Templatic (`7.267`, exploding to `H(W|5Slot) = 3.505 b/tok`)** (`0` historical plaintext words claimed).
+
+![Figure 88 — 6-Class Physical Labels, Jar vs Plant Flow & 5D Historical Code Showdown](../figures/fig88_exp305_307_physical_label_taxonomy_jar_vs_plant_flow_and_5d_showdown.svg)

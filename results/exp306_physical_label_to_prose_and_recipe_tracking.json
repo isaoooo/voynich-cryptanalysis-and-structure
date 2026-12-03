@@ -1,0 +1,355 @@
+{
+  "experiment": "Exp306_Physical_Label_To_Prose_And_Recipe_Tracking",
+  "same_folio_label_to_prose_recurrence": {
+    "Pharma_Lf_PlantParts_to_OwnFolio_Prose": {
+      "n_folios": 15,
+      "obs_hits": 18,
+      "total_folio_label_types": 203,
+      "obs_rate": 0.0887,
+      "null_mean_rate": 0.0835,
+      "fold_enrichment": 1.06,
+      "perm_z": 0.35,
+      "perm_p": 0.4455108978204359
+    },
+    "Pharma_Lc_Jars_to_OwnFolio_Prose": {
+      "n_folios": 12,
+      "obs_hits": 0,
+      "total_folio_label_types": 36,
+      "obs_rate": 0.0,
+      "null_mean_rate": 0.0,
+      "fold_enrichment": 0.0,
+      "perm_z": 0.0,
+      "perm_p": 1.0
+    },
+    "Balneo_Ln_Nymphs_to_OwnFolio_Prose": {
+      "n_folios": 8,
+      "obs_hits": 12,
+      "total_folio_label_types": 62,
+      "obs_rate": 0.1935,
+      "null_mean_rate": 0.1895,
+      "fold_enrichment": 1.02,
+      "perm_z": 0.12,
+      "perm_p": 0.5568886222755449
+    },
+    "Balneo_Lt_Tubes_to_OwnFolio_Prose": {
+      "n_folios": 10,
+      "obs_hits": 13,
+      "total_folio_label_types": 56,
+      "obs_rate": 0.2321,
+      "null_mean_rate": 0.2016,
+      "fold_enrichment": 1.15,
+      "perm_z": 1.1,
+      "perm_p": 0.21695660867826436
+    }
+  },
+  "cross_section_flow_matrix": {
+    "Lc": {
+      "n_unique_types": 36,
+      "name": "Pharma Jars/Containers",
+      "in_H_types": 2,
+      "in_H_rate": 0.0556,
+      "in_H_tokens": 20,
+      "in_P_types": 0,
+      "in_P_rate": 0.0,
+      "in_P_tokens": 0,
+      "in_B_types": 3,
+      "in_B_rate": 0.0833,
+      "in_B_tokens": 41,
+      "in_S_types": 2,
+      "in_S_rate": 0.0556,
+      "in_S_tokens": 72
+    },
+    "Lf": {
+      "n_unique_types": 192,
+      "name": "Pharma Plant Parts",
+      "in_H_types": 75,
+      "in_H_rate": 0.3906,
+      "in_H_tokens": 1782,
+      "in_P_types": 48,
+      "in_P_rate": 0.25,
+      "in_P_tokens": 335,
+      "in_B_types": 50,
+      "in_B_rate": 0.2604,
+      "in_B_tokens": 502,
+      "in_S_types": 78,
+      "in_S_rate": 0.4062,
+      "in_S_tokens": 1068
+    },
+    "Ln": {
+      "n_unique_types": 60,
+      "name": "Balneo Nymphs/Figures",
+      "in_H_types": 36,
+      "in_H_rate": 0.6,
+      "in_H_tokens": 537,
+      "in_P_types": 16,
+      "in_P_rate": 0.2667,
+      "in_P_tokens": 116,
+      "in_B_types": 33,
+      "in_B_rate": 0.55,
+      "in_B_tokens": 517,
+      "in_S_types": 40,
+      "in_S_rate": 0.6667,
+      "in_S_tokens": 574
+    },
+    "Lt": {
+      "n_unique_types": 54,
+      "name": "Balneo Tubes/Conduits",
+      "in_H_types": 26,
+      "in_H_rate": 0.4815,
+      "in_H_tokens": 578,
+      "in_P_types": 12,
+      "in_P_rate": 0.2222,
+      "in_P_tokens": 90,
+      "in_B_types": 24,
+      "in_B_rate": 0.4444,
+      "in_B_tokens": 654,
+      "in_S_types": 27,
+      "in_S_rate": 0.5,
+      "in_S_tokens": 938
+    },
+    "Ls": {
+      "n_unique_types": 83,
+      "name": "Astro Stars",
+      "in_H_types": 40,
+      "in_H_rate": 0.4819,
+      "in_H_tokens": 1418,
+      "in_P_types": 23,
+      "in_P_rate": 0.2771,
+      "in_P_tokens": 256,
+      "in_B_types": 20,
+      "in_B_rate": 0.241,
+      "in_B_tokens": 370,
+      "in_S_types": 38,
+      "in_S_rate": 0.4578,
+      "in_S_tokens": 614
+    },
+    "Lz": {
+      "n_unique_types": 279,
+      "name": "Zodiac Star-Nymphs",
+      "in_H_types": 110,
+      "in_H_rate": 0.3943,
+      "in_H_tokens": 1819,
+      "in_P_types": 67,
+      "in_P_rate": 0.2401,
+      "in_P_tokens": 370,
+      "in_B_types": 61,
+      "in_B_rate": 0.2186,
+      "in_B_tokens": 755,
+      "in_S_types": 113,
+      "in_S_rate": 0.405,
+      "in_S_tokens": 1993
+    }
+  },
+  "cross_section_flow_contrasts": {
+    "Pharma_vs_Celestial_in_Recipes_S": {
+      "a_hits": 79,
+      "a_total": 226,
+      "a_rate": 0.3496,
+      "b_hits": 144,
+      "b_total": 355,
+      "b_rate": 0.4056,
+      "odds_ratio": 0.787,
+      "p": 0.18980474692675164
+    },
+    "Pharma_vs_Celestial_in_Herbal_H": {
+      "a_hits": 76,
+      "a_total": 226,
+      "a_rate": 0.3363,
+      "b_hits": 144,
+      "b_total": 355,
+      "b_rate": 0.4056,
+      "odds_ratio": 0.742,
+      "p": 0.09637497586698232
+    },
+    "Balneo_vs_Celestial_in_Recipes_S": {
+      "a_hits": 64,
+      "a_total": 110,
+      "a_rate": 0.5818,
+      "b_hits": 144,
+      "b_total": 355,
+      "b_rate": 0.4056,
+      "odds_ratio": 2.039,
+      "p": 0.0014208641524194703
+    },
+    "Balneo_vs_Pharma_in_BalneoProse_B": {
+      "a_hits": 54,
+      "a_total": 110,
+      "a_rate": 0.4909,
+      "b_hits": 51,
+      "b_total": 226,
+      "b_rate": 0.2257,
+      "odds_ratio": 3.309,
+      "p": 1.5041834145834436e-06
+    },
+    "Lc_Jars_vs_Lf_Plants_in_Recipes_S": {
+      "a_hits": 2,
+      "a_total": 36,
+      "a_rate": 0.0556,
+      "b_hits": 78,
+      "b_total": 192,
+      "b_rate": 0.4062,
+      "odds_ratio": 0.086,
+      "p": 1.5448490042314858e-05
+    }
+  },
+  "word_length_profile": {
+    "per_class": {
+      "Lc": {
+        "n_tokens": 36,
+        "mean_len": 6.94,
+        "median_len": 7.0
+      },
+      "Lf": {
+        "n_tokens": 205,
+        "mean_len": 5.67,
+        "median_len": 5.0
+      },
+      "Ln": {
+        "n_tokens": 64,
+        "mean_len": 5.09,
+        "median_len": 5.0
+      },
+      "Lt": {
+        "n_tokens": 56,
+        "mean_len": 5.64,
+        "median_len": 6.0
+      },
+      "Ls": {
+        "n_tokens": 84,
+        "mean_len": 5.71,
+        "median_len": 6.0
+      },
+      "Lz": {
+        "n_tokens": 344,
+        "mean_len": 5.65,
+        "median_len": 6.0
+      }
+    },
+    "lc_vs_lf_mannwhitney_p": 1.2899826943571255e-05,
+    "length_matched_ge6_Lc_vs_Lf_in_S": {
+      "a_hits": 1,
+      "a_total": 31,
+      "a_rate": 0.0323,
+      "b_hits": 19,
+      "b_total": 98,
+      "b_rate": 0.1939,
+      "odds_ratio": 0.139,
+      "p": 0.042836145319262914
+    },
+    "length_matched_ge6_Lc_vs_Lf_in_H": {
+      "a_hits": 1,
+      "a_total": 31,
+      "a_rate": 0.0323,
+      "b_hits": 16,
+      "b_total": 98,
+      "b_rate": 0.1633,
+      "odds_ratio": 0.171,
+      "p": 0.0709489788704483
+    }
+  },
+  "quire20_recipe_positional_roles": {
+    "ALL_RECIPES_BASELINE": {
+      "n_tokens": 11586,
+      "line_init_rate": 0.1005,
+      "line_fin_rate": 0.1005,
+      "next_edy_rate": 0.1278,
+      "prev_aiin_rate": 0.1088
+    },
+    "Lc": {
+      "n_tokens": 72,
+      "line_init_rate": 0.0694,
+      "line_fin_rate": 0.0556,
+      "next_edy_rate": 0.0694,
+      "prev_aiin_rate": 0.125
+    },
+    "Lf": {
+      "n_tokens": 1068,
+      "line_init_rate": 0.0787,
+      "line_fin_rate": 0.1264,
+      "next_edy_rate": 0.0974,
+      "prev_aiin_rate": 0.1498
+    },
+    "Ln": {
+      "n_tokens": 574,
+      "line_init_rate": 0.0418,
+      "line_fin_rate": 0.0941,
+      "next_edy_rate": 0.1359,
+      "prev_aiin_rate": 0.1725
+    },
+    "Lt": {
+      "n_tokens": 938,
+      "line_init_rate": 0.0874,
+      "line_fin_rate": 0.0544,
+      "next_edy_rate": 0.1567,
+      "prev_aiin_rate": 0.145
+    },
+    "Ls": {
+      "n_tokens": 614,
+      "line_init_rate": 0.1726,
+      "line_fin_rate": 0.0831,
+      "next_edy_rate": 0.1107,
+      "prev_aiin_rate": 0.1205
+    },
+    "Lz": {
+      "n_tokens": 1993,
+      "line_init_rate": 0.0733,
+      "line_fin_rate": 0.0993,
+      "next_edy_rate": 0.141,
+      "prev_aiin_rate": 0.1525
+    }
+  },
+  "top_recurring_examples": {
+    "Lc_Jars_in_Recipes_S": [
+      {
+        "word": "okain",
+        "count_in_S": 71
+      },
+      {
+        "word": "otaldy",
+        "count_in_S": 1
+      }
+    ],
+    "Lf_Plants_in_Recipes_S": [
+      {
+        "word": "okaiin",
+        "count_in_S": 98
+      },
+      {
+        "word": "y",
+        "count_in_S": 80
+      },
+      {
+        "word": "chol",
+        "count_in_S": 71
+      },
+      {
+        "word": "otar",
+        "count_in_S": 63
+      },
+      {
+        "word": "otal",
+        "count_in_S": 60
+      },
+      {
+        "word": "ain",
+        "count_in_S": 57
+      },
+      {
+        "word": "dar",
+        "count_in_S": 47
+      },
+      {
+        "word": "okar",
+        "count_in_S": 46
+      },
+      {
+        "word": "r",
+        "count_in_S": 41
+      },
+      {
+        "word": "char",
+        "count_in_S": 36
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "version": "12.1.0",
+  "version": "12.2.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -382,6 +382,9 @@
     "exp301_code_folio_mi_pct": 80.12,
     "exp302_balneo_fdr_hits": 0,
     "exp303_pharma_lofo_auroc": 0.6612,
-    "exp304_wilkins_d4": 1.503
+    "exp304_wilkins_d4": 1.503,
+    "exp305_all6_labels_bal_acc": 0.247,
+    "exp306_lc_vs_lf_recipes_or": 0.086,
+    "exp307_wilkins_d5": 3.979
   }
 }

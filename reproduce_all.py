@@ -320,6 +320,9 @@ from exp301_5slot_code_vs_residual_root_id_information_budget import run_exp301
 from exp302_balneo_visual_water_nymphs_vs_5slot_code import run_exp302
 from exp303_pharma_jar_plant_counts_vs_5slot_code import run_exp303
 from exp304_semitic_templatic_vs_apriori_taxonomic_5slot_showdown import run_exp304
+from exp305_all_label_types_5slot_physical_taxonomy import run_exp305
+from exp306_physical_label_to_prose_and_recipe_tracking import run_exp306
+from exp307_historical_wilkins_and_pharmacopoeia_code_showdown import run_exp307
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -329,7 +332,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.1.0 — 304 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.2.0 — 307 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -651,6 +654,9 @@ def main():
     r302 = run_exp302()
     r303 = run_exp303()
     r304 = run_exp304()
+    r305 = run_exp305()
+    r306 = run_exp306()
+    r307 = run_exp307()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -667,7 +673,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "12.1.0",
+        "version": "12.2.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1050,6 +1056,9 @@ def main():
             "exp302_balneo_fdr_hits": r302["headline_metrics"]["n_fdr_survivors_of_50"],
             "exp303_pharma_lofo_auroc": r303["headline_metrics"]["lofo_5slot_jar_vs_plant_auroc"],
             "exp304_wilkins_d4": r304["headline_metrics"]["wilkins_d4"],
+            "exp305_all6_labels_bal_acc": r305["global_6class_lofo"]["lofo_balanced_acc"],
+            "exp306_lc_vs_lf_recipes_or": r306["cross_section_flow_contrasts"]["Lc_Jars_vs_Lf_Plants_in_Recipes_S"]["odds_ratio"],
+            "exp307_wilkins_d5": r307["models"]["Wilkins_1668_Real_Character_40Genus"]["dist_5d_to_ms408"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

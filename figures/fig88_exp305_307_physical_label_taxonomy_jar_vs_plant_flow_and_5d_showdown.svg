@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 88: Full-Manuscript 6-Class Physical Label 5-Slot Taxonomy (Exp305), Jar vs Plant Prose/Recipe Flow (Exp306) &amp; 5D Wilkins vs Pharmacopoeia Showdown (Exp307)">
+  <title>Figure 88: Full-Manuscript 6-Class Physical Label 5-Slot Taxonomy (Exp305), Jar vs Plant Prose/Recipe Flow (Exp306) &amp; 5D Wilkins vs Pharmacopoeia Showdown (Exp307)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 88 — 6-Class Physical Labels (Exp305), Jar vs. Plant Flow (Exp306) &amp; 5D Historical Code Showdown (Exp307)</text>
+  <text x="28" y="53" class="note">5-slot code blindly classifies all 6 physical label classes (z=+4.86, p=0.0010); Jars (Lc) are 6.94 chars &amp; 7.3x rarer in Recipes than Plants (Lf); Wilkins 1668 wins 5D.</text>
+  <rect x="24" y="68" width="430" height="205" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 6-Class Physical-Object 5-Slot LOFO Taxonomy (Exp305)</text>
+  <text x="180.0" y="116" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Lz Zodiac (n=344)</text>
+  <rect x="188.0" y="107" width="127.5" height="10" rx="2" fill="#7c3aed"/>
+  <text x="320.5" y="116" class="val" style="font-size:7.2px">OvR=0.704</text>
+  <text x="180.0" y="138" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Ln Balneo Nymph (64)</text>
+  <rect x="188.0" y="129" width="120.7" height="10" rx="2" fill="#2563eb"/>
+  <text x="313.7" y="138" class="val" style="font-size:7.2px">OvR=0.666</text>
+  <text x="180.0" y="160" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Lc Pharma Jars (36)</text>
+  <rect x="188.0" y="151" width="118.8" height="10" rx="2" fill="#059669"/>
+  <text x="311.8" y="160" class="val" style="font-size:7.2px">OvR=0.655</text>
+  <text x="180.0" y="182" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Lf Plant Parts (205)</text>
+  <rect x="188.0" y="173" width="107.9" height="10" rx="2" fill="#0d9488"/>
+  <text x="300.9" y="182" class="val" style="font-size:7.2px">OvR=0.595</text>
+  <text x="180.0" y="204" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Lt Balneo Tubes (56)</text>
+  <rect x="188.0" y="195" width="107.0" height="10" rx="2" fill="#64748b"/>
+  <text x="300.0" y="204" class="val" style="font-size:7.2px">OvR=0.591</text>
+  <text x="180.0" y="226" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Ls Astro Stars (84)</text>
+  <rect x="188.0" y="217" width="101.4" height="10" rx="2" fill="#d97706"/>
+  <text x="294.4" y="226" class="val" style="font-size:7.2px">OvR=0.560</text>
+  <text x="40" y="250" class="val" style="font-size:7.4px;fill:#059669">• 6-Class BalAcc=24.7% (z=+4.86) | Ls vs Lz=0.677 (z=+5.00)</text>
+  <text x="40" y="264" class="axis" style="font-size:7.3px;fill:#475569">• Honest Null: Within-Balneo Ln vs Lt=0.525 (p=0.31) | 20/240 Atlas FDR</text>
+  <rect x="466" y="68" width="430" height="205" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Label Flow into Quire-20 Recipes (S) &amp; Word Len (Exp306)</text>
+  <text x="610.0" y="116" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Ln Nymphs</text>
+  <rect x="618.0" y="107" width="124.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="747.5" y="116" class="val" style="font-size:7.2px">S=66.7% | len=5.09</text>
+  <text x="610.0" y="138" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Lt Tubes</text>
+  <rect x="618.0" y="129" width="93.3" height="10" rx="2" fill="#3b82f6"/>
+  <text x="716.3" y="138" class="val" style="font-size:7.2px">S=50.0% | len=5.64</text>
+  <text x="610.0" y="160" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Ls Stars</text>
+  <rect x="618.0" y="151" width="85.5" height="10" rx="2" fill="#d97706"/>
+  <text x="708.5" y="160" class="val" style="font-size:7.2px">S=45.8% | len=5.71</text>
+  <text x="610.0" y="182" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Lf Plant Parts</text>
+  <rect x="618.0" y="173" width="75.8" height="10" rx="2" fill="#059669"/>
+  <text x="698.8" y="182" class="val" style="font-size:7.2px">S=40.6% | len=5.67</text>
+  <text x="610.0" y="204" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Lz Zodiac</text>
+  <rect x="618.0" y="195" width="75.6" height="10" rx="2" fill="#7c3aed"/>
+  <text x="698.6" y="204" class="val" style="font-size:7.2px">S=40.5% | len=5.65</text>
+  <text x="610.0" y="226" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Lc Jars (0% P!)</text>
+  <rect x="618.0" y="217" width="10.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="633.4" y="226" class="val" style="font-size:7.2px">S=5.6% | len=6.94</text>
+  <text x="482" y="250" class="val" style="font-size:7.4px;fill:#dc2626">• Jars (Lc): 6.94 chars (p=1.3e-5) &amp; 7.3x rarer in S (5.6% vs 40.6%, p=1.5e-5)</text>
+  <text x="482" y="264" class="axis" style="font-size:7.3px;fill:#475569">• Length-matched (&gt;=6): 3.2% vs 19.4% (p=0.043) | Same-folio echo: NULL</text>
+  <rect x="24" y="284" width="872" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="306" class="subtitle">C. 5D Historical Code Showdown vs. MS 408 (Suffix z, Root-Final z, Zero-Dict Acc, 3-Layer Red, H(W|5Slot) — Exp307)</text>
+  <text x="240.0" y="338" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">#1 Wilkins 1668 Real Character</text>
+  <rect x="248.0" y="328" width="92.0" height="12" rx="2" fill="#059669"/>
+  <text x="346.0" y="338" class="val" style="font-size:7.3px">d5D=3.98 | rf_z=+15.57 | acc=100.0% | H(W|5S)=0.13b</text>
+  <text x="240.0" y="368" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">#2 Real Medieval Latin (Celsus)</text>
+  <rect x="248.0" y="358" width="115.4" height="12" rx="2" fill="#64748b"/>
+  <text x="369.4" y="368" class="val" style="font-size:7.3px">d5D=4.99 | rf_z=+1.72 | acc=44.4% | H(W|5S)=0.21b</text>
+  <text x="240.0" y="398" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">#3 Medieval Pharmacopoeia Code</text>
+  <rect x="248.0" y="388" width="120.2" height="12" rx="2" fill="#d97706"/>
+  <text x="374.2" y="398" class="val" style="font-size:7.3px">d5D=5.20 | rf_z=+0.02 | acc=100.0% | H(W|5S)=0.09b</text>
+  <text x="240.0" y="428" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">#4 Semitic Templatic Language</text>
+  <rect x="248.0" y="418" width="168.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="422.0" y="428" class="val" style="font-size:7.3px">d5D=7.27 | rf_z=+1.56 | acc=65.7% | H(W|5S)=3.50b</text>
+  <text x="40" y="458" class="val" style="font-size:7.5px;fill:#059669">• Wilkins 1668 wins 5D (d=3.98); Pharmacopoeia fails rf_z (+0.02 vs +10.22); Semitic explodes H(W|5S)=3.50b vs MS 408 0.66b.</text>
+  <text x="28" y="498" class="note">v12.2.0: 307 experiments, 88 figures, 458 primary tests (299/303 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>
+</svg>

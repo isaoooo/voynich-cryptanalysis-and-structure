@@ -1,0 +1,412 @@
+{
+  "experiment": "Exp305_All_Label_Types_5Slot_Physical_Taxonomy",
+  "class_counts": {
+    "Lc": 36,
+    "Lf": 205,
+    "Ln": 64,
+    "Lt": 56,
+    "Ls": 84,
+    "Lz": 344
+  },
+  "class_folio_counts": {
+    "Lc": 12,
+    "Lf": 15,
+    "Ln": 8,
+    "Lt": 10,
+    "Ls": 4,
+    "Lz": 12
+  },
+  "global_6class_lofo": {
+    "n_tokens": 789,
+    "n_oov_tokens": 542,
+    "n_classes": 6,
+    "chance_balanced_acc": 0.1667,
+    "lofo_overall_acc": 0.2738,
+    "oov_overall_acc": 0.3044,
+    "lofo_balanced_acc": 0.247,
+    "macro_ovr_auroc": 0.6284,
+    "per_class_recall": {
+      "Lc": 0.25,
+      "Lf": 0.2195,
+      "Ln": 0.25,
+      "Lt": 0.2321,
+      "Ls": 0.1905,
+      "Lz": 0.3401
+    },
+    "per_class_ovr_auroc": {
+      "Lc": 0.6553,
+      "Lf": 0.5951,
+      "Ln": 0.6658,
+      "Lt": 0.5906,
+      "Ls": 0.5597,
+      "Lz": 0.7036
+    },
+    "perm_z": 4.86,
+    "perm_p": 0.000999000999000999
+  },
+  "within_section_contrasts": {
+    "Balneo_Ln_Nymphs_vs_Lt_Tubes_Scribe2_CurrierB": {
+      "n_tokens": 120,
+      "n_pos": 64,
+      "n_neg": 56,
+      "n_folios": 11,
+      "lofo_auroc": 0.5248,
+      "oov_n_tokens": 106,
+      "oov_auroc": 0.5351,
+      "perm_z": 0.5,
+      "perm_p": 0.31084457771114443
+    },
+    "Pharma_Lc_Jars_vs_Lf_PlantParts_CurrierA": {
+      "n_tokens": 241,
+      "n_pos": 36,
+      "n_neg": 205,
+      "n_folios": 15,
+      "lofo_auroc": 0.6612,
+      "oov_n_tokens": 218,
+      "oov_auroc": 0.6586,
+      "perm_z": 3.07,
+      "perm_p": 0.0024987506246876563
+    },
+    "Celestial_Ls_Stars_vs_Lz_Zodiac": {
+      "n_tokens": 428,
+      "n_pos": 84,
+      "n_neg": 344,
+      "n_folios": 16,
+      "lofo_auroc": 0.677,
+      "oov_n_tokens": 317,
+      "oov_auroc": 0.6542,
+      "perm_z": 5.0,
+      "perm_p": 0.0004997501249375312
+    }
+  },
+  "atlas_summary": {
+    "n_tests": 240,
+    "n_sig_bh_fdr_005": 20,
+    "top_15_global_associations": [
+      {
+        "class": "Lz",
+        "class_name": "Zodiac Star-Nymphs",
+        "slot_feature": "P:d",
+        "count_in_class": 6,
+        "n_class": 344,
+        "rate_in_class": 0.0174,
+        "rate_in_others": 0.1281,
+        "log2_or": -2.946,
+        "p": 1.303501267807896e-09,
+        "q_bh": 3.1284030427389507e-07
+      },
+      {
+        "class": "Lz",
+        "class_name": "Zodiac Star-Nymphs",
+        "slot_feature": "V:o",
+        "count_in_class": 120,
+        "n_class": 344,
+        "rate_in_class": 0.3488,
+        "rate_in_others": 0.5528,
+        "log2_or": -1.203,
+        "p": 1.2067873671880842e-08,
+        "q_bh": 1.448144840625701e-06
+      },
+      {
+        "class": "Lz",
+        "class_name": "Zodiac Star-Nymphs",
+        "slot_feature": "V:e",
+        "count_in_class": 112,
+        "n_class": 344,
+        "rate_in_class": 0.3256,
+        "rate_in_others": 0.1663,
+        "log2_or": 1.271,
+        "p": 2.1425164547295476e-07,
+        "q_bh": 1.714013163783638e-05
+      },
+      {
+        "class": "Lz",
+        "class_name": "Zodiac Star-Nymphs",
+        "slot_feature": "S:or",
+        "count_in_class": 3,
+        "n_class": 344,
+        "rate_in_class": 0.0087,
+        "rate_in_others": 0.0674,
+        "log2_or": -2.84,
+        "p": 1.7822283732562598e-05,
+        "q_bh": 0.001069337023953756
+      },
+      {
+        "class": "Lz",
+        "class_name": "Zodiac Star-Nymphs",
+        "slot_feature": "S:ol",
+        "count_in_class": 8,
+        "n_class": 344,
+        "rate_in_class": 0.0233,
+        "rate_in_others": 0.0876,
+        "log2_or": -1.944,
+        "p": 0.00010978261720729569,
+        "q_bh": 0.005269565625950193
+      },
+      {
+        "class": "Ls",
+        "class_name": "Astro Stars",
+        "slot_feature": "V:NONE",
+        "count_in_class": 21,
+        "n_class": 84,
+        "rate_in_class": 0.25,
+        "rate_in_others": 0.0979,
+        "log2_or": 1.633,
+        "p": 0.00017751436218466885,
+        "q_bh": 0.007100574487386754
+      },
+      {
+        "class": "Ln",
+        "class_name": "Balneo Nymphs/Figures",
+        "slot_feature": "P:d",
+        "count_in_class": 14,
+        "n_class": 64,
+        "rate_in_class": 0.2188,
+        "rate_in_others": 0.0676,
+        "log2_or": 1.972,
+        "p": 0.00021555366218329214,
+        "q_bh": 0.0073904112748557306
+      },
+      {
+        "class": "Ln",
+        "class_name": "Balneo Nymphs/Figures",
+        "slot_feature": "V:e",
+        "count_in_class": 4,
+        "n_class": 64,
+        "rate_in_class": 0.0625,
+        "rate_in_others": 0.251,
+        "log2_or": -2.175,
+        "p": 0.0003103694614515948,
+        "q_bh": 0.008174470874117594
+      },
+      {
+        "class": "Lz",
+        "class_name": "Zodiac Star-Nymphs",
+        "slot_feature": "P:o",
+        "count_in_class": 230,
+        "n_class": 344,
+        "rate_in_class": 0.6686,
+        "rate_in_others": 0.5416,
+        "log2_or": 0.769,
+        "p": 0.0003336302707769418,
+        "q_bh": 0.008174470874117594
+      },
+      {
+        "class": "Ln",
+        "class_name": "Balneo Nymphs/Figures",
+        "slot_feature": "RF:k",
+        "count_in_class": 16,
+        "n_class": 64,
+        "rate_in_class": 0.25,
+        "rate_in_others": 0.091,
+        "log2_or": 1.754,
+        "p": 0.0003628301161888516,
+        "q_bh": 0.008174470874117594
+      },
+      {
+        "class": "Lf",
+        "class_name": "Pharma Plant Parts",
+        "slot_feature": "S:or",
+        "count_in_class": 18,
+        "n_class": 205,
+        "rate_in_class": 0.0878,
+        "rate_in_others": 0.0257,
+        "log2_or": 1.858,
+        "p": 0.00037466324839705636,
+        "q_bh": 0.008174470874117594
+      },
+      {
+        "class": "Lf",
+        "class_name": "Pharma Plant Parts",
+        "slot_feature": "S:edy",
+        "count_in_class": 0,
+        "n_class": 205,
+        "rate_in_class": 0.0,
+        "rate_in_others": 0.0462,
+        "log2_or": -4.342,
+        "p": 0.00045487788045484707,
+        "q_bh": 0.00909755760909694
+      },
+      {
+        "class": "Ln",
+        "class_name": "Balneo Nymphs/Figures",
+        "slot_feature": "S:edy",
+        "count_in_class": 8,
+        "n_class": 64,
+        "rate_in_class": 0.125,
+        "rate_in_others": 0.0262,
+        "log2_or": 2.446,
+        "p": 0.0007802305411762413,
+        "q_bh": 0.014404256144792148
+      },
+      {
+        "class": "Lf",
+        "class_name": "Pharma Plant Parts",
+        "slot_feature": "P:o",
+        "count_in_class": 102,
+        "n_class": 205,
+        "rate_in_class": 0.4976,
+        "rate_in_others": 0.6318,
+        "log2_or": -0.792,
+        "p": 0.0009139992771440761,
+        "q_bh": 0.014856221888950593
+      },
+      {
+        "class": "Ls",
+        "class_name": "Astro Stars",
+        "slot_feature": "V:a",
+        "count_in_class": 5,
+        "n_class": 84,
+        "rate_in_class": 0.0595,
+        "rate_in_others": 0.2014,
+        "log2_or": -1.87,
+        "p": 0.0009285138680594121,
+        "q_bh": 0.014856221888950593
+      }
+    ]
+  },
+  "physical_class_5slot_map": {
+    "Lc": {
+      "name": "Pharma Jars/Containers",
+      "n_tokens": 36,
+      "n_folios": 12,
+      "n_sig_fdr": 0,
+      "top_enriched": [],
+      "top_depleted": []
+    },
+    "Lf": {
+      "name": "Pharma Plant Parts",
+      "n_tokens": 205,
+      "n_folios": 15,
+      "n_sig_fdr": 5,
+      "top_enriched": [
+        "S:or (8.8% vs 2.6%, log2OR=+1.86)",
+        "P:ch (11.2% vs 5.0%, log2OR=+1.28)",
+        "G:NONE (42.9% vs 31.5%, log2OR=+0.71)"
+      ],
+      "top_depleted": [
+        "S:edy (0.0% vs 4.6%, log2OR=-4.34)",
+        "P:o (49.8% vs 63.2%, log2OR=-0.79)"
+      ]
+    },
+    "Ln": {
+      "name": "Balneo Nymphs/Figures",
+      "n_tokens": 64,
+      "n_folios": 8,
+      "n_sig_fdr": 4,
+      "top_enriched": [
+        "S:edy (12.5% vs 2.6%, log2OR=+2.45)",
+        "P:d (21.9% vs 6.8%, log2OR=+1.97)",
+        "RF:k (25.0% vs 9.1%, log2OR=+1.75)"
+      ],
+      "top_depleted": [
+        "V:e (6.2% vs 25.1%, log2OR=-2.17)"
+      ]
+    },
+    "Lt": {
+      "name": "Balneo Tubes/Conduits",
+      "n_tokens": 56,
+      "n_folios": 10,
+      "n_sig_fdr": 1,
+      "top_enriched": [
+        "V:o (66.1% vs 44.9%, log2OR=+1.24)"
+      ],
+      "top_depleted": []
+    },
+    "Ls": {
+      "name": "Astro Stars",
+      "n_tokens": 84,
+      "n_folios": 4,
+      "n_sig_fdr": 3,
+      "top_enriched": [
+        "V:NONE (25.0% vs 9.8%, log2OR=+1.63)",
+        "RF:h (19.1% vs 7.2%, log2OR=+1.61)"
+      ],
+      "top_depleted": [
+        "V:a (5.9% vs 20.1%, log2OR=-1.87)"
+      ]
+    },
+    "Lz": {
+      "name": "Zodiac Star-Nymphs",
+      "n_tokens": 344,
+      "n_folios": 12,
+      "n_sig_fdr": 7,
+      "top_enriched": [
+        "V:e (32.6% vs 16.6%, log2OR=+1.27)",
+        "V:a (23.5% vs 14.8%, log2OR=+0.82)",
+        "P:o (66.9% vs 54.2%, log2OR=+0.77)"
+      ],
+      "top_depleted": [
+        "P:d (1.7% vs 12.8%, log2OR=-2.95)",
+        "S:or (0.9% vs 6.7%, log2OR=-2.84)",
+        "S:ol (2.3% vs 8.8%, log2OR=-1.94)"
+      ]
+    }
+  },
+  "within_balneo_ln_vs_lt_top_markers": [
+    {
+      "slot_feature": "RF:k",
+      "ln_rate": 0.25,
+      "lt_rate": 0.0893,
+      "ln_cnt": 16,
+      "lt_cnt": 5,
+      "p": 0.0291901355430344
+    },
+    {
+      "slot_feature": "S:ar",
+      "ln_rate": 0.0781,
+      "lt_rate": 0.0,
+      "ln_cnt": 5,
+      "lt_cnt": 0,
+      "p": 0.060050617378633334
+    },
+    {
+      "slot_feature": "RF:t",
+      "ln_rate": 0.0625,
+      "lt_rate": 0.1786,
+      "ln_cnt": 4,
+      "lt_cnt": 10,
+      "p": 0.08445282357646658
+    },
+    {
+      "slot_feature": "G:t",
+      "ln_rate": 0.1719,
+      "lt_rate": 0.3214,
+      "ln_cnt": 11,
+      "lt_cnt": 18,
+      "p": 0.08630548194188642
+    },
+    {
+      "slot_feature": "G:k",
+      "ln_rate": 0.4531,
+      "lt_rate": 0.3036,
+      "ln_cnt": 29,
+      "lt_cnt": 17,
+      "p": 0.13184515695839205
+    },
+    {
+      "slot_feature": "P:o",
+      "ln_rate": 0.5312,
+      "lt_rate": 0.6786,
+      "ln_cnt": 34,
+      "lt_cnt": 38,
+      "p": 0.13506886580813848
+    },
+    {
+      "slot_feature": "RF:o",
+      "ln_rate": 0.0312,
+      "lt_rate": 0.1071,
+      "ln_cnt": 2,
+      "lt_cnt": 6,
+      "p": 0.14392398987572297
+    },
+    {
+      "slot_feature": "S:al",
+      "ln_rate": 0.0938,
+      "lt_rate": 0.1786,
+      "ln_cnt": 6,
+      "lt_cnt": 10,
+      "p": 0.19020593421264617
+    }
+  ]
+}

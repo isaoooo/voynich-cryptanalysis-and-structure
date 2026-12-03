@@ -8610,6 +8610,88 @@ def build_fig87_exp302_304(r302: dict, r303: dict, r304: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig88_exp305_307(r305: dict, r306: dict, r307: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 88: Full-Manuscript 6-Class Physical Label 5-Slot Taxonomy (Exp305), Jar vs Plant Prose/Recipe Flow (Exp306) & 5D Wilkins vs Pharmacopoeia Showdown (Exp307)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 88 — 6-Class Physical Labels (Exp305), Jar vs. Plant Flow (Exp306) &amp; 5D Historical Code Showdown (Exp307)</text>')
+    lines.append('  <text x="28" y="53" class="note">5-slot code blindly classifies all 6 physical label classes (z=+4.86, p=0.0010); Jars (Lc) are 6.94 chars &amp; 7.3x rarer in Recipes than Plants (Lf); Wilkins 1668 wins 5D.</text>')
+
+    # Panel A (Top-Left): Exp305 6-Class Physical Label OvR AUROC + Within-Section Contrasts
+    lines.append('  <rect x="24" y="68" width="430" height="205" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 6-Class Physical-Object 5-Slot LOFO Taxonomy (Exp305)</text>')
+    g305 = r305["global_6class_lofo"]
+    ovr = g305["per_class_ovr_auroc"]
+    a_rows = [
+        ("Lz Zodiac (n=344)", ovr["Lz"], "#7c3aed"),
+        ("Ln Balneo Nymph (64)", ovr["Ln"], "#2563eb"),
+        ("Lc Pharma Jars (36)", ovr["Lc"], "#059669"),
+        ("Lf Plant Parts (205)", ovr["Lf"], "#0d9488"),
+        ("Lt Balneo Tubes (56)", ovr["Lt"], "#64748b"),
+        ("Ls Astro Stars (84)", ovr["Ls"], "#d97706"),
+    ]
+    ax0 = 188.0
+    for idx, (lbl, auc, col) in enumerate(a_rows):
+        yc = 112 + idx * 22
+        bw = min(max((auc / 0.80) * 145.0, 8.0), 155.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">OvR={auc:.3f}</text>')
+    c305 = r305["within_section_contrasts"]
+    lines.append(f'  <text x="40" y="250" class="val" style="font-size:7.4px;fill:#059669">• 6-Class BalAcc={g305["lofo_balanced_acc"]*100:.1f}% (z={g305["perm_z"]:+.2f}) | Ls vs Lz={c305["Celestial_Ls_Stars_vs_Lz_Zodiac"]["lofo_auroc"]:.3f} (z=+5.00)</text>')
+    lines.append(f'  <text x="40" y="264" class="axis" style="font-size:7.3px;fill:#475569">• Honest Null: Within-Balneo Ln vs Lt={c305["Balneo_Ln_Nymphs_vs_Lt_Tubes_Scribe2_CurrierB"]["lofo_auroc"]:.3f} (p=0.31) | 20/240 Atlas FDR</text>')
+
+    # Panel B (Top-Right): Exp306 Cross-Section Label -> Quire-20 Recipes Flow & Lc vs Lf Length
+    lines.append('  <rect x="466" y="68" width="430" height="205" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Label Flow into Quire-20 Recipes (S) &amp; Word Len (Exp306)</text>')
+    fm = r306["cross_section_flow_matrix"]
+    lp = r306["word_length_profile"]["per_class"]
+    bx0 = 618.0
+    b_rows = [
+        ("Ln Nymphs", fm["Ln"]["in_S_rate"] * 100.0, lp["Ln"]["mean_len"], "#2563eb"),
+        ("Lt Tubes", fm["Lt"]["in_S_rate"] * 100.0, lp["Lt"]["mean_len"], "#3b82f6"),
+        ("Ls Stars", fm["Ls"]["in_S_rate"] * 100.0, lp["Ls"]["mean_len"], "#d97706"),
+        ("Lf Plant Parts", fm["Lf"]["in_S_rate"] * 100.0, lp["Lf"]["mean_len"], "#059669"),
+        ("Lz Zodiac", fm["Lz"]["in_S_rate"] * 100.0, lp["Lz"]["mean_len"], "#7c3aed"),
+        ("Lc Jars (0% P!)", fm["Lc"]["in_S_rate"] * 100.0, lp["Lc"]["mean_len"], "#dc2626"),
+    ]
+    for idx, (lbl, pct, mlen, col) in enumerate(b_rows):
+        yc = 112 + idx * 22
+        bw = min(max((pct / 75.0) * 140.0, 6.0), 145.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">S={pct:.1f}% | len={mlen:.2f}</text>')
+    lines.append('  <text x="482" y="250" class="val" style="font-size:7.4px;fill:#dc2626">• Jars (Lc): 6.94 chars (p=1.3e-5) &amp; 7.3x rarer in S (5.6% vs 40.6%, p=1.5e-5)</text>')
+    lines.append('  <text x="482" y="264" class="axis" style="font-size:7.3px;fill:#475569">• Length-matched (&gt;=6): 3.2% vs 19.4% (p=0.043) | Same-folio echo: NULL</text>')
+
+    # Panel C (Bottom Full-Width): Exp307 5D Historical Code Showdown (Wilkins 1668 vs Latin vs Pharmacopoeia vs Semitic)
+    lines.append('  <rect x="24" y="284" width="872" height="190" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="306" class="subtitle">C. 5D Historical Code Showdown vs. MS 408 (Suffix z, Root-Final z, Zero-Dict Acc, 3-Layer Red, H(W|5Slot) — Exp307)</text>')
+    m307 = r307["models"]
+    c_rows = [
+        ("#1 Wilkins 1668 Real Character", m307["Wilkins_1668_Real_Character_40Genus"], "#059669"),
+        ("#2 Real Medieval Latin (Celsus)", m307["Real_Medieval_Latin_Celsus"], "#64748b"),
+        ("#3 Medieval Pharmacopoeia Code", m307["Medieval_Antidotarium_Pharmacopoeia_Code"], "#d97706"),
+        ("#4 Semitic Templatic Language", m307["Semitic_Templatic_Language"], "#dc2626"),
+    ]
+    cx0 = 248.0
+    for idx, (lbl, mv, col) in enumerate(c_rows):
+        yc = 334 + idx * 30
+        d5 = mv["dist_5d_to_ms408"]
+        bw = min(max((d5 / 8.0) * 185.0, 10.0), 190.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        txt = f'd5D={d5:.2f} | rf_z={mv["inv2_rfinal_topic_z"]:+.2f} | acc={mv["inv3_zerodict_domain_acc_pct"]:.1f}% | H(W|5S)={mv["inv5_within_slot_residual_bits"]:.2f}b'
+        lines.append(f'  <text x="{cx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:7.5px;fill:#059669">• Wilkins 1668 wins 5D (d=3.98); Pharmacopoeia fails rf_z (+0.02 vs +10.22); Semitic explodes H(W|5S)=3.50b vs MS 408 0.66b.</text>')
+    lines.append('  <text x="28" y="498" class="note">v12.2.0: 307 experiments, 88 figures, 458 primary tests (299/303 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8903,6 +8985,9 @@ def generate_figures() -> list[Path]:
     r302 = json.loads((RESULTS_DIR / "exp302_balneo_visual_water_nymphs_vs_5slot_code.json").read_text(encoding="utf-8"))
     r303 = json.loads((RESULTS_DIR / "exp303_pharma_jar_plant_counts_vs_5slot_code.json").read_text(encoding="utf-8"))
     r304 = json.loads((RESULTS_DIR / "exp304_semitic_templatic_vs_apriori_taxonomic_5slot_showdown.json").read_text(encoding="utf-8"))
+    r305 = json.loads((RESULTS_DIR / "exp305_all_label_types_5slot_physical_taxonomy.json").read_text(encoding="utf-8"))
+    r306 = json.loads((RESULTS_DIR / "exp306_physical_label_to_prose_and_recipe_tracking.json").read_text(encoding="utf-8"))
+    r307 = json.loads((RESULTS_DIR / "exp307_historical_wilkins_and_pharmacopoeia_code_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8992,6 +9077,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig85_exp296_298_85fig_milestone_vowels_rfinals_and_zerodict_classifier.svg", build_fig85_exp296_298(r296, r297, r298)),
         (FIGURES_DIR / "fig86_exp299_301_300exp_milestone_latin_control_oov_decoder_and_bit_budget.svg", build_fig86_exp299_301(r299, r300, r301)),
         (FIGURES_DIR / "fig87_exp302_304_balneo_visuals_pharma_jars_and_semitic_vs_wilkins.svg", build_fig87_exp302_304(r302, r303, r304)),
+        (FIGURES_DIR / "fig88_exp305_307_physical_label_taxonomy_jar_vs_plant_flow_and_5d_showdown.svg", build_fig88_exp305_307(r305, r306, r307)),
     ]
     written = []
     for path, content in outputs:
