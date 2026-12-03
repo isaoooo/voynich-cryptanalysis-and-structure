@@ -1,0 +1,254 @@
+{
+  "experiment": "Exp285_Same_Root_Minimal_Pair_Classifier_Grammar",
+  "top_8_suffixes": [
+    "NONE",
+    "edy",
+    "ey",
+    "y",
+    "in",
+    "ol",
+    "aiin",
+    "ar"
+  ],
+  "n_shared_label_prose_roots": 94,
+  "same_root_label_vs_prose_morphing": {
+    "NONE": {
+      "mean_label_pct": 19.01,
+      "mean_prose_pct": 18.1,
+      "paired_diff_pp": 0.92,
+      "wilcoxon_p": 0.935459522216763
+    },
+    "edy": {
+      "mean_label_pct": 2.41,
+      "mean_prose_pct": 5.41,
+      "paired_diff_pp": -3.0,
+      "wilcoxon_p": 9.998539462685585e-05
+    },
+    "ey": {
+      "mean_label_pct": 6.08,
+      "mean_prose_pct": 6.99,
+      "paired_diff_pp": -0.91,
+      "wilcoxon_p": 0.14129204742264395
+    },
+    "y": {
+      "mean_label_pct": 15.71,
+      "mean_prose_pct": 14.24,
+      "paired_diff_pp": 1.47,
+      "wilcoxon_p": 0.9530131506284757
+    },
+    "in": {
+      "mean_label_pct": 0.63,
+      "mean_prose_pct": 4.07,
+      "paired_diff_pp": -3.43,
+      "wilcoxon_p": 4.76837158203125e-07
+    },
+    "ol": {
+      "mean_label_pct": 5.18,
+      "mean_prose_pct": 4.6,
+      "paired_diff_pp": 0.58,
+      "wilcoxon_p": 0.3792472495957817
+    },
+    "aiin": {
+      "mean_label_pct": 2.24,
+      "mean_prose_pct": 6.86,
+      "paired_diff_pp": -4.63,
+      "wilcoxon_p": 1.2442878820372383e-06
+    },
+    "ar": {
+      "mean_label_pct": 6.25,
+      "mean_prose_pct": 4.96,
+      "paired_diff_pp": 1.29,
+      "wilcoxon_p": 0.9524781714488618
+    }
+  },
+  "same_root_pos_hierarchy_currierB": {
+    "NONE": {
+      "n_roots": 81,
+      "mean_dpos": -0.0068,
+      "p": 0.564098598692418
+    },
+    "edy": {
+      "n_roots": 63,
+      "mean_dpos": 0.0195,
+      "p": 0.07620535189495932
+    },
+    "ey": {
+      "n_roots": 67,
+      "mean_dpos": -0.0444,
+      "p": 5.268425378061874e-06
+    },
+    "y": {
+      "n_roots": 78,
+      "mean_dpos": 0.0188,
+      "p": 0.3326667798871109
+    },
+    "in": {
+      "n_roots": 21,
+      "mean_dpos": -0.028,
+      "p": 0.27221012115478516
+    },
+    "ol": {
+      "n_roots": 49,
+      "mean_dpos": -0.0364,
+      "p": 0.07157415941166434
+    },
+    "aiin": {
+      "n_roots": 60,
+      "mean_dpos": -0.0253,
+      "p": 0.1203519021384789
+    },
+    "ar": {
+      "n_roots": 69,
+      "mean_dpos": -0.0325,
+      "p": 0.08671840384308642
+    }
+  },
+  "same_root_pos_hierarchy_currierA": {
+    "NONE": {
+      "n_roots": 67,
+      "mean_dpos": 0.001,
+      "p": 0.6386951542366199
+    },
+    "edy": {
+      "n_roots": 4,
+      "mean_dpos": null,
+      "p": 1.0
+    },
+    "ey": {
+      "n_roots": 47,
+      "mean_dpos": -0.0271,
+      "p": 0.004116891533115563
+    },
+    "y": {
+      "n_roots": 65,
+      "mean_dpos": 0.0421,
+      "p": 0.08507756373892843
+    },
+    "in": {
+      "n_roots": 21,
+      "mean_dpos": -0.0645,
+      "p": 0.02385425567626953
+    },
+    "ol": {
+      "n_roots": 49,
+      "mean_dpos": -0.0025,
+      "p": 0.21578718136627728
+    },
+    "aiin": {
+      "n_roots": 46,
+      "mean_dpos": 0.0293,
+      "p": 0.5659509632054949
+    },
+    "ar": {
+      "n_roots": 34,
+      "mean_dpos": -0.0214,
+      "p": 0.35160549916327
+    }
+  },
+  "within_folio_first_mention_order_top10": [
+    {
+      "pair": "aiin/edy",
+      "dominant_order": "edy -> aiin",
+      "n_tot": 234,
+      "obs_rate": 0.3376,
+      "freq_null_rate": 0.44,
+      "excess_z": -3.54,
+      "freq_ctrl_p": 0.000406331064840183
+    },
+    {
+      "pair": "edy/ey",
+      "dominant_order": "edy -> ey",
+      "n_tot": 418,
+      "obs_rate": 0.6627,
+      "freq_null_rate": 0.6065,
+      "excess_z": 2.6,
+      "freq_ctrl_p": 0.009293480365301468
+    },
+    {
+      "pair": "aiin/ar",
+      "dominant_order": "ar -> aiin",
+      "n_tot": 336,
+      "obs_rate": 0.4762,
+      "freq_null_rate": 0.5324,
+      "excess_z": -2.19,
+      "freq_ctrl_p": 0.02851409620779207
+    },
+    {
+      "pair": "NONE/ar",
+      "dominant_order": "ar -> NONE",
+      "n_tot": 185,
+      "obs_rate": 0.5243,
+      "freq_null_rate": 0.584,
+      "excess_z": -1.81,
+      "freq_ctrl_p": 0.06964516450382635
+    },
+    {
+      "pair": "ar/edy",
+      "dominant_order": "edy -> ar",
+      "n_tot": 267,
+      "obs_rate": 0.3071,
+      "freq_null_rate": 0.3544,
+      "excess_z": -1.78,
+      "freq_ctrl_p": 0.0754643716816584
+    },
+    {
+      "pair": "NONE/ol",
+      "dominant_order": "ol -> NONE",
+      "n_tot": 145,
+      "obs_rate": 0.531,
+      "freq_null_rate": 0.5826,
+      "excess_z": -1.44,
+      "freq_ctrl_p": 0.15049303256219004
+    },
+    {
+      "pair": "ar/ey",
+      "dominant_order": "ey -> ar",
+      "n_tot": 249,
+      "obs_rate": 0.4016,
+      "freq_null_rate": 0.4254,
+      "excess_z": -0.84,
+      "freq_ctrl_p": 0.4019745518389566
+    },
+    {
+      "pair": "NONE/in",
+      "dominant_order": "NONE -> in",
+      "n_tot": 52,
+      "obs_rate": 0.5,
+      "freq_null_rate": 0.4471,
+      "excess_z": 0.84,
+      "freq_ctrl_p": 0.4027387923680336
+    },
+    {
+      "pair": "NONE/edy",
+      "dominant_order": "edy -> NONE",
+      "n_tot": 66,
+      "obs_rate": 0.3182,
+      "freq_null_rate": 0.3608,
+      "excess_z": -0.82,
+      "freq_ctrl_p": 0.41457325282810276
+    },
+    {
+      "pair": "ol/y",
+      "dominant_order": "y -> ol",
+      "n_tot": 297,
+      "obs_rate": 0.5253,
+      "freq_null_rate": 0.5472,
+      "excess_z": -0.81,
+      "freq_ctrl_p": 0.4178946325618916
+    }
+  ],
+  "headline_metrics": {
+    "n_shared_label_prose_roots": 94,
+    "same_root_label_vs_prose_chi2": 171.23,
+    "same_root_label_vs_prose_p": 1.3784481669421134e-33,
+    "edy_label_minus_prose_pp": -3.0,
+    "aiin_label_minus_prose_pp": -4.63,
+    "in_label_minus_prose_pp": -3.43,
+    "n_sig_freq_ctrl_order_pairs_p001": 2,
+    "top_order_pair": "edy -> aiin",
+    "top_order_z": -3.54,
+    "top_order_p": 0.000406331064840183,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Across 94 IDENTICAL Stage-2 roots appearing in both diagram labels (@L*) and body prose (@P), suffix classifiers morph sharply (chi2 = 171.2, p = 1.38e-33): -aiin (-4.63pp, p=1.24e-06), -in (-3.43pp, p=4.77e-07), and -edy (-3.00pp, p=1.00e-04) drop sharply in labels while -y/-ar/-ol/NONE take over. Controlling for exact token frequency, 2 suffix pairs show significant within-folio ordering (top: edy -> aiin z=-3.54, p=0.000406)."
+}

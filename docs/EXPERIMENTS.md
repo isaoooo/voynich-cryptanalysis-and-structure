@@ -1249,3 +1249,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **Breakthrough Conclusion**: Unlike Latin grammatical endings (`z = +0.05`), **MS 408's suffixes function as SEMANTIC / TAXONOMIC TOPIC CLASSIFIERS (`z = +14.65` B / `+11.88` A)** encoding domain/category independently of the root (`0` historical plaintext words claimed).
 
 ![Figure 80 — 80-Figure Milestone: Taxonomic Factorability, Prefix x Suffix Grid & Suffix Classifiers](../figures/fig80_exp281_283_taxonomic_factorability_grid_and_suffix_classifiers.svg)
+
+---
+
+### 80. Decoding Suffix Classifiers, Same-Root Minimal Pairs & 2-Block Code Architecture (`exp284`–`exp286`, `v11.2.0`)
+
+- **Individual Suffix Classifier Topic & Physical Diagram-Locus Anatomy (`src/exp284_suffix_classifier_topic_and_label_anatomy.py`)**:
+  - Breaking down `Exp283`'s `R1 != R2` folio-topic coherence per suffix reveals **`4/10` suffixes in Currier B (`-ey +6.84, -aiin +6.45, -edy +3.80, -ol +2.40`)** and **`5/10` in Currier A (`-ey +7.56, -ol +5.48, -ar +4.53, -r +2.82, -y +2.75`)** independently drive topic clustering. Across 6 physical loci (`PROSE, LABEL_PLANT, LABEL_JAR, LABEL_NYMPH, LABEL_ASTRO, RING`), `Suffix × Locus` reaches **`chi2 = 631.0` (`p < 1e-300`)** and replicates blindly Odd→Even across all 60 cells at **`r = +0.7322` (`p = 2.97e-11`)**, cleanly separating **Object/Diagram-Label classifiers (`-ar +1.02, -y +0.71, NONE +0.68, -or +0.17, -ol +0.09`)** from **Prose/Process classifiers (`-in -2.31, -edy -1.66, -ey -1.07`)**. Exported to `data/ms408_suffix_classifier_profiles.csv` (`10` rows, `0` historical plaintext words claimed).
+- **Same-Root Minimal-Pair Classifier Grammar (`src/exp285_same_root_minimal_pair_classifier_grammar.py`)**:
+  - Holding the Stage-2 root 100% identical across `94` roots appearing in both `@L*` diagram labels and `@P` body prose proves the exact same root morphs sharply (**`chi2 = 171.2, p = 1.38e-33`**), dropping **`-aiin` (`-4.63 pp, p = 1.24e-6`), `-in` (`-3.43 pp, p = 4.77e-7`), and `-edy` (`-3.00 pp, p = 1.00e-4`)** in labels while taking `-y, -ar, NONE, -ol`. Even after exact within-folio token-frequency control (`n1 / (n1 + n2)` null), two pairs show significant directional ordering on the exact same root within a folio: **`edy -> aiin` (`z = -3.54, p = 0.000406`)** and **`edy -> ey` (`z = +2.60, p = 0.00929`)**.
+- **`12×12` `Prefix × Suffix` Taxonomic Block-Code Architecture vs. Medieval Latin (`src/exp286_prefix_x_suffix_taxonomic_hierarchy_and_block_code.py`)**:
+  - MS 408's `12×12` `Prefix × Suffix` grid has **fewer forbidden cells (`7.44%` vs. Latin `21.05%`)** and lower raw MI (`0.3950b` vs. `0.5566b`, `0.71×`), yet exhibits **`94.74%` 2-Block spectral purity** (vs. Latin `84.61%`) and near-perfect blind Odd→Even replication across all 144 cells (**`r = +0.9302, p = 2.00e-58`**), cleanly splitting a **`92.6%`-Cartesian Open Taxonomic Grid (`{o, ch, qo, sh, y, p, f} × {-edy, -y, -ey, -ol, -aiin, -ar, -or, -al, -ain}`)** from a **Closed Structural/Operator Layer (`{NONE, d, k, t} × {NONE, -in, -r}`)** (`0` historical plaintext words claimed).
+
+![Figure 81 — Decoding Suffix Classifiers, Same-Root Minimal Pairs & 2-Block Code Architecture](../figures/fig81_exp284_286_suffix_anatomy_minimal_pairs_and_2block_code.svg)

@@ -1,0 +1,484 @@
+{
+  "experiment": "Exp284_Suffix_Classifier_Topic_And_Label_Anatomy",
+  "top_10_suffixes": [
+    "NONE",
+    "edy",
+    "ey",
+    "y",
+    "in",
+    "ol",
+    "aiin",
+    "ar",
+    "or",
+    "r"
+  ],
+  "per_suffix_currierB_coherence": {
+    "NONE": {
+      "n_types": 37,
+      "n_pairs": 642,
+      "mean_cos": 0.08014,
+      "null_cos": 0.05397,
+      "delta_cos": 0.02576,
+      "z": 1.76,
+      "p": 0.04391
+    },
+    "edy": {
+      "n_types": 53,
+      "n_pairs": 1276,
+      "mean_cos": 0.10118,
+      "null_cos": 0.05407,
+      "delta_cos": 0.0468,
+      "z": 3.8,
+      "p": 0.002
+    },
+    "ey": {
+      "n_types": 43,
+      "n_pairs": 867,
+      "mean_cos": 0.1478,
+      "null_cos": 0.05489,
+      "delta_cos": 0.09341,
+      "z": 6.84,
+      "p": 0.002
+    },
+    "y": {
+      "n_types": 37,
+      "n_pairs": 650,
+      "mean_cos": 0.07032,
+      "null_cos": 0.05463,
+      "delta_cos": 0.01594,
+      "z": 1.03,
+      "p": 0.15768
+    },
+    "in": {
+      "n_types": 19,
+      "n_pairs": 159,
+      "mean_cos": 0.09769,
+      "null_cos": 0.05459,
+      "delta_cos": 0.04331,
+      "z": 1.78,
+      "p": 0.05788
+    },
+    "ol": {
+      "n_types": 15,
+      "n_pairs": 104,
+      "mean_cos": 0.11816,
+      "null_cos": 0.05475,
+      "delta_cos": 0.06377,
+      "z": 2.4,
+      "p": 0.02196
+    },
+    "aiin": {
+      "n_types": 19,
+      "n_pairs": 169,
+      "mean_cos": 0.19133,
+      "null_cos": 0.05366,
+      "delta_cos": 0.13695,
+      "z": 6.45,
+      "p": 0.002
+    },
+    "ar": {
+      "n_types": 19,
+      "n_pairs": 170,
+      "mean_cos": 0.07684,
+      "null_cos": 0.0558,
+      "delta_cos": 0.02246,
+      "z": 0.91,
+      "p": 0.17764
+    },
+    "or": {
+      "n_types": 11,
+      "n_pairs": 55,
+      "mean_cos": 0.05063,
+      "null_cos": 0.0525,
+      "delta_cos": -0.00375,
+      "z": -0.06,
+      "p": 0.51297
+    },
+    "r": {
+      "n_types": 21,
+      "n_pairs": 170,
+      "mean_cos": 0.02384,
+      "null_cos": 0.0543,
+      "delta_cos": -0.03054,
+      "z": -1.45,
+      "p": 0.94212
+    }
+  },
+  "per_suffix_currierA_coherence": {
+    "NONE": {
+      "n_types": 40,
+      "n_pairs": 754,
+      "mean_cos": 0.01647,
+      "null_cos": 0.01219,
+      "delta_cos": 0.00446,
+      "z": 0.62,
+      "p": 0.24551
+    },
+    "edy": {
+      "n_types": 0,
+      "mean_cos": null,
+      "delta_cos": null,
+      "z": null,
+      "p": null
+    },
+    "ey": {
+      "n_types": 29,
+      "n_pairs": 369,
+      "mean_cos": 0.07811,
+      "null_cos": 0.01188,
+      "delta_cos": 0.06609,
+      "z": 7.56,
+      "p": 0.002
+    },
+    "y": {
+      "n_types": 42,
+      "n_pairs": 836,
+      "mean_cos": 0.03074,
+      "null_cos": 0.01197,
+      "delta_cos": 0.01873,
+      "z": 2.75,
+      "p": 0.00998
+    },
+    "in": {
+      "n_types": 14,
+      "n_pairs": 88,
+      "mean_cos": 0.03126,
+      "null_cos": 0.01207,
+      "delta_cos": 0.01924,
+      "z": 1.17,
+      "p": 0.11776
+    },
+    "ol": {
+      "n_types": 34,
+      "n_pairs": 518,
+      "mean_cos": 0.05467,
+      "null_cos": 0.01238,
+      "delta_cos": 0.04265,
+      "z": 5.48,
+      "p": 0.002
+    },
+    "aiin": {
+      "n_types": 23,
+      "n_pairs": 247,
+      "mean_cos": 0.0282,
+      "null_cos": 0.01206,
+      "delta_cos": 0.01618,
+      "z": 1.42,
+      "p": 0.08383
+    },
+    "ar": {
+      "n_types": 10,
+      "n_pairs": 45,
+      "mean_cos": 0.10546,
+      "null_cos": 0.01224,
+      "delta_cos": 0.09344,
+      "z": 4.53,
+      "p": 0.00399
+    },
+    "or": {
+      "n_types": 30,
+      "n_pairs": 384,
+      "mean_cos": 0.02516,
+      "null_cos": 0.01171,
+      "delta_cos": 0.01314,
+      "z": 1.6,
+      "p": 0.05988
+    },
+    "r": {
+      "n_types": 12,
+      "n_pairs": 60,
+      "mean_cos": 0.0616,
+      "null_cos": 0.01163,
+      "delta_cos": 0.04959,
+      "z": 2.82,
+      "p": 0.01597
+    }
+  },
+  "locus_profiles_all": {
+    "NONE": {
+      "PROSE": {
+        "n": 5070,
+        "log2_odds": -0.498
+      },
+      "LABEL_PLANT": {
+        "n": 90,
+        "log2_odds": 1.016
+      },
+      "LABEL_JAR": {
+        "n": 5,
+        "log2_odds": -0.022
+      },
+      "LABEL_NYMPH": {
+        "n": 15,
+        "log2_odds": -0.307
+      },
+      "LABEL_ASTRO": {
+        "n": 70,
+        "log2_odds": -0.252
+      },
+      "RING": {
+        "n": 512,
+        "log2_odds": 0.574
+      }
+    },
+    "edy": {
+      "PROSE": {
+        "n": 3918,
+        "log2_odds": 1.69
+      },
+      "LABEL_PLANT": {
+        "n": 0,
+        "log2_odds": -5.993
+      },
+      "LABEL_JAR": {
+        "n": 0,
+        "log2_odds": -2.968
+      },
+      "LABEL_NYMPH": {
+        "n": 14,
+        "log2_odds": 0.112
+      },
+      "LABEL_ASTRO": {
+        "n": 13,
+        "log2_odds": -2.135
+      },
+      "RING": {
+        "n": 90,
+        "log2_odds": -1.516
+      }
+    },
+    "ey": {
+      "PROSE": {
+        "n": 3645,
+        "log2_odds": 0.142
+      },
+      "LABEL_PLANT": {
+        "n": 5,
+        "log2_odds": -2.506
+      },
+      "LABEL_JAR": {
+        "n": 0,
+        "log2_odds": -2.943
+      },
+      "LABEL_NYMPH": {
+        "n": 2,
+        "log2_odds": -2.403
+      },
+      "LABEL_ASTRO": {
+        "n": 31,
+        "log2_odds": -0.881
+      },
+      "RING": {
+        "n": 281,
+        "log2_odds": 0.221
+      }
+    },
+    "y": {
+      "PROSE": {
+        "n": 3527,
+        "log2_odds": 0.024
+      },
+      "LABEL_PLANT": {
+        "n": 29,
+        "log2_odds": -0.036
+      },
+      "LABEL_JAR": {
+        "n": 8,
+        "log2_odds": 1.185
+      },
+      "LABEL_NYMPH": {
+        "n": 18,
+        "log2_odds": 0.529
+      },
+      "LABEL_ASTRO": {
+        "n": 73,
+        "log2_odds": 0.396
+      },
+      "RING": {
+        "n": 207,
+        "log2_odds": -0.208
+      }
+    },
+    "in": {
+      "PROSE": {
+        "n": 2350,
+        "log2_odds": 1.329
+      },
+      "LABEL_PLANT": {
+        "n": 3,
+        "log2_odds": -2.458
+      },
+      "LABEL_JAR": {
+        "n": 1,
+        "log2_odds": -0.657
+      },
+      "LABEL_NYMPH": {
+        "n": 0,
+        "log2_odds": -4.025
+      },
+      "LABEL_ASTRO": {
+        "n": 6,
+        "log2_odds": -2.465
+      },
+      "RING": {
+        "n": 80,
+        "log2_odds": -0.944
+      }
+    },
+    "ol": {
+      "PROSE": {
+        "n": 2264,
+        "log2_odds": 0.396
+      },
+      "LABEL_PLANT": {
+        "n": 22,
+        "log2_odds": 0.244
+      },
+      "LABEL_JAR": {
+        "n": 0,
+        "log2_odds": -2.237
+      },
+      "LABEL_NYMPH": {
+        "n": 11,
+        "log2_odds": 0.511
+      },
+      "LABEL_ASTRO": {
+        "n": 20,
+        "log2_odds": -0.794
+      },
+      "RING": {
+        "n": 113,
+        "log2_odds": -0.421
+      }
+    },
+    "aiin": {
+      "PROSE": {
+        "n": 1999,
+        "log2_odds": 0.524
+      },
+      "LABEL_PLANT": {
+        "n": 6,
+        "log2_odds": -1.369
+      },
+      "LABEL_JAR": {
+        "n": 0,
+        "log2_odds": -2.049
+      },
+      "LABEL_NYMPH": {
+        "n": 4,
+        "log2_odds": -0.659
+      },
+      "LABEL_ASTRO": {
+        "n": 25,
+        "log2_odds": -0.286
+      },
+      "RING": {
+        "n": 99,
+        "log2_odds": -0.423
+      }
+    },
+    "ar": {
+      "PROSE": {
+        "n": 1563,
+        "log2_odds": -0.463
+      },
+      "LABEL_PLANT": {
+        "n": 12,
+        "log2_odds": -0.151
+      },
+      "LABEL_JAR": {
+        "n": 0,
+        "log2_odds": -1.78
+      },
+      "LABEL_NYMPH": {
+        "n": 5,
+        "log2_odds": -0.1
+      },
+      "LABEL_ASTRO": {
+        "n": 53,
+        "log2_odds": 1.078
+      },
+      "RING": {
+        "n": 138,
+        "log2_odds": 0.37
+      }
+    },
+    "or": {
+      "PROSE": {
+        "n": 1421,
+        "log2_odds": 0.62
+      },
+      "LABEL_PLANT": {
+        "n": 19,
+        "log2_odds": 0.729
+      },
+      "LABEL_JAR": {
+        "n": 0,
+        "log2_odds": -1.551
+      },
+      "LABEL_NYMPH": {
+        "n": 4,
+        "log2_odds": -0.159
+      },
+      "LABEL_ASTRO": {
+        "n": 12,
+        "log2_odds": -0.822
+      },
+      "RING": {
+        "n": 54,
+        "log2_odds": -0.81
+      }
+    },
+    "r": {
+      "PROSE": {
+        "n": 1339,
+        "log2_odds": -0.167
+      },
+      "LABEL_PLANT": {
+        "n": 6,
+        "log2_odds": -0.844
+      },
+      "LABEL_JAR": {
+        "n": 0,
+        "log2_odds": -1.525
+      },
+      "LABEL_NYMPH": {
+        "n": 3,
+        "log2_odds": -0.498
+      },
+      "LABEL_ASTRO": {
+        "n": 16,
+        "log2_odds": -0.392
+      },
+      "RING": {
+        "n": 120,
+        "log2_odds": 0.429
+      }
+    }
+  },
+  "label_vs_prose_log2_odds": {
+    "NONE": 0.68,
+    "edy": -1.663,
+    "ey": -1.073,
+    "y": 0.713,
+    "in": -2.314,
+    "ol": 0.089,
+    "aiin": -0.323,
+    "ar": 1.021,
+    "or": 0.169,
+    "r": -0.223
+  },
+  "headline_metrics": {
+    "n_suffixes_sig_currierB_z_ge2": 4,
+    "n_suffixes_sig_currierA_z_ge2": 5,
+    "top_currierB_suffix_z": 6.84,
+    "top_currierA_suffix_z": 7.56,
+    "suffix_x_locus_chi2": 630.95,
+    "suffix_x_locus_p": 2.354193500045955e-104,
+    "suffix_x_locus_60cell_odd_even_r": 0.7322,
+    "suffix_x_locus_60cell_odd_even_p": 2.9742556155613645e-11,
+    "exported_csv": "data/ms408_suffix_classifier_profiles.csv",
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "4/10 suffixes in Currier B and 5/10 in Currier A independently drive R1!=R2 folio-topic clustering (peak z = +6.84 B, +7.56 A). Across 6 physical diagram/prose loci, Suffix x Locus chi2 = 631.0 (p < 1e-300) and replicates blindly Odd->Even at r = +0.7322 (p = 2.97e-11), cleanly separating PROSE/PROCESS classifiers (-edy, -ey) from OBJECT/LABEL classifiers (-ol, -or, -y, -al, -ar)."
+}

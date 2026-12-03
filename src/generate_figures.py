@@ -8067,6 +8067,88 @@ def build_fig80_exp281_283(r281: dict, r282: dict, r283: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig81_exp284_286(r284: dict, r285: dict, r286: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 81: Individual Suffix Classifiers (Exp284), Same-Root Minimal Pairs (Exp285) & Prefix x Suffix Block-Code Architecture (Exp286)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 81 — Decoding Suffix Classifiers (Exp284), Same-Root Minimal Pairs (Exp285) &amp; 2-Block Code (Exp286)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Per-suffix R1!=R2 topic z &amp; diagram-locus mapping, exact same-root @L* vs @P morphing + flow, and 94.7% pure Prefix x Suffix 2-block code.</text>'
+    )
+
+    # Panel A (Top-Left): Exp284 Label-vs-Prose Log2 Odds & Per-Suffix R1!=R2 Topic Coherence
+    lines.append('  <rect x="24" y="68" width="424" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp284: Object/Label vs. Prose Classifiers</text>')
+    lp = r284["label_vs_prose_log2_odds"]
+    bars_a = [
+        ("-ar (Label +1.02 | A z=+4.5)", lp["ar"], "#16a34a"),
+        ("-y  (Label +0.71 | A z=+2.8)", lp["y"], "#059669"),
+        ("-ol (Label +0.09 | A z=+5.5)", lp["ol"], "#0284c7"),
+        ("-ey (Prose -1.07 | B +6.8/A +7.6)", lp["ey"], "#d97706"),
+        ("-edy (Prose -1.66 | B z=+3.8)", lp["edy"], "#dc2626"),
+        ("-in  (Prose -2.31 | Operator)", lp["in"], "#7c3aed"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_a):
+        y = 104 + idx * 22
+        bw = max(4.0, min(115.0, (abs(val) / 2.5) * 115.0))
+        lines.append(f'  <text x="38" y="{y + 12}" class="small">{lbl}</text>')
+        lines.append(f'  <rect x="235" y="{y}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{240 + bw:.1f}" y="{y + 12}" class="small">{val:+.2f}</text>')
+    m284 = r284["headline_metrics"]
+    lines.append(f'  <text x="38" y="256" class="small">60-cell Suffix x Locus Odd-&gt;Even r={m284["suffix_x_locus_60cell_odd_even_r"]:+.4f} (chi2={m284["suffix_x_locus_chi2"]:.0f}).</text>')
+
+    # Panel B (Top-Right): Exp285 Same-Root Minimal Pairs (@L* vs @P & Freq-Controlled Flow)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp285: Exact Same-Root Minimal Pairs (n=94)</text>')
+    m285 = r285["headline_metrics"]
+    bars_b = [
+        ("-aiin drop in @L* (p=1.2e-6)", abs(m285["aiin_label_minus_prose_pp"]), "#dc2626"),
+        ("-in   drop in @L* (p=4.8e-7)", abs(m285["in_label_minus_prose_pp"]), "#ea580c"),
+        ("-edy  drop in @L* (p=1.0e-4)", abs(m285["edy_label_minus_prose_pp"]), "#d97706"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_b):
+        y = 108 + idx * 28
+        bw = max(4.0, (val / 5.0) * 140.0)
+        lines.append(f'  <text x="480" y="{y + 12}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="680" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{686 + bw:.1f}" y="{y + 12}" class="small">-{val:.2f}pp</text>')
+    lines.append(f'  <text x="480" y="202" class="small">Same-Root @L* vs @P chi2 = {m285["same_root_label_vs_prose_chi2"]:.1f} (p = 1.4e-33)!</text>')
+    lines.append('  <text x="480" y="224" class="small">Freq-Controlled Within-Folio Flow (Exact Same Root):</text>')
+    lines.append(f'  <text x="480" y="244" class="small">edy -&gt; aiin (z={m285["top_order_z"]:+.2f}, p=4.1e-4) | edy -&gt; ey (z=+2.60, p=0.009)</text>')
+
+    # Panel C (Bottom): Exp286 12x12 Prefix x Suffix 2-Block Code Architecture vs. Medieval Latin
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp286: 12x12 Prefix x Suffix 2-Block Taxonomic Code vs. Medieval Latin (Celsus)</text>')
+    m286 = r286["headline_metrics"]
+    bars_c = [
+        ("MS 408 2-Block Spectral Purity", m286["ms408_block_purity_2cluster"] * 100.0, "#0f766e"),
+        ("Latin 2-Block Spectral Purity", m286["latin_block_purity_2cluster"] * 100.0, "#64748b"),
+        ("MS 408 144-Cell Odd->Even r", m286["ms408_144cell_odd_even_pmi_r"] * 100.0, "#2563eb"),
+        ("MS 408 Non-Forbidden Cells %", 100.0 - m286["ms408_forbidden_rate_pct"], "#16a34a"),
+        ("Latin Non-Forbidden Cells %", 100.0 - m286["latin_forbidden_rate_pct"], "#d97706"),
+    ]
+    for idx, (lbl, pct, col) in enumerate(bars_c):
+        y = 324 + idx * 28
+        bw = max(4.0, (pct / 100.0) * 135.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="220" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{226 + bw:.1f}" y="{y + 13}" class="small">{pct:.1f}%</text>')
+    lines.append('  <text x="455" y="346" class="label">Exact 2-Block Super-Division (94.74% Pure):</text>')
+    lines.append('  <text x="455" y="372" class="small">Block 0 (Open Taxonomic Grid — 92.6% Cartesian):</text>')
+    lines.append('  <text x="455" y="392" class="small">  {o,ch,qo,sh,y,p,f} x {-edy,-y,-ey,-ol,-aiin,-ar,-or,-al}</text>')
+    lines.append('  <text x="455" y="418" class="small">Block 1 (Closed Structural/Operator Layer):</text>')
+    lines.append('  <text x="455" y="438" class="small">  {NONE,d,k,t} x {NONE,-in,-r}  (p=2.0e-58 Odd-&gt;Even)</text>')
+    lines.append('  <text x="38" y="486" class="small">v11.2.0: 286 experiments, 81 figures, 426 primary tests (276/280 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 unproven plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8339,6 +8421,9 @@ def generate_figures() -> list[Path]:
     r281 = json.loads((RESULTS_DIR / "exp281_taxonomic_code_factorability_decomposition.json").read_text(encoding="utf-8"))
     r282 = json.loads((RESULTS_DIR / "exp282_prefix_x_suffix_taxonomic_table_atlas.json").read_text(encoding="utf-8"))
     r283 = json.loads((RESULTS_DIR / "exp283_taxonomic_prefix_semantic_coherence_test.json").read_text(encoding="utf-8"))
+    r284 = json.loads((RESULTS_DIR / "exp284_suffix_classifier_topic_and_label_anatomy.json").read_text(encoding="utf-8"))
+    r285 = json.loads((RESULTS_DIR / "exp285_same_root_minimal_pair_classifier_grammar.json").read_text(encoding="utf-8"))
+    r286 = json.loads((RESULTS_DIR / "exp286_prefix_x_suffix_taxonomic_hierarchy_and_block_code.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8421,6 +8506,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig78_exp275_277_affix_swaps_f57v_wheel_and_2x2_herbal_showdown.svg", build_fig78_exp275_277(r275, r276, r277)),
         (FIGURES_DIR / "fig79_exp278_280_suffix_allomorphs_botanical_cribs_and_3way_verdict.svg", build_fig79_exp278_280(r278, r279, r280)),
         (FIGURES_DIR / "fig80_exp281_283_taxonomic_factorability_grid_and_suffix_classifiers.svg", build_fig80_exp281_283(r281, r282, r283)),
+        (FIGURES_DIR / "fig81_exp284_286_suffix_anatomy_minimal_pairs_and_2block_code.svg", build_fig81_exp284_286(r284, r285, r286)),
     ]
     written = []
     for path, content in outputs:

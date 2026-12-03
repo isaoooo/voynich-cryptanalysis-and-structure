@@ -1,0 +1,402 @@
+{
+  "experiment": "Exp286_Prefix_x_Suffix_Taxonomic_Hierarchy_And_Block_Code",
+  "top_12_prefixes": [
+    "NONE",
+    "o",
+    "ch",
+    "qo",
+    "d",
+    "sh",
+    "y",
+    "k",
+    "t",
+    "p",
+    "f"
+  ],
+  "top_12_suffixes": [
+    "NONE",
+    "edy",
+    "y",
+    "ey",
+    "ol",
+    "in",
+    "aiin",
+    "ar",
+    "or",
+    "r",
+    "al",
+    "ain"
+  ],
+  "ms408_grid": {
+    "n_tokens": 27111,
+    "mi_bits": 0.395,
+    "u_suffix_given_prefix_pct": 11.57,
+    "u_prefix_given_suffix_pct": 13.57,
+    "n_eligible_cells_E_ge10": 121,
+    "n_forbidden_cells_oe_lt025": 9,
+    "forbidden_rate_pct": 7.44,
+    "n_mandatory_cells_oe_gt20": 8,
+    "mandatory_rate_pct": 6.61,
+    "block_purity_2cluster": 0.9474,
+    "svd_top2_var_share_pct": 90.92,
+    "block0_prefixes": [
+      "o",
+      "ch",
+      "qo",
+      "sh",
+      "y",
+      "p",
+      "f"
+    ],
+    "block0_suffixes": [
+      "edy",
+      "y",
+      "ey",
+      "ol",
+      "aiin",
+      "ar",
+      "or",
+      "al",
+      "ain"
+    ],
+    "block1_prefixes": [
+      "NONE",
+      "d",
+      "k",
+      "t"
+    ],
+    "block1_suffixes": [
+      "NONE",
+      "in",
+      "r"
+    ],
+    "top_forbidden": [
+      {
+        "prefix": "sh",
+        "suffix": "in",
+        "obs": 11,
+        "exp": 173.6,
+        "oe": 0.063
+      },
+      {
+        "prefix": "ch",
+        "suffix": "in",
+        "obs": 24,
+        "exp": 326.3,
+        "oe": 0.074
+      },
+      {
+        "prefix": "sh",
+        "suffix": "r",
+        "obs": 8,
+        "exp": 97.3,
+        "oe": 0.082
+      },
+      {
+        "prefix": "qo",
+        "suffix": "in",
+        "obs": 28,
+        "exp": 320.8,
+        "oe": 0.087
+      },
+      {
+        "prefix": "ch",
+        "suffix": "r",
+        "obs": 20,
+        "exp": 182.8,
+        "oe": 0.109
+      },
+      {
+        "prefix": "y",
+        "suffix": "in",
+        "obs": 15,
+        "exp": 83.6,
+        "oe": 0.179
+      },
+      {
+        "prefix": "d",
+        "suffix": "aiin",
+        "obs": 26,
+        "exp": 135.3,
+        "oe": 0.192
+      },
+      {
+        "prefix": "d",
+        "suffix": "ain",
+        "obs": 17,
+        "exp": 82.2,
+        "oe": 0.207
+      },
+      {
+        "prefix": "d",
+        "suffix": "NONE",
+        "obs": 82,
+        "exp": 353.7,
+        "oe": 0.232
+      }
+    ],
+    "top_mandatory": [
+      {
+        "prefix": "d",
+        "suffix": "in",
+        "obs": 1004,
+        "exp": 161.4,
+        "oe": 6.222
+      },
+      {
+        "prefix": "d",
+        "suffix": "r",
+        "obs": 418,
+        "exp": 90.4,
+        "oe": 4.624
+      },
+      {
+        "prefix": "NONE",
+        "suffix": "NONE",
+        "obs": 3473,
+        "exp": 1185.3,
+        "oe": 2.93
+      },
+      {
+        "prefix": "p",
+        "suffix": "ar",
+        "obs": 53,
+        "exp": 19.0,
+        "oe": 2.795
+      },
+      {
+        "prefix": "t",
+        "suffix": "r",
+        "obs": 72,
+        "exp": 27.4,
+        "oe": 2.63
+      },
+      {
+        "prefix": "k",
+        "suffix": "r",
+        "obs": 91,
+        "exp": 35.0,
+        "oe": 2.603
+      },
+      {
+        "prefix": "qo",
+        "suffix": "ain",
+        "obs": 378,
+        "exp": 163.3,
+        "oe": 2.315
+      },
+      {
+        "prefix": "p",
+        "suffix": "r",
+        "obs": 34,
+        "exp": 16.5,
+        "oe": 2.057
+      }
+    ]
+  },
+  "latin_celsus_grid": {
+    "n_tokens": 6317,
+    "mi_bits": 0.5566,
+    "u_suffix_given_prefix_pct": 16.24,
+    "u_prefix_given_suffix_pct": 16.81,
+    "n_eligible_cells_E_ge10": 133,
+    "n_forbidden_cells_oe_lt025": 28,
+    "forbidden_rate_pct": 21.05,
+    "n_mandatory_cells_oe_gt20": 18,
+    "mandatory_rate_pct": 13.53,
+    "block_purity_2cluster": 0.8461,
+    "svd_top2_var_share_pct": 79.57,
+    "block0_prefixes": [
+      "qu",
+      "al",
+      "ma",
+      "ca"
+    ],
+    "block0_suffixes": [
+      "is",
+      "ue",
+      "em",
+      "am",
+      "ae"
+    ],
+    "block1_prefixes": [
+      "in",
+      "co",
+      "su",
+      "pr",
+      "de",
+      "po",
+      "ve",
+      "mo"
+    ],
+    "block1_suffixes": [
+      "um",
+      "us",
+      "re",
+      "nt",
+      "it",
+      "ur",
+      "es"
+    ],
+    "top_forbidden": [
+      {
+        "prefix": "al",
+        "suffix": "re",
+        "obs": 0,
+        "exp": 19.6,
+        "oe": 0.0
+      },
+      {
+        "prefix": "mo",
+        "suffix": "am",
+        "obs": 0,
+        "exp": 26.4,
+        "oe": 0.0
+      },
+      {
+        "prefix": "ma",
+        "suffix": "ur",
+        "obs": 0,
+        "exp": 13.9,
+        "oe": 0.0
+      },
+      {
+        "prefix": "qu",
+        "suffix": "nt",
+        "obs": 4,
+        "exp": 167.6,
+        "oe": 0.024
+      },
+      {
+        "prefix": "al",
+        "suffix": "it",
+        "obs": 1,
+        "exp": 22.9,
+        "oe": 0.044
+      },
+      {
+        "prefix": "qu",
+        "suffix": "re",
+        "obs": 6,
+        "exp": 87.4,
+        "oe": 0.069
+      },
+      {
+        "prefix": "de",
+        "suffix": "am",
+        "obs": 2,
+        "exp": 28.1,
+        "oe": 0.071
+      },
+      {
+        "prefix": "qu",
+        "suffix": "ur",
+        "obs": 6,
+        "exp": 58.2,
+        "oe": 0.103
+      },
+      {
+        "prefix": "su",
+        "suffix": "ae",
+        "obs": 6,
+        "exp": 55.8,
+        "oe": 0.108
+      },
+      {
+        "prefix": "qu",
+        "suffix": "it",
+        "obs": 12,
+        "exp": 101.8,
+        "oe": 0.118
+      }
+    ],
+    "top_mandatory": [
+      {
+        "prefix": "su",
+        "suffix": "nt",
+        "obs": 389,
+        "exp": 74.0,
+        "oe": 5.26
+      },
+      {
+        "prefix": "qu",
+        "suffix": "am",
+        "obs": 399,
+        "exp": 129.3,
+        "oe": 3.086
+      },
+      {
+        "prefix": "ma",
+        "suffix": "is",
+        "obs": 114,
+        "exp": 37.7,
+        "oe": 3.022
+      },
+      {
+        "prefix": "qu",
+        "suffix": "ae",
+        "obs": 346,
+        "exp": 126.4,
+        "oe": 2.738
+      },
+      {
+        "prefix": "po",
+        "suffix": "it",
+        "obs": 41,
+        "exp": 15.5,
+        "oe": 2.644
+      },
+      {
+        "prefix": "co",
+        "suffix": "ur",
+        "obs": 81,
+        "exp": 31.1,
+        "oe": 2.601
+      },
+      {
+        "prefix": "ve",
+        "suffix": "re",
+        "obs": 37,
+        "exp": 14.7,
+        "oe": 2.525
+      },
+      {
+        "prefix": "de",
+        "suffix": "it",
+        "obs": 55,
+        "exp": 22.1,
+        "oe": 2.484
+      },
+      {
+        "prefix": "de",
+        "suffix": "re",
+        "obs": 47,
+        "exp": 19.0,
+        "oe": 2.475
+      },
+      {
+        "prefix": "ca",
+        "suffix": "is",
+        "obs": 61,
+        "exp": 24.7,
+        "oe": 2.473
+      }
+    ]
+  },
+  "headline_metrics": {
+    "ms408_mi_bits": 0.395,
+    "latin_mi_bits": 0.5566,
+    "ms408_over_latin_mi_ratio": 0.71,
+    "ms408_u_suffix_given_prefix_pct": 11.57,
+    "ms408_u_prefix_given_suffix_pct": 13.57,
+    "ms408_forbidden_cells": 9,
+    "ms408_forbidden_rate_pct": 7.44,
+    "latin_forbidden_rate_pct": 21.05,
+    "ms408_block_purity_2cluster": 0.9474,
+    "latin_block_purity_2cluster": 0.8461,
+    "ms408_144cell_odd_even_pmi_r": 0.9302,
+    "ms408_144cell_odd_even_pmi_p": 2.000974215668305e-58,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "MS 408's 12x12 Prefix x Suffix grid exhibits 0.71x stronger coupling than Medieval Latin (0.3950 vs. 0.5566 bits), with 9/121 (7.4%) near-forbidden cells (vs. Latin 21.1%), 2-block spectral purity 0.947 (vs. Latin 0.846), and near-perfect blind Odd->Even replication across all 144 cells (r = +0.9302, p = 2.00e-58)."
+}

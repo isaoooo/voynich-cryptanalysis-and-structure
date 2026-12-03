@@ -255,6 +255,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r279 = load("exp279_concrete_botanical_folio_crib_attack.json")
     r282 = load("exp282_prefix_x_suffix_taxonomic_table_atlas.json")
     r283 = load("exp283_taxonomic_prefix_semantic_coherence_test.json")
+    r284 = load("exp284_suffix_classifier_topic_and_label_anatomy.json")
+    r285 = load("exp285_same_root_minimal_pair_classifier_grammar.json")
+    r286 = load("exp286_prefix_x_suffix_taxonomic_hierarchy_and_block_code.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -678,6 +681,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp283_currierA_suffix_diff_root_topic_perm", "positive_claim", float(r283["headline_metrics"]["currierA_suffix_diff_root_p"])),
         ("exp283_currierA_prefix_diff_root_topic_perm", "positive_claim", float(r283["headline_metrics"]["currierA_prefix_diff_root_p"])),
         ("exp283_currierB_prefix_diff_root_topic_perm", "positive_claim", float(r283["headline_metrics"]["currierB_prefix_diff_root_p"])),
+        ("exp284_suffix_x_locus_60cell_odd_even_spearman", "positive_claim", float(r284["headline_metrics"]["suffix_x_locus_60cell_odd_even_p"])),
+        ("exp284_suffix_x_locus_chi2", "positive_claim", max(float(r284["headline_metrics"]["suffix_x_locus_p"]), 1e-300)),
+        ("exp285_same_root_label_vs_prose_chi2", "positive_claim", max(float(r285["headline_metrics"]["same_root_label_vs_prose_p"]), 1e-300)),
+        ("exp285_same_root_edy_before_aiin_freq_ctrl", "positive_claim", float(r285["headline_metrics"]["top_order_p"])),
+        ("exp286_prefix_x_suffix_144cell_odd_even_spearman", "positive_claim", float(r286["headline_metrics"]["ms408_144cell_odd_even_pmi_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

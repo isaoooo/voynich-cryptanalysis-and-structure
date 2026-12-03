@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 81: Individual Suffix Classifiers (Exp284), Same-Root Minimal Pairs (Exp285) &amp; Prefix x Suffix Block-Code Architecture (Exp286)">
+  <title>Figure 81: Individual Suffix Classifiers (Exp284), Same-Root Minimal Pairs (Exp285) &amp; Prefix x Suffix Block-Code Architecture (Exp286)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 81 — Decoding Suffix Classifiers (Exp284), Same-Root Minimal Pairs (Exp285) &amp; 2-Block Code (Exp286)</text>
+  <text x="28" y="53" class="note">Per-suffix R1!=R2 topic z &amp; diagram-locus mapping, exact same-root @L* vs @P morphing + flow, and 94.7% pure Prefix x Suffix 2-block code.</text>
+  <rect x="24" y="68" width="424" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp284: Object/Label vs. Prose Classifiers</text>
+  <text x="38" y="116" class="small">-ar (Label +1.02 | A z=+4.5)</text>
+  <rect x="235" y="104" width="47.0" height="14" rx="3" fill="#16a34a"/>
+  <text x="287.0" y="116" class="small">+1.02</text>
+  <text x="38" y="138" class="small">-y  (Label +0.71 | A z=+2.8)</text>
+  <rect x="235" y="126" width="32.8" height="14" rx="3" fill="#059669"/>
+  <text x="272.8" y="138" class="small">+0.71</text>
+  <text x="38" y="160" class="small">-ol (Label +0.09 | A z=+5.5)</text>
+  <rect x="235" y="148" width="4.1" height="14" rx="3" fill="#0284c7"/>
+  <text x="244.1" y="160" class="small">+0.09</text>
+  <text x="38" y="182" class="small">-ey (Prose -1.07 | B +6.8/A +7.6)</text>
+  <rect x="235" y="170" width="49.4" height="14" rx="3" fill="#d97706"/>
+  <text x="289.4" y="182" class="small">-1.07</text>
+  <text x="38" y="204" class="small">-edy (Prose -1.66 | B z=+3.8)</text>
+  <rect x="235" y="192" width="76.5" height="14" rx="3" fill="#dc2626"/>
+  <text x="316.5" y="204" class="small">-1.66</text>
+  <text x="38" y="226" class="small">-in  (Prose -2.31 | Operator)</text>
+  <rect x="235" y="214" width="106.4" height="14" rx="3" fill="#7c3aed"/>
+  <text x="346.4" y="226" class="small">-2.31</text>
+  <text x="38" y="256" class="small">60-cell Suffix x Locus Odd-&gt;Even r=+0.7322 (chi2=631).</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp285: Exact Same-Root Minimal Pairs (n=94)</text>
+  <text x="480" y="120" class="label">-aiin drop in @L* (p=1.2e-6)</text>
+  <rect x="680" y="108" width="129.6" height="16" rx="3" fill="#dc2626"/>
+  <text x="815.6" y="120" class="small">-4.63pp</text>
+  <text x="480" y="148" class="label">-in   drop in @L* (p=4.8e-7)</text>
+  <rect x="680" y="136" width="96.0" height="16" rx="3" fill="#ea580c"/>
+  <text x="782.0" y="148" class="small">-3.43pp</text>
+  <text x="480" y="176" class="label">-edy  drop in @L* (p=1.0e-4)</text>
+  <rect x="680" y="164" width="84.0" height="16" rx="3" fill="#d97706"/>
+  <text x="770.0" y="176" class="small">-3.00pp</text>
+  <text x="480" y="202" class="small">Same-Root @L* vs @P chi2 = 171.2 (p = 1.4e-33)!</text>
+  <text x="480" y="224" class="small">Freq-Controlled Within-Folio Flow (Exact Same Root):</text>
+  <text x="480" y="244" class="small">edy -&gt; aiin (z=-3.54, p=4.1e-4) | edy -&gt; ey (z=+2.60, p=0.009)</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp286: 12x12 Prefix x Suffix 2-Block Taxonomic Code vs. Medieval Latin (Celsus)</text>
+  <text x="38" y="337" class="label">MS 408 2-Block Spectral Purity</text>
+  <rect x="220" y="324" width="127.9" height="16" rx="3" fill="#0f766e"/>
+  <text x="353.9" y="337" class="small">94.7%</text>
+  <text x="38" y="365" class="label">Latin 2-Block Spectral Purity</text>
+  <rect x="220" y="352" width="114.2" height="16" rx="3" fill="#64748b"/>
+  <text x="340.2" y="365" class="small">84.6%</text>
+  <text x="38" y="393" class="label">MS 408 144-Cell Odd->Even r</text>
+  <rect x="220" y="380" width="125.6" height="16" rx="3" fill="#2563eb"/>
+  <text x="351.6" y="393" class="small">93.0%</text>
+  <text x="38" y="421" class="label">MS 408 Non-Forbidden Cells %</text>
+  <rect x="220" y="408" width="125.0" height="16" rx="3" fill="#16a34a"/>
+  <text x="351.0" y="421" class="small">92.6%</text>
+  <text x="38" y="449" class="label">Latin Non-Forbidden Cells %</text>
+  <rect x="220" y="436" width="106.6" height="16" rx="3" fill="#d97706"/>
+  <text x="332.6" y="449" class="small">79.0%</text>
+  <text x="455" y="346" class="label">Exact 2-Block Super-Division (94.74% Pure):</text>
+  <text x="455" y="372" class="small">Block 0 (Open Taxonomic Grid — 92.6% Cartesian):</text>
+  <text x="455" y="392" class="small">  {o,ch,qo,sh,y,p,f} x {-edy,-y,-ey,-ol,-aiin,-ar,-or,-al}</text>
+  <text x="455" y="418" class="small">Block 1 (Closed Structural/Operator Layer):</text>
+  <text x="455" y="438" class="small">  {NONE,d,k,t} x {NONE,-in,-r}  (p=2.0e-58 Odd-&gt;Even)</text>
+  <text x="38" y="486" class="small">v11.2.0: 286 experiments, 81 figures, 426 primary tests (276/280 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 unproven plaintext words claimed.</text>
+</svg>
