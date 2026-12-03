@@ -1684,3 +1684,15 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Across `206` prose folios, `G:p + G:f` tracks paragraph-start density (`r = +0.264, p = 1.28e-4`), whereas `S:m` is independent of `1 / line_len` (`r = +0.107, p = 0.126`). On **`f3r` (`#2 / 224`)**, `S:m` hits `12.3%` with **`79%` occurring inside the line** (vs `0%` interior on `f4r`/`f41r`/`f65v`).
 
 ![Figure 110 — 110-Fig Milestone: f66r Bi-Register Split, Universal Labels V:a+P:o Law & f3r](../figures/fig110_exp372_374_110fig_milestone_f66r_biregister_labels_va_and_f3r.svg)
+
+
+## Section 110: Interior `-m` Clause-Reset Falsification, Full-MS Bi-Register Scan & 25-Pair 5-Dial Transition Matrix (`exp375`–`exp377`, `v14.1.0`)
+
+- **Experiment 375 — Interior-Line `-m` Audit & Clause-Reset Test (`src/exp375_f3r_interior_m_anomaly_and_all_ms408_interior_m_audit.py`)**:
+  - `f3r` is genuinely singular for interior-line `-m` (`16 / 22 = 72.7%` vs corpus `30.16%`, `OR = 6.50, p = 3.80e-5`). However, tokens immediately following interior `-m` (`n = 272`) do **NOT** reset to Line-Initial (`L2 = 0.3084` to Line-Initial vs `0.1912` to Ordinary Medial; `G:p` drops `0.74% vs 3.33%`, `P:ch` rises `24.26% vs 16.82%, p = 0.0019`).
+- **Experiment 376 — Full-Manuscript Bi-Register Folio Scanner (`src/exp376_cross_section_bi_register_pages_and_currierAB_bridge_audit.py`)**:
+  - Across `28` folios with `>= 10` labels & `>= 30` prose tokens, exactly `2 / 28` cross the Currier A/B boundary at BH-FDR < 0.05: **`f66r` (`L = +0.636` vs `P = -0.773, q < 1e-4`)** and **`f68v3` (`L = -0.766` vs `P = +0.180, q = 0.0067`)**. Within prose (`85` folios `>= 3` paras), `14 / 85` show paragraph shifts (`FDR < 0.05`), with **`f75r` (`-2.63..+0.36, q = 0.0029`)** and **`f3r` (`-0.38..+1.09, q = 0.0374`)** crossing zero.
+- **Experiment 377 — Complete `5 × 5 = 25`-Pair Cross-Word 5-Dial Transition Matrix (`src/exp377_5dial_bigram_transition_grammar_and_markov_predictability.py`)**:
+  - Across `30,707` within-line vs `3,345` mid-paragraph wrap bigrams (`0.8032 b` inline vs `0.1734 b` wrap = `21.6%` overall retention), the 25-pair matrix cleanly separates **Local Syntax resetting at every line wrap** (`S->G 0.0%`, `RF->P 6.0%`, `S->P 7.9%` retention) from **Cross-Line Topic Harmony** (`RF->RF 37.3%`, `S->RF 26.5%`, `S->S 20.9%` retention).
+
+![Figure 111 — Interior -m Audit, Bi-Register Scan & 25-Pair 5-Dial Transition Matrix](../figures/fig111_exp375_377_interior_m_biregister_scan_and_25pair_5dial_matrix.svg)

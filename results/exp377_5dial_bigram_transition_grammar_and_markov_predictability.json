@@ -1,0 +1,264 @@
+{
+  "experiment": "Exp377",
+  "n_inline_bigrams": 30707,
+  "n_midpara_wrap_bigrams": 3345,
+  "total_25pair_inline_mi_bits": 0.8032,
+  "total_25pair_wrap_mi_bits": 0.1734,
+  "overall_wrap_retention_pct": 21.6,
+  "key_channels": {
+    "S_to_P_domino": {
+      "transition": "S_t -> P_t+1",
+      "from_dial": "S",
+      "to_dial": "P",
+      "inline_mi_bits": 0.12906,
+      "wrap_mi_bits": 0.01022,
+      "wrap_retention_pct": 7.9,
+      "inline_minus_wrap_bits": 0.11884
+    },
+    "P_to_P_harmony": {
+      "transition": "P_t -> P_t+1",
+      "from_dial": "P",
+      "to_dial": "P",
+      "inline_mi_bits": 0.04445,
+      "wrap_mi_bits": 0.00695,
+      "wrap_retention_pct": 15.6,
+      "inline_minus_wrap_bits": 0.0375
+    },
+    "S_to_S_harmony": {
+      "transition": "S_t -> S_t+1",
+      "from_dial": "S",
+      "to_dial": "S",
+      "inline_mi_bits": 0.09418,
+      "wrap_mi_bits": 0.01971,
+      "wrap_retention_pct": 20.9,
+      "inline_minus_wrap_bits": 0.07446
+    }
+  },
+  "all_25_transitions_sorted": [
+    {
+      "transition": "S_t -> P_t+1",
+      "from_dial": "S",
+      "to_dial": "P",
+      "inline_mi_bits": 0.12906,
+      "wrap_mi_bits": 0.01022,
+      "wrap_retention_pct": 7.9,
+      "inline_minus_wrap_bits": 0.11884
+    },
+    {
+      "transition": "S_t -> S_t+1",
+      "from_dial": "S",
+      "to_dial": "S",
+      "inline_mi_bits": 0.09418,
+      "wrap_mi_bits": 0.01971,
+      "wrap_retention_pct": 20.9,
+      "inline_minus_wrap_bits": 0.07446
+    },
+    {
+      "transition": "S_t -> RF_t+1",
+      "from_dial": "S",
+      "to_dial": "RF",
+      "inline_mi_bits": 0.07193,
+      "wrap_mi_bits": 0.01908,
+      "wrap_retention_pct": 26.5,
+      "inline_minus_wrap_bits": 0.05284
+    },
+    {
+      "transition": "RF_t -> P_t+1",
+      "from_dial": "RF",
+      "to_dial": "P",
+      "inline_mi_bits": 0.06615,
+      "wrap_mi_bits": 0.00395,
+      "wrap_retention_pct": 6.0,
+      "inline_minus_wrap_bits": 0.0622
+    },
+    {
+      "transition": "RF_t -> RF_t+1",
+      "from_dial": "RF",
+      "to_dial": "RF",
+      "inline_mi_bits": 0.04727,
+      "wrap_mi_bits": 0.01764,
+      "wrap_retention_pct": 37.3,
+      "inline_minus_wrap_bits": 0.02963
+    },
+    {
+      "transition": "P_t -> P_t+1",
+      "from_dial": "P",
+      "to_dial": "P",
+      "inline_mi_bits": 0.04445,
+      "wrap_mi_bits": 0.00695,
+      "wrap_retention_pct": 15.6,
+      "inline_minus_wrap_bits": 0.0375
+    },
+    {
+      "transition": "S_t -> G_t+1",
+      "from_dial": "S",
+      "to_dial": "G",
+      "inline_mi_bits": 0.04253,
+      "wrap_mi_bits": 0.0,
+      "wrap_retention_pct": 0.0,
+      "inline_minus_wrap_bits": 0.04253
+    },
+    {
+      "transition": "RF_t -> S_t+1",
+      "from_dial": "RF",
+      "to_dial": "S",
+      "inline_mi_bits": 0.03682,
+      "wrap_mi_bits": 0.00513,
+      "wrap_retention_pct": 13.9,
+      "inline_minus_wrap_bits": 0.0317
+    },
+    {
+      "transition": "RF_t -> G_t+1",
+      "from_dial": "RF",
+      "to_dial": "G",
+      "inline_mi_bits": 0.02808,
+      "wrap_mi_bits": 0.00211,
+      "wrap_retention_pct": 7.5,
+      "inline_minus_wrap_bits": 0.02597
+    },
+    {
+      "transition": "G_t -> G_t+1",
+      "from_dial": "G",
+      "to_dial": "G",
+      "inline_mi_bits": 0.02764,
+      "wrap_mi_bits": 0.0004,
+      "wrap_retention_pct": 1.4,
+      "inline_minus_wrap_bits": 0.02724
+    },
+    {
+      "transition": "S_t -> V_t+1",
+      "from_dial": "S",
+      "to_dial": "V",
+      "inline_mi_bits": 0.02624,
+      "wrap_mi_bits": 0.01227,
+      "wrap_retention_pct": 46.7,
+      "inline_minus_wrap_bits": 0.01398
+    },
+    {
+      "transition": "V_t -> P_t+1",
+      "from_dial": "V",
+      "to_dial": "P",
+      "inline_mi_bits": 0.02449,
+      "wrap_mi_bits": 0.00199,
+      "wrap_retention_pct": 8.1,
+      "inline_minus_wrap_bits": 0.0225
+    },
+    {
+      "transition": "P_t -> RF_t+1",
+      "from_dial": "P",
+      "to_dial": "RF",
+      "inline_mi_bits": 0.02029,
+      "wrap_mi_bits": 0.00773,
+      "wrap_retention_pct": 38.1,
+      "inline_minus_wrap_bits": 0.01256
+    },
+    {
+      "transition": "P_t -> S_t+1",
+      "from_dial": "P",
+      "to_dial": "S",
+      "inline_mi_bits": 0.01963,
+      "wrap_mi_bits": 0.01625,
+      "wrap_retention_pct": 82.8,
+      "inline_minus_wrap_bits": 0.00338
+    },
+    {
+      "transition": "RF_t -> V_t+1",
+      "from_dial": "RF",
+      "to_dial": "V",
+      "inline_mi_bits": 0.01937,
+      "wrap_mi_bits": 0.00998,
+      "wrap_retention_pct": 51.6,
+      "inline_minus_wrap_bits": 0.00938
+    },
+    {
+      "transition": "P_t -> G_t+1",
+      "from_dial": "P",
+      "to_dial": "G",
+      "inline_mi_bits": 0.01686,
+      "wrap_mi_bits": 0.00057,
+      "wrap_retention_pct": 3.4,
+      "inline_minus_wrap_bits": 0.0163
+    },
+    {
+      "transition": "G_t -> RF_t+1",
+      "from_dial": "G",
+      "to_dial": "RF",
+      "inline_mi_bits": 0.01568,
+      "wrap_mi_bits": 0.00084,
+      "wrap_retention_pct": 5.4,
+      "inline_minus_wrap_bits": 0.01484
+    },
+    {
+      "transition": "G_t -> P_t+1",
+      "from_dial": "G",
+      "to_dial": "P",
+      "inline_mi_bits": 0.01456,
+      "wrap_mi_bits": 0.00509,
+      "wrap_retention_pct": 35.0,
+      "inline_minus_wrap_bits": 0.00947
+    },
+    {
+      "transition": "V_t -> RF_t+1",
+      "from_dial": "V",
+      "to_dial": "RF",
+      "inline_mi_bits": 0.01101,
+      "wrap_mi_bits": 0.0053,
+      "wrap_retention_pct": 48.2,
+      "inline_minus_wrap_bits": 0.0057
+    },
+    {
+      "transition": "V_t -> S_t+1",
+      "from_dial": "V",
+      "to_dial": "S",
+      "inline_mi_bits": 0.01078,
+      "wrap_mi_bits": 0.00769,
+      "wrap_retention_pct": 71.4,
+      "inline_minus_wrap_bits": 0.00308
+    },
+    {
+      "transition": "P_t -> V_t+1",
+      "from_dial": "P",
+      "to_dial": "V",
+      "inline_mi_bits": 0.01035,
+      "wrap_mi_bits": 0.00336,
+      "wrap_retention_pct": 32.5,
+      "inline_minus_wrap_bits": 0.00699
+    },
+    {
+      "transition": "G_t -> S_t+1",
+      "from_dial": "G",
+      "to_dial": "S",
+      "inline_mi_bits": 0.0095,
+      "wrap_mi_bits": 0.00365,
+      "wrap_retention_pct": 38.4,
+      "inline_minus_wrap_bits": 0.00585
+    },
+    {
+      "transition": "V_t -> V_t+1",
+      "from_dial": "V",
+      "to_dial": "V",
+      "inline_mi_bits": 0.00863,
+      "wrap_mi_bits": 0.00957,
+      "wrap_retention_pct": 110.9,
+      "inline_minus_wrap_bits": -0.00094
+    },
+    {
+      "transition": "V_t -> G_t+1",
+      "from_dial": "V",
+      "to_dial": "G",
+      "inline_mi_bits": 0.0042,
+      "wrap_mi_bits": 0.0,
+      "wrap_retention_pct": 0.0,
+      "inline_minus_wrap_bits": 0.0042
+    },
+    {
+      "transition": "G_t -> V_t+1",
+      "from_dial": "G",
+      "to_dial": "V",
+      "inline_mi_bits": 0.00351,
+      "wrap_mi_bits": 0.00388,
+      "wrap_retention_pct": 110.5,
+      "inline_minus_wrap_bits": -0.00037
+    }
+  ]
+}

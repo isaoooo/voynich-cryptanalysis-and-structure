@@ -1,5 +1,5 @@
 {
-  "version": "14.0.0",
+  "version": "14.1.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -467,6 +467,10 @@
     "exp373_pharma_labels_va_or": 2.43,
     "exp373_n_sections_labels_gt_body_va": 4,
     "exp374_f3r_sm_pct": 12.28,
-    "exp374_gpf_para_start_r": 0.2637
+    "exp374_gpf_para_start_r": 0.2637,
+    "exp375_f3r_interior_m_or": 6.5,
+    "exp376_bireg_labels_vs_prose_n": 2,
+    "exp377_sp_wrap_retention_pct": 7.9,
+    "exp377_rf_rf_wrap_retention_pct": 37.3
   }
 }

@@ -390,6 +390,9 @@ from exp371_f1r_rosettes_f85v2_and_f116v_5dial_decoding_profile import run_exp37
 from exp372_f66r_margin_key_column_vs_body_prose_index_audit import run_exp372
 from exp373_all_sections_same_page_labels_vs_prose_5dial_dissociation import run_exp373
 from exp374_110fig_milestone_top_anomalous_folios_f3r_f4r_f65v_anatomy import run_exp374
+from exp375_f3r_interior_m_anomaly_and_all_ms408_interior_m_audit import run_exp375
+from exp376_cross_section_bi_register_pages_and_currierAB_bridge_audit import run_exp376
+from exp377_5dial_bigram_transition_grammar_and_markov_predictability import run_exp377
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -399,7 +402,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v14.0.0 — 374 Experiments, 110 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v14.1.0 — 377 Experiments, 111 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -791,6 +794,9 @@ def main():
     r372 = run_exp372()
     r373 = run_exp373()
     r374 = run_exp374()
+    r375 = run_exp375()
+    r376 = run_exp376()
+    r377 = run_exp377()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -807,7 +813,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "14.0.0",
+        "version": "14.1.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1275,6 +1281,10 @@ def main():
             "exp373_n_sections_labels_gt_body_va": r373["n_sections_labels_higher_Va"],
             "exp374_f3r_sm_pct": r374["partB_top_anomalous_prose_folios"][0]["S_m_pct"],
             "exp374_gpf_para_start_r": r374["partA_layout_mechanics_correlations"]["Gp_Gf_rate_vs_para_start_rate_r"],
+            "exp375_f3r_interior_m_or": r375["partA_interior_m_distribution"]["f3r_vs_rest_interior_OR"],
+            "exp376_bireg_labels_vs_prose_n": r376["partA_same_folio_labels_vs_prose_scan"]["n_biregister_crossing_zero_fdr"],
+            "exp377_sp_wrap_retention_pct": r377["key_channels"]["S_to_P_domino"]["wrap_retention_pct"],
+            "exp377_rf_rf_wrap_retention_pct": next(r["wrap_retention_pct"] for r in r377["all_25_transitions_sorted"] if r["transition"] == "RF_t -> RF_t+1"),
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

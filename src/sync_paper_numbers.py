@@ -252,6 +252,9 @@ def sync_paper_numbers() -> Path:
     r372 = load("exp372_f66r_margin_key_column_vs_body_prose_index_audit.json")
     r373 = load("exp373_all_sections_same_page_labels_vs_prose_5dial_dissociation.json")
     r374 = load("exp374_110fig_milestone_top_anomalous_folios_f3r_f4r_f65v_anatomy.json")
+    r375 = load("exp375_f3r_interior_m_anomaly_and_all_ms408_interior_m_audit.json")
+    r376 = load("exp376_cross_section_bi_register_pages_and_currierAB_bridge_audit.json")
+    r377 = load("exp377_5dial_bigram_transition_grammar_and_markov_predictability.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -587,6 +590,10 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpThreeSevenThreePharmaVaOr}}{{{r373['per_section_comparison'][1]['va_OR']:.2f}}}",
         f"\\newcommand{{\\ExpThreeSevenFourFthreeSmPct}}{{{r374['partB_top_anomalous_prose_folios'][0]['S_m_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpThreeSevenFourGpfR}}{{{r374['partA_layout_mechanics_correlations']['Gp_Gf_rate_vs_para_start_rate_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpThreeSevenFiveFthreeOr}}{{{r375['partA_interior_m_distribution']['f3r_vs_rest_interior_OR']:.2f}}}",
+        f"\\newcommand{{\\ExpThreeSevenSixBiregLp}}{{{r376['partA_same_folio_labels_vs_prose_scan']['n_biregister_crossing_zero_fdr']}}}",
+        f"\\newcommand{{\\ExpThreeSevenSevenSpRet}}{{{r377['key_channels']['S_to_P_domino']['wrap_retention_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpThreeSevenSevenRfRet}}{{{next(r['wrap_retention_pct'] for r in r377['all_25_transitions_sorted'] if r['transition']=='RF_t -> RF_t+1'):.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

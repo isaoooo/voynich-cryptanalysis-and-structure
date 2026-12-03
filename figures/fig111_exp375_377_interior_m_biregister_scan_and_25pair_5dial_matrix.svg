@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 111: Interior -m Clause-Reset Falsification (Exp375), Full-MS Bi-Register Folio Scan — f66r &amp; f68v3 (Exp376) &amp; 25-Pair 5-Dial Syntax vs Topic Harmony Matrix (Exp377)">
+  <title>Figure 111: Interior -m Clause-Reset Falsification (Exp375), Full-MS Bi-Register Folio Scan — f66r &amp; f68v3 (Exp376) &amp; 25-Pair 5-Dial Syntax vs Topic Harmony Matrix (Exp377)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 111 — Interior -m Audit (Exp375), Bi-Register Folio Scan (Exp376) &amp; 25-Pair 5-Dial Transition Matrix (Exp377)</text>
+  <text x="28" y="53" class="note">Exp375: f3r is singular for interior -m (OR=6.50, p=3.8e-5), yet post-interior-m tokens do NOT reset to Line-Initial (L2=0.308 vs Med 0.191); Exp376: Exactly 2/28 folios cross CurA/B in Labels vs Prose (f66r q&lt;1e-4, f68v3 q=0.0067); Exp377: 25-pair MI splits Syntax (S-&gt;P 7.9%, S-&gt;G 0.0% wrap) vs Topic Harmony (RF-&gt;RF 37.3%, S-&gt;S 20.9%).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Interior -m Does NOT Reset Clause to Line-Initial (Exp375)</text>
+  <text x="88.0" y="120" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P:ch</text>
+  <rect x="96.0" y="109" width="92.2" height="4" fill="#d97706"/>
+  <rect x="96.0" y="114" width="63.9" height="4" fill="#64748b"/>
+  <rect x="96.0" y="119" width="12.5" height="4" fill="#0284c7"/>
+  <text x="194.2" y="120" class="val" style="font-size:6.5px">Post-m:24.3% | Med:16.8% | Init:3.3% (p=1.9e-03)</text>
+  <text x="88.0" y="147" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P:o</text>
+  <rect x="96.0" y="136" width="88.0" height="4" fill="#d97706"/>
+  <rect x="96.0" y="141" width="68.6" height="4" fill="#64748b"/>
+  <rect x="96.0" y="146" width="43.1" height="4" fill="#0284c7"/>
+  <text x="190.0" y="147" class="val" style="font-size:6.5px">Post-m:23.2% | Med:18.1% | Init:11.3% (p=3.3e-02)</text>
+  <text x="88.0" y="174" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P:qo</text>
+  <rect x="96.0" y="163" width="33.5" height="4" fill="#d97706"/>
+  <rect x="96.0" y="168" width="55.1" height="4" fill="#64748b"/>
+  <rect x="96.0" y="173" width="44.6" height="4" fill="#0284c7"/>
+  <text x="157.1" y="174" class="val" style="font-size:6.5px">Post-m:8.8% | Med:14.5% | Init:11.8% (p=7.0e-03)</text>
+  <text x="88.0" y="201" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">G:p</text>
+  <rect x="96.0" y="190" width="2.8" height="4" fill="#d97706"/>
+  <rect x="96.0" y="195" width="12.7" height="4" fill="#64748b"/>
+  <rect x="96.0" y="200" width="33.4" height="4" fill="#0284c7"/>
+  <text x="135.4" y="201" class="val" style="font-size:6.5px">Post-m:0.7% | Med:3.3% | Init:8.8% (p=9.9e-03)</text>
+  <text x="40" y="242" class="val" style="font-size:6.8px;fill:#b91c1c">• Orange=Post-m | Gray=Medial | Blue=Line-Init: Post-m tracks Medial (L2=0.19 vs 0.31)!</text>
+  <text x="40" y="258" class="axis" style="font-size:6.7px;fill:#475569">• f3r interior -m: 16/22 (72.7% vs corpus 30.2%, OR=6.50, p=3.8e-5).</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Full-MS Bi-Register Folio Scanner: f66r, f68v3, f75r, f3r (Exp376)</text>
+  <text x="560.0" y="118" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">f66r (L vs P)</text>
+  <rect x="568.0" y="109" width="45.1" height="9" rx="2" fill="#d97706"/>
+  <text x="618.1" y="118" class="val" style="font-size:6.5px">L=+0.64 vs P=-0.77 (q&amp;lt;1e-4 BI-REG!)</text>
+  <text x="560.0" y="143" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">f68v3 (L vs P)</text>
+  <rect x="568.0" y="134" width="30.3" height="9" rx="2" fill="#2563eb"/>
+  <text x="603.3" y="143" class="val" style="font-size:6.5px">L=-0.77 vs P=+0.18 (q=0.0067 BI-REG!)</text>
+  <text x="560.0" y="168" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">f99v (L vs P)</text>
+  <rect x="568.0" y="159" width="23.4" height="9" rx="2" fill="#94a3b8"/>
+  <text x="596.4" y="168" class="val" style="font-size:6.5px">L=+0.32 vs P=-0.41 (q=0.051 border)</text>
+  <text x="560.0" y="193" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">f75r (4 Paras)</text>
+  <rect x="568.0" y="184" width="95.0" height="9" rx="2" fill="#0d9488"/>
+  <text x="668.0" y="193" class="val" style="font-size:6.5px">min=-2.63..max=+0.36 (q=0.0029 BI-REG!)</text>
+  <text x="560.0" y="218" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">f3r (4 Paras)</text>
+  <rect x="568.0" y="209" width="47.2" height="9" rx="2" fill="#0284c7"/>
+  <text x="620.2" y="218" class="val" style="font-size:6.5px">min=-0.38..max=+1.09 (q=0.0374 BI-REG!)</text>
+  <text x="482" y="256" class="axis" style="font-size:6.7px;fill:#475569">Only 2/28 Labels-vs-Prose &amp; 2/85 Within-Prose folios cross the Currier A/B boundary!</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. 25-Pair 5-Dial Transitions: Inline vs. Line-Wrap MI (Exp377)</text>
+  <text x="108.0" y="328" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">S_t -&gt; P_t+1</text>
+  <rect x="116.0" y="319" width="109.7" height="5" fill="#0284c7"/>
+  <rect x="116.0" y="325" width="8.7" height="5" fill="#dc2626"/>
+  <text x="230.7" y="328" class="val" style="font-size:6.4px">In:0.1291b | Wr:0.0102b (7.9%)</text>
+  <text x="108.0" y="347" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">S_t -&gt; S_t+1</text>
+  <rect x="116.0" y="338" width="80.1" height="5" fill="#0284c7"/>
+  <rect x="116.0" y="344" width="16.8" height="5" fill="#0d9488"/>
+  <text x="201.1" y="347" class="val" style="font-size:6.4px">In:0.0942b | Wr:0.0197b (20.9%)</text>
+  <text x="108.0" y="366" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">S_t -&gt; RF_t+1</text>
+  <rect x="116.0" y="357" width="61.1" height="5" fill="#0284c7"/>
+  <rect x="116.0" y="363" width="16.2" height="5" fill="#0d9488"/>
+  <text x="182.1" y="366" class="val" style="font-size:6.4px">In:0.0719b | Wr:0.0191b (26.5%)</text>
+  <text x="108.0" y="385" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">RF_t -&gt; P_t+1</text>
+  <rect x="116.0" y="376" width="56.2" height="5" fill="#0284c7"/>
+  <rect x="116.0" y="382" width="3.4" height="5" fill="#dc2626"/>
+  <text x="177.2" y="385" class="val" style="font-size:6.4px">In:0.0662b | Wr:0.0040b (6.0%)</text>
+  <text x="108.0" y="404" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">RF_t -&gt; RF_t+1</text>
+  <rect x="116.0" y="395" width="40.2" height="5" fill="#0284c7"/>
+  <rect x="116.0" y="401" width="15.0" height="5" fill="#0d9488"/>
+  <text x="161.2" y="404" class="val" style="font-size:6.4px">In:0.0473b | Wr:0.0176b (37.3%)</text>
+  <text x="108.0" y="423" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">P_t -&gt; P_t+1</text>
+  <rect x="116.0" y="414" width="37.8" height="5" fill="#0284c7"/>
+  <rect x="116.0" y="420" width="5.9" height="5" fill="#dc2626"/>
+  <text x="158.8" y="423" class="val" style="font-size:6.4px">In:0.0445b | Wr:0.0069b (15.6%)</text>
+  <text x="108.0" y="442" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">S_t -&gt; G_t+1</text>
+  <rect x="116.0" y="433" width="36.2" height="5" fill="#0284c7"/>
+  <rect x="116.0" y="439" width="1.5" height="5" fill="#dc2626"/>
+  <text x="157.2" y="442" class="val" style="font-size:6.4px">In:0.0425b | Wr:0.0000b (0.0%)</text>
+  <text x="40" y="464" class="val" style="font-size:6.7px;fill:#0369a1">• Blue=Inline (0.803b) | Red/Teal=Wrap (0.173b, 21.6% overall retention).</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. Clean Mechanistic Split: Local Syntax vs. Topic Harmony (Exp377)</text>
+  <text x="482" y="326" class="axis" style="font-size:6.7px;fill:#b91c1c">1. LOCAL SYNTAX (Resets at every mid-paragraph line wrap!):</text>
+  <text x="482" y="343" class="axis" style="font-size:6.7px;fill:#b91c1c">   • S_t -&gt; G_t+1 : 0.0425b -&gt; 0.0000b  (0.0% retention!)</text>
+  <text x="482" y="360" class="axis" style="font-size:6.7px;fill:#b91c1c">   • RF_t -&gt; P_t+1: 0.0662b -&gt; 0.0040b  (6.0% retention!)</text>
+  <text x="482" y="377" class="axis" style="font-size:6.7px;fill:#b91c1c">   • S_t -&gt; P_t+1 : 0.1291b -&gt; 0.0102b  (7.9% retention!)</text>
+  <text x="482" y="394" class="axis" style="font-size:6.7px;fill:#0d9488">2. TOPIC HARMONY (Persists across mid-paragraph line wraps!):</text>
+  <text x="482" y="411" class="axis" style="font-size:6.7px;fill:#0d9488">   • RF_t -&gt; RF_t+1: 0.0473b -&gt; 0.0176b (37.3% retention!)</text>
+  <text x="482" y="428" class="axis" style="font-size:6.7px;fill:#0d9488">   • S_t -&gt; RF_t+1 : 0.0719b -&gt; 0.0191b (26.5% retention!)</text>
+  <text x="482" y="445" class="axis" style="font-size:6.7px;fill:#0d9488">   • S_t -&gt; S_t+1  : 0.0942b -&gt; 0.0197b (20.9% retention!)</text>
+  <text x="28" y="498" class="note">v14.1.0: 377 experiments, 111 figures, 20 CSVs, 608 primary tests (398/403 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

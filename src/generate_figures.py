@@ -10608,6 +10608,95 @@ def build_fig110_exp372_374(r372: dict, r373: dict, r374: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig111_exp375_377(r375: dict, r376: dict, r377: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 111: Interior -m Clause-Reset Falsification (Exp375), Full-MS Bi-Register Folio Scan — f66r & f68v3 (Exp376) & 25-Pair 5-Dial Syntax vs Topic Harmony Matrix (Exp377)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 111 — Interior -m Audit (Exp375), Bi-Register Folio Scan (Exp376) &amp; 25-Pair 5-Dial Transition Matrix (Exp377)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp375: f3r is singular for interior -m (OR=6.50, p=3.8e-5), yet post-interior-m tokens do NOT reset to Line-Initial (L2=0.308 vs Med 0.191); Exp376: Exactly 2/28 folios cross CurA/B in Labels vs Prose (f66r q&lt;1e-4, f68v3 q=0.0067); Exp377: 25-pair MI splits Syntax (S-&gt;P 7.9%, S-&gt;G 0.0% wrap) vs Topic Harmony (RF-&gt;RF 37.3%, S-&gt;S 20.9%).</text>')
+
+    # Panel A (Top-Left): Exp375 Post-Interior-m vs Medial vs Line-Initial
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Interior -m Does NOT Reset Clause to Line-Initial (Exp375)</text>')
+    mk = r375["partB_clause_reset_test_post_interior_m"]["marker_comparisons"]
+    ax0 = 96.0
+    for idx, k in enumerate(["P:ch", "P:o", "P:qo", "G:p"]):
+        d = mk[k]
+        yc = 116 + idx * 27
+        b_pm = min(d["post_m_pct"] * 3.8, 105.0)
+        b_om = min(d["ord_med_pct"] * 3.8, 105.0)
+        b_li = min(d["line_init_pct"] * 3.8, 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(k)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 7}" width="{b_pm:.1f}" height="4" fill="#d97706"/>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 2}" width="{b_om:.1f}" height="4" fill="#64748b"/>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc + 3}" width="{b_li:.1f}" height="4" fill="#0284c7"/>')
+        lines.append(f'  <text x="{ax0 + max(b_pm, b_om, b_li) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">Post-m:{d["post_m_pct"]:.1f}% | Med:{d["ord_med_pct"]:.1f}% | Init:{d["line_init_pct"]:.1f}% (p={d["fisher_p"]:.1e})</text>')
+    lines.append('  <text x="40" y="242" class="val" style="font-size:6.8px;fill:#b91c1c">• Orange=Post-m | Gray=Medial | Blue=Line-Init: Post-m tracks Medial (L2=0.19 vs 0.31)!</text>')
+    lines.append('  <text x="40" y="258" class="axis" style="font-size:6.7px;fill:#475569">• f3r interior -m: 16/22 (72.7% vs corpus 30.2%, OR=6.50, p=3.8e-5).</text>')
+
+    # Panel B (Top-Right): Exp376 Full-MS Bi-Register Folios (Labels vs Prose & Within-Prose)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Full-MS Bi-Register Folio Scanner: f66r, f68v3, f75r, f3r (Exp376)</text>')
+    lp2 = r376["partA_same_folio_labels_vs_prose_scan"]["top_10_folios"][:3]
+    pr2 = [r for r in r376["partB_within_prose_paragraph_register_split"]["top_10_split_folios"] if r["crosses_zero"]][:2]
+    rows_b = [
+        ("f66r (L vs P)", lp2[0]["diff_label_minus_prose"], "#d97706", f'L={lp2[0]["label_llr"]:+.2f} vs P={lp2[0]["prose_llr"]:+.2f} (q&lt;1e-4 BI-REG!)'),
+        ("f68v3 (L vs P)", lp2[1]["diff_label_minus_prose"], "#2563eb", f'L={lp2[1]["label_llr"]:+.2f} vs P={lp2[1]["prose_llr"]:+.2f} (q=0.0067 BI-REG!)'),
+        ("f99v (L vs P)", lp2[2]["diff_label_minus_prose"], "#94a3b8", f'L={lp2[2]["label_llr"]:+.2f} vs P={lp2[2]["prose_llr"]:+.2f} (q=0.051 border)'),
+        ("f75r (4 Paras)", pr2[0]["span_llr"], "#0d9488", f'min={pr2[0]["min_para_llr"]:+.2f}..max={pr2[0]["max_para_llr"]:+.2f} (q=0.0029 BI-REG!)'),
+        ("f3r (4 Paras)", pr2[1]["span_llr"], "#0284c7", f'min={pr2[1]["min_para_llr"]:+.2f}..max={pr2[1]["max_para_llr"]:+.2f} (q=0.0374 BI-REG!)'),
+    ]
+    bx0 = 568.0
+    for idx, (lbl, val, col, txt) in enumerate(rows_b):
+        yc = 114 + idx * 25
+        bw = min(abs(val) * 32.0, 95.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="256" class="axis" style="font-size:6.7px;fill:#475569">Only 2/28 Labels-vs-Prose &amp; 2/85 Within-Prose folios cross the Currier A/B boundary!</text>')
+
+    # Panel C (Bottom-Left): Exp377 Top-8 Cross-Word 5-Dial Transitions (Inline vs Mid-Para Wrap)
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. 25-Pair 5-Dial Transitions: Inline vs. Line-Wrap MI (Exp377)</text>')
+    t7 = r377["all_25_transitions_sorted"][:7]
+    cx0 = 116.0
+    for idx, row in enumerate(t7):
+        yc = 324 + idx * 19
+        b_in = min(row["inline_mi_bits"] * 850.0, 115.0)
+        b_wr = min(row["wrap_mi_bits"] * 850.0, 115.0)
+        col_wr = "#0d9488" if row["wrap_retention_pct"] >= 20.0 else "#dc2626"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(row["transition"])}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{b_in:.1f}" height="5" fill="#0284c7"/>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc + 1}" width="{max(b_wr, 1.5):.1f}" height="5" fill="{col_wr}"/>')
+        lines.append(f'  <text x="{cx0 + b_in + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">In:{row["inline_mi_bits"]:.4f}b | Wr:{row["wrap_mi_bits"]:.4f}b ({row["wrap_retention_pct"]:.1f}%)</text>')
+    lines.append('  <text x="40" y="464" class="val" style="font-size:6.7px;fill:#0369a1">• Blue=Inline (0.803b) | Red/Teal=Wrap (0.173b, 21.6% overall retention).</text>')
+
+    # Panel D (Bottom-Right): Exp377 Clean Separation of Local Syntax vs Cross-Line Topic Harmony
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Clean Mechanistic Split: Local Syntax vs. Topic Harmony (Exp377)</text>')
+    notes = [
+        "1. LOCAL SYNTAX (Resets at every mid-paragraph line wrap!):",
+        "   • S_t -&gt; G_t+1 : 0.0425b -&gt; 0.0000b  (0.0% retention!)",
+        "   • RF_t -&gt; P_t+1: 0.0662b -&gt; 0.0040b  (6.0% retention!)",
+        "   • S_t -&gt; P_t+1 : 0.1291b -&gt; 0.0102b  (7.9% retention!)",
+        "2. TOPIC HARMONY (Persists across mid-paragraph line wraps!):",
+        "   • RF_t -&gt; RF_t+1: 0.0473b -&gt; 0.0176b (37.3% retention!)",
+        "   • S_t -&gt; RF_t+1 : 0.0719b -&gt; 0.0191b (26.5% retention!)",
+        "   • S_t -&gt; S_t+1  : 0.0942b -&gt; 0.0197b (20.9% retention!)",
+    ]
+    for idx, ntxt in enumerate(notes):
+        yc = 326 + idx * 17
+        col = "#b91c1c" if idx in (0, 1, 2, 3) else "#0d9488"
+        lines.append(f'  <text x="482" y="{yc}" class="axis" style="font-size:6.7px;fill:{col}">{ntxt}</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v14.1.0: 377 experiments, 111 figures, 20 CSVs, 608 primary tests (398/403 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -10971,6 +11060,9 @@ def generate_figures() -> list[Path]:
     r372 = json.loads((RESULTS_DIR / "exp372_f66r_margin_key_column_vs_body_prose_index_audit.json").read_text(encoding="utf-8"))
     r373 = json.loads((RESULTS_DIR / "exp373_all_sections_same_page_labels_vs_prose_5dial_dissociation.json").read_text(encoding="utf-8"))
     r374 = json.loads((RESULTS_DIR / "exp374_110fig_milestone_top_anomalous_folios_f3r_f4r_f65v_anatomy.json").read_text(encoding="utf-8"))
+    r375 = json.loads((RESULTS_DIR / "exp375_f3r_interior_m_anomaly_and_all_ms408_interior_m_audit.json").read_text(encoding="utf-8"))
+    r376 = json.loads((RESULTS_DIR / "exp376_cross_section_bi_register_pages_and_currierAB_bridge_audit.json").read_text(encoding="utf-8"))
+    r377 = json.loads((RESULTS_DIR / "exp377_5dial_bigram_transition_grammar_and_markov_predictability.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -11083,6 +11175,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig108_exp366_368_balneo_allography_herbalA_quire_and_medial_solstice.svg", build_fig108_exp366_368(r366, r367, r368)),
         (FIGURES_DIR / "fig109_exp369_371_370exp_milestone_schema_f57v_rank1_and_landmarks.svg", build_fig109_exp369_371(r369, r370, r371)),
         (FIGURES_DIR / "fig110_exp372_374_110fig_milestone_f66r_biregister_labels_va_and_f3r.svg", build_fig110_exp372_374(r372, r373, r374)),
+        (FIGURES_DIR / "fig111_exp375_377_interior_m_biregister_scan_and_25pair_5dial_matrix.svg", build_fig111_exp375_377(r375, r376, r377)),
     ]
     written = []
     for path, content in outputs:

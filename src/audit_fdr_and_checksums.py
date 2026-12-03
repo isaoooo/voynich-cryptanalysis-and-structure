@@ -335,6 +335,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r372 = load("exp372_f66r_margin_key_column_vs_body_prose_index_audit.json")
     r373 = load("exp373_all_sections_same_page_labels_vs_prose_5dial_dissociation.json")
     r374 = load("exp374_110fig_milestone_top_anomalous_folios_f3r_f4r_f65v_anatomy.json")
+    r375 = load("exp375_f3r_interior_m_anomaly_and_all_ms408_interior_m_audit.json")
+    r376 = load("exp376_cross_section_bi_register_pages_and_currierAB_bridge_audit.json")
+    r377 = load("exp377_5dial_bigram_transition_grammar_and_markov_predictability.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -941,6 +944,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp373_zodiac_labels_gt_rings_va_fisher", "positive_claim", float(r373["per_section_comparison"][4]["va_fisher_p"])),
         ("exp374_gpf_vs_para_start_rate_spearman", "positive_claim", float(r374["partA_layout_mechanics_correlations"]["Gp_Gf_rate_vs_para_start_rate_p"])),
         ("exp374_sm_vs_inv_linelen_null_check", "null_result", float(r374["partA_layout_mechanics_correlations"]["S_m_rate_vs_inv_line_len_p"])),
+        ("exp375_f3r_interior_m_singularity_fisher", "positive_claim", float(r375["partA_interior_m_distribution"]["f3r_vs_rest_fisher_p"])),
+        ("exp375_post_interior_m_pch_fisher", "positive_claim", float(r375["partB_clause_reset_test_post_interior_m"]["marker_comparisons"]["P:ch"]["fisher_p"])),
+        ("exp376_f68v3_biregister_labels_vs_prose_mw", "positive_claim", float(r376["partA_same_folio_labels_vs_prose_scan"]["top_10_folios"][1]["mw_p"])),
+        ("exp376_f75r_within_prose_biregister_kw", "positive_claim", float(r376["partB_within_prose_paragraph_register_split"]["top_10_split_folios"][2]["kw_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
