@@ -1,0 +1,97 @@
+{
+  "experiment": "Exp386",
+  "MS408_5Dial_Trigrams": {
+    "n_odd_trigrams_total": 13292,
+    "n_even_trigrams_total": 13323,
+    "n_odd_excess_trigrams": 4,
+    "n_replicated_in_even_ge1": 3,
+    "blind_even_obs_sum": 4,
+    "blind_even_bigram_exp_sum": 3.09,
+    "blind_even_lift_over_bigram_markov": 1.292,
+    "blind_even_wilcoxon_p": 1.0,
+    "top_10_trigrams": [
+      {
+        "top_surface": "or or aiin",
+        "cnt_odd": 3,
+        "exp_odd_bg": 1.273,
+        "pmi_odd": 1.237,
+        "cnt_even": 2,
+        "exp_even_bg": 1.404
+      },
+      {
+        "top_surface": "sol sheedy qol",
+        "cnt_odd": 3,
+        "exp_odd_bg": 0.182,
+        "pmi_odd": 4.041,
+        "cnt_even": 1,
+        "exp_even_bg": 0.432
+      },
+      {
+        "top_surface": "dain dy daiin",
+        "cnt_odd": 3,
+        "exp_odd_bg": 0.195,
+        "pmi_odd": 3.944,
+        "cnt_even": 1,
+        "exp_even_bg": 0.583
+      },
+      {
+        "top_surface": "qokal shedy qokedy",
+        "cnt_odd": 3,
+        "exp_odd_bg": 0.911,
+        "pmi_odd": 1.72,
+        "cnt_even": 0,
+        "exp_even_bg": 0.676
+      }
+    ]
+  },
+  "Latin_Controls": {
+    "Latin_Macer_Wrapped": {
+      "n_odd_trigrams_total": 5182,
+      "n_even_trigrams_total": 5153,
+      "n_odd_excess_trigrams": 1,
+      "n_replicated_in_even_ge1": 1,
+      "blind_even_obs_sum": 1,
+      "blind_even_bigram_exp_sum": 0.95,
+      "blind_even_lift_over_bigram_markov": 1.048,
+      "blind_even_wilcoxon_p": 1.0,
+      "top_10_trigrams": [
+        {
+          "top_surface": "si cum vino",
+          "cnt_odd": 4,
+          "exp_odd_bg": 1.151,
+          "pmi_odd": 1.797,
+          "cnt_even": 1,
+          "exp_even_bg": 0.954
+        }
+      ]
+    },
+    "Latin_Apicius_Wrapped": {
+      "n_odd_trigrams_total": 1205,
+      "n_even_trigrams_total": 1130,
+      "n_odd_excess_trigrams": 2,
+      "n_replicated_in_even_ge1": 0,
+      "blind_even_obs_sum": 0,
+      "blind_even_bigram_exp_sum": 0.52,
+      "blind_even_lift_over_bigram_markov": 0.0,
+      "blind_even_wilcoxon_p": 1.0,
+      "top_10_trigrams": [
+        {
+          "top_surface": "coques ex aqua",
+          "cnt_odd": 3,
+          "exp_odd_bg": 0.923,
+          "pmi_odd": 1.7,
+          "cnt_even": 0,
+          "exp_even_bg": 0.0
+        },
+        {
+          "top_surface": "teres piper ligusticum",
+          "cnt_odd": 4,
+          "exp_odd_bg": 1.324,
+          "pmi_odd": 1.596,
+          "cnt_even": 0,
+          "exp_even_bg": 0.519
+        }
+      ]
+    }
+  }
+}

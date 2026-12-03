@@ -1,5 +1,5 @@
 {
-  "version": "14.3.0",
+  "version": "14.4.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -482,6 +482,9 @@
     "exp381_section_residual_kw": 20.76,
     "exp382_suffix_minpair_dom_r": 0.614,
     "exp383_syntax_res_pmi_r": 0.7892,
-    "exp383_idioms_blind_even_lift": 3.22
+    "exp383_idioms_blind_even_lift": 3.22,
+    "exp384_idioms_wrap_or": 22.01,
+    "exp385_prefix_110cell_r": 0.9589,
+    "exp386_trigram_even_obs": 4
   }
 }

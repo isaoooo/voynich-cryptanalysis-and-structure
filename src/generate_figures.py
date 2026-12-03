@@ -10875,6 +10875,101 @@ def build_fig113_exp381_383(r381: dict, r382: dict, r383: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig114_exp384_386(r384: dict, r385: dict, r386: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 114: Idiom Line-Wrap Cohesion (exp384), Complete 11-Prefix Functional Coordinate Atlas (exp385) & Trigram Beyond-Bigram-Markov Audit (exp386)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 114 — Idiom Line-Wrap Cohesion (exp384), 11-Prefix Atlas (exp385) &amp; Trigram Markov Ceiling (exp386)</text>')
+    lines.append('  <text x="28" y="53" class="note">65 idioms resist line-wrap splitting by 22.0x (p=1.0e-15); 11 prefixes replicate across 110 cells at r=+0.959; exact 3-word trigrams beyond bigram Markov test null!</text>')
+
+    # Panel A (Top-Left): Exp384 Blind Even Line-Wrap Cohesion & Label Composition
+    lines.append('  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 65 Idioms: Blind Line-Wrap Cohesion &amp; Labels (exp384)</text>')
+    pa84 = r384["partA_blind_even_line_wrap_cohesion"]
+    pb84 = r384["partB_blind_odd_even_positional_locking"]
+    pc84 = r384["partC_label_constituent_composition"]
+    ax0 = 170.0
+    a_rows = [
+        ("Blind Even Inline", pa84["even_inline_rate_pct"], f"{pa84['even_inline_hits']}/{pa84['even_inline_total']} ({pa84['even_inline_rate_pct']:.2f}%)", "#059669"),
+        ("Blind Even Wrap", pa84["even_wrap_rate_pct"], f"{pa84['even_wrap_hits']}/{pa84['even_wrap_total']} ({pa84['even_wrap_rate_pct']:.2f}%, OR={pa84['inline_vs_wrap_OR']:.1f}x!)", "#dc2626"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max((pct / 3.0) * 120.0, 6.0), 125.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append(
+        f'  <text x="40" y="182" class="val" style="font-size:7.0px;fill:#059669">• Line-Wrap Split Resistance: OR={pa84["inline_vs_wrap_OR"]:.2f}x (Fisher p={pa84["fisher_p_greater"]:.2e})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="202" class="val" style="font-size:7.0px;fill:#2563eb">• Positional Locking Odd-&gt;Even (n={pb84["n_idioms_ge3_in_even"]}): r={pb84["spearman_r"]:+.3f} (p={pb84["spearman_p"]:.3f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="222" class="axis" style="font-size:6.9px;fill:#1e293b">• Label (@L) Composition: {pc84["both_in_labels"]} Both | {pc84["w1_only_in_labels"]} W1-only | {pc84["w2_only_in_labels"]} W2-only | {pc84["neither_in_labels"]} Neither</text>'
+    )
+    lines.append('  <text x="40" y="242" class="axis" style="font-size:6.8px;fill:#475569">• 59/65 (90.8%) idioms contain at least one diagram-label (@L) 5-dial tuple!</text>')
+
+    # Panel B (Bottom-Left): Exp386 Trigram Idioms Beyond 1st-Order Bigram Markov (MS 408 vs Latin)
+    lines.append('  <rect x="24" y="278" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. Trigram Idioms Beyond Bigram Markov: Null Ceiling (exp386)</text>')
+    ms86 = r386["MS408_5Dial_Trigrams"]
+    mc86 = r386["Latin_Controls"]["Latin_Macer_Wrapped"]
+    ap86 = r386["Latin_Controls"]["Latin_Apicius_Wrapped"]
+    bx0 = 178.0
+    b_rows = [
+        ("MS 408 5-Dial", ms86["blind_even_lift_over_bigram_markov"], f"Obs={ms86['blind_even_obs_sum']} vs Exp={ms86['blind_even_bigram_exp_sum']:.2f} ({ms86['blind_even_lift_over_bigram_markov']:.2f}x, p=1.0 NULL)", "#7c3aed"),
+        ("Latin Macer Wrap", mc86["blind_even_lift_over_bigram_markov"], f"Obs={mc86['blind_even_obs_sum']} vs Exp={mc86['blind_even_bigram_exp_sum']:.2f} ({mc86['blind_even_lift_over_bigram_markov']:.2f}x, p=1.0 NULL)", "#2563eb"),
+        ("Latin Apicius Wrap", ap86["blind_even_lift_over_bigram_markov"], f"Obs={ap86['blind_even_obs_sum']} vs Exp={ap86['blind_even_bigram_exp_sum']:.2f} ({ap86['blind_even_lift_over_bigram_markov']:.2f}x, p=1.0 NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, lft, txt, col) in enumerate(b_rows):
+        yc = 328 + idx * 28
+        bw = min(max((lft / 2.0) * 100.0, 6.0), 105.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="422" class="val" style="font-size:7.0px;fill:#059669">• 2-Word Bigram Idioms (Exp383-384): 65 idioms, 3.22x lift, OR=22.0x</text>')
+    lines.append('  <text x="40" y="442" class="val" style="font-size:7.0px;fill:#dc2626">• 3-Word Trigrams Beyond Bigram Markov (Exp386): ONLY 4 cands (p=1.0)</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.8px;fill:#475569">• Confirms pairwise phrase coupling + 1-line slot scaffold, not 3-word boilerplate</text>')
+
+    # Panel C (Right): Exp385 Complete 11-Prefix Functional Coordinate Atlas (Odd <-> Even r = +0.959!)
+    lines.append('  <rect x="466" y="68" width="430" height="412" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Complete 11-Prefix Functional Atlas (exp385)</text>')
+    lines.append(
+        f'  <text x="482" y="108" class="val" style="font-size:7.1px;fill:#0f766e">110-Cell Matrix Odd&lt;-&gt;Even Replication: r={r385["blind_odd_even_full_matrix_spearman_r"]:+.4f} (p={r385["blind_odd_even_full_matrix_p"]:.1e})</text>'
+    )
+    cx0 = 540.0
+    role_col = {
+        "Paragraph_Opener": "#dc2626",
+        "Line_Initial_Opener": "#ea580c",
+        "Q20_Recipe_Marker": "#2563eb",
+        "General_Core_Opener": "#0d9488",
+    }
+    for idx, row in enumerate(r385["prefix_functional_atlas"]):
+        yc = 134 + idx * 24
+        col = role_col.get(row["dominant_role"], "#64748b")
+        if row["prefix"] == "P:o":
+            col = "#059669"
+        bw = min(max((row["LineInit_pct"] / 75.0) * 95.0, 5.0), 100.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(row["prefix"])}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 4.5}" width="{bw:.1f}" height="8.5" rx="2" fill="{col}"/>')
+        lines.append(
+            f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.3px">Init={row["LineInit_pct"]:4.1f}% P0={row["ParaStart_pct"]:4.1f}% L={row["Label_pct"]:3.1f}% | B={row["Balneo_pct"]:4.1f}% Q20={row["Q20_pct"]:4.1f}%</text>'
+        )
+
+    lines.append('  <rect x="482" y="402" width="398" height="66" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>')
+    lines.append('  <text x="494" y="420" class="val" style="font-size:7.0px;fill:#991b1b">• Gallows Prefixes (P:p 63% P0, f 30%, t 18%, k 7%) = Paragraph Openers</text>')
+    lines.append('  <text x="494" y="437" class="val" style="font-size:7.0px;fill:#065f46">• P:o (7.0% Label, 35x P:qo!) = Entity/Label | P:y/d = Line-Initial Openers</text>')
+    lines.append('  <text x="494" y="454" class="val" style="font-size:7.0px;fill:#1d4ed8">• P:qo (66% B+Q20, 0.2% L) &amp; P:ch (0.0% P0, 2.6% Init) = Interior Process</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v14.4.0: 386 experiments, 114 figures, 20 CSVs, 625 primary tests (414/419 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -11247,6 +11342,9 @@ def generate_figures() -> list[Path]:
     r381 = json.loads((RESULTS_DIR / "exp381_5dial_residual_entropy_decomposition_by_dial_and_section.json").read_text(encoding="utf-8"))
     r382 = json.loads((RESULTS_DIR / "exp382_5dial_minimal_pair_semantic_contrast_atlas.json").read_text(encoding="utf-8"))
     r383 = json.loads((RESULTS_DIR / "exp383_syntax_controlled_high_pmi_5dial_phrase_and_idiom_atlas.json").read_text(encoding="utf-8"))
+    r384 = json.loads((RESULTS_DIR / "exp384_syntax_residual_idioms_positional_and_zone_anatomy.json").read_text(encoding="utf-8"))
+    r385 = json.loads((RESULTS_DIR / "exp385_prefix_12values_complete_semantic_and_functional_atlas.json").read_text(encoding="utf-8"))
+    r386 = json.loads((RESULTS_DIR / "exp386_trigram_5dial_idioms_beyond_bigram_markov_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -11362,6 +11460,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig111_exp375_377_interior_m_biregister_scan_and_25pair_5dial_matrix.svg", build_fig111_exp375_377(r375, r376, r377)),
         (FIGURES_DIR / "fig112_exp378_380_380exp_milestone_syntax_rules_latin_wrap_and_mdl.svg", build_fig112_exp378_380(r378, r379, r380)),
         (FIGURES_DIR / "fig113_exp381_383_dial_entropy_minimal_pairs_and_syntax_idioms.svg", build_fig113_exp381_383(r381, r382, r383)),
+        (FIGURES_DIR / "fig114_exp384_386_idiom_cohesion_prefix_atlas_and_trigram_ceiling.svg", build_fig114_exp384_386(r384, r385, r386)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,194 @@
+{
+  "experiment": "Exp385",
+  "n_prefixes_ge50": 11,
+  "n_matrix_cells": 110,
+  "blind_odd_even_full_matrix_spearman_r": 0.9589,
+  "blind_odd_even_full_matrix_p": 6.676385356413583e-61,
+  "per_feature_odd_even_replication": {
+    "Herbal-A": {
+      "spearman_r": 0.8909,
+      "p": 0.00023345817037873163
+    },
+    "Herbal-B": {
+      "spearman_r": 0.8818,
+      "p": 0.0003301688021839005
+    },
+    "Balneo": {
+      "spearman_r": 0.7727,
+      "p": 0.005299487178643863
+    },
+    "Q20-Recipes": {
+      "spearman_r": 0.6545,
+      "p": 0.028864598957001886
+    },
+    "Pharma": {
+      "spearman_r": 0.8182,
+      "p": 0.0020831448404786904
+    },
+    "Astro_Zod": {
+      "spearman_r": 0.8455,
+      "p": 0.0010451821458586869
+    },
+    "Label_L": {
+      "spearman_r": 0.9818,
+      "p": 8.403066433955262e-08
+    },
+    "LineInit": {
+      "spearman_r": 0.9727,
+      "p": 5.142177049049182e-07
+    },
+    "LineFin": {
+      "spearman_r": 0.9,
+      "p": 0.00015997142806871369
+    },
+    "ParaStart": {
+      "spearman_r": 0.9545,
+      "p": 4.988898739949763e-06
+    }
+  },
+  "prefix_functional_atlas": [
+    {
+      "prefix": "P:NONE",
+      "total_count": 9520,
+      "HerbalA_pct": 22.2,
+      "Balneo_pct": 16.4,
+      "Q20_pct": 30.6,
+      "Label_pct": 2.5,
+      "LineInit_pct": 9.3,
+      "LineFin_pct": 15.4,
+      "ParaStart_pct": 0.4,
+      "top_prev_S_trigger": "S:NONE",
+      "dominant_role": "General_Core_Opener"
+    },
+    {
+      "prefix": "P:o",
+      "total_count": 7322,
+      "HerbalA_pct": 13.4,
+      "Balneo_pct": 14.9,
+      "Q20_pct": 32.3,
+      "Label_pct": 7.0,
+      "LineInit_pct": 7.8,
+      "LineFin_pct": 14.4,
+      "ParaStart_pct": 0.6,
+      "top_prev_S_trigger": "S:edy",
+      "dominant_role": "General_Core_Opener"
+    },
+    {
+      "prefix": "P:ch",
+      "total_count": 5754,
+      "HerbalA_pct": 24.6,
+      "Balneo_pct": 12.3,
+      "Q20_pct": 31.6,
+      "Label_pct": 1.1,
+      "LineInit_pct": 2.6,
+      "LineFin_pct": 10.1,
+      "ParaStart_pct": 0.0,
+      "top_prev_S_trigger": "S:NONE",
+      "dominant_role": "General_Core_Opener"
+    },
+    {
+      "prefix": "P:qo",
+      "total_count": 4982,
+      "HerbalA_pct": 13.1,
+      "Balneo_pct": 28.0,
+      "Q20_pct": 37.5,
+      "Label_pct": 0.2,
+      "LineInit_pct": 9.8,
+      "LineFin_pct": 6.6,
+      "ParaStart_pct": 0.7,
+      "top_prev_S_trigger": "S:edy",
+      "dominant_role": "Q20_Recipe_Marker"
+    },
+    {
+      "prefix": "P:d",
+      "total_count": 3225,
+      "HerbalA_pct": 34.7,
+      "Balneo_pct": 14.6,
+      "Q20_pct": 16.2,
+      "Label_pct": 2.5,
+      "LineInit_pct": 21.5,
+      "LineFin_pct": 19.3,
+      "ParaStart_pct": 0.5,
+      "top_prev_S_trigger": "S:y",
+      "dominant_role": "Line_Initial_Opener"
+    },
+    {
+      "prefix": "P:sh",
+      "total_count": 2928,
+      "HerbalA_pct": 18.7,
+      "Balneo_pct": 23.0,
+      "Q20_pct": 28.1,
+      "Label_pct": 0.6,
+      "LineInit_pct": 5.7,
+      "LineFin_pct": 5.7,
+      "ParaStart_pct": 0.3,
+      "top_prev_S_trigger": "S:NONE",
+      "dominant_role": "General_Core_Opener"
+    },
+    {
+      "prefix": "P:y",
+      "total_count": 1636,
+      "HerbalA_pct": 26.9,
+      "Balneo_pct": 6.9,
+      "Q20_pct": 21.0,
+      "Label_pct": 4.3,
+      "LineInit_pct": 37.0,
+      "LineFin_pct": 8.7,
+      "ParaStart_pct": 1.0,
+      "top_prev_S_trigger": "S:NONE",
+      "dominant_role": "Line_Initial_Opener"
+    },
+    {
+      "prefix": "P:k",
+      "total_count": 1208,
+      "HerbalA_pct": 29.5,
+      "Balneo_pct": 10.2,
+      "Q20_pct": 31.0,
+      "Label_pct": 1.0,
+      "LineInit_pct": 8.7,
+      "LineFin_pct": 9.4,
+      "ParaStart_pct": 6.5,
+      "top_prev_S_trigger": "S:NONE",
+      "dominant_role": "Paragraph_Opener"
+    },
+    {
+      "prefix": "P:t",
+      "total_count": 973,
+      "HerbalA_pct": 26.0,
+      "Balneo_pct": 14.2,
+      "Q20_pct": 28.7,
+      "Label_pct": 0.7,
+      "LineInit_pct": 41.9,
+      "LineFin_pct": 6.9,
+      "ParaStart_pct": 18.3,
+      "top_prev_S_trigger": "S:ey",
+      "dominant_role": "Paragraph_Opener"
+    },
+    {
+      "prefix": "P:p",
+      "total_count": 531,
+      "HerbalA_pct": 16.0,
+      "Balneo_pct": 15.8,
+      "Q20_pct": 44.1,
+      "Label_pct": 0.2,
+      "LineInit_pct": 71.6,
+      "LineFin_pct": 2.7,
+      "ParaStart_pct": 63.2,
+      "top_prev_S_trigger": "S:edy",
+      "dominant_role": "Paragraph_Opener"
+    },
+    {
+      "prefix": "P:f",
+      "total_count": 111,
+      "HerbalA_pct": 26.1,
+      "Balneo_pct": 5.4,
+      "Q20_pct": 35.1,
+      "Label_pct": 1.8,
+      "LineInit_pct": 31.8,
+      "LineFin_pct": 8.4,
+      "ParaStart_pct": 29.9,
+      "top_prev_S_trigger": "S:NONE",
+      "dominant_role": "Paragraph_Opener"
+    }
+  ]
+}
