@@ -1,5 +1,5 @@
 {
-  "version": "14.6.0",
+  "version": "14.7.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -491,6 +491,9 @@
     "exp389_5col_grid_d5d": 1.658,
     "exp390_rf_pgv_top3_acc_pct": 89.5,
     "exp391_tablebound_latin_d5d": 1.145,
-    "exp392_word_entropy_retained_pct": 88.3
+    "exp392_word_entropy_retained_pct": 88.3,
+    "exp393_code_to_latin_even_z": 2.97,
+    "exp394_mhg_raw_wrap_pct": 76.9,
+    "exp395_f75r_lofo_slot_r": 0.2977
   }
 }

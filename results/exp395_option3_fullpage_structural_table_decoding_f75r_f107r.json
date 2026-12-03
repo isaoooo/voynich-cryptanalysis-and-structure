@@ -1,0 +1,159 @@
+{
+  "experiment": "Exp395",
+  "f75r_Balneo_FullPage_Decoding": {
+    "folio": "f75r",
+    "n_lines": 53,
+    "n_tokens": 418,
+    "blind_LOFO_slot_order_spearman_r": 0.2977,
+    "blind_LOFO_slot_order_p": 5.290668006552263e-10,
+    "operational_role_distribution": {
+      "ITEM": 105,
+      "PROC": 98,
+      "ACT": 82,
+      "ENT": 58,
+      "HEAD": 42,
+      "OPEN": 26,
+      "CLOSE": 7
+    },
+    "first_10_lines_decoded": [
+      {
+        "line_id": "1",
+        "is_para_start": true,
+        "n_words": 7,
+        "operational_gloss": "kchedykary=OPEN[k] -> okeey=ENT[o/e] -> qokar=PROC[qo/ar] -> shyk=ACT[sh/NONE] -> chedy=ACT[ch/edy] -> qotar=PROC[qo/ar] -> shedy=ACT[sh/edy]"
+      },
+      {
+        "line_id": "2",
+        "is_para_start": false,
+        "n_words": 8,
+        "operational_gloss": "dain=HEAD[d/a] -> shey=ACT[sh/ey] -> ly=ITEM[NONE/NONE] -> ssheol=ITEM[e/ol] -> qolchhdy=PROC[qo/dy] -> chedykar=ACT[ch/ar] -> chekeedy=ACT[ch/edy] -> ror=ITEM[o/r]"
+      },
+      {
+        "line_id": "3",
+        "is_para_start": false,
+        "n_words": 9,
+        "operational_gloss": "qokain=PROC[qo/ain] -> chal=ACT[ch/al] -> orchey=ENT[o/o] -> qey=ITEM[e/y] -> kain=OPEN[k] -> sheeky=ACT[sh/y] -> ltain=ITEM[NONE/ain] -> olkar=ENT[o/o] -> or=ITEM[o/NONE]"
+      },
+      {
+        "line_id": "4",
+        "is_para_start": false,
+        "n_words": 10,
+        "operational_gloss": "dackhy=HEAD[d/a] -> lkamo=ITEM[o/NONE] -> ykeey=HEAD[y/e] -> lshey=ITEM[NONE/ey] -> kal=OPEN[k] -> dy=ITEM[NONE/NONE] -> shey=ACT[sh/ey] -> ok=ITEM[o/NONE] -> shey=ACT[sh/ey] -> qokeedy=PROC[qo/edy]"
+      },
+      {
+        "line_id": "5",
+        "is_para_start": false,
+        "n_words": 10,
+        "operational_gloss": "shey=ACT[sh/ey] -> kar=OPEN[k] -> chey=ACT[ch/ey] -> ckhey=ITEM[NONE/ey] -> r=ITEM[NONE/NONE] -> ain=ITEM[a/n] -> ol=ITEM[o/NONE] -> olsheedy=ENT[o/o] -> qokeey=PROC[qo/ey] -> qoky=PROC[qo/y]"
+      },
+      {
+        "line_id": "6",
+        "is_para_start": false,
+        "n_words": 8,
+        "operational_gloss": "pcheykeeor=OPEN[p] -> olky=ENT[o/o] -> dar=HEAD[d/a] -> okey=ENT[o/o] -> qokain=PROC[qo/ain] -> chcthy=ACT[ch/y] -> qokeedy=PROC[qo/edy] -> qoky=PROC[qo/y]"
+      },
+      {
+        "line_id": "7",
+        "is_para_start": false,
+        "n_words": 9,
+        "operational_gloss": "pchedy=OPEN[p] -> qokshdy=PROC[qo/dy] -> ytain=HEAD[y/NONE] -> chedy=ACT[ch/edy] -> qokar=PROC[qo/ar] -> chy=ITEM[NONE/y] -> lol=ITEM[o/l] -> chedy=ACT[ch/edy] -> qoky=PROC[qo/y]"
+      },
+      {
+        "line_id": "8",
+        "is_para_start": false,
+        "n_words": 8,
+        "operational_gloss": "sor=ITEM[o/r] -> chey=ACT[ch/ey] -> qokardy=PROC[qo/dy] -> dsheckhy=HEAD[d/e] -> qokain=PROC[qo/ain] -> chckhy=ACT[ch/y] -> lshedy=ITEM[NONE/edy] -> okeedy=ENT[o/o]"
+      },
+      {
+        "line_id": "9",
+        "is_para_start": false,
+        "n_words": 9,
+        "operational_gloss": "qokchdy=PROC[qo/dy] -> chcthy=ACT[ch/y] -> lo=ITEM[o/NONE] -> qokedy=PROC[qo/edy] -> qokan=PROC[qo/n] -> checkhy=ACT[ch/y] -> qokar=PROC[qo/ar] -> olchedy=ENT[o/o] -> sal=ITEM[a/l]"
+      },
+      {
+        "line_id": "10",
+        "is_para_start": false,
+        "n_words": 10,
+        "operational_gloss": "dshor=HEAD[d/NONE] -> qotar=PROC[qo/ar] -> chdy=ACT[ch/dy] -> shey=ACT[sh/ey] -> qokain=PROC[qo/ain] -> chckhy=ACT[ch/y] -> dy=ITEM[NONE/NONE] -> otey=ENT[o/o] -> tedy=OPEN[t] -> lchedy=ITEM[NONE/edy]"
+      }
+    ]
+  },
+  "f107r_Q20Recipes_FullPage_Decoding": {
+    "folio": "f107r",
+    "n_lines": 51,
+    "n_tokens": 487,
+    "blind_LOFO_slot_order_spearman_r": 0.2901,
+    "blind_LOFO_slot_order_p": 6.735686698823811e-11,
+    "operational_role_distribution": {
+      "ITEM": 128,
+      "ENT": 107,
+      "ACT": 101,
+      "PROC": 60,
+      "OPEN": 52,
+      "HEAD": 32,
+      "CLOSE": 7
+    },
+    "first_10_lines_decoded": [
+      {
+        "line_id": "1",
+        "is_para_start": true,
+        "n_words": 10,
+        "operational_gloss": "pchdlar=OPEN[p] -> sheolor=ACT[sh/or] -> ykeeol=HEAD[y/e] -> qokchy=PROC[qo/y] -> otor=ENT[o/o] -> okeesodar=ENT[o/e] -> tarair=OPEN[t] -> oteey=ENT[o/e] -> otaiin=ENT[o/o] -> ytar=HEAD[y/NONE]"
+      },
+      {
+        "line_id": "2",
+        "is_para_start": false,
+        "n_words": 13,
+        "operational_gloss": "dchey=HEAD[d/NONE] -> qoteos=PROC[qo/s] -> aiin=ITEM[a/in] -> shedy=ACT[sh/edy] -> oteed=ENT[o/e] -> qor=ITEM[o/r] -> aiin=ITEM[a/in] -> cheockhy=ACT[ch/y] -> olkeey=ENT[o/e] -> qotain=PROC[qo/ain] -> chey=ACT[ch/ey] -> qeeey=ITEM[e/ey] -> lor=ITEM[o/r]"
+      },
+      {
+        "line_id": "3",
+        "is_para_start": false,
+        "n_words": 8,
+        "operational_gloss": "olcheey=ENT[o/e] -> cheos=ACT[ch/s] -> qokeeey=PROC[qo/ey] -> ycheedy=HEAD[y/NONE] -> qotain=PROC[qo/ain] -> ykain=HEAD[y/NONE] -> okeey=ENT[o/e] -> raiin=ITEM[a/in]"
+      },
+      {
+        "line_id": "4",
+        "is_para_start": true,
+        "n_words": 11,
+        "operational_gloss": "teeody=OPEN[t] -> chedain=ACT[ch/ain] -> qoteey=PROC[qo/ey] -> qokar=PROC[qo/ar] -> deeoltedy=HEAD[d/e] -> otar=ENT[o/o] -> ain=ITEM[a/n] -> chady=ACT[ch/dy] -> otokcho=ENT[o/o] -> qoked=PROC[qo/NONE] -> okchedy=ENT[o/NONE]"
+      },
+      {
+        "line_id": "5",
+        "is_para_start": false,
+        "n_words": 10,
+        "operational_gloss": "olkchedy=ENT[o/o] -> tedy=OPEN[t] -> oteeey=ENT[o/e] -> okchedy=ENT[o/NONE] -> qokeed=PROC[qo/NONE] -> qokear=PROC[qo/ar] -> chedy=ACT[ch/edy] -> chokchedy=ACT[ch/edy] -> qokain=PROC[qo/ain] -> ar=ITEM[a/NONE]"
+      },
+      {
+        "line_id": "6",
+        "is_para_start": false,
+        "n_words": 10,
+        "operational_gloss": "okcheey=ENT[o/e] -> qokeedy=PROC[qo/edy] -> chotchedy=ACT[ch/edy] -> daiinar=HEAD[d/a] -> oteey=ENT[o/e] -> lteey=ITEM[e/ey] -> chedaiin=ACT[ch/aiin] -> okchey=ENT[o/NONE] -> otaiin=ENT[o/o] -> am=ITEM[a/NONE]"
+      },
+      {
+        "line_id": "7",
+        "is_para_start": false,
+        "n_words": 6,
+        "operational_gloss": "ytaiin=HEAD[y/NONE] -> cheotchey=ACT[ch/ey] -> okaiin=ENT[o/o] -> chckhy=ACT[ch/y] -> okeedy=ENT[o/o] -> otcheey=ENT[o/e]"
+      },
+      {
+        "line_id": "8",
+        "is_para_start": true,
+        "n_words": 10,
+        "operational_gloss": "torshor=OPEN[t] -> sheeey=ACT[sh/ey] -> oteeol=ENT[o/e] -> qokeey=PROC[qo/ey] -> qokedy=PROC[qo/edy] -> lkaiin=ITEM[NONE/aiin] -> qokaiin=PROC[qo/aiin] -> qokar=PROC[qo/ar] -> al=ITEM[a/NONE] -> okiroley=ENT[o/o]"
+      },
+      {
+        "line_id": "9",
+        "is_para_start": false,
+        "n_words": 11,
+        "operational_gloss": "okaiin=ENT[o/o] -> sheey=ACT[sh/ey] -> tcheol=OPEN[t] -> kain=OPEN[k] -> okeey=ENT[o/e] -> chedy=ACT[ch/edy] -> okeedy=ENT[o/o] -> chdykchedy=ACT[ch/edy] -> chey=ACT[ch/ey] -> kain=OPEN[k] -> an=ITEM[a/NONE]"
+      },
+      {
+        "line_id": "10",
+        "is_para_start": false,
+        "n_words": 12,
+        "operational_gloss": "yteedy=HEAD[y/NONE] -> qokeedy=PROC[qo/edy] -> okeol=ENT[o/e] -> lchedy=ITEM[NONE/edy] -> qokal=PROC[qo/al] -> lor=ITEM[o/r] -> sheal=ACT[sh/al] -> cheedaiin=ACT[ch/aiin] -> chey=ACT[ch/ey] -> sair=ITEM[a/r] -> alo=ITEM[o/NONE] -> m=ITEM[NONE/NONE]"
+      }
+    ]
+  }
+}

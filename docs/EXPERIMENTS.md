@@ -1760,3 +1760,14 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **Exact Invertibility & Information-Loss Audit (`exp392`)**: Encoding `8,109` unique Latin words through this table-bound 5-column encoder produces `4,223` unique 5-dial codes (**`1.92` Latin words/code**, matching MS 408's **`2.08` surface words/5-dial code** from `Exp358`), retaining **`88.3%`** of Latin word entropy (`9.770b` of `11.068b`) while irreversibly merging **`1.298 bits/token`** of exact-word equivocation. Even WITH the exact key, blind Even recovery hits **`100.0%` Domain Semantic Class**, **`56.1%` Top-1**, and **`68.3%` Top-5** exact word — proving that a table-bound 5-column pharmacopoeia encoding behaves as **semi-lossy structured shorthand**, not a 1-to-1 letter substitution cipher (`0` historical plaintext words claimed).
 
 ![Figure 116 — 390-Exp Milestone: (P,G,V)->RF Table, Table-Bound Real Latin d5D=1.145 & Invertibility Audit](../figures/fig116_exp390_392_390exp_milestone_rf_table_d5d_closure_and_invertibility.svg)
+
+
+---
+
+## 116. Direct Code-to-Latin Matching, MHG German/Occitan Collision & Full-Page Operational Decoding (`exp393`–`exp395`, `Fig. 117`)
+
+- **Option 1 — Direct 50×50 MS 408 ↔ Real-Latin 5-Attr Code Matching (`exp393`)**: Fitting a 1-to-1 bijection strictly on Odd folios (4 positional/freq cues + 50×50 inline PPMI QAP) yields only a weak Zipfian graph echo on blind Even folios (`r = +0.0503` vs null `-0.0075`, `z = +2.97, p = 0.0020`), fails line-position alignment (`r = -0.0190, p = 0.896` null), and does **not** produce coherent Latin sentences — confirming blind code-to-code matching remains formally underdetermined.
+- **Option 2 — First-Ever Middle High German (`f116v` Language) & Old Occitan Medical Collision (`exp394`)**: Raw wrapped MHG German (`76.9%` `S->P` wrap retention) and Old Occitan (`80.5%`) both fail MS 408's `7.9%` line-wrap reset by `9.7x–10.2x`, while applying `Exp391`'s 1-line table-bound 5-col encoder eliminates wrap retention (`0.0%`; small-clause vocab caveat explicitly noted).
+- **Option 3 — Full-Page Blind LOFO Operational Data-Table Decoding (`exp395`)**: Decoding complete flagship pages strictly blind (trained on all OTHER folios), both **`f75r` (Balneo, `53` lines, `418` tokens: `r = +0.2977, p = 5.29e-10`)** and **`f107r` (Q20 Recipes, `51` lines, `487` tokens: `r = +0.2901, p = 6.74e-11`)** exhibit highly significant operational slot ordering and a clean register inversion (`f75r`: `PROC 23.4% > ENT 13.9%` vs `f107r`: `ENT 22.0% > PROC 12.3%`, `OPEN` doubling `6.2% -> 10.7%`; `0` historical plaintext words claimed).
+
+![Figure 117 — Code-to-Latin Matching, MHG/Occitan Collision & Full-Page Operational Decoding](../figures/fig117_exp393_395_code_matching_mhg_occitan_and_fullpage_decoding.svg)

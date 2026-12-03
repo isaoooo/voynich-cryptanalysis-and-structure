@@ -408,6 +408,9 @@ from exp389_routeC_untested_encodings_abjad_abbrev_grid_pinyin_collision import 
 from exp390_390exp_milestone_rf_lookup_table_reverse_engineering import run_exp390
 from exp391_table_bound_5col_latin_encoder_d5d_closure_test import run_exp391
 from exp392_table_bound_5col_encoder_invertibility_and_decipherability import run_exp392
+from exp393_option1_5dial_code_to_latin_5attr_code_direct_matching import run_exp393
+from exp394_option2_medieval_german_and_occitan_5dial_collision import run_exp394
+from exp395_option3_fullpage_structural_table_decoding_f75r_f107r import run_exp395
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -417,7 +420,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v14.6.0 — 392 Experiments, 116 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v14.7.0 — 395 Experiments, 117 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -827,6 +830,9 @@ def main():
     r390 = run_exp390()
     r391 = run_exp391()
     r392 = run_exp392()
+    r393 = run_exp393()
+    r394 = run_exp394()
+    r395 = run_exp395()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -843,7 +849,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "14.6.0",
+        "version": "14.7.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1335,6 +1341,9 @@ def main():
             "exp390_rf_pgv_top3_acc_pct": r390["partA_factor_decomposition_RF_prediction"]["Given_PGV"]["blind_even_top3_acc_pct"],
             "exp391_tablebound_latin_d5d": r391["TableBound_Real_Latin_5Col_Encoder"]["dist_5d_to_MS408"],
             "exp392_word_entropy_retained_pct": r392["information_theoretic_budget"]["pct_Latin_word_entropy_retained"],
+            "exp393_code_to_latin_even_z": r393["blind_even_50x50_ppmi_alignment"]["perm_z"],
+            "exp394_mhg_raw_wrap_pct": r394["models"]["MHG_German_Raw_Wrapped"]["I2_S_to_P_wrap_retention_pct"],
+            "exp395_f75r_lofo_slot_r": r395["f75r_Balneo_FullPage_Decoding"]["blind_LOFO_slot_order_spearman_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

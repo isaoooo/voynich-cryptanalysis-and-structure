@@ -1,0 +1,192 @@
+{
+  "experiment": "Exp393",
+  "K_top_codes": 50,
+  "odd_train_ppmi_r": 0.222,
+  "blind_even_50x50_ppmi_alignment": {
+    "obs_even_ppmi_r": 0.0503,
+    "null_mean_r": -0.0075,
+    "perm_z": 2.97,
+    "perm_p_1000x": 0.002
+  },
+  "blind_even_line_position_alignment": {
+    "spearman_r": -0.019,
+    "p": 0.8959806139736755
+  },
+  "top15_matched_code_pairs": [
+    {
+      "rank": 1,
+      "ms408_top_word": "daiin",
+      "ms408_5dial": "P:d|G:NONE|V:a|RF:a|S:in",
+      "ms408_cnt": 1027,
+      "matched_latin_top3_words": [
+        "et"
+      ],
+      "matched_latin_5attr": "P:et|G:NONE|V:e|RF:T10|S:et",
+      "latin_cnt": 847
+    },
+    {
+      "rank": 2,
+      "ms408_top_word": "ol",
+      "ms408_5dial": "P:NONE|G:NONE|V:o|RF:f|S:NONE",
+      "ms408_cnt": 896,
+      "matched_latin_top3_words": [
+        "hanc",
+        "hac",
+        "ac"
+      ],
+      "matched_latin_5attr": "P:NONE|G:NONE|V:a|RF:T0|S:C4",
+      "latin_cnt": 238
+    },
+    {
+      "rank": 3,
+      "ms408_top_word": "qokeedy",
+      "ms408_5dial": "P:qo|G:k|V:o|RF:k|S:edy",
+      "ms408_cnt": 582,
+      "matched_latin_top3_words": [
+        "non"
+      ],
+      "matched_latin_5attr": "P:no|G:NONE|V:o|RF:T9|S:C1",
+      "latin_cnt": 225
+    },
+    {
+      "rank": 4,
+      "ms408_top_word": "y",
+      "ms408_5dial": "P:NONE|G:NONE|V:NONE|RF:y|S:NONE",
+      "ms408_cnt": 567,
+      "matched_latin_top3_words": [
+        "vino"
+      ],
+      "matched_latin_5attr": "P:NONE|G:LIQ|V:o|RF:T14|S:C3",
+      "latin_cnt": 120
+    },
+    {
+      "rank": 5,
+      "ms408_top_word": "chedy",
+      "ms408_5dial": "P:ch|G:NONE|V:NONE|RF:h|S:edy",
+      "ms408_cnt": 551,
+      "matched_latin_top3_words": [
+        "si"
+      ],
+      "matched_latin_5attr": "P:si|G:NONE|V:other|RF:T16|S:C1",
+      "latin_cnt": 611
+    },
+    {
+      "rank": 6,
+      "ms408_top_word": "ar",
+      "ms408_5dial": "P:NONE|G:NONE|V:a|RF:f|S:NONE",
+      "ms408_cnt": 546,
+      "matched_latin_top3_words": [
+        "in"
+      ],
+      "matched_latin_5attr": "P:in|G:NONE|V:other|RF:T1|S:in",
+      "latin_cnt": 471
+    },
+    {
+      "rank": 7,
+      "ms408_top_word": "aiin",
+      "ms408_5dial": "P:NONE|G:NONE|V:a|RF:i|S:in",
+      "ms408_cnt": 512,
+      "matched_latin_top3_words": [
+        "est",
+        "ferunt",
+        "aetas"
+      ],
+      "matched_latin_5attr": "P:NONE|G:NONE|V:e|RF:T6|S:C0",
+      "latin_cnt": 258
+    },
+    {
+      "rank": 8,
+      "ms408_top_word": "shedy",
+      "ms408_5dial": "P:sh|G:NONE|V:NONE|RF:h|S:edy",
+      "ms408_cnt": 506,
+      "matched_latin_top3_words": [
+        "neque",
+        "atque",
+        "utique"
+      ],
+      "matched_latin_5attr": "P:NONE|G:NONE|V:e|RF:T6|S:C2",
+      "latin_cnt": 238
+    },
+    {
+      "rank": 9,
+      "ms408_top_word": "o",
+      "ms408_5dial": "P:NONE|G:NONE|V:o|RF:o|S:NONE",
+      "ms408_cnt": 462,
+      "matched_latin_top3_words": [
+        "quoque"
+      ],
+      "matched_latin_5attr": "P:q|G:NONE|V:o|RF:T2|S:C2",
+      "latin_cnt": 102
+    },
+    {
+      "rank": 10,
+      "ms408_top_word": "chol",
+      "ms408_5dial": "P:ch|G:NONE|V:NONE|RF:h|S:ol",
+      "ms408_cnt": 379,
+      "matched_latin_top3_words": [
+        "cum"
+      ],
+      "matched_latin_5attr": "P:cu|G:NONE|V:other|RF:T15|S:um",
+      "latin_cnt": 321
+    },
+    {
+      "rank": 11,
+      "ms408_top_word": "qokeey",
+      "ms408_5dial": "P:qo|G:k|V:e|RF:e|S:ey",
+      "ms408_cnt": 352,
+      "matched_latin_top3_words": [
+        "quam"
+      ],
+      "matched_latin_5attr": "P:q|G:NONE|V:a|RF:T14|S:am",
+      "latin_cnt": 92
+    },
+    {
+      "rank": 12,
+      "ms408_top_word": "l",
+      "ms408_5dial": "P:NONE|G:NONE|V:NONE|RF:f|S:NONE",
+      "ms408_cnt": 339,
+      "matched_latin_top3_words": [
+        "est",
+        "aetas"
+      ],
+      "matched_latin_5attr": "P:qo|G:NONE|V:e|RF:T10|S:C0",
+      "latin_cnt": 253
+    },
+    {
+      "rank": 13,
+      "ms408_top_word": "chey",
+      "ms408_5dial": "P:ch|G:NONE|V:NONE|RF:h|S:ey",
+      "ms408_cnt": 338,
+      "matched_latin_top3_words": [
+        "ut"
+      ],
+      "matched_latin_5attr": "P:ut|G:NONE|V:other|RF:T1|S:C3",
+      "latin_cnt": 159
+    },
+    {
+      "rank": 14,
+      "ms408_top_word": "s",
+      "ms408_5dial": "P:NONE|G:NONE|V:NONE|RF:s|S:NONE",
+      "ms408_cnt": 326,
+      "matched_latin_top3_words": [
+        "modo",
+        "mortui"
+      ],
+      "matched_latin_5attr": "P:m|G:NONE|V:o|RF:T1|S:C0",
+      "latin_cnt": 80
+    },
+    {
+      "rank": 15,
+      "ms408_top_word": "saiin",
+      "ms408_5dial": "P:NONE|G:NONE|V:a|RF:a|S:in",
+      "ms408_cnt": 290,
+      "matched_latin_top3_words": [
+        "et",
+        "fieret",
+        "licet"
+      ],
+      "matched_latin_5attr": "P:I_o|G:NONE|V:e|RF:T10|S:et",
+      "latin_cnt": 86
+    }
+  ]
+}

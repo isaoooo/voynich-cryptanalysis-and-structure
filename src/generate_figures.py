@@ -11148,6 +11148,96 @@ def build_fig116_exp390_392(r390: dict, r391: dict, r392: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig117_exp393_395(r393: dict, r394: dict, r395: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 117: Direct 5-Dial <-> Latin 5-Attr Code Matching (exp393), MHG German & Old Occitan Collision (exp394) & Full-Page Operational Table Decoding f75r/f107r (exp395)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 117 — Code-to-Code Matching (exp393), MHG/Occitan Collision (exp394) &amp; Full-Page Table Decoding (exp395)</text>')
+    lines.append('  <text x="28" y="53" class="note">Code-to-Latin bijection fails line-pos (p=0.90) with only weak graph echo (r=+0.05); raw MHG/Occitan fail wrap reset (77-81%); LOFO table decoding hits p&lt;1e-9!</text>')
+
+    # Panel A (Top-Left): Exp393 Direct 50x50 Code-to-Code Matching (Honest Underdetermination)
+    lines.append('  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Option 1: MS 408 &lt;-&gt; Latin 5-Attr Code Matching (exp393)</text>')
+    pp93 = r393["blind_even_50x50_ppmi_alignment"]
+    ps93 = r393["blind_even_line_position_alignment"]
+    lines.append(
+        f'  <text x="40" y="114" class="val" style="font-size:7.1px;fill:#2563eb">• Odd Train PPMI r={r393["odd_train_ppmi_r"]:+.3f} -&gt; Blind Even PPMI r={pp93["obs_even_ppmi_r"]:+.4f} (z={pp93["perm_z"]:+.2f}, p={pp93["perm_p_1000x"]:.4f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="132" class="val" style="font-size:7.1px;fill:#dc2626">• Blind Even Line-Pos Alignment: r={ps93["spearman_r"]:+.4f} (p={ps93["p"]:.3f} NULL!)</text>'
+    )
+    lines.append('  <text x="40" y="154" class="axis" style="font-size:6.9px;fill:#1e293b">Top Matched Hubs (Zipfian function-word echo, NOT coherent Latin):</text>')
+    for idx, row in enumerate(r393["top15_matched_code_pairs"][:5]):
+        yc = 172 + idx * 15
+        lw = ", ".join(row["matched_latin_top3_words"][:2])
+        lines.append(
+            f'  <text x="46" y="{yc}" class="axis" style="font-size:6.7px;fill:#334155">#{row["rank"]} {escape(row["ms408_top_word"]):10s} &lt;-&gt; {escape(lw)} (MS n={row["ms408_cnt"]} vs Lat n={row["latin_cnt"]})</text>'
+        )
+    lines.append('  <text x="40" y="256" class="val" style="font-size:6.8px;fill:#dc2626">Verdict: Blind code-to-code matching cannot recover coherent Latin sentences!</text>')
+
+    # Panel B (Bottom-Left): Exp394 First-Ever MHG German & Old Occitan Wrap-Reset Contrast
+    lines.append('  <rect x="24" y="278" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. Option 2: MHG German &amp; Old Occitan Wrap Reset (exp394)</text>')
+    m94 = r394["models"]
+    bx0 = 186.0
+    b_rows = [
+        ("MS 408 Observed", 7.9, "7.9% S->P wrap retention (Target)", "#059669"),
+        ("MHG Table-Bound 5Col", m94["MHG_German_TableBound_5Col"]["I2_S_to_P_wrap_retention_pct"], f"{m94['MHG_German_TableBound_5Col']['I2_S_to_P_wrap_retention_pct']:.1f}% (1-line reset works)", "#2563eb"),
+        ("MHG German Raw", m94["MHG_German_Raw_Wrapped"]["I2_S_to_P_wrap_retention_pct"], f"{m94['MHG_German_Raw_Wrapped']['I2_S_to_P_wrap_retention_pct']:.1f}% (9.7x MS 408 — FAILS!)", "#dc2626"),
+        ("Old Occitan Raw", m94["Old_Occitan_Raw_Wrapped"]["I2_S_to_P_wrap_retention_pct"], f"{m94['Old_Occitan_Raw_Wrapped']['I2_S_to_P_wrap_retention_pct']:.1f}% (10.2x MS 408 — FAILS!)", "#dc2626"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 28
+        bw = min(max((pct / 90.0) * 115.0, 6.0), 120.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="446" class="axis" style="font-size:6.7px;fill:#475569">• Raw wrapped MHG German (f116v lang) &amp; Old Occitan both fail wrap reset</text>')
+    lines.append('  <text x="40" y="464" class="axis" style="font-size:6.7px;fill:#475569">• (Caveat: small 24-clause vocab compresses I1/I5; I2 wrap is vocab-invariant)</text>')
+
+    # Panel C (Right): Exp395 Full-Page Blind LOFO Operational Table Decoding (f75r & f107r)
+    lines.append('  <rect x="466" y="68" width="430" height="412" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Option 3: Full-Page Operational Decoding f75r &amp; f107r (exp395)</text>')
+    d75 = r395["f75r_Balneo_FullPage_Decoding"]
+    d107 = r395["f107r_Q20Recipes_FullPage_Decoding"]
+    lines.append(
+        f'  <text x="482" y="112" class="val" style="font-size:7.2px;fill:#059669">f75r (Balneo, {d75["n_lines"]} lines, {d75["n_tokens"]} toks): Blind LOFO r={d75["blind_LOFO_slot_order_spearman_r"]:+.4f} (p={d75["blind_LOFO_slot_order_p"]:.1e})</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="130" class="val" style="font-size:7.2px;fill:#2563eb">f107r (Q20, {d107["n_lines"]} lines, {d107["n_tokens"]} toks): Blind LOFO r={d107["blind_LOFO_slot_order_spearman_r"]:+.4f} (p={d107["blind_LOFO_slot_order_p"]:.1e})</text>'
+    )
+    cx0 = 562.0
+    roles = ["PROC", "ENT", "ACT", "ITEM", "OPEN", "HEAD", "CLOSE"]
+    r75 = d75["operational_role_distribution"]
+    r107 = d107["operational_role_distribution"]
+    for idx, rl in enumerate(roles):
+        yc = 158 + idx * 27
+        p75 = r75.get(rl, 0) / d75["n_tokens"] * 100.0
+        p107 = r107.get(rl, 0) / d107["n_tokens"] * 100.0
+        w75 = min(max((p75 / 32.0) * 110.0, 4.0), 115.0)
+        w107 = min(max((p107 / 32.0) * 110.0, 4.0), 115.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{rl}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{w75:.1f}" height="6" rx="1.5" fill="#059669"/>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc + 1}" width="{w107:.1f}" height="6" rx="1.5" fill="#2563eb"/>')
+        lines.append(
+            f'  <text x="{cx0 + max(w75, w107) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">f75r {p75:4.1f}% vs f107r {p107:4.1f}%</text>'
+        )
+
+    lines.append('  <rect x="482" y="356" width="398" height="110" rx="6" fill="#ecfdf5" stroke="#a7f3d0"/>')
+    lines.append('  <text x="494" y="376" class="val" style="font-size:7.1px;fill:#065f46">Operational Register Flip (Green=f75r Balneo, Blue=f107r Q20):</text>')
+    lines.append('  <text x="494" y="394" class="axis" style="font-size:6.8px;fill:#047857">• f75r Balneo: PROC (23.4%) dominates ENT (13.9%) [continuous process]</text>')
+    lines.append('  <text x="494" y="412" class="axis" style="font-size:6.8px;fill:#1d4ed8">• f107r Q20 : ENT (22.0%) &amp; OPEN (10.7%) surge [starred recipe lists]</text>')
+    lines.append('  <text x="494" y="430" class="axis" style="font-size:6.7px;fill:#065f46">• Line 1 f75r: OPEN[k] -&gt; ENT[o/e] -&gt; PROC[qo/ar] -&gt; ACT[sh] -&gt; ACT[ch]</text>')
+    lines.append('  <text x="494" y="448" class="axis" style="font-size:6.7px;fill:#1d4ed8">• Line 1 f107r: OPEN[p] -&gt; ACT[sh/or] -&gt; HEAD[y/e] -&gt; PROC[qo/y] -&gt; ENT[o]</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v14.7.0: 395 experiments, 117 figures, 20 CSVs, 636 primary tests (421/426 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -11529,6 +11619,9 @@ def generate_figures() -> list[Path]:
     r390 = json.loads((RESULTS_DIR / "exp390_390exp_milestone_rf_lookup_table_reverse_engineering.json").read_text(encoding="utf-8"))
     r391 = json.loads((RESULTS_DIR / "exp391_table_bound_5col_latin_encoder_d5d_closure_test.json").read_text(encoding="utf-8"))
     r392 = json.loads((RESULTS_DIR / "exp392_table_bound_5col_encoder_invertibility_and_decipherability.json").read_text(encoding="utf-8"))
+    r393 = json.loads((RESULTS_DIR / "exp393_option1_5dial_code_to_latin_5attr_code_direct_matching.json").read_text(encoding="utf-8"))
+    r394 = json.loads((RESULTS_DIR / "exp394_option2_medieval_german_and_occitan_5dial_collision.json").read_text(encoding="utf-8"))
+    r395 = json.loads((RESULTS_DIR / "exp395_option3_fullpage_structural_table_decoding_f75r_f107r.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -11647,6 +11740,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig114_exp384_386_idiom_cohesion_prefix_atlas_and_trigram_ceiling.svg", build_fig114_exp384_386(r384, r385, r386)),
         (FIGURES_DIR / "fig115_exp387_389_routesABC_real_5attr_landmarks_and_8system_collision.svg", build_fig115_exp387_389(r387, r388, r389)),
         (FIGURES_DIR / "fig116_exp390_392_390exp_milestone_rf_table_d5d_closure_and_invertibility.svg", build_fig116_exp390_392(r390, r391, r392)),
+        (FIGURES_DIR / "fig117_exp393_395_code_matching_mhg_occitan_and_fullpage_decoding.svg", build_fig117_exp393_395(r393, r394, r395)),
     ]
     written = []
     for path, content in outputs:

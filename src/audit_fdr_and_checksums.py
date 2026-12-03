@@ -353,6 +353,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r390 = load("exp390_390exp_milestone_rf_lookup_table_reverse_engineering.json")
     r391 = load("exp391_table_bound_5col_latin_encoder_d5d_closure_test.json")
     r392 = load("exp392_table_bound_5col_encoder_invertibility_and_decipherability.json")
+    r393 = load("exp393_option1_5dial_code_to_latin_5attr_code_direct_matching.json")
+    r394 = load("exp394_option2_medieval_german_and_occitan_5dial_collision.json")
+    r395 = load("exp395_option3_fullpage_structural_table_decoding_f75r_f107r.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -987,6 +990,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp390_rf_pgv_vs_marginal_bpt_wilcoxon", "positive_claim", float(r390["wilcoxon_p_PGV_vs_Marginal_bpt"])),
         ("exp390_rf_pgv_vs_v_only_bpt_wilcoxon", "positive_claim", float(r390["wilcoxon_p_PGV_vs_V_only_bpt"])),
         ("exp390_rf_pgv_vs_marginal_top1_acc_wilcoxon", "positive_claim", float(r390["wilcoxon_p_PGV_vs_Marginal_top1_acc"])),
+        ("exp393_code_to_latin_blind_even_ppmi_perm", "positive_claim", float(r393["blind_even_50x50_ppmi_alignment"]["perm_p_1000x"])),
+        ("exp393_code_to_latin_blind_pos_null_check", "null_result", float(r393["blind_even_line_position_alignment"]["p"])),
+        ("exp395_f75r_lofo_slot_order_spearman", "positive_claim", float(r395["f75r_Balneo_FullPage_Decoding"]["blind_LOFO_slot_order_p"])),
+        ("exp395_f107r_lofo_slot_order_spearman", "positive_claim", float(r395["f107r_Q20Recipes_FullPage_Decoding"]["blind_LOFO_slot_order_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

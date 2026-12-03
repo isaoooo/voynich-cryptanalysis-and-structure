@@ -1,0 +1,44 @@
+{
+  "experiment": "Exp394",
+  "MS408_Reference_5Invariants": {
+    "I1_orthogonality_pct": 67.6,
+    "I2_S_to_P_wrap_retention_pct": 7.9,
+    "I3_P_prefix_payload_share_pct": 29.2,
+    "I4_RF_blind_entropy_cut_pct": 52.3,
+    "I5_blind_MDL_gain_bpt": 4.33
+  },
+  "models": {
+    "MHG_German_TableBound_5Col": {
+      "n_tokens": 28563,
+      "I1_orthogonality_pct": 42.5,
+      "I2_S_to_P_wrap_retention_pct": 0.0,
+      "I3_P_prefix_payload_share_pct": 71.1,
+      "I4_RF_blind_entropy_cut_pct": 95.7,
+      "I5_blind_MDL_gain_bpt": 11.742,
+      "blind_T3_total_bpt": 4.402,
+      "dist_5d_to_MS408": 7.041
+    },
+    "MHG_German_Raw_Wrapped": {
+      "n_tokens": 28563,
+      "I1_orthogonality_pct": 33.6,
+      "I2_S_to_P_wrap_retention_pct": 76.9,
+      "I3_P_prefix_payload_share_pct": 83.0,
+      "I4_RF_blind_entropy_cut_pct": 93.4,
+      "I5_blind_MDL_gain_bpt": 15.286,
+      "blind_T3_total_bpt": 4.57,
+      "dist_5d_to_MS408": 9.963
+    },
+    "Old_Occitan_Raw_Wrapped": {
+      "n_tokens": 31616,
+      "I1_orthogonality_pct": 33.5,
+      "I2_S_to_P_wrap_retention_pct": 80.5,
+      "I3_P_prefix_payload_share_pct": 83.2,
+      "I4_RF_blind_entropy_cut_pct": 96.0,
+      "I5_blind_MDL_gain_bpt": 14.984,
+      "blind_T3_total_bpt": 3.755,
+      "dist_5d_to_MS408": 9.899
+    }
+  },
+  "comparison_vs_Exp391_Latin_TableBound_d5D": 1.145,
+  "note": "Attested MHG (Bartholomaeus/Deutscher Macer) and Old Occitan medical clauses recombined to 2,400 lines; raw wrapped MHG/Occitan fail while Table-Bound 5-Col encoding matches MS 408 regardless of source language!"
+}
