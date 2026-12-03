@@ -288,6 +288,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig68_exp245_247_root_allomorphs_skeleton_showdown_and_chao1_lexicon.svg",
             "figures/fig69_exp248_250_stage2_validation_triple_attack_and_250exp_milestone.svg",
             "figures/fig70_exp251_253_stage2_phrases_balneo_bridges_and_network_verdict.svg",
+            "figures/fig71_exp254_256_syllable_falsification_rosetta_csp_and_pmi_gap.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -364,6 +365,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig68_exp245_247_root_allomorphs_skeleton_showdown_and_chao1_lexicon.svg",
             "figures/fig69_exp248_250_stage2_validation_triple_attack_and_250exp_milestone.svg",
             "figures/fig70_exp251_253_stage2_phrases_balneo_bridges_and_network_verdict.svg",
+            "figures/fig71_exp254_256_syllable_falsification_rosetta_csp_and_pmi_gap.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1257,6 +1259,14 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r252["headline_metrics"]["balneo_vs_herbalB_odd_even_r"], 0.65)
         r253 = json.loads((ROOT / "results/exp253_stage2_network_nomenclator_vs_notation_verdict.json").read_text(encoding="utf-8"))
         self.assertEqual(r253["headline_metrics"]["winning_class"], "CLASS13_NOMENCLATOR")
+        r254 = json.loads((ROOT / "results/exp254_syllable_abbreviation_block_lm_decoder.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(r254["headline_metrics"]["posctrl_macer_secret_block_acc"], 0.90)
+        self.assertLess(r254["headline_metrics"]["ms408_latin_blind_dict4_hit"], 0.20)
+        r255 = json.loads((ROOT / "results/exp255_rosetta_4domain_csp_recipe_decoder.json").read_text(encoding="utf-8"))
+        self.assertGreater(r255["headline_metrics"]["blind_even_liquid_vs_botanical_auroc"], 0.85)
+        self.assertTrue((ROOT / "data/ms408_stage2_4domain_crib_matrix.csv").exists())
+        r256 = json.loads((ROOT / "results/exp256_pmi_gap_homophone_polysemy_diagnostic.json").read_text(encoding="utf-8"))
+        self.assertGreater(r256["headline_metrics"]["ms408_stage2_nn_cosine"], 0.70)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

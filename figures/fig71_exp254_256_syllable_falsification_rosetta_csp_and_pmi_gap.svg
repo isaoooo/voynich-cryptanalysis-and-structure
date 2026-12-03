@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 71: Calibrated Syllable-Block Falsification (exp254), 4-Domain Rosetta CSP (exp255) &amp; PMI-Gap Diagnostic (exp256)">
+  <title>Figure 71: Calibrated Syllable-Block Falsification (exp254), 4-Domain Rosetta CSP (exp255) &amp; PMI-Gap Diagnostic (exp256)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 71 — Syllable-Block Falsification (exp254), 4-Domain Rosetta CSP (exp255) &amp; PMI-Gap Diagnostic (exp256)</text>
+  <text x="28" y="53" class="note">PosCtrl recovers 100% blocks (81.9% dict4) vs MS408 10.2%/6.0% (Wall B closed); 4-Domain Liquid vs Botanical AUROC=0.936; NN cos=0.761!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp254: 25-Block Syllable/Abbrev Decoder (Blind Even Holdout)</text>
+  <text x="38" y="125" class="label">PosCtrl Macer (100% blk)</text>
+  <rect x="188" y="112" width="135.2" height="18" rx="3" fill="#16a34a"/>
+  <text x="329.2" y="125" class="small">81.9% (bi 66.2%)</text>
+  <text x="38" y="171" class="label">MS 408 -> Latin</text>
+  <rect x="188" y="158" width="16.8" height="18" rx="3" fill="#dc2626"/>
+  <text x="210.8" y="171" class="small">10.2% (bi 1.0%)</text>
+  <text x="38" y="217" class="label">MS 408 -> Old Italian</text>
+  <rect x="188" y="204" width="9.9" height="18" rx="3" fill="#ea580c"/>
+  <text x="203.9" y="217" class="small">6.0% (bi 0.3%)</text>
+  <text x="38" y="256" class="small">Wall B closed: 1:1 EVA syllable/abbrev block cipher decisively falsified (68x-213x below PosCtrl).</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp255: 4-Domain Physical Replication &amp; Rosetta CSP</text>
+  <text x="480" y="117" class="label">Herbal (H) Odd->Even r</text>
+  <rect x="646" y="104" width="172.9" height="16" rx="3" fill="#16a34a"/>
+  <text x="824.9" y="117" class="small">0.865</text>
+  <text x="480" y="145" class="label">Balneo (B) Odd->Even r</text>
+  <rect x="646" y="132" width="149.3" height="16" rx="3" fill="#0284c7"/>
+  <text x="801.3" y="145" class="small">0.747</text>
+  <text x="480" y="173" class="label">Recipes (S) Odd->Even r</text>
+  <rect x="646" y="160" width="147.2" height="16" rx="3" fill="#7c3aed"/>
+  <text x="799.2" y="173" class="small">0.736</text>
+  <text x="480" y="201" class="label">Pharma (P) Odd->Even r</text>
+  <rect x="646" y="188" width="136.9" height="16" rx="3" fill="#d97706"/>
+  <text x="788.9" y="201" class="small">0.684</text>
+  <text x="480" y="229" class="label">Blind Liq vs Bot AUROC</text>
+  <rect x="646" y="216" width="187.2" height="16" rx="3" fill="#0f766e"/>
+  <text x="839.2" y="229" class="small">0.936</text>
+  <text x="480" y="256" class="small">Even Q20 5-Role x 5-Zone chi2=222.38 (z=+3.58, p=0.004); 131 roots CSV.</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp256: Stage-2 PMI-Gap Diagnostic (Odd-&gt;Even PMI r &amp; Top-80 NN Cosine) + Blind Stage-2H Test</text>
+  <text x="230" y="325" class="small">Odd-&gt;Even PMI r (0..1)</text>
+  <text x="510" y="325" class="small">Top-80 NN Context Cosine (0..1)</text>
+  <text x="38" y="347" class="label">MS 408 Stage-2 Roots (n=756 bg)</text>
+  <rect x="230" y="334" width="83.2" height="16" rx="3" fill="#0f766e"/>
+  <text x="319.2" y="347" class="small">0.693</text>
+  <rect x="510" y="334" width="167.3" height="16" rx="3" fill="#0f766e" opacity="0.72"/>
+  <text x="683.3" y="347" class="small">0.760</text>
+  <text x="38" y="375" class="label">MS 408 Stage-2H Merged (15 prs)</text>
+  <rect x="230" y="362" width="66.6" height="16" rx="3" fill="#dc2626"/>
+  <text x="302.6" y="375" class="small">0.555</text>
+  <rect x="510" y="362" width="163.1" height="16" rx="3" fill="#dc2626" opacity="0.72"/>
+  <text x="679.1" y="375" class="small">0.741</text>
+  <text x="38" y="403" class="label">Latin Baseline (token-matched)</text>
+  <rect x="230" y="390" width="112.2" height="16" rx="3" fill="#2563eb"/>
+  <text x="348.2" y="403" class="small">0.935</text>
+  <rect x="510" y="390" width="113.9" height="16" rx="3" fill="#2563eb" opacity="0.72"/>
+  <text x="629.9" y="403" class="small">0.518</text>
+  <text x="38" y="431" class="label">Latin Line-Scramble 100% (#1)</text>
+  <rect x="230" y="418" width="71.6" height="16" rx="3" fill="#7c3aed"/>
+  <text x="307.6" y="431" class="small">0.597</text>
+  <rect x="510" y="418" width="117.7" height="16" rx="3" fill="#7c3aed" opacity="0.72"/>
+  <text x="633.7" y="431" class="small">0.535</text>
+  <text x="38" y="459" class="label">Latin Polysemy 3-to-1</text>
+  <rect x="230" y="446" width="112.1" height="16" rx="3" fill="#d97706"/>
+  <text x="348.1" y="459" class="small">0.934</text>
+  <rect x="510" y="446" width="114.2" height="16" rx="3" fill="#d97706" opacity="0.72"/>
+  <text x="630.2" y="459" class="small">0.519</text>
+  <text x="38" y="486" class="small">Verdict: Merging high-cosine twins drops blind PMI (-0.139); MS 408 combines line-order freedom with super-rigid slot symmetry (NN cos=0.761 vs Latin 0.46-0.53).</text>
+</svg>

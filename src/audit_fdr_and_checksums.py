@@ -231,6 +231,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r250 = load("exp250_250exp_golden_stage2_crib_dossier.json")
     r251 = load("exp251_stage2_phrase_collocation_and_dosage_audit.json")
     r252 = load("exp252_balneo_recipes_liquid_bridge_cribs.json")
+    r254 = load("exp254_syllable_abbreviation_block_lm_decoder.json")
+    r255 = load("exp255_rosetta_4domain_csp_recipe_decoder.json")
+    r256 = load("exp256_pmi_gap_homophone_polysemy_diagnostic.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -602,6 +605,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp252_currierB_balneo_vs_herbalB_odd_even_spearman", "positive_claim", float(r252["headline_metrics"]["balneo_vs_herbalB_odd_even_p"])),
         ("exp252_currierB_recipes_vs_herbalB_odd_even_spearman", "positive_claim", float(r252["headline_metrics"]["recipes_vs_herbalB_odd_even_p"])),
         ("exp252_cross_split_balneo_recipes_exploratory", "exploratory", float(r252["headline_metrics"]["cross_split_balneo_recipes_p"])),
+        ("exp254_syllable_block_latin_dict4_null_check", "null_result", float(r254["ms408_vs_medieval_latin"]["dict4_hit_perm_p"])),
+        ("exp254_syllable_block_italian_dict4_null_check", "null_result", float(r254["ms408_vs_old_italian"]["dict4_hit_perm_p"])),
+        ("exp255_4domain_H_odd_even_spearman", "positive_claim", float(r255["domain_odd_even_replication"]["H"]["p"])),
+        ("exp255_4domain_B_odd_even_spearman", "positive_claim", float(r255["domain_odd_even_replication"]["B"]["p"])),
+        ("exp255_4domain_S_odd_even_spearman", "positive_claim", float(r255["domain_odd_even_replication"]["S"]["p"])),
+        ("exp255_4domain_P_odd_even_spearman", "positive_claim", float(r255["domain_odd_even_replication"]["P"]["p"])),
+        ("exp255_blind_even_q20_5role_x_5zone_perm", "positive_claim", float(r255["headline_metrics"]["blind_even_q20_5role_x_5zone_perm_p"])),
+        ("exp255_blind_even_liquid_vs_botanical_auroc_perm", "positive_claim", float(r255["headline_metrics"]["blind_even_liquid_vs_botanical_p"])),
+        ("exp256_stage2_full_odd_even_pmi_spearman", "positive_claim", float(r256["ms408_stage2_profile"]["odd_even_pmi_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

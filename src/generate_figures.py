@@ -7380,6 +7380,81 @@ def build_fig70_exp251_253(r251: dict, r252: dict, r253: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig71_exp254_256(r254: dict, r255: dict, r256: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 71: Calibrated Syllable-Block Falsification (exp254), 4-Domain Rosetta CSP (exp255) & PMI-Gap Diagnostic (exp256)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 71 — Syllable-Block Falsification (exp254), 4-Domain Rosetta CSP (exp255) &amp; PMI-Gap Diagnostic (exp256)</text>')
+    lines.append('  <text x="28" y="53" class="note">PosCtrl recovers 100% blocks (81.9% dict4) vs MS408 10.2%/6.0% (Wall B closed); 4-Domain Liquid vs Botanical AUROC=0.936; NN cos=0.761!</text>')
+
+    # Panel A (Top-Left): Exp254 Calibrated 25-Block Syllable/Abbreviation Decoder
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp254: 25-Block Syllable/Abbrev Decoder (Blind Even Holdout)</text>')
+    m254 = r254["headline_metrics"]
+    bars_a = [
+        ("PosCtrl Macer (100% blk)", m254["posctrl_macer_blind_dict4_hit"], m254["posctrl_macer_blind_bigram4_hit"], "#16a34a"),
+        ("MS 408 -> Latin", m254["ms408_latin_blind_dict4_hit"], m254["ms408_latin_blind_bigram4_hit"], "#dc2626"),
+        ("MS 408 -> Old Italian", m254["ms408_italian_blind_dict4_hit"], m254["ms408_italian_blind_bigram4_hit"], "#ea580c"),
+    ]
+    for idx, (lbl, hit4, bi4, col) in enumerate(bars_a):
+        y = 112 + idx * 46
+        bw = max(4.0, hit4 * 165.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="188" y="{y}" width="{bw:.1f}" height="18" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{194 + bw:.1f}" y="{y + 13}" class="small">{hit4*100:.1f}% (bi {bi4*100:.1f}%)</text>')
+    lines.append('  <text x="38" y="256" class="small">Wall B closed: 1:1 EVA syllable/abbrev block cipher decisively falsified (68x-213x below PosCtrl).</text>')
+
+    # Panel B (Top-Right): Exp255 4-Domain Physical Crib x Q20 Rosetta CSP
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp255: 4-Domain Physical Replication &amp; Rosetta CSP</text>')
+    m255 = r255["headline_metrics"]
+    bars_b = [
+        ("Herbal (H) Odd->Even r", m255["odd_even_lo_r_H"], "#16a34a"),
+        ("Balneo (B) Odd->Even r", m255["odd_even_lo_r_B"], "#0284c7"),
+        ("Recipes (S) Odd->Even r", m255["odd_even_lo_r_S"], "#7c3aed"),
+        ("Pharma (P) Odd->Even r", m255["odd_even_lo_r_P"], "#d97706"),
+        ("Blind Liq vs Bot AUROC", m255["blind_even_liquid_vs_botanical_auroc"], "#0f766e"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_b):
+        y = 104 + idx * 28
+        bw = max(4.0, val * 200.0)
+        lines.append(f'  <text x="480" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="646" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{652 + bw:.1f}" y="{y + 13}" class="small">{val:.3f}</text>')
+    lines.append(f'  <text x="480" y="256" class="small">Even Q20 5-Role x 5-Zone chi2={m255["blind_even_q20_5role_x_5zone_chi2"]} (z=+{m255["blind_even_q20_5role_x_5zone_perm_z"]}, p={m255["blind_even_q20_5role_x_5zone_perm_p"]}); 131 roots CSV.</text>')
+
+    # Panel C (Bottom): Exp256 PMI-Gap Diagnostic (Homophone vs Polysemy vs Line-Scramble + Stage-2H)
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp256: Stage-2 PMI-Gap Diagnostic (Odd-&gt;Even PMI r &amp; Top-80 NN Cosine) + Blind Stage-2H Test</text>')
+    m256 = r256["headline_metrics"]
+    ms_p = r256["ms408_stage2_profile"]
+    s2h = r256["ms408_stage2h_dehomophonized"]
+    rows_c = [
+        ("MS 408 Stage-2 Roots (n=756 bg)", ms_p["odd_even_pmi_r"], ms_p["mean_top80_nn_cosine"], "#0f766e"),
+        ("MS 408 Stage-2H Merged (15 prs)", s2h["odd_even_pmi_r"], s2h["mean_top80_nn_cosine"], "#dc2626"),
+        ("Latin Baseline (token-matched)", r256["calibrated_latin_models_ranked"][3]["odd_even_pmi_r"], r256["calibrated_latin_models_ranked"][3]["mean_top80_nn_cosine"], "#2563eb"),
+        ("Latin Line-Scramble 100% (#1)", r256["calibrated_latin_models_ranked"][0]["odd_even_pmi_r"], r256["calibrated_latin_models_ranked"][0]["mean_top80_nn_cosine"], "#7c3aed"),
+        ("Latin Polysemy 3-to-1", r256["calibrated_latin_models_ranked"][2]["odd_even_pmi_r"], r256["calibrated_latin_models_ranked"][2]["mean_top80_nn_cosine"], "#d97706"),
+    ]
+    lines.append('  <text x="230" y="325" class="small">Odd-&gt;Even PMI r (0..1)</text>')
+    lines.append('  <text x="510" y="325" class="small">Top-80 NN Context Cosine (0..1)</text>')
+    for idx, (lbl, pr, nnc, col) in enumerate(rows_c):
+        y = 334 + idx * 28
+        bw1 = max(4.0, pr * 120.0)
+        bw2 = max(4.0, nnc * 220.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="230" y="{y}" width="{bw1:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{236 + bw1:.1f}" y="{y + 13}" class="small">{pr:.3f}</text>')
+        lines.append(f'  <rect x="510" y="{y}" width="{bw2:.1f}" height="16" rx="3" fill="{col}" opacity="0.72"/>')
+        lines.append(f'  <text x="{516 + bw2:.1f}" y="{y + 13}" class="small">{nnc:.3f}</text>')
+    lines.append(f'  <text x="38" y="486" class="small">Verdict: Merging high-cosine twins drops blind PMI ({m256["stage2h_pmi_delta"]:+.3f}); MS 408 combines line-order freedom with super-rigid slot symmetry (NN cos=0.761 vs Latin 0.46-0.53).</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -7622,6 +7697,9 @@ def generate_figures() -> list[Path]:
     r251 = json.loads((RESULTS_DIR / "exp251_stage2_phrase_collocation_and_dosage_audit.json").read_text(encoding="utf-8"))
     r252 = json.loads((RESULTS_DIR / "exp252_balneo_recipes_liquid_bridge_cribs.json").read_text(encoding="utf-8"))
     r253 = json.loads((RESULTS_DIR / "exp253_stage2_network_nomenclator_vs_notation_verdict.json").read_text(encoding="utf-8"))
+    r254 = json.loads((RESULTS_DIR / "exp254_syllable_abbreviation_block_lm_decoder.json").read_text(encoding="utf-8"))
+    r255 = json.loads((RESULTS_DIR / "exp255_rosetta_4domain_csp_recipe_decoder.json").read_text(encoding="utf-8"))
+    r256 = json.loads((RESULTS_DIR / "exp256_pmi_gap_homophone_polysemy_diagnostic.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -7694,6 +7772,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig68_exp245_247_root_allomorphs_skeleton_showdown_and_chao1_lexicon.svg", build_fig68_exp245_247(r245, r246, r247)),
         (FIGURES_DIR / "fig69_exp248_250_stage2_validation_triple_attack_and_250exp_milestone.svg", build_fig69_exp248_250(r248, r249, r250)),
         (FIGURES_DIR / "fig70_exp251_253_stage2_phrases_balneo_bridges_and_network_verdict.svg", build_fig70_exp251_253(r251, r252, r253)),
+        (FIGURES_DIR / "fig71_exp254_256_syllable_falsification_rosetta_csp_and_pmi_gap.svg", build_fig71_exp254_256(r254, r255, r256)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,307 @@
+{
+  "experiment": "Exp255",
+  "title": "4-Domain Physical Crib x Quire 20 Recipe Joint Constraint Solver (Rosetta-Word Triangulation)",
+  "verdict": "BLIND_4DOMAIN_ROSETTA_ROLE_STRUCTURE_REPLICATED_ZERO_PLAINTEXT_CLAIMED",
+  "headline_metrics": {
+    "n_stage2_roots_ge20": 131,
+    "odd_even_lo_r_H": 0.8647,
+    "odd_even_lo_r_P": 0.6844,
+    "odd_even_lo_r_B": 0.7465,
+    "odd_even_lo_r_S": 0.7359,
+    "blind_even_q20_5role_x_5zone_chi2": 222.38,
+    "blind_even_q20_5role_x_5zone_perm_z": 3.58,
+    "blind_even_q20_5role_x_5zone_perm_p": 0.004,
+    "blind_even_liquid_vs_botanical_auroc": 0.936,
+    "blind_even_liquid_vs_botanical_p": 0.001,
+    "n_liquid_vs_botanical_roots": 42,
+    "posctrl_apicius_5x5_chi2": 92.46
+  },
+  "domain_odd_even_replication": {
+    "H": {
+      "odd_even_spearman_r": 0.8647,
+      "p": 2.184e-40
+    },
+    "P": {
+      "odd_even_spearman_r": 0.6844,
+      "p": 2.04e-19
+    },
+    "B": {
+      "odd_even_spearman_r": 0.7465,
+      "p": 1.397e-24
+    },
+    "S": {
+      "odd_even_spearman_r": 0.7359,
+      "p": 1.352e-23
+    }
+  },
+  "role_counts_odd_assigned": {
+    "ROLE_5_CONNECTOR_MODIFIER": 23,
+    "ROLE_2_LIQUID_SOLVENT": 9,
+    "ROLE_4_CLAUSE_CLOSER_ACTION": 20,
+    "ROLE_1_RECIPE_OPENER": 46,
+    "ROLE_3_BOTANICAL_JAR_INGR": 33
+  },
+  "blind_even_5role_x_5zone_matrix": {
+    "ROLE_1_RECIPE_OPENER": {
+      "Z1_Head": 37,
+      "Z2_Open": 81,
+      "Z3_Mid": 1014,
+      "Z4_Close": 141,
+      "Z5_Cont": 126
+    },
+    "ROLE_2_LIQUID_SOLVENT": {
+      "Z1_Head": 4,
+      "Z2_Open": 50,
+      "Z3_Mid": 600,
+      "Z4_Close": 48,
+      "Z5_Cont": 37
+    },
+    "ROLE_3_BOTANICAL_JAR_INGR": {
+      "Z1_Head": 17,
+      "Z2_Open": 18,
+      "Z3_Mid": 321,
+      "Z4_Close": 32,
+      "Z5_Cont": 41
+    },
+    "ROLE_4_CLAUSE_CLOSER_ACTION": {
+      "Z1_Head": 6,
+      "Z2_Open": 35,
+      "Z3_Mid": 598,
+      "Z4_Close": 130,
+      "Z5_Cont": 120
+    },
+    "ROLE_5_CONNECTOR_MODIFIER": {
+      "Z1_Head": 16,
+      "Z2_Open": 60,
+      "Z3_Mid": 1450,
+      "Z4_Close": 117,
+      "Z5_Cont": 64
+    }
+  },
+  "top5_rosetta_anchors_per_role": {
+    "ROLE_1_RECIPE_OPENER": [
+      {
+        "root": "cheoc",
+        "n": 31,
+        "even_lo_B": -3.23,
+        "even_lo_P": -1.494,
+        "even_lo_H": -0.131,
+        "even_lo_S": 1.696
+      },
+      {
+        "root": "chec",
+        "n": 68,
+        "even_lo_B": -1.19,
+        "even_lo_P": -2.393,
+        "even_lo_H": -1.32,
+        "even_lo_S": 2.177
+      },
+      {
+        "root": "ofsh",
+        "n": 65,
+        "even_lo_B": 3.565,
+        "even_lo_P": 0.256,
+        "even_lo_H": -2.647,
+        "even_lo_S": -2.168
+      },
+      {
+        "root": "cf",
+        "n": 55,
+        "even_lo_B": -2.268,
+        "even_lo_P": -2.167,
+        "even_lo_H": 1.298,
+        "even_lo_S": 0.067
+      },
+      {
+        "root": "ain",
+        "n": 25,
+        "even_lo_B": 1.327,
+        "even_lo_P": 1.393,
+        "even_lo_H": -1.51,
+        "even_lo_S": 0.101
+      }
+    ],
+    "ROLE_2_LIQUID_SOLVENT": [
+      {
+        "root": "ect",
+        "n": 47,
+        "even_lo_B": 4.53,
+        "even_lo_P": -1.839,
+        "even_lo_H": -2.292,
+        "even_lo_S": -3.154
+      },
+      {
+        "root": "eck",
+        "n": 89,
+        "even_lo_B": 2.153,
+        "even_lo_P": -1.3,
+        "even_lo_H": -1.69,
+        "even_lo_S": -0.402
+      },
+      {
+        "root": "ofshe",
+        "n": 23,
+        "even_lo_B": 1.617,
+        "even_lo_P": 2.578,
+        "even_lo_H": -0.325,
+        "even_lo_S": -3.154
+      },
+      {
+        "root": "fok",
+        "n": 1675,
+        "even_lo_B": 1.757,
+        "even_lo_P": -1.722,
+        "even_lo_H": -2.077,
+        "even_lo_S": 0.157
+      },
+      {
+        "root": "eckh",
+        "n": 27,
+        "even_lo_B": 0.214,
+        "even_lo_P": -0.677,
+        "even_lo_H": -0.953,
+        "even_lo_S": 1.283
+      }
+    ],
+    "ROLE_3_BOTANICAL_JAR_INGR": [
+      {
+        "root": "ctho",
+        "n": 33,
+        "even_lo_B": -3.23,
+        "even_lo_P": 0.171,
+        "even_lo_H": 4.357,
+        "even_lo_S": -4.457
+      },
+      {
+        "root": "okc",
+        "n": 44,
+        "even_lo_B": -3.748,
+        "even_lo_P": -0.372,
+        "even_lo_H": 3.559,
+        "even_lo_S": -2.54
+      },
+      {
+        "root": "ckhe",
+        "n": 33,
+        "even_lo_B": -2.975,
+        "even_lo_P": 2.782,
+        "even_lo_H": 0.993,
+        "even_lo_S": -1.68
+      },
+      {
+        "root": "cthe",
+        "n": 38,
+        "even_lo_B": -2.975,
+        "even_lo_P": 2.362,
+        "even_lo_H": 1.36,
+        "even_lo_S": -1.68
+      },
+      {
+        "root": "ock",
+        "n": 42,
+        "even_lo_B": -3.693,
+        "even_lo_P": 2.413,
+        "even_lo_H": 0.25,
+        "even_lo_S": -0.289
+      }
+    ],
+    "ROLE_4_CLAUSE_CLOSER_ACTION": [
+      {
+        "root": "om",
+        "n": 21,
+        "even_lo_B": -2.664,
+        "even_lo_P": 1.645,
+        "even_lo_H": 0.812,
+        "even_lo_S": -0.165
+      },
+      {
+        "root": "so",
+        "n": 153,
+        "even_lo_B": 1.27,
+        "even_lo_P": 1.079,
+        "even_lo_H": -0.201,
+        "even_lo_S": -1.611
+      },
+      {
+        "root": "sa",
+        "n": 279,
+        "even_lo_B": 0.49,
+        "even_lo_P": 0.376,
+        "even_lo_H": -0.572,
+        "even_lo_S": 0.032
+      },
+      {
+        "root": "am",
+        "n": 62,
+        "even_lo_B": -1.927,
+        "even_lo_P": -0.966,
+        "even_lo_H": 0.302,
+        "even_lo_S": 0.825
+      },
+      {
+        "root": "y",
+        "n": 240,
+        "even_lo_B": 0.13,
+        "even_lo_P": -0.689,
+        "even_lo_H": 0.262,
+        "even_lo_S": -0.203
+      }
+    ],
+    "ROLE_5_CONNECTOR_MODIFIER": [
+      {
+        "root": "ch",
+        "n": 2994,
+        "even_lo_B": -0.466,
+        "even_lo_P": -0.867,
+        "even_lo_H": 0.703,
+        "even_lo_S": -0.306
+      },
+      {
+        "root": "ok",
+        "n": 1160,
+        "even_lo_B": 0.281,
+        "even_lo_P": -0.513,
+        "even_lo_H": -0.4,
+        "even_lo_S": 0.251
+      },
+      {
+        "root": "ot",
+        "n": 1018,
+        "even_lo_B": 0.159,
+        "even_lo_P": -1.748,
+        "even_lo_H": -0.534,
+        "even_lo_S": 0.619
+      },
+      {
+        "root": "ai",
+        "n": 937,
+        "even_lo_B": -1.098,
+        "even_lo_P": -0.776,
+        "even_lo_H": -0.657,
+        "even_lo_S": 1.269
+      },
+      {
+        "root": "ke",
+        "n": 746,
+        "even_lo_B": 0.006,
+        "even_lo_P": 1.492,
+        "even_lo_H": -0.914,
+        "even_lo_S": 0.115
+      }
+    ]
+  },
+  "sample_blind_even_q20_functional_parses": [
+    "ko[CLOSE] of[OPEN] ofc[INGR] ofafc[RARE] ofch[OPEN] of[OPEN] ot[CONN] ca[CLOSE] m[RARE]",
+    "shoc[RARE] of[OPEN] ck[CONN] ofche[OPEN] ch[CONN] ta[OPEN] yt[CLOSE] yt[CLOSE] ofchok[RARE]",
+    "kechoc[RARE] afafc[RARE] yt[CLOSE] cho[OPEN] otc[INGR] ot[CONN] ho[OPEN] s[INGR]",
+    "sh[LIQ] of[OPEN] ai[CONN] afo[OPEN] sh[LIQ] afc[INGR] eo[CLOSE] ca[CLOSE]",
+    "fo[OPEN] chai[RARE] am[CLOSE] ot[CONN] ot[CONN] ch[CONN] af[CLOSE] af[CLOSE] ch[CONN]"
+  ],
+  "positive_control_apicius_latin": {
+    "n_vocab": 25,
+    "blind_even_5x5_chi2": 92.46,
+    "blind_even_5x5_p": 1.643e-14,
+    "blind_even_diag_share": 0.1641
+  },
+  "exported_csv": "data/ms408_stage2_4domain_crib_matrix.csv"
+}

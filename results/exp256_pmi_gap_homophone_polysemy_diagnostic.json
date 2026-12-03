@@ -1,0 +1,419 @@
+{
+  "experiment": "Exp256",
+  "title": "Diagnosing the Stage-2 Bigram PMI Gap (Homophone Splitting vs. Polysemy vs. Line-Scramble + Blind Stage-2H Test)",
+  "verdict": "CLOSEST_MECHANISM_LATIN_LINESCRAMBLE_100PCT",
+  "headline_metrics": {
+    "ms408_stage2_pmi_r": 0.6932,
+    "ms408_stage2_top50_enr": 1.141,
+    "ms408_stage2_nn_cosine": 0.7605,
+    "latin_baseline_pmi_r": 0.9353,
+    "closest_model": "Latin_LineScramble_100pct",
+    "closest_model_3d_dist": 9.65,
+    "runner_up_model": "Latin_LineScramble_50pct",
+    "runner_up_3d_dist": 10.083,
+    "stage2h_merged_pairs": 15,
+    "stage2h_blind_pmi_r": 0.5546,
+    "stage2h_pmi_delta": -0.1386
+  },
+  "ms408_stage2_profile": {
+    "label": "MS408_Stage2_Roots",
+    "n_shared_bigrams": 756,
+    "odd_even_pmi_r": 0.6932,
+    "odd_even_pmi_p": 2.378e-109,
+    "top50_vs_shuffle_enr": 1.141,
+    "mean_top80_nn_cosine": 0.7605,
+    "top5_distributional_twins": [
+      [
+        "ch",
+        "sh",
+        0.954
+      ],
+      [
+        "ca",
+        "ch",
+        0.939
+      ],
+      [
+        "ot",
+        "ch",
+        0.933
+      ],
+      [
+        "of",
+        "ot",
+        0.927
+      ],
+      [
+        "ok",
+        "ca",
+        0.926
+      ]
+    ]
+  },
+  "ms408_stage2h_dehomophonized": {
+    "label": "MS408_Stage2H_DeHomophonized",
+    "n_shared_bigrams": 315,
+    "odd_even_pmi_r": 0.5546,
+    "odd_even_pmi_p": 8.467e-27,
+    "top50_vs_shuffle_enr": 1.042,
+    "mean_top80_nn_cosine": 0.7412,
+    "top5_distributional_twins": [
+      [
+        "et",
+        "cthe",
+        0.797
+      ],
+      [
+        "oe",
+        "cthe",
+        0.789
+      ],
+      [
+        "yc",
+        "oe",
+        0.778
+      ],
+      [
+        "os",
+        "et",
+        0.774
+      ],
+      [
+        "eck",
+        "et",
+        0.772
+      ]
+    ]
+  },
+  "odd_discovered_homophone_merges": [
+    [
+      "ch",
+      "sh",
+      0.928
+    ],
+    [
+      "ca",
+      "ch",
+      0.918
+    ],
+    [
+      "ot",
+      "ch",
+      0.909
+    ],
+    [
+      "of",
+      "ot",
+      0.905
+    ],
+    [
+      "ok",
+      "ca",
+      0.896
+    ],
+    [
+      "fok",
+      "ok",
+      0.894
+    ],
+    [
+      "che",
+      "ch",
+      0.892
+    ],
+    [
+      "ai",
+      "of",
+      0.876
+    ],
+    [
+      "fot",
+      "fok",
+      0.874
+    ],
+    [
+      "af",
+      "of",
+      0.872
+    ],
+    [
+      "ke",
+      "che",
+      0.871
+    ],
+    [
+      "fo",
+      "fok",
+      0.863
+    ],
+    [
+      "e",
+      "ke",
+      0.859
+    ],
+    [
+      "oke",
+      "ke",
+      0.84
+    ],
+    [
+      "oc",
+      "ok",
+      0.838
+    ]
+  ],
+  "calibrated_latin_models_ranked": [
+    {
+      "label": "Latin_LineScramble_100pct",
+      "n_shared_bigrams": 70,
+      "odd_even_pmi_r": 0.5966,
+      "odd_even_pmi_p": 5.014e-08,
+      "top50_vs_shuffle_enr": 0.939,
+      "mean_top80_nn_cosine": 0.5348,
+      "top5_distributional_twins": [
+        [
+          "est",
+          "in",
+          0.794
+        ],
+        [
+          "si",
+          "est",
+          0.762
+        ],
+        [
+          "et",
+          "est",
+          0.748
+        ],
+        [
+          "non",
+          "est",
+          0.697
+        ],
+        [
+          "quae",
+          "est",
+          0.687
+        ]
+      ],
+      "std_3d_dist_to_ms408": 9.65
+    },
+    {
+      "label": "Latin_LineScramble_50pct",
+      "n_shared_bigrams": 98,
+      "odd_even_pmi_r": 0.9114,
+      "odd_even_pmi_p": 8.56e-39,
+      "top50_vs_shuffle_enr": 1.142,
+      "mean_top80_nn_cosine": 0.5257,
+      "top5_distributional_twins": [
+        [
+          "in",
+          "ex",
+          0.743
+        ],
+        [
+          "est",
+          "et",
+          0.687
+        ],
+        [
+          "si",
+          "et",
+          0.684
+        ],
+        [
+          "aut",
+          "si",
+          0.678
+        ],
+        [
+          "non",
+          "et",
+          0.655
+        ]
+      ],
+      "std_3d_dist_to_ms408": 10.083
+    },
+    {
+      "label": "Latin_Polysemy_3to1",
+      "n_shared_bigrams": 155,
+      "odd_even_pmi_r": 0.9344,
+      "odd_even_pmi_p": 1.777e-70,
+      "top50_vs_shuffle_enr": 1.464,
+      "mean_top80_nn_cosine": 0.5192,
+      "top5_distributional_twins": [
+        [
+          "m1430",
+          "m1982",
+          0.803
+        ],
+        [
+          "m2083",
+          "m2321",
+          0.761
+        ],
+        [
+          "m2124",
+          "m923",
+          0.642
+        ],
+        [
+          "m2222",
+          "m2124",
+          0.64
+        ],
+        [
+          "m1477",
+          "m923",
+          0.623
+        ]
+      ],
+      "std_3d_dist_to_ms408": 10.518
+    },
+    {
+      "label": "Latin_Baseline_TokenMatched",
+      "n_shared_bigrams": 152,
+      "odd_even_pmi_r": 0.9353,
+      "odd_even_pmi_p": 1.515e-69,
+      "top50_vs_shuffle_enr": 1.494,
+      "mean_top80_nn_cosine": 0.5179,
+      "top5_distributional_twins": [
+        [
+          "in",
+          "ex",
+          0.81
+        ],
+        [
+          "est",
+          "sunt",
+          0.767
+        ],
+        [
+          "aut",
+          "at",
+          0.675
+        ],
+        [
+          "si",
+          "ubi",
+          0.657
+        ],
+        [
+          "his",
+          "iis",
+          0.652
+        ]
+      ],
+      "std_3d_dist_to_ms408": 10.599
+    },
+    {
+      "label": "Latin_Polysemy_2to1",
+      "n_shared_bigrams": 155,
+      "odd_even_pmi_r": 0.9332,
+      "odd_even_pmi_p": 6.841e-70,
+      "top50_vs_shuffle_enr": 1.495,
+      "mean_top80_nn_cosine": 0.5149,
+      "top5_distributional_twins": [
+        [
+          "m1265",
+          "m1882",
+          0.802
+        ],
+        [
+          "m2658",
+          "m2866",
+          0.761
+        ],
+        [
+          "m1614",
+          "m2502",
+          0.671
+        ],
+        [
+          "m203",
+          "m2984",
+          0.657
+        ],
+        [
+          "m817",
+          "m1282",
+          0.646
+        ]
+      ],
+      "std_3d_dist_to_ms408": 10.721
+    },
+    {
+      "label": "Latin_Homophone_1to2",
+      "n_shared_bigrams": 52,
+      "odd_even_pmi_r": 0.9294,
+      "odd_even_pmi_p": 2.737e-23,
+      "top50_vs_shuffle_enr": 1.326,
+      "mean_top80_nn_cosine": 0.5092,
+      "top5_distributional_twins": [
+        [
+          "est_h0",
+          "est_h1",
+          0.79
+        ],
+        [
+          "in_h0",
+          "in_h1",
+          0.78
+        ],
+        [
+          "ex_h0",
+          "in_h1",
+          0.754
+        ],
+        [
+          "si_h1",
+          "si_h0",
+          0.651
+        ],
+        [
+          "quam_h0",
+          "atque_h0",
+          0.651
+        ]
+      ],
+      "std_3d_dist_to_ms408": 10.837
+    },
+    {
+      "label": "Latin_Homophone_1to3",
+      "n_shared_bigrams": 11,
+      "odd_even_pmi_r": 0.6727,
+      "odd_even_pmi_p": 0.02331,
+      "top50_vs_shuffle_enr": 1.316,
+      "mean_top80_nn_cosine": 0.4564,
+      "top5_distributional_twins": [
+        [
+          "est_h1",
+          "est_h0",
+          0.686
+        ],
+        [
+          "est_h2",
+          "est_h1",
+          0.655
+        ],
+        [
+          "sed_h1",
+          "sed_h2",
+          0.634
+        ],
+        [
+          "in_h2",
+          "in_h0",
+          0.634
+        ],
+        [
+          "in_h1",
+          "in_h0",
+          0.607
+        ]
+      ],
+      "std_3d_dist_to_ms408": 12.922
+    }
+  ]
+}
