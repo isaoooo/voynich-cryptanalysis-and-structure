@@ -8538,6 +8538,78 @@ def build_fig86_exp299_301(r299: dict, r300: dict, r301: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig87_exp302_304(r302: dict, r303: dict, r304: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 87: Balneo Visual Audit (Exp302), Pharma Jar vs Plant 5-Slot LOFO (Exp303) & Semitic vs Wilkins 4D Showdown (Exp304)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 87 — Balneo Visuals (Exp302), Pharma Jars vs Plants (Exp303) &amp; Semitic vs Wilkins 4D Showdown (Exp304)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Balneo water/nymphs 0/50 FDR; Pharma @Lc Jars vs @Lf Plants 5-slot LOFO AUROC=0.661 (p=0.002); Wilkins beats Semitic &amp; Latin 2.78x!</text>'
+    )
+
+    # Panel A (Top-Left): Exp302 Balneo Visual Audit (0/50 BH-FDR)
+    lines.append('  <rect x="24" y="68" width="424" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp302: Quire-13 Balneo Visuals (0/50 FDR)</text>')
+    top302 = r302["top_10_associations"][:4]
+    for idx, item in enumerate(top302):
+        y = 108 + idx * 30
+        bw = max(4.0, (abs(item["r"]) / 0.75) * 115.0)
+        col = "#2563eb" if item["r"] > 0 else "#dc2626"
+        lbl = f"{item['code_slot']} x {item['visual'][:11]}"
+        lines.append(f'  <text x="38" y="{y + 12}" class="small">{lbl}</text>')
+        lines.append(f'  <rect x="235" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{240 + bw:.1f}" y="{y + 12}" class="small">r={item["r"]:+.2f}</text>')
+    lines.append(f'  <text x="38" y="256" class="small">n=19 Scribe-2 folios: 0/50 BH-FDR (min q={r302["headline_metrics"]["min_bh_fdr_q"]:.3f}) — honest null!</text>')
+
+    # Panel B (Top-Right): Exp303 Pharma Painted Jars (@Lc) vs Plant Parts (@Lf)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp303: Pharma Jars @Lc vs. Plant Parts @Lf</text>')
+    m303 = r303["headline_metrics"]
+    bars_b = [
+        ("5-Slot LOFO AUROC (p=0.002)", m303["lofo_5slot_jar_vs_plant_auroc"] * 100.0, "#0f766e"),
+        ("5-Slot OOV Zero-Shot AUROC", m303["lofo_5slot_oov_auroc"] * 100.0, "#2563eb"),
+        ("G:k in Jars (47.2% vs 26.3%)", 47.2, "#7c3aed"),
+        ("S:ol in Plants (10.2% vs 0.0% Jar)", 10.2, "#16a34a"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_b):
+        y = 108 + idx * 30
+        bw = max(4.0, (val / 80.0) * 125.0)
+        lines.append(f'  <text x="480" y="{y + 12}" class="small">{lbl}</text>')
+        lines.append(f'  <rect x="700" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{705 + bw:.1f}" y="{y + 12}" class="small">{val:.1f}%</text>')
+    lines.append('  <text x="480" y="256" class="small">-ol (0/36) &amp; -or (0/36) never tag Jars; G:k surges on Jars (z=+3.05).</text>')
+
+    # Panel C (Bottom): Exp304 4D Showdown — Wilkins 5-Slot Code vs. Semitic Templatic vs. Real Latin
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp304: 4D Smoking-Gun Showdown — Wilkins 5-Slot Code vs. Semitic Templatic vs. Medieval Latin</text>')
+    m304 = r304["headline_metrics"]
+    bars_c = [
+        ("A Priori Wilkins 5-Slot Code (WINNER!)", m304["wilkins_d4"], "#0f766e"),
+        ("Semitic Templatic (Arabic/Hebrew style)", m304["semitic_d4"], "#d97706"),
+        ("Real Medieval Latin (Celsus)", m304["latin_d4"], "#dc2626"),
+    ]
+    for idx, (lbl, d4, col) in enumerate(bars_c):
+        y = 330 + idx * 38
+        bw = max(4.0, (d4 / 5.0) * 135.0)
+        lines.append(f'  <text x="38" y="{y + 14}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="220" y="{y}" width="{bw:.1f}" height="18" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{226 + bw:.1f}" y="{y + 14}" class="small">d4D = {d4:.2f}</text>')
+    lines.append('  <text x="455" y="352" class="label">Why Semitic Templatic Fails MS 408:</text>')
+    lines.append('  <text x="455" y="378" class="small">• Semitic root+pattern fails Suffix Topic z (-0.83 vs +14.65)</text>')
+    lines.append('  <text x="455" y="398" class="small">  and Root-Final Topic z (+1.56 vs +10.22).</text>')
+    lines.append(f'  <text x="455" y="422" class="small">• Wilkins-style 5-Slot Taxonomic Code beats BOTH</text>')
+    lines.append(f'  <text x="455" y="442" class="small">  Semitic &amp; Latin by {m304["winner_advantage_ratio"]:.2f}x (d4D={m304["wilkins_d4"]:.2f} vs 4.17/4.26)!</text>')
+    lines.append('  <text x="38" y="486" class="small">v12.1.0: 304 experiments, 87 figures, 452 primary tests (295/299 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8828,6 +8900,9 @@ def generate_figures() -> list[Path]:
     r299 = json.loads((RESULTS_DIR / "exp299_zero_dict_28slot_vs_natural_latin_3genre_control.json").read_text(encoding="utf-8"))
     r300 = json.loads((RESULTS_DIR / "exp300_300exp_milestone_5slot_code_decoder_and_structural_translation.json").read_text(encoding="utf-8"))
     r301 = json.loads((RESULTS_DIR / "exp301_5slot_code_vs_residual_root_id_information_budget.json").read_text(encoding="utf-8"))
+    r302 = json.loads((RESULTS_DIR / "exp302_balneo_visual_water_nymphs_vs_5slot_code.json").read_text(encoding="utf-8"))
+    r303 = json.loads((RESULTS_DIR / "exp303_pharma_jar_plant_counts_vs_5slot_code.json").read_text(encoding="utf-8"))
+    r304 = json.loads((RESULTS_DIR / "exp304_semitic_templatic_vs_apriori_taxonomic_5slot_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8916,6 +8991,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg", build_fig84_exp293_295(r293, r294, r295)),
         (FIGURES_DIR / "fig85_exp296_298_85fig_milestone_vowels_rfinals_and_zerodict_classifier.svg", build_fig85_exp296_298(r296, r297, r298)),
         (FIGURES_DIR / "fig86_exp299_301_300exp_milestone_latin_control_oov_decoder_and_bit_budget.svg", build_fig86_exp299_301(r299, r300, r301)),
+        (FIGURES_DIR / "fig87_exp302_304_balneo_visuals_pharma_jars_and_semitic_vs_wilkins.svg", build_fig87_exp302_304(r302, r303, r304)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,87 @@
+{
+  "experiment": "Exp302_Balneo_Visual_Water_Nymphs_vs_5Slot_Code",
+  "n_balneo_folios": 19,
+  "n_tests_total": 50,
+  "top_10_associations": [
+    {
+      "visual": "nymph_label_count",
+      "code_slot": "pref_qo",
+      "r": 0.5905,
+      "p": 0.00776756556846551,
+      "bh_fdr_q": 0.34456
+    },
+    {
+      "visual": "blue_water_pct",
+      "code_slot": "vowel_o",
+      "r": 0.5421,
+      "p": 0.016496928456990467,
+      "bh_fdr_q": 0.34456
+    },
+    {
+      "visual": "blue_water_pct",
+      "code_slot": "suf_edy",
+      "r": -0.5211,
+      "p": 0.022160581123619016,
+      "bh_fdr_q": 0.34456
+    },
+    {
+      "visual": "blue_water_pct",
+      "code_slot": "suf_aiin",
+      "r": -0.4912,
+      "p": 0.03269231143726156,
+      "bh_fdr_q": 0.34456
+    },
+    {
+      "visual": "blue_water_pct",
+      "code_slot": "vowel_e",
+      "r": -0.4719,
+      "p": 0.04134676778606467,
+      "bh_fdr_q": 0.34456
+    },
+    {
+      "visual": "total_illus_pct",
+      "code_slot": "pref_sh",
+      "r": -0.4719,
+      "p": 0.04134676778606467,
+      "bh_fdr_q": 0.34456
+    },
+    {
+      "visual": "green_pool_pct",
+      "code_slot": "pref_sh",
+      "r": -0.4502,
+      "p": 0.05309156546974527,
+      "bh_fdr_q": 0.37923
+    },
+    {
+      "visual": "total_illus_pct",
+      "code_slot": "suf_edy",
+      "r": -0.386,
+      "p": 0.10265132732835121,
+      "bh_fdr_q": 0.64157
+    },
+    {
+      "visual": "green_to_gb_ratio",
+      "code_slot": "pref_sh",
+      "r": -0.3624,
+      "p": 0.1272632025798487,
+      "bh_fdr_q": 0.70702
+    },
+    {
+      "visual": "blue_water_pct",
+      "code_slot": "rfinal_k",
+      "r": 0.3491,
+      "p": 0.1429092824511441,
+      "bh_fdr_q": 0.71455
+    }
+  ],
+  "headline_metrics": {
+    "n_balneo_folios": 19,
+    "n_fdr_survivors_of_50": 0,
+    "best_pair": "pref_qo vs nymph_label_count",
+    "best_r": 0.5905,
+    "best_raw_p": 0.00777,
+    "min_bh_fdr_q": 0.34456,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Strict Single-Scribe Quire-13 Balneological Visual Audit (n=19 folios, 50 code-slot x visual tests): 0/50 survive BH-FDR < 0.05 (min q = 0.3446; strongest raw pair: pref_qo vs nymph_label_count, r=+0.5905, raw p=0.0078) \u2014 honestly falsifying direct Balneo water-color/nymph-count captioning even on 5-slot codes!"
+}

@@ -304,6 +304,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg",
             "figures/fig85_exp296_298_85fig_milestone_vowels_rfinals_and_zerodict_classifier.svg",
             "figures/fig86_exp299_301_300exp_milestone_latin_control_oov_decoder_and_bit_budget.svg",
+            "figures/fig87_exp302_304_balneo_visuals_pharma_jars_and_semitic_vs_wilkins.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -396,6 +397,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg",
             "figures/fig85_exp296_298_85fig_milestone_vowels_rfinals_and_zerodict_classifier.svg",
             "figures/fig86_exp299_301_300exp_milestone_latin_control_oov_decoder_and_bit_budget.svg",
+            "figures/fig87_exp302_304_balneo_visuals_pharma_jars_and_semitic_vs_wilkins.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1391,6 +1393,12 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r300["headline_metrics"]["oov_zeroshot_start_vs_end_auroc"], 0.85)
         r301 = json.loads((ROOT / "results/exp301_5slot_code_vs_residual_root_id_information_budget.json").read_text(encoding="utf-8"))
         self.assertGreater(r301["headline_metrics"]["ms408_code_share_of_folio_mi_pct"], 75.0)
+        r302 = json.loads((ROOT / "results/exp302_balneo_visual_water_nymphs_vs_5slot_code.json").read_text(encoding="utf-8"))
+        self.assertEqual(r302["headline_metrics"]["n_fdr_survivors_of_50"], 0)
+        r303 = json.loads((ROOT / "results/exp303_pharma_jar_plant_counts_vs_5slot_code.json").read_text(encoding="utf-8"))
+        self.assertGreater(r303["headline_metrics"]["lofo_5slot_jar_vs_plant_auroc"], 0.62)
+        r304 = json.loads((ROOT / "results/exp304_semitic_templatic_vs_apriori_taxonomic_5slot_showdown.json").read_text(encoding="utf-8"))
+        self.assertEqual(r304["headline_metrics"]["winner"], "A_Priori_Wilkins_5Slot_Code")
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

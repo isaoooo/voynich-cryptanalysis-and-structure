@@ -1,0 +1,120 @@
+{
+  "experiment": "Exp303_Pharma_Jar_Plant_Counts_vs_5Slot_Code",
+  "n_pharma_folios": 15,
+  "n_jar_tokens_Lc": 36,
+  "n_plant_tokens_Lf": 205,
+  "top_10_jar_vs_plant_slots": [
+    {
+      "feature": "G:k",
+      "jar_n": 17,
+      "jar_pct": 47.2,
+      "plant_n": 54,
+      "plant_pct": 26.3,
+      "log2_jar_vs_plant": 0.838,
+      "fisher_p": 0.016583609175606258,
+      "bh_fdr_q": 0.43104
+    },
+    {
+      "feature": "P:NONE",
+      "jar_n": 2,
+      "jar_pct": 5.6,
+      "plant_n": 42,
+      "plant_pct": 20.5,
+      "log2_jar_vs_plant": -1.61,
+      "fisher_p": 0.03440663273918907,
+      "bh_fdr_q": 0.43104
+    },
+    {
+      "feature": "G:NONE",
+      "jar_n": 9,
+      "jar_pct": 25.0,
+      "plant_n": 88,
+      "plant_pct": 42.9,
+      "log2_jar_vs_plant": -0.743,
+      "fisher_p": 0.04486064631732601,
+      "bh_fdr_q": 0.43104
+    },
+    {
+      "feature": "S:ol",
+      "jar_n": 0,
+      "jar_pct": 0.0,
+      "plant_n": 21,
+      "plant_pct": 10.2,
+      "log2_jar_vs_plant": -2.949,
+      "fisher_p": 0.05071064068142497,
+      "bh_fdr_q": 0.43104
+    },
+    {
+      "feature": "RF:f",
+      "jar_n": 15,
+      "jar_pct": 41.7,
+      "plant_n": 52,
+      "plant_pct": 25.4,
+      "log2_jar_vs_plant": 0.717,
+      "fisher_p": 0.06761001664804944,
+      "bh_fdr_q": 0.45975
+    },
+    {
+      "feature": "S:or",
+      "jar_n": 0,
+      "jar_pct": 0.0,
+      "plant_n": 18,
+      "plant_pct": 8.8,
+      "log2_jar_vs_plant": -2.732,
+      "fisher_p": 0.08331249677562302,
+      "bh_fdr_q": 0.4721
+    },
+    {
+      "feature": "P:y",
+      "jar_n": 4,
+      "jar_pct": 11.1,
+      "plant_n": 9,
+      "plant_pct": 4.4,
+      "log2_jar_vs_plant": 1.399,
+      "fisher_p": 0.11083218902237191,
+      "bh_fdr_q": 0.48272
+    },
+    {
+      "feature": "RF:o",
+      "jar_n": 0,
+      "jar_pct": 0.0,
+      "plant_n": 14,
+      "plant_pct": 6.8,
+      "log2_jar_vs_plant": -2.381,
+      "fisher_p": 0.1378589683890496,
+      "bh_fdr_q": 0.48272
+    },
+    {
+      "feature": "P:ch",
+      "jar_n": 1,
+      "jar_pct": 2.8,
+      "plant_n": 23,
+      "plant_pct": 11.2,
+      "log2_jar_vs_plant": -1.493,
+      "fisher_p": 0.14197698281173324,
+      "bh_fdr_q": 0.48272
+    },
+    {
+      "feature": "RF:k",
+      "jar_n": 1,
+      "jar_pct": 2.8,
+      "plant_n": 23,
+      "plant_pct": 11.2,
+      "log2_jar_vs_plant": -1.493,
+      "fisher_p": 0.14197698281173324,
+      "bh_fdr_q": 0.48272
+    }
+  ],
+  "headline_metrics": {
+    "lofo_5slot_jar_vs_plant_auroc": 0.6612,
+    "lofo_5slot_oov_auroc": 0.6586,
+    "lofo_perm_z": 3.05,
+    "lofo_perm_p": 0.002,
+    "n_slots_surviving_bh_fdr_005": 0,
+    "top_slot_feature": "G:k",
+    "top_slot_log2_odds": 0.838,
+    "top_slot_fdr_q": 0.43104,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Physical Object-Class Ground Truth in Pharma (Jars @Lc n=36 vs. Plant Parts @Lf n=205, 15 folios): MS 408's 5-Slot Code blindly distinguishes Painted Jars from Painted Plant Parts under strict Leave-One-Folio-Out CV at AUROC=0.6612 (OOV zero-shot AUROC=0.6586, z=+3.05, p=0.0020), with 0 specific 5-slot features surviving BH-FDR < 0.05 (top: G:k log2=+0.84, q=0.4310)!"
+}

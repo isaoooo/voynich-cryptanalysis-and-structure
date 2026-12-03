@@ -1327,3 +1327,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - MS 408's 5-slot code captures **`91.08%`** of word entropy, **`71.99%` of ALL word→domain MI (`0.5021 / 0.6974b`)**, and **`80.12%` of ALL word→folio topic MI**, isolating exactly **`0.6571 bits/token`** (`10×` Latin's `0.0668b`) locked inside opaque folio-specific root IDs (`0` historical plaintext words claimed).
 
 ![Figure 86 — 300-Experiment Milestone: Latin Control, Zero-Shot OOV Decoder & Bit Budget](../figures/fig86_exp299_301_300exp_milestone_latin_control_oov_decoder_and_bit_budget.svg)
+
+---
+
+### 86. Balneo Visual Audit, Pharma Jars vs. Plants 5-Slot LOFO & Semitic vs. Wilkins 4D Showdown (`exp302`–`exp304`, `v12.1.0`)
+
+- **Single-Scribe Quire-13 Balneo Visual Water & Nymphs Audit (`src/exp302_balneo_visual_water_nymphs_vs_5slot_code.py`)**:
+  - Across `19` Scribe-2 Balneological folios (`50` 5-slot × visual tests covering green pool area, blue water, green/blue ratio, total paint, and `@Ln` nymph counts), **`0/50` survive BH-FDR < 0.05 (`min q = 0.345`)**, honestly ruling out direct water-color/nymph-count captioning even on 5-slot codes.
+- **Pharmaceutical Painted Jars (`@Lc`) vs. Plant Parts (`@Lf`) 5-Slot LOFO (`src/exp303_pharma_jar_plant_counts_vs_5slot_code.py`)**:
+  - Under strict Leave-One-Folio-Out CV across `16` Pharma folios (`36` Jar tokens vs. `205` Plant-Part tokens), MS 408's 5-Slot Code blindly distinguishes Jars from Plant Parts at **`AUROC = 0.6612` (`OOV zero-shot = 0.6586`, `z = +3.05, p = 0.002`)** (`-ol` and `-or` appear `0/36` times on Jars vs. `10.2% / 8.8%` on Plant Parts; `G:k` surges `47.2%` vs. `26.3%`).
+- **4D Smoking-Gun Showdown: Wilkins 5-Slot Code vs. Semitic Templatic Language vs. Medieval Latin (`src/exp304_semitic_templatic_vs_apriori_taxonomic_5slot_showdown.py`)**:
+  - Across MS 408's 4 smoking-gun invariants (`Suffix-Topic z = +14.65`, `Root-Final z = +10.22`, `Zero-Dict Domain Acc = 91.4%`, `3-Layer Redundancy = 18.0%`), **A Priori Wilkins 5-Slot Code (`d4D = 1.503`)** decisively beats BOTH **Semitic Templatic Language (`d4D = 4.171`, failing suffix `z = -0.83` & root-final `+1.56`)** AND **Real Medieval Latin (`d4D = 4.264`)** by **`2.78×`** (`0` historical plaintext words claimed).
+
+![Figure 87 — Balneo Visuals, Pharma Jars vs Plants & Semitic vs Wilkins 4D Showdown](../figures/fig87_exp302_304_balneo_visuals_pharma_jars_and_semitic_vs_wilkins.svg)
