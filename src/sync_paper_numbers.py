@@ -249,6 +249,9 @@ def sync_paper_numbers() -> Path:
     r369 = load("exp369_5dial_entropy_allocation_vs_historical_schemas.json")
     r370 = load("exp370_370exp_milestone_full_ms_226folio_5dial_anomaly_and_key_scanner.json")
     r371 = load("exp371_f1r_rosettes_f85v2_and_f116v_5dial_decoding_profile.json")
+    r372 = load("exp372_f66r_margin_key_column_vs_body_prose_index_audit.json")
+    r373 = load("exp373_all_sections_same_page_labels_vs_prose_5dial_dissociation.json")
+    r374 = load("exp374_110fig_milestone_top_anomalous_folios_f3r_f4r_f65v_anatomy.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -580,6 +583,10 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpThreeSevenZeroFfiveSevenAnom}}{{{r370['partB_landmark_ranks']['f57v']['global_22d_anomaly']:.2f}}}",
         f"\\newcommand{{\\ExpThreeSevenOneFsixSixMarginLlr}}{{{r371['partC_f66r_and_f116v']['f66r_by_locus']['Margin_Labels']['zodiac_pre_minus_post_llr']:+.3f}}}",
         f"\\newcommand{{\\ExpThreeSevenOneFsixSixBodyLlr}}{{{r371['partC_f66r_and_f116v']['f66r_by_locus']['Body_Prose']['zodiac_pre_minus_post_llr']:+.3f}}}",
+        f"\\newcommand{{\\ExpThreeSevenTwoZOneOr}}{{{r372['partC_zone1_currier_AB_reverse_lookup']['A_vs_B_OR']:.2f}}}",
+        f"\\newcommand{{\\ExpThreeSevenThreePharmaVaOr}}{{{r373['per_section_comparison'][1]['va_OR']:.2f}}}",
+        f"\\newcommand{{\\ExpThreeSevenFourFthreeSmPct}}{{{r374['partB_top_anomalous_prose_folios'][0]['S_m_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpThreeSevenFourGpfR}}{{{r374['partA_layout_mechanics_correlations']['Gp_Gf_rate_vs_para_start_rate_r']:+.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

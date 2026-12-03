@@ -332,6 +332,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r369 = load("exp369_5dial_entropy_allocation_vs_historical_schemas.json")
     r370 = load("exp370_370exp_milestone_full_ms_226folio_5dial_anomaly_and_key_scanner.json")
     r371 = load("exp371_f1r_rosettes_f85v2_and_f116v_5dial_decoding_profile.json")
+    r372 = load("exp372_f66r_margin_key_column_vs_body_prose_index_audit.json")
+    r373 = load("exp373_all_sections_same_page_labels_vs_prose_5dial_dissociation.json")
+    r374 = load("exp374_110fig_milestone_top_anomalous_folios_f3r_f4r_f65v_anatomy.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -930,6 +933,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp370_key_vs_ordinary_folios_null_check", "null_result", float(r370["partA_key_vs_ordinary_folios"]["key_gt_ordinary_mw_p"])),
         ("exp371_rosettes_rings_vs_prose_va_ve_fisher", "positive_claim", float(r371["partB_rosettes_f85_f86_foldout"]["rings_vs_prose_Va_Ve_fisher_p"])),
         ("exp371_f66r_margin_gt_body_zod_llr_mw", "positive_claim", float(r371["partC_f66r_and_f116v"]["f66r_margin_gt_body_zod_llr_mw_p"])),
+        ("exp372_f66r_zone1_15words_gt_body_mw", "positive_claim", float(r372["partA_3zone_profiles"]["Zone1_gt_Zone3_zod_llr_mw_p"])),
+        ("exp372_f66r_zone1_currierA_enrichment_fisher", "positive_claim", float(r372["partC_zone1_currier_AB_reverse_lookup"]["A_vs_B_fisher_p"])),
+        ("exp372_f66r_zone2_row_alignment_null_check", "null_result", float(r372["partB_row_by_row_key_alignment"]["line_initial_perm_p"])),
+        ("exp373_pharma_labels_gt_body_va_fisher", "positive_claim", float(r373["per_section_comparison"][1]["va_fisher_p"])),
+        ("exp373_balneo_labels_gt_body_ha_llr_mw", "positive_claim", float(r373["per_section_comparison"][2]["ha_llr_mw_p_greater"])),
+        ("exp373_zodiac_labels_gt_rings_va_fisher", "positive_claim", float(r373["per_section_comparison"][4]["va_fisher_p"])),
+        ("exp374_gpf_vs_para_start_rate_spearman", "positive_claim", float(r374["partA_layout_mechanics_correlations"]["Gp_Gf_rate_vs_para_start_rate_p"])),
+        ("exp374_sm_vs_inv_linelen_null_check", "null_result", float(r374["partA_layout_mechanics_correlations"]["S_m_rate_vs_inv_line_len_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

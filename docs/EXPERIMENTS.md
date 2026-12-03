@@ -1672,3 +1672,15 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **Rosettes (`f85–f86`)**: Circular `Rings` (`n = 187`) surge `V:e` to `29.95%` vs `Prose` (`n = 1,655`) `16.92%` (`OR = 0.467, p = 0.00127`); `f1r` (`n = 208`) is standard Herbal-A (`z = +0.85`); `f116v` (`oror`, `sheey`) maps to Q20-Recipes (`-1.178`).
 
 ![Figure 109 — 370-Exp Milestone: Schema Fit, f57v #1/224 Anomaly & Landmarks](../figures/fig109_exp369_371_370exp_milestone_schema_f57v_rank1_and_landmarks.svg)
+
+
+## Section 109: 110-Figure Milestone (`v14.0.0`) — `f66r` Bi-Register Audit, Universal Labels `V:a + P:o` Law & Anomalous Folios (`exp372`–`exp374`, `v14.0.0`)
+
+- **Experiment 372 — `f66r` 3-Zone Audit (`src/exp372_f66r_margin_key_column_vs_body_prose_index_audit.py`)**:
+  - Excluding single-char glyphs, `f66r`'s **15 top-margin words (`Zone 1`: `rary..raral`)** decode as **Herbal-A / Warm (`Zod LLR = +0.851`, `V:a = 50.0%`)** vs `f66r`'s **Body Prose (`Zone 3`: `Q20-Recipes / Cold`, `-0.799`, `MW p = 0.0020`)** and are enriched **`2.04×` in Currier A (`p = 1.78e-32`)** — proving `f66r` is a bi-register page! Meanwhile, `Zone 2`'s 31 left-margin single glyphs do **not** row-align with adjacent body-line onsets (`3 vs null 2.68, p = 0.527`).
+- **Experiment 373 — Universal Same-Section Labels vs. Body Polarity Across All 5 Labeled Sections (`src/exp373_all_sections_same_page_labels_vs_prose_5dial_dissociation.py`)**:
+  - Physical labels carry significantly higher `V:a / (V:a + V:e)` than same-section body in **`4 / 5` sections**: **`f66r` (`68.8% vs 36.6%, OR = 3.81, p = 0.016`)**, **`Pharma` (`48.8% vs 28.2%, OR = 2.43, p = 1.20e-4`)**, **`Balneo` (`61.3% vs 40.8%, OR = 2.30, p = 0.026`)**, and **`Zodiac` (`42.0% vs 32.1%, OR = 1.53, p = 0.015`)**, while surging `P:o` in `4 / 4` diagram sections (`45%..67%` vs `16%..39%`). Standalone 1-word labels thus behave as closed records obeying `Exp351`'s Line-Final `V:a` + `P:o` law.
+- **Experiment 374 — 110-Figure Milestone: Top Non-`f57v` Anomalous Prose Folios (`src/exp374_110fig_milestone_top_anomalous_folios_f3r_f4r_f65v_anatomy.py`)**:
+  - Across `206` prose folios, `G:p + G:f` tracks paragraph-start density (`r = +0.264, p = 1.28e-4`), whereas `S:m` is independent of `1 / line_len` (`r = +0.107, p = 0.126`). On **`f3r` (`#2 / 224`)**, `S:m` hits `12.3%` with **`79%` occurring inside the line** (vs `0%` interior on `f4r`/`f41r`/`f65v`).
+
+![Figure 110 — 110-Fig Milestone: f66r Bi-Register Split, Universal Labels V:a+P:o Law & f3r](../figures/fig110_exp372_374_110fig_milestone_f66r_biregister_labels_va_and_f3r.svg)

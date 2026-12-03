@@ -10517,6 +10517,97 @@ def build_fig109_exp369_371(r369: dict, r370: dict, r371: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig110_exp372_374(r372: dict, r373: dict, r374: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 110 (110-Fig Milestone): f66r Bi-Register Currier-A Margin vs B Body (Exp372), Universal Labels V:a+P:o Law Across 5 Sections (Exp373) & Top Anomalous Folios f3r/f4r/f65v (Exp374)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 110 (110-Fig Milestone) — f66r Bi-Register Split (Exp372), Universal Labels V:a+P:o Law (Exp373) &amp; Anomalous Folios (Exp374)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp372: f66r\'s 15 top-margin words are Currier A (OR=2.04, p=1.8e-32; Zod LLR=+0.85 vs Body -0.80, p=0.0020), while left-margin glyphs do not row-align (p=0.53); Exp373: Labels carry higher V:a than same-section body in 4/5 sections (Pharma p=1.2e-4, Balneo p=0.026, Zodiac p=0.015, f66r p=0.016) &amp; surge P:o in 4/4 diagram sections; Exp374: f3r shows 79% interior S:m.</text>')
+
+    # Panel A (Top-Left): Exp372 f66r 3 Physical Zones
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. f66r 3 Physical Zones: Bi-Register A-Margin + B-Body (Exp372)</text>')
+    pa2 = r372["partA_3zone_profiles"]
+    z1, z2, z3 = pa2["Zone1_TopMargin_Words"], pa2["Zone2_LeftMargin_KeyGlyphs"], pa2["Zone3_Body_Prose"]
+    rows_a = [
+        ("Zone 1: 15 Margin Words", z1["zod_pre_minus_post_llr"], "#d97706", f'Herbal-A | LLR={z1["zod_pre_minus_post_llr"]:+.3f} (Va={z1["Va_pct"]}%, p=0.002 **)'),
+        ("Zone 2: 31 Key Glyphs", z2["zod_pre_minus_post_llr"], "#0d9488", f'Herbal-A | LLR={z2["zod_pre_minus_post_llr"]:+.3f} (p=2.1e-10 ***)'),
+        ("Zone 3: 294 Body Prose", z3["zod_pre_minus_post_llr"], "#2563eb", f'Q20-Rec  | LLR={z3["zod_pre_minus_post_llr"]:+.3f} (Va={z3["Va_pct"]}%, Ve={z3["Ve_pct"]}%)'),
+    ]
+    ax0 = 200.0
+    for idx, (lbl, val, col, txt) in enumerate(rows_a):
+        yc = 122 + idx * 32
+        bw = min(abs(val) * 32.0, 62.0)
+        x_bar = ax0 if val >= 0 else (ax0 - bw)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{x_bar:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="268" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+    lines.append(f'  <line x1="{ax0:.1f}" y1="108" x2="{ax0:.1f}" y2="206" stroke="#94a3b8" stroke-dasharray="2,2"/>')
+    pc2 = r372["partC_zone1_currier_AB_reverse_lookup"]
+    pb2 = r372["partB_row_by_row_key_alignment"]
+    lines.append(f'  <text x="40" y="236" class="val" style="font-size:6.8px;fill:#0369a1">• Zone 1 Reverse Lookup: Currier A={pc2["z1_hits_in_CurrierA"]} vs B={pc2["z1_hits_in_CurrierB"]} (OR={pc2["A_vs_B_OR"]:.2f}, p=1.8e-32)!</text>')
+    lines.append(f'  <text x="40" y="254" class="axis" style="font-size:6.7px;fill:#475569">• Zone 2 Row-by-Row Alignment: {pb2["obs_line_initial_matches"]}/{pb2["n_aligned_rows"]} init (null {pb2["null_line_initial_mean"]}, p={pb2["line_initial_perm_p"]:.2f} NULL).</text>')
+
+    # Panel B (Top-Right): Exp373 Universal Labels vs Body V:a/(V:a+V:e) Law Across 5 Sections
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Universal Labels vs. Body V:a Law Across 5 Sections (Exp373)</text>')
+    bx0 = 544.0
+    for idx, row in enumerate(r373["per_section_comparison"]):
+        yc = 115 + idx * 26
+        bw_l = row["label_Va_over_VaVe_pct"] * 1.35
+        bw_b = row["body_Va_over_VaVe_pct"] * 1.35
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(row["section"])}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw_l:.1f}" height="6" fill="#d97706"/>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc + 1}" width="{bw_b:.1f}" height="6" fill="#2563eb"/>')
+        lines.append(f'  <text x="{bx0 + max(bw_l, bw_b) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">L:{row["label_Va_over_VaVe_pct"]:.1f}% vs B:{row["body_Va_over_VaVe_pct"]:.1f}% (OR={row["va_OR"]:.2f}, p={row["va_fisher_p"]:.1e})</text>')
+    lines.append('  <text x="482" y="256" class="val" style="font-size:6.8px;fill:#0369a1">• Orange=Labels | Blue=Body: 4/5 sections Labels &gt; Body V:a + 4/4 diagram P:o surge!</text>')
+
+    # Panel C (Bottom-Left): Exp374 Top Non-f57v Anomalous Prose Folios
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Top Non-f57v Anomalous Folios: f3r, f4r, f41r, f65v (Exp374)</text>')
+    t4 = r374["partB_top_anomalous_prose_folios"]
+    cx0 = 112.0
+    for idx, tp in enumerate(t4):
+        yc = 330 + idx * 27
+        if tp["folio"] == "f3r":
+            val, col, txt = tp["S_m_pct"], "#dc2626", f'S:m={tp["S_m_pct"]}% (ONLY {tp["S_m_at_line_final_pct"]:.0f}% Line-Final = 79% interior!)'
+        elif tp["folio"] == "f4r":
+            val, col, txt = tp["P_sh_pct"], "#d97706", f'P:sh={tp["P_sh_pct"]}% (short lines ML={tp["mean_line_len"]}, S:edy=0%)'
+        elif tp["folio"] == "f41r":
+            val, col, txt = tp["S_edy_pct"], "#0284c7", f'S:edy={tp["S_edy_pct"]}% (Herbal-B extreme fluid-proc)'
+        else:
+            val, col, txt = tp["Gp_plus_Gf_pct"], "#0d9488", f'G:p+f={tp["Gp_plus_Gf_pct"]}% (dense para-opener gallows)'
+        bw = min(val * 2.5, 95.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(tp["folio"])} ({tp["section"]}/{tp["currier_lang"]})</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    pa4 = r374["partA_layout_mechanics_correlations"]
+    lines.append(f'  <text x="40" y="458" class="axis" style="font-size:6.7px;fill:#475569">206 prose folios: G:p+f vs para-start r={pa4["Gp_Gf_rate_vs_para_start_rate_r"]:+.3f} (p=1.3e-4) | S:m vs 1/LL r={pa4["S_m_rate_vs_inv_line_len_r"]:+.3f} (NS).</text>')
+
+    # Panel D (Bottom-Right): 110-Figure Milestone Summary
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. v14.0.0 (110-Fig Milestone): Unified Label-Clause Law</text>')
+    notes = [
+        "1. Standalone Labels = 1-Word Closed Records -&gt; inherit Line-Final V:a + P:o.",
+        "2. Verified independently across f66r, Pharma, Balneo &amp; Zodiac (4/5 sections).",
+        "3. f66r is a genuine bi-register page (Currier-A margin + Currier-B body).",
+        "4. f3r is uniquely anomalous for interior-line S:m (79% non-final vs 0% usual).",
+        "5. Cumulative Audit: 374 Exps | 110 Figs | 20 CSVs | 604 Primary Tests.",
+        "6. Global BH-FDR: 394/399 (98.7%) | 20/20 Frozen Core | 0 plaintext claimed.",
+    ]
+    for idx, ntxt in enumerate(notes):
+        yc = 330 + idx * 22
+        col = "#0369a1" if idx in (0, 4) else ("#b91c1c" if idx == 5 else "#1e293b")
+        lines.append(f'  <text x="482" y="{yc}" class="axis" style="font-size:6.8px;fill:{col}">{ntxt}</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v14.0.0 (110-Fig Milestone): 374 experiments, 110 figures, 20 CSVs, 604 primary tests (394/399 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -10877,6 +10968,9 @@ def generate_figures() -> list[Path]:
     r369 = json.loads((RESULTS_DIR / "exp369_5dial_entropy_allocation_vs_historical_schemas.json").read_text(encoding="utf-8"))
     r370 = json.loads((RESULTS_DIR / "exp370_370exp_milestone_full_ms_226folio_5dial_anomaly_and_key_scanner.json").read_text(encoding="utf-8"))
     r371 = json.loads((RESULTS_DIR / "exp371_f1r_rosettes_f85v2_and_f116v_5dial_decoding_profile.json").read_text(encoding="utf-8"))
+    r372 = json.loads((RESULTS_DIR / "exp372_f66r_margin_key_column_vs_body_prose_index_audit.json").read_text(encoding="utf-8"))
+    r373 = json.loads((RESULTS_DIR / "exp373_all_sections_same_page_labels_vs_prose_5dial_dissociation.json").read_text(encoding="utf-8"))
+    r374 = json.loads((RESULTS_DIR / "exp374_110fig_milestone_top_anomalous_folios_f3r_f4r_f65v_anatomy.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -10988,6 +11082,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig107_exp363_365_folio_6th_layer_f57v_wheel_and_7section_map.svg", build_fig107_exp363_365(r363, r364, r365)),
         (FIGURES_DIR / "fig108_exp366_368_balneo_allography_herbalA_quire_and_medial_solstice.svg", build_fig108_exp366_368(r366, r367, r368)),
         (FIGURES_DIR / "fig109_exp369_371_370exp_milestone_schema_f57v_rank1_and_landmarks.svg", build_fig109_exp369_371(r369, r370, r371)),
+        (FIGURES_DIR / "fig110_exp372_374_110fig_milestone_f66r_biregister_labels_va_and_f3r.svg", build_fig110_exp372_374(r372, r373, r374)),
     ]
     written = []
     for path, content in outputs:

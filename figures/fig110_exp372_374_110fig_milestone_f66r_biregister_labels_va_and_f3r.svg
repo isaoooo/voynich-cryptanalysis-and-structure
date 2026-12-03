@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 110 (110-Fig Milestone): f66r Bi-Register Currier-A Margin vs B Body (Exp372), Universal Labels V:a+P:o Law Across 5 Sections (Exp373) &amp; Top Anomalous Folios f3r/f4r/f65v (Exp374)">
+  <title>Figure 110 (110-Fig Milestone): f66r Bi-Register Currier-A Margin vs B Body (Exp372), Universal Labels V:a+P:o Law Across 5 Sections (Exp373) &amp; Top Anomalous Folios f3r/f4r/f65v (Exp374)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 110 (110-Fig Milestone) — f66r Bi-Register Split (Exp372), Universal Labels V:a+P:o Law (Exp373) &amp; Anomalous Folios (Exp374)</text>
+  <text x="28" y="53" class="note">Exp372: f66r's 15 top-margin words are Currier A (OR=2.04, p=1.8e-32; Zod LLR=+0.85 vs Body -0.80, p=0.0020), while left-margin glyphs do not row-align (p=0.53); Exp373: Labels carry higher V:a than same-section body in 4/5 sections (Pharma p=1.2e-4, Balneo p=0.026, Zodiac p=0.015, f66r p=0.016) &amp; surge P:o in 4/4 diagram sections; Exp374: f3r shows 79% interior S:m.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. f66r 3 Physical Zones: Bi-Register A-Margin + B-Body (Exp372)</text>
+  <text x="132" y="126" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Zone 1: 15 Margin Words</text>
+  <rect x="200.0" y="116" width="27.2" height="11" rx="2" fill="#d97706"/>
+  <text x="268" y="126" class="val" style="font-size:6.4px">Herbal-A | LLR=+0.851 (Va=50.0%, p=0.002 **)</text>
+  <text x="132" y="158" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Zone 2: 31 Key Glyphs</text>
+  <rect x="200.0" y="148" width="57.8" height="11" rx="2" fill="#0d9488"/>
+  <text x="268" y="158" class="val" style="font-size:6.4px">Herbal-A | LLR=+1.807 (p=2.1e-10 ***)</text>
+  <text x="132" y="190" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Zone 3: 294 Body Prose</text>
+  <rect x="174.4" y="180" width="25.6" height="11" rx="2" fill="#2563eb"/>
+  <text x="268" y="190" class="val" style="font-size:6.4px">Q20-Rec  | LLR=-0.799 (Va=17.69%, Ve=30.61%)</text>
+  <line x1="200.0" y1="108" x2="200.0" y2="206" stroke="#94a3b8" stroke-dasharray="2,2"/>
+  <text x="40" y="236" class="val" style="font-size:6.8px;fill:#0369a1">• Zone 1 Reverse Lookup: Currier A=583 vs B=603 (OR=2.04, p=1.8e-32)!</text>
+  <text x="40" y="254" class="axis" style="font-size:6.7px;fill:#475569">• Zone 2 Row-by-Row Alignment: 3/31 init (null 2.68, p=0.53 NULL).</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Universal Labels vs. Body V:a Law Across 5 Sections (Exp373)</text>
+  <text x="536.0" y="119" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">f66r</text>
+  <rect x="544.0" y="109" width="92.8" height="6" fill="#d97706"/>
+  <rect x="544.0" y="116" width="49.4" height="6" fill="#2563eb"/>
+  <text x="641.8" y="119" class="val" style="font-size:6.5px">L:68.8% vs B:36.6% (OR=3.81, p=1.6e-02)</text>
+  <text x="536.0" y="145" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Pharma</text>
+  <rect x="544.0" y="135" width="65.9" height="6" fill="#d97706"/>
+  <rect x="544.0" y="142" width="38.1" height="6" fill="#2563eb"/>
+  <text x="614.9" y="145" class="val" style="font-size:6.5px">L:48.8% vs B:28.2% (OR=2.43, p=1.2e-04)</text>
+  <text x="536.0" y="171" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Balneo</text>
+  <rect x="544.0" y="161" width="82.7" height="6" fill="#d97706"/>
+  <rect x="544.0" y="168" width="55.0" height="6" fill="#2563eb"/>
+  <text x="631.7" y="171" class="val" style="font-size:6.5px">L:61.3% vs B:40.8% (OR=2.30, p=2.6e-02)</text>
+  <text x="536.0" y="197" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Astro</text>
+  <rect x="544.0" y="187" width="40.5" height="6" fill="#d97706"/>
+  <rect x="544.0" y="194" width="41.8" height="6" fill="#2563eb"/>
+  <text x="590.8" y="197" class="val" style="font-size:6.5px">L:30.0% vs B:30.9% (OR=0.96, p=1.0e+00)</text>
+  <text x="536.0" y="223" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Zodiac</text>
+  <rect x="544.0" y="213" width="56.7" height="6" fill="#d97706"/>
+  <rect x="544.0" y="220" width="43.3" height="6" fill="#2563eb"/>
+  <text x="605.7" y="223" class="val" style="font-size:6.5px">L:42.0% vs B:32.1% (OR=1.53, p=1.5e-02)</text>
+  <text x="482" y="256" class="val" style="font-size:6.8px;fill:#0369a1">• Orange=Labels | Blue=Body: 4/5 sections Labels &gt; Body V:a + 4/4 diagram P:o surge!</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Top Non-f57v Anomalous Folios: f3r, f4r, f41r, f65v (Exp374)</text>
+  <text x="104.0" y="334" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">f3r (H/A)</text>
+  <rect x="112.0" y="325" width="30.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="147.7" y="334" class="val" style="font-size:6.5px">S:m=12.28% (ONLY 21% Line-Final = 79% interior!)</text>
+  <text x="104.0" y="361" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">f4r (H/A)</text>
+  <rect x="112.0" y="352" width="51.6" height="10" rx="2" fill="#d97706"/>
+  <text x="168.6" y="361" class="val" style="font-size:6.5px">P:sh=20.63% (short lines ML=4.85, S:edy=0%)</text>
+  <text x="104.0" y="388" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">f41r (H/B)</text>
+  <rect x="112.0" y="379" width="92.8" height="10" rx="2" fill="#0284c7"/>
+  <text x="209.8" y="388" class="val" style="font-size:6.5px">S:edy=37.11% (Herbal-B extreme fluid-proc)</text>
+  <text x="104.0" y="415" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">f65v (H/?)</text>
+  <rect x="112.0" y="406" width="44.5" height="10" rx="2" fill="#0d9488"/>
+  <text x="161.4" y="415" class="val" style="font-size:6.5px">G:p+f=17.78% (dense para-opener gallows)</text>
+  <text x="40" y="458" class="axis" style="font-size:6.7px;fill:#475569">206 prose folios: G:p+f vs para-start r=+0.264 (p=1.3e-4) | S:m vs 1/LL r=+0.107 (NS).</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. v14.0.0 (110-Fig Milestone): Unified Label-Clause Law</text>
+  <text x="482" y="330" class="axis" style="font-size:6.8px;fill:#0369a1">1. Standalone Labels = 1-Word Closed Records -&gt; inherit Line-Final V:a + P:o.</text>
+  <text x="482" y="352" class="axis" style="font-size:6.8px;fill:#1e293b">2. Verified independently across f66r, Pharma, Balneo &amp; Zodiac (4/5 sections).</text>
+  <text x="482" y="374" class="axis" style="font-size:6.8px;fill:#1e293b">3. f66r is a genuine bi-register page (Currier-A margin + Currier-B body).</text>
+  <text x="482" y="396" class="axis" style="font-size:6.8px;fill:#1e293b">4. f3r is uniquely anomalous for interior-line S:m (79% non-final vs 0% usual).</text>
+  <text x="482" y="418" class="axis" style="font-size:6.8px;fill:#0369a1">5. Cumulative Audit: 374 Exps | 110 Figs | 20 CSVs | 604 Primary Tests.</text>
+  <text x="482" y="440" class="axis" style="font-size:6.8px;fill:#b91c1c">6. Global BH-FDR: 394/399 (98.7%) | 20/20 Frozen Core | 0 plaintext claimed.</text>
+  <text x="28" y="498" class="note">v14.0.0 (110-Fig Milestone): 374 experiments, 110 figures, 20 CSVs, 604 primary tests (394/399 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

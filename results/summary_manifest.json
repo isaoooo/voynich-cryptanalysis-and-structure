@@ -1,5 +1,5 @@
 {
-  "version": "13.9.0",
+  "version": "14.0.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -462,6 +462,11 @@
     "exp370_f57v_global_rank": 1,
     "exp370_f57v_anomaly": 9.23,
     "exp371_f66r_margin_vs_body_p": 5.748e-11,
-    "exp371_rosettes_rings_vs_prose_p": 0.001271
+    "exp371_rosettes_rings_vs_prose_p": 0.001271,
+    "exp372_f66r_z1_currierA_or": 2.04,
+    "exp373_pharma_labels_va_or": 2.43,
+    "exp373_n_sections_labels_gt_body_va": 4,
+    "exp374_f3r_sm_pct": 12.28,
+    "exp374_gpf_para_start_r": 0.2637
   }
 }

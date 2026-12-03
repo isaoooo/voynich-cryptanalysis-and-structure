@@ -1,0 +1,83 @@
+{
+  "experiment": "Exp373",
+  "n_sections_tested": 5,
+  "n_sections_labels_higher_Va": 4,
+  "n_sections_labels_more_HerbalA_than_body": 4,
+  "per_section_comparison": [
+    {
+      "section": "f66r",
+      "n_labels": 51,
+      "n_body": 294,
+      "label_Va_over_VaVe_pct": 68.75,
+      "body_Va_over_VaVe_pct": 36.62,
+      "va_diff_pp": 32.13,
+      "va_OR": 3.808,
+      "va_fisher_p": 0.01622137326197893,
+      "label_HerbalA_minus_Q20_llr": 0.6356,
+      "body_HerbalA_minus_Q20_llr": -0.7726,
+      "ha_llr_mw_p_greater": 4.7428983059456764e-07,
+      "label_Po_pct": 1.96,
+      "body_Po_pct": 10.54
+    },
+    {
+      "section": "Pharma",
+      "n_labels": 241,
+      "n_body": 2306,
+      "label_Va_over_VaVe_pct": 48.84,
+      "body_Va_over_VaVe_pct": 28.21,
+      "va_diff_pp": 20.63,
+      "va_OR": 2.429,
+      "va_fisher_p": 0.00011996433668553086,
+      "label_HerbalA_minus_Q20_llr": 0.0074,
+      "body_HerbalA_minus_Q20_llr": 0.0068,
+      "ha_llr_mw_p_greater": 0.5069779220221805,
+      "label_Po_pct": 50.21,
+      "body_Po_pct": 17.35
+    },
+    {
+      "section": "Balneo",
+      "n_labels": 126,
+      "n_body": 6240,
+      "label_Va_over_VaVe_pct": 61.29,
+      "body_Va_over_VaVe_pct": 40.75,
+      "va_diff_pp": 20.54,
+      "va_OR": 2.302,
+      "va_fisher_p": 0.026396288876896587,
+      "label_HerbalA_minus_Q20_llr": -0.7614,
+      "body_HerbalA_minus_Q20_llr": -1.6517,
+      "ha_llr_mw_p_greater": 0.0004948187673257576,
+      "label_Po_pct": 57.14,
+      "body_Po_pct": 16.35
+    },
+    {
+      "section": "Astro",
+      "n_labels": 148,
+      "n_body": 568,
+      "label_Va_over_VaVe_pct": 30.0,
+      "body_Va_over_VaVe_pct": 30.95,
+      "va_diff_pp": -0.95,
+      "va_OR": 0.956,
+      "va_fisher_p": 1.0,
+      "label_HerbalA_minus_Q20_llr": 0.0582,
+      "body_HerbalA_minus_Q20_llr": -0.1699,
+      "ha_llr_mw_p_greater": 0.07637635353756117,
+      "label_Po_pct": 45.27,
+      "body_Po_pct": 25.0
+    },
+    {
+      "section": "Zodiac",
+      "n_labels": 344,
+      "n_body": 947,
+      "label_Va_over_VaVe_pct": 41.97,
+      "body_Va_over_VaVe_pct": 32.11,
+      "va_diff_pp": 9.86,
+      "va_OR": 1.529,
+      "va_fisher_p": 0.014718125608463077,
+      "label_HerbalA_minus_Q20_llr": -0.7904,
+      "body_HerbalA_minus_Q20_llr": -0.5761,
+      "ha_llr_mw_p_greater": 0.9925832914078072,
+      "label_Po_pct": 66.86,
+      "body_Po_pct": 39.18
+    }
+  ]
+}

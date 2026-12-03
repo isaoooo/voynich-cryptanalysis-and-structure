@@ -1,0 +1,98 @@
+{
+  "experiment": "Exp372",
+  "partA_3zone_profiles": {
+    "Zone1_TopMargin_Words": {
+      "n_tokens": 20,
+      "predicted_domain": "Herbal-A",
+      "zod_pre_minus_post_llr": 0.8511,
+      "Va_pct": 50.0,
+      "Ve_pct": 25.0,
+      "words": [
+        "rary",
+        "rals",
+        "qor",
+        "dary",
+        "ykeol",
+        "saly",
+        "salf",
+        "fary",
+        "qotesy",
+        "ykaly",
+        "doly",
+        "saiin",
+        "qokal",
+        "qolsa",
+        "raral",
+        "otcheo",
+        "daiin",
+        "chty",
+        "ykees",
+        "cheg"
+      ]
+    },
+    "Zone2_LeftMargin_KeyGlyphs": {
+      "n_tokens": 31,
+      "predicted_domain": "Herbal-A",
+      "zod_pre_minus_post_llr": 1.807,
+      "Va_pct": 3.23,
+      "Ve_pct": 0.0,
+      "glyphs": [
+        "y",
+        "o",
+        "s",
+        "sh",
+        "y",
+        "d",
+        "o",
+        "f",
+        "x",
+        "air",
+        "d",
+        "sh",
+        "y",
+        "f",
+        "f",
+        "y",
+        "o",
+        "d",
+        "s",
+        "f",
+        "c",
+        "x",
+        "t",
+        "o",
+        "l",
+        "r",
+        "t",
+        "o",
+        "x",
+        "p",
+        "d"
+      ]
+    },
+    "Zone3_Body_Prose": {
+      "n_tokens": 294,
+      "predicted_domain": "Q20-Recipes",
+      "zod_pre_minus_post_llr": -0.7987,
+      "Va_pct": 17.69,
+      "Ve_pct": 30.61
+    },
+    "Zone1_gt_Zone3_zod_llr_mw_p": 0.002002990779117325,
+    "Zone2_gt_Zone3_zod_llr_mw_p": 2.1257882837922677e-10
+  },
+  "partB_row_by_row_key_alignment": {
+    "n_aligned_rows": 31,
+    "obs_line_initial_matches": 3,
+    "null_line_initial_mean": 2.68,
+    "line_initial_perm_p": 0.5267,
+    "obs_any_word_prefix_matches": 16,
+    "null_any_word_mean": 13.02,
+    "any_word_perm_p": 0.1169
+  },
+  "partC_zone1_currier_AB_reverse_lookup": {
+    "z1_hits_in_CurrierA": 583,
+    "z1_hits_in_CurrierB": 603,
+    "A_vs_B_OR": 2.038,
+    "A_vs_B_fisher_p": 1.7771130969135554e-32
+  }
+}
