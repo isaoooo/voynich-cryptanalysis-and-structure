@@ -1,0 +1,43 @@
+{
+  "experiment": "Exp194_Adversarial_2000Step_Neural_Forgery_vs_MS408",
+  "gpu_device": "NVIDIA L4",
+  "train_steps": 2000,
+  "final_train_ce_loss": 0.6614,
+  "cnn_critic_auroc_locked_test": 0.8232,
+  "MS408_Locked_Test_Real": {
+    "n_lines": 600,
+    "wrap_mi_retention_pct": 78.82,
+    "line_final_m_ary_enrich": 8.096,
+    "cross_line_d1_ratio": 1.441,
+    "oov_morph_slot_r": 0.5501,
+    "ecc_5gram_correct_pct": 57.98,
+    "directed_3word_cycles": 185
+  },
+  "Adversarial_2000Step_Forgery": {
+    "n_lines": 600,
+    "wrap_mi_retention_pct": 89.13,
+    "line_final_m_ary_enrich": 6.287,
+    "cross_line_d1_ratio": 1.06,
+    "oov_morph_slot_r": 0.4344,
+    "ecc_5gram_correct_pct": 73.95,
+    "directed_3word_cycles": 411
+  },
+  "residuals_forged_minus_real": {
+    "wrap_retention_diff_pp": 10.31,
+    "cross_line_d1_diff": -0.381,
+    "oov_slot_r_diff": -0.1157,
+    "ecc_5gram_diff_pp": 15.97,
+    "line_final_m_diff": -1.809
+  },
+  "headline_metrics": {
+    "cnn_critic_auroc": 0.8232,
+    "forged_wrap_retention_pct": 89.13,
+    "real_wrap_retention_pct": 78.82,
+    "forged_cross_line_d1_ratio": 1.06,
+    "real_cross_line_d1_ratio": 1.441,
+    "forged_oov_slot_r": 0.4344,
+    "real_oov_slot_r": 0.5501,
+    "forged_ecc_pct": 73.95,
+    "real_ecc_pct": 57.98
+  }
+}

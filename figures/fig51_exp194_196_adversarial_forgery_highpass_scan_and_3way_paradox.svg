@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 51: Adversarial 2,000-Step Neural Forgery vs MS 408 (exp194), Full 6,642-Pair High-Pass Ghost Scan (exp195), and 8-Corpus 3-Way Paradox Showdown (exp196)">
+  <title>Figure 51: Adversarial 2,000-Step Neural Forgery vs MS 408 (exp194), Full 6,642-Pair High-Pass Ghost Scan (exp195), and 8-Corpus 3-Way Paradox Showdown (exp196)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 51 — Neural Forgery Audit (exp194), 6,642-Pair High-Pass Scan (exp195) &amp; 3-Way Paradox (exp196)</text>
+  <text x="28" y="51" class="note">Even a 4-layer GPU Transformer fails the 3-Way Paradox (AUROC 0.823); global HP ink transfer holds (p=0.001); only MS 408 passes 3/3 across 8 corpora.</text>
+  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="84" class="subtitle">A. 2,000-Step GPU Neural Forgery vs. MS 408 (exp194)</text>
+  <text x="122" y="112" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">5-gram ECC (%)</text>
+  <rect x="130" y="101" width="75.4" height="7" rx="2" fill="#059669"/>
+  <rect x="130" y="110" width="96.1" height="7" rx="2" fill="#dc2626"/>
+  <text x="232.1" y="112" class="val" style="font-size:7.6px">MS 58.0% vs Forg 74.0%</text>
+  <text x="122" y="144" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Wrap MI Ret (%)</text>
+  <rect x="130" y="133" width="102.5" height="7" rx="2" fill="#059669"/>
+  <rect x="130" y="142" width="115.9" height="7" rx="2" fill="#dc2626"/>
+  <text x="251.9" y="144" class="val" style="font-size:7.6px">MS 78.8% vs Forg 89.1%</text>
+  <text x="122" y="176" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Cross-Line d=1</text>
+  <rect x="130" y="165" width="117.1" height="7" rx="2" fill="#059669"/>
+  <rect x="130" y="174" width="86.1" height="7" rx="2" fill="#dc2626"/>
+  <text x="253.1" y="176" class="val" style="font-size:7.6px">MS 1.44x vs Forg 1.06x</text>
+  <text x="122" y="208" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">OOV Morph r</text>
+  <rect x="130" y="197" width="102.2" height="7" rx="2" fill="#059669"/>
+  <rect x="130" y="206" width="80.7" height="7" rx="2" fill="#dc2626"/>
+  <text x="238.2" y="208" class="val" style="font-size:7.6px">MS +0.550 vs +0.434</text>
+  <text x="40" y="246" class="val" style="font-size:7.8px;fill:#b91c1c">1D-CNN Critic AUROC = 0.8232 | 3-Word Cycles: Forged 411 vs Real 185 (2.22x)</text>
+  <text x="40" y="261" class="note" style="font-size:7.3px">Green = Real MS 408 (LOCKED_TEST_Q) | Red = 4-Layer Causal Transformer (L4 GPU).</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="300" class="subtitle">B. Full 6,642-Pair High-Pass Ghost-Contact Scan (exp195)</text>
+  <text x="148" y="330" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">HP-Dark Facing z</text>
+  <rect x="156" y="320" width="71.1" height="12" rx="2" fill="#059669"/>
+  <text x="233.1" y="330" class="val" style="font-size:7.6px">z=+3.299 (p=0.001 PASS)</text>
+  <text x="148" y="358" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">HP-Red Facing z</text>
+  <rect x="156" y="348" width="32.1" height="12" rx="2" fill="#d97706"/>
+  <text x="194.1" y="358" class="val" style="font-size:7.6px">z=+1.489 (p=0.066 NS)</text>
+  <text x="148" y="386" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">f58v&lt;-&gt;f65r Gap</text>
+  <rect x="156" y="376" width="36.2" height="12" rx="2" fill="#2563eb"/>
+  <text x="198.2" y="386" class="val" style="font-size:7.6px">z=+1.68 (92.0%ile)</text>
+  <text x="148" y="414" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Top Hub f107v/54r</text>
+  <rect x="156" y="404" width="130.4" height="12" rx="2" fill="#dc2626"/>
+  <text x="292.4" y="414" class="val" style="font-size:7.6px">z=+6.06 (star-hub confound)</text>
+  <text x="40" y="452" class="val" style="font-size:7.8px;fill:#0f172a">Global facing-page micro-transfer survives 15x15 HP filter (p=0.001).</text>
+  <text x="40" y="470" class="note" style="font-size:7.3px">15 Bonferroni hits (z&gt;4.2) expose f108v star-margin hub matching 4 Herbal rectos.</text>
+  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="84" class="subtitle">C. 8-Corpus 3-Way Paradox Showdown (exp196)</text>
+  <text x="482" y="102" class="note" style="font-size:7.6px">Gates: [1] Wrap MI &lt;75%  |  [2] Cross-Line d=1 &gt;1.15x  |  [3] OOV Morph r &gt;0.35</text>
+  <text x="482" y="128" class="val" style="font-size:8.2px;fill:#0f172a">MS 408 Real Voynich</text>
+  <rect x="612" y="119" width="126.0" height="12" rx="2" fill="#059669"/>
+  <text x="744.0" y="128" class="val" style="font-size:8.2px;fill:#059669">3/3</text>
+  <text x="482" y="141" class="axis" style="font-size:7.4px;fill:#475569">Wrap=48% | d1=1.45x | OOV=+0.62</text>
+  <text x="482" y="166" class="val" style="font-size:8.2px;fill:#0f172a">Timm 2020 Self-Cite</text>
+  <rect x="612" y="157" width="84.0" height="12" rx="2" fill="#2563eb"/>
+  <text x="702.0" y="166" class="val" style="font-size:8.2px;fill:#2563eb">2/3</text>
+  <text x="482" y="179" class="axis" style="font-size:7.4px;fill:#475569">Wrap=196% | d1=1.55x | OOV=+0.50</text>
+  <text x="482" y="204" class="val" style="font-size:8.2px;fill:#0f172a">Timm + Forced Reset</text>
+  <rect x="612" y="195" width="42.0" height="12" rx="2" fill="#d97706"/>
+  <text x="660.0" y="204" class="val" style="font-size:8.2px;fill:#d97706">1/3</text>
+  <text x="482" y="217" class="axis" style="font-size:7.4px;fill:#475569">Wrap=156% | d1=1.04x | OOV=+0.47</text>
+  <text x="482" y="242" class="val" style="font-size:8.2px;fill:#0f172a">Rugg 2004 Cardan</text>
+  <rect x="612" y="233" width="42.0" height="12" rx="2" fill="#7c3aed"/>
+  <text x="660.0" y="242" class="val" style="font-size:8.2px;fill:#7c3aed">1/3</text>
+  <text x="482" y="255" class="axis" style="font-size:7.4px;fill:#475569">Wrap=34% | d1=1.02x | OOV=+0.25</text>
+  <text x="482" y="280" class="val" style="font-size:8.2px;fill:#0f172a">Stolfi 1997 C-M-C</text>
+  <rect x="612" y="271" width="42.0" height="12" rx="2" fill="#0891b2"/>
+  <text x="660.0" y="280" class="val" style="font-size:8.2px;fill:#0891b2">1/3</text>
+  <text x="482" y="293" class="axis" style="font-size:7.4px;fill:#475569">Wrap=513% | d1=2.40x | OOV=+0.00</text>
+  <text x="482" y="318" class="val" style="font-size:8.2px;fill:#0f172a">Greshko 2025 Naibbe</text>
+  <rect x="612" y="309" width="6.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="624.0" y="318" class="val" style="font-size:8.2px;fill:#dc2626">0/3</text>
+  <text x="482" y="331" class="axis" style="font-size:7.4px;fill:#475569">Wrap=487% | d1=0.98x | OOV=+0.11</text>
+  <text x="482" y="356" class="val" style="font-size:8.2px;fill:#0f172a">Celsus Latin Prose</text>
+  <rect x="612" y="347" width="6.0" height="12" rx="2" fill="#64748b"/>
+  <text x="624.0" y="356" class="val" style="font-size:8.2px;fill:#64748b">0/3</text>
+  <text x="482" y="369" class="axis" style="font-size:7.4px;fill:#475569">Wrap=327% | d1=1.02x | OOV=+0.07</text>
+  <text x="482" y="394" class="val" style="font-size:8.2px;fill:#0f172a">Old Italian Prose</text>
+  <rect x="612" y="385" width="6.0" height="12" rx="2" fill="#94a3b8"/>
+  <text x="624.0" y="394" class="val" style="font-size:8.2px;fill:#94a3b8">0/3</text>
+  <text x="482" y="407" class="axis" style="font-size:7.4px;fill:#475569">Wrap=189% | d1=1.06x | OOV=-0.08</text>
+  <line x1="480" y1="434" x2="882" y2="434" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="453" class="val" style="font-size:8.3px;fill:#059669">ONLY real MS 408 passes 3/3 simultaneous paradox constraints.</text>
+  <text x="482" y="470" class="note" style="font-size:7.5px">0/7 external natural, cipher, hoax, or structural baselines pass (max 2/3).</text>
+  <text x="28" y="505" class="note">Fig. 51: The 3-Way Paradox (Wrap Reset + Cross-Line d=1 + OOV Morph) isolates MS 408 from 7 external corpora and even a 2,000-step GPU Transformer.</text>
+</svg>

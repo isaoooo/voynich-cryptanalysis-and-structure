@@ -1,0 +1,83 @@
+{
+  "experiment": "Exp196_Cross_Corpus_3Way_Paradox_Showdown",
+  "corpora": {
+    "MS408_Real_Voynich": {
+      "wrap_mi_retention_pct": 47.6,
+      "cross_line_d1_ratio": 1.45,
+      "oov_morph_slot_r": 0.6205,
+      "pass_wrap_reset": true,
+      "pass_cross_line_d1": true,
+      "pass_oov_slot": true,
+      "paradox_gates_passed_of_3": 3
+    },
+    "Celsus_Latin_Medical": {
+      "wrap_mi_retention_pct": 326.92,
+      "cross_line_d1_ratio": 1.025,
+      "oov_morph_slot_r": 0.0662,
+      "pass_wrap_reset": false,
+      "pass_cross_line_d1": false,
+      "pass_oov_slot": false,
+      "paradox_gates_passed_of_3": 0
+    },
+    "Old_Italian_Prose": {
+      "wrap_mi_retention_pct": 189.12,
+      "cross_line_d1_ratio": 1.061,
+      "oov_morph_slot_r": -0.0849,
+      "pass_wrap_reset": false,
+      "pass_cross_line_d1": false,
+      "pass_oov_slot": false,
+      "paradox_gates_passed_of_3": 0
+    },
+    "Greshko_2025_Official_Naibbe": {
+      "wrap_mi_retention_pct": 486.99,
+      "cross_line_d1_ratio": 0.982,
+      "oov_morph_slot_r": 0.1072,
+      "pass_wrap_reset": false,
+      "pass_cross_line_d1": false,
+      "pass_oov_slot": false,
+      "paradox_gates_passed_of_3": 0
+    },
+    "Timm_2020_Official_SelfCitation": {
+      "wrap_mi_retention_pct": 196.26,
+      "cross_line_d1_ratio": 1.547,
+      "oov_morph_slot_r": 0.5049,
+      "pass_wrap_reset": false,
+      "pass_cross_line_d1": true,
+      "pass_oov_slot": true,
+      "paradox_gates_passed_of_3": 2
+    },
+    "Timm_2020_Plus_ForcedReset": {
+      "wrap_mi_retention_pct": 155.63,
+      "cross_line_d1_ratio": 1.043,
+      "oov_morph_slot_r": 0.469,
+      "pass_wrap_reset": false,
+      "pass_cross_line_d1": false,
+      "pass_oov_slot": true,
+      "paradox_gates_passed_of_3": 1
+    },
+    "Rugg_2004_Cardan_Grille": {
+      "wrap_mi_retention_pct": 34.14,
+      "cross_line_d1_ratio": 1.023,
+      "oov_morph_slot_r": 0.248,
+      "pass_wrap_reset": true,
+      "pass_cross_line_d1": false,
+      "pass_oov_slot": false,
+      "paradox_gates_passed_of_3": 1
+    },
+    "Stolfi_1997_CrustMantleCore": {
+      "wrap_mi_retention_pct": 513.44,
+      "cross_line_d1_ratio": 2.4,
+      "oov_morph_slot_r": 0.0,
+      "pass_wrap_reset": false,
+      "pass_cross_line_d1": true,
+      "pass_oov_slot": false,
+      "paradox_gates_passed_of_3": 1
+    }
+  },
+  "n_non_ms408_corpora_passing_all_3": 0,
+  "headline_metrics": {
+    "ms408_gates_passed": 3,
+    "n_other_corpora_passing_all_3": 0,
+    "max_other_gates_passed": 2
+  }
+}

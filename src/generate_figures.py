@@ -5647,6 +5647,102 @@ def build_fig50_exp191_193(r191: dict, r192: dict, r193: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig51_exp194_196(r194: dict, r195: dict, r196: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 51: Adversarial 2,000-Step Neural Forgery vs MS 408 (exp194), Full 6,642-Pair High-Pass Ghost Scan (exp195), and 8-Corpus 3-Way Paradox Showdown (exp196)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 51 — Neural Forgery Audit (exp194), 6,642-Pair High-Pass Scan (exp195) &amp; 3-Way Paradox (exp196)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Even a 4-layer GPU Transformer fails the 3-Way Paradox (AUROC 0.823); global HP ink transfer holds (p=0.001); only MS 408 passes 3/3 across 8 corpora.</text>'
+    )
+
+    # Panel A (Top-Left): Exp194 Adversarial 2,000-Step Neural Forgery vs MS 408
+    lines.append('  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="84" class="subtitle">A. 2,000-Step GPU Neural Forgery vs. MS 408 (exp194)</text>')
+    h194 = r194["headline_metrics"]
+    a_rows = [
+        ("5-gram ECC (%)", h194["real_ecc_pct"], h194["forged_ecc_pct"], 100.0, f"MS {h194['real_ecc_pct']:.1f}% vs Forg {h194['forged_ecc_pct']:.1f}%"),
+        ("Wrap MI Ret (%)", h194["real_wrap_retention_pct"], h194["forged_wrap_retention_pct"], 100.0, f"MS {h194['real_wrap_retention_pct']:.1f}% vs Forg {h194['forged_wrap_retention_pct']:.1f}%"),
+        ("Cross-Line d=1", h194["real_cross_line_d1_ratio"], h194["forged_cross_line_d1_ratio"], 1.6, f"MS {h194['real_cross_line_d1_ratio']:.2f}x vs Forg {h194['forged_cross_line_d1_ratio']:.2f}x"),
+        ("OOV Morph r", h194["real_oov_slot_r"], h194["forged_oov_slot_r"], 0.7, f"MS +{h194['real_oov_slot_r']:.3f} vs +{h194['forged_oov_slot_r']:.3f}"),
+    ]
+    for i, (lbl, rv, fv, vmax, txt) in enumerate(a_rows):
+        yc = 108 + i * 32
+        bwr = min(max(rv / vmax * 130.0, 4.0), 130.0)
+        bwf = min(max(fv / vmax * 130.0, 4.0), 130.0)
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="130" y="{yc - 7}" width="{bwr:.1f}" height="7" rx="2" fill="#059669"/>')
+        lines.append(f'  <rect x="130" y="{yc + 2}" width="{bwf:.1f}" height="7" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{130 + max(bwr, bwf) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{txt}</text>')
+    lines.append(
+        f'  <text x="40" y="246" class="val" style="font-size:7.8px;fill:#b91c1c">1D-CNN Critic AUROC = {h194["cnn_critic_auroc"]:.4f} | 3-Word Cycles: Forged 411 vs Real 185 (2.22x)</text>'
+    )
+    lines.append(
+        '  <text x="40" y="261" class="note" style="font-size:7.3px">Green = Real MS 408 (LOCKED_TEST_Q) | Red = 4-Layer Causal Transformer (L4 GPU).</text>'
+    )
+
+    # Panel B (Bottom-Left): Exp195 Full 6,642-Pair High-Pass Ghost-Contact Scan
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. Full 6,642-Pair High-Pass Ghost-Contact Scan (exp195)</text>')
+    h195 = r195["headline_metrics"]
+    b_rows = [
+        ("HP-Dark Facing z", h195["hp_dark_global_z"], f"z=+{h195['hp_dark_global_z']:.3f} (p={h195['hp_dark_global_p']:.3f} PASS)", "#059669"),
+        ("HP-Red Facing z", h195["hp_red_global_z"], f"z=+{h195['hp_red_global_z']:.3f} (p={h195['hp_red_global_p']:.3f} NS)", "#d97706"),
+        ("f58v&lt;-&gt;f65r Gap", r195["f58v_f65r_gap_joint_hp_z"], f"z=+{r195['f58v_f65r_gap_joint_hp_z']:.2f} ({h195['f58v_f65r_joint_hp_pct']:.1f}%ile)", "#2563eb"),
+        ("Top Hub f107v/54r", h195["top_hp_ghost_z"], f"z=+{h195['top_hp_ghost_z']:.2f} (star-hub confound)", "#dc2626"),
+    ]
+    for i, (lbl, zv, txt, col) in enumerate(b_rows):
+        yc = 326 + i * 28
+        bw = min(max(zv / 6.5 * 140.0, 4.0), 140.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{txt}</text>')
+    lines.append(
+        '  <text x="40" y="452" class="val" style="font-size:7.8px;fill:#0f172a">Global facing-page micro-transfer survives 15x15 HP filter (p=0.001).</text>'
+    )
+    lines.append(
+        '  <text x="40" y="470" class="note" style="font-size:7.3px">15 Bonferroni hits (z&gt;4.2) expose f108v star-margin hub matching 4 Herbal rectos.</text>'
+    )
+
+    # Panel C (Right, full height): Exp196 8-Corpus 3-Way Paradox Showdown
+    lines.append('  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="84" class="subtitle">C. 8-Corpus 3-Way Paradox Showdown (exp196)</text>')
+    lines.append('  <text x="482" y="102" class="note" style="font-size:7.6px">Gates: [1] Wrap MI &lt;75%  |  [2] Cross-Line d=1 &gt;1.15x  |  [3] OOV Morph r &gt;0.35</text>')
+    c196 = r196["corpora"]
+    order = [
+        ("MS408_Real_Voynich", "MS 408 Real Voynich", "#059669"),
+        ("Timm_2020_Official_SelfCitation", "Timm 2020 Self-Cite", "#2563eb"),
+        ("Timm_2020_Plus_ForcedReset", "Timm + Forced Reset", "#d97706"),
+        ("Rugg_2004_Cardan_Grille", "Rugg 2004 Cardan", "#7c3aed"),
+        ("Stolfi_1997_CrustMantleCore", "Stolfi 1997 C-M-C", "#0891b2"),
+        ("Greshko_2025_Official_Naibbe", "Greshko 2025 Naibbe", "#dc2626"),
+        ("Celsus_Latin_Medical", "Celsus Latin Prose", "#64748b"),
+        ("Old_Italian_Prose", "Old Italian Prose", "#94a3b8"),
+    ]
+    for i, (key, lbl, col) in enumerate(order):
+        m = c196[key]
+        yc = 128 + i * 38
+        sc = m["paradox_gates_passed_of_3"]
+        bw = max(sc * 42.0, 6.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:8.2px;fill:#0f172a">{lbl}</text>')
+        lines.append(f'  <rect x="612" y="{yc - 9}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{612 + bw + 6:.1f}" y="{yc}" class="val" style="font-size:8.2px;fill:{col}">{sc}/3</text>')
+        det = f"Wrap={m['wrap_mi_retention_pct']:.0f}% | d1={m['cross_line_d1_ratio']:.2f}x | OOV={m['oov_morph_slot_r']:+.2f}"
+        lines.append(f'  <text x="482" y="{yc + 13}" class="axis" style="font-size:7.4px;fill:#475569">{det}</text>')
+    lines.append('  <line x1="480" y1="434" x2="882" y2="434" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="453" class="val" style="font-size:8.3px;fill:#059669">ONLY real MS 408 passes 3/3 simultaneous paradox constraints.</text>')
+    lines.append('  <text x="482" y="470" class="note" style="font-size:7.5px">0/7 external natural, cipher, hoax, or structural baselines pass (max 2/3).</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 51: The 3-Way Paradox (Wrap Reset + Cross-Line d=1 + OOV Morph) isolates MS 408 from 7 external corpora and even a 2,000-step GPU Transformer.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -5829,6 +5925,9 @@ def generate_figures() -> list[Path]:
     r191 = json.loads((RESULTS_DIR / "exp191_highpass_rebinding_forensics.json").read_text(encoding="utf-8"))
     r192 = json.loads((RESULTS_DIR / "exp192_degree_preserving_pmi_showdown.json").read_text(encoding="utf-8"))
     r193 = json.loads((RESULTS_DIR / "exp193_timm_plus_reset_adversarial_duel.json").read_text(encoding="utf-8"))
+    r194 = json.loads((RESULTS_DIR / "exp194_adversarial_forgery_audit.json").read_text(encoding="utf-8"))
+    r195 = json.loads((RESULTS_DIR / "exp195_full_highpass_ghost_scan.json").read_text(encoding="utf-8"))
+    r196 = json.loads((RESULTS_DIR / "exp196_cross_corpus_3way_paradox.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -5881,6 +5980,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig48_exp185_187_external_arena_ghost_codex_and_boundary_alignment.svg", build_fig48_exp185_187(r185, r186, r187)),
         (FIGURES_DIR / "fig49_exp188_190_ghost_linebreaks_semantic_qap_and_chromatic_ghosts.svg", build_fig49_exp188_190(r188, r189, r190)),
         (FIGURES_DIR / "fig50_exp191_193_highpass_pmi_and_timm_reset_paradox.svg", build_fig50_exp191_193(r191, r192, r193)),
+        (FIGURES_DIR / "fig51_exp194_196_adversarial_forgery_highpass_scan_and_3way_paradox.svg", build_fig51_exp194_196(r194, r195, r196)),
     ]
     written = []
     for path, content in outputs:

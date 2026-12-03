@@ -268,6 +268,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig48_exp185_187_external_arena_ghost_codex_and_boundary_alignment.svg",
             "figures/fig49_exp188_190_ghost_linebreaks_semantic_qap_and_chromatic_ghosts.svg",
             "figures/fig50_exp191_193_highpass_pmi_and_timm_reset_paradox.svg",
+            "figures/fig51_exp194_196_adversarial_forgery_highpass_scan_and_3way_paradox.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -324,6 +325,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig48_exp185_187_external_arena_ghost_codex_and_boundary_alignment.svg",
             "figures/fig49_exp188_190_ghost_linebreaks_semantic_qap_and_chromatic_ghosts.svg",
             "figures/fig50_exp191_193_highpass_pmi_and_timm_reset_paradox.svg",
+            "figures/fig51_exp194_196_adversarial_forgery_highpass_scan_and_3way_paradox.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1056,6 +1058,14 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertLess(r192["headline_metrics"]["posctrl_latin_deg_pres_p"], 0.05)
         r193 = json.loads((ROOT / "results/exp193_timm_plus_reset_adversarial_duel.json").read_text(encoding="utf-8"))
         self.assertGreater(r193["headline_metrics"]["ms408_cross_line_d1_ratio"], r193["headline_metrics"]["timm_reset_cross_line_d1_ratio"] + 0.25)
+        r194 = json.loads((ROOT / "results/exp194_adversarial_forgery_audit.json").read_text(encoding="utf-8"))
+        self.assertGreater(r194["headline_metrics"]["cnn_critic_auroc"], 0.70)
+        self.assertGreater(r194["headline_metrics"]["real_cross_line_d1_ratio"], r194["headline_metrics"]["forged_cross_line_d1_ratio"] + 0.25)
+        r195 = json.loads((ROOT / "results/exp195_full_highpass_ghost_scan.json").read_text(encoding="utf-8"))
+        self.assertLess(r195["headline_metrics"]["hp_dark_global_p"], 0.01)
+        r196 = json.loads((ROOT / "results/exp196_cross_corpus_3way_paradox.json").read_text(encoding="utf-8"))
+        self.assertEqual(r196["headline_metrics"]["ms408_gates_passed"], 3)
+        self.assertEqual(r196["headline_metrics"]["n_other_corpora_passing_all_3"], 0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
