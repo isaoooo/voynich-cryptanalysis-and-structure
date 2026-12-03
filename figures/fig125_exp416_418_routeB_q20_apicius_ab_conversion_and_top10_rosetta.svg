@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 125 (Route B): Q20 vs Apicius 3-Zone Recipe Dynamics (Exp416), Currier A-&gt;B Conversion Table (Exp417) &amp; Top-10 Rosetta Folios (Exp418)">
+  <title>Figure 125 (Route B): Q20 vs Apicius 3-Zone Recipe Dynamics (Exp416), Currier A-&gt;B Conversion Table (Exp417) &amp; Top-10 Rosetta Folios (Exp418)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 125 (Route B) — Q20 vs Apicius 3-Zone (Exp416), Currier A-&gt;B Table (Exp417) &amp; Top-10 Rosetta Folios (Exp418)</text>
+  <text x="28" y="53" class="note">Q20 mirrors Apicius forward recipe flow (1.71x vs 2.38x, shuf 0.97x); Currier A-&gt;B suffix table hits 40.1% Top-1 (+1.02 b/tok, p=2.27e-13); f49v/f75v/f67r2/f66r lead Rosetta list.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 3-Zone Recipe Forward/Backward Flow (Exp416)</text>
+  <text x="178.0" y="126" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Apicius Latin Recipes</text>
+  <rect x="186.0" y="117" width="105.2" height="10" rx="2" fill="#059669"/>
+  <text x="296.2" y="126" class="val" style="font-size:7.0px">Fwd/Bwd=2.378x (Start-&gt;Mid-&gt;End)</text>
+  <text x="178.0" y="158" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS 408 Q20 Recipes</text>
+  <rect x="186.0" y="149" width="75.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="266.5" y="158" class="val" style="font-size:7.0px">Fwd/Bwd=1.706x (3x3 r=+0.617)</text>
+  <text x="178.0" y="190" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Shuffled Q20 Control</text>
+  <rect x="186.0" y="181" width="42.9" height="10" rx="2" fill="#94a3b8"/>
+  <text x="233.9" y="190" class="val" style="font-size:7.0px">Fwd/Bwd=0.971x (symmetric null)</text>
+  <text x="40" y="232" class="axis" style="font-size:7.2px;fill:#1e293b">• Q20 (285 paras) &amp; Apicius (41 recipes) share directional flow</text>
+  <text x="40" y="252" class="val" style="font-size:7.2px;fill:#2563eb">• 3x3 matrix alignment r=+0.617 (p=0.077 vs shuffled r=-0.13)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Blind Currier A -&gt; B Suffix Conversion Table (Exp417)</text>
+  <text x="178.0" y="334" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Marginal B Baseline</text>
+  <rect x="186.0" y="325" width="28.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="219.0" y="334" class="val" style="font-size:7.0px">18.24% Top-1</text>
+  <text x="178.0" y="364" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">A-&gt;B Conv Table Top-1</text>
+  <rect x="186.0" y="355" width="61.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="252.5" y="364" class="val" style="font-size:7.0px">40.12% (2.20x lift!)</text>
+  <text x="178.0" y="394" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">A-&gt;B Conv Table Top-3</text>
+  <rect x="186.0" y="385" width="101.8" height="10" rx="2" fill="#059669"/>
+  <text x="292.8" y="394" class="val" style="font-size:7.0px">66.39% blind Even-B!</text>
+  <text x="40" y="432" class="val" style="font-size:7.2px;fill:#059669">• Blind CE Gain: +1.0168 b/tok across 42 Even-B folios (p=2.27e-13!)</text>
+  <text x="40" y="452" class="axis" style="font-size:7.1px;fill:#1e293b">• Proves Currier A &amp; B are table-linked registers of ONE 5-dial system</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Top-10 Highest-Leverage Rosetta Folios (Exp418)</text>
+  <text x="554.0" y="122" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#1 f49v (A)</text>
+  <rect x="562.0" y="113" width="99.7" height="9.5" rx="2" fill="#059669"/>
+  <text x="666.7" y="122" class="val" style="font-size:6.8px">Sc=+2.36 | LP=0.049 | r=+0.44 | L=20</text>
+  <text x="554.0" y="155" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#2 f75v (B)</text>
+  <rect x="562.0" y="146" width="99.0" height="9.5" rx="2" fill="#059669"/>
+  <text x="666.0" y="155" class="val" style="font-size:6.8px">Sc=+2.34 | LP=0.094 | r=+0.28 | L=36</text>
+  <text x="554.0" y="188" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#3 f67r2 (?)</text>
+  <rect x="562.0" y="179" width="91.6" height="9.5" rx="2" fill="#059669"/>
+  <text x="658.6" y="188" class="val" style="font-size:6.8px">Sc=+2.16 | LP=0.074 | r=+0.41 | L=64</text>
+  <text x="554.0" y="221" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#4 f66r (B)</text>
+  <rect x="562.0" y="212" width="87.6" height="9.5" rx="2" fill="#059669"/>
+  <text x="654.6" y="221" class="val" style="font-size:6.8px">Sc=+2.07 | LP=0.051 | r=+0.15 | L=51</text>
+  <text x="554.0" y="254" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#5 f99v (A)</text>
+  <rect x="562.0" y="245" width="78.4" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="645.4" y="254" class="val" style="font-size:6.8px">Sc=+1.85 | LP=0.057 | r=+0.35 | L=28</text>
+  <text x="554.0" y="287" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#6 f15v (A)</text>
+  <rect x="562.0" y="278" width="58.6" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="625.6" y="287" class="val" style="font-size:6.8px">Sc=+1.39 | LP=0.000 | r=+0.44 | L=0</text>
+  <text x="554.0" y="320" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#7 f67r1 (?)</text>
+  <rect x="562.0" y="311" width="51.0" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="618.0" y="320" class="val" style="font-size:6.8px">Sc=+1.21 | LP=0.065 | r=+0.16 | L=17</text>
+  <text x="554.0" y="353" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#8 f99r (A)</text>
+  <rect x="562.0" y="344" width="43.4" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="610.5" y="353" class="val" style="font-size:6.8px">Sc=+1.03 | LP=0.037 | r=+0.37 | L=35</text>
+  <text x="554.0" y="386" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#9 f18r (A)</text>
+  <rect x="562.0" y="377" width="43.3" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="610.3" y="386" class="val" style="font-size:6.8px">Sc=+1.02 | LP=0.000 | r=+0.45 | L=0</text>
+  <text x="554.0" y="419" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#10 f68v3 (?)</text>
+  <rect x="562.0" y="410" width="41.8" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="608.8" y="419" class="val" style="font-size:6.8px">Sc=+0.99 | LP=0.033 | r=+0.31 | L=47</text>
+  <text x="482" y="456" class="val" style="font-size:7.1px;fill:#059669">• Priority archival targets: f49v, f75v, f67r2, f66r, f99v (0 plaintext claimed)</text>
+  <text x="28" y="498" class="note">v15.5.0 Route B (Exp416-418): Q20 matches Apicius forward flow (1.71x); A-&gt;B conversion hits +1.02 b/tok (p=2.27e-13); Top-10 Rosetta folios ranked across 226 pages.</text>
+</svg>

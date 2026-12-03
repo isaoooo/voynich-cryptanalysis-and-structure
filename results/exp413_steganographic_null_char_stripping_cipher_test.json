@@ -1,0 +1,108 @@
+{
+  "experiment": "Exp413",
+  "positive_control_40pct_null_injected_macer": {
+    "blind_dict4_hit_pct": 100.0,
+    "blind_char_bigram_ll": -2.2981,
+    "unique_dict4_types_hit": 874,
+    "top5_hits": [
+      {
+        "src": "uilg",
+        "decoded": "vino",
+        "count": 43
+      },
+      {
+        "src": "ancdoe",
+        "decoded": "sumpta",
+        "count": 18
+      },
+      {
+        "src": "tivnlo",
+        "decoded": "dicunt",
+        "count": 14
+      },
+      {
+        "src": "mngt",
+        "decoded": "quod",
+        "count": 14
+      },
+      {
+        "src": "baab",
+        "decoded": "esse",
+        "count": 13
+      }
+    ]
+  },
+  "ms408_null_stripping_trials": [
+    {
+      "null_subset": "strip_o",
+      "n_even_tokens_ge3": 14821,
+      "blind_even_dict4_hit_pct": 12.46,
+      "blind_char_ll": -2.6093,
+      "unique_latin_types": 35
+    },
+    {
+      "null_subset": "strip_e",
+      "n_even_tokens_ge3": 15574,
+      "blind_even_dict4_hit_pct": 10.61,
+      "blind_char_ll": -2.4304,
+      "unique_latin_types": 29
+    },
+    {
+      "null_subset": "strip_y",
+      "n_even_tokens_ge3": 15277,
+      "blind_even_dict4_hit_pct": 11.61,
+      "blind_char_ll": -2.4832,
+      "unique_latin_types": 38
+    },
+    {
+      "null_subset": "strip_h",
+      "n_even_tokens_ge3": 15445,
+      "blind_even_dict4_hit_pct": 9.63,
+      "blind_char_ll": -2.5708,
+      "unique_latin_types": 29
+    },
+    {
+      "null_subset": "strip_oy",
+      "n_even_tokens_ge3": 14235,
+      "blind_even_dict4_hit_pct": 8.59,
+      "blind_char_ll": -2.6437,
+      "unique_latin_types": 14
+    },
+    {
+      "null_subset": "strip_qo",
+      "n_even_tokens_ge3": 14539,
+      "blind_even_dict4_hit_pct": 10.36,
+      "blind_char_ll": -2.393,
+      "unique_latin_types": 35
+    },
+    {
+      "null_subset": "strip_ch",
+      "n_even_tokens_ge3": 14339,
+      "blind_even_dict4_hit_pct": 9.98,
+      "blind_char_ll": -2.3664,
+      "unique_latin_types": 33
+    },
+    {
+      "null_subset": "strip_ey",
+      "n_even_tokens_ge3": 14252,
+      "blind_even_dict4_hit_pct": 14.3,
+      "blind_char_ll": -2.5706,
+      "unique_latin_types": 37
+    },
+    {
+      "null_subset": "strip_oey",
+      "n_even_tokens_ge3": 12239,
+      "blind_even_dict4_hit_pct": 11.64,
+      "blind_char_ll": -2.4646,
+      "unique_latin_types": 41
+    }
+  ],
+  "best_ms408_null_subset": {
+    "null_subset": "strip_ey",
+    "n_even_tokens_ge3": 14252,
+    "blind_even_dict4_hit_pct": 14.3,
+    "blind_char_ll": -2.5706,
+    "unique_latin_types": 37
+  },
+  "verdict": "NULL_CHAR_STEGANOGRAPHY_FALSIFIED"
+}

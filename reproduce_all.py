@@ -428,6 +428,12 @@ from exp409_cappelli_interior_bigram_language_family_fingerprint import run_exp4
 from exp410_410exp_milestone_polyalphabetic_alberti_ioc_and_pos_mcmc import run_exp410
 from exp411_homophonic_15c_italian_cipher_clustering_and_solver import run_exp411
 from exp412_5dial_taxonomic_hierarchy_vs_medieval_pharmacopoeia_tree import run_exp412
+from exp413_steganographic_null_char_stripping_cipher_test import run_exp413
+from exp414_cardan_grille_and_periodic_extraction_stego_test import run_exp414
+from exp415_untested_language_families_phonotactic_collision import run_exp415
+from exp416_q20_3zone_idioms_vs_medieval_latin_recipe_phrases import run_exp416
+from exp417_currier_ab_deterministic_5dial_conversion_table import run_exp417
+from exp418_codex_wide_top10_rosetta_candidate_folios_ranking import run_exp418
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -437,7 +443,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.4.0 — 412 Experiments, 123 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.5.0 — 418 Experiments, 125 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -867,6 +873,12 @@ def main():
     r410 = run_exp410()
     r411 = run_exp411()
     r412 = run_exp412()
+    r413 = run_exp413()
+    r414 = run_exp414()
+    r415 = run_exp415()
+    r416 = run_exp416()
+    r417 = run_exp417()
+    r418 = run_exp418()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -883,7 +895,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.4.0",
+        "version": "15.5.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1403,6 +1415,13 @@ def main():
             "exp411_homophonic_posctrl_hit_pct": r411["homophone_merge_plus_bijective_sa"]["PosCtrl_28Sym_Homophonic_Latin"]["blind_dict4_hit_pct"],
             "exp411_homophonic_ms408_hit_pct": r411["homophone_merge_plus_bijective_sa"]["MS408_Voynich_22to18_Merged"]["blind_dict4_hit_pct"],
             "exp412_classical_ciphers_falsified": r412["n_classical_cipher_families_falsified_with_posctrl"],
+            "exp413_null_stego_best_ms408_pct": r413["best_ms408_null_subset"]["blind_even_dict4_hit_pct"],
+            "exp414_cardan_max_ms408_cov_pct": r414["max_ms408_channel_cov_pct"],
+            "exp415_book_cipher_d5d": r415["Book_Cipher_15c_Wrapped_Latin"]["dist_5d_to_MS408"],
+            "exp416_q20_fwd_bwd_ratio": r416["MS408_Q20_3Zone_Transition"]["fwd_to_bwd_ratio"],
+            "exp417_ab_conv_top1_pct": r417["blind_even_B_suffix_prediction"]["A_to_B_conv_top1_acc_pct"],
+            "exp417_ab_conv_gain_bpt": r417["blind_even_B_suffix_prediction"]["mean_folio_ce_gain_bpt"],
+            "exp418_top1_rosetta_folio": r418["top10_rosetta_candidate_folios"][0]["folio"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

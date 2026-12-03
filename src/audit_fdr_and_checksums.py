@@ -370,6 +370,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r407 = load("exp407_transposition_reversal_anagram_cappelli_test.json")
     r408 = load("exp408_strictly_bijective_mcmc_cipher_solver_3languages.json")
     r409 = load("exp409_cappelli_interior_bigram_language_family_fingerprint.json")
+    r414 = load("exp414_cardan_grille_and_periodic_extraction_stego_test.json")
+    r416 = load("exp416_q20_3zone_idioms_vs_medieval_latin_recipe_phrases.json")
+    r417 = load("exp417_currier_ab_deterministic_5dial_conversion_table.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1026,6 +1029,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp407_cappelli_anagram_latin_perm", "positive_claim", float(r407["ms408_cappelli_transposition_tests"]["anag_lat"]["perm_p_1000x"])),
         ("exp409_raw13_mhg_pos_perm", "positive_claim", float(r409["raw_13glyph_language_ranking"][0]["word_pos_p"])),
         ("exp409_raw13_pinyin_bigram_null_check", "null_result", float(next(x["interior_bigram_p"] for x in r409["raw_13glyph_language_ranking"] if x["language"] == "Raw_Mandarin_Pinyin"))),
+        ("exp414_acrostic_w0_stego_null_check", "null_result", float(r414["ms408_stego_extraction_channels"]["Acrostic_w0"]["perm_p_100x"])),
+        ("exp414_telestic_wlast_stego_null_check", "null_result", float(r414["ms408_stego_extraction_channels"]["Telestic_w_last"]["perm_p_100x"])),
+        ("exp416_q20_vs_apicius_3x3_spearman", "exploratory", float(r416["alignment_Q20_vs_Apicius_3x3"]["p_value"])),
+        ("exp417_currier_ab_conv_table_wilcoxon", "positive_claim", float(r417["blind_even_B_suffix_prediction"]["wilcoxon_p_greater"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

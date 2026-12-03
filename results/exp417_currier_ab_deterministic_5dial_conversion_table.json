@@ -1,0 +1,76 @@
+{
+  "experiment": "Exp417",
+  "n_shared_roots_odd": 93,
+  "n_even_B_folios_tested": 42,
+  "n_even_B_tokens_tested": 11116,
+  "blind_even_B_suffix_prediction": {
+    "marginal_top1_acc_pct": 18.24,
+    "A_to_B_conv_top1_acc_pct": 40.12,
+    "A_to_B_conv_top3_acc_pct": 66.39,
+    "mean_folio_ce_gain_bpt": 1.0168,
+    "pct_folios_positive_gain": 100.0,
+    "wilcoxon_p_greater": 2.274e-13
+  },
+  "top10_A_to_B_suffix_conversion_rules": [
+    {
+      "CurrierA_dom_S": "S:ol",
+      "CurrierB_top_S": "S:edy",
+      "conversion_purity_pct": 31.4,
+      "n_odd_B_tokens": 3943
+    },
+    {
+      "CurrierA_dom_S": "S:NONE",
+      "CurrierB_top_S": "S:NONE",
+      "conversion_purity_pct": 57.1,
+      "n_odd_B_tokens": 2193
+    },
+    {
+      "CurrierA_dom_S": "S:y",
+      "CurrierB_top_S": "S:y",
+      "conversion_purity_pct": 20.2,
+      "n_odd_B_tokens": 1919
+    },
+    {
+      "CurrierA_dom_S": "S:ey",
+      "CurrierB_top_S": "S:ey",
+      "conversion_purity_pct": 43.8,
+      "n_odd_B_tokens": 1287
+    },
+    {
+      "CurrierA_dom_S": "S:in",
+      "CurrierB_top_S": "S:in",
+      "conversion_purity_pct": 56.9,
+      "n_odd_B_tokens": 1183
+    },
+    {
+      "CurrierA_dom_S": "S:aiin",
+      "CurrierB_top_S": "S:aiin",
+      "conversion_purity_pct": 25.5,
+      "n_odd_B_tokens": 333
+    },
+    {
+      "CurrierA_dom_S": "S:s",
+      "CurrierB_top_S": "S:s",
+      "conversion_purity_pct": 75.1,
+      "n_odd_B_tokens": 253
+    },
+    {
+      "CurrierA_dom_S": "S:dy",
+      "CurrierB_top_S": "S:y",
+      "conversion_purity_pct": 29.3,
+      "n_odd_B_tokens": 99
+    },
+    {
+      "CurrierA_dom_S": "S:r",
+      "CurrierB_top_S": "S:r",
+      "conversion_purity_pct": 71.4,
+      "n_odd_B_tokens": 63
+    },
+    {
+      "CurrierA_dom_S": "S:or",
+      "CurrierB_top_S": "S:edy",
+      "conversion_purity_pct": 35.3,
+      "n_odd_B_tokens": 34
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 124 (Route A): Steganographic Null-Char Stripping (Exp413), Cardan Grille / Acrostic Extraction (Exp414) &amp; 15c Book Cipher Diagnostic (Exp415)">
+  <title>Figure 124 (Route A): Steganographic Null-Char Stripping (Exp413), Cardan Grille / Acrostic Extraction (Exp414) &amp; 15c Book Cipher Diagnostic (Exp415)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 124 (Route A) — Null-Char Stego (Exp413), Cardan Grille / Acrostic (Exp414) &amp; 15c Book Cipher (Exp415)</text>
+  <text x="28" y="53" class="note">Both null-char stego (100% ctrl vs 14.3% MS408) &amp; Cardan/acrostic extraction (71.0% vs 1.3-6.9%) fail; Book Cipher (d5D=2.17) trails Table-Bound 5-Col (1.15) by 1.9x.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Steganographic Null-Char Stripping + Bijective SA (Exp413)</text>
+  <text x="180.0" y="120" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">PosCtrl 40%-Null Macer</text>
+  <rect x="188.0" y="111" width="118.0" height="9.5" rx="2" fill="#059669"/>
+  <text x="311.0" y="120" class="val" style="font-size:7.0px">100.0% (874 words!)</text>
+  <text x="180.0" y="145" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 strip_ey</text>
+  <rect x="188.0" y="136" width="16.9" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="209.9" y="145" class="val" style="font-size:7.0px">14.30% (37 types)</text>
+  <text x="180.0" y="170" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 strip_o</text>
+  <rect x="188.0" y="161" width="14.7" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="207.7" y="170" class="val" style="font-size:7.0px">12.46% (35 types)</text>
+  <text x="180.0" y="195" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 strip_oey</text>
+  <rect x="188.0" y="186" width="13.7" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="206.7" y="195" class="val" style="font-size:7.0px">11.64% (41 types)</text>
+  <text x="180.0" y="220" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 strip_y</text>
+  <rect x="188.0" y="211" width="13.7" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="206.7" y="220" class="val" style="font-size:7.0px">11.61% (38 types)</text>
+  <text x="40" y="256" class="val" style="font-size:7.1px;fill:#dc2626">• NULL_CHAR_STEGANOGRAPHY_FALSIFIED (9/9 null subsets &lt; 15% vs 100%)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Cardan Grille / Acrostic / Periodic Extraction (Exp414)</text>
+  <text x="180.0" y="332" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">PosCtrl Macer Stream</text>
+  <rect x="188.0" y="323" width="97.7" height="9.5" rx="2" fill="#059669"/>
+  <text x="290.7" y="332" class="val" style="font-size:7.0px">71.0% (null 5.2%, p=0.0099)</text>
+  <text x="180.0" y="360" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Acrostic w[0]</text>
+  <rect x="188.0" y="351" width="4.0" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="197.0" y="360" class="val" style="font-size:7.0px">1.30% (p=0.980)</text>
+  <text x="180.0" y="388" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Telestic w[-1]</text>
+  <rect x="188.0" y="379" width="4.0" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="197.0" y="388" class="val" style="font-size:7.0px">1.95% (p=0.307)</text>
+  <text x="180.0" y="416" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Every 2nd Char</text>
+  <rect x="188.0" y="407" width="9.5" height="9.5" rx="2" fill="#d97706"/>
+  <text x="202.5" y="416" class="val" style="font-size:7.0px">6.88% (null 5.41%)</text>
+  <text x="40" y="454" class="val" style="font-size:7.1px;fill:#dc2626">• CARDAN_GRILLE_ACROSTIC_FALSIFIED (all 6 channels 1.3-6.9% vs 71%)</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 15c Book Cipher vs. Table-Bound 5-Col Code (Exp415)</text>
+  <text x="632.0" y="136" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Table-Bound 5-Col (Exp391)</text>
+  <rect x="640.0" y="127" width="23.9" height="10" rx="2" fill="#059669"/>
+  <text x="668.9" y="136" class="val" style="font-size:7.0px">d5D=1.145 (CLOSEST!)</text>
+  <text x="632.0" y="178" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">15c Book Cipher (Exp415)</text>
+  <rect x="640.0" y="169" width="45.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="690.4" y="178" class="val" style="font-size:7.0px">d5D=2.171 (1.9x farther)</text>
+  <text x="632.0" y="220" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Raw Latin (Exp387)</text>
+  <rect x="640.0" y="211" width="91.3" height="10" rx="2" fill="#94a3b8"/>
+  <text x="736.3" y="220" class="val" style="font-size:7.0px">d5D=4.366 (eliminated)</text>
+  <text x="632.0" y="262" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Old Italian (Exp389)</text>
+  <rect x="640.0" y="253" width="109.9" height="10" rx="2" fill="#dc2626"/>
+  <text x="754.9" y="262" class="val" style="font-size:7.0px">d5D=5.255 (eliminated)</text>
+  <text x="482" y="316" class="val" style="font-size:7.3px;fill:#2563eb">Why Table-Bound 5-Col Beats Book Cipher (Exp415):</text>
+  <text x="482" y="340" class="axis" style="font-size:7.2px;fill:#1e293b">• Book Cipher H2|1=2.722b vs MS 408 2.150b (+0.57b too random)</text>
+  <text x="482" y="362" class="axis" style="font-size:7.2px;fill:#1e293b">• Book Cipher RF cut=24.4% vs MS 408 52.3% (misses table lock)</text>
+  <text x="482" y="384" class="axis" style="font-size:7.2px;fill:#1e293b">• Book Cipher orthogonality=76.4% vs MS 408 67.6% (too independent)</text>
+  <text x="482" y="414" class="val" style="font-size:7.2px;fill:#059669">• Route A Complete: 9/9 character/stego/grille ciphers falsified;</text>
+  <text x="482" y="432" class="val" style="font-size:7.2px;fill:#059669">  Table-Bound 5-Col Code remains #1 overall (d5D=1.145)!</text>
+  <text x="28" y="498" class="note">v15.5.0 Route A (Exp413-415): Null-char stego (100% vs 14.3%) &amp; Cardan/acrostic (71% vs 1.3-6.9%) falsified; Book Cipher (2.17) trails Table-Bound 5-Col (1.15).</text>
+</svg>

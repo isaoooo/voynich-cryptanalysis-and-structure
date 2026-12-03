@@ -1,0 +1,56 @@
+{
+  "experiment": "Exp414",
+  "positive_control_macer_acrostic_stream": {
+    "stream_len_tested": 4000,
+    "obs_sliding_lat46_cov_pct": 71.03,
+    "shuffled_null_cov_pct": 5.16,
+    "perm_p_100x": 0.0099,
+    "char_bigram_ll": -2.936
+  },
+  "ms408_stego_extraction_channels": {
+    "Acrostic_w0": {
+      "stream_len_tested": 4000,
+      "obs_sliding_lat46_cov_pct": 1.3,
+      "shuffled_null_cov_pct": 2.06,
+      "perm_p_100x": 0.9802,
+      "char_bigram_ll": -5.326
+    },
+    "SecondChar_w1": {
+      "stream_len_tested": 4000,
+      "obs_sliding_lat46_cov_pct": 5.1,
+      "shuffled_null_cov_pct": 4.64,
+      "perm_p_100x": 0.2475,
+      "char_bigram_ll": -4.0866
+    },
+    "Telestic_w_last": {
+      "stream_len_tested": 4000,
+      "obs_sliding_lat46_cov_pct": 1.95,
+      "shuffled_null_cov_pct": 1.74,
+      "perm_p_100x": 0.3069,
+      "char_bigram_ll": -4.2389
+    },
+    "Penultimate_w_m2": {
+      "stream_len_tested": 4000,
+      "obs_sliding_lat46_cov_pct": 3.3,
+      "shuffled_null_cov_pct": 3.49,
+      "perm_p_100x": 0.6337,
+      "char_bigram_ll": -4.5534
+    },
+    "Periodic_Every2ndChar": {
+      "stream_len_tested": 4000,
+      "obs_sliding_lat46_cov_pct": 6.88,
+      "shuffled_null_cov_pct": 5.41,
+      "perm_p_100x": 0.0297,
+      "char_bigram_ll": -3.5105
+    },
+    "Periodic_Every3rdChar": {
+      "stream_len_tested": 4000,
+      "obs_sliding_lat46_cov_pct": 5.0,
+      "shuffled_null_cov_pct": 5.02,
+      "perm_p_100x": 0.495,
+      "char_bigram_ll": -3.8555
+    }
+  },
+  "max_ms408_channel_cov_pct": 6.88,
+  "verdict": "CARDAN_GRILLE_ACROSTIC_FALSIFIED"
+}

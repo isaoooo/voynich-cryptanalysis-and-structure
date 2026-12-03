@@ -1,0 +1,97 @@
+{
+  "experiment": "Exp416",
+  "n_q20_paragraphs": 285,
+  "n_apicius_recipes": 41,
+  "MS408_Q20_3Zone_Transition": {
+    "zone_counts_of_top_k": {
+      "0": 15,
+      "1": 12,
+      "2": 23
+    },
+    "self_loop_mean_diag": 0.3734,
+    "forward_flow_01_12": 0.7511,
+    "backward_flow_20_10": 0.4403,
+    "fwd_to_bwd_ratio": 1.706,
+    "matrix_3x3": [
+      [
+        0.3078,
+        0.3871,
+        0.3051
+      ],
+      [
+        0.2107,
+        0.4252,
+        0.364
+      ],
+      [
+        0.2295,
+        0.3833,
+        0.3872
+      ]
+    ]
+  },
+  "Apicius_Latin_3Zone_Transition": {
+    "zone_counts_of_top_k": {
+      "0": 14,
+      "1": 17,
+      "2": 19
+    },
+    "self_loop_mean_diag": 0.3831,
+    "forward_flow_01_12": 0.7993,
+    "backward_flow_20_10": 0.3362,
+    "fwd_to_bwd_ratio": 2.378,
+    "matrix_3x3": [
+      [
+        0.2677,
+        0.2862,
+        0.4461
+      ],
+      [
+        0.2,
+        0.287,
+        0.513
+      ],
+      [
+        0.1362,
+        0.2693,
+        0.5946
+      ]
+    ]
+  },
+  "Shuffled_Q20_Control": {
+    "zone_counts_of_top_k": {
+      "0": 18,
+      "1": 16,
+      "2": 16
+    },
+    "self_loop_mean_diag": 0.3377,
+    "forward_flow_01_12": 0.6553,
+    "backward_flow_20_10": 0.6752,
+    "fwd_to_bwd_ratio": 0.971,
+    "matrix_3x3": [
+      [
+        0.3452,
+        0.4148,
+        0.24
+      ],
+      [
+        0.3531,
+        0.4063,
+        0.2406
+      ],
+      [
+        0.3221,
+        0.4166,
+        0.2614
+      ]
+    ]
+  },
+  "alignment_Q20_vs_Apicius_3x3": {
+    "spearman_r": 0.6167,
+    "p_value": 0.07693
+  },
+  "alignment_Shuffled_vs_Apicius_3x3": {
+    "spearman_r": -0.4333,
+    "p_value": 0.24395
+  }
+}
