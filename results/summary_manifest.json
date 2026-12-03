@@ -1,5 +1,5 @@
 {
-  "version": "15.5.0",
+  "version": "15.6.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -526,6 +526,10 @@
     "exp416_q20_fwd_bwd_ratio": 1.706,
     "exp417_ab_conv_top1_pct": 40.12,
     "exp417_ab_conv_gain_bpt": 1.0168,
-    "exp418_top1_rosetta_folio": "f49v"
+    "exp418_top1_rosetta_folio": "f49v",
+    "exp419_pooled_5dial_overlap": 0.3662,
+    "exp420_f49v_row_key_p": 0.6467,
+    "exp421_pharma_lf_in_q20_pct": 39.34,
+    "exp421_pharma_lf_q20_pos": 0.5489
   }
 }

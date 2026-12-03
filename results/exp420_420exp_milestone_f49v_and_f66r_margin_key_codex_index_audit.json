@@ -1,0 +1,115 @@
+{
+  "experiment": "Exp420",
+  "milestone": "420-Experiment Margin-Key Column Audit (f49v, f66r, f76r)",
+  "folios": {
+    "f49v": {
+      "folio": "f49v",
+      "n_margin_tokens": 20,
+      "n_short_le2_margin_keys": 20,
+      "margin_tokens_preview": [
+        "f",
+        "o",
+        "r",
+        "y",
+        "e",
+        "k",
+        "s",
+        "p",
+        "o",
+        "y",
+        "e",
+        "p",
+        "o",
+        "y",
+        "e",
+        "d",
+        "y",
+        "e",
+        "k",
+        "y"
+      ],
+      "n_body_lines": 26,
+      "H1_row_by_row_init_match": {
+        "n_aligned_rows": 20,
+        "obs_exact_init_matches": 1,
+        "null_mean_matches": 0.94,
+        "perm_p_5000x": 0.6467,
+        "obs_char_appears_anywhere_in_row": 3
+      },
+      "H3_margin_key_diversity": {
+        "obs_unique_inits": 9,
+        "null_prose_init_mean_unique": 7.98,
+        "perm_p_2000x": 0.3088
+      }
+    },
+    "f66r": {
+      "folio": "f66r",
+      "n_margin_tokens": 51,
+      "n_short_le2_margin_keys": 30,
+      "margin_tokens_preview": [
+        "rary",
+        "rals",
+        "qor",
+        "dary",
+        "ykeol",
+        "saly",
+        "salf",
+        "fary",
+        "qotesy",
+        "ykaly",
+        "doly",
+        "saiin",
+        "qokal",
+        "qolsa",
+        "raral",
+        "y",
+        "o",
+        "s",
+        "sh",
+        "y"
+      ],
+      "n_body_lines": 32,
+      "H1_row_by_row_init_match": {
+        "n_aligned_rows": 32,
+        "obs_exact_init_matches": 1,
+        "null_mean_matches": 3.72,
+        "perm_p_5000x": 0.9852,
+        "obs_char_appears_anywhere_in_row": 11
+      },
+      "H3_margin_key_diversity": {
+        "obs_unique_inits": 9,
+        "null_prose_init_mean_unique": 8.99,
+        "perm_p_2000x": 0.6712
+      }
+    },
+    "f76r": {
+      "folio": "f76r",
+      "n_margin_tokens": 9,
+      "n_short_le2_margin_keys": 9,
+      "margin_tokens_preview": [
+        "s",
+        "d",
+        "q",
+        "s",
+        "o",
+        "l",
+        "k",
+        "r",
+        "s"
+      ],
+      "n_body_lines": 47,
+      "H1_row_by_row_init_match": {
+        "n_aligned_rows": 9,
+        "obs_exact_init_matches": 2,
+        "null_mean_matches": 1.46,
+        "perm_p_5000x": 0.4473,
+        "obs_char_appears_anywhere_in_row": 7
+      },
+      "H3_margin_key_diversity": {
+        "obs_unique_inits": 7,
+        "null_prose_init_mean_unique": 5.7,
+        "perm_p_2000x": 0.2074
+      }
+    }
+  }
+}

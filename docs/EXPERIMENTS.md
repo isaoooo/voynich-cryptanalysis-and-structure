@@ -1853,3 +1853,14 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 ![Figure 124 — Route A: Null-Char Stego, Cardan Grille / Acrostic & 15c Book Cipher](../figures/fig124_exp413_415_routeA_null_stego_cardan_grille_and_book_cipher.svg)
 
 ![Figure 125 — Route B: Q20 vs Apicius 3-Zone Flow, Currier A->B Conversion Table & Top-10 Rosetta Folios](../figures/fig125_exp416_418_routeB_q20_apicius_ab_conversion_and_top10_rosetta.svg)
+
+
+---
+
+## 123. 420-Experiment Milestone — Top-5 Rosetta Bridges, `f49v`/`f66r`/`f76r` Margin-Key Audit & Pharma `Lf -> Q20` Recipe Trace (`exp419`–`exp421`, `Fig. 126`)
+
+- **Top-5 Rosetta Folios Label-to-Prose Bridge Anatomy (`exp419`)**: Across `#1 f49v`, `#2 f75v`, `#3 f67r2`, `#4 f66r`, and `#5 f99v`, same-page 5-dial label-to-prose overlap consistently exceeds the `1,000x` cross-folio null (`f49v 55.6% vs 37.5%`, `f75v 48.4% vs 21.4% p = 0.080`, `f66r 35.5% vs 20.4% p = 0.101`, `f99v 25.0% vs 13.5% p = 0.097`), yet **no single folio passes `p < 0.05` alone**, and exact shared anchors are dominated by high-frequency structural words (`daiin, qokal, dar, chor, o, r, s, d`).
+- **Famous Margin-Key Columns Row-by-Row Audit (`exp420`)**: Testing whether the vertical left-margin character columns on `f49v` (`20` short keys), `f66r` (`30` short keys), and `f76r` (`9` short keys) act as row-by-row acrostic line keys yields strictly **NULL** results across all three pages (`f49v 1/20, p = 0.6467`; `f66r 1/32, p = 0.9852`; `f76r 2/9, p = 0.4473`) and null alphabet-diversity enrichment (`p = 0.207–0.671`).
+- **Pharma Plant-Part (`Lf`) vs. Jar (`Lc`) Labels Traced Into Quire-20 Recipes (`exp421`)**: Across all Pharma folios (`f88r`–`f102v`), **`39.3%` (`48 / 122`) of plant-part labels (`Lf`)** reappear verbatim inside Quire-20 starred recipes (`f103r`–`f116r`), compared to **`0.0%` (`0 / 14`) of pharmaceutical jar labels (`Lc`)** (**`OR = inf, Fisher p = 2.164e-03`**). Moreover, across `703` Q20 occurrences, `Lf`-matched plant labels cluster significantly in the **mid-to-late** body of Q20 recipe paragraphs (**`mean pos = 0.5489` vs background `0.4966`, `Mann-Whitney p = 6.111e-06`**; top `f99r/f99v -> Q20` anchors: `y (74x), ain (56x), otal (52x), dar (43x), okar (41x), r (40x)`; `0` historical plaintext words claimed).
+
+![Figure 126 — 420-Exp Milestone: Rosetta Bridges, Margin Keys & Pharma Lf->Q20 Trace](../figures/fig126_exp419_421_420exp_milestone_rosetta_bridges_margin_keys_and_pharma_q20.svg)

@@ -1,0 +1,75 @@
+{
+  "experiment": "Exp421",
+  "pharma_label_inventory": {
+    "n_unique_Lf_plant_labels": 122,
+    "n_unique_Lc_jar_labels": 14,
+    "Lf_in_Q20_count": 48,
+    "Lf_in_Q20_pct": 39.34,
+    "Lc_in_Q20_count": 0,
+    "Lc_in_Q20_pct": 0.0,
+    "Lf_vs_Lc_Q20_transfer_OR": Infinity,
+    "Lf_vs_Lc_Q20_transfer_fisher_p": 0.002164
+  },
+  "q20_paragraph_position_of_traced_labels": {
+    "Lf_only_n_occ": 703,
+    "Lf_only_mean_para_pos": 0.5489,
+    "Lc_only_n_occ": 0,
+    "Lc_only_mean_para_pos": null,
+    "Background_Q20_mean_para_pos": 0.4966,
+    "mw_p_Lf_vs_Bg": 6.111e-06,
+    "mw_p_Lc_vs_Bg": 1.0,
+    "mw_p_Lf_vs_Lc": 1.0
+  },
+  "f99r_f99v_top10_labels_traced_into_Q20": [
+    {
+      "label": "y",
+      "q20_count": 74,
+      "five_dial": "P:NONE|G:NONE|V:NONE|RF:y|S:NONE"
+    },
+    {
+      "label": "ain",
+      "q20_count": 56,
+      "five_dial": "P:NONE|G:NONE|V:a|RF:i|S:n"
+    },
+    {
+      "label": "otal",
+      "q20_count": 52,
+      "five_dial": "P:o|G:t|V:o|RF:t|S:al"
+    },
+    {
+      "label": "dar",
+      "q20_count": 43,
+      "five_dial": "P:d|G:NONE|V:a|RF:a|S:r"
+    },
+    {
+      "label": "okar",
+      "q20_count": 41,
+      "five_dial": "P:o|G:k|V:o|RF:k|S:ar"
+    },
+    {
+      "label": "r",
+      "q20_count": 40,
+      "five_dial": "P:NONE|G:NONE|V:NONE|RF:f|S:NONE"
+    },
+    {
+      "label": "chor",
+      "q20_count": 16,
+      "five_dial": "P:ch|G:NONE|V:NONE|RF:h|S:or"
+    },
+    {
+      "label": "chy",
+      "q20_count": 12,
+      "five_dial": "P:NONE|G:NONE|V:NONE|RF:h|S:y"
+    },
+    {
+      "label": "dam",
+      "q20_count": 11,
+      "five_dial": "P:d|G:NONE|V:a|RF:a|S:m"
+    },
+    {
+      "label": "oky",
+      "q20_count": 11,
+      "five_dial": "P:o|G:k|V:o|RF:k|S:y"
+    }
+  ]
+}

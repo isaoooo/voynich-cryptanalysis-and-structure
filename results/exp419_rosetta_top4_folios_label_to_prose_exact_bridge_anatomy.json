@@ -1,0 +1,270 @@
+{
+  "experiment": "Exp419",
+  "target_rosetta_folios": [
+    "f49v",
+    "f75v",
+    "f67r2",
+    "f66r",
+    "f99v"
+  ],
+  "pooled_mean_exact_overlap": 0.2208,
+  "pooled_mean_5dial_overlap": 0.3661,
+  "per_folio_bridge_anatomy": {
+    "f49v": {
+      "n_label_tokens": 20,
+      "n_unique_labels": 9,
+      "n_prose_tokens": 142,
+      "exact_surface_overlap_rate": 0.3333,
+      "exact_null_mean": 0.259,
+      "exact_perm_p_1000x": 0.4496,
+      "five_dial_overlap_rate": 0.5556,
+      "five_dial_null_mean": 0.3751,
+      "five_dial_perm_p_1000x": 0.1828,
+      "core_root_overlap_rate": 0.7778,
+      "shared_exact_anchor_words": [
+        {
+          "word": "s",
+          "prose_count_on_folio": 3,
+          "mean_line_pos": 0.698,
+          "five_dial": "P:NONE|G:NONE|V:NONE|RF:s|S:NONE"
+        },
+        {
+          "word": "d",
+          "prose_count_on_folio": 2,
+          "mean_line_pos": 0.583,
+          "five_dial": "P:NONE|G:NONE|V:NONE|RF:c|S:NONE"
+        },
+        {
+          "word": "r",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 0.333,
+          "five_dial": "P:NONE|G:NONE|V:NONE|RF:f|S:NONE"
+        }
+      ]
+    },
+    "f75v": {
+      "n_label_tokens": 36,
+      "n_unique_labels": 32,
+      "n_prose_tokens": 323,
+      "exact_surface_overlap_rate": 0.3125,
+      "exact_null_mean": 0.157,
+      "exact_perm_p_1000x": 0.1788,
+      "five_dial_overlap_rate": 0.4839,
+      "five_dial_null_mean": 0.2142,
+      "five_dial_perm_p_1000x": 0.0799,
+      "core_root_overlap_rate": 0.7368,
+      "shared_exact_anchor_words": [
+        {
+          "word": "qokal",
+          "prose_count_on_folio": 6,
+          "mean_line_pos": 0.297,
+          "five_dial": "P:qo|G:k|V:o|RF:k|S:al"
+        },
+        {
+          "word": "dal",
+          "prose_count_on_folio": 5,
+          "mean_line_pos": 0.491,
+          "five_dial": "P:d|G:NONE|V:a|RF:a|S:l"
+        },
+        {
+          "word": "o",
+          "prose_count_on_folio": 3,
+          "mean_line_pos": 0.2,
+          "five_dial": "P:NONE|G:NONE|V:o|RF:o|S:NONE"
+        },
+        {
+          "word": "otedy",
+          "prose_count_on_folio": 3,
+          "mean_line_pos": 0.836,
+          "five_dial": "P:o|G:t|V:o|RF:t|S:edy"
+        },
+        {
+          "word": "qotedy",
+          "prose_count_on_folio": 2,
+          "mean_line_pos": 0.723,
+          "five_dial": "P:qo|G:t|V:o|RF:t|S:edy"
+        },
+        {
+          "word": "l",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 0.167,
+          "five_dial": "P:NONE|G:NONE|V:NONE|RF:f|S:NONE"
+        },
+        {
+          "word": "olol",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 1.0,
+          "five_dial": "P:o|G:NONE|V:o|RF:f|S:ol"
+        },
+        {
+          "word": "oteey",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 0.0,
+          "five_dial": "P:o|G:t|V:e|RF:e|S:ey"
+        },
+        {
+          "word": "s",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 0.0,
+          "five_dial": "P:NONE|G:NONE|V:NONE|RF:s|S:NONE"
+        },
+        {
+          "word": "lol",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 1.0,
+          "five_dial": "P:NONE|G:NONE|V:o|RF:o|S:l"
+        }
+      ]
+    },
+    "f67r2": {
+      "n_label_tokens": 64,
+      "n_unique_labels": 60,
+      "n_prose_tokens": 126,
+      "exact_surface_overlap_rate": 0.1333,
+      "exact_null_mean": 0.1136,
+      "exact_perm_p_1000x": 0.3686,
+      "five_dial_overlap_rate": 0.1864,
+      "five_dial_null_mean": 0.1343,
+      "five_dial_perm_p_1000x": 0.2298,
+      "core_root_overlap_rate": 0.65,
+      "shared_exact_anchor_words": [
+        {
+          "word": "dy",
+          "prose_count_on_folio": 3,
+          "mean_line_pos": 1.0,
+          "five_dial": "P:NONE|G:NONE|V:NONE|RF:y|S:NONE"
+        },
+        {
+          "word": "daiin",
+          "prose_count_on_folio": 3,
+          "mean_line_pos": 0.333,
+          "five_dial": "P:d|G:NONE|V:a|RF:a|S:in"
+        },
+        {
+          "word": "air",
+          "prose_count_on_folio": 2,
+          "mean_line_pos": 0.792,
+          "five_dial": "P:NONE|G:NONE|V:a|RF:i|S:r"
+        },
+        {
+          "word": "am",
+          "prose_count_on_folio": 2,
+          "mean_line_pos": 0.75,
+          "five_dial": "P:NONE|G:NONE|V:a|RF:m|S:NONE"
+        },
+        {
+          "word": "ofar",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 0.5,
+          "five_dial": "P:o|G:f|V:o|RF:f|S:ar"
+        },
+        {
+          "word": "y",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 1.0,
+          "five_dial": "P:NONE|G:NONE|V:NONE|RF:y|S:NONE"
+        },
+        {
+          "word": "dal",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 1.0,
+          "five_dial": "P:d|G:NONE|V:a|RF:a|S:l"
+        },
+        {
+          "word": "s",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 0.333,
+          "five_dial": "P:NONE|G:NONE|V:NONE|RF:s|S:NONE"
+        }
+      ]
+    },
+    "f66r": {
+      "n_label_tokens": 51,
+      "n_unique_labels": 33,
+      "n_prose_tokens": 294,
+      "exact_surface_overlap_rate": 0.1818,
+      "exact_null_mean": 0.1463,
+      "exact_perm_p_1000x": 0.3367,
+      "five_dial_overlap_rate": 0.3548,
+      "five_dial_null_mean": 0.2036,
+      "five_dial_perm_p_1000x": 0.1009,
+      "core_root_overlap_rate": 0.75,
+      "shared_exact_anchor_words": [
+        {
+          "word": "daiin",
+          "prose_count_on_folio": 7,
+          "mean_line_pos": 0.39,
+          "five_dial": "P:d|G:NONE|V:a|RF:a|S:in"
+        },
+        {
+          "word": "qokal",
+          "prose_count_on_folio": 2,
+          "mean_line_pos": 0.542,
+          "five_dial": "P:qo|G:k|V:o|RF:k|S:al"
+        },
+        {
+          "word": "r",
+          "prose_count_on_folio": 2,
+          "mean_line_pos": 0.732,
+          "five_dial": "P:NONE|G:NONE|V:NONE|RF:f|S:NONE"
+        },
+        {
+          "word": "l",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 0.667,
+          "five_dial": "P:NONE|G:NONE|V:NONE|RF:f|S:NONE"
+        },
+        {
+          "word": "dary",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 0.75,
+          "five_dial": "P:d|G:NONE|V:a|RF:f|S:ry"
+        },
+        {
+          "word": "y",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 0.875,
+          "five_dial": "P:NONE|G:NONE|V:NONE|RF:y|S:NONE"
+        }
+      ]
+    },
+    "f99v": {
+      "n_label_tokens": 28,
+      "n_unique_labels": 28,
+      "n_prose_tokens": 146,
+      "exact_surface_overlap_rate": 0.1429,
+      "exact_null_mean": 0.0859,
+      "exact_perm_p_1000x": 0.2058,
+      "five_dial_overlap_rate": 0.25,
+      "five_dial_null_mean": 0.1346,
+      "five_dial_perm_p_1000x": 0.0969,
+      "core_root_overlap_rate": 0.7368,
+      "shared_exact_anchor_words": [
+        {
+          "word": "chor",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 0.889,
+          "five_dial": "P:ch|G:NONE|V:NONE|RF:h|S:or"
+        },
+        {
+          "word": "oldy",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 1.0,
+          "five_dial": "P:o|G:NONE|V:o|RF:f|S:dy"
+        },
+        {
+          "word": "doldam",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 1.0,
+          "five_dial": "P:d|G:NONE|V:o|RF:c|S:am"
+        },
+        {
+          "word": "dar",
+          "prose_count_on_folio": 1,
+          "mean_line_pos": 0.0,
+          "five_dial": "P:d|G:NONE|V:a|RF:a|S:r"
+        }
+      ]
+    }
+  }
+}

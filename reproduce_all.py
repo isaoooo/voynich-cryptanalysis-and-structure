@@ -434,6 +434,9 @@ from exp415_untested_language_families_phonotactic_collision import run_exp415
 from exp416_q20_3zone_idioms_vs_medieval_latin_recipe_phrases import run_exp416
 from exp417_currier_ab_deterministic_5dial_conversion_table import run_exp417
 from exp418_codex_wide_top10_rosetta_candidate_folios_ranking import run_exp418
+from exp419_rosetta_top4_folios_label_to_prose_exact_bridge_anatomy import run_exp419
+from exp420_420exp_milestone_f49v_and_f66r_margin_key_codex_index_audit import run_exp420
+from exp421_pharma_f99v_f99r_jar_and_plant_label_to_q20_recipe_trace import run_exp421
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -443,7 +446,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.5.0 — 418 Experiments, 125 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.6.0 — 421 Experiments, 126 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -879,6 +882,9 @@ def main():
     r416 = run_exp416()
     r417 = run_exp417()
     r418 = run_exp418()
+    r419 = run_exp419()
+    r420 = run_exp420()
+    r421 = run_exp421()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -895,7 +901,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.5.0",
+        "version": "15.6.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1422,6 +1428,10 @@ def main():
             "exp417_ab_conv_top1_pct": r417["blind_even_B_suffix_prediction"]["A_to_B_conv_top1_acc_pct"],
             "exp417_ab_conv_gain_bpt": r417["blind_even_B_suffix_prediction"]["mean_folio_ce_gain_bpt"],
             "exp418_top1_rosetta_folio": r418["top10_rosetta_candidate_folios"][0]["folio"],
+            "exp419_pooled_5dial_overlap": r419["pooled_mean_5dial_overlap"],
+            "exp420_f49v_row_key_p": r420["folios"]["f49v"]["H1_row_by_row_init_match"]["perm_p_5000x"],
+            "exp421_pharma_lf_in_q20_pct": r421["pharma_label_inventory"]["Lf_in_Q20_pct"],
+            "exp421_pharma_lf_q20_pos": r421["q20_paragraph_position_of_traced_labels"]["Lf_only_mean_para_pos"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

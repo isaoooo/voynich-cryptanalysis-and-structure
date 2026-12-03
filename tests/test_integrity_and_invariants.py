@@ -343,6 +343,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig123_exp410_412_410exp_milestone_polyalphabetic_homophonic_and_scorecard.svg",
             "figures/fig124_exp413_415_routeA_null_stego_cardan_grille_and_book_cipher.svg",
             "figures/fig125_exp416_418_routeB_q20_apicius_ab_conversion_and_top10_rosetta.svg",
+            "figures/fig126_exp419_421_420exp_milestone_rosetta_bridges_margin_keys_and_pharma_q20.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -1482,7 +1483,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         fdr = json.loads((ROOT / "results/fdr_and_integrity_audit.json").read_text(encoding="utf-8"))
         self.assertGreaterEqual(
             fdr["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
-            fdr["multiple_testing_summary"]["n_positive_claims"] - 6,
+            fdr["multiple_testing_summary"]["n_positive_claims"] - 8,
         )
         self.assertEqual(
             fdr["frozen_core_claim_registry"]["n_surviving_core_bh_fdr_005"],

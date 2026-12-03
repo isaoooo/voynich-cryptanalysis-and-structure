@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 126 (420-Experiment Milestone): Top-5 Rosetta Folios Label-Prose Bridges (Exp419), f49v/f66r/f76r Margin-Key Audit (Exp420) &amp; Pharma Lf-&gt;Q20 Trace (Exp421)">
+  <title>Figure 126 (420-Experiment Milestone): Top-5 Rosetta Folios Label-Prose Bridges (Exp419), f49v/f66r/f76r Margin-Key Audit (Exp420) &amp; Pharma Lf-&gt;Q20 Trace (Exp421)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 126 (420-Exp Milestone) — Rosetta Bridges (Exp419), Margin Keys (Exp420) &amp; Pharma Lf-&gt;Q20 Trace (Exp421)</text>
+  <text x="28" y="53" class="note">Margin columns (f49v/f66r/f76r) are NOT row-by-row line keys (p=0.45-0.99); Pharma plant labels Lf enter Q20 recipes at 39.3% vs 0.0% jars Lc (p=0.0022, mid-late p=6.1e-6)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Top-5 Rosetta Folios: 5-Dial Label-to-Prose Overlap (Exp419)</text>
+  <text x="158.0" y="120" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">f49v (9L)</text>
+  <rect x="166.0" y="111" width="102.6" height="9.5" rx="2" fill="#94a3b8"/>
+  <text x="273.6" y="120" class="val" style="font-size:7.0px">55.6% vs null 37.5% (p=0.183)</text>
+  <text x="158.0" y="145" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">f75v (32L)</text>
+  <rect x="166.0" y="136" width="89.3" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="260.3" y="145" class="val" style="font-size:7.0px">48.4% vs null 21.4% (p=0.080)</text>
+  <text x="158.0" y="170" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">f67r2 (60L)</text>
+  <rect x="166.0" y="161" width="34.4" height="9.5" rx="2" fill="#94a3b8"/>
+  <text x="205.4" y="170" class="val" style="font-size:7.0px">18.6% vs null 13.4% (p=0.230)</text>
+  <text x="158.0" y="195" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">f66r (33L)</text>
+  <rect x="166.0" y="186" width="65.5" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="236.5" y="195" class="val" style="font-size:7.0px">35.5% vs null 20.4% (p=0.101)</text>
+  <text x="158.0" y="220" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">f99v (28L)</text>
+  <rect x="166.0" y="211" width="46.2" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="217.2" y="220" class="val" style="font-size:7.0px">25.0% vs null 13.5% (p=0.097)</text>
+  <text x="40" y="256" class="axis" style="font-size:7.1px;fill:#1e293b">• Consistently above null yet no single page &lt; 0.05 (shared = func words)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Famous Margin-Key Columns: Row-Key Audit (Exp420)</text>
+  <text x="158.0" y="334" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">f49v (20 keys)</text>
+  <rect x="166.0" y="325" width="10.5" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="181.5" y="334" class="val" style="font-size:7.0px">Row=1/20 (p=0.647) | Uniq=9</text>
+  <text x="158.0" y="368" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">f66r (30 keys)</text>
+  <rect x="166.0" y="359" width="6.6" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="177.6" y="368" class="val" style="font-size:7.0px">Row=1/32 (p=0.985) | Uniq=9</text>
+  <text x="158.0" y="402" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">f76r (9 keys)</text>
+  <rect x="166.0" y="393" width="46.7" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="217.7" y="402" class="val" style="font-size:7.0px">Row=2/9 (p=0.447) | Uniq=7</text>
+  <text x="40" y="454" class="val" style="font-size:7.1px;fill:#dc2626">• All 3 margin-key columns strictly NULL as row-by-row line acrostics!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Pharma Plant (Lf) vs. Jar (Lc) Labels in Q20 (Exp421)</text>
+  <text x="612.0" y="136" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Pharma Lf -&gt; Q20</text>
+  <rect x="620.0" y="127" width="90.5" height="11" rx="2" fill="#059669"/>
+  <text x="715.5" y="136" class="val" style="font-size:7.0px">39.3% (48/122 plant labels!)</text>
+  <text x="612.0" y="178" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Pharma Lc -&gt; Q20</text>
+  <rect x="620.0" y="169" width="5.0" height="11" rx="2" fill="#dc2626"/>
+  <text x="630.0" y="178" class="val" style="font-size:7.0px">0.0% (0/14 jar labels!)</text>
+  <text x="482" y="232" class="val" style="font-size:7.4px;fill:#059669">• Lf vs Lc Q20 Transfer: OR = inf, Fisher p = 2.164e-03!</text>
+  <text x="482" y="258" class="val" style="font-size:7.3px;fill:#2563eb">• Q20 Paragraph Position of Lf Plant Labels (n=703):</text>
+  <text x="482" y="280" class="axis" style="font-size:7.2px;fill:#1e293b">  Lf mean pos = 0.5489 vs Background 0.4966 (MW p = 6.11e-06!)</text>
+  <text x="482" y="314" class="val" style="font-size:7.2px;fill:#1e293b">Top f99r/f99v Pharma Labels Reappearing in Q20 Recipes:</text>
+  <text x="492" y="336" class="axis" style="font-size:7.1px;fill:#334155">• y        (74x in Q20) — 5-dial: P:NONE|G:NONE|V:NONE|RF:y|S:NONE</text>
+  <text x="492" y="355" class="axis" style="font-size:7.1px;fill:#334155">• ain      (56x in Q20) — 5-dial: P:NONE|G:NONE|V:a|RF:i|S:n</text>
+  <text x="492" y="374" class="axis" style="font-size:7.1px;fill:#334155">• otal     (52x in Q20) — 5-dial: P:o|G:t|V:o|RF:t|S:al</text>
+  <text x="492" y="393" class="axis" style="font-size:7.1px;fill:#334155">• dar      (43x in Q20) — 5-dial: P:d|G:NONE|V:a|RF:a|S:r</text>
+  <text x="492" y="412" class="axis" style="font-size:7.1px;fill:#334155">• okar     (41x in Q20) — 5-dial: P:o|G:k|V:o|RF:k|S:ar</text>
+  <text x="492" y="431" class="axis" style="font-size:7.1px;fill:#334155">• r        (40x in Q20) — 5-dial: P:NONE|G:NONE|V:NONE|RF:f|S:NONE</text>
+  <text x="482" y="458" class="axis" style="font-size:7.0px;fill:#475569">• Plant-part labels (Lf) flow into mid-late Q20 recipes; jar labels (Lc) do NOT.</text>
+  <text x="28" y="498" class="note">v15.6.0 (420-Exp Milestone): Margin columns fail row-key test (p&gt;0.44); Pharma Lf plant labels transfer to Q20 at 39.3% vs 0.0% jars Lc (p=0.0022; mid-late p=6.1e-6).</text>
+</svg>

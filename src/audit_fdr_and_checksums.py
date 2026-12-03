@@ -373,6 +373,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r414 = load("exp414_cardan_grille_and_periodic_extraction_stego_test.json")
     r416 = load("exp416_q20_3zone_idioms_vs_medieval_latin_recipe_phrases.json")
     r417 = load("exp417_currier_ab_deterministic_5dial_conversion_table.json")
+    r420 = load("exp420_420exp_milestone_f49v_and_f66r_margin_key_codex_index_audit.json")
+    r421 = load("exp421_pharma_f99v_f99r_jar_and_plant_label_to_q20_recipe_trace.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1033,6 +1035,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp414_telestic_wlast_stego_null_check", "null_result", float(r414["ms408_stego_extraction_channels"]["Telestic_w_last"]["perm_p_100x"])),
         ("exp416_q20_vs_apicius_3x3_spearman", "exploratory", float(r416["alignment_Q20_vs_Apicius_3x3"]["p_value"])),
         ("exp417_currier_ab_conv_table_wilcoxon", "positive_claim", float(r417["blind_even_B_suffix_prediction"]["wilcoxon_p_greater"])),
+        ("exp420_f49v_margin_row_key_null_check", "null_result", float(r420["folios"]["f49v"]["H1_row_by_row_init_match"]["perm_p_5000x"])),
+        ("exp420_f66r_margin_row_key_null_check", "null_result", float(r420["folios"]["f66r"]["H1_row_by_row_init_match"]["perm_p_5000x"])),
+        ("exp421_pharma_lf_vs_lc_q20_transfer_fisher", "positive_claim", float(r421["pharma_label_inventory"]["Lf_vs_Lc_Q20_transfer_fisher_p"])),
+        ("exp421_pharma_lf_q20_para_pos_mw", "positive_claim", float(r421["q20_paragraph_position_of_traced_labels"]["mw_p_Lf_vs_Bg"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
