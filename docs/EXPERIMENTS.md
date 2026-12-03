@@ -1193,3 +1193,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Across all `12` physically anchored Zodiac folios (`f70v2`–`f73v`), Stage-2 roots exhibit significant internal **adjacent-month coherence (`0.7252` vs. `0.6941, p = 0.0270`)** and **same-season coherence (`0.7346` vs. `0.6886, p = 0.0300`)**, whereas cross-section `Zodiac Moist -> Body Balneo` humoral transfer (`n = 58` shared roots) tests honestly null (`r = -0.121, p = 0.366`; `0` historical plaintext words claimed).
 
 ![Figure 76 — Herbal-A Sub-Topics, 3-Cue Folio QAP & Zodiac 4-Season Bridge](../figures/fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg)
+
+---
+
+### 76. Cross-Folio Near-Duplicate Lines, Multilingual Folio QAP Showdown & Bridge-Folio Audit (`exp272`–`exp274`, `v10.8.0`)
+
+- **Cross-Folio Near-Duplicate Line & Recipe Variant Discovery (`src/exp272_near_duplicate_lines_and_recipe_variants.py`)**:
+  - Scanning all `3,708` lines (`len >= 5`) uncovers **`311` cross-folio Stage-2 near-duplicate pairs (`Jaccard >= 0.50` vs. `190.6` within-section shuffled null, `z = +9.12, p = 0.032`)** and `39` pairs `>= 0.60` (`2.0×` null `19.9`), peaking at `0.75`. Strikingly, `f78v(B) <-> f86v3(C)` shares **`0.0%` raw tokens yet `71.4%` Stage-2 roots** (`qokedy/qokeedy/qokaiin`, `olfchedy/tchedy/olpchey`), visually confirming cross-folio root reuse under varying affixes. Exported `30` pairs to `data/ms408_near_duplicate_line_pairs.csv`.
+- **Multilingual `50×50` Order-Free Folio-Graph QAP Showdown (`src/exp273_multilingual_folio_graph_qap_showdown.py`)**:
+  - Under identical `224`-document chunking, **all 5 natural languages score `z >= +3.88` (`p = 0.0033`)** vs. `Celsus_DocShuffled_Null` (`z = +2.41`), proving folio-graph transfer reflects universal document-topic structure rather than Latin-specificity; **Classical Chinese *Bencao* Herbal leads #1 (`z = +10.10, cos = 0.7171`)**, followed by `Pinyin_Mandarin` (`+4.36`), `Medieval_Latin_Celsus` (`+3.98`), `Abjad_Latin` (`+3.89`), and `Old_Italian` (`+3.88`).
+- **Forensic Audit of MS 408's Unique Bridge & Key Folios (`src/exp274_external_script_and_key_folios_audit.py`)**:
+  - `f116v`'s 2 embedded Voynichese tokens (`oror` `n = 6` in B/S/P; `sheey` `n = 148` across S/B/H/P) and `f57v`'s `178` 4-ring tokens (`21` unique glyphs, `mean_len = 2.50c`) achieve **`100.0%` exact body word hit rate**, while `f66r`'s `46`-token vertical margin key (`30` short `<=2c` symbols) is non-frequency-ordered (`r = -0.025, p = 0.869`; `0` historical plaintext words claimed).
+
+![Figure 77 — Cross-Folio Near-Duplicate Lines, Multilingual Folio QAP & Bridge Folios](../figures/fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg)

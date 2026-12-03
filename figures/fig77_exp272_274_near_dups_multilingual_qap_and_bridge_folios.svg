@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 77: Cross-Folio Near-Duplicate Lines (exp272), Multilingual Folio-Graph QAP Showdown (exp273) &amp; f116v/f66r/f57v Audit (exp274)">
+  <title>Figure 77: Cross-Folio Near-Duplicate Lines (exp272), Multilingual Folio-Graph QAP Showdown (exp273) &amp; f116v/f66r/f57v Audit (exp274)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 77 — Cross-Folio Near-Duplicates (exp272), Multilingual Folio QAP (exp273) &amp; Bridge Folios (exp274)</text>
+  <text x="28" y="53" class="note">311 cross-folio Stage-2 near-dup lines (z=+9.12 vs null, 0% raw overlap yet 71.4% root overlap); Bencao Chinese #1 (z=+10.10); f116v/f57v 100% body hits!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp272: Cross-Folio Near-Duplicate Lines (3,708 Lines)</text>
+  <text x="38" y="121" class="label">MS 408 Jacc >= 0.50 (z=+9.12)</text>
+  <rect x="212" y="108" width="131.9" height="16" rx="3" fill="#0f766e"/>
+  <text x="349.9" y="121" class="small">311.0</text>
+  <text x="38" y="155" class="label">Within-Sec Shuffled Null</text>
+  <rect x="212" y="142" width="80.9" height="16" rx="3" fill="#94a3b8"/>
+  <text x="298.9" y="155" class="small">190.6</text>
+  <text x="38" y="189" class="label">MS 408 Jacc >= 0.60 (2.0x)</text>
+  <rect x="212" y="176" width="16.5" height="16" rx="3" fill="#7c3aed"/>
+  <text x="234.5" y="189" class="small">39.0</text>
+  <text x="38" y="223" class="label">Null Jacc >= 0.60</text>
+  <rect x="212" y="210" width="8.4" height="16" rx="3" fill="#cbd5e1"/>
+  <text x="226.4" y="223" class="small">19.9</text>
+  <text x="38" y="256" class="small">f78v&lt;-&gt;f86v3: 0.0% raw overlap yet 71.4% Stage-2 root overlap! (30 pairs CSV)</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp273: Multilingual 50x50 Folio-Graph QAP (Blind Even z)</text>
+  <text x="480" y="114" class="label">Classical Chinese Benc</text>
+  <rect x="650" y="102" width="151.5" height="14" rx="3" fill="#0f766e"/>
+  <text x="807.5" y="114" class="small">z=+10.10</text>
+  <text x="480" y="138" class="label">Pinyin Mandarin</text>
+  <rect x="650" y="126" width="65.4" height="14" rx="3" fill="#2563eb"/>
+  <text x="721.4" y="138" class="small">z=+4.36</text>
+  <text x="480" y="162" class="label">Medieval Latin Celsus</text>
+  <rect x="650" y="150" width="59.7" height="14" rx="3" fill="#0284c7"/>
+  <text x="715.7" y="162" class="small">z=+3.98</text>
+  <text x="480" y="186" class="label">Abjad Consonantal Lati</text>
+  <rect x="650" y="174" width="58.4" height="14" rx="3" fill="#7c3aed"/>
+  <text x="714.4" y="186" class="small">z=+3.89</text>
+  <text x="480" y="210" class="label">Old Italian</text>
+  <rect x="650" y="198" width="58.2" height="14" rx="3" fill="#d97706"/>
+  <text x="714.2" y="210" class="small">z=+3.88</text>
+  <text x="480" y="234" class="label">Celsus DocShuffled Nul</text>
+  <rect x="650" y="222" width="36.2" height="14" rx="3" fill="#94a3b8"/>
+  <text x="692.1" y="234" class="small">z=+2.41</text>
+  <text x="480" y="256" class="small">All 5 languages z&gt;=+3.88 (universal doc structure); Bencao Chinese leads #1 (+10.10)!</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp274: Forensic Audit of MS 408 Bridge &amp; Key Folios (f116v, f66r, f57v)</text>
+  <text x="38" y="336" class="label">1. f116v (German/Latin-Mixed Folio): 2 Voynichese tokens = 100.0% authentic MS 408 body words</text>
+  <text x="52" y="358" class="small">- oror (body n=6: 3 Balneo, 2 Recipes, 1 Pharma) | sheey (body n=148: 53 Recipes, 28 Balneo, 26 Herbal, 18 Pharma)</text>
+  <text x="38" y="388" class="label">2. f66r Vertical Margin Key (46 tokens, 30 short &lt;=2c): order is NOT frequency-sorted</text>
+  <text x="52" y="410" class="small">- Global freq order r = -0.0249 (p = 0.869) | Word-initial order r = -0.0557 (p = 0.713)</text>
+  <text x="38" y="440" class="label">3. f57v 4-Ring Key (178 tokens, 21 glyphs, mean len 2.5c): 100.0% exact body &amp; Stage-2 root hit rate</text>
+  <text x="38" y="486" class="small">406 primary statistical tests audited (258/263 BH-FDR &lt; 0.05; 20/20 Frozen Core); 12 SHA-256 CSV ledgers; 0 unproven plaintext words claimed.</text>
+</svg>

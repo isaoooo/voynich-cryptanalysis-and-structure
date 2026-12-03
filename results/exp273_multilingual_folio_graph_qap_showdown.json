@@ -1,0 +1,58 @@
+{
+  "experiment": "Exp273",
+  "title": "Multilingual 50x50 Order-Free Folio-Graph QAP Showdown (5 Languages vs. Shuffled-Doc Null)",
+  "verdict": "TOP_LANGUAGE_SPECIFIC_LEAD_CLASSICAL_CHINESE_BENCAO",
+  "headline_metrics": {
+    "rank1_corpus": "Classical_Chinese_Bencao",
+    "rank1_blind_even_z": 10.1,
+    "rank2_corpus": "Pinyin_Mandarin",
+    "rank2_blind_even_z": 4.36,
+    "min_natural_lang_z": 3.88,
+    "shuffled_doc_null_z": 2.41,
+    "all_natural_lang_z_spread": 6.22
+  },
+  "ranked_showdown": [
+    {
+      "blind_even_doc_graph_cos": 0.7171,
+      "null_mean": 0.2654,
+      "blind_even_z": 10.1,
+      "blind_even_p": 0.00332,
+      "corpus": "Classical_Chinese_Bencao"
+    },
+    {
+      "blind_even_doc_graph_cos": 0.5504,
+      "null_mean": 0.4435,
+      "blind_even_z": 4.36,
+      "blind_even_p": 0.00332,
+      "corpus": "Pinyin_Mandarin"
+    },
+    {
+      "blind_even_doc_graph_cos": 0.522,
+      "null_mean": 0.4019,
+      "blind_even_z": 3.98,
+      "blind_even_p": 0.00332,
+      "corpus": "Medieval_Latin_Celsus"
+    },
+    {
+      "blind_even_doc_graph_cos": 0.5264,
+      "null_mean": 0.4081,
+      "blind_even_z": 3.89,
+      "blind_even_p": 0.00332,
+      "corpus": "Abjad_Consonantal_Latin"
+    },
+    {
+      "blind_even_doc_graph_cos": 0.525,
+      "null_mean": 0.4301,
+      "blind_even_z": 3.88,
+      "blind_even_p": 0.00332,
+      "corpus": "Old_Italian"
+    },
+    {
+      "blind_even_doc_graph_cos": 0.4927,
+      "null_mean": 0.429,
+      "blind_even_z": 2.41,
+      "blind_even_p": 0.01329,
+      "corpus": "Celsus_DocShuffled_Null"
+    }
+  ]
+}

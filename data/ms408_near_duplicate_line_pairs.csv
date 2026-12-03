@@ -1,0 +1,31 @@
+folio_A,line_A,sec_A,folio_B,line_B,sec_B,stage2_jaccard,raw_token_jaccard,n_shared_roots,text_A,text_B
+f76r,26,T,f79r,15,B,0.75,0.087,9,shedal shey qokey qolchedy qolain ain chey qokaiin okain cheedy lchey l oly dy,qokl shey qokal chedy okol dyty r aiin ol sheol lchey
+f1r,23,T,f8v,4,H,0.75,0.0625,6,ydoin chol dain cthal dar shear kaiin dar shey cthar,dshol shol dol chean cthar shealy daiin chary
+f47r,3,H,f54r,11,H,0.7143,0.0625,5,dor chol chy chaiin ckhey chol dain okaiin,daiin okor or ol ckhol chor dam or sho chol dom
+f78v,1,B,f86v3,1,C,0.7143,0.0,5,olfchedy qokedy spchy chedy rol dor ofchedy qokedy,tchedy qokeedy qoedy qopchy raiin olpchey qokaiin
+f80v,1,B,f82r,11,B,0.7143,0.0,5,pchedy dolfchedy qokeedy qotedy qotolfchedy roly,kolchdy qokedy qopol qotedor chopchedy qotal chedy kam
+f45r,2,H,f51v,2,H,0.6667,0.1333,6,shor cthy qoky qokol qokaiin chol chol ykaiin dar om,dshody ckhody qokol dykaiin chy qokey daiin cthy
+f15r,3,H,f22v,8,H,0.6667,0.375,4,qokaiin qotchy tydy daiin chol cthy,qotchy cthy qokol daiin dam
+f6v,7,H,f32r,3,H,0.6667,0.3333,4,ychos ychol daiin cthol dol,qokchor chor cthol chol dol dcheodain daiin
+f32r,3,H,f37v,2,H,0.6667,0.2,4,qokchor chor cthol chol dol dcheodain daiin,dor chol cthor orchochor daiin
+f6v,7,H,f37v,2,H,0.6667,0.1111,4,ychos ychol daiin cthol dol,dor chol cthor orchochor daiin
+f14r,3,H,f37r,4,H,0.6667,0.1111,4,ydaiin olchy kchor daiin olol,pchotchy daiin cfholdar chol daiin yd
+f46v,12,H,f86v3,6,C,0.6667,0.1111,4,dair aly chdam chcthy chdam,daiinls aiin chcthy ykaiin ykaiin chdar ar aiin
+f55r,6,H,f56r,7,H,0.6667,0.1,4,tcho daiin sho kedy okol chdy,sho kchol otchor choky dal
+f21v,4,H,f56r,7,H,0.6667,0.0909,4,sho chodaiin choty chol daiin daiin chty chtol,sho kchol otchor choky dal
+f18r,7,H,f37v,1,H,0.6667,0.0,4,oshor shaiin cthy sholdy doldy doldaiin,tshody qocthy qotoldy chopdain sol
+f34r,5,H,f81r,3,B,0.6364,0.2857,7,qoteedy shedy shedy ol okes ar ykeed l chedy otey okaiin,qotey l chees olkal ol chedy okar shedy
+f108v,47,S,f111r,49,S,0.6364,0.1765,7,ycheey qokeeey shedain qokeedy qokeey okeedal okeol lkeey lchedy lchedy,dcheey keeey qockhey qokeey lchedy keeor okeey lkeedy lkeey qokaiin ol
+f80v,21,B,f107v,21,S,0.6364,0.0526,7,tar kain okal y rchey qokal olor aiin okal otam,taiin ol kaiin chol kchedy qokol ain air kaiin okal otar otalal
+f103r,5,S,f108v,2,S,0.6364,0.05,7,pocharal okedar shedy oteey qokey lkar sheeky okalor shedy rkar okdy,daiin shal qokedy qoeechy okain oteey checkhy lkeedy qokeedar araiin okam
+f77r,41,B,f78v,29,B,0.6364,0.05,7,daiin sh qolchey qotedy qotal r ain chl s arol,lchedy otchey qol chedy lr al s aiiin ol shedy ary
+f114r,5,S,f114v,16,S,0.6364,0.0476,7,loiin chedy qokaiin chdy daiin eedol chdol kchedy cho kaiin chdy,ytchedy qool chey ol aiin chedar chdaiin chdal qokaiin choky chol dam
+f52v,4,H,f96r,6,H,0.625,0.1667,5,tchor ctheor ctheol cheeor cheol chckheey sody,lor ckheey chol cholody cheol ctheor sor
+f18v,9,H,f19r,9,H,0.625,0.0833,5,okchor qotchy qokchy ytol doky dy,qotchor dy dor y tchy kchy shdaiin
+f16r,11,H,f29r,7,H,0.625,0.0769,5,sokchy qokol choty okchy cthy chy kchy,qokchy chol shokchy qokaiin choety choty kaiin
+f25v,5,H,f35v,7,H,0.625,0.0714,5,dar chokeey dshor dshey qochol dol cho daiin daiin,tcho tchor shol sho co kol daiin
+f42v,2,H,f44r,6,H,0.625,0.0625,5,dshey tchey y kchey chtchy dan dain otol daiin,dshor y tchol shy o qotchy otchy dar
+f27r,11,H,f89v2,18,P,0.625,0.0625,5,chol daiiin chees chos ctey dan,yokor chor cthy daiin chos chey dar aiin choeeer okar chcthy
+f86v6,2,T,f86v3,1,C,0.625,0.0556,5,ochody chol chey qotchdy kchdy qopchd chpchy qopchy qoky chedy qokol lray,tchedy qokeedy qoedy qopchy raiin olpchey qokaiin
+f11r,5,H,f35v,20,H,0.625,0.0,5,tchol shor shor dky daiin cthy d y chodl daiin,sodaiin shy dchy ckhy dan
+f31r,3,H,f41v,3,H,0.6,0.1875,6,qokeey chey daiin qokeey sair chekey s aiin,dshedy tchey s aiin shekey okedy okaly daiin okedy ykeeody choy keoy dam

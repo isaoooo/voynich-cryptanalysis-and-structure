@@ -294,6 +294,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg",
             "figures/fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg",
             "figures/fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg",
+            "figures/fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -376,6 +377,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg",
             "figures/fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg",
             "figures/fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg",
+            "figures/fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1309,6 +1311,14 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r270["headline_metrics"]["ms408_vs_celsus_3cue_doc_z"], 3.0)
         r271 = json.loads((ROOT / "results/exp271_zodiac_4seasons_vs_body_stage2_roots.json").read_text(encoding="utf-8"))
         self.assertLess(r271["headline_metrics"]["same_season_perm_p"], 0.05)
+        r272 = json.loads((ROOT / "results/exp272_near_duplicate_lines_and_recipe_variants.json").read_text(encoding="utf-8"))
+        self.assertGreater(r272["headline_metrics"]["z_pairs_jacc_ge50"], 5.0)
+        self.assertTrue((ROOT / "data/ms408_near_duplicate_line_pairs.csv").exists())
+        r273 = json.loads((ROOT / "results/exp273_multilingual_folio_graph_qap_showdown.json").read_text(encoding="utf-8"))
+        self.assertEqual(r273["headline_metrics"]["rank1_corpus"], "Classical_Chinese_Bencao")
+        r274 = json.loads((ROOT / "results/exp274_external_script_and_key_folios_audit.json").read_text(encoding="utf-8"))
+        self.assertEqual(r274["headline_metrics"]["f116v_exact_body_hit_rate"], 1.0)
+        self.assertGreater(r274["headline_metrics"]["f57v_n_ring_tokens"], 150)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

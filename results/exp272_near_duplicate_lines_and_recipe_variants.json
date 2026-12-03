@@ -1,0 +1,187 @@
+{
+  "experiment": "Exp272",
+  "title": "Exhaustive Cross-Folio Near-Duplicate Line & Recipe Variant Discovery (Internal Rosetta Search)",
+  "verdict": "STATISTICALLY_ELEVATED_CROSS_FOLIO_NEAR_DUPLICATES_FOUND",
+  "headline_metrics": {
+    "n_lines_scanned_ge5": 3708,
+    "n_cross_folio_pairs_jacc_ge50": 311,
+    "null_mean_pairs_jacc_ge50": 190.6,
+    "z_pairs_jacc_ge50": 9.12,
+    "perm_p_ge50": 0.03226,
+    "n_cross_folio_pairs_jacc_ge60": 39,
+    "null_mean_pairs_jacc_ge60": 19.9,
+    "max_cross_folio_line_jaccard": 0.75,
+    "max_q20_cross_folio_recipe_jaccard": 0.4839,
+    "n_q20_recipe_pairs_ge35": 535
+  },
+  "top10_cross_folio_near_duplicate_lines": [
+    {
+      "folio_A": "f76r",
+      "line_A": "26",
+      "sec_A": "T",
+      "folio_B": "f79r",
+      "line_B": "15",
+      "sec_B": "B",
+      "stage2_jaccard": 0.75,
+      "raw_token_jaccard": 0.087,
+      "n_shared_roots": 9,
+      "text_A": "shedal shey qokey qolchedy qolain ain chey qokaiin okain cheedy lchey l oly dy",
+      "text_B": "qokl shey qokal chedy okol dyty r aiin ol sheol lchey"
+    },
+    {
+      "folio_A": "f1r",
+      "line_A": "23",
+      "sec_A": "T",
+      "folio_B": "f8v",
+      "line_B": "4",
+      "sec_B": "H",
+      "stage2_jaccard": 0.75,
+      "raw_token_jaccard": 0.0625,
+      "n_shared_roots": 6,
+      "text_A": "ydoin chol dain cthal dar shear kaiin dar shey cthar",
+      "text_B": "dshol shol dol chean cthar shealy daiin chary"
+    },
+    {
+      "folio_A": "f47r",
+      "line_A": "3",
+      "sec_A": "H",
+      "folio_B": "f54r",
+      "line_B": "11",
+      "sec_B": "H",
+      "stage2_jaccard": 0.7143,
+      "raw_token_jaccard": 0.0625,
+      "n_shared_roots": 5,
+      "text_A": "dor chol chy chaiin ckhey chol dain okaiin",
+      "text_B": "daiin okor or ol ckhol chor dam or sho chol dom"
+    },
+    {
+      "folio_A": "f78v",
+      "line_A": "1",
+      "sec_A": "B",
+      "folio_B": "f86v3",
+      "line_B": "1",
+      "sec_B": "C",
+      "stage2_jaccard": 0.7143,
+      "raw_token_jaccard": 0.0,
+      "n_shared_roots": 5,
+      "text_A": "olfchedy qokedy spchy chedy rol dor ofchedy qokedy",
+      "text_B": "tchedy qokeedy qoedy qopchy raiin olpchey qokaiin"
+    },
+    {
+      "folio_A": "f80v",
+      "line_A": "1",
+      "sec_A": "B",
+      "folio_B": "f82r",
+      "line_B": "11",
+      "sec_B": "B",
+      "stage2_jaccard": 0.7143,
+      "raw_token_jaccard": 0.0,
+      "n_shared_roots": 5,
+      "text_A": "pchedy dolfchedy qokeedy qotedy qotolfchedy roly",
+      "text_B": "kolchdy qokedy qopol qotedor chopchedy qotal chedy kam"
+    },
+    {
+      "folio_A": "f45r",
+      "line_A": "2",
+      "sec_A": "H",
+      "folio_B": "f51v",
+      "line_B": "2",
+      "sec_B": "H",
+      "stage2_jaccard": 0.6667,
+      "raw_token_jaccard": 0.1333,
+      "n_shared_roots": 6,
+      "text_A": "shor cthy qoky qokol qokaiin chol chol ykaiin dar om",
+      "text_B": "dshody ckhody qokol dykaiin chy qokey daiin cthy"
+    },
+    {
+      "folio_A": "f15r",
+      "line_A": "3",
+      "sec_A": "H",
+      "folio_B": "f22v",
+      "line_B": "8",
+      "sec_B": "H",
+      "stage2_jaccard": 0.6667,
+      "raw_token_jaccard": 0.375,
+      "n_shared_roots": 4,
+      "text_A": "qokaiin qotchy tydy daiin chol cthy",
+      "text_B": "qotchy cthy qokol daiin dam"
+    },
+    {
+      "folio_A": "f6v",
+      "line_A": "7",
+      "sec_A": "H",
+      "folio_B": "f32r",
+      "line_B": "3",
+      "sec_B": "H",
+      "stage2_jaccard": 0.6667,
+      "raw_token_jaccard": 0.3333,
+      "n_shared_roots": 4,
+      "text_A": "ychos ychol daiin cthol dol",
+      "text_B": "qokchor chor cthol chol dol dcheodain daiin"
+    },
+    {
+      "folio_A": "f32r",
+      "line_A": "3",
+      "sec_A": "H",
+      "folio_B": "f37v",
+      "line_B": "2",
+      "sec_B": "H",
+      "stage2_jaccard": 0.6667,
+      "raw_token_jaccard": 0.2,
+      "n_shared_roots": 4,
+      "text_A": "qokchor chor cthol chol dol dcheodain daiin",
+      "text_B": "dor chol cthor orchochor daiin"
+    },
+    {
+      "folio_A": "f6v",
+      "line_A": "7",
+      "sec_A": "H",
+      "folio_B": "f37v",
+      "line_B": "2",
+      "sec_B": "H",
+      "stage2_jaccard": 0.6667,
+      "raw_token_jaccard": 0.1111,
+      "n_shared_roots": 4,
+      "text_A": "ychos ychol daiin cthol dol",
+      "text_B": "dor chol cthor orchochor daiin"
+    }
+  ],
+  "top5_q20_cross_folio_recipe_pairs": [
+    {
+      "folio_A": "f111v",
+      "folio_B": "f113v",
+      "len_A": 28,
+      "len_B": 33,
+      "stage2_jaccard": 0.4839
+    },
+    {
+      "folio_A": "f104v",
+      "folio_B": "f108r",
+      "len_A": 44,
+      "len_B": 25,
+      "stage2_jaccard": 0.4828
+    },
+    {
+      "folio_A": "f103r",
+      "folio_B": "f103v",
+      "len_A": 28,
+      "len_B": 28,
+      "stage2_jaccard": 0.4783
+    },
+    {
+      "folio_A": "f108r",
+      "folio_B": "f116r",
+      "len_A": 25,
+      "len_B": 32,
+      "stage2_jaccard": 0.4783
+    },
+    {
+      "folio_A": "f103r",
+      "folio_B": "f113v",
+      "len_A": 28,
+      "len_B": 33,
+      "stage2_jaccard": 0.4667
+    }
+  ],
+  "exported_csv": "data/ms408_near_duplicate_line_pairs.csv"
+}

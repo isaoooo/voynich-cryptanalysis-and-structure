@@ -245,6 +245,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r269 = load("exp269_herbalA_3subtopics_vs_visual_and_quire_features.json")
     r270 = load("exp270_3cue_anchored_folio_graph_qap.json")
     r271 = load("exp271_zodiac_4seasons_vs_body_stage2_roots.json")
+    r272 = load("exp272_near_duplicate_lines_and_recipe_variants.json")
+    r273 = load("exp273_multilingual_folio_graph_qap_showdown.json")
+    r274 = load("exp274_external_script_and_key_folios_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -650,6 +653,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp271_zodiac_adjacent_month_stage2_perm", "positive_claim", float(r271["headline_metrics"]["adjacent_month_perm_p"])),
         ("exp271_zodiac_same_season_stage2_perm", "positive_claim", float(r271["headline_metrics"]["same_season_perm_p"])),
         ("exp271_zodiac_moist_vs_balneo_null_check", "null_result", float(r271["headline_metrics"]["zodiac_moist_vs_balneo_body_p"])),
+        ("exp272_cross_folio_near_dup_lines_ge50_perm", "positive_claim", float(r272["headline_metrics"]["perm_p_ge50"])),
+        ("exp273_multilingual_bencao_folio_qap_perm", "positive_claim", float(r273["ranked_showdown"][0]["blind_even_p"])),
+        ("exp274_f66r_margin_key_freq_order_null_check", "null_result", float(r274["headline_metrics"]["f66r_order_vs_global_freq_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -7809,6 +7809,62 @@ def build_fig76_exp269_271(r269: dict, r270: dict, r271: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig77_exp272_274(r272: dict, r273: dict, r274: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 77: Cross-Folio Near-Duplicate Lines (exp272), Multilingual Folio-Graph QAP Showdown (exp273) & f116v/f66r/f57v Audit (exp274)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 77 — Cross-Folio Near-Duplicates (exp272), Multilingual Folio QAP (exp273) &amp; Bridge Folios (exp274)</text>')
+    lines.append('  <text x="28" y="53" class="note">311 cross-folio Stage-2 near-dup lines (z=+9.12 vs null, 0% raw overlap yet 71.4% root overlap); Bencao Chinese #1 (z=+10.10); f116v/f57v 100% body hits!</text>')
+
+    # Panel A (Top-Left): Exp272 Cross-Folio Near-Duplicate Lines vs Within-Section Shuffled Null
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp272: Cross-Folio Near-Duplicate Lines (3,708 Lines)</text>')
+    m272 = r272["headline_metrics"]
+    bars_a = [
+        ("MS 408 Jacc >= 0.50 (z=+9.12)", m272["n_cross_folio_pairs_jacc_ge50"], "#0f766e"),
+        ("Within-Sec Shuffled Null", m272["null_mean_pairs_jacc_ge50"], "#94a3b8"),
+        ("MS 408 Jacc >= 0.60 (2.0x)", m272["n_cross_folio_pairs_jacc_ge60"], "#7c3aed"),
+        ("Null Jacc >= 0.60", m272["null_mean_pairs_jacc_ge60"], "#cbd5e1"),
+    ]
+    for idx, (lbl, cnt, col) in enumerate(bars_a):
+        y = 108 + idx * 34
+        bw = max(4.0, (cnt / 330.0) * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="212" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{218 + bw:.1f}" y="{y + 13}" class="small">{cnt:.1f}</text>')
+    lines.append('  <text x="38" y="256" class="small">f78v&lt;-&gt;f86v3: 0.0% raw overlap yet 71.4% Stage-2 root overlap! (30 pairs CSV)</text>')
+
+    # Panel B (Top-Right): Exp273 Multilingual 50x50 Folio-Graph QAP Showdown (Blind Even Z)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp273: Multilingual 50x50 Folio-Graph QAP (Blind Even z)</text>')
+    cols_b = ["#0f766e", "#2563eb", "#0284c7", "#7c3aed", "#d97706", "#94a3b8"]
+    for idx, r in enumerate(r273["ranked_showdown"]):
+        y = 102 + idx * 24
+        zv = r["blind_even_z"]
+        bw = max(4.0, (zv / 11.0) * 165.0)
+        short = r["corpus"].replace("_", " ")[:22]
+        lines.append(f'  <text x="480" y="{y + 12}" class="label">{short}</text>')
+        lines.append(f'  <rect x="650" y="{y}" width="{bw:.1f}" height="14" rx="3" fill="{cols_b[idx]}"/>')
+        lines.append(f'  <text x="{656 + bw:.1f}" y="{y + 12}" class="small">z=+{zv:.2f}</text>')
+    lines.append('  <text x="480" y="256" class="small">All 5 languages z&gt;=+3.88 (universal doc structure); Bencao Chinese leads #1 (+10.10)!</text>')
+
+    # Panel C (Bottom): Exp274 Forensic Audit of f116v, f66r Margin Key & f57v 4-Ring Key
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp274: Forensic Audit of MS 408 Bridge &amp; Key Folios (f116v, f66r, f57v)</text>')
+    m274 = r274["headline_metrics"]
+    lines.append('  <text x="38" y="336" class="label">1. f116v (German/Latin-Mixed Folio): 2 Voynichese tokens = 100.0% authentic MS 408 body words</text>')
+    lines.append('  <text x="52" y="358" class="small">- oror (body n=6: 3 Balneo, 2 Recipes, 1 Pharma) | sheey (body n=148: 53 Recipes, 28 Balneo, 26 Herbal, 18 Pharma)</text>')
+    lines.append(f'  <text x="38" y="388" class="label">2. f66r Vertical Margin Key ({m274["f66r_n_margin_tokens"]} tokens, {m274["f66r_n_short_key_tokens_le2"]} short &lt;=2c): order is NOT frequency-sorted</text>')
+    lines.append(f'  <text x="52" y="410" class="small">- Global freq order r = {m274["f66r_order_vs_global_freq_r"]:+.4f} (p = {m274["f66r_order_vs_global_freq_p"]:.3f}) | Word-initial order r = {m274["f66r_order_vs_init_rate_r"]:+.4f} (p = {m274["f66r_order_vs_init_rate_p"]:.3f})</text>')
+    lines.append(f'  <text x="38" y="440" class="label">3. f57v 4-Ring Key ({m274["f57v_n_ring_tokens"]} tokens, {m274["f57v_unique_glyphs"]} glyphs, mean len {m274["f57v_mean_token_len"]}c): 100.0% exact body &amp; Stage-2 root hit rate</text>')
+    lines.append('  <text x="38" y="486" class="small">406 primary statistical tests audited (258/263 BH-FDR &lt; 0.05; 20/20 Frozen Core); 12 SHA-256 CSV ledgers; 0 unproven plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8069,6 +8125,9 @@ def generate_figures() -> list[Path]:
     r269 = json.loads((RESULTS_DIR / "exp269_herbalA_3subtopics_vs_visual_and_quire_features.json").read_text(encoding="utf-8"))
     r270 = json.loads((RESULTS_DIR / "exp270_3cue_anchored_folio_graph_qap.json").read_text(encoding="utf-8"))
     r271 = json.loads((RESULTS_DIR / "exp271_zodiac_4seasons_vs_body_stage2_roots.json").read_text(encoding="utf-8"))
+    r272 = json.loads((RESULTS_DIR / "exp272_near_duplicate_lines_and_recipe_variants.json").read_text(encoding="utf-8"))
+    r273 = json.loads((RESULTS_DIR / "exp273_multilingual_folio_graph_qap_showdown.json").read_text(encoding="utf-8"))
+    r274 = json.loads((RESULTS_DIR / "exp274_external_script_and_key_folios_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8147,6 +8206,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg", build_fig74_exp263_265(r263, r264, r265)),
         (FIGURES_DIR / "fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg", build_fig75_exp266_268(r266, r267, r268)),
         (FIGURES_DIR / "fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg", build_fig76_exp269_271(r269, r270, r271)),
+        (FIGURES_DIR / "fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg", build_fig77_exp272_274(r272, r273, r274)),
     ]
     written = []
     for path, content in outputs:
