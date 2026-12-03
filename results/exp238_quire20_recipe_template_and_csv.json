@@ -1,0 +1,163 @@
+{
+  "experiment": "Exp238_Quire20_Recipe_Template_Atlas_and_CSV",
+  "quire20_corpus_stats": {
+    "n_lines": 1164,
+    "n_para_starts": 292,
+    "n_tokens_len_ge3": 10599,
+    "top30_frame_coverage_pct": 57.85
+  },
+  "zone_x_frame_contingency": {
+    "chi2": 1082.29,
+    "dof": 116,
+    "p_value": 1.67e-156,
+    "odd_even_zone_profile_spearman_r": 0.9456,
+    "odd_even_zone_profile_p": 4.912e-74
+  },
+  "recipe_zone_summary": {
+    "Z0_ParaStart_W0": {
+      "zone_tokens": 292,
+      "zone_share_pct": 2.75,
+      "top_enriched_frames": [
+        {
+          "frame": "qo-...-y",
+          "lift": 0.59,
+          "count": 2
+        },
+        {
+          "frame": "d-...-in",
+          "lift": 0.39,
+          "count": 2
+        },
+        {
+          "frame": "NONE-...-l",
+          "lift": 0.33,
+          "count": 1
+        },
+        {
+          "frame": "qo-...-ar",
+          "lift": 0.31,
+          "count": 1
+        }
+      ]
+    },
+    "Z1_Line1_Body": {
+      "zone_tokens": 2330,
+      "zone_share_pct": 21.98,
+      "top_enriched_frames": [
+        {
+          "frame": "sh-...-edy",
+          "lift": 1.87,
+          "count": 65
+        },
+        {
+          "frame": "qo-...-edy",
+          "lift": 1.64,
+          "count": 135
+        },
+        {
+          "frame": "qo-...-ar",
+          "lift": 1.64,
+          "count": 43
+        },
+        {
+          "frame": "o-...-edy",
+          "lift": 1.49,
+          "count": 118
+        }
+      ]
+    },
+    "Z2_ContLine_Start": {
+      "zone_tokens": 871,
+      "zone_share_pct": 8.22,
+      "top_enriched_frames": [
+        {
+          "frame": "d-...-in",
+          "lift": 4.7,
+          "count": 71
+        },
+        {
+          "frame": "NONE-...-in",
+          "lift": 1.84,
+          "count": 58
+        },
+        {
+          "frame": "NONE-...-r",
+          "lift": 1.84,
+          "count": 26
+        },
+        {
+          "frame": "ch-...-ol",
+          "lift": 1.16,
+          "count": 15
+        }
+      ]
+    },
+    "Z3_Body_Interior": {
+      "zone_tokens": 5943,
+      "zone_share_pct": 56.07,
+      "top_enriched_frames": [
+        {
+          "frame": "ch-...-ey",
+          "lift": 1.49,
+          "count": 246
+        },
+        {
+          "frame": "ch-...-al",
+          "lift": 1.41,
+          "count": 94
+        },
+        {
+          "frame": "ch-...-ar",
+          "lift": 1.36,
+          "count": 113
+        },
+        {
+          "frame": "ch-...-ol",
+          "lift": 1.34,
+          "count": 118
+        }
+      ]
+    },
+    "Z4_LineEnd": {
+      "zone_tokens": 1163,
+      "zone_share_pct": 10.97,
+      "top_enriched_frames": [
+        {
+          "frame": "o-...-y",
+          "lift": 2.93,
+          "count": 44
+        },
+        {
+          "frame": "NONE-...-y",
+          "lift": 2.86,
+          "count": 44
+        },
+        {
+          "frame": "qo-...-y",
+          "lift": 1.56,
+          "count": 21
+        },
+        {
+          "frame": "NONE-...-l",
+          "lift": 1.08,
+          "count": 13
+        }
+      ]
+    }
+  },
+  "csv_export": {
+    "path": "data/ms408_quire20_recipe_templates.csv",
+    "n_rows": 30,
+    "n_cols": 12,
+    "claimed_plaintext_words": 0
+  },
+  "headline_metrics": {
+    "q20_zone_chi2": 1082.29,
+    "q20_zone_p": 1.67e-156,
+    "q20_odd_even_zone_r": 0.9456,
+    "q20_odd_even_zone_p": 4.912e-74,
+    "q20_top30_cov_pct": 57.85,
+    "csv_rows_exported": 30,
+    "claimed_plaintext_words": 0
+  }
+}

@@ -282,6 +282,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig62_exp227_229_circumfix_inventory_nomenclator_v2_and_dissection.svg",
             "figures/fig63_exp230_232_edy_replacement_nomenclator_v3_and_paradigm_export.svg",
             "figures/fig64_exp233_235_ab_norm_nomenclator_v4_and_235exp_synthesis.svg",
+            "figures/fig65_exp236_238_nomenclator_v5_cross_dialect_and_q20_templates.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -352,6 +353,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig62_exp227_229_circumfix_inventory_nomenclator_v2_and_dissection.svg",
             "figures/fig63_exp230_232_edy_replacement_nomenclator_v3_and_paradigm_export.svg",
             "figures/fig64_exp233_235_ab_norm_nomenclator_v4_and_235exp_synthesis.svg",
+            "figures/fig65_exp236_238_nomenclator_v5_cross_dialect_and_q20_templates.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1198,6 +1200,16 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r235 = json.loads((ROOT / "results/exp235_unified_235exp_preprint_audit.json").read_text(encoding="utf-8"))
         self.assertEqual(r235["headline_metrics"]["n_open_csv_ledgers_verified"], 4)
         self.assertEqual(r235["headline_metrics"]["plaintext_words_claimed"], 0)
+        r236 = json.loads((ROOT / "results/exp236_pareto_breakthrough_nomenclator_v5.json").read_text(encoding="utf-8"))
+        self.assertEqual(r236["headline_metrics"]["v5_paradox_of_3"], 3)
+        self.assertLess(r236["headline_metrics"]["v5_max_abs_cohens_d"], 2.5)
+        r237 = json.loads((ROOT / "results/exp237_normalized_ab_cross_dialect_crib_attack.json").read_text(encoding="utf-8"))
+        self.assertGreater(r237["headline_metrics"]["ed_bridge_slot_r"], 0.40)
+        self.assertLess(r237["headline_metrics"]["all_bridge_slot_p"], 1e-5)
+        r238 = json.loads((ROOT / "results/exp238_quire20_recipe_template_and_csv.json").read_text(encoding="utf-8"))
+        self.assertGreater(r238["headline_metrics"]["q20_odd_even_zone_r"], 0.90)
+        self.assertTrue((ROOT / "data/ms408_quire20_recipe_templates.csv").is_file())
+        self.assertEqual(r238["headline_metrics"]["claimed_plaintext_words"], 0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

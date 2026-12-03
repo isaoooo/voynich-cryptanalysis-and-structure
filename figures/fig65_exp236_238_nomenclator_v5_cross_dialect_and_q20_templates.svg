@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 65: Pareto-Breakthrough Nomenclator v5 (exp236), Normalized A&lt;-&gt;B Cross-Dialect Bridge Transfer (exp237) &amp; Quire 20 Recipe Zone Atlas (exp238)">
+  <title>Figure 65: Pareto-Breakthrough Nomenclator v5 (exp236), Normalized A&lt;-&gt;B Cross-Dialect Bridge Transfer (exp237) &amp; Quire 20 Recipe Zone Atlas (exp238)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 65 — Nomenclator v5 Pareto Breakthrough (exp236), Normalized A&lt;-&gt;B Slot Transfer (exp237) &amp; Quire 20 Templates (exp238)</text>
+  <text x="28" y="53" class="note">First real-Latin Nomenclator passing 3/3 Paradox + H2=1.915b + Max|d|=2.37; unified ED stems transfer slots A-&gt;B (r=+0.487); Q20 templates r=+0.946.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Real-Latin Nomenclator v1 -&gt; v5 Breakthrough (exp236)</text>
+  <text x="146.0" y="120" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">v1 Fused (3/3)</text>
+  <rect x="154.0" y="111" width="156.5" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="315.5" y="120" class="val" style="font-size:7.3px">max|d|=12.52 | H2=2.87b | ECC=20.0%</text>
+  <text x="146.0" y="144" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">v2 Circumfix (3/3)</text>
+  <rect x="154.0" y="135" width="69.8" height="9.5" rx="2" fill="#f59e0b"/>
+  <text x="228.8" y="144" class="val" style="font-size:7.3px">max|d|=5.58 | H2=2.35b | ECC=16.7%</text>
+  <text x="146.0" y="168" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">v3 Phonotactic (2/3)</text>
+  <rect x="154.0" y="159" width="34.9" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="193.9" y="168" class="val" style="font-size:7.3px">max|d|=2.79 | H2=1.95b | ECC=48.8%</text>
+  <text x="146.0" y="192" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">v5 Domino+d1 (3/3!)</text>
+  <rect x="154.0" y="183" width="29.6" height="9.5" rx="2" fill="#059669"/>
+  <text x="188.6" y="192" class="val" style="font-size:7.3px">max|d|=2.37 | H2=1.915b | AUROC=0.988</text>
+  <line x1="38" y1="214" x2="440" y2="214" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="233" class="val" style="font-size:7.8px;fill:#059669">v5 clears 3/3 Paradox (Wrap 14.6%, d=1 1.34x, OOV +0.92) + H2=1.915b!</text>
+  <text x="40" y="250" class="axis" style="font-size:7.5px;fill:#334155">7/8 critic features within |d|&lt;1.0 (honest residual: ECC 37.5% vs 52.6%).</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Normalized A&lt;-&gt;B Slot Transfer &amp; Latin QAP (exp237)</text>
+  <text x="146.0" y="330" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">All Bridges (n=116)</text>
+  <rect x="154.0" y="321" width="117.5" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="276.5" y="330" class="val" style="font-size:7.4px">A-&gt;B Slot r=+0.452 (p=3.5e-7)</text>
+  <text x="146.0" y="354" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Strict ED (n=28)</text>
+  <rect x="154.0" y="345" width="126.5" height="9.5" rx="2" fill="#059669"/>
+  <text x="285.5" y="354" class="val" style="font-size:7.4px">A-&gt;B Slot r=+0.487 (p=0.0086)</text>
+  <text x="146.0" y="378" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">QAP vs Celsus</text>
+  <rect x="154.0" y="369" width="143.7" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="302.7" y="378" class="val" style="font-size:7.4px">Bridge-40 QAP z=+11.05 (p=0.0033)</text>
+  <text x="146.0" y="402" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">QAP vs Apicius</text>
+  <rect x="154.0" y="393" width="92.7" height="9.5" rx="2" fill="#0891b2"/>
+  <text x="251.7" y="402" class="val" style="font-size:7.4px">Bridge-40 QAP z=+7.13 (Macer +5.98)</text>
+  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="446" class="val" style="font-size:7.8px;fill:#059669">Newly unified A(-ol/-or/-ody) &lt;-&gt; B(-edy) roots preserve exact line slots!</text>
+  <text x="40" y="463" class="axis" style="font-size:7.5px;fill:#334155">Confirms dialectal inflection on identical lexical stems across Currier A &amp; B.</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Quire 20 Starred-Recipe 5-Zone Template Atlas (exp238)</text>
+  <text x="482" y="108" class="axis" style="font-size:7.8px;fill:#334155">292 starred paras (10,599 toks): chi2=1082.3 | Blind Odd-&gt;Even r=+0.9456</text>
+  <text x="484" y="136" class="val" style="font-size:7.6px;fill:#475569">Recipe Structural Zone       Top Enriched Frames (Lift)          Share</text>
+  <line x1="480" y1="142" x2="884" y2="142" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="480" y="156" width="404" height="30" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="174" class="val" style="font-size:7.5px;fill:#7c3aed">Z0 ParaStart W0 (Gallows)</text>
+  <text x="646" y="174" class="axis" style="font-size:7.4px;fill:#0f172a">p-/f-/t-/k- gallows (non-g &lt;=0.59x)</text>
+  <text x="844" y="174" class="val" style="font-size:7.5px;fill:#475569"> 2.8%</text>
+  <rect x="480" y="196" width="404" height="30" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="214" class="val" style="font-size:7.5px;fill:#2563eb">Z1 Line-1 Opening Clause</text>
+  <text x="646" y="214" class="axis" style="font-size:7.4px;fill:#0f172a">sh-...-edy (1.87x), qo-...-edy (1.64x)</text>
+  <text x="844" y="214" class="val" style="font-size:7.5px;fill:#475569">22.0%</text>
+  <rect x="480" y="236" width="404" height="30" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="254" class="val" style="font-size:7.5px;fill:#059669">Z2 Continuation Line Start</text>
+  <text x="646" y="254" class="axis" style="font-size:7.4px;fill:#0f172a">d-...-in (4.70x), NONE-...-in (1.84x)</text>
+  <text x="844" y="254" class="val" style="font-size:7.5px;fill:#475569"> 8.2%</text>
+  <rect x="480" y="276" width="404" height="30" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="294" class="val" style="font-size:7.5px;fill:#0891b2">Z3 Procedure Body Interior</text>
+  <text x="646" y="294" class="axis" style="font-size:7.4px;fill:#0f172a">ch-...-ey (1.49x), ch-...-al (1.41x)</text>
+  <text x="844" y="294" class="val" style="font-size:7.5px;fill:#475569">56.1%</text>
+  <rect x="480" y="316" width="404" height="30" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="334" class="val" style="font-size:7.5px;fill:#d97706">Z4 Line/Clause Terminator</text>
+  <text x="646" y="334" class="axis" style="font-size:7.4px;fill:#0f172a">o-...-y (2.93x), NONE-...-y (2.86x)</text>
+  <text x="844" y="334" class="val" style="font-size:7.5px;fill:#475569">11.0%</text>
+  <line x1="480" y1="368" x2="884" y2="368" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="484" y="392" class="val" style="font-size:8.0px;fill:#059669">Exported Open Crib Atlas: data/ms408_quire20_recipe_templates.csv</text>
+  <text x="484" y="414" class="axis" style="font-size:7.7px;fill:#0f172a">• Z1 Opening: sh-...-edy (1.87x) &amp; qo-...-edy (1.64x) predicate frames.</text>
+  <text x="484" y="433" class="axis" style="font-size:7.7px;fill:#0f172a">• Z2 Continuation: d-...-in (4.70x!) acts as line-continuation anchor.</text>
+  <text x="484" y="452" class="axis" style="font-size:7.7px;fill:#0f172a">• Z4 Closer: o-...-y (2.93x) &amp; -m closers | 30 rows, 0 words claimed.</text>
+  <text x="28" y="505" class="note">Fig. 65 (v9.6.0 — 238-Exp Suite): Nomenclator v5 breaks the 3/3 Paradox + H2=1.915b wall; ED roots transfer A-&gt;B; Q20 recipe zones replicate at r=+0.946.</text>
+</svg>

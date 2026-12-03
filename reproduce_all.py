@@ -251,6 +251,9 @@ from exp232_circumfix_paradigm_export import run_exp232
 from exp233_currier_ab_unified_normalization_test import run_exp233
 from exp234_calibrated_nomenclator_v4_showdown import run_exp234
 from exp235_unified_235exp_preprint_audit import run_exp235
+from exp236_pareto_breakthrough_nomenclator_v5 import run_exp236
+from exp237_normalized_ab_cross_dialect_crib_attack import run_exp237
+from exp238_quire20_recipe_template_and_csv import run_exp238
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -260,7 +263,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v9.5.0 — 235 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v9.6.0 — 238 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -269,7 +272,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp235 + FDR audit + 64 figures + viewer/paper sync from scratch.",
+        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp238 + FDR audit + 65 figures + viewer/paper sync from scratch.",
     )
     args = parser.parse_args()
 
@@ -278,7 +281,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 235-EXPERIMENT REPRODUCIBILITY SUITE (v9.5.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 238-EXPERIMENT REPRODUCIBILITY SUITE (v9.6.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -513,6 +516,9 @@ def main():
     r233 = run_exp233()
     r234 = run_exp234()
     r235 = run_exp235()
+    r236 = run_exp236()
+    r237 = run_exp237()
+    r238 = run_exp238()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -529,7 +535,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "9.5.0",
+        "version": "9.6.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -843,6 +849,9 @@ def main():
             "exp233_norm_ab_top80_jaccard": r233["headline_metrics"]["norm_ab_top80_jaccard"],
             "exp234_v4_max_abs_cohens_d": r234["headline_metrics"]["v4_max_abs_cohens_d"],
             "exp235_total_csv_rows_exported": r235["headline_metrics"]["total_csv_rows_exported"],
+            "exp236_v5_max_abs_cohens_d": r236["headline_metrics"]["v5_max_abs_cohens_d"],
+            "exp237_ed_bridge_slot_r": r237["headline_metrics"]["ed_bridge_slot_r"],
+            "exp238_q20_odd_even_zone_r": r238["headline_metrics"]["q20_odd_even_zone_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

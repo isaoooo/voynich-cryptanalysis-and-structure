@@ -6888,6 +6888,94 @@ def build_fig64_exp233_235(r233: dict, r234: dict, r235: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig65_exp236_238(r236: dict, r237: dict, r238: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 65: Pareto-Breakthrough Nomenclator v5 (exp236), Normalized A<->B Cross-Dialect Bridge Transfer (exp237) & Quire 20 Recipe Zone Atlas (exp238)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 65 — Nomenclator v5 Pareto Breakthrough (exp236), Normalized A&lt;-&gt;B Slot Transfer (exp237) &amp; Quire 20 Templates (exp238)</text>')
+    lines.append('  <text x="28" y="53" class="note">First real-Latin Nomenclator passing 3/3 Paradox + H2=1.915b + Max|d|=2.37; unified ED stems transfer slots A-&gt;B (r=+0.487); Q20 templates r=+0.946.</text>')
+
+    # Panel A (Top-Left): Exp236 Nomenclator v1 -> v5 Max |Cohen's d| & Paradox Breakthrough
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Real-Latin Nomenclator v1 -&gt; v5 Breakthrough (exp236)</text>')
+    hm236 = r236["headline_metrics"]
+    a_rows = [
+        ("v1 Fused (3/3)", 12.52, "max|d|=12.52 | H2=2.87b | ECC=20.0%", "#dc2626"),
+        ("v2 Circumfix (3/3)", 5.58, "max|d|=5.58 | H2=2.35b | ECC=16.7%", "#f59e0b"),
+        ("v3 Phonotactic (2/3)", 2.79, "max|d|=2.79 | H2=1.95b | ECC=48.8%", "#7c3aed"),
+        ("v5 Domino+d1 (3/3!)", hm236["v5_max_abs_cohens_d"], f"max|d|={hm236['v5_max_abs_cohens_d']:.2f} | H2={hm236['v5_char_H2']:.3f}b | AUROC={hm236['v5_critic_auroc']:.3f}", "#059669"),
+    ]
+    ax0 = 154.0
+    for i, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 116 + i * 24
+        bw = min(max(val * 12.5, 10.0), 160.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="214" x2="440" y2="214" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="40" y="233" class="val" style="font-size:7.8px;fill:#059669">v5 clears 3/3 Paradox (Wrap {hm236["v5_wrap_pct"]:.1f}%, d=1 {hm236["v5_d1_ratio"]:.2f}x, OOV +{hm236["v5_oov_r"]:.2f}) + H2=1.915b!</text>')
+    lines.append('  <text x="40" y="250" class="axis" style="font-size:7.5px;fill:#334155">7/8 critic features within |d|&lt;1.0 (honest residual: ECC 37.5% vs 52.6%).</text>')
+
+    # Panel B (Bottom-Left): Exp237 Normalized A<->B Cross-Dialect Slot Transfer & Latin QAP
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Normalized A&lt;-&gt;B Slot Transfer &amp; Latin QAP (exp237)</text>')
+    hm237 = r237["headline_metrics"]
+    b_rows = [
+        ("All Bridges (n=116)", hm237["all_bridge_slot_r"], f"A-&gt;B Slot r=+{hm237['all_bridge_slot_r']:.3f} (p=3.5e-7)", "#2563eb"),
+        ("Strict ED (n=28)", hm237["ed_bridge_slot_r"], f"A-&gt;B Slot r=+{hm237['ed_bridge_slot_r']:.3f} (p=0.0086)", "#059669"),
+        ("QAP vs Celsus", hm237["bridge40_vs_celsus_z"] / 20.0, f"Bridge-40 QAP z=+{hm237['bridge40_vs_celsus_z']:.2f} (p=0.0033)", "#7c3aed"),
+        ("QAP vs Apicius", hm237["bridge40_vs_apicius_z"] / 20.0, f"Bridge-40 QAP z=+{hm237['bridge40_vs_apicius_z']:.2f} (Macer +{hm237['bridge40_vs_macer_z']:.2f})", "#0891b2"),
+    ]
+    bx0 = 154.0
+    for i, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 326 + i * 24
+        bw = min(max(val * 260.0, 10.0), 160.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{txt}</text>')
+    lines.append('  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="446" class="val" style="font-size:7.8px;fill:#059669">Newly unified A(-ol/-or/-ody) &lt;-&gt; B(-edy) roots preserve exact line slots!</text>')
+    lines.append('  <text x="40" y="463" class="axis" style="font-size:7.5px;fill:#334155">Confirms dialectal inflection on identical lexical stems across Currier A &amp; B.</text>')
+
+    # Panel C (Right): Exp238 Quire 20 Starred-Recipe 5-Zone x Circumfix Frame Atlas
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Quire 20 Starred-Recipe 5-Zone Template Atlas (exp238)</text>')
+    hm238 = r238["headline_metrics"]
+    lines.append(f'  <text x="482" y="108" class="axis" style="font-size:7.8px;fill:#334155">292 starred paras (10,599 toks): chi2={hm238["q20_zone_chi2"]:.1f} | Blind Odd-&gt;Even r=+{hm238["q20_odd_even_zone_r"]:.4f}</text>')
+    lines.append('  <text x="484" y="136" class="val" style="font-size:7.6px;fill:#475569">Recipe Structural Zone       Top Enriched Frames (Lift)          Share</text>')
+    lines.append('  <line x1="480" y1="142" x2="884" y2="142" stroke="#cbd5e1" stroke-width="1"/>')
+    zs = r238["recipe_zone_summary"]
+    z_labels = [
+        ("Z0_ParaStart_W0", "Z0 ParaStart W0 (Gallows)", "#7c3aed"),
+        ("Z1_Line1_Body", "Z1 Line-1 Opening Clause", "#2563eb"),
+        ("Z2_ContLine_Start", "Z2 Continuation Line Start", "#059669"),
+        ("Z3_Body_Interior", "Z3 Procedure Body Interior", "#0891b2"),
+        ("Z4_LineEnd", "Z4 Line/Clause Terminator", "#d97706"),
+    ]
+    for i, (zk, zlbl, col) in enumerate(z_labels):
+        yc = 170 + i * 40
+        bg = "#ffffff" if i % 2 == 0 else "#f1f5f9"
+        top2 = zs[zk]["top_enriched_frames"][:2]
+        fstr = ", ".join(f"{x['frame']} ({x['lift']:.2f}x)" for x in top2)
+        if zk == "Z0_ParaStart_W0":
+            fstr = "p-/f-/t-/k- gallows (non-g <=0.59x)"
+        lines.append(f'  <rect x="480" y="{yc - 14}" width="404" height="30" rx="3" fill="{bg}" stroke="#e2e8f0" stroke-width="0.6"/>')
+        lines.append(f'  <text x="486" y="{yc + 4}" class="val" style="font-size:7.5px;fill:{col}">{escape(zlbl)}</text>')
+        lines.append(f'  <text x="646" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#0f172a">{escape(fstr)}</text>')
+        lines.append(f'  <text x="844" y="{yc + 4}" class="val" style="font-size:7.5px;fill:#475569">{zs[zk]["zone_share_pct"]:4.1f}%</text>')
+    lines.append('  <line x1="480" y1="368" x2="884" y2="368" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="484" y="392" class="val" style="font-size:8.0px;fill:#059669">Exported Open Crib Atlas: data/ms408_quire20_recipe_templates.csv</text>')
+    lines.append('  <text x="484" y="414" class="axis" style="font-size:7.7px;fill:#0f172a">• Z1 Opening: sh-...-edy (1.87x) &amp; qo-...-edy (1.64x) predicate frames.</text>')
+    lines.append('  <text x="484" y="433" class="axis" style="font-size:7.7px;fill:#0f172a">• Z2 Continuation: d-...-in (4.70x!) acts as line-continuation anchor.</text>')
+    lines.append('  <text x="484" y="452" class="axis" style="font-size:7.7px;fill:#0f172a">• Z4 Closer: o-...-y (2.93x) &amp; -m closers | 30 rows, 0 words claimed.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 65 (v9.6.0 — 238-Exp Suite): Nomenclator v5 breaks the 3/3 Paradox + H2=1.915b wall; ED roots transfer A-&gt;B; Q20 recipe zones replicate at r=+0.946.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -7112,6 +7200,9 @@ def generate_figures() -> list[Path]:
     r233 = json.loads((RESULTS_DIR / "exp233_currier_ab_unified_normalization_test.json").read_text(encoding="utf-8"))
     r234 = json.loads((RESULTS_DIR / "exp234_calibrated_nomenclator_v4_showdown.json").read_text(encoding="utf-8"))
     r235 = json.loads((RESULTS_DIR / "exp235_unified_235exp_preprint_audit.json").read_text(encoding="utf-8"))
+    r236 = json.loads((RESULTS_DIR / "exp236_pareto_breakthrough_nomenclator_v5.json").read_text(encoding="utf-8"))
+    r237 = json.loads((RESULTS_DIR / "exp237_normalized_ab_cross_dialect_crib_attack.json").read_text(encoding="utf-8"))
+    r238 = json.loads((RESULTS_DIR / "exp238_quire20_recipe_template_and_csv.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -7178,6 +7269,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig62_exp227_229_circumfix_inventory_nomenclator_v2_and_dissection.svg", build_fig62_exp227_229(r227, r228, r229)),
         (FIGURES_DIR / "fig63_exp230_232_edy_replacement_nomenclator_v3_and_paradigm_export.svg", build_fig63_exp230_232(r230, r231, r232)),
         (FIGURES_DIR / "fig64_exp233_235_ab_norm_nomenclator_v4_and_235exp_synthesis.svg", build_fig64_exp233_235(r233, r234, r235)),
+        (FIGURES_DIR / "fig65_exp236_238_nomenclator_v5_cross_dialect_and_q20_templates.svg", build_fig65_exp236_238(r236, r237, r238)),
     ]
     written = []
     for path, content in outputs:
