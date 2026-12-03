@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v8.7.0)
-Executes all 211 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + Quire 20 MSA templates CSV + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `EXTERNAL_ARENA.md` + `docs/index.html` + `paper/numbers.tex` from scratch
+Master Reproducibility Runner (v8.8.0)
+Executes all 214 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + Quire 20 MSA templates CSV + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `EXTERNAL_ARENA.md` + `docs/index.html` + `paper/numbers.tex` from scratch
 using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 45 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
     python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~25–34 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp211, FDR/SHA-256 audit, 56 figures, viewer & paper sync from scratch
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp214, FDR/SHA-256 audit, 57 figures, viewer & paper sync from scratch
 """
 import argparse
 import json
@@ -227,6 +227,9 @@ from exp208_multicue_crib_phase_transition import run_exp208
 from exp209_scribe1_opposition_spectral_dissection import run_exp209
 from exp210_golden_pmi_hub_top15_dossier import run_exp210
 from exp211_full_corpus_block_syllable_qap import run_exp211
+from exp212_axis2_cross_section_blind_transfer import run_exp212
+from exp213_golden_hub_role_anatomy import run_exp213
+from exp214_external_keys_and_homophonic_multiscript_showdown import run_exp214
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -236,7 +239,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v8.7.0 — 211 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v8.8.0 — 214 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -245,7 +248,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp211 + FDR audit + 56 figures + viewer/paper sync from scratch.",
+        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp214 + FDR audit + 57 figures + viewer/paper sync from scratch.",
     )
     args = parser.parse_args()
 
@@ -254,7 +257,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 211-EXPERIMENT REPRODUCIBILITY SUITE (v8.7.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 214-EXPERIMENT REPRODUCIBILITY SUITE (v8.8.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -465,6 +468,9 @@ def main():
     r209 = run_exp209()
     r210 = run_exp210()
     r211 = run_exp211()
+    r212 = run_exp212()
+    r213 = run_exp213()
+    r214 = run_exp214()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -481,7 +487,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "8.7.0",
+        "version": "8.8.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -771,6 +777,9 @@ def main():
             "exp209_axis2_eig_z": r209["headline_metrics"]["axis2_eig_z"],
             "exp210_blind_hub_odd_even_r": r210["headline_metrics"]["blind_hub_odd_even_r"],
             "exp211_posctrl_syllable_top1_pct": r211["headline_metrics"]["posctrl_syllable_top1_pct"],
+            "exp212_recipes_blind_r": r212["headline_metrics"]["recipes_blind_r"],
+            "exp213_os_mean_slot": r213["headline_metrics"]["os_mean_slot"],
+            "exp214_posctrl_key_hit_pct": r214["headline_metrics"]["posctrl_key_hit_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

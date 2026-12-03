@@ -6217,6 +6217,102 @@ def build_fig56_exp209_211(r209: dict, r210: dict, r211: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig57_exp212_214(r212: dict, r213: dict, r214: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 57: Axis-2 Cross-Section Blind Transfer (exp212), Golden Hub Role Anatomy (exp213), and External Phonetic Keys & Homophonic Multi-Script Showdown (exp214)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 57 — Axis-2 Blind Transfer (exp212), Golden Hubs (exp213) &amp; External Keys / Homophonic Showdown (exp214)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Axis 2 shows weak directional echo in Herbal-B/Recipes/Balneo (p=0.084-0.103); Bax 2014 (1.0%) &amp; Antenore Abjad (0.0%) test null; 2:1 homophonic Latin beats MS 408.</text>'
+    )
+
+    # Panel A (Top-Left): Exp212 Axis-2 Cross-Section Blind Transfer
+    lines.append('  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="84" class="subtitle">A. Axis-2 Blind Cross-Section Transfer (exp212)</text>')
+    h212 = r212["headline_metrics"]
+    a_rows = [
+        ("Herbal-A (In-Samp)", abs(h212["herbalA_insample_r"]), f"r={h212['herbalA_insample_r']:+.3f} (Scribe-1 ref)", "#059669"),
+        ("Herbal-B (Blind)", abs(h212["herbalB_blind_r"]), f"r={h212['herbalB_blind_r']:+.3f} (p={h212['herbalB_blind_p']:.3f} dir)", "#2563eb"),
+        ("Balneo B (Blind)", abs(h212["balneo_blind_r"]), f"r={h212['balneo_blind_r']:+.3f} (p={h212['balneo_blind_p']:.3f} dir)", "#0d9488"),
+        ("Recipes S (Blind)", abs(h212["recipes_blind_r"]), f"r={h212['recipes_blind_r']:+.3f} (p={h212['recipes_blind_p']:.3f} dir)", "#d97706"),
+    ]
+    for i, (lbl, av, txt, col) in enumerate(a_rows):
+        yc = 110 + i * 29
+        bw = min(max(av * 340.0, 6.0), 130.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{txt}</text>')
+    lines.append(
+        '  <text x="40" y="244" class="val" style="font-size:7.8px;fill:#0f172a">3/3 Currier-B prose sections keep negative opposition sign, but weak (p=0.08-0.10).</text>'
+    )
+    lines.append(
+        '  <text x="40" y="260" class="note" style="font-size:7.3px">Honest result: Axis 2 is strongest inside Scribe-1 Herbal-A, weak outside.</text>'
+    )
+
+    # Panel B (Bottom-Left): Exp213 Golden PMI-Hub Top-3 Role Anatomy
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. Top-3 Golden PMI-Hub Functional Roles (exp213)</text>')
+    m213 = r213["top5_golden_hub_profiles_and_latin_counterparts"]
+    for i, core in enumerate(["os", "ho", "eeo"]):
+        yc = 330 + i * 38
+        pr = m213[core]["ms408_profile"]
+        top_lat = m213[core]["top3_latin_structural_counterparts"][0]["latin_word"]
+        bw = min(max(pr["mean_slot"] * 180.0, 6.0), 130.0)
+        lines.append(f'  <text x="104" y="{yc + 4}" text-anchor="end" class="val" style="font-size:8.4px;fill:#0f172a">#{i+1} {core}</text>')
+        lines.append(f'  <rect x="112" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{112 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">slot={pr["mean_slot"]:.3f} | @P0={pr["p0_enrich"]:.2f}x | role~{escape(top_lat)}</text>')
+        lines.append(f'  <text x="112" y="{yc + 18}" class="axis" style="font-size:7.2px;fill:#475569">Init {pr["line_init_pct"]:.1f}% | Final {pr["line_final_pct"]:.1f}% | {pr["forms_per_100tok"]:.1f} forms/100tok</text>')
+    lines.append(
+        '  <text x="40" y="468" class="note" style="font-size:7.3px">All 3 Golden Hubs are early-medial clause-body stems (not @P0 headers or closers).</text>'
+    )
+
+    # Panel C (Right): Exp214 External Keys (Bax 2014 / Antenore) & Homophonic/Multi-Script Showdown
+    lines.append('  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="84" class="subtitle">C. External Keys &amp; Homophonic Multi-Script Audit (exp214)</text>')
+    h214 = r214["headline_metrics"]
+    lines.append('  <text x="482" y="106" class="val" style="font-size:8.0px;fill:#0f172a">Part A: Published Phonetic Key Exact Lexicon Hit Rate (Top-200)</text>')
+    pa_rows = [
+        ("PosCtrl True Key", h214["posctrl_key_hit_pct"], "100.0% (p=0.003 PASS)", "#059669"),
+        ("Bax 2014 -> Latin", h214["bax_2014_latin_hit_pct"], f"{h214['bax_2014_latin_hit_pct']:.1f}% (p={h214['bax_2014_latin_p']:.3f} NULL)", "#dc2626"),
+        ("Antenore -> Abjad", h214["antenore_abjad_hit_pct"], f"{h214['antenore_abjad_hit_pct']:.1f}% (p={h214['antenore_abjad_p']:.3f} NULL)", "#dc2626"),
+    ]
+    for i, (lbl, pct, txt, col) in enumerate(pa_rows):
+        yc = 132 + i * 32
+        bw = min(max(pct * 1.35, 5.0), 135.0)
+        lines.append(f'  <text x="606" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="614" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{614 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{txt}</text>')
+
+    lines.append('  <line x1="480" y1="234" x2="882" y2="234" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="256" class="val" style="font-size:8.0px;fill:#0f172a">Part B: 10k-Word Directed Block QAP (len&gt;=3, 25x25)</text>')
+    pb = r214["partB_10k_word_multiscript_and_homophonic_qap"]
+    pb_rows = [
+        ("2:1 Homophonic Lat", pb["Control_2to1_Homophonic_Latin_Syllable_Cipher"]["rel_z"], "#059669"),
+        ("MS408 vs Lat Syl", pb["MS408_vs_Medieval_Latin_Syllables"]["rel_z"], "#d97706"),
+        ("MS408 vs Lat Abjad", pb["MS408_vs_Latin_Consonant_Abjad"]["rel_z"], "#dc2626"),
+        ("MS408 vs Ita Syl", pb["MS408_vs_Old_Italian_Syllables"]["rel_z"], "#dc2626"),
+        ("MS408 vs Pinyin", pb["MS408_vs_Chinese_Pinyin_Syllables"]["rel_z"], "#64748b"),
+    ]
+    for i, (lbl, zv, col) in enumerate(pb_rows):
+        yc = 282 + i * 30
+        bw = min(max(max(zv, 0.15) / 2.5 * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="606" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="614" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{614 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">RelZ = {zv:+.3f}</text>')
+    lines.append('  <line x1="480" y1="436" x2="882" y2="436" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="455" class="val" style="font-size:7.9px;fill:#b91c1c">Verdict: Bax 2014, Antenore Abjad &amp; 2:1 Homophonic Latin all falsified.</text>')
+    lines.append('  <text x="482" y="472" class="note" style="font-size:7.3px">Rules out direct phonetic/abjad/homophonic syllable keys on MS 408.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 57: Combined Plan B + Plan A audit — weak cross-section Axis-2 echo, early-medial Golden Hubs, and clean falsification of Bax 2014 &amp; Antenore Abjad keys.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -6417,6 +6513,9 @@ def generate_figures() -> list[Path]:
     r209 = json.loads((RESULTS_DIR / "exp209_scribe1_opposition_spectral_dissection.json").read_text(encoding="utf-8"))
     r210 = json.loads((RESULTS_DIR / "exp210_golden_pmi_hub_top15_dossier.json").read_text(encoding="utf-8"))
     r211 = json.loads((RESULTS_DIR / "exp211_full_corpus_block_syllable_qap.json").read_text(encoding="utf-8"))
+    r212 = json.loads((RESULTS_DIR / "exp212_axis2_cross_section_blind_transfer.json").read_text(encoding="utf-8"))
+    r213 = json.loads((RESULTS_DIR / "exp213_golden_hub_role_anatomy.json").read_text(encoding="utf-8"))
+    r214 = json.loads((RESULTS_DIR / "exp214_external_keys_and_homophonic_multiscript_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -6475,6 +6574,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig54_exp203_205_zodiac_lofo_4cue_solver_and_hps_visual_audit.svg", build_fig54_exp203_205(r203, r204, r205)),
         (FIGURES_DIR / "fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg", build_fig55_exp206_208(r206, r207, r208)),
         (FIGURES_DIR / "fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg", build_fig56_exp209_211(r209, r210, r211)),
+        (FIGURES_DIR / "fig57_exp212_214_axis2_transfer_hub_roles_and_external_key_showdown.svg", build_fig57_exp212_214(r212, r213, r214)),
     ]
     written = []
     for path, content in outputs:

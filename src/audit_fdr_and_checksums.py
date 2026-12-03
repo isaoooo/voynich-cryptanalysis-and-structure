@@ -201,6 +201,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r209 = load("exp209_scribe1_opposition_spectral_dissection.json")
     r210 = load("exp210_golden_pmi_hub_top15_dossier.json")
     r211 = load("exp211_full_corpus_block_syllable_qap.json")
+    r212 = load("exp212_axis2_cross_section_blind_transfer.json")
+    r214 = load("exp214_external_keys_and_homophonic_multiscript_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -517,6 +519,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp210_golden_pmi_hub_odd_even_perm", "positive_claim", float(r210["headline_metrics"]["blind_hub_odd_even_perm_p"])),
         ("exp211_ms408_block_vs_latin_syl_exploratory", "exploratory", float(r211["headline_metrics"]["ms408_vs_latin_syl_p"])),
         ("exp211_ms408_block_vs_italian_syl_null", "null_result", float(r211["headline_metrics"]["ms408_vs_italian_syl_p"])),
+        ("exp212_axis2_recipes_blind_exploratory", "exploratory", float(r212["headline_metrics"]["recipes_blind_p"])),
+        ("exp214_bax2014_key_vs_latin_null", "null_result", float(r214["headline_metrics"]["bax_2014_latin_p"])),
+        ("exp214_antenore_abjad_vs_latin_null", "null_result", float(r214["headline_metrics"]["antenore_abjad_p"])),
+        ("exp214_ms408_vs_latin_abjad_null", "null_result", float(r214["headline_metrics"]["ms408_vs_latin_abjad_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

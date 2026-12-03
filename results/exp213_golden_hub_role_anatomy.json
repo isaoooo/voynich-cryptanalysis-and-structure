@@ -1,0 +1,148 @@
+{
+  "experiment": "Exp213_Golden_PMI_Hub_Functional_Role_Anatomy",
+  "top5_golden_hub_profiles_and_latin_counterparts": {
+    "os": {
+      "ms408_profile": {
+        "n_tokens": 103,
+        "mean_slot": 0.459,
+        "line_init_pct": 19.42,
+        "line_final_pct": 11.65,
+        "p0_enrich": 1.047,
+        "forms_per_100tok": 31.07
+      },
+      "top3_latin_structural_counterparts": [
+        {
+          "latin_word": "praecipue",
+          "role_distance": 6.041,
+          "latin_slot": 0.495
+        },
+        {
+          "latin_word": "contrita",
+          "role_distance": 6.645,
+          "latin_slot": 0.479
+        },
+        {
+          "latin_word": "decoctio",
+          "role_distance": 6.89,
+          "latin_slot": 0.471
+        }
+      ]
+    },
+    "ho": {
+      "ms408_profile": {
+        "n_tokens": 151,
+        "mean_slot": 0.358,
+        "line_init_pct": 24.5,
+        "line_final_pct": 3.31,
+        "p0_enrich": 0.877,
+        "forms_per_100tok": 7.28
+      },
+      "top3_latin_structural_counterparts": [
+        {
+          "latin_word": "esse",
+          "role_distance": 8.415,
+          "latin_slot": 0.458
+        },
+        {
+          "latin_word": "vel",
+          "role_distance": 8.906,
+          "latin_slot": 0.451
+        },
+        {
+          "latin_word": "juvat",
+          "role_distance": 8.927,
+          "latin_slot": 0.461
+        }
+      ]
+    },
+    "eeo": {
+      "ms408_profile": {
+        "n_tokens": 102,
+        "mean_slot": 0.34,
+        "line_init_pct": 19.61,
+        "line_final_pct": 1.96,
+        "p0_enrich": 1.057,
+        "forms_per_100tok": 23.53
+      },
+      "top3_latin_structural_counterparts": [
+        {
+          "latin_word": "decoctio",
+          "role_distance": 9.265,
+          "latin_slot": 0.471
+        },
+        {
+          "latin_word": "juvat",
+          "role_distance": 9.61,
+          "latin_slot": 0.461
+        },
+        {
+          "latin_word": "praecipue",
+          "role_distance": 9.615,
+          "latin_slot": 0.495
+        }
+      ]
+    },
+    "kc": {
+      "ms408_profile": {
+        "n_tokens": 132,
+        "mean_slot": 0.496,
+        "line_init_pct": 14.39,
+        "line_final_pct": 9.85,
+        "p0_enrich": 0.594,
+        "forms_per_100tok": 5.3
+      },
+      "top3_latin_structural_counterparts": [
+        {
+          "latin_word": "quod",
+          "role_distance": 1.286,
+          "latin_slot": 0.504
+        },
+        {
+          "latin_word": "superaddita",
+          "role_distance": 1.325,
+          "latin_slot": 0.51
+        },
+        {
+          "latin_word": "vino",
+          "role_distance": 1.432,
+          "latin_slot": 0.497
+        }
+      ]
+    },
+    "eo": {
+      "ms408_profile": {
+        "n_tokens": 234,
+        "mean_slot": 0.497,
+        "line_init_pct": 5.98,
+        "line_final_pct": 7.69,
+        "p0_enrich": 1.006,
+        "forms_per_100tok": 18.38
+      },
+      "top3_latin_structural_counterparts": [
+        {
+          "latin_word": "purgat",
+          "role_distance": 4.074,
+          "latin_slot": 0.486
+        },
+        {
+          "latin_word": "medici",
+          "role_distance": 4.145,
+          "latin_slot": 0.504
+        },
+        {
+          "latin_word": "contrita",
+          "role_distance": 4.998,
+          "latin_slot": 0.479
+        }
+      ]
+    }
+  },
+  "headline_metrics": {
+    "os_mean_slot": 0.459,
+    "os_p0_enrich": 1.047,
+    "ho_mean_slot": 0.358,
+    "ho_p0_enrich": 0.877,
+    "eeo_mean_slot": 0.34,
+    "eeo_p0_enrich": 1.057
+  }
+}

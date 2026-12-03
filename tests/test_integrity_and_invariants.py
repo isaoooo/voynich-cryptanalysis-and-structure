@@ -274,6 +274,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig54_exp203_205_zodiac_lofo_4cue_solver_and_hps_visual_audit.svg",
             "figures/fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg",
             "figures/fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg",
+            "figures/fig57_exp212_214_axis2_transfer_hub_roles_and_external_key_showdown.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -336,6 +337,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig54_exp203_205_zodiac_lofo_4cue_solver_and_hps_visual_audit.svg",
             "figures/fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg",
             "figures/fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg",
+            "figures/fig57_exp212_214_axis2_transfer_hub_roles_and_external_key_showdown.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1109,6 +1111,13 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r210["headline_metrics"]["blind_hub_odd_even_r"], 0.5)
         r211 = json.loads((ROOT / "results/exp211_full_corpus_block_syllable_qap.json").read_text(encoding="utf-8"))
         self.assertGreater(r211["headline_metrics"]["posctrl_syllable_top1_pct"], 40.0)
+        r212 = json.loads((ROOT / "results/exp212_axis2_cross_section_blind_transfer.json").read_text(encoding="utf-8"))
+        self.assertLess(r212["headline_metrics"]["herbalA_insample_r"], -0.2)
+        r213 = json.loads((ROOT / "results/exp213_golden_hub_role_anatomy.json").read_text(encoding="utf-8"))
+        self.assertGreater(r213["headline_metrics"]["os_mean_slot"], 0.3)
+        r214 = json.loads((ROOT / "results/exp214_external_keys_and_homophonic_multiscript_showdown.json").read_text(encoding="utf-8"))
+        self.assertGreater(r214["headline_metrics"]["posctrl_key_hit_pct"], 90.0)
+        self.assertLess(r214["headline_metrics"]["bax_2014_latin_hit_pct"], 5.0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

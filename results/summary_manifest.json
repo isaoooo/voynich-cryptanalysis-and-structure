@@ -1,5 +1,5 @@
 {
-  "version": "8.7.0",
+  "version": "8.8.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -289,6 +289,9 @@
     "exp208_k15_pmihub_unanchored_top1_pct": 62.5,
     "exp209_axis2_eig_z": 4.519,
     "exp210_blind_hub_odd_even_r": 0.692,
-    "exp211_posctrl_syllable_top1_pct": 52.38
+    "exp211_posctrl_syllable_top1_pct": 52.38,
+    "exp212_recipes_blind_r": -0.0832,
+    "exp213_os_mean_slot": 0.459,
+    "exp214_posctrl_key_hit_pct": 100.0
   }
 }

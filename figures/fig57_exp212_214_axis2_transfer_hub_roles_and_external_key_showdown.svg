@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 57: Axis-2 Cross-Section Blind Transfer (exp212), Golden Hub Role Anatomy (exp213), and External Phonetic Keys &amp; Homophonic Multi-Script Showdown (exp214)">
+  <title>Figure 57: Axis-2 Cross-Section Blind Transfer (exp212), Golden Hub Role Anatomy (exp213), and External Phonetic Keys &amp; Homophonic Multi-Script Showdown (exp214)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 57 — Axis-2 Blind Transfer (exp212), Golden Hubs (exp213) &amp; External Keys / Homophonic Showdown (exp214)</text>
+  <text x="28" y="51" class="note">Axis 2 shows weak directional echo in Herbal-B/Recipes/Balneo (p=0.084-0.103); Bax 2014 (1.0%) &amp; Antenore Abjad (0.0%) test null; 2:1 homophonic Latin beats MS 408.</text>
+  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="84" class="subtitle">A. Axis-2 Blind Cross-Section Transfer (exp212)</text>
+  <text x="148" y="114" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Herbal-A (In-Samp)</text>
+  <rect x="156" y="104" width="117.9" height="12" rx="2" fill="#059669"/>
+  <text x="279.9" y="114" class="val" style="font-size:7.6px">r=-0.347 (Scribe-1 ref)</text>
+  <text x="148" y="143" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Herbal-B (Blind)</text>
+  <rect x="156" y="133" width="76.4" height="12" rx="2" fill="#2563eb"/>
+  <text x="238.4" y="143" class="val" style="font-size:7.6px">r=-0.225 (p=0.103 dir)</text>
+  <text x="148" y="172" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Balneo B (Blind)</text>
+  <rect x="156" y="162" width="49.8" height="12" rx="2" fill="#0d9488"/>
+  <text x="211.8" y="172" class="val" style="font-size:7.6px">r=-0.146 (p=0.084 dir)</text>
+  <text x="148" y="201" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Recipes S (Blind)</text>
+  <rect x="156" y="191" width="28.3" height="12" rx="2" fill="#d97706"/>
+  <text x="190.3" y="201" class="val" style="font-size:7.6px">r=-0.083 (p=0.087 dir)</text>
+  <text x="40" y="244" class="val" style="font-size:7.8px;fill:#0f172a">3/3 Currier-B prose sections keep negative opposition sign, but weak (p=0.08-0.10).</text>
+  <text x="40" y="260" class="note" style="font-size:7.3px">Honest result: Axis 2 is strongest inside Scribe-1 Herbal-A, weak outside.</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="300" class="subtitle">B. Top-3 Golden PMI-Hub Functional Roles (exp213)</text>
+  <text x="104" y="334" text-anchor="end" class="val" style="font-size:8.4px;fill:#0f172a">#1 os</text>
+  <rect x="112" y="324" width="82.6" height="12" rx="2" fill="#2563eb"/>
+  <text x="200.6" y="334" class="val" style="font-size:7.6px">slot=0.459 | @P0=1.05x | role~praecipue</text>
+  <text x="112" y="348" class="axis" style="font-size:7.2px;fill:#475569">Init 19.4% | Final 11.7% | 31.1 forms/100tok</text>
+  <text x="104" y="372" text-anchor="end" class="val" style="font-size:8.4px;fill:#0f172a">#2 ho</text>
+  <rect x="112" y="362" width="64.4" height="12" rx="2" fill="#2563eb"/>
+  <text x="182.4" y="372" class="val" style="font-size:7.6px">slot=0.358 | @P0=0.88x | role~esse</text>
+  <text x="112" y="386" class="axis" style="font-size:7.2px;fill:#475569">Init 24.5% | Final 3.3% | 7.3 forms/100tok</text>
+  <text x="104" y="410" text-anchor="end" class="val" style="font-size:8.4px;fill:#0f172a">#3 eeo</text>
+  <rect x="112" y="400" width="61.2" height="12" rx="2" fill="#2563eb"/>
+  <text x="179.2" y="410" class="val" style="font-size:7.6px">slot=0.340 | @P0=1.06x | role~decoctio</text>
+  <text x="112" y="424" class="axis" style="font-size:7.2px;fill:#475569">Init 19.6% | Final 2.0% | 23.5 forms/100tok</text>
+  <text x="40" y="468" class="note" style="font-size:7.3px">All 3 Golden Hubs are early-medial clause-body stems (not @P0 headers or closers).</text>
+  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="84" class="subtitle">C. External Keys &amp; Homophonic Multi-Script Audit (exp214)</text>
+  <text x="482" y="106" class="val" style="font-size:8.0px;fill:#0f172a">Part A: Published Phonetic Key Exact Lexicon Hit Rate (Top-200)</text>
+  <text x="606" y="136" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl True Key</text>
+  <rect x="614" y="126" width="135.0" height="12" rx="2" fill="#059669"/>
+  <text x="755.0" y="136" class="val" style="font-size:7.6px">100.0% (p=0.003 PASS)</text>
+  <text x="606" y="168" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Bax 2014 -> Latin</text>
+  <rect x="614" y="158" width="5.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="625.0" y="168" class="val" style="font-size:7.6px">1.0% (p=0.305 NULL)</text>
+  <text x="606" y="200" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Antenore -> Abjad</text>
+  <rect x="614" y="190" width="5.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="625.0" y="200" class="val" style="font-size:7.6px">0.0% (p=1.000 NULL)</text>
+  <line x1="480" y1="234" x2="882" y2="234" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="256" class="val" style="font-size:8.0px;fill:#0f172a">Part B: 10k-Word Directed Block QAP (len&gt;=3, 25x25)</text>
+  <text x="606" y="286" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">2:1 Homophonic Lat</text>
+  <rect x="614" y="276" width="94.5" height="12" rx="2" fill="#059669"/>
+  <text x="714.5" y="286" class="val" style="font-size:7.6px">RelZ = +2.055</text>
+  <text x="606" y="316" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Lat Syl</text>
+  <rect x="614" y="306" width="31.6" height="12" rx="2" fill="#d97706"/>
+  <text x="651.6" y="316" class="val" style="font-size:7.6px">RelZ = +0.686</text>
+  <text x="606" y="346" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Lat Abjad</text>
+  <rect x="614" y="336" width="6.9" height="12" rx="2" fill="#dc2626"/>
+  <text x="626.9" y="346" class="val" style="font-size:7.6px">RelZ = -0.281</text>
+  <text x="606" y="376" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Ita Syl</text>
+  <rect x="614" y="366" width="115.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="735.0" y="376" class="val" style="font-size:7.6px">RelZ = +4.505</text>
+  <text x="606" y="406" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Pinyin</text>
+  <rect x="614" y="396" width="6.9" height="12" rx="2" fill="#64748b"/>
+  <text x="626.9" y="406" class="val" style="font-size:7.6px">RelZ = -0.360</text>
+  <line x1="480" y1="436" x2="882" y2="436" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="455" class="val" style="font-size:7.9px;fill:#b91c1c">Verdict: Bax 2014, Antenore Abjad &amp; 2:1 Homophonic Latin all falsified.</text>
+  <text x="482" y="472" class="note" style="font-size:7.3px">Rules out direct phonetic/abjad/homophonic syllable keys on MS 408.</text>
+  <text x="28" y="505" class="note">Fig. 57: Combined Plan B + Plan A audit — weak cross-section Axis-2 echo, early-medial Golden Hubs, and clean falsification of Bax 2014 &amp; Antenore Abjad keys.</text>
+</svg>

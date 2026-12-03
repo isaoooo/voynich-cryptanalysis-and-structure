@@ -1,0 +1,72 @@
+{
+  "experiment": "Exp212_Axis2_Cross_Section_Blind_Transfer",
+  "frozen_axis2_poles_from_scribe1_herbalA": {
+    "Pole_Neg": [
+      "ee",
+      "eo",
+      "os",
+      "otc",
+      "qo"
+    ],
+    "Pole_Pos": [
+      "ckh",
+      "ct",
+      "cth",
+      "ok",
+      "yt"
+    ]
+  },
+  "in_sample_reference_Scribe1_HerbalA_folios": {
+    "n_units": 95,
+    "pole_neg_vs_pos_spearman_r": -0.3469,
+    "perm_z": -3.409,
+    "one_sided_opposition_p": 0.0005,
+    "mean_pole_neg_rate": 0.0415,
+    "mean_pole_pos_rate": 0.0825
+  },
+  "blind_transfer_tests": {
+    "Starred_Recipes_S_paragraphs_Scribe3_CurrierB": {
+      "n_units": 292,
+      "pole_neg_vs_pos_spearman_r": -0.0832,
+      "perm_z": -1.379,
+      "one_sided_opposition_p": 0.08696,
+      "mean_pole_neg_rate": 0.041,
+      "mean_pole_pos_rate": 0.0575
+    },
+    "Herbal_B_folios_CurrierB": {
+      "n_units": 32,
+      "pole_neg_vs_pos_spearman_r": -0.2246,
+      "perm_z": -1.235,
+      "one_sided_opposition_p": 0.10295,
+      "mean_pole_neg_rate": 0.0279,
+      "mean_pole_pos_rate": 0.098
+    },
+    "Pharmaceutical_P_folios": {
+      "n_units": 16,
+      "pole_neg_vs_pos_spearman_r": 0.1882,
+      "perm_z": 0.745,
+      "one_sided_opposition_p": 0.75662,
+      "mean_pole_neg_rate": 0.0686,
+      "mean_pole_pos_rate": 0.0624
+    },
+    "Balneological_B_paragraphs": {
+      "n_units": 88,
+      "pole_neg_vs_pos_spearman_r": -0.1464,
+      "perm_z": -1.395,
+      "one_sided_opposition_p": 0.08396,
+      "mean_pole_neg_rate": 0.0464,
+      "mean_pole_pos_rate": 0.0596
+    }
+  },
+  "headline_metrics": {
+    "herbalA_insample_r": -0.3469,
+    "recipes_blind_r": -0.0832,
+    "recipes_blind_p": 0.08696,
+    "herbalB_blind_r": -0.2246,
+    "herbalB_blind_p": 0.10295,
+    "pharma_blind_r": 0.1882,
+    "pharma_blind_p": 0.75662,
+    "balneo_blind_r": -0.1464,
+    "balneo_blind_p": 0.08396
+  }
+}

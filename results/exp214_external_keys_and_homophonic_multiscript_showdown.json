@@ -1,0 +1,72 @@
+{
+  "experiment": "Exp214_External_Phonetic_Keys_and_Homophonic_MultiScript_Showdown",
+  "partA_external_phonetic_key_audit": {
+    "Positive_Control_Encrypted_Latin_TrueKey": {
+      "exact_lexicon_hit_pct": 100.0,
+      "random_key_mean_pct": 0.37,
+      "z_score": 209.373,
+      "perm_p_500x": 0.00332
+    },
+    "Bax_2014_Key_vs_Medieval_Latin": {
+      "exact_lexicon_hit_pct": 1.0,
+      "random_key_mean_pct": 0.55,
+      "z_score": 0.665,
+      "perm_p_500x": 0.30539
+    },
+    "Bax_2014_Key_vs_Old_Italian": {
+      "exact_lexicon_hit_pct": 3.0,
+      "random_key_mean_pct": 0.89,
+      "z_score": 2.137,
+      "perm_p_500x": 0.06587
+    },
+    "Antenore_Abjad_Key_vs_Latin_Consonants": {
+      "exact_lexicon_hit_pct": 0.0,
+      "random_key_mean_pct": 8.87,
+      "z_score": -1.678,
+      "perm_p_500x": 1.0
+    }
+  },
+  "partB_10k_word_multiscript_and_homophonic_qap": {
+    "Control_2to1_Homophonic_Latin_Syllable_Cipher": {
+      "directed_transition_score": 0.1816,
+      "null_mean": 0.106,
+      "rel_z": 2.055,
+      "perm_p": 0.04651
+    },
+    "MS408_vs_Medieval_Latin_Syllables": {
+      "directed_transition_score": 0.1594,
+      "null_mean": 0.1363,
+      "rel_z": 0.686,
+      "perm_p": 0.22591
+    },
+    "MS408_vs_Latin_Consonant_Abjad": {
+      "directed_transition_score": 0.11,
+      "null_mean": 0.1203,
+      "rel_z": -0.281,
+      "perm_p": 0.56478
+    },
+    "MS408_vs_Old_Italian_Syllables": {
+      "directed_transition_score": 0.2882,
+      "null_mean": 0.1488,
+      "rel_z": 4.505,
+      "perm_p": 0.00332
+    },
+    "MS408_vs_Chinese_Pinyin_Syllables": {
+      "directed_transition_score": 0.0086,
+      "null_mean": 0.027,
+      "rel_z": -0.36,
+      "perm_p": 0.40199
+    }
+  },
+  "headline_metrics": {
+    "posctrl_key_hit_pct": 100.0,
+    "bax_2014_latin_hit_pct": 1.0,
+    "bax_2014_latin_p": 0.30539,
+    "antenore_abjad_hit_pct": 0.0,
+    "antenore_abjad_p": 1.0,
+    "homophonic_2to1_latin_z": 2.055,
+    "ms408_vs_latin_syl_z": 0.686,
+    "ms408_vs_latin_abjad_z": -0.281,
+    "ms408_vs_latin_abjad_p": 0.56478
+  }
+}
