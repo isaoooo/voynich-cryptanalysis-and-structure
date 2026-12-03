@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 62: Circumfix Frame Inventory &amp; Blind Replication (exp227), Compact Circumfix Nomenclator v2 (exp228) &amp; Functional Dissection (exp229)">
+  <title>Figure 62: Circumfix Frame Inventory &amp; Blind Replication (exp227), Compact Circumfix Nomenclator v2 (exp228) &amp; Functional Dissection (exp229)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 62 — Circumfix Inventory (exp227), Compact Nomenclator v2 (exp228) &amp; Currier A/B Dissection (exp229)</text>
+  <text x="28" y="53" class="note">Top-40 circumfix frames cover 71.8% of affixed tokens (Odd-&gt;Even PMI r=+0.9213); Currier A &amp; B share 10/15 universal frames while B adds 99.5%-exclusive -edy frames!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Top Circumfix Frames &amp; Blind Odd-&gt;Even PMI (exp227)</text>
+  <text x="128.0" y="116" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">d-...-in</text>
+  <rect x="136.0" y="107" width="159.5" height="9" rx="2" fill="#059669"/>
+  <text x="300.5" y="116" class="val" style="font-size:7.5px">PMI=+2.66 (O:+2.61/E:+2.71)</text>
+  <text x="128.0" y="136" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">d-...-l</text>
+  <rect x="136.0" y="127" width="142.4" height="9" rx="2" fill="#059669"/>
+  <text x="283.4" y="136" class="val" style="font-size:7.5px">PMI=+2.37 (O:+2.34/E:+2.41)</text>
+  <text x="128.0" y="156" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">d-...-r</text>
+  <rect x="136.0" y="147" width="127.9" height="9" rx="2" fill="#059669"/>
+  <text x="268.9" y="156" class="val" style="font-size:7.5px">PMI=+2.13 (O:+2.13/E:+2.13)</text>
+  <text x="128.0" y="176" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">d-...-m</text>
+  <rect x="136.0" y="167" width="122.5" height="9" rx="2" fill="#059669"/>
+  <text x="263.5" y="176" class="val" style="font-size:7.5px">PMI=+2.04 (O:+2.07/E:+2.02)</text>
+  <text x="128.0" y="196" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">t-...-l</text>
+  <rect x="136.0" y="187" width="110.3" height="9" rx="2" fill="#059669"/>
+  <text x="251.3" y="196" class="val" style="font-size:7.5px">PMI=+1.84 (O:+1.48/E:+2.11)</text>
+  <text x="128.0" y="216" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">k-...-l</text>
+  <rect x="136.0" y="207" width="88.9" height="9" rx="2" fill="#059669"/>
+  <text x="229.9" y="216" class="val" style="font-size:7.5px">PMI=+1.48 (O:+1.46/E:+1.50)</text>
+  <line x1="38" y1="234" x2="440" y2="234" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="252" class="val" style="font-size:7.9px;fill:#059669">79.1% of @P tokens circumfixed; Top-40 cover 71.8%; Odd-&gt;Even r=+0.9213.</text>
+  <text x="40" y="265" class="axis" style="font-size:7.6px;fill:#334155">d-...-r matches to 2 decimal places across halves (+2.13 / +2.13, p=0.001).</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Compact Circumfix Nomenclator v2 Progress (exp228)</text>
+  <text x="144.0" y="330" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">v1 Uncoupled Max|d|</text>
+  <rect x="152.0" y="321" width="162.8" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="319.8" y="330" class="val" style="font-size:7.5px">|d|=12.52 (H2=2.87b, len=7.11c)</text>
+  <text x="144.0" y="354" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">v2 Circumfix Max|d|</text>
+  <rect x="152.0" y="345" width="72.5" height="9.5" rx="2" fill="#059669"/>
+  <text x="229.5" y="354" class="val" style="font-size:7.5px">|d|=5.58 (-55% drop! H2=2.35b)</text>
+  <text x="144.0" y="378" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">v2 Word Length</text>
+  <rect x="152.0" y="369" width="80.5" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="237.5" y="378" class="val" style="font-size:7.5px">6.19c (vs MS408 4.96c; 3/3 Paradox!)</text>
+  <text x="144.0" y="402" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">v2 5-gram ECC</text>
+  <rect x="152.0" y="393" width="72.2" height="9.5" rx="2" fill="#d97706"/>
+  <text x="229.2" y="402" class="val" style="font-size:7.5px">ECC=16.7% (vs MS408 52.6%)</text>
+  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="446" class="val" style="font-size:7.8px;fill:#059669">v2 cuts Max |d| by 55% (12.52 -&gt; 5.58) &amp; H2 by -0.52b while keeping 3/3 Paradox.</text>
+  <text x="40" y="463" class="axis" style="font-size:7.6px;fill:#b91c1c">ECC gap (16.7% vs 52.6%) proves MS 408 cores obey rigid syllable phonotactics.</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Top-15 Circumfix Frames: Universal vs. Currier B (exp229)</text>
+  <text x="482" y="108" class="axis" style="font-size:7.9px;fill:#334155">Top-15 x Currier A/B chi2=2283.2 (p&lt;1e-300) | 10 Universal + 5 Currier-B (0 Currier-A)</text>
+  <text x="556.0" y="138" text-anchor="end" class="val" style="font-size:7.8px;fill:#0f172a">d-...-in</text>
+  <rect x="564.0" y="128" width="67.3" height="11" rx="2" fill="#2563eb"/>
+  <text x="636.3" y="138" class="val" style="font-size:7.4px;fill:#2563eb"> 40.8% B (UNIVERSAL, n=1063)</text>
+  <text x="556.0" y="167" text-anchor="end" class="val" style="font-size:7.8px;fill:#0f172a">qo-...-edy</text>
+  <rect x="564.0" y="157" width="164.5" height="11" rx="2" fill="#7c3aed"/>
+  <text x="733.5" y="167" class="val" style="font-size:7.4px;fill:#7c3aed"> 99.7% B (CURRIER-B, n=974)</text>
+  <text x="556.0" y="196" text-anchor="end" class="val" style="font-size:7.8px;fill:#0f172a">o-...-edy</text>
+  <rect x="564.0" y="186" width="164.2" height="11" rx="2" fill="#7c3aed"/>
+  <text x="733.2" y="196" class="val" style="font-size:7.4px;fill:#7c3aed"> 99.5% B (CURRIER-B, n=800)</text>
+  <text x="556.0" y="225" text-anchor="end" class="val" style="font-size:7.8px;fill:#0f172a">ch-...-y</text>
+  <rect x="564.0" y="215" width="103.3" height="11" rx="2" fill="#2563eb"/>
+  <text x="672.3" y="225" class="val" style="font-size:7.4px;fill:#2563eb"> 62.6% B (UNIVERSAL, n=797)</text>
+  <text x="556.0" y="254" text-anchor="end" class="val" style="font-size:7.8px;fill:#0f172a">o-...-ey</text>
+  <rect x="564.0" y="244" width="130.7" height="11" rx="2" fill="#2563eb"/>
+  <text x="699.7" y="254" class="val" style="font-size:7.4px;fill:#2563eb"> 79.2% B (UNIVERSAL, n=760)</text>
+  <text x="556.0" y="283" text-anchor="end" class="val" style="font-size:7.8px;fill:#0f172a">ch-...-ey</text>
+  <rect x="564.0" y="273" width="117.6" height="11" rx="2" fill="#2563eb"/>
+  <text x="686.6" y="283" class="val" style="font-size:7.4px;fill:#2563eb"> 71.3% B (UNIVERSAL, n=743)</text>
+  <text x="556.0" y="312" text-anchor="end" class="val" style="font-size:7.8px;fill:#0f172a">qo-...-ey</text>
+  <rect x="564.0" y="302" width="135.0" height="11" rx="2" fill="#7c3aed"/>
+  <text x="704.0" y="312" class="val" style="font-size:7.4px;fill:#7c3aed"> 81.8% B (CURRIER-B, n=696)</text>
+  <text x="556.0" y="341" text-anchor="end" class="val" style="font-size:7.8px;fill:#0f172a">ch-...-edy</text>
+  <rect x="564.0" y="331" width="163.7" height="11" rx="2" fill="#7c3aed"/>
+  <text x="732.7" y="341" class="val" style="font-size:7.4px;fill:#7c3aed"> 99.2% B (CURRIER-B, n=639)</text>
+  <text x="556.0" y="370" text-anchor="end" class="val" style="font-size:7.8px;fill:#0f172a">o-...-aiin</text>
+  <rect x="564.0" y="360" width="121.9" height="11" rx="2" fill="#2563eb"/>
+  <text x="690.9" y="370" class="val" style="font-size:7.4px;fill:#2563eb"> 73.9% B (UNIVERSAL, n=638)</text>
+  <text x="556.0" y="399" text-anchor="end" class="val" style="font-size:7.8px;fill:#0f172a">ch-...-ol</text>
+  <rect x="564.0" y="389" width="61.4" height="11" rx="2" fill="#2563eb"/>
+  <text x="630.4" y="399" class="val" style="font-size:7.4px;fill:#2563eb"> 37.2% B (UNIVERSAL, n=638)</text>
+  <line x1="480" y1="428" x2="884" y2="428" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="448" class="val" style="font-size:7.8px;fill:#7c3aed">Currier B overlays 99.2-99.7% exclusive -edy frames (qo/o/ch-...-edy)</text>
+  <text x="482" y="465" class="axis" style="font-size:7.6px;fill:#334155">on top of 10/15 shared Universal Circumfix Frames spanning A &amp; B!</text>
+  <text x="28" y="505" class="note">Fig. 62 (v9.3.0): MS 408 circumfix system is 71.8% covered by 40 replicated frames; Currier B adds an -edy paradigm layer onto shared A/B frames.</text>
+</svg>

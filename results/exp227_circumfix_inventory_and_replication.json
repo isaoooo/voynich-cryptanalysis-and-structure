@@ -1,0 +1,591 @@
+{
+  "experiment": "Exp227_Circumfix_Inventory_And_Blind_Replication",
+  "total_p_tokens_len_ge3": 31310,
+  "n_both_prefix_and_suffix_tokens": 24770,
+  "pct_tokens_with_circumfix": 79.11,
+  "n_unique_circumfix_frames": 206,
+  "coverage_of_affixed_tokens_pct": {
+    "top15_frames_pct": 41.91,
+    "top25_frames_pct": 57.62,
+    "top40_frames_pct": 71.79
+  },
+  "blind_odd_even_pmi_replication": {
+    "n_shared_frames_ge5_each": 154,
+    "spearman_r": 0.9213,
+    "analytic_p": 3.009e-64,
+    "perm_p_1000x": 0.001
+  },
+  "top20_circumfix_frames_by_freq": [
+    {
+      "frame": "d-...-in",
+      "prefix": "d",
+      "suffix": "in",
+      "count": 1063,
+      "share_of_affixed_pct": 4.29,
+      "pmi_all": 2.659,
+      "pmi_odd": 2.612,
+      "pmi_even": 2.707,
+      "mean_slot": 0.511,
+      "top3_words": [
+        "daiin",
+        "dain",
+        "daiiin"
+      ]
+    },
+    {
+      "frame": "qo-...-edy",
+      "prefix": "qo",
+      "suffix": "edy",
+      "count": 974,
+      "share_of_affixed_pct": 3.93,
+      "pmi_all": 0.558,
+      "pmi_odd": 0.582,
+      "pmi_even": 0.536,
+      "mean_slot": 0.472,
+      "top3_words": [
+        "qokeedy",
+        "qokedy",
+        "qotedy"
+      ]
+    },
+    {
+      "frame": "o-...-edy",
+      "prefix": "o",
+      "suffix": "edy",
+      "count": 800,
+      "share_of_affixed_pct": 3.23,
+      "pmi_all": -0.014,
+      "pmi_odd": -0.076,
+      "pmi_even": 0.038,
+      "mean_slot": 0.545,
+      "top3_words": [
+        "otedy",
+        "okedy",
+        "okeedy"
+      ]
+    },
+    {
+      "frame": "ch-...-y",
+      "prefix": "ch",
+      "suffix": "y",
+      "count": 797,
+      "share_of_affixed_pct": 3.22,
+      "pmi_all": 0.487,
+      "pmi_odd": 0.504,
+      "pmi_even": 0.469,
+      "mean_slot": 0.55,
+      "top3_words": [
+        "chckhy",
+        "chcthy",
+        "cheky"
+      ]
+    },
+    {
+      "frame": "o-...-ey",
+      "prefix": "o",
+      "suffix": "ey",
+      "count": 760,
+      "share_of_affixed_pct": 3.07,
+      "pmi_all": 0.027,
+      "pmi_odd": 0.056,
+      "pmi_even": -0.004,
+      "mean_slot": 0.462,
+      "top3_words": [
+        "okeey",
+        "oteey",
+        "okey"
+      ]
+    },
+    {
+      "frame": "ch-...-ey",
+      "prefix": "ch",
+      "suffix": "ey",
+      "count": 743,
+      "share_of_affixed_pct": 3.0,
+      "pmi_all": 0.183,
+      "pmi_odd": 0.139,
+      "pmi_even": 0.235,
+      "mean_slot": 0.458,
+      "top3_words": [
+        "chey",
+        "cheey",
+        "chckhey"
+      ]
+    },
+    {
+      "frame": "qo-...-ey",
+      "prefix": "qo",
+      "suffix": "ey",
+      "count": 696,
+      "share_of_affixed_pct": 2.81,
+      "pmi_all": 0.188,
+      "pmi_odd": 0.059,
+      "pmi_even": 0.322,
+      "mean_slot": 0.436,
+      "top3_words": [
+        "qokeey",
+        "qokey",
+        "qoteey"
+      ]
+    },
+    {
+      "frame": "ch-...-edy",
+      "prefix": "ch",
+      "suffix": "edy",
+      "count": 639,
+      "share_of_affixed_pct": 2.58,
+      "pmi_all": -0.149,
+      "pmi_odd": -0.069,
+      "pmi_even": -0.225,
+      "mean_slot": 0.567,
+      "top3_words": [
+        "chedy",
+        "cheedy",
+        "chckhedy"
+      ]
+    },
+    {
+      "frame": "o-...-aiin",
+      "prefix": "o",
+      "suffix": "aiin",
+      "count": 638,
+      "share_of_affixed_pct": 2.58,
+      "pmi_all": 0.618,
+      "pmi_odd": 0.642,
+      "pmi_even": 0.594,
+      "mean_slot": 0.534,
+      "top3_words": [
+        "okaiin",
+        "otaiin",
+        "odaiin"
+      ]
+    },
+    {
+      "frame": "ch-...-ol",
+      "prefix": "ch",
+      "suffix": "ol",
+      "count": 638,
+      "share_of_affixed_pct": 2.58,
+      "pmi_all": 0.625,
+      "pmi_odd": 0.56,
+      "pmi_even": 0.694,
+      "mean_slot": 0.446,
+      "top3_words": [
+        "chol",
+        "cheol",
+        "cheeol"
+      ]
+    },
+    {
+      "frame": "o-...-y",
+      "prefix": "o",
+      "suffix": "y",
+      "count": 609,
+      "share_of_affixed_pct": 2.46,
+      "pmi_all": -0.09,
+      "pmi_odd": -0.107,
+      "pmi_even": -0.076,
+      "mean_slot": 0.642,
+      "top3_words": [
+        "oty",
+        "oky",
+        "oly"
+      ]
+    },
+    {
+      "frame": "sh-...-edy",
+      "prefix": "sh",
+      "suffix": "edy",
+      "count": 542,
+      "share_of_affixed_pct": 2.19,
+      "pmi_all": 0.573,
+      "pmi_odd": 0.612,
+      "pmi_even": 0.539,
+      "mean_slot": 0.465,
+      "top3_words": [
+        "shedy",
+        "sheedy",
+        "shckhedy"
+      ]
+    },
+    {
+      "frame": "qo-...-y",
+      "prefix": "qo",
+      "suffix": "y",
+      "count": 509,
+      "share_of_affixed_pct": 2.05,
+      "pmi_all": -0.061,
+      "pmi_odd": 0.037,
+      "pmi_even": -0.156,
+      "mean_slot": 0.513,
+      "top3_words": [
+        "qoky",
+        "qoty",
+        "qokchy"
+      ]
+    },
+    {
+      "frame": "sh-...-ey",
+      "prefix": "sh",
+      "suffix": "ey",
+      "count": 501,
+      "share_of_affixed_pct": 2.02,
+      "pmi_all": 0.574,
+      "pmi_odd": 0.639,
+      "pmi_even": 0.489,
+      "mean_slot": 0.428,
+      "top3_words": [
+        "shey",
+        "sheey",
+        "shckhey"
+      ]
+    },
+    {
+      "frame": "d-...-r",
+      "prefix": "d",
+      "suffix": "r",
+      "count": 473,
+      "share_of_affixed_pct": 1.91,
+      "pmi_all": 2.131,
+      "pmi_odd": 2.13,
+      "pmi_even": 2.131,
+      "mean_slot": 0.515,
+      "top3_words": [
+        "dar",
+        "dair",
+        "dor"
+      ]
+    },
+    {
+      "frame": "qo-...-aiin",
+      "prefix": "qo",
+      "suffix": "aiin",
+      "count": 470,
+      "share_of_affixed_pct": 1.9,
+      "pmi_all": 0.465,
+      "pmi_odd": 0.42,
+      "pmi_even": 0.513,
+      "mean_slot": 0.469,
+      "top3_words": [
+        "qokaiin",
+        "qotaiin",
+        "qodaiin"
+      ]
+    },
+    {
+      "frame": "o-...-ar",
+      "prefix": "o",
+      "suffix": "ar",
+      "count": 430,
+      "share_of_affixed_pct": 1.74,
+      "pmi_all": 0.414,
+      "pmi_odd": 0.449,
+      "pmi_even": 0.381,
+      "mean_slot": 0.579,
+      "top3_words": [
+        "otar",
+        "okar",
+        "odar"
+      ]
+    },
+    {
+      "frame": "o-...-al",
+      "prefix": "o",
+      "suffix": "al",
+      "count": 409,
+      "share_of_affixed_pct": 1.65,
+      "pmi_all": 0.625,
+      "pmi_odd": 0.548,
+      "pmi_even": 0.686,
+      "mean_slot": 0.602,
+      "top3_words": [
+        "okal",
+        "otal",
+        "odal"
+      ]
+    },
+    {
+      "frame": "qo-...-ain",
+      "prefix": "qo",
+      "suffix": "ain",
+      "count": 396,
+      "share_of_affixed_pct": 1.6,
+      "pmi_all": 0.988,
+      "pmi_odd": 1.045,
+      "pmi_even": 0.928,
+      "mean_slot": 0.505,
+      "top3_words": [
+        "qokain",
+        "qotain",
+        "qodain"
+      ]
+    },
+    {
+      "frame": "o-...-ol",
+      "prefix": "o",
+      "suffix": "ol",
+      "count": 390,
+      "share_of_affixed_pct": 1.57,
+      "pmi_all": -0.274,
+      "pmi_odd": -0.084,
+      "pmi_even": -0.51,
+      "mean_slot": 0.503,
+      "top3_words": [
+        "otol",
+        "okol",
+        "okeol"
+      ]
+    }
+  ],
+  "top15_circumfix_frames_by_pmi": [
+    {
+      "frame": "d-...-in",
+      "prefix": "d",
+      "suffix": "in",
+      "count": 1063,
+      "share_of_affixed_pct": 4.29,
+      "pmi_all": 2.659,
+      "pmi_odd": 2.612,
+      "pmi_even": 2.707,
+      "mean_slot": 0.511,
+      "top3_words": [
+        "daiin",
+        "dain",
+        "daiiin"
+      ]
+    },
+    {
+      "frame": "d-...-l",
+      "prefix": "d",
+      "suffix": "l",
+      "count": 329,
+      "share_of_affixed_pct": 1.33,
+      "pmi_all": 2.374,
+      "pmi_odd": 2.339,
+      "pmi_even": 2.409,
+      "mean_slot": 0.613,
+      "top3_words": [
+        "dal",
+        "dol",
+        "dail"
+      ]
+    },
+    {
+      "frame": "d-...-r",
+      "prefix": "d",
+      "suffix": "r",
+      "count": 473,
+      "share_of_affixed_pct": 1.91,
+      "pmi_all": 2.131,
+      "pmi_odd": 2.13,
+      "pmi_even": 2.131,
+      "mean_slot": 0.515,
+      "top3_words": [
+        "dar",
+        "dair",
+        "dor"
+      ]
+    },
+    {
+      "frame": "d-...-m",
+      "prefix": "d",
+      "suffix": "m",
+      "count": 114,
+      "share_of_affixed_pct": 0.46,
+      "pmi_all": 2.042,
+      "pmi_odd": 2.071,
+      "pmi_even": 2.024,
+      "mean_slot": 0.851,
+      "top3_words": [
+        "dam",
+        "daim",
+        "dom"
+      ]
+    },
+    {
+      "frame": "t-...-l",
+      "prefix": "t",
+      "suffix": "l",
+      "count": 69,
+      "share_of_affixed_pct": 0.28,
+      "pmi_all": 1.839,
+      "pmi_odd": 1.477,
+      "pmi_even": 2.111,
+      "mean_slot": 0.357,
+      "top3_words": [
+        "tol",
+        "tal",
+        "talkl"
+      ]
+    },
+    {
+      "frame": "k-...-l",
+      "prefix": "k",
+      "suffix": "l",
+      "count": 67,
+      "share_of_affixed_pct": 0.27,
+      "pmi_all": 1.481,
+      "pmi_odd": 1.46,
+      "pmi_even": 1.501,
+      "mean_slot": 0.548,
+      "top3_words": [
+        "kol",
+        "kal",
+        "kchorl"
+      ]
+    },
+    {
+      "frame": "t-...-r",
+      "prefix": "t",
+      "suffix": "r",
+      "count": 81,
+      "share_of_affixed_pct": 0.33,
+      "pmi_all": 1.304,
+      "pmi_odd": 1.343,
+      "pmi_even": 1.263,
+      "mean_slot": 0.339,
+      "top3_words": [
+        "tar",
+        "tor",
+        "tair"
+      ]
+    },
+    {
+      "frame": "k-...-r",
+      "prefix": "k",
+      "suffix": "r",
+      "count": 100,
+      "share_of_affixed_pct": 0.4,
+      "pmi_all": 1.293,
+      "pmi_odd": 1.277,
+      "pmi_even": 1.309,
+      "mean_slot": 0.491,
+      "top3_words": [
+        "kar",
+        "kor",
+        "kair"
+      ]
+    },
+    {
+      "frame": "k-...-dy",
+      "prefix": "k",
+      "suffix": "dy",
+      "count": 106,
+      "share_of_affixed_pct": 0.43,
+      "pmi_all": 1.262,
+      "pmi_odd": 0.961,
+      "pmi_even": 1.491,
+      "mean_slot": 0.561,
+      "top3_words": [
+        "kedy",
+        "kchdy",
+        "koldy"
+      ]
+    },
+    {
+      "frame": "t-...-dy",
+      "prefix": "t",
+      "suffix": "dy",
+      "count": 81,
+      "share_of_affixed_pct": 0.33,
+      "pmi_all": 1.189,
+      "pmi_odd": 1.168,
+      "pmi_even": 1.207,
+      "mean_slot": 0.508,
+      "top3_words": [
+        "tedy",
+        "tchdy",
+        "tody"
+      ]
+    },
+    {
+      "frame": "k-...-in",
+      "prefix": "k",
+      "suffix": "in",
+      "count": 134,
+      "share_of_affixed_pct": 0.54,
+      "pmi_all": 1.074,
+      "pmi_odd": 1.127,
+      "pmi_even": 1.014,
+      "mean_slot": 0.529,
+      "top3_words": [
+        "kaiin",
+        "kain",
+        "koiin"
+      ]
+    },
+    {
+      "frame": "p-...-ar",
+      "prefix": "p",
+      "suffix": "ar",
+      "count": 57,
+      "share_of_affixed_pct": 0.23,
+      "pmi_all": 1.017,
+      "pmi_odd": 1.119,
+      "pmi_even": 0.912,
+      "mean_slot": 0.131,
+      "top3_words": [
+        "pchedar",
+        "pchar",
+        "pchdar"
+      ]
+    },
+    {
+      "frame": "qo-...-ain",
+      "prefix": "qo",
+      "suffix": "ain",
+      "count": 396,
+      "share_of_affixed_pct": 1.6,
+      "pmi_all": 0.988,
+      "pmi_odd": 1.045,
+      "pmi_even": 0.928,
+      "mean_slot": 0.505,
+      "top3_words": [
+        "qokain",
+        "qotain",
+        "qodain"
+      ]
+    },
+    {
+      "frame": "o-...-am",
+      "prefix": "o",
+      "suffix": "am",
+      "count": 169,
+      "share_of_affixed_pct": 0.68,
+      "pmi_all": 0.86,
+      "pmi_odd": 0.919,
+      "pmi_even": 0.803,
+      "mean_slot": 0.895,
+      "top3_words": [
+        "otam",
+        "okam",
+        "olkam"
+      ]
+    },
+    {
+      "frame": "y-...-ody",
+      "prefix": "y",
+      "suffix": "ody",
+      "count": 69,
+      "share_of_affixed_pct": 0.28,
+      "pmi_all": 0.686,
+      "pmi_odd": 0.626,
+      "pmi_even": 0.747,
+      "mean_slot": 0.399,
+      "top3_words": [
+        "ykeody",
+        "yteody",
+        "ykeeody"
+      ]
+    }
+  ],
+  "headline_metrics": {
+    "pct_tokens_with_circumfix": 79.11,
+    "top25_frames_coverage_pct": 57.62,
+    "top40_frames_coverage_pct": 71.79,
+    "blind_odd_even_pmi_r": 0.9213,
+    "blind_odd_even_pmi_perm_p": 0.001,
+    "top1_pmi_frame": "d-...-in",
+    "top1_pmi_val": 2.659
+  }
+}

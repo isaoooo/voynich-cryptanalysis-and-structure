@@ -279,6 +279,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig59_exp218_220_nomenclator_vs_notation_graphlet_and_crib_dossier.svg",
             "figures/fig60_exp221_223_funcwords_herbal_line1_and_fused_nomenclator.svg",
             "figures/fig61_exp224_226_prefix_align_graduation_and_circumfix_cmi.svg",
+            "figures/fig62_exp227_229_circumfix_inventory_nomenclator_v2_and_dissection.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -346,6 +347,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig59_exp218_220_nomenclator_vs_notation_graphlet_and_crib_dossier.svg",
             "figures/fig60_exp221_223_funcwords_herbal_line1_and_fused_nomenclator.svg",
             "figures/fig61_exp224_226_prefix_align_graduation_and_circumfix_cmi.svg",
+            "figures/fig62_exp227_229_circumfix_inventory_nomenclator_v2_and_dissection.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1165,6 +1167,15 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r226 = json.loads((ROOT / "results/exp226_prepositional_government_prefix_suffix.json").read_text(encoding="utf-8"))
         self.assertGreater(r226["headline_metrics"]["ms408_coreslot_excess_cmi_bits"], 0.12)
         self.assertGreater(r226["headline_metrics"]["ms408_coreslot_z"], 40.0)
+        r227 = json.loads((ROOT / "results/exp227_circumfix_inventory_and_replication.json").read_text(encoding="utf-8"))
+        self.assertGreater(r227["headline_metrics"]["blind_odd_even_pmi_r"], 0.85)
+        self.assertGreater(r227["headline_metrics"]["top40_frames_coverage_pct"], 65.0)
+        r228 = json.loads((ROOT / "results/exp228_compact_circumfix_nomenclator_v2.json").read_text(encoding="utf-8"))
+        self.assertEqual(r228["headline_metrics"]["v2_paradox_of_3"], 3)
+        self.assertLess(r228["headline_metrics"]["v2_max_abs_cohens_d"], r228["headline_metrics"]["v1_max_abs_cohens_d"] * 0.6)
+        r229 = json.loads((ROOT / "results/exp229_circumfix_functional_dissection.json").read_text(encoding="utf-8"))
+        self.assertEqual(r229["headline_metrics"]["n_universal_grammar_frames"], 10)
+        self.assertEqual(r229["headline_metrics"]["n_currier_b_frames"], 5)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

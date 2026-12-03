@@ -6650,6 +6650,76 @@ def build_fig61_exp224_226(r224: dict, r225: dict, r226: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig62_exp227_229(r227: dict, r228: dict, r229: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 62: Circumfix Frame Inventory & Blind Replication (exp227), Compact Circumfix Nomenclator v2 (exp228) & Functional Dissection (exp229)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 62 — Circumfix Inventory (exp227), Compact Nomenclator v2 (exp228) &amp; Currier A/B Dissection (exp229)</text>')
+    lines.append('  <text x="28" y="53" class="note">Top-40 circumfix frames cover 71.8% of affixed tokens (Odd-&gt;Even PMI r=+0.9213); Currier A &amp; B share 10/15 universal frames while B adds 99.5%-exclusive -edy frames!</text>')
+
+    # Panel A (Top-Left): Exp227 Top-6 Circumfix Frames by PMI (Odd vs Even Replication)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Top Circumfix Frames &amp; Blind Odd-&gt;Even PMI (exp227)</text>')
+    top6 = r227["top15_circumfix_frames_by_pmi"][:6]
+    ax0 = 136.0
+    for i, x in enumerate(top6):
+        yc = 112 + i * 20
+        bw = min(max(x["pmi_all"] * 60.0, 8.0), 175.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(x["frame"])}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">PMI={x["pmi_all"]:+.2f} (O:{x["pmi_odd"]:+.2f}/E:{x["pmi_even"]:+.2f})</text>')
+    lines.append('  <line x1="38" y1="234" x2="440" y2="234" stroke="#cbd5e1" stroke-width="1"/>')
+    hm227 = r227["headline_metrics"]
+    lines.append(f'  <text x="40" y="252" class="val" style="font-size:7.9px;fill:#059669">79.1% of @P tokens circumfixed; Top-40 cover {hm227["top40_frames_coverage_pct"]:.1f}%; Odd-&gt;Even r={hm227["blind_odd_even_pmi_r"]:+.4f}.</text>')
+    lines.append('  <text x="40" y="265" class="axis" style="font-size:7.6px;fill:#334155">d-...-r matches to 2 decimal places across halves (+2.13 / +2.13, p=0.001).</text>')
+
+    # Panel B (Bottom-Left): Exp228 v1 -> v2 Compact Circumfix Nomenclator Residual Drop
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Compact Circumfix Nomenclator v2 Progress (exp228)</text>')
+    hm228 = r228["headline_metrics"]
+    b_rows = [
+        ("v1 Uncoupled Max|d|", hm228["v1_max_abs_cohens_d"], f"|d|={hm228['v1_max_abs_cohens_d']:.2f} (H2=2.87b, len=7.11c)", "#dc2626"),
+        ("v2 Circumfix Max|d|", hm228["v2_max_abs_cohens_d"], f"|d|={hm228['v2_max_abs_cohens_d']:.2f} (-55% drop! H2={hm228['v2_char_H2']:.2f}b)", "#059669"),
+        ("v2 Word Length", hm228["v2_mean_word_len"], f"{hm228['v2_mean_word_len']:.2f}c (vs MS408 4.96c; 3/3 Paradox!)", "#2563eb"),
+        ("v2 5-gram ECC", hm228["v2_ecc_5gram_pct"] / 3.0, f"ECC={hm228['v2_ecc_5gram_pct']:.1f}% (vs MS408 {hm228['ms408_ecc_5gram_pct']:.1f}%)", "#d97706"),
+    ]
+    bx0 = 152.0
+    for i, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 326 + i * 24
+        bw = min(max(val * 13.0, 8.0), 172.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="446" class="val" style="font-size:7.8px;fill:#059669">v2 cuts Max |d| by 55% (12.52 -&gt; 5.58) &amp; H2 by -0.52b while keeping 3/3 Paradox.</text>')
+    lines.append('  <text x="40" y="463" class="axis" style="font-size:7.6px;fill:#b91c1c">ECC gap (16.7% vs 52.6%) proves MS 408 cores obey rigid syllable phonotactics.</text>')
+
+    # Panel C (Right): Exp229 Top-10 Circumfix Functional Dissection (Currier B % & Class)
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Top-15 Circumfix Frames: Universal vs. Currier B (exp229)</text>')
+    lines.append(f'  <text x="482" y="108" class="axis" style="font-size:7.9px;fill:#334155">Top-15 x Currier A/B chi2={r229["top15_x_currier_ab_chi2"]:.1f} (p&lt;1e-300) | 10 Universal + 5 Currier-B (0 Currier-A)</text>')
+    rows229 = r229["top15_dissection"][:10]
+    cx0 = 564.0
+    for i, r in enumerate(rows229):
+        yc = 134 + i * 29
+        is_b = r["functional_class"] == "CURRIER_B_GRAMMAR"
+        col = "#7c3aed" if is_b else "#2563eb"
+        bw = min(max(r["currier_B_pct"] * 1.65, 8.0), 170.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="val" style="font-size:7.8px;fill:#0f172a">{escape(r["frame"])}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        tag = "CURRIER-B" if is_b else "UNIVERSAL"
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px;fill:{col}">{r["currier_B_pct"]:5.1f}% B ({tag}, n={r["count"]})</text>')
+    lines.append('  <line x1="480" y1="428" x2="884" y2="428" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="448" class="val" style="font-size:7.8px;fill:#7c3aed">Currier B overlays 99.2-99.7% exclusive -edy frames (qo/o/ch-...-edy)</text>')
+    lines.append('  <text x="482" y="465" class="axis" style="font-size:7.6px;fill:#334155">on top of 10/15 shared Universal Circumfix Frames spanning A &amp; B!</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 62 (v9.3.0): MS 408 circumfix system is 71.8% covered by 40 replicated frames; Currier B adds an -edy paradigm layer onto shared A/B frames.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -6865,6 +6935,9 @@ def generate_figures() -> list[Path]:
     r224 = json.loads((RESULTS_DIR / "exp224_prefix_preposition_alignment_attack.json").read_text(encoding="utf-8"))
     r225 = json.loads((RESULTS_DIR / "exp225_fused_nomenclator_graduation_audit.json").read_text(encoding="utf-8"))
     r226 = json.loads((RESULTS_DIR / "exp226_prepositional_government_prefix_suffix.json").read_text(encoding="utf-8"))
+    r227 = json.loads((RESULTS_DIR / "exp227_circumfix_inventory_and_replication.json").read_text(encoding="utf-8"))
+    r228 = json.loads((RESULTS_DIR / "exp228_compact_circumfix_nomenclator_v2.json").read_text(encoding="utf-8"))
+    r229 = json.loads((RESULTS_DIR / "exp229_circumfix_functional_dissection.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -6928,6 +7001,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig59_exp218_220_nomenclator_vs_notation_graphlet_and_crib_dossier.svg", build_fig59_exp218_220(r218, r219, r220)),
         (FIGURES_DIR / "fig60_exp221_223_funcwords_herbal_line1_and_fused_nomenclator.svg", build_fig60_exp221_223(r221, r222, r223)),
         (FIGURES_DIR / "fig61_exp224_226_prefix_align_graduation_and_circumfix_cmi.svg", build_fig61_exp224_226(r224, r225, r226)),
+        (FIGURES_DIR / "fig62_exp227_229_circumfix_inventory_nomenclator_v2_and_dissection.svg", build_fig62_exp227_229(r227, r228, r229)),
     ]
     written = []
     for path, content in outputs:

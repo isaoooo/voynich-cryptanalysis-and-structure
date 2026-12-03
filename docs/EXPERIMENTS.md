@@ -1,6 +1,6 @@
-# Complete Technical Experiment Catalog (`exp1`–`exp226` & `Fig. 1`–`Fig. 61`, `v9.2.0`)
+# Complete Technical Experiment Catalog (`exp1`–`exp229` & `Fig. 1`–`Fig. 62`, `v9.3.0`)
 
-> **Navigation**: For a concise 1-page overview of the repository, core claims, holdout benchmark, and quick-start commands, see **[../README.md](../README.md)**. For the standing external-research leaderboard, see **[../EXTERNAL_ARENA.md](../EXTERNAL_ARENA.md)**; for an interactive browser explorer, see **[index.html](index.html)**; for the plain-Japanese continuation guide (Ch. 23–64), see **[PLAIN_GUIDE_JA.md](PLAIN_GUIDE_JA.md)**; for the submission-ready LaTeX preprint, see **[../paper/main.tex](../paper/main.tex)**; for a bilingual 5-minute executive summary, see **[../SUMMARY.md](../SUMMARY.md)**; for prior-art attribution, see **[../PRIOR_ART_AND_NOVELTY.md](../PRIOR_ART_AND_NOVELTY.md)**; and for the auto-generated comparative benchmark tables, see **[../BENCHMARK.md](../BENCHMARK.md)**. Synthetic `"workshop"` and `"apothecary ledger"` generators throughout `exp41`–`exp226` serve strictly as **century-agnostic formal sufficiency probes**, not historical identifications.
+> **Navigation**: For a concise 1-page overview of the repository, core claims, holdout benchmark, and quick-start commands, see **[../README.md](../README.md)**. For the standing external-research leaderboard, see **[../EXTERNAL_ARENA.md](../EXTERNAL_ARENA.md)**; for an interactive browser explorer, see **[index.html](index.html)**; for the plain-Japanese continuation guide (Ch. 23–65), see **[PLAIN_GUIDE_JA.md](PLAIN_GUIDE_JA.md)**; for the submission-ready LaTeX preprint, see **[../paper/main.tex](../paper/main.tex)**; for a bilingual 5-minute executive summary, see **[../SUMMARY.md](../SUMMARY.md)**; for prior-art attribution, see **[../PRIOR_ART_AND_NOVELTY.md](../PRIOR_ART_AND_NOVELTY.md)**; and for the auto-generated comparative benchmark tables, see **[../BENCHMARK.md](../BENCHMARK.md)**. Synthetic `"workshop"` and `"apothecary ledger"` generators throughout `exp41`–`exp229` serve strictly as **century-agnostic formal sufficiency probes**, not historical identifications.
 
 ---
 
@@ -996,3 +996,17 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Remarkably, **MS 408 `@P` exhibits `+0.1608b (z = +85.72, p = 0.002)` holding exact peeled core constant, and `+0.1597b (z = +63.47, p = 0.002)` holding BOTH exact peeled core AND exact line slot (`0..4`) constant (`99.3%` retention, `4.1x` Latin!)** — proving MS 408 prefixes and suffixes form tightly coupled **circumfix / paradigm frames** (`qo-...-edy`, `d-...-aiin`, `ch-...-ol`), explaining the exact missing mechanism for low `char_H2` and `52.6%` ECC!
 
 ![Figure 61 — Prefix Alignment, Nomenclator Graduation Audit & Circumfix Government CMI](../figures/fig61_exp224_226_prefix_align_graduation_and_circumfix_cmi.svg)
+
+---
+
+### 61. Circumfix Frame Inventory, Compact Circumfix Nomenclator v2 & Currier A/B Dissection (`exp227`–`exp229`, `v9.3.0`)
+
+- **Complete Circumfix Frame Inventory & Blind Replication (`src/exp227_circumfix_inventory_and_replication.py`)**:
+  - Across all MS 408 `@P` tokens (`len >= 3`), **`79.11%`** carry a `(Prefix, Suffix)` circumfix frame. The Top-25 frames cover `57.62%` and Top-40 cover **`71.79%`** of all circumfixed tokens.
+  - The full Prefix × Suffix PMI matrix replicates blindly from Odd Quires to Held-Out Even Quires at **`Spearman r = +0.9213 (1,000x perm p = 0.001)`**, led by `d-...-in` (`n = 1,063`, `PMI = +2.66`), `d-...-l` (`+2.37`), `d-...-r` (`Odd +2.13 / Even +2.13`), and `d-...-m` (`+2.04`, `slot = 0.85`).
+- **2nd-Generation Compact Circumfix-Coupled Nomenclator (`src/exp228_compact_circumfix_nomenclator_v2.py`)**:
+  - Upgrading the *Macer* Latin Nomenclator with Zipf-compact Voynich-phonotactic cores + slot-conditioned circumfix frames **cuts `max |Cohen's d|` by `55%` (`12.52 -> 5.58`)**, lowers `char_H2` (`2.873b -> 2.354b`), shortens `mean_word_len` (`7.11c -> 6.19c`), and maintains **`3 / 3` Paradox**. Its remaining 5-gram ECC gap (`16.67%` vs. MS 408 `52.56%`) demonstrates that MS 408's internal cores also obey rigid low-entropy syllable phonotactics.
+- **Functional Dissection of Top-15 Circumfix Frames (`src/exp229_circumfix_functional_dissection.py`)**:
+  - Contingency analysis across Currier A vs. B (`chi2 = 2,283.2, p < 1e-300`) reveals **`10 / 15` Universal Grammar Frames** shared across both dialects and all sections (`d-...-in`, `ch-...-y`, `ch-...-ey`, `o-...-aiin`, `ch-...-ol`, `H_sec = 1.74–1.97b`) alongside **`5 / 15` Currier-B Frames** dominated by `99.2%–99.7%` Currier-B-exclusive `-edy` circumfixes (`qo-...-edy 99.7%`, `o-...-edy 99.5%`, `ch-...-edy 99.2%`) and `0 / 15` Currier-A-exclusive frames.
+
+![Figure 62 — Circumfix Frame Inventory, Compact Circumfix Nomenclator v2 & Currier A/B Dissection](../figures/fig62_exp227_229_circumfix_inventory_nomenclator_v2_and_dissection.svg)
