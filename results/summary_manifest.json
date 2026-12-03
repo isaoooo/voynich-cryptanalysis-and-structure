@@ -1,5 +1,5 @@
 {
-  "version": "15.7.0",
+  "version": "15.8.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -534,6 +534,10 @@
     "exp422_lf_left_odd_even_r": 0.5251,
     "exp423_3section_triangle_or": 24.32,
     "exp424_lc_global_hapax_pct": 92.86,
-    "exp424_lc_mean_len": 7.21
+    "exp424_lc_mean_len": 7.21,
+    "exp425_rare_med_triangle_or": 10.24,
+    "exp426_shelf_root_canopy_r": 0.2308,
+    "exp427_q20_2chan_odd_even_r": 1.0,
+    "exp427_proc_to_proc_obs": 0.4911
   }
 }

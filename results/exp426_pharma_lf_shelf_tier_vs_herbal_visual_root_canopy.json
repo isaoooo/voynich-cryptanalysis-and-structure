@@ -1,0 +1,48 @@
+{
+  "experiment": "Exp426",
+  "n_top_only_Lf": 57,
+  "n_bot_only_Lf": 62,
+  "n_scribe1_herbalA_folios": 87,
+  "herbal_visual_coupling": {
+    "top_minus_bot_Lf_vs_vertical_paint_centroid": {
+      "spearman_r": 0.1922,
+      "p_value": 0.0744
+    },
+    "top_minus_bot_Lf_vs_root_to_canopy_ratio": {
+      "spearman_r": 0.2308,
+      "p_value": 0.0315
+    }
+  },
+  "pharma_top_vs_bottom_shelf_5dial_shifts": {
+    "P:o": {
+      "top_pct": 49.2,
+      "bot_pct": 47.0,
+      "odds_ratio": 1.094,
+      "fisher_p": 0.8608
+    },
+    "V:o": {
+      "top_pct": 60.3,
+      "bot_pct": 53.0,
+      "odds_ratio": 1.346,
+      "fisher_p": 0.4781
+    },
+    "V:a": {
+      "top_pct": 23.8,
+      "bot_pct": 13.6,
+      "odds_ratio": 1.979,
+      "fisher_p": 0.1758
+    },
+    "V:e": {
+      "top_pct": 9.5,
+      "bot_pct": 22.7,
+      "odds_ratio": 0.358,
+      "fisher_p": 0.0562
+    },
+    "S:y": {
+      "top_pct": 15.9,
+      "bot_pct": 12.1,
+      "odds_ratio": 1.368,
+      "fisher_p": 0.6158
+    }
+  }
+}

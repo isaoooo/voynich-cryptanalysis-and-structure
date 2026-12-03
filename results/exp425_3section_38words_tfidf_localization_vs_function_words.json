@@ -1,0 +1,152 @@
+{
+  "experiment": "Exp425",
+  "freq_controlled_rare_medium_le30_triangle": {
+    "n_lf_le30": 100,
+    "both_Herbal_and_Q20": 16,
+    "Q20_only": 10,
+    "Herbal_only": 10,
+    "neither": 64,
+    "odds_ratio": 10.24,
+    "fisher_p": 5.984e-06
+  },
+  "frequency_matched_herbal_localization": {
+    "n_tri_words_ge3": 28,
+    "tri_mean_herbal_burst_ratio": 1.3044,
+    "freq_matched_bg_mean_burst_ratio": 1.3359,
+    "mw_p_two_sided": 0.4556
+  },
+  "top12_localized_triangle_ingredients_df_le25": [
+    {
+      "word": "okar",
+      "global_count": 135,
+      "herbal_count": 31,
+      "herbal_df_folios": 15,
+      "q20_count": 41,
+      "herbal_burst_ratio": 2.067,
+      "herbal_hhi": 0.0864,
+      "top_herbal_folio": "f33v(4x)",
+      "five_dial": "P:o|G:k|V:o|RF:k|S:ar"
+    },
+    {
+      "word": "olky",
+      "global_count": 22,
+      "herbal_count": 3,
+      "herbal_df_folios": 2,
+      "q20_count": 1,
+      "herbal_burst_ratio": 1.5,
+      "herbal_hhi": 0.5556,
+      "top_herbal_folio": "f39v(2x)",
+      "five_dial": "P:o|G:k|V:o|RF:f|S:y"
+    },
+    {
+      "word": "otar",
+      "global_count": 146,
+      "herbal_count": 21,
+      "herbal_df_folios": 16,
+      "q20_count": 59,
+      "herbal_burst_ratio": 1.312,
+      "herbal_hhi": 0.0839,
+      "top_herbal_folio": "f48v(4x)",
+      "five_dial": "P:o|G:t|V:o|RF:t|S:ar"
+    },
+    {
+      "word": "char",
+      "global_count": 84,
+      "herbal_count": 32,
+      "herbal_df_folios": 25,
+      "q20_count": 32,
+      "herbal_burst_ratio": 1.28,
+      "herbal_hhi": 0.0449,
+      "top_herbal_folio": "f1v(2x)",
+      "five_dial": "P:ch|G:NONE|V:NONE|RF:h|S:ar"
+    },
+    {
+      "word": "otol",
+      "global_count": 80,
+      "herbal_count": 29,
+      "herbal_df_folios": 24,
+      "q20_count": 10,
+      "herbal_burst_ratio": 1.208,
+      "herbal_hhi": 0.0464,
+      "top_herbal_folio": "f5v(2x)",
+      "five_dial": "P:o|G:t|V:o|RF:t|S:ol"
+    },
+    {
+      "word": "choky",
+      "global_count": 40,
+      "herbal_count": 21,
+      "herbal_df_folios": 18,
+      "q20_count": 3,
+      "herbal_burst_ratio": 1.167,
+      "herbal_hhi": 0.0612,
+      "top_herbal_folio": "f44r(2x)",
+      "five_dial": "P:ch|G:k|V:o|RF:o|S:y"
+    },
+    {
+      "word": "oldy",
+      "global_count": 30,
+      "herbal_count": 7,
+      "herbal_df_folios": 6,
+      "q20_count": 2,
+      "herbal_burst_ratio": 1.167,
+      "herbal_hhi": 0.1837,
+      "top_herbal_folio": "f13r(2x)",
+      "five_dial": "P:o|G:NONE|V:o|RF:f|S:dy"
+    },
+    {
+      "word": "ain",
+      "global_count": 112,
+      "herbal_count": 14,
+      "herbal_df_folios": 12,
+      "q20_count": 56,
+      "herbal_burst_ratio": 1.167,
+      "herbal_hhi": 0.0918,
+      "top_herbal_folio": "f39v(2x)",
+      "five_dial": "P:NONE|G:NONE|V:a|RF:i|S:n"
+    },
+    {
+      "word": "am",
+      "global_count": 86,
+      "herbal_count": 15,
+      "herbal_df_folios": 13,
+      "q20_count": 28,
+      "herbal_burst_ratio": 1.154,
+      "herbal_hhi": 0.0844,
+      "top_herbal_folio": "f48v(2x)",
+      "five_dial": "P:NONE|G:NONE|V:a|RF:m|S:NONE"
+    },
+    {
+      "word": "okol",
+      "global_count": 77,
+      "herbal_count": 23,
+      "herbal_df_folios": 20,
+      "q20_count": 8,
+      "herbal_burst_ratio": 1.15,
+      "herbal_hhi": 0.0548,
+      "top_herbal_folio": "f6v(2x)",
+      "five_dial": "P:o|G:k|V:o|RF:k|S:ol"
+    },
+    {
+      "word": "chos",
+      "global_count": 39,
+      "herbal_count": 9,
+      "herbal_df_folios": 8,
+      "q20_count": 11,
+      "herbal_burst_ratio": 1.125,
+      "herbal_hhi": 0.1358,
+      "top_herbal_folio": "f27r(2x)",
+      "five_dial": "P:ch|G:NONE|V:o|RF:s|S:s"
+    },
+    {
+      "word": "dary",
+      "global_count": 23,
+      "herbal_count": 9,
+      "herbal_df_folios": 8,
+      "q20_count": 4,
+      "herbal_burst_ratio": 1.125,
+      "herbal_hhi": 0.1358,
+      "top_herbal_folio": "f43v(2x)",
+      "five_dial": "P:d|G:NONE|V:a|RF:f|S:ry"
+    }
+  ]
+}

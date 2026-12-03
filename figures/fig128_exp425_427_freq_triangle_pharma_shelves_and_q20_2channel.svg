@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 128: Frequency-Controlled 3-Section Triangle (Exp425), Pharma Shelf vs Herbal Root/Canopy (Exp426) &amp; Q20 Two-Channel PROC/MAT Structure (Exp427)">
+  <title>Figure 128: Frequency-Controlled 3-Section Triangle (Exp425), Pharma Shelf vs Herbal Root/Canopy (Exp426) &amp; Q20 Two-Channel PROC/MAT Structure (Exp427)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 128 — Freq-Controlled Triangle (Exp425), Pharma Shelves vs. Visuals (Exp426) &amp; Q20 2-Channel PROC/MAT (Exp427)</text>
+  <text x="28" y="53" class="note">Rare/med (&lt;=30) 3-section triangle survives (OR=10.24, p=6.0e-6); Top-shelf Lf tracks Herbal root/canopy (r=+0.231, p=0.032); Q20 PROC/MAT 3x3 replicates at r=+1.000!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Rare/Med (&lt;=30) 3-Section Triangle Control (Exp425)</text>
+  <text x="178.0" y="126" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Rare Lf in Q20 -&gt; Herbal</text>
+  <rect x="186.0" y="117" width="94.4" height="10" rx="2" fill="#059669"/>
+  <text x="285.4" y="126" class="val" style="font-size:7.0px">61.5% (16/26 in Herbal!)</text>
+  <text x="178.0" y="160" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Rare Lf NOT Q20 -&gt; Herb</text>
+  <rect x="186.0" y="151" width="20.7" height="10" rx="2" fill="#94a3b8"/>
+  <text x="211.7" y="160" class="val" style="font-size:7.0px">13.5% (10/74 in Herbal)</text>
+  <text x="40" y="198" class="val" style="font-size:7.3px;fill:#059669">• Survives strict rare/med filter (&lt;=30): OR=10.24, p=5.98e-06!</text>
+  <text x="40" y="224" class="axis" style="font-size:7.1px;fill:#1e293b">• Localized (df&lt;=25): okar(f33v(4x)), olky(f39v(2x)), otar(f48v(4x)), char(f1v(2x))</text>
+  <text x="40" y="246" class="axis" style="font-size:7.1px;fill:#475569">• Freq-matched burstiness: Tri 1.304 vs Bg 1.336 (p=0.456 ns)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Pharma Top/Bot Shelf Lf vs. Herbal Visuals (Exp426)</text>
+  <text x="178.0" y="340" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">vs Root/Canopy Ratio</text>
+  <rect x="186.0" y="331" width="72.5" height="10" rx="2" fill="#059669"/>
+  <text x="263.5" y="340" class="val" style="font-size:7.0px">r=+0.2308 (p=0.0315!)</text>
+  <text x="178.0" y="376" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">vs Vertical Centroid</text>
+  <rect x="186.0" y="367" width="60.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="251.4" y="376" class="val" style="font-size:7.0px">r=+0.1922 (p=0.0744)</text>
+  <text x="40" y="420" class="axis" style="font-size:7.2px;fill:#1e293b">• Controlled within n=87 Scribe-1 Currier-A Herbal folios!</text>
+  <text x="40" y="444" class="axis" style="font-size:7.1px;fill:#475569">• Top-shelf Pharma Lf words map onto more root-heavy Herbal drawings</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Q20 2-Channel PROC vs. MAT Grammar (Exp427)</text>
+  <text x="608.0" y="132" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">PROC -&gt; PROC (obs)</text>
+  <rect x="616.0" y="123" width="90.0" height="10" rx="2" fill="#059669"/>
+  <text x="711.0" y="132" class="val" style="font-size:6.9px">49.1% vs null 40.8% (p=0.0010!)</text>
+  <text x="608.0" y="168" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MAT -&gt; PROC (obs)</text>
+  <rect x="616.0" y="159" width="53.6" height="10" rx="2" fill="#dc2626"/>
+  <text x="674.6" y="168" class="val" style="font-size:6.9px">29.3% vs null 34.1% (REPEL p=0.0010!)</text>
+  <text x="482" y="212" class="val" style="font-size:7.4px;fill:#2563eb">• Blind Odd-&gt;Even 3x3 Replication: Spearman r = +1.0000 (EXACT 9/9!)</text>
+  <text x="482" y="244" class="val" style="font-size:7.2px;fill:#1e293b">Paragraph Quintile Trajectory (Q1 Start -&gt; Q5 End):</text>
+  <text x="518" y="272" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Q1</text>
+  <rect x="526" y="263" width="95.3" height="9" rx="2" fill="#2563eb"/>
+  <text x="625.3" y="272" class="val" style="font-size:6.8px;fill:#2563eb">PROC 39.0%</text>
+  <rect x="706" y="263" width="46.9" height="9" rx="2" fill="#059669"/>
+  <text x="756.9" y="272" class="val" style="font-size:6.8px;fill:#059669">MAT 13.4%</text>
+  <text x="518" y="302" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Q2</text>
+  <rect x="526" y="293" width="93.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="623.6" y="302" class="val" style="font-size:6.8px;fill:#2563eb">PROC 38.3%</text>
+  <rect x="706" y="293" width="43.8" height="9" rx="2" fill="#059669"/>
+  <text x="753.8" y="302" class="val" style="font-size:6.8px;fill:#059669">MAT 12.5%</text>
+  <text x="518" y="332" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Q3</text>
+  <rect x="526" y="323" width="93.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="623.6" y="332" class="val" style="font-size:6.8px;fill:#2563eb">PROC 38.3%</text>
+  <rect x="706" y="323" width="41.2" height="9" rx="2" fill="#059669"/>
+  <text x="751.2" y="332" class="val" style="font-size:6.8px;fill:#059669">MAT 11.8%</text>
+  <text x="518" y="362" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Q4</text>
+  <rect x="526" y="353" width="88.5" height="9" rx="2" fill="#2563eb"/>
+  <text x="618.5" y="362" class="val" style="font-size:6.8px;fill:#2563eb">PROC 36.2%</text>
+  <rect x="706" y="353" width="49.1" height="9" rx="2" fill="#059669"/>
+  <text x="759.1" y="362" class="val" style="font-size:6.8px;fill:#059669">MAT 14.0%</text>
+  <text x="518" y="392" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Q5</text>
+  <rect x="526" y="383" width="82.2" height="9" rx="2" fill="#2563eb"/>
+  <text x="612.2" y="392" class="val" style="font-size:6.8px;fill:#2563eb">PROC 33.6%</text>
+  <rect x="706" y="383" width="50.5" height="9" rx="2" fill="#059669"/>
+  <text x="760.5" y="392" class="val" style="font-size:6.8px;fill:#059669">MAT 14.4%</text>
+  <text x="482" y="434" class="axis" style="font-size:7.1px;fill:#1e293b">• PROC (-edy/qo-) drops 39.0% -&gt; 33.6% while MAT (Lf/-ar/-al) rises</text>
+  <text x="482" y="452" class="axis" style="font-size:7.1px;fill:#475569">  to 14.4% in Q5 — two segregated, blind-reproducible recipe channels.</text>
+  <text x="28" y="498" class="note">v15.8.0 (Exp425-427): Rare/med triangle OR=10.24 (p=6.0e-6); Top-shelf Lf tracks Herbal root/canopy (p=0.032); Q20 PROC/MAT 3x3 replicates r=+1.000 (0 plaintext).</text>
+</svg>

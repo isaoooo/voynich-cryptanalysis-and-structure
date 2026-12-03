@@ -1,0 +1,69 @@
+{
+  "experiment": "Exp427",
+  "channel_shares_all_q20": {
+    "PROC_pct": 37.14,
+    "MAT_pct": 13.22,
+    "OTHER_pct": 49.64
+  },
+  "blind_odd_even_3x3_replication": {
+    "spearman_r": 1.0,
+    "p_value": 0.0
+  },
+  "within_line_transition_vs_1000x_shuffle": {
+    "PROC_to_PROC_obs": 0.4911,
+    "PROC_to_PROC_null": 0.4085,
+    "PROC_to_PROC_perm_p_gt": 0.001,
+    "MAT_to_PROC_obs": 0.2926,
+    "MAT_to_PROC_null": 0.3412,
+    "MAT_to_PROC_perm_p_lt": 0.001,
+    "matrix_3x3_all": [
+      [
+        0.4911,
+        0.1037,
+        0.4053
+      ],
+      [
+        0.2926,
+        0.1573,
+        0.5501
+      ],
+      [
+        0.3278,
+        0.1429,
+        0.5293
+      ]
+    ]
+  },
+  "paragraph_quintile_progression": [
+    {
+      "quintile": "Q1",
+      "PROC_pct": 38.98,
+      "MAT_pct": 13.39,
+      "OTHER_pct": 47.63
+    },
+    {
+      "quintile": "Q2",
+      "PROC_pct": 38.31,
+      "MAT_pct": 12.52,
+      "OTHER_pct": 49.17
+    },
+    {
+      "quintile": "Q3",
+      "PROC_pct": 38.31,
+      "MAT_pct": 11.78,
+      "OTHER_pct": 49.91
+    },
+    {
+      "quintile": "Q4",
+      "PROC_pct": 36.19,
+      "MAT_pct": 14.04,
+      "OTHER_pct": 49.77
+    },
+    {
+      "quintile": "Q5",
+      "PROC_pct": 33.61,
+      "MAT_pct": 14.44,
+      "OTHER_pct": 51.95
+    }
+  ]
+}

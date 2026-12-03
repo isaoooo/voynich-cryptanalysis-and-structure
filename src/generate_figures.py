@@ -11929,6 +11929,89 @@ def build_fig127_exp422_424(r422: dict, r423: dict, r424: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig128_exp425_427(r425: dict, r426: dict, r427: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 128: Frequency-Controlled 3-Section Triangle (Exp425), Pharma Shelf vs Herbal Root/Canopy (Exp426) & Q20 Two-Channel PROC/MAT Structure (Exp427)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 128 — Freq-Controlled Triangle (Exp425), Pharma Shelves vs. Visuals (Exp426) &amp; Q20 2-Channel PROC/MAT (Exp427)</text>')
+    lines.append('  <text x="28" y="53" class="note">Rare/med (&lt;=30) 3-section triangle survives (OR=10.24, p=6.0e-6); Top-shelf Lf tracks Herbal root/canopy (r=+0.231, p=0.032); Q20 PROC/MAT 3x3 replicates at r=+1.000!</text>')
+
+    # Panel A (Top-Left): Exp425 Frequency-Controlled Rare/Medium 3-Section Triangle
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Rare/Med (&lt;=30) 3-Section Triangle Control (Exp425)</text>')
+    fc = r425["freq_controlled_rare_medium_le30_triangle"]
+    fl = r425["frequency_matched_herbal_localization"]
+    p_in = fc["both_Herbal_and_Q20"] / max(fc["both_Herbal_and_Q20"] + fc["Q20_only"], 1) * 100.0
+    p_out = fc["Herbal_only"] / max(fc["Herbal_only"] + fc["neither"], 1) * 100.0
+    a_rows = [
+        ("Rare Lf in Q20 -> Herbal", p_in, f"{p_in:.1f}% ({fc['both_Herbal_and_Q20']}/{fc['both_Herbal_and_Q20']+fc['Q20_only']} in Herbal!)", "#059669"),
+        ("Rare Lf NOT Q20 -> Herb", p_out, f"{p_out:.1f}% ({fc['Herbal_only']}/{fc['Herbal_only']+fc['neither']} in Herbal)", "#94a3b8"),
+    ]
+    ax0 = 186.0
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 122 + idx * 34
+        bw = min(max((pct / 75.0) * 115.0, 8.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="198" class="val" style="font-size:7.3px;fill:#059669">• Survives strict rare/med filter (&lt;=30): OR={fc["odds_ratio"]:.2f}, p={fc["fisher_p"]:.2e}!</text>')
+    top_loc = ", ".join(f"{x['word']}({x['top_herbal_folio']})" for x in r425["top12_localized_triangle_ingredients_df_le25"][:4])
+    lines.append(f'  <text x="40" y="224" class="axis" style="font-size:7.1px;fill:#1e293b">• Localized (df&lt;=25): {escape(top_loc)}</text>')
+    lines.append(f'  <text x="40" y="246" class="axis" style="font-size:7.1px;fill:#475569">• Freq-matched burstiness: Tri {fl["tri_mean_herbal_burst_ratio"]:.3f} vs Bg {fl["freq_matched_bg_mean_burst_ratio"]:.3f} (p={fl["mw_p_two_sided"]:.3f} ns)</text>')
+
+    # Panel B (Bottom-Left): Exp426 Pharma Shelf Tier vs Scribe-1 Herbal-A Visuals
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Pharma Top/Bot Shelf Lf vs. Herbal Visuals (Exp426)</text>')
+    hv = r426["herbal_visual_coupling"]
+    b_rows = [
+        ("vs Root/Canopy Ratio", hv["top_minus_bot_Lf_vs_root_to_canopy_ratio"]["spearman_r"], f"r={hv['top_minus_bot_Lf_vs_root_to_canopy_ratio']['spearman_r']:+.4f} (p={hv['top_minus_bot_Lf_vs_root_to_canopy_ratio']['p_value']:.4f}!)", "#059669"),
+        ("vs Vertical Centroid", hv["top_minus_bot_Lf_vs_vertical_paint_centroid"]["spearman_r"], f"r={hv['top_minus_bot_Lf_vs_vertical_paint_centroid']['spearman_r']:+.4f} (p={hv['top_minus_bot_Lf_vs_vertical_paint_centroid']['p_value']:.4f})", "#2563eb"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 336 + idx * 36
+        bw = min(max((abs(rv) / 0.35) * 110.0, 8.0), 110.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="420" class="axis" style="font-size:7.2px;fill:#1e293b">• Controlled within n={r426["n_scribe1_herbalA_folios"]} Scribe-1 Currier-A Herbal folios!</text>')
+    lines.append('  <text x="40" y="444" class="axis" style="font-size:7.1px;fill:#475569">• Top-shelf Pharma Lf words map onto more root-heavy Herbal drawings</text>')
+
+    # Panel C (Right): Exp427 Q20 Two-Channel PROC vs MAT Alternation & Quintiles
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Q20 2-Channel PROC vs. MAT Grammar (Exp427)</text>')
+    wl = r427["within_line_transition_vs_1000x_shuffle"]
+    bx0 = 616.0
+    c_rows = [
+        ("PROC -> PROC (obs)", wl["PROC_to_PROC_obs"] * 100.0, f"{wl['PROC_to_PROC_obs']*100:.1f}% vs null {wl['PROC_to_PROC_null']*100:.1f}% (p={wl['PROC_to_PROC_perm_p_gt']:.4f}!)", "#059669"),
+        ("MAT -> PROC (obs)", wl["MAT_to_PROC_obs"] * 100.0, f"{wl['MAT_to_PROC_obs']*100:.1f}% vs null {wl['MAT_to_PROC_null']*100:.1f}% (REPEL p={wl['MAT_to_PROC_perm_p_lt']:.4f}!)", "#dc2626"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(c_rows):
+        yc = 128 + idx * 36
+        bw = min(max((pct / 60.0) * 110.0, 8.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="212" class="val" style="font-size:7.4px;fill:#2563eb">• Blind Odd-&gt;Even 3x3 Replication: Spearman r = {r427["blind_odd_even_3x3_replication"]["spearman_r"]:+.4f} (EXACT 9/9!)</text>')
+    lines.append('  <text x="482" y="244" class="val" style="font-size:7.2px;fill:#1e293b">Paragraph Quintile Trajectory (Q1 Start -&gt; Q5 End):</text>')
+    for idx, q in enumerate(r427["paragraph_quintile_progression"]):
+        yc = 268 + idx * 30
+        pw = min(max((q["PROC_pct"] / 45.0) * 110.0, 6.0), 110.0)
+        mw = min(max((q["MAT_pct"] / 20.0) * 70.0, 6.0), 70.0)
+        lines.append(f'  <text x="518" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{q["quintile"]}</text>')
+        lines.append(f'  <rect x="526" y="{yc - 5}" width="{pw:.1f}" height="9" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{526 + pw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px;fill:#2563eb">PROC {q["PROC_pct"]:.1f}%</text>')
+        lines.append(f'  <rect x="706" y="{yc - 5}" width="{mw:.1f}" height="9" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{706 + mw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px;fill:#059669">MAT {q["MAT_pct"]:.1f}%</text>')
+    lines.append('  <text x="482" y="434" class="axis" style="font-size:7.1px;fill:#1e293b">• PROC (-edy/qo-) drops 39.0% -&gt; 33.6% while MAT (Lf/-ar/-al) rises</text>')
+    lines.append('  <text x="482" y="452" class="axis" style="font-size:7.1px;fill:#475569">  to 14.4% in Q5 — two segregated, blind-reproducible recipe channels.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.8.0 (Exp425-427): Rare/med triangle OR=10.24 (p=6.0e-6); Top-shelf Lf tracks Herbal root/canopy (p=0.032); Q20 PROC/MAT 3x3 replicates r=+1.000 (0 plaintext).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def build_fig119_exp399_400(r399: dict, r400: dict) -> str:
     w, h = 920, 515
     lines = _svg_header(
@@ -12626,6 +12709,89 @@ def build_fig127_exp422_424(r422: dict, r423: dict, r424: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig128_exp425_427(r425: dict, r426: dict, r427: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 128: Frequency-Controlled 3-Section Triangle (Exp425), Pharma Shelf vs Herbal Root/Canopy (Exp426) & Q20 Two-Channel PROC/MAT Structure (Exp427)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 128 — Freq-Controlled Triangle (Exp425), Pharma Shelves vs. Visuals (Exp426) &amp; Q20 2-Channel PROC/MAT (Exp427)</text>')
+    lines.append('  <text x="28" y="53" class="note">Rare/med (&lt;=30) 3-section triangle survives (OR=10.24, p=6.0e-6); Top-shelf Lf tracks Herbal root/canopy (r=+0.231, p=0.032); Q20 PROC/MAT 3x3 replicates at r=+1.000!</text>')
+
+    # Panel A (Top-Left): Exp425 Frequency-Controlled Rare/Medium 3-Section Triangle
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Rare/Med (&lt;=30) 3-Section Triangle Control (Exp425)</text>')
+    fc = r425["freq_controlled_rare_medium_le30_triangle"]
+    fl = r425["frequency_matched_herbal_localization"]
+    p_in = fc["both_Herbal_and_Q20"] / max(fc["both_Herbal_and_Q20"] + fc["Q20_only"], 1) * 100.0
+    p_out = fc["Herbal_only"] / max(fc["Herbal_only"] + fc["neither"], 1) * 100.0
+    a_rows = [
+        ("Rare Lf in Q20 -> Herbal", p_in, f"{p_in:.1f}% ({fc['both_Herbal_and_Q20']}/{fc['both_Herbal_and_Q20']+fc['Q20_only']} in Herbal!)", "#059669"),
+        ("Rare Lf NOT Q20 -> Herb", p_out, f"{p_out:.1f}% ({fc['Herbal_only']}/{fc['Herbal_only']+fc['neither']} in Herbal)", "#94a3b8"),
+    ]
+    ax0 = 186.0
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 122 + idx * 34
+        bw = min(max((pct / 75.0) * 115.0, 8.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="198" class="val" style="font-size:7.3px;fill:#059669">• Survives strict rare/med filter (&lt;=30): OR={fc["odds_ratio"]:.2f}, p={fc["fisher_p"]:.2e}!</text>')
+    top_loc = ", ".join(f"{x['word']}({x['top_herbal_folio']})" for x in r425["top12_localized_triangle_ingredients_df_le25"][:4])
+    lines.append(f'  <text x="40" y="224" class="axis" style="font-size:7.1px;fill:#1e293b">• Localized (df&lt;=25): {escape(top_loc)}</text>')
+    lines.append(f'  <text x="40" y="246" class="axis" style="font-size:7.1px;fill:#475569">• Freq-matched burstiness: Tri {fl["tri_mean_herbal_burst_ratio"]:.3f} vs Bg {fl["freq_matched_bg_mean_burst_ratio"]:.3f} (p={fl["mw_p_two_sided"]:.3f} ns)</text>')
+
+    # Panel B (Bottom-Left): Exp426 Pharma Shelf Tier vs Scribe-1 Herbal-A Visuals
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Pharma Top/Bot Shelf Lf vs. Herbal Visuals (Exp426)</text>')
+    hv = r426["herbal_visual_coupling"]
+    b_rows = [
+        ("vs Root/Canopy Ratio", hv["top_minus_bot_Lf_vs_root_to_canopy_ratio"]["spearman_r"], f"r={hv['top_minus_bot_Lf_vs_root_to_canopy_ratio']['spearman_r']:+.4f} (p={hv['top_minus_bot_Lf_vs_root_to_canopy_ratio']['p_value']:.4f}!)", "#059669"),
+        ("vs Vertical Centroid", hv["top_minus_bot_Lf_vs_vertical_paint_centroid"]["spearman_r"], f"r={hv['top_minus_bot_Lf_vs_vertical_paint_centroid']['spearman_r']:+.4f} (p={hv['top_minus_bot_Lf_vs_vertical_paint_centroid']['p_value']:.4f})", "#2563eb"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 336 + idx * 36
+        bw = min(max((abs(rv) / 0.35) * 110.0, 8.0), 110.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="420" class="axis" style="font-size:7.2px;fill:#1e293b">• Controlled within n={r426["n_scribe1_herbalA_folios"]} Scribe-1 Currier-A Herbal folios!</text>')
+    lines.append('  <text x="40" y="444" class="axis" style="font-size:7.1px;fill:#475569">• Top-shelf Pharma Lf words map onto more root-heavy Herbal drawings</text>')
+
+    # Panel C (Right): Exp427 Q20 Two-Channel PROC vs MAT Alternation & Quintiles
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Q20 2-Channel PROC vs. MAT Grammar (Exp427)</text>')
+    wl = r427["within_line_transition_vs_1000x_shuffle"]
+    bx0 = 616.0
+    c_rows = [
+        ("PROC -> PROC (obs)", wl["PROC_to_PROC_obs"] * 100.0, f"{wl['PROC_to_PROC_obs']*100:.1f}% vs null {wl['PROC_to_PROC_null']*100:.1f}% (p={wl['PROC_to_PROC_perm_p_gt']:.4f}!)", "#059669"),
+        ("MAT -> PROC (obs)", wl["MAT_to_PROC_obs"] * 100.0, f"{wl['MAT_to_PROC_obs']*100:.1f}% vs null {wl['MAT_to_PROC_null']*100:.1f}% (REPEL p={wl['MAT_to_PROC_perm_p_lt']:.4f}!)", "#dc2626"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(c_rows):
+        yc = 128 + idx * 36
+        bw = min(max((pct / 60.0) * 110.0, 8.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="212" class="val" style="font-size:7.4px;fill:#2563eb">• Blind Odd-&gt;Even 3x3 Replication: Spearman r = {r427["blind_odd_even_3x3_replication"]["spearman_r"]:+.4f} (EXACT 9/9!)</text>')
+    lines.append('  <text x="482" y="244" class="val" style="font-size:7.2px;fill:#1e293b">Paragraph Quintile Trajectory (Q1 Start -&gt; Q5 End):</text>')
+    for idx, q in enumerate(r427["paragraph_quintile_progression"]):
+        yc = 268 + idx * 30
+        pw = min(max((q["PROC_pct"] / 45.0) * 110.0, 6.0), 110.0)
+        mw = min(max((q["MAT_pct"] / 20.0) * 70.0, 6.0), 70.0)
+        lines.append(f'  <text x="518" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{q["quintile"]}</text>')
+        lines.append(f'  <rect x="526" y="{yc - 5}" width="{pw:.1f}" height="9" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{526 + pw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px;fill:#2563eb">PROC {q["PROC_pct"]:.1f}%</text>')
+        lines.append(f'  <rect x="706" y="{yc - 5}" width="{mw:.1f}" height="9" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{706 + mw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px;fill:#059669">MAT {q["MAT_pct"]:.1f}%</text>')
+    lines.append('  <text x="482" y="434" class="axis" style="font-size:7.1px;fill:#1e293b">• PROC (-edy/qo-) drops 39.0% -&gt; 33.6% while MAT (Lf/-ar/-al) rises</text>')
+    lines.append('  <text x="482" y="452" class="axis" style="font-size:7.1px;fill:#475569">  to 14.4% in Q5 — two segregated, blind-reproducible recipe channels.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.8.0 (Exp425-427): Rare/med triangle OR=10.24 (p=6.0e-6); Top-shelf Lf tracks Herbal root/canopy (p=0.032); Q20 PROC/MAT 3x3 replicates r=+1.000 (0 plaintext).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -13039,6 +13205,9 @@ def generate_figures() -> list[Path]:
     r422 = json.loads((RESULTS_DIR / "exp422_pharma_lf_48words_q20_syntactic_neighbor_verbs.json").read_text(encoding="utf-8"))
     r423 = json.loads((RESULTS_DIR / "exp423_herbal_pharma_q20_3section_triangle_bridge.json").read_text(encoding="utf-8"))
     r424 = json.loads((RESULTS_DIR / "exp424_pharma_lc_jar_14words_vs_lf_plant_122words_anatomy.json").read_text(encoding="utf-8"))
+    r425 = json.loads((RESULTS_DIR / "exp425_3section_38words_tfidf_localization_vs_function_words.json").read_text(encoding="utf-8"))
+    r426 = json.loads((RESULTS_DIR / "exp426_pharma_lf_shelf_tier_vs_herbal_visual_root_canopy.json").read_text(encoding="utf-8"))
+    r427 = json.loads((RESULTS_DIR / "exp427_q20_recipe_two_channel_process_vs_ingredient_alternation.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -13168,6 +13337,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig125_exp416_418_routeB_q20_apicius_ab_conversion_and_top10_rosetta.svg", build_fig125_exp416_418(r416, r417, r418)),
         (FIGURES_DIR / "fig126_exp419_421_420exp_milestone_rosetta_bridges_margin_keys_and_pharma_q20.svg", build_fig126_exp419_421(r419, r420, r421)),
         (FIGURES_DIR / "fig127_exp422_424_pharma_lf_slot_3section_triangle_and_lc_jars.svg", build_fig127_exp422_424(r422, r423, r424)),
+        (FIGURES_DIR / "fig128_exp425_427_freq_triangle_pharma_shelves_and_q20_2channel.svg", build_fig128_exp425_427(r425, r426, r427)),
     ]
     written = []
     for path, content in outputs:

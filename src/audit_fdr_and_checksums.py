@@ -378,6 +378,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r422 = load("exp422_pharma_lf_48words_q20_syntactic_neighbor_verbs.json")
     r423 = load("exp423_herbal_pharma_q20_3section_triangle_bridge.json")
     r424 = load("exp424_pharma_lc_jar_14words_vs_lf_plant_122words_anatomy.json")
+    r425 = load("exp425_3section_38words_tfidf_localization_vs_function_words.json")
+    r426 = load("exp426_pharma_lf_shelf_tier_vs_herbal_visual_root_canopy.json")
+    r427 = load("exp427_q20_recipe_two_channel_process_vs_ingredient_alternation.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1047,6 +1050,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp423_3section_lf_triangle_fisher", "positive_claim", float(r423["contingency_122_Lf_labels_Herbal_x_Q20"]["fisher_p"])),
         ("exp424_lc_vs_lf_global_hapax_fisher", "positive_claim", float(r424["codex_wide_hapax_test"]["fisher_p"])),
         ("exp424_lc_gt_lf_word_len_mw", "positive_claim", float(r424["word_length_test"]["mw_p_Lc_gt_Lf"])),
+        ("exp425_rare_med_3section_triangle_fisher", "positive_claim", float(r425["freq_controlled_rare_medium_le30_triangle"]["fisher_p"])),
+        ("exp425_freq_matched_burstiness_null_check", "null_result", float(r425["frequency_matched_herbal_localization"]["mw_p_two_sided"])),
+        ("exp426_pharma_shelf_vs_herbal_root_canopy_spearman", "positive_claim", float(r426["herbal_visual_coupling"]["top_minus_bot_Lf_vs_root_to_canopy_ratio"]["p_value"])),
+        ("exp427_q20_proc_to_proc_clustering_perm", "positive_claim", float(r427["within_line_transition_vs_1000x_shuffle"]["PROC_to_PROC_perm_p_gt"])),
+        ("exp427_q20_mat_to_proc_repulsion_perm", "positive_claim", float(r427["within_line_transition_vs_1000x_shuffle"]["MAT_to_PROC_perm_p_lt"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

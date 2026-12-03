@@ -440,6 +440,9 @@ from exp421_pharma_f99v_f99r_jar_and_plant_label_to_q20_recipe_trace import run_
 from exp422_pharma_lf_48words_q20_syntactic_neighbor_verbs import run_exp422
 from exp423_herbal_pharma_q20_3section_triangle_bridge import run_exp423
 from exp424_pharma_lc_jar_14words_vs_lf_plant_122words_anatomy import run_exp424
+from exp425_3section_38words_tfidf_localization_vs_function_words import run_exp425
+from exp426_pharma_lf_shelf_tier_vs_herbal_visual_root_canopy import run_exp426
+from exp427_q20_recipe_two_channel_process_vs_ingredient_alternation import run_exp427
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -449,7 +452,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.7.0 — 424 Experiments, 127 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.8.0 — 427 Experiments, 128 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -891,6 +894,9 @@ def main():
     r422 = run_exp422()
     r423 = run_exp423()
     r424 = run_exp424()
+    r425 = run_exp425()
+    r426 = run_exp426()
+    r427 = run_exp427()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -907,7 +913,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.7.0",
+        "version": "15.8.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1442,6 +1448,10 @@ def main():
             "exp423_3section_triangle_or": r423["contingency_122_Lf_labels_Herbal_x_Q20"]["odds_ratio"],
             "exp424_lc_global_hapax_pct": r424["codex_wide_hapax_test"]["Lc_hapax_pct"],
             "exp424_lc_mean_len": r424["word_length_test"]["Lc_mean_len"],
+            "exp425_rare_med_triangle_or": r425["freq_controlled_rare_medium_le30_triangle"]["odds_ratio"],
+            "exp426_shelf_root_canopy_r": r426["herbal_visual_coupling"]["top_minus_bot_Lf_vs_root_to_canopy_ratio"]["spearman_r"],
+            "exp427_q20_2chan_odd_even_r": r427["blind_odd_even_3x3_replication"]["spearman_r"],
+            "exp427_proc_to_proc_obs": r427["within_line_transition_vs_1000x_shuffle"]["PROC_to_PROC_obs"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
