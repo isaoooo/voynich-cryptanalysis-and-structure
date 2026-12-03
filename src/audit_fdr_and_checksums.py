@@ -305,6 +305,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r342 = load("exp342_zodiac_12signs_nymph_root_sharing_and_cross_month_network.json")
     r343 = load("exp343_medieval_4humors_7planets_12signs_llull9_information_match.json")
     r344 = load("exp344_100fig_milestone_full_manuscript_5slot_decoder_audit.json")
+    r345 = load("exp345_zodiac_140_peeled_roots_recurrent_calendar_rules.json")
+    r346 = load("exp346_herbalA_remaining_slots_vs_16d_visual_anatomy_ctrl.json")
+    r347 = load("exp347_balneo_20folios_hidden_subclusters_and_sequential_structure.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -841,6 +844,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp343_zodiac_4elements_humors_null_check", "null_result", float(r343["models"]["M3_4Elements_4Humors_Triplicity"]["cohesion_perm_p"])),
         ("exp343_zodiac_7planets_rulership_null_check", "null_result", float(r343["models"]["M5_7Planets_Classical_Rulership"]["cohesion_perm_p"])),
         ("exp344_atlas21_blind_odd_even_replication", "positive_claim", float(r344["partA_blind_odd_to_even_replication"]["p"])),
+        ("exp345_zodiac_fixed_day_consistency_null_check", "null_result", float(r345["partB_fixed_day_of_month_consistency"]["perm_p"])),
+        ("exp345_zodiac_adj_nymph_same_root_null_check", "null_result", float(r345["partC_adjacent_nymph_same_root_clustering"]["perm_p"])),
+        ("exp346_herbalA_330pairs_min_q_null_check", "null_result", float(r346["min_global_q"])),
+        ("exp347_balneo_5slot_seq_order_null_check", "null_result", float(r347["partA_sequential_page_continuity"]["5slot_all_pairs"]["mantel_p"])),
+        ("exp347_balneo_5slot_pc1_split_half_spearman", "positive_claim", float(r347["partB_blind_top_to_bottom_pc1_reliability"]["5slot_pc1_top_vs_bot_p"])),
+        ("exp347_balneo_pch_split_half_spearman", "positive_claim", float(r347["partC_top_8_folio_reliable_5slot_features"][0]["split_half_p"])),
+        ("exp347_balneo_ve_split_half_spearman", "positive_claim", float(r347["partC_top_8_folio_reliable_5slot_features"][1]["split_half_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

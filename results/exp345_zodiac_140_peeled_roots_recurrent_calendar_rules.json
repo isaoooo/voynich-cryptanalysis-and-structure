@@ -1,0 +1,260 @@
+{
+  "experiment": "Exp345_Zodiac_140_Peeled_Roots_Recurrent_Calendar_Rules",
+  "n_unique_peeled_roots": 140,
+  "n_unique_to_1_folio": 96,
+  "n_recurrent_ge2_folios": 44,
+  "n_recurrent_ge4_folios": 11,
+  "top_15_recurrent_roots": [
+    {
+      "root_skel": "af",
+      "n_folios": 9,
+      "n_tokens": 33,
+      "mean_month": 5.06,
+      "min_max_month": [
+        3,
+        11
+      ],
+      "circ_R_day_consistency": 0.095,
+      "top_3_surface_forms": [
+        "ar",
+        "ary",
+        "arar"
+      ]
+    },
+    {
+      "root_skel": "ot",
+      "n_folios": 8,
+      "n_tokens": 26,
+      "mean_month": 6.35,
+      "min_max_month": [
+        3,
+        12
+      ],
+      "circ_R_day_consistency": 0.046,
+      "top_3_surface_forms": [
+        "otaly",
+        "otal",
+        "otar"
+      ]
+    },
+    {
+      "root_skel": "ok",
+      "n_folios": 8,
+      "n_tokens": 23,
+      "mean_month": 8.22,
+      "min_max_month": [
+        3,
+        12
+      ],
+      "circ_R_day_consistency": 0.042,
+      "top_3_surface_forms": [
+        "oky",
+        "okal",
+        "okaly"
+      ]
+    },
+    {
+      "root_skel": "of",
+      "n_folios": 7,
+      "n_tokens": 10,
+      "mean_month": 6.5,
+      "min_max_month": [
+        3,
+        11
+      ],
+      "circ_R_day_consistency": 0.304,
+      "top_3_surface_forms": [
+        "otolal",
+        "okoly",
+        "okolar"
+      ]
+    },
+    {
+      "root_skel": "oke",
+      "n_folios": 6,
+      "n_tokens": 11,
+      "mean_month": 9.18,
+      "min_max_month": [
+        5,
+        12
+      ],
+      "circ_R_day_consistency": 0.338,
+      "top_3_surface_forms": [
+        "okeey",
+        "okeody",
+        "okeal"
+      ]
+    },
+    {
+      "root_skel": "eos",
+      "n_folios": 6,
+      "n_tokens": 8,
+      "mean_month": 8.62,
+      "min_max_month": [
+        3,
+        12
+      ],
+      "circ_R_day_consistency": 0.179,
+      "top_3_surface_forms": [
+        "okeos",
+        "oteosal",
+        "oteos"
+      ]
+    },
+    {
+      "root_skel": "eof",
+      "n_folios": 5,
+      "n_tokens": 12,
+      "mean_month": 8.67,
+      "min_max_month": [
+        3,
+        12
+      ],
+      "circ_R_day_consistency": 0.224,
+      "top_3_surface_forms": [
+        "okeoly",
+        "cheoldy",
+        "oteolar"
+      ]
+    },
+    {
+      "root_skel": "afc",
+      "n_folios": 4,
+      "n_tokens": 6,
+      "mean_month": 3.83,
+      "min_max_month": [
+        3,
+        6
+      ],
+      "circ_R_day_consistency": 0.276,
+      "top_3_surface_forms": [
+        "otaldar",
+        "otald",
+        "okaldal"
+      ]
+    },
+    {
+      "root_skel": "yk",
+      "n_folios": 4,
+      "n_tokens": 5,
+      "mean_month": 9.6,
+      "min_max_month": [
+        3,
+        12
+      ],
+      "circ_R_day_consistency": 0.373,
+      "top_3_surface_forms": [
+        "ykeedy",
+        "ykey",
+        "ykary"
+      ]
+    },
+    {
+      "root_skel": "ofaf",
+      "n_folios": 4,
+      "n_tokens": 5,
+      "mean_month": 5.8,
+      "min_max_month": [
+        3,
+        9
+      ],
+      "circ_R_day_consistency": 0.778,
+      "top_3_surface_forms": [
+        "dolaram",
+        "opalar",
+        "opalor"
+      ]
+    },
+    {
+      "root_skel": "ote",
+      "n_folios": 4,
+      "n_tokens": 5,
+      "mean_month": 8.6,
+      "min_max_month": [
+        4,
+        12
+      ],
+      "circ_R_day_consistency": 0.408,
+      "top_3_surface_forms": [
+        "oteey",
+        "oteody",
+        "otear"
+      ]
+    },
+    {
+      "root_skel": "ch",
+      "n_folios": 3,
+      "n_tokens": 4,
+      "mean_month": 6.5,
+      "min_max_month": [
+        5,
+        11
+      ],
+      "circ_R_day_consistency": 0.463,
+      "top_3_surface_forms": [
+        "char",
+        "otchody",
+        "chdy"
+      ]
+    },
+    {
+      "root_skel": "oes",
+      "n_folios": 3,
+      "n_tokens": 4,
+      "mean_month": 8.75,
+      "min_max_month": [
+        7,
+        10
+      ],
+      "circ_R_day_consistency": 0.287,
+      "top_3_surface_forms": [
+        "oeeesaiin",
+        "oeesaiin",
+        "oeees"
+      ]
+    },
+    {
+      "root_skel": "oe",
+      "n_folios": 3,
+      "n_tokens": 4,
+      "mean_month": 9.25,
+      "min_max_month": [
+        8,
+        10
+      ],
+      "circ_R_day_consistency": 0.839,
+      "top_3_surface_forms": [
+        "oeedy",
+        "oeey",
+        "oeeody"
+      ]
+    },
+    {
+      "root_skel": "afaf",
+      "n_folios": 3,
+      "n_tokens": 3,
+      "mean_month": 4.67,
+      "min_max_month": [
+        3,
+        6
+      ],
+      "circ_R_day_consistency": 0.553,
+      "top_3_surface_forms": [
+        "otaraldy",
+        "otalalg"
+      ]
+    }
+  ],
+  "partB_fixed_day_of_month_consistency": {
+    "obs_mean_circ_R": 0.4473,
+    "null_mean_circ_R": 0.4857,
+    "z_score": -1.05,
+    "perm_p": 0.855072463768116
+  },
+  "partC_adjacent_nymph_same_root_clustering": {
+    "obs_adj_same_pct": 5.36,
+    "null_adj_same_pct": 4.0,
+    "z_score": 1.42,
+    "perm_p": 0.10644677661169415
+  }
+}

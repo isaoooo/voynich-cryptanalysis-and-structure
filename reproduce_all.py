@@ -360,6 +360,9 @@ from exp341_unified_verified_5slot_meaning_atlas_csv import run_exp341
 from exp342_zodiac_12signs_nymph_root_sharing_and_cross_month_network import run_exp342
 from exp343_medieval_4humors_7planets_12signs_llull9_information_match import run_exp343
 from exp344_100fig_milestone_full_manuscript_5slot_decoder_audit import run_exp344
+from exp345_zodiac_140_peeled_roots_recurrent_calendar_rules import run_exp345
+from exp346_herbalA_remaining_slots_vs_16d_visual_anatomy_ctrl import run_exp346
+from exp347_balneo_20folios_hidden_subclusters_and_sequential_structure import run_exp347
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -369,7 +372,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v13.0.0 — 344 Experiments, 100 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v13.1.0 — 347 Experiments, 101 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -731,6 +734,9 @@ def main():
     r342 = run_exp342()
     r343 = run_exp343()
     r344 = run_exp344()
+    r345 = run_exp345()
+    r346 = run_exp346()
+    r347 = run_exp347()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -747,7 +753,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "13.0.0",
+        "version": "13.1.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1170,6 +1176,9 @@ def main():
             "exp342_zodiac_root_mantel_r": r342["partB_cross_sign_root_sharing"]["cyclic_month_dist_vs_root_jaccard_r"],
             "exp343_solstice_cohesion_z": r343["models"]["M1_2Polarity_Solstice_Half"]["cohesion_z"],
             "exp344_atlas21_odd_even_r": r344["partA_blind_odd_to_even_replication"]["spearman_r"],
+            "exp345_fixed_day_p": r345["partB_fixed_day_of_month_consistency"]["perm_p"],
+            "exp346_herbal330_min_q": r346["min_global_q"],
+            "exp347_balneo_pc1_r": r347["partB_blind_top_to_bottom_pc1_reliability"]["5slot_pc1_top_vs_bot_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

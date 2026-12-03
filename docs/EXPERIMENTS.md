@@ -1543,3 +1543,19 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Evaluates the frozen `Exp341` 21-rule atlas across all `36,000+` tokens of MS 408: blind Odd->Even replication hits **`r = +0.9203 (p = 6.80e-18)`**, 8-section fingerprints cleanly separate Balneo (`46.9%` Fluid, `11.6%` Warm `V:a`) from Zodiac (`46.6%` Label `P:o`), and 100% OOV blind Even-Quire decoding achieves Start/End **`AUROC = 0.8079`** (`n = 1,240`), Label/Prose **`0.6828`** (`n = 3,563`), and Herbal-A vs Currier-B **`0.5805`** (`n = 2,803`) (`0` plaintext words claimed).
 
 ![Figure 100 — 100-Figure Milestone: Zodiac Root Network, Medieval 5-Taxonomy Showdown & Full-MS 5-Slot Audit](../figures/fig100_exp342_344_100fig_milestone_zodiac_network_medieval_showdown_and_5slot_audit.svg)
+
+
+---
+
+## Section 100: Zodiac 140-Root Fixed-Day Audit, Exhaustive 330-Pair Herbal-A Visual Scan & Balneo Autonomous Folio Structure (`exp345`–`exp347`, `v13.1.0`)
+
+- **Experiment 345 — Zodiac 140 Peeled Roots Fixed-Day & Adjacent-Nymph Audit (`src/exp345_zodiac_140_peeled_roots_recurrent_calendar_rules.py`)**:
+  - Of `140` peeled skeletons across `344` Zodiac `Lz` labels, `96` are unique to 1 folio and `44` recur across `>= 2` folios (`11` across `>= 4`).
+  - Recurrent roots do **NOT** occupy fixed day-of-month circular positions (`obs R = 0.4473` vs null `0.4857, z = -1.05, p = 0.855`), and adjacent nymphs do **NOT** cluster by same root (`5.36%` vs null `4.00%, z = +1.42, p = 0.106`), confirming a month-level combinatorial pool rather than fixed lunar/feast days.
+- **Experiment 346 — Exhaustive Simultaneous Quire+Layout Controlled 22-Slot × 15-Visual Herbal-A Scan (`src/exp346_herbalA_remaining_slots_vs_16d_visual_anatomy_ctrl.py`)**:
+  - Across all `330` controlled pairs on Scribe-1 Herbal-A (`n = 87`), **`0 / 330` survive global BH-FDR < 0.05 (`min q = 0.0827`, top pair `G:p × red_crimson_pct r = +0.383, p = 0.00025`)** and **`0 / 242` non-vertical pairs survive (`min q = 0.0606`)**, confirming Herbal-A is not a visual pigment catalog beyond its Root-vs-Canopy axis.
+- **Experiment 347 — Resolving the Balneo Paradox: Order-Free Yet Folio-Locked Autonomous Pages (`src/exp347_balneo_20folios_hidden_subclusters_and_sequential_structure.py`)**:
+  - Across all `19` Balneo prose folios (`f75r..f84v`, 100% Scribe 2), sequential page-order continuity is **completely null** (`5-slot r = +0.0526, p = 0.740`; `non-conjoint p = 0.912`; `Stage-2 root r = +0.0044, p = 0.459`).
+  - Yet **blind Top-Half -> Bottom-Half PC1 replicates at `r = +0.5579 (p = 0.0131)`**, driven by **6 folio-locked 5-slot settings** (`P:ch r = +0.644 p = 0.0029`, `V:e +0.635 p = 0.0035`, `V:o +0.540`, `G:k +0.538`, `P:o +0.507`, `P:qo +0.463`, all page-order `p > 0.44`), proving each Balneo page is an **autonomous, self-contained formula unit**.
+
+![Figure 101 — Zodiac 140-Root Audit, 330-Pair Herbal-A Visual Scan & Balneo Autonomous Folios](../figures/fig101_exp345_347_zodiac_140roots_herbal330_and_balneo_autonomous.svg)

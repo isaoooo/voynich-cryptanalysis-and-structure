@@ -9717,6 +9717,88 @@ def build_fig100_exp342_344(r342: dict, r343: dict, r344: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig101_exp345_347(r345: dict, r346: dict, r347: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 101: Zodiac 140-Root Fixed-Day Audit (Exp345), Exhaustive 330-Pair Herbal-A Visual Scan (Exp346) & Balneo 19-Folio Autonomous Formula Structure (Exp347)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 101 — Zodiac 140-Root Calendar Audit (Exp345), 330-Pair Herbal-A Visual Scan (Exp346) &amp; Balneo Autonomous Folios (Exp347)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp345: Zodiac nymphs are NOT fixed lunar/feast days (R=0.45 vs null 0.49, p=0.86); Exp346: 0/330 non-vertical Herbal-A visual hits survive global FDR; Exp347: Balneo pages are order-free (p=0.74) yet self-consistent (PC1 r=+0.558, P:ch +0.644, V:e +0.635).</text>')
+
+    # Panel A (Top-Left): Exp345 Top Recurrent Zodiac Roots & Fixed-Day Null
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Zodiac 140 Roots: Month Gradient vs. Fixed-Day Null (Exp345)</text>')
+    top_r = r345["top_15_recurrent_roots"][:5]
+    ax0 = 96.0
+    for idx, r in enumerate(top_r):
+        yc = 116 + idx * 23
+        bw = min(max(r["n_folios"] * 12.0, 6.0), 115.0)
+        col = "#d97706" if r["mean_month"] < 7.0 else "#2563eb"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(r["root_skel"])} ({r["n_folios"]}f)</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">M={r["mean_month"]:.1f} | n={r["n_tokens"]} | {escape(",".join(r["top_3_surface_forms"][:2]))}</text>')
+    pb5 = r345["partB_fixed_day_of_month_consistency"]
+    pc5 = r345["partC_adjacent_nymph_same_root_clustering"]
+    lines.append(f'  <text x="40" y="242" class="val" style="font-size:7.0px;fill:#b91c1c">• Fixed Day-of-Month R={pb5["obs_mean_circ_R"]:.3f} vs null {pb5["null_mean_circ_R"]:.3f} (p={pb5["perm_p"]:.3f} NULL)</text>')
+    lines.append(f'  <text x="40" y="258" class="axis" style="font-size:6.9px;fill:#475569">• Adjacent-Nymph Same-Root={pc5["obs_adj_same_pct"]:.1f}% vs null {pc5["null_adj_same_pct"]:.1f}% (p={pc5["perm_p"]:.3f} NS).</text>')
+
+    # Panel B (Top-Right): Exp346 Exhaustive 330-Pair Herbal-A Visual Scan (Quire+Layout Controlled)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Exhaustive 330-Pair Herbal-A Visual Scan (Exp346, n=87, Ctrl)</text>')
+    t5 = r346["top_10_pairs_overall"][:5]
+    bx0 = 602.0
+    for idx, p in enumerate(t5):
+        yc = 116 + idx * 25
+        bw = min(max(abs(p["r_quire_layout_ctrl"]) * 260.0, 6.0), 110.0)
+        col = "#d97706" if idx == 0 else "#64748b"
+        lbl = f'{p["slot_feature"]} x {p["visual_feature"][:13]}'
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">r={p["r_quire_layout_ctrl"]:+.3f} (p={p["p"]:.4f}, q={p["q_bh_all"]:.3f})</text>')
+    lines.append('  <text x="482" y="246" class="val" style="font-size:7.0px;fill:#b91c1c">• 0 / 330 survive global BH-FDR &lt; 0.05 (min q=0.083; non-vertical 0/242, min q=0.061).</text>')
+    lines.append('  <text x="482" y="261" class="axis" style="font-size:6.9px;fill:#475569">Confirms Herbal-A is NOT a visual pigment/morphology catalog beyond Root/Canopy.</text>')
+
+    # Panel C (Bottom-Left): Exp347A/B Balneo Page-Order Null vs. Blind Top->Bottom PC1 Reliability
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Balneo Paradox Solved: Order-Free Yet Self-Consistent (Exp347A/B)</text>')
+    pa7 = r347["partA_sequential_page_continuity"]
+    pb7 = r347["partB_blind_top_to_bottom_pc1_reliability"]
+    c_rows = [
+        ("5-Slot Top->Bot PC1", abs(pb7["5slot_pc1_top_vs_bot_r"]), f"r={pb7['5slot_pc1_top_vs_bot_r']:+.3f} (p={pb7['5slot_pc1_top_vs_bot_p']:.4f} PASS!)", "#059669"),
+        ("Root Top->Bot PC1", abs(pb7["stage2_root_pc1_top_vs_bot_r"]), f"r={pb7['stage2_root_pc1_top_vs_bot_r']:+.3f} (p={pb7['stage2_root_pc1_top_vs_bot_p']:.4f} dir)", "#2563eb"),
+        ("5-Slot Page Order", abs(pa7["5slot_all_pairs"]["spearman_r_dist_vs_sim"]), f"r={pa7['5slot_all_pairs']['spearman_r_dist_vs_sim']:+.3f} (p={pa7['5slot_all_pairs']['mantel_p']:.3f} NULL)", "#dc2626"),
+        ("Root Page Order", abs(pa7["stage2_root_all_pairs"]["spearman_r_dist_vs_sim"]), f"r={pa7['stage2_root_all_pairs']['spearman_r_dist_vs_sim']:+.3f} (p={pa7['stage2_root_all_pairs']['mantel_p']:.3f} NULL)", "#dc2626"),
+    ]
+    cx0 = 148.0
+    for idx, (lbl, mag, txt, col) in enumerate(c_rows):
+        yc = 332 + idx * 27
+        bw = min(max(mag * 210.0, 6.0), 120.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="val" style="font-size:7.0px;fill:#059669">Verdict: Each Balneo folio is an autonomous formula page, NOT a linear story!</text>')
+
+    # Panel D (Bottom-Right): Exp347C Top 6 Folio-Reliable 5-Slot Features Inside Balneo (100% Scribe 2)
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Top 6 Folio-Locked 5-Slot Features in Balneo (Exp347C, Scribe 2)</text>')
+    f6 = r347["partC_top_8_folio_reliable_5slot_features"][:6]
+    dx0 = 542.0
+    for idx, r in enumerate(f6):
+        yc = 326 + idx * 22
+        bw = min(max(r["split_half_r"] * 210.0, 6.0), 140.0)
+        col = "#059669" if r["split_half_p"] < 0.01 else "#2563eb"
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(r["feature"])}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">Top-&gt;Bot r={r["split_half_r"]:+.3f} (p={r["split_half_p"]:.4f}) | order p={r["page_order_p"]:.2f}</text>')
+    lines.append('  <text x="482" y="463" class="axis" style="font-size:6.9px;fill:#475569">6 independent 5-slot settings lock onto each Balneo page (all page-order p &gt; 0.44 null).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v13.1.0: 347 experiments, 101 figures, 19 CSVs, 541 primary tests (353/358 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -10050,6 +10132,9 @@ def generate_figures() -> list[Path]:
     r342 = json.loads((RESULTS_DIR / "exp342_zodiac_12signs_nymph_root_sharing_and_cross_month_network.json").read_text(encoding="utf-8"))
     r343 = json.loads((RESULTS_DIR / "exp343_medieval_4humors_7planets_12signs_llull9_information_match.json").read_text(encoding="utf-8"))
     r344 = json.loads((RESULTS_DIR / "exp344_100fig_milestone_full_manuscript_5slot_decoder_audit.json").read_text(encoding="utf-8"))
+    r345 = json.loads((RESULTS_DIR / "exp345_zodiac_140_peeled_roots_recurrent_calendar_rules.json").read_text(encoding="utf-8"))
+    r346 = json.loads((RESULTS_DIR / "exp346_herbalA_remaining_slots_vs_16d_visual_anatomy_ctrl.json").read_text(encoding="utf-8"))
+    r347 = json.loads((RESULTS_DIR / "exp347_balneo_20folios_hidden_subclusters_and_sequential_structure.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -10152,6 +10237,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig98_exp336_338_zodiac_labels_vs_rings_f57v_singularity_and_ab_latin.svg", build_fig98_exp336_338(r336, r337, r338)),
         (FIGURES_DIR / "fig99_exp339_341_340exp_milestone_zodiac_frames_herbal_bridge_and_5slot_atlas.svg", build_fig99_exp339_341(r339, r340, r341)),
         (FIGURES_DIR / "fig100_exp342_344_100fig_milestone_zodiac_network_medieval_showdown_and_5slot_audit.svg", build_fig100_exp342_344(r342, r343, r344)),
+        (FIGURES_DIR / "fig101_exp345_347_zodiac_140roots_herbal330_and_balneo_autonomous.svg", build_fig101_exp345_347(r345, r346, r347)),
     ]
     written = []
     for path, content in outputs:

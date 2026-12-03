@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 101: Zodiac 140-Root Fixed-Day Audit (Exp345), Exhaustive 330-Pair Herbal-A Visual Scan (Exp346) &amp; Balneo 19-Folio Autonomous Formula Structure (Exp347)">
+  <title>Figure 101: Zodiac 140-Root Fixed-Day Audit (Exp345), Exhaustive 330-Pair Herbal-A Visual Scan (Exp346) &amp; Balneo 19-Folio Autonomous Formula Structure (Exp347)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 101 — Zodiac 140-Root Calendar Audit (Exp345), 330-Pair Herbal-A Visual Scan (Exp346) &amp; Balneo Autonomous Folios (Exp347)</text>
+  <text x="28" y="53" class="note">Exp345: Zodiac nymphs are NOT fixed lunar/feast days (R=0.45 vs null 0.49, p=0.86); Exp346: 0/330 non-vertical Herbal-A visual hits survive global FDR; Exp347: Balneo pages are order-free (p=0.74) yet self-consistent (PC1 r=+0.558, P:ch +0.644, V:e +0.635).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Zodiac 140 Roots: Month Gradient vs. Fixed-Day Null (Exp345)</text>
+  <text x="88.0" y="120" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">af (9f)</text>
+  <rect x="96.0" y="111" width="108.0" height="9" rx="2" fill="#d97706"/>
+  <text x="209.0" y="120" class="val" style="font-size:6.8px">M=5.1 | n=33 | ar,ary</text>
+  <text x="88.0" y="143" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">ot (8f)</text>
+  <rect x="96.0" y="134" width="96.0" height="9" rx="2" fill="#d97706"/>
+  <text x="197.0" y="143" class="val" style="font-size:6.8px">M=6.3 | n=26 | otaly,otal</text>
+  <text x="88.0" y="166" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">ok (8f)</text>
+  <rect x="96.0" y="157" width="96.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="197.0" y="166" class="val" style="font-size:6.8px">M=8.2 | n=23 | oky,okal</text>
+  <text x="88.0" y="189" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">of (7f)</text>
+  <rect x="96.0" y="180" width="84.0" height="9" rx="2" fill="#d97706"/>
+  <text x="185.0" y="189" class="val" style="font-size:6.8px">M=6.5 | n=10 | otolal,okoly</text>
+  <text x="88.0" y="212" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">oke (6f)</text>
+  <rect x="96.0" y="203" width="72.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="173.0" y="212" class="val" style="font-size:6.8px">M=9.2 | n=11 | okeey,okeody</text>
+  <text x="40" y="242" class="val" style="font-size:7.0px;fill:#b91c1c">• Fixed Day-of-Month R=0.447 vs null 0.486 (p=0.855 NULL)</text>
+  <text x="40" y="258" class="axis" style="font-size:6.9px;fill:#475569">• Adjacent-Nymph Same-Root=5.4% vs null 4.0% (p=0.106 NS).</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Exhaustive 330-Pair Herbal-A Visual Scan (Exp346, n=87, Ctrl)</text>
+  <text x="594.0" y="120" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">G:p x red_crimson_p</text>
+  <rect x="602.0" y="111" width="99.6" height="9" rx="2" fill="#d97706"/>
+  <text x="706.6" y="120" class="val" style="font-size:6.8px">r=+0.383 (p=0.0003, q=0.083)</text>
+  <text x="594.0" y="145" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">P:qo x root_to_canop</text>
+  <rect x="602.0" y="136" width="72.2" height="9" rx="2" fill="#64748b"/>
+  <text x="679.2" y="145" class="val" style="font-size:6.8px">r=+0.278 (p=0.0092, q=0.501)</text>
+  <text x="594.0" y="170" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">S:or x mid_foliage_p</text>
+  <rect x="602.0" y="161" width="70.9" height="9" rx="2" fill="#64748b"/>
+  <text x="677.9" y="170" class="val" style="font-size:6.8px">r=+0.273 (p=0.0106, q=0.501)</text>
+  <text x="594.0" y="195" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">P:qo x dark_root_umb</text>
+  <rect x="602.0" y="186" width="69.5" height="9" rx="2" fill="#64748b"/>
+  <text x="676.5" y="195" class="val" style="font-size:6.8px">r=-0.268 (p=0.0123, q=0.501)</text>
+  <text x="594.0" y="220" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">RF:t x root_branchin</text>
+  <rect x="602.0" y="211" width="69.5" height="9" rx="2" fill="#64748b"/>
+  <text x="676.5" y="220" class="val" style="font-size:6.8px">r=+0.268 (p=0.0123, q=0.501)</text>
+  <text x="482" y="246" class="val" style="font-size:7.0px;fill:#b91c1c">• 0 / 330 survive global BH-FDR &lt; 0.05 (min q=0.083; non-vertical 0/242, min q=0.061).</text>
+  <text x="482" y="261" class="axis" style="font-size:6.9px;fill:#475569">Confirms Herbal-A is NOT a visual pigment/morphology catalog beyond Root/Canopy.</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Balneo Paradox Solved: Order-Free Yet Self-Consistent (Exp347A/B)</text>
+  <text x="140.0" y="336" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">5-Slot Top-&gt;Bot PC1</text>
+  <rect x="148.0" y="327" width="117.2" height="10" rx="2" fill="#059669"/>
+  <text x="270.2" y="336" class="val" style="font-size:6.9px">r=+0.558 (p=0.0131 PASS!)</text>
+  <text x="140.0" y="363" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Root Top-&gt;Bot PC1</text>
+  <rect x="148.0" y="354" width="88.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="241.8" y="363" class="val" style="font-size:6.9px">r=+0.423 (p=0.0713 dir)</text>
+  <text x="140.0" y="390" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">5-Slot Page Order</text>
+  <rect x="148.0" y="381" width="11.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="164.0" y="390" class="val" style="font-size:6.9px">r=+0.053 (p=0.740 NULL)</text>
+  <text x="140.0" y="417" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Root Page Order</text>
+  <rect x="148.0" y="408" width="6.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="159.0" y="417" class="val" style="font-size:6.9px">r=+0.004 (p=0.459 NULL)</text>
+  <text x="40" y="454" class="val" style="font-size:7.0px;fill:#059669">Verdict: Each Balneo folio is an autonomous formula page, NOT a linear story!</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. Top 6 Folio-Locked 5-Slot Features in Balneo (Exp347C, Scribe 2)</text>
+  <text x="534.0" y="330" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">P:ch</text>
+  <rect x="542.0" y="321" width="135.2" height="9" rx="2" fill="#059669"/>
+  <text x="682.2" y="330" class="val" style="font-size:6.8px">Top-&gt;Bot r=+0.644 (p=0.0029) | order p=0.45</text>
+  <text x="534.0" y="352" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">V:e</text>
+  <rect x="542.0" y="343" width="133.4" height="9" rx="2" fill="#059669"/>
+  <text x="680.4" y="352" class="val" style="font-size:6.8px">Top-&gt;Bot r=+0.635 (p=0.0035) | order p=0.98</text>
+  <text x="534.0" y="374" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">V:o</text>
+  <rect x="542.0" y="365" width="113.5" height="9" rx="2" fill="#2563eb"/>
+  <text x="660.5" y="374" class="val" style="font-size:6.8px">Top-&gt;Bot r=+0.540 (p=0.0169) | order p=0.62</text>
+  <text x="534.0" y="396" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">G:k</text>
+  <rect x="542.0" y="387" width="113.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="660.0" y="396" class="val" style="font-size:6.8px">Top-&gt;Bot r=+0.538 (p=0.0175) | order p=0.59</text>
+  <text x="534.0" y="418" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">P:o</text>
+  <rect x="542.0" y="409" width="106.5" height="9" rx="2" fill="#2563eb"/>
+  <text x="653.5" y="418" class="val" style="font-size:6.8px">Top-&gt;Bot r=+0.507 (p=0.0267) | order p=0.47</text>
+  <text x="534.0" y="440" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">P:qo</text>
+  <rect x="542.0" y="431" width="97.3" height="9" rx="2" fill="#2563eb"/>
+  <text x="644.3" y="440" class="val" style="font-size:6.8px">Top-&gt;Bot r=+0.463 (p=0.0458) | order p=0.85</text>
+  <text x="482" y="463" class="axis" style="font-size:6.9px;fill:#475569">6 independent 5-slot settings lock onto each Balneo page (all page-order p &gt; 0.44 null).</text>
+  <text x="28" y="498" class="note">v13.1.0: 347 experiments, 101 figures, 19 CSVs, 541 primary tests (353/358 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

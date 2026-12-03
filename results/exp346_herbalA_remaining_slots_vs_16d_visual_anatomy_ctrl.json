@@ -1,0 +1,132 @@
+{
+  "experiment": "Exp346_HerbalA_Exhaustive_22Slot_x_15Visual_Quire_Layout_Controlled_Scan",
+  "n_scribe1_herbalA_folios": 87,
+  "n_total_pairs_tested": 330,
+  "n_surviving_global_bh_fdr_005": 0,
+  "min_global_q": 0.0827,
+  "top_10_pairs_overall": [
+    {
+      "slot_feature": "G:p",
+      "visual_feature": "red_crimson_pct",
+      "r_quire_layout_ctrl": 0.383,
+      "p": 0.0002505840115239528,
+      "q_bh_all": 0.08269272380290442,
+      "q_bh_nonvert": 0.06064133078879658
+    },
+    {
+      "slot_feature": "P:qo",
+      "visual_feature": "root_to_canopy_ratio",
+      "r_quire_layout_ctrl": 0.2776,
+      "p": 0.009237302727353531,
+      "q_bh_all": 0.501348877342217
+    },
+    {
+      "slot_feature": "S:or",
+      "visual_feature": "mid_foliage_paint_pct",
+      "r_quire_layout_ctrl": 0.2727,
+      "p": 0.010619646895423624,
+      "q_bh_all": 0.501348877342217,
+      "q_bh_nonvert": 0.5606000550446286
+    },
+    {
+      "slot_feature": "P:qo",
+      "visual_feature": "dark_root_umber_pct",
+      "r_quire_layout_ctrl": -0.2675,
+      "p": 0.012252818910550597,
+      "q_bh_all": 0.501348877342217,
+      "q_bh_nonvert": 0.5606000550446286
+    },
+    {
+      "slot_feature": "RF:t",
+      "visual_feature": "root_branching_edge_ratio",
+      "r_quire_layout_ctrl": 0.2675,
+      "p": 0.012265097984278174,
+      "q_bh_all": 0.501348877342217,
+      "q_bh_nonvert": 0.5606000550446286
+    },
+    {
+      "slot_feature": "G:t",
+      "visual_feature": "blue_pigment_pct",
+      "r_quire_layout_ctrl": 0.2641,
+      "p": 0.01344823040470791,
+      "q_bh_all": 0.501348877342217,
+      "q_bh_nonvert": 0.5606000550446286
+    },
+    {
+      "slot_feature": "P:ch",
+      "visual_feature": "top_canopy_paint_pct",
+      "r_quire_layout_ctrl": 0.2616,
+      "p": 0.01436592376192958,
+      "q_bh_all": 0.501348877342217
+    },
+    {
+      "slot_feature": "G:t",
+      "visual_feature": "root_to_canopy_ratio",
+      "r_quire_layout_ctrl": 0.2582,
+      "p": 0.01573700212416858,
+      "q_bh_all": 0.501348877342217
+    },
+    {
+      "slot_feature": "RF:t",
+      "visual_feature": "vertical_paint_centroid",
+      "r_quire_layout_ctrl": 0.2566,
+      "p": 0.01642831454681207,
+      "q_bh_all": 0.501348877342217
+    },
+    {
+      "slot_feature": "P:d",
+      "visual_feature": "green_foliage_pct",
+      "r_quire_layout_ctrl": 0.255,
+      "p": 0.017153883908222405,
+      "q_bh_all": 0.501348877342217,
+      "q_bh_nonvert": 0.5606000550446286
+    }
+  ],
+  "non_vertical_visual_audit": {
+    "n_nonvert_pairs": 242,
+    "n_surviving_nonvert_bh_fdr_005": 0,
+    "min_nonvert_q": 0.0606,
+    "top_5_nonvert_pairs": [
+      {
+        "slot_feature": "G:p",
+        "visual_feature": "red_crimson_pct",
+        "r_quire_layout_ctrl": 0.383,
+        "p": 0.0002505840115239528,
+        "q_bh_all": 0.08269272380290442,
+        "q_bh_nonvert": 0.06064133078879658
+      },
+      {
+        "slot_feature": "S:or",
+        "visual_feature": "mid_foliage_paint_pct",
+        "r_quire_layout_ctrl": 0.2727,
+        "p": 0.010619646895423624,
+        "q_bh_all": 0.501348877342217,
+        "q_bh_nonvert": 0.5606000550446286
+      },
+      {
+        "slot_feature": "P:qo",
+        "visual_feature": "dark_root_umber_pct",
+        "r_quire_layout_ctrl": -0.2675,
+        "p": 0.012252818910550597,
+        "q_bh_all": 0.501348877342217,
+        "q_bh_nonvert": 0.5606000550446286
+      },
+      {
+        "slot_feature": "RF:t",
+        "visual_feature": "root_branching_edge_ratio",
+        "r_quire_layout_ctrl": 0.2675,
+        "p": 0.012265097984278174,
+        "q_bh_all": 0.501348877342217,
+        "q_bh_nonvert": 0.5606000550446286
+      },
+      {
+        "slot_feature": "G:t",
+        "visual_feature": "blue_pigment_pct",
+        "r_quire_layout_ctrl": 0.2641,
+        "p": 0.01344823040470791,
+        "q_bh_all": 0.501348877342217,
+        "q_bh_nonvert": 0.5606000550446286
+      }
+    ]
+  }
+}
