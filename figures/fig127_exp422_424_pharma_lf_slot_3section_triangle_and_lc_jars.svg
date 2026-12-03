@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 127: Pharma Lf Q20 Syntactic Context (Exp422), Herbal-Pharma-Q20 3-Section Triangle (Exp423) &amp; Jar Lc vs Plant Lf Anatomy (Exp424)">
+  <title>Figure 127: Pharma Lf Q20 Syntactic Context (Exp422), Herbal-Pharma-Q20 3-Section Triangle (Exp423) &amp; Jar Lc vs Plant Lf Anatomy (Exp424)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 127 — Pharma Lf Syntactic Slot (Exp422), 3-Section Triangle (Exp423) &amp; Jar Lc vs. Plant Lf (Exp424)</text>
+  <text x="28" y="53" class="note">Lf plant labels sit in a dedicated ar-&gt;[Lf]-&gt;V:a slot (repelling P:qo OR=0.32, p=5.5e-16), bridge Herbal&lt;-&gt;Pharma&lt;-&gt;Q20 (OR=24.3, p=2.1e-13), while jars Lc are 92.9% hapax!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Q20 Syntactic Context Around Lf Words (Exp422)</text>
+  <text x="168.0" y="120" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Left S:S:ar</text>
+  <rect x="176.0" y="111" width="94.6" height="9.5" rx="2" fill="#059669"/>
+  <text x="275.6" y="120" class="val" style="font-size:6.9px">OR=1.89 (ATTRACT, p=5.2e-06)</text>
+  <text x="168.0" y="148" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Left S:S:edy</text>
+  <rect x="176.0" y="139" width="25.8" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="206.8" y="148" class="val" style="font-size:6.9px">OR=0.52 (REPEL, p=4.7e-07)</text>
+  <text x="168.0" y="176" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Right V:V:a</text>
+  <rect x="176.0" y="167" width="89.2" height="9.5" rx="2" fill="#059669"/>
+  <text x="270.2" y="176" class="val" style="font-size:6.9px">OR=1.78 (ATTRACT, p=1.5e-10)</text>
+  <text x="168.0" y="204" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Right P:P:qo</text>
+  <rect x="176.0" y="195" width="16.1" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="197.1" y="204" class="val" style="font-size:6.9px">OR=0.32 (REPEL, p=5.5e-16!)</text>
+  <text x="40" y="246" class="val" style="font-size:7.2px;fill:#2563eb">• Blind Odd-&gt;Even Left-Neighbor Profile: r=+0.5251 (p=1.01e-03!)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. 3-Section Triangle: Herbal &lt;-&gt; Pharma Lf &lt;-&gt; Q20 (Exp423)</text>
+  <text x="168.0" y="338" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Lf in Q20 -&gt; Herbal</text>
+  <rect x="176.0" y="329" width="101.2" height="10" rx="2" fill="#059669"/>
+  <text x="282.2" y="338" class="val" style="font-size:7.0px">79.2% (38/48 in Herbal!)</text>
+  <text x="168.0" y="372" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Lf NOT Q20 -&gt; Herbal</text>
+  <rect x="176.0" y="363" width="17.3" height="10" rx="2" fill="#94a3b8"/>
+  <text x="198.3" y="372" class="val" style="font-size:7.0px">13.5% (10/74 in Herbal)</text>
+  <text x="40" y="408" class="val" style="font-size:7.3px;fill:#059669">• 3-Section Triangle: OR = 24.32, Fisher p = 2.06e-13!</text>
+  <text x="40" y="432" class="axis" style="font-size:7.1px;fill:#1e293b">• Core triangle words: y, chor, dar, okaiin, chy, r</text>
+  <text x="40" y="452" class="axis" style="font-size:7.1px;fill:#1e293b">• Top Herbal hubs: f27r(19%), f33v(18%), f40r(18%), f15v(17%)</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Pharma Jar (Lc) vs. Plant-Part (Lf) Anatomy (Exp424)</text>
+  <text x="608.0" y="132" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Lc Jars Hapax %</text>
+  <rect x="616.0" y="123" width="102.1" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="723.1" y="132" class="val" style="font-size:6.9px">92.9% (13/14 unique!)</text>
+  <text x="608.0" y="168" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Lf Plants Hapax %</text>
+  <rect x="616.0" y="159" width="45.1" height="9.5" rx="2" fill="#059669"/>
+  <text x="666.1" y="168" class="val" style="font-size:6.9px">41.0% (OR=18.7, p=2.8e-04)</text>
+  <text x="608.0" y="204" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Lc Jars in Prose %</text>
+  <rect x="616.0" y="195" width="7.9" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="628.9" y="204" class="val" style="font-size:6.9px">7.1% (1/14 only!)</text>
+  <text x="608.0" y="240" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Lf Plants in Prose %</text>
+  <rect x="616.0" y="231" width="62.2" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="683.2" y="240" class="val" style="font-size:6.9px">56.6% (69/122, p=4.0e-04)</text>
+  <text x="482" y="294" class="val" style="font-size:7.3px;fill:#7c3aed">• Word Length: Lc Jars = 7.21 ch vs Lf Plants = 5.37 ch (MW p=2.24e-05!)</text>
+  <text x="482" y="324" class="val" style="font-size:7.3px;fill:#059669">Functional Meaning Confirmed Across 3 Sections:</text>
+  <text x="482" y="348" class="axis" style="font-size:7.2px;fill:#1e293b">1. Lc (Jars): Long (7.2ch), 92.9% unique compound/vessel titles</text>
+  <text x="482" y="366" class="axis" style="font-size:7.2px;fill:#1e293b">   that almost never recur in recipes (0.0% Q20, 7.1% any prose).</text>
+  <text x="482" y="392" class="axis" style="font-size:7.2px;fill:#1e293b">2. Lf (Plant Parts): Short (5.4ch), reusable materia medica</text>
+  <text x="482" y="410" class="axis" style="font-size:7.2px;fill:#1e293b">   ingredients bridging Herbal &lt;-&gt; Pharma &lt;-&gt; Q20 (OR=24.3!).</text>
+  <text x="482" y="438" class="axis" style="font-size:7.1px;fill:#475569">• 0 historical plaintext words claimed — pure structural mapping.</text>
+  <text x="28" y="498" class="note">v15.7.0 (Exp422-424): Lf repels P:qo (p=5.5e-16), bridges Herbal&lt;-&gt;Pharma&lt;-&gt;Q20 (OR=24.3, p=2.1e-13); Lc jars are 92.9% hapax &amp; 7.21ch long (p=2.2e-5).</text>
+</svg>

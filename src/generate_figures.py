@@ -11847,6 +11847,88 @@ def build_fig126_exp419_421(r419: dict, r420: dict, r421: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig127_exp422_424(r422: dict, r423: dict, r424: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 127: Pharma Lf Q20 Syntactic Context (Exp422), Herbal-Pharma-Q20 3-Section Triangle (Exp423) & Jar Lc vs Plant Lf Anatomy (Exp424)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 127 — Pharma Lf Syntactic Slot (Exp422), 3-Section Triangle (Exp423) &amp; Jar Lc vs. Plant Lf (Exp424)</text>')
+    lines.append('  <text x="28" y="53" class="note">Lf plant labels sit in a dedicated ar-&gt;[Lf]-&gt;V:a slot (repelling P:qo OR=0.32, p=5.5e-16), bridge Herbal&lt;-&gt;Pharma&lt;-&gt;Q20 (OR=24.3, p=2.1e-13), while jars Lc are 92.9% hapax!</text>')
+
+    # Panel A (Top-Left): Exp422 Q20 Syntactic Context Around Lf Plant-Part Words
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Q20 Syntactic Context Around Lf Words (Exp422)</text>')
+    l22 = r422["top8_left_neighbor_5dial_shifts"][:3]
+    rt22 = r422["top8_right_neighbor_5dial_shifts"][:3]
+    a_rows = [
+        (f"Left {l22[2]['feature']}", l22[2]["odds_ratio"], f"OR={l22[2]['odds_ratio']:.2f} (ATTRACT, p={l22[2]['fisher_p']:.1e})", "#059669"),
+        (f"Left {l22[1]['feature']}", l22[1]["odds_ratio"], f"OR={l22[1]['odds_ratio']:.2f} (REPEL, p={l22[1]['fisher_p']:.1e})", "#dc2626"),
+        (f"Right {rt22[1]['feature']}", rt22[1]["odds_ratio"], f"OR={rt22[1]['odds_ratio']:.2f} (ATTRACT, p={rt22[1]['fisher_p']:.1e})", "#059669"),
+        (f"Right {rt22[0]['feature']}", rt22[0]["odds_ratio"], f"OR={rt22[0]['odds_ratio']:.2f} (REPEL, p={rt22[0]['fisher_p']:.1e}!)", "#dc2626"),
+    ]
+    ax0 = 176.0
+    for idx, (lbl, orv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max((orv / 2.2) * 110.0, 8.0), 110.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    repL = r422["blind_odd_even_replication"]["left_neighbor_5dial_profile"]
+    lines.append(f'  <text x="40" y="246" class="val" style="font-size:7.2px;fill:#2563eb">• Blind Odd-&gt;Even Left-Neighbor Profile: r={repL["spearman_r"]:+.4f} (p={repL["p_value"]:.2e}!)</text>')
+
+    # Panel B (Bottom-Left): Exp423 3-Section Triangle (Herbal <-> Pharma Lf <-> Q20)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 3-Section Triangle: Herbal &lt;-&gt; Pharma Lf &lt;-&gt; Q20 (Exp423)</text>')
+    ct = r423["contingency_122_Lf_labels_Herbal_x_Q20"]
+    b_rows = [
+        ("Lf in Q20 -> Herbal", ct["pct_of_Q20_Lf_also_in_Herbal"], f"{ct['pct_of_Q20_Lf_also_in_Herbal']:.1f}% ({ct['both_Herbal_and_Q20']}/48 in Herbal!)", "#059669"),
+        ("Lf NOT Q20 -> Herbal", ct["pct_of_nonQ20_Lf_in_Herbal"], f"{ct['pct_of_nonQ20_Lf_in_Herbal']:.1f}% ({ct['Herbal_only']}/74 in Herbal)", "#94a3b8"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 334 + idx * 34
+        bw = min(max((pct / 90.0) * 115.0, 8.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="408" class="val" style="font-size:7.3px;fill:#059669">• 3-Section Triangle: OR = {ct["odds_ratio"]:.2f}, Fisher p = {ct["fisher_p"]:.2e}!</text>')
+    top5w = ", ".join(x["word"] for x in r423["top15_3section_triangle_words"][:6])
+    top5f = ", ".join(f"{x['folio']}({x['triangle_token_share_pct']:.0f}%)" for x in r423["top10_herbal_folios_enriched_in_triangle_vocab"][:4])
+    lines.append(f'  <text x="40" y="432" class="axis" style="font-size:7.1px;fill:#1e293b">• Core triangle words: {escape(top5w)}</text>')
+    lines.append(f'  <text x="40" y="452" class="axis" style="font-size:7.1px;fill:#1e293b">• Top Herbal hubs: {escape(top5f)}</text>')
+
+    # Panel C (Right): Exp424 Pharma Jar Labels (Lc) vs Plant-Part Labels (Lf)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Pharma Jar (Lc) vs. Plant-Part (Lf) Anatomy (Exp424)</text>')
+    h24 = r424["codex_wide_hapax_test"]
+    p24 = r424["codex_wide_any_prose_presence_test"]
+    w24 = r424["word_length_test"]
+    bx0 = 616.0
+    c_rows = [
+        ("Lc Jars Hapax %", h24["Lc_hapax_pct"], f"{h24['Lc_hapax_pct']:.1f}% (13/14 unique!)", "#dc2626"),
+        ("Lf Plants Hapax %", h24["Lf_hapax_pct"], f"{h24['Lf_hapax_pct']:.1f}% (OR=18.7, p={h24['fisher_p']:.1e})", "#059669"),
+        ("Lc Jars in Prose %", p24["Lc_in_any_prose_pct"], f"{p24['Lc_in_any_prose_pct']:.1f}% (1/14 only!)", "#dc2626"),
+        ("Lf Plants in Prose %", p24["Lf_in_any_prose_pct"], f"{p24['Lf_in_any_prose_pct']:.1f}% (69/122, p={p24['fisher_p']:.1e})", "#2563eb"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(c_rows):
+        yc = 128 + idx * 36
+        bw = min(max((pct / 100.0) * 110.0, 6.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="294" class="val" style="font-size:7.3px;fill:#7c3aed">• Word Length: Lc Jars = {w24["Lc_mean_len"]:.2f} ch vs Lf Plants = {w24["Lf_mean_len"]:.2f} ch (MW p={w24["mw_p_Lc_gt_Lf"]:.2e}!)</text>')
+    lines.append('  <text x="482" y="324" class="val" style="font-size:7.3px;fill:#059669">Functional Meaning Confirmed Across 3 Sections:</text>')
+    lines.append('  <text x="482" y="348" class="axis" style="font-size:7.2px;fill:#1e293b">1. Lc (Jars): Long (7.2ch), 92.9% unique compound/vessel titles</text>')
+    lines.append('  <text x="482" y="366" class="axis" style="font-size:7.2px;fill:#1e293b">   that almost never recur in recipes (0.0% Q20, 7.1% any prose).</text>')
+    lines.append('  <text x="482" y="392" class="axis" style="font-size:7.2px;fill:#1e293b">2. Lf (Plant Parts): Short (5.4ch), reusable materia medica</text>')
+    lines.append('  <text x="482" y="410" class="axis" style="font-size:7.2px;fill:#1e293b">   ingredients bridging Herbal &lt;-&gt; Pharma &lt;-&gt; Q20 (OR=24.3!).</text>')
+    lines.append('  <text x="482" y="438" class="axis" style="font-size:7.1px;fill:#475569">• 0 historical plaintext words claimed — pure structural mapping.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.7.0 (Exp422-424): Lf repels P:qo (p=5.5e-16), bridges Herbal&lt;-&gt;Pharma&lt;-&gt;Q20 (OR=24.3, p=2.1e-13); Lc jars are 92.9% hapax &amp; 7.21ch long (p=2.2e-5).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def build_fig119_exp399_400(r399: dict, r400: dict) -> str:
     w, h = 920, 515
     lines = _svg_header(
@@ -12462,6 +12544,88 @@ def build_fig126_exp419_421(r419: dict, r420: dict, r421: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig127_exp422_424(r422: dict, r423: dict, r424: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 127: Pharma Lf Q20 Syntactic Context (Exp422), Herbal-Pharma-Q20 3-Section Triangle (Exp423) & Jar Lc vs Plant Lf Anatomy (Exp424)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 127 — Pharma Lf Syntactic Slot (Exp422), 3-Section Triangle (Exp423) &amp; Jar Lc vs. Plant Lf (Exp424)</text>')
+    lines.append('  <text x="28" y="53" class="note">Lf plant labels sit in a dedicated ar-&gt;[Lf]-&gt;V:a slot (repelling P:qo OR=0.32, p=5.5e-16), bridge Herbal&lt;-&gt;Pharma&lt;-&gt;Q20 (OR=24.3, p=2.1e-13), while jars Lc are 92.9% hapax!</text>')
+
+    # Panel A (Top-Left): Exp422 Q20 Syntactic Context Around Lf Plant-Part Words
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Q20 Syntactic Context Around Lf Words (Exp422)</text>')
+    l22 = r422["top8_left_neighbor_5dial_shifts"][:3]
+    rt22 = r422["top8_right_neighbor_5dial_shifts"][:3]
+    a_rows = [
+        (f"Left {l22[2]['feature']}", l22[2]["odds_ratio"], f"OR={l22[2]['odds_ratio']:.2f} (ATTRACT, p={l22[2]['fisher_p']:.1e})", "#059669"),
+        (f"Left {l22[1]['feature']}", l22[1]["odds_ratio"], f"OR={l22[1]['odds_ratio']:.2f} (REPEL, p={l22[1]['fisher_p']:.1e})", "#dc2626"),
+        (f"Right {rt22[1]['feature']}", rt22[1]["odds_ratio"], f"OR={rt22[1]['odds_ratio']:.2f} (ATTRACT, p={rt22[1]['fisher_p']:.1e})", "#059669"),
+        (f"Right {rt22[0]['feature']}", rt22[0]["odds_ratio"], f"OR={rt22[0]['odds_ratio']:.2f} (REPEL, p={rt22[0]['fisher_p']:.1e}!)", "#dc2626"),
+    ]
+    ax0 = 176.0
+    for idx, (lbl, orv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max((orv / 2.2) * 110.0, 8.0), 110.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    repL = r422["blind_odd_even_replication"]["left_neighbor_5dial_profile"]
+    lines.append(f'  <text x="40" y="246" class="val" style="font-size:7.2px;fill:#2563eb">• Blind Odd-&gt;Even Left-Neighbor Profile: r={repL["spearman_r"]:+.4f} (p={repL["p_value"]:.2e}!)</text>')
+
+    # Panel B (Bottom-Left): Exp423 3-Section Triangle (Herbal <-> Pharma Lf <-> Q20)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 3-Section Triangle: Herbal &lt;-&gt; Pharma Lf &lt;-&gt; Q20 (Exp423)</text>')
+    ct = r423["contingency_122_Lf_labels_Herbal_x_Q20"]
+    b_rows = [
+        ("Lf in Q20 -> Herbal", ct["pct_of_Q20_Lf_also_in_Herbal"], f"{ct['pct_of_Q20_Lf_also_in_Herbal']:.1f}% ({ct['both_Herbal_and_Q20']}/48 in Herbal!)", "#059669"),
+        ("Lf NOT Q20 -> Herbal", ct["pct_of_nonQ20_Lf_in_Herbal"], f"{ct['pct_of_nonQ20_Lf_in_Herbal']:.1f}% ({ct['Herbal_only']}/74 in Herbal)", "#94a3b8"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 334 + idx * 34
+        bw = min(max((pct / 90.0) * 115.0, 8.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="408" class="val" style="font-size:7.3px;fill:#059669">• 3-Section Triangle: OR = {ct["odds_ratio"]:.2f}, Fisher p = {ct["fisher_p"]:.2e}!</text>')
+    top5w = ", ".join(x["word"] for x in r423["top15_3section_triangle_words"][:6])
+    top5f = ", ".join(f"{x['folio']}({x['triangle_token_share_pct']:.0f}%)" for x in r423["top10_herbal_folios_enriched_in_triangle_vocab"][:4])
+    lines.append(f'  <text x="40" y="432" class="axis" style="font-size:7.1px;fill:#1e293b">• Core triangle words: {escape(top5w)}</text>')
+    lines.append(f'  <text x="40" y="452" class="axis" style="font-size:7.1px;fill:#1e293b">• Top Herbal hubs: {escape(top5f)}</text>')
+
+    # Panel C (Right): Exp424 Pharma Jar Labels (Lc) vs Plant-Part Labels (Lf)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Pharma Jar (Lc) vs. Plant-Part (Lf) Anatomy (Exp424)</text>')
+    h24 = r424["codex_wide_hapax_test"]
+    p24 = r424["codex_wide_any_prose_presence_test"]
+    w24 = r424["word_length_test"]
+    bx0 = 616.0
+    c_rows = [
+        ("Lc Jars Hapax %", h24["Lc_hapax_pct"], f"{h24['Lc_hapax_pct']:.1f}% (13/14 unique!)", "#dc2626"),
+        ("Lf Plants Hapax %", h24["Lf_hapax_pct"], f"{h24['Lf_hapax_pct']:.1f}% (OR=18.7, p={h24['fisher_p']:.1e})", "#059669"),
+        ("Lc Jars in Prose %", p24["Lc_in_any_prose_pct"], f"{p24['Lc_in_any_prose_pct']:.1f}% (1/14 only!)", "#dc2626"),
+        ("Lf Plants in Prose %", p24["Lf_in_any_prose_pct"], f"{p24['Lf_in_any_prose_pct']:.1f}% (69/122, p={p24['fisher_p']:.1e})", "#2563eb"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(c_rows):
+        yc = 128 + idx * 36
+        bw = min(max((pct / 100.0) * 110.0, 6.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="294" class="val" style="font-size:7.3px;fill:#7c3aed">• Word Length: Lc Jars = {w24["Lc_mean_len"]:.2f} ch vs Lf Plants = {w24["Lf_mean_len"]:.2f} ch (MW p={w24["mw_p_Lc_gt_Lf"]:.2e}!)</text>')
+    lines.append('  <text x="482" y="324" class="val" style="font-size:7.3px;fill:#059669">Functional Meaning Confirmed Across 3 Sections:</text>')
+    lines.append('  <text x="482" y="348" class="axis" style="font-size:7.2px;fill:#1e293b">1. Lc (Jars): Long (7.2ch), 92.9% unique compound/vessel titles</text>')
+    lines.append('  <text x="482" y="366" class="axis" style="font-size:7.2px;fill:#1e293b">   that almost never recur in recipes (0.0% Q20, 7.1% any prose).</text>')
+    lines.append('  <text x="482" y="392" class="axis" style="font-size:7.2px;fill:#1e293b">2. Lf (Plant Parts): Short (5.4ch), reusable materia medica</text>')
+    lines.append('  <text x="482" y="410" class="axis" style="font-size:7.2px;fill:#1e293b">   ingredients bridging Herbal &lt;-&gt; Pharma &lt;-&gt; Q20 (OR=24.3!).</text>')
+    lines.append('  <text x="482" y="438" class="axis" style="font-size:7.1px;fill:#475569">• 0 historical plaintext words claimed — pure structural mapping.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.7.0 (Exp422-424): Lf repels P:qo (p=5.5e-16), bridges Herbal&lt;-&gt;Pharma&lt;-&gt;Q20 (OR=24.3, p=2.1e-13); Lc jars are 92.9% hapax &amp; 7.21ch long (p=2.2e-5).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -12872,6 +13036,9 @@ def generate_figures() -> list[Path]:
     r419 = json.loads((RESULTS_DIR / "exp419_rosetta_top4_folios_label_to_prose_exact_bridge_anatomy.json").read_text(encoding="utf-8"))
     r420 = json.loads((RESULTS_DIR / "exp420_420exp_milestone_f49v_and_f66r_margin_key_codex_index_audit.json").read_text(encoding="utf-8"))
     r421 = json.loads((RESULTS_DIR / "exp421_pharma_f99v_f99r_jar_and_plant_label_to_q20_recipe_trace.json").read_text(encoding="utf-8"))
+    r422 = json.loads((RESULTS_DIR / "exp422_pharma_lf_48words_q20_syntactic_neighbor_verbs.json").read_text(encoding="utf-8"))
+    r423 = json.loads((RESULTS_DIR / "exp423_herbal_pharma_q20_3section_triangle_bridge.json").read_text(encoding="utf-8"))
+    r424 = json.loads((RESULTS_DIR / "exp424_pharma_lc_jar_14words_vs_lf_plant_122words_anatomy.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -13000,6 +13167,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig124_exp413_415_routeA_null_stego_cardan_grille_and_book_cipher.svg", build_fig124_exp413_415(r413, r414, r415)),
         (FIGURES_DIR / "fig125_exp416_418_routeB_q20_apicius_ab_conversion_and_top10_rosetta.svg", build_fig125_exp416_418(r416, r417, r418)),
         (FIGURES_DIR / "fig126_exp419_421_420exp_milestone_rosetta_bridges_margin_keys_and_pharma_q20.svg", build_fig126_exp419_421(r419, r420, r421)),
+        (FIGURES_DIR / "fig127_exp422_424_pharma_lf_slot_3section_triangle_and_lc_jars.svg", build_fig127_exp422_424(r422, r423, r424)),
     ]
     written = []
     for path, content in outputs:

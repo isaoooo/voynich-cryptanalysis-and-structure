@@ -1,5 +1,5 @@
 {
-  "version": "15.6.0",
+  "version": "15.7.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -530,6 +530,10 @@
     "exp419_pooled_5dial_overlap": 0.3662,
     "exp420_f49v_row_key_p": 0.6467,
     "exp421_pharma_lf_in_q20_pct": 39.34,
-    "exp421_pharma_lf_q20_pos": 0.5489
+    "exp421_pharma_lf_q20_pos": 0.5489,
+    "exp422_lf_left_odd_even_r": 0.5251,
+    "exp423_3section_triangle_or": 24.32,
+    "exp424_lc_global_hapax_pct": 92.86,
+    "exp424_lc_mean_len": 7.21
   }
 }

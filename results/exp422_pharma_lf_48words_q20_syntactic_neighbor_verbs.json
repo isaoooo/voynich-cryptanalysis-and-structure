@@ -1,0 +1,233 @@
+{
+  "experiment": "Exp422",
+  "n_lf_left_contexts_q20": 635,
+  "n_lf_right_contexts_q20": 610,
+  "blind_odd_even_replication": {
+    "left_neighbor_5dial_profile": {
+      "n_features": 36,
+      "spearman_r": 0.5251,
+      "p_value": 0.001008
+    },
+    "right_neighbor_5dial_profile": {
+      "n_features": 38,
+      "spearman_r": 0.185,
+      "p_value": 0.2661
+    }
+  },
+  "top8_left_neighbor_5dial_shifts": [
+    {
+      "feature": "S:S:ey",
+      "lf_count": 46,
+      "lf_rate_pct": 1.81,
+      "bg_rate_pct": 3.58,
+      "odds_ratio": 0.497,
+      "fisher_p": 3.896e-07
+    },
+    {
+      "feature": "S:S:edy",
+      "lf_count": 52,
+      "lf_rate_pct": 2.05,
+      "bg_rate_pct": 3.88,
+      "odds_ratio": 0.517,
+      "fisher_p": 4.741e-07
+    },
+    {
+      "feature": "S:S:ar",
+      "lf_count": 69,
+      "lf_rate_pct": 2.72,
+      "bg_rate_pct": 1.45,
+      "odds_ratio": 1.893,
+      "fisher_p": 5.199e-06
+    },
+    {
+      "feature": "V:V:a",
+      "lf_count": 147,
+      "lf_rate_pct": 5.79,
+      "bg_rate_pct": 3.87,
+      "odds_ratio": 1.527,
+      "fisher_p": 6.038e-06
+    },
+    {
+      "feature": "V:V:e",
+      "lf_count": 140,
+      "lf_rate_pct": 5.51,
+      "bg_rate_pct": 7.46,
+      "odds_ratio": 0.724,
+      "fisher_p": 0.0001813
+    },
+    {
+      "feature": "P:P:sh",
+      "lf_count": 25,
+      "lf_rate_pct": 0.98,
+      "bg_rate_pct": 1.94,
+      "odds_ratio": 0.501,
+      "fisher_p": 0.0002684
+    },
+    {
+      "feature": "S:S:r",
+      "lf_count": 46,
+      "lf_rate_pct": 1.81,
+      "bg_rate_pct": 1.0,
+      "odds_ratio": 1.819,
+      "fisher_p": 0.0003889
+    },
+    {
+      "feature": "V:V:NONE",
+      "lf_count": 123,
+      "lf_rate_pct": 4.84,
+      "bg_rate_pct": 6.26,
+      "odds_ratio": 0.762,
+      "fisher_p": 0.003683
+    }
+  ],
+  "top8_right_neighbor_5dial_shifts": [
+    {
+      "feature": "P:P:qo",
+      "lf_count": 37,
+      "lf_rate_pct": 1.52,
+      "bg_rate_pct": 4.58,
+      "odds_ratio": 0.321,
+      "fisher_p": 5.464e-16
+    },
+    {
+      "feature": "V:V:a",
+      "lf_count": 167,
+      "lf_rate_pct": 6.84,
+      "bg_rate_pct": 3.95,
+      "odds_ratio": 1.785,
+      "fisher_p": 1.511e-10
+    },
+    {
+      "feature": "G:G:k",
+      "lf_count": 131,
+      "lf_rate_pct": 5.37,
+      "bg_rate_pct": 8.43,
+      "odds_ratio": 0.616,
+      "fisher_p": 2.106e-08
+    },
+    {
+      "feature": "G:G:NONE",
+      "lf_count": 357,
+      "lf_rate_pct": 14.63,
+      "bg_rate_pct": 11.11,
+      "odds_ratio": 1.372,
+      "fisher_p": 3e-07
+    },
+    {
+      "feature": "S:S:n",
+      "lf_count": 18,
+      "lf_rate_pct": 0.74,
+      "bg_rate_pct": 0.18,
+      "odds_ratio": 4.11,
+      "fisher_p": 3.601e-06
+    },
+    {
+      "feature": "S:S:in",
+      "lf_count": 58,
+      "lf_rate_pct": 2.38,
+      "bg_rate_pct": 1.34,
+      "odds_ratio": 1.797,
+      "fisher_p": 0.0001137
+    },
+    {
+      "feature": "P:P:NONE",
+      "lf_count": 199,
+      "lf_rate_pct": 8.16,
+      "bg_rate_pct": 6.41,
+      "odds_ratio": 1.297,
+      "fisher_p": 0.001089
+    },
+    {
+      "feature": "S:S:edy",
+      "lf_count": 63,
+      "lf_rate_pct": 2.58,
+      "bg_rate_pct": 3.8,
+      "odds_ratio": 0.671,
+      "fisher_p": 0.001607
+    }
+  ],
+  "top10_exact_left_words_before_Lf": [
+    {
+      "word": "aiin",
+      "count": 19
+    },
+    {
+      "word": "ar",
+      "count": 17
+    },
+    {
+      "word": "qokain",
+      "count": 11
+    },
+    {
+      "word": "daiin",
+      "count": 11
+    },
+    {
+      "word": "al",
+      "count": 9
+    },
+    {
+      "word": "otaiin",
+      "count": 9
+    },
+    {
+      "word": "qokaiin",
+      "count": 9
+    },
+    {
+      "word": "qokal",
+      "count": 8
+    },
+    {
+      "word": "okaiin",
+      "count": 8
+    },
+    {
+      "word": "qotaiin",
+      "count": 8
+    }
+  ],
+  "top10_exact_right_words_after_Lf": [
+    {
+      "word": "aiin",
+      "count": 31
+    },
+    {
+      "word": "ar",
+      "count": 20
+    },
+    {
+      "word": "al",
+      "count": 19
+    },
+    {
+      "word": "chedy",
+      "count": 18
+    },
+    {
+      "word": "ain",
+      "count": 13
+    },
+    {
+      "word": "ol",
+      "count": 12
+    },
+    {
+      "word": "okaiin",
+      "count": 11
+    },
+    {
+      "word": "shey",
+      "count": 11
+    },
+    {
+      "word": "cheey",
+      "count": 10
+    },
+    {
+      "word": "chey",
+      "count": 9
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "experiment": "Exp424",
+  "counts": {
+    "n_unique_Lc_jars": 14,
+    "n_unique_Lf_plants": 122
+  },
+  "codex_wide_hapax_test": {
+    "Lc_hapax_pct": 92.86,
+    "Lf_hapax_pct": 40.98,
+    "odds_ratio": 18.72,
+    "fisher_p": 0.0002756
+  },
+  "codex_wide_any_prose_presence_test": {
+    "Lc_in_any_prose_pct": 7.14,
+    "Lf_in_any_prose_pct": 56.56,
+    "odds_ratio": 0.059,
+    "fisher_p": 0.0004005
+  },
+  "word_length_test": {
+    "Lc_mean_len": 7.21,
+    "Lf_mean_len": 5.37,
+    "mw_p_Lc_gt_Lf": 2.24e-05
+  },
+  "all_14_Lc_jar_labels": [
+    {
+      "word": "daramdal",
+      "len": 8,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:d|G:NONE|V:a|RF:c|S:al"
+    },
+    {
+      "word": "darolaly",
+      "len": 8,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:d|G:NONE|V:o|RF:f|S:ly"
+    },
+    {
+      "word": "ofyskydal",
+      "len": 9,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:o|G:k|V:o|RF:c|S:al"
+    },
+    {
+      "word": "okalyd",
+      "len": 6,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:o|G:k|V:a|RF:c|S:NONE"
+    },
+    {
+      "word": "okaradag",
+      "len": 8,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:o|G:k|V:a|RF:a|S:g"
+    },
+    {
+      "word": "okaramy",
+      "len": 7,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:o|G:k|V:a|RF:m|S:y"
+    },
+    {
+      "word": "okoldody",
+      "len": 8,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:o|G:k|V:o|RF:c|S:ody"
+    },
+    {
+      "word": "oparal",
+      "len": 6,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:o|G:p|V:o|RF:f|S:al"
+    },
+    {
+      "word": "oralas",
+      "len": 6,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:o|G:NONE|V:o|RF:s|S:s"
+    },
+    {
+      "word": "otaldy",
+      "len": 6,
+      "global_ms408_count": 8,
+      "any_prose_count": 4,
+      "five_dial": "P:o|G:t|V:a|RF:f|S:dy"
+    },
+    {
+      "word": "otoram",
+      "len": 6,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:o|G:t|V:o|RF:f|S:am"
+    },
+    {
+      "word": "otorchety",
+      "len": 9,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:o|G:t|V:e|RF:e|S:y"
+    },
+    {
+      "word": "tsholdy",
+      "len": 7,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:t|G:t|V:o|RF:f|S:dy"
+    },
+    {
+      "word": "yteoldy",
+      "len": 7,
+      "global_ms408_count": 1,
+      "any_prose_count": 0,
+      "five_dial": "P:y|G:t|V:e|RF:f|S:dy"
+    }
+  ]
+}

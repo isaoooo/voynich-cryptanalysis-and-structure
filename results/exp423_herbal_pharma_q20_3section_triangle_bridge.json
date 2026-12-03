@@ -1,0 +1,177 @@
+{
+  "experiment": "Exp423",
+  "contingency_122_Lf_labels_Herbal_x_Q20": {
+    "both_Herbal_and_Q20": 38,
+    "Q20_only": 10,
+    "Herbal_only": 10,
+    "neither": 64,
+    "pct_of_Q20_Lf_also_in_Herbal": 79.17,
+    "pct_of_nonQ20_Lf_in_Herbal": 13.51,
+    "odds_ratio": 24.32,
+    "fisher_p": 2.061e-13
+  },
+  "top15_3section_triangle_words": [
+    {
+      "word": "y",
+      "herbal_count": 99,
+      "q20_count": 74,
+      "five_dial": "P:NONE|G:NONE|V:NONE|RF:y|S:NONE"
+    },
+    {
+      "word": "chor",
+      "herbal_count": 151,
+      "q20_count": 16,
+      "five_dial": "P:ch|G:NONE|V:NONE|RF:h|S:or"
+    },
+    {
+      "word": "dar",
+      "herbal_count": 111,
+      "q20_count": 43,
+      "five_dial": "P:d|G:NONE|V:a|RF:a|S:r"
+    },
+    {
+      "word": "okaiin",
+      "herbal_count": 55,
+      "q20_count": 97,
+      "five_dial": "P:o|G:k|V:o|RF:k|S:aiin"
+    },
+    {
+      "word": "chy",
+      "herbal_count": 109,
+      "q20_count": 12,
+      "five_dial": "P:NONE|G:NONE|V:NONE|RF:h|S:y"
+    },
+    {
+      "word": "r",
+      "herbal_count": 45,
+      "q20_count": 40,
+      "five_dial": "P:NONE|G:NONE|V:NONE|RF:f|S:NONE"
+    },
+    {
+      "word": "otar",
+      "herbal_count": 21,
+      "q20_count": 59,
+      "five_dial": "P:o|G:t|V:o|RF:t|S:ar"
+    },
+    {
+      "word": "otal",
+      "herbal_count": 21,
+      "q20_count": 52,
+      "five_dial": "P:o|G:t|V:o|RF:t|S:al"
+    },
+    {
+      "word": "okar",
+      "herbal_count": 31,
+      "q20_count": 41,
+      "five_dial": "P:o|G:k|V:o|RF:k|S:ar"
+    },
+    {
+      "word": "ain",
+      "herbal_count": 14,
+      "q20_count": 56,
+      "five_dial": "P:NONE|G:NONE|V:a|RF:i|S:n"
+    },
+    {
+      "word": "char",
+      "herbal_count": 32,
+      "q20_count": 32,
+      "five_dial": "P:ch|G:NONE|V:NONE|RF:h|S:ar"
+    },
+    {
+      "word": "oky",
+      "herbal_count": 50,
+      "q20_count": 11,
+      "five_dial": "P:o|G:k|V:o|RF:k|S:y"
+    },
+    {
+      "word": "dam",
+      "herbal_count": 43,
+      "q20_count": 11,
+      "five_dial": "P:d|G:NONE|V:a|RF:a|S:m"
+    },
+    {
+      "word": "am",
+      "herbal_count": 15,
+      "q20_count": 28,
+      "five_dial": "P:NONE|G:NONE|V:a|RF:m|S:NONE"
+    },
+    {
+      "word": "otol",
+      "herbal_count": 29,
+      "q20_count": 10,
+      "five_dial": "P:o|G:t|V:o|RF:t|S:ol"
+    }
+  ],
+  "top10_herbal_folios_enriched_in_triangle_vocab": [
+    {
+      "folio": "f27r",
+      "currier": "A",
+      "n_tokens": 93,
+      "triangle_token_share_pct": 19.35,
+      "unique_triangle_words": 9
+    },
+    {
+      "folio": "f33v",
+      "currier": "B",
+      "n_tokens": 114,
+      "triangle_token_share_pct": 18.42,
+      "unique_triangle_words": 12
+    },
+    {
+      "folio": "f40r",
+      "currier": "B",
+      "n_tokens": 102,
+      "triangle_token_share_pct": 17.65,
+      "unique_triangle_words": 8
+    },
+    {
+      "folio": "f15v",
+      "currier": "A",
+      "n_tokens": 69,
+      "triangle_token_share_pct": 17.39,
+      "unique_triangle_words": 6
+    },
+    {
+      "folio": "f6v",
+      "currier": "A",
+      "n_tokens": 116,
+      "triangle_token_share_pct": 16.38,
+      "unique_triangle_words": 9
+    },
+    {
+      "folio": "f55v",
+      "currier": "B",
+      "n_tokens": 104,
+      "triangle_token_share_pct": 16.35,
+      "unique_triangle_words": 10
+    },
+    {
+      "folio": "f23r",
+      "currier": "A",
+      "n_tokens": 109,
+      "triangle_token_share_pct": 15.6,
+      "unique_triangle_words": 10
+    },
+    {
+      "folio": "f6r",
+      "currier": "A",
+      "n_tokens": 86,
+      "triangle_token_share_pct": 15.12,
+      "unique_triangle_words": 7
+    },
+    {
+      "folio": "f39v",
+      "currier": "B",
+      "n_tokens": 146,
+      "triangle_token_share_pct": 15.07,
+      "unique_triangle_words": 11
+    },
+    {
+      "folio": "f50v",
+      "currier": "B",
+      "n_tokens": 100,
+      "triangle_token_share_pct": 15.0,
+      "unique_triangle_words": 10
+    }
+  ]
+}

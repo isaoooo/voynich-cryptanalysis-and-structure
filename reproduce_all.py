@@ -437,6 +437,9 @@ from exp418_codex_wide_top10_rosetta_candidate_folios_ranking import run_exp418
 from exp419_rosetta_top4_folios_label_to_prose_exact_bridge_anatomy import run_exp419
 from exp420_420exp_milestone_f49v_and_f66r_margin_key_codex_index_audit import run_exp420
 from exp421_pharma_f99v_f99r_jar_and_plant_label_to_q20_recipe_trace import run_exp421
+from exp422_pharma_lf_48words_q20_syntactic_neighbor_verbs import run_exp422
+from exp423_herbal_pharma_q20_3section_triangle_bridge import run_exp423
+from exp424_pharma_lc_jar_14words_vs_lf_plant_122words_anatomy import run_exp424
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -446,7 +449,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.6.0 — 421 Experiments, 126 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.7.0 — 424 Experiments, 127 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -885,6 +888,9 @@ def main():
     r419 = run_exp419()
     r420 = run_exp420()
     r421 = run_exp421()
+    r422 = run_exp422()
+    r423 = run_exp423()
+    r424 = run_exp424()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -901,7 +907,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.6.0",
+        "version": "15.7.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1432,6 +1438,10 @@ def main():
             "exp420_f49v_row_key_p": r420["folios"]["f49v"]["H1_row_by_row_init_match"]["perm_p_5000x"],
             "exp421_pharma_lf_in_q20_pct": r421["pharma_label_inventory"]["Lf_in_Q20_pct"],
             "exp421_pharma_lf_q20_pos": r421["q20_paragraph_position_of_traced_labels"]["Lf_only_mean_para_pos"],
+            "exp422_lf_left_odd_even_r": r422["blind_odd_even_replication"]["left_neighbor_5dial_profile"]["spearman_r"],
+            "exp423_3section_triangle_or": r423["contingency_122_Lf_labels_Herbal_x_Q20"]["odds_ratio"],
+            "exp424_lc_global_hapax_pct": r424["codex_wide_hapax_test"]["Lc_hapax_pct"],
+            "exp424_lc_mean_len": r424["word_length_test"]["Lc_mean_len"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -375,6 +375,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r417 = load("exp417_currier_ab_deterministic_5dial_conversion_table.json")
     r420 = load("exp420_420exp_milestone_f49v_and_f66r_margin_key_codex_index_audit.json")
     r421 = load("exp421_pharma_f99v_f99r_jar_and_plant_label_to_q20_recipe_trace.json")
+    r422 = load("exp422_pharma_lf_48words_q20_syntactic_neighbor_verbs.json")
+    r423 = load("exp423_herbal_pharma_q20_3section_triangle_bridge.json")
+    r424 = load("exp424_pharma_lc_jar_14words_vs_lf_plant_122words_anatomy.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1039,6 +1042,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp420_f66r_margin_row_key_null_check", "null_result", float(r420["folios"]["f66r"]["H1_row_by_row_init_match"]["perm_p_5000x"])),
         ("exp421_pharma_lf_vs_lc_q20_transfer_fisher", "positive_claim", float(r421["pharma_label_inventory"]["Lf_vs_Lc_Q20_transfer_fisher_p"])),
         ("exp421_pharma_lf_q20_para_pos_mw", "positive_claim", float(r421["q20_paragraph_position_of_traced_labels"]["mw_p_Lf_vs_Bg"])),
+        ("exp422_lf_left_neighbor_odd_even_spearman", "positive_claim", float(r422["blind_odd_even_replication"]["left_neighbor_5dial_profile"]["p_value"])),
+        ("exp422_lf_right_repels_pqo_fisher", "positive_claim", float(r422["top8_right_neighbor_5dial_shifts"][0]["fisher_p"])),
+        ("exp423_3section_lf_triangle_fisher", "positive_claim", float(r423["contingency_122_Lf_labels_Herbal_x_Q20"]["fisher_p"])),
+        ("exp424_lc_vs_lf_global_hapax_fisher", "positive_claim", float(r424["codex_wide_hapax_test"]["fisher_p"])),
+        ("exp424_lc_gt_lf_word_len_mw", "positive_claim", float(r424["word_length_test"]["mw_p_Lc_gt_Lf"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
