@@ -290,6 +290,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r323 = load("exp323_scribe1_herbal_root_canopy_quire_controlled_verdict.json")
     r324 = load("exp324_5slot_hypothetical_meaning_table_blind_consistency_test.json")
     r326 = load("exp326_marginal_month_names_and_f116v_anchor_5slot_bridge.json")
+    r327 = load("exp327_zodiac_12month_seasonal_slot_drivers_and_humoral_axes.json")
+    r328 = load("exp328_herbal_root_vs_canopy_slot_drivers_and_pharma_bridge.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -789,6 +791,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp326_zodiac_lz_cyclic_12month_mantel", "positive_claim", float(r326["zodiac_Lz_labels_calendar_5slot"]["cyclic_month_proximity"]["mantel_p_closer_more_similar"])),
         ("exp326_zodiac_lz_4season_mantel", "positive_claim", float(r326["zodiac_Lz_labels_calendar_5slot"]["same_season_5slot_cohesion"]["mantel_p"])),
         ("exp326_zodiac_rings_cyclic_month_null_check", "null_result", float(r326["zodiac_rings_calendar_5slot"]["cyclic_month_proximity"]["mantel_p_closer_more_similar"])),
+        ("exp327_zodiac_ve_cold_vs_warm_fisher", "positive_claim", float(r327["top_10_warm_vs_cold_features"][0]["fisher_p"])),
+        ("exp327_zodiac_va_warm_vs_cold_fisher", "positive_claim", float(r327["top_10_warm_vs_cold_features"][1]["fisher_p"])),
+        ("exp327_zodiac_sedy_harmonic_12mo_perm", "positive_claim", float(r327["top_10_harmonic_12month_features"][0]["perm_p"])),
+        ("exp328_herbal_rft_root_heavy_quire_layout_ctrl", "positive_claim", float(r328["top_10_slot_drivers_quire_and_layout_controlled"][0]["p_vert_centroid_ctrl"])),
+        ("exp328_herbal_gt_root_heavy_quire_layout_ctrl", "positive_claim", float(r328["top_10_slot_drivers_quire_and_layout_controlled"][1]["p_root_canopy_ctrl"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

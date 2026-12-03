@@ -342,6 +342,9 @@ from exp323_scribe1_herbal_root_canopy_quire_controlled_verdict import run_exp32
 from exp324_5slot_hypothetical_meaning_table_blind_consistency_test import run_exp324
 from exp325_raimundus_lullus_ars_magna_combinatorial_wheel_showdown import run_exp325
 from exp326_marginal_month_names_and_f116v_anchor_5slot_bridge import run_exp326
+from exp327_zodiac_12month_seasonal_slot_drivers_and_humoral_axes import run_exp327
+from exp328_herbal_root_vs_canopy_slot_drivers_and_pharma_bridge import run_exp328
+from exp329_calibrated_lullian_wheel_5d_victory_and_f57v_ring_map import run_exp329
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -351,7 +354,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.8.0 — 326 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.9.0 — 329 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -695,6 +698,9 @@ def main():
     r324 = run_exp324()
     r325 = run_exp325()
     r326 = run_exp326()
+    r327 = run_exp327()
+    r328 = run_exp328()
+    r329 = run_exp329()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -711,7 +717,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "12.8.0",
+        "version": "12.9.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1116,6 +1122,9 @@ def main():
             "exp324_meaning_table_pass_of_6": r324["predictions_passed_of_6"],
             "exp325_llull_residual_bits": r325["models_5d"]["Ramon_Llull_1305_ArsMagna_4Ring_Wheel"]["inv5_within_slot_residual_bits"],
             "exp326_zodiac_lz_cyclic_r": r326["zodiac_Lz_labels_calendar_5slot"]["cyclic_month_proximity"]["spearman_r_dist_vs_sim"],
+            "exp327_zodiac_vowel_only_r": r327["single_slot_only_cyclic_r"]["Only_Vowel"],
+            "exp328_herbal_rft_vert_ctrl_r": r328["top_10_slot_drivers_quire_and_layout_controlled"][0]["r_vert_centroid_ctrl"],
+            "exp329_soft_llull_d5": r329["models_5d"]["Soft_Ramon_Llull_1305_4Ring_Wheel"]["dist_5d_to_ms408"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -9145,6 +9145,104 @@ def build_fig94_exp323_326(r323: dict, r324: dict, r325: dict, r326: dict) -> st
     return "\n".join(lines) + "\n"
 
 
+def build_fig95_exp327_329(r327: dict, r328: dict, r329: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 95 (95-Figure Milestone): Zodiac Solar-Seasonal Vowel Dial (Exp327), Scribe-1 Herbal t-Root Markers (Exp328) & Calibrated Soft Llull 5D + f57v Ring-3 (Exp329)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 95 (95-Fig Milestone) — Zodiac Vowel Dial (Exp327), Herbal t-Roots (Exp328) &amp; Soft Llull 5D + f57v Ring-3 (Exp329)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp327: Zodiac Warm vs Cold half flips V:a (+27pp, p=2.0e-9) vs V:e (-38pp, p=3.9e-12); Exp328: RF:t &amp; G:t mark Root-Heavy plants; Exp329: Soft Llull beats Latin &amp; f57v Ring-3 drops vowels to 7.7%.</text>')
+
+    # Panel A (Top-Left): Exp327 Zodiac 12-Month Solar-Seasonal Vowel Dial (Warm Mar-Aug vs Cold Sep-Dec)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Zodiac 12-Month Solar-Seasonal Slot Dial (Exp327, 100% Hand 4)</text>')
+    ab = r327["single_slot_only_cyclic_r"]
+    lines.append(f'  <text x="40" y="109" class="val" style="font-size:7.3px;fill:#059669">Single-Slot Ablation: Vowel-Only r={ab["Only_Vowel"]:+.3f} (vs All-5 r=-0.670) | 5/22 BH-FDR &lt; 0.05</text>')
+    top_wc = r327["top_10_warm_vs_cold_features"][:5]
+    ax0 = 104.0
+    for idx, row in enumerate(top_wc):
+        yc = 132 + idx * 25
+        w_pct = row["warm_MarAug_rate"] * 100.0
+        c_pct = row["cold_SepDec_rate"] * 100.0
+        bw_w = min(max(w_pct * 2.1, 4.0), 130.0)
+        bw_c = min(max(c_pct * 2.1, 4.0), 130.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(row["feature"])}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 7}" width="{bw_w:.1f}" height="6" rx="1.5" fill="#d97706"/>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc + 1}" width="{bw_c:.1f}" height="6" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <text x="{ax0 + max(bw_w, bw_c) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">Warm {w_pct:.1f}% vs Cold {c_pct:.1f}% (p={row["fisher_p"]:.1e})</text>')
+    lines.append('  <text x="40" y="261" class="axis" style="font-size:7.1px;fill:#475569">Orange = Warm (Mar-Aug, n=225) | Blue = Cold (Sep-Dec, n=119) | Harmonic R2: V:a 0.85 (Apr), S:edy 0.86 (Nov)</text>')
+
+    # Panel B (Top-Right): Exp328 Scribe-1 Herbal-A Root vs Canopy Exact Slot Drivers
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Scribe-1 Herbal Root vs. Canopy Slot Drivers (Exp328, Quire+Layout Ctrl)</text>')
+    lines.append('  <text x="482" y="109" class="val" style="font-size:7.3px;fill:#2563eb">n=87 Herbal-A folios: BOTH t-slots (RF:t &amp; G:t) independently mark ROOT-HEAVY!</text>')
+    top_h = r328["top_10_slot_drivers_quire_and_layout_controlled"][:5]
+    bx0 = 540.0
+    for idx, row in enumerate(top_h):
+        yc = 132 + idx * 25
+        rv = row["r_vert_centroid_ctrl"]
+        rr = row["r_root_canopy_ctrl"]
+        is_root = row["direction"] == "ROOT_HEAVY"
+        col = "#059669" if is_root else "#7c3aed"
+        bw = min(max(abs(rv) * 310.0, 6.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(row["feature"])}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        tag = "ROOT" if is_root else "CANOPY"
+        lines.append(f'  <text x="{bx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{tag}: vert r={rv:+.3f} (p={row["p_vert_centroid_ctrl"]:.4f}) | r/c={rr:+.3f}</text>')
+    lines.append('  <text x="482" y="261" class="axis" style="font-size:7.1px;fill:#475569">Green = ROOT_HEAVY (RF:t q=0.045, G:t root/canopy q=0.049) | Purple = CANOPY_HEAVY (RF:h, P:ch)</text>')
+
+    # Panel C (Bottom-Left): Exp329A Soft Ramon Llull 1305 4-Ring Wheel 5D Showdown
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. 5D Showdown: Soft Llull 1305 Beats Latin &amp; Pharma (Exp329A)</text>')
+    rk = r329["ranking_closest_to_ms408"]
+    cx0 = 166.0
+    short_names = {
+        "Wilkins_1668_Real_Character_40Genus": "#1 Wilkins 1668",
+        "Soft_Ramon_Llull_1305_4Ring_Wheel": "#2 Soft Llull 1305",
+        "Real_Medieval_Latin_Celsus": "#3 Medieval Latin",
+        "Medieval_Antidotarium_Pharmacopoeia_Code": "#4 Pharmacopoeia",
+        "Semitic_Templatic_Language": "#5 Semitic Templatic",
+    }
+    cols_c = ["#059669", "#2563eb", "#64748b", "#d97706", "#dc2626"]
+    for idx, row in enumerate(rk):
+        yc = 328 + idx * 26
+        d5 = row["dist_5d"]
+        bw = min(max((d5 / 8.0) * 145.0, 6.0), 145.0)
+        lbl = short_names.get(row["model"], row["model"][:18])
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{cols_c[idx]}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">d5D={d5:.2f} | red={row["red_pct"]:.1f}% | H={row["residual_bits"]:.2f}b</text>')
+    lines.append('  <text x="40" y="464" class="val" style="font-size:7.1px;fill:#2563eb">Soft Llull (4.41) beats Latin (4.99), Pharma (5.20) &amp; Semitic (7.27); matches 1404-1438 era!</text>')
+
+    # Panel D (Bottom-Right): Exp329B f57v 4-Ring Volvelle Physical Character Inventory
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. f57v 4-Ring Volvelle Inventory: Ring 3 = Consonantal Key (Exp329B)</text>')
+    rings = [r for r in r329["f57v_circular_rings_inventory"] if r["line_id"] in ("2", "3", "4", "5")]
+    dx0 = 562.0
+    for idx, row in enumerate(rings):
+        yc = 330 + idx * 29
+        v_pct = row["vowel_eoa_pct"]
+        g_pct = row["gallows_ktpf_pct"]
+        s_pct = row["suffix_y_l_r_n_m_pct"]
+        is_r3 = row["line_id"] == "3"
+        col_v = "#dc2626" if is_r3 else "#059669"
+        bw_v = min(max(v_pct * 2.3, 4.0), 110.0)
+        bw_gs = min(max((g_pct + s_pct) * 1.55, 4.0), 115.0)
+        lbl = f'Ring {row["line_id"]} (n={row["n_tokens"]})'
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:{"#b91c1c" if is_r3 else "#1e293b"}">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 7}" width="{bw_v:.1f}" height="6" rx="1.5" fill="{col_v}"/>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc + 1}" width="{bw_gs:.1f}" height="6" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <text x="{dx0 + max(bw_v, bw_gs) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">V:{v_pct:.1f}% | G:{g_pct:.1f}% + S:{s_pct:.1f}%</text>')
+    lines.append('  <text x="482" y="446" class="val" style="font-size:7.2px;fill:#b91c1c">• Ring 3 (+Cc): Vowels drop to 7.7% (vs 28.8-36.8% on Rings 2/4/5)!</text>')
+    lines.append('  <text x="482" y="463" class="axis" style="font-size:7.1px;fill:#475569">Gallows (23.1%) + Suffix-consonants (38.5%) surge to 61.6%: physically separated key ring.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v12.9.0 (95-Fig Milestone): 329 experiments, 95 figures, 502 primary tests (334/338 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -9460,6 +9558,9 @@ def generate_figures() -> list[Path]:
     r324 = json.loads((RESULTS_DIR / "exp324_5slot_hypothetical_meaning_table_blind_consistency_test.json").read_text(encoding="utf-8"))
     r325 = json.loads((RESULTS_DIR / "exp325_raimundus_lullus_ars_magna_combinatorial_wheel_showdown.json").read_text(encoding="utf-8"))
     r326 = json.loads((RESULTS_DIR / "exp326_marginal_month_names_and_f116v_anchor_5slot_bridge.json").read_text(encoding="utf-8"))
+    r327 = json.loads((RESULTS_DIR / "exp327_zodiac_12month_seasonal_slot_drivers_and_humoral_axes.json").read_text(encoding="utf-8"))
+    r328 = json.loads((RESULTS_DIR / "exp328_herbal_root_vs_canopy_slot_drivers_and_pharma_bridge.json").read_text(encoding="utf-8"))
+    r329 = json.loads((RESULTS_DIR / "exp329_calibrated_lullian_wheel_5d_victory_and_f57v_ring_map.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -9556,6 +9657,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig92_exp317_319_pure_5slot_burstiness_q20_archetypes_and_herbal_bridge.svg", build_fig92_exp317_319(r317, r318, r319)),
         (FIGURES_DIR / "fig93_exp320_322_320exp_milestone_q20_length_herbal_visuals_and_gloss_csv.svg", build_fig93_exp320_322(r320, r321, r322)),
         (FIGURES_DIR / "fig94_exp323_326_root_canopy_meaning_table_llull_and_zodiac_calendar.svg", build_fig94_exp323_326(r323, r324, r325, r326)),
+        (FIGURES_DIR / "fig95_exp327_329_95fig_milestone_zodiac_vowel_dial_herbal_t_roots_and_f57v_ring3.svg", build_fig95_exp327_329(r327, r328, r329)),
     ]
     written = []
     for path, content in outputs:

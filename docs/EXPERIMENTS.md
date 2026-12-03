@@ -1437,3 +1437,19 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **Zodiac `Lz` labels track cyclic 12-month calendar distance (`marz..dec`) at `Spearman r = -0.670 (5,000x Mantel p = 0.0002)` and 4-season cohesion `diff = +0.570 (p = 0.0034)`** (4-element null `p = 0.890`), whereas **Zodiac Rings on the exact same 12 folios test completely null (`r = -0.071, p = 0.251`; season `p = 0.805`)**. On `f116v`, embedded Voynichese `oror` decodes as `[LABEL + BOTANICAL_OBJECT]` and `sheey` as `[OPERATIONAL + PROCESS]` (`0` historical plaintext words claimed).
 
 ![Figure 94 — Root/Canopy Verdict, 6/6 Meaning Table, Llull 1305 Wheel & Zodiac Calendar](../figures/fig94_exp323_326_root_canopy_meaning_table_llull_and_zodiac_calendar.svg)
+
+
+---
+
+## Section 94: 95-Figure Milestone — Zodiac Solar-Seasonal Vowel Dial, Scribe-1 Herbal `t`-Root Markers & Soft Llull 5D + `f57v` Ring-3 (`exp327`–`exp329`, `v12.9.0`)
+
+- **Experiment 327 — Zodiac 12-Month Solar-Seasonal Slot Drivers (`src/exp327_zodiac_12month_seasonal_slot_drivers_and_humoral_axes.py`)**:
+  - Single-slot-only ablation on 100% single-scribe Hand-4 Zodiac `Lz` labels proves the **Vowel slot alone (`r = -0.619`)** drives `Exp326`'s `r = -0.670` cyclic 12-month correlation (dropping Vowel collapses `r` from `-0.670` to `-0.480`).
+  - Comparing Warm Half (Mar–Aug, `n = 225`) vs. Cold Half (Sep–Dec, `n = 119`), **`5 / 22` 5-slot features survive BH-FDR < 0.05**: **`V:e`** surges in Cold Half (`57.1%` vs `19.6%`, `-37.6 pp, Fisher p = 3.93e-12, q < 0.0001`, 12-mo harmonic `R^2 = 0.658`, peak month `10.8` = late Oct); **`V:a`** surges in Warm Half (`32.9%` vs `5.9%`, `+27.0 pp, p = 1.97e-9, q < 0.0001`, harmonic `R^2 = 0.852`, peak month `4.5` = mid-April, `q = 0.0165`); **`S:edy`** jumps `21×` in Cold Half (`8.4%` vs `0.4%`, `p = 1.47e-4, q = 0.0011`, harmonic `R^2 = 0.856`, peak month `11.1` = Nov, `q = 0.0110`); **`G:k`** rises in Cold Half (`41.2%` vs `24.9%`, `p = 2.13e-3, q = 0.0117`).
+- **Experiment 328 — Scribe-1 Herbal-A Root-vs-Canopy Exact Slot Drivers (`src/exp328_herbal_root_vs_canopy_slot_drivers_and_pharma_bridge.py`)**:
+  - Under simultaneous Within-Quire + Layout residualization across `n = 87` Scribe-1 Herbal-A folios, **both `t`-slots independently code Root-Heavy plants** and survive BH-FDR < 0.05: **`RF:t`** (`vert_centroid r = +0.326, p = 0.0020, q = 0.045`; `root_to_canopy r = +0.306, p = 0.0040, q = 0.049`) and **`G:t`** (`root_to_canopy r = +0.302, p = 0.0045, q = 0.049`; `vert_centroid r = +0.276, p = 0.0096`), while **`RF:h`** (`vert r = -0.257, p = 0.0164`) and **`P:ch`** (`vert r = -0.253, p = 0.0183`) code Canopy-Heavy plants.
+- **Experiment 329 — 95-Figure Milestone: Calibrated Soft Ramon Llull 1305 4-Ring Wheel 5D Showdown & `f57v` Ring Inventory (`src/exp329_calibrated_lullian_wheel_5d_victory_and_f57v_ring_map.py`)**:
+  - Introducing stochastic slot-selection softness to the 14c–15c **Soft Ramon Llull 1305 4-Ring Wheel** drops its 5D distance to MS 408 to **`d5D = 4.406`** (`red = 19.4%`, `H(W|5Slot) = 0.899b`), beating **Real Medieval Latin (`4.991`)**, **Medieval Pharmacopoeia (`5.197`)**, and **Semitic (`7.267`)**, and landing right behind **Wilkins 1668 (`3.979`)**.
+  - Direct character-inventory mapping of MS 408's physical 4-ring volvelle **`f57v`** shows **Ring 3 (`+Cc, n = 52`) drops vowels (`e/o/a`) to `7.7%`** (vs. `28.8%–36.8%` on Rings 2, 4, 5) while surging to **`23.1%` Gallows (`k/t/p/f`) + `38.5%` Suffix-consonants (`y/l/r/n/m`) = `61.6%`** — a physically separated consonantal key ring.
+
+![Figure 95 — 95-Fig Milestone: Zodiac Vowel Dial, Herbal t-Roots & Soft Llull 5D + f57v Ring-3](../figures/fig95_exp327_329_95fig_milestone_zodiac_vowel_dial_herbal_t_roots_and_f57v_ring3.svg)

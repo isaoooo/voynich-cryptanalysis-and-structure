@@ -1,0 +1,221 @@
+{
+  "experiment": "Exp329_95Fig_Milestone_Calibrated_Soft_Lullian_Wheel_5D_And_f57v_Map",
+  "ms408_target_5d": {
+    "inv1_suffix_diffroot_z": 14.65,
+    "inv2_rfinal_topic_z": 10.22,
+    "inv3_zerodict_domain_acc_pct": 91.43,
+    "inv4_3layer_redundancy_pct": 18.03,
+    "inv5_within_slot_residual_bits": 0.6571
+  },
+  "models_5d": {
+    "Wilkins_1668_Real_Character_40Genus": {
+      "inv1_suffix_diffroot_z": 32.41,
+      "inv2_rfinal_topic_z": 15.57,
+      "inv3_zerodict_domain_acc_pct": 100.0,
+      "inv4_3layer_redundancy_pct": 17.69,
+      "inv5_within_slot_residual_bits": 0.1326,
+      "dist_5d_to_ms408": 3.979
+    },
+    "Medieval_Antidotarium_Pharmacopoeia_Code": {
+      "inv1_suffix_diffroot_z": 36.09,
+      "inv2_rfinal_topic_z": 0.02,
+      "inv3_zerodict_domain_acc_pct": 100.0,
+      "inv4_3layer_redundancy_pct": 25.08,
+      "inv5_within_slot_residual_bits": 0.089,
+      "dist_5d_to_ms408": 5.197
+    },
+    "Semitic_Templatic_Language": {
+      "inv1_suffix_diffroot_z": -0.83,
+      "inv2_rfinal_topic_z": 1.56,
+      "inv3_zerodict_domain_acc_pct": 65.71,
+      "inv4_3layer_redundancy_pct": 0.25,
+      "inv5_within_slot_residual_bits": 3.5049,
+      "dist_5d_to_ms408": 7.267
+    },
+    "Real_Medieval_Latin_Celsus": {
+      "inv1_suffix_diffroot_z": 0.05,
+      "inv2_rfinal_topic_z": 1.72,
+      "inv3_zerodict_domain_acc_pct": 44.44,
+      "inv4_3layer_redundancy_pct": 29.2,
+      "inv5_within_slot_residual_bits": 0.2067,
+      "dist_5d_to_ms408": 4.991
+    },
+    "Soft_Ramon_Llull_1305_4Ring_Wheel": {
+      "inv1_suffix_diffroot_z": 28.29,
+      "inv2_rfinal_topic_z": 23.72,
+      "inv3_zerodict_domain_acc_pct": 100.0,
+      "inv4_3layer_redundancy_pct": 19.42,
+      "inv5_within_slot_residual_bits": 0.899,
+      "dist_5d_to_ms408": 4.406
+    }
+  },
+  "ranking_closest_to_ms408": [
+    {
+      "rank": 1,
+      "model": "Wilkins_1668_Real_Character_40Genus",
+      "dist_5d": 3.979,
+      "suf_z": 32.41,
+      "rf_z": 15.57,
+      "acc_pct": 100.0,
+      "red_pct": 17.69,
+      "residual_bits": 0.1326
+    },
+    {
+      "rank": 2,
+      "model": "Soft_Ramon_Llull_1305_4Ring_Wheel",
+      "dist_5d": 4.406,
+      "suf_z": 28.29,
+      "rf_z": 23.72,
+      "acc_pct": 100.0,
+      "red_pct": 19.42,
+      "residual_bits": 0.899
+    },
+    {
+      "rank": 3,
+      "model": "Real_Medieval_Latin_Celsus",
+      "dist_5d": 4.991,
+      "suf_z": 0.05,
+      "rf_z": 1.72,
+      "acc_pct": 44.44,
+      "red_pct": 29.2,
+      "residual_bits": 0.2067
+    },
+    {
+      "rank": 4,
+      "model": "Medieval_Antidotarium_Pharmacopoeia_Code",
+      "dist_5d": 5.197,
+      "suf_z": 36.09,
+      "rf_z": 0.02,
+      "acc_pct": 100.0,
+      "red_pct": 25.08,
+      "residual_bits": 0.089
+    },
+    {
+      "rank": 5,
+      "model": "Semitic_Templatic_Language",
+      "dist_5d": 7.267,
+      "suf_z": -0.83,
+      "rf_z": 1.56,
+      "acc_pct": 65.71,
+      "red_pct": 0.25,
+      "residual_bits": 3.5049
+    }
+  ],
+  "soft_llull_advantage_over_wilkins": 0.9,
+  "soft_llull_advantage_over_latin": 1.13,
+  "f57v_circular_rings_inventory": [
+    {
+      "line_id": "2",
+      "locus_type": "@Cc",
+      "n_tokens": 54,
+      "unique_chars": 20,
+      "vowel_eoa_pct": 32.9,
+      "gallows_ktpf_pct": 12.2,
+      "suffix_y_l_r_n_m_pct": 22.0,
+      "sample_tokens": [
+        "v",
+        "sal",
+        "y",
+        "soeos",
+        "vs",
+        "ar",
+        "okees",
+        "o"
+      ]
+    },
+    {
+      "line_id": "3",
+      "locus_type": "+Cc",
+      "n_tokens": 52,
+      "unique_chars": 14,
+      "vowel_eoa_pct": 7.7,
+      "gallows_ktpf_pct": 23.1,
+      "suffix_y_l_r_n_m_pct": 38.5,
+      "sample_tokens": [
+        "o",
+        "l",
+        "d",
+        "r",
+        "v",
+        "x",
+        "k",
+        "m"
+      ]
+    },
+    {
+      "line_id": "4",
+      "locus_type": "+Cc",
+      "n_tokens": 30,
+      "unique_chars": 17,
+      "vowel_eoa_pct": 36.8,
+      "gallows_ktpf_pct": 10.4,
+      "suffix_y_l_r_n_m_pct": 18.9,
+      "sample_tokens": [
+        "daiin",
+        "otey",
+        "ofchey",
+        "shes",
+        "o",
+        "d",
+        "okeeod",
+        "l"
+      ]
+    },
+    {
+      "line_id": "5",
+      "locus_type": "+Cc",
+      "n_tokens": 33,
+      "unique_chars": 18,
+      "vowel_eoa_pct": 28.8,
+      "gallows_ktpf_pct": 11.9,
+      "suffix_y_l_r_n_m_pct": 30.5,
+      "sample_tokens": [
+        "o",
+        "v",
+        "l",
+        "r",
+        "m",
+        "aiin",
+        "d",
+        "c"
+      ]
+    },
+    {
+      "line_id": "10",
+      "locus_type": "@Ro",
+      "n_tokens": 1,
+      "unique_chars": 6,
+      "vowel_eoa_pct": 28.6,
+      "gallows_ktpf_pct": 14.3,
+      "suffix_y_l_r_n_m_pct": 42.9,
+      "sample_tokens": [
+        "arkaldy"
+      ]
+    },
+    {
+      "line_id": "12",
+      "locus_type": "@Ro",
+      "n_tokens": 1,
+      "unique_chars": 5,
+      "vowel_eoa_pct": 50.0,
+      "gallows_ktpf_pct": 16.7,
+      "suffix_y_l_r_n_m_pct": 33.3,
+      "sample_tokens": [
+        "okeely"
+      ]
+    },
+    {
+      "line_id": "13",
+      "locus_type": "@Ro",
+      "n_tokens": 2,
+      "unique_chars": 8,
+      "vowel_eoa_pct": 45.5,
+      "gallows_ktpf_pct": 18.2,
+      "suffix_y_l_r_n_m_pct": 18.2,
+      "sample_tokens": [
+        "ocfhor",
+        "okear"
+      ]
+    }
+  ]
+}
