@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 113: Dial-by-Dial Residual Entropy Decomposition (exp381), Exact 4-Dial-Fixed Minimal-Pair Atlas (exp382) &amp; Syntax-Controlled 5-Dial Idioms (exp383)">
+  <title>Figure 113: Dial-by-Dial Residual Entropy Decomposition (exp381), Exact 4-Dial-Fixed Minimal-Pair Atlas (exp382) &amp; Syntax-Controlled 5-Dial Idioms (exp383)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 113 — Residual Entropy by Dial (exp381), 4-Dial-Fixed Minimal Pairs (exp382) &amp; Syntax-Residual Idioms (exp383)</text>
+  <text x="28" y="53" class="note">P_Prefix (29.2%) &amp; S_Suffix (26.8%) hold 56% of remaining payload; all 5 dials replicate domain shifts blind; syntax-residual idioms replicate at r=+0.789!</text>
+  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Residual Blind Entropy by Dial: T0 -&gt; T4 (exp381)</text>
+  <text x="144.0" y="117" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P_Prefix</text>
+  <rect x="152.0" y="109" width="81.0" height="9" rx="2" fill="#cbd5e1"/>
+  <rect x="152.0" y="109" width="75.5" height="9" rx="2" fill="#dc2626"/>
+  <text x="238.0" y="117" class="val" style="font-size:6.6px">2.76b (29.2% | -7%)</text>
+  <text x="144.0" y="141" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">G_Gallows</text>
+  <rect x="152.0" y="133" width="44.5" height="9" rx="2" fill="#cbd5e1"/>
+  <rect x="152.0" y="133" width="30.3" height="9" rx="2" fill="#7c3aed"/>
+  <text x="201.5" y="141" class="val" style="font-size:6.6px">1.11b (11.7% | -32%)</text>
+  <text x="144.0" y="165" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">V_Vowel</text>
+  <rect x="152.0" y="157" width="53.2" height="9" rx="2" fill="#cbd5e1"/>
+  <rect x="152.0" y="157" width="40.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="210.2" y="165" class="val" style="font-size:6.6px">1.46b (15.5% | -25%)</text>
+  <text x="144.0" y="189" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">RF_RootFinal</text>
+  <rect x="152.0" y="181" width="91.3" height="9" rx="2" fill="#cbd5e1"/>
+  <rect x="152.0" y="181" width="43.5" height="9" rx="2" fill="#0d9488"/>
+  <text x="248.3" y="189" class="val" style="font-size:6.6px">1.59b (16.8% | -52%)</text>
+  <text x="144.0" y="213" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">S_Suffix</text>
+  <rect x="152.0" y="205" width="109.5" height="9" rx="2" fill="#cbd5e1"/>
+  <rect x="152.0" y="205" width="69.4" height="9" rx="2" fill="#059669"/>
+  <text x="266.5" y="213" class="val" style="font-size:6.6px">2.53b (26.8% | -37%)</text>
+  <text x="40" y="254" class="val" style="font-size:6.9px;fill:#0f766e">Section KW H=20.76 (p=3.5e-04): Balneo 8.30b &lt; Q20 9.35b &lt; Herbal-A 9.69b</text>
+  <rect x="24" y="278" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="300" class="subtitle">B. 4-Dial-Fixed Minimal Pairs: Odd&lt;-&gt;Even Domain r (exp382)</text>
+  <text x="144.0" y="329" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">S_Suffix</text>
+  <rect x="152.0" y="321" width="100.9" height="9.5" rx="2" fill="#059669"/>
+  <text x="257.9" y="329" class="val" style="font-size:6.5px">r=+0.614 (Dom=0.191 | L/R=1.31x)</text>
+  <text x="144.0" y="355" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">RF_RootFinal</text>
+  <rect x="152.0" y="347" width="87.5" height="9.5" rx="2" fill="#0d9488"/>
+  <text x="244.5" y="355" class="val" style="font-size:6.5px">r=+0.532 (Dom=0.163 | L/R=1.45x)</text>
+  <text x="144.0" y="381" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P_Prefix</text>
+  <rect x="152.0" y="373" width="76.8" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="233.8" y="381" class="val" style="font-size:6.5px">r=+0.467 (Dom=0.125 | L/R=2.15x)</text>
+  <text x="144.0" y="407" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">V_Vowel</text>
+  <rect x="152.0" y="399" width="66.5" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="223.5" y="407" class="val" style="font-size:6.5px">r=+0.405 (Dom=0.217 | L/R=1.86x)</text>
+  <text x="144.0" y="433" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">G_Gallows</text>
+  <rect x="152.0" y="425" width="53.3" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="210.3" y="433" class="val" style="font-size:6.5px">r=+0.325 (Dom=0.140 | L/R=1.56x)</text>
+  <text x="40" y="468" class="axis" style="font-size:6.8px;fill:#dc2626">P_Prefix has 2.15x Left_S vs Right_P shift (p=1.2e-56) &amp; #1 Pos JSD (0.106)!</text>
+  <rect x="466" y="68" width="430" height="412" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Syntax-Controlled 5-Dial Idioms: Blind Odd-&gt;Even (exp383)</text>
+  <text x="482" y="108" class="val" style="font-size:7.1px;fill:#0f766e">Shared (n=251): Odd&lt;-&gt;Even Syntax-Residual PMI r=+0.7892 (p=1.2e-54)</text>
+  <text x="482" y="124" class="val" style="font-size:7.1px;fill:#2563eb">65 Odd Idioms -&gt; Blind Even: 388 obs vs 120.5 exp (3.22x, p=4.0e-11)</text>
+  <text x="594.0" y="155" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">okeeo l</text>
+  <rect x="602.0" y="147.5" width="81.3" height="8.5" rx="2" fill="#059669"/>
+  <text x="688.3" y="155" class="val" style="font-size:6.4px">O=8 -&gt; E=3 (exp 0.14) [A+B]</text>
+  <text x="594.0" y="179" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">s aiin</text>
+  <rect x="602.0" y="171.5" width="58.8" height="8.5" rx="2" fill="#059669"/>
+  <text x="665.8" y="179" class="val" style="font-size:6.4px">O=29 -&gt; E=32 (exp 4.14) [A+B]</text>
+  <text x="594.0" y="203" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">cheo r</text>
+  <rect x="602.0" y="195.5" width="58.7" height="8.5" rx="2" fill="#059669"/>
+  <text x="665.7" y="203" class="val" style="font-size:6.4px">O=6 -&gt; E=4 (exp 0.85) [A+B]</text>
+  <text x="594.0" y="227" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">chedy qol</text>
+  <rect x="602.0" y="219.5" width="58.5" height="8.5" rx="2" fill="#7c3aed"/>
+  <text x="665.5" y="227" class="val" style="font-size:6.4px">O=9 -&gt; E=10 (exp 1.05) [B-only]</text>
+  <text x="594.0" y="251" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">qokeedy qol</text>
+  <rect x="602.0" y="243.5" width="57.4" height="8.5" rx="2" fill="#7c3aed"/>
+  <text x="664.4" y="251" class="val" style="font-size:6.4px">O=9 -&gt; E=4 (exp 1.24) [B-only]</text>
+  <text x="594.0" y="275" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">chol chy</text>
+  <rect x="602.0" y="267.5" width="56.7" height="8.5" rx="2" fill="#059669"/>
+  <text x="663.7" y="275" class="val" style="font-size:6.4px">O=7 -&gt; E=2 (exp 0.86) [A+B]</text>
+  <text x="594.0" y="299" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">otain ar</text>
+  <rect x="602.0" y="291.5" width="56.2" height="8.5" rx="2" fill="#7c3aed"/>
+  <text x="663.2" y="299" class="val" style="font-size:6.4px">O=5 -&gt; E=4 (exp 0.44) [S-only]</text>
+  <text x="594.0" y="323" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">okain chey</text>
+  <rect x="602.0" y="315.5" width="55.7" height="8.5" rx="2" fill="#059669"/>
+  <text x="662.7" y="323" class="val" style="font-size:6.4px">O=8 -&gt; E=2 (exp 1.22) [A+B]</text>
+  <text x="594.0" y="347" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">qokeey lchedy</text>
+  <rect x="602.0" y="339.5" width="55.5" height="8.5" rx="2" fill="#7c3aed"/>
+  <text x="662.5" y="347" class="val" style="font-size:6.4px">O=6 -&gt; E=3 (exp 0.91) [S-only]</text>
+  <text x="594.0" y="371" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">chey keey</text>
+  <rect x="602.0" y="363.5" width="53.4" height="8.5" rx="2" fill="#059669"/>
+  <text x="660.4" y="371" class="val" style="font-size:6.4px">O=5 -&gt; E=3 (exp 0.40) [A+B]</text>
+  <rect x="482" y="396" width="398" height="72" rx="6" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="494" y="416" class="val" style="font-size:7.2px;fill:#065f46">• Green = Currier A+B universal idioms (25/65 = 38.5%, e.g., s aiin 29-&gt;32)</text>
+  <text x="494" y="434" class="val" style="font-size:7.2px;fill:#6d28d9">• Purple = Section-locked formulas (e.g., Balneo chedy qol 9-&gt;10 vs 1.05)</text>
+  <text x="494" y="452" class="axis" style="font-size:7.0px;fill:#065f46">• Proves multi-word lexical idioms exist ABOVE AND BEYOND S-&gt;P/G syntax!</text>
+  <text x="28" y="498" class="note">v14.3.0: 383 experiments, 113 figures, 20 CSVs, 621 primary tests (412/416 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

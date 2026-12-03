@@ -341,6 +341,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r378 = load("exp378_5dial_s_to_p_and_s_to_g_exact_syntax_transition_rules.json")
     r379 = load("exp379_5dial_vs_latin_25pair_syntax_wrap_reset_contrast.json")
     r380 = load("exp380_380exp_milestone_unified_5dial_grammar_mdl_and_perplexity_audit.json")
+    r381 = load("exp381_5dial_residual_entropy_decomposition_by_dial_and_section.json")
+    r382 = load("exp382_5dial_minimal_pair_semantic_contrast_atlas.json")
+    r383 = load("exp383_syntax_controlled_high_pmi_5dial_phrase_and_idiom_atlas.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -958,6 +961,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp380_tier2_position_3zone_mdl_wilcoxon", "positive_claim", float(r380["stepwise_gains_bits_per_token"]["T1_to_T2_wilcoxon_p"])),
         ("exp380_tier3_within_line_syntax_mdl_wilcoxon", "positive_claim", float(r380["stepwise_gains_bits_per_token"]["T2_to_T3_wilcoxon_p"])),
         ("exp380_tier4_folio_topic_mdl_wilcoxon", "positive_claim", float(r380["stepwise_gains_bits_per_token"]["T3_to_T4_wilcoxon_p"])),
+        ("exp381_section_residual_entropy_kruskal", "positive_claim", float(r381["partB_section_residual_entropy"]["kruskal_p"])),
+        ("exp382_prefix_minimal_pair_left_vs_right_wilcoxon", "positive_claim", float(r382["partA_5dial_minimal_pair_commutation_matrix"]["P_Prefix"]["left_vs_right_wilcoxon_p"])),
+        ("exp382_suffix_minimal_pair_odd_even_domain_spearman", "positive_claim", float(r382["partA_5dial_minimal_pair_commutation_matrix"]["S_Suffix"]["blind_odd_even_domain_p"])),
+        ("exp382_rfinal_minimal_pair_odd_even_domain_spearman", "positive_claim", float(r382["partA_5dial_minimal_pair_commutation_matrix"]["RF_RootFinal"]["blind_odd_even_domain_p"])),
+        ("exp383_syntax_residual_pmi_odd_even_spearman", "positive_claim", float(r383["partA_blind_odd_to_even_syntax_residual_pmi"]["spearman_p"])),
+        ("exp383_odd_idioms_blind_even_lift_wilcoxon", "positive_claim", float(r383["partB_odd_discovered_idioms_blind_even_test"]["blind_even_wilcoxon_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

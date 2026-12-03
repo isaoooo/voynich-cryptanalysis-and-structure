@@ -10791,6 +10791,90 @@ def build_fig112_exp378_380(r378: dict, r379: dict, r380: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig113_exp381_383(r381: dict, r382: dict, r383: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 113: Dial-by-Dial Residual Entropy Decomposition (exp381), Exact 4-Dial-Fixed Minimal-Pair Atlas (exp382) & Syntax-Controlled 5-Dial Idioms (exp383)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 113 — Residual Entropy by Dial (exp381), 4-Dial-Fixed Minimal Pairs (exp382) &amp; Syntax-Residual Idioms (exp383)</text>')
+    lines.append('  <text x="28" y="53" class="note">P_Prefix (29.2%) &amp; S_Suffix (26.8%) hold 56% of remaining payload; all 5 dials replicate domain shifts blind; syntax-residual idioms replicate at r=+0.789!</text>')
+
+    # Panel A (Top-Left): Exp381 Dial-by-Dial Blind Residual Entropy (T0 -> T4) & Section KW
+    lines.append('  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Residual Blind Entropy by Dial: T0 -&gt; T4 (exp381)</text>')
+    pd81 = r381["partA_per_dial_residual_entropy"]
+    ax0 = 152.0
+    d_cols = ["#dc2626", "#7c3aed", "#2563eb", "#0d9488", "#059669"]
+    for idx, (nm, col) in enumerate(zip(("P_Prefix", "G_Gallows", "V_Vowel", "RF_RootFinal", "S_Suffix"), d_cols)):
+        v = pd81[nm]
+        yc = 114 + idx * 24
+        bw0 = min(max((v["T0_marginal_bpt"] / 4.2) * 115.0, 6.0), 120.0)
+        bw4 = min(max((v["T4_folio_topic_bpt"] / 4.2) * 115.0, 6.0), 120.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{nm}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw0:.1f}" height="9" rx="2" fill="#cbd5e1"/>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw4:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw0 + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.6px">{v["T4_folio_topic_bpt"]:.2f}b ({v["share_of_remaining_payload_pct"]:.1f}% | -{v["pct_reduction"]:.0f}%)</text>')
+    sec81 = r381["partB_section_residual_entropy"]
+    lines.append(
+        f'  <text x="40" y="254" class="val" style="font-size:6.9px;fill:#0f766e">Section KW H={sec81["kruskal_stat"]:.2f} (p={sec81["kruskal_p"]:.1e}): Balneo 8.30b &lt; Q20 9.35b &lt; Herbal-A 9.69b</text>'
+    )
+
+    # Panel B (Bottom-Left): Exp382 Exact 4-Dial-Fixed Minimal-Pair Semantic & Syntax Shifts
+    lines.append('  <rect x="24" y="278" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. 4-Dial-Fixed Minimal Pairs: Odd&lt;-&gt;Even Domain r (exp382)</text>')
+    m82 = r382["partA_5dial_minimal_pair_commutation_matrix"]
+    bx0 = 152.0
+    for idx, (nm, col) in enumerate(zip(("S_Suffix", "RF_RootFinal", "P_Prefix", "V_Vowel", "G_Gallows"), ("#059669", "#0d9488", "#dc2626", "#2563eb", "#7c3aed"))):
+        v = m82[nm]
+        yc = 326 + idx * 26
+        rv = v["blind_odd_even_domain_r"]
+        bw = min(max((rv / 0.70) * 115.0, 8.0), 120.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{nm}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(
+            f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.5px">r={rv:+.3f} (Dom={v["mean_domain_jsd"]:.3f} | L/R={v["mean_left_S_jsd"]/max(v["mean_right_P_jsd"],1e-6):.2f}x)</text>'
+        )
+    lines.append('  <text x="40" y="468" class="axis" style="font-size:6.8px;fill:#dc2626">P_Prefix has 2.15x Left_S vs Right_P shift (p=1.2e-56) &amp; #1 Pos JSD (0.106)!</text>')
+
+    # Panel C (Right): Exp383 Syntax-Controlled High-PMI 5-Dial Idioms (Blind Odd -> Even)
+    lines.append('  <rect x="466" y="68" width="430" height="412" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Syntax-Controlled 5-Dial Idioms: Blind Odd-&gt;Even (exp383)</text>')
+    pa83 = r383["partA_blind_odd_to_even_syntax_residual_pmi"]
+    pb83 = r383["partB_odd_discovered_idioms_blind_even_test"]
+    lines.append(
+        f'  <text x="482" y="108" class="val" style="font-size:7.1px;fill:#0f766e">Shared (n={pa83["n_shared_bigrams_ge3"]}): Odd&lt;-&gt;Even Syntax-Residual PMI r={pa83["spearman_r"]:+.4f} (p={pa83["spearman_p"]:.1e})</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="124" class="val" style="font-size:7.1px;fill:#2563eb">65 Odd Idioms -&gt; Blind Even: {pb83["blind_even_obs_sum"]} obs vs {pb83["blind_even_syn_exp_sum"]:.1f} exp ({pb83["blind_even_lift_over_syntax"]:.2f}x, p={pb83["blind_even_wilcoxon_p"]:.1e})</text>'
+    )
+    top_id = [x for x in r383["partC_top20_syntax_controlled_5dial_idioms"] if x["cnt_even"] >= 2][:10]
+    cx0 = 602.0
+    for idx, row in enumerate(top_id):
+        yc = 152 + idx * 24
+        pmi = row["pmi_odd_syn"]
+        bw = min(max((pmi / 4.5) * 90.0, 8.0), 95.0)
+        is_ab = (row["curA_cnt"] > 0 and row["curB_cnt"] > 0)
+        col = "#059669" if is_ab else "#7c3aed"
+        lbl = row["top_surface_bigram"].split(" (")[0][:18]
+        tag = "A+B" if is_ab else f"{row['top_section']}-only"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 4.5}" width="{bw:.1f}" height="8.5" rx="2" fill="{col}"/>')
+        lines.append(
+            f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.4px">O={row["cnt_odd"]} -&gt; E={row["cnt_even"]} (exp {row["exp_even_syn"]:.2f}) [{tag}]</text>'
+        )
+
+    lines.append('  <rect x="482" y="396" width="398" height="72" rx="6" fill="#ecfdf5" stroke="#a7f3d0"/>')
+    lines.append('  <text x="494" y="416" class="val" style="font-size:7.2px;fill:#065f46">• Green = Currier A+B universal idioms (25/65 = 38.5%, e.g., s aiin 29-&gt;32)</text>')
+    lines.append('  <text x="494" y="434" class="val" style="font-size:7.2px;fill:#6d28d9">• Purple = Section-locked formulas (e.g., Balneo chedy qol 9-&gt;10 vs 1.05)</text>')
+    lines.append('  <text x="494" y="452" class="axis" style="font-size:7.0px;fill:#065f46">• Proves multi-word lexical idioms exist ABOVE AND BEYOND S-&gt;P/G syntax!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v14.3.0: 383 experiments, 113 figures, 20 CSVs, 621 primary tests (412/416 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -11160,6 +11244,9 @@ def generate_figures() -> list[Path]:
     r378 = json.loads((RESULTS_DIR / "exp378_5dial_s_to_p_and_s_to_g_exact_syntax_transition_rules.json").read_text(encoding="utf-8"))
     r379 = json.loads((RESULTS_DIR / "exp379_5dial_vs_latin_25pair_syntax_wrap_reset_contrast.json").read_text(encoding="utf-8"))
     r380 = json.loads((RESULTS_DIR / "exp380_380exp_milestone_unified_5dial_grammar_mdl_and_perplexity_audit.json").read_text(encoding="utf-8"))
+    r381 = json.loads((RESULTS_DIR / "exp381_5dial_residual_entropy_decomposition_by_dial_and_section.json").read_text(encoding="utf-8"))
+    r382 = json.loads((RESULTS_DIR / "exp382_5dial_minimal_pair_semantic_contrast_atlas.json").read_text(encoding="utf-8"))
+    r383 = json.loads((RESULTS_DIR / "exp383_syntax_controlled_high_pmi_5dial_phrase_and_idiom_atlas.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -11274,6 +11361,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig110_exp372_374_110fig_milestone_f66r_biregister_labels_va_and_f3r.svg", build_fig110_exp372_374(r372, r373, r374)),
         (FIGURES_DIR / "fig111_exp375_377_interior_m_biregister_scan_and_25pair_5dial_matrix.svg", build_fig111_exp375_377(r375, r376, r377)),
         (FIGURES_DIR / "fig112_exp378_380_380exp_milestone_syntax_rules_latin_wrap_and_mdl.svg", build_fig112_exp378_380(r378, r379, r380)),
+        (FIGURES_DIR / "fig113_exp381_383_dial_entropy_minimal_pairs_and_syntax_idioms.svg", build_fig113_exp381_383(r381, r382, r383)),
     ]
     written = []
     for path, content in outputs:

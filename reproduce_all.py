@@ -396,6 +396,9 @@ from exp377_5dial_bigram_transition_grammar_and_markov_predictability import run
 from exp378_5dial_s_to_p_and_s_to_g_exact_syntax_transition_rules import run_exp378
 from exp379_5dial_vs_latin_25pair_syntax_wrap_reset_contrast import run_exp379
 from exp380_380exp_milestone_unified_5dial_grammar_mdl_and_perplexity_audit import run_exp380
+from exp381_5dial_residual_entropy_decomposition_by_dial_and_section import run_exp381
+from exp382_5dial_minimal_pair_semantic_contrast_atlas import run_exp382
+from exp383_syntax_controlled_high_pmi_5dial_phrase_and_idiom_atlas import run_exp383
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -405,7 +408,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v14.2.0 — 380 Experiments, 112 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v14.3.0 — 383 Experiments, 113 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -803,6 +806,9 @@ def main():
     r378 = run_exp378()
     r379 = run_exp379()
     r380 = run_exp380()
+    r381 = run_exp381()
+    r382 = run_exp382()
+    r383 = run_exp383()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -819,7 +825,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "14.2.0",
+        "version": "14.3.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1297,6 +1303,11 @@ def main():
             "exp379_macer_sp_wrap_retention_pct": r379["Latin_Macer_Wrapped_25Pair"]["S_to_P_retention_pct"],
             "exp380_total_blind_gain_bpt": r380["stepwise_gains_bits_per_token"]["Total_T0_to_T4_gain"],
             "exp380_total_bits_saved_even": r380["stepwise_gains_bits_per_token"]["Total_bits_saved_on_blind_even_half"],
+            "exp381_prefix_payload_share_pct": r381["partA_per_dial_residual_entropy"]["P_Prefix"]["share_of_remaining_payload_pct"],
+            "exp381_section_residual_kw": r381["partB_section_residual_entropy"]["kruskal_stat"],
+            "exp382_suffix_minpair_dom_r": r382["partA_5dial_minimal_pair_commutation_matrix"]["S_Suffix"]["blind_odd_even_domain_r"],
+            "exp383_syntax_res_pmi_r": r383["partA_blind_odd_to_even_syntax_residual_pmi"]["spearman_r"],
+            "exp383_idioms_blind_even_lift": r383["partB_odd_discovered_idioms_blind_even_test"]["blind_even_lift_over_syntax"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,0 +1,124 @@
+{
+  "experiment": "Exp381",
+  "n_even_folios": 103,
+  "n_blind_tokens": 8633,
+  "total_T4_dial_sum_bpt": 9.4492,
+  "partA_per_dial_residual_entropy": {
+    "P_Prefix": {
+      "T0_marginal_bpt": 2.9596,
+      "T1_within_word_bpt": 2.9596,
+      "T2_pos_zone_bpt": 2.853,
+      "T3_line_syntax_bpt": 2.7751,
+      "T4_folio_topic_bpt": 2.7569,
+      "total_gain_bpt": 0.2027,
+      "pct_reduction": 6.8,
+      "share_of_remaining_payload_pct": 29.2,
+      "wilcoxon_p_T0_gt_T4": 4.349309157959725e-18
+    },
+    "G_Gallows": {
+      "T0_marginal_bpt": 1.6253,
+      "T1_within_word_bpt": 1.1638,
+      "T2_pos_zone_bpt": 1.1216,
+      "T3_line_syntax_bpt": 1.1164,
+      "T4_folio_topic_bpt": 1.1073,
+      "total_gain_bpt": 0.518,
+      "pct_reduction": 31.9,
+      "share_of_remaining_payload_pct": 11.7,
+      "wilcoxon_p_T0_gt_T4": 6.611676458567046e-19
+    },
+    "V_Vowel": {
+      "T0_marginal_bpt": 1.9425,
+      "T1_within_word_bpt": 1.5128,
+      "T2_pos_zone_bpt": 1.4933,
+      "T3_line_syntax_bpt": 1.4812,
+      "T4_folio_topic_bpt": 1.4609,
+      "total_gain_bpt": 0.4816,
+      "pct_reduction": 24.8,
+      "share_of_remaining_payload_pct": 15.5,
+      "wilcoxon_p_T0_gt_T4": 7.882267638047277e-19
+    },
+    "RF_RootFinal": {
+      "T0_marginal_bpt": 3.3331,
+      "T1_within_word_bpt": 1.6319,
+      "T2_pos_zone_bpt": 1.6023,
+      "T3_line_syntax_bpt": 1.5987,
+      "T4_folio_topic_bpt": 1.5896,
+      "total_gain_bpt": 1.7435,
+      "pct_reduction": 52.3,
+      "share_of_remaining_payload_pct": 16.8,
+      "wilcoxon_p_T0_gt_T4": 6.234877313167758e-19
+    },
+    "S_Suffix": {
+      "T0_marginal_bpt": 4.0,
+      "T1_within_word_bpt": 2.5571,
+      "T2_pos_zone_bpt": 2.562,
+      "T3_line_syntax_bpt": 2.5589,
+      "T4_folio_topic_bpt": 2.5344,
+      "total_gain_bpt": 1.4656,
+      "pct_reduction": 36.6,
+      "share_of_remaining_payload_pct": 26.8,
+      "wilcoxon_p_T0_gt_T4": 7.654900027848001e-19
+    }
+  },
+  "partB_section_residual_entropy": {
+    "kruskal_stat": 20.759,
+    "kruskal_p": 0.00035341925321592235,
+    "by_section": {
+      "Herbal-A": {
+        "n_even_folios": 46,
+        "mean_T3_residual_bpt": 9.6889,
+        "per_dial_T3": {
+          "P_Prefix": 2.794,
+          "G_Gallows": 1.131,
+          "V_Vowel": 1.539,
+          "RF_RootFinal": 1.699,
+          "S_Suffix": 2.526
+        }
+      },
+      "Herbal-B": {
+        "n_even_folios": 17,
+        "mean_T3_residual_bpt": 9.5614,
+        "per_dial_T3": {
+          "P_Prefix": 2.918,
+          "G_Gallows": 1.135,
+          "V_Vowel": 1.397,
+          "RF_RootFinal": 1.518,
+          "S_Suffix": 2.593
+        }
+      },
+      "Balneo": {
+        "n_even_folios": 9,
+        "mean_T3_residual_bpt": 8.3033,
+        "per_dial_T3": {
+          "P_Prefix": 2.64,
+          "G_Gallows": 1.017,
+          "V_Vowel": 1.278,
+          "RF_RootFinal": 1.167,
+          "S_Suffix": 2.202
+        }
+      },
+      "Q20-Recipes": {
+        "n_even_folios": 13,
+        "mean_T3_residual_bpt": 9.3489,
+        "per_dial_T3": {
+          "P_Prefix": 2.609,
+          "G_Gallows": 1.132,
+          "V_Vowel": 1.496,
+          "RF_RootFinal": 1.557,
+          "S_Suffix": 2.554
+        }
+      },
+      "Other_PAZC": {
+        "n_even_folios": 18,
+        "mean_T3_residual_bpt": 9.8406,
+        "per_dial_T3": {
+          "P_Prefix": 2.778,
+          "G_Gallows": 1.1,
+          "V_Vowel": 1.503,
+          "RF_RootFinal": 1.666,
+          "S_Suffix": 2.794
+        }
+      }
+    }
+  }
+}

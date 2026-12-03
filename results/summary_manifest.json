@@ -1,5 +1,5 @@
 {
-  "version": "14.2.0",
+  "version": "14.3.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -477,6 +477,11 @@
     "exp379_apicius_sp_wrap_retention_pct": 56.7,
     "exp379_macer_sp_wrap_retention_pct": 62.3,
     "exp380_total_blind_gain_bpt": 4.4026,
-    "exp380_total_bits_saved_even": 38007.5
+    "exp380_total_bits_saved_even": 38007.5,
+    "exp381_prefix_payload_share_pct": 29.2,
+    "exp381_section_residual_kw": 20.76,
+    "exp382_suffix_minpair_dom_r": 0.614,
+    "exp383_syntax_res_pmi_r": 0.7892,
+    "exp383_idioms_blind_even_lift": 3.22
   }
 }

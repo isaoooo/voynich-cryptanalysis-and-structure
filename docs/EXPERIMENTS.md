@@ -1713,3 +1713,14 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **Total Blind Gain (`T0 -> T4`)**: **`+4.4026 b/tok` (`38,007.5` bits saved, `p = 6.23e-19`)**, reducing blind 5-dial perplexity **`21.15x` (`14,874 -> 703`; `0` historical plaintext words claimed)**.
 
 ![Figure 112 — 380-Exp Milestone: S->P/G Syntax, Wrapped-Latin Contrast & Blind 5-Tier MDL](../figures/fig112_exp378_380_380exp_milestone_syntax_rules_latin_wrap_and_mdl.svg)
+
+
+---
+
+## 112. Dial-by-Dial Residual Entropy, 4-Dial-Fixed Minimal Pairs & Syntax-Controlled 5-Dial Idioms (`exp381`–`exp383`, `Fig. 113`)
+
+- **Dial-by-Dial Blind Residual Entropy Decomposition (`exp381`)**: Decomposing `Exp380`'s `9.45 b/tok` blind residual entropy across all 5 dials (`103` Even folios, `8,633` tokens), **`P_Prefix` (`2.757 b/tok`, `29.2%` of payload, only `-6.8%` cut from `T0`)** and **`S_Suffix` (`2.534 b/tok`, `26.8%`)** hold **`56.0%`** of all remaining unpredicted information, whereas `RF_RootFinal` is the most predictable dial (`3.333 -> 1.590 b/tok`, `-52.3%` cut), followed by `S_Suffix` (`-36.6%`) and `G_Gallows` (`-31.9%`). Across sections (`Kruskal-Wallis H = 20.76, p = 3.53e-4`), **Balneo (`8.303 b/tok`)** is the most formulaic/predictable, followed by Q20-Recipes (`9.349`), Herbal-B (`9.561`), Herbal-A (`9.689`), and Pharma/Astro/Zodiac (`9.841`).
+- **Exact 4-Dial-Fixed Minimal-Pair Semantic & Syntactic Commutation Atlas (`exp382`)**: Holding 4 of 5 dials 100% identical and flipping only 1 dial at a time, **all 5 dials replicate domain shifts blind from Odd to Even folios**: `S_Suffix` (`n = 405`, `Odd<->Even r = +0.614, p = 3.58e-37`), `RF_RootFinal` (`n = 114`, `r = +0.532, p = 8.75e-7`), `P_Prefix` (`n = 385`, `r = +0.467, p = 1.15e-18`), `V_Vowel` (`n = 91`, `#1` mean Domain JSD `0.2169`, `r = +0.405, p = 9.00e-4`), and `G_Gallows` (`n = 150`, `r = +0.325, p = 6.86e-4`). `P_Prefix` exhibits the sharpest Left-vs-Right syntactic asymmetry (`Left_S JSD = 0.3663` vs `Right_P = 0.1702`, `2.15x`, Wilcoxon `p = 1.22e-56`) and `#1` positional shift (`0.1064`).
+- **Syntax-Controlled High-PMI 5-Dial Phrase & Idiom Atlas (`exp383`)**: Conditioning out `S_{t-1} -> P_t` and `S_{t-1} -> G_t` local syntax, `251` shared inline 5-dial bigrams replicate their syntax-residual PMI blind Odd→Even at **`Spearman r = +0.7892 (p = 1.24e-54)`**. The `65` strictly Odd-discovered idioms (`cnt >= 5, PMI >= +1.5b`) hit **`388` observed vs `120.5` syntax-expected in blind Even folios (`3.22x` lift, Wilcoxon `p = 4.04e-11`)**, including Currier A+B universal phrases (`25/65 = 38.5%`, e.g., `s aiin` `29 -> 32` vs `4.14` exp) and section-locked formulas (e.g., Balneo `chedy qol` `9 -> 10` vs `1.05` exp; `0` historical plaintext words claimed).
+
+![Figure 113 — Residual Entropy by Dial, 4-Dial-Fixed Minimal Pairs & Syntax-Residual Idioms](../figures/fig113_exp381_383_dial_entropy_minimal_pairs_and_syntax_idioms.svg)
