@@ -6395,6 +6395,89 @@ def build_fig58_exp215_217(r215: dict, r216: dict, r217: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig59_exp218_220(r218: dict, r219: dict, r220: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 59: Final 2-Class Showdown Nomenclator vs Notation (exp218), Word-Level Graphlet Attack (exp219) & Top-100 Crib Dossier (exp220)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 59 — Final 2-Class Showdown (exp218), Word Graphlets (exp219) &amp; Top-100 Crib Dossier (exp220)</text>')
+    lines.append('  <text x="28" y="53" class="note">Peeled-core Heaps/Fano profiles land 1.76x closer to Class [11] Nomenclators; word graphlets match Latin (z=+6.9..+11.5) yet require external cribs.</text>')
+
+    # Panel A (Top-Left): Exp218 Final 2-Class Showdown (4D Distance to MS 408 Peeled Cores)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 2-Class Showdown: Peeled-Core 4D Distance (exp218)</text>')
+    d218 = r218["std_4d_distances_to_ms408"]
+    m218 = r218["stream_metrics"]
+    a_rows = [
+        ("C11: Celsus Nom.", d218["Nomenclator_Celsus_Latin"], f"d={d218['Nomenclator_Celsus_Latin']:.2f} (beta={m218['Nomenclator_Celsus_Latin']['heaps_beta']:.2f})", "#059669"),
+        ("C11: Macer Nom.", d218["Nomenclator_Macer_Latin"], f"d={d218['Nomenclator_Macer_Latin']:.2f} (beta={m218['Nomenclator_Macer_Latin']['heaps_beta']:.2f})", "#10b981"),
+        ("C11: Old Ita Nom.", d218["Nomenclator_Old_Italian"], f"d={d218['Nomenclator_Old_Italian']['heaps_beta'] if False else d218['Nomenclator_Old_Italian']:.2f} (beta={m218['Nomenclator_Old_Italian']['heaps_beta']:.2f})", "#14b8a6"),
+        ("C12: Alfonsine Tbl", d218["Notation_Alfonsine_Table"], f"d={d218['Notation_Alfonsine_Table']:.2f} (beta={m218['Notation_Alfonsine_Table']['heaps_beta']:.2f})", "#dc2626"),
+        ("C12: Finite WkshpC", d218["Notation_Finite_WorkshopC"], f"d={d218['Notation_Finite_WorkshopC']:.2f} (beta={m218['Notation_Finite_WorkshopC']['heaps_beta']:.2f})", "#ef4444"),
+        ("C12: ABC Bar Motif", d218["Notation_ABC_Bar_Motifs"], f"d={d218['Notation_ABC_Bar_Motifs']:.2f} (beta={m218['Notation_ABC_Bar_Motifs']['heaps_beta']:.2f})", "#b91c1c"),
+    ]
+    ax0 = 152.0
+    for i, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 112 + i * 20
+        bw = min(max(val * 34.0, 6.0), 175.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="234" x2="440" y2="234" stroke="#cbd5e1" stroke-width="1"/>')
+    cd218 = r218["class_centroid_distances"]
+    hm218 = r218["headline_metrics"]
+    lines.append(f'  <text x="40" y="252" class="val" style="font-size:7.9px;fill:#059669">MS 408 Peeled: beta={hm218["ms408_peeled_heaps_beta"]:.3f}, Hapax={hm218["ms408_peeled_hapax_pct"]:.1f}%, Fano={hm218["ms408_peeled_fano"]:.2f}</text>')
+    lines.append(f'  <text x="40" y="265" class="axis" style="font-size:7.7px;fill:#334155">Centroid Dist: C11 Nomenclator {cd218["CLASS11_NOMENCLATOR_centroid_4d"]:.2f} vs C12 Notation {cd218["CLASS12_NOTATION_centroid_4d"]:.2f} (1.76x closer)</text>')
+
+    # Panel B (Bottom-Left): Exp219 Word-Level Nomenclator Graphlet Attack
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Word-Level Graphlet &amp; Triad Attack (exp219)</text>')
+    hm219 = r219["headline_metrics"]
+    b_rows = [
+        ("PosCtrl1 Same-Text", hm219["posctrl1_sametext_z"], f"z=+{hm219['posctrl1_sametext_z']:.2f} (Top5={hm219['posctrl1_sametext_top5_pct']:.1f}%)", "#059669"),
+        ("PosCtrl2 Cross-Auth", hm219["posctrl2_crossauthor_z"], f"z=+{hm219['posctrl2_crossauthor_z']:.2f} (Top1=0.0%!)", "#d97706"),
+        ("MS408 vs Celsus Lat", hm219["ms408_vs_celsus_graphlet_z"], f"z=+{hm219['ms408_vs_celsus_graphlet_z']:.2f} (p=0.0033)", "#2563eb"),
+        ("MS408 vs Apicius Lat", hm219["ms408_vs_apicius_graphlet_z"], f"z=+{hm219['ms408_vs_apicius_graphlet_z']:.2f} (p=0.0033)", "#3b82f6"),
+        ("MS408 vs Macer Lat", hm219["ms408_vs_macer_graphlet_z"], f"z=+{hm219['ms408_vs_macer_graphlet_z']:.2f} (p=0.0033)", "#6366f1"),
+    ]
+    bx0 = 152.0
+    for i, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 326 + i * 22
+        bw = min(max(val * 14.5, 6.0), 172.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="436" x2="440" y2="436" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="454" class="val" style="font-size:7.9px;fill:#2563eb">MS 408 H+P+S cores share medical Latin triad/hub topology (z=+6.85..+11.46).</text>')
+    lines.append('  <text x="40" y="469" class="axis" style="font-size:7.7px;fill:#b91c1c">PosCtrl2 proves cross-author graphlets yield 0% Top-1 without external cribs.</text>')
+
+    # Panel C (Right): Exp220 Top-10 Priority External Crib Targets (from Top-100 CSV Dossier)
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Top-100 External Crib Dossier — Top 10 Hubs (exp220)</text>')
+    lines.append(f'  <text x="482" y="108" class="axis" style="font-size:7.9px;fill:#334155">Blind Odd-&gt;Even Top-100 Hub r={r220["blind_odd_even_hub_degree_spearman_r"]:+.4f} (p=3.1e-19) | H+P+S&gt;=75%: {r220["n_hps_dominant_ge75pct"]}/100 | 0 words claimed</text>')
+    top10 = r220["top10_priority_crib_targets"]
+    lines.append('  <text x="482" y="128" class="val" style="font-size:7.5px;fill:#475569">#  Core    Deg    Toks(F)   Slot/Role      HPS%   Top-3 PMI Neighbors</text>')
+    lines.append('  <line x1="480" y1="133" x2="884" y2="133" stroke="#cbd5e1" stroke-width="1"/>')
+    for i, row in enumerate(top10):
+        yc = 152 + i * 28
+        col = "#059669" if row["hps_triad_pct"] >= 75.0 else "#2563eb"
+        lines.append(f'  <rect x="480" y="{yc - 10}" width="404" height="22" rx="3" fill="{"#ffffff" if i % 2 == 0 else "#f1f5f9"}" stroke="#e2e8f0" stroke-width="0.6"/>')
+        lines.append(f'  <text x="486" y="{yc + 4}" class="val" style="font-size:7.6px;fill:{col}">#{row["crib_priority_rank"]:02d} {escape(row["peeled_core"]):6s}</text>')
+        lines.append(f'  <text x="546" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#0f172a">{row["pmi_hub_degree"]:4.1f}</text>')
+        lines.append(f'  <text x="582" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#334155">{row["total_tokens"]:3d}({row["n_inflected_forms"]:2d})</text>')
+        lines.append(f'  <text x="634" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#334155">{row["mean_line_slot"]:.2f} {escape(row["predicted_role"][:8])}</text>')
+        lines.append(f'  <text x="720" y="{yc + 4}" class="val" style="font-size:7.5px;fill:{col}">{row["hps_triad_pct"]:5.1f}%</text>')
+        lines.append(f'  <text x="768" y="{yc + 4}" class="axis" style="font-size:7.3px;fill:#475569">{escape(row["top3_pmi_neighbors"][:20])}</text>')
+    lines.append('  <line x1="480" y1="436" x2="884" y2="436" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="454" class="val" style="font-size:7.8px;fill:#059669">Exported: data/ms408_nomenclator_crib_targets_top100.csv (21 cols, SHA-256).</text>')
+    lines.append('  <text x="482" y="469" class="axis" style="font-size:7.6px;fill:#334155">Anchor k&gt;=15 of these hubs with external historical cribs to trigger avalanche.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 59 (v9.0.0 — 220-Exp Milestone): Peeled cores favor Nomenclator macro-structure; Top-100 open crib dossier ready for external historical matching.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -6601,6 +6684,9 @@ def generate_figures() -> list[Path]:
     r215 = json.loads((RESULTS_DIR / "exp215_sorted_letter_anagram_cipher_audit.json").read_text(encoding="utf-8"))
     r216 = json.loads((RESULTS_DIR / "exp216_renaissance_nomenclator_cipher_test.json").read_text(encoding="utf-8"))
     r217 = json.loads((RESULTS_DIR / "exp217_12cipher_elimination_scorecard.json").read_text(encoding="utf-8"))
+    r218 = json.loads((RESULTS_DIR / "exp218_final_2class_nomenclator_vs_notation_showdown.json").read_text(encoding="utf-8"))
+    r219 = json.loads((RESULTS_DIR / "exp219_nomenclator_word_graphlet_attack.json").read_text(encoding="utf-8"))
+    r220 = json.loads((RESULTS_DIR / "exp220_nomenclator_crib_targets_dossier.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -6661,6 +6747,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg", build_fig56_exp209_211(r209, r210, r211)),
         (FIGURES_DIR / "fig57_exp212_214_axis2_transfer_hub_roles_and_external_key_showdown.svg", build_fig57_exp212_214(r212, r213, r214)),
         (FIGURES_DIR / "fig58_exp215_217_sorted_anagram_nomenclator_and_12cipher_scorecard.svg", build_fig58_exp215_217(r215, r216, r217)),
+        (FIGURES_DIR / "fig59_exp218_220_nomenclator_vs_notation_graphlet_and_crib_dossier.svg", build_fig59_exp218_220(r218, r219, r220)),
     ]
     written = []
     for path, content in outputs:

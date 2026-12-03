@@ -276,6 +276,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg",
             "figures/fig57_exp212_214_axis2_transfer_hub_roles_and_external_key_showdown.svg",
             "figures/fig58_exp215_217_sorted_anagram_nomenclator_and_12cipher_scorecard.svg",
+            "figures/fig59_exp218_220_nomenclator_vs_notation_graphlet_and_crib_dossier.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -340,6 +341,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg",
             "figures/fig57_exp212_214_axis2_transfer_hub_roles_and_external_key_showdown.svg",
             "figures/fig58_exp215_217_sorted_anagram_nomenclator_and_12cipher_scorecard.svg",
+            "figures/fig59_exp218_220_nomenclator_vs_notation_graphlet_and_crib_dossier.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1131,6 +1133,17 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r217["headline_metrics"]["n_hypotheses_audited"], 12)
         self.assertEqual(r217["headline_metrics"]["n_falsified"], 10)
         self.assertEqual(r217["headline_metrics"]["n_surviving_compatible"], 2)
+        r218 = json.loads((ROOT / "results/exp218_final_2class_nomenclator_vs_notation_showdown.json").read_text(encoding="utf-8"))
+        self.assertEqual(r218["headline_metrics"]["closest_class"], "CLASS11_NOMENCLATOR")
+        self.assertLess(r218["headline_metrics"]["class11_nomenclator_dist_4d"], r218["headline_metrics"]["class12_notation_dist_4d"])
+        r219 = json.loads((ROOT / "results/exp219_nomenclator_word_graphlet_attack.json").read_text(encoding="utf-8"))
+        self.assertGreater(r219["headline_metrics"]["posctrl1_sametext_top5_pct"], 25.0)
+        self.assertGreater(r219["headline_metrics"]["ms408_vs_celsus_graphlet_z"], 5.0)
+        r220 = json.loads((ROOT / "results/exp220_nomenclator_crib_targets_dossier.json").read_text(encoding="utf-8"))
+        self.assertEqual(r220["headline_metrics"]["n_targets_exported"], 100)
+        self.assertEqual(r220["headline_metrics"]["plaintext_words_claimed"], 0)
+        self.assertGreater(r220["headline_metrics"]["blind_odd_even_top100_hub_r"], 0.65)
+        self.assertTrue((ROOT / "data/ms408_nomenclator_crib_targets_top100.csv").is_file())
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

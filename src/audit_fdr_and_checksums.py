@@ -205,6 +205,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r214 = load("exp214_external_keys_and_homophonic_multiscript_showdown.json")
     r215 = load("exp215_sorted_letter_anagram_cipher_audit.json")
     r216 = load("exp216_renaissance_nomenclator_cipher_test.json")
+    r219 = load("exp219_nomenclator_word_graphlet_attack.json")
+    r220 = load("exp220_nomenclator_crib_targets_dossier.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -527,6 +529,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp214_ms408_vs_latin_abjad_null", "null_result", float(r214["headline_metrics"]["ms408_vs_latin_abjad_p"])),
         ("exp215_sorted_anagram_ms408_vs_latin_null", "null_result", float(r215["headline_metrics"]["ms408_vs_latin_anagram_p"])),
         ("exp216_nomenclator_block_vs_latin_null", "null_result", float(r216["headline_metrics"]["nomenclator_block_vs_latin_p"])),
+        ("exp219_ms408_hps_vs_macer_graphlet_perm", "positive_claim", float(r219["headline_metrics"]["ms408_vs_macer_graphlet_p"])),
+        ("exp219_ms408_hps_vs_celsus_graphlet_perm", "positive_claim", float(r219["headline_metrics"]["ms408_vs_celsus_graphlet_p"])),
+        ("exp219_ms408_hps_vs_apicius_graphlet_perm", "positive_claim", float(r219["headline_metrics"]["ms408_vs_apicius_graphlet_p"])),
+        ("exp220_top100_crib_hub_odd_even_spearman", "positive_claim", float(r220["blind_odd_even_hub_degree_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

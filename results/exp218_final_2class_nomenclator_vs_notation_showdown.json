@@ -1,0 +1,97 @@
+{
+  "experiment": "Exp218_Final_2Class_Nomenclator_vs_Notation_Showdown",
+  "axes_4d": [
+    "heaps_beta",
+    "zipf_alpha",
+    "hapax_pct_of_vocab",
+    "midfreq_block100_fano"
+  ],
+  "stream_metrics": {
+    "MS408_Real_Peeled_Cores": {
+      "n_tokens": 10000,
+      "vocab_V": 1063,
+      "heaps_beta": 0.6399,
+      "zipf_alpha": 1.4085,
+      "hapax_pct_of_vocab": 64.16,
+      "midfreq_block100_fano": 1.1789,
+      "class": "TARGET"
+    },
+    "Nomenclator_Macer_Latin": {
+      "n_tokens": 10000,
+      "vocab_V": 1472,
+      "heaps_beta": 0.5322,
+      "zipf_alpha": 0.7931,
+      "hapax_pct_of_vocab": 34.78,
+      "midfreq_block100_fano": 1.1096,
+      "class": "CLASS11_NOMENCLATOR"
+    },
+    "Nomenclator_Celsus_Latin": {
+      "n_tokens": 10000,
+      "vocab_V": 1412,
+      "heaps_beta": 0.5384,
+      "zipf_alpha": 0.7956,
+      "hapax_pct_of_vocab": 34.21,
+      "midfreq_block100_fano": 1.2536,
+      "class": "CLASS11_NOMENCLATOR"
+    },
+    "Nomenclator_Old_Italian": {
+      "n_tokens": 10000,
+      "vocab_V": 1803,
+      "heaps_beta": 0.5796,
+      "zipf_alpha": 0.6854,
+      "hapax_pct_of_vocab": 38.21,
+      "midfreq_block100_fano": 1.0885,
+      "class": "CLASS11_NOMENCLATOR"
+    },
+    "Notation_Alfonsine_Table": {
+      "n_tokens": 10000,
+      "vocab_V": 199,
+      "heaps_beta": 0.1724,
+      "zipf_alpha": 1.3417,
+      "hapax_pct_of_vocab": 0.0,
+      "midfreq_block100_fano": 2.4367,
+      "class": "CLASS12_NOTATION"
+    },
+    "Notation_ABC_Bar_Motifs": {
+      "n_tokens": 10000,
+      "vocab_V": 248,
+      "heaps_beta": 0.2465,
+      "zipf_alpha": 0.5451,
+      "hapax_pct_of_vocab": 0.0,
+      "midfreq_block100_fano": 3.2354,
+      "class": "CLASS12_NOTATION"
+    },
+    "Notation_Finite_WorkshopC": {
+      "n_tokens": 10000,
+      "vocab_V": 186,
+      "heaps_beta": 0.4208,
+      "zipf_alpha": 0.7131,
+      "hapax_pct_of_vocab": 0.0,
+      "midfreq_block100_fano": 4.0425,
+      "class": "CLASS12_NOTATION"
+    }
+  },
+  "std_4d_distances_to_ms408": {
+    "Nomenclator_Macer_Latin": 2.435,
+    "Nomenclator_Celsus_Latin": 2.431,
+    "Nomenclator_Old_Italian": 2.599,
+    "Notation_Alfonsine_Table": 4.144,
+    "Notation_ABC_Bar_Motifs": 4.949,
+    "Notation_Finite_WorkshopC": 4.582
+  },
+  "class_centroid_distances": {
+    "CLASS11_NOMENCLATOR_centroid_4d": 2.479,
+    "CLASS12_NOTATION_centroid_4d": 4.351,
+    "closest_class": "CLASS11_NOMENCLATOR",
+    "distance_ratio_far_over_near": 1.76
+  },
+  "headline_metrics": {
+    "ms408_peeled_heaps_beta": 0.6399,
+    "ms408_peeled_zipf_alpha": 1.4085,
+    "ms408_peeled_hapax_pct": 64.16,
+    "ms408_peeled_fano": 1.1789,
+    "class11_nomenclator_dist_4d": 2.479,
+    "class12_notation_dist_4d": 4.351,
+    "closest_class": "CLASS11_NOMENCLATOR"
+  }
+}

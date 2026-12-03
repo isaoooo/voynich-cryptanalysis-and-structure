@@ -1,0 +1,56 @@
+{
+  "experiment": "Exp219_Nomenclator_Word_Graphlet_Attack",
+  "positive_controls": {
+    "PosCtrl1_Heldout_SameText_Macer_Nomenclator": {
+      "graphlet_qap_score": 1.1291,
+      "null_mean": 0.9219,
+      "rel_z": 6.719,
+      "perm_p": 0.00332,
+      "n_overlapping_top40": 37,
+      "exact_top1_pct": 10.8,
+      "exact_top5_pct": 40.5
+    },
+    "PosCtrl2_CrossAuthor_Macer_Nom_vs_Celsus_Latin": {
+      "graphlet_qap_score": 1.1076,
+      "null_mean": 0.9089,
+      "rel_z": 6.798,
+      "perm_p": 0.00332,
+      "n_overlapping_top40": 5,
+      "exact_top1_pct": 0.0,
+      "exact_top5_pct": 20.0
+    }
+  },
+  "ms408_hps_top40_vs_latin": {
+    "MS408_HPS_vs_Macer_Latin": {
+      "graphlet_qap_score": 1.0641,
+      "null_mean": 0.8,
+      "rel_z": 6.85,
+      "perm_p": 0.00332
+    },
+    "MS408_HPS_vs_Celsus_Latin": {
+      "graphlet_qap_score": 1.2827,
+      "null_mean": 0.8395,
+      "rel_z": 11.462,
+      "perm_p": 0.00332
+    },
+    "MS408_HPS_vs_Apicius_Latin": {
+      "graphlet_qap_score": 1.1506,
+      "null_mean": 0.7909,
+      "rel_z": 8.035,
+      "perm_p": 0.00332
+    }
+  },
+  "headline_metrics": {
+    "posctrl1_sametext_z": 6.719,
+    "posctrl1_sametext_top1_pct": 10.8,
+    "posctrl1_sametext_top5_pct": 40.5,
+    "posctrl2_crossauthor_z": 6.798,
+    "posctrl2_crossauthor_top1_pct": 0.0,
+    "ms408_vs_macer_graphlet_z": 6.85,
+    "ms408_vs_macer_graphlet_p": 0.00332,
+    "ms408_vs_celsus_graphlet_z": 11.462,
+    "ms408_vs_celsus_graphlet_p": 0.00332,
+    "ms408_vs_apicius_graphlet_z": 8.035,
+    "ms408_vs_apicius_graphlet_p": 0.00332
+  }
+}
