@@ -1,0 +1,34 @@
+{
+  "experiment": "Exp407",
+  "positive_controls_macer_latin": {
+    "reversed_latin_recovery_pct": 100.0,
+    "anagrammed_latin_recovery_pct": 100.0
+  },
+  "ms408_cappelli_transposition_tests": {
+    "rev_lat": {
+      "obs_full_even_pct": 1.35,
+      "null_mean_pct": 0.19,
+      "perm_p_1000x": 0.1718
+    },
+    "rev_ita": {
+      "obs_full_even_pct": 1.74,
+      "null_mean_pct": 0.23,
+      "perm_p_1000x": 0.049
+    },
+    "cyc_lat": {
+      "obs_full_even_pct": 2.5,
+      "null_mean_pct": 0.99,
+      "perm_p_1000x": 0.1099
+    },
+    "anag_lat": {
+      "obs_full_even_pct": 16.93,
+      "null_mean_pct": 5.99,
+      "perm_p_1000x": 0.002
+    },
+    "anag_ita": {
+      "obs_full_even_pct": 20.05,
+      "null_mean_pct": 5.1,
+      "perm_p_1000x": 0.001
+    }
+  }
+}

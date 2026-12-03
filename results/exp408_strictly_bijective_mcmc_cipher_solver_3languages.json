@@ -1,0 +1,171 @@
+{
+  "experiment": "Exp408",
+  "positive_control_bijective_encrypted_macer_latin": {
+    "blind_dict4_hit_pct": 100.0,
+    "blind_char_bigram_ll": -2.2981,
+    "unique_dict4_types_hit": 874,
+    "top5_hits": [
+      {
+        "src": "geqc",
+        "decoded": "vino",
+        "count": 43
+      },
+      {
+        "src": "brpsmu",
+        "decoded": "sumpta",
+        "count": 18
+      },
+      {
+        "src": "tenrqm",
+        "decoded": "dicunt",
+        "count": 14
+      },
+      {
+        "src": "orct",
+        "decoded": "quod",
+        "count": 14
+      },
+      {
+        "src": "dbbd",
+        "decoded": "esse",
+        "count": 13
+      }
+    ],
+    "key_letters_exact_of_18": 18
+  },
+  "ms408_strictly_bijective_blind_even": {
+    "Latin": {
+      "blind_dict4_hit_pct": 8.81,
+      "blind_char_bigram_ll": -2.4879,
+      "unique_dict4_types_hit": 53,
+      "top5_hits": [
+        {
+          "src": "daiin",
+          "decoded": "callo",
+          "count": 393
+        },
+        {
+          "src": "chol",
+          "decoded": "quis",
+          "count": 184
+        },
+        {
+          "src": "shey",
+          "decoded": "pure",
+          "count": 113
+        },
+        {
+          "src": "qokar",
+          "decoded": "vitam",
+          "count": 84
+        },
+        {
+          "src": "qoky",
+          "decoded": "vite",
+          "count": 69
+        }
+      ],
+      "random_bijection_null_hit_pct": 0.19,
+      "learned_bijection": {
+        "o": "i",
+        "e": "r",
+        "y": "e",
+        "a": "a",
+        "h": "u",
+        "c": "q",
+        "d": "c",
+        "i": "l",
+        "k": "t",
+        "n": "o",
+        "r": "m",
+        "l": "s",
+        "s": "p",
+        "t": "n",
+        "q": "v",
+        "p": "d",
+        "m": "b",
+        "f": "g"
+      }
+    },
+    "Old_Italian": {
+      "blind_dict4_hit_pct": 6.73,
+      "blind_char_bigram_ll": -2.5238,
+      "unique_dict4_types_hit": 43,
+      "top5_hits": [
+        {
+          "src": "chol",
+          "decoded": "dien",
+          "count": 184
+        },
+        {
+          "src": "chey",
+          "decoded": "dita",
+          "count": 167
+        },
+        {
+          "src": "shey",
+          "decoded": "vita",
+          "count": 113
+        },
+        {
+          "src": "shol",
+          "decoded": "vien",
+          "count": 92
+        },
+        {
+          "src": "cheey",
+          "decoded": "ditta",
+          "count": 79
+        }
+      ],
+      "random_bijection_null_hit_pct": 0.27,
+      "learned_bijection": {
+        "o": "e",
+        "e": "t",
+        "y": "a",
+        "a": "o",
+        "h": "i",
+        "c": "d",
+        "d": "u",
+        "i": "c",
+        "k": "r",
+        "n": "h",
+        "r": "l",
+        "l": "n",
+        "s": "v",
+        "t": "s",
+        "q": "p",
+        "p": "f",
+        "m": "m",
+        "f": "g"
+      }
+    },
+    "MHG_German": {
+      "blind_dict4_hit_pct": 0.0,
+      "blind_char_bigram_ll": -2.4313,
+      "unique_dict4_types_hit": 0,
+      "top5_hits": [],
+      "random_bijection_null_hit_pct": 0.01,
+      "learned_bijection": {
+        "o": "u",
+        "e": "l",
+        "y": "e",
+        "a": "a",
+        "h": "i",
+        "c": "d",
+        "d": "b",
+        "i": "z",
+        "k": "o",
+        "n": "m",
+        "r": "t",
+        "l": "n",
+        "s": "s",
+        "t": "r",
+        "q": "w",
+        "p": "h",
+        "m": "c",
+        "f": "g"
+      }
+    }
+  }
+}

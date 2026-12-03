@@ -367,6 +367,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r404 = load("exp404_cappelli_bigram_225cell_driver_dissection.json")
     r405 = load("exp405_multichar_ligature_and_syllable_cappelli_expansion.json")
     r406 = load("exp406_vowel_elided_abjad_and_consonantal_skeleton_latin_test.json")
+    r407 = load("exp407_transposition_reversal_anagram_cappelli_test.json")
+    r408 = load("exp408_strictly_bijective_mcmc_cipher_solver_3languages.json")
+    r409 = load("exp409_cappelli_interior_bigram_language_family_fingerprint.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1018,6 +1021,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp404_cappelli_no_yq_13x13_null_check", "null_result", float(r404["no_y_no_q_13x13_matrix"]["perm_p_10000x"])),
         ("exp405_fixed_ligature_latin_null_check", "null_result", float(r405["regime1_fixed_15c_ligature_MS408"]["latin_perm_p_1000x"])),
         ("exp406_fixed_abjad_latin_skel_null_check", "null_result", float(r406["regime1_fixed_visual_consonants_MS408"]["latin_perm_p_1000x"])),
+        ("exp407_cappelli_reversal_latin_null_check", "null_result", float(r407["ms408_cappelli_transposition_tests"]["rev_lat"]["perm_p_1000x"])),
+        ("exp407_cappelli_cyclic_latin_null_check", "null_result", float(r407["ms408_cappelli_transposition_tests"]["cyc_lat"]["perm_p_1000x"])),
+        ("exp407_cappelli_anagram_latin_perm", "positive_claim", float(r407["ms408_cappelli_transposition_tests"]["anag_lat"]["perm_p_1000x"])),
+        ("exp409_raw13_mhg_pos_perm", "positive_claim", float(r409["raw_13glyph_language_ranking"][0]["word_pos_p"])),
+        ("exp409_raw13_pinyin_bigram_null_check", "null_result", float(next(x["interior_bigram_p"] for x in r409["raw_13glyph_language_ranking"] if x["language"] == "Raw_Mandarin_Pinyin"))),
     ]
 
     def _assign_claim_family(tid: str) -> str:

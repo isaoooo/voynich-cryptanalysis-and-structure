@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 122: Transposition/Anagram Cappelli Test (Exp407), Strictly Bijective MCMC Cipher Solver (Exp408) &amp; 5-Language Paleographic Fingerprint (Exp409)">
+  <title>Figure 122: Transposition/Anagram Cappelli Test (Exp407), Strictly Bijective MCMC Cipher Solver (Exp408) &amp; 5-Language Paleographic Fingerprint (Exp409)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 122 — Transposition/Anagram (Exp407), Strictly Bijective MCMC (Exp408) &amp; 5-Language Fingerprint (Exp409)</text>
+  <text x="28" y="53" class="note">Bijective SA cracks encrypted Macer at 100.0% (18/18 key) yet MS 408 hits 8.8% Latin; ALL 4 European languages beat Mandarin Pinyin in paleographic fingerprint!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Transposition / Reversal / Anagram Test (Exp407)</text>
+  <text x="180.0" y="120" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">PosCtrl Macer Rev/Anag</text>
+  <rect x="188.0" y="111" width="118.0" height="9.5" rx="2" fill="#059669"/>
+  <text x="311.0" y="120" class="val" style="font-size:7.0px">100.0% (both controls!)</text>
+  <text x="180.0" y="145" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Anagram OldIta</text>
+  <rect x="188.0" y="136" width="23.7" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="216.7" y="145" class="val" style="font-size:7.0px">20.05% vs 5.10% (p=0.0010)</text>
+  <text x="180.0" y="170" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Anagram Latin</text>
+  <rect x="188.0" y="161" width="20.0" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="213.0" y="170" class="val" style="font-size:7.0px">16.93% vs 5.99% (p=0.0020)</text>
+  <text x="180.0" y="195" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Cyclic Shift Lat</text>
+  <rect x="188.0" y="186" width="5.0" height="9.5" rx="2" fill="#94a3b8"/>
+  <text x="198.0" y="195" class="val" style="font-size:7.0px">2.50% vs 0.99% (p=0.1099)</text>
+  <text x="180.0" y="220" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Reversal Latin</text>
+  <rect x="188.0" y="211" width="5.0" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="198.0" y="220" class="val" style="font-size:7.0px">1.35% vs 0.19% (p=0.1718)</text>
+  <text x="40" y="256" class="val" style="font-size:7.1px;fill:#dc2626">• Rev/Cyclic NULL; Anagram 17-20% &lt;&lt; 100% ctrl (shared vowel/cons pool)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Strictly Bijective (1-to-1) MCMC Solver (Exp408)</text>
+  <text x="180.0" y="332" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">PosCtrl Enc-Macer</text>
+  <rect x="188.0" y="323" width="115.0" height="9.5" rx="2" fill="#059669"/>
+  <text x="308.0" y="332" class="val" style="font-size:7.0px">100.0% | 18/18 exact key!</text>
+  <text x="180.0" y="360" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">MS408 -&gt; Latin (1:1)</text>
+  <rect x="188.0" y="351" width="10.1" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="203.1" y="360" class="val" style="font-size:7.0px">8.81% (53 types, LL=-2.49)</text>
+  <text x="180.0" y="388" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">MS408 -&gt; Old Italian</text>
+  <rect x="188.0" y="379" width="7.7" height="9.5" rx="2" fill="#d97706"/>
+  <text x="200.7" y="388" class="val" style="font-size:7.0px">6.73% (43 types, LL=-2.52)</text>
+  <text x="180.0" y="416" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">MS408 -&gt; MHG German</text>
+  <rect x="188.0" y="407" width="5.0" height="9.5" rx="2" fill="#94a3b8"/>
+  <text x="198.0" y="416" class="val" style="font-size:7.0px">0.00% (0 types, small lex)</text>
+  <text x="40" y="454" class="val" style="font-size:7.1px;fill:#059669">• Airtight 100.0% (18/18) vs 8.81% falsification of 1:1 Latin cipher!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 5-Language Paleographic Fingerprint (Exp409)</text>
+  <text x="482" y="110" class="axis" style="font-size:7.2px;fill:#475569">15-Glyph Cappelli (Word-Pos + Interior Bigram Mean Z):</text>
+  <text x="628.0" y="136" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Cap MHG_German</text>
+  <rect x="636.0" y="127" width="94.1" height="9.5" rx="2" fill="#059669"/>
+  <text x="735.1" y="136" class="val" style="font-size:6.9px">Z=+2.69 (p=0.001/0.011)</text>
+  <text x="628.0" y="162" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Cap OldOccitan</text>
+  <rect x="636.0" y="153" width="80.9" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="721.9" y="162" class="val" style="font-size:6.9px">Z=+2.31 (p=0.008/0.019)</text>
+  <text x="628.0" y="188" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Cap Latin</text>
+  <rect x="636.0" y="179" width="76.3" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="717.3" y="188" class="val" style="font-size:6.9px">Z=+2.18 (p=0.009/0.031)</text>
+  <text x="628.0" y="214" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Cap OldItalian</text>
+  <rect x="636.0" y="205" width="71.7" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="712.8" y="214" class="val" style="font-size:6.9px">Z=+2.05 (p=0.015/0.034)</text>
+  <text x="482" y="252" class="axis" style="font-size:7.2px;fill:#475569">13-Glyph Pure Raw Alphabet (No Cappelli 9/4 — 5 Languages):</text>
+  <text x="628.0" y="278" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MHG_German</text>
+  <rect x="636.0" y="269" width="76.3" height="9.5" rx="2" fill="#059669"/>
+  <text x="717.3" y="278" class="val" style="font-size:6.9px">Z=+2.18 (IntBg r=+0.184)</text>
+  <text x="628.0" y="304" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Old_Occitan</text>
+  <rect x="636.0" y="295" width="43.4" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="684.4" y="304" class="val" style="font-size:6.9px">Z=+1.24 (IntBg r=+0.142)</text>
+  <text x="628.0" y="330" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin</text>
+  <rect x="636.0" y="321" width="36.8" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="677.8" y="330" class="val" style="font-size:6.9px">Z=+1.05 (IntBg r=+0.130)</text>
+  <text x="628.0" y="356" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Old_Italian</text>
+  <rect x="636.0" y="347" width="30.1" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="671.1" y="356" class="val" style="font-size:6.9px">Z=+0.86 (IntBg r=+0.088)</text>
+  <text x="628.0" y="382" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Mandarin_Pinyin</text>
+  <rect x="636.0" y="373" width="6.0" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="647.0" y="382" class="val" style="font-size:6.9px">Z=+0.10 (IntBg r=-0.128)</text>
+  <text x="482" y="422" class="val" style="font-size:7.2px;fill:#059669">• ALL 4 European languages beat Mandarin Pinyin (r=-0.128, p=0.88)!</text>
+  <text x="482" y="442" class="axis" style="font-size:7.1px;fill:#1e293b">• Caveat: MHG/Occitan are smaller corpora than Latin/Italian; European</text>
+  <text x="482" y="458" class="axis" style="font-size:7.1px;fill:#1e293b">  vs Non-European orthographic split is the rock-solid signal.</text>
+  <text x="28" y="498" class="note">v15.3.0 (Exp407-409): Bijective 1:1 SA cracks encrypted Macer 100% (18/18) vs MS408 8.8%; ALL 4 European alphabets beat Pinyin (-0.128); 0 plaintext words claimed.</text>
+</svg>

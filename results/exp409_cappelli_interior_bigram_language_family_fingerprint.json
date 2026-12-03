@@ -1,0 +1,99 @@
+{
+  "experiment": "Exp409",
+  "cappelli_15glyph_language_ranking": [
+    {
+      "language": "15c_Cappelli_MHG_German",
+      "word_pos_r": 0.5533,
+      "word_pos_z": 3.06,
+      "word_pos_p": 0.0008,
+      "interior_bigram_r": 0.2345,
+      "interior_bigram_z": 2.33,
+      "interior_bigram_p": 0.0114,
+      "combined_mean_z": 2.69
+    },
+    {
+      "language": "15c_Cappelli_OldOccitan",
+      "word_pos_r": 0.4539,
+      "word_pos_z": 2.58,
+      "word_pos_p": 0.008,
+      "interior_bigram_r": 0.1981,
+      "interior_bigram_z": 2.04,
+      "interior_bigram_p": 0.019,
+      "combined_mean_z": 2.31
+    },
+    {
+      "language": "15c_Cappelli_Latin",
+      "word_pos_r": 0.5028,
+      "word_pos_z": 2.44,
+      "word_pos_p": 0.0088,
+      "interior_bigram_r": 0.2398,
+      "interior_bigram_z": 1.93,
+      "interior_bigram_p": 0.03119,
+      "combined_mean_z": 2.18
+    },
+    {
+      "language": "15c_Cappelli_OldItalian",
+      "word_pos_r": 0.3887,
+      "word_pos_z": 2.21,
+      "word_pos_p": 0.0148,
+      "interior_bigram_r": 0.2025,
+      "interior_bigram_z": 1.89,
+      "interior_bigram_p": 0.03359,
+      "combined_mean_z": 2.05
+    }
+  ],
+  "raw_13glyph_language_ranking": [
+    {
+      "language": "Raw_MHG_German",
+      "word_pos_r": 0.589,
+      "word_pos_z": 2.5,
+      "word_pos_p": 0.006,
+      "interior_bigram_r": 0.1843,
+      "interior_bigram_z": 1.85,
+      "interior_bigram_p": 0.02719,
+      "combined_mean_z": 2.18
+    },
+    {
+      "language": "Raw_Old_Occitan",
+      "word_pos_r": 0.2926,
+      "word_pos_z": 1.05,
+      "word_pos_p": 0.15277,
+      "interior_bigram_r": 0.1422,
+      "interior_bigram_z": 1.43,
+      "interior_bigram_p": 0.07838,
+      "combined_mean_z": 1.24
+    },
+    {
+      "language": "Raw_Latin",
+      "word_pos_r": 0.4322,
+      "word_pos_z": 0.91,
+      "word_pos_p": 0.18876,
+      "interior_bigram_r": 0.1297,
+      "interior_bigram_z": 1.2,
+      "interior_bigram_p": 0.11918,
+      "combined_mean_z": 1.05
+    },
+    {
+      "language": "Raw_Old_Italian",
+      "word_pos_r": 0.3241,
+      "word_pos_z": 0.69,
+      "word_pos_p": 0.25695,
+      "interior_bigram_r": 0.0877,
+      "interior_bigram_z": 1.03,
+      "interior_bigram_p": 0.14677,
+      "combined_mean_z": 0.86
+    },
+    {
+      "language": "Raw_Mandarin_Pinyin",
+      "word_pos_r": 0.0744,
+      "word_pos_z": 1.46,
+      "word_pos_p": 0.07518,
+      "interior_bigram_r": -0.1284,
+      "interior_bigram_z": -1.27,
+      "interior_bigram_p": 0.87742,
+      "combined_mean_z": 0.1
+    }
+  ],
+  "winner_15glyph": "15c_Cappelli_MHG_German",
+  "winner_13glyph": "Raw_MHG_German"
+}

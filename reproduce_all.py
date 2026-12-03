@@ -422,6 +422,9 @@ from exp403_cappelli_shape_vs_phonetic_double_dissociation import run_exp403
 from exp404_cappelli_bigram_225cell_driver_dissection import run_exp404
 from exp405_multichar_ligature_and_syllable_cappelli_expansion import run_exp405
 from exp406_vowel_elided_abjad_and_consonantal_skeleton_latin_test import run_exp406
+from exp407_transposition_reversal_anagram_cappelli_test import run_exp407
+from exp408_strictly_bijective_mcmc_cipher_solver_3languages import run_exp408
+from exp409_cappelli_interior_bigram_language_family_fingerprint import run_exp409
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -431,7 +434,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.2.0 — 406 Experiments, 121 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.3.0 — 409 Experiments, 122 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -855,6 +858,9 @@ def main():
     r404 = run_exp404()
     r405 = run_exp405()
     r406 = run_exp406()
+    r407 = run_exp407()
+    r408 = run_exp408()
+    r409 = run_exp409()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -871,7 +877,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.2.0",
+        "version": "15.3.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1381,6 +1387,11 @@ def main():
             "exp405_fixed_ligature_latin_hit_pct": r405["regime1_fixed_15c_ligature_MS408"]["latin_dict4_hit_pct"],
             "exp406_fixed_abjad_latin_skel_pct": r406["regime1_fixed_visual_consonants_MS408"]["latin_skel_hit_pct"],
             "exp406_fixed_abjad_latin_p": r406["regime1_fixed_visual_consonants_MS408"]["latin_perm_p_1000x"],
+            "exp407_anagram_latin_pct": r407["ms408_cappelli_transposition_tests"]["anag_lat"]["obs_full_even_pct"],
+            "exp408_posctrl_bijective_hit_pct": r408["positive_control_bijective_encrypted_macer_latin"]["blind_dict4_hit_pct"],
+            "exp408_ms408_bijective_latin_pct": r408["ms408_strictly_bijective_blind_even"]["Latin"]["blind_dict4_hit_pct"],
+            "exp409_cappelli15_top_mean_z": r409["cappelli_15glyph_language_ranking"][0]["combined_mean_z"],
+            "exp409_raw13_pinyin_bigram_r": next(x["interior_bigram_r"] for x in r409["raw_13glyph_language_ranking"] if x["language"] == "Raw_Mandarin_Pinyin"),
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
