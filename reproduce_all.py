@@ -369,6 +369,9 @@ from exp350_q20_star_paragraphs_autonomous_recipe_templates_and_zone_grammar imp
 from exp351_va_ve_linefinal_law_vs_zodiac_solstice_reconciliation import run_exp351
 from exp352_q20_ingredient_echo_vs_authentic_latin_recipe_positive_controls import run_exp352
 from exp353_cross_section_3zone_grammar_and_paragraph_echo_herbalA_balneo_q20 import run_exp353
+from exp354_q20_paragraph_echo_5slot_factor_ablation import run_exp354
+from exp355_q20_top_repeating_surface_words_cross_section_reverse_map import run_exp355
+from exp356_balneo_paragraph_root_echo_and_bifolium_blue_water_coupling import run_exp356
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -378,7 +381,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v13.3.0 — 353 Experiments, 103 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v13.4.0 — 356 Experiments, 104 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -749,6 +752,9 @@ def main():
     r351 = run_exp351()
     r352 = run_exp352()
     r353 = run_exp353()
+    r354 = run_exp354()
+    r355 = run_exp355()
+    r356 = run_exp356()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -765,7 +771,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "13.3.0",
+        "version": "13.4.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1201,6 +1207,11 @@ def main():
             "exp352_q20_surface_50_50_lift": r352["partB_first50_to_second50_burstiness"]["MS408_Q20_SurfaceWords"]["lift_ratio"],
             "exp353_herbalA_q20_44d_r": r353["partA_cross_section_44d_3zone_alignment"]["Herbal-A_vs_Q20-Recipes"]["spearman_r_44d"],
             "exp353_balneo_echo_lift": r353["section_profiles_and_echo"]["Balneo"]["echo_start20_to_body80"]["lift"],
+            "exp354_q20_5slot_tuple_lift": r354["partA_50_50_df50_ablation_ranked"][0]["lift"],
+            "exp354_q20_5slot_df25_lift": r354["partB_50_50_df25_rare_items"]["5Slot_Tuple"]["lift"],
+            "exp355_top30_excess_pp": r355["top30_mean_excess_pp"],
+            "exp356_balneo_5slot_tuple_lift": r356["partA_50_50_ablation"]["5Slot_Tuple"]["lift"],
+            "exp356_balneo_adj_para_p": round(r356["partB_within_folio_adjacent_para_continuity"]["adj_5slot_mw_p"], 4),
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

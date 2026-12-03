@@ -231,6 +231,9 @@ def sync_paper_numbers() -> Path:
     r351 = load("exp351_va_ve_linefinal_law_vs_zodiac_solstice_reconciliation.json")
     r352 = load("exp352_q20_ingredient_echo_vs_authentic_latin_recipe_positive_controls.json")
     r353 = load("exp353_cross_section_3zone_grammar_and_paragraph_echo_herbalA_balneo_q20.json")
+    r354 = load("exp354_q20_paragraph_echo_5slot_factor_ablation.json")
+    r355 = load("exp355_q20_top_repeating_surface_words_cross_section_reverse_map.json")
+    r356 = load("exp356_balneo_paragraph_root_echo_and_bifolium_blue_water_coupling.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -538,6 +541,10 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpThreeFiveTwoApiciusLift}}{{{r352['partA_start20_to_body80_echo']['Apicius_Recipes_Latin_4charStem']['lift_ratio']:.2f}}}",
         f"\\newcommand{{\\ExpThreeFiveTwoQTwoSurfLift}}{{{r352['partB_first50_to_second50_burstiness']['MS408_Q20_SurfaceWords']['lift_ratio']:.2f}}}",
         f"\\newcommand{{\\ExpThreeFiveThreeHaQTwoR}}{{{r353['partA_cross_section_44d_3zone_alignment']['Herbal-A_vs_Q20-Recipes']['spearman_r_44d']:+.3f}}}",
+        f"\\newcommand{{\\ExpThreeFiveFourFiveSlotLift}}{{{r354['partA_50_50_df50_ablation_ranked'][0]['lift']:.3f}}}",
+        f"\\newcommand{{\\ExpThreeFiveFiveTopExcess}}{{{r355['top30_mean_excess_pp']:+.1f}}}",
+        f"\\newcommand{{\\ExpThreeFiveSixBalFiveSlotLift}}{{{r356['partA_50_50_ablation']['5Slot_Tuple']['lift']:.3f}}}",
+        f"\\newcommand{{\\ExpThreeFiveSixAdjParaP}}{{{r356['partB_within_folio_adjacent_para_continuity']['adj_5slot_mw_p']:.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

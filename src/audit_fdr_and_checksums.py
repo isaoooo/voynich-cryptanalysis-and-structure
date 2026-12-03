@@ -314,6 +314,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r351 = load("exp351_va_ve_linefinal_law_vs_zodiac_solstice_reconciliation.json")
     r352 = load("exp352_q20_ingredient_echo_vs_authentic_latin_recipe_positive_controls.json")
     r353 = load("exp353_cross_section_3zone_grammar_and_paragraph_echo_herbalA_balneo_q20.json")
+    r354 = load("exp354_q20_paragraph_echo_5slot_factor_ablation.json")
+    r355 = load("exp355_q20_top_repeating_surface_words_cross_section_reverse_map.json")
+    r356 = load("exp356_balneo_paragraph_root_echo_and_bifolium_blue_water_coupling.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -877,6 +880,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp353_balneo_vs_q20_44d_3zone_spearman", "positive_claim", float(r353["partA_cross_section_44d_3zone_alignment"]["Balneo_vs_Q20-Recipes"]["p_value"])),
         ("exp353_balneo_within_para_echo_wilcoxon", "positive_claim", float(r353["section_profiles_and_echo"]["Balneo"]["echo_start20_to_body80"]["wilcoxon_p_greater"])),
         ("exp353_herbalA_within_para_echo_null_check", "null_result", float(r353["section_profiles_and_echo"]["Herbal-A"]["echo_start20_to_body80"]["wilcoxon_p_greater"])),
+        ("exp354_q20_5slot_tuple_50_50_echo_wilcoxon", "positive_claim", float(r354["partA_50_50_df50_ablation_ranked"][0]["wilcoxon_p_greater"])),
+        ("exp354_q20_full_word_df25_rare_echo_wilcoxon", "positive_claim", float(r354["partB_50_50_df25_rare_items"]["Full_Surface_Word"]["wilcoxon_p_greater"])),
+        ("exp354_q20_shuffled_surface_null_check", "null_result", float(r354["partA_50_50_df50_ablation_ranked"][-1]["wilcoxon_p_greater"])),
+        ("exp355_q20_top30_balneo_reverse_null_check", "null_result", float(r355["partC_cross_section_reverse_map"]["Balneo"]["mw_p"])),
+        ("exp356_balneo_5slot_tuple_50_50_echo_wilcoxon", "positive_claim", float(r356["partA_50_50_ablation"]["5Slot_Tuple"]["wilcoxon_p_greater"])),
+        ("exp356_balneo_within_folio_adj_para_5slot_mw", "positive_claim", float(r356["partB_within_folio_adjacent_para_continuity"]["adj_5slot_mw_p"])),
+        ("exp356_balneo_echo_vs_blue_pigment_null_check", "null_result", float(r356["partC_top_repeating_balneo_roots_and_water_coupling"]["folio_echo_vs_blue_pigment_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

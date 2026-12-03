@@ -1590,3 +1590,17 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Within-paragraph peeled-root echo splits cleanly by genre: **Balneo (`n = 81`) DOES echo (`20/80 1.352x, p = 0.0210`; `50/50 1.249x, p = 0.0199`)**, Q20 peeled roots are flat (`1.052x, p = 0.470`), and **Herbal-A (`n = 179`) anti-echoes (`0.760x, p = 0.939`)** since the plant topic is already fixed at the folio level.
 
 ![Figure 103 — Fixed-Suffix V:a Law, Authentic Latin Echo Controls & Universal 3-Zone Grammar](../figures/fig103_exp351_353_fixed_suffix_va_latin_echo_and_universal_3zone.svg)
+
+
+## Section 103: 5-Slot Tuple Wins `#1` in Q20 & Balneo Paragraph Echo, Top Q20 Repeating Anchors & Balneo 3-Scale Hierarchy (`exp354`–`exp356`, `v13.4.0`)
+
+- **Experiment 354 — 10-Way 5-Slot Factor Ablation of Q20 Within-Paragraph Echo (`src/exp354_q20_paragraph_echo_5slot_factor_ablation.py`)**:
+  - Across `280` Q20 star-paragraphs (`23` folios), the exact **`5Slot_Tuple (P|G|V|RF|S)` wins `#1` (`50/50 1.296x, p = 2.20e-5`; `df <= 25% rare items: 1.456x, p = 5.83e-4`)**, outperforming even `Full_Surface_Word` (`1.283x, p = 7.45e-5`; `df <= 25%: 1.429x, p = 1.94e-5`), `Outer_Frame_PS` (`1.185x, p = 1.39e-3`), `Stage2_Peeled_Root` (`1.133x, p = 0.110`), and `Shuffled_Null` (`0.925x, p = 0.988`).
+- **Experiment 355 — Reverse-Mapping Q20's Top Within-Paragraph Repeating Surface Words (`src/exp355_q20_top_repeating_surface_words_cross_section_reverse_map.py`)**:
+  - Top repeating Q20 anchors (`n = 166` candidates) are led by `chear (+39.1 pp)`, `cheal (+37.1 pp)`, `shckhy (+33.6 pp)`, `qokam (+32.1 pp)`, `oteey (+32.0 pp)`, `am (+31.7 pp)`, `lkaiin (+31.4 pp)`, and `shey (+28.0 pp)`.
+  - Compared to bottom-30 non-repeating Q20 words, top-30 anchors enrich `S:aiin` (`5/30 vs 0/30, p = 0.052`) & `S:ar` (`4/30 vs 0/30`) and deplete `S:edy` (`1/30 vs 7/30, OR = 0.113, p = 0.052`), while cross-section reverse-mapping tests flat (`MW p = 0.24..1.00`), confirming paragraph-local shared vocabulary.
+- **Experiment 356 — Balneo 81-Paragraph Echo Ablation & Complete 3-Scale Hierarchy (`src/exp356_balneo_paragraph_root_echo_and_bifolium_blue_water_coupling.py`)**:
+  - **`5Slot_Tuple` ALSO wins `#1` in Balneo (`50/50 1.298x, p = 4.15e-3`; `20/80 1.219x, p = 0.0232`)**, beating `Full_Surface_Word` (`1.214x`) and `Inner_Core_GVRF` (`1.064x, p = 0.350`).
+  - Within each Balneo page, **adjacent paragraphs ARE more similar in 5-slot profile than non-adjacent paragraphs (`cos = 0.9232 vs 0.9025, p = 0.0105`)**, completing Balneo's 3-scale hierarchy: within-page adjacent paragraphs flow (`p = 0.0105`), conjoint bifolium sheets lock (`p = 0.00017`), and bound page-to-page order is flat (`p = 0.740`).
+
+![Figure 104 — 5-Slot Tuple Wins Q20 & Balneo Echo + Top Q20 Anchors](../figures/fig104_exp354_356_5slot_tuple_wins_q20_balneo_echo_and_anchors.svg)

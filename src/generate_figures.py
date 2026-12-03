@@ -9987,6 +9987,89 @@ def build_fig103_exp351_353(r351: dict, r352: dict, r353: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig104_exp354_356(r354: dict, r355: dict, r356: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 104: 5-Slot Tuple Wins #1 in Q20 Paragraph-Echo Ablation (Exp354), Top Repeating Q20 Words (Exp355) & Balneo 5-Slot Echo + Within-Page Continuity (Exp356)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 104 — 5-Slot Tuple Wins #1 in Q20 (Exp354) &amp; Balneo (Exp356) Paragraph Echo + Top Q20 Anchors (Exp355)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp354: 5-Slot Tuple (P|G|V|RF|S) beats even raw surface words in Q20 paragraph echo (1.296x p=2.2e-5; df&lt;=25% 1.456x); Exp355: Top Q20 repeating anchors (chear, cheal, shckhy, qokam) enrich S:aiin/ar &amp; deplete S:edy; Exp356: 5-Slot Tuple ALSO wins #1 in Balneo (1.298x p=0.0042) with within-page adjacent-para continuity (p=0.0105).</text>')
+
+    # Panel A (Top-Left): Exp354 Q20 10-Way Representation Ablation (50/50)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Q20 50/50 Echo Ablation: 5-Slot Tuple Wins #1 (Exp354)</text>')
+    ab = [r for r in r354["partA_50_50_df50_ablation_ranked"] if r["representation"] in {
+        "5Slot_Tuple", "Full_Surface_Word", "Drop_Suffix_PGVRF", "Outer_Frame_PS", "Stage2_Peeled_Root", "WithinFolio_Shuffled_Surface_Null"
+    }]
+    ax0 = 178.0
+    for idx, row in enumerate(ab):
+        yc = 114 + idx * 22
+        bw = min(max((row["lift"] - 0.85) * 230.0, 5.0), 115.0)
+        col = "#0284c7" if idx == 0 else ("#0d9488" if idx == 1 else ("#94a3b8" if "Null" in row["representation"] else "#64748b"))
+        lbl = row["representation"].replace("WithinFolio_Shuffled_Surface_Null", "Shuffled Null")
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{row["lift"]:.3f}x (p={row["wilcoxon_p_greater"]:.2e})</text>')
+    lines.append('  <text x="40" y="256" class="val" style="font-size:6.8px;fill:#0369a1">• Rare items (df&lt;=25%): 5Slot 1.456x (p=5.8e-4) | Full Word 1.429x (p=1.9e-5)!</text>')
+
+    # Panel B (Top-Right): Exp355 Top Q20 Repeating Words & Suffix Polarization
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Top Q20 Paragraph-Repeating Surface Words (Exp355)</text>')
+    top6 = r355["partA_top_20_repeating_q20_words"][:6]
+    bx0 = 540.0
+    for idx, row in enumerate(top6):
+        yc = 114 + idx * 21
+        bw = min(max(row["excess_pp"] * 2.4, 6.0), 100.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(row["word"])}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="#d97706"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">+{row["excess_pp"]:.1f} pp ({row["same_para_h2_pct"]:.0f}% vs {row["other_para_h2_pct"]:.0f}%) | {escape(row["P"])}..{escape(row["S"])}</text>')
+    lines.append('  <text x="482" y="246" class="val" style="font-size:6.8px;fill:#b91c1c">• Top30 vs Bot30: S:aiin 5/30 vs 0/30 (p=0.052) | S:edy 1/30 vs 7/30 (p=0.052).</text>')
+    lines.append('  <text x="482" y="260" class="axis" style="font-size:6.7px;fill:#475569">Cross-section reverse-map flat (MW p=0.24..1.00): paragraph-local shared vocabulary.</text>')
+
+    # Panel C (Bottom-Left): Exp356A Balneo 50/50 Echo Ablation
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Balneo 81-Paragraph Echo: 5-Slot Tuple ALSO #1 (Exp356A)</text>')
+    pa6 = r356["partA_50_50_ablation"]
+    b_order = ["5Slot_Tuple", "Stage2_Peeled_Root", "Outer_Frame_PS", "Full_Surface_Word", "Inner_Core_GVRF", "WithinFolio_Shuffled_Root_Null"]
+    cx0 = 178.0
+    for idx, k in enumerate(b_order):
+        row = pa6[k]
+        yc = 326 + idx * 21
+        bw = min(max((row["lift"] - 0.85) * 230.0, 5.0), 115.0)
+        col = "#0284c7" if idx == 0 else ("#0d9488" if idx == 1 else ("#94a3b8" if "Null" in k else "#64748b"))
+        lbl = k.replace("WithinFolio_Shuffled_Root_Null", "Shuffled Null")
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{row["lift"]:.3f}x (p={row["wilcoxon_p_greater"]:.2e})</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:6.8px;fill:#0369a1">• 5-Slot Tuple wins #1 in BOTH Q20 (1.296x) AND Balneo (1.298x) — true word unit!</text>')
+
+    # Panel D (Bottom-Right): Exp356B/C Balneo Multi-Scale Hierarchy
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Balneo Complete 3-Scale Hierarchy (Exp347+Exp348+Exp356)</text>')
+    pb6 = r356["partB_within_folio_adjacent_para_continuity"]
+    pc6 = r356["partC_top_repeating_balneo_roots_and_water_coupling"]
+    rows_d = [
+        ("1. Within-Page Adj Paras", pb6["adj_5slot_cos_mean"], "#0d9488", f'cos={pb6["adj_5slot_cos_mean"]:.4f} vs {pb6["nonadj_5slot_cos_mean"]:.4f} (p={pb6["adj_5slot_mw_p"]:.4f} *)'),
+        ("2. Conjoint Bifolium Sheet", 0.85, "#0284c7", "Exp348: cos=+0.332 vs -0.113 (p=0.00017 ***)"),
+        ("3. Bound Page Order", 0.25, "#94a3b8", "Exp347: r=+0.053 (p=0.740 NULL)"),
+    ]
+    dx0 = 602.0
+    for idx, (lbl, val, col, txt) in enumerate(rows_d):
+        yc = 336 + idx * 32
+        bw = min(max(val * 90.0, 8.0), 95.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="440" class="val" style="font-size:6.9px;fill:#0369a1">• Top Balneo repeating roots: ofsh (+31 pp), ec (+24 pp), to (+22 pp), chec (+20 pp).</text>')
+    lines.append(f'  <text x="482" y="456" class="axis" style="font-size:6.7px;fill:#475569">Folio echo independent of PC1 (p={pc6["folio_echo_vs_pc1_p"]:.2f}) &amp; blue pigment (p={pc6["folio_echo_vs_blue_pigment_p"]:.2f}).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v13.4.0: 356 experiments, 104 figures, 19 CSVs, 568 primary tests (372/377 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -10329,6 +10412,9 @@ def generate_figures() -> list[Path]:
     r351 = json.loads((RESULTS_DIR / "exp351_va_ve_linefinal_law_vs_zodiac_solstice_reconciliation.json").read_text(encoding="utf-8"))
     r352 = json.loads((RESULTS_DIR / "exp352_q20_ingredient_echo_vs_authentic_latin_recipe_positive_controls.json").read_text(encoding="utf-8"))
     r353 = json.loads((RESULTS_DIR / "exp353_cross_section_3zone_grammar_and_paragraph_echo_herbalA_balneo_q20.json").read_text(encoding="utf-8"))
+    r354 = json.loads((RESULTS_DIR / "exp354_q20_paragraph_echo_5slot_factor_ablation.json").read_text(encoding="utf-8"))
+    r355 = json.loads((RESULTS_DIR / "exp355_q20_top_repeating_surface_words_cross_section_reverse_map.json").read_text(encoding="utf-8"))
+    r356 = json.loads((RESULTS_DIR / "exp356_balneo_paragraph_root_echo_and_bifolium_blue_water_coupling.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -10434,6 +10520,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig101_exp345_347_zodiac_140roots_herbal330_and_balneo_autonomous.svg", build_fig101_exp345_347(r345, r346, r347)),
         (FIGURES_DIR / "fig102_exp348_350_balneo_bifolium_va_linefinal_and_q20_3zone.svg", build_fig102_exp348_350(r348, r349, r350)),
         (FIGURES_DIR / "fig103_exp351_353_fixed_suffix_va_latin_echo_and_universal_3zone.svg", build_fig103_exp351_353(r351, r352, r353)),
+        (FIGURES_DIR / "fig104_exp354_356_5slot_tuple_wins_q20_balneo_echo_and_anchors.svg", build_fig104_exp354_356(r354, r355, r356)),
     ]
     written = []
     for path, content in outputs:

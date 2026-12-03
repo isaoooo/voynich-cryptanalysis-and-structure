@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 104: 5-Slot Tuple Wins #1 in Q20 Paragraph-Echo Ablation (Exp354), Top Repeating Q20 Words (Exp355) &amp; Balneo 5-Slot Echo + Within-Page Continuity (Exp356)">
+  <title>Figure 104: 5-Slot Tuple Wins #1 in Q20 Paragraph-Echo Ablation (Exp354), Top Repeating Q20 Words (Exp355) &amp; Balneo 5-Slot Echo + Within-Page Continuity (Exp356)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 104 — 5-Slot Tuple Wins #1 in Q20 (Exp354) &amp; Balneo (Exp356) Paragraph Echo + Top Q20 Anchors (Exp355)</text>
+  <text x="28" y="53" class="note">Exp354: 5-Slot Tuple (P|G|V|RF|S) beats even raw surface words in Q20 paragraph echo (1.296x p=2.2e-5; df&lt;=25% 1.456x); Exp355: Top Q20 repeating anchors (chear, cheal, shckhy, qokam) enrich S:aiin/ar &amp; deplete S:edy; Exp356: 5-Slot Tuple ALSO wins #1 in Balneo (1.298x p=0.0042) with within-page adjacent-para continuity (p=0.0105).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Q20 50/50 Echo Ablation: 5-Slot Tuple Wins #1 (Exp354)</text>
+  <text x="170.0" y="118" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">5Slot_Tuple</text>
+  <rect x="178.0" y="109" width="102.6" height="9" rx="2" fill="#0284c7"/>
+  <text x="285.6" y="118" class="val" style="font-size:6.6px">1.296x (p=2.20e-05)</text>
+  <text x="170.0" y="140" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Full_Surface_Word</text>
+  <rect x="178.0" y="131" width="99.6" height="9" rx="2" fill="#0d9488"/>
+  <text x="282.6" y="140" class="val" style="font-size:6.6px">1.283x (p=7.45e-05)</text>
+  <text x="170.0" y="162" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Drop_Suffix_PGVRF</text>
+  <rect x="178.0" y="153" width="91.5" height="9" rx="2" fill="#64748b"/>
+  <text x="274.5" y="162" class="val" style="font-size:6.6px">1.248x (p=6.57e-04)</text>
+  <text x="170.0" y="184" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Outer_Frame_PS</text>
+  <rect x="178.0" y="175" width="77.1" height="9" rx="2" fill="#64748b"/>
+  <text x="260.1" y="184" class="val" style="font-size:6.6px">1.185x (p=1.39e-03)</text>
+  <text x="170.0" y="206" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Stage2_Peeled_Root</text>
+  <rect x="178.0" y="197" width="65.1" height="9" rx="2" fill="#64748b"/>
+  <text x="248.1" y="206" class="val" style="font-size:6.6px">1.133x (p=1.10e-01)</text>
+  <text x="170.0" y="228" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Shuffled Null</text>
+  <rect x="178.0" y="219" width="17.3" height="9" rx="2" fill="#94a3b8"/>
+  <text x="200.2" y="228" class="val" style="font-size:6.6px">0.925x (p=9.88e-01)</text>
+  <text x="40" y="256" class="val" style="font-size:6.8px;fill:#0369a1">• Rare items (df&lt;=25%): 5Slot 1.456x (p=5.8e-4) | Full Word 1.429x (p=1.9e-5)!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Top Q20 Paragraph-Repeating Surface Words (Exp355)</text>
+  <text x="532.0" y="118" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">chear</text>
+  <rect x="540.0" y="109" width="93.8" height="9" rx="2" fill="#d97706"/>
+  <text x="638.8" y="118" class="val" style="font-size:6.5px">+39.1 pp (50% vs 11%) | P:ch..S:ar</text>
+  <text x="532.0" y="139" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">cheal</text>
+  <rect x="540.0" y="130" width="89.1" height="9" rx="2" fill="#d97706"/>
+  <text x="634.1" y="139" class="val" style="font-size:6.5px">+37.1 pp (50% vs 13%) | P:ch..S:al</text>
+  <text x="532.0" y="160" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">shckhy</text>
+  <rect x="540.0" y="151" width="80.6" height="9" rx="2" fill="#d97706"/>
+  <text x="625.6" y="160" class="val" style="font-size:6.5px">+33.6 pp (40% vs 6%) | P:sh..S:y</text>
+  <text x="532.0" y="181" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">qokam</text>
+  <rect x="540.0" y="172" width="77.1" height="9" rx="2" fill="#d97706"/>
+  <text x="622.1" y="181" class="val" style="font-size:6.5px">+32.1 pp (33% vs 1%) | P:qo..S:am</text>
+  <text x="532.0" y="202" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">oteey</text>
+  <rect x="540.0" y="193" width="76.8" height="9" rx="2" fill="#d97706"/>
+  <text x="621.8" y="202" class="val" style="font-size:6.5px">+32.0 pp (41% vs 9%) | P:o..S:ey</text>
+  <text x="532.0" y="223" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">am</text>
+  <rect x="540.0" y="214" width="76.0" height="9" rx="2" fill="#d97706"/>
+  <text x="621.0" y="223" class="val" style="font-size:6.5px">+31.7 pp (44% vs 13%) | P:NONE..S:NONE</text>
+  <text x="482" y="246" class="val" style="font-size:6.8px;fill:#b91c1c">• Top30 vs Bot30: S:aiin 5/30 vs 0/30 (p=0.052) | S:edy 1/30 vs 7/30 (p=0.052).</text>
+  <text x="482" y="260" class="axis" style="font-size:6.7px;fill:#475569">Cross-section reverse-map flat (MW p=0.24..1.00): paragraph-local shared vocabulary.</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Balneo 81-Paragraph Echo: 5-Slot Tuple ALSO #1 (Exp356A)</text>
+  <text x="170.0" y="330" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">5Slot_Tuple</text>
+  <rect x="178.0" y="321" width="103.0" height="9" rx="2" fill="#0284c7"/>
+  <text x="286.0" y="330" class="val" style="font-size:6.6px">1.298x (p=4.15e-03)</text>
+  <text x="170.0" y="351" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Stage2_Peeled_Root</text>
+  <rect x="178.0" y="342" width="91.8" height="9" rx="2" fill="#0d9488"/>
+  <text x="274.8" y="351" class="val" style="font-size:6.6px">1.249x (p=1.99e-02)</text>
+  <text x="170.0" y="372" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Outer_Frame_PS</text>
+  <rect x="178.0" y="363" width="86.0" height="9" rx="2" fill="#64748b"/>
+  <text x="269.0" y="372" class="val" style="font-size:6.6px">1.224x (p=2.11e-02)</text>
+  <text x="170.0" y="393" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Full_Surface_Word</text>
+  <rect x="178.0" y="384" width="83.7" height="9" rx="2" fill="#64748b"/>
+  <text x="266.7" y="393" class="val" style="font-size:6.6px">1.214x (p=4.53e-03)</text>
+  <text x="170.0" y="414" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Inner_Core_GVRF</text>
+  <rect x="178.0" y="405" width="49.2" height="9" rx="2" fill="#64748b"/>
+  <text x="232.2" y="414" class="val" style="font-size:6.6px">1.064x (p=3.50e-01)</text>
+  <text x="170.0" y="435" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Shuffled Null</text>
+  <rect x="178.0" y="426" width="33.6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="216.6" y="435" class="val" style="font-size:6.6px">0.996x (p=8.12e-01)</text>
+  <text x="40" y="460" class="val" style="font-size:6.8px;fill:#0369a1">• 5-Slot Tuple wins #1 in BOTH Q20 (1.296x) AND Balneo (1.298x) — true word unit!</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. Balneo Complete 3-Scale Hierarchy (Exp347+Exp348+Exp356)</text>
+  <text x="594.0" y="340" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">1. Within-Page Adj Paras</text>
+  <rect x="602.0" y="330" width="83.1" height="11" rx="2" fill="#0d9488"/>
+  <text x="690.1" y="340" class="val" style="font-size:6.6px">cos=0.9232 vs 0.9025 (p=0.0105 *)</text>
+  <text x="594.0" y="372" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">2. Conjoint Bifolium Sheet</text>
+  <rect x="602.0" y="362" width="76.5" height="11" rx="2" fill="#0284c7"/>
+  <text x="683.5" y="372" class="val" style="font-size:6.6px">Exp348: cos=+0.332 vs -0.113 (p=0.00017 ***)</text>
+  <text x="594.0" y="404" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">3. Bound Page Order</text>
+  <rect x="602.0" y="394" width="22.5" height="11" rx="2" fill="#94a3b8"/>
+  <text x="629.5" y="404" class="val" style="font-size:6.6px">Exp347: r=+0.053 (p=0.740 NULL)</text>
+  <text x="482" y="440" class="val" style="font-size:6.9px;fill:#0369a1">• Top Balneo repeating roots: ofsh (+31 pp), ec (+24 pp), to (+22 pp), chec (+20 pp).</text>
+  <text x="482" y="456" class="axis" style="font-size:6.7px;fill:#475569">Folio echo independent of PC1 (p=0.56) &amp; blue pigment (p=0.89).</text>
+  <text x="28" y="498" class="note">v13.4.0: 356 experiments, 104 figures, 19 CSVs, 568 primary tests (372/377 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>
