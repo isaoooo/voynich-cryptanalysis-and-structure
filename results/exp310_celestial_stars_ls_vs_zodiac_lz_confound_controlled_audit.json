@@ -1,0 +1,143 @@
+{
+  "experiment": "Exp310_Celestial_Ls_vs_Lz_Confound_Controlled_Audit",
+  "hand_breakdown": {
+    "Ls_Stars_hands": {
+      "4": 84
+    },
+    "Lz_Zodiac_hands": {
+      "4": 344
+    },
+    "shared_hands": [
+      "4"
+    ]
+  },
+  "folio_counts": {
+    "Ls_Stars_folios": {
+      "f67r2": 17,
+      "f68r1": 28,
+      "f68r2": 24,
+      "f68r3": 15
+    },
+    "Lz_Zodiac_n_folios": 12,
+    "A_Rings_n_tokens": 448,
+    "Z_Rings_n_tokens": 947
+  },
+  "within_hand4_Ls_vs_Lz": {
+    "n_tokens": 428,
+    "n_pos": 84,
+    "n_neg": 344,
+    "n_folios": 16,
+    "lofo_auroc": 0.677,
+    "oov_n_tokens": 317,
+    "oov_auroc": 0.6542,
+    "perm_z": 5.0,
+    "perm_p": 0.0004997501249375312
+  },
+  "ring_text_control_A_Rings_vs_Z_Rings": {
+    "n_tokens": 1395,
+    "n_pos": 448,
+    "n_neg": 947,
+    "n_folios": 19,
+    "lofo_auroc": 0.6197,
+    "oov_n_tokens": 641,
+    "oov_auroc": 0.6236,
+    "perm_z": 7.2,
+    "perm_p": 0.0004997501249375312
+  },
+  "within_astro_Ls_Stars_vs_A_Rings": {
+    "n_tokens": 532,
+    "n_pos": 84,
+    "n_neg": 448,
+    "n_folios": 8,
+    "lofo_auroc": 0.7161,
+    "oov_n_tokens": 356,
+    "oov_auroc": 0.7215,
+    "perm_z": 6.22,
+    "perm_p": 0.0004997501249375312
+  },
+  "within_zodiac_Lz_Nymphs_vs_Z_Rings": {
+    "n_tokens": 1291,
+    "n_pos": 344,
+    "n_neg": 947,
+    "n_folios": 12,
+    "lofo_auroc": 0.7383,
+    "oov_n_tokens": 618,
+    "oov_auroc": 0.7306,
+    "perm_z": 13.46,
+    "perm_p": 0.0004997501249375312
+  },
+  "four_stratum_marker_comparison": {
+    "V:NONE": {
+      "Ls_Stars": 0.25,
+      "A_Rings": 0.1384,
+      "Lz_Zodiac": 0.0901,
+      "Z_Rings": 0.1341,
+      "p_Ls_vs_A_Rings": 0.013608876781983794,
+      "p_Lz_vs_Z_Rings": 0.03451034284592667
+    },
+    "RF:h": {
+      "Ls_Stars": 0.1905,
+      "A_Rings": 0.1004,
+      "Lz_Zodiac": 0.0669,
+      "Z_Rings": 0.1077,
+      "p_Ls_vs_A_Rings": 0.024289341835168284,
+      "p_Lz_vs_Z_Rings": 0.03275259965515445
+    },
+    "V:e": {
+      "Ls_Stars": 0.2143,
+      "A_Rings": 0.4598,
+      "Lz_Zodiac": 0.3256,
+      "Z_Rings": 0.4308,
+      "p_Ls_vs_A_Rings": 2.096122077268048e-05,
+      "p_Lz_vs_Z_Rings": 0.0006638587518516721
+    },
+    "V:a": {
+      "Ls_Stars": 0.0595,
+      "A_Rings": 0.1719,
+      "Lz_Zodiac": 0.2355,
+      "Z_Rings": 0.2038,
+      "p_Ls_vs_A_Rings": 0.0077955147767080225,
+      "p_Lz_vs_Z_Rings": 0.21900490758713587
+    },
+    "V:o": {
+      "Ls_Stars": 0.4762,
+      "A_Rings": 0.2299,
+      "Lz_Zodiac": 0.3488,
+      "Z_Rings": 0.2313,
+      "p_Ls_vs_A_Rings": 1.2041851360107462e-05,
+      "p_Lz_vs_Z_Rings": 3.197709745947922e-05
+    },
+    "P:o": {
+      "Ls_Stars": 0.5714,
+      "A_Rings": 0.2946,
+      "Lz_Zodiac": 0.6686,
+      "Z_Rings": 0.3918,
+      "p_Ls_vs_A_Rings": 2.20547410242783e-06,
+      "p_Lz_vs_Z_Rings": 1.3266343775536802e-18
+    },
+    "G:k": {
+      "Ls_Stars": 0.2262,
+      "A_Rings": 0.3036,
+      "Lz_Zodiac": 0.3052,
+      "Z_Rings": 0.226,
+      "p_Ls_vs_A_Rings": 0.19034953693637346,
+      "p_Lz_vs_Z_Rings": 0.004371214042959618
+    },
+    "S:y": {
+      "Ls_Stars": 0.131,
+      "A_Rings": 0.1295,
+      "Lz_Zodiac": 0.1337,
+      "Z_Rings": 0.0697,
+      "p_Ls_vs_A_Rings": 1.0,
+      "p_Lz_vs_Z_Rings": 0.0004949994788212266
+    },
+    "S:al": {
+      "Ls_Stars": 0.0357,
+      "A_Rings": 0.0246,
+      "Lz_Zodiac": 0.0872,
+      "Z_Rings": 0.0591,
+      "p_Ls_vs_A_Rings": 0.47204595979474606,
+      "p_Lz_vs_Z_Rings": 0.07791453796184605
+    }
+  }
+}

@@ -1355,3 +1355,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Adding `Exp301`'s 5th invariant (`H(Word | 5-Slot) = 0.6571 b/tok`), **Real John Wilkins (1668) 40-Genus Real Character (`d5D = 3.979`)** beats **Real Medieval Latin (*Celsus*, `4.991`)**, **Medieval Antidotarium/Pharmacopoeia Code (`5.197`, failing `rf_z = +0.02` vs. MS 408 `+10.22`)**, and **Semitic Templatic (`7.267`, exploding to `H(W|5Slot) = 3.505 b/tok`)** (`0` historical plaintext words claimed).
 
 ![Figure 88 — 6-Class Physical Labels, Jar vs Plant Flow & 5D Historical Code Showdown](../figures/fig88_exp305_307_physical_label_taxonomy_jar_vs_plant_flow_and_5d_showdown.svg)
+
+---
+
+### 88. 310-Experiment Milestone: Pharma Jar Left-Headed Compounds, Vertical Shelf Gradient & Hand-4 Celestial Double Dissociation (`exp308`–`exp310`, `v12.3.0`)
+
+- **Pharma Apothecary Jar (`@Lc`) Compound Decomposition Test (`src/exp308_pharma_jar_lc_compound_decomposition_test.py`)**:
+  - Falsifies generic unspaced two-word concatenation (`Lc` splits into two `freq >= 5` words at `22.2%` vs. `35.1%` for length-matched MS 408 prose, `0.63×`, `z = -1.75`) and same-folio `Lc ↔ Lf` 3-gram overlap (`p = 0.521`), while uncovering **`4.09×` enrichment of asymmetric left-headed `[Lf_left + extension]` compounds (`11.1%` vs. `2.7%` prose, `z = +3.03, p = 0.021`; reverse `[word + Lf_right] = 0.0%`)**, e.g. `okoraldy = okor + aldy`, `okoldody = okol + dody`.
+- **Pharma `@Lf` Vertical Shelf Gradient & Jar-Proximity Audit (`src/exp309_pharma_lf_shelf_row_position_and_jar_proximity.py`)**:
+  - Across `202` `@Lf` plant-part labels on `13` Pharma folios, **`3/18` vertical top-to-bottom shelf correlations survive BH-FDR < 0.05 (`q = 0.0451`)**: top shelves hold shorter (`word_len r = +0.1941, p = 0.0056`), high-reuse core materia medica shared with Herbal (`in_H_prose r = -0.2070, p = 0.0031`) and Quire-20 Recipes (`in_S_recipes r = -0.1875, p = 0.0075`), while bottom shelves hold longer, rarer items; local jar-proximity coupling tests null (`p = 0.909`).
+- **Single-Scribe Hand-4 Celestial Double Dissociation (`src/exp310_celestial_stars_ls_vs_zodiac_lz_confound_controlled_audit.py`)**:
+  - **100% of `Ls` (`84/84`) and `Lz` (`344/344`) are written by Davis Hand 4** (zero scribe confound). Within Hand 4, a **2-level 5-slot physical code** emerges: **Level-1 Prefix `P:o`** separates Labels from Rings (`Within-Astro LOFO AUROC = 0.7161, OOV = 0.7215, z = +6.22`; `Within-Zodiac LOFO AUROC = 0.7383, OOV = 0.7306, z = +13.46`), while **Level-2 `V:NONE` and `RF:h`** diverge in **opposite directions** from identical ring baselines (`A_Rings 13.8% / 10.0%`, `Z_Rings 13.4% / 10.8%`), surging on **Astro Stars `Ls` (`25.0% / 19.1%`)** and dropping on **Zodiac Nymphs `Lz` (`9.0% / 6.7%`)** (`0` historical plaintext words claimed).
+
+![Figure 89 — 310-Exp Milestone: Jar Compounds, Shelf Gradient & Celestial Double Dissociation](../figures/fig89_exp308_310_jar_compounds_shelf_gradient_and_celestial_double_dissociation.svg)

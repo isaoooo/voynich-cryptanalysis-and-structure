@@ -274,6 +274,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r303 = load("exp303_pharma_jar_plant_counts_vs_5slot_code.json")
     r305 = load("exp305_all_label_types_5slot_physical_taxonomy.json")
     r306 = load("exp306_physical_label_to_prose_and_recipe_tracking.json")
+    r308 = load("exp308_pharma_jar_lc_compound_decomposition_test.json")
+    r309 = load("exp309_pharma_lf_shelf_row_position_and_jar_proximity.json")
+    r310 = load("exp310_celestial_stars_ls_vs_zodiac_lz_confound_controlled_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -734,6 +737,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp306_lc_jars_vs_lf_plants_recipe_flow_fisher", "positive_claim", float(r306["cross_section_flow_contrasts"]["Lc_Jars_vs_Lf_Plants_in_Recipes_S"]["p"])),
         ("exp306_lc_vs_lf_word_length_mwu", "positive_claim", float(r306["word_length_profile"]["lc_vs_lf_mannwhitney_p"])),
         ("exp306_same_folio_lf_prose_recurrence_null_check", "null_result", float(r306["same_folio_label_to_prose_recurrence"]["Pharma_Lf_PlantParts_to_OwnFolio_Prose"]["perm_p"])),
+        ("exp308_lc_left_lf_compound_len_matched_perm", "positive_claim", float(r308["length_matched_prose_controls"]["lf_plus_f5_min3"]["p_greater"])),
+        ("exp308_lc_same_folio_3g_overlap_null_check", "null_result", float(r308["same_folio_jar_to_plant_ngram_overlap"]["char_3gram_jaccard"]["perm_p"])),
+        ("exp309_lf_vertical_shelf_in_herbal_spearman", "positive_claim", float(r309["vertical_shelf_gradient"]["top_5_features"][0]["p"])),
+        ("exp309_lf_vertical_shelf_word_len_spearman", "positive_claim", float(r309["vertical_shelf_gradient"]["top_5_features"][1]["p"])),
+        ("exp309_jar_proximity_5slot_null_check", "null_result", float(r309["same_folio_jar_proximity"]["slot_5d_jaccard"]["perm_p"])),
+        ("exp310_within_astro_ls_vs_rings_lofo_perm", "positive_claim", float(r310["within_astro_Ls_Stars_vs_A_Rings"]["perm_p"])),
+        ("exp310_within_zodiac_lz_vs_rings_lofo_perm", "positive_claim", float(r310["within_zodiac_Lz_Nymphs_vs_Z_Rings"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

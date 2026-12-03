@@ -8692,6 +8692,78 @@ def build_fig88_exp305_307(r305: dict, r306: dict, r307: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig89_exp308_310(r308: dict, r309: dict, r310: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 89: 310-Experiment Milestone — Pharma Jar Left-Headed Compounds (Exp308), Top-to-Bottom Shelf Gradient (Exp309) & Hand-4 Celestial Double Dissociation (Exp310)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 89 — Jar Compounds (Exp308), Pharma Shelf Gradient (Exp309) &amp; Hand-4 Celestial Double Dissociation (Exp310)</text>')
+    lines.append('  <text x="28" y="53" class="note">Lc Jars enrich [Lf_left+word] 4.09x (p=0.021); Lf top-to-bottom shelves shift Herbal/Recipe share &amp; length (3/18 FDR); Hand-4 Ls vs Lz doubly dissociate from rings!</text>')
+
+    # Panel A (Top-Left): Exp308 Pharma Jar Lc Compound Decomposition
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Pharma Jar (@Lc) Compound Split vs. Length-Matched Prose (Exp308)</text>')
+    lm = r308["length_matched_prose_controls"]
+    a_rows = [
+        ("Generic u+v (f>=5)", lm["biword_f5_min3"]["obs_rate"] * 100, lm["biword_f5_min3"]["len_matched_prose_mean"] * 100, "#64748b"),
+        ("Generic u+v (f>=2)", lm["biword_f2_min3"]["obs_rate"] * 100, lm["biword_f2_min3"]["len_matched_prose_mean"] * 100, "#64748b"),
+        ("[Lf_left] + word", lm["lf_plus_f5_min3"]["obs_rate"] * 100, lm["lf_plus_f5_min3"]["len_matched_prose_mean"] * 100, "#059669"),
+        ("word + [Lf_right]", lm["f5_plus_lf_min3"]["obs_rate"] * 100, lm["f5_plus_lf_min3"]["len_matched_prose_mean"] * 100, "#dc2626"),
+    ]
+    ax0 = 182.0
+    for idx, (lbl, obs, null_m, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max((obs / 50.0) * 140.0, 4.0), 145.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">Lc={obs:.1f}% vs Prose={null_m:.1f}%</text>')
+    lines.append('  <text x="40" y="236" class="val" style="font-size:7.4px;fill:#059669">• Left-headed [Lf+ext] enriched 4.09x (z=+3.03, p=0.021; e.g. okor+aldy)</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:7.3px;fill:#475569">• Generic 2-word run-together FALSIFIED (0.63x); same-folio 3g null (p=0.52)</text>')
+
+    # Panel B (Top-Right): Exp309 Pharma Vertical Shelf Gradient (3/18 BH-FDR)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Pharma @Lf Top-to-Bottom Shelf Gradient (n=202, Exp309)</text>')
+    g309 = r309["vertical_shelf_gradient"]["top_5_features"][:4]
+    bx0 = 620.0
+    for idx, row in enumerate(g309):
+        yc = 116 + idx * 28
+        rv = row["spearman_r_top_to_bottom"]
+        bw = min(max((abs(rv) / 0.25) * 120.0, 6.0), 125.0)
+        col = "#059669" if row["q_bh"] < 0.05 else "#94a3b8"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(row["feature"])}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">r={rv:+.3f} (p={row["p"]:.4f}, q={row["q_bh"]:.3f})</text>')
+    lines.append('  <text x="482" y="236" class="val" style="font-size:7.4px;fill:#059669">• 3/18 survive BH-FDR: Top shelves = shorter core Herbal/Recipe ingredients!</text>')
+    lines.append('  <text x="482" y="254" class="axis" style="font-size:7.3px;fill:#475569">• Bottom shelves = longer rare items | Local jar-proximity null (p=0.91)</text>')
+
+    # Panel C (Bottom Full-Width): Exp310 Hand-4 Celestial Double Dissociation (Ls vs A_Rings vs Lz vs Z_Rings)
+    lines.append('  <rect x="24" y="282" width="872" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Single-Scribe (100% Hand 4) Celestial Double Dissociation: Stars (Ls) &amp; Zodiac Nymphs (Lz) vs. Identical Ring Baselines (Exp310)</text>')
+    mt = r310["four_stratum_marker_comparison"]
+    c_rows = [
+        ("V:NONE (Zero-Vowel)", mt["V:NONE"]["Ls_Stars"] * 100, mt["V:NONE"]["A_Rings"] * 100, mt["V:NONE"]["Z_Rings"] * 100, mt["V:NONE"]["Lz_Zodiac"] * 100),
+        ("RF:h (Root-Final h)", mt["RF:h"]["Ls_Stars"] * 100, mt["RF:h"]["A_Rings"] * 100, mt["RF:h"]["Z_Rings"] * 100, mt["RF:h"]["Lz_Zodiac"] * 100),
+        ("V:a (Core Vowel a)", mt["V:a"]["Ls_Stars"] * 100, mt["V:a"]["A_Rings"] * 100, mt["V:a"]["Z_Rings"] * 100, mt["V:a"]["Lz_Zodiac"] * 100),
+        ("P:o (Label Prefix o)", mt["P:o"]["Ls_Stars"] * 100, mt["P:o"]["A_Rings"] * 100, mt["P:o"]["Z_Rings"] * 100, mt["P:o"]["Lz_Zodiac"] * 100),
+    ]
+    cx0 = 212.0
+    for idx, (lbl, r_ls, r_ar, r_zr, r_lz) in enumerate(c_rows):
+        yc = 330 + idx * 30
+        bw_ls = min(max((r_ls / 75.0) * 140.0, 6.0), 145.0)
+        bw_lz = min(max((r_lz / 75.0) * 140.0, 6.0), 145.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 9}" width="{bw_ls:.1f}" height="8" rx="2" fill="#d97706"/>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc + 1}" width="{bw_lz:.1f}" height="8" rx="2" fill="#7c3aed"/>')
+        txt = f'Ls Stars={r_ls:.1f}% (A_Ring={r_ar:.1f}%)  vs  Lz Zodiac={r_lz:.1f}% (Z_Ring={r_zr:.1f}%)'
+        lines.append(f'  <text x="{cx0 + max(bw_ls, bw_lz) + 8:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:7.5px;fill:#059669">• Level-1 Prefix P:o marks Labels vs Rings (Within-Astro LOFO=0.716, Within-Zodiac=0.738); Level-2 V:NONE/RF:h vs V:a splits Stars vs Nymphs in OPPOSITE directions!</text>')
+    lines.append('  <text x="28" y="498" class="note">v12.3.0 (310-Exp Milestone): 310 experiments, 89 figures, 465 primary tests (304/308 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8988,6 +9060,9 @@ def generate_figures() -> list[Path]:
     r305 = json.loads((RESULTS_DIR / "exp305_all_label_types_5slot_physical_taxonomy.json").read_text(encoding="utf-8"))
     r306 = json.loads((RESULTS_DIR / "exp306_physical_label_to_prose_and_recipe_tracking.json").read_text(encoding="utf-8"))
     r307 = json.loads((RESULTS_DIR / "exp307_historical_wilkins_and_pharmacopoeia_code_showdown.json").read_text(encoding="utf-8"))
+    r308 = json.loads((RESULTS_DIR / "exp308_pharma_jar_lc_compound_decomposition_test.json").read_text(encoding="utf-8"))
+    r309 = json.loads((RESULTS_DIR / "exp309_pharma_lf_shelf_row_position_and_jar_proximity.json").read_text(encoding="utf-8"))
+    r310 = json.loads((RESULTS_DIR / "exp310_celestial_stars_ls_vs_zodiac_lz_confound_controlled_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -9078,6 +9153,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig86_exp299_301_300exp_milestone_latin_control_oov_decoder_and_bit_budget.svg", build_fig86_exp299_301(r299, r300, r301)),
         (FIGURES_DIR / "fig87_exp302_304_balneo_visuals_pharma_jars_and_semitic_vs_wilkins.svg", build_fig87_exp302_304(r302, r303, r304)),
         (FIGURES_DIR / "fig88_exp305_307_physical_label_taxonomy_jar_vs_plant_flow_and_5d_showdown.svg", build_fig88_exp305_307(r305, r306, r307)),
+        (FIGURES_DIR / "fig89_exp308_310_jar_compounds_shelf_gradient_and_celestial_double_dissociation.svg", build_fig89_exp308_310(r308, r309, r310)),
     ]
     written = []
     for path, content in outputs:

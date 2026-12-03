@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 89: 310-Experiment Milestone — Pharma Jar Left-Headed Compounds (Exp308), Top-to-Bottom Shelf Gradient (Exp309) &amp; Hand-4 Celestial Double Dissociation (Exp310)">
+  <title>Figure 89: 310-Experiment Milestone — Pharma Jar Left-Headed Compounds (Exp308), Top-to-Bottom Shelf Gradient (Exp309) &amp; Hand-4 Celestial Double Dissociation (Exp310)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 89 — Jar Compounds (Exp308), Pharma Shelf Gradient (Exp309) &amp; Hand-4 Celestial Double Dissociation (Exp310)</text>
+  <text x="28" y="53" class="note">Lc Jars enrich [Lf_left+word] 4.09x (p=0.021); Lf top-to-bottom shelves shift Herbal/Recipe share &amp; length (3/18 FDR); Hand-4 Ls vs Lz doubly dissociate from rings!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Pharma Jar (@Lc) Compound Split vs. Length-Matched Prose (Exp308)</text>
+  <text x="174.0" y="120" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Generic u+v (f&gt;=5)</text>
+  <rect x="182.0" y="111" width="62.2" height="10" rx="2" fill="#64748b"/>
+  <text x="249.2" y="120" class="val" style="font-size:7.2px">Lc=22.2% vs Prose=35.1%</text>
+  <text x="174.0" y="148" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Generic u+v (f&gt;=2)</text>
+  <rect x="182.0" y="139" width="101.1" height="10" rx="2" fill="#64748b"/>
+  <text x="288.1" y="148" class="val" style="font-size:7.2px">Lc=36.1% vs Prose=44.7%</text>
+  <text x="174.0" y="176" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">[Lf_left] + word</text>
+  <rect x="182.0" y="167" width="31.1" height="10" rx="2" fill="#059669"/>
+  <text x="218.1" y="176" class="val" style="font-size:7.2px">Lc=11.1% vs Prose=2.7%</text>
+  <text x="174.0" y="204" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">word + [Lf_right]</text>
+  <rect x="182.0" y="195" width="4.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="191.0" y="204" class="val" style="font-size:7.2px">Lc=0.0% vs Prose=5.5%</text>
+  <text x="40" y="236" class="val" style="font-size:7.4px;fill:#059669">• Left-headed [Lf+ext] enriched 4.09x (z=+3.03, p=0.021; e.g. okor+aldy)</text>
+  <text x="40" y="254" class="axis" style="font-size:7.3px;fill:#475569">• Generic 2-word run-together FALSIFIED (0.63x); same-folio 3g null (p=0.52)</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Pharma @Lf Top-to-Bottom Shelf Gradient (n=202, Exp309)</text>
+  <text x="612.0" y="120" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">in_H_prose</text>
+  <rect x="620.0" y="111" width="99.4" height="10" rx="2" fill="#059669"/>
+  <text x="724.4" y="120" class="val" style="font-size:7.2px">r=-0.207 (p=0.0031, q=0.045)</text>
+  <text x="612.0" y="148" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">word_len</text>
+  <rect x="620.0" y="139" width="93.2" height="10" rx="2" fill="#059669"/>
+  <text x="718.2" y="148" class="val" style="font-size:7.2px">r=+0.194 (p=0.0056, q=0.045)</text>
+  <text x="612.0" y="176" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">in_S_recipes</text>
+  <rect x="620.0" y="167" width="90.0" height="10" rx="2" fill="#059669"/>
+  <text x="715.0" y="176" class="val" style="font-size:7.2px">r=-0.188 (p=0.0075, q=0.045)</text>
+  <text x="612.0" y="204" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">G:NONE</text>
+  <rect x="620.0" y="195" width="52.1" height="10" rx="2" fill="#94a3b8"/>
+  <text x="677.1" y="204" class="val" style="font-size:7.2px">r=-0.109 (p=0.1238, q=0.557)</text>
+  <text x="482" y="236" class="val" style="font-size:7.4px;fill:#059669">• 3/18 survive BH-FDR: Top shelves = shorter core Herbal/Recipe ingredients!</text>
+  <text x="482" y="254" class="axis" style="font-size:7.3px;fill:#475569">• Bottom shelves = longer rare items | Local jar-proximity null (p=0.91)</text>
+  <rect x="24" y="282" width="872" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Single-Scribe (100% Hand 4) Celestial Double Dissociation: Stars (Ls) &amp; Zodiac Nymphs (Lz) vs. Identical Ring Baselines (Exp310)</text>
+  <text x="204.0" y="334" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">V:NONE (Zero-Vowel)</text>
+  <rect x="212.0" y="321" width="46.7" height="8" rx="2" fill="#d97706"/>
+  <rect x="212.0" y="331" width="16.8" height="8" rx="2" fill="#7c3aed"/>
+  <text x="266.7" y="334" class="val" style="font-size:7.3px">Ls Stars=25.0% (A_Ring=13.8%)  vs  Lz Zodiac=9.0% (Z_Ring=13.4%)</text>
+  <text x="204.0" y="364" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">RF:h (Root-Final h)</text>
+  <rect x="212.0" y="351" width="35.6" height="8" rx="2" fill="#d97706"/>
+  <rect x="212.0" y="361" width="12.5" height="8" rx="2" fill="#7c3aed"/>
+  <text x="255.6" y="364" class="val" style="font-size:7.3px">Ls Stars=19.1% (A_Ring=10.0%)  vs  Lz Zodiac=6.7% (Z_Ring=10.8%)</text>
+  <text x="204.0" y="394" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">V:a (Core Vowel a)</text>
+  <rect x="212.0" y="381" width="11.1" height="8" rx="2" fill="#d97706"/>
+  <rect x="212.0" y="391" width="44.0" height="8" rx="2" fill="#7c3aed"/>
+  <text x="264.0" y="394" class="val" style="font-size:7.3px">Ls Stars=5.9% (A_Ring=17.2%)  vs  Lz Zodiac=23.5% (Z_Ring=20.4%)</text>
+  <text x="204.0" y="424" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">P:o (Label Prefix o)</text>
+  <rect x="212.0" y="411" width="106.7" height="8" rx="2" fill="#d97706"/>
+  <rect x="212.0" y="421" width="124.8" height="8" rx="2" fill="#7c3aed"/>
+  <text x="344.8" y="424" class="val" style="font-size:7.3px">Ls Stars=57.1% (A_Ring=29.5%)  vs  Lz Zodiac=66.9% (Z_Ring=39.2%)</text>
+  <text x="40" y="458" class="val" style="font-size:7.5px;fill:#059669">• Level-1 Prefix P:o marks Labels vs Rings (Within-Astro LOFO=0.716, Within-Zodiac=0.738); Level-2 V:NONE/RF:h vs V:a splits Stars vs Nymphs in OPPOSITE directions!</text>
+  <text x="28" y="498" class="note">v12.3.0 (310-Exp Milestone): 310 experiments, 89 figures, 465 primary tests (304/308 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>
+</svg>

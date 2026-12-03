@@ -1,0 +1,361 @@
+{
+  "experiment": "Exp308_Pharma_Jar_Lc_Compound_Decomposition_Test",
+  "n_lc_tokens": 36,
+  "n_lf_tokens": 205,
+  "lc_vs_lf_unmatched_biword_split_f5_min3": {
+    "lc_hits": 8,
+    "lc_rate": 0.2222,
+    "lf_hits": 32,
+    "lf_rate": 0.1561,
+    "odds_ratio": 1.54,
+    "fisher_p": 0.3344962529043216
+  },
+  "length_matched_prose_controls": {
+    "biword_f5_min3": {
+      "obs_rate": 0.2222,
+      "len_matched_prose_mean": 0.3515,
+      "fold": 0.63,
+      "z": -1.75,
+      "p_greater": 0.9790209790209791,
+      "p_two_sided": 0.1038961038961039
+    },
+    "biword_f2_min3": {
+      "obs_rate": 0.3611,
+      "len_matched_prose_mean": 0.4472,
+      "fold": 0.81,
+      "z": -1.22,
+      "p_greater": 0.9240759240759241,
+      "p_two_sided": 0.3116883116883117
+    },
+    "biword_f5_min2": {
+      "obs_rate": 0.4444,
+      "len_matched_prose_mean": 0.6152,
+      "fold": 0.72,
+      "z": -2.08,
+      "p_greater": 0.9920079920079921,
+      "p_two_sided": 0.053946053946053944
+    },
+    "lf_plus_f5_min3": {
+      "obs_rate": 0.1111,
+      "len_matched_prose_mean": 0.0272,
+      "fold": 4.09,
+      "z": 3.03,
+      "p_greater": 0.02097902097902098,
+      "p_two_sided": 0.04195804195804196
+    },
+    "f5_plus_lf_min3": {
+      "obs_rate": 0.0,
+      "len_matched_prose_mean": 0.0554,
+      "fold": 0.0,
+      "z": -1.43,
+      "p_greater": 1.0,
+      "p_two_sided": 0.24375624375624375
+    }
+  },
+  "same_folio_jar_to_plant_ngram_overlap": {
+    "char_3gram_jaccard": {
+      "n_folios": 12,
+      "obs_jaccard": 0.0614,
+      "null_mean": 0.0626,
+      "z": -0.11,
+      "perm_p": 0.5210957808438312
+    },
+    "char_4gram_jaccard": {
+      "n_folios": 12,
+      "obs_jaccard": 0.0229,
+      "null_mean": 0.0188,
+      "z": 0.66,
+      "perm_p": 0.24495100979804038
+    }
+  },
+  "all_36_lc_jar_decompositions": [
+    {
+      "folio": "f88r",
+      "word": "otorchety",
+      "len": 9,
+      "corpus_freq": 1,
+      "has_f5_min3_split": true,
+      "best_split": "otor+chety"
+    },
+    {
+      "folio": "f88r",
+      "word": "otaldy",
+      "len": 6,
+      "corpus_freq": 8,
+      "has_f5_min3_split": false,
+      "best_split": "ota+ldy"
+    },
+    {
+      "folio": "f88r",
+      "word": "ofyskydal",
+      "len": 9,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f88v",
+      "word": "okalyd",
+      "len": 6,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f88v",
+      "word": "otoram",
+      "len": 6,
+      "corpus_freq": 1,
+      "has_f5_min3_split": true,
+      "best_split": "oto+ram"
+    },
+    {
+      "folio": "f88v",
+      "word": "daramdal",
+      "len": 8,
+      "corpus_freq": 1,
+      "has_f5_min3_split": true,
+      "best_split": "daram+dal"
+    },
+    {
+      "folio": "f89r1",
+      "word": "okchshy",
+      "len": 7,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f89r1",
+      "word": "ykyd",
+      "len": 4,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f89r1",
+      "word": "ykocfhy",
+      "len": 7,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": "yko+cfhy"
+    },
+    {
+      "folio": "f89r2",
+      "word": "odory",
+      "len": 5,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f89r2",
+      "word": "otold",
+      "len": 5,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f89r2",
+      "word": "korainy",
+      "len": 7,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f89r2",
+      "word": "okain",
+      "len": 5,
+      "corpus_freq": 140,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f89r2",
+      "word": "yorain",
+      "len": 6,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": "yor+ain"
+    },
+    {
+      "folio": "f89v2",
+      "word": "choeesy",
+      "len": 7,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f89v2",
+      "word": "otory",
+      "len": 5,
+      "corpus_freq": 3,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f89v2",
+      "word": "opaloiiry",
+      "len": 9,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f89v1",
+      "word": "okoraldy",
+      "len": 8,
+      "corpus_freq": 1,
+      "has_f5_min3_split": true,
+      "best_split": "okor+aldy"
+    },
+    {
+      "folio": "f89v1",
+      "word": "koeeorain",
+      "len": 9,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f99r",
+      "word": "okaradag",
+      "len": 8,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f99r",
+      "word": "oparal",
+      "len": 6,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f99r",
+      "word": "tsholdy",
+      "len": 7,
+      "corpus_freq": 1,
+      "has_f5_min3_split": true,
+      "best_split": "tsho+ldy"
+    },
+    {
+      "folio": "f99r",
+      "word": "yteoldy",
+      "len": 7,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f99v",
+      "word": "okaramy",
+      "len": 7,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f99v",
+      "word": "okoldody",
+      "len": 8,
+      "corpus_freq": 1,
+      "has_f5_min3_split": true,
+      "best_split": "okol+dody"
+    },
+    {
+      "folio": "f99v",
+      "word": "darolaly",
+      "len": 8,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": "dar+olaly"
+    },
+    {
+      "folio": "f99v",
+      "word": "oralas",
+      "len": 6,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f102r1",
+      "word": "daarod",
+      "len": 6,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f102r1",
+      "word": "okolaly",
+      "len": 7,
+      "corpus_freq": 1,
+      "has_f5_min3_split": true,
+      "best_split": "okol+aly"
+    },
+    {
+      "folio": "f102r1",
+      "word": "ddardsh",
+      "len": 7,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f102r2",
+      "word": "kodaiig",
+      "len": 7,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f102r2",
+      "word": "loeekadag",
+      "len": 9,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f102v2",
+      "word": "porshols",
+      "len": 8,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f102v2",
+      "word": "soaimy",
+      "len": 6,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": null
+    },
+    {
+      "folio": "f102v2",
+      "word": "okolky",
+      "len": 6,
+      "corpus_freq": 1,
+      "has_f5_min3_split": false,
+      "best_split": "oko+lky"
+    },
+    {
+      "folio": "f102v1",
+      "word": "keoraiiin",
+      "len": 9,
+      "corpus_freq": 1,
+      "has_f5_min3_split": true,
+      "best_split": "keor+aiiin"
+    }
+  ]
+}

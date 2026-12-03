@@ -1,0 +1,58 @@
+{
+  "experiment": "Exp309_Pharma_Lf_Shelf_Position_And_Jar_Proximity",
+  "n_lf_tokens_tested": 202,
+  "n_pharma_folios": 13,
+  "vertical_shelf_gradient": {
+    "n_tests": 18,
+    "n_surviving_bh_fdr_005": 3,
+    "min_bh_fdr_q": 0.0451,
+    "top_5_features": [
+      {
+        "feature": "in_H_prose",
+        "spearman_r_top_to_bottom": -0.207,
+        "p": 0.003117496478889785,
+        "q_bh": 0.045145880677888606
+      },
+      {
+        "feature": "word_len",
+        "spearman_r_top_to_bottom": 0.1941,
+        "p": 0.005632791291299149,
+        "q_bh": 0.045145880677888606
+      },
+      {
+        "feature": "in_S_recipes",
+        "spearman_r_top_to_bottom": -0.1875,
+        "p": 0.007524313446314768,
+        "q_bh": 0.045145880677888606
+      },
+      {
+        "feature": "G:NONE",
+        "spearman_r_top_to_bottom": -0.1086,
+        "p": 0.12376925953224473,
+        "q_bh": 0.5569616678951013
+      },
+      {
+        "feature": "P:NONE",
+        "spearman_r_top_to_bottom": -0.0781,
+        "p": 0.2695147075458042,
+        "q_bh": 0.7753112432230073
+      }
+    ]
+  },
+  "same_folio_jar_proximity": {
+    "slot_5d_jaccard": {
+      "n_jars": 31,
+      "near_mean": 0.1458,
+      "far_mean": 0.1713,
+      "diff_near_minus_far": -0.0255,
+      "perm_p": 0.9094181163767247
+    },
+    "char_3gram_jaccard": {
+      "n_jars": 31,
+      "near_mean": 0.0258,
+      "far_mean": 0.0157,
+      "diff_near_minus_far": 0.0101,
+      "perm_p": 0.22595480903819237
+    }
+  }
+}
