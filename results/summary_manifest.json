@@ -1,5 +1,5 @@
 {
-  "version": "13.1.0",
+  "version": "13.2.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -425,6 +425,11 @@
     "exp344_atlas21_odd_even_r": 0.9203,
     "exp345_fixed_day_p": 0.8551,
     "exp346_herbal330_min_q": 0.0827,
-    "exp347_balneo_pc1_r": 0.5579
+    "exp347_balneo_pc1_r": 0.5579,
+    "exp348_balneo_conjoint_bifolium_cos": 0.3319,
+    "exp348_balneo_pc1_blue_pigment_r": -0.6456,
+    "exp349_va_ve_line_final_or": 3.556,
+    "exp350_q20_3zone_odd_even_r": 0.6543,
+    "exp350_q20_ingredient_echo_p": 0.4704
   }
 }

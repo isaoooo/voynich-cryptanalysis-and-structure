@@ -308,6 +308,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r345 = load("exp345_zodiac_140_peeled_roots_recurrent_calendar_rules.json")
     r346 = load("exp346_herbalA_remaining_slots_vs_16d_visual_anatomy_ctrl.json")
     r347 = load("exp347_balneo_20folios_hidden_subclusters_and_sequential_structure.json")
+    r348 = load("exp348_balneo_6locked_slots_vs_16d_visual_and_bifolium_structure.json")
+    r349 = load("exp349_zodiac_va_ve_minimal_pairs_positional_and_cross_section_semantics.json")
+    r350 = load("exp350_q20_star_paragraphs_autonomous_recipe_templates_and_zone_grammar.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -851,6 +854,17 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp347_balneo_5slot_pc1_split_half_spearman", "positive_claim", float(r347["partB_blind_top_to_bottom_pc1_reliability"]["5slot_pc1_top_vs_bot_p"])),
         ("exp347_balneo_pch_split_half_spearman", "positive_claim", float(r347["partC_top_8_folio_reliable_5slot_features"][0]["split_half_p"])),
         ("exp347_balneo_ve_split_half_spearman", "positive_claim", float(r347["partC_top_8_folio_reliable_5slot_features"][1]["split_half_p"])),
+        ("exp348_balneo_conjoint_bifolium_cos_mw", "positive_claim", float(r348["partB_physical_codex_structure"]["conjoint_mw_p_greater"])),
+        ("exp348_balneo_pc1_blue_pigment_spearman", "positive_claim", float(r348["partA_visual_16d_vs_7targets"]["water_focused_pc1_5"][0]["p_value"])),
+        ("exp348_balneo_recto_vs_verso_pc1_null_check", "null_result", float(r348["partB_physical_codex_structure"]["recto_vs_verso"]["Balneo_PC1"]["p_value"])),
+        ("exp349_va_ve_line_final_18of18_wilcoxon", "positive_claim", float(r349["partB_positional_bias_identical_frames"]["Line-Final_vs_Line-Medial"]["wilcoxon_p"])),
+        ("exp349_va_ve_left_neighbor_jsd_wilcoxon", "positive_claim", float(r349["partC_syntactic_neighbor_divergence_top_frames"]["left_wilcoxon_p_greater"])),
+        ("exp349_va_ve_right_neighbor_jsd_wilcoxon", "positive_claim", float(r349["partC_syntactic_neighbor_divergence_top_frames"]["right_wilcoxon_p_greater"])),
+        ("exp349_va_ve_herbalA_vs_balneo_identical_pg_null_check", "null_result", float(r349["partA_cross_section_polarity_identical_frames"]["Herbal-A_vs_Balneo"]["wilcoxon_p"])),
+        ("exp350_q20_adj_vs_nonadj_5slot_mw", "positive_claim", float(r350["partA_paragraph_autonomy_vs_continuity"]["adj_vs_nonadj_5slot_p"])),
+        ("exp350_q20_3zone_odd_vs_even_44d_spearman", "positive_claim", float(r350["partB_3zone_recipe_template_grammar"]["odd_vs_even_folio_44dim_p"])),
+        ("exp350_q20_gp_start_vs_mid_end_friedman", "positive_claim", float(r350["partB_3zone_recipe_template_grammar"]["top_12_zone_features"][0]["friedman_p"])),
+        ("exp350_q20_within_recipe_ingredient_echo_null_check", "null_result", float(r350["partC_within_recipe_ingredient_echo"]["content_echo_wilcoxon_p_greater"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

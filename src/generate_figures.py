@@ -9799,6 +9799,102 @@ def build_fig101_exp345_347(r345: dict, r346: dict, r347: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig102_exp348_350(r348: dict, r349: dict, r350: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 102 (350-Exp Milestone): Balneo Bifolium-Sheet Locking & Blue-Water Axis (Exp348), 18/18 Unanimous Line-Final V:a Switch (Exp349) & Q20 280-Recipe 3-Zone Grammar (Exp350)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 102 (350-Exp Milestone) — Balneo Bifolia (Exp348), 18/18 Line-Final V:a Switch (Exp349) &amp; Q20 3-Zone Grammar (Exp350)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp348: Balneo Quire 13 locks by conjoint bifolium sheet (cos +0.332 vs -0.113, p=0.00017) &amp; blue pigment (r=-0.646, q=0.014); Exp349: V:a surges at Line-Final in 18/18 identical (P,G) frames (OR=3.56, p=7.6e-6); Exp350: Q20 280 recipes follow 17/22 3-zone grammar (Odd/Even r=+0.654) with 0 ingredient echo (p=0.470).</text>')
+
+    # Panel A (Top-Left): Exp348 Balneo Conjoint Bifolium & Blue Pigment
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Balneo Quire 13: Bifolium Locking &amp; Blue-Water Axis (Exp348)</text>')
+    pb8 = r348["partB_physical_codex_structure"]
+    w5 = r348["partA_visual_16d_vs_7targets"]["water_focused_pc1_5"][0]
+    bars_a = [
+        ("Conjoint Bifolium Sheet", pb8["conjoint_bifolium_cos_mean"], "#0284c7", f'cos={pb8["conjoint_bifolium_cos_mean"]:+.3f} (p={pb8["conjoint_mw_p_greater"]:.5f} ***)'),
+        ("Same Leaf (r vs v)", pb8["same_leaf_r_vs_v_cos_mean"], "#0d9488", f'cos={pb8["same_leaf_r_vs_v_cos_mean"]:+.3f} (p={pb8["same_leaf_mw_p_greater"]:.4f} *)'),
+        ("Non-Conjoint Pages", pb8["non_conjoint_cos_mean"], "#94a3b8", f'cos={pb8["non_conjoint_cos_mean"]:+.3f} (baseline)'),
+        ("PC1 x Blue Pigment", abs(w5["spearman_r"]), "#2563eb", f'r={w5["spearman_r"]:+.3f} (p={w5["p_value"]:.4f}, q5={w5["q_water_5"]:.3f})'),
+    ]
+    ax0 = 175.0
+    for idx, (lbl, val, col, txt) in enumerate(bars_a):
+        yc = 118 + idx * 28
+        bw = min(max(abs(val) * 180.0, 6.0), 125.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="242" class="val" style="font-size:7.0px;fill:#0369a1">• Scribe 2 composed Quire 13 bifolium-by-bifolium, NOT in page order!</text>')
+    lines.append('  <text x="40" y="258" class="axis" style="font-size:6.9px;fill:#475569">• Global 112 visual pairs: 0/112 FDR (min q=0.182); Recto vs Verso PC1 p=0.438.</text>')
+
+    # Panel B (Top-Right): Exp349 V:a vs V:e Inside 22 Identical (P,G) Frames (12,265 tokens)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Identical (P,G) Frames: 18/18 Line-Final V:a Law (Exp349)</text>')
+    pb9 = r349["partB_positional_bias_identical_frames"]
+    pc9 = r349["partC_syntactic_neighbor_divergence_top_frames"]
+    pa9 = r349["partA_cross_section_polarity_identical_frames"]
+    bars_b = [
+        ("Line-Final vs Medial", pb9["Line-Final_vs_Line-Medial"]["mean_diff_pp"], "#dc2626", f'+{pb9["Line-Final_vs_Line-Medial"]["mean_diff_pp"]:.1f} pp (18/18, OR=3.56, p=7.6e-6)'),
+        ("Line-Initial vs Medial", pb9["Line-Initial_vs_Line-Medial"]["mean_diff_pp"], "#94a3b8", f'{pb9["Line-Initial_vs_Line-Medial"]["mean_diff_pp"]:+.1f} pp (7/21, p=0.338 NS)'),
+        ("Para-First vs Body", pb9["Para-First-Line_vs_Para-Body-Line"]["mean_diff_pp"], "#94a3b8", f'{pb9["Para-First-Line_vs_Para-Body-Line"]["mean_diff_pp"]:+.1f} pp (13/21, p=1.000 NS)'),
+        ("Herbal-A vs Balneo", pa9["Herbal-A_vs_Balneo"]["mean_diff_pp"], "#64748b", f'{pa9["Herbal-A_vs_Balneo"]["mean_diff_pp"]:+.1f} pp (10/20, p=0.852 NS)'),
+        ("Pharma vs Balneo", pa9["Pharma_vs_Balneo"]["mean_diff_pp"], "#d97706", f'{pa9["Pharma_vs_Balneo"]["mean_diff_pp"]:+.1f} pp (1/19, p=0.0012 **)'),
+    ]
+    bx0 = 602.0
+    for idx, (lbl, val, col, txt) in enumerate(bars_b):
+        yc = 114 + idx * 24
+        bw = min(max(abs(val) * 4.5, 5.0), 100.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="244" class="val" style="font-size:7.0px;fill:#b91c1c">• Distinct Bigram Neighbors: Left JSD={pc9["left_jsd_obs_mean"]:.3f} vs {pc9["left_jsd_null_mean"]:.3f} (p=1.2e-4), Right p=4.3e-4.</text>')
+    lines.append('  <text x="482" y="260" class="axis" style="font-size:6.9px;fill:#475569">Prose V:a&lt;-&gt;V:e inside identical (P,G) is a unanimous clause-final syntactic switch!</text>')
+
+    # Panel C (Bottom-Left): Exp350B Q20 280 Star-Paragraphs 3-Zone Grammar
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Q20 280 Star-Paragraphs: 3-Zone Grammar (Exp350B, 17/22 FDR)</text>')
+    top6 = r350["partB_3zone_recipe_template_grammar"]["top_12_zone_features"][:6]
+    cx0 = 104.0
+    for idx, row in enumerate(top6):
+        yc = 326 + idx * 20
+        s_w = min(row["start_pct"] * 3.0, 95.0)
+        m_w = min(row["middle_pct"] * 3.0, 95.0)
+        e_w = min(row["end_pct"] * 3.0, 95.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(row["feature"])}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{s_w:.1f}" height="4" fill="#d97706"/>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 1}" width="{m_w:.1f}" height="4" fill="#64748b"/>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc + 4}" width="{e_w:.1f}" height="4" fill="#2563eb"/>')
+        lines.append(f'  <text x="{cx0 + max(s_w, m_w, e_w) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">S:{row["start_pct"]:.1f}% M:{row["middle_pct"]:.1f}% E:{row["end_pct"]:.1f}% ({row["peak_zone"]}, p={row["friedman_p"]:.1e})</text>')
+    lines.append(f'  <text x="40" y="460" class="val" style="font-size:6.9px;fill:#0369a1">• Legend: Orange=Start 20% | Gray=Mid 60% | Blue=End 20% | Odd/Even 44D r={r350["partB_3zone_recipe_template_grammar"]["odd_vs_even_folio_44dim_spearman_r"]:+.3f} (p=1.5e-6)</text>')
+
+    # Panel D (Bottom-Right): Exp350A/C Q20 Continuity vs. Ingredient Echo Null
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Q20 Recipe Continuity vs. Ingredient-Echo Null (Exp350A/C)</text>')
+    pa0 = r350["partA_paragraph_autonomy_vs_continuity"]
+    pc0 = r350["partC_within_recipe_ingredient_echo"]
+    bars_d = [
+        ("Adjacent Paras (5-slot)", pa0["adj_5slot_cos_mean"], "#0d9488", f'cos={pa0["adj_5slot_cos_mean"]:.4f} vs {pa0["nonadj_5slot_cos_mean"]:.4f} (p={pa0["adj_vs_nonadj_5slot_p"]:.1e})'),
+        ("Same vs Diff Folio", pa0["same_folio_5slot_cos_mean"], "#0284c7", f'cos={pa0["same_folio_5slot_cos_mean"]:.4f} vs {pa0["diff_folio_5slot_cos_mean"]:.4f} (p=2.3e-11)'),
+        ("Same-Recipe Root Echo", pc0["content_same_recipe_echo_pct"] / 100.0, "#64748b", f'{pc0["content_same_recipe_echo_pct"]:.2f}% vs {pc0["content_other_same_folio_echo_pct"]:.2f}% (1.05x, p=0.470 NULL)'),
+    ]
+    dx0 = 602.0
+    for idx, (lbl, val, col, txt) in enumerate(bars_d):
+        yc = 336 + idx * 34
+        bw = min(max(val * 115.0, 8.0), 115.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="440" class="val" style="font-size:7.0px;fill:#b91c1c">• Crucial Negative Constraint: NO within-recipe Start-&gt;Body ingredient echo (p=0.470)!</text>')
+    lines.append('  <text x="482" y="456" class="axis" style="font-size:6.9px;fill:#475569">Q20 paragraphs share folio-level vocabulary &amp; strict 3-zone grammar, not narrative back-reference.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v13.2.0 (350-Exp Milestone): 350 experiments, 102 figures, 19 CSVs, 552 primary tests (361/366 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -10135,6 +10231,9 @@ def generate_figures() -> list[Path]:
     r345 = json.loads((RESULTS_DIR / "exp345_zodiac_140_peeled_roots_recurrent_calendar_rules.json").read_text(encoding="utf-8"))
     r346 = json.loads((RESULTS_DIR / "exp346_herbalA_remaining_slots_vs_16d_visual_anatomy_ctrl.json").read_text(encoding="utf-8"))
     r347 = json.loads((RESULTS_DIR / "exp347_balneo_20folios_hidden_subclusters_and_sequential_structure.json").read_text(encoding="utf-8"))
+    r348 = json.loads((RESULTS_DIR / "exp348_balneo_6locked_slots_vs_16d_visual_and_bifolium_structure.json").read_text(encoding="utf-8"))
+    r349 = json.loads((RESULTS_DIR / "exp349_zodiac_va_ve_minimal_pairs_positional_and_cross_section_semantics.json").read_text(encoding="utf-8"))
+    r350 = json.loads((RESULTS_DIR / "exp350_q20_star_paragraphs_autonomous_recipe_templates_and_zone_grammar.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -10238,6 +10337,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig99_exp339_341_340exp_milestone_zodiac_frames_herbal_bridge_and_5slot_atlas.svg", build_fig99_exp339_341(r339, r340, r341)),
         (FIGURES_DIR / "fig100_exp342_344_100fig_milestone_zodiac_network_medieval_showdown_and_5slot_audit.svg", build_fig100_exp342_344(r342, r343, r344)),
         (FIGURES_DIR / "fig101_exp345_347_zodiac_140roots_herbal330_and_balneo_autonomous.svg", build_fig101_exp345_347(r345, r346, r347)),
+        (FIGURES_DIR / "fig102_exp348_350_balneo_bifolium_va_linefinal_and_q20_3zone.svg", build_fig102_exp348_350(r348, r349, r350)),
     ]
     written = []
     for path, content in outputs:

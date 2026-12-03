@@ -1,0 +1,547 @@
+{
+  "experiment": "Exp348",
+  "n_balneo_folios": 19,
+  "folios": [
+    "f75r",
+    "f75v",
+    "f76v",
+    "f77r",
+    "f77v",
+    "f78r",
+    "f78v",
+    "f79r",
+    "f79v",
+    "f80r",
+    "f80v",
+    "f81r",
+    "f81v",
+    "f82r",
+    "f82v",
+    "f83r",
+    "f83v",
+    "f84r",
+    "f84v"
+  ],
+  "partA_visual_16d_vs_7targets": {
+    "n_pairs": 112,
+    "n_global_fdr_lt_005": 0,
+    "min_q_global": 0.18215,
+    "top_8_pairs": [
+      {
+        "target": "Balneo_PC1",
+        "visual_feature": "blue_pigment_pct",
+        "spearman_r": -0.6456,
+        "p_value": 0.002830188983053137,
+        "q_global_112": 0.18215,
+        "q_water_5": 0.01415
+      },
+      {
+        "target": "P:ch",
+        "visual_feature": "leaf_edge_serration_ratio",
+        "spearman_r": -0.6386,
+        "p_value": 0.003252685934175873,
+        "q_global_112": 0.18215
+      },
+      {
+        "target": "V:o",
+        "visual_feature": "blue_pigment_pct",
+        "spearman_r": 0.5825,
+        "p_value": 0.00887579398882706,
+        "q_global_112": 0.33136
+      },
+      {
+        "target": "P:qo",
+        "visual_feature": "leaf_edge_serration_ratio",
+        "spearman_r": -0.5,
+        "p_value": 0.02925803623664952,
+        "q_global_112": 0.57019
+      },
+      {
+        "target": "P:ch",
+        "visual_feature": "mid_foliage_paint_pct",
+        "spearman_r": -0.4947,
+        "p_value": 0.031282914434165206,
+        "q_global_112": 0.57019
+      },
+      {
+        "target": "V:e",
+        "visual_feature": "leaf_edge_serration_ratio",
+        "spearman_r": -0.4877,
+        "p_value": 0.03415056320296079,
+        "q_global_112": 0.57019
+      },
+      {
+        "target": "V:e",
+        "visual_feature": "blue_pigment_pct",
+        "spearman_r": -0.4719,
+        "p_value": 0.04134676778606467,
+        "q_global_112": 0.57019
+      },
+      {
+        "target": "P:ch",
+        "visual_feature": "blue_pigment_pct",
+        "spearman_r": -0.4632,
+        "p_value": 0.04581884294386521,
+        "q_global_112": 0.57019
+      }
+    ],
+    "water_focused_pc1_5": [
+      {
+        "target": "Balneo_PC1",
+        "visual_feature": "blue_pigment_pct",
+        "spearman_r": -0.6456,
+        "p_value": 0.002830188983053137,
+        "q_global_112": 0.18215,
+        "q_water_5": 0.01415
+      },
+      {
+        "target": "Balneo_PC1",
+        "visual_feature": "total_illustration_pct",
+        "spearman_r": -0.2737,
+        "p_value": 0.25688319604500615,
+        "q_global_112": 0.8462,
+        "q_water_5": 0.49129
+      },
+      {
+        "target": "Balneo_PC1",
+        "visual_feature": "green_foliage_pct",
+        "spearman_r": -0.2536,
+        "p_value": 0.2947735574020891,
+        "q_global_112": 0.86881,
+        "q_water_5": 0.49129
+      },
+      {
+        "target": "Balneo_PC1",
+        "visual_feature": "vertical_paint_centroid",
+        "spearman_r": -0.086,
+        "p_value": 0.7263970439793996,
+        "q_global_112": 0.90785,
+        "q_water_5": 0.78626
+      },
+      {
+        "target": "Balneo_PC1",
+        "visual_feature": "horiz_paint_right_minus_left_pct",
+        "spearman_r": -0.0667,
+        "p_value": 0.7862629610688756,
+        "q_global_112": 0.90785,
+        "q_water_5": 0.78626
+      }
+    ]
+  },
+  "partB_physical_codex_structure": {
+    "conjoint_bifolium_cos_mean": 0.3319,
+    "non_conjoint_cos_mean": -0.1128,
+    "conjoint_mw_p_greater": 0.00017,
+    "same_leaf_r_vs_v_cos_mean": 0.2616,
+    "diff_leaf_cos_mean": -0.0634,
+    "same_leaf_mw_p_greater": 0.02298,
+    "recto_vs_verso": {
+      "Balneo_PC1": {
+        "recto_mean": 0.0262,
+        "verso_mean": -0.0236,
+        "diff_r_minus_v": 0.0498,
+        "p_value": 0.43794
+      },
+      "P:ch": {
+        "recto_mean": 0.1217,
+        "verso_mean": 0.1088,
+        "diff_r_minus_v": 0.0128,
+        "p_value": 0.30743
+      },
+      "V:e": {
+        "recto_mean": 0.1751,
+        "verso_mean": 0.1624,
+        "diff_r_minus_v": 0.0127,
+        "p_value": 0.7133
+      },
+      "V:o": {
+        "recto_mean": 0.4142,
+        "verso_mean": 0.4438,
+        "diff_r_minus_v": -0.0296,
+        "p_value": 0.23644
+      },
+      "G:k": {
+        "recto_mean": 0.3124,
+        "verso_mean": 0.3364,
+        "diff_r_minus_v": -0.024,
+        "p_value": 0.48767
+      },
+      "P:o": {
+        "recto_mean": 0.1486,
+        "verso_mean": 0.1759,
+        "diff_r_minus_v": -0.0272,
+        "p_value": 0.48767
+      },
+      "P:qo": {
+        "recto_mean": 0.2277,
+        "verso_mean": 0.218,
+        "diff_r_minus_v": 0.0097,
+        "p_value": 0.65338
+      }
+    }
+  },
+  "partC_structural_and_nymph_label_correlates": {
+    "n_pairs": 49,
+    "n_fdr_lt_005": 0,
+    "min_q_struct": 0.22572,
+    "top_10_pairs": [
+      {
+        "target": "P:qo",
+        "structural_feature": "nymph_label_density_Lb_per_100tok",
+        "spearman_r": 0.5979,
+        "p_value": 0.006856876573024413,
+        "q_struct_49": 0.22572
+      },
+      {
+        "target": "P:qo",
+        "structural_feature": "n_nymph_labels_Lb",
+        "spearman_r": 0.5768,
+        "p_value": 0.00972129388339708,
+        "q_struct_49": 0.22572
+      },
+      {
+        "target": "P:o",
+        "structural_feature": "nymph_label_density_Lb_per_100tok",
+        "spearman_r": -0.5541,
+        "p_value": 0.013819874700184444,
+        "q_struct_49": 0.22572
+      },
+      {
+        "target": "P:o",
+        "structural_feature": "n_nymph_labels_Lb",
+        "spearman_r": -0.5066,
+        "p_value": 0.026880991553470943,
+        "q_struct_49": 0.32929
+      },
+      {
+        "target": "Balneo_PC1",
+        "structural_feature": "n_prose_tokens",
+        "spearman_r": -0.3642,
+        "p_value": 0.12529532455785483,
+        "q_struct_49": 0.88554
+      },
+      {
+        "target": "Balneo_PC1",
+        "structural_feature": "n_paragraphs",
+        "spearman_r": -0.3501,
+        "p_value": 0.1417229367765208,
+        "q_struct_49": 0.88554
+      },
+      {
+        "target": "Balneo_PC1",
+        "structural_feature": "n_prose_lines",
+        "spearman_r": -0.3414,
+        "p_value": 0.152571857663882,
+        "q_struct_49": 0.88554
+      },
+      {
+        "target": "G:k",
+        "structural_feature": "p0_gallows_rate",
+        "spearman_r": -0.3377,
+        "p_value": 0.15737274246136143,
+        "q_struct_49": 0.88554
+      },
+      {
+        "target": "Balneo_PC1",
+        "structural_feature": "tokens_per_para",
+        "spearman_r": 0.3028,
+        "p_value": 0.20768683532439375,
+        "q_struct_49": 0.88554
+      },
+      {
+        "target": "P:o",
+        "structural_feature": "p0_gallows_rate",
+        "spearman_r": 0.289,
+        "p_value": 0.23011006674767007,
+        "q_struct_49": 0.88554
+      }
+    ]
+  },
+  "folio_summary_sorted_by_pc1": [
+    {
+      "folio": "f83r",
+      "bifolium_sheet": 2,
+      "side": "r",
+      "pc1": 0.2129,
+      "n_prose_tokens": 339,
+      "n_paragraphs": 7,
+      "n_nymph_labels_Lb": 4,
+      "P_ch": 0.1504,
+      "V_e": 0.1858,
+      "V_o": 0.3097,
+      "G_k": 0.295,
+      "P_o": 0.0885,
+      "P_qo": 0.2301
+    },
+    {
+      "folio": "f76v",
+      "bifolium_sheet": 2,
+      "side": "v",
+      "pc1": 0.1558,
+      "n_prose_tokens": 398,
+      "n_paragraphs": 6,
+      "n_nymph_labels_Lb": 0,
+      "P_ch": 0.1583,
+      "V_e": 0.2337,
+      "V_o": 0.3241,
+      "G_k": 0.2638,
+      "P_o": 0.1709,
+      "P_qo": 0.1658
+    },
+    {
+      "folio": "f82r",
+      "bifolium_sheet": 3,
+      "side": "r",
+      "pc1": 0.1474,
+      "n_prose_tokens": 278,
+      "n_paragraphs": 3,
+      "n_nymph_labels_Lb": 13,
+      "P_ch": 0.1439,
+      "V_e": 0.2734,
+      "V_o": 0.3201,
+      "G_k": 0.3417,
+      "P_o": 0.0683,
+      "P_qo": 0.295
+    },
+    {
+      "folio": "f77r",
+      "bifolium_sheet": 3,
+      "side": "r",
+      "pc1": 0.128,
+      "n_prose_tokens": 321,
+      "n_paragraphs": 3,
+      "n_nymph_labels_Lb": 11,
+      "P_ch": 0.1558,
+      "V_e": 0.1931,
+      "V_o": 0.4206,
+      "G_k": 0.2368,
+      "P_o": 0.053,
+      "P_qo": 0.3146
+    },
+    {
+      "folio": "f77v",
+      "bifolium_sheet": 3,
+      "side": "v",
+      "pc1": 0.1165,
+      "n_prose_tokens": 321,
+      "n_paragraphs": 3,
+      "n_nymph_labels_Lb": 10,
+      "P_ch": 0.1153,
+      "V_e": 0.1402,
+      "V_o": 0.3894,
+      "G_k": 0.2991,
+      "P_o": 0.0592,
+      "P_qo": 0.2741
+    },
+    {
+      "folio": "f81v",
+      "bifolium_sheet": 4,
+      "side": "v",
+      "pc1": 0.0244,
+      "n_prose_tokens": 252,
+      "n_paragraphs": 2,
+      "n_nymph_labels_Lb": 2,
+      "P_ch": 0.119,
+      "V_e": 0.1548,
+      "V_o": 0.3611,
+      "G_k": 0.3651,
+      "P_o": 0.1706,
+      "P_qo": 0.1389
+    },
+    {
+      "folio": "f83v",
+      "bifolium_sheet": 2,
+      "side": "v",
+      "pc1": 0.0183,
+      "n_prose_tokens": 255,
+      "n_paragraphs": 3,
+      "n_nymph_labels_Lb": 4,
+      "P_ch": 0.1843,
+      "V_e": 0.2314,
+      "V_o": 0.4118,
+      "G_k": 0.3373,
+      "P_o": 0.1451,
+      "P_qo": 0.2824
+    },
+    {
+      "folio": "f81r",
+      "bifolium_sheet": 4,
+      "side": "r",
+      "pc1": 0.0049,
+      "n_prose_tokens": 210,
+      "n_paragraphs": 2,
+      "n_nymph_labels_Lb": 0,
+      "P_ch": 0.1333,
+      "V_e": 0.1524,
+      "V_o": 0.4714,
+      "G_k": 0.2,
+      "P_o": 0.2524,
+      "P_qo": 0.1524
+    },
+    {
+      "folio": "f84r",
+      "bifolium_sheet": 1,
+      "side": "r",
+      "pc1": -0.017,
+      "n_prose_tokens": 353,
+      "n_paragraphs": 7,
+      "n_nymph_labels_Lb": 14,
+      "P_ch": 0.0963,
+      "V_e": 0.1246,
+      "V_o": 0.4363,
+      "G_k": 0.3173,
+      "P_o": 0.1898,
+      "P_qo": 0.1898
+    },
+    {
+      "folio": "f78v",
+      "bifolium_sheet": 4,
+      "side": "v",
+      "pc1": -0.018,
+      "n_prose_tokens": 293,
+      "n_paragraphs": 2,
+      "n_nymph_labels_Lb": 0,
+      "P_ch": 0.0887,
+      "V_e": 0.1263,
+      "V_o": 0.4881,
+      "G_k": 0.273,
+      "P_o": 0.2048,
+      "P_qo": 0.1399
+    },
+    {
+      "folio": "f75r",
+      "bifolium_sheet": 1,
+      "side": "r",
+      "pc1": -0.0234,
+      "n_prose_tokens": 418,
+      "n_paragraphs": 4,
+      "n_nymph_labels_Lb": 0,
+      "P_ch": 0.0933,
+      "V_e": 0.1053,
+      "V_o": 0.4402,
+      "G_k": 0.3756,
+      "P_o": 0.1435,
+      "P_qo": 0.2368
+    },
+    {
+      "folio": "f79r",
+      "bifolium_sheet": 5,
+      "side": "r",
+      "pc1": -0.0264,
+      "n_prose_tokens": 382,
+      "n_paragraphs": 8,
+      "n_nymph_labels_Lb": 0,
+      "P_ch": 0.123,
+      "V_e": 0.1885,
+      "V_o": 0.4267,
+      "G_k": 0.2461,
+      "P_o": 0.2042,
+      "P_qo": 0.1885
+    },
+    {
+      "folio": "f82v",
+      "bifolium_sheet": 3,
+      "side": "v",
+      "pc1": -0.0353,
+      "n_prose_tokens": 305,
+      "n_paragraphs": 6,
+      "n_nymph_labels_Lb": 14,
+      "P_ch": 0.1213,
+      "V_e": 0.1377,
+      "V_o": 0.4557,
+      "G_k": 0.3705,
+      "P_o": 0.141,
+      "P_qo": 0.3049
+    },
+    {
+      "folio": "f78r",
+      "bifolium_sheet": 4,
+      "side": "r",
+      "pc1": -0.0363,
+      "n_prose_tokens": 287,
+      "n_paragraphs": 2,
+      "n_nymph_labels_Lb": 8,
+      "P_ch": 0.0836,
+      "V_e": 0.1498,
+      "V_o": 0.439,
+      "G_k": 0.4111,
+      "P_o": 0.1533,
+      "P_qo": 0.2021
+    },
+    {
+      "folio": "f75v",
+      "bifolium_sheet": 1,
+      "side": "v",
+      "pc1": -0.0937,
+      "n_prose_tokens": 323,
+      "n_paragraphs": 10,
+      "n_nymph_labels_Lb": 36,
+      "P_ch": 0.0836,
+      "V_e": 0.1579,
+      "V_o": 0.5015,
+      "G_k": 0.3437,
+      "P_o": 0.1827,
+      "P_qo": 0.2353
+    },
+    {
+      "folio": "f84v",
+      "bifolium_sheet": 1,
+      "side": "v",
+      "pc1": -0.114,
+      "n_prose_tokens": 341,
+      "n_paragraphs": 6,
+      "n_nymph_labels_Lb": 0,
+      "P_ch": 0.085,
+      "V_e": 0.1408,
+      "V_o": 0.4868,
+      "G_k": 0.3959,
+      "P_o": 0.2581,
+      "P_qo": 0.173
+    },
+    {
+      "folio": "f80v",
+      "bifolium_sheet": 5,
+      "side": "v",
+      "pc1": -0.1287,
+      "n_prose_tokens": 376,
+      "n_paragraphs": 8,
+      "n_nymph_labels_Lb": 0,
+      "P_ch": 0.0878,
+      "V_e": 0.0957,
+      "V_o": 0.5213,
+      "G_k": 0.3271,
+      "P_o": 0.1729,
+      "P_qo": 0.2261
+    },
+    {
+      "folio": "f80r",
+      "bifolium_sheet": 5,
+      "side": "r",
+      "pc1": -0.1543,
+      "n_prose_tokens": 433,
+      "n_paragraphs": 5,
+      "n_nymph_labels_Lb": 10,
+      "P_ch": 0.1155,
+      "V_e": 0.2032,
+      "V_o": 0.4642,
+      "G_k": 0.388,
+      "P_o": 0.1848,
+      "P_qo": 0.2402
+    },
+    {
+      "folio": "f79v",
+      "bifolium_sheet": 5,
+      "side": "v",
+      "pc1": -0.161,
+      "n_prose_tokens": 355,
+      "n_paragraphs": 7,
+      "n_nymph_labels_Lb": 0,
+      "P_ch": 0.0451,
+      "V_e": 0.2056,
+      "V_o": 0.4986,
+      "G_k": 0.3887,
+      "P_o": 0.2535,
+      "P_qo": 0.2394
+    }
+  ]
+}

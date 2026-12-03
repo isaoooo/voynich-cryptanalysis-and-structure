@@ -363,6 +363,9 @@ from exp344_100fig_milestone_full_manuscript_5slot_decoder_audit import run_exp3
 from exp345_zodiac_140_peeled_roots_recurrent_calendar_rules import run_exp345
 from exp346_herbalA_remaining_slots_vs_16d_visual_anatomy_ctrl import run_exp346
 from exp347_balneo_20folios_hidden_subclusters_and_sequential_structure import run_exp347
+from exp348_balneo_6locked_slots_vs_16d_visual_and_bifolium_structure import run_exp348
+from exp349_zodiac_va_ve_minimal_pairs_positional_and_cross_section_semantics import run_exp349
+from exp350_q20_star_paragraphs_autonomous_recipe_templates_and_zone_grammar import run_exp350
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -372,7 +375,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v13.1.0 — 347 Experiments, 101 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v13.2.0 — 350 Experiments, 102 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -737,6 +740,9 @@ def main():
     r345 = run_exp345()
     r346 = run_exp346()
     r347 = run_exp347()
+    r348 = run_exp348()
+    r349 = run_exp349()
+    r350 = run_exp350()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -753,7 +759,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "13.1.0",
+        "version": "13.2.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1179,6 +1185,11 @@ def main():
             "exp345_fixed_day_p": r345["partB_fixed_day_of_month_consistency"]["perm_p"],
             "exp346_herbal330_min_q": r346["min_global_q"],
             "exp347_balneo_pc1_r": r347["partB_blind_top_to_bottom_pc1_reliability"]["5slot_pc1_top_vs_bot_r"],
+            "exp348_balneo_conjoint_bifolium_cos": r348["partB_physical_codex_structure"]["conjoint_bifolium_cos_mean"],
+            "exp348_balneo_pc1_blue_pigment_r": r348["partA_visual_16d_vs_7targets"]["water_focused_pc1_5"][0]["spearman_r"],
+            "exp349_va_ve_line_final_or": r349["partB_positional_bias_identical_frames"]["Line-Final_vs_Line-Medial"]["pooled_OR"],
+            "exp350_q20_3zone_odd_even_r": r350["partB_3zone_recipe_template_grammar"]["odd_vs_even_folio_44dim_spearman_r"],
+            "exp350_q20_ingredient_echo_p": r350["partC_within_recipe_ingredient_echo"]["content_echo_wilcoxon_p_greater"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
