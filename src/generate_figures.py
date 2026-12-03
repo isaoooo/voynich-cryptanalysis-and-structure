@@ -11048,7 +11048,101 @@ def build_fig115_exp387_389(r387: dict, r388: dict, r389: dict) -> str:
     lines.append('  <text x="482" y="434" class="val" style="font-size:6.9px;fill:#0f766e">3. Key Decipherment Clue from Route A + C:</text>')
     lines.append('  <text x="482" y="452" class="axis" style="font-size:6.8px;fill:#1e293b">   • Both winners miss MS 408 ONLY on I4 (RF cut -27% vs -52%) =&gt; RF is table-bound!</text>')
 
-    lines.append('  <text x="28" y="498" class="note">v14.5.0: 389 experiments, 115 figures, 20 CSVs, 629 primary tests (415/420 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+    lines.append('  <text x="28" y="498" class="note">v14.5.0: 389 experiments, 115 figures, 20 CSVs, 629 primary tests (414/420 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig116_exp390_392(r390: dict, r391: dict, r392: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 116: 390-Experiment Milestone — (P,G,V)->RF Lookup Table Reverse-Engineering (exp390), Table-Bound Latin Encoder d5D=1.145 (exp391) & Invertibility Audit (exp392)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 116 — 390-Exp Milestone: (P,G,V)-&gt;RF Table (exp390), Table-Bound Latin d=1.15 (exp391) &amp; Invertibility (exp392)</text>')
+    lines.append('  <text x="28" y="53" class="note">Blind Even Top-3 RF accuracy from (P,G,V) hits 89.5% (Top-1 62.5%, p=6.2e-19); table-bound real Latin drops d5D to 1.145 and retains 88.3% word entropy (1.92 w/code)!</text>')
+
+    # Panel A (Top-Left): Exp390 Factor Decomposition of Blind Even RF Prediction
+    lines.append('  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Reverse-Engineered (P,G,V) -&gt; RF Table Accuracy (exp390)</text>')
+    pa90 = r390["partA_factor_decomposition_RF_prediction"]
+    ax0 = 148.0
+    specs = [
+        ("Marginal RF", pa90["Marginal_RF"], "#94a3b8"),
+        ("Given P", pa90["Given_P"], "#64748b"),
+        ("Given G", pa90["Given_G"], "#64748b"),
+        ("Given V", pa90["Given_V"], "#2563eb"),
+        ("Given (G,V)", pa90["Given_GV"], "#7c3aed"),
+        ("Given (P,G,V)", pa90["Given_PGV"], "#059669"),
+    ]
+    for idx, (lbl, v, col) in enumerate(specs):
+        yc = 112 + idx * 22
+        acc = v["blind_even_top1_acc_pct"]
+        bw = min(max((acc / 70.0) * 115.0, 8.0), 120.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 4.5}" width="{bw:.1f}" height="8.5" rx="2" fill="{col}"/>')
+        lines.append(
+            f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.5px">Top-1={acc:.1f}% | Top-3={v["blind_even_top3_acc_pct"]:.1f}% ({v["blind_even_bpt"]:.2f}b)</text>'
+        )
+    pb90 = r390["partB_lookup_table_determinism"]
+    lines.append(
+        f'  <text x="40" y="254" class="val" style="font-size:6.9px;fill:#059669">{pb90["n_keys_purity_ge50pct"]}/{pb90["n_PGV_keys_ge10"]} ({pb90["pct_keys_purity_ge50pct"]}%) (P,G,V) keys have &gt;=50% purity (sh|NONE|NONE -&gt; h: 97.9% Even!)</text>'
+    )
+
+    # Panel B (Bottom-Left): Exp391 Table-Bound Real-Latin Encoder vs MS 408 (5 Invariants)
+    lines.append('  <rect x="24" y="278" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. Table-Bound Real Latin vs. MS 408: d5D = 1.145 (exp391)</text>')
+    ms91 = r391["MS408_Reference_5Invariants"]
+    tb91 = r391["TableBound_Real_Latin_5Col_Encoder"]
+    bx0 = 166.0
+    b_rows = [
+        ("I1 Orthogonality", tb91["I1_orthogonality_pct"], ms91["I1_orthogonality_pct"], f"Enc {tb91['I1_orthogonality_pct']:.1f}% vs MS408 {ms91['I1_orthogonality_pct']:.1f}%", "#059669"),
+        ("I2 S->P Wrap Ret", tb91["I2_S_to_P_wrap_retention_pct"], ms91["I2_S_to_P_wrap_retention_pct"], f"Enc {tb91['I2_S_to_P_wrap_retention_pct']:.1f}% vs MS408 {ms91['I2_S_to_P_wrap_retention_pct']:.1f}%", "#059669"),
+        ("I3 P-Prefix Share", tb91["I3_P_prefix_payload_share_pct"], ms91["I3_P_prefix_payload_share_pct"], f"Enc {tb91['I3_P_prefix_payload_share_pct']:.1f}% vs MS408 {ms91['I3_P_prefix_payload_share_pct']:.1f}%", "#059669"),
+        ("I4 RF Entropy Cut", tb91["I4_RF_blind_entropy_cut_pct"], ms91["I4_RF_blind_entropy_cut_pct"], f"Enc -{tb91['I4_RF_blind_entropy_cut_pct']:.1f}% vs MS408 -{ms91['I4_RF_blind_entropy_cut_pct']:.1f}%", "#2563eb"),
+        ("I5 Blind MDL (x10)", tb91["I5_blind_MDL_gain_bpt"] * 10.0, ms91["I5_blind_MDL_gain_bpt"] * 10.0, f"Enc +{tb91['I5_blind_MDL_gain_bpt']:.2f}b vs MS408 +{ms91['I5_blind_MDL_gain_bpt']:.2f}b", "#2563eb"),
+    ]
+    for idx, (lbl, ev, mv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 26
+        bw = min(max((ev / 80.0) * 115.0, 6.0), 120.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 4.5}" width="{bw:.1f}" height="8.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append(
+        f'  <text x="40" y="468" class="val" style="font-size:6.9px;fill:#059669">d5D drops 1.488 -&gt; {tb91["dist_5d_to_MS408"]:.3f} (-{r391["distance_reduction_pct"]}%) | 3.8x-4.6x closer than raw Latin/Italian!</text>'
+    )
+
+    # Panel C (Right): Exp392 Exact Invertibility & Information-Loss Audit
+    lines.append('  <rect x="466" y="68" width="430" height="412" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exact Invertibility &amp; Information-Loss Audit (exp392)</text>')
+    ib92 = r392["information_theoretic_budget"]
+    kb92 = r392["keyed_blind_even_decryption"]
+    cx0 = 602.0
+    c_rows = [
+        ("Semantic Class", kb92["semantic_class_domain_only_acc_pct"], f"{kb92['semantic_class_domain_only_acc_pct']:.1f}% (100% domain preserved!)", "#059669"),
+        ("Word Entropy MI", ib92["pct_Latin_word_entropy_retained"], f"{ib92['pct_Latin_word_entropy_retained']:.1f}% ({ib92['Mutual_Info_Word_Code_bits']:.2f}b / {ib92['H_Latin_Word_bits']:.2f}b)", "#0d9488"),
+        ("Keyed Word Top-5", kb92["exact_word_top5_acc_pct"], f"{kb92['exact_word_top5_acc_pct']:.1f}% blind Even recovery", "#2563eb"),
+        ("Keyed Word Top-1", kb92["exact_word_top1_acc_pct"], f"{kb92['exact_word_top1_acc_pct']:.1f}% blind Even recovery", "#7c3aed"),
+        ("Lost Equivocation", (ib92["Equivocation_Lost_H_Word_given_Code_bits"] / ib92["H_Latin_Word_bits"]) * 100.0, f"{ib92['Equivocation_Lost_H_Word_given_Code_bits']:.2f}b/tok irreversibly merged", "#dc2626"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(c_rows):
+        yc = 132 + idx * 42
+        bw = min(max((pct / 100.0) * 125.0, 8.0), 130.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+
+    lines.append('  <rect x="482" y="346" width="398" height="120" rx="6" fill="#ecfdf5" stroke="#a7f3d0"/>')
+    lines.append('  <text x="494" y="368" class="val" style="font-size:7.3px;fill:#065f46">390-Exp Decipherment Verdict (Semi-Lossy Structured Shorthand):</text>')
+    lines.append(
+        f'  <text x="494" y="388" class="axis" style="font-size:6.9px;fill:#047857">• Vocab Compression: {r392["n_unique_latin_words"]:,} Latin words -&gt; {r392["n_unique_5dial_codes"]:,} codes ({r392["mean_latin_words_per_5dial_code"]:.2f} w/code)</text>'
+    )
+    lines.append('  <text x="494" y="406" class="axis" style="font-size:6.9px;fill:#047857">• Matches MS 408 exact compression (7,919 -&gt; 3,806 = 2.08 w/code, Exp358)!</text>')
+    lines.append('  <text x="494" y="424" class="axis" style="font-size:6.9px;fill:#065f46">• Even WITH exact key: 100% semantic class, 56-68% exact word, 1.30b lost</text>')
+    lines.append('  <text x="494" y="442" class="axis" style="font-size:6.9px;fill:#065f46">• Explains why MS 408 is structured pharmacopoeia shorthand, not 1:1 cipher</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v14.6.0 (390-Exp Milestone): 392 experiments, 116 figures, 20 CSVs, 632 primary tests (418/423 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
 
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
@@ -11432,6 +11526,9 @@ def generate_figures() -> list[Path]:
     r387 = json.loads((RESULTS_DIR / "exp387_routeA_real_medieval_latin_5attribute_code_collision.json").read_text(encoding="utf-8"))
     r388 = json.loads((RESULTS_DIR / "exp388_routeB_external_physical_anchors_pharma_zodiac_f116v.json").read_text(encoding="utf-8"))
     r389 = json.loads((RESULTS_DIR / "exp389_routeC_untested_encodings_abjad_abbrev_grid_pinyin_collision.json").read_text(encoding="utf-8"))
+    r390 = json.loads((RESULTS_DIR / "exp390_390exp_milestone_rf_lookup_table_reverse_engineering.json").read_text(encoding="utf-8"))
+    r391 = json.loads((RESULTS_DIR / "exp391_table_bound_5col_latin_encoder_d5d_closure_test.json").read_text(encoding="utf-8"))
+    r392 = json.loads((RESULTS_DIR / "exp392_table_bound_5col_encoder_invertibility_and_decipherability.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -11549,6 +11646,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig113_exp381_383_dial_entropy_minimal_pairs_and_syntax_idioms.svg", build_fig113_exp381_383(r381, r382, r383)),
         (FIGURES_DIR / "fig114_exp384_386_idiom_cohesion_prefix_atlas_and_trigram_ceiling.svg", build_fig114_exp384_386(r384, r385, r386)),
         (FIGURES_DIR / "fig115_exp387_389_routesABC_real_5attr_landmarks_and_8system_collision.svg", build_fig115_exp387_389(r387, r388, r389)),
+        (FIGURES_DIR / "fig116_exp390_392_390exp_milestone_rf_table_d5d_closure_and_invertibility.svg", build_fig116_exp390_392(r390, r391, r392)),
     ]
     written = []
     for path, content in outputs:

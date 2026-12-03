@@ -350,6 +350,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r387 = load("exp387_routeA_real_medieval_latin_5attribute_code_collision.json")
     r388 = load("exp388_routeB_external_physical_anchors_pharma_zodiac_f116v.json")
     r389 = load("exp389_routeC_untested_encodings_abjad_abbrev_grid_pinyin_collision.json")
+    r390 = load("exp390_390exp_milestone_rf_lookup_table_reverse_engineering.json")
+    r391 = load("exp391_table_bound_5col_latin_encoder_d5d_closure_test.json")
+    r392 = load("exp392_table_bound_5col_encoder_invertibility_and_decipherability.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -981,6 +984,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp388_pharma_same_folio_lc_lf_null_check", "null_result", float(r388["Landmark1_Pharma_Lc_Jars_vs_Lf_PlantParts"]["same_folio_coupling_perm_p"])),
         ("exp388_zodiac_solstice_vave_fisher", "positive_claim", float(r388["Landmark2_Zodiac_External_Physical_Attributes"]["PreSolstice_vs_PostSolstice_p"])),
         ("exp388_zodiac_melothesia_null_check", "null_result", float(r388["Landmark2_Zodiac_External_Physical_Attributes"]["Melothesia_HeadToFoot_p"])),
+        ("exp390_rf_pgv_vs_marginal_bpt_wilcoxon", "positive_claim", float(r390["wilcoxon_p_PGV_vs_Marginal_bpt"])),
+        ("exp390_rf_pgv_vs_v_only_bpt_wilcoxon", "positive_claim", float(r390["wilcoxon_p_PGV_vs_V_only_bpt"])),
+        ("exp390_rf_pgv_vs_marginal_top1_acc_wilcoxon", "positive_claim", float(r390["wilcoxon_p_PGV_vs_Marginal_top1_acc"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

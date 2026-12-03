@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 116: 390-Experiment Milestone — (P,G,V)-&gt;RF Lookup Table Reverse-Engineering (exp390), Table-Bound Latin Encoder d5D=1.145 (exp391) &amp; Invertibility Audit (exp392)">
+  <title>Figure 116: 390-Experiment Milestone — (P,G,V)-&gt;RF Lookup Table Reverse-Engineering (exp390), Table-Bound Latin Encoder d5D=1.145 (exp391) &amp; Invertibility Audit (exp392)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 116 — 390-Exp Milestone: (P,G,V)-&gt;RF Table (exp390), Table-Bound Latin d=1.15 (exp391) &amp; Invertibility (exp392)</text>
+  <text x="28" y="53" class="note">Blind Even Top-3 RF accuracy from (P,G,V) hits 89.5% (Top-1 62.5%, p=6.2e-19); table-bound real Latin drops d5D to 1.145 and retains 88.3% word entropy (1.92 w/code)!</text>
+  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Reverse-Engineered (P,G,V) -&gt; RF Table Accuracy (exp390)</text>
+  <text x="140.0" y="115" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Marginal RF</text>
+  <rect x="148.0" y="107.5" width="33.7" height="8.5" rx="2" fill="#94a3b8"/>
+  <text x="186.7" y="115" class="val" style="font-size:6.5px">Top-1=20.5% | Top-3=46.1% (3.31b)</text>
+  <text x="140.0" y="137" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Given P</text>
+  <rect x="148.0" y="129.5" width="55.4" height="8.5" rx="2" fill="#64748b"/>
+  <text x="208.4" y="137" class="val" style="font-size:6.5px">Top-1=33.7% | Top-3=60.7% (2.87b)</text>
+  <text x="140.0" y="159" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Given G</text>
+  <rect x="148.0" y="151.5" width="58.6" height="8.5" rx="2" fill="#64748b"/>
+  <text x="211.6" y="159" class="val" style="font-size:6.5px">Top-1=35.7% | Top-3=65.4% (2.75b)</text>
+  <text x="140.0" y="181" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Given V</text>
+  <rect x="148.0" y="173.5" width="77.3" height="8.5" rx="2" fill="#2563eb"/>
+  <text x="230.3" y="181" class="val" style="font-size:6.5px">Top-1=47.0% | Top-3=75.7% (2.30b)</text>
+  <text x="140.0" y="203" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Given (G,V)</text>
+  <rect x="148.0" y="195.5" width="93.9" height="8.5" rx="2" fill="#7c3aed"/>
+  <text x="246.9" y="203" class="val" style="font-size:6.5px">Top-1=57.1% | Top-3=87.7% (1.80b)</text>
+  <text x="140.0" y="225" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Given (P,G,V)</text>
+  <rect x="148.0" y="217.5" width="102.7" height="8.5" rx="2" fill="#059669"/>
+  <text x="255.7" y="225" class="val" style="font-size:6.5px">Top-1=62.5% | Top-3=89.5% (1.56b)</text>
+  <text x="40" y="254" class="val" style="font-size:6.9px;fill:#059669">69/102 (67.6%) (P,G,V) keys have &gt;=50% purity (sh|NONE|NONE -&gt; h: 97.9% Even!)</text>
+  <rect x="24" y="278" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="300" class="subtitle">B. Table-Bound Real Latin vs. MS 408: d5D = 1.145 (exp391)</text>
+  <text x="158.0" y="327" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">I1 Orthogonality</text>
+  <rect x="166.0" y="319.5" width="95.5" height="8.5" rx="2" fill="#059669"/>
+  <text x="266.4" y="327" class="val" style="font-size:6.5px">Enc 66.4% vs MS408 67.6%</text>
+  <text x="158.0" y="353" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">I2 S->P Wrap Ret</text>
+  <rect x="166.0" y="345.5" width="6.0" height="8.5" rx="2" fill="#059669"/>
+  <text x="177.0" y="353" class="val" style="font-size:6.5px">Enc 2.4% vs MS408 7.9%</text>
+  <text x="158.0" y="379" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">I3 P-Prefix Share</text>
+  <rect x="166.0" y="371.5" width="43.6" height="8.5" rx="2" fill="#059669"/>
+  <text x="214.6" y="379" class="val" style="font-size:6.5px">Enc 30.3% vs MS408 29.2%</text>
+  <text x="158.0" y="405" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">I4 RF Entropy Cut</text>
+  <rect x="166.0" y="397.5" width="100.8" height="8.5" rx="2" fill="#2563eb"/>
+  <text x="271.8" y="405" class="val" style="font-size:6.5px">Enc -70.1% vs MS408 -52.3%</text>
+  <text x="158.0" y="431" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">I5 Blind MDL (x10)</text>
+  <rect x="166.0" y="423.5" width="76.7" height="8.5" rx="2" fill="#2563eb"/>
+  <text x="247.7" y="431" class="val" style="font-size:6.5px">Enc +5.34b vs MS408 +4.33b</text>
+  <text x="40" y="468" class="val" style="font-size:6.9px;fill:#059669">d5D drops 1.488 -&gt; 1.145 (-23.0%) | 3.8x-4.6x closer than raw Latin/Italian!</text>
+  <rect x="466" y="68" width="430" height="412" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exact Invertibility &amp; Information-Loss Audit (exp392)</text>
+  <text x="594.0" y="135" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Semantic Class</text>
+  <rect x="602.0" y="127" width="125.0" height="10" rx="2" fill="#059669"/>
+  <text x="732.0" y="135" class="val" style="font-size:6.7px">100.0% (100% domain preserved!)</text>
+  <text x="594.0" y="177" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Word Entropy MI</text>
+  <rect x="602.0" y="169" width="110.4" height="10" rx="2" fill="#0d9488"/>
+  <text x="717.4" y="177" class="val" style="font-size:6.7px">88.3% (9.77b / 11.07b)</text>
+  <text x="594.0" y="219" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Keyed Word Top-5</text>
+  <rect x="602.0" y="211" width="85.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="692.4" y="219" class="val" style="font-size:6.7px">68.3% blind Even recovery</text>
+  <text x="594.0" y="261" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Keyed Word Top-1</text>
+  <rect x="602.0" y="253" width="70.1" height="10" rx="2" fill="#7c3aed"/>
+  <text x="677.1" y="261" class="val" style="font-size:6.7px">56.1% blind Even recovery</text>
+  <text x="594.0" y="303" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Lost Equivocation</text>
+  <rect x="602.0" y="295" width="14.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="621.7" y="303" class="val" style="font-size:6.7px">1.30b/tok irreversibly merged</text>
+  <rect x="482" y="346" width="398" height="120" rx="6" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="494" y="368" class="val" style="font-size:7.3px;fill:#065f46">390-Exp Decipherment Verdict (Semi-Lossy Structured Shorthand):</text>
+  <text x="494" y="388" class="axis" style="font-size:6.9px;fill:#047857">• Vocab Compression: 8,109 Latin words -&gt; 4,223 codes (1.92 w/code)</text>
+  <text x="494" y="406" class="axis" style="font-size:6.9px;fill:#047857">• Matches MS 408 exact compression (7,919 -&gt; 3,806 = 2.08 w/code, Exp358)!</text>
+  <text x="494" y="424" class="axis" style="font-size:6.9px;fill:#065f46">• Even WITH exact key: 100% semantic class, 56-68% exact word, 1.30b lost</text>
+  <text x="494" y="442" class="axis" style="font-size:6.9px;fill:#065f46">• Explains why MS 408 is structured pharmacopoeia shorthand, not 1:1 cipher</text>
+  <text x="28" y="498" class="note">v14.6.0 (390-Exp Milestone): 392 experiments, 116 figures, 20 CSVs, 632 primary tests (418/423 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "experiment": "Exp392",
+  "n_total_tokens": 32009,
+  "n_unique_latin_words": 8109,
+  "n_unique_5dial_codes": 4223,
+  "mean_latin_words_per_5dial_code": 1.92,
+  "information_theoretic_budget": {
+    "H_Latin_Word_bits": 11.0677,
+    "H_5Dial_Code_bits": 10.3224,
+    "Mutual_Info_Word_Code_bits": 9.7702,
+    "Equivocation_Lost_H_Word_given_Code_bits": 1.2976,
+    "pct_Latin_word_entropy_retained": 88.3
+  },
+  "keyed_blind_even_decryption": {
+    "n_even_tokens": 16170,
+    "exact_word_top1_acc_pct": 56.1,
+    "exact_word_top5_acc_pct": 68.31,
+    "semantic_class_all_acc_pct": 91.06,
+    "semantic_class_domain_only_acc_pct": 100.0
+  }
+}

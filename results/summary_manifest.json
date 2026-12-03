@@ -1,5 +1,5 @@
 {
-  "version": "14.5.0",
+  "version": "14.6.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -488,6 +488,9 @@
     "exp386_trigram_even_obs": 4,
     "exp387_latin_5attr_d5d": 1.488,
     "exp388_zodiac_solstice_or": 14.32,
-    "exp389_5col_grid_d5d": 1.658
+    "exp389_5col_grid_d5d": 1.658,
+    "exp390_rf_pgv_top3_acc_pct": 89.5,
+    "exp391_tablebound_latin_d5d": 1.145,
+    "exp392_word_entropy_retained_pct": 88.3
   }
 }
