@@ -8228,6 +8228,81 @@ def build_fig82_exp287_289(r287: dict, r288: dict, r289: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig83_exp290_292(r290: dict, r291: dict, r292: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 83: 290-Experiment Milestone — f57v 'o'-Ablation (Exp290), Catalog Random-Anchor Ablation (Exp291) & Block 0/1 Syntax MDL (Exp292)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 83 — 290-Experiment Milestone: f57v Ablation (Exp290), Catalog Audit (Exp291) &amp; Block 0/1 MDL (Exp292)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Honest f57v \'o\'-confound correction (p=0.885), random-anchor catalog modularity audit, and +8,238b blind Even-Quire MDL compression.</text>'
+    )
+
+    # Panel A (Top-Left): Exp290 f57v Ring-3 'o'-Removal Ablation
+    lines.append('  <rect x="24" y="68" width="424" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp290: f57v Ring-3 \'o\'-Removal Ablation</text>')
+    m290 = r290["headline_metrics"]
+    bars_a = [
+        ("\'o\' alone: Zodiac (47.8%)", m290["o_only_zodiac_pct"], "#dc2626"),
+        ("\'o\' alone: Body (21.4%)", m290["o_only_body_pct"], "#64748b"),
+        ("11 Glyphs w/o \'o\': Zodiac", m290["without_o_zodiac_pct"], "#2563eb"),
+        ("11 Glyphs w/o \'o\': Body", m290["without_o_body_pct"], "#0284c7"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_a):
+        y = 108 + idx * 30
+        bw = max(4.0, (val / 70.0) * 120.0)
+        lines.append(f'  <text x="38" y="{y + 12}" class="small">{lbl}</text>')
+        lines.append(f'  <rect x="230" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{235 + bw:.1f}" y="{y + 12}" class="small">{val:.1f}%</text>')
+    lines.append(f'  <text x="38" y="256" class="small">Without \'o\': chi2={m290["without_o_chi2"]:.2f}, p={m290["without_o_p"]:.3f} (PURE NULL) — honest correction!</text>')
+
+    # Panel B (Top-Right): Exp291 Random-Anchor Ablation & Stemmed Macer Catalog
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp291: Catalog Modularity vs. Random Anchors</text>')
+    m291 = r291["headline_metrics"]
+    bars_b = [
+        ("PosCtrl MS408 (lift +0.134)", m291["posctrl_obs_r"], "#0f766e"),
+        ("Shennong Catalog (rand +0.434)", m291["shennong_obs_r"], "#16a34a"),
+        ("Macer Stem4 76-Herb (lift +0.062)", m291["macer_stem4_76herb_r"], "#2563eb"),
+        ("Shennong Shuffled Null (z=+1.0)", 0.0326, "#dc2626"),
+    ]
+    for idx, (lbl, rv, col) in enumerate(bars_b):
+        y = 108 + idx * 30
+        bw = max(4.0, (max(rv, 0.0) / 0.80) * 130.0)
+        lines.append(f'  <text x="480" y="{y + 12}" class="small">{lbl}</text>')
+        lines.append(f'  <rect x="700" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{705 + bw:.1f}" y="{y + 12}" class="small">r={rv:+.2f}</text>')
+    lines.append('  <text x="480" y="256" class="small">Diagnoses Exp289 as shared low-rank catalog modularity (EffRank 4.4&lt;-&gt;6.5).</text>')
+
+    # Panel C (Bottom): Exp292 Strict Odd->Even Blind Cross-Entropy / MDL Compression (13 Quires)
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp292 (290-Exp Milestone): Blind Even-Quire Word MDL Compression (15,458 Tokens, 13 Quires)</text>')
+    m292 = r292["headline_metrics"]
+    bars_c = [
+        ("M0: Unigram Baseline (Odd->Even)", m292["M0_unigram_bpt"], "#64748b"),
+        ("M1: Block 0/1 Syntax + Zone (+4,770b)", m292["M1_block01_syntax_bpt"], "#2563eb"),
+        ("M2: Block 0/1 + Section (+8,238b)", m292["M2_block01_section_bpt"], "#0f766e"),
+    ]
+    for idx, (lbl, bpt, col) in enumerate(bars_c):
+        y = 330 + idx * 38
+        bw = max(4.0, ((bpt - 9.0) / 2.0) * 135.0)
+        lines.append(f'  <text x="38" y="{y + 14}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="220" y="{y}" width="{bw:.1f}" height="18" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{226 + bw:.1f}" y="{y + 14}" class="small">{bpt:.4f} b/tok</text>')
+    lines.append('  <text x="455" y="352" class="label">Strict Held-Out Quire Verification:</text>')
+    lines.append(f'  <text x="455" y="378" class="small">M1 Block 0/1 + Zone: {m292["M1_quires_improved"]} quires improved (p=0.00012)</text>')
+    lines.append(f'  <text x="455" y="400" class="small">M2 Block 0/1 + Sec : {m292["M2_quires_improved"]} quires improved (p=0.00012)</text>')
+    lines.append(f'  <text x="455" y="424" class="small">Total saved: +{m292["M1_bits_saved_total"]:,.1f}b (M1) / +{m292["M2_bits_saved_total"]:,.1f}b (M2)</text>')
+    lines.append('  <text x="38" y="486" class="small">v11.4.0 (290-Exp Milestone): 292 experiments, 83 figures, 437 primary tests (283/287 BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8506,6 +8581,9 @@ def generate_figures() -> list[Path]:
     r287 = json.loads((RESULTS_DIR / "exp287_block1_operator_and_block0_object_process_grammar.json").read_text(encoding="utf-8"))
     r288 = json.loads((RESULTS_DIR / "exp288_routeA_astronomical_zodiac_f57v_f116v_anchor_hunt.json").read_text(encoding="utf-8"))
     r289 = json.loads((RESULTS_DIR / "exp289_routeB_historical_taxonomic_and_multilingual_crib_propagation.json").read_text(encoding="utf-8"))
+    r290 = json.loads((RESULTS_DIR / "exp290_f57v_ring3_vs_zodiac_12signs_dissection.json").read_text(encoding="utf-8"))
+    r291 = json.loads((RESULTS_DIR / "exp291_shennong_catalog_propagation_anatomy_and_latin_catalog_control.json").read_text(encoding="utf-8"))
+    r292 = json.loads((RESULTS_DIR / "exp292_block0_block1_syntax_mdl_compression_and_290_milestone.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8590,6 +8668,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig80_exp281_283_taxonomic_factorability_grid_and_suffix_classifiers.svg", build_fig80_exp281_283(r281, r282, r283)),
         (FIGURES_DIR / "fig81_exp284_286_suffix_anatomy_minimal_pairs_and_2block_code.svg", build_fig81_exp284_286(r284, r285, r286)),
         (FIGURES_DIR / "fig82_exp287_289_block_grammar_routeA_astro_and_routeB_propagation.svg", build_fig82_exp287_289(r287, r288, r289)),
+        (FIGURES_DIR / "fig83_exp290_292_290exp_milestone_f57v_ablation_catalog_and_mdl.svg", build_fig83_exp290_292(r290, r291, r292)),
     ]
     written = []
     for path, content in outputs:

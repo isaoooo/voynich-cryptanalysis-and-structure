@@ -261,6 +261,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r287 = load("exp287_block1_operator_and_block0_object_process_grammar.json")
     r288 = load("exp288_routeA_astronomical_zodiac_f57v_f116v_anchor_hunt.json")
     r289 = load("exp289_routeB_historical_taxonomic_and_multilingual_crib_propagation.json")
+    r290 = load("exp290_f57v_ring3_vs_zodiac_12signs_dissection.json")
+    r291 = load("exp291_shennong_catalog_propagation_anatomy_and_latin_catalog_control.json")
+    r292 = load("exp292_block0_block1_syntax_mdl_compression_and_290_milestone.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -695,6 +698,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp288_f57v_ring3_zodiac_init_enrichment_chi2", "positive_claim", float(r288["headline_metrics"]["f57v_ring3_zodiac_vs_body_p"])),
         ("exp289_ms408_vs_latin_k10_prop_null_check", "null_result", float(r289["headline_metrics"]["ms408_vs_latin_prop_p"])),
         ("exp289_ms408_vs_shennong_k10_prop_perm", "positive_claim", float(r289["headline_metrics"]["ms408_vs_chinese_prop_p"])),
+        ("exp290_f57v_ring3_without_o_zodiac_null_check", "null_result", float(r290["headline_metrics"]["without_o_p"])),
+        ("exp291_shennong_doc_shuffled_null_check", "null_result", float(r291["propagation_and_ablation_table"]["Shennong_DocShuffled_Null"]["p"])),
+        ("exp291_macer_stem4_76herb_catalog_perm", "positive_claim", float(r291["propagation_and_ablation_table"]["Macer_Latin_76Herb_Stem4"]["p"])),
+        ("exp292_block01_syntax_even_quires_wilcoxon", "positive_claim", float(r292["headline_metrics"]["M1_quire_wilcoxon_p"])),
+        ("exp292_block01_section_even_quires_wilcoxon", "positive_claim", float(r292["headline_metrics"]["M2_quire_wilcoxon_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

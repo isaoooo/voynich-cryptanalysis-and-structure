@@ -305,6 +305,9 @@ from exp286_prefix_x_suffix_taxonomic_hierarchy_and_block_code import run_exp286
 from exp287_block1_operator_and_block0_object_process_grammar import run_exp287
 from exp288_routeA_astronomical_zodiac_f57v_f116v_anchor_hunt import run_exp288
 from exp289_routeB_historical_taxonomic_and_multilingual_crib_propagation import run_exp289
+from exp290_f57v_ring3_vs_zodiac_12signs_dissection import run_exp290
+from exp291_shennong_catalog_propagation_anatomy_and_latin_catalog_control import run_exp291
+from exp292_block0_block1_syntax_mdl_compression_and_290_milestone import run_exp292
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -314,7 +317,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v11.3.0 — 289 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v11.4.0 — 292 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -323,7 +326,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp289 + FDR audit + 82 figures + viewer/paper sync from scratch.",
+        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp292 + FDR audit + 83 figures + viewer/paper sync from scratch.",
     )
     args = parser.parse_args()
 
@@ -332,7 +335,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 289-EXPERIMENT REPRODUCIBILITY SUITE (v11.3.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 292-EXPERIMENT REPRODUCIBILITY SUITE (v11.4.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -621,6 +624,9 @@ def main():
     r287 = run_exp287()
     r288 = run_exp288()
     r289 = run_exp289()
+    r290 = run_exp290()
+    r291 = run_exp291()
+    r292 = run_exp292()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -637,7 +643,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "11.3.0",
+        "version": "11.4.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1005,6 +1011,9 @@ def main():
             "exp287_obj_proc_pmi_r": r287["headline_metrics"]["obj_proc_bipartite_odd_even_pmi_r"],
             "exp288_f57v_ring3_zod_chi2": r288["A2_f57v_ring3_glyph_coverage"]["chi2"],
             "exp289_shennong_prop_z": r289["headline_metrics"]["ms408_vs_chinese_prop_z"],
+            "exp290_without_o_p": r290["headline_metrics"]["without_o_p"],
+            "exp291_macer_stem4_z": r291["headline_metrics"]["macer_stem4_76herb_z"],
+            "exp292_m2_bits_saved": r292["headline_metrics"]["M2_bits_saved_total"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

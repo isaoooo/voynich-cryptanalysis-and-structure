@@ -1,0 +1,175 @@
+{
+  "experiment": "Exp290_f57v_Ring3_vs_Zodiac_12Signs_Dissection",
+  "per_glyph_zodiac_vs_body": {
+    "o": {
+      "zodiac_n": 617,
+      "zodiac_pct": 47.79,
+      "body_pct": 21.44,
+      "diff_pp": 26.35
+    },
+    "l": {
+      "zodiac_n": 5,
+      "zodiac_pct": 0.39,
+      "body_pct": 3.89,
+      "diff_pp": -3.5
+    },
+    "d": {
+      "zodiac_n": 59,
+      "zodiac_pct": 4.57,
+      "body_pct": 9.64,
+      "diff_pp": -5.07
+    },
+    "r": {
+      "zodiac_n": 8,
+      "zodiac_pct": 0.62,
+      "body_pct": 1.39,
+      "diff_pp": -0.77
+    },
+    "v": {
+      "zodiac_n": 0,
+      "zodiac_pct": 0.0,
+      "body_pct": 0.03,
+      "diff_pp": -0.03
+    },
+    "x": {
+      "zodiac_n": 0,
+      "zodiac_pct": 0.0,
+      "body_pct": 0.04,
+      "diff_pp": -0.04
+    },
+    "k": {
+      "zodiac_n": 15,
+      "zodiac_pct": 1.16,
+      "body_pct": 3.38,
+      "diff_pp": -2.21
+    },
+    "m": {
+      "zodiac_n": 0,
+      "zodiac_pct": 0.0,
+      "body_pct": 0.03,
+      "diff_pp": -0.03
+    },
+    "f": {
+      "zodiac_n": 1,
+      "zodiac_pct": 0.08,
+      "body_pct": 0.33,
+      "diff_pp": -0.25
+    },
+    "t": {
+      "zodiac_n": 25,
+      "zodiac_pct": 1.94,
+      "body_pct": 2.67,
+      "diff_pp": -0.74
+    },
+    "y": {
+      "zodiac_n": 72,
+      "zodiac_pct": 5.58,
+      "body_pct": 5.12,
+      "diff_pp": 0.46
+    },
+    "c": {
+      "zodiac_n": 202,
+      "zodiac_pct": 15.65,
+      "body_pct": 18.3,
+      "diff_pp": -2.66
+    }
+  },
+  "o_removal_ablation": {
+    "with_o_zodiac_pct": 77.77,
+    "with_o_body_pct": 66.27,
+    "with_o_chi2": 73.7,
+    "with_o_p": 9.110850470753911e-18,
+    "without_o_zodiac_pct": 57.42,
+    "without_o_body_pct": 57.06,
+    "without_o_chi2": 0.02,
+    "without_o_p": 0.884985367102885
+  },
+  "zodiac_12sign_x_ring3_table": {
+    "active_glyphs": [
+      "o",
+      "l",
+      "d",
+      "r",
+      "k",
+      "f",
+      "t",
+      "y",
+      "c"
+    ],
+    "chi2": 153.85,
+    "dof": 88,
+    "p": 1.790911969262019e-05,
+    "dominant_non_o_glyph_per_sign": {
+      "f70v2": "c",
+      "f70v1": "c",
+      "f71r": "c",
+      "f71v": "c",
+      "f72r1": "c",
+      "f72r2": "c",
+      "f72r3": "c",
+      "f72v3": "c",
+      "f72v2": "c",
+      "f72v1": "y",
+      "f73r": "c",
+      "f73v": "y"
+    },
+    "n_distinct_dominant_non_o_glyphs": 2
+  },
+  "all_7_sections_ring3_coverage": {
+    "Z": {
+      "n_tokens": 1291,
+      "ring3_with_o_pct": 77.77,
+      "o_only_pct": 47.79,
+      "ring3_no_o_pct": 57.42
+    },
+    "A": {
+      "n_tokens": 875,
+      "ring3_with_o_pct": 74.74,
+      "o_only_pct": 31.43,
+      "ring3_no_o_pct": 63.17
+    },
+    "C": {
+      "n_tokens": 1674,
+      "ring3_with_o_pct": 71.62,
+      "o_only_pct": 28.14,
+      "ring3_no_o_pct": 60.52
+    },
+    "P": {
+      "n_tokens": 2547,
+      "ring3_with_o_pct": 70.44,
+      "o_only_pct": 24.46,
+      "ring3_no_o_pct": 60.86
+    },
+    "H": {
+      "n_tokens": 11505,
+      "ring3_with_o_pct": 73.25,
+      "o_only_pct": 17.38,
+      "ring3_no_o_pct": 67.62
+    },
+    "S": {
+      "n_tokens": 11586,
+      "ring3_with_o_pct": 62.88,
+      "o_only_pct": 22.72,
+      "ring3_no_o_pct": 51.97
+    },
+    "B": {
+      "n_tokens": 6366,
+      "ring3_with_o_pct": 56.63,
+      "o_only_pct": 22.01,
+      "ring3_no_o_pct": 44.39
+    }
+  },
+  "headline_metrics": {
+    "o_only_zodiac_pct": 47.79,
+    "o_only_body_pct": 21.44,
+    "o_diff_pp": 26.35,
+    "without_o_zodiac_pct": 57.42,
+    "without_o_body_pct": 57.06,
+    "without_o_chi2": 0.02,
+    "without_o_p": 0.884985367102885,
+    "sign12_x_ring3_p": 1.790911969262019e-05,
+    "n_distinct_dom_non_o_glyphs": 2,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Honest Dissection of Exp288's f57v Ring-3 Zodiac Hit: 'o' alone surges from 21.44% (Body) to 47.79% (Zodiac, +26.4pp). Removing 'o' completely drops the remaining 11 Ring-3 glyphs to 57.4% Zodiac vs. 57.1% Body (chi2=0.0, p=0.885), and the 12-Sign x Ring-3 table shows only 2/12 distinct dominant non-'o' glyphs (p=1.79e-05) \u2014 exposing that the raw 77.8% jump was driven primarily by Zodiac's 'o-' prefix enrichment rather than a 1:1 12-sign cipher wheel!"
+}

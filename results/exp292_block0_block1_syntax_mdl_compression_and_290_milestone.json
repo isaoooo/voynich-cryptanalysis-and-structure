@@ -1,0 +1,101 @@
+{
+  "experiment": "Exp292_Block0_Block1_Syntax_MDL_Compression_And_290_Milestone",
+  "n_odd_train_tokens": 16129,
+  "n_even_test_tokens": 15458,
+  "n_even_quires_ge100": 13,
+  "per_quire_bpt_gains": {
+    "A": {
+      "n_tok": 774,
+      "M0_unigram_bpt": 10.786,
+      "M1_block01_bpt": 10.5452,
+      "M2_block01_sec_bpt": 10.0691
+    },
+    "B": {
+      "n_tok": 457,
+      "M0_unigram_bpt": 10.7076,
+      "M1_block01_bpt": 10.3207,
+      "M2_block01_sec_bpt": 9.7299
+    },
+    "C": {
+      "n_tok": 701,
+      "M0_unigram_bpt": 10.8578,
+      "M1_block01_bpt": 10.5673,
+      "M2_block01_sec_bpt": 10.0631
+    },
+    "D": {
+      "n_tok": 641,
+      "M0_unigram_bpt": 10.6309,
+      "M1_block01_bpt": 10.3615,
+      "M2_block01_sec_bpt": 10.0966
+    },
+    "E": {
+      "n_tok": 721,
+      "M0_unigram_bpt": 10.3605,
+      "M1_block01_bpt": 10.1136,
+      "M2_block01_sec_bpt": 10.1199
+    },
+    "F": {
+      "n_tok": 913,
+      "M0_unigram_bpt": 10.9313,
+      "M1_block01_bpt": 10.6566,
+      "M2_block01_sec_bpt": 10.4729
+    },
+    "G": {
+      "n_tok": 734,
+      "M0_unigram_bpt": 10.6495,
+      "M1_block01_bpt": 10.314,
+      "M2_block01_sec_bpt": 10.1046
+    },
+    "H": {
+      "n_tok": 864,
+      "M0_unigram_bpt": 11.4665,
+      "M1_block01_bpt": 11.1375,
+      "M2_block01_sec_bpt": 11.1707
+    },
+    "M": {
+      "n_tok": 3055,
+      "M0_unigram_bpt": 9.635,
+      "M1_block01_bpt": 9.4128,
+      "M2_block01_sec_bpt": 9.1171
+    },
+    "O": {
+      "n_tok": 542,
+      "M0_unigram_bpt": 11.1728,
+      "M1_block01_bpt": 10.8573,
+      "M2_block01_sec_bpt": 10.7292
+    },
+    "Q": {
+      "n_tok": 316,
+      "M0_unigram_bpt": 11.4138,
+      "M1_block01_bpt": 11.0255,
+      "M2_block01_sec_bpt": 11.0071
+    },
+    "S": {
+      "n_tok": 685,
+      "M0_unigram_bpt": 11.0434,
+      "M1_block01_bpt": 10.6689,
+      "M2_block01_sec_bpt": 10.3088
+    },
+    "T": {
+      "n_tok": 5055,
+      "M0_unigram_bpt": 10.6434,
+      "M1_block01_bpt": 10.279,
+      "M2_block01_sec_bpt": 10.1223
+    }
+  },
+  "headline_metrics": {
+    "M0_unigram_bpt": 10.5645,
+    "M1_block01_syntax_bpt": 10.2559,
+    "M2_block01_section_bpt": 10.0316,
+    "M1_bits_saved_total": 4770.1,
+    "M2_bits_saved_total": 8237.5,
+    "M1_bpt_gain": 0.3086,
+    "M2_bpt_gain": 0.5329,
+    "M1_quires_improved": "13/13",
+    "M2_quires_improved": "13/13",
+    "M1_quire_wilcoxon_p": 0.0001220703125,
+    "M2_quire_wilcoxon_p": 0.0001220703125,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "On 15,458 100% unseen Even-Quire tokens across 13 quires, MS 408's Block 0/1 4-class syntax + line-zone model (M1) saves +4,770.1 bits (+0.3086 b/tok, 13/13 quires, Wilcoxon p=0.00012); adding section conditioning (M2) saves +8,237.5 bits (+0.5329 b/tok, 13/13 quires, p=0.00012) with zero unproven plaintext words claimed."
+}

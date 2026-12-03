@@ -1,0 +1,79 @@
+{
+  "experiment": "Exp291_Shennong_Catalog_Propagation_Anatomy_And_Latin_Catalog_Control",
+  "ms408_even_40x40_eff_rank": 4.42,
+  "propagation_and_ablation_table": {
+    "PosCtrl_MS408_Odd_to_Even": {
+      "unanchored_internal_r": 0.7282,
+      "null_mean_r": -0.0016,
+      "z": 9.83,
+      "p": 0.002,
+      "exact_top1_acc": null,
+      "mean_random_anchor_r": 0.5939,
+      "sd_random_anchor_r": 0.0475,
+      "max_random_anchor_r": 0.7075,
+      "anchor_specific_lift_r": 0.1343,
+      "target_40x40_eff_rank": 4.42
+    },
+    "Shennong_Chinese_Catalog": {
+      "unanchored_internal_r": 0.4839,
+      "null_mean_r": -0.0019,
+      "z": 8.01,
+      "p": 0.002,
+      "exact_top1_acc": null,
+      "mean_random_anchor_r": 0.4338,
+      "sd_random_anchor_r": 0.0586,
+      "max_random_anchor_r": 0.5744,
+      "anchor_specific_lift_r": 0.0501,
+      "target_40x40_eff_rank": 6.46
+    },
+    "Shennong_DocShuffled_Null": {
+      "unanchored_internal_r": 0.0326,
+      "null_mean_r": -0.0,
+      "z": 1.0,
+      "p": 0.15968,
+      "exact_top1_acc": null,
+      "mean_random_anchor_r": 0.042,
+      "sd_random_anchor_r": 0.0347,
+      "max_random_anchor_r": 0.1125,
+      "anchor_specific_lift_r": -0.0094,
+      "target_40x40_eff_rank": 24.97
+    },
+    "Macer_Latin_76Herb_Raw": {
+      "unanchored_internal_r": 0.0974,
+      "null_mean_r": -0.0023,
+      "z": 2.62,
+      "p": 0.00998,
+      "exact_top1_acc": null,
+      "mean_random_anchor_r": 0.196,
+      "sd_random_anchor_r": 0.0435,
+      "max_random_anchor_r": 0.289,
+      "anchor_specific_lift_r": -0.0986,
+      "target_40x40_eff_rank": 18.04
+    },
+    "Macer_Latin_76Herb_Stem4": {
+      "unanchored_internal_r": 0.2265,
+      "null_mean_r": -0.0049,
+      "z": 5.43,
+      "p": 0.002,
+      "exact_top1_acc": null,
+      "mean_random_anchor_r": 0.1641,
+      "sd_random_anchor_r": 0.0426,
+      "max_random_anchor_r": 0.2494,
+      "anchor_specific_lift_r": 0.0624,
+      "target_40x40_eff_rank": 18.28
+    }
+  },
+  "headline_metrics": {
+    "posctrl_obs_r": 0.7282,
+    "posctrl_rand_anchor_r": 0.5939,
+    "posctrl_anchor_specific_lift_r": 0.1343,
+    "shennong_obs_r": 0.4839,
+    "shennong_rand_anchor_r": 0.4338,
+    "shennong_anchor_specific_lift_r": 0.0501,
+    "shennong_doc_shuffled_null_z": 1.0,
+    "macer_stem4_76herb_z": 5.43,
+    "macer_stem4_76herb_r": 0.2265,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Crucial Random-Anchor Ablation: On PosCtrl (MS408 Odd->Even), true 10 anchors yield r=+0.7282 vs. random-10 anchors r=+0.5939 (anchor-specific lift +0.1343). On Shennong Catalog, rank-10 anchors get r=+0.4839 vs. random-10 anchors r=+0.4338 (lift +0.0501, while Doc-Shuffled Null collapses to z=+1.00); Stemmed Macer 76-Herb Catalog scores z=+5.43 (r=+0.2265). This honestly diagnoses Exp289's z=+8.49 as genuine shared catalog modularity (EffRank=6.46 vs MS408 4.42) rather than 1:1 Chinese lexical translation!"
+}

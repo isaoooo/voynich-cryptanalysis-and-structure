@@ -1275,3 +1275,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Fixing 10 rank/structural anchors and evaluating Hungarian-matched co-occurrence propagation on `40` unanchored roots succeeds strongly on self-split Positive Controls (**MS 408 Odd→Even `z = +9.88, Top-1 = 42.5%`**; **Celsus Latin `z = +4.66, Top-1 = 12.5%`**). On blind MS 408 Even, propagation is null/weak against continuous European prose (**Medieval Latin `r = +0.084, z = +1.61, p = 0.068`**; **Old Italian `r = +0.084, z = +2.01, p = 0.032`**) yet surges **`5.8×` stronger against a terse structured materia medica catalog (*Shennong Bencaojing* `r = +0.4839, z = +8.49, p = 0.002`)** — confirming catalog-structure isomorphism while claiming `0` historical plaintext words.
 
 ![Figure 82 — Block 0/1 Grammar, Route A Astro/f57v/f116v Audit & Route B Anchor Propagation](../figures/fig82_exp287_289_block_grammar_routeA_astro_and_routeB_propagation.svg)
+
+---
+
+### 82. 290-Experiment Milestone: Honest `f57v` Ablation, Catalog Modularity Audit & Block 0/1 MDL (`exp290`–`exp292`, `v11.4.0`)
+
+- **Honest `'o'`-Removal Ablation on `f57v` Ring-3 vs. Zodiac 12 Signs (`src/exp290_f57v_ring3_vs_zodiac_12signs_dissection.py`)**:
+  - Auditing `Exp288`'s `77.8%` vs. `66.7%` hit reveals `'o'` alone surges from `21.44%` (Body) to `47.79%` (Zodiac, `+26.35 pp`). Removing `'o'` completely drops the remaining 11 Ring-3 glyphs to **`57.42%` Zodiac vs. `57.06%` Body (`chi2 = 0.02, p = 0.885` pure null)**, with only `2/12` distinct dominant non-`'o'` glyphs across the 12 signs — cleanly falsifying a 1:1 12-sign `f57v` cipher-index wheel.
+- **Random-Anchor Ablation & Stemmed *Macer* 76-Herb Catalog Control (`src/exp291_shennong_catalog_propagation_anatomy_and_latin_catalog_control.py`)**:
+  - On *Shennong Bencaojing*, random-10 anchor permutations already achieve `r = +0.4338` (vs. rank-10 `r = +0.4839`, lift `+0.0501`), whereas `Shennong_DocShuffled_Null` collapses to `z = +1.00` (`EffRank = 24.97` vs. real `6.46` and MS 408 `4.42`), honestly diagnosing `Exp289` as **shared low-rank catalog modularity** rather than 1:1 Chinese lexical translation. Meanwhile, **Stemmed *Macer* 76-Herb Catalog** rises from raw `z = +2.62` to **`z = +5.43` (`r = +0.2265`, anchor-specific lift `+0.0624`)**.
+- **290-Experiment Milestone — Blind Even-Quire MDL Compression of Block 0/1 Syntax (`src/exp292_block0_block1_syntax_mdl_compression_and_290_milestone.py`)**:
+  - Across **`15,458` 100% unseen Even-Quire tokens (`13` quires)**, MS 408's normalized Block 0/1 4-class syntax + 3-zone protocol (`M1`) saves **`+4,770.1` bits (`+0.3086 b/tok`, `13/13` quires, Wilcoxon `p = 0.00012`)** over Unigram (`10.5645 -> 10.2559 b/tok`), and section-conditioned `M2` saves **`+8,237.5` bits (`+0.5329 b/tok`, `13/13` quires, `p = 0.00012`, `10.0316 b/tok`)** (`0` historical plaintext words claimed).
+
+![Figure 83 — 290-Experiment Milestone: f57v Ablation, Catalog Modularity Audit & Block 0/1 MDL](../figures/fig83_exp290_292_290exp_milestone_f57v_ablation_catalog_and_mdl.svg)

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 83: 290-Experiment Milestone — f57v &#x27;o&#x27;-Ablation (Exp290), Catalog Random-Anchor Ablation (Exp291) &amp; Block 0/1 Syntax MDL (Exp292)">
+  <title>Figure 83: 290-Experiment Milestone — f57v &#x27;o&#x27;-Ablation (Exp290), Catalog Random-Anchor Ablation (Exp291) &amp; Block 0/1 Syntax MDL (Exp292)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 83 — 290-Experiment Milestone: f57v Ablation (Exp290), Catalog Audit (Exp291) &amp; Block 0/1 MDL (Exp292)</text>
+  <text x="28" y="53" class="note">Honest f57v 'o'-confound correction (p=0.885), random-anchor catalog modularity audit, and +8,238b blind Even-Quire MDL compression.</text>
+  <rect x="24" y="68" width="424" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp290: f57v Ring-3 'o'-Removal Ablation</text>
+  <text x="38" y="120" class="small">'o' alone: Zodiac (47.8%)</text>
+  <rect x="230" y="108" width="81.9" height="15" rx="3" fill="#dc2626"/>
+  <text x="316.9" y="120" class="small">47.8%</text>
+  <text x="38" y="150" class="small">'o' alone: Body (21.4%)</text>
+  <rect x="230" y="138" width="36.8" height="15" rx="3" fill="#64748b"/>
+  <text x="271.8" y="150" class="small">21.4%</text>
+  <text x="38" y="180" class="small">11 Glyphs w/o 'o': Zodiac</text>
+  <rect x="230" y="168" width="98.4" height="15" rx="3" fill="#2563eb"/>
+  <text x="333.4" y="180" class="small">57.4%</text>
+  <text x="38" y="210" class="small">11 Glyphs w/o 'o': Body</text>
+  <rect x="230" y="198" width="97.8" height="15" rx="3" fill="#0284c7"/>
+  <text x="332.8" y="210" class="small">57.1%</text>
+  <text x="38" y="256" class="small">Without 'o': chi2=0.02, p=0.885 (PURE NULL) — honest correction!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp291: Catalog Modularity vs. Random Anchors</text>
+  <text x="480" y="120" class="small">PosCtrl MS408 (lift +0.134)</text>
+  <rect x="700" y="108" width="118.3" height="15" rx="3" fill="#0f766e"/>
+  <text x="823.3" y="120" class="small">r=+0.73</text>
+  <text x="480" y="150" class="small">Shennong Catalog (rand +0.434)</text>
+  <rect x="700" y="138" width="78.6" height="15" rx="3" fill="#16a34a"/>
+  <text x="783.6" y="150" class="small">r=+0.48</text>
+  <text x="480" y="180" class="small">Macer Stem4 76-Herb (lift +0.062)</text>
+  <rect x="700" y="168" width="36.8" height="15" rx="3" fill="#2563eb"/>
+  <text x="741.8" y="180" class="small">r=+0.23</text>
+  <text x="480" y="210" class="small">Shennong Shuffled Null (z=+1.0)</text>
+  <rect x="700" y="198" width="5.3" height="15" rx="3" fill="#dc2626"/>
+  <text x="710.3" y="210" class="small">r=+0.03</text>
+  <text x="480" y="256" class="small">Diagnoses Exp289 as shared low-rank catalog modularity (EffRank 4.4&lt;-&gt;6.5).</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp292 (290-Exp Milestone): Blind Even-Quire Word MDL Compression (15,458 Tokens, 13 Quires)</text>
+  <text x="38" y="344" class="label">M0: Unigram Baseline (Odd->Even)</text>
+  <rect x="220" y="330" width="105.6" height="18" rx="3" fill="#64748b"/>
+  <text x="331.6" y="344" class="small">10.5645 b/tok</text>
+  <text x="38" y="382" class="label">M1: Block 0/1 Syntax + Zone (+4,770b)</text>
+  <rect x="220" y="368" width="84.8" height="18" rx="3" fill="#2563eb"/>
+  <text x="310.8" y="382" class="small">10.2559 b/tok</text>
+  <text x="38" y="420" class="label">M2: Block 0/1 + Section (+8,238b)</text>
+  <rect x="220" y="406" width="69.6" height="18" rx="3" fill="#0f766e"/>
+  <text x="295.6" y="420" class="small">10.0316 b/tok</text>
+  <text x="455" y="352" class="label">Strict Held-Out Quire Verification:</text>
+  <text x="455" y="378" class="small">M1 Block 0/1 + Zone: 13/13 quires improved (p=0.00012)</text>
+  <text x="455" y="400" class="small">M2 Block 0/1 + Sec : 13/13 quires improved (p=0.00012)</text>
+  <text x="455" y="424" class="small">Total saved: +4,770.1b (M1) / +8,237.5b (M2)</text>
+  <text x="38" y="486" class="small">v11.4.0 (290-Exp Milestone): 292 experiments, 83 figures, 437 primary tests (283/287 BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>
