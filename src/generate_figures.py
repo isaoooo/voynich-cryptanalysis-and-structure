@@ -8383,6 +8383,84 @@ def build_fig84_exp293_295(r293: dict, r294: dict, r295: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig85_exp296_298(r296: dict, r297: dict, r298: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 85: 85-Figure Milestone — Vowel e/o/a Minimal Pairs (Exp296), Root-Final Atlas (Exp297) & Zero-Dictionary 5-Slot Folio Classifier (Exp298)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 85 — 85-Figure Milestone: Vowels (Exp296), Root-Final Atlas (Exp297) &amp; 91.4% Zero-Dict Classifier (Exp298)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Identical-skeleton e&lt;-&gt;o Herbal shift -23.8pp (p=1.3e-8); Root-Final Odd-&gt;Even r=+0.9358; 28 code slots hit 91.4% blind Currier-B accuracy!</text>'
+    )
+
+    # Panel A (Top-Left): Exp296 Vowel e/o/a Identical-Skeleton Minimal Pairs
+    lines.append('  <rect x="24" y="68" width="424" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp296: Vowel Minimal Pairs (18-Cell r=+0.845)</text>')
+    m296 = r296["headline_metrics"]
+    bars_a = [
+        ("e vs o: Herbal (-23.8pp, p=1.3e-8)", abs(m296["e_vs_o_herbal_diff"]) * 100.0, "#dc2626"),
+        ("o vs a: Herbal (+11.2pp, p=0.008)", 11.21, "#2563eb"),
+        ("e vs a: Balneo (+8.6pp, p=0.023)", 8.61, "#0f766e"),
+        ("e vs o: Balneo (+5.6pp, p=0.042)", abs(m296["e_vs_o_balneo_diff"]) * 100.0, "#16a34a"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_a):
+        y = 108 + idx * 30
+        bw = max(4.0, (val / 28.0) * 120.0)
+        lines.append(f'  <text x="38" y="{y + 12}" class="small">{lbl}</text>')
+        lines.append(f'  <rect x="235" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{240 + bw:.1f}" y="{y + 12}" class="small">{val:.1f}pp</text>')
+    lines.append('  <text x="38" y="256" class="small">\'e\' = Prose/Pharma/Recipes (LBL 0.64x); \'o/a\' = Herbal/Label (1.10-1.19x).</text>')
+
+    # Panel B (Top-Right): Exp297 Root-Final Classifier Atlas (70-cell r=+0.9358)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp297: Root-Final Atlas (70-Cell r=+0.9358)</text>')
+    m297 = r297["headline_metrics"]
+    bars_b = [
+        ("R[-1]=\'e\': Pharma (+1.08 | S=+0.42)", 1.08, "#7c3aed"),
+        ("R[-1]=\'i\': Recipes (+1.04 | B=-1.25)", 1.04, "#2563eb"),
+        ("R[-1]=\'k\': Balneo (+0.92 | H=-0.89)", 0.92, "#0f766e"),
+        ("R[-1]=\'s\': Herbal (+0.83 | LBL 2.26x)", 0.83, "#16a34a"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_b):
+        y = 108 + idx * 30
+        bw = max(4.0, (val / 1.3) * 125.0)
+        lines.append(f'  <text x="480" y="{y + 12}" class="small">{lbl}</text>')
+        lines.append(f'  <rect x="700" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{705 + bw:.1f}" y="{y + 12}" class="small">+{val:.2f}</text>')
+    lines.append(f'  <text x="480" y="256" class="small">CurB chi2={m297["currierB_rfinal_x_domain_chi2"]:.1f}, CurA chi2={m297["currierA_rfinal_x_domain_chi2"]:.1f}; 15th CSV ledger exported.</text>')
+
+    # Panel C (Bottom): Exp298 Zero-Dictionary 5-Slot Code Folio Classifier (Blind Even Folios)
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp298: Zero-Dictionary 28-Slot Code vs. 200-Word Full Dictionary on Unseen Even Folios</text>')
+    m298 = r298["headline_metrics"]
+    bars_c = [
+        ("Currier B Only: 28-Slot ZERO-DICT (32/35!)", m298["task2_curB_5slot_blind_acc_pct"], "#0f766e"),
+        ("Currier B Only: Top-200 Full Words (33/35)", m298["task2_curB_word200_blind_acc_pct"], "#16a34a"),
+        ("All 5 Sections: 28-Slot ZERO-DICT (z=+13.2)", m298["task1_5slot_blind_acc_pct"], "#2563eb"),
+        ("All 5 Sections: Top-200 Full Words", m298["task1_word200_blind_acc_pct"], "#0284c7"),
+        ("Currier B Majority Baseline", 42.86, "#64748b"),
+    ]
+    for idx, (lbl, pct, col) in enumerate(bars_c):
+        y = 324 + idx * 28
+        bw = max(4.0, (pct / 100.0) * 135.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="220" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{226 + bw:.1f}" y="{y + 13}" class="small">{pct:.1f}%</text>')
+    lines.append('  <text x="455" y="352" class="label">Breakthrough Code-Verification:</text>')
+    lines.append('  <text x="455" y="378" class="small">Throwing away 100% of word &amp; root identities,</text>')
+    lines.append('  <text x="455" y="398" class="small">just 28 character-slot coordinates classify</text>')
+    lines.append('  <text x="455" y="418" class="small">unseen Currier-B pages (Herbal-B / Balneo / Recipes)</text>')
+    lines.append('  <text x="455" y="438" class="small">at 91.4% (vs 94.3% full 200-word dictionary)!</text>')
+    lines.append('  <text x="38" y="486" class="small">v11.6.0 (85-Fig Milestone): 298 experiments, 85 figures, 449 tests (294/298 BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8667,6 +8745,9 @@ def generate_figures() -> list[Path]:
     r293 = json.loads((RESULTS_DIR / "exp293_stage2_root_internal_semantic_classifier_test.json").read_text(encoding="utf-8"))
     r294 = json.loads((RESULTS_DIR / "exp294_gallows_4letters_ktpf_functional_dissection.json").read_text(encoding="utf-8"))
     r295 = json.loads((RESULTS_DIR / "exp295_3layer_hierarchy_prefix_root_suffix_information_tree.json").read_text(encoding="utf-8"))
+    r296 = json.loads((RESULTS_DIR / "exp296_vowel_eoa_minimal_pair_semantic_coordinates.json").read_text(encoding="utf-8"))
+    r297 = json.loads((RESULTS_DIR / "exp297_root_final_classifier_atlas_and_5slot_codebook.json").read_text(encoding="utf-8"))
+    r298 = json.loads((RESULTS_DIR / "exp298_zero_dictionary_5slot_code_folio_classifier.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8753,6 +8834,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig82_exp287_289_block_grammar_routeA_astro_and_routeB_propagation.svg", build_fig82_exp287_289(r287, r288, r289)),
         (FIGURES_DIR / "fig83_exp290_292_290exp_milestone_f57v_ablation_catalog_and_mdl.svg", build_fig83_exp290_292(r290, r291, r292)),
         (FIGURES_DIR / "fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg", build_fig84_exp293_295(r293, r294, r295)),
+        (FIGURES_DIR / "fig85_exp296_298_85fig_milestone_vowels_rfinals_and_zerodict_classifier.svg", build_fig85_exp296_298(r296, r297, r298)),
     ]
     written = []
     for path, content in outputs:

@@ -266,6 +266,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r292 = load("exp292_block0_block1_syntax_mdl_compression_and_290_milestone.json")
     r293 = load("exp293_stage2_root_internal_semantic_classifier_test.json")
     r294 = load("exp294_gallows_4letters_ktpf_functional_dissection.json")
+    r296 = load("exp296_vowel_eoa_minimal_pair_semantic_coordinates.json")
+    r297 = load("exp297_root_final_classifier_atlas_and_5slot_codebook.json")
+    r298 = load("exp298_zero_dictionary_5slot_code_folio_classifier.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -711,6 +714,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp293_latin_stem_final_null_check", "null_result", float(r293["latin_celsus_stem4_control"]["root_final_char"]["p"])),
         ("exp294_gallows_28cell_odd_even_spearman", "positive_claim", float(r294["headline_metrics"]["gallows_28cell_odd_even_p"])),
         ("exp294_k_vs_t_domain_chi2", "positive_claim", float(r294["headline_metrics"]["k_vs_t_domain_p"])),
+        ("exp296_vowel_18cell_odd_even_spearman", "positive_claim", float(r296["headline_metrics"]["vowel_18cell_odd_even_p"])),
+        ("exp296_same_skel_e_vs_o_herbal_wilcoxon", "positive_claim", float(r296["headline_metrics"]["e_vs_o_herbal_p"])),
+        ("exp297_rfinal_70cell_odd_even_spearman", "positive_claim", float(r297["headline_metrics"]["rfinal_70cell_odd_even_p"])),
+        ("exp297_currierB_rfinal_x_domain_chi2", "positive_claim", max(float(r297["headline_metrics"]["currierB_rfinal_x_domain_p"]), 1e-300)),
+        ("exp298_zero_dict_5section_blind_even_perm", "positive_claim", float(r298["headline_metrics"]["task1_5slot_perm_p"])),
+        ("exp298_zero_dict_currierB_blind_even_perm", "positive_claim", float(r298["headline_metrics"]["task2_curB_5slot_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

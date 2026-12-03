@@ -302,6 +302,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig82_exp287_289_block_grammar_routeA_astro_and_routeB_propagation.svg",
             "figures/fig83_exp290_292_290exp_milestone_f57v_ablation_catalog_and_mdl.svg",
             "figures/fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg",
+            "figures/fig85_exp296_298_85fig_milestone_vowels_rfinals_and_zerodict_classifier.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -392,6 +393,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig82_exp287_289_block_grammar_routeA_astro_and_routeB_propagation.svg",
             "figures/fig83_exp290_292_290exp_milestone_f57v_ablation_catalog_and_mdl.svg",
             "figures/fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg",
+            "figures/fig85_exp296_298_85fig_milestone_vowels_rfinals_and_zerodict_classifier.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1375,6 +1377,12 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r294["headline_metrics"]["gallows_28cell_odd_even_r"], 0.80)
         r295 = json.loads((ROOT / "results/exp295_3layer_hierarchy_prefix_root_suffix_information_tree.json").read_text(encoding="utf-8"))
         self.assertGreater(r295["headline_metrics"]["ms408_PS_retention_after_R0_pct"], 100.0)
+        r296 = json.loads((ROOT / "results/exp296_vowel_eoa_minimal_pair_semantic_coordinates.json").read_text(encoding="utf-8"))
+        self.assertGreater(r296["headline_metrics"]["vowel_18cell_odd_even_r"], 0.75)
+        r297 = json.loads((ROOT / "results/exp297_root_final_classifier_atlas_and_5slot_codebook.json").read_text(encoding="utf-8"))
+        self.assertGreater(r297["headline_metrics"]["rfinal_70cell_odd_even_r"], 0.85)
+        r298 = json.loads((ROOT / "results/exp298_zero_dictionary_5slot_code_folio_classifier.json").read_text(encoding="utf-8"))
+        self.assertGreater(r298["headline_metrics"]["task2_curB_5slot_blind_acc_pct"], 85.0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

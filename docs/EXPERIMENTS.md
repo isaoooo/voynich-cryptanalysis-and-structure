@@ -1301,3 +1301,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Conditioning on Root-Head `R0` **increases** `Prefix <-> Suffix` mutual information from `0.3878b -> 0.5266b` (**`135.78%` retention, negative co-information `-0.1388b` = synergistic 3-coordinate coding**), while MS 408's total 3-way redundancy (`18.03%`) is far lower than Medieval Latin (`29.20%`) — confirming a freer combinatorial code table (`0` historical plaintext words claimed).
 
 ![Figure 84 — Root-Internal Semantic Classifiers, Gallows k/t/p/f & 3-Layer Information Tree](../figures/fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg)
+
+---
+
+### 84. 85-Figure Milestone: Vowel Minimal Pairs, Root-Final Atlas & `91.4%` Zero-Dictionary 5-Slot Classifier (`exp296`–`exp298`, `v11.6.0`)
+
+- **Identical-Skeleton Vowel Minimal Pairs `e` vs. `o` vs. `a` (`src/exp296_vowel_eoa_minimal_pair_semantic_coordinates.py`)**:
+  - Profiling `{e, o, a}` across 6 axes replicates blindly Odd→Even at **`r = +0.8452` (`p = 1.01e-5`)**. Holding the consonantal skeleton 100% identical (`n = 52` shared skeletons), switching `'e' <-> 'o'` shifts Herbal share by **`-23.81 pp` (`p = 1.35e-8`)**, Balneo share by **`+5.60 pp` (`p = 0.042`)**, and Label share by **`-3.13 pp` (`p = 0.005`)** (`'e'` = Prose/Pharma/Recipes, `'o/a'` = Herbal/Label).
+- **Stage-2 Root-Final Classifier Atlas (`src/exp297_root_final_classifier_atlas_and_5slot_codebook.py`)**:
+  - Top-10 Stage-2 Root-Final characters replicate blindly Odd→Even across all 70 cells at **`r = +0.9358` (`p = 1.67e-32`)**, separating physical domains strictly within **Currier B alone (`chi2 = 730.3`)** and **Currier A alone (`chi2 = 738.0`)** (`R[-1]='k'` Balneo `+0.92`, `'e'` Pharma `+1.08`, `'i'` Recipes `+1.04`, `'s'` Herbal `+0.83`/Label `2.26×`, `'f'` Label `2.33×`). Exported to `data/ms408_root_final_and_vowel_codebook.csv` (`13` rows, 15th CSV ledger).
+- **Zero-Dictionary 28-Slot Code Folio Classifier (`src/exp298_zero_dictionary_5slot_code_folio_classifier.py`)**:
+  - Throwing away **100% of word and root identities**, just **28 compositional character-slot frequencies** (`Prefix, Gallows, Vowel, Root-Final, Suffix`) blindly classify 5 physical sections on `101` unseen Even Folios at **`79.21%` (`z = +13.23, p = 0.001`)** and strictly within **Currier B alone (`Herbal-B vs. Balneo vs. Recipes`, `n = 35` unseen Even Folios, `0%` dialect confound)** at **`91.43%` (`32/35`, `z = +7.38, p = 0.001`)**, virtually tying 200-word full-dictionary accuracy (`94.29%`, `33/35`; `0` historical plaintext words claimed).
+
+![Figure 85 — 85-Figure Milestone: Vowels, Root-Final Atlas & 91.4% Zero-Dict Classifier](../figures/fig85_exp296_298_85fig_milestone_vowels_rfinals_and_zerodict_classifier.svg)

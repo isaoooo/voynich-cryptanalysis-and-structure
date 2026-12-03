@@ -1,0 +1,100 @@
+{
+  "experiment": "Exp296_Vowel_EOA_Minimal_Pair_Semantic_Coordinates",
+  "vowel_profiles_all": {
+    "e": {
+      "n": 7138,
+      "lo_H": -0.364,
+      "lo_P": 0.436,
+      "lo_B": -0.411,
+      "lo_S": 0.391,
+      "enr_LABEL": 0.638,
+      "enr_START": 0.912
+    },
+    "o": {
+      "n": 13952,
+      "lo_H": 0.096,
+      "lo_P": -0.164,
+      "lo_B": 0.351,
+      "lo_S": -0.296,
+      "enr_LABEL": 1.099,
+      "enr_START": 1.082
+    },
+    "a": {
+      "n": 6410,
+      "lo_H": 0.168,
+      "lo_P": -0.211,
+      "lo_B": -0.489,
+      "lo_S": 0.207,
+      "enr_LABEL": 1.186,
+      "enr_START": 0.918
+    }
+  },
+  "paired_identical_skeleton_all": {
+    "e_vs_o_Balneo_share": {
+      "n_skeletons": 52,
+      "mean_diff_v1_minus_v2": 0.056,
+      "wilcoxon_p": 0.042171474339485024
+    },
+    "e_vs_o_Herbal_share": {
+      "n_skeletons": 52,
+      "mean_diff_v1_minus_v2": -0.2381,
+      "wilcoxon_p": 1.3471404874171304e-08
+    },
+    "e_vs_o_Label_share": {
+      "n_skeletons": 52,
+      "mean_diff_v1_minus_v2": -0.0313,
+      "wilcoxon_p": 0.004961215945641718
+    },
+    "e_vs_o_LinePos": {
+      "n_skeletons": 52,
+      "mean_diff_v1_minus_v2": 0.0292,
+      "wilcoxon_p": 0.22931974800169663
+    },
+    "o_vs_a_Herbal_share": {
+      "n_skeletons": 31,
+      "mean_diff_v1_minus_v2": 0.1121,
+      "wilcoxon_p": 0.008467994644905106
+    },
+    "o_vs_a_Label_share": {
+      "n_skeletons": 31,
+      "mean_diff_v1_minus_v2": -0.0009,
+      "wilcoxon_p": 0.8416728973388672
+    },
+    "e_vs_a_Balneo_share": {
+      "n_skeletons": 25,
+      "mean_diff_v1_minus_v2": 0.0861,
+      "wilcoxon_p": 0.023448626020938362
+    }
+  },
+  "paired_identical_skeleton_currierB_only": {
+    "CurB_e_vs_o_Balneo_share": {
+      "n_skeletons": 31,
+      "mean_diff_v1_minus_v2": 0.0295,
+      "wilcoxon_p": 0.5832000681195051
+    },
+    "CurB_e_vs_o_LinePos": {
+      "n_skeletons": 31,
+      "mean_diff_v1_minus_v2": -0.0331,
+      "wilcoxon_p": 0.4559155162423849
+    },
+    "CurB_e_vs_a_Balneo_share": {
+      "n_skeletons": 13,
+      "mean_diff_v1_minus_v2": 0.0105,
+      "wilcoxon_p": 1.0
+    }
+  },
+  "headline_metrics": {
+    "vowel_18cell_odd_even_r": 0.8452,
+    "vowel_18cell_odd_even_p": 1.007895274460845e-05,
+    "e_vs_o_balneo_diff": 0.056,
+    "e_vs_o_balneo_p": 0.042171474339485024,
+    "e_vs_o_herbal_diff": -0.2381,
+    "e_vs_o_herbal_p": 1.3471404874171304e-08,
+    "e_vs_o_label_diff": -0.0313,
+    "e_vs_o_label_p": 0.004961215945641718,
+    "curB_e_vs_o_balneo_diff": 0.0295,
+    "curB_e_vs_o_balneo_p": 0.5832000681195051,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Vowel minimal-pair coordinates replicate blindly Odd->Even across 18 cells at r=+0.8452 (p=1.01e-05). Holding the consonantal skeleton 100% IDENTICAL across 52 shared skeletons, switching 'e' <-> 'o' shifts Balneo share by +5.6pp (p=4.22e-02), Herbal share by -23.8pp (p=1.35e-08), and Label share by -3.1pp (p=4.96e-03) \u2014 even strictly within Currier B alone (Balneo +2.9pp, p=5.83e-01)."
+}

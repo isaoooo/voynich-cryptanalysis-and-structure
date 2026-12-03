@@ -1,0 +1,128 @@
+{
+  "experiment": "Exp297_Root_Final_Classifier_Atlas_And_5Slot_Codebook",
+  "top_10_root_finals": [
+    "h",
+    "k",
+    "e",
+    "f",
+    "c",
+    "o",
+    "a",
+    "t",
+    "s",
+    "i"
+  ],
+  "root_final_profiles": {
+    "h": {
+      "n": 7622,
+      "lo_H": 0.274,
+      "lo_P": -0.603,
+      "lo_B": 0.247,
+      "lo_S": -0.307,
+      "enr_LABEL": 0.395,
+      "enr_START": 0.917,
+      "enr_END": 0.586
+    },
+    "k": {
+      "n": 4908,
+      "lo_H": -0.885,
+      "lo_P": -0.725,
+      "lo_B": 0.924,
+      "lo_S": 0.215,
+      "enr_LABEL": 0.744,
+      "enr_START": 0.683,
+      "enr_END": 0.746
+    },
+    "e": {
+      "n": 4808,
+      "lo_H": -0.703,
+      "lo_P": 1.083,
+      "lo_B": -0.405,
+      "lo_S": 0.418,
+      "enr_LABEL": 0.697,
+      "enr_START": 0.958,
+      "enr_END": 0.495
+    },
+    "f": {
+      "n": 4300,
+      "lo_H": -0.485,
+      "lo_P": 0.309,
+      "lo_B": 0.148,
+      "lo_S": 0.242,
+      "enr_LABEL": 2.33,
+      "enr_START": 0.837,
+      "enr_END": 1.825
+    },
+    "c": {
+      "n": 3270,
+      "lo_H": 0.618,
+      "lo_P": -0.403,
+      "lo_B": -1.328,
+      "lo_S": 0.149,
+      "enr_LABEL": 1.313,
+      "enr_START": 1.353,
+      "enr_END": 1.24
+    },
+    "o": {
+      "n": 3158,
+      "lo_H": 0.539,
+      "lo_P": 0.307,
+      "lo_B": -0.262,
+      "lo_S": -0.524,
+      "enr_LABEL": 0.704,
+      "enr_START": 1.603,
+      "enr_END": 0.861
+    },
+    "a": {
+      "n": 2887,
+      "lo_H": 0.495,
+      "lo_P": 0.177,
+      "lo_B": -0.112,
+      "lo_S": -0.524,
+      "enr_LABEL": 0.613,
+      "enr_START": 1.324,
+      "enr_END": 1.377
+    },
+    "t": {
+      "n": 2736,
+      "lo_H": -0.167,
+      "lo_P": -1.701,
+      "lo_B": 0.328,
+      "lo_S": 0.255,
+      "enr_LABEL": 0.991,
+      "enr_START": 0.626,
+      "enr_END": 0.948
+    },
+    "s": {
+      "n": 1801,
+      "lo_H": 0.831,
+      "lo_P": 0.719,
+      "lo_B": -1.1,
+      "lo_S": -0.598,
+      "enr_LABEL": 2.259,
+      "enr_START": 1.412,
+      "enr_END": 1.187
+    },
+    "i": {
+      "n": 1575,
+      "lo_H": -0.498,
+      "lo_P": 0.062,
+      "lo_B": -1.246,
+      "lo_S": 1.042,
+      "enr_LABEL": 0.598,
+      "enr_START": 0.756,
+      "enr_END": 0.728
+    }
+  },
+  "headline_metrics": {
+    "rfinal_70cell_odd_even_r": 0.9358,
+    "rfinal_70cell_odd_even_p": 1.67497041321572e-32,
+    "currierB_rfinal_x_domain_chi2": 730.3,
+    "currierB_rfinal_x_domain_p": 2.098041177446097e-143,
+    "currierA_rfinal_x_domain_chi2": 738.05,
+    "currierA_rfinal_x_domain_p": 4.548948476149426e-153,
+    "exported_csv": "data/ms408_root_final_and_vowel_codebook.csv",
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Top-10 Stage-2 Root-Final characters replicate blindly Odd->Even across 70 cells at r=+0.9358 (p=1.67e-32), separating physical domains strictly within Currier B alone (chi2=730.3, p=2.10e-143) and Currier A alone (chi2=738.0, p=4.55e-153). Exported 13-row codebook to data/ms408_root_final_and_vowel_codebook.csv."
+}
