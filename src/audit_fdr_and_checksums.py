@@ -220,6 +220,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r239 = load("exp239_q20_recipe_zone_latin_alignment.json")
     r240 = load("exp240_circumfix_case_paradigm_inversion.json")
     r241 = load("exp241_anchored_q20_recipe_avalanche_test.json")
+    r242 = load("exp242_zero_leakage_odd_even_avalanche_audit.json")
+    r243 = load("exp243_circumfix_causal_anatomy_phonotactic_vs_topic.json")
+    r244 = load("exp244_pure_root_multilingual_network_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -573,6 +576,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp240_ms408_circumfix_vs_latin_bipartite_null", "null_result", float(r240["headline_metrics"]["ms408_vs_latin_bipartite_p"])),
         ("exp240_ms408_circumfix_vs_italian_bipartite_null", "null_result", float(r240["headline_metrics"]["ms408_vs_italian_bipartite_p"])),
         ("exp241_ms408_exp239_k12_avalanche_exploratory", "exploratory", float(r241["headline_metrics"]["ms408_exp239_k12_avalanche_p"])),
+        ("exp242_ms408_zero_leakage_even_avalanche_null", "null_result", float(r242["headline_metrics"]["ms408_zero_leakage_avalanche_p"])),
+        ("exp243_circumfix_cmi_after_dialect_scribe_sec_perm", "positive_claim", float(r243["headline_metrics"]["s4_p"])),
+        ("exp243_circumfix_cmi_within_same_folio_perm", "positive_claim", float(r243["headline_metrics"]["s5_same_folio_p"])),
+        ("exp244_pure_roots_vs_abjad_latin_graphlet_perm", "positive_claim", float(r244["headline_metrics"]["best_qap_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

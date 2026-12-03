@@ -1,0 +1,77 @@
+{
+  "experiment": "Exp243_Circumfix_Causal_Anatomy_Phonotactic_vs_Topic",
+  "strata_decomposition": {
+    "S0_Unconditional": {
+      "n_informative_strata": 1,
+      "n_tokens_in_strata": 31480,
+      "raw_cmi_bits": 0.28105,
+      "null_cmi_bits": 0.00484,
+      "excess_cmi_bits": 0.27621,
+      "z_score": 583.172,
+      "perm_p": 0.00332
+    },
+    "S1_CoreEdge_Phonotactics": {
+      "n_informative_strata": 292,
+      "n_tokens_in_strata": 29118,
+      "raw_cmi_bits": 0.30075,
+      "null_cmi_bits": 0.1445,
+      "excess_cmi_bits": 0.15625,
+      "z_score": 76.567,
+      "perm_p": 0.00332
+    },
+    "S2_ExactCore_Slot": {
+      "n_informative_strata": 532,
+      "n_tokens_in_strata": 23539,
+      "raw_cmi_bits": 0.391,
+      "null_cmi_bits": 0.23157,
+      "excess_cmi_bits": 0.15944,
+      "z_score": 63.604,
+      "perm_p": 0.00332
+    },
+    "S3_ExactCore_Slot_Dialect": {
+      "n_informative_strata": 639,
+      "n_tokens_in_strata": 20697,
+      "raw_cmi_bits": 0.43031,
+      "null_cmi_bits": 0.27742,
+      "excess_cmi_bits": 0.15289,
+      "z_score": 52.189,
+      "perm_p": 0.00332
+    },
+    "S4_ExactCore_Slot_Dialect_Scribe_Section": {
+      "n_informative_strata": 847,
+      "n_tokens_in_strata": 16062,
+      "raw_cmi_bits": 0.5148,
+      "null_cmi_bits": 0.36784,
+      "excess_cmi_bits": 0.14696,
+      "z_score": 41.534,
+      "perm_p": 0.00332
+    },
+    "S5_ExactCore_SameFolio": {
+      "n_informative_strata": 969,
+      "n_tokens_in_strata": 10498,
+      "raw_cmi_bits": 0.62956,
+      "null_cmi_bits": 0.51869,
+      "excess_cmi_bits": 0.11086,
+      "z_score": 23.431,
+      "perm_p": 0.00332
+    }
+  },
+  "retention_vs_S2_CoreSlot_pct": {
+    "S3_after_Dialect_pct": 95.9,
+    "S4_after_Dialect_Scribe_Section_pct": 92.2,
+    "S5_within_SameFolio_pct": 69.5
+  },
+  "headline_metrics": {
+    "s0_uncond_excess_cmi": 0.27621,
+    "s1_phonotactic_excess_cmi": 0.15625,
+    "s2_coreslot_excess_cmi": 0.15944,
+    "s3_after_dialect_excess_cmi": 0.15289,
+    "s4_after_dialect_scribe_sec_excess_cmi": 0.14696,
+    "s4_z": 41.534,
+    "s4_p": 0.00332,
+    "s5_same_folio_excess_cmi": 0.11086,
+    "s5_same_folio_z": 23.431,
+    "s5_same_folio_p": 0.00332,
+    "s4_retention_pct": 92.2
+  }
+}

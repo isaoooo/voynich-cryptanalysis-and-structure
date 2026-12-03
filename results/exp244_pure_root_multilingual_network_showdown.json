@@ -1,0 +1,89 @@
+{
+  "experiment": "Exp244_Pure_Root_5Language_Network_Showdown",
+  "matched_tokens": 10000,
+  "ms408_pure_roots": {
+    "corpus": "MS408_Peeled_Pure_Roots",
+    "n_tokens": 10000,
+    "n_unique_roots": 1063,
+    "heaps_beta": 0.6587,
+    "hapax_type_pct": 64.16,
+    "fano_burstiness": 1.2661,
+    "root_bigram_H2": 4.809,
+    "dist_4d_to_ms408": 0.0,
+    "graphlet_qap_z_vs_ms408": 0.0,
+    "graphlet_qap_p_vs_ms408": 1.0
+  },
+  "external_languages_ranked_by_4d_dist": [
+    {
+      "corpus": "Abjad_Consonantal_Latin_Roots",
+      "n_tokens": 10000,
+      "n_unique_roots": 1899,
+      "heaps_beta": 0.5883,
+      "hapax_type_pct": 42.39,
+      "fano_burstiness": 1.1332,
+      "root_bigram_H2": 4.457,
+      "dist_4d_to_ms408": 3.217,
+      "graphlet_qap_z_vs_ms408": 9.646,
+      "graphlet_qap_p_vs_ms408": 0.00332
+    },
+    {
+      "corpus": "Latin_Celsus_4char_Roots",
+      "n_tokens": 10000,
+      "n_unique_roots": 1412,
+      "heaps_beta": 0.5186,
+      "hapax_type_pct": 34.21,
+      "fano_burstiness": 1.1762,
+      "root_bigram_H2": 4.561,
+      "dist_4d_to_ms408": 3.949,
+      "graphlet_qap_z_vs_ms408": 5.998,
+      "graphlet_qap_p_vs_ms408": 0.00332
+    },
+    {
+      "corpus": "Old_Italian_4char_Roots",
+      "n_tokens": 10000,
+      "n_unique_roots": 1807,
+      "heaps_beta": 0.5459,
+      "hapax_type_pct": 38.57,
+      "fano_burstiness": 1.0554,
+      "root_bigram_H2": 4.449,
+      "dist_4d_to_ms408": 4.22,
+      "graphlet_qap_z_vs_ms408": 7.515,
+      "graphlet_qap_p_vs_ms408": 0.00332
+    },
+    {
+      "corpus": "Chinese_Bencao_Herbal_Roots",
+      "n_tokens": 10000,
+      "n_unique_roots": 1433,
+      "heaps_beta": 0.4861,
+      "hapax_type_pct": 35.8,
+      "fano_burstiness": 1.2415,
+      "root_bigram_H2": 4.04,
+      "dist_4d_to_ms408": 5.115,
+      "graphlet_qap_z_vs_ms408": 7.302,
+      "graphlet_qap_p_vs_ms408": 0.00332
+    },
+    {
+      "corpus": "Latin_Macer_4char_Roots",
+      "n_tokens": 10000,
+      "n_unique_roots": 1469,
+      "heaps_beta": 0.4816,
+      "hapax_type_pct": 34.72,
+      "fano_burstiness": 1.0405,
+      "root_bigram_H2": 4.323,
+      "dist_4d_to_ms408": 5.242,
+      "graphlet_qap_z_vs_ms408": 8.506,
+      "graphlet_qap_p_vs_ms408": 0.00332
+    }
+  ],
+  "headline_metrics": {
+    "closest_4d_language": "Abjad_Consonantal_Latin_Roots",
+    "closest_4d_dist": 3.217,
+    "runner_up_4d_language": "Latin_Celsus_4char_Roots",
+    "runner_up_4d_dist": 3.949,
+    "best_qap_language": "Abjad_Consonantal_Latin_Roots",
+    "best_qap_z": 9.646,
+    "best_qap_p": 0.00332,
+    "ms408_root_heaps_beta": 0.6587,
+    "ms408_root_bigram_H2": 4.809
+  }
+}

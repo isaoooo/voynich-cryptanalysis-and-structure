@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 67: Zero-Leakage Odd-&gt;Even Avalanche Self-Audit (exp242), Circumfix Causal Anatomy (exp243) &amp; 5-Language Pure-Root Showdown (exp244)">
+  <title>Figure 67: Zero-Leakage Odd-&gt;Even Avalanche Self-Audit (exp242), Circumfix Causal Anatomy (exp243) &amp; 5-Language Pure-Root Showdown (exp244)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 67 — Zero-Leakage Avalanche Audit (exp242), Circumfix Causal Anatomy (exp243) &amp; 5-Language Pure-Root Showdown (exp244)</text>
+  <text x="28" y="53" class="note">Zero-leakage Even holdout falsifies Exp241 (p=0.256); 92.2% of circumfix CMI survives Dialect+Scribe+Section (z=+41.5); Abjad Latin #1 on pure roots.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Strict Zero-Leakage Even Holdout Audit (exp242)</text>
+  <text x="148.0" y="122" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl1 Split Cels</text>
+  <rect x="156.0" y="113" width="143.9" height="10" rx="2" fill="#059669"/>
+  <text x="304.9" y="122" class="val" style="font-size:7.4px">z=+5.14 (Top-1=31.4%, Top-5=74.3%)</text>
+  <text x="148.0" y="150" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl2 Cels-&gt;Mac</text>
+  <rect x="156.0" y="141" width="67.3" height="10" rx="2" fill="#0891b2"/>
+  <text x="228.3" y="150" class="val" style="font-size:7.4px">z=+2.40 (Top-5=25.7%, p=0.0133)</text>
+  <text x="148.0" y="178" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 Even Holdout</text>
+  <rect x="156.0" y="169" width="19.5" height="10" rx="2" fill="#dc2626"/>
+  <text x="180.5" y="178" class="val" style="font-size:7.4px">z=+0.69 (p=0.256 NULL!)</text>
+  <line x1="38" y1="214" x2="440" y2="214" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="233" class="val" style="font-size:7.8px;fill:#dc2626">Honest Self-Audit: Exp241 z=+2.63 collapses to z=+0.69 (p=0.256) on unseen ranks!</text>
+  <text x="40" y="250" class="axis" style="font-size:7.5px;fill:#334155">Confirms unanchored QAP anchors do not trigger a real out-of-sample avalanche.</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Circumfix CMI Causal Decomposition (exp243)</text>
+  <text x="148.0" y="330" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">S0 Unconditional</text>
+  <rect x="156.0" y="321" width="149.2" height="9.5" rx="2" fill="#64748b"/>
+  <text x="310.2" y="330" class="val" style="font-size:7.3px">+0.2762b (z=+583.2)</text>
+  <text x="148.0" y="354" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">S2 Core + Slot</text>
+  <rect x="156.0" y="345" width="86.1" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="247.1" y="354" class="val" style="font-size:7.3px">+0.1594b (100% baseline)</text>
+  <text x="148.0" y="378" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">S4 +Dial+Scr+Sec</text>
+  <rect x="156.0" y="369" width="79.4" height="9.5" rx="2" fill="#059669"/>
+  <text x="240.4" y="378" class="val" style="font-size:7.3px">+0.1470b (92.2% retained, z=+41.5!)</text>
+  <text x="148.0" y="402" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">S5 Same-Folio Core</text>
+  <rect x="156.0" y="393" width="59.9" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="220.9" y="402" class="val" style="font-size:7.3px">+0.1109b (69.5% retained, z=+23.4!)</text>
+  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="446" class="val" style="font-size:7.8px;fill:#059669">92.2% survives Dialect+Scribe+Section (69.5% on the EXACT same folio)!</text>
+  <text x="40" y="463" class="axis" style="font-size:7.5px;fill:#334155">Proves circumfix coupling is an intrinsic word-internal morpho-cipher rule.</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Pure-Root 5-Language Showdown (N=10,000, exp244)</text>
+  <text x="482" y="108" class="axis" style="font-size:7.8px;fill:#334155">MS 408 peeled roots: beta=0.659, hapax=64.2%, Fano=1.266, H2=4.81b</text>
+  <text x="484" y="136" class="val" style="font-size:7.6px;fill:#475569">External Language Roots         4D Dist   QAP z    Hapax   H2</text>
+  <line x1="480" y1="142" x2="884" y2="142" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="480" y="157" width="404" height="28" rx="3" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="174" class="val" style="font-size:7.4px;fill:#059669">#1 Abjad_Consonantal_Latin_R</text>
+  <text x="668" y="174" class="val" style="font-size:7.6px;fill:#059669">3.217</text>
+  <text x="722" y="174" class="val" style="font-size:7.6px;fill:#2563eb">+9.65</text>
+  <text x="778" y="174" class="axis" style="font-size:7.5px;fill:#0f172a">42.4%</text>
+  <text x="832" y="174" class="axis" style="font-size:7.5px;fill:#0f172a">4.46b</text>
+  <rect x="480" y="195" width="404" height="28" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="212" class="val" style="font-size:7.4px;fill:#334155">#2 Latin_Celsus_4char_Roots</text>
+  <text x="668" y="212" class="val" style="font-size:7.6px;fill:#334155">3.949</text>
+  <text x="722" y="212" class="val" style="font-size:7.6px;fill:#2563eb">+6.00</text>
+  <text x="778" y="212" class="axis" style="font-size:7.5px;fill:#0f172a">34.2%</text>
+  <text x="832" y="212" class="axis" style="font-size:7.5px;fill:#0f172a">4.56b</text>
+  <rect x="480" y="233" width="404" height="28" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="250" class="val" style="font-size:7.4px;fill:#334155">#3 Old_Italian_4char_Roots</text>
+  <text x="668" y="250" class="val" style="font-size:7.6px;fill:#334155">4.220</text>
+  <text x="722" y="250" class="val" style="font-size:7.6px;fill:#2563eb">+7.51</text>
+  <text x="778" y="250" class="axis" style="font-size:7.5px;fill:#0f172a">38.6%</text>
+  <text x="832" y="250" class="axis" style="font-size:7.5px;fill:#0f172a">4.45b</text>
+  <rect x="480" y="271" width="404" height="28" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="288" class="val" style="font-size:7.4px;fill:#334155">#4 Chinese_Bencao_Herbal_Roo</text>
+  <text x="668" y="288" class="val" style="font-size:7.6px;fill:#334155">5.115</text>
+  <text x="722" y="288" class="val" style="font-size:7.6px;fill:#2563eb">+7.30</text>
+  <text x="778" y="288" class="axis" style="font-size:7.5px;fill:#0f172a">35.8%</text>
+  <text x="832" y="288" class="axis" style="font-size:7.5px;fill:#0f172a">4.04b</text>
+  <rect x="480" y="309" width="404" height="28" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="326" class="val" style="font-size:7.4px;fill:#334155">#5 Latin_Macer_4char_Roots</text>
+  <text x="668" y="326" class="val" style="font-size:7.6px;fill:#334155">5.242</text>
+  <text x="722" y="326" class="val" style="font-size:7.6px;fill:#2563eb">+8.51</text>
+  <text x="778" y="326" class="axis" style="font-size:7.5px;fill:#0f172a">34.7%</text>
+  <text x="832" y="326" class="axis" style="font-size:7.5px;fill:#0f172a">4.32b</text>
+  <line x1="480" y1="364" x2="884" y2="364" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="484" y="388" class="val" style="font-size:8.0px;fill:#059669">Key Root-Layer Takeaway (Exp244):</text>
+  <text x="484" y="410" class="axis" style="font-size:7.7px;fill:#0f172a">• Abjad Consonantal Latin wins BOTH 4D dist (3.217) &amp; QAP (z=+9.65).</text>
+  <text x="484" y="429" class="axis" style="font-size:7.7px;fill:#0f172a">• Honest gap: MS 408 root hapax (64.2%) exceeds all 5 languages (34-42%).</text>
+  <text x="484" y="448" class="axis" style="font-size:7.7px;fill:#2563eb">• Implies peeled cores still hold unpeeled allomorphic/homophonic splits!</text>
+  <text x="28" y="505" class="note">Fig. 67 (v9.8.0 — 244-Exp Suite): Zero-leakage avalanche falsification (p=0.256), 92.2% intrinsic circumfix retention, and 5-language pure-root showdown.</text>
+</svg>

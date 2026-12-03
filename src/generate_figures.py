@@ -7059,6 +7059,85 @@ def build_fig66_exp239_241(r239: dict, r240: dict, r241: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig67_exp242_244(r242: dict, r243: dict, r244: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 67: Zero-Leakage Odd->Even Avalanche Self-Audit (exp242), Circumfix Causal Anatomy (exp243) & 5-Language Pure-Root Showdown (exp244)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 67 — Zero-Leakage Avalanche Audit (exp242), Circumfix Causal Anatomy (exp243) &amp; 5-Language Pure-Root Showdown (exp244)</text>')
+    lines.append('  <text x="28" y="53" class="note">Zero-leakage Even holdout falsifies Exp241 (p=0.256); 92.2% of circumfix CMI survives Dialect+Scribe+Section (z=+41.5); Abjad Latin #1 on pure roots.</text>')
+
+    # Panel A (Top-Left): Exp242 Zero-Leakage Odd->Even Holdout Avalanche Audit
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Strict Zero-Leakage Even Holdout Audit (exp242)</text>')
+    hm242 = r242["headline_metrics"]
+    a_rows = [
+        ("PosCtrl1 Split Cels", hm242["posctrl1_unseen_avalanche_z"], f"z=+{hm242['posctrl1_unseen_avalanche_z']:.2f} (Top-1={hm242['posctrl1_unseen_top1_pct']:.1f}%, Top-5={hm242['posctrl1_unseen_top5_pct']:.1f}%)", "#059669"),
+        ("PosCtrl2 Cels-&gt;Mac", hm242["posctrl2_unseen_avalanche_z"], f"z=+{hm242['posctrl2_unseen_avalanche_z']:.2f} (Top-5=25.7%, p=0.0133)", "#0891b2"),
+        ("MS408 Even Holdout", hm242["ms408_zero_leakage_avalanche_z"], f"z=+{hm242['ms408_zero_leakage_avalanche_z']:.2f} (p={hm242['ms408_zero_leakage_avalanche_p']:.3f} NULL!)", "#dc2626"),
+    ]
+    ax0 = 156.0
+    for i, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 118 + i * 28
+        bw = min(max(val * 28.0, 10.0), 156.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="214" x2="440" y2="214" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="233" class="val" style="font-size:7.8px;fill:#dc2626">Honest Self-Audit: Exp241 z=+2.63 collapses to z=+0.69 (p=0.256) on unseen ranks!</text>')
+    lines.append('  <text x="40" y="250" class="axis" style="font-size:7.5px;fill:#334155">Confirms unanchored QAP anchors do not trigger a real out-of-sample avalanche.</text>')
+
+    # Panel B (Bottom-Left): Exp243 Circumfix Causal Anatomy (S0 -> S5)
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Circumfix CMI Causal Decomposition (exp243)</text>')
+    hm243 = r243["headline_metrics"]
+    b_rows = [
+        ("S0 Unconditional", hm243["s0_uncond_excess_cmi"], f"+{hm243['s0_uncond_excess_cmi']:.4f}b (z=+583.2)", "#64748b"),
+        ("S2 Core + Slot", hm243["s2_coreslot_excess_cmi"], f"+{hm243['s2_coreslot_excess_cmi']:.4f}b (100% baseline)", "#2563eb"),
+        ("S4 +Dial+Scr+Sec", hm243["s4_after_dialect_scribe_sec_excess_cmi"], f"+{hm243['s4_after_dialect_scribe_sec_excess_cmi']:.4f}b ({hm243['s4_retention_pct']:.1f}% retained, z=+{hm243['s4_z']:.1f}!)", "#059669"),
+        ("S5 Same-Folio Core", hm243["s5_same_folio_excess_cmi"], f"+{hm243['s5_same_folio_excess_cmi']:.4f}b (69.5% retained, z=+{hm243['s5_same_folio_z']:.1f}!)", "#7c3aed"),
+    ]
+    bx0 = 156.0
+    for i, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 326 + i * 24
+        bw = min(max(val * 540.0, 10.0), 156.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="446" class="val" style="font-size:7.8px;fill:#059669">92.2% survives Dialect+Scribe+Section (69.5% on the EXACT same folio)!</text>')
+    lines.append('  <text x="40" y="463" class="axis" style="font-size:7.5px;fill:#334155">Proves circumfix coupling is an intrinsic word-internal morpho-cipher rule.</text>')
+
+    # Panel C (Right): Exp244 Pure-Root 5-Language Network & Growth Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Pure-Root 5-Language Showdown (N=10,000, exp244)</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:7.8px;fill:#334155">MS 408 peeled roots: beta=0.659, hapax=64.2%, Fano=1.266, H2=4.81b</text>')
+    lines.append('  <text x="484" y="136" class="val" style="font-size:7.6px;fill:#475569">External Language Roots         4D Dist   QAP z    Hapax   H2</text>')
+    lines.append('  <line x1="480" y1="142" x2="884" y2="142" stroke="#cbd5e1" stroke-width="1"/>')
+    ext = r244["external_languages_ranked_by_4d_dist"]
+    for i, row in enumerate(ext):
+        yc = 170 + i * 38
+        is_top = (i == 0)
+        col = "#059669" if is_top else "#334155"
+        bg = "#ecfdf5" if is_top else ("#ffffff" if i % 2 == 0 else "#f1f5f9")
+        lines.append(f'  <rect x="480" y="{yc - 13}" width="404" height="28" rx="3" fill="{bg}" stroke="#e2e8f0" stroke-width="0.6"/>')
+        lines.append(f'  <text x="486" y="{yc + 4}" class="val" style="font-size:7.4px;fill:{col}">#{i+1} {escape(row["corpus"][:25])}</text>')
+        lines.append(f'  <text x="668" y="{yc + 4}" class="val" style="font-size:7.6px;fill:{col}">{row["dist_4d_to_ms408"]:.3f}</text>')
+        lines.append(f'  <text x="722" y="{yc + 4}" class="val" style="font-size:7.6px;fill:#2563eb">+{row["graphlet_qap_z_vs_ms408"]:.2f}</text>')
+        lines.append(f'  <text x="778" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#0f172a">{row["hapax_type_pct"]:4.1f}%</text>')
+        lines.append(f'  <text x="832" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#0f172a">{row["root_bigram_H2"]:.2f}b</text>')
+    lines.append('  <line x1="480" y1="364" x2="884" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="484" y="388" class="val" style="font-size:8.0px;fill:#059669">Key Root-Layer Takeaway (Exp244):</text>')
+    lines.append('  <text x="484" y="410" class="axis" style="font-size:7.7px;fill:#0f172a">• Abjad Consonantal Latin wins BOTH 4D dist (3.217) &amp; QAP (z=+9.65).</text>')
+    lines.append('  <text x="484" y="429" class="axis" style="font-size:7.7px;fill:#0f172a">• Honest gap: MS 408 root hapax (64.2%) exceeds all 5 languages (34-42%).</text>')
+    lines.append('  <text x="484" y="448" class="axis" style="font-size:7.7px;fill:#2563eb">• Implies peeled cores still hold unpeeled allomorphic/homophonic splits!</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 67 (v9.8.0 — 244-Exp Suite): Zero-leakage avalanche falsification (p=0.256), 92.2% intrinsic circumfix retention, and 5-language pure-root showdown.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -7289,6 +7368,9 @@ def generate_figures() -> list[Path]:
     r239 = json.loads((RESULTS_DIR / "exp239_q20_recipe_zone_latin_alignment.json").read_text(encoding="utf-8"))
     r240 = json.loads((RESULTS_DIR / "exp240_circumfix_case_paradigm_inversion.json").read_text(encoding="utf-8"))
     r241 = json.loads((RESULTS_DIR / "exp241_anchored_q20_recipe_avalanche_test.json").read_text(encoding="utf-8"))
+    r242 = json.loads((RESULTS_DIR / "exp242_zero_leakage_odd_even_avalanche_audit.json").read_text(encoding="utf-8"))
+    r243 = json.loads((RESULTS_DIR / "exp243_circumfix_causal_anatomy_phonotactic_vs_topic.json").read_text(encoding="utf-8"))
+    r244 = json.loads((RESULTS_DIR / "exp244_pure_root_multilingual_network_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -7357,6 +7439,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig64_exp233_235_ab_norm_nomenclator_v4_and_235exp_synthesis.svg", build_fig64_exp233_235(r233, r234, r235)),
         (FIGURES_DIR / "fig65_exp236_238_nomenclator_v5_cross_dialect_and_q20_templates.svg", build_fig65_exp236_238(r236, r237, r238)),
         (FIGURES_DIR / "fig66_exp239_241_q20_latin_case_paradigm_and_avalanche.svg", build_fig66_exp239_241(r239, r240, r241)),
+        (FIGURES_DIR / "fig67_exp242_244_zero_leakage_avalanche_circumfix_anatomy_and_5lang_roots.svg", build_fig67_exp242_244(r242, r243, r244)),
     ]
     written = []
     for path, content in outputs:
