@@ -1,5 +1,5 @@
 {
-  "version": "12.3.0",
+  "version": "12.4.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -388,6 +388,9 @@
     "exp307_wilkins_d5": 3.979,
     "exp308_lc_left_lf_fold": 4.09,
     "exp309_lf_shelf_fdr_hits": 3,
-    "exp310_within_astro_lofo_auroc": 0.7161
+    "exp310_within_astro_lofo_auroc": 0.7161,
+    "exp311_lf_o_peel_or": 2.78,
+    "exp312_lf_top_after_edy_rate": 0.0693,
+    "exp313_rulebook22_oov_start_end_auroc": 0.8036
   }
 }

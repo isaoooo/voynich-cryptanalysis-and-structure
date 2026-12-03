@@ -1,0 +1,241 @@
+{
+  "experiment": "Exp311_Po_Stripped_Label_Root_To_Ring_And_Prose_Matching",
+  "same_folio_zodiac_Lz_to_Z_Rings": {
+    "raw_exact": {
+      "n_folios": 12,
+      "obs_hits": 34,
+      "total": 330,
+      "obs_rate": 0.103,
+      "null_rate": 0.09,
+      "fold": 1.14,
+      "z": 1.1,
+      "p": 0.17136572685462909
+    },
+    "o_peeled": {
+      "n_folios": 12,
+      "obs_hits": 36,
+      "total": 330,
+      "obs_rate": 0.1091,
+      "null_rate": 0.1029,
+      "fold": 1.06,
+      "z": 0.48,
+      "p": 0.35952809438112376
+    },
+    "core_stem": {
+      "n_folios": 12,
+      "obs_hits": 85,
+      "total": 272,
+      "obs_rate": 0.3125,
+      "null_rate": 0.3335,
+      "fold": 0.94,
+      "z": -1.31,
+      "p": 0.9256148770245951
+    }
+  },
+  "same_folio_pharma_Lf_to_P_Prose": {
+    "raw_exact": {
+      "n_folios": 15,
+      "obs_hits": 18,
+      "total": 203,
+      "obs_rate": 0.0887,
+      "null_rate": 0.0838,
+      "fold": 1.06,
+      "z": 0.33,
+      "p": 0.4441111777644471
+    },
+    "o_peeled": {
+      "n_folios": 15,
+      "obs_hits": 19,
+      "total": 201,
+      "obs_rate": 0.0945,
+      "null_rate": 0.0951,
+      "fold": 0.99,
+      "z": -0.04,
+      "p": 0.5812837432513497
+    },
+    "core_stem": {
+      "n_folios": 15,
+      "obs_hits": 64,
+      "total": 194,
+      "obs_rate": 0.3299,
+      "null_rate": 0.3158,
+      "fold": 1.04,
+      "z": 0.74,
+      "p": 0.28014397120575885
+    }
+  },
+  "productive_o_labelization_operator_pooled": {
+    "o_pref_n": 401,
+    "o_peel_attested_n": 200,
+    "o_peel_rate": 0.4988,
+    "non_o_n": 247,
+    "non_o_peel_attested_n": 95,
+    "non_o_peel_rate": 0.3846,
+    "odds_ratio": 1.59,
+    "fisher_p": 0.005707545240425555
+  },
+  "productive_o_labelization_by_class": {
+    "Lc": {
+      "o_pref_n": 19,
+      "o_peel_attested_n": 4,
+      "o_peel_rate": 0.2105,
+      "non_o_n": 17,
+      "non_o_peel_attested_n": 2,
+      "non_o_peel_rate": 0.1176,
+      "odds_ratio": 2.0,
+      "fisher_p": 0.661709258483452
+    },
+    "Lf": {
+      "o_pref_n": 90,
+      "o_peel_attested_n": 52,
+      "o_peel_rate": 0.5778,
+      "non_o_n": 88,
+      "non_o_peel_attested_n": 29,
+      "non_o_peel_rate": 0.3295,
+      "odds_ratio": 2.78,
+      "fisher_p": 0.000976825619653984
+    },
+    "Ln": {
+      "o_pref_n": 30,
+      "o_peel_attested_n": 23,
+      "o_peel_rate": 0.7667,
+      "non_o_n": 23,
+      "non_o_peel_attested_n": 19,
+      "non_o_peel_rate": 0.8261,
+      "odds_ratio": 0.69,
+      "fisher_p": 0.7378778376436979
+    },
+    "Lt": {
+      "o_pref_n": 36,
+      "o_peel_attested_n": 22,
+      "o_peel_rate": 0.6111,
+      "non_o_n": 13,
+      "non_o_peel_attested_n": 7,
+      "non_o_peel_rate": 0.5385,
+      "odds_ratio": 1.35,
+      "fisher_p": 0.7465870863833376
+    },
+    "Ls": {
+      "o_pref_n": 47,
+      "o_peel_attested_n": 26,
+      "o_peel_rate": 0.5532,
+      "non_o_n": 26,
+      "non_o_peel_attested_n": 9,
+      "non_o_peel_rate": 0.3462,
+      "odds_ratio": 2.34,
+      "fisher_p": 0.1415738553808394
+    },
+    "Lz": {
+      "o_pref_n": 179,
+      "o_peel_attested_n": 73,
+      "o_peel_rate": 0.4078,
+      "non_o_n": 80,
+      "non_o_peel_attested_n": 29,
+      "non_o_peel_rate": 0.3625,
+      "odds_ratio": 1.21,
+      "fisher_p": 0.5821388903432023
+    }
+  },
+  "sample_o_to_bare_pairs": [
+    {
+      "class": "Lc",
+      "label": "odory",
+      "attested_bare_stem": "dory"
+    },
+    {
+      "class": "Lc",
+      "label": "okain",
+      "attested_bare_stem": "kain"
+    },
+    {
+      "class": "Lc",
+      "label": "okolky",
+      "attested_bare_stem": "kolky"
+    },
+    {
+      "class": "Lc",
+      "label": "otold",
+      "attested_bare_stem": "told"
+    },
+    {
+      "class": "Lf",
+      "label": "odor",
+      "attested_bare_stem": "dor"
+    },
+    {
+      "class": "Lf",
+      "label": "oekey",
+      "attested_bare_stem": "ekey"
+    },
+    {
+      "class": "Lf",
+      "label": "okaiin",
+      "attested_bare_stem": "kaiin"
+    },
+    {
+      "class": "Lf",
+      "label": "okam",
+      "attested_bare_stem": "kam"
+    },
+    {
+      "class": "Lf",
+      "label": "okar",
+      "attested_bare_stem": "kar"
+    },
+    {
+      "class": "Lf",
+      "label": "okary",
+      "attested_bare_stem": "kary"
+    },
+    {
+      "class": "Lf",
+      "label": "okcheor",
+      "attested_bare_stem": "kcheor"
+    },
+    {
+      "class": "Lf",
+      "label": "okechy",
+      "attested_bare_stem": "kechy"
+    },
+    {
+      "class": "Lf",
+      "label": "okeeos",
+      "attested_bare_stem": "keeos"
+    },
+    {
+      "class": "Lf",
+      "label": "okeody",
+      "attested_bare_stem": "keody"
+    },
+    {
+      "class": "Lf",
+      "label": "okeoly",
+      "attested_bare_stem": "keoly"
+    },
+    {
+      "class": "Lf",
+      "label": "okeos",
+      "attested_bare_stem": "keos"
+    },
+    {
+      "class": "Lf",
+      "label": "okody",
+      "attested_bare_stem": "kody"
+    },
+    {
+      "class": "Lf",
+      "label": "okol",
+      "attested_bare_stem": "kol"
+    },
+    {
+      "class": "Lf",
+      "label": "okor",
+      "attested_bare_stem": "kor"
+    },
+    {
+      "class": "Lf",
+      "label": "okos",
+      "attested_bare_stem": "kos"
+    }
+  ]
+}

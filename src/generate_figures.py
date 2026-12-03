@@ -8764,6 +8764,85 @@ def build_fig89_exp308_310(r308: dict, r309: dict, r310: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig90_exp311_313(r311: dict, r312: dict, r313: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 90: 90-Figure Milestone — Productive 'o-' Labelization Operator (Exp311), Top-Shelf Ingredient Slots in Quire-20 Recipes (Exp312) & Unified 22-Rule 5-Slot Rulebook (Exp313)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 90 — 90-Figure Milestone: Productive o- Operator (Exp311), Q20 Ingredient Slots (Exp312) &amp; 22-Rule Codebook (Exp313)</text>')
+    lines.append('  <text x="28" y="53" class="note">Stripping o- reveals attested prose stems (OR=2.78 in Lf, p=9.8e-4); Lf_top ingredients repel -edy in Q20 (p=4.2e-20); 22 rules tag 100% of blind Even-Quire OOV tokens.</text>')
+
+    # Panel A (Top-Left): Exp311 Productive 'o-' Labelization Operator
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Productive o- Labelization Operator: o-Peel vs. Non-o Peel (Exp311)</text>')
+    bc = r311["productive_o_labelization_by_class"]
+    pl = r311["productive_o_labelization_operator_pooled"]
+    a_rows = [
+        ("Pooled All 6 Labels", pl["o_peel_rate"] * 100, pl["non_o_peel_rate"] * 100, "#2563eb"),
+        ("Lf Plant Parts (p=9.8e-4)", bc["Lf"]["o_peel_rate"] * 100, bc["Lf"]["non_o_peel_rate"] * 100, "#059669"),
+        ("Ls Astro Stars", bc["Ls"]["o_peel_rate"] * 100, bc["Ls"]["non_o_peel_rate"] * 100, "#d97706"),
+        ("Lz Zodiac Nymphs", bc["Lz"]["o_peel_rate"] * 100, bc["Lz"]["non_o_peel_rate"] * 100, "#7c3aed"),
+        ("Lc Pharma Jars", bc["Lc"]["o_peel_rate"] * 100, bc["Lc"]["non_o_peel_rate"] * 100, "#dc2626"),
+    ]
+    ax0 = 192.0
+    for idx, (lbl, r_o, r_no, col) in enumerate(a_rows):
+        yc = 114 + idx * 24
+        bw_o = min(max((r_o / 65.0) * 125.0, 6.0), 130.0)
+        bw_n = min(max((r_no / 65.0) * 125.0, 4.0), 130.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 7}" width="{bw_o:.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc + 1}" width="{bw_n:.1f}" height="6" rx="1.5" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{ax0 + max(bw_o, bw_n) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{r_o:.1f}% vs {r_no:.1f}%</text>')
+    lines.append('  <text x="40" y="246" class="val" style="font-size:7.3px;fill:#059669">• Pooled OR=1.59 (p=0.0057); Lf OR=2.78 (57.8% vs 33.0%, p=9.77e-4)</text>')
+    lines.append('  <text x="40" y="261" class="axis" style="font-size:7.2px;fill:#475569">• Honest Null: Same-folio o-peel echo (Zodiac p=0.36, Pharma p=0.58)</text>')
+
+    # Panel B (Top-Right): Exp312 Quire-20 Recipe Syntactic Segregation (After -edy & After aiin)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Quire-20 Recipes (S): Three-Way Syntactic Segregation (Exp312)</text>')
+    qp = r312["quire20_slot_profiles"]
+    b_rows = [
+        ("Process -edy (n=1585)", qp["Process_edy_Words"]["after_edy_rate"] * 100, qp["Process_edy_Words"]["after_aiin_rate"] * 100, "#dc2626"),
+        ("Balneo Ln (n=574)", qp["Ln_Balneo_Terms"]["after_edy_rate"] * 100, qp["Ln_Balneo_Terms"]["after_aiin_rate"] * 100, "#2563eb"),
+        ("ALL Q20 Base (11586)", qp["ALL_S_BASELINE"]["after_edy_rate"] * 100, qp["ALL_S_BASELINE"]["after_aiin_rate"] * 100, "#64748b"),
+        ("Lf_top Plants (n=693)", qp["Lf_top_Ingredients"]["after_edy_rate"] * 100, qp["Lf_top_Ingredients"]["after_aiin_rate"] * 100, "#059669"),
+    ]
+    bx0 = 626.0
+    for idx, (lbl, a_edy, a_aiin, col) in enumerate(b_rows):
+        yc = 116 + idx * 28
+        bw = min(max((a_edy / 25.0) * 130.0, 8.0), 135.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">aft_edy={a_edy:.1f}% | aft_aiin={a_aiin:.1f}%</text>')
+    lines.append('  <text x="482" y="236" class="val" style="font-size:7.3px;fill:#059669">• Lf_top repels -edy (6.9% vs 12.9% p=1.1e-6; vs -edy 21.8% p=4.2e-20)</text>')
+    lines.append('  <text x="482" y="254" class="axis" style="font-size:7.2px;fill:#475569">• Top-shelf Lf in Q20: 50.6% vs Bottom 29.9% (OR=2.40, p=0.0064)</text>')
+
+    # Panel C (Bottom Full-Width): Exp313 90-Figure Milestone 22-Rule 5-Slot Rulebook Blind Even-Quire Coverage & OOV AUROC
+    lines.append('  <rect x="24" y="282" width="872" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. 90-Figure Milestone: Unified 22-Rule 5-Slot Physical &amp; Functional Rulebook — Blind Even-Quire &amp; 100% OOV Audit (Exp313)</text>')
+    ca = r313["blind_even_quire_coverage_all"]
+    co = r313["blind_even_quire_coverage_oov_only"]
+    au = r313["rulebook22_blind_even_oov_auroc"]
+    c_rows = [
+        ("Blind Even ALL >=2 Tags", ca["pct_ge2_tags"], f'{ca["pct_ge2_tags"]:.2f}% (n={ca["n_tokens"]}, mean={ca["mean_tags_per_token"]:.2f} tags/tok)', "#059669"),
+        ("100% OOV >=2 Tags", co["pct_ge2_tags"], f'{co["pct_ge2_tags"]:.2f}% (n={co["n_tokens"]} unseen words, >=1 tag=100.0%)', "#0d9488"),
+        ("22-Rule OOV LineStart/End", au["axis1_line_start_vs_end_oov_auroc"] * 100, f'AUROC={au["axis1_line_start_vs_end_oov_auroc"]:.4f} (n={au["axis1_n_oov"]} unseen OOV tokens)', "#2563eb"),
+        ("22-Rule OOV Label/Prose", au["axis2_label_vs_prose_oov_auroc"] * 100, f'AUROC={au["axis2_label_vs_prose_oov_auroc"]:.4f} (n={au["axis2_n_oov"]} unseen OOV tokens)', "#7c3aed"),
+    ]
+    cx0 = 228.0
+    for idx, (lbl, pct, txt, col) in enumerate(c_rows):
+        yc = 330 + idx * 30
+        bw = min(max((pct / 105.0) * 210.0, 10.0), 215.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 8:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:7.5px;fill:#059669">• 17th SHA-256 CSV Ledger exported: data/ms408_90fig_5slot_physical_functional_rulebook.csv (22 replicated rules, 0 unproven plaintext words claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v12.4.0 (90-Fig Milestone): 313 experiments, 90 figures, 471 primary tests (309/313 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 59 SHA-256 data files.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -9063,6 +9142,9 @@ def generate_figures() -> list[Path]:
     r308 = json.loads((RESULTS_DIR / "exp308_pharma_jar_lc_compound_decomposition_test.json").read_text(encoding="utf-8"))
     r309 = json.loads((RESULTS_DIR / "exp309_pharma_lf_shelf_row_position_and_jar_proximity.json").read_text(encoding="utf-8"))
     r310 = json.loads((RESULTS_DIR / "exp310_celestial_stars_ls_vs_zodiac_lz_confound_controlled_audit.json").read_text(encoding="utf-8"))
+    r311 = json.loads((RESULTS_DIR / "exp311_po_stripped_label_root_to_ring_and_prose_matching.json").read_text(encoding="utf-8"))
+    r312 = json.loads((RESULTS_DIR / "exp312_pharma_top_shelf_ingredients_in_quire20_recipes.json").read_text(encoding="utf-8"))
+    r313 = json.loads((RESULTS_DIR / "exp313_90fig_milestone_unified_5slot_physical_functional_rulebook.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -9154,6 +9236,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig87_exp302_304_balneo_visuals_pharma_jars_and_semitic_vs_wilkins.svg", build_fig87_exp302_304(r302, r303, r304)),
         (FIGURES_DIR / "fig88_exp305_307_physical_label_taxonomy_jar_vs_plant_flow_and_5d_showdown.svg", build_fig88_exp305_307(r305, r306, r307)),
         (FIGURES_DIR / "fig89_exp308_310_jar_compounds_shelf_gradient_and_celestial_double_dissociation.svg", build_fig89_exp308_310(r308, r309, r310)),
+        (FIGURES_DIR / "fig90_exp311_313_90fig_milestone_o_operator_q20_ingredient_slots_and_rulebook.svg", build_fig90_exp311_313(r311, r312, r313)),
     ]
     written = []
     for path, content in outputs:

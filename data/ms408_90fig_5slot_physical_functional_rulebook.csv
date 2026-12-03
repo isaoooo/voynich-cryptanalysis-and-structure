@@ -1,0 +1,23 @@
+rule_id,slot,feature,physical_or_functional_tag,source_experiments,replicated_evidence,replicated_p,epistemic_status
+R01,Prefix,P:o,LABEL_NOMINAL_OPERATOR,"Exp310,Exp311","Ls=57.1%, Lz=66.9% vs Rings 30-39%; o-peel OR=2.78 in Lf",p=9.8e-4,REPLICATED
+R02,Prefix,P:qo,PROSE_PROCESS_BLOCK0_OPENER,"Exp286,Exp287",94.7% Block-0 coupling with -edy/-ey; depleted in Labels,p<1e-30,REPLICATED
+R03,Prefix,P:ch,BOTANICAL_HERBAL_PREFIX,"Exp282,Exp305","Enriched in Pharma Plant Parts Lf (11.2% vs 5.0%, log2OR=+1.28)",q<0.05,REPLICATED
+R04,Prefix,P:sh,PROSE_MEDIAL_OPERATIONAL,"Exp282,Exp286",Block-0 operational prefix paired with -edy/-ey,p<1e-20,REPLICATED
+R05,Prefix,P:d,BLOCK1_PRE_OPERATOR_AND_BALNEO_LN,"Exp286,Exp305",Block-1 coupling with -aiin/-ar; enriched in Balneo Ln (21.9%),q<0.05,REPLICATED
+R06,Prefix,P:NONE,LINE_MEDIAL_OR_BARE_OPERATOR,"Exp286,Exp287",Pairs strongly with Block-1 -aiin/-ar/-al,p<1e-20,REPLICATED
+R07,Gallows,G:k,APOTHECARY_JAR_AND_BALNEO_CORE,"Exp294,Exp303",Surges on Pharma Jars Lc (47.2% vs Plants 26.3%); k vs t chi2=288.5,p=0.002,REPLICATED
+R08,Gallows,G:t,HERBAL_BOTANICAL_CONTRAST_GALLOWS,Exp294,Domain-complementary to G:k (Odd->Even 28-cell r=+0.8845),p<1e-20,REPLICATED
+R09,Gallows,G:p,PARAGRAPH_INITIAL_OPENER,"Exp22,Exp294",Strong paragraph-line-1 opener marker,p<1e-30,REPLICATED
+R10,Gallows,G:f,PARAGRAPH_INITIAL_OPENER_ALT,"Exp22,Exp294",Strong paragraph-line-1 opener marker,p<1e-20,REPLICATED
+R11,Vowel,V:e,PROCESS_ZODIAC_AND_NON_HERBAL,"Exp296,Exp305,Exp310",Identical-skeleton e vs o Herbal -23.8pp (p=1.35e-8); Lz Zodiac 32.6%,p=1.4e-8,REPLICATED
+R12,Vowel,V:o,BOTANICAL_HERBAL_AND_BALNEO_TUBES,"Exp296,Exp305",Herbal +23.8pp over e; Balneo Tubes Lt 66.1% (log2OR=+1.24),q<0.05,REPLICATED
+R13,Vowel,V:a,ZODIAC_NYMPH_VS_ASTRO_STAR,"Exp305,Exp310",Zodiac Lz 23.5% vs Astro Stars Ls 5.9% (Hand-4 controlled),p=0.008,REPLICATED
+R14,Vowel,V:NONE,ASTRO_STAR_SPECIFIC_MARKER,"Exp305,Exp310",Double dissociation in Hand 4: Ls Stars 25.0% vs A_Ring 13.8% & Lz 9.0%,p=0.014,REPLICATED
+R15,RootFinal,RF:h,ASTRO_STAR_AND_BOTANICAL_FINAL,"Exp297,Exp305,Exp310",Hand-4 double dissociation: Ls Stars 19.1% vs A_Ring 10.0% & Lz 6.7%,p=0.024,REPLICATED
+R16,RootFinal,RF:k,BALNEO_PROCESS_ROOT_FINAL,"Exp293,Exp297",70-cell Odd->Even r=+0.9358; Currier B root-final z=+7.71,p<1e-20,REPLICATED
+R17,RootFinal,RF:t,HERBAL_PHARMA_ROOT_FINAL,"Exp293,Exp297",Currier A root-final topic coherence z=+10.22 (vs Latin +1.72 NS),p<1e-10,REPLICATED
+R18,Suffix,S:edy,PROCESS_PROSE_CHAIN_VERB,"Exp283,Exp284,Exp312","Currier B suffix z=+14.65; chains with -edy (21.8%), repels Lf_top (p=4.2e-20)",p=4.2e-20,REPLICATED
+R19,Suffix,S:aiin,BLOCK1_PRE_PROCESS_OPERATOR,"Exp285,Exp287",7.3x right-attaching pre-process operator; precedes Balneo Ln (17.2%),p<1e-20,REPLICATED
+R20,Suffix,S:ol,BOTANICAL_PLANT_NON_JAR_OBJECT,"Exp284,Exp303",Object/Label classifier; 10.2% on Plant Parts Lf vs 0/36 on Jars Lc,p=0.002,REPLICATED
+R21,Suffix,S:or,BOTANICAL_PLANT_NON_JAR_OBJECT,"Exp284,Exp303,Exp305","Enriched on Plant Parts Lf (8.8%, log2OR=+1.86) vs 0/36 on Jars Lc",q<0.05,REPLICATED
+R22,Suffix,S:m,LINE_FINAL_RECORD_CLOSER,"Exp30,Exp284",Sharp L-1 line-final closer step across all scribes,p<1e-30,REPLICATED

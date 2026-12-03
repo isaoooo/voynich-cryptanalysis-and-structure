@@ -1,0 +1,28 @@
+{
+  "experiment": "Exp313_90Fig_Milestone_Unified_5Slot_Physical_Functional_Rulebook",
+  "n_rules_in_ledger": 22,
+  "csv_ledger_path": "data/ms408_90fig_5slot_physical_functional_rulebook.csv",
+  "claimed_historical_plaintext_words": 0,
+  "blind_even_quire_coverage_all": {
+    "n_tokens": 19280,
+    "pct_ge1_tag": 100.0,
+    "pct_ge2_tags": 99.51,
+    "pct_ge3_tags": 61.44,
+    "mean_tags_per_token": 3.057
+  },
+  "blind_even_quire_coverage_oov_only": {
+    "n_tokens": 3836,
+    "pct_ge1_tag": 100.0,
+    "pct_ge2_tags": 98.8,
+    "pct_ge3_tags": 62.46,
+    "mean_tags_per_token": 2.905
+  },
+  "rulebook22_blind_even_oov_auroc": {
+    "axis1_line_start_vs_end_oov_auroc": 0.8036,
+    "axis1_n_oov": 1295,
+    "axis2_label_vs_prose_oov_auroc": 0.6777,
+    "axis2_n_oov": 3836,
+    "axis3_recipes_S_vs_herbal_H_oov_auroc": 0.5563,
+    "axis3_n_oov": 3122
+  }
+}

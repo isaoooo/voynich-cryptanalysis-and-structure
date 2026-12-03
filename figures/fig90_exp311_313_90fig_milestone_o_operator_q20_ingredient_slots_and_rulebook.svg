@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 90: 90-Figure Milestone — Productive &#x27;o-&#x27; Labelization Operator (Exp311), Top-Shelf Ingredient Slots in Quire-20 Recipes (Exp312) &amp; Unified 22-Rule 5-Slot Rulebook (Exp313)">
+  <title>Figure 90: 90-Figure Milestone — Productive &#x27;o-&#x27; Labelization Operator (Exp311), Top-Shelf Ingredient Slots in Quire-20 Recipes (Exp312) &amp; Unified 22-Rule 5-Slot Rulebook (Exp313)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 90 — 90-Figure Milestone: Productive o- Operator (Exp311), Q20 Ingredient Slots (Exp312) &amp; 22-Rule Codebook (Exp313)</text>
+  <text x="28" y="53" class="note">Stripping o- reveals attested prose stems (OR=2.78 in Lf, p=9.8e-4); Lf_top ingredients repel -edy in Q20 (p=4.2e-20); 22 rules tag 100% of blind Even-Quire OOV tokens.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Productive o- Labelization Operator: o-Peel vs. Non-o Peel (Exp311)</text>
+  <text x="184.0" y="118" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Pooled All 6 Labels</text>
+  <rect x="192.0" y="107" width="95.9" height="7" rx="1.5" fill="#2563eb"/>
+  <rect x="192.0" y="115" width="74.0" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="292.9" y="118" class="val" style="font-size:7.1px">49.9% vs 38.5%</text>
+  <text x="184.0" y="142" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Lf Plant Parts (p=9.8e-4)</text>
+  <rect x="192.0" y="131" width="111.1" height="7" rx="1.5" fill="#059669"/>
+  <rect x="192.0" y="139" width="63.4" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="308.1" y="142" class="val" style="font-size:7.1px">57.8% vs 33.0%</text>
+  <text x="184.0" y="166" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Ls Astro Stars</text>
+  <rect x="192.0" y="155" width="106.4" height="7" rx="1.5" fill="#d97706"/>
+  <rect x="192.0" y="163" width="66.6" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="303.4" y="166" class="val" style="font-size:7.1px">55.3% vs 34.6%</text>
+  <text x="184.0" y="190" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Lz Zodiac Nymphs</text>
+  <rect x="192.0" y="179" width="78.4" height="7" rx="1.5" fill="#7c3aed"/>
+  <rect x="192.0" y="187" width="69.7" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="275.4" y="190" class="val" style="font-size:7.1px">40.8% vs 36.2%</text>
+  <text x="184.0" y="214" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Lc Pharma Jars</text>
+  <rect x="192.0" y="203" width="40.5" height="7" rx="1.5" fill="#dc2626"/>
+  <rect x="192.0" y="211" width="22.6" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="237.5" y="214" class="val" style="font-size:7.1px">21.1% vs 11.8%</text>
+  <text x="40" y="246" class="val" style="font-size:7.3px;fill:#059669">• Pooled OR=1.59 (p=0.0057); Lf OR=2.78 (57.8% vs 33.0%, p=9.77e-4)</text>
+  <text x="40" y="261" class="axis" style="font-size:7.2px;fill:#475569">• Honest Null: Same-folio o-peel echo (Zodiac p=0.36, Pharma p=0.58)</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Quire-20 Recipes (S): Three-Way Syntactic Segregation (Exp312)</text>
+  <text x="618.0" y="120" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Process -edy (n=1585)</text>
+  <rect x="626.0" y="111" width="113.2" height="10" rx="2" fill="#dc2626"/>
+  <text x="744.2" y="120" class="val" style="font-size:7.1px">aft_edy=21.8% | aft_aiin=9.2%</text>
+  <text x="618.0" y="148" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Balneo Ln (n=574)</text>
+  <rect x="626.0" y="139" width="72.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="703.5" y="148" class="val" style="font-size:7.1px">aft_edy=13.9% | aft_aiin=17.2%</text>
+  <text x="618.0" y="176" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">ALL Q20 Base (11586)</text>
+  <rect x="626.0" y="167" width="67.0" height="10" rx="2" fill="#64748b"/>
+  <text x="698.0" y="176" class="val" style="font-size:7.1px">aft_edy=12.9% | aft_aiin=10.9%</text>
+  <text x="618.0" y="204" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Lf_top Plants (n=693)</text>
+  <rect x="626.0" y="195" width="36.0" height="10" rx="2" fill="#059669"/>
+  <text x="667.0" y="204" class="val" style="font-size:7.1px">aft_edy=6.9% | aft_aiin=12.6%</text>
+  <text x="482" y="236" class="val" style="font-size:7.3px;fill:#059669">• Lf_top repels -edy (6.9% vs 12.9% p=1.1e-6; vs -edy 21.8% p=4.2e-20)</text>
+  <text x="482" y="254" class="axis" style="font-size:7.2px;fill:#475569">• Top-shelf Lf in Q20: 50.6% vs Bottom 29.9% (OR=2.40, p=0.0064)</text>
+  <rect x="24" y="282" width="872" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. 90-Figure Milestone: Unified 22-Rule 5-Slot Physical &amp; Functional Rulebook — Blind Even-Quire &amp; 100% OOV Audit (Exp313)</text>
+  <text x="220.0" y="334" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">Blind Even ALL &gt;=2 Tags</text>
+  <rect x="228.0" y="324" width="199.0" height="12" rx="2" fill="#059669"/>
+  <text x="435.0" y="334" class="val" style="font-size:7.4px">99.51% (n=19280, mean=3.06 tags/tok)</text>
+  <text x="220.0" y="364" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">100% OOV &gt;=2 Tags</text>
+  <rect x="228.0" y="354" width="197.6" height="12" rx="2" fill="#0d9488"/>
+  <text x="433.6" y="364" class="val" style="font-size:7.4px">98.80% (n=3836 unseen words, &gt;=1 tag=100.0%)</text>
+  <text x="220.0" y="394" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">22-Rule OOV LineStart/End</text>
+  <rect x="228.0" y="384" width="160.7" height="12" rx="2" fill="#2563eb"/>
+  <text x="396.7" y="394" class="val" style="font-size:7.4px">AUROC=0.8036 (n=1295 unseen OOV tokens)</text>
+  <text x="220.0" y="424" text-anchor="end" class="axis" style="font-size:7.9px;fill:#1e293b">22-Rule OOV Label/Prose</text>
+  <rect x="228.0" y="414" width="135.5" height="12" rx="2" fill="#7c3aed"/>
+  <text x="371.5" y="424" class="val" style="font-size:7.4px">AUROC=0.6777 (n=3836 unseen OOV tokens)</text>
+  <text x="40" y="458" class="val" style="font-size:7.5px;fill:#059669">• 17th SHA-256 CSV Ledger exported: data/ms408_90fig_5slot_physical_functional_rulebook.csv (22 replicated rules, 0 unproven plaintext words claimed).</text>
+  <text x="28" y="498" class="note">v12.4.0 (90-Fig Milestone): 313 experiments, 90 figures, 471 primary tests (309/313 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 59 SHA-256 data files.</text>
+</svg>

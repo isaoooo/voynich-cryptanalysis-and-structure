@@ -1,0 +1,94 @@
+{
+  "experiment": "Exp312_Pharma_Top_Shelf_Ingredients_In_Quire20_Recipes",
+  "top_vs_bottom_shelf_recurrence_in_S": {
+    "top_only_in_S": 44,
+    "top_only_total": 87,
+    "top_rate": 0.5057,
+    "bot_only_in_S": 29,
+    "bot_only_total": 97,
+    "bot_rate": 0.299,
+    "odds_ratio": 2.4,
+    "fisher_p": 0.006413638387038234
+  },
+  "quire20_slot_profiles": {
+    "ALL_S_BASELINE": {
+      "n_tokens_in_S": 11586,
+      "mean_rel_pos": 0.5,
+      "line_init_rate": 0.1005,
+      "line_fin_rate": 0.1005,
+      "para_start_line_rate": 0.2675,
+      "after_aiin_rate": 0.1088,
+      "before_edy_rate": 0.1278,
+      "after_edy_rate": 0.1289
+    },
+    "Lf_top_Ingredients": {
+      "n_tokens_in_S": 693,
+      "mean_rel_pos": 0.4988,
+      "line_init_rate": 0.1025,
+      "line_fin_rate": 0.101,
+      "para_start_line_rate": 0.1847,
+      "after_aiin_rate": 0.1255,
+      "before_edy_rate": 0.101,
+      "after_edy_rate": 0.0693
+    },
+    "Lf_bot_RarePlants": {
+      "n_tokens_in_S": 469,
+      "mean_rel_pos": 0.5892,
+      "line_init_rate": 0.0554,
+      "line_fin_rate": 0.1557,
+      "para_start_line_rate": 0.2239,
+      "after_aiin_rate": 0.1706,
+      "before_edy_rate": 0.1002,
+      "after_edy_rate": 0.064
+    },
+    "Ln_Balneo_Terms": {
+      "n_tokens_in_S": 574,
+      "mean_rel_pos": 0.5551,
+      "line_init_rate": 0.0418,
+      "line_fin_rate": 0.0941,
+      "para_start_line_rate": 0.2021,
+      "after_aiin_rate": 0.1725,
+      "before_edy_rate": 0.1359,
+      "after_edy_rate": 0.1394
+    },
+    "Process_edy_Words": {
+      "n_tokens_in_S": 1585,
+      "mean_rel_pos": 0.5118,
+      "line_init_rate": 0.0656,
+      "line_fin_rate": 0.058,
+      "para_start_line_rate": 0.3249,
+      "after_aiin_rate": 0.0915,
+      "before_edy_rate": 0.2177,
+      "after_edy_rate": 0.2177
+    }
+  },
+  "contrasts": {
+    "Lf_top_vs_ALL_S_BASELINE": {
+      "rel_pos_diff": -0.0012,
+      "rel_pos_mwu_p": 0.9285641546146803,
+      "line_init_p": 0.8454403785316105,
+      "line_fin_p": 0.9481549816988454,
+      "after_aiin_p": 0.1687821489134252,
+      "before_edy_p": 0.03927483774946881,
+      "after_edy_p": 1.1340887459455361e-06
+    },
+    "Lf_top_vs_Process_edy": {
+      "rel_pos_diff": -0.013,
+      "rel_pos_mwu_p": 0.3711490774895809,
+      "line_init_p": 0.0035169932147095196,
+      "line_fin_p": 0.00036980438509570874,
+      "after_aiin_p": 0.015848212665060472,
+      "before_edy_p": 5.404870848348854e-12,
+      "after_edy_p": 4.194370775555227e-20
+    },
+    "Lf_top_vs_Ln_Balneo": {
+      "rel_pos_diff": -0.0563,
+      "rel_pos_mwu_p": 0.0017216236719921213,
+      "line_init_p": 3.8632480355952814e-05,
+      "line_fin_p": 0.7048226359389359,
+      "after_aiin_p": 0.020714069774846314,
+      "before_edy_p": 0.06476473462888568,
+      "after_edy_p": 4.937407737547174e-05
+    }
+  }
+}

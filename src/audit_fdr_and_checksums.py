@@ -277,6 +277,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r308 = load("exp308_pharma_jar_lc_compound_decomposition_test.json")
     r309 = load("exp309_pharma_lf_shelf_row_position_and_jar_proximity.json")
     r310 = load("exp310_celestial_stars_ls_vs_zodiac_lz_confound_controlled_audit.json")
+    r311 = load("exp311_po_stripped_label_root_to_ring_and_prose_matching.json")
+    r312 = load("exp312_pharma_top_shelf_ingredients_in_quire20_recipes.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -744,6 +746,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp309_jar_proximity_5slot_null_check", "null_result", float(r309["same_folio_jar_proximity"]["slot_5d_jaccard"]["perm_p"])),
         ("exp310_within_astro_ls_vs_rings_lofo_perm", "positive_claim", float(r310["within_astro_Ls_Stars_vs_A_Rings"]["perm_p"])),
         ("exp310_within_zodiac_lz_vs_rings_lofo_perm", "positive_claim", float(r310["within_zodiac_Lz_Nymphs_vs_Z_Rings"]["perm_p"])),
+        ("exp311_productive_o_labelization_pooled_fisher", "positive_claim", float(r311["productive_o_labelization_operator_pooled"]["fisher_p"])),
+        ("exp311_productive_o_labelization_lf_fisher", "positive_claim", float(r311["productive_o_labelization_by_class"]["Lf"]["fisher_p"])),
+        ("exp311_zodiac_o_peeled_same_folio_null_check", "null_result", float(r311["same_folio_zodiac_Lz_to_Z_Rings"]["o_peeled"]["p"])),
+        ("exp312_lf_top_vs_bot_in_recipes_S_fisher", "positive_claim", float(r312["top_vs_bottom_shelf_recurrence_in_S"]["fisher_p"])),
+        ("exp312_lf_top_repels_after_edy_vs_baseline_fisher", "positive_claim", float(r312["contrasts"]["Lf_top_vs_ALL_S_BASELINE"]["after_edy_p"])),
+        ("exp312_lf_top_repels_after_edy_vs_edy_fisher", "positive_claim", float(r312["contrasts"]["Lf_top_vs_Process_edy"]["after_edy_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

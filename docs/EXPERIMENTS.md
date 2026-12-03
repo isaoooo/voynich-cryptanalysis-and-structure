@@ -1368,3 +1368,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **100% of `Ls` (`84/84`) and `Lz` (`344/344`) are written by Davis Hand 4** (zero scribe confound). Within Hand 4, a **2-level 5-slot physical code** emerges: **Level-1 Prefix `P:o`** separates Labels from Rings (`Within-Astro LOFO AUROC = 0.7161, OOV = 0.7215, z = +6.22`; `Within-Zodiac LOFO AUROC = 0.7383, OOV = 0.7306, z = +13.46`), while **Level-2 `V:NONE` and `RF:h`** diverge in **opposite directions** from identical ring baselines (`A_Rings 13.8% / 10.0%`, `Z_Rings 13.4% / 10.8%`), surging on **Astro Stars `Ls` (`25.0% / 19.1%`)** and dropping on **Zodiac Nymphs `Lz` (`9.0% / 6.7%`)** (`0` historical plaintext words claimed).
 
 ![Figure 89 — 310-Exp Milestone: Jar Compounds, Shelf Gradient & Celestial Double Dissociation](../figures/fig89_exp308_310_jar_compounds_shelf_gradient_and_celestial_double_dissociation.svg)
+
+---
+
+### 89. 90-Figure Milestone: Productive `o-` Labelization Operator, Quire-20 Top-Shelf Ingredient Slots & Unified 22-Rule 5-Slot Codebook (`exp311`–`exp313`, `v12.4.0`)
+
+- **Productive `'o-'` Labelization Operator & Same-Folio Root Stripping (`src/exp311_po_stripped_label_root_to_ring_and_prose_matching.py`)**:
+  - Stripping the leading `'o-'` from `'o'`-prefixed labels (`len >= 4`) yields an attested Ring/Prose stem **`49.9%` (`200/401`)** of the time vs. **`38.5%` (`95/247`)** for 1-char stripping on non-`o` labels (**`OR = 1.59, p = 0.0057`**), surging inside **Pharma Plant Parts (`@Lf`)** to **`57.8%` vs. `33.0%` (`OR = 2.78, p = 9.77e-4`)**. Meanwhile, same-folio `o`-peeled and core-stem echo remains null (`Zodiac p = 0.36`, `Pharma p = 0.58`), confirming domain-lexicon sharing rather than verbatim folio captioning.
+- **Top-Shelf Pharma Ingredients Inside Quire-20 Starred Recipes (`src/exp312_pharma_top_shelf_ingredients_in_quire20_recipes.py`)**:
+  - Top-Shelf Pharma Ingredients (`Lf_top`) reappear in Quire-20 Recipes `S` at **`50.6%` vs. Bottom-Shelf `29.9%` (`OR = 2.40, p = 0.0064`)** and exhibit a clean **three-way syntactic segregation** inside `S`: `Lf_top` (`n = 693`) **strongly repels following `-edy` process verbs (`6.9%` vs. baseline `12.9%`, `p = 1.13e-6`; vs. `-edy 21.8%`, `p = 4.19e-20`)** and occupies independent boundary slots (`10.2% / 10.1%`), whereas `Ln` Balneo terms sit late (`pos = 0.555`) right after `aiin` (`17.2%`) and `-edy` process words chain with `-edy` (`21.8%`).
+- **90-Figure Milestone — Unified 22-Rule 5-Slot Physical & Functional Rulebook (`src/exp313_90fig_milestone_unified_5slot_physical_functional_rulebook.py`)**:
+  - Exports the 17th SHA-256 CSV ledger (`data/ms408_90fig_5slot_physical_functional_rulebook.csv`, `22` replicated rules, `0` unproven plaintext words claimed). Strictly on unseen Even Quires (`n = 19,280`), **`100.0%`** receive `>= 1` tag and **`99.51%`** (`98.80%` on `3,836` 100% OOV tokens) receive `>= 2` simultaneous tags (`mean = 3.06` tags/tok), achieving 22-rule-only blind OOV `AUROC = 0.8036` (LineStart/End) and `0.6777` (Label/Prose).
+
+![Figure 90 — 90-Figure Milestone: Productive o- Operator, Q20 Ingredient Slots & 22-Rule Codebook](../figures/fig90_exp311_313_90fig_milestone_o_operator_q20_ingredient_slots_and_rulebook.svg)
