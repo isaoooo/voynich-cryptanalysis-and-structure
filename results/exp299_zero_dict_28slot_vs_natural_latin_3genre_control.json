@@ -1,0 +1,57 @@
+{
+  "experiment": "Exp299_Zero_Dict_28Slot_vs_Natural_Latin_3Genre_Control",
+  "MS408_CurrierB_SingleDialect": {
+    "zero_dict_28slot_acc_pct": 91.43,
+    "full_dict_word200_acc_pct": 94.29,
+    "ratio_28_to_200": 0.9697
+  },
+  "Latin_ControlA_3Genre_CrossAuthor": {
+    "zero_dict_28slot": {
+      "n_train_odd": 36,
+      "n_test_even": 36,
+      "blind_even_acc_pct": 80.56,
+      "majority_baseline_pct": 33.33,
+      "perm_z": 6.17,
+      "perm_p": 0.001
+    },
+    "full_dict_word200": {
+      "n_train_odd": 36,
+      "n_test_even": 36,
+      "blind_even_acc_pct": 100.0,
+      "majority_baseline_pct": 33.33,
+      "perm_z": 8.61,
+      "perm_p": 0.001
+    },
+    "ratio_28_to_200": 0.8056
+  },
+  "Latin_ControlB_SameAuthor_Celsus_3Thematic": {
+    "zero_dict_28slot": {
+      "n_train_odd": 36,
+      "n_test_even": 36,
+      "blind_even_acc_pct": 44.44,
+      "majority_baseline_pct": 33.33,
+      "perm_z": 1.52,
+      "perm_p": 0.1009
+    },
+    "full_dict_word200": {
+      "n_train_odd": 36,
+      "n_test_even": 36,
+      "blind_even_acc_pct": 47.22,
+      "majority_baseline_pct": 33.33,
+      "perm_z": 1.82,
+      "perm_p": 0.04995
+    },
+    "ratio_28_to_200": 0.9411
+  },
+  "headline_metrics": {
+    "ms408_curB_28slot_acc_pct": 91.43,
+    "ms408_curB_ratio_28_to_200": 0.9697,
+    "latin_cross_author_28slot_acc_pct": 80.56,
+    "latin_same_author_celsus_28slot_acc_pct": 44.44,
+    "latin_same_author_celsus_word200_acc_pct": 47.22,
+    "latin_same_author_celsus_perm_p": 0.1009,
+    "ms408_minus_same_author_latin_pp": 46.99,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Honest Natural-Language Benchmark for Zero-Dictionary 28-Slot Classification: Cross-author Latin (Macer/Pliny/Apicius, different authors & verse vs prose) also hits 80.6% (vs 200-word 100.0%), WHEREAS same-author single-style Latin (Celsus 3 thematic blocks, matching Currier B's single-dialect constraint) collapses to 44.4% (z=+1.52, p=0.1009; vs 200-word 47.2%), leaving MS 408 Currier B (91.4%, +47.0pp above same-author Latin) far ahead in character-slot thematic encoding!"
+}

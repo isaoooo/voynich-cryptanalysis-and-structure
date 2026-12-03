@@ -1,0 +1,58 @@
+{
+  "experiment": "Exp300_300Exp_Milestone_5Slot_Code_Decoder_And_Structural_Translation",
+  "zero_shot_oov_5slot_decoder_eval": {
+    "LineStart_vs_LineEnd": {
+      "n_even_all": 4104,
+      "auroc_even_all": 0.8346,
+      "n_even_oov": 1132,
+      "auroc_even_oov_zeroshot": 0.8797
+    },
+    "DiagramLabel_vs_BodyProse": {
+      "n_even_all": 18334,
+      "auroc_even_all": 0.8131,
+      "n_even_oov": 3249,
+      "auroc_even_oov_zeroshot": 0.7915
+    },
+    "Balneo_vs_Herbal_Domain": {
+      "n_even_all": 8778,
+      "auroc_even_all": 0.7621,
+      "n_even_oov": 1398,
+      "auroc_even_oov_zeroshot": 0.6925
+    }
+  },
+  "n_exemplar_lines_exported": 30,
+  "sample_decoded_lines": [
+    {
+      "folio": "f2r",
+      "section": "H",
+      "line_num": 1,
+      "raw_eva": "kydainy ypchol daiin otchal ypchaiin ckholsy",
+      "decoded_5slot_stream": "kydainy<B0_OBJ|FIN|HRB> ypchol<B0_OBJ|INI|HRB> daiin<B1_OP|MID|HRB> otchal<B0_OBJ|FIN|GEN> ypchaiin<B0_PROC|INI|HRB> ckholsy<B0_OBJ|FIN|HRB>"
+    },
+    {
+      "folio": "f2r",
+      "section": "H",
+      "line_num": 2,
+      "raw_eva": "dorchory chkar s shor cthy cto",
+      "decoded_5slot_stream": "dorchory<B0_OTHER|FIN|GEN> chkar<B0_OBJ|FIN|BAL> s<B1_OP|FIN|HRB> shor<B0_OBJ|INI|HRB> cthy<B0_OBJ|FIN|HRB> cto<B1_OP|MID|HRB>"
+    },
+    {
+      "folio": "f2r",
+      "section": "H",
+      "line_num": 3,
+      "raw_eva": "qotaiin cthey y chor chy ydy chaiin",
+      "decoded_5slot_stream": "qotaiin<B0_PROC|MID|BAL> cthey<B0_PROC|INI|GEN> y<B1_OP|FIN|HRB> chor<B0_OBJ|FIN|HRB> chy<B0_OBJ|FIN|HRB> ydy<B0_OBJ|INI|HRB> chaiin<B0_PROC|FIN|HRB>"
+    }
+  ],
+  "headline_metrics": {
+    "oov_zeroshot_start_vs_end_auroc": 0.8797,
+    "oov_zeroshot_label_vs_prose_auroc": 0.7915,
+    "oov_zeroshot_balneo_vs_herbal_auroc": 0.6925,
+    "all_even_start_vs_end_auroc": 0.8346,
+    "all_even_balneo_vs_herbal_auroc": 0.7621,
+    "n_oov_tokens_balneo_herbal": 1398,
+    "exported_csv": "data/ms408_300exp_5slot_decoder_exemplars.csv",
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "300-Experiment Milestone 5-Slot Code Decoder: Strictly on 100% UNSEEN OOV words (count_odd == 0) in Blind Even Folios, the 5-slot character code alone predicts Line-Start vs. Line-End at AUROC=0.8797, Diagram-Label vs. Body-Prose at AUROC=0.7915, and Balneo vs. Herbal domain at AUROC=0.6925 (n=1,398 OOV tokens). Exported 30 structurally decoded exemplar lines (0 historical plaintext words claimed)."
+}

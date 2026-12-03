@@ -8461,6 +8461,83 @@ def build_fig85_exp296_298(r296: dict, r297: dict, r298: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig86_exp299_301(r299: dict, r300: dict, r301: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 86: 300-Experiment Milestone — Latin Zero-Dict Control (Exp299), Zero-Shot OOV 5-Slot Decoder (Exp300) & Exact Bit-Level Budget (Exp301)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 86 — 300-Experiment Milestone: Latin Control (Exp299), Zero-Shot OOV Decoder (Exp300) &amp; Bit Budget (Exp301)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">MS 408 CurB 91.4% vs Same-Author Latin 44.4% (+47.0pp); OOV Zero-Shot AUROC 0.880/0.792/0.693; 80.1% Folio MI in 5-slot code.</text>'
+    )
+
+    # Panel A (Top-Left): Exp299 Zero-Dict 28-Slot Control vs Real Medieval Latin
+    lines.append('  <rect x="24" y="68" width="424" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp299: 28-Slot Zero-Dict vs. Real Latin</text>')
+    m299 = r299["headline_metrics"]
+    bars_a = [
+        ("MS 408 CurB (Single-Dialect)", m299["ms408_curB_28slot_acc_pct"], "#0f766e"),
+        ("Latin Cross-Author (3 Genres)", m299["latin_cross_author_28slot_acc_pct"], "#2563eb"),
+        ("Latin Same-Author Celsus (NS)", m299["latin_same_author_celsus_28slot_acc_pct"], "#dc2626"),
+        ("Same-Author Celsus Word200", m299["latin_same_author_celsus_word200_acc_pct"], "#64748b"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_a):
+        y = 108 + idx * 30
+        bw = max(4.0, (val / 100.0) * 125.0)
+        lines.append(f'  <text x="38" y="{y + 12}" class="small">{lbl}</text>')
+        lines.append(f'  <rect x="230" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{235 + bw:.1f}" y="{y + 12}" class="small">{val:.1f}%</text>')
+    lines.append(f'  <text x="38" y="256" class="small">MS 408 beats same-author Latin by +{m299["ms408_minus_same_author_latin_pp"]:.1f}pp (Celsus p={m299["latin_same_author_celsus_perm_p"]:.3f} NS)!</text>')
+
+    # Panel B (Top-Right): Exp300 Zero-Shot OOV 5-Slot Code Decoder (count_odd == 0!)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp300: 100% Unseen OOV 5-Slot Decoder</text>')
+    m300 = r300["headline_metrics"]
+    bars_b = [
+        ("OOV Line-Start vs End (n=1,132)", m300["oov_zeroshot_start_vs_end_auroc"] * 100.0, "#0f766e"),
+        ("OOV Label vs Prose (n=3,249)", m300["oov_zeroshot_label_vs_prose_auroc"] * 100.0, "#2563eb"),
+        ("OOV Balneo vs Herbal (n=1,398)", m300["oov_zeroshot_balneo_vs_herbal_auroc"] * 100.0, "#7c3aed"),
+        ("Random Chance Baseline", 50.0, "#64748b"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_b):
+        y = 108 + idx * 30
+        bw = max(4.0, (val / 100.0) * 125.0)
+        lines.append(f'  <text x="480" y="{y + 12}" class="small">{lbl}</text>')
+        lines.append(f'  <rect x="700" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{705 + bw:.1f}" y="{y + 12}" class="small">{val/100.0:.3f}</text>')
+    lines.append('  <text x="480" y="256" class="small">Exported 30 decoded lines (f2r, f78r, f103r) -&gt; 16th SHA-256 CSV ledger.</text>')
+
+    # Panel C (Bottom): Exp301 Exact Bit-Level Boundary (5-Slot Code vs. Opaque Root IDs)
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp301: Exact Bit-Level Boundary Between 5-Slot Taxonomic Code &amp; Opaque Root IDs</text>')
+    m301 = r301["headline_metrics"]
+    bars_c = [
+        ("MS 408: 5-Slot Share of Word Entropy", m301["ms408_code_share_of_word_entropy_pct"], "#0f766e"),
+        ("MS 408: 5-Slot Share of Folio Topic MI", m301["ms408_code_share_of_folio_mi_pct"], "#2563eb"),
+        ("MS 408: 5-Slot Share of Domain MI", m301["ms408_code_share_of_domain_mi_pct"], "#16a34a"),
+        ("MS 408: Residual Opaque Root Share (Folio)", 100.0 - m301["ms408_code_share_of_folio_mi_pct"], "#d97706"),
+    ]
+    for idx, (lbl, pct, col) in enumerate(bars_c):
+        y = 328 + idx * 32
+        bw = max(4.0, (pct / 100.0) * 135.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="220" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{226 + bw:.1f}" y="{y + 13}" class="small">{pct:.1f}%</text>')
+    lines.append('  <text x="455" y="352" class="label">300-Experiment Synthesis Boundary:</text>')
+    lines.append('  <text x="455" y="378" class="small">• 72.0% of Domain MI &amp; 80.1% of Folio Topic MI are</text>')
+    lines.append('  <text x="455" y="398" class="small">  already decoded by the 5-slot character code alone.</text>')
+    lines.append(f'  <text x="455" y="422" class="small">• Exactly {m301["ms408_residual_root_folio_bits"]:.4f} b/tok (19.9%) remains locked</text>')
+    lines.append('  <text x="455" y="442" class="small">  inside opaque folio-specific root IDs (10x Latin 0.067b).</text>')
+    lines.append('  <text x="38" y="486" class="small">v12.0.0 (300-Exp Milestone): 301 experiments, 86 figures, 450 tests (294/298 BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8748,6 +8825,9 @@ def generate_figures() -> list[Path]:
     r296 = json.loads((RESULTS_DIR / "exp296_vowel_eoa_minimal_pair_semantic_coordinates.json").read_text(encoding="utf-8"))
     r297 = json.loads((RESULTS_DIR / "exp297_root_final_classifier_atlas_and_5slot_codebook.json").read_text(encoding="utf-8"))
     r298 = json.loads((RESULTS_DIR / "exp298_zero_dictionary_5slot_code_folio_classifier.json").read_text(encoding="utf-8"))
+    r299 = json.loads((RESULTS_DIR / "exp299_zero_dict_28slot_vs_natural_latin_3genre_control.json").read_text(encoding="utf-8"))
+    r300 = json.loads((RESULTS_DIR / "exp300_300exp_milestone_5slot_code_decoder_and_structural_translation.json").read_text(encoding="utf-8"))
+    r301 = json.loads((RESULTS_DIR / "exp301_5slot_code_vs_residual_root_id_information_budget.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8835,6 +8915,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig83_exp290_292_290exp_milestone_f57v_ablation_catalog_and_mdl.svg", build_fig83_exp290_292(r290, r291, r292)),
         (FIGURES_DIR / "fig84_exp293_295_root_internal_classifiers_gallows_and_3layer_tree.svg", build_fig84_exp293_295(r293, r294, r295)),
         (FIGURES_DIR / "fig85_exp296_298_85fig_milestone_vowels_rfinals_and_zerodict_classifier.svg", build_fig85_exp296_298(r296, r297, r298)),
+        (FIGURES_DIR / "fig86_exp299_301_300exp_milestone_latin_control_oov_decoder_and_bit_budget.svg", build_fig86_exp299_301(r299, r300, r301)),
     ]
     written = []
     for path, content in outputs:

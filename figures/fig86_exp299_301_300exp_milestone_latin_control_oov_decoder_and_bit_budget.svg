@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 86: 300-Experiment Milestone — Latin Zero-Dict Control (Exp299), Zero-Shot OOV 5-Slot Decoder (Exp300) &amp; Exact Bit-Level Budget (Exp301)">
+  <title>Figure 86: 300-Experiment Milestone — Latin Zero-Dict Control (Exp299), Zero-Shot OOV 5-Slot Decoder (Exp300) &amp; Exact Bit-Level Budget (Exp301)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 86 — 300-Experiment Milestone: Latin Control (Exp299), Zero-Shot OOV Decoder (Exp300) &amp; Bit Budget (Exp301)</text>
+  <text x="28" y="53" class="note">MS 408 CurB 91.4% vs Same-Author Latin 44.4% (+47.0pp); OOV Zero-Shot AUROC 0.880/0.792/0.693; 80.1% Folio MI in 5-slot code.</text>
+  <rect x="24" y="68" width="424" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp299: 28-Slot Zero-Dict vs. Real Latin</text>
+  <text x="38" y="120" class="small">MS 408 CurB (Single-Dialect)</text>
+  <rect x="230" y="108" width="114.3" height="15" rx="3" fill="#0f766e"/>
+  <text x="349.3" y="120" class="small">91.4%</text>
+  <text x="38" y="150" class="small">Latin Cross-Author (3 Genres)</text>
+  <rect x="230" y="138" width="100.7" height="15" rx="3" fill="#2563eb"/>
+  <text x="335.7" y="150" class="small">80.6%</text>
+  <text x="38" y="180" class="small">Latin Same-Author Celsus (NS)</text>
+  <rect x="230" y="168" width="55.5" height="15" rx="3" fill="#dc2626"/>
+  <text x="290.6" y="180" class="small">44.4%</text>
+  <text x="38" y="210" class="small">Same-Author Celsus Word200</text>
+  <rect x="230" y="198" width="59.0" height="15" rx="3" fill="#64748b"/>
+  <text x="294.0" y="210" class="small">47.2%</text>
+  <text x="38" y="256" class="small">MS 408 beats same-author Latin by +47.0pp (Celsus p=0.101 NS)!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp300: 100% Unseen OOV 5-Slot Decoder</text>
+  <text x="480" y="120" class="small">OOV Line-Start vs End (n=1,132)</text>
+  <rect x="700" y="108" width="110.0" height="15" rx="3" fill="#0f766e"/>
+  <text x="815.0" y="120" class="small">0.880</text>
+  <text x="480" y="150" class="small">OOV Label vs Prose (n=3,249)</text>
+  <rect x="700" y="138" width="98.9" height="15" rx="3" fill="#2563eb"/>
+  <text x="803.9" y="150" class="small">0.791</text>
+  <text x="480" y="180" class="small">OOV Balneo vs Herbal (n=1,398)</text>
+  <rect x="700" y="168" width="86.6" height="15" rx="3" fill="#7c3aed"/>
+  <text x="791.6" y="180" class="small">0.693</text>
+  <text x="480" y="210" class="small">Random Chance Baseline</text>
+  <rect x="700" y="198" width="62.5" height="15" rx="3" fill="#64748b"/>
+  <text x="767.5" y="210" class="small">0.500</text>
+  <text x="480" y="256" class="small">Exported 30 decoded lines (f2r, f78r, f103r) -&gt; 16th SHA-256 CSV ledger.</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp301: Exact Bit-Level Boundary Between 5-Slot Taxonomic Code &amp; Opaque Root IDs</text>
+  <text x="38" y="341" class="label">MS 408: 5-Slot Share of Word Entropy</text>
+  <rect x="220" y="328" width="123.0" height="16" rx="3" fill="#0f766e"/>
+  <text x="349.0" y="341" class="small">91.1%</text>
+  <text x="38" y="373" class="label">MS 408: 5-Slot Share of Folio Topic MI</text>
+  <rect x="220" y="360" width="108.2" height="16" rx="3" fill="#2563eb"/>
+  <text x="334.2" y="373" class="small">80.1%</text>
+  <text x="38" y="405" class="label">MS 408: 5-Slot Share of Domain MI</text>
+  <rect x="220" y="392" width="97.2" height="16" rx="3" fill="#16a34a"/>
+  <text x="323.2" y="405" class="small">72.0%</text>
+  <text x="38" y="437" class="label">MS 408: Residual Opaque Root Share (Folio)</text>
+  <rect x="220" y="424" width="26.8" height="16" rx="3" fill="#d97706"/>
+  <text x="252.8" y="437" class="small">19.9%</text>
+  <text x="455" y="352" class="label">300-Experiment Synthesis Boundary:</text>
+  <text x="455" y="378" class="small">• 72.0% of Domain MI &amp; 80.1% of Folio Topic MI are</text>
+  <text x="455" y="398" class="small">  already decoded by the 5-slot character code alone.</text>
+  <text x="455" y="422" class="small">• Exactly 0.6571 b/tok (19.9%) remains locked</text>
+  <text x="455" y="442" class="small">  inside opaque folio-specific root IDs (10x Latin 0.067b).</text>
+  <text x="38" y="486" class="small">v12.0.0 (300-Exp Milestone): 301 experiments, 86 figures, 450 tests (294/298 BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

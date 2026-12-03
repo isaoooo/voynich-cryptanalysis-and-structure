@@ -1,5 +1,5 @@
 {
-  "version": "11.6.0",
+  "version": "12.0.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -376,6 +376,9 @@
     "exp295_ms408_total_corr_pct": 18.03,
     "exp296_e_vs_o_herbal_diff": -0.2381,
     "exp297_rfinal_odd_even_r": 0.9358,
-    "exp298_curB_zerodict_acc_pct": 91.43
+    "exp298_curB_zerodict_acc_pct": 91.43,
+    "exp299_latin_same_author_acc_pct": 44.44,
+    "exp300_oov_start_end_auroc": 0.8797,
+    "exp301_code_folio_mi_pct": 80.12
   }
 }

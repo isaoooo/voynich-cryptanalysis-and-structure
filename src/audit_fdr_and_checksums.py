@@ -269,6 +269,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r296 = load("exp296_vowel_eoa_minimal_pair_semantic_coordinates.json")
     r297 = load("exp297_root_final_classifier_atlas_and_5slot_codebook.json")
     r298 = load("exp298_zero_dictionary_5slot_code_folio_classifier.json")
+    r299 = load("exp299_zero_dict_28slot_vs_natural_latin_3genre_control.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -720,6 +721,7 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp297_currierB_rfinal_x_domain_chi2", "positive_claim", max(float(r297["headline_metrics"]["currierB_rfinal_x_domain_p"]), 1e-300)),
         ("exp298_zero_dict_5section_blind_even_perm", "positive_claim", float(r298["headline_metrics"]["task1_5slot_perm_p"])),
         ("exp298_zero_dict_currierB_blind_even_perm", "positive_claim", float(r298["headline_metrics"]["task2_curB_5slot_perm_p"])),
+        ("exp299_same_author_latin_28slot_null_check", "null_result", float(r299["headline_metrics"]["latin_same_author_celsus_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,0 +1,45 @@
+{
+  "experiment": "Exp301_5Slot_Code_vs_Residual_Root_ID_Information_Budget",
+  "ms408_budget": {
+    "n_tokens": 32004,
+    "H_word": 10.2206,
+    "H_5slot_code": 9.3093,
+    "code_fraction_of_word_entropy_pct": 91.08,
+    "H_domain": 1.8153,
+    "I_code_domain_bits": 0.5021,
+    "I_word_domain_total_bits": 0.6974,
+    "I_residual_root_domain_bits": 0.1953,
+    "code_share_of_domain_mi_pct": 71.99,
+    "H_folio": 7.1423,
+    "I_code_folio_bits": 2.6478,
+    "I_word_folio_total_bits": 3.3049,
+    "I_residual_root_folio_bits": 0.6571,
+    "code_share_of_folio_mi_pct": 80.12
+  },
+  "latin_3genre_budget": {
+    "n_tokens": 10800,
+    "H_word": 10.6521,
+    "H_5slot_code": 10.5773,
+    "code_fraction_of_word_entropy_pct": 99.3,
+    "H_domain": 1.585,
+    "I_code_domain_bits": 1.0377,
+    "I_word_domain_total_bits": 1.0661,
+    "I_residual_root_domain_bits": 0.0284,
+    "code_share_of_domain_mi_pct": 97.34,
+    "H_folio": 6.1699,
+    "I_code_folio_bits": 3.9252,
+    "I_word_folio_total_bits": 3.9919,
+    "I_residual_root_folio_bits": 0.0668,
+    "code_share_of_folio_mi_pct": 98.33
+  },
+  "headline_metrics": {
+    "ms408_code_share_of_word_entropy_pct": 91.08,
+    "ms408_code_share_of_domain_mi_pct": 71.99,
+    "ms408_code_share_of_folio_mi_pct": 80.12,
+    "ms408_residual_root_folio_bits": 0.6571,
+    "latin_code_share_of_domain_mi_pct": 97.34,
+    "latin_code_share_of_folio_mi_pct": 98.33,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Exact Bit-Level Decipherment Budget: MS 408's 5-slot compositional character code captures 91.1% of word entropy, 72.0% of ALL word->domain mutual information (0.502/0.697 bits), and 80.1% of ALL word->folio topic information (2.648/3.305 bits), leaving exactly 0.657 bits/token locked inside opaque folio-specific root IDs (vs. Latin's 98.3%)."
+}

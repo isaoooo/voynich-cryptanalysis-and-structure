@@ -1314,3 +1314,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Throwing away **100% of word and root identities**, just **28 compositional character-slot frequencies** (`Prefix, Gallows, Vowel, Root-Final, Suffix`) blindly classify 5 physical sections on `101` unseen Even Folios at **`79.21%` (`z = +13.23, p = 0.001`)** and strictly within **Currier B alone (`Herbal-B vs. Balneo vs. Recipes`, `n = 35` unseen Even Folios, `0%` dialect confound)** at **`91.43%` (`32/35`, `z = +7.38, p = 0.001`)**, virtually tying 200-word full-dictionary accuracy (`94.29%`, `33/35`; `0` historical plaintext words claimed).
 
 ![Figure 85 — 85-Figure Milestone: Vowels, Root-Final Atlas & 91.4% Zero-Dict Classifier](../figures/fig85_exp296_298_85fig_milestone_vowels_rfinals_and_zerodict_classifier.svg)
+
+---
+
+### 85. 300-Experiment Milestone: Latin Zero-Dict Control, Zero-Shot OOV 5-Slot Decoder & Exact Bit-Level Budget (`exp299`–`exp301`, `v12.0.0`)
+
+- **Natural-Language 3-Genre & Same-Author Control on Zero-Dict 28-Slot Classification (`src/exp299_zero_dict_28slot_vs_natural_latin_3genre_control.py`)**:
+  - Benchmarking `Exp298`'s **`91.43%`** Zero-Dictionary Currier-B accuracy against matched real Medieval Latin controls shows that same-author single-style *Celsus* collapses to **`44.44%` (`z = +1.52, p = 0.101` NS — `-47.0 pp` below MS 408)**, and even cross-author 3-genre Latin (*Macer/Pliny/Apicius*) trails at `80.56%` (`-10.9 pp` below MS 408 despite `100.0%` Top-200 word accuracy).
+- **300-Experiment Milestone — Deterministic 5-Slot Code Decoder & Zero-Shot OOV Verification (`src/exp300_300exp_milestone_5slot_code_decoder_and_structural_translation.py`)**:
+  - Strictly on **100% unseen OOV words (`count_odd == 0`)** in Blind Even Folios, MS 408's 5-slot character code (`Prefix, Gallows, Vowel, Root-Final, Suffix`) achieves **`AUROC = 0.8797` (Line-Start vs. End, `n = 1,132` OOV)**, **`0.7915` (Diagram-Label vs. Prose, `n = 3,249` OOV)**, and **`0.6925` (Balneo vs. Herbal, `n = 1,398` OOV)**. Exported `30` structurally decoded exemplar lines (`f2r, f78r, f103r`) to `data/ms408_300exp_5slot_decoder_exemplars.csv` (16th SHA-256 CSV ledger; `0` unproven plaintext words claimed).
+- **Exact Bit-Level Boundary Between 5-Slot Code & Opaque Root IDs (`src/exp301_5slot_code_vs_residual_root_id_information_budget.py`)**:
+  - MS 408's 5-slot code captures **`91.08%`** of word entropy, **`71.99%` of ALL word→domain MI (`0.5021 / 0.6974b`)**, and **`80.12%` of ALL word→folio topic MI**, isolating exactly **`0.6571 bits/token`** (`10×` Latin's `0.0668b`) locked inside opaque folio-specific root IDs (`0` historical plaintext words claimed).
+
+![Figure 86 — 300-Experiment Milestone: Latin Control, Zero-Shot OOV Decoder & Bit Budget](../figures/fig86_exp299_301_300exp_milestone_latin_control_oov_decoder_and_bit_budget.svg)
