@@ -214,6 +214,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r227 = load("exp227_circumfix_inventory_and_replication.json")
     r229 = load("exp229_circumfix_functional_dissection.json")
     r230 = load("exp230_currier_b_edy_replacement_map.json")
+    r233 = load("exp233_currier_ab_unified_normalization_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -554,6 +555,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp230_currier_b_edy_drop_paired_wilcoxon", "positive_claim", float(r230["headline_metrics"]["edy_wilcoxon_p"])),
         ("exp230_currier_a_ol_replacement_wilcoxon", "positive_claim", float(r230["headline_metrics"]["top1_A_wilcoxon_p"])),
         ("exp230_currier_a_or_replacement_wilcoxon", "positive_claim", float(r230["suffix_shifts_A_minus_B"]["or"]["wilcoxon_p"])),
+        ("exp233_norm_hps_vs_celsus_graphlet_perm", "positive_claim", float(r233["headline_metrics"]["norm_hps_vs_celsus_p"])),
+        ("exp233_norm_ab_pmi_hub_spearman_null", "null_result", float(r233["headline_metrics"]["norm_ab_pmi_hub_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -6809,6 +6809,85 @@ def build_fig63_exp230_232(r230: dict, r231: dict, r232: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig64_exp233_235(r233: dict, r234: dict, r235: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 64: Currier A/B Unified Normalization (exp233), Nomenclator v1->v4 Pareto Frontier (exp234) & 235-Exp Preprint Audit (exp235)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 64 — Currier A&lt;-&gt;B Normalization (exp233), Nomenclator v1-&gt;v4 Frontier (exp234) &amp; 235-Exp Synthesis (exp235)</text>')
+    lines.append('  <text x="28" y="53" class="note">Collapsing -edy/-ol/-or/-ody lifts A&lt;-&gt;B overlap +16% &amp; Macer QAP z=+8.17; v1-&gt;v4 maps the exact Pareto trade-off between Paradox (3/3) and ECC/H2.</text>')
+
+    # Panel A (Top-Left): Exp233 Currier A<->B Jaccard Progression & Graphlet QAP
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Currier A&lt;-&gt;B Normalization Boost (exp233)</text>')
+    hm233 = r233["headline_metrics"]
+    a_rows = [
+        ("Raw Surface A&lt;-&gt;B", hm233["raw_ab_top80_jaccard"], f"Jacc={hm233['raw_ab_top80_jaccard']:.3f} ({hm233['raw_ab_shared_ge5']} shared)", "#94a3b8"),
+        ("Exp230 Norm (-ED)", hm233["norm_ab_top80_jaccard"], f"Jacc={hm233['norm_ab_top80_jaccard']:.3f} (+16.1%, {hm233['norm_ab_shared_ge5']} shared)", "#2563eb"),
+        ("Full Peeled Cores", hm233["peel_ab_top80_jaccard"], f"Jacc={hm233['peel_ab_top80_jaccard']:.3f} (1.87x raw!)", "#059669"),
+    ]
+    ax0 = 152.0
+    for i, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 118 + i * 28
+        bw = min(max(val * 340.0, 8.0), 172.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="210" x2="440" y2="210" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="40" y="230" class="val" style="font-size:7.9px;fill:#059669">Norm H+P+S Graphlet QAP: Celsus z=+{hm233["norm_hps_vs_celsus_z"]:.2f}, Macer z=+{hm233["norm_hps_vs_macer_z"]:.2f} (p=0.0033).</text>')
+    lines.append('  <text x="40" y="248" class="axis" style="font-size:7.6px;fill:#334155">Macer alignment rises from +6.85 (Exp219) to +8.17 after A/B normalization.</text>')
+
+    # Panel B (Bottom-Left): Exp235 Open CSV Ledgers & Epistemic Integrity Audit
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 4 Open CSV Ledgers &amp; Epistemic Audit (exp235)</text>')
+    ca = r235["open_csv_ledgers_audit"]
+    b_rows = [
+        ("Stem Role Lexicon", ca["data/ms408_stem_role_lexicon.csv"]["n_rows"], "569 rows x 20 cols (80% LOQO)", "#2563eb"),
+        ("6-State Hyp. Ledger", ca["data/ms408_stem_hypothesis_ledger.csv"]["n_rows"], "569 rows x 13 cols (cap 85/100)", "#3b82f6"),
+        ("Top-100 Crib Dossier", ca["data/ms408_nomenclator_crib_targets_top100.csv"]["n_rows"], "100 rows x 21 cols (r=+0.749)", "#059669"),
+        ("Top-40 Circumfix Tbl", ca["data/ms408_circumfix_paradigm_table.csv"]["n_rows"], "40 rows x 18 cols (71.8% cov)", "#7c3aed"),
+    ]
+    bx0 = 156.0
+    for i, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 326 + i * 24
+        bw = min(max(val * 0.28, 12.0), 165.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="40" y="446" class="val" style="font-size:7.9px;fill:#059669">All 4 CSV ledgers ({r235["headline_metrics"]["total_csv_rows_exported"]} rows) SHA-256 verified | 0 plaintext words claimed.</text>')
+    lines.append('  <text x="40" y="463" class="axis" style="font-size:7.6px;fill:#334155">Ready for external historical crib matching via voynich_crib_test.py.</text>')
+
+    # Panel C (Right): Exp234–235 Real-Latin Nomenclator v1 -> v4 Pareto Frontier vs MS 408
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Real-Latin Nomenclator v1 -&gt; v4 Pareto Frontier (exp234–235)</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:7.9px;fill:#334155">Tighter core compression drops Max|d| (12.5-&gt;2.6) &amp; H2, trading off Paradox</text>')
+    lines.append('  <text x="484" y="136" class="val" style="font-size:7.6px;fill:#475569">Model Generation              Paradox   5g-ECC    H2     Max|d|</text>')
+    lines.append('  <line x1="480" y1="142" x2="884" y2="142" stroke="#cbd5e1" stroke-width="1"/>')
+    pf = r235["nomenclator_v1_to_v4_pareto_frontier"]
+    for i, row in enumerate(pf):
+        yc = 168 + i * 38
+        is_ms = "MS408" in row["generation"]
+        col = "#059669" if is_ms else ("#2563eb" if row["paradox_of_3"] == 3 else "#7c3aed")
+        bg = "#ecfdf5" if is_ms else ("#ffffff" if i % 2 == 0 else "#f1f5f9")
+        lines.append(f'  <rect x="480" y="{yc - 13}" width="404" height="28" rx="3" fill="{bg}" stroke="#e2e8f0" stroke-width="0.6"/>')
+        lines.append(f'  <text x="486" y="{yc + 4}" class="val" style="font-size:7.5px;fill:{col}">{escape(row["generation"][:29])}</text>')
+        lines.append(f'  <text x="668" y="{yc + 4}" class="val" style="font-size:7.7px;fill:{col}">{row["paradox_of_3"]} / 3</text>')
+        lines.append(f'  <text x="720" y="{yc + 4}" class="axis" style="font-size:7.6px;fill:#0f172a">{row["ecc_5gram_pct"]:5.1f}%</text>')
+        lines.append(f'  <text x="778" y="{yc + 4}" class="axis" style="font-size:7.6px;fill:#0f172a">{row["char_H2"]:.2f}b</text>')
+        lines.append(f'  <text x="832" y="{yc + 4}" class="val" style="font-size:7.7px;fill:#0f172a">{row["max_abs_d"]:5.2f}</text>')
+    lines.append('  <line x1="480" y1="364" x2="884" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="484" y="388" class="val" style="font-size:8.0px;fill:#059669">Synthesis Across 235 Experiments (v9.5.0 Preprint Freeze):</text>')
+    lines.append('  <text x="484" y="410" class="axis" style="font-size:7.7px;fill:#0f172a">• 10/12 ciphers falsified; peeled cores favor Nomenclators 1.76x over tables.</text>')
+    lines.append('  <text x="484" y="429" class="axis" style="font-size:7.7px;fill:#0f172a">• MS 408 combines circumfix frames (z=+63.5), A&lt;-&gt;B -edy/-ol law, &amp; open cores.</text>')
+    lines.append('  <text x="484" y="448" class="axis" style="font-size:7.7px;fill:#0f172a">• Only MS 408 holds 3/3 Paradox + 52.6% ECC + 1.92b H2 simultaneously.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 64 (v9.5.0 — 235-Exp Preprint Freeze): Complete synthesis of A&lt;-&gt;B normalization, Nomenclator v1-&gt;v4 Pareto frontier &amp; 4 open SHA-256 CSV ledgers.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -7030,6 +7109,9 @@ def generate_figures() -> list[Path]:
     r230 = json.loads((RESULTS_DIR / "exp230_currier_b_edy_replacement_map.json").read_text(encoding="utf-8"))
     r231 = json.loads((RESULTS_DIR / "exp231_rigid_phonotactic_nomenclator_v3.json").read_text(encoding="utf-8"))
     r232 = json.loads((RESULTS_DIR / "exp232_circumfix_paradigm_export.json").read_text(encoding="utf-8"))
+    r233 = json.loads((RESULTS_DIR / "exp233_currier_ab_unified_normalization_test.json").read_text(encoding="utf-8"))
+    r234 = json.loads((RESULTS_DIR / "exp234_calibrated_nomenclator_v4_showdown.json").read_text(encoding="utf-8"))
+    r235 = json.loads((RESULTS_DIR / "exp235_unified_235exp_preprint_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -7095,6 +7177,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig61_exp224_226_prefix_align_graduation_and_circumfix_cmi.svg", build_fig61_exp224_226(r224, r225, r226)),
         (FIGURES_DIR / "fig62_exp227_229_circumfix_inventory_nomenclator_v2_and_dissection.svg", build_fig62_exp227_229(r227, r228, r229)),
         (FIGURES_DIR / "fig63_exp230_232_edy_replacement_nomenclator_v3_and_paradigm_export.svg", build_fig63_exp230_232(r230, r231, r232)),
+        (FIGURES_DIR / "fig64_exp233_235_ab_norm_nomenclator_v4_and_235exp_synthesis.svg", build_fig64_exp233_235(r233, r234, r235)),
     ]
     written = []
     for path, content in outputs:

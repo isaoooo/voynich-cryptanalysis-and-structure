@@ -1,0 +1,97 @@
+{
+  "experiment": "Exp235_Unified_235Exp_Preprint_Synthesis_Audit",
+  "six_empirical_pillars": {
+    "P1_12cipher_falsified_of_12": 10,
+    "P2_2class_closest": "CLASS11_NOMENCLATOR",
+    "P2_nomenclator_vs_notation_4d": [
+      2.479,
+      4.351
+    ],
+    "P3_circumfix_cmi_bits_given_core_slot": 0.15965,
+    "P3_circumfix_odd_even_pmi_r": 0.9213,
+    "P4_currier_b_edy_to_a_ol_or_gain_pp": [
+      17.15,
+      11.94
+    ],
+    "P4_ab_jaccard_raw_norm_peel": [
+      0.25,
+      0.2903,
+      0.4679
+    ],
+    "P5_herbal_line1_macer_vs_ms408_z": [
+      8.847,
+      0.743
+    ],
+    "P6_word_graphlet_celsus_z_and_top100_hub_r": [
+      11.462,
+      0.7492
+    ]
+  },
+  "nomenclator_v1_to_v4_pareto_frontier": [
+    {
+      "generation": "v1_Uncoupled_Fused_Latin (Exp223/225)",
+      "paradox_of_3": 3,
+      "ecc_5gram_pct": 20.0,
+      "char_H2": 2.873,
+      "max_abs_d": 12.52
+    },
+    {
+      "generation": "v2_Compact_Circumfix_Latin (Exp228)",
+      "paradox_of_3": 3,
+      "ecc_5gram_pct": 16.67,
+      "char_H2": 2.354,
+      "max_abs_d": 5.58
+    },
+    {
+      "generation": "v3_Rigid_Phonotactic_Latin (Exp231)",
+      "paradox_of_3": 2,
+      "ecc_5gram_pct": 48.75,
+      "char_H2": 1.945,
+      "max_abs_d": 2.79
+    },
+    {
+      "generation": "v4_Calibrated_Compact_Latin (Exp234)",
+      "paradox_of_3": 1,
+      "ecc_5gram_pct": 39.58,
+      "char_H2": 2.081,
+      "max_abs_d": 2.6
+    },
+    {
+      "generation": "MS408_Real_Target",
+      "paradox_of_3": 3,
+      "ecc_5gram_pct": 52.56,
+      "char_H2": 1.921,
+      "max_abs_d": 0.0
+    }
+  ],
+  "open_csv_ledgers_audit": {
+    "data/ms408_stem_role_lexicon.csv": {
+      "exists": true,
+      "n_rows": 569,
+      "n_cols": 20
+    },
+    "data/ms408_stem_hypothesis_ledger.csv": {
+      "exists": true,
+      "n_rows": 569,
+      "n_cols": 13
+    },
+    "data/ms408_nomenclator_crib_targets_top100.csv": {
+      "exists": true,
+      "n_rows": 100,
+      "n_cols": 21
+    },
+    "data/ms408_circumfix_paradigm_table.csv": {
+      "exists": true,
+      "n_rows": 40,
+      "n_cols": 18
+    }
+  },
+  "plaintext_words_claimed": 0,
+  "headline_metrics": {
+    "n_open_csv_ledgers_verified": 4,
+    "total_csv_rows_exported": 1278,
+    "best_nomenclator_ecc_pct": 48.75,
+    "best_nomenclator_max_abs_d": 2.6,
+    "plaintext_words_claimed": 0
+  }
+}

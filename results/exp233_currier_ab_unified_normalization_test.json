@@ -1,0 +1,49 @@
+{
+  "experiment": "Exp233_Currier_AB_Unified_Normalization_Test",
+  "cross_dialect_AB_bridge": {
+    "Raw_Surface_Words": {
+      "top80_jaccard": 0.25,
+      "n_shared_ge5": 195,
+      "pmi_hub_ab_r": -0.1842,
+      "pmi_hub_ab_p": 0.159
+    },
+    "Exp230_Dialect_Normalized_ED": {
+      "top80_jaccard": 0.2903,
+      "n_shared_ge5": 222,
+      "pmi_hub_ab_r": 0.0485,
+      "pmi_hub_ab_p": 0.7131
+    },
+    "Full_Peeled_Cores": {
+      "top80_jaccard": 0.4679,
+      "n_shared_ge5": 137,
+      "pmi_hub_ab_r": 0.3617,
+      "pmi_hub_ab_p": 0.004516
+    }
+  },
+  "normalized_hps_graphlet_vs_latin": {
+    "vs_Celsus_Latin": {
+      "graphlet_qap_score": 1.2156,
+      "null_mean": 0.8574,
+      "rel_z": 9.478,
+      "perm_p": 0.00332
+    },
+    "vs_Macer_Latin": {
+      "graphlet_qap_score": 1.1177,
+      "null_mean": 0.8176,
+      "rel_z": 8.171,
+      "perm_p": 0.00332
+    }
+  },
+  "headline_metrics": {
+    "raw_ab_top80_jaccard": 0.25,
+    "norm_ab_top80_jaccard": 0.2903,
+    "peel_ab_top80_jaccard": 0.4679,
+    "raw_ab_shared_ge5": 195,
+    "norm_ab_shared_ge5": 222,
+    "norm_ab_pmi_hub_r": 0.0485,
+    "norm_ab_pmi_hub_p": 0.7131,
+    "norm_hps_vs_celsus_z": 9.478,
+    "norm_hps_vs_celsus_p": 0.00332,
+    "norm_hps_vs_macer_z": 8.171
+  }
+}
