@@ -1,0 +1,53 @@
+{
+  "experiment": "Exp280",
+  "title": "280-Experiment Milestone: 3-Way Plaintext Existence Verdict (Natural Language vs. A Priori Taxonomic Code vs. Non-Plaintext Generator)",
+  "verdict": "CLOSEST_ORIGIN_CLASS_CLASS2_APRIORI_TAXONOMIC_CODE",
+  "headline_metrics": {
+    "winner_class": "Class2_APriori_Taxonomic_Code",
+    "winner_5d_dist": 4.508,
+    "runner_up_class": "Class3_NonPlaintext_SelfCitation",
+    "runner_up_5d_dist": 7.627,
+    "third_class": "Class1_NaturalLang_Nomenclator",
+    "third_5d_dist": 7.738,
+    "winner_advantage_ratio": 1.69,
+    "ms408_folio_odd_even_doc_corr_r": 0.8064,
+    "class3_nonplaintext_odd_even_doc_corr_r": 0.2002
+  },
+  "ms408_5d_profile": {
+    "label": "MS408_Real_Stage2",
+    "within_line_eff_rank": 3.02,
+    "within_line_nn_cos": 0.8328,
+    "folio_topic_eff_rank": 38.16,
+    "folio_odd_even_doc_corr_r": 0.8064,
+    "hmm_pos_slot_r2": 0.0488
+  },
+  "origin_classes_ranked": [
+    {
+      "label": "Class2_APriori_Taxonomic_Code",
+      "within_line_eff_rank": 2.6,
+      "within_line_nn_cos": 0.8489,
+      "folio_topic_eff_rank": 44.31,
+      "folio_odd_even_doc_corr_r": 0.4358,
+      "hmm_pos_slot_r2": 0.0799,
+      "std_5d_dist_to_ms408": 4.508
+    },
+    {
+      "label": "Class3_NonPlaintext_SelfCitation",
+      "within_line_eff_rank": 3.38,
+      "within_line_nn_cos": 0.8056,
+      "folio_topic_eff_rank": 49.98,
+      "folio_odd_even_doc_corr_r": 0.2002,
+      "hmm_pos_slot_r2": 0.0189,
+      "std_5d_dist_to_ms408": 7.627
+    },
+    {
+      "label": "Class1_NaturalLang_Nomenclator",
+      "within_line_eff_rank": 18.43,
+      "within_line_nn_cos": 0.5874,
+      "folio_topic_eff_rank": 50.0,
+      "folio_odd_even_doc_corr_r": 0.2721,
+      "hmm_pos_slot_r2": 0.0036,
+      "std_5d_dist_to_ms408": 7.738
+    }
+  ]
+}

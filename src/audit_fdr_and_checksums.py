@@ -251,6 +251,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r275 = load("exp275_parallel_lines_affix_swap_grammar.json")
     r276 = load("exp276_f57v_4ring_cipher_wheel_audit.json")
     r277 = load("exp277_bencao_vs_shennong_macer_celsus_genre_control.json")
+    r278 = load("exp278_f57v_13glyph_key_and_suffix_allomorph_verdict.json")
+    r279 = load("exp279_concrete_botanical_folio_crib_attack.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -664,6 +666,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp276_f57v_ring3_4fold_periodicity_perm", "positive_claim", float(r276["headline_metrics"]["best_ring_4fold_firstchar_p"])),
         ("exp276_f57v_volvelle_body_coverage_perm", "positive_claim", float(r276["headline_metrics"]["volvelle_coverage_perm_p"])),
         ("exp277_shennong_herbal_folio_qap_perm", "positive_claim", float(r277["ranked_2x2_showdown"][0]["blind_even_p"])),
+        ("exp278_suffix_edy_vs_ey_same_root_pos_mwu", "positive_claim", float(r278["suffix_pair_controlled_audits"][0]["pos_mwu_p"])),
+        ("exp278_suffix_edy_vs_ol_same_root_sec_chi2", "positive_claim", max(float(r278["suffix_pair_controlled_audits"][5]["section_p"]), 1e-300)),
+        ("exp279_botanical_latin_header_len_null_check", "null_result", float(r279["headline_metrics"]["latin_header_len_p"])),
+        ("exp279_botanical_flower_color_null_check", "null_result", float(r279["headline_metrics"]["flower_color_propagation_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

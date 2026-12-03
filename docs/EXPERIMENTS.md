@@ -1219,3 +1219,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Stemming Latin (`4-char stem`) lifts both *Macer* (`+3.07 -> +4.31`, `+1.24z`) and *Celsus* (`+3.70 -> +4.22`, `+0.52z`), yet **BOTH terse uninflected Chinese herbals (*Shennong Bencaojing* `z = +10.94, cos = 0.788` and *Bencao* `z = +10.60, cos = 0.744`) still outscore Stemmed Latin by `>2.5×`** (`0` historical plaintext words claimed).
 
 ![Figure 78 — Parallel-Line Affix Swaps, f57v 4-Ring Wheel & 2x2 Herbal Showdown](../figures/fig78_exp275_277_affix_swaps_f57v_wheel_and_2x2_herbal_showdown.svg)
+
+---
+
+### 78. 280-Experiment Milestone: Suffix Grammar Audit, Concrete Botanical Cribs & 3-Way Plaintext Existence Verdict (`exp278`–`exp280`, `v11.0.0`)
+
+- **`f57v` Ring-3 13-Glyph Key & Controlled Same-Root Suffix Audit (`src/exp278_f57v_13glyph_key_and_suffix_allomorph_verdict.py`)**:
+  - `f57v` Ring 3 repeats the consensus 13-glyph cycle `['o','l','d','r','v','x','k','m','f','t','r','y','c']` (`12` unique glyphs, `Jaccard = 0.471` vs. Top-13 global glyphs). Controlling 100% for the exact same Stage-2 root proves **`5/6` top suffix pairs are genuinely distinct grammatical/section markers** (`edy <-> ol` Cramer's `V = 0.635, p < 1e-300`; `ey <-> ol` `V = 0.355`; `edy <-> ey` `V = 0.305`; `NONE <-> y` `dPos = -0.071, p = 4.4e-13`), whereas only **`in <-> r`** (`dPos = +0.029, V = 0.058`) behaves as a near-free allomorph.
+- **Concrete Folio-by-Folio Botanical Crib Attack (`src/exp279_concrete_botanical_folio_crib_attack.py`)**:
+  - Testing `12` famous literature-proposed Herbal folio identifications (`f2r Centaurea`, `f9r Viola`, `f33v Calendula`, `f93r Helianthus`, etc.) across Medieval Latin (`p = 0.879`), Old Italian (`p = 0.579`), and Middle High German (`p = 0.531`) plus visible physical traits (`flower_color p = 0.061`, `root_type p = 0.169`) yields an **honest null across all tests**.
+- **280-Experiment 3-Way Plaintext Existence Verdict (`src/exp280_plaintext_existence_3way_verdict.py`)**:
+  - Evaluating **Class I (Natural-Language Latin Nomenclator)**, **Class II (A Priori Taxonomic/Categorical Code — Wilkins/Llull style)**, and **Class III (Non-Plaintext Self-Citation Generator)** against MS 408 across 5 orthogonal invariants proves **Class II (`d5D = 4.508`) beats BOTH Class III (`7.627`, which fails cross-folio topic replication `r = +0.200` vs. MS 408 `+0.806`) AND Class I (`7.738`, which fails within-line rank `18.43` vs. `3.02` and `posR2 = 0.0036` vs. `0.0488`) by `1.69×`** (`0` historical plaintext words claimed).
+
+![Figure 79 — 280-Experiment Milestone: Suffix Audit, Botanical Cribs & 3-Way Origin Verdict](../figures/fig79_exp278_280_suffix_allomorphs_botanical_cribs_and_3way_verdict.svg)

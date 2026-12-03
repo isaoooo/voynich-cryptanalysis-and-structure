@@ -1,0 +1,153 @@
+{
+  "experiment": "Exp278",
+  "title": "f57v Ring-3 13-Glyph Key Anatomy & Top-6 Suffix-Swap Semantic vs. Free-Allomorph Verdict",
+  "verdict": "2_OF_6_POS_DISTINCT_AND_5_OF_6_SEC_DISTINCT_SUFFIX_PAIRS",
+  "headline_metrics": {
+    "f57v_ring3_unique_in_13cycle": 12,
+    "f57v_ring3_top13_global_jacc": 0.4706,
+    "f57v_ring3_top13_init_jacc": 0.4706,
+    "f57v_ring3_top13_final_jacc": 0.3889,
+    "n_suffix_pairs_pos_distinct_ge005": 2,
+    "n_suffix_pairs_sec_distinct_v_ge010": 5,
+    "mean_same_root_ctx_cosine_across_6pairs": 0.5142
+  },
+  "f57v_ring3_consensus_13cycle": [
+    "o",
+    "l",
+    "d",
+    "r",
+    "v",
+    "x",
+    "k",
+    "m",
+    "f",
+    "t",
+    "r",
+    "y",
+    "c"
+  ],
+  "f57v_ring3_overlaps": {
+    "top13_global": {
+      "n_shared": 8,
+      "jaccard": 0.4706,
+      "only_in_ring3": [
+        "f",
+        "m",
+        "v",
+        "x"
+      ]
+    },
+    "top13_word_initial": {
+      "n_shared": 8,
+      "jaccard": 0.4706,
+      "only_in_ring3": [
+        "f",
+        "m",
+        "v",
+        "x"
+      ]
+    },
+    "top13_word_final": {
+      "n_shared": 7,
+      "jaccard": 0.3889,
+      "only_in_ring3": [
+        "c",
+        "f",
+        "t",
+        "v",
+        "x"
+      ]
+    },
+    "top13_stage2_root": {
+      "n_shared": 7,
+      "jaccard": 0.3889,
+      "only_in_ring3": [
+        "d",
+        "l",
+        "r",
+        "v",
+        "x"
+      ]
+    }
+  },
+  "suffix_pair_controlled_audits": [
+    {
+      "pair": "edy <-> ey",
+      "n_controlled_same_roots": 22,
+      "mean_pos_A": 0.485,
+      "mean_pos_B": 0.4396,
+      "pos_diff_A_minus_B": 0.0454,
+      "pos_mwu_p": 1.262e-08,
+      "section_chi2": 477.29,
+      "section_cramers_v": 0.3053,
+      "section_p": 3.972e-103,
+      "mean_same_root_ctx_cosine": 0.5536,
+      "verdict": "DISTINCT_POSITIONAL_OR_SECTION_GRAMMAR"
+    },
+    {
+      "pair": "in <-> r",
+      "n_controlled_same_roots": 12,
+      "mean_pos_A": 0.4957,
+      "mean_pos_B": 0.4665,
+      "pos_diff_A_minus_B": 0.0292,
+      "pos_mwu_p": 0.01729,
+      "section_chi2": 9.91,
+      "section_cramers_v": 0.0578,
+      "section_p": 0.01934,
+      "mean_same_root_ctx_cosine": 0.5714,
+      "verdict": "NEAR_SYNONYMOUS_FREE_ALLOMORPH"
+    },
+    {
+      "pair": "ol <-> or",
+      "n_controlled_same_roots": 21,
+      "mean_pos_A": 0.4268,
+      "mean_pos_B": 0.405,
+      "pos_diff_A_minus_B": 0.0218,
+      "pos_mwu_p": 0.01709,
+      "section_chi2": 33.53,
+      "section_cramers_v": 0.1087,
+      "section_p": 2.486e-07,
+      "mean_same_root_ctx_cosine": 0.54,
+      "verdict": "DISTINCT_POSITIONAL_OR_SECTION_GRAMMAR"
+    },
+    {
+      "pair": "ey <-> ol",
+      "n_controlled_same_roots": 24,
+      "mean_pos_A": 0.4373,
+      "mean_pos_B": 0.4165,
+      "pos_diff_A_minus_B": 0.0208,
+      "pos_mwu_p": 0.02625,
+      "section_chi2": 557.64,
+      "section_cramers_v": 0.355,
+      "section_p": 1.531e-120,
+      "mean_same_root_ctx_cosine": 0.5266,
+      "verdict": "DISTINCT_POSITIONAL_OR_SECTION_GRAMMAR"
+    },
+    {
+      "pair": "NONE <-> y",
+      "n_controlled_same_roots": 23,
+      "mean_pos_A": 0.5098,
+      "mean_pos_B": 0.5808,
+      "pos_diff_A_minus_B": -0.071,
+      "pos_mwu_p": 4.408e-13,
+      "section_chi2": 76.26,
+      "section_cramers_v": 0.1424,
+      "section_p": 1.947e-16,
+      "mean_same_root_ctx_cosine": 0.4234,
+      "verdict": "DISTINCT_POSITIONAL_OR_SECTION_GRAMMAR"
+    },
+    {
+      "pair": "edy <-> ol",
+      "n_controlled_same_roots": 15,
+      "mean_pos_A": 0.4874,
+      "mean_pos_B": 0.4298,
+      "pos_diff_A_minus_B": 0.0575,
+      "pos_mwu_p": 1.85e-09,
+      "section_chi2": 1713.31,
+      "section_cramers_v": 0.635,
+      "section_p": 0.0,
+      "mean_same_root_ctx_cosine": 0.4704,
+      "verdict": "DISTINCT_POSITIONAL_OR_SECTION_GRAMMAR"
+    }
+  ]
+}

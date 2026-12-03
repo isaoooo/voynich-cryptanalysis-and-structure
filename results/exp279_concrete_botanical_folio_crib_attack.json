@@ -1,0 +1,147 @@
+{
+  "experiment": "Exp279",
+  "title": "Concrete Folio-by-Folio Botanical Crib Attack (12 Famous Herbal Folios x Latin/Italian/MHG & Physical Traits)",
+  "verdict": "CONCRETE_BOTANICAL_NAME_AND_TRAIT_CRIBS_TEST_NULL",
+  "headline_metrics": {
+    "n_famous_botanical_folios": 12,
+    "latin_header_len_r": 0.0492,
+    "latin_header_len_p": 0.8794,
+    "italian_header_len_p": 0.5791,
+    "mhg_header_len_p": 0.5309,
+    "flower_color_propagation_p": 0.06094,
+    "root_type_propagation_p": 0.16883,
+    "min_p_across_all_botanical_tests": 0.06094
+  },
+  "name_length_tests": {
+    "Latin": {
+      "header_len_spearman_r": 0.0492,
+      "header_len_p": 0.8794,
+      "spec_root_vs_cons_len_r": 0.0778,
+      "spec_root_vs_cons_len_p": 0.81
+    },
+    "Old_Italian": {
+      "header_len_spearman_r": 0.1784,
+      "header_len_p": 0.5791,
+      "spec_root_vs_cons_len_r": -0.1978,
+      "spec_root_vs_cons_len_p": 0.5378
+    },
+    "Middle_High_German": {
+      "header_len_spearman_r": -0.2011,
+      "header_len_p": 0.5309,
+      "spec_root_vs_cons_len_r": -0.3829,
+      "spec_root_vs_cons_len_p": 0.2192
+    }
+  },
+  "physical_trait_propagation": {
+    "flower_color": {
+      "same_trait_tfidf_cos": 0.1132,
+      "diff_trait_tfidf_cos": 0.0922,
+      "diff": 0.0211,
+      "perm_p": 0.06094
+    },
+    "root_type": {
+      "same_trait_tfidf_cos": 0.1015,
+      "diff_trait_tfidf_cos": 0.0918,
+      "diff": 0.0097,
+      "perm_p": 0.16883
+    }
+  },
+  "folio_crib_dossier": [
+    {
+      "folio": "f2r",
+      "proposed_latin": "centaurea",
+      "header_word": "kydainy",
+      "top_specific_stage2_root": "an",
+      "flower_color": "blue",
+      "root_type": "fibrous"
+    },
+    {
+      "folio": "f3v",
+      "proposed_latin": "hellebore",
+      "header_word": "koaiin",
+      "top_specific_stage2_root": "ofyt",
+      "flower_color": "green",
+      "root_type": "tuberous"
+    },
+    {
+      "folio": "f9r",
+      "proposed_latin": "viola",
+      "header_word": "tydlo",
+      "top_specific_stage2_root": "oko",
+      "flower_color": "blue",
+      "root_type": "fibrous"
+    },
+    {
+      "folio": "f17r",
+      "proposed_latin": "smilax",
+      "header_word": "fshody",
+      "top_specific_stage2_root": "ofck",
+      "flower_color": "blue",
+      "root_type": "fibrous"
+    },
+    {
+      "folio": "f25v",
+      "proposed_latin": "mentha",
+      "header_word": "poeeaiin",
+      "top_specific_stage2_root": "eai",
+      "flower_color": "green",
+      "root_type": "fibrous"
+    },
+    {
+      "folio": "f29v",
+      "proposed_latin": "tamus",
+      "header_word": "kooiin",
+      "top_specific_stage2_root": "cti",
+      "flower_color": "green",
+      "root_type": "tuberous"
+    },
+    {
+      "folio": "f33v",
+      "proposed_latin": "calendula",
+      "header_word": "tar",
+      "top_specific_stage2_root": "cy",
+      "flower_color": "yellow",
+      "root_type": "fibrous"
+    },
+    {
+      "folio": "f36v",
+      "proposed_latin": "hypericum",
+      "header_word": "pchar",
+      "top_specific_stage2_root": "fofo",
+      "flower_color": "yellow",
+      "root_type": "fibrous"
+    },
+    {
+      "folio": "f41v",
+      "proposed_latin": "cyclamen",
+      "header_word": "keeredal",
+      "top_specific_stage2_root": "fk",
+      "flower_color": "red",
+      "root_type": "tuberous"
+    },
+    {
+      "folio": "f49v",
+      "proposed_latin": "ricinus",
+      "header_word": "f",
+      "top_specific_stage2_root": "okeo",
+      "flower_color": "green",
+      "root_type": "tuberous"
+    },
+    {
+      "folio": "f51v",
+      "proposed_latin": "papaver",
+      "header_word": "poshody",
+      "top_specific_stage2_root": "ochock",
+      "flower_color": "red",
+      "root_type": "fibrous"
+    },
+    {
+      "folio": "f93r",
+      "proposed_latin": "helianthus",
+      "header_word": "kodshol",
+      "top_specific_stage2_root": "tchc",
+      "flower_color": "yellow",
+      "root_type": "tuberous"
+    }
+  ]
+}

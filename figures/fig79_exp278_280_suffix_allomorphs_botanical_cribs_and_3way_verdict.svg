@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 79 (280-Experiment Milestone): Suffix Allomorph Audit (exp278), Concrete Botanical Cribs (exp279) &amp; 3-Way Plaintext Existence Verdict (exp280)">
+  <title>Figure 79 (280-Experiment Milestone): Suffix Allomorph Audit (exp278), Concrete Botanical Cribs (exp279) &amp; 3-Way Plaintext Existence Verdict (exp280)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 79 (280-Exp Milestone) — Suffix Audit (exp278), Botanical Cribs (exp279) &amp; 3-Way Origin Verdict (exp280)</text>
+  <text x="28" y="53" class="note">5/6 suffix pairs are distinct grammar (edy&lt;-&gt;ol V=0.635); 12 famous plant cribs test null; A Priori Taxonomic Code beats Natural Lang &amp; Non-Plaintext 1.69x!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp278: Same-Root Suffix Section Cramer V (6 Pairs)</text>
+  <text x="38" y="114" class="label">edy / ol (n=15)</text>
+  <rect x="195" y="102" width="127.0" height="14" rx="3" fill="#0f766e"/>
+  <text x="328.0" y="114" class="small">V=0.635 (dPos +0.058)</text>
+  <text x="38" y="138" class="label">ey / ol (n=24)</text>
+  <rect x="195" y="126" width="71.0" height="14" rx="3" fill="#0f766e"/>
+  <text x="272.0" y="138" class="small">V=0.355 (dPos +0.021)</text>
+  <text x="38" y="162" class="label">edy / ey (n=22)</text>
+  <rect x="195" y="150" width="61.1" height="14" rx="3" fill="#0f766e"/>
+  <text x="262.1" y="162" class="small">V=0.305 (dPos +0.045)</text>
+  <text x="38" y="186" class="label">NONE / y (n=23)</text>
+  <rect x="195" y="174" width="28.5" height="14" rx="3" fill="#0f766e"/>
+  <text x="229.5" y="186" class="small">V=0.142 (dPos -0.071)</text>
+  <text x="38" y="210" class="label">ol / or (n=21)</text>
+  <rect x="195" y="198" width="21.7" height="14" rx="3" fill="#0f766e"/>
+  <text x="222.7" y="210" class="small">V=0.109 (dPos +0.022)</text>
+  <text x="38" y="234" class="label">in / r (n=12)</text>
+  <rect x="195" y="222" width="11.6" height="14" rx="3" fill="#94a3b8"/>
+  <text x="212.6" y="234" class="small">V=0.058 (dPos +0.029)</text>
+  <text x="38" y="256" class="small">5/6 pairs are distinct grammar; ONLY in/r is near-free allomorph. Ring 3: 12 unique glyphs.</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp279: 12 Famous Botanical Cribs (All p-values &gt; 0.05)</text>
+  <text x="480" y="117" class="label">Latin Plant Name Len</text>
+  <rect x="655" y="104" width="140.7" height="16" rx="3" fill="#94a3b8"/>
+  <text x="801.7" y="117" class="small">p=0.879</text>
+  <text x="480" y="145" class="label">Old Italian Plant Name</text>
+  <rect x="655" y="132" width="92.7" height="16" rx="3" fill="#94a3b8"/>
+  <text x="753.7" y="145" class="small">p=0.579</text>
+  <text x="480" y="173" class="label">Mid High German Name</text>
+  <rect x="655" y="160" width="84.9" height="16" rx="3" fill="#94a3b8"/>
+  <text x="745.9" y="173" class="small">p=0.531</text>
+  <text x="480" y="201" class="label">Root-Type Propagation</text>
+  <rect x="655" y="188" width="27.0" height="16" rx="3" fill="#ea580c"/>
+  <text x="688.0" y="201" class="small">p=0.169</text>
+  <text x="480" y="229" class="label">Flower-Color Prop.</text>
+  <rect x="655" y="216" width="9.8" height="16" rx="3" fill="#d97706"/>
+  <text x="670.8" y="229" class="small">p=0.061</text>
+  <text x="480" y="256" class="small">Honest null: literature plant names &amp; visible flower/root traits do not match header/TF-IDF.</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp280 (280-Exp Milestone): 3-Way Plaintext Existence Verdict — 5D Standardized Distance to MS 408</text>
+  <text x="38" y="341" class="label">Class2 APriori Taxonomic Code</text>
+  <rect x="215" y="328" width="70.1" height="18" rx="3" fill="#0f766e"/>
+  <text x="291.1" y="341" class="small">d5D=4.51 | lineRank=2.6, fol_r=+0.44, posR2=0.080</text>
+  <text x="38" y="383" class="label">Class3 NonPlaintext SelfCitation</text>
+  <rect x="215" y="370" width="118.6" height="18" rx="3" fill="#ea580c"/>
+  <text x="339.6" y="383" class="small">d5D=7.63 | lineRank=3.38, fol_r=+0.20, posR2=0.019</text>
+  <text x="38" y="425" class="label">Class1 NaturalLang Nomenclator</text>
+  <rect x="215" y="412" width="120.4" height="18" rx="3" fill="#dc2626"/>
+  <text x="341.4" y="425" class="small">d5D=7.74 | lineRank=18.43, fol_r=+0.27, posR2=0.004</text>
+  <text x="38" y="466" class="label">MS 408 Target: lineRank=3.02 | nn=0.833 | folRank=38.16 | Odd-&gt;Even fol_r=+0.806 | posR2=0.049</text>
+  <text x="38" y="486" class="small">Verdict: Class II (A Priori Taxonomic Code) beats Class III (Non-Plaintext, fol_r=0.20 FAIL) &amp; Class I (Natural Lang, lineRank=18.4 FAIL) by 1.69x!</text>
+</svg>

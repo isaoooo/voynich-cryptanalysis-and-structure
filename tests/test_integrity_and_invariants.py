@@ -296,6 +296,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg",
             "figures/fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg",
             "figures/fig78_exp275_277_affix_swaps_f57v_wheel_and_2x2_herbal_showdown.svg",
+            "figures/fig79_exp278_280_suffix_allomorphs_botanical_cribs_and_3way_verdict.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -380,6 +381,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg",
             "figures/fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg",
             "figures/fig78_exp275_277_affix_swaps_f57v_wheel_and_2x2_herbal_showdown.svg",
+            "figures/fig79_exp278_280_suffix_allomorphs_botanical_cribs_and_3way_verdict.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1327,6 +1329,12 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r276["headline_metrics"]["volvelle_coverage_z"], 4.0)
         r277 = json.loads((ROOT / "results/exp277_bencao_vs_shennong_macer_celsus_genre_control.json").read_text(encoding="utf-8"))
         self.assertGreater(r277["headline_metrics"]["shennong_z"], 8.0)
+        r278 = json.loads((ROOT / "results/exp278_f57v_13glyph_key_and_suffix_allomorph_verdict.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(r278["headline_metrics"]["n_suffix_pairs_sec_distinct_v_ge010"], 4)
+        r279 = json.loads((ROOT / "results/exp279_concrete_botanical_folio_crib_attack.json").read_text(encoding="utf-8"))
+        self.assertEqual(r279["headline_metrics"]["n_famous_botanical_folios"], 12)
+        r280 = json.loads((ROOT / "results/exp280_plaintext_existence_3way_verdict.json").read_text(encoding="utf-8"))
+        self.assertEqual(r280["headline_metrics"]["winner_class"], "Class2_APriori_Taxonomic_Code")
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

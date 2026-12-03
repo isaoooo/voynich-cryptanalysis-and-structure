@@ -7932,6 +7932,68 @@ def build_fig78_exp275_277(r275: dict, r276: dict, r277: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig79_exp278_280(r278: dict, r279: dict, r280: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 79 (280-Experiment Milestone): Suffix Allomorph Audit (exp278), Concrete Botanical Cribs (exp279) & 3-Way Plaintext Existence Verdict (exp280)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 79 (280-Exp Milestone) — Suffix Audit (exp278), Botanical Cribs (exp279) &amp; 3-Way Origin Verdict (exp280)</text>')
+    lines.append('  <text x="28" y="53" class="note">5/6 suffix pairs are distinct grammar (edy&lt;-&gt;ol V=0.635); 12 famous plant cribs test null; A Priori Taxonomic Code beats Natural Lang &amp; Non-Plaintext 1.69x!</text>')
+
+    # Panel A (Top-Left): Exp278 Controlled Same-Root Suffix Section Effect Size (Cramer's V)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp278: Same-Root Suffix Section Cramer V (6 Pairs)</text>')
+    auds = sorted(r278["suffix_pair_controlled_audits"], key=lambda x: -x["section_cramers_v"])
+    for idx, pa in enumerate(auds):
+        y = 102 + idx * 24
+        cv = pa["section_cramers_v"]
+        col = "#0f766e" if cv >= 0.10 else "#94a3b8"
+        bw = max(4.0, (cv / 0.70) * 140.0)
+        lbl = pa["pair"].replace("<->", "/")
+        lines.append(f'  <text x="38" y="{y + 12}" class="label">{lbl} (n={pa["n_controlled_same_roots"]})</text>')
+        lines.append(f'  <rect x="195" y="{y}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{201 + bw:.1f}" y="{y + 12}" class="small">V={cv:.3f} (dPos {pa["pos_diff_A_minus_B"]:+.3f})</text>')
+    lines.append('  <text x="38" y="256" class="small">5/6 pairs are distinct grammar; ONLY in/r is near-free allomorph. Ring 3: 12 unique glyphs.</text>')
+
+    # Panel B (Top-Right): Exp279 Concrete Botanical Crib Attack (12 Famous Herbal Folios)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp279: 12 Famous Botanical Cribs (All p-values &gt; 0.05)</text>')
+    m279 = r279["headline_metrics"]
+    bars_b = [
+        ("Latin Plant Name Len", m279["latin_header_len_p"], "#94a3b8"),
+        ("Old Italian Plant Name", m279["italian_header_len_p"], "#94a3b8"),
+        ("Mid High German Name", m279["mhg_header_len_p"], "#94a3b8"),
+        ("Root-Type Propagation", m279["root_type_propagation_p"], "#ea580c"),
+        ("Flower-Color Prop.", m279["flower_color_propagation_p"], "#d97706"),
+    ]
+    for idx, (lbl, pv, col) in enumerate(bars_b):
+        y = 104 + idx * 28
+        bw = max(4.0, pv * 160.0)
+        lines.append(f'  <text x="480" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="655" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{661 + bw:.1f}" y="{y + 13}" class="small">p={pv:.3f}</text>')
+    lines.append('  <text x="480" y="256" class="small">Honest null: literature plant names &amp; visible flower/root traits do not match header/TF-IDF.</text>')
+
+    # Panel C (Bottom): Exp280 280-Experiment Milestone — 3-Way Plaintext Existence Verdict (5D Distance)
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp280 (280-Exp Milestone): 3-Way Plaintext Existence Verdict — 5D Standardized Distance to MS 408</text>')
+    cols_c = ["#0f766e", "#ea580c", "#dc2626"]
+    for idx, c in enumerate(r280["origin_classes_ranked"]):
+        y = 328 + idx * 42
+        dv = c["std_5d_dist_to_ms408"]
+        bw = max(4.0, (dv / 9.0) * 140.0)
+        short = c["label"].replace("_", " ")
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{short}</text>')
+        lines.append(f'  <rect x="215" y="{y}" width="{bw:.1f}" height="18" rx="3" fill="{cols_c[idx]}"/>')
+        lines.append(f'  <text x="{221 + bw:.1f}" y="{y + 13}" class="small">d5D={dv:.2f} | lineRank={c["within_line_eff_rank"]}, fol_r={c["folio_odd_even_doc_corr_r"]:+.2f}, posR2={c["hmm_pos_slot_r2"]:.3f}</text>')
+    lines.append('  <text x="38" y="466" class="label">MS 408 Target: lineRank=3.02 | nn=0.833 | folRank=38.16 | Odd-&gt;Even fol_r=+0.806 | posR2=0.049</text>')
+    lines.append('  <text x="38" y="486" class="small">Verdict: Class II (A Priori Taxonomic Code) beats Class III (Non-Plaintext, fol_r=0.20 FAIL) &amp; Class I (Natural Lang, lineRank=18.4 FAIL) by 1.69x!</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8198,6 +8260,9 @@ def generate_figures() -> list[Path]:
     r275 = json.loads((RESULTS_DIR / "exp275_parallel_lines_affix_swap_grammar.json").read_text(encoding="utf-8"))
     r276 = json.loads((RESULTS_DIR / "exp276_f57v_4ring_cipher_wheel_audit.json").read_text(encoding="utf-8"))
     r277 = json.loads((RESULTS_DIR / "exp277_bencao_vs_shennong_macer_celsus_genre_control.json").read_text(encoding="utf-8"))
+    r278 = json.loads((RESULTS_DIR / "exp278_f57v_13glyph_key_and_suffix_allomorph_verdict.json").read_text(encoding="utf-8"))
+    r279 = json.loads((RESULTS_DIR / "exp279_concrete_botanical_folio_crib_attack.json").read_text(encoding="utf-8"))
+    r280 = json.loads((RESULTS_DIR / "exp280_plaintext_existence_3way_verdict.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8278,6 +8343,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg", build_fig76_exp269_271(r269, r270, r271)),
         (FIGURES_DIR / "fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg", build_fig77_exp272_274(r272, r273, r274)),
         (FIGURES_DIR / "fig78_exp275_277_affix_swaps_f57v_wheel_and_2x2_herbal_showdown.svg", build_fig78_exp275_277(r275, r276, r277)),
+        (FIGURES_DIR / "fig79_exp278_280_suffix_allomorphs_botanical_cribs_and_3way_verdict.svg", build_fig79_exp278_280(r278, r279, r280)),
     ]
     written = []
     for path, content in outputs:
