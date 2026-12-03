@@ -1,0 +1,143 @@
+{
+  "experiment": "Exp259",
+  "title": "Solving the Top-80 NN Cosine = 0.761 Mystery: Natural Languages vs. Slot-Template & Lookup-Table Codes",
+  "verdict": "CLOSEST_TO_HYBRID_4SLOT_TEMPLATE_LATIN",
+  "headline_metrics": {
+    "ms408_stage2_nn_cosine": 0.8328,
+    "ms408_stage2_eff_rank": 3.02,
+    "ms408_stage2_top3_svd_var": 0.8606,
+    "ms408_raw_nn_cosine": 0.6936,
+    "ms408_raw_eff_rank": 11.15,
+    "closest_benchmark": "Hybrid_4Slot_Template_Latin",
+    "closest_4d_dist": 1.37,
+    "runner_up_benchmark": "LookupTable_4Slot_Code",
+    "runner_up_4d_dist": 1.401,
+    "natural_languages_mean_4d_dist": 4.182,
+    "slot_template_lookup_mean_4d_dist": 2.035,
+    "top10_twins_mean_folio_jaccard": 0.8
+  },
+  "ms408_stage2": {
+    "label": "MS408_Stage2_Roots",
+    "mean_top80_nn_cosine": 0.8328,
+    "frac_twins_ge_080": 0.65,
+    "frac_twins_ge_085": 0.475,
+    "context_eff_rank": 3.02,
+    "top3_svd_var_share": 0.8606
+  },
+  "ms408_raw": {
+    "label": "MS408_Raw_Tokens",
+    "mean_top80_nn_cosine": 0.6936,
+    "frac_twins_ge_080": 0.1375,
+    "frac_twins_ge_085": 0.025,
+    "context_eff_rank": 11.15,
+    "top3_svd_var_share": 0.6481
+  },
+  "benchmarks_ranked": [
+    {
+      "label": "Hybrid_4Slot_Template_Latin",
+      "mean_top80_nn_cosine": 0.9803,
+      "frac_twins_ge_080": 1.0,
+      "frac_twins_ge_085": 1.0,
+      "context_eff_rank": 4.79,
+      "top3_svd_var_share": 0.7572,
+      "std_4d_dist_to_ms408_stage2": 1.37
+    },
+    {
+      "label": "LookupTable_4Slot_Code",
+      "mean_top80_nn_cosine": 0.9787,
+      "frac_twins_ge_080": 1.0,
+      "frac_twins_ge_085": 1.0,
+      "context_eff_rank": 4.84,
+      "top3_svd_var_share": 0.7507,
+      "std_4d_dist_to_ms408_stage2": 1.401
+    },
+    {
+      "label": "LookupTable_8Slot_Code",
+      "mean_top80_nn_cosine": 0.9946,
+      "frac_twins_ge_080": 1.0,
+      "frac_twins_ge_085": 1.0,
+      "context_eff_rank": 8.12,
+      "top3_svd_var_share": 0.49,
+      "std_4d_dist_to_ms408_stage2": 3.334
+    },
+    {
+      "label": "Natural_Latin_Celsus",
+      "mean_top80_nn_cosine": 0.591,
+      "frac_twins_ge_080": 0.025,
+      "frac_twins_ge_085": 0.025,
+      "context_eff_rank": 18.2,
+      "top3_svd_var_share": 0.5265,
+      "std_4d_dist_to_ms408_stage2": 3.948
+    },
+    {
+      "label": "Natural_Old_Italian",
+      "mean_top80_nn_cosine": 0.6317,
+      "frac_twins_ge_080": 0.0,
+      "frac_twins_ge_085": 0.0,
+      "context_eff_rank": 18.51,
+      "top3_svd_var_share": 0.5112,
+      "std_4d_dist_to_ms408_stage2": 4.02
+    },
+    {
+      "label": "Natural_Classical_Chinese_Bencao",
+      "mean_top80_nn_cosine": 0.5691,
+      "frac_twins_ge_080": 0.025,
+      "frac_twins_ge_085": 0.0,
+      "context_eff_rank": 21.54,
+      "top3_svd_var_share": 0.4715,
+      "std_4d_dist_to_ms408_stage2": 4.577
+    }
+  ],
+  "top10_ms408_twins_folio_overlap": [
+    {
+      "pair": "ch <-> sh",
+      "context_cosine": 0.975,
+      "folio_jaccard": 0.942
+    },
+    {
+      "pair": "ca <-> ch",
+      "context_cosine": 0.965,
+      "folio_jaccard": 0.978
+    },
+    {
+      "pair": "ok <-> ot",
+      "context_cosine": 0.96,
+      "folio_jaccard": 0.803
+    },
+    {
+      "pair": "ot <-> ch",
+      "context_cosine": 0.96,
+      "folio_jaccard": 0.835
+    },
+    {
+      "pair": "of <-> ca",
+      "context_cosine": 0.954,
+      "folio_jaccard": 0.92
+    },
+    {
+      "pair": "fok <-> ok",
+      "context_cosine": 0.952,
+      "folio_jaccard": 0.649
+    },
+    {
+      "pair": "af <-> of",
+      "context_cosine": 0.951,
+      "folio_jaccard": 0.729
+    },
+    {
+      "pair": "che <-> ch",
+      "context_cosine": 0.949,
+      "folio_jaccard": 0.826
+    },
+    {
+      "pair": "ai <-> of",
+      "context_cosine": 0.939,
+      "folio_jaccard": 0.803
+    },
+    {
+      "pair": "fot <-> fok",
+      "context_cosine": 0.937,
+      "folio_jaccard": 0.511
+    }
+  ]
+}

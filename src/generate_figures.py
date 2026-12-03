@@ -7455,6 +7455,79 @@ def build_fig71_exp254_256(r254: dict, r255: dict, r256: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig72_exp257_259(r257: dict, r258: dict, r259: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 72: 50-Word Codebook Inversion (exp257), Pharma-to-Herbal/Recipes Transfer (exp258) & Rank-3 Context Collapse (exp259)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 72 — Codebook Inversion (exp257), Pharma-&gt;Recipes Transfer (exp258) &amp; Rank-3 Context Collapse (exp259)</text>')
+    lines.append('  <text x="28" y="53" class="note">50-word Latin codebook inversion fails blind (z=+1.07 vs PosCtrl +6.62); Pharma labels hit 100% Recipes (p=0.002); Stage-2 context EffRank=3.02 vs NatLang 18-22!</text>')
+
+    # Panel A (Top-Left): Exp257 50-Word Codebook Inversion (Blind Even Bigram Z)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp257: 50-Word Codebook Inversion (Blind Even z)</text>')
+    m257 = r257["headline_metrics"]
+    bars_a = [
+        ("PosCtrl Opaque Latin (22% T1)", m257["posctrl_blind_even_bigram_z"], "#16a34a"),
+        ("MS 408 -> Latin Bigram z", m257["ms408_blind_even_bigram_z"], "#dc2626"),
+        ("MS 408 -> Latin 5-Zone z", m257["ms408_blind_even_zone_z"], "#ea580c"),
+    ]
+    for idx, (lbl, zv, col) in enumerate(bars_a):
+        y = 112 + idx * 44
+        bw = max(4.0, (zv / 7.5) * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="210" y="{y}" width="{bw:.1f}" height="18" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{216 + bw:.1f}" y="{y + 13}" class="small">z = +{zv:.2f}</text>')
+    lines.append(f'  <text x="38" y="256" class="small">Unanchored 50-word codebook inversion vs continuous Latin prose tests null (p={m257["ms408_blind_even_bigram_p"]:.3f}).</text>')
+
+    # Panel B (Top-Right): Exp258 Pharma Jar Labels -> Herbal Specificity vs Recipes Presence
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp258: Pharma Labels (n=67) -&gt; Herbal vs Recipes</text>')
+    m258 = r258["headline_metrics"]
+    bars_b = [
+        ("Pharma Label -> Q20 Recipes", m258["pharma_label_recipes_s_presence_rate"], "#0f766e"),
+        ("Matched Ctrl -> Q20 Recipes", m258["matched_ctrl_recipes_s_presence_rate"], "#64748b"),
+        ("Pharma Herbal Max-Folio Share", m258["pharma_label_mean_herbal_max_share"], "#7c3aed"),
+        ("Matched Ctrl Max-Folio Share", m258["matched_ctrl_mean_herbal_max_share"], "#94a3b8"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_b):
+        y = 108 + idx * 34
+        bw = max(4.0, val * 180.0)
+        lines.append(f'  <text x="480" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="665" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{671 + bw:.1f}" y="{y + 13}" class="small">{val*100:.1f}%</text>')
+    lines.append(f'  <text x="480" y="256" class="small">100.0% of Pharma labels enter Q20 Recipes (p={m258["recipes_s_enrichment_perm_p"]}) yet are NOT 1-folio species (p=0.526).</text>')
+
+    # Panel C (Bottom): Exp259 Context SVD Effective Rank & Top-80 NN Cosine (Natural Languages vs 4-Slot Templates)
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp259: Context Effective Rank (80x160 SVD) &amp; Top-80 NN Cosine — MS 408 vs. Languages &amp; 4-Slot Codes</text>')
+    ms_s2 = r259["ms408_stage2"]
+    bmap = {b["label"]: b for b in r259["benchmarks_ranked"]}
+    rows_c = [
+        ("MS 408 Stage-2 Roots", ms_s2["context_eff_rank"], ms_s2["mean_top80_nn_cosine"], "#0f766e"),
+        ("Hybrid 4-Slot Template (#1)", bmap["Hybrid_4Slot_Template_Latin"]["context_eff_rank"], bmap["Hybrid_4Slot_Template_Latin"]["mean_top80_nn_cosine"], "#7c3aed"),
+        ("LookupTable 4-Slot Code (#2)", bmap["LookupTable_4Slot_Code"]["context_eff_rank"], bmap["LookupTable_4Slot_Code"]["mean_top80_nn_cosine"], "#6366f1"),
+        ("Natural Latin (Celsus)", bmap["Natural_Latin_Celsus"]["context_eff_rank"], bmap["Natural_Latin_Celsus"]["mean_top80_nn_cosine"], "#2563eb"),
+        ("Natural Classical Chinese", bmap["Natural_Classical_Chinese_Bencao"]["context_eff_rank"], bmap["Natural_Classical_Chinese_Bencao"]["mean_top80_nn_cosine"], "#d97706"),
+    ]
+    lines.append('  <text x="230" y="325" class="small">Context EffRank (0..25)</text>')
+    lines.append('  <text x="510" y="325" class="small">Top-80 NN Context Cosine (0..1)</text>')
+    for idx, (lbl, er, nnc, col) in enumerate(rows_c):
+        y = 334 + idx * 28
+        bw1 = max(4.0, (er / 25.0) * 120.0)
+        bw2 = max(4.0, nnc * 220.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="230" y="{y}" width="{bw1:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{236 + bw1:.1f}" y="{y + 13}" class="small">{er:.2f}</text>')
+        lines.append(f'  <rect x="510" y="{y}" width="{bw2:.1f}" height="16" rx="3" fill="{col}" opacity="0.72"/>')
+        lines.append(f'  <text x="{516 + bw2:.1f}" y="{y + 13}" class="small">{nnc:.3f}</text>')
+    lines.append('  <text x="38" y="486" class="small">Breakthrough: 86.1% of MS 408 Stage-2 context variance collapses into 3 SVD axes (EffRank=3.02), matching 4-slot template/lookup codes 3x closer than natural languages!</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -7700,6 +7773,9 @@ def generate_figures() -> list[Path]:
     r254 = json.loads((RESULTS_DIR / "exp254_syllable_abbreviation_block_lm_decoder.json").read_text(encoding="utf-8"))
     r255 = json.loads((RESULTS_DIR / "exp255_rosetta_4domain_csp_recipe_decoder.json").read_text(encoding="utf-8"))
     r256 = json.loads((RESULTS_DIR / "exp256_pmi_gap_homophone_polysemy_diagnostic.json").read_text(encoding="utf-8"))
+    r257 = json.loads((RESULTS_DIR / "exp257_rosetta_codebook_inversion_vs_latin.json").read_text(encoding="utf-8"))
+    r258 = json.loads((RESULTS_DIR / "exp258_pharma_jar_to_herbal_folio_1to1_cribs.json").read_text(encoding="utf-8"))
+    r259 = json.loads((RESULTS_DIR / "exp259_nn_cosine_symmetry_language_vs_lookup_table.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -7773,6 +7849,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig69_exp248_250_stage2_validation_triple_attack_and_250exp_milestone.svg", build_fig69_exp248_250(r248, r249, r250)),
         (FIGURES_DIR / "fig70_exp251_253_stage2_phrases_balneo_bridges_and_network_verdict.svg", build_fig70_exp251_253(r251, r252, r253)),
         (FIGURES_DIR / "fig71_exp254_256_syllable_falsification_rosetta_csp_and_pmi_gap.svg", build_fig71_exp254_256(r254, r255, r256)),
+        (FIGURES_DIR / "fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg", build_fig72_exp257_259(r257, r258, r259)),
     ]
     written = []
     for path, content in outputs:

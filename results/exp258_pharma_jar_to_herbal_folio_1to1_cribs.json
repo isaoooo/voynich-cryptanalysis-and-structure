@@ -1,0 +1,69 @@
+{
+  "experiment": "Exp258",
+  "title": "Pharma Jar/Root Labels x Herbal Plant Folios: 1-to-1 Physical Botanical Crib Triangulation",
+  "verdict": "PHARMA_LABELS_SPAN_BROAD_HERBAL_AND_ENRICH_RECIPES_30_SPECIFIC_CRIBS_EXPORTED",
+  "headline_metrics": {
+    "n_unique_pharma_label_roots": 138,
+    "n_pharma_label_roots_in_herbal_ge3": 67,
+    "pharma_label_mean_herbal_max_share": 0.1265,
+    "matched_ctrl_mean_herbal_max_share": 0.1298,
+    "herbal_specificity_mwu_two_sided_p": 0.5259,
+    "pharma_label_mean_hhi": 0.0899,
+    "matched_ctrl_mean_hhi": 0.0931,
+    "pharma_label_recipes_s_presence_rate": 1.0,
+    "matched_ctrl_recipes_s_presence_rate": 0.8507,
+    "recipes_s_enrichment_perm_p": 0.002,
+    "n_specific_1to1_cribs_exported": 4
+  },
+  "top15_pharma_label_to_herbal_folio_cribs": [
+    {
+      "stage2_root": "ofchc",
+      "pharma_label_n": 1,
+      "top_pharma_folio": "f100v",
+      "herbal_total_n": 4,
+      "herbal_unique_folios": 3,
+      "top_herbal_folio": "f34v",
+      "top_herbal_folio_n": 2,
+      "herbal_max_folio_share": 0.5,
+      "herbal_hhi": 0.375,
+      "recipes_q20_n": 6
+    },
+    {
+      "stage2_root": "cfhe",
+      "pharma_label_n": 1,
+      "top_pharma_folio": "f88v",
+      "herbal_total_n": 6,
+      "herbal_unique_folios": 5,
+      "top_herbal_folio": "f96r",
+      "top_herbal_folio_n": 2,
+      "herbal_max_folio_share": 0.3333,
+      "herbal_hhi": 0.2222,
+      "recipes_q20_n": 1
+    },
+    {
+      "stage2_root": "yf",
+      "pharma_label_n": 1,
+      "top_pharma_folio": "f102v1",
+      "herbal_total_n": 7,
+      "herbal_unique_folios": 6,
+      "top_herbal_folio": "f34r",
+      "top_herbal_folio_n": 2,
+      "herbal_max_folio_share": 0.2857,
+      "herbal_hhi": 0.1837,
+      "recipes_q20_n": 5
+    },
+    {
+      "stage2_root": "eoct",
+      "pharma_label_n": 1,
+      "top_pharma_folio": "f88v",
+      "herbal_total_n": 4,
+      "herbal_unique_folios": 4,
+      "top_herbal_folio": "f8r",
+      "top_herbal_folio_n": 1,
+      "herbal_max_folio_share": 0.25,
+      "herbal_hhi": 0.25,
+      "recipes_q20_n": 2
+    }
+  ],
+  "exported_csv": "data/ms408_pharma_label_to_herbal_folio_cribs.csv"
+}

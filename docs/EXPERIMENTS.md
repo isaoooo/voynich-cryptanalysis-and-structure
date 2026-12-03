@@ -1128,3 +1128,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Comparing token-matched Celsus Latin (`pmi_r = 0.9353`, `NN cos = 0.5179`) under Homophone Splitting (`1:2`–`1:3`), Polysemous Merging (`2:1`–`3:1`), and Line-Internal Scrambling (`50%`–`100%`) against MS 408 Stage-2 (`pmi_r = 0.6932`, `top50_enr = 1.141`, `NN cos = 0.7605`) shows Line-Scrambling (`50%–100%`) is closest in PMI/enrichment while MS 408's `NN cos = 0.7605` (`ch/sh = 0.954, ca/ch = 0.939`) exceeds every Latin model (`0.456–0.535`). Merging the top `15` Odd-Folio high-cosine pairs (`Stage-2H`) **drops** blind Even PMI `r` (`0.6932 -> 0.5546, -0.1386`), falsifying naive distributional homophone merging.
 
 ![Figure 71 — Syllable-Block Falsification, 4-Domain Rosetta CSP & PMI-Gap Diagnostic](../figures/fig71_exp254_256_syllable_falsification_rosetta_csp_and_pmi_gap.svg)
+
+---
+
+### 71. Codebook Inversion, Pharma→Recipes 100% Transfer & Rank-3 Context Collapse (`exp257`–`exp259`, `v10.3.0`)
+
+- **50-Word Role+Zone+Bigram Codebook Inversion vs. Medieval Latin Recipes (`src/exp257_rosetta_codebook_inversion_vs_latin.py`)**:
+  - Calibrated on a true Opaque-Root Latin Nomenclator Positive Control (`N = 50` opaque codewords, split Odd→Even), the QAP codebook inverter achieves **`z = +6.62`** blind bigram transfer and **`22.0%` exact Top-1 word recovery**. On real MS 408 vs. Medieval Latin, blind Even-Folio bigram transfer tests null (**`z = +1.07, p = 0.130`**; 5-zone `z = +1.34, p = 0.116`).
+- **Pharma Jar/Root Labels × Herbal Plant Folios 1-to-1 Crib Triangulation (`src/exp258_pharma_jar_to_herbal_folio_1to1_cribs.py`)**:
+  - Pharma short-label Stage-2 roots (`n = 67` appearing `>= 3` times in Herbal) are **NOT** concentrated on individual Herbal folios (`max_share = 0.1265` vs. matched non-label control `0.1298`, `MWU p = 0.526`; only `4` specific cribs exported to `data/ms408_pharma_label_to_herbal_folio_cribs.csv`), **yet `100.0%` (`67/67`) of them appear in Quire 20 Starred Recipes (`S`)** vs. **`85.07%`** for frequency-matched non-label controls (**`perm p = 0.002`**) — indicating shared general pharmacological/part/attribute terms rather than unique single-folio plant species names.
+- **Solving the `NN Cosine = 0.761` Mystery: Context SVD Effective Rank (`src/exp259_nn_cosine_symmetry_language_vs_lookup_table.py`)**:
+  - Across `80 × 160` left+right log-context matrices, **`86.06%` of MS 408 Stage-2 context variance collapses into just 3 SVD axes (`EffRank = 3.02`, `NN cos = 0.8328`, `65.0%` twins `>= 0.80`, Top-10 twins folio Jaccard `0.800`)**, whereas ALL 3 real natural languages sit at `EffRank = 18.2–21.5` (`Latin 18.20`, `Old Italian 18.51`, `Classical Chinese 21.54`; `frac >= 0.80 = 0.0%–2.5%`). In 4D standardized space, MS 408 Stage-2 lands **~3× closer to 4-Slot Template/Lookup-Table Codes (`Hybrid_4Slot_Template_Latin d = 1.370`, `LookupTable_4Slot_Code d = 1.401`) than to natural languages (`3.948–4.577`)**.
+
+![Figure 72 — Codebook Inversion, Pharma-to-Recipes Transfer & Rank-3 Context Collapse](../figures/fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg)

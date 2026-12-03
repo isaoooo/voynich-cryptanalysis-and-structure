@@ -289,6 +289,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig69_exp248_250_stage2_validation_triple_attack_and_250exp_milestone.svg",
             "figures/fig70_exp251_253_stage2_phrases_balneo_bridges_and_network_verdict.svg",
             "figures/fig71_exp254_256_syllable_falsification_rosetta_csp_and_pmi_gap.svg",
+            "figures/fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -366,6 +367,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig69_exp248_250_stage2_validation_triple_attack_and_250exp_milestone.svg",
             "figures/fig70_exp251_253_stage2_phrases_balneo_bridges_and_network_verdict.svg",
             "figures/fig71_exp254_256_syllable_falsification_rosetta_csp_and_pmi_gap.svg",
+            "figures/fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1267,6 +1269,13 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertTrue((ROOT / "data/ms408_stage2_4domain_crib_matrix.csv").exists())
         r256 = json.loads((ROOT / "results/exp256_pmi_gap_homophone_polysemy_diagnostic.json").read_text(encoding="utf-8"))
         self.assertGreater(r256["headline_metrics"]["ms408_stage2_nn_cosine"], 0.70)
+        r257 = json.loads((ROOT / "results/exp257_rosetta_codebook_inversion_vs_latin.json").read_text(encoding="utf-8"))
+        self.assertGreater(r257["headline_metrics"]["posctrl_blind_even_bigram_z"], 4.0)
+        r258 = json.loads((ROOT / "results/exp258_pharma_jar_to_herbal_folio_1to1_cribs.json").read_text(encoding="utf-8"))
+        self.assertGreater(r258["headline_metrics"]["pharma_label_recipes_s_presence_rate"], 0.95)
+        self.assertTrue((ROOT / "data/ms408_pharma_label_to_herbal_folio_cribs.csv").exists())
+        r259 = json.loads((ROOT / "results/exp259_nn_cosine_symmetry_language_vs_lookup_table.json").read_text(encoding="utf-8"))
+        self.assertLess(r259["headline_metrics"]["ms408_stage2_eff_rank"], 5.0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
