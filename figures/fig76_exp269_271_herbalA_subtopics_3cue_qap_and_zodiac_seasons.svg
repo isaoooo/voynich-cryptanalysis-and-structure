@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 76: Herbal-A 3 Sub-Topics Anatomy (exp269), 3-Cue Anchored Folio-Graph QAP (exp270) &amp; Zodiac 4-Season Bridge (exp271)">
+  <title>Figure 76: Herbal-A 3 Sub-Topics Anatomy (exp269), 3-Cue Anchored Folio-Graph QAP (exp270) &amp; Zodiac 4-Season Bridge (exp271)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 76 — Herbal-A Sub-Topics (exp269), 3-Cue Folio QAP (exp270) &amp; Zodiac 4-Season Bridge (exp271)</text>
+  <text x="28" y="53" class="note">Herbal-A 3 sub-topics track Quire+word-len (p=0.00019); 3-cue QAP transfers doc+margin (z=+5.47/+2.93); Zodiac seasons cohere (p=0.030) yet humoral transfer is null!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp269: Herbal-A 3 Sub-Topics (n=95, KW p=0.00019)</text>
+  <text x="38" y="123" class="label">SubTopic 0 (n=26, f44)</text>
+  <rect x="200" y="110" width="104.2" height="16" rx="3" fill="#0f766e"/>
+  <text x="310.2" y="123" class="small">4.94c (e,foc,eoc)</text>
+  <text x="38" y="167" class="label">SubTopic 1 (n=41, f22)</text>
+  <rect x="200" y="154" width="54.7" height="16" rx="3" fill="#2563eb"/>
+  <text x="260.7" y="167" class="small">4.59c (tc,cy,ct)</text>
+  <text x="38" y="211" class="label">SubTopic 2 (n=28, f28)</text>
+  <rect x="200" y="198" width="76.4" height="16" rx="3" fill="#7c3aed"/>
+  <text x="282.4" y="211" class="small">4.75c (che,ho,she)</text>
+  <text x="38" y="256" class="small">Tracks Quire (NMI=0.175, p=0.001) &amp; word length; Pharma/Recipes overlap uniform (p&gt;0.85).</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp270: 3-Cue Anchored Folio-Graph QAP (Blind Even z)</text>
+  <text x="480" y="125" class="label">PosCtrl Celsus Self (2% T1)</text>
+  <rect x="665" y="112" width="147.3" height="18" rx="3" fill="#16a34a"/>
+  <text x="818.3" y="125" class="small">z=+14.73</text>
+  <text x="480" y="167" class="label">MS 408 vs Celsus Doc Graph</text>
+  <rect x="665" y="154" width="54.7" height="18" rx="3" fill="#0f766e"/>
+  <text x="725.7" y="167" class="small">z=+5.47</text>
+  <text x="480" y="209" class="label">MS 408 vs Celsus Margin Cue</text>
+  <rect x="665" y="196" width="29.3" height="18" rx="3" fill="#7c3aed"/>
+  <text x="700.3" y="209" class="small">z=+2.93</text>
+  <text x="480" y="256" class="small">13 pairs hit &gt;=4/5 consensus, yet PosCtrl 2% Top-1 confirms macro-only identifiability.</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp271: Zodiac 12-Month Physical Ground Truth — Internal Seasonal Coherence vs. Body Humoral Transfer</text>
+  <text x="38" y="339" class="label">Same-Season Zodiac Pairs</text>
+  <rect x="210" y="326" width="104.7" height="16" rx="3" fill="#0f766e"/>
+  <text x="320.7" y="339" class="small">cos=0.7346</text>
+  <text x="38" y="371" class="label">Adjacent-Month Zodiac Pairs</text>
+  <rect x="210" y="358" width="97.4" height="16" rx="3" fill="#2563eb"/>
+  <text x="313.4" y="371" class="small">cos=0.7252</text>
+  <text x="38" y="403" class="label">Non-Adjacent Month Pairs</text>
+  <rect x="210" y="390" width="73.2" height="16" rx="3" fill="#94a3b8"/>
+  <text x="289.2" y="403" class="small">cos=0.6941</text>
+  <text x="38" y="435" class="label">Different-Season Pairs</text>
+  <rect x="210" y="422" width="68.9" height="16" rx="3" fill="#64748b"/>
+  <text x="284.9" y="435" class="small">cos=0.6886</text>
+  <text x="465" y="346" class="label">Physical Ground-Truth Audit (n=12 Zodiac folios):</text>
+  <text x="465" y="372" class="small">Adjacent-month Stage-2 coherence: p = 0.0270 (PASS)</text>
+  <text x="465" y="396" class="small">Same-season (4-element) coherence: p = 0.0300 (PASS)</text>
+  <text x="465" y="420" class="small">Cross-section Moist(Zodiac) -&gt; Balneo(Body) (n=58): r = -0.121, p = 0.365 (NULL)</text>
+  <text x="38" y="486" class="small">403 primary statistical tests audited (256/261 BH-FDR &lt; 0.05; 20/20 Frozen Core); lexical decipherment remains formally underdetermined (0 plaintext words claimed).</text>
+</svg>

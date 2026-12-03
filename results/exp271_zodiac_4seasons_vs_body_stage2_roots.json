@@ -1,0 +1,31 @@
+{
+  "experiment": "Exp271",
+  "title": "Zodiac 12-Month Folios Seasonal 4-Element Split x Body-Text Stage-2 Roots (Physical Ground Truth)",
+  "verdict": "ZODIAC_STAGE2_CALENDAR_COHERENCE_CONFIRMED_HUMORAL_BODY_TRANSFER_NULL",
+  "headline_metrics": {
+    "n_zodiac_folios": 12,
+    "adjacent_month_stage2_cos": 0.7252,
+    "non_adjacent_month_stage2_cos": 0.6941,
+    "adjacent_month_perm_p": 0.02697,
+    "same_season_stage2_cos": 0.7346,
+    "diff_season_stage2_cos": 0.6886,
+    "same_season_perm_p": 0.02997,
+    "n_shared_zodiac_body_roots": 58,
+    "zodiac_moist_vs_balneo_body_r": -0.121,
+    "zodiac_moist_vs_balneo_body_p": 0.3655
+  },
+  "zodiac_folios_audited": [
+    "f70v2",
+    "f70v1",
+    "f71r",
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3",
+    "f72v3",
+    "f72v2",
+    "f72v1",
+    "f73r",
+    "f73v"
+  ]
+}

@@ -293,6 +293,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg",
             "figures/fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg",
             "figures/fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg",
+            "figures/fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -374,6 +375,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg",
             "figures/fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg",
             "figures/fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg",
+            "figures/fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1301,6 +1303,12 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r268 = json.loads((ROOT / "results/exp268_folio_topic_clustering_and_herbal_subtopics.json").read_text(encoding="utf-8"))
         self.assertGreater(r268["headline_metrics"]["unsup_k6_vs_section_nmi"], 0.55)
         self.assertTrue((ROOT / "data/ms408_folio_topic_clusters.csv").exists())
+        r269 = json.loads((ROOT / "results/exp269_herbalA_3subtopics_vs_visual_and_quire_features.json").read_text(encoding="utf-8"))
+        self.assertLess(r269["headline_metrics"]["kw_word_len_p"], 0.005)
+        r270 = json.loads((ROOT / "results/exp270_3cue_anchored_folio_graph_qap.json").read_text(encoding="utf-8"))
+        self.assertGreater(r270["headline_metrics"]["ms408_vs_celsus_3cue_doc_z"], 3.0)
+        r271 = json.loads((ROOT / "results/exp271_zodiac_4seasons_vs_body_stage2_roots.json").read_text(encoding="utf-8"))
+        self.assertLess(r271["headline_metrics"]["same_season_perm_p"], 0.05)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

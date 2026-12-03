@@ -7742,6 +7742,73 @@ def build_fig75_exp266_268(r266: dict, r267: dict, r268: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig76_exp269_271(r269: dict, r270: dict, r271: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 76: Herbal-A 3 Sub-Topics Anatomy (exp269), 3-Cue Anchored Folio-Graph QAP (exp270) & Zodiac 4-Season Bridge (exp271)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 76 — Herbal-A Sub-Topics (exp269), 3-Cue Folio QAP (exp270) &amp; Zodiac 4-Season Bridge (exp271)</text>')
+    lines.append('  <text x="28" y="53" class="note">Herbal-A 3 sub-topics track Quire+word-len (p=0.00019); 3-cue QAP transfers doc+margin (z=+5.47/+2.93); Zodiac seasons cohere (p=0.030) yet humoral transfer is null!</text>')
+
+    # Panel A (Top-Left): Exp269 Herbal-A 3 Sub-Topics Mean Word Length & Median Folio
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp269: Herbal-A 3 Sub-Topics (n=95, KW p=0.00019)</text>')
+    sp = r269["subtopic_profiles"]
+    cols_a = ["#0f766e", "#2563eb", "#7c3aed"]
+    for idx in range(3):
+        p = sp[f"HerbalA_SubTopic_{idx}"]
+        y = 110 + idx * 44
+        wl = p["mean_word_len"]
+        bw = max(4.0, ((wl - 4.2) / 1.0) * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">SubTopic {idx} (n={p["n_folios"]}, f{p["median_folio_num"]:.0f})</text>')
+        lines.append(f'  <rect x="200" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{cols_a[idx]}"/>')
+        lines.append(f'  <text x="{206 + bw:.1f}" y="{y + 13}" class="small">{wl:.2f}c ({",".join(p["blind_even_top5_roots"][:3])})</text>')
+    lines.append('  <text x="38" y="256" class="small">Tracks Quire (NMI=0.175, p=0.001) &amp; word length; Pharma/Recipes overlap uniform (p&gt;0.85).</text>')
+
+    # Panel B (Top-Right): Exp270 3-Cue Anchored Folio-Graph QAP (Blind Even Z)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp270: 3-Cue Anchored Folio-Graph QAP (Blind Even z)</text>')
+    m270 = r270["headline_metrics"]
+    bars_b = [
+        ("PosCtrl Celsus Self (2% T1)", m270["posctrl_celsus_self_3cue_z"], "#16a34a"),
+        ("MS 408 vs Celsus Doc Graph", m270["ms408_vs_celsus_3cue_doc_z"], "#0f766e"),
+        ("MS 408 vs Celsus Margin Cue", m270["ms408_vs_celsus_3cue_margin_z"], "#7c3aed"),
+    ]
+    for idx, (lbl, zv, col) in enumerate(bars_b):
+        y = 112 + idx * 42
+        bw = max(4.0, (zv / 16.0) * 160.0)
+        lines.append(f'  <text x="480" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="665" y="{y}" width="{bw:.1f}" height="18" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{671 + bw:.1f}" y="{y + 13}" class="small">z=+{zv:.2f}</text>')
+    lines.append(f'  <text x="480" y="256" class="small">13 pairs hit &gt;=4/5 consensus, yet PosCtrl 2% Top-1 confirms macro-only identifiability.</text>')
+
+    # Panel C (Bottom): Exp271 Zodiac 12-Month Calendar Coherence vs Null Humoral Body Transfer
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp271: Zodiac 12-Month Physical Ground Truth — Internal Seasonal Coherence vs. Body Humoral Transfer</text>')
+    m271 = r271["headline_metrics"]
+    bars_c = [
+        ("Same-Season Zodiac Pairs", m271["same_season_stage2_cos"], "#0f766e"),
+        ("Adjacent-Month Zodiac Pairs", m271["adjacent_month_stage2_cos"], "#2563eb"),
+        ("Non-Adjacent Month Pairs", m271["non_adjacent_month_stage2_cos"], "#94a3b8"),
+        ("Different-Season Pairs", m271["diff_season_stage2_cos"], "#64748b"),
+    ]
+    for idx, (lbl, cv, col) in enumerate(bars_c):
+        y = 326 + idx * 32
+        bw = max(4.0, ((cv - 0.60) / 0.18) * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="210" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{216 + bw:.1f}" y="{y + 13}" class="small">cos={cv:.4f}</text>')
+    lines.append(f'  <text x="465" y="346" class="label">Physical Ground-Truth Audit (n=12 Zodiac folios):</text>')
+    lines.append(f'  <text x="465" y="372" class="small">Adjacent-month Stage-2 coherence: p = {m271["adjacent_month_perm_p"]:.4f} (PASS)</text>')
+    lines.append(f'  <text x="465" y="396" class="small">Same-season (4-element) coherence: p = {m271["same_season_perm_p"]:.4f} (PASS)</text>')
+    lines.append(f'  <text x="465" y="420" class="small">Cross-section Moist(Zodiac) -&gt; Balneo(Body) (n={m271["n_shared_zodiac_body_roots"]}): r = {m271["zodiac_moist_vs_balneo_body_r"]:+.3f}, p = {m271["zodiac_moist_vs_balneo_body_p"]:.3f} (NULL)</text>')
+    lines.append('  <text x="38" y="486" class="small">403 primary statistical tests audited (256/261 BH-FDR &lt; 0.05; 20/20 Frozen Core); lexical decipherment remains formally underdetermined (0 plaintext words claimed).</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -7999,6 +8066,9 @@ def generate_figures() -> list[Path]:
     r266 = json.loads((RESULTS_DIR / "exp266_folio_topic_graph_qap_vs_macer.json").read_text(encoding="utf-8"))
     r267 = json.loads((RESULTS_DIR / "exp267_line_internal_transposition_key_audit.json").read_text(encoding="utf-8"))
     r268 = json.loads((RESULTS_DIR / "exp268_folio_topic_clustering_and_herbal_subtopics.json").read_text(encoding="utf-8"))
+    r269 = json.loads((RESULTS_DIR / "exp269_herbalA_3subtopics_vs_visual_and_quire_features.json").read_text(encoding="utf-8"))
+    r270 = json.loads((RESULTS_DIR / "exp270_3cue_anchored_folio_graph_qap.json").read_text(encoding="utf-8"))
+    r271 = json.loads((RESULTS_DIR / "exp271_zodiac_4seasons_vs_body_stage2_roots.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8076,6 +8146,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg", build_fig73_exp260_262(r260, r261, r262)),
         (FIGURES_DIR / "fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg", build_fig74_exp263_265(r263, r264, r265)),
         (FIGURES_DIR / "fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg", build_fig75_exp266_268(r266, r267, r268)),
+        (FIGURES_DIR / "fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg", build_fig76_exp269_271(r269, r270, r271)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,128 @@
+{
+  "experiment": "Exp269",
+  "title": "Anatomy of Herbal-A's 3 Unsupervised Sub-Topics (n=95): Quire Stratigraphy vs. Pharma/Recipe Overlap",
+  "verdict": "HERBAL_A_3_SUBTOPICS_SEPARATE_PHARMA_RECIPES_BRIDGE_FROM_PURE_HERBAL",
+  "headline_metrics": {
+    "n_herbal_A_folios": 95,
+    "nmi_vs_quire": 0.1754,
+    "nmi_vs_quire_perm_p": 0.001,
+    "kw_folio_num_H": 6.51,
+    "kw_folio_num_p": 0.03863,
+    "kw_even_pharma_overlap_H": 0.3,
+    "kw_even_pharma_overlap_p": 0.8595,
+    "kw_even_recipes_overlap_H": 0.1,
+    "kw_even_recipes_overlap_p": 0.949,
+    "kw_word_len_H": 17.16,
+    "kw_word_len_p": 0.0001881
+  },
+  "subtopic_profiles": {
+    "HerbalA_SubTopic_0": {
+      "n_folios": 26,
+      "median_folio_num": 43.5,
+      "top_quires": [
+        [
+          "G",
+          6
+        ],
+        [
+          "A",
+          5
+        ],
+        [
+          "C",
+          4
+        ]
+      ],
+      "blind_even_top5_roots": [
+        "e",
+        "foc",
+        "eoc",
+        "sa",
+        "s"
+      ],
+      "even_pharma_label_share": 0.5909,
+      "even_recipes_vocab_share": 0.9249,
+      "even_balneo_vocab_share": 0.8338,
+      "mean_word_len": 4.944,
+      "sample_folios": [
+        "f3r",
+        "f4v",
+        "f6r",
+        "f6v",
+        "f7r"
+      ]
+    },
+    "HerbalA_SubTopic_1": {
+      "n_folios": 41,
+      "median_folio_num": 22.0,
+      "top_quires": [
+        [
+          "B",
+          13
+        ],
+        [
+          "C",
+          8
+        ],
+        [
+          "F",
+          6
+        ]
+      ],
+      "blind_even_top5_roots": [
+        "tc",
+        "cy",
+        "ct",
+        "kc",
+        "ca"
+      ],
+      "even_pharma_label_share": 0.6101,
+      "even_recipes_vocab_share": 0.9214,
+      "even_balneo_vocab_share": 0.8887,
+      "mean_word_len": 4.591,
+      "sample_folios": [
+        "f2r",
+        "f4r",
+        "f5v",
+        "f9r",
+        "f9v"
+      ]
+    },
+    "HerbalA_SubTopic_2": {
+      "n_folios": 28,
+      "median_folio_num": 28.0,
+      "top_quires": [
+        [
+          "A",
+          7
+        ],
+        [
+          "G",
+          5
+        ],
+        [
+          "C",
+          4
+        ]
+      ],
+      "blind_even_top5_roots": [
+        "che",
+        "ho",
+        "she",
+        "oc",
+        "ock"
+      ],
+      "even_pharma_label_share": 0.5977,
+      "even_recipes_vocab_share": 0.9225,
+      "even_balneo_vocab_share": 0.8554,
+      "mean_word_len": 4.746,
+      "sample_folios": [
+        "f1v",
+        "f2v",
+        "f3v",
+        "f5r",
+        "f7v"
+      ]
+    }
+  }
+}

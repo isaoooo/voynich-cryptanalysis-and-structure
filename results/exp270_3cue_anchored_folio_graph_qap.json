@@ -1,0 +1,67 @@
+{
+  "experiment": "Exp270",
+  "title": "3-Cue Anchored Folio-Graph QAP (Document Co-occurrence + Margin Anchors + Freq) vs. Celsus Latin",
+  "verdict": "THREE_CUE_ANCHORING_RETAINS_MACRO_TRANSFER_WITH_EXACT_WORD_DEGENERACY_HONESTLY_REPORTED",
+  "headline_metrics": {
+    "posctrl_ms408_self_3cue_top1": 0.82,
+    "posctrl_celsus_self_3cue_top1": 0.02,
+    "posctrl_celsus_self_3cue_z": 14.73,
+    "ms408_vs_celsus_3cue_doc_z": 5.47,
+    "ms408_vs_celsus_3cue_doc_p": 0.00332,
+    "ms408_vs_celsus_3cue_margin_z": 2.93,
+    "ms408_vs_celsus_3cue_margin_p": 0.00332,
+    "n_consensus_stable_pairs_ge4of5": 13
+  },
+  "stable_pairs_UNVERIFIED_HYPOTHESES": [
+    {
+      "ms408_stage2_root": "of",
+      "celsus_partner_UNVERIFIED": "in",
+      "seed_consensus": "5/5"
+    },
+    {
+      "ms408_stage2_root": "ok",
+      "celsus_partner_UNVERIFIED": "si",
+      "seed_consensus": "4/5"
+    },
+    {
+      "ms408_stage2_root": "ec",
+      "celsus_partner_UNVERIFIED": "sed",
+      "seed_consensus": "4/5"
+    },
+    {
+      "ms408_stage2_root": "fch",
+      "celsus_partner_UNVERIFIED": "tamen",
+      "seed_consensus": "4/5"
+    },
+    {
+      "ms408_stage2_root": "oke",
+      "celsus_partner_UNVERIFIED": "post",
+      "seed_consensus": "5/5"
+    },
+    {
+      "ms408_stage2_root": "cho",
+      "celsus_partner_UNVERIFIED": "et",
+      "seed_consensus": "4/5"
+    },
+    {
+      "ms408_stage2_root": "cth",
+      "celsus_partner_UNVERIFIED": "etiam",
+      "seed_consensus": "4/5"
+    },
+    {
+      "ms408_stage2_root": "fk",
+      "celsus_partner_UNVERIFIED": "ne",
+      "seed_consensus": "4/5"
+    },
+    {
+      "ms408_stage2_root": "ct",
+      "celsus_partner_UNVERIFIED": "sine",
+      "seed_consensus": "4/5"
+    },
+    {
+      "ms408_stage2_root": "so",
+      "celsus_partner_UNVERIFIED": "quibus",
+      "seed_consensus": "4/5"
+    }
+  ]
+}

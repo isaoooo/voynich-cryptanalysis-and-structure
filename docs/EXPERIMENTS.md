@@ -1180,3 +1180,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Unsupervised spherical K-means on `224` folios' Stage-2 TF-IDF profiles recovers MS 408's 7 physical illustrated sections at **`NMI = 0.6294` (`K=6, p = 0.001`)** (`K=4 NMI = 0.5467`, cleanly separating `83` Herbal-A, `30` Herbal-B, `25` Recipes + `19` Balneo, and `16` Pharma + Diagrams). Strictly within Herbal-A alone (`n = 95`, zero Currier confound), unsupervised `K=3` sub-clusters replicate blindly across each folio's Odd vs. Even lines at **`NMI = 0.1992` (`p = 0.001`)**. Exported to `data/ms408_folio_topic_clusters.csv` (`0` historical plaintext words claimed).
 
 ![Figure 75 — 75-Figure Milestone: Folio-Graph QAP, Transposition Audit & Unsupervised Folio Clusters](../figures/fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg)
+
+---
+
+### 75. Herbal-A Sub-Topic Anatomy, 3-Cue Folio QAP & Zodiac 4-Season Bridge (`exp269`–`exp271`, `v10.7.0`)
+
+- **Herbal-A 3 Sub-Topics Anatomy (`src/exp269_herbalA_3subtopics_vs_visual_and_quire_features.py`)**:
+  - Strictly within Herbal-A (`n = 95` folios, fit on Odd lines -> evaluated blindly on Even lines), the 3 sub-topics track **Quire stratigraphy (`NMI = 0.1754, p = 0.001`)**, folio chronology (`KW H = 6.51, p = 0.039`), and **mean word length (`KW H = 17.16, p = 0.000188`: `4.944c / 4.746c / 4.591c`)**, while showing identical Pharma (`p = 0.860`) and Recipes (`p = 0.949`) vocabulary overlap — indicating orthographic/codicological sub-registers rather than Pharma-vs-non-Pharma plant classes.
+- **3-Cue Anchored Folio-Graph QAP (`src/exp270_3cue_anchored_folio_graph_qap.py`)**:
+  - Fusing document co-occurrence + margin anchors + frequency rank yields simultaneous blind Even transfer to *Celsus* on both **document co-occurrence (`z = +5.47, p = 0.00332`)** and **margin anchors (`z = +2.93, p = 0.00332`)** with `13` pairs reaching `>= 4/5` seed consensus, yet Celsus self-split PosCtrl remains at `2%` Top-1 (`z = +14.73`), confirming macro-structural alignment without 1:1 lexical identifiability.
+- **Zodiac 12-Month Seasonal 4-Element Split × Body-Text Stage-2 Roots (`src/exp271_zodiac_4seasons_vs_body_stage2_roots.py`)**:
+  - Across all `12` physically anchored Zodiac folios (`f70v2`–`f73v`), Stage-2 roots exhibit significant internal **adjacent-month coherence (`0.7252` vs. `0.6941, p = 0.0270`)** and **same-season coherence (`0.7346` vs. `0.6886, p = 0.0300`)**, whereas cross-section `Zodiac Moist -> Body Balneo` humoral transfer (`n = 58` shared roots) tests honestly null (`r = -0.121, p = 0.366`; `0` historical plaintext words claimed).
+
+![Figure 76 — Herbal-A Sub-Topics, 3-Cue Folio QAP & Zodiac 4-Season Bridge](../figures/fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg)

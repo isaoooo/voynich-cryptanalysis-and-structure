@@ -242,6 +242,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r265 = load("exp265_margin_anchor_closed_set_vs_latin_frames.json")
     r266 = load("exp266_folio_topic_graph_qap_vs_macer.json")
     r268 = load("exp268_folio_topic_clustering_and_herbal_subtopics.json")
+    r269 = load("exp269_herbalA_3subtopics_vs_visual_and_quire_features.json")
+    r270 = load("exp270_3cue_anchored_folio_graph_qap.json")
+    r271 = load("exp271_zodiac_4seasons_vs_body_stage2_roots.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -640,6 +643,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp268_unsup_k6_vs_section_nmi_perm", "positive_claim", float(r268["headline_metrics"]["unsup_k6_vs_section_perm_p"])),
         ("exp268_herbal_all_k3_split_half_nmi_perm", "positive_claim", float(r268["headline_metrics"]["herbal_all_k3_split_half_p"])),
         ("exp268_herbal_A_only_k3_split_half_nmi_perm", "positive_claim", float(r268["headline_metrics"]["herbal_A_only_k3_split_half_p"])),
+        ("exp269_herbalA_3subtopics_quire_nmi_perm", "positive_claim", float(r269["headline_metrics"]["nmi_vs_quire_perm_p"])),
+        ("exp269_herbalA_3subtopics_word_len_kw", "positive_claim", float(r269["headline_metrics"]["kw_word_len_p"])),
+        ("exp270_3cue_qap_ms408_vs_celsus_doc_perm", "positive_claim", float(r270["headline_metrics"]["ms408_vs_celsus_3cue_doc_p"])),
+        ("exp270_3cue_qap_ms408_vs_celsus_margin_perm", "positive_claim", float(r270["headline_metrics"]["ms408_vs_celsus_3cue_margin_p"])),
+        ("exp271_zodiac_adjacent_month_stage2_perm", "positive_claim", float(r271["headline_metrics"]["adjacent_month_perm_p"])),
+        ("exp271_zodiac_same_season_stage2_perm", "positive_claim", float(r271["headline_metrics"]["same_season_perm_p"])),
+        ("exp271_zodiac_moist_vs_balneo_null_check", "null_result", float(r271["headline_metrics"]["zodiac_moist_vs_balneo_body_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
