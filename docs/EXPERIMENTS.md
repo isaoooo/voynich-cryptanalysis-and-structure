@@ -1575,3 +1575,18 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Crucially, **within-recipe `Start -> Body` content-root "Ingredient Echo" tests completely null** (`17.58%` same-recipe vs `16.71%` other-recipe on the same folio, `1.052x, p = 0.470`) — proving Q20 paragraphs share folio-level vocabulary and a strict 3-zone template grammar rather than narrative ingredient back-reference.
 
 ![Figure 102 — Balneo Bifolia, 18/18 Line-Final V:a Switch & Q20 3-Zone Grammar](../figures/fig102_exp348_350_balneo_bifolium_va_linefinal_and_q20_3zone.svg)
+
+
+## Section 102: Fixed-Suffix `V:a` Line-Final Law, Authentic Latin Recipe Echo Positive Controls & Cross-Section 3-Zone Grammar Universality (`exp351`–`exp353`, `v13.3.0`)
+
+- **Experiment 351 — Reconciling the Prose Line-Final `V:a` Law vs. Zodiac Solstice Flip (`src/exp351_va_ve_linefinal_law_vs_zodiac_solstice_reconciliation.py`)**:
+  - Holding **suffix `S` strictly fixed**, **`V:a` STILL surges at Line-Final in `18 / 22` suffix classes (`pooled OR = 3.510, p = 2.10e-113`)**, proving `V:a`'s Line-Final preference is an intrinsic Vowel-slot law rather than a suffix artifact.
+  - Meanwhile, Prose `(LF - LM)` and Prose `(V:a - V:e)` suffix shifts correlate at `r = +0.478 (p = 0.0244)`, and **Zodiac Pre-Solstice `Lz` labels align with Prose Line-Final (`cos = 0.8051` vs Line-Medial `0.6645`)** whereas Post-Solstice labels converge toward Line-Medial (`0.8083` vs `0.7855`).
+- **Experiment 352 — Authentic Medieval Latin Recipe Positive Controls for `Exp350`'s Ingredient-Echo Test (`src/exp352_q20_ingredient_echo_vs_authentic_latin_recipe_positive_controls.py`)**:
+  - Matched to the **exact `280`-paragraph / `23`-folio token-length geometry of Q20**, authentic Latin recipes (**_Apicius_ `1.528x, p = 3.42e-6`** on 4-char stems; `1.644x, p = 2.62e-6` raw words) and medical prose (**_Celsus_ `1.434x, p = 9.39e-5`**) exhibit strong `Start(20%) -> Body(80%)` echo, directly outperforming Q20 peeled roots (`1.052x, p = 0.470; MW p = 3.94e-4`).
+  - Crucially, **Q20 RAW SURFACE WORDS DO ECHO inside the same paragraph (`50/50: 7.99% vs 6.23%, lift = 1.283x, p = 7.45e-5`; `20/80: 9.53% vs 7.78%, 1.225x, p = 0.0217`)**, whereas peeling off `P` + `S` erases the echo (`1.052x`) — localizing Q20's paragraph-specific coherence to outer affixes / full word forms!
+- **Experiment 353 — Cross-Section 3-Zone Grammar Universality & Paragraph Echo Across Herbal-A, Balneo & Q20 (`src/exp353_cross_section_3zone_grammar_and_paragraph_echo_herbalA_balneo_q20.py`)**:
+  - The 44D `(Start-Mid, End-Mid)` 5-slot grammar replicates **across Currier A and B**: **`Herbal-A <-> Q20 r = +0.5473 (p = 1.21e-4)`** (`17/22` FDR in both!) and **`Balneo <-> Q20 r = +0.5215 (p = 2.83e-4)`** (`12/22` FDR).
+  - Within-paragraph peeled-root echo splits cleanly by genre: **Balneo (`n = 81`) DOES echo (`20/80 1.352x, p = 0.0210`; `50/50 1.249x, p = 0.0199`)**, Q20 peeled roots are flat (`1.052x, p = 0.470`), and **Herbal-A (`n = 179`) anti-echoes (`0.760x, p = 0.939`)** since the plant topic is already fixed at the folio level.
+
+![Figure 103 — Fixed-Suffix V:a Law, Authentic Latin Echo Controls & Universal 3-Zone Grammar](../figures/fig103_exp351_353_fixed_suffix_va_latin_echo_and_universal_3zone.svg)

@@ -9895,6 +9895,98 @@ def build_fig102_exp348_350(r348: dict, r349: dict, r350: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig103_exp351_353(r351: dict, r352: dict, r353: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 103: Fixed-Suffix V:a Line-Final Law (Exp351), Apicius/Celsus Ingredient-Echo Calibration (Exp352) & Cross-Section 3-Zone Grammar Universality (Exp353)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 103 — Fixed-Suffix V:a Law (Exp351), Authentic Latin Echo Controls (Exp352) &amp; Universal 3-Zone Grammar (Exp353)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp351: Holding suffix S fixed, V:a STILL surges at Line-Final (18/22 suffixes, OR=3.51, p=2.1e-113); Exp352: Apicius Latin recipes show 1.53x Start-&gt;Body echo (p=3.4e-6) vs Q20 peeled 1.05x (p=0.470), while Q20 raw surface words echo at 1.28x (p=7.5e-5); Exp353: 44D 3-zone grammar is universal across Herbal-A, Balneo &amp; Q20 (r=+0.55/+0.52).</text>')
+
+    # Panel A (Top-Left): Exp351 Fixed-Suffix V:a Line-Final Law & Zodiac Profile Alignment
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Fixed-Suffix V:a Line-Final Law &amp; Zodiac Bridge (Exp351)</text>')
+    pb1 = r351["partB_fixed_suffix_linefinal_va_test"]
+    pc1 = r351["partC_zodiac_profile_alignment_and_scribe4_rings"]
+    top_s = pb1["per_suffix_breakdown"][:5]
+    ax0 = 104.0
+    for idx, row in enumerate(top_s):
+        yc = 116 + idx * 22
+        bw = min(max(abs(row["diff_LF_minus_LM_pp"]) * 3.0, 5.0), 110.0)
+        col = "#dc2626" if row["diff_LF_minus_LM_pp"] > 0 else "#64748b"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(row["suffix"])}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">LF={row["LF_Va_pct"]:.1f}% vs LM={row["LM_Va_pct"]:.1f}% ({row["diff_LF_minus_LM_pp"]:+.1f} pp, OR={row["odds_ratio"]:.2f})</text>')
+    lines.append(f'  <text x="40" y="242" class="val" style="font-size:7.0px;fill:#b91c1c">• 18/22 fixed suffixes higher at Line-Final: pooled OR={pb1["pooled_OR_within_shared_suffixes"]:.2f} (p=2.1e-113)!</text>')
+    lines.append(f'  <text x="40" y="258" class="axis" style="font-size:6.8px;fill:#475569">• Zodiac Pre-Solstice aligns w/ Prose LF (cos={pc1["zod_Pre_to_prose_LF_cos"]:.3f} vs LM={pc1["zod_Pre_to_prose_LM_cos"]:.3f}).</text>')
+
+    # Panel B (Top-Right): Exp352 Start(20%)->Body(80%) & 50/50 Echo vs Authentic Latin Recipes
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Ingredient Echo: Q20 vs. Authentic Latin Recipes (Exp352)</text>')
+    pa2 = r352["partA_start20_to_body80_echo"]
+    pb2 = r352["partB_first50_to_second50_burstiness"]
+    rows_b = [
+        ("Apicius Latin (Raw)", pa2["Apicius_Recipes_Latin_RawWords"]["lift_ratio"], "#0284c7", f'20/80: {pa2["Apicius_Recipes_Latin_RawWords"]["lift_ratio"]:.2f}x (p=2.6e-6) | 50/50: {pb2["Apicius_Recipes_Latin_RawWords"]["lift_ratio"]:.2f}x'),
+        ("Apicius Latin (4ch)", pa2["Apicius_Recipes_Latin_4charStem"]["lift_ratio"], "#0369a1", f'20/80: {pa2["Apicius_Recipes_Latin_4charStem"]["lift_ratio"]:.2f}x (p=3.4e-6) | 50/50: {pb2["Apicius_Recipes_Latin_4charStem"]["lift_ratio"]:.2f}x'),
+        ("Celsus Medical (4ch)", pa2["Celsus_Medical_Latin_4charStem"]["lift_ratio"], "#0d9488", f'20/80: {pa2["Celsus_Medical_Latin_4charStem"]["lift_ratio"]:.2f}x (p=9.4e-5) | 50/50: {pb2["Celsus_Medical_Latin_4charStem"]["lift_ratio"]:.2f}x'),
+        ("Q20 Surface Words", pa2["MS408_Q20_SurfaceWords"]["lift_ratio"], "#d97706", f'20/80: {pa2["MS408_Q20_SurfaceWords"]["lift_ratio"]:.2f}x (p=0.022) | 50/50: {pb2["MS408_Q20_SurfaceWords"]["lift_ratio"]:.2f}x (p=7.5e-5)'),
+        ("Q20 Peeled Roots", pa2["MS408_Q20_PeeledRoots"]["lift_ratio"], "#dc2626", f'20/80: {pa2["MS408_Q20_PeeledRoots"]["lift_ratio"]:.2f}x (p=0.470 NULL) | 50/50: {pb2["MS408_Q20_PeeledRoots"]["lift_ratio"]:.2f}x'),
+        ("Q20 Shuffled Null", pa2["MS408_Q20_WithinFolio_ShuffledNull"]["lift_ratio"], "#94a3b8", f'20/80: {pa2["MS408_Q20_WithinFolio_ShuffledNull"]["lift_ratio"]:.2f}x (p=0.849) | 50/50: {pb2["MS408_Q20_WithinFolio_ShuffledNull"]["lift_ratio"]:.2f}x'),
+    ]
+    bx0 = 594.0
+    for idx, (lbl, lift, col, txt) in enumerate(rows_b):
+        yc = 112 + idx * 21
+        bw = min(max((lift - 0.8) * 110.0, 5.0), 100.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="256" class="val" style="font-size:6.8px;fill:#b91c1c">• Apicius &gt; Q20 Peeled (p=3.9e-4); Q20 paragraph echo lives in FULL words (P+S), not peeled roots!</text>')
+
+    # Panel C (Bottom-Left): Exp353A Cross-Section 44D 3-Zone Grammar Universality
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Universal 44D 3-Zone Grammar: Currier A &amp; B (Exp353A)</text>')
+    pa3 = r353["partA_cross_section_44d_3zone_alignment"]
+    bars_c = [
+        ("Herbal-A <-> Q20", pa3["Herbal-A_vs_Q20-Recipes"]["spearman_r_44d"], "#0284c7", f'r={pa3["Herbal-A_vs_Q20-Recipes"]["spearman_r_44d"]:+.4f} (p=1.21e-4 ***)'),
+        ("Balneo <-> Q20", pa3["Balneo_vs_Q20-Recipes"]["spearman_r_44d"], "#0d9488", f'r={pa3["Balneo_vs_Q20-Recipes"]["spearman_r_44d"]:+.4f} (p=2.83e-4 ***)'),
+        ("Herbal-A <-> Balneo", pa3["Herbal-A_vs_Balneo"]["spearman_r_44d"], "#64748b", f'r={pa3["Herbal-A_vs_Balneo"]["spearman_r_44d"]:+.4f} (p=0.085 trend)'),
+    ]
+    cx0 = 160.0
+    for idx, (lbl, val, col, txt) in enumerate(bars_c):
+        yc = 336 + idx * 32
+        bw = min(max(val * 210.0, 8.0), 130.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="440" class="val" style="font-size:7.0px;fill:#0369a1">• 3-Zone FDR hits: Herbal-A 17/22 | Balneo 12/22 | Q20 17/22.</text>')
+    lines.append('  <text x="40" y="456" class="axis" style="font-size:6.8px;fill:#475569">Same Start-&gt;Mid-&gt;End 5-slot template spans Currier A (Scribe 1) &amp; B (Scribes 2-3)!</text>')
+
+    # Panel D (Bottom-Right): Exp353B/C Within-Paragraph Peeled-Root Echo Across Sections
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Within-Paragraph Peeled-Root Echo by Section (Exp353B/C)</text>')
+    sp3 = r353["section_profiles_and_echo"]
+    bars_d = [
+        ("Balneo (n=81)", sp3["Balneo"]["echo_start20_to_body80"]["lift"], "#0d9488", f'20/80: 1.352x (p=0.021 *) | 50/50: 1.249x (p=0.020 *)'),
+        ("Q20 Recipes (n=280)", sp3["Q20-Recipes"]["echo_start20_to_body80"]["lift"], "#d97706", f'20/80: 1.052x (p=0.470 NS) | 50/50: 1.133x (p=0.110 NS)'),
+        ("Herbal-A (n=179)", sp3["Herbal-A"]["echo_start20_to_body80"]["lift"], "#dc2626", f'20/80: 0.760x (p=0.939 ANTI) | 50/50: 0.949x (p=0.775 NS)'),
+    ]
+    dx0 = 594.0
+    for idx, (lbl, lift, col, txt) in enumerate(bars_d):
+        yc = 336 + idx * 32
+        bw = min(max(lift * 68.0, 8.0), 105.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="440" class="val" style="font-size:7.0px;fill:#0369a1">• Balneo paragraphs DO repeat local roots (1.35x); Herbal-A anti-echoes (0.76x)!</text>')
+    lines.append('  <text x="482" y="456" class="axis" style="font-size:6.8px;fill:#475569">Herbal-A folio = 1 plant; Balneo = multi-stage bath sub-topics; Q20 = surface-word burstiness.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v13.3.0: 353 experiments, 103 figures, 19 CSVs, 561 primary tests (368/373 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -10234,6 +10326,9 @@ def generate_figures() -> list[Path]:
     r348 = json.loads((RESULTS_DIR / "exp348_balneo_6locked_slots_vs_16d_visual_and_bifolium_structure.json").read_text(encoding="utf-8"))
     r349 = json.loads((RESULTS_DIR / "exp349_zodiac_va_ve_minimal_pairs_positional_and_cross_section_semantics.json").read_text(encoding="utf-8"))
     r350 = json.loads((RESULTS_DIR / "exp350_q20_star_paragraphs_autonomous_recipe_templates_and_zone_grammar.json").read_text(encoding="utf-8"))
+    r351 = json.loads((RESULTS_DIR / "exp351_va_ve_linefinal_law_vs_zodiac_solstice_reconciliation.json").read_text(encoding="utf-8"))
+    r352 = json.loads((RESULTS_DIR / "exp352_q20_ingredient_echo_vs_authentic_latin_recipe_positive_controls.json").read_text(encoding="utf-8"))
+    r353 = json.loads((RESULTS_DIR / "exp353_cross_section_3zone_grammar_and_paragraph_echo_herbalA_balneo_q20.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -10338,6 +10433,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig100_exp342_344_100fig_milestone_zodiac_network_medieval_showdown_and_5slot_audit.svg", build_fig100_exp342_344(r342, r343, r344)),
         (FIGURES_DIR / "fig101_exp345_347_zodiac_140roots_herbal330_and_balneo_autonomous.svg", build_fig101_exp345_347(r345, r346, r347)),
         (FIGURES_DIR / "fig102_exp348_350_balneo_bifolium_va_linefinal_and_q20_3zone.svg", build_fig102_exp348_350(r348, r349, r350)),
+        (FIGURES_DIR / "fig103_exp351_353_fixed_suffix_va_latin_echo_and_universal_3zone.svg", build_fig103_exp351_353(r351, r352, r353)),
     ]
     written = []
     for path, content in outputs:

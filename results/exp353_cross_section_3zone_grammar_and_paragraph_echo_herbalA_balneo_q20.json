@@ -1,0 +1,172 @@
+{
+  "experiment": "Exp353",
+  "partA_cross_section_44d_3zone_alignment": {
+    "Herbal-A_vs_Q20-Recipes": {
+      "spearman_r_44d": 0.5473,
+      "p_value": 0.00012080520204699257
+    },
+    "Balneo_vs_Q20-Recipes": {
+      "spearman_r_44d": 0.5215,
+      "p_value": 0.000283407722296734
+    },
+    "Herbal-A_vs_Balneo": {
+      "spearman_r_44d": 0.2629,
+      "p_value": 0.08472792839031443
+    }
+  },
+  "section_profiles_and_echo": {
+    "Herbal-A": {
+      "n_folios_with_paras": 95,
+      "n_paragraphs_ge15": 179,
+      "n_3zone_fdr_lt_005": 17,
+      "key_markers": {
+        "G:p": {
+          "start_pct": 13.66,
+          "mid_pct": 1.86,
+          "end_pct": 0.55,
+          "friedman_p": 1.5192993053861122e-33
+        },
+        "G:f": {
+          "start_pct": 4.65,
+          "mid_pct": 0.48,
+          "end_pct": 0.17,
+          "friedman_p": 1.430170135097259e-16
+        },
+        "P:ch": {
+          "start_pct": 15.08,
+          "mid_pct": 17.99,
+          "end_pct": 19.19,
+          "friedman_p": 0.0005012401668210404
+        },
+        "V:a": {
+          "start_pct": 9.52,
+          "mid_pct": 13.82,
+          "end_pct": 17.07,
+          "friedman_p": 1.153322549011293e-08
+        },
+        "S:edy": {
+          "start_pct": 0.16,
+          "mid_pct": 0.01,
+          "end_pct": 0.05,
+          "friedman_p": 0.4493289641143604
+        }
+      },
+      "echo_start20_to_body80": {
+        "n_paragraphs": 148,
+        "same_pct": 12.78,
+        "other_pct": 16.81,
+        "lift": 0.76,
+        "wilcoxon_p_greater": 0.9394293060443865
+      },
+      "echo_first50_to_second50": {
+        "n_paragraphs": 148,
+        "same_pct": 12.37,
+        "other_pct": 13.04,
+        "lift": 0.949,
+        "wilcoxon_p_greater": 0.7754538509585346
+      }
+    },
+    "Balneo": {
+      "n_folios_with_paras": 19,
+      "n_paragraphs_ge15": 81,
+      "n_3zone_fdr_lt_005": 12,
+      "key_markers": {
+        "G:p": {
+          "start_pct": 10.14,
+          "mid_pct": 0.88,
+          "end_pct": 1.61,
+          "friedman_p": 1.9658889531912033e-15
+        },
+        "G:f": {
+          "start_pct": 1.44,
+          "mid_pct": 0.29,
+          "end_pct": 0.16,
+          "friedman_p": 0.0004108438686394656
+        },
+        "P:ch": {
+          "start_pct": 7.12,
+          "mid_pct": 11.98,
+          "end_pct": 12.63,
+          "friedman_p": 0.0007736557415756518
+        },
+        "V:a": {
+          "start_pct": 10.32,
+          "mid_pct": 11.77,
+          "end_pct": 11.79,
+          "friedman_p": 0.4478083937802484
+        },
+        "S:edy": {
+          "start_pct": 26.44,
+          "mid_pct": 23.83,
+          "end_pct": 22.27,
+          "friedman_p": 0.23830342405284305
+        }
+      },
+      "echo_start20_to_body80": {
+        "n_paragraphs": 78,
+        "same_pct": 22.26,
+        "other_pct": 16.46,
+        "lift": 1.352,
+        "wilcoxon_p_greater": 0.02095287959313268
+      },
+      "echo_first50_to_second50": {
+        "n_paragraphs": 80,
+        "same_pct": 15.93,
+        "other_pct": 12.75,
+        "lift": 1.249,
+        "wilcoxon_p_greater": 0.01985414510548864
+      }
+    },
+    "Q20-Recipes": {
+      "n_folios_with_paras": 23,
+      "n_paragraphs_ge15": 280,
+      "n_3zone_fdr_lt_005": 17,
+      "key_markers": {
+        "G:p": {
+          "start_pct": 16.14,
+          "mid_pct": 4.39,
+          "end_pct": 0.93,
+          "friedman_p": 4.552089841246239e-49
+        },
+        "G:f": {
+          "start_pct": 2.2,
+          "mid_pct": 0.85,
+          "end_pct": 0.02,
+          "friedman_p": 3.017509300671624e-09
+        },
+        "P:ch": {
+          "start_pct": 10.02,
+          "mid_pct": 15.57,
+          "end_pct": 21.02,
+          "friedman_p": 5.656594295145129e-18
+        },
+        "V:a": {
+          "start_pct": 13.13,
+          "mid_pct": 17.74,
+          "end_pct": 18.83,
+          "friedman_p": 6.310153318387942e-08
+        },
+        "S:edy": {
+          "start_pct": 16.53,
+          "mid_pct": 14.26,
+          "end_pct": 12.49,
+          "friedman_p": 0.0002474834945994139
+        }
+      },
+      "echo_start20_to_body80": {
+        "n_paragraphs": 276,
+        "same_pct": 17.58,
+        "other_pct": 16.71,
+        "lift": 1.052,
+        "wilcoxon_p_greater": 0.4704085160157126
+      },
+      "echo_first50_to_second50": {
+        "n_paragraphs": 280,
+        "same_pct": 13.58,
+        "other_pct": 11.99,
+        "lift": 1.133,
+        "wilcoxon_p_greater": 0.11046342808511639
+      }
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "experiment": "Exp352",
+  "q20_geometry": {
+    "n_folios": 23,
+    "n_paragraphs": 280,
+    "mean_tokens_per_para": 38.47
+  },
+  "partA_start20_to_body80_echo": {
+    "MS408_Q20_PeeledRoots": {
+      "n_paragraphs": 276,
+      "n_content_types": 750,
+      "same_para_echo_pct": 17.58,
+      "other_same_folio_echo_pct": 16.71,
+      "diff_pp": 0.87,
+      "lift_ratio": 1.052,
+      "wilcoxon_p_greater": 0.4704085160157126
+    },
+    "MS408_Q20_SurfaceWords": {
+      "n_paragraphs": 280,
+      "n_content_types": 3019,
+      "same_para_echo_pct": 9.53,
+      "other_same_folio_echo_pct": 7.78,
+      "diff_pp": 1.75,
+      "lift_ratio": 1.225,
+      "wilcoxon_p_greater": 0.021682987573580444
+    },
+    "MS408_Q20_WithinFolio_ShuffledNull": {
+      "n_paragraphs": 272,
+      "n_content_types": 749,
+      "same_para_echo_pct": 18.1,
+      "other_same_folio_echo_pct": 18.57,
+      "diff_pp": -0.47,
+      "lift_ratio": 0.974,
+      "wilcoxon_p_greater": 0.84898015622185
+    },
+    "Apicius_Recipes_Latin_4charStem": {
+      "n_paragraphs": 280,
+      "n_content_types": 750,
+      "same_para_echo_pct": 21.41,
+      "other_same_folio_echo_pct": 14.01,
+      "diff_pp": 7.4,
+      "lift_ratio": 1.528,
+      "wilcoxon_p_greater": 3.4195498015137494e-06
+    },
+    "Apicius_Recipes_Latin_RawWords": {
+      "n_paragraphs": 280,
+      "n_content_types": 1222,
+      "same_para_echo_pct": 16.65,
+      "other_same_folio_echo_pct": 10.13,
+      "diff_pp": 6.52,
+      "lift_ratio": 1.644,
+      "wilcoxon_p_greater": 2.6155954660747954e-06
+    },
+    "Macer_Herbal_Latin_4charStem": {
+      "n_paragraphs": 280,
+      "n_content_types": 1497,
+      "same_para_echo_pct": 10.05,
+      "other_same_folio_echo_pct": 8.93,
+      "diff_pp": 1.12,
+      "lift_ratio": 1.125,
+      "wilcoxon_p_greater": 0.4071946338535024
+    },
+    "Celsus_Medical_Latin_4charStem": {
+      "n_paragraphs": 280,
+      "n_content_types": 1419,
+      "same_para_echo_pct": 16.13,
+      "other_same_folio_echo_pct": 11.25,
+      "diff_pp": 4.88,
+      "lift_ratio": 1.434,
+      "wilcoxon_p_greater": 9.3866913156714e-05
+    },
+    "OldItalian_Prose_4charStem": {
+      "n_paragraphs": 280,
+      "n_content_types": 1527,
+      "same_para_echo_pct": 11.94,
+      "other_same_folio_echo_pct": 9.56,
+      "diff_pp": 2.39,
+      "lift_ratio": 1.25,
+      "wilcoxon_p_greater": 0.047137440093957164
+    }
+  },
+  "partB_first50_to_second50_burstiness": {
+    "MS408_Q20_PeeledRoots": {
+      "n_paragraphs": 280,
+      "n_content_types": 750,
+      "same_para_echo_pct": 13.58,
+      "other_same_folio_echo_pct": 11.99,
+      "diff_pp": 1.59,
+      "lift_ratio": 1.133,
+      "wilcoxon_p_greater": 0.11046342808511639
+    },
+    "MS408_Q20_SurfaceWords": {
+      "n_paragraphs": 280,
+      "n_content_types": 3019,
+      "same_para_echo_pct": 7.99,
+      "other_same_folio_echo_pct": 6.23,
+      "diff_pp": 1.76,
+      "lift_ratio": 1.283,
+      "wilcoxon_p_greater": 7.454676794506413e-05
+    },
+    "MS408_Q20_WithinFolio_ShuffledNull": {
+      "n_paragraphs": 280,
+      "n_content_types": 749,
+      "same_para_echo_pct": 11.38,
+      "other_same_folio_echo_pct": 11.73,
+      "diff_pp": -0.35,
+      "lift_ratio": 0.97,
+      "wilcoxon_p_greater": 0.8972321840825545
+    },
+    "Apicius_Recipes_Latin_4charStem": {
+      "n_paragraphs": 280,
+      "n_content_types": 750,
+      "same_para_echo_pct": 14.21,
+      "other_same_folio_echo_pct": 9.78,
+      "diff_pp": 4.44,
+      "lift_ratio": 1.454,
+      "wilcoxon_p_greater": 4.360561802712836e-08
+    },
+    "Apicius_Recipes_Latin_RawWords": {
+      "n_paragraphs": 280,
+      "n_content_types": 1222,
+      "same_para_echo_pct": 10.67,
+      "other_same_folio_echo_pct": 7.01,
+      "diff_pp": 3.66,
+      "lift_ratio": 1.522,
+      "wilcoxon_p_greater": 3.267290549452248e-07
+    },
+    "Macer_Herbal_Latin_4charStem": {
+      "n_paragraphs": 280,
+      "n_content_types": 1497,
+      "same_para_echo_pct": 7.47,
+      "other_same_folio_echo_pct": 5.94,
+      "diff_pp": 1.54,
+      "lift_ratio": 1.259,
+      "wilcoxon_p_greater": 0.010608079112149806
+    },
+    "Celsus_Medical_Latin_4charStem": {
+      "n_paragraphs": 280,
+      "n_content_types": 1419,
+      "same_para_echo_pct": 10.21,
+      "other_same_folio_echo_pct": 7.51,
+      "diff_pp": 2.7,
+      "lift_ratio": 1.36,
+      "wilcoxon_p_greater": 6.749392076451169e-05
+    },
+    "OldItalian_Prose_4charStem": {
+      "n_paragraphs": 280,
+      "n_content_types": 1527,
+      "same_para_echo_pct": 6.93,
+      "other_same_folio_echo_pct": 6.07,
+      "diff_pp": 0.86,
+      "lift_ratio": 1.142,
+      "wilcoxon_p_greater": 0.2547071399079484
+    }
+  },
+  "direct_control_vs_q20_tests": {
+    "apicius_gt_q20_start20_mw_p": 0.00039365420944010936,
+    "macer_gt_q20_start20_mw_p": 0.23364688236985576,
+    "apicius_gt_q20_half50_mw_p": 0.0024061498742895754,
+    "macer_gt_q20_half50_mw_p": 0.2169688606136682
+  }
+}
