@@ -1,0 +1,170 @@
+{
+  "experiment": "Exp314_Within_5Slot_Residual_0657Bits_Anatomy",
+  "total_tokens": 38190,
+  "total_5slot_cells": 3806,
+  "multi_word_5slot_cells": 1591,
+  "exact_H_word_given_5slot_bits": 0.9651,
+  "within_cell_pair_edit_distance_freq_ge5": {
+    "total_pairs": 397,
+    "d1_pct": 70.28,
+    "d1_pure_ee_ii_pct": 18.39,
+    "d2_pct": 24.69,
+    "d3plus_pct": 5.04
+  },
+  "single_scribe_within_5slot_folio_locking": {
+    "Scribe1_Herbal_A": {
+      "n_tokens_in_active_cells": 3654,
+      "n_active_5slot_cells": 109,
+      "n_within_folio_cell_pairs": 3666,
+      "obs_same_word_rate": 0.6787,
+      "null_same_word_rate": 0.6743,
+      "excess_pp": 0.44,
+      "fold": 1.007,
+      "perm_z": 0.51,
+      "perm_p": 0.2987012987012987
+    },
+    "Scribe2_Balneo_B": {
+      "n_tokens_in_active_cells": 3690,
+      "n_active_5slot_cells": 79,
+      "n_within_folio_cell_pairs": 14836,
+      "obs_same_word_rate": 0.6519,
+      "null_same_word_rate": 0.6214,
+      "excess_pp": 3.05,
+      "fold": 1.049,
+      "perm_z": 7.19,
+      "perm_p": 0.000999000999000999
+    },
+    "Scribe3_Recipes_S": {
+      "n_tokens_in_active_cells": 5991,
+      "n_active_5slot_cells": 158,
+      "n_within_folio_cell_pairs": 16729,
+      "obs_same_word_rate": 0.6531,
+      "null_same_word_rate": 0.6218,
+      "excess_pp": 3.12,
+      "fold": 1.05,
+      "perm_z": 6.61,
+      "perm_p": 0.000999000999000999
+    }
+  },
+  "top_10_highest_entropy_mass_5slot_cells": [
+    {
+      "sig": "G:NONE|P:NONE|RF:o|S:NONE|V:o",
+      "n_tokens": 528,
+      "n_types": 26,
+      "h_bits": 2.724,
+      "top_words": [
+        "o(191)",
+        "sho(125)",
+        "cho(79)",
+        "qo(52)",
+        "lo(20)"
+      ]
+    },
+    {
+      "sig": "G:NONE|P:NONE|RF:y|S:NONE|V:NONE",
+      "n_tokens": 641,
+      "n_types": 8,
+      "h_bits": 1.549,
+      "top_words": [
+        "y(303)",
+        "dy(274)",
+        "sy(35)",
+        "ly(12)",
+        "ry(11)"
+      ]
+    },
+    {
+      "sig": "G:NONE|P:NONE|RF:f|S:NONE|V:o",
+      "n_tokens": 923,
+      "n_types": 2,
+      "h_bits": 0.976,
+      "top_words": [
+        "ol(546)",
+        "or(377)"
+      ]
+    },
+    {
+      "sig": "G:NONE|P:d|RF:a|S:in|V:a",
+      "n_tokens": 1060,
+      "n_types": 2,
+      "h_bits": 0.726,
+      "top_words": [
+        "daiin(846)",
+        "dain(214)"
+      ]
+    },
+    {
+      "sig": "G:k|P:o|RF:e|S:ey|V:e",
+      "n_tokens": 293,
+      "n_types": 31,
+      "h_bits": 2.162,
+      "top_words": [
+        "okeey(184)",
+        "olkeey(38)",
+        "okeeey(27)",
+        "olkeeey(11)",
+        "okcheey(6)"
+      ]
+    },
+    {
+      "sig": "G:NONE|P:NONE|RF:f|S:NONE|V:a",
+      "n_tokens": 647,
+      "n_types": 2,
+      "h_bits": 0.968,
+      "top_words": [
+        "ar(391)",
+        "al(256)"
+      ]
+    },
+    {
+      "sig": "G:NONE|P:NONE|RF:a|S:in|V:a",
+      "n_tokens": 296,
+      "n_types": 7,
+      "h_bits": 2.089,
+      "top_words": [
+        "saiin(127)",
+        "raiin(64)",
+        "sain(64)",
+        "rain(22)",
+        "laiin(13)"
+      ]
+    },
+    {
+      "sig": "G:NONE|P:NONE|RF:f|S:NONE|V:NONE",
+      "n_tokens": 390,
+      "n_types": 10,
+      "h_bits": 1.581,
+      "top_words": [
+        "l(185)",
+        "r(165)",
+        "dl(21)",
+        "lr(10)",
+        "yl(2)"
+      ]
+    },
+    {
+      "sig": "G:k|P:qo|RF:k|S:edy|V:o",
+      "n_tokens": 582,
+      "n_types": 3,
+      "h_bits": 1.014,
+      "top_words": [
+        "qokeedy(307)",
+        "qokedy(274)",
+        "qoolkeedy(1)"
+      ]
+    },
+    {
+      "sig": "G:k|P:o|RF:k|S:edy|V:o",
+      "n_tokens": 298,
+      "n_types": 7,
+      "h_bits": 1.858,
+      "top_words": [
+        "okedy(115)",
+        "okeedy(110)",
+        "olkeedy(44)",
+        "olkedy(26)",
+        "oykeedy(1)"
+      ]
+    }
+  ]
+}

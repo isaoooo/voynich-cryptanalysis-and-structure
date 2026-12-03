@@ -279,6 +279,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r310 = load("exp310_celestial_stars_ls_vs_zodiac_lz_confound_controlled_audit.json")
     r311 = load("exp311_po_stripped_label_root_to_ring_and_prose_matching.json")
     r312 = load("exp312_pharma_top_shelf_ingredients_in_quire20_recipes.json")
+    r314 = load("exp314_within_5slot_residual_0657bits_anatomy.json")
+    r315 = load("exp315_quire20_starred_recipe_4element_flow_grammar.json")
+    r316 = load("exp316_residual_id_burstiness_and_local_topic_vs_latin.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -752,6 +755,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp312_lf_top_vs_bot_in_recipes_S_fisher", "positive_claim", float(r312["top_vs_bottom_shelf_recurrence_in_S"]["fisher_p"])),
         ("exp312_lf_top_repels_after_edy_vs_baseline_fisher", "positive_claim", float(r312["contrasts"]["Lf_top_vs_ALL_S_BASELINE"]["after_edy_p"])),
         ("exp312_lf_top_repels_after_edy_vs_edy_fisher", "positive_claim", float(r312["contrasts"]["Lf_top_vs_Process_edy"]["after_edy_p"])),
+        ("exp314_scribe2_within_5slot_folio_lock_perm", "positive_claim", float(r314["single_scribe_within_5slot_folio_locking"]["Scribe2_Balneo_B"]["perm_p"])),
+        ("exp314_scribe3_within_5slot_folio_lock_perm", "positive_claim", float(r314["single_scribe_within_5slot_folio_locking"]["Scribe3_Recipes_S"]["perm_p"])),
+        ("exp314_scribe1_within_5slot_folio_lock_null_check", "null_result", float(r314["single_scribe_within_5slot_folio_locking"]["Scribe1_Herbal_A"]["perm_p"])),
+        ("exp315_q20_18cell_para_progression_odd_even_spearman", "positive_claim", float(r315["odd_to_even_18cell_progression_replication"]["p"])),
+        ("exp316_within_folio_within_5slot_para_burst_null_check", "null_result", float(r316["MS408_All_Prose_WithinFolio_Within5Slot"]["perm_p"])),
+        ("exp316_q20_within_folio_within_5slot_para_burst_null_check", "null_result", float(r316["MS408_Quire20_Recipes_WithinFolio_Within5Slot"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

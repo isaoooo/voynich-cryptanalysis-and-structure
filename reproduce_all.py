@@ -329,6 +329,9 @@ from exp310_celestial_stars_ls_vs_zodiac_lz_confound_controlled_audit import run
 from exp311_po_stripped_label_root_to_ring_and_prose_matching import run_exp311
 from exp312_pharma_top_shelf_ingredients_in_quire20_recipes import run_exp312
 from exp313_90fig_milestone_unified_5slot_physical_functional_rulebook import run_exp313
+from exp314_within_5slot_residual_0657bits_anatomy import run_exp314
+from exp315_quire20_starred_recipe_4element_flow_grammar import run_exp315
+from exp316_residual_id_burstiness_and_local_topic_vs_latin import run_exp316
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -338,7 +341,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.4.0 — 313 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.5.0 — 316 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -669,6 +672,9 @@ def main():
     r311 = run_exp311()
     r312 = run_exp312()
     r313 = run_exp313()
+    r314 = run_exp314()
+    r315 = run_exp315()
+    r316 = run_exp316()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -685,7 +691,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "12.4.0",
+        "version": "12.5.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1077,6 +1083,9 @@ def main():
             "exp311_lf_o_peel_or": r311["productive_o_labelization_by_class"]["Lf"]["odds_ratio"],
             "exp312_lf_top_after_edy_rate": r312["quire20_slot_profiles"]["Lf_top_Ingredients"]["after_edy_rate"],
             "exp313_rulebook22_oov_start_end_auroc": r313["rulebook22_blind_even_oov_auroc"]["axis1_line_start_vs_end_oov_auroc"],
+            "exp314_scribe2_5slot_folio_z": r314["single_scribe_within_5slot_folio_locking"]["Scribe2_Balneo_B"]["perm_z"],
+            "exp315_q20_prog_odd_even_r": r315["odd_to_even_18cell_progression_replication"]["spearman_r"],
+            "exp316_within_folio_para_burst_pp": r316["MS408_All_Prose_WithinFolio_Within5Slot"]["excess_pp"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -8843,6 +8843,83 @@ def build_fig90_exp311_313(r311: dict, r312: dict, r313: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig91_exp314_316(r314: dict, r315: dict, r316: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 91: Within-5-Slot Residual Wall Anatomy (Exp314), Quire-20 Directed 6x6 Recipe Flow Grammar (Exp315) & Within-Folio Paragraph Burstiness Null vs Latin (Exp316)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 91 — Within-5-Slot Residual Anatomy (Exp314), Q20 Flow Grammar (Exp315) &amp; Paragraph Burstiness vs. Latin (Exp316)</text>')
+    lines.append('  <text x="28" y="53" class="note">70.3% of within-5-slot variants are d=1; residual locks onto Currier-B folios (z=+7.19/+6.61) yet shows ZERO within-folio paragraph burstiness (+0.15pp, p=0.38); Q20 flow 17/36 FDR!</text>')
+
+    # Panel A (Top-Left): Exp314 Single-Scribe Folio-Locking GIVEN Exact 5-Slot Signature
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Single-Scribe Folio-Locking Inside Exact 5-Slot Cells (Exp314)</text>')
+    st = r314["single_scribe_within_5slot_folio_locking"]
+    a_rows = [
+        ("Scribe 2 Balneo B", st["Scribe2_Balneo_B"], "#059669"),
+        ("Scribe 3 Recipes S", st["Scribe3_Recipes_S"], "#2563eb"),
+        ("Scribe 1 Herbal A", st["Scribe1_Herbal_A"], "#94a3b8"),
+    ]
+    ax0 = 186.0
+    for idx, (lbl, v, col) in enumerate(a_rows):
+        yc = 118 + idx * 34
+        bw = min(max((abs(v["perm_z"]) / 8.0) * 135.0, 8.0), 140.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{v["excess_pp"]:+.2f}pp (z={v["perm_z"]:+.2f}, p={v["perm_p"]:.3f})</text>')
+    ed = r314["within_cell_pair_edit_distance_freq_ge5"]
+    lines.append(f'  <text x="40" y="232" class="val" style="font-size:7.4px;fill:#059669">• Within-cell pairs (freq&gt;=5): d=1 {ed["d1_pct"]}% (ee/ii={ed["d1_pure_ee_ii_pct"]}%), d=2 {ed["d2_pct"]}%</text>')
+    lines.append(f'  <text x="40" y="250" class="axis" style="font-size:7.3px;fill:#475569">• Exact H(W|5Slot)={r314["exact_H_word_given_5slot_bits"]:.4f}b across {r314["multi_word_5slot_cells"]} multi-word cells</text>')
+
+    # Panel B (Top-Right): Exp316 Within-Folio Paragraph Burstiness (MS 408 vs Celsus Latin)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Within-Folio Paragraph Burstiness Inside 5-Slot Cells (Exp316)</text>')
+    b_rows = [
+        ("Real Latin (Celsus)", r316["Real_Medieval_Latin_Celsus_WithinFolio_Within5Slot"], "#d97706"),
+        ("MS 408 Quire-20 S", r316["MS408_Quire20_Recipes_WithinFolio_Within5Slot"], "#64748b"),
+        ("MS 408 Currier B", r316["MS408_CurrierB_WithinFolio_Within5Slot"], "#64748b"),
+        ("MS 408 All Prose", r316["MS408_All_Prose_WithinFolio_Within5Slot"], "#94a3b8"),
+        ("MS 408 Currier A", r316["MS408_CurrierA_WithinFolio_Within5Slot"], "#94a3b8"),
+    ]
+    bx0 = 616.0
+    for idx, (lbl, v, col) in enumerate(b_rows):
+        yc = 114 + idx * 24
+        bw = min(max((abs(v["excess_pp"]) / 20.0) * 135.0, 5.0), 140.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{v["excess_pp"]:+.2f}pp (z={v["perm_z"]:+.2f}, p={v["perm_p"]:.3f})</text>')
+    lines.append('  <text x="482" y="246" class="val" style="font-size:7.3px;fill:#dc2626">• ZERO paragraph burstiness in MS 408 (+0.08..+0.30pp, p&gt;0.37)!</text>')
+    lines.append('  <text x="482" y="261" class="axis" style="font-size:7.2px;fill:#475569">• Residual ID = folio-level scribal drift, NOT per-recipe nouns</text>')
+
+    # Panel C (Bottom Full-Width): Exp315 Quire-20 Starred Recipe Directed 6x6 Flow Grammar
+    lines.append('  <rect x="24" y="282" width="872" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Quire-20 Starred Recipes (n=239): Directed 6x6 Functional Flow Grammar (17/36 BH-FDR &lt; 0.05, Odd-&gt;Even Prog r=+0.8885 — Exp315)</text>')
+    enr = r315["top_enriched_transitions"][:4]
+    forb = r315["top_forbidden_transitions"][:4]
+    cx_l = 228.0
+    for idx, r in enumerate(enr):
+        yc = 330 + idx * 28
+        bw = min(max((abs(r["z"]) / 7.0) * 115.0, 8.0), 120.0)
+        lbl = f'{r["from"]} -> {r["to"]}'
+        lines.append(f'  <text x="{cx_l - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx_l:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{cx_l + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{r["fold"]:.2f}x (z={r["z"]:+.2f})</text>')
+    cx_r = 668.0
+    for idx, r in enumerate(forb):
+        yc = 330 + idx * 28
+        bw = min(max((abs(r["z"]) / 7.0) * 115.0, 8.0), 120.0)
+        lbl = f'{r["from"]} -> {r["to"]}'
+        lines.append(f'  <text x="{cx_r - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx_r:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{cx_r + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{r["fold"]:.2f}x (z={r["z"]:+.2f})</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:7.4px;fill:#059669">• Pipeline: [PLANT_INGR -&gt; AIIN_OPER -&gt; BALNEO_FLUID/CLOSER] + [PROCESS_EDY -&gt; EDY] | Forbidden: EDY-&gt;PLANT, CLOSER-&gt;OPENER/EDY, AIIN-&gt;AIIN</text>')
+    lines.append('  <text x="28" y="498" class="note">v12.5.0: 316 experiments, 91 figures, 477 primary tests (312/316 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -9145,6 +9222,9 @@ def generate_figures() -> list[Path]:
     r311 = json.loads((RESULTS_DIR / "exp311_po_stripped_label_root_to_ring_and_prose_matching.json").read_text(encoding="utf-8"))
     r312 = json.loads((RESULTS_DIR / "exp312_pharma_top_shelf_ingredients_in_quire20_recipes.json").read_text(encoding="utf-8"))
     r313 = json.loads((RESULTS_DIR / "exp313_90fig_milestone_unified_5slot_physical_functional_rulebook.json").read_text(encoding="utf-8"))
+    r314 = json.loads((RESULTS_DIR / "exp314_within_5slot_residual_0657bits_anatomy.json").read_text(encoding="utf-8"))
+    r315 = json.loads((RESULTS_DIR / "exp315_quire20_starred_recipe_4element_flow_grammar.json").read_text(encoding="utf-8"))
+    r316 = json.loads((RESULTS_DIR / "exp316_residual_id_burstiness_and_local_topic_vs_latin.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -9237,6 +9317,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig88_exp305_307_physical_label_taxonomy_jar_vs_plant_flow_and_5d_showdown.svg", build_fig88_exp305_307(r305, r306, r307)),
         (FIGURES_DIR / "fig89_exp308_310_jar_compounds_shelf_gradient_and_celestial_double_dissociation.svg", build_fig89_exp308_310(r308, r309, r310)),
         (FIGURES_DIR / "fig90_exp311_313_90fig_milestone_o_operator_q20_ingredient_slots_and_rulebook.svg", build_fig90_exp311_313(r311, r312, r313)),
+        (FIGURES_DIR / "fig91_exp314_316_residual_wall_anatomy_q20_flow_grammar_and_para_burstiness.svg", build_fig91_exp314_316(r314, r315, r316)),
     ]
     written = []
     for path, content in outputs:

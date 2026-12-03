@@ -1,0 +1,53 @@
+{
+  "experiment": "Exp316_Residual_ID_Burstiness_And_Local_Topic_Vs_Latin",
+  "MS408_All_Prose_WithinFolio_Within5Slot": {
+    "n_active_folio_5slot_strata": 780,
+    "n_same_para_pairs": 8649,
+    "obs_same_word_rate": 0.5917,
+    "null_same_word_rate": 0.5902,
+    "excess_pp": 0.15,
+    "fold": 1.003,
+    "perm_z": 0.32,
+    "perm_p": 0.3776223776223776
+  },
+  "MS408_CurrierA_WithinFolio_Within5Slot": {
+    "n_active_folio_5slot_strata": 127,
+    "n_same_para_pairs": 1079,
+    "obs_same_word_rate": 0.5329,
+    "null_same_word_rate": 0.5321,
+    "excess_pp": 0.08,
+    "fold": 1.002,
+    "perm_z": 0.08,
+    "perm_p": 0.47152847152847155
+  },
+  "MS408_CurrierB_WithinFolio_Within5Slot": {
+    "n_active_folio_5slot_strata": 651,
+    "n_same_para_pairs": 7569,
+    "obs_same_word_rate": 0.6002,
+    "null_same_word_rate": 0.5985,
+    "excess_pp": 0.17,
+    "fold": 1.003,
+    "perm_z": 0.32,
+    "perm_p": 0.38461538461538464
+  },
+  "MS408_Quire20_Recipes_WithinFolio_Within5Slot": {
+    "n_active_folio_5slot_strata": 359,
+    "n_same_para_pairs": 2527,
+    "obs_same_word_rate": 0.5956,
+    "null_same_word_rate": 0.5926,
+    "excess_pp": 0.3,
+    "fold": 1.005,
+    "perm_z": 0.28,
+    "perm_p": 0.3806193806193806
+  },
+  "Real_Medieval_Latin_Celsus_WithinFolio_Within5Slot": {
+    "n_active_folio_5slot_strata": 8,
+    "n_same_para_pairs": 21,
+    "obs_same_word_rate": 0.7143,
+    "null_same_word_rate": 0.5359,
+    "excess_pp": 17.84,
+    "fold": 1.333,
+    "perm_z": 1.65,
+    "perm_p": 0.08091908091908091
+  }
+}

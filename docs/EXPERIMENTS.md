@@ -1381,3 +1381,18 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Exports the 17th SHA-256 CSV ledger (`data/ms408_90fig_5slot_physical_functional_rulebook.csv`, `22` replicated rules, `0` unproven plaintext words claimed). Strictly on unseen Even Quires (`n = 19,280`), **`100.0%`** receive `>= 1` tag and **`99.51%`** (`98.80%` on `3,836` 100% OOV tokens) receive `>= 2` simultaneous tags (`mean = 3.06` tags/tok), achieving 22-rule-only blind OOV `AUROC = 0.8036` (LineStart/End) and `0.6777` (Label/Prose).
 
 ![Figure 90 — 90-Figure Milestone: Productive o- Operator, Q20 Ingredient Slots & 22-Rule Codebook](../figures/fig90_exp311_313_90fig_milestone_o_operator_q20_ingredient_slots_and_rulebook.svg)
+
+---
+
+### 90. Within-5-Slot Residual Wall Anatomy, Quire-20 Directed 6×6 Recipe Flow Grammar & Paragraph Burstiness Null vs. Latin (`exp314`–`exp316`, `v12.5.0`)
+
+- **Within-5-Slot Residual Wall Anatomy & Single-Scribe Folio Locking (`src/exp314_within_5slot_residual_0657bits_anatomy.py`)**:
+  - Across all `3,806` 5-slot cells (`1,591` multi-word cells, exact `H(Word | 5-Slot) = 0.9651 b/tok`), **`70.28%`** of frequent within-cell pairs (`freq >= 5`, `n = 397`) differ by just `d = 1` character (`18.39%` pure `e<->ee / i<->ii`), `24.69%` by `d = 2`, and only `5.04%` by `d >= 3`.
+  - Strictly within a single scribe, residual word choice inside identical 5-slot cells locks onto specific Currier-B folios (**Scribe 2 Balneo `+3.05 pp, z = +7.19, p = 0.0010`**, **Scribe 3 Quire-20 Recipes `+3.12 pp, z = +6.61, p = 0.0010`**) while testing null in **Scribe 1 Herbal A (`+0.44 pp, z = +0.51, p = 0.299`)**.
+- **Quire-20 Starred Recipe Directed 6×6 Flow Grammar (`src/exp315_quire20_starred_recipe_4element_flow_grammar.py`)**:
+  - Across `1,164` Quire-20 `@P` lines (`239` multi-line starred recipes), **`17/36` directed functional transitions survive BH-FDR < 0.05** over 1,000x within-line shuffles, defining a clean directed recipe pipeline: **`PLANT_INGR -> AIIN_OPER` (`1.22×, z = +3.00`) -> `BALNEO_FLUID` (`1.44×, z = +4.17`) / `CLOSER_M_AR` (`1.24×, z = +3.16`)**, plus **`PROCESS_EDY -> PROCESS_EDY` (`1.30×, z = +6.45`)**, with strongly forbidden reversals (`CLOSER -> OPENER 0.41×, z = -4.91`; `CLOSER -> EDY 0.67×, z = -4.44`; `EDY -> PLANT 0.69×, z = -4.31`; `AIIN -> AIIN 0.76×, z = -3.99`).
+  - The 18-cell (`3` paragraph zones × `6` functional classes) recipe progression curve replicates blind Odd→Even folios at **`Spearman r = +0.8885, p = 8.39e-7`**.
+- **Within-Folio Paragraph Burstiness Inside Identical 5-Slot Cells vs. Real Medieval Latin (`src/exp316_residual_id_burstiness_and_local_topic_vs_latin.py`)**:
+  - Controlling simultaneously for BOTH exact folio `f` AND exact 5-slot cell `sig`, MS 408 exhibits **ZERO paragraph-level burstiness** (`All Prose +0.15 pp, z = +0.32, p = 0.378`; `Currier A +0.08 pp, p = 0.472`; `Currier B +0.17 pp, p = 0.385`; `Quire-20 Recipes +0.30 pp, p = 0.381`) vs. **Real Medieval Latin (*Celsus*) `+17.84 pp` (`71.43% vs 53.59%, z = +1.65`)** — demonstrating that within-5-slot residual variation is folio-level scribal/orthographic drift rather than per-recipe lexical nouns (`0` historical plaintext words claimed).
+
+![Figure 91 — Within-5-Slot Residual Wall Anatomy, Q20 Flow Grammar & Paragraph Burstiness](../figures/fig91_exp314_316_residual_wall_anatomy_q20_flow_grammar_and_para_burstiness.svg)

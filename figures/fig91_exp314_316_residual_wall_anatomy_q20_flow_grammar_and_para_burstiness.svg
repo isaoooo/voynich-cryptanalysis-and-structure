@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 91: Within-5-Slot Residual Wall Anatomy (Exp314), Quire-20 Directed 6x6 Recipe Flow Grammar (Exp315) &amp; Within-Folio Paragraph Burstiness Null vs Latin (Exp316)">
+  <title>Figure 91: Within-5-Slot Residual Wall Anatomy (Exp314), Quire-20 Directed 6x6 Recipe Flow Grammar (Exp315) &amp; Within-Folio Paragraph Burstiness Null vs Latin (Exp316)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 91 — Within-5-Slot Residual Anatomy (Exp314), Q20 Flow Grammar (Exp315) &amp; Paragraph Burstiness vs. Latin (Exp316)</text>
+  <text x="28" y="53" class="note">70.3% of within-5-slot variants are d=1; residual locks onto Currier-B folios (z=+7.19/+6.61) yet shows ZERO within-folio paragraph burstiness (+0.15pp, p=0.38); Q20 flow 17/36 FDR!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Single-Scribe Folio-Locking Inside Exact 5-Slot Cells (Exp314)</text>
+  <text x="178.0" y="122" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Scribe 2 Balneo B</text>
+  <rect x="186.0" y="112" width="121.3" height="12" rx="2" fill="#059669"/>
+  <text x="312.3" y="122" class="val" style="font-size:7.2px">+3.05pp (z=+7.19, p=0.001)</text>
+  <text x="178.0" y="156" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Scribe 3 Recipes S</text>
+  <rect x="186.0" y="146" width="111.5" height="12" rx="2" fill="#2563eb"/>
+  <text x="302.5" y="156" class="val" style="font-size:7.2px">+3.12pp (z=+6.61, p=0.001)</text>
+  <text x="178.0" y="190" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Scribe 1 Herbal A</text>
+  <rect x="186.0" y="180" width="8.6" height="12" rx="2" fill="#94a3b8"/>
+  <text x="199.6" y="190" class="val" style="font-size:7.2px">+0.44pp (z=+0.51, p=0.299)</text>
+  <text x="40" y="232" class="val" style="font-size:7.4px;fill:#059669">• Within-cell pairs (freq&gt;=5): d=1 70.28% (ee/ii=18.39%), d=2 24.69%</text>
+  <text x="40" y="250" class="axis" style="font-size:7.3px;fill:#475569">• Exact H(W|5Slot)=0.9651b across 1591 multi-word cells</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Within-Folio Paragraph Burstiness Inside 5-Slot Cells (Exp316)</text>
+  <text x="608.0" y="118" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Real Latin (Celsus)</text>
+  <rect x="616.0" y="109" width="120.4" height="10" rx="2" fill="#d97706"/>
+  <text x="741.4" y="118" class="val" style="font-size:7.1px">+17.84pp (z=+1.65, p=0.081)</text>
+  <text x="608.0" y="142" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">MS 408 Quire-20 S</text>
+  <rect x="616.0" y="133" width="5.0" height="10" rx="2" fill="#64748b"/>
+  <text x="626.0" y="142" class="val" style="font-size:7.1px">+0.30pp (z=+0.28, p=0.381)</text>
+  <text x="608.0" y="166" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">MS 408 Currier B</text>
+  <rect x="616.0" y="157" width="5.0" height="10" rx="2" fill="#64748b"/>
+  <text x="626.0" y="166" class="val" style="font-size:7.1px">+0.17pp (z=+0.32, p=0.385)</text>
+  <text x="608.0" y="190" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">MS 408 All Prose</text>
+  <rect x="616.0" y="181" width="5.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="626.0" y="190" class="val" style="font-size:7.1px">+0.15pp (z=+0.32, p=0.378)</text>
+  <text x="608.0" y="214" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">MS 408 Currier A</text>
+  <rect x="616.0" y="205" width="5.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="626.0" y="214" class="val" style="font-size:7.1px">+0.08pp (z=+0.08, p=0.472)</text>
+  <text x="482" y="246" class="val" style="font-size:7.3px;fill:#dc2626">• ZERO paragraph burstiness in MS 408 (+0.08..+0.30pp, p&gt;0.37)!</text>
+  <text x="482" y="261" class="axis" style="font-size:7.2px;fill:#475569">• Residual ID = folio-level scribal drift, NOT per-recipe nouns</text>
+  <rect x="24" y="282" width="872" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Quire-20 Starred Recipes (n=239): Directed 6x6 Functional Flow Grammar (17/36 BH-FDR &lt; 0.05, Odd-&gt;Even Prog r=+0.8885 — Exp315)</text>
+  <text x="220.0" y="334" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">PROCESS_EDY -&gt; PROCESS_EDY</text>
+  <rect x="228.0" y="325" width="106.0" height="10" rx="2" fill="#059669"/>
+  <text x="339.0" y="334" class="val" style="font-size:7.1px">1.30x (z=+6.45)</text>
+  <text x="220.0" y="362" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">AIIN_OPER -&gt; BALNEO_FLUID</text>
+  <rect x="228.0" y="353" width="68.5" height="10" rx="2" fill="#059669"/>
+  <text x="301.5" y="362" class="val" style="font-size:7.1px">1.44x (z=+4.17)</text>
+  <text x="220.0" y="390" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">BALNEO_FLUID -&gt; BALNEO_FLUID</text>
+  <rect x="228.0" y="381" width="61.9" height="10" rx="2" fill="#059669"/>
+  <text x="294.9" y="390" class="val" style="font-size:7.1px">1.50x (z=+3.77)</text>
+  <text x="220.0" y="418" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">AIIN_OPER -&gt; CLOSER_M_AR</text>
+  <rect x="228.0" y="409" width="51.9" height="10" rx="2" fill="#059669"/>
+  <text x="284.9" y="418" class="val" style="font-size:7.1px">1.24x (z=+3.16)</text>
+  <text x="660.0" y="334" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">CLOSER_M_AR -&gt; OPENER_PF</text>
+  <rect x="668.0" y="325" width="80.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="753.7" y="334" class="val" style="font-size:7.1px">0.41x (z=-4.91)</text>
+  <text x="660.0" y="362" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">CLOSER_M_AR -&gt; PROCESS_EDY</text>
+  <rect x="668.0" y="353" width="72.9" height="10" rx="2" fill="#dc2626"/>
+  <text x="745.9" y="362" class="val" style="font-size:7.1px">0.67x (z=-4.44)</text>
+  <text x="660.0" y="390" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">PROCESS_EDY -&gt; PLANT_INGR</text>
+  <rect x="668.0" y="381" width="70.8" height="10" rx="2" fill="#dc2626"/>
+  <text x="743.8" y="390" class="val" style="font-size:7.1px">0.69x (z=-4.31)</text>
+  <text x="660.0" y="418" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">AIIN_OPER -&gt; AIIN_OPER</text>
+  <rect x="668.0" y="409" width="65.6" height="10" rx="2" fill="#dc2626"/>
+  <text x="738.5" y="418" class="val" style="font-size:7.1px">0.76x (z=-3.99)</text>
+  <text x="40" y="458" class="val" style="font-size:7.4px;fill:#059669">• Pipeline: [PLANT_INGR -&gt; AIIN_OPER -&gt; BALNEO_FLUID/CLOSER] + [PROCESS_EDY -&gt; EDY] | Forbidden: EDY-&gt;PLANT, CLOSER-&gt;OPENER/EDY, AIIN-&gt;AIIN</text>
+  <text x="28" y="498" class="note">v12.5.0: 316 experiments, 91 figures, 477 primary tests (312/316 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>
+</svg>
