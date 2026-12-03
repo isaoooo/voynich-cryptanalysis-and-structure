@@ -7303,6 +7303,83 @@ def build_fig69_exp248_250(r248: dict, r249: dict, r250: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig70_exp251_253(r251: dict, r252: dict, r253: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 70 (70-Figure Milestone): Stage-2 Phrase Collocations (exp251), Within-Currier-B Balneo-Recipes Bridges (exp252) & Network Nomenclator vs Notation (exp253)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 70 — 70-Figure Milestone: Stage-2 Phrases (exp251), Balneo&lt;-&gt;Recipes Bridges (exp252) &amp; Network Showdown (exp253)</text>')
+    lines.append('  <text x="28" y="53" class="note">552 Stage-2 phrases replicate Odd-&gt;Even (r=+0.563, 1.55x); Balneo vs Herbal-B r=+0.706 (13 bridges); Stage-2 PPMI network favors Nomenclators 1.94x!</text>')
+
+    # Panel A (Top-Left): Exp251 Stage-2 Formulaic Bigram Replication
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Stage-2 Formulaic Phrases Odd-&gt;Even (exp251)</text>')
+    hm251 = r251["headline_metrics"]
+    top5 = r251["top20_replicated_stage2_bigrams"][:4]
+    ax0 = 148.0
+    for i, row in enumerate(top5):
+        yc = 116 + i * 24
+        val = 0.5 * (row["odd_pmi"] + row["even_pmi"])
+        bw = min(max(val * 34.0, 12.0), 156.0)
+        col = "#059669" if i == 0 else "#2563eb"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(row["stage2_bigram"])}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">Odd +{row["odd_pmi"]:.2f} / Even +{row["even_pmi"]:.2f} ({row["odd_count"]}/{row["even_count"]})</text>')
+    lines.append('  <line x1="38" y1="214" x2="440" y2="214" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="40" y="233" class="val" style="font-size:7.8px;fill:#059669">552 Shared Phrases: Blind PMI r=+{hm251["blind_odd_even_pmi_r"]:.4f} (p=1.7e-47) | Top-50 {hm251["top50_even_enrichment_ratio"]:.2f}x (z=+{hm251["top50_even_enrichment_z"]:.1f})!</text>')
+    lines.append(f'  <text x="40" y="250" class="axis" style="font-size:7.5px;fill:#334155">Real phrase-level grammar, looser than verbatim Celsus Latin (r=+{hm251["celsus_split_pmi_r"]:.3f}).</text>')
+
+    # Panel B (Bottom-Left): Exp252 Within-Currier-B Balneo vs Herbal-B & Recipes Bridges
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Within-Currier-B Balneo&lt;-&gt;Recipes Bridges (exp252)</text>')
+    hm252 = r252["headline_metrics"]
+    b_rows = [
+        ("Balneo vs Herbal-B", hm252["balneo_vs_herbalB_odd_even_r"], f"Odd-&gt;Even r=+{hm252['balneo_vs_herbalB_odd_even_r']:.4f} (p=9.5e-19!)", "#059669"),
+        ("Recipes vs Herbal-B", hm252["recipes_vs_herbalB_odd_even_r"], f"Odd-&gt;Even r=+{hm252['recipes_vs_herbalB_odd_even_r']:.4f} (p=1.4e-9)", "#2563eb"),
+        ("Balneo(O) vs Rec(E)", hm252["cross_split_balneo_recipes_r"], f"Cross-Split r=+{hm252['cross_split_balneo_recipes_r']:.3f} (p=0.086; distinct vocabs)", "#f59e0b"),
+    ]
+    bx0 = 156.0
+    for i, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 330 + i * 28
+        bw = min(max(val * 210.0, 12.0), 156.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">{txt}</text>')
+    lines.append('  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="40" y="446" class="val" style="font-size:7.8px;fill:#059669">{hm252["n_replicated_bridges"]} Blindly Replicated Balneo+Recipes Bridge Roots (0 dialect confound):</text>')
+    lines.append('  <text x="40" y="463" class="axis" style="font-size:7.5px;fill:#334155">Top-5: fsh (58B/29S), fche (17B/40S), fk (39B/180S), ft, fa (0 words claimed).</text>')
+
+    # Panel C (Right): Exp253 Stage-2 Root PPMI Network Topology Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Stage-2 PPMI Network: Nomenclator vs Notation (exp253)</text>')
+    t253 = r253["ms408_stage2_network"]
+    lines.append(f'  <text x="482" y="108" class="axis" style="font-size:7.8px;fill:#334155">MS 408 Stage-2: Clust={t253["clustering_over_er"]:.2f}x | EffRank={t253["spectral_eff_rank"]:.3f} | Assort={t253["degree_assortativity"]:+.3f} | ModQ={t253["spectral_modularity_Q"]:.3f}</text>')
+    lines.append('  <text x="484" y="136" class="val" style="font-size:7.6px;fill:#475569">Competitor Stream (5% PPMI)     4D Dist   Clust    Assort   ModQ</text>')
+    lines.append('  <line x1="480" y1="142" x2="884" y2="142" stroke="#cbd5e1" stroke-width="1"/>')
+    for i, row in enumerate(r253["ranked_competitors"]):
+        yc = 166 + i * 33
+        is_nom = "NOMENCLATOR" in row["class"]
+        col = "#059669" if is_nom else "#dc2626"
+        bg = "#ecfdf5" if is_nom else ("#ffffff" if i % 2 == 0 else "#fef2f2")
+        lines.append(f'  <rect x="480" y="{yc - 12}" width="404" height="25" rx="3" fill="{bg}" stroke="#e2e8f0" stroke-width="0.6"/>')
+        lines.append(f'  <text x="486" y="{yc + 4}" class="val" style="font-size:7.4px;fill:{col}">#{i+1} {escape(row["stream"][:25])}</text>')
+        lines.append(f'  <text x="674" y="{yc + 4}" class="val" style="font-size:7.6px;fill:{col}">{row["dist_4d_to_ms408"]:.3f}</text>')
+        lines.append(f'  <text x="728" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#0f172a">{row["clustering_over_er"]:5.2f}x</text>')
+        lines.append(f'  <text x="784" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#0f172a">{row["degree_assortativity"]:+.3f}</text>')
+        lines.append(f'  <text x="840" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#0f172a">{row["spectral_modularity_Q"]:.3f}</text>')
+    hm253 = r253["headline_metrics"]
+    lines.append('  <line x1="480" y1="368" x2="884" y2="368" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="484" y="392" class="val" style="font-size:8.0px;fill:#059669">Network Topology Verdict: Nomenclators Win {hm253["proximity_advantage_ratio"]:.2f}x!</text>')
+    lines.append(f'  <text x="484" y="414" class="axis" style="font-size:7.7px;fill:#0f172a">• Class [13] Nomenclators mean d={hm253["class13_nomenclator_mean_dist"]:.3f} vs Class [14] Notations {hm253["class14_notation_mean_dist"]:.3f}.</text>')
+    lines.append('  <text x="484" y="433" class="axis" style="font-size:7.7px;fill:#0f172a">• Notations over-cluster (5.2x-13.4x); MS 408 (2.28x) matches Latin/Italian.</text>')
+    lines.append('  <text x="484" y="452" class="axis" style="font-size:7.7px;fill:#2563eb">• Independent 2nd confirmation alongside Exp218 macro-growth (1.76x)!</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 70 (v10.1.0 — 70-Figure Milestone): Stage-2 formulaic phrases, 13 Currier-B Balneo+Recipes bridges &amp; 1.94x Nomenclator network topology win.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -7542,6 +7619,9 @@ def generate_figures() -> list[Path]:
     r248 = json.loads((RESULTS_DIR / "exp248_stage2_root_topic_and_ab_validation.json").read_text(encoding="utf-8"))
     r249 = json.loads((RESULTS_DIR / "exp249_stage2_triple_decipherment_attack.json").read_text(encoding="utf-8"))
     r250 = json.loads((RESULTS_DIR / "exp250_250exp_golden_stage2_crib_dossier.json").read_text(encoding="utf-8"))
+    r251 = json.loads((RESULTS_DIR / "exp251_stage2_phrase_collocation_and_dosage_audit.json").read_text(encoding="utf-8"))
+    r252 = json.loads((RESULTS_DIR / "exp252_balneo_recipes_liquid_bridge_cribs.json").read_text(encoding="utf-8"))
+    r253 = json.loads((RESULTS_DIR / "exp253_stage2_network_nomenclator_vs_notation_verdict.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -7613,6 +7693,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig67_exp242_244_zero_leakage_avalanche_circumfix_anatomy_and_5lang_roots.svg", build_fig67_exp242_244(r242, r243, r244)),
         (FIGURES_DIR / "fig68_exp245_247_root_allomorphs_skeleton_showdown_and_chao1_lexicon.svg", build_fig68_exp245_247(r245, r246, r247)),
         (FIGURES_DIR / "fig69_exp248_250_stage2_validation_triple_attack_and_250exp_milestone.svg", build_fig69_exp248_250(r248, r249, r250)),
+        (FIGURES_DIR / "fig70_exp251_253_stage2_phrases_balneo_bridges_and_network_verdict.svg", build_fig70_exp251_253(r251, r252, r253)),
     ]
     written = []
     for path, content in outputs:

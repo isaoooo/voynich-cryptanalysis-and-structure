@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 70 (70-Figure Milestone): Stage-2 Phrase Collocations (exp251), Within-Currier-B Balneo-Recipes Bridges (exp252) &amp; Network Nomenclator vs Notation (exp253)">
+  <title>Figure 70 (70-Figure Milestone): Stage-2 Phrase Collocations (exp251), Within-Currier-B Balneo-Recipes Bridges (exp252) &amp; Network Nomenclator vs Notation (exp253)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 70 — 70-Figure Milestone: Stage-2 Phrases (exp251), Balneo&lt;-&gt;Recipes Bridges (exp252) &amp; Network Showdown (exp253)</text>
+  <text x="28" y="53" class="note">552 Stage-2 phrases replicate Odd-&gt;Even (r=+0.563, 1.55x); Balneo vs Herbal-B r=+0.706 (13 bridges); Stage-2 PPMI network favors Nomenclators 1.94x!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Stage-2 Formulaic Phrases Odd-&gt;Even (exp251)</text>
+  <text x="140.0" y="120" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">tc + kc</text>
+  <rect x="148.0" y="111" width="144.8" height="9.5" rx="2" fill="#059669"/>
+  <text x="297.8" y="120" class="val" style="font-size:7.4px">Odd +4.19 / Even +4.33 (4/4)</text>
+  <text x="140.0" y="144" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">ho + ct</text>
+  <rect x="148.0" y="135" width="91.5" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="244.5" y="144" class="val" style="font-size:7.4px">Odd +2.45 / Even +2.93 (3/3)</text>
+  <text x="140.0" y="168" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">cho + kc</text>
+  <rect x="148.0" y="159" width="86.0" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="239.0" y="168" class="val" style="font-size:7.4px">Odd +2.44 / Even +2.62 (3/3)</text>
+  <text x="140.0" y="192" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">os + he</text>
+  <rect x="148.0" y="183" width="89.8" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="242.8" y="192" class="val" style="font-size:7.4px">Odd +2.92 / Even +2.36 (5/3)</text>
+  <line x1="38" y1="214" x2="440" y2="214" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="233" class="val" style="font-size:7.8px;fill:#059669">552 Shared Phrases: Blind PMI r=+0.5632 (p=1.7e-47) | Top-50 1.55x (z=+7.5)!</text>
+  <text x="40" y="250" class="axis" style="font-size:7.5px;fill:#334155">Real phrase-level grammar, looser than verbatim Celsus Latin (r=+0.952).</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Within-Currier-B Balneo&lt;-&gt;Recipes Bridges (exp252)</text>
+  <text x="148.0" y="334" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Balneo vs Herbal-B</text>
+  <rect x="156.0" y="325" width="148.2" height="10" rx="2" fill="#059669"/>
+  <text x="309.2" y="334" class="val" style="font-size:7.4px">Odd-&gt;Even r=+0.7055 (p=9.5e-19!)</text>
+  <text x="148.0" y="362" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Recipes vs Herbal-B</text>
+  <rect x="156.0" y="353" width="110.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="271.4" y="362" class="val" style="font-size:7.4px">Odd-&gt;Even r=+0.5255 (p=1.4e-9)</text>
+  <text x="148.0" y="390" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Balneo(O) vs Rec(E)</text>
+  <rect x="156.0" y="381" width="33.6" height="10" rx="2" fill="#f59e0b"/>
+  <text x="194.6" y="390" class="val" style="font-size:7.4px">Cross-Split r=+0.160 (p=0.086; distinct vocabs)</text>
+  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="446" class="val" style="font-size:7.8px;fill:#059669">13 Blindly Replicated Balneo+Recipes Bridge Roots (0 dialect confound):</text>
+  <text x="40" y="463" class="axis" style="font-size:7.5px;fill:#334155">Top-5: fsh (58B/29S), fche (17B/40S), fk (39B/180S), ft, fa (0 words claimed).</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Stage-2 PPMI Network: Nomenclator vs Notation (exp253)</text>
+  <text x="482" y="108" class="axis" style="font-size:7.8px;fill:#334155">MS 408 Stage-2: Clust=2.28x | EffRank=0.148 | Assort=-0.019 | ModQ=0.228</text>
+  <text x="484" y="136" class="val" style="font-size:7.6px;fill:#475569">Competitor Stream (5% PPMI)     4D Dist   Clust    Assort   ModQ</text>
+  <line x1="480" y1="142" x2="884" y2="142" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="480" y="154" width="404" height="25" rx="3" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="170" class="val" style="font-size:7.4px;fill:#059669">#1 Nomenclator_Macer_Latin</text>
+  <text x="674" y="170" class="val" style="font-size:7.6px;fill:#059669">1.921</text>
+  <text x="728" y="170" class="axis" style="font-size:7.5px;fill:#0f172a"> 3.71x</text>
+  <text x="784" y="170" class="axis" style="font-size:7.5px;fill:#0f172a">+0.104</text>
+  <text x="840" y="170" class="axis" style="font-size:7.5px;fill:#0f172a">0.259</text>
+  <rect x="480" y="187" width="404" height="25" rx="3" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="203" class="val" style="font-size:7.4px;fill:#059669">#2 Nomenclator_Old_Italian</text>
+  <text x="674" y="203" class="val" style="font-size:7.6px;fill:#059669">2.062</text>
+  <text x="728" y="203" class="axis" style="font-size:7.5px;fill:#0f172a"> 2.00x</text>
+  <text x="784" y="203" class="axis" style="font-size:7.5px;fill:#0f172a">-0.065</text>
+  <text x="840" y="203" class="axis" style="font-size:7.5px;fill:#0f172a">0.237</text>
+  <rect x="480" y="220" width="404" height="25" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="236" class="val" style="font-size:7.4px;fill:#dc2626">#3 Notation_Alfonsine_Table</text>
+  <text x="674" y="236" class="val" style="font-size:7.6px;fill:#dc2626">2.070</text>
+  <text x="728" y="236" class="axis" style="font-size:7.5px;fill:#0f172a"> 5.21x</text>
+  <text x="784" y="236" class="axis" style="font-size:7.5px;fill:#0f172a">+0.042</text>
+  <text x="840" y="236" class="axis" style="font-size:7.5px;fill:#0f172a">0.317</text>
+  <rect x="480" y="253" width="404" height="25" rx="3" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="269" class="val" style="font-size:7.4px;fill:#059669">#4 Nomenclator_Celsus_Latin</text>
+  <text x="674" y="269" class="val" style="font-size:7.6px;fill:#059669">2.138</text>
+  <text x="728" y="269" class="axis" style="font-size:7.5px;fill:#0f172a"> 2.62x</text>
+  <text x="784" y="269" class="axis" style="font-size:7.5px;fill:#0f172a">+0.028</text>
+  <text x="840" y="269" class="axis" style="font-size:7.5px;fill:#0f172a">0.220</text>
+  <rect x="480" y="286" width="404" height="25" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="302" class="val" style="font-size:7.4px;fill:#dc2626">#5 Notation_Finite_WorkshopC</text>
+  <text x="674" y="302" class="val" style="font-size:7.6px;fill:#dc2626">4.595</text>
+  <text x="728" y="302" class="axis" style="font-size:7.5px;fill:#0f172a"> 6.76x</text>
+  <text x="784" y="302" class="axis" style="font-size:7.5px;fill:#0f172a">+0.131</text>
+  <text x="840" y="302" class="axis" style="font-size:7.5px;fill:#0f172a">0.398</text>
+  <rect x="480" y="319" width="404" height="25" rx="3" fill="#fef2f2" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="335" class="val" style="font-size:7.4px;fill:#dc2626">#6 Notation_ABC_Bar_Motifs</text>
+  <text x="674" y="335" class="val" style="font-size:7.6px;fill:#dc2626">5.233</text>
+  <text x="728" y="335" class="axis" style="font-size:7.5px;fill:#0f172a">13.36x</text>
+  <text x="784" y="335" class="axis" style="font-size:7.5px;fill:#0f172a">+0.813</text>
+  <text x="840" y="335" class="axis" style="font-size:7.5px;fill:#0f172a">0.377</text>
+  <line x1="480" y1="368" x2="884" y2="368" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="484" y="392" class="val" style="font-size:8.0px;fill:#059669">Network Topology Verdict: Nomenclators Win 1.94x!</text>
+  <text x="484" y="414" class="axis" style="font-size:7.7px;fill:#0f172a">• Class [13] Nomenclators mean d=2.040 vs Class [14] Notations 3.966.</text>
+  <text x="484" y="433" class="axis" style="font-size:7.7px;fill:#0f172a">• Notations over-cluster (5.2x-13.4x); MS 408 (2.28x) matches Latin/Italian.</text>
+  <text x="484" y="452" class="axis" style="font-size:7.7px;fill:#2563eb">• Independent 2nd confirmation alongside Exp218 macro-growth (1.76x)!</text>
+  <text x="28" y="505" class="note">Fig. 70 (v10.1.0 — 70-Figure Milestone): Stage-2 formulaic phrases, 13 Currier-B Balneo+Recipes bridges &amp; 1.94x Nomenclator network topology win.</text>
+</svg>

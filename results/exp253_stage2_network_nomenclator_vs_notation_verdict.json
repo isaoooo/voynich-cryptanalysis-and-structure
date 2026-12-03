@@ -1,0 +1,83 @@
+{
+  "experiment": "Exp253_Stage2_Network_Nomenclator_vs_Notation_Showdown",
+  "ms408_stage2_network": {
+    "class": "TARGET",
+    "clustering_over_er": 2.277,
+    "spectral_eff_rank": 0.1482,
+    "degree_assortativity": -0.0192,
+    "spectral_modularity_Q": 0.2275
+  },
+  "ranked_competitors": [
+    {
+      "stream": "Nomenclator_Macer_Latin",
+      "class": "CLASS13_NOMENCLATOR",
+      "clustering_over_er": 3.709,
+      "spectral_eff_rank": 0.1003,
+      "degree_assortativity": 0.104,
+      "spectral_modularity_Q": 0.2594,
+      "dist_4d_to_ms408": 1.921
+    },
+    {
+      "stream": "Nomenclator_Old_Italian",
+      "class": "CLASS13_NOMENCLATOR",
+      "clustering_over_er": 1.995,
+      "spectral_eff_rank": 0.0927,
+      "degree_assortativity": -0.0645,
+      "spectral_modularity_Q": 0.2372,
+      "dist_4d_to_ms408": 2.062
+    },
+    {
+      "stream": "Notation_Alfonsine_Table",
+      "class": "CLASS14_NOTATION",
+      "clustering_over_er": 5.214,
+      "spectral_eff_rank": 0.1109,
+      "degree_assortativity": 0.0421,
+      "spectral_modularity_Q": 0.3167,
+      "dist_4d_to_ms408": 2.07
+    },
+    {
+      "stream": "Nomenclator_Celsus_Latin",
+      "class": "CLASS13_NOMENCLATOR",
+      "clustering_over_er": 2.623,
+      "spectral_eff_rank": 0.0906,
+      "degree_assortativity": 0.0284,
+      "spectral_modularity_Q": 0.2203,
+      "dist_4d_to_ms408": 2.138
+    },
+    {
+      "stream": "Notation_Finite_WorkshopC",
+      "class": "CLASS14_NOTATION",
+      "clustering_over_er": 6.759,
+      "spectral_eff_rank": 0.0502,
+      "degree_assortativity": 0.1306,
+      "spectral_modularity_Q": 0.3983,
+      "dist_4d_to_ms408": 4.595
+    },
+    {
+      "stream": "Notation_ABC_Bar_Motifs",
+      "class": "CLASS14_NOTATION",
+      "clustering_over_er": 13.361,
+      "spectral_eff_rank": 0.0892,
+      "degree_assortativity": 0.8132,
+      "spectral_modularity_Q": 0.3771,
+      "dist_4d_to_ms408": 5.233
+    }
+  ],
+  "class_mean_4d_distances": {
+    "CLASS13_NOMENCLATOR_mean_dist": 2.04,
+    "CLASS14_NOTATION_mean_dist": 3.966,
+    "winning_class": "CLASS13_NOMENCLATOR",
+    "proximity_advantage_ratio": 1.94
+  },
+  "headline_metrics": {
+    "ms408_clust_over_er": 2.277,
+    "ms408_spectral_eff_rank": 0.1482,
+    "ms408_modularity_Q": 0.2275,
+    "class13_nomenclator_mean_dist": 2.04,
+    "class14_notation_mean_dist": 3.966,
+    "winning_class": "CLASS13_NOMENCLATOR",
+    "proximity_advantage_ratio": 1.94,
+    "closest_single_stream": "Nomenclator_Macer_Latin",
+    "closest_single_dist": 1.921
+  }
+}

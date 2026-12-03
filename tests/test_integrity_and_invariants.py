@@ -287,6 +287,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig67_exp242_244_zero_leakage_avalanche_circumfix_anatomy_and_5lang_roots.svg",
             "figures/fig68_exp245_247_root_allomorphs_skeleton_showdown_and_chao1_lexicon.svg",
             "figures/fig69_exp248_250_stage2_validation_triple_attack_and_250exp_milestone.svg",
+            "figures/fig70_exp251_253_stage2_phrases_balneo_bridges_and_network_verdict.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -362,6 +363,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig67_exp242_244_zero_leakage_avalanche_circumfix_anatomy_and_5lang_roots.svg",
             "figures/fig68_exp245_247_root_allomorphs_skeleton_showdown_and_chao1_lexicon.svg",
             "figures/fig69_exp248_250_stage2_validation_triple_attack_and_250exp_milestone.svg",
+            "figures/fig70_exp251_253_stage2_phrases_balneo_bridges_and_network_verdict.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1249,6 +1251,12 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r250["headline_metrics"]["n_mechanisms_falsified"], 12)
         self.assertTrue((ROOT / "data/ms408_stage2_golden_roots_top30.csv").is_file())
         self.assertEqual(r250["headline_metrics"]["claimed_plaintext_words"], 0)
+        r251 = json.loads((ROOT / "results/exp251_stage2_phrase_collocation_and_dosage_audit.json").read_text(encoding="utf-8"))
+        self.assertGreater(r251["headline_metrics"]["blind_odd_even_pmi_r"], 0.50)
+        r252 = json.loads((ROOT / "results/exp252_balneo_recipes_liquid_bridge_cribs.json").read_text(encoding="utf-8"))
+        self.assertGreater(r252["headline_metrics"]["balneo_vs_herbalB_odd_even_r"], 0.65)
+        r253 = json.loads((ROOT / "results/exp253_stage2_network_nomenclator_vs_notation_verdict.json").read_text(encoding="utf-8"))
+        self.assertEqual(r253["headline_metrics"]["winning_class"], "CLASS13_NOMENCLATOR")
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

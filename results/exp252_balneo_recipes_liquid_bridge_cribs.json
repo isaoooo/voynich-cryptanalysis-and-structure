@@ -1,0 +1,168 @@
+{
+  "experiment": "Exp252_Within_CurrierB_Balneo_Recipes_Liquid_Bridge_Audit",
+  "n_currierB_roots_ge15": 116,
+  "blind_odd_even_replication_within_currierB": {
+    "Balneo_vs_HerbalB_r": 0.7055,
+    "Balneo_vs_HerbalB_p": 9.448e-19,
+    "Recipes_vs_HerbalB_r": 0.5255,
+    "Recipes_vs_HerbalB_p": 1.389e-09,
+    "CrossSplit_BalneoOdd_vs_RecipesEven_r": 0.16,
+    "CrossSplit_BalneoOdd_vs_RecipesEven_p": 0.08613
+  },
+  "n_replicated_balneo_recipes_bridges": 13,
+  "top15_balneo_recipes_bridge_roots": [
+    {
+      "stage2_root": "fsh",
+      "balneo_count": 58,
+      "recipes_count": 29,
+      "herbalB_count": 2,
+      "balneo_vs_herbalB_odd_lo": 3.66,
+      "balneo_vs_herbalB_even_lo": 3.16,
+      "recipes_vs_herbalB_lo": 1.63,
+      "bridge_score": 4.65,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "fche",
+      "balneo_count": 17,
+      "recipes_count": 40,
+      "herbalB_count": 1,
+      "balneo_vs_herbalB_odd_lo": 3.08,
+      "balneo_vs_herbalB_even_lo": 1.88,
+      "recipes_vs_herbalB_lo": 2.82,
+      "bridge_score": 3.48,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "fk",
+      "balneo_count": 39,
+      "recipes_count": 180,
+      "herbalB_count": 7,
+      "balneo_vs_herbalB_odd_lo": 0.6,
+      "balneo_vs_herbalB_even_lo": 2.98,
+      "recipes_vs_herbalB_lo": 3.08,
+      "bridge_score": 3.14,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "ft",
+      "balneo_count": 10,
+      "recipes_count": 14,
+      "herbalB_count": 0,
+      "balneo_vs_herbalB_odd_lo": 3.26,
+      "balneo_vs_herbalB_even_lo": 1.39,
+      "recipes_vs_herbalB_lo": 2.1,
+      "bridge_score": 2.89,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "fa",
+      "balneo_count": 46,
+      "recipes_count": 114,
+      "herbalB_count": 9,
+      "balneo_vs_herbalB_odd_lo": 1.07,
+      "balneo_vs_herbalB_even_lo": 1.63,
+      "recipes_vs_herbalB_lo": 1.85,
+      "bridge_score": 2.77,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "fo",
+      "balneo_count": 273,
+      "recipes_count": 201,
+      "herbalB_count": 29,
+      "balneo_vs_herbalB_odd_lo": 2.78,
+      "balneo_vs_herbalB_even_lo": 1.87,
+      "recipes_vs_herbalB_lo": 1.08,
+      "bridge_score": 2.56,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "so",
+      "balneo_count": 58,
+      "recipes_count": 25,
+      "herbalB_count": 4,
+      "balneo_vs_herbalB_odd_lo": 2.2,
+      "balneo_vs_herbalB_even_lo": 3.42,
+      "recipes_vs_herbalB_lo": 0.82,
+      "bridge_score": 2.35,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "fot",
+      "balneo_count": 177,
+      "recipes_count": 222,
+      "herbalB_count": 35,
+      "balneo_vs_herbalB_odd_lo": 1.57,
+      "balneo_vs_herbalB_even_lo": 1.27,
+      "recipes_vs_herbalB_lo": 0.95,
+      "bridge_score": 2.08,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "oi",
+      "balneo_count": 14,
+      "recipes_count": 24,
+      "herbalB_count": 2,
+      "balneo_vs_herbalB_odd_lo": 1.98,
+      "balneo_vs_herbalB_even_lo": 0.66,
+      "recipes_vs_herbalB_lo": 1.37,
+      "bridge_score": 1.92,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "fok",
+      "balneo_count": 775,
+      "recipes_count": 598,
+      "herbalB_count": 141,
+      "balneo_vs_herbalB_odd_lo": 1.65,
+      "balneo_vs_herbalB_even_lo": 1.5,
+      "recipes_vs_herbalB_lo": 0.39,
+      "bridge_score": 1.86,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "fch",
+      "balneo_count": 136,
+      "recipes_count": 182,
+      "herbalB_count": 30,
+      "balneo_vs_herbalB_odd_lo": 1.58,
+      "balneo_vs_herbalB_even_lo": 0.98,
+      "recipes_vs_herbalB_lo": 0.87,
+      "bridge_score": 1.43,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "sa",
+      "balneo_count": 88,
+      "recipes_count": 90,
+      "herbalB_count": 20,
+      "balneo_vs_herbalB_odd_lo": 1.25,
+      "balneo_vs_herbalB_even_lo": 1.17,
+      "recipes_vs_herbalB_lo": 0.46,
+      "bridge_score": 1.28,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    },
+    {
+      "stage2_root": "ofke",
+      "balneo_count": 28,
+      "recipes_count": 34,
+      "herbalB_count": 5,
+      "balneo_vs_herbalB_odd_lo": 2.45,
+      "balneo_vs_herbalB_even_lo": 0.76,
+      "recipes_vs_herbalB_lo": 1.07,
+      "bridge_score": 0.96,
+      "claimed_plaintext_word": "NONE_UNPROVEN"
+    }
+  ],
+  "headline_metrics": {
+    "n_currierB_roots_ge15": 116,
+    "balneo_vs_herbalB_odd_even_r": 0.7055,
+    "balneo_vs_herbalB_odd_even_p": 9.448e-19,
+    "recipes_vs_herbalB_odd_even_r": 0.5255,
+    "recipes_vs_herbalB_odd_even_p": 1.389e-09,
+    "cross_split_balneo_recipes_r": 0.16,
+    "cross_split_balneo_recipes_p": 0.08613,
+    "n_replicated_bridges": 13
+  }
+}

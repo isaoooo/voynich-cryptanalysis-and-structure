@@ -3,13 +3,13 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24582518.svg)](https://doi.org/10.5281/zenodo.24582518)
 [![CI](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml/badge.svg)](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Reproducible](https://img.shields.io/badge/Reproducible-250%20Experiments%20%2B%2069%20Figures-brightgreen.svg)](reproduce_all.py)
+[![Reproducible](https://img.shields.io/badge/Reproducible-253%20Experiments%20%2B%2070%20Figures-brightgreen.svg)](reproduce_all.py)
 
-> **Scope & Navigation (`v10.0.0` — 250-Experiment / 69-Figure Milestone)**: *"Partial Keyless Recovery of the Naibbe Cipher"* refers strictly to `exp1`'s keyless recovery on **Greshko's (2025, *Cryptologia*) unmodified official Pliny/Dante Naibbe reference ciphertexts** (used as positive controls), **not** to decipherment of Yale Beinecke MS 408. **Zero historical plaintext words are claimed for MS 408.**
+> **Scope & Navigation (`v10.1.0` — 253-Experiment / 70-Figure Milestone)**: *"Partial Keyless Recovery of the Naibbe Cipher"* refers strictly to `exp1`'s keyless recovery on **Greshko's (2025, *Cryptologia*) unmodified official Pliny/Dante Naibbe reference ciphertexts** (used as positive controls), **not** to decipherment of Yale Beinecke MS 408. **Zero historical plaintext words are claimed for MS 408.**
 >
-> - **[docs/index.html](docs/index.html)**, **[paper/main.tex](paper/main.tex)** & **[docs/PLAIN_GUIDE_JA.md](docs/PLAIN_GUIDE_JA.md)** — Interactive browser explorer, auto-synced LaTeX technical report (`paper/references.bib`) & plain-Japanese guide (Ch. 23–72)
-> - **[SUMMARY.md](SUMMARY.md)** & **[EXTERNAL_ARENA.md](EXTERNAL_ARENA.md)** — Bilingual 5-minute executive roadmap (`v10.0.0`) & Standing External Research Arena (`7` models, `exp185`/`exp189B`)
-> - **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)** — Complete 68-section technical catalog (`exp1`–`exp250`, `Fig. 1`–`Fig. 69`)
+> - **[docs/index.html](docs/index.html)**, **[paper/main.tex](paper/main.tex)** & **[docs/PLAIN_GUIDE_JA.md](docs/PLAIN_GUIDE_JA.md)** — Interactive browser explorer, auto-synced LaTeX technical report (`paper/references.bib`) & plain-Japanese guide (Ch. 23–73)
+> - **[SUMMARY.md](SUMMARY.md)** & **[EXTERNAL_ARENA.md](EXTERNAL_ARENA.md)** — Bilingual 5-minute executive roadmap (`v10.1.0`) & Standing External Research Arena (`7` models, `exp185`/`exp189B`)
+> - **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)** — Complete 69-section technical catalog (`exp1`–`exp253`, `Fig. 1`–`Fig. 70`)
 > - **[BENCHMARK.md](BENCHMARK.md)** — Primary Holdout `19`-Gate + `DOF` + Perplexity + `Mahalanobis-14D` (`voynich_bench.py`) & Automated Crib-Screening CLI (`voynich_crib_test.py`)
 > - **[PRIOR_ART_AND_NOVELTY.md](PRIOR_ART_AND_NOVELTY.md)** — Explicit attribution table separating prior Voynich scholarship from original findings
 > - **[data/ms408_stem_role_lexicon.csv](data/ms408_stem_role_lexicon.csv)** & **[data/ms408_stem_hypothesis_ledger.csv](data/ms408_stem_hypothesis_ledger.csv)** — Open `569`-stem role lexicon (`20` cols; `LOQO` out-of-sample coverage `80.0%`) & `6`-state falsifiable hypothesis ledger (`13` cols, hard cap `<= 85/100` absent cribs)
@@ -24,7 +24,7 @@ All four foundational regularities can be verified without importing any project
    - Within-line cross-word `Ending -> Onset` mutual information (`+0.1857` bits) **resets completely at mid-paragraph right-margin line wraps** (`-0.0001` bits, `-0.1%` retention, $p = 0.489$; clean-room raw `2.04%`), **and is reproduced directly from strictly binarized, height-normalized Yale Beinecke PDF ink pixels under 100% strictly inductive Odd-only frozen `DINOv2` centroids (`K = 25, 40, 60`: blind Even `InLine MI = +0.070..+0.175b, p = 0.0025` vs `Wrap null p = 0.25..0.60`; blind visual word slot `r = +0.066..+0.074, p = 0.0038..0.0096`, `exp129`, `exp135`, `exp139`)**! Single-model **RoPE inference-window scaling (`exp137`)** isolates **67% of predictive gain inside `W = 16 -> 64` (`1.948 -> 1.895 b/ch`)** and 33% in `W = 64 -> 512` (`1.869 b/ch`, matching `exp126`'s `13.2`-line half-life), while a **non-circular zero-Viterbi audit (`exp121B`)** falsifies interior post-`-m/-g` slot reset (`p = 0.957` null).
 2. **Pure Slot-Free Topic Axes (A & B), Unified `128/240` Real Notation Map, Quire 20 MSA & Domino Scaling (`exp146`–`exp165`)**:
    - Strictly Odd-only, Gram-Schmidt slot-orthogonalized (`|slot_r| <= 0.048`) pure topic axes replicate blind in **both Currier B (`z = +37.44, 1:1 |r| = 0.704`; Axis 2 Herbal-B vs Recipes `p = 2.98e-4`, `exp146`) and Currier A (`z = +50.00, 1:1 |r| = 0.655`, `exp150B`)**. Under **100% unified training (`seq_len = 128, steps = 240`, `exp147`, `exp162`)**, 100% real non-linguistic corpora **`#1 Real_Nottingham_ABC_Music` (`2.299`)** and **`#2 Real_SMILES_Chemical` (`2.350`)**—plus synthetic **`Deterministic_Alfonsine_Style_Ephemeris_Probe` (`1.758, Fill = 0.281`)**—beat EVERY real natural language (`Esperanto 3.465`, `Macer 3.812`)!
-   - **250-Experiment Milestone: Stage-2 Lossless Roots, Triple Attack & 12/14 Falsification (`exp245`–`exp250`)**: After `Exp245`–`247` matched Stage-2 MS 408 Chao1 lexicon size (`V = 4,001`, `GT 3.14%`) directly to Celsus Latin Abjad (`4,230`, `3.28%`), **`Exp248`** confirms Stage-2 boosts blind Odd→Even PMI hub (`r = +0.655`) and topic fidelity (`4x` Stage-1) while keeping slot `r = +0.749`. **`Exp249`** decisively falsifies post-peeling 1:1 char & 1:1 Abjad substitution on Stage-2 roots (`corr = 0.47–0.50` vs. PosCtrl `100.0%` at `0.89–0.94`), while 50×50 word graphlet QAP peaks on **Apicius (`z = +10.81`) & Macer (`+9.67, p = 0.0033`)**. **`Exp250`** consolidates `12 / 14` falsified mechanisms and exports **[ms408_stage2_golden_roots_top30.csv](data/ms408_stage2_golden_roots_top30.csv)** (`Slot r = +0.826, p = 1.9e-8`; `7` CSVs = `1,388` rows, `0` words claimed).
+   - **70-Figure Milestone: Stage-2 Phrases, Balneo↔Recipes Bridges & Network Nomenclator Win (`exp248`–`exp253`)**: After `Exp248`–`250` falsified `12/14` mechanisms including post-peeling 1:1 char/Abjad, **`Exp251`** proves `552` shared Stage-2 root phrases replicate blindly Odd→Even (**`PMI r = +0.5632, p = 1.65e-47`**; Top-50 `1.55x` shuffle null, `z = +7.47`, led by `tc + kc`). Strictly within Currier B (zero dialect confound), **`Exp252`** confirms blind Odd→Even `Balneo vs. Herbal-B` (`r = +0.7055, p = 9.45e-19`) and `Recipes vs. Herbal-B` (`r = +0.5255`) while isolating `13` replicated `Balneo + Recipes` bridge roots (`fsh`, `fche`, `fk`, `ft`, `fa`). **`Exp253`** proves Stage-2 PPMI network topology (`Clust = 2.28x`, `ModQ = 0.228`) lands **`1.94x` closer to Nomenclators (`d = 2.040`) than Structured Notations (`3.966`)** (`0` words claimed).
 3. **Zero-Text `DINOv2` Ink Audits, Singulion Codicology & Hapax Graduation Re-Exam (`exp14`, `exp77`, `exp124`, `exp129B`, `exp143`–`exp145`)**:
    - Full-folio zero-text `DINOv2` ink patches (`exp124`) classify `5` scribes blind (`46.0%, p = 0.00033`), **whereas paint-free text-bands (`exp129B`) drop to `30.2%` (`p = 0.351` null)** — exposing layout confounds. Reproduces Layfield & Davis's (2026) exact **`50 / 52` single-scribe** and **`48 / 48` single-dialect** singulions (`LOBO mean r = +0.460`, $p = 0.00020$).
    - **Hapax Taxonomy & Graduation Re-Exam (`exp143`–`exp145`)**: `36.7%` of Blind Even folio hapax types are OOV morphological innovations (`section partial r = +0.225, p = 0.042` beyond length+dialect), yet inside-CV linear (`0.801`) and GPU 1D-CNN (`0.973–0.998`) critics still distinguish synthetic generators (`exp144`), and a **LOCO semantic-vs-meaningless benchmark (`AUROC = 0.464`, `exp145`)** proves surface distributional stats alone cannot establish semantic content.
@@ -38,7 +38,7 @@ All four foundational regularities can be verified without importing any project
 
 ## Holdout `19`-Gate, Free-Parameter (`DOF`) & Blind Perplexity Summary (`exp79`, `exp90`, `exp98`, `exp106`)
 
-Synthetic `"workshop"` and `"ledger"` generators are evaluated strictly as **century-agnostic formal sufficiency probes** (not historical identifications). Across `364` primary tests in `results/fdr_and_integrity_audit.json`, **`224 / 230` positive claims survive global BH-FDR < 0.05** (`225 / 230` survive hierarchical claim-family BH-FDR < 0.05, **`20 / 20` survive both BH-FDR & Holm–Bonferroni < 0.05 in the Frozen 20-Claim Core Registry**, and `6 / 8` zero-pair-independence clustered claims survive `M = 1,000` adaptive-RDOF Bonferroni in `exp98A`).
+Synthetic `"workshop"` and `"ledger"` generators are evaluated strictly as **century-agnostic formal sufficiency probes** (not historical identifications). Across `369` primary tests in `results/fdr_and_integrity_audit.json`, **`228 / 234` positive claims survive global BH-FDR < 0.05** (`229 / 234` survive hierarchical claim-family BH-FDR < 0.05, **`20 / 20` survive both BH-FDR & Holm–Bonferroni < 0.05 in the Frozen 20-Claim Core Registry**, and `6 / 8` zero-pair-independence clustered claims survive `M = 1,000` adaptive-RDOF Bonferroni in `exp98A`).
 
 | Stream / Constructive Probe | Holdout Gates (`/19`) | `Gate C19` (`OOV r`) | Continuous Rates (`DOF`) | Discrete Vocab / Rules | Blind Even-Quire Char LM (`LM2 vs LM0`) |
 | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -62,9 +62,9 @@ Synthetic `"workshop"` and `"ledger"` generators are evaluated strictly as **cen
 ![Figure 42 — Minimal Discrete PFST Discovery & Rosettes 9-Disc Topological Archaeology](figures/fig42_exp169_170_minimal_pfst_and_rosettes_topology.svg)
 ![Figure 43 — 2D Torus Grid, Non-Equilibrium Probability Current & Modulation Spectrum / Hurst](figures/fig43_exp171_173_torus_grid_noneq_current_and_modulation.svg)
 ![Figure 44 — Rosettes 6-Panel Fold-State Archaeology & Phylogenetic Splits Network Delta-Score](figures/fig44_exp174_175_fold_state_and_phylogenetic_splits.svg)
-![Figure 69 — 250-Experiment Milestone: Stage-2 Validation, Triple Attack & 14-Mechanism Frontier](figures/fig69_exp248_250_stage2_validation_triple_attack_and_250exp_milestone.svg)
+![Figure 70 — 70-Figure Milestone: Stage-2 Phrases, Balneo-Recipes Bridges & Network Nomenclator Verdict](figures/fig70_exp251_253_stage2_phrases_balneo_bridges_and_network_verdict.svg)
 
-*(All 69 publication vector figures `Fig. 1`–`Fig. 69` and experiment-by-experiment derivations are documented in **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)**.)*
+*(All 70 publication vector figures `Fig. 1`–`Fig. 70` and experiment-by-experiment derivations are documented in **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)**.)*
 
 ---
 
@@ -85,10 +85,10 @@ python3 -m unittest discover -s tests -v
 python3 voynich_bench.py --demo
 python3 voynich_crib_test.py --demo
 
-# 4. Fast CI subset (~2–3 min: runs exp119–exp250 + cached core JSONs, FDR/SHA-256 audit, 69 SVGs & sync)
+# 4. Fast CI subset (~2–3 min: runs exp119–exp253 + cached core JSONs, FDR/SHA-256 audit, 70 SVGs & sync)
 python3 reproduce_all.py --ci-fast
 
-# 5. Full 250-experiment reproduction from scratch (recomputes all CPU experiments with no cached JSONs)
+# 5. Full 253-experiment reproduction from scratch (recomputes all CPU experiments with no cached JSONs)
 python3 reproduce_all.py
 ```
 
@@ -97,7 +97,7 @@ python3 reproduce_all.py
 ## Epistemic Status & Methodological Limitations
 
 > [!IMPORTANT]
-> - **Pre-peer-review archive & formal undecidability (`exp76B`, `exp134`, `exp142`–`exp145`, `exp151`–`exp250`)**: Zenodo DOI `10.5281/zenodo.24582518` archives deterministic code and data; it is not journal peer review, and **zero historical plaintext words are claimed**. Under unified `128/240` conditions, 100% real non-linguistic notation corpora (`Real ABC Music`, `Real SMILES`, plus synthetic `Alfonsine Probe`, `exp162`) beat all 9 natural languages, whereas blind Latin cipher search (`exp152`, `exp160`), Scribe-1 controlled CLIP (`exp159`), and LOCO semantic testing (`exp145`) confirm lexical decipherment remains **formally underdetermined without external bilingual cribs**.
+> - **Pre-peer-review archive & formal undecidability (`exp76B`, `exp134`, `exp142`–`exp145`, `exp151`–`exp253`)**: Zenodo DOI `10.5281/zenodo.24582518` archives deterministic code and data; it is not journal peer review, and **zero historical plaintext words are claimed**. Under unified `128/240` conditions, 100% real non-linguistic notation corpora (`Real ABC Music`, `Real SMILES`, plus synthetic `Alfonsine Probe`, `exp162`) beat all 9 natural languages, whereas blind Latin cipher search (`exp152`, `exp160`), Scribe-1 controlled CLIP (`exp159`), and LOCO semantic testing (`exp145`) confirm lexical decipherment remains **formally underdetermined without external bilingual cribs**.
 > - **Century-agnostic gates, hierarchical FDR & Frozen Core (`exp91B`, `exp95B`, `exp98A`)**: Legacy identifier strings (`15c_Workshop`) refer only to MS 408's radiocarbon period (`1404–1438 CE`), not century-dating tests. Because `exp1`–`exp178` evolved sequentially, global BH-FDR (`166 / 172`) is supplemented by **hierarchical claim-family BH-FDR (`166 / 172`)**, a **Frozen 20-Claim Core Registry (`20 / 20` BH-FDR & Holm < 0.05)**, **strictly Odd->Even holdout MDL**, and **zero-pair-independence clustered tests penalizing `M = 1,000` RDOF (`6 / 8` surviving `< 5e-5`, `exp98A`)**.
 
 ---
@@ -123,7 +123,7 @@ python3 reproduce_all.py
   title        = {{Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {10.0.0},
+  version      = {10.1.0},
   doi          = {10.5281/zenodo.24582518},
   url          = {https://doi.org/10.5281/zenodo.24582518}
 }

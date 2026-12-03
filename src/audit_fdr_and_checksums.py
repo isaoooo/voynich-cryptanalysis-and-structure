@@ -229,6 +229,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r248 = load("exp248_stage2_root_topic_and_ab_validation.json")
     r249 = load("exp249_stage2_triple_decipherment_attack.json")
     r250 = load("exp250_250exp_golden_stage2_crib_dossier.json")
+    r251 = load("exp251_stage2_phrase_collocation_and_dosage_audit.json")
+    r252 = load("exp252_balneo_recipes_liquid_bridge_cribs.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -595,6 +597,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp249_stage2_hps_50x50_vs_apicius_graphlet_perm", "positive_claim", float(r249["headline_metrics"]["attackC_best_p"])),
         ("exp250_golden_top30_stage2_blind_slot_spearman", "positive_claim", float(r250["headline_metrics"]["top30_blind_slot_p"])),
         ("exp250_golden_top30_stage2_blind_hub_spearman", "positive_claim", float(r250["headline_metrics"]["top30_blind_hub_p"])),
+        ("exp251_stage2_bigram_blind_odd_even_pmi_spearman", "positive_claim", float(r251["headline_metrics"]["blind_odd_even_pmi_p"])),
+        ("exp251_stage2_top50_even_shuffle_enrichment_perm", "positive_claim", float(r251["headline_metrics"]["top50_even_enrichment_p"])),
+        ("exp252_currierB_balneo_vs_herbalB_odd_even_spearman", "positive_claim", float(r252["headline_metrics"]["balneo_vs_herbalB_odd_even_p"])),
+        ("exp252_currierB_recipes_vs_herbalB_odd_even_spearman", "positive_claim", float(r252["headline_metrics"]["recipes_vs_herbalB_odd_even_p"])),
+        ("exp252_cross_split_balneo_recipes_exploratory", "exploratory", float(r252["headline_metrics"]["cross_split_balneo_recipes_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

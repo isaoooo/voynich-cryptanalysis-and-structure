@@ -1,0 +1,169 @@
+{
+  "experiment": "Exp251_Stage2_Formulaic_Phrase_Collocation_Audit",
+  "ms408_stage2_collocations": {
+    "n_shared_bigrams_ge3": 552,
+    "blind_odd_even_pmi_r": 0.5632,
+    "blind_odd_even_pmi_p": 1.654e-47,
+    "top50_odd_even_hits": 205,
+    "within_line_shuffle_null_mean": 131.8,
+    "even_enrichment_ratio": 1.555,
+    "even_enrichment_z": 7.47,
+    "even_enrichment_p": 0.00332
+  },
+  "celsus_latin_reference": {
+    "n_shared_bigrams_ge3": 39,
+    "split_half_pmi_r": 0.9521,
+    "split_half_pmi_p": 1.261e-20
+  },
+  "top20_replicated_stage2_bigrams": [
+    {
+      "stage2_bigram": "tc + kc",
+      "odd_count": 4,
+      "even_count": 4,
+      "odd_pmi": 4.19,
+      "even_pmi": 4.33
+    },
+    {
+      "stage2_bigram": "ho + ct",
+      "odd_count": 3,
+      "even_count": 3,
+      "odd_pmi": 2.45,
+      "even_pmi": 2.93
+    },
+    {
+      "stage2_bigram": "cho + kc",
+      "odd_count": 3,
+      "even_count": 3,
+      "odd_pmi": 2.44,
+      "even_pmi": 2.62
+    },
+    {
+      "stage2_bigram": "os + he",
+      "odd_count": 5,
+      "even_count": 3,
+      "odd_pmi": 2.92,
+      "even_pmi": 2.36
+    },
+    {
+      "stage2_bigram": "fch + fof",
+      "odd_count": 5,
+      "even_count": 3,
+      "odd_pmi": 3.14,
+      "even_pmi": 2.35
+    },
+    {
+      "stage2_bigram": "eos + ai",
+      "odd_count": 5,
+      "even_count": 11,
+      "odd_pmi": 2.71,
+      "even_pmi": 2.29
+    },
+    {
+      "stage2_bigram": "oc + ho",
+      "odd_count": 4,
+      "even_count": 4,
+      "odd_pmi": 2.11,
+      "even_pmi": 2.37
+    },
+    {
+      "stage2_bigram": "fsh + fo",
+      "odd_count": 6,
+      "even_count": 4,
+      "odd_pmi": 2.03,
+      "even_pmi": 3.02
+    },
+    {
+      "stage2_bigram": "ai + ef",
+      "odd_count": 3,
+      "even_count": 3,
+      "odd_pmi": 3.42,
+      "even_pmi": 1.89
+    },
+    {
+      "stage2_bigram": "che + fa",
+      "odd_count": 7,
+      "even_count": 11,
+      "odd_pmi": 2.15,
+      "even_pmi": 1.88
+    },
+    {
+      "stage2_bigram": "fok + eck",
+      "odd_count": 11,
+      "even_count": 11,
+      "odd_pmi": 1.87,
+      "even_pmi": 2.85
+    },
+    {
+      "stage2_bigram": "es + ai",
+      "odd_count": 6,
+      "even_count": 23,
+      "odd_pmi": 1.83,
+      "even_pmi": 2.86
+    },
+    {
+      "stage2_bigram": "of + ofc",
+      "odd_count": 5,
+      "even_count": 4,
+      "odd_pmi": 1.73,
+      "even_pmi": 2.52
+    },
+    {
+      "stage2_bigram": "eck + fok",
+      "odd_count": 11,
+      "even_count": 5,
+      "odd_pmi": 1.87,
+      "even_pmi": 1.71
+    },
+    {
+      "stage2_bigram": "ofsh + fok",
+      "odd_count": 12,
+      "even_count": 3,
+      "odd_pmi": 2.05,
+      "even_pmi": 1.7
+    },
+    {
+      "stage2_bigram": "yk + af",
+      "odd_count": 3,
+      "even_count": 6,
+      "odd_pmi": 1.98,
+      "even_pmi": 1.69
+    },
+    {
+      "stage2_bigram": "ch + ctho",
+      "odd_count": 6,
+      "even_count": 5,
+      "odd_pmi": 2.13,
+      "even_pmi": 1.63
+    },
+    {
+      "stage2_bigram": "ke + oke",
+      "odd_count": 14,
+      "even_count": 12,
+      "odd_pmi": 2.28,
+      "even_pmi": 1.63
+    },
+    {
+      "stage2_bigram": "fsh + fok",
+      "odd_count": 12,
+      "even_count": 4,
+      "odd_pmi": 1.71,
+      "even_pmi": 1.55
+    },
+    {
+      "stage2_bigram": "che + foc",
+      "odd_count": 3,
+      "even_count": 5,
+      "odd_pmi": 1.53,
+      "even_pmi": 1.61
+    }
+  ],
+  "headline_metrics": {
+    "n_shared_bigrams_ge3": 552,
+    "blind_odd_even_pmi_r": 0.5632,
+    "blind_odd_even_pmi_p": 1.654e-47,
+    "top50_even_enrichment_ratio": 1.555,
+    "top50_even_enrichment_z": 7.47,
+    "top50_even_enrichment_p": 0.00332,
+    "celsus_split_pmi_r": 0.9521
+  }
+}
