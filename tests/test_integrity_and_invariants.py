@@ -278,6 +278,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig58_exp215_217_sorted_anagram_nomenclator_and_12cipher_scorecard.svg",
             "figures/fig59_exp218_220_nomenclator_vs_notation_graphlet_and_crib_dossier.svg",
             "figures/fig60_exp221_223_funcwords_herbal_line1_and_fused_nomenclator.svg",
+            "figures/fig61_exp224_226_prefix_align_graduation_and_circumfix_cmi.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -344,6 +345,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig58_exp215_217_sorted_anagram_nomenclator_and_12cipher_scorecard.svg",
             "figures/fig59_exp218_220_nomenclator_vs_notation_graphlet_and_crib_dossier.svg",
             "figures/fig60_exp221_223_funcwords_herbal_line1_and_fused_nomenclator.svg",
+            "figures/fig61_exp224_226_prefix_align_graduation_and_circumfix_cmi.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1156,6 +1158,13 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r223["headline_metrics"]["fused_latin_paradox_of_3"], 3)
         self.assertEqual(r223["headline_metrics"]["fused_italian_paradox_of_3"], 3)
         self.assertGreater(r223["headline_metrics"]["fused_latin_peeled_hapax_pct"], 50.0)
+        r224 = json.loads((ROOT / "results/exp224_prefix_preposition_alignment_attack.json").read_text(encoding="utf-8"))
+        self.assertGreater(r224["headline_metrics"]["posctrl1_sameauthor_z"], 2.0)
+        r225 = json.loads((ROOT / "results/exp225_fused_nomenclator_graduation_audit.json").read_text(encoding="utf-8"))
+        self.assertGreater(r225["headline_metrics"]["ms408_ecc_5gram_pct"], r225["headline_metrics"]["fused_latin_ecc_5gram_pct"] + 20.0)
+        r226 = json.loads((ROOT / "results/exp226_prepositional_government_prefix_suffix.json").read_text(encoding="utf-8"))
+        self.assertGreater(r226["headline_metrics"]["ms408_coreslot_excess_cmi_bits"], 0.12)
+        self.assertGreater(r226["headline_metrics"]["ms408_coreslot_z"], 40.0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

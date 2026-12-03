@@ -1,0 +1,52 @@
+{
+  "experiment": "Exp226_Prepositional_Government_Prefix_Suffix_CMI",
+  "Latin_MacerPlusCelsus_Clitic_Ending_given_Stem": {
+    "n_informative_strata": 672,
+    "n_tokens_in_strata": 18670,
+    "raw_cmi_bits": 0.25769,
+    "null_cmi_bits": 0.21855,
+    "excess_cmi_bits": 0.03914,
+    "z_score": 13.318,
+    "perm_p": 0.002
+  },
+  "OldItalian_Clitic_Ending_given_Stem": {
+    "n_informative_strata": 441,
+    "n_tokens_in_strata": 6233,
+    "raw_cmi_bits": 0.43057,
+    "null_cmi_bits": 0.3845,
+    "excess_cmi_bits": 0.04606,
+    "z_score": 7.601,
+    "perm_p": 0.002
+  },
+  "MS408_Prefix_Suffix_given_ExactCore": {
+    "n_informative_strata": 311,
+    "n_tokens_in_strata": 27109,
+    "raw_cmi_bits": 0.29543,
+    "null_cmi_bits": 0.13465,
+    "excess_cmi_bits": 0.16078,
+    "z_score": 85.717,
+    "perm_p": 0.002
+  },
+  "MS408_Prefix_Suffix_given_ExactCore_And_LineSlot": {
+    "n_informative_strata": 530,
+    "n_tokens_in_strata": 23431,
+    "raw_cmi_bits": 0.39132,
+    "null_cmi_bits": 0.23168,
+    "excess_cmi_bits": 0.15965,
+    "z_score": 63.466,
+    "perm_p": 0.002
+  },
+  "headline_metrics": {
+    "latin_excess_cmi_bits": 0.03914,
+    "latin_z": 13.318,
+    "latin_p": 0.002,
+    "italian_excess_cmi_bits": 0.04606,
+    "italian_z": 7.601,
+    "ms408_core_excess_cmi_bits": 0.16078,
+    "ms408_core_z": 85.717,
+    "ms408_core_p": 0.002,
+    "ms408_coreslot_excess_cmi_bits": 0.15965,
+    "ms408_coreslot_z": 63.466,
+    "ms408_coreslot_p": 0.002
+  }
+}

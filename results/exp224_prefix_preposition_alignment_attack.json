@@ -1,0 +1,63 @@
+{
+  "experiment": "Exp224_Prefix_to_Preposition_Alignment_Attack",
+  "ms408_prefixes_10": [
+    "qo",
+    "ch",
+    "sh",
+    "o",
+    "d",
+    "y",
+    "k",
+    "t",
+    "p",
+    "f"
+  ],
+  "positive_controls": {
+    "PosCtrl1_SameAuthor_Macer_Odd_vs_Even": {
+      "transition_qap_score": 0.4132,
+      "null_mean": 0.1509,
+      "rel_z": 3.045,
+      "perm_p": 0.00998,
+      "exact_top1_pct": 30.0
+    },
+    "PosCtrl2_CrossAuthor_Macer_vs_Celsus": {
+      "transition_qap_score": 0.2475,
+      "null_mean": 0.1887,
+      "rel_z": 0.938,
+      "perm_p": 0.18962,
+      "exact_top1_pct": 10.0
+    }
+  },
+  "ms408_prefix_alignments": {
+    "MS408_vs_Macer_Latin_Clitics": {
+      "transition_qap_score": 0.3655,
+      "null_mean": 0.236,
+      "rel_z": 1.835,
+      "perm_p": 0.04591
+    },
+    "MS408_vs_Celsus_Latin_Clitics": {
+      "transition_qap_score": 0.5185,
+      "null_mean": 0.3771,
+      "rel_z": 2.004,
+      "perm_p": 0.03992
+    },
+    "MS408_vs_Old_Italian_Clitics": {
+      "transition_qap_score": 0.5003,
+      "null_mean": 0.3383,
+      "rel_z": 1.894,
+      "perm_p": 0.04591
+    }
+  },
+  "headline_metrics": {
+    "posctrl1_sameauthor_prefix_top1_pct": 30.0,
+    "posctrl1_sameauthor_z": 3.045,
+    "posctrl2_crossauthor_prefix_top1_pct": 10.0,
+    "posctrl2_crossauthor_z": 0.938,
+    "ms408_vs_macer_prefix_z": 1.835,
+    "ms408_vs_macer_prefix_p": 0.04591,
+    "ms408_vs_celsus_prefix_z": 2.004,
+    "ms408_vs_celsus_prefix_p": 0.03992,
+    "ms408_vs_italian_prefix_z": 1.894,
+    "ms408_vs_italian_prefix_p": 0.04591
+  }
+}

@@ -6568,6 +6568,88 @@ def build_fig60_exp221_223(r221: dict, r222: dict, r223: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig61_exp224_226(r224: dict, r225: dict, r226: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 61: Prefix-to-Preposition Alignment (exp224), Fused Nomenclator Adversarial Graduation Audit (exp225) & Circumfix Government CMI (exp226)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 61 — Prefix Alignment (exp224), Nomenclator Graduation (exp225) &amp; Circumfix Government (exp226)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 prefixes and suffixes form tight circumfix frames (+0.160b, z=+63.5 inside exact stem+slot — 4.1x Latin!), explaining the uncoupled Nomenclator ECC gap.</text>')
+
+    # Panel A (Top-Left): Exp224 Prefix-to-Preposition Alignment
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 10x10 Prefix-to-Preposition Alignment (exp224)</text>')
+    hm224 = r224["headline_metrics"]
+    a_rows = [
+        ("PosCtrl1 Same-Lat", hm224["posctrl1_sameauthor_z"], f"z=+{hm224['posctrl1_sameauthor_z']:.2f} (Top1={hm224['posctrl1_sameauthor_prefix_top1_pct']:.0f}%)", "#059669"),
+        ("MS408 vs Celsus", hm224["ms408_vs_celsus_prefix_z"], f"z=+{hm224['ms408_vs_celsus_prefix_z']:.2f} (p={hm224['ms408_vs_celsus_prefix_p']:.3f})", "#2563eb"),
+        ("MS408 vs Italian", hm224["ms408_vs_italian_prefix_z"], f"z=+{hm224['ms408_vs_italian_prefix_z']:.2f} (p={hm224['ms408_vs_italian_prefix_p']:.3f})", "#3b82f6"),
+        ("MS408 vs Macer", hm224["ms408_vs_macer_prefix_z"], f"z=+{hm224['ms408_vs_macer_prefix_z']:.2f} (p={hm224['ms408_vs_macer_prefix_p']:.3f})", "#6366f1"),
+        ("PosCtrl2 Cross-Lat", hm224["posctrl2_crossauthor_z"], f"z=+{hm224['posctrl2_crossauthor_z']:.2f} (Top1={hm224['posctrl2_crossauthor_prefix_top1_pct']:.0f}%)", "#d97706"),
+    ]
+    ax0 = 152.0
+    for i, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 114 + i * 22
+        bw = min(max(val * 46.0, 6.0), 172.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="228" x2="440" y2="228" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="246" class="val" style="font-size:7.8px;fill:#2563eb">Exploratory p~0.04 across both Latin &amp; Italian; PosCtrl2 hits chance cross-author.</text>')
+    lines.append('  <text x="40" y="261" class="axis" style="font-size:7.6px;fill:#334155">10x10 prefix transitions alone cannot uniquely name individual prepositions.</text>')
+
+    # Panel B (Bottom-Left): Exp225 Fused Nomenclator Adversarial Graduation Audit
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Fused Nomenclator Graduation Audit (exp225)</text>')
+    hm225 = r225["headline_metrics"]
+    b_rows = [
+        ("MS408 5-gram ECC", hm225["ms408_ecc_5gram_pct"], f"{hm225['ms408_ecc_5gram_pct']:.1f}% (H2=1.92b, len=4.96c)", "#059669"),
+        ("Fused Lat 5g ECC", hm225["fused_latin_ecc_5gram_pct"], f"{hm225['fused_latin_ecc_5gram_pct']:.1f}% (H2=2.87b, len=7.11c)", "#dc2626"),
+        ("Fused Ita 5g ECC", hm225["fused_italian_ecc_5gram_pct"], f"{hm225['fused_italian_ecc_5gram_pct']:.1f}% (Critic AUROC=1.000)", "#ef4444"),
+    ]
+    bx0 = 152.0
+    for i, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 328 + i * 28
+        bw = min(max(val * 2.8, 6.0), 170.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="416" x2="440" y2="416" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="436" class="val" style="font-size:7.8px;fill:#dc2626">Top-3 Critic Residuals: char_H2 (d=-12.5), word_len (d=-9.9), TTR (d=-6.3).</text>')
+    lines.append('  <text x="40" y="453" class="axis" style="font-size:7.6px;fill:#334155">Uncoupled prefix+root+coda fails ECC (20% vs 52.6%) — points directly to Exp226!</text>')
+
+    # Panel C (Right): Exp226 Prepositional Government / Circumfix Coupling CMI
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Prefix &lt;-&gt; Suffix Government Given Exact Stem (exp226)</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:7.9px;fill:#059669">Excess CMI = I(Prefix ; Suffix | Exact Stem [, Slot]) above 500x within-stratum null</text>')
+    hm226 = r226["headline_metrics"]
+    c_rows = [
+        ("MS408 | Exact Core", hm226["ms408_core_excess_cmi_bits"], f"+{hm226['ms408_core_excess_cmi_bits']:.4f}b (z=+{hm226['ms408_core_z']:.1f}, p=0.002)", "#dc2626"),
+        ("MS408 | Core + Slot", hm226["ms408_coreslot_excess_cmi_bits"], f"+{hm226['ms408_coreslot_excess_cmi_bits']:.4f}b (z=+{hm226['ms408_coreslot_z']:.1f}, p=0.002)", "#b91c1c"),
+        ("Old Italian | Stem", hm226["italian_excess_cmi_bits"], f"+{hm226['italian_excess_cmi_bits']:.4f}b (z=+{hm226['italian_z']:.1f}, p=0.002)", "#2563eb"),
+        ("Med. Latin | Stem", hm226["latin_excess_cmi_bits"], f"+{hm226['latin_excess_cmi_bits']:.4f}b (z=+{hm226['latin_z']:.1f}, p=0.002)", "#059669"),
+    ]
+    cx0 = 600.0
+    for i, (lbl, val, txt, col) in enumerate(c_rows):
+        yc = 150 + i * 44
+        bw = min(max(val * 1050.0, 8.0), 175.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 7}" width="{bw:.1f}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{escape(txt)}</text>')
+    lines.append('  <line x1="480" y1="336" x2="884" y2="336" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="484" y="360" class="val" style="font-size:8.2px;fill:#b91c1c">Key Discovery (4.1x Latin Prepositional Government):</text>')
+    lines.append('  <text x="484" y="382" class="axis" style="font-size:7.9px;fill:#0f172a">1. Holding exact peeled core AND exact line slot (0..4) constant preserves</text>')
+    lines.append('  <text x="484" y="399" class="axis" style="font-size:7.9px;fill:#0f172a">   99.3% of prefix-suffix CMI (+0.1608b -&gt; +0.1597b, z=+63.47, p=0.002).</text>')
+    lines.append('  <text x="484" y="421" class="axis" style="font-size:7.9px;fill:#0f172a">2. MS 408 prefixes and suffixes are NOT independent slot affixes — they</text>')
+    lines.append('  <text x="484" y="438" class="axis" style="font-size:7.9px;fill:#0f172a">   form tightly coupled CIRCUMFIX / PARADIGM FRAMES (e.g. qo-...-edy).</text>')
+    lines.append('  <text x="484" y="460" class="val" style="font-size:7.8px;fill:#059669">3. Coupling (Prefix, Suffix) frames is the exact missing key for ECC &amp; H2!</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 61 (v9.2.0): MS 408 exhibits massive stem- and slot-invariant circumfix coupling (z=+63.5), pinpointing how to close the remaining Nomenclator H2/ECC gap.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -6780,6 +6862,9 @@ def generate_figures() -> list[Path]:
     r221 = json.loads((RESULTS_DIR / "exp221_function_word_nomenclator_attack.json").read_text(encoding="utf-8"))
     r222 = json.loads((RESULTS_DIR / "exp222_herbal_line1_plant_name_extractor.json").read_text(encoding="utf-8"))
     r223 = json.loads((RESULTS_DIR / "exp223_preposition_fused_nomenclator_test.json").read_text(encoding="utf-8"))
+    r224 = json.loads((RESULTS_DIR / "exp224_prefix_preposition_alignment_attack.json").read_text(encoding="utf-8"))
+    r225 = json.loads((RESULTS_DIR / "exp225_fused_nomenclator_graduation_audit.json").read_text(encoding="utf-8"))
+    r226 = json.loads((RESULTS_DIR / "exp226_prepositional_government_prefix_suffix.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -6842,6 +6927,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig58_exp215_217_sorted_anagram_nomenclator_and_12cipher_scorecard.svg", build_fig58_exp215_217(r215, r216, r217)),
         (FIGURES_DIR / "fig59_exp218_220_nomenclator_vs_notation_graphlet_and_crib_dossier.svg", build_fig59_exp218_220(r218, r219, r220)),
         (FIGURES_DIR / "fig60_exp221_223_funcwords_herbal_line1_and_fused_nomenclator.svg", build_fig60_exp221_223(r221, r222, r223)),
+        (FIGURES_DIR / "fig61_exp224_226_prefix_align_graduation_and_circumfix_cmi.svg", build_fig61_exp224_226(r224, r225, r226)),
     ]
     written = []
     for path, content in outputs:

@@ -209,6 +209,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r220 = load("exp220_nomenclator_crib_targets_dossier.json")
     r221 = load("exp221_function_word_nomenclator_attack.json")
     r222 = load("exp222_herbal_line1_plant_name_extractor.json")
+    r224 = load("exp224_prefix_preposition_alignment_attack.json")
+    r226 = load("exp226_prepositional_government_prefix_suffix.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -540,6 +542,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp222_macer_posctrl_line12_herb_title_perm", "positive_claim", float(r222["headline_metrics"]["macer_line12_perm_p"])),
         ("exp222_ms408_raw_herbal_line12_null", "null_result", float(r222["headline_metrics"]["ms408_raw_line12_perm_p"])),
         ("exp222_ms408_peeled_herbal_line12_null", "null_result", float(r222["headline_metrics"]["ms408_peeled_line12_perm_p"])),
+        ("exp224_ms408_prefix_vs_celsus_exploratory", "exploratory", float(r224["headline_metrics"]["ms408_vs_celsus_prefix_p"])),
+        ("exp226_latin_prepositional_government_cmi_perm", "positive_claim", float(r226["headline_metrics"]["latin_p"])),
+        ("exp226_ms408_prefix_suffix_given_core_cmi_perm", "positive_claim", float(r226["headline_metrics"]["ms408_core_p"])),
+        ("exp226_ms408_prefix_suffix_given_core_slot_cmi_perm", "positive_claim", float(r226["headline_metrics"]["ms408_coreslot_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

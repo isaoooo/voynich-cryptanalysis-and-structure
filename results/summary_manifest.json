@@ -1,5 +1,5 @@
 {
-  "version": "9.1.0",
+  "version": "9.2.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -177,7 +177,7 @@
     "exp98_surviving_M1000_bonferroni": 6,
     "exp99_human_card_label_vs_p0_auroc": 0.8994,
     "exp100_replicated_stem_count": 134,
-    "audit_positive_claims_surviving_bh_fdr_005": 196,
+    "audit_positive_claims_surviving_bh_fdr_005": 199,
     "exp101_blind_even_ary_eos_fisher_p": 0.008723038159013341,
     "exp102_axis2_domain_orth_oov_r": 0.1932,
     "exp103_rosette_9disc_mantel_r": -0.013,
@@ -301,6 +301,9 @@
     "exp220_blind_odd_even_top100_hub_r": 0.7492,
     "exp221_ms408_raw_vs_celsus_z": 5.491,
     "exp222_macer_line12_enrichment_z": 8.847,
-    "exp223_fused_latin_paradox_of_3": 3
+    "exp223_fused_latin_paradox_of_3": 3,
+    "exp224_ms408_vs_celsus_prefix_z": 2.004,
+    "exp225_fused_latin_ecc_5gram_pct": 20.0,
+    "exp226_ms408_coreslot_excess_cmi_bits": 0.15965
   }
 }

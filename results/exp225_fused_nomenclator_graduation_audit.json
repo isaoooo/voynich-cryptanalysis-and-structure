@@ -1,0 +1,90 @@
+{
+  "experiment": "Exp225_Fused_Nomenclator_Adversarial_Graduation_Audit",
+  "ecc_5gram_blind_correct_pct": {
+    "MS408_Real": 52.56,
+    "PrepositionFused_Latin_Nomenclator": 20.0,
+    "PrepositionFused_Italian_Nomenclator": 15.83
+  },
+  "orthographic_invariants": {
+    "MS408_Real": {
+      "char_H2": 1.921,
+      "m_ary_enrich": 4.155,
+      "wrap_pct": 47.6
+    },
+    "PrepositionFused_Latin": {
+      "char_H2": 2.873,
+      "m_ary_enrich": 4.01,
+      "wrap_pct": 12.28
+    },
+    "PrepositionFused_Italian": {
+      "char_H2": 2.93,
+      "m_ary_enrich": 4.01,
+      "wrap_pct": 7.04
+    }
+  },
+  "adversarial_8feature_critic": {
+    "MS408_vs_PrepositionFused_Latin": {
+      "five_fold_cv_auroc": 1.0,
+      "max_abs_cohens_d": 12.52,
+      "top3_residuals": [
+        {
+          "feature": "char_H2",
+          "ms408_mean": 1.921,
+          "model_mean": 2.873,
+          "cohens_d": -12.52,
+          "abs_d": 12.52
+        },
+        {
+          "feature": "mean_word_len",
+          "ms408_mean": 4.96,
+          "model_mean": 7.112,
+          "cohens_d": -9.92,
+          "abs_d": 9.92
+        },
+        {
+          "feature": "unique_word_ratio",
+          "ms408_mean": 0.776,
+          "model_mean": 0.992,
+          "cohens_d": -6.33,
+          "abs_d": 6.33
+        }
+      ]
+    },
+    "MS408_vs_PrepositionFused_Italian": {
+      "five_fold_cv_auroc": 1.0,
+      "max_abs_cohens_d": 13.36,
+      "top3_residuals": [
+        {
+          "feature": "char_H2",
+          "ms408_mean": 1.921,
+          "model_mean": 2.93,
+          "cohens_d": -13.36,
+          "abs_d": 13.36
+        },
+        {
+          "feature": "mean_word_len",
+          "ms408_mean": 4.96,
+          "model_mean": 7.214,
+          "cohens_d": -10.27,
+          "abs_d": 10.27
+        },
+        {
+          "feature": "unique_word_ratio",
+          "ms408_mean": 0.776,
+          "model_mean": 0.995,
+          "cohens_d": -6.46,
+          "abs_d": 6.46
+        }
+      ]
+    }
+  },
+  "headline_metrics": {
+    "ms408_ecc_5gram_pct": 52.56,
+    "fused_latin_ecc_5gram_pct": 20.0,
+    "fused_italian_ecc_5gram_pct": 15.83,
+    "fused_latin_char_H2": 2.873,
+    "fused_latin_critic_auroc": 1.0,
+    "fused_latin_top_residual": "char_H2",
+    "fused_latin_max_abs_d": 12.52
+  }
+}

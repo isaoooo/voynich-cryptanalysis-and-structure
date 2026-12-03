@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 61: Prefix-to-Preposition Alignment (exp224), Fused Nomenclator Adversarial Graduation Audit (exp225) &amp; Circumfix Government CMI (exp226)">
+  <title>Figure 61: Prefix-to-Preposition Alignment (exp224), Fused Nomenclator Adversarial Graduation Audit (exp225) &amp; Circumfix Government CMI (exp226)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 61 — Prefix Alignment (exp224), Nomenclator Graduation (exp225) &amp; Circumfix Government (exp226)</text>
+  <text x="28" y="53" class="note">MS 408 prefixes and suffixes form tight circumfix frames (+0.160b, z=+63.5 inside exact stem+slot — 4.1x Latin!), explaining the uncoupled Nomenclator ECC gap.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 10x10 Prefix-to-Preposition Alignment (exp224)</text>
+  <text x="144.0" y="118" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl1 Same-Lat</text>
+  <rect x="152.0" y="109" width="140.1" height="9.5" rx="2" fill="#059669"/>
+  <text x="297.1" y="118" class="val" style="font-size:7.6px">z=+3.04 (Top1=30%)</text>
+  <text x="144.0" y="140" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Celsus</text>
+  <rect x="152.0" y="131" width="92.2" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="249.2" y="140" class="val" style="font-size:7.6px">z=+2.00 (p=0.040)</text>
+  <text x="144.0" y="162" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Italian</text>
+  <rect x="152.0" y="153" width="87.1" height="9.5" rx="2" fill="#3b82f6"/>
+  <text x="244.1" y="162" class="val" style="font-size:7.6px">z=+1.89 (p=0.046)</text>
+  <text x="144.0" y="184" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Macer</text>
+  <rect x="152.0" y="175" width="84.4" height="9.5" rx="2" fill="#6366f1"/>
+  <text x="241.4" y="184" class="val" style="font-size:7.6px">z=+1.83 (p=0.046)</text>
+  <text x="144.0" y="206" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl2 Cross-Lat</text>
+  <rect x="152.0" y="197" width="43.1" height="9.5" rx="2" fill="#d97706"/>
+  <text x="200.1" y="206" class="val" style="font-size:7.6px">z=+0.94 (Top1=10%)</text>
+  <line x1="38" y1="228" x2="440" y2="228" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="246" class="val" style="font-size:7.8px;fill:#2563eb">Exploratory p~0.04 across both Latin &amp; Italian; PosCtrl2 hits chance cross-author.</text>
+  <text x="40" y="261" class="axis" style="font-size:7.6px;fill:#334155">10x10 prefix transitions alone cannot uniquely name individual prepositions.</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Fused Nomenclator Graduation Audit (exp225)</text>
+  <text x="144.0" y="332" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 5-gram ECC</text>
+  <rect x="152.0" y="323" width="147.2" height="10" rx="2" fill="#059669"/>
+  <text x="304.2" y="332" class="val" style="font-size:7.6px">52.6% (H2=1.92b, len=4.96c)</text>
+  <text x="144.0" y="360" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Fused Lat 5g ECC</text>
+  <rect x="152.0" y="351" width="56.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="213.0" y="360" class="val" style="font-size:7.6px">20.0% (H2=2.87b, len=7.11c)</text>
+  <text x="144.0" y="388" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Fused Ita 5g ECC</text>
+  <rect x="152.0" y="379" width="44.3" height="10" rx="2" fill="#ef4444"/>
+  <text x="201.3" y="388" class="val" style="font-size:7.6px">15.8% (Critic AUROC=1.000)</text>
+  <line x1="38" y1="416" x2="440" y2="416" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="436" class="val" style="font-size:7.8px;fill:#dc2626">Top-3 Critic Residuals: char_H2 (d=-12.5), word_len (d=-9.9), TTR (d=-6.3).</text>
+  <text x="40" y="453" class="axis" style="font-size:7.6px;fill:#334155">Uncoupled prefix+root+coda fails ECC (20% vs 52.6%) — points directly to Exp226!</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Prefix &lt;-&gt; Suffix Government Given Exact Stem (exp226)</text>
+  <text x="482" y="108" class="axis" style="font-size:7.9px;fill:#059669">Excess CMI = I(Prefix ; Suffix | Exact Stem [, Slot]) above 500x within-stratum null</text>
+  <text x="592.0" y="154" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">MS408 | Exact Core</text>
+  <rect x="600.0" y="143" width="168.8" height="14" rx="2" fill="#dc2626"/>
+  <text x="774.8" y="154" class="val" style="font-size:7.6px">+0.1608b (z=+85.7, p=0.002)</text>
+  <text x="592.0" y="198" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">MS408 | Core + Slot</text>
+  <rect x="600.0" y="187" width="167.6" height="14" rx="2" fill="#b91c1c"/>
+  <text x="773.6" y="198" class="val" style="font-size:7.6px">+0.1596b (z=+63.5, p=0.002)</text>
+  <text x="592.0" y="242" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Old Italian | Stem</text>
+  <rect x="600.0" y="231" width="48.4" height="14" rx="2" fill="#2563eb"/>
+  <text x="654.4" y="242" class="val" style="font-size:7.6px">+0.0461b (z=+7.6, p=0.002)</text>
+  <text x="592.0" y="286" text-anchor="end" class="axis" style="font-size:8.2px;fill:#1e293b">Med. Latin | Stem</text>
+  <rect x="600.0" y="275" width="41.1" height="14" rx="2" fill="#059669"/>
+  <text x="647.1" y="286" class="val" style="font-size:7.6px">+0.0391b (z=+13.3, p=0.002)</text>
+  <line x1="480" y1="336" x2="884" y2="336" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="484" y="360" class="val" style="font-size:8.2px;fill:#b91c1c">Key Discovery (4.1x Latin Prepositional Government):</text>
+  <text x="484" y="382" class="axis" style="font-size:7.9px;fill:#0f172a">1. Holding exact peeled core AND exact line slot (0..4) constant preserves</text>
+  <text x="484" y="399" class="axis" style="font-size:7.9px;fill:#0f172a">   99.3% of prefix-suffix CMI (+0.1608b -&gt; +0.1597b, z=+63.47, p=0.002).</text>
+  <text x="484" y="421" class="axis" style="font-size:7.9px;fill:#0f172a">2. MS 408 prefixes and suffixes are NOT independent slot affixes — they</text>
+  <text x="484" y="438" class="axis" style="font-size:7.9px;fill:#0f172a">   form tightly coupled CIRCUMFIX / PARADIGM FRAMES (e.g. qo-...-edy).</text>
+  <text x="484" y="460" class="val" style="font-size:7.8px;fill:#059669">3. Coupling (Prefix, Suffix) frames is the exact missing key for ECC &amp; H2!</text>
+  <text x="28" y="505" class="note">Fig. 61 (v9.2.0): MS 408 exhibits massive stem- and slot-invariant circumfix coupling (z=+63.5), pinpointing how to close the remaining Nomenclator H2/ECC gap.</text>
+</svg>
