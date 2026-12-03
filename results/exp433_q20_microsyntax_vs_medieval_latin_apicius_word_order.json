@@ -1,0 +1,146 @@
+{
+  "experiment": "Exp433",
+  "n_apicius_words": 3315,
+  "apicius_word_order_signatures": {
+    "NOUN_to_VERB_vs_rev": {
+      "fwd": 147,
+      "rev": 85,
+      "ratio": 1.73
+    },
+    "PREP_to_NOUN_vs_rev": {
+      "fwd": 457,
+      "rev": 418,
+      "ratio": 1.09
+    },
+    "VERB_to_PREP_vs_rev": {
+      "fwd": 87,
+      "rev": 31,
+      "ratio": 2.81
+    }
+  },
+  "ms408_4x4_matrix": [
+    [
+      0.3977,
+      0.2196,
+      0.161,
+      0.2217
+    ],
+    [
+      0.5882,
+      0.1778,
+      0.1003,
+      0.1337
+    ],
+    [
+      0.4895,
+      0.1341,
+      0.2265,
+      0.1498
+    ],
+    [
+      0.167,
+      0.2748,
+      0.2087,
+      0.3496
+    ]
+  ],
+  "apicius_4x4_matrix": [
+    [
+      0.0769,
+      0.0555,
+      0.0501,
+      0.8175
+    ],
+    [
+      0.4372,
+      0.0603,
+      0.0754,
+      0.4271
+    ],
+    [
+      0.1654,
+      0.1181,
+      0.0236,
+      0.6929
+    ],
+    [
+      0.2363,
+      0.0831,
+      0.0435,
+      0.6371
+    ]
+  ],
+  "best_of_24_bijections": {
+    "mapping": {
+      "PROC_QO": "LAT_NOUN_ING",
+      "PROC_EDY": "LAT_PREP_CONJ",
+      "PROC_EY": "LAT_MOD_ADV",
+      "MAT": "LAT_VERB_IMP"
+    },
+    "spearman_r": 0.5529,
+    "p_value": 0.02631
+  },
+  "exact_24perm_rank_p": 0.08,
+  "pre_registered_SOV_mapping_score": {
+    "mapping": {
+      "PROC_QO": "LAT_PREP_CONJ",
+      "PROC_EDY": "LAT_VERB_IMP",
+      "PROC_EY": "LAT_MOD_ADV",
+      "MAT": "LAT_NOUN_ING"
+    },
+    "spearman_r": 0.1,
+    "p_value": 0.71252
+  },
+  "top5_bijections": [
+    {
+      "mapping": {
+        "PROC_QO": "LAT_NOUN_ING",
+        "PROC_EDY": "LAT_PREP_CONJ",
+        "PROC_EY": "LAT_MOD_ADV",
+        "MAT": "LAT_VERB_IMP"
+      },
+      "spearman_r": 0.5529,
+      "p_value": 0.02631
+    },
+    {
+      "mapping": {
+        "PROC_QO": "LAT_NOUN_ING",
+        "PROC_EDY": "LAT_MOD_ADV",
+        "PROC_EY": "LAT_PREP_CONJ",
+        "MAT": "LAT_VERB_IMP"
+      },
+      "spearman_r": 0.3618,
+      "p_value": 0.16856
+    },
+    {
+      "mapping": {
+        "PROC_QO": "LAT_NOUN_ING",
+        "PROC_EDY": "LAT_PREP_CONJ",
+        "PROC_EY": "LAT_VERB_IMP",
+        "MAT": "LAT_MOD_ADV"
+      },
+      "spearman_r": 0.3147,
+      "p_value": 0.23516
+    },
+    {
+      "mapping": {
+        "PROC_QO": "LAT_NOUN_ING",
+        "PROC_EDY": "LAT_VERB_IMP",
+        "PROC_EY": "LAT_PREP_CONJ",
+        "MAT": "LAT_MOD_ADV"
+      },
+      "spearman_r": 0.2088,
+      "p_value": 0.43766
+    },
+    {
+      "mapping": {
+        "PROC_QO": "LAT_PREP_CONJ",
+        "PROC_EDY": "LAT_NOUN_ING",
+        "PROC_EY": "LAT_VERB_IMP",
+        "MAT": "LAT_MOD_ADV"
+      },
+      "spearman_r": 0.1676,
+      "p_value": 0.53486
+    }
+  ]
+}

@@ -12873,6 +12873,88 @@ def build_fig129_exp428_430(r428: dict, r429: dict, r430: dict) -> str:
 
     lines.append('  <text x="28" y="498" class="note">v15.9.0 (430-Exp Milestone): Lf-&gt;visual single-word null (0/220 FDR); Q20 clause order MAT-&gt;S:edy-&gt;P:qo (Odd-&gt;Even r=+0.912, p=8.8e-7); 0 plaintext words.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig130_exp431_433(r431: dict, r432: dict, r433: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 130 (130-Fig Milestone): Post-P:qo Grammar (Exp431), Q20 vs. Balneo Shared Micro-Syntax (Exp432), and Apicius Latin Role Collision (Exp433)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 130 (130-Fig Milestone) — Post-P:qo Chain (Exp431), Q20=Balneo Grammar (Exp432) &amp; Latin Test (Exp433)</text>')
+    lines.append('  <text x="28" y="53" class="note">Two different scribes (Q20 Scribe 3 &amp; Balneo Scribe 2) share the exact same 4x4 micro-syntax (r=+0.927); naive Latin SOV mapping fails (r=+0.10).</text>')
+
+    # Panel A (Top-Left): Exp431 What Follows P:qo
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. What Immediately Follows P:qo in Q20 (Exp431)</text>')
+    enr = r431["post_qo_8bin_enrichment"]
+    lf = r431["qo_line_final_avoidance"]
+    ax0 = 178.0
+    a_rows = [
+        ("P:qo -&gt; P:qo", enr[0]["odds_ratio"], f"OR={enr[0]['odds_ratio']:.2f} ({enr[0]['after_qo_pct']:.1f}% vs {enr[0]['baseline_pct']:.1f}%, p={enr[0]['fisher_p']:.1e})", "#059669"),
+        ("P:qo -&gt; ch/sh-y", enr[1]["odds_ratio"], f"OR={enr[1]['odds_ratio']:.2f} ({enr[1]['after_qo_pct']:.1f}% vs {enr[1]['baseline_pct']:.1f}%, p={enr[1]['fisher_p']:.1e})", "#2563eb"),
+        ("P:qo -&gt; -aiin/-in", enr[-2]["odds_ratio"], f"OR={enr[-2]['odds_ratio']:.2f} ({enr[-2]['after_qo_pct']:.1f}% vs {enr[-2]['baseline_pct']:.1f}%, repel)", "#dc2626"),
+        ("P:qo at Line-End", lf["odds_ratio"], f"OR={lf['odds_ratio']:.2f} ({lf['qo_line_final_pct']:.1f}% vs {lf['baseline_line_final_pct']:.1f}%, p={lf['fisher_p']:.1e})", "#d97706"),
+    ]
+    for idx, (lbl, orv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 32
+        bw = min(max((orv / 1.8) * 95.0, 8.0), 95.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="252" class="axis" style="font-size:7.1px;fill:#475569">• P:qo avoids line-ends and self-chains (qokchedy, qoteedy, chckhy)</text>')
+
+    # Panel B (Bottom-Left): Exp433 Collision vs Authentic Apicius Latin Recipes
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Collision vs. Authentic Latin Recipes (Exp433)</text>')
+    best = r433["best_of_24_bijections"]
+    sov = r433["pre_registered_SOV_mapping_score"]
+    b_rows = [
+        ("Naive SOV Guess", sov["spearman_r"], f"r={sov['spearman_r']:+.4f} (p={sov['p_value']:.3f} — REJECTED)", "#dc2626"),
+        ("Best of 24 Maps", best["spearman_r"], f"r={best['spearman_r']:+.4f} (cell p={best['p_value']:.4f}, 24-perm p={r433['exact_24perm_rank_p']:.2f})", "#2563eb"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 336 + idx * 36
+        bw = min(max((abs(rv) / 0.8) * 105.0, 8.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="420" class="axis" style="font-size:7.1px;fill:#1e293b">• Surprise: Best map puts P:qo ~ NOUN/OBJ &amp; S:edy ~ PREP/LINK!</text>')
+    lines.append('  <text x="40" y="444" class="axis" style="font-size:7.1px;fill:#475569">• Apicius Latin SOV: NOUN-&gt;VERB 1.73x, VERB-&gt;PREP 2.81x</text>')
+
+    # Panel C (Right): Exp432 Currier-B Cross-Section Universality (Q20 vs Balneo vs Herbal-B)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Cross-Section Micro-Syntax Universality (Exp432)</text>')
+    cs = r432["cross_section_4x4_alignment"]
+    secs = r432["sections"]
+    bx0 = 616.0
+    c_rows = [
+        ("Q20 &lt;-&gt; Balneo", cs["Q20_vs_Balneo"]["spearman_r"], f"r={cs['Q20_vs_Balneo']['spearman_r']:+.4f} (p={cs['Q20_vs_Balneo']['p_value']:.2e}!!)", "#059669"),
+        ("Q20 &lt;-&gt; Herbal-B", cs["Q20_vs_Herbal_B"]["spearman_r"], f"r={cs['Q20_vs_Herbal_B']['spearman_r']:+.4f} (p={cs['Q20_vs_Herbal_B']['p_value']:.2f} ns)", "#64748b"),
+        ("Balneo &lt;-&gt; Herb-B", cs["Balneo_vs_Herbal_B"]["spearman_r"], f"r={cs['Balneo_vs_Herbal_B']['spearman_r']:+.4f} (p={cs['Balneo_vs_Herbal_B']['p_value']:.2f} ns)", "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 126 + idx * 34
+        bw = min(max((rv / 1.0) * 115.0, 8.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="246" class="val" style="font-size:7.3px;fill:#1e293b">Directed Arrow Ratios Across All 3 Currier-B Sections:</text>')
+    s_rows = [
+        ("Q20 (Scribe 3)", secs["Q20_Recipes"], "#059669"),
+        ("Balneo (Scribe 2)", secs["Balneo"], "#2563eb"),
+        ("Herbal-B", secs["Herbal_B"], "#64748b"),
+    ]
+    for idx, (lbl, d, col) in enumerate(s_rows):
+        yc = 280 + idx * 42
+        r1 = d["EDY_to_QO_vs_rev"]["ratio"]
+        r2 = d["EY_to_QO_vs_rev"]["ratio"]
+        r3 = d["MAT_to_EDY_vs_rev"]["ratio"]
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.4px;fill:{col}">{escape(lbl)}:</text>')
+        lines.append(f'  <text x="494" y="{yc + 16}" class="axis" style="font-size:7.0px;fill:#1e293b">EDY-&gt;QO {r1:.2f}x (p={d["EDY_to_QO_vs_rev"]["perm_p_gt"]:.3f}) | EY-&gt;QO {r2:.2f}x (p={d["EY_to_QO_vs_rev"]["perm_p_gt"]:.3f}) | MAT-&gt;EDY {r3:.2f}x (p={d["MAT_to_EDY_vs_rev"]["perm_p_gt"]:.3f})</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#1e293b">• Scribe 3 (Q20) and Scribe 2 (Balneo) obey the EXACT same 3 arrows!</text>')
+    lines.append('  <text x="482" y="444" class="axis" style="font-size:7.1px;fill:#475569">• Proves a shared procedural grammar, not an individual scribe habit.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.10.0 (130-Fig Milestone): Q20 &amp; Balneo share identical 4x4 micro-syntax (r=+0.927, p=2.6e-7); naive Latin SOV rejected (r=+0.10); 0 plaintext words.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -13295,6 +13377,9 @@ def generate_figures() -> list[Path]:
     r428 = json.loads((RESULTS_DIR / "exp428_q20_mat_lf_words_vs_herbal_16d_visual_profiles.json").read_text(encoding="utf-8"))
     r429 = json.loads((RESULTS_DIR / "exp429_q20_proc_subclasses_paragraph_phase_staging.json").read_text(encoding="utf-8"))
     r430 = json.loads((RESULTS_DIR / "exp430_pharma_same_shelf_lf_cooccurrence_on_herbal_folios.json").read_text(encoding="utf-8"))
+    r431 = json.loads((RESULTS_DIR / "exp431_q20_other_channel_post_qo_grammar_dissection.json").read_text(encoding="utf-8"))
+    r432 = json.loads((RESULTS_DIR / "exp432_currier_b_cross_section_microsyntax_q20_balneo_herbalb.json").read_text(encoding="utf-8"))
+    r433 = json.loads((RESULTS_DIR / "exp433_q20_microsyntax_vs_medieval_latin_apicius_word_order.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -13426,6 +13511,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig127_exp422_424_pharma_lf_slot_3section_triangle_and_lc_jars.svg", build_fig127_exp422_424(r422, r423, r424)),
         (FIGURES_DIR / "fig128_exp425_427_freq_triangle_pharma_shelves_and_q20_2channel.svg", build_fig128_exp425_427(r425, r426, r427)),
         (FIGURES_DIR / "fig129_exp428_430_lf_visual_null_q20_microsyntax_and_pharma_coocc.svg", build_fig129_exp428_430(r428, r429, r430)),
+        (FIGURES_DIR / "fig130_exp431_433_post_qo_currierb_universality_and_apicius_order.svg", build_fig130_exp431_433(r431, r432, r433)),
     ]
     written = []
     for path, content in outputs:

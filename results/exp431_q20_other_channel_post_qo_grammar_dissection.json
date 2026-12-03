@@ -1,0 +1,134 @@
+{
+  "experiment": "Exp431",
+  "n_q20_post_qo_pairs": 1657,
+  "qo_line_final_avoidance": {
+    "qo_line_final_pct": 6.44,
+    "baseline_line_final_pct": 10.0,
+    "odds_ratio": 0.574,
+    "fisher_p": 1.246e-08
+  },
+  "blind_odd_even_post_qo_8bin_replication": {
+    "spearman_r": 0.5,
+    "p_value": 0.20703
+  },
+  "post_qo_8bin_enrichment": [
+    {
+      "right_bin": "PROC_QO",
+      "after_qo_pct": 22.51,
+      "baseline_pct": 17.57,
+      "odds_ratio": 1.464,
+      "fisher_p": 1.64e-08
+    },
+    {
+      "right_bin": "OTH_BENCH_Y",
+      "after_qo_pct": 4.77,
+      "baseline_pct": 3.58,
+      "odds_ratio": 1.451,
+      "fisher_p": 0.005702
+    },
+    {
+      "right_bin": "PROC_EDY",
+      "after_qo_pct": 12.43,
+      "baseline_pct": 11.23,
+      "odds_ratio": 1.151,
+      "fisher_p": 0.09571
+    },
+    {
+      "right_bin": "OTH_OL_OR",
+      "after_qo_pct": 6.1,
+      "baseline_pct": 6.19,
+      "odds_ratio": 0.98,
+      "fisher_p": 0.9109
+    },
+    {
+      "right_bin": "MAT",
+      "after_qo_pct": 12.55,
+      "baseline_pct": 12.95,
+      "odds_ratio": 0.958,
+      "fisher_p": 0.6299
+    },
+    {
+      "right_bin": "PROC_EY",
+      "after_qo_pct": 9.11,
+      "baseline_pct": 9.89,
+      "odds_ratio": 0.898,
+      "fisher_p": 0.2589
+    },
+    {
+      "right_bin": "OTH_IN",
+      "after_qo_pct": 11.16,
+      "baseline_pct": 13.13,
+      "odds_ratio": 0.803,
+      "fisher_p": 0.009415
+    },
+    {
+      "right_bin": "OTH_REST",
+      "after_qo_pct": 21.36,
+      "baseline_pct": 25.47,
+      "odds_ratio": 0.761,
+      "fisher_p": 2.206e-05
+    }
+  ],
+  "top10_words_following_qo": [
+    {
+      "word": "qokchedy",
+      "bin": "PROC_QO",
+      "count_after_qo": 9,
+      "lift": 1.89
+    },
+    {
+      "word": "qoteedy",
+      "bin": "PROC_QO",
+      "count_after_qo": 9,
+      "lift": 1.77
+    },
+    {
+      "word": "chckhy",
+      "bin": "OTH_BENCH_Y",
+      "count_after_qo": 11,
+      "lift": 1.7
+    },
+    {
+      "word": "otal",
+      "bin": "MAT",
+      "count_after_qo": 15,
+      "lift": 1.7
+    },
+    {
+      "word": "qotar",
+      "bin": "PROC_QO",
+      "count_after_qo": 8,
+      "lift": 1.62
+    },
+    {
+      "word": "y",
+      "bin": "MAT",
+      "count_after_qo": 12,
+      "lift": 1.61
+    },
+    {
+      "word": "qokal",
+      "bin": "PROC_QO",
+      "count_after_qo": 11,
+      "lift": 1.58
+    },
+    {
+      "word": "qoky",
+      "bin": "PROC_QO",
+      "count_after_qo": 8,
+      "lift": 1.57
+    },
+    {
+      "word": "qokeedy",
+      "bin": "PROC_QO",
+      "count_after_qo": 33,
+      "lift": 1.51
+    },
+    {
+      "word": "otedy",
+      "bin": "PROC_EDY",
+      "count_after_qo": 15,
+      "lift": 1.5
+    }
+  ]
+}

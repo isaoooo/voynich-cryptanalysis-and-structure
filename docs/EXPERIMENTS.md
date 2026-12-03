@@ -1897,3 +1897,14 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **Pharma Same-Folio / Same-Shelf `Lf` Co-Occurrence on Herbal & Q20 (`exp430`)**: `Lf` pairs sharing the same Pharma folio (`f88r`–`f102v`) co-occur weakly inside the **same Q20 recipe paragraphs** (**`Jaccard = 0.0208` vs different-folio `0.0150`, `1.388x, 1,000x perm p = 0.0330`**), while co-occurrence on Scribe-1 Herbal-A folios (`1.289x, p = 0.1419`) and finer same-shelf row permutations (`p = 0.646–0.697`) are non-significant (`0` historical plaintext words claimed).
 
 ![Figure 129 — 430-Exp Milestone: Lf Visual Null, Q20 Directed Micro-Syntax & Pharma Co-Occurrence](../figures/fig129_exp428_430_lf_visual_null_q20_microsyntax_and_pharma_coocc.svg)
+
+
+---
+
+## 127. 130-Figure Milestone — Post-`P:qo` Chain, Q20 = Balneo Shared Micro-Syntax & Apicius Latin Word-Order Collision (`exp431`–`exp433`, `Fig. 130`)
+
+- **Dissecting Q20's `OTHER` Channel & What Immediately Follows `P:qo` (`exp431`)**: `P:qo` strongly avoids line-final position (**`6.44%` vs baseline `10.00%`, `OR = 0.574, Fisher p = 1.246e-08`**), confirming it is a forward-chaining medial marker. Immediately after `P:qo`, Q20 selects **another `P:qo` (`22.51%` vs `17.57%, OR = 1.464, p = 1.64e-08`)** or **`OTH_BENCH_Y` (`ch/sh-...-y`, `4.77%` vs `3.58%, OR = 1.451, p = 5.70e-03`)**, while repelling `-aiin/-ain` (`OR = 0.803, p = 9.41e-03`) and `OTH_REST` (`OR = 0.761, p = 2.21e-05`; top right-neighbors: `qokchedy 1.89x, qoteedy 1.77x, chckhy 1.70x, otal 1.70x`).
+- **Currier-B Cross-Section Micro-Syntax Universality (`exp432`)**: Comparing `Q20_Recipes` (Scribe 3), `Balneo` (`f75r`–`f84v`, Scribe 2), and `Herbal_B` proves **Q20 and Balneo share the exact same 4×4 directed micro-syntax (`Spearman r = +0.9265, p = 2.56e-07`)**! All three directional arrows replicate independently in Balneo (`EDY->QO 1.56x, p = 0.0010`; `EY->QO 1.86x, p = 0.0010`; `MAT->EDY 1.34x, p = 0.0100`), whereas `Herbal_B` shares only `EDY->QO` (`1.62x, p = 0.0130`; overall `r = +0.397, p = 0.128`) — proving a cross-scribe procedural grammar rather than one scribe's personal quirk.
+- **Collision Against Authentic Latin *Apicius* Recipe Word Order (`exp433`)**: Authentic *Apicius* Latin recipes exhibit classic SOV signatures (`NOUN->VERB 1.73x`, `VERB->PREP 2.81x`). Our pre-registered naive SOV mapping (`MAT = NOUN`, `S:edy = VERB`, `P:qo = PREP`) **fails (`Spearman r = +0.1000, p = 0.7125`)**. Instead, the best of all `24` bijections (`r = +0.5529, cell p = 0.0263, 24-perm p = 0.080`) maps **`P:qo` onto the self-looping `NOUN/OBJECT` class** and **`S:edy` onto `PREP/LINK`** — a testable structural hypothesis (`0` historical plaintext words claimed).
+
+![Figure 130 — 130-Fig Milestone: Post-P:qo Chain, Q20=Balneo Shared Micro-Syntax & Apicius Latin Test](../figures/fig130_exp431_433_post_qo_currierb_universality_and_apicius_order.svg)

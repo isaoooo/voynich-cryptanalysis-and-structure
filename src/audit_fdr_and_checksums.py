@@ -384,6 +384,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r428 = load("exp428_q20_mat_lf_words_vs_herbal_16d_visual_profiles.json")
     r429 = load("exp429_q20_proc_subclasses_paragraph_phase_staging.json")
     r430 = load("exp430_pharma_same_shelf_lf_cooccurrence_on_herbal_folios.json")
+    r431 = load("exp431_q20_other_channel_post_qo_grammar_dissection.json")
+    r432 = load("exp432_currier_b_cross_section_microsyntax_q20_balneo_herbalb.json")
+    r433 = load("exp433_q20_microsyntax_vs_medieval_latin_apicius_word_order.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1066,6 +1069,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp429_q20_mat_precedes_edy_asym_perm", "positive_claim", float(r429["directed_asymmetry_vs_1000x_shuffle"]["EDY_to_MAT_vs_rev"]["perm_p_2sided"])),
         ("exp430_same_pharma_folio_q20_coocc_perm", "positive_claim", float(r430["same_pharma_folio_on_q20_paras"]["perm_p_gt"])),
         ("exp430_same_pharma_folio_herbal_null_check", "null_result", float(r430["same_pharma_folio_on_herbal_s1A"]["perm_p_gt"])),
+        ("exp431_qo_line_final_avoidance_fisher", "positive_claim", float(r431["qo_line_final_avoidance"]["fisher_p"])),
+        ("exp431_qo_self_chain_fisher", "positive_claim", float(r431["post_qo_8bin_enrichment"][0]["fisher_p"])),
+        ("exp432_q20_vs_balneo_4x4_spearman", "positive_claim", float(r432["cross_section_4x4_alignment"]["Q20_vs_Balneo"]["p_value"])),
+        ("exp432_balneo_edy_precedes_qo_perm", "positive_claim", float(r432["sections"]["Balneo"]["EDY_to_QO_vs_rev"]["perm_p_gt"])),
+        ("exp432_balneo_ey_precedes_qo_perm", "positive_claim", float(r432["sections"]["Balneo"]["EY_to_QO_vs_rev"]["perm_p_gt"])),
+        ("exp433_prereg_sov_apicius_null_check", "null_result", float(r433["pre_registered_SOV_mapping_score"]["p_value"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
