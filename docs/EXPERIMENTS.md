@@ -1141,3 +1141,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Across `80 × 160` left+right log-context matrices, **`86.06%` of MS 408 Stage-2 context variance collapses into just 3 SVD axes (`EffRank = 3.02`, `NN cos = 0.8328`, `65.0%` twins `>= 0.80`, Top-10 twins folio Jaccard `0.800`)**, whereas ALL 3 real natural languages sit at `EffRank = 18.2–21.5` (`Latin 18.20`, `Old Italian 18.51`, `Classical Chinese 21.54`; `frac >= 0.80 = 0.0%–2.5%`). In 4D standardized space, MS 408 Stage-2 lands **~3× closer to 4-Slot Template/Lookup-Table Codes (`Hybrid_4Slot_Template_Latin d = 1.370`, `LookupTable_4Slot_Code d = 1.401`) than to natural languages (`3.948–4.577`)**.
 
 ![Figure 72 — Codebook Inversion, Pharma-to-Recipes Transfer & Rank-3 Context Collapse](../figures/fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg)
+
+---
+
+### 72. 3-Axis SVD Anatomy, `K=4` HMM Cyclic-Table Falsification & Pharma Axis-2 Map (`exp260`–`exp262`, `v10.4.0`)
+
+- **Complete Anatomy of the 3 Dominant Context SVD Axes (`src/exp260_rank3_svd_axes_complete_anatomy.py`)**:
+  - Fitting the `80 × 160` log-context SVD on Odd Folios and testing blindly on unseen Even Folios proves all 3 axes replicate (`Axis 1 r = 0.9543`, `Axis 2 r = 0.8432`, `Axis 3 r = 0.6812`). Critically, **Axis 1 (`77.1%` of variance) is purely `log_freq` (`r = -0.9383, p = 1.03e-37`)** — demonstrating that MS 408's within-line root context is overwhelmingly a flat unigram-frequency outer product — while **Axis 2 (`2.0%`)** separates `-dy / Balneo / Currier-B` (`dy_suffix_rate -0.474`, `balneo_lo -0.443`, `currier_B_share -0.405`) from `Herbal` (L2-normalized freq-free Axis 2: `dy -0.553, Currier-B -0.516, Herbal +0.470`).
+- **Unsupervised `K=4` HMM Slot-Record Decoder (`src/exp261_3to4_slot_record_grammar_and_line_decoder.py`)**:
+  - Trained on Odd Folios and evaluated blindly on Even Folios, a rigid 4-slot cyclic record table (PosCtrl) achieves **`+1.981` bits/tok HMM gain** and **`0.000` bits next-slot entropy**, whereas MS 408 scores **`-0.0338` bits/tok** and **`1.132` bits** — **honestly falsifying cyclic 4-column tables**. Yet MS 408's blind **positional slot purity (`R^2 = 0.0233`) is `11×–14×` higher than Latin (`0.0021`), Old Italian (`0.0021`), and Classical Chinese (`0.0017`)**, driven by `Slot 3` locking onto line-final position (`0.604`).
+- **Pharma Jar Labels on 3 Axes & 4 HMM Slots (`src/exp262_pharma_labels_on_3axes_and_4slots.py`)**:
+  - The `41` Pharma-label roots inside Top-80 separate strongly on **Axis 2 (`MWU p = 0.000264`, Herbal/non-`-dy` side)** and **Axis 1 (`p = 0.0403`)**, while spreading uniformly across all 4 HMM slots (`chi2 = 1.87, p = 0.601`).
+
+![Figure 73 — 3-Axis SVD Anatomy, K=4 HMM Slot Test & Pharma Labels Map](../figures/fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg)

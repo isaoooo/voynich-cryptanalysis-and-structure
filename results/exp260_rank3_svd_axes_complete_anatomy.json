@@ -1,0 +1,323 @@
+{
+  "experiment": "Exp260",
+  "title": "Complete Anatomy of MS 408's 3 Dominant Context SVD Axes (Odd Fit -> Blind Even Covariates)",
+  "verdict": "THREE_SVD_AXES_REPLICATE_BLINDLY_AND_SEPARATE_FREQ_DIALECT_SLOT_STRUCTURE",
+  "headline_metrics": {
+    "axis1_odd_var_share": 0.7706,
+    "axis1_blind_rep_r": 0.9543,
+    "axis1_top_covariate": "log_freq",
+    "axis1_top_covariate_r": -0.9383,
+    "axis2_odd_var_share": 0.0199,
+    "axis2_blind_rep_r": 0.8432,
+    "axis2_top_covariate": "dy_suffix_rate",
+    "axis2_top_covariate_r": -0.4738,
+    "axis3_odd_var_share": 0.0182,
+    "axis3_blind_rep_r": 0.6812,
+    "axis3_top_covariate": "dy_suffix_rate",
+    "axis3_top_covariate_r": -0.4062,
+    "l2_axis2_blind_rep_r": 0.5502,
+    "l2_axis2_top_covariate": "dy_suffix_rate",
+    "l2_axis2_top_covariate_r": -0.5533
+  },
+  "raw_svd_3axes_anatomy": {
+    "Axis1": {
+      "odd_var_share": 0.7706,
+      "blind_odd_even_abs_r": 0.9543,
+      "blind_odd_even_p": 1.113e-42,
+      "top3_blind_even_covariates": [
+        [
+          "log_freq",
+          -0.9383,
+          1.03e-37
+        ],
+        [
+          "balneo_lo",
+          -0.2228,
+          0.04693
+        ],
+        [
+          "dy_suffix_rate",
+          -0.1932,
+          0.08604
+        ]
+      ],
+      "all_covariates": {
+        "log_freq": {
+          "r": -0.9383,
+          "p": 1.03e-37
+        },
+        "mean_rel_line_pos": {
+          "r": -0.1304,
+          "p": 0.249
+        },
+        "para_initial_rate": {
+          "r": 0.1852,
+          "p": 0.1
+        },
+        "line_final_rate": {
+          "r": 0.018,
+          "p": 0.8742
+        },
+        "currier_B_share": {
+          "r": -0.0913,
+          "p": 0.4205
+        },
+        "herbal_lo": {
+          "r": 0.1031,
+          "p": 0.3628
+        },
+        "pharma_lo": {
+          "r": 0.0284,
+          "p": 0.8024
+        },
+        "balneo_lo": {
+          "r": -0.2228,
+          "p": 0.04693
+        },
+        "recipes_lo": {
+          "r": -0.015,
+          "p": 0.8952
+        },
+        "qo_prefix_rate": {
+          "r": -0.0074,
+          "p": 0.9483
+        },
+        "dy_suffix_rate": {
+          "r": -0.1932,
+          "p": 0.08604
+        }
+      },
+      "neg_pole_top5_roots": [
+        "ch",
+        "ca",
+        "sh",
+        "fok",
+        "of"
+      ],
+      "pos_pole_top5_roots": [
+        "cheo",
+        "am",
+        "oe",
+        "eof",
+        "yc"
+      ]
+    },
+    "Axis2": {
+      "odd_var_share": 0.0199,
+      "blind_odd_even_abs_r": 0.8432,
+      "blind_odd_even_p": 9.993e-23,
+      "top3_blind_even_covariates": [
+        [
+          "dy_suffix_rate",
+          -0.4738,
+          9.052e-06
+        ],
+        [
+          "balneo_lo",
+          -0.4428,
+          3.903e-05
+        ],
+        [
+          "currier_B_share",
+          -0.405,
+          0.0001941
+        ]
+      ],
+      "all_covariates": {
+        "log_freq": {
+          "r": 0.1295,
+          "p": 0.2522
+        },
+        "mean_rel_line_pos": {
+          "r": -0.0117,
+          "p": 0.918
+        },
+        "para_initial_rate": {
+          "r": 0.0787,
+          "p": 0.4875
+        },
+        "line_final_rate": {
+          "r": 0.0764,
+          "p": 0.5006
+        },
+        "currier_B_share": {
+          "r": -0.405,
+          "p": 0.0001941
+        },
+        "herbal_lo": {
+          "r": 0.3215,
+          "p": 0.003636
+        },
+        "pharma_lo": {
+          "r": 0.3501,
+          "p": 0.001454
+        },
+        "balneo_lo": {
+          "r": -0.4428,
+          "p": 3.903e-05
+        },
+        "recipes_lo": {
+          "r": -0.0476,
+          "p": 0.6748
+        },
+        "qo_prefix_rate": {
+          "r": -0.3565,
+          "p": 0.00117
+        },
+        "dy_suffix_rate": {
+          "r": -0.4738,
+          "p": 9.052e-06
+        }
+      },
+      "neg_pole_top5_roots": [
+        "fok",
+        "fot",
+        "fch",
+        "ofch",
+        "fsh"
+      ],
+      "pos_pole_top5_roots": [
+        "ai",
+        "f",
+        "af",
+        "s",
+        "of"
+      ]
+    },
+    "Axis3": {
+      "odd_var_share": 0.0182,
+      "blind_odd_even_abs_r": 0.6812,
+      "blind_odd_even_p": 3.569e-12,
+      "top3_blind_even_covariates": [
+        [
+          "dy_suffix_rate",
+          -0.4062,
+          0.0001849
+        ],
+        [
+          "herbal_lo",
+          0.3003,
+          0.006795
+        ],
+        [
+          "log_freq",
+          -0.2966,
+          0.007552
+        ]
+      ],
+      "all_covariates": {
+        "log_freq": {
+          "r": -0.2966,
+          "p": 0.007552
+        },
+        "mean_rel_line_pos": {
+          "r": -0.0325,
+          "p": 0.7745
+        },
+        "para_initial_rate": {
+          "r": 0.0962,
+          "p": 0.3958
+        },
+        "line_final_rate": {
+          "r": 0.0915,
+          "p": 0.4195
+        },
+        "currier_B_share": {
+          "r": -0.2729,
+          "p": 0.01432
+        },
+        "herbal_lo": {
+          "r": 0.3003,
+          "p": 0.006795
+        },
+        "pharma_lo": {
+          "r": 0.1205,
+          "p": 0.2871
+        },
+        "balneo_lo": {
+          "r": -0.1115,
+          "p": 0.325
+        },
+        "recipes_lo": {
+          "r": -0.2597,
+          "p": 0.02002
+        },
+        "qo_prefix_rate": {
+          "r": 0.0085,
+          "p": 0.9402
+        },
+        "dy_suffix_rate": {
+          "r": -0.4062,
+          "p": 0.0001849
+        }
+      },
+      "neg_pole_top5_roots": [
+        "ch",
+        "sh",
+        "fok",
+        "ot",
+        "ca"
+      ],
+      "pos_pole_top5_roots": [
+        "f",
+        "s",
+        "co",
+        "fo",
+        "so"
+      ]
+    }
+  },
+  "l2_normalized_3axes_anatomy": {
+    "L2_Axis1": {
+      "blind_odd_even_abs_r": 0.9387,
+      "top3_blind_even_covariates": [
+        [
+          "log_freq",
+          -0.9009
+        ],
+        [
+          "dy_suffix_rate",
+          -0.2362
+        ],
+        [
+          "balneo_lo",
+          -0.2276
+        ]
+      ]
+    },
+    "L2_Axis2": {
+      "blind_odd_even_abs_r": 0.5502,
+      "top3_blind_even_covariates": [
+        [
+          "dy_suffix_rate",
+          -0.5533
+        ],
+        [
+          "currier_B_share",
+          -0.5163
+        ],
+        [
+          "herbal_lo",
+          0.4695
+        ]
+      ]
+    },
+    "L2_Axis3": {
+      "blind_odd_even_abs_r": 0.5248,
+      "top3_blind_even_covariates": [
+        [
+          "log_freq",
+          0.4081
+        ],
+        [
+          "qo_prefix_rate",
+          -0.2869
+        ],
+        [
+          "pharma_lo",
+          0.2573
+        ]
+      ]
+    }
+  }
+}

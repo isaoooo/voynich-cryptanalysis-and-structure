@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 73: 3-Axis SVD Anatomy (exp260), K=4 HMM Cyclic-Table Falsification (exp261) &amp; Pharma Labels on Axes/Slots (exp262)">
+  <title>Figure 73: 3-Axis SVD Anatomy (exp260), K=4 HMM Cyclic-Table Falsification (exp261) &amp; Pharma Labels on Axes/Slots (exp262)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 73 — 3-Axis SVD Anatomy (exp260), K=4 HMM Slot Test (exp261) &amp; Pharma Labels on Axes (exp262)</text>
+  <text x="28" y="53" class="note">Axis 1 (77.1%) = flat log_freq outer product; Axis 2 = -dy/Balneo/Currier-B; K=4 HMM falsifies cyclic 4-slot tables yet pos R2 is 11x natural languages!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp260: 3 SVD Axes Blind Replication (Odd-&gt;Even |r|)</text>
+  <text x="38" y="121" class="label">Axis 1 (77.1% = log_freq)</text>
+  <rect x="210" y="108" width="133.6" height="16" rx="3" fill="#0f766e"/>
+  <text x="349.6" y="121" class="small">r=0.954</text>
+  <text x="38" y="155" class="label">Axis 2 (2.0% = -dy/Balneo)</text>
+  <rect x="210" y="142" width="118.0" height="16" rx="3" fill="#2563eb"/>
+  <text x="334.0" y="155" class="small">r=0.843</text>
+  <text x="38" y="189" class="label">Axis 3 (1.8% = -dy/Herbal)</text>
+  <rect x="210" y="176" width="95.4" height="16" rx="3" fill="#7c3aed"/>
+  <text x="311.4" y="189" class="small">r=0.681</text>
+  <text x="38" y="223" class="label">L2-Norm Axis 2 (freq-free)</text>
+  <rect x="210" y="210" width="77.0" height="16" rx="3" fill="#d97706"/>
+  <text x="293.0" y="223" class="small">r=0.550</text>
+  <text x="38" y="256" class="small">77.1% of MS 408 context is flat unigram frequency; Axes 2-3 separate -dy/Balneo vs Herbal.</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp261: K=4 HMM Positional Slot R2 (Blind Even)</text>
+  <text x="480" y="117" class="label">PosCtrl 4-Slot Table (gain +1.98b)</text>
+  <rect x="678" y="104" width="149.6" height="16" rx="3" fill="#16a34a"/>
+  <text x="833.6" y="117" class="small">0.0544</text>
+  <text x="480" y="145" class="label">MS 408 Stage-2 (gain -0.03b)</text>
+  <rect x="678" y="132" width="64.1" height="16" rx="3" fill="#0f766e"/>
+  <text x="748.1" y="145" class="small">0.0233</text>
+  <text x="480" y="173" class="label">Natural Latin (Celsus)</text>
+  <rect x="678" y="160" width="5.8" height="16" rx="3" fill="#2563eb"/>
+  <text x="689.8" y="173" class="small">0.0021</text>
+  <text x="480" y="201" class="label">Natural Old Italian</text>
+  <rect x="678" y="188" width="5.8" height="16" rx="3" fill="#7c3aed"/>
+  <text x="689.8" y="201" class="small">0.0021</text>
+  <text x="480" y="229" class="label">Natural Classical Chinese</text>
+  <rect x="678" y="216" width="4.7" height="16" rx="3" fill="#d97706"/>
+  <text x="688.7" y="229" class="small">0.0017</text>
+  <text x="480" y="256" class="small">Cyclic 4-column table falsified (gain -0.034b vs +1.98b), yet pos R2 is 11x-14x natural langs!</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp262: Pharma Jar Labels (n=67, 100% in Recipes) — SVD Axis 2 Separation &amp; Uniform 4-Slot Spread</text>
+  <text x="38" y="332" class="label">SVD Axis 1 (log_freq): Pharma mean = -0.113 vs Non-Pharma -0.070 (MWU p = 0.040)</text>
+  <text x="38" y="356" class="label">SVD Axis 2 (-dy/Balneo vs Herbal): Pharma mean = +0.018 vs Non-Pharma -0.060 (MWU p = 0.0002642)</text>
+  <text x="38" y="380" class="label">HMM 4-Slot Spread (chi2 = 1.87, p = 0.6007): uniform across all 4 slots (not locked to 1 column!)</text>
+  <rect x="40" y="398" width="150" height="58" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="50" y="418" class="label">HMM Slot 0</text>
+  <text x="50" y="438" class="small">Pharma: 11 | Other: 21</text>
+  <rect x="200" y="398" width="150" height="58" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="210" y="418" class="label">HMM Slot 1</text>
+  <text x="210" y="438" class="small">Pharma: 14 | Other: 15</text>
+  <rect x="465" y="398" width="175" height="58" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="475" y="418" class="label">HMM Slot 2</text>
+  <text x="475" y="438" class="small">Pharma: 14 | Other: 14</text>
+  <rect x="655" y="398" width="175" height="58" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="665" y="418" class="label">HMM Slot 3</text>
+  <text x="665" y="438" class="small">Pharma: 13 | Other: 18</text>
+  <text x="38" y="486" class="small">Synthesis: MS 408 is neither continuous rank-18 prose nor a cyclic 4-column table — it is a weakly-ordered, line-bounded bag-of-roots with strong margin anchors!</text>
+</svg>

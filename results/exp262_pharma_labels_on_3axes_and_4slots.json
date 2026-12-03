@@ -1,0 +1,91 @@
+{
+  "experiment": "Exp262",
+  "title": "Mapping Pharma Jar Labels (n=67) onto MS 408's 3 SVD Axes, 4 HMM Slots & Q20 Recipe Syntax",
+  "verdict": "PHARMA_LABELS_ANCHOR_CORE_FREQUENCY_AND_HERBAL_SIDE_OF_AXIS2",
+  "headline_metrics": {
+    "n_pharma_labels_in_top80": 41,
+    "axis1_pharma_vs_non_mwu_p": 0.04034,
+    "axis2_pharma_vs_non_mwu_p": 0.0002642,
+    "axis3_pharma_vs_non_mwu_p": 0.07816,
+    "hmm_4slot_pharma_vs_non_chi2": 1.87,
+    "hmm_4slot_pharma_vs_non_p": 0.6007,
+    "q20_pharma_mean_rel_pos": 0.5045,
+    "q20_non_pharma_mean_rel_pos": 0.4918,
+    "q20_pos_mwu_p": 0.04467
+  },
+  "svd_3axes_pharma_vs_non": {
+    "Axis1": {
+      "pharma_mean": -0.1128,
+      "non_pharma_mean": -0.0701,
+      "mwu_p": 0.04034
+    },
+    "Axis2": {
+      "pharma_mean": 0.0178,
+      "non_pharma_mean": -0.0603,
+      "mwu_p": 0.0002642
+    },
+    "Axis3": {
+      "pharma_mean": 0.0165,
+      "non_pharma_mean": 0.0684,
+      "mwu_p": 0.07816
+    }
+  },
+  "hmm_4slot_counts": {
+    "pharma_labels": {
+      "Slot0": 11,
+      "Slot1": 14,
+      "Slot2": 14,
+      "Slot3": 13
+    },
+    "non_pharma": {
+      "Slot0": 21,
+      "Slot1": 15,
+      "Slot2": 14,
+      "Slot3": 18
+    }
+  },
+  "q20_top5_left_neighbors_of_pharma": [
+    [
+      "ch",
+      539
+    ],
+    [
+      "fok",
+      434
+    ],
+    [
+      "ai",
+      355
+    ],
+    [
+      "ot",
+      316
+    ],
+    [
+      "ok",
+      314
+    ]
+  ],
+  "q20_top5_right_neighbors_of_pharma": [
+    [
+      "ch",
+      633
+    ],
+    [
+      "fok",
+      415
+    ],
+    [
+      "af",
+      354
+    ],
+    [
+      "ot",
+      332
+    ],
+    [
+      "ai",
+      310
+    ]
+  ]
+}

@@ -236,6 +236,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r256 = load("exp256_pmi_gap_homophone_polysemy_diagnostic.json")
     r257 = load("exp257_rosetta_codebook_inversion_vs_latin.json")
     r258 = load("exp258_pharma_jar_to_herbal_folio_1to1_cribs.json")
+    r260 = load("exp260_rank3_svd_axes_complete_anatomy.json")
+    r262 = load("exp262_pharma_labels_on_3axes_and_4slots.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -620,6 +622,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp257_50word_codebook_latin_zone_null_check", "null_result", float(r257["headline_metrics"]["ms408_blind_even_zone_p"])),
         ("exp258_pharma_label_herbal_1to1_specificity_null_check", "null_result", float(r258["headline_metrics"]["herbal_specificity_mwu_two_sided_p"])),
         ("exp258_pharma_label_recipes_s_transfer_perm", "positive_claim", float(r258["headline_metrics"]["recipes_s_enrichment_perm_p"])),
+        ("exp260_svd_axis1_blind_odd_even_spearman", "positive_claim", float(r260["raw_svd_3axes_anatomy"]["Axis1"]["blind_odd_even_p"])),
+        ("exp260_svd_axis2_blind_odd_even_spearman", "positive_claim", float(r260["raw_svd_3axes_anatomy"]["Axis2"]["blind_odd_even_p"])),
+        ("exp260_svd_axis3_blind_odd_even_spearman", "positive_claim", float(r260["raw_svd_3axes_anatomy"]["Axis3"]["blind_odd_even_p"])),
+        ("exp262_pharma_labels_axis2_mwu", "positive_claim", float(r262["headline_metrics"]["axis2_pharma_vs_non_mwu_p"])),
+        ("exp262_pharma_labels_hmm_4slot_null_check", "null_result", float(r262["headline_metrics"]["hmm_4slot_pharma_vs_non_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

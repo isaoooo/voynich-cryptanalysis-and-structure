@@ -7528,6 +7528,77 @@ def build_fig72_exp257_259(r257: dict, r258: dict, r259: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig73_exp260_262(r260: dict, r261: dict, r262: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 73: 3-Axis SVD Anatomy (exp260), K=4 HMM Cyclic-Table Falsification (exp261) & Pharma Labels on Axes/Slots (exp262)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 73 — 3-Axis SVD Anatomy (exp260), K=4 HMM Slot Test (exp261) &amp; Pharma Labels on Axes (exp262)</text>')
+    lines.append('  <text x="28" y="53" class="note">Axis 1 (77.1%) = flat log_freq outer product; Axis 2 = -dy/Balneo/Currier-B; K=4 HMM falsifies cyclic 4-slot tables yet pos R2 is 11x natural languages!</text>')
+
+    # Panel A (Top-Left): Exp260 Blind Odd->Even Replication & Top Covariate of 3 SVD Axes
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp260: 3 SVD Axes Blind Replication (Odd-&gt;Even |r|)</text>')
+    m260 = r260["headline_metrics"]
+    bars_a = [
+        ("Axis 1 (77.1% = log_freq)", m260["axis1_blind_rep_r"], "#0f766e"),
+        ("Axis 2 (2.0% = -dy/Balneo)", m260["axis2_blind_rep_r"], "#2563eb"),
+        ("Axis 3 (1.8% = -dy/Herbal)", m260["axis3_blind_rep_r"], "#7c3aed"),
+        ("L2-Norm Axis 2 (freq-free)", m260["l2_axis2_blind_rep_r"], "#d97706"),
+    ]
+    for idx, (lbl, rv, col) in enumerate(bars_a):
+        y = 108 + idx * 34
+        bw = max(4.0, rv * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="210" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{216 + bw:.1f}" y="{y + 13}" class="small">r={rv:.3f}</text>')
+    lines.append('  <text x="38" y="256" class="small">77.1% of MS 408 context is flat unigram frequency; Axes 2-3 separate -dy/Balneo vs Herbal.</text>')
+
+    # Panel B (Top-Right): Exp261 K=4 HMM Positional Slot R^2 (11x-14x Natural Languages)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp261: K=4 HMM Positional Slot R2 (Blind Even)</text>')
+    m261 = r261["headline_metrics"]
+    bars_b = [
+        ("PosCtrl 4-Slot Table (gain +1.98b)", m261["posctrl_4slot_positional_r2"], "#16a34a"),
+        ("MS 408 Stage-2 (gain -0.03b)", m261["ms408_blind_positional_slot_r2"], "#0f766e"),
+        ("Natural Latin (Celsus)", m261["latin_blind_positional_r2"], "#2563eb"),
+        ("Natural Old Italian", m261["italian_blind_positional_r2"], "#7c3aed"),
+        ("Natural Classical Chinese", m261["chinese_blind_positional_r2"], "#d97706"),
+    ]
+    for idx, (lbl, r2v, col) in enumerate(bars_b):
+        y = 104 + idx * 28
+        bw = max(4.0, (r2v / 0.06) * 165.0)
+        lines.append(f'  <text x="480" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="678" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{684 + bw:.1f}" y="{y + 13}" class="small">{r2v:.4f}</text>')
+    lines.append('  <text x="480" y="256" class="small">Cyclic 4-column table falsified (gain -0.034b vs +1.98b), yet pos R2 is 11x-14x natural langs!</text>')
+
+    # Panel C (Bottom): Exp262 Pharma Labels (n=41 in Top-80) on Axes & 4 HMM Slots
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp262: Pharma Jar Labels (n=67, 100% in Recipes) — SVD Axis 2 Separation &amp; Uniform 4-Slot Spread</text>')
+    m262 = r262["headline_metrics"]
+    sp = r262["hmm_4slot_counts"]["pharma_labels"]
+    sn = r262["hmm_4slot_counts"]["non_pharma"]
+    lines.append('  <text x="38" y="332" class="label">SVD Axis 1 (log_freq): Pharma mean = -0.113 vs Non-Pharma -0.070 (MWU p = 0.040)</text>')
+    lines.append(f'  <text x="38" y="356" class="label">SVD Axis 2 (-dy/Balneo vs Herbal): Pharma mean = +0.018 vs Non-Pharma -0.060 (MWU p = {m262["axis2_pharma_vs_non_mwu_p"]})</text>')
+    lines.append(f'  <text x="38" y="380" class="label">HMM 4-Slot Spread (chi2 = {m262["hmm_4slot_pharma_vs_non_chi2"]}, p = {m262["hmm_4slot_pharma_vs_non_p"]}): uniform across all 4 slots (not locked to 1 column!)</text>')
+    box_xs = [40, 200, 465, 655]
+    box_ws = [150, 150, 175, 175]
+    for s in range(4):
+        x = box_xs[s]
+        bw = box_ws[s]
+        p_c = sp[f"Slot{s}"]
+        n_c = sn[f"Slot{s}"]
+        lines.append(f'  <rect x="{x}" y="398" width="{bw}" height="58" rx="6" fill="#ffffff" stroke="#cbd5e1"/>')
+        lines.append(f'  <text x="{x + 10}" y="418" class="label">HMM Slot {s}</text>')
+        lines.append(f'  <text x="{x + 10}" y="438" class="small">Pharma: {p_c} | Other: {n_c}</text>')
+    lines.append('  <text x="38" y="486" class="small">Synthesis: MS 408 is neither continuous rank-18 prose nor a cyclic 4-column table — it is a weakly-ordered, line-bounded bag-of-roots with strong margin anchors!</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -7776,6 +7847,9 @@ def generate_figures() -> list[Path]:
     r257 = json.loads((RESULTS_DIR / "exp257_rosetta_codebook_inversion_vs_latin.json").read_text(encoding="utf-8"))
     r258 = json.loads((RESULTS_DIR / "exp258_pharma_jar_to_herbal_folio_1to1_cribs.json").read_text(encoding="utf-8"))
     r259 = json.loads((RESULTS_DIR / "exp259_nn_cosine_symmetry_language_vs_lookup_table.json").read_text(encoding="utf-8"))
+    r260 = json.loads((RESULTS_DIR / "exp260_rank3_svd_axes_complete_anatomy.json").read_text(encoding="utf-8"))
+    r261 = json.loads((RESULTS_DIR / "exp261_3to4_slot_record_grammar_and_line_decoder.json").read_text(encoding="utf-8"))
+    r262 = json.loads((RESULTS_DIR / "exp262_pharma_labels_on_3axes_and_4slots.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -7850,6 +7924,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig70_exp251_253_stage2_phrases_balneo_bridges_and_network_verdict.svg", build_fig70_exp251_253(r251, r252, r253)),
         (FIGURES_DIR / "fig71_exp254_256_syllable_falsification_rosetta_csp_and_pmi_gap.svg", build_fig71_exp254_256(r254, r255, r256)),
         (FIGURES_DIR / "fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg", build_fig72_exp257_259(r257, r258, r259)),
+        (FIGURES_DIR / "fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg", build_fig73_exp260_262(r260, r261, r262)),
     ]
     written = []
     for path, content in outputs:

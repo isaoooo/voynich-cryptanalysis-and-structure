@@ -1,0 +1,411 @@
+{
+  "experiment": "Exp261",
+  "title": "Unsupervised K=4 HMM Slot-Record Decoder (Odd Train -> Blind Even Holdout)",
+  "verdict": "MS408_POS_SLOT_PURITY_EXCEEDS_ALL_NATURAL_LANGUAGES_WITH_SOFT_TRANSITIONS",
+  "headline_metrics": {
+    "ms408_blind_hmm_gain_bits": -0.0338,
+    "ms408_blind_next_slot_entropy": 1.132,
+    "ms408_blind_positional_slot_r2": 0.0233,
+    "posctrl_4slot_hmm_gain_bits": 1.981,
+    "posctrl_4slot_next_slot_entropy": 0.0,
+    "posctrl_4slot_positional_r2": 0.0544,
+    "latin_blind_hmm_gain_bits": -0.0035,
+    "latin_blind_positional_r2": 0.0021,
+    "italian_blind_positional_r2": 0.0021,
+    "chinese_blind_positional_r2": 0.0017
+  },
+  "corpora_results": [
+    {
+      "blind_even_hmm_bits_per_tok": 5.6186,
+      "blind_even_uni_bits_per_tok": 5.5848,
+      "blind_hmm_gain_bits": -0.0338,
+      "blind_next_slot_entropy_bits": 1.132,
+      "blind_positional_slot_r2": 0.0233,
+      "slot_mean_rel_positions": [
+        0.488,
+        0.493,
+        0.461,
+        0.604
+      ],
+      "slot_token_shares": [
+        0.158,
+        0.302,
+        0.366,
+        0.174
+      ],
+      "label": "MS408_Stage2_Roots",
+      "slot_top6_roots": {
+        "Slot0": [
+          "ch",
+          "ca",
+          "of",
+          "fok",
+          "fo",
+          "fot"
+        ],
+        "Slot1": [
+          "ch",
+          "of",
+          "ai",
+          "ok",
+          "cho",
+          "f"
+        ],
+        "Slot2": [
+          "sh",
+          "fok",
+          "ch",
+          "ot",
+          "fo",
+          "ok"
+        ],
+        "Slot3": [
+          "ca",
+          "af",
+          "of",
+          "ch",
+          "sh",
+          "cy"
+        ]
+      }
+    },
+    {
+      "blind_even_hmm_bits_per_tok": 3.9912,
+      "blind_even_uni_bits_per_tok": 5.9722,
+      "blind_hmm_gain_bits": 1.981,
+      "blind_next_slot_entropy_bits": 0.0,
+      "blind_positional_slot_r2": 0.0544,
+      "slot_mean_rel_positions": [
+        0.401,
+        0.486,
+        0.608,
+        0.545
+      ],
+      "slot_token_shares": [
+        0.293,
+        0.266,
+        0.207,
+        0.234
+      ],
+      "label": "PosCtrl_4Slot_RecordTable",
+      "slot_top6_roots": {
+        "Slot0": [
+          "S0_W00",
+          "S0_W01",
+          "S0_W02",
+          "S0_W03",
+          "S0_W04",
+          "S0_W06"
+        ],
+        "Slot1": [
+          "S1_W00",
+          "S1_W01",
+          "S1_W02",
+          "S1_W03",
+          "S1_W04",
+          "S1_W05"
+        ],
+        "Slot2": [
+          "S3_W00",
+          "S3_W01",
+          "S3_W02",
+          "S3_W03",
+          "S3_W04",
+          "S3_W07"
+        ],
+        "Slot3": [
+          "S2_W00",
+          "S2_W01",
+          "S2_W02",
+          "S2_W03",
+          "S2_W05",
+          "S2_W04"
+        ]
+      }
+    },
+    {
+      "blind_even_hmm_bits_per_tok": 3.0807,
+      "blind_even_uni_bits_per_tok": 3.0771,
+      "blind_hmm_gain_bits": -0.0035,
+      "blind_next_slot_entropy_bits": 0.9938,
+      "blind_positional_slot_r2": 0.0021,
+      "slot_mean_rel_positions": [
+        0.519,
+        0.46,
+        0.502,
+        0.478
+      ],
+      "slot_token_shares": [
+        0.172,
+        0.073,
+        0.673,
+        0.081
+      ],
+      "label": "Natural_Latin_Celsus",
+      "slot_top6_roots": {
+        "Slot0": [
+          "et",
+          "est",
+          "sed",
+          "vel",
+          "quam",
+          "esse"
+        ],
+        "Slot1": [
+          "est",
+          "non",
+          "quod",
+          "haec",
+          "neque",
+          "ex"
+        ],
+        "Slot2": [
+          "post",
+          "quae",
+          "sunt",
+          "si",
+          "qui",
+          "est"
+        ],
+        "Slot3": [
+          "in",
+          "si",
+          "ad",
+          "non",
+          "ex",
+          "etiam"
+        ]
+      }
+    },
+    {
+      "blind_even_hmm_bits_per_tok": 4.1617,
+      "blind_even_uni_bits_per_tok": 4.2664,
+      "blind_hmm_gain_bits": 0.1046,
+      "blind_next_slot_entropy_bits": 1.0869,
+      "blind_positional_slot_r2": 0.0021,
+      "slot_mean_rel_positions": [
+        0.511,
+        0.457,
+        0.506,
+        0.488
+      ],
+      "slot_token_shares": [
+        0.249,
+        0.086,
+        0.503,
+        0.163
+      ],
+      "label": "Natural_Old_Italian",
+      "slot_top6_roots": {
+        "Slot0": [
+          "e",
+          "che",
+          "a",
+          "di",
+          "in",
+          "per"
+        ],
+        "Slot1": [
+          "de",
+          "di",
+          "con",
+          "per",
+          "tu",
+          "se"
+        ],
+        "Slot2": [
+          "ch",
+          "sì",
+          "più",
+          "io",
+          "d",
+          "poi"
+        ],
+        "Slot3": [
+          "l",
+          "il",
+          "la",
+          "le",
+          "mi",
+          "li"
+        ]
+      }
+    },
+    {
+      "blind_even_hmm_bits_per_tok": 3.2668,
+      "blind_even_uni_bits_per_tok": 3.2858,
+      "blind_hmm_gain_bits": 0.019,
+      "blind_next_slot_entropy_bits": 0.8437,
+      "blind_positional_slot_r2": 0.0017,
+      "slot_mean_rel_positions": [
+        0.506,
+        0.444,
+        0.501,
+        0.518
+      ],
+      "slot_token_shares": [
+        0.136,
+        0.05,
+        0.746,
+        0.068
+      ],
+      "label": "Natural_Classical_Chinese",
+      "slot_top6_roots": {
+        "Slot0": [
+          "之",
+          "卷",
+          "也",
+          "其",
+          "种",
+          "有"
+        ],
+        "Slot1": [
+          "本",
+          "草",
+          "时",
+          "曰",
+          "珍",
+          "之"
+        ],
+        "Slot2": [
+          "十",
+          "以",
+          "而",
+          "三",
+          "一",
+          "于"
+        ],
+        "Slot3": [
+          "药",
+          "经",
+          "凡",
+          "书",
+          "附",
+          "着"
+        ]
+      }
+    }
+  ],
+  "ms408_odd_root_to_hmm_slot": {
+    "ch": 0,
+    "ca": 3,
+    "fok": 2,
+    "sh": 2,
+    "of": 0,
+    "ok": 1,
+    "ai": 1,
+    "ot": 2,
+    "af": 3,
+    "che": 1,
+    "ke": 2,
+    "fo": 2,
+    "fot": 2,
+    "oc": 3,
+    "e": 1,
+    "f": 1,
+    "ec": 0,
+    "fch": 3,
+    "he": 3,
+    "eo": 0,
+    "oke": 1,
+    "cho": 1,
+    "s": 1,
+    "sa": 0,
+    "ofch": 2,
+    "cy": 3,
+    "fk": 2,
+    "y": 1,
+    "cth": 3,
+    "ck": 3,
+    "ckh": 3,
+    "te": 0,
+    "ote": 2,
+    "co": 0,
+    "ct": 3,
+    "ofk": 2,
+    "yk": 2,
+    "ka": 0,
+    "eoc": 1,
+    "es": 3,
+    "fa": 0,
+    "yt": 2,
+    "o": 1,
+    "so": 2,
+    "os": 1,
+    "chc": 0,
+    "ek": 3,
+    "kc": 1,
+    "ko": 1,
+    "ta": 0,
+    "ho": 1,
+    "eos": 0,
+    "tc": 2,
+    "c": 1,
+    "fke": 3,
+    "fof": 0,
+    "fc": 3,
+    "fsh": 0,
+    "foc": 1,
+    "ofc": 2,
+    "oi": 1,
+    "chk": 3,
+    "cfh": 1,
+    "to": 1,
+    "she": 0,
+    "eck": 3,
+    "ofsh": 2,
+    "fche": 2,
+    "ofke": 2,
+    "aif": 0,
+    "ofs": 1,
+    "otc": 0,
+    "chec": 0,
+    "am": 3,
+    "cheo": 0,
+    "afch": 2,
+    "ofche": 0,
+    "afc": 3,
+    "oa": 1,
+    "cf": 0,
+    "ech": 0,
+    "yc": 0,
+    "fkch": 3,
+    "oe": 1,
+    "chs": 3,
+    "choc": 2,
+    "et": 2,
+    "sho": 2,
+    "och": 2,
+    "tch": 0,
+    "kch": 2,
+    "ect": 3,
+    "eof": 2,
+    "cthe": 3,
+    "eok": 1,
+    "afk": 0,
+    "ock": 3,
+    "as": 0,
+    "afo": 3,
+    "okc": 2,
+    "ef": 3,
+    "ofo": 0,
+    "ky": 3,
+    "oct": 0,
+    "ockh": 2,
+    "ckhe": 3,
+    "ofai": 1,
+    "ft": 0,
+    "cht": 3,
+    "oto": 1,
+    "eckh": 3,
+    "ofshe": 2,
+    "ctho": 3,
+    "sy": 0,
+    "ks": 1,
+    "hc": 0,
+    "ain": 3,
+    "foe": 1,
+    "osh": 0,
+    "oes": 1
+  }
+}
