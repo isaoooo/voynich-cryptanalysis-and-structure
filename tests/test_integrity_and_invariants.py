@@ -291,6 +291,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig71_exp254_256_syllable_falsification_rosetta_csp_and_pmi_gap.svg",
             "figures/fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg",
             "figures/fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg",
+            "figures/fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -370,6 +371,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig71_exp254_256_syllable_falsification_rosetta_csp_and_pmi_gap.svg",
             "figures/fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg",
             "figures/fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg",
+            "figures/fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1284,6 +1286,11 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r261["headline_metrics"]["ms408_blind_positional_slot_r2"], 0.015)
         r262 = json.loads((ROOT / "results/exp262_pharma_labels_on_3axes_and_4slots.json").read_text(encoding="utf-8"))
         self.assertLess(r262["headline_metrics"]["axis2_pharma_vs_non_mwu_p"], 0.005)
+        r263 = json.loads((ROOT / "results/exp263_folio_level_topic_cooccurrence_vs_macer.json").read_text(encoding="utf-8"))
+        self.assertGreater(r263["headline_metrics"]["ms408_odd_even_80x80_doc_corr_r"], 0.70)
+        r265 = json.loads((ROOT / "results/exp265_margin_anchor_closed_set_vs_latin_frames.json").read_text(encoding="utf-8"))
+        self.assertGreater(r265["headline_metrics"]["odd_even_line_start_r"], 0.70)
+        self.assertTrue((ROOT / "data/ms408_margin_anchor_roots.csv").exists())
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

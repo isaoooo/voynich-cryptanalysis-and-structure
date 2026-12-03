@@ -1,0 +1,57 @@
+{
+  "experiment": "Exp264",
+  "title": "Line-Interior Transposition Cipher vs. Margin-Anchored Bulleted List (4-Invariant Showdown)",
+  "verdict": "CLOSEST_MECHANISM_D_FULL_LINE_SHUFFLE",
+  "headline_metrics": {
+    "ms408_eff_rank": 3.01,
+    "ms408_nn_cos": 0.8331,
+    "ms408_hmm_gain": -0.0338,
+    "ms408_pos_r2": 0.0233,
+    "winner_model": "D_Full_Line_Shuffle",
+    "winner_4d_dist": 2.48,
+    "runner_up_model": "B_LineInterior_Transposition_Cipher",
+    "runner_up_4d_dist": 2.496,
+    "natural_latin_4d_dist": 4.431
+  },
+  "ms408_target": {
+    "label": "MS408_Stage2_Roots",
+    "context_eff_rank": 3.01,
+    "nn_context_cosine": 0.8331,
+    "hmm_gain_bits": -0.0338,
+    "hmm_pos_slot_r2": 0.0233
+  },
+  "models_ranked": [
+    {
+      "label": "D_Full_Line_Shuffle",
+      "context_eff_rank": 9.19,
+      "nn_context_cosine": 0.6542,
+      "hmm_gain_bits": -0.0229,
+      "hmm_pos_slot_r2": 0.001,
+      "std_4d_dist_to_ms408": 2.48
+    },
+    {
+      "label": "B_LineInterior_Transposition_Cipher",
+      "context_eff_rank": 9.33,
+      "nn_context_cosine": 0.6541,
+      "hmm_gain_bits": -0.0215,
+      "hmm_pos_slot_r2": 0.0028,
+      "std_4d_dist_to_ms408": 2.496
+    },
+    {
+      "label": "C_MarginAnchored_Bulleted_List",
+      "context_eff_rank": 6.27,
+      "nn_context_cosine": 0.8185,
+      "hmm_gain_bits": 0.5064,
+      "hmm_pos_slot_r2": 0.3807,
+      "std_4d_dist_to_ms408": 3.312
+    },
+    {
+      "label": "A_Natural_Latin_Prose",
+      "context_eff_rank": 18.63,
+      "nn_context_cosine": 0.586,
+      "hmm_gain_bits": -0.0035,
+      "hmm_pos_slot_r2": 0.0021,
+      "std_4d_dist_to_ms408": 4.431
+    }
+  ]
+}

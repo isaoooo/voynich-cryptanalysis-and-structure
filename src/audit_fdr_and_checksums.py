@@ -238,6 +238,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r258 = load("exp258_pharma_jar_to_herbal_folio_1to1_cribs.json")
     r260 = load("exp260_rank3_svd_axes_complete_anatomy.json")
     r262 = load("exp262_pharma_labels_on_3axes_and_4slots.json")
+    r263 = load("exp263_folio_level_topic_cooccurrence_vs_macer.json")
+    r265 = load("exp265_margin_anchor_closed_set_vs_latin_frames.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -627,6 +629,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp260_svd_axis3_blind_odd_even_spearman", "positive_claim", float(r260["raw_svd_3axes_anatomy"]["Axis3"]["blind_odd_even_p"])),
         ("exp262_pharma_labels_axis2_mwu", "positive_claim", float(r262["headline_metrics"]["axis2_pharma_vs_non_mwu_p"])),
         ("exp262_pharma_labels_hmm_4slot_null_check", "null_result", float(r262["headline_metrics"]["hmm_4slot_pharma_vs_non_p"])),
+        ("exp263_folio_80x80_doc_corr_odd_even_spearman", "positive_claim", max(float(r263["headline_metrics"]["ms408_odd_even_80x80_doc_corr_p"]), 1e-300)),
+        ("exp265_margin_line_start_odd_even_spearman", "positive_claim", float(r265["headline_metrics"]["odd_even_line_start_p"])),
+        ("exp265_margin_line_end_odd_even_spearman", "positive_claim", float(r265["headline_metrics"]["odd_even_line_end_p"])),
+        ("exp265_margin_para_init_odd_even_spearman", "positive_claim", float(r265["headline_metrics"]["odd_even_para_init_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

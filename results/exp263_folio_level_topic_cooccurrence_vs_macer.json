@@ -1,0 +1,61 @@
+{
+  "experiment": "Exp263",
+  "title": "Order-Free Folio-Level Topic Co-occurrence vs. Macer Floridus Chapters, Celsus & Old Italian",
+  "verdict": "FOLIO_LEVEL_TOPIC_STRUCTURE_REPLICATES_STRONGLY_AND_EXCEEDS_SHUFFLED_NULL",
+  "headline_metrics": {
+    "ms408_n_folios": 224,
+    "ms408_folio_topic_eff_rank": 38.16,
+    "ms408_top5_topic_svd_var": 0.4007,
+    "ms408_mean_nn_doc_corr": 0.4609,
+    "ms408_odd_even_80x80_doc_corr_r": 0.7951,
+    "ms408_odd_even_80x80_doc_corr_p": 0.0,
+    "macer_folio_topic_eff_rank": 39.05,
+    "macer_mean_nn_doc_corr": 0.4255,
+    "celsus_folio_topic_eff_rank": 50.0,
+    "celsus_mean_nn_doc_corr": 0.3464,
+    "shuffled_null_eff_rank": 44.28,
+    "shuffled_null_nn_doc_corr": 0.3576
+  },
+  "corpora_comparison": [
+    {
+      "label": "MS408_Folio_Stage2",
+      "n_docs": 224,
+      "doc_topic_eff_rank": 38.16,
+      "top5_topic_svd_var": 0.4007,
+      "mean_top80_nn_doc_corr": 0.4609,
+      "mean_abs_doc_corr": 0.1707
+    },
+    {
+      "label": "Macer_77_Plant_Chapters",
+      "n_docs": 76,
+      "doc_topic_eff_rank": 39.05,
+      "top5_topic_svd_var": 0.3167,
+      "mean_top80_nn_doc_corr": 0.4255,
+      "mean_abs_doc_corr": 0.1285
+    },
+    {
+      "label": "Celsus_Latin_FolioMatched",
+      "n_docs": 224,
+      "doc_topic_eff_rank": 50.0,
+      "top5_topic_svd_var": 0.2881,
+      "mean_top80_nn_doc_corr": 0.3464,
+      "mean_abs_doc_corr": 0.1365
+    },
+    {
+      "label": "Old_Italian_FolioMatched",
+      "n_docs": 224,
+      "doc_topic_eff_rank": 47.76,
+      "top5_topic_svd_var": 0.2952,
+      "mean_top80_nn_doc_corr": 0.3554,
+      "mean_abs_doc_corr": 0.1611
+    },
+    {
+      "label": "MS408_FolioShuffled_Null",
+      "n_docs": 224,
+      "doc_topic_eff_rank": 44.28,
+      "top5_topic_svd_var": 0.3128,
+      "mean_top80_nn_doc_corr": 0.3576,
+      "mean_abs_doc_corr": 0.2001
+    }
+  ]
+}

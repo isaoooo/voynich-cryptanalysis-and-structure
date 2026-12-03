@@ -1154,3 +1154,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - The `41` Pharma-label roots inside Top-80 separate strongly on **Axis 2 (`MWU p = 0.000264`, Herbal/non-`-dy` side)** and **Axis 1 (`p = 0.0403`)**, while spreading uniformly across all 4 HMM slots (`chi2 = 1.87, p = 0.601`).
 
 ![Figure 73 — 3-Axis SVD Anatomy, K=4 HMM Slot Test & Pharma Labels Map](../figures/fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg)
+
+---
+
+### 73. Folio-Level Topic Rank Recovery, Line-Shuffle Verdict & Margin-Anchor Closed Set (`exp263`–`exp265`, `v10.5.0`)
+
+- **Order-Free Folio-Level Topic Co-occurrence vs. *Macer Floridus* 77 Plant Chapters (`src/exp263_folio_level_topic_cooccurrence_vs_macer.py`)**:
+  - Abandoning within-line word order completely and computing centered TF-IDF document-level co-occurrence across `224` MS 408 folios restores full natural-language topic dimensionality: **MS 408 `EffRank = 38.16`, `nn_corr = 0.4609`**, directly matching **authentic *Macer Floridus* (`76` plant chapters: `EffRank = 39.05`, `nn_corr = 0.4255`)** and far stronger in topical clustering than the Folio-Shuffled Null (`nn_corr = 0.3576`). Across all `3,160` root pairs (`80×80`), MS 408's folio co-occurrence matrix replicates blindly Odd→Even at **`r = +0.7951` (`p < 1e-300`)**!
+- **Line-Interior Transposition Cipher vs. Margin-Anchored Bulleted List (`src/exp264_line_transposition_vs_bulleted_list_verdict.py`)**:
+  - Across the 4-invariant joint signature (`EffRank, NN cos, K=4 HMM gain, Pos R^2`), within-line shuffling/transposition (`D_Full_Line_Shuffle d = 2.480`, `B_LineInterior_Transposition d = 2.496`) matches MS 408 **`~1.8×` closer than continuous Latin prose (`d = 4.431`)**, while `C_MarginAnchored_Bulleted_List` reproduces `NN cos = 0.819` (vs. MS 408 `0.833`).
+- **Minimal Closed Set of Margin-Anchor Stage-2 Roots (`src/exp265_margin_anchor_closed_set_vs_latin_frames.py`)**:
+  - Across `145` Stage-2 roots (`n >= 20`), blind Odd→Even replication hits **`Line-Start r = +0.7601` (`p = 1.49e-28`, stronger than Apicius Latin `+0.6597`)**, **`@P0 r = +0.7130` (`p = 8.37e-24`)**, and **`Line-End r = +0.6789` (`p = 6.35e-21`)**. Exported `56` strictly replicated margin-anchor roots (`21` `@P0`, `16` Line-Start, `19` Line-End) to `data/ms408_margin_anchor_roots.csv` (`0` historical plaintext words claimed).
+
+![Figure 74 — Folio-Level Topic Recovery, Transposition vs List & Margin Anchors](../figures/fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg)

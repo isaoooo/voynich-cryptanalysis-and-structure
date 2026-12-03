@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 74: Folio-Level Topic Rank Recovery (exp263), Line-Shuffle vs Bulleted List (exp264) &amp; Margin-Anchor Closed Set (exp265)">
+  <title>Figure 74: Folio-Level Topic Rank Recovery (exp263), Line-Shuffle vs Bulleted List (exp264) &amp; Margin-Anchor Closed Set (exp265)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 74 — Folio-Level Topic Recovery (exp263), Transposition vs List (exp264) &amp; Margin Anchors (exp265)</text>
+  <text x="28" y="53" class="note">Order-free folio topic EffRank=38.16 matches Macer 77 chapters (39.05; Odd-&gt;Even r=+0.795); line-shuffle beats prose 1.8x; Start/P0/End r=+0.68..+0.76!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp263: Order-Free Folio Topic EffRank (vs Macer 77 Ch.)</text>
+  <text x="38" y="121" class="label">MS 408 (224 folios, nn=0.461)</text>
+  <rect x="212" y="108" width="97.1" height="16" rx="3" fill="#0f766e"/>
+  <text x="315.1" y="121" class="small">38.2</text>
+  <text x="38" y="155" class="label">Macer Herbal (76 ch, nn=0.426)</text>
+  <rect x="212" y="142" width="99.4" height="16" rx="3" fill="#16a34a"/>
+  <text x="317.4" y="155" class="small">39.0</text>
+  <text x="38" y="189" class="label">Celsus Latin (224 blk, 0.346)</text>
+  <rect x="212" y="176" width="127.3" height="16" rx="3" fill="#2563eb"/>
+  <text x="345.3" y="189" class="small">50.0</text>
+  <text x="38" y="223" class="label">MS 408 Folio-Shuffled Null</text>
+  <rect x="212" y="210" width="112.7" height="16" rx="3" fill="#94a3b8"/>
+  <text x="330.7" y="223" class="small">44.3</text>
+  <text x="38" y="256" class="small">80x80 folio co-occurrence replicates blindly Odd-&gt;Even at r=+0.7951 (p&lt;1e-300)!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp264: 4-Invariant Distance to MS 408 (Lower = Closer)</text>
+  <text x="480" y="121" class="label">Full Line Shuffle</text>
+  <rect x="660" y="108" width="79.4" height="16" rx="3" fill="#0f766e"/>
+  <text x="745.4" y="121" class="small">d=2.48</text>
+  <text x="480" y="155" class="label">LineInterior Transpositi</text>
+  <rect x="660" y="142" width="79.9" height="16" rx="3" fill="#0284c7"/>
+  <text x="745.9" y="155" class="small">d=2.50</text>
+  <text x="480" y="189" class="label">MarginAnchored Bulleted </text>
+  <rect x="660" y="176" width="106.0" height="16" rx="3" fill="#7c3aed"/>
+  <text x="772.0" y="189" class="small">d=3.31</text>
+  <text x="480" y="223" class="label">Natural Latin Prose</text>
+  <rect x="660" y="210" width="141.8" height="16" rx="3" fill="#dc2626"/>
+  <text x="807.8" y="223" class="small">d=4.43</text>
+  <text x="480" y="256" class="small">Within-line shuffling/transposition beats natural Latin prose ~1.8x (d=2.48 vs 4.43).</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp265: Blind Odd-&gt;Even Margin-Anchor Replication (n=145 Roots) &amp; Closed Sets vs. Apicius Latin</text>
+  <text x="38" y="337" class="label">MS 408 Line-Start (Pos 0)</text>
+  <rect x="210" y="324" width="106.4" height="16" rx="3" fill="#0f766e"/>
+  <text x="322.4" y="337" class="small">r = +0.760</text>
+  <text x="38" y="365" class="label">MS 408 Para-Init (@P0)</text>
+  <rect x="210" y="352" width="99.8" height="16" rx="3" fill="#7c3aed"/>
+  <text x="315.8" y="365" class="small">r = +0.713</text>
+  <text x="38" y="393" class="label">MS 408 Line-End (Pos -1)</text>
+  <rect x="210" y="380" width="95.0" height="16" rx="3" fill="#0284c7"/>
+  <text x="311.0" y="393" class="small">r = +0.679</text>
+  <text x="38" y="421" class="label">Apicius Latin Line-Start</text>
+  <rect x="210" y="408" width="92.4" height="16" rx="3" fill="#2563eb"/>
+  <text x="308.4" y="421" class="small">r = +0.660</text>
+  <text x="38" y="449" class="label">Apicius Latin Line-End</text>
+  <rect x="210" y="436" width="99.3" height="16" rx="3" fill="#d97706"/>
+  <text x="315.3" y="449" class="small">r = +0.709</text>
+  <text x="460" y="346" class="label">Replicated Closed Sets (56 roots CSV):</text>
+  <text x="460" y="370" class="small">@P0 Anchors (21): ofch, ofc, ko, to, fc, ofsh... (cov 23.7%)</text>
+  <text x="460" y="394" class="small">Line-Start (16): sa, y, so, ho, os, ta, tc... (cov 23.5%)</text>
+  <text x="460" y="418" class="small">Line-End (19): af, cy, fa, fof, am, aif... (cov 18.1%)</text>
+  <text x="38" y="486" class="small">Key Insight: Full natural-language topic complexity (EffRank 38.2 ~ Macer 39.1) lives at the FOLIO level, while line interiors are weakly ordered inside strong margin frames!</text>
+</svg>

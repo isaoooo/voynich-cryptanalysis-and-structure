@@ -1,5 +1,5 @@
 {
-  "version": "10.4.0",
+  "version": "10.5.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -177,7 +177,7 @@
     "exp98_surviving_M1000_bonferroni": 6,
     "exp99_human_card_label_vs_p0_auroc": 0.8994,
     "exp100_replicated_stem_count": 134,
-    "audit_positive_claims_surviving_bh_fdr_005": "240/246",
+    "audit_positive_claims_surviving_bh_fdr_005": "244/250",
     "exp101_blind_even_ary_eos_fisher_p": 0.008723038159013341,
     "exp102_axis2_domain_orth_oov_r": 0.1932,
     "exp103_rosette_9disc_mantel_r": -0.013,
@@ -340,6 +340,9 @@
     "exp259_stage2_context_eff_rank": 3.02,
     "exp260_axis1_var_share": 0.7706,
     "exp261_ms408_pos_slot_r2": 0.0233,
-    "exp262_pharma_axis2_p": 0.0002642
+    "exp262_pharma_axis2_p": 0.0002642,
+    "exp263_folio_topic_eff_rank": 38.16,
+    "exp263_odd_even_doc_corr_r": 0.7951,
+    "exp265_line_start_r": 0.7601
   }
 }

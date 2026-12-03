@@ -7599,6 +7599,74 @@ def build_fig73_exp260_262(r260: dict, r261: dict, r262: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig74_exp263_265(r263: dict, r264: dict, r265: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 74: Folio-Level Topic Rank Recovery (exp263), Line-Shuffle vs Bulleted List (exp264) & Margin-Anchor Closed Set (exp265)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 74 — Folio-Level Topic Recovery (exp263), Transposition vs List (exp264) &amp; Margin Anchors (exp265)</text>')
+    lines.append('  <text x="28" y="53" class="note">Order-free folio topic EffRank=38.16 matches Macer 77 chapters (39.05; Odd-&gt;Even r=+0.795); line-shuffle beats prose 1.8x; Start/P0/End r=+0.68..+0.76!</text>')
+
+    # Panel A (Top-Left): Exp263 Folio-Level Topic Effective Rank (vs Macer, Celsus, Italian, Null)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp263: Order-Free Folio Topic EffRank (vs Macer 77 Ch.)</text>')
+    m263 = r263["headline_metrics"]
+    bars_a = [
+        ("MS 408 (224 folios, nn=0.461)", m263["ms408_folio_topic_eff_rank"], "#0f766e"),
+        ("Macer Herbal (76 ch, nn=0.426)", m263["macer_folio_topic_eff_rank"], "#16a34a"),
+        ("Celsus Latin (224 blk, 0.346)", m263["celsus_folio_topic_eff_rank"], "#2563eb"),
+        ("MS 408 Folio-Shuffled Null", m263["shuffled_null_eff_rank"], "#94a3b8"),
+    ]
+    for idx, (lbl, rv, col) in enumerate(bars_a):
+        y = 108 + idx * 34
+        bw = max(4.0, (rv / 55.0) * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="212" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{218 + bw:.1f}" y="{y + 13}" class="small">{rv:.1f}</text>')
+    lines.append(f'  <text x="38" y="256" class="small">80x80 folio co-occurrence replicates blindly Odd-&gt;Even at r=+{m263["ms408_odd_even_80x80_doc_corr_r"]:.4f} (p&lt;1e-300)!</text>')
+
+    # Panel B (Top-Right): Exp264 4D Distance to MS 408 (Line-Shuffle vs Transposition vs List vs Prose)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp264: 4-Invariant Distance to MS 408 (Lower = Closer)</text>')
+    cols_b = ["#0f766e", "#0284c7", "#7c3aed", "#dc2626"]
+    for idx, m in enumerate(r264["models_ranked"]):
+        y = 108 + idx * 34
+        dv = m["std_4d_dist_to_ms408"]
+        bw = max(4.0, (dv / 5.0) * 160.0)
+        short = m["label"].replace("_", " ")[2:26]
+        lines.append(f'  <text x="480" y="{y + 13}" class="label">{short}</text>')
+        lines.append(f'  <rect x="660" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{cols_b[idx]}"/>')
+        lines.append(f'  <text x="{666 + bw:.1f}" y="{y + 13}" class="small">d={dv:.2f}</text>')
+    lines.append('  <text x="480" y="256" class="small">Within-line shuffling/transposition beats natural Latin prose ~1.8x (d=2.48 vs 4.43).</text>')
+
+    # Panel C (Bottom): Exp265 Blind Odd->Even Replication of Margin-Anchor Closed Sets (56 Roots)
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp265: Blind Odd-&gt;Even Margin-Anchor Replication (n=145 Roots) &amp; Closed Sets vs. Apicius Latin</text>')
+    m265 = r265["headline_metrics"]
+    bars_c = [
+        ("MS 408 Line-Start (Pos 0)", m265["odd_even_line_start_r"], "#0f766e"),
+        ("MS 408 Para-Init (@P0)", m265["odd_even_para_init_r"], "#7c3aed"),
+        ("MS 408 Line-End (Pos -1)", m265["odd_even_line_end_r"], "#0284c7"),
+        ("Apicius Latin Line-Start", m265["apicius_odd_even_start_r"], "#2563eb"),
+        ("Apicius Latin Line-End", m265["apicius_odd_even_end_r"], "#d97706"),
+    ]
+    for idx, (lbl, rv, col) in enumerate(bars_c):
+        y = 324 + idx * 28
+        bw = max(4.0, rv * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="210" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{216 + bw:.1f}" y="{y + 13}" class="small">r = +{rv:.3f}</text>')
+    lines.append(f'  <text x="460" y="346" class="label">Replicated Closed Sets (56 roots CSV):</text>')
+    lines.append(f'  <text x="460" y="370" class="small">@P0 Anchors ({m265["n_replicated_p0_anchors"]}): ofch, ofc, ko, to, fc, ofsh... (cov {m265["even_p0_token_coverage"]*100:.1f}%)</text>')
+    lines.append(f'  <text x="460" y="394" class="small">Line-Start ({m265["n_replicated_start_anchors"]}): sa, y, so, ho, os, ta, tc... (cov {m265["even_start_token_coverage"]*100:.1f}%)</text>')
+    lines.append(f'  <text x="460" y="418" class="small">Line-End ({m265["n_replicated_end_anchors"]}): af, cy, fa, fof, am, aif... (cov {m265["even_end_token_coverage"]*100:.1f}%)</text>')
+    lines.append('  <text x="38" y="486" class="small">Key Insight: Full natural-language topic complexity (EffRank 38.2 ~ Macer 39.1) lives at the FOLIO level, while line interiors are weakly ordered inside strong margin frames!</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -7850,6 +7918,9 @@ def generate_figures() -> list[Path]:
     r260 = json.loads((RESULTS_DIR / "exp260_rank3_svd_axes_complete_anatomy.json").read_text(encoding="utf-8"))
     r261 = json.loads((RESULTS_DIR / "exp261_3to4_slot_record_grammar_and_line_decoder.json").read_text(encoding="utf-8"))
     r262 = json.loads((RESULTS_DIR / "exp262_pharma_labels_on_3axes_and_4slots.json").read_text(encoding="utf-8"))
+    r263 = json.loads((RESULTS_DIR / "exp263_folio_level_topic_cooccurrence_vs_macer.json").read_text(encoding="utf-8"))
+    r264 = json.loads((RESULTS_DIR / "exp264_line_transposition_vs_bulleted_list_verdict.json").read_text(encoding="utf-8"))
+    r265 = json.loads((RESULTS_DIR / "exp265_margin_anchor_closed_set_vs_latin_frames.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -7925,6 +7996,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig71_exp254_256_syllable_falsification_rosetta_csp_and_pmi_gap.svg", build_fig71_exp254_256(r254, r255, r256)),
         (FIGURES_DIR / "fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg", build_fig72_exp257_259(r257, r258, r259)),
         (FIGURES_DIR / "fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg", build_fig73_exp260_262(r260, r261, r262)),
+        (FIGURES_DIR / "fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg", build_fig74_exp263_265(r263, r264, r265)),
     ]
     written = []
     for path, content in outputs:
