@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 69 (250-Experiment Milestone): Stage-2 Lossless Validation (exp248), 3-Front Decipherment Attack (exp249) &amp; 14-Mechanism Frontier (exp250)">
+  <title>Figure 69 (250-Experiment Milestone): Stage-2 Lossless Validation (exp248), 3-Front Decipherment Attack (exp249) &amp; 14-Mechanism Frontier (exp250)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 69 — 250-Experiment Milestone: Stage-2 Validation (exp248), Triple Attack (exp249) &amp; 14-Mechanism Frontier (exp250)</text>
+  <text x="28" y="53" class="note">Stage-2 beats Stage-3 across slot/hub/topic; post-peeling 1:1 char/Abjad falsified (0.47-0.50 vs 100% PosCtrl); 12/14 mechanisms ruled out; Top-30 CSV.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Stage-2 Lossless Root Fidelity (exp248)</text>
+  <text x="144.0" y="120" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Stage-2 Slot r</text>
+  <rect x="152.0" y="111" width="138.5" height="9.5" rx="2" fill="#059669"/>
+  <text x="295.5" y="120" class="val" style="font-size:7.3px">r=+0.749 (vs S3 +0.665)</text>
+  <text x="144.0" y="144" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Stage-2 PMI Hub r</text>
+  <rect x="152.0" y="135" width="121.1" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="278.1" y="144" class="val" style="font-size:7.3px">r=+0.655 (beats S1 +0.612 &amp; S3 +0.450!)</text>
+  <text x="144.0" y="168" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Stage-2 A-&gt;B Slot</text>
+  <rect x="152.0" y="159" width="115.4" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="272.4" y="168" class="val" style="font-size:7.3px">r=+0.624 (n=84, vs S3 +0.496)</text>
+  <text x="144.0" y="192" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Stage-2 Topic r</text>
+  <rect x="152.0" y="183" width="35.8" height="9.5" rx="2" fill="#0891b2"/>
+  <text x="192.8" y="192" class="val" style="font-size:7.3px">r=+0.194 (4x S1 +0.049)</text>
+  <line x1="38" y1="214" x2="440" y2="214" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="233" class="val" style="font-size:7.8px;fill:#059669">Stage-2 (Chao1 V=4,001) is MS 408&apos;s minimal lossless normalized root layer!</text>
+  <text x="40" y="250" class="axis" style="font-size:7.5px;fill:#334155">Boosts PMI hub &amp; topic signal over Stage-1 while avoiding Stage-3 over-compression.</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. 3-Front Attack on Stage-2 Roots (exp249)</text>
+  <text x="144.0" y="330" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl A 1:1 Lat</text>
+  <rect x="152.0" y="321" width="144.9" height="9.5" rx="2" fill="#059669"/>
+  <text x="301.9" y="330" class="val" style="font-size:7.3px">corr=0.935 (100.0% exact char recovery!)</text>
+  <text x="144.0" y="354" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 A vs Latin</text>
+  <rect x="152.0" y="345" width="77.0" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="234.0" y="354" class="val" style="font-size:7.3px">corr=0.497 (FALSIFIED: half of 1:1 Latin)</text>
+  <text x="144.0" y="378" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl B Abjad</text>
+  <rect x="152.0" y="369" width="138.6" height="9.5" rx="2" fill="#0891b2"/>
+  <text x="295.6" y="378" class="val" style="font-size:7.3px">corr=0.894 (100.0% exact consonant recovery!)</text>
+  <text x="144.0" y="402" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 B vs Abjad</text>
+  <rect x="152.0" y="393" width="73.3" height="9.5" rx="2" fill="#f59e0b"/>
+  <text x="230.3" y="402" class="val" style="font-size:7.3px">corr=0.473 (FALSIFIED: not 1:1 Abjad)</text>
+  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="446" class="val" style="font-size:7.8px;fill:#2563eb">Attack C (50x50 Word Graphlet): Apicius z=+10.81, Macer +9.67 (p=0.0033)!</text>
+  <text x="40" y="463" class="axis" style="font-size:7.5px;fill:#334155">Roots are NOT 1:1 char/Abjad ciphers -&gt; opaque word-level Nomenclator codes.</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 250-Exp Decipherment Frontier: 12 / 14 Falsified (exp250)</text>
+  <text x="482" y="108" class="axis" style="font-size:7.8px;fill:#334155">Top-30 Golden Stage-2 Roots: Blind Slot r=+0.8260 | Hub r=+0.6196</text>
+  <rect x="480" y="125" width="404" height="21" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.5"/>
+  <text x="486" y="139" class="axis" style="font-size:7.3px;fill:#0f172a">[ 6] Stolfi/Guy Sorted-Letter Anagram Cipher</text>
+  <text x="790" y="139" class="val" style="font-size:7.2px;fill:#dc2626">FALSIFIED</text>
+  <text x="846" y="139" class="axis" style="font-size:6.9px;fill:#64748b">Exp215</text>
+  <rect x="480" y="151" width="404" height="21" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.5"/>
+  <text x="486" y="165" class="axis" style="font-size:7.3px;fill:#0f172a">[ 7] 1:1 Syllabic / Ligature Block Cipher</text>
+  <text x="790" y="165" class="val" style="font-size:7.2px;fill:#dc2626">FALSIFIED</text>
+  <text x="846" y="165" class="axis" style="font-size:6.9px;fill:#64748b">Exp2,211</text>
+  <rect x="480" y="177" width="404" height="21" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.5"/>
+  <text x="486" y="191" class="axis" style="font-size:7.3px;fill:#0f172a">[ 8] Bax (2014) &amp; Antenore Abjad Keys</text>
+  <text x="790" y="191" class="val" style="font-size:7.2px;fill:#dc2626">FALSIFIED</text>
+  <text x="846" y="191" class="axis" style="font-size:6.9px;fill:#64748b">Exp214</text>
+  <rect x="480" y="203" width="404" height="21" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.5"/>
+  <text x="486" y="217" class="axis" style="font-size:7.3px;fill:#0f172a">[ 9] Botanical Organ / Pigment / Line-1 Plant</text>
+  <text x="790" y="217" class="val" style="font-size:7.2px;fill:#dc2626">FALSIFIED</text>
+  <text x="846" y="217" class="axis" style="font-size:6.9px;fill:#64748b">Exp111,13</text>
+  <rect x="480" y="229" width="404" height="21" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.5"/>
+  <text x="486" y="243" class="axis" style="font-size:7.3px;fill:#0f172a">[10] Naive 1:1 Latin Preposition x Case Circu</text>
+  <text x="790" y="243" class="val" style="font-size:7.2px;fill:#dc2626">FALSIFIED</text>
+  <text x="846" y="243" class="axis" style="font-size:6.9px;fill:#64748b">Exp240</text>
+  <rect x="480" y="255" width="404" height="21" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.5"/>
+  <text x="486" y="269" class="axis" style="font-size:7.3px;fill:#0f172a">[11] Post-Peeling Stage-2 1:1 Char Substituti</text>
+  <text x="790" y="269" class="val" style="font-size:7.2px;fill:#dc2626">FALSIFIED</text>
+  <text x="846" y="269" class="axis" style="font-size:6.9px;fill:#64748b">Exp249A</text>
+  <rect x="480" y="281" width="404" height="21" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.5"/>
+  <text x="486" y="295" class="axis" style="font-size:7.3px;fill:#0f172a">[12] Post-Peeling Stage-2 1:1 Abjad Substitut</text>
+  <text x="790" y="295" class="val" style="font-size:7.2px;fill:#dc2626">FALSIFIED</text>
+  <text x="846" y="295" class="axis" style="font-size:6.9px;fill:#64748b">Exp249B</text>
+  <rect x="480" y="307" width="404" height="21" rx="3" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="0.5"/>
+  <text x="486" y="321" class="axis" style="font-size:7.3px;fill:#0f172a">[13] Phonotactic Circumfix Renaissance Nomenc</text>
+  <text x="790" y="321" class="val" style="font-size:7.2px;fill:#059669">SURVIVES</text>
+  <text x="846" y="321" class="axis" style="font-size:6.9px;fill:#64748b">Exp218,23</text>
+  <rect x="480" y="333" width="404" height="21" rx="3" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="0.5"/>
+  <text x="486" y="347" class="axis" style="font-size:7.3px;fill:#0f172a">[14] Structured Non-Linguistic Notation Syste</text>
+  <text x="790" y="347" class="val" style="font-size:7.2px;fill:#059669">SURVIVES</text>
+  <text x="846" y="347" class="axis" style="font-size:6.9px;fill:#64748b">Exp157,16</text>
+  <line x1="480" y1="376" x2="884" y2="376" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="484" y="398" class="val" style="font-size:8.0px;fill:#059669">250-Experiment Milestone Open Archive (v10.0.0):</text>
+  <text x="484" y="420" class="axis" style="font-size:7.7px;fill:#0f172a">• 7 SHA-256 CSV Ledgers: 1388 total rows | 0 unproven words claimed.</text>
+  <text x="484" y="439" class="axis" style="font-size:7.7px;fill:#0f172a">• New: data/ms408_stage2_golden_roots_top30.csv (Slot r=+0.826, p=1.9e-8).</text>
+  <text x="484" y="458" class="axis" style="font-size:7.7px;fill:#2563eb">• Only opaque-root Circumfix Nomenclator &amp; Structured Notation survive.</text>
+  <text x="28" y="505" class="note">Fig. 69 (v10.0.0 — 250-Experiment Milestone): 12/14 mechanisms falsified including post-peeling Stage-2 1:1 char/Abjad; 7 open SHA-256 CSV ledgers (1,388 rows).</text>
+</svg>

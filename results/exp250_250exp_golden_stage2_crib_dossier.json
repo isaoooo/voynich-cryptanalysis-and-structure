@@ -1,0 +1,117 @@
+{
+  "experiment": "Exp250_250Exp_Milestone_Golden_Stage2_Crib_Dossier",
+  "top30_golden_stage2_replication": {
+    "n_golden_roots": 30,
+    "blind_odd_even_slot_r": 0.826,
+    "blind_odd_even_slot_p": 1.9e-08,
+    "blind_odd_even_hub_r": 0.6196,
+    "blind_odd_even_hub_p": 0.0002611
+  },
+  "open_csv_ledgers_7": {
+    "data/ms408_stem_role_lexicon.csv": 569,
+    "data/ms408_stem_hypothesis_ledger.csv": 569,
+    "data/ms408_nomenclator_crib_targets_top100.csv": 100,
+    "data/ms408_circumfix_paradigm_table.csv": 40,
+    "data/ms408_quire20_recipe_templates.csv": 30,
+    "data/ms408_skeleton_roots_top50.csv": 50,
+    "data/ms408_stage2_golden_roots_top30.csv": 30
+  },
+  "decipherment_frontier_14_mechanisms": [
+    {
+      "id": 1,
+      "mechanism": "1:1 Monoalphabetic Substitution (Raw)",
+      "status": "FALSIFIED",
+      "exp": "Exp1,152"
+    },
+    {
+      "id": 2,
+      "mechanism": "Naibbe / 2:1 Homophonic Cipher",
+      "status": "FALSIFIED",
+      "exp": "Exp1,24,214"
+    },
+    {
+      "id": 3,
+      "mechanism": "Alberti Polyalphabetic / Vigenere",
+      "status": "FALSIFIED",
+      "exp": "Exp106,113"
+    },
+    {
+      "id": 4,
+      "mechanism": "Timm-Schinner Self-Citation (incl. Reset)",
+      "status": "FALSIFIED",
+      "exp": "Exp182,193"
+    },
+    {
+      "id": 5,
+      "mechanism": "Rugg Cardan Grille / Memoryless FST",
+      "status": "FALSIFIED",
+      "exp": "Exp16,185"
+    },
+    {
+      "id": 6,
+      "mechanism": "Stolfi/Guy Sorted-Letter Anagram Cipher",
+      "status": "FALSIFIED",
+      "exp": "Exp215"
+    },
+    {
+      "id": 7,
+      "mechanism": "1:1 Syllabic / Ligature Block Cipher",
+      "status": "FALSIFIED",
+      "exp": "Exp2,211"
+    },
+    {
+      "id": 8,
+      "mechanism": "Bax (2014) & Antenore Abjad Keys",
+      "status": "FALSIFIED",
+      "exp": "Exp214"
+    },
+    {
+      "id": 9,
+      "mechanism": "Botanical Organ / Pigment / Line-1 Plant Title",
+      "status": "FALSIFIED",
+      "exp": "Exp111,138,222"
+    },
+    {
+      "id": 10,
+      "mechanism": "Naive 1:1 Latin Preposition x Case Circumfix",
+      "status": "FALSIFIED",
+      "exp": "Exp240"
+    },
+    {
+      "id": 11,
+      "mechanism": "Post-Peeling Stage-2 1:1 Char Substitution",
+      "status": "FALSIFIED",
+      "exp": "Exp249A"
+    },
+    {
+      "id": 12,
+      "mechanism": "Post-Peeling Stage-2 1:1 Abjad Substitution",
+      "status": "FALSIFIED",
+      "exp": "Exp249B"
+    },
+    {
+      "id": 13,
+      "mechanism": "Phonotactic Circumfix Renaissance Nomenclator",
+      "status": "SURVIVING_LEADING",
+      "exp": "Exp218,236,247"
+    },
+    {
+      "id": 14,
+      "mechanism": "Structured Non-Linguistic Notation System",
+      "status": "SURVIVING_SECONDARY",
+      "exp": "Exp157,162,218"
+    }
+  ],
+  "headline_metrics": {
+    "total_experiments": 250,
+    "n_mechanisms_audited": 14,
+    "n_mechanisms_falsified": 12,
+    "n_open_csv_ledgers": 7,
+    "total_csv_rows_7ledgers": 1388,
+    "top30_blind_slot_r": 0.826,
+    "top30_blind_slot_p": 1.9e-08,
+    "top30_blind_hub_r": 0.6196,
+    "top30_blind_hub_p": 0.0002611,
+    "claimed_plaintext_words": 0
+  }
+}

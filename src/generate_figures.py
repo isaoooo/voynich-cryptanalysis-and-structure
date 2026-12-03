@@ -7222,6 +7222,87 @@ def build_fig68_exp245_247(r245: dict, r246: dict, r247: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig69_exp248_250(r248: dict, r249: dict, r250: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 69 (250-Experiment Milestone): Stage-2 Lossless Validation (exp248), 3-Front Decipherment Attack (exp249) & 14-Mechanism Frontier (exp250)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 69 — 250-Experiment Milestone: Stage-2 Validation (exp248), Triple Attack (exp249) &amp; 14-Mechanism Frontier (exp250)</text>')
+    lines.append('  <text x="28" y="53" class="note">Stage-2 beats Stage-3 across slot/hub/topic; post-peeling 1:1 char/Abjad falsified (0.47-0.50 vs 100% PosCtrl); 12/14 mechanisms ruled out; Top-30 CSV.</text>')
+
+    # Panel A (Top-Left): Exp248 Stage-1 vs Stage-2 vs Stage-3 Blind Odd->Even Fidelity
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Stage-2 Lossless Root Fidelity (exp248)</text>')
+    s1 = r248["Stage1_Peeled_Cores"]
+    s2 = r248["Stage2_Allomorph_Skeleton"]
+    s3 = r248["Stage3_Consonantal_Skeleton"]
+    a_rows = [
+        ("Stage-2 Slot r", s2["blind_odd_even_slot_r"], f"r=+{s2['blind_odd_even_slot_r']:.3f} (vs S3 +{s3['blind_odd_even_slot_r']:.3f})", "#059669"),
+        ("Stage-2 PMI Hub r", s2["blind_odd_even_pmi_hub_r"], f"r=+{s2['blind_odd_even_pmi_hub_r']:.3f} (beats S1 +{s1['blind_odd_even_pmi_hub_r']:.3f} &amp; S3 +{s3['blind_odd_even_pmi_hub_r']:.3f}!)", "#2563eb"),
+        ("Stage-2 A-&gt;B Slot", s2["currier_ab_slot_r"], f"r=+{s2['currier_ab_slot_r']:.3f} (n={s2['n_ab_shared_ge10']}, vs S3 +{s3['currier_ab_slot_r']:.3f})", "#7c3aed"),
+        ("Stage-2 Topic r", s2["blind_odd_even_hps_topic_r"], f"r=+{s2['blind_odd_even_hps_topic_r']:.3f} (4x S1 +{s1['blind_odd_even_hps_topic_r']:.3f})", "#0891b2"),
+    ]
+    ax0 = 152.0
+    for i, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 116 + i * 24
+        bw = min(max(val * 185.0, 12.0), 156.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{txt}</text>')
+    lines.append('  <line x1="38" y1="214" x2="440" y2="214" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="233" class="val" style="font-size:7.8px;fill:#059669">Stage-2 (Chao1 V=4,001) is MS 408&apos;s minimal lossless normalized root layer!</text>')
+    lines.append('  <text x="40" y="250" class="axis" style="font-size:7.5px;fill:#334155">Boosts PMI hub &amp; topic signal over Stage-1 while avoiding Stage-3 over-compression.</text>')
+
+    # Panel B (Bottom-Left): Exp249 3-Front Decipherment Attack on Stage-2 Roots
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 3-Front Attack on Stage-2 Roots (exp249)</text>')
+    hm249 = r249["headline_metrics"]
+    b_rows = [
+        ("PosCtrl A 1:1 Lat", 0.935, "corr=0.935 (100.0% exact char recovery!)", "#059669"),
+        ("MS408 A vs Latin", hm249["attackA_ms408_vs_latin_corr"], f"corr={hm249['attackA_ms408_vs_latin_corr']:.3f} (FALSIFIED: half of 1:1 Latin)", "#dc2626"),
+        ("PosCtrl B Abjad", 0.894, "corr=0.894 (100.0% exact consonant recovery!)", "#0891b2"),
+        ("MS408 B vs Abjad", hm249["attackB_ms408_vs_abjad_latin_corr"], f"corr={hm249['attackB_ms408_vs_abjad_latin_corr']:.3f} (FALSIFIED: not 1:1 Abjad)", "#f59e0b"),
+    ]
+    bx0 = 152.0
+    for i, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 326 + i * 24
+        bw = min(max(val * 155.0, 12.0), 156.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="426" x2="440" y2="426" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="40" y="446" class="val" style="font-size:7.8px;fill:#2563eb">Attack C (50x50 Word Graphlet): Apicius z=+{hm249["attackC_best_z"]:.2f}, Macer +9.67 (p=0.0033)!</text>')
+    lines.append('  <text x="40" y="463" class="axis" style="font-size:7.5px;fill:#334155">Roots are NOT 1:1 char/Abjad ciphers -&gt; opaque word-level Nomenclator codes.</text>')
+
+    # Panel C (Right): Exp250 250-Experiment Milestone — 14-Mechanism Elimination Matrix
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 250-Exp Decipherment Frontier: 12 / 14 Falsified (exp250)</text>')
+    hm250 = r250["headline_metrics"]
+    lines.append(f'  <text x="482" y="108" class="axis" style="font-size:7.8px;fill:#334155">Top-30 Golden Stage-2 Roots: Blind Slot r=+{hm250["top30_blind_slot_r"]:.4f} | Hub r=+{hm250["top30_blind_hub_r"]:.4f}</text>')
+    f14 = r250["decipherment_frontier_14_mechanisms"]
+    show_f = f14[5:]  # Show mechanisms 6..14 (including new Exp240/249 falsifications & 2 survivors)
+    for i, item in enumerate(show_f):
+        yc = 136 + i * 26
+        is_surv = "SURVIVING" in item["status"]
+        col = "#059669" if is_surv else "#dc2626"
+        bg = "#ecfdf5" if is_surv else ("#ffffff" if i % 2 == 0 else "#f1f5f9")
+        st_lbl = "SURVIVES" if is_surv else "FALSIFIED"
+        lines.append(f'  <rect x="480" y="{yc - 11}" width="404" height="21" rx="3" fill="{bg}" stroke="#e2e8f0" stroke-width="0.5"/>')
+        lines.append(f'  <text x="486" y="{yc + 3}" class="axis" style="font-size:7.3px;fill:#0f172a">[{item["id"]:2d}] {escape(item["mechanism"][:40])}</text>')
+        lines.append(f'  <text x="790" y="{yc + 3}" class="val" style="font-size:7.2px;fill:{col}">{st_lbl}</text>')
+        lines.append(f'  <text x="846" y="{yc + 3}" class="axis" style="font-size:6.9px;fill:#64748b">{escape(item["exp"][:9])}</text>')
+    lines.append('  <line x1="480" y1="376" x2="884" y2="376" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="484" y="398" class="val" style="font-size:8.0px;fill:#059669">250-Experiment Milestone Open Archive (v10.0.0):</text>')
+    lines.append(f'  <text x="484" y="420" class="axis" style="font-size:7.7px;fill:#0f172a">• 7 SHA-256 CSV Ledgers: {hm250["total_csv_rows_7ledgers"]} total rows | 0 unproven words claimed.</text>')
+    lines.append('  <text x="484" y="439" class="axis" style="font-size:7.7px;fill:#0f172a">• New: data/ms408_stage2_golden_roots_top30.csv (Slot r=+0.826, p=1.9e-8).</text>')
+    lines.append('  <text x="484" y="458" class="axis" style="font-size:7.7px;fill:#2563eb">• Only opaque-root Circumfix Nomenclator &amp; Structured Notation survive.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 69 (v10.0.0 — 250-Experiment Milestone): 12/14 mechanisms falsified including post-peeling Stage-2 1:1 char/Abjad; 7 open SHA-256 CSV ledgers (1,388 rows).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -7458,6 +7539,9 @@ def generate_figures() -> list[Path]:
     r245 = json.loads((RESULTS_DIR / "exp245_root_internal_allomorph_homophone_discovery.json").read_text(encoding="utf-8"))
     r246 = json.loads((RESULTS_DIR / "exp246_skeleton_root_5language_showdown.json").read_text(encoding="utf-8"))
     r247 = json.loads((RESULTS_DIR / "exp247_skeleton_lexicon_size_and_top50_dossier.json").read_text(encoding="utf-8"))
+    r248 = json.loads((RESULTS_DIR / "exp248_stage2_root_topic_and_ab_validation.json").read_text(encoding="utf-8"))
+    r249 = json.loads((RESULTS_DIR / "exp249_stage2_triple_decipherment_attack.json").read_text(encoding="utf-8"))
+    r250 = json.loads((RESULTS_DIR / "exp250_250exp_golden_stage2_crib_dossier.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -7528,6 +7612,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig66_exp239_241_q20_latin_case_paradigm_and_avalanche.svg", build_fig66_exp239_241(r239, r240, r241)),
         (FIGURES_DIR / "fig67_exp242_244_zero_leakage_avalanche_circumfix_anatomy_and_5lang_roots.svg", build_fig67_exp242_244(r242, r243, r244)),
         (FIGURES_DIR / "fig68_exp245_247_root_allomorphs_skeleton_showdown_and_chao1_lexicon.svg", build_fig68_exp245_247(r245, r246, r247)),
+        (FIGURES_DIR / "fig69_exp248_250_stage2_validation_triple_attack_and_250exp_milestone.svg", build_fig69_exp248_250(r248, r249, r250)),
     ]
     written = []
     for path, content in outputs:

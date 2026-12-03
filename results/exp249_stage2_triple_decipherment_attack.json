@@ -1,0 +1,83 @@
+{
+  "experiment": "Exp249_Stage2_Triple_Decipherment_Attack",
+  "AttackA_1to1_Char_Bigram_QAP_14x14": {
+    "PosCtrl_CrossAuthor_Latin": {
+      "qap_corr": 0.935,
+      "null_mean": 0.0054,
+      "rel_z": 9.462,
+      "perm_p": 0.00332,
+      "exact_char_recovery_pct": 100.0
+    },
+    "MS408_Stage2_vs_Celsus_Latin": {
+      "qap_corr": 0.497,
+      "null_mean": 0.0289,
+      "rel_z": 3.938,
+      "perm_p": 0.00332
+    },
+    "MS408_Stage2_vs_Old_Italian": {
+      "qap_corr": 0.493,
+      "null_mean": 0.0096,
+      "rel_z": 3.883,
+      "perm_p": 0.00332
+    }
+  },
+  "AttackB_Abjad_Consonantal_Bigram_QAP_12x12": {
+    "PosCtrl_CrossAuthor_Abjad_Latin": {
+      "qap_corr": 0.8943,
+      "null_mean": 0.0176,
+      "rel_z": 4.866,
+      "perm_p": 0.00332,
+      "exact_char_recovery_pct": 100.0
+    },
+    "MS408_Stage2_vs_Abjad_Latin": {
+      "qap_corr": 0.473,
+      "null_mean": 0.0075,
+      "rel_z": 3.232,
+      "perm_p": 0.00332
+    },
+    "MS408_Stage2_vs_Abjad_Italian": {
+      "qap_corr": 0.487,
+      "null_mean": -0.0366,
+      "rel_z": 3.584,
+      "perm_p": 0.00332
+    }
+  },
+  "AttackC_Word_50x50_Graphlet_QAP_Stage2_HPS": {
+    "Celsus_Latin_Abjad": {
+      "graphlet_qap_score": 1.1061,
+      "null_mean": 0.8859,
+      "rel_z": 7.93,
+      "perm_p": 0.00332
+    },
+    "Macer_Latin_Abjad": {
+      "graphlet_qap_score": 1.1295,
+      "null_mean": 0.85,
+      "rel_z": 9.671,
+      "perm_p": 0.00332
+    },
+    "Apicius_Latin_Abjad": {
+      "graphlet_qap_score": 1.1235,
+      "null_mean": 0.7721,
+      "rel_z": 10.813,
+      "perm_p": 0.00332
+    },
+    "Old_Italian_Abjad": {
+      "graphlet_qap_score": 1.0965,
+      "null_mean": 0.8757,
+      "rel_z": 7.723,
+      "perm_p": 0.00332
+    }
+  },
+  "headline_metrics": {
+    "attackA_posctrl_char_acc_pct": 100.0,
+    "attackA_posctrl_z": 9.462,
+    "attackA_ms408_vs_latin_z": 3.938,
+    "attackA_ms408_vs_latin_corr": 0.497,
+    "attackB_posctrl_char_acc_pct": 100.0,
+    "attackB_ms408_vs_abjad_latin_z": 3.232,
+    "attackB_ms408_vs_abjad_latin_corr": 0.473,
+    "attackC_best_corpus": "Apicius_Latin_Abjad",
+    "attackC_best_z": 10.813,
+    "attackC_best_p": 0.00332
+  }
+}

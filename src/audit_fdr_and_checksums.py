@@ -226,6 +226,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r245 = load("exp245_root_internal_allomorph_homophone_discovery.json")
     r246 = load("exp246_skeleton_root_5language_showdown.json")
     r247 = load("exp247_skeleton_lexicon_size_and_top50_dossier.json")
+    r248 = load("exp248_stage2_root_topic_and_ab_validation.json")
+    r249 = load("exp249_stage2_triple_decipherment_attack.json")
+    r250 = load("exp250_250exp_golden_stage2_crib_dossier.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -587,6 +590,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp246_stage3_consonantal_vs_abjad_latin_qap_perm", "positive_claim", float(r246["headline_metrics"]["s3_best_qap_p"])),
         ("exp247_stage3_top50_blind_odd_even_slot_spearman", "positive_claim", float(r247["headline_metrics"]["s3_odd_even_slot_p"])),
         ("exp247_stage3_top50_hps_topic_spearman_null", "null_result", float(r247["headline_metrics"]["s3_odd_even_hps_p"])),
+        ("exp248_stage2_top100_blind_odd_even_pmi_hub_spearman", "positive_claim", float(r248["headline_metrics"]["s2_pmi_hub_p"])),
+        ("exp248_stage2_currier_ab_slot_spearman", "positive_claim", float(r248["headline_metrics"]["s2_ab_slot_p"])),
+        ("exp249_stage2_hps_50x50_vs_apicius_graphlet_perm", "positive_claim", float(r249["headline_metrics"]["attackC_best_p"])),
+        ("exp250_golden_top30_stage2_blind_slot_spearman", "positive_claim", float(r250["headline_metrics"]["top30_blind_slot_p"])),
+        ("exp250_golden_top30_stage2_blind_hub_spearman", "positive_claim", float(r250["headline_metrics"]["top30_blind_hub_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
