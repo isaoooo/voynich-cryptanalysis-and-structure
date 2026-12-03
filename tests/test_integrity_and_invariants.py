@@ -277,6 +277,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig57_exp212_214_axis2_transfer_hub_roles_and_external_key_showdown.svg",
             "figures/fig58_exp215_217_sorted_anagram_nomenclator_and_12cipher_scorecard.svg",
             "figures/fig59_exp218_220_nomenclator_vs_notation_graphlet_and_crib_dossier.svg",
+            "figures/fig60_exp221_223_funcwords_herbal_line1_and_fused_nomenclator.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -342,6 +343,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig57_exp212_214_axis2_transfer_hub_roles_and_external_key_showdown.svg",
             "figures/fig58_exp215_217_sorted_anagram_nomenclator_and_12cipher_scorecard.svg",
             "figures/fig59_exp218_220_nomenclator_vs_notation_graphlet_and_crib_dossier.svg",
+            "figures/fig60_exp221_223_funcwords_herbal_line1_and_fused_nomenclator.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1144,6 +1146,16 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r220["headline_metrics"]["plaintext_words_claimed"], 0)
         self.assertGreater(r220["headline_metrics"]["blind_odd_even_top100_hub_r"], 0.65)
         self.assertTrue((ROOT / "data/ms408_nomenclator_crib_targets_top100.csv").is_file())
+        r221 = json.loads((ROOT / "results/exp221_function_word_nomenclator_attack.json").read_text(encoding="utf-8"))
+        self.assertGreater(r221["headline_metrics"]["posctrl2_italian_top1_pct"], 20.0)
+        self.assertGreater(r221["headline_metrics"]["ms408_raw_vs_celsus_z"], 3.0)
+        r222 = json.loads((ROOT / "results/exp222_herbal_line1_plant_name_extractor.json").read_text(encoding="utf-8"))
+        self.assertGreater(r222["headline_metrics"]["macer_line12_enrichment_z"], 5.0)
+        self.assertGreater(r222["headline_metrics"]["ms408_peeled_line12_perm_p"], 0.10)
+        r223 = json.loads((ROOT / "results/exp223_preposition_fused_nomenclator_test.json").read_text(encoding="utf-8"))
+        self.assertEqual(r223["headline_metrics"]["fused_latin_paradox_of_3"], 3)
+        self.assertEqual(r223["headline_metrics"]["fused_italian_paradox_of_3"], 3)
+        self.assertGreater(r223["headline_metrics"]["fused_latin_peeled_hapax_pct"], 50.0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

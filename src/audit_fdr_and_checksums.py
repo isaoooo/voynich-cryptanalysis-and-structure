@@ -207,6 +207,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r216 = load("exp216_renaissance_nomenclator_cipher_test.json")
     r219 = load("exp219_nomenclator_word_graphlet_attack.json")
     r220 = load("exp220_nomenclator_crib_targets_dossier.json")
+    r221 = load("exp221_function_word_nomenclator_attack.json")
+    r222 = load("exp222_herbal_line1_plant_name_extractor.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -533,6 +535,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp219_ms408_hps_vs_celsus_graphlet_perm", "positive_claim", float(r219["headline_metrics"]["ms408_vs_celsus_graphlet_p"])),
         ("exp219_ms408_hps_vs_apicius_graphlet_perm", "positive_claim", float(r219["headline_metrics"]["ms408_vs_apicius_graphlet_p"])),
         ("exp220_top100_crib_hub_odd_even_spearman", "positive_claim", float(r220["blind_odd_even_hub_degree_p"])),
+        ("exp221_ms408_raw_top35_vs_celsus_perm", "positive_claim", float(r221["headline_metrics"]["ms408_raw_vs_celsus_p"])),
+        ("exp221_ms408_raw_top35_vs_italian_perm", "positive_claim", float(r221["headline_metrics"]["ms408_raw_vs_italian_p"])),
+        ("exp222_macer_posctrl_line12_herb_title_perm", "positive_claim", float(r222["headline_metrics"]["macer_line12_perm_p"])),
+        ("exp222_ms408_raw_herbal_line12_null", "null_result", float(r222["headline_metrics"]["ms408_raw_line12_perm_p"])),
+        ("exp222_ms408_peeled_herbal_line12_null", "null_result", float(r222["headline_metrics"]["ms408_peeled_line12_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

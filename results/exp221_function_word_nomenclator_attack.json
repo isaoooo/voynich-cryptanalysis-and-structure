@@ -1,0 +1,70 @@
+{
+  "experiment": "Exp221_Function_Word_Nomenclator_Attack",
+  "positive_controls": {
+    "PosCtrl1_CrossAuthor_MacerNom_vs_CelsusLat": {
+      "directed_qap_score": 0.3604,
+      "null_mean": 0.2369,
+      "rel_z": 4.494,
+      "perm_p": 0.00332,
+      "n_shared_func_words": 14,
+      "exact_top1_pct": 0.0,
+      "exact_top5_pct": 28.6,
+      "recovered_examples": []
+    },
+    "PosCtrl2_SplitHalf_OldItalian": {
+      "directed_qap_score": 0.4096,
+      "null_mean": 0.2398,
+      "rel_z": 5.887,
+      "perm_p": 0.00332,
+      "n_shared_func_words": 32,
+      "exact_top1_pct": 34.4,
+      "exact_top5_pct": 56.2
+    }
+  },
+  "ms408_raw_top35": {
+    "vs_Celsus_Latin": {
+      "directed_qap_score": 0.4546,
+      "null_mean": 0.3232,
+      "rel_z": 5.491,
+      "perm_p": 0.00332
+    },
+    "vs_Macer_Latin": {
+      "directed_qap_score": 0.3934,
+      "null_mean": 0.2616,
+      "rel_z": 5.613,
+      "perm_p": 0.00332
+    },
+    "vs_Old_Italian": {
+      "directed_qap_score": 0.4192,
+      "null_mean": 0.3114,
+      "rel_z": 4.409,
+      "perm_p": 0.00332
+    }
+  },
+  "ms408_peeled_top35": {
+    "vs_Celsus_Latin": {
+      "directed_qap_score": 0.4103,
+      "null_mean": 0.3204,
+      "rel_z": 4.069,
+      "perm_p": 0.00332
+    },
+    "vs_Old_Italian": {
+      "directed_qap_score": 0.3927,
+      "null_mean": 0.3062,
+      "rel_z": 3.581,
+      "perm_p": 0.00332
+    }
+  },
+  "headline_metrics": {
+    "posctrl1_crossauthor_latin_top1_pct": 0.0,
+    "posctrl1_crossauthor_latin_top5_pct": 28.6,
+    "posctrl1_crossauthor_latin_z": 4.494,
+    "posctrl2_italian_top1_pct": 34.4,
+    "ms408_raw_vs_celsus_z": 5.491,
+    "ms408_raw_vs_celsus_p": 0.00332,
+    "ms408_raw_vs_italian_z": 4.409,
+    "ms408_raw_vs_italian_p": 0.00332,
+    "ms408_peeled_vs_celsus_z": 4.069,
+    "ms408_peeled_vs_celsus_p": 0.00332
+  }
+}

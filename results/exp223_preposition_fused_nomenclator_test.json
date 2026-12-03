@@ -1,0 +1,65 @@
+{
+  "experiment": "Exp223_Preposition_Fused_Nomenclator_Test",
+  "ms408_reference_peeled_4axes": {
+    "heaps_beta": 0.6399,
+    "zipf_alpha": 1.4085,
+    "hapax_pct_of_vocab": 64.16,
+    "midfreq_block100_fano": 1.1789
+  },
+  "models": {
+    "PrepositionFused_Latin_Nomenclator": {
+      "paradox_3way": {
+        "wrap_mi_retention_pct": 12.28,
+        "cross_line_d1_ratio": 2.568,
+        "oov_morph_slot_r": 0.8368,
+        "paradox_gates_of_3": 3
+      },
+      "peeled_macro_lexical_4axes": {
+        "n_tokens": 9600,
+        "vocab_V": 4314,
+        "heaps_beta": 0.7778,
+        "zipf_alpha": 0.5375,
+        "hapax_pct_of_vocab": 62.75,
+        "midfreq_block100_fano": 1.0787
+      },
+      "directed_top35_vs_celsus_qap": {
+        "directed_qap_score": 0.2417,
+        "null_mean": 0.0526,
+        "rel_z": 6.868,
+        "perm_p": 0.00332
+      }
+    },
+    "PrepositionFused_Italian_Nomenclator": {
+      "paradox_3way": {
+        "wrap_mi_retention_pct": 7.04,
+        "cross_line_d1_ratio": 4.524,
+        "oov_morph_slot_r": 0.809,
+        "paradox_gates_of_3": 3
+      },
+      "peeled_macro_lexical_4axes": {
+        "n_tokens": 9600,
+        "vocab_V": 4676,
+        "heaps_beta": 0.7956,
+        "zipf_alpha": 0.5145,
+        "hapax_pct_of_vocab": 66.23,
+        "midfreq_block100_fano": 1.0871
+      },
+      "directed_top35_vs_celsus_qap": {
+        "directed_qap_score": 0.0516,
+        "null_mean": 0.0082,
+        "rel_z": 3.632,
+        "perm_p": 0.00664
+      }
+    }
+  },
+  "headline_metrics": {
+    "fused_latin_paradox_of_3": 3,
+    "fused_latin_wrap_pct": 12.28,
+    "fused_latin_d1_ratio": 2.568,
+    "fused_latin_oov_r": 0.8368,
+    "fused_latin_peeled_heaps_beta": 0.7778,
+    "fused_latin_peeled_hapax_pct": 62.75,
+    "fused_latin_vs_celsus_top35_z": 6.868,
+    "fused_italian_paradox_of_3": 3
+  }
+}

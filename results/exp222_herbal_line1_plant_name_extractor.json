@@ -1,0 +1,145 @@
+{
+  "experiment": "Exp222_Herbal_Line1_PlantName_Signature_Extractor",
+  "posctrl_macer_76_chapters": {
+    "n_docs_evaluated": 76,
+    "obs_top_tfidf_in_line12_pct": 60.53,
+    "null_line_shuffle_mean_pct": 22.13,
+    "enrichment_ratio": 2.735,
+    "z_score": 8.847,
+    "perm_p": 0.002,
+    "exact_herb_title_precision_all_pct": 19.7,
+    "exact_herb_title_precision_when_in_line12_pct": 32.6,
+    "matched_herb_examples": [
+      "artem",
+      "urtic",
+      "plant",
+      "altha",
+      "aneth",
+      "beton",
+      "sabin",
+      "puleg",
+      "lactu",
+      "viola"
+    ]
+  },
+  "ms408_herbal_raw_words": {
+    "n_docs_evaluated": 128,
+    "obs_top_tfidf_in_line12_pct": 43.75,
+    "null_line_shuffle_mean_pct": 40.47,
+    "enrichment_ratio": 1.081,
+    "z_score": 0.752,
+    "perm_p": 0.26347
+  },
+  "ms408_herbal_peeled_cores": {
+    "n_docs_evaluated": 128,
+    "obs_top_tfidf_in_line12_pct": 44.53,
+    "null_line_shuffle_mean_pct": 41.56,
+    "enrichment_ratio": 1.071,
+    "z_score": 0.743,
+    "perm_p": 0.26347,
+    "line12_candidates_bridging_pharma_and_recipes_pct": 31.6,
+    "non_line12_candidates_bridging_pharma_and_recipes_pct": 22.5,
+    "top_bridge_candidates": [
+      {
+        "folio": "f16r",
+        "peeled_core": "opc",
+        "pharma_label_hits": 1,
+        "recipe_hits": 8
+      },
+      {
+        "folio": "f18r",
+        "peeled_core": "kch",
+        "pharma_label_hits": 1,
+        "recipe_hits": 9
+      },
+      {
+        "folio": "f22v",
+        "peeled_core": "tc",
+        "pharma_label_hits": 1,
+        "recipe_hits": 12
+      },
+      {
+        "folio": "f25r",
+        "peeled_core": "os",
+        "pharma_label_hits": 6,
+        "recipe_hits": 24
+      },
+      {
+        "folio": "f29r",
+        "peeled_core": "os",
+        "pharma_label_hits": 6,
+        "recipe_hits": 24
+      },
+      {
+        "folio": "f36v",
+        "peeled_core": "yt",
+        "pharma_label_hits": 1,
+        "recipe_hits": 46
+      },
+      {
+        "folio": "f38r",
+        "peeled_core": "ol",
+        "pharma_label_hits": 11,
+        "recipe_hits": 99
+      },
+      {
+        "folio": "f47r",
+        "peeled_core": "ol",
+        "pharma_label_hits": 11,
+        "recipe_hits": 99
+      },
+      {
+        "folio": "f4r",
+        "peeled_core": "tc",
+        "pharma_label_hits": 1,
+        "recipe_hits": 12
+      },
+      {
+        "folio": "f52r",
+        "peeled_core": "als",
+        "pharma_label_hits": 3,
+        "recipe_hits": 10
+      },
+      {
+        "folio": "f54r",
+        "peeled_core": "ockh",
+        "pharma_label_hits": 1,
+        "recipe_hits": 12
+      },
+      {
+        "folio": "f5v",
+        "peeled_core": "ot",
+        "pharma_label_hits": 7,
+        "recipe_hits": 488
+      },
+      {
+        "folio": "f87r",
+        "peeled_core": "eod",
+        "pharma_label_hits": 1,
+        "recipe_hits": 35
+      },
+      {
+        "folio": "f90v2",
+        "peeled_core": "sa",
+        "pharma_label_hits": 1,
+        "recipe_hits": 94
+      },
+      {
+        "folio": "f94v",
+        "peeled_core": "ote",
+        "pharma_label_hits": 2,
+        "recipe_hits": 104
+      }
+    ]
+  },
+  "headline_metrics": {
+    "macer_line12_enrichment_z": 8.847,
+    "macer_line12_perm_p": 0.002,
+    "macer_true_herb_title_precision_pct": 32.6,
+    "ms408_raw_line12_enrichment_z": 0.752,
+    "ms408_raw_line12_perm_p": 0.26347,
+    "ms408_peeled_line12_enrichment_z": 0.743,
+    "ms408_peeled_line12_perm_p": 0.26347,
+    "ms408_n_line12_pharma_recipe_bridges": 18
+  }
+}
