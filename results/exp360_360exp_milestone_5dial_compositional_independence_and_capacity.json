@@ -1,0 +1,411 @@
+{
+  "experiment": "Exp360",
+  "MS408_All": {
+    "n_tokens": 38190,
+    "n_unique_5tuples": 3806,
+    "marginal_H_bits": {
+      "P": 2.9338,
+      "G": 1.7143,
+      "V": 1.9518,
+      "RF": 3.3205,
+      "S": 3.9837
+    },
+    "sum_marginal_H_bits": 13.9041,
+    "joint_H_5slot_bits": 9.404,
+    "total_redundancy_bits": 4.5001,
+    "independence_ratio_joint_over_sum": 0.6763,
+    "mean_pairwise_nmi": 0.2308,
+    "pairwise_10_sorted": [
+      {
+        "pair": "RF-S",
+        "mi_bits": 1.2044,
+        "nmi": 0.3627
+      },
+      {
+        "pair": "V-RF",
+        "mi_bits": 0.994,
+        "nmi": 0.5093
+      },
+      {
+        "pair": "G-RF",
+        "mi_bits": 0.5392,
+        "nmi": 0.3146
+      },
+      {
+        "pair": "P-G",
+        "mi_bits": 0.4969,
+        "nmi": 0.2898
+      },
+      {
+        "pair": "P-RF",
+        "mi_bits": 0.4329,
+        "nmi": 0.1475
+      },
+      {
+        "pair": "V-S",
+        "mi_bits": 0.4139,
+        "nmi": 0.212
+      },
+      {
+        "pair": "P-S",
+        "mi_bits": 0.3907,
+        "nmi": 0.1332
+      },
+      {
+        "pair": "P-V",
+        "mi_bits": 0.3829,
+        "nmi": 0.1962
+      },
+      {
+        "pair": "G-S",
+        "mi_bits": 0.1518,
+        "nmi": 0.0885
+      },
+      {
+        "pair": "G-V",
+        "mi_bits": 0.0933,
+        "nmi": 0.0544
+      }
+    ]
+  },
+  "MS408_CurrierA_Prose": {
+    "n_tokens": 11231,
+    "n_unique_5tuples": 2010,
+    "marginal_H_bits": {
+      "P": 2.9691,
+      "G": 1.6599,
+      "V": 1.9186,
+      "RF": 3.2924,
+      "S": 3.7886
+    },
+    "sum_marginal_H_bits": 13.6286,
+    "joint_H_5slot_bits": 9.0729,
+    "total_redundancy_bits": 4.5557,
+    "independence_ratio_joint_over_sum": 0.6657,
+    "mean_pairwise_nmi": 0.2259,
+    "pairwise_10_sorted": [
+      {
+        "pair": "RF-S",
+        "mi_bits": 1.1872,
+        "nmi": 0.3606
+      },
+      {
+        "pair": "V-RF",
+        "mi_bits": 1.0928,
+        "nmi": 0.5696
+      },
+      {
+        "pair": "P-G",
+        "mi_bits": 0.4663,
+        "nmi": 0.2809
+      },
+      {
+        "pair": "V-S",
+        "mi_bits": 0.4512,
+        "nmi": 0.2352
+      },
+      {
+        "pair": "P-S",
+        "mi_bits": 0.4163,
+        "nmi": 0.1402
+      },
+      {
+        "pair": "P-RF",
+        "mi_bits": 0.4134,
+        "nmi": 0.1392
+      },
+      {
+        "pair": "G-RF",
+        "mi_bits": 0.3786,
+        "nmi": 0.2281
+      },
+      {
+        "pair": "P-V",
+        "mi_bits": 0.3218,
+        "nmi": 0.1677
+      },
+      {
+        "pair": "G-S",
+        "mi_bits": 0.1401,
+        "nmi": 0.0844
+      },
+      {
+        "pair": "G-V",
+        "mi_bits": 0.0888,
+        "nmi": 0.0535
+      }
+    ]
+  },
+  "MS408_CurrierB_Prose": {
+    "n_tokens": 23047,
+    "n_unique_5tuples": 2600,
+    "marginal_H_bits": {
+      "P": 2.912,
+      "G": 1.7183,
+      "V": 1.9491,
+      "RF": 3.2408,
+      "S": 3.8775
+    },
+    "sum_marginal_H_bits": 13.6977,
+    "joint_H_5slot_bits": 8.9152,
+    "total_redundancy_bits": 4.7825,
+    "independence_ratio_joint_over_sum": 0.6509,
+    "mean_pairwise_nmi": 0.2519,
+    "pairwise_10_sorted": [
+      {
+        "pair": "RF-S",
+        "mi_bits": 1.2622,
+        "nmi": 0.3895
+      },
+      {
+        "pair": "V-RF",
+        "mi_bits": 1.0048,
+        "nmi": 0.5155
+      },
+      {
+        "pair": "G-RF",
+        "mi_bits": 0.6445,
+        "nmi": 0.3751
+      },
+      {
+        "pair": "P-G",
+        "mi_bits": 0.5356,
+        "nmi": 0.3117
+      },
+      {
+        "pair": "P-RF",
+        "mi_bits": 0.4758,
+        "nmi": 0.1634
+      },
+      {
+        "pair": "P-V",
+        "mi_bits": 0.4671,
+        "nmi": 0.2397
+      },
+      {
+        "pair": "V-S",
+        "mi_bits": 0.4497,
+        "nmi": 0.2307
+      },
+      {
+        "pair": "P-S",
+        "mi_bits": 0.4022,
+        "nmi": 0.1381
+      },
+      {
+        "pair": "G-S",
+        "mi_bits": 0.172,
+        "nmi": 0.1001
+      },
+      {
+        "pair": "G-V",
+        "mi_bits": 0.0955,
+        "nmi": 0.0556
+      }
+    ]
+  },
+  "MS408_Physical_Labels": {
+    "n_tokens": 1014,
+    "n_unique_5tuples": 573,
+    "marginal_H_bits": {
+      "P": 2.1105,
+      "G": 1.9239,
+      "V": 1.9028,
+      "RF": 3.307,
+      "S": 4.032
+    },
+    "sum_marginal_H_bits": 13.2762,
+    "joint_H_5slot_bits": 8.7219,
+    "total_redundancy_bits": 4.5543,
+    "independence_ratio_joint_over_sum": 0.657,
+    "mean_pairwise_nmi": 0.1675,
+    "pairwise_10_sorted": [
+      {
+        "pair": "RF-S",
+        "mi_bits": 0.9747,
+        "nmi": 0.2947
+      },
+      {
+        "pair": "V-RF",
+        "mi_bits": 0.5608,
+        "nmi": 0.2947
+      },
+      {
+        "pair": "G-RF",
+        "mi_bits": 0.4257,
+        "nmi": 0.2213
+      },
+      {
+        "pair": "P-G",
+        "mi_bits": 0.3992,
+        "nmi": 0.2075
+      },
+      {
+        "pair": "P-S",
+        "mi_bits": 0.3578,
+        "nmi": 0.1695
+      },
+      {
+        "pair": "P-V",
+        "mi_bits": 0.2832,
+        "nmi": 0.1488
+      },
+      {
+        "pair": "P-RF",
+        "mi_bits": 0.2364,
+        "nmi": 0.112
+      },
+      {
+        "pair": "V-S",
+        "mi_bits": 0.2267,
+        "nmi": 0.1191
+      },
+      {
+        "pair": "G-S",
+        "mi_bits": 0.148,
+        "nmi": 0.0769
+      },
+      {
+        "pair": "G-V",
+        "mi_bits": 0.0585,
+        "nmi": 0.0308
+      }
+    ]
+  },
+  "Latin_Apicius_5seg_Ctrl": {
+    "n_tokens": 3315,
+    "n_unique_5tuples": 1188,
+    "marginal_H_bits": {
+      "P": 6.1663,
+      "G": 3.9902,
+      "V": 2.2978,
+      "RF": 3.6844,
+      "S": 5.3072
+    },
+    "sum_marginal_H_bits": 21.4459,
+    "joint_H_5slot_bits": 8.8681,
+    "total_redundancy_bits": 12.5778,
+    "independence_ratio_joint_over_sum": 0.4135,
+    "mean_pairwise_nmi": 0.4433,
+    "pairwise_10_sorted": [
+      {
+        "pair": "P-S",
+        "mi_bits": 3.0325,
+        "nmi": 0.5714
+      },
+      {
+        "pair": "P-G",
+        "mi_bits": 2.5815,
+        "nmi": 0.6469
+      },
+      {
+        "pair": "P-V",
+        "mi_bits": 2.2639,
+        "nmi": 0.9853
+      },
+      {
+        "pair": "P-RF",
+        "mi_bits": 1.7135,
+        "nmi": 0.4651
+      },
+      {
+        "pair": "RF-S",
+        "mi_bits": 1.6762,
+        "nmi": 0.4549
+      },
+      {
+        "pair": "G-S",
+        "mi_bits": 1.6359,
+        "nmi": 0.41
+      },
+      {
+        "pair": "G-RF",
+        "mi_bits": 1.1051,
+        "nmi": 0.2999
+      },
+      {
+        "pair": "V-S",
+        "mi_bits": 0.7305,
+        "nmi": 0.3179
+      },
+      {
+        "pair": "G-V",
+        "mi_bits": 0.4242,
+        "nmi": 0.1846
+      },
+      {
+        "pair": "V-RF",
+        "mi_bits": 0.2227,
+        "nmi": 0.0969
+      }
+    ]
+  },
+  "Latin_Macer_5seg_Ctrl": {
+    "n_tokens": 14089,
+    "n_unique_5tuples": 3727,
+    "marginal_H_bits": {
+      "P": 6.456,
+      "G": 4.1271,
+      "V": 2.3211,
+      "RF": 4.0238,
+      "S": 5.6415
+    },
+    "sum_marginal_H_bits": 22.5695,
+    "joint_H_5slot_bits": 10.38,
+    "total_redundancy_bits": 12.1895,
+    "independence_ratio_joint_over_sum": 0.4599,
+    "mean_pairwise_nmi": 0.3591,
+    "pairwise_10_sorted": [
+      {
+        "pair": "P-S",
+        "mi_bits": 2.3288,
+        "nmi": 0.4128
+      },
+      {
+        "pair": "P-G",
+        "mi_bits": 2.2627,
+        "nmi": 0.5482
+      },
+      {
+        "pair": "P-V",
+        "mi_bits": 2.2005,
+        "nmi": 0.948
+      },
+      {
+        "pair": "RF-S",
+        "mi_bits": 1.7774,
+        "nmi": 0.4417
+      },
+      {
+        "pair": "P-RF",
+        "mi_bits": 1.3908,
+        "nmi": 0.3457
+      },
+      {
+        "pair": "G-S",
+        "mi_bits": 1.1864,
+        "nmi": 0.2875
+      },
+      {
+        "pair": "G-RF",
+        "mi_bits": 0.8282,
+        "nmi": 0.2058
+      },
+      {
+        "pair": "V-S",
+        "mi_bits": 0.4461,
+        "nmi": 0.1922
+      },
+      {
+        "pair": "G-V",
+        "mi_bits": 0.3141,
+        "nmi": 0.1353
+      },
+      {
+        "pair": "V-RF",
+        "mi_bits": 0.1706,
+        "nmi": 0.0735
+      }
+    ]
+  }
+}

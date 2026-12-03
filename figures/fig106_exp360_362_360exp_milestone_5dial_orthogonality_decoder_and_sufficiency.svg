@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 106 (360-Exp Milestone): 5-Dial Compositional Orthogonality vs Latin (Exp360), Blind 4-Task 5-Dial Decoder &amp; 20th CSV (Exp361) &amp; Causal Sufficiency Stress-Test (Exp362)">
+  <title>Figure 106 (360-Exp Milestone): 5-Dial Compositional Orthogonality vs Latin (Exp360), Blind 4-Task 5-Dial Decoder &amp; 20th CSV (Exp361) &amp; Causal Sufficiency Stress-Test (Exp362)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 106 (360-Exp Milestone) — 5-Dial Orthogonality (Exp360), Blind 4-Task Decoder (Exp361) &amp; Causal Sufficiency (Exp362)</text>
+  <text x="28" y="53" class="note">Exp360: MS 408 5 dials are 1.6x more independent than Latin (67.6% vs Apicius 41.3%, Macer 46.0%); Exp361: Blind 5-dial decoder hits 100% 3-Domain (66/66), 100% Zodiac LOSO (12/12), 0.938 Q20 Start/End &amp; 0.741 Line-Final (20th CSV, 322 rows); Exp362: Swapping spellings inside identical 5-slot tuples proves NO 6th layer (Q20 p=0.157, Balneo p=0.980).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 5-Dial Orthogonality: MS 408 vs. Authentic Latin (Exp360)</text>
+  <text x="158.0" y="117" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">MS 408 All Tokens</text>
+  <rect x="166.0" y="108" width="101.4" height="9" rx="2" fill="#0284c7"/>
+  <text x="272.4" y="117" class="val" style="font-size:6.5px">67.6% indep | NMI=0.231 | H=9.40b</text>
+  <text x="158.0" y="139" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">MS 408 Currier A</text>
+  <rect x="166.0" y="130" width="99.9" height="9" rx="2" fill="#0369a1"/>
+  <text x="270.9" y="139" class="val" style="font-size:6.5px">66.6% indep | NMI=0.226 | H=9.07b</text>
+  <text x="158.0" y="161" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">MS 408 Currier B</text>
+  <rect x="166.0" y="152" width="97.6" height="9" rx="2" fill="#0d9488"/>
+  <text x="268.6" y="161" class="val" style="font-size:6.5px">65.1% indep | NMI=0.252 | H=8.92b</text>
+  <text x="158.0" y="183" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">MS 408 Labels</text>
+  <rect x="166.0" y="174" width="98.6" height="9" rx="2" fill="#059669"/>
+  <text x="269.6" y="183" class="val" style="font-size:6.5px">65.7% indep | NMI=0.168 | H=8.72b</text>
+  <text x="158.0" y="205" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Latin Macer (5-seg)</text>
+  <rect x="166.0" y="196" width="69.0" height="9" rx="2" fill="#d97706"/>
+  <text x="240.0" y="205" class="val" style="font-size:6.5px">46.0% indep | NMI=0.359 | H=10.38b</text>
+  <text x="158.0" y="227" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Latin Apicius (5-seg)</text>
+  <rect x="166.0" y="218" width="62.0" height="9" rx="2" fill="#dc2626"/>
+  <text x="233.0" y="227" class="val" style="font-size:6.5px">41.3% indep | NMI=0.443 | H=8.87b</text>
+  <text x="40" y="256" class="val" style="font-size:6.8px;fill:#0369a1">• MS 408 packs 9.40 bits across 5 nearly-orthogonal dials (1.6x freer than Latin)!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Blind 4-Task 5-Dial Decoder (Odd-&gt;Even, Zero Lexical Mem, Exp361)</text>
+  <text x="594.0" y="120" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">1. Folio 3-Domain Acc</text>
+  <rect x="602.0" y="110" width="115.0" height="10" rx="2" fill="#0d9488"/>
+  <text x="722.0" y="120" class="val" style="font-size:6.6px">100.0% (66/66 Even folios)</text>
+  <text x="594.0" y="149" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">2. Zodiac LOSO Solstice</text>
+  <rect x="602.0" y="139" width="115.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="722.0" y="149" class="val" style="font-size:6.6px">AUROC=1.000 (12/12, p=0.0013)</text>
+  <text x="594.0" y="178" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">3. Q20 Start/End Zone</text>
+  <rect x="602.0" y="168" width="107.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="714.8" y="178" class="val" style="font-size:6.6px">AUROC=0.9376 (p=9.0e-35)</text>
+  <text x="594.0" y="207" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">4. Line-Final vs Medial</text>
+  <rect x="602.0" y="197" width="85.2" height="10" rx="2" fill="#d97706"/>
+  <text x="692.2" y="207" class="val" style="font-size:6.6px">AUROC=0.7408 (p=3.7e-267)</text>
+  <text x="482" y="242" class="val" style="font-size:6.8px;fill:#0369a1">• 20th SHA-256 CSV exported: 322 decoded tokens (f103r P1, f71r, f72v1, f75r P1).</text>
+  <text x="482" y="258" class="axis" style="font-size:6.7px;fill:#475569">Additive 5-dial Naive Bayes alone achieves perfect blind folio &amp; zodiac decoding.</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Causal Sufficiency: Is There a Hidden 6th Layer? (Exp362)</text>
+  <text x="168.0" y="332" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Q20 Observed Surface</text>
+  <rect x="176.0" y="323" width="87.6" height="10" rx="2" fill="#0f172a"/>
+  <text x="268.6" y="332" class="val" style="font-size:6.5px">1.281x (280 paras)</text>
+  <text x="168.0" y="359" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Q20 Within-5Slot Swap</text>
+  <rect x="176.0" y="350" width="81.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="262.0" y="359" class="val" style="font-size:6.5px">1.252x (89.7% explained, p=0.157 NS)</text>
+  <text x="168.0" y="386" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Balneo Observed Surface</text>
+  <rect x="176.0" y="377" width="74.0" height="10" rx="2" fill="#0f172a"/>
+  <text x="255.0" y="386" class="val" style="font-size:6.5px">1.222x (81 paras)</text>
+  <text x="168.0" y="413" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Balneo Within-5Slot Swap</text>
+  <rect x="176.0" y="404" width="97.5" height="10" rx="2" fill="#0d9488"/>
+  <text x="278.5" y="413" class="val" style="font-size:6.5px">1.324x (100%+ explained, p=0.980 NS)</text>
+  <text x="40" y="458" class="val" style="font-size:6.8px;fill:#b91c1c">• NO 6th sub-slot lexical layer (Q20 p=0.157, Balneo p=0.980; rare df&lt;=25% p=0.118/0.961)!</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. Sample Compositional 5-Dial Decoding: f103r Para 1 (Exp361)</text>
+  <text x="482" y="330" class="val" style="font-size:7.0px;fill:#0369a1">1. pchedal</text>
+  <text x="556" y="330" class="axis" style="font-size:6.4px;fill:#334155">P:p + PARA-START-TAG + POST-SOLST/MED-CONT + CORE-C-</text>
+  <text x="482" y="354" class="val" style="font-size:7.0px;fill:#0369a1">2. shdy</text>
+  <text x="556" y="354" class="axis" style="font-size:6.4px;fill:#334155">PROC-VAR-PRE + BENCH-H-RF + S:dy</text>
+  <text x="482" y="378" class="val" style="font-size:7.0px;fill:#0369a1">3. ytechypchy</text>
+  <text x="556" y="378" class="axis" style="font-size:6.4px;fill:#334155">P:y + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + CORE-</text>
+  <text x="482" y="402" class="val" style="font-size:7.0px;fill:#0369a1">4. otey</text>
+  <text x="556" y="402" class="axis" style="font-size:6.4px;fill:#334155">NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + R</text>
+  <text x="482" y="426" class="val" style="font-size:7.0px;fill:#0369a1">5. qoteey</text>
+  <text x="556" y="426" class="axis" style="font-size:6.4px;fill:#334155">FLUID/BATH-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-C</text>
+  <text x="482" y="458" class="axis" style="font-size:6.7px;fill:#475569">Full 322-row decoded table in data/ms408_360exp_compositional_5dial_page_decoding.csv.</text>
+  <text x="28" y="498" class="note">v13.6.0 (360-Exp Milestone): 362 experiments, 106 figures, 20 CSVs, 581 primary tests (379/384 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

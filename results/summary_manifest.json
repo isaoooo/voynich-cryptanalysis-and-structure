@@ -1,5 +1,5 @@
 {
-  "version": "13.5.0",
+  "version": "13.6.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -444,6 +444,11 @@
     "exp357_q20_gp_steepness_or": 17.2,
     "exp358_5slot_ab_jaccard_lift": 2.09,
     "exp359_m3_meaningful_code_gates": 8,
-    "exp359_m2_session_drift_gates": 4
+    "exp359_m2_session_drift_gates": 4,
+    "exp360_ms408_5dial_indep_ratio": 0.6764,
+    "exp361_blind_even_3domain_acc": 1.0,
+    "exp361_blind_q20_zone_auroc": 0.9376,
+    "exp362_q20_6th_layer_emp_p": 0.1569,
+    "exp362_balneo_6th_layer_emp_p": 0.9804
   }
 }

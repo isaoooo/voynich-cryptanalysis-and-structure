@@ -1,0 +1,101 @@
+{
+  "experiment": "Exp361",
+  "partA_blind_4task_compositional_5dial_decoder": {
+    "task1_blind_even_folio_3domain_accuracy": 1.0,
+    "task1_correct_over_total": "66/66",
+    "task2_blind_even_q20_start_vs_end_auroc": 0.9376,
+    "task2_p": 9.043903041124853e-35,
+    "task3_blind_even_linefinal_vs_medial_auroc": 0.7408,
+    "task3_p": 3.726759869880418e-267,
+    "task4_loso_zodiac_pre_vs_post_auroc": 1.0,
+    "task4_loso_accuracy": "12/12",
+    "task4_p": 0.0012626262626262627
+  },
+  "partB_exported_20th_csv_decoding": {
+    "csv_path": "data/ms408_360exp_compositional_5dial_page_decoding.csv",
+    "n_rows": 322,
+    "passages": {
+      "Q20_Recipe_f103r_P1": 48,
+      "Zodiac_PreSolstice_Aries_f71r_Lz": 17,
+      "Zodiac_PostSolstice_Libra_f72v1_Lz": 28,
+      "Balneo_BlueWater_f75r_P1": 229
+    },
+    "sample_f103r_first_5_tokens": [
+      {
+        "passage_id": "Q20_Recipe_f103r_P1",
+        "folio": "f103r",
+        "tok_idx": 1,
+        "line_pos": "Line-Initial",
+        "word": "pchedal",
+        "P": "P:p",
+        "G": "G:p",
+        "V": "V:e",
+        "RF": "RF:c",
+        "S": "S:al",
+        "compositional_5dial_gloss": "P:p + PARA-START-TAG + POST-SOLST/MED-CONT + CORE-C-RF + NOM/LF-S",
+        "blind_LF_minus_LM_llr": -0.529,
+        "blind_Q20_Start_minus_End_llr": 8.023
+      },
+      {
+        "passage_id": "Q20_Recipe_f103r_P1",
+        "folio": "f103r",
+        "tok_idx": 2,
+        "line_pos": "Line-Medial",
+        "word": "shdy",
+        "P": "P:sh",
+        "G": "G:NONE",
+        "V": "V:NONE",
+        "RF": "RF:h",
+        "S": "S:dy",
+        "compositional_5dial_gloss": "PROC-VAR-PRE + BENCH-H-RF + S:dy",
+        "blind_LF_minus_LM_llr": -0.867,
+        "blind_Q20_Start_minus_End_llr": 0.441
+      },
+      {
+        "passage_id": "Q20_Recipe_f103r_P1",
+        "folio": "f103r",
+        "tok_idx": 3,
+        "line_pos": "Line-Medial",
+        "word": "ytechypchy",
+        "P": "P:y",
+        "G": "G:t",
+        "V": "V:e",
+        "RF": "RF:c",
+        "S": "S:y",
+        "compositional_5dial_gloss": "P:y + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + CORE-C-RF + SIMPLE-Y-S",
+        "blind_LF_minus_LM_llr": 0.04,
+        "blind_Q20_Start_minus_End_llr": 0.475
+      },
+      {
+        "passage_id": "Q20_Recipe_f103r_P1",
+        "folio": "f103r",
+        "tok_idx": 4,
+        "line_pos": "Line-Medial",
+        "word": "otey",
+        "P": "P:o",
+        "G": "G:t",
+        "V": "V:o",
+        "RF": "RF:t",
+        "S": "S:ey",
+        "compositional_5dial_gloss": "NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + ROOT-HEAVY-RF + CONT-EY-S",
+        "blind_LF_minus_LM_llr": -0.779,
+        "blind_Q20_Start_minus_End_llr": -0.109
+      },
+      {
+        "passage_id": "Q20_Recipe_f103r_P1",
+        "folio": "f103r",
+        "tok_idx": 5,
+        "line_pos": "Line-Medial",
+        "word": "qoteey",
+        "P": "P:qo",
+        "G": "G:t",
+        "V": "V:e",
+        "RF": "RF:e",
+        "S": "S:ey",
+        "compositional_5dial_gloss": "FLUID/BATH-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + RF:e + CONT-EY-S",
+        "blind_LF_minus_LM_llr": -3.124,
+        "blind_Q20_Start_minus_End_llr": 0.507
+      }
+    ]
+  }
+}

@@ -320,6 +320,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r357 = load("exp357_route1_medieval_galenic_and_calendrical_crib_triangulation.json")
     r358 = load("exp358_route1_5slot_vocabulary_compression_and_ab_crib_dictionary.json")
     r359 = load("exp359_route2_meaningful_code_vs_nonsemantic_generator_showdown.json")
+    r360 = load("exp360_360exp_milestone_5dial_compositional_independence_and_capacity.json")
+    r361 = load("exp361_compositional_5dial_structural_decoding_of_real_pages.json")
+    r362 = load("exp362_residual_semantic_information_beyond_5dials_stress_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -898,6 +901,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp359_m3_meaningful_code_g3_5slot_echo_wilcoxon", "positive_claim", float(r359["models"]["M3_Meaningful_Structured_Code"]["metrics"]["G3_5slot_echo_p"])),
         ("exp359_m3_meaningful_code_g8_ext_visual_spearman", "positive_claim", float(r359["models"]["M3_Meaningful_Structured_Code"]["metrics"]["G8_ext_visual_p"])),
         ("exp359_m2_session_drift_g8_ext_visual_null_check", "null_result", float(r359["models"]["M2_NonSemantic_SessionDrift"]["metrics"]["G8_ext_visual_p"])),
+        ("exp361_blind_even_q20_start_end_5dial_nb_mw", "positive_claim", float(r361["partA_blind_4task_compositional_5dial_decoder"]["task2_p"])),
+        ("exp361_blind_even_linefinal_5dial_nb_mw", "positive_claim", float(r361["partA_blind_4task_compositional_5dial_decoder"]["task3_p"])),
+        ("exp361_loso_zodiac_pre_post_5dial_nb_mw", "positive_claim", float(r361["partA_blind_4task_compositional_5dial_decoder"]["task4_p"])),
+        ("exp362_q20_6th_layer_residual_null_check", "null_result", float(r362["Q20_280_paragraphs_causal_5slot_sufficiency"]["empirical_p_6th_layer_gt_5slot"])),
+        ("exp362_balneo_6th_layer_residual_null_check", "null_result", float(r362["Balneo_81_paragraphs_causal_5slot_sufficiency"]["empirical_p_6th_layer_gt_5slot"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

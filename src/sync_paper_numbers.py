@@ -237,6 +237,9 @@ def sync_paper_numbers() -> Path:
     r357 = load("exp357_route1_medieval_galenic_and_calendrical_crib_triangulation.json")
     r358 = load("exp358_route1_5slot_vocabulary_compression_and_ab_crib_dictionary.json")
     r359 = load("exp359_route2_meaningful_code_vs_nonsemantic_generator_showdown.json")
+    r360 = load("exp360_360exp_milestone_5dial_compositional_independence_and_capacity.json")
+    r361 = load("exp361_compositional_5dial_structural_decoding_of_real_pages.json")
+    r362 = load("exp362_residual_semantic_information_beyond_5dials_stress_test.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -552,6 +555,10 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpThreeFiveEightAbJacLift}}{{{r358['partA_5slot_lexicon_compression_and_ab_convergence']['AB_jaccard_lift']:.2f}}}",
         f"\\newcommand{{\\ExpThreeFiveNineMThreeGates}}{{{r359['models']['M3_Meaningful_Structured_Code']['gates_passed']}}}",
         f"\\newcommand{{\\ExpThreeFiveNineMTwoGates}}{{{r359['models']['M2_NonSemantic_SessionDrift']['gates_passed']}}}",
+        f"\\newcommand{{\\ExpThreeSixZeroIndepRatio}}{{{r360['MS408_All']['independence_ratio_joint_over_sum']*100:.1f}\\%}}",
+        f"\\newcommand{{\\ExpThreeSixOneDomAcc}}{{{r361['partA_blind_4task_compositional_5dial_decoder']['task1_blind_even_folio_3domain_accuracy']*100:.1f}\\%}}",
+        f"\\newcommand{{\\ExpThreeSixOneZoneAuroc}}{{{r361['partA_blind_4task_compositional_5dial_decoder']['task2_blind_even_q20_start_vs_end_auroc']:.4f}}}",
+        f"\\newcommand{{\\ExpThreeSixTwoQTwoExpPct}}{{{r362['Q20_280_paragraphs_causal_5slot_sufficiency']['pct_echo_explained_by_5slot_alone']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

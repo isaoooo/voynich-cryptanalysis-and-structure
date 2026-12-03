@@ -1,0 +1,323 @@
+passage_id,folio,tok_idx,line_pos,word,P,G,V,RF,S,compositional_5dial_gloss,blind_LF_minus_LM_llr,blind_Q20_Start_minus_End_llr
+Q20_Recipe_f103r_P1,f103r,1,Line-Initial,pchedal,P:p,G:p,V:e,RF:c,S:al,P:p + PARA-START-TAG + POST-SOLST/MED-CONT + CORE-C-RF + NOM/LF-S,-0.529,8.023
+Q20_Recipe_f103r_P1,f103r,2,Line-Medial,shdy,P:sh,G:NONE,V:NONE,RF:h,S:dy,PROC-VAR-PRE + BENCH-H-RF + S:dy,-0.867,0.441
+Q20_Recipe_f103r_P1,f103r,3,Line-Medial,ytechypchy,P:y,G:t,V:e,RF:c,S:y,P:y + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + CORE-C-RF + SIMPLE-Y-S,0.04,0.475
+Q20_Recipe_f103r_P1,f103r,4,Line-Medial,otey,P:o,G:t,V:o,RF:t,S:ey,NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + ROOT-HEAVY-RF + CONT-EY-S,-0.779,-0.109
+Q20_Recipe_f103r_P1,f103r,5,Line-Medial,qoteey,P:qo,G:t,V:e,RF:e,S:ey,FLUID/BATH-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + RF:e + CONT-EY-S,-3.124,0.507
+Q20_Recipe_f103r_P1,f103r,6,Line-Medial,qotal,P:qo,G:t,V:o,RF:t,S:al,FLUID/BATH-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + ROOT-HEAVY-RF + NOM/LF-S,-0.523,0.523
+Q20_Recipe_f103r_P1,f103r,7,Line-Medial,shedy,P:sh,G:NONE,V:NONE,RF:h,S:edy,PROC-VAR-PRE + BENCH-H-RF + FLUID-PROC-B,-2.063,0.723
+Q20_Recipe_f103r_P1,f103r,8,Line-Medial,yshdal,P:y,G:NONE,V:NONE,RF:c,S:al,P:y + CORE-C-RF + NOM/LF-S,0.194,-0.276
+Q20_Recipe_f103r_P1,f103r,9,Line-Medial,dain,P:d,G:NONE,V:a,RF:a,S:in,MEDIAL-LINK-PRE + PRE-SOLST/LF-CLOSE + RF:a + S:in,2.179,-1.53
+Q20_Recipe_f103r_P1,f103r,10,Line-Medial,okal,P:o,G:k,V:o,RF:k,S:al,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + NOM/LF-S,-0.565,-0.1
+Q20_Recipe_f103r_P1,f103r,11,Line-Final,daldy,P:d,G:NONE,V:a,RF:f,S:dy,MEDIAL-LINK-PRE + PRE-SOLST/LF-CLOSE + RF:f + S:dy,2.518,-0.827
+Q20_Recipe_f103r_P1,f103r,12,Line-Initial,dain,P:d,G:NONE,V:a,RF:a,S:in,MEDIAL-LINK-PRE + PRE-SOLST/LF-CLOSE + RF:a + S:in,2.179,-1.53
+Q20_Recipe_f103r_P1,f103r,13,Line-Medial,shek,P:sh,G:k,V:e,RF:k,S:NONE,PROC-VAR-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + CORE-K-RF,-2.149,-0.017
+Q20_Recipe_f103r_P1,f103r,14,Line-Medial,chcphhdy,P:ch,G:p,V:NONE,RF:h,S:dy,PROC/END-PRE + PARA-START-TAG + BENCH-H-RF + S:dy,-0.752,2.597
+Q20_Recipe_f103r_P1,f103r,15,Line-Medial,daloky,P:d,G:k,V:o,RF:o,S:y,MEDIAL-LINK-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + RF:o + SIMPLE-Y-S,0.87,-0.037
+Q20_Recipe_f103r_P1,f103r,16,Line-Medial,opchedy,P:o,G:p,V:o,RF:h,S:edy,NOM/LABEL-PRE + PARA-START-TAG + NEUTRAL-NOM-V + BENCH-H-RF + FLUID-PROC-B,-1.191,3.418
+Q20_Recipe_f103r_P1,f103r,17,Line-Medial,peshol,P:p,G:p,V:e,RF:h,S:ol,P:p + PARA-START-TAG + POST-SOLST/MED-CONT + BENCH-H-RF + CURRIER-A-FRAME,-2.396,8.177
+Q20_Recipe_f103r_P1,f103r,18,Line-Medial,chep,P:ch,G:p,V:e,RF:f,S:NONE,PROC/END-PRE + PARA-START-TAG + POST-SOLST/MED-CONT + RF:f,-0.509,1.604
+Q20_Recipe_f103r_P1,f103r,19,Line-Medial,ar,P:NONE,G:NONE,V:a,RF:f,S:NONE,PRE-SOLST/LF-CLOSE + RF:f,1.597,-1.799
+Q20_Recipe_f103r_P1,f103r,20,Line-Medial,otchy,P:o,G:t,V:o,RF:c,S:y,NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + CORE-C-RF + SIMPLE-Y-S,0.997,0.698
+Q20_Recipe_f103r_P1,f103r,21,Line-Medial,sal,P:NONE,G:NONE,V:a,RF:a,S:l,PRE-SOLST/LF-CLOSE + RF:a + S:l,1.832,-1.509
+Q20_Recipe_f103r_P1,f103r,22,Line-Medial,lkeey,P:NONE,G:k,V:e,RF:e,S:ey,CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + CONT-EY-S,-2.648,-0.404
+Q20_Recipe_f103r_P1,f103r,23,Line-Medial,sar,P:NONE,G:NONE,V:a,RF:a,S:r,PRE-SOLST/LF-CLOSE + RF:a + S:r,1.408,-1.376
+Q20_Recipe_f103r_P1,f103r,24,Line-Medial,ain,P:NONE,G:NONE,V:a,RF:i,S:n,PRE-SOLST/LF-CLOSE + RF:i + S:n,1.726,-3.02
+Q20_Recipe_f103r_P1,f103r,25,Line-Final,chedy,P:ch,G:NONE,V:NONE,RF:h,S:edy,PROC/END-PRE + BENCH-H-RF + FLUID-PROC-B,-1.547,-0.274
+Q20_Recipe_f103r_P1,f103r,26,Line-Initial,yshdain,P:y,G:NONE,V:NONE,RF:c,S:ain,P:y + CORE-C-RF + S:ain,-0.073,-0.679
+Q20_Recipe_f103r_P1,f103r,27,Line-Medial,sheek,P:sh,G:k,V:e,RF:k,S:NONE,PROC-VAR-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + CORE-K-RF,-2.149,-0.017
+Q20_Recipe_f103r_P1,f103r,28,Line-Medial,cheoty,P:ch,G:t,V:e,RF:o,S:y,PROC/END-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + RF:o + SIMPLE-Y-S,-0.402,-0.269
+Q20_Recipe_f103r_P1,f103r,29,Line-Medial,eeokal,P:NONE,G:k,V:e,RF:k,S:al,CORE-PROC-STEM + POST-SOLST/MED-CONT + CORE-K-RF + NOM/LF-S,-1.179,-0.361
+Q20_Recipe_f103r_P1,f103r,30,Line-Medial,chedy,P:ch,G:NONE,V:NONE,RF:h,S:edy,PROC/END-PRE + BENCH-H-RF + FLUID-PROC-B,-1.547,-0.274
+Q20_Recipe_f103r_P1,f103r,31,Line-Medial,chckhy,P:ch,G:k,V:NONE,RF:k,S:y,PROC/END-PRE + CORE-PROC-STEM + CORE-K-RF + SIMPLE-Y-S,-0.953,-0.68
+Q20_Recipe_f103r_P1,f103r,32,Line-Medial,or,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Q20_Recipe_f103r_P1,f103r,33,Line-Medial,orol,P:o,G:NONE,V:o,RF:f,S:ol,NOM/LABEL-PRE + NEUTRAL-NOM-V + RF:f + CURRIER-A-FRAME,-0.009,-0.26
+Q20_Recipe_f103r_P1,f103r,34,Line-Medial,okaiin,P:o,G:k,V:o,RF:k,S:aiin,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + REPEAT-ANCHOR-S,-0.769,-0.477
+Q20_Recipe_f103r_P1,f103r,35,Line-Medial,eeal,P:NONE,G:NONE,V:e,RF:e,S:al,POST-SOLST/MED-CONT + RF:e + NOM/LF-S,-1.042,-0.689
+Q20_Recipe_f103r_P1,f103r,36,Line-Medial,ot,P:NONE,G:t,V:o,RF:t,S:NONE,ROOT/OPENER-STEM + NEUTRAL-NOM-V + ROOT-HEAVY-RF,0.428,-0.739
+Q20_Recipe_f103r_P1,f103r,37,Line-Medial,kar,P:k,G:k,V:a,RF:a,S:r,P:k + CORE-PROC-STEM + PRE-SOLST/LF-CLOSE + RF:a + S:r,0.153,0.141
+Q20_Recipe_f103r_P1,f103r,38,Line-Medial,otar,P:o,G:t,V:o,RF:t,S:ar,NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + ROOT-HEAVY-RF + REPEAT/LF-S,-0.226,0.513
+Q20_Recipe_f103r_P1,f103r,39,Line-Final,chal,P:ch,G:NONE,V:NONE,RF:h,S:al,PROC/END-PRE + BENCH-H-RF + NOM/LF-S,-0.883,-0.697
+Q20_Recipe_f103r_P1,f103r,40,Line-Initial,ychedy,P:y,G:NONE,V:NONE,RF:h,S:edy,P:y + BENCH-H-RF + FLUID-PROC-B,-1.368,-0.074
+Q20_Recipe_f103r_P1,f103r,41,Line-Medial,qokedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Q20_Recipe_f103r_P1,f103r,42,Line-Medial,okedy,P:o,G:k,V:o,RF:k,S:edy,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-1.229,0.323
+Q20_Recipe_f103r_P1,f103r,43,Line-Medial,qokeey,P:qo,G:k,V:e,RF:e,S:ey,FLUID/BATH-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + CONT-EY-S,-3.53,0.365
+Q20_Recipe_f103r_P1,f103r,44,Line-Medial,okey,P:o,G:k,V:o,RF:k,S:ey,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + CONT-EY-S,-1.618,-0.351
+Q20_Recipe_f103r_P1,f103r,45,Line-Medial,chdar,P:ch,G:NONE,V:NONE,RF:c,S:ar,PROC/END-PRE + CORE-C-RF + REPEAT/LF-S,-0.484,-0.105
+Q20_Recipe_f103r_P1,f103r,46,Line-Medial,ol,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Q20_Recipe_f103r_P1,f103r,47,Line-Medial,loty,P:NONE,G:t,V:o,RF:o,S:y,ROOT/OPENER-STEM + NEUTRAL-NOM-V + RF:o + SIMPLE-Y-S,0.82,-0.234
+Q20_Recipe_f103r_P1,f103r,48,Line-Final,chedaraly,P:ch,G:NONE,V:e,RF:f,S:ly,PROC/END-PRE + POST-SOLST/MED-CONT + RF:f + S:ly,1.546,-2.651
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,1,Line-Initial,oteos,P:o,G:t,V:e,RF:s,S:s,NOM/LABEL-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + RF:s + S:s,0.019,0.027
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,2,Line-Final,arar,P:NONE,G:NONE,V:a,RF:f,S:ar,PRE-SOLST/LF-CLOSE + RF:f + REPEAT/LF-S,1.029,-0.936
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,3,Line-Initial,okldam,P:o,G:k,V:NONE,RF:c,S:am,NOM/LABEL-PRE + CORE-PROC-STEM + CORE-C-RF + LINE-FINAL-AM,2.897,-0.733
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,4,Line-Initial,oteoaldy,P:o,G:t,V:e,RF:f,S:dy,NOM/LABEL-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + RF:f + S:dy,0.646,0.312
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,5,Line-Initial,oteolar,P:o,G:t,V:e,RF:f,S:ar,NOM/LABEL-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + RF:f + REPEAT/LF-S,-0.385,0.542
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,6,Line-Initial,okeoaly,P:o,G:k,V:e,RF:o,S:ly,NOM/LABEL-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:o + S:ly,0.979,-1.413
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,7,Line-Initial,otaleky,P:o,G:k,V:e,RF:e,S:y,NOM/LABEL-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + SIMPLE-Y-S,-1.311,0.193
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,8,Line-Initial,otalsar,P:o,G:t,V:a,RF:s,S:ar,NOM/LABEL-PRE + ROOT/OPENER-STEM + PRE-SOLST/LF-CLOSE + RF:s + REPEAT/LF-S,0.43,0.19
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,9,Line-Initial,cheary,P:ch,G:NONE,V:e,RF:e,S:ry,PROC/END-PRE + POST-SOLST/MED-CONT + RF:e + S:ry,0.889,-0.941
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,10,Line-Initial,oteotey,P:o,G:t,V:e,RF:t,S:ey,NOM/LABEL-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + ROOT-HEAVY-RF + CONT-EY-S,-1.478,0.017
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,11,Line-Final,rary,P:NONE,G:NONE,V:a,RF:f,S:ry,PRE-SOLST/LF-CLOSE + RF:f + S:ry,3.982,-1.397
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,12,Line-Initial,otalaly,P:o,G:t,V:a,RF:f,S:ly,NOM/LABEL-PRE + ROOT/OPENER-STEM + PRE-SOLST/LF-CLOSE + RF:f + S:ly,3.017,-1.834
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,13,Line-Initial,otolchdy,P:o,G:t,V:o,RF:h,S:dy,NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + BENCH-H-RF + S:dy,0.261,0.66
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,14,Line-Initial,otoloaram,P:o,G:t,V:o,RF:f,S:am,NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + RF:f + LINE-FINAL-AM,3.812,-1.298
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,15,Line-Initial,oteeol,P:o,G:t,V:e,RF:e,S:ol,NOM/LABEL-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + RF:e + CURRIER-A-FRAME,-2.244,0.752
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,16,Line-Initial,otolchd,P:o,G:t,V:o,RF:c,S:NONE,NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + CORE-C-RF,0.695,0.248
+Zodiac_PreSolstice_Aries_f71r_Lz,f71r,17,Line-Initial,otaldar,P:o,G:t,V:a,RF:c,S:ar,NOM/LABEL-PRE + ROOT/OPENER-STEM + PRE-SOLST/LF-CLOSE + CORE-C-RF + REPEAT/LF-S,0.61,0.827
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,1,Line-Initial,oeeoty,P:o,G:t,V:e,RF:o,S:y,NOM/LABEL-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + RF:o + SIMPLE-Y-S,0.034,0.281
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,2,Line-Initial,octhy,P:o,G:t,V:o,RF:t,S:y,NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + ROOT-HEAVY-RF + SIMPLE-Y-S,0.644,0.1
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,3,Line-Initial,oteoly,P:o,G:t,V:e,RF:f,S:ly,NOM/LABEL-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + RF:f + S:ly,1.835,-1.423
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,4,Line-Initial,okeoly,P:o,G:k,V:e,RF:f,S:ly,NOM/LABEL-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:f + S:ly,1.429,-1.565
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,5,Line-Initial,oeees,P:o,G:NONE,V:e,RF:s,S:s,NOM/LABEL-PRE + POST-SOLST/MED-CONT + RF:s + S:s,0.166,-0.652
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,6,Line-Initial,ocfhhy,P:o,G:f,V:o,RF:h,S:y,NOM/LABEL-PRE + PARA-START-ALT + NEUTRAL-NOM-V + BENCH-H-RF + SIMPLE-Y-S,0.148,3.068
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,7,Line-Initial,oees,P:o,G:NONE,V:e,RF:s,S:s,NOM/LABEL-PRE + POST-SOLST/MED-CONT + RF:s + S:s,0.166,-0.652
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,8,Line-Initial,okeeoly,P:o,G:k,V:e,RF:f,S:ly,NOM/LABEL-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:f + S:ly,1.429,-1.565
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,9,Line-Initial,odal,P:o,G:NONE,V:o,RF:c,S:al,NOM/LABEL-PRE + NEUTRAL-NOM-V + CORE-C-RF + NOM/LF-S,0.774,0.061
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,10,Line-Initial,aiinod,P:NONE,G:NONE,V:o,RF:c,S:NONE,NEUTRAL-NOM-V + CORE-C-RF,0.928,-0.819
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,11,Line-Initial,oteod,P:o,G:t,V:e,RF:c,S:NONE,NOM/LABEL-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + CORE-C-RF,-0.005,0.375
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,12,Line-Initial,yteod,P:y,G:t,V:e,RF:c,S:NONE,P:y + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + CORE-C-RF,-0.262,0.025
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,13,Line-Initial,okal,P:o,G:k,V:o,RF:k,S:al,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + NOM/LF-S,-0.565,-0.1
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,14,Line-Initial,ytaly,P:y,G:t,V:NONE,RF:t,S:ly,P:y + ROOT/OPENER-STEM + ROOT-HEAVY-RF + S:ly,1.416,-1.789
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,15,Line-Initial,oeeeos,P:o,G:NONE,V:e,RF:s,S:s,NOM/LABEL-PRE + POST-SOLST/MED-CONT + RF:s + S:s,0.166,-0.652
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,16,Line-Initial,oteofy,P:o,G:t,V:e,RF:f,S:y,NOM/LABEL-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + RF:f + SIMPLE-Y-S,0.484,0.129
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,17,Line-Initial,cheoepy,P:ch,G:p,V:e,RF:f,S:y,PROC/END-PRE + PARA-START-TAG + POST-SOLST/MED-CONT + RF:f + SIMPLE-Y-S,-0.207,2.054
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,18,Line-Initial,ykeedy,P:y,G:k,V:NONE,RF:k,S:edy,P:y + CORE-PROC-STEM + CORE-K-RF + FLUID-PROC-B,-1.809,-0.014
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,19,Line-Initial,oeeoly,P:o,G:NONE,V:e,RF:f,S:ly,NOM/LABEL-PRE + POST-SOLST/MED-CONT + RF:f + S:ly,1.982,-2.101
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,20,Line-Initial,okydy,P:o,G:k,V:o,RF:y,S:dy,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + RF:y + S:dy,1.454,-0.419
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,21,Line-Initial,okeey,P:o,G:k,V:e,RF:e,S:ey,NOM/LABEL-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + CONT-EY-S,-2.734,-0.016
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,22,Line-Initial,oiiny,P:o,G:NONE,V:o,RF:n,S:y,NOM/LABEL-PRE + NEUTRAL-NOM-V + RF:n + SIMPLE-Y-S,4.235,-1.883
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,23,Line-Initial,oeey,P:o,G:NONE,V:e,RF:e,S:ey,NOM/LABEL-PRE + POST-SOLST/MED-CONT + RF:e + CONT-EY-S,-2.181,-0.552
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,24,Line-Initial,okedy,P:o,G:k,V:o,RF:k,S:edy,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-1.229,0.323
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,25,Line-Initial,ypaim,P:y,G:p,V:a,RF:i,S:m,P:y + PARA-START-TAG + PRE-SOLST/LF-CLOSE + RF:i + S:m,2.538,1.6
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,26,Line-Initial,okalair,P:o,G:k,V:a,RF:i,S:r,NOM/LABEL-PRE + CORE-PROC-STEM + PRE-SOLST/LF-CLOSE + RF:i + S:r,0.025,-0.317
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,27,Line-Initial,oeeody,P:o,G:NONE,V:e,RF:e,S:ody,NOM/LABEL-PRE + POST-SOLST/MED-CONT + RF:e + S:ody,-1.171,-0.213
+Zodiac_PostSolstice_Libra_f72v1_Lz,f72v1,28,Line-Initial,okeol,P:o,G:k,V:e,RF:e,S:ol,NOM/LABEL-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + CURRIER-A-FRAME,-2.65,0.61
+Balneo_BlueWater_f75r_P1,f75r,1,Line-Initial,kchedykary,P:k,G:k,V:e,RF:k,S:ry,P:k + CORE-PROC-STEM + POST-SOLST/MED-CONT + CORE-K-RF + S:ry,0.572,0.53
+Balneo_BlueWater_f75r_P1,f75r,2,Line-Medial,okeey,P:o,G:k,V:e,RF:e,S:ey,NOM/LABEL-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + CONT-EY-S,-2.734,-0.016
+Balneo_BlueWater_f75r_P1,f75r,3,Line-Medial,qokar,P:qo,G:k,V:o,RF:k,S:ar,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + REPEAT/LF-S,-1.861,0.653
+Balneo_BlueWater_f75r_P1,f75r,4,Line-Medial,shyk,P:sh,G:k,V:NONE,RF:k,S:NONE,PROC-VAR-PRE + CORE-PROC-STEM + CORE-K-RF,-1.772,-0.132
+Balneo_BlueWater_f75r_P1,f75r,5,Line-Medial,chedy,P:ch,G:NONE,V:NONE,RF:h,S:edy,PROC/END-PRE + BENCH-H-RF + FLUID-PROC-B,-1.547,-0.274
+Balneo_BlueWater_f75r_P1,f75r,6,Line-Medial,qotar,P:qo,G:t,V:o,RF:t,S:ar,FLUID/BATH-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + ROOT-HEAVY-RF + REPEAT/LF-S,-1.022,0.894
+Balneo_BlueWater_f75r_P1,f75r,7,Line-Final,shedy,P:sh,G:NONE,V:NONE,RF:h,S:edy,PROC-VAR-PRE + BENCH-H-RF + FLUID-PROC-B,-2.063,0.723
+Balneo_BlueWater_f75r_P1,f75r,8,Line-Initial,dain,P:d,G:NONE,V:a,RF:a,S:in,MEDIAL-LINK-PRE + PRE-SOLST/LF-CLOSE + RF:a + S:in,2.179,-1.53
+Balneo_BlueWater_f75r_P1,f75r,9,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,10,Line-Medial,ly,P:NONE,G:NONE,V:NONE,RF:y,S:NONE,RF:y,1.307,-1.965
+Balneo_BlueWater_f75r_P1,f75r,11,Line-Medial,ssheol,P:NONE,G:NONE,V:e,RF:e,S:ol,POST-SOLST/MED-CONT + RF:e + CURRIER-A-FRAME,-2.012,-0.315
+Balneo_BlueWater_f75r_P1,f75r,12,Line-Medial,qolchhdy,P:qo,G:NONE,V:NONE,RF:h,S:dy,FLUID/BATH-PRE + BENCH-H-RF + S:dy,-0.71,0.374
+Balneo_BlueWater_f75r_P1,f75r,13,Line-Medial,chedykar,P:ch,G:k,V:e,RF:k,S:ar,PROC/END-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + CORE-K-RF + REPEAT/LF-S,-2.2,-0.151
+Balneo_BlueWater_f75r_P1,f75r,14,Line-Medial,chekeedy,P:ch,G:k,V:e,RF:k,S:edy,PROC/END-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + CORE-K-RF + FLUID-PROC-B,-2.365,-0.1
+Balneo_BlueWater_f75r_P1,f75r,15,Line-Final,ror,P:NONE,G:NONE,V:o,RF:o,S:r,NEUTRAL-NOM-V + RF:o + S:r,0.461,-0.792
+Balneo_BlueWater_f75r_P1,f75r,16,Line-Initial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,17,Line-Medial,chal,P:ch,G:NONE,V:NONE,RF:h,S:al,PROC/END-PRE + BENCH-H-RF + NOM/LF-S,-0.883,-0.697
+Balneo_BlueWater_f75r_P1,f75r,18,Line-Medial,orchey,P:o,G:NONE,V:o,RF:h,S:ey,NOM/LABEL-PRE + NEUTRAL-NOM-V + BENCH-H-RF + CONT-EY-S,-1.177,-0.41
+Balneo_BlueWater_f75r_P1,f75r,19,Line-Medial,qey,P:NONE,G:NONE,V:e,RF:e,S:y,POST-SOLST/MED-CONT + RF:e + SIMPLE-Y-S,-0.672,-0.731
+Balneo_BlueWater_f75r_P1,f75r,20,Line-Medial,kain,P:k,G:k,V:a,RF:a,S:in,P:k + CORE-PROC-STEM + PRE-SOLST/LF-CLOSE + RF:a + S:in,0.467,-0.352
+Balneo_BlueWater_f75r_P1,f75r,21,Line-Medial,sheeky,P:sh,G:k,V:e,RF:e,S:y,PROC-VAR-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + SIMPLE-Y-S,-2.263,0.641
+Balneo_BlueWater_f75r_P1,f75r,22,Line-Medial,ltain,P:NONE,G:t,V:NONE,RF:t,S:ain,ROOT/OPENER-STEM + ROOT-HEAVY-RF + S:ain,-0.23,-0.638
+Balneo_BlueWater_f75r_P1,f75r,23,Line-Medial,olkar,P:o,G:k,V:o,RF:k,S:ar,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + REPEAT/LF-S,-1.065,0.272
+Balneo_BlueWater_f75r_P1,f75r,24,Line-Final,or,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Balneo_BlueWater_f75r_P1,f75r,25,Line-Initial,dackhy,P:d,G:k,V:a,RF:k,S:y,MEDIAL-LINK-PRE + CORE-PROC-STEM + PRE-SOLST/LF-CLOSE + CORE-K-RF + SIMPLE-Y-S,0.83,-0.476
+Balneo_BlueWater_f75r_P1,f75r,26,Line-Medial,lkamo,P:NONE,G:k,V:o,RF:o,S:NONE,CORE-PROC-STEM + NEUTRAL-NOM-V + RF:o,0.111,-0.826
+Balneo_BlueWater_f75r_P1,f75r,27,Line-Medial,ykeey,P:y,G:k,V:e,RF:e,S:ey,P:y + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + CONT-EY-S,-2.991,-0.365
+Balneo_BlueWater_f75r_P1,f75r,28,Line-Medial,lshey,P:NONE,G:NONE,V:NONE,RF:h,S:ey,BENCH-H-RF + CONT-EY-S,-1.413,-0.787
+Balneo_BlueWater_f75r_P1,f75r,29,Line-Medial,kal,P:k,G:k,V:a,RF:a,S:l,P:k + CORE-PROC-STEM + PRE-SOLST/LF-CLOSE + RF:a + S:l,0.576,0.008
+Balneo_BlueWater_f75r_P1,f75r,30,Line-Medial,dy,P:NONE,G:NONE,V:NONE,RF:y,S:NONE,RF:y,1.307,-1.965
+Balneo_BlueWater_f75r_P1,f75r,31,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,32,Line-Medial,ok,P:NONE,G:k,V:o,RF:k,S:NONE,CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF,-0.411,-0.98
+Balneo_BlueWater_f75r_P1,f75r,33,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,34,Line-Final,qokeedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Balneo_BlueWater_f75r_P1,f75r,35,Line-Initial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,36,Line-Medial,kar,P:k,G:k,V:a,RF:a,S:r,P:k + CORE-PROC-STEM + PRE-SOLST/LF-CLOSE + RF:a + S:r,0.153,0.141
+Balneo_BlueWater_f75r_P1,f75r,37,Line-Medial,chey,P:ch,G:NONE,V:NONE,RF:h,S:ey,PROC/END-PRE + BENCH-H-RF + CONT-EY-S,-1.935,-0.948
+Balneo_BlueWater_f75r_P1,f75r,38,Line-Medial,ckhey,P:NONE,G:k,V:NONE,RF:h,S:ey,CORE-PROC-STEM + BENCH-H-RF + CONT-EY-S,-1.966,-0.25
+Balneo_BlueWater_f75r_P1,f75r,39,Line-Medial,r,P:NONE,G:NONE,V:NONE,RF:f,S:NONE,RF:f,0.793,-1.503
+Balneo_BlueWater_f75r_P1,f75r,40,Line-Medial,ain,P:NONE,G:NONE,V:a,RF:i,S:n,PRE-SOLST/LF-CLOSE + RF:i + S:n,1.726,-3.02
+Balneo_BlueWater_f75r_P1,f75r,41,Line-Medial,ol,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Balneo_BlueWater_f75r_P1,f75r,42,Line-Medial,olsheedy,P:o,G:NONE,V:o,RF:h,S:edy,NOM/LABEL-PRE + NEUTRAL-NOM-V + BENCH-H-RF + FLUID-PROC-B,-0.789,0.264
+Balneo_BlueWater_f75r_P1,f75r,43,Line-Medial,qokeey,P:qo,G:k,V:e,RF:e,S:ey,FLUID/BATH-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + CONT-EY-S,-3.53,0.365
+Balneo_BlueWater_f75r_P1,f75r,44,Line-Final,qoky,P:qo,G:k,V:o,RF:o,S:y,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + RF:o + SIMPLE-Y-S,-0.468,0.393
+Balneo_BlueWater_f75r_P1,f75r,45,Line-Initial,pcheykeeor,P:p,G:k,V:e,RF:e,S:or,P:p + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + CURRIER-A-ALT,-2.297,5.134
+Balneo_BlueWater_f75r_P1,f75r,46,Line-Medial,olky,P:o,G:k,V:o,RF:f,S:y,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + RF:f + SIMPLE-Y-S,0.778,-0.14
+Balneo_BlueWater_f75r_P1,f75r,47,Line-Medial,dar,P:d,G:NONE,V:a,RF:a,S:r,MEDIAL-LINK-PRE + PRE-SOLST/LF-CLOSE + RF:a + S:r,1.865,-1.037
+Balneo_BlueWater_f75r_P1,f75r,48,Line-Medial,okey,P:o,G:k,V:o,RF:k,S:ey,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + CONT-EY-S,-1.618,-0.351
+Balneo_BlueWater_f75r_P1,f75r,49,Line-Medial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,50,Line-Medial,chcthy,P:ch,G:t,V:NONE,RF:t,S:y,PROC/END-PRE + ROOT/OPENER-STEM + ROOT-HEAVY-RF + SIMPLE-Y-S,-0.114,-0.438
+Balneo_BlueWater_f75r_P1,f75r,51,Line-Medial,qokeedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Balneo_BlueWater_f75r_P1,f75r,52,Line-Final,qoky,P:qo,G:k,V:o,RF:o,S:y,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + RF:o + SIMPLE-Y-S,-0.468,0.393
+Balneo_BlueWater_f75r_P1,f75r,53,Line-Initial,pchedy,P:p,G:p,V:NONE,RF:h,S:edy,P:p + PARA-START-TAG + BENCH-H-RF + FLUID-PROC-B,-1.714,8.111
+Balneo_BlueWater_f75r_P1,f75r,54,Line-Medial,qokshdy,P:qo,G:k,V:NONE,RF:h,S:dy,FLUID/BATH-PRE + CORE-PROC-STEM + BENCH-H-RF + S:dy,-1.263,0.911
+Balneo_BlueWater_f75r_P1,f75r,55,Line-Medial,ytain,P:y,G:t,V:NONE,RF:t,S:ain,P:y + ROOT/OPENER-STEM + ROOT-HEAVY-RF + S:ain,-0.573,-0.599
+Balneo_BlueWater_f75r_P1,f75r,56,Line-Medial,chedy,P:ch,G:NONE,V:NONE,RF:h,S:edy,PROC/END-PRE + BENCH-H-RF + FLUID-PROC-B,-1.547,-0.274
+Balneo_BlueWater_f75r_P1,f75r,57,Line-Medial,qokar,P:qo,G:k,V:o,RF:k,S:ar,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + REPEAT/LF-S,-1.861,0.653
+Balneo_BlueWater_f75r_P1,f75r,58,Line-Medial,chy,P:NONE,G:NONE,V:NONE,RF:h,S:y,BENCH-H-RF + SIMPLE-Y-S,0.01,-0.578
+Balneo_BlueWater_f75r_P1,f75r,59,Line-Medial,lol,P:NONE,G:NONE,V:o,RF:o,S:l,NEUTRAL-NOM-V + RF:o + S:l,0.884,-0.924
+Balneo_BlueWater_f75r_P1,f75r,60,Line-Medial,chedy,P:ch,G:NONE,V:NONE,RF:h,S:edy,PROC/END-PRE + BENCH-H-RF + FLUID-PROC-B,-1.547,-0.274
+Balneo_BlueWater_f75r_P1,f75r,61,Line-Final,qoky,P:qo,G:k,V:o,RF:o,S:y,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + RF:o + SIMPLE-Y-S,-0.468,0.393
+Balneo_BlueWater_f75r_P1,f75r,62,Line-Initial,sor,P:NONE,G:NONE,V:o,RF:o,S:r,NEUTRAL-NOM-V + RF:o + S:r,0.461,-0.792
+Balneo_BlueWater_f75r_P1,f75r,63,Line-Medial,chey,P:ch,G:NONE,V:NONE,RF:h,S:ey,PROC/END-PRE + BENCH-H-RF + CONT-EY-S,-1.935,-0.948
+Balneo_BlueWater_f75r_P1,f75r,64,Line-Medial,qokardy,P:qo,G:k,V:a,RF:f,S:dy,FLUID/BATH-PRE + CORE-PROC-STEM + PRE-SOLST/LF-CLOSE + RF:f + S:dy,0.626,0.139
+Balneo_BlueWater_f75r_P1,f75r,65,Line-Medial,dsheckhy,P:d,G:k,V:e,RF:k,S:y,MEDIAL-LINK-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + CORE-K-RF + SIMPLE-Y-S,-0.352,-0.064
+Balneo_BlueWater_f75r_P1,f75r,66,Line-Medial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,67,Line-Medial,chckhy,P:ch,G:k,V:NONE,RF:k,S:y,PROC/END-PRE + CORE-PROC-STEM + CORE-K-RF + SIMPLE-Y-S,-0.953,-0.68
+Balneo_BlueWater_f75r_P1,f75r,68,Line-Medial,lshedy,P:NONE,G:NONE,V:NONE,RF:h,S:edy,BENCH-H-RF + FLUID-PROC-B,-1.025,-0.113
+Balneo_BlueWater_f75r_P1,f75r,69,Line-Final,okeedy,P:o,G:k,V:o,RF:k,S:edy,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-1.229,0.323
+Balneo_BlueWater_f75r_P1,f75r,70,Line-Initial,qokchdy,P:qo,G:k,V:NONE,RF:h,S:dy,FLUID/BATH-PRE + CORE-PROC-STEM + BENCH-H-RF + S:dy,-1.263,0.911
+Balneo_BlueWater_f75r_P1,f75r,71,Line-Medial,chcthy,P:ch,G:t,V:NONE,RF:t,S:y,PROC/END-PRE + ROOT/OPENER-STEM + ROOT-HEAVY-RF + SIMPLE-Y-S,-0.114,-0.438
+Balneo_BlueWater_f75r_P1,f75r,72,Line-Medial,lo,P:NONE,G:NONE,V:o,RF:o,S:NONE,NEUTRAL-NOM-V + RF:o,0.664,-1.363
+Balneo_BlueWater_f75r_P1,f75r,73,Line-Medial,qokedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Balneo_BlueWater_f75r_P1,f75r,74,Line-Medial,qokan,P:qo,G:k,V:a,RF:a,S:n,FLUID/BATH-PRE + CORE-PROC-STEM + PRE-SOLST/LF-CLOSE + RF:a + S:n,1.036,-1.849
+Balneo_BlueWater_f75r_P1,f75r,75,Line-Medial,checkhy,P:ch,G:k,V:e,RF:k,S:y,PROC/END-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + CORE-K-RF + SIMPLE-Y-S,-1.331,-0.565
+Balneo_BlueWater_f75r_P1,f75r,76,Line-Medial,qokar,P:qo,G:k,V:o,RF:k,S:ar,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + REPEAT/LF-S,-1.861,0.653
+Balneo_BlueWater_f75r_P1,f75r,77,Line-Medial,olchedy,P:o,G:NONE,V:o,RF:h,S:edy,NOM/LABEL-PRE + NEUTRAL-NOM-V + BENCH-H-RF + FLUID-PROC-B,-0.789,0.264
+Balneo_BlueWater_f75r_P1,f75r,78,Line-Final,sal,P:NONE,G:NONE,V:a,RF:a,S:l,PRE-SOLST/LF-CLOSE + RF:a + S:l,1.832,-1.509
+Balneo_BlueWater_f75r_P1,f75r,79,Line-Initial,dshor,P:d,G:NONE,V:NONE,RF:h,S:or,MEDIAL-LINK-PRE + BENCH-H-RF + CURRIER-A-ALT,-0.319,0.021
+Balneo_BlueWater_f75r_P1,f75r,80,Line-Medial,qotar,P:qo,G:t,V:o,RF:t,S:ar,FLUID/BATH-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + ROOT-HEAVY-RF + REPEAT/LF-S,-1.022,0.894
+Balneo_BlueWater_f75r_P1,f75r,81,Line-Medial,chdy,P:ch,G:NONE,V:NONE,RF:h,S:dy,PROC/END-PRE + BENCH-H-RF + S:dy,-0.35,-0.556
+Balneo_BlueWater_f75r_P1,f75r,82,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,83,Line-Medial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,84,Line-Medial,chckhy,P:ch,G:k,V:NONE,RF:k,S:y,PROC/END-PRE + CORE-PROC-STEM + CORE-K-RF + SIMPLE-Y-S,-0.953,-0.68
+Balneo_BlueWater_f75r_P1,f75r,85,Line-Medial,dy,P:NONE,G:NONE,V:NONE,RF:y,S:NONE,RF:y,1.307,-1.965
+Balneo_BlueWater_f75r_P1,f75r,86,Line-Medial,otey,P:o,G:t,V:o,RF:t,S:ey,NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + ROOT-HEAVY-RF + CONT-EY-S,-0.779,-0.109
+Balneo_BlueWater_f75r_P1,f75r,87,Line-Medial,tedy,P:t,G:t,V:e,RF:e,S:dy,P:t + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + RF:e + S:dy,-0.996,1.53
+Balneo_BlueWater_f75r_P1,f75r,88,Line-Final,lchedy,P:NONE,G:NONE,V:NONE,RF:h,S:edy,BENCH-H-RF + FLUID-PROC-B,-1.025,-0.113
+Balneo_BlueWater_f75r_P1,f75r,89,Line-Initial,qokeedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Balneo_BlueWater_f75r_P1,f75r,90,Line-Medial,qokair,P:qo,G:k,V:a,RF:i,S:r,FLUID/BATH-PRE + CORE-PROC-STEM + PRE-SOLST/LF-CLOSE + RF:i + S:r,-0.772,0.063
+Balneo_BlueWater_f75r_P1,f75r,91,Line-Medial,oly,P:o,G:NONE,V:o,RF:f,S:y,NOM/LABEL-PRE + NEUTRAL-NOM-V + RF:f + SIMPLE-Y-S,1.331,-0.676
+Balneo_BlueWater_f75r_P1,f75r,92,Line-Medial,qokeedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Balneo_BlueWater_f75r_P1,f75r,93,Line-Medial,dy,P:NONE,G:NONE,V:NONE,RF:y,S:NONE,RF:y,1.307,-1.965
+Balneo_BlueWater_f75r_P1,f75r,94,Line-Medial,qokal,P:qo,G:k,V:o,RF:k,S:al,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + NOM/LF-S,-1.362,0.281
+Balneo_BlueWater_f75r_P1,f75r,95,Line-Medial,okar,P:o,G:k,V:o,RF:k,S:ar,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + REPEAT/LF-S,-1.065,0.272
+Balneo_BlueWater_f75r_P1,f75r,96,Line-Medial,shedy,P:sh,G:NONE,V:NONE,RF:h,S:edy,PROC-VAR-PRE + BENCH-H-RF + FLUID-PROC-B,-2.063,0.723
+Balneo_BlueWater_f75r_P1,f75r,97,Line-Medial,dor,P:d,G:NONE,V:o,RF:o,S:r,MEDIAL-LINK-PRE + NEUTRAL-NOM-V + RF:o + S:r,0.917,-0.453
+Balneo_BlueWater_f75r_P1,f75r,98,Line-Final,chekam,P:ch,G:k,V:e,RF:k,S:am,PROC/END-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + CORE-K-RF + LINE-FINAL-AM,1.297,-1.865
+Balneo_BlueWater_f75r_P1,f75r,99,Line-Initial,ssheckhy,P:NONE,G:k,V:e,RF:k,S:y,CORE-PROC-STEM + POST-SOLST/MED-CONT + CORE-K-RF + SIMPLE-Y-S,-0.808,-0.403
+Balneo_BlueWater_f75r_P1,f75r,100,Line-Medial,qokal,P:qo,G:k,V:o,RF:k,S:al,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + NOM/LF-S,-1.362,0.281
+Balneo_BlueWater_f75r_P1,f75r,101,Line-Medial,oly,P:o,G:NONE,V:o,RF:f,S:y,NOM/LABEL-PRE + NEUTRAL-NOM-V + RF:f + SIMPLE-Y-S,1.331,-0.676
+Balneo_BlueWater_f75r_P1,f75r,102,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,103,Line-Medial,r,P:NONE,G:NONE,V:NONE,RF:f,S:NONE,RF:f,0.793,-1.503
+Balneo_BlueWater_f75r_P1,f75r,104,Line-Medial,ol,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Balneo_BlueWater_f75r_P1,f75r,105,Line-Medial,cheey,P:ch,G:NONE,V:e,RF:e,S:ey,PROC/END-PRE + POST-SOLST/MED-CONT + RF:e + CONT-EY-S,-2.617,-1.102
+Balneo_BlueWater_f75r_P1,f75r,106,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,107,Line-Medial,dy,P:NONE,G:NONE,V:NONE,RF:y,S:NONE,RF:y,1.307,-1.965
+Balneo_BlueWater_f75r_P1,f75r,108,Line-Medial,olshedy,P:o,G:NONE,V:o,RF:h,S:edy,NOM/LABEL-PRE + NEUTRAL-NOM-V + BENCH-H-RF + FLUID-PROC-B,-0.789,0.264
+Balneo_BlueWater_f75r_P1,f75r,109,Line-Final,qoky,P:qo,G:k,V:o,RF:o,S:y,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + RF:o + SIMPLE-Y-S,-0.468,0.393
+Balneo_BlueWater_f75r_P1,f75r,110,Line-Initial,pchedy,P:p,G:p,V:NONE,RF:h,S:edy,P:p + PARA-START-TAG + BENCH-H-RF + FLUID-PROC-B,-1.714,8.111
+Balneo_BlueWater_f75r_P1,f75r,111,Line-Medial,keedy,P:k,G:k,V:e,RF:e,S:edy,P:k + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + FLUID-PROC-B,-2.962,1.251
+Balneo_BlueWater_f75r_P1,f75r,112,Line-Medial,qokedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Balneo_BlueWater_f75r_P1,f75r,113,Line-Medial,qokedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Balneo_BlueWater_f75r_P1,f75r,114,Line-Medial,qokedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Balneo_BlueWater_f75r_P1,f75r,115,Line-Medial,qokedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Balneo_BlueWater_f75r_P1,f75r,116,Line-Medial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,117,Line-Final,olshedy,P:o,G:NONE,V:o,RF:h,S:edy,NOM/LABEL-PRE + NEUTRAL-NOM-V + BENCH-H-RF + FLUID-PROC-B,-0.789,0.264
+Balneo_BlueWater_f75r_P1,f75r,118,Line-Initial,sain,P:NONE,G:NONE,V:a,RF:a,S:in,PRE-SOLST/LF-CLOSE + RF:a + S:in,1.722,-1.869
+Balneo_BlueWater_f75r_P1,f75r,119,Line-Medial,al,P:NONE,G:NONE,V:a,RF:f,S:NONE,PRE-SOLST/LF-CLOSE + RF:f,1.597,-1.799
+Balneo_BlueWater_f75r_P1,f75r,120,Line-Medial,keishy,P:k,G:k,V:e,RF:s,S:y,P:k + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:s + SIMPLE-Y-S,-0.904,0.638
+Balneo_BlueWater_f75r_P1,f75r,121,Line-Medial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,122,Line-Medial,dy,P:NONE,G:NONE,V:NONE,RF:y,S:NONE,RF:y,1.307,-1.965
+Balneo_BlueWater_f75r_P1,f75r,123,Line-Medial,olshedy,P:o,G:NONE,V:o,RF:h,S:edy,NOM/LABEL-PRE + NEUTRAL-NOM-V + BENCH-H-RF + FLUID-PROC-B,-0.789,0.264
+Balneo_BlueWater_f75r_P1,f75r,124,Line-Medial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,125,Line-Medial,chckhy,P:ch,G:k,V:NONE,RF:k,S:y,PROC/END-PRE + CORE-PROC-STEM + CORE-K-RF + SIMPLE-Y-S,-0.953,-0.68
+Balneo_BlueWater_f75r_P1,f75r,126,Line-Medial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,127,Line-Medial,otar,P:o,G:t,V:o,RF:t,S:ar,NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + ROOT-HEAVY-RF + REPEAT/LF-S,-0.226,0.513
+Balneo_BlueWater_f75r_P1,f75r,128,Line-Final,aly,P:NONE,G:NONE,V:a,RF:f,S:y,PRE-SOLST/LF-CLOSE + RF:f + SIMPLE-Y-S,1.899,-1.349
+Balneo_BlueWater_f75r_P1,f75r,129,Line-Initial,sain,P:NONE,G:NONE,V:a,RF:a,S:in,PRE-SOLST/LF-CLOSE + RF:a + S:in,1.722,-1.869
+Balneo_BlueWater_f75r_P1,f75r,130,Line-Medial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,131,Line-Medial,qolkeeoly,P:qo,G:k,V:e,RF:f,S:ly,FLUID/BATH-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:f + S:ly,0.633,-1.184
+Balneo_BlueWater_f75r_P1,f75r,132,Line-Medial,saiin,P:NONE,G:NONE,V:a,RF:a,S:in,PRE-SOLST/LF-CLOSE + RF:a + S:in,1.722,-1.869
+Balneo_BlueWater_f75r_P1,f75r,133,Line-Medial,chedy,P:ch,G:NONE,V:NONE,RF:h,S:edy,PROC/END-PRE + BENCH-H-RF + FLUID-PROC-B,-1.547,-0.274
+Balneo_BlueWater_f75r_P1,f75r,134,Line-Medial,sol,P:NONE,G:NONE,V:o,RF:o,S:l,NEUTRAL-NOM-V + RF:o + S:l,0.884,-0.924
+Balneo_BlueWater_f75r_P1,f75r,135,Line-Medial,or,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Balneo_BlueWater_f75r_P1,f75r,136,Line-Medial,shedy,P:sh,G:NONE,V:NONE,RF:h,S:edy,PROC-VAR-PRE + BENCH-H-RF + FLUID-PROC-B,-2.063,0.723
+Balneo_BlueWater_f75r_P1,f75r,137,Line-Medial,okchdy,P:o,G:k,V:NONE,RF:h,S:dy,NOM/LABEL-PRE + CORE-PROC-STEM + BENCH-H-RF + S:dy,-0.467,0.53
+Balneo_BlueWater_f75r_P1,f75r,138,Line-Final,qoky,P:qo,G:k,V:o,RF:o,S:y,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + RF:o + SIMPLE-Y-S,-0.468,0.393
+Balneo_BlueWater_f75r_P1,f75r,139,Line-Initial,dshedy,P:d,G:NONE,V:NONE,RF:h,S:edy,MEDIAL-LINK-PRE + BENCH-H-RF + FLUID-PROC-B,-0.569,0.226
+Balneo_BlueWater_f75r_P1,f75r,140,Line-Medial,qokar,P:qo,G:k,V:o,RF:k,S:ar,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + REPEAT/LF-S,-1.861,0.653
+Balneo_BlueWater_f75r_P1,f75r,141,Line-Medial,sheedy,P:sh,G:NONE,V:NONE,RF:h,S:edy,PROC-VAR-PRE + BENCH-H-RF + FLUID-PROC-B,-2.063,0.723
+Balneo_BlueWater_f75r_P1,f75r,142,Line-Medial,lch,P:NONE,G:NONE,V:NONE,RF:h,S:NONE,BENCH-H-RF,-0.293,-1.028
+Balneo_BlueWater_f75r_P1,f75r,143,Line-Medial,shokain,P:sh,G:k,V:o,RF:k,S:ain,PROC-VAR-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.786,-0.055
+Balneo_BlueWater_f75r_P1,f75r,144,Line-Medial,chy,P:NONE,G:NONE,V:NONE,RF:h,S:y,BENCH-H-RF + SIMPLE-Y-S,0.01,-0.578
+Balneo_BlueWater_f75r_P1,f75r,145,Line-Medial,okshedy,P:o,G:k,V:NONE,RF:h,S:edy,NOM/LABEL-PRE + CORE-PROC-STEM + BENCH-H-RF + FLUID-PROC-B,-1.664,0.812
+Balneo_BlueWater_f75r_P1,f75r,146,Line-Medial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,147,Line-Final,chedy,P:ch,G:NONE,V:NONE,RF:h,S:edy,PROC/END-PRE + BENCH-H-RF + FLUID-PROC-B,-1.547,-0.274
+Balneo_BlueWater_f75r_P1,f75r,148,Line-Initial,pchedar,P:p,G:p,V:e,RF:c,S:ar,P:p + PARA-START-TAG + POST-SOLST/MED-CONT + CORE-C-RF + REPEAT/LF-S,-1.028,8.395
+Balneo_BlueWater_f75r_P1,f75r,149,Line-Medial,shepchy,P:sh,G:p,V:e,RF:c,S:y,PROC-VAR-PRE + PARA-START-TAG + POST-SOLST/MED-CONT + CORE-C-RF + SIMPLE-Y-S,-0.91,3.748
+Balneo_BlueWater_f75r_P1,f75r,150,Line-Medial,lshedary,P:NONE,G:NONE,V:e,RF:c,S:ry,POST-SOLST/MED-CONT + CORE-C-RF + S:ry,2.614,-0.29
+Balneo_BlueWater_f75r_P1,f75r,151,Line-Medial,dal,P:d,G:NONE,V:a,RF:a,S:l,MEDIAL-LINK-PRE + PRE-SOLST/LF-CLOSE + RF:a + S:l,2.288,-1.17
+Balneo_BlueWater_f75r_P1,f75r,152,Line-Medial,shal,P:sh,G:NONE,V:NONE,RF:h,S:al,PROC-VAR-PRE + BENCH-H-RF + NOM/LF-S,-1.399,0.3
+Balneo_BlueWater_f75r_P1,f75r,153,Line-Medial,shy,P:NONE,G:NONE,V:NONE,RF:h,S:y,BENCH-H-RF + SIMPLE-Y-S,0.01,-0.578
+Balneo_BlueWater_f75r_P1,f75r,154,Line-Medial,kol,P:k,G:k,V:o,RF:o,S:l,P:k + CORE-PROC-STEM + NEUTRAL-NOM-V + RF:o + S:l,-0.371,0.593
+Balneo_BlueWater_f75r_P1,f75r,155,Line-Medial,shedy,P:sh,G:NONE,V:NONE,RF:h,S:edy,PROC-VAR-PRE + BENCH-H-RF + FLUID-PROC-B,-2.063,0.723
+Balneo_BlueWater_f75r_P1,f75r,156,Line-Final,qokam,P:qo,G:k,V:o,RF:k,S:am,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + LINE-FINAL-AM,1.637,-1.061
+Balneo_BlueWater_f75r_P1,f75r,157,Line-Initial,sol,P:NONE,G:NONE,V:o,RF:o,S:l,NEUTRAL-NOM-V + RF:o + S:l,0.884,-0.924
+Balneo_BlueWater_f75r_P1,f75r,158,Line-Medial,sheedy,P:sh,G:NONE,V:NONE,RF:h,S:edy,PROC-VAR-PRE + BENCH-H-RF + FLUID-PROC-B,-2.063,0.723
+Balneo_BlueWater_f75r_P1,f75r,159,Line-Medial,qol,P:NONE,G:NONE,V:o,RF:o,S:l,NEUTRAL-NOM-V + RF:o + S:l,0.884,-0.924
+Balneo_BlueWater_f75r_P1,f75r,160,Line-Medial,shedy,P:sh,G:NONE,V:NONE,RF:h,S:edy,PROC-VAR-PRE + BENCH-H-RF + FLUID-PROC-B,-2.063,0.723
+Balneo_BlueWater_f75r_P1,f75r,161,Line-Medial,qol,P:NONE,G:NONE,V:o,RF:o,S:l,NEUTRAL-NOM-V + RF:o + S:l,0.884,-0.924
+Balneo_BlueWater_f75r_P1,f75r,162,Line-Medial,otain,P:o,G:t,V:o,RF:t,S:ain,NOM/LABEL-PRE + ROOT/OPENER-STEM + NEUTRAL-NOM-V + ROOT-HEAVY-RF + S:ain,0.006,-0.262
+Balneo_BlueWater_f75r_P1,f75r,163,Line-Medial,char,P:ch,G:NONE,V:NONE,RF:h,S:ar,PROC/END-PRE + BENCH-H-RF + REPEAT/LF-S,-1.382,-0.326
+Balneo_BlueWater_f75r_P1,f75r,164,Line-Medial,sar,P:NONE,G:NONE,V:a,RF:a,S:r,PRE-SOLST/LF-CLOSE + RF:a + S:r,1.408,-1.376
+Balneo_BlueWater_f75r_P1,f75r,165,Line-Final,oly,P:o,G:NONE,V:o,RF:f,S:y,NOM/LABEL-PRE + NEUTRAL-NOM-V + RF:f + SIMPLE-Y-S,1.331,-0.676
+Balneo_BlueWater_f75r_P1,f75r,166,Line-Initial,qokshedy,P:qo,G:k,V:NONE,RF:h,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + BENCH-H-RF + FLUID-PROC-B,-2.46,1.193
+Balneo_BlueWater_f75r_P1,f75r,167,Line-Medial,qol,P:NONE,G:NONE,V:o,RF:o,S:l,NEUTRAL-NOM-V + RF:o + S:l,0.884,-0.924
+Balneo_BlueWater_f75r_P1,f75r,168,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,169,Line-Medial,qoky,P:qo,G:k,V:o,RF:o,S:y,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + RF:o + SIMPLE-Y-S,-0.468,0.393
+Balneo_BlueWater_f75r_P1,f75r,170,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,171,Line-Medial,ithey,P:NONE,G:t,V:NONE,RF:h,S:ey,ROOT/OPENER-STEM + BENCH-H-RF + CONT-EY-S,-1.56,-0.108
+Balneo_BlueWater_f75r_P1,f75r,172,Line-Medial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,173,Line-Final,ar,P:NONE,G:NONE,V:a,RF:f,S:NONE,PRE-SOLST/LF-CLOSE + RF:f,1.597,-1.799
+Balneo_BlueWater_f75r_P1,f75r,174,Line-Initial,ry,P:NONE,G:NONE,V:NONE,RF:y,S:NONE,RF:y,1.307,-1.965
+Balneo_BlueWater_f75r_P1,f75r,175,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,176,Line-Medial,qor,P:NONE,G:NONE,V:o,RF:o,S:r,NEUTRAL-NOM-V + RF:o + S:r,0.461,-0.792
+Balneo_BlueWater_f75r_P1,f75r,177,Line-Medial,chey,P:ch,G:NONE,V:NONE,RF:h,S:ey,PROC/END-PRE + BENCH-H-RF + CONT-EY-S,-1.935,-0.948
+Balneo_BlueWater_f75r_P1,f75r,178,Line-Medial,lchey,P:NONE,G:NONE,V:NONE,RF:h,S:ey,BENCH-H-RF + CONT-EY-S,-1.413,-0.787
+Balneo_BlueWater_f75r_P1,f75r,179,Line-Medial,lo,P:NONE,G:NONE,V:o,RF:o,S:NONE,NEUTRAL-NOM-V + RF:o,0.664,-1.363
+Balneo_BlueWater_f75r_P1,f75r,180,Line-Medial,ydain,P:y,G:NONE,V:NONE,RF:c,S:ain,P:y + CORE-C-RF + S:ain,-0.073,-0.679
+Balneo_BlueWater_f75r_P1,f75r,181,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,182,Line-Final,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,183,Line-Initial,oqokain,P:o,G:k,V:o,RF:k,S:ain,NOM/LABEL-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-0.833,-0.503
+Balneo_BlueWater_f75r_P1,f75r,184,Line-Medial,chey,P:ch,G:NONE,V:NONE,RF:h,S:ey,PROC/END-PRE + BENCH-H-RF + CONT-EY-S,-1.935,-0.948
+Balneo_BlueWater_f75r_P1,f75r,185,Line-Medial,qckhsy,P:NONE,G:k,V:NONE,RF:s,S:y,CORE-PROC-STEM + RF:s + SIMPLE-Y-S,0.176,-0.457
+Balneo_BlueWater_f75r_P1,f75r,186,Line-Medial,or,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Balneo_BlueWater_f75r_P1,f75r,187,Line-Medial,ysheor,P:y,G:NONE,V:e,RF:e,S:or,P:y + POST-SOLST/MED-CONT + RF:e + CURRIER-A-ALT,-1.801,-0.432
+Balneo_BlueWater_f75r_P1,f75r,188,Line-Medial,ol,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Balneo_BlueWater_f75r_P1,f75r,189,Line-Medial,lor,P:NONE,G:NONE,V:o,RF:o,S:r,NEUTRAL-NOM-V + RF:o + S:r,0.461,-0.792
+Balneo_BlueWater_f75r_P1,f75r,190,Line-Final,am,P:NONE,G:NONE,V:a,RF:m,S:NONE,PRE-SOLST/LF-CLOSE + RF:m,4.675,-2.601
+Balneo_BlueWater_f75r_P1,f75r,191,Line-Initial,odar,P:o,G:NONE,V:o,RF:c,S:ar,NOM/LABEL-PRE + NEUTRAL-NOM-V + CORE-C-RF + REPEAT/LF-S,0.274,0.433
+Balneo_BlueWater_f75r_P1,f75r,192,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,193,Line-Medial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,194,Line-Medial,chedy,P:ch,G:NONE,V:NONE,RF:h,S:edy,PROC/END-PRE + BENCH-H-RF + FLUID-PROC-B,-1.547,-0.274
+Balneo_BlueWater_f75r_P1,f75r,195,Line-Medial,or,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Balneo_BlueWater_f75r_P1,f75r,196,Line-Medial,shey,P:sh,G:NONE,V:NONE,RF:h,S:ey,PROC-VAR-PRE + BENCH-H-RF + CONT-EY-S,-2.451,0.049
+Balneo_BlueWater_f75r_P1,f75r,197,Line-Medial,kar,P:k,G:k,V:a,RF:a,S:r,P:k + CORE-PROC-STEM + PRE-SOLST/LF-CLOSE + RF:a + S:r,0.153,0.141
+Balneo_BlueWater_f75r_P1,f75r,198,Line-Medial,chedy,P:ch,G:NONE,V:NONE,RF:h,S:edy,PROC/END-PRE + BENCH-H-RF + FLUID-PROC-B,-1.547,-0.274
+Balneo_BlueWater_f75r_P1,f75r,199,Line-Final,sar,P:NONE,G:NONE,V:a,RF:a,S:r,PRE-SOLST/LF-CLOSE + RF:a + S:r,1.408,-1.376
+Balneo_BlueWater_f75r_P1,f75r,200,Line-Initial,pchey,P:p,G:p,V:NONE,RF:h,S:ey,P:p + PARA-START-TAG + BENCH-H-RF + CONT-EY-S,-2.102,7.437
+Balneo_BlueWater_f75r_P1,f75r,201,Line-Medial,kshey,P:k,G:k,V:NONE,RF:h,S:ey,P:k + CORE-PROC-STEM + BENCH-H-RF + CONT-EY-S,-2.668,0.73
+Balneo_BlueWater_f75r_P1,f75r,202,Line-Medial,qokeey,P:qo,G:k,V:e,RF:e,S:ey,FLUID/BATH-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + CONT-EY-S,-3.53,0.365
+Balneo_BlueWater_f75r_P1,f75r,203,Line-Medial,qokal,P:qo,G:k,V:o,RF:k,S:al,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + NOM/LF-S,-1.362,0.281
+Balneo_BlueWater_f75r_P1,f75r,204,Line-Medial,sshey,P:NONE,G:NONE,V:NONE,RF:h,S:ey,BENCH-H-RF + CONT-EY-S,-1.413,-0.787
+Balneo_BlueWater_f75r_P1,f75r,205,Line-Medial,qol,P:NONE,G:NONE,V:o,RF:o,S:l,NEUTRAL-NOM-V + RF:o + S:l,0.884,-0.924
+Balneo_BlueWater_f75r_P1,f75r,206,Line-Final,chedyqokam,P:ch,G:k,V:e,RF:k,S:am,PROC/END-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + CORE-K-RF + LINE-FINAL-AM,1.297,-1.865
+Balneo_BlueWater_f75r_P1,f75r,207,Line-Initial,qokain,P:qo,G:k,V:o,RF:k,S:ain,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + S:ain,-1.63,-0.122
+Balneo_BlueWater_f75r_P1,f75r,208,Line-Medial,olkeey,P:o,G:k,V:e,RF:e,S:ey,NOM/LABEL-PRE + CORE-PROC-STEM + POST-SOLST/MED-CONT + RF:e + CONT-EY-S,-2.734,-0.016
+Balneo_BlueWater_f75r_P1,f75r,209,Line-Medial,qolkary,P:qo,G:k,V:NONE,RF:k,S:ry,FLUID/BATH-PRE + CORE-PROC-STEM + CORE-K-RF + S:ry,0.77,0.203
+Balneo_BlueWater_f75r_P1,f75r,210,Line-Medial,sain,P:NONE,G:NONE,V:a,RF:a,S:in,PRE-SOLST/LF-CLOSE + RF:a + S:in,1.722,-1.869
+Balneo_BlueWater_f75r_P1,f75r,211,Line-Medial,checthy,P:ch,G:t,V:e,RF:t,S:y,PROC/END-PRE + ROOT/OPENER-STEM + POST-SOLST/MED-CONT + ROOT-HEAVY-RF + SIMPLE-Y-S,-0.492,-0.324
+Balneo_BlueWater_f75r_P1,f75r,212,Line-Medial,lor,P:NONE,G:NONE,V:o,RF:o,S:r,NEUTRAL-NOM-V + RF:o + S:r,0.461,-0.792
+Balneo_BlueWater_f75r_P1,f75r,213,Line-Final,ol,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Balneo_BlueWater_f75r_P1,f75r,214,Line-Initial,sain,P:NONE,G:NONE,V:a,RF:a,S:in,PRE-SOLST/LF-CLOSE + RF:a + S:in,1.722,-1.869
+Balneo_BlueWater_f75r_P1,f75r,215,Line-Medial,shckhy,P:sh,G:k,V:NONE,RF:k,S:y,PROC-VAR-PRE + CORE-PROC-STEM + CORE-K-RF + SIMPLE-Y-S,-1.469,0.318
+Balneo_BlueWater_f75r_P1,f75r,216,Line-Medial,qokeedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Balneo_BlueWater_f75r_P1,f75r,217,Line-Medial,shy,P:NONE,G:NONE,V:NONE,RF:h,S:y,BENCH-H-RF + SIMPLE-Y-S,0.01,-0.578
+Balneo_BlueWater_f75r_P1,f75r,218,Line-Medial,dy,P:NONE,G:NONE,V:NONE,RF:y,S:NONE,RF:y,1.307,-1.965
+Balneo_BlueWater_f75r_P1,f75r,219,Line-Medial,qokeedy,P:qo,G:k,V:o,RF:k,S:edy,FLUID/BATH-PRE + CORE-PROC-STEM + NEUTRAL-NOM-V + CORE-K-RF + FLUID-PROC-B,-2.026,0.704
+Balneo_BlueWater_f75r_P1,f75r,220,Line-Medial,lchedy,P:NONE,G:NONE,V:NONE,RF:h,S:edy,BENCH-H-RF + FLUID-PROC-B,-1.025,-0.113
+Balneo_BlueWater_f75r_P1,f75r,221,Line-Final,ram,P:NONE,G:NONE,V:a,RF:a,S:m,PRE-SOLST/LF-CLOSE + RF:a + S:m,4.028,-1.727
+Balneo_BlueWater_f75r_P1,f75r,222,Line-Initial,dain,P:d,G:NONE,V:a,RF:a,S:in,MEDIAL-LINK-PRE + PRE-SOLST/LF-CLOSE + RF:a + S:in,2.179,-1.53
+Balneo_BlueWater_f75r_P1,f75r,223,Line-Medial,ol,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Balneo_BlueWater_f75r_P1,f75r,224,Line-Medial,sheol,P:sh,G:NONE,V:e,RF:e,S:ol,PROC-VAR-PRE + POST-SOLST/MED-CONT + RF:e + CURRIER-A-FRAME,-3.05,0.521
+Balneo_BlueWater_f75r_P1,f75r,225,Line-Medial,dain,P:d,G:NONE,V:a,RF:a,S:in,MEDIAL-LINK-PRE + PRE-SOLST/LF-CLOSE + RF:a + S:in,2.179,-1.53
+Balneo_BlueWater_f75r_P1,f75r,226,Line-Medial,ol,P:NONE,G:NONE,V:o,RF:f,S:NONE,NEUTRAL-NOM-V + RF:f,1.115,-1.515
+Balneo_BlueWater_f75r_P1,f75r,227,Line-Medial,qoly,P:qo,G:NONE,V:o,RF:f,S:ly,FLUID/BATH-PRE + NEUTRAL-NOM-V + RF:f + S:ly,1.885,-1.847
+Balneo_BlueWater_f75r_P1,f75r,228,Line-Medial,dar,P:d,G:NONE,V:a,RF:a,S:r,MEDIAL-LINK-PRE + PRE-SOLST/LF-CLOSE + RF:a + S:r,1.865,-1.037
+Balneo_BlueWater_f75r_P1,f75r,229,Line-Final,ajy,P:NONE,G:NONE,V:a,RF:j,S:y,PRE-SOLST/LF-CLOSE + RF:j + SIMPLE-Y-S,3.64,-0.477
