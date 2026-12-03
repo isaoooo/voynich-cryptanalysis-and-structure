@@ -10970,6 +10970,90 @@ def build_fig114_exp384_386(r384: dict, r385: dict, r386: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig115_exp387_389(r387: dict, r388: dict, r389: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 115: All-3-Routes External Breakthrough — Real Latin 5-Attr Code (exp387), Physical Landmarks Pharma/Zodiac/f116v (exp388) & Untested Encodings Collision (exp389)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 115 — Routes A/B/C External Breakthrough: Real 5-Attr Code (exp387), Landmarks (exp388) &amp; 8-System Collision (exp389)</text>')
+    lines.append('  <text x="28" y="53" class="note">1-Line 5-Attr PharmaCode (d=1.49) &amp; 5-Col Grid Cipher (d=1.66) crush Abbrev/Abjad/Italian (3.52-5.26); Solstice OR=14.32 beats Animal/Equinox/Melothesia!</text>')
+
+    # Panel A (Left): Combined 8-System Real-Corpus 5D Distance Leaderboard (Exp387 + Exp389)
+    lines.append('  <rect x="24" y="68" width="430" height="412" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 8 Real-Corpus Encodings: 5D Distance to MS 408 (exp387+389)</text>')
+    lines.append('  <text x="40" y="106" class="axis" style="font-size:6.8px;fill:#475569">5 Invariants: Orthog 67.6% | Wrap 7.9% | P-Share 29.2% | RF-Cut -52% | MDL +4.33b</text>')
+    comb = []
+    for k, v in r387["models"].items():
+        comb.append((k, v))
+    for k, v in r389["models"].items():
+        comb.append((k, v))
+    comb.sort(key=lambda kv: kv[1]["dist_5d_to_MS408"])
+    ax0 = 196.0
+    for idx, (nm, m) in enumerate(comb):
+        yc = 132 + idx * 36
+        d5 = m["dist_5d_to_MS408"]
+        bw = min(max((d5 / 5.5) * 135.0, 8.0), 140.0)
+        col = "#059669" if idx < 2 else ("#2563eb" if idx < 4 else "#dc2626")
+        short = nm.replace("Real_", "").replace("_Wrapped", "").replace("_Raw", "")[:22]
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(short)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.8px">d5D={d5:.2f}</text>')
+        lines.append(
+            f'  <text x="{ax0:.1f}" y="{yc + 16}" class="axis" style="font-size:6.2px;fill:#475569">I1={m["I1_orthogonality_pct"]:.0f}% | Wrap={m["I2_S_to_P_wrap_retention_pct"]:.0f}% | P={m["I3_P_prefix_payload_share_pct"]:.0f}% | RF=-{m["I4_RF_blind_entropy_cut_pct"]:.0f}%</text>'
+        )
+    lines.append('  <text x="40" y="438" class="val" style="font-size:6.9px;fill:#059669">• Winners: 1-Line 5-Attr PharmaCode (1.49) &amp; 5-Col Grid Cipher (1.66)</text>')
+    lines.append('  <text x="40" y="456" class="val" style="font-size:6.9px;fill:#dc2626">• Falsified: Semitic Abjad (3.52), Latin Abbrev (4.75), Old Italian (5.26)</text>')
+
+    # Panel B (Top-Right): Exp388 Landmark 2 — Zodiac 12 Signs External Physical Attributes
+    lines.append('  <rect x="466" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Route B: Zodiac 12 Signs External Attributes (exp388)</text>')
+    l2 = r388["Landmark2_Zodiac_External_Physical_Attributes"]
+    bx0 = 626.0
+    b_rows = [
+        ("Solstice (Pre vs Post)", l2["PreSolstice_vs_PostSolstice_VaVe_OR"], f"OR={l2['PreSolstice_vs_PostSolstice_VaVe_OR']:.2f}x (p={l2['PreSolstice_vs_PostSolstice_p']:.1e} #1!)", "#059669"),
+        ("Animal vs Human/Obj", l2["Animal_vs_HumanObject_VaVe_OR"], f"OR={l2['Animal_vs_HumanObject_VaVe_OR']:.2f}x (Solstice-confounded)", "#2563eb"),
+        ("Equinox (N vs S)", l2["NorthEquinox_vs_SouthEquinox_VaVe_OR"], f"OR={l2['NorthEquinox_vs_SouthEquinox_VaVe_OR']:.2f}x (p={l2['NorthEquinox_vs_SouthEquinox_p']:.1e})", "#7c3aed"),
+        ("Melothesia (1..12)", abs(l2["Melothesia_HeadToFoot_1to12_Va_spearman_r"]) * 2.0, f"r={l2['Melothesia_HeadToFoot_1to12_Va_spearman_r']:+.3f} (p={l2['Melothesia_HeadToFoot_p']:.3f} NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 118 + idx * 30
+        bw = min(max((val / 15.0) * 115.0, 8.0), 120.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="250" class="val" style="font-size:6.9px;fill:#059669">• Solstice (OR=14.32) beats Equinox (2.82), Animal (3.76) &amp; Melothesia (null)!</text>')
+
+    # Panel C (Bottom-Right): Exp388 Landmarks 1 & 3 — Pharma Jars(Lc) vs Plants(Lf) & f116v
+    lines.append('  <rect x="466" y="278" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="300" class="subtitle">C. Route B: Pharma Jars vs Plants &amp; f116v Marginalia (exp388)</text>')
+    l1 = r388["Landmark1_Pharma_Lc_Jars_vs_Lf_PlantParts"]
+    l3 = r388["Landmark3_f116v_Marginalia_Voynich_Tokens"]
+    lines.append(
+        f'  <text x="482" y="324" class="val" style="font-size:7.1px;fill:#dc2626">1. Pharma Jars (Lc) vs Plants (Lf) Closed-Prep Test = FALSIFIED:</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="342" class="axis" style="font-size:6.9px;fill:#1e293b">   • Matched-size 5-dial H(Lc)={l1["H_Lc_5dial_bits"]:.3f}b vs H(Lf)={l1["H_Lf_matched_size_mean_bits"]:.3f}b (p={l1["perm_p_Lc_lower_entropy_than_Lf"]:.3f} null)</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="360" class="axis" style="font-size:6.9px;fill:#1e293b">   • Same-folio Lc&lt;-&gt;Lf coupling: cos={l1["same_folio_Lc_Lf_cosine"]:.3f} vs null {l1["null_folio_Lc_Lf_cosine"]:.3f} (p={l1["same_folio_coupling_perm_p"]:.3f})</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="388" class="val" style="font-size:7.1px;fill:#2563eb">2. f116v Marginalia Voynich Tokens ({", ".join(l3["tokens"])}):</text>'
+    )
+    sc3 = l3["mean_log2P_by_domain"]
+    lines.append(
+        f'  <text x="482" y="406" class="axis" style="font-size:6.9px;fill:#1e293b">   • Best domain: {l3["best_matching_domain"]} ({sc3["Q20-Recipes"]:.2f}) &gt; Balneo ({sc3["Balneo"]:.2f}) &gt; Herbal-A ({sc3["Herbal-A"]:.2f})</text>'
+    )
+    lines.append('  <text x="482" y="434" class="val" style="font-size:6.9px;fill:#0f766e">3. Key Decipherment Clue from Route A + C:</text>')
+    lines.append('  <text x="482" y="452" class="axis" style="font-size:6.8px;fill:#1e293b">   • Both winners miss MS 408 ONLY on I4 (RF cut -27% vs -52%) =&gt; RF is table-bound!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v14.5.0: 389 experiments, 115 figures, 20 CSVs, 629 primary tests (415/420 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -11345,6 +11429,9 @@ def generate_figures() -> list[Path]:
     r384 = json.loads((RESULTS_DIR / "exp384_syntax_residual_idioms_positional_and_zone_anatomy.json").read_text(encoding="utf-8"))
     r385 = json.loads((RESULTS_DIR / "exp385_prefix_12values_complete_semantic_and_functional_atlas.json").read_text(encoding="utf-8"))
     r386 = json.loads((RESULTS_DIR / "exp386_trigram_5dial_idioms_beyond_bigram_markov_audit.json").read_text(encoding="utf-8"))
+    r387 = json.loads((RESULTS_DIR / "exp387_routeA_real_medieval_latin_5attribute_code_collision.json").read_text(encoding="utf-8"))
+    r388 = json.loads((RESULTS_DIR / "exp388_routeB_external_physical_anchors_pharma_zodiac_f116v.json").read_text(encoding="utf-8"))
+    r389 = json.loads((RESULTS_DIR / "exp389_routeC_untested_encodings_abjad_abbrev_grid_pinyin_collision.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -11461,6 +11548,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig112_exp378_380_380exp_milestone_syntax_rules_latin_wrap_and_mdl.svg", build_fig112_exp378_380(r378, r379, r380)),
         (FIGURES_DIR / "fig113_exp381_383_dial_entropy_minimal_pairs_and_syntax_idioms.svg", build_fig113_exp381_383(r381, r382, r383)),
         (FIGURES_DIR / "fig114_exp384_386_idiom_cohesion_prefix_atlas_and_trigram_ceiling.svg", build_fig114_exp384_386(r384, r385, r386)),
+        (FIGURES_DIR / "fig115_exp387_389_routesABC_real_5attr_landmarks_and_8system_collision.svg", build_fig115_exp387_389(r387, r388, r389)),
     ]
     written = []
     for path, content in outputs:

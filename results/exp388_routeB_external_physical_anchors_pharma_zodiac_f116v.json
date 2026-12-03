@@ -1,0 +1,39 @@
+{
+  "experiment": "Exp388",
+  "Landmark1_Pharma_Lc_Jars_vs_Lf_PlantParts": {
+    "n_Lc_jar_tokens": 36,
+    "n_Lf_plant_tokens": 205,
+    "H_Lc_5dial_bits": 5.1699,
+    "H_Lf_matched_size_mean_bits": 5.0881,
+    "H_Lf_full_bits": 7.2898,
+    "perm_p_Lc_lower_entropy_than_Lf": 1.0,
+    "n_shared_pharma_folios": 9,
+    "same_folio_Lc_Lf_cosine": 0.6234,
+    "null_folio_Lc_Lf_cosine": 0.6409,
+    "same_folio_coupling_perm_p": 0.8202
+  },
+  "Landmark2_Zodiac_External_Physical_Attributes": {
+    "Animal_vs_HumanObject_VaVe_OR": 3.759,
+    "Animal_vs_HumanObject_p": 4.778446874565975e-05,
+    "NorthEquinox_vs_SouthEquinox_VaVe_OR": 2.823,
+    "NorthEquinox_vs_SouthEquinox_p": 0.0013669176648301315,
+    "PreSolstice_vs_PostSolstice_VaVe_OR": 14.318,
+    "PreSolstice_vs_PostSolstice_p": 3.3958947484370053e-16,
+    "Melothesia_HeadToFoot_1to12_Va_spearman_r": -0.4877,
+    "Melothesia_HeadToFoot_p": 0.10773023049592619
+  },
+  "Landmark3_f116v_Marginalia_Voynich_Tokens": {
+    "n_f116v_tokens": 2,
+    "tokens": [
+      "oror",
+      "sheey"
+    ],
+    "mean_log2P_by_domain": {
+      "Herbal-A": -13.964,
+      "Balneo": -13.52,
+      "Q20-Recipes": -13.078,
+      "Labels_L": -14.122
+    },
+    "best_matching_domain": "Q20-Recipes"
+  }
+}

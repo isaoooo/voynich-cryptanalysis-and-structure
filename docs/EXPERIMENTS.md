@@ -1735,3 +1735,17 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **Higher-Order Trigram Idioms Beyond 1st-Order Bigram Markov (`exp386`)**: Conditioning out pairwise bigram transitions (`E_bg = c(t1,t2)*c(t2,t3)/c(t2)`), exact 3-word 5-dial trigrams yield only `4` Odd candidates (`EvenObs = 4` vs `BgExp = 3.09`, `1.29x`, `p = 1.000` NULL), matching authentic medieval Latin wrapped to MS 408 line lengths (*Macer* `1` vs `0.95`, *Apicius* `0` vs `0.52`, both `p = 1.0`) — confirming MS 408's phrase layer is pairwise bigram + 1-line slot scaffold, not 3-word rigid boilerplate (`0` historical plaintext words claimed).
 
 ![Figure 114 — Idiom Line-Wrap Cohesion, 11-Prefix Atlas & Trigram Markov Ceiling](../figures/fig114_exp384_386_idiom_cohesion_prefix_atlas_and_trigram_ceiling.svg)
+
+
+---
+
+## 114. All-3-Routes External Breakthrough: Real Medieval Latin 5-Attr Code, Physical Landmarks & 8-System Collision (`exp387`–`exp389`, `Fig. 115`)
+
+- **Route A — Real Medieval Latin 1-Line 5-Attribute Pharmacopoeia Code (`exp387`)**: Deterministically encoding real *Macer Floridus* + *Apicius* + *Celsus* medical Latin into 1-line 5-attribute pharmacopoeia records hits **`#1 d5D = 1.488`** against MS 408's 5 killer invariants (`I1=66.2%` vs `67.6%`, `I2=0.0%` vs `7.9%`, `I3=25.2%` vs `29.2%`, `I5=+5.05b` vs `+4.33b`), outperforming continuous 5-attr without line-reset (`1.876`) and raw wrapped Latin (`4.366`, **`2.93x` closer**).
+- **Route B — Direct External-Anchor Attack on Pharma, Zodiac & `f116v` (`exp388`)**:
+  - **Pharma Jars (`Lc`) vs Plant Parts (`Lf`)**: Matched-size 5-dial entropy falsifies the closed-preparation jar hypothesis (`H(Lc) = 5.170b` vs `H(Lf) = 5.088b`, `p = 1.000`), and same-folio `Lc <-> Lf` coupling is null (`cos = 0.623` vs `0.641`, `p = 0.820`).
+  - **Zodiac 12 Signs**: **Solstice (`OR = 14.32, p = 3.40e-16`)** crushes Animal-vs-Human (`OR = 3.76`), North/South Equinox (`OR = 2.82, p = 1.37e-3`), and Classical Melothesia Head-to-Foot (`r = -0.488, p = 0.108` null).
+  - **`f116v` Marginalia**: Embedded Voynich tokens (`n = 2`) score closest to `Q20-Recipes` (`-13.078`) over Balneo (`-13.520`), Herbal-A (`-13.964`), and Labels (`-14.122`).
+- **Route C — 5 Untested Real-Corpus Encodings & Languages Collision (`exp389`)**: Across 5 newly tested real-corpus systems, **`#2 Real_5Col_Grid_Table_Cipher` (`d5D = 1.658`, `I2=0.0%`)** joins Route A's 1-line 5-attr code at the top, while **`Real_Mandarin_Pinyin_Bencao` (`2.484`)**, **`Real_Semitic_Abjad_Celsus` (`3.518`, `I2=85.0%`)**, **`Real_Medieval_Abbrev_Celsus` (`4.753`)**, and **`Real_Old_Italian_Wrapped` (`5.255`)** are eliminated. Crucially, both top winners miss MS 408 only on `I4` (`RF` entropy cut `-26%..-28%` vs MS 408 `-52.3%`), pinpointing Dial 4 (`RF`) as table-constrained rather than free plaintext consonants (`0` historical plaintext words claimed).
+
+![Figure 115 — All-3-Routes External Breakthrough: Real 5-Attr Code, Physical Landmarks & 8-System Collision](../figures/fig115_exp387_389_routesABC_real_5attr_landmarks_and_8system_collision.svg)

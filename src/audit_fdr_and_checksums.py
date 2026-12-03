@@ -347,6 +347,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r384 = load("exp384_syntax_residual_idioms_positional_and_zone_anatomy.json")
     r385 = load("exp385_prefix_12values_complete_semantic_and_functional_atlas.json")
     r386 = load("exp386_trigram_5dial_idioms_beyond_bigram_markov_audit.json")
+    r387 = load("exp387_routeA_real_medieval_latin_5attribute_code_collision.json")
+    r388 = load("exp388_routeB_external_physical_anchors_pharma_zodiac_f116v.json")
+    r389 = load("exp389_routeC_untested_encodings_abjad_abbrev_grid_pinyin_collision.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -974,6 +977,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp384_idioms_odd_even_pos_locking_spearman", "positive_claim", float(r384["partB_blind_odd_even_positional_locking"]["spearman_p"])),
         ("exp385_prefix_110cell_odd_even_matrix_spearman", "positive_claim", float(r385["blind_odd_even_full_matrix_p"])),
         ("exp386_trigram_beyond_bigram_markov_null_check", "null_result", float(r386["MS408_5Dial_Trigrams"]["blind_even_wilcoxon_p"])),
+        ("exp388_pharma_lc_lower_entropy_null_check", "null_result", float(r388["Landmark1_Pharma_Lc_Jars_vs_Lf_PlantParts"]["perm_p_Lc_lower_entropy_than_Lf"])),
+        ("exp388_pharma_same_folio_lc_lf_null_check", "null_result", float(r388["Landmark1_Pharma_Lc_Jars_vs_Lf_PlantParts"]["same_folio_coupling_perm_p"])),
+        ("exp388_zodiac_solstice_vave_fisher", "positive_claim", float(r388["Landmark2_Zodiac_External_Physical_Attributes"]["PreSolstice_vs_PostSolstice_p"])),
+        ("exp388_zodiac_melothesia_null_check", "null_result", float(r388["Landmark2_Zodiac_External_Physical_Attributes"]["Melothesia_HeadToFoot_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

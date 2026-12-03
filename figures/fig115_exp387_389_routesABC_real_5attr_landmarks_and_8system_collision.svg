@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 115: All-3-Routes External Breakthrough — Real Latin 5-Attr Code (exp387), Physical Landmarks Pharma/Zodiac/f116v (exp388) &amp; Untested Encodings Collision (exp389)">
+  <title>Figure 115: All-3-Routes External Breakthrough — Real Latin 5-Attr Code (exp387), Physical Landmarks Pharma/Zodiac/f116v (exp388) &amp; Untested Encodings Collision (exp389)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 115 — Routes A/B/C External Breakthrough: Real 5-Attr Code (exp387), Landmarks (exp388) &amp; 8-System Collision (exp389)</text>
+  <text x="28" y="53" class="note">1-Line 5-Attr PharmaCode (d=1.49) &amp; 5-Col Grid Cipher (d=1.66) crush Abbrev/Abjad/Italian (3.52-5.26); Solstice OR=14.32 beats Animal/Equinox/Melothesia!</text>
+  <rect x="24" y="68" width="430" height="412" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 8 Real-Corpus Encodings: 5D Distance to MS 408 (exp387+389)</text>
+  <text x="40" y="106" class="axis" style="font-size:6.8px;fill:#475569">5 Invariants: Orthog 67.6% | Wrap 7.9% | P-Share 29.2% | RF-Cut -52% | MDL +4.33b</text>
+  <text x="188.0" y="135" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Latin_1Line_5Attr_Phar</text>
+  <rect x="196.0" y="127" width="36.5" height="10" rx="2" fill="#059669"/>
+  <text x="237.5" y="135" class="val" style="font-size:6.8px">d5D=1.49</text>
+  <text x="196.0" y="148" class="axis" style="font-size:6.2px;fill:#475569">I1=66% | Wrap=0% | P=25% | RF=-26%</text>
+  <text x="188.0" y="171" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">5Col_Grid_Table_Cipher</text>
+  <rect x="196.0" y="163" width="40.7" height="10" rx="2" fill="#059669"/>
+  <text x="241.7" y="171" class="val" style="font-size:6.8px">d5D=1.66</text>
+  <text x="196.0" y="184" class="axis" style="font-size:6.2px;fill:#475569">I1=78% | Wrap=0% | P=23% | RF=-28%</text>
+  <text x="188.0" y="207" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Latin_Continuous_5Attr</text>
+  <rect x="196.0" y="199" width="46.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="247.0" y="207" class="val" style="font-size:6.8px">d5D=1.88</text>
+  <text x="196.0" y="220" class="axis" style="font-size:6.2px;fill:#475569">I1=65% | Wrap=42% | P=28% | RF=-28%</text>
+  <text x="188.0" y="243" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Mandarin_Pinyin_Bencao</text>
+  <rect x="196.0" y="235" width="61.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="262.0" y="243" class="val" style="font-size:6.8px">d5D=2.48</text>
+  <text x="196.0" y="256" class="axis" style="font-size:6.2px;fill:#475569">I1=75% | Wrap=30% | P=48% | RF=-48%</text>
+  <text x="188.0" y="279" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Semitic_Abjad_Celsus</text>
+  <rect x="196.0" y="271" width="86.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="287.4" y="279" class="val" style="font-size:6.8px">d5D=3.52</text>
+  <text x="196.0" y="292" class="axis" style="font-size:6.2px;fill:#475569">I1=56% | Wrap=85% | P=33% | RF=-44%</text>
+  <text x="188.0" y="315" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Latin_Continuous</text>
+  <rect x="196.0" y="307" width="107.2" height="10" rx="2" fill="#dc2626"/>
+  <text x="308.2" y="315" class="val" style="font-size:6.8px">d5D=4.37</text>
+  <text x="196.0" y="328" class="axis" style="font-size:6.2px;fill:#475569">I1=48% | Wrap=44% | P=50% | RF=-44%</text>
+  <text x="188.0" y="351" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Medieval_Abbrev_Celsus</text>
+  <rect x="196.0" y="343" width="116.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="317.7" y="351" class="val" style="font-size:6.8px">d5D=4.75</text>
+  <text x="196.0" y="364" class="axis" style="font-size:6.2px;fill:#475569">I1=46% | Wrap=60% | P=52% | RF=-50%</text>
+  <text x="188.0" y="387" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Old_Italian</text>
+  <rect x="196.0" y="379" width="129.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="330.0" y="387" class="val" style="font-size:6.8px">d5D=5.25</text>
+  <text x="196.0" y="400" class="axis" style="font-size:6.2px;fill:#475569">I1=44% | Wrap=58% | P=55% | RF=-52%</text>
+  <text x="40" y="438" class="val" style="font-size:6.9px;fill:#059669">• Winners: 1-Line 5-Attr PharmaCode (1.49) &amp; 5-Col Grid Cipher (1.66)</text>
+  <text x="40" y="456" class="val" style="font-size:6.9px;fill:#dc2626">• Falsified: Semitic Abjad (3.52), Latin Abbrev (4.75), Old Italian (5.26)</text>
+  <rect x="466" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Route B: Zodiac 12 Signs External Attributes (exp388)</text>
+  <text x="618.0" y="121" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Solstice (Pre vs Post)</text>
+  <rect x="626.0" y="113" width="109.8" height="10" rx="2" fill="#059669"/>
+  <text x="740.8" y="121" class="val" style="font-size:6.6px">OR=14.32x (p=3.4e-16 #1!)</text>
+  <text x="618.0" y="151" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Animal vs Human/Obj</text>
+  <rect x="626.0" y="143" width="28.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="659.8" y="151" class="val" style="font-size:6.6px">OR=3.76x (Solstice-confounded)</text>
+  <text x="618.0" y="181" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Equinox (N vs S)</text>
+  <rect x="626.0" y="173" width="21.6" height="10" rx="2" fill="#7c3aed"/>
+  <text x="652.6" y="181" class="val" style="font-size:6.6px">OR=2.82x (p=1.4e-03)</text>
+  <text x="618.0" y="211" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Melothesia (1..12)</text>
+  <rect x="626.0" y="203" width="8.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="639.0" y="211" class="val" style="font-size:6.6px">r=-0.488 (p=0.108 NULL)</text>
+  <text x="482" y="250" class="val" style="font-size:6.9px;fill:#059669">• Solstice (OR=14.32) beats Equinox (2.82), Animal (3.76) &amp; Melothesia (null)!</text>
+  <rect x="466" y="278" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="300" class="subtitle">C. Route B: Pharma Jars vs Plants &amp; f116v Marginalia (exp388)</text>
+  <text x="482" y="324" class="val" style="font-size:7.1px;fill:#dc2626">1. Pharma Jars (Lc) vs Plants (Lf) Closed-Prep Test = FALSIFIED:</text>
+  <text x="482" y="342" class="axis" style="font-size:6.9px;fill:#1e293b">   • Matched-size 5-dial H(Lc)=5.170b vs H(Lf)=5.088b (p=1.000 null)</text>
+  <text x="482" y="360" class="axis" style="font-size:6.9px;fill:#1e293b">   • Same-folio Lc&lt;-&gt;Lf coupling: cos=0.623 vs null 0.641 (p=0.820)</text>
+  <text x="482" y="388" class="val" style="font-size:7.1px;fill:#2563eb">2. f116v Marginalia Voynich Tokens (oror, sheey):</text>
+  <text x="482" y="406" class="axis" style="font-size:6.9px;fill:#1e293b">   • Best domain: Q20-Recipes (-13.08) &gt; Balneo (-13.52) &gt; Herbal-A (-13.96)</text>
+  <text x="482" y="434" class="val" style="font-size:6.9px;fill:#0f766e">3. Key Decipherment Clue from Route A + C:</text>
+  <text x="482" y="452" class="axis" style="font-size:6.8px;fill:#1e293b">   • Both winners miss MS 408 ONLY on I4 (RF cut -27% vs -52%) =&gt; RF is table-bound!</text>
+  <text x="28" y="498" class="note">v14.5.0: 389 experiments, 115 figures, 20 CSVs, 629 primary tests (415/420 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

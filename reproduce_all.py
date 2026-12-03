@@ -402,6 +402,9 @@ from exp383_syntax_controlled_high_pmi_5dial_phrase_and_idiom_atlas import run_e
 from exp384_syntax_residual_idioms_positional_and_zone_anatomy import run_exp384
 from exp385_prefix_12values_complete_semantic_and_functional_atlas import run_exp385
 from exp386_trigram_5dial_idioms_beyond_bigram_markov_audit import run_exp386
+from exp387_routeA_real_medieval_latin_5attribute_code_collision import run_exp387
+from exp388_routeB_external_physical_anchors_pharma_zodiac_f116v import run_exp388
+from exp389_routeC_untested_encodings_abjad_abbrev_grid_pinyin_collision import run_exp389
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -411,7 +414,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v14.4.0 — 386 Experiments, 114 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v14.5.0 — 389 Experiments, 115 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -815,6 +818,9 @@ def main():
     r384 = run_exp384()
     r385 = run_exp385()
     r386 = run_exp386()
+    r387 = run_exp387()
+    r388 = run_exp388()
+    r389 = run_exp389()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -831,7 +837,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "14.4.0",
+        "version": "14.5.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1317,6 +1323,9 @@ def main():
             "exp384_idioms_wrap_or": r384["partA_blind_even_line_wrap_cohesion"]["inline_vs_wrap_OR"],
             "exp385_prefix_110cell_r": r385["blind_odd_even_full_matrix_spearman_r"],
             "exp386_trigram_even_obs": r386["MS408_5Dial_Trigrams"]["blind_even_obs_sum"],
+            "exp387_latin_5attr_d5d": r387["winner_dist_5d"],
+            "exp388_zodiac_solstice_or": r388["Landmark2_Zodiac_External_Physical_Attributes"]["PreSolstice_vs_PostSolstice_VaVe_OR"],
+            "exp389_5col_grid_d5d": r389["winner_dist_5d"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

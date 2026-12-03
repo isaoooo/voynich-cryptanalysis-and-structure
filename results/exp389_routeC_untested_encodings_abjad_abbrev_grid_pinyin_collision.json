@@ -1,0 +1,71 @@
+{
+  "experiment": "Exp389",
+  "MS408_Reference_5Invariants": {
+    "I1_orthogonality_pct": 67.6,
+    "I2_S_to_P_wrap_retention_pct": 7.9,
+    "I3_P_prefix_payload_share_pct": 29.2,
+    "I4_RF_blind_entropy_cut_pct": 52.3,
+    "I5_blind_MDL_gain_bpt": 4.33
+  },
+  "models": {
+    "Real_5Col_Grid_Table_Cipher": {
+      "n_tokens": 28000,
+      "I1_orthogonality_pct": 78.5,
+      "I2_S_to_P_wrap_retention_pct": 0.0,
+      "I3_P_prefix_payload_share_pct": 22.8,
+      "I4_RF_blind_entropy_cut_pct": 27.9,
+      "I5_blind_MDL_gain_bpt": 3.621,
+      "blind_T3_total_bpt": 11.293,
+      "dist_5d_to_MS408": 1.658
+    },
+    "Real_Semitic_Abjad_Celsus": {
+      "n_tokens": 28000,
+      "I1_orthogonality_pct": 56.5,
+      "I2_S_to_P_wrap_retention_pct": 85.0,
+      "I3_P_prefix_payload_share_pct": 32.9,
+      "I4_RF_blind_entropy_cut_pct": 44.5,
+      "I5_blind_MDL_gain_bpt": 6.467,
+      "blind_T3_total_bpt": 11.449,
+      "dist_5d_to_MS408": 3.518
+    },
+    "Real_Medieval_Abbrev_Celsus": {
+      "n_tokens": 28000,
+      "I1_orthogonality_pct": 46.4,
+      "I2_S_to_P_wrap_retention_pct": 59.6,
+      "I3_P_prefix_payload_share_pct": 51.6,
+      "I4_RF_blind_entropy_cut_pct": 50.3,
+      "I5_blind_MDL_gain_bpt": 9.369,
+      "blind_T3_total_bpt": 13.143,
+      "dist_5d_to_MS408": 4.753
+    },
+    "Real_Mandarin_Pinyin_Bencao": {
+      "n_tokens": 28000,
+      "I1_orthogonality_pct": 75.0,
+      "I2_S_to_P_wrap_retention_pct": 30.3,
+      "I3_P_prefix_payload_share_pct": 48.5,
+      "I4_RF_blind_entropy_cut_pct": 48.3,
+      "I5_blind_MDL_gain_bpt": 2.582,
+      "blind_T3_total_bpt": 8.305,
+      "dist_5d_to_MS408": 2.484
+    },
+    "Real_Old_Italian_Wrapped": {
+      "n_tokens": 28000,
+      "I1_orthogonality_pct": 44.1,
+      "I2_S_to_P_wrap_retention_pct": 58.5,
+      "I3_P_prefix_payload_share_pct": 55.1,
+      "I4_RF_blind_entropy_cut_pct": 52.2,
+      "I5_blind_MDL_gain_bpt": 10.013,
+      "blind_T3_total_bpt": 11.595,
+      "dist_5d_to_MS408": 5.255
+    }
+  },
+  "ranked_order": [
+    "Real_5Col_Grid_Table_Cipher",
+    "Real_Mandarin_Pinyin_Bencao",
+    "Real_Semitic_Abjad_Celsus",
+    "Real_Medieval_Abbrev_Celsus",
+    "Real_Old_Italian_Wrapped"
+  ],
+  "winner": "Real_5Col_Grid_Table_Cipher",
+  "winner_dist_5d": 1.658
+}
