@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 129 (430-Exp Milestone): Individual Lf Visual Granularity Limit (Exp428), Q20 Directed Micro-Syntax (Exp429), and Pharma Folio Q20 Co-Occurrence (Exp430)">
+  <title>Figure 129 (430-Exp Milestone): Individual Lf Visual Granularity Limit (Exp428), Q20 Directed Micro-Syntax (Exp429), and Pharma Folio Q20 Co-Occurrence (Exp430)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 129 (430-Exp Milestone) — Lf Visual Null (Exp428), Q20 Micro-Syntax (Exp429) &amp; Pharma Kits (Exp430)</text>
+  <text x="28" y="53" class="note">Individual Lf words do not predict single-plant visuals out-of-sample (0/220 FDR), while Q20 obeys a rigid MAT -&gt; S:edy -&gt; P:qo micro-syntax (r=+0.912).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Individual Lf -&gt; 16D Herbal Visual Audit (Exp428)</text>
+  <text x="178.0" y="126" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Raw p&lt;0.05 (220 pairs)</text>
+  <rect x="186.0" y="117" width="29.5" height="10" rx="2" fill="#94a3b8"/>
+  <text x="220.5" y="126" class="val" style="font-size:7.0px">13/220 (5.9% ~ chance)</text>
+  <text x="178.0" y="160" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">BH-FDR&lt;0.05 Survival</text>
+  <rect x="186.0" y="151" width="6.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="197.0" y="160" class="val" style="font-size:7.0px">0/220 (0% — HONEST NULL)</text>
+  <text x="40" y="198" class="val" style="font-size:7.3px;fill:#dc2626">• Blind Odd-&gt;Even (200 pairs): r=+0.0957 (p=0.1777, NULL)</text>
+  <text x="40" y="222" class="axis" style="font-size:7.1px;fill:#1e293b">• Omnibus 2,000x perm mean|z|=0.285 vs null 0.256 (p=0.0620)</text>
+  <text x="40" y="246" class="axis" style="font-size:7.1px;fill:#475569">• Blocks false single-word botanical glosses on Scribe-1 Herbal-A</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Same-Pharma-Folio Lf Co-Occurrence (Exp430)</text>
+  <text x="178.0" y="340" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Same Pharma -&gt; Q20</text>
+  <rect x="186.0" y="331" width="72.9" height="10" rx="2" fill="#059669"/>
+  <text x="263.9" y="340" class="val" style="font-size:6.8px">1.39x (J=0.0208 vs 0.0150, p=0.0330!)</text>
+  <text x="178.0" y="376" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Same Pharma -&gt; Herbal</text>
+  <rect x="186.0" y="367" width="67.7" height="10" rx="2" fill="#64748b"/>
+  <text x="258.7" y="376" class="val" style="font-size:6.8px">1.29x (J=0.0537 vs 0.0417, p=0.1419 ns)</text>
+  <text x="40" y="420" class="axis" style="font-size:7.2px;fill:#1e293b">• Pharma folios group Lf weakly by Q20 recipe co-usage (p=0.033)</text>
+  <text x="40" y="444" class="axis" style="font-size:7.1px;fill:#475569">• Same-shelf row permutation is null (p=0.65-0.70, small-n controlled)</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Q20 Directed Micro-Syntax &amp; Phase Split (Exp429)</text>
+  <text x="612.0" y="128" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">S:edy -&gt; P:qo vs rev</text>
+  <rect x="620.0" y="119" width="84.5" height="10" rx="2" fill="#059669"/>
+  <text x="709.5" y="128" class="val" style="font-size:6.9px">440 vs 206 (2.14x, p=0.0010!)</text>
+  <text x="612.0" y="160" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">S:ey -&gt; P:qo vs rev</text>
+  <rect x="620.0" y="151" width="70.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="695.2" y="160" class="val" style="font-size:6.9px">281 vs 151 (1.86x, p=0.0010!)</text>
+  <text x="612.0" y="192" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MAT -&gt; S:edy vs rev</text>
+  <rect x="620.0" y="183" width="52.5" height="10" rx="2" fill="#7c3aed"/>
+  <text x="677.5" y="192" class="val" style="font-size:6.9px">158 vs 100 (1.58x, p=0.0010!)</text>
+  <text x="482" y="230" class="val" style="font-size:7.4px;fill:#059669">• Canonical Clause Order: [MAT] -&gt; [S:edy] -&gt; [P:qo] (Odd-&gt;Even r=+0.9118)</text>
+  <text x="482" y="254" class="val" style="font-size:7.2px;fill:#1e293b">Paragraph Phase Split (KW H=27.3, p=5.10e-06; EDY vs EY p=2.15e-04):</text>
+  <text x="588" y="286" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">PROC_QO (P:qo)</text>
+  <rect x="596" y="277" width="44.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="645.2" y="286" class="val" style="font-size:7.0px">mean pos = 0.4716</text>
+  <text x="588" y="318" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">PROC_EDY (-edy)</text>
+  <rect x="596" y="309" width="49.3" height="10" rx="2" fill="#059669"/>
+  <text x="650.3" y="318" class="val" style="font-size:7.0px">mean pos = 0.4752</text>
+  <text x="588" y="350" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MAT (Lf/-ar/-al)</text>
+  <rect x="596" y="341" width="97.0" height="10" rx="2" fill="#d97706"/>
+  <text x="698.0" y="350" class="val" style="font-size:7.0px">mean pos = 0.5093</text>
+  <text x="588" y="382" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">PROC_EY (-ey)</text>
+  <rect x="596" y="373" width="112.8" height="10" rx="2" fill="#7c3aed"/>
+  <text x="713.8" y="382" class="val" style="font-size:7.0px">mean pos = 0.5206</text>
+  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#1e293b">• S:edy (early 0.475) and S:ey (late 0.521) are NOT synonyms — they</text>
+  <text x="482" y="444" class="axis" style="font-size:7.1px;fill:#475569">  occupy opposite recipe phases (p=2.1e-4) before P:qo (58.8% / 49.0%).</text>
+  <text x="28" y="498" class="note">v15.9.0 (430-Exp Milestone): Lf-&gt;visual single-word null (0/220 FDR); Q20 clause order MAT-&gt;S:edy-&gt;P:qo (Odd-&gt;Even r=+0.912, p=8.8e-7); 0 plaintext words.</text>
+</svg>

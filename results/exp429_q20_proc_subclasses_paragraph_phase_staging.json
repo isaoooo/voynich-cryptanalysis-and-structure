@@ -1,0 +1,122 @@
+{
+  "experiment": "Exp429",
+  "n_q20_paragraphs_ge10": 285,
+  "kruskal_wallis_4channel_position": {
+    "H": 27.299,
+    "p_value": 5.097e-06,
+    "mw_p_QO_vs_MAT": 0.0003974,
+    "mw_p_EDY_vs_EY": 0.0002145
+  },
+  "phase_staging_by_subchannel": {
+    "PROC_QO": {
+      "n_tokens": 1771,
+      "mean_para_pos": 0.4716,
+      "quintile_pcts": [
+        18.35,
+        16.76,
+        17.33,
+        15.65,
+        13.37
+      ],
+      "para_start3_pct": 13.68,
+      "para_end3_pct": 10.41,
+      "start_vs_end_OR": 1.364,
+      "start_vs_end_p": 0.04467
+    },
+    "PROC_EDY": {
+      "n_tokens": 1183,
+      "mean_para_pos": 0.4752,
+      "quintile_pcts": [
+        12.51,
+        11.56,
+        10.49,
+        9.9,
+        10.0
+      ],
+      "para_start3_pct": 10.64,
+      "para_end3_pct": 11.81,
+      "start_vs_end_OR": 0.889,
+      "start_vs_end_p": 0.4907
+    },
+    "PROC_EY": {
+      "n_tokens": 1070,
+      "mean_para_pos": 0.5206,
+      "quintile_pcts": [
+        8.12,
+        9.99,
+        10.49,
+        10.64,
+        10.24
+      ],
+      "para_start3_pct": 8.3,
+      "para_end3_pct": 8.54,
+      "start_vs_end_OR": 0.97,
+      "start_vs_end_p": 0.9306
+    },
+    "MAT": {
+      "n_tokens": 1433,
+      "mean_para_pos": 0.5093,
+      "quintile_pcts": [
+        13.39,
+        12.52,
+        11.78,
+        14.04,
+        14.44
+      ],
+      "para_start3_pct": 16.61,
+      "para_end3_pct": 13.57,
+      "start_vs_end_OR": 1.269,
+      "start_vs_end_p": 0.09107
+    }
+  },
+  "blind_odd_even_4x4_replication": {
+    "spearman_r": 0.9118,
+    "p_value": 8.819e-07
+  },
+  "directed_asymmetry_vs_1000x_shuffle": {
+    "QO_to_EDY_vs_rev": {
+      "fwd": 206,
+      "rev": 440,
+      "asym": -0.3622,
+      "perm_p_2sided": 0.001
+    },
+    "QO_to_EY_vs_rev": {
+      "fwd": 151,
+      "rev": 281,
+      "asym": -0.3009,
+      "perm_p_2sided": 0.001
+    },
+    "EDY_to_MAT_vs_rev": {
+      "fwd": 100,
+      "rev": 158,
+      "asym": -0.2248,
+      "perm_p_2sided": 0.001
+    },
+    "matrix_4x4_all": [
+      [
+        0.3977,
+        0.2196,
+        0.161,
+        0.2217
+      ],
+      [
+        0.5882,
+        0.1778,
+        0.1003,
+        0.1337
+      ],
+      [
+        0.4895,
+        0.1341,
+        0.2265,
+        0.1498
+      ],
+      [
+        0.167,
+        0.2748,
+        0.2087,
+        0.3496
+      ]
+    ]
+  }
+}

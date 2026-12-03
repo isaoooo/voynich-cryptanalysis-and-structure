@@ -1,0 +1,46 @@
+{
+  "experiment": "Exp430",
+  "n_pharma_Lf_unique": 122,
+  "n_Lf_in_herbal_s1A": 42,
+  "n_Lf_in_q20": 48,
+  "same_pharma_folio_on_herbal_s1A": {
+    "n_groups": 7,
+    "n_same_pairs": 157,
+    "n_diff_pairs": 704,
+    "obs_same_jaccard": 0.05371,
+    "obs_diff_jaccard": 0.04167,
+    "null_same_jaccard": 0.04674,
+    "ratio_same_over_diff": 1.289,
+    "perm_p_gt": 0.1419
+  },
+  "same_pharma_shelf_on_herbal_s1A": {
+    "n_groups": 5,
+    "n_same_pairs": 5,
+    "n_diff_pairs": 856,
+    "obs_same_jaccard": 0.0906,
+    "obs_diff_jaccard": 0.04359,
+    "null_same_jaccard": 0.10628,
+    "ratio_same_over_diff": 2.078,
+    "perm_p_gt": 0.6464
+  },
+  "same_pharma_folio_on_q20_paras": {
+    "n_groups": 7,
+    "n_same_pairs": 193,
+    "n_diff_pairs": 935,
+    "obs_same_jaccard": 0.02083,
+    "obs_diff_jaccard": 0.015,
+    "null_same_jaccard": 0.01579,
+    "ratio_same_over_diff": 1.388,
+    "perm_p_gt": 0.033
+  },
+  "same_pharma_shelf_on_q20_paras": {
+    "n_groups": 6,
+    "n_same_pairs": 8,
+    "n_diff_pairs": 1120,
+    "obs_same_jaccard": 0.03704,
+    "obs_diff_jaccard": 0.01585,
+    "null_same_jaccard": 0.04479,
+    "ratio_same_over_diff": 2.336,
+    "perm_p_gt": 0.6973
+  }
+}

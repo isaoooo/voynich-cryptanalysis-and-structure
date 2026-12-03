@@ -12789,6 +12789,90 @@ def build_fig128_exp425_427(r425: dict, r426: dict, r427: dict) -> str:
 
     lines.append('  <text x="28" y="498" class="note">v15.8.0 (Exp425-427): Rare/med triangle OR=10.24 (p=6.0e-6); Top-shelf Lf tracks Herbal root/canopy (p=0.032); Q20 PROC/MAT 3x3 replicates r=+1.000 (0 plaintext).</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig129_exp428_430(r428: dict, r429: dict, r430: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 129 (430-Exp Milestone): Individual Lf Visual Granularity Limit (Exp428), Q20 Directed Micro-Syntax (Exp429), and Pharma Folio Q20 Co-Occurrence (Exp430)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 129 (430-Exp Milestone) — Lf Visual Null (Exp428), Q20 Micro-Syntax (Exp429) &amp; Pharma Kits (Exp430)</text>')
+    lines.append('  <text x="28" y="53" class="note">Individual Lf words do not predict single-plant visuals out-of-sample (0/220 FDR), while Q20 obeys a rigid MAT -&gt; S:edy -&gt; P:qo micro-syntax (r=+0.912).</text>')
+
+    # Panel A (Top-Left): Exp428 Honest Granularity Limit on Individual Lf -> 16D Herbal Visuals
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Individual Lf -&gt; 16D Herbal Visual Audit (Exp428)</text>')
+    ob = r428["omnibus_2000x_permutation"]
+    oe8 = r428["blind_odd_even_replication"]
+    a_rows = [
+        ("Raw p&lt;0.05 (220 pairs)", r428["raw_p_lt_005_pairs"] / max(r428["n_total_word_trait_pairs"], 1) * 100.0, f"{r428['raw_p_lt_005_pairs']}/{r428['n_total_word_trait_pairs']} (5.9% ~ chance)", "#94a3b8"),
+        ("BH-FDR&lt;0.05 Survival", r428["bh_fdr_lt_005_pairs"] / max(r428["n_total_word_trait_pairs"], 1) * 100.0, f"{r428['bh_fdr_lt_005_pairs']}/{r428['n_total_word_trait_pairs']} (0% — HONEST NULL)", "#dc2626"),
+    ]
+    ax0 = 186.0
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 122 + idx * 34
+        bw = min(max((pct / 20.0) * 100.0, 6.0), 100.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="198" class="val" style="font-size:7.3px;fill:#dc2626">• Blind Odd-&gt;Even (200 pairs): r={oe8["spearman_r"]:+.4f} (p={oe8["p_value"]:.4f}, NULL)</text>')
+    lines.append(f'  <text x="40" y="222" class="axis" style="font-size:7.1px;fill:#1e293b">• Omnibus 2,000x perm mean|z|={ob["obs_mean_abs_zdiff"]:.3f} vs null {ob["null_mean_abs_zdiff"]:.3f} (p={ob["perm_p_mean"]:.4f})</text>')
+    lines.append('  <text x="40" y="246" class="axis" style="font-size:7.1px;fill:#475569">• Blocks false single-word botanical glosses on Scribe-1 Herbal-A</text>')
+
+    # Panel B (Bottom-Left): Exp430 Same-Pharma-Folio Co-Occurrence in Q20 vs Herbal
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Same-Pharma-Folio Lf Co-Occurrence (Exp430)</text>')
+    fq = r430["same_pharma_folio_on_q20_paras"]
+    fh = r430["same_pharma_folio_on_herbal_s1A"]
+    b_rows = [
+        ("Same Pharma -&gt; Q20", fq["ratio_same_over_diff"], f"{fq['ratio_same_over_diff']:.2f}x (J={fq['obs_same_jaccard']:.4f} vs {fq['obs_diff_jaccard']:.4f}, p={fq['perm_p_gt']:.4f}!)", "#059669"),
+        ("Same Pharma -&gt; Herbal", fh["ratio_same_over_diff"], f"{fh['ratio_same_over_diff']:.2f}x (J={fh['obs_same_jaccard']:.4f} vs {fh['obs_diff_jaccard']:.4f}, p={fh['perm_p_gt']:.4f} ns)", "#64748b"),
+    ]
+    for idx, (lbl, rat, txt, col) in enumerate(b_rows):
+        yc = 336 + idx * 36
+        bw = min(max((rat / 2.0) * 105.0, 8.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="420" class="axis" style="font-size:7.2px;fill:#1e293b">• Pharma folios group Lf weakly by Q20 recipe co-usage (p=0.033)</text>')
+    lines.append('  <text x="40" y="444" class="axis" style="font-size:7.1px;fill:#475569">• Same-shelf row permutation is null (p=0.65-0.70, small-n controlled)</text>')
+
+    # Panel C (Right): Exp429 Q20 PROC Sub-Channel Phase Staging & Directed Micro-Syntax
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Q20 Directed Micro-Syntax &amp; Phase Split (Exp429)</text>')
+    da = r429["directed_asymmetry_vs_1000x_shuffle"]
+    ps = r429["phase_staging_by_subchannel"]
+    kw = r429["kruskal_wallis_4channel_position"]
+    bx0 = 620.0
+    c_rows = [
+        ("S:edy -&gt; P:qo vs rev", abs(da["QO_to_EDY_vs_rev"]["asym"]) * 100.0, f"{da['QO_to_EDY_vs_rev']['rev']} vs {da['QO_to_EDY_vs_rev']['fwd']} (2.14x, p=0.0010!)", "#059669"),
+        ("S:ey -&gt; P:qo vs rev", abs(da["QO_to_EY_vs_rev"]["asym"]) * 100.0, f"{da['QO_to_EY_vs_rev']['rev']} vs {da['QO_to_EY_vs_rev']['fwd']} (1.86x, p=0.0010!)", "#2563eb"),
+        ("MAT -&gt; S:edy vs rev", abs(da["EDY_to_MAT_vs_rev"]["asym"]) * 100.0, f"{da['EDY_to_MAT_vs_rev']['rev']} vs {da['EDY_to_MAT_vs_rev']['fwd']} (1.58x, p=0.0010!)", "#7c3aed"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(c_rows):
+        yc = 124 + idx * 32
+        bw = min(max((pct / 45.0) * 105.0, 8.0), 105.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="230" class="val" style="font-size:7.4px;fill:#059669">• Canonical Clause Order: [MAT] -&gt; [S:edy] -&gt; [P:qo] (Odd-&gt;Even r={r429["blind_odd_even_4x4_replication"]["spearman_r"]:+.4f})</text>')
+    lines.append(f'  <text x="482" y="254" class="val" style="font-size:7.2px;fill:#1e293b">Paragraph Phase Split (KW H={kw["H"]:.1f}, p={kw["p_value"]:.2e}; EDY vs EY p={kw["mw_p_EDY_vs_EY"]:.2e}):</text>')
+    p_rows = [
+        ("PROC_QO (P:qo)", ps["PROC_QO"]["mean_para_pos"], "#2563eb"),
+        ("PROC_EDY (-edy)", ps["PROC_EDY"]["mean_para_pos"], "#059669"),
+        ("MAT (Lf/-ar/-al)", ps["MAT"]["mean_para_pos"], "#d97706"),
+        ("PROC_EY (-ey)", ps["PROC_EY"]["mean_para_pos"], "#7c3aed"),
+    ]
+    for idx, (lbl, mp, col) in enumerate(p_rows):
+        yc = 282 + idx * 32
+        bw = min(max(((mp - 0.44) / 0.10) * 140.0, 8.0), 140.0)
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="596" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{596 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">mean pos = {mp:.4f}</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#1e293b">• S:edy (early 0.475) and S:ey (late 0.521) are NOT synonyms — they</text>')
+    lines.append('  <text x="482" y="444" class="axis" style="font-size:7.1px;fill:#475569">  occupy opposite recipe phases (p=2.1e-4) before P:qo (58.8% / 49.0%).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.9.0 (430-Exp Milestone): Lf-&gt;visual single-word null (0/220 FDR); Q20 clause order MAT-&gt;S:edy-&gt;P:qo (Odd-&gt;Even r=+0.912, p=8.8e-7); 0 plaintext words.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -13208,6 +13292,9 @@ def generate_figures() -> list[Path]:
     r425 = json.loads((RESULTS_DIR / "exp425_3section_38words_tfidf_localization_vs_function_words.json").read_text(encoding="utf-8"))
     r426 = json.loads((RESULTS_DIR / "exp426_pharma_lf_shelf_tier_vs_herbal_visual_root_canopy.json").read_text(encoding="utf-8"))
     r427 = json.loads((RESULTS_DIR / "exp427_q20_recipe_two_channel_process_vs_ingredient_alternation.json").read_text(encoding="utf-8"))
+    r428 = json.loads((RESULTS_DIR / "exp428_q20_mat_lf_words_vs_herbal_16d_visual_profiles.json").read_text(encoding="utf-8"))
+    r429 = json.loads((RESULTS_DIR / "exp429_q20_proc_subclasses_paragraph_phase_staging.json").read_text(encoding="utf-8"))
+    r430 = json.loads((RESULTS_DIR / "exp430_pharma_same_shelf_lf_cooccurrence_on_herbal_folios.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -13338,6 +13425,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig126_exp419_421_420exp_milestone_rosetta_bridges_margin_keys_and_pharma_q20.svg", build_fig126_exp419_421(r419, r420, r421)),
         (FIGURES_DIR / "fig127_exp422_424_pharma_lf_slot_3section_triangle_and_lc_jars.svg", build_fig127_exp422_424(r422, r423, r424)),
         (FIGURES_DIR / "fig128_exp425_427_freq_triangle_pharma_shelves_and_q20_2channel.svg", build_fig128_exp425_427(r425, r426, r427)),
+        (FIGURES_DIR / "fig129_exp428_430_lf_visual_null_q20_microsyntax_and_pharma_coocc.svg", build_fig129_exp428_430(r428, r429, r430)),
     ]
     written = []
     for path, content in outputs:

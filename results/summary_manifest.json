@@ -1,5 +1,5 @@
 {
-  "version": "15.8.0",
+  "version": "15.9.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -538,6 +538,12 @@
     "exp425_rare_med_triangle_or": 10.24,
     "exp426_shelf_root_canopy_r": 0.2308,
     "exp427_q20_2chan_odd_even_r": 1.0,
-    "exp427_proc_to_proc_obs": 0.4911
+    "exp427_proc_to_proc_obs": 0.4911,
+    "exp428_lf_16d_fdr_hits": 0,
+    "exp428_lf_16d_odd_even_r": 0.0957,
+    "exp429_q20_4chan_kw_h": 27.299,
+    "exp429_q20_4x4_odd_even_r": 0.9118,
+    "exp429_edy_to_qo_asym": -0.3622,
+    "exp430_same_pharma_q20_ratio": 1.388
   }
 }

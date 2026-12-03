@@ -1,0 +1,132 @@
+{
+  "experiment": "Exp428",
+  "n_scribe1_herbalA_folios": 87,
+  "n_tested_triangle_Lf_words": 22,
+  "n_core_visual_traits": 10,
+  "n_total_word_trait_pairs": 220,
+  "raw_p_lt_005_pairs": 13,
+  "bh_fdr_lt_005_pairs": 0,
+  "omnibus_2000x_permutation": {
+    "obs_mean_abs_cohens_d": 0.2884,
+    "obs_max_abs_cohens_d": 2.1794,
+    "obs_mean_abs_zdiff": 0.285,
+    "null_mean_abs_zdiff": 0.256,
+    "perm_p_mean": 0.062,
+    "perm_p_max": 0.027
+  },
+  "blind_odd_even_replication": {
+    "n_replicated_pairs": 200,
+    "spearman_r": 0.0957,
+    "p_value": 0.17768
+  },
+  "top_word_trait_associations": [
+    {
+      "word": "otar",
+      "global_cnt": 146,
+      "n_herbal_s1_folios": 5,
+      "trait": "root_to_canopy_ratio",
+      "cohens_d": 2.179,
+      "mw_p": 0.00369,
+      "bh_q": 0.2706
+    },
+    {
+      "word": "otar",
+      "global_cnt": 146,
+      "n_herbal_s1_folios": 5,
+      "trait": "bot_root_paint_pct",
+      "cohens_d": 1.627,
+      "mw_p": 0.00313,
+      "bh_q": 0.2706
+    },
+    {
+      "word": "oteol",
+      "global_cnt": 37,
+      "n_herbal_s1_folios": 4,
+      "trait": "canopy_blossom_color_pct",
+      "cohens_d": 1.588,
+      "mw_p": 0.00931,
+      "bh_q": 0.4096
+    },
+    {
+      "word": "oteol",
+      "global_cnt": 37,
+      "n_herbal_s1_folios": 4,
+      "trait": "top_canopy_paint_pct",
+      "cohens_d": 1.478,
+      "mw_p": 0.00931,
+      "bh_q": 0.4096
+    },
+    {
+      "word": "otar",
+      "global_cnt": 146,
+      "n_herbal_s1_folios": 5,
+      "trait": "root_branching_edge_ratio",
+      "cohens_d": 1.045,
+      "mw_p": 0.06013,
+      "bh_q": 0.7203
+    },
+    {
+      "word": "okar",
+      "global_cnt": 135,
+      "n_herbal_s1_folios": 4,
+      "trait": "leaf_edge_serration_ratio",
+      "cohens_d": 0.983,
+      "mw_p": 0.08319,
+      "bh_q": 0.7203
+    },
+    {
+      "word": "oteol",
+      "global_cnt": 37,
+      "n_herbal_s1_folios": 4,
+      "trait": "dark_root_umber_pct",
+      "cohens_d": 0.95,
+      "mw_p": 0.51165,
+      "bh_q": 0.8659
+    },
+    {
+      "word": "chos",
+      "global_cnt": 39,
+      "n_herbal_s1_folios": 7,
+      "trait": "leaf_edge_serration_ratio",
+      "cohens_d": 0.902,
+      "mw_p": 0.13434,
+      "bh_q": 0.7203
+    },
+    {
+      "word": "otar",
+      "global_cnt": 146,
+      "n_herbal_s1_folios": 5,
+      "trait": "blue_pigment_pct",
+      "cohens_d": 0.884,
+      "mw_p": 0.08152,
+      "bh_q": 0.7203
+    },
+    {
+      "word": "okar",
+      "global_cnt": 135,
+      "n_herbal_s1_folios": 4,
+      "trait": "dark_root_umber_pct",
+      "cohens_d": -0.86,
+      "mw_p": 0.02861,
+      "bh_q": 0.7203
+    },
+    {
+      "word": "otor",
+      "global_cnt": 39,
+      "n_herbal_s1_folios": 10,
+      "trait": "leaf_edge_serration_ratio",
+      "cohens_d": -0.731,
+      "mw_p": 0.03609,
+      "bh_q": 0.7203
+    },
+    {
+      "word": "sar",
+      "global_cnt": 80,
+      "n_herbal_s1_folios": 6,
+      "trait": "bot_root_paint_pct",
+      "cohens_d": -0.723,
+      "mw_p": 0.10355,
+      "bh_q": 0.7203
+    }
+  ]
+}

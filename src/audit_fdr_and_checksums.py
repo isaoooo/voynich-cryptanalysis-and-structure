@@ -381,6 +381,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r425 = load("exp425_3section_38words_tfidf_localization_vs_function_words.json")
     r426 = load("exp426_pharma_lf_shelf_tier_vs_herbal_visual_root_canopy.json")
     r427 = load("exp427_q20_recipe_two_channel_process_vs_ingredient_alternation.json")
+    r428 = load("exp428_q20_mat_lf_words_vs_herbal_16d_visual_profiles.json")
+    r429 = load("exp429_q20_proc_subclasses_paragraph_phase_staging.json")
+    r430 = load("exp430_pharma_same_shelf_lf_cooccurrence_on_herbal_folios.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1055,6 +1058,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp426_pharma_shelf_vs_herbal_root_canopy_spearman", "positive_claim", float(r426["herbal_visual_coupling"]["top_minus_bot_Lf_vs_root_to_canopy_ratio"]["p_value"])),
         ("exp427_q20_proc_to_proc_clustering_perm", "positive_claim", float(r427["within_line_transition_vs_1000x_shuffle"]["PROC_to_PROC_perm_p_gt"])),
         ("exp427_q20_mat_to_proc_repulsion_perm", "positive_claim", float(r427["within_line_transition_vs_1000x_shuffle"]["MAT_to_PROC_perm_p_lt"])),
+        ("exp428_lf_16d_visual_odd_even_null_check", "null_result", float(r428["blind_odd_even_replication"]["p_value"])),
+        ("exp429_q20_4channel_phase_staging_kw", "positive_claim", float(r429["kruskal_wallis_4channel_position"]["p_value"])),
+        ("exp429_q20_edy_vs_ey_phase_mw", "positive_claim", float(r429["kruskal_wallis_4channel_position"]["mw_p_EDY_vs_EY"])),
+        ("exp429_q20_4x4_odd_even_spearman", "positive_claim", float(r429["blind_odd_even_4x4_replication"]["p_value"])),
+        ("exp429_q20_edy_precedes_qo_asym_perm", "positive_claim", float(r429["directed_asymmetry_vs_1000x_shuffle"]["QO_to_EDY_vs_rev"]["perm_p_2sided"])),
+        ("exp429_q20_mat_precedes_edy_asym_perm", "positive_claim", float(r429["directed_asymmetry_vs_1000x_shuffle"]["EDY_to_MAT_vs_rev"]["perm_p_2sided"])),
+        ("exp430_same_pharma_folio_q20_coocc_perm", "positive_claim", float(r430["same_pharma_folio_on_q20_paras"]["perm_p_gt"])),
+        ("exp430_same_pharma_folio_herbal_null_check", "null_result", float(r430["same_pharma_folio_on_herbal_s1A"]["perm_p_gt"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
