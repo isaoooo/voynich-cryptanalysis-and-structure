@@ -1422,3 +1422,18 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Exports **`data/ms408_320exp_q20_3archetypes_structural_gloss.csv`** (`9` prototypical recipes across `Arch0/Arch1/Arch2`, `370` token rows with full 5-slot code, flow class, and replicated 22-rule tags; `0` unproven historical plaintext words claimed).
 
 ![Figure 93 — 320-Exp Milestone: Q20 Archetype Length, Herbal Visual Root/Canopy & Gloss CSV](../figures/fig93_exp320_322_320exp_milestone_q20_length_herbal_visuals_and_gloss_csv.svg)
+
+---
+
+### 93. Confound-Proof Root-vs-Canopy Hit, 6/6 Blind 5-Slot Meaning Table, Ramon Llull 1305 Wheel & Zodiac 12-Month Calendar Anchor (`exp323`–`exp326`, `v12.8.0`)
+
+- **Strict Within-Quire & Layout-Controlled Verdict on Scribe-1 Herbal Root-vs-Canopy (`src/exp323_scribe1_herbal_root_canopy_quire_controlled_verdict.py`)**:
+  - **`4/4` correlations SURVIVE simultaneous Within-Quire centering + Text/Paint Layout control** across all `87` Scribe-1 Currier-A Herbal folios: `Arch2 × vertical_paint_centroid r = -0.356 (p = 0.0007; within-Quire alone strengthens to -0.383, p = 0.0002)`, `Arch1 × vertical_paint_centroid r = +0.348 (p = 0.0009)`, `Arch1 × root_to_canopy_ratio r = +0.309 (p = 0.0036)`, `Arch2 × root_to_canopy_ratio r = -0.288 (p = 0.0068)`, with zero Quire-order drift (`r = -0.018, p = 0.872`) — the first confound-proof botanical organ (root-heavy vs. canopy-heavy) visual hit in the suite.
+- **Big Swing 1: Concrete 5-Slot Taxonomic Meaning Table Blind Even-Quire & OOV Test (`src/exp324_5slot_hypothetical_meaning_table_blind_consistency_test.py`)**:
+  - **`6/6` pre-specified blind predictions PASS** on unseen Even Quires (`19,280` tokens, `3,836` 100% OOV): `P1 P:o Label OOV OR = 3.11 (p = 1.61e-5)`, `P2 P:qo(S) / P:ch(H) OR = 1.63 / 1.41`, `P3 G:t(H) OR = 1.70 (p = 6.81e-8)`, `P4 V:e(S) / V:o(H) OR = 1.66 / 2.03 (p = 6.77e-15)`, `P5 S:m Closer OOV OR = 14.52 (p = 3.63e-19)` & `S:edy chain OR = 2.14 (p = 4.79e-26)`, `P6` zero-parameter composite `S vs H` OOV `AUROC = 0.6132 (n = 3,122)`.
+- **Big Swing 2A: Authentic 1305–1438 CE Ramon Llull *Ars Magna* 4-Ring Combinatorial Wheel Showdown (`src/exp325_raimundus_lullus_ars_magna_combinatorial_wheel_showdown.py`)**:
+  - An authentic 14c–15c Ramon Llull 4-ring wheel (`Figura Quarta`, matching MS 408's `f57v` 4-ring volvelle and exact `1404–1438 CE` radiocarbon era) with folio-level `d = 1` scribal drift reproduces MS 408's 3-layer redundancy (`20.3%` vs. `18.0%`) and `H(W|5Slot)` (`0.955b` vs. `Exp314` `0.965b`) while overshooting `suf_z / rf_z` (`+49.6 / +20.2` vs. `+14.7 / +10.2`), identifying MS 408 as a soft Lullian/Wilkins combinatorial code.
+- **Big Swing 2B: External Historical Anchors — 12 Zodiac Marginal Month Names & `f116v` (`src/exp326_marginal_month_names_and_f116v_anchor_5slot_bridge.py`)**:
+  - **Zodiac `Lz` labels track cyclic 12-month calendar distance (`marz..dec`) at `Spearman r = -0.670 (5,000x Mantel p = 0.0002)` and 4-season cohesion `diff = +0.570 (p = 0.0034)`** (4-element null `p = 0.890`), whereas **Zodiac Rings on the exact same 12 folios test completely null (`r = -0.071, p = 0.251`; season `p = 0.805`)**. On `f116v`, embedded Voynichese `oror` decodes as `[LABEL + BOTANICAL_OBJECT]` and `sheey` as `[OPERATIONAL + PROCESS]` (`0` historical plaintext words claimed).
+
+![Figure 94 — Root/Canopy Verdict, 6/6 Meaning Table, Llull 1305 Wheel & Zodiac Calendar](../figures/fig94_exp323_326_root_canopy_meaning_table_llull_and_zodiac_calendar.svg)

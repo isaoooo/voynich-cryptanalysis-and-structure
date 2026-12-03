@@ -1,0 +1,70 @@
+{
+  "experiment": "Exp326_Marginal_Month_Names_And_f116v_Anchor_5Slot_Bridge",
+  "zodiac_all_tokens_calendar_5slot": {
+    "n_folios": 12,
+    "cyclic_month_proximity": {
+      "spearman_r_dist_vs_sim": -0.1766,
+      "mantel_p_closer_more_similar": 0.09998000399920016
+    },
+    "same_season_5slot_cohesion": {
+      "diff_cos": 0.0958,
+      "mantel_p": 0.20715856828634274
+    },
+    "same_element_5slot_cohesion": {
+      "diff_cos": -0.0914,
+      "mantel_p": 0.7208558288342332
+    }
+  },
+  "zodiac_Lz_labels_calendar_5slot": {
+    "n_folios": 12,
+    "cyclic_month_proximity": {
+      "spearman_r_dist_vs_sim": -0.6702,
+      "mantel_p_closer_more_similar": 0.0001999600079984003
+    },
+    "same_season_5slot_cohesion": {
+      "diff_cos": 0.5698,
+      "mantel_p": 0.0033993201359728054
+    },
+    "same_element_5slot_cohesion": {
+      "diff_cos": -0.1858,
+      "mantel_p": 0.889622075584883
+    }
+  },
+  "zodiac_rings_calendar_5slot": {
+    "n_folios": 12,
+    "cyclic_month_proximity": {
+      "spearman_r_dist_vs_sim": -0.0712,
+      "mantel_p_closer_more_similar": 0.2509498100379924
+    },
+    "same_season_5slot_cohesion": {
+      "diff_cos": -0.0952,
+      "mantel_p": 0.8050389922015597
+    },
+    "same_element_5slot_cohesion": {
+      "diff_cos": 0.0585,
+      "mantel_p": 0.3041391721655669
+    }
+  },
+  "f116v_embedded_voynichese_5slot_decode": [
+    {
+      "line_id": "1",
+      "word": "oror",
+      "five_slot": "P:o|G:NONE|V:o|RF:f|S:or",
+      "tags": [
+        "LABEL_NOMINAL_OPERATOR",
+        "BOTANICAL_HERBAL_AND_BALNEO_TUBES",
+        "BOTANICAL_PLANT_NON_JAR_OBJECT"
+      ]
+    },
+    {
+      "line_id": "1",
+      "word": "sheey",
+      "five_slot": "P:sh|G:NONE|V:e|RF:e|S:ey",
+      "tags": [
+        "PROSE_MEDIAL_OPERATIONAL",
+        "PROCESS_ZODIAC_AND_NON_HERBAL"
+      ]
+    }
+  ],
+  "claimed_historical_plaintext_words": 0
+}

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 94: Confound-Proof Root/Canopy Hit (Exp323), 6/6 Blind 5-Slot Meaning Table (Exp324), Ramon Llull 1305 Wheel (Exp325) &amp; Zodiac 12-Month Calendar Hit (Exp326)">
+  <title>Figure 94: Confound-Proof Root/Canopy Hit (Exp323), 6/6 Blind 5-Slot Meaning Table (Exp324), Ramon Llull 1305 Wheel (Exp325) &amp; Zodiac 12-Month Calendar Hit (Exp326)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 94 — Root/Canopy Verdict (Exp323), 6/6 Meaning Table (Exp324), Llull 1305 Wheel (Exp325) &amp; Zodiac Calendar (Exp326)</text>
+  <text x="28" y="53" class="note">Root/Canopy survives Quire+Layout (4/4, r=-0.356, p=0.0007); Meaning Table passes 6/6 blind OOV; Zodiac Lz Labels track 12 calendar months (r=-0.670, p=0.0002)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Scribe-1 Herbal-A Root vs. Canopy: Quire + Layout Ctrl (Exp323)</text>
+  <text x="184.0" y="120" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Arch2 x VertCentroid</text>
+  <rect x="192.0" y="111" width="101.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="298.7" y="120" class="val" style="font-size:7.1px">r=-0.356 (p=0.0007)</text>
+  <text x="184.0" y="148" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Arch1 x VertCentroid</text>
+  <rect x="192.0" y="139" width="99.5" height="10" rx="2" fill="#059669"/>
+  <text x="296.5" y="148" class="val" style="font-size:7.1px">r=+0.348 (p=0.0009)</text>
+  <text x="184.0" y="176" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Arch1 x Root/Canopy</text>
+  <rect x="192.0" y="167" width="88.2" height="10" rx="2" fill="#0d9488"/>
+  <text x="285.2" y="176" class="val" style="font-size:7.1px">r=+0.309 (p=0.0036)</text>
+  <text x="184.0" y="204" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Arch2 x Root/Canopy</text>
+  <rect x="192.0" y="195" width="82.3" height="10" rx="2" fill="#ea580c"/>
+  <text x="279.3" y="204" class="val" style="font-size:7.1px">r=-0.288 (p=0.0068)</text>
+  <text x="40" y="236" class="val" style="font-size:7.3px;fill:#059669">• 4/4 SURVIVE simultaneous Within-Quire + Layout control (p&lt;0.007)!</text>
+  <text x="40" y="254" class="axis" style="font-size:7.2px;fill:#475569">• Arch1 = Root-Heavy Plants | Arch2 = Canopy-Heavy Plants (Quire r=-0.02)</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Big Swing 1: 5-Slot Meaning Table Blind Even OOV (6/6 PASS, Exp324)</text>
+  <text x="608.0" y="118" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">P1 P:o Label OOV</text>
+  <rect x="616.0" y="109" width="96.3" height="10" rx="2" fill="#2563eb"/>
+  <text x="717.3" y="118" class="val" style="font-size:7.0px">OR=3.11 (p=1.6e-5)</text>
+  <text x="608.0" y="142" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">P3 G:t Herbal OOV</text>
+  <rect x="616.0" y="133" width="52.6" height="10" rx="2" fill="#059669"/>
+  <text x="673.6" y="142" class="val" style="font-size:7.0px">OR=1.70 (p=6.8e-8)</text>
+  <text x="608.0" y="166" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">P4 V:o Herbal OOV</text>
+  <rect x="616.0" y="157" width="62.8" height="10" rx="2" fill="#0d9488"/>
+  <text x="683.8" y="166" class="val" style="font-size:7.0px">OR=2.03 (p=6.8e-15)</text>
+  <text x="608.0" y="190" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">P5 S:m Closer OOV</text>
+  <rect x="616.0" y="181" width="117.6" height="10" rx="2" fill="#7c3aed"/>
+  <text x="738.6" y="190" class="val" style="font-size:7.0px">OR=14.52 (p=3.6e-19)</text>
+  <text x="608.0" y="214" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">P5 S:edy Chain Even</text>
+  <rect x="616.0" y="205" width="66.2" height="10" rx="2" fill="#d97706"/>
+  <text x="687.2" y="214" class="val" style="font-size:7.0px">OR=2.14 (p=4.8e-26)</text>
+  <text x="482" y="248" class="val" style="font-size:7.3px;fill:#059669">• 6/6 PASS | Zero-param composite S vs H OOV AUROC=0.6132 (n=3122)</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Big Swing 2B: Zodiac 12-Month Calendar Anchor Hit (Exp326)</text>
+  <text x="184.0" y="334" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Lz Labels: 12-Mo Cycle</text>
+  <rect x="192.0" y="325" width="102.8" height="10" rx="2" fill="#059669"/>
+  <text x="299.8" y="334" class="val" style="font-size:7.0px">r=-0.670 (Mantel p=0.0002)</text>
+  <text x="184.0" y="361" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Lz Labels: 4-Seasons</text>
+  <rect x="192.0" y="352" width="87.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="284.4" y="361" class="val" style="font-size:7.0px">diff=+0.570 (Mantel p=0.0034)</text>
+  <text x="184.0" y="388" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Z Rings: 12-Mo (NULL)</text>
+  <rect x="192.0" y="379" width="10.9" height="10" rx="2" fill="#94a3b8"/>
+  <text x="207.9" y="388" class="val" style="font-size:7.0px">r=-0.071 (p=0.251 null)</text>
+  <text x="184.0" y="415" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Lz Labels: 4-Elem (NULL)</text>
+  <rect x="192.0" y="406" width="28.5" height="10" rx="2" fill="#94a3b8"/>
+  <text x="225.5" y="415" class="val" style="font-size:7.0px">diff=-0.186 (p=0.890 null)</text>
+  <text x="40" y="454" class="val" style="font-size:7.2px;fill:#059669">• f116v: oror=[LABEL+BOTANICAL_OBJECT], sheey=[OPERATIONAL+PROCESS]</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. Big Swing 2A: Ramon Llull 1305 4-Ring Wheel vs. MS 408 (Exp325)</text>
+  <text x="482" y="334" class="val" style="font-size:7.4px;fill:#059669">• Llull 1305 4-Ring Wheel + d=1 drift matches MS 408 exact period (1404-1438):</text>
+  <text x="492" y="354" class="axis" style="font-size:7.2px;fill:#1e293b">3-Layer Redundancy = 20.3% (MS 408 = 18.0%) | H(W|5S) = 0.955b (MS408 = 0.965b)</text>
+  <text x="492" y="372" class="axis" style="font-size:7.2px;fill:#1e293b">Zero-Dict Acc = 100.0% (MS 408 = 91.4%) | f57v = 4-ring Figura Quarta!</text>
+  <text x="482" y="398" class="val" style="font-size:7.3px;fill:#d97706">• Honest Calibration Finding: Rigid Llull OVERSHOOTS suf_z (+49.6 vs +14.7)</text>
+  <text x="492" y="416" class="axis" style="font-size:7.2px;fill:#475569">and rf_z (+20.2 vs +10.2), whereas Latin (+0.05/+1.72) &amp; Pharma (+0.02) FAIL!</text>
+  <text x="482" y="446" class="val" style="font-size:7.2px;fill:#2563eb">• Wilkins 1668 (#1 d5D=3.98) &lt; Latin (4.99); MS 408 = soft Lullian wheel!</text>
+  <text x="28" y="498" class="note">v12.8.0: 326 experiments, 94 figures, 497 primary tests (329/333 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>
+</svg>

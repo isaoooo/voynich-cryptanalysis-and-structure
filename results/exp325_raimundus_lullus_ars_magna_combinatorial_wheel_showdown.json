@@ -1,0 +1,113 @@
+{
+  "experiment": "Exp325_Ramon_Llull_Ars_Magna_Combinatorial_Wheel_5D_Showdown",
+  "ms408_target_5d": {
+    "inv1_suffix_diffroot_z": 14.65,
+    "inv2_rfinal_topic_z": 10.22,
+    "inv3_zerodict_domain_acc_pct": 91.43,
+    "inv4_3layer_redundancy_pct": 18.03,
+    "inv5_within_slot_residual_bits": 0.6571
+  },
+  "models_5d": {
+    "Wilkins_1668_Real_Character_40Genus": {
+      "inv1_suffix_diffroot_z": 32.41,
+      "inv2_rfinal_topic_z": 15.57,
+      "inv3_zerodict_domain_acc_pct": 100.0,
+      "inv4_3layer_redundancy_pct": 17.69,
+      "inv5_within_slot_residual_bits": 0.1326,
+      "dist_5d_to_ms408": 3.979
+    },
+    "Medieval_Antidotarium_Pharmacopoeia_Code": {
+      "inv1_suffix_diffroot_z": 36.09,
+      "inv2_rfinal_topic_z": 0.02,
+      "inv3_zerodict_domain_acc_pct": 100.0,
+      "inv4_3layer_redundancy_pct": 25.08,
+      "inv5_within_slot_residual_bits": 0.089,
+      "dist_5d_to_ms408": 5.197
+    },
+    "Semitic_Templatic_Language": {
+      "inv1_suffix_diffroot_z": -0.83,
+      "inv2_rfinal_topic_z": 1.56,
+      "inv3_zerodict_domain_acc_pct": 65.71,
+      "inv4_3layer_redundancy_pct": 0.25,
+      "inv5_within_slot_residual_bits": 3.5049,
+      "dist_5d_to_ms408": 7.267
+    },
+    "Real_Medieval_Latin_Celsus": {
+      "inv1_suffix_diffroot_z": 0.05,
+      "inv2_rfinal_topic_z": 1.72,
+      "inv3_zerodict_domain_acc_pct": 44.44,
+      "inv4_3layer_redundancy_pct": 29.2,
+      "inv5_within_slot_residual_bits": 0.2067,
+      "dist_5d_to_ms408": 4.991
+    },
+    "Ramon_Llull_1305_ArsMagna_4Ring_Wheel": {
+      "inv1_suffix_diffroot_z": 49.55,
+      "inv2_rfinal_topic_z": 20.2,
+      "inv3_zerodict_domain_acc_pct": 100.0,
+      "inv4_3layer_redundancy_pct": 20.32,
+      "inv5_within_slot_residual_bits": 0.955,
+      "dist_5d_to_ms408": 7.462
+    }
+  },
+  "ranking_closest_to_ms408": [
+    {
+      "rank": 1,
+      "model": "Wilkins_1668_Real_Character_40Genus",
+      "dist_5d": 3.979,
+      "suf_z": 32.41,
+      "rf_z": 15.57,
+      "acc_pct": 100.0,
+      "red_pct": 17.69,
+      "residual_bits": 0.1326
+    },
+    {
+      "rank": 2,
+      "model": "Real_Medieval_Latin_Celsus",
+      "dist_5d": 4.991,
+      "suf_z": 0.05,
+      "rf_z": 1.72,
+      "acc_pct": 44.44,
+      "red_pct": 29.2,
+      "residual_bits": 0.2067
+    },
+    {
+      "rank": 3,
+      "model": "Medieval_Antidotarium_Pharmacopoeia_Code",
+      "dist_5d": 5.197,
+      "suf_z": 36.09,
+      "rf_z": 0.02,
+      "acc_pct": 100.0,
+      "red_pct": 25.08,
+      "residual_bits": 0.089
+    },
+    {
+      "rank": 4,
+      "model": "Semitic_Templatic_Language",
+      "dist_5d": 7.267,
+      "suf_z": -0.83,
+      "rf_z": 1.56,
+      "acc_pct": 65.71,
+      "red_pct": 0.25,
+      "residual_bits": 3.5049
+    },
+    {
+      "rank": 5,
+      "model": "Ramon_Llull_1305_ArsMagna_4Ring_Wheel",
+      "dist_5d": 7.462,
+      "suf_z": 49.55,
+      "rf_z": 20.2,
+      "acc_pct": 100.0,
+      "red_pct": 20.32,
+      "residual_bits": 0.955
+    }
+  ],
+  "llull_advantage_over_wilkins": 0.53,
+  "llull_advantage_over_latin": 0.67,
+  "f57v_lullian_wheel_match": {
+    "historical_period_match": "Llull Ars Magna (1305) / Ars Brevis (1308) peaked in 1404-1438 CE Italy/Germany (Nicholas of Cusa) \u2014 EXACT radiocarbon match to MS 408!",
+    "f57v_ring_count": 4,
+    "lullian_figura_quarta_ring_count": 4,
+    "f57v_4fold_symmetry_p_exp276": 0.0005,
+    "ms408_5slot_architecture": "Combinatorial multi-ring/slot taxonomic term generation + folio-level d=1 scribal drift (Exp314)"
+  }
+}

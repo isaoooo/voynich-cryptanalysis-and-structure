@@ -287,6 +287,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r319 = load("exp319_herbal_128folios_to_quire20_recipe_archetypes_matching.json")
     r320 = load("exp320_320exp_milestone_q20_archetypes_structure_and_gallows.json")
     r321 = load("exp321_herbal_archetypes_vs_16d_botanical_visual_features.json")
+    r323 = load("exp323_scribe1_herbal_root_canopy_quire_controlled_verdict.json")
+    r324 = load("exp324_5slot_hypothetical_meaning_table_blind_consistency_test.json")
+    r326 = load("exp326_marginal_month_names_and_f116v_anchor_5slot_bridge.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -778,6 +781,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp321_scribe1_herbalA_arch2_vs_vert_centroid_spearman", "positive_claim", float(r321["Scribe1_CurrierA_Herbal_Only"]["top_5"][0]["p"])),
         ("exp321_scribe1_herbalA_arch1_vs_root_canopy_spearman", "positive_claim", float(r321["Scribe1_CurrierA_Herbal_Only"]["top_5"][2]["p"])),
         ("exp321_currierB_herbal_visual_min_q_null_check", "null_result", float(r321["CurrierB_Herbal_Only"]["min_q"])),
+        ("exp323_scribe1_arch2_vert_centroid_quire_layout_ctrl", "positive_claim", float(r323["controlled_pairs"]["Arch2_vs_vertical_paint_centroid"]["quire_and_layout_controlled"]["p"])),
+        ("exp323_scribe1_arch1_root_canopy_quire_layout_ctrl", "positive_claim", float(r323["controlled_pairs"]["Arch1_vs_root_to_canopy_ratio"]["quire_and_layout_controlled"]["p"])),
+        ("exp324_blind_even_oov_po_label_fisher", "positive_claim", float(r324["P1_Prefix_o_EntityLabel_OOV"]["fisher_p"])),
+        ("exp324_blind_even_oov_vo_herbal_fisher", "positive_claim", float(r324["P4_Vowel_e_Process_vs_o_Botanical_OOV"]["V_o_in_H"]["fisher_p"])),
+        ("exp324_blind_even_oov_sm_closer_fisher", "positive_claim", float(r324["P5_Suffix_m_Closer_and_edy_Chain_Even"]["S_m_line_end_OOV"]["fisher_p"])),
+        ("exp326_zodiac_lz_cyclic_12month_mantel", "positive_claim", float(r326["zodiac_Lz_labels_calendar_5slot"]["cyclic_month_proximity"]["mantel_p_closer_more_similar"])),
+        ("exp326_zodiac_lz_4season_mantel", "positive_claim", float(r326["zodiac_Lz_labels_calendar_5slot"]["same_season_5slot_cohesion"]["mantel_p"])),
+        ("exp326_zodiac_rings_cyclic_month_null_check", "null_result", float(r326["zodiac_rings_calendar_5slot"]["cyclic_month_proximity"]["mantel_p_closer_more_similar"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

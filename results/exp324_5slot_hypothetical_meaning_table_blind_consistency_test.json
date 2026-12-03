@@ -1,0 +1,87 @@
+{
+  "experiment": "Exp324_5Slot_Hypothetical_Meaning_Table_Blind_Consistency_Test",
+  "n_blind_even_tokens": 19280,
+  "n_blind_even_oov_tokens": 3836,
+  "predictions_passed_of_6": 6,
+  "P1_Prefix_o_EntityLabel_OOV": {
+    "pos_rate": 0.4265,
+    "neg_rate": 0.1929,
+    "odds_ratio": 3.11,
+    "fisher_p": 1.6106592456911484e-05,
+    "pass_p001": true
+  },
+  "P2_Prefix_qo_Process_vs_ch_Botanical_OOV": {
+    "P_qo_in_S": {
+      "pos_rate": 0.1093,
+      "neg_rate": 0.07,
+      "odds_ratio": 1.63,
+      "fisher_p": 0.0013946392232399444,
+      "pass_p001": true
+    },
+    "P_ch_in_H": {
+      "pos_rate": 0.1777,
+      "neg_rate": 0.1327,
+      "odds_ratio": 1.41,
+      "fisher_p": 0.0025281059316088813,
+      "pass_p001": true
+    },
+    "pass": true
+  },
+  "P3_Gallows_k_vs_t_OOV": {
+    "G_k_in_S": {
+      "pos_rate": 0.3352,
+      "neg_rate": 0.3022,
+      "odds_ratio": 1.16,
+      "fisher_p": 0.0929075949050153,
+      "pass_p001": false
+    },
+    "G_t_in_H": {
+      "pos_rate": 0.2776,
+      "neg_rate": 0.1842,
+      "odds_ratio": 1.7,
+      "fisher_p": 6.814613308227113e-08,
+      "pass_p001": true
+    },
+    "pass": true
+  },
+  "P4_Vowel_e_Process_vs_o_Botanical_OOV": {
+    "V_e_in_S": {
+      "pos_rate": 0.4649,
+      "neg_rate": 0.3437,
+      "odds_ratio": 1.66,
+      "fisher_p": 3.3490636350995617e-09,
+      "pass_p001": true
+    },
+    "V_o_in_H": {
+      "pos_rate": 0.3709,
+      "neg_rate": 0.2254,
+      "odds_ratio": 2.03,
+      "fisher_p": 6.765424560415754e-15,
+      "pass_p001": true
+    },
+    "pass": true
+  },
+  "P5_Suffix_m_Closer_and_edy_Chain_Even": {
+    "S_m_line_end_OOV": {
+      "pos_rate": 0.0575,
+      "neg_rate": 0.0042,
+      "odds_ratio": 14.52,
+      "fisher_p": 3.6310927861622836e-19,
+      "pass_p001": true
+    },
+    "S_edy_after_edy_S": {
+      "pos_rate": 0.2277,
+      "neg_rate": 0.1211,
+      "odds_ratio": 2.14,
+      "fisher_p": 4.793798653792042e-26,
+      "pass_p001": true
+    },
+    "pass": true
+  },
+  "P6_ZeroParam_Composite_S_vs_H_OOV": {
+    "auroc": 0.6132,
+    "n_oov": 3122,
+    "pass": true
+  },
+  "claimed_historical_plaintext_words": 0
+}

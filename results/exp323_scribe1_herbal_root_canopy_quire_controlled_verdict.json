@@ -1,0 +1,108 @@
+{
+  "experiment": "Exp323_Scribe1_Herbal_Root_Canopy_Quire_Controlled_Verdict",
+  "n_folios": 87,
+  "quires": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "O"
+  ],
+  "verdict": "GENUINE_BOTANICAL_SIGNAL",
+  "n_pairs_surviving_strict_quire_and_layout_p005": 4,
+  "controlled_pairs": {
+    "Arch2_vs_vertical_paint_centroid": {
+      "raw": {
+        "r": -0.3532,
+        "p": 0.0007920572087089883
+      },
+      "within_quire": {
+        "r": -0.3833,
+        "p": 0.0002481930290506071
+      },
+      "layout_controlled": {
+        "r": -0.3242,
+        "p": 0.00218870726511349
+      },
+      "quire_and_layout_controlled": {
+        "r": -0.356,
+        "p": 0.0007141046031845901
+      },
+      "survives_strict_control_p005": true
+    },
+    "Arch1_vs_vertical_paint_centroid": {
+      "raw": {
+        "r": 0.3509,
+        "p": 0.0008615217520964891
+      },
+      "within_quire": {
+        "r": 0.3574,
+        "p": 0.0006782739214006164
+      },
+      "layout_controlled": {
+        "r": 0.3598,
+        "p": 0.0006190723354337656
+      },
+      "quire_and_layout_controlled": {
+        "r": 0.3483,
+        "p": 0.0009458011615697193
+      },
+      "survives_strict_control_p005": true
+    },
+    "Arch1_vs_root_to_canopy_ratio": {
+      "raw": {
+        "r": 0.315,
+        "p": 0.002964303063126044
+      },
+      "within_quire": {
+        "r": 0.3359,
+        "p": 0.0014702490628460253
+      },
+      "layout_controlled": {
+        "r": 0.3255,
+        "p": 0.002095927455328126
+      },
+      "quire_and_layout_controlled": {
+        "r": 0.3086,
+        "p": 0.0036323060878110055
+      },
+      "survives_strict_control_p005": true
+    },
+    "Arch2_vs_root_to_canopy_ratio": {
+      "raw": {
+        "r": -0.3148,
+        "p": 0.0029836055460776925
+      },
+      "within_quire": {
+        "r": -0.3273,
+        "p": 0.001971258122074975
+      },
+      "layout_controlled": {
+        "r": -0.2619,
+        "p": 0.014274578731063433
+      },
+      "quire_and_layout_controlled": {
+        "r": -0.2881,
+        "p": 0.006815705902590663
+      },
+      "survives_strict_control_p005": true
+    }
+  },
+  "confound_diagnostics": {
+    "n_toks_vs_vertical_paint_centroid": {
+      "r": -0.122,
+      "p": 0.2602268735991269
+    },
+    "n_toks_vs_Arch2": {
+      "r": 0.3024,
+      "p": 0.00441460696271324
+    },
+    "quire_idx_vs_Arch2": {
+      "r": -0.0175,
+      "p": 0.872450812312424
+    }
+  }
+}

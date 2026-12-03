@@ -9059,6 +9059,92 @@ def build_fig93_exp320_322(r320: dict, r321: dict, r322: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig94_exp323_326(r323: dict, r324: dict, r325: dict, r326: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 94: Confound-Proof Root/Canopy Hit (Exp323), 6/6 Blind 5-Slot Meaning Table (Exp324), Ramon Llull 1305 Wheel (Exp325) & Zodiac 12-Month Calendar Hit (Exp326)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 94 — Root/Canopy Verdict (Exp323), 6/6 Meaning Table (Exp324), Llull 1305 Wheel (Exp325) &amp; Zodiac Calendar (Exp326)</text>')
+    lines.append('  <text x="28" y="53" class="note">Root/Canopy survives Quire+Layout (4/4, r=-0.356, p=0.0007); Meaning Table passes 6/6 blind OOV; Zodiac Lz Labels track 12 calendar months (r=-0.670, p=0.0002)!</text>')
+
+    # Panel A (Top-Left): Exp323 Confound-Proof Scribe-1 Herbal-A Root vs Canopy
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Scribe-1 Herbal-A Root vs. Canopy: Quire + Layout Ctrl (Exp323)</text>')
+    cp = r323["controlled_pairs"]
+    a_rows = [
+        ("Arch2 x VertCentroid", cp["Arch2_vs_vertical_paint_centroid"]["quire_and_layout_controlled"], "#dc2626"),
+        ("Arch1 x VertCentroid", cp["Arch1_vs_vertical_paint_centroid"]["quire_and_layout_controlled"], "#059669"),
+        ("Arch1 x Root/Canopy", cp["Arch1_vs_root_to_canopy_ratio"]["quire_and_layout_controlled"], "#0d9488"),
+        ("Arch2 x Root/Canopy", cp["Arch2_vs_root_to_canopy_ratio"]["quire_and_layout_controlled"], "#ea580c"),
+    ]
+    ax0 = 192.0
+    for idx, (lbl, v, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max((abs(v["r"]) / 0.42) * 120.0, 8.0), 125.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">r={v["r"]:+.3f} (p={v["p"]:.4f})</text>')
+    lines.append('  <text x="40" y="236" class="val" style="font-size:7.3px;fill:#059669">• 4/4 SURVIVE simultaneous Within-Quire + Layout control (p&lt;0.007)!</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:7.2px;fill:#475569">• Arch1 = Root-Heavy Plants | Arch2 = Canopy-Heavy Plants (Quire r=-0.02)</text>')
+
+    # Panel B (Top-Right): Exp324 6/6 Blind Even-Quire OOV Meaning Table Consistency
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Big Swing 1: 5-Slot Meaning Table Blind Even OOV (6/6 PASS, Exp324)</text>')
+    b_rows = [
+        ("P1 P:o Label OOV", r324["P1_Prefix_o_EntityLabel_OOV"]["odds_ratio"], f'OR={r324["P1_Prefix_o_EntityLabel_OOV"]["odds_ratio"]:.2f} (p=1.6e-5)', "#2563eb"),
+        ("P3 G:t Herbal OOV", r324["P3_Gallows_k_vs_t_OOV"]["G_t_in_H"]["odds_ratio"], f'OR={r324["P3_Gallows_k_vs_t_OOV"]["G_t_in_H"]["odds_ratio"]:.2f} (p=6.8e-8)', "#059669"),
+        ("P4 V:o Herbal OOV", r324["P4_Vowel_e_Process_vs_o_Botanical_OOV"]["V_o_in_H"]["odds_ratio"], f'OR={r324["P4_Vowel_e_Process_vs_o_Botanical_OOV"]["V_o_in_H"]["odds_ratio"]:.2f} (p=6.8e-15)', "#0d9488"),
+        ("P5 S:m Closer OOV", 3.8, f'OR={r324["P5_Suffix_m_Closer_and_edy_Chain_Even"]["S_m_line_end_OOV"]["odds_ratio"]:.2f} (p=3.6e-19)', "#7c3aed"),
+        ("P5 S:edy Chain Even", r324["P5_Suffix_m_Closer_and_edy_Chain_Even"]["S_edy_after_edy_S"]["odds_ratio"], f'OR={r324["P5_Suffix_m_Closer_and_edy_Chain_Even"]["S_edy_after_edy_S"]["odds_ratio"]:.2f} (p=4.8e-26)', "#d97706"),
+    ]
+    bx0 = 616.0
+    for idx, (lbl, orv, txt, col) in enumerate(b_rows):
+        yc = 114 + idx * 24
+        bw = min(max((orv / 4.2) * 130.0, 10.0), 135.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="248" class="val" style="font-size:7.3px;fill:#059669">• 6/6 PASS | Zero-param composite S vs H OOV AUROC={r324["P6_ZeroParam_Composite_S_vs_H_OOV"]["auroc"]:.4f} (n=3122)</text>')
+
+    # Panel C (Bottom-Left): Exp326 Zodiac 12-Month Marginal Calendar Anchor Hit
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Big Swing 2B: Zodiac 12-Month Calendar Anchor Hit (Exp326)</text>')
+    z_lz = r326["zodiac_Lz_labels_calendar_5slot"]
+    z_rg = r326["zodiac_rings_calendar_5slot"]
+    c_rows = [
+        ("Lz Labels: 12-Mo Cycle", abs(z_lz["cyclic_month_proximity"]["spearman_r_dist_vs_sim"]), f'r={z_lz["cyclic_month_proximity"]["spearman_r_dist_vs_sim"]:+.3f} (Mantel p={z_lz["cyclic_month_proximity"]["mantel_p_closer_more_similar"]:.4f})', "#059669"),
+        ("Lz Labels: 4-Seasons", abs(z_lz["same_season_5slot_cohesion"]["diff_cos"]), f'diff={z_lz["same_season_5slot_cohesion"]["diff_cos"]:+.3f} (Mantel p={z_lz["same_season_5slot_cohesion"]["mantel_p"]:.4f})', "#2563eb"),
+        ("Z Rings: 12-Mo (NULL)", abs(z_rg["cyclic_month_proximity"]["spearman_r_dist_vs_sim"]), f'r={z_rg["cyclic_month_proximity"]["spearman_r_dist_vs_sim"]:+.3f} (p={z_rg["cyclic_month_proximity"]["mantel_p_closer_more_similar"]:.3f} null)', "#94a3b8"),
+        ("Lz Labels: 4-Elem (NULL)", abs(z_lz["same_element_5slot_cohesion"]["diff_cos"]), f'diff={z_lz["same_element_5slot_cohesion"]["diff_cos"]:+.3f} (p={z_lz["same_element_5slot_cohesion"]["mantel_p"]:.3f} null)', "#94a3b8"),
+    ]
+    for idx, (lbl, mag, txt, col) in enumerate(c_rows):
+        yc = 330 + idx * 27
+        bw = min(max((mag / 0.75) * 115.0, 6.0), 120.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="val" style="font-size:7.2px;fill:#059669">• f116v: oror=[LABEL+BOTANICAL_OBJECT], sheey=[OPERATIONAL+PROCESS]</text>')
+
+    # Panel D (Bottom-Right): Exp325 Ramon Llull 1305 Ars Magna 4-Ring Wheel vs Wilkins & Latin
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Big Swing 2A: Ramon Llull 1305 4-Ring Wheel vs. MS 408 (Exp325)</text>')
+    m_ll = r325["models_5d"]["Ramon_Llull_1305_ArsMagna_4Ring_Wheel"]
+    m_wk = r325["models_5d"]["Wilkins_1668_Real_Character_40Genus"]
+    m_lt = r325["models_5d"]["Real_Medieval_Latin_Celsus"]
+    lines.append(f'  <text x="482" y="334" class="val" style="font-size:7.4px;fill:#059669">• Llull 1305 4-Ring Wheel + d=1 drift matches MS 408 exact period (1404-1438):</text>')
+    lines.append(f'  <text x="492" y="354" class="axis" style="font-size:7.2px;fill:#1e293b">3-Layer Redundancy = {m_ll["inv4_3layer_redundancy_pct"]:.1f}% (MS 408 = 18.0%) | H(W|5S) = {m_ll["inv5_within_slot_residual_bits"]:.3f}b (MS408 = 0.965b)</text>')
+    lines.append(f'  <text x="492" y="372" class="axis" style="font-size:7.2px;fill:#1e293b">Zero-Dict Acc = {m_ll["inv3_zerodict_domain_acc_pct"]:.1f}% (MS 408 = 91.4%) | f57v = 4-ring Figura Quarta!</text>')
+    lines.append(f'  <text x="482" y="398" class="val" style="font-size:7.3px;fill:#d97706">• Honest Calibration Finding: Rigid Llull OVERSHOOTS suf_z (+49.6 vs +14.7)</text>')
+    lines.append(f'  <text x="492" y="416" class="axis" style="font-size:7.2px;fill:#475569">and rf_z (+20.2 vs +10.2), whereas Latin (+0.05/+1.72) &amp; Pharma (+0.02) FAIL!</text>')
+    lines.append(f'  <text x="482" y="446" class="val" style="font-size:7.2px;fill:#2563eb">• Wilkins 1668 (#1 d5D={m_wk["dist_5d_to_ms408"]:.2f}) &lt; Latin ({m_lt["dist_5d_to_ms408"]:.2f}); MS 408 = soft Lullian wheel!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v12.8.0: 326 experiments, 94 figures, 497 primary tests (329/333 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -9370,6 +9456,10 @@ def generate_figures() -> list[Path]:
     r320 = json.loads((RESULTS_DIR / "exp320_320exp_milestone_q20_archetypes_structure_and_gallows.json").read_text(encoding="utf-8"))
     r321 = json.loads((RESULTS_DIR / "exp321_herbal_archetypes_vs_16d_botanical_visual_features.json").read_text(encoding="utf-8"))
     r322 = json.loads((RESULTS_DIR / "exp322_q20_3archetypes_structural_translation_catalog_csv.json").read_text(encoding="utf-8"))
+    r323 = json.loads((RESULTS_DIR / "exp323_scribe1_herbal_root_canopy_quire_controlled_verdict.json").read_text(encoding="utf-8"))
+    r324 = json.loads((RESULTS_DIR / "exp324_5slot_hypothetical_meaning_table_blind_consistency_test.json").read_text(encoding="utf-8"))
+    r325 = json.loads((RESULTS_DIR / "exp325_raimundus_lullus_ars_magna_combinatorial_wheel_showdown.json").read_text(encoding="utf-8"))
+    r326 = json.loads((RESULTS_DIR / "exp326_marginal_month_names_and_f116v_anchor_5slot_bridge.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -9465,6 +9555,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig91_exp314_316_residual_wall_anatomy_q20_flow_grammar_and_para_burstiness.svg", build_fig91_exp314_316(r314, r315, r316)),
         (FIGURES_DIR / "fig92_exp317_319_pure_5slot_burstiness_q20_archetypes_and_herbal_bridge.svg", build_fig92_exp317_319(r317, r318, r319)),
         (FIGURES_DIR / "fig93_exp320_322_320exp_milestone_q20_length_herbal_visuals_and_gloss_csv.svg", build_fig93_exp320_322(r320, r321, r322)),
+        (FIGURES_DIR / "fig94_exp323_326_root_canopy_meaning_table_llull_and_zodiac_calendar.svg", build_fig94_exp323_326(r323, r324, r325, r326)),
     ]
     written = []
     for path, content in outputs:

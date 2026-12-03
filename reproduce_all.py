@@ -338,6 +338,10 @@ from exp319_herbal_128folios_to_quire20_recipe_archetypes_matching import run_ex
 from exp320_320exp_milestone_q20_archetypes_structure_and_gallows import run_exp320
 from exp321_herbal_archetypes_vs_16d_botanical_visual_features import run_exp321
 from exp322_q20_3archetypes_structural_translation_catalog_csv import run_exp322
+from exp323_scribe1_herbal_root_canopy_quire_controlled_verdict import run_exp323
+from exp324_5slot_hypothetical_meaning_table_blind_consistency_test import run_exp324
+from exp325_raimundus_lullus_ars_magna_combinatorial_wheel_showdown import run_exp325
+from exp326_marginal_month_names_and_f116v_anchor_5slot_bridge import run_exp326
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -347,7 +351,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.7.0 — 322 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.8.0 — 326 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -687,6 +691,10 @@ def main():
     r320 = run_exp320()
     r321 = run_exp321()
     r322 = run_exp322()
+    r323 = run_exp323()
+    r324 = run_exp324()
+    r325 = run_exp325()
+    r326 = run_exp326()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -703,7 +711,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "12.7.0",
+        "version": "12.8.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1104,6 +1112,10 @@ def main():
             "exp320_q20_archetypes_tok_H": r320["kruskal_token_count"]["H"],
             "exp321_scribe1_herbalA_visual_fdr_hits": r321["Scribe1_CurrierA_Herbal_Only"]["n_fdr_005"],
             "exp322_gloss_csv_rows": r322["n_total_token_rows"],
+            "exp323_scribe1_arch2_vert_both_r": r323["controlled_pairs"]["Arch2_vs_vertical_paint_centroid"]["quire_and_layout_controlled"]["r"],
+            "exp324_meaning_table_pass_of_6": r324["predictions_passed_of_6"],
+            "exp325_llull_residual_bits": r325["models_5d"]["Ramon_Llull_1305_ArsMagna_4Ring_Wheel"]["inv5_within_slot_residual_bits"],
+            "exp326_zodiac_lz_cyclic_r": r326["zodiac_Lz_labels_calendar_5slot"]["cyclic_month_proximity"]["spearman_r_dist_vs_sim"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
