@@ -1453,3 +1453,22 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Direct character-inventory mapping of MS 408's physical 4-ring volvelle **`f57v`** shows **Ring 3 (`+Cc, n = 52`) drops vowels (`e/o/a`) to `7.7%`** (vs. `28.8%–36.8%` on Rings 2, 4, 5) while surging to **`23.1%` Gallows (`k/t/p/f`) + `38.5%` Suffix-consonants (`y/l/r/n/m`) = `61.6%`** — a physically separated consonantal key ring.
 
 ![Figure 95 — 95-Fig Milestone: Zodiac Vowel Dial, Herbal t-Roots & Soft Llull 5D + f57v Ring-3](../figures/fig95_exp327_329_95fig_milestone_zodiac_vowel_dial_herbal_t_roots_and_f57v_ring3.svg)
+
+
+---
+
+## Section 95: Cross-Section Warm-Cold Vowel Audit, Blind Pharma/Herbal-B `t`-Root Validation & `f57v` 4-Ring Combinatorial Audit (`exp330`–`exp332`, `v12.10.0`)
+
+- **Experiment 330 — Cross-Section & Humoral Audit of `Exp327`'s Zodiac Warm-Cold Vowel Dial (`src/exp330_zodiac_warm_cold_vowel_axis_cross_section_and_humoral_test.py`)**:
+  - Across all prose sections, **Balneo (`B`, water/baths)** exhibits the **lowest `V:a` (`11.5%`)** — significantly lower than same-dialect **Herbal-B (`18.9%`, `p = 1.96e-22`)**, **Recipes (`17.9%`, `p = 1.42e-29`)**, and **Herbal-A (`13.5%`, `p = 4.47e-4`)** — while surging to the **highest `S:edy` (`25.3%`)**, mirroring `Exp327`'s Zodiac Cold-Half signature (`V:a` collapse + `S:edy` `21×` jump).
+  - **Astronomical Stars (`Ls, n = 84`)** sit on the Cold end (`V:a = 6.0%`, `V:e = 21.4%`, `(a-e) = -15.5 pp`), while inside Scribe-1 Herbal-A (`n = 87`, Quire+Layout controlled) `(V:a - V:e)` shows **`0 / 16` visual pigment hits (`min p = 0.221`)**, ruling out a drawing-color artifact.
+- **Experiment 331 — Blind Cross-Section & Cross-Dialect Validation of `Exp328`'s Herbal `t`-Root Markers (`src/exp331_herbal_t_root_markers_blind_pharma_lf_cross_validation.py`)**:
+  - Zero-parameter blind transfer of `score_rc = RF:t + G:t - RF:h - P:ch`:
+    - **Test A (Currier-A Pharma Zandbergen `f88r` roots `n = 13` vs `f89r2+v2` complete plants `n = 29`)**: All `4/4` features shift in the predicted direction (`RF:t 15.4% vs 0.0%`, `P:ch 0.0% vs 20.7%`, `any_canopy 0.0% vs 24.1%`, `diff = +0.454, MW p1 = 0.0694`, power-limited by small `n`).
+    - **Test B (Objective 15 Pharma Scan Tiers, `n = 32` vs `68`)**: Same direction on `RF:t` (`9.4% vs 4.4%`) and `RF:h` (`3.1% vs 16.2%`), but **statistically null (`MW p1 = 0.273`, continuous `r = +0.032, p = 0.921`)**.
+    - **Test C (Unseen Currier-B Herbal-B, `n = 24`, Scribes 2 & 3)**: **Null (`vert r = -0.185, p = 0.386`; `root/canopy r = -0.204, p = 0.340`)**, proving `t`-Root coding is **Currier-A-specific**.
+- **Experiment 332 — Physical `f57v` 4-Ring Volvelle Combinatorial Slot-Alignment & Generation Test (`src/exp332_f57v_4ring_volvelle_combinatorial_generation_test.py`)**:
+  - The **Full 4-Ring Union (`21` chars)** covers **`99.90%` of all MS 408 prose tokens and `100.00%` of Top-100 words**.
+  - However, **Ring 3 alone (`13` non-vowels `cdfiklmprtvxy`, missing `h, q, s`) is FALSIFIED as a universal prose consonant generator (`28.9%` vs matched-size random null `41.8%, z = -0.92, p = 0.805`)**; instead, Ring 3 covers **`2.14×` more Zodiac `Lz` labels (`61.9%` vs prose `28.9%`)** and uniquely flips the highest Gallows cosine (`0.3815` vs `0.208–0.243`) and lowest Vowel cosine (`0.2082` vs `0.584–0.713`).
+
+![Figure 96 — Cross-Section Warm-Cold Audit, Blind Pharma/Herbal-B t-Roots & f57v 4-Ring Audit](../figures/fig96_exp330_332_cross_section_warm_cold_pharma_t_roots_and_f57v_4ring.svg)

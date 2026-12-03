@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 96: Cross-Section Warm-Cold Vowel Audit (Exp330), Blind Pharma &amp; Herbal-B t-Root Validation (Exp331) &amp; f57v 4-Ring Combinatorial Audit (Exp332)">
+  <title>Figure 96: Cross-Section Warm-Cold Vowel Audit (Exp330), Blind Pharma &amp; Herbal-B t-Root Validation (Exp331) &amp; f57v 4-Ring Combinatorial Audit (Exp332)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 96 — Cross-Section Warm-Cold Vowel Audit (Exp330), Blind Pharma/Herbal-B t-Roots (Exp331) &amp; f57v 4-Ring Audit (Exp332)</text>
+  <text x="28" y="53" class="note">Exp330: Balneo water drops V:a to 11.5% (p=2.0e-22) &amp; surges S:edy to 25.3%; Exp331: Herbal-A t-roots echo in Pharma f88r (p1=0.069) but NOT Herbal-B (null); Exp332: f57v 4-ring union covers 99.9% prose, Ring-3 alone 28.9% (null).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Cross-Section V:a (Warm) vs. S:edy (Cold/Fluid) Audit (Exp330)</text>
+  <text x="120.0" y="118" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Balneo (Water)</text>
+  <rect x="128.0" y="108" width="43.9" height="5.5" rx="1.5" fill="#d97706"/>
+  <rect x="128.0" y="114.5" width="96.1" height="5.5" rx="1.5" fill="#2563eb"/>
+  <text x="229.1" y="118" class="val" style="font-size:6.9px">V:a=11.5% | S:edy=25.3% | V:e=16.8%</text>
+  <text x="120.0" y="141" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Herbal-A</text>
+  <rect x="128.0" y="131" width="51.4" height="5.5" rx="1.5" fill="#d97706"/>
+  <rect x="128.0" y="137.5" width="4.0" height="5.5" rx="1.5" fill="#2563eb"/>
+  <text x="184.4" y="141" class="val" style="font-size:6.9px">V:a=13.5% | S:edy=0.1% | V:e=14.0%</text>
+  <text x="120.0" y="164" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Pharma Prose</text>
+  <rect x="128.0" y="154" width="55.0" height="5.5" rx="1.5" fill="#d97706"/>
+  <rect x="128.0" y="160.5" width="4.0" height="5.5" rx="1.5" fill="#2563eb"/>
+  <text x="188.0" y="164" class="val" style="font-size:6.9px">V:a=14.5% | S:edy=0.5% | V:e=36.9%</text>
+  <text x="120.0" y="187" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Recipes Q20</text>
+  <rect x="128.0" y="177" width="67.9" height="5.5" rx="1.5" fill="#d97706"/>
+  <rect x="128.0" y="183.5" width="51.2" height="5.5" rx="1.5" fill="#2563eb"/>
+  <text x="200.9" y="187" class="val" style="font-size:6.9px">V:a=17.9% | S:edy=13.5% | V:e=27.3%</text>
+  <text x="120.0" y="210" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Herbal-B</text>
+  <rect x="128.0" y="200" width="71.7" height="5.5" rx="1.5" fill="#d97706"/>
+  <rect x="128.0" y="206.5" width="48.1" height="5.5" rx="1.5" fill="#2563eb"/>
+  <text x="204.7" y="210" class="val" style="font-size:6.9px">V:a=18.9% | S:edy=12.7% | V:e=20.9%</text>
+  <text x="120.0" y="233" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Zodiac Lz</text>
+  <rect x="128.0" y="223" width="80.6" height="5.5" rx="1.5" fill="#d97706"/>
+  <rect x="128.0" y="229.5" width="14.7" height="5.5" rx="1.5" fill="#2563eb"/>
+  <text x="213.6" y="233" class="val" style="font-size:6.9px">V:a=21.2% | S:edy=3.9% | V:e=40.3%</text>
+  <text x="40" y="261" class="axis" style="font-size:7.0px;fill:#475569">Balneo V:a 11.5% &lt; H_B 18.9% (p=2e-22) &amp; S 17.9% (p=1e-29); Astro Ls V:a=6.0%; H_A visual 0/16 null.</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Blind Validation of Herbal-A t-Roots in Pharma &amp; Herbal-B (Exp331)</text>
+  <text x="586.0" y="126" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Pharma f88r Roots</text>
+  <rect x="594.0" y="117" width="90.7" height="10" rx="2" fill="#059669"/>
+  <text x="689.7" y="126" class="val" style="font-size:6.9px">diff=+0.454 (MW p1=0.0694, 4/4 dir!)</text>
+  <text x="586.0" y="156" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Pharma 15 Tiers</text>
+  <rect x="594.0" y="147" width="18.8" height="10" rx="2" fill="#d97706"/>
+  <text x="617.8" y="156" class="val" style="font-size:6.9px">diff=+0.094 (MW p1=0.273 NS)</text>
+  <text x="586.0" y="186" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Herbal-B Vert r</text>
+  <rect x="594.0" y="177" width="37.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="636.0" y="186" class="val" style="font-size:6.9px">r=-0.185 (p=0.386 NULL)</text>
+  <text x="586.0" y="216" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Herbal-B Root/Can</text>
+  <rect x="594.0" y="207" width="40.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="639.7" y="216" class="val" style="font-size:6.9px">r=-0.203 (p=0.340 NULL)</text>
+  <text x="482" y="246" class="val" style="font-size:7.1px;fill:#0f172a">Honest Verdict: t-Root vs h/ch-Canopy echoes in Currier-A Pharma f88r (p1=0.069),</text>
+  <text x="482" y="261" class="axis" style="font-size:7.0px;fill:#b91c1c">but does NOT transfer to Currier-B Herbal-B (Scribe 2/3): Currier-A-specific coding!</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. f57v Ring-3 (13 Non-Vowels) Skeleton Coverage vs. Null (Exp332A)</text>
+  <text x="128.0" y="338" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Zodiac Lz Labels</text>
+  <rect x="136.0" y="327" width="117.6" height="6.5" rx="1.5" fill="#2563eb"/>
+  <rect x="136.0" y="335" width="83.0" height="6.5" rx="1.5" fill="#94a3b8"/>
+  <text x="259.6" y="338" class="val" style="font-size:7.0px">Obs 61.9% vs Null 43.7% (z=+1.13)</text>
+  <text x="128.0" y="372" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">MS408 Top-100</text>
+  <rect x="136.0" y="361" width="62.7" height="6.5" rx="1.5" fill="#dc2626"/>
+  <rect x="136.0" y="369" width="87.4" height="6.5" rx="1.5" fill="#94a3b8"/>
+  <text x="229.4" y="372" class="val" style="font-size:7.0px">Obs 33.0% vs Null 46.0% (z=-0.95)</text>
+  <text x="128.0" y="406" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">MS408 All Prose</text>
+  <rect x="136.0" y="395" width="55.0" height="6.5" rx="1.5" fill="#dc2626"/>
+  <rect x="136.0" y="403" width="79.4" height="6.5" rx="1.5" fill="#94a3b8"/>
+  <text x="221.4" y="406" class="val" style="font-size:7.0px">Obs 28.9% vs Null 41.8% (z=-0.92)</text>
+  <text x="40" y="446" class="val" style="font-size:7.1px;fill:#b91c1c">• Ring 3 misses h/q/s -&gt; FALSIFIED as universal prose consonant generator (28.9%).</text>
+  <text x="40" y="463" class="axis" style="font-size:7.0px;fill:#2563eb">• Yet Ring 3 covers 2.14x more Zodiac Lz labels (61.9%) &amp; 4-Ring Union = 99.90% prose!</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. f57v 4-Ring Inventory Alignment to MS 408 5-Slots (Exp332B)</text>
+  <text x="542.0" y="334" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Ring_2 (20c)</text>
+  <rect x="550.0" y="323" width="101.7" height="6" rx="1.5" fill="#059669"/>
+  <rect x="550.0" y="331" width="37.7" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="657.7" y="334" class="val" style="font-size:6.9px">Vowel=0.66 | Gallows=0.24 | Suf=0.73</text>
+  <text x="542.0" y="363" text-anchor="end" class="axis" style="font-size:7.4px;fill:#b91c1c">Ring_3 (14c)</text>
+  <rect x="550.0" y="352" width="32.3" height="6" rx="1.5" fill="#dc2626"/>
+  <rect x="550.0" y="360" width="59.1" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="615.1" y="363" class="val" style="font-size:6.9px">Vowel=0.21 | Gallows=0.38 | Suf=0.50</text>
+  <text x="542.0" y="392" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Ring_4 (17c)</text>
+  <rect x="550.0" y="381" width="110.5" height="6" rx="1.5" fill="#059669"/>
+  <rect x="550.0" y="389" width="32.3" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="666.5" y="392" class="val" style="font-size:6.9px">Vowel=0.71 | Gallows=0.21 | Suf=0.78</text>
+  <text x="542.0" y="421" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Ring_5 (18c)</text>
+  <rect x="550.0" y="410" width="90.6" height="6" rx="1.5" fill="#059669"/>
+  <rect x="550.0" y="418" width="35.1" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="646.6" y="421" class="val" style="font-size:6.9px">Vowel=0.58 | Gallows=0.23 | Suf=0.75</text>
+  <text x="482" y="446" class="val" style="font-size:7.1px;fill:#059669">• 4-Ring Union (21 chars): covers 99.90% All Prose &amp; 100.0% Top-100 words!</text>
+  <text x="482" y="463" class="axis" style="font-size:7.0px;fill:#475569">• Ring 3 uniquely flips highest Gallows cos (0.38) &amp; lowest Vowel cos (0.21).</text>
+  <text x="28" y="498" class="note">v12.10.0: 332 experiments, 96 figures, 508 primary tests (336/340 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>
+</svg>

@@ -345,6 +345,9 @@ from exp326_marginal_month_names_and_f116v_anchor_5slot_bridge import run_exp326
 from exp327_zodiac_12month_seasonal_slot_drivers_and_humoral_axes import run_exp327
 from exp328_herbal_root_vs_canopy_slot_drivers_and_pharma_bridge import run_exp328
 from exp329_calibrated_lullian_wheel_5d_victory_and_f57v_ring_map import run_exp329
+from exp330_zodiac_warm_cold_vowel_axis_cross_section_and_humoral_test import run_exp330
+from exp331_herbal_t_root_markers_blind_pharma_lf_cross_validation import run_exp331
+from exp332_f57v_4ring_volvelle_combinatorial_generation_test import run_exp332
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -354,7 +357,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.9.0 — 329 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.10.0 — 332 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -701,6 +704,9 @@ def main():
     r327 = run_exp327()
     r328 = run_exp328()
     r329 = run_exp329()
+    r330 = run_exp330()
+    r331 = run_exp331()
+    r332 = run_exp332()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -717,7 +723,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "12.9.0",
+        "version": "12.10.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1125,6 +1131,9 @@ def main():
             "exp327_zodiac_vowel_only_r": r327["single_slot_only_cyclic_r"]["Only_Vowel"],
             "exp328_herbal_rft_vert_ctrl_r": r328["top_10_slot_drivers_quire_and_layout_controlled"][0]["r_vert_centroid_ctrl"],
             "exp329_soft_llull_d5": r329["models_5d"]["Soft_Ramon_Llull_1305_4Ring_Wheel"]["dist_5d_to_ms408"],
+            "exp330_balneo_va_pct": r330["section_profiles"]["B"]["V_a_pct"],
+            "exp331_pharma_f88r_rc_diff": r331["testA_zandbergen_f88r_roots_vs_f89_complete_plants"]["score_diff_root_minus_leaf"],
+            "exp332_f57v_4ring_prose_cov_pct": r332["full_4ring_union_inventory"]["all_prose_word_coverage_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

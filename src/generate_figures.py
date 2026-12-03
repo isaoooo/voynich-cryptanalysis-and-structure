@@ -9243,6 +9243,101 @@ def build_fig95_exp327_329(r327: dict, r328: dict, r329: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig96_exp330_332(r330: dict, r331: dict, r332: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 96: Cross-Section Warm-Cold Vowel Audit (Exp330), Blind Pharma & Herbal-B t-Root Validation (Exp331) & f57v 4-Ring Combinatorial Audit (Exp332)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 96 — Cross-Section Warm-Cold Vowel Audit (Exp330), Blind Pharma/Herbal-B t-Roots (Exp331) &amp; f57v 4-Ring Audit (Exp332)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp330: Balneo water drops V:a to 11.5% (p=2.0e-22) &amp; surges S:edy to 25.3%; Exp331: Herbal-A t-roots echo in Pharma f88r (p1=0.069) but NOT Herbal-B (null); Exp332: f57v 4-ring union covers 99.9% prose, Ring-3 alone 28.9% (null).</text>')
+
+    # Panel A (Top-Left): Exp330 Cross-Section V:a (Warm) vs S:edy (Cold/Fluid)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Cross-Section V:a (Warm) vs. S:edy (Cold/Fluid) Audit (Exp330)</text>')
+    sp = r330["section_profiles"]
+    a_keys = [("B", "Balneo (Water)"), ("H_A", "Herbal-A"), ("P", "Pharma Prose"), ("S", "Recipes Q20"), ("H_B", "Herbal-B"), ("Z_labels", "Zodiac Lz")]
+    ax0 = 128.0
+    for idx, (k, lbl) in enumerate(a_keys):
+        yc = 114 + idx * 23
+        va = sp[k]["V_a_pct"]
+        ve = sp[k]["V_e_pct"]
+        se = sp[k]["S_edy_pct"]
+        bw_a = min(max(va * 3.8, 4.0), 115.0)
+        bw_e = min(max(se * 3.8, 4.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw_a:.1f}" height="5.5" rx="1.5" fill="#d97706"/>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc + 0.5}" width="{bw_e:.1f}" height="5.5" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <text x="{ax0 + max(bw_a, bw_e) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">V:a={va:.1f}% | S:edy={se:.1f}% | V:e={ve:.1f}%</text>')
+    lines.append('  <text x="40" y="261" class="axis" style="font-size:7.0px;fill:#475569">Balneo V:a 11.5% &lt; H_B 18.9% (p=2e-22) &amp; S 17.9% (p=1e-29); Astro Ls V:a=6.0%; H_A visual 0/16 null.</text>')
+
+    # Panel B (Top-Right): Exp331 Blind Cross-Validation of Herbal-A t-Root Score
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Blind Validation of Herbal-A t-Roots in Pharma &amp; Herbal-B (Exp331)</text>')
+    ta = r331["testA_zandbergen_f88r_roots_vs_f89_complete_plants"]
+    tb = r331["testB_objective_15_pharma_scan_tiers"]
+    tc = r331["testC_unseen_currierB_herbalB_folios"]
+    b_rows = [
+        ("Pharma f88r Roots", ta["score_diff_root_minus_leaf"], f"diff={ta['score_diff_root_minus_leaf']:+.3f} (MW p1={ta['mw_p_one_sided_root_gt_leaf']:.4f}, 4/4 dir!)", "#059669"),
+        ("Pharma 15 Tiers", tb["score_diff_root_minus_leaf"], f"diff={tb['score_diff_root_minus_leaf']:+.3f} (MW p1={tb['mw_p_one_sided_root_gt_leaf']:.3f} NS)", "#d97706"),
+        ("Herbal-B Vert r", abs(tc["rc_score_vs_vert_centroid"]["spearman_r"]), f"r={tc['rc_score_vs_vert_centroid']['spearman_r']:+.3f} (p={tc['rc_score_vs_vert_centroid']['p']:.3f} NULL)", "#dc2626"),
+        ("Herbal-B Root/Can", abs(tc["rc_score_vs_root_to_canopy"]["spearman_r"]), f"r={tc['rc_score_vs_root_to_canopy']['spearman_r']:+.3f} (p={tc['rc_score_vs_root_to_canopy']['p']:.3f} NULL)", "#dc2626"),
+    ]
+    bx0 = 594.0
+    for idx, (lbl, mag, txt, col) in enumerate(b_rows):
+        yc = 122 + idx * 30
+        bw = min(max(abs(mag) * 200.0, 8.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="246" class="val" style="font-size:7.1px;fill:#0f172a">Honest Verdict: t-Root vs h/ch-Canopy echoes in Currier-A Pharma f88r (p1=0.069),</text>')
+    lines.append('  <text x="482" y="261" class="axis" style="font-size:7.0px;fill:#b91c1c">but does NOT transfer to Currier-B Herbal-B (Scribe 2/3): Currier-A-specific coding!</text>')
+
+    # Panel C (Bottom-Left): Exp332A f57v Ring-3 Consonantal Skeleton Coverage vs Random Null
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. f57v Ring-3 (13 Non-Vowels) Skeleton Coverage vs. Null (Exp332A)</text>')
+    cov = r332["ring3_consonantal_skeleton_coverage"]
+    c_rows = [
+        ("Zodiac Lz Labels", cov["Zodiac_Lz_Labels"]["obs_pct"], cov["Zodiac_Lz_Labels"]["null_mean_pct"], cov["Zodiac_Lz_Labels"]["z_score"], "#2563eb"),
+        ("MS408 Top-100", cov["MS408_Top100_Words"]["obs_pct"], cov["MS408_Top100_Words"]["null_mean_pct"], cov["MS408_Top100_Words"]["z_score"], "#dc2626"),
+        ("MS408 All Prose", cov["MS408_All_Prose"]["obs_pct"], cov["MS408_All_Prose"]["null_mean_pct"], cov["MS408_All_Prose"]["z_score"], "#dc2626"),
+    ]
+    cx0 = 136.0
+    for idx, (lbl, obs, nmu, zv, col) in enumerate(c_rows):
+        yc = 334 + idx * 34
+        bw_o = min(max(obs * 1.9, 6.0), 130.0)
+        bw_n = min(max(nmu * 1.9, 6.0), 130.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 7}" width="{bw_o:.1f}" height="6.5" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc + 1}" width="{bw_n:.1f}" height="6.5" rx="1.5" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{cx0 + max(bw_o, bw_n) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">Obs {obs:.1f}% vs Null {nmu:.1f}% (z={zv:+.2f})</text>')
+    lines.append('  <text x="40" y="446" class="val" style="font-size:7.1px;fill:#b91c1c">• Ring 3 misses h/q/s -&gt; FALSIFIED as universal prose consonant generator (28.9%).</text>')
+    lines.append('  <text x="40" y="463" class="axis" style="font-size:7.0px;fill:#2563eb">• Yet Ring 3 covers 2.14x more Zodiac Lz labels (61.9%) &amp; 4-Ring Union = 99.90% prose!</text>')
+
+    # Panel D (Bottom-Right): Exp332B f57v 4-Ring to 5-Slot Cosine Alignment
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. f57v 4-Ring Inventory Alignment to MS 408 5-Slots (Exp332B)</text>')
+    aln = r332["ring_to_5slot_alignment"]
+    dx0 = 550.0
+    for idx, rn in enumerate(("Ring_2", "Ring_3", "Ring_4", "Ring_5")):
+        yc = 330 + idx * 29
+        sc = aln[rn]["slot_cosines"]
+        is_r3 = rn == "Ring_3"
+        bw_v = min(max(sc["Vowel"] * 155.0, 4.0), 125.0)
+        bw_g = min(max(sc["Gallows"] * 155.0, 4.0), 125.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:{"#b91c1c" if is_r3 else "#1e293b"}">{rn} ({aln[rn]["n_unique_chars"]}c)</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 7}" width="{bw_v:.1f}" height="6" rx="1.5" fill="{"#dc2626" if is_r3 else "#059669"}"/>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc + 1}" width="{bw_g:.1f}" height="6" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <text x="{dx0 + max(bw_v, bw_g) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">Vowel={sc["Vowel"]:.2f} | Gallows={sc["Gallows"]:.2f} | Suf={sc["Suffix"]:.2f}</text>')
+    lines.append('  <text x="482" y="446" class="val" style="font-size:7.1px;fill:#059669">• 4-Ring Union (21 chars): covers 99.90% All Prose &amp; 100.0% Top-100 words!</text>')
+    lines.append('  <text x="482" y="463" class="axis" style="font-size:7.0px;fill:#475569">• Ring 3 uniquely flips highest Gallows cos (0.38) &amp; lowest Vowel cos (0.21).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v12.10.0: 332 experiments, 96 figures, 508 primary tests (336/340 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -9561,6 +9656,9 @@ def generate_figures() -> list[Path]:
     r327 = json.loads((RESULTS_DIR / "exp327_zodiac_12month_seasonal_slot_drivers_and_humoral_axes.json").read_text(encoding="utf-8"))
     r328 = json.loads((RESULTS_DIR / "exp328_herbal_root_vs_canopy_slot_drivers_and_pharma_bridge.json").read_text(encoding="utf-8"))
     r329 = json.loads((RESULTS_DIR / "exp329_calibrated_lullian_wheel_5d_victory_and_f57v_ring_map.json").read_text(encoding="utf-8"))
+    r330 = json.loads((RESULTS_DIR / "exp330_zodiac_warm_cold_vowel_axis_cross_section_and_humoral_test.json").read_text(encoding="utf-8"))
+    r331 = json.loads((RESULTS_DIR / "exp331_herbal_t_root_markers_blind_pharma_lf_cross_validation.json").read_text(encoding="utf-8"))
+    r332 = json.loads((RESULTS_DIR / "exp332_f57v_4ring_volvelle_combinatorial_generation_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -9658,6 +9756,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig93_exp320_322_320exp_milestone_q20_length_herbal_visuals_and_gloss_csv.svg", build_fig93_exp320_322(r320, r321, r322)),
         (FIGURES_DIR / "fig94_exp323_326_root_canopy_meaning_table_llull_and_zodiac_calendar.svg", build_fig94_exp323_326(r323, r324, r325, r326)),
         (FIGURES_DIR / "fig95_exp327_329_95fig_milestone_zodiac_vowel_dial_herbal_t_roots_and_f57v_ring3.svg", build_fig95_exp327_329(r327, r328, r329)),
+        (FIGURES_DIR / "fig96_exp330_332_cross_section_warm_cold_pharma_t_roots_and_f57v_4ring.svg", build_fig96_exp330_332(r330, r331, r332)),
     ]
     written = []
     for path, content in outputs:

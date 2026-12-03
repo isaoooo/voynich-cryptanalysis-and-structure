@@ -1,0 +1,143 @@
+{
+  "experiment": "Exp331_Herbal_t_Root_Markers_Blind_Pharma_Lf_And_HerbalB_Cross_Validation",
+  "testA_zandbergen_f88r_roots_vs_f89_complete_plants": {
+    "f88r_roots_n": 13,
+    "f89_complete_plants_n": 29,
+    "f88r_roots_mean_rc_score": 0.3846,
+    "f89_complete_plants_mean_rc_score": -0.069,
+    "score_diff_root_minus_leaf": 0.4536,
+    "mw_p_one_sided_root_gt_leaf": 0.06940024062994868,
+    "mw_p_two_sided": 0.13880048125989736,
+    "per_feature": {
+      "RF:t": {
+        "f88r_roots_pct": 15.38,
+        "f89_complete_plants_pct": 0.0,
+        "diff_pp": 15.38,
+        "odds_ratio": 999.0,
+        "fisher_p": 0.09059233449477351
+      },
+      "G:t": {
+        "f88r_roots_pct": 23.08,
+        "f89_complete_plants_pct": 20.69,
+        "diff_pp": 2.39,
+        "odds_ratio": 1.15,
+        "fisher_p": 1.0
+      },
+      "any_t": {
+        "f88r_roots_pct": 23.08,
+        "f89_complete_plants_pct": 20.69,
+        "diff_pp": 2.39,
+        "odds_ratio": 1.15,
+        "fisher_p": 1.0
+      },
+      "RF:h": {
+        "f88r_roots_pct": 0.0,
+        "f89_complete_plants_pct": 6.9,
+        "diff_pp": -6.9,
+        "odds_ratio": 0.0,
+        "fisher_p": 1.0
+      },
+      "P:ch": {
+        "f88r_roots_pct": 0.0,
+        "f89_complete_plants_pct": 20.69,
+        "diff_pp": -20.69,
+        "odds_ratio": 0.0,
+        "fisher_p": 0.15333240814627208
+      },
+      "any_canopy": {
+        "f88r_roots_pct": 0.0,
+        "f89_complete_plants_pct": 24.14,
+        "diff_pp": -24.14,
+        "odds_ratio": 0.0,
+        "fisher_p": 0.07912951462373798
+      }
+    }
+  },
+  "testB_objective_15_pharma_scan_tiers": {
+    "root_dominant_tiers_n": 32,
+    "green_leafy_tiers_n": 68,
+    "root_dominant_tiers_mean_rc_score": 0.0938,
+    "green_leafy_tiers_mean_rc_score": 0.0,
+    "score_diff_root_minus_leaf": 0.0938,
+    "mw_p_one_sided_root_gt_leaf": 0.27256315250673413,
+    "mw_p_two_sided": 0.5451263050134683,
+    "per_feature": {
+      "RF:t": {
+        "root_dominant_tiers_pct": 9.38,
+        "green_leafy_tiers_pct": 4.41,
+        "diff_pp": 4.96,
+        "odds_ratio": 2.241,
+        "fisher_p": 0.38131322415021346
+      },
+      "G:t": {
+        "root_dominant_tiers_pct": 18.75,
+        "green_leafy_tiers_pct": 20.59,
+        "diff_pp": -1.84,
+        "odds_ratio": 0.89,
+        "fisher_p": 1.0
+      },
+      "any_t": {
+        "root_dominant_tiers_pct": 18.75,
+        "green_leafy_tiers_pct": 20.59,
+        "diff_pp": -1.84,
+        "odds_ratio": 0.89,
+        "fisher_p": 1.0
+      },
+      "RF:h": {
+        "root_dominant_tiers_pct": 3.12,
+        "green_leafy_tiers_pct": 16.18,
+        "diff_pp": -13.05,
+        "odds_ratio": 0.167,
+        "fisher_p": 0.09667894018508619
+      },
+      "P:ch": {
+        "root_dominant_tiers_pct": 15.62,
+        "green_leafy_tiers_pct": 8.82,
+        "diff_pp": 6.8,
+        "odds_ratio": 1.914,
+        "fisher_p": 0.322399096869921
+      },
+      "any_canopy": {
+        "root_dominant_tiers_pct": 15.62,
+        "green_leafy_tiers_pct": 22.06,
+        "diff_pp": -6.43,
+        "odds_ratio": 0.654,
+        "fisher_p": 0.5946580728860345
+      }
+    },
+    "continuous_tier_spearman": {
+      "n_tiers_ge3_lf": 12,
+      "green_share_vs_rc_score_r": 0.0323,
+      "green_share_vs_rc_score_p": 0.920576774609267,
+      "green_share_vs_any_t_r": 0.1735,
+      "green_share_vs_any_t_p": 0.5898122054263013
+    }
+  },
+  "testC_unseen_currierB_herbalB_folios": {
+    "n_herbalB_folios": 24,
+    "rc_score_vs_vert_centroid": {
+      "spearman_r": -0.1852,
+      "p": 0.38623268190217497
+    },
+    "rc_score_vs_root_to_canopy": {
+      "spearman_r": -0.2035,
+      "p": 0.3402613966398863
+    },
+    "any_t_vs_vert_centroid": {
+      "spearman_r": -0.26,
+      "p": 0.2198319601699354
+    },
+    "any_t_vs_root_to_canopy": {
+      "spearman_r": -0.2548,
+      "p": 0.22955896419421634
+    },
+    "RF_t_vs_vert_centroid": {
+      "spearman_r": -0.1322,
+      "p": 0.5381181783911482
+    },
+    "G_t_vs_root_to_canopy": {
+      "spearman_r": -0.2548,
+      "p": 0.22955896419421634
+    }
+  }
+}

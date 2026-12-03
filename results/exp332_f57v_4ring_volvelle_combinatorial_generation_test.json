@@ -1,0 +1,92 @@
+{
+  "experiment": "Exp332_f57v_4Ring_Volvelle_Combinatorial_Slot_Alignment_And_Generation",
+  "ring_to_5slot_alignment": {
+    "Ring_2": {
+      "n_unique_chars": 20,
+      "unique_chars": "acdefghiklmnopqrstvy",
+      "slot_cosines": {
+        "Prefix": 0.5841,
+        "Gallows": 0.243,
+        "Vowel": 0.6559,
+        "RootFinal": 0.6316,
+        "Suffix": 0.7347
+      },
+      "best_matching_slot": "Suffix",
+      "best_cosine": 0.7347
+    },
+    "Ring_3": {
+      "n_unique_chars": 14,
+      "unique_chars": "cdfiklmoprtvxy",
+      "slot_cosines": {
+        "Prefix": 0.3595,
+        "Gallows": 0.3815,
+        "Vowel": 0.2082,
+        "RootFinal": 0.3415,
+        "Suffix": 0.4957
+      },
+      "best_matching_slot": "Suffix",
+      "best_cosine": 0.4957
+    },
+    "Ring_4": {
+      "n_unique_chars": 17,
+      "unique_chars": "acdefhiklnorstvxy",
+      "slot_cosines": {
+        "Prefix": 0.5446,
+        "Gallows": 0.2081,
+        "Vowel": 0.7126,
+        "RootFinal": 0.6649,
+        "Suffix": 0.784
+      },
+      "best_matching_slot": "Suffix",
+      "best_cosine": 0.784
+    },
+    "Ring_5": {
+      "n_unique_chars": 18,
+      "unique_chars": "acdefhiklmnorstvxy",
+      "slot_cosines": {
+        "Prefix": 0.4902,
+        "Gallows": 0.2266,
+        "Vowel": 0.5843,
+        "RootFinal": 0.4991,
+        "Suffix": 0.7521
+      },
+      "best_matching_slot": "Suffix",
+      "best_cosine": 0.7521
+    }
+  },
+  "ring3_nonvowel_chars": "cdfiklmprtvxy",
+  "ring3_n_nonvowel_chars": 13,
+  "eva_n_nonvowel_chars_ge20": 17,
+  "ring3_consonantal_skeleton_coverage": {
+    "MS408_All_Prose": {
+      "obs_pct": 28.95,
+      "null_mean_pct": 41.77,
+      "z_score": -0.92,
+      "perm_p": 0.8050974512743628
+    },
+    "MS408_Top100_Words": {
+      "obs_pct": 33.0,
+      "null_mean_pct": 46.0,
+      "z_score": -0.95,
+      "perm_p": 0.8505747126436781
+    },
+    "Zodiac_Lz_Labels": {
+      "obs_pct": 61.92,
+      "null_mean_pct": 43.68,
+      "z_score": 1.13,
+      "perm_p": 0.14942528735632185
+    }
+  },
+  "full_4ring_union_inventory": {
+    "n_unique_chars": 21,
+    "chars": "acdefghiklmnopqrstvxy",
+    "all_prose_word_coverage_pct": 99.9,
+    "top100_word_coverage_pct": 100.0
+  },
+  "ring3_zodiac_warm_vs_cold": {
+    "warm_cov_pct": 60.0,
+    "cold_cov_pct": 65.55,
+    "odds_ratio": 0.788,
+    "fisher_p": 0.35104888768266307
+  }
+}

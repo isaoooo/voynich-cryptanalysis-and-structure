@@ -1,0 +1,226 @@
+{
+  "experiment": "Exp330_Zodiac_Warm_Cold_Vowel_Axis_Cross_Section_And_Humoral_Test",
+  "section_profiles": {
+    "H_A": {
+      "n_tokens": 7967,
+      "V_a_pct": 13.52,
+      "V_e_pct": 13.96,
+      "V_o_pct": 33.7,
+      "V_NONE_pct": 38.82,
+      "S_edy_pct": 0.06,
+      "G_k_pct": 20.23,
+      "warm_cold_index_a_minus_e_pp": -0.44,
+      "e_over_a_ratio": 1.03,
+      "n_Va": 1077,
+      "n_Ve": 1112
+    },
+    "P": {
+      "n_tokens": 2306,
+      "V_a_pct": 14.48,
+      "V_e_pct": 36.86,
+      "V_o_pct": 29.53,
+      "V_NONE_pct": 19.12,
+      "S_edy_pct": 0.52,
+      "G_k_pct": 30.88,
+      "warm_cold_index_a_minus_e_pp": -22.38,
+      "e_over_a_ratio": 2.54,
+      "n_Va": 334,
+      "n_Ve": 850
+    },
+    "P_labels": {
+      "n_tokens": 241,
+      "V_a_pct": 17.43,
+      "V_e_pct": 18.26,
+      "V_o_pct": 54.77,
+      "V_NONE_pct": 9.54,
+      "S_edy_pct": 0.0,
+      "G_k_pct": 29.46,
+      "warm_cold_index_a_minus_e_pp": -0.83,
+      "e_over_a_ratio": 1.05,
+      "n_Va": 42,
+      "n_Ve": 44
+    },
+    "H_B": {
+      "n_tokens": 3462,
+      "V_a_pct": 18.86,
+      "V_e_pct": 20.91,
+      "V_o_pct": 30.39,
+      "V_NONE_pct": 29.84,
+      "S_edy_pct": 12.65,
+      "G_k_pct": 33.22,
+      "warm_cold_index_a_minus_e_pp": -2.05,
+      "e_over_a_ratio": 1.11,
+      "n_Va": 653,
+      "n_Ve": 724
+    },
+    "S": {
+      "n_tokens": 11586,
+      "V_a_pct": 17.87,
+      "V_e_pct": 27.33,
+      "V_o_pct": 30.91,
+      "V_NONE_pct": 23.9,
+      "S_edy_pct": 13.48,
+      "G_k_pct": 31.41,
+      "warm_cold_index_a_minus_e_pp": -9.46,
+      "e_over_a_ratio": 1.53,
+      "n_Va": 2070,
+      "n_Ve": 3166
+    },
+    "B": {
+      "n_tokens": 6240,
+      "V_a_pct": 11.54,
+      "V_e_pct": 16.78,
+      "V_o_pct": 43.09,
+      "V_NONE_pct": 28.59,
+      "S_edy_pct": 25.29,
+      "G_k_pct": 32.71,
+      "warm_cold_index_a_minus_e_pp": -5.24,
+      "e_over_a_ratio": 1.45,
+      "n_Va": 720,
+      "n_Ve": 1047
+    },
+    "Z_labels": {
+      "n_tokens": 1291,
+      "V_a_pct": 21.22,
+      "V_e_pct": 40.28,
+      "V_o_pct": 26.26,
+      "V_NONE_pct": 12.24,
+      "S_edy_pct": 3.87,
+      "G_k_pct": 24.71,
+      "warm_cold_index_a_minus_e_pp": -19.05,
+      "e_over_a_ratio": 1.9,
+      "n_Va": 274,
+      "n_Ve": 520
+    },
+    "A_labels": {
+      "n_tokens": 596,
+      "V_a_pct": 15.44,
+      "V_e_pct": 40.44,
+      "V_o_pct": 27.35,
+      "V_NONE_pct": 16.78,
+      "S_edy_pct": 2.52,
+      "G_k_pct": 31.38,
+      "warm_cold_index_a_minus_e_pp": -25.0,
+      "e_over_a_ratio": 2.62,
+      "n_Va": 92,
+      "n_Ve": 241
+    },
+    "C_labels": {
+      "n_tokens": 1017,
+      "V_a_pct": 20.45,
+      "V_e_pct": 29.79,
+      "V_o_pct": 25.37,
+      "V_NONE_pct": 24.39,
+      "S_edy_pct": 3.74,
+      "G_k_pct": 22.22,
+      "warm_cold_index_a_minus_e_pp": -9.34,
+      "e_over_a_ratio": 1.46,
+      "n_Va": 208,
+      "n_Ve": 303
+    }
+  },
+  "celestial_labels_comparison": {
+    "Astro_Stars_Ls": {
+      "n_tokens": 84,
+      "V_a_pct": 5.95,
+      "V_e_pct": 21.43,
+      "V_o_pct": 47.62,
+      "V_NONE_pct": 25.0,
+      "S_edy_pct": 2.38,
+      "G_k_pct": 22.62,
+      "warm_cold_index_a_minus_e_pp": -15.48,
+      "e_over_a_ratio": 3.6,
+      "n_Va": 5,
+      "n_Ve": 18
+    },
+    "Zodiac_Nymphs_Lz": {
+      "n_tokens": 344,
+      "V_a_pct": 23.55,
+      "V_e_pct": 32.56,
+      "V_o_pct": 34.88,
+      "V_NONE_pct": 9.01,
+      "S_edy_pct": 3.2,
+      "G_k_pct": 30.52,
+      "warm_cold_index_a_minus_e_pp": -9.01,
+      "e_over_a_ratio": 1.38,
+      "n_Va": 81,
+      "n_Ve": 112
+    }
+  },
+  "within_currier_b_controls": {
+    "Balneo_B_vs_Herbal_B": {
+      "B_n_folios": 19,
+      "H_B_n_folios": 32,
+      "B_mean_a_minus_e_pp": -5.34,
+      "H_B_mean_a_minus_e_pp": -2.45,
+      "diff_pp": -2.88,
+      "folio_mw_p": 0.27958146663830286,
+      "token_Ve_fisher_p": 5.834037571166915e-07,
+      "token_Va_fisher_p": 1.9578876683847633e-22
+    },
+    "Balneo_B_vs_Recipes_S": {
+      "B_n_folios": 19,
+      "S_n_folios": 25,
+      "B_mean_a_minus_e_pp": -5.34,
+      "S_mean_a_minus_e_pp": -8.75,
+      "diff_pp": 3.41,
+      "folio_mw_p": 0.07751976673570121,
+      "token_Ve_fisher_p": 1.9052801135828792e-58,
+      "token_Va_fisher_p": 1.4194642608271535e-29
+    },
+    "Herbal_B_vs_Recipes_S": {
+      "H_B_n_folios": 32,
+      "S_n_folios": 25,
+      "H_B_mean_a_minus_e_pp": -2.45,
+      "S_mean_a_minus_e_pp": -8.75,
+      "diff_pp": 6.29,
+      "folio_mw_p": 0.0691772819224531,
+      "token_Ve_fisher_p": 1.803455696715023e-14,
+      "token_Va_fisher_p": 0.1825062324940609
+    },
+    "Balneo_B_vs_Herbal_A": {
+      "B_n_folios": 19,
+      "H_A_n_folios": 95,
+      "B_mean_a_minus_e_pp": -5.34,
+      "H_A_mean_a_minus_e_pp": 0.16,
+      "diff_pp": -5.5,
+      "folio_mw_p": 0.01062622843928694,
+      "token_Ve_fisher_p": 3.883673723729677e-06,
+      "token_Va_fisher_p": 0.0004471387834669358
+    }
+  },
+  "scribe1_herbalA_n_folios": 87,
+  "scribe1_herbalA_wc_vs_visual_n_fdr_005": 0,
+  "scribe1_herbalA_wc_vs_visual_top5": [
+    {
+      "visual_feature": "red_crimson_pct",
+      "r_wc_quire_layout_ctrl": -0.1327,
+      "p": 0.22060117057371023,
+      "q_bh": 0.9603143467183625
+    },
+    {
+      "visual_feature": "mid_foliage_paint_pct",
+      "r_wc_quire_layout_ctrl": 0.1196,
+      "p": 0.2697284278529417,
+      "q_bh": 0.9603143467183625
+    },
+    {
+      "visual_feature": "dark_root_umber_pct",
+      "r_wc_quire_layout_ctrl": -0.1093,
+      "p": 0.3136566847367304,
+      "q_bh": 0.9603143467183625
+    },
+    {
+      "visual_feature": "leaf_edge_serration_ratio",
+      "r_wc_quire_layout_ctrl": 0.0918,
+      "p": 0.39782747005181474,
+      "q_bh": 0.9603143467183625
+    },
+    {
+      "visual_feature": "blue_pigment_pct",
+      "r_wc_quire_layout_ctrl": 0.0885,
+      "p": 0.41478471755965685,
+      "q_bh": 0.9603143467183625
+    }
+  ]
+}

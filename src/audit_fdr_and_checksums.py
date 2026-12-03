@@ -292,6 +292,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r326 = load("exp326_marginal_month_names_and_f116v_anchor_5slot_bridge.json")
     r327 = load("exp327_zodiac_12month_seasonal_slot_drivers_and_humoral_axes.json")
     r328 = load("exp328_herbal_root_vs_canopy_slot_drivers_and_pharma_bridge.json")
+    r330 = load("exp330_zodiac_warm_cold_vowel_axis_cross_section_and_humoral_test.json")
+    r331 = load("exp331_herbal_t_root_markers_blind_pharma_lf_cross_validation.json")
+    r332 = load("exp332_f57v_4ring_volvelle_combinatorial_generation_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -796,6 +799,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp327_zodiac_sedy_harmonic_12mo_perm", "positive_claim", float(r327["top_10_harmonic_12month_features"][0]["perm_p"])),
         ("exp328_herbal_rft_root_heavy_quire_layout_ctrl", "positive_claim", float(r328["top_10_slot_drivers_quire_and_layout_controlled"][0]["p_vert_centroid_ctrl"])),
         ("exp328_herbal_gt_root_heavy_quire_layout_ctrl", "positive_claim", float(r328["top_10_slot_drivers_quire_and_layout_controlled"][1]["p_root_canopy_ctrl"])),
+        ("exp330_balneo_vs_herbalB_va_collapse_fisher", "positive_claim", float(r330["within_currier_b_controls"]["Balneo_B_vs_Herbal_B"]["token_Va_fisher_p"])),
+        ("exp330_balneo_vs_recipes_va_collapse_fisher", "positive_claim", float(r330["within_currier_b_controls"]["Balneo_B_vs_Recipes_S"]["token_Va_fisher_p"])),
+        ("exp330_scribe1_herbalA_wc_vs_visual_null_check", "null_result", float(r330["scribe1_herbalA_wc_vs_visual_top5"][0]["p"])),
+        ("exp331_pharma_15tiers_root_score_null_check", "null_result", float(r331["testB_objective_15_pharma_scan_tiers"]["mw_p_one_sided_root_gt_leaf"])),
+        ("exp331_herbalB_root_score_null_check", "null_result", float(r331["testC_unseen_currierB_herbalB_folios"]["rc_score_vs_vert_centroid"]["p"])),
+        ("exp332_f57v_ring3_prose_skeleton_null_check", "null_result", float(r332["ring3_consonantal_skeleton_coverage"]["MS408_All_Prose"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
