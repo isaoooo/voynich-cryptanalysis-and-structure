@@ -1,5 +1,5 @@
 {
-  "version": "8.2.0",
+  "version": "8.3.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -274,6 +274,9 @@
     "exp193_ms408_cross_line_d1_ratio": 1.45,
     "exp194_cnn_critic_auroc": 0.8232,
     "exp195_hp_dark_global_z": 3.299,
-    "exp196_n_other_corpora_passing_all_3": 0
+    "exp196_n_other_corpora_passing_all_3": 0,
+    "exp197_encoder_paradox_gates_of_3": 3,
+    "exp198_f108v_in_top10_after_sinkhorn": 0,
+    "exp199_n_scribe_dialect_subsets_passing_3of3": 5
   }
 }

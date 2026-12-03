@@ -1,0 +1,154 @@
+{
+  "experiment": "Exp198_Sinkhorn_MNN_HubFree_Ghost_Contact_Scan",
+  "n_true_facing_openings": 74,
+  "facing_validation_before_vs_after_sinkhorn": {
+    "raw_hp_dark": {
+      "block_z": 2.853,
+      "block_perm_p": 0.004,
+      "top1_pct": 2.7,
+      "top5_pct": 10.81
+    },
+    "sinkhorn_hp_dark": {
+      "block_z": 1.277,
+      "block_perm_p": 0.10463,
+      "top1_pct": 1.35,
+      "top5_pct": 13.51
+    },
+    "raw_hp_joint": {
+      "block_z": 2.874,
+      "block_perm_p": 0.00167,
+      "top1_pct": 2.7,
+      "top5_pct": 5.41
+    },
+    "sinkhorn_hp_joint": {
+      "block_z": 1.623,
+      "block_perm_p": 0.06931,
+      "top1_pct": 1.35,
+      "top5_pct": 10.81
+    }
+  },
+  "hub_suppression_audit": {
+    "f108v_count_in_top10_before_sinkhorn_exp195": 4,
+    "f108v_count_in_top10_after_sinkhorn": 0
+  },
+  "f58v_f65r_gap_after_sinkhorn": {
+    "sinkhorn_z": 0.811,
+    "sinkhorn_pct": 83.23,
+    "is_strict_mnn": false
+  },
+  "n_strict_mnn_cross_quire_pairs": 14,
+  "n_strict_mnn_surviving_bonferroni_z_gt_4_2": 10,
+  "top5_strict_mnn_cross_quire_candidates": [
+    {
+      "verso": "f1v",
+      "recto": "f105r",
+      "quire_v": "A",
+      "quire_r": "T",
+      "sinkhorn_score": 0.05904,
+      "sinkhorn_z": 8.535,
+      "sym_z_score": 0.916,
+      "is_strict_mnn": true
+    },
+    {
+      "verso": "f49v",
+      "recto": "f1r",
+      "quire_v": "G",
+      "quire_r": "A",
+      "sinkhorn_score": 0.05027,
+      "sinkhorn_z": 6.948,
+      "sym_z_score": 2.113,
+      "is_strict_mnn": true
+    },
+    {
+      "verso": "f76v",
+      "recto": "f36r",
+      "quire_v": "M",
+      "quire_r": "E",
+      "sinkhorn_score": 0.04662,
+      "sinkhorn_z": 6.288,
+      "sym_z_score": 2.566,
+      "is_strict_mnn": true
+    },
+    {
+      "verso": "f113v",
+      "recto": "f81r",
+      "quire_v": "T",
+      "quire_r": "M",
+      "sinkhorn_score": 0.04373,
+      "sinkhorn_z": 5.765,
+      "sym_z_score": 2.336,
+      "is_strict_mnn": true
+    },
+    {
+      "verso": "f11v",
+      "recto": "f80r",
+      "quire_v": "B",
+      "quire_r": "M",
+      "sinkhorn_score": 0.03925,
+      "sinkhorn_z": 4.955,
+      "sym_z_score": 1.8,
+      "is_strict_mnn": true
+    }
+  ],
+  "top5_sinkhorn_cross_quire_candidates": [
+    {
+      "verso": "f1v",
+      "recto": "f105r",
+      "quire_v": "A",
+      "quire_r": "T",
+      "sinkhorn_score": 0.05904,
+      "sinkhorn_z": 8.535,
+      "sym_z_score": 0.916,
+      "is_strict_mnn": true
+    },
+    {
+      "verso": "f49v",
+      "recto": "f1r",
+      "quire_v": "G",
+      "quire_r": "A",
+      "sinkhorn_score": 0.05027,
+      "sinkhorn_z": 6.948,
+      "sym_z_score": 2.113,
+      "is_strict_mnn": true
+    },
+    {
+      "verso": "f50v",
+      "recto": "f1r",
+      "quire_v": "G",
+      "quire_r": "A",
+      "sinkhorn_score": 0.04679,
+      "sinkhorn_z": 6.318,
+      "sym_z_score": 1.684,
+      "is_strict_mnn": false
+    },
+    {
+      "verso": "f76v",
+      "recto": "f36r",
+      "quire_v": "M",
+      "quire_r": "E",
+      "sinkhorn_score": 0.04662,
+      "sinkhorn_z": 6.288,
+      "sym_z_score": 2.566,
+      "is_strict_mnn": true
+    },
+    {
+      "verso": "f3v",
+      "recto": "f114r",
+      "quire_v": "A",
+      "quire_r": "T",
+      "sinkhorn_score": 0.04489,
+      "sinkhorn_z": 5.974,
+      "sym_z_score": 1.698,
+      "is_strict_mnn": false
+    }
+  ],
+  "headline_metrics": {
+    "sinkhorn_dark_block_z": 1.277,
+    "sinkhorn_dark_block_p": 0.10463,
+    "sinkhorn_dark_top5_pct": 13.51,
+    "raw_dark_top5_pct": 10.81,
+    "f108v_in_top10_after_sinkhorn": 0,
+    "f58v_f65r_sinkhorn_pct": 83.23,
+    "n_mnn_bonf_cross_quire": 10
+  }
+}

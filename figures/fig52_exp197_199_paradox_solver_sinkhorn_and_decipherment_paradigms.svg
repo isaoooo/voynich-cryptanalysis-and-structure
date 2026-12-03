@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 52: 3/3 Paradox Solver &amp; Affix Anatomy (exp197), Sinkhorn Hub-Free MNN Scan (exp198), and Per-Scribe 3/3 Invariance &amp; Paradigm Peeling (exp199)">
+  <title>Figure 52: 3/3 Paradox Solver &amp; Affix Anatomy (exp197), Sinkhorn Hub-Free MNN Scan (exp198), and Per-Scribe 3/3 Invariance &amp; Paradigm Peeling (exp199)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 52 — 3/3 Paradox Solver (exp197), Sinkhorn Hub-Free Scan (exp198) &amp; Per-Scribe/Paradigm Audit (exp199)</text>
+  <text x="28" y="51" class="note">90.2% of MS 408 d=1 edits are affix shifts; Slot-Inflected Topic Encoder is first 3/3 solver; 5/5 MS 408 scribes/dialects pass 3/3 independently.</text>
+  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="84" class="subtitle">A. d=1 Affix Anatomy &amp; First 3/3 Solver (exp197)</text>
+  <text x="148" y="114" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 Affix Edits</text>
+  <rect x="156" y="104" width="121.7" height="12" rx="2" fill="#059669"/>
+  <text x="283.7" y="114" class="val" style="font-size:7.6px">90.2% (Pfx 47.4% + Sfx 42.8%)</text>
+  <text x="148" y="142" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 Core Edits</text>
+  <rect x="156" y="132" width="13.3" height="12" rx="2" fill="#2563eb"/>
+  <text x="175.3" y="142" class="val" style="font-size:7.6px">9.8% interior (vs GPU 20.7%)</text>
+  <text x="148" y="170" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">GPU Affix Edits</text>
+  <rect x="156" y="160" width="107.1" height="12" rx="2" fill="#dc2626"/>
+  <text x="269.1" y="170" class="val" style="font-size:7.6px">79.3% (2.1x higher core noise)</text>
+  <line x1="38" y1="194" x2="440" y2="194" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="214" class="val" style="font-size:8.0px;fill:#059669">First 3/3 Solver (SlotInflected_TopicStream): Wrap 9.3% | d1 7.50x | OOV +0.921</text>
+  <text x="40" y="234" class="axis" style="font-size:7.8px;fill:#1e293b">MS 408 same-slot enrichment = 1.006x (zero column-copying; topic-stem inflection).</text>
+  <text x="40" y="254" class="note" style="font-size:7.4px">Implies surface words = [Slot-Prefix] + [Content-Root] + [Slot-Coda] across lines.</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="300" class="subtitle">B. Sinkhorn Hub-Free MNN Ghost Scan (exp198)</text>
+  <text x="136" y="334" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">f108v Hub Top-10</text>
+  <rect x="144" y="323" width="96.0" height="7" rx="2" fill="#94a3b8"/>
+  <rect x="144" y="332" width="4.0" height="7" rx="2" fill="#2563eb"/>
+  <text x="246.0" y="334" class="val" style="font-size:7.6px">Before: 4/10 -&gt; After Sinkhorn: 0/10</text>
+  <text x="136" y="368" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">HP-Dark Top-5%</text>
+  <rect x="144" y="357" width="64.9" height="7" rx="2" fill="#94a3b8"/>
+  <rect x="144" y="366" width="81.1" height="7" rx="2" fill="#2563eb"/>
+  <text x="231.1" y="368" class="val" style="font-size:7.6px">Raw 10.8% -&gt; Sinkhorn 13.5%</text>
+  <text x="136" y="402" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">HP-Joint Top-5%</text>
+  <rect x="144" y="391" width="32.5" height="7" rx="2" fill="#94a3b8"/>
+  <rect x="144" y="400" width="64.9" height="7" rx="2" fill="#2563eb"/>
+  <text x="214.9" y="402" class="val" style="font-size:7.6px">Raw 5.4% -&gt; Sinkhorn 10.8% (2.0x)</text>
+  <text x="40" y="444" class="val" style="font-size:7.9px;fill:#0f172a">f58v&lt;-&gt;f65r gap remains at 83.2%ile after full Sinkhorn hub removal.</text>
+  <text x="40" y="464" class="note" style="font-size:7.3px">Honest audit: Sinkhorn dark block_z=+1.28 (p=0.105); 10 MNN hits need physical check.</text>
+  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="84" class="subtitle">C. Per-Scribe 3/3 Invariance &amp; Decipherment Peeling (exp199)</text>
+  <text x="482" y="112" class="val" style="font-size:8.2px;fill:#0f172a">Davis Scribe 1</text>
+  <rect x="604" y="103" width="126.0" height="12" rx="2" fill="#059669"/>
+  <text x="736.0" y="112" class="val" style="font-size:8.2px;fill:#059669">3/3</text>
+  <text x="482" y="125" class="axis" style="font-size:7.3px;fill:#475569">Wrap=54.5% | d1=1.33x | OOV=+0.587</text>
+  <text x="482" y="148" class="val" style="font-size:8.2px;fill:#0f172a">Davis Scribe 2</text>
+  <rect x="604" y="139" width="126.0" height="12" rx="2" fill="#059669"/>
+  <text x="736.0" y="148" class="val" style="font-size:8.2px;fill:#059669">3/3</text>
+  <text x="482" y="161" class="axis" style="font-size:7.3px;fill:#475569">Wrap=28.6% | d1=1.33x | OOV=+0.639</text>
+  <text x="482" y="184" class="val" style="font-size:8.2px;fill:#0f172a">Davis Scribe 3</text>
+  <rect x="604" y="175" width="126.0" height="12" rx="2" fill="#059669"/>
+  <text x="736.0" y="184" class="val" style="font-size:8.2px;fill:#059669">3/3</text>
+  <text x="482" y="197" class="axis" style="font-size:7.3px;fill:#475569">Wrap=43.6% | d1=1.29x | OOV=+0.699</text>
+  <text x="482" y="220" class="val" style="font-size:8.2px;fill:#0f172a">Currier A</text>
+  <rect x="604" y="211" width="126.0" height="12" rx="2" fill="#0d9488"/>
+  <text x="736.0" y="220" class="val" style="font-size:8.2px;fill:#0d9488">3/3</text>
+  <text x="482" y="233" class="axis" style="font-size:7.3px;fill:#475569">Wrap=54.7% | d1=1.34x | OOV=+0.560</text>
+  <text x="482" y="256" class="val" style="font-size:8.2px;fill:#0f172a">Currier B</text>
+  <rect x="604" y="247" width="126.0" height="12" rx="2" fill="#0d9488"/>
+  <text x="736.0" y="256" class="val" style="font-size:8.2px;fill:#0d9488">3/3</text>
+  <text x="482" y="269" class="axis" style="font-size:7.3px;fill:#475569">Wrap=29.7% | d1=1.31x | OOV=+0.609</text>
+  <text x="482" y="292" class="val" style="font-size:8.2px;fill:#0f172a">Macer 11c Latin</text>
+  <rect x="604" y="283" width="6.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="616.0" y="292" class="val" style="font-size:8.2px;fill:#dc2626">0/3</text>
+  <text x="482" y="305" class="axis" style="font-size:7.3px;fill:#475569">Wrap=173.0% | d1=1.05x | OOV=-0.047</text>
+  <text x="482" y="328" class="val" style="font-size:8.2px;fill:#0f172a">Apicius Recipes</text>
+  <rect x="604" y="319" width="42.0" height="12" rx="2" fill="#d97706"/>
+  <text x="652.0" y="328" class="val" style="font-size:8.2px;fill:#d97706">1/3</text>
+  <text x="482" y="341" class="axis" style="font-size:7.3px;fill:#475569">Wrap=238.5% | d1=1.30x | OOV=-0.009</text>
+  <line x1="480" y1="364" x2="882" y2="364" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="384" class="val" style="font-size:8.1px;fill:#059669">5/5 MS 408 scribes &amp; dialects pass 3/3 independently (0/9 external pass).</text>
+  <text x="482" y="404" class="axis" style="font-size:7.8px;fill:#1e293b">Extracted 109 productive multi-form content paradigms (ch, qok, da, sh, ok).</text>
+  <text x="482" y="424" class="axis" style="font-size:7.8px;fill:#1e293b">Slot-coda peeling PMI gain: PosCtrl +0.0067 | MS 408 +0.0013.</text>
+  <text x="482" y="446" class="note" style="font-size:7.4px">Peeled content cores provide a clean de-inflected layer for decipherment attacks.</text>
+  <text x="28" y="505" class="note">Fig. 52: Exp197 constructively solves the 3-Way Paradox (3/3), Exp198 eliminates hub bias, and Exp199 confirms 5/5 scribe invariance &amp; 109 peeled paradigms.</text>
+</svg>

@@ -1,0 +1,286 @@
+{
+  "experiment": "Exp199_PerScribe_3Way_Invariance_and_Decipherment_Peeling_Audit",
+  "partA_per_scribe_and_dialect_3way_paradox": {
+    "Davis_Scribe_1": {
+      "n_lines": 1200,
+      "wrap_mi_retention_pct": 54.5,
+      "cross_line_d1_ratio": 1.331,
+      "oov_morph_slot_r": 0.5867,
+      "paradox_gates_passed_of_3": 3
+    },
+    "Davis_Scribe_2": {
+      "n_lines": 1200,
+      "wrap_mi_retention_pct": 28.64,
+      "cross_line_d1_ratio": 1.328,
+      "oov_morph_slot_r": 0.6389,
+      "paradox_gates_passed_of_3": 3
+    },
+    "Davis_Scribe_3": {
+      "n_lines": 1182,
+      "wrap_mi_retention_pct": 43.64,
+      "cross_line_d1_ratio": 1.294,
+      "oov_morph_slot_r": 0.6992,
+      "paradox_gates_passed_of_3": 3
+    },
+    "Currier_A": {
+      "n_lines": 1200,
+      "wrap_mi_retention_pct": 54.71,
+      "cross_line_d1_ratio": 1.341,
+      "oov_morph_slot_r": 0.5597,
+      "paradox_gates_passed_of_3": 3
+    },
+    "Currier_B": {
+      "n_lines": 1200,
+      "wrap_mi_retention_pct": 29.7,
+      "cross_line_d1_ratio": 1.31,
+      "oov_morph_slot_r": 0.6094,
+      "paradox_gates_passed_of_3": 3
+    }
+  },
+  "partA_extra_historical_corpora": {
+    "Macer_Floridus_11c_Latin_Verse": {
+      "n_lines": 1200,
+      "wrap_mi_retention_pct": 173.0,
+      "cross_line_d1_ratio": 1.047,
+      "oov_morph_slot_r": -0.0473,
+      "paradox_gates_passed_of_3": 0
+    },
+    "Apicius_Latin_Recipes": {
+      "n_lines": 613,
+      "wrap_mi_retention_pct": 238.54,
+      "cross_line_d1_ratio": 1.3,
+      "oov_morph_slot_r": -0.0087,
+      "paradox_gates_passed_of_3": 1
+    }
+  },
+  "partB_top15_multi_form_content_paradigms": [
+    {
+      "peeled_core": "ch",
+      "total_tokens": 3218,
+      "n_surface_forms": 157,
+      "top4_forms": [
+        "chedy",
+        "chol",
+        "chey",
+        "chor"
+      ],
+      "dominant_section": "H",
+      "dominant_section_pct": 43.3,
+      "mean_line_slot": 0.469
+    },
+    {
+      "peeled_core": "qok",
+      "total_tokens": 1787,
+      "n_surface_forms": 19,
+      "top4_forms": [
+        "qokeedy",
+        "qokain",
+        "qokedy",
+        "qokaiin"
+      ],
+      "dominant_section": "B",
+      "dominant_section_pct": 43.2,
+      "mean_line_slot": 0.472
+    },
+    {
+      "peeled_core": "da",
+      "total_tokens": 1632,
+      "n_surface_forms": 12,
+      "top4_forms": [
+        "daiin",
+        "dar",
+        "dal",
+        "dain"
+      ],
+      "dominant_section": "H",
+      "dominant_section_pct": 48.7,
+      "mean_line_slot": 0.555
+    },
+    {
+      "peeled_core": "sh",
+      "total_tokens": 1616,
+      "n_surface_forms": 94,
+      "top4_forms": [
+        "shedy",
+        "shey",
+        "shol",
+        "shor"
+      ],
+      "dominant_section": "H",
+      "dominant_section_pct": 31.5,
+      "mean_line_slot": 0.4
+    },
+    {
+      "peeled_core": "ok",
+      "total_tokens": 1214,
+      "n_surface_forms": 54,
+      "top4_forms": [
+        "okaiin",
+        "okain",
+        "okal",
+        "okar"
+      ],
+      "dominant_section": "S",
+      "dominant_section_pct": 38.5,
+      "mean_line_slot": 0.538
+    },
+    {
+      "peeled_core": "ot",
+      "total_tokens": 1094,
+      "n_surface_forms": 40,
+      "top4_forms": [
+        "otaiin",
+        "otedy",
+        "otar",
+        "otal"
+      ],
+      "dominant_section": "S",
+      "dominant_section_pct": 44.6,
+      "mean_line_slot": 0.605
+    },
+    {
+      "peeled_core": "ai",
+      "total_tokens": 981,
+      "n_surface_forms": 54,
+      "top4_forms": [
+        "aiin",
+        "ain",
+        "dair",
+        "air"
+      ],
+      "dominant_section": "S",
+      "dominant_section_pct": 48.6,
+      "mean_line_slot": 0.53
+    },
+    {
+      "peeled_core": "che",
+      "total_tokens": 875,
+      "n_surface_forms": 72,
+      "top4_forms": [
+        "cheey",
+        "cheol",
+        "cheor",
+        "cheody"
+      ],
+      "dominant_section": "S",
+      "dominant_section_pct": 37.0,
+      "mean_line_slot": 0.421
+    },
+    {
+      "peeled_core": "ke",
+      "total_tokens": 766,
+      "n_surface_forms": 39,
+      "top4_forms": [
+        "qokeey",
+        "keedy",
+        "ykeey",
+        "keey"
+      ],
+      "dominant_section": "S",
+      "dominant_section_pct": 40.7,
+      "mean_line_slot": 0.454
+    },
+    {
+      "peeled_core": "qot",
+      "total_tokens": 559,
+      "n_surface_forms": 15,
+      "top4_forms": [
+        "qotedy",
+        "qotaiin",
+        "qoteedy",
+        "qotar"
+      ],
+      "dominant_section": "S",
+      "dominant_section_pct": 40.6,
+      "mean_line_slot": 0.524
+    },
+    {
+      "peeled_core": "qo",
+      "total_tokens": 501,
+      "n_surface_forms": 17,
+      "top4_forms": [
+        "qoky",
+        "qol",
+        "qoty",
+        "qoaiin"
+      ],
+      "dominant_section": "B",
+      "dominant_section_pct": 41.7,
+      "mean_line_slot": 0.501
+    },
+    {
+      "peeled_core": "he",
+      "total_tokens": 454,
+      "n_surface_forms": 13,
+      "top4_forms": [
+        "sheey",
+        "sheol",
+        "sheor",
+        "sheody"
+      ],
+      "dominant_section": "S",
+      "dominant_section_pct": 31.1,
+      "mean_line_slot": 0.42
+    },
+    {
+      "peeled_core": "ee",
+      "total_tokens": 430,
+      "n_surface_forms": 87,
+      "top4_forms": [
+        "qokeeey",
+        "okeeey",
+        "cheeky",
+        "qokeeody"
+      ],
+      "dominant_section": "S",
+      "dominant_section_pct": 42.8,
+      "mean_line_slot": 0.452
+    },
+    {
+      "peeled_core": "od",
+      "total_tokens": 400,
+      "n_surface_forms": 84,
+      "top4_forms": [
+        "odaiin",
+        "chodaiin",
+        "ody",
+        "shodaiin"
+      ],
+      "dominant_section": "H",
+      "dominant_section_pct": 53.2,
+      "mean_line_slot": 0.516
+    },
+    {
+      "peeled_core": "ol",
+      "total_tokens": 394,
+      "n_surface_forms": 85,
+      "top4_forms": [
+        "oly",
+        "olaiin",
+        "oldy",
+        "olor"
+      ],
+      "dominant_section": "H",
+      "dominant_section_pct": 29.2,
+      "mean_line_slot": 0.62
+    }
+  ],
+  "partB_peeling_spectral_pmi_alignment": {
+    "PosCtrl_SlotInflected_Latin_raw_vs_Macer_cos": 0.9164,
+    "PosCtrl_SlotInflected_Latin_peeled_vs_Macer_cos": 0.9231,
+    "PosCtrl_peeling_gain": 0.0067,
+    "MS408_raw_vs_Macer_cos": 0.9358,
+    "MS408_peeled_vs_Macer_cos": 0.9371,
+    "MS408_peeling_gain_vs_Macer": 0.0013,
+    "MS408_raw_vs_OldItalian_cos": 0.9344,
+    "MS408_peeled_vs_OldItalian_cos": 0.9361
+  },
+  "headline_metrics": {
+    "n_scribe_dialect_subsets_passing_3of3": 5,
+    "macer_paradox_gates_of_3": 0,
+    "apicius_paradox_gates_of_3": 1,
+    "n_multi_form_paradigms_found": 109,
+    "posctrl_peeling_gain": 0.0067,
+    "ms408_peeling_gain_vs_macer": 0.0013
+  }
+}

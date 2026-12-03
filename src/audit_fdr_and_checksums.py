@@ -189,6 +189,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r191 = load("exp191_highpass_rebinding_forensics.json")
     r192 = load("exp192_degree_preserving_pmi_showdown.json")
     r195 = load("exp195_full_highpass_ghost_scan.json")
+    r198 = load("exp198_sinkhorn_mnn_ghost_contacts.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -486,6 +487,7 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp192_herbalA_deg_preserving_pmi_null", "null_result", float(r192["headline_metrics"]["herbalA_deg_pres_p"])),
         ("exp195_full_highpass_dark_facing_block_perm", "positive_claim", float(r195["headline_metrics"]["hp_dark_global_p"])),
         ("exp195_full_highpass_red_facing_exploratory", "exploratory", float(r195["headline_metrics"]["hp_red_global_p"])),
+        ("exp198_sinkhorn_highpass_dark_facing_exploratory", "exploratory", float(r198["headline_metrics"]["sinkhorn_dark_block_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -269,6 +269,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig49_exp188_190_ghost_linebreaks_semantic_qap_and_chromatic_ghosts.svg",
             "figures/fig50_exp191_193_highpass_pmi_and_timm_reset_paradox.svg",
             "figures/fig51_exp194_196_adversarial_forgery_highpass_scan_and_3way_paradox.svg",
+            "figures/fig52_exp197_199_paradox_solver_sinkhorn_and_decipherment_paradigms.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -326,6 +327,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig49_exp188_190_ghost_linebreaks_semantic_qap_and_chromatic_ghosts.svg",
             "figures/fig50_exp191_193_highpass_pmi_and_timm_reset_paradox.svg",
             "figures/fig51_exp194_196_adversarial_forgery_highpass_scan_and_3way_paradox.svg",
+            "figures/fig52_exp197_199_paradox_solver_sinkhorn_and_decipherment_paradigms.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1066,6 +1068,12 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r196 = json.loads((ROOT / "results/exp196_cross_corpus_3way_paradox.json").read_text(encoding="utf-8"))
         self.assertEqual(r196["headline_metrics"]["ms408_gates_passed"], 3)
         self.assertEqual(r196["headline_metrics"]["n_other_corpora_passing_all_3"], 0)
+        r197 = json.loads((ROOT / "results/exp197_paradox_anatomy_and_3of3_solver.json").read_text(encoding="utf-8"))
+        self.assertEqual(r197["headline_metrics"]["encoder_paradox_gates_of_3"], 3)
+        r198 = json.loads((ROOT / "results/exp198_sinkhorn_mnn_ghost_contacts.json").read_text(encoding="utf-8"))
+        self.assertEqual(r198["headline_metrics"]["f108v_in_top10_after_sinkhorn"], 0)
+        r199 = json.loads((ROOT / "results/exp199_decipherment_paradigm_and_scribe_invariance.json").read_text(encoding="utf-8"))
+        self.assertEqual(r199["headline_metrics"]["n_scribe_dialect_subsets_passing_3of3"], 5)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

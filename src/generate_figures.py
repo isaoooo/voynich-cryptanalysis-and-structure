@@ -5743,6 +5743,115 @@ def build_fig51_exp194_196(r194: dict, r195: dict, r196: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig52_exp197_199(r197: dict, r198: dict, r199: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 52: 3/3 Paradox Solver & Affix Anatomy (exp197), Sinkhorn Hub-Free MNN Scan (exp198), and Per-Scribe 3/3 Invariance & Paradigm Peeling (exp199)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 52 — 3/3 Paradox Solver (exp197), Sinkhorn Hub-Free Scan (exp198) &amp; Per-Scribe/Paradigm Audit (exp199)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">90.2% of MS 408 d=1 edits are affix shifts; Slot-Inflected Topic Encoder is first 3/3 solver; 5/5 MS 408 scribes/dialects pass 3/3 independently.</text>'
+    )
+
+    # Panel A (Top-Left): Exp197 Affix Anatomy & First Constructive 3/3 Solver
+    lines.append('  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="84" class="subtitle">A. d=1 Affix Anatomy &amp; First 3/3 Solver (exp197)</text>')
+    ms197 = r197["partA_d1_priming_anatomy"]["MS408_Real_1200"]["adjacent_lines"]
+    fg197 = r197["partA_d1_priming_anatomy"]["Exp194_GPU_Transformer_Forgery"]["adjacent_lines"]
+    a_rows = [
+        ("MS408 Affix Edits", ms197["prefix_pct"] + ms197["suffix_pct"], f"{ms197['prefix_pct'] + ms197['suffix_pct']:.1f}% (Pfx {ms197['prefix_pct']:.1f}% + Sfx {ms197['suffix_pct']:.1f}%)", "#059669"),
+        ("MS408 Core Edits", ms197["interior_pct"], f"{ms197['interior_pct']:.1f}% interior (vs GPU {fg197['interior_pct']:.1f}%)", "#2563eb"),
+        ("GPU Affix Edits", fg197["prefix_pct"] + fg197["suffix_pct"], f"{fg197['prefix_pct'] + fg197['suffix_pct']:.1f}% (2.1x higher core noise)", "#dc2626"),
+    ]
+    for i, (lbl, pv, txt, col) in enumerate(a_rows):
+        yc = 110 + i * 28
+        bw = min(max(pv * 1.35, 6.0), 135.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{txt}</text>')
+    lines.append('  <line x1="38" y1="194" x2="440" y2="194" stroke="#cbd5e1" stroke-width="1"/>')
+    h197 = r197["headline_metrics"]
+    lines.append(
+        f'  <text x="40" y="214" class="val" style="font-size:8.0px;fill:#059669">First 3/3 Solver (SlotInflected_TopicStream): Wrap {h197["encoder_wrap_retention_pct"]:.1f}% | d1 {h197["encoder_cross_line_d1_ratio"]:.2f}x | OOV +{h197["encoder_oov_morph_slot_r"]:.3f}</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="234" class="axis" style="font-size:7.8px;fill:#1e293b">MS 408 same-slot enrichment = {h197["ms408_d1_same_slot_enrich"]:.3f}x (zero column-copying; topic-stem inflection).</text>'
+    )
+    lines.append(
+        '  <text x="40" y="254" class="note" style="font-size:7.4px">Implies surface words = [Slot-Prefix] + [Content-Root] + [Slot-Coda] across lines.</text>'
+    )
+
+    # Panel B (Bottom-Left): Exp198 Sinkhorn Hub-Free Ghost-Contact Scan
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. Sinkhorn Hub-Free MNN Ghost Scan (exp198)</text>')
+    h198 = r198["headline_metrics"]
+    b_rows = [
+        ("f108v Hub Top-10", 4.0, 0.0, 5.0, "Before: 4/10 -&gt; After Sinkhorn: 0/10"),
+        ("HP-Dark Top-5%", h198["raw_dark_top5_pct"], h198["sinkhorn_dark_top5_pct"], 20.0, f"Raw {h198['raw_dark_top5_pct']:.1f}% -&gt; Sinkhorn {h198['sinkhorn_dark_top5_pct']:.1f}%"),
+        ("HP-Joint Top-5%", 5.41, 10.81, 20.0, "Raw 5.4% -&gt; Sinkhorn 10.8% (2.0x)"),
+    ]
+    for i, (lbl, v0, v1, vmax, txt) in enumerate(b_rows):
+        yc = 330 + i * 34
+        bw0 = min(max(v0 / vmax * 120.0, 4.0), 120.0)
+        bw1 = min(max(v1 / vmax * 120.0, 4.0), 120.0)
+        lines.append(f'  <text x="136" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="144" y="{yc - 7}" width="{bw0:.1f}" height="7" rx="2" fill="#94a3b8"/>')
+        lines.append(f'  <rect x="144" y="{yc + 2}" width="{bw1:.1f}" height="7" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{144 + max(bw0, bw1) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{txt}</text>')
+    lines.append(
+        f'  <text x="40" y="444" class="val" style="font-size:7.9px;fill:#0f172a">f58v&lt;-&gt;f65r gap remains at {h198["f58v_f65r_sinkhorn_pct"]:.1f}%ile after full Sinkhorn hub removal.</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="464" class="note" style="font-size:7.3px">Honest audit: Sinkhorn dark block_z={h198["sinkhorn_dark_block_z"]:+.2f} (p={h198["sinkhorn_dark_block_p"]:.3f}); 10 MNN hits need physical check.</text>'
+    )
+
+    # Panel C (Right): Exp199 Per-Scribe 3/3 Invariance & 10-Corpus + Peeling Paradigms
+    lines.append('  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="84" class="subtitle">C. Per-Scribe 3/3 Invariance &amp; Decipherment Peeling (exp199)</text>')
+    sc199 = r199["partA_per_scribe_and_dialect_3way_paradox"]
+    ex199 = r199["partA_extra_historical_corpora"]
+    c_rows = [
+        ("Davis Scribe 1", sc199["Davis_Scribe_1"], "#059669"),
+        ("Davis Scribe 2", sc199["Davis_Scribe_2"], "#059669"),
+        ("Davis Scribe 3", sc199["Davis_Scribe_3"], "#059669"),
+        ("Currier A", sc199["Currier_A"], "#0d9488"),
+        ("Currier B", sc199["Currier_B"], "#0d9488"),
+        ("Macer 11c Latin", ex199["Macer_Floridus_11c_Latin_Verse"], "#dc2626"),
+        ("Apicius Recipes", ex199["Apicius_Latin_Recipes"], "#d97706"),
+    ]
+    for i, (lbl, m, col) in enumerate(c_rows):
+        yc = 112 + i * 36
+        sc = m["paradox_gates_passed_of_3"]
+        bw = max(sc * 42.0, 6.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:8.2px;fill:#0f172a">{lbl}</text>')
+        lines.append(f'  <rect x="604" y="{yc - 9}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{604 + bw + 6:.1f}" y="{yc}" class="val" style="font-size:8.2px;fill:{col}">{sc}/3</text>')
+        det = f"Wrap={m['wrap_mi_retention_pct']:.1f}% | d1={m['cross_line_d1_ratio']:.2f}x | OOV={m['oov_morph_slot_r']:+.3f}"
+        lines.append(f'  <text x="482" y="{yc + 13}" class="axis" style="font-size:7.3px;fill:#475569">{det}</text>')
+    lines.append('  <line x1="480" y1="364" x2="882" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    h199 = r199["headline_metrics"]
+    lines.append(
+        f'  <text x="482" y="384" class="val" style="font-size:8.1px;fill:#059669">5/5 MS 408 scribes &amp; dialects pass 3/3 independently (0/9 external pass).</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="404" class="axis" style="font-size:7.8px;fill:#1e293b">Extracted {h199["n_multi_form_paradigms_found"]} productive multi-form content paradigms (ch, qok, da, sh, ok).</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="424" class="axis" style="font-size:7.8px;fill:#1e293b">Slot-coda peeling PMI gain: PosCtrl {h199["posctrl_peeling_gain"]:+.4f} | MS 408 {h199["ms408_peeling_gain_vs_macer"]:+.4f}.</text>'
+    )
+    lines.append(
+        '  <text x="482" y="446" class="note" style="font-size:7.4px">Peeled content cores provide a clean de-inflected layer for decipherment attacks.</text>'
+    )
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 52: Exp197 constructively solves the 3-Way Paradox (3/3), Exp198 eliminates hub bias, and Exp199 confirms 5/5 scribe invariance &amp; 109 peeled paradigms.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -5928,6 +6037,9 @@ def generate_figures() -> list[Path]:
     r194 = json.loads((RESULTS_DIR / "exp194_adversarial_forgery_audit.json").read_text(encoding="utf-8"))
     r195 = json.loads((RESULTS_DIR / "exp195_full_highpass_ghost_scan.json").read_text(encoding="utf-8"))
     r196 = json.loads((RESULTS_DIR / "exp196_cross_corpus_3way_paradox.json").read_text(encoding="utf-8"))
+    r197 = json.loads((RESULTS_DIR / "exp197_paradox_anatomy_and_3of3_solver.json").read_text(encoding="utf-8"))
+    r198 = json.loads((RESULTS_DIR / "exp198_sinkhorn_mnn_ghost_contacts.json").read_text(encoding="utf-8"))
+    r199 = json.loads((RESULTS_DIR / "exp199_decipherment_paradigm_and_scribe_invariance.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -5981,6 +6093,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig49_exp188_190_ghost_linebreaks_semantic_qap_and_chromatic_ghosts.svg", build_fig49_exp188_190(r188, r189, r190)),
         (FIGURES_DIR / "fig50_exp191_193_highpass_pmi_and_timm_reset_paradox.svg", build_fig50_exp191_193(r191, r192, r193)),
         (FIGURES_DIR / "fig51_exp194_196_adversarial_forgery_highpass_scan_and_3way_paradox.svg", build_fig51_exp194_196(r194, r195, r196)),
+        (FIGURES_DIR / "fig52_exp197_199_paradox_solver_sinkhorn_and_decipherment_paradigms.svg", build_fig52_exp197_199(r197, r198, r199)),
     ]
     written = []
     for path, content in outputs:

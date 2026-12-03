@@ -1,0 +1,76 @@
+{
+  "experiment": "Exp197_Paradox_Anatomy_and_Constructive_3of3_Solver",
+  "partA_d1_priming_anatomy": {
+    "MS408_Real_1200": {
+      "adjacent_lines": {
+        "n_d1_pairs": 1372,
+        "suffix_pct": 42.78,
+        "prefix_pct": 47.38,
+        "interior_pct": 9.84,
+        "same_slot_pct": 26.09
+      },
+      "distant_lines": {
+        "n_d1_pairs": 837,
+        "suffix_pct": 47.43,
+        "prefix_pct": 46.48,
+        "interior_pct": 6.09,
+        "same_slot_pct": 25.93
+      },
+      "same_slot_vertical_enrichment": 1.006
+    },
+    "Exp194_GPU_Transformer_Forgery": {
+      "adjacent_lines": {
+        "n_d1_pairs": 1073,
+        "suffix_pct": 42.12,
+        "prefix_pct": 37.19,
+        "interior_pct": 20.69,
+        "same_slot_pct": 28.42
+      },
+      "distant_lines": {
+        "n_d1_pairs": 944,
+        "suffix_pct": 41.95,
+        "prefix_pct": 37.61,
+        "interior_pct": 20.44,
+        "same_slot_pct": 27.01
+      },
+      "same_slot_vertical_enrichment": 1.052
+    },
+    "Constructive_SlotInflected_Encoder": {
+      "adjacent_lines": {
+        "n_d1_pairs": 828,
+        "suffix_pct": 51.33,
+        "prefix_pct": 42.27,
+        "interior_pct": 6.4,
+        "same_slot_pct": 55.92
+      },
+      "distant_lines": {
+        "n_d1_pairs": 166,
+        "suffix_pct": 26.51,
+        "prefix_pct": 35.54,
+        "interior_pct": 37.95,
+        "same_slot_pct": 63.25
+      },
+      "same_slot_vertical_enrichment": 0.884
+    }
+  },
+  "partB_constructive_3of3_solver": {
+    "model": "SlotInflected_TopicStream_Encoder",
+    "wrap_mi_retention_pct": 9.33,
+    "ecc_5gram_correct_pct": null,
+    "cross_line_d1_ratio": 7.495,
+    "oov_morph_slot_r": 0.9214,
+    "pass_wrap_reset": true,
+    "pass_cross_line_d1": true,
+    "pass_oov_slot": true,
+    "paradox_gates_passed_of_3": 3
+  },
+  "headline_metrics": {
+    "ms408_d1_suffix_pct": 42.78,
+    "ms408_d1_prefix_pct": 47.38,
+    "ms408_d1_same_slot_enrich": 1.006,
+    "encoder_paradox_gates_of_3": 3,
+    "encoder_wrap_retention_pct": 9.33,
+    "encoder_cross_line_d1_ratio": 7.495,
+    "encoder_oov_morph_slot_r": 0.9214
+  }
+}
