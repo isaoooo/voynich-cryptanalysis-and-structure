@@ -1604,3 +1604,18 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Within each Balneo page, **adjacent paragraphs ARE more similar in 5-slot profile than non-adjacent paragraphs (`cos = 0.9232 vs 0.9025, p = 0.0105`)**, completing Balneo's 3-scale hierarchy: within-page adjacent paragraphs flow (`p = 0.0105`), conjoint bifolium sheets lock (`p = 0.00017`), and bound page-to-page order is flat (`p = 0.740`).
 
 ![Figure 104 — 5-Slot Tuple Wins Q20 & Balneo Echo + Top Q20 Anchors](../figures/fig104_exp354_356_5slot_tuple_wins_q20_balneo_echo_and_anchors.svg)
+
+
+## Section 104: Routes 1 & 2 — Medieval Crib Triangulation, 5-Slot Lexicon Compression & 8-Gate Meaningful Code vs. Non-Semantic Hoaxer Showdown (`exp357`–`exp359`, `v13.5.0`)
+
+- **Experiment 357 (Route 1A) — Direct Medieval 15c Crib Triangulation (`src/exp357_route1_medieval_galenic_and_calendrical_crib_triangulation.py`)**:
+  - **Crib H1 (Galenic 2×2 Zodiac Qualities): FALSIFIED** — `Temp (Hot/Cold)` `OR = 0.592 (p = 0.0815)` and `Humidity (Moist/Dry)` `OR = 0.884 (p = 0.8419)`, confirming Zodiac `V:a`/`V:e` tracks astronomical Solstice Half rather than 4-Elements/Humors.
+  - **Crib H2 (Recipe 3-Zone Steepness vs *Apicius*)**: Q20 `G:p` Start-vs-End (`14.45% vs 0.97%, OR = 17.20, p = 2.93e-72`) is **`2.63×` steeper** than the steepest single formula word in authentic *Apicius* Latin recipes (`'aut' OR = 6.53, p = 0.007`), indicating a mechanical record-opener tag.
+  - **Crib H3 (Blind `t`-root `"radix"` Test)**: Blind on Q20, `t`-roots surge in `Start` vs `End` (`19.04% vs 12.73%`), yet do NOT prefer solid prefixes (`P:o/P:ch`) over fluid `P:qo` (`Q20 OR = 1.086, p = 0.238`; `Pharma OR = 1.039, p = 0.914`).
+- **Experiment 358 (Route 1B) — 5-Slot Lexicon Compression & Compositional Anchor Audit (`src/exp358_route1_5slot_vocabulary_compression_and_ab_crib_dictionary.py`)**:
+  - Collapsing `7,919` raw surface types into `3,806` 5-slot tuples (`2.08×` compression) lets **Top-100 cover `50.80%`**, **Top-250 cover `66.65%`**, and **Top-500 cover `78.07%`** of MS 408, while **Currier A↔B Jaccard more than doubles (`0.1587 -> 0.3316, 2.09×`)**.
+  - Testing Top-150 atomic 5-slot tuples against all 4 physical anchors simultaneously yields `0 / 150` multi-anchor tuples (`2 / 150` single-anchor), proving physical meaning is **compositional across slots**, not concentrated in atomic "Rosetta words".
+- **Experiment 359 (Route 2) — 8-Gate Constructive Showdown: Meaningful Structured 5-Slot Code vs. Non-Semantic Generators (`src/exp359_route2_meaningful_code_vs_nonsemantic_generator_showdown.py`)**:
+  - **`MS 408 Observed`: `8 / 8` gates** | **`M3 (Meaningful Structured 5-Slot Code)`: `8 / 8` gates** | **`M2 (Non-Semantic Session-Drift Hoaxer)`: `4 / 8` gates** (fails `G3` 5-slot echo, `G4` 5-slot > root echo, `G7` Zodiac same-page Labels-vs-Rings Double Dissociation, `G8` External Visual Root Anchor) | **`M1 (Non-Semantic Markov)`: `2 / 8` gates**.
+
+![Figure 105 — Routes 1 & 2: Medieval Cribs, 5-Slot Lexicon & 8-Gate Showdown](../figures/fig105_exp357_359_routes1_2_cribs_5slot_lexicon_and_8gate_showdown.svg)

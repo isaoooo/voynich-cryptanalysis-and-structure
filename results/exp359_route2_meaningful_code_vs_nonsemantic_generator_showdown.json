@@ -1,0 +1,123 @@
+{
+  "experiment": "Exp359",
+  "models": {
+    "MS408_Observed": {
+      "model": "MS408_Observed_Empirical",
+      "gates_passed": 8,
+      "gates_total": 8,
+      "gate_details": {
+        "G1_Q20_3Zone_Grammar": true,
+        "G2_FixedSuffix_LineFinal_Va": true,
+        "G3_Q20_5Slot_Para_Echo": true,
+        "G4_5Slot_Beats_PeeledRoot_Echo": true,
+        "G5_Balneo_Conjoint_Bifolium": true,
+        "G6_Balneo_WithinPage_AdjPara": true,
+        "G7_Zodiac_Labels_vs_Rings_DoubleDissoc": true,
+        "G8_External_Visual_RootCanopy_Anchor": true
+      },
+      "metrics": {
+        "G1_odd_even_r": 0.654,
+        "G2_lf_va_OR": 3.51,
+        "G3_5slot_echo_lift": 1.296,
+        "G3_5slot_echo_p": 2.2e-05,
+        "G4_root_echo_lift": 1.133,
+        "G5_bifolium_p": 0.00017,
+        "G6_adj_para_p": 0.0105,
+        "G7_zod_lz_p": 3.5e-12,
+        "G7_zod_ring_p": 0.282,
+        "G8_ext_visual_r": 0.391,
+        "G8_ext_visual_p": 0.00018
+      }
+    },
+    "M1_NonSemantic_Markov": {
+      "model": "M1_Markov",
+      "gates_passed": 2,
+      "gates_total": 8,
+      "gate_details": {
+        "G1_Q20_3Zone_Grammar": true,
+        "G2_FixedSuffix_LineFinal_Va": true,
+        "G3_Q20_5Slot_Para_Echo": false,
+        "G4_5Slot_Beats_PeeledRoot_Echo": false,
+        "G5_Balneo_Conjoint_Bifolium": false,
+        "G6_Balneo_WithinPage_AdjPara": false,
+        "G7_Zodiac_Labels_vs_Rings_DoubleDissoc": false,
+        "G8_External_Visual_RootCanopy_Anchor": false
+      },
+      "metrics": {
+        "G1_odd_even_r": 0.63,
+        "G2_lf_va_OR": 3.58,
+        "G3_5slot_echo_lift": 1.007,
+        "G3_5slot_echo_p": 0.8975144829832626,
+        "G4_root_echo_lift": 1.046,
+        "G5_bifolium_p": 0.24171,
+        "G6_adj_para_p": 0.71455,
+        "G7_zod_lz_p": 0.48831668686112545,
+        "G7_zod_ring_p": 0.4172,
+        "G8_ext_visual_r": 0.091,
+        "G8_ext_visual_p": 0.39971204999758814
+      }
+    },
+    "M2_NonSemantic_SessionDrift": {
+      "model": "M2_SessionDrift",
+      "gates_passed": 4,
+      "gates_total": 8,
+      "gate_details": {
+        "G1_Q20_3Zone_Grammar": true,
+        "G2_FixedSuffix_LineFinal_Va": true,
+        "G3_Q20_5Slot_Para_Echo": false,
+        "G4_5Slot_Beats_PeeledRoot_Echo": false,
+        "G5_Balneo_Conjoint_Bifolium": true,
+        "G6_Balneo_WithinPage_AdjPara": true,
+        "G7_Zodiac_Labels_vs_Rings_DoubleDissoc": false,
+        "G8_External_Visual_RootCanopy_Anchor": false
+      },
+      "metrics": {
+        "G1_odd_even_r": 0.725,
+        "G2_lf_va_OR": 3.23,
+        "G3_5slot_echo_lift": 1.214,
+        "G3_5slot_echo_p": 0.3354168612345232,
+        "G4_root_echo_lift": 1.06,
+        "G5_bifolium_p": 0.0,
+        "G6_adj_para_p": 0.0,
+        "G7_zod_lz_p": 2.8805625665260384e-23,
+        "G7_zod_ring_p": 0.0,
+        "G8_ext_visual_r": -0.049,
+        "G8_ext_visual_p": 0.6491260817237162
+      }
+    },
+    "M3_Meaningful_Structured_Code": {
+      "model": "M3_MeaningfulCode",
+      "gates_passed": 8,
+      "gates_total": 8,
+      "gate_details": {
+        "G1_Q20_3Zone_Grammar": true,
+        "G2_FixedSuffix_LineFinal_Va": true,
+        "G3_Q20_5Slot_Para_Echo": true,
+        "G4_5Slot_Beats_PeeledRoot_Echo": true,
+        "G5_Balneo_Conjoint_Bifolium": true,
+        "G6_Balneo_WithinPage_AdjPara": true,
+        "G7_Zodiac_Labels_vs_Rings_DoubleDissoc": true,
+        "G8_External_Visual_RootCanopy_Anchor": true
+      },
+      "metrics": {
+        "G1_odd_even_r": 0.717,
+        "G2_lf_va_OR": 5.29,
+        "G3_5slot_echo_lift": 7.804,
+        "G3_5slot_echo_p": 4.8274745478558855e-46,
+        "G4_root_echo_lift": 1.583,
+        "G5_bifolium_p": 0.0,
+        "G6_adj_para_p": 1e-05,
+        "G7_zod_lz_p": 9.507128013333331e-26,
+        "G7_zod_ring_p": 0.126,
+        "G8_ext_visual_r": 0.444,
+        "G8_ext_visual_p": 1.6877024481950004e-05
+      }
+    }
+  },
+  "summary_scores": {
+    "MS408_Observed": "8/8",
+    "M1_NonSemantic_Markov": "2/8",
+    "M2_NonSemantic_SessionDrift": "4/8",
+    "M3_Meaningful_Structured_Code": "8/8"
+  }
+}

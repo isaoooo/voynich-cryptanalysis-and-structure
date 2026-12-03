@@ -234,6 +234,9 @@ def sync_paper_numbers() -> Path:
     r354 = load("exp354_q20_paragraph_echo_5slot_factor_ablation.json")
     r355 = load("exp355_q20_top_repeating_surface_words_cross_section_reverse_map.json")
     r356 = load("exp356_balneo_paragraph_root_echo_and_bifolium_blue_water_coupling.json")
+    r357 = load("exp357_route1_medieval_galenic_and_calendrical_crib_triangulation.json")
+    r358 = load("exp358_route1_5slot_vocabulary_compression_and_ab_crib_dictionary.json")
+    r359 = load("exp359_route2_meaningful_code_vs_nonsemantic_generator_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -545,6 +548,10 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpThreeFiveFiveTopExcess}}{{{r355['top30_mean_excess_pp']:+.1f}}}",
         f"\\newcommand{{\\ExpThreeFiveSixBalFiveSlotLift}}{{{r356['partA_50_50_ablation']['5Slot_Tuple']['lift']:.3f}}}",
         f"\\newcommand{{\\ExpThreeFiveSixAdjParaP}}{{{r356['partB_within_folio_adjacent_para_continuity']['adj_5slot_mw_p']:.4f}}}",
+        f"\\newcommand{{\\ExpThreeFiveSevenGpOr}}{{{r357['crib_H2_recipe_3zone_steepness_q20_vs_apicius']['q20_Gp_start_vs_end_OR']:.2f}}}",
+        f"\\newcommand{{\\ExpThreeFiveEightAbJacLift}}{{{r358['partA_5slot_lexicon_compression_and_ab_convergence']['AB_jaccard_lift']:.2f}}}",
+        f"\\newcommand{{\\ExpThreeFiveNineMThreeGates}}{{{r359['models']['M3_Meaningful_Structured_Code']['gates_passed']}}}",
+        f"\\newcommand{{\\ExpThreeFiveNineMTwoGates}}{{{r359['models']['M2_NonSemantic_SessionDrift']['gates_passed']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

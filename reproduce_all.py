@@ -372,6 +372,9 @@ from exp353_cross_section_3zone_grammar_and_paragraph_echo_herbalA_balneo_q20 im
 from exp354_q20_paragraph_echo_5slot_factor_ablation import run_exp354
 from exp355_q20_top_repeating_surface_words_cross_section_reverse_map import run_exp355
 from exp356_balneo_paragraph_root_echo_and_bifolium_blue_water_coupling import run_exp356
+from exp357_route1_medieval_galenic_and_calendrical_crib_triangulation import run_exp357
+from exp358_route1_5slot_vocabulary_compression_and_ab_crib_dictionary import run_exp358
+from exp359_route2_meaningful_code_vs_nonsemantic_generator_showdown import run_exp359
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -381,7 +384,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v13.4.0 — 356 Experiments, 104 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v13.5.0 — 359 Experiments, 105 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -755,6 +758,9 @@ def main():
     r354 = run_exp354()
     r355 = run_exp355()
     r356 = run_exp356()
+    r357 = run_exp357()
+    r358 = run_exp358()
+    r359 = run_exp359()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -771,7 +777,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "13.4.0",
+        "version": "13.5.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1212,6 +1218,10 @@ def main():
             "exp355_top30_excess_pp": r355["top30_mean_excess_pp"],
             "exp356_balneo_5slot_tuple_lift": r356["partA_50_50_ablation"]["5Slot_Tuple"]["lift"],
             "exp356_balneo_adj_para_p": round(r356["partB_within_folio_adjacent_para_continuity"]["adj_5slot_mw_p"], 4),
+            "exp357_q20_gp_steepness_or": r357["crib_H2_recipe_3zone_steepness_q20_vs_apicius"]["q20_Gp_start_vs_end_OR"],
+            "exp358_5slot_ab_jaccard_lift": r358["partA_5slot_lexicon_compression_and_ab_convergence"]["AB_jaccard_lift"],
+            "exp359_m3_meaningful_code_gates": r359["models"]["M3_Meaningful_Structured_Code"]["gates_passed"],
+            "exp359_m2_session_drift_gates": r359["models"]["M2_NonSemantic_SessionDrift"]["gates_passed"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

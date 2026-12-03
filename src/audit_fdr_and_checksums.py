@@ -317,6 +317,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r354 = load("exp354_q20_paragraph_echo_5slot_factor_ablation.json")
     r355 = load("exp355_q20_top_repeating_surface_words_cross_section_reverse_map.json")
     r356 = load("exp356_balneo_paragraph_root_echo_and_bifolium_blue_water_coupling.json")
+    r357 = load("exp357_route1_medieval_galenic_and_calendrical_crib_triangulation.json")
+    r358 = load("exp358_route1_5slot_vocabulary_compression_and_ab_crib_dictionary.json")
+    r359 = load("exp359_route2_meaningful_code_vs_nonsemantic_generator_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -887,6 +890,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp356_balneo_5slot_tuple_50_50_echo_wilcoxon", "positive_claim", float(r356["partA_50_50_ablation"]["5Slot_Tuple"]["wilcoxon_p_greater"])),
         ("exp356_balneo_within_folio_adj_para_5slot_mw", "positive_claim", float(r356["partB_within_folio_adjacent_para_continuity"]["adj_5slot_mw_p"])),
         ("exp356_balneo_echo_vs_blue_pigment_null_check", "null_result", float(r356["partC_top_repeating_balneo_roots_and_water_coupling"]["folio_echo_vs_blue_pigment_p"])),
+        ("exp357_galenic_2x2_zodiac_temp_null_check", "null_result", float(r357["crib_H1_galenic_2x2_zodiac"]["temp_fisher_p"])),
+        ("exp357_galenic_2x2_zodiac_hum_null_check", "null_result", float(r357["crib_H1_galenic_2x2_zodiac"]["humidity_fisher_p"])),
+        ("exp357_q20_gp_start_vs_end_steepness_fisher", "positive_claim", float(r357["crib_H2_recipe_3zone_steepness_q20_vs_apicius"]["q20_Gp_fisher_p"])),
+        ("exp357_blind_t_root_q20_start_gt_end_wilcoxon", "positive_claim", float(r357["crib_H3_blind_t_root_radix_test"]["q20_t_root_start_gt_end_wilcoxon_p"])),
+        ("exp357_blind_t_root_solid_vs_fluid_q20_null_check", "null_result", float(r357["crib_H3_blind_t_root_radix_test"]["q20_t_root_solid_vs_fluid_q20_p"])),
+        ("exp359_m3_meaningful_code_g3_5slot_echo_wilcoxon", "positive_claim", float(r359["models"]["M3_Meaningful_Structured_Code"]["metrics"]["G3_5slot_echo_p"])),
+        ("exp359_m3_meaningful_code_g8_ext_visual_spearman", "positive_claim", float(r359["models"]["M3_Meaningful_Structured_Code"]["metrics"]["G8_ext_visual_p"])),
+        ("exp359_m2_session_drift_g8_ext_visual_null_check", "null_result", float(r359["models"]["M2_NonSemantic_SessionDrift"]["metrics"]["G8_ext_visual_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

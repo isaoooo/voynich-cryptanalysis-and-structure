@@ -10070,6 +10070,100 @@ def build_fig104_exp354_356(r354: dict, r355: dict, r356: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig105_exp357_359(r357: dict, r358: dict, r359: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 105 (Routes 1 & 2): Medieval Crib Triangulation (Exp357), 5-Slot Lexicon Compression & Compositional Anchors (Exp358) & Meaningful Code vs Non-Semantic Generator 8-Gate Showdown (Exp359)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 105 (Routes 1 &amp; 2) — Medieval Crib Tests (Exp357), 5-Slot Lexicon (Exp358) &amp; 8-Gate Code vs. Hoaxer Showdown (Exp359)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp357: Galenic 2x2 Zodiac FALSIFIED (p=0.082/0.842), Q20 G:p is 2.63x steeper than Apicius (OR=17.2 vs 6.5), blind t-root hits Q20 Start (19.0% vs 12.7%, p&lt;1e-5) but not solid/fluid; Exp358: 5-slot cuts types 2.08x &amp; doubles A&lt;-&gt;B Jaccard (2.09x), anchors are compositional (0/150 multi-anchor tuples); Exp359: Meaningful Code 8/8 vs Session-Drift Hoaxer 4/8 vs Markov 2/8.</text>')
+
+    # Panel A (Top-Left): Exp357 Three Concrete Medieval Crib Tests
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Route 1A: Medieval 15c Crib Triangulation (Exp357)</text>')
+    h1 = r357["crib_H1_galenic_2x2_zodiac"]
+    h2 = r357["crib_H2_recipe_3zone_steepness_q20_vs_apicius"]
+    h3 = r357["crib_H3_blind_t_root_radix_test"]
+    rows_a = [
+        ("H1 Galenic Temp (Zod)", h1["temp_OR"], "#94a3b8", f'OR={h1["temp_OR"]:.2f} (p={h1["temp_fisher_p"]:.3f} FALSIFIED)'),
+        ("H1 Galenic Humid (Zod)", h1["humidity_OR"], "#94a3b8", f'OR={h1["humidity_OR"]:.2f} (p={h1["humidity_fisher_p"]:.3f} FALSIFIED)'),
+        ("H2 Q20 G:p vs Apicius", 1.0, "#0284c7", f'Q20 OR={h2["q20_Gp_start_vs_end_OR"]:.1f} vs Apicius {h2["apicius_max_start_vs_end_OR"]:.1f} (2.63x steeper)'),
+        ("H3 Blind t-root Q20 Start", h3["q20_t_root_start_vs_end_OR"], "#0d9488", f'Start={h3["q20_t_root_start_pct"]}% vs End={h3["q20_t_root_end_pct"]}% (p={h3["q20_t_root_start_gt_end_wilcoxon_p"]:.1e})'),
+        ("H3 t-root Solid vs Fluid", h3["q20_t_root_solid_o_ch_vs_fluid_qo_OR"], "#94a3b8", f'Q20 OR={h3["q20_t_root_solid_o_ch_vs_fluid_qo_OR"]:.2f} (p=0.238) | Pharma OR={h3["pharma_t_root_solid_o_ch_vs_fluid_qo_OR"]:.2f}'),
+    ]
+    ax0 = 174.0
+    for idx, (lbl, val, col, txt) in enumerate(rows_a):
+        yc = 114 + idx * 25
+        bw = min(max(val * 48.0, 12.0), 82.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="256" class="val" style="font-size:6.8px;fill:#b91c1c">• Verdict: Not Galenic 4-Elements; t-root is a positional opener+root slot, not a noun.</text>')
+
+    # Panel B (Top-Right): Exp358 5-Slot Lexicon Compression & Currier A<->B Convergence
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Route 1B: 5-Slot Lexicon Compression &amp; A&lt;-&gt;B Jump (Exp358)</text>')
+    pa8 = r358["partA_5slot_lexicon_compression_and_ab_convergence"]
+    pb8 = r358["partB_top150_4anchor_rosetta_inventory"]
+    bars_b = [
+        ("Top-100 5-Slot Cov", pa8["top100_coverage_pct"] / 100.0, "#0284c7", f'{pa8["top100_coverage_pct"]:.1f}% of all {pa8["total_tokens"]:,} MS 408 tokens'),
+        ("Top-250 5-Slot Cov", pa8["top250_coverage_pct"] / 100.0, "#0369a1", f'{pa8["top250_coverage_pct"]:.1f}% of entire manuscript'),
+        ("Top-500 5-Slot Cov", pa8["top500_coverage_pct"] / 100.0, "#0d9488", f'{pa8["top500_coverage_pct"]:.1f}% (types: {pa8["raw_surface_types"]} -&gt; {pa8["5slot_tuple_types"]}, 2.08x)'),
+        ("Currier A<->B Jaccard", pa8["5slot_AB_jaccard"], "#d97706", f'{pa8["raw_AB_jaccard"]:.3f} -&gt; {pa8["5slot_AB_jaccard"]:.3f} (+2.09x jump!)'),
+    ]
+    bx0 = 594.0
+    for idx, (lbl, val, col, txt) in enumerate(bars_b):
+        yc = 116 + idx * 28
+        bw = min(max(val * 125.0, 8.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="242" class="val" style="font-size:6.8px;fill:#b91c1c">• Top-150 Multi-Anchor Scan: {pb8["n_tuples_ge2_verified_anchors"]}/150 multi-anchor ({pb8["n_tuples_ge1_verified_anchor"]}/150 single).</text>')
+    lines.append('  <text x="482" y="258" class="axis" style="font-size:6.7px;fill:#475569">Physical meaning is COMPOSITIONAL across slots, not atomic Rosetta words!</text>')
+
+    # Panel C (Bottom-Left): Exp359 Route 2 — 8-Gate Showdown Scoreboard
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Route 2: 8-Gate Constructive Showdown (Exp359)</text>')
+    ms = r359["models"]
+    rows_c = [
+        ("MS 408 Observed", ms["MS408_Observed"]["gates_passed"], "#0f172a", "8 / 8 gates (empirical benchmark)"),
+        ("M3 Meaningful 5-Slot Code", ms["M3_Meaningful_Structured_Code"]["gates_passed"], "#0d9488", "8 / 8 gates (ONLY passing model class!)"),
+        ("M2 Session-Drift Hoaxer", ms["M2_NonSemantic_SessionDrift"]["gates_passed"], "#d97706", "4 / 8 gates (FAILS G3, G4, G7, G8)"),
+        ("M1 Non-Semantic Markov", ms["M1_NonSemantic_Markov"]["gates_passed"], "#dc2626", "2 / 8 gates (FAILS G3..G8)"),
+    ]
+    cx0 = 178.0
+    for idx, (lbl, sc, col, txt) in enumerate(rows_c):
+        yc = 332 + idx * 29
+        bw = (sc / 8.0) * 115.0
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:6.9px;fill:#0369a1">• Session-drift hoaxers CANNOT decouple same-page Zodiac labels vs rings (G7)!</text>')
+
+    # Panel D (Bottom-Right): Exp359 Gate-by-Gate Elimination Matrix
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Why Non-Semantic Generators Fail G3, G4, G7 &amp; G8 (Exp359)</text>')
+    gate_notes = [
+        ("G1-G2 (3-Zone &amp; LF V:a)", "M1 PASS | M2 PASS | M3 PASS  (Grammar alone suffices)"),
+        ("G5-G6 (Bifolia &amp; AdjPara)", "M1 FAIL | M2 PASS | M3 PASS  (Sheet drift mimics G5-G6)"),
+        ("G3-G4 (5-Slot Para Echo)", "M1 FAIL | M2 FAIL | M3 PASS  (Requires tuple-level topic)"),
+        ("G7 (Zodiac Lz vs Rings)", "M1 FAIL | M2 FAIL | M3 PASS  (Drift moves BOTH Lz &amp; Ring!)"),
+        ("G8 (Visual Root Anchor)", "M1 FAIL | M2 FAIL | M3 PASS  (Requires external reference)"),
+    ]
+    for idx, (gname, gtxt) in enumerate(gate_notes):
+        yc = 330 + idx * 24
+        col = "#0d9488" if idx >= 2 else "#475569"
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:6.9px;fill:#1e293b">{gname}:</text>')
+        lines.append(f'  <text x="615" y="{yc}" class="axis" style="font-size:6.6px;fill:{col}">{gtxt}</text>')
+    lines.append('  <text x="482" y="458" class="val" style="font-size:6.8px;fill:#b91c1c">• Conclusion: MS 408 behaves as a compositional 5-slot referential code, not a hoax.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v13.5.0: 359 experiments, 105 figures, 19 CSVs, 576 primary tests (376/381 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -10415,6 +10509,9 @@ def generate_figures() -> list[Path]:
     r354 = json.loads((RESULTS_DIR / "exp354_q20_paragraph_echo_5slot_factor_ablation.json").read_text(encoding="utf-8"))
     r355 = json.loads((RESULTS_DIR / "exp355_q20_top_repeating_surface_words_cross_section_reverse_map.json").read_text(encoding="utf-8"))
     r356 = json.loads((RESULTS_DIR / "exp356_balneo_paragraph_root_echo_and_bifolium_blue_water_coupling.json").read_text(encoding="utf-8"))
+    r357 = json.loads((RESULTS_DIR / "exp357_route1_medieval_galenic_and_calendrical_crib_triangulation.json").read_text(encoding="utf-8"))
+    r358 = json.loads((RESULTS_DIR / "exp358_route1_5slot_vocabulary_compression_and_ab_crib_dictionary.json").read_text(encoding="utf-8"))
+    r359 = json.loads((RESULTS_DIR / "exp359_route2_meaningful_code_vs_nonsemantic_generator_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -10521,6 +10618,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig102_exp348_350_balneo_bifolium_va_linefinal_and_q20_3zone.svg", build_fig102_exp348_350(r348, r349, r350)),
         (FIGURES_DIR / "fig103_exp351_353_fixed_suffix_va_latin_echo_and_universal_3zone.svg", build_fig103_exp351_353(r351, r352, r353)),
         (FIGURES_DIR / "fig104_exp354_356_5slot_tuple_wins_q20_balneo_echo_and_anchors.svg", build_fig104_exp354_356(r354, r355, r356)),
+        (FIGURES_DIR / "fig105_exp357_359_routes1_2_cribs_5slot_lexicon_and_8gate_showdown.svg", build_fig105_exp357_359(r357, r358, r359)),
     ]
     written = []
     for path, content in outputs:

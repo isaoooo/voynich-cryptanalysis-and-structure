@@ -1,0 +1,168 @@
+{
+  "experiment": "Exp357",
+  "crib_H1_galenic_2x2_zodiac": {
+    "hot_Va_Ve": [
+      35,
+      63
+    ],
+    "cold_Va_Ve": [
+      46,
+      49
+    ],
+    "temp_OR": 0.592,
+    "temp_fisher_p": 0.08150705457905935,
+    "moist_M_D": [
+      15,
+      49
+    ],
+    "dry_M_D": [
+      18,
+      52
+    ],
+    "humidity_OR": 0.884,
+    "humidity_fisher_p": 0.8419419326617867,
+    "verdict": "FALSIFIED",
+    "per_sign": [
+      {
+        "month": 3,
+        "sign": "Pisces",
+        "element": "Water",
+        "temp": "Cold",
+        "hum": "Moist",
+        "n_tokens": 34,
+        "Va_minus_Ve_pct": 29.4,
+        "Moist_minus_Dry_pct": -32.4
+      },
+      {
+        "month": 4,
+        "sign": "Aries_1",
+        "element": "Fire",
+        "temp": "Hot",
+        "hum": "Dry",
+        "n_tokens": 25,
+        "Va_minus_Ve_pct": 24.0,
+        "Moist_minus_Dry_pct": -20.0
+      },
+      {
+        "month": 4,
+        "sign": "Aries_2",
+        "element": "Fire",
+        "temp": "Hot",
+        "hum": "Dry",
+        "n_tokens": 17,
+        "Va_minus_Ve_pct": -17.6,
+        "Moist_minus_Dry_pct": -23.5
+      },
+      {
+        "month": 5,
+        "sign": "Taurus_1",
+        "element": "Earth",
+        "temp": "Cold",
+        "hum": "Dry",
+        "n_tokens": 22,
+        "Va_minus_Ve_pct": 40.9,
+        "Moist_minus_Dry_pct": -50.0
+      },
+      {
+        "month": 5,
+        "sign": "Taurus_2",
+        "element": "Earth",
+        "temp": "Cold",
+        "hum": "Dry",
+        "n_tokens": 23,
+        "Va_minus_Ve_pct": 39.1,
+        "Moist_minus_Dry_pct": -21.7
+      },
+      {
+        "month": 6,
+        "sign": "Gemini",
+        "element": "Air",
+        "temp": "Hot",
+        "hum": "Moist",
+        "n_tokens": 31,
+        "Va_minus_Ve_pct": 32.3,
+        "Moist_minus_Dry_pct": -25.8
+      },
+      {
+        "month": 7,
+        "sign": "Cancer",
+        "element": "Water",
+        "temp": "Cold",
+        "hum": "Moist",
+        "n_tokens": 39,
+        "Va_minus_Ve_pct": -2.6,
+        "Moist_minus_Dry_pct": -38.5
+      },
+      {
+        "month": 8,
+        "sign": "Leo",
+        "element": "Fire",
+        "temp": "Hot",
+        "hum": "Dry",
+        "n_tokens": 34,
+        "Va_minus_Ve_pct": -29.4,
+        "Moist_minus_Dry_pct": -8.8
+      },
+      {
+        "month": 9,
+        "sign": "Virgo",
+        "element": "Earth",
+        "temp": "Cold",
+        "hum": "Dry",
+        "n_tokens": 31,
+        "Va_minus_Ve_pct": -61.3,
+        "Moist_minus_Dry_pct": -19.4
+      },
+      {
+        "month": 10,
+        "sign": "Libra",
+        "element": "Air",
+        "temp": "Hot",
+        "hum": "Moist",
+        "n_tokens": 28,
+        "Va_minus_Ve_pct": -50.0,
+        "Moist_minus_Dry_pct": 3.6
+      },
+      {
+        "month": 11,
+        "sign": "Scorpio",
+        "element": "Water",
+        "temp": "Cold",
+        "hum": "Moist",
+        "n_tokens": 30,
+        "Va_minus_Ve_pct": -36.7,
+        "Moist_minus_Dry_pct": -3.3
+      },
+      {
+        "month": 12,
+        "sign": "Sagittarius",
+        "element": "Fire",
+        "temp": "Hot",
+        "hum": "Dry",
+        "n_tokens": 30,
+        "Va_minus_Ve_pct": -56.7,
+        "Moist_minus_Dry_pct": 0.0
+      }
+    ]
+  },
+  "crib_H2_recipe_3zone_steepness_q20_vs_apicius": {
+    "q20_Gp_start_pct": 14.45,
+    "q20_Gp_end_pct": 0.97,
+    "q20_Gp_start_vs_end_OR": 17.2,
+    "q20_Gp_fisher_p": 2.932868384837712e-72,
+    "apicius_steepest_word": "aut",
+    "apicius_max_start_vs_end_OR": 6.53,
+    "apicius_best_p": 0.007289095205959806,
+    "q20_vs_apicius_steepness_ratio": 2.63
+  },
+  "crib_H3_blind_t_root_radix_test": {
+    "q20_t_root_start_pct": 19.04,
+    "q20_t_root_end_pct": 12.73,
+    "q20_t_root_start_gt_end_wilcoxon_p": 5.549019205316565e-06,
+    "q20_t_root_start_vs_end_OR": 1.657,
+    "q20_t_root_solid_o_ch_vs_fluid_qo_OR": 1.086,
+    "q20_t_root_solid_vs_fluid_q20_p": 0.23801696768522285,
+    "pharma_t_root_solid_o_ch_vs_fluid_qo_OR": 1.039,
+    "pharma_t_root_solid_vs_fluid_pharma_p": 0.91400280931377
+  }
+}

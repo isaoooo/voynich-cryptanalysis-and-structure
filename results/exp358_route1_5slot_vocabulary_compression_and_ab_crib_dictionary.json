@@ -1,0 +1,93 @@
+{
+  "experiment": "Exp358",
+  "partA_5slot_lexicon_compression_and_ab_convergence": {
+    "total_tokens": 38190,
+    "raw_surface_types": 7919,
+    "5slot_tuple_types": 3806,
+    "type_compression_ratio": 2.08,
+    "top50_coverage_pct": 39.55,
+    "top100_coverage_pct": 50.8,
+    "top250_coverage_pct": 66.65,
+    "top500_coverage_pct": 78.07,
+    "raw_AB_cosine": 0.4981,
+    "5slot_AB_cosine": 0.5383,
+    "AB_cosine_lift": 1.08,
+    "raw_AB_jaccard": 0.1587,
+    "5slot_AB_jaccard": 0.3316,
+    "AB_jaccard_lift": 2.09
+  },
+  "partB_top150_4anchor_rosetta_inventory": {
+    "n_tuples_tested": 150,
+    "n_sig_zodiac_fdr": 0,
+    "n_sig_herbal_root_fdr": 0,
+    "n_sig_balneo_blue_fdr": 0,
+    "n_sig_q20_zone_fdr": 2,
+    "n_tuples_ge1_verified_anchor": 2,
+    "n_tuples_ge2_verified_anchors": 0,
+    "multi_anchor_rosetta_candidates": [],
+    "top_10_any_anchor": [
+      {
+        "tuple_5slot": "P:ch|G:NONE|V:e|RF:e|S:ey",
+        "count": 202,
+        "top_2_words": [
+          "cheey",
+          "cheeey"
+        ],
+        "zod_pre_post": [
+          0,
+          1
+        ],
+        "zod_OR": 1.0,
+        "zod_p": 1.0,
+        "ha_root_r": -0.075,
+        "ha_root_p": 0.49041227209120053,
+        "bal_blue_r": 0.053,
+        "bal_blue_p": 0.8304826725233441,
+        "q20_start_end": [
+          3,
+          26
+        ],
+        "q20_OR": 0.11,
+        "q20_p": 1.4355397529790255e-05,
+        "zod_q": 1.0,
+        "ha_q": 1.0,
+        "bal_q": 1.0,
+        "q20_q": 0.0022,
+        "verified_anchors": [
+          "Q20-End"
+        ]
+      },
+      {
+        "tuple_5slot": "P:o|G:p|V:o|RF:h|S:edy",
+        "count": 62,
+        "top_2_words": [
+          "opchedy",
+          "olpchedy"
+        ],
+        "zod_pre_post": [
+          0,
+          0
+        ],
+        "zod_OR": 1.0,
+        "zod_p": 1.0,
+        "ha_root_r": 0.0,
+        "ha_root_p": 1.0,
+        "bal_blue_r": -0.035,
+        "bal_blue_p": 0.8861152784070372,
+        "q20_start_end": [
+          15,
+          1
+        ],
+        "q20_OR": 15.1,
+        "q20_p": 0.0005078512102134343,
+        "zod_q": 1.0,
+        "ha_q": 1.0,
+        "bal_q": 1.0,
+        "q20_q": 0.0381,
+        "verified_anchors": [
+          "Q20-Start"
+        ]
+      }
+    ]
+  }
+}

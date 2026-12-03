@@ -1,5 +1,5 @@
 {
-  "version": "13.4.0",
+  "version": "13.5.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -440,6 +440,10 @@
     "exp354_q20_5slot_df25_lift": 1.456,
     "exp355_top30_excess_pp": 21.61,
     "exp356_balneo_5slot_tuple_lift": 1.298,
-    "exp356_balneo_adj_para_p": 0.0105
+    "exp356_balneo_adj_para_p": 0.0105,
+    "exp357_q20_gp_steepness_or": 17.2,
+    "exp358_5slot_ab_jaccard_lift": 2.09,
+    "exp359_m3_meaningful_code_gates": 8,
+    "exp359_m2_session_drift_gates": 4
   }
 }
