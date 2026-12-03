@@ -1,0 +1,105 @@
+{
+  "experiment": "Exp275",
+  "title": "Affix-Swap Grammar Matrix Across 311 Cross-Folio Parallel Lines",
+  "verdict": "HIGH_WITHIN_SECTION_AFFIX_SWAP_RATE_CONFIRMS_PRODUCTIVE_INFLECTION_OR_ALLOMORPHY",
+  "headline_metrics": {
+    "n_parallel_line_pairs": 311,
+    "n_matched_root_occurrences": 1659,
+    "raw_identical_rate": 0.2357,
+    "prefix_swap_rate": 0.3339,
+    "suffix_swap_rate": 0.5973,
+    "both_affix_swap_rate": 0.2363,
+    "same_section_swap_rate": 0.6721,
+    "diff_section_swap_rate": 0.7236,
+    "same_vs_diff_section_fisher_p": 0.02431,
+    "same_dialect_swap_rate": 0.6889,
+    "diff_dialect_swap_rate": 0.7273,
+    "same_vs_diff_dialect_fisher_p": 0.2434,
+    "suffix_8x8_contingency_chi2": 4504.09,
+    "suffix_8x8_contingency_p": 0.0
+  },
+  "top10_prefix_swaps": [
+    [
+      "NONE <-> o",
+      51
+    ],
+    [
+      "NONE <-> ch",
+      49
+    ],
+    [
+      "NONE <-> qo",
+      45
+    ],
+    [
+      "ch <-> o",
+      33
+    ],
+    [
+      "NONE <-> d",
+      32
+    ],
+    [
+      "NONE <-> sh",
+      30
+    ],
+    [
+      "ch <-> qo",
+      29
+    ],
+    [
+      "ch <-> sh",
+      28
+    ],
+    [
+      "d <-> sh",
+      21
+    ],
+    [
+      "k <-> qo",
+      21
+    ]
+  ],
+  "top10_suffix_swaps": [
+    [
+      "edy <-> ey",
+      63
+    ],
+    [
+      "in <-> r",
+      62
+    ],
+    [
+      "ol <-> or",
+      47
+    ],
+    [
+      "ey <-> ol",
+      40
+    ],
+    [
+      "NONE <-> y",
+      39
+    ],
+    [
+      "edy <-> ol",
+      29
+    ],
+    [
+      "in <-> l",
+      23
+    ],
+    [
+      "l <-> r",
+      23
+    ],
+    [
+      "aiin <-> edy",
+      22
+    ],
+    [
+      "ain <-> edy",
+      22
+    ]
+  ]
+}

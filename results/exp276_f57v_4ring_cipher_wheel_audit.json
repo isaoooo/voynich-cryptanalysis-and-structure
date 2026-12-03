@@ -1,0 +1,136 @@
+{
+  "experiment": "Exp276",
+  "title": "f57v 4-Ring Circular Diagram Cipher-Wheel / Volvelle Audit (Slot Bias, 4-Fold Symmetry & Body Coverage)",
+  "verdict": "F57V_4RING_SHOWS_4FOLD_SYMMETRY_AND_HIGH_VOLVELLE_COVERAGE",
+  "headline_metrics": {
+    "n_concentric_rings": 4,
+    "f57v_unique_ring_tokens": 72,
+    "ring_prefix_bias_kw_H": 1.77,
+    "ring_prefix_bias_kw_p": 0.6226,
+    "best_ring_4fold_firstchar_p": 0.001,
+    "volvelle_body_token_coverage": 0.2368,
+    "random_short_wheel_coverage_mean": 0.0716,
+    "volvelle_coverage_z": 6.58,
+    "volvelle_coverage_perm_p": 0.01961
+  },
+  "ring_profiles": [
+    {
+      "ring_line_id": "2",
+      "n_tokens": 54,
+      "mean_len": 3.037,
+      "unique_tokens": 44,
+      "mean_body_prefix_bias": 0.5002,
+      "sample_tokens": [
+        "v",
+        "sal",
+        "y",
+        "soeos",
+        "vs",
+        "ar",
+        "okees",
+        "o",
+        "d",
+        "soefchees"
+      ]
+    },
+    {
+      "ring_line_id": "3",
+      "n_tokens": 52,
+      "mean_len": 1.0,
+      "unique_tokens": 14,
+      "mean_body_prefix_bias": 0.5435,
+      "sample_tokens": [
+        "o",
+        "l",
+        "d",
+        "r",
+        "v",
+        "x",
+        "k",
+        "m",
+        "f",
+        "t"
+      ]
+    },
+    {
+      "ring_line_id": "4",
+      "n_tokens": 30,
+      "mean_len": 3.533,
+      "unique_tokens": 28,
+      "mean_body_prefix_bias": 0.5778,
+      "sample_tokens": [
+        "daiin",
+        "otey",
+        "ofchey",
+        "shes",
+        "o",
+        "d",
+        "okeeod",
+        "l",
+        "o",
+        "lkeeol"
+      ]
+    },
+    {
+      "ring_line_id": "5",
+      "n_tokens": 33,
+      "mean_len": 1.788,
+      "unique_tokens": 21,
+      "mean_body_prefix_bias": 0.4904,
+      "sample_tokens": [
+        "o",
+        "v",
+        "l",
+        "r",
+        "m",
+        "aiin",
+        "d",
+        "c",
+        "f",
+        "s"
+      ]
+    }
+  ],
+  "quarter_circle_periodicity": [
+    {
+      "ring_line_id": "2",
+      "L": 54,
+      "quarter_lag": 14,
+      "first_char_match_rate": 0.1296,
+      "first_char_null_mean": 0.1326,
+      "first_char_perm_p": 0.6044,
+      "exact_tok_match_rate": 0.0,
+      "exact_tok_perm_p": 1.0
+    },
+    {
+      "ring_line_id": "3",
+      "L": 52,
+      "quarter_lag": 13,
+      "first_char_match_rate": 0.9231,
+      "first_char_null_mean": 0.0675,
+      "first_char_perm_p": 0.001,
+      "exact_tok_match_rate": 0.9231,
+      "exact_tok_perm_p": 0.001
+    },
+    {
+      "ring_line_id": "4",
+      "L": 30,
+      "quarter_lag": 8,
+      "first_char_match_rate": 0.0,
+      "first_char_null_mean": 0.1003,
+      "first_char_perm_p": 1.0,
+      "exact_tok_match_rate": 0.0,
+      "exact_tok_perm_p": 1.0
+    },
+    {
+      "ring_line_id": "5",
+      "L": 33,
+      "quarter_lag": 8,
+      "first_char_match_rate": 0.0,
+      "first_char_null_mean": 0.0615,
+      "first_char_perm_p": 1.0,
+      "exact_tok_match_rate": 0.0,
+      "exact_tok_perm_p": 1.0
+    }
+  ]
+}

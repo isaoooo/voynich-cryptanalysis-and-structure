@@ -1,0 +1,67 @@
+{
+  "experiment": "Exp277",
+  "title": "2x2 Controlled Showdown: Herbal Genre vs. Uninflected Root-Peeling (Bencao/Shennong vs. Macer/Celsus Raw & Stem4)",
+  "verdict": "UNINFLECTED_ROOT_ARCHITECTURE_DRIVES_HIGH_FOLIO_QAP_TRANSFER",
+  "headline_metrics": {
+    "rank1_corpus": "Chinese_Shennong_Herbal",
+    "rank1_z": 10.94,
+    "bencao_z": 10.6,
+    "shennong_z": 10.94,
+    "macer_raw_z": 3.07,
+    "macer_stem4_z": 4.31,
+    "celsus_raw_z": 3.7,
+    "celsus_stem4_z": 4.22,
+    "macer_stemming_z_delta": 1.24,
+    "celsus_stemming_z_delta": 0.52
+  },
+  "ranked_2x2_showdown": [
+    {
+      "blind_even_doc_graph_cos": 0.7883,
+      "null_mean": 0.3646,
+      "blind_even_z": 10.94,
+      "blind_even_p": 0.00332,
+      "corpus": "Chinese_Shennong_Herbal",
+      "n_docs": 224
+    },
+    {
+      "blind_even_doc_graph_cos": 0.7435,
+      "null_mean": 0.2691,
+      "blind_even_z": 10.6,
+      "blind_even_p": 0.00332,
+      "corpus": "Chinese_Bencao_Herbal",
+      "n_docs": 224
+    },
+    {
+      "blind_even_doc_graph_cos": 0.1667,
+      "null_mean": 0.0495,
+      "blind_even_z": 4.31,
+      "blind_even_p": 0.00332,
+      "corpus": "Latin_Macer_Herbal_Stem4",
+      "n_docs": 117
+    },
+    {
+      "blind_even_doc_graph_cos": 0.5259,
+      "null_mean": 0.3884,
+      "blind_even_z": 4.22,
+      "blind_even_p": 0.00332,
+      "corpus": "Latin_Celsus_Prose_Stem4",
+      "n_docs": 224
+    },
+    {
+      "blind_even_doc_graph_cos": 0.5166,
+      "null_mean": 0.403,
+      "blind_even_z": 3.7,
+      "blind_even_p": 0.00332,
+      "corpus": "Latin_Celsus_Prose_Raw",
+      "n_docs": 224
+    },
+    {
+      "blind_even_doc_graph_cos": 0.1336,
+      "null_mean": 0.0407,
+      "blind_even_z": 3.07,
+      "blind_even_p": 0.00664,
+      "corpus": "Latin_Macer_Herbal_Raw",
+      "n_docs": 117
+    }
+  ]
+}

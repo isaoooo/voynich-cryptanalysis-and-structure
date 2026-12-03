@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 78: Parallel-Line Affix-Swap Grammar (exp275), f57v 4-Ring Cipher-Wheel Audit (exp276) &amp; 2x2 Genre/Stemming Showdown (exp277)">
+  <title>Figure 78: Parallel-Line Affix-Swap Grammar (exp275), f57v 4-Ring Cipher-Wheel Audit (exp276) &amp; 2x2 Genre/Stemming Showdown (exp277)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 78 — Parallel-Line Affix Swaps (exp275), f57v 4-Ring Wheel (exp276) &amp; Genre/Stemming Showdown (exp277)</text>
+  <text x="28" y="53" class="note">68.9% within-dialect affix swap (chi2=4,504); f57v Ring 3 = 92.3% 4x13 periodicity &amp; 3.3x Volvelle coverage (23.7%); Shennong/Bencao lead +10.9/+10.6!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp275: Affix Swaps on Identical Roots (n=1,659 Pairs)</text>
+  <text x="38" y="121" class="label">Diff-Dialect Affix Swap</text>
+  <rect x="210" y="108" width="101.8" height="16" rx="3" fill="#0f766e"/>
+  <text x="317.8" y="121" class="small">72.7%</text>
+  <text x="38" y="155" class="label">Same-Dialect Affix Swap</text>
+  <rect x="210" y="142" width="96.4" height="16" rx="3" fill="#2563eb"/>
+  <text x="312.4" y="155" class="small">68.9%</text>
+  <text x="38" y="189" class="label">Suffix Swap (chi2=4,504)</text>
+  <rect x="210" y="176" width="83.6" height="16" rx="3" fill="#7c3aed"/>
+  <text x="299.6" y="189" class="small">59.7%</text>
+  <text x="38" y="223" class="label">Prefix Swap (NONE&lt;-&gt;o/ch/qo)</text>
+  <rect x="210" y="210" width="46.7" height="16" rx="3" fill="#d97706"/>
+  <text x="262.7" y="223" class="small">33.4%</text>
+  <text x="38" y="256" class="small">Same- vs Diff-Dialect p=0.243: active inflection/allomorphy (edy&lt;-&gt;ey, in&lt;-&gt;r, ol&lt;-&gt;or)!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp276: f57v 4-Ring Periodicity &amp; Volvelle Coverage</text>
+  <text x="480" y="121" class="label">Ring 3 4x13 Exact Repeat</text>
+  <rect x="665" y="108" width="152.3" height="16" rx="3" fill="#16a34a"/>
+  <text x="823.3" y="121" class="small">92.3%</text>
+  <text x="480" y="155" class="label">Ring 3 Shuffle Null</text>
+  <rect x="665" y="142" width="11.1" height="16" rx="3" fill="#94a3b8"/>
+  <text x="682.1" y="155" class="small">6.8%</text>
+  <text x="480" y="189" class="label">f57v Volvelle Body Cov (z=+6.6)</text>
+  <rect x="665" y="176" width="39.1" height="16" rx="3" fill="#0f766e"/>
+  <text x="710.1" y="189" class="small">23.7%</text>
+  <text x="480" y="223" class="label">Random Short-Wheel Cov</text>
+  <rect x="665" y="210" width="11.8" height="16" rx="3" fill="#cbd5e1"/>
+  <text x="682.8" y="223" class="small">7.2%</text>
+  <text x="480" y="256" class="small">Ring 3 repeats 13 glyphs 4x (p=0.001); 72 ring tokens generate 23.7% of MS 408 (3.3x null)!</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp277: 2x2 Controlled Showdown — Herbal Genre vs. Root-Stemming on 50x50 Folio-Graph QAP (Blind Even z)</text>
+  <text x="38" y="334" class="label">Chinese Shennong Herbal</text>
+  <rect x="210" y="322" width="127.6" height="14" rx="3" fill="#0f766e"/>
+  <text x="343.6" y="334" class="small">z=+10.94 (cos=0.788)</text>
+  <text x="38" y="358" class="label">Chinese Bencao Herbal</text>
+  <rect x="210" y="346" width="123.7" height="14" rx="3" fill="#16a34a"/>
+  <text x="339.7" y="358" class="small">z=+10.60 (cos=0.744)</text>
+  <text x="38" y="382" class="label">Latin Macer Herbal Stem4</text>
+  <rect x="210" y="370" width="50.3" height="14" rx="3" fill="#2563eb"/>
+  <text x="266.3" y="382" class="small">z=+4.31 (cos=0.167)</text>
+  <text x="38" y="406" class="label">Latin Celsus Prose Stem4</text>
+  <rect x="210" y="394" width="49.2" height="14" rx="3" fill="#0284c7"/>
+  <text x="265.2" y="406" class="small">z=+4.22 (cos=0.526)</text>
+  <text x="38" y="430" class="label">Latin Celsus Prose Raw</text>
+  <rect x="210" y="418" width="43.2" height="14" rx="3" fill="#7c3aed"/>
+  <text x="259.2" y="430" class="small">z=+3.70 (cos=0.517)</text>
+  <text x="38" y="454" class="label">Latin Macer Herbal Raw</text>
+  <rect x="210" y="442" width="35.8" height="14" rx="3" fill="#94a3b8"/>
+  <text x="251.8" y="454" class="small">z=+3.07 (cos=0.134)</text>
+  <text x="495" y="352" class="label">2x2 Causal Decomposition:</text>
+  <text x="495" y="378" class="small">- Stemming Latin helps: Macer +1.24z, Celsus +0.52z</text>
+  <text x="495" y="402" class="small">- Yet BOTH uninflected terse Chinese herbals (Shennong +10.94,</text>
+  <text x="495" y="422" class="small">  Bencao +10.60) still lead Stemmed Latin (+4.31) by &gt;2.5x!</text>
+  <text x="38" y="486" class="small">411 primary statistical tests audited (262/267 BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 unproven historical plaintext words claimed.</text>
+</svg>

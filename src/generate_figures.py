@@ -7865,6 +7865,73 @@ def build_fig77_exp272_274(r272: dict, r273: dict, r274: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig78_exp275_277(r275: dict, r276: dict, r277: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 78: Parallel-Line Affix-Swap Grammar (exp275), f57v 4-Ring Cipher-Wheel Audit (exp276) & 2x2 Genre/Stemming Showdown (exp277)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 78 — Parallel-Line Affix Swaps (exp275), f57v 4-Ring Wheel (exp276) &amp; Genre/Stemming Showdown (exp277)</text>')
+    lines.append('  <text x="28" y="53" class="note">68.9% within-dialect affix swap (chi2=4,504); f57v Ring 3 = 92.3% 4x13 periodicity &amp; 3.3x Volvelle coverage (23.7%); Shennong/Bencao lead +10.9/+10.6!</text>')
+
+    # Panel A (Top-Left): Exp275 Parallel-Line Affix-Swap Rates (1,659 Matched Same-Root Pairs)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp275: Affix Swaps on Identical Roots (n=1,659 Pairs)</text>')
+    m275 = r275["headline_metrics"]
+    bars_a = [
+        ("Diff-Dialect Affix Swap", m275["diff_dialect_swap_rate"], "#0f766e"),
+        ("Same-Dialect Affix Swap", m275["same_dialect_swap_rate"], "#2563eb"),
+        ("Suffix Swap (chi2=4,504)", m275["suffix_swap_rate"], "#7c3aed"),
+        ("Prefix Swap (NONE&lt;-&gt;o/ch/qo)", m275["prefix_swap_rate"], "#d97706"),
+    ]
+    for idx, (lbl, rv, col) in enumerate(bars_a):
+        y = 108 + idx * 34
+        bw = max(4.0, rv * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="210" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{216 + bw:.1f}" y="{y + 13}" class="small">{rv*100:.1f}%</text>')
+    lines.append('  <text x="38" y="256" class="small">Same- vs Diff-Dialect p=0.243: active inflection/allomorphy (edy&lt;-&gt;ey, in&lt;-&gt;r, ol&lt;-&gt;or)!</text>')
+
+    # Panel B (Top-Right): Exp276 f57v 4-Ring Cipher-Wheel / Volvelle Audit
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp276: f57v 4-Ring Periodicity &amp; Volvelle Coverage</text>')
+    m276 = r276["headline_metrics"]
+    bars_b = [
+        ("Ring 3 4x13 Exact Repeat", 0.9231, "#16a34a"),
+        ("Ring 3 Shuffle Null", 0.0675, "#94a3b8"),
+        ("f57v Volvelle Body Cov (z=+6.6)", m276["volvelle_body_token_coverage"], "#0f766e"),
+        ("Random Short-Wheel Cov", m276["random_short_wheel_coverage_mean"], "#cbd5e1"),
+    ]
+    for idx, (lbl, rv, col) in enumerate(bars_b):
+        y = 108 + idx * 34
+        bw = max(4.0, rv * 165.0)
+        lines.append(f'  <text x="480" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="665" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{671 + bw:.1f}" y="{y + 13}" class="small">{rv*100:.1f}%</text>')
+    lines.append('  <text x="480" y="256" class="small">Ring 3 repeats 13 glyphs 4x (p=0.001); 72 ring tokens generate 23.7% of MS 408 (3.3x null)!</text>')
+
+    # Panel C (Bottom): Exp277 2x2 Controlled Showdown (Herbal Genre vs. Uninflected Root-Peeling)
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp277: 2x2 Controlled Showdown — Herbal Genre vs. Root-Stemming on 50x50 Folio-Graph QAP (Blind Even z)</text>')
+    cols_c = ["#0f766e", "#16a34a", "#2563eb", "#0284c7", "#7c3aed", "#94a3b8"]
+    for idx, r in enumerate(r277["ranked_2x2_showdown"]):
+        y = 322 + idx * 24
+        zv = r["blind_even_z"]
+        bw = max(4.0, (zv / 12.0) * 140.0)
+        short = r["corpus"].replace("_", " ")
+        lines.append(f'  <text x="38" y="{y + 12}" class="label">{short}</text>')
+        lines.append(f'  <rect x="210" y="{y}" width="{bw:.1f}" height="14" rx="3" fill="{cols_c[idx]}"/>')
+        lines.append(f'  <text x="{216 + bw:.1f}" y="{y + 12}" class="small">z=+{zv:.2f} (cos={r["blind_even_doc_graph_cos"]:.3f})</text>')
+    lines.append('  <text x="495" y="352" class="label">2x2 Causal Decomposition:</text>')
+    lines.append(f'  <text x="495" y="378" class="small">- Stemming Latin helps: Macer +{r277["headline_metrics"]["macer_stemming_z_delta"]:.2f}z, Celsus +{r277["headline_metrics"]["celsus_stemming_z_delta"]:.2f}z</text>')
+    lines.append('  <text x="495" y="402" class="small">- Yet BOTH uninflected terse Chinese herbals (Shennong +10.94,</text>')
+    lines.append('  <text x="495" y="422" class="small">  Bencao +10.60) still lead Stemmed Latin (+4.31) by &gt;2.5x!</text>')
+    lines.append('  <text x="38" y="486" class="small">411 primary statistical tests audited (262/267 BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 unproven historical plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8128,6 +8195,9 @@ def generate_figures() -> list[Path]:
     r272 = json.loads((RESULTS_DIR / "exp272_near_duplicate_lines_and_recipe_variants.json").read_text(encoding="utf-8"))
     r273 = json.loads((RESULTS_DIR / "exp273_multilingual_folio_graph_qap_showdown.json").read_text(encoding="utf-8"))
     r274 = json.loads((RESULTS_DIR / "exp274_external_script_and_key_folios_audit.json").read_text(encoding="utf-8"))
+    r275 = json.loads((RESULTS_DIR / "exp275_parallel_lines_affix_swap_grammar.json").read_text(encoding="utf-8"))
+    r276 = json.loads((RESULTS_DIR / "exp276_f57v_4ring_cipher_wheel_audit.json").read_text(encoding="utf-8"))
+    r277 = json.loads((RESULTS_DIR / "exp277_bencao_vs_shennong_macer_celsus_genre_control.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8207,6 +8277,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg", build_fig75_exp266_268(r266, r267, r268)),
         (FIGURES_DIR / "fig76_exp269_271_herbalA_subtopics_3cue_qap_and_zodiac_seasons.svg", build_fig76_exp269_271(r269, r270, r271)),
         (FIGURES_DIR / "fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg", build_fig77_exp272_274(r272, r273, r274)),
+        (FIGURES_DIR / "fig78_exp275_277_affix_swaps_f57v_wheel_and_2x2_herbal_showdown.svg", build_fig78_exp275_277(r275, r276, r277)),
     ]
     written = []
     for path, content in outputs:

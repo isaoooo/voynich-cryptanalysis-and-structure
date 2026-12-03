@@ -1206,3 +1206,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - `f116v`'s 2 embedded Voynichese tokens (`oror` `n = 6` in B/S/P; `sheey` `n = 148` across S/B/H/P) and `f57v`'s `178` 4-ring tokens (`21` unique glyphs, `mean_len = 2.50c`) achieve **`100.0%` exact body word hit rate**, while `f66r`'s `46`-token vertical margin key (`30` short `<=2c` symbols) is non-frequency-ordered (`r = -0.025, p = 0.869`; `0` historical plaintext words claimed).
 
 ![Figure 77 — Cross-Folio Near-Duplicate Lines, Multilingual Folio QAP & Bridge Folios](../figures/fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg)
+
+---
+
+### 77. Parallel-Line Affix-Swap Grammar, `f57v` 4-Ring Volvelle & 2×2 Herbal Showdown (`exp275`–`exp277`, `v10.9.0`)
+
+- **Affix-Swap Grammar Matrix Across 311 Parallel Lines (`src/exp275_parallel_lines_affix_swap_grammar.py`)**:
+  - Across `1,659` matched same-root pairs, **`59.7%` swap suffixes** (`suffix 8×8 chi2 = 4,504.09, p < 1e-300`, led by `edy <-> ey` [63], `in <-> r` [62], `ol <-> or` [47]) and **`33.4%` swap prefixes** (`NONE <-> o/ch/qo`). Crucially, the swap rate is **`68.9%` even strictly within the same Currier dialect** (vs. `72.7%` across dialects, Fisher `p = 0.243`), proving productive within-section morphological inflection/allomorphy rather than dialect spelling drift.
+- **`f57v` 4-Ring Circular Diagram Cipher-Wheel / Volvelle Audit (`src/exp276_f57v_4ring_cipher_wheel_audit.py`)**:
+  - While the 4 concentric rings do not separate into prefix-only vs. suffix-only rings (`KW p = 0.623`), **Ring 3 (`n = 52` single-char tokens) exhibits `92.31%` exact `4×13` quarter-circle periodicity (`p = 0.001` vs. `6.75%` null)**, and pairwise concatenation of `f57v`'s `72` unique ring tokens generates **`23.68%` of ALL MS 408 body tokens** (`3.3×` random short-token wheel `7.16%`, `z = +6.58, p = 0.0196`).
+- **2×2 Controlled Showdown: Herbal Genre vs. Uninflected Root-Peeling (`src/exp277_bencao_vs_shennong_macer_celsus_genre_control.py`)**:
+  - Stemming Latin (`4-char stem`) lifts both *Macer* (`+3.07 -> +4.31`, `+1.24z`) and *Celsus* (`+3.70 -> +4.22`, `+0.52z`), yet **BOTH terse uninflected Chinese herbals (*Shennong Bencaojing* `z = +10.94, cos = 0.788` and *Bencao* `z = +10.60, cos = 0.744`) still outscore Stemmed Latin by `>2.5×`** (`0` historical plaintext words claimed).
+
+![Figure 78 — Parallel-Line Affix Swaps, f57v 4-Ring Wheel & 2x2 Herbal Showdown](../figures/fig78_exp275_277_affix_swaps_f57v_wheel_and_2x2_herbal_showdown.svg)
