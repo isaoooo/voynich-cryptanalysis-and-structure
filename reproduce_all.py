@@ -332,6 +332,9 @@ from exp313_90fig_milestone_unified_5slot_physical_functional_rulebook import ru
 from exp314_within_5slot_residual_0657bits_anatomy import run_exp314
 from exp315_quire20_starred_recipe_4element_flow_grammar import run_exp315
 from exp316_residual_id_burstiness_and_local_topic_vs_latin import run_exp316
+from exp317_5slot_sequence_phrase_burstiness_within_recipes import run_exp317
+from exp318_quire20_239_recipes_unsupervised_5slot_clustering import run_exp318
+from exp319_herbal_128folios_to_quire20_recipe_archetypes_matching import run_exp319
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -341,7 +344,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.5.0 — 316 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.6.0 — 319 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -675,6 +678,9 @@ def main():
     r314 = run_exp314()
     r315 = run_exp315()
     r316 = run_exp316()
+    r317 = run_exp317()
+    r318 = run_exp318()
+    r319 = run_exp319()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -691,7 +697,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "12.5.0",
+        "version": "12.6.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1086,6 +1092,9 @@ def main():
             "exp314_scribe2_5slot_folio_z": r314["single_scribe_within_5slot_folio_locking"]["Scribe2_Balneo_B"]["perm_z"],
             "exp315_q20_prog_odd_even_r": r315["odd_to_even_18cell_progression_replication"]["spearman_r"],
             "exp316_within_folio_para_burst_pp": r316["MS408_All_Prose_WithinFolio_Within5Slot"]["excess_pp"],
+            "exp317_q20_pure5slot_burst_z": r317["results"]["MS408_Quire20_Pure5Slot_Unigram"]["perm_z"],
+            "exp318_q20_k3_blind_r2_z": r318["k_sweep_blind_even_r2"]["K3"]["perm_z"],
+            "exp319_herbal_arch2_split_r": r319["split_half_affinity_reliability_all_herbal"]["Archetype_2"]["r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

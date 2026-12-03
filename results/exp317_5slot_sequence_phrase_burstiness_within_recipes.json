@@ -1,0 +1,69 @@
+{
+  "experiment": "Exp317_5Slot_Sequence_Phrase_Burstiness_Within_Recipes",
+  "results": {
+    "MS408_All_Pure5Slot_Unigram": {
+      "n_folios": 159,
+      "obs_cross_line_same_para_rate": 0.01228,
+      "null_mean_rate": 0.01117,
+      "fold": 1.1,
+      "perm_z": 7.73,
+      "perm_p": 0.000999000999000999
+    },
+    "MS408_All_Pure5Slot_Bigram": {
+      "n_folios": 159,
+      "obs_cross_line_same_para_rate": 0.0004,
+      "null_mean_rate": 0.00033,
+      "fold": 1.184,
+      "perm_z": 2.73,
+      "perm_p": 0.004995004995004995
+    },
+    "MS408_Quire20_Pure5Slot_Unigram": {
+      "n_folios": 25,
+      "obs_cross_line_same_para_rate": 0.0094,
+      "null_mean_rate": 0.00809,
+      "fold": 1.161,
+      "perm_z": 4.67,
+      "perm_p": 0.000999000999000999
+    },
+    "MS408_Quire20_Pure5Slot_Bigram": {
+      "n_folios": 25,
+      "obs_cross_line_same_para_rate": 0.00026,
+      "null_mean_rate": 0.0002,
+      "fold": 1.346,
+      "perm_z": 2.22,
+      "perm_p": 0.022977022977022976
+    },
+    "MS408_Quire20_RawWord_Unigram": {
+      "n_folios": 25,
+      "obs_cross_line_same_para_rate": 0.00667,
+      "null_mean_rate": 0.00574,
+      "fold": 1.162,
+      "perm_z": 4.46,
+      "perm_p": 0.000999000999000999
+    },
+    "MS408_CurrierA_Pure5Slot_Unigram": {
+      "n_folios": 82,
+      "obs_cross_line_same_para_rate": 0.01024,
+      "null_mean_rate": 0.00996,
+      "fold": 1.028,
+      "perm_z": 1.23,
+      "perm_p": 0.11388611388611389
+    },
+    "MS408_CurrierB_Pure5Slot_Unigram": {
+      "n_folios": 72,
+      "obs_cross_line_same_para_rate": 0.01283,
+      "null_mean_rate": 0.01152,
+      "fold": 1.114,
+      "perm_z": 7.44,
+      "perm_p": 0.000999000999000999
+    },
+    "Real_Latin_Celsus_5Slot_Unigram": {
+      "n_folios": 113,
+      "obs_cross_line_same_para_rate": 0.00547,
+      "null_mean_rate": 0.00436,
+      "fold": 1.256,
+      "perm_z": 18.03,
+      "perm_p": 0.000999000999000999
+    }
+  }
+}

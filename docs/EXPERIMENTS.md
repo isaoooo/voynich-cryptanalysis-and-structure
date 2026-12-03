@@ -1396,3 +1396,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Controlling simultaneously for BOTH exact folio `f` AND exact 5-slot cell `sig`, MS 408 exhibits **ZERO paragraph-level burstiness** (`All Prose +0.15 pp, z = +0.32, p = 0.378`; `Currier A +0.08 pp, p = 0.472`; `Currier B +0.17 pp, p = 0.385`; `Quire-20 Recipes +0.30 pp, p = 0.381`) vs. **Real Medieval Latin (*Celsus*) `+17.84 pp` (`71.43% vs 53.59%, z = +1.65`)** — demonstrating that within-5-slot residual variation is folio-level scribal/orthographic drift rather than per-recipe lexical nouns (`0` historical plaintext words claimed).
 
 ![Figure 91 — Within-5-Slot Residual Wall Anatomy, Q20 Flow Grammar & Paragraph Burstiness](../figures/fig91_exp314_316_residual_wall_anatomy_q20_flow_grammar_and_para_burstiness.svg)
+
+---
+
+### 91. Pure 5-Slot Paragraph Burstiness Double Dissociation, Quire-20 3 Recipe Archetypes & 127-Folio Herbal-to-Recipe Bridge (`exp317`–`exp319`, `v12.6.0`)
+
+- **Pure 5-Slot Sequence & Phrase Paragraph Burstiness (`src/exp317_5slot_sequence_phrase_burstiness_within_recipes.py`)**:
+  - Completing the double dissociation vs. `Exp316` (where within-5-slot residual spellings had `+0.15 pp` null paragraph burstiness), throwing away ALL residual spellings and keeping ONLY pure 5-slot codes captures **100% of Quire-20 paragraph burstiness (`1.161×, z = +4.67, p = 0.0010` vs. Raw Words `1.162×, z = +4.46, p = 0.0010`)**, as well as **All Prose Pure 5-Slot Unigrams (`1.100×, z = +7.73, p = 0.0010`)**, **All Prose 5-Slot Bigrams (`1.184×, z = +2.73, p = 0.0050`)**, and **Quire-20 5-Slot Bigrams (`1.346×, z = +2.22, p = 0.0230`)**.
+- **Unsupervised 5-Slot Recipe Typology on Quire-20 Starred Recipes (`src/exp318_quire20_239_recipes_unsupervised_5slot_clustering.py`)**:
+  - Fitting K-means strictly on Odd-Folio Quire-20 recipes (`n = 239` multi-line starred recipes) using ONLY the 22 replicated 5-slot features (`Exp313`) transfers blind to Even-Folio recipes across `K = 2, 3, 4` (`K3 Even R^2 = 0.0993 vs null 0.0194, z = +8.66, p = 0.0033`), with **`22/25` folios (`88.0%`) mixing `>= 2` archetypes on the exact same page**: **`Arch0` Balneo/Fluid (`16.7%`, `RF:k / S:edy / V:o`, `cos = 0.985` to Balneo)**, **`Arch1` Nominal/Timing (`49.0%`, `P:o / RF:t / G:t`, `cos = 0.944` to Astro)**, and **`Arch2` Botanical/Pharma (`34.3%`, `V:NONE / RF:h / P:ch`, `cos = 0.938` to Pharma)**.
+- **Reverse-Matching All 127 Herbal Folios to Quire-20 Recipe Archetypes (`src/exp319_herbal_128folios_to_quire20_recipe_archetypes_matching.py`)**:
+  - Projecting all `127` Herbal folios (`95 H_A + 32 H_B`) onto `Exp318`'s `K = 3` Quire-20 archetypes achieves **`66.93%` within-folio split-half agreement** (vs. `33.3%` chance), with highly reliable continuous affinities (`All Herbal`: `Arch2 r = +0.637, p = 7.73e-16`; `Arch0 r = +0.444, p = 1.77e-7`; `Arch1 r = +0.387, p = 6.95e-6`; strictly within Currier-B Herbal-B: `Arch2 r = +0.619, p = 1.60e-4`) (`0` historical plaintext words claimed).
+
+![Figure 92 — Pure 5-Slot Burstiness, Quire-20 Recipe Archetypes & 127-Folio Herbal Bridge](../figures/fig92_exp317_319_pure_5slot_burstiness_q20_archetypes_and_herbal_bridge.svg)

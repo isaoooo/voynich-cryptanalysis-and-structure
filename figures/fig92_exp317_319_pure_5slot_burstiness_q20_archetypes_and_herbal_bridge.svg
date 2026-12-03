@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 92: Pure 5-Slot Paragraph Burstiness Double Dissociation (Exp317), Quire-20 3 Recipe Archetypes (Exp318) &amp; 127-Folio Herbal-to-Recipe Bridge (Exp319)">
+  <title>Figure 92: Pure 5-Slot Paragraph Burstiness Double Dissociation (Exp317), Quire-20 3 Recipe Archetypes (Exp318) &amp; 127-Folio Herbal-to-Recipe Bridge (Exp319)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 92 — Pure 5-Slot Burstiness (Exp317), Quire-20 Recipe Archetypes (Exp318) &amp; 127-Folio Herbal Bridge (Exp319)</text>
+  <text x="28" y="53" class="note">100% of Q20 paragraph burstiness lives in pure 5-slot codes (1.161x vs Raw 1.162x, z=+4.67); 3 blind Q20 archetypes mix on 88% of folios &amp; bridge to Herbal (r=+0.637)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Pure 5-Slot Within-Folio Paragraph Burstiness (Exp317)</text>
+  <text x="178.0" y="118" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">MS408 All 5-Slot 1g</text>
+  <rect x="186.0" y="109" width="118.2" height="10" rx="2" fill="#059669"/>
+  <text x="309.2" y="118" class="val" style="font-size:7.1px">1.100x (z=+7.73, p=0.001)</text>
+  <text x="178.0" y="142" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">MS408 CurB 5-Slot 1g</text>
+  <rect x="186.0" y="133" width="113.8" height="10" rx="2" fill="#0d9488"/>
+  <text x="304.8" y="142" class="val" style="font-size:7.1px">1.114x (z=+7.44, p=0.001)</text>
+  <text x="178.0" y="166" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">MS408 Q20 5-Slot 1g</text>
+  <rect x="186.0" y="157" width="71.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="262.4" y="166" class="val" style="font-size:7.1px">1.161x (z=+4.67, p=0.001)</text>
+  <text x="178.0" y="190" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">MS408 Q20 Raw Word</text>
+  <rect x="186.0" y="181" width="68.2" height="10" rx="2" fill="#64748b"/>
+  <text x="259.2" y="190" class="val" style="font-size:7.1px">1.162x (z=+4.46, p=0.001)</text>
+  <text x="178.0" y="214" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">MS408 All 5-Slot 2g</text>
+  <rect x="186.0" y="205" width="41.8" height="10" rx="2" fill="#7c3aed"/>
+  <text x="232.8" y="214" class="val" style="font-size:7.1px">1.184x (z=+2.73, p=0.005)</text>
+  <text x="40" y="246" class="val" style="font-size:7.3px;fill:#059669">• Q20 Pure 5-Slot (1.161x, z=+4.67) = 100% of Raw Word burst (1.162x)!</text>
+  <text x="40" y="261" class="axis" style="font-size:7.2px;fill:#475569">• Double dissociation vs Exp316 within-5-slot residual null (p=0.38)</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Quire-20 (n=239) Blind Even-Folio 5-Slot Clustering (Exp318)</text>
+  <text x="572.0" y="120" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">K2 Blind R^2</text>
+  <rect x="580.0" y="111" width="76.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="661.0" y="120" class="val" style="font-size:7.1px">0.0811 vs 0.0025 (z=+11.30)</text>
+  <text x="572.0" y="148" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">K3 Blind R^2</text>
+  <rect x="580.0" y="139" width="93.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="678.1" y="148" class="val" style="font-size:7.1px">0.0993 vs 0.0194 (z=+8.66)</text>
+  <text x="572.0" y="176" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">K4 Blind R^2</text>
+  <rect x="580.0" y="167" width="119.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="704.8" y="176" class="val" style="font-size:7.1px">0.1278 vs 0.0337 (z=+9.24)</text>
+  <text x="482" y="208" class="val" style="font-size:7.3px;fill:#059669">• 22/25 folios (88.0%) mix &gt;=2 archetypes on the SAME page!</text>
+  <text x="482" y="226" class="axis" style="font-size:7.1px;fill:#1e293b">• Arch0 (16.7%): Balneo/Fluid (RF:k, S:edy, V:o) -&gt; Balneo cos=0.985</text>
+  <text x="482" y="242" class="axis" style="font-size:7.1px;fill:#1e293b">• Arch1 (49.0%): Nominal/Timing (P:o, RF:t, G:t) -&gt; Astro cos=0.944</text>
+  <text x="482" y="258" class="axis" style="font-size:7.1px;fill:#1e293b">• Arch2 (34.3%): Botanical/Pharma (V:NONE, RF:h, P:ch) -&gt; Pharma 0.938</text>
+  <rect x="24" y="282" width="872" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Reverse-Matching All 127 Herbal Folios (H_A &amp; H_B) to Quire-20 Recipe Archetypes (Split-Half Agreement=66.9% — Exp319)</text>
+  <text x="228.0" y="334" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Arch2 Botanical (All 127 H)</text>
+  <rect x="236.0" y="324" width="170.0" height="12" rx="2" fill="#059669"/>
+  <text x="414.0" y="334" class="val" style="font-size:7.3px">r=+0.637 (p=7.73e-16) | H_A=60, H_B=9 folios</text>
+  <text x="228.0" y="364" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Arch2 Botanical (H_B Only)</text>
+  <rect x="236.0" y="354" width="165.0" height="12" rx="2" fill="#0d9488"/>
+  <text x="409.0" y="364" class="val" style="font-size:7.3px">r=+0.619 (p=1.60e-04) — zero A/B dialect confound!</text>
+  <text x="228.0" y="394" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Arch0 Balneo/Fluid (All H)</text>
+  <rect x="236.0" y="384" width="118.3" height="12" rx="2" fill="#2563eb"/>
+  <text x="362.3" y="394" class="val" style="font-size:7.3px">r=+0.444 (p=1.77e-07) | H_A=3, H_B=7 folios</text>
+  <text x="228.0" y="424" text-anchor="end" class="axis" style="font-size:7.8px;fill:#1e293b">Arch1 Nominal/Timing (All H)</text>
+  <rect x="236.0" y="414" width="103.2" height="12" rx="2" fill="#7c3aed"/>
+  <text x="347.2" y="424" class="val" style="font-size:7.3px">r=+0.387 (p=6.95e-06) | H_A=32, H_B=16 folios</text>
+  <text x="40" y="458" class="val" style="font-size:7.4px;fill:#059669">• Zero-dictionary 5-slot profiles link individual Herbal pages directly to their matching Quire-20 recipe archetypes (split-half 66.9% vs 33.3% chance)!</text>
+  <text x="28" y="498" class="note">v12.6.0: 319 experiments, 92 figures, 483 primary tests (318/322 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>
+</svg>

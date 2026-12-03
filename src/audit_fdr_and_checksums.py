@@ -282,6 +282,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r314 = load("exp314_within_5slot_residual_0657bits_anatomy.json")
     r315 = load("exp315_quire20_starred_recipe_4element_flow_grammar.json")
     r316 = load("exp316_residual_id_burstiness_and_local_topic_vs_latin.json")
+    r317 = load("exp317_5slot_sequence_phrase_burstiness_within_recipes.json")
+    r318 = load("exp318_quire20_239_recipes_unsupervised_5slot_clustering.json")
+    r319 = load("exp319_herbal_128folios_to_quire20_recipe_archetypes_matching.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -761,6 +764,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp315_q20_18cell_para_progression_odd_even_spearman", "positive_claim", float(r315["odd_to_even_18cell_progression_replication"]["p"])),
         ("exp316_within_folio_within_5slot_para_burst_null_check", "null_result", float(r316["MS408_All_Prose_WithinFolio_Within5Slot"]["perm_p"])),
         ("exp316_q20_within_folio_within_5slot_para_burst_null_check", "null_result", float(r316["MS408_Quire20_Recipes_WithinFolio_Within5Slot"]["perm_p"])),
+        ("exp317_all_pure_5slot_unigram_para_burst_perm", "positive_claim", float(r317["results"]["MS408_All_Pure5Slot_Unigram"]["perm_p"])),
+        ("exp317_q20_pure_5slot_unigram_para_burst_perm", "positive_claim", float(r317["results"]["MS408_Quire20_Pure5Slot_Unigram"]["perm_p"])),
+        ("exp317_all_pure_5slot_bigram_para_burst_perm", "positive_claim", float(r317["results"]["MS408_All_Pure5Slot_Bigram"]["perm_p"])),
+        ("exp318_q20_k3_blind_even_r2_perm", "positive_claim", float(r318["k_sweep_blind_even_r2"]["K3"]["perm_p"])),
+        ("exp319_herbal_all_arch2_split_half_spearman", "positive_claim", float(r319["split_half_affinity_reliability_all_herbal"]["Archetype_2"]["p"])),
+        ("exp319_herbalB_arch2_split_half_spearman", "positive_claim", float(r319["split_half_affinity_reliability_herbal_B"]["Archetype_2"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,0 +1,82 @@
+{
+  "experiment": "Exp319_Herbal_128Folios_To_Quire20_Recipe_Archetypes_Matching",
+  "n_herbal_folios_tested": 127,
+  "cross_section_5slot_bridge_cosine": {
+    "Archetype_0": {
+      "H_A": 0.8694,
+      "H_B": 0.9697,
+      "P": 0.8889,
+      "B": 0.9848,
+      "A": 0.8577
+    },
+    "Archetype_1": {
+      "H_A": 0.8825,
+      "H_B": 0.9678,
+      "P": 0.925,
+      "B": 0.9302,
+      "A": 0.9442
+    },
+    "Archetype_2": {
+      "H_A": 0.9046,
+      "H_B": 0.9686,
+      "P": 0.9375,
+      "B": 0.9355,
+      "A": 0.9358
+    }
+  },
+  "herbal_archetype_assignments": {
+    "H_A": {
+      "Archetype_2": 60,
+      "Archetype_1": 32,
+      "Archetype_0": 3
+    },
+    "H_B": {
+      "Archetype_2": 9,
+      "Archetype_1": 16,
+      "Archetype_0": 7
+    }
+  },
+  "split_half_archetype_agreement_pct": 66.93,
+  "split_half_affinity_reliability_all_herbal": {
+    "Archetype_0": {
+      "r": 0.4435,
+      "p": 1.7717693197303793e-07
+    },
+    "Archetype_1": {
+      "r": 0.3871,
+      "p": 6.947972543973777e-06
+    },
+    "Archetype_2": {
+      "r": 0.6375,
+      "p": 7.732003359680557e-16
+    }
+  },
+  "split_half_affinity_reliability_herbal_A": {
+    "Archetype_0": {
+      "r": 0.4867,
+      "p": 5.699285555008288e-07
+    },
+    "Archetype_1": {
+      "r": 0.3993,
+      "p": 6.120044790894214e-05
+    },
+    "Archetype_2": {
+      "r": 0.62,
+      "p": 2.086255096478177e-11
+    }
+  },
+  "split_half_affinity_reliability_herbal_B": {
+    "Archetype_0": {
+      "r": 0.4003,
+      "p": 0.023197202001788854
+    },
+    "Archetype_1": {
+      "r": 0.3787,
+      "p": 0.032586683825299334
+    },
+    "Archetype_2": {
+      "r": 0.6188,
+      "p": 0.0001599884276592069
+    }
+  }
+}
