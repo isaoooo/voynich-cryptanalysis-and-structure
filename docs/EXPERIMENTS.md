@@ -1,6 +1,6 @@
-# Complete Technical Experiment Catalog (`exp1`–`exp229` & `Fig. 1`–`Fig. 62`, `v9.3.0`)
+# Complete Technical Experiment Catalog (`exp1`–`exp232` & `Fig. 1`–`Fig. 63`, `v9.4.0`)
 
-> **Navigation**: For a concise 1-page overview of the repository, core claims, holdout benchmark, and quick-start commands, see **[../README.md](../README.md)**. For the standing external-research leaderboard, see **[../EXTERNAL_ARENA.md](../EXTERNAL_ARENA.md)**; for an interactive browser explorer, see **[index.html](index.html)**; for the plain-Japanese continuation guide (Ch. 23–65), see **[PLAIN_GUIDE_JA.md](PLAIN_GUIDE_JA.md)**; for the submission-ready LaTeX preprint, see **[../paper/main.tex](../paper/main.tex)**; for a bilingual 5-minute executive summary, see **[../SUMMARY.md](../SUMMARY.md)**; for prior-art attribution, see **[../PRIOR_ART_AND_NOVELTY.md](../PRIOR_ART_AND_NOVELTY.md)**; and for the auto-generated comparative benchmark tables, see **[../BENCHMARK.md](../BENCHMARK.md)**. Synthetic `"workshop"` and `"apothecary ledger"` generators throughout `exp41`–`exp229` serve strictly as **century-agnostic formal sufficiency probes**, not historical identifications.
+> **Navigation**: For a concise 1-page overview of the repository, core claims, holdout benchmark, and quick-start commands, see **[../README.md](../README.md)**. For the standing external-research leaderboard, see **[../EXTERNAL_ARENA.md](../EXTERNAL_ARENA.md)**; for an interactive browser explorer, see **[index.html](index.html)**; for the plain-Japanese continuation guide (Ch. 23–66), see **[PLAIN_GUIDE_JA.md](PLAIN_GUIDE_JA.md)**; for the submission-ready LaTeX preprint, see **[../paper/main.tex](../paper/main.tex)**; for a bilingual 5-minute executive summary, see **[../SUMMARY.md](../SUMMARY.md)**; for prior-art attribution, see **[../PRIOR_ART_AND_NOVELTY.md](../PRIOR_ART_AND_NOVELTY.md)**; and for the auto-generated comparative benchmark tables, see **[../BENCHMARK.md](../BENCHMARK.md)**. Synthetic `"workshop"` and `"apothecary ledger"` generators throughout `exp41`–`exp232` serve strictly as **century-agnostic formal sufficiency probes**, not historical identifications.
 
 ---
 
@@ -1010,3 +1010,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Contingency analysis across Currier A vs. B (`chi2 = 2,283.2, p < 1e-300`) reveals **`10 / 15` Universal Grammar Frames** shared across both dialects and all sections (`d-...-in`, `ch-...-y`, `ch-...-ey`, `o-...-aiin`, `ch-...-ol`, `H_sec = 1.74–1.97b`) alongside **`5 / 15` Currier-B Frames** dominated by `99.2%–99.7%` Currier-B-exclusive `-edy` circumfixes (`qo-...-edy 99.7%`, `o-...-edy 99.5%`, `ch-...-edy 99.2%`) and `0 / 15` Currier-A-exclusive frames.
 
 ![Figure 62 — Circumfix Frame Inventory, Compact Circumfix Nomenclator v2 & Currier A/B Dissection](../figures/fig62_exp227_229_circumfix_inventory_nomenclator_v2_and_dissection.svg)
+
+---
+
+### 62. Currier B `-edy` Replacement Law, Rigid-Phonotactic Nomenclator v3 & Open Top-40 Paradigm Table (`exp230`–`exp232`, `v9.4.0`)
+
+- **Currier B `-edy` Replacement Map (`src/exp230_currier_b_edy_replacement_map.py`)**:
+  - Across all `38` shared peeled content cores (`>= 5` tokens in Currier A, `>= 5` in Currier B, `>= 10%` `-edy` in Currier B), `-edy` drops by **`-32.03 pp` (`Wilcoxon p = 7.725e-8`)** in Currier A and is replaced **100% by `{-ol (+17.15 pp, 3.3% -> 20.4%, p = 2.70e-7), -or (+11.94 pp, 2.3% -> 14.2%, p = 1.35e-6), -ody (+4.50 pp, 1.6% -> 6.1%, p = 3.75e-5)}`** (`sum = +33.59 pp`), isolating the exact Currier A↔B paradigm substitution rule on identical stems.
+- **3rd-Generation Rigid-Phonotactic Circumfix Nomenclator v3 (`src/exp231_rigid_phonotactic_nomenclator_v3.py`)**:
+  - Restricting real *Macer* Latin root codewords to strict Voynich-phonotactic CV/bench templates + empirical circumfixes + local folio word reuse boosts **5-gram blind ECC from `16.67% -> 48.75%`** (within `3.8 pp` of MS 408 `52.56%`), drops **`char_H2` to `1.945b`** (within `0.024b` of MS 408 `1.921b`), brings `mean_word_len` to `5.50c` (vs. `4.96c`), and slashes 8-feature critic `max |Cohen's d|` by **`77.7%` (`12.52 -> 2.79`)**.
+- **Open Machine-Readable Top-40 Circumfix Paradigm Table (`src/exp232_circumfix_paradigm_export.py`)**:
+  - Exports **[`data/ms408_circumfix_paradigm_table.csv`](../data/ms408_circumfix_paradigm_table.csv)** (`40` rows × `18` cols, SHA-256 verified, `0` plaintext words claimed), covering `71.79%` of all circumfixed `@P` tokens (`23` Universal Grammar, `16` Currier-B Grammar, `1` Currier-A Grammar) with Odd/Even PMI, slot, Currier A/B counterpart mapping, and top surface exemplars.
+
+![Figure 63 — Currier B -edy Replacement Map, Rigid-Phonotactic Nomenclator v3 & Top-40 Paradigm CSV](../figures/fig63_exp230_232_edy_replacement_nomenclator_v3_and_paradigm_export.svg)

@@ -1,0 +1,41 @@
+rank,circumfix_frame,prefix,suffix,count,share_affixed_pct,pmi_all,pmi_odd,pmi_even,mean_line_slot,currier_B_pct,pct_H,pct_B,pct_S,functional_class,currier_ab_counterpart,top3_surface_words,plaintext_gloss_claimed
+1,d-...-in,d,in,1063,4.29,2.659,2.612,2.707,0.511,40.8,54.2,11.6,17.3,UNIVERSAL_GRAMMAR,SHARED_A_B,daiin|dain|daiiin,NONE
+2,qo-...-edy,qo,edy,974,3.93,0.558,0.582,0.536,0.472,99.7,7.6,48.4,38.4,CURRIER_B_GRAMMAR,Currier_A: -ol/-or/-ody (Exp230),qokeedy|qokedy|qotedy,NONE
+3,o-...-edy,o,edy,800,3.23,-0.014,-0.076,0.038,0.545,99.5,12.4,34.1,45.1,CURRIER_B_GRAMMAR,Currier_A: -ol/-or/-ody (Exp230),otedy|okedy|okeedy,NONE
+4,ch-...-y,ch,y,797,3.22,0.487,0.504,0.469,0.55,62.6,46.0,16.8,24.7,UNIVERSAL_GRAMMAR,SHARED_A_B,chckhy|chcthy|cheky,NONE
+5,o-...-ey,o,ey,760,3.07,0.027,0.056,-0.004,0.462,79.2,15.5,18.7,47.2,UNIVERSAL_GRAMMAR,SHARED_A_B,okeey|oteey|okey,NONE
+6,ch-...-ey,ch,ey,743,3.0,0.183,0.139,0.235,0.458,71.3,23.3,19.1,39.6,UNIVERSAL_GRAMMAR,SHARED_A_B,chey|cheey|chckhey,NONE
+7,qo-...-ey,qo,ey,696,2.81,0.188,0.059,0.322,0.436,81.8,11.5,23.7,47.8,CURRIER_B_GRAMMAR,SHARED_A_B,qokeey|qokey|qoteey,NONE
+8,ch-...-edy,ch,edy,639,2.58,-0.149,-0.069,-0.225,0.567,99.2,13.5,35.8,41.2,CURRIER_B_GRAMMAR,Currier_A: -ol/-or/-ody (Exp230),chedy|cheedy|chckhedy,NONE
+9,o-...-aiin,o,aiin,638,2.58,0.618,0.642,0.594,0.534,73.9,29.5,9.2,45.1,UNIVERSAL_GRAMMAR,SHARED_A_B,okaiin|otaiin|odaiin,NONE
+10,ch-...-ol,ch,ol,638,2.58,0.625,0.56,0.694,0.446,37.2,48.1,6.9,24.6,UNIVERSAL_GRAMMAR,Currier_B: -edy (Exp230),chol|cheol|cheeol,NONE
+11,o-...-y,o,y,609,2.46,-0.09,-0.107,-0.076,0.642,60.6,45.8,17.6,22.5,UNIVERSAL_GRAMMAR,SHARED_A_B,oty|oky|oly,NONE
+12,sh-...-edy,sh,edy,542,2.19,0.573,0.612,0.539,0.465,99.3,8.7,50.9,29.2,CURRIER_B_GRAMMAR,Currier_A: -ol/-or/-ody (Exp230),shedy|sheedy|shckhedy,NONE
+13,qo-...-y,qo,y,509,2.05,-0.061,0.037,-0.156,0.513,56.9,41.7,22.0,24.2,UNIVERSAL_GRAMMAR,SHARED_A_B,qoky|qoty|qokchy,NONE
+14,sh-...-ey,sh,ey,501,2.02,0.574,0.639,0.489,0.428,74.5,18.0,26.5,32.3,UNIVERSAL_GRAMMAR,SHARED_A_B,shey|sheey|shckhey,NONE
+15,d-...-r,d,r,473,1.91,2.131,2.13,2.131,0.515,56.0,44.2,14.4,18.8,UNIVERSAL_GRAMMAR,SHARED_A_B,dar|dair|dor,NONE
+16,qo-...-aiin,qo,aiin,470,1.9,0.465,0.42,0.513,0.469,84.9,18.3,20.6,48.9,CURRIER_B_GRAMMAR,SHARED_A_B,qokaiin|qotaiin|qodaiin,NONE
+17,o-...-ar,o,ar,430,1.74,0.414,0.449,0.381,0.579,83.8,25.3,12.6,45.3,CURRIER_B_GRAMMAR,SHARED_A_B,otar|okar|odar,NONE
+18,o-...-al,o,al,409,1.65,0.625,0.548,0.686,0.602,74.3,24.0,14.7,49.4,UNIVERSAL_GRAMMAR,SHARED_A_B,okal|otal|odal,NONE
+19,qo-...-ain,qo,ain,396,1.6,0.988,1.045,0.928,0.505,96.7,4.8,46.7,43.4,CURRIER_B_GRAMMAR,SHARED_A_B,qokain|qotain|qodain,NONE
+20,o-...-ol,o,ol,390,1.57,-0.274,-0.084,-0.51,0.503,39.5,39.7,12.3,19.5,UNIVERSAL_GRAMMAR,Currier_B: -edy (Exp230),otol|okol|okeol,NONE
+21,ch-...-or,ch,or,388,1.57,0.584,0.543,0.62,0.47,26.8,58.8,4.6,16.5,CURRIER_A_GRAMMAR,Currier_B: -edy (Exp230),chor|cheor|cheeor,NONE
+22,sh-...-y,sh,y,382,1.54,0.385,0.314,0.452,0.47,75.3,25.1,30.6,28.8,UNIVERSAL_GRAMMAR,SHARED_A_B,shckhy|sheckhy|shcthy,NONE
+23,o-...-ain,o,ain,362,1.46,0.571,0.468,0.67,0.568,93.0,14.6,27.1,49.2,CURRIER_B_GRAMMAR,SHARED_A_B,okain|otain|olkain,NONE
+24,sh-...-ol,sh,ol,335,1.35,0.655,0.604,0.708,0.38,44.5,45.7,14.9,18.8,UNIVERSAL_GRAMMAR,Currier_B: -edy (Exp230),shol|sheol|sheeol,NONE
+25,d-...-l,d,l,329,1.33,2.374,2.339,2.409,0.613,54.8,35.9,28.0,13.7,UNIVERSAL_GRAMMAR,SHARED_A_B,dal|dol|dail,NONE
+26,qo-...-ar,qo,ar,313,1.26,0.244,0.223,0.262,0.515,86.5,21.4,22.0,38.0,CURRIER_B_GRAMMAR,SHARED_A_B,qokar|qotar|qodar,NONE
+27,qo-...-ol,qo,ol,309,1.25,-0.321,-0.327,-0.314,0.443,42.5,35.6,14.2,18.8,UNIVERSAL_GRAMMAR,Currier_B: -edy (Exp230),qokol|qokeol|qotol,NONE
+28,qo-...-al,qo,al,303,1.22,0.48,0.599,0.368,0.528,87.2,10.9,43.9,31.4,CURRIER_B_GRAMMAR,SHARED_A_B,qokal|qotal|qodal,NONE
+29,ch-...-aiin,ch,aiin,288,1.16,-0.341,-0.358,-0.32,0.559,55.7,47.6,4.5,37.8,UNIVERSAL_GRAMMAR,SHARED_A_B,chaiin|chodaiin|chedaiin,NONE
+30,ch-...-ar,ch,ar,283,1.14,-0.001,-0.082,0.061,0.521,69.9,32.2,7.8,51.9,UNIVERSAL_GRAMMAR,SHARED_A_B,char|chear|chedar,NONE
+31,o-...-or,o,or,246,0.99,-0.262,-0.38,-0.159,0.478,44.0,43.5,15.4,19.9,UNIVERSAL_GRAMMAR,Currier_B: -edy (Exp230),otor|okor|olor,NONE
+32,ch-...-dy,ch,dy,220,0.89,0.083,0.087,0.076,0.601,84.3,40.5,12.7,28.6,CURRIER_B_GRAMMAR,SHARED_A_B,chdy|chckhdy|choldy,NONE
+33,ch-...-ody,ch,ody,217,0.88,0.433,0.502,0.362,0.588,54.7,45.2,0.0,30.9,UNIVERSAL_GRAMMAR,SHARED_A_B,chody|cheody|cheeody,NONE
+34,ch-...-al,ch,al,212,0.86,-0.135,-0.058,-0.206,0.525,76.7,20.8,9.4,56.1,UNIVERSAL_GRAMMAR,SHARED_A_B,chal|cheal|chedal,NONE
+35,y-...-ey,y,ey,205,0.83,0.232,0.308,0.118,0.306,64.1,36.1,12.2,25.4,UNIVERSAL_GRAMMAR,SHARED_A_B,ykeey|yteey|ycheey,NONE
+36,o-...-dy,o,dy,205,0.83,-0.208,-0.106,-0.307,0.683,80.8,30.7,22.4,28.8,CURRIER_B_GRAMMAR,SHARED_A_B,oldy|otchdy|opchdy,NONE
+37,ch-...-s,ch,s,195,0.79,0.637,0.575,0.685,0.524,56.8,38.5,8.7,32.3,UNIVERSAL_GRAMMAR,SHARED_A_B,chos|cheos|chees,NONE
+38,y-...-edy,y,edy,175,0.71,-0.111,-0.129,-0.086,0.367,98.9,33.1,22.9,30.9,CURRIER_B_GRAMMAR,Currier_A: -ol/-or/-ody (Exp230),ykeedy|yteedy|ytedy,NONE
+39,qo-...-dy,qo,dy,170,0.69,-0.19,-0.215,-0.169,0.532,92.9,25.3,21.8,38.2,CURRIER_B_GRAMMAR,SHARED_A_B,qokchdy|qotchdy|qody,NONE
+40,o-...-am,o,am,169,0.68,0.86,0.919,0.803,0.895,80.7,32.0,5.9,43.8,CURRIER_B_GRAMMAR,SHARED_A_B,otam|okam|olkam,NONE

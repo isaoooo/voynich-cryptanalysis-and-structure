@@ -1,0 +1,21 @@
+{
+  "experiment": "Exp232_Circumfix_Paradigm_Table_Export",
+  "csv_path": "data/ms408_circumfix_paradigm_table.csv",
+  "n_frames_exported": 40,
+  "n_columns": 18,
+  "total_affixed_coverage_pct": 71.79,
+  "class_counts_top40": {
+    "UNIVERSAL_GRAMMAR": 23,
+    "CURRIER_B_GRAMMAR": 16,
+    "CURRIER_A_GRAMMAR": 1
+  },
+  "plaintext_words_claimed": 0,
+  "headline_metrics": {
+    "n_frames_exported": 40,
+    "top40_coverage_pct": 71.79,
+    "n_universal_in_top40": 23,
+    "n_currier_b_in_top40": 16,
+    "n_currier_a_in_top40": 1,
+    "plaintext_words_claimed": 0
+  }
+}

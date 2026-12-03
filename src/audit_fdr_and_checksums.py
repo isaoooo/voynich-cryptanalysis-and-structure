@@ -213,6 +213,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r226 = load("exp226_prepositional_government_prefix_suffix.json")
     r227 = load("exp227_circumfix_inventory_and_replication.json")
     r229 = load("exp229_circumfix_functional_dissection.json")
+    r230 = load("exp230_currier_b_edy_replacement_map.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -550,6 +551,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp226_ms408_prefix_suffix_given_core_slot_cmi_perm", "positive_claim", float(r226["headline_metrics"]["ms408_coreslot_p"])),
         ("exp227_circumfix_pmi_odd_even_replication_perm", "positive_claim", float(r227["headline_metrics"]["blind_odd_even_pmi_perm_p"])),
         ("exp229_circumfix_top15_currier_ab_chi2", "positive_claim", max(float(r229["headline_metrics"]["top15_currier_ab_p"]), 1e-300)),
+        ("exp230_currier_b_edy_drop_paired_wilcoxon", "positive_claim", float(r230["headline_metrics"]["edy_wilcoxon_p"])),
+        ("exp230_currier_a_ol_replacement_wilcoxon", "positive_claim", float(r230["headline_metrics"]["top1_A_wilcoxon_p"])),
+        ("exp230_currier_a_or_replacement_wilcoxon", "positive_claim", float(r230["suffix_shifts_A_minus_B"]["or"]["wilcoxon_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

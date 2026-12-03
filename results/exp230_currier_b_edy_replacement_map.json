@@ -1,0 +1,290 @@
+{
+  "experiment": "Exp230_Currier_B_Edy_Replacement_Map",
+  "n_shared_edy_cores": 38,
+  "suffix_shifts_A_minus_B": {
+    "edy": {
+      "mean_pct_in_A": 1.03,
+      "mean_pct_in_B": 33.06,
+      "delta_A_minus_B_pp": -32.03,
+      "wilcoxon_p": 7.725e-08
+    },
+    "y": {
+      "mean_pct_in_A": 5.41,
+      "mean_pct_in_B": 3.21,
+      "delta_A_minus_B_pp": 2.2,
+      "wilcoxon_p": 0.1208
+    },
+    "ey": {
+      "mean_pct_in_A": 24.77,
+      "mean_pct_in_B": 23.06,
+      "delta_A_minus_B_pp": 1.7,
+      "wilcoxon_p": 0.3605
+    },
+    "dy": {
+      "mean_pct_in_A": 1.3,
+      "mean_pct_in_B": 12.1,
+      "delta_A_minus_B_pp": -10.8,
+      "wilcoxon_p": 1.08e-05
+    },
+    "ol": {
+      "mean_pct_in_A": 20.44,
+      "mean_pct_in_B": 3.29,
+      "delta_A_minus_B_pp": 17.15,
+      "wilcoxon_p": 2.701e-07
+    },
+    "or": {
+      "mean_pct_in_A": 14.23,
+      "mean_pct_in_B": 2.29,
+      "delta_A_minus_B_pp": 11.94,
+      "wilcoxon_p": 1.352e-06
+    },
+    "ar": {
+      "mean_pct_in_A": 5.76,
+      "mean_pct_in_B": 4.75,
+      "delta_A_minus_B_pp": 1.01,
+      "wilcoxon_p": 0.3599
+    },
+    "al": {
+      "mean_pct_in_A": 4.87,
+      "mean_pct_in_B": 3.21,
+      "delta_A_minus_B_pp": 1.66,
+      "wilcoxon_p": 0.4108
+    },
+    "in": {
+      "mean_pct_in_A": 0.0,
+      "mean_pct_in_B": 0.02,
+      "delta_A_minus_B_pp": -0.01,
+      "wilcoxon_p": 1.0
+    },
+    "aiin": {
+      "mean_pct_in_A": 8.76,
+      "mean_pct_in_B": 5.46,
+      "delta_A_minus_B_pp": 3.3,
+      "wilcoxon_p": 0.006276
+    },
+    "ody": {
+      "mean_pct_in_A": 6.14,
+      "mean_pct_in_B": 1.64,
+      "delta_A_minus_B_pp": 4.5,
+      "wilcoxon_p": 3.753e-05
+    },
+    "m": {
+      "mean_pct_in_A": 0.04,
+      "mean_pct_in_B": 0.0,
+      "delta_A_minus_B_pp": 0.04,
+      "wilcoxon_p": 1.0
+    },
+    "NONE": {
+      "mean_pct_in_A": 2.39,
+      "mean_pct_in_B": 1.01,
+      "delta_A_minus_B_pp": 1.38,
+      "wilcoxon_p": 0.005542
+    }
+  },
+  "top_currier_A_replacements_for_edy": [
+    {
+      "suffix": "ol",
+      "mean_pct_in_A": 20.44,
+      "mean_pct_in_B": 3.29,
+      "delta_A_minus_B_pp": 17.15,
+      "wilcoxon_p": 2.701e-07
+    },
+    {
+      "suffix": "or",
+      "mean_pct_in_A": 14.23,
+      "mean_pct_in_B": 2.29,
+      "delta_A_minus_B_pp": 11.94,
+      "wilcoxon_p": 1.352e-06
+    },
+    {
+      "suffix": "ody",
+      "mean_pct_in_A": 6.14,
+      "mean_pct_in_B": 1.64,
+      "delta_A_minus_B_pp": 4.5,
+      "wilcoxon_p": 3.753e-05
+    },
+    {
+      "suffix": "aiin",
+      "mean_pct_in_A": 8.76,
+      "mean_pct_in_B": 5.46,
+      "delta_A_minus_B_pp": 3.3,
+      "wilcoxon_p": 0.006276
+    },
+    {
+      "suffix": "y",
+      "mean_pct_in_A": 5.41,
+      "mean_pct_in_B": 3.21,
+      "delta_A_minus_B_pp": 2.2,
+      "wilcoxon_p": 0.1208
+    },
+    {
+      "suffix": "ey",
+      "mean_pct_in_A": 24.77,
+      "mean_pct_in_B": 23.06,
+      "delta_A_minus_B_pp": 1.7,
+      "wilcoxon_p": 0.3605
+    }
+  ],
+  "top10_exemplar_cores": [
+    {
+      "peeled_core": "ch",
+      "n_A": 1290,
+      "n_B": 1910,
+      "edy_pct_B": 43.5,
+      "edy_pct_A": 0.4,
+      "top2_suffixes_A": [
+        "-ol(32%)",
+        "-or(24%)"
+      ],
+      "top2_suffixes_B": [
+        "-edy(43%)",
+        "-ey(19%)"
+      ]
+    },
+    {
+      "peeled_core": "qok",
+      "n_A": 159,
+      "n_B": 1624,
+      "edy_pct_B": 35.7,
+      "edy_pct_A": 0.6,
+      "top2_suffixes_A": [
+        "-ol(29%)",
+        "-aiin(14%)"
+      ],
+      "top2_suffixes_B": [
+        "-edy(36%)",
+        "-OTHER(20%)"
+      ]
+    },
+    {
+      "peeled_core": "sh",
+      "n_A": 449,
+      "n_B": 1147,
+      "edy_pct_B": 52.9,
+      "edy_pct_A": 0.7,
+      "top2_suffixes_A": [
+        "-ol(30%)",
+        "-or(20%)"
+      ],
+      "top2_suffixes_B": [
+        "-edy(53%)",
+        "-ey(22%)"
+      ]
+    },
+    {
+      "peeled_core": "ok",
+      "n_A": 281,
+      "n_B": 924,
+      "edy_pct_B": 24.1,
+      "edy_pct_A": 0.7,
+      "top2_suffixes_A": [
+        "-aiin(16%)",
+        "-ol(16%)"
+      ],
+      "top2_suffixes_B": [
+        "-edy(24%)",
+        "-OTHER(20%)"
+      ]
+    },
+    {
+      "peeled_core": "ot",
+      "n_A": 217,
+      "n_B": 871,
+      "edy_pct_B": 26.4,
+      "edy_pct_A": 0.5,
+      "top2_suffixes_A": [
+        "-ol(22%)",
+        "-y(19%)"
+      ],
+      "top2_suffixes_B": [
+        "-edy(26%)",
+        "-OTHER(17%)"
+      ]
+    },
+    {
+      "peeled_core": "ke",
+      "n_A": 211,
+      "n_B": 544,
+      "edy_pct_B": 14.0,
+      "edy_pct_A": 0.0,
+      "top2_suffixes_A": [
+        "-ey(44%)",
+        "-ol(26%)"
+      ],
+      "top2_suffixes_B": [
+        "-ey(60%)",
+        "-edy(14%)"
+      ]
+    },
+    {
+      "peeled_core": "qot",
+      "n_A": 79,
+      "n_B": 478,
+      "edy_pct_B": 34.1,
+      "edy_pct_A": 0.0,
+      "top2_suffixes_A": [
+        "-ol(28%)",
+        "-or(22%)"
+      ],
+      "top2_suffixes_B": [
+        "-edy(34%)",
+        "-OTHER(16%)"
+      ]
+    },
+    {
+      "peeled_core": "cth",
+      "n_A": 208,
+      "n_B": 87,
+      "edy_pct_B": 25.3,
+      "edy_pct_A": 0.5,
+      "top2_suffixes_A": [
+        "-ol(27%)",
+        "-or(21%)"
+      ],
+      "top2_suffixes_B": [
+        "-ey(28%)",
+        "-edy(25%)"
+      ]
+    },
+    {
+      "peeled_core": "lch",
+      "n_A": 9,
+      "n_B": 235,
+      "edy_pct_B": 58.3,
+      "edy_pct_A": 11.1,
+      "top2_suffixes_A": [
+        "-ol(22%)",
+        "-ey(22%)"
+      ],
+      "top2_suffixes_B": [
+        "-edy(58%)",
+        "-ey(25%)"
+      ]
+    },
+    {
+      "peeled_core": "olk",
+      "n_A": 9,
+      "n_B": 233,
+      "edy_pct_B": 36.5,
+      "edy_pct_A": 11.1,
+      "top2_suffixes_A": [
+        "-ol(22%)",
+        "-OTHER(22%)"
+      ],
+      "top2_suffixes_B": [
+        "-edy(36%)",
+        "-OTHER(23%)"
+      ]
+    }
+  ],
+  "headline_metrics": {
+    "n_shared_edy_cores": 38,
+    "edy_drop_A_minus_B_pp": -32.03,
+    "edy_wilcoxon_p": 7.725e-08,
+    "top1_A_replacement": "ol",
+    "top1_A_gain_pp": 17.15,
+    "top1_A_wilcoxon_p": 2.701e-07,
+    "top2_A_replacement": "or",
+    "top2_A_gain_pp": 11.94
+  }
+}
