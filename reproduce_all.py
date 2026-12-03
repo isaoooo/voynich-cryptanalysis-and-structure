@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v8.5.0)
-Executes all 205 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + Quire 20 MSA templates CSV + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `EXTERNAL_ARENA.md` + `docs/index.html` + `paper/numbers.tex` from scratch
+Master Reproducibility Runner (v8.6.0)
+Executes all 208 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + Quire 20 MSA templates CSV + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `EXTERNAL_ARENA.md` + `docs/index.html` + `paper/numbers.tex` from scratch
 using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 45 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
     python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~25–34 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp205, FDR/SHA-256 audit, 54 figures, viewer & paper sync from scratch
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp208, FDR/SHA-256 audit, 55 figures, viewer & paper sync from scratch
 """
 import argparse
 import json
@@ -221,6 +221,9 @@ from exp202_hps_triad_ingredient_dossier import run_exp202
 from exp203_zodiac_latin_month_deep_audit import run_exp203
 from exp204_multicue_anchored_decipherment_solver import run_exp204
 from exp205_hps_top25_visual_botanical_alignment import run_exp205
+from exp206_syllabic_ligature_decipherment_probe import run_exp206
+from exp207_galenic_humoral_antipmi_grid import run_exp207
+from exp208_multicue_crib_phase_transition import run_exp208
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -230,7 +233,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v8.5.0 — 205 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v8.6.0 — 208 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -239,7 +242,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp205 + FDR audit + 54 figures + viewer/paper sync from scratch.",
+        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp208 + FDR audit + 55 figures + viewer/paper sync from scratch.",
     )
     args = parser.parse_args()
 
@@ -248,7 +251,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 205-EXPERIMENT REPRODUCIBILITY SUITE (v8.5.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 208-EXPERIMENT REPRODUCIBILITY SUITE (v8.6.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -453,6 +456,9 @@ def main():
     r203 = run_exp203()
     r204 = run_exp204()
     r205 = run_exp205()
+    r206 = run_exp206()
+    r207 = run_exp207()
+    r208 = run_exp208()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -469,7 +475,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "8.5.0",
+        "version": "8.6.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -753,6 +759,9 @@ def main():
             "exp203_posctrl_lofo_acc": r203["headline_metrics"]["posctrl_lofo_acc"],
             "exp204_ms408_macer_agree_pct": r204["headline_metrics"]["ms408_macer_agree_pct"],
             "exp205_n_surviving_bh_fdr_005": r205["headline_metrics"]["n_surviving_bh_fdr_005"],
+            "exp206_ms408_blocks_per_word": r206["headline_metrics"]["ms408_blocks_per_word"],
+            "exp207_ms408_anti_cooc_z": r207["headline_metrics"]["ms408_anti_cooc_z"],
+            "exp208_k15_pmihub_unanchored_top1_pct": r208["headline_metrics"]["k15_pmihub_unanchored_top1_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

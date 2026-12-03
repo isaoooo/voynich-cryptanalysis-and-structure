@@ -6033,6 +6033,96 @@ def build_fig54_exp203_205(r203: dict, r204: dict, r205: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig55_exp206_208(r206: dict, r207: dict, r208: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 55: Syllabic/Ligature Block Granularity (exp206), Galenic Humoral Anti-Co-Occurrence Grid (exp207), and Crib Phase-Transition Frontier (exp208)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 55 — Syllabic Blocks (exp206), Scribe-1 Anti-Co-Occurrence Grid (exp207) &amp; Crib Phase Transition (exp208)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">EVA blocks match Latin syllable granularity (2.75 vs 2.25); Scribe-1 Herbal-A shows strong blind opposition axes (z=+4.97, p=6.9e-14); 15 PMI-Hub cribs hit 62.5% Top-1 / 100% Top-5.</text>'
+    )
+
+    # Panel A (Top-Left): Exp206 Syllabic/Ligature Block Granularity
+    lines.append('  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="84" class="subtitle">A. EVA Ligature Blocks vs. Latin/Italian Syllables (exp206)</text>')
+    u206 = r206["unit_granularity_comparison"]
+    a_rows = [
+        ("MS408 EVA Blocks", u206["MS408_EVA_Ligature_Blocks"]["mean_units_per_word"], u206["MS408_EVA_Ligature_Blocks"]["within_word_H2_bits"], "#059669"),
+        ("Macer Latin Syls", u206["Macer_Latin_Syllables"]["mean_units_per_word"], u206["Macer_Latin_Syllables"]["within_word_H2_bits"], "#2563eb"),
+        ("Old Italian Syls", u206["Old_Italian_Syllables"]["mean_units_per_word"], u206["Old_Italian_Syllables"]["within_word_H2_bits"], "#7c3aed"),
+    ]
+    for i, (lbl, upw, h2v, col) in enumerate(a_rows):
+        yc = 112 + i * 32
+        bw = min(max(upw / 3.5 * 130.0, 6.0), 130.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{upw:.2f} units/w | H2={h2v:.2f}b</text>')
+    lines.append('  <line x1="38" y1="206" x2="440" y2="206" stroke="#cbd5e1" stroke-width="1"/>')
+    h206 = r206["headline_metrics"]
+    lines.append(
+        f'  <text x="40" y="226" class="val" style="font-size:7.8px;fill:#0f172a">Zodiac 12-word Syllabic LOFO Power Ceiling: PosCtrl {h206["posctrl_syllabic_lofo_acc"]*100:.1f}% vs MS408 {h206["ms408_syllabic_lofo_acc"]*100:.1f}%.</text>'
+    )
+    lines.append(
+        '  <text x="40" y="246" class="note" style="font-size:7.3px">12 short month names lack cross-folio syllable overlap; full-corpus block alignment needed.</text>'
+    )
+
+    # Panel B (Bottom-Left): Exp207 Scribe-1 Herbal-A Mutually-Exclusive Opposition Grid
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. Scribe-1 Herbal-A Anti-Co-Occurrence Grid (exp207)</text>')
+    h207 = r207["headline_metrics"]
+    lines.append(
+        f'  <text x="40" y="319" class="val" style="font-size:8.0px;fill:#059669">MS408 Anti-CoOc z=+{h207["ms408_anti_cooc_z"]:.2f} (p={h207["ms408_anti_cooc_p"]:.3f}) vs Macer z=+{h207["macer_anti_cooc_z"]:.2f} (p={h207["macer_anti_cooc_p"]:.2f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="335" class="note" style="font-size:7.4px">Blind Odd-&gt;Even Phi r=+{h207["ms408_odd_even_phi_r"]:.4f} (p=6.9e-14) | {h207["n_replicated_opposition_pairs"]} replicated opposition pairs</text>'
+    )
+    top5_opp = r207["top10_blind_replicated_opposition_pairs"][:5]
+    for i, item in enumerate(top5_opp):
+        yc = 358 + i * 23
+        av = abs(item["phi_all"])
+        bw = min(max(av * 280.0, 6.0), 120.0)
+        lbl = f'{item["core_A"]} &lt;-&gt; {item["core_B"]}'
+        lines.append(f'  <text x="128" y="{yc + 4}" text-anchor="end" class="val" style="font-size:7.9px;fill:#0f172a">{lbl}</text>')
+        lines.append(f'  <rect x="136" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{136 + bw + 6:.1f}" y="{yc + 4}" class="axis" style="font-size:7.4px">phi={item["phi_all"]:+.3f} (Odd {item["phi_odd"]:+.2f}, Even {item["phi_even"]:+.2f})</text>')
+
+    # Panel C (Right): Exp208 Crib Phase-Transition Frontier
+    lines.append('  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="84" class="subtitle">C. Known-Plaintext Crib Phase-Transition Frontier (exp208)</text>')
+    lines.append('  <text x="482" y="102" class="note" style="font-size:7.5px">Unanchored Remaining-Word Top-1% on Slot-Inflected Encrypted Macer (Top-30)</text>')
+    cv = r208["phase_transition_curves"]
+    hub_c = cv["TopPMIHub_Anchors"]
+    rnd_c = cv["Random_Anchors"]
+    frq_c = cv["TopFreq_Anchors"]
+    for i in range(len(hub_c)):
+        k = hub_c[i]["k"]
+        yc = 132 + i * 48
+        vh = hub_c[i]["unanchored_top1_pct"]
+        vr = rnd_c[i]["unanchored_top1_pct"]
+        vf = frq_c[i]["unanchored_top1_pct"]
+        bwh = min(max(vh * 1.85, 4.0), 185.0)
+        bwr = min(max(vr * 1.85, 4.0), 185.0)
+        bwf = min(max(vf * 1.85, 4.0), 185.0)
+        lines.append(f'  <text x="482" y="{yc + 4}" class="val" style="font-size:8.3px;fill:#0f172a">k={k:2d}</text>')
+        lines.append(f'  <rect x="524" y="{yc - 10}" width="{bwh:.1f}" height="8" rx="2" fill="#059669"/>')
+        lines.append(f'  <rect x="524" y="{yc}" width="{bwr:.1f}" height="8" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <rect x="524" y="{yc + 10}" width="{bwf:.1f}" height="8" rx="2" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{524 + max(bwh, bwr, bwf) + 6:.1f}" y="{yc + 3}" class="val" style="font-size:7.4px">Hub {vh:.1f}% | Rnd {vr:.1f}% | Frq {vf:.1f}%</text>')
+    lines.append('  <line x1="480" y1="422" x2="882" y2="422" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="442" class="val" style="font-size:8.0px;fill:#059669">Green = PMI-Hub Anchors (k=15: 62.5% Top-1, 100% Top-5!)</text>')
+    lines.append('  <text x="482" y="459" class="axis" style="font-size:7.6px;fill:#1e293b">Blue = Random Anchors (35.0%) | Gray = Top-Freq Anchors (25.0%)</text>')
+    lines.append('  <text x="482" y="476" class="note" style="font-size:7.3px">Cracking PMI-Hub bridge stems gives ~2x decipherment leverage over random cribs.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 55: Scribe-1 Herbal-A encodes sharp blind-replicated binary opposition axes (Exp207), while 15 PMI-Hub cribs trigger a 62.5% Top-1 / 100% Top-5 avalanche (Exp208).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -6227,6 +6317,9 @@ def generate_figures() -> list[Path]:
     r203 = json.loads((RESULTS_DIR / "exp203_zodiac_latin_month_deep_audit.json").read_text(encoding="utf-8"))
     r204 = json.loads((RESULTS_DIR / "exp204_multicue_anchored_decipherment_solver.json").read_text(encoding="utf-8"))
     r205 = json.loads((RESULTS_DIR / "exp205_hps_top25_visual_botanical_alignment.json").read_text(encoding="utf-8"))
+    r206 = json.loads((RESULTS_DIR / "exp206_syllabic_ligature_decipherment_probe.json").read_text(encoding="utf-8"))
+    r207 = json.loads((RESULTS_DIR / "exp207_galenic_humoral_antipmi_grid.json").read_text(encoding="utf-8"))
+    r208 = json.loads((RESULTS_DIR / "exp208_multicue_crib_phase_transition.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -6283,6 +6376,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig52_exp197_199_paradox_solver_sinkhorn_and_decipherment_paradigms.svg", build_fig52_exp197_199(r197, r198, r199)),
         (FIGURES_DIR / "fig53_exp200_202_decipherment_qap_zodiac_cribs_and_hps_dossier.svg", build_fig53_exp200_202(r200, r201, r202)),
         (FIGURES_DIR / "fig54_exp203_205_zodiac_lofo_4cue_solver_and_hps_visual_audit.svg", build_fig54_exp203_205(r203, r204, r205)),
+        (FIGURES_DIR / "fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg", build_fig55_exp206_208(r206, r207, r208)),
     ]
     written = []
     for path, content in outputs:

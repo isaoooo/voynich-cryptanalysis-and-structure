@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 55: Syllabic/Ligature Block Granularity (exp206), Galenic Humoral Anti-Co-Occurrence Grid (exp207), and Crib Phase-Transition Frontier (exp208)">
+  <title>Figure 55: Syllabic/Ligature Block Granularity (exp206), Galenic Humoral Anti-Co-Occurrence Grid (exp207), and Crib Phase-Transition Frontier (exp208)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 55 — Syllabic Blocks (exp206), Scribe-1 Anti-Co-Occurrence Grid (exp207) &amp; Crib Phase Transition (exp208)</text>
+  <text x="28" y="51" class="note">EVA blocks match Latin syllable granularity (2.75 vs 2.25); Scribe-1 Herbal-A shows strong blind opposition axes (z=+4.97, p=6.9e-14); 15 PMI-Hub cribs hit 62.5% Top-1 / 100% Top-5.</text>
+  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="84" class="subtitle">A. EVA Ligature Blocks vs. Latin/Italian Syllables (exp206)</text>
+  <text x="148" y="116" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 EVA Blocks</text>
+  <rect x="156" y="106" width="102.3" height="12" rx="2" fill="#059669"/>
+  <text x="264.3" y="116" class="val" style="font-size:7.6px">2.75 units/w | H2=3.87b</text>
+  <text x="148" y="148" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Macer Latin Syls</text>
+  <rect x="156" y="138" width="83.7" height="12" rx="2" fill="#2563eb"/>
+  <text x="245.7" y="148" class="val" style="font-size:7.6px">2.25 units/w | H2=3.27b</text>
+  <text x="148" y="180" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Old Italian Syls</text>
+  <rect x="156" y="170" width="60.7" height="12" rx="2" fill="#7c3aed"/>
+  <text x="222.7" y="180" class="val" style="font-size:7.6px">1.63 units/w | H2=3.21b</text>
+  <line x1="38" y1="206" x2="440" y2="206" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="226" class="val" style="font-size:7.8px;fill:#0f172a">Zodiac 12-word Syllabic LOFO Power Ceiling: PosCtrl 8.3% vs MS408 8.3%.</text>
+  <text x="40" y="246" class="note" style="font-size:7.3px">12 short month names lack cross-folio syllable overlap; full-corpus block alignment needed.</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="300" class="subtitle">B. Scribe-1 Herbal-A Anti-Co-Occurrence Grid (exp207)</text>
+  <text x="40" y="319" class="val" style="font-size:8.0px;fill:#059669">MS408 Anti-CoOc z=+4.96 (p=0.002) vs Macer z=+0.86 (p=0.22)</text>
+  <text x="40" y="335" class="note" style="font-size:7.4px">Blind Odd-&gt;Even Phi r=+0.3005 (p=6.9e-14) | 100 replicated opposition pairs</text>
+  <text x="128" y="362" text-anchor="end" class="val" style="font-size:7.9px;fill:#0f172a">cth &lt;-&gt; kc</text>
+  <rect x="136" y="353" width="105.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="247.0" y="362" class="axis" style="font-size:7.4px">phi=-0.375 (Odd -0.33, Even -0.42)</text>
+  <text x="128" y="385" text-anchor="end" class="val" style="font-size:7.9px;fill:#0f172a">qo &lt;-&gt; ckh</text>
+  <rect x="136" y="376" width="95.2" height="10" rx="2" fill="#dc2626"/>
+  <text x="237.2" y="385" class="axis" style="font-size:7.4px">phi=-0.340 (Odd -0.34, Even -0.38)</text>
+  <text x="128" y="408" text-anchor="end" class="val" style="font-size:7.9px;fill:#0f172a">qok &lt;-&gt; or</text>
+  <rect x="136" y="399" width="87.6" height="10" rx="2" fill="#dc2626"/>
+  <text x="229.6" y="408" class="axis" style="font-size:7.4px">phi=-0.313 (Odd -0.30, Even -0.31)</text>
+  <text x="128" y="431" text-anchor="end" class="val" style="font-size:7.9px;fill:#0f172a">he &lt;-&gt; otc</text>
+  <rect x="136" y="422" width="80.9" height="10" rx="2" fill="#dc2626"/>
+  <text x="222.9" y="431" class="axis" style="font-size:7.4px">phi=-0.289 (Odd -0.21, Even -0.38)</text>
+  <text x="128" y="454" text-anchor="end" class="val" style="font-size:7.9px;fill:#0f172a">ol &lt;-&gt; sa</text>
+  <rect x="136" y="445" width="80.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="222.4" y="454" class="axis" style="font-size:7.4px">phi=-0.287 (Odd -0.11, Even -0.46)</text>
+  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="84" class="subtitle">C. Known-Plaintext Crib Phase-Transition Frontier (exp208)</text>
+  <text x="482" y="102" class="note" style="font-size:7.5px">Unanchored Remaining-Word Top-1% on Slot-Inflected Encrypted Macer (Top-30)</text>
+  <text x="482" y="136" class="val" style="font-size:8.3px;fill:#0f172a">k= 0</text>
+  <rect x="524" y="122" width="4.0" height="8" rx="2" fill="#059669"/>
+  <rect x="524" y="132" width="4.0" height="8" rx="2" fill="#2563eb"/>
+  <rect x="524" y="142" width="4.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="534.0" y="135" class="val" style="font-size:7.4px">Hub 0.0% | Rnd 0.0% | Frq 0.0%</text>
+  <text x="482" y="184" class="val" style="font-size:8.3px;fill:#0f172a">k= 3</text>
+  <rect x="524" y="170" width="46.2" height="8" rx="2" fill="#059669"/>
+  <rect x="524" y="180" width="25.9" height="8" rx="2" fill="#2563eb"/>
+  <rect x="524" y="190" width="9.2" height="8" rx="2" fill="#94a3b8"/>
+  <text x="576.2" y="183" class="val" style="font-size:7.4px">Hub 25.0% | Rnd 14.0% | Frq 5.0%</text>
+  <text x="482" y="232" class="val" style="font-size:8.3px;fill:#0f172a">k= 5</text>
+  <rect x="524" y="218" width="30.8" height="8" rx="2" fill="#059669"/>
+  <rect x="524" y="228" width="34.9" height="8" rx="2" fill="#2563eb"/>
+  <rect x="524" y="238" width="20.6" height="8" rx="2" fill="#94a3b8"/>
+  <text x="564.9" y="231" class="val" style="font-size:7.4px">Hub 16.7% | Rnd 18.9% | Frq 11.1%</text>
+  <text x="482" y="280" class="val" style="font-size:8.3px;fill:#0f172a">k=10</text>
+  <rect x="524" y="266" width="56.9" height="8" rx="2" fill="#059669"/>
+  <rect x="524" y="276" width="56.9" height="8" rx="2" fill="#2563eb"/>
+  <rect x="524" y="286" width="42.7" height="8" rx="2" fill="#94a3b8"/>
+  <text x="586.9" y="279" class="val" style="font-size:7.4px">Hub 30.8% | Rnd 30.8% | Frq 23.1%</text>
+  <text x="482" y="328" class="val" style="font-size:8.3px;fill:#0f172a">k=15</text>
+  <rect x="524" y="314" width="115.6" height="8" rx="2" fill="#059669"/>
+  <rect x="524" y="324" width="64.8" height="8" rx="2" fill="#2563eb"/>
+  <rect x="524" y="334" width="46.2" height="8" rx="2" fill="#94a3b8"/>
+  <text x="645.6" y="327" class="val" style="font-size:7.4px">Hub 62.5% | Rnd 35.0% | Frq 25.0%</text>
+  <text x="482" y="376" class="val" style="font-size:8.3px;fill:#0f172a">k=20</text>
+  <rect x="524" y="362" width="185.0" height="8" rx="2" fill="#059669"/>
+  <rect x="524" y="372" width="43.2" height="8" rx="2" fill="#2563eb"/>
+  <rect x="524" y="382" width="4.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="715.0" y="375" class="val" style="font-size:7.4px">Hub 100.0% | Rnd 23.3% | Frq 0.0%</text>
+  <line x1="480" y1="422" x2="882" y2="422" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="442" class="val" style="font-size:8.0px;fill:#059669">Green = PMI-Hub Anchors (k=15: 62.5% Top-1, 100% Top-5!)</text>
+  <text x="482" y="459" class="axis" style="font-size:7.6px;fill:#1e293b">Blue = Random Anchors (35.0%) | Gray = Top-Freq Anchors (25.0%)</text>
+  <text x="482" y="476" class="note" style="font-size:7.3px">Cracking PMI-Hub bridge stems gives ~2x decipherment leverage over random cribs.</text>
+  <text x="28" y="505" class="note">Fig. 55: Scribe-1 Herbal-A encodes sharp blind-replicated binary opposition axes (Exp207), while 15 PMI-Hub cribs trigger a 62.5% Top-1 / 100% Top-5 avalanche (Exp208).</text>
+</svg>

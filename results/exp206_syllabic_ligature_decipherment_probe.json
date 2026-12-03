@@ -1,0 +1,47 @@
+{
+  "experiment": "Exp206_Syllabic_Ligature_Block_Decipherment_Probe",
+  "unit_granularity_comparison": {
+    "MS408_EVA_Ligature_Blocks": {
+      "n_words": 10000,
+      "n_unique_units": 54,
+      "mean_units_per_word": 2.754,
+      "within_word_H2_bits": 3.868
+    },
+    "Macer_Latin_Syllables": {
+      "n_words": 10000,
+      "n_unique_units": 1097,
+      "mean_units_per_word": 2.253,
+      "within_word_H2_bits": 3.265
+    },
+    "Old_Italian_Syllables": {
+      "n_words": 10000,
+      "n_unique_units": 1022,
+      "mean_units_per_word": 1.633,
+      "within_word_H2_bits": 3.205
+    }
+  },
+  "zodiac_syllabic_lofo_attack": {
+    "Positive_Control_Syllable_Encrypted_Latin": {
+      "lofo_syllable_acc": 0.0833,
+      "null_mean": 0.1171,
+      "lofo_z": -1.019,
+      "lofo_perm_p": 0.83633
+    },
+    "MS408_Zodiac_EVA_Blocks_vs_Latin_Months": {
+      "lofo_syllable_acc": 0.0833,
+      "null_mean": 0.1238,
+      "lofo_z": -0.878,
+      "lofo_perm_p": 0.86314
+    }
+  },
+  "headline_metrics": {
+    "ms408_blocks_per_word": 2.754,
+    "macer_syllables_per_word": 2.253,
+    "ms408_block_H2_bits": 3.868,
+    "macer_syllable_H2_bits": 3.265,
+    "posctrl_syllabic_lofo_acc": 0.0833,
+    "posctrl_syllabic_lofo_p": 0.83633,
+    "ms408_syllabic_lofo_acc": 0.0833,
+    "ms408_syllabic_lofo_p": 0.86314
+  }
+}

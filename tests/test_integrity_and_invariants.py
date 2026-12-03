@@ -272,6 +272,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig52_exp197_199_paradox_solver_sinkhorn_and_decipherment_paradigms.svg",
             "figures/fig53_exp200_202_decipherment_qap_zodiac_cribs_and_hps_dossier.svg",
             "figures/fig54_exp203_205_zodiac_lofo_4cue_solver_and_hps_visual_audit.svg",
+            "figures/fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -332,6 +333,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig52_exp197_199_paradox_solver_sinkhorn_and_decipherment_paradigms.svg",
             "figures/fig53_exp200_202_decipherment_qap_zodiac_cribs_and_hps_dossier.svg",
             "figures/fig54_exp203_205_zodiac_lofo_4cue_solver_and_hps_visual_audit.svg",
+            "figures/fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1092,6 +1094,13 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertLess(r204["headline_metrics"]["ms408_macer_consistency_p"], 0.01)
         r205 = json.loads((ROOT / "results/exp205_hps_top25_visual_botanical_alignment.json").read_text(encoding="utf-8"))
         self.assertEqual(r205["headline_metrics"]["n_surviving_bh_fdr_005"], 0)
+        r206 = json.loads((ROOT / "results/exp206_syllabic_ligature_decipherment_probe.json").read_text(encoding="utf-8"))
+        self.assertGreater(r206["headline_metrics"]["ms408_blocks_per_word"], 2.0)
+        r207 = json.loads((ROOT / "results/exp207_galenic_humoral_antipmi_grid.json").read_text(encoding="utf-8"))
+        self.assertGreater(r207["headline_metrics"]["ms408_anti_cooc_z"], 3.0)
+        self.assertGreater(r207["headline_metrics"]["ms408_odd_even_phi_r"], 0.2)
+        r208 = json.loads((ROOT / "results/exp208_multicue_crib_phase_transition.json").read_text(encoding="utf-8"))
+        self.assertGreater(r208["headline_metrics"]["k15_pmihub_unanchored_top1_pct"], 50.0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

@@ -1,0 +1,105 @@
+{
+  "experiment": "Exp207_Galenic_Humoral_AntiCoOccurrence_Grid_Audit",
+  "n_scribe1_herbal_folios": 95,
+  "n_informative_peeled_cores": 35,
+  "ms408_scribe1_herbal_anti_cooc": {
+    "neg_phi_energy": 0.00765,
+    "null_mean_energy": 0.0053,
+    "anti_cooc_z": 4.965,
+    "anti_cooc_perm_p": 0.002,
+    "n_strong_anti_pairs_lt_m020": 35
+  },
+  "ms408_blind_odd_even_phi_replication": {
+    "spearman_r": 0.3005,
+    "analytic_p": 6.907e-14,
+    "n_pairs_negative_in_both_odd_and_even": 100
+  },
+  "macer_floridus_reference_anti_cooc": {
+    "neg_phi_energy": 0.00563,
+    "null_mean_energy": 0.00522,
+    "anti_cooc_z": 0.857,
+    "anti_cooc_perm_p": 0.22156,
+    "n_strong_anti_pairs_lt_m020": 5
+  },
+  "top10_blind_replicated_opposition_pairs": [
+    {
+      "core_A": "cth",
+      "core_B": "kc",
+      "phi_all": -0.375,
+      "phi_odd": -0.334,
+      "phi_even": -0.422
+    },
+    {
+      "core_A": "qo",
+      "core_B": "ckh",
+      "phi_all": -0.34,
+      "phi_odd": -0.342,
+      "phi_even": -0.375
+    },
+    {
+      "core_A": "qok",
+      "core_B": "or",
+      "phi_all": -0.313,
+      "phi_odd": -0.296,
+      "phi_even": -0.308
+    },
+    {
+      "core_A": "he",
+      "core_B": "otc",
+      "phi_all": -0.289,
+      "phi_odd": -0.208,
+      "phi_even": -0.378
+    },
+    {
+      "core_A": "ol",
+      "core_B": "sa",
+      "phi_all": -0.287,
+      "phi_odd": -0.108,
+      "phi_even": -0.456
+    },
+    {
+      "core_A": "ct",
+      "core_B": "os",
+      "phi_all": -0.285,
+      "phi_odd": -0.101,
+      "phi_even": -0.481
+    },
+    {
+      "core_A": "qo",
+      "core_B": "os",
+      "phi_all": -0.275,
+      "phi_odd": -0.123,
+      "phi_even": -0.443
+    },
+    {
+      "core_A": "do",
+      "core_B": "eo",
+      "phi_all": -0.273,
+      "phi_odd": -0.282,
+      "phi_even": -0.264
+    },
+    {
+      "core_A": "che",
+      "core_B": "yk",
+      "phi_all": -0.272,
+      "phi_odd": -0.293,
+      "phi_even": -0.251
+    },
+    {
+      "core_A": "cth",
+      "core_B": "qo",
+      "phi_all": -0.267,
+      "phi_odd": -0.268,
+      "phi_even": -0.273
+    }
+  ],
+  "headline_metrics": {
+    "ms408_anti_cooc_z": 4.965,
+    "ms408_anti_cooc_p": 0.002,
+    "macer_anti_cooc_z": 0.857,
+    "macer_anti_cooc_p": 0.22156,
+    "ms408_odd_even_phi_r": 0.3005,
+    "ms408_odd_even_phi_p": 6.907e-14,
+    "n_replicated_opposition_pairs": 100
+  }
+}
