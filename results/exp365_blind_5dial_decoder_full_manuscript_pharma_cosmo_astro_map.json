@@ -1,0 +1,601 @@
+{
+  "experiment": "Exp365",
+  "partA_unmapped_sections_blind_3domain_projection": {
+    "n_unmapped_folios_projected": 65,
+    "assignment_by_section": {
+      "Pharma": {
+        "Herbal-A": 8,
+        "Q20-Recipes": 8
+      },
+      "Herbal-B": {
+        "Q20-Recipes": 31,
+        "Balneo": 1
+      },
+      "Cosmo": {
+        "Herbal-A": 3,
+        "Q20-Recipes": 7
+      },
+      "Astro": {
+        "Q20-Recipes": 6,
+        "Herbal-A": 1
+      }
+    },
+    "currierA_to_HerbalA_vs_currierB_to_BQ20": {
+      "A_to_HerbalA": "8/16",
+      "B_to_Balneo_or_Q20": "35/35",
+      "odds_ratio": 999.0,
+      "fisher_p": 2.021159990360622e-05
+    }
+  },
+  "partB_7section_zodiac_solstice_polarity_map": {
+    "kruskal_stat": 94.41,
+    "kruskal_p": 3.660951563801011e-18,
+    "pharma_warmer_than_balneo_mw_p": 0.1643235378969895,
+    "sections_ranked_warm_to_cold": [
+      {
+        "section": "Herbal-A",
+        "n_folios": 95,
+        "mean_pre_minus_post_llr": 0.2082,
+        "median_pre_minus_post_llr": 0.3013
+      },
+      {
+        "section": "Cosmo",
+        "n_folios": 10,
+        "mean_pre_minus_post_llr": 0.1653,
+        "median_pre_minus_post_llr": -0.077
+      },
+      {
+        "section": "Herbal-B",
+        "n_folios": 32,
+        "mean_pre_minus_post_llr": -0.311,
+        "median_pre_minus_post_llr": -0.279
+      },
+      {
+        "section": "Q20-Recipes",
+        "n_folios": 23,
+        "mean_pre_minus_post_llr": -0.4851,
+        "median_pre_minus_post_llr": -0.4771
+      },
+      {
+        "section": "Pharma",
+        "n_folios": 16,
+        "mean_pre_minus_post_llr": -0.5999,
+        "median_pre_minus_post_llr": -0.6588
+      },
+      {
+        "section": "Astro",
+        "n_folios": 7,
+        "mean_pre_minus_post_llr": -0.6469,
+        "median_pre_minus_post_llr": -1.0091
+      },
+      {
+        "section": "Balneo",
+        "n_folios": 19,
+        "mean_pre_minus_post_llr": -0.7297,
+        "median_pre_minus_post_llr": -0.7712
+      }
+    ]
+  },
+  "unmapped_folio_projections": [
+    {
+      "folio": "f100r",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 88,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": -1.1007
+    },
+    {
+      "folio": "f100v",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 78,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": -0.6316
+    },
+    {
+      "folio": "f101r",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 225,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": -0.3355
+    },
+    {
+      "folio": "f101v",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 182,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": -0.3848
+    },
+    {
+      "folio": "f102r1",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 102,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.7315
+    },
+    {
+      "folio": "f102r2",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 135,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.6781
+    },
+    {
+      "folio": "f102v1",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 117,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -1.1138
+    },
+    {
+      "folio": "f102v2",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 165,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.7072
+    },
+    {
+      "folio": "f26r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 89,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.7096
+    },
+    {
+      "folio": "f26v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 92,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -1.0834
+    },
+    {
+      "folio": "f31r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 101,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -1.3184
+    },
+    {
+      "folio": "f31v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 110,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.6576
+    },
+    {
+      "folio": "f33r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 74,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 0.1298
+    },
+    {
+      "folio": "f33v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 114,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 0.6663
+    },
+    {
+      "folio": "f34r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 149,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.0736
+    },
+    {
+      "folio": "f34v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 117,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.3986
+    },
+    {
+      "folio": "f39r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 157,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.0709
+    },
+    {
+      "folio": "f39v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 146,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 0.3453
+    },
+    {
+      "folio": "f40r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 102,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 0.4382
+    },
+    {
+      "folio": "f40v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 105,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.0373
+    },
+    {
+      "folio": "f41r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 97,
+      "predicted_3domain": "Balneo",
+      "zodiac_pre_minus_post_llr": -1.8029
+    },
+    {
+      "folio": "f41v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 65,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -1.1118
+    },
+    {
+      "folio": "f43r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 153,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.4918
+    },
+    {
+      "folio": "f43v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 151,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.6091
+    },
+    {
+      "folio": "f46r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 162,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.35
+    },
+    {
+      "folio": "f46v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 110,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.3034
+    },
+    {
+      "folio": "f48r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 88,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.7497
+    },
+    {
+      "folio": "f48v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 128,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.2546
+    },
+    {
+      "folio": "f50r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 93,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 0.0003
+    },
+    {
+      "folio": "f50v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 100,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.5881
+    },
+    {
+      "folio": "f55r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 122,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 0.3289
+    },
+    {
+      "folio": "f55v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 104,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 0.3794
+    },
+    {
+      "folio": "f57r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 87,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.9327
+    },
+    {
+      "folio": "f57v",
+      "section": "Cosmo",
+      "currier_lang": "?",
+      "n_tokens": 169,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": 1.2736
+    },
+    {
+      "folio": "f66v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 114,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.713
+    },
+    {
+      "folio": "f67r1",
+      "section": "Astro",
+      "currier_lang": "?",
+      "n_tokens": 150,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 0.071
+    },
+    {
+      "folio": "f67r2",
+      "section": "Astro",
+      "currier_lang": "?",
+      "n_tokens": 126,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": 0.4668
+    },
+    {
+      "folio": "f67v2",
+      "section": "Cosmo",
+      "currier_lang": "?",
+      "n_tokens": 33,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 1.2709
+    },
+    {
+      "folio": "f68r1",
+      "section": "Astro",
+      "currier_lang": "?",
+      "n_tokens": 35,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -1.0402
+    },
+    {
+      "folio": "f68r2",
+      "section": "Astro",
+      "currier_lang": "?",
+      "n_tokens": 56,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -1.0496
+    },
+    {
+      "folio": "f68r3",
+      "section": "Astro",
+      "currier_lang": "?",
+      "n_tokens": 47,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -1.0835
+    },
+    {
+      "folio": "f68v1",
+      "section": "Astro",
+      "currier_lang": "?",
+      "n_tokens": 77,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.8839
+    },
+    {
+      "folio": "f68v2",
+      "section": "Astro",
+      "currier_lang": "?",
+      "n_tokens": 77,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -1.0091
+    },
+    {
+      "folio": "f68v3",
+      "section": "Cosmo",
+      "currier_lang": "?",
+      "n_tokens": 120,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": -0.3835
+    },
+    {
+      "folio": "f69r",
+      "section": "Cosmo",
+      "currier_lang": "?",
+      "n_tokens": 44,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.192
+    },
+    {
+      "folio": "f69v",
+      "section": "Cosmo",
+      "currier_lang": "?",
+      "n_tokens": 103,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": 0.0003
+    },
+    {
+      "folio": "f70r1",
+      "section": "Cosmo",
+      "currier_lang": "?",
+      "n_tokens": 86,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.1882
+    },
+    {
+      "folio": "f70r2",
+      "section": "Cosmo",
+      "currier_lang": "?",
+      "n_tokens": 246,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 0.3017
+    },
+    {
+      "folio": "f85r2",
+      "section": "Cosmo",
+      "currier_lang": "B",
+      "n_tokens": 155,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 0.1142
+    },
+    {
+      "folio": "f86v3",
+      "section": "Cosmo",
+      "currier_lang": "B",
+      "n_tokens": 278,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.3897
+    },
+    {
+      "folio": "f86v4",
+      "section": "Cosmo",
+      "currier_lang": "B",
+      "n_tokens": 187,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.1543
+    },
+    {
+      "folio": "f88r",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 134,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": -0.6452
+    },
+    {
+      "folio": "f88v",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 131,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -1.0373
+    },
+    {
+      "folio": "f89r1",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 125,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": -0.1418
+    },
+    {
+      "folio": "f89r2",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 211,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.6723
+    },
+    {
+      "folio": "f89v1",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 145,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": -0.0866
+    },
+    {
+      "folio": "f89v2",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 164,
+      "predicted_3domain": "Herbal-A",
+      "zodiac_pre_minus_post_llr": 0.0296
+    },
+    {
+      "folio": "f94r",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 79,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.0067
+    },
+    {
+      "folio": "f94v",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 97,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.0715
+    },
+    {
+      "folio": "f95r1",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 101,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.3557
+    },
+    {
+      "folio": "f95r2",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 79,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.001
+    },
+    {
+      "folio": "f95v1",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 116,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.0306
+    },
+    {
+      "folio": "f95v2",
+      "section": "Herbal-B",
+      "currier_lang": "B",
+      "n_tokens": 60,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": 0.4808
+    },
+    {
+      "folio": "f99r",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 158,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.7696
+    },
+    {
+      "folio": "f99v",
+      "section": "Pharma",
+      "currier_lang": "A",
+      "n_tokens": 146,
+      "predicted_3domain": "Q20-Recipes",
+      "zodiac_pre_minus_post_llr": -0.5915
+    }
+  ]
+}

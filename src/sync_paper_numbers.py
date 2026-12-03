@@ -240,6 +240,9 @@ def sync_paper_numbers() -> Path:
     r360 = load("exp360_360exp_milestone_5dial_compositional_independence_and_capacity.json")
     r361 = load("exp361_compositional_5dial_structural_decoding_of_real_pages.json")
     r362 = load("exp362_residual_semantic_information_beyond_5dials_stress_test.json")
+    r363 = load("exp363_folio_level_6th_layer_causal_sufficiency_across_all_sections.json")
+    r364 = load("exp364_f57v_4ring_wheel_vs_5dial_orthogonality_and_slot_mapping.json")
+    r365 = load("exp365_blind_5dial_decoder_full_manuscript_pharma_cosmo_astro_map.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -559,6 +562,10 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpThreeSixOneDomAcc}}{{{r361['partA_blind_4task_compositional_5dial_decoder']['task1_blind_even_folio_3domain_accuracy']*100:.1f}\\%}}",
         f"\\newcommand{{\\ExpThreeSixOneZoneAuroc}}{{{r361['partA_blind_4task_compositional_5dial_decoder']['task2_blind_even_q20_start_vs_end_auroc']:.4f}}}",
         f"\\newcommand{{\\ExpThreeSixTwoQTwoExpPct}}{{{r362['Q20_280_paragraphs_causal_5slot_sufficiency']['pct_echo_explained_by_5slot_alone']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpThreeSixThreeHaRareP}}{{{r363['sections']['Herbal-A']['df20_rare_emp_p_6th_layer']:.3f}}}",
+        f"\\newcommand{{\\ExpThreeSixThreeBalRareP}}{{{r363['sections']['Balneo']['df20_rare_emp_p_6th_layer']:.4f}}}",
+        f"\\newcommand{{\\ExpThreeSixFourWheelIndep}}{{{r364['partB_wheel_simulation_vs_ms408_and_latin']['Sim2_4Ring_Wheel_with_RFS_Coupling']['independence_ratio']*100:.1f}\\%}}",
+        f"\\newcommand{{\\ExpThreeSixFiveKwStat}}{{{r365['partB_7section_zodiac_solstice_polarity_map']['kruskal_stat']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

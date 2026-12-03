@@ -1,0 +1,140 @@
+{
+  "experiment": "Exp364",
+  "n_f57v_rings_analyzed": 4,
+  "partA_f57v_rings_vs_5dials_coverage": [
+    {
+      "ring_idx": 1,
+      "line_id": "2",
+      "n_unique_chars": 20,
+      "dials": {
+        "P": {
+          "weighted_char_coverage_pct": 100.0,
+          "char_jaccard": 0.55
+        },
+        "G": {
+          "weighted_char_coverage_pct": 100.0,
+          "char_jaccard": 0.2
+        },
+        "V": {
+          "weighted_char_coverage_pct": 100.0,
+          "char_jaccard": 0.15
+        },
+        "RF": {
+          "weighted_char_coverage_pct": 99.86,
+          "char_jaccard": 0.56
+        },
+        "S": {
+          "weighted_char_coverage_pct": 100.0,
+          "char_jaccard": 0.6
+        }
+      }
+    },
+    {
+      "ring_idx": 2,
+      "line_id": "3",
+      "n_unique_chars": 14,
+      "dials": {
+        "P": {
+          "weighted_char_coverage_pct": 59.67,
+          "char_jaccard": 0.471
+        },
+        "G": {
+          "weighted_char_coverage_pct": 100.0,
+          "char_jaccard": 0.286
+        },
+        "V": {
+          "weighted_char_coverage_pct": 47.34,
+          "char_jaccard": 0.062
+        },
+        "RF": {
+          "weighted_char_coverage_pct": 54.43,
+          "char_jaccard": 0.375
+        },
+        "S": {
+          "weighted_char_coverage_pct": 66.9,
+          "char_jaccard": 0.368
+        }
+      }
+    },
+    {
+      "ring_idx": 3,
+      "line_id": "4",
+      "n_unique_chars": 17,
+      "dials": {
+        "P": {
+          "weighted_char_coverage_pct": 86.12,
+          "char_jaccard": 0.474
+        },
+        "G": {
+          "weighted_char_coverage_pct": 92.17,
+          "char_jaccard": 0.167
+        },
+        "V": {
+          "weighted_char_coverage_pct": 100.0,
+          "char_jaccard": 0.176
+        },
+        "RF": {
+          "weighted_char_coverage_pct": 99.52,
+          "char_jaccard": 0.565
+        },
+        "S": {
+          "weighted_char_coverage_pct": 98.56,
+          "char_jaccard": 0.526
+        }
+      }
+    },
+    {
+      "ring_idx": 4,
+      "line_id": "5",
+      "n_unique_chars": 18,
+      "dials": {
+        "P": {
+          "weighted_char_coverage_pct": 86.12,
+          "char_jaccard": 0.45
+        },
+        "G": {
+          "weighted_char_coverage_pct": 92.17,
+          "char_jaccard": 0.158
+        },
+        "V": {
+          "weighted_char_coverage_pct": 100.0,
+          "char_jaccard": 0.167
+        },
+        "RF": {
+          "weighted_char_coverage_pct": 99.85,
+          "char_jaccard": 0.609
+        },
+        "S": {
+          "weighted_char_coverage_pct": 99.85,
+          "char_jaccard": 0.579
+        }
+      }
+    }
+  ],
+  "partB_wheel_simulation_vs_ms408_and_latin": {
+    "Sim1_5Ring_StrictlyIndependent": {
+      "joint_H_bits": 13.1887,
+      "sum_H_bits": 13.8487,
+      "independence_ratio": 0.9523,
+      "mean_pairwise_nmi": 0.001
+    },
+    "Sim2_4Ring_Wheel_with_RFS_Coupling": {
+      "joint_H_bits": 12.2552,
+      "sum_H_bits": 13.8726,
+      "independence_ratio": 0.8834,
+      "mean_pairwise_nmi": 0.0374
+    },
+    "MS408_Observed": {
+      "joint_H_bits": 9.404,
+      "sum_H_bits": 13.9041,
+      "independence_ratio": 0.6763,
+      "mean_pairwise_nmi": 0.2308
+    },
+    "Latin_Apicius_Observed": {
+      "joint_H_bits": 8.8681,
+      "sum_H_bits": 21.4459,
+      "independence_ratio": 0.4135,
+      "mean_pairwise_nmi": 0.4433
+    }
+  }
+}

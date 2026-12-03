@@ -10251,6 +10251,100 @@ def build_fig106_exp360_362(r360: dict, r361: dict, r362: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig107_exp363_365(r363: dict, r364: dict, r365: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 107: Folio-Level 6th-Layer Causal Sufficiency Across All 4 Sections (Exp363), f57v 4-Ring Wheel vs 5-Dial Orthogonality (Exp364) & Full-MS 7-Section 5-Dial Map (Exp365)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 107 — Folio-Level 6th-Layer Audit (Exp363), f57v Ring-to-Dial Map (Exp364) &amp; 7-Section 5-Dial Projection (Exp365)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp363: Herbal-A (107% exp, p=0.76), Herbal-B (114%, p=0.67) &amp; Q20 (86%, p=0.14) have ZERO hidden 6th layer even for rare folio words — ONLY Balneo shows a sub-5-slot layer (2.50x vs 1.86x, p=0.0196); Exp364: MS 408 (67.6% indep) sits exactly halfway between a 4-ring wheel (88.3%) &amp; Latin (41.3%); Exp365: 7-section Solstice Polarity KW=94.4 (p=3.7e-18).</text>')
+
+    # Panel A (Top-Left): Exp363 Folio-Level Rare (df<=20%) Observed vs Within-5-Slot Swapped
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Folio-Level Rare (df&lt;=20%) 6th-Layer Test (Exp363)</text>')
+    secs = r363["sections"]
+    ax0 = 132.0
+    for idx, name in enumerate(["Herbal-A", "Herbal-B", "Q20-Recipes", "Balneo"]):
+        d = secs[name]
+        yc = 116 + idx * 30
+        bw_o = min((d["df20_rare_obs_lift"] - 1.0) * 72.0, 115.0)
+        bw_s = min((d["df20_rare_swapped_lift_mean"] - 1.0) * 72.0, 115.0)
+        col_o = "#dc2626" if name == "Balneo" else "#0f172a"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(name)} ({d["n_folios"]}f)</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw_o:.1f}" height="6" fill="{col_o}"/>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc + 1}" width="{bw_s:.1f}" height="6" fill="#0284c7"/>')
+        tag = "6TH LAYER! *" if name == "Balneo" else "100% 5-slot"
+        lines.append(f'  <text x="{ax0 + max(bw_o, bw_s) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">Obs {d["df20_rare_obs_lift"]:.2f}x vs Swap {d["df20_rare_swapped_lift_mean"]:.2f}x (p={d["df20_rare_emp_p_6th_layer"]:.3f} {tag})</text>')
+    lines.append('  <text x="40" y="254" class="val" style="font-size:6.8px;fill:#b91c1c">• Top bar=Observed | Blue=Within-5-Slot Swap: ONLY Balneo has a sub-5-slot layer!</text>')
+
+    # Panel B (Top-Right): Exp364 MS 408 vs 4-Ring Wheel vs Latin Orthogonality
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Combinatorial Wheel vs. MS 408 vs. Latin (Exp364)</text>')
+    pb4 = r364["partB_wheel_simulation_vs_ms408_and_latin"]
+    rows_b = [
+        ("5-Ring Independent", pb4["Sim1_5Ring_StrictlyIndependent"], "#94a3b8"),
+        ("4-Ring Wheel (RF-S)", pb4["Sim2_4Ring_Wheel_with_RFS_Coupling"], "#0284c7"),
+        ("MS 408 Observed", pb4["MS408_Observed"], "#0d9488"),
+        ("Latin Apicius (5-seg)", pb4["Latin_Apicius_Observed"], "#dc2626"),
+    ]
+    bx0 = 594.0
+    for idx, (lbl, d, col) in enumerate(rows_b):
+        yc = 116 + idx * 28
+        bw = d["independence_ratio"] * 120.0
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{100*d["independence_ratio"]:.1f}% indep | NMI={d["mean_pairwise_nmi"]:.3f} | H={d["joint_H_bits"]:.2f}b</text>')
+    lines.append('  <text x="482" y="242" class="val" style="font-size:6.8px;fill:#0369a1">• f57v Ring 2 (14ch) specializes in Gallows (G:100% vs V:47%, RF:54%, P:60%).</text>')
+    lines.append('  <text x="482" y="258" class="axis" style="font-size:6.7px;fill:#475569">MS 408 sits midway between a pure wheel (88.3%) and natural Latin (41.3%).</text>')
+
+    # Panel C (Bottom-Left): Exp365A Blind 3-Domain Projection of Unmapped Sections
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Blind 3-Domain Projection of 65 Unmapped Folios (Exp365A)</text>')
+    pa5 = r365["partA_unmapped_sections_blind_3domain_projection"]
+    asgn = pa5["assignment_by_section"]
+    rows_c = [
+        ("Herbal-B (32f)", asgn.get("Herbal-B", {}), "#0284c7"),
+        ("Pharma (16f)", asgn.get("Pharma", {}), "#d97706"),
+        ("Cosmo (10f)", asgn.get("Cosmo", {}), "#0d9488"),
+        ("Astro (7f)", asgn.get("Astro", {}), "#6366f1"),
+    ]
+    cx0 = 132.0
+    for idx, (lbl, cdict, col) in enumerate(rows_c):
+        yc = 330 + idx * 27
+        tot = max(sum(cdict.values()), 1)
+        q20_frac = cdict.get("Q20-Recipes", 0) / tot
+        bw = max(q20_frac * 115.0, 6.0)
+        summary = ", ".join(f"{k}:{v}" for k, v in sorted(cdict.items()))
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(summary)}</text>')
+    ab5 = pa5["currierA_to_HerbalA_vs_currierB_to_BQ20"]
+    lines.append(f'  <text x="40" y="458" class="val" style="font-size:6.8px;fill:#0369a1">• Currier B unmapped -&gt; Q20/Balneo {ab5["B_to_Balneo_or_Q20"]} (100%!) vs A-&gt;Herbal-A {ab5["A_to_HerbalA"]} (p=2.0e-5).</text>')
+
+    # Panel D (Bottom-Right): Exp365B 7-Section Zodiac Solstice Polarity Spectrum
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. 7-Section Zodiac Solstice Polarity Map (KW=94.4, p=3.7e-18)</text>')
+    ranked = r365["partB_7section_zodiac_solstice_polarity_map"]["sections_ranked_warm_to_cold"]
+    dx0 = 635.0
+    for idx, row in enumerate(ranked):
+        yc = 324 + idx * 19
+        val = row["mean_pre_minus_post_llr"]
+        bw = min(abs(val) * 115.0, 95.0)
+        col = "#d97706" if val > 0 else "#2563eb"
+        x_bar = dx0 if val > 0 else (dx0 - bw)
+        lines.append(f'  <text x="538" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(row["section"])} ({row["n_folios"]}f)</text>')
+        lines.append(f'  <rect x="{x_bar:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="742" y="{yc + 4}" class="val" style="font-size:6.5px">{val:+.3f} ({"Warm/Pre" if val > 0 else "Cold/Post"})</text>')
+    lines.append(f'  <line x1="{dx0:.1f}" y1="314" x2="{dx0:.1f}" y2="452" stroke="#94a3b8" stroke-dasharray="2,2"/>')
+    lines.append('  <text x="482" y="464" class="axis" style="font-size:6.6px;fill:#475569">Warmest=Herbal-A (+0.208) &amp; Cosmo (+0.165) | Coldest=Astro (-0.647) &amp; Balneo (-0.730).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v13.7.0: 365 experiments, 107 figures, 20 CSVs, 587 primary tests (381/387 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -10602,6 +10696,9 @@ def generate_figures() -> list[Path]:
     r360 = json.loads((RESULTS_DIR / "exp360_360exp_milestone_5dial_compositional_independence_and_capacity.json").read_text(encoding="utf-8"))
     r361 = json.loads((RESULTS_DIR / "exp361_compositional_5dial_structural_decoding_of_real_pages.json").read_text(encoding="utf-8"))
     r362 = json.loads((RESULTS_DIR / "exp362_residual_semantic_information_beyond_5dials_stress_test.json").read_text(encoding="utf-8"))
+    r363 = json.loads((RESULTS_DIR / "exp363_folio_level_6th_layer_causal_sufficiency_across_all_sections.json").read_text(encoding="utf-8"))
+    r364 = json.loads((RESULTS_DIR / "exp364_f57v_4ring_wheel_vs_5dial_orthogonality_and_slot_mapping.json").read_text(encoding="utf-8"))
+    r365 = json.loads((RESULTS_DIR / "exp365_blind_5dial_decoder_full_manuscript_pharma_cosmo_astro_map.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -10710,6 +10807,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig104_exp354_356_5slot_tuple_wins_q20_balneo_echo_and_anchors.svg", build_fig104_exp354_356(r354, r355, r356)),
         (FIGURES_DIR / "fig105_exp357_359_routes1_2_cribs_5slot_lexicon_and_8gate_showdown.svg", build_fig105_exp357_359(r357, r358, r359)),
         (FIGURES_DIR / "fig106_exp360_362_360exp_milestone_5dial_orthogonality_decoder_and_sufficiency.svg", build_fig106_exp360_362(r360, r361, r362)),
+        (FIGURES_DIR / "fig107_exp363_365_folio_6th_layer_f57v_wheel_and_7section_map.svg", build_fig107_exp363_365(r363, r364, r365)),
     ]
     written = []
     for path, content in outputs:

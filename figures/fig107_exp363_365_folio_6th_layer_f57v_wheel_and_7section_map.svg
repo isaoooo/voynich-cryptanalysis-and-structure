@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 107: Folio-Level 6th-Layer Causal Sufficiency Across All 4 Sections (Exp363), f57v 4-Ring Wheel vs 5-Dial Orthogonality (Exp364) &amp; Full-MS 7-Section 5-Dial Map (Exp365)">
+  <title>Figure 107: Folio-Level 6th-Layer Causal Sufficiency Across All 4 Sections (Exp363), f57v 4-Ring Wheel vs 5-Dial Orthogonality (Exp364) &amp; Full-MS 7-Section 5-Dial Map (Exp365)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 107 — Folio-Level 6th-Layer Audit (Exp363), f57v Ring-to-Dial Map (Exp364) &amp; 7-Section 5-Dial Projection (Exp365)</text>
+  <text x="28" y="53" class="note">Exp363: Herbal-A (107% exp, p=0.76), Herbal-B (114%, p=0.67) &amp; Q20 (86%, p=0.14) have ZERO hidden 6th layer even for rare folio words — ONLY Balneo shows a sub-5-slot layer (2.50x vs 1.86x, p=0.0196); Exp364: MS 408 (67.6% indep) sits exactly halfway between a 4-ring wheel (88.3%) &amp; Latin (41.3%); Exp365: 7-section Solstice Polarity KW=94.4 (p=3.7e-18).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Folio-Level Rare (df&lt;=20%) 6th-Layer Test (Exp363)</text>
+  <text x="124.0" y="120" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Herbal-A (95f)</text>
+  <rect x="132.0" y="110" width="66.7" height="6" fill="#0f172a"/>
+  <rect x="132.0" y="117" width="71.6" height="6" fill="#0284c7"/>
+  <text x="208.6" y="120" class="val" style="font-size:6.5px">Obs 1.93x vs Swap 2.00x (p=0.765 100% 5-slot)</text>
+  <text x="124.0" y="150" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Herbal-B (32f)</text>
+  <rect x="132.0" y="140" width="40.8" height="6" fill="#0f172a"/>
+  <rect x="132.0" y="147" width="46.4" height="6" fill="#0284c7"/>
+  <text x="183.4" y="150" class="val" style="font-size:6.5px">Obs 1.57x vs Swap 1.64x (p=0.667 100% 5-slot)</text>
+  <text x="124.0" y="180" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Q20-Recipes (23f)</text>
+  <rect x="132.0" y="170" width="87.4" height="6" fill="#0f172a"/>
+  <rect x="132.0" y="177" width="75.4" height="6" fill="#0284c7"/>
+  <text x="224.4" y="180" class="val" style="font-size:6.5px">Obs 2.21x vs Swap 2.05x (p=0.137 100% 5-slot)</text>
+  <text x="124.0" y="210" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Balneo (19f)</text>
+  <rect x="132.0" y="200" width="108.3" height="6" fill="#dc2626"/>
+  <rect x="132.0" y="207" width="62.1" height="6" fill="#0284c7"/>
+  <text x="245.3" y="210" class="val" style="font-size:6.5px">Obs 2.50x vs Swap 1.86x (p=0.020 6TH LAYER! *)</text>
+  <text x="40" y="254" class="val" style="font-size:6.8px;fill:#b91c1c">• Top bar=Observed | Blue=Within-5-Slot Swap: ONLY Balneo has a sub-5-slot layer!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Combinatorial Wheel vs. MS 408 vs. Latin (Exp364)</text>
+  <text x="586.0" y="120" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">5-Ring Independent</text>
+  <rect x="594.0" y="110" width="114.3" height="10" rx="2" fill="#94a3b8"/>
+  <text x="713.3" y="120" class="val" style="font-size:6.6px">95.2% indep | NMI=0.001 | H=13.19b</text>
+  <text x="586.0" y="148" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">4-Ring Wheel (RF-S)</text>
+  <rect x="594.0" y="138" width="106.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="705.0" y="148" class="val" style="font-size:6.6px">88.3% indep | NMI=0.037 | H=12.26b</text>
+  <text x="586.0" y="176" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">MS 408 Observed</text>
+  <rect x="594.0" y="166" width="81.2" height="10" rx="2" fill="#0d9488"/>
+  <text x="680.2" y="176" class="val" style="font-size:6.6px">67.6% indep | NMI=0.231 | H=9.40b</text>
+  <text x="586.0" y="204" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Latin Apicius (5-seg)</text>
+  <rect x="594.0" y="194" width="49.6" height="10" rx="2" fill="#dc2626"/>
+  <text x="648.6" y="204" class="val" style="font-size:6.6px">41.3% indep | NMI=0.443 | H=8.87b</text>
+  <text x="482" y="242" class="val" style="font-size:6.8px;fill:#0369a1">• f57v Ring 2 (14ch) specializes in Gallows (G:100% vs V:47%, RF:54%, P:60%).</text>
+  <text x="482" y="258" class="axis" style="font-size:6.7px;fill:#475569">MS 408 sits midway between a pure wheel (88.3%) and natural Latin (41.3%).</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Blind 3-Domain Projection of 65 Unmapped Folios (Exp365A)</text>
+  <text x="124.0" y="334" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Herbal-B (32f)</text>
+  <rect x="132.0" y="325" width="111.4" height="10" rx="2" fill="#0284c7"/>
+  <text x="249.4" y="334" class="val" style="font-size:6.6px">Balneo:1, Q20-Recipes:31</text>
+  <text x="124.0" y="361" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Pharma (16f)</text>
+  <rect x="132.0" y="352" width="57.5" height="10" rx="2" fill="#d97706"/>
+  <text x="195.5" y="361" class="val" style="font-size:6.6px">Herbal-A:8, Q20-Recipes:8</text>
+  <text x="124.0" y="388" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Cosmo (10f)</text>
+  <rect x="132.0" y="379" width="80.5" height="10" rx="2" fill="#0d9488"/>
+  <text x="218.5" y="388" class="val" style="font-size:6.6px">Herbal-A:3, Q20-Recipes:7</text>
+  <text x="124.0" y="415" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Astro (7f)</text>
+  <rect x="132.0" y="406" width="98.6" height="10" rx="2" fill="#6366f1"/>
+  <text x="236.6" y="415" class="val" style="font-size:6.6px">Herbal-A:1, Q20-Recipes:6</text>
+  <text x="40" y="458" class="val" style="font-size:6.8px;fill:#0369a1">• Currier B unmapped -&gt; Q20/Balneo 35/35 (100%!) vs A-&gt;Herbal-A 8/16 (p=2.0e-5).</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. 7-Section Zodiac Solstice Polarity Map (KW=94.4, p=3.7e-18)</text>
+  <text x="538" y="328" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Herbal-A (95f)</text>
+  <rect x="635.0" y="319" width="23.9" height="8" rx="2" fill="#d97706"/>
+  <text x="742" y="328" class="val" style="font-size:6.5px">+0.208 (Warm/Pre)</text>
+  <text x="538" y="347" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Cosmo (10f)</text>
+  <rect x="635.0" y="338" width="19.0" height="8" rx="2" fill="#d97706"/>
+  <text x="742" y="347" class="val" style="font-size:6.5px">+0.165 (Warm/Pre)</text>
+  <text x="538" y="366" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Herbal-B (32f)</text>
+  <rect x="599.2" y="357" width="35.8" height="8" rx="2" fill="#2563eb"/>
+  <text x="742" y="366" class="val" style="font-size:6.5px">-0.311 (Cold/Post)</text>
+  <text x="538" y="385" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Q20-Recipes (23f)</text>
+  <rect x="579.2" y="376" width="55.8" height="8" rx="2" fill="#2563eb"/>
+  <text x="742" y="385" class="val" style="font-size:6.5px">-0.485 (Cold/Post)</text>
+  <text x="538" y="404" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Pharma (16f)</text>
+  <rect x="566.0" y="395" width="69.0" height="8" rx="2" fill="#2563eb"/>
+  <text x="742" y="404" class="val" style="font-size:6.5px">-0.600 (Cold/Post)</text>
+  <text x="538" y="423" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Astro (7f)</text>
+  <rect x="560.6" y="414" width="74.4" height="8" rx="2" fill="#2563eb"/>
+  <text x="742" y="423" class="val" style="font-size:6.5px">-0.647 (Cold/Post)</text>
+  <text x="538" y="442" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Balneo (19f)</text>
+  <rect x="551.1" y="433" width="83.9" height="8" rx="2" fill="#2563eb"/>
+  <text x="742" y="442" class="val" style="font-size:6.5px">-0.730 (Cold/Post)</text>
+  <line x1="635.0" y1="314" x2="635.0" y2="452" stroke="#94a3b8" stroke-dasharray="2,2"/>
+  <text x="482" y="464" class="axis" style="font-size:6.6px;fill:#475569">Warmest=Herbal-A (+0.208) &amp; Cosmo (+0.165) | Coldest=Astro (-0.647) &amp; Balneo (-0.730).</text>
+  <text x="28" y="498" class="note">v13.7.0: 365 experiments, 107 figures, 20 CSVs, 587 primary tests (381/387 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

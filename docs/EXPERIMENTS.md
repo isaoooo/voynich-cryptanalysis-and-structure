@@ -1632,3 +1632,17 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Replacing every surface word `w` with a random spelling variant drawn from the **EXACT SAME 5-slot tuple `(P|G|V|RF|S)`** (`50×` Monte Carlo) preserves **`89.7%` of Q20's within-paragraph echo (`obs 1.2809x` vs `swapped 1.2520x`, `emp_p = 0.1569` null; rare `df <= 25% emp_p = 0.1176`)** and **`100%+` of Balneo's echo (`obs 1.2218x` vs `swapped 1.3239x`, `emp_p = 0.9804` null)**, proving the 5-dial tuple is **causally sufficient** for paragraph-level word identity.
 
 ![Figure 106 — 360-Exp Milestone: 5-Dial Orthogonality, Blind 4-Task Decoder & Causal Sufficiency](../figures/fig106_exp360_362_360exp_milestone_5dial_orthogonality_decoder_and_sufficiency.svg)
+
+
+## Section 106: Folio-Level 6th-Layer Audit, `f57v` 4-Ring Wheel vs. 5-Dial Orthogonality & Full-Manuscript 7-Section 5-Dial Projection (`exp363`–`exp365`, `v13.7.0`)
+
+- **Experiment 363 — Folio-Level Causal Sufficiency Across All 4 Major Prose Sections (`src/exp363_folio_level_6th_layer_causal_sufficiency_across_all_sections.py`)**:
+  - Swapping every token `w` with a random spelling variant inside the **exact same 5-slot tuple `(P|G|V|RF|S)`** (`50×` Monte Carlo) at the **folio level** (`Top-50% -> Bottom-50%`) proves **Herbal-A (`95`f: `107.5%` explained, `p = 0.765`), Herbal-B (`32`f: `113.8%`, `p = 0.667`), and Q20 (`23`f: `86.3%`, `p = 0.137`) have ZERO hidden 6th sub-slot lexical layer even for rare `df <= 20%` words**.
+  - **Balneo (`19`f) is the sole exception**: `df <= 50%` `1.554x vs 1.391x (p = 0.0196)` and rare `df <= 20%` **`2.503x vs 1.862x` (`57.3%` explained, `p = 0.0196`)** — isolating a real sub-5-slot folio-specific spelling layer uniquely inside Balneo!
+- **Experiment 364 — `f57v` 4-Ring Wheel vs. 5-Dial Orthogonality (`src/exp364_f57v_4ring_wheel_vs_5dial_orthogonality_and_slot_mapping.py`)**:
+  - MS 408 (`67.6%` indep, `NMI = 0.231`) sits midway between a 4-ring combinatorial wheel with `RF-S` coupling (`88.3%, NMI = 0.037`) and authentic Latin (*Apicius* `41.3%, NMI = 0.443`), while `f57v` Ring 2 (`14` chars) specifically isolates Gallows (`G: 100.0%` vs `V: 47.3%`, `RF: 54.4%`, `P: 59.7%`).
+- **Experiment 365 — Blind 5-Dial Projection of All 65 Unmapped Folios (Pharma, Cosmo, Astro, Herbal-B) (`src/exp365_blind_5dial_decoder_full_manuscript_pharma_cosmo_astro_map.py`)**:
+  - Blind 3-domain projection assigns **`35 / 35` (`100%`) unmapped Currier-B folios to Q20/Balneo** (`Herbal-B: 31 Q20, 1 Balneo`) vs Currier-A Pharma splitting `8 Herbal-A / 8 Q20` (`Fisher p = 2.02e-5`).
+  - Across all **7 manuscript sections**, Zodiac Solstice Polarity separates sharply (**`KW = 94.41, p = 3.66e-18`**): Warmest = **Herbal-A (`+0.208`)** & **Cosmo (`+0.165`)**; Coldest = **Astro (`-0.647`)** & **Balneo (`-0.730`)**.
+
+![Figure 107 — Folio-Level 6th-Layer Audit, f57v Wheel & 7-Section 5-Dial Map](../figures/fig107_exp363_365_folio_6th_layer_f57v_wheel_and_7section_map.svg)

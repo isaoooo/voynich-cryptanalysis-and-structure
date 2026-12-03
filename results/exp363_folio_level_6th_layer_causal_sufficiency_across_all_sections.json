@@ -1,0 +1,61 @@
+{
+  "experiment": "Exp363",
+  "sections": {
+    "Herbal-A": {
+      "n_folios": 95,
+      "n_tokens": 7967,
+      "df50_obs_lift": 1.5384,
+      "df50_swapped_lift_mean": 1.5692,
+      "df50_excess_6th_layer": -0.0308,
+      "df50_pct_explained_by_5slot": 105.7,
+      "df50_emp_p_6th_layer": 0.8039,
+      "df20_rare_obs_lift": 1.9261,
+      "df20_rare_swapped_lift_mean": 1.9951,
+      "df20_rare_excess_6th_layer": -0.069,
+      "df20_rare_pct_explained_by_5slot": 107.5,
+      "df20_rare_emp_p_6th_layer": 0.7647
+    },
+    "Herbal-B": {
+      "n_folios": 32,
+      "n_tokens": 3462,
+      "df50_obs_lift": 1.3189,
+      "df50_swapped_lift_mean": 1.3932,
+      "df50_excess_6th_layer": -0.0743,
+      "df50_pct_explained_by_5slot": 123.3,
+      "df50_emp_p_6th_layer": 0.8824,
+      "df20_rare_obs_lift": 1.5665,
+      "df20_rare_swapped_lift_mean": 1.6447,
+      "df20_rare_excess_6th_layer": -0.0782,
+      "df20_rare_pct_explained_by_5slot": 113.8,
+      "df20_rare_emp_p_6th_layer": 0.6667
+    },
+    "Balneo": {
+      "n_folios": 19,
+      "n_tokens": 6240,
+      "df50_obs_lift": 1.5536,
+      "df50_swapped_lift_mean": 1.3912,
+      "df50_excess_6th_layer": 0.1624,
+      "df50_pct_explained_by_5slot": 70.7,
+      "df50_emp_p_6th_layer": 0.0196,
+      "df20_rare_obs_lift": 2.5035,
+      "df20_rare_swapped_lift_mean": 1.8621,
+      "df20_rare_excess_6th_layer": 0.6414,
+      "df20_rare_pct_explained_by_5slot": 57.3,
+      "df20_rare_emp_p_6th_layer": 0.0196
+    },
+    "Q20-Recipes": {
+      "n_folios": 23,
+      "n_tokens": 10836,
+      "df50_obs_lift": 1.4537,
+      "df50_swapped_lift_mean": 1.4693,
+      "df50_excess_6th_layer": -0.0156,
+      "df50_pct_explained_by_5slot": 103.4,
+      "df50_emp_p_6th_layer": 0.6275,
+      "df20_rare_obs_lift": 2.2135,
+      "df20_rare_swapped_lift_mean": 2.047,
+      "df20_rare_excess_6th_layer": 0.1665,
+      "df20_rare_pct_explained_by_5slot": 86.3,
+      "df20_rare_emp_p_6th_layer": 0.1373
+    }
+  }
+}

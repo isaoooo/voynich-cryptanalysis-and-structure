@@ -323,6 +323,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r360 = load("exp360_360exp_milestone_5dial_compositional_independence_and_capacity.json")
     r361 = load("exp361_compositional_5dial_structural_decoding_of_real_pages.json")
     r362 = load("exp362_residual_semantic_information_beyond_5dials_stress_test.json")
+    r363 = load("exp363_folio_level_6th_layer_causal_sufficiency_across_all_sections.json")
+    r364 = load("exp364_f57v_4ring_wheel_vs_5dial_orthogonality_and_slot_mapping.json")
+    r365 = load("exp365_blind_5dial_decoder_full_manuscript_pharma_cosmo_astro_map.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -906,6 +909,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp361_loso_zodiac_pre_post_5dial_nb_mw", "positive_claim", float(r361["partA_blind_4task_compositional_5dial_decoder"]["task4_p"])),
         ("exp362_q20_6th_layer_residual_null_check", "null_result", float(r362["Q20_280_paragraphs_causal_5slot_sufficiency"]["empirical_p_6th_layer_gt_5slot"])),
         ("exp362_balneo_6th_layer_residual_null_check", "null_result", float(r362["Balneo_81_paragraphs_causal_5slot_sufficiency"]["empirical_p_6th_layer_gt_5slot"])),
+        ("exp363_herbalA_folio_6th_layer_null_check", "null_result", float(r363["sections"]["Herbal-A"]["df20_rare_emp_p_6th_layer"])),
+        ("exp363_herbalB_folio_6th_layer_null_check", "null_result", float(r363["sections"]["Herbal-B"]["df20_rare_emp_p_6th_layer"])),
+        ("exp363_q20_folio_6th_layer_null_check", "null_result", float(r363["sections"]["Q20-Recipes"]["df20_rare_emp_p_6th_layer"])),
+        ("exp363_balneo_folio_6th_layer_rare_emp_p", "positive_claim", float(r363["sections"]["Balneo"]["df20_rare_emp_p_6th_layer"])),
+        ("exp365_unmapped_currierAB_3domain_fisher", "positive_claim", float(r365["partA_unmapped_sections_blind_3domain_projection"]["currierA_to_HerbalA_vs_currierB_to_BQ20"]["fisher_p"])),
+        ("exp365_7section_zodiac_solstice_kruskal", "positive_claim", float(r365["partB_7section_zodiac_solstice_polarity_map"]["kruskal_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
