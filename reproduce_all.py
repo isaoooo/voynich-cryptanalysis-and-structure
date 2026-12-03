@@ -419,6 +419,9 @@ from exp400_400exp_milestone_grand_synthesis_and_decipherment_boundary import ru
 from exp401_cappelli_direct_expansion_lexical_hit_test import run_exp401
 from exp402_cappelli_expansion_on_zodiac_pharma_f116v_anchors import run_exp402
 from exp403_cappelli_shape_vs_phonetic_double_dissociation import run_exp403
+from exp404_cappelli_bigram_225cell_driver_dissection import run_exp404
+from exp405_multichar_ligature_and_syllable_cappelli_expansion import run_exp405
+from exp406_vowel_elided_abjad_and_consonantal_skeleton_latin_test import run_exp406
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -428,7 +431,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.1.0 — 403 Experiments, 120 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.2.0 — 406 Experiments, 121 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -849,6 +852,9 @@ def main():
     r401 = run_exp401()
     r402 = run_exp402()
     r403 = run_exp403()
+    r404 = run_exp404()
+    r405 = run_exp405()
+    r406 = run_exp406()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -865,7 +871,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.1.0",
+        "version": "15.2.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1370,6 +1376,11 @@ def main():
             "exp402_zodiac_cappelli_p": r402["Zodiac_Cappelli_SignMonth_Alignment"]["perm_p_1000x"],
             "exp403_cappelli_bigram_225_r": r403["Axis3_CharBigramMatrix_225cells"]["spearman_r"],
             "exp403_cappelli_bigram_225_p": r403["Axis3_CharBigramMatrix_225cells"]["perm_p_10000x"],
+            "exp404_interior_bigram_15x15_r": r404["strict_word_interior_only_15x15"]["spearman_r"],
+            "exp404_interior_bigram_15x15_p": r404["strict_word_interior_only_15x15"]["perm_p_10000x"],
+            "exp405_fixed_ligature_latin_hit_pct": r405["regime1_fixed_15c_ligature_MS408"]["latin_dict4_hit_pct"],
+            "exp406_fixed_abjad_latin_skel_pct": r406["regime1_fixed_visual_consonants_MS408"]["latin_skel_hit_pct"],
+            "exp406_fixed_abjad_latin_p": r406["regime1_fixed_visual_consonants_MS408"]["latin_perm_p_1000x"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

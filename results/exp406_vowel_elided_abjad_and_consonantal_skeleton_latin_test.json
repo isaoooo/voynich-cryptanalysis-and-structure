@@ -1,0 +1,40 @@
+{
+  "experiment": "Exp406",
+  "lexicon_sizes_len_ge3": {
+    "latin_consonantal_skeletons": 10172,
+    "italian_consonantal_skeletons": 5076,
+    "ms408_even_skeleton_tokens": 9120
+  },
+  "positive_control_macer_latin_skeleton": {
+    "obs_hit_pct": 100.0,
+    "random_cons_perm_mean_pct": 12.33
+  },
+  "regime1_fixed_visual_consonants_MS408": {
+    "latin_skel_hit_pct": 18.51,
+    "latin_null_mean_pct": 17.56,
+    "latin_perm_p_1000x": 0.4296,
+    "italian_skel_hit_pct": 20.13,
+    "italian_null_mean_pct": 13.5,
+    "italian_perm_p_1000x": 0.2438
+  },
+  "regime2_blind_odd_to_even_cons_search": {
+    "odd_train_hit_pct": 81.07,
+    "blind_even_hit_pct": 80.89,
+    "within_word_shuffled_even_control_pct": 60.31,
+    "learned_cons_map": {
+      "c": "r",
+      "h": "n",
+      "k": "t",
+      "t": "t",
+      "p": "t",
+      "f": "t",
+      "s": "m",
+      "d": "t",
+      "n": "s",
+      "m": "s",
+      "r": "s",
+      "l": "s",
+      "q": "p"
+    }
+  }
+}

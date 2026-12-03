@@ -1,0 +1,173 @@
+{
+  "experiment": "Exp404",
+  "full_15x15_matrix": {
+    "spearman_r": 0.2358,
+    "null_mean_r": 0.0053,
+    "perm_z": 2.13,
+    "perm_p_10000x": 0.0185
+  },
+  "strict_word_interior_only_15x15": {
+    "spearman_r": 0.2398,
+    "null_mean_r": -0.0023,
+    "perm_z": 1.96,
+    "perm_p_10000x": 0.0269
+  },
+  "no_y_no_q_13x13_matrix": {
+    "spearman_r": 0.1838,
+    "null_mean_r": 0.0126,
+    "perm_z": 1.6,
+    "perm_p_10000x": 0.06249
+  },
+  "logo_top5_positive_drivers": [
+    {
+      "dropped_pair": "q<->4",
+      "r_without_glyph": 0.1325,
+      "delta_r_contribution": 0.1033
+    },
+    {
+      "dropped_pair": "o<->o",
+      "r_without_glyph": 0.1839,
+      "delta_r_contribution": 0.0519
+    },
+    {
+      "dropped_pair": "n<->n",
+      "r_without_glyph": 0.1941,
+      "delta_r_contribution": 0.0417
+    },
+    {
+      "dropped_pair": "a<->a",
+      "r_without_glyph": 0.2001,
+      "delta_r_contribution": 0.0357
+    },
+    {
+      "dropped_pair": "m<->m",
+      "r_without_glyph": 0.2065,
+      "delta_r_contribution": 0.0293
+    }
+  ],
+  "logo_bottom3_negative_drags": [
+    {
+      "dropped_pair": "e<->e",
+      "r_without_glyph": 0.2983,
+      "delta_r_contribution": -0.0625
+    },
+    {
+      "dropped_pair": "y<->9",
+      "r_without_glyph": 0.3071,
+      "delta_r_contribution": -0.0713
+    },
+    {
+      "dropped_pair": "i<->i",
+      "r_without_glyph": 0.3203,
+      "delta_r_contribution": -0.0845
+    }
+  ],
+  "top15_concordant_bigrams": [
+    {
+      "eva_bigram": "qo",
+      "cappelli_bigram": "4o",
+      "ms408_cond_prob": 0.9777,
+      "latin_cond_prob": 0.3168,
+      "z_product": 20.003
+    },
+    {
+      "eva_bigram": "in",
+      "cappelli_bigram": "in",
+      "ms408_cond_prob": 0.5179,
+      "latin_cond_prob": 0.1965,
+      "z_product": 5.227
+    },
+    {
+      "eva_bigram": "ke",
+      "cappelli_bigram": "te",
+      "ms408_cond_prob": 0.3968,
+      "latin_cond_prob": 0.2412,
+      "z_product": 5.097
+    },
+    {
+      "eva_bigram": "ra",
+      "cappelli_bigram": "ra",
+      "ms408_cond_prob": 0.4202,
+      "latin_cond_prob": 0.1939,
+      "z_product": 4.017
+    },
+    {
+      "eva_bigram": "ka",
+      "cappelli_bigram": "ta",
+      "ms408_cond_prob": 0.3175,
+      "latin_cond_prob": 0.2337,
+      "z_product": 3.709
+    },
+    {
+      "eva_bigram": "ck",
+      "cappelli_bigram": "ct",
+      "ms408_cond_prob": 0.7945,
+      "latin_cond_prob": 0.1139,
+      "z_product": 3.241
+    },
+    {
+      "eva_bigram": "mo",
+      "cappelli_bigram": "mo",
+      "ms408_cond_prob": 0.3214,
+      "latin_cond_prob": 0.19,
+      "z_product": 2.809
+    },
+    {
+      "eva_bigram": "da",
+      "cappelli_bigram": "da",
+      "ms408_cond_prob": 0.3272,
+      "latin_cond_prob": 0.1355,
+      "z_product": 1.647
+    },
+    {
+      "eva_bigram": "ma",
+      "cappelli_bigram": "ma",
+      "ms408_cond_prob": 0.1786,
+      "latin_cond_prob": 0.195,
+      "z_product": 1.282
+    },
+    {
+      "eva_bigram": "or",
+      "cappelli_bigram": "or",
+      "ms408_cond_prob": 0.1388,
+      "latin_cond_prob": 0.2548,
+      "z_product": 1.199
+    },
+    {
+      "eva_bigram": "sa",
+      "cappelli_bigram": "sa",
+      "ms408_cond_prob": 0.456,
+      "latin_cond_prob": 0.0973,
+      "z_product": 1.18
+    },
+    {
+      "eva_bigram": "po",
+      "cappelli_bigram": "po",
+      "ms408_cond_prob": 0.1753,
+      "latin_cond_prob": 0.1829,
+      "z_product": 1.131
+    },
+    {
+      "eva_bigram": "ol",
+      "cappelli_bigram": "ol",
+      "ms408_cond_prob": 0.2881,
+      "latin_cond_prob": 0.1109,
+      "z_product": 0.929
+    },
+    {
+      "eva_bigram": "no",
+      "cappelli_bigram": "no",
+      "ms408_cond_prob": 0.3594,
+      "latin_cond_prob": 0.0989,
+      "z_product": 0.927
+    },
+    {
+      "eva_bigram": "al",
+      "cappelli_bigram": "al",
+      "ms408_cond_prob": 0.2073,
+      "latin_cond_prob": 0.1085,
+      "z_product": 0.561
+    }
+  ],
+  "verdict": "PARTIAL_INTERIOR_PLUS_BOUNDARY"
+}

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 121: Cappelli Bigram Interior Dissection (Exp404), Multi-Char Ligature Expansion (Exp405) &amp; Vowel-Elided Abjad Skeleton Test (Exp406)">
+  <title>Figure 121: Cappelli Bigram Interior Dissection (Exp404), Multi-Char Ligature Expansion (Exp405) &amp; Vowel-Elided Abjad Skeleton Test (Exp406)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 121 — Cappelli Bigram Dissection (Exp404), Multi-Char Ligatures (Exp405) &amp; Abjad Skeletons (Exp406)</text>
+  <text x="28" y="53" class="note">Strict word-interior 15x15 bigrams STILL match 15c Latin (r=+0.240, p=0.0269), yet fixed ligature (4.0%, p=0.057) &amp; abjad skeletons (18.5% vs 17.6%, p=0.43) fail!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 15x15 Bigram Driver Dissection (Exp404)</text>
+  <text x="180.0" y="122" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Full 15x15 Matrix</text>
+  <rect x="188.0" y="113" width="77.5" height="10" rx="2" fill="#059669"/>
+  <text x="270.5" y="122" class="val" style="font-size:7.0px">r=+0.2358 (z=+2.13, p=0.01850)</text>
+  <text x="180.0" y="152" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Strict Interior 15x15</text>
+  <rect x="188.0" y="143" width="78.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="271.8" y="152" class="val" style="font-size:7.0px">r=+0.2398 (z=+1.96, p=0.02690!)</text>
+  <text x="180.0" y="182" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">No y/9, No q/4 (13x13)</text>
+  <rect x="188.0" y="173" width="60.4" height="10" rx="2" fill="#d97706"/>
+  <text x="253.4" y="182" class="val" style="font-size:7.0px">r=+0.1838 (z=+1.60, p=0.06249)</text>
+  <text x="40" y="220" class="axis" style="font-size:7.2px;fill:#1e293b">• Top pairs: qo~4o, in~in, ke~te, ra~ra, ka~ta, ck~ct</text>
+  <text x="40" y="242" class="val" style="font-size:7.2px;fill:#2563eb">• Survives strictly INSIDE words (p=0.0269); negative drags: i, y, e</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Multi-Char Ligature &amp; Syllable Expansion (Exp405)</text>
+  <text x="180.0" y="330" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">PosCtrl: MultiChar Macer</text>
+  <rect x="188.0" y="321" width="115.0" height="9.5" rx="2" fill="#059669"/>
+  <text x="308.0" y="330" class="val" style="font-size:7.0px">100.0% dict4!</text>
+  <text x="180.0" y="358" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Reg1 Fixed Ligature Lat</text>
+  <rect x="188.0" y="349" width="5.0" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="198.0" y="358" class="val" style="font-size:7.0px">4.02% vs null 1.06% (p=0.0569)</text>
+  <text x="180.0" y="386" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Reg1 Fixed Ligature Ita</text>
+  <rect x="188.0" y="377" width="5.0" height="9.5" rx="2" fill="#94a3b8"/>
+  <text x="198.0" y="386" class="val" style="font-size:7.0px">2.67% vs null 0.96% (p=0.1878)</text>
+  <text x="180.0" y="414" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Reg2 Unconstrained Opt</text>
+  <rect x="188.0" y="405" width="18.3" height="9.5" rx="2" fill="#d97706"/>
+  <text x="211.3" y="414" class="val" style="font-size:7.0px">15.94% (only 35 types!)</text>
+  <text x="40" y="454" class="val" style="font-size:7.1px;fill:#dc2626">• Reg2 collapses ch/sh-&gt;p, ol/or/aiin-&gt;o (degenerate many-to-one!)</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Vowel-Elided Abjad Skeleton Test (Exp406)</text>
+  <text x="608.0" y="132" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">PosCtrl Macer Skel</text>
+  <rect x="616.0" y="123" width="115.0" height="10" rx="2" fill="#059669"/>
+  <text x="736.0" y="132" class="val" style="font-size:7.0px">100.0% (perm null 12.3%)</text>
+  <text x="608.0" y="174" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Reg1 Fixed Cons Lat</text>
+  <rect x="616.0" y="165" width="21.3" height="10" rx="2" fill="#dc2626"/>
+  <text x="642.3" y="174" class="val" style="font-size:7.0px">18.51% vs null 17.56% (p=0.4296)</text>
+  <text x="608.0" y="216" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Reg1 Fixed Cons Ita</text>
+  <rect x="616.0" y="207" width="23.1" height="10" rx="2" fill="#94a3b8"/>
+  <text x="644.1" y="216" class="val" style="font-size:7.0px">20.13% vs null 13.50% (p=0.2438)</text>
+  <text x="608.0" y="258" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Reg2 Unconstr Opt</text>
+  <rect x="616.0" y="249" width="93.0" height="10" rx="2" fill="#d97706"/>
+  <text x="714.0" y="258" class="val" style="font-size:7.0px">80.89% (Shuf=60.3%!)</text>
+  <text x="482" y="312" class="val" style="font-size:7.4px;fill:#dc2626">Diagnostic Warning: Degenerate Many-to-One Collapse Trap!</text>
+  <text x="482" y="336" class="axis" style="font-size:7.2px;fill:#1e293b">1. Fixed visual consonants hit 18.51% vs 17.56% random null</text>
+  <text x="482" y="354" class="axis" style="font-size:7.2px;fill:#1e293b">   (p=0.4296 NULL) — falsifying vowel-elided Latin abjad!</text>
+  <text x="482" y="380" class="axis" style="font-size:7.2px;fill:#1e293b">2. Unconstrained search inflates to 80.9% ONLY by collapsing</text>
+  <text x="482" y="398" class="axis" style="font-size:7.2px;fill:#1e293b">   k,t,p,f,d-&gt;t and n,m,r,l-&gt;s (even shuffled skeletons hit 60.3%!).</text>
+  <text x="482" y="424" class="val" style="font-size:7.2px;fill:#059669">3. Genuine interior bigrams (Exp404 p=0.0269) + 0% plain Latin</text>
+  <text x="482" y="442" class="val" style="font-size:7.2px;fill:#059669">   confirm orthographic/syllabic borrowing into a 5-dial code!</text>
+  <text x="28" y="498" class="note">v15.2.0 (Exp404-406): Interior 15x15 bigrams survive (p=0.0269), yet fixed ligature (p=0.057) &amp; abjad skeletons (p=0.43) fail; unconstrained opt collapses many-to-one.</text>
+</svg>

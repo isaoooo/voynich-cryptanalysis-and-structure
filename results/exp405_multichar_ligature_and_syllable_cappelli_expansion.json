@@ -1,0 +1,87 @@
+{
+  "experiment": "Exp405",
+  "positive_control_multichar_cappelli_latin_hit_pct": 100.0,
+  "regime1_fixed_15c_ligature_MS408": {
+    "latin_dict4_hit_pct": 4.02,
+    "latin_null_mean_pct": 1.06,
+    "latin_perm_p_1000x": 0.0569,
+    "italian_dict4_hit_pct": 2.67,
+    "italian_null_mean_pct": 0.96,
+    "italian_perm_p_1000x": 0.1878
+  },
+  "regime2_blind_odd_to_even_block_search": {
+    "odd_train_latin_hit_pct": 15.27,
+    "blind_even_latin_hit_pct": 15.94,
+    "within_word_shuffled_even_control_pct": 3.15,
+    "unique_latin_types_hit_in_even": 35,
+    "learned_block_map": {
+      "qo": "or",
+      "ch": "p",
+      "sh": "p",
+      "aiin": "o",
+      "iin": "s",
+      "dy": "de",
+      "ee": "l",
+      "ol": "o",
+      "or": "o",
+      "al": "i",
+      "ar": "i",
+      "k": "t",
+      "t": "t",
+      "p": "t",
+      "f": "e"
+    },
+    "top_10_blind_even_hits": [
+      {
+        "eva": "chedy",
+        "expanded": "pede",
+        "count": 253
+      },
+      {
+        "eva": "shedy",
+        "expanded": "pede",
+        "count": 219
+      },
+      {
+        "eva": "qokaiin",
+        "expanded": "orto",
+        "count": 121
+      },
+      {
+        "eva": "qokal",
+        "expanded": "orti",
+        "count": 95
+      },
+      {
+        "eva": "qokar",
+        "expanded": "orti",
+        "count": 84
+      },
+      {
+        "eva": "cheey",
+        "expanded": "plus",
+        "count": 79
+      },
+      {
+        "eva": "sheey",
+        "expanded": "plus",
+        "count": 73
+      },
+      {
+        "eva": "qoky",
+        "expanded": "ortus",
+        "count": 69
+      },
+      {
+        "eva": "qoty",
+        "expanded": "ortus",
+        "count": 51
+      },
+      {
+        "eva": "qokol",
+        "expanded": "orto",
+        "count": 51
+      }
+    ]
+  }
+}

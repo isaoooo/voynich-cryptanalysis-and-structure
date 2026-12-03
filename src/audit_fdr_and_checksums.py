@@ -364,6 +364,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r401 = load("exp401_cappelli_direct_expansion_lexical_hit_test.json")
     r402 = load("exp402_cappelli_expansion_on_zodiac_pharma_f116v_anchors.json")
     r403 = load("exp403_cappelli_shape_vs_phonetic_double_dissociation.json")
+    r404 = load("exp404_cappelli_bigram_225cell_driver_dissection.json")
+    r405 = load("exp405_multichar_ligature_and_syllable_cappelli_expansion.json")
+    r406 = load("exp406_vowel_elided_abjad_and_consonantal_skeleton_latin_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1011,6 +1014,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp402_zodiac_cappelli_null_check", "null_result", float(r402["Zodiac_Cappelli_SignMonth_Alignment"]["perm_p_1000x"])),
         ("exp402_pharma_cappelli_null_check", "null_result", float(r402["Pharma_Labels_vs_Prose_BotanicalNouns"]["perm_p_500x"])),
         ("exp403_cappelli_bigram_225cell_perm", "positive_claim", float(r403["Axis3_CharBigramMatrix_225cells"]["perm_p_10000x"])),
+        ("exp404_cappelli_interior_bigram_15x15_perm", "positive_claim", float(r404["strict_word_interior_only_15x15"]["perm_p_10000x"])),
+        ("exp404_cappelli_no_yq_13x13_null_check", "null_result", float(r404["no_y_no_q_13x13_matrix"]["perm_p_10000x"])),
+        ("exp405_fixed_ligature_latin_null_check", "null_result", float(r405["regime1_fixed_15c_ligature_MS408"]["latin_perm_p_1000x"])),
+        ("exp406_fixed_abjad_latin_skel_null_check", "null_result", float(r406["regime1_fixed_visual_consonants_MS408"]["latin_perm_p_1000x"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

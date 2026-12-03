@@ -11395,6 +11395,88 @@ def build_fig120_exp401_403(r401: dict, r402: dict, r403: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig121_exp404_406(r404: dict, r405: dict, r406: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 121: Cappelli Bigram Interior Dissection (Exp404), Multi-Char Ligature Expansion (Exp405) & Vowel-Elided Abjad Skeleton Test (Exp406)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 121 — Cappelli Bigram Dissection (Exp404), Multi-Char Ligatures (Exp405) &amp; Abjad Skeletons (Exp406)</text>')
+    lines.append('  <text x="28" y="53" class="note">Strict word-interior 15x15 bigrams STILL match 15c Latin (r=+0.240, p=0.0269), yet fixed ligature (4.0%, p=0.057) &amp; abjad skeletons (18.5% vs 17.6%, p=0.43) fail!</text>')
+
+    # Panel A (Top-Left): Exp404 Strict Interior vs Boundary Bigram Dissection
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 15x15 Bigram Driver Dissection (Exp404)</text>')
+    f4 = r404["full_15x15_matrix"]
+    i4 = r404["strict_word_interior_only_15x15"]
+    n4 = r404["no_y_no_q_13x13_matrix"]
+    a_rows = [
+        ("Full 15x15 Matrix", f4["spearman_r"], f"r={f4['spearman_r']:+.4f} (z={f4['perm_z']:+.2f}, p={f4['perm_p_10000x']:.5f})", "#059669"),
+        ("Strict Interior 15x15", i4["spearman_r"], f"r={i4['spearman_r']:+.4f} (z={i4['perm_z']:+.2f}, p={i4['perm_p_10000x']:.5f}!)", "#2563eb"),
+        ("No y/9, No q/4 (13x13)", n4["spearman_r"], f"r={n4['spearman_r']:+.4f} (z={n4['perm_z']:+.2f}, p={n4['perm_p_10000x']:.5f})", "#d97706"),
+    ]
+    ax0 = 188.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 30
+        bw = min(max((rv / 0.35) * 115.0, 8.0), 118.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    top_bg = ", ".join(f"{x['eva_bigram']}~{x['cappelli_bigram']}" for x in r404["top15_concordant_bigrams"][:6])
+    lines.append(f'  <text x="40" y="220" class="axis" style="font-size:7.2px;fill:#1e293b">• Top pairs: {escape(top_bg)}</text>')
+    lines.append('  <text x="40" y="242" class="val" style="font-size:7.2px;fill:#2563eb">• Survives strictly INSIDE words (p=0.0269); negative drags: i, y, e</text>')
+
+    # Panel B (Bottom-Left): Exp405 Multi-Char EVA Ligatures & Syllables
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Multi-Char Ligature &amp; Syllable Expansion (Exp405)</text>')
+    r5_1 = r405["regime1_fixed_15c_ligature_MS408"]
+    r5_2 = r405["regime2_blind_odd_to_even_block_search"]
+    b_rows = [
+        ("PosCtrl: MultiChar Macer", r405["positive_control_multichar_cappelli_latin_hit_pct"], f"{r405['positive_control_multichar_cappelli_latin_hit_pct']:.1f}% dict4!", "#059669"),
+        ("Reg1 Fixed Ligature Lat", r5_1["latin_dict4_hit_pct"], f"{r5_1['latin_dict4_hit_pct']:.2f}% vs null {r5_1['latin_null_mean_pct']:.2f}% (p={r5_1['latin_perm_p_1000x']:.4f})", "#dc2626"),
+        ("Reg1 Fixed Ligature Ita", r5_1["italian_dict4_hit_pct"], f"{r5_1['italian_dict4_hit_pct']:.2f}% vs null {r5_1['italian_null_mean_pct']:.2f}% (p={r5_1['italian_perm_p_1000x']:.4f})", "#94a3b8"),
+        ("Reg2 Unconstrained Opt", r5_2["blind_even_latin_hit_pct"], f"{r5_2['blind_even_latin_hit_pct']:.2f}% (only {r5_2['unique_latin_types_hit_in_even']} types!)", "#d97706"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 28
+        bw = min(max((pct / 100.0) * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="val" style="font-size:7.1px;fill:#dc2626">• Reg2 collapses ch/sh-&gt;p, ol/or/aiin-&gt;o (degenerate many-to-one!)</text>')
+
+    # Panel C (Right): Exp406 Vowel-Elided Abjad / Consonantal Skeleton Test
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Vowel-Elided Abjad Skeleton Test (Exp406)</text>')
+    p6 = r406["positive_control_macer_latin_skeleton"]
+    r6_1 = r406["regime1_fixed_visual_consonants_MS408"]
+    r6_2 = r406["regime2_blind_odd_to_even_cons_search"]
+    c_rows = [
+        ("PosCtrl Macer Skel", p6["obs_hit_pct"], f"{p6['obs_hit_pct']:.1f}% (perm null {p6['random_cons_perm_mean_pct']:.1f}%)", "#059669"),
+        ("Reg1 Fixed Cons Lat", r6_1["latin_skel_hit_pct"], f"{r6_1['latin_skel_hit_pct']:.2f}% vs null {r6_1['latin_null_mean_pct']:.2f}% (p={r6_1['latin_perm_p_1000x']:.4f})", "#dc2626"),
+        ("Reg1 Fixed Cons Ita", r6_1["italian_skel_hit_pct"], f"{r6_1['italian_skel_hit_pct']:.2f}% vs null {r6_1['italian_null_mean_pct']:.2f}% (p={r6_1['italian_perm_p_1000x']:.4f})", "#94a3b8"),
+        ("Reg2 Unconstr Opt", r6_2["blind_even_hit_pct"], f"{r6_2['blind_even_hit_pct']:.2f}% (Shuf={r6_2['within_word_shuffled_even_control_pct']:.1f}%!)", "#d97706"),
+    ]
+    bx0 = 616.0
+    for idx, (lbl, pct, txt, col) in enumerate(c_rows):
+        yc = 128 + idx * 42
+        bw = min(max((pct / 100.0) * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="312" class="val" style="font-size:7.4px;fill:#dc2626">Diagnostic Warning: Degenerate Many-to-One Collapse Trap!</text>')
+    lines.append('  <text x="482" y="336" class="axis" style="font-size:7.2px;fill:#1e293b">1. Fixed visual consonants hit 18.51% vs 17.56% random null</text>')
+    lines.append('  <text x="482" y="354" class="axis" style="font-size:7.2px;fill:#1e293b">   (p=0.4296 NULL) — falsifying vowel-elided Latin abjad!</text>')
+    lines.append('  <text x="482" y="380" class="axis" style="font-size:7.2px;fill:#1e293b">2. Unconstrained search inflates to 80.9% ONLY by collapsing</text>')
+    lines.append('  <text x="482" y="398" class="axis" style="font-size:7.2px;fill:#1e293b">   k,t,p,f,d-&gt;t and n,m,r,l-&gt;s (even shuffled skeletons hit 60.3%!).</text>')
+    lines.append('  <text x="482" y="424" class="val" style="font-size:7.2px;fill:#059669">3. Genuine interior bigrams (Exp404 p=0.0269) + 0% plain Latin</text>')
+    lines.append('  <text x="482" y="442" class="val" style="font-size:7.2px;fill:#059669">   confirm orthographic/syllabic borrowing into a 5-dial code!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.2.0 (Exp404-406): Interior 15x15 bigrams survive (p=0.0269), yet fixed ligature (p=0.057) &amp; abjad skeletons (p=0.43) fail; unconstrained opt collapses many-to-one.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def build_fig119_exp399_400(r399: dict, r400: dict) -> str:
     w, h = 920, 515
     lines = _svg_header(
@@ -11554,6 +11636,88 @@ def build_fig120_exp401_403(r401: dict, r402: dict, r403: dict) -> str:
     lines.append('  <text x="482" y="438" class="val" style="font-size:7.3px;fill:#059669">   bigram habits to build a 5-dial structured code, NOT raw Latin!</text>')
 
     lines.append('  <text x="28" y="498" class="note">v15.1.0 (Exp401-403): Direct Cappelli expansion fails (0.77% vs 92.1% ctrl), yet 225-cell char-bigram matrix matches 15c Latin (p=0.0199) — orthographic borrowing.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig121_exp404_406(r404: dict, r405: dict, r406: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 121: Cappelli Bigram Interior Dissection (Exp404), Multi-Char Ligature Expansion (Exp405) & Vowel-Elided Abjad Skeleton Test (Exp406)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 121 — Cappelli Bigram Dissection (Exp404), Multi-Char Ligatures (Exp405) &amp; Abjad Skeletons (Exp406)</text>')
+    lines.append('  <text x="28" y="53" class="note">Strict word-interior 15x15 bigrams STILL match 15c Latin (r=+0.240, p=0.0269), yet fixed ligature (4.0%, p=0.057) &amp; abjad skeletons (18.5% vs 17.6%, p=0.43) fail!</text>')
+
+    # Panel A (Top-Left): Exp404 Strict Interior vs Boundary Bigram Dissection
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 15x15 Bigram Driver Dissection (Exp404)</text>')
+    f4 = r404["full_15x15_matrix"]
+    i4 = r404["strict_word_interior_only_15x15"]
+    n4 = r404["no_y_no_q_13x13_matrix"]
+    a_rows = [
+        ("Full 15x15 Matrix", f4["spearman_r"], f"r={f4['spearman_r']:+.4f} (z={f4['perm_z']:+.2f}, p={f4['perm_p_10000x']:.5f})", "#059669"),
+        ("Strict Interior 15x15", i4["spearman_r"], f"r={i4['spearman_r']:+.4f} (z={i4['perm_z']:+.2f}, p={i4['perm_p_10000x']:.5f}!)", "#2563eb"),
+        ("No y/9, No q/4 (13x13)", n4["spearman_r"], f"r={n4['spearman_r']:+.4f} (z={n4['perm_z']:+.2f}, p={n4['perm_p_10000x']:.5f})", "#d97706"),
+    ]
+    ax0 = 188.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 30
+        bw = min(max((rv / 0.35) * 115.0, 8.0), 118.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    top_bg = ", ".join(f"{x['eva_bigram']}~{x['cappelli_bigram']}" for x in r404["top15_concordant_bigrams"][:6])
+    lines.append(f'  <text x="40" y="220" class="axis" style="font-size:7.2px;fill:#1e293b">• Top pairs: {escape(top_bg)}</text>')
+    lines.append('  <text x="40" y="242" class="val" style="font-size:7.2px;fill:#2563eb">• Survives strictly INSIDE words (p=0.0269); negative drags: i, y, e</text>')
+
+    # Panel B (Bottom-Left): Exp405 Multi-Char EVA Ligatures & Syllables
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Multi-Char Ligature &amp; Syllable Expansion (Exp405)</text>')
+    r5_1 = r405["regime1_fixed_15c_ligature_MS408"]
+    r5_2 = r405["regime2_blind_odd_to_even_block_search"]
+    b_rows = [
+        ("PosCtrl: MultiChar Macer", r405["positive_control_multichar_cappelli_latin_hit_pct"], f"{r405['positive_control_multichar_cappelli_latin_hit_pct']:.1f}% dict4!", "#059669"),
+        ("Reg1 Fixed Ligature Lat", r5_1["latin_dict4_hit_pct"], f"{r5_1['latin_dict4_hit_pct']:.2f}% vs null {r5_1['latin_null_mean_pct']:.2f}% (p={r5_1['latin_perm_p_1000x']:.4f})", "#dc2626"),
+        ("Reg1 Fixed Ligature Ita", r5_1["italian_dict4_hit_pct"], f"{r5_1['italian_dict4_hit_pct']:.2f}% vs null {r5_1['italian_null_mean_pct']:.2f}% (p={r5_1['italian_perm_p_1000x']:.4f})", "#94a3b8"),
+        ("Reg2 Unconstrained Opt", r5_2["blind_even_latin_hit_pct"], f"{r5_2['blind_even_latin_hit_pct']:.2f}% (only {r5_2['unique_latin_types_hit_in_even']} types!)", "#d97706"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 28
+        bw = min(max((pct / 100.0) * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="val" style="font-size:7.1px;fill:#dc2626">• Reg2 collapses ch/sh-&gt;p, ol/or/aiin-&gt;o (degenerate many-to-one!)</text>')
+
+    # Panel C (Right): Exp406 Vowel-Elided Abjad / Consonantal Skeleton Test
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Vowel-Elided Abjad Skeleton Test (Exp406)</text>')
+    p6 = r406["positive_control_macer_latin_skeleton"]
+    r6_1 = r406["regime1_fixed_visual_consonants_MS408"]
+    r6_2 = r406["regime2_blind_odd_to_even_cons_search"]
+    c_rows = [
+        ("PosCtrl Macer Skel", p6["obs_hit_pct"], f"{p6['obs_hit_pct']:.1f}% (perm null {p6['random_cons_perm_mean_pct']:.1f}%)", "#059669"),
+        ("Reg1 Fixed Cons Lat", r6_1["latin_skel_hit_pct"], f"{r6_1['latin_skel_hit_pct']:.2f}% vs null {r6_1['latin_null_mean_pct']:.2f}% (p={r6_1['latin_perm_p_1000x']:.4f})", "#dc2626"),
+        ("Reg1 Fixed Cons Ita", r6_1["italian_skel_hit_pct"], f"{r6_1['italian_skel_hit_pct']:.2f}% vs null {r6_1['italian_null_mean_pct']:.2f}% (p={r6_1['italian_perm_p_1000x']:.4f})", "#94a3b8"),
+        ("Reg2 Unconstr Opt", r6_2["blind_even_hit_pct"], f"{r6_2['blind_even_hit_pct']:.2f}% (Shuf={r6_2['within_word_shuffled_even_control_pct']:.1f}%!)", "#d97706"),
+    ]
+    bx0 = 616.0
+    for idx, (lbl, pct, txt, col) in enumerate(c_rows):
+        yc = 128 + idx * 42
+        bw = min(max((pct / 100.0) * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="312" class="val" style="font-size:7.4px;fill:#dc2626">Diagnostic Warning: Degenerate Many-to-One Collapse Trap!</text>')
+    lines.append('  <text x="482" y="336" class="axis" style="font-size:7.2px;fill:#1e293b">1. Fixed visual consonants hit 18.51% vs 17.56% random null</text>')
+    lines.append('  <text x="482" y="354" class="axis" style="font-size:7.2px;fill:#1e293b">   (p=0.4296 NULL) — falsifying vowel-elided Latin abjad!</text>')
+    lines.append('  <text x="482" y="380" class="axis" style="font-size:7.2px;fill:#1e293b">2. Unconstrained search inflates to 80.9% ONLY by collapsing</text>')
+    lines.append('  <text x="482" y="398" class="axis" style="font-size:7.2px;fill:#1e293b">   k,t,p,f,d-&gt;t and n,m,r,l-&gt;s (even shuffled skeletons hit 60.3%!).</text>')
+    lines.append('  <text x="482" y="424" class="val" style="font-size:7.2px;fill:#059669">3. Genuine interior bigrams (Exp404 p=0.0269) + 0% plain Latin</text>')
+    lines.append('  <text x="482" y="442" class="val" style="font-size:7.2px;fill:#059669">   confirm orthographic/syllabic borrowing into a 5-dial code!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.2.0 (Exp404-406): Interior 15x15 bigrams survive (p=0.0269), yet fixed ligature (p=0.057) &amp; abjad skeletons (p=0.43) fail; unconstrained opt collapses many-to-one.</text>')
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
@@ -11950,6 +12114,9 @@ def generate_figures() -> list[Path]:
     r401 = json.loads((RESULTS_DIR / "exp401_cappelli_direct_expansion_lexical_hit_test.json").read_text(encoding="utf-8"))
     r402 = json.loads((RESULTS_DIR / "exp402_cappelli_expansion_on_zodiac_pharma_f116v_anchors.json").read_text(encoding="utf-8"))
     r403 = json.loads((RESULTS_DIR / "exp403_cappelli_shape_vs_phonetic_double_dissociation.json").read_text(encoding="utf-8"))
+    r404 = json.loads((RESULTS_DIR / "exp404_cappelli_bigram_225cell_driver_dissection.json").read_text(encoding="utf-8"))
+    r405 = json.loads((RESULTS_DIR / "exp405_multichar_ligature_and_syllable_cappelli_expansion.json").read_text(encoding="utf-8"))
+    r406 = json.loads((RESULTS_DIR / "exp406_vowel_elided_abjad_and_consonantal_skeleton_latin_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -12072,6 +12239,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig118_exp396_398_paleographic_cappelli_strokes_and_antidotarium.svg", build_fig118_exp396_398(r396, r397, r398)),
         (FIGURES_DIR / "fig119_exp399_400_400exp_milestone_full_codex_atlas_and_boundary.svg", build_fig119_exp399_400(r399, r400)),
         (FIGURES_DIR / "fig120_exp401_403_cappelli_expansion_anchors_and_bigram_dissociation.svg", build_fig120_exp401_403(r401, r402, r403)),
+        (FIGURES_DIR / "fig121_exp404_406_cappelli_interior_bigrams_ligatures_and_abjad.svg", build_fig121_exp404_406(r404, r405, r406)),
     ]
     written = []
     for path, content in outputs:
