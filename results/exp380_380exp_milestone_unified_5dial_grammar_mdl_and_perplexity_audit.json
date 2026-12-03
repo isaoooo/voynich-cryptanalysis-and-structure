@@ -1,0 +1,26 @@
+{
+  "experiment": "Exp380",
+  "n_odd_train_tokens": 17387,
+  "n_even_blind_folios": 103,
+  "n_even_blind_bottom_half_tokens": 8633,
+  "tiers_blind_bits_per_token": {
+    "Tier0_Independent_5Dials": 13.8605,
+    "Tier1_WithinWord_5Dial_Coupling": 9.8251,
+    "Tier2_Plus_Position_3Zone_Grammar": 9.6322,
+    "Tier3_Plus_WithinLine_Syntax_Reset": 9.5304,
+    "Tier4_Plus_Blind_TopHalf_Folio_Topic": 9.4579
+  },
+  "stepwise_gains_bits_per_token": {
+    "T0_to_T1_within_word_gain": 4.0354,
+    "T0_to_T1_wilcoxon_p": 6.234877313167758e-19,
+    "T1_to_T2_position_zone_gain": 0.1929,
+    "T1_to_T2_wilcoxon_p": 1.0500717462088862e-15,
+    "T2_to_T3_within_line_syntax_gain": 0.1018,
+    "T2_to_T3_wilcoxon_p": 1.103004138265713e-11,
+    "T3_to_T4_folio_topic_gain": 0.0724,
+    "T3_to_T4_wilcoxon_p": 8.75378572777748e-07,
+    "Total_T0_to_T4_gain": 4.4026,
+    "Total_T0_to_T4_wilcoxon_p": 6.234877313167758e-19,
+    "Total_bits_saved_on_blind_even_half": 38007.5
+  }
+}

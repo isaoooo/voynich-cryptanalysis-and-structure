@@ -1696,3 +1696,20 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Across `30,707` within-line vs `3,345` mid-paragraph wrap bigrams (`0.8032 b` inline vs `0.1734 b` wrap = `21.6%` overall retention), the 25-pair matrix cleanly separates **Local Syntax resetting at every line wrap** (`S->G 0.0%`, `RF->P 6.0%`, `S->P 7.9%` retention) from **Cross-Line Topic Harmony** (`RF->RF 37.3%`, `S->RF 26.5%`, `S->S 20.9%` retention).
 
 ![Figure 111 — Interior -m Audit, Bi-Register Scan & 25-Pair 5-Dial Transition Matrix](../figures/fig111_exp375_377_interior_m_biregister_scan_and_25pair_5dial_matrix.svg)
+
+
+---
+
+## 111. 380-Experiment Milestone: Exact `S->P/G` Syntax Rules, Wrapped-Latin Line-Reset Contrast & Unified Blind 5-Tier MDL Audit (`exp378`–`exp380`, `Fig. 112`)
+
+- **Exact `S_t -> P_{t+1}` & `S_t -> G_{t+1}` Syntax Rules & Currier A↔B Invariance (`exp378`)**: Across `30,707` inline prose bigrams (`9,674` Currier A, `20,580` Currier B), local cross-word 5-dial syntax is **universal across Currier A and B** (`S->P` Spearman `r = +0.4962, n = 162, p = 1.89e-11`; `S->G` `r = +0.4776, n = 86, p = 3.32e-6`). Top attracted `S->P` rules: `S:edy -> P:qo` (`1,378` vs `533.1` exp, `PMI = +1.370b`, `OR = 4.67, p = 1.52e-307`), `S:ly -> P:d` (`OR = 2.56, p = 1.06e-5`), `S:NONE -> P:k` (`OR = 2.84, p = 6.51e-46`), `S:ey -> P:t` (`OR = 2.23, p = 1.94e-12`). Top repelled `S->P` rules: `S:ain -> P:k` (`3` vs `35.7` exp, `PMI = -3.571b`, `OR = 0.08, p = 1.92e-12`), `S:r -> P:qo` (`OR = 0.23, p = 1.79e-35`), `S:s -> P:qo` (`OR = 0.26, p = 4.6e-18`).
+- **MS 408 vs. Authentic Wrapped Medieval Latin 25-Pair Line-Wrap Contrast (`exp379`)**: Wrapping authentic medieval Latin (*Apicius* and *Macer Floridus*) to the exact line-length sequence of MS 408 and decomposing every Latin word into matched 5-dials (`P, G, V, RF, S`), continuous Latin retains **`65.1%` (*Apicius*, `S->P = 56.7%`)** and **`62.9%` (*Macer*, `S->P = 62.3%`)** of cross-word MI across mid-paragraph line wraps — **`7.2x–7.9x` higher** than MS 408's `S->P` wrap retention (`7.9%`, overall `21.6%`), confirming MS 408's line-unit syntax boundary is structurally alien to continuous wrapped prose.
+- **380-Experiment Milestone — Unified Blind 5-Tier Chain-Rule MDL & Perplexity Audit (`exp380`)**: Training a strictly nested, properly normalized 5-dial chain-rule generative model (`P(P)*P(G|P)*P(V|P,G)*P(RF|P,G,V)*P(S|P,G,V,RF)`) strictly on Odd folios (`17,387` tokens) and evaluating BLIND on the Bottom-Half of `103` held-out Even folios (`8,633` tokens), **every single structural layer monotonically reduces blind bits/token**:
+  - `Tier 0` (Independent 5-Dials): `13.8605 b/tok` (`PPL = 14,874`)
+  - `Tier 1` (+Within-Word 5-Dial Coupling): `9.8251 b/tok` (`+4.0354 b/tok`, Wilcoxon `p = 6.23e-19`)
+  - `Tier 2` (+Position & 3-Zone Grammar): `9.6322 b/tok` (`+0.1929 b/tok`, `p = 1.05e-15`)
+  - `Tier 3` (+Within-Line `S_{t-1}` Syntax, reset at line breaks): `9.5304 b/tok` (`+0.1018 b/tok`, `p = 1.10e-11`)
+  - `Tier 4` (+Blind Top-Half Folio Topic Adaptation): `9.4579 b/tok` (`+0.0724 b/tok`, `p = 8.75e-7`)
+  - **Total Blind Gain (`T0 -> T4`)**: **`+4.4026 b/tok` (`38,007.5` bits saved, `p = 6.23e-19`)**, reducing blind 5-dial perplexity **`21.15x` (`14,874 -> 703`; `0` historical plaintext words claimed)**.
+
+![Figure 112 — 380-Exp Milestone: S->P/G Syntax, Wrapped-Latin Contrast & Blind 5-Tier MDL](../figures/fig112_exp378_380_380exp_milestone_syntax_rules_latin_wrap_and_mdl.svg)

@@ -1,0 +1,272 @@
+{
+  "experiment": "Exp378",
+  "n_inline_bigrams_all": 30707,
+  "n_inline_bigrams_CurA": 9674,
+  "n_inline_bigrams_CurB": 20580,
+  "partA_top_attracted_S_to_P": [
+    {
+      "from": "S:edy",
+      "to": "P:qo",
+      "count": 1378,
+      "expected": 533.1,
+      "pmi_bits": 1.37,
+      "odds_ratio": 4.669,
+      "fisher_p": 1.5234578412713164e-307
+    },
+    {
+      "from": "S:ly",
+      "to": "P:d",
+      "count": 32,
+      "expected": 14.1,
+      "pmi_bits": 1.186,
+      "odds_ratio": 2.56,
+      "fisher_p": 1.0586216273514293e-05
+    },
+    {
+      "from": "S:NONE",
+      "to": "P:k",
+      "count": 331,
+      "expected": 152.7,
+      "pmi_bits": 1.116,
+      "odds_ratio": 2.837,
+      "fisher_p": 6.508135377911246e-46
+    },
+    {
+      "from": "S:ey",
+      "to": "P:t",
+      "count": 118,
+      "expected": 61.2,
+      "pmi_bits": 0.948,
+      "odds_ratio": 2.231,
+      "fisher_p": 1.935432631068561e-12
+    },
+    {
+      "from": "S:edy",
+      "to": "P:p",
+      "count": 34,
+      "expected": 17.8,
+      "pmi_bits": 0.936,
+      "odds_ratio": 2.196,
+      "fisher_p": 0.00018294215079230606
+    },
+    {
+      "from": "S:ody",
+      "to": "P:qo",
+      "count": 216,
+      "expected": 114.2,
+      "pmi_bits": 0.919,
+      "odds_ratio": 2.29,
+      "fisher_p": 1.4524982211085825e-21
+    },
+    {
+      "from": "S:l",
+      "to": "P:sh",
+      "count": 127,
+      "expected": 70.4,
+      "pmi_bits": 0.852,
+      "odds_ratio": 2.0,
+      "fisher_p": 6.84227003132894e-11
+    },
+    {
+      "from": "S:ol",
+      "to": "P:d",
+      "count": 293,
+      "expected": 162.6,
+      "pmi_bits": 0.849,
+      "odds_ratio": 2.062,
+      "fisher_p": 5.594690192783276e-24
+    },
+    {
+      "from": "S:s",
+      "to": "P:y",
+      "count": 35,
+      "expected": 20.0,
+      "pmi_bits": 0.804,
+      "odds_ratio": 1.818,
+      "fisher_p": 0.0017399940831087806
+    },
+    {
+      "from": "S:ain",
+      "to": "P:sh",
+      "count": 154,
+      "expected": 88.6,
+      "pmi_bits": 0.798,
+      "odds_ratio": 1.922,
+      "fisher_p": 1.084812567725743e-11
+    }
+  ],
+  "partA_top_repelled_S_to_P": [
+    {
+      "from": "S:ain",
+      "to": "P:k",
+      "count": 3,
+      "expected": 35.7,
+      "pmi_bits": -3.571,
+      "odds_ratio": 0.079,
+      "fisher_p": 1.9186928862377937e-12
+    },
+    {
+      "from": "S:r",
+      "to": "P:qo",
+      "count": 46,
+      "expected": 175.6,
+      "pmi_bits": -1.933,
+      "odds_ratio": 0.225,
+      "fisher_p": 1.7851722879388956e-35
+    },
+    {
+      "from": "S:s",
+      "to": "P:qo",
+      "count": 28,
+      "expected": 96.4,
+      "pmi_bits": -1.784,
+      "odds_ratio": 0.255,
+      "fisher_p": 4.626830621723043e-18
+    },
+    {
+      "from": "S:l",
+      "to": "P:qo",
+      "count": 39,
+      "expected": 119.0,
+      "pmi_bits": -1.609,
+      "odds_ratio": 0.288,
+      "fisher_p": 1.1845155859062685e-19
+    },
+    {
+      "from": "S:r",
+      "to": "P:d",
+      "count": 32,
+      "expected": 91.4,
+      "pmi_bits": -1.514,
+      "odds_ratio": 0.323,
+      "fisher_p": 1.249426628020565e-13
+    },
+    {
+      "from": "S:in",
+      "to": "P:qo",
+      "count": 114,
+      "expected": 299.8,
+      "pmi_bits": -1.395,
+      "odds_ratio": 0.327,
+      "fisher_p": 1.0535296653881019e-40
+    },
+    {
+      "from": "S:NONE",
+      "to": "P:qo",
+      "count": 249,
+      "expected": 641.3,
+      "pmi_bits": -1.365,
+      "odds_ratio": 0.313,
+      "fisher_p": 2.1464050782936672e-88
+    },
+    {
+      "from": "S:s",
+      "to": "P:d",
+      "count": 20,
+      "expected": 50.2,
+      "pmi_bits": -1.327,
+      "odds_ratio": 0.375,
+      "fisher_p": 7.841123837530986e-07
+    },
+    {
+      "from": "S:or",
+      "to": "P:qo",
+      "count": 78,
+      "expected": 193.6,
+      "pmi_bits": -1.311,
+      "odds_ratio": 0.355,
+      "fisher_p": 2.8920038359753233e-24
+    },
+    {
+      "from": "S:ar",
+      "to": "P:d",
+      "count": 45,
+      "expected": 110.2,
+      "pmi_bits": -1.292,
+      "odds_ratio": 0.377,
+      "fisher_p": 2.3613946936396616e-13
+    }
+  ],
+  "partA_top_attracted_S_to_G": [
+    {
+      "from": "S:dy",
+      "to": "G:f",
+      "count": 25,
+      "expected": 10.1,
+      "pmi_bits": 1.315,
+      "odds_ratio": 2.654,
+      "fisher_p": 3.1896286606186023e-05
+    },
+    {
+      "from": "S:dy",
+      "to": "G:p",
+      "count": 73,
+      "expected": 31.2,
+      "pmi_bits": 1.228,
+      "odds_ratio": 2.568,
+      "fisher_p": 2.4545250281901605e-11
+    },
+    {
+      "from": "S:edy",
+      "to": "G:k",
+      "count": 1579,
+      "expected": 1086.2,
+      "pmi_bits": 0.54,
+      "odds_ratio": 1.961,
+      "fisher_p": 1.0604196322953156e-75
+    },
+    {
+      "from": "S:ody",
+      "to": "G:p",
+      "count": 38,
+      "expected": 26.2,
+      "pmi_bits": 0.538,
+      "odds_ratio": 1.494,
+      "fisher_p": 0.02586587479759884
+    },
+    {
+      "from": "S:l",
+      "to": "G:NONE",
+      "count": 572,
+      "expected": 408.5,
+      "pmi_bits": 0.486,
+      "odds_ratio": 2.364,
+      "fisher_p": 1.747430142054855e-31
+    },
+    {
+      "from": "S:am",
+      "to": "G:t",
+      "count": 30,
+      "expected": 21.7,
+      "pmi_bits": 0.47,
+      "odds_ratio": 1.502,
+      "fisher_p": 0.058441050935199385
+    },
+    {
+      "from": "S:ey",
+      "to": "G:k",
+      "count": 1420,
+      "expected": 1026.4,
+      "pmi_bits": 0.468,
+      "odds_ratio": 1.768,
+      "fisher_p": 1.2173911554125254e-51
+    },
+    {
+      "from": "S:n",
+      "to": "G:NONE",
+      "count": 121,
+      "expected": 87.9,
+      "pmi_bits": 0.462,
+      "odds_ratio": 2.202,
+      "fisher_p": 5.042968540740478e-07
+    }
+  ],
+  "partB_currierAB_syntax_invariance": {
+    "S_to_P_n_shared_pairs": 162,
+    "S_to_P_AB_spearman_r": 0.4962,
+    "S_to_P_AB_p": 1.8868699820434406e-11,
+    "S_to_G_n_shared_pairs": 86,
+    "S_to_G_AB_spearman_r": 0.4776,
+    "S_to_G_AB_p": 3.3179923775304104e-06
+  }
+}

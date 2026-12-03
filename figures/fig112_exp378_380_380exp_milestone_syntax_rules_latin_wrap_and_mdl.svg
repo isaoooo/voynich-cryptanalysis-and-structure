@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 112: 380-Experiment Milestone — Exact S-&gt;P/G Syntax Rules (exp378), MS 408 vs Latin Line-Wrap Reset (exp379) &amp; Unified Blind 5-Tier MDL Audit (exp380)">
+  <title>Figure 112: 380-Experiment Milestone — Exact S-&gt;P/G Syntax Rules (exp378), MS 408 vs Latin Line-Wrap Reset (exp379) &amp; Unified Blind 5-Tier MDL Audit (exp380)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 112 — 380-Exp Milestone: S-&gt;P/G Syntax (exp378), Latin Wrap Contrast (exp379) &amp; Unified Blind MDL (exp380)</text>
+  <text x="28" y="53" class="note">S-&gt;P/G syntax is universal across Currier A&lt;-&gt;B (r=+0.496), collapses 7-8x sharper at line wraps than Latin, and all 5 grammar tiers save 4.40 b/tok blind!</text>
+  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exact S_t -&gt; P_t+1 Syntax Rules &amp; A&lt;-&gt;B Invariance (exp378)</text>
+  <text x="192.0" y="114" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">S:edy -&gt; P:qo</text>
+  <rect x="200.0" y="107" width="35.2" height="8" rx="2" fill="#059669"/>
+  <text x="240.2" y="114" class="val" style="font-size:6.5px">PMI=+1.37b OR=4.67 (n=1378)</text>
+  <text x="192.0" y="133" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">S:ly -&gt; P:d</text>
+  <rect x="200.0" y="126" width="30.5" height="8" rx="2" fill="#059669"/>
+  <text x="235.5" y="133" class="val" style="font-size:6.5px">PMI=+1.19b OR=2.56 (n=32)</text>
+  <text x="192.0" y="152" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">S:NONE -&gt; P:k</text>
+  <rect x="200.0" y="145" width="28.7" height="8" rx="2" fill="#059669"/>
+  <text x="233.7" y="152" class="val" style="font-size:6.5px">PMI=+1.12b OR=2.84 (n=331)</text>
+  <text x="192.0" y="171" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">S:ey -&gt; P:t</text>
+  <rect x="200.0" y="164" width="24.3" height="8" rx="2" fill="#059669"/>
+  <text x="229.3" y="171" class="val" style="font-size:6.5px">PMI=+0.95b OR=2.23 (n=118)</text>
+  <text x="192.0" y="190" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">S:ain -&gt; P:k</text>
+  <rect x="200.0" y="183" width="91.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="296.7" y="190" class="val" style="font-size:6.5px">PMI=-3.57b OR=0.08 (n=3)</text>
+  <text x="192.0" y="209" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">S:r -&gt; P:qo</text>
+  <rect x="200.0" y="202" width="49.6" height="8" rx="2" fill="#dc2626"/>
+  <text x="254.6" y="209" class="val" style="font-size:6.5px">PMI=-1.93b OR=0.23 (n=46)</text>
+  <text x="192.0" y="228" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">S:s -&gt; P:qo</text>
+  <rect x="200.0" y="221" width="45.8" height="8" rx="2" fill="#dc2626"/>
+  <text x="250.8" y="228" class="val" style="font-size:6.5px">PMI=-1.78b OR=0.26 (n=28)</text>
+  <text x="40" y="254" class="val" style="font-size:6.9px;fill:#0f766e">Currier A&lt;-&gt;B Invariance: S-&gt;P r=+0.496 (p=1.9e-11) | S-&gt;G r=+0.478 (p=3.3e-06)</text>
+  <rect x="24" y="278" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="300" class="subtitle">B. Line-Wrap Retention: MS 408 vs. Wrapped Latin (exp379)</text>
+  <text x="170.0" y="327" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">MS 408 S-&gt;P Wrap</text>
+  <rect x="178.0" y="319" width="13.2" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="196.2" y="327" class="val" style="font-size:6.6px">7.9% (0.129b -&gt; 0.010b RESET!)</text>
+  <text x="170.0" y="350" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">MS 408 All 25-Pair</text>
+  <rect x="178.0" y="342" width="36.0" height="9.5" rx="2" fill="#ea580c"/>
+  <text x="219.0" y="350" class="val" style="font-size:6.6px">21.6% (0.803b -&gt; 0.173b)</text>
+  <text x="170.0" y="373" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin Apicius S-&gt;P</text>
+  <rect x="178.0" y="365" width="94.5" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="277.5" y="373" class="val" style="font-size:6.6px">56.7% (7.2x MS 408!)</text>
+  <text x="170.0" y="396" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin Apicius All</text>
+  <rect x="178.0" y="388" width="108.5" height="9.5" rx="2" fill="#3b82f6"/>
+  <text x="291.5" y="396" class="val" style="font-size:6.6px">65.1% (3.375b -&gt; 2.196b)</text>
+  <text x="170.0" y="419" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin Macer S-&gt;P</text>
+  <rect x="178.0" y="411" width="103.8" height="9.5" rx="2" fill="#059669"/>
+  <text x="286.8" y="419" class="val" style="font-size:6.6px">62.3% (7.9x MS 408!)</text>
+  <text x="170.0" y="442" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin Macer All</text>
+  <rect x="178.0" y="434" width="104.8" height="9.5" rx="2" fill="#10b981"/>
+  <text x="287.8" y="442" class="val" style="font-size:6.6px">62.9% (1.993b -&gt; 1.254b)</text>
+  <text x="40" y="468" class="axis" style="font-size:6.8px;fill:#dc2626">Wrapped to exact MS 408 line lengths, Latin retains 57-62% S-&gt;P vs MS 408 7.9%!</text>
+  <rect x="466" y="68" width="430" height="412" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 380-Exp Milestone: Blind 5-Tier MDL Audit (exp380)</text>
+  <text x="482" y="106" class="axis" style="font-size:6.8px;fill:#475569">Trained strictly on Odd folios -&gt; evaluated BLIND on 103 Even folios (8,633 toks)</text>
+  <text x="586.0" y="140" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">T0: Indep 5-Dials</text>
+  <rect x="594.0" y="130" width="129.4" height="12" rx="2" fill="#94a3b8"/>
+  <text x="728.4" y="140" class="val" style="font-size:7.1px">13.8605 b/tok</text>
+  <text x="594.0" y="155" class="axis" style="font-size:6.8px;fill:#94a3b8">baseline (PPL=14,874)</text>
+  <text x="586.0" y="184" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">T1: +Within-Word</text>
+  <rect x="594.0" y="174" width="91.7" height="12" rx="2" fill="#2563eb"/>
+  <text x="690.7" y="184" class="val" style="font-size:7.1px">9.8251 b/tok</text>
+  <text x="594.0" y="199" class="axis" style="font-size:6.8px;fill:#2563eb">+4.0354b (p=6.2e-19)</text>
+  <text x="586.0" y="228" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">T2: +Pos &amp; 3-Zone</text>
+  <rect x="594.0" y="218" width="89.9" height="12" rx="2" fill="#7c3aed"/>
+  <text x="688.9" y="228" class="val" style="font-size:7.1px">9.6322 b/tok</text>
+  <text x="594.0" y="243" class="axis" style="font-size:6.8px;fill:#7c3aed">+0.1929b (p=1.1e-15)</text>
+  <text x="586.0" y="272" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">T3: +Line Syntax</text>
+  <rect x="594.0" y="262" width="89.0" height="12" rx="2" fill="#0d9488"/>
+  <text x="688.0" y="272" class="val" style="font-size:7.1px">9.5304 b/tok</text>
+  <text x="594.0" y="287" class="axis" style="font-size:6.8px;fill:#0d9488">+0.1018b (p=1.1e-11)</text>
+  <text x="586.0" y="316" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">T4: +Folio Topic</text>
+  <rect x="594.0" y="306" width="88.3" height="12" rx="2" fill="#059669"/>
+  <text x="687.3" y="316" class="val" style="font-size:7.1px">9.4579 b/tok</text>
+  <text x="594.0" y="331" class="axis" style="font-size:6.8px;fill:#059669">+0.0724b (p=8.8e-07)</text>
+  <rect x="482" y="362" width="398" height="104" rx="6" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="494" y="384" class="val" style="font-size:7.6px;fill:#065f46">TOTAL Blind Gain (T0 -&gt; T4): +4.4026 b/tok (p=6.23e-19)</text>
+  <text x="494" y="404" class="val" style="font-size:7.4px;fill:#047857">• 38,007.5 bits saved across 8,633 blind Even tokens</text>
+  <text x="494" y="424" class="axis" style="font-size:7.2px;fill:#065f46">• Blind 5-Dial Perplexity: 14,874 -&gt; 703 (21.15x reduction!)</text>
+  <text x="494" y="444" class="axis" style="font-size:7.1px;fill:#065f46">• Every single discovered layer (Word, Pos, Syntax, Topic) is strictly causal</text>
+  <text x="28" y="498" class="note">v14.2.0 (380-Exp Milestone): 380 experiments, 112 figures, 20 CSVs, 615 primary tests (406/410 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

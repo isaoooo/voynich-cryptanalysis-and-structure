@@ -1,0 +1,35 @@
+{
+  "experiment": "Exp379",
+  "MS408_Observed_25Pair": {
+    "n_inline": 30707,
+    "n_wrap": 3345,
+    "total_25pair_inline_bits": 0.8032,
+    "total_25pair_wrap_bits": 0.1734,
+    "overall_wrap_retention_pct": 21.6,
+    "S_to_P_inline_bits": 0.12906,
+    "S_to_P_wrap_bits": 0.01022,
+    "S_to_P_retention_pct": 7.9
+  },
+  "Latin_Apicius_Wrapped_25Pair": {
+    "n_inline": 2946,
+    "n_wrap": 368,
+    "total_25pair_inline_bits": 3.3752,
+    "total_25pair_wrap_bits": 2.196,
+    "overall_wrap_retention_pct": 65.1,
+    "S_to_P_inline_bits": 0.343,
+    "S_to_P_wrap_bits": 0.1946,
+    "S_to_P_retention_pct": 56.7,
+    "median_channel_retention_pct": 91.5
+  },
+  "Latin_Macer_Wrapped_25Pair": {
+    "n_inline": 12523,
+    "n_wrap": 1565,
+    "total_25pair_inline_bits": 1.9932,
+    "total_25pair_wrap_bits": 1.2539,
+    "overall_wrap_retention_pct": 62.9,
+    "S_to_P_inline_bits": 0.3007,
+    "S_to_P_wrap_bits": 0.1874,
+    "S_to_P_retention_pct": 62.3,
+    "median_channel_retention_pct": 65.9
+  }
+}

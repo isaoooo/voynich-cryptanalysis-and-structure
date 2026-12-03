@@ -338,6 +338,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r375 = load("exp375_f3r_interior_m_anomaly_and_all_ms408_interior_m_audit.json")
     r376 = load("exp376_cross_section_bi_register_pages_and_currierAB_bridge_audit.json")
     r377 = load("exp377_5dial_bigram_transition_grammar_and_markov_predictability.json")
+    r378 = load("exp378_5dial_s_to_p_and_s_to_g_exact_syntax_transition_rules.json")
+    r379 = load("exp379_5dial_vs_latin_25pair_syntax_wrap_reset_contrast.json")
+    r380 = load("exp380_380exp_milestone_unified_5dial_grammar_mdl_and_perplexity_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -948,6 +951,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp375_post_interior_m_pch_fisher", "positive_claim", float(r375["partB_clause_reset_test_post_interior_m"]["marker_comparisons"]["P:ch"]["fisher_p"])),
         ("exp376_f68v3_biregister_labels_vs_prose_mw", "positive_claim", float(r376["partA_same_folio_labels_vs_prose_scan"]["top_10_folios"][1]["mw_p"])),
         ("exp376_f75r_within_prose_biregister_kw", "positive_claim", float(r376["partB_within_prose_paragraph_register_split"]["top_10_split_folios"][2]["kw_p"])),
+        ("exp378_s_to_p_currierAB_invariance_spearman", "positive_claim", float(r378["partB_currierAB_syntax_invariance"]["S_to_P_AB_p"])),
+        ("exp378_s_to_g_currierAB_invariance_spearman", "positive_claim", float(r378["partB_currierAB_syntax_invariance"]["S_to_G_AB_p"])),
+        ("exp378_s_edy_to_p_qo_attraction_fisher", "positive_claim", max(float(r378["partA_top_attracted_S_to_P"][0]["fisher_p"]), 1e-300)),
+        ("exp380_tier1_within_word_mdl_wilcoxon", "positive_claim", float(r380["stepwise_gains_bits_per_token"]["T0_to_T1_wilcoxon_p"])),
+        ("exp380_tier2_position_3zone_mdl_wilcoxon", "positive_claim", float(r380["stepwise_gains_bits_per_token"]["T1_to_T2_wilcoxon_p"])),
+        ("exp380_tier3_within_line_syntax_mdl_wilcoxon", "positive_claim", float(r380["stepwise_gains_bits_per_token"]["T2_to_T3_wilcoxon_p"])),
+        ("exp380_tier4_folio_topic_mdl_wilcoxon", "positive_claim", float(r380["stepwise_gains_bits_per_token"]["T3_to_T4_wilcoxon_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
