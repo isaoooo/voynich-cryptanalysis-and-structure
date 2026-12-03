@@ -1,0 +1,178 @@
+{
+  "experiment": "Exp187_Physics_vs_Text_Production_Boundary_Alignment",
+  "n_cross_leaf_transitions": 81,
+  "all_transitions_correlations": {
+    "parchment_jump_vs_lexical_jump": {
+      "spearman_r": 0.2047,
+      "perm_p": 0.03539
+    },
+    "parchment_jump_vs_char_bigram_jump": {
+      "spearman_r": 0.2028,
+      "perm_p": 0.03699
+    }
+  },
+  "within_quire_only_correlations": {
+    "parchment_jump_vs_lexical_jump": {
+      "spearman_r": 0.1672,
+      "perm_p": 0.08618
+    },
+    "parchment_jump_vs_char_bigram_jump": {
+      "spearman_r": 0.1621,
+      "perm_p": 0.09078
+    }
+  },
+  "quire_boundary_simultaneous_jump_contrast": {
+    "n_quire_boundaries": 10,
+    "n_within_quire": 71,
+    "parchment_jump": {
+      "mean_quire_boundary": 0.2748,
+      "mean_within_quire": 0.2348,
+      "delta": 0.0401,
+      "perm_p": 0.17561
+    },
+    "lexical_jump": {
+      "mean_quire_boundary": 0.8749,
+      "mean_within_quire": 0.7271,
+      "delta": 0.1479,
+      "perm_p": 0.00067
+    },
+    "char_bigram_jump": {
+      "mean_quire_boundary": 0.1897,
+      "mean_within_quire": 0.1313,
+      "delta": 0.0584,
+      "perm_p": 0.03532
+    },
+    "mirror_contact_drop": {
+      "mean_quire_boundary": -0.1097,
+      "mean_within_quire": -0.1338,
+      "delta": 0.0241,
+      "perm_p": 0.22393
+    }
+  },
+  "top8_joint_physical_and_textual_seams": [
+    {
+      "from": "f65v",
+      "to": "f75r",
+      "quire_from": "H",
+      "quire_to": "M",
+      "parch_jump": 0.51302,
+      "lex_jump": 0.88155,
+      "bg_jump": 0.22668,
+      "mirror_contact": 0.1284,
+      "is_quire_boundary": true,
+      "is_scribe_boundary": true,
+      "is_currier_boundary": false,
+      "joint_z": 3.18
+    },
+    {
+      "from": "f42v",
+      "to": "f43r",
+      "quire_from": "F",
+      "quire_to": "F",
+      "parch_jump": 0.47125,
+      "lex_jump": 0.92198,
+      "bg_jump": 0.18794,
+      "mirror_contact": -0.0657,
+      "is_quire_boundary": false,
+      "is_scribe_boundary": true,
+      "is_currier_boundary": true,
+      "joint_z": 3.129
+    },
+    {
+      "from": "f24v",
+      "to": "f25r",
+      "quire_from": "C",
+      "quire_to": "D",
+      "parch_jump": 0.3768,
+      "lex_jump": 0.97381,
+      "bg_jump": 0.21314,
+      "mirror_contact": 0.18,
+      "is_quire_boundary": true,
+      "is_scribe_boundary": false,
+      "is_currier_boundary": false,
+      "joint_z": 2.733
+    },
+    {
+      "from": "f46v",
+      "to": "f47r",
+      "quire_from": "F",
+      "quire_to": "F",
+      "parch_jump": 0.49875,
+      "lex_jump": 0.82747,
+      "bg_jump": 0.18976,
+      "mirror_contact": 0.1102,
+      "is_quire_boundary": false,
+      "is_scribe_boundary": true,
+      "is_currier_boundary": true,
+      "joint_z": 2.68
+    },
+    {
+      "from": "f104v",
+      "to": "f105r",
+      "quire_from": "T",
+      "quire_to": "T",
+      "parch_jump": 0.6166,
+      "lex_jump": 0.63041,
+      "bg_jump": 0.05393,
+      "mirror_contact": 0.1997,
+      "is_quire_boundary": false,
+      "is_scribe_boundary": false,
+      "is_currier_boundary": false,
+      "joint_z": 2.233
+    },
+    {
+      "from": "f87v",
+      "to": "f88r",
+      "quire_from": "O",
+      "quire_to": "O",
+      "parch_jump": 0.39462,
+      "lex_jump": 0.88003,
+      "bg_jump": 0.12851,
+      "mirror_contact": -0.0034,
+      "is_quire_boundary": false,
+      "is_scribe_boundary": false,
+      "is_currier_boundary": false,
+      "joint_z": 2.211
+    },
+    {
+      "from": "f26v",
+      "to": "f27r",
+      "quire_from": "D",
+      "quire_to": "D",
+      "parch_jump": 0.36983,
+      "lex_jump": 0.89248,
+      "bg_jump": 0.2209,
+      "mirror_contact": 0.1145,
+      "is_quire_boundary": false,
+      "is_scribe_boundary": true,
+      "is_currier_boundary": true,
+      "joint_z": 2.099
+    },
+    {
+      "from": "f35v",
+      "to": "f36r",
+      "quire_from": "E",
+      "quire_to": "E",
+      "parch_jump": 0.41872,
+      "lex_jump": 0.81531,
+      "bg_jump": 0.1531,
+      "mirror_contact": 0.0462,
+      "is_quire_boundary": false,
+      "is_scribe_boundary": false,
+      "is_currier_boundary": false,
+      "joint_z": 1.946
+    }
+  ],
+  "headline_metrics": {
+    "n_transitions": 81,
+    "all_parch_vs_lex_spearman_r": 0.2047,
+    "all_parch_vs_lex_perm_p": 0.03539,
+    "all_parch_vs_bg_spearman_r": 0.2028,
+    "all_parch_vs_bg_perm_p": 0.03699,
+    "within_quire_parch_vs_lex_r": 0.1672,
+    "within_quire_parch_vs_lex_p": 0.08618,
+    "quire_boundary_parch_jump_p": 0.17561,
+    "quire_boundary_lex_jump_p": 0.00067,
+    "quire_boundary_mirror_drop_p": 0.22393
+  }
+}

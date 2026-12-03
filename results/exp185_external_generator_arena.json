@@ -1,0 +1,145 @@
+{
+  "experiment": "Exp185_Standing_External_Voynich_Research_Arena",
+  "models": {
+    "MS408_Real_Reference": {
+      "n_lines": 1200,
+      "n_words": 8209,
+      "vocab_types": 2743,
+      "ttr": 0.3341,
+      "ecc_5gram_correct_pct": 52.56,
+      "wrap_mi_retention_pct": 47.6,
+      "line_final_m_ary_enrich": 4.155,
+      "cross_half_slot_r_pos": 0.635,
+      "schnakenberg_sigma": 1.9053,
+      "directed_3word_cycles": 312,
+      "arena_6d_dist_to_ms408": 0.0,
+      "arena_axes_passed_of_6": 6,
+      "failure_modes": []
+    },
+    "WorkshopC_Evolved_Structured_Notation": {
+      "n_lines": 1200,
+      "n_words": 9600,
+      "vocab_types": 2643,
+      "ttr": 0.2753,
+      "ecc_5gram_correct_pct": 60.17,
+      "wrap_mi_retention_pct": 80.75,
+      "line_final_m_ary_enrich": 3.971,
+      "cross_half_slot_r_pos": 0.5706,
+      "schnakenberg_sigma": 2.0355,
+      "directed_3word_cycles": 536,
+      "arena_6d_dist_to_ms408": 1.138,
+      "arena_axes_passed_of_6": 6,
+      "failure_modes": []
+    },
+    "Timm_Schinner_2020_Official_SelfCitation": {
+      "n_lines": 1189,
+      "n_words": 10810,
+      "vocab_types": 2222,
+      "ttr": 0.2056,
+      "ecc_5gram_correct_pct": 54.2,
+      "wrap_mi_retention_pct": 196.26,
+      "line_final_m_ary_enrich": 4.731,
+      "cross_half_slot_r_pos": 0.5266,
+      "schnakenberg_sigma": 1.5294,
+      "directed_3word_cycles": 686,
+      "arena_6d_dist_to_ms408": 1.685,
+      "arena_axes_passed_of_6": 5,
+      "failure_modes": [
+        "NoWrapReset(196%)"
+      ]
+    },
+    "Averyanov_2026_Style_6Table_Verbose_Cipher": {
+      "n_lines": 1200,
+      "n_words": 9600,
+      "vocab_types": 420,
+      "ttr": 0.0437,
+      "ecc_5gram_correct_pct": 52.97,
+      "wrap_mi_retention_pct": 156.82,
+      "line_final_m_ary_enrich": 2.421,
+      "cross_half_slot_r_pos": 0.4675,
+      "schnakenberg_sigma": 0.7478,
+      "directed_3word_cycles": 1712,
+      "arena_6d_dist_to_ms408": 3.831,
+      "arena_axes_passed_of_6": 5,
+      "failure_modes": [
+        "NoWrapReset(157%)"
+      ]
+    },
+    "Greshko_2025_Official_Naibbe_Pliny": {
+      "n_lines": 1199,
+      "n_words": 9592,
+      "vocab_types": 3122,
+      "ttr": 0.3255,
+      "ecc_5gram_correct_pct": 64.02,
+      "wrap_mi_retention_pct": 486.99,
+      "line_final_m_ary_enrich": 1.171,
+      "cross_half_slot_r_pos": 0.126,
+      "schnakenberg_sigma": 1.5288,
+      "directed_3word_cycles": 609,
+      "arena_6d_dist_to_ms408": 4.294,
+      "arena_axes_passed_of_6": 3,
+      "failure_modes": [
+        "NoWrapReset(487%)",
+        "NoLineFinalM(1.17x)",
+        "NoSlotSyntax(r=+0.13)"
+      ]
+    },
+    "Celsus_Historical_Latin_Prose": {
+      "n_lines": 1199,
+      "n_words": 9592,
+      "vocab_types": 3267,
+      "ttr": 0.3406,
+      "ecc_5gram_correct_pct": 34.58,
+      "wrap_mi_retention_pct": 326.92,
+      "line_final_m_ary_enrich": 0.97,
+      "cross_half_slot_r_pos": 0.1463,
+      "schnakenberg_sigma": 4.1403,
+      "directed_3word_cycles": 162,
+      "arena_6d_dist_to_ms408": 4.003,
+      "arena_axes_passed_of_6": 2,
+      "failure_modes": [
+        "ECC(34.6% vs 52.6%)",
+        "NoWrapReset(327%)",
+        "NoLineFinalM(0.97x)",
+        "NoSlotSyntax(r=+0.15)"
+      ]
+    },
+    "Rugg_2004_Cardan_Grille": {
+      "n_lines": 1200,
+      "n_words": 9600,
+      "vocab_types": 138,
+      "ttr": 0.0144,
+      "ecc_5gram_correct_pct": 48.95,
+      "wrap_mi_retention_pct": 34.14,
+      "line_final_m_ary_enrich": 0.861,
+      "cross_half_slot_r_pos": -0.0315,
+      "schnakenberg_sigma": 9.5078,
+      "directed_3word_cycles": 0,
+      "arena_6d_dist_to_ms408": 4.344,
+      "arena_axes_passed_of_6": 2,
+      "failure_modes": [
+        "NoLineFinalM(0.86x)",
+        "NoSlotSyntax(r=-0.03)",
+        "TinyVocab(138 types)",
+        "LowCycles(0)"
+      ]
+    }
+  },
+  "antenore_hebrew_abjad_audit": {
+    "n_mapped_chars": 150588,
+    "shin_S_share_pct": 10.49,
+    "reference_hebrew_shin_pct": 4.6,
+    "kl_bits_vs_hebrew_ref": 0.5862,
+    "kl_bits_vs_uniform_random": 0.7424,
+    "closer_to_uniform_than_hebrew": false
+  },
+  "headline_metrics": {
+    "n_models_benchmarked": 6,
+    "top_external_model": "Timm_Schinner_2020_Official_SelfCitation",
+    "timm_official_axes_passed": 5,
+    "greshko_official_naibbe_axes_passed": 3,
+    "rugg_grille_axes_passed": 2,
+    "workshopC_axes_passed": 6,
+    "antenore_hebrew_closer_to_uniform": false
+  }
+}

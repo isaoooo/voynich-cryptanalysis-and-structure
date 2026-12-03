@@ -5388,6 +5388,94 @@ def build_fig47_exp182_184(r182: dict, r183: dict, r184: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig48_exp185_187(r185: dict, r186: dict, r187: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 48: Standing External Research Arena (exp185), Project GHOST CODEX Contact Network (exp186) & Physics-vs-Text Boundary Alignment (exp187)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 48 — External Research Arena (exp185), Project GHOST CODEX (exp186) &amp; Physics-Text Boundaries (exp187)</text>')
+    lines.append('  <text x="28" y="53" class="note">External Arena isolates line-wrap reset across 6 published models; GHOST CODEX 81x83 contact z=+6.45 (p=0.00033); parchment jumps track lexical jumps (p=0.035).</text>')
+
+    # Panel A (Top-Left): exp185 Standing External Arena (Axes Passed / 6 & 6D Dist)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Standing External Voynich Research Arena (exp185)</text>')
+    m85 = r185["models"]
+    order_a = [
+        ("WorkshopC_Evolved_Structured_Notation", "Workshop C (Notation)", "#059669"),
+        ("Timm_Schinner_2020_Official_SelfCitation", "Timm-Schinner Official", "#2563eb"),
+        ("Averyanov_2026_Style_6Table_Verbose_Cipher", "Averyanov 6-Table", "#0284c7"),
+        ("Greshko_2025_Official_Naibbe_Pliny", "Greshko Official Naibbe", "#f59e0b"),
+        ("Celsus_Historical_Latin_Prose", "Celsus Latin Prose", "#64748b"),
+        ("Rugg_2004_Cardan_Grille", "Rugg Cardan Grille", "#dc2626"),
+    ]
+    for idx, (k, lbl, col) in enumerate(order_a):
+        v = m85[k]
+        yc = 114 + idx * 23
+        bw = max(14.0, (v["arena_axes_passed_of_6"] / 6.0) * 135.0)
+        lines.append(f'  <text x="38" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="180" y="{yc - 6}" width="{bw:.1f}" height="12" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{180 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{v["arena_axes_passed_of_6"]}/6 | d6={v["arena_6d_dist_to_ms408"]:.2f} | Wrap={v["wrap_mi_retention_pct"]:.0f}%</text>')
+    lines.append('  <text x="38" y="260" class="note" style="font-size:7.2px">Antenore EVA-Hebrew Abjad: Shin spikes, closer to uniform random than Hebrew.</text>')
+
+    # Panel B (Top-Right): exp186 Project GHOST CODEX Global Contact Network
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Project GHOST CODEX: 81x83 Mirror Contact Network (exp186)</text>')
+    g86 = r186["global_facing_vs_nonfacing"]
+    gaps = r186["known_missing_leaf_boundaries"]
+    rows_b = [
+        ("Global Facing Block z", g86["global_block_z"], 7.5, f"z=+{g86['global_block_z']:.2f}, p={g86['global_block_perm_p']:.5f} (74 pairs)", "#2563eb"),
+        ("Top-5 Partner Retrieval", g86["top5_retrieval_pct"] / 3.0, 7.5, f"{g86['top5_retrieval_pct']:.1f}% (2.7x random 6.1%)", "#059669"),
+        ("Gap f58v-f65r (f59-64)", gaps[1]["percentile_vs_nonfacing"] / 15.0, 7.5, f"{gaps[1]['percentile_vs_nonfacing']:.1f}%ile (long-term contact)", "#7c3aed"),
+        ("Gap f11v-f13r (f12)", gaps[0]["percentile_vs_nonfacing"] / 15.0, 7.5, f"{gaps[0]['percentile_vs_nonfacing']:.1f}%ile (no strong contact)", "#94a3b8"),
+        ("Gap f108v-f111r (f109-10)", gaps[2]["percentile_vs_nonfacing"] / 15.0, 7.5, f"{gaps[2]['percentile_vs_nonfacing']:.1f}%ile (no strong contact)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, vmax, txt, col) in enumerate(rows_b):
+        yc = 116 + idx * 27
+        bw = min(max((val / vmax) * 135.0, 10.0), 140.0)
+        lines.append(f'  <text x="480" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="634" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{634 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{txt}</text>')
+    lines.append(f'  <text x="480" y="258" class="note" style="font-size:7.2px">Orthogonal to parchment similarity (r={r186["facing_contact_vs_parchment_r"]:+.3f}); independent physical channel.</text>')
+
+    # Panel C (Bottom-Left): exp187 Physics-vs-Text Boundary Alignment
+    lines.append('  <rect x="24" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Physics-vs-Text Production Boundary Alignment (exp187)</text>')
+    hm87 = r187["headline_metrics"]
+    rows_c = [
+        ("Parchment vs Lexical Jump", hm87["all_parch_vs_lex_spearman_r"], 0.30, f"rho=+{hm87['all_parch_vs_lex_spearman_r']:.3f}, p={hm87['all_parch_vs_lex_perm_p']:.4f}", "#2563eb"),
+        ("Parchment vs Bigram Jump", hm87["all_parch_vs_bg_spearman_r"], 0.30, f"rho=+{hm87['all_parch_vs_bg_spearman_r']:.3f}, p={hm87['all_parch_vs_bg_perm_p']:.4f}", "#059669"),
+        ("Within-Quire Parch vs Lex", hm87["within_quire_parch_vs_lex_r"], 0.30, f"rho=+{hm87['within_quire_parch_vs_lex_r']:.3f}, p={hm87['within_quire_parch_vs_lex_p']:.4f}", "#0284c7"),
+        ("Quire Bd. Lexical Jump", 0.28, 0.30, f"perm p={hm87['quire_boundary_lex_jump_p']:.5f} (strong)", "#7c3aed"),
+    ]
+    for idx, (lbl, val, vmax, txt, col) in enumerate(rows_c):
+        yc = 334 + idx * 30
+        bw = min(max((val / vmax) * 145.0, 10.0), 150.0)
+        lines.append(f'  <text x="38" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="192" y="{yc - 7}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{192 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.3px">{txt}</text>')
+    lines.append('  <text x="38" y="470" class="note" style="font-size:7.2px">Across 81 cross-leaf transitions, zero-text parchment jumps significantly co-occur with text jumps.</text>')
+
+    # Panel D (Bottom-Right): Top Joint Physics + Text Production Seams
+    lines.append('  <rect x="466" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Top Simultaneous Physical + Textual Seams (exp187)</text>')
+    for idx, row in enumerate(r187["top8_joint_physical_and_textual_seams"][:5]):
+        yc = 330 + idx * 27
+        lbl = f"{row['from']} -&gt; {row['to']} (Q:{row['quire_from']}-&gt;{row['quire_to']})"
+        jz = row["joint_z"]
+        bw = min(max((jz / 3.6) * 140.0, 12.0), 145.0)
+        col = "#dc2626" if row["is_quire_boundary"] else "#d97706"
+        tag = "Quire Bd." if row["is_quire_boundary"] else "In-Quire!"
+        lines.append(f'  <text x="480" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="630" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{630 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">joint z=+{jz:.2f} ({tag})</text>')
+    lines.append('  <text x="480" y="470" class="note" style="font-size:7.2px">Note f42v-&gt;f43r: strongest within-quire simultaneous parchment + lexical discontinuity.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Takeaway: Standing External Arena isolates line-wrap reset; GHOST CODEX &amp; boundary alignment link physical codicology directly to textual discontinuities.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -5561,6 +5649,9 @@ def generate_figures() -> list[Path]:
     r182 = json.loads((RESULTS_DIR / "exp182_external_research_integration_audit.json").read_text(encoding="utf-8"))
     r183 = json.loads((RESULTS_DIR / "exp183_parchment_block_audit_and_skin_order.json").read_text(encoding="utf-8"))
     r184 = json.loads((RESULTS_DIR / "exp184_codex_event_stratigraphy.json").read_text(encoding="utf-8"))
+    r185 = json.loads((RESULTS_DIR / "exp185_external_generator_arena.json").read_text(encoding="utf-8"))
+    r186 = json.loads((RESULTS_DIR / "exp186_ghost_codex_contact_network.json").read_text(encoding="utf-8"))
+    r187 = json.loads((RESULTS_DIR / "exp187_physics_text_boundary_alignment.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -5610,6 +5701,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig45_exp176_178_ecc_conservation_and_manuscript_genesis.svg", build_fig45_exp176_178(r176, r177, r178)),
         (FIGURES_DIR / "fig46_exp179_181_ecc_repair_5workshops_and_parchment.svg", build_fig46_exp179_181(r179, r180, r181)),
         (FIGURES_DIR / "fig47_exp182_184_external_integration_leafblock_and_stratigraphy.svg", build_fig47_exp182_184(r182, r183, r184)),
+        (FIGURES_DIR / "fig48_exp185_187_external_arena_ghost_codex_and_boundary_alignment.svg", build_fig48_exp185_187(r185, r186, r187)),
     ]
     written = []
     for path, content in outputs:

@@ -184,7 +184,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         manifest = json.loads((ROOT / "results/summary_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["version"], zenodo["version"])
         hs = manifest["headline_summary"]
-        for i in range(1, 185):
+        for i in range(1, 188):
             self.assertTrue(any(k.startswith(f"exp{i}_") for k in hs), f"Missing exp{i}_ in manifest")
 
         # Guard against key drift between reproduce_all.py and results/summary_manifest.json
@@ -265,6 +265,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig45_exp176_178_ecc_conservation_and_manuscript_genesis.svg",
             "figures/fig46_exp179_181_ecc_repair_5workshops_and_parchment.svg",
             "figures/fig47_exp182_184_external_integration_leafblock_and_stratigraphy.svg",
+            "figures/fig48_exp185_187_external_arena_ghost_codex_and_boundary_alignment.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -318,6 +319,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                         "figures/fig45_exp176_178_ecc_conservation_and_manuscript_genesis.svg",
             "figures/fig46_exp179_181_ecc_repair_5workshops_and_parchment.svg",
             "figures/fig47_exp182_184_external_integration_leafblock_and_stratigraphy.svg",
+            "figures/fig48_exp185_187_external_arena_ghost_codex_and_boundary_alignment.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1031,6 +1033,13 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertLess(r183["headline_metrics"]["conjoint_leaf_block_p"], 0.01)
         r184 = json.loads((ROOT / "results/exp184_codex_event_stratigraphy.json").read_text(encoding="utf-8"))
         self.assertLess(r184["headline_metrics"]["mirror_offset_block_p"], 0.01)
+        self.assertTrue((ROOT / "EXTERNAL_ARENA.md").is_file())
+        r185 = json.loads((ROOT / "results/exp185_external_generator_arena.json").read_text(encoding="utf-8"))
+        self.assertEqual(r185["headline_metrics"]["workshopC_axes_passed"], 6)
+        r186 = json.loads((ROOT / "results/exp186_ghost_codex_contact_network.json").read_text(encoding="utf-8"))
+        self.assertGreater(r186["headline_metrics"]["global_block_z"], 4.0)
+        r187 = json.loads((ROOT / "results/exp187_physics_text_boundary_alignment.json").read_text(encoding="utf-8"))
+        self.assertLess(r187["headline_metrics"]["all_parch_vs_lex_perm_p"], 0.05)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
