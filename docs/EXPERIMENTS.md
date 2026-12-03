@@ -1522,3 +1522,24 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Compiles `21` empirically verified, confound-controlled 5-slot meanings across all `5` slot layers with explicit replication domains, explicit null/falsified boundaries, and hard epistemic cap `<= 85/100` (`0` historical plaintext words claimed), covering **`100.00%` of all MS 408 tokens with `>= 1`**, **`92.78%` with `>= 2`**, and **`60.64%` with `>= 3`** verified slot meanings.
 
 ![Figure 99 — 340-Exp Milestone: Zodiac Fixed-Frame Flip, Herbal/Recipes Bridge & 5-Slot Atlas CSV](../figures/fig99_exp339_341_340exp_milestone_zodiac_frames_herbal_bridge_and_5slot_atlas.svg)
+
+
+---
+
+## Section 99: 100-Figure Milestone (`v13.0.0`) — Zodiac 12-Sign Root Network, 5-Way Medieval Taxonomy Knockout & Full-Manuscript 21-Rule 5-Slot Audit (`exp342`–`exp344`)
+
+- **Experiment 342 — Zodiac 12-Sign Nymph Root-Sharing Network (`src/exp342_zodiac_12signs_nymph_root_sharing_and_cross_month_network.py`)**:
+  - Across all `344` Zodiac `Lz` Nymph Labels, surface TTR is `81.1%` (`279/344`), yet peeled root skeletons collapse by half to **`140` skeletons (`41.7%` TTR)**.
+  - Cross-sign peeled-root Jaccard tracks the 12-month cycle (`r = -0.2563, Mantel p = 0.0140`) and Within-Solstice-Half sharing beats Cross-Half (`0.1189 vs 0.0871, p = 0.0140`), while same-sign `Lz` -> Ring root overlap tests **null (`31.91% vs 34.51%, p = 0.937`)**.
+- **Experiment 343 — 5-Way Medieval Astrological & Humoral Taxonomy Showdown (`src/exp343_medieval_4humors_7planets_12signs_llull9_information_match.py`)**:
+  - Competing 5 authentic 14c–15c classifications on the exact same 12 Zodiac folios (`5,000x` permutations):
+    - **`#1 M1_2Polarity_Solstice_Half (K = 2)`**: **`coh = +0.7533 (z = +5.75, p = 0.0018)`**, `22D adjR2 = +0.382`, **`Vowel(a-e) adjR2 = +0.761`**!
+    - **`#2 M2_4Seasons_Calendar (K = 4)`**: **`coh = +0.5698 (z = +3.84, p = 0.0022)`**, `22D adjR2 = +0.404`, `Vowel(a-e) adjR2 = +0.637`.
+    - **`#3 M4_3Modalities (Cardinal/Fixed/Mutable)`**: `z = -0.83, p = 0.822` (**FALSIFIED**).
+    - **`#4 M3_4Elements/4Humors (Fire/Earth/Air/Water)`**: `z = -1.12, p = 0.888` (**FALSIFIED**).
+    - **`#5 M5_7Planets Classical Rulership`**: `z = -1.25, p = 0.912` (**FALSIFIED**).
+  - **Verdict**: MS 408's Zodiac is organized as an **empirical solar/seasonal almanac**, NOT classical horoscopic astrology.
+- **Experiment 344 — 100-Figure Milestone: Full-Manuscript 21-Rule 5-Slot Atlas Audit (`src/exp344_100fig_milestone_full_manuscript_5slot_decoder_audit.py`)**:
+  - Evaluates the frozen `Exp341` 21-rule atlas across all `36,000+` tokens of MS 408: blind Odd->Even replication hits **`r = +0.9203 (p = 6.80e-18)`**, 8-section fingerprints cleanly separate Balneo (`46.9%` Fluid, `11.6%` Warm `V:a`) from Zodiac (`46.6%` Label `P:o`), and 100% OOV blind Even-Quire decoding achieves Start/End **`AUROC = 0.8079`** (`n = 1,240`), Label/Prose **`0.6828`** (`n = 3,563`), and Herbal-A vs Currier-B **`0.5805`** (`n = 2,803`) (`0` plaintext words claimed).
+
+![Figure 100 — 100-Figure Milestone: Zodiac Root Network, Medieval 5-Taxonomy Showdown & Full-MS 5-Slot Audit](../figures/fig100_exp342_344_100fig_milestone_zodiac_network_medieval_showdown_and_5slot_audit.svg)

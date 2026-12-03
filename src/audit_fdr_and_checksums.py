@@ -302,6 +302,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r338 = load("exp338_ab_unified_ol_or_edy_roots_vs_latin_alignment.json")
     r339 = load("exp339_zodiac_lz_a_vs_e_minimal_pairs_and_slot_template_anatomy.json")
     r340 = load("exp340_340exp_milestone_zodiac_warm_cold_bridge_to_herbal_and_q20.json")
+    r342 = load("exp342_zodiac_12signs_nymph_root_sharing_and_cross_month_network.json")
+    r343 = load("exp343_medieval_4humors_7planets_12signs_llull9_information_match.json")
+    r344 = load("exp344_100fig_milestone_full_manuscript_5slot_decoder_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -831,6 +834,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp340_herbalA_vs_recipes_pre_post_zodiac_fisher", "positive_claim", float(r340["partA_herbalA_vs_recipes_pre_post_fisher"]["p"])),
         ("exp340_q20_archetypes_zodiac_vowel_kruskal", "positive_claim", float(r340["partB_q20_kruskal_a_minus_e"]["p"])),
         ("exp340_herbalA_pre_post_zodiac_vs_root_visual_null_check", "null_result", float(r340["partC_herbalA_pre_minus_post_zodiac_vs_root_visuals"]["vs_vert_centroid_p"])),
+        ("exp342_zodiac_12sign_root_sharing_mantel", "positive_claim", float(r342["partB_cross_sign_root_sharing"]["mantel_p"])),
+        ("exp342_zodiac_same_sign_lz_ring_null_check", "null_result", float(r342["partC_same_sign_lz_to_ring_root_bridge"]["perm_p"])),
+        ("exp343_zodiac_2polarity_solstice_cohesion_perm", "positive_claim", float(r343["models"]["M1_2Polarity_Solstice_Half"]["cohesion_perm_p"])),
+        ("exp343_zodiac_4seasons_cohesion_perm", "positive_claim", float(r343["models"]["M2_4Seasons_Calendar"]["cohesion_perm_p"])),
+        ("exp343_zodiac_4elements_humors_null_check", "null_result", float(r343["models"]["M3_4Elements_4Humors_Triplicity"]["cohesion_perm_p"])),
+        ("exp343_zodiac_7planets_rulership_null_check", "null_result", float(r343["models"]["M5_7Planets_Classical_Rulership"]["cohesion_perm_p"])),
+        ("exp344_atlas21_blind_odd_even_replication", "positive_claim", float(r344["partA_blind_odd_to_even_replication"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

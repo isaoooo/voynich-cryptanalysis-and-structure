@@ -9619,6 +9619,104 @@ def build_fig99_exp339_341(r339: dict, r340: dict, r341: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig100_exp342_344(r342: dict, r343: dict, r344: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 100 (100-FIGURE MILESTONE — v13.0.0): Zodiac 12-Sign Root Network (Exp342), Medieval 5-Taxonomy Showdown (Exp343) & Full-Manuscript 21-Rule 5-Slot Atlas Audit (Exp344)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 100 (100-Figure Milestone) — Zodiac Root Network (Exp342), Medieval 5-Taxonomy Showdown (Exp343) &amp; Full-MS 5-Slot Audit (Exp344)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp342: 344 Zodiac labels collapse to 140 roots tracking months (p=0.014); Exp343: 2-Solstice (z=+5.75) &amp; 4-Seasons (+3.84) CRUSH 4-Humors/3-Modes/7-Planets (ALL NULL); Exp344: 21-rule atlas Odd-&gt;Even r=+0.920.</text>')
+
+    # Panel A (Top-Left): Exp343 5-Way Medieval Astrological / Humoral Taxonomy Showdown (KNOCKOUT!)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 5-Way Medieval Taxonomy Showdown on 12 Zodiac Folios (Exp343)</text>')
+    rk = r343["ranking_by_cohesion_z"]
+    short_m = {
+        "M1_2Polarity_Solstice_Half": "#1 2-Solstice Half",
+        "M2_4Seasons_Calendar": "#2 4-Seasons",
+        "M4_3Modalities_Quadruplicity": "#3 3-Modalities",
+        "M3_4Elements_4Humors_Triplicity": "#4 4-Elements/Humors",
+        "M5_7Planets_Classical_Rulership": "#5 7-Planet Rulers",
+    }
+    ax0 = 158.0
+    for idx, row in enumerate(rk):
+        yc = 116 + idx * 26
+        zv = row["cohesion_z"]
+        col = "#059669" if idx == 0 else ("#2563eb" if idx == 1 else "#dc2626")
+        bw = min(max(abs(zv) * 19.0, 6.0), 115.0)
+        lbl = short_m.get(row["model"], row["model"][:18])
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        tag = f"z={zv:+.2f} (p={row['cohesion_perm_p']:.4f}) | V-adjR2={row['vowel_dial_ae_adj_r2']:+.2f}"
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(tag)}</text>')
+    lines.append('  <text x="40" y="258" class="val" style="font-size:7.0px;fill:#059669">Verdict: Solar/Seasonal Almanac (z=+5.75/+3.84), NOT horoscopic astrology (p=0.82-0.91)!</text>')
+
+    # Panel B (Top-Right): Exp342 Zodiac 12-Sign Root Network & Same-Sign Ring Null
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Zodiac 12-Sign Nymph Root Network (Exp342, n=344 Labels)</text>')
+    pb = r342["partB_cross_sign_root_sharing"]
+    pc = r342["partC_same_sign_lz_to_ring_root_bridge"]
+    b_rows = [
+        ("Surface Word TTR", r342["global_surface_ttr"] * 100.0, f"81.1% (279 unique / 344 tokens)", "#64748b"),
+        ("Peeled Skel TTR", r342["global_peeled_skel_ttr"] * 100.0, f"41.7% (collapses to 140 roots!)", "#2563eb"),
+        ("Within-Half Jacc", pb["mean_within_solstice_half_jaccard"] * 500.0, f"Within 0.119 vs Cross 0.087 (p=0.014!)", "#059669"),
+        ("Month Mantel |r|", abs(pb["cyclic_month_dist_vs_root_jaccard_r"]) * 200.0, f"r=-0.256 (Mantel p=0.0140)", "#059669"),
+        ("Same-Sign Ring", pc["obs_same_sign_overlap_pct"], f"31.9% vs Cross Null 34.5% (p=0.937 NULL)", "#dc2626"),
+    ]
+    bx0 = 580.0
+    for idx, (lbl, mag, txt, col) in enumerate(b_rows):
+        yc = 116 + idx * 26
+        bw = min(max(mag * 1.25, 6.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="258" class="axis" style="font-size:7.0px;fill:#475569">Peeled roots track the 12-month cycle independently of prefixes/suffixes; rings remain decoupled.</text>')
+
+    # Panel C (Bottom-Left): Exp344B Full-Manuscript 8-Section 5-Slot Fingerprints
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Full-Manuscript 8-Section 5-Slot Fingerprints (Exp344B)</text>')
+    sf = r344["partB_8section_structural_fingerprints"]
+    c_keys = [("B", "Balneo (Water)"), ("S", "Recipes (Q20)"), ("H_B", "Herbal-B"), ("H_A", "Herbal-A"), ("P", "Pharma"), ("Z", "Zodiac")]
+    cx0 = 122.0
+    for idx, (k, lbl) in enumerate(c_keys):
+        yc = 326 + idx * 22
+        fl = sf[k]["fluid_proc_qo_edy_pct"]
+        lb = sf[k]["entity_label_Po_pct"]
+        bw1 = min(max(fl * 2.2, 4.0), 110.0)
+        bw2 = min(max(lb * 2.2, 4.0), 110.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw1:.1f}" height="5" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc + 0.5}" width="{bw2:.1f}" height="5" rx="1.5" fill="#d97706"/>')
+        lines.append(f'  <text x="{cx0 + max(bw1, bw2) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">Fluid={fl:.1f}% | Label(o)={lb:.1f}% | V:a={sf[k]["warm_Va_pct"]:.1f}%</text>')
+    lines.append('  <text x="40" y="464" class="axis" style="font-size:6.9px;fill:#475569">Blue=Fluid(qo+edy) | Orange=EntityLabel(P:o) | Balneo=46.9% Fluid vs Zodiac=46.6% Label(o)!</text>')
+
+    # Panel D (Bottom-Right): Exp344A/C Blind Odd->Even & 100% OOV Zero-Dict Benchmark (21 Atlas Rules)
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. 21-Rule Atlas Blind Odd-&gt;Even &amp; 100% OOV Decoding (Exp344)</text>')
+    ob = r344["partC_blind_even_100pct_oov_benchmark"]
+    oe = r344["partA_blind_odd_to_even_replication"]
+    d_rows = [
+        ("Odd->Even 42-Cell r", oe["spearman_r"], f"r={oe['spearman_r']:+.4f} (p=6.8e-18!)", "#059669"),
+        ("OOV Start vs End", ob["task1_line_start_vs_end_oov"]["auroc"], f"AUROC={ob['task1_line_start_vs_end_oov']['auroc']:.4f} (n=1,240 OOV)", "#2563eb"),
+        ("OOV Label vs Prose", ob["task2_label_vs_prose_oov"]["auroc"], f"AUROC={ob['task2_label_vs_prose_oov']['auroc']:.4f} (n=3,563 OOV)", "#2563eb"),
+        ("OOV H_A vs CurB", ob["task3_herbalA_vs_currierB_oov"]["auroc"], f"AUROC={ob['task3_herbalA_vs_currierB_oov']['auroc']:.4f} (n=2,803 OOV)", "#7c3aed"),
+    ]
+    dx0 = 594.0
+    for idx, (lbl, val, txt, col) in enumerate(d_rows):
+        yc = 332 + idx * 28
+        bw = min(max(val * 135.0, 6.0), 135.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="454" class="val" style="font-size:7.1px;fill:#059669">100-Figure Milestone Complete: 344 Exps, 100 SVGs, 19 CSVs, 0 unproven plaintext words.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v13.0.0 (100-Fig Milestone): 344 experiments, 100 figures, 19 CSVs, 534 primary tests (350/355 global BH-FDR &lt; 0.05; 20/20 Frozen Core).</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -9949,6 +10047,9 @@ def generate_figures() -> list[Path]:
     r339 = json.loads((RESULTS_DIR / "exp339_zodiac_lz_a_vs_e_minimal_pairs_and_slot_template_anatomy.json").read_text(encoding="utf-8"))
     r340 = json.loads((RESULTS_DIR / "exp340_340exp_milestone_zodiac_warm_cold_bridge_to_herbal_and_q20.json").read_text(encoding="utf-8"))
     r341 = json.loads((RESULTS_DIR / "exp341_unified_verified_5slot_meaning_atlas_csv.json").read_text(encoding="utf-8"))
+    r342 = json.loads((RESULTS_DIR / "exp342_zodiac_12signs_nymph_root_sharing_and_cross_month_network.json").read_text(encoding="utf-8"))
+    r343 = json.loads((RESULTS_DIR / "exp343_medieval_4humors_7planets_12signs_llull9_information_match.json").read_text(encoding="utf-8"))
+    r344 = json.loads((RESULTS_DIR / "exp344_100fig_milestone_full_manuscript_5slot_decoder_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -10050,6 +10151,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig97_exp333_335_ab_5slot_conversion_zodiac_solstice_and_f57v_4x13.svg", build_fig97_exp333_335(r333, r334, r335)),
         (FIGURES_DIR / "fig98_exp336_338_zodiac_labels_vs_rings_f57v_singularity_and_ab_latin.svg", build_fig98_exp336_338(r336, r337, r338)),
         (FIGURES_DIR / "fig99_exp339_341_340exp_milestone_zodiac_frames_herbal_bridge_and_5slot_atlas.svg", build_fig99_exp339_341(r339, r340, r341)),
+        (FIGURES_DIR / "fig100_exp342_344_100fig_milestone_zodiac_network_medieval_showdown_and_5slot_audit.svg", build_fig100_exp342_344(r342, r343, r344)),
     ]
     written = []
     for path, content in outputs:

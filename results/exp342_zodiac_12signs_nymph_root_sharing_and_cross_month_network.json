@@ -1,0 +1,131 @@
+{
+  "experiment": "Exp342_Zodiac_12Signs_Nymph_Root_Sharing_And_Cross_Month_Network",
+  "n_total_lz_tokens": 344,
+  "n_unique_lz_surface_words": 279,
+  "global_surface_ttr": 0.811,
+  "n_unique_lz_peeled_skels": 140,
+  "global_peeled_skel_ttr": 0.417,
+  "per_sign_diversity": [
+    {
+      "folio": "f70v2",
+      "month": 3,
+      "sign": "Pisces",
+      "n_tokens": 34,
+      "surface_ttr": 0.941,
+      "peeled_skel_ttr": 0.559,
+      "adj_d1_pairs": 5
+    },
+    {
+      "folio": "f70v1",
+      "month": 4,
+      "sign": "Aries_1",
+      "n_tokens": 25,
+      "surface_ttr": 0.96,
+      "peeled_skel_ttr": 0.84,
+      "adj_d1_pairs": 0
+    },
+    {
+      "folio": "f71r",
+      "month": 4,
+      "sign": "Aries_2",
+      "n_tokens": 17,
+      "surface_ttr": 1.0,
+      "peeled_skel_ttr": 0.938,
+      "adj_d1_pairs": 0
+    },
+    {
+      "folio": "f71v",
+      "month": 5,
+      "sign": "Taurus_1",
+      "n_tokens": 22,
+      "surface_ttr": 0.909,
+      "peeled_skel_ttr": 0.591,
+      "adj_d1_pairs": 0
+    },
+    {
+      "folio": "f72r1",
+      "month": 5,
+      "sign": "Taurus_2",
+      "n_tokens": 23,
+      "surface_ttr": 0.957,
+      "peeled_skel_ttr": 0.739,
+      "adj_d1_pairs": 2
+    },
+    {
+      "folio": "f72r2",
+      "month": 6,
+      "sign": "Gemini",
+      "n_tokens": 31,
+      "surface_ttr": 0.935,
+      "peeled_skel_ttr": 0.667,
+      "adj_d1_pairs": 2
+    },
+    {
+      "folio": "f72r3",
+      "month": 7,
+      "sign": "Cancer",
+      "n_tokens": 39,
+      "surface_ttr": 1.0,
+      "peeled_skel_ttr": 0.842,
+      "adj_d1_pairs": 0
+    },
+    {
+      "folio": "f72v3",
+      "month": 8,
+      "sign": "Leo",
+      "n_tokens": 34,
+      "surface_ttr": 0.941,
+      "peeled_skel_ttr": 0.781,
+      "adj_d1_pairs": 1
+    },
+    {
+      "folio": "f72v2",
+      "month": 9,
+      "sign": "Virgo",
+      "n_tokens": 31,
+      "surface_ttr": 0.968,
+      "peeled_skel_ttr": 0.774,
+      "adj_d1_pairs": 2
+    },
+    {
+      "folio": "f72v1",
+      "month": 10,
+      "sign": "Libra",
+      "n_tokens": 28,
+      "surface_ttr": 1.0,
+      "peeled_skel_ttr": 0.75,
+      "adj_d1_pairs": 2
+    },
+    {
+      "folio": "f73r",
+      "month": 11,
+      "sign": "Scorpio",
+      "n_tokens": 30,
+      "surface_ttr": 0.967,
+      "peeled_skel_ttr": 0.621,
+      "adj_d1_pairs": 2
+    },
+    {
+      "folio": "f73v",
+      "month": 12,
+      "sign": "Sagittarius",
+      "n_tokens": 30,
+      "surface_ttr": 0.933,
+      "peeled_skel_ttr": 0.607,
+      "adj_d1_pairs": 2
+    }
+  ],
+  "partB_cross_sign_root_sharing": {
+    "mean_within_solstice_half_jaccard": 0.1189,
+    "mean_cross_solstice_half_jaccard": 0.0871,
+    "diff_within_minus_cross": 0.0317,
+    "half_perm_p": 0.013993003498250875,
+    "cyclic_month_dist_vs_root_jaccard_r": -0.2563,
+    "mantel_p": 0.013993003498250875
+  },
+  "partC_same_sign_lz_to_ring_root_bridge": {
+    "obs_same_sign_overlap_pct": 31.91,
+    "null_cross_sign_overlap_pct": 34.51,
+    "perm_p": 0.9365317341329336
+  }
+}

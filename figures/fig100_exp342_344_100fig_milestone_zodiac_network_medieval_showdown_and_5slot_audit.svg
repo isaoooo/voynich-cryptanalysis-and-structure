@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 100 (100-FIGURE MILESTONE — v13.0.0): Zodiac 12-Sign Root Network (Exp342), Medieval 5-Taxonomy Showdown (Exp343) &amp; Full-Manuscript 21-Rule 5-Slot Atlas Audit (Exp344)">
+  <title>Figure 100 (100-FIGURE MILESTONE — v13.0.0): Zodiac 12-Sign Root Network (Exp342), Medieval 5-Taxonomy Showdown (Exp343) &amp; Full-Manuscript 21-Rule 5-Slot Atlas Audit (Exp344)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 100 (100-Figure Milestone) — Zodiac Root Network (Exp342), Medieval 5-Taxonomy Showdown (Exp343) &amp; Full-MS 5-Slot Audit (Exp344)</text>
+  <text x="28" y="53" class="note">Exp342: 344 Zodiac labels collapse to 140 roots tracking months (p=0.014); Exp343: 2-Solstice (z=+5.75) &amp; 4-Seasons (+3.84) CRUSH 4-Humors/3-Modes/7-Planets (ALL NULL); Exp344: 21-rule atlas Odd-&gt;Even r=+0.920.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 5-Way Medieval Taxonomy Showdown on 12 Zodiac Folios (Exp343)</text>
+  <text x="150.0" y="120" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#1 2-Solstice Half</text>
+  <rect x="158.0" y="111" width="109.2" height="10" rx="2" fill="#059669"/>
+  <text x="272.2" y="120" class="val" style="font-size:6.8px">z=+5.75 (p=0.0018) | V-adjR2=+0.76</text>
+  <text x="150.0" y="146" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#2 4-Seasons</text>
+  <rect x="158.0" y="137" width="73.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="236.0" y="146" class="val" style="font-size:6.8px">z=+3.84 (p=0.0022) | V-adjR2=+0.64</text>
+  <text x="150.0" y="172" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#3 3-Modalities</text>
+  <rect x="158.0" y="163" width="15.8" height="10" rx="2" fill="#dc2626"/>
+  <text x="178.8" y="172" class="val" style="font-size:6.8px">z=-0.83 (p=0.8222) | V-adjR2=-0.17</text>
+  <text x="150.0" y="198" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#4 4-Elements/Humors</text>
+  <rect x="158.0" y="189" width="21.3" height="10" rx="2" fill="#dc2626"/>
+  <text x="184.3" y="198" class="val" style="font-size:6.8px">z=-1.12 (p=0.8878) | V-adjR2=-0.27</text>
+  <text x="150.0" y="224" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">#5 7-Planet Rulers</text>
+  <rect x="158.0" y="215" width="23.8" height="10" rx="2" fill="#dc2626"/>
+  <text x="186.8" y="224" class="val" style="font-size:6.8px">z=-1.25 (p=0.9124) | V-adjR2=-0.66</text>
+  <text x="40" y="258" class="val" style="font-size:7.0px;fill:#059669">Verdict: Solar/Seasonal Almanac (z=+5.75/+3.84), NOT horoscopic astrology (p=0.82-0.91)!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Zodiac 12-Sign Nymph Root Network (Exp342, n=344 Labels)</text>
+  <text x="572.0" y="120" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Surface Word TTR</text>
+  <rect x="580.0" y="111" width="101.4" height="10" rx="2" fill="#64748b"/>
+  <text x="686.4" y="120" class="val" style="font-size:6.8px">81.1% (279 unique / 344 tokens)</text>
+  <text x="572.0" y="146" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Peeled Skel TTR</text>
+  <rect x="580.0" y="137" width="52.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="637.1" y="146" class="val" style="font-size:6.8px">41.7% (collapses to 140 roots!)</text>
+  <text x="572.0" y="172" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Within-Half Jacc</text>
+  <rect x="580.0" y="163" width="74.3" height="10" rx="2" fill="#059669"/>
+  <text x="659.3" y="172" class="val" style="font-size:6.8px">Within 0.119 vs Cross 0.087 (p=0.014!)</text>
+  <text x="572.0" y="198" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Month Mantel |r|</text>
+  <rect x="580.0" y="189" width="64.1" height="10" rx="2" fill="#059669"/>
+  <text x="649.1" y="198" class="val" style="font-size:6.8px">r=-0.256 (Mantel p=0.0140)</text>
+  <text x="572.0" y="224" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Same-Sign Ring</text>
+  <rect x="580.0" y="215" width="39.9" height="10" rx="2" fill="#dc2626"/>
+  <text x="624.9" y="224" class="val" style="font-size:6.8px">31.9% vs Cross Null 34.5% (p=0.937 NULL)</text>
+  <text x="482" y="258" class="axis" style="font-size:7.0px;fill:#475569">Peeled roots track the 12-month cycle independently of prefixes/suffixes; rings remain decoupled.</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Full-Manuscript 8-Section 5-Slot Fingerprints (Exp344B)</text>
+  <text x="114.0" y="330" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Balneo (Water)</text>
+  <rect x="122.0" y="320" width="103.2" height="5" rx="1.5" fill="#2563eb"/>
+  <rect x="122.0" y="326.5" width="37.8" height="5" rx="1.5" fill="#d97706"/>
+  <text x="230.2" y="330" class="val" style="font-size:6.7px">Fluid=46.9% | Label(o)=17.2% | V:a=11.6%</text>
+  <text x="114.0" y="352" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Recipes (Q20)</text>
+  <rect x="122.0" y="342" width="65.1" height="5" rx="1.5" fill="#2563eb"/>
+  <rect x="122.0" y="348.5" width="44.9" height="5" rx="1.5" fill="#d97706"/>
+  <text x="192.1" y="352" class="val" style="font-size:6.7px">Fluid=29.6% | Label(o)=20.4% | V:a=17.9%</text>
+  <text x="114.0" y="374" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Herbal-B</text>
+  <rect x="122.0" y="364" width="48.4" height="5" rx="1.5" fill="#2563eb"/>
+  <rect x="122.0" y="370.5" width="44.0" height="5" rx="1.5" fill="#d97706"/>
+  <text x="175.4" y="374" class="val" style="font-size:6.7px">Fluid=22.0% | Label(o)=20.0% | V:a=18.9%</text>
+  <text x="114.0" y="396" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Herbal-A</text>
+  <rect x="122.0" y="386" width="18.0" height="5" rx="1.5" fill="#2563eb"/>
+  <rect x="122.0" y="392.5" width="27.1" height="5" rx="1.5" fill="#d97706"/>
+  <text x="154.1" y="396" class="val" style="font-size:6.7px">Fluid=8.2% | Label(o)=12.3% | V:a=13.5%</text>
+  <text x="114.0" y="418" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Pharma</text>
+  <rect x="122.0" y="408" width="24.6" height="5" rx="1.5" fill="#2563eb"/>
+  <rect x="122.0" y="414.5" width="45.1" height="5" rx="1.5" fill="#d97706"/>
+  <text x="172.1" y="418" class="val" style="font-size:6.7px">Fluid=11.2% | Label(o)=20.5% | V:a=14.8%</text>
+  <text x="114.0" y="440" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Zodiac</text>
+  <rect x="122.0" y="430" width="11.0" height="5" rx="1.5" fill="#2563eb"/>
+  <rect x="122.0" y="436.5" width="102.5" height="5" rx="1.5" fill="#d97706"/>
+  <text x="229.5" y="440" class="val" style="font-size:6.7px">Fluid=5.0% | Label(o)=46.6% | V:a=21.2%</text>
+  <text x="40" y="464" class="axis" style="font-size:6.9px;fill:#475569">Blue=Fluid(qo+edy) | Orange=EntityLabel(P:o) | Balneo=46.9% Fluid vs Zodiac=46.6% Label(o)!</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. 21-Rule Atlas Blind Odd-&gt;Even &amp; 100% OOV Decoding (Exp344)</text>
+  <text x="586.0" y="336" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Odd-&gt;Even 42-Cell r</text>
+  <rect x="594.0" y="327" width="124.2" height="10" rx="2" fill="#059669"/>
+  <text x="723.2" y="336" class="val" style="font-size:6.9px">r=+0.9203 (p=6.8e-18!)</text>
+  <text x="586.0" y="364" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">OOV Start vs End</text>
+  <rect x="594.0" y="355" width="109.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="708.1" y="364" class="val" style="font-size:6.9px">AUROC=0.8079 (n=1,240 OOV)</text>
+  <text x="586.0" y="392" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">OOV Label vs Prose</text>
+  <rect x="594.0" y="383" width="92.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="691.2" y="392" class="val" style="font-size:6.9px">AUROC=0.6828 (n=3,563 OOV)</text>
+  <text x="586.0" y="420" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">OOV H_A vs CurB</text>
+  <rect x="594.0" y="411" width="78.4" height="10" rx="2" fill="#7c3aed"/>
+  <text x="677.4" y="420" class="val" style="font-size:6.9px">AUROC=0.5805 (n=2,803 OOV)</text>
+  <text x="482" y="454" class="val" style="font-size:7.1px;fill:#059669">100-Figure Milestone Complete: 344 Exps, 100 SVGs, 19 CSVs, 0 unproven plaintext words.</text>
+  <text x="28" y="498" class="note">v13.0.0 (100-Fig Milestone): 344 experiments, 100 figures, 19 CSVs, 534 primary tests (350/355 global BH-FDR &lt; 0.05; 20/20 Frozen Core).</text>
+</svg>

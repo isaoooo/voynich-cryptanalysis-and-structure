@@ -1,0 +1,101 @@
+{
+  "experiment": "Exp344_100Fig_Milestone_Full_Manuscript_5Slot_Decoder_Audit",
+  "n_atlas_rules": 21,
+  "partA_blind_odd_to_even_replication": {
+    "prose_sections_tested": [
+      "H_A",
+      "H_B"
+    ],
+    "n_cells": 42,
+    "spearman_r": 0.9203,
+    "p": 6.8007016900711236e-18
+  },
+  "partB_8section_structural_fingerprints": {
+    "H_A": {
+      "n_tokens": 7994,
+      "entity_label_Po_pct": 12.3,
+      "fluid_proc_qo_edy_pct": 8.2,
+      "warm_Va_pct": 13.5,
+      "cold_Ve_pct": 14.0,
+      "root_heavy_t_pct": 27.7,
+      "closer_Sm_pct": 1.7
+    },
+    "H_B": {
+      "n_tokens": 3463,
+      "entity_label_Po_pct": 20.0,
+      "fluid_proc_qo_edy_pct": 22.0,
+      "warm_Va_pct": 18.9,
+      "cold_Ve_pct": 20.9,
+      "root_heavy_t_pct": 22.8,
+      "closer_Sm_pct": 0.8
+    },
+    "B": {
+      "n_tokens": 6366,
+      "entity_label_Po_pct": 17.2,
+      "fluid_proc_qo_edy_pct": 46.9,
+      "warm_Va_pct": 11.6,
+      "cold_Ve_pct": 16.6,
+      "root_heavy_t_pct": 22.9,
+      "closer_Sm_pct": 0.4
+    },
+    "P": {
+      "n_tokens": 2547,
+      "entity_label_Po_pct": 20.5,
+      "fluid_proc_qo_edy_pct": 11.2,
+      "warm_Va_pct": 14.8,
+      "cold_Ve_pct": 35.1,
+      "root_heavy_t_pct": 12.3,
+      "closer_Sm_pct": 1.4
+    },
+    "S": {
+      "n_tokens": 11586,
+      "entity_label_Po_pct": 20.4,
+      "fluid_proc_qo_edy_pct": 29.6,
+      "warm_Va_pct": 17.9,
+      "cold_Ve_pct": 27.3,
+      "root_heavy_t_pct": 24.4,
+      "closer_Sm_pct": 0.7
+    },
+    "Z": {
+      "n_tokens": 1291,
+      "entity_label_Po_pct": 46.6,
+      "fluid_proc_qo_edy_pct": 5.0,
+      "warm_Va_pct": 21.2,
+      "cold_Ve_pct": 40.3,
+      "root_heavy_t_pct": 40.2,
+      "closer_Sm_pct": 0.5
+    },
+    "A": {
+      "n_tokens": 875,
+      "entity_label_Po_pct": 29.0,
+      "fluid_proc_qo_edy_pct": 5.7,
+      "warm_Va_pct": 17.1,
+      "cold_Ve_pct": 38.9,
+      "root_heavy_t_pct": 22.1,
+      "closer_Sm_pct": 0.7
+    },
+    "C": {
+      "n_tokens": 1674,
+      "entity_label_Po_pct": 23.8,
+      "fluid_proc_qo_edy_pct": 11.6,
+      "warm_Va_pct": 21.1,
+      "cold_Ve_pct": 27.4,
+      "root_heavy_t_pct": 28.0,
+      "closer_Sm_pct": 1.1
+    }
+  },
+  "partC_blind_even_100pct_oov_benchmark": {
+    "task1_line_start_vs_end_oov": {
+      "n_oov": 1240,
+      "auroc": 0.8079
+    },
+    "task2_label_vs_prose_oov": {
+      "n_oov": 3563,
+      "auroc": 0.6828
+    },
+    "task3_herbalA_vs_currierB_oov": {
+      "n_oov": 2803,
+      "auroc": 0.5805
+    }
+  }
+}

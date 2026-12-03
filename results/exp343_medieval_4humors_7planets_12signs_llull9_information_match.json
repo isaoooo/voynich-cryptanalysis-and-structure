@@ -1,0 +1,119 @@
+{
+  "experiment": "Exp343_Medieval_4Humors_7Planets_3Modalities_4Seasons_2Solstice_Showdown",
+  "n_zodiac_folios": 12,
+  "models": {
+    "M1_2Polarity_Solstice_Half": {
+      "k_groups": 2,
+      "cohesion_within_minus_between": 0.7533,
+      "cohesion_z": 5.75,
+      "cohesion_perm_p": 0.001799640071985603,
+      "multivariate_22d_r2": 0.4377,
+      "multivariate_22d_adj_r2": 0.3815,
+      "vowel_dial_ae_r2": 0.7826,
+      "vowel_dial_ae_adj_r2": 0.7608
+    },
+    "M2_4Seasons_Calendar": {
+      "k_groups": 4,
+      "cohesion_within_minus_between": 0.5698,
+      "cohesion_z": 3.84,
+      "cohesion_perm_p": 0.0021995600879824036,
+      "multivariate_22d_r2": 0.5665,
+      "multivariate_22d_adj_r2": 0.4039,
+      "vowel_dial_ae_r2": 0.7363,
+      "vowel_dial_ae_adj_r2": 0.6373
+    },
+    "M3_4Elements_4Humors_Triplicity": {
+      "k_groups": 4,
+      "cohesion_within_minus_between": -0.1858,
+      "cohesion_z": -1.12,
+      "cohesion_perm_p": 0.8878224355128974,
+      "multivariate_22d_r2": 0.1864,
+      "multivariate_22d_adj_r2": -0.1187,
+      "vowel_dial_ae_r2": 0.073,
+      "vowel_dial_ae_adj_r2": -0.2747
+    },
+    "M4_3Modalities_Quadruplicity": {
+      "k_groups": 3,
+      "cohesion_within_minus_between": -0.1276,
+      "cohesion_z": -0.83,
+      "cohesion_perm_p": 0.8222355528894221,
+      "multivariate_22d_r2": 0.138,
+      "multivariate_22d_adj_r2": -0.0536,
+      "vowel_dial_ae_r2": 0.0424,
+      "vowel_dial_ae_adj_r2": -0.1704
+    },
+    "M5_7Planets_Classical_Rulership": {
+      "k_groups": 6,
+      "cohesion_within_minus_between": -0.252,
+      "cohesion_z": -1.25,
+      "cohesion_perm_p": 0.9124175164967007,
+      "multivariate_22d_r2": 0.2946,
+      "multivariate_22d_adj_r2": -0.2933,
+      "vowel_dial_ae_r2": 0.095,
+      "vowel_dial_ae_adj_r2": -0.6591
+    }
+  },
+  "ranking_by_cohesion_z": [
+    {
+      "rank": 1,
+      "model": "M1_2Polarity_Solstice_Half",
+      "k_groups": 2,
+      "cohesion_within_minus_between": 0.7533,
+      "cohesion_z": 5.75,
+      "cohesion_perm_p": 0.001799640071985603,
+      "multivariate_22d_r2": 0.4377,
+      "multivariate_22d_adj_r2": 0.3815,
+      "vowel_dial_ae_r2": 0.7826,
+      "vowel_dial_ae_adj_r2": 0.7608
+    },
+    {
+      "rank": 2,
+      "model": "M2_4Seasons_Calendar",
+      "k_groups": 4,
+      "cohesion_within_minus_between": 0.5698,
+      "cohesion_z": 3.84,
+      "cohesion_perm_p": 0.0021995600879824036,
+      "multivariate_22d_r2": 0.5665,
+      "multivariate_22d_adj_r2": 0.4039,
+      "vowel_dial_ae_r2": 0.7363,
+      "vowel_dial_ae_adj_r2": 0.6373
+    },
+    {
+      "rank": 3,
+      "model": "M4_3Modalities_Quadruplicity",
+      "k_groups": 3,
+      "cohesion_within_minus_between": -0.1276,
+      "cohesion_z": -0.83,
+      "cohesion_perm_p": 0.8222355528894221,
+      "multivariate_22d_r2": 0.138,
+      "multivariate_22d_adj_r2": -0.0536,
+      "vowel_dial_ae_r2": 0.0424,
+      "vowel_dial_ae_adj_r2": -0.1704
+    },
+    {
+      "rank": 4,
+      "model": "M3_4Elements_4Humors_Triplicity",
+      "k_groups": 4,
+      "cohesion_within_minus_between": -0.1858,
+      "cohesion_z": -1.12,
+      "cohesion_perm_p": 0.8878224355128974,
+      "multivariate_22d_r2": 0.1864,
+      "multivariate_22d_adj_r2": -0.1187,
+      "vowel_dial_ae_r2": 0.073,
+      "vowel_dial_ae_adj_r2": -0.2747
+    },
+    {
+      "rank": 5,
+      "model": "M5_7Planets_Classical_Rulership",
+      "k_groups": 6,
+      "cohesion_within_minus_between": -0.252,
+      "cohesion_z": -1.25,
+      "cohesion_perm_p": 0.9124175164967007,
+      "multivariate_22d_r2": 0.2946,
+      "multivariate_22d_adj_r2": -0.2933,
+      "vowel_dial_ae_r2": 0.095,
+      "vowel_dial_ae_adj_r2": -0.6591
+    }
+  ],
+  "winner_model": "M1_2Polarity_Solstice_Half"
+}
