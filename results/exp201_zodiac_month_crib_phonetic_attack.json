@@ -1,0 +1,39 @@
+{
+  "experiment": "Exp201_Zodiac_Month_ProperNoun_Crib_Phonetic_Attack",
+  "n_zodiac_folios": 12,
+  "n_unique_zodiac_labels_scanned": 1093,
+  "positive_control_encrypted_occitan_months": {
+    "observed_consistency_score": 0.7429,
+    "null_mean": 0.668,
+    "z_score": 3.835,
+    "perm_p_2000x": 0.003
+  },
+  "ms408_zodiac_labels_vs_occitan_months": {
+    "observed_consistency_score": 0.6286,
+    "null_mean": 0.6238,
+    "z_score": 0.223,
+    "perm_p_2000x": 0.50749
+  },
+  "ms408_zodiac_labels_vs_latin_months": {
+    "observed_consistency_score": 0.6675,
+    "null_mean": 0.6275,
+    "z_score": 2.273,
+    "perm_p_2000x": 0.02398
+  },
+  "ms408_zodiac_labels_vs_latin_zodiac_signs": {
+    "observed_consistency_score": 0.592,
+    "null_mean": 0.6156,
+    "z_score": -1.187,
+    "perm_p_2000x": 0.9031
+  },
+  "headline_metrics": {
+    "posctrl_z_score": 3.835,
+    "posctrl_perm_p": 0.003,
+    "ms408_occitan_months_z": 0.223,
+    "ms408_occitan_months_p": 0.50749,
+    "ms408_latin_months_z": 2.273,
+    "ms408_latin_months_p": 0.02398,
+    "ms408_latin_zodiac_z": -1.187,
+    "ms408_latin_zodiac_p": 0.9031
+  }
+}

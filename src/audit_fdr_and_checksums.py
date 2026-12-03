@@ -190,6 +190,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r192 = load("exp192_degree_preserving_pmi_showdown.json")
     r195 = load("exp195_full_highpass_ghost_scan.json")
     r198 = load("exp198_sinkhorn_mnn_ghost_contacts.json")
+    r200 = load("exp200_peeled_core_multilingual_decipherment.json")
+    r201 = load("exp201_zodiac_month_crib_phonetic_attack.json")
+    r202 = load("exp202_hps_triad_ingredient_dossier.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -488,6 +491,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp195_full_highpass_dark_facing_block_perm", "positive_claim", float(r195["headline_metrics"]["hp_dark_global_p"])),
         ("exp195_full_highpass_red_facing_exploratory", "exploratory", float(r195["headline_metrics"]["hp_red_global_p"])),
         ("exp198_sinkhorn_highpass_dark_facing_exploratory", "exploratory", float(r198["headline_metrics"]["sinkhorn_dark_block_p"])),
+        ("exp200_peeled_core_apicius_qap_exploratory", "exploratory", float(r200["headline_metrics"]["ms408_best_peeled_perm_p"])),
+        ("exp201_zodiac_posctrl_occitan_months_perm", "positive_claim", float(r201["headline_metrics"]["posctrl_perm_p"])),
+        ("exp201_zodiac_ms408_occitan_months_null", "null_result", float(r201["headline_metrics"]["ms408_occitan_months_p"])),
+        ("exp201_zodiac_ms408_latin_months_exploratory", "exploratory", float(r201["headline_metrics"]["ms408_latin_months_p"])),
+        ("exp202_hps_triad_blind_odd_even_perm", "positive_claim", float(r202["headline_metrics"]["blind_hps_odd_even_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

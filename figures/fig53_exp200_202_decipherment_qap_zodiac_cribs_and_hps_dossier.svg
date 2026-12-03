@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 53 (200-Experiment Milestone): Peeled-Core Multi-Language QAP (exp200), Zodiac Month Proper-Noun Crib Attack (exp201), and H+P+S Triad Ingredient Dossier (exp202)">
+  <title>Figure 53 (200-Experiment Milestone): Peeled-Core Multi-Language QAP (exp200), Zodiac Month Proper-Noun Crib Attack (exp201), and H+P+S Triad Ingredient Dossier (exp202)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 53 (200-Exp Milestone) — Peeled QAP (exp200), Zodiac Crib Attack (exp201) &amp; H+P+S Ingredient Dossier (exp202)</text>
+  <text x="28" y="51" class="note">Peeling jumps Macer/Apicius QAP RelZ (+3.77/+4.79); Occitan months test null (p=0.507) vs Latin months exploratory (p=0.024); 25/25 H+P+S cores replicate blind.</text>
+  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="84" class="subtitle">A. Peeled Content-Core Multi-Language QAP (exp200)</text>
+  <text x="128" y="114" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Apicius Recipes</text>
+  <rect x="136" y="103" width="55.2" height="7" rx="2" fill="#94a3b8"/>
+  <rect x="136" y="112" width="113.3" height="7" rx="2" fill="#2563eb"/>
+  <text x="255.3" y="114" class="val" style="font-size:7.6px">Raw +2.34 -&gt; Peel +4.79</text>
+  <text x="128" y="144" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Macer Herbal</text>
+  <rect x="136" y="133" width="65.1" height="7" rx="2" fill="#94a3b8"/>
+  <rect x="136" y="142" width="89.1" height="7" rx="2" fill="#2563eb"/>
+  <text x="231.1" y="144" class="val" style="font-size:7.6px">Raw +2.76 -&gt; Peel +3.77</text>
+  <text x="128" y="174" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Celsus Medical</text>
+  <rect x="136" y="163" width="85.0" height="7" rx="2" fill="#94a3b8"/>
+  <rect x="136" y="172" width="47.6" height="7" rx="2" fill="#2563eb"/>
+  <text x="227.0" y="174" class="val" style="font-size:7.6px">Raw +3.60 -&gt; Peel +2.01</text>
+  <text x="128" y="204" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Old Italian</text>
+  <rect x="136" y="193" width="61.7" height="7" rx="2" fill="#94a3b8"/>
+  <rect x="136" y="202" width="60.3" height="7" rx="2" fill="#2563eb"/>
+  <text x="203.7" y="204" class="val" style="font-size:7.6px">Raw +2.61 -&gt; Peel +2.55</text>
+  <text x="40" y="242" class="val" style="font-size:7.8px;fill:#b91c1c">Honest PosCtrl audit: unanchored QAP Top-1 = 0% (detects genre, not exact words).</text>
+  <text x="40" y="259" class="note" style="font-size:7.3px">Gray = Raw Surface | Blue = Slot-Peeled Cores (K=30). Need freq+section anchors.</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="300" class="subtitle">B. Zodiac Month &amp; Sign Proper-Noun Crib Attack (exp201)</text>
+  <text x="136" y="330" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl Enc-Occ</text>
+  <rect x="144" y="320" width="118.7" height="12" rx="2" fill="#059669"/>
+  <text x="268.7" y="330" class="val" style="font-size:7.6px">z=+3.83 (p=0.0030 PASS)</text>
+  <text x="136" y="359" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 Latin Mon</text>
+  <rect x="144" y="349" width="70.4" height="12" rx="2" fill="#d97706"/>
+  <text x="220.4" y="359" class="val" style="font-size:7.6px">z=+2.27 (p=0.0240 expl)</text>
+  <text x="136" y="388" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 Occitan M</text>
+  <rect x="144" y="378" width="6.9" height="12" rx="2" fill="#64748b"/>
+  <text x="156.9" y="388" class="val" style="font-size:7.6px">z=+0.22 (p=0.507 NULL)</text>
+  <text x="136" y="417" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 Zodiac Sg</text>
+  <rect x="144" y="407" width="5.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="155.0" y="417" class="val" style="font-size:7.6px">z=-1.19 (p=0.903 NULL)</text>
+  <text x="40" y="452" class="val" style="font-size:7.8px;fill:#0f172a">Rules out 1-to-1 Occitan gloss &amp; Latin sign ciphers; Latin months borderline.</text>
+  <text x="40" y="469" class="note" style="font-size:7.3px">1,000x folio-label permutation across 12 Zodiac folios (f70v2..f73v).</text>
+  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="84" class="subtitle">C. H+P+S Triad Ingredient-Candidate Dossier (exp202)</text>
+  <text x="482" y="103" class="val" style="font-size:8.1px;fill:#059669">Blind Odd-&gt;Even H+P+S Specificity: r=+0.6816 (p=0.00033)</text>
+  <text x="482" y="119" class="note" style="font-size:7.5px">105 peeled cores bridge H+P+S | 25/25 Top-25 replicate in BOTH Odd &amp; Even!</text>
+  <text x="482" y="148" class="val" style="font-size:8.4px;fill:#0f172a">#1 cfh</text>
+  <rect x="556" y="139" width="107.8" height="12" rx="2" fill="#059669"/>
+  <text x="669.8" y="148" class="val" style="font-size:7.7px;fill:#059669">+3.94b (100% HPS, H14/P2/S3)</text>
+  <text x="482" y="161" class="axis" style="font-size:7.3px;fill:#475569">Forms (14): chcfhhy, cfhar, cfhol | slot=0.55</text>
+  <text x="482" y="184" class="val" style="font-size:8.4px;fill:#0f172a">#2 old</text>
+  <rect x="556" y="175" width="86.9" height="12" rx="2" fill="#059669"/>
+  <text x="648.9" y="184" class="val" style="font-size:7.7px;fill:#059669">+3.17b (97% HPS, H34/P21/S2)</text>
+  <text x="482" y="197" class="axis" style="font-size:7.3px;fill:#475569">Forms (30): oldaiin, oldar, oldam | slot=0.67</text>
+  <text x="482" y="220" class="val" style="font-size:8.4px;fill:#0f172a">#3 chod</text>
+  <rect x="556" y="211" width="80.2" height="12" rx="2" fill="#059669"/>
+  <text x="642.2" y="220" class="val" style="font-size:7.7px;fill:#059669">+2.93b (96% HPS, H36/P3/S9)</text>
+  <text x="482" y="233" class="axis" style="font-size:7.3px;fill:#475569">Forms (27): qokchod, pchodaiin, kchod | slot=0.36</text>
+  <text x="482" y="256" class="val" style="font-size:8.4px;fill:#0f172a">#4 cthe</text>
+  <rect x="556" y="247" width="70.0" height="12" rx="2" fill="#059669"/>
+  <text x="632.0" y="256" class="val" style="font-size:7.7px;fill:#059669">+2.56b (95% HPS, H18/P16/S3)</text>
+  <text x="482" y="269" class="axis" style="font-size:7.3px;fill:#475569">Forms (9): ctheey, ctheol, ctheody | slot=0.53</text>
+  <text x="482" y="292" class="val" style="font-size:8.4px;fill:#0f172a">#5 tc</text>
+  <rect x="556" y="283" width="67.1" height="12" rx="2" fill="#059669"/>
+  <text x="629.1" y="292" class="val" style="font-size:7.7px;fill:#059669">+2.45b (94% HPS, H88/P4/S12)</text>
+  <text x="482" y="305" class="axis" style="font-size:7.3px;fill:#475569">Forms (5): qotchy, tchy, ytchy | slot=0.40</text>
+  <text x="482" y="328" class="val" style="font-size:8.4px;fill:#0f172a">#6 ckhe</text>
+  <rect x="556" y="319" width="65.6" height="12" rx="2" fill="#059669"/>
+  <text x="627.6" y="328" class="val" style="font-size:7.7px;fill:#059669">+2.40b (94% HPS, H16/P11/S6)</text>
+  <text x="482" y="341" class="axis" style="font-size:7.3px;fill:#475569">Forms (14): ckheey, ckheody, ckheol | slot=0.44</text>
+  <text x="482" y="364" class="val" style="font-size:8.4px;fill:#0f172a">#7 cho</text>
+  <rect x="556" y="355" width="64.8" height="12" rx="2" fill="#059669"/>
+  <text x="626.8" y="364" class="val" style="font-size:7.7px;fill:#059669">+2.37b (93% HPS, H215/P19/S48)</text>
+  <text x="482" y="377" class="axis" style="font-size:7.3px;fill:#475569">Forms (48): cho, choky, choty | slot=0.47</text>
+  <text x="482" y="400" class="val" style="font-size:8.4px;fill:#0f172a">#8 kc</text>
+  <rect x="556" y="391" width="60.4" height="12" rx="2" fill="#059669"/>
+  <text x="622.4" y="400" class="val" style="font-size:7.7px;fill:#059669">+2.21b (92% HPS, H105/P2/S16)</text>
+  <text x="482" y="413" class="axis" style="font-size:7.3px;fill:#475569">Forms (7): qokchy, kchy, ykchy | slot=0.49</text>
+  <line x1="480" y1="438" x2="882" y2="438" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="456" class="val" style="font-size:7.9px;fill:#1d4ed8">Open falsifiable Top-25 ingredient crib targets (zero Balneo/Astro bleed).</text>
+  <text x="482" y="472" class="note" style="font-size:7.3px">Zero historical plaintext words claimed; ready for bilingual/botanical testing.</text>
+  <text x="28" y="505" class="note">Milestone Fig. 53 (200+ Exps): Direct decipherment audit separates genre alignment (Apicius/Macer) from lexical cribs &amp; isolates 25 blind-replicated H+P+S cores.</text>
+</svg>

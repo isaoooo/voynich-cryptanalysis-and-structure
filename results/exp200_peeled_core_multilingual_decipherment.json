@@ -1,0 +1,428 @@
+{
+  "experiment": "Exp200_Peeled_Core_MultiLanguage_Decipherment_Attack",
+  "top_k_nodes": 30,
+  "positive_control_slot_inflected_macer": {
+    "unpeeled_raw_surface": {
+      "qap_score": 0.6048,
+      "null_mean": 0.5748,
+      "rel_z": 1.815,
+      "perm_p": 0.0645,
+      "top8_candidate_pairs": [
+        {
+          "source": "feygol",
+          "target": "si"
+        },
+        {
+          "source": "ibedol",
+          "target": "et"
+        },
+        {
+          "source": "iqyqm",
+          "target": "cum"
+        },
+        {
+          "source": "dgety",
+          "target": "vino"
+        },
+        {
+          "source": "pkiim",
+          "target": "sic"
+        },
+        {
+          "source": "pkiiol",
+          "target": "ejus"
+        },
+        {
+          "source": "qkiiy",
+          "target": "in"
+        },
+        {
+          "source": "iqngy",
+          "target": "vel"
+        }
+      ],
+      "exact_top1_hits": 0,
+      "eligible_vocab": 30,
+      "exact_top1_pct": 0.0
+    },
+    "peeled_content_cores": {
+      "qap_score": 0.5992,
+      "null_mean": 0.5913,
+      "rel_z": 0.416,
+      "perm_p": 0.2581,
+      "top8_candidate_pairs": [
+        {
+          "source": "podc",
+          "target": "si"
+        },
+        {
+          "source": "bccg",
+          "target": "et"
+        },
+        {
+          "source": "qkii",
+          "target": "cum"
+        },
+        {
+          "source": "hkot",
+          "target": "vino"
+        },
+        {
+          "source": "ibed",
+          "target": "sic"
+        },
+        {
+          "source": "feyg",
+          "target": "ejus"
+        },
+        {
+          "source": "baco",
+          "target": "in"
+        },
+        {
+          "source": "pkii",
+          "target": "vel"
+        }
+      ],
+      "exact_top1_hits": 0,
+      "eligible_vocab": 30,
+      "exact_top1_pct": 0.0
+    },
+    "peeling_rel_z_gain": -1.399,
+    "peeling_top1_pct_gain": 0.0
+  },
+  "ms408_raw_surface_vs_4_languages": {
+    "Macer_Floridus_Latin": {
+      "qap_score": 0.6667,
+      "null_mean": 0.5972,
+      "rel_z": 2.756,
+      "perm_p": 0.0323,
+      "top8_candidate_pairs": [
+        {
+          "source": "qokeey",
+          "target": "si"
+        },
+        {
+          "source": "chedy",
+          "target": "et"
+        },
+        {
+          "source": "qokain",
+          "target": "cum"
+        },
+        {
+          "source": "ol",
+          "target": "vino"
+        },
+        {
+          "source": "qokedy",
+          "target": "sic"
+        },
+        {
+          "source": "qoky",
+          "target": "ejus"
+        },
+        {
+          "source": "chor",
+          "target": "est"
+        },
+        {
+          "source": "chy",
+          "target": "in"
+        }
+      ]
+    },
+    "Celsus_Latin_Medical": {
+      "qap_score": 0.6564,
+      "null_mean": 0.5936,
+      "rel_z": 3.597,
+      "perm_p": 0.0323,
+      "top8_candidate_pairs": [
+        {
+          "source": "qokedy",
+          "target": "est"
+        },
+        {
+          "source": "ol",
+          "target": "et"
+        },
+        {
+          "source": "chey",
+          "target": "in"
+        },
+        {
+          "source": "qokaiin",
+          "target": "si"
+        },
+        {
+          "source": "cheol",
+          "target": "non"
+        },
+        {
+          "source": "or",
+          "target": "neque"
+        },
+        {
+          "source": "chedy",
+          "target": "quae"
+        },
+        {
+          "source": "qoky",
+          "target": "qui"
+        }
+      ]
+    },
+    "Old_Italian_Prose": {
+      "qap_score": 0.6402,
+      "null_mean": 0.5964,
+      "rel_z": 2.611,
+      "perm_p": 0.0323,
+      "top8_candidate_pairs": [
+        {
+          "source": "qokeedy",
+          "target": "che"
+        },
+        {
+          "source": "okeey",
+          "target": "il"
+        },
+        {
+          "source": "chey",
+          "target": "di"
+        },
+        {
+          "source": "dar",
+          "target": "la"
+        },
+        {
+          "source": "qokal",
+          "target": "ch"
+        },
+        {
+          "source": "qokaiin",
+          "target": "non"
+        },
+        {
+          "source": "qoky",
+          "target": "mi"
+        },
+        {
+          "source": "dy",
+          "target": "per"
+        }
+      ]
+    },
+    "Apicius_Latin_Recipes": {
+      "qap_score": 0.6493,
+      "null_mean": 0.5944,
+      "rel_z": 2.337,
+      "perm_p": 0.0645,
+      "top8_candidate_pairs": [
+        {
+          "source": "ol",
+          "target": "et"
+        },
+        {
+          "source": "chey",
+          "target": "in"
+        },
+        {
+          "source": "or",
+          "target": "cum"
+        },
+        {
+          "source": "qokeedy",
+          "target": "piper"
+        },
+        {
+          "source": "ar",
+          "target": "ut"
+        },
+        {
+          "source": "qokal",
+          "target": "liquamen"
+        },
+        {
+          "source": "dal",
+          "target": "liquamine"
+        },
+        {
+          "source": "chol",
+          "target": "ex"
+        }
+      ]
+    }
+  },
+  "ms408_peeled_cores_vs_4_languages": {
+    "Macer_Floridus_Latin": {
+      "qap_score": 0.673,
+      "null_mean": 0.6011,
+      "rel_z": 3.771,
+      "perm_p": 0.0323,
+      "top8_candidate_pairs": [
+        {
+          "source": "ee",
+          "target": "si"
+        },
+        {
+          "source": "ot",
+          "target": "et"
+        },
+        {
+          "source": "qot",
+          "target": "cum"
+        },
+        {
+          "source": "sh",
+          "target": "vino"
+        },
+        {
+          "source": "al",
+          "target": "sic"
+        },
+        {
+          "source": "ok",
+          "target": "ejus"
+        },
+        {
+          "source": "qo",
+          "target": "est"
+        },
+        {
+          "source": "da",
+          "target": "in"
+        }
+      ]
+    },
+    "Celsus_Latin_Medical": {
+      "qap_score": 0.6363,
+      "null_mean": 0.5955,
+      "rel_z": 2.014,
+      "perm_p": 0.0645,
+      "top8_candidate_pairs": [
+        {
+          "source": "ot",
+          "target": "est"
+        },
+        {
+          "source": "ch",
+          "target": "et"
+        },
+        {
+          "source": "cth",
+          "target": "in"
+        },
+        {
+          "source": "ol",
+          "target": "si"
+        },
+        {
+          "source": "ke",
+          "target": "non"
+        },
+        {
+          "source": "sh",
+          "target": "neque"
+        },
+        {
+          "source": "od",
+          "target": "quae"
+        },
+        {
+          "source": "da",
+          "target": "qui"
+        }
+      ]
+    },
+    "Old_Italian_Prose": {
+      "qap_score": 0.6498,
+      "null_mean": 0.6047,
+      "rel_z": 2.553,
+      "perm_p": 0.0323,
+      "top8_candidate_pairs": [
+        {
+          "source": "qot",
+          "target": "che"
+        },
+        {
+          "source": "sh",
+          "target": "il"
+        },
+        {
+          "source": "ch",
+          "target": "di"
+        },
+        {
+          "source": "ck",
+          "target": "la"
+        },
+        {
+          "source": "ai",
+          "target": "ch"
+        },
+        {
+          "source": "da",
+          "target": "non"
+        },
+        {
+          "source": "ke",
+          "target": "mi"
+        },
+        {
+          "source": "lk",
+          "target": "per"
+        }
+      ]
+    },
+    "Apicius_Latin_Recipes": {
+      "qap_score": 0.6824,
+      "null_mean": 0.5961,
+      "rel_z": 4.792,
+      "perm_p": 0.0323,
+      "top8_candidate_pairs": [
+        {
+          "source": "he",
+          "target": "et"
+        },
+        {
+          "source": "qok",
+          "target": "in"
+        },
+        {
+          "source": "ckh",
+          "target": "cum"
+        },
+        {
+          "source": "ok",
+          "target": "piper"
+        },
+        {
+          "source": "lk",
+          "target": "ut"
+        },
+        {
+          "source": "cth",
+          "target": "liquamen"
+        },
+        {
+          "source": "ee",
+          "target": "liquamine"
+        },
+        {
+          "source": "eo",
+          "target": "ex"
+        }
+      ]
+    }
+  },
+  "headline_metrics": {
+    "posctrl_raw_rel_z": 1.815,
+    "posctrl_peeled_rel_z": 0.416,
+    "posctrl_peeled_top1_pct": 0.0,
+    "ms408_best_peeled_target": "Apicius_Latin_Recipes",
+    "ms408_best_peeled_rel_z": 4.792,
+    "ms408_best_peeled_perm_p": 0.0323,
+    "ms408_raw_macer_rel_z": 2.756,
+    "ms408_peeled_macer_rel_z": 3.771
+  }
+}

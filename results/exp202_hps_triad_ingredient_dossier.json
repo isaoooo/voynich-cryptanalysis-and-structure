@@ -1,0 +1,546 @@
+{
+  "experiment": "Exp202_HPS_Triad_Ingredient_Candidate_Peeled_Core_Dossier",
+  "n_cores_tested_odd_even": 163,
+  "blind_odd_to_even_hps_specificity": {
+    "spearman_r": 0.6816,
+    "analytic_p": 1.324e-23,
+    "perm_p_3000x": 0.00033
+  },
+  "n_triad_cores_in_all_H_P_S": 105,
+  "top25_both_odd_and_even_positive_count": 25,
+  "top25_hps_triad_ingredient_dossier": [
+    {
+      "peeled_core": "cfh",
+      "total_tokens": 19,
+      "H": 14,
+      "P": 2,
+      "S": 3,
+      "B": 0,
+      "A_Z_C": 0,
+      "hps_share_pct": 100.0,
+      "hps_log2_odds_all": 3.937,
+      "hps_log2_odds_odd": 3.317,
+      "hps_log2_odds_even": 2.578,
+      "mean_line_slot": 0.549,
+      "n_surface_forms": 14,
+      "top4_surface_forms": [
+        "chcfhhy",
+        "cfhar",
+        "cfhol",
+        "cfhey"
+      ]
+    },
+    {
+      "peeled_core": "old",
+      "total_tokens": 59,
+      "H": 34,
+      "P": 21,
+      "S": 2,
+      "B": 1,
+      "A_Z_C": 1,
+      "hps_share_pct": 96.6,
+      "hps_log2_odds_all": 3.175,
+      "hps_log2_odds_odd": 3.139,
+      "hps_log2_odds_even": 2.686,
+      "mean_line_slot": 0.672,
+      "n_surface_forms": 30,
+      "top4_surface_forms": [
+        "oldaiin",
+        "oldar",
+        "oldam",
+        "choldaiin"
+      ]
+    },
+    {
+      "peeled_core": "chod",
+      "total_tokens": 50,
+      "H": 36,
+      "P": 3,
+      "S": 9,
+      "B": 0,
+      "A_Z_C": 2,
+      "hps_share_pct": 96.0,
+      "hps_log2_odds_all": 2.929,
+      "hps_log2_odds_odd": 2.199,
+      "hps_log2_odds_even": 3.982,
+      "mean_line_slot": 0.362,
+      "n_surface_forms": 27,
+      "top4_surface_forms": [
+        "qokchod",
+        "pchodaiin",
+        "kchod",
+        "tchodaiin"
+      ]
+    },
+    {
+      "peeled_core": "cthe",
+      "total_tokens": 39,
+      "H": 18,
+      "P": 16,
+      "S": 3,
+      "B": 1,
+      "A_Z_C": 1,
+      "hps_share_pct": 94.9,
+      "hps_log2_odds_all": 2.558,
+      "hps_log2_odds_odd": 2.763,
+      "hps_log2_odds_even": 1.763,
+      "mean_line_slot": 0.527,
+      "n_surface_forms": 9,
+      "top4_surface_forms": [
+        "ctheey",
+        "ctheol",
+        "ctheody",
+        "ctheor"
+      ]
+    },
+    {
+      "peeled_core": "tc",
+      "total_tokens": 111,
+      "H": 88,
+      "P": 4,
+      "S": 12,
+      "B": 5,
+      "A_Z_C": 2,
+      "hps_share_pct": 93.7,
+      "hps_log2_odds_all": 2.452,
+      "hps_log2_odds_odd": 3.895,
+      "hps_log2_odds_even": 1.531,
+      "mean_line_slot": 0.398,
+      "n_surface_forms": 5,
+      "top4_surface_forms": [
+        "qotchy",
+        "tchy",
+        "ytchy",
+        "chtchy"
+      ]
+    },
+    {
+      "peeled_core": "ckhe",
+      "total_tokens": 35,
+      "H": 16,
+      "P": 11,
+      "S": 6,
+      "B": 0,
+      "A_Z_C": 2,
+      "hps_share_pct": 94.3,
+      "hps_log2_odds_all": 2.396,
+      "hps_log2_odds_odd": 4.151,
+      "hps_log2_odds_even": 0.923,
+      "mean_line_slot": 0.444,
+      "n_surface_forms": 14,
+      "top4_surface_forms": [
+        "ckheey",
+        "ckheody",
+        "ckheol",
+        "qockheey"
+      ]
+    },
+    {
+      "peeled_core": "cho",
+      "total_tokens": 303,
+      "H": 215,
+      "P": 19,
+      "S": 48,
+      "B": 1,
+      "A_Z_C": 20,
+      "hps_share_pct": 93.1,
+      "hps_log2_odds_all": 2.367,
+      "hps_log2_odds_odd": 2.262,
+      "hps_log2_odds_even": 2.52,
+      "mean_line_slot": 0.474,
+      "n_surface_forms": 48,
+      "top4_surface_forms": [
+        "cho",
+        "choky",
+        "choty",
+        "chom"
+      ]
+    },
+    {
+      "peeled_core": "kc",
+      "total_tokens": 133,
+      "H": 105,
+      "P": 2,
+      "S": 16,
+      "B": 5,
+      "A_Z_C": 5,
+      "hps_share_pct": 92.5,
+      "hps_log2_odds_all": 2.207,
+      "hps_log2_odds_odd": 1.852,
+      "hps_log2_odds_even": 2.625,
+      "mean_line_slot": 0.494,
+      "n_surface_forms": 7,
+      "top4_surface_forms": [
+        "qokchy",
+        "kchy",
+        "ykchy",
+        "chkchy"
+      ]
+    },
+    {
+      "peeled_core": "ho",
+      "total_tokens": 154,
+      "H": 109,
+      "P": 10,
+      "S": 21,
+      "B": 2,
+      "A_Z_C": 12,
+      "hps_share_pct": 90.9,
+      "hps_log2_odds_all": 1.928,
+      "hps_log2_odds_odd": 1.576,
+      "hps_log2_odds_even": 2.156,
+      "mean_line_slot": 0.375,
+      "n_surface_forms": 12,
+      "top4_surface_forms": [
+        "sho",
+        "shoty",
+        "shoky",
+        "shoiin"
+      ]
+    },
+    {
+      "peeled_core": "qod",
+      "total_tokens": 84,
+      "H": 40,
+      "P": 4,
+      "S": 32,
+      "B": 1,
+      "A_Z_C": 7,
+      "hps_share_pct": 90.5,
+      "hps_log2_odds_all": 1.821,
+      "hps_log2_odds_odd": 1.732,
+      "hps_log2_odds_even": 1.73,
+      "mean_line_slot": 0.498,
+      "n_surface_forms": 10,
+      "top4_surface_forms": [
+        "qodaiin",
+        "qodar",
+        "qodain",
+        "qod"
+      ]
+    },
+    {
+      "peeled_core": "kch",
+      "total_tokens": 42,
+      "H": 24,
+      "P": 5,
+      "S": 9,
+      "B": 1,
+      "A_Z_C": 3,
+      "hps_share_pct": 90.5,
+      "hps_log2_odds_all": 1.748,
+      "hps_log2_odds_odd": 1.829,
+      "hps_log2_odds_even": 1.378,
+      "mean_line_slot": 0.439,
+      "n_surface_forms": 12,
+      "top4_surface_forms": [
+        "ykchdy",
+        "ykchol",
+        "ykchey",
+        "ykchedy"
+      ]
+    },
+    {
+      "peeled_core": "oee",
+      "total_tokens": 22,
+      "H": 6,
+      "P": 6,
+      "S": 8,
+      "B": 0,
+      "A_Z_C": 2,
+      "hps_share_pct": 90.9,
+      "hps_log2_odds_all": 1.687,
+      "hps_log2_odds_odd": 1.296,
+      "hps_log2_odds_even": 1.549,
+      "mean_line_slot": 0.473,
+      "n_surface_forms": 12,
+      "top4_surface_forms": [
+        "oeear",
+        "oeeey",
+        "oeeor",
+        "oeeody"
+      ]
+    },
+    {
+      "peeled_core": "oa",
+      "total_tokens": 49,
+      "H": 20,
+      "P": 3,
+      "S": 21,
+      "B": 0,
+      "A_Z_C": 5,
+      "hps_share_pct": 89.8,
+      "hps_log2_odds_all": 1.668,
+      "hps_log2_odds_odd": 1.767,
+      "hps_log2_odds_even": 1.297,
+      "mean_line_slot": 0.276,
+      "n_surface_forms": 5,
+      "top4_surface_forms": [
+        "oaiin",
+        "oain",
+        "oar",
+        "oal"
+      ]
+    },
+    {
+      "peeled_core": "cheo",
+      "total_tokens": 49,
+      "H": 14,
+      "P": 4,
+      "S": 26,
+      "B": 0,
+      "A_Z_C": 5,
+      "hps_share_pct": 89.8,
+      "hps_log2_odds_all": 1.668,
+      "hps_log2_odds_odd": 2.763,
+      "hps_log2_odds_even": 0.746,
+      "mean_line_slot": 0.237,
+      "n_surface_forms": 21,
+      "top4_surface_forms": [
+        "ycheo",
+        "dcheo",
+        "qotcheo",
+        "tcheo"
+      ]
+    },
+    {
+      "peeled_core": "eok",
+      "total_tokens": 30,
+      "H": 4,
+      "P": 5,
+      "S": 18,
+      "B": 1,
+      "A_Z_C": 2,
+      "hps_share_pct": 90.0,
+      "hps_log2_odds_all": 1.625,
+      "hps_log2_odds_odd": 1.426,
+      "hps_log2_odds_even": 1.549,
+      "mean_line_slot": 0.516,
+      "n_surface_forms": 19,
+      "top4_surface_forms": [
+        "cheokey",
+        "cheokain",
+        "cheokor",
+        "sheokey"
+      ]
+    },
+    {
+      "peeled_core": "ockh",
+      "total_tokens": 38,
+      "H": 10,
+      "P": 12,
+      "S": 12,
+      "B": 1,
+      "A_Z_C": 3,
+      "hps_share_pct": 89.5,
+      "hps_log2_odds_all": 1.59,
+      "hps_log2_odds_odd": 0.94,
+      "hps_log2_odds_even": 2.19,
+      "mean_line_slot": 0.437,
+      "n_surface_forms": 16,
+      "top4_surface_forms": [
+        "ockhey",
+        "ockhedy",
+        "chockhey",
+        "shockhey"
+      ]
+    },
+    {
+      "peeled_core": "oko",
+      "total_tokens": 29,
+      "H": 16,
+      "P": 5,
+      "S": 5,
+      "B": 0,
+      "A_Z_C": 3,
+      "hps_share_pct": 89.7,
+      "hps_log2_odds_all": 1.572,
+      "hps_log2_odds_odd": 1.329,
+      "hps_log2_odds_even": 1.549,
+      "mean_line_slot": 0.443,
+      "n_surface_forms": 14,
+      "top4_surface_forms": [
+        "okoiin",
+        "oko",
+        "okoy",
+        "okom"
+      ]
+    },
+    {
+      "peeled_core": "od",
+      "total_tokens": 403,
+      "H": 216,
+      "P": 30,
+      "S": 107,
+      "B": 8,
+      "A_Z_C": 42,
+      "hps_share_pct": 87.6,
+      "hps_log2_odds_all": 1.459,
+      "hps_log2_odds_odd": 1.631,
+      "hps_log2_odds_even": 1.237,
+      "mean_line_slot": 0.525,
+      "n_surface_forms": 85,
+      "top4_surface_forms": [
+        "odaiin",
+        "chodaiin",
+        "ody",
+        "shodaiin"
+      ]
+    },
+    {
+      "peeled_core": "cth",
+      "total_tokens": 286,
+      "H": 200,
+      "P": 21,
+      "S": 29,
+      "B": 26,
+      "A_Z_C": 10,
+      "hps_share_pct": 87.4,
+      "hps_log2_odds_all": 1.43,
+      "hps_log2_odds_odd": 1.528,
+      "hps_log2_odds_even": 1.276,
+      "mean_line_slot": 0.574,
+      "n_surface_forms": 41,
+      "top4_surface_forms": [
+        "cthol",
+        "cthey",
+        "cthor",
+        "cthody"
+      ]
+    },
+    {
+      "peeled_core": "aiin",
+      "total_tokens": 18,
+      "H": 5,
+      "P": 3,
+      "S": 8,
+      "B": 0,
+      "A_Z_C": 2,
+      "hps_share_pct": 88.9,
+      "hps_log2_odds_all": 1.374,
+      "hps_log2_odds_odd": 1.115,
+      "hps_log2_odds_even": 1.66,
+      "mean_line_slot": 0.766,
+      "n_surface_forms": 11,
+      "top4_surface_forms": [
+        "daiiny",
+        "daiindy",
+        "daiinody",
+        "aiiny"
+      ]
+    },
+    {
+      "peeled_core": "oct",
+      "total_tokens": 40,
+      "H": 25,
+      "P": 2,
+      "S": 8,
+      "B": 0,
+      "A_Z_C": 5,
+      "hps_share_pct": 87.5,
+      "hps_log2_odds_all": 1.342,
+      "hps_log2_odds_odd": 1.195,
+      "hps_log2_odds_even": 1.297,
+      "mean_line_slot": 0.505,
+      "n_surface_forms": 6,
+      "top4_surface_forms": [
+        "chocthy",
+        "shocthy",
+        "octhy",
+        "tocthy"
+      ]
+    },
+    {
+      "peeled_core": "pch",
+      "total_tokens": 98,
+      "H": 32,
+      "P": 2,
+      "S": 51,
+      "B": 9,
+      "A_Z_C": 4,
+      "hps_share_pct": 86.7,
+      "hps_log2_odds_all": 1.314,
+      "hps_log2_odds_odd": 0.92,
+      "hps_log2_odds_even": 1.796,
+      "mean_line_slot": 0.555,
+      "n_surface_forms": 24,
+      "top4_surface_forms": [
+        "qopchedy",
+        "qopchdy",
+        "ypchedy",
+        "qopchey"
+      ]
+    },
+    {
+      "peeled_core": "ko",
+      "total_tokens": 108,
+      "H": 74,
+      "P": 9,
+      "S": 10,
+      "B": 6,
+      "A_Z_C": 9,
+      "hps_share_pct": 86.1,
+      "hps_log2_odds_all": 1.244,
+      "hps_log2_odds_odd": 1.834,
+      "hps_log2_odds_even": 0.582,
+      "mean_line_slot": 0.45,
+      "n_surface_forms": 22,
+      "top4_surface_forms": [
+        "kol",
+        "kor",
+        "qokoiin",
+        "kody"
+      ]
+    },
+    {
+      "peeled_core": "ec",
+      "total_tokens": 34,
+      "H": 5,
+      "P": 3,
+      "S": 21,
+      "B": 1,
+      "A_Z_C": 4,
+      "hps_share_pct": 85.3,
+      "hps_log2_odds_all": 1.075,
+      "hps_log2_odds_odd": 1.03,
+      "hps_log2_odds_even": 0.923,
+      "mean_line_slot": 0.396,
+      "n_surface_forms": 9,
+      "top4_surface_forms": [
+        "qokechy",
+        "kechy",
+        "okechy",
+        "otechy"
+      ]
+    },
+    {
+      "peeled_core": "eeo",
+      "total_tokens": 115,
+      "H": 11,
+      "P": 11,
+      "S": 75,
+      "B": 1,
+      "A_Z_C": 17,
+      "hps_share_pct": 84.3,
+      "hps_log2_odds_all": 1.049,
+      "hps_log2_odds_odd": 1.115,
+      "hps_log2_odds_even": 0.923,
+      "mean_line_slot": 0.363,
+      "n_surface_forms": 28,
+      "top4_surface_forms": [
+        "okeeo",
+        "cheeo",
+        "qokeeo",
+        "sheeo"
+      ]
+    }
+  ],
+  "headline_metrics": {
+    "blind_hps_odd_even_spearman_r": 0.6816,
+    "blind_hps_odd_even_perm_p": 0.00033,
+    "n_hps_triad_cores": 105,
+    "top25_odd_even_replicated_count": 25,
+    "top1_ingredient_core": "cfh",
+    "top1_hps_share_pct": 100.0
+  }
+}

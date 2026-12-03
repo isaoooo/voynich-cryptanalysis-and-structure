@@ -270,6 +270,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig50_exp191_193_highpass_pmi_and_timm_reset_paradox.svg",
             "figures/fig51_exp194_196_adversarial_forgery_highpass_scan_and_3way_paradox.svg",
             "figures/fig52_exp197_199_paradox_solver_sinkhorn_and_decipherment_paradigms.svg",
+            "figures/fig53_exp200_202_decipherment_qap_zodiac_cribs_and_hps_dossier.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -328,6 +329,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig50_exp191_193_highpass_pmi_and_timm_reset_paradox.svg",
             "figures/fig51_exp194_196_adversarial_forgery_highpass_scan_and_3way_paradox.svg",
             "figures/fig52_exp197_199_paradox_solver_sinkhorn_and_decipherment_paradigms.svg",
+            "figures/fig53_exp200_202_decipherment_qap_zodiac_cribs_and_hps_dossier.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1074,6 +1076,13 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r198["headline_metrics"]["f108v_in_top10_after_sinkhorn"], 0)
         r199 = json.loads((ROOT / "results/exp199_decipherment_paradigm_and_scribe_invariance.json").read_text(encoding="utf-8"))
         self.assertEqual(r199["headline_metrics"]["n_scribe_dialect_subsets_passing_3of3"], 5)
+        r200 = json.loads((ROOT / "results/exp200_peeled_core_multilingual_decipherment.json").read_text(encoding="utf-8"))
+        self.assertGreater(r200["headline_metrics"]["ms408_best_peeled_rel_z"], 3.0)
+        r201 = json.loads((ROOT / "results/exp201_zodiac_month_crib_phonetic_attack.json").read_text(encoding="utf-8"))
+        self.assertLess(r201["headline_metrics"]["posctrl_perm_p"], 0.01)
+        r202 = json.loads((ROOT / "results/exp202_hps_triad_ingredient_dossier.json").read_text(encoding="utf-8"))
+        self.assertGreater(r202["headline_metrics"]["blind_hps_odd_even_spearman_r"], 0.5)
+        self.assertEqual(r202["headline_metrics"]["top25_odd_even_replicated_count"], 25)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

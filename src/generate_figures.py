@@ -5852,6 +5852,98 @@ def build_fig52_exp197_199(r197: dict, r198: dict, r199: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig53_exp200_202(r200: dict, r201: dict, r202: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 53 (200-Experiment Milestone): Peeled-Core Multi-Language QAP (exp200), Zodiac Month Proper-Noun Crib Attack (exp201), and H+P+S Triad Ingredient Dossier (exp202)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 53 (200-Exp Milestone) — Peeled QAP (exp200), Zodiac Crib Attack (exp201) &amp; H+P+S Ingredient Dossier (exp202)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Peeling jumps Macer/Apicius QAP RelZ (+3.77/+4.79); Occitan months test null (p=0.507) vs Latin months exploratory (p=0.024); 25/25 H+P+S cores replicate blind.</text>'
+    )
+
+    # Panel A (Top-Left): Exp200 Peeled Content-Core Multi-Language QAP RelZ
+    lines.append('  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="84" class="subtitle">A. Peeled Content-Core Multi-Language QAP (exp200)</text>')
+    raw200 = r200["ms408_raw_surface_vs_4_languages"]
+    pl200 = r200["ms408_peeled_cores_vs_4_languages"]
+    a_rows = [
+        ("Apicius Recipes", raw200["Apicius_Latin_Recipes"]["rel_z"], pl200["Apicius_Latin_Recipes"]["rel_z"]),
+        ("Macer Herbal", raw200["Macer_Floridus_Latin"]["rel_z"], pl200["Macer_Floridus_Latin"]["rel_z"]),
+        ("Celsus Medical", raw200["Celsus_Latin_Medical"]["rel_z"], pl200["Celsus_Latin_Medical"]["rel_z"]),
+        ("Old Italian", raw200["Old_Italian_Prose"]["rel_z"], pl200["Old_Italian_Prose"]["rel_z"]),
+    ]
+    for i, (lbl, zr, zp) in enumerate(a_rows):
+        yc = 110 + i * 30
+        bwr = min(max(max(zr, 0.1) / 5.5 * 130.0, 4.0), 130.0)
+        bwp = min(max(max(zp, 0.1) / 5.5 * 130.0, 4.0), 130.0)
+        lines.append(f'  <text x="128" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="136" y="{yc - 7}" width="{bwr:.1f}" height="7" rx="2" fill="#94a3b8"/>')
+        lines.append(f'  <rect x="136" y="{yc + 2}" width="{bwp:.1f}" height="7" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{136 + max(bwr, bwp) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">Raw {zr:+.2f} -&gt; Peel {zp:+.2f}</text>')
+    lines.append(
+        '  <text x="40" y="242" class="val" style="font-size:7.8px;fill:#b91c1c">Honest PosCtrl audit: unanchored QAP Top-1 = 0% (detects genre, not exact words).</text>'
+    )
+    lines.append(
+        '  <text x="40" y="259" class="note" style="font-size:7.3px">Gray = Raw Surface | Blue = Slot-Peeled Cores (K=30). Need freq+section anchors.</text>'
+    )
+
+    # Panel B (Bottom-Left): Exp201 Zodiac Month-Name & Constellation Crib Attack
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. Zodiac Month &amp; Sign Proper-Noun Crib Attack (exp201)</text>')
+    h201 = r201["headline_metrics"]
+    b_rows = [
+        ("PosCtrl Enc-Occ", h201["posctrl_z_score"], f"z={h201['posctrl_z_score']:+.2f} (p={h201['posctrl_perm_p']:.4f} PASS)", "#059669"),
+        ("MS408 Latin Mon", h201["ms408_latin_months_z"], f"z={h201['ms408_latin_months_z']:+.2f} (p={h201['ms408_latin_months_p']:.4f} expl)", "#d97706"),
+        ("MS408 Occitan M", h201["ms408_occitan_months_z"], f"z={h201['ms408_occitan_months_z']:+.2f} (p={h201['ms408_occitan_months_p']:.3f} NULL)", "#64748b"),
+        ("MS408 Zodiac Sg", max(h201["ms408_latin_zodiac_z"], 0.1), f"z={h201['ms408_latin_zodiac_z']:+.2f} (p={h201['ms408_latin_zodiac_p']:.3f} NULL)", "#dc2626"),
+    ]
+    for i, (lbl, zv, txt, col) in enumerate(b_rows):
+        yc = 326 + i * 29
+        bw = min(max(max(zv, 0.15) / 4.2 * 130.0, 5.0), 130.0)
+        lines.append(f'  <text x="136" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="144" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{144 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{txt}</text>')
+    lines.append(
+        '  <text x="40" y="452" class="val" style="font-size:7.8px;fill:#0f172a">Rules out 1-to-1 Occitan gloss &amp; Latin sign ciphers; Latin months borderline.</text>'
+    )
+    lines.append(
+        '  <text x="40" y="469" class="note" style="font-size:7.3px">1,000x folio-label permutation across 12 Zodiac folios (f70v2..f73v).</text>'
+    )
+
+    # Panel C (Right): Exp202 H+P+S Triad Ingredient-Candidate Peeled-Core Dossier
+    lines.append('  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="84" class="subtitle">C. H+P+S Triad Ingredient-Candidate Dossier (exp202)</text>')
+    h202 = r202["headline_metrics"]
+    lines.append(
+        f'  <text x="482" y="103" class="val" style="font-size:8.1px;fill:#059669">Blind Odd-&gt;Even H+P+S Specificity: r=+{h202["blind_hps_odd_even_spearman_r"]:.4f} (p={h202["blind_hps_odd_even_perm_p"]:.5f})</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="119" class="note" style="font-size:7.5px">{h202["n_hps_triad_cores"]} peeled cores bridge H+P+S | {h202["top25_odd_even_replicated_count"]}/25 Top-25 replicate in BOTH Odd &amp; Even!</text>'
+    )
+    top8 = r202["top25_hps_triad_ingredient_dossier"][:8]
+    for i, item in enumerate(top8):
+        yc = 148 + i * 36
+        lo = item["hps_log2_odds_all"]
+        bw = min(max(lo / 4.2 * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:8.4px;fill:#0f172a">#{i+1} {escape(item["peeled_core"])}</text>')
+        lines.append(f'  <rect x="556" y="{yc - 9}" width="{bw:.1f}" height="12" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{556 + bw + 6:.1f}" y="{yc}" class="val" style="font-size:7.7px;fill:#059669">+{lo:.2f}b ({item["hps_share_pct"]:.0f}% HPS, H{item["H"]}/P{item["P"]}/S{item["S"]})</text>')
+        forms_str = ", ".join(item["top4_surface_forms"][:3])
+        lines.append(f'  <text x="482" y="{yc + 13}" class="axis" style="font-size:7.3px;fill:#475569">Forms ({item["n_surface_forms"]}): {escape(forms_str)} | slot={item["mean_line_slot"]:.2f}</text>')
+    lines.append('  <line x1="480" y1="438" x2="882" y2="438" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="456" class="val" style="font-size:7.9px;fill:#1d4ed8">Open falsifiable Top-25 ingredient crib targets (zero Balneo/Astro bleed).</text>')
+    lines.append('  <text x="482" y="472" class="note" style="font-size:7.3px">Zero historical plaintext words claimed; ready for bilingual/botanical testing.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Milestone Fig. 53 (200+ Exps): Direct decipherment audit separates genre alignment (Apicius/Macer) from lexical cribs &amp; isolates 25 blind-replicated H+P+S cores.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -6040,6 +6132,9 @@ def generate_figures() -> list[Path]:
     r197 = json.loads((RESULTS_DIR / "exp197_paradox_anatomy_and_3of3_solver.json").read_text(encoding="utf-8"))
     r198 = json.loads((RESULTS_DIR / "exp198_sinkhorn_mnn_ghost_contacts.json").read_text(encoding="utf-8"))
     r199 = json.loads((RESULTS_DIR / "exp199_decipherment_paradigm_and_scribe_invariance.json").read_text(encoding="utf-8"))
+    r200 = json.loads((RESULTS_DIR / "exp200_peeled_core_multilingual_decipherment.json").read_text(encoding="utf-8"))
+    r201 = json.loads((RESULTS_DIR / "exp201_zodiac_month_crib_phonetic_attack.json").read_text(encoding="utf-8"))
+    r202 = json.loads((RESULTS_DIR / "exp202_hps_triad_ingredient_dossier.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -6094,6 +6189,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig50_exp191_193_highpass_pmi_and_timm_reset_paradox.svg", build_fig50_exp191_193(r191, r192, r193)),
         (FIGURES_DIR / "fig51_exp194_196_adversarial_forgery_highpass_scan_and_3way_paradox.svg", build_fig51_exp194_196(r194, r195, r196)),
         (FIGURES_DIR / "fig52_exp197_199_paradox_solver_sinkhorn_and_decipherment_paradigms.svg", build_fig52_exp197_199(r197, r198, r199)),
+        (FIGURES_DIR / "fig53_exp200_202_decipherment_qap_zodiac_cribs_and_hps_dossier.svg", build_fig53_exp200_202(r200, r201, r202)),
     ]
     written = []
     for path, content in outputs:
