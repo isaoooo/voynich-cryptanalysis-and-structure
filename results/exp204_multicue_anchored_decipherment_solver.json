@@ -1,0 +1,118 @@
+{
+  "experiment": "Exp204_4Cue_Anchored_Decipherment_Solver",
+  "positive_control_slot_inflected_macer": {
+    "eligible_shared_vocab": 23,
+    "exact_top1_hits": 2,
+    "exact_top1_pct": 8.7,
+    "exact_top5_hits": 4,
+    "exact_top5_pct": 17.39
+  },
+  "ms408_blind_odd_even_decipherment_consistency": {
+    "Macer_Floridus_Latin": {
+      "n_shared_top30_cores": 27,
+      "blind_odd_even_exact_agreements": 8,
+      "agreement_pct": 29.63,
+      "null_mean_agreements": 0.91,
+      "consistency_z": 7.193,
+      "consistency_perm_p": 0.002,
+      "pmi_alignment_score": 0.175,
+      "agreed_candidate_pairs": [
+        {
+          "voynich_core": "ch",
+          "target_lemma": "et"
+        },
+        {
+          "voynich_core": "cho",
+          "target_lemma": "curat"
+        },
+        {
+          "voynich_core": "da",
+          "target_lemma": "sic"
+        },
+        {
+          "voynich_core": "ke",
+          "target_lemma": "est"
+        },
+        {
+          "voynich_core": "olk",
+          "target_lemma": "purgat"
+        },
+        {
+          "voynich_core": "qok",
+          "target_lemma": "cum"
+        },
+        {
+          "voynich_core": "sa",
+          "target_lemma": "juvat"
+        },
+        {
+          "voynich_core": "sh",
+          "target_lemma": "vel"
+        }
+      ]
+    },
+    "Apicius_Latin_Recipes": {
+      "n_shared_top30_cores": 27,
+      "blind_odd_even_exact_agreements": 2,
+      "agreement_pct": 7.41,
+      "null_mean_agreements": 0.92,
+      "consistency_z": 1.177,
+      "consistency_perm_p": 0.24551,
+      "pmi_alignment_score": 0.2902,
+      "agreed_candidate_pairs": [
+        {
+          "voynich_core": "ch",
+          "target_lemma": "et"
+        },
+        {
+          "voynich_core": "ed",
+          "target_lemma": "oleum"
+        }
+      ]
+    },
+    "Old_Italian_Prose": {
+      "n_shared_top30_cores": 27,
+      "blind_odd_even_exact_agreements": 6,
+      "agreement_pct": 22.22,
+      "null_mean_agreements": 0.83,
+      "consistency_z": 5.733,
+      "consistency_perm_p": 0.002,
+      "pmi_alignment_score": 0.2653,
+      "agreed_candidate_pairs": [
+        {
+          "voynich_core": "ch",
+          "target_lemma": "che"
+        },
+        {
+          "voynich_core": "che",
+          "target_lemma": "non"
+        },
+        {
+          "voynich_core": "ee",
+          "target_lemma": "de"
+        },
+        {
+          "voynich_core": "he",
+          "target_lemma": "si"
+        },
+        {
+          "voynich_core": "qot",
+          "target_lemma": "li"
+        },
+        {
+          "voynich_core": "sh",
+          "target_lemma": "mi"
+        }
+      ]
+    }
+  },
+  "headline_metrics": {
+    "posctrl_top1_pct": 8.7,
+    "posctrl_top5_pct": 17.39,
+    "ms408_macer_agree_pct": 29.63,
+    "ms408_macer_consistency_z": 7.193,
+    "ms408_macer_consistency_p": 0.002,
+    "ms408_apicius_agree_pct": 7.41,
+    "ms408_italian_agree_pct": 22.22
+  }
+}

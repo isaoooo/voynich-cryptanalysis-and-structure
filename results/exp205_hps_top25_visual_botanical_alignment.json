@@ -1,0 +1,83 @@
+{
+  "experiment": "Exp205_HPS_Top25_Peeled_Cores_vs_Scribe1_Botanical_Visual_Descriptors",
+  "n_scribe1_herbal_folios": 87,
+  "n_tests_conducted": 368,
+  "n_surviving_bh_fdr_005": 0,
+  "min_bh_fdr_q": 0.39409,
+  "global_max_abs_r": 0.3449,
+  "global_fwer_perm_p_500x": 0.2156,
+  "top8_strongest_pairs": [
+    {
+      "peeled_core": "old",
+      "visual_feature": "red_crimson_pct",
+      "spearman_r": 0.3449,
+      "raw_p": 0.001070883227036622,
+      "n_folios_present": 20,
+      "bh_fdr_q": 0.39409
+    },
+    {
+      "peeled_core": "old",
+      "visual_feature": "leaf_edge_serration_ratio",
+      "spearman_r": 0.2858,
+      "raw_p": 0.007297467584397602,
+      "n_folios_present": 20,
+      "bh_fdr_q": 0.77102
+    },
+    {
+      "peeled_core": "od",
+      "visual_feature": "mid_foliage_paint_pct",
+      "spearman_r": -0.2849,
+      "raw_p": 0.007477340583062813,
+      "n_folios_present": 64,
+      "bh_fdr_q": 0.77102
+    },
+    {
+      "peeled_core": "ec",
+      "visual_feature": "total_illustration_pct",
+      "spearman_r": -0.281,
+      "raw_p": 0.008380608862285348,
+      "n_folios_present": 4,
+      "bh_fdr_q": 0.77102
+    },
+    {
+      "peeled_core": "cth",
+      "visual_feature": "pigment_hue_entropy_bits",
+      "spearman_r": -0.2587,
+      "raw_p": 0.015529690659371705,
+      "n_folios_present": 65,
+      "bh_fdr_q": 0.80751
+    },
+    {
+      "peeled_core": "od",
+      "visual_feature": "total_illustration_pct",
+      "spearman_r": -0.2579,
+      "raw_p": 0.015869706258654734,
+      "n_folios_present": 64,
+      "bh_fdr_q": 0.80751
+    },
+    {
+      "peeled_core": "aiin",
+      "visual_feature": "mid_foliage_paint_pct",
+      "spearman_r": 0.2575,
+      "raw_p": 0.016032635437637527,
+      "n_folios_present": 4,
+      "bh_fdr_q": 0.80751
+    },
+    {
+      "peeled_core": "od",
+      "visual_feature": "horiz_paint_right_minus_left_pct",
+      "spearman_r": -0.2541,
+      "raw_p": 0.017554566301457977,
+      "n_folios_present": 64,
+      "bh_fdr_q": 0.80751
+    }
+  ],
+  "headline_metrics": {
+    "n_scribe1_herbal_folios": 87,
+    "n_tests": 368,
+    "n_surviving_bh_fdr_005": 0,
+    "min_bh_fdr_q": 0.39409,
+    "global_max_abs_r": 0.3449,
+    "global_fwer_perm_p": 0.2156
+  }
+}

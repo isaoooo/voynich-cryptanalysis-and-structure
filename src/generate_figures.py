@@ -5944,6 +5944,95 @@ def build_fig53_exp200_202(r200: dict, r201: dict, r202: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig54_exp203_205(r203: dict, r204: dict, r205: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 54: Zodiac Latin-Month LOFO Deep Audit (exp203), 4-Cue Anchored Decipherment Solver (exp204), and H+P+S Top-25 Peeled Cores vs. Scribe-1 Visual Descriptors (exp205)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 54 — Zodiac LOFO Audit (exp203), 4-Cue Anchored Solver (exp204) &amp; Peeled H+P+S Visual Audit (exp205)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Zodiac LOFO (42.3% vs PosCtrl 94.5%) rules out monoalphabetic Latin months; 4-cue solver lifts PosCtrl &amp; Macer consistency; 0/368 H+P+S visual pairs pass FDR.</text>'
+    )
+
+    # Panel A (Top-Left): Exp203 Zodiac Latin-Month Make-or-Break Audit
+    lines.append('  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="84" class="subtitle">A. Zodiac Latin-Month LOFO &amp; Variants (exp203)</text>')
+    t203 = r203["ms408_tests"]
+    p203 = r203["positive_control_encrypted_latin_months"]["lofo_key_generalization"]
+    a_rows = [
+        ("PosCtrl LOFO Acc", p203["lofo_decoded_char_acc"] * 100.0, f"{p203['lofo_decoded_char_acc']*100:.1f}% (z=+{p203['lofo_z']:.1f}, p={p203['lofo_perm_p_1000x']:.3f})", "#059669"),
+        ("MS408 LOFO Acc", t203["Strict_LOFO_Key_Generalization"]["lofo_decoded_char_acc"] * 100.0, f"{t203['Strict_LOFO_Key_Generalization']['lofo_decoded_char_acc']*100:.1f}% (z=+{t203['Strict_LOFO_Key_Generalization']['lofo_z']:.2f}, p=0.010)", "#d97706"),
+        ("MS408 Abbrev z", 25.0, f"z={t203['Medieval_Abbrev_Latin_5000x']['z_score']:+.2f} (p={t203['Medieval_Abbrev_Latin_5000x']['perm_p_5000x']:.3f} NULL)", "#64748b"),
+        ("MS408 Abjad/Start", 12.0, f"Abjad p={t203['Latin_Abjad_NoVowels_5000x']['perm_p_5000x']:.2f} | Start p={t203['Ring_Start_Tokens_Only_5000x']['perm_p_5000x']:.2f}", "#dc2626"),
+    ]
+    for i, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 110 + i * 30
+        bw = min(max(pct * 1.3, 6.0), 130.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">{txt}</text>')
+    lines.append(
+        '  <text x="40" y="246" class="val" style="font-size:7.8px;fill:#b91c1c">Verdict: NOT a monoalphabetic Latin-month cipher (Ring-Start p=0.960 NULL).</text>'
+    )
+    lines.append(
+        '  <text x="40" y="261" class="note" style="font-size:7.3px">Weak 42.3% LOFO likely reflects -ber suffix clustering on consecutive f72v2..f73v.</text>'
+    )
+
+    # Panel B (Bottom-Left): Exp204 4-Cue Anchored Decipherment Solver
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. 4-Cue Anchored Decipherment Solver (exp204)</text>')
+    h204 = r204["headline_metrics"]
+    b_rows = [
+        ("PosCtrl Top-5%", h204["posctrl_top5_pct"], f"{h204['posctrl_top5_pct']:.1f}% (Top-1: {h204['posctrl_top1_pct']:.1f}% vs Exp200 0%)", "#2563eb"),
+        ("MS408&lt;-&gt;Macer", h204["ms408_macer_agree_pct"], f"{h204['ms408_macer_agree_pct']:.1f}% Odd/Even (z=+{h204['ms408_macer_consistency_z']:.2f}, p=0.002)", "#059669"),
+        ("MS408&lt;-&gt;Italian", h204["ms408_italian_agree_pct"], f"{h204['ms408_italian_agree_pct']:.1f}% Odd/Even split-half agree", "#0d9488"),
+        ("MS408&lt;-&gt;Apicius", h204["ms408_apicius_agree_pct"], f"{h204['ms408_apicius_agree_pct']:.1f}% Odd/Even split-half agree", "#64748b"),
+    ]
+    for i, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 326 + i * 29
+        bw = min(max(pct * 3.8, 6.0), 130.0)
+        lines.append(f'  <text x="140" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.6px">{txt}</text>')
+    lines.append(
+        '  <text x="40" y="452" class="val" style="font-size:7.8px;fill:#0f172a">4 cues (Freq+Slot+Paradigm+PMI) unlock exact PosCtrl hits &amp; 29.6% Macer stability.</text>'
+    )
+    lines.append(
+        '  <text x="40" y="469" class="note" style="font-size:7.3px">Honest limit: split-half stability confirms structural consistency, not proven translation.</text>'
+    )
+
+    # Panel C (Right): Exp205 Peeled H+P+S Top-25 vs Scribe-1 Botanical Visual Descriptors
+    lines.append('  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="84" class="subtitle">C. Peeled H+P+S Top-25 vs. Scribe-1 Plant Vision (exp205)</text>')
+    h205 = r205["headline_metrics"]
+    lines.append(
+        f'  <text x="482" y="104" class="val" style="font-size:8.1px;fill:#dc2626">BH-FDR &lt; 0.05 Survivors: {h205["n_surviving_bh_fdr_005"]} / {h205["n_tests"]} tests (min q={h205["min_bh_fdr_q"]:.3f})</text>'
+    )
+    lines.append(
+        f'  <text x="482" y="120" class="note" style="font-size:7.5px">Strict Scribe-1 Herbal-A (n={h205["n_scribe1_herbal_folios"]} folios) | Global FWER max |r|={h205["global_max_abs_r"]:.3f} (p={h205["global_fwer_perm_p"]:.3f} NULL)</text>'
+    )
+    top8 = r205["top8_strongest_pairs"][:8]
+    for i, item in enumerate(top8):
+        yc = 148 + i * 35
+        rv = abs(item["spearman_r"])
+        bw = min(max(rv * 280.0, 6.0), 115.0)
+        col = "#2563eb" if item["spearman_r"] > 0 else "#dc2626"
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:8.1px;fill:#0f172a">{escape(item["peeled_core"])} ~ {escape(item["visual_feature"][:20])}</text>')
+        lines.append(f'  <rect x="652" y="{yc - 9}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{652 + bw + 5:.1f}" y="{yc}" class="val" style="font-size:7.4px">r={item["spearman_r"]:+.3f} (q={item["bh_fdr_q"]:.2f})</text>')
+    lines.append('  <line x1="480" y1="432" x2="882" y2="432" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="451" class="val" style="font-size:7.9px;fill:#0f172a">Decipherment Implication: Even peeled H+P+S cores do NOT caption drawings.</text>')
+    lines.append('  <text x="482" y="469" class="note" style="font-size:7.3px">Herbal prose encodes non-visual properties (humors, preparations, remedies), not shape.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 54: Decisive decipherment narrowing — monoalphabetic Zodiac months &amp; peeled visual plant-captioning both ruled out; 4-cue solver unlocks PosCtrl recovery.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -6135,6 +6224,9 @@ def generate_figures() -> list[Path]:
     r200 = json.loads((RESULTS_DIR / "exp200_peeled_core_multilingual_decipherment.json").read_text(encoding="utf-8"))
     r201 = json.loads((RESULTS_DIR / "exp201_zodiac_month_crib_phonetic_attack.json").read_text(encoding="utf-8"))
     r202 = json.loads((RESULTS_DIR / "exp202_hps_triad_ingredient_dossier.json").read_text(encoding="utf-8"))
+    r203 = json.loads((RESULTS_DIR / "exp203_zodiac_latin_month_deep_audit.json").read_text(encoding="utf-8"))
+    r204 = json.loads((RESULTS_DIR / "exp204_multicue_anchored_decipherment_solver.json").read_text(encoding="utf-8"))
+    r205 = json.loads((RESULTS_DIR / "exp205_hps_top25_visual_botanical_alignment.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -6190,6 +6282,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig51_exp194_196_adversarial_forgery_highpass_scan_and_3way_paradox.svg", build_fig51_exp194_196(r194, r195, r196)),
         (FIGURES_DIR / "fig52_exp197_199_paradox_solver_sinkhorn_and_decipherment_paradigms.svg", build_fig52_exp197_199(r197, r198, r199)),
         (FIGURES_DIR / "fig53_exp200_202_decipherment_qap_zodiac_cribs_and_hps_dossier.svg", build_fig53_exp200_202(r200, r201, r202)),
+        (FIGURES_DIR / "fig54_exp203_205_zodiac_lofo_4cue_solver_and_hps_visual_audit.svg", build_fig54_exp203_205(r203, r204, r205)),
     ]
     written = []
     for path, content in outputs:

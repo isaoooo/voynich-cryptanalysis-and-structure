@@ -193,6 +193,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r200 = load("exp200_peeled_core_multilingual_decipherment.json")
     r201 = load("exp201_zodiac_month_crib_phonetic_attack.json")
     r202 = load("exp202_hps_triad_ingredient_dossier.json")
+    r203 = load("exp203_zodiac_latin_month_deep_audit.json")
+    r204 = load("exp204_multicue_anchored_decipherment_solver.json")
+    r205 = load("exp205_hps_top25_visual_botanical_alignment.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -496,6 +499,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp201_zodiac_ms408_occitan_months_null", "null_result", float(r201["headline_metrics"]["ms408_occitan_months_p"])),
         ("exp201_zodiac_ms408_latin_months_exploratory", "exploratory", float(r201["headline_metrics"]["ms408_latin_months_p"])),
         ("exp202_hps_triad_blind_odd_even_perm", "positive_claim", float(r202["headline_metrics"]["blind_hps_odd_even_perm_p"])),
+        ("exp203_zodiac_posctrl_latin_lofo_perm", "positive_claim", float(r203["headline_metrics"]["posctrl_lofo_p"])),
+        ("exp203_zodiac_ms408_lofo_exploratory", "exploratory", float(r203["headline_metrics"]["ms408_lofo_p"])),
+        ("exp204_multicue_ms408_macer_split_consistency_perm", "positive_claim", float(r204["headline_metrics"]["ms408_macer_consistency_p"])),
+        ("exp205_hps_top25_scribe1_visual_fwer_null", "null_result", float(r205["headline_metrics"]["global_fwer_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

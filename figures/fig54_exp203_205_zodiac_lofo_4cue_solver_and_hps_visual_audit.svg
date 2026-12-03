@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 54: Zodiac Latin-Month LOFO Deep Audit (exp203), 4-Cue Anchored Decipherment Solver (exp204), and H+P+S Top-25 Peeled Cores vs. Scribe-1 Visual Descriptors (exp205)">
+  <title>Figure 54: Zodiac Latin-Month LOFO Deep Audit (exp203), 4-Cue Anchored Decipherment Solver (exp204), and H+P+S Top-25 Peeled Cores vs. Scribe-1 Visual Descriptors (exp205)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 54 — Zodiac LOFO Audit (exp203), 4-Cue Anchored Solver (exp204) &amp; Peeled H+P+S Visual Audit (exp205)</text>
+  <text x="28" y="51" class="note">Zodiac LOFO (42.3% vs PosCtrl 94.5%) rules out monoalphabetic Latin months; 4-cue solver lifts PosCtrl &amp; Macer consistency; 0/368 H+P+S visual pairs pass FDR.</text>
+  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="84" class="subtitle">A. Zodiac Latin-Month LOFO &amp; Variants (exp203)</text>
+  <text x="148" y="114" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl LOFO Acc</text>
+  <rect x="156" y="104" width="122.8" height="12" rx="2" fill="#059669"/>
+  <text x="284.8" y="114" class="val" style="font-size:7.5px">94.5% (z=+17.6, p=0.002)</text>
+  <text x="148" y="144" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 LOFO Acc</text>
+  <rect x="156" y="134" width="55.0" height="12" rx="2" fill="#d97706"/>
+  <text x="217.0" y="144" class="val" style="font-size:7.5px">42.3% (z=+2.43, p=0.010)</text>
+  <text x="148" y="174" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 Abbrev z</text>
+  <rect x="156" y="164" width="32.5" height="12" rx="2" fill="#64748b"/>
+  <text x="194.5" y="174" class="val" style="font-size:7.5px">z=+0.51 (p=0.414 NULL)</text>
+  <text x="148" y="204" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 Abjad/Start</text>
+  <rect x="156" y="194" width="15.6" height="12" rx="2" fill="#dc2626"/>
+  <text x="177.6" y="204" class="val" style="font-size:7.5px">Abjad p=0.92 | Start p=0.96</text>
+  <text x="40" y="246" class="val" style="font-size:7.8px;fill:#b91c1c">Verdict: NOT a monoalphabetic Latin-month cipher (Ring-Start p=0.960 NULL).</text>
+  <text x="40" y="261" class="note" style="font-size:7.3px">Weak 42.3% LOFO likely reflects -ber suffix clustering on consecutive f72v2..f73v.</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="300" class="subtitle">B. 4-Cue Anchored Decipherment Solver (exp204)</text>
+  <text x="140" y="330" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl Top-5%</text>
+  <rect x="148" y="320" width="66.1" height="12" rx="2" fill="#2563eb"/>
+  <text x="220.1" y="330" class="val" style="font-size:7.6px">17.4% (Top-1: 8.7% vs Exp200 0%)</text>
+  <text x="140" y="359" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408&lt;-&gt;Macer</text>
+  <rect x="148" y="349" width="112.6" height="12" rx="2" fill="#059669"/>
+  <text x="266.6" y="359" class="val" style="font-size:7.6px">29.6% Odd/Even (z=+7.19, p=0.002)</text>
+  <text x="140" y="388" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408&lt;-&gt;Italian</text>
+  <rect x="148" y="378" width="84.4" height="12" rx="2" fill="#0d9488"/>
+  <text x="238.4" y="388" class="val" style="font-size:7.6px">22.2% Odd/Even split-half agree</text>
+  <text x="140" y="417" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408&lt;-&gt;Apicius</text>
+  <rect x="148" y="407" width="28.2" height="12" rx="2" fill="#64748b"/>
+  <text x="182.2" y="417" class="val" style="font-size:7.6px">7.4% Odd/Even split-half agree</text>
+  <text x="40" y="452" class="val" style="font-size:7.8px;fill:#0f172a">4 cues (Freq+Slot+Paradigm+PMI) unlock exact PosCtrl hits &amp; 29.6% Macer stability.</text>
+  <text x="40" y="469" class="note" style="font-size:7.3px">Honest limit: split-half stability confirms structural consistency, not proven translation.</text>
+  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="84" class="subtitle">C. Peeled H+P+S Top-25 vs. Scribe-1 Plant Vision (exp205)</text>
+  <text x="482" y="104" class="val" style="font-size:8.1px;fill:#dc2626">BH-FDR &lt; 0.05 Survivors: 0 / 368 tests (min q=0.394)</text>
+  <text x="482" y="120" class="note" style="font-size:7.5px">Strict Scribe-1 Herbal-A (n=87 folios) | Global FWER max |r|=0.345 (p=0.216 NULL)</text>
+  <text x="482" y="148" class="val" style="font-size:8.1px;fill:#0f172a">old ~ red_crimson_pct</text>
+  <rect x="652" y="139" width="96.6" height="11" rx="2" fill="#2563eb"/>
+  <text x="753.6" y="148" class="val" style="font-size:7.4px">r=+0.345 (q=0.39)</text>
+  <text x="482" y="183" class="val" style="font-size:8.1px;fill:#0f172a">old ~ leaf_edge_serration_</text>
+  <rect x="652" y="174" width="80.0" height="11" rx="2" fill="#2563eb"/>
+  <text x="737.0" y="183" class="val" style="font-size:7.4px">r=+0.286 (q=0.77)</text>
+  <text x="482" y="218" class="val" style="font-size:8.1px;fill:#0f172a">od ~ mid_foliage_paint_pc</text>
+  <rect x="652" y="209" width="79.8" height="11" rx="2" fill="#dc2626"/>
+  <text x="736.8" y="218" class="val" style="font-size:7.4px">r=-0.285 (q=0.77)</text>
+  <text x="482" y="253" class="val" style="font-size:8.1px;fill:#0f172a">ec ~ total_illustration_p</text>
+  <rect x="652" y="244" width="78.7" height="11" rx="2" fill="#dc2626"/>
+  <text x="735.7" y="253" class="val" style="font-size:7.4px">r=-0.281 (q=0.77)</text>
+  <text x="482" y="288" class="val" style="font-size:8.1px;fill:#0f172a">cth ~ pigment_hue_entropy_</text>
+  <rect x="652" y="279" width="72.4" height="11" rx="2" fill="#dc2626"/>
+  <text x="729.4" y="288" class="val" style="font-size:7.4px">r=-0.259 (q=0.81)</text>
+  <text x="482" y="323" class="val" style="font-size:8.1px;fill:#0f172a">od ~ total_illustration_p</text>
+  <rect x="652" y="314" width="72.2" height="11" rx="2" fill="#dc2626"/>
+  <text x="729.2" y="323" class="val" style="font-size:7.4px">r=-0.258 (q=0.81)</text>
+  <text x="482" y="358" class="val" style="font-size:8.1px;fill:#0f172a">aiin ~ mid_foliage_paint_pc</text>
+  <rect x="652" y="349" width="72.1" height="11" rx="2" fill="#2563eb"/>
+  <text x="729.1" y="358" class="val" style="font-size:7.4px">r=+0.258 (q=0.81)</text>
+  <text x="482" y="393" class="val" style="font-size:8.1px;fill:#0f172a">od ~ horiz_paint_right_mi</text>
+  <rect x="652" y="384" width="71.1" height="11" rx="2" fill="#dc2626"/>
+  <text x="728.1" y="393" class="val" style="font-size:7.4px">r=-0.254 (q=0.81)</text>
+  <line x1="480" y1="432" x2="882" y2="432" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="451" class="val" style="font-size:7.9px;fill:#0f172a">Decipherment Implication: Even peeled H+P+S cores do NOT caption drawings.</text>
+  <text x="482" y="469" class="note" style="font-size:7.3px">Herbal prose encodes non-visual properties (humors, preparations, remedies), not shape.</text>
+  <text x="28" y="505" class="note">Fig. 54: Decisive decipherment narrowing — monoalphabetic Zodiac months &amp; peeled visual plant-captioning both ruled out; 4-cue solver unlocks PosCtrl recovery.</text>
+</svg>

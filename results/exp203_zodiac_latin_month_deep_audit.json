@@ -1,0 +1,60 @@
+{
+  "experiment": "Exp203_Zodiac_Latin_Month_Signal_MakeOrBreak_Audit",
+  "positive_control_encrypted_latin_months": {
+    "perm_1000x": {
+      "observed_score": 0.9566,
+      "null_mean": 0.6468,
+      "z_score": 13.063,
+      "perm_p_5000x": 0.001
+    },
+    "lofo_key_generalization": {
+      "lofo_decoded_char_acc": 0.9449,
+      "null_mean": 0.2429,
+      "lofo_z": 17.553,
+      "lofo_perm_p_1000x": 0.002
+    }
+  },
+  "ms408_tests": {
+    "Full_Latin_Months_5000x": {
+      "observed_score": 0.6675,
+      "null_mean": 0.627,
+      "z_score": 2.357,
+      "perm_p_5000x": 0.0164
+    },
+    "Latin_Abjad_NoVowels_5000x": {
+      "observed_score": 0.6591,
+      "null_mean": 0.6856,
+      "z_score": -1.085,
+      "perm_p_5000x": 0.91842
+    },
+    "Medieval_Abbrev_Latin_5000x": {
+      "observed_score": 0.6684,
+      "null_mean": 0.6561,
+      "z_score": 0.514,
+      "perm_p_5000x": 0.41392
+    },
+    "Ring_Start_Tokens_Only_5000x": {
+      "observed_score": 0.5819,
+      "null_mean": 0.6118,
+      "z_score": -1.577,
+      "perm_p_5000x": 0.95961
+    },
+    "Strict_LOFO_Key_Generalization": {
+      "lofo_decoded_char_acc": 0.4231,
+      "null_mean": 0.3318,
+      "lofo_z": 2.426,
+      "lofo_perm_p_1000x": 0.00999
+    }
+  },
+  "verdict": "FALSIFIED_COINCIDENCE",
+  "headline_metrics": {
+    "posctrl_lofo_acc": 0.9449,
+    "posctrl_lofo_p": 0.002,
+    "ms408_full_latin_5k_z": 2.357,
+    "ms408_full_latin_5k_p": 0.0164,
+    "ms408_lofo_acc": 0.4231,
+    "ms408_lofo_z": 2.426,
+    "ms408_lofo_p": 0.00999,
+    "verdict": "FALSIFIED_COINCIDENCE"
+  }
+}
