@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 75 (75-Figure Milestone): Folio-Graph QAP vs Macer/Celsus (exp266), Line Transposition Key Audit (exp267) &amp; Unsupervised Folio Clustering (exp268)">
+  <title>Figure 75 (75-Figure Milestone): Folio-Graph QAP vs Macer/Celsus (exp266), Line Transposition Key Audit (exp267) &amp; Unsupervised Folio Clustering (exp268)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 75 (75-Figure Milestone) — Folio-Graph QAP (exp266), Transposition Audit (exp267) &amp; Folio Clustering (exp268)</text>
+  <text x="28" y="53" class="note">Order-free folio QAP hits z=+3.14 (Macer) &amp; z=+8.11 (Celsus, p=0.0033); interior sort key falsified (|r|&lt;=0.030); unsup K=6 recovers sections NMI=0.629!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="90" class="subtitle">A. Exp266: Order-Free 50x50 Folio-Graph QAP (Blind Even z)</text>
+  <text x="38" y="121" class="label">PosCtrl MS408 Self (92% T1)</text>
+  <rect x="210" y="108" width="103.4" height="16" rx="3" fill="#16a34a"/>
+  <text x="319.4" y="121" class="small">z=+12.19</text>
+  <text x="38" y="155" class="label">PosCtrl Celsus Self (4% T1)</text>
+  <rect x="210" y="142" width="130.3" height="16" rx="3" fill="#0284c7"/>
+  <text x="346.3" y="155" class="small">z=+15.36</text>
+  <text x="38" y="189" class="label">MS 408 vs Celsus (p=0.0033)</text>
+  <rect x="210" y="176" width="68.8" height="16" rx="3" fill="#0f766e"/>
+  <text x="284.8" y="189" class="small">z=+8.11</text>
+  <text x="38" y="223" class="label">MS 408 vs Macer (p=0.0033)</text>
+  <rect x="210" y="210" width="26.6" height="16" rx="3" fill="#7c3aed"/>
+  <text x="242.6" y="223" class="small">z=+3.14</text>
+  <text x="38" y="256" class="small">Order-free document graphs transfer macro-communities (z=+3.14..+8.11) where bigrams failed!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="90" class="subtitle">B. Exp267: Line-Internal Sort Trends (|r|, 3,993 Lines)</text>
+  <text x="480" y="117" class="label">Full Line: 1st-Char Alpha</text>
+  <rect x="655" y="104" width="134.5" height="16" rx="3" fill="#0f766e"/>
+  <text x="795.5" y="117" class="small">|r|=0.1630</text>
+  <text x="480" y="145" class="label">Full Line: Word Char Len</text>
+  <rect x="655" y="132" width="71.3" height="16" rx="3" fill="#2563eb"/>
+  <text x="732.3" y="145" class="small">|r|=0.0864</text>
+  <text x="480" y="173" class="label">Interior: 1st-Char Alpha</text>
+  <rect x="655" y="160" width="24.5" height="16" rx="3" fill="#dc2626"/>
+  <text x="685.5" y="173" class="small">|r|=0.0297</text>
+  <text x="480" y="201" class="label">Interior: Word Char Len</text>
+  <rect x="655" y="188" width="20.8" height="16" rx="3" fill="#ea580c"/>
+  <text x="681.8" y="201" class="small">|r|=0.0252</text>
+  <text x="480" y="229" class="label">Interior: Log-Freq</text>
+  <rect x="655" y="216" width="6.7" height="16" rx="3" fill="#64748b"/>
+  <text x="667.7" y="229" class="small">|r|=0.0081</text>
+  <text x="480" y="256" class="small">Zero deterministic interior sort key (max |r|=0.030); all trend is margin-driven!</text>
+  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="306" class="subtitle">C. Exp268: Zero-Label Folio Clustering (224 Folios) &amp; Within-Herbal-A Split-Half Sub-Topics</text>
+  <text x="38" y="337" class="label">Unsup K=6 vs 7 Sections</text>
+  <rect x="210" y="324" width="88.1" height="16" rx="3" fill="#0f766e"/>
+  <text x="304.1" y="337" class="small">NMI=0.6294 (p=0.001)</text>
+  <text x="38" y="365" class="label">Unsup K=4 vs Currier A/B</text>
+  <rect x="210" y="352" width="80.0" height="16" rx="3" fill="#2563eb"/>
+  <text x="296.0" y="365" class="small">NMI=0.5711 (p=0.001)</text>
+  <text x="38" y="393" class="label">Unsup K=4 vs 7 Sections</text>
+  <rect x="210" y="380" width="76.5" height="16" rx="3" fill="#0284c7"/>
+  <text x="292.5" y="393" class="small">NMI=0.5467 (p=0.001)</text>
+  <text x="38" y="421" class="label">Herbal All K=3 Split-Half</text>
+  <rect x="210" y="408" width="50.5" height="16" rx="3" fill="#7c3aed"/>
+  <text x="266.5" y="421" class="small">NMI=0.3608 (p=0.001)</text>
+  <text x="38" y="449" class="label">Herbal-A Only (n=95) K=3</text>
+  <rect x="210" y="436" width="27.9" height="16" rx="3" fill="#d97706"/>
+  <text x="243.9" y="449" class="small">NMI=0.1992 (p=0.001)</text>
+  <text x="465" y="346" class="label">Unsupervised K=4 Physical Section Recovery:</text>
+  <text x="465" y="370" class="small">Cluster 0: Herbal-A Pure (83 H, 1 T)</text>
+  <text x="465" y="394" class="small">Cluster 1: Recipes + Balneo (25 S, 19 B, 5 T)</text>
+  <text x="465" y="418" class="small">Cluster 2: Herbal-B Pure (30 H, 1 C)</text>
+  <text x="465" y="442" class="small">Cluster 3: Pharma + Diagrams (16 P, 14 H, 12 Z, 8 A, 7 C)</text>
+  <text x="38" y="486" class="small">Exported data/ms408_folio_topic_clusters.csv (224 folios); Herbal-A alone splits into replicable botanical sub-topics (p=0.001, 0 words claimed).</text>
+</svg>

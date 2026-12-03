@@ -292,6 +292,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg",
             "figures/fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg",
             "figures/fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg",
+            "figures/fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -372,6 +373,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg",
             "figures/fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg",
             "figures/fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg",
+            "figures/fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1291,6 +1293,14 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r265 = json.loads((ROOT / "results/exp265_margin_anchor_closed_set_vs_latin_frames.json").read_text(encoding="utf-8"))
         self.assertGreater(r265["headline_metrics"]["odd_even_line_start_r"], 0.70)
         self.assertTrue((ROOT / "data/ms408_margin_anchor_roots.csv").exists())
+        r266 = json.loads((ROOT / "results/exp266_folio_topic_graph_qap_vs_macer.json").read_text(encoding="utf-8"))
+        self.assertGreater(r266["headline_metrics"]["posctrl_ms408_self_top1"], 0.80)
+        self.assertGreater(r266["headline_metrics"]["ms408_vs_celsus_blind_even_z"], 5.0)
+        r267 = json.loads((ROOT / "results/exp267_line_internal_transposition_key_audit.json").read_text(encoding="utf-8"))
+        self.assertLess(r267["headline_metrics"]["max_interior_sort_abs_r"], 0.05)
+        r268 = json.loads((ROOT / "results/exp268_folio_topic_clustering_and_herbal_subtopics.json").read_text(encoding="utf-8"))
+        self.assertGreater(r268["headline_metrics"]["unsup_k6_vs_section_nmi"], 0.55)
+        self.assertTrue((ROOT / "data/ms408_folio_topic_clusters.csv").exists())
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

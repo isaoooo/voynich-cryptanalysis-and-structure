@@ -1,0 +1,96 @@
+{
+  "experiment": "Exp267",
+  "title": "Exhaustive Audit of Line-Internal Deterministic Transposition / Sorting Keys & Directional Asymmetry",
+  "verdict": "NO_DETERMINISTIC_INTERIOR_SORT_KEY_WEAK_MARGIN_DRIFT_ONLY",
+  "headline_metrics": {
+    "n_lines_audited": 3993,
+    "max_interior_sort_abs_r": 0.0297,
+    "max_full_line_sort_abs_r": 0.163,
+    "full_line_word_len_r": -0.0864,
+    "full_line_word_len_z": -13.24,
+    "interior_word_len_r": -0.0252,
+    "adjacent_levenshtein_obs": 4.4559,
+    "adjacent_levenshtein_shuffle_null": 4.5458,
+    "adjacent_levenshtein_reduction_pct": 1.98,
+    "ms408_fwd_bwd_entropy_asym_bits": 0.0103,
+    "latin_fwd_bwd_entropy_asym_bits": 0.0069
+  },
+  "within_line_sort_trends": {
+    "full_line": {
+      "word_char_len": {
+        "mean_within_line_spearman_r": -0.0864,
+        "n_valid_lines": 3986,
+        "z_vs_zero": -13.24
+      },
+      "stage2_root_len": {
+        "mean_within_line_spearman_r": -0.0386,
+        "n_valid_lines": 3869,
+        "z_vs_zero": -6.05
+      },
+      "first_char_alpha": {
+        "mean_within_line_spearman_r": -0.163,
+        "n_valid_lines": 3987,
+        "z_vs_zero": -27.98
+      },
+      "last_char_alpha": {
+        "mean_within_line_spearman_r": -0.0199,
+        "n_valid_lines": 3960,
+        "z_vs_zero": -3.21
+      },
+      "word_log_freq": {
+        "mean_within_line_spearman_r": 0.0142,
+        "n_valid_lines": 3993,
+        "z_vs_zero": 2.32
+      },
+      "dy_suffix_flag": {
+        "mean_within_line_spearman_r": 0.0379,
+        "n_valid_lines": 2667,
+        "z_vs_zero": 5.17
+      }
+    },
+    "interior_only_1_to_L_minus_2": {
+      "word_char_len": {
+        "mean_within_line_spearman_r": -0.0252,
+        "n_valid_lines": 3408,
+        "z_vs_zero": -3.32
+      },
+      "stage2_root_len": {
+        "mean_within_line_spearman_r": -0.0123,
+        "n_valid_lines": 3247,
+        "z_vs_zero": -1.67
+      },
+      "first_char_alpha": {
+        "mean_within_line_spearman_r": -0.0297,
+        "n_valid_lines": 3400,
+        "z_vs_zero": -4.01
+      },
+      "last_char_alpha": {
+        "mean_within_line_spearman_r": -0.0177,
+        "n_valid_lines": 3363,
+        "z_vs_zero": -2.51
+      },
+      "word_log_freq": {
+        "mean_within_line_spearman_r": -0.0081,
+        "n_valid_lines": 3414,
+        "z_vs_zero": -1.11
+      },
+      "dy_suffix_flag": {
+        "mean_within_line_spearman_r": 0.0197,
+        "n_valid_lines": 2247,
+        "z_vs_zero": 2.25
+      }
+    }
+  },
+  "directional_entropy": {
+    "ms408_stage2": {
+      "H_fwd": 4.9458,
+      "H_bwd": 4.9561,
+      "asym": 0.0103
+    },
+    "celsus_latin": {
+      "H_fwd": 2.8358,
+      "H_bwd": 2.8426,
+      "asym": 0.0069
+    }
+  }
+}

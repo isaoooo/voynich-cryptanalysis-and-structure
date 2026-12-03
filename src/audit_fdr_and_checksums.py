@@ -240,6 +240,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r262 = load("exp262_pharma_labels_on_3axes_and_4slots.json")
     r263 = load("exp263_folio_level_topic_cooccurrence_vs_macer.json")
     r265 = load("exp265_margin_anchor_closed_set_vs_latin_frames.json")
+    r266 = load("exp266_folio_topic_graph_qap_vs_macer.json")
+    r268 = load("exp268_folio_topic_clustering_and_herbal_subtopics.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -633,6 +635,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp265_margin_line_start_odd_even_spearman", "positive_claim", float(r265["headline_metrics"]["odd_even_line_start_p"])),
         ("exp265_margin_line_end_odd_even_spearman", "positive_claim", float(r265["headline_metrics"]["odd_even_line_end_p"])),
         ("exp265_margin_para_init_odd_even_spearman", "positive_claim", float(r265["headline_metrics"]["odd_even_para_init_p"])),
+        ("exp266_folio_graph_qap_ms408_vs_macer_blind_even_perm", "positive_claim", float(r266["headline_metrics"]["ms408_vs_macer_blind_even_p"])),
+        ("exp266_folio_graph_qap_ms408_vs_celsus_blind_even_perm", "positive_claim", float(r266["headline_metrics"]["ms408_vs_celsus_blind_even_p"])),
+        ("exp268_unsup_k6_vs_section_nmi_perm", "positive_claim", float(r268["headline_metrics"]["unsup_k6_vs_section_perm_p"])),
+        ("exp268_herbal_all_k3_split_half_nmi_perm", "positive_claim", float(r268["headline_metrics"]["herbal_all_k3_split_half_p"])),
+        ("exp268_herbal_A_only_k3_split_half_nmi_perm", "positive_claim", float(r268["headline_metrics"]["herbal_A_only_k3_split_half_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

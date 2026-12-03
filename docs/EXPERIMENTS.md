@@ -1167,3 +1167,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Across `145` Stage-2 roots (`n >= 20`), blind Odd→Even replication hits **`Line-Start r = +0.7601` (`p = 1.49e-28`, stronger than Apicius Latin `+0.6597`)**, **`@P0 r = +0.7130` (`p = 8.37e-24`)**, and **`Line-End r = +0.6789` (`p = 6.35e-21`)**. Exported `56` strictly replicated margin-anchor roots (`21` `@P0`, `16` Line-Start, `19` Line-End) to `data/ms408_margin_anchor_roots.csv` (`0` historical plaintext words claimed).
 
 ![Figure 74 — Folio-Level Topic Recovery, Transposition vs List & Margin Anchors](../figures/fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg)
+
+---
+
+### 74. 75-Figure Milestone: Order-Free Folio-Graph QAP, Transposition Key Audit & Zero-Label Folio Clustering (`exp266`–`exp268`, `v10.6.0`)
+
+- **Order-Free Folio-Level `50×50` Topic Graph QAP vs. *Macer* & *Celsus* (`src/exp266_folio_topic_graph_qap_vs_macer.py`)**:
+  - On self-split MS 408 (`Odd -> Even`), `50×50` order-free folio-graph QAP recovers **`92.0%` (`46/50`) exact Top-1 Stage-2 roots (`z = +12.19`)**. Across corpora on blind Even holdouts (where within-line `Exp257` failed at `z = +1.07, p = 0.130`), order-free folio-graph QAP detects significant macro-community transfer to ***Macer Floridus* (`z = +3.14, p = 0.00332`)** and ***Celsus* Latin (`z = +8.11, p = 0.00332`)** (honest note: Celsus self-split gets `z = +15.36` yet `4%` exact Top-1, confirming macro-community alignment without 1:1 lexical identifiability).
+- **Exhaustive Line-Internal Deterministic Transposition / Sort-Key Audit (`src/exp267_line_internal_transposition_key_audit.py`)**:
+  - Auditing `3,993` lines across 6 candidate sort keys (`word_char_len, stage2_root_len, first_char_alpha, last_char_alpha, word_log_freq, dy_suffix_flag`) rules out any deterministic interior sorting key (**`max |r| = 0.0297`** across interior tokens `1..L-2`); all significant trends are margin-driven (`full_line first_char_alpha r = -0.163, z = -27.98`).
+- **Zero-Label Folio Topic Clustering & Within-Herbal-A Sub-Topic Discovery (`src/exp268_folio_topic_clustering_and_herbal_subtopics.py`)**:
+  - Unsupervised spherical K-means on `224` folios' Stage-2 TF-IDF profiles recovers MS 408's 7 physical illustrated sections at **`NMI = 0.6294` (`K=6, p = 0.001`)** (`K=4 NMI = 0.5467`, cleanly separating `83` Herbal-A, `30` Herbal-B, `25` Recipes + `19` Balneo, and `16` Pharma + Diagrams). Strictly within Herbal-A alone (`n = 95`, zero Currier confound), unsupervised `K=3` sub-clusters replicate blindly across each folio's Odd vs. Even lines at **`NMI = 0.1992` (`p = 0.001`)**. Exported to `data/ms408_folio_topic_clusters.csv` (`0` historical plaintext words claimed).
+
+![Figure 75 — 75-Figure Milestone: Folio-Graph QAP, Transposition Audit & Unsupervised Folio Clusters](../figures/fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg)

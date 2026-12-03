@@ -1,0 +1,43 @@
+{
+  "experiment": "Exp266",
+  "title": "Order-Free Folio-Level 50x50 Topic Graph QAP Codebook Inversion vs. Macer & Celsus (Blind Even Holdout)",
+  "verdict": "FOLIO_GRAPH_CROSS_LINGUAL_SIGNAL_DETECTED_ZERO_PLAINTEXT_CONFIRMED",
+  "headline_metrics": {
+    "posctrl_ms408_self_top1": 0.92,
+    "posctrl_ms408_self_z": 12.19,
+    "posctrl_celsus_self_top1": 0.04,
+    "posctrl_celsus_self_z": 15.36,
+    "ms408_vs_macer_blind_even_cos": 0.2804,
+    "ms408_vs_macer_blind_even_z": 3.14,
+    "ms408_vs_macer_blind_even_p": 0.00332,
+    "ms408_vs_celsus_blind_even_cos": 0.1873,
+    "ms408_vs_celsus_blind_even_z": 8.11,
+    "ms408_vs_celsus_blind_even_p": 0.00332
+  },
+  "posctrl_ms408_self_folio_graph": {
+    "blind_even_doc_graph_cos": 0.8914,
+    "null_mean": 0.2467,
+    "blind_even_z": 12.19,
+    "blind_even_p": 0.00332,
+    "exact_top1_recovery": 0.92
+  },
+  "posctrl_celsus_self_folio_graph": {
+    "blind_even_doc_graph_cos": 0.4235,
+    "null_mean": 0.0007,
+    "blind_even_z": 15.36,
+    "blind_even_p": 0.00332,
+    "exact_top1_recovery": 0.04
+  },
+  "ms408_vs_macer_blind_even": {
+    "blind_even_doc_graph_cos": 0.2804,
+    "null_mean": 0.1458,
+    "blind_even_z": 3.14,
+    "blind_even_p": 0.00332
+  },
+  "ms408_vs_celsus_blind_even": {
+    "blind_even_doc_graph_cos": 0.1873,
+    "null_mean": -0.0065,
+    "blind_even_z": 8.11,
+    "blind_even_p": 0.00332
+  }
+}

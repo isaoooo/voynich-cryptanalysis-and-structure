@@ -1,0 +1,42 @@
+{
+  "experiment": "Exp268",
+  "title": "Unsupervised Folio-Level Topic Clustering (224 Folios) & Within-Herbal-A Split-Half Sub-Topics",
+  "verdict": "UNSUPERVISED_FOLIO_CLUSTERS_RECOVER_PHYSICAL_SECTIONS_AND_HERBAL_A_SUBTOPICS",
+  "headline_metrics": {
+    "n_folios_clustered": 224,
+    "unsup_k4_vs_section_nmi": 0.5467,
+    "unsup_k6_vs_section_nmi": 0.6294,
+    "unsup_k6_vs_section_perm_p": 0.001,
+    "unsup_k4_vs_currier_nmi": 0.5711,
+    "herbal_all_k3_split_half_nmi": 0.3608,
+    "herbal_all_k3_split_half_p": 0.001,
+    "herbal_A_only_n_folios": 95,
+    "herbal_A_only_k3_split_half_nmi": 0.1992,
+    "herbal_A_only_k3_split_half_p": 0.001
+  },
+  "k4_cluster_section_breakdown": {
+    "Cluster_0": {
+      "H": 83,
+      "T": 1
+    },
+    "Cluster_1": {
+      "S": 25,
+      "B": 19,
+      "T": 5,
+      "C": 2,
+      "H": 1
+    },
+    "Cluster_2": {
+      "H": 30,
+      "C": 1
+    },
+    "Cluster_3": {
+      "P": 16,
+      "H": 14,
+      "Z": 12,
+      "A": 8,
+      "C": 7
+    }
+  },
+  "exported_csv": "data/ms408_folio_topic_clusters.csv"
+}

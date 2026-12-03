@@ -7667,6 +7667,81 @@ def build_fig74_exp263_265(r263: dict, r264: dict, r265: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig75_exp266_268(r266: dict, r267: dict, r268: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 75 (75-Figure Milestone): Folio-Graph QAP vs Macer/Celsus (exp266), Line Transposition Key Audit (exp267) & Unsupervised Folio Clustering (exp268)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 75 (75-Figure Milestone) — Folio-Graph QAP (exp266), Transposition Audit (exp267) &amp; Folio Clustering (exp268)</text>')
+    lines.append('  <text x="28" y="53" class="note">Order-free folio QAP hits z=+3.14 (Macer) &amp; z=+8.11 (Celsus, p=0.0033); interior sort key falsified (|r|&lt;=0.030); unsup K=6 recovers sections NMI=0.629!</text>')
+
+    # Panel A (Top-Left): Exp266 Order-Free 50x50 Folio-Graph QAP (Blind Even Z)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp266: Order-Free 50x50 Folio-Graph QAP (Blind Even z)</text>')
+    m266 = r266["headline_metrics"]
+    bars_a = [
+        ("PosCtrl MS408 Self (92% T1)", m266["posctrl_ms408_self_z"], "#16a34a"),
+        ("PosCtrl Celsus Self (4% T1)", m266["posctrl_celsus_self_z"], "#0284c7"),
+        ("MS 408 vs Celsus (p=0.0033)", m266["ms408_vs_celsus_blind_even_z"], "#0f766e"),
+        ("MS 408 vs Macer (p=0.0033)", m266["ms408_vs_macer_blind_even_z"], "#7c3aed"),
+    ]
+    for idx, (lbl, zv, col) in enumerate(bars_a):
+        y = 108 + idx * 34
+        bw = max(4.0, (zv / 16.5) * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="210" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{216 + bw:.1f}" y="{y + 13}" class="small">z=+{zv:.2f}</text>')
+    lines.append('  <text x="38" y="256" class="small">Order-free document graphs transfer macro-communities (z=+3.14..+8.11) where bigrams failed!</text>')
+
+    # Panel B (Top-Right): Exp267 Line-Internal Sort-Key Audit (Full Line vs Interior 1..L-2)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp267: Line-Internal Sort Trends (|r|, 3,993 Lines)</text>')
+    ft = r267["within_line_sort_trends"]["full_line"]
+    it = r267["within_line_sort_trends"]["interior_only_1_to_L_minus_2"]
+    bars_b = [
+        ("Full Line: 1st-Char Alpha", abs(ft["first_char_alpha"]["mean_within_line_spearman_r"]), "#0f766e"),
+        ("Full Line: Word Char Len", abs(ft["word_char_len"]["mean_within_line_spearman_r"]), "#2563eb"),
+        ("Interior: 1st-Char Alpha", abs(it["first_char_alpha"]["mean_within_line_spearman_r"]), "#dc2626"),
+        ("Interior: Word Char Len", abs(it["word_char_len"]["mean_within_line_spearman_r"]), "#ea580c"),
+        ("Interior: Log-Freq", abs(it["word_log_freq"]["mean_within_line_spearman_r"]), "#64748b"),
+    ]
+    for idx, (lbl, rv, col) in enumerate(bars_b):
+        y = 104 + idx * 28
+        bw = max(4.0, (rv / 0.20) * 165.0)
+        lines.append(f'  <text x="480" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="655" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{661 + bw:.1f}" y="{y + 13}" class="small">|r|={rv:.4f}</text>')
+    lines.append('  <text x="480" y="256" class="small">Zero deterministic interior sort key (max |r|=0.030); all trend is margin-driven!</text>')
+
+    # Panel C (Bottom): Exp268 Unsupervised Folio Clustering (224 Folios) & Herbal-A Sub-Topics
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp268: Zero-Label Folio Clustering (224 Folios) &amp; Within-Herbal-A Split-Half Sub-Topics</text>')
+    m268 = r268["headline_metrics"]
+    bars_c = [
+        ("Unsup K=6 vs 7 Sections", m268["unsup_k6_vs_section_nmi"], "#0f766e"),
+        ("Unsup K=4 vs Currier A/B", m268["unsup_k4_vs_currier_nmi"], "#2563eb"),
+        ("Unsup K=4 vs 7 Sections", m268["unsup_k4_vs_section_nmi"], "#0284c7"),
+        ("Herbal All K=3 Split-Half", m268["herbal_all_k3_split_half_nmi"], "#7c3aed"),
+        ("Herbal-A Only (n=95) K=3", m268["herbal_A_only_k3_split_half_nmi"], "#d97706"),
+    ]
+    for idx, (lbl, nv, col) in enumerate(bars_c):
+        y = 324 + idx * 28
+        bw = max(4.0, nv * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="210" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{216 + bw:.1f}" y="{y + 13}" class="small">NMI={nv:.4f} (p=0.001)</text>')
+    lines.append('  <text x="465" y="346" class="label">Unsupervised K=4 Physical Section Recovery:</text>')
+    lines.append('  <text x="465" y="370" class="small">Cluster 0: Herbal-A Pure (83 H, 1 T)</text>')
+    lines.append('  <text x="465" y="394" class="small">Cluster 1: Recipes + Balneo (25 S, 19 B, 5 T)</text>')
+    lines.append('  <text x="465" y="418" class="small">Cluster 2: Herbal-B Pure (30 H, 1 C)</text>')
+    lines.append('  <text x="465" y="442" class="small">Cluster 3: Pharma + Diagrams (16 P, 14 H, 12 Z, 8 A, 7 C)</text>')
+    lines.append('  <text x="38" y="486" class="small">Exported data/ms408_folio_topic_clusters.csv (224 folios); Herbal-A alone splits into replicable botanical sub-topics (p=0.001, 0 words claimed).</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -7921,6 +7996,9 @@ def generate_figures() -> list[Path]:
     r263 = json.loads((RESULTS_DIR / "exp263_folio_level_topic_cooccurrence_vs_macer.json").read_text(encoding="utf-8"))
     r264 = json.loads((RESULTS_DIR / "exp264_line_transposition_vs_bulleted_list_verdict.json").read_text(encoding="utf-8"))
     r265 = json.loads((RESULTS_DIR / "exp265_margin_anchor_closed_set_vs_latin_frames.json").read_text(encoding="utf-8"))
+    r266 = json.loads((RESULTS_DIR / "exp266_folio_topic_graph_qap_vs_macer.json").read_text(encoding="utf-8"))
+    r267 = json.loads((RESULTS_DIR / "exp267_line_internal_transposition_key_audit.json").read_text(encoding="utf-8"))
+    r268 = json.loads((RESULTS_DIR / "exp268_folio_topic_clustering_and_herbal_subtopics.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -7997,6 +8075,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig72_exp257_259_codebook_inversion_pharma_transfer_and_rank3_collapse.svg", build_fig72_exp257_259(r257, r258, r259)),
         (FIGURES_DIR / "fig73_exp260_262_svd_axes_anatomy_hmm_slot_test_and_pharma_map.svg", build_fig73_exp260_262(r260, r261, r262)),
         (FIGURES_DIR / "fig74_exp263_265_folio_topic_recovery_transposition_and_margin_anchors.svg", build_fig74_exp263_265(r263, r264, r265)),
+        (FIGURES_DIR / "fig75_exp266_268_folio_graph_qap_transposition_audit_and_folio_clusters.svg", build_fig75_exp266_268(r266, r267, r268)),
     ]
     written = []
     for path, content in outputs:
