@@ -1,0 +1,191 @@
+{
+  "experiment": "Exp190_True_Chromatic_Ghost_Contacts_HueMatched_Pigment_Offset",
+  "chromatic_facing_validations": {
+    "red_to_red_pigment_offset": {
+      "n_facing": 74,
+      "mean_facing": 0.30045,
+      "mean_nonfacing": 0.27689,
+      "delta": 0.02356,
+      "block_z": 3.734,
+      "block_perm_p": 0.00033
+    },
+    "cool_greenblue_to_cool_offset": {
+      "n_facing": 74,
+      "mean_facing": 0.1885,
+      "mean_nonfacing": 0.17464,
+      "delta": 0.01386,
+      "block_z": 1.702,
+      "block_perm_p": 0.04598
+    },
+    "combined_chromatic_pigment_offset": {
+      "n_facing": 74,
+      "mean_facing": 0.24448,
+      "mean_nonfacing": 0.22576,
+      "delta": 0.01871,
+      "block_z": 3.749,
+      "block_perm_p": 0.00067
+    }
+  },
+  "missing_leaf_gaps_chromatic": {
+    "f12_missing": {
+      "chroma_corr": 0.1799,
+      "red_corr": 0.061,
+      "cool_corr": 0.2987,
+      "joint_z": -0.874
+    },
+    "f59_f64_missing": {
+      "chroma_corr": 0.2851,
+      "red_corr": 0.3606,
+      "cool_corr": 0.2096,
+      "joint_z": 2.622
+    },
+    "f109_f110_missing": {
+      "chroma_corr": 0.2868,
+      "red_corr": 0.4676,
+      "cool_corr": 0.106,
+      "joint_z": 0.492
+    }
+  },
+  "top10_true_chromatic_ghost_contacts": [
+    {
+      "verso": "f25v",
+      "recto": "f56r",
+      "quire_v": "D",
+      "quire_r": "G",
+      "sec_v": "H",
+      "sec_r": "H",
+      "chroma_corr": 0.4525,
+      "red_corr": 0.3802,
+      "cool_corr": 0.5247,
+      "lum_corr": 0.3461,
+      "joint_z": 5.754
+    },
+    {
+      "verso": "f56v",
+      "recto": "f87r",
+      "quire_v": "G",
+      "quire_r": "O",
+      "sec_v": "H",
+      "sec_r": "H",
+      "chroma_corr": 0.4991,
+      "red_corr": 0.5811,
+      "cool_corr": 0.4172,
+      "lum_corr": 0.2836,
+      "joint_z": 5.645
+    },
+    {
+      "verso": "f2v",
+      "recto": "f87r",
+      "quire_v": "A",
+      "quire_r": "O",
+      "sec_v": "H",
+      "sec_r": "H",
+      "chroma_corr": 0.4131,
+      "red_corr": 0.2319,
+      "cool_corr": 0.5944,
+      "lum_corr": 0.3749,
+      "joint_z": 5.578
+    },
+    {
+      "verso": "f54v",
+      "recto": "f87r",
+      "quire_v": "G",
+      "quire_r": "O",
+      "sec_v": "H",
+      "sec_r": "H",
+      "chroma_corr": 0.4078,
+      "red_corr": 0.377,
+      "cool_corr": 0.4386,
+      "lum_corr": 0.3584,
+      "joint_z": 5.326
+    },
+    {
+      "verso": "f2v",
+      "recto": "f42r",
+      "quire_v": "A",
+      "quire_r": "F",
+      "sec_v": "H",
+      "sec_r": "H",
+      "chroma_corr": 0.3146,
+      "red_corr": 0.1709,
+      "cool_corr": 0.4582,
+      "lum_corr": 0.4597,
+      "joint_z": 5.28
+    },
+    {
+      "verso": "f52v",
+      "recto": "f37r",
+      "quire_v": "G",
+      "quire_r": "E",
+      "sec_v": "H",
+      "sec_r": "H",
+      "chroma_corr": 0.4667,
+      "red_corr": 0.4005,
+      "cool_corr": 0.5329,
+      "lum_corr": 0.2631,
+      "joint_z": 5.006
+    },
+    {
+      "verso": "f44v",
+      "recto": "f87r",
+      "quire_v": "F",
+      "quire_r": "O",
+      "sec_v": "H",
+      "sec_r": "H",
+      "chroma_corr": 0.3364,
+      "red_corr": 0.1725,
+      "cool_corr": 0.5004,
+      "lum_corr": 0.4025,
+      "joint_z": 4.916
+    },
+    {
+      "verso": "f14v",
+      "recto": "f54r",
+      "quire_v": "B",
+      "quire_r": "G",
+      "sec_v": "H",
+      "sec_r": "H",
+      "chroma_corr": 0.4464,
+      "red_corr": 0.5182,
+      "cool_corr": 0.3746,
+      "lum_corr": 0.271,
+      "joint_z": 4.837
+    },
+    {
+      "verso": "f35v",
+      "recto": "f11r",
+      "quire_v": "E",
+      "quire_r": "B",
+      "sec_v": "H",
+      "sec_r": "H",
+      "chroma_corr": 0.3911,
+      "red_corr": 0.2922,
+      "cool_corr": 0.4901,
+      "lum_corr": 0.3277,
+      "joint_z": 4.772
+    },
+    {
+      "verso": "f19v",
+      "recto": "f56r",
+      "quire_v": "C",
+      "quire_r": "G",
+      "sec_v": "H",
+      "sec_r": "H",
+      "chroma_corr": 0.4435,
+      "red_corr": 0.3626,
+      "cool_corr": 0.5244,
+      "lum_corr": 0.2609,
+      "joint_z": 4.688
+    }
+  ],
+  "headline_metrics": {
+    "red_offset_block_z": 3.734,
+    "red_offset_block_p": 0.00033,
+    "cool_offset_block_z": 1.702,
+    "cool_offset_block_p": 0.04598,
+    "combined_chroma_block_z": 3.749,
+    "combined_chroma_block_p": 0.00067,
+    "top_ghost_pair": "f25v<->f56r",
+    "top_ghost_joint_z": 5.754
+  }
+}

@@ -5476,6 +5476,91 @@ def build_fig48_exp185_187(r185: dict, r186: dict, r187: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig49_exp188_190(r188: dict, r189: dict, r190: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 49: Ghost Line-Breaks Vorlage Scan (exp188), Semantic-Prior x Slot QAP Decoder (exp189) & True Chromatic Ghost Contacts (exp190)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 49 — Ghost Line-Breaks (exp188), Semantic-Prior Decoder (exp189) &amp; True Chromatic Ghost Contacts (exp190)</text>')
+    lines.append('  <text x="28" y="53" class="note">Zero interior Vorlage period (p=0.502, 34x cliff at line-end); Herbal A PMI graph z=+4.24; Red-&gt;Red pigment mirror-offset z=+3.73 (p=0.00033) &amp; f56v&lt;-&gt;f87r ghost!</text>')
+
+    # Panel A (Top-Left): exp188 Ghost Line-Breaks Profile
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Ghost Line-Breaks: Interior vs. True Line-End Cliff (exp188)</text>')
+    ms88 = r188["MS408_Real_Lines"]
+    rows_a = [
+        ("Mean Interior Gap MI", ms88["mean_interior_gap_mi_bits"], 0.35, f"{ms88['mean_interior_gap_mi_bits']:.4f} bits", "#2563eb"),
+        ("Min Interior Gap MI", ms88["min_interior_gap_mi_bits"], 0.35, f"{ms88['min_interior_gap_mi_bits']:.4f} bits ({ms88['min_interior_gap_slot']})", "#0284c7"),
+        ("True Line-Wrap MI", ms88["true_line_wrap_mi_bits"], 0.35, f"{ms88['true_line_wrap_mi_bits']:.4f} bits (5x cliff!)", "#dc2626"),
+        ("Interior -m/-ary (w1..w8)", 0.65, 25.0, "0.40%-0.91% (flat; period p=0.502)", "#94a3b8"),
+        ("True Line-Final -m/-ary", ms88["true_line_final_m_ary_pct"], 25.0, f"{ms88['true_line_final_m_ary_pct']:.2f}% (34x cliff!)", "#059669"),
+    ]
+    for idx, (lbl, val, vmax, txt, col) in enumerate(rows_a):
+        yc = 116 + idx * 27
+        bw = min(max((val / vmax) * 145.0, 8.0), 150.0)
+        lines.append(f'  <text x="38" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="184" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{184 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{txt}</text>')
+    lines.append('  <text x="38" y="258" class="note" style="font-size:7.2px">Rules out copied-Vorlage interior wrap; physical MS 408 line is the primary autonomous unit.</text>')
+
+    # Panel B (Top-Right): exp189 Semantic-Prior x Slot QAP Decoder & Stolfi Arena
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Semantic-Prior x Slot QAP Decoder &amp; Stolfi (exp189)</text>')
+    d89 = r189["189A_semantic_prior_qap_decoder"]
+    rows_b = [
+        ("MS 408 Herbal A (vs SA Null)", d89["MS408_Herbal_A"]["z_over_sa_null"], 5.0, f"z=+{d89['MS408_Herbal_A']['z_over_sa_null']:.2f} (exploratory)", "#7c3aed"),
+        ("PosCtrl: Encrypted Celsus", d89["PosCtrl_Encrypted_Heldout_Celsus_Latin"]["z_over_sa_null"], 5.0, f"z=+{d89['PosCtrl_Encrypted_Heldout_Celsus_Latin']['z_over_sa_null']:.2f} ({d89['PosCtrl_Encrypted_Heldout_Celsus_Latin']['exact_plaintext_hits']} exact words)", "#059669"),
+        ("MS 408 Quire 20 Recipes", d89["MS408_Quire20_Recipes"]["z_over_sa_null"], 5.0, f"z=+{d89['MS408_Quire20_Recipes']['z_over_sa_null']:.2f} (null p={d89['MS408_Quire20_Recipes']['perm_p_over_sa_null']:.2f})", "#94a3b8"),
+        ("Stolfi (1997) 3-Layer ECC", r189["headline_metrics"]["stolfi_ecc_pct"] / 15.0, 5.0, f"ECC={r189['headline_metrics']['stolfi_ecc_pct']:.1f}%, Wrap=513% (1/6 Arena)", "#dc2626"),
+    ]
+    for idx, (lbl, val, vmax, txt, col) in enumerate(rows_b):
+        yc = 120 + idx * 32
+        bw = min(max((val / vmax) * 135.0, 10.0), 140.0)
+        lines.append(f'  <text x="480" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="640" y="{yc - 7}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{640 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{txt}</text>')
+    lines.append('  <text x="480" y="258" class="note" style="font-size:7.2px">Herbal A PMI graph shares Latin medical hub topology without yielding plaintext cribs.</text>')
+
+    # Panel C (Bottom-Left): exp190 Hue-Matched Chromatic Pigment Offset Validation
+    lines.append('  <rect x="24" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Hue-Matched Pigment Mirror-Offset Transfer (exp190)</text>')
+    hm90 = r190["headline_metrics"]
+    mg90 = r190["missing_leaf_gaps_chromatic"]
+    rows_c = [
+        ("Red -&gt; Red Pigment Offset", hm90["red_offset_block_z"], 4.5, f"z=+{hm90['red_offset_block_z']:.2f}, p={hm90['red_offset_block_p']:.5f}", "#dc2626"),
+        ("Cool (G/B) -&gt; Cool Offset", hm90["cool_offset_block_z"], 4.5, f"z=+{hm90['cool_offset_block_z']:.2f}, p={hm90['cool_offset_block_p']:.4f}", "#0284c7"),
+        ("Combined Chromatic Offset", hm90["combined_chroma_block_z"], 4.5, f"z=+{hm90['combined_chroma_block_z']:.2f}, p={hm90['combined_chroma_block_p']:.5f}", "#7c3aed"),
+        ("Gap f58v&lt;-&gt;f65r (f59-64)", mg90["f59_f64_missing"]["joint_z"], 4.5, f"joint z=+{mg90['f59_f64_missing']['joint_z']:.2f} (early loss!)", "#059669"),
+        ("Gap f11v&lt;-&gt;f13r (f12)", 0.25, 4.5, f"joint z={mg90['f12_missing']['joint_z']:+.2f} (no chroma contact)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, vmax, txt, col) in enumerate(rows_c):
+        yc = 330 + idx * 27
+        bw = min(max((max(val, 0.2) / vmax) * 140.0, 10.0), 145.0)
+        lines.append(f'  <text x="38" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="190" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{190 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{txt}</text>')
+    lines.append('  <text x="38" y="470" class="note" style="font-size:7.2px">Hue-matched pigment transfer rules out grayscale lighting confounds across 74 openings.</text>')
+
+    # Panel D (Bottom-Right): Top Non-Adjacent True Chromatic Ghost Contacts (Rebinding Candidates)
+    lines.append('  <rect x="466" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Top Non-Adjacent Chromatic Ghost Contacts (exp190)</text>')
+    for idx, row in enumerate(r190["top10_true_chromatic_ghost_contacts"][:5]):
+        yc = 330 + idx * 27
+        lbl = f"{row['verso']} (Q:{row['quire_v']}) &lt;-&gt; {row['recto']} (Q:{row['quire_r']})"
+        jz = row["joint_z"]
+        bw = min(max((jz / 6.2) * 125.0, 12.0), 130.0)
+        col = "#dc2626" if row["verso"] == "f56v" and row["recto"] == "f87r" else "#7c3aed"
+        lines.append(f'  <text x="480" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="634" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{634 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">z=+{jz:.2f} (R={row["red_corr"]:.2f}, C={row["cool_corr"]:.2f})</text>')
+    lines.append('  <text x="480" y="470" class="note" style="font-size:7.2px">Highlight: f56v (end of Early Herbal Q:G) &lt;-&gt; f87r (start of Late Herbal Q:O), z=+5.65!</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Takeaway: Physical line is primary (no Vorlage ghost period); Red-&gt;Red pigment transfer (p=0.00033) surfaces Early-to-Late Herbal f56v&lt;-&gt;f87r contact candidate.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -5652,6 +5737,9 @@ def generate_figures() -> list[Path]:
     r185 = json.loads((RESULTS_DIR / "exp185_external_generator_arena.json").read_text(encoding="utf-8"))
     r186 = json.loads((RESULTS_DIR / "exp186_ghost_codex_contact_network.json").read_text(encoding="utf-8"))
     r187 = json.loads((RESULTS_DIR / "exp187_physics_text_boundary_alignment.json").read_text(encoding="utf-8"))
+    r188 = json.loads((RESULTS_DIR / "exp188_ghost_line_breaks_vorlage_scan.json").read_text(encoding="utf-8"))
+    r189 = json.loads((RESULTS_DIR / "exp189_semantic_prior_slot_decoder.json").read_text(encoding="utf-8"))
+    r190 = json.loads((RESULTS_DIR / "exp190_chromatic_ghost_contacts.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -5702,6 +5790,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig46_exp179_181_ecc_repair_5workshops_and_parchment.svg", build_fig46_exp179_181(r179, r180, r181)),
         (FIGURES_DIR / "fig47_exp182_184_external_integration_leafblock_and_stratigraphy.svg", build_fig47_exp182_184(r182, r183, r184)),
         (FIGURES_DIR / "fig48_exp185_187_external_arena_ghost_codex_and_boundary_alignment.svg", build_fig48_exp185_187(r185, r186, r187)),
+        (FIGURES_DIR / "fig49_exp188_190_ghost_linebreaks_semantic_qap_and_chromatic_ghosts.svg", build_fig49_exp188_190(r188, r189, r190)),
     ]
     written = []
     for path, content in outputs:

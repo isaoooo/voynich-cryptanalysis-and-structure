@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Master Reproducibility Runner (v7.9.0)
-Executes all 187 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + Quire 20 MSA templates CSV + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `EXTERNAL_ARENA.md` + `docs/index.html` + `paper/numbers.tex` from scratch
+Master Reproducibility Runner (v8.0.0)
+Executes all 190 verification experiments + open 569-stem role & 6-state hypothesis ledger CSVs + Quire 20 MSA templates CSV + hierarchical FDR/SHA-256 audit + 19-gate `BENCHMARK.md` + `EXTERNAL_ARENA.md` + `docs/index.html` + `paper/numbers.tex` from scratch
 using only relative paths, writes machine-readable JSON outputs to `results/`, and regenerates all 45 vector SVGs in `figures/`.
 
 Usage:
     python3 reproduce_all.py
     python3 reproduce_all.py --fast-structural-only   # Runs structural + multimodal suite (~25–34 min) and reuses cached cryptanalytic solver JSONs (exp1, exp2, exp24)
-    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp187, FDR/SHA-256 audit, 48 figures, viewer & paper sync from scratch
+    python3 reproduce_all.py --ci-fast                # Fast CI verification (~2–3 min): runs core + exp119–exp190, FDR/SHA-256 audit, 49 figures, viewer & paper sync from scratch
 """
 import argparse
 import json
@@ -203,6 +203,9 @@ from exp184_codex_event_stratigraphy import run_exp184
 from exp185_external_generator_arena import run_exp185
 from exp186_ghost_codex_contact_network import run_exp186
 from exp187_physics_text_boundary_alignment import run_exp187
+from exp188_ghost_line_breaks_vorlage_scan import run_exp188
+from exp189_semantic_prior_slot_decoder import run_exp189
+from exp190_chromatic_ghost_contacts import run_exp190
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -212,7 +215,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v7.9.0 — 187 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v8.0.0 — 190 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -221,7 +224,7 @@ def main():
     parser.add_argument(
         "--ci-fast",
         action="store_true",
-        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp187 + FDR audit + 48 figures + viewer/paper sync from scratch.",
+        help="Fast CI mode (~2–3 min): execute core structural + exp119–exp190 + FDR audit + 49 figures + viewer/paper sync from scratch.",
     )
     args = parser.parse_args()
 
@@ -230,7 +233,7 @@ def main():
 
     t0 = time.time()
     print("=" * 88)
-    print("VOYNICH MANUSCRIPT (MS 408) — 187-EXPERIMENT REPRODUCIBILITY SUITE (v7.9.0)")
+    print("VOYNICH MANUSCRIPT (MS 408) — 190-EXPERIMENT REPRODUCIBILITY SUITE (v8.0.0)")
     print("=" * 88)
 
     r3 = run_exp3()
@@ -417,6 +420,9 @@ def main():
     r185 = run_exp185()
     r186 = run_exp186()
     r187 = run_exp187()
+    r188 = run_exp188()
+    r189 = run_exp189()
+    r190 = run_exp190()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -433,7 +439,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "7.9.0",
+        "version": "8.0.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -699,6 +705,9 @@ def main():
             "exp185_timm_official_axes_passed": r185["headline_metrics"]["timm_official_axes_passed"],
             "exp186_ghost_codex_global_z": r186["headline_metrics"]["global_block_z"],
             "exp187_parch_vs_lex_spearman_r": r187["headline_metrics"]["all_parch_vs_lex_spearman_r"],
+            "exp188_interior_m_period_p": r188["headline_metrics"]["ms408_interior_m_period_p"],
+            "exp189_herbalA_semantic_z": r189["headline_metrics"]["ms408_herbalA_z_over_sa_null"],
+            "exp190_red_pigment_offset_z": r190["headline_metrics"]["red_offset_block_z"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

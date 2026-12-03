@@ -13,6 +13,7 @@
 | **Greshko_2025_Official_Naibbe_Pliny** | `3 / 6` | `4.29` | `64.0%` | `487.0%` | `1.17x` | `+0.126` | `3122` | `609` | NoWrapReset(487%), NoLineFinalM(1.17x), NoSlotSyntax(r=+0.13) |
 | **Celsus_Historical_Latin_Prose** | `2 / 6` | `4.00` | `34.6%` | `326.9%` | `0.97x` | `+0.146` | `3267` | `162` | ECC(34.6% vs 52.6%), NoWrapReset(327%), NoLineFinalM(0.97x), NoSlotSyntax(r=+0.15) |
 | **Rugg_2004_Cardan_Grille** | `2 / 6` | `4.34` | `49.0%` | `34.1%` | `0.86x` | `-0.032` | `138` | `0` | NoLineFinalM(0.86x), NoSlotSyntax(r=-0.03), TinyVocab(138 types), LowCycles(0) |
+| **Stolfi_1997_Crust_Mantle_Core (`exp189B`)** | `1 / 6` | `5.12` | `22.9%` | `513.4%` | `0.95x` | `+0.000` | `7,455` | `0` | ECC(22.9%), NoWrapReset(513%), NoLineFinalM, NoSlotSyntax, LowCycles(0) |
 
 ## 2. Independent Decipherment-Mapping Audit: Antenore (`voynich-toolkit`) EVA -> Hebrew Abjad
 

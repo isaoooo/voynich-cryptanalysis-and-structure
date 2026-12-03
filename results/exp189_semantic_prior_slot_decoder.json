@@ -1,0 +1,46 @@
+{
+  "experiment": "Exp189_Semantic_Prior_Slot_Decoder_and_Stolfi_Grammar",
+  "189A_semantic_prior_qap_decoder": {
+    "K_top_words": 36,
+    "PosCtrl_Encrypted_Heldout_Celsus_Latin": {
+      "sa_best_score": 0.6141,
+      "sa_null_mean": 0.5373,
+      "z_over_sa_null": 2.418,
+      "perm_p_over_sa_null": 0.0769,
+      "exact_plaintext_hits": 4,
+      "shared_vocab_ceiling": 31,
+      "exact_recovery_pct_of_shared": 12.9
+    },
+    "MS408_Herbal_A": {
+      "sa_best_score": 0.5821,
+      "sa_null_mean": 0.511,
+      "z_over_sa_null": 4.235,
+      "perm_p_over_sa_null": 0.0769
+    },
+    "MS408_Quire20_Recipes": {
+      "sa_best_score": 0.5515,
+      "sa_null_mean": 0.5175,
+      "z_over_sa_null": 1.624,
+      "perm_p_over_sa_null": 0.2308
+    }
+  },
+  "189B_stolfi_1997_crust_mantle_core_arena": {
+    "vocab_types": 9208,
+    "ecc_5gram_correct_pct": 22.92,
+    "wrap_mi_retention_pct": 513.44,
+    "line_final_m_ary_enrich": 1.017,
+    "cross_half_slot_r_pos": 0.0,
+    "directed_3word_cycles": 0
+  },
+  "headline_metrics": {
+    "posctrl_latin_z_over_sa_null": 2.418,
+    "posctrl_latin_exact_hits": 4,
+    "ms408_herbalA_z_over_sa_null": 4.235,
+    "ms408_herbalA_p": 0.0769,
+    "ms408_q20_z_over_sa_null": 1.624,
+    "ms408_q20_p": 0.2308,
+    "stolfi_ecc_pct": 22.92,
+    "stolfi_wrap_retention_pct": 513.44,
+    "stolfi_slot_r_pos": 0.0
+  }
+}

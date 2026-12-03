@@ -183,6 +183,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r184 = load("exp184_codex_event_stratigraphy.json")
     r186 = load("exp186_ghost_codex_contact_network.json")
     r187 = load("exp187_physics_text_boundary_alignment.json")
+    r188 = load("exp188_ghost_line_breaks_vorlage_scan.json")
+    r189 = load("exp189_semantic_prior_slot_decoder.json")
+    r190 = load("exp190_chromatic_ghost_contacts.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -470,6 +473,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp187_parchment_vs_bigram_jump_spearman_perm", "exploratory", float(r187["headline_metrics"]["all_parch_vs_bg_perm_p"])),
         ("exp187_quire_boundary_lexical_jump_perm", "positive_claim", float(r187["headline_metrics"]["quire_boundary_lex_jump_p"])),
         ("exp187_within_quire_parch_vs_lex_null", "null_result", float(r187["headline_metrics"]["within_quire_parch_vs_lex_p"])),
+        ("exp188_ghost_line_breaks_within_line_period_null", "null_result", float(r188["headline_metrics"]["ms408_interior_m_period_p"])),
+        ("exp189A_semantic_qap_herbalA_exploratory", "exploratory", float(r189["headline_metrics"]["ms408_herbalA_p"])),
+        ("exp189A_semantic_qap_q20_null", "null_result", float(r189["headline_metrics"]["ms408_q20_p"])),
+        ("exp190_red_pigment_mirror_offset_block_perm", "positive_claim", float(r190["headline_metrics"]["red_offset_block_p"])),
+        ("exp190_combined_chromatic_mirror_offset_block_perm", "positive_claim", float(r190["headline_metrics"]["combined_chroma_block_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 49: Ghost Line-Breaks Vorlage Scan (exp188), Semantic-Prior x Slot QAP Decoder (exp189) &amp; True Chromatic Ghost Contacts (exp190)">
+  <title>Figure 49: Ghost Line-Breaks Vorlage Scan (exp188), Semantic-Prior x Slot QAP Decoder (exp189) &amp; True Chromatic Ghost Contacts (exp190)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 49 — Ghost Line-Breaks (exp188), Semantic-Prior Decoder (exp189) &amp; True Chromatic Ghost Contacts (exp190)</text>
+  <text x="28" y="53" class="note">Zero interior Vorlage period (p=0.502, 34x cliff at line-end); Herbal A PMI graph z=+4.24; Red-&gt;Red pigment mirror-offset z=+3.73 (p=0.00033) &amp; f56v&lt;-&gt;f87r ghost!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Ghost Line-Breaks: Interior vs. True Line-End Cliff (exp188)</text>
+  <text x="38" y="120" class="axis" style="font-size:7.4px;fill:#1e293b">Mean Interior Gap MI</text>
+  <rect x="184" y="109" width="109.5" height="14" rx="3" fill="#2563eb"/>
+  <text x="298.5" y="120" class="val" style="font-size:7.2px">0.2643 bits</text>
+  <text x="38" y="147" class="axis" style="font-size:7.4px;fill:#1e293b">Min Interior Gap MI</text>
+  <rect x="184" y="136" width="88.4" height="14" rx="3" fill="#0284c7"/>
+  <text x="277.4" y="147" class="val" style="font-size:7.2px">0.2134 bits (gap_3_to_4)</text>
+  <text x="38" y="174" class="axis" style="font-size:7.4px;fill:#1e293b">True Line-Wrap MI</text>
+  <rect x="184" y="163" width="18.0" height="14" rx="3" fill="#dc2626"/>
+  <text x="207.0" y="174" class="val" style="font-size:7.2px">0.0434 bits (5x cliff!)</text>
+  <text x="38" y="201" class="axis" style="font-size:7.4px;fill:#1e293b">Interior -m/-ary (w1..w8)</text>
+  <rect x="184" y="190" width="8.0" height="14" rx="3" fill="#94a3b8"/>
+  <text x="197.0" y="201" class="val" style="font-size:7.2px">0.40%-0.91% (flat; period p=0.502)</text>
+  <text x="38" y="228" class="axis" style="font-size:7.4px;fill:#1e293b">True Line-Final -m/-ary</text>
+  <rect x="184" y="217" width="129.1" height="14" rx="3" fill="#059669"/>
+  <text x="318.1" y="228" class="val" style="font-size:7.2px">22.26% (34x cliff!)</text>
+  <text x="38" y="258" class="note" style="font-size:7.2px">Rules out copied-Vorlage interior wrap; physical MS 408 line is the primary autonomous unit.</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Semantic-Prior x Slot QAP Decoder &amp; Stolfi (exp189)</text>
+  <text x="480" y="124" class="axis" style="font-size:7.4px;fill:#1e293b">MS 408 Herbal A (vs SA Null)</text>
+  <rect x="640" y="113" width="114.3" height="15" rx="3" fill="#7c3aed"/>
+  <text x="759.3" y="124" class="val" style="font-size:7.2px">z=+4.24 (exploratory)</text>
+  <text x="480" y="156" class="axis" style="font-size:7.4px;fill:#1e293b">PosCtrl: Encrypted Celsus</text>
+  <rect x="640" y="145" width="65.3" height="15" rx="3" fill="#059669"/>
+  <text x="710.3" y="156" class="val" style="font-size:7.2px">z=+2.42 (4 exact words)</text>
+  <text x="480" y="188" class="axis" style="font-size:7.4px;fill:#1e293b">MS 408 Quire 20 Recipes</text>
+  <rect x="640" y="177" width="43.8" height="15" rx="3" fill="#94a3b8"/>
+  <text x="688.8" y="188" class="val" style="font-size:7.2px">z=+1.62 (null p=0.23)</text>
+  <text x="480" y="220" class="axis" style="font-size:7.4px;fill:#1e293b">Stolfi (1997) 3-Layer ECC</text>
+  <rect x="640" y="209" width="41.3" height="15" rx="3" fill="#dc2626"/>
+  <text x="686.3" y="220" class="val" style="font-size:7.2px">ECC=22.9%, Wrap=513% (1/6 Arena)</text>
+  <text x="480" y="258" class="note" style="font-size:7.2px">Herbal A PMI graph shares Latin medical hub topology without yielding plaintext cribs.</text>
+  <rect x="24" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Hue-Matched Pigment Mirror-Offset Transfer (exp190)</text>
+  <text x="38" y="334" class="axis" style="font-size:7.4px;fill:#1e293b">Red -&gt; Red Pigment Offset</text>
+  <rect x="190" y="323" width="116.2" height="14" rx="3" fill="#dc2626"/>
+  <text x="311.2" y="334" class="val" style="font-size:7.2px">z=+3.73, p=0.00033</text>
+  <text x="38" y="361" class="axis" style="font-size:7.4px;fill:#1e293b">Cool (G/B) -&gt; Cool Offset</text>
+  <rect x="190" y="350" width="53.0" height="14" rx="3" fill="#0284c7"/>
+  <text x="248.0" y="361" class="val" style="font-size:7.2px">z=+1.70, p=0.0460</text>
+  <text x="38" y="388" class="axis" style="font-size:7.4px;fill:#1e293b">Combined Chromatic Offset</text>
+  <rect x="190" y="377" width="116.6" height="14" rx="3" fill="#7c3aed"/>
+  <text x="311.6" y="388" class="val" style="font-size:7.2px">z=+3.75, p=0.00067</text>
+  <text x="38" y="415" class="axis" style="font-size:7.4px;fill:#1e293b">Gap f58v&lt;-&gt;f65r (f59-64)</text>
+  <rect x="190" y="404" width="81.6" height="14" rx="3" fill="#059669"/>
+  <text x="276.6" y="415" class="val" style="font-size:7.2px">joint z=+2.62 (early loss!)</text>
+  <text x="38" y="442" class="axis" style="font-size:7.4px;fill:#1e293b">Gap f11v&lt;-&gt;f13r (f12)</text>
+  <rect x="190" y="431" width="10.0" height="14" rx="3" fill="#94a3b8"/>
+  <text x="205.0" y="442" class="val" style="font-size:7.2px">joint z=-0.87 (no chroma contact)</text>
+  <text x="38" y="470" class="note" style="font-size:7.2px">Hue-matched pigment transfer rules out grayscale lighting confounds across 74 openings.</text>
+  <rect x="466" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. Top Non-Adjacent Chromatic Ghost Contacts (exp190)</text>
+  <text x="480" y="334" class="axis" style="font-size:7.4px;fill:#1e293b">f25v (Q:D) &lt;-&gt; f56r (Q:G)</text>
+  <rect x="634" y="323" width="116.0" height="14" rx="3" fill="#7c3aed"/>
+  <text x="755.0" y="334" class="val" style="font-size:7.1px">z=+5.75 (R=0.38, C=0.52)</text>
+  <text x="480" y="361" class="axis" style="font-size:7.4px;fill:#1e293b">f56v (Q:G) &lt;-&gt; f87r (Q:O)</text>
+  <rect x="634" y="350" width="113.8" height="14" rx="3" fill="#dc2626"/>
+  <text x="752.8" y="361" class="val" style="font-size:7.1px">z=+5.64 (R=0.58, C=0.42)</text>
+  <text x="480" y="388" class="axis" style="font-size:7.4px;fill:#1e293b">f2v (Q:A) &lt;-&gt; f87r (Q:O)</text>
+  <rect x="634" y="377" width="112.5" height="14" rx="3" fill="#7c3aed"/>
+  <text x="751.5" y="388" class="val" style="font-size:7.1px">z=+5.58 (R=0.23, C=0.59)</text>
+  <text x="480" y="415" class="axis" style="font-size:7.4px;fill:#1e293b">f54v (Q:G) &lt;-&gt; f87r (Q:O)</text>
+  <rect x="634" y="404" width="107.4" height="14" rx="3" fill="#7c3aed"/>
+  <text x="746.4" y="415" class="val" style="font-size:7.1px">z=+5.33 (R=0.38, C=0.44)</text>
+  <text x="480" y="442" class="axis" style="font-size:7.4px;fill:#1e293b">f2v (Q:A) &lt;-&gt; f42r (Q:F)</text>
+  <rect x="634" y="431" width="106.5" height="14" rx="3" fill="#7c3aed"/>
+  <text x="745.5" y="442" class="val" style="font-size:7.1px">z=+5.28 (R=0.17, C=0.46)</text>
+  <text x="480" y="470" class="note" style="font-size:7.2px">Highlight: f56v (end of Early Herbal Q:G) &lt;-&gt; f87r (start of Late Herbal Q:O), z=+5.65!</text>
+  <text x="28" y="505" class="note">Takeaway: Physical line is primary (no Vorlage ghost period); Red-&gt;Red pigment transfer (p=0.00033) surfaces Early-to-Late Herbal f56v&lt;-&gt;f87r contact candidate.</text>
+</svg>
