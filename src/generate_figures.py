@@ -8992,6 +8992,73 @@ def build_fig92_exp317_319(r317: dict, r318: dict, r319: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig93_exp320_322(r320: dict, r321: dict, r322: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 93: 320-Experiment Milestone — Quire-20 Archetype Length Separation (Exp320), Scribe-1 Herbal Visual Root/Canopy Hit (Exp321) & 9-Recipe Structural Gloss CSV (Exp322)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 93 — 320-Exp Milestone: Q20 Archetype Length (Exp320), Herbal Visual Root/Canopy (Exp321) &amp; Gloss CSV (Exp322)</text>')
+    lines.append('  <text x="28" y="53" class="note">Arch0 Balneo recipes are shorter (38.3 vs 45.9w, p=0.0037); Scribe-1 Herbal-A shows 5/48 BH-FDR visual hits (vertical centroid &amp; root/canopy, q=0.021); 18th CSV exported.</text>')
+
+    # Panel A (Top-Left): Exp320 Out-of-Feature Length & Line Count across K=3 Archetypes
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Out-of-Feature Recipe Length Across 3 Archetypes (Exp320)</text>')
+    ap = r320["archetype_structural_profiles"]
+    a_rows = [
+        ("Arch0 Balneo (n=40)", ap["Archetype_0"]["mean_tokens"], ap["Archetype_0"]["mean_lines"], "#2563eb"),
+        ("Arch1 Nominal (n=117)", ap["Archetype_1"]["mean_tokens"], ap["Archetype_1"]["mean_lines"], "#7c3aed"),
+        ("Arch2 Botanical (n=82)", ap["Archetype_2"]["mean_tokens"], ap["Archetype_2"]["mean_lines"], "#059669"),
+    ]
+    ax0 = 192.0
+    for idx, (lbl, toks, lns, col) in enumerate(a_rows):
+        yc = 122 + idx * 34
+        bw = min(max((toks / 55.0) * 140.0, 10.0), 145.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{toks:.1f}w | {lns:.2f} lines</text>')
+    lines.append(f'  <text x="40" y="232" class="val" style="font-size:7.3px;fill:#059669">• Token count Kruskal H={r320["kruskal_token_count"]["H"]:.2f} (p={r320["kruskal_token_count"]["p"]:.4f}); Lines H={r320["kruskal_line_count"]["H"]:.2f} (p={r320["kruskal_line_count"]["p"]:.4f})</text>')
+    lines.append('  <text x="40" y="250" class="axis" style="font-size:7.2px;fill:#475569">• Universal framing: Para-initial gallows (p=0.62) &amp; final closer (p=0.10) shared</text>')
+
+    # Panel B (Top-Right): Exp321 Single-Scribe Scribe-1 Currier-A Herbal Visual Hits (5/48 BH-FDR)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Scribe-1 Herbal-A (n=87) Visual Root/Canopy Hits (Exp321)</text>')
+    s1_top = r321["Scribe1_CurrierA_Herbal_Only"]["top_5"][:4]
+    bx0 = 648.0
+    for idx, row in enumerate(s1_top):
+        yc = 116 + idx * 28
+        rv = row["spearman_r"]
+        bw = min(max((abs(rv) / 0.42) * 115.0, 8.0), 120.0)
+        col = "#059669" if rv > 0 else "#dc2626"
+        lbl = f'{row["archetype"].replace("Archetype_", "A")} x {row["visual_feature"][:17]}'
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">r={rv:+.3f} (q={row["q_bh"]:.3f})</text>')
+    lines.append('  <text x="482" y="236" class="val" style="font-size:7.3px;fill:#059669">• 5/48 BH-FDR in Scribe-1 Herbal-A (min q=0.021) | 4/48 All Herbal (q=0.025)</text>')
+    lines.append('  <text x="482" y="254" class="axis" style="font-size:7.2px;fill:#475569">• Arch1 tracks root-heavy plants; Arch2 tracks canopy-heavy plants (H_B n=24 null)</text>')
+
+    # Panel C (Bottom Full-Width): Exp322 18th SHA-256 CSV Ledger (9 Prototypical Starred Recipes)
+    lines.append('  <rect x="24" y="282" width="872" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. 18th SHA-256 CSV Ledger: 9 Prototypical Quire-20 Recipes Token-by-Token 5-Slot Structural Gloss (370 Rows — Exp322)</text>')
+    recs = r322["selected_recipes"]
+    for idx, r in enumerate(recs):
+        col_i = idx // 3
+        row_i = idx % 3
+        x0 = 40 + col_i * 286
+        y0 = 330 + row_i * 38
+        fc = r["flow_class_counts"]
+        col_c = "#2563eb" if col_i == 0 else ("#7c3aed" if col_i == 1 else "#059669")
+        lines.append(f'  <rect x="{x0}" y="{y0 - 12}" width="272" height="30" rx="4" fill="#ffffff" stroke="{col_c}" stroke-width="1"/>')
+        lines.append(f'  <text x="{x0 + 8}" y="{y0 + 1}" class="val" style="font-size:7.3px;fill:{col_c}">{r["recipe_id"]} ({r["n_lines"]}L, {r["n_tokens"]}w) · {r["archetype"][:14]}</text>')
+        txt = f'EDY={fc.get("PROCESS_EDY",0)} | PL={fc.get("PLANT_INGR",0)} | AIIN={fc.get("AIIN_OPER",0)} | FL={fc.get("BALNEO_FLUID",0)} | CL={fc.get("CLOSER_M_AR",0)}'
+        lines.append(f'  <text x="{x0 + 8}" y="{y0 + 13}" class="axis" style="font-size:6.8px;fill:#475569">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:7.4px;fill:#059669">• Exported to data/ms408_320exp_q20_3archetypes_structural_gloss.csv (370 token rows, 0 unproven historical plaintext words claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v12.7.0 (320-Exp Milestone): 322 experiments, 93 figures, 489 primary tests (322/326 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 60 SHA-256 data files.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -9300,6 +9367,9 @@ def generate_figures() -> list[Path]:
     r317 = json.loads((RESULTS_DIR / "exp317_5slot_sequence_phrase_burstiness_within_recipes.json").read_text(encoding="utf-8"))
     r318 = json.loads((RESULTS_DIR / "exp318_quire20_239_recipes_unsupervised_5slot_clustering.json").read_text(encoding="utf-8"))
     r319 = json.loads((RESULTS_DIR / "exp319_herbal_128folios_to_quire20_recipe_archetypes_matching.json").read_text(encoding="utf-8"))
+    r320 = json.loads((RESULTS_DIR / "exp320_320exp_milestone_q20_archetypes_structure_and_gallows.json").read_text(encoding="utf-8"))
+    r321 = json.loads((RESULTS_DIR / "exp321_herbal_archetypes_vs_16d_botanical_visual_features.json").read_text(encoding="utf-8"))
+    r322 = json.loads((RESULTS_DIR / "exp322_q20_3archetypes_structural_translation_catalog_csv.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -9394,6 +9464,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig90_exp311_313_90fig_milestone_o_operator_q20_ingredient_slots_and_rulebook.svg", build_fig90_exp311_313(r311, r312, r313)),
         (FIGURES_DIR / "fig91_exp314_316_residual_wall_anatomy_q20_flow_grammar_and_para_burstiness.svg", build_fig91_exp314_316(r314, r315, r316)),
         (FIGURES_DIR / "fig92_exp317_319_pure_5slot_burstiness_q20_archetypes_and_herbal_bridge.svg", build_fig92_exp317_319(r317, r318, r319)),
+        (FIGURES_DIR / "fig93_exp320_322_320exp_milestone_q20_length_herbal_visuals_and_gloss_csv.svg", build_fig93_exp320_322(r320, r321, r322)),
     ]
     written = []
     for path, content in outputs:

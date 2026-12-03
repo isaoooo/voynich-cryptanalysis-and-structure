@@ -1409,3 +1409,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Projecting all `127` Herbal folios (`95 H_A + 32 H_B`) onto `Exp318`'s `K = 3` Quire-20 archetypes achieves **`66.93%` within-folio split-half agreement** (vs. `33.3%` chance), with highly reliable continuous affinities (`All Herbal`: `Arch2 r = +0.637, p = 7.73e-16`; `Arch0 r = +0.444, p = 1.77e-7`; `Arch1 r = +0.387, p = 6.95e-6`; strictly within Currier-B Herbal-B: `Arch2 r = +0.619, p = 1.60e-4`) (`0` historical plaintext words claimed).
 
 ![Figure 92 — Pure 5-Slot Burstiness, Quire-20 Recipe Archetypes & 127-Folio Herbal Bridge](../figures/fig92_exp317_319_pure_5slot_burstiness_q20_archetypes_and_herbal_bridge.svg)
+
+---
+
+### 92. 320-Experiment Milestone: Quire-20 Archetype Length Separation, Scribe-1 Herbal Visual Root-vs-Canopy Hit & 9-Recipe Structural Gloss CSV (`exp320`–`exp322`, `v12.7.0`)
+
+- **Out-of-Feature Quire-20 Archetype Structure & Boundary Audit (`src/exp320_320exp_milestone_q20_archetypes_structure_and_gallows.py`)**:
+  - Testing properties never seen by `Exp318`'s clustering, **`Arch0` Balneo/Fluid recipes are significantly shorter (`38.3` tokens / `3.95` lines) than `Arch1` Nominal (`45.4`w / `4.57`L) and `Arch2` Botanical (`45.9`w / `4.45`L)** (Kruskal-Wallis token **`H = 11.19, p = 0.00372`**; lines **`H = 9.01, p = 0.0110`**), while all 3 archetypes share universal paragraph-initial gallows (`chi2 = 6.28, p = 0.616`) and final closers (`p = 0.101`).
+- **Herbal 5-Slot Archetype Affinities vs. 16D Botanical Visual Descriptors (`src/exp321_herbal_archetypes_vs_16d_botanical_visual_features.py`)**:
+  - Strictly inside **single-scribe Scribe-1 Currier-A Herbal (`n = 87` folios)**, **`5/48` correlations survive BH-FDR < 0.05 (`min q = 0.0207`)** (`4/48` across All Herbal `n = 112`, `min q = 0.0254`; Currier-B Herbal `n = 24` underpowered/null `0/48, min q = 0.497`): **`Arch1` tracks root-heavy plants (`vertical_paint_centroid r = +0.3509, q = 0.0207`; `root_to_canopy_ratio r = +0.3150, q = 0.0358`)**, while **`Arch2` tracks canopy-heavy plants (`r = -0.3532, q = 0.0207`; `r = -0.3148, q = 0.0358`)**.
+- **18th SHA-256 CSV Ledger: 9 Prototypical Quire-20 Recipes Token-by-Token Structural Gloss (`src/exp322_q20_3archetypes_structural_translation_catalog_csv.py`)**:
+  - Exports **`data/ms408_320exp_q20_3archetypes_structural_gloss.csv`** (`9` prototypical recipes across `Arch0/Arch1/Arch2`, `370` token rows with full 5-slot code, flow class, and replicated 22-rule tags; `0` unproven historical plaintext words claimed).
+
+![Figure 93 — 320-Exp Milestone: Q20 Archetype Length, Herbal Visual Root/Canopy & Gloss CSV](../figures/fig93_exp320_322_320exp_milestone_q20_length_herbal_visuals_and_gloss_csv.svg)

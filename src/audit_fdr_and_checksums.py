@@ -285,6 +285,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r317 = load("exp317_5slot_sequence_phrase_burstiness_within_recipes.json")
     r318 = load("exp318_quire20_239_recipes_unsupervised_5slot_clustering.json")
     r319 = load("exp319_herbal_128folios_to_quire20_recipe_archetypes_matching.json")
+    r320 = load("exp320_320exp_milestone_q20_archetypes_structure_and_gallows.json")
+    r321 = load("exp321_herbal_archetypes_vs_16d_botanical_visual_features.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -770,6 +772,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp318_q20_k3_blind_even_r2_perm", "positive_claim", float(r318["k_sweep_blind_even_r2"]["K3"]["perm_p"])),
         ("exp319_herbal_all_arch2_split_half_spearman", "positive_claim", float(r319["split_half_affinity_reliability_all_herbal"]["Archetype_2"]["p"])),
         ("exp319_herbalB_arch2_split_half_spearman", "positive_claim", float(r319["split_half_affinity_reliability_herbal_B"]["Archetype_2"]["p"])),
+        ("exp320_q20_archetypes_token_count_kruskal", "positive_claim", float(r320["kruskal_token_count"]["p"])),
+        ("exp320_q20_archetypes_line_count_kruskal", "positive_claim", float(r320["kruskal_line_count"]["p"])),
+        ("exp320_q20_archetypes_init_gallows_null_check", "null_result", float(r320["chi2_para_initial_gallows"]["p"])),
+        ("exp321_scribe1_herbalA_arch2_vs_vert_centroid_spearman", "positive_claim", float(r321["Scribe1_CurrierA_Herbal_Only"]["top_5"][0]["p"])),
+        ("exp321_scribe1_herbalA_arch1_vs_root_canopy_spearman", "positive_claim", float(r321["Scribe1_CurrierA_Herbal_Only"]["top_5"][2]["p"])),
+        ("exp321_currierB_herbal_visual_min_q_null_check", "null_result", float(r321["CurrierB_Herbal_Only"]["min_q"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

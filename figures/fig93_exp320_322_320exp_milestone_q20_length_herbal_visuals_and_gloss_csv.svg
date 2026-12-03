@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 93: 320-Experiment Milestone — Quire-20 Archetype Length Separation (Exp320), Scribe-1 Herbal Visual Root/Canopy Hit (Exp321) &amp; 9-Recipe Structural Gloss CSV (Exp322)">
+  <title>Figure 93: 320-Experiment Milestone — Quire-20 Archetype Length Separation (Exp320), Scribe-1 Herbal Visual Root/Canopy Hit (Exp321) &amp; 9-Recipe Structural Gloss CSV (Exp322)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 93 — 320-Exp Milestone: Q20 Archetype Length (Exp320), Herbal Visual Root/Canopy (Exp321) &amp; Gloss CSV (Exp322)</text>
+  <text x="28" y="53" class="note">Arch0 Balneo recipes are shorter (38.3 vs 45.9w, p=0.0037); Scribe-1 Herbal-A shows 5/48 BH-FDR visual hits (vertical centroid &amp; root/canopy, q=0.021); 18th CSV exported.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Out-of-Feature Recipe Length Across 3 Archetypes (Exp320)</text>
+  <text x="184.0" y="126" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Arch0 Balneo (n=40)</text>
+  <rect x="192.0" y="116" width="97.5" height="12" rx="2" fill="#2563eb"/>
+  <text x="294.5" y="126" class="val" style="font-size:7.2px">38.3w | 3.95 lines</text>
+  <text x="184.0" y="160" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Arch1 Nominal (n=117)</text>
+  <rect x="192.0" y="150" width="115.6" height="12" rx="2" fill="#7c3aed"/>
+  <text x="312.6" y="160" class="val" style="font-size:7.2px">45.4w | 4.57 lines</text>
+  <text x="184.0" y="194" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Arch2 Botanical (n=82)</text>
+  <rect x="192.0" y="184" width="116.8" height="12" rx="2" fill="#059669"/>
+  <text x="313.8" y="194" class="val" style="font-size:7.2px">45.9w | 4.45 lines</text>
+  <text x="40" y="232" class="val" style="font-size:7.3px;fill:#059669">• Token count Kruskal H=11.19 (p=0.0037); Lines H=9.01 (p=0.0110)</text>
+  <text x="40" y="250" class="axis" style="font-size:7.2px;fill:#475569">• Universal framing: Para-initial gallows (p=0.62) &amp; final closer (p=0.10) shared</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Scribe-1 Herbal-A (n=87) Visual Root/Canopy Hits (Exp321)</text>
+  <text x="640.0" y="120" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">A2 x vertical_paint_ce</text>
+  <rect x="648.0" y="111" width="96.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="749.7" y="120" class="val" style="font-size:7.0px">r=-0.353 (q=0.021)</text>
+  <text x="640.0" y="148" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">A1 x vertical_paint_ce</text>
+  <rect x="648.0" y="139" width="96.1" height="10" rx="2" fill="#059669"/>
+  <text x="749.1" y="148" class="val" style="font-size:7.0px">r=+0.351 (q=0.021)</text>
+  <text x="640.0" y="176" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">A1 x root_to_canopy_ra</text>
+  <rect x="648.0" y="167" width="86.2" height="10" rx="2" fill="#059669"/>
+  <text x="739.2" y="176" class="val" style="font-size:7.0px">r=+0.315 (q=0.036)</text>
+  <text x="640.0" y="204" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">A2 x root_to_canopy_ra</text>
+  <rect x="648.0" y="195" width="86.2" height="10" rx="2" fill="#dc2626"/>
+  <text x="739.2" y="204" class="val" style="font-size:7.0px">r=-0.315 (q=0.036)</text>
+  <text x="482" y="236" class="val" style="font-size:7.3px;fill:#059669">• 5/48 BH-FDR in Scribe-1 Herbal-A (min q=0.021) | 4/48 All Herbal (q=0.025)</text>
+  <text x="482" y="254" class="axis" style="font-size:7.2px;fill:#475569">• Arch1 tracks root-heavy plants; Arch2 tracks canopy-heavy plants (H_B n=24 null)</text>
+  <rect x="24" y="282" width="872" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. 18th SHA-256 CSV Ledger: 9 Prototypical Quire-20 Recipes Token-by-Token 5-Slot Structural Gloss (370 Rows — Exp322)</text>
+  <rect x="40" y="318" width="272" height="30" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="48" y="331" class="val" style="font-size:7.3px;fill:#2563eb">f108r_P02 (3L, 36w) · Arch0_Balneo_F</text>
+  <text x="48" y="343" class="axis" style="font-size:6.8px;fill:#475569">EDY=9 | PL=5 | AIIN=2 | FL=2 | CL=4</text>
+  <rect x="40" y="356" width="272" height="30" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="48" y="369" class="val" style="font-size:7.3px;fill:#2563eb">f103r_P04 (3L, 30w) · Arch0_Balneo_F</text>
+  <text x="48" y="381" class="axis" style="font-size:6.8px;fill:#475569">EDY=4 | PL=4 | AIIN=2 | FL=3 | CL=1</text>
+  <rect x="40" y="394" width="272" height="30" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="48" y="407" class="val" style="font-size:7.3px;fill:#2563eb">f108r_P06 (3L, 25w) · Arch0_Balneo_F</text>
+  <text x="48" y="419" class="axis" style="font-size:6.8px;fill:#475569">EDY=6 | PL=5 | AIIN=2 | FL=4 | CL=2</text>
+  <rect x="326" y="318" width="272" height="30" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="334" y="331" class="val" style="font-size:7.3px;fill:#7c3aed">f106r_P09 (6L, 56w) · Arch1_Nominal_</text>
+  <text x="334" y="343" class="axis" style="font-size:6.8px;fill:#475569">EDY=8 | PL=9 | AIIN=8 | FL=5 | CL=8</text>
+  <rect x="326" y="356" width="272" height="30" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="334" y="369" class="val" style="font-size:7.3px;fill:#7c3aed">f112v_P03 (4L, 34w) · Arch1_Nominal_</text>
+  <text x="334" y="381" class="axis" style="font-size:6.8px;fill:#475569">EDY=6 | PL=2 | AIIN=7 | FL=3 | CL=1</text>
+  <rect x="326" y="394" width="272" height="30" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="334" y="407" class="val" style="font-size:7.3px;fill:#7c3aed">f105r_P01 (5L, 54w) · Arch1_Nominal_</text>
+  <text x="334" y="419" class="axis" style="font-size:6.8px;fill:#475569">EDY=7 | PL=6 | AIIN=7 | FL=2 | CL=5</text>
+  <rect x="612" y="318" width="272" height="30" rx="4" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+  <text x="620" y="331" class="val" style="font-size:7.3px;fill:#059669">f115r_P08 (6L, 59w) · Arch2_Botanica</text>
+  <text x="620" y="343" class="axis" style="font-size:6.8px;fill:#475569">EDY=7 | PL=7 | AIIN=11 | FL=1 | CL=4</text>
+  <rect x="612" y="356" width="272" height="30" rx="4" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+  <text x="620" y="369" class="val" style="font-size:7.3px;fill:#059669">f115v_P10 (5L, 43w) · Arch2_Botanica</text>
+  <text x="620" y="381" class="axis" style="font-size:6.8px;fill:#475569">EDY=3 | PL=1 | AIIN=4 | FL=1 | CL=6</text>
+  <rect x="612" y="394" width="272" height="30" rx="4" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+  <text x="620" y="407" class="val" style="font-size:7.3px;fill:#059669">f112v_P09 (3L, 33w) · Arch2_Botanica</text>
+  <text x="620" y="419" class="axis" style="font-size:6.8px;fill:#475569">EDY=6 | PL=2 | AIIN=4 | FL=1 | CL=6</text>
+  <text x="40" y="458" class="val" style="font-size:7.4px;fill:#059669">• Exported to data/ms408_320exp_q20_3archetypes_structural_gloss.csv (370 token rows, 0 unproven historical plaintext words claimed).</text>
+  <text x="28" y="498" class="note">v12.7.0 (320-Exp Milestone): 322 experiments, 93 figures, 489 primary tests (322/326 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 60 SHA-256 data files.</text>
+</svg>

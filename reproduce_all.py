@@ -335,6 +335,9 @@ from exp316_residual_id_burstiness_and_local_topic_vs_latin import run_exp316
 from exp317_5slot_sequence_phrase_burstiness_within_recipes import run_exp317
 from exp318_quire20_239_recipes_unsupervised_5slot_clustering import run_exp318
 from exp319_herbal_128folios_to_quire20_recipe_archetypes_matching import run_exp319
+from exp320_320exp_milestone_q20_archetypes_structure_and_gallows import run_exp320
+from exp321_herbal_archetypes_vs_16d_botanical_visual_features import run_exp321
+from exp322_q20_3archetypes_structural_translation_catalog_csv import run_exp322
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -344,7 +347,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.6.0 — 319 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.7.0 — 322 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -681,6 +684,9 @@ def main():
     r317 = run_exp317()
     r318 = run_exp318()
     r319 = run_exp319()
+    r320 = run_exp320()
+    r321 = run_exp321()
+    r322 = run_exp322()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -697,7 +703,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "12.6.0",
+        "version": "12.7.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1095,6 +1101,9 @@ def main():
             "exp317_q20_pure5slot_burst_z": r317["results"]["MS408_Quire20_Pure5Slot_Unigram"]["perm_z"],
             "exp318_q20_k3_blind_r2_z": r318["k_sweep_blind_even_r2"]["K3"]["perm_z"],
             "exp319_herbal_arch2_split_r": r319["split_half_affinity_reliability_all_herbal"]["Archetype_2"]["r"],
+            "exp320_q20_archetypes_tok_H": r320["kruskal_token_count"]["H"],
+            "exp321_scribe1_herbalA_visual_fdr_hits": r321["Scribe1_CurrierA_Herbal_Only"]["n_fdr_005"],
+            "exp322_gloss_csv_rows": r322["n_total_token_rows"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

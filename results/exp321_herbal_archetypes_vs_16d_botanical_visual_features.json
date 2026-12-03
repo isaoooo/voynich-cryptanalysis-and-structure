@@ -1,0 +1,132 @@
+{
+  "experiment": "Exp321_Herbal_Archetypes_Vs_16D_Botanical_Visual_Features",
+  "All_Herbal_Folios": {
+    "n_folios": 112,
+    "n_tests": 48,
+    "n_fdr_005": 4,
+    "min_q": 0.0254,
+    "top_5": [
+      {
+        "archetype": "Archetype_2",
+        "visual_feature": "pigment_hue_entropy_bits",
+        "spearman_r": -0.3088,
+        "p": 0.0009228505471081619,
+        "q_bh": 0.02535826052511684
+      },
+      {
+        "archetype": "Archetype_2",
+        "visual_feature": "vertical_paint_centroid",
+        "spearman_r": -0.3055,
+        "p": 0.001056594188546535,
+        "q_bh": 0.02535826052511684
+      },
+      {
+        "archetype": "Archetype_1",
+        "visual_feature": "vertical_paint_centroid",
+        "spearman_r": 0.2816,
+        "p": 0.0026287776751346393,
+        "q_bh": 0.04206044280215423
+      },
+      {
+        "archetype": "Archetype_2",
+        "visual_feature": "root_branching_edge_ratio",
+        "spearman_r": -0.2705,
+        "p": 0.003918219712267842,
+        "q_bh": 0.047018636547214096
+      },
+      {
+        "archetype": "Archetype_2",
+        "visual_feature": "root_to_canopy_ratio",
+        "spearman_r": -0.258,
+        "p": 0.006023739509227251,
+        "q_bh": 0.05364609884906454
+      }
+    ]
+  },
+  "CurrierB_Herbal_Only": {
+    "n_folios": 24,
+    "n_tests": 48,
+    "n_fdr_005": 0,
+    "min_q": 0.497,
+    "top_5": [
+      {
+        "archetype": "Archetype_2",
+        "visual_feature": "blue_pigment_pct",
+        "spearman_r": -0.513,
+        "p": 0.010353828161824782,
+        "q_bh": 0.4969837517675895
+      },
+      {
+        "archetype": "Archetype_2",
+        "visual_feature": "mid_foliage_paint_pct",
+        "spearman_r": 0.413,
+        "p": 0.04484915389981765,
+        "q_bh": 0.764463436922505
+      },
+      {
+        "archetype": "Archetype_0",
+        "visual_feature": "blue_pigment_pct",
+        "spearman_r": 0.3922,
+        "p": 0.05803633887025061,
+        "q_bh": 0.764463436922505
+      },
+      {
+        "archetype": "Archetype_0",
+        "visual_feature": "mid_foliage_paint_pct",
+        "spearman_r": -0.347,
+        "p": 0.09670236783045817,
+        "q_bh": 0.764463436922505
+      },
+      {
+        "archetype": "Archetype_0",
+        "visual_feature": "pigment_hue_entropy_bits",
+        "spearman_r": 0.3443,
+        "p": 0.09940670099301682,
+        "q_bh": 0.764463436922505
+      }
+    ]
+  },
+  "Scribe1_CurrierA_Herbal_Only": {
+    "n_folios": 87,
+    "n_tests": 48,
+    "n_fdr_005": 5,
+    "min_q": 0.0207,
+    "top_5": [
+      {
+        "archetype": "Archetype_2",
+        "visual_feature": "vertical_paint_centroid",
+        "spearman_r": -0.3532,
+        "p": 0.0007920572087089883,
+        "q_bh": 0.02067652205031574
+      },
+      {
+        "archetype": "Archetype_1",
+        "visual_feature": "vertical_paint_centroid",
+        "spearman_r": 0.3509,
+        "p": 0.0008615217520964891,
+        "q_bh": 0.02067652205031574
+      },
+      {
+        "archetype": "Archetype_1",
+        "visual_feature": "root_to_canopy_ratio",
+        "spearman_r": 0.315,
+        "p": 0.002964303063126044,
+        "q_bh": 0.03580326655293231
+      },
+      {
+        "archetype": "Archetype_2",
+        "visual_feature": "root_to_canopy_ratio",
+        "spearman_r": -0.3148,
+        "p": 0.0029836055460776925,
+        "q_bh": 0.03580326655293231
+      },
+      {
+        "archetype": "Archetype_2",
+        "visual_feature": "pigment_hue_entropy_bits",
+        "spearman_r": -0.3048,
+        "p": 0.0040929665166689515,
+        "q_bh": 0.03929247856002194
+      }
+    ]
+  }
+}

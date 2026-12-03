@@ -1,0 +1,159 @@
+{
+  "experiment": "Exp322_Q20_3Archetypes_Structural_Translation_Catalog_CSV",
+  "csv_ledger_path": "data/ms408_320exp_q20_3archetypes_structural_gloss.csv",
+  "n_prototypical_recipes": 9,
+  "n_total_token_rows": 370,
+  "claimed_historical_plaintext_words": 0,
+  "selected_recipes": [
+    {
+      "recipe_id": "f108r_P02",
+      "folio": "f108r",
+      "archetype": "Arch0_Balneo_Fluid_Process",
+      "centroid_dist": 2.662,
+      "n_lines": 3,
+      "n_tokens": 36,
+      "flow_class_counts": {
+        "PROCESS_EDY": 9,
+        "MEDIAL_BODY": 12,
+        "BALNEO_FLUID": 2,
+        "PLANT_INGR": 5,
+        "OPENER_PF": 2,
+        "CLOSER_M_AR": 4,
+        "AIIN_OPER": 2
+      }
+    },
+    {
+      "recipe_id": "f103r_P04",
+      "folio": "f103r",
+      "archetype": "Arch0_Balneo_Fluid_Process",
+      "centroid_dist": 2.908,
+      "n_lines": 3,
+      "n_tokens": 30,
+      "flow_class_counts": {
+        "OPENER_PF": 2,
+        "PLANT_INGR": 4,
+        "PROCESS_EDY": 4,
+        "BALNEO_FLUID": 3,
+        "CLOSER_M_AR": 1,
+        "MEDIAL_BODY": 14,
+        "AIIN_OPER": 2
+      }
+    },
+    {
+      "recipe_id": "f108r_P06",
+      "folio": "f108r",
+      "archetype": "Arch0_Balneo_Fluid_Process",
+      "centroid_dist": 3.096,
+      "n_lines": 3,
+      "n_tokens": 25,
+      "flow_class_counts": {
+        "MEDIAL_BODY": 6,
+        "PROCESS_EDY": 6,
+        "BALNEO_FLUID": 4,
+        "CLOSER_M_AR": 2,
+        "PLANT_INGR": 5,
+        "AIIN_OPER": 2
+      }
+    },
+    {
+      "recipe_id": "f106r_P09",
+      "folio": "f106r",
+      "archetype": "Arch1_Nominal_Timing_Frame",
+      "centroid_dist": 2.313,
+      "n_lines": 6,
+      "n_tokens": 56,
+      "flow_class_counts": {
+        "OPENER_PF": 2,
+        "PLANT_INGR": 9,
+        "MEDIAL_BODY": 16,
+        "PROCESS_EDY": 8,
+        "CLOSER_M_AR": 8,
+        "AIIN_OPER": 8,
+        "BALNEO_FLUID": 5
+      }
+    },
+    {
+      "recipe_id": "f112v_P03",
+      "folio": "f112v",
+      "archetype": "Arch1_Nominal_Timing_Frame",
+      "centroid_dist": 2.606,
+      "n_lines": 4,
+      "n_tokens": 34,
+      "flow_class_counts": {
+        "PLANT_INGR": 2,
+        "AIIN_OPER": 7,
+        "PROCESS_EDY": 6,
+        "MEDIAL_BODY": 15,
+        "BALNEO_FLUID": 3,
+        "CLOSER_M_AR": 1
+      }
+    },
+    {
+      "recipe_id": "f105r_P01",
+      "folio": "f105r",
+      "archetype": "Arch1_Nominal_Timing_Frame",
+      "centroid_dist": 2.616,
+      "n_lines": 5,
+      "n_tokens": 54,
+      "flow_class_counts": {
+        "CLOSER_M_AR": 5,
+        "MEDIAL_BODY": 26,
+        "AIIN_OPER": 7,
+        "OPENER_PF": 1,
+        "PROCESS_EDY": 7,
+        "PLANT_INGR": 6,
+        "BALNEO_FLUID": 2
+      }
+    },
+    {
+      "recipe_id": "f115r_P08",
+      "folio": "f115r",
+      "archetype": "Arch2_Botanical_Pharma_Compound",
+      "centroid_dist": 2.452,
+      "n_lines": 6,
+      "n_tokens": 59,
+      "flow_class_counts": {
+        "OPENER_PF": 2,
+        "MEDIAL_BODY": 27,
+        "CLOSER_M_AR": 4,
+        "PROCESS_EDY": 7,
+        "PLANT_INGR": 7,
+        "AIIN_OPER": 11,
+        "BALNEO_FLUID": 1
+      }
+    },
+    {
+      "recipe_id": "f115v_P10",
+      "folio": "f115v",
+      "archetype": "Arch2_Botanical_Pharma_Compound",
+      "centroid_dist": 2.924,
+      "n_lines": 5,
+      "n_tokens": 43,
+      "flow_class_counts": {
+        "MEDIAL_BODY": 27,
+        "OPENER_PF": 1,
+        "PROCESS_EDY": 3,
+        "PLANT_INGR": 1,
+        "CLOSER_M_AR": 6,
+        "AIIN_OPER": 4,
+        "BALNEO_FLUID": 1
+      }
+    },
+    {
+      "recipe_id": "f112v_P09",
+      "folio": "f112v",
+      "archetype": "Arch2_Botanical_Pharma_Compound",
+      "centroid_dist": 2.99,
+      "n_lines": 3,
+      "n_tokens": 33,
+      "flow_class_counts": {
+        "MEDIAL_BODY": 14,
+        "BALNEO_FLUID": 1,
+        "PROCESS_EDY": 6,
+        "CLOSER_M_AR": 6,
+        "AIIN_OPER": 4,
+        "PLANT_INGR": 2
+      }
+    }
+  ]
+}

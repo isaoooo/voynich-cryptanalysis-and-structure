@@ -1,0 +1,82 @@
+{
+  "experiment": "Exp320_320Exp_Milestone_Q20_Archetypes_Structure_And_Gallows",
+  "n_recipes": 239,
+  "kruskal_line_count": {
+    "H": 9.01,
+    "p": 0.011049104651080582
+  },
+  "kruskal_token_count": {
+    "H": 11.19,
+    "p": 0.0037216784555198566
+  },
+  "chi2_para_initial_gallows": {
+    "chi2": 6.28,
+    "p": 0.6157760148190897
+  },
+  "chi2_para_final_closer": {
+    "chi2": 13.33,
+    "p": 0.100867417539855
+  },
+  "archetype_structural_profiles": {
+    "Archetype_0": {
+      "n_recipes": 40,
+      "mean_lines": 3.95,
+      "median_lines": 3.0,
+      "mean_tokens": 38.3,
+      "init_gallows_pct": {
+        "G:p": 47.5,
+        "G:f": 5.0,
+        "G:k": 10.0,
+        "G:t": 22.5,
+        "G:NONE": 15.0
+      },
+      "final_closer_pct": {
+        "CLOSER_m": 10.0,
+        "CLOSER_ar_al": 7.5,
+        "CLOSER_edy": 22.5,
+        "CLOSER_y": 10.0,
+        "CLOSER_OTHER": 50.0
+      }
+    },
+    "Archetype_1": {
+      "n_recipes": 117,
+      "mean_lines": 4.57,
+      "median_lines": 4.0,
+      "mean_tokens": 45.4,
+      "init_gallows_pct": {
+        "G:p": 53.0,
+        "G:f": 8.5,
+        "G:k": 11.1,
+        "G:t": 21.4,
+        "G:NONE": 6.0
+      },
+      "final_closer_pct": {
+        "CLOSER_m": 11.1,
+        "CLOSER_ar_al": 13.7,
+        "CLOSER_edy": 11.1,
+        "CLOSER_y": 29.1,
+        "CLOSER_OTHER": 35.0
+      }
+    },
+    "Archetype_2": {
+      "n_recipes": 82,
+      "mean_lines": 4.45,
+      "median_lines": 3.0,
+      "mean_tokens": 45.9,
+      "init_gallows_pct": {
+        "G:p": 58.5,
+        "G:f": 3.7,
+        "G:k": 9.8,
+        "G:t": 22.0,
+        "G:NONE": 6.1
+      },
+      "final_closer_pct": {
+        "CLOSER_m": 7.3,
+        "CLOSER_ar_al": 11.0,
+        "CLOSER_edy": 14.6,
+        "CLOSER_y": 35.4,
+        "CLOSER_OTHER": 31.7
+      }
+    }
+  }
+}

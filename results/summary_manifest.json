@@ -1,5 +1,5 @@
 {
-  "version": "12.6.0",
+  "version": "12.7.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -397,6 +397,9 @@
     "exp316_within_folio_para_burst_pp": 0.15,
     "exp317_q20_pure5slot_burst_z": 4.67,
     "exp318_q20_k3_blind_r2_z": 8.66,
-    "exp319_herbal_arch2_split_r": 0.637
+    "exp319_herbal_arch2_split_r": 0.637,
+    "exp320_q20_archetypes_tok_H": 11.19,
+    "exp321_scribe1_herbalA_visual_fdr_hits": 5,
+    "exp322_gloss_csv_rows": 370
   }
 }
