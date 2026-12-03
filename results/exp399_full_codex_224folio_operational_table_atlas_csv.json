@@ -1,0 +1,19 @@
+{
+  "experiment": "Exp399",
+  "csv_path": "data/ms408_400exp_224folio_operational_table_atlas.csv",
+  "n_total_folios_exported": 226,
+  "n_prose_folios_ge20_toks": 206,
+  "n_folios_positive_lofo_r": 205,
+  "pct_folios_positive_lofo_r": 99.5,
+  "n_folios_sig_p_lt_005": 176,
+  "mean_blind_lofo_slot_r": 0.3034,
+  "median_blind_lofo_slot_r": 0.3106,
+  "codex_wide_wilcoxon_p_gt_0": 7.568815359342365e-36,
+  "register_counts": {
+    "Action_Ledger": 87,
+    "Entity_Catalog": 65,
+    "Process_Table": 27,
+    "Diagram_or_Short": 20,
+    "Mixed_Record": 27
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "experiment": "Exp398",
+  "Antidotarium_CircaInstans_Latin": {
+    "n_recipes": 16,
+    "opener_start_vs_end_OR": Infinity,
+    "opener_start_vs_end_p": 7.14552189493888e-15,
+    "within_recipe_50_50_echo_lift": 0.226,
+    "within_recipe_50_50_echo_p": 0.9996782572925811
+  },
+  "MS408_Q20_StarParagraphs": {
+    "n_paragraphs": 292,
+    "GpGf_opener_start_vs_end_OR": 13.47,
+    "GpGf_opener_start_vs_end_p": 8.919845233246093e-114,
+    "within_recipe_50_50_5dial_echo_lift": 1.663,
+    "within_recipe_50_50_5dial_echo_p": 4.09863633598087e-13
+  }
+}

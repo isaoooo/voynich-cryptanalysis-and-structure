@@ -356,6 +356,11 @@ def run_fdr_and_integrity_audit() -> dict:
     r393 = load("exp393_option1_5dial_code_to_latin_5attr_code_direct_matching.json")
     r394 = load("exp394_option2_medieval_german_and_occitan_5dial_collision.json")
     r395 = load("exp395_option3_fullpage_structural_table_decoding_f75r_f107r.json")
+    r396 = load("exp396_paleographic_cappelli_glyph_shape_to_function_audit.json")
+    r397 = load("exp397_glyph_stroke_complexity_zipf_ergonomics_vs_latin.json")
+    r398 = load("exp398_circa_instans_antidotarium_slot_structure_vs_q20.json")
+    r399 = load("exp399_full_codex_224folio_operational_table_atlas_csv.json")
+    r400 = load("exp400_400exp_milestone_grand_synthesis_and_decipherment_boundary.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -994,6 +999,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp393_code_to_latin_blind_pos_null_check", "null_result", float(r393["blind_even_line_position_alignment"]["p"])),
         ("exp395_f75r_lofo_slot_order_spearman", "positive_claim", float(r395["f75r_Balneo_FullPage_Decoding"]["blind_LOFO_slot_order_p"])),
         ("exp395_f107r_lofo_slot_order_spearman", "positive_claim", float(r395["f107r_Q20Recipes_FullPage_Decoding"]["blind_LOFO_slot_order_p"])),
+        ("exp396_paleographic_cappelli_shape_perm", "positive_claim", float(r396["perm_10000x_p"])),
+        ("exp397_ms408_zipf_stroke_law_spearman", "positive_claim", float(r397["zipf_stroke_law_MS408"]["p"])),
+        ("exp397_5dial_stroke_hierarchy_kruskal", "positive_claim", max(float(r397["five_dial_stroke_hierarchy"]["kruskal_p"]), 1e-300)),
+        ("exp398_q20_50_50_echo_wilcoxon", "positive_claim", float(r398["MS408_Q20_StarParagraphs"]["within_recipe_50_50_5dial_echo_p"])),
+        ("exp399_codex_wide_206folio_lofo_wilcoxon", "positive_claim", float(r399["codex_wide_wilcoxon_p_gt_0"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

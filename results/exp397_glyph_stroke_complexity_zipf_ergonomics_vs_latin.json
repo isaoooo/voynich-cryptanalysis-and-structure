@@ -1,0 +1,39 @@
+{
+  "experiment": "Exp397",
+  "zipf_stroke_law_MS408": {
+    "n_glyphs": 20,
+    "spearman_r_strokes_vs_freq": -0.6737,
+    "p": 0.0011271403661378097
+  },
+  "zipf_stroke_law_15c_Latin": {
+    "n_glyphs": 22,
+    "spearman_r_strokes_vs_freq": -0.2016,
+    "p": 0.3681902424893556
+  },
+  "five_dial_stroke_hierarchy": {
+    "kruskal_stat": 56962.9,
+    "kruskal_p": 0.0,
+    "by_dial": {
+      "P_Prefix": {
+        "n_non_none": 26178,
+        "mean_strokes": 2.793
+      },
+      "G_Gallows": {
+        "n_non_none": 17577,
+        "mean_strokes": 4.099
+      },
+      "V_Vowel": {
+        "n_non_none": 24734,
+        "mean_strokes": 1.222
+      },
+      "RF_RootFinal": {
+        "n_non_none": 34826,
+        "mean_strokes": 2.398
+      },
+      "S_Suffix": {
+        "n_non_none": 29756,
+        "mean_strokes": 3.554
+      }
+    }
+  }
+}

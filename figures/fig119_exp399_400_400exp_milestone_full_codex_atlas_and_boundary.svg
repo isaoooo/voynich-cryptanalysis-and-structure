@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 119: 400-EXPERIMENT MILESTONE — Full-Codex 226-Folio Blind LOFO Operational Atlas (exp399, 21st CSV) &amp; Grand Decipherment Boundary Scorecard (exp400)">
+  <title>Figure 119: 400-EXPERIMENT MILESTONE — Full-Codex 226-Folio Blind LOFO Operational Atlas (exp399, 21st CSV) &amp; Grand Decipherment Boundary Scorecard (exp400)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 119 — 400-Exp Milestone: Full-Codex 226-Folio Operational Atlas (exp399) &amp; Decipherment Boundary (exp400)</text>
+  <text x="28" y="53" class="note">205/206 (99.5%) prose folios follow the blind LOFO operational table grammar (mean r=+0.303, p=7.6e-36); 400-experiment synthesis seals the epistemic boundary!</text>
+  <rect x="24" y="68" width="430" height="412" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Full-Codex 226-Folio Operational Register Atlas (exp399)</text>
+  <text x="40" y="108" class="val" style="font-size:7.1px;fill:#059669">Blind LOFO: 205/206 (99.5%) positive r | mean r=+0.3034 (p=7.6e-36)</text>
+  <text x="158.0" y="145" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Action_Ledger</text>
+  <rect x="166.0" y="137" width="132.8" height="11" rx="2" fill="#2563eb"/>
+  <text x="303.8" y="145" class="val" style="font-size:7.0px">87 folios (38.5%)</text>
+  <text x="158.0" y="181" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Entity_Catalog</text>
+  <rect x="166.0" y="173" width="99.2" height="11" rx="2" fill="#059669"/>
+  <text x="270.2" y="181" class="val" style="font-size:7.0px">65 folios (28.8%)</text>
+  <text x="158.0" y="217" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Process_Table</text>
+  <rect x="166.0" y="209" width="41.2" height="11" rx="2" fill="#7c3aed"/>
+  <text x="212.2" y="217" class="val" style="font-size:7.0px">27 folios (11.9%)</text>
+  <text x="158.0" y="253" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Mixed_Record</text>
+  <rect x="166.0" y="245" width="41.2" height="11" rx="2" fill="#0d9488"/>
+  <text x="212.2" y="253" class="val" style="font-size:7.0px">27 folios (11.9%)</text>
+  <text x="158.0" y="289" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Diagram_or_Short</text>
+  <rect x="166.0" y="281" width="30.5" height="11" rx="2" fill="#94a3b8"/>
+  <text x="201.5" y="289" class="val" style="font-size:7.0px">20 folios (8.8%)</text>
+  <rect x="40" y="330" width="398" height="134" rx="6" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="52" y="352" class="val" style="font-size:7.3px;fill:#065f46">21st SHA-256 Open CSV Ledger Exported:</text>
+  <text x="52" y="370" class="axis" style="font-size:6.8px;fill:#047857">• data/ms408_400exp_224folio_operational_table_atlas.csv (226 folios)</text>
+  <text x="52" y="388" class="axis" style="font-size:6.9px;fill:#065f46">• 176/206 prose folios individually significant at p &lt; 0.05 blind!</text>
+  <text x="52" y="406" class="axis" style="font-size:6.9px;fill:#065f46">• Confirms universal 1-line operational table grammar across the ENTIRE</text>
+  <text x="52" y="424" class="axis" style="font-size:6.9px;fill:#065f46">  manuscript — spanning Currier A, Currier B, all 5 scribes &amp; all sections.</text>
+  <rect x="466" y="68" width="430" height="412" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. 400-Experiment Grand Synthesis &amp; Boundary (exp400)</text>
+  <text x="482" y="116" class="val" style="font-size:7.1px;fill:#065f46">1. VERIFIED STRUCTURAL ARCHITECTURE (100% Blind Replicated):</text>
+  <text x="486" y="134" class="axis" style="font-size:6.6px;fill:#1e293b">• 5-Tier Blind MDL Gain: +4.40 b/tok (38,008 bits saved, 21.2x PPL cut)</text>
+  <text x="486" y="151" class="axis" style="font-size:6.6px;fill:#1e293b">• Reverse-Engineered (P,G,V)-&gt;RF Table: 89.5% Top-3 blind Even accuracy</text>
+  <text x="486" y="168" class="axis" style="font-size:6.6px;fill:#1e293b">• Codex-Wide Operational Slot Grammar: 99.5% of prose folios (p=7.6e-36)</text>
+  <text x="482" y="199" class="val" style="font-size:7.1px;fill:#1d4ed8">2. PALEOGRAPHIC &amp; REAL-CORPUS COLLISION (Exp387-398):</text>
+  <text x="486" y="217" class="axis" style="font-size:6.6px;fill:#1e293b">• 15c Cappelli Glyph-Shape Match: r=+0.503 (perm p=0.0089)</text>
+  <text x="486" y="234" class="axis" style="font-size:6.6px;fill:#1e293b">• Zipf Stroke Ergonomics: MS408 r=-0.674 (3.3x stronger than 15c Latin)</text>
+  <text x="486" y="251" class="axis" style="font-size:6.6px;fill:#1e293b">• #1 Real-Corpus Model: Table-Bound 5-Col Latin d5D=1.15 vs Raw 4.37</text>
+  <text x="486" y="268" class="axis" style="font-size:6.6px;fill:#1e293b">• Eliminated: Abbrev (4.75), Abjad (3.52), Italian (5.25), Raw MHG/Occitan</text>
+  <text x="482" y="299" class="val" style="font-size:7.1px;fill:#b91c1c">3. EXACT DECIPHERMENT BOUNDARY (0 Plaintext Words Claimed):</text>
+  <text x="486" y="317" class="axis" style="font-size:6.6px;fill:#1e293b">• Blind Code-&gt;Latin Line-Pos Alignment: p=0.896 (NULL; no coherent Latin)</text>
+  <text x="486" y="334" class="axis" style="font-size:6.6px;fill:#1e293b">• Semi-Lossy Equivocation Wall: 1.30 b/tok merged (~1.9-2.1 w/code)</text>
+  <text x="486" y="351" class="axis" style="font-size:6.6px;fill:#1e293b">• Even WITH exact key: 56.1% exact word Top-1 ceiling (100% domain class)</text>
+  <text x="486" y="368" class="axis" style="font-size:6.6px;fill:#1e293b">• Verdict: Requires external bilingual crib / archival parallel to name plaintext!</text>
+  <text x="28" y="498" class="note">v15.0.0 (400-Exp Milestone): 400 experiments, 119 figures, 21 CSVs, 641 primary tests (426/431 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

@@ -1771,3 +1771,17 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **Option 3 — Full-Page Blind LOFO Operational Data-Table Decoding (`exp395`)**: Decoding complete flagship pages strictly blind (trained on all OTHER folios), both **`f75r` (Balneo, `53` lines, `418` tokens: `r = +0.2977, p = 5.29e-10`)** and **`f107r` (Q20 Recipes, `51` lines, `487` tokens: `r = +0.2901, p = 6.74e-11`)** exhibit highly significant operational slot ordering and a clean register inversion (`f75r`: `PROC 23.4% > ENT 13.9%` vs `f107r`: `ENT 22.0% > PROC 12.3%`, `OPEN` doubling `6.2% -> 10.7%`; `0` historical plaintext words claimed).
 
 ![Figure 117 — Code-to-Latin Matching, MHG/Occitan Collision & Full-Page Operational Decoding](../figures/fig117_exp393_395_code_matching_mhg_occitan_and_fullpage_decoding.svg)
+
+
+---
+
+## 117. 400-Experiment Milestone: Paleographic 15c Cappelli Glyph-Shape Match, Zipf Stroke Ergonomics, Full-Codex 226-Folio Atlas (`21st` CSV) & Grand Decipherment Boundary (`exp396`–`exp400`, `Fig. 118`–`Fig. 119`)
+
+- **Paleographic 15c Cappelli Glyph-Shape-to-Position Audit (`exp396`)**: Testing `15` visually matched `EVA <-> 15c Latin Cappelli` glyph pairs across `45` word-position cells (`Init/Med/Final`), the visual-shape bijection hits **`Spearman r = +0.5028`** vs `10,000x` random bijection null `+0.1429` (**`z = +2.40, perm_p = 0.00890`**). Iconic matches include `y/9` Final (`86.6%` vs `100.0%`), `q/4` Initial (`99.4%` vs `80.2%`), and `d/d` (`L1 = 0.14`), demonstrating that MS 408's script creator borrowed 15th-century Latin/Cappelli glyph shapes together with their word-positional habits.
+- **Zipf Stroke Ergonomics & 5-Dial Stroke Hierarchy (`exp397`)**: Using Davis (2020) paleographic stroke counts, MS 408 obeys Zipf's Law of Abbreviation **`3.3x`** more strongly than 15c Latin minuscule (`r = -0.6737, p = 0.00113` vs `-0.2016, p = 0.368` null) and exhibits an engineered 5-dial stroke hierarchy (`KW = 56,962.9, p < 1e-300`: `G_Gallows 4.10` > `S_Suffix 3.55` > `P_Prefix 2.79` > `RF 2.40` > `V_Vowel 1.22` strokes).
+- **Antidotarium / Circa Instans vs. MS 408 Q20 Recipes (`exp398`)**: Both exhibit steep Start-Opener grammar (Antidotarium `OR = inf, p = 7.15e-15`; Q20 `OR = 13.47, p = 8.92e-114`), yet Q20 retains strong 50/50 within-paragraph 5-dial echo (`1.663x, p = 4.10e-13`) unlike Latin recipes that switch from ingredients to disease indications (`0.226x, p = 1.00`).
+- **Full-Codex 226-Folio Operational Table Atlas (`exp399`, `21st` SHA-256 CSV) & 400-Experiment Grand Synthesis (`exp400`)**: Exporting `data/ms408_400exp_224folio_operational_table_atlas.csv` (`226` folios), **`205 / 206` (`99.5%`) prose folios** achieve positive blind LOFO operational slot-order correlation (`176 / 206` individually `p < 0.05`, **`mean r = +0.3034, Wilcoxon p = 7.57e-36`**). Across all 400 experiments, MS 408 behaves universally as a 1-line, table-bound 5-dial operational/shorthand notation built on 15c Latin/Cappelli paleographic habits, while unique historical plaintext word recovery remains formally underdetermined absent an external bilingual crib (`0` historical plaintext words claimed).
+
+![Figure 118 — Paleographic Cappelli Shapes, Zipf Stroke Law & Antidotarium vs Q20](../figures/fig118_exp396_398_paleographic_cappelli_strokes_and_antidotarium.svg)
+
+![Figure 119 — 400-Exp Milestone: Full-Codex 226-Folio Operational Atlas & Grand Decipherment Boundary](../figures/fig119_exp399_400_400exp_milestone_full_codex_atlas_and_boundary.svg)

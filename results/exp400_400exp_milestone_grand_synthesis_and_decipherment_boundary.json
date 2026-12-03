@@ -1,0 +1,32 @@
+{
+  "experiment": "Exp400",
+  "milestone": "400-Experiment Milestone (v15.0.0)",
+  "proven_historical_plaintext_words_claimed": 0,
+  "verified_structural_pillars": {
+    "blind_5tier_MDL_total_gain_bpt": 4.4026,
+    "blind_5tier_bits_saved_even": 38007.5,
+    "PGV_to_RF_blind_even_top3_acc_pct": 89.5,
+    "codex_wide_blind_LOFO_positive_folios_pct": 99.5,
+    "codex_wide_blind_LOFO_mean_r": 0.3034,
+    "codex_wide_blind_LOFO_wilcoxon_p": 7.568815359342365e-36
+  },
+  "external_and_paleographic_verdicts": {
+    "closest_real_corpus_encoding": "TableBound_Real_Latin_5Col_Encoder",
+    "closest_d5D_to_MS408": 1.145,
+    "raw_latin_d5D": 4.366,
+    "medieval_abbrev_d5D": 4.753,
+    "semitic_abjad_d5D": 3.518,
+    "old_italian_d5D": 5.255,
+    "paleographic_cappelli_shape_r": 0.5028,
+    "paleographic_cappelli_shape_perm_p": 0.0089,
+    "zipf_stroke_law_MS408_r": -0.6737,
+    "antidotarium_opener_OR": Infinity,
+    "q20_opener_OR": 13.47
+  },
+  "decipherment_boundary": {
+    "code_to_latin_blind_pos_p": 0.8959806139736755,
+    "semi_lossy_equivocation_lost_bpt": 1.2976,
+    "keyed_word_top1_ceiling_pct": 56.1,
+    "epistemic_verdict": "MS 408 behaves across 400 experiments as a 1-line autonomous, table-bound 5-dial operational/shorthand notation (universally slot-ordered across the codex) that is formally underdetermined for unique historical plaintext word recovery without an external bilingual crib."
+  }
+}
