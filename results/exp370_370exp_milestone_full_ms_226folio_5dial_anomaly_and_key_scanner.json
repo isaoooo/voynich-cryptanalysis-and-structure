@@ -1,0 +1,358 @@
+{
+  "experiment": "Exp370",
+  "n_folios_scanned": 224,
+  "partA_key_vs_ordinary_folios": {
+    "n_key_landmark_folios": 13,
+    "key_mean_anomaly": 4.697,
+    "ordinary_mean_anomaly": 4.588,
+    "key_gt_ordinary_mw_p": 0.737274533520848
+  },
+  "partB_landmark_ranks": {
+    "f57v": {
+      "global_rank": 1,
+      "out_of": 224,
+      "folio": "f57v",
+      "section": "C",
+      "currier_lang": "?",
+      "n_tokens": 178,
+      "global_22d_anomaly": 9.231,
+      "within_section_anomaly": 6.932,
+      "top_drivers": [
+        "P:NONE(+6.6z)",
+        "G:f(+3.3z)"
+      ]
+    },
+    "f1r": {
+      "global_rank": 190,
+      "out_of": 224,
+      "folio": "f1r",
+      "section": "T",
+      "currier_lang": "A",
+      "n_tokens": 208,
+      "global_22d_anomaly": 3.589,
+      "within_section_anomaly": 5.14,
+      "top_drivers": [
+        "P:qo(-1.6z)",
+        "P:sh(+1.5z)"
+      ]
+    },
+    "f66r": {
+      "global_rank": 192,
+      "out_of": 224,
+      "folio": "f66r",
+      "section": "T",
+      "currier_lang": "B",
+      "n_tokens": 345,
+      "global_22d_anomaly": 3.56,
+      "within_section_anomaly": 4.893,
+      "top_drivers": [
+        "G:f(+1.9z)",
+        "P:sh(+1.8z)"
+      ]
+    }
+  },
+  "partC_top_15_global_anomalous_folios": [
+    {
+      "folio": "f57v",
+      "section": "C",
+      "currier_lang": "?",
+      "n_tokens": 178,
+      "global_22d_anomaly": 9.231,
+      "within_section_anomaly": 6.932,
+      "top_drivers": [
+        "P:NONE(+6.6z)",
+        "G:f(+3.3z)"
+      ]
+    },
+    {
+      "folio": "f3r",
+      "section": "H",
+      "currier_lang": "A",
+      "n_tokens": 114,
+      "global_22d_anomaly": 7.894,
+      "within_section_anomaly": 6.71,
+      "top_drivers": [
+        "S:m(+6.7z)",
+        "S:or(+2.2z)"
+      ]
+    },
+    {
+      "folio": "f4r",
+      "section": "H",
+      "currier_lang": "A",
+      "n_tokens": 63,
+      "global_22d_anomaly": 7.023,
+      "within_section_anomaly": 6.318,
+      "top_drivers": [
+        "P:sh(+3.3z)",
+        "S:aiin(+2.9z)"
+      ]
+    },
+    {
+      "folio": "f41r",
+      "section": "H",
+      "currier_lang": "B",
+      "n_tokens": 97,
+      "global_22d_anomaly": 6.693,
+      "within_section_anomaly": 8.211,
+      "top_drivers": [
+        "S:edy(+3.4z)",
+        "G:k(+2.7z)"
+      ]
+    },
+    {
+      "folio": "f65v",
+      "section": "H",
+      "currier_lang": "?",
+      "n_tokens": 45,
+      "global_22d_anomaly": 6.604,
+      "within_section_anomaly": 6.433,
+      "top_drivers": [
+        "G:f(+4.0z)",
+        "G:p(+3.1z)"
+      ]
+    },
+    {
+      "folio": "f70v2",
+      "section": "Z",
+      "currier_lang": "?",
+      "n_tokens": 127,
+      "global_22d_anomaly": 6.561,
+      "within_section_anomaly": 4.918,
+      "top_drivers": [
+        "G:t(+3.2z)",
+        "P:o(+2.5z)"
+      ]
+    },
+    {
+      "folio": "f71r",
+      "section": "Z",
+      "currier_lang": "?",
+      "n_tokens": 90,
+      "global_22d_anomaly": 6.481,
+      "within_section_anomaly": 5.324,
+      "top_drivers": [
+        "P:o(+3.6z)",
+        "V:e(+2.1z)"
+      ]
+    },
+    {
+      "folio": "f72v1",
+      "section": "Z",
+      "currier_lang": "?",
+      "n_tokens": 100,
+      "global_22d_anomaly": 6.332,
+      "within_section_anomaly": 4.439,
+      "top_drivers": [
+        "P:o(+3.4z)",
+        "G:t(+2.2z)"
+      ]
+    },
+    {
+      "folio": "f2v",
+      "section": "H",
+      "currier_lang": "A",
+      "n_tokens": 61,
+      "global_22d_anomaly": 6.181,
+      "within_section_anomaly": 5.326,
+      "top_drivers": [
+        "P:ch(+3.9z)",
+        "RF:h(+2.0z)"
+      ]
+    },
+    {
+      "folio": "f5v",
+      "section": "H",
+      "currier_lang": "A",
+      "n_tokens": 48,
+      "global_22d_anomaly": 6.139,
+      "within_section_anomaly": 5.337,
+      "top_drivers": [
+        "S:or(+2.8z)",
+        "S:ol(+2.2z)"
+      ]
+    },
+    {
+      "folio": "f19r",
+      "section": "H",
+      "currier_lang": "A",
+      "n_tokens": 75,
+      "global_22d_anomaly": 6.095,
+      "within_section_anomaly": 5.317,
+      "top_drivers": [
+        "S:or(+2.8z)",
+        "P:d(+2.5z)"
+      ]
+    },
+    {
+      "folio": "f100r",
+      "section": "P",
+      "currier_lang": "A",
+      "n_tokens": 107,
+      "global_22d_anomaly": 6.089,
+      "within_section_anomaly": 5.905,
+      "top_drivers": [
+        "S:ol(+3.3z)",
+        "G:f(+3.2z)"
+      ]
+    },
+    {
+      "folio": "f67v2",
+      "section": "C",
+      "currier_lang": "?",
+      "n_tokens": 59,
+      "global_22d_anomaly": 6.079,
+      "within_section_anomaly": 5.386,
+      "top_drivers": [
+        "V:a(+2.6z)",
+        "P:o(+2.1z)"
+      ]
+    },
+    {
+      "folio": "f19v",
+      "section": "H",
+      "currier_lang": "A",
+      "n_tokens": 78,
+      "global_22d_anomaly": 6.029,
+      "within_section_anomaly": 5.237,
+      "top_drivers": [
+        "RF:t(+2.9z)",
+        "G:t(+2.2z)"
+      ]
+    },
+    {
+      "folio": "f68r1",
+      "section": "A",
+      "currier_lang": "?",
+      "n_tokens": 63,
+      "global_22d_anomaly": 5.977,
+      "within_section_anomaly": 6.047,
+      "top_drivers": [
+        "P:o(+3.2z)",
+        "P:NONE(-2.5z)"
+      ]
+    }
+  ],
+  "partD_top_10_within_section_anomalous_folios": [
+    {
+      "folio": "f41r",
+      "section": "H",
+      "currier_lang": "B",
+      "n_tokens": 97,
+      "global_22d_anomaly": 6.693,
+      "within_section_anomaly": 8.211,
+      "top_drivers": [
+        "S:edy(+3.4z)",
+        "G:k(+2.7z)"
+      ]
+    },
+    {
+      "folio": "f89r1",
+      "section": "P",
+      "currier_lang": "A",
+      "n_tokens": 140,
+      "global_22d_anomaly": 4.927,
+      "within_section_anomaly": 7.259,
+      "top_drivers": [
+        "S:m(+2.3z)",
+        "V:a(+2.0z)"
+      ]
+    },
+    {
+      "folio": "f57v",
+      "section": "C",
+      "currier_lang": "?",
+      "n_tokens": 178,
+      "global_22d_anomaly": 9.231,
+      "within_section_anomaly": 6.932,
+      "top_drivers": [
+        "P:NONE(+6.6z)",
+        "G:f(+3.3z)"
+      ]
+    },
+    {
+      "folio": "f58r",
+      "section": "S",
+      "currier_lang": "A",
+      "n_tokens": 377,
+      "global_22d_anomaly": 2.986,
+      "within_section_anomaly": 6.774,
+      "top_drivers": [
+        "V:a(+2.3z)",
+        "V:NONE(-0.8z)"
+      ]
+    },
+    {
+      "folio": "f3r",
+      "section": "H",
+      "currier_lang": "A",
+      "n_tokens": 114,
+      "global_22d_anomaly": 7.894,
+      "within_section_anomaly": 6.71,
+      "top_drivers": [
+        "S:m(+6.7z)",
+        "S:or(+2.2z)"
+      ]
+    },
+    {
+      "folio": "f105v",
+      "section": "S",
+      "currier_lang": "B",
+      "n_tokens": 399,
+      "global_22d_anomaly": 5.174,
+      "within_section_anomaly": 6.562,
+      "top_drivers": [
+        "G:p(+3.0z)",
+        "V:a(+2.2z)"
+      ]
+    },
+    {
+      "folio": "f65v",
+      "section": "H",
+      "currier_lang": "?",
+      "n_tokens": 45,
+      "global_22d_anomaly": 6.604,
+      "within_section_anomaly": 6.433,
+      "top_drivers": [
+        "G:f(+4.0z)",
+        "G:p(+3.1z)"
+      ]
+    },
+    {
+      "folio": "f99v",
+      "section": "P",
+      "currier_lang": "A",
+      "n_tokens": 174,
+      "global_22d_anomaly": 5.733,
+      "within_section_anomaly": 6.411,
+      "top_drivers": [
+        "S:ol(+2.8z)",
+        "G:k(+2.3z)"
+      ]
+    },
+    {
+      "folio": "f40r",
+      "section": "H",
+      "currier_lang": "B",
+      "n_tokens": 102,
+      "global_22d_anomaly": 5.646,
+      "within_section_anomaly": 6.41,
+      "top_drivers": [
+        "RF:k(+2.6z)",
+        "G:t(-1.9z)"
+      ]
+    },
+    {
+      "folio": "f4r",
+      "section": "H",
+      "currier_lang": "A",
+      "n_tokens": 63,
+      "global_22d_anomaly": 7.023,
+      "within_section_anomaly": 6.318,
+      "top_drivers": [
+        "P:sh(+3.3z)",
+        "S:aiin(+2.9z)"
+      ]
+    }
+  ]
+}

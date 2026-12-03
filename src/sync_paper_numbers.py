@@ -246,6 +246,9 @@ def sync_paper_numbers() -> Path:
     r366 = load("exp366_balneo_6th_layer_sub5slot_variant_anatomy.json")
     r367 = load("exp367_herbalA_95folios_5slot_shared_pairs_visual_vs_quire_control.json")
     r368 = load("exp368_7section_solstice_polarity_line_medial_only_confound_control.json")
+    r369 = load("exp369_5dial_entropy_allocation_vs_historical_schemas.json")
+    r370 = load("exp370_370exp_milestone_full_ms_226folio_5dial_anomaly_and_key_scanner.json")
+    r371 = load("exp371_f1r_rosettes_f85v2_and_f116v_5dial_decoding_profile.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -573,6 +576,10 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpThreeSixSevenVisP}}{{{r367['partB_cross_quire_visual_similarity']['rare_jaccard_vs_16d_visual_mantel_p']:.3f}}}",
         f"\\newcommand{{\\ExpThreeSixEightMedKw}}{{{r368['partA_strictly_line_medial_only']['kruskal_stat']:.1f}}}",
         f"\\newcommand{{\\ExpThreeSixEightResKw}}{{{r368['partB_line_length_residualization']['residualized_7section_kruskal_stat']:.1f}}}",
+        f"\\newcommand{{\\ExpThreeSixNineTopDist}}{{{r369['schemas_ranked_closest_to_ms408'][0]['dist_5d_to_ms408']:.2f}}}",
+        f"\\newcommand{{\\ExpThreeSevenZeroFfiveSevenAnom}}{{{r370['partB_landmark_ranks']['f57v']['global_22d_anomaly']:.2f}}}",
+        f"\\newcommand{{\\ExpThreeSevenOneFsixSixMarginLlr}}{{{r371['partC_f66r_and_f116v']['f66r_by_locus']['Margin_Labels']['zodiac_pre_minus_post_llr']:+.3f}}}",
+        f"\\newcommand{{\\ExpThreeSevenOneFsixSixBodyLlr}}{{{r371['partC_f66r_and_f116v']['f66r_by_locus']['Body_Prose']['zodiac_pre_minus_post_llr']:+.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

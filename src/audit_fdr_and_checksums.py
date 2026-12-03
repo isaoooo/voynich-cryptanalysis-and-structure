@@ -329,6 +329,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r366 = load("exp366_balneo_6th_layer_sub5slot_variant_anatomy.json")
     r367 = load("exp367_herbalA_95folios_5slot_shared_pairs_visual_vs_quire_control.json")
     r368 = load("exp368_7section_solstice_polarity_line_medial_only_confound_control.json")
+    r369 = load("exp369_5dial_entropy_allocation_vs_historical_schemas.json")
+    r370 = load("exp370_370exp_milestone_full_ms_226folio_5dial_anomaly_and_key_scanner.json")
+    r371 = load("exp371_f1r_rosettes_f85v2_and_f116v_5dial_decoding_profile.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -924,6 +927,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp367_herbalA_cross_quire_16d_visual_null_check", "null_result", float(r367["partB_cross_quire_visual_similarity"]["rare_jaccard_vs_16d_visual_mantel_p"])),
         ("exp368_7section_solstice_medial_only_kruskal", "positive_claim", float(r368["partA_strictly_line_medial_only"]["kruskal_p"])),
         ("exp368_7section_solstice_linelen_resid_kruskal", "positive_claim", float(r368["partB_line_length_residualization"]["residualized_7section_kruskal_p"])),
+        ("exp370_key_vs_ordinary_folios_null_check", "null_result", float(r370["partA_key_vs_ordinary_folios"]["key_gt_ordinary_mw_p"])),
+        ("exp371_rosettes_rings_vs_prose_va_ve_fisher", "positive_claim", float(r371["partB_rosettes_f85_f86_foldout"]["rings_vs_prose_Va_Ve_fisher_p"])),
+        ("exp371_f66r_margin_gt_body_zod_llr_mw", "positive_claim", float(r371["partC_f66r_and_f116v"]["f66r_margin_gt_body_zod_llr_mw_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

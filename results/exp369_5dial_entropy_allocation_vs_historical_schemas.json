@@ -1,0 +1,115 @@
+{
+  "experiment": "Exp369",
+  "MS408_Observed_5D": {
+    "H_joint": 9.404,
+    "indep_ratio": 0.6763,
+    "mean_nmi": 0.2308,
+    "max_pair_mi": 1.2044,
+    "min_dial_H": 1.7143,
+    "marginal_H": [
+      2.9338,
+      1.7143,
+      1.9518,
+      3.3205,
+      3.9837
+    ]
+  },
+  "schemas_ranked_closest_to_ms408": [
+    {
+      "schema": "Medieval_5Attr_Pharmacopoeia_Schema",
+      "dist_5d_to_ms408": 1.934,
+      "H_joint": 10.997,
+      "indep_ratio": 0.9061,
+      "mean_nmi": 0.0277,
+      "max_pair_mi": 0.2828,
+      "min_dial_H": 1.7488,
+      "marginal_H": [
+        2.9,
+        1.947,
+        1.749,
+        2.808,
+        2.734
+      ]
+    },
+    {
+      "schema": "Natural_Latin_Macer",
+      "dist_5d_to_ms408": 2.036,
+      "H_joint": 10.38,
+      "indep_ratio": 0.4599,
+      "mean_nmi": 0.3591,
+      "max_pair_mi": 2.3287,
+      "min_dial_H": 2.3211,
+      "marginal_H": [
+        6.456,
+        4.127,
+        2.321,
+        4.024,
+        5.641
+      ]
+    },
+    {
+      "schema": "Natural_Latin_Apicius",
+      "dist_5d_to_ms408": 2.482,
+      "H_joint": 8.8681,
+      "indep_ratio": 0.4135,
+      "mean_nmi": 0.4433,
+      "max_pair_mi": 3.0325,
+      "min_dial_H": 2.2978,
+      "marginal_H": [
+        6.166,
+        3.99,
+        2.298,
+        3.684,
+        5.307
+      ]
+    },
+    {
+      "schema": "Soft_Lullian_Coupled_Wheel",
+      "dist_5d_to_ms408": 2.502,
+      "H_joint": 12.2687,
+      "indep_ratio": 0.9122,
+      "mean_nmi": 0.0168,
+      "max_pair_mi": 0.529,
+      "min_dial_H": 1.9011,
+      "marginal_H": [
+        2.923,
+        2.088,
+        1.901,
+        3.255,
+        3.282
+      ]
+    },
+    {
+      "schema": "Natural_OldItalian",
+      "dist_5d_to_ms408": 2.898,
+      "H_joint": 9.4261,
+      "indep_ratio": 0.4373,
+      "mean_nmi": 0.4411,
+      "max_pair_mi": 3.6294,
+      "min_dial_H": 2.4868,
+      "marginal_H": [
+        6.413,
+        3.471,
+        2.487,
+        2.878,
+        6.304
+      ]
+    },
+    {
+      "schema": "Lullian_1305_ArsMagna_4Ring",
+      "dist_5d_to_ms408": 3.617,
+      "H_joint": 13.3777,
+      "indep_ratio": 0.978,
+      "mean_nmi": 0.0003,
+      "max_pair_mi": 0.0017,
+      "min_dial_H": 1.0,
+      "marginal_H": [
+        3.17,
+        3.17,
+        1.0,
+        3.17,
+        3.17
+      ]
+    }
+  ]
+}

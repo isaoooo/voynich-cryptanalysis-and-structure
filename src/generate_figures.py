@@ -10433,6 +10433,90 @@ def build_fig108_exp366_368(r366: dict, r367: dict, r368: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig109_exp369_371(r369: dict, r370: dict, r371: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 109 (370-Exp Milestone): 5-Dial Schema Distance Showdown (Exp369), 224-Folio Anomaly Scanner — f57v #1/224 (Exp370) & Landmarks f1r/Rosettes/f66r/f116v (Exp371)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 109 (370-Exp Milestone) — 5-Dial Schema Fit (Exp369), f57v #1/224 Anomaly (Exp370) &amp; Landmark Profiles (Exp371)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp369: #1 Medieval 5-Attr Pharmacopoeia Schema (d5D=1.93) beats Latin Macer (2.04), Apicius (2.48) &amp; Lullian (2.50/3.62); Exp370: Across all 224 folios, f57v ranks #1/224 most anomalous (9.23, P:NONE +6.6z); Exp371: f66r Margin vs Body splits +1.43 vs -0.80 (p=5.7e-11) &amp; Rosettes Rings vs Prose flip V:e (p=0.0013).</text>')
+
+    # Panel A (Top-Left): Exp369 5D Information-Budget Distance to MS 408
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 5-Dial Information Budget: Closest Schema to MS 408 (Exp369)</text>')
+    schs = r369["schemas_ranked_closest_to_ms408"]
+    ax0 = 186.0
+    for idx, row in enumerate(schs):
+        yc = 113 + idx * 23
+        bw = min(row["dist_5d_to_ms408"] * 30.0, 115.0)
+        col = "#0d9488" if idx == 0 else ("#0284c7" if idx == 1 else "#64748b")
+        lbl = row["schema"].replace("Medieval_5Attr_Pharmacopoeia_Schema", "#1 Medieval 5-Attr Schema").replace("Natural_Latin_", "Latin ").replace("Natural_", "").replace("Soft_Lullian_Coupled_Wheel", "Soft Lullian Wheel").replace("Lullian_1305_ArsMagna_4Ring", "Lullian 1305 4-Ring")
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">d5D={row["dist_5d_to_ms408"]:.2f} (ind={100*row["indep_ratio"]:.0f}%, H={row["H_joint"]:.1f}b)</text>')
+    lines.append('  <text x="40" y="258" class="val" style="font-size:6.8px;fill:#0369a1">• Lower d5D = closer to MS 408 (H=9.40b, indep=67.6%, NMI=0.231).</text>')
+
+    # Panel B (Top-Right): Exp370 Top-6 Most Anomalous Folios Out of 224 (f57v #1!)
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. 224-Folio 5-Dial Anomaly Scanner: f57v Ranks #1/224! (Exp370)</text>')
+    top6 = r370["partC_top_15_global_anomalous_folios"][:6]
+    bx0 = 540.0
+    for idx, row in enumerate(top6):
+        yc = 113 + idx * 23
+        bw = min(row["global_22d_anomaly"] * 12.0, 115.0)
+        col = "#dc2626" if row["folio"] == "f57v" else "#0284c7"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">#{idx+1} {escape(row["folio"])}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{row["global_22d_anomaly"]:.2f} ({row["section"]}/{row["currier_lang"]}) | {escape(", ".join(row["top_drivers"]))}</text>')
+    lines.append('  <text x="482" y="258" class="axis" style="font-size:6.7px;fill:#475569">Ordinary prose mean=4.59 | f1r=#190/224 (3.59) | f66r=#192/224 (3.56).</text>')
+
+    # Panel C (Bottom-Left): Exp371 f66r Margin-vs-Body & Rosettes Rings-vs-Prose Dissociations
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Same-Page Dissociations: f66r &amp; Rosettes Foldout (Exp371)</text>')
+    f66 = r371["partC_f66r_and_f116v"]["f66r_by_locus"]
+    ros = r371["partB_rosettes_f85_f86_foldout"]["by_locus"]
+    f1r = r371["partA_f1r_opening_folio_vs_herbalA"]["f1r_profile"]
+    rows_c = [
+        ("f66r Margin (51t)", f66["Margin_Labels"]["zodiac_pre_minus_post_llr"], "#d97706", "Herbal-A | LLR=+1.432 (Warm/Pre)"),
+        ("f66r Body (294t)", f66["Body_Prose"]["zodiac_pre_minus_post_llr"], "#2563eb", "Q20-Rec  | LLR=-0.799 (p=5.7e-11 ***)"),
+        ("f1r Opening (208t)", f1r["zodiac_pre_minus_post_llr"], "#0d9488", "Herbal-A | LLR=+0.529 (z=+0.85 normal)"),
+        ("Rosettes Prose (1655t)", ros["Prose"]["zodiac_pre_minus_post_llr"], "#64748b", f'Q20-Rec  | Va={ros["Prose"]["Va_pct"]}% Ve={ros["Prose"]["Ve_pct"]}%'),
+        ("Rosettes Rings (187t)", ros["Rings"]["zodiac_pre_minus_post_llr"], "#6366f1", f'Q20-Rec  | Va={ros["Rings"]["Va_pct"]}% Ve={ros["Rings"]["Ve_pct"]}% (p=0.0013 **)'),
+    ]
+    cx0 = 192.0
+    for idx, (lbl, val, col, txt) in enumerate(rows_c):
+        yc = 326 + idx * 24
+        bw = min(max(abs(val) * 42.0, 6.0), 62.0)
+        x_bar = cx0 if val >= 0 else (cx0 - bw)
+        lines.append(f'  <text x="125" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{x_bar:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="260" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+    lines.append(f'  <line x1="{cx0:.1f}" y1="316" x2="{cx0:.1f}" y2="442" stroke="#94a3b8" stroke-dasharray="2,2"/>')
+    lines.append('  <text x="40" y="462" class="val" style="font-size:6.7px;fill:#b91c1c">• f66r Margin (+1.43) vs Body (-0.80) = +2.23 LLR split on the exact same page!</text>')
+
+    # Panel D (Bottom-Right): 370-Experiment Structural Synthesis
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. 370-Experiment Milestone: Complete 5-Dial Architecture</text>')
+    bullets = [
+        "1. Word Unit: 5-Dial Tuple (P|G|V|RF|S) is 100% causally sufficient (Exp362-366).",
+        "2. Orthogonality: 67.6% independent (1.6x freer than Latin; #1 5-Attr Schema).",
+        "3. Blind 4-Task Decoder: 100% 3-Domain (66/66), 100% Zodiac (12/12), 0.938 Zone.",
+        "4. Key Page: f57v ranks #1/224 most anomalous folio (9.23, P:NONE +6.6z).",
+        "5. Same-Page Splits: Zodiac Lz vs Ring (p=3.5e-12) &amp; f66r Margin vs Body (p=5.7e-11).",
+        "6. Honest Frontier: 0 historical plaintext words claimed — awaiting external crib.",
+    ]
+    for idx, b in enumerate(bullets):
+        yc = 330 + idx * 22
+        col = "#b91c1c" if idx == 5 else "#1e293b"
+        lines.append(f'  <text x="482" y="{yc}" class="axis" style="font-size:6.8px;fill:{col}">{b}</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v13.9.0 (370-Exp Milestone): 371 experiments, 109 figures, 20 CSVs, 596 primary tests (387/393 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -10790,6 +10874,9 @@ def generate_figures() -> list[Path]:
     r366 = json.loads((RESULTS_DIR / "exp366_balneo_6th_layer_sub5slot_variant_anatomy.json").read_text(encoding="utf-8"))
     r367 = json.loads((RESULTS_DIR / "exp367_herbalA_95folios_5slot_shared_pairs_visual_vs_quire_control.json").read_text(encoding="utf-8"))
     r368 = json.loads((RESULTS_DIR / "exp368_7section_solstice_polarity_line_medial_only_confound_control.json").read_text(encoding="utf-8"))
+    r369 = json.loads((RESULTS_DIR / "exp369_5dial_entropy_allocation_vs_historical_schemas.json").read_text(encoding="utf-8"))
+    r370 = json.loads((RESULTS_DIR / "exp370_370exp_milestone_full_ms_226folio_5dial_anomaly_and_key_scanner.json").read_text(encoding="utf-8"))
+    r371 = json.loads((RESULTS_DIR / "exp371_f1r_rosettes_f85v2_and_f116v_5dial_decoding_profile.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -10900,6 +10987,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig106_exp360_362_360exp_milestone_5dial_orthogonality_decoder_and_sufficiency.svg", build_fig106_exp360_362(r360, r361, r362)),
         (FIGURES_DIR / "fig107_exp363_365_folio_6th_layer_f57v_wheel_and_7section_map.svg", build_fig107_exp363_365(r363, r364, r365)),
         (FIGURES_DIR / "fig108_exp366_368_balneo_allography_herbalA_quire_and_medial_solstice.svg", build_fig108_exp366_368(r366, r367, r368)),
+        (FIGURES_DIR / "fig109_exp369_371_370exp_milestone_schema_f57v_rank1_and_landmarks.svg", build_fig109_exp369_371(r369, r370, r371)),
     ]
     written = []
     for path, content in outputs:

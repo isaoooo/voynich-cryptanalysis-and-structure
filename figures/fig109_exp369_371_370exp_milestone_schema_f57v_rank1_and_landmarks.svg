@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 109 (370-Exp Milestone): 5-Dial Schema Distance Showdown (Exp369), 224-Folio Anomaly Scanner — f57v #1/224 (Exp370) &amp; Landmarks f1r/Rosettes/f66r/f116v (Exp371)">
+  <title>Figure 109 (370-Exp Milestone): 5-Dial Schema Distance Showdown (Exp369), 224-Folio Anomaly Scanner — f57v #1/224 (Exp370) &amp; Landmarks f1r/Rosettes/f66r/f116v (Exp371)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 109 (370-Exp Milestone) — 5-Dial Schema Fit (Exp369), f57v #1/224 Anomaly (Exp370) &amp; Landmark Profiles (Exp371)</text>
+  <text x="28" y="53" class="note">Exp369: #1 Medieval 5-Attr Pharmacopoeia Schema (d5D=1.93) beats Latin Macer (2.04), Apicius (2.48) &amp; Lullian (2.50/3.62); Exp370: Across all 224 folios, f57v ranks #1/224 most anomalous (9.23, P:NONE +6.6z); Exp371: f66r Margin vs Body splits +1.43 vs -0.80 (p=5.7e-11) &amp; Rosettes Rings vs Prose flip V:e (p=0.0013).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 5-Dial Information Budget: Closest Schema to MS 408 (Exp369)</text>
+  <text x="178.0" y="117" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">#1 Medieval 5-Attr Schema</text>
+  <rect x="186.0" y="108" width="58.0" height="9" rx="2" fill="#0d9488"/>
+  <text x="249.0" y="117" class="val" style="font-size:6.5px">d5D=1.93 (ind=91%, H=11.0b)</text>
+  <text x="178.0" y="140" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin Macer</text>
+  <rect x="186.0" y="131" width="61.1" height="9" rx="2" fill="#0284c7"/>
+  <text x="252.1" y="140" class="val" style="font-size:6.5px">d5D=2.04 (ind=46%, H=10.4b)</text>
+  <text x="178.0" y="163" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin Apicius</text>
+  <rect x="186.0" y="154" width="74.5" height="9" rx="2" fill="#64748b"/>
+  <text x="265.5" y="163" class="val" style="font-size:6.5px">d5D=2.48 (ind=41%, H=8.9b)</text>
+  <text x="178.0" y="186" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Soft Lullian Wheel</text>
+  <rect x="186.0" y="177" width="75.1" height="9" rx="2" fill="#64748b"/>
+  <text x="266.1" y="186" class="val" style="font-size:6.5px">d5D=2.50 (ind=91%, H=12.3b)</text>
+  <text x="178.0" y="209" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">OldItalian</text>
+  <rect x="186.0" y="200" width="86.9" height="9" rx="2" fill="#64748b"/>
+  <text x="277.9" y="209" class="val" style="font-size:6.5px">d5D=2.90 (ind=44%, H=9.4b)</text>
+  <text x="178.0" y="232" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Lullian 1305 4-Ring</text>
+  <rect x="186.0" y="223" width="108.5" height="9" rx="2" fill="#64748b"/>
+  <text x="299.5" y="232" class="val" style="font-size:6.5px">d5D=3.62 (ind=98%, H=13.4b)</text>
+  <text x="40" y="258" class="val" style="font-size:6.8px;fill:#0369a1">• Lower d5D = closer to MS 408 (H=9.40b, indep=67.6%, NMI=0.231).</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. 224-Folio 5-Dial Anomaly Scanner: f57v Ranks #1/224! (Exp370)</text>
+  <text x="532.0" y="117" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">#1 f57v</text>
+  <rect x="540.0" y="108" width="110.8" height="9" rx="2" fill="#dc2626"/>
+  <text x="655.8" y="117" class="val" style="font-size:6.5px">9.23 (C/?) | P:NONE(+6.6z), G:f(+3.3z)</text>
+  <text x="532.0" y="140" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">#2 f3r</text>
+  <rect x="540.0" y="131" width="94.7" height="9" rx="2" fill="#0284c7"/>
+  <text x="639.7" y="140" class="val" style="font-size:6.5px">7.89 (H/A) | S:m(+6.7z), S:or(+2.2z)</text>
+  <text x="532.0" y="163" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">#3 f4r</text>
+  <rect x="540.0" y="154" width="84.3" height="9" rx="2" fill="#0284c7"/>
+  <text x="629.3" y="163" class="val" style="font-size:6.5px">7.02 (H/A) | P:sh(+3.3z), S:aiin(+2.9z)</text>
+  <text x="532.0" y="186" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">#4 f41r</text>
+  <rect x="540.0" y="177" width="80.3" height="9" rx="2" fill="#0284c7"/>
+  <text x="625.3" y="186" class="val" style="font-size:6.5px">6.69 (H/B) | S:edy(+3.4z), G:k(+2.7z)</text>
+  <text x="532.0" y="209" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">#5 f65v</text>
+  <rect x="540.0" y="200" width="79.2" height="9" rx="2" fill="#0284c7"/>
+  <text x="624.2" y="209" class="val" style="font-size:6.5px">6.60 (H/?) | G:f(+4.0z), G:p(+3.1z)</text>
+  <text x="532.0" y="232" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">#6 f70v2</text>
+  <rect x="540.0" y="223" width="78.7" height="9" rx="2" fill="#0284c7"/>
+  <text x="623.7" y="232" class="val" style="font-size:6.5px">6.56 (Z/?) | G:t(+3.2z), P:o(+2.5z)</text>
+  <text x="482" y="258" class="axis" style="font-size:6.7px;fill:#475569">Ordinary prose mean=4.59 | f1r=#190/224 (3.59) | f66r=#192/224 (3.56).</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Same-Page Dissociations: f66r &amp; Rosettes Foldout (Exp371)</text>
+  <text x="125" y="330" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f66r Margin (51t)</text>
+  <rect x="192.0" y="321" width="60.1" height="9" rx="2" fill="#d97706"/>
+  <text x="260" y="330" class="val" style="font-size:6.4px">Herbal-A | LLR=+1.432 (Warm/Pre)</text>
+  <text x="125" y="354" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f66r Body (294t)</text>
+  <rect x="158.5" y="345" width="33.5" height="9" rx="2" fill="#2563eb"/>
+  <text x="260" y="354" class="val" style="font-size:6.4px">Q20-Rec  | LLR=-0.799 (p=5.7e-11 ***)</text>
+  <text x="125" y="378" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f1r Opening (208t)</text>
+  <rect x="192.0" y="369" width="22.2" height="9" rx="2" fill="#0d9488"/>
+  <text x="260" y="378" class="val" style="font-size:6.4px">Herbal-A | LLR=+0.529 (z=+0.85 normal)</text>
+  <text x="125" y="402" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Rosettes Prose (1655t)</text>
+  <rect x="192.0" y="393" width="6.0" height="9" rx="2" fill="#64748b"/>
+  <text x="260" y="402" class="val" style="font-size:6.4px">Q20-Rec  | Va=20.06% Ve=16.92%</text>
+  <text x="125" y="426" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Rosettes Rings (187t)</text>
+  <rect x="186.0" y="417" width="6.0" height="9" rx="2" fill="#6366f1"/>
+  <text x="260" y="426" class="val" style="font-size:6.4px">Q20-Rec  | Va=16.58% Ve=29.95% (p=0.0013 **)</text>
+  <line x1="192.0" y1="316" x2="192.0" y2="442" stroke="#94a3b8" stroke-dasharray="2,2"/>
+  <text x="40" y="462" class="val" style="font-size:6.7px;fill:#b91c1c">• f66r Margin (+1.43) vs Body (-0.80) = +2.23 LLR split on the exact same page!</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. 370-Experiment Milestone: Complete 5-Dial Architecture</text>
+  <text x="482" y="330" class="axis" style="font-size:6.8px;fill:#1e293b">1. Word Unit: 5-Dial Tuple (P|G|V|RF|S) is 100% causally sufficient (Exp362-366).</text>
+  <text x="482" y="352" class="axis" style="font-size:6.8px;fill:#1e293b">2. Orthogonality: 67.6% independent (1.6x freer than Latin; #1 5-Attr Schema).</text>
+  <text x="482" y="374" class="axis" style="font-size:6.8px;fill:#1e293b">3. Blind 4-Task Decoder: 100% 3-Domain (66/66), 100% Zodiac (12/12), 0.938 Zone.</text>
+  <text x="482" y="396" class="axis" style="font-size:6.8px;fill:#1e293b">4. Key Page: f57v ranks #1/224 most anomalous folio (9.23, P:NONE +6.6z).</text>
+  <text x="482" y="418" class="axis" style="font-size:6.8px;fill:#1e293b">5. Same-Page Splits: Zodiac Lz vs Ring (p=3.5e-12) &amp; f66r Margin vs Body (p=5.7e-11).</text>
+  <text x="482" y="440" class="axis" style="font-size:6.8px;fill:#b91c1c">6. Honest Frontier: 0 historical plaintext words claimed — awaiting external crib.</text>
+  <text x="28" y="498" class="note">v13.9.0 (370-Exp Milestone): 371 experiments, 109 figures, 20 CSVs, 596 primary tests (387/393 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>
+</svg>

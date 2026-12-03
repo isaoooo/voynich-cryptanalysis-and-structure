@@ -1,0 +1,102 @@
+{
+  "experiment": "Exp371",
+  "partA_f1r_opening_folio_vs_herbalA": {
+    "f1r_profile": {
+      "n_tokens": 208,
+      "predicted_domain": "Herbal-A",
+      "domain_loglik_per_tok": {
+        "Herbal-A": -9.5761,
+        "Balneo": -10.438,
+        "Q20-Recipes": -10.1131
+      },
+      "zodiac_pre_minus_post_llr": 0.5286,
+      "Va_pct": 17.31,
+      "Ve_pct": 12.5,
+      "Gp_pct": 5.29
+    },
+    "other_herbalA_mean_zod_llr": 0.2082,
+    "f1r_zod_llr_zscore": 0.85,
+    "other_herbalA_mean_Gp_pct": 3.56,
+    "f1r_Gp_zscore": 0.69
+  },
+  "partB_rosettes_f85_f86_foldout": {
+    "by_locus": {
+      "Prose": {
+        "n_tokens": 1655,
+        "predicted_domain": "Q20-Recipes",
+        "domain_loglik_per_tok": {
+          "Herbal-A": -10.6031,
+          "Balneo": -10.3798,
+          "Q20-Recipes": -9.9205
+        },
+        "zodiac_pre_minus_post_llr": 0.0098,
+        "Va_pct": 20.06,
+        "Ve_pct": 16.92,
+        "Gp_pct": 5.86
+      },
+      "Rings": {
+        "n_tokens": 187,
+        "predicted_domain": "Q20-Recipes",
+        "domain_loglik_per_tok": {
+          "Herbal-A": -10.7063,
+          "Balneo": -10.6595,
+          "Q20-Recipes": -9.9609
+        },
+        "zodiac_pre_minus_post_llr": -0.0642,
+        "Va_pct": 16.58,
+        "Ve_pct": 29.95,
+        "Gp_pct": 10.16
+      }
+    },
+    "rings_vs_prose_Va_Ve_OR": 0.467,
+    "rings_vs_prose_Va_Ve_fisher_p": 0.0012711313540299544
+  },
+  "partC_f66r_and_f116v": {
+    "f66r_by_locus": {
+      "Margin_Labels": {
+        "n_tokens": 51,
+        "predicted_domain": "Herbal-A",
+        "domain_loglik_per_tok": {
+          "Herbal-A": -9.575,
+          "Balneo": -10.5982,
+          "Q20-Recipes": -10.2106
+        },
+        "zodiac_pre_minus_post_llr": 1.4321,
+        "Va_pct": 21.57,
+        "Ve_pct": 9.8,
+        "Gp_pct": 1.96
+      },
+      "Body_Prose": {
+        "n_tokens": 294,
+        "predicted_domain": "Q20-Recipes",
+        "domain_loglik_per_tok": {
+          "Herbal-A": -10.8135,
+          "Balneo": -10.481,
+          "Q20-Recipes": -10.0409
+        },
+        "zodiac_pre_minus_post_llr": -0.7987,
+        "Va_pct": 17.69,
+        "Ve_pct": 30.61,
+        "Gp_pct": 4.42
+      }
+    },
+    "f66r_margin_gt_body_zod_llr_mw_p": 5.7477190205480244e-11,
+    "f116v_profile": {
+      "n_tokens": 2,
+      "predicted_domain": "Q20-Recipes",
+      "domain_loglik_per_tok": {
+        "Herbal-A": -9.6774,
+        "Balneo": -9.3685,
+        "Q20-Recipes": -9.1002
+      },
+      "zodiac_pre_minus_post_llr": -1.1784,
+      "Va_pct": 0.0,
+      "Ve_pct": 50.0,
+      "Gp_pct": 0.0,
+      "words": [
+        "oror",
+        "sheey"
+      ]
+    }
+  }
+}

@@ -1659,3 +1659,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Removing **100% of Line-Final and Line-Initial tokens**, the 7-section Solstice Polarity **STRENGTHENS from `KW = 94.41` to `KW = 99.80 (p = 2.77e-19)`** (`Herbal-A > Balneo p = 4.89e-11`, identical ordering: Herbal-A `+0.128`, Cosmo `+0.121` ... Astro `-0.816`, Balneo `-0.931`) and survives line-length residualization (`KW = 72.78, p = 1.10e-13`).
 
 ![Figure 108 — Balneo Micro-Allography, Herbal-A Quire Proximity & Line-Medial-Only Solstice Axis](../figures/fig108_exp366_368_balneo_allography_herbalA_quire_and_medial_solstice.svg)
+
+
+## Section 108: 370-Experiment Milestone — 5-Dial Schema Fit, 224-Folio Anomaly Scanner (`f57v #1`) & Landmark Dissociations (`exp369`–`exp371`, `v13.9.0`)
+
+- **Experiment 369 — 5-Dial Information-Budget Distance Across 6 Historical/Formal Schemas (`src/exp369_5dial_entropy_allocation_vs_historical_schemas.py`)**:
+  - In 5D standardized `(H_joint, Indep_Ratio, Mean_NMI, Max_Pair_MI, Min_Dial_H)` space, **`#1 Medieval 5-Attr Pharmacopoeia Schema` (`d5D = 1.934`)** sits closest to MS 408 (`9.40b, 67.6%, NMI 0.231`), ahead of Natural Latin *Macer* (`2.036`), *Apicius* (`2.482`), Soft Lullian (`2.502`), Old Italian (`2.898`), and Hard Lullian (`3.617`).
+- **Experiment 370 — 370-Experiment Milestone: 224-Folio 5-Dial Anomaly & Key-Page Scanner (`src/exp370_370exp_milestone_full_ms_226folio_5dial_anomaly_and_key_scanner.py`)**:
+  - Scanning all `224` folios (`>= 10` tokens) in 22D 5-dial space automatically ranks **`f57v` `#1 / 224` most anomalous folio in MS 408 (`anom = 9.23`, `P:NONE +6.6z`, `G:f +3.3z`)**, while `f1r` (`#190/224, 3.59`) and `f66r` (`#192/224, 3.56`) sit inside ordinary prose (`mean = 4.59`).
+- **Experiment 371 — Deep 5-Dial Structural Profiling of `f1r`, Rosettes (`f85–f86`), `f66r` & `f116v` (`src/exp371_f1r_rosettes_f85v2_and_f116v_5dial_decoding_profile.py`)**:
+  - **`f66r` Same-Page Split**: `Margin_Labels` (`n = 51`) decodes as **Herbal-A / Warm (`Zod LLR = +1.432`)**, whereas `Body_Prose` (`n = 294`) decodes as **Q20-Recipes / Cold (`Zod LLR = -0.799`, `MW p = 5.75e-11`)**!
+  - **Rosettes (`f85–f86`)**: Circular `Rings` (`n = 187`) surge `V:e` to `29.95%` vs `Prose` (`n = 1,655`) `16.92%` (`OR = 0.467, p = 0.00127`); `f1r` (`n = 208`) is standard Herbal-A (`z = +0.85`); `f116v` (`oror`, `sheey`) maps to Q20-Recipes (`-1.178`).
+
+![Figure 109 — 370-Exp Milestone: Schema Fit, f57v #1/224 Anomaly & Landmarks](../figures/fig109_exp369_371_370exp_milestone_schema_f57v_rank1_and_landmarks.svg)
