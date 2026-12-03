@@ -258,6 +258,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r284 = load("exp284_suffix_classifier_topic_and_label_anatomy.json")
     r285 = load("exp285_same_root_minimal_pair_classifier_grammar.json")
     r286 = load("exp286_prefix_x_suffix_taxonomic_hierarchy_and_block_code.json")
+    r287 = load("exp287_block1_operator_and_block0_object_process_grammar.json")
+    r288 = load("exp288_routeA_astronomical_zodiac_f57v_f116v_anchor_hunt.json")
+    r289 = load("exp289_routeB_historical_taxonomic_and_multilingual_crib_propagation.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -686,6 +689,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp285_same_root_label_vs_prose_chi2", "positive_claim", max(float(r285["headline_metrics"]["same_root_label_vs_prose_p"]), 1e-300)),
         ("exp285_same_root_edy_before_aiin_freq_ctrl", "positive_claim", float(r285["headline_metrics"]["top_order_p"])),
         ("exp286_prefix_x_suffix_144cell_odd_even_spearman", "positive_claim", float(r286["headline_metrics"]["ms408_144cell_odd_even_pmi_p"])),
+        ("exp287_block0_block1_4x4_transition_chi2", "positive_claim", max(float(r287["headline_metrics"]["class_4x4_transition_p"]), 1e-300)),
+        ("exp287_obj_proc_bipartite_odd_even_pmi_spearman", "positive_claim", float(r287["headline_metrics"]["obj_proc_bipartite_odd_even_pmi_p"])),
+        ("exp288_zodiac_suffix_vs_4elements_null_check", "null_result", float(r288["headline_metrics"]["zodiac_suffix_vs_4Elements_p"])),
+        ("exp288_f57v_ring3_zodiac_init_enrichment_chi2", "positive_claim", float(r288["headline_metrics"]["f57v_ring3_zodiac_vs_body_p"])),
+        ("exp289_ms408_vs_latin_k10_prop_null_check", "null_result", float(r289["headline_metrics"]["ms408_vs_latin_prop_p"])),
+        ("exp289_ms408_vs_shennong_k10_prop_perm", "positive_claim", float(r289["headline_metrics"]["ms408_vs_chinese_prop_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

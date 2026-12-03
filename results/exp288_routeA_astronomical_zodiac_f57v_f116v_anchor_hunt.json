@@ -1,0 +1,176 @@
+{
+  "experiment": "Exp288_RouteA_Astronomical_Zodiac_f57v_f116v_Anchor_Hunt",
+  "A1_zodiac_external_ground_truth_tests": {
+    "suffix_vs_4Elements": {
+      "obs_same_minus_diff": 0.0153,
+      "z": 1.26,
+      "p": 0.11544
+    },
+    "suffix_vs_2Polarities": {
+      "obs_same_minus_diff": 0.0045,
+      "z": 0.54,
+      "p": 0.26737
+    },
+    "suffix_vs_4Seasons": {
+      "obs_same_minus_diff": 0.0096,
+      "z": 0.83,
+      "p": 0.2069
+    },
+    "prefix_vs_4Elements": {
+      "obs_same_minus_diff": -0.0048,
+      "z": -1.14,
+      "p": 0.87306
+    },
+    "prefix_vs_2Polarities": {
+      "obs_same_minus_diff": 0.0039,
+      "z": 1.49,
+      "p": 0.07696
+    },
+    "prefix_vs_4Seasons": {
+      "obs_same_minus_diff": 0.0062,
+      "z": 1.23,
+      "p": 0.12244
+    }
+  },
+  "A1_ring_ordinal_len_trend": {
+    "n_labels": 294,
+    "spearman_r": -0.1184,
+    "p": 0.0425
+  },
+  "A2_f57v_ring3_glyph_coverage": {
+    "zodiac_init_share_pct": 77.77,
+    "body_init_share_pct": 66.66,
+    "chi2": 69.24,
+    "p": 8.711011958228268e-17
+  },
+  "A3_f116v_bridge_dossier": {
+    "sheey": {
+      "total_occurrences": 149,
+      "prefix": "sh",
+      "stage2_root": "he",
+      "suffix": "ey",
+      "sections": {
+        "H": 26,
+        "S": 53,
+        "A": 1,
+        "C": 10,
+        "Z": 1,
+        "B": 28,
+        "T": 12,
+        "P": 18
+      },
+      "loci": {
+        "PROSE": 144,
+        "LABEL": 2,
+        "RING": 3
+      },
+      "mean_rel_pos": 0.435,
+      "top_left_neighbors": [
+        [
+          "ol",
+          11
+        ],
+        [
+          "qokain",
+          4
+        ],
+        [
+          "chor",
+          3
+        ],
+        [
+          "aiin",
+          3
+        ],
+        [
+          "qol",
+          3
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "qokain",
+          6
+        ],
+        [
+          "qokey",
+          4
+        ],
+        [
+          "qokaiin",
+          4
+        ],
+        [
+          "daiin",
+          3
+        ],
+        [
+          "or",
+          3
+        ]
+      ]
+    },
+    "oror": {
+      "total_occurrences": 7,
+      "prefix": "o",
+      "stage2_root": "of",
+      "suffix": "or",
+      "sections": {
+        "B": 3,
+        "P": 1,
+        "S": 2,
+        "T": 1
+      },
+      "loci": {
+        "PROSE": 5,
+        "LABEL": 2
+      },
+      "mean_rel_pos": 0.767,
+      "top_left_neighbors": [
+        [
+          "okeedy",
+          1
+        ],
+        [
+          "ar",
+          1
+        ],
+        [
+          "korol",
+          1
+        ],
+        [
+          "okchedy",
+          1
+        ],
+        [
+          "olchey",
+          1
+        ]
+      ],
+      "top_right_neighbors": [
+        [
+          "okedy",
+          1
+        ],
+        [
+          "sheey",
+          1
+        ]
+      ]
+    }
+  },
+  "headline_metrics": {
+    "best_zodiac_ground_truth_test": "prefix_vs_2Polarities",
+    "best_zodiac_z": 1.49,
+    "best_zodiac_p": 0.07696,
+    "zodiac_suffix_vs_4Elements_p": 0.11544,
+    "zodiac_suffix_vs_4Seasons_p": 0.2069,
+    "zodiac_ring_ordinal_len_p": 0.0425,
+    "f57v_ring3_zodiac_vs_body_p": 8.711011958228268e-17,
+    "f116v_sheey_total_n": 149,
+    "f116v_oror_total_n": 7,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Route A External Ground-Truth Audit: On the 12 physically anchored Zodiac folios, best external astrological signal is prefix_vs_2Polarities (z=+1.49, p=0.0770); f57v Ring-3's 12 glyphs cover 77.8% of Zodiac initials vs. 66.7% body (chi2=69.2, p=8.71e-17); and f116v's embedded Voynichese words map to 'sheey' (n=149, Block-0 Process/Prose, pos=0.435) and 'oror' (n=7, Object/Nominal -or, pos=0.767)."
+}

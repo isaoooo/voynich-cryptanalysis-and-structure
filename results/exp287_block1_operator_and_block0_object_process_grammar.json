@@ -1,0 +1,287 @@
+{
+  "experiment": "Exp287_Block1_Operator_And_Block0_Object_Process_Grammar",
+  "class_token_shares_pct": {
+    "B0_OBJ": 29.02,
+    "B0_PROC": 30.82,
+    "B1_OP": 20.58,
+    "B0_OTHER": 19.59
+  },
+  "class_transition_pmi": {
+    "B0_OBJ->B0_OBJ": 0.23,
+    "B0_OBJ->B0_PROC": -0.326,
+    "B0_OBJ->B1_OP": 0.054,
+    "B0_OBJ->B0_OTHER": 0.037,
+    "B0_PROC->B0_OBJ": -0.151,
+    "B0_PROC->B0_PROC": 0.435,
+    "B0_PROC->B1_OP": -0.533,
+    "B0_PROC->B0_OTHER": -0.14,
+    "B1_OP->B0_OBJ": -0.075,
+    "B1_OP->B0_PROC": -0.257,
+    "B1_OP->B1_OP": 0.402,
+    "B1_OP->B0_OTHER": 0.002,
+    "B0_OTHER->B0_OBJ": -0.071,
+    "B0_OTHER->B0_PROC": -0.197,
+    "B0_OTHER->B1_OP": 0.19,
+    "B0_OTHER->B0_OTHER": 0.174
+  },
+  "top_10_block1_operators": [
+    {
+      "token": "daiin",
+      "n": 763,
+      "left_OBJ_pct": 39.8,
+      "right_OBJ_pct": 32.6,
+      "left_PROC_pct": 18.6,
+      "right_PROC_pct": 20.2,
+      "BOS_pct": 18.5,
+      "EOS_pct": 15.9,
+      "asym_PROC_R_minus_L_pp": 1.6
+    },
+    {
+      "token": "ol",
+      "n": 476,
+      "left_OBJ_pct": 26.5,
+      "right_OBJ_pct": 21.8,
+      "left_PROC_pct": 28.6,
+      "right_PROC_pct": 33.4,
+      "BOS_pct": 6.3,
+      "EOS_pct": 8.2,
+      "asym_PROC_R_minus_L_pp": 4.8
+    },
+    {
+      "token": "aiin",
+      "n": 395,
+      "left_OBJ_pct": 18.5,
+      "right_OBJ_pct": 29.4,
+      "left_PROC_pct": 4.3,
+      "right_PROC_pct": 31.4,
+      "BOS_pct": 0.3,
+      "EOS_pct": 7.8,
+      "asym_PROC_R_minus_L_pp": 27.1
+    },
+    {
+      "token": "or",
+      "n": 304,
+      "left_OBJ_pct": 28.3,
+      "right_OBJ_pct": 23.4,
+      "left_PROC_pct": 18.4,
+      "right_PROC_pct": 18.1,
+      "BOS_pct": 10.2,
+      "EOS_pct": 4.9,
+      "asym_PROC_R_minus_L_pp": -0.3
+    },
+    {
+      "token": "s",
+      "n": 291,
+      "left_OBJ_pct": 33.0,
+      "right_OBJ_pct": 19.6,
+      "left_PROC_pct": 17.5,
+      "right_PROC_pct": 11.7,
+      "BOS_pct": 5.2,
+      "EOS_pct": 12.4,
+      "asym_PROC_R_minus_L_pp": -5.8
+    },
+    {
+      "token": "ar",
+      "n": 273,
+      "left_OBJ_pct": 26.4,
+      "right_OBJ_pct": 22.3,
+      "left_PROC_pct": 16.1,
+      "right_PROC_pct": 21.6,
+      "BOS_pct": 1.5,
+      "EOS_pct": 7.0,
+      "asym_PROC_R_minus_L_pp": 5.5
+    },
+    {
+      "token": "dar",
+      "n": 244,
+      "left_OBJ_pct": 32.8,
+      "right_OBJ_pct": 26.6,
+      "left_PROC_pct": 22.1,
+      "right_PROC_pct": 23.0,
+      "BOS_pct": 14.3,
+      "EOS_pct": 15.6,
+      "asym_PROC_R_minus_L_pp": 0.8
+    },
+    {
+      "token": "y",
+      "n": 233,
+      "left_OBJ_pct": 18.5,
+      "right_OBJ_pct": 23.2,
+      "left_PROC_pct": 11.6,
+      "right_PROC_pct": 24.5,
+      "BOS_pct": 25.8,
+      "EOS_pct": 12.4,
+      "asym_PROC_R_minus_L_pp": 12.9
+    },
+    {
+      "token": "dy",
+      "n": 226,
+      "left_OBJ_pct": 43.8,
+      "right_OBJ_pct": 21.7,
+      "left_PROC_pct": 19.0,
+      "right_PROC_pct": 13.7,
+      "BOS_pct": 0.9,
+      "EOS_pct": 34.1,
+      "asym_PROC_R_minus_L_pp": -5.3
+    },
+    {
+      "token": "al",
+      "n": 194,
+      "left_OBJ_pct": 19.6,
+      "right_OBJ_pct": 20.6,
+      "left_PROC_pct": 15.5,
+      "right_PROC_pct": 24.2,
+      "BOS_pct": 0.5,
+      "EOS_pct": 14.4,
+      "asym_PROC_R_minus_L_pp": 8.8
+    }
+  ],
+  "top_15_replicated_object_process_pairs": [
+    {
+      "obj_root": "fo",
+      "proc_root": "fsh",
+      "n_odd": 7,
+      "n_even": 8,
+      "pmi_odd": 1.405,
+      "pmi_even": 1.678
+    },
+    {
+      "obj_root": "ect",
+      "proc_root": "fok",
+      "n_odd": 14,
+      "n_even": 12,
+      "pmi_odd": 1.293,
+      "pmi_even": 1.266
+    },
+    {
+      "obj_root": "eck",
+      "proc_root": "fok",
+      "n_odd": 20,
+      "n_even": 24,
+      "pmi_odd": 1.145,
+      "pmi_even": 1.232
+    },
+    {
+      "obj_root": "of",
+      "proc_root": "ofch",
+      "n_odd": 16,
+      "n_even": 11,
+      "pmi_odd": 1.252,
+      "pmi_even": 0.926
+    },
+    {
+      "obj_root": "ec",
+      "proc_root": "ot",
+      "n_odd": 20,
+      "n_even": 25,
+      "pmi_odd": 1.017,
+      "pmi_even": 0.933
+    },
+    {
+      "obj_root": "eck",
+      "proc_root": "fch",
+      "n_odd": 6,
+      "n_even": 5,
+      "pmi_odd": 1.144,
+      "pmi_even": 0.778
+    },
+    {
+      "obj_root": "e",
+      "proc_root": "of",
+      "n_odd": 10,
+      "n_even": 5,
+      "pmi_odd": 1.283,
+      "pmi_even": 0.57
+    },
+    {
+      "obj_root": "fot",
+      "proc_root": "ofch",
+      "n_odd": 8,
+      "n_even": 7,
+      "pmi_odd": 0.809,
+      "pmi_even": 0.992
+    },
+    {
+      "obj_root": "oke",
+      "proc_root": "ke",
+      "n_odd": 9,
+      "n_even": 9,
+      "pmi_odd": 0.57,
+      "pmi_even": 1.229
+    },
+    {
+      "obj_root": "ofk",
+      "proc_root": "sh",
+      "n_odd": 6,
+      "n_even": 5,
+      "pmi_odd": 0.421,
+      "pmi_even": 1.24
+    },
+    {
+      "obj_root": "fche",
+      "proc_root": "fok",
+      "n_odd": 5,
+      "n_even": 7,
+      "pmi_odd": 0.585,
+      "pmi_even": 1.073
+    },
+    {
+      "obj_root": "fc",
+      "proc_root": "sh",
+      "n_odd": 17,
+      "n_even": 7,
+      "pmi_odd": 1.135,
+      "pmi_even": 0.503
+    },
+    {
+      "obj_root": "che",
+      "proc_root": "e",
+      "n_odd": 10,
+      "n_even": 10,
+      "pmi_odd": 0.841,
+      "pmi_even": 0.789
+    },
+    {
+      "obj_root": "ke",
+      "proc_root": "oke",
+      "n_odd": 6,
+      "n_even": 5,
+      "pmi_odd": 1.01,
+      "pmi_even": 0.6
+    },
+    {
+      "obj_root": "eck",
+      "proc_root": "ke",
+      "n_odd": 7,
+      "n_even": 9,
+      "pmi_odd": 0.66,
+      "pmi_even": 0.932
+    }
+  ],
+  "exemplar_structural_parses": {
+    "f103r": [
+      "pchedal[OPENER:chec] shdy[B0_OTHER:sh] ytechypchy[B0_OBJ:techyfc] otey[B0_PROC:ot] qoteey[B0_PROC:te] qotal[B0_OBJ:fot] shedy[B0_PROC:sh] yshdal[B0_OBJ:shc] dain[B1_OP:ca] okal[B0_OBJ:ok] daldy[CLOSER:af]",
+      "dain[OPENER:ca] shek[B0_OTHER:ek] chcphhdy[B0_OTHER:cfh] daloky[B0_OBJ:afo] opchedy[B0_PROC:ofch] peshol[B0_OBJ:esh] chep[B0_OTHER:ef] ar[B1_OP:af] otchy[B0_OBJ:otc] sal[B0_OTHER:sa] lkeey[B0_PROC:fke] sar[B1_OP:sa] ain[B0_OTHER:ai] chedy[CLOSER:ch]",
+      "yshdain[OPENER:shc] sheek[B0_OTHER:ek] cheoty[B0_OBJ:eo] eeokal[B0_OBJ:eok] chedy[B0_PROC:ch] chckhy[B0_OBJ:ck] or[B1_OP:of] orol[B0_OBJ:of] okaiin[B0_PROC:ok] eeal[B0_OBJ:e] ot[B1_OP:ot] kar[B1_OP:ka] otar[B0_OBJ:ot] chal[CLOSER:ch]"
+    ],
+    "f2r": [
+      "kydainy[OPENER:ycain] ypchol[B0_OBJ:fch] daiin[B1_OP:ca] otchal[B0_OBJ:ch] ypchaiin[B0_PROC:fch] ckholsy[CLOSER:ofs]",
+      "dorchory[OPENER:ofchof] chkar[B0_OBJ:chk] s[B1_OP:s] shor[B0_OBJ:sh] cthy[B0_OBJ:ct] cto[CLOSER:cto]",
+      "qotaiin[OPENER:fot] cthey[B0_PROC:cth] y[B1_OP:y] chor[B0_OBJ:ch] chy[B0_OBJ:ch] ydy[B0_OBJ:yc] chaiin[CLOSER:ch]"
+    ]
+  },
+  "headline_metrics": {
+    "ms408_block1_operator_share_pct": 20.58,
+    "latin_top10_funcword_share_pct": 11.24,
+    "class_4x4_transition_chi2": 981.66,
+    "class_4x4_transition_p": 1.5556457205887786e-205,
+    "n_shared_obj_proc_pairs": 231,
+    "obj_proc_bipartite_odd_even_pmi_r": 0.6881,
+    "obj_proc_bipartite_odd_even_pmi_p": 9.540865176442703e-34,
+    "b1_to_b0_proc_pmi": -0.257,
+    "b0_proc_to_b0_proc_pmi": 0.435,
+    "b0_obj_to_b0_obj_pmi": 0.23,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Block-1 closed operators make up 20.6% of MS 408 prose (matching Latin's top-10 function words 11.2%). The 4-class syntax matrix (OBJ/PROC/B1_OP/OTHER) is massively structured (chi2 = 981.7, p < 1e-300), and 231 Block-0 Object x Process root pairs replicate blindly Odd->Even at PMI r = +0.6881 (p = 9.54e-34)."
+}

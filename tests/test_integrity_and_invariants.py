@@ -299,6 +299,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig79_exp278_280_suffix_allomorphs_botanical_cribs_and_3way_verdict.svg",
             "figures/fig80_exp281_283_taxonomic_factorability_grid_and_suffix_classifiers.svg",
             "figures/fig81_exp284_286_suffix_anatomy_minimal_pairs_and_2block_code.svg",
+            "figures/fig82_exp287_289_block_grammar_routeA_astro_and_routeB_propagation.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -386,6 +387,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig79_exp278_280_suffix_allomorphs_botanical_cribs_and_3way_verdict.svg",
             "figures/fig80_exp281_283_taxonomic_factorability_grid_and_suffix_classifiers.svg",
             "figures/fig81_exp284_286_suffix_anatomy_minimal_pairs_and_2block_code.svg",
+            "figures/fig82_exp287_289_block_grammar_routeA_astro_and_routeB_propagation.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1351,6 +1353,12 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r285["headline_metrics"]["same_root_label_vs_prose_chi2"], 100.0)
         r286 = json.loads((ROOT / "results/exp286_prefix_x_suffix_taxonomic_hierarchy_and_block_code.json").read_text(encoding="utf-8"))
         self.assertGreater(r286["headline_metrics"]["ms408_block_purity_2cluster"], 0.90)
+        r287 = json.loads((ROOT / "results/exp287_block1_operator_and_block0_object_process_grammar.json").read_text(encoding="utf-8"))
+        self.assertGreater(r287["headline_metrics"]["obj_proc_bipartite_odd_even_pmi_r"], 0.60)
+        r288 = json.loads((ROOT / "results/exp288_routeA_astronomical_zodiac_f57v_f116v_anchor_hunt.json").read_text(encoding="utf-8"))
+        self.assertGreater(r288["A2_f57v_ring3_glyph_coverage"]["chi2"], 50.0)
+        r289 = json.loads((ROOT / "results/exp289_routeB_historical_taxonomic_and_multilingual_crib_propagation.json").read_text(encoding="utf-8"))
+        self.assertGreater(r289["headline_metrics"]["posctrl_ms408_z"], 7.0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

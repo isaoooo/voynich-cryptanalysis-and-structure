@@ -1,0 +1,62 @@
+{
+  "experiment": "Exp289_RouteB_Historical_Taxonomic_And_Multilingual_Crib_Propagation",
+  "B1_llullian_cartesian_fill_comparison": {
+    "llullian_ars_brevis_theoretical_fill_pct": 100.0,
+    "ms408_12x12_non_forbidden_fill_pct": 92.56,
+    "latin_celsus_12x12_non_forbidden_fill_pct": 78.95
+  },
+  "B2_zero_leakage_anchored_propagation_k10_to_40": {
+    "PosCtrl1_MS408_Odd_to_Even": {
+      "unanchored_internal_r": 0.7282,
+      "null_mean_r": 0.0033,
+      "z": 9.88,
+      "p": 0.002,
+      "exact_top1_acc": 0.425
+    },
+    "PosCtrl2_Celsus_Odd_to_Even": {
+      "unanchored_internal_r": 0.1842,
+      "null_mean_r": -0.0011,
+      "z": 4.66,
+      "p": 0.002,
+      "exact_top1_acc": 0.125
+    },
+    "MS408_Even_vs_Medieval_Latin": {
+      "unanchored_internal_r": 0.0841,
+      "null_mean_r": 0.0007,
+      "z": 1.61,
+      "p": 0.06786,
+      "exact_top1_acc": null
+    },
+    "MS408_Even_vs_Old_Italian": {
+      "unanchored_internal_r": 0.0839,
+      "null_mean_r": 0.0013,
+      "z": 2.01,
+      "p": 0.03194,
+      "exact_top1_acc": null
+    },
+    "MS408_Even_vs_Classical_Chinese": {
+      "unanchored_internal_r": 0.4839,
+      "null_mean_r": -0.0032,
+      "z": 8.49,
+      "p": 0.002,
+      "exact_top1_acc": null
+    }
+  },
+  "headline_metrics": {
+    "posctrl_ms408_z": 9.88,
+    "posctrl_ms408_top1": 0.425,
+    "posctrl_latin_z": 4.66,
+    "posctrl_latin_top1": 0.125,
+    "ms408_vs_latin_prop_z": 1.61,
+    "ms408_vs_latin_prop_p": 0.06786,
+    "ms408_vs_italian_prop_z": 2.01,
+    "ms408_vs_italian_prop_p": 0.03194,
+    "ms408_vs_chinese_prop_z": 8.49,
+    "ms408_vs_chinese_prop_p": 0.002,
+    "best_target_language": "Classical_Chinese_Shennong",
+    "best_target_z": 8.49,
+    "best_target_p": 0.002,
+    "claimed_historical_plaintext_words": 0
+  },
+  "verdict": "Zero-leakage k=10->40 anchor propagation succeeds strongly on self-split Positive Controls (MS 408 Odd->Even z=+9.88, Top-1=42.5%; Latin Celsus z=+4.66, Top-1=12.5%), whereas cross-lingual rank-10 propagation on blind MS 408 Even scores best on Classical_Chinese_Shennong (z=+8.49, p=0.0020; Latin z=+1.61, Italian z=+2.01, Chinese z=+8.49) \u2014 confirming that rank-frequency anchors alone do not trigger a lexical avalanche without verified bilingual cribs."
+}
