@@ -198,6 +198,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r205 = load("exp205_hps_top25_visual_botanical_alignment.json")
     r206 = load("exp206_syllabic_ligature_decipherment_probe.json")
     r207 = load("exp207_galenic_humoral_antipmi_grid.json")
+    r209 = load("exp209_scribe1_opposition_spectral_dissection.json")
+    r210 = load("exp210_golden_pmi_hub_top15_dossier.json")
+    r211 = load("exp211_full_corpus_block_syllable_qap.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -508,6 +511,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp206_syllabic_zodiac_lofo_null", "null_result", float(r206["headline_metrics"]["ms408_syllabic_lofo_p"])),
         ("exp207_scribe1_herbal_anti_cooc_perm", "positive_claim", float(r207["headline_metrics"]["ms408_anti_cooc_p"])),
         ("exp207_scribe1_odd_even_phi_replication_spearman", "positive_claim", float(r207["headline_metrics"]["ms408_odd_even_phi_p"])),
+        ("exp209_scribe1_axis1_eig_perm", "positive_claim", float(r209["headline_metrics"]["axis1_eig_p"])),
+        ("exp209_scribe1_axis2_quire_indep_eig_perm", "positive_claim", float(r209["headline_metrics"]["axis2_eig_p"])),
+        ("exp209_scribe1_axis2_quire_kruskal_null", "null_result", float(r209["headline_metrics"]["axis2_quire_kruskal_p"])),
+        ("exp210_golden_pmi_hub_odd_even_perm", "positive_claim", float(r210["headline_metrics"]["blind_hub_odd_even_perm_p"])),
+        ("exp211_ms408_block_vs_latin_syl_exploratory", "exploratory", float(r211["headline_metrics"]["ms408_vs_latin_syl_p"])),
+        ("exp211_ms408_block_vs_italian_syl_null", "null_result", float(r211["headline_metrics"]["ms408_vs_italian_syl_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -273,6 +273,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig53_exp200_202_decipherment_qap_zodiac_cribs_and_hps_dossier.svg",
             "figures/fig54_exp203_205_zodiac_lofo_4cue_solver_and_hps_visual_audit.svg",
             "figures/fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg",
+            "figures/fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -334,6 +335,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig53_exp200_202_decipherment_qap_zodiac_cribs_and_hps_dossier.svg",
             "figures/fig54_exp203_205_zodiac_lofo_4cue_solver_and_hps_visual_audit.svg",
             "figures/fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg",
+            "figures/fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1101,6 +1103,12 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r207["headline_metrics"]["ms408_odd_even_phi_r"], 0.2)
         r208 = json.loads((ROOT / "results/exp208_multicue_crib_phase_transition.json").read_text(encoding="utf-8"))
         self.assertGreater(r208["headline_metrics"]["k15_pmihub_unanchored_top1_pct"], 50.0)
+        r209 = json.loads((ROOT / "results/exp209_scribe1_opposition_spectral_dissection.json").read_text(encoding="utf-8"))
+        self.assertGreater(r209["headline_metrics"]["axis2_eig_z"], 3.0)
+        r210 = json.loads((ROOT / "results/exp210_golden_pmi_hub_top15_dossier.json").read_text(encoding="utf-8"))
+        self.assertGreater(r210["headline_metrics"]["blind_hub_odd_even_r"], 0.5)
+        r211 = json.loads((ROOT / "results/exp211_full_corpus_block_syllable_qap.json").read_text(encoding="utf-8"))
+        self.assertGreater(r211["headline_metrics"]["posctrl_syllable_top1_pct"], 40.0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

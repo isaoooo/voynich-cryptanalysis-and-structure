@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 56: Scribe-1 Spectral Dissection (exp209), Golden PMI-Hub Top-15 Ledger (exp210), and Full-Corpus Block-vs-Syllable QAP (exp211)">
+  <title>Figure 56: Scribe-1 Spectral Dissection (exp209), Golden PMI-Hub Top-15 Ledger (exp210), and Full-Corpus Block-vs-Syllable QAP (exp211)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 56 — Scribe-1 Spectral Axes (exp209), Golden PMI-Hub Top-15 (exp210) &amp; 10k-Word Block-Syllable QAP (exp211)</text>
+  <text x="28" y="51" class="note">Axis 1 is quire-clustered (p=2.3e-5) while Axis 2 (z=+4.52) is quire-independent (p=0.244); Top-15 PMI hubs replicate blind (r=+0.692); PosCtrl syllable cipher hits 52.4% Top-1.</text>
+  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="84" class="subtitle">A. Scribe-1 Spectral Dissection: Quire vs. Semantics (exp209)</text>
+  <text x="150" y="114" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Axis 1 (Quire-Clust)</text>
+  <rect x="158" y="104" width="121.0" height="12" rx="2" fill="#2563eb"/>
+  <text x="285.0" y="114" class="val" style="font-size:7.5px">z=+14.0 (p=0.002 | Quire p=2.3e-5)</text>
+  <text x="150" y="144" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Axis 2 (Quire-FREE)</text>
+  <rect x="158" y="134" width="39.2" height="12" rx="2" fill="#059669"/>
+  <text x="203.2" y="144" class="val" style="font-size:7.5px">z=+4.5 (p=0.002 | Quire p=0.244!)</text>
+  <text x="150" y="174" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">Axis 3 (Secondary)</text>
+  <rect x="158" y="164" width="28.4" height="12" rx="2" fill="#7c3aed"/>
+  <text x="192.4" y="174" class="val" style="font-size:7.5px">z=+3.3 (p=0.004 | 3 sig axes)</text>
+  <line x1="38" y1="196" x2="440" y2="196" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="216" class="val" style="font-size:7.8px;fill:#059669">Axis 2 (Pure Plant Axis): [eo,otc,ee,os,qo] vs [ok,yt,ct,cth,ckh]</text>
+  <text x="40" y="236" class="axis" style="font-size:7.7px;fill:#1e293b">Blind Odd-&gt;Even Axis-1 loading |r|=0.8168 (p=2.2e-9).</text>
+  <text x="40" y="255" class="note" style="font-size:7.3px">Separates codicological sub-dialect (Axis 1) from cross-quire plant property (Axis 2).</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="300" class="subtitle">B. 10,000-Word EVA Block vs. Syllable QAP (exp211)</text>
+  <text x="148" y="332" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">PosCtrl Enc-Latin</text>
+  <rect x="156" y="322" width="117.7" height="12" rx="2" fill="#059669"/>
+  <text x="279.7" y="332" class="val" style="font-size:7.5px">z=+7.24 (Top-1: 52.4%, Top-5: 85.7%)</text>
+  <text x="148" y="364" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Lat Syl</text>
+  <rect x="156" y="354" width="33.6" height="12" rx="2" fill="#d97706"/>
+  <text x="195.6" y="364" class="val" style="font-size:7.5px">z=+2.07 (p=0.0319, modest)</text>
+  <text x="148" y="396" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">MS408 vs Ita Syl</text>
+  <rect x="156" y="386" width="6.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="168.0" y="396" class="val" style="font-size:7.5px">z=-0.96 (p=0.830 NULL)</text>
+  <line x1="38" y1="422" x2="440" y2="422" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="444" class="val" style="font-size:7.8px;fill:#0f172a">Not a simple 1-to-1 syllable cipher (+2.07 vs PosCtrl +7.24), yet favors Latin over Italian.</text>
+  <text x="40" y="464" class="note" style="font-size:7.3px">25x25 directed unit-transition PMI QAP with 500x permutation nulls.</text>
+  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="84" class="subtitle">C. MS 408 Golden PMI-Hub Top-15 Target Ledger (exp210)</text>
+  <text x="482" y="103" class="val" style="font-size:8.1px;fill:#059669">Blind Odd-&gt;Even Hub Centrality r=+0.6920 (p=0.00033)</text>
+  <text x="482" y="119" class="note" style="font-size:7.5px">Priority decipherment targets (Exp208: 15 hubs trigger 62.5% Top-1 / 100% Top-5 avalanche)</text>
+  <text x="482" y="148" class="val" style="font-size:8.3px;fill:#0f172a">#1 os</text>
+  <rect x="548" y="139" width="104.1" height="12" rx="2" fill="#2563eb"/>
+  <text x="658.1" y="148" class="val" style="font-size:7.6px;fill:#2563eb">deg=20.8 | HPS 91% (B 1%)</text>
+  <text x="482" y="161" class="axis" style="font-size:7.3px;fill:#475569">Forms (32): chos, shos, osaiin | nbrs: aii,ho,ko</text>
+  <text x="482" y="184" class="val" style="font-size:8.3px;fill:#0f172a">#2 ho</text>
+  <rect x="548" y="175" width="97.3" height="12" rx="2" fill="#2563eb"/>
+  <text x="651.4" y="184" class="val" style="font-size:7.6px;fill:#2563eb">deg=19.5 | HPS 92% (B 1%)</text>
+  <text x="482" y="197" class="axis" style="font-size:7.3px;fill:#475569">Forms (11): sho, shoky, shoiin | nbrs: cho,tc,os</text>
+  <text x="482" y="220" class="val" style="font-size:8.3px;fill:#0f172a">#3 eeo</text>
+  <rect x="548" y="211" width="95.7" height="12" rx="2" fill="#2563eb"/>
+  <text x="649.8" y="220" class="val" style="font-size:7.6px;fill:#2563eb">deg=19.1 | HPS 95% (B 1%)</text>
+  <text x="482" y="233" class="axis" style="font-size:7.3px;fill:#475569">Forms (24): cheeo, qokeeo, okeeo | nbrs: aii,oke,eed</text>
+  <text x="482" y="256" class="val" style="font-size:8.3px;fill:#0f172a">#4 kc</text>
+  <rect x="548" y="247" width="94.7" height="12" rx="2" fill="#2563eb"/>
+  <text x="648.7" y="256" class="val" style="font-size:7.6px;fill:#2563eb">deg=18.9 | HPS 93% (B 4%)</text>
+  <text x="482" y="269" class="axis" style="font-size:7.3px;fill:#475569">Forms (7): qokchy, kchy, ykchy | nbrs: tc,cho,ho</text>
+  <text x="482" y="292" class="val" style="font-size:8.3px;fill:#0f172a">#5 eo</text>
+  <rect x="548" y="283" width="92.7" height="12" rx="2" fill="#2563eb"/>
+  <text x="646.7" y="292" class="val" style="font-size:7.6px;fill:#2563eb">deg=18.5 | HPS 92% (B 2%)</text>
+  <text x="482" y="305" class="axis" style="font-size:7.3px;fill:#475569">Forms (43): cheo, sheo, cheom | nbrs: eod,os,sa</text>
+  <text x="482" y="328" class="val" style="font-size:8.3px;fill:#0f172a">#6 opch</text>
+  <rect x="548" y="319" width="87.2" height="12" rx="2" fill="#2563eb"/>
+  <text x="641.2" y="328" class="val" style="font-size:7.6px;fill:#2563eb">deg=17.4 | HPS 71% (B 15%)</text>
+  <text x="482" y="341" class="axis" style="font-size:7.3px;fill:#475569">Forms (19): opchedy, opchey, opchdy | nbrs: pch,aii,ar</text>
+  <text x="482" y="364" class="val" style="font-size:8.3px;fill:#0f172a">#7 tc</text>
+  <rect x="548" y="355" width="85.9" height="12" rx="2" fill="#2563eb"/>
+  <text x="639.9" y="364" class="val" style="font-size:7.6px;fill:#2563eb">deg=17.2 | HPS 93% (B 4%)</text>
+  <text x="482" y="377" class="axis" style="font-size:7.3px;fill:#475569">Forms (5): qotchy, tchy, ytchy | nbrs: kc,ho,ko</text>
+  <text x="482" y="400" class="val" style="font-size:8.3px;fill:#0f172a">#8 or</text>
+  <rect x="548" y="391" width="85.3" height="12" rx="2" fill="#2563eb"/>
+  <text x="639.4" y="400" class="val" style="font-size:7.6px;fill:#2563eb">deg=17.1 | HPS 77% (B 15%)</text>
+  <text x="482" y="413" class="axis" style="font-size:7.3px;fill:#475569">Forms (58): oraiin, orain, ory | nbrs: ko,aii,chk</text>
+  <line x1="480" y1="438" x2="882" y2="438" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="456" class="val" style="font-size:7.9px;fill:#059669">Top-3 Golden Hubs (os, ho, eeo) are 91-95% H+P+S (only 1% Balneo)!</text>
+  <text x="482" y="472" class="note" style="font-size:7.3px">#1 hub "os" also anchors Axis 2 Pole-Neg (Exp209) vs "ct" (phi=-0.28).</text>
+  <text x="28" y="505" class="note">Fig. 56: Spectral dissection isolates a quire-free plant axis (Axis 2) anchored by MS 408&apos;s #1 Golden PMI-Hub "os" (91% H+P+S).</text>
+</svg>

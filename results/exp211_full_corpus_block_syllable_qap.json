@@ -1,0 +1,33 @@
+{
+  "experiment": "Exp211_Full_Corpus_Block_vs_Syllable_Directed_QAP",
+  "k_units": 25,
+  "positive_control_syllable_encrypted_macer": {
+    "directed_transition_score": 0.3523,
+    "null_mean": 0.101,
+    "rel_z": 7.243,
+    "perm_p": 0.002,
+    "exact_top1_pct": 52.38,
+    "exact_top5_pct": 85.71
+  },
+  "ms408_blocks_vs_macer_latin_syllables": {
+    "directed_transition_score": 0.2041,
+    "null_mean": 0.134,
+    "rel_z": 2.07,
+    "perm_p": 0.03194
+  },
+  "ms408_blocks_vs_old_italian_syllables": {
+    "directed_transition_score": 0.1065,
+    "null_mean": 0.1399,
+    "rel_z": -0.963,
+    "perm_p": 0.83034
+  },
+  "headline_metrics": {
+    "posctrl_syllable_top1_pct": 52.38,
+    "posctrl_syllable_top5_pct": 85.71,
+    "posctrl_rel_z": 7.243,
+    "ms408_vs_latin_syl_z": 2.07,
+    "ms408_vs_latin_syl_p": 0.03194,
+    "ms408_vs_italian_syl_z": -0.963,
+    "ms408_vs_italian_syl_p": 0.83034
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "experiment": "Exp209_Scribe1_HerbalA_Opposition_Spectral_Dissection",
+  "n_scribe1_herbal_folios": 95,
+  "parallel_analysis_eigenvalues": {
+    "Axis_1": {
+      "obs_eigenvalue": 2.84,
+      "null_mean": 1.367,
+      "z": 13.964,
+      "perm_p": 0.002
+    },
+    "Axis_2": {
+      "obs_eigenvalue": 1.549,
+      "null_mean": 1.179,
+      "z": 4.519,
+      "perm_p": 0.002
+    },
+    "Axis_3": {
+      "obs_eigenvalue": 1.253,
+      "null_mean": 1.036,
+      "z": 3.282,
+      "perm_p": 0.00399
+    },
+    "n_significant_axes_p_lt_001": 3
+  },
+  "blind_odd_even_axis1_loading_abs_r": 0.8168,
+  "blind_odd_even_axis1_loading_p": 2.177e-09,
+  "axis_poles": {
+    "Axis_1_Pole_Neg": [
+      "ee",
+      "oke",
+      "eo",
+      "che",
+      "he"
+    ],
+    "Axis_1_Pole_Pos": [
+      "kc",
+      "otc",
+      "yk",
+      "yt",
+      "tc"
+    ],
+    "Axis_2_Pole_Neg": [
+      "eo",
+      "otc",
+      "ee",
+      "os",
+      "qo"
+    ],
+    "Axis_2_Pole_Pos": [
+      "ok",
+      "yt",
+      "ct",
+      "cth",
+      "ckh"
+    ]
+  },
+  "codicology_vs_semantics_audit": {
+    "Axis_1_quire_kruskal_H": 35.391,
+    "Axis_1_quire_kruskal_p": 2.269e-05,
+    "Axis_1_folio_order_spearman_r": -0.2918,
+    "Axis_1_folio_order_p": 0.00412,
+    "Axis_2_quire_kruskal_H": 10.305,
+    "Axis_2_quire_kruskal_p": 0.2443,
+    "Axis_2_folio_order_spearman_r": -0.0786,
+    "Axis_2_folio_order_p": 0.4488
+  },
+  "headline_metrics": {
+    "axis1_eig_z": 13.964,
+    "axis1_eig_p": 0.002,
+    "axis2_eig_z": 4.519,
+    "axis2_eig_p": 0.002,
+    "n_sig_axes": 3,
+    "blind_axis1_loading_r": 0.8168,
+    "axis1_quire_kruskal_p": 2.269e-05,
+    "axis2_quire_kruskal_p": 0.2443
+  }
+}

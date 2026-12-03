@@ -6123,6 +6123,100 @@ def build_fig55_exp206_208(r206: dict, r207: dict, r208: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig56_exp209_211(r209: dict, r210: dict, r211: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 56: Scribe-1 Spectral Dissection (exp209), Golden PMI-Hub Top-15 Ledger (exp210), and Full-Corpus Block-vs-Syllable QAP (exp211)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 56 — Scribe-1 Spectral Axes (exp209), Golden PMI-Hub Top-15 (exp210) &amp; 10k-Word Block-Syllable QAP (exp211)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Axis 1 is quire-clustered (p=2.3e-5) while Axis 2 (z=+4.52) is quire-independent (p=0.244); Top-15 PMI hubs replicate blind (r=+0.692); PosCtrl syllable cipher hits 52.4% Top-1.</text>'
+    )
+
+    # Panel A (Top-Left): Exp209 Parallel Analysis & Codicology vs Semantics
+    lines.append('  <rect x="24" y="64" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="84" class="subtitle">A. Scribe-1 Spectral Dissection: Quire vs. Semantics (exp209)</text>')
+    pa = r209["parallel_analysis_eigenvalues"]
+    a_rows = [
+        ("Axis 1 (Quire-Clust)", pa["Axis_1"]["z"], f"z=+{pa['Axis_1']['z']:.1f} (p=0.002 | Quire p=2.3e-5)", "#2563eb"),
+        ("Axis 2 (Quire-FREE)", pa["Axis_2"]["z"], f"z=+{pa['Axis_2']['z']:.1f} (p=0.002 | Quire p=0.244!)", "#059669"),
+        ("Axis 3 (Secondary)", pa["Axis_3"]["z"], f"z=+{pa['Axis_3']['z']:.1f} (p=0.004 | 3 sig axes)", "#7c3aed"),
+    ]
+    for i, (lbl, zv, txt, col) in enumerate(a_rows):
+        yc = 110 + i * 30
+        bw = min(max(zv / 15.0 * 130.0, 6.0), 130.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="158" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{158 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">{txt}</text>')
+    lines.append('  <line x1="38" y1="196" x2="440" y2="196" stroke="#cbd5e1" stroke-width="1"/>')
+    pl = r209["axis_poles"]
+    lines.append(
+        f'  <text x="40" y="216" class="val" style="font-size:7.8px;fill:#059669">Axis 2 (Pure Plant Axis): [{escape(",".join(pl["Axis_2_Pole_Neg"]))}] vs [{escape(",".join(pl["Axis_2_Pole_Pos"]))}]</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="236" class="axis" style="font-size:7.7px;fill:#1e293b">Blind Odd-&gt;Even Axis-1 loading |r|={r209["blind_odd_even_axis1_loading_abs_r"]:.4f} (p=2.2e-9).</text>'
+    )
+    lines.append(
+        '  <text x="40" y="255" class="note" style="font-size:7.3px">Separates codicological sub-dialect (Axis 1) from cross-quire plant property (Axis 2).</text>'
+    )
+
+    # Panel B (Bottom-Left): Exp211 Full-Corpus 10k-Word Block vs Syllable QAP
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="300" class="subtitle">B. 10,000-Word EVA Block vs. Syllable QAP (exp211)</text>')
+    h211 = r211["headline_metrics"]
+    b_rows = [
+        ("PosCtrl Enc-Latin", h211["posctrl_rel_z"], f"z=+{h211['posctrl_rel_z']:.2f} (Top-1: {h211['posctrl_syllable_top1_pct']:.1f}%, Top-5: {h211['posctrl_syllable_top5_pct']:.1f}%)", "#059669"),
+        ("MS408 vs Lat Syl", h211["ms408_vs_latin_syl_z"], f"z=+{h211['ms408_vs_latin_syl_z']:.2f} (p={h211['ms408_vs_latin_syl_p']:.4f}, modest)", "#d97706"),
+        ("MS408 vs Ita Syl", 0.2, f"z={h211['ms408_vs_italian_syl_z']:+.2f} (p={h211['ms408_vs_italian_syl_p']:.3f} NULL)", "#dc2626"),
+    ]
+    for i, (lbl, zv, txt, col) in enumerate(b_rows):
+        yc = 328 + i * 32
+        bw = min(max(max(zv, 0.2) / 8.0 * 130.0, 6.0), 130.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.5px">{txt}</text>')
+    lines.append('  <line x1="38" y1="422" x2="440" y2="422" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="40" y="444" class="val" style="font-size:7.8px;fill:#0f172a">Not a simple 1-to-1 syllable cipher (+2.07 vs PosCtrl +7.24), yet favors Latin over Italian.</text>'
+    )
+    lines.append(
+        '  <text x="40" y="464" class="note" style="font-size:7.3px">25x25 directed unit-transition PMI QAP with 500x permutation nulls.</text>'
+    )
+
+    # Panel C (Right): Exp210 Golden PMI-Hub Top-15 Target Ledger
+    lines.append('  <rect x="466" y="64" width="430" height="422" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="84" class="subtitle">C. MS 408 Golden PMI-Hub Top-15 Target Ledger (exp210)</text>')
+    h210 = r210["headline_metrics"]
+    lines.append(
+        f'  <text x="482" y="103" class="val" style="font-size:8.1px;fill:#059669">Blind Odd-&gt;Even Hub Centrality r=+{h210["blind_hub_odd_even_r"]:.4f} (p={h210["blind_hub_odd_even_perm_p"]:.5f})</text>'
+    )
+    lines.append(
+        '  <text x="482" y="119" class="note" style="font-size:7.5px">Priority decipherment targets (Exp208: 15 hubs trigger 62.5% Top-1 / 100% Top-5 avalanche)</text>'
+    )
+    top8 = r210["top15_golden_pmi_hubs"][:8]
+    for i, item in enumerate(top8):
+        yc = 148 + i * 36
+        deg = item["pmi_hub_degree"]
+        bw = min(max(deg / 22.0 * 110.0, 6.0), 110.0)
+        hps = item["section_pct"]["H"] + item["section_pct"]["P"] + item["section_pct"]["S"]
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:8.3px;fill:#0f172a">#{i+1} {escape(item["peeled_core"])}</text>')
+        lines.append(f'  <rect x="548" y="{yc - 9}" width="{bw:.1f}" height="12" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{548 + bw + 6:.1f}" y="{yc}" class="val" style="font-size:7.6px;fill:#2563eb">deg={deg:.1f} | HPS {hps:.0f}% (B {item["section_pct"]["B"]:.0f}%)</text>')
+        forms_str = ", ".join(item["top4_surface_forms"][:3])
+        lines.append(f'  <text x="482" y="{yc + 13}" class="axis" style="font-size:7.3px;fill:#475569">Forms ({item["n_surface_forms"]}): {escape(forms_str)} | nbrs: {escape(",".join(item["top3_pmi_neighbors"]))}</text>')
+    lines.append('  <line x1="480" y1="438" x2="882" y2="438" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="456" class="val" style="font-size:7.9px;fill:#059669">Top-3 Golden Hubs (os, ho, eeo) are 91-95% H+P+S (only 1% Balneo)!</text>')
+    lines.append('  <text x="482" y="472" class="note" style="font-size:7.3px">#1 hub "os" also anchors Axis 2 Pole-Neg (Exp209) vs "ct" (phi=-0.28).</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Fig. 56: Spectral dissection isolates a quire-free plant axis (Axis 2) anchored by MS 408&apos;s #1 Golden PMI-Hub "os" (91% H+P+S).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -6320,6 +6414,9 @@ def generate_figures() -> list[Path]:
     r206 = json.loads((RESULTS_DIR / "exp206_syllabic_ligature_decipherment_probe.json").read_text(encoding="utf-8"))
     r207 = json.loads((RESULTS_DIR / "exp207_galenic_humoral_antipmi_grid.json").read_text(encoding="utf-8"))
     r208 = json.loads((RESULTS_DIR / "exp208_multicue_crib_phase_transition.json").read_text(encoding="utf-8"))
+    r209 = json.loads((RESULTS_DIR / "exp209_scribe1_opposition_spectral_dissection.json").read_text(encoding="utf-8"))
+    r210 = json.loads((RESULTS_DIR / "exp210_golden_pmi_hub_top15_dossier.json").read_text(encoding="utf-8"))
+    r211 = json.loads((RESULTS_DIR / "exp211_full_corpus_block_syllable_qap.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -6377,6 +6474,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig53_exp200_202_decipherment_qap_zodiac_cribs_and_hps_dossier.svg", build_fig53_exp200_202(r200, r201, r202)),
         (FIGURES_DIR / "fig54_exp203_205_zodiac_lofo_4cue_solver_and_hps_visual_audit.svg", build_fig54_exp203_205(r203, r204, r205)),
         (FIGURES_DIR / "fig55_exp206_208_syllabic_blocks_humoral_grid_and_crib_frontier.svg", build_fig55_exp206_208(r206, r207, r208)),
+        (FIGURES_DIR / "fig56_exp209_211_spectral_axes_golden_hubs_and_block_syllable_qap.svg", build_fig56_exp209_211(r209, r210, r211)),
     ]
     written = []
     for path, content in outputs:
