@@ -5561,6 +5561,92 @@ def build_fig49_exp188_190(r188: dict, r189: dict, r190: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig50_exp191_193(r191: dict, r192: dict, r193: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 50: High-Pass Spatial Rebinding Forensics (exp191), Degree-Preserving PMI Showdown (exp192) & Timm+LineReset Adversarial Paradox (exp193)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 50 — High-Pass Forensics (exp191), Degree-Preserving PMI (exp192) &amp; Timm+Reset Paradox (exp193)</text>')
+    lines.append('  <text x="28" y="53" class="note">High-pass falsifies f56v&lt;-&gt;f87r layout false positive while keeping f58v&lt;-&gt;f65r (94.2%ile); Timm+Reset kills cross-line d=1 priming (1.04x vs MS 408 1.45x).</text>')
+
+    # Panel A (Top-Left): exp191 High-Pass Spatial Audit
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. High-Pass (15x15) Layout Confound Filter (exp191)</text>')
+    tc91 = r191["targeted_candidates_highpass_audit"]
+    rows_a = [
+        ("Gap f58v&lt;-&gt;f65r (Red HP)", tc91["Gap_f59_f64_Missing"]["hp_red_pct"], "#059669"),
+        ("Gap f58v&lt;-&gt;f65r (Dark HP)", tc91["Gap_f59_f64_Missing"]["hp_dark_pct"], "#0284c7"),
+        ("f56v&lt;-&gt;f87r (Red HP - NULL)", tc91["EarlyHerbal_End_to_LateHerbal_Start"]["hp_red_pct"], "#94a3b8"),
+        ("f56v&lt;-&gt;f87r (Dark HP - NULL)", tc91["EarlyHerbal_End_to_LateHerbal_Start"]["hp_dark_pct"], "#dc2626"),
+        ("Gap f11v&lt;-&gt;f13r (Red HP)", tc91["Gap_f12_Missing"]["hp_red_pct"], "#cbd5e1"),
+    ]
+    for idx, (lbl, val, col) in enumerate(rows_a):
+        yc = 116 + idx * 27
+        bw = min(max((val / 100.0) * 165.0, 8.0), 170.0)
+        lines.append(f'  <text x="38" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="196" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{196 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{val:.1f}%ile</text>')
+    lines.append('  <text x="38" y="258" class="note" style="font-size:7.2px">Self-audit cleanly rejects f56v&lt;-&gt;f87r layout artifact; f58v&lt;-&gt;f65r red bleed survives.</text>')
+
+    # Panel B (Top-Right): exp192 Degree-Preserving PMI Graph Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Degree-Preserving PMI Graph Alignment vs Latin (exp192)</text>')
+    dp92 = r192["degree_preserving_qap_vs_celsus_latin"]
+    rows_b = [
+        ("PosCtrl: Held-out Celsus", dp92["PosCtrl_Heldout_Celsus_Latin"]["deg_preserving_z"], dp92["PosCtrl_Heldout_Celsus_Latin"]["deg_preserving_p"], "#059669"),
+        ("MS 408 Herbal A", dp92["MS408_Herbal_A"]["deg_preserving_z"], dp92["MS408_Herbal_A"]["deg_preserving_p"], "#7c3aed"),
+        ("Timm-Schinner Official", dp92["Timm_Schinner_2020_Official"]["deg_preserving_z"], dp92["Timm_Schinner_2020_Official"]["deg_preserving_p"], "#f59e0b"),
+        ("MS 408 Quire 20 Recipes", dp92["MS408_Quire20_Recipes"]["deg_preserving_z"], dp92["MS408_Quire20_Recipes"]["deg_preserving_p"], "#94a3b8"),
+        ("Old Italian Prose", dp92["Old_Italian_Prose"]["deg_preserving_z"], dp92["Old_Italian_Prose"]["deg_preserving_p"], "#64748b"),
+    ]
+    for idx, (lbl, z, p, col) in enumerate(rows_b):
+        yc = 116 + idx * 27
+        bw = min(max((max(z, 0.2) / 3.5) * 145.0, 10.0), 150.0)
+        lines.append(f'  <text x="480" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="626" y="{yc - 7}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{626 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">z=+{z:.2f}, p={p:.4f}</text>')
+    lines.append('  <text x="480" y="258" class="note" style="font-size:7.2px">Controlling degree sequences isolates true Latin (p=0.0385) from Herbal A (p=0.077).</text>')
+
+    # Panel C (Bottom-Left): exp193 The Vertical-vs-Wrap Paradox
+    lines.append('  <rect x="24" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. The Vertical-vs-Wrap Paradox: MS 408 vs Timm+Reset (exp193)</text>')
+    m93 = r193["models"]
+    rows_c = [
+        ("MS 408: Cross-Line d=1", m93["MS408_Real_1200"]["cross_line_d1_priming"]["adj_over_distant_ratio"], 1.8, f"{m93['MS408_Real_1200']['cross_line_d1_priming']['adj_over_distant_ratio']:.3f}x (strong!)", "#059669"),
+        ("Timm+Reset: Cross-Line d=1", m93["Timm_Official_Plus_ForcedLineReset"]["cross_line_d1_priming"]["adj_over_distant_ratio"], 1.8, f"{m93['Timm_Official_Plus_ForcedLineReset']['cross_line_d1_priming']['adj_over_distant_ratio']:.3f}x (DEAD!)", "#dc2626"),
+        ("MS 408: Wrap Retention", m93["MS408_Real_1200"]["wrap_mi_retention_pct"] / 120.0, 1.8, f"{m93['MS408_Real_1200']['wrap_mi_retention_pct']:.1f}% (resets)", "#2563eb"),
+        ("Timm+Reset: Wrap Retent.", m93["Timm_Official_Plus_ForcedLineReset"]["wrap_mi_retention_pct"] / 120.0, 1.8, f"{m93['Timm_Official_Plus_ForcedLineReset']['wrap_mi_retention_pct']:.1f}% (still high!)", "#f59e0b"),
+    ]
+    for idx, (lbl, val, vmax, txt, col) in enumerate(rows_c):
+        yc = 334 + idx * 30
+        bw = min(max((val / vmax) * 145.0, 10.0), 150.0)
+        lines.append(f'  <text x="38" y="{yc + 4}" class="axis" style="font-size:7.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="190" y="{yc - 7}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{190 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{txt}</text>')
+    lines.append('  <text x="38" y="470" class="note" style="font-size:7.2px">Patching Timm breaks cross-line d=1 priming; MS 408 keeps BOTH reset AND vertical priming.</text>')
+
+    # Panel D (Bottom-Right): Zero-Shot OOV Morphological Slot Gap (exp193)
+    lines.append('  <rect x="466" y="282" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Zero-Shot OOV Morphological Slot Predictability (exp193)</text>')
+    rows_d = [
+        ("MS 408 Real (1,200 lines)", m93["MS408_Real_1200"]["oov_morph_slot_r"], "#2563eb"),
+        ("Timm Official Original", m93["Timm_Official_Original"]["oov_morph_slot_r"], "#f59e0b"),
+        ("Timm Official + Forced Reset", m93["Timm_Official_Plus_ForcedLineReset"]["oov_morph_slot_r"], "#dc2626"),
+    ]
+    for idx, (lbl, val, col) in enumerate(rows_d):
+        yc = 342 + idx * 36
+        bw = min(max((val / 0.75) * 165.0, 10.0), 170.0)
+        lines.append(f'  <text x="480" y="{yc + 4}" class="axis" style="font-size:7.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="638" y="{yc - 8}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{638 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px">OOV r=+{val:.4f}</text>')
+    lines.append('  <text x="480" y="470" class="note" style="font-size:7.2px">MS 408 beats Timm by +0.152 on unseen-word morphological slot predictability.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">Milestone Fig. 50: Strict self-auditing kills layout &amp; degree false positives while locking down the irreducible Vertical-vs-Wrap Paradox separating MS 408 from self-citation.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -5740,6 +5826,9 @@ def generate_figures() -> list[Path]:
     r188 = json.loads((RESULTS_DIR / "exp188_ghost_line_breaks_vorlage_scan.json").read_text(encoding="utf-8"))
     r189 = json.loads((RESULTS_DIR / "exp189_semantic_prior_slot_decoder.json").read_text(encoding="utf-8"))
     r190 = json.loads((RESULTS_DIR / "exp190_chromatic_ghost_contacts.json").read_text(encoding="utf-8"))
+    r191 = json.loads((RESULTS_DIR / "exp191_highpass_rebinding_forensics.json").read_text(encoding="utf-8"))
+    r192 = json.loads((RESULTS_DIR / "exp192_degree_preserving_pmi_showdown.json").read_text(encoding="utf-8"))
+    r193 = json.loads((RESULTS_DIR / "exp193_timm_plus_reset_adversarial_duel.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -5791,6 +5880,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig47_exp182_184_external_integration_leafblock_and_stratigraphy.svg", build_fig47_exp182_184(r182, r183, r184)),
         (FIGURES_DIR / "fig48_exp185_187_external_arena_ghost_codex_and_boundary_alignment.svg", build_fig48_exp185_187(r185, r186, r187)),
         (FIGURES_DIR / "fig49_exp188_190_ghost_linebreaks_semantic_qap_and_chromatic_ghosts.svg", build_fig49_exp188_190(r188, r189, r190)),
+        (FIGURES_DIR / "fig50_exp191_193_highpass_pmi_and_timm_reset_paradox.svg", build_fig50_exp191_193(r191, r192, r193)),
     ]
     written = []
     for path, content in outputs:

@@ -1,5 +1,5 @@
 {
-  "version": "8.0.0",
+  "version": "8.1.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -268,6 +268,9 @@
     "exp187_parch_vs_lex_spearman_r": 0.2047,
     "exp188_interior_m_period_p": 0.50233,
     "exp189_herbalA_semantic_z": 4.235,
-    "exp190_red_pigment_offset_z": 3.734
+    "exp190_red_pigment_offset_z": 3.734,
+    "exp191_f58v_f65r_hp_red_pct": 94.2,
+    "exp192_herbalA_deg_pres_z": 2.163,
+    "exp193_ms408_cross_line_d1_ratio": 1.45
   }
 }

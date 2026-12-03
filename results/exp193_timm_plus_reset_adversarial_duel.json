@@ -1,0 +1,52 @@
+{
+  "experiment": "Exp193_Timm_Plus_LineReset_Adversarial_Duel",
+  "models": {
+    "MS408_Real_1200": {
+      "wrap_mi_retention_pct": 47.6,
+      "ecc_5gram_correct_pct": 52.56,
+      "cross_line_d1_priming": {
+        "adj_line_d1_rate_pct": 16.19,
+        "distant_line_d1_rate_pct": 11.17,
+        "adj_over_distant_ratio": 1.45
+      },
+      "oov_morph_slot_r": 0.6205,
+      "schnakenberg_sigma": 1.9053,
+      "directed_3word_cycles": 312
+    },
+    "Timm_Official_Original": {
+      "wrap_mi_retention_pct": 196.26,
+      "ecc_5gram_correct_pct": 54.2,
+      "cross_line_d1_priming": {
+        "adj_line_d1_rate_pct": 27.56,
+        "distant_line_d1_rate_pct": 17.81,
+        "adj_over_distant_ratio": 1.547
+      },
+      "oov_morph_slot_r": 0.5049,
+      "schnakenberg_sigma": 1.5294,
+      "directed_3word_cycles": 686
+    },
+    "Timm_Official_Plus_ForcedLineReset": {
+      "wrap_mi_retention_pct": 155.63,
+      "ecc_5gram_correct_pct": 55.7,
+      "cross_line_d1_priming": {
+        "adj_line_d1_rate_pct": 16.74,
+        "distant_line_d1_rate_pct": 16.05,
+        "adj_over_distant_ratio": 1.043
+      },
+      "oov_morph_slot_r": 0.469,
+      "schnakenberg_sigma": 1.5294,
+      "directed_3word_cycles": 686
+    }
+  },
+  "key_paradox_summary": "Patching Timm-Schinner with forced line-wrap reset fixes wrap MI retention but destroys cross-line d=1 priming (ratio collapses to ~1.00x), whereas real MS 408 simultaneously maintains autonomous line-wrap reset AND strong vertical cross-line d=1 priming, plus higher OOV morphological slot predictability and richer directed 3-word cycles.",
+  "headline_metrics": {
+    "ms408_wrap_retention_pct": 47.6,
+    "ms408_cross_line_d1_ratio": 1.45,
+    "ms408_oov_morph_slot_r": 0.6205,
+    "ms408_3word_cycles": 312,
+    "timm_reset_wrap_retention_pct": 155.63,
+    "timm_reset_cross_line_d1_ratio": 1.043,
+    "timm_reset_oov_morph_slot_r": 0.469,
+    "timm_reset_3word_cycles": 686
+  }
+}

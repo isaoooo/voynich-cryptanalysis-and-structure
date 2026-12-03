@@ -186,6 +186,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r188 = load("exp188_ghost_line_breaks_vorlage_scan.json")
     r189 = load("exp189_semantic_prior_slot_decoder.json")
     r190 = load("exp190_chromatic_ghost_contacts.json")
+    r191 = load("exp191_highpass_rebinding_forensics.json")
+    r192 = load("exp192_degree_preserving_pmi_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -478,6 +480,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp189A_semantic_qap_q20_null", "null_result", float(r189["headline_metrics"]["ms408_q20_p"])),
         ("exp190_red_pigment_mirror_offset_block_perm", "positive_claim", float(r190["headline_metrics"]["red_offset_block_p"])),
         ("exp190_combined_chromatic_mirror_offset_block_perm", "positive_claim", float(r190["headline_metrics"]["combined_chroma_block_p"])),
+        ("exp191_herbal_facing_highpass_dark_exploratory", "exploratory", float(r191["headline_metrics"]["herbal_facing_hp_dark_p"])),
+        ("exp192_posctrl_latin_deg_preserving_pmi", "exploratory", float(r192["headline_metrics"]["posctrl_latin_deg_pres_p"])),
+        ("exp192_herbalA_deg_preserving_pmi_null", "null_result", float(r192["headline_metrics"]["herbalA_deg_pres_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,0 +1,82 @@
+{
+  "experiment": "Exp192_Degree_Preserving_PMI_Graph_Isomorphism_Showdown",
+  "graph_topology_fingerprints": {
+    "Celsus_Latin_Prior": {
+      "weighted_transitivity": 0.1038,
+      "spectral_eff_rank": 11.742,
+      "degree_assortativity": 0.0557,
+      "degree_gini": 0.2676
+    },
+    "PosCtrl_Heldout_Celsus_Latin": {
+      "weighted_transitivity": 0.103,
+      "spectral_eff_rank": 11.464,
+      "degree_assortativity": 0.052,
+      "degree_gini": 0.2759
+    },
+    "Old_Italian_Prose": {
+      "weighted_transitivity": 0.0678,
+      "spectral_eff_rank": 12.129,
+      "degree_assortativity": -0.0538,
+      "degree_gini": 0.2078
+    },
+    "MS408_Herbal_A": {
+      "weighted_transitivity": 0.1079,
+      "spectral_eff_rank": 11.937,
+      "degree_assortativity": -0.0311,
+      "degree_gini": 0.2049
+    },
+    "MS408_Quire20_Recipes": {
+      "weighted_transitivity": 0.1209,
+      "spectral_eff_rank": 11.186,
+      "degree_assortativity": 0.0135,
+      "degree_gini": 0.1917
+    },
+    "Timm_Schinner_2020_Official": {
+      "weighted_transitivity": 0.1486,
+      "spectral_eff_rank": 11.475,
+      "degree_assortativity": 0.1077,
+      "degree_gini": 0.2568
+    }
+  },
+  "degree_preserving_qap_vs_celsus_latin": {
+    "PosCtrl_Heldout_Celsus_Latin": {
+      "obs_qap": 0.5115,
+      "deg_preserving_null_mean": 0.4682,
+      "deg_preserving_z": 2.916,
+      "deg_preserving_p": 0.0385
+    },
+    "Old_Italian_Prose": {
+      "obs_qap": 0.4744,
+      "deg_preserving_null_mean": 0.4583,
+      "deg_preserving_z": 0.729,
+      "deg_preserving_p": 0.3846
+    },
+    "MS408_Herbal_A": {
+      "obs_qap": 0.5134,
+      "deg_preserving_null_mean": 0.4555,
+      "deg_preserving_z": 2.163,
+      "deg_preserving_p": 0.0769
+    },
+    "MS408_Quire20_Recipes": {
+      "obs_qap": 0.4998,
+      "deg_preserving_null_mean": 0.4608,
+      "deg_preserving_z": 1.416,
+      "deg_preserving_p": 0.0769
+    },
+    "Timm_Schinner_2020_Official": {
+      "obs_qap": 0.4943,
+      "deg_preserving_null_mean": 0.4651,
+      "deg_preserving_z": 1.758,
+      "deg_preserving_p": 0.0769
+    }
+  },
+  "headline_metrics": {
+    "posctrl_latin_deg_pres_z": 2.916,
+    "posctrl_latin_deg_pres_p": 0.0385,
+    "old_italian_deg_pres_z": 0.729,
+    "herbalA_deg_pres_z": 2.163,
+    "herbalA_deg_pres_p": 0.0769,
+    "q20_deg_pres_z": 1.416,
+    "timm_deg_pres_z": 1.758
+  }
+}
