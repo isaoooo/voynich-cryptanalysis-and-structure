@@ -1,0 +1,124 @@
+{
+  "experiment": "Exp281",
+  "title": "Compositional Factorability Test: Orthogonal Roles of Prefix, Stage-2 Root & Suffix vs. Latin",
+  "verdict": "CLEAR_DIVISION_OF_LABOR_ROOT_CARRIES_DOMAIN_FOLIO_AND_AFFIXES_CARRY_LINE_SLOTS",
+  "headline_metrics": {
+    "ms408_domain_U_prefix_pct": 2.27,
+    "ms408_domain_U_root_pct": 17.62,
+    "ms408_domain_U_suffix_pct": 7.03,
+    "ms408_domain_blind_acc_root": 0.4888,
+    "ms408_domain_blind_acc_full": 0.4997,
+    "ms408_zone_U_prefix_pct": 8.43,
+    "ms408_zone_U_root_pct": 20.21,
+    "ms408_zone_U_suffix_pct": 6.84,
+    "ms408_folio_U_prefix_pct": 2.44,
+    "ms408_folio_U_root_pct": 20.76,
+    "ms408_folio_U_suffix_pct": 6.42,
+    "latin_zone_U_prefix2_pct": 1.73,
+    "latin_zone_U_suffix2_pct": 1.2
+  },
+  "ms408_factorability": {
+    "Domain_HPBS": {
+      "majority_baseline_acc": 0.3751,
+      "Prefix": {
+        "blind_even_acc": 0.4225,
+        "acc_gain_over_maj": 0.0474,
+        "even_mi_bits": 0.0403,
+        "even_entropy_explained_pct": 2.27
+      },
+      "Stage2_Root": {
+        "blind_even_acc": 0.4888,
+        "acc_gain_over_maj": 0.1137,
+        "even_mi_bits": 0.3123,
+        "even_entropy_explained_pct": 17.62
+      },
+      "Suffix": {
+        "blind_even_acc": 0.4652,
+        "acc_gain_over_maj": 0.0901,
+        "even_mi_bits": 0.1246,
+        "even_entropy_explained_pct": 7.03
+      },
+      "Full_Token": {
+        "blind_even_acc": 0.4997,
+        "acc_gain_over_maj": 0.1246,
+        "even_mi_bits": 0.7554,
+        "even_entropy_explained_pct": 42.62
+      }
+    },
+    "LineZone_SME": {
+      "majority_baseline_acc": 0.7612,
+      "Prefix": {
+        "blind_even_acc": 0.7687,
+        "acc_gain_over_maj": 0.0076,
+        "even_mi_bits": 0.087,
+        "even_entropy_explained_pct": 8.43
+      },
+      "Stage2_Root": {
+        "blind_even_acc": 0.7661,
+        "acc_gain_over_maj": 0.0049,
+        "even_mi_bits": 0.2086,
+        "even_entropy_explained_pct": 20.21
+      },
+      "Suffix": {
+        "blind_even_acc": 0.7733,
+        "acc_gain_over_maj": 0.0121,
+        "even_mi_bits": 0.0705,
+        "even_entropy_explained_pct": 6.84
+      },
+      "Full_Token": {
+        "blind_even_acc": 0.7698,
+        "acc_gain_over_maj": 0.0086,
+        "even_mi_bits": 0.5288,
+        "even_entropy_explained_pct": 51.24
+      }
+    },
+    "Folio_Identity": {
+      "Prefix": {
+        "even_mi_bits": 0.1496,
+        "even_entropy_explained_pct": 2.44
+      },
+      "Stage2_Root": {
+        "even_mi_bits": 1.272,
+        "even_entropy_explained_pct": 20.76
+      },
+      "Suffix": {
+        "even_mi_bits": 0.3931,
+        "even_entropy_explained_pct": 6.42
+      },
+      "Full_Token": {
+        "even_mi_bits": 3.0966,
+        "even_entropy_explained_pct": 50.54
+      }
+    }
+  },
+  "latin_celsus_control": {
+    "Domain_4Book": {
+      "Prefix2": {
+        "even_mi_bits": 0.0517,
+        "even_entropy_explained_pct": 2.59
+      },
+      "Core": {
+        "even_mi_bits": 0.5099,
+        "even_entropy_explained_pct": 25.5
+      },
+      "Suffix2": {
+        "even_mi_bits": 0.0357,
+        "even_entropy_explained_pct": 1.79
+      }
+    },
+    "LineZone_SME": {
+      "Prefix2": {
+        "even_mi_bits": 0.0184,
+        "even_entropy_explained_pct": 1.73
+      },
+      "Core": {
+        "even_mi_bits": 0.2414,
+        "even_entropy_explained_pct": 22.74
+      },
+      "Suffix2": {
+        "even_mi_bits": 0.0127,
+        "even_entropy_explained_pct": 1.2
+      }
+    }
+  }
+}

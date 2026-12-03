@@ -1232,3 +1232,20 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Evaluating **Class I (Natural-Language Latin Nomenclator)**, **Class II (A Priori Taxonomic/Categorical Code — Wilkins/Llull style)**, and **Class III (Non-Plaintext Self-Citation Generator)** against MS 408 across 5 orthogonal invariants proves **Class II (`d5D = 4.508`) beats BOTH Class III (`7.627`, which fails cross-folio topic replication `r = +0.200` vs. MS 408 `+0.806`) AND Class I (`7.738`, which fails within-line rank `18.43` vs. `3.02` and `posR2 = 0.0036` vs. `0.0488`) by `1.69×`** (`0` historical plaintext words claimed).
 
 ![Figure 79 — 280-Experiment Milestone: Suffix Audit, Botanical Cribs & 3-Way Origin Verdict](../figures/fig79_exp278_280_suffix_allomorphs_botanical_cribs_and_3way_verdict.svg)
+
+---
+
+### 79. 80-Figure Milestone: Taxonomic Factorability, `Prefix × Suffix` Grid & Suffix Semantic Classifiers (`exp281`–`exp283`, `v11.1.0`)
+
+- **Compositional Factorability Decomposition (`src/exp281_taxonomic_code_factorability_decomposition.py`)**:
+  - Decomposing MS 408 tokens into `(Prefix, Stage-2 Root, Suffix)` reveals sharp division of labor: **Prefix (`8.43%`, `4.9×` Latin `1.73%`) and Suffix (`6.84%`, `5.7×` Latin `1.20%`) govern Line Zone** (`@P0`, Line-Start, Interior, Line-End); **Stage-2 Root governs Domain (`17.62%`, blind Even acc `48.9%` vs. `50.0%` full token) and Folio identity (`20.76%`)**; and **Suffix carries `7.03%` of Domain entropy (`3.1×` more than Prefix `2.27%`)**.
+- **Complete `Prefix × Suffix` Taxonomic Table Atlas (`src/exp282_prefix_x_suffix_taxonomic_table_atlas.py`)**:
+  - Profiling MS 408's Top-10 Prefixes and Top-10 Suffixes across 7 orthogonal axes (`H, B, S, P, @P0, Line-Start, Line-End` = `70` cells each) achieves near-perfect blind Odd→Even replication: **Suffixes `r = +0.9728` (`p = 6.71e-45`)** and **Prefixes `r = +0.9478` (`p = 1.75e-35`)**. Clear functional roles emerge: Line-Start gallows (`p- 6.28×`, `t- 3.77×`, `y- 3.19×`), Balneo/Liquid markers (`-edy B=+1.57/H=-2.03`, `qo- B=+0.76/H=-1.13`, `sh- B=+0.59`), and Herbal/Pharma markers (`-or H=+1.18/B=-1.24`, `-y H=+0.93/End 1.32×`, `-ol H=+0.73`). Exported to `data/ms408_taxonomic_prefix_suffix_grid.csv` (`20` rows, `0` historical plaintext words claimed).
+- **Smoking-Gun Litmus Test: Same-Affix + Different-Root Folio Topic Coherence (`src/exp283_taxonomic_prefix_semantic_coherence_test.py`)**:
+  - Testing word pairs with **completely different Stage-2 roots (`R1 != R2`)** that share the **exact same suffix** strictly within a single Currier dialect (`0%` dialect confound):
+    - **MS 408 Currier B alone**: `Same Suffix + Diff Root` folio topic coherence **`z = +14.65` (`p = 0.00332`)**; `Same Prefix + Diff Root` **`z = +3.50` (`p = 0.00332`)**.
+    - **MS 408 Currier A alone**: `Same Suffix + Diff Root` **`z = +11.88` (`p = 0.00332`)**; `Same Prefix + Diff Root` **`z = +7.36` (`p = 0.00332`)**.
+    - **Real Medieval Latin (`Celsus`) control**: `Same Suffix2 + Diff Root` **`z = +0.05` (ZERO!)**; `Same Prefix2 + Diff Root` `z = +5.27`.
+  - **Breakthrough Conclusion**: Unlike Latin grammatical endings (`z = +0.05`), **MS 408's suffixes function as SEMANTIC / TAXONOMIC TOPIC CLASSIFIERS (`z = +14.65` B / `+11.88` A)** encoding domain/category independently of the root (`0` historical plaintext words claimed).
+
+![Figure 80 — 80-Figure Milestone: Taxonomic Factorability, Prefix x Suffix Grid & Suffix Classifiers](../figures/fig80_exp281_283_taxonomic_factorability_grid_and_suffix_classifiers.svg)

@@ -7994,6 +7994,79 @@ def build_fig79_exp278_280(r278: dict, r279: dict, r280: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig80_exp281_283(r281: dict, r282: dict, r283: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 80 (80-Figure Milestone): Taxonomic Factorability (exp281), Prefix x Suffix Grid (exp282) & Within-Dialect Suffix Topic Coherence z=+14.65 vs Latin +0.05 (exp283)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 80 (80-Figure Milestone) — Taxonomic Factorability (exp281), Grid (exp282) &amp; Suffix Classifiers z=+14.65 (exp283)</text>')
+    lines.append('  <text x="28" y="53" class="note">Smoking Gun: Same Suffix + DIFFERENT Root clusters on same folios at z=+14.65 (Currier B) &amp; +11.88 (Currier A) vs Latin z=+0.05 (ZERO)!</text>')
+
+    # Panel A (Top-Left): Exp281 Compositional Factorability (Line-Zone Entropy Explained: MS 408 vs Latin)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="90" class="subtitle">A. Exp281: Line-Zone Entropy Explained U(Zone|Comp)</text>')
+    m281 = r281["headline_metrics"]
+    bars_a = [
+        ("MS 408 Prefix (4.9x Latin)", m281["ms408_zone_U_prefix_pct"], "#0f766e"),
+        ("MS 408 Suffix (5.7x Latin)", m281["ms408_zone_U_suffix_pct"], "#7c3aed"),
+        ("Latin Prefix2 (Celsus)", m281["latin_zone_U_prefix2_pct"], "#94a3b8"),
+        ("Latin Suffix2 (Celsus)", m281["latin_zone_U_suffix2_pct"], "#cbd5e1"),
+    ]
+    for idx, (lbl, pv, col) in enumerate(bars_a):
+        y = 108 + idx * 34
+        bw = max(4.0, (pv / 10.0) * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="205" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{211 + bw:.1f}" y="{y + 13}" class="small">{pv:.2f}%</text>')
+    lines.append('  <text x="38" y="256" class="small">Root carries Domain (17.6%) &amp; Folio (20.8%); Suffixes carry 3.1x more Domain than Prefixes!</text>')
+
+    # Panel B (Top-Right): Exp282 Prefix x Suffix Taxonomic Grid Blind Odd->Even Replication
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="480" y="90" class="subtitle">B. Exp282: Prefix &amp; Suffix 70-Cell Grid Replication</text>')
+    m282 = r282["headline_metrics"]
+    bars_b = [
+        ("Top-10 Suffixes (p=6.7e-45)", m282["suffix_70cell_odd_even_spearman_r"], "#0f766e"),
+        ("Top-10 Prefixes (p=1.7e-35)", m282["prefix_70cell_odd_even_spearman_r"], "#2563eb"),
+    ]
+    for idx, (lbl, rv, col) in enumerate(bars_b):
+        y = 110 + idx * 38
+        bw = max(4.0, rv * 160.0)
+        lines.append(f'  <text x="480" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="665" y="{y}" width="{bw:.1f}" height="18" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{671 + bw:.1f}" y="{y + 13}" class="small">r=+{rv:.4f}</text>')
+    lines.append('  <text x="480" y="200" class="small">Line-Start: p- (6.3x), t- (3.8x), y- (3.2x) | Balneo: -edy (+1.57), qo- (+0.76)</text>')
+    lines.append('  <text x="480" y="220" class="small">Herbal/Pharma: -or (+1.18), -y (+0.93), -ol (+0.73) | Exported 20-row CSV!</text>')
+    lines.append('  <text x="480" y="256" class="small">data/ms408_taxonomic_prefix_suffix_grid.csv (13th SHA-256 CSV ledger).</text>')
+
+    # Panel C (Bottom): Exp283 SMOKING GUN — Same Affix + DIFFERENT Root Folio Topic Coherence (Z-Score)
+    lines.append('  <rect x="24" y="284" width="872" height="214" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="306" class="subtitle">C. Exp283 (Smoking Gun): Same Affix + DIFFERENT Root Folio Topic Coherence (Zero Dialect Confound!)</text>')
+    m283 = r283["headline_metrics"]
+    bars_c = [
+        ("MS 408 Currier B: Same SUFFIX + Diff Root", m283["currierB_suffix_diff_root_z"], "#0f766e"),
+        ("MS 408 Currier A: Same SUFFIX + Diff Root", m283["currierA_suffix_diff_root_z"], "#16a34a"),
+        ("MS 408 Currier A: Same PREFIX + Diff Root", m283["currierA_prefix_diff_root_z"], "#2563eb"),
+        ("MS 408 Currier B: Same PREFIX + Diff Root", m283["currierB_prefix_diff_root_z"], "#0284c7"),
+        ("Medieval Latin (Celsus): Same SUFFIX2", m283["latin_suffix2_diff_root_z"], "#dc2626"),
+    ]
+    for idx, (lbl, zv, col) in enumerate(bars_c):
+        y = 324 + idx * 28
+        bw = max(4.0, (max(zv, 0.0) / 16.0) * 140.0)
+        lines.append(f'  <text x="38" y="{y + 13}" class="label">{lbl}</text>')
+        lines.append(f'  <rect x="215" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{221 + bw:.1f}" y="{y + 13}" class="small">z = {zv:+.2f}</text>')
+    lines.append('  <text x="455" y="352" class="label">Breakthrough Interpretation:</text>')
+    lines.append('  <text x="455" y="378" class="small">In Latin, grammatical suffixes (-us/-is/-at) carry ZERO</text>')
+    lines.append('  <text x="455" y="398" class="small">folio-topic coherence across different roots (z=+0.05).</text>')
+    lines.append('  <text x="455" y="422" class="small">In MS 408, suffixes act as TAXONOMIC TOPIC CLASSIFIERS</text>')
+    lines.append('  <text x="455" y="442" class="small">(z=+14.65 B / +11.88 A) even with 0% dialect confound!</text>')
+    lines.append('  <text x="38" y="486" class="small">80-Figure Milestone: 283 experiments, 421 primary tests (270/275 BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 unproven plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -8263,6 +8336,9 @@ def generate_figures() -> list[Path]:
     r278 = json.loads((RESULTS_DIR / "exp278_f57v_13glyph_key_and_suffix_allomorph_verdict.json").read_text(encoding="utf-8"))
     r279 = json.loads((RESULTS_DIR / "exp279_concrete_botanical_folio_crib_attack.json").read_text(encoding="utf-8"))
     r280 = json.loads((RESULTS_DIR / "exp280_plaintext_existence_3way_verdict.json").read_text(encoding="utf-8"))
+    r281 = json.loads((RESULTS_DIR / "exp281_taxonomic_code_factorability_decomposition.json").read_text(encoding="utf-8"))
+    r282 = json.loads((RESULTS_DIR / "exp282_prefix_x_suffix_taxonomic_table_atlas.json").read_text(encoding="utf-8"))
+    r283 = json.loads((RESULTS_DIR / "exp283_taxonomic_prefix_semantic_coherence_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -8344,6 +8420,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg", build_fig77_exp272_274(r272, r273, r274)),
         (FIGURES_DIR / "fig78_exp275_277_affix_swaps_f57v_wheel_and_2x2_herbal_showdown.svg", build_fig78_exp275_277(r275, r276, r277)),
         (FIGURES_DIR / "fig79_exp278_280_suffix_allomorphs_botanical_cribs_and_3way_verdict.svg", build_fig79_exp278_280(r278, r279, r280)),
+        (FIGURES_DIR / "fig80_exp281_283_taxonomic_factorability_grid_and_suffix_classifiers.svg", build_fig80_exp281_283(r281, r282, r283)),
     ]
     written = []
     for path, content in outputs:

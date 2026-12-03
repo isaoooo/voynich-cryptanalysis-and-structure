@@ -253,6 +253,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r277 = load("exp277_bencao_vs_shennong_macer_celsus_genre_control.json")
     r278 = load("exp278_f57v_13glyph_key_and_suffix_allomorph_verdict.json")
     r279 = load("exp279_concrete_botanical_folio_crib_attack.json")
+    r282 = load("exp282_prefix_x_suffix_taxonomic_table_atlas.json")
+    r283 = load("exp283_taxonomic_prefix_semantic_coherence_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -670,6 +672,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp278_suffix_edy_vs_ol_same_root_sec_chi2", "positive_claim", max(float(r278["suffix_pair_controlled_audits"][5]["section_p"]), 1e-300)),
         ("exp279_botanical_latin_header_len_null_check", "null_result", float(r279["headline_metrics"]["latin_header_len_p"])),
         ("exp279_botanical_flower_color_null_check", "null_result", float(r279["headline_metrics"]["flower_color_propagation_p"])),
+        ("exp282_prefix_70cell_odd_even_spearman", "positive_claim", float(r282["headline_metrics"]["prefix_70cell_odd_even_p"])),
+        ("exp282_suffix_70cell_odd_even_spearman", "positive_claim", float(r282["headline_metrics"]["suffix_70cell_odd_even_p"])),
+        ("exp283_currierB_suffix_diff_root_topic_perm", "positive_claim", float(r283["headline_metrics"]["currierB_suffix_diff_root_p"])),
+        ("exp283_currierA_suffix_diff_root_topic_perm", "positive_claim", float(r283["headline_metrics"]["currierA_suffix_diff_root_p"])),
+        ("exp283_currierA_prefix_diff_root_topic_perm", "positive_claim", float(r283["headline_metrics"]["currierA_prefix_diff_root_p"])),
+        ("exp283_currierB_prefix_diff_root_topic_perm", "positive_claim", float(r283["headline_metrics"]["currierB_prefix_diff_root_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

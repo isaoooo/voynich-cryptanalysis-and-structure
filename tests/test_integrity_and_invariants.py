@@ -297,6 +297,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg",
             "figures/fig78_exp275_277_affix_swaps_f57v_wheel_and_2x2_herbal_showdown.svg",
             "figures/fig79_exp278_280_suffix_allomorphs_botanical_cribs_and_3way_verdict.svg",
+            "figures/fig80_exp281_283_taxonomic_factorability_grid_and_suffix_classifiers.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -382,6 +383,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig77_exp272_274_near_dups_multilingual_qap_and_bridge_folios.svg",
             "figures/fig78_exp275_277_affix_swaps_f57v_wheel_and_2x2_herbal_showdown.svg",
             "figures/fig79_exp278_280_suffix_allomorphs_botanical_cribs_and_3way_verdict.svg",
+            "figures/fig80_exp281_283_taxonomic_factorability_grid_and_suffix_classifiers.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1335,6 +1337,12 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r279["headline_metrics"]["n_famous_botanical_folios"], 12)
         r280 = json.loads((ROOT / "results/exp280_plaintext_existence_3way_verdict.json").read_text(encoding="utf-8"))
         self.assertEqual(r280["headline_metrics"]["winner_class"], "Class2_APriori_Taxonomic_Code")
+        r282 = json.loads((ROOT / "results/exp282_prefix_x_suffix_taxonomic_table_atlas.json").read_text(encoding="utf-8"))
+        self.assertGreater(r282["headline_metrics"]["suffix_70cell_odd_even_spearman_r"], 0.90)
+        self.assertTrue((ROOT / "data/ms408_taxonomic_prefix_suffix_grid.csv").exists())
+        r283 = json.loads((ROOT / "results/exp283_taxonomic_prefix_semantic_coherence_test.json").read_text(encoding="utf-8"))
+        self.assertGreater(r283["headline_metrics"]["currierB_suffix_diff_root_z"], 10.0)
+        self.assertGreater(r283["headline_metrics"]["currierA_suffix_diff_root_z"], 8.0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

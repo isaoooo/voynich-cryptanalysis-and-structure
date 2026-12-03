@@ -1,0 +1,74 @@
+{
+  "experiment": "Exp283",
+  "title": "Taxonomic Semantic Coherence Litmus Test: Same Affix + Different Root Folio Co-occurrence (Strictly Within Currier A & B)",
+  "verdict": "TAXONOMIC_AFFIX_TOPIC_COHERENCE_CONFIRMED_STRICTLY_WITHIN_SINGLE_DIALECT",
+  "headline_metrics": {
+    "currierB_prefix_diff_root_z": 3.5,
+    "currierB_prefix_diff_root_p": 0.00332,
+    "currierB_suffix_diff_root_z": 14.65,
+    "currierB_suffix_diff_root_p": 0.00332,
+    "currierA_prefix_diff_root_z": 7.36,
+    "currierA_prefix_diff_root_p": 0.00332,
+    "currierA_suffix_diff_root_z": 11.88,
+    "currierA_suffix_diff_root_p": 0.00332,
+    "latin_prefix2_diff_root_z": 5.27,
+    "latin_suffix2_diff_root_z": 0.05
+  },
+  "currier_B_only": {
+    "n_folios": 82,
+    "n_word_types_ge_min": 242,
+    "n_diff_root_pairs": 28281,
+    "prefix_same_diff_root": {
+      "same_affix_diff_root_cos": 0.0904,
+      "diff_affix_diff_root_cos": 0.0681,
+      "delta": 0.0223,
+      "perm_z": 3.5,
+      "perm_p": 0.00332
+    },
+    "suffix_same_diff_root": {
+      "same_affix_diff_root_cos": 0.1485,
+      "diff_affix_diff_root_cos": 0.0672,
+      "delta": 0.0813,
+      "perm_z": 14.65,
+      "perm_p": 0.00332
+    }
+  },
+  "currier_A_only": {
+    "n_folios": 114,
+    "n_word_types_ge_min": 227,
+    "n_diff_root_pairs": 24738,
+    "prefix_same_diff_root": {
+      "same_affix_diff_root_cos": 0.0319,
+      "diff_affix_diff_root_cos": 0.0105,
+      "delta": 0.0214,
+      "perm_z": 7.36,
+      "perm_p": 0.00332
+    },
+    "suffix_same_diff_root": {
+      "same_affix_diff_root_cos": 0.0502,
+      "diff_affix_diff_root_cos": 0.0094,
+      "delta": 0.0408,
+      "perm_z": 11.88,
+      "perm_p": 0.00332
+    }
+  },
+  "latin_celsus_control": {
+    "n_folios": 100,
+    "n_word_types_ge_min": 212,
+    "n_diff_root_pairs": 22225,
+    "prefix_same_diff_root": {
+      "same_affix_diff_root_cos": 0.0308,
+      "diff_affix_diff_root_cos": 0.0019,
+      "delta": 0.0289,
+      "perm_z": 5.27,
+      "perm_p": 0.00332
+    },
+    "suffix_same_diff_root": {
+      "same_affix_diff_root_cos": 0.0026,
+      "diff_affix_diff_root_cos": 0.0025,
+      "delta": 0.0001,
+      "perm_z": 0.05,
+      "perm_p": 0.43189
+    }
+  }
+}
