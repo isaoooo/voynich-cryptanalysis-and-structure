@@ -300,6 +300,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r335 = load("exp335_f57v_ring3_17char_periodicity_vs_zodiac_lz_direct_mapping.json")
     r336 = load("exp336_zodiac_solstice_flip_labels_vs_rings_confound_control.json")
     r338 = load("exp338_ab_unified_ol_or_edy_roots_vs_latin_alignment.json")
+    r339 = load("exp339_zodiac_lz_a_vs_e_minimal_pairs_and_slot_template_anatomy.json")
+    r340 = load("exp340_340exp_milestone_zodiac_warm_cold_bridge_to_herbal_and_q20.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -823,6 +825,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp336_zodiac_lz_month_trend_spearman", "positive_claim", float(r336["month_trend_spearman"]["month_vs_Lz_a_minus_e"]["p"])),
         ("exp336_zodiac_ring_month_trend_null_check", "null_result", float(r336["month_trend_spearman"]["month_vs_Ring_a_minus_e"]["p"])),
         ("exp338_unified_ab_vs_macer_qap_null_check", "null_result", float(r338["partB_external_latin_top30_pmi_qap"]["MS408_Unified_AB_vs_Macer"]["perm_p"])),
+        ("exp339_zodiac_identical_4slot_frame_a_e_fisher", "positive_claim", float(r339["partB_identical_4slot_frame_a_e_minimal_pairs"]["pooled_within_shared_frames_2x2"]["fisher_p"])),
+        ("exp339_zodiac_po_gt_template_solstice_fisher", "positive_claim", float(r339["partC_top_prefix_gallows_templates"][0]["fisher_p"])),
+        ("exp339_zodiac_po_gk_template_solstice_fisher", "positive_claim", float(r339["partC_top_prefix_gallows_templates"][1]["fisher_p"])),
+        ("exp340_herbalA_vs_recipes_pre_post_zodiac_fisher", "positive_claim", float(r340["partA_herbalA_vs_recipes_pre_post_fisher"]["p"])),
+        ("exp340_q20_archetypes_zodiac_vowel_kruskal", "positive_claim", float(r340["partB_q20_kruskal_a_minus_e"]["p"])),
+        ("exp340_herbalA_pre_post_zodiac_vs_root_visual_null_check", "null_result", float(r340["partC_herbalA_pre_minus_post_zodiac_vs_root_visuals"]["vs_vert_centroid_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

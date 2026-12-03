@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 99 (340-Exp Milestone): Productive Zodiac a&lt;-&gt;e Solstice Operator Across Fixed 4-Slot Frames (Exp339), Zodiac-to-Herbal/Recipes Bridge (Exp340) &amp; 19th CSV Unified 5-Slot Atlas (Exp341)">
+  <title>Figure 99 (340-Exp Milestone): Productive Zodiac a&lt;-&gt;e Solstice Operator Across Fixed 4-Slot Frames (Exp339), Zodiac-to-Herbal/Recipes Bridge (Exp340) &amp; 19th CSV Unified 5-Slot Atlas (Exp341)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 99 (340-Exp Milestone) — Zodiac Fixed-Frame a&lt;-&gt;e Flip (Exp339), Herbal/Recipes Bridge (Exp340) &amp; 5-Slot Atlas CSV (Exp341)</text>
+  <text x="28" y="53" class="note">Exp339: Holding all 4 non-vowel slots fixed, V:a-&gt;V:e flips at OR=49.5 (p=4.8e-5) across 3 independent templates; Exp340: Pre- vs Post-Solstice Zodiac roots split Herbal-A vs Recipes (OR=1.88, p=7.2e-22); Exp341: 19th CSV covers 100% tokens.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Productive V:a -&gt; V:e Flip Inside Fixed Templates (Exp339)</text>
+  <text x="128.0" y="122" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Identical 4-Slot</text>
+  <rect x="136.0" y="111" width="118.6" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="136.0" y="119" width="12.1" height="6" rx="1.5" fill="#059669"/>
+  <text x="259.6" y="122" class="val" style="font-size:6.8px">a/(a+e): 81.8%-&gt;8.3% (OR=49.5, p=4.8e-5)</text>
+  <text x="128.0" y="152" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">P:o + G:t (n=86)</text>
+  <rect x="136.0" y="141" width="46.0" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="136.0" y="149" width="4.0" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="187.0" y="152" class="val" style="font-size:6.8px">V:a 31.7%-&gt;0.0% (p=1.6e-4)</text>
+  <text x="128.0" y="182" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">P:o + G:k (n=84)</text>
+  <rect x="136.0" y="171" width="53.1" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="136.0" y="179" width="6.8" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="194.1" y="182" class="val" style="font-size:6.8px">V:a 36.6%-&gt;4.7% (OR=19.2, p=7.1e-5)</text>
+  <text x="128.0" y="212" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Bare NONE (n=42)</text>
+  <rect x="136.0" y="201" width="114.3" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="136.0" y="209" width="64.4" height="6" rx="1.5" fill="#7c3aed"/>
+  <text x="255.3" y="212" class="val" style="font-size:6.8px">V:a 78.8%-&gt;44.4% (OR=19.5, p=0.021)</text>
+  <text x="40" y="255" class="val" style="font-size:7.0px;fill:#059669">9/11 identical 4-slot frames have V:a earlier than V:e (binom p=0.0327): productive operator!</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Exclusive Pre (68) vs. Post (45) Zodiac Roots in Prose (Exp340A)</text>
+  <text x="554.0" y="120" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Herbal-A</text>
+  <rect x="562.0" y="109.5" width="91.7" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="562.0" y="116.5" width="59.5" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="658.7" y="120" class="val" style="font-size:6.9px">Pre=12.7% vs Post=8.3% (norm 1.02x)</text>
+  <text x="554.0" y="146" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Balneo (B)</text>
+  <rect x="562.0" y="135.5" width="104.0" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="562.0" y="142.5" width="70.1" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="671.0" y="146" class="val" style="font-size:6.9px">Pre=14.4% vs Post=9.7% (norm 0.98x)</text>
+  <text x="554.0" y="172" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Herbal-B</text>
+  <rect x="562.0" y="161.5" width="90.8" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="562.0" y="168.5" width="90.4" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="657.8" y="172" class="val" style="font-size:6.9px">Pre=12.6% vs Post=12.6% (norm 0.66x)</text>
+  <text x="554.0" y="198" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Recipes (S)</text>
+  <rect x="562.0" y="187.5" width="71.1" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="562.0" y="194.5" width="86.6" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="653.6" y="198" class="val" style="font-size:6.9px">Pre=9.9% vs Post=12.0% (norm 0.54x)</text>
+  <text x="554.0" y="224" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Pharma (P)</text>
+  <rect x="562.0" y="213.5" width="75.3" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="562.0" y="220.5" width="102.2" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="669.2" y="224" class="val" style="font-size:6.9px">Pre=10.5% vs Post=14.2% (norm 0.49x)</text>
+  <text x="482" y="255" class="val" style="font-size:7.0px;fill:#2563eb">Herbal-A vs Recipes Pre/Post Fisher OR=1.88 (p=7.21e-22)! Herbal-A visuals null (p=0.97).</text>
+  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="304" class="subtitle">C. Quire-20 Recipe Archetypes on Zodiac Vowel Axis (Exp340B)</text>
+  <text x="144.0" y="340" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Arch1 Nominal/Astro</text>
+  <rect x="152.0" y="331" width="15.2" height="10" rx="2" fill="#d97706"/>
+  <text x="172.2" y="340" class="val" style="font-size:6.9px">(a-e)=-2.9pp | V:a=22.1% | PostZ=10.1%</text>
+  <text x="144.0" y="374" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Arch2 Bot./Pharma</text>
+  <rect x="152.0" y="365" width="61.4" height="10" rx="2" fill="#059669"/>
+  <text x="218.4" y="374" class="val" style="font-size:6.9px">(a-e)=-11.8pp | V:a=16.1% | PostZ=11.5%</text>
+  <text x="144.0" y="408" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Arch0 Balneo-Fluid</text>
+  <rect x="152.0" y="399" width="96.9" height="10" rx="2" fill="#2563eb"/>
+  <text x="253.9" y="408" class="val" style="font-size:6.9px">(a-e)=-18.6pp | V:a=14.6% | PostZ=15.5%</text>
+  <text x="40" y="454" class="val" style="font-size:7.1px;fill:#0f172a">Kruskal-Wallis H=6.78 (p=0.0337): Arch0 coldest (-18.6pp), Arch1 warmest (-2.9pp).</text>
+  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="304" class="subtitle">D. 19th CSV Ledger: Unified 5-Slot Meaning Atlas (Exp341, 21 Rules)</text>
+  <text x="584.0" y="338" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">&gt;=1 Verified Slot</text>
+  <rect x="592.0" y="329" width="145.0" height="10" rx="2" fill="#059669"/>
+  <text x="742.0" y="338" class="val" style="font-size:7.1px">100.00% of all 38,190 tokens</text>
+  <text x="584.0" y="368" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">&gt;=2 Verified Slots</text>
+  <rect x="592.0" y="359" width="134.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="731.5" y="368" class="val" style="font-size:7.1px">92.78% of all 38,190 tokens</text>
+  <text x="584.0" y="398" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">&gt;=3 Verified Slots</text>
+  <rect x="592.0" y="389" width="87.9" height="10" rx="2" fill="#7c3aed"/>
+  <text x="684.9" y="398" class="val" style="font-size:7.1px">60.64% of all 38,190 tokens</text>
+  <text x="482" y="438" class="val" style="font-size:7.0px;fill:#059669">Exported: data/ms408_340exp_verified_5slot_meaning_atlas.csv (21 rules, 5 layers)</text>
+  <text x="482" y="456" class="axis" style="font-size:6.9px;fill:#475569">Hard epistemic cap &lt;=85/100; explicit null boundaries logged; 0 plaintext words claimed.</text>
+  <text x="28" y="498" class="note">v12.13.0 (340-Exp Milestone): 341 experiments, 99 figures, 19 CSVs, 527 primary tests (347/351 global BH-FDR &lt; 0.05; 20/20 Frozen Core).</text>
+</svg>

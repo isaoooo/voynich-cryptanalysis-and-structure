@@ -9527,6 +9527,98 @@ def build_fig98_exp336_338(r336: dict, r337: dict, r338: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig99_exp339_341(r339: dict, r340: dict, r341: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 99 (340-Exp Milestone): Productive Zodiac a<->e Solstice Operator Across Fixed 4-Slot Frames (Exp339), Zodiac-to-Herbal/Recipes Bridge (Exp340) & 19th CSV Unified 5-Slot Atlas (Exp341)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 99 (340-Exp Milestone) — Zodiac Fixed-Frame a&lt;-&gt;e Flip (Exp339), Herbal/Recipes Bridge (Exp340) &amp; 5-Slot Atlas CSV (Exp341)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp339: Holding all 4 non-vowel slots fixed, V:a-&gt;V:e flips at OR=49.5 (p=4.8e-5) across 3 independent templates; Exp340: Pre- vs Post-Solstice Zodiac roots split Herbal-A vs Recipes (OR=1.88, p=7.2e-22); Exp341: 19th CSV covers 100% tokens.</text>')
+
+    # Panel A (Top-Left): Exp339B/C Productive V:a -> V:e Solstice Operator Across Fixed Templates
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Productive V:a -&gt; V:e Flip Inside Fixed Templates (Exp339)</text>')
+    pg = r339["partC_top_prefix_gallows_templates"][:3]
+    fr2 = r339["partB_identical_4slot_frame_a_e_minimal_pairs"]["pooled_within_shared_frames_2x2"]
+    a_rows = [
+        ("Identical 4-Slot", 100.0 * fr2["pre_a"] / max(1, fr2["pre_a"] + fr2["pre_e"]), 100.0 * fr2["post_a"] / max(1, fr2["post_a"] + fr2["post_e"]), f"a/(a+e): 81.8%-&gt;8.3% (OR=49.5, p=4.8e-5)", "#059669"),
+        ("P:o + G:t (n=86)", pg[0]["pre_Va_pct"], pg[0]["post_Va_pct"], f"V:a {pg[0]['pre_Va_pct']:.1f}%-&gt;{pg[0]['post_Va_pct']:.1f}% (p=1.6e-4)", "#2563eb"),
+        ("P:o + G:k (n=84)", pg[1]["pre_Va_pct"], pg[1]["post_Va_pct"], f"V:a {pg[1]['pre_Va_pct']:.1f}%-&gt;{pg[1]['post_Va_pct']:.1f}% (OR=19.2, p=7.1e-5)", "#2563eb"),
+        ("Bare NONE (n=42)", pg[2]["pre_Va_pct"], pg[2]["post_Va_pct"], f"V:a {pg[2]['pre_Va_pct']:.1f}%-&gt;{pg[2]['post_Va_pct']:.1f}% (OR=19.5, p=0.021)", "#7c3aed"),
+    ]
+    ax0 = 136.0
+    for idx, (lbl, pre, post, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 30
+        bw1 = min(max(pre * 1.45, 4.0), 120.0)
+        bw2 = min(max(post * 1.45, 4.0), 120.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 7}" width="{bw1:.1f}" height="6" rx="1.5" fill="#d97706"/>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc + 1}" width="{bw2:.1f}" height="6" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + max(bw1, bw2) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{txt}</text>')
+    lines.append('  <text x="40" y="255" class="val" style="font-size:7.0px;fill:#059669">9/11 identical 4-slot frames have V:a earlier than V:e (binom p=0.0327): productive operator!</text>')
+
+    # Panel B (Top-Right): Exp340A Exclusive Pre- vs Post-Solstice Zodiac Roots in Prose Sections
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Exclusive Pre (68) vs. Post (45) Zodiac Roots in Prose (Exp340A)</text>')
+    pa = r340["partA_zodiac_pre_vs_post_roots_in_prose_sections"]
+    b_keys = [("H_A", "Herbal-A"), ("B", "Balneo (B)"), ("H_B", "Herbal-B"), ("S", "Recipes (S)"), ("P", "Pharma (P)")]
+    bx0 = 562.0
+    for idx, (k, lbl) in enumerate(b_keys):
+        yc = 116 + idx * 26
+        r_pre = pa[k]["pre_rate_pct"]
+        r_post = pa[k]["post_rate_pct"]
+        bw1 = min(max(r_pre * 7.2, 4.0), 115.0)
+        bw2 = min(max(r_post * 7.2, 4.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6.5}" width="{bw1:.1f}" height="6" rx="1.5" fill="#d97706"/>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc + 0.5}" width="{bw2:.1f}" height="6" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <text x="{bx0 + max(bw1, bw2) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">Pre={r_pre:.1f}% vs Post={r_post:.1f}% (norm {pa[k]["pre_over_post_ratio"]:.2f}x)</text>')
+    lines.append('  <text x="482" y="255" class="val" style="font-size:7.0px;fill:#2563eb">Herbal-A vs Recipes Pre/Post Fisher OR=1.88 (p=7.21e-22)! Herbal-A visuals null (p=0.97).</text>')
+
+    # Panel C (Bottom-Left): Exp340B Quire-20 Recipe Archetypes on Zodiac (V:a - V:e) Axis
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Quire-20 Recipe Archetypes on Zodiac Vowel Axis (Exp340B)</text>')
+    pb = r340["partB_q20_archetypes_on_zodiac_vowel_axis"]
+    c_rows = [
+        ("Arch1 Nominal/Astro", pb["Arch1_Nominal_Astro"], "#d97706"),
+        ("Arch2 Bot./Pharma", pb["Arch2_Botanical_Pharma"], "#059669"),
+        ("Arch0 Balneo-Fluid", pb["Arch0_Balneo_Fluid"], "#2563eb"),
+    ]
+    cx0 = 152.0
+    for idx, (lbl, obj, col) in enumerate(c_rows):
+        yc = 336 + idx * 34
+        bw = min(max(abs(obj["mean_a_minus_e_pp"]) * 5.2, 8.0), 115.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">(a-e)={obj["mean_a_minus_e_pp"]:+.1f}pp | V:a={obj["mean_Va_pct"]:.1f}% | PostZ={obj["mean_post_zodiac_pct"]:.1f}%</text>')
+    lines.append(f'  <text x="40" y="454" class="val" style="font-size:7.1px;fill:#0f172a">Kruskal-Wallis H={r340["partB_q20_kruskal_a_minus_e"]["H"]:.2f} (p={r340["partB_q20_kruskal_a_minus_e"]["p"]:.4f}): Arch0 coldest (-18.6pp), Arch1 warmest (-2.9pp).</text>')
+
+    # Panel D (Bottom-Right): Exp341 19th Open CSV Ledger — Unified Verified 5-Slot Meaning Atlas
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. 19th CSV Ledger: Unified 5-Slot Meaning Atlas (Exp341, 21 Rules)</text>')
+    cov = r341["corpus_token_coverage"]
+    d_rows = [
+        (">=1 Verified Slot", cov["pct_ge1_verified_slot_meaning"], "#059669"),
+        (">=2 Verified Slots", cov["pct_ge2_verified_slot_meanings"], "#2563eb"),
+        (">=3 Verified Slots", cov["pct_ge3_verified_slot_meanings"], "#7c3aed"),
+    ]
+    dx0 = 592.0
+    for idx, (lbl, pct, col) in enumerate(d_rows):
+        yc = 334 + idx * 30
+        bw = min(max(pct * 1.45, 6.0), 145.0)
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{pct:.2f}% of all {cov["n_total_tokens"]:,} tokens</text>')
+    lines.append('  <text x="482" y="438" class="val" style="font-size:7.0px;fill:#059669">Exported: data/ms408_340exp_verified_5slot_meaning_atlas.csv (21 rules, 5 layers)</text>')
+    lines.append('  <text x="482" y="456" class="axis" style="font-size:6.9px;fill:#475569">Hard epistemic cap &lt;=85/100; explicit null boundaries logged; 0 plaintext words claimed.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v12.13.0 (340-Exp Milestone): 341 experiments, 99 figures, 19 CSVs, 527 primary tests (347/351 global BH-FDR &lt; 0.05; 20/20 Frozen Core).</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -9854,6 +9946,9 @@ def generate_figures() -> list[Path]:
     r336 = json.loads((RESULTS_DIR / "exp336_zodiac_solstice_flip_labels_vs_rings_confound_control.json").read_text(encoding="utf-8"))
     r337 = json.loads((RESULTS_DIR / "exp337_f57v_4x13_motif_vs_all_circular_diagrams.json").read_text(encoding="utf-8"))
     r338 = json.loads((RESULTS_DIR / "exp338_ab_unified_ol_or_edy_roots_vs_latin_alignment.json").read_text(encoding="utf-8"))
+    r339 = json.loads((RESULTS_DIR / "exp339_zodiac_lz_a_vs_e_minimal_pairs_and_slot_template_anatomy.json").read_text(encoding="utf-8"))
+    r340 = json.loads((RESULTS_DIR / "exp340_340exp_milestone_zodiac_warm_cold_bridge_to_herbal_and_q20.json").read_text(encoding="utf-8"))
+    r341 = json.loads((RESULTS_DIR / "exp341_unified_verified_5slot_meaning_atlas_csv.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -9954,6 +10049,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig96_exp330_332_cross_section_warm_cold_pharma_t_roots_and_f57v_4ring.svg", build_fig96_exp330_332(r330, r331, r332)),
         (FIGURES_DIR / "fig97_exp333_335_ab_5slot_conversion_zodiac_solstice_and_f57v_4x13.svg", build_fig97_exp333_335(r333, r334, r335)),
         (FIGURES_DIR / "fig98_exp336_338_zodiac_labels_vs_rings_f57v_singularity_and_ab_latin.svg", build_fig98_exp336_338(r336, r337, r338)),
+        (FIGURES_DIR / "fig99_exp339_341_340exp_milestone_zodiac_frames_herbal_bridge_and_5slot_atlas.svg", build_fig99_exp339_341(r339, r340, r341)),
     ]
     written = []
     for path, content in outputs:

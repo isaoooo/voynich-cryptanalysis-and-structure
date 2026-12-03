@@ -354,6 +354,9 @@ from exp335_f57v_ring3_17char_periodicity_vs_zodiac_lz_direct_mapping import run
 from exp336_zodiac_solstice_flip_labels_vs_rings_confound_control import run_exp336
 from exp337_f57v_4x13_motif_vs_all_circular_diagrams import run_exp337
 from exp338_ab_unified_ol_or_edy_roots_vs_latin_alignment import run_exp338
+from exp339_zodiac_lz_a_vs_e_minimal_pairs_and_slot_template_anatomy import run_exp339
+from exp340_340exp_milestone_zodiac_warm_cold_bridge_to_herbal_and_q20 import run_exp340
+from exp341_unified_verified_5slot_meaning_atlas_csv import run_exp341
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -363,7 +366,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.12.0 — 338 Experiments)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v12.13.0 — 341 Experiments)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -719,6 +722,9 @@ def main():
     r336 = run_exp336()
     r337 = run_exp337()
     r338 = run_exp338()
+    r339 = run_exp339()
+    r340 = run_exp340()
+    r341 = run_exp341()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -735,7 +741,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "12.12.0",
+        "version": "12.13.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1152,6 +1158,9 @@ def main():
             "exp336_zodiac_lz_month_r": r336["month_trend_spearman"]["month_vs_Lz_a_minus_e"]["r"],
             "exp337_total_rings_audited": r337["total_circular_rings_ge8_tokens"],
             "exp338_ab_cos_lift": r338["partA_currier_AB_overlap"]["vocab_cosine_lift_uni_over_raw"],
+            "exp339_zodiac_4slot_frame_or": r339["partB_identical_4slot_frame_a_e_minimal_pairs"]["pooled_within_shared_frames_2x2"]["odds_ratio"],
+            "exp340_herbalA_vs_recipes_zodiac_or": r340["partA_herbalA_vs_recipes_pre_post_fisher"]["odds_ratio"],
+            "exp341_atlas_cov_ge2_pct": r341["corpus_token_coverage"]["pct_ge2_verified_slot_meanings"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1507,3 +1507,18 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Yet unanchored Top-30 PMI QAP alignment against real medieval Latin (*Macer Floridus* `z = -0.40, p = 0.663`; *Celsus* `z = -1.15, p = 0.875`) tests **null**, confirming Currier A/B unification clarifies an internal 5-slot combinatorial system rather than a 1:1 Latin prose cipher.
 
 ![Figure 98 — Zodiac Solstice Labels vs Rings, f57v Singularity & A/B Unification vs Latin](../figures/fig98_exp336_338_zodiac_labels_vs_rings_f57v_singularity_and_ab_latin.svg)
+
+
+---
+
+## Section 98: 340-Experiment Milestone — Productive Zodiac `a↔e` Solstice Operator, Zodiac-to-Herbal/Recipes Bridge & 19th CSV Unified 5-Slot Meaning Atlas (`exp339`–`exp341`, `v12.13.0`)
+
+- **Experiment 339 — Exact `a↔e` Minimal Pairs & Fixed-Frame Solstice Operator Inside Zodiac `Lz` (`src/exp339_zodiac_lz_a_vs_e_minimal_pairs_and_slot_template_anatomy.py`)**:
+  - Holding ALL FOUR non-vowel slots (`P + G + RF + S`) strictly identical (`n = 11` shared frames), **`9 / 11` (`81.8%`, `binom p = 0.0327`)** have `V:a` earlier than `V:e`, with a pooled 2×2 solstice flip of **`Pre (a=18, e=4)` vs `Post (a=1, e=11)` -> `OR = 49.5, p = 4.81e-5`**.
+  - Independently replicates across **three distinct Prefix+Gallows templates**: `P:o + G:t` (`n = 86`, Pre `a=31.7%/e=21.7%` -> Post `a=0.0%/e=53.8%, p = 1.60e-4`), `P:o + G:k` (`n = 84`, `OR = 19.2, p = 7.09e-5`), and bare `P:NONE + G:NONE` (`n = 42`, Pre `a=78.8%/e=3.0%` -> Post `a=44.4%/e=33.3%, OR = 19.5, p = 0.0211`).
+- **Experiment 340 — 340-Experiment Milestone: Zodiac Warm/Cold Root Bridge to Herbal-A & Quire-20 Recipes (`src/exp340_340exp_milestone_zodiac_warm_cold_bridge_to_herbal_and_q20.json`)**:
+  - Exclusive Pre-Solstice (`68` peeled skeletons) vs. Exclusive Post-Solstice (`45` peeled skeletons) Zodiac `Lz` roots differentially populate **Herbal-A (`Pre 12.74% vs Post 8.27%`) vs. Quire-20 Recipes (`Pre 9.87% vs Post 12.03%`, Fisher `OR = 1.88, p = 7.21e-22`)** and **Pharma (`Pre 10.46% vs Post 14.19%`)**, and order Q20 archetypes on `(V:a - V:e)` (`Kruskal H = 6.78, p = 0.0337`), while Herbal-A root visuals test null (`p = 0.97`).
+- **Experiment 341 — 19th Open SHA-256 CSV Ledger: Unified Verified 5-Slot Meaning Atlas (`src/exp341_unified_verified_5slot_meaning_atlas_csv.py`, `data/ms408_340exp_verified_5slot_meaning_atlas.csv`)**:
+  - Compiles `21` empirically verified, confound-controlled 5-slot meanings across all `5` slot layers with explicit replication domains, explicit null/falsified boundaries, and hard epistemic cap `<= 85/100` (`0` historical plaintext words claimed), covering **`100.00%` of all MS 408 tokens with `>= 1`**, **`92.78%` with `>= 2`**, and **`60.64%` with `>= 3`** verified slot meanings.
+
+![Figure 99 — 340-Exp Milestone: Zodiac Fixed-Frame Flip, Herbal/Recipes Bridge & 5-Slot Atlas CSV](../figures/fig99_exp339_341_340exp_milestone_zodiac_frames_herbal_bridge_and_5slot_atlas.svg)

@@ -1,0 +1,142 @@
+{
+  "experiment": "Exp341_Unified_Verified_5Slot_Meaning_Atlas_CSV_Export",
+  "csv_path": "data/ms408_340exp_verified_5slot_meaning_atlas.csv",
+  "n_atlas_entries": 21,
+  "n_slot_layers_covered": 5,
+  "max_epistemic_confidence": 85,
+  "historical_plaintext_words_claimed": 0,
+  "corpus_token_coverage": {
+    "n_total_tokens": 38190,
+    "pct_ge1_verified_slot_meaning": 100.0,
+    "pct_ge2_verified_slot_meanings": 92.78,
+    "pct_ge3_verified_slot_meanings": 60.64
+  },
+  "entries_summary": [
+    {
+      "feature_id": "P:o",
+      "meaning": "Entity/Diagram-Label & Nominal Operator",
+      "all_pct": 19.17,
+      "conf": 85
+    },
+    {
+      "feature_id": "P:qo",
+      "meaning": "Operational/Process Opener & Fluid/Balneo Anchor",
+      "all_pct": 13.05,
+      "conf": 85
+    },
+    {
+      "feature_id": "P:ch",
+      "meaning": "Botanical/Herbal Canopy-Heavy & Process Clause Marker",
+      "all_pct": 15.07,
+      "conf": 78
+    },
+    {
+      "feature_id": "P:sh",
+      "meaning": "Early-Line Opener & Botanical/Process Clause Marker",
+      "all_pct": 7.67,
+      "conf": 82
+    },
+    {
+      "feature_id": "P:NONE",
+      "meaning": "Bare/Unprefixed Nominal & Warm-Half Zodiac Marker",
+      "all_pct": 24.93,
+      "conf": 80
+    },
+    {
+      "feature_id": "G:t",
+      "meaning": "Scribe-1 Herbal-A Root-Heavy Botanical Marker & Productive Zodiac Stem",
+      "all_pct": 17.48,
+      "conf": 82
+    },
+    {
+      "feature_id": "G:k",
+      "meaning": "Currier-B / Cold-Half / Process-Domain Gallows Core",
+      "all_pct": 28.33,
+      "conf": 85
+    },
+    {
+      "feature_id": "G:p",
+      "meaning": "Paragraph-Initial Header / Line-1 Opener Marker",
+      "all_pct": 3.93,
+      "conf": 85
+    },
+    {
+      "feature_id": "G:f",
+      "meaning": "Paragraph-Initial Header / Rare Botanical Opener",
+      "all_pct": 1.11,
+      "conf": 82
+    },
+    {
+      "feature_id": "V:a",
+      "meaning": "Zodiac Pre-Solstice (Warm/Mar-Jul) Solar-Calendar Vowel Dial",
+      "all_pct": 16.06,
+      "conf": 85
+    },
+    {
+      "feature_id": "V:e",
+      "meaning": "Zodiac Post-Solstice (Cold/Aug-Dec) & Process/Recipe Vowel Dial",
+      "all_pct": 22.71,
+      "conf": 85
+    },
+    {
+      "feature_id": "V:o",
+      "meaning": "Botanical/Herbal Nominal Vowel Anchor",
+      "all_pct": 33.24,
+      "conf": 84
+    },
+    {
+      "feature_id": "V:NONE",
+      "meaning": "Celestial Star-Label Marker & Currier-A Compact Stem",
+      "all_pct": 27.99,
+      "conf": 83
+    },
+    {
+      "feature_id": "RF:t",
+      "meaning": "Scribe-1 Herbal-A Root-Heavy Botanical Classifier",
+      "all_pct": 7.16,
+      "conf": 83
+    },
+    {
+      "feature_id": "RF:h",
+      "meaning": "Herbal-A Canopy-Heavy & Celestial Star-Label Classifier",
+      "all_pct": 19.96,
+      "conf": 83
+    },
+    {
+      "feature_id": "RF:k",
+      "meaning": "Currier-B / Process / Recipe Root-Final Classifier",
+      "all_pct": 12.85,
+      "conf": 84
+    },
+    {
+      "feature_id": "S:edy",
+      "meaning": "Currier-B Process/Fluid Verb-Like Operator & Chain-Forming Suffix",
+      "all_pct": 10.57,
+      "conf": 85
+    },
+    {
+      "feature_id": "S:ol",
+      "meaning": "Currier-A Botanical Nominal Counterpart of Currier-B `-edy`",
+      "all_pct": 6.36,
+      "conf": 85
+    },
+    {
+      "feature_id": "S:or",
+      "meaning": "Currier-A Nominal/Ingredient Counterpart of Currier-B `-edy`",
+      "all_pct": 3.95,
+      "conf": 84
+    },
+    {
+      "feature_id": "S:m",
+      "meaning": "Strict Record/Line-Final Closer Operator",
+      "all_pct": 0.9,
+      "conf": 85
+    },
+    {
+      "feature_id": "S:aiin",
+      "meaning": "High-Frequency Clause-Medial / Ingredient-Pivot Nominal Suffix",
+      "all_pct": 5.59,
+      "conf": 84
+    }
+  ]
+}
