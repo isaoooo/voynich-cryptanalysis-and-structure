@@ -361,6 +361,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r398 = load("exp398_circa_instans_antidotarium_slot_structure_vs_q20.json")
     r399 = load("exp399_full_codex_224folio_operational_table_atlas_csv.json")
     r400 = load("exp400_400exp_milestone_grand_synthesis_and_decipherment_boundary.json")
+    r401 = load("exp401_cappelli_direct_expansion_lexical_hit_test.json")
+    r402 = load("exp402_cappelli_expansion_on_zodiac_pharma_f116v_anchors.json")
+    r403 = load("exp403_cappelli_shape_vs_phonetic_double_dissociation.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1004,6 +1007,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp397_5dial_stroke_hierarchy_kruskal", "positive_claim", max(float(r397["five_dial_stroke_hierarchy"]["kruskal_p"]), 1e-300)),
         ("exp398_q20_50_50_echo_wilcoxon", "positive_claim", float(r398["MS408_Q20_StarParagraphs"]["within_recipe_50_50_5dial_echo_p"])),
         ("exp399_codex_wide_206folio_lofo_wilcoxon", "positive_claim", float(r399["codex_wide_wilcoxon_p_gt_0"])),
+        ("exp401_fixed_cappelli_latin_null_check", "null_result", float(r401["regime1_fixed_visual_cappelli_MS408"]["latin_perm_p_1000x"])),
+        ("exp402_zodiac_cappelli_null_check", "null_result", float(r402["Zodiac_Cappelli_SignMonth_Alignment"]["perm_p_1000x"])),
+        ("exp402_pharma_cappelli_null_check", "null_result", float(r402["Pharma_Labels_vs_Prose_BotanicalNouns"]["perm_p_500x"])),
+        ("exp403_cappelli_bigram_225cell_perm", "positive_claim", float(r403["Axis3_CharBigramMatrix_225cells"]["perm_p_10000x"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

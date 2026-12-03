@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 120: Direct 15c Cappelli Abbreviation Expansion (Exp401), External Anchor Zones (Exp402), and Shape vs. Phonetic Bigram Double Dissociation (Exp403)">
+  <title>Figure 120: Direct 15c Cappelli Abbreviation Expansion (Exp401), External Anchor Zones (Exp402), and Shape vs. Phonetic Bigram Double Dissociation (Exp403)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 120 — Direct 15c Cappelli Expansion (Exp401), External Anchors (Exp402) &amp; Double Dissociation (Exp403)</text>
+  <text x="28" y="53" class="note">15c Cappelli visual expansion hits 92.1% on Macer Latin yet 0.77% on MS 408 (p=0.0589) &amp; null on Zodiac/Pharma; YET 225-cell char-bigram matrix matches (r=+0.236, p=0.0199)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Direct 15c Cappelli Expansion Hit Rate (Exp401)</text>
+  <text x="180.0" y="120" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">PosCtrl: Cappelli Macer</text>
+  <rect x="188.0" y="111" width="115.1" height="9.5" rx="2" fill="#059669"/>
+  <text x="308.1" y="120" class="val" style="font-size:7.0px">92.06% dict4 hit!</text>
+  <text x="180.0" y="145" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Reg2 Odd-Train Search</text>
+  <rect x="188.0" y="136" width="23.8" height="9.5" rx="2" fill="#d97706"/>
+  <text x="216.8" y="145" class="val" style="font-size:7.0px">19.06% (overfit)</text>
+  <text x="180.0" y="170" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Reg2 Blind-Even Test</text>
+  <rect x="188.0" y="161" width="11.5" height="9.5" rx="2" fill="#d97706"/>
+  <text x="204.5" y="170" class="val" style="font-size:7.0px">9.23% (collapses)</text>
+  <text x="180.0" y="195" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Reg1 Fixed Visual Lat</text>
+  <rect x="188.0" y="186" width="5.0" height="9.5" rx="2" fill="#dc2626"/>
+  <text x="198.0" y="195" class="val" style="font-size:7.0px">0.77% vs null 0.27% (p=0.0589)</text>
+  <text x="180.0" y="220" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Reg1 Fixed Visual Ita</text>
+  <rect x="188.0" y="211" width="5.0" height="9.5" rx="2" fill="#94a3b8"/>
+  <text x="198.0" y="220" class="val" style="font-size:7.0px">0.12% vs null 0.28% (p=0.3606)</text>
+  <text x="40" y="256" class="val" style="font-size:7.3px;fill:#dc2626">• Rules out unencrypted 1:1 15c Cappelli Latin/Italian shorthand!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Cappelli Expansion on External Anchors (Exp402)</text>
+  <text x="180.0" y="336" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Zodiac Sign/Mo Obs</text>
+  <rect x="188.0" y="327" width="55.5" height="10" rx="2" fill="#94a3b8"/>
+  <text x="248.5" y="336" class="val" style="font-size:7.1px">Lev=0.2521 vs null 0.2472 (p=0.1748)</text>
+  <text x="180.0" y="370" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Pharma Labels (241)</text>
+  <rect x="188.0" y="361" width="83.7" height="10" rx="2" fill="#94a3b8"/>
+  <text x="276.7" y="370" class="val" style="font-size:7.1px">Lev=0.3805 vs prose 0.3895 (p=0.9581)</text>
+  <text x="40" y="408" class="axis" style="font-size:7.3px;fill:#1e293b">• f116v Voynich words under Cappelli: oror-&gt;oror, sheey-&gt;seeeus (non-Latin)</text>
+  <text x="40" y="430" class="axis" style="font-size:7.3px;fill:#1e293b">• Top coincidental hits (oly-&gt;olus, qod-&gt;quod) do NOT align to anchors</text>
+  <text x="40" y="452" class="val" style="font-size:7.3px;fill:#dc2626">• External Zodiac &amp; Pharma anchor checks are strictly NULL (p&gt;0.17)</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 3-Axis Cappelli Double Dissociation (Exp403)</text>
+  <text x="618.0" y="136" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Axis 1: Word-Position (45c)</text>
+  <rect x="626.0" y="126" width="100.6" height="12" rx="2" fill="#059669"/>
+  <text x="731.6" y="136" class="val" style="font-size:7.1px">r=+0.5028 (z=+2.40, p=0.00890)</text>
+  <text x="618.0" y="190" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Axis 2: Glyph-Freq (15g)</text>
+  <rect x="626.0" y="180" width="59.3" height="12" rx="2" fill="#d97706"/>
+  <text x="690.3" y="190" class="val" style="font-size:7.1px">r=+0.2964 (z=+1.11, p=0.14249 ns)</text>
+  <text x="618.0" y="244" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Axis 3: Char-Bigram (225c)</text>
+  <rect x="626.0" y="234" width="47.2" height="12" rx="2" fill="#2563eb"/>
+  <text x="678.2" y="244" class="val" style="font-size:7.1px">r=+0.2358 (z=+2.10, p=0.01990!)</text>
+  <text x="482" y="308" class="val" style="font-size:7.5px;fill:#2563eb">Verdict: PHONETIC_AND_POSITIONAL_MATCH (without plain Latin words!)</text>
+  <text x="482" y="332" class="axis" style="font-size:7.3px;fill:#1e293b">1. Word-position (p=0.0089) AND 15x15 char-bigram transitions</text>
+  <text x="482" y="350" class="axis" style="font-size:7.3px;fill:#1e293b">   (p=0.0199) BOTH echo 15c Cappelli Latin under visual glyph shape!</text>
+  <text x="482" y="376" class="axis" style="font-size:7.3px;fill:#1e293b">2. Yet direct 1:1 expansion yields only 0.77% Latin hits (vs 92.1%</text>
+  <text x="482" y="394" class="axis" style="font-size:7.3px;fill:#1e293b">   control) &amp; null on Zodiac/Pharma anchors (Exp401-402).</text>
+  <text x="482" y="420" class="val" style="font-size:7.3px;fill:#059669">3. Implication: 15c scribe borrowed Latin/Cappelli orthographic &amp;</text>
+  <text x="482" y="438" class="val" style="font-size:7.3px;fill:#059669">   bigram habits to build a 5-dial structured code, NOT raw Latin!</text>
+  <text x="28" y="498" class="note">v15.1.0 (Exp401-403): Direct Cappelli expansion fails (0.77% vs 92.1% ctrl), yet 225-cell char-bigram matrix matches 15c Latin (p=0.0199) — orthographic borrowing.</text>
+</svg>

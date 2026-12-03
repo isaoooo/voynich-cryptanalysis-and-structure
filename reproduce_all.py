@@ -416,6 +416,9 @@ from exp397_glyph_stroke_complexity_zipf_ergonomics_vs_latin import run_exp397
 from exp398_circa_instans_antidotarium_slot_structure_vs_q20 import run_exp398
 from exp399_full_codex_224folio_operational_table_atlas_csv import run_exp399
 from exp400_400exp_milestone_grand_synthesis_and_decipherment_boundary import run_exp400
+from exp401_cappelli_direct_expansion_lexical_hit_test import run_exp401
+from exp402_cappelli_expansion_on_zodiac_pharma_f116v_anchors import run_exp402
+from exp403_cappelli_shape_vs_phonetic_double_dissociation import run_exp403
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -425,7 +428,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.0.0 — 400 Experiments, 119 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.1.0 — 403 Experiments, 120 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -843,6 +846,9 @@ def main():
     r398 = run_exp398()
     r399 = run_exp399()
     r400 = run_exp400()
+    r401 = run_exp401()
+    r402 = run_exp402()
+    r403 = run_exp403()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -859,7 +865,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.0.0",
+        "version": "15.1.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1359,6 +1365,11 @@ def main():
             "exp398_q20_50_50_echo_lift": r398["MS408_Q20_StarParagraphs"]["within_recipe_50_50_5dial_echo_lift"],
             "exp399_codex_pos_lofo_pct": r399["pct_folios_positive_lofo_r"],
             "exp400_codex_mean_lofo_r": r400["verified_structural_pillars"]["codex_wide_blind_LOFO_mean_r"],
+            "exp401_fixed_cappelli_latin_hit_pct": r401["regime1_fixed_visual_cappelli_MS408"]["latin_dict4_hit_pct"],
+            "exp401_posctrl_macer_hit_pct": r401["positive_control_cappelli_macer_latin_hit_pct"],
+            "exp402_zodiac_cappelli_p": r402["Zodiac_Cappelli_SignMonth_Alignment"]["perm_p_1000x"],
+            "exp403_cappelli_bigram_225_r": r403["Axis3_CharBigramMatrix_225cells"]["spearman_r"],
+            "exp403_cappelli_bigram_225_p": r403["Axis3_CharBigramMatrix_225cells"]["perm_p_10000x"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

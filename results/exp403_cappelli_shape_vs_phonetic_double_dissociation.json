@@ -1,0 +1,21 @@
+{
+  "experiment": "Exp403",
+  "Axis1_WordPosition_45cells_Exp396": {
+    "spearman_r": 0.5028,
+    "perm_z": 2.4,
+    "perm_p_10000x": 0.0089
+  },
+  "Axis2_GlyphFrequency_15glyphs": {
+    "spearman_r": 0.2964,
+    "null_mean_r": 0.0019,
+    "perm_z": 1.11,
+    "perm_p_10000x": 0.14249
+  },
+  "Axis3_CharBigramMatrix_225cells": {
+    "spearman_r": 0.2358,
+    "null_mean_r": 0.008,
+    "perm_z": 2.1,
+    "perm_p_10000x": 0.0199
+  },
+  "double_dissociation_verdict": "PHONETIC_AND_POSITIONAL_MATCH"
+}

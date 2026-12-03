@@ -1,0 +1,82 @@
+{
+  "experiment": "Exp401",
+  "positive_control_cappelli_macer_latin_hit_pct": 92.06,
+  "regime1_fixed_visual_cappelli_MS408": {
+    "latin_dict4_hit_pct": 0.77,
+    "latin_null_mean_pct": 0.27,
+    "latin_perm_p_1000x": 0.0589,
+    "italian_dict4_hit_pct": 0.12,
+    "italian_null_mean_pct": 0.28,
+    "italian_perm_p_1000x": 0.3606
+  },
+  "regime2_anchored_odd_to_blind_even_search": {
+    "odd_train_latin_hit_pct": 19.06,
+    "blind_even_latin_hit_pct": 9.23,
+    "learned_free_map": {
+      "s": "r",
+      "c": "r",
+      "i": "",
+      "n": "re",
+      "m": "re",
+      "r": "r",
+      "l": "r",
+      "p": "",
+      "k": "",
+      "t": "",
+      "f": "",
+      "h": "e"
+    }
+  },
+  "top_10_fixed_cappelli_hits": [
+    {
+      "eva": "oly",
+      "expanded": "olus",
+      "count": 29
+    },
+    {
+      "eva": "yty",
+      "expanded": "ustus",
+      "count": 10
+    },
+    {
+      "eva": "chty",
+      "expanded": "cetus",
+      "count": 9
+    },
+    {
+      "eva": "alam",
+      "expanded": "alam",
+      "count": 7
+    },
+    {
+      "eva": "yky",
+      "expanded": "ustus",
+      "count": 6
+    },
+    {
+      "eva": "chky",
+      "expanded": "cetus",
+      "count": 6
+    },
+    {
+      "eva": "qot",
+      "expanded": "quot",
+      "count": 6
+    },
+    {
+      "eva": "qod",
+      "expanded": "quod",
+      "count": 5
+    },
+    {
+      "eva": "oram",
+      "expanded": "oram",
+      "count": 5
+    },
+    {
+      "eva": "odor",
+      "expanded": "odor",
+      "count": 3
+    }
+  ]
+}

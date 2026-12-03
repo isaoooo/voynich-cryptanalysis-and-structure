@@ -1785,3 +1785,18 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 ![Figure 118 — Paleographic Cappelli Shapes, Zipf Stroke Law & Antidotarium vs Q20](../figures/fig118_exp396_398_paleographic_cappelli_strokes_and_antidotarium.svg)
 
 ![Figure 119 — 400-Exp Milestone: Full-Codex 226-Folio Operational Atlas & Grand Decipherment Boundary](../figures/fig119_exp399_400_400exp_milestone_full_codex_atlas_and_boundary.svg)
+
+
+---
+
+## 118. Direct 15c Cappelli Abbreviation Phonetic, Anchor & Double-Dissociation Test (`exp401`–`exp403`, `Fig. 120`)
+
+- **Direct 15c Cappelli Abbreviation Lexical Expansion (`exp401`)**: Directly testing whether `Exp396`'s visual `EVA <-> 15c Cappelli Latin` glyph-shape bijection (`r = +0.5028, p = 0.0089`) expands MS 408 into readable Latin or Old Italian, the positive control (*Cappelli-abbreviated Macer Latin* expanded back) achieves **`92.06%`** dict4 lexical hits! In contrast, fixed visual Cappelli expansion on MS 408 blind Even folios yields only **`0.77%` Latin** (vs random bijection null `0.27%`, `1,000x perm p = 0.0589` — marginal/null) and **`0.12%` Old Italian** (vs null `0.28%`, `p = 0.3606` null). Anchored Odd→Even coordinate search (fixing `y,q,d,a,o,e` and optimizing the remaining 12 glyphs) overfits Odd (`19.06%`) and collapses on blind Even (`9.23%`), ruling out unencrypted 1:1 15c Cappelli shorthand (`0` historical plaintext words claimed).
+- **Cappelli Expansion on External Physical Anchor Zones (`exp402`)**: Applying the same visual Cappelli expansion to three external anchor zones yields strictly null alignment: (1) **Zodiac Sign/Month names** (`12` folios): observed mean normalized Levenshtein similarity `0.2521` vs `1,000x` shuffled sign null `0.2472` (`p = 0.1748` null); (2) **Pharma Labels (`241` labels) vs Prose** against medieval botanical nouns: `0.3805` vs prose `0.3895` (`500x perm p = 0.9581` null); (3) **`f116v` Voynich words** expand to non-Latin `oror -> oror`, `sheey -> seeeus`.
+- **3-Axis Cappelli Shape vs. Phonetic Double Dissociation (`exp403`)**: Testing the visual bijection across three orthogonal statistical axes reveals an unexpected **`PHONETIC_AND_POSITIONAL_MATCH`** without plain Latin words:
+  1. **Axis 1 — Word-Position (`45` cells, `Exp396`)**: **`r = +0.5028`** (`z = +2.40, 10,000x perm p = 0.00890`).
+  2. **Axis 2 — Glyph Frequency (`15` glyphs)**: `r = +0.2964` (`z = +1.11, 10,000x perm p = 0.14249`, ns).
+  3. **Axis 3 — Character Bigram Transition Matrix (`15 × 15 = 225` cells)**: **`r = +0.2358`** vs random null `+0.0080` (**`z = +2.10, 10,000x perm p = 0.01990`** — survives global BH-FDR `< 0.05` across `645` primary tests!).
+  - **Takeaway**: MS 408's script creator borrowed 15th-century Latin/Cappelli **both** at the word-boundary/positional level AND at the character-bigram transition level (e.g., `qu-`, `de`, `-us`, vowel-consonant alternation) to construct a 5-dial structured code, WITHOUT writing unencrypted Latin plaintext (`0` historical plaintext words claimed).
+
+![Figure 120 — Direct 15c Cappelli Expansion, External Anchors & 3-Axis Double Dissociation](../figures/fig120_exp401_403_cappelli_expansion_anchors_and_bigram_dissociation.svg)

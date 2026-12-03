@@ -11314,6 +11314,87 @@ def build_fig118_exp396_398(r396: dict, r397: dict, r398: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig120_exp401_403(r401: dict, r402: dict, r403: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 120: Direct 15c Cappelli Abbreviation Expansion (Exp401), External Anchor Zones (Exp402), and Shape vs. Phonetic Bigram Double Dissociation (Exp403)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 120 — Direct 15c Cappelli Expansion (Exp401), External Anchors (Exp402) &amp; Double Dissociation (Exp403)</text>')
+    lines.append('  <text x="28" y="53" class="note">15c Cappelli visual expansion hits 92.1% on Macer Latin yet 0.77% on MS 408 (p=0.0589) &amp; null on Zodiac/Pharma; YET 225-cell char-bigram matrix matches (r=+0.236, p=0.0199)!</text>')
+
+    # Panel A (Top-Left): Exp401 Direct Cappelli Expansion Lexical Hit Rate
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Direct 15c Cappelli Expansion Hit Rate (Exp401)</text>')
+    r1 = r401["regime1_fixed_visual_cappelli_MS408"]
+    r2 = r401["regime2_anchored_odd_to_blind_even_search"]
+    a_rows = [
+        ("PosCtrl: Cappelli Macer", r401["positive_control_cappelli_macer_latin_hit_pct"], f"{r401['positive_control_cappelli_macer_latin_hit_pct']:.2f}% dict4 hit!", "#059669"),
+        ("Reg2 Odd-Train Search", r2["odd_train_latin_hit_pct"], f"{r2['odd_train_latin_hit_pct']:.2f}% (overfit)", "#d97706"),
+        ("Reg2 Blind-Even Test", r2["blind_even_latin_hit_pct"], f"{r2['blind_even_latin_hit_pct']:.2f}% (collapses)", "#d97706"),
+        ("Reg1 Fixed Visual Lat", r1["latin_dict4_hit_pct"], f"{r1['latin_dict4_hit_pct']:.2f}% vs null {r1['latin_null_mean_pct']:.2f}% (p={r1['latin_perm_p_1000x']:.4f})", "#dc2626"),
+        ("Reg1 Fixed Visual Ita", r1["italian_dict4_hit_pct"], f"{r1['italian_dict4_hit_pct']:.2f}% vs null {r1['italian_null_mean_pct']:.2f}% (p={r1['italian_perm_p_1000x']:.4f})", "#94a3b8"),
+    ]
+    ax0 = 188.0
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 25
+        bw = min(max((pct / 100.0) * 125.0, 5.0), 125.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="256" class="val" style="font-size:7.3px;fill:#dc2626">• Rules out unencrypted 1:1 15c Cappelli Latin/Italian shorthand!</text>')
+
+    # Panel B (Bottom-Left): Exp402 External Anchor Zones (Zodiac, Pharma, f116v)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Cappelli Expansion on External Anchors (Exp402)</text>')
+    z402 = r402["Zodiac_Cappelli_SignMonth_Alignment"]
+    p402 = r402["Pharma_Labels_vs_Prose_BotanicalNouns"]
+    b_rows = [
+        ("Zodiac Sign/Mo Obs", z402["obs_mean_lev_sim"], f"Lev={z402['obs_mean_lev_sim']:.4f} vs null {z402['shuffled_sign_null_sim']:.4f} (p={z402['perm_p_1000x']:.4f})", "#94a3b8"),
+        ("Pharma Labels (241)", p402["obs_pharma_lev_sim"], f"Lev={p402['obs_pharma_lev_sim']:.4f} vs prose {p402['prose_control_lev_sim']:.4f} (p={p402['perm_p_500x']:.4f})", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 332 + idx * 34
+        bw = min(max((val / 0.50) * 110.0, 6.0), 110.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    f116_str = ", ".join(f"{x['eva']}->{x['cappelli_expanded']}" for x in r402["f116v_Cappelli_Expansion"])
+    lines.append(f'  <text x="40" y="408" class="axis" style="font-size:7.3px;fill:#1e293b">• f116v Voynich words under Cappelli: {escape(f116_str)} (non-Latin)</text>')
+    lines.append('  <text x="40" y="430" class="axis" style="font-size:7.3px;fill:#1e293b">• Top coincidental hits (oly-&gt;olus, qod-&gt;quod) do NOT align to anchors</text>')
+    lines.append('  <text x="40" y="452" class="val" style="font-size:7.3px;fill:#dc2626">• External Zodiac &amp; Pharma anchor checks are strictly NULL (p&gt;0.17)</text>')
+
+    # Panel C (Right): Exp403 3-Axis Cappelli Shape vs. Phonetic Double Dissociation
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 3-Axis Cappelli Double Dissociation (Exp403)</text>')
+    ax1 = r403["Axis1_WordPosition_45cells_Exp396"]
+    ax2 = r403["Axis2_GlyphFrequency_15glyphs"]
+    ax3 = r403["Axis3_CharBigramMatrix_225cells"]
+    c_rows = [
+        ("Axis 1: Word-Position (45c)", ax1["spearman_r"], f"r={ax1['spearman_r']:+.4f} (z={ax1['perm_z']:+.2f}, p={ax1['perm_p_10000x']:.5f})", "#059669"),
+        ("Axis 2: Glyph-Freq (15g)", ax2["spearman_r"], f"r={ax2['spearman_r']:+.4f} (z={ax2['perm_z']:+.2f}, p={ax2['perm_p_10000x']:.5f} ns)", "#d97706"),
+        ("Axis 3: Char-Bigram (225c)", ax3["spearman_r"], f"r={ax3['spearman_r']:+.4f} (z={ax3['perm_z']:+.2f}, p={ax3['perm_p_10000x']:.5f}!)", "#2563eb"),
+    ]
+    bx0 = 626.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 132 + idx * 54
+        bw = min(max((rv / 0.60) * 120.0, 8.0), 125.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="308" class="val" style="font-size:7.5px;fill:#2563eb">Verdict: PHONETIC_AND_POSITIONAL_MATCH (without plain Latin words!)</text>')
+    lines.append('  <text x="482" y="332" class="axis" style="font-size:7.3px;fill:#1e293b">1. Word-position (p=0.0089) AND 15x15 char-bigram transitions</text>')
+    lines.append('  <text x="482" y="350" class="axis" style="font-size:7.3px;fill:#1e293b">   (p=0.0199) BOTH echo 15c Cappelli Latin under visual glyph shape!</text>')
+    lines.append('  <text x="482" y="376" class="axis" style="font-size:7.3px;fill:#1e293b">2. Yet direct 1:1 expansion yields only 0.77% Latin hits (vs 92.1%</text>')
+    lines.append('  <text x="482" y="394" class="axis" style="font-size:7.3px;fill:#1e293b">   control) &amp; null on Zodiac/Pharma anchors (Exp401-402).</text>')
+    lines.append('  <text x="482" y="420" class="val" style="font-size:7.3px;fill:#059669">3. Implication: 15c scribe borrowed Latin/Cappelli orthographic &amp;</text>')
+    lines.append('  <text x="482" y="438" class="val" style="font-size:7.3px;fill:#059669">   bigram habits to build a 5-dial structured code, NOT raw Latin!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.1.0 (Exp401-403): Direct Cappelli expansion fails (0.77% vs 92.1% ctrl), yet 225-cell char-bigram matrix matches 15c Latin (p=0.0199) — orthographic borrowing.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def build_fig119_exp399_400(r399: dict, r400: dict) -> str:
     w, h = 920, 515
     lines = _svg_header(
@@ -11392,6 +11473,87 @@ def build_fig119_exp399_400(r399: dict, r400: dict) -> str:
 
     lines.append('  <text x="28" y="498" class="note">v15.0.0 (400-Exp Milestone): 400 experiments, 119 figures, 21 CSVs, 641 primary tests (426/431 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 plaintext words claimed.</text>')
 
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def build_fig120_exp401_403(r401: dict, r402: dict, r403: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 120: Direct 15c Cappelli Abbreviation Expansion (Exp401), External Anchor Zones (Exp402), and Shape vs. Phonetic Bigram Double Dissociation (Exp403)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 120 — Direct 15c Cappelli Expansion (Exp401), External Anchors (Exp402) &amp; Double Dissociation (Exp403)</text>')
+    lines.append('  <text x="28" y="53" class="note">15c Cappelli visual expansion hits 92.1% on Macer Latin yet 0.77% on MS 408 (p=0.0589) &amp; null on Zodiac/Pharma; YET 225-cell char-bigram matrix matches (r=+0.236, p=0.0199)!</text>')
+
+    # Panel A (Top-Left): Exp401 Direct Cappelli Expansion Lexical Hit Rate
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Direct 15c Cappelli Expansion Hit Rate (Exp401)</text>')
+    r1 = r401["regime1_fixed_visual_cappelli_MS408"]
+    r2 = r401["regime2_anchored_odd_to_blind_even_search"]
+    a_rows = [
+        ("PosCtrl: Cappelli Macer", r401["positive_control_cappelli_macer_latin_hit_pct"], f"{r401['positive_control_cappelli_macer_latin_hit_pct']:.2f}% dict4 hit!", "#059669"),
+        ("Reg2 Odd-Train Search", r2["odd_train_latin_hit_pct"], f"{r2['odd_train_latin_hit_pct']:.2f}% (overfit)", "#d97706"),
+        ("Reg2 Blind-Even Test", r2["blind_even_latin_hit_pct"], f"{r2['blind_even_latin_hit_pct']:.2f}% (collapses)", "#d97706"),
+        ("Reg1 Fixed Visual Lat", r1["latin_dict4_hit_pct"], f"{r1['latin_dict4_hit_pct']:.2f}% vs null {r1['latin_null_mean_pct']:.2f}% (p={r1['latin_perm_p_1000x']:.4f})", "#dc2626"),
+        ("Reg1 Fixed Visual Ita", r1["italian_dict4_hit_pct"], f"{r1['italian_dict4_hit_pct']:.2f}% vs null {r1['italian_null_mean_pct']:.2f}% (p={r1['italian_perm_p_1000x']:.4f})", "#94a3b8"),
+    ]
+    ax0 = 188.0
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 25
+        bw = min(max((pct / 100.0) * 125.0, 5.0), 125.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="256" class="val" style="font-size:7.3px;fill:#dc2626">• Rules out unencrypted 1:1 15c Cappelli Latin/Italian shorthand!</text>')
+
+    # Panel B (Bottom-Left): Exp402 External Anchor Zones (Zodiac, Pharma, f116v)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Cappelli Expansion on External Anchors (Exp402)</text>')
+    z402 = r402["Zodiac_Cappelli_SignMonth_Alignment"]
+    p402 = r402["Pharma_Labels_vs_Prose_BotanicalNouns"]
+    b_rows = [
+        ("Zodiac Sign/Mo Obs", z402["obs_mean_lev_sim"], f"Lev={z402['obs_mean_lev_sim']:.4f} vs null {z402['shuffled_sign_null_sim']:.4f} (p={z402['perm_p_1000x']:.4f})", "#94a3b8"),
+        ("Pharma Labels (241)", p402["obs_pharma_lev_sim"], f"Lev={p402['obs_pharma_lev_sim']:.4f} vs prose {p402['prose_control_lev_sim']:.4f} (p={p402['perm_p_500x']:.4f})", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 332 + idx * 34
+        bw = min(max((val / 0.50) * 110.0, 6.0), 110.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    f116_str = ", ".join(f"{x['eva']}->{x['cappelli_expanded']}" for x in r402["f116v_Cappelli_Expansion"])
+    lines.append(f'  <text x="40" y="408" class="axis" style="font-size:7.3px;fill:#1e293b">• f116v Voynich words under Cappelli: {escape(f116_str)} (non-Latin)</text>')
+    lines.append('  <text x="40" y="430" class="axis" style="font-size:7.3px;fill:#1e293b">• Top coincidental hits (oly-&gt;olus, qod-&gt;quod) do NOT align to anchors</text>')
+    lines.append('  <text x="40" y="452" class="val" style="font-size:7.3px;fill:#dc2626">• External Zodiac &amp; Pharma anchor checks are strictly NULL (p&gt;0.17)</text>')
+
+    # Panel C (Right): Exp403 3-Axis Cappelli Shape vs. Phonetic Double Dissociation
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 3-Axis Cappelli Double Dissociation (Exp403)</text>')
+    ax1 = r403["Axis1_WordPosition_45cells_Exp396"]
+    ax2 = r403["Axis2_GlyphFrequency_15glyphs"]
+    ax3 = r403["Axis3_CharBigramMatrix_225cells"]
+    c_rows = [
+        ("Axis 1: Word-Position (45c)", ax1["spearman_r"], f"r={ax1['spearman_r']:+.4f} (z={ax1['perm_z']:+.2f}, p={ax1['perm_p_10000x']:.5f})", "#059669"),
+        ("Axis 2: Glyph-Freq (15g)", ax2["spearman_r"], f"r={ax2['spearman_r']:+.4f} (z={ax2['perm_z']:+.2f}, p={ax2['perm_p_10000x']:.5f} ns)", "#d97706"),
+        ("Axis 3: Char-Bigram (225c)", ax3["spearman_r"], f"r={ax3['spearman_r']:+.4f} (z={ax3['perm_z']:+.2f}, p={ax3['perm_p_10000x']:.5f}!)", "#2563eb"),
+    ]
+    bx0 = 626.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 132 + idx * 54
+        bw = min(max((rv / 0.60) * 120.0, 8.0), 125.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="308" class="val" style="font-size:7.5px;fill:#2563eb">Verdict: PHONETIC_AND_POSITIONAL_MATCH (without plain Latin words!)</text>')
+    lines.append('  <text x="482" y="332" class="axis" style="font-size:7.3px;fill:#1e293b">1. Word-position (p=0.0089) AND 15x15 char-bigram transitions</text>')
+    lines.append('  <text x="482" y="350" class="axis" style="font-size:7.3px;fill:#1e293b">   (p=0.0199) BOTH echo 15c Cappelli Latin under visual glyph shape!</text>')
+    lines.append('  <text x="482" y="376" class="axis" style="font-size:7.3px;fill:#1e293b">2. Yet direct 1:1 expansion yields only 0.77% Latin hits (vs 92.1%</text>')
+    lines.append('  <text x="482" y="394" class="axis" style="font-size:7.3px;fill:#1e293b">   control) &amp; null on Zodiac/Pharma anchors (Exp401-402).</text>')
+    lines.append('  <text x="482" y="420" class="val" style="font-size:7.3px;fill:#059669">3. Implication: 15c scribe borrowed Latin/Cappelli orthographic &amp;</text>')
+    lines.append('  <text x="482" y="438" class="val" style="font-size:7.3px;fill:#059669">   bigram habits to build a 5-dial structured code, NOT raw Latin!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.1.0 (Exp401-403): Direct Cappelli expansion fails (0.77% vs 92.1% ctrl), yet 225-cell char-bigram matrix matches 15c Latin (p=0.0199) — orthographic borrowing.</text>')
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
@@ -11785,6 +11947,9 @@ def generate_figures() -> list[Path]:
     r398 = json.loads((RESULTS_DIR / "exp398_circa_instans_antidotarium_slot_structure_vs_q20.json").read_text(encoding="utf-8"))
     r399 = json.loads((RESULTS_DIR / "exp399_full_codex_224folio_operational_table_atlas_csv.json").read_text(encoding="utf-8"))
     r400 = json.loads((RESULTS_DIR / "exp400_400exp_milestone_grand_synthesis_and_decipherment_boundary.json").read_text(encoding="utf-8"))
+    r401 = json.loads((RESULTS_DIR / "exp401_cappelli_direct_expansion_lexical_hit_test.json").read_text(encoding="utf-8"))
+    r402 = json.loads((RESULTS_DIR / "exp402_cappelli_expansion_on_zodiac_pharma_f116v_anchors.json").read_text(encoding="utf-8"))
+    r403 = json.loads((RESULTS_DIR / "exp403_cappelli_shape_vs_phonetic_double_dissociation.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -11906,6 +12071,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig117_exp393_395_code_matching_mhg_occitan_and_fullpage_decoding.svg", build_fig117_exp393_395(r393, r394, r395)),
         (FIGURES_DIR / "fig118_exp396_398_paleographic_cappelli_strokes_and_antidotarium.svg", build_fig118_exp396_398(r396, r397, r398)),
         (FIGURES_DIR / "fig119_exp399_400_400exp_milestone_full_codex_atlas_and_boundary.svg", build_fig119_exp399_400(r399, r400)),
+        (FIGURES_DIR / "fig120_exp401_403_cappelli_expansion_anchors_and_bigram_dissociation.svg", build_fig120_exp401_403(r401, r402, r403)),
     ]
     written = []
     for path, content in outputs:

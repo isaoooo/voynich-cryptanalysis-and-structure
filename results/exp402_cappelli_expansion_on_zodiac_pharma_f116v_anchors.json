@@ -1,0 +1,25 @@
+{
+  "experiment": "Exp402",
+  "Zodiac_Cappelli_SignMonth_Alignment": {
+    "n_zodiac_folios": 12,
+    "obs_mean_lev_sim": 0.2521,
+    "shuffled_sign_null_sim": 0.2472,
+    "perm_p_1000x": 0.1748
+  },
+  "Pharma_Labels_vs_Prose_BotanicalNouns": {
+    "n_pharma_labels": 241,
+    "obs_pharma_lev_sim": 0.3805,
+    "prose_control_lev_sim": 0.3895,
+    "perm_p_500x": 0.9581
+  },
+  "f116v_Cappelli_Expansion": [
+    {
+      "eva": "oror",
+      "cappelli_expanded": "oror"
+    },
+    {
+      "eva": "sheey",
+      "cappelli_expanded": "seeeus"
+    }
+  ]
+}
