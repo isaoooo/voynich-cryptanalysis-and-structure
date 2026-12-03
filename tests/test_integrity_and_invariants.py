@@ -285,6 +285,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig65_exp236_238_nomenclator_v5_cross_dialect_and_q20_templates.svg",
             "figures/fig66_exp239_241_q20_latin_case_paradigm_and_avalanche.svg",
             "figures/fig67_exp242_244_zero_leakage_avalanche_circumfix_anatomy_and_5lang_roots.svg",
+            "figures/fig68_exp245_247_root_allomorphs_skeleton_showdown_and_chao1_lexicon.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -358,6 +359,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig65_exp236_238_nomenclator_v5_cross_dialect_and_q20_templates.svg",
             "figures/fig66_exp239_241_q20_latin_case_paradigm_and_avalanche.svg",
             "figures/fig67_exp242_244_zero_leakage_avalanche_circumfix_anatomy_and_5lang_roots.svg",
+            "figures/fig68_exp245_247_root_allomorphs_skeleton_showdown_and_chao1_lexicon.svg",
                     ):
                         self.assertLessEqual(rx + rw, 360.0, f"Left-panel bar encroaches center gutter in {rel_svg}: x={rx}, w={rw}")
                 elif tag == "text" and "x" in el.attrib:
@@ -1228,6 +1230,14 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertGreater(r243["headline_metrics"]["s4_retention_pct"], 85.0)
         r244 = json.loads((ROOT / "results/exp244_pure_root_multilingual_network_showdown.json").read_text(encoding="utf-8"))
         self.assertGreater(r244["headline_metrics"]["best_qap_z"], 7.0)
+        r245 = json.loads((ROOT / "results/exp245_root_internal_allomorph_homophone_discovery.json").read_text(encoding="utf-8"))
+        self.assertGreater(r245["headline_metrics"]["stage2_ab_top80_jaccard"], 0.52)
+        r246 = json.loads((ROOT / "results/exp246_skeleton_root_5language_showdown.json").read_text(encoding="utf-8"))
+        self.assertGreater(r246["headline_metrics"]["s3_best_qap_z"], 10.0)
+        r247 = json.loads((ROOT / "results/exp247_skeleton_lexicon_size_and_top50_dossier.json").read_text(encoding="utf-8"))
+        self.assertGreater(r247["headline_metrics"]["s3_top50_cov_pct"], 85.0)
+        self.assertTrue((ROOT / "data/ms408_skeleton_roots_top50.csv").is_file())
+        self.assertEqual(r247["headline_metrics"]["claimed_plaintext_words"], 0)
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants

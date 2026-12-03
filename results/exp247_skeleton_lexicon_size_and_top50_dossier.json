@@ -1,0 +1,86 @@
+{
+  "experiment": "Exp247_Skeleton_Lexicon_Size_and_Top50_Dossier",
+  "chao1_lexicon_size_comparison": {
+    "MS408_Raw_Surface": {
+      "n_tokens": 31480,
+      "observed_V": 6913,
+      "f1_hapax": 4738,
+      "f2_dislegomena": 777,
+      "chao1_estimated_V": 21358.7,
+      "good_turing_unseen_mass_pct": 15.05
+    },
+    "MS408_Stage1_Peeled_Cores": {
+      "n_tokens": 31480,
+      "observed_V": 2321,
+      "f1_hapax": 1500,
+      "f2_dislegomena": 276,
+      "chao1_estimated_V": 6397.1,
+      "good_turing_unseen_mass_pct": 4.76
+    },
+    "MS408_Stage2_Allomorph_Skeleton": {
+      "n_tokens": 31480,
+      "observed_V": 1620,
+      "f1_hapax": 988,
+      "f2_dislegomena": 205,
+      "chao1_estimated_V": 4000.8,
+      "good_turing_unseen_mass_pct": 3.14
+    },
+    "MS408_Stage3_Consonantal_Skeleton": {
+      "n_tokens": 31480,
+      "observed_V": 597,
+      "f1_hapax": 307,
+      "f2_dislegomena": 82,
+      "chao1_estimated_V": 1171.7,
+      "good_turing_unseen_mass_pct": 0.98
+    },
+    "Latin_Celsus_Abjad_MatchedN": {
+      "n_tokens": 31480,
+      "observed_V": 3088,
+      "f1_hapax": 1034,
+      "f2_dislegomena": 468,
+      "chao1_estimated_V": 4230.3,
+      "good_turing_unseen_mass_pct": 3.28
+    },
+    "Latin_Macer_Abjad_14k": {
+      "n_tokens": 13109,
+      "observed_V": 2121,
+      "f1_hapax": 814,
+      "f2_dislegomena": 322,
+      "chao1_estimated_V": 3149.9,
+      "good_turing_unseen_mass_pct": 6.21
+    },
+    "Old_Italian_Abjad_MatchedN": {
+      "n_tokens": 31480,
+      "observed_V": 3157,
+      "f1_hapax": 1227,
+      "f2_dislegomena": 488,
+      "chao1_estimated_V": 4699.6,
+      "good_turing_unseen_mass_pct": 3.9
+    }
+  },
+  "top50_stage3_skeleton_replication": {
+    "top50_token_coverage_pct": 93.49,
+    "currier_ab_top50_jaccard": 0.6949,
+    "blind_odd_even_slot_r": 0.6058,
+    "blind_odd_even_slot_p": 3.143e-06,
+    "blind_odd_even_hps_r": 0.1991,
+    "blind_odd_even_hps_p": 0.1658
+  },
+  "csv_export": {
+    "path": "data/ms408_skeleton_roots_top50.csv",
+    "n_rows": 50,
+    "n_cols": 11,
+    "claimed_plaintext_words": 0
+  },
+  "headline_metrics": {
+    "s3_observed_V": 597,
+    "s3_chao1_V": 1171.7,
+    "s3_top50_cov_pct": 93.49,
+    "s3_ab_top50_jaccard": 0.6949,
+    "s3_odd_even_slot_r": 0.6058,
+    "s3_odd_even_slot_p": 3.143e-06,
+    "s3_odd_even_hps_r": 0.1991,
+    "s3_odd_even_hps_p": 0.1658,
+    "claimed_plaintext_words": 0
+  }
+}

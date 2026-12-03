@@ -1,0 +1,162 @@
+{
+  "experiment": "Exp245_Root_Internal_Allomorph_Homophone_Discovery",
+  "odd_quire_top15_same_folio_d1_edits": [
+    {
+      "edit_rule": "sub:f<->l",
+      "same_folio_cooc": 21,
+      "expected_cooc": 11.7,
+      "enrichment_ratio": 1.791,
+      "n_core_pairs": 11,
+      "mean_abs_slot_diff": 0.211
+    },
+    {
+      "edit_rule": "run:ee->e",
+      "same_folio_cooc": 92,
+      "expected_cooc": 51.6,
+      "enrichment_ratio": 1.782,
+      "n_core_pairs": 30,
+      "mean_abs_slot_diff": 0.199
+    },
+    {
+      "edit_rule": "sub:l<->p",
+      "same_folio_cooc": 50,
+      "expected_cooc": 28.4,
+      "enrichment_ratio": 1.758,
+      "n_core_pairs": 16,
+      "mean_abs_slot_diff": 0.242
+    },
+    {
+      "edit_rule": "sub:l<->q",
+      "same_folio_cooc": 34,
+      "expected_cooc": 19.9,
+      "enrichment_ratio": 1.705,
+      "n_core_pairs": 10,
+      "mean_abs_slot_diff": 0.253
+    },
+    {
+      "edit_rule": "sub:l<->r",
+      "same_folio_cooc": 113,
+      "expected_cooc": 66.9,
+      "enrichment_ratio": 1.69,
+      "n_core_pairs": 28,
+      "mean_abs_slot_diff": 0.168
+    },
+    {
+      "edit_rule": "sub:p<->r",
+      "same_folio_cooc": 22,
+      "expected_cooc": 13.4,
+      "enrichment_ratio": 1.641,
+      "n_core_pairs": 12,
+      "mean_abs_slot_diff": 0.309
+    },
+    {
+      "edit_rule": "del:a",
+      "same_folio_cooc": 56,
+      "expected_cooc": 36.2,
+      "enrichment_ratio": 1.549,
+      "n_core_pairs": 25,
+      "mean_abs_slot_diff": 0.193
+    },
+    {
+      "edit_rule": "sub:c<->d",
+      "same_folio_cooc": 25,
+      "expected_cooc": 16.4,
+      "enrichment_ratio": 1.52,
+      "n_core_pairs": 14,
+      "mean_abs_slot_diff": 0.103
+    },
+    {
+      "edit_rule": "del:h",
+      "same_folio_cooc": 211,
+      "expected_cooc": 145.3,
+      "enrichment_ratio": 1.453,
+      "n_core_pairs": 50,
+      "mean_abs_slot_diff": 0.172
+    },
+    {
+      "edit_rule": "sub:p<->t",
+      "same_folio_cooc": 83,
+      "expected_cooc": 59.1,
+      "enrichment_ratio": 1.404,
+      "n_core_pairs": 26,
+      "mean_abs_slot_diff": 0.21
+    },
+    {
+      "edit_rule": "sub:e<->p",
+      "same_folio_cooc": 23,
+      "expected_cooc": 16.4,
+      "enrichment_ratio": 1.399,
+      "n_core_pairs": 10,
+      "mean_abs_slot_diff": 0.202
+    },
+    {
+      "edit_rule": "sub:c<->k",
+      "same_folio_cooc": 29,
+      "expected_cooc": 20.9,
+      "enrichment_ratio": 1.384,
+      "n_core_pairs": 10,
+      "mean_abs_slot_diff": 0.125
+    },
+    {
+      "edit_rule": "sub:r<->s",
+      "same_folio_cooc": 56,
+      "expected_cooc": 40.7,
+      "enrichment_ratio": 1.375,
+      "n_core_pairs": 10,
+      "mean_abs_slot_diff": 0.33
+    },
+    {
+      "edit_rule": "del:s",
+      "same_folio_cooc": 147,
+      "expected_cooc": 107.4,
+      "enrichment_ratio": 1.369,
+      "n_core_pairs": 35,
+      "mean_abs_slot_diff": 0.162
+    },
+    {
+      "edit_rule": "sub:c<->s",
+      "same_folio_cooc": 224,
+      "expected_cooc": 167.1,
+      "enrichment_ratio": 1.34,
+      "n_core_pairs": 49,
+      "mean_abs_slot_diff": 0.171
+    }
+  ],
+  "discovered_odd_skeleton_sub_map": {
+    "l": "f",
+    "p": "f",
+    "f": "f",
+    "c": "c",
+    "d": "c",
+    "q": "f",
+    "r": "f"
+  },
+  "blind_even_validation": {
+    "Stage1_Peeled_Cores": {
+      "even_unique_types": 1626,
+      "even_hapax_type_pct": 64.02,
+      "currier_ab_top80_jaccard": 0.4815,
+      "blind_odd_even_shared_ge5": 171,
+      "blind_odd_even_slot_r": 0.6799,
+      "blind_odd_even_slot_p": 1.528e-24
+    },
+    "Stage2_Skeleton_Roots": {
+      "even_unique_types": 1149,
+      "even_hapax_type_pct": 61.27,
+      "currier_ab_top80_jaccard": 0.5686,
+      "blind_odd_even_shared_ge5": 150,
+      "blind_odd_even_slot_r": 0.6208,
+      "blind_odd_even_slot_p": 2.361e-17
+    }
+  },
+  "headline_metrics": {
+    "top_d1_edit_rule": "sub:f<->l",
+    "top_d1_edit_enrichment": 1.791,
+    "stage1_even_hapax_pct": 64.02,
+    "stage2_even_hapax_pct": 61.27,
+    "stage1_ab_top80_jaccard": 0.4815,
+    "stage2_ab_top80_jaccard": 0.5686,
+    "stage2_blind_odd_even_slot_r": 0.6208,
+    "stage2_blind_odd_even_slot_p": 2.361e-17
+  }
+}

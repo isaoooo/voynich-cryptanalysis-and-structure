@@ -1,0 +1,156 @@
+{
+  "experiment": "Exp246_Skeleton_Root_5Language_Showdown",
+  "Stage1_Peeled_Cores": {
+    "ms408_stats": {
+      "n_tokens": 10000,
+      "n_unique_roots": 1063,
+      "heaps_beta": 0.6587,
+      "hapax_type_pct": 64.16,
+      "fano_burstiness": 1.2661,
+      "root_bigram_H2": 4.809
+    },
+    "closest_language": "Abjad_Consonantal_Latin",
+    "closest_4d_dist": 3.217,
+    "best_qap_language": "Abjad_Consonantal_Latin",
+    "best_qap_z": 9.646,
+    "best_qap_p": 0.00332,
+    "all_5_languages": [
+      {
+        "language": "Abjad_Consonantal_Latin",
+        "dist_4d": 3.217,
+        "qap_z": 9.646,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Latin_Celsus_4char",
+        "dist_4d": 3.949,
+        "qap_z": 5.998,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Old_Italian_4char",
+        "dist_4d": 4.22,
+        "qap_z": 7.515,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Chinese_Bencao_Herbal",
+        "dist_4d": 5.115,
+        "qap_z": 7.302,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Latin_Macer_4char",
+        "dist_4d": 5.242,
+        "qap_z": 8.506,
+        "qap_p": 0.00332
+      }
+    ]
+  },
+  "Stage2_Allomorph_Skeleton": {
+    "ms408_stats": {
+      "n_tokens": 10000,
+      "n_unique_roots": 820,
+      "heaps_beta": 0.5995,
+      "hapax_type_pct": 61.71,
+      "fano_burstiness": 1.2709,
+      "root_bigram_H2": 4.85
+    },
+    "closest_language": "Abjad_Consonantal_Latin",
+    "closest_4d_dist": 3.046,
+    "best_qap_language": "Latin_Macer_4char",
+    "best_qap_z": 11.31,
+    "best_qap_p": 0.00332,
+    "all_5_languages": [
+      {
+        "language": "Abjad_Consonantal_Latin",
+        "dist_4d": 3.046,
+        "qap_z": 9.555,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Latin_Celsus_4char",
+        "dist_4d": 3.739,
+        "qap_z": 7.393,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Old_Italian_4char",
+        "dist_4d": 4.017,
+        "qap_z": 7.962,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Chinese_Bencao_Herbal",
+        "dist_4d": 4.961,
+        "qap_z": 10.46,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Latin_Macer_4char",
+        "dist_4d": 5.133,
+        "qap_z": 11.31,
+        "qap_p": 0.00332
+      }
+    ]
+  },
+  "Stage3_Consonantal_Skeleton": {
+    "ms408_stats": {
+      "n_tokens": 10000,
+      "n_unique_roots": 335,
+      "heaps_beta": 0.5419,
+      "hapax_type_pct": 52.24,
+      "fano_burstiness": 1.3816,
+      "root_bigram_H2": 4.238
+    },
+    "closest_language": "Abjad_Consonantal_Latin",
+    "closest_4d_dist": 3.203,
+    "best_qap_language": "Abjad_Consonantal_Latin",
+    "best_qap_z": 11.953,
+    "best_qap_p": 0.00332,
+    "all_5_languages": [
+      {
+        "language": "Abjad_Consonantal_Latin",
+        "dist_4d": 3.203,
+        "qap_z": 11.953,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Chinese_Bencao_Herbal",
+        "dist_4d": 3.459,
+        "qap_z": 9.29,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Old_Italian_4char",
+        "dist_4d": 3.763,
+        "qap_z": 6.305,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Latin_Celsus_4char",
+        "dist_4d": 3.92,
+        "qap_z": 10.009,
+        "qap_p": 0.00332
+      },
+      {
+        "language": "Latin_Macer_4char",
+        "dist_4d": 4.397,
+        "qap_z": 9.519,
+        "qap_p": 0.00332
+      }
+    ]
+  },
+  "headline_metrics": {
+    "s1_hapax_pct": 64.16,
+    "s2_hapax_pct": 61.71,
+    "s3_hapax_pct": 52.24,
+    "s1_closest_4d_dist": 3.217,
+    "s2_closest_4d_dist": 3.046,
+    "s3_closest_4d_dist": 3.203,
+    "s3_closest_language": "Abjad_Consonantal_Latin",
+    "s3_best_qap_z": 11.953,
+    "s3_best_qap_p": 0.00332,
+    "s3_heaps_beta": 0.5419
+  }
+}
