@@ -315,6 +315,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig95_exp327_329_95fig_milestone_zodiac_vowel_dial_herbal_t_roots_and_f57v_ring3.svg",
             "figures/fig96_exp330_332_cross_section_warm_cold_pharma_t_roots_and_f57v_4ring.svg",
             "figures/fig97_exp333_335_ab_5slot_conversion_zodiac_solstice_and_f57v_4x13.svg",
+            "figures/fig98_exp336_338_zodiac_labels_vs_rings_f57v_singularity_and_ab_latin.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)

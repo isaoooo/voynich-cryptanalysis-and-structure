@@ -1,0 +1,66 @@
+{
+  "experiment": "Exp338_AB_Unified_OlOrEdy_Roots_Vs_Latin_Alignment",
+  "partA_currier_AB_overlap": {
+    "Raw_MS408": {
+      "top100_jaccard": 0.2987,
+      "top100_shared_count": 46,
+      "full_vocab_cosine": 0.4981,
+      "n_types_A": 3217,
+      "n_types_B": 4777
+    },
+    "Unified_ol_or_edy_Collapse": {
+      "top100_jaccard": 0.3699,
+      "top100_shared_count": 54,
+      "full_vocab_cosine": 0.6973,
+      "n_types_A": 3099,
+      "n_types_B": 4561
+    },
+    "Stage2_Peeled_Skeletons": {
+      "top100_jaccard": 0.5748,
+      "top100_shared_count": 73,
+      "full_vocab_cosine": 0.8255,
+      "n_types_A": 841,
+      "n_types_B": 1137
+    },
+    "top100_jaccard_lift_uni_over_raw": 1.24,
+    "vocab_cosine_lift_uni_over_raw": 1.4
+  },
+  "partB_external_latin_top30_pmi_qap": {
+    "MS408_Raw_vs_Macer": {
+      "aligned_r": 0.0949,
+      "null_mean_r": 0.0238,
+      "z_score": 1.48,
+      "perm_p": 0.06982543640897755
+    },
+    "MS408_Unified_AB_vs_Macer": {
+      "aligned_r": 0.029,
+      "null_mean_r": 0.0488,
+      "z_score": -0.4,
+      "perm_p": 0.6633416458852868
+    },
+    "MS408_Stage2_Skel_vs_Macer": {
+      "aligned_r": -0.0237,
+      "null_mean_r": 0.0215,
+      "z_score": -0.97,
+      "perm_p": 0.8154613466334164
+    },
+    "MS408_Raw_vs_Celsus": {
+      "aligned_r": -0.0199,
+      "null_mean_r": 0.0258,
+      "z_score": -0.96,
+      "perm_p": 0.8204488778054863
+    },
+    "MS408_Unified_AB_vs_Celsus": {
+      "aligned_r": -0.0094,
+      "null_mean_r": 0.0462,
+      "z_score": -1.15,
+      "perm_p": 0.8753117206982544
+    },
+    "MS408_Stage2_Skel_vs_Celsus": {
+      "aligned_r": -0.0505,
+      "null_mean_r": 0.0277,
+      "z_score": -1.7,
+      "perm_p": 0.970074812967581
+    }
+  }
+}

@@ -298,6 +298,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r333 = load("exp333_currier_a_vs_b_5slot_conversion_table_and_herbal_b_visual_audit.json")
     r334 = load("exp334_zodiac_12month_trajectory_and_within_month_decan_vowel_audit.json")
     r335 = load("exp335_f57v_ring3_17char_periodicity_vs_zodiac_lz_direct_mapping.json")
+    r336 = load("exp336_zodiac_solstice_flip_labels_vs_rings_confound_control.json")
+    r338 = load("exp338_ab_unified_ol_or_edy_roots_vs_latin_alignment.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -814,6 +816,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp334_zodiac_within_month_half1_vs_half2_null_check", "null_result", float(r334["within_month_half1_vs_half2"]["Va_fisher_p"])),
         ("exp335_f57v_ring3_lag13_periodicity_perm", "positive_claim", float(r335["best_period_perm_p"])),
         ("exp335_f57v_ring3_bigram_order_null_check", "null_result", float(r335["ring3_adjacent_bigram_order_test"]["vs_MS408_All_Prose"]["perm_p"])),
+        ("exp336_zodiac_lz_pre_vs_post_va_fisher", "positive_claim", float(r336["zodiac_Lz_labels_pre_vs_post"]["shifts"]["V_a"]["fisher_p"])),
+        ("exp336_zodiac_lz_pre_vs_post_ve_fisher", "positive_claim", float(r336["zodiac_Lz_labels_pre_vs_post"]["shifts"]["V_e"]["fisher_p"])),
+        ("exp336_zodiac_rings_pre_vs_post_va_null_check", "null_result", float(r336["zodiac_rings_pre_vs_post"]["shifts"]["V_a"]["fisher_p"])),
+        ("exp336_zodiac_rings_pre_vs_post_ve_null_check", "null_result", float(r336["zodiac_rings_pre_vs_post"]["shifts"]["V_e"]["fisher_p"])),
+        ("exp336_zodiac_lz_month_trend_spearman", "positive_claim", float(r336["month_trend_spearman"]["month_vs_Lz_a_minus_e"]["p"])),
+        ("exp336_zodiac_ring_month_trend_null_check", "null_result", float(r336["month_trend_spearman"]["month_vs_Ring_a_minus_e"]["p"])),
+        ("exp338_unified_ab_vs_macer_qap_null_check", "null_result", float(r338["partB_external_latin_top30_pmi_qap"]["MS408_Unified_AB_vs_Macer"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

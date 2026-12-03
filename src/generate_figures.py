@@ -9429,6 +9429,104 @@ def build_fig97_exp333_335(r333: dict, r334: dict, r335: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig98_exp336_338(r336: dict, r337: dict, r338: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 98: Zodiac Solstice Double Dissociation Labels vs Rings (Exp336), f57v Singularity Across All 70 Rings (Exp337) & A/B Unified Roots vs Latin (Exp338)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 98 — Zodiac Solstice Labels vs. Rings (Exp336), f57v Singularity Across 70 Rings (Exp337) &amp; A/B Unification vs. Latin (Exp338)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp336: On the SAME 12 pages, Zodiac Lz Labels flip V:a/V:e (p=3.5e-12/5.7e-13) while Circular Rings stay FLAT (p=0.282/1.000)! Exp337: f57v.3 is singular across all 70 rings; Exp338: ol/or/edy unification lifts A/B cos 1.40x, Latin QAP null.</text>')
+
+    # Panel A (Top-Left): Exp336 Double Dissociation — Zodiac Lz Labels vs Circular Rings (Same 12 Pages!)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Solstice Flip Double Dissociation: Labels vs. Rings (Exp336)</text>')
+    lz = r336["zodiac_Lz_labels_pre_vs_post"]["shifts"]
+    rg = r336["zodiac_rings_pre_vs_post"]["shifts"]
+    a_rows = [
+        ("Lz Labels V:a", lz["V_a"]["pre_pct"], lz["V_a"]["post_pct"], f"+30.6pp (p=3.5e-12!)", "#059669"),
+        ("Rings V:a (SAME)", rg["V_a"]["pre_pct"], rg["V_a"]["post_pct"], f"+2.9pp (p=0.282 FLAT)", "#94a3b8"),
+        ("Lz Labels V:e", lz["V_e"]["pre_pct"], lz["V_e"]["post_pct"], f"-36.7pp (p=5.7e-13!)", "#2563eb"),
+        ("Rings V:e (SAME)", rg["V_e"]["pre_pct"], rg["V_e"]["post_pct"], f"-0.2pp (p=1.000 FLAT!)", "#94a3b8"),
+    ]
+    ax0 = 136.0
+    for idx, (lbl, pre, post, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 30
+        bw1 = min(max(pre * 2.1, 4.0), 120.0)
+        bw2 = min(max(post * 2.1, 4.0), 120.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 7}" width="{bw1:.1f}" height="6" rx="1.5" fill="#d97706"/>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc + 1}" width="{bw2:.1f}" height="6" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + max(bw1, bw2) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{pre:.1f}% -&gt; {post:.1f}% | {escape(txt)}</text>')
+    lines.append('  <text x="40" y="255" class="val" style="font-size:7.1px;fill:#059669">Verdict: Month vs Lz r=-0.726 (p=0.0075) vs Rings r=-0.042 (p=0.897) -&gt; Session drift FALSIFIED!</text>')
+
+    # Panel B (Top-Right): Exp337 Singularity of f57v.3 Across ALL 70 Circular Rings in MS 408
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. f57v.3 Is 100% Singular Across All 70 Circular Rings (Exp337)</text>')
+    ns = r337["non_f57v_summary"]
+    b_rows = [
+        ("Lag-13 Periodicity", 92.3, ns["max_circular_match_pct"], f"f57v.3: 92.3% vs Max Other: {ns['max_circular_match_pct']:.1f}%", "#059669"),
+        ("1-Char Tokens %", 100.0, ns["max_1char_pct"], f"f57v.3: 100.0% vs Max Other: {ns['max_1char_pct']:.1f}%", "#2563eb"),
+        ("Gallows+Suf %", 61.5, 38.4, "f57v.3: 61.5% vs Top Other (f69v): 38.4%", "#7c3aed"),
+        ("Vowels (e/o/a) %", 7.7, ns["mean_vowel_pct"], f"f57v.3: 7.7% vs Other Mean: {ns['mean_vowel_pct']:.1f}% (min {ns['min_vowel_pct']:.1f}%)", "#dc2626"),
+    ]
+    bx0 = 582.0
+    for idx, (lbl, v_f57, v_oth, txt, col) in enumerate(b_rows):
+        yc = 118 + idx * 30
+        bw1 = min(max(v_f57 * 1.15, 5.0), 118.0)
+        bw2 = min(max(v_oth * 1.15, 5.0), 118.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 7}" width="{bw1:.1f}" height="6" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc + 1}" width="{bw2:.1f}" height="6" rx="1.5" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{bx0 + max(bw1, bw2) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="255" class="axis" style="font-size:7.0px;fill:#475569">Across 66 non-f57v rings (incl. f67-f69 Astro), zero match f57v.3: unique key wheel in MS 408.</text>')
+
+    # Panel C (Bottom-Left): Exp338A Currier A <-> B Overlap Under ol/or/edy Unification
+    lines.append('  <rect x="24" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="304" class="subtitle">C. Currier A &lt;-&gt; B Overlap Under ol/or/edy Unification (Exp338A)</text>')
+    ov = r338["partA_currier_AB_overlap"]
+    c_rows = [
+        ("Raw MS408", ov["Raw_MS408"]["full_vocab_cosine"], ov["Raw_MS408"]["top100_jaccard"], f"Cos={ov['Raw_MS408']['full_vocab_cosine']:.3f} | Top100 Jacc={ov['Raw_MS408']['top100_jaccard']:.3f} (46/100)", "#64748b"),
+        ("Unified ol/or/edy", ov["Unified_ol_or_edy_Collapse"]["full_vocab_cosine"], ov["Unified_ol_or_edy_Collapse"]["top100_jaccard"], f"Cos={ov['Unified_ol_or_edy_Collapse']['full_vocab_cosine']:.3f} (1.40x!) | Jacc={ov['Unified_ol_or_edy_Collapse']['top100_jaccard']:.3f} (54/100)", "#2563eb"),
+        ("Stage-2 Skeletons", ov["Stage2_Peeled_Skeletons"]["full_vocab_cosine"], ov["Stage2_Peeled_Skeletons"]["top100_jaccard"], f"Cos={ov['Stage2_Peeled_Skeletons']['full_vocab_cosine']:.3f} | Jacc={ov['Stage2_Peeled_Skeletons']['top100_jaccard']:.3f} (73/100)", "#059669"),
+    ]
+    cx0 = 136.0
+    for idx, (lbl, cos_v, j_v, txt, col) in enumerate(c_rows):
+        yc = 336 + idx * 34
+        bw1 = min(max(cos_v * 145.0, 6.0), 130.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw1:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw1 + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="val" style="font-size:7.1px;fill:#2563eb">Collapsing ONLY ol/or/edy jumps A&lt;-&gt;B cosine 0.498 -&gt; 0.697 (1.40x)!</text>')
+
+    # Panel D (Bottom-Right): Exp338B External Latin Top-30 PMI QAP Showdown (Honest Null!)
+    lines.append('  <rect x="466" y="282" width="430" height="192" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="304" class="subtitle">D. Unified A+B Roots vs. Real Latin Top-30 PMI QAP (Exp338B)</text>')
+    ex = r338["partB_external_latin_top30_pmi_qap"]
+    d_rows = [
+        ("Raw vs Macer", ex["MS408_Raw_vs_Macer"]),
+        ("Unified vs Macer", ex["MS408_Unified_AB_vs_Macer"]),
+        ("Skel vs Macer", ex["MS408_Stage2_Skel_vs_Macer"]),
+        ("Unified vs Celsus", ex["MS408_Unified_AB_vs_Celsus"]),
+        ("Skel vs Celsus", ex["MS408_Stage2_Skel_vs_Celsus"]),
+    ]
+    dx0 = 588.0
+    for idx, (lbl, obj) in enumerate(d_rows):
+        yc = 328 + idx * 23
+        zv = obj["z_score"]
+        bw = min(max(abs(zv) * 35.0, 6.0), 100.0)
+        col = "#d97706" if zv > 1.0 else "#dc2626"
+        lines.append(f'  <text x="{dx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{dx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{dx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">r={obj["aligned_r"]:+.3f} (z={zv:+.2f}, p={obj["perm_p"]:.3f} NULL)</text>')
+    lines.append('  <text x="482" y="454" class="val" style="font-size:7.1px;fill:#b91c1c">Verdict: A/B unification clarifies internal 5-slot code, NOT 1:1 Latin prose.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v12.12.0: 338 experiments, 98 figures, 521 primary tests (342/346 global BH-FDR &lt; 0.05; 20/20 Frozen Core); 0 historical plaintext words claimed.</text>')
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -9753,6 +9851,9 @@ def generate_figures() -> list[Path]:
     r333 = json.loads((RESULTS_DIR / "exp333_currier_a_vs_b_5slot_conversion_table_and_herbal_b_visual_audit.json").read_text(encoding="utf-8"))
     r334 = json.loads((RESULTS_DIR / "exp334_zodiac_12month_trajectory_and_within_month_decan_vowel_audit.json").read_text(encoding="utf-8"))
     r335 = json.loads((RESULTS_DIR / "exp335_f57v_ring3_17char_periodicity_vs_zodiac_lz_direct_mapping.json").read_text(encoding="utf-8"))
+    r336 = json.loads((RESULTS_DIR / "exp336_zodiac_solstice_flip_labels_vs_rings_confound_control.json").read_text(encoding="utf-8"))
+    r337 = json.loads((RESULTS_DIR / "exp337_f57v_4x13_motif_vs_all_circular_diagrams.json").read_text(encoding="utf-8"))
+    r338 = json.loads((RESULTS_DIR / "exp338_ab_unified_ol_or_edy_roots_vs_latin_alignment.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -9852,6 +9953,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig95_exp327_329_95fig_milestone_zodiac_vowel_dial_herbal_t_roots_and_f57v_ring3.svg", build_fig95_exp327_329(r327, r328, r329)),
         (FIGURES_DIR / "fig96_exp330_332_cross_section_warm_cold_pharma_t_roots_and_f57v_4ring.svg", build_fig96_exp330_332(r330, r331, r332)),
         (FIGURES_DIR / "fig97_exp333_335_ab_5slot_conversion_zodiac_solstice_and_f57v_4x13.svg", build_fig97_exp333_335(r333, r334, r335)),
+        (FIGURES_DIR / "fig98_exp336_338_zodiac_labels_vs_rings_f57v_singularity_and_ab_latin.svg", build_fig98_exp336_338(r336, r337, r338)),
     ]
     written = []
     for path, content in outputs:

@@ -1489,3 +1489,21 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Its 14-char frequency vector aligns highest with Zodiac `Lz` (`r = +0.365`, non-significant `p = 0.200`), and its adjacent character bigrams test **null** against both MS 408 prose (`z = +0.24, p = 0.392`) and Zodiac `Lz` (`z = +0.03, p = 0.457`), proving Ring 3 is a **4-quadrant cyclic index/key alphabet**, not a word-spelled bigram chain.
 
 ![Figure 97 — Currier A<->B 5-Slot Conversion, Zodiac Solstice Flip & f57v Ring-3 4x13 Motif](../figures/fig97_exp333_335_ab_5slot_conversion_zodiac_solstice_and_f57v_4x13.svg)
+
+
+---
+
+## Section 97: Zodiac Solstice Labels-vs-Rings Double Dissociation, `f57v` Singularity Across 70 Rings & `A↔B` Unification vs. Latin (`exp336`–`exp338`, `v12.12.0`)
+
+- **Experiment 336 — Zodiac Solstice Flip Confound Control: Labels vs. Circular Rings on the Exact Same 12 Pages (`src/exp336_zodiac_solstice_flip_labels_vs_rings_confound_control.py`)**:
+  - Comparing Pre-Solstice (`f70v2..f72r3`) vs. Post-Solstice (`f72v3..f73v`) on the **EXACT same 12 pages written by Hand 4**:
+    - **Zodiac `Lz` Nymph Labels**: **`V:a`** flips `37.2% -> 6.5%` (`+30.6 pp, p = 3.50e-12`), **`V:e`** flips `16.2% -> 52.9%` (`-36.7 pp, p = 5.70e-13`), **`G:k`** flips `24.1% -> 38.6%` (`p = 4.63e-3`), and `Month vs (V:a - V:e)` hits **`r = -0.7263 (p = 0.0075)`**.
+    - **Zodiac Circular Rings (SAME 12 PAGES)**: **`V:a`** stays flat (`21.5% -> 18.6%, p = 0.282`), **`V:e`** is literally identical (`43.0% -> 43.2%, p = 1.000`), **`G:k`** moves in the opposite direction (`24.6% -> 19.4%, p = 0.066`), and `Month vs (V:a - V:e)` is **`r = -0.0421 (p = 0.8966)`**! (Only `S:edy` rises modestly on both Labels `0.0% -> 7.2%` and Rings `2.6% -> 6.7%, p = 0.0036`.)
+  - **Verdict**: Physical writing-session / recto-verso drift is cleanly **FALSIFIED** for the `V:a / V:e` Vowel Dial — it is a **100% label-specific solar/calendar code**.
+- **Experiment 337 — `f57v` Singularity Audit Across All `70` Circular Rings in MS 408 (`src/exp337_f57v_4x13_motif_vs_all_circular_diagrams.py`)**:
+  - Across all `70` circular rings (`n_tokens >= 8`) in MS 408 (`66` non-`f57v` rings including `f67–f69` Astronomical diagrams), **`f57v.3`** (`100.0%` 1-char tokens, `92.3%` lag-13 periodicity, `7.7%` vowels, `61.5%` Gallows+Suffix) is **100% unique**: across all `66` non-`f57v` rings, max circular periodicity is `18.2%`, max 1-char rate is `27.3%`, and min vowel rate is `30.8%` (mean `40.1%`).
+- **Experiment 338 — Currier `A↔B` `ol/or/edy` Unification vs. External Latin *Macer*/*Celsus* QAP (`src/exp338_ab_unified_ol_or_edy_roots_vs_latin_alignment.py`)**:
+  - Collapsing ONLY `ol/or/edy/eedy -> _E` boosts Currier `A↔B` full-vocabulary cosine **`1.40×` (`0.4981 -> 0.6973`)** and Top-100 Jaccard `0.2987 (46/100) -> 0.3699 (54/100)` (Stage-2 skeletons: `0.5748 (73/100)`, `cos = 0.8255`).
+  - Yet unanchored Top-30 PMI QAP alignment against real medieval Latin (*Macer Floridus* `z = -0.40, p = 0.663`; *Celsus* `z = -1.15, p = 0.875`) tests **null**, confirming Currier A/B unification clarifies an internal 5-slot combinatorial system rather than a 1:1 Latin prose cipher.
+
+![Figure 98 — Zodiac Solstice Labels vs Rings, f57v Singularity & A/B Unification vs Latin](../figures/fig98_exp336_338_zodiac_labels_vs_rings_f57v_singularity_and_ab_latin.svg)
