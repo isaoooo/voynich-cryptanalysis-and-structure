@@ -444,6 +444,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r488 = load("exp488_peeled_core_a_vs_e_minimal_pairs_cross_section_anatomy.json")
     r489 = load("exp489_compact_13to25_symbol_encoding_mechanisms_showdown.json")
     r490 = load("exp490_490exp_milestone_1852_core_stems_internal_anatomy_and_residual_bits.json")
+    r491 = load("exp491_core_stem_all_char_contrasts_grammar_vs_lexical_scan.json")
+    r492 = load("exp492_vowel_neutralized_consonant_skeleton_cohesion_and_compression.json")
+    r493 = load("exp493_150fig_milestone_abjad_vs_collapsed_syllabary_3gate_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1248,6 +1251,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp490_core_internal_cues_blind_even_seen_pos_spearman", "positive_claim", float(r490["blind_odd_to_even_internal_cue_prediction"]["line_position_seen_stems"]["p_value"])),
         ("exp490_core_internal_cues_blind_even_oov_pos_spearman", "positive_claim", float(r490["blind_odd_to_even_internal_cue_prediction"]["line_position_zero_shot_oov_stems"]["p_value"])),
         ("exp490_core_internal_cues_blind_even_sec_spearman", "positive_claim", float(r490["blind_odd_to_even_internal_cue_prediction"]["herbalA_vs_currierB_section_share"]["p_value"])),
+        ("exp491_core_top1_od_pos_switch_wilcoxon", "positive_claim", float(r491["top10_strongest_pos_switches"][0]["pos_wilcoxon_p"])),
+        ("exp491_core_top2_ly_pos_switch_wilcoxon", "positive_claim", float(r491["top10_strongest_pos_switches"][1]["pos_wilcoxon_p"])),
+        ("exp492_herbalA_consonant_skel_cohesion_perm", "positive_claim", float(r492["within_folio_cohesion"]["Herbal_A"]["Consonant_Skeleton"]["perm_p"])),
+        ("exp492_q20_consonant_skel_cohesion_perm", "positive_claim", float(r492["within_folio_cohesion"]["Q20"]["Consonant_Skeleton"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

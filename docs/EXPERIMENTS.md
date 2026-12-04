@@ -2124,3 +2124,20 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **`exp490_490exp_milestone_1852_core_stems_internal_anatomy_and_residual_bits.py`** (**490-Experiment Milestone**): Maps internal character entropy (`H_global = 3.670b -> H_last = 3.231b` vs shuffled `3.637b`), blind Odd→Even prediction from just `12` internal core cues (**Seen `r = +0.4830, p = 6.74e-17`**, **Zero-Shot OOV `n = 33, r = +0.5632, p = 6.44e-4`**, Section `r = +0.5761, p = 4.42e-19`), and the exact core bit budget (`H(Core) = 7.459b`, `I(Sec) = 0.398b`, `I(Zone|Sec) = 0.463b`, `I(Folio|Sec) = 1.356b`, leaving **`5.705 bits/token`** unexplained within-folio). Zero historical plaintext words claimed.
 
 ![Figure 149 — 490-Experiment Milestone: Core a/e Minimal Pairs, Compact 13–25 Symbol Showdown & Core Bit Budget](../figures/fig149_exp488_490_490exp_milestone_core_ae_compact_showdown_and_bit_budget.svg)
+
+
+---
+
+## 147. 150-Figure Milestone: 43-Contrast Core Scan, Consonant Skeleton Cohesion & 3-Gate Compact Showdown (`exp491`–`exp493`, `Fig. 150`, `v15.30.0`)
+
+- **`exp491_core_stem_all_char_contrasts_grammar_vs_lexical_scan.py`**: Exhaustively scans all `43` testable single-character minimal-pair contrasts (`>= 6` pairs each, `count >= 10`) inside dual-peeled core stems.
+  - Identifies **`12` BH-FDR `< 0.05` line-position grammar switches** (led by `o<->d: -0.111, q = 0.00113`, `l<->y: +0.200, q = 0.00115`, `c<->s: +0.077, q = 0.00182`, `l<->p: +0.194, q = 0.00247`, `o<->a: -0.100, q = 0.00247`, `o<->l: -0.122, q = 0.00262`) and **`15` Herbal-A vs Balneo domain switches**, cleanly separated from **`23` pure lexical contrasts** (such as `k<->t`).
+- **`exp492_vowel_neutralized_consonant_skeleton_cohesion_and_compression.py`**: Neutralizes the internal vowel dial (`a, e, o, y, i`) on top of dual-peeling.
+  - Compresses all `34,685` prose tokens from `6,961` raw words -> `2,840` peeled core stems -> **`849` consonant skeletons** (`Top-50` cover **`92.2%`** of all prose!).
+  - Same-folio topic cohesion survives in **`3/3` sections at `p = 0.001`** (`Herbal-A 1.36x`, `Balneo 1.13x`, `Q20 1.33x`), and `Pharma Lf -> Herbal-A` coverage leaps from `36.1% -> 56.1% -> 81.46%`.
+- **`exp493_150fig_milestone_abjad_vs_collapsed_syllabary_3gate_showdown.py`** (**150-Figure Milestone**): Pits `MS408_DualPeeled_Core` against `Exp489`'s compact winners (`Old_Italian_Abjad`, `Latin_Abjad`, `Latin_Collapsed_16Class_Syllabary`, plus `LineShuffled_NegCtrl`) on 3 hard gates (`N = 20,000`):
+  - **Gate 1 (Top-50 Line-Position Std)**: `MS408 = 0.0906` (`range 0.484`) — **`2.78x`** `Old_Italian_Abjad` (`0.0326`), **`2.72x`** `Latin_Abjad` (`0.0333`), **`3.33x`** `Latin_16Class_Syllabary` (`0.0272`).
+  - **Gate 2 (100-Word Block Fano Burstiness)**: `MS408 = 1.264` vs `1.052–1.180`.
+  - **Gate 3 (Internal `L -> R` Character Bigram Asymmetry `KL(P(a,b)||P(b,a))`)**: `MS408 = 3.965 bits` — **`2.62x`** `Old_Italian_Abjad` (`1.511b`), **`2.71x`** `Latin_16Class_Syllabary` (`1.461b`), **`4.95x`** `Latin_Abjad` (`0.801b`). Zero historical plaintext words claimed.
+
+![Figure 150 — 150-Figure Milestone: Core Contrasts, Consonant Skeleton & 3-Gate Compact Showdown](../figures/fig150_exp491_493_150fig_milestone_core_contrasts_skeleton_and_3gate_showdown.svg)

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 150 (150-Figure Milestone): Exhaustive Core Character Contrasts (Exp491), Consonant Skeleton Cohesion (Exp492), and 3-Gate Compact Showdown (Exp493)">
+  <title>Figure 150 (150-Figure Milestone): Exhaustive Core Character Contrasts (Exp491), Consonant Skeleton Cohesion (Exp492), and 3-Gate Compact Showdown (Exp493)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 150 (150-Fig Milestone) — Core Char Contrasts (Exp491), Skeleton Cohesion (Exp492) &amp; 3-Gate Showdown (Exp493)</text>
+  <text x="28" y="53" class="note">12/43 core contrasts are FDR&lt;0.05 pos switches vs 23 pure lexical; 849 skeletons cover 92.2% (p=0.001); MS408 beats Abjad/16-Syl by 2.6x-4.9x!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 43 Core Char Contrasts: Grammar vs Lexical (Exp491)</text>
+  <text x="128.0" y="114" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">o&lt;-&gt;d</text>
+  <rect x="136.0" y="105" width="58.0" height="8" rx="2" fill="#059669"/>
+  <text x="199.0" y="114" class="val" style="font-size:6.4px">-0.111 (n=23, q=0.00113)</text>
+  <text x="128.0" y="135" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">l&lt;-&gt;y</text>
+  <rect x="136.0" y="126" width="104.5" height="8" rx="2" fill="#059669"/>
+  <text x="245.5" y="135" class="val" style="font-size:6.4px">+0.200 (n=18, q=0.00115)</text>
+  <text x="128.0" y="156" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">c&lt;-&gt;s</text>
+  <rect x="136.0" y="147" width="40.0" height="8" rx="2" fill="#059669"/>
+  <text x="181.0" y="156" class="val" style="font-size:6.4px">+0.076 (n=24, q=0.00182)</text>
+  <text x="128.0" y="177" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">l&lt;-&gt;p</text>
+  <rect x="136.0" y="168" width="101.2" height="8" rx="2" fill="#2563eb"/>
+  <text x="242.2" y="177" class="val" style="font-size:6.4px">+0.194 (n=13, q=0.00247)</text>
+  <text x="128.0" y="198" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">o&lt;-&gt;a</text>
+  <rect x="136.0" y="189" width="52.4" height="8" rx="2" fill="#059669"/>
+  <text x="193.4" y="198" class="val" style="font-size:6.4px">-0.100 (n=25, q=0.00247)</text>
+  <text x="128.0" y="219" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">o&lt;-&gt;l</text>
+  <rect x="136.0" y="210" width="63.7" height="8" rx="2" fill="#059669"/>
+  <text x="204.7" y="219" class="val" style="font-size:6.4px">-0.122 (n=14, q=0.00262)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.7px;fill:#059669">• 12 Pos Switches + 15 Domain Switches (FDR&lt;0.05) vs 23 Pure Lexical!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Consonant Skeleton Compression &amp; Cohesion (Exp492)</text>
+  <text x="180.0" y="330" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Vocab: Raw -&gt; Skel</text>
+  <rect x="188.0" y="321" width="12.8" height="8" rx="2" fill="#059669"/>
+  <text x="205.8" y="330" class="val" style="font-size:6.3px">6,961 -&gt; 2,840 -&gt; 849 (Top50=92.2%)</text>
+  <text x="180.0" y="353" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Pharma Lf -&gt; Herbal-A</text>
+  <rect x="188.0" y="344" width="85.5" height="8" rx="2" fill="#2563eb"/>
+  <text x="278.5" y="353" class="val" style="font-size:6.3px">36.1% -&gt; 56.1% -&gt; 81.5%</text>
+  <text x="180.0" y="376" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Herbal-A Skel Lift</text>
+  <rect x="188.0" y="367" width="79.5" height="8" rx="2" fill="#059669"/>
+  <text x="272.5" y="376" class="val" style="font-size:6.3px">1.36x (p=0.001; Peeled 1.59x)</text>
+  <text x="180.0" y="399" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Q20 Skel Lift</text>
+  <rect x="188.0" y="390" width="77.4" height="8" rx="2" fill="#059669"/>
+  <text x="270.4" y="399" class="val" style="font-size:6.3px">1.33x (p=0.001; Peeled 1.32x)</text>
+  <text x="180.0" y="422" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Balneo Skel Lift</text>
+  <rect x="188.0" y="413" width="66.0" height="8" rx="2" fill="#2563eb"/>
+  <text x="259.0" y="422" class="val" style="font-size:6.3px">1.13x (p=0.001; Peeled 1.19x)</text>
+  <text x="40" y="460" class="axis" style="font-size:6.7px;fill:#475569">• 849 consonant skeletons retain 3/3 section cohesion (p=0.001) &amp; 81.5% Lf bridge!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 150-Fig Milestone: 3-Gate Compact Showdown (Exp493)</text>
+  <text x="482" y="112" class="axis" style="font-size:6.9px;fill:#1e293b">Gate 1 (Top-50 Line-Pos Std) &amp; Gate 3 (Internal Char Bigram KL Asym):</text>
+  <text x="634.0" y="141" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">MS408 Dual-Peeled Core</text>
+  <rect x="642.0" y="131" width="95.1" height="7" rx="2" fill="#059669"/>
+  <text x="742.1" y="137" class="val" style="font-size:6.2px">G1=0.0906 (Fano 1.26)</text>
+  <rect x="642.0" y="140" width="99.1" height="7" rx="2" fill="#2563eb"/>
+  <text x="746.1" y="147" class="val" style="font-size:6.2px">G3 KL=3.97b</text>
+  <text x="634.0" y="179" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Old Italian Abjad</text>
+  <rect x="642.0" y="169" width="34.2" height="7" rx="2" fill="#dc2626"/>
+  <text x="681.2" y="175" class="val" style="font-size:6.2px">G1=0.0326 (Fano 1.05)</text>
+  <rect x="642.0" y="178" width="37.8" height="7" rx="2" fill="#2563eb"/>
+  <text x="684.8" y="185" class="val" style="font-size:6.2px">G3 KL=1.51b</text>
+  <text x="634.0" y="217" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Latin Abjad</text>
+  <rect x="642.0" y="207" width="35.0" height="7" rx="2" fill="#dc2626"/>
+  <text x="682.0" y="213" class="val" style="font-size:6.2px">G1=0.0333 (Fano 1.18)</text>
+  <rect x="642.0" y="216" width="20.0" height="7" rx="2" fill="#2563eb"/>
+  <text x="667.0" y="223" class="val" style="font-size:6.2px">G3 KL=0.80b</text>
+  <text x="634.0" y="255" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Latin 16-Class Syllabary</text>
+  <rect x="642.0" y="245" width="28.6" height="7" rx="2" fill="#d97706"/>
+  <text x="675.6" y="251" class="val" style="font-size:6.2px">G1=0.0272 (Fano 1.13)</text>
+  <rect x="642.0" y="254" width="36.5" height="7" rx="2" fill="#2563eb"/>
+  <text x="683.5" y="261" class="val" style="font-size:6.2px">G3 KL=1.46b</text>
+  <text x="634.0" y="293" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">MS408 Line-Shuf Ctrl</text>
+  <rect x="642.0" y="283" width="22.1" height="7" rx="2" fill="#94a3b8"/>
+  <text x="669.0" y="289" class="val" style="font-size:6.2px">G1=0.0210 (Fano 1.26)</text>
+  <rect x="642.0" y="292" width="99.1" height="7" rx="2" fill="#2563eb"/>
+  <text x="746.1" y="299" class="val" style="font-size:6.2px">G3 KL=3.97b</text>
+  <line x1="482" y1="336" x2="880" y2="336" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="360" class="val" style="font-size:7.3px;fill:#dc2626">Verdict: Wrapped Abjad &amp; 16-Class Syllabary FAIL 2/3 Gates!</text>
+  <text x="482" y="384" class="axis" style="font-size:6.8px;fill:#1e293b">• Gate 1 Line-Pos Std: MS408 is 2.78x Italian Abjad &amp; 2.72x Latin Abjad!</text>
+  <text x="482" y="406" class="axis" style="font-size:6.8px;fill:#1e293b">• Gate 3 Internal KL Asym: MS408 (3.97b) is 2.62x Italian Abjad &amp; 2.71x 16-Syl!</text>
+  <text x="482" y="438" class="val" style="font-size:7.0px;fill:#059669">-&gt; Core stems obey strict one-way L-&gt;R internal order + line-slot lock!</text>
+  <text x="28" y="498" class="note">v15.30.0 (150-Fig Milestone, Exp491-493): 12 core pos switches; 849 skeletons (p=0.001); MS408 beats Abjad/16-Syl by 2.6x-4.9x; 0 plaintext.</text>
+</svg>

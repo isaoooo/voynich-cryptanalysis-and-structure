@@ -1,0 +1,52 @@
+{
+  "experiment": "Exp493_150Fig_Milestone",
+  "matched_N_words": 20000,
+  "streams": {
+    "MS408_DualPeeled_Core": {
+      "stream": "MS408_DualPeeled_Core",
+      "n_tokens": 20008,
+      "gate1_top50_pos_std": 0.0906,
+      "gate1_top50_pos_range": 0.4836,
+      "gate2_med_fano_burstiness": 1.2635,
+      "gate3_char_bigram_asym_kl_bits": 3.9652
+    },
+    "Old_Italian_Abjad_Consonants": {
+      "stream": "Old_Italian_Abjad_Consonants",
+      "n_tokens": 19998,
+      "gate1_top50_pos_std": 0.0326,
+      "gate1_top50_pos_range": 0.1609,
+      "gate2_med_fano_burstiness": 1.0522,
+      "gate3_char_bigram_asym_kl_bits": 1.511
+    },
+    "Latin_Abjad_Consonants": {
+      "stream": "Latin_Abjad_Consonants",
+      "n_tokens": 19998,
+      "gate1_top50_pos_std": 0.0333,
+      "gate1_top50_pos_range": 0.1653,
+      "gate2_med_fano_burstiness": 1.1799,
+      "gate3_char_bigram_asym_kl_bits": 0.801
+    },
+    "Latin_Collapsed_16Class_Syllabary": {
+      "stream": "Latin_Collapsed_16Class_Syllabary",
+      "n_tokens": 19998,
+      "gate1_top50_pos_std": 0.0272,
+      "gate1_top50_pos_range": 0.1319,
+      "gate2_med_fano_burstiness": 1.1267,
+      "gate3_char_bigram_asym_kl_bits": 1.4612
+    },
+    "MS408_Core_LineShuffled_NegCtrl": {
+      "stream": "MS408_Core_LineShuffled_NegCtrl",
+      "n_tokens": 20008,
+      "gate1_top50_pos_std": 0.021,
+      "gate1_top50_pos_range": 0.101,
+      "gate2_med_fano_burstiness": 1.2623,
+      "gate3_char_bigram_asym_kl_bits": 3.9652
+    }
+  },
+  "key_ratios": {
+    "ms408_over_italian_abjad_pos_std": 2.78,
+    "ms408_over_latin_abjad_pos_std": 2.72,
+    "ms408_over_italian_abjad_asym_kl": 2.62,
+    "ms408_over_latin_16syl_asym_kl": 2.71
+  }
+}

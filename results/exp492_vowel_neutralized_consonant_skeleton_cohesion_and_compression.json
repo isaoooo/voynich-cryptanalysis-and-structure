@@ -1,0 +1,238 @@
+{
+  "experiment": "Exp492",
+  "vocabulary_compression": {
+    "Raw_Words": {
+      "n_tokens": 34685,
+      "vocab_full": 6961,
+      "vocab_at_20k": 4486,
+      "hapax_type_pct": 67.92,
+      "top50_token_cov_pct": 33.67,
+      "top10_items": [
+        [
+          "daiin",
+          812
+        ],
+        [
+          "ol",
+          530
+        ],
+        [
+          "chedy",
+          493
+        ],
+        [
+          "aiin",
+          459
+        ],
+        [
+          "shedy",
+          423
+        ],
+        [
+          "chol",
+          377
+        ],
+        [
+          "or",
+          366
+        ],
+        [
+          "chey",
+          337
+        ],
+        [
+          "ar",
+          330
+        ],
+        [
+          "s",
+          310
+        ]
+      ]
+    },
+    "Dual_Peeled_Core": {
+      "n_tokens": 34685,
+      "vocab_full": 2840,
+      "vocab_at_20k": 1852,
+      "hapax_type_pct": 66.62,
+      "top50_token_cov_pct": 69.23,
+      "top10_items": [
+        [
+          "ai",
+          2010
+        ],
+        [
+          "ke",
+          1853
+        ],
+        [
+          "ka",
+          1844
+        ],
+        [
+          "ch",
+          1602
+        ],
+        [
+          "ed",
+          1102
+        ],
+        [
+          "ta",
+          962
+        ],
+        [
+          "da",
+          896
+        ],
+        [
+          "sh",
+          847
+        ],
+        [
+          "te",
+          786
+        ],
+        [
+          "ee",
+          694
+        ]
+      ]
+    },
+    "Consonant_Skeleton": {
+      "n_tokens": 34685,
+      "vocab_full": 849,
+      "vocab_at_20k": 604,
+      "hapax_type_pct": 55.36,
+      "top50_token_cov_pct": 92.25,
+      "top10_items": [
+        [
+          "k",
+          5671
+        ],
+        [
+          "V",
+          4276
+        ],
+        [
+          "d",
+          3098
+        ],
+        [
+          "t",
+          3029
+        ],
+        [
+          "ch",
+          2120
+        ],
+        [
+          "l",
+          1678
+        ],
+        [
+          "r",
+          1428
+        ],
+        [
+          "sh",
+          1207
+        ],
+        [
+          "s",
+          976
+        ],
+        [
+          "kch",
+          838
+        ]
+      ]
+    }
+  },
+  "within_folio_cohesion": {
+    "Herbal_A": {
+      "Raw_Words": {
+        "n_target_tokens": 4441,
+        "n_target_types": 254,
+        "obs_same_folio_pair_pct": 1.5448,
+        "null_mean_pct": 0.9401,
+        "lift": 1.643,
+        "perm_p": 0.001
+      },
+      "Dual_Peeled_Core": {
+        "n_target_tokens": 4055,
+        "n_target_types": 148,
+        "obs_same_folio_pair_pct": 2.5737,
+        "null_mean_pct": 1.6186,
+        "lift": 1.59,
+        "perm_p": 0.001
+      },
+      "Consonant_Skeleton": {
+        "n_target_tokens": 1669,
+        "n_target_types": 67,
+        "obs_same_folio_pair_pct": 6.8794,
+        "null_mean_pct": 5.0486,
+        "lift": 1.363,
+        "perm_p": 0.001
+      }
+    },
+    "Balneo": {
+      "Raw_Words": {
+        "n_target_tokens": 4369,
+        "n_target_types": 207,
+        "obs_same_folio_pair_pct": 1.6025,
+        "null_mean_pct": 1.1857,
+        "lift": 1.352,
+        "perm_p": 0.001
+      },
+      "Dual_Peeled_Core": {
+        "n_target_tokens": 3659,
+        "n_target_types": 109,
+        "obs_same_folio_pair_pct": 2.8764,
+        "null_mean_pct": 2.4093,
+        "lift": 1.194,
+        "perm_p": 0.001
+      },
+      "Consonant_Skeleton": {
+        "n_target_tokens": 1551,
+        "n_target_types": 52,
+        "obs_same_folio_pair_pct": 6.6369,
+        "null_mean_pct": 5.868,
+        "lift": 1.131,
+        "perm_p": 0.001
+      }
+    },
+    "Q20": {
+      "Raw_Words": {
+        "n_target_tokens": 6950,
+        "n_target_types": 342,
+        "obs_same_folio_pair_pct": 1.1383,
+        "null_mean_pct": 0.789,
+        "lift": 1.443,
+        "perm_p": 0.001
+      },
+      "Dual_Peeled_Core": {
+        "n_target_tokens": 5525,
+        "n_target_types": 197,
+        "obs_same_folio_pair_pct": 1.9046,
+        "null_mean_pct": 1.4472,
+        "lift": 1.316,
+        "perm_p": 0.001
+      },
+      "Consonant_Skeleton": {
+        "n_target_tokens": 2343,
+        "n_target_types": 75,
+        "obs_same_folio_pair_pct": 4.8802,
+        "null_mean_pct": 3.6774,
+        "lift": 1.327,
+        "perm_p": 0.001
+      }
+    }
+  },
+  "pharma_lf_to_herbalA_bridge": {
+    "n_pharma_lf_tokens": 205,
+    "raw_cov_in_herbalA_pct": 36.1,
+    "peeled_cov_in_herbalA_pct": 56.1,
+    "skeleton_cov_in_herbalA_pct": 81.46
+  }
+}

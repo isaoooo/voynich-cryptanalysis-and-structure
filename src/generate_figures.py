@@ -14441,6 +14441,87 @@ def build_fig149_exp488_490(r488: dict, r489: dict, r490: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig150_exp491_493(r491: dict, r492: dict, r493: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 150 (150-Figure Milestone): Exhaustive Core Character Contrasts (Exp491), Consonant Skeleton Cohesion (Exp492), and 3-Gate Compact Showdown (Exp493)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 150 (150-Fig Milestone) — Core Char Contrasts (Exp491), Skeleton Cohesion (Exp492) &amp; 3-Gate Showdown (Exp493)</text>')
+    lines.append('  <text x="28" y="53" class="note">12/43 core contrasts are FDR&lt;0.05 pos switches vs 23 pure lexical; 849 skeletons cover 92.2% (p=0.001); MS408 beats Abjad/16-Syl by 2.6x-4.9x!</text>')
+
+    # Panel A (Top-Left): Exp491 Top Core Character Contrasts (Grammar Pos Switches vs Pure Lexical)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 43 Core Char Contrasts: Grammar vs Lexical (Exp491)</text>')
+    top6 = r491["top10_strongest_pos_switches"][:6]
+    ax0 = 136.0
+    for idx, row in enumerate(top6):
+        yc = 110 + idx * 21
+        val = abs(row["mean_pos_diff"])
+        bw = min(max((val / 0.22) * 115.0, 6.0), 115.0)
+        col = "#059669" if "BOTH" in row["role"] else "#2563eb"
+        txt = f"{row['mean_pos_diff']:+.3f} (n={row['n_pairs']}, q={row['pos_bh_fdr_q']})"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{escape(row["contrast"])}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+    sc = r491["summary_counts"]
+    lines.append(f'  <text x="40" y="254" class="axis" style="font-size:6.7px;fill:#059669">• {sc["n_grammar_pos_switches_fdr005"]} Pos Switches + {sc["n_domain_switches_fdr005"]} Domain Switches (FDR&lt;0.05) vs {sc["n_pure_lexical_contrasts"]} Pure Lexical!</text>')
+
+    # Panel B (Bottom-Left): Exp492 Vowel-Neutralized Consonant Skeleton Compression & Cohesion
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Consonant Skeleton Compression &amp; Cohesion (Exp492)</text>')
+    cp = r492["vocabulary_compression"]
+    ch = r492["within_folio_cohesion"]
+    lf = r492["pharma_lf_to_herbalA_bridge"]
+    bx0 = 188.0
+    b_rows = [
+        ("Vocab: Raw -&gt; Skel", cp["Consonant_Skeleton"]["vocab_full"] / cp["Raw_Words"]["vocab_full"] * 100.0, f"6,961 -&gt; 2,840 -&gt; 849 (Top50=92.2%)", "#059669"),
+        ("Pharma Lf -&gt; Herbal-A", lf["skeleton_cov_in_herbalA_pct"], f"36.1% -&gt; 56.1% -&gt; {lf['skeleton_cov_in_herbalA_pct']:.1f}%", "#2563eb"),
+        ("Herbal-A Skel Lift", ch["Herbal_A"]["Consonant_Skeleton"]["lift"] / 1.8 * 100.0, f"{ch['Herbal_A']['Consonant_Skeleton']['lift']:.2f}x (p=0.001; Peeled {ch['Herbal_A']['Dual_Peeled_Core']['lift']:.2f}x)", "#059669"),
+        ("Q20 Skel Lift", ch["Q20"]["Consonant_Skeleton"]["lift"] / 1.8 * 100.0, f"{ch['Q20']['Consonant_Skeleton']['lift']:.2f}x (p=0.001; Peeled {ch['Q20']['Dual_Peeled_Core']['lift']:.2f}x)", "#059669"),
+        ("Balneo Skel Lift", ch["Balneo"]["Consonant_Skeleton"]["lift"] / 1.8 * 100.0, f"{ch['Balneo']['Consonant_Skeleton']['lift']:.2f}x (p=0.001; Peeled {ch['Balneo']['Dual_Peeled_Core']['lift']:.2f}x)", "#2563eb"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 23
+        bw = min(max((pct / 100.0) * 105.0, 6.0), 105.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{txt}</text>')
+    lines.append('  <text x="40" y="460" class="axis" style="font-size:6.7px;fill:#475569">• 849 consonant skeletons retain 3/3 section cohesion (p=0.001) &amp; 81.5% Lf bridge!</text>')
+
+    # Panel C (Right): Exp493 150-Fig Milestone — 3-Gate Compact Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 150-Fig Milestone: 3-Gate Compact Showdown (Exp493)</text>')
+    st = r493["streams"]
+    kr = r493["key_ratios"]
+    cx0 = 642.0
+    order = [
+        ("MS408_DualPeeled_Core", "MS408 Dual-Peeled Core", "#059669"),
+        ("Old_Italian_Abjad_Consonants", "Old Italian Abjad", "#dc2626"),
+        ("Latin_Abjad_Consonants", "Latin Abjad", "#dc2626"),
+        ("Latin_Collapsed_16Class_Syllabary", "Latin 16-Class Syllabary", "#d97706"),
+        ("MS408_Core_LineShuffled_NegCtrl", "MS408 Line-Shuf Ctrl", "#94a3b8"),
+    ]
+    lines.append('  <text x="482" y="112" class="axis" style="font-size:6.9px;fill:#1e293b">Gate 1 (Top-50 Line-Pos Std) &amp; Gate 3 (Internal Char Bigram KL Asym):</text>')
+    for idx, (key, lbl, col) in enumerate(order):
+        r = st[key]
+        yc = 138 + idx * 38
+        bw1 = min(max((r["gate1_top50_pos_std"] / 0.10) * 105.0, 6.0), 105.0)
+        bw3 = min(max((r["gate3_char_bigram_asym_kl_bits"] / 4.2) * 105.0, 6.0), 105.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 7}" width="{bw1:.1f}" height="7" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw1 + 5:.1f}" y="{yc - 1}" class="val" style="font-size:6.2px">G1={r["gate1_top50_pos_std"]:.4f} (Fano {r["gate2_med_fano_burstiness"]:.2f})</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc + 2}" width="{bw3:.1f}" height="7" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{cx0 + bw3 + 5:.1f}" y="{yc + 9}" class="val" style="font-size:6.2px">G3 KL={r["gate3_char_bigram_asym_kl_bits"]:.2f}b</text>')
+
+    lines.append('  <line x1="482" y1="336" x2="880" y2="336" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="360" class="val" style="font-size:7.3px;fill:#dc2626">Verdict: Wrapped Abjad &amp; 16-Class Syllabary FAIL 2/3 Gates!</text>')
+    lines.append(f'  <text x="482" y="384" class="axis" style="font-size:6.8px;fill:#1e293b">• Gate 1 Line-Pos Std: MS408 is {kr["ms408_over_italian_abjad_pos_std"]:.2f}x Italian Abjad &amp; {kr["ms408_over_latin_abjad_pos_std"]:.2f}x Latin Abjad!</text>')
+    lines.append(f'  <text x="482" y="406" class="axis" style="font-size:6.8px;fill:#1e293b">• Gate 3 Internal KL Asym: MS408 (3.97b) is {kr["ms408_over_italian_abjad_asym_kl"]:.2f}x Italian Abjad &amp; {kr["ms408_over_latin_16syl_asym_kl"]:.2f}x 16-Syl!</text>')
+    lines.append('  <text x="482" y="438" class="val" style="font-size:7.0px;fill:#059669">-&gt; Core stems obey strict one-way L-&gt;R internal order + line-slot lock!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.30.0 (150-Fig Milestone, Exp491-493): 12 core pos switches; 849 skeletons (p=0.001); MS408 beats Abjad/16-Syl by 2.6x-4.9x; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14920,6 +15001,9 @@ def generate_figures() -> list[Path]:
     r488 = json.loads((RESULTS_DIR / "exp488_peeled_core_a_vs_e_minimal_pairs_cross_section_anatomy.json").read_text(encoding="utf-8"))
     r489 = json.loads((RESULTS_DIR / "exp489_compact_13to25_symbol_encoding_mechanisms_showdown.json").read_text(encoding="utf-8"))
     r490 = json.loads((RESULTS_DIR / "exp490_490exp_milestone_1852_core_stems_internal_anatomy_and_residual_bits.json").read_text(encoding="utf-8"))
+    r491 = json.loads((RESULTS_DIR / "exp491_core_stem_all_char_contrasts_grammar_vs_lexical_scan.json").read_text(encoding="utf-8"))
+    r492 = json.loads((RESULTS_DIR / "exp492_vowel_neutralized_consonant_skeleton_cohesion_and_compression.json").read_text(encoding="utf-8"))
+    r493 = json.loads((RESULTS_DIR / "exp493_150fig_milestone_abjad_vs_collapsed_syllabary_3gate_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -15071,6 +15155,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig147_exp482_484_abjad_latin_qap_mirage_falsification_and_char_acid_test.svg", build_fig147_exp482_484(r482, r483, r484)),
         (FIGURES_DIR / "fig148_exp485_487_anchors_syllabary_falsification_and_diagram_counts.svg", build_fig148_exp485_487(r485, r486, r487)),
         (FIGURES_DIR / "fig149_exp488_490_490exp_milestone_core_ae_compact_showdown_and_bit_budget.svg", build_fig149_exp488_490(r488, r489, r490)),
+        (FIGURES_DIR / "fig150_exp491_493_150fig_milestone_core_contrasts_skeleton_and_3gate_showdown.svg", build_fig150_exp491_493(r491, r492, r493)),
     ]
     written = []
     for path, content in outputs:
