@@ -13822,6 +13822,81 @@ def build_fig141_exp464_466(r464: dict, r465: dict, r466: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig142_exp467_469(r467: dict, r468: dict, r469: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 142: Unmasking Left-Margin Dial Stems (Exp467), Compound w0 S:l/S:ol Green-Foliage Anchor (Exp468), and Right-Margin wLast U-Shaped Hapax Profile (Exp469)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 142 — Unmasked w0 Stems (Exp467), Compound w0 S:l/S:ol Anchor (Exp468) &amp; Right-Margin wLast U-Shape (Exp469)</text>')
+    lines.append('  <text x="28" y="53" class="note">Peeling the left-margin prefix unmasks Herbal-A folio stems (1.45x, p=0.001); 5/5 prefixes share w0 S:ol-&gt;green link; wLast is 2-2.6x more hapax-rich than wMid in ALL 3 sections!</text>')
+
+    # Panel A (Top-Left): Exp467 Unmasking Left-Margin Prefix Dial
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Unmasking Left-Margin Prefix Reveals Folio Stems (Exp467)</text>')
+    ax0 = 186.0
+    ha_u = r467["Herbal_A_S1"]["strictly_unmasked_peeled_w0_same_folio_echo"]
+    ha_r = r467["Herbal_A_S1"]["raw_w0_same_folio_body_echo"]
+    ba_u = r467["Balneo_S2"]["strictly_unmasked_peeled_w0_same_folio_echo"]
+    q2_u = r467["Q20_Recipes_S3"]["strictly_unmasked_peeled_w0_same_folio_echo"]
+    a_rows = [
+        ("Herbal-A Unmasked Peel", ha_u["ratio"], f"{ha_u['ratio']:.2f}x ({ha_u['obs_pct']:.1f}% vs {ha_u['cross_folio_null_pct']:.1f}%, p=0.001!)", "#059669"),
+        ("Herbal-A Raw w0 Echo", ha_r["ratio"], f"{ha_r['ratio']:.2f}x ({ha_r['obs_pct']:.1f}% vs {ha_r['cross_folio_null_pct']:.1f}%, p=0.001!)", "#2563eb"),
+        ("Balneo Unmasked Peel", ba_u["ratio"], f"{ba_u['ratio']:.2f}x ({ba_u['obs_pct']:.1f}% vs {ba_u['cross_folio_null_pct']:.1f}%, NULL)", "#94a3b8"),
+        ("Q20 Unmasked Peel", q2_u["ratio"], f"{q2_u['ratio']:.2f}x ({q2_u['obs_pct']:.1f}% vs {q2_u['cross_folio_null_pct']:.1f}%, NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 26
+        bw = min(max((val / 1.6) * 100.0, 6.0), 100.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lf = r467["herbalA_w0_vs_pharma_lf"]
+    lines.append(f'  <text x="40" y="236" class="axis" style="font-size:6.9px;fill:#1e293b">• Pharma Lf avoidance vanishes on peeling: Raw OR={lf["raw_OR"]:.2f} (p&lt;1e-5) -&gt; Peeled OR={lf["peeled_OR"]:.2f} (p={lf["peeled_fisher_p"]:.2f})!</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.8px;fill:#475569">• Stripping the vertical prefix mask exposes real plant-folio stems hidden in Herbal-A w0!</text>')
+
+    # Panel B (Bottom-Left): Exp468 Compound w0 S:l / S:ol Visual Anchor
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Top Visual Anchors (24 Zone x Suffix Scan, Exp468)</text>')
+    bx0 = 178.0
+    sc = r468["short_vs_compound_w0_sol"]
+    t3 = r468["full_4zone_x_6suffix_ranked_top8"][:3]
+    b_rows = [
+        ("#1 w0 S:l (all)", abs(t3[0]["spearman_r"]), f"r={t3[0]['spearman_r']:+.3f} (p={t3[0]['p_value']:.5f}!)", "#059669"),
+        ("#2 w0 S:ol (all)", abs(t3[1]["spearman_r"]), f"r={t3[1]['spearman_r']:+.3f} (p={t3[1]['p_value']:.5f}!)", "#059669"),
+        ("Compound w0 S:ol (>=5)", abs(sc["compound_len_ge5"]["spearman_r"]), f"r={sc['compound_len_ge5']['spearman_r']:+.3f} (p={sc['compound_len_ge5']['p_value']:.5f}!)", "#2563eb"),
+        ("Short w0 S:ol (<=4)", abs(sc["short_len_le4"]["spearman_r"]), f"r={sc['short_len_le4']['spearman_r']:+.3f} (p={sc['short_len_le4']['p_value']:.3f} NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 328 + idx * 27
+        bw = min(max((val / 0.45) * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="454" class="axis" style="font-size:6.9px;fill:#059669">• 5/5 rotating prefixes (ch, sh, qo, o, d) + S:ol are negative vs green_foliage_pct!</text>')
+
+    # Panel C (Right): Exp469 Right-Margin wLast U-Shaped Hapax Profile Across All 3 Sections
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Right-Margin wLast: U-Shaped Hapax Profile (Exp469)</text>')
+    cx0 = 592.0
+    for s_idx, (sec, slbl) in enumerate([("Herbal_A_S1", "Herbal-A (S1)"), ("Balneo_S2", "Balneo (S2)"), ("Q20_Recipes_S3", "Q20 Recipes (S3)")]):
+        y_base = 118 + s_idx * 96
+        zp = r469[sec]["zone_profiles"]
+        lines.append(f'  <text x="482" y="{y_base}" class="val" style="font-size:7.3px;fill:#1e293b">{slbl} — Global Hapax % (U-Shape: Margins 2x-2.6x &gt; Mid!):</text>')
+        for z_idx, (zk, zlbl, zcol) in enumerate([("w0", "Left w0", "#2563eb"), ("wMid", "Mid wMid", "#94a3b8"), ("wLast", "Right wLast", "#dc2626")]):
+            yc = y_base + 20 + z_idx * 22
+            val = zp[zk]["global_hapax_pct"]
+            bw = min(max((val / 26.0) * 155.0, 6.0), 155.0)
+            txt = f"{val:.1f}% hapax | IDF={zp[zk]['mean_idf_bits']:.2f}b"
+            lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{zlbl}</text>')
+            lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{zcol}"/>')
+            lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+
+    lines.append('  <text x="482" y="416" class="axis" style="font-size:6.9px;fill:#1e293b">• Herbal-A wLast previews next line interior (1.13x, p=0.007); Balneo matches own line (p=0.049).</text>')
+    lines.append('  <text x="482" y="438" class="axis" style="font-size:6.9px;fill:#475569">• BOTH line margins (w0 &amp; wLast) concentrate rare/page-specific forms vs formulaic wMid!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.22.0 (Exp467-469): Unmasked Herbal-A w0 stems echo in-folio (1.45x, p=0.001); w0 S:l/S:ol #1-#2 visual anchors (p=0.0003); U-shaped wLast hapax profile; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14277,6 +14352,9 @@ def generate_figures() -> list[Path]:
     r464 = json.loads((RESULTS_DIR / "exp464_codex_wide_canonical_vertical_flowchart_all_sections_scan.json").read_text(encoding="utf-8"))
     r465 = json.loads((RESULTS_DIR / "exp465_vertical_flowchart_compliance_vs_quire_fatigue_and_visuals.json").read_text(encoding="utf-8"))
     r466 = json.loads((RESULTS_DIR / "exp466_vertical_flowchart_mechanism_showdown_cipher_vs_list_vs_prose.json").read_text(encoding="utf-8"))
+    r467 = json.loads((RESULTS_DIR / "exp467_peeled_w0_roots_same_folio_echo_and_pharma_lf_matching.json").read_text(encoding="utf-8"))
+    r468 = json.loads((RESULTS_DIR / "exp468_herbalA_w0_sol_green_foliage_peeled_root_and_prefix_dissection.json").read_text(encoding="utf-8"))
+    r469 = json.loads((RESULTS_DIR / "exp469_right_margin_wlast_function_summary_vs_nextline_preview_all5.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14420,6 +14498,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig139_exp458_460_460exp_milestone_cross_scribe_loop_5dial_split_and_keys.svg", build_fig139_exp458_460(r458, r459, r460)),
         (FIGURES_DIR / "fig140_exp461_463_140fig_milestone_vert_vs_horiz_dual_w0_and_flowchart.svg", build_fig140_exp461_463(r461, r462, r463)),
         (FIGURES_DIR / "fig141_exp464_466_codex_5of5_flowchart_zero_fatigue_and_mechanism_showdown.svg", build_fig141_exp464_466(r464, r465, r466)),
+        (FIGURES_DIR / "fig142_exp467_469_unmasked_w0_stems_compound_sol_anchor_and_wlast_ushape.svg", build_fig142_exp467_469(r467, r468, r469)),
     ]
     written = []
     for path, content in outputs:

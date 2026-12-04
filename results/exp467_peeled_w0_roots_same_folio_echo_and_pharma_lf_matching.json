@@ -1,0 +1,64 @@
+{
+  "experiment": "Exp467",
+  "Herbal_A_S1": {
+    "n_folios": 95,
+    "raw_w0_same_folio_body_echo": {
+      "n_w0": 928,
+      "obs_pct": 18.43,
+      "cross_folio_null_pct": 13.08,
+      "ratio": 1.409,
+      "perm_p_gt": 0.001
+    },
+    "strictly_unmasked_peeled_w0_same_folio_echo": {
+      "n_unmasked_w0": 387,
+      "obs_pct": 15.76,
+      "cross_folio_null_pct": 10.89,
+      "ratio": 1.447,
+      "perm_p_gt": 0.001
+    }
+  },
+  "Balneo_S2": {
+    "n_folios": 20,
+    "raw_w0_same_folio_body_echo": {
+      "n_w0": 669,
+      "obs_pct": 41.26,
+      "cross_folio_null_pct": 39.13,
+      "ratio": 1.054,
+      "perm_p_gt": 0.0789
+    },
+    "strictly_unmasked_peeled_w0_same_folio_echo": {
+      "n_unmasked_w0": 152,
+      "obs_pct": 19.08,
+      "cross_folio_null_pct": 19.25,
+      "ratio": 0.991,
+      "perm_p_gt": 0.5365
+    }
+  },
+  "Q20_Recipes_S3": {
+    "n_folios": 22,
+    "raw_w0_same_folio_body_echo": {
+      "n_w0": 751,
+      "obs_pct": 25.83,
+      "cross_folio_null_pct": 25.56,
+      "ratio": 1.011,
+      "perm_p_gt": 0.4436
+    },
+    "strictly_unmasked_peeled_w0_same_folio_echo": {
+      "n_unmasked_w0": 221,
+      "obs_pct": 27.15,
+      "cross_folio_null_pct": 27.52,
+      "ratio": 0.987,
+      "perm_p_gt": 0.5604
+    }
+  },
+  "herbalA_w0_vs_pharma_lf": {
+    "raw_w0_in_lf_pct": 7.11,
+    "raw_body_in_lf_pct": 13.87,
+    "raw_OR": 0.475,
+    "raw_fisher_p": 0.0,
+    "peeled_w0_in_peeled_lf_pct": 12.5,
+    "peeled_body_in_peeled_lf_pct": 13.76,
+    "peeled_OR": 0.896,
+    "peeled_fisher_p": 0.34172
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "experiment": "Exp469",
+  "Herbal_A_S1": {
+    "n_folios": 95,
+    "zone_profiles": {
+      "w0": {
+        "n_tokens": 928,
+        "ttr": 0.5312,
+        "global_hapax_pct": 17.35,
+        "mean_idf_bits": 3.985,
+        "mean_word_len": 5.06
+      },
+      "wMid": {
+        "n_tokens": 928,
+        "ttr": 0.4881,
+        "global_hapax_pct": 10.56,
+        "mean_idf_bits": 3.296,
+        "mean_word_len": 4.64
+      },
+      "wLast": {
+        "n_tokens": 928,
+        "ttr": 0.5539,
+        "global_hapax_pct": 20.8,
+        "mean_idf_bits": 3.831,
+        "mean_word_len": 4.57
+      }
+    },
+    "wLast_own_line_summary_suffix_match": {
+      "obs_pct": 10.04,
+      "null_pct": 9.69,
+      "ratio": 1.035,
+      "perm_p_gt": 0.1998,
+      "perm_p_lt": 0.8202
+    },
+    "wLast_next_line_preview_suffix_match": {
+      "obs_pct": 10.82,
+      "null_pct": 9.61,
+      "ratio": 1.126,
+      "perm_p_gt": 0.007,
+      "perm_p_lt": 0.994
+    },
+    "wLast_vertical_suffix_repeat": {
+      "obs_pct": 9.0,
+      "null_pct": 10.5,
+      "ratio": 0.858,
+      "perm_p_gt": 0.96,
+      "perm_p_lt": 0.0589
+    }
+  },
+  "Balneo_S2": {
+    "n_folios": 20,
+    "zone_profiles": {
+      "w0": {
+        "n_tokens": 669,
+        "ttr": 0.4469,
+        "global_hapax_pct": 10.46,
+        "mean_idf_bits": 1.697,
+        "mean_word_len": 5.28
+      },
+      "wMid": {
+        "n_tokens": 669,
+        "ttr": 0.4006,
+        "global_hapax_pct": 5.53,
+        "mean_idf_bits": 1.223,
+        "mean_word_len": 5.03
+      },
+      "wLast": {
+        "n_tokens": 669,
+        "ttr": 0.5082,
+        "global_hapax_pct": 13.6,
+        "mean_idf_bits": 1.935,
+        "mean_word_len": 4.47
+      }
+    },
+    "wLast_own_line_summary_suffix_match": {
+      "obs_pct": 10.21,
+      "null_pct": 9.44,
+      "ratio": 1.081,
+      "perm_p_gt": 0.049,
+      "perm_p_lt": 0.956
+    },
+    "wLast_next_line_preview_suffix_match": {
+      "obs_pct": 9.6,
+      "null_pct": 9.44,
+      "ratio": 1.017,
+      "perm_p_gt": 0.3666,
+      "perm_p_lt": 0.6344
+    },
+    "wLast_vertical_suffix_repeat": {
+      "obs_pct": 10.48,
+      "null_pct": 9.5,
+      "ratio": 1.103,
+      "perm_p_gt": 0.1898,
+      "perm_p_lt": 0.8492
+    }
+  },
+  "Q20_Recipes_S3": {
+    "n_folios": 22,
+    "zone_profiles": {
+      "w0": {
+        "n_tokens": 751,
+        "ttr": 0.534,
+        "global_hapax_pct": 18.24,
+        "mean_idf_bits": 2.306,
+        "mean_word_len": 5.27
+      },
+      "wMid": {
+        "n_tokens": 751,
+        "ttr": 0.4874,
+        "global_hapax_pct": 8.92,
+        "mean_idf_bits": 1.643,
+        "mean_word_len": 5.17
+      },
+      "wLast": {
+        "n_tokens": 751,
+        "ttr": 0.6485,
+        "global_hapax_pct": 23.44,
+        "mean_idf_bits": 2.612,
+        "mean_word_len": 4.95
+      }
+    },
+    "wLast_own_line_summary_suffix_match": {
+      "obs_pct": 7.23,
+      "null_pct": 6.87,
+      "ratio": 1.052,
+      "perm_p_gt": 0.1528,
+      "perm_p_lt": 0.8551
+    },
+    "wLast_next_line_preview_suffix_match": {
+      "obs_pct": 7.23,
+      "null_pct": 6.87,
+      "ratio": 1.051,
+      "perm_p_gt": 0.1738,
+      "perm_p_lt": 0.8272
+    },
+    "wLast_vertical_suffix_repeat": {
+      "obs_pct": 7.96,
+      "null_pct": 8.35,
+      "ratio": 0.953,
+      "perm_p_gt": 0.6863,
+      "perm_p_lt": 0.3706
+    }
+  }
+}

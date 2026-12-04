@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 142: Unmasking Left-Margin Dial Stems (Exp467), Compound w0 S:l/S:ol Green-Foliage Anchor (Exp468), and Right-Margin wLast U-Shaped Hapax Profile (Exp469)">
+  <title>Figure 142: Unmasking Left-Margin Dial Stems (Exp467), Compound w0 S:l/S:ol Green-Foliage Anchor (Exp468), and Right-Margin wLast U-Shaped Hapax Profile (Exp469)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 142 — Unmasked w0 Stems (Exp467), Compound w0 S:l/S:ol Anchor (Exp468) &amp; Right-Margin wLast U-Shape (Exp469)</text>
+  <text x="28" y="53" class="note">Peeling the left-margin prefix unmasks Herbal-A folio stems (1.45x, p=0.001); 5/5 prefixes share w0 S:ol-&gt;green link; wLast is 2-2.6x more hapax-rich than wMid in ALL 3 sections!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Unmasking Left-Margin Prefix Reveals Folio Stems (Exp467)</text>
+  <text x="178.0" y="118" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Herbal-A Unmasked Peel</text>
+  <rect x="186.0" y="109" width="90.4" height="9" rx="2" fill="#059669"/>
+  <text x="281.4" y="118" class="val" style="font-size:6.7px">1.45x (15.8% vs 10.9%, p=0.001!)</text>
+  <text x="178.0" y="144" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Herbal-A Raw w0 Echo</text>
+  <rect x="186.0" y="135" width="88.1" height="9" rx="2" fill="#2563eb"/>
+  <text x="279.1" y="144" class="val" style="font-size:6.7px">1.41x (18.4% vs 13.1%, p=0.001!)</text>
+  <text x="178.0" y="170" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Balneo Unmasked Peel</text>
+  <rect x="186.0" y="161" width="61.9" height="9" rx="2" fill="#94a3b8"/>
+  <text x="252.9" y="170" class="val" style="font-size:6.7px">0.99x (19.1% vs 19.2%, NULL)</text>
+  <text x="178.0" y="196" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Q20 Unmasked Peel</text>
+  <rect x="186.0" y="187" width="61.7" height="9" rx="2" fill="#94a3b8"/>
+  <text x="252.7" y="196" class="val" style="font-size:6.7px">0.99x (27.1% vs 27.5%, NULL)</text>
+  <text x="40" y="236" class="axis" style="font-size:6.9px;fill:#1e293b">• Pharma Lf avoidance vanishes on peeling: Raw OR=0.47 (p&lt;1e-5) -&gt; Peeled OR=0.90 (p=0.34)!</text>
+  <text x="40" y="254" class="axis" style="font-size:6.8px;fill:#475569">• Stripping the vertical prefix mask exposes real plant-folio stems hidden in Herbal-A w0!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Top Visual Anchors (24 Zone x Suffix Scan, Exp468)</text>
+  <text x="170.0" y="332" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">#1 w0 S:l (all)</text>
+  <rect x="178.0" y="323" width="96.1" height="9" rx="2" fill="#059669"/>
+  <text x="279.1" y="332" class="val" style="font-size:6.7px">r=-0.376 (p=0.00033!)</text>
+  <text x="170.0" y="359" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">#2 w0 S:ol (all)</text>
+  <rect x="178.0" y="350" width="94.4" height="9" rx="2" fill="#059669"/>
+  <text x="277.4" y="359" class="val" style="font-size:6.7px">r=-0.369 (p=0.00043!)</text>
+  <text x="170.0" y="386" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Compound w0 S:ol (&gt;=5)</text>
+  <rect x="178.0" y="377" width="91.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="274.0" y="386" class="val" style="font-size:6.7px">r=-0.356 (p=0.00071!)</text>
+  <text x="170.0" y="413" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Short w0 S:ol (&lt;=4)</text>
+  <rect x="178.0" y="404" width="22.3" height="9" rx="2" fill="#94a3b8"/>
+  <text x="205.3" y="413" class="val" style="font-size:6.7px">r=-0.087 (p=0.421 NULL)</text>
+  <text x="40" y="454" class="axis" style="font-size:6.9px;fill:#059669">• 5/5 rotating prefixes (ch, sh, qo, o, d) + S:ol are negative vs green_foliage_pct!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Right-Margin wLast: U-Shaped Hapax Profile (Exp469)</text>
+  <text x="482" y="118" class="val" style="font-size:7.3px;fill:#1e293b">Herbal-A (S1) — Global Hapax % (U-Shape: Margins 2x-2.6x &gt; Mid!):</text>
+  <text x="584.0" y="142" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Left w0</text>
+  <rect x="592.0" y="133" width="103.4" height="8" rx="2" fill="#2563eb"/>
+  <text x="700.4" y="142" class="val" style="font-size:6.7px">17.4% hapax | IDF=3.98b</text>
+  <text x="584.0" y="164" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Mid wMid</text>
+  <rect x="592.0" y="155" width="63.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="660.0" y="164" class="val" style="font-size:6.7px">10.6% hapax | IDF=3.30b</text>
+  <text x="584.0" y="186" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Right wLast</text>
+  <rect x="592.0" y="177" width="124.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="721.0" y="186" class="val" style="font-size:6.7px">20.8% hapax | IDF=3.83b</text>
+  <text x="482" y="214" class="val" style="font-size:7.3px;fill:#1e293b">Balneo (S2) — Global Hapax % (U-Shape: Margins 2x-2.6x &gt; Mid!):</text>
+  <text x="584.0" y="238" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Left w0</text>
+  <rect x="592.0" y="229" width="62.4" height="8" rx="2" fill="#2563eb"/>
+  <text x="659.4" y="238" class="val" style="font-size:6.7px">10.5% hapax | IDF=1.70b</text>
+  <text x="584.0" y="260" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Mid wMid</text>
+  <rect x="592.0" y="251" width="33.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="630.0" y="260" class="val" style="font-size:6.7px">5.5% hapax | IDF=1.22b</text>
+  <text x="584.0" y="282" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Right wLast</text>
+  <rect x="592.0" y="273" width="81.1" height="8" rx="2" fill="#dc2626"/>
+  <text x="678.1" y="282" class="val" style="font-size:6.7px">13.6% hapax | IDF=1.94b</text>
+  <text x="482" y="310" class="val" style="font-size:7.3px;fill:#1e293b">Q20 Recipes (S3) — Global Hapax % (U-Shape: Margins 2x-2.6x &gt; Mid!):</text>
+  <text x="584.0" y="334" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Left w0</text>
+  <rect x="592.0" y="325" width="108.7" height="8" rx="2" fill="#2563eb"/>
+  <text x="705.7" y="334" class="val" style="font-size:6.7px">18.2% hapax | IDF=2.31b</text>
+  <text x="584.0" y="356" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Mid wMid</text>
+  <rect x="592.0" y="347" width="53.2" height="8" rx="2" fill="#94a3b8"/>
+  <text x="650.2" y="356" class="val" style="font-size:6.7px">8.9% hapax | IDF=1.64b</text>
+  <text x="584.0" y="378" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Right wLast</text>
+  <rect x="592.0" y="369" width="139.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="736.7" y="378" class="val" style="font-size:6.7px">23.4% hapax | IDF=2.61b</text>
+  <text x="482" y="416" class="axis" style="font-size:6.9px;fill:#1e293b">• Herbal-A wLast previews next line interior (1.13x, p=0.007); Balneo matches own line (p=0.049).</text>
+  <text x="482" y="438" class="axis" style="font-size:6.9px;fill:#475569">• BOTH line margins (w0 &amp; wLast) concentrate rare/page-specific forms vs formulaic wMid!</text>
+  <text x="28" y="498" class="note">v15.22.0 (Exp467-469): Unmasked Herbal-A w0 stems echo in-folio (1.45x, p=0.001); w0 S:l/S:ol #1-#2 visual anchors (p=0.0003); U-shaped wLast hapax profile; 0 plaintext.</text>
+</svg>

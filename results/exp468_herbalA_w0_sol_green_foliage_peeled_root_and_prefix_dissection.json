@@ -1,0 +1,94 @@
+{
+  "experiment": "Exp468",
+  "n_folios": 87,
+  "prefix_by_prefix_w0_sol_vs_green": {
+    "P:ch": {
+      "n_tokens": 11,
+      "spearman_r": -0.1282,
+      "p_value": 0.2367
+    },
+    "P:sh": {
+      "n_tokens": 12,
+      "spearman_r": -0.179,
+      "p_value": 0.0971
+    },
+    "P:qo": {
+      "n_tokens": 18,
+      "spearman_r": -0.1422,
+      "p_value": 0.1888
+    },
+    "P:o": {
+      "n_tokens": 24,
+      "spearman_r": -0.1015,
+      "p_value": 0.3493
+    },
+    "P:d": {
+      "n_tokens": 7,
+      "spearman_r": -0.0042,
+      "p_value": 0.9691
+    }
+  },
+  "prefix_sign_consistency": "5/5 negative",
+  "short_vs_compound_w0_sol": {
+    "short_len_le4": {
+      "n_tokens": 30,
+      "spearman_r": -0.0874,
+      "p_value": 0.42104
+    },
+    "compound_len_ge5": {
+      "n_tokens": 81,
+      "spearman_r": -0.356,
+      "p_value": 0.00071
+    }
+  },
+  "full_4zone_x_6suffix_ranked_top8": [
+    {
+      "zone": "w0",
+      "suffix": "S:l",
+      "spearman_r": -0.3762,
+      "p_value": 0.00033
+    },
+    {
+      "zone": "w0",
+      "suffix": "S:ol",
+      "spearman_r": -0.3694,
+      "p_value": 0.00043
+    },
+    {
+      "zone": "w1",
+      "suffix": "S:ol",
+      "spearman_r": -0.2061,
+      "p_value": 0.05548
+    },
+    {
+      "zone": "w1",
+      "suffix": "S:or",
+      "spearman_r": 0.1627,
+      "p_value": 0.13227
+    },
+    {
+      "zone": "wMid",
+      "suffix": "S:in",
+      "spearman_r": 0.1452,
+      "p_value": 0.17976
+    },
+    {
+      "zone": "w1",
+      "suffix": "S:ain",
+      "spearman_r": 0.1442,
+      "p_value": 0.18266
+    },
+    {
+      "zone": "wLast",
+      "suffix": "S:ol",
+      "spearman_r": -0.1288,
+      "p_value": 0.23454
+    },
+    {
+      "zone": "wMid",
+      "suffix": "S:y",
+      "spearman_r": -0.1178,
+      "p_value": 0.27703
+    }
+  ]
+}

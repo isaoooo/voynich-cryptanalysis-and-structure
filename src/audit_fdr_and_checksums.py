@@ -420,6 +420,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r464 = load("exp464_codex_wide_canonical_vertical_flowchart_all_sections_scan.json")
     r465 = load("exp465_vertical_flowchart_compliance_vs_quire_fatigue_and_visuals.json")
     r466 = load("exp466_vertical_flowchart_mechanism_showdown_cipher_vs_list_vs_prose.json")
+    r467 = load("exp467_peeled_w0_roots_same_folio_echo_and_pharma_lf_matching.json")
+    r468 = load("exp468_herbalA_w0_sol_green_foliage_peeled_root_and_prefix_dissection.json")
+    r469 = load("exp469_right_margin_wlast_function_summary_vs_nextline_preview_all5.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1182,6 +1185,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp465_herbalA_top_vs_bot_fatigue_null_check", "null_result", float(r465["Herbal_A_S1"]["top_vs_bottom_half_fatigue"]["cw_fisher_p"])),
         ("exp465_herbalA_visual_green_compliance_null_check", "null_result", float(r465["Herbal_A_S1"]["visual_complexity_checks"]["green_foliage_pct"]["p_value"])),
         ("exp466_m4_autonomous_prefix_dial_suffix_sync_perm", "positive_claim", float(r466["mechanisms"]["M4_Autonomous_LeftMargin_PrefixDial"]["w0_suffix_body_sync_p"])),
+        ("exp467_herbalA_unmasked_peeled_w0_echo_perm", "positive_claim", float(r467["Herbal_A_S1"]["strictly_unmasked_peeled_w0_same_folio_echo"]["perm_p_gt"])),
+        ("exp467_herbalA_peeled_w0_pharma_lf_null_check", "null_result", float(r467["herbalA_w0_vs_pharma_lf"]["peeled_fisher_p"])),
+        ("exp468_herbalA_w0_sl_green_foliage_spearman", "positive_claim", float(r468["full_4zone_x_6suffix_ranked_top8"][0]["p_value"])),
+        ("exp468_herbalA_compound_w0_sol_green_spearman", "positive_claim", float(r468["short_vs_compound_w0_sol"]["compound_len_ge5"]["p_value"])),
+        ("exp468_herbalA_short_w0_sol_green_null_check", "null_result", float(r468["short_vs_compound_w0_sol"]["short_len_le4"]["p_value"])),
+        ("exp469_herbalA_wlast_next_line_preview_perm", "positive_claim", float(r469["Herbal_A_S1"]["wLast_next_line_preview_suffix_match"]["perm_p_gt"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
