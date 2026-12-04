@@ -1,0 +1,260 @@
+{
+  "experiment": "Exp510",
+  "n_standalone_roots": 68,
+  "category_counts": {
+    "Herbal_A_Specialist": 15,
+    "Codex_Universal": 22,
+    "Balneo_Specialist": 6,
+    "Q20_Specialist": 25
+  },
+  "category_top6_examples": {
+    "Herbal_A_Specialist": [
+      "ch",
+      "kch",
+      "tch",
+      "s",
+      "od",
+      "ko"
+    ],
+    "Codex_Universal": [
+      "ai",
+      "sh",
+      "eo",
+      "ta",
+      "ee",
+      "da"
+    ],
+    "Balneo_Specialist": [
+      "ka",
+      "ke",
+      "ed",
+      "sa",
+      "so",
+      "lt"
+    ],
+    "Q20_Specialist": [
+      "ar",
+      "lk",
+      "lke",
+      "kee",
+      "eod",
+      "eeo"
+    ]
+  },
+  "blind_odd_even_domain_share_replication": {
+    "Herbal_A": {
+      "spearman_r": 0.9148,
+      "p_value": 1.086e-27
+    },
+    "Balneo": {
+      "spearman_r": 0.7655,
+      "p_value": 2.917e-14
+    },
+    "Q20": {
+      "spearman_r": 0.837,
+      "p_value": 6.091e-19
+    }
+  },
+  "top20_roots_atlas": [
+    {
+      "root": "ch",
+      "prose_count": 2235,
+      "category": "Herbal_A_Specialist",
+      "herbalA_enrich": 1.62,
+      "balneo_enrich": 0.58,
+      "q20_enrich": 0.76,
+      "pharma_lf_count": 10,
+      "zodiac_lz_count": 11
+    },
+    {
+      "root": "ai",
+      "prose_count": 2071,
+      "category": "Codex_Universal",
+      "herbalA_enrich": 1.32,
+      "balneo_enrich": 0.57,
+      "q20_enrich": 1.01,
+      "pharma_lf_count": 2,
+      "zodiac_lz_count": 5
+    },
+    {
+      "root": "ka",
+      "prose_count": 1992,
+      "category": "Balneo_Specialist",
+      "herbalA_enrich": 0.26,
+      "balneo_enrich": 1.61,
+      "q20_enrich": 1.22,
+      "pharma_lf_count": 4,
+      "zodiac_lz_count": 22
+    },
+    {
+      "root": "ke",
+      "prose_count": 1958,
+      "category": "Balneo_Specialist",
+      "herbalA_enrich": 0.24,
+      "balneo_enrich": 1.64,
+      "q20_enrich": 1.22,
+      "pharma_lf_count": 0,
+      "zodiac_lz_count": 10
+    },
+    {
+      "root": "sh",
+      "prose_count": 1340,
+      "category": "Codex_Universal",
+      "herbalA_enrich": 1.48,
+      "balneo_enrich": 0.88,
+      "q20_enrich": 0.69,
+      "pharma_lf_count": 4,
+      "zodiac_lz_count": 7
+    },
+    {
+      "root": "ed",
+      "prose_count": 1328,
+      "category": "Balneo_Specialist",
+      "herbalA_enrich": 0.01,
+      "balneo_enrich": 1.92,
+      "q20_enrich": 1.23,
+      "pharma_lf_count": 0,
+      "zodiac_lz_count": 1
+    },
+    {
+      "root": "eo",
+      "prose_count": 1143,
+      "category": "Codex_Universal",
+      "herbalA_enrich": 0.96,
+      "balneo_enrich": 0.53,
+      "q20_enrich": 1.32,
+      "pharma_lf_count": 5,
+      "zodiac_lz_count": 8
+    },
+    {
+      "root": "ta",
+      "prose_count": 1054,
+      "category": "Codex_Universal",
+      "herbalA_enrich": 0.36,
+      "balneo_enrich": 1.05,
+      "q20_enrich": 1.49,
+      "pharma_lf_count": 7,
+      "zodiac_lz_count": 37
+    },
+    {
+      "root": "ee",
+      "prose_count": 932,
+      "category": "Codex_Universal",
+      "herbalA_enrich": 0.52,
+      "balneo_enrich": 1.28,
+      "q20_enrich": 1.21,
+      "pharma_lf_count": 0,
+      "zodiac_lz_count": 6
+    },
+    {
+      "root": "da",
+      "prose_count": 916,
+      "category": "Codex_Universal",
+      "herbalA_enrich": 1.18,
+      "balneo_enrich": 1.04,
+      "q20_enrich": 0.83,
+      "pharma_lf_count": 5,
+      "zodiac_lz_count": 2
+    },
+    {
+      "root": "te",
+      "prose_count": 814,
+      "category": "Codex_Universal",
+      "herbalA_enrich": 0.21,
+      "balneo_enrich": 1.49,
+      "q20_enrich": 1.33,
+      "pharma_lf_count": 2,
+      "zodiac_lz_count": 7
+    },
+    {
+      "root": "kch",
+      "prose_count": 810,
+      "category": "Herbal_A_Specialist",
+      "herbalA_enrich": 1.7,
+      "balneo_enrich": 0.33,
+      "q20_enrich": 0.85,
+      "pharma_lf_count": 1,
+      "zodiac_lz_count": 0
+    },
+    {
+      "root": "tch",
+      "prose_count": 794,
+      "category": "Herbal_A_Specialist",
+      "herbalA_enrich": 1.78,
+      "balneo_enrich": 0.38,
+      "q20_enrich": 0.76,
+      "pharma_lf_count": 3,
+      "zodiac_lz_count": 5
+    },
+    {
+      "root": "ar",
+      "prose_count": 580,
+      "category": "Q20_Specialist",
+      "herbalA_enrich": 0.44,
+      "balneo_enrich": 0.6,
+      "q20_enrich": 1.71,
+      "pharma_lf_count": 16,
+      "zodiac_lz_count": 19
+    },
+    {
+      "root": "pch",
+      "prose_count": 578,
+      "category": "Codex_Universal",
+      "herbalA_enrich": 0.65,
+      "balneo_enrich": 0.71,
+      "q20_enrich": 1.46,
+      "pharma_lf_count": 8,
+      "zodiac_lz_count": 1
+    },
+    {
+      "root": "or",
+      "prose_count": 510,
+      "category": "Codex_Universal",
+      "herbalA_enrich": 1.19,
+      "balneo_enrich": 1.1,
+      "q20_enrich": 0.78,
+      "pharma_lf_count": 4,
+      "zodiac_lz_count": 1
+    },
+    {
+      "root": "s",
+      "prose_count": 506,
+      "category": "Herbal_A_Specialist",
+      "herbalA_enrich": 1.89,
+      "balneo_enrich": 0.63,
+      "q20_enrich": 0.51,
+      "pharma_lf_count": 8,
+      "zodiac_lz_count": 4
+    },
+    {
+      "root": "lk",
+      "prose_count": 505,
+      "category": "Q20_Specialist",
+      "herbalA_enrich": 0.01,
+      "balneo_enrich": 1.46,
+      "q20_enrich": 1.51,
+      "pharma_lf_count": 2,
+      "zodiac_lz_count": 2
+    },
+    {
+      "root": "od",
+      "prose_count": 476,
+      "category": "Herbal_A_Specialist",
+      "herbalA_enrich": 1.92,
+      "balneo_enrich": 0.07,
+      "q20_enrich": 0.84,
+      "pharma_lf_count": 4,
+      "zodiac_lz_count": 1
+    },
+    {
+      "root": "ko",
+      "prose_count": 471,
+      "category": "Herbal_A_Specialist",
+      "herbalA_enrich": 1.77,
+      "balneo_enrich": 0.74,
+      "q20_enrich": 0.54,
+      "pharma_lf_count": 11,
+      "zodiac_lz_count": 5
+    }
+  ]
+}

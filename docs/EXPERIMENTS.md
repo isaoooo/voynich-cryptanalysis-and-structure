@@ -2213,3 +2213,21 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **`exp509_155fig_milestone_97_atomic_blocks_3role_taxonomy_and_atlas.py`** (**155-Figure Milestone**): Classifies all **`97` core atomic blocks (`94.21%` prose coverage)** into `15` Left-Head Dominant (early `pos 0.414`: `o, c, a, d, r, qo, ...`), `14` Right-Core Dominant (late `pos 0.539`: `l, e, k, th, kh, y, ...`), and `68` Standalone-Universal blocks (`pos 0.486, IDF 1.548b`: `ch, ai, ka, ke, sh, ed, ...`), with blind Odd→Even replication **`r = +0.9560` (Standalone), `+0.9189` (Left-A), `+0.8503` (Right-B)**. Zero historical plaintext words claimed.
 
 ![Figure 155 — 155-Figure Milestone: Whole-Block A->B Grammar, Natural-Language Benchmark & 97-Block 3-Role Map](../figures/fig155_exp507_509_155fig_milestone_wholeblock_AB_benchmark_and_97block_map.svg)
+
+
+---
+
+## 153. 68 Standalone Roots Domain Map, 15 Left-Head Directional Shifts & 3-Block Stacked Compounds (`exp510`–`exp512`, `Fig. 156`, `v15.36.0`)
+
+- **`exp510_68_standalone_roots_cross_section_and_domain_map.py`**: Maps all `68` standalone universal atomic roots (`Exp509`) across `Herbal-A`, `Balneo`, and `Q20`.
+  - Cleanly partitions into **`15` `Herbal_A_Specialist` (`ch, kch, tch, s, od, ko`), `25` `Q20_Specialist` (`ar, lk, lke, kee, eod, eeo`), `6` `Balneo_Specialist` (`ka, ke, ed, sa, so, lt`), and `22` `Codex_Universal` (`ai, sh, eo, ta, ee, da`)**.
+  - Blind Odd→Even section-share replication: **Herbal-A `r = +0.9148 (p = 1.09e-27)`**, **Q20 `r = +0.8370 (p = 6.09e-19)`**, **Balneo `r = +0.7655 (p = 2.92e-14)`**.
+- **`exp511_15_left_head_blocks_paired_line_position_shift_atlas.py`**: Controls out root identity (`n = 99` paired `[Left_A + Root_B]` vs standalone `[Root_B]`) to measure each Left-Head block's exact line-position shift.
+  - Pooled shift across all `15` blocks is null (`-0.0337, p = 0.514`) **because the `15` left blocks split into two opposite directional grammatical poles** that replicate Blind Odd→Even at **`r = +0.8531 (p = 4.18e-4)`**:
+    - **Pull-Early operators**: `ych (-0.432)`, `ysh (-0.426)`, `po (-0.381)`, `psh (-0.311)`.
+    - **Neutral**: `o (-0.036, n = 32)`.
+    - **Push-Late operators**: `r (+0.178, p = 0.016)`, `qo (+0.165)`, `c (+0.099)`.
+- **`exp512_3block_stacked_compounds_left_root_right_anatomy.py`**: Audits `n = 1,268` (`3.66%` of prose) 3+-block stacked compounds `[Slot1 | Slot2 | Slot3]`.
+  - Peaks **`2.3x` in Herbal-A (`5.72%`)** vs Balneo (`2.44%`) & Q20 (`2.64%`); stays line-position neutral (`0.484` vs 1-block `0.495`, `p = 0.209` null); and places the widest vocabulary and highest folio specificity in the **Middle root slot (`V = 132, IDF = 0.79b`)** vs Left (`121, 0.70b`) and Right (`120, 0.66b`). Zero historical plaintext words claimed.
+
+![Figure 156 — 68 Standalone Roots Domain Map, 15 Left-Head Directional Shifts & 3-Block Stacked Compounds](../figures/fig156_exp510_512_68roots_domain_map_15left_shifts_and_3block_compounds.svg)

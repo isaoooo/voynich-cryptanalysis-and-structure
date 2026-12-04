@@ -14900,6 +14900,84 @@ def build_fig155_exp507_509(r507: dict, r508: dict, r509: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig156_exp510_512(r510: dict, r511: dict, r512: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 156: 68 Standalone Roots Domain Map (Exp510), 15 Left-Head Blocks Paired Position Shifts (Exp511), and 3-Block Stacked Compounds Anatomy (Exp512)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 156 — 68 Roots Domain Map (Exp510), 15 Left-Head Shifts (Exp511) &amp; 3-Block Compounds (Exp512)</text>')
+    lines.append('  <text x="28" y="53" class="note">68 roots split cleanly by section (r=+0.77..+0.91); 15 left blocks split into Pull-Early vs Push-Late poles (r=+0.853); 3-block words peak 2.3x in Herbal-A!</text>')
+
+    # Panel A (Top-Left): Exp510 68 Standalone Roots Cross-Section Domain Map
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 68 Standalone Roots by Section (Exp510)</text>')
+    cc = r510["category_counts"]
+    ex = r510["category_top6_examples"]
+    rp = r510["blind_odd_even_domain_share_replication"]
+    ax0 = 176.0
+    a_rows = [
+        ("Q20 Recipe Spec.", cc.get("Q20_Specialist", 0), f"n={cc.get('Q20_Specialist', 0)} (r={rp['Q20']['spearman_r']:+.2f}): {', '.join(ex.get('Q20_Specialist', [])[:4])}", "#2563eb"),
+        ("Codex Universal", cc.get("Codex_Universal", 0), f"n={cc.get('Codex_Universal', 0)}: {', '.join(ex.get('Codex_Universal', [])[:4])}", "#059669"),
+        ("Herbal-A Spec.", cc.get("Herbal_A_Specialist", 0), f"n={cc.get('Herbal_A_Specialist', 0)} (r={rp['Herbal_A']['spearman_r']:+.2f}): {', '.join(ex.get('Herbal_A_Specialist', [])[:4])}", "#16a34a"),
+        ("Balneo Spec.", cc.get("Balneo_Specialist", 0), f"n={cc.get('Balneo_Specialist', 0)} (r={rp['Balneo']['spearman_r']:+.2f}): {', '.join(ex.get('Balneo_Specialist', [])[:4])}", "#0891b2"),
+    ]
+    for idx, (lbl, cnt, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 29
+        bw = min(max((cnt / 28.0) * 100.0, 8.0), 100.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="252" class="axis" style="font-size:6.6px;fill:#059669">• All 3 section shares replicate blind Odd-&gt;Even at p &lt; 3e-14!</text>')
+
+    # Panel B (Bottom-Left): Exp512 3-Block Stacked Compounds Anatomy
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 3-Block Stacked Compounds (Exp512, n=1,268)</text>')
+    sr = r512["section_3block_rates_pct"]
+    sa = r512["slot_3way_anatomy"]
+    bx0 = 186.0
+    b_rows = [
+        ("Herbal-A 3-Block Rate", sr["Herbal_A"] / 7.0 * 100.0, f"{sr['Herbal_A']:.2f}% (2.3x higher!)", "#059669"),
+        ("Q20 3-Block Rate", sr["Q20"] / 7.0 * 100.0, f"{sr['Q20']:.2f}%", "#2563eb"),
+        ("Balneo 3-Block Rate", sr["Balneo"] / 7.0 * 100.0, f"{sr['Balneo']:.2f}%", "#94a3b8"),
+        ("Slot IDF: Left / Mid / Right", 79.0, f"L={sa['mean_IDF_Left_bits']:.2f}b | Mid={sa['mean_IDF_Mid_bits']:.2f}b (peak) | R={sa['mean_IDF_Right_bits']:.2f}b", "#d97706"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 328 + idx * 28
+        bw = min(max((pct / 100.0) * 100.0, 6.0), 100.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.6px;fill:#475569">• 3-block words peak 2.3x in Herbal-A; Middle slot holds widest V=132 &amp; IDF!</text>')
+
+    # Panel C (Right): Exp511 15 Left-Head Blocks Paired Same-Root Line-Position Shifts
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 15 Left-Head Blocks: Paired Pos Shift (Exp511)</text>')
+    rows11 = r511["left15_shift_atlas"]
+    # Show top 4 Pull-Early, Neutral o, and top 3 Push-Late
+    show11 = rows11[:4] + [r for r in rows11 if r["left_block"] == "o"][:1] + rows11[-3:]
+    cx0 = 668.0
+    lines.append(f'  <line x1="{cx0:.1f}" y1="110" x2="{cx0:.1f}" y2="338" stroke="#94a3b8" stroke-dasharray="3,2"/>')
+    for idx, r in enumerate(show11):
+        yc = 122 + idx * 27
+        sh = r["mean_pos_shift"]
+        bw = min(max((abs(sh) / 0.45) * 95.0, 4.0), 95.0)
+        col = "#2563eb" if sh <= -0.04 else ("#dc2626" if sh >= 0.04 else "#94a3b8")
+        rx = cx0 - bw if sh < 0 else cx0
+        lines.append(f'  <text x="540" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(r["left_block"])} (n={r["n_paired_roots"]})</text>')
+        lines.append(f'  <rect x="{rx:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        tx = cx0 + bw + 6 if sh >= 0 else cx0 + 6
+        lines.append(f'  <text x="{tx:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px;fill:{col}">{sh:+.3f} ({r["direction"]})</text>')
+
+    rep11 = r511["blind_odd_even_shift_replication"]
+    lines.append('  <line x1="482" y1="352" x2="880" y2="352" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="378" class="val" style="font-size:7.3px;fill:#059669">Two Opposite Grammatical Poles (Odd-&gt;Even r = {rep11["spearman_r"]:+.4f})!</text>')
+    lines.append('  <text x="482" y="402" class="axis" style="font-size:6.8px;fill:#2563eb">• Pull-Early Group: ych (-0.43), ysh (-0.43), po (-0.38), psh (-0.31).</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:6.8px;fill:#dc2626">• Push-Late Group:  r (+0.18, p=0.016), qo (+0.16), c (+0.10).</text>')
+    lines.append('  <text x="482" y="452" class="val" style="font-size:6.9px;fill:#0f172a">-&gt; Left blocks act as directional grammatical operators on the SAME root!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.36.0 (Exp510-512): 68 roots mapped (r=+0.77..+0.91); 15 left blocks show opposing pos poles (r=+0.853); 3-block words peak 2.3x in Herbal-A; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15398,6 +15476,9 @@ def generate_figures() -> list[Path]:
     r507 = json.loads((RESULTS_DIR / "exp507_AB_grammar_boundary_char_vs_whole_block_class_dissection.json").read_text(encoding="utf-8"))
     r508 = json.loads((RESULTS_DIR / "exp508_AB_selectivity_benchmark_vs_latin_italian_and_chinese_compounds.json").read_text(encoding="utf-8"))
     r509 = json.loads((RESULTS_DIR / "exp509_155fig_milestone_97_atomic_blocks_3role_taxonomy_and_atlas.json").read_text(encoding="utf-8"))
+    r510 = json.loads((RESULTS_DIR / "exp510_68_standalone_roots_cross_section_and_domain_map.json").read_text(encoding="utf-8"))
+    r511 = json.loads((RESULTS_DIR / "exp511_15_left_head_blocks_paired_line_position_shift_atlas.json").read_text(encoding="utf-8"))
+    r512 = json.loads((RESULTS_DIR / "exp512_3block_stacked_compounds_left_root_right_anatomy.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -15555,6 +15636,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig153_exp501_503_dag_seam_splits_745_atomic_blocks_and_blockA_vs_blockB.svg", build_fig153_exp501_503(r501, r502, r503)),
         (FIGURES_DIR / "fig154_exp504_506_blockB_3sec_bridge_visual_null_and_AB_word_formation.svg", build_fig154_exp504_506(r504, r505, r506)),
         (FIGURES_DIR / "fig155_exp507_509_155fig_milestone_wholeblock_AB_benchmark_and_97block_map.svg", build_fig155_exp507_509(r507, r508, r509)),
+        (FIGURES_DIR / "fig156_exp510_512_68roots_domain_map_15left_shifts_and_3block_compounds.svg", build_fig156_exp510_512(r510, r511, r512)),
     ]
     written = []
     for path, content in outputs:

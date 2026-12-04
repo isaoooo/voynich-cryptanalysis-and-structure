@@ -463,6 +463,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r507 = load("exp507_AB_grammar_boundary_char_vs_whole_block_class_dissection.json")
     r508 = load("exp508_AB_selectivity_benchmark_vs_latin_italian_and_chinese_compounds.json")
     r509 = load("exp509_155fig_milestone_97_atomic_blocks_3role_taxonomy_and_atlas.json")
+    r510 = load("exp510_68_standalone_roots_cross_section_and_domain_map.json")
+    r511 = load("exp511_15_left_head_blocks_paired_line_position_shift_atlas.json")
+    r512 = load("exp512_3block_stacked_compounds_left_root_right_anatomy.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1297,6 +1300,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp509_97blocks_standalone_odd_even_spearman", "positive_claim", float(r509["blind_odd_even_97block_replication"]["standalone_share_p"])),
         ("exp509_97blocks_leftA_odd_even_spearman", "positive_claim", float(r509["blind_odd_even_97block_replication"]["left_A_share_p"])),
         ("exp509_97blocks_rightB_odd_even_spearman", "positive_claim", float(r509["blind_odd_even_97block_replication"]["right_B_share_p"])),
+        ("exp510_68roots_herbalA_odd_even_spearman", "positive_claim", float(r510["blind_odd_even_domain_share_replication"]["Herbal_A"]["p_value"])),
+        ("exp510_68roots_q20_odd_even_spearman", "positive_claim", float(r510["blind_odd_even_domain_share_replication"]["Q20"]["p_value"])),
+        ("exp511_15left_blocks_shift_odd_even_spearman", "positive_claim", float(r511["blind_odd_even_shift_replication"]["p_value"])),
+        ("exp512_3block_vs_1block_line_pos_null_check", "null_result", float(r512["line_position_by_block_count"]["mw_p_3block_vs_1block"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

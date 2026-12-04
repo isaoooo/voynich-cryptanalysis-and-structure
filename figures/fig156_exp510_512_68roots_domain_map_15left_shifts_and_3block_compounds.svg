@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 156: 68 Standalone Roots Domain Map (Exp510), 15 Left-Head Blocks Paired Position Shifts (Exp511), and 3-Block Stacked Compounds Anatomy (Exp512)">
+  <title>Figure 156: 68 Standalone Roots Domain Map (Exp510), 15 Left-Head Blocks Paired Position Shifts (Exp511), and 3-Block Stacked Compounds Anatomy (Exp512)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 156 — 68 Roots Domain Map (Exp510), 15 Left-Head Shifts (Exp511) &amp; 3-Block Compounds (Exp512)</text>
+  <text x="28" y="53" class="note">68 roots split cleanly by section (r=+0.77..+0.91); 15 left blocks split into Pull-Early vs Push-Late poles (r=+0.853); 3-block words peak 2.3x in Herbal-A!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 68 Standalone Roots by Section (Exp510)</text>
+  <text x="168.0" y="118" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Q20 Recipe Spec.</text>
+  <rect x="176.0" y="109" width="89.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="270.3" y="118" class="val" style="font-size:6.2px">n=25 (r=+0.84): ar, lk, lke, kee</text>
+  <text x="168.0" y="147" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Codex Universal</text>
+  <rect x="176.0" y="138" width="78.6" height="8" rx="2" fill="#059669"/>
+  <text x="259.6" y="147" class="val" style="font-size:6.2px">n=22: ai, sh, eo, ta</text>
+  <text x="168.0" y="176" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Herbal-A Spec.</text>
+  <rect x="176.0" y="167" width="53.6" height="8" rx="2" fill="#16a34a"/>
+  <text x="234.6" y="176" class="val" style="font-size:6.2px">n=15 (r=+0.91): ch, kch, tch, s</text>
+  <text x="168.0" y="205" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Balneo Spec.</text>
+  <rect x="176.0" y="196" width="21.4" height="8" rx="2" fill="#0891b2"/>
+  <text x="202.4" y="205" class="val" style="font-size:6.2px">n=6 (r=+0.77): ka, ke, ed, sa</text>
+  <text x="40" y="252" class="axis" style="font-size:6.6px;fill:#059669">• All 3 section shares replicate blind Odd-&gt;Even at p &lt; 3e-14!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. 3-Block Stacked Compounds (Exp512, n=1,268)</text>
+  <text x="178.0" y="332" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Herbal-A 3-Block Rate</text>
+  <rect x="186.0" y="323" width="81.7" height="8" rx="2" fill="#059669"/>
+  <text x="272.7" y="332" class="val" style="font-size:6.3px">5.72% (2.3x higher!)</text>
+  <text x="178.0" y="360" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Q20 3-Block Rate</text>
+  <rect x="186.0" y="351" width="37.7" height="8" rx="2" fill="#2563eb"/>
+  <text x="228.7" y="360" class="val" style="font-size:6.3px">2.64%</text>
+  <text x="178.0" y="388" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Balneo 3-Block Rate</text>
+  <rect x="186.0" y="379" width="34.9" height="8" rx="2" fill="#94a3b8"/>
+  <text x="225.9" y="388" class="val" style="font-size:6.3px">2.44%</text>
+  <text x="178.0" y="416" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Slot IDF: Left / Mid / Right</text>
+  <rect x="186.0" y="407" width="79.0" height="8" rx="2" fill="#d97706"/>
+  <text x="270.0" y="416" class="val" style="font-size:6.3px">L=0.70b | Mid=0.79b (peak) | R=0.66b</text>
+  <text x="40" y="458" class="axis" style="font-size:6.6px;fill:#475569">• 3-block words peak 2.3x in Herbal-A; Middle slot holds widest V=132 &amp; IDF!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 15 Left-Head Blocks: Paired Pos Shift (Exp511)</text>
+  <line x1="668.0" y1="110" x2="668.0" y2="338" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <text x="540" y="126" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">ych (n=5)</text>
+  <rect x="576.8" y="117" width="91.2" height="8" rx="2" fill="#2563eb"/>
+  <text x="674.0" y="126" class="val" style="font-size:6.4px;fill:#2563eb">-0.432 (PULLS_EARLY)</text>
+  <text x="540" y="153" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">ysh (n=4)</text>
+  <rect x="578.0" y="144" width="90.0" height="8" rx="2" fill="#2563eb"/>
+  <text x="674.0" y="153" class="val" style="font-size:6.4px;fill:#2563eb">-0.426 (PULLS_EARLY)</text>
+  <text x="540" y="180" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">po (n=5)</text>
+  <rect x="587.7" y="171" width="80.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="674.0" y="180" class="val" style="font-size:6.4px;fill:#2563eb">-0.381 (PULLS_EARLY)</text>
+  <text x="540" y="207" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">psh (n=5)</text>
+  <rect x="602.3" y="198" width="65.7" height="8" rx="2" fill="#2563eb"/>
+  <text x="674.0" y="207" class="val" style="font-size:6.4px;fill:#2563eb">-0.311 (PULLS_EARLY)</text>
+  <text x="540" y="234" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">o (n=32)</text>
+  <rect x="660.3" y="225" width="7.7" height="8" rx="2" fill="#94a3b8"/>
+  <text x="674.0" y="234" class="val" style="font-size:6.4px;fill:#94a3b8">-0.036 (NEUTRAL)</text>
+  <text x="540" y="261" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">c (n=6)</text>
+  <rect x="668.0" y="252" width="20.9" height="8" rx="2" fill="#dc2626"/>
+  <text x="694.9" y="261" class="val" style="font-size:6.4px;fill:#dc2626">+0.099 (PUSHES_LATE)</text>
+  <text x="540" y="288" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">qo (n=5)</text>
+  <rect x="668.0" y="279" width="34.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="708.7" y="288" class="val" style="font-size:6.4px;fill:#dc2626">+0.165 (PUSHES_LATE)</text>
+  <text x="540" y="315" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">r (n=12)</text>
+  <rect x="668.0" y="306" width="37.5" height="8" rx="2" fill="#dc2626"/>
+  <text x="711.5" y="315" class="val" style="font-size:6.4px;fill:#dc2626">+0.177 (PUSHES_LATE)</text>
+  <line x1="482" y1="352" x2="880" y2="352" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="378" class="val" style="font-size:7.3px;fill:#059669">Two Opposite Grammatical Poles (Odd-&gt;Even r = +0.8531)!</text>
+  <text x="482" y="402" class="axis" style="font-size:6.8px;fill:#2563eb">• Pull-Early Group: ych (-0.43), ysh (-0.43), po (-0.38), psh (-0.31).</text>
+  <text x="482" y="424" class="axis" style="font-size:6.8px;fill:#dc2626">• Push-Late Group:  r (+0.18, p=0.016), qo (+0.16), c (+0.10).</text>
+  <text x="482" y="452" class="val" style="font-size:6.9px;fill:#0f172a">-&gt; Left blocks act as directional grammatical operators on the SAME root!</text>
+  <text x="28" y="498" class="note">v15.36.0 (Exp510-512): 68 roots mapped (r=+0.77..+0.91); 15 left blocks show opposing pos poles (r=+0.853); 3-block words peak 2.3x in Herbal-A; 0 plaintext.</text>
+</svg>

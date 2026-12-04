@@ -1,0 +1,146 @@
+{
+  "experiment": "Exp512",
+  "n_3plus_block_tokens": 1268,
+  "pct_of_all_prose": 3.66,
+  "section_3block_rates_pct": {
+    "Herbal_A": 5.72,
+    "Balneo": 2.44,
+    "Q20": 2.64
+  },
+  "line_position_by_block_count": {
+    "mean_pos_1block": 0.4951,
+    "mean_pos_2block": 0.5154,
+    "mean_pos_3plus_block": 0.484,
+    "mw_p_3block_vs_1block": 0.20857
+  },
+  "slot_3way_anatomy": {
+    "V_Left": 121,
+    "V_Mid": 132,
+    "V_Right": 120,
+    "mean_IDF_Left_bits": 0.7029,
+    "mean_IDF_Mid_bits": 0.7941,
+    "mean_IDF_Right_bits": 0.6632,
+    "wilcoxon_p_Right_vs_Left_IDF": 1.0,
+    "wilcoxon_p_Right_vs_Mid_IDF": 9.167e-06,
+    "top6_Left": [
+      [
+        "c",
+        362
+      ],
+      [
+        "r",
+        101
+      ],
+      [
+        "o",
+        78
+      ],
+      [
+        "ch",
+        60
+      ],
+      [
+        "pch",
+        54
+      ],
+      [
+        "a",
+        51
+      ]
+    ],
+    "top6_Mid": [
+      [
+        "th",
+        176
+      ],
+      [
+        "o",
+        169
+      ],
+      [
+        "kh",
+        121
+      ],
+      [
+        "ph",
+        68
+      ],
+      [
+        "e",
+        58
+      ],
+      [
+        "lch",
+        53
+      ]
+    ],
+    "top6_Right": [
+      [
+        "e",
+        170
+      ],
+      [
+        "l",
+        165
+      ],
+      [
+        "o",
+        152
+      ],
+      [
+        "k",
+        100
+      ],
+      [
+        "eo",
+        59
+      ],
+      [
+        "t",
+        56
+      ]
+    ]
+  },
+  "top10_3block_compounds": [
+    [
+      "ctho -> c+th+o",
+      52
+    ],
+    [
+      "cthe -> c+th+e",
+      37
+    ],
+    [
+      "ckhe -> c+kh+e",
+      29
+    ],
+    [
+      "ckho -> c+kh+o",
+      19
+    ],
+    [
+      "ckheo -> c+kh+eo",
+      17
+    ],
+    [
+      "ctheo -> c+th+eo",
+      15
+    ],
+    [
+      "cpho -> c+ph+o",
+      13
+    ],
+    [
+      "cthod -> c+th+od",
+      10
+    ],
+    [
+      "shek -> sh+e+k",
+      10
+    ],
+    [
+      "rche -> r+ch+e",
+      9
+    ]
+  ]
+}
