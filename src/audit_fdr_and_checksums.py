@@ -482,6 +482,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r530 = load("exp530_530exp_milestone_pure68_1line_card_similarity_and_within_folio_clustering.json")
     r531 = load("exp531_near_duplicate_1line_cards_1slot_substitution_paradigm_extractor.json")
     r532 = load("exp532_q20_star_paragraph_line_progression_first_vs_mid_vs_last_card.json")
+    r533 = load("exp533_q20_opening_vs_closing_roots_vs_pharma_labels_and_herbal_map.json")
+    r535 = load("exp535_herbalA_and_balneo_paragraph_vertical_progression_vs_q20.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1349,6 +1351,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp531_4gram_subst_vs_nonsubst_blind_even_cos_mwu", "positive_claim", float(r531["context_4gram_1slot_minimal_pairs"]["mw_p_subst_gt_nonsubst"])),
         ("exp532_q20_star_para_open_vs_close_jsd_perm", "positive_claim", float(r532["pure68_root_jsd_progression"]["Opening_vs_Closing"]["perm_p_500x"])),
         ("exp532_q20_star_para_vertical_root_pos_odd_even_spearman", "positive_claim", float(r532["blind_odd_even_vertical_root_pos"]["p_value"])),
+        ("exp533_vertical_vs_horizontal_pos_orthogonality_null_check", "null_result", float(r533["correlations_with_q20_vertical_paragraph_pos"]["vertical_pos_vs_horizontal_inline_pos"]["p_value"])),
+        ("exp535_balneo_open_vs_close_jsd_perm", "positive_claim", float(r535["by_section"]["Balneo"]["open_vs_close_perm_p"])),
+        ("exp535_balneo_odd_even_vpos_spearman", "positive_claim", float(r535["by_section"]["Balneo"]["odd_even_vpos_p"])),
+        ("exp535_cross_section_balneo_vs_q20_vpos_spearman", "positive_claim", float(r535["cross_section_vertical_root_pos"]["Balneo_vs_Q20"]["p_value"])),
+        ("exp535_herbalA_odd_even_vpos_null_check", "null_result", float(r535["by_section"]["Herbal_A"]["odd_even_vpos_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

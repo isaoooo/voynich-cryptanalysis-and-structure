@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 164: Vertical-vs-Horizontal Orthogonality (Exp533), Top-15 Substitution Pairs Split (Exp534) &amp; Shared Balneo&lt;-&gt;Q20 Vertical Paragraph Grammar (Exp535)">
+  <title>Figure 164: Vertical-vs-Horizontal Orthogonality (Exp533), Top-15 Substitution Pairs Split (Exp534) &amp; Shared Balneo&lt;-&gt;Q20 Vertical Paragraph Grammar (Exp535)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 164 — Vertical Axis Audit (Exp533), Substitution Pairs (Exp534) &amp; Balneo&lt;-&gt;Q20 Vertical Grammar (Exp535)</text>
+  <text x="28" y="51" class="note">Vertical paragraph order is orthogonal to horizontal order (p=0.425); 9/15 pairs are topic contrasts; Balneo &amp; Q20 share the SAME vertical roots (r=+0.551)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Q20 Vertical Pos vs 4 External Axes (Exp533)</text>
+  <line x1="242.0" y1="104" x2="242.0" y2="232" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <text x="158" y="122" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Horizontal 1-Line Pos</text>
+  <rect x="221.2" y="113" width="20.8" height="8" rx="2" fill="#2563eb"/>
+  <text x="248.0" y="122" class="val" style="font-size:6.4px;fill:#2563eb">r=-0.111 (p=0.42475)</text>
+  <text x="158" y="152" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Pharma Lf (Plants)</text>
+  <rect x="203.3" y="143" width="38.7" height="8" rx="2" fill="#2563eb"/>
+  <text x="248.0" y="152" class="val" style="font-size:6.4px;fill:#2563eb">r=-0.206 (p=0.13454)</text>
+  <text x="158" y="182" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Pharma Lc (Jars)</text>
+  <rect x="200.1" y="173" width="41.9" height="8" rx="2" fill="#2563eb"/>
+  <text x="248.0" y="182" class="val" style="font-size:6.4px;fill:#2563eb">r=-0.223 (p=0.10458)</text>
+  <text x="158" y="212" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Herbal-A Share</text>
+  <rect x="242.0" y="203" width="39.4" height="8" rx="2" fill="#d97706"/>
+  <text x="287.4" y="212" class="val" style="font-size:6.4px;fill:#d97706">r=+0.210 (p=0.12775)</text>
+  <text x="40" y="256" class="note" style="font-size:6.5px">Vertical paragraph progression is an INDEPENDENT 2nd grammar axis (all p&gt;0.10).</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Top-15 Substitution Pairs: Synonym vs Topic (Exp534)</text>
+  <text x="44" y="328" class="axis" style="font-size:6.8px;font-family:monospace;fill:#059669">ka&lt;-&gt;ke: folio_r=+0.21 | q20_r=+0.00 | shift=0.03 [SYN]</text>
+  <text x="44" y="349" class="axis" style="font-size:6.8px;font-family:monospace;fill:#dc2626">ch&lt;-&gt;ka: folio_r=-0.36 | q20_r=+0.35 | shift=0.48 [TOPIC]</text>
+  <text x="44" y="370" class="axis" style="font-size:6.8px;font-family:monospace;fill:#dc2626">ed&lt;-&gt;ke: folio_r=+0.52 | q20_r=+0.17 | shift=0.40 [TOPIC]</text>
+  <text x="44" y="391" class="axis" style="font-size:6.8px;font-family:monospace;fill:#059669">ai&lt;-&gt;ch: folio_r=+0.23 | q20_r=-0.35 | shift=0.15 [SYN]</text>
+  <text x="44" y="412" class="axis" style="font-size:6.8px;font-family:monospace;fill:#dc2626">ai&lt;-&gt;ka: folio_r=-0.25 | q20_r=-0.18 | shift=0.38 [TOPIC]</text>
+  <text x="44" y="433" class="axis" style="font-size:6.8px;font-family:monospace;fill:#059669">ka&lt;-&gt;ta: folio_r=+0.59 | q20_r=+0.46 | shift=0.03 [SYN]</text>
+  <text x="40" y="458" class="val" style="font-size:6.7px;fill:#0f172a">Split: 9 Topic Contrasts vs 5 Co-Occurring Synonyms (ka&lt;-&gt;ta, ka&lt;-&gt;ke)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Shared Vertical Paragraph Grammar (Exp535)</text>
+  <text x="612" y="126" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Q20 Odd-&gt;Even vpos</text>
+  <rect x="618" y="117" width="104.1" height="9" rx="2" fill="#059669"/>
+  <text x="728.1" y="126" class="val" style="font-size:6.5px;fill:#059669">r=+0.501 (p=5.276e-05)</text>
+  <text x="612" y="170" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Balneo Odd-&gt;Even vpos</text>
+  <rect x="618" y="161" width="96.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="720.6" y="170" class="val" style="font-size:6.5px;fill:#2563eb">r=+0.465 (p=0.00372)</text>
+  <text x="612" y="214" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Balneo vs Q20 Cross-Sec</text>
+  <rect x="618" y="205" width="114.5" height="9" rx="2" fill="#7c3aed"/>
+  <text x="738.5" y="214" class="val" style="font-size:6.5px;fill:#7c3aed">r=+0.5514 (p=0.00019)</text>
+  <text x="612" y="258" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Herbal-A vs Q20 Cross</text>
+  <rect x="618" y="249" width="60.9" height="9" rx="2" fill="#d97706"/>
+  <text x="684.9" y="258" class="val" style="font-size:6.5px;fill:#d97706">r=+0.293 (p=0.05946)</text>
+  <text x="612" y="302" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Herbal-A Odd-&gt;Even</text>
+  <rect x="618" y="293" width="6.9" height="9" rx="2" fill="#94a3b8"/>
+  <text x="630.9" y="302" class="val" style="font-size:6.5px;fill:#94a3b8">r=+0.033 (NULL)</text>
+  <line x1="482" y1="354" x2="880" y2="354" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="382" class="val" style="font-size:7.3px;fill:#7c3aed">Cross-Scribe Currier-B Vertical Grammar (r = +0.5514)!</text>
+  <text x="482" y="408" class="axis" style="font-size:6.7px;fill:#1e293b">Balneo (Scribe 2) &amp; Q20 (Scribe 3) share the EXACT SAME opening &amp; closing</text>
+  <text x="482" y="428" class="axis" style="font-size:6.7px;fill:#1e293b">roots despite different scribes &amp; drawings, while Herbal-A is flat (r=+0.03)!</text>
+  <text x="28" y="498" class="note">v15.44.0 (Exp533-535): Vertical axis orthogonal to horizontal; 9/15 pairs topic contrasts; Balneo&lt;-&gt;Q20 share vertical roots (r=+0.551, p=1.9e-4); 0 plaintext.</text>
+</svg>

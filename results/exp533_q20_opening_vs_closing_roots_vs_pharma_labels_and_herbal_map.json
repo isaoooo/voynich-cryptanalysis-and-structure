@@ -1,0 +1,22 @@
+{
+  "experiment": "Exp533",
+  "n_q20_roots_tested": 54,
+  "correlations_with_q20_vertical_paragraph_pos": {
+    "vertical_pos_vs_horizontal_inline_pos": {
+      "spearman_r": -0.1109,
+      "p_value": 0.42475
+    },
+    "vertical_pos_vs_pharma_Lf_enrichment": {
+      "spearman_r": -0.2063,
+      "p_value": 0.13454
+    },
+    "vertical_pos_vs_pharma_Lc_enrichment": {
+      "spearman_r": -0.2233,
+      "p_value": 0.10458
+    },
+    "vertical_pos_vs_herbalA_share": {
+      "spearman_r": 0.2099,
+      "p_value": 0.12775
+    }
+  }
+}

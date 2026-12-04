@@ -2341,3 +2341,17 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **Blind Odd→Even vertical root position across `n = 51` Q20 roots**: **`r = +0.5013 (p = 1.79e-4)`**. Zero historical plaintext words claimed.
 
 ![Figure 163 — 530-Experiment Milestone: 1-Line Card Chaining, 1-Slot Minimal-Pair Substitutions & Q20 Progression](../figures/fig163_exp530_532_530exp_milestone_card_chaining_substitutions_and_q20_progression.svg)
+
+
+---
+
+## 161. Vertical-Axis Orthogonality, Substitution Pairs Split & Shared Balneo↔Q20 Vertical Grammar (`exp533`–`exp535`, `Fig. 164`, `v15.44.0`)
+
+- **`exp533_q20_opening_vs_closing_roots_vs_pharma_labels_and_herbal_map.py`**: Correlates Q20 vertical paragraph positions (`n = 51` roots) against 4 external axes:
+  - **Independent 2nd Grammar Axis**: orthogonal to horizontal 1-line position (`r = -0.1109, p = 0.425`), `Pharma_Lf` (`-0.206, p = 0.135`), `Pharma_Lc` (`-0.223, p = 0.105`), and `Herbal-A` share (`+0.210, p = 0.128`).
+- **`exp534_top20_1slot_substitution_pairs_synonym_vs_topic_contrast_audit.py`**: Audits Top-15 1-slot substitution couples (`Exp531`) across `n = 200+` folios:
+  - Splits into **`9` Topic/Section Contrasts** (`ch<->ka shift=0.48`, `ed<->ke 0.40`, `ai<->ka 0.38`, `ed<->ka 0.41`) vs **`5` Co-Occurring Synonyms/Partners** (`ka<->ta all_r = +0.588, Q20 r = +0.458, shift = 0.03`; `ka<->ke shift = 0.03`) and `1` Independent Slot Mate.
+- **`exp535_herbalA_and_balneo_paragraph_vertical_progression_vs_q20.py`**: Extends vertical paragraph progression (`>= 3` lines) across `Herbal-A` (`178` paras), `Balneo` (`87`), and `Q20` (`231`):
+  - **3/3 short Closing lines & `Opening vs Closing JSD p = 0.002`**, AND **Balneo (`Scribe 2`) & Q20 (`Scribe 3`) share the EXACT SAME vertical opening & closing pure roots (`cross-section r = +0.5514, p = 0.00019, n = 41`)**, whereas Currier-A `Herbal-A` shows no vertical root gradient (`Odd→Even r = +0.033, p = 0.837` NULL). Zero historical plaintext words claimed.
+
+![Figure 164 — Vertical-Axis Orthogonality, Substitution Pairs Split & Shared Balneo<->Q20 Vertical Grammar](../figures/fig164_exp533_535_vertical_axis_substitutions_and_balneo_q20_grammar.svg)

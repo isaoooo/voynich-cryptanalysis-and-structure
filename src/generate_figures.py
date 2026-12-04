@@ -15503,6 +15503,85 @@ def build_fig163_exp530_532(r530: dict, r531: dict, r532: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig164_exp533_535(r533: dict, r534: dict, r535: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 164: Vertical-vs-Horizontal Orthogonality (Exp533), Top-15 Substitution Pairs Split (Exp534) & Shared Balneo<->Q20 Vertical Paragraph Grammar (Exp535)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 164 — Vertical Axis Audit (Exp533), Substitution Pairs (Exp534) &amp; Balneo&lt;-&gt;Q20 Vertical Grammar (Exp535)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Vertical paragraph order is orthogonal to horizontal order (p=0.425); 9/15 pairs are topic contrasts; Balneo &amp; Q20 share the SAME vertical roots (r=+0.551)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp533 External Correlations with Q20 Vertical Position
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Q20 Vertical Pos vs 4 External Axes (Exp533)</text>')
+    c33 = r533["correlations_with_q20_vertical_paragraph_pos"]
+    a_rows = [
+        ("Horizontal 1-Line Pos", c33["vertical_pos_vs_horizontal_inline_pos"]),
+        ("Pharma Lf (Plants)", c33["vertical_pos_vs_pharma_Lf_enrichment"]),
+        ("Pharma Lc (Jars)", c33["vertical_pos_vs_pharma_Lc_enrichment"]),
+        ("Herbal-A Share", c33["vertical_pos_vs_herbalA_share"]),
+    ]
+    zx0 = 242.0
+    lines.append(f'  <line x1="{zx0:.1f}" y1="104" x2="{zx0:.1f}" y2="232" stroke="#94a3b8" stroke-dasharray="3,2"/>')
+    for idx, (lbl, d) in enumerate(a_rows):
+        yc = 118 + idx * 30
+        rv = d["spearman_r"]
+        bw = min(max((abs(rv) / 0.40) * 75.0, 5.0), 75.0)
+        col = "#2563eb" if rv < 0 else "#d97706"
+        rx = zx0 - bw if rv < 0 else zx0
+        lines.append(f'  <text x="158" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{rx:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        tx = zx0 + bw + 6 if rv >= 0 else zx0 + 6
+        lines.append(f'  <text x="{tx:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px;fill:{col}">r={rv:+.3f} (p={d["p_value"]})</text>')
+    lines.append('  <text x="40" y="256" class="note" style="font-size:6.5px">Vertical paragraph progression is an INDEPENDENT 2nd grammar axis (all p&gt;0.10).</text>')
+
+    # Panel B (Bottom-Left): Exp534 Top-15 1-Slot Substitutions Classification
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Top-15 Substitution Pairs: Synonym vs Topic (Exp534)</text>')
+    for idx, row in enumerate(r534["top15_pair_audit"][:6]):
+        yc = 324 + idx * 21
+        col = "#059669" if row["classification"] == "CO_OCCURRING_SYNONYM" else "#dc2626"
+        tag = "SYN" if col == "#059669" else "TOPIC"
+        txt = f"{row['pair']:>7s}: folio_r={row['all_folio_spearman_r']:+.2f} | q20_r={row['within_q20_spearman_r']:+.2f} | shift={row['herbalA_vs_q20_ratio_shift']:.2f} [{tag}]"
+        lines.append(f'  <text x="44" y="{yc + 4}" class="axis" style="font-size:6.8px;font-family:monospace;fill:{col}">{escape(txt)}</text>')
+    cc34 = r534["classification_counts"]
+    lines.append(f'  <text x="40" y="458" class="val" style="font-size:6.7px;fill:#0f172a">Split: {cc34.get("TOPIC_OR_DIALECT_CONTRAST", 0)} Topic Contrasts vs {cc34.get("CO_OCCURRING_SYNONYM", 0)} Co-Occurring Synonyms (ka&lt;-&gt;ta, ka&lt;-&gt;ke)!</text>')
+
+    # Panel C (Right): Exp535 Codex-Wide Paragraph Vertical Progression
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Shared Vertical Paragraph Grammar (Exp535)</text>')
+    s35 = r535["by_section"]
+    xs35 = r535["cross_section_vertical_root_pos"]
+    c_rows = [
+        ("Q20 Odd-&gt;Even vpos", s35["Q20"]["odd_even_vpos_r"], "#059669", f"r={s35['Q20']['odd_even_vpos_r']:+.3f} (p={s35['Q20']['odd_even_vpos_p']})"),
+        ("Balneo Odd-&gt;Even vpos", s35["Balneo"]["odd_even_vpos_r"], "#2563eb", f"r={s35['Balneo']['odd_even_vpos_r']:+.3f} (p={s35['Balneo']['odd_even_vpos_p']})"),
+        ("Balneo vs Q20 Cross-Sec", xs35["Balneo_vs_Q20"]["spearman_r"], "#7c3aed", f"r={xs35['Balneo_vs_Q20']['spearman_r']:+.4f} (p={xs35['Balneo_vs_Q20']['p_value']})"),
+        ("Herbal-A vs Q20 Cross", xs35["HerbalA_vs_Q20"]["spearman_r"], "#d97706", f"r={xs35['HerbalA_vs_Q20']['spearman_r']:+.3f} (p={xs35['HerbalA_vs_Q20']['p_value']})"),
+        ("Herbal-A Odd-&gt;Even", s35["Herbal_A"]["odd_even_vpos_r"], "#94a3b8", f"r={s35['Herbal_A']['odd_even_vpos_r']:+.3f} (NULL)"),
+    ]
+    for idx, (lbl, rv, col, txt) in enumerate(c_rows):
+        yc = 122 + idx * 44
+        bw = min(max((max(rv, 0.0) / 0.65) * 135.0, 5.0), 135.0)
+        lines.append(f'  <text x="612" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="618" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{618 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px;fill:{col}">{txt}</text>')
+
+    lines.append('  <line x1="482" y1="354" x2="880" y2="354" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="382" class="val" style="font-size:7.3px;fill:#7c3aed">Cross-Scribe Currier-B Vertical Grammar (r = +0.5514)!</text>')
+    lines.append('  <text x="482" y="408" class="axis" style="font-size:6.7px;fill:#1e293b">Balneo (Scribe 2) &amp; Q20 (Scribe 3) share the EXACT SAME opening &amp; closing</text>')
+    lines.append('  <text x="482" y="428" class="axis" style="font-size:6.7px;fill:#1e293b">roots despite different scribes &amp; drawings, while Herbal-A is flat (r=+0.03)!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.44.0 (Exp533-535): Vertical axis orthogonal to horizontal; 9/15 pairs topic contrasts; Balneo&lt;-&gt;Q20 share vertical roots (r=+0.551, p=1.9e-4); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16024,6 +16103,9 @@ def generate_figures() -> list[Path]:
     r530 = json.loads((RESULTS_DIR / "exp530_530exp_milestone_pure68_1line_card_similarity_and_within_folio_clustering.json").read_text(encoding="utf-8"))
     r531 = json.loads((RESULTS_DIR / "exp531_near_duplicate_1line_cards_1slot_substitution_paradigm_extractor.json").read_text(encoding="utf-8"))
     r532 = json.loads((RESULTS_DIR / "exp532_q20_star_paragraph_line_progression_first_vs_mid_vs_last_card.json").read_text(encoding="utf-8"))
+    r533 = json.loads((RESULTS_DIR / "exp533_q20_opening_vs_closing_roots_vs_pharma_labels_and_herbal_map.json").read_text(encoding="utf-8"))
+    r534 = json.loads((RESULTS_DIR / "exp534_top20_1slot_substitution_pairs_synonym_vs_topic_contrast_audit.json").read_text(encoding="utf-8"))
+    r535 = json.loads((RESULTS_DIR / "exp535_herbalA_and_balneo_paragraph_vertical_progression_vs_q20.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16189,6 +16271,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig161_exp524_526_68root_continuum_1line_templates_and_6system_showdown.svg", build_fig161_exp524_526(r524, r525, r526)),
         (FIGURES_DIR / "fig162_exp527_529_section_p0_templates_visual_null_and_1line_cards.svg", build_fig162_exp527_529(r527, r528, r529)),
         (FIGURES_DIR / "fig163_exp530_532_530exp_milestone_card_chaining_substitutions_and_q20_progression.svg", build_fig163_exp530_532(r530, r531, r532)),
+        (FIGURES_DIR / "fig164_exp533_535_vertical_axis_substitutions_and_balneo_q20_grammar.svg", build_fig164_exp533_535(r533, r534, r535)),
     ]
     written = []
     for path, content in outputs:

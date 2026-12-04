@@ -1,0 +1,61 @@
+{
+  "experiment": "Exp535",
+  "by_section": {
+    "Herbal_A": {
+      "n_paragraphs": 178,
+      "len_open_mid_close": [
+        7.44,
+        6.76,
+        4.44
+      ],
+      "open_vs_close_jsd_bits": 0.1258,
+      "open_vs_close_perm_p": 0.002,
+      "odd_even_vpos_r": 0.0331,
+      "odd_even_vpos_p": 0.83722,
+      "n_roots_oe": 41
+    },
+    "Balneo": {
+      "n_paragraphs": 87,
+      "len_open_mid_close": [
+        8.7,
+        9.06,
+        6.22
+      ],
+      "open_vs_close_jsd_bits": 0.121,
+      "open_vs_close_perm_p": 0.002,
+      "odd_even_vpos_r": 0.4651,
+      "odd_even_vpos_p": 0.00372,
+      "n_roots_oe": 37
+    },
+    "Q20": {
+      "n_paragraphs": 231,
+      "len_open_mid_close": [
+        10.65,
+        11.37,
+        6.66
+      ],
+      "open_vs_close_jsd_bits": 0.1068,
+      "open_vs_close_perm_p": 0.002,
+      "odd_even_vpos_r": 0.5012,
+      "odd_even_vpos_p": 5.276e-05,
+      "n_roots_oe": 59
+    }
+  },
+  "cross_section_vertical_root_pos": {
+    "Balneo_vs_Q20": {
+      "n_shared": 41,
+      "spearman_r": 0.5514,
+      "p_value": 0.00019
+    },
+    "HerbalA_vs_Q20": {
+      "n_shared": 42,
+      "spearman_r": 0.2933,
+      "p_value": 0.05946
+    },
+    "HerbalA_vs_Balneo": {
+      "n_shared": 31,
+      "spearman_r": 0.1423,
+      "p_value": 0.44496
+    }
+  }
+}

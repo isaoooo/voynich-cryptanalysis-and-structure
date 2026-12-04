@@ -1,0 +1,149 @@
+{
+  "experiment": "Exp534",
+  "n_folios": 206,
+  "n_pairs_audited": 15,
+  "classification_counts": {
+    "CO_OCCURRING_SYNONYM": 5,
+    "TOPIC_OR_DIALECT_CONTRAST": 9,
+    "INDEPENDENT_SLOT_MATE": 1
+  },
+  "mean_all_folio_r": 0.0361,
+  "mean_within_q20_r": -0.0159,
+  "top15_pair_audit": [
+    {
+      "pair": "ka<->ke",
+      "n_4gram_frames": 119,
+      "all_folio_spearman_r": 0.2115,
+      "all_folio_p": 0.00228,
+      "within_q20_spearman_r": 0.002,
+      "herbalA_vs_q20_ratio_shift": 0.026,
+      "classification": "CO_OCCURRING_SYNONYM"
+    },
+    {
+      "pair": "ch<->ka",
+      "n_4gram_frames": 83,
+      "all_folio_spearman_r": -0.3623,
+      "all_folio_p": 8.72e-08,
+      "within_q20_spearman_r": 0.3478,
+      "herbalA_vs_q20_ratio_shift": 0.484,
+      "classification": "TOPIC_OR_DIALECT_CONTRAST"
+    },
+    {
+      "pair": "ed<->ke",
+      "n_4gram_frames": 83,
+      "all_folio_spearman_r": 0.5183,
+      "all_folio_p": 1.463e-15,
+      "within_q20_spearman_r": 0.168,
+      "herbalA_vs_q20_ratio_shift": 0.396,
+      "classification": "TOPIC_OR_DIALECT_CONTRAST"
+    },
+    {
+      "pair": "ai<->ch",
+      "n_4gram_frames": 80,
+      "all_folio_spearman_r": 0.2258,
+      "all_folio_p": 0.0011,
+      "within_q20_spearman_r": -0.3528,
+      "herbalA_vs_q20_ratio_shift": 0.146,
+      "classification": "CO_OCCURRING_SYNONYM"
+    },
+    {
+      "pair": "ai<->ka",
+      "n_4gram_frames": 77,
+      "all_folio_spearman_r": -0.2544,
+      "all_folio_p": 0.00022,
+      "within_q20_spearman_r": -0.1769,
+      "herbalA_vs_q20_ratio_shift": 0.378,
+      "classification": "TOPIC_OR_DIALECT_CONTRAST"
+    },
+    {
+      "pair": "ka<->ta",
+      "n_4gram_frames": 77,
+      "all_folio_spearman_r": 0.588,
+      "all_folio_p": 1.52e-20,
+      "within_q20_spearman_r": 0.4575,
+      "herbalA_vs_q20_ratio_shift": 0.025,
+      "classification": "CO_OCCURRING_SYNONYM"
+    },
+    {
+      "pair": "ed<->ka",
+      "n_4gram_frames": 76,
+      "all_folio_spearman_r": 0.5934,
+      "all_folio_p": 5.519e-21,
+      "within_q20_spearman_r": -0.4308,
+      "herbalA_vs_q20_ratio_shift": 0.408,
+      "classification": "TOPIC_OR_DIALECT_CONTRAST"
+    },
+    {
+      "pair": "ai<->ke",
+      "n_4gram_frames": 70,
+      "all_folio_spearman_r": -0.3758,
+      "all_folio_p": 2.614e-08,
+      "within_q20_spearman_r": -0.1927,
+      "herbalA_vs_q20_ratio_shift": 0.397,
+      "classification": "TOPIC_OR_DIALECT_CONTRAST"
+    },
+    {
+      "pair": "ke<->te",
+      "n_4gram_frames": 68,
+      "all_folio_spearman_r": 0.4859,
+      "all_folio_p": 1.329e-13,
+      "within_q20_spearman_r": 0.8142,
+      "herbalA_vs_q20_ratio_shift": 0.042,
+      "classification": "CO_OCCURRING_SYNONYM"
+    },
+    {
+      "pair": "ch<->ke",
+      "n_4gram_frames": 64,
+      "all_folio_spearman_r": -0.507,
+      "all_folio_p": 7.493e-15,
+      "within_q20_spearman_r": -0.0227,
+      "herbalA_vs_q20_ratio_shift": 0.501,
+      "classification": "TOPIC_OR_DIALECT_CONTRAST"
+    },
+    {
+      "pair": "ka<->te",
+      "n_4gram_frames": 57,
+      "all_folio_spearman_r": 0.2093,
+      "all_folio_p": 0.00253,
+      "within_q20_spearman_r": -0.0761,
+      "herbalA_vs_q20_ratio_shift": 0.064,
+      "classification": "CO_OCCURRING_SYNONYM"
+    },
+    {
+      "pair": "ke<->ta",
+      "n_4gram_frames": 55,
+      "all_folio_spearman_r": 0.1292,
+      "all_folio_p": 0.06414,
+      "within_q20_spearman_r": -0.3696,
+      "herbalA_vs_q20_ratio_shift": 0.051,
+      "classification": "INDEPENDENT_SLOT_MATE"
+    },
+    {
+      "pair": "ch<->ta",
+      "n_4gram_frames": 53,
+      "all_folio_spearman_r": -0.3488,
+      "all_folio_p": 2.784e-07,
+      "within_q20_spearman_r": -0.0069,
+      "herbalA_vs_q20_ratio_shift": 0.409,
+      "classification": "TOPIC_OR_DIALECT_CONTRAST"
+    },
+    {
+      "pair": "ch<->ed",
+      "n_4gram_frames": 52,
+      "all_folio_spearman_r": -0.6351,
+      "all_folio_p": 1.151e-24,
+      "within_q20_spearman_r": -0.1225,
+      "herbalA_vs_q20_ratio_shift": 0.54,
+      "classification": "TOPIC_OR_DIALECT_CONTRAST"
+    },
+    {
+      "pair": "da<->ka",
+      "n_4gram_frames": 49,
+      "all_folio_spearman_r": 0.0641,
+      "all_folio_p": 0.3601,
+      "within_q20_spearman_r": -0.2767,
+      "herbalA_vs_q20_ratio_shift": 0.425,
+      "classification": "TOPIC_OR_DIALECT_CONTRAST"
+    }
+  ]
+}
