@@ -1,0 +1,132 @@
+{
+  "experiment": "Exp457",
+  "Herbal_A_S1": {
+    "n_folios": 90,
+    "n_lines": 551,
+    "MI_w0_to_w1_prefix_bits": {
+      "obs": 0.05668,
+      "within_folio_null": 0.05053,
+      "excess": 0.00615,
+      "perm_p_gt": 0.2697
+    },
+    "MI_w0_to_w2plus_prefix_bits": {
+      "obs": 0.01632,
+      "within_folio_null": 0.01863,
+      "excess": -0.00232,
+      "perm_p_gt": 0.7483
+    },
+    "MI_w0_to_w2plus_suffix_bits": {
+      "obs": 0.02289,
+      "within_folio_null": 0.02703,
+      "excess": -0.00414,
+      "perm_p_gt": 0.8551
+    },
+    "line_length_by_w0_prefix": {
+      "means": {
+        "P:ch": 6.81,
+        "P:d": 6.99,
+        "P:o": 6.86,
+        "P:qo": 6.82,
+        "P:sh": 6.93
+      },
+      "ss_between_test": {
+        "obs": 2.65912,
+        "within_folio_null": 16.05818,
+        "excess": -13.39906,
+        "perm_p_gt": 0.964
+      }
+    },
+    "blind_even_w2plus_to_w0_prediction": {
+      "n_even_lines": 258,
+      "nb_acc_pct": 26.36,
+      "majority_acc_pct": 29.46,
+      "mean_log2_gain_bits_per_line": -0.227
+    }
+  },
+  "Balneo_S2": {
+    "n_folios": 20,
+    "n_lines": 357,
+    "MI_w0_to_w1_prefix_bits": {
+      "obs": 0.07725,
+      "within_folio_null": 0.06983,
+      "excess": 0.00742,
+      "perm_p_gt": 0.2877
+    },
+    "MI_w0_to_w2plus_prefix_bits": {
+      "obs": 0.00671,
+      "within_folio_null": 0.01378,
+      "excess": -0.00707,
+      "perm_p_gt": 0.999
+    },
+    "MI_w0_to_w2plus_suffix_bits": {
+      "obs": 0.0257,
+      "within_folio_null": 0.02832,
+      "excess": -0.00261,
+      "perm_p_gt": 0.7383
+    },
+    "line_length_by_w0_prefix": {
+      "means": {
+        "P:ch": 9.13,
+        "P:d": 8.95,
+        "P:o": 8.26,
+        "P:qo": 8.93,
+        "P:sh": 9.29
+      },
+      "ss_between_test": {
+        "obs": 24.11329,
+        "within_folio_null": 20.20737,
+        "excess": 3.90593,
+        "perm_p_gt": 0.2957
+      }
+    },
+    "blind_even_w2plus_to_w0_prediction": {
+      "n_even_lines": 177,
+      "nb_acc_pct": 34.46,
+      "majority_acc_pct": 45.76,
+      "mean_log2_gain_bits_per_line": -0.4729
+    }
+  },
+  "Q20_Recipes_S3": {
+    "n_folios": 22,
+    "n_lines": 373,
+    "MI_w0_to_w1_prefix_bits": {
+      "obs": 0.10304,
+      "within_folio_null": 0.06915,
+      "excess": 0.03389,
+      "perm_p_gt": 0.018
+    },
+    "MI_w0_to_w2plus_prefix_bits": {
+      "obs": 0.01214,
+      "within_folio_null": 0.01234,
+      "excess": -0.00019,
+      "perm_p_gt": 0.5045
+    },
+    "MI_w0_to_w2plus_suffix_bits": {
+      "obs": 0.02836,
+      "within_folio_null": 0.02453,
+      "excess": 0.00383,
+      "perm_p_gt": 0.1389
+    },
+    "line_length_by_w0_prefix": {
+      "means": {
+        "P:ch": 9.42,
+        "P:d": 10.27,
+        "P:o": 9.79,
+        "P:qo": 9.94,
+        "P:sh": 9.89
+      },
+      "ss_between_test": {
+        "obs": 24.59664,
+        "within_folio_null": 36.65276,
+        "excess": -12.05613,
+        "perm_p_gt": 0.6444
+      }
+    },
+    "blind_even_w2plus_to_w0_prediction": {
+      "n_even_lines": 179,
+      "nb_acc_pct": 37.99,
+      "majority_acc_pct": 35.75,
+      "mean_log2_gain_bits_per_line": -0.4406
+    }
+  }
+}

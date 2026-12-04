@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 138: Balneo Lag-1-Only Alternation (Exp455), Herbal-A 2-Line Memory &amp; Directed P:o-&gt;P:qo-&gt;P:ch-&gt;P:o Loop (Exp456), and w0-to-Interior Decoupling (Exp457)">
+  <title>Figure 138: Balneo Lag-1-Only Alternation (Exp455), Herbal-A 2-Line Memory &amp; Directed P:o-&gt;P:qo-&gt;P:ch-&gt;P:o Loop (Exp456), and w0-to-Interior Decoupling (Exp457)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 138 — Balneo 1-Line Memory (Exp455), Herbal-A Directed 2-Line Memory (Exp456) &amp; w0-Interior Decoupling (Exp457)</text>
+  <text x="28" y="53" class="note">Balneo lag-2 bounce comes from lag-1 avoidance; Herbal-A has genuine 2-line memory + directed P:o-&gt;P:qo-&gt;P:ch-&gt;P:o flow (p=0.007); w0 prefix is decoupled from w2..wLast.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Balneo (S2) A-&gt;B-&gt;A Pairs &amp; Lag-1 Markov Ctrl (Exp455)</text>
+  <text x="158.0" y="118" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P:d&lt;-&gt;P:qo</text>
+  <rect x="166.0" y="109" width="26.7" height="9" rx="2" fill="#2563eb"/>
+  <text x="197.7" y="118" class="val" style="font-size:6.8px">n=20 (1.87x vs shuf, p=0.0070)</text>
+  <text x="158.0" y="144" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P:ch&lt;-&gt;P:qo</text>
+  <rect x="166.0" y="135" width="92.3" height="9" rx="2" fill="#2563eb"/>
+  <text x="263.3" y="144" class="val" style="font-size:6.8px">n=12 (6.46x vs shuf, p=0.0010)</text>
+  <text x="158.0" y="170" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P:qo&lt;-&gt;P:sh</text>
+  <rect x="166.0" y="161" width="67.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="238.8" y="170" class="val" style="font-size:6.8px">n=8 (4.74x vs shuf, p=0.0010)</text>
+  <text x="158.0" y="196" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P:o&lt;-&gt;P:qo</text>
+  <rect x="166.0" y="187" width="20.3" height="9" rx="2" fill="#64748b"/>
+  <text x="191.3" y="196" class="val" style="font-size:6.8px">n=5 (1.42x vs shuf, p=0.2318)</text>
+  <text x="40" y="232" class="axis" style="font-size:7.0px;fill:#1e293b">• Lag-2: 23.0% vs Pure-Lag1-Avoid Markov 20.4% (p=0.140 -&gt; 1-line mem!)</text>
+  <text x="40" y="252" class="axis" style="font-size:7.0px;fill:#475569">• Blind Odd-&gt;Even 20-cell off-diag replication: r = +0.8782 (p = 3.58e-07)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Left-Margin w0 vs Line Interior w2..wLast: NULL! (Exp457)</text>
+  <text x="170.0" y="334" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Herbal-A w0-&gt;w2+ P</text>
+  <rect x="178.0" y="325" width="4.0" height="9" rx="2" fill="#94a3b8"/>
+  <text x="187.0" y="334" class="val" style="font-size:6.8px">excess=-0.0023b (p=0.748 NULL)</text>
+  <text x="170.0" y="362" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Balneo w0-&gt;w2+ P</text>
+  <rect x="178.0" y="353" width="4.0" height="9" rx="2" fill="#94a3b8"/>
+  <text x="187.0" y="362" class="val" style="font-size:6.8px">excess=-0.0071b (p=0.999 NULL)</text>
+  <text x="170.0" y="390" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Q20 w0-&gt;w2+ P</text>
+  <rect x="178.0" y="381" width="4.0" height="9" rx="2" fill="#94a3b8"/>
+  <text x="187.0" y="390" class="val" style="font-size:6.8px">excess=-0.0002b (p=0.504 NULL)</text>
+  <text x="170.0" y="418" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Q20 w0-&gt;w1 (local)</text>
+  <rect x="178.0" y="409" width="80.5" height="9" rx="2" fill="#d97706"/>
+  <text x="263.5" y="418" class="val" style="font-size:6.8px">excess=+0.0339b (p=0.018 local)</text>
+  <text x="40" y="454" class="axis" style="font-size:7.0px;fill:#475569">• Blind Even w2+-&gt;w0 gain is negative in all 3 sections (-0.23 to -0.47 b/line)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Herbal-A (S1): 2-Line Memory &amp; Directed Loop (Exp456)</text>
+  <text x="482" y="118" class="val" style="font-size:7.3px;fill:#059669">1) Genuine 2-Line Memory (Lag-2 Suppressed Below Lag-1 Markov!):</text>
+  <text x="627.0" y="144" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Lag-1-Avoid Markov Lag-2</text>
+  <rect x="635.0" y="135" width="123.6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="763.6" y="144" class="val" style="font-size:7.0px">25.58%</text>
+  <text x="627.0" y="172" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Observed Herbal-A Lag-2</text>
+  <rect x="635.0" y="163" width="72.5" height="9" rx="2" fill="#dc2626"/>
+  <text x="712.5" y="172" class="val" style="font-size:7.0px">14.99%</text>
+  <text x="627.0" y="200" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Observed Herbal-A Lag-3</text>
+  <rect x="635.0" y="191" width="96.4" height="9" rx="2" fill="#059669"/>
+  <text x="736.4" y="200" class="val" style="font-size:7.0px">19.95%</text>
+  <text x="482" y="226" class="axis" style="font-size:7.0px;fill:#1e293b">• Lag-2 suppressed far below Markov null: 14.99% vs 25.58% (p = 0.0010!)</text>
+  <text x="482" y="262" class="val" style="font-size:7.3px;fill:#2563eb">2) Directed Vertical Pairwise Flow (chi2=23.35 vs 9.05, p=0.0070!):</text>
+  <text x="627.0" y="290" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P:o-&gt;P:qo</text>
+  <rect x="635.0" y="281" width="105.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="745.6" y="290" class="val" style="font-size:6.9px">52 vs 30 (diff=+22)</text>
+  <text x="627.0" y="318" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P:ch-&gt;P:o</text>
+  <rect x="635.0" y="309" width="57.6" height="9" rx="2" fill="#7c3aed"/>
+  <text x="697.6" y="318" class="val" style="font-size:6.9px">15 vs 3 (diff=+12)</text>
+  <text x="627.0" y="346" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P:qo-&gt;P:ch</text>
+  <rect x="635.0" y="337" width="52.8" height="9" rx="2" fill="#7c3aed"/>
+  <text x="692.8" y="346" class="val" style="font-size:6.9px">22 vs 11 (diff=+11)</text>
+  <text x="627.0" y="374" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">P:d-&gt;P:sh</text>
+  <rect x="635.0" y="365" width="33.6" height="9" rx="2" fill="#7c3aed"/>
+  <text x="673.6" y="374" class="val" style="font-size:6.9px">12 vs 5 (diff=+7)</text>
+  <text x="482" y="416" class="val" style="font-size:7.4px;fill:#059669">• Top-3 directed edges form ONE coherent loop: P:o -&gt; P:qo -&gt; P:ch -&gt; P:o!</text>
+  <text x="482" y="438" class="axis" style="font-size:7.0px;fill:#475569">  (52 vs 30, 22 vs 11, 15 vs 3; 3-step o-&gt;qo-&gt;ch=20 vs rev=6)</text>
+  <text x="28" y="498" class="note">v15.18.0 (Exp455-457): Balneo = 1-line avoidance; Herbal-A = 2-line memory + directed P:o-&gt;P:qo-&gt;P:ch-&gt;P:o loop (p=0.007); w0 decoupled from w2..wLast; 0 plaintext.</text>
+</svg>

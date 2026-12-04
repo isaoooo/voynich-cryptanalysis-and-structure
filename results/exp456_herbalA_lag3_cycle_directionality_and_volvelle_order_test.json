@@ -1,0 +1,124 @@
+{
+  "experiment": "Exp456",
+  "n_herbalA_folios": 93,
+  "lag2_vs_markov_lag1_avoid_ctrl": {
+    "obs_lag2_pct": 14.99,
+    "markov_lag1_avoid_expected_lag2_pct": 25.58,
+    "perm_p_lt_markov_ctrl": 0.001
+  },
+  "lag3_vs_markov_lag1_avoid_ctrl": {
+    "obs_lag3_pct": 19.95,
+    "markov_lag1_avoid_expected_lag3_pct": 17.23,
+    "ratio_obs_over_markov_ctrl": 1.158,
+    "perm_p_gt_markov_ctrl": 0.1019
+  },
+  "per_prefix_lag3_rebound": {
+    "P:o": {
+      "n_lag3_opportunities": 112,
+      "obs_pct": 20.54,
+      "null_pct": 16.58,
+      "ratio": 1.238,
+      "perm_p_gt": 0.0929
+    },
+    "P:ch": {
+      "n_lag3_opportunities": 42,
+      "obs_pct": 23.81,
+      "null_pct": 10.47,
+      "ratio": 2.274,
+      "perm_p_gt": 0.007
+    },
+    "P:sh": {
+      "n_lag3_opportunities": 29,
+      "obs_pct": 13.79,
+      "null_pct": 7.04,
+      "ratio": 1.96,
+      "perm_p_gt": 0.0619
+    },
+    "P:d": {
+      "n_lag3_opportunities": 102,
+      "obs_pct": 19.61,
+      "null_pct": 14.92,
+      "ratio": 1.314,
+      "perm_p_gt": 0.0729
+    },
+    "P:qo": {
+      "n_lag3_opportunities": 101,
+      "obs_pct": 19.8,
+      "null_pct": 15.54,
+      "ratio": 1.275,
+      "perm_p_gt": 0.0869
+    }
+  },
+  "directed_order_time_reversibility_test": {
+    "pairwise_asym_chi2": 23.351,
+    "null_folio_flip_mean_chi2": 9.049,
+    "perm_p_directed_pair_order": 0.007,
+    "cycle3_circulation_chi2": 14.98,
+    "null_folio_flip_mean_cyc3_chi2": 13.049,
+    "perm_p_directed_3cycle": 0.3147,
+    "top5_pair_asymmetries": [
+      {
+        "pair": "P:o->P:qo",
+        "fwd": 52,
+        "rev": 30,
+        "diff": 22
+      },
+      {
+        "pair": "P:o->P:ch",
+        "fwd": 3,
+        "rev": 15,
+        "diff": -12
+      },
+      {
+        "pair": "P:ch->P:qo",
+        "fwd": 11,
+        "rev": 22,
+        "diff": -11
+      },
+      {
+        "pair": "P:sh->P:d",
+        "fwd": 5,
+        "rev": 12,
+        "diff": -7
+      },
+      {
+        "pair": "P:o->P:d",
+        "fwd": 16,
+        "rev": 21,
+        "diff": -5
+      }
+    ],
+    "top5_3cycle_asymmetries": [
+      {
+        "triple": "P:o->P:ch->P:qo",
+        "cw": 6,
+        "ccw": 20,
+        "diff": -14
+      },
+      {
+        "triple": "P:o->P:d->P:qo",
+        "cw": 15,
+        "ccw": 24,
+        "diff": -9
+      },
+      {
+        "triple": "P:o->P:sh->P:d",
+        "cw": 3,
+        "ccw": 6,
+        "diff": -3
+      },
+      {
+        "triple": "P:o->P:sh->P:qo",
+        "cw": 3,
+        "ccw": 6,
+        "diff": -3
+      },
+      {
+        "triple": "P:ch->P:d->P:qo",
+        "cw": 10,
+        "ccw": 8,
+        "diff": 2
+      }
+    ]
+  }
+}

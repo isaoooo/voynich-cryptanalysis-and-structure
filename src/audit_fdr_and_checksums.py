@@ -408,6 +408,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r452 = load("exp452_vertical_antirepeat_left_margin_w0_vs_right_margin_wlast_and_medial.json")
     r453 = load("exp453_vertical_antirepeat_lag1_vs_lag2_vs_lag3_memory_decay.json")
     r454 = load("exp454_q20_within_paragraph_vertical_antirepeat_and_star_boundary_check.json")
+    r455 = load("exp455_balneo_lag2_alternating_pairs_and_period2_driver_dissection.json")
+    r456 = load("exp456_herbalA_lag3_cycle_directionality_and_volvelle_order_test.json")
+    r457 = load("exp457_left_margin_w0_prefix_to_line_interior_content_coupling.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1144,6 +1147,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp453_balneo_lag2_rebound_perm", "positive_claim", float(r453["Balneo_S2"]["lag_2"]["perm_p_gt_rebound"])),
         ("exp454_q20_within_para_antirepeat_perm", "positive_claim", float(r454["Q20_within_paragraph_body_core5"]["perm_p_lt"])),
         ("exp454_balneo_within_para_antirepeat_perm", "positive_claim", float(r454["Balneo_within_paragraph_body_core5"]["perm_p_lt"])),
+        ("exp455_balneo_aba_alternation_perm", "positive_claim", float(r455["overall_ABA_alternation"]["perm_p_gt_shuffle"])),
+        ("exp455_balneo_odd_even_20cell_spearman", "positive_claim", float(r455["blind_odd_even_offdiag_20cells"]["p_value"])),
+        ("exp455_balneo_lag2_vs_markov_ctrl_null_check", "null_result", float(r455["overall_core5_lag2_vs_markov_lag1_avoid_ctrl"]["perm_p_gt_markov_ctrl"])),
+        ("exp456_herbalA_lag2_below_markov_2line_mem_perm", "positive_claim", float(r456["lag2_vs_markov_lag1_avoid_ctrl"]["perm_p_lt_markov_ctrl"])),
+        ("exp456_herbalA_directed_pair_order_asym_perm", "positive_claim", float(r456["directed_order_time_reversibility_test"]["perm_p_directed_pair_order"])),
+        ("exp457_herbalA_w0_to_w2plus_pref_null_check", "null_result", float(r457["Herbal_A_S1"]["MI_w0_to_w2plus_prefix_bits"]["perm_p_gt"])),
+        ("exp457_balneo_w0_to_w2plus_pref_null_check", "null_result", float(r457["Balneo_S2"]["MI_w0_to_w2plus_prefix_bits"]["perm_p_gt"])),
+        ("exp457_q20_w0_to_w2plus_pref_null_check", "null_result", float(r457["Q20_Recipes_S3"]["MI_w0_to_w2plus_prefix_bits"]["perm_p_gt"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

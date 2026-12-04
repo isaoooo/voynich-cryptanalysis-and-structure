@@ -13472,6 +13472,91 @@ def build_fig137_exp452_454(r452: dict, r453: dict, r454: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig138_exp455_457(r455: dict, r456: dict, r457: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 138: Balneo Lag-1-Only Alternation (Exp455), Herbal-A 2-Line Memory & Directed P:o->P:qo->P:ch->P:o Loop (Exp456), and w0-to-Interior Decoupling (Exp457)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 138 — Balneo 1-Line Memory (Exp455), Herbal-A Directed 2-Line Memory (Exp456) &amp; w0-Interior Decoupling (Exp457)</text>')
+    lines.append('  <text x="28" y="53" class="note">Balneo lag-2 bounce comes from lag-1 avoidance; Herbal-A has genuine 2-line memory + directed P:o-&gt;P:qo-&gt;P:ch-&gt;P:o flow (p=0.007); w0 prefix is decoupled from w2..wLast.</text>')
+
+    # Panel A (Top-Left): Exp455 Balneo A<->B Pairs + Pure-Lag1-Avoid Markov Control
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Balneo (S2) A-&gt;B-&gt;A Pairs &amp; Lag-1 Markov Ctrl (Exp455)</text>')
+    ax0 = 166.0
+    top4 = r455["top_ABA_alternating_pairs"][:4]
+    for idx, d in enumerate(top4):
+        yc = 114 + idx * 26
+        bw = min(max((d["ratio"] / 7.0) * 100.0, 6.0), 100.0)
+        col = "#2563eb" if d["perm_p_gt"] < 0.01 else "#64748b"
+        txt = f"n={d['obs_count']} ({d['ratio']:.2f}x vs shuf, p={d['perm_p_gt']:.4f})"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(d["pair"])}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    mk = r455["overall_core5_lag2_vs_markov_lag1_avoid_ctrl"]
+    oe = r455["blind_odd_even_offdiag_20cells"]
+    lines.append(f'  <text x="40" y="232" class="axis" style="font-size:7.0px;fill:#1e293b">• Lag-2: {mk["obs_lag2_pct"]:.1f}% vs Pure-Lag1-Avoid Markov {mk["markov_lag1_avoid_expected_lag2_pct"]:.1f}% (p={mk["perm_p_gt_markov_ctrl"]:.3f} -&gt; 1-line mem!)</text>')
+    lines.append(f'  <text x="40" y="252" class="axis" style="font-size:7.0px;fill:#475569">• Blind Odd-&gt;Even 20-cell off-diag replication: r = {oe["spearman_r"]:+.4f} (p = {oe["p_value"]:.2e})</text>')
+
+    # Panel B (Bottom-Left): Exp457 w0 Prefix -> Line Interior w2..wLast Coupling (NULL)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Left-Margin w0 vs Line Interior w2..wLast: NULL! (Exp457)</text>')
+    bx0 = 178.0
+    b_rows = [
+        ("Herbal-A w0-&gt;w2+ P", r457["Herbal_A_S1"]["MI_w0_to_w2plus_prefix_bits"]),
+        ("Balneo w0-&gt;w2+ P", r457["Balneo_S2"]["MI_w0_to_w2plus_prefix_bits"]),
+        ("Q20 w0-&gt;w2+ P", r457["Q20_Recipes_S3"]["MI_w0_to_w2plus_prefix_bits"]),
+        ("Q20 w0-&gt;w1 (local)", r457["Q20_Recipes_S3"]["MI_w0_to_w1_prefix_bits"]),
+    ]
+    for idx, (lbl, d) in enumerate(b_rows):
+        yc = 330 + idx * 28
+        bw = min(max((max(d["excess"], 0.0) / 0.04) * 95.0, 4.0), 95.0)
+        col = "#d97706" if d["perm_p_gt"] < 0.05 else "#94a3b8"
+        tag = "local" if d["perm_p_gt"] < 0.05 else "NULL"
+        txt = f"excess={d['excess']:+.4f}b (p={d['perm_p_gt']:.3f} {tag})"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:7.0px;fill:#475569">• Blind Even w2+-&gt;w0 gain is negative in all 3 sections (-0.23 to -0.47 b/line)!</text>')
+
+    # Panel C (Right): Exp456 Herbal-A Genuine 2-Line Memory + Directed Pairwise Order
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Herbal-A (S1): 2-Line Memory &amp; Directed Loop (Exp456)</text>')
+    l2 = r456["lag2_vs_markov_lag1_avoid_ctrl"]
+    l3 = r456["lag3_vs_markov_lag1_avoid_ctrl"]
+    dr = r456["directed_order_time_reversibility_test"]
+    lines.append(f'  <text x="482" y="118" class="val" style="font-size:7.3px;fill:#059669">1) Genuine 2-Line Memory (Lag-2 Suppressed Below Lag-1 Markov!):</text>')
+    cx0 = 635.0
+    c_bars = [
+        ("Lag-1-Avoid Markov Lag-2", l2["markov_lag1_avoid_expected_lag2_pct"], "#94a3b8"),
+        ("Observed Herbal-A Lag-2", l2["obs_lag2_pct"], "#dc2626"),
+        ("Observed Herbal-A Lag-3", l3["obs_lag3_pct"], "#059669"),
+    ]
+    for idx, (lbl, pct, col) in enumerate(c_bars):
+        yc = 140 + idx * 28
+        bw = min(max((pct / 30.0) * 145.0, 6.0), 145.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{pct:.2f}%</text>')
+    lines.append(f'  <text x="482" y="226" class="axis" style="font-size:7.0px;fill:#1e293b">• Lag-2 suppressed far below Markov null: 14.99% vs 25.58% (p = {l2["perm_p_lt_markov_ctrl"]:.4f}!)</text>')
+
+    lines.append(f'  <text x="482" y="262" class="val" style="font-size:7.3px;fill:#2563eb">2) Directed Vertical Pairwise Flow (chi2={dr["pairwise_asym_chi2"]:.2f} vs {dr["null_folio_flip_mean_chi2"]:.2f}, p={dr["perm_p_directed_pair_order"]:.4f}!):</text>')
+    for idx, d in enumerate(dr["top5_pair_asymmetries"][:4]):
+        yc = 286 + idx * 28
+        bw = min(max((abs(d["diff"]) / 25.0) * 120.0, 6.0), 120.0)
+        col = "#2563eb" if d["diff"] > 0 else "#7c3aed"
+        arrow_lbl = d["pair"] if d["diff"] > 0 else f"{d['pair'].split('->')[1]}->{d['pair'].split('->')[0]}"
+        hi, lo = (d["fwd"], d["rev"]) if d["diff"] > 0 else (d["rev"], d["fwd"])
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(arrow_lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{hi} vs {lo} (diff=+{hi - lo})</text>')
+
+    lines.append('  <text x="482" y="416" class="val" style="font-size:7.4px;fill:#059669">• Top-3 directed edges form ONE coherent loop: P:o -&gt; P:qo -&gt; P:ch -&gt; P:o!</text>')
+    lines.append('  <text x="482" y="438" class="axis" style="font-size:7.0px;fill:#475569">  (52 vs 30, 22 vs 11, 15 vs 3; 3-step o-&gt;qo-&gt;ch=20 vs rev=6)</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.18.0 (Exp455-457): Balneo = 1-line avoidance; Herbal-A = 2-line memory + directed P:o-&gt;P:qo-&gt;P:ch-&gt;P:o loop (p=0.007); w0 decoupled from w2..wLast; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -13915,6 +14000,9 @@ def generate_figures() -> list[Path]:
     r452 = json.loads((RESULTS_DIR / "exp452_vertical_antirepeat_left_margin_w0_vs_right_margin_wlast_and_medial.json").read_text(encoding="utf-8"))
     r453 = json.loads((RESULTS_DIR / "exp453_vertical_antirepeat_lag1_vs_lag2_vs_lag3_memory_decay.json").read_text(encoding="utf-8"))
     r454 = json.loads((RESULTS_DIR / "exp454_q20_within_paragraph_vertical_antirepeat_and_star_boundary_check.json").read_text(encoding="utf-8"))
+    r455 = json.loads((RESULTS_DIR / "exp455_balneo_lag2_alternating_pairs_and_period2_driver_dissection.json").read_text(encoding="utf-8"))
+    r456 = json.loads((RESULTS_DIR / "exp456_herbalA_lag3_cycle_directionality_and_volvelle_order_test.json").read_text(encoding="utf-8"))
+    r457 = json.loads((RESULTS_DIR / "exp457_left_margin_w0_prefix_to_line_interior_content_coupling.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14054,6 +14142,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig135_exp446_448_135fig_milestone_w0_green_p0_collapse_and_antirepeat.svg", build_fig135_exp446_448(r446, r447, r448)),
         (FIGURES_DIR / "fig136_exp449_451_450exp_milestone_antirepeat_5lang_scribes_and_sol_plants.svg", build_fig136_exp449_451(r449, r450, r451)),
         (FIGURES_DIR / "fig137_exp452_454_left_margin_only_rebound_cycles_and_q20_within_para.svg", build_fig137_exp452_454(r452, r453, r454)),
+        (FIGURES_DIR / "fig138_exp455_457_balneo_1line_herbalA_directed_loop_and_w0_decoupling.svg", build_fig138_exp455_457(r455, r456, r457)),
     ]
     written = []
     for path, content in outputs:

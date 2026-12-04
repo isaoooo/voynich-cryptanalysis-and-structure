@@ -355,6 +355,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig135_exp446_448_135fig_milestone_w0_green_p0_collapse_and_antirepeat.svg",
             "figures/fig136_exp449_451_450exp_milestone_antirepeat_5lang_scribes_and_sol_plants.svg",
             "figures/fig137_exp452_454_left_margin_only_rebound_cycles_and_q20_within_para.svg",
+            "figures/fig138_exp455_457_balneo_1line_herbalA_directed_loop_and_w0_decoupling.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
