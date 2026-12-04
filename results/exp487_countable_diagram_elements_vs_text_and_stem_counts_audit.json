@@ -1,0 +1,46 @@
+{
+  "experiment": "Exp487",
+  "herbalA_physical_area_vs_text": {
+    "n_folios": 87,
+    "area_feature_used": "green_foliage_pct",
+    "area_vs_word_count": {
+      "spearman_r": -0.105,
+      "p_value": 0.33304
+    },
+    "area_vs_para_count": {
+      "spearman_r": 0.0038,
+      "p_value": 0.9718
+    },
+    "area_vs_peeled_TTR40": {
+      "n_folios_ge40": 87,
+      "spearman_r": -0.1167,
+      "p_value": 0.28164
+    },
+    "green_foliage_vs_peeled_TTR40": {
+      "spearman_r": -0.1167,
+      "p_value": 0.28164
+    }
+  },
+  "pharma_labels_vs_prose": {
+    "n_pharma_folios": 16,
+    "Lf_count_vs_prose_words": {
+      "spearman_r": 0.1193,
+      "p_value": 0.65991
+    },
+    "Lf_count_vs_prose_paras": {
+      "spearman_r": 0.1975,
+      "p_value": 0.46342
+    },
+    "Lc_jar_count_vs_prose_words": {
+      "spearman_r": 0.2576,
+      "p_value": 0.33546
+    }
+  },
+  "zodiac_nymphs_vs_ring_words": {
+    "n_zodiac_folios": 12,
+    "Lz_count_vs_ring_words": {
+      "spearman_r": 0.5451,
+      "p_value": 0.0668
+    }
+  }
+}

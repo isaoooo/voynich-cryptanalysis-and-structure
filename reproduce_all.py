@@ -500,6 +500,9 @@ from exp481_class2_line_initial_and_class3_line_final_core_stems_anatomy import 
 from exp482_abjad_latin_qap_double_centered_zero_diagonal_torture_test import run_exp482
 from exp483_abjad_latin_macer_apicius_replication_and_30pair_inspection import run_exp483
 from exp484_abjad_latin_30pair_character_level_1to1_consistency_test import run_exp484
+from exp485_f116v_and_zodiac_marginal_anchors_vs_1852_core_stems import run_exp485
+from exp486_syllabary_1char_per_syllable_latin_italian_compression_test import run_exp486
+from exp487_countable_diagram_elements_vs_text_and_stem_counts_audit import run_exp487
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -509,7 +512,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.27.0 — 484 Experiments, 147 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.28.0 — 487 Experiments, 148 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1011,6 +1014,9 @@ def main():
     r482 = run_exp482()
     r483 = run_exp483()
     r484 = run_exp484()
+    r485 = run_exp485()
+    r486 = run_exp486()
+    r487 = run_exp487()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1027,7 +1033,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.27.0",
+        "version": "15.28.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1660,6 +1666,12 @@ def main():
             "exp483_old_italian_negctrl_z": r483["corpora"]["Abjad_Old_Italian_NegCtrl"]["double_centered_zero_diag"]["holdout_z"],
             "exp484_abjad_char_mi_p": r484["Real_MS408_Core_vs_Abjad_Latin"]["perm_p_char_consistency"],
             "exp484_abjad_stem_len_r": r484["Real_MS408_Core_vs_Abjad_Latin"]["stem_length_spearman_r"],
+            "exp485_zodiac_lz_peeled_cov_pct": r485["zodiac_lz_core_audit"]["peeled_prose_coverage_pct"],
+            "exp485_zodiac_solstice_ae_or": r485["zodiac_lz_core_audit"]["pre_vs_post_solstice_peeled_a_vs_e"]["odds_ratio"],
+            "exp486_latin_syllabary_alpha95_ratio_blocks": r486["key_verdict_ratios"]["latin_syllabary_alpha95_over_ms408_blocks"],
+            "exp486_latin_syllabary_h1_gap_bits": r486["key_verdict_ratios"]["latin_syllabary_H1_minus_ms408_blocks_bits"],
+            "exp487_herbalA_area_words_p": r487["herbalA_physical_area_vs_text"]["area_vs_word_count"]["p_value"],
+            "exp487_zodiac_lz_ring_r": r487["zodiac_nymphs_vs_ring_words"]["Lz_count_vs_ring_words"]["spearman_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

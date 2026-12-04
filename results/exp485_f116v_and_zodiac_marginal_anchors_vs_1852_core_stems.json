@@ -1,0 +1,50 @@
+{
+  "experiment": "Exp485",
+  "f116v_anchor_audit": {
+    "n_tokens": 2,
+    "n_attested_raw_in_prose": 2,
+    "n_attested_peeled_in_prose": 2,
+    "tokens": [
+      {
+        "word": "oror",
+        "peeled_stem": "ro",
+        "raw_count_in_prose": 5,
+        "peeled_count_in_prose": 70,
+        "best_section": "Balneo",
+        "section_counts": {
+          "Herbal_A": 8,
+          "Balneo": 29,
+          "Q20": 28
+        }
+      },
+      {
+        "word": "sheey",
+        "peeled_stem": "ee",
+        "raw_count_in_prose": 144,
+        "peeled_count_in_prose": 694,
+        "best_section": "Q20",
+        "section_counts": {
+          "Herbal_A": 78,
+          "Balneo": 178,
+          "Q20": 264
+        }
+      }
+    ]
+  },
+  "zodiac_lz_core_audit": {
+    "n_lz_tokens": 344,
+    "raw_prose_coverage_pct": 58.14,
+    "peeled_prose_coverage_pct": 77.91,
+    "pre_vs_post_solstice_peeled_a_vs_e": {
+      "pre_a_vs_e": "117 vs 20",
+      "post_a_vs_e": "35 vs 88",
+      "odds_ratio": 14.709,
+      "fisher_p": 0.0
+    }
+  },
+  "f1r_opening_folio_coverage": {
+    "n_tokens": 208,
+    "raw_prose_cov_pct": 83.17,
+    "peeled_prose_cov_pct": 89.42
+  }
+}

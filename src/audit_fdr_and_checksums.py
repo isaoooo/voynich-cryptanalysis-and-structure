@@ -438,6 +438,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r482 = load("exp482_abjad_latin_qap_double_centered_zero_diagonal_torture_test.json")
     r483 = load("exp483_abjad_latin_macer_apicius_replication_and_30pair_inspection.json")
     r484 = load("exp484_abjad_latin_30pair_character_level_1to1_consistency_test.json")
+    r485 = load("exp485_f116v_and_zodiac_marginal_anchors_vs_1852_core_stems.json")
+    r486 = load("exp486_syllabary_1char_per_syllable_latin_italian_compression_test.json")
+    r487 = load("exp487_countable_diagram_elements_vs_text_and_stem_counts_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1232,6 +1235,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp483_abjad_old_italian_negctrl_artifact_check", "null_result", float(r483["corpora"]["Abjad_Old_Italian_NegCtrl"]["double_centered_zero_diag"]["holdout_perm_p"])),
         ("exp484_ms408_abjad_char_mi_null_check", "null_result", float(r484["Real_MS408_Core_vs_Abjad_Latin"]["perm_p_char_consistency"])),
         ("exp484_ms408_abjad_stem_len_null_check", "null_result", float(r484["Real_MS408_Core_vs_Abjad_Latin"]["stem_length_p"])),
+        ("exp485_zodiac_lz_peeled_solstice_ae_fisher", "positive_claim", float(r485["zodiac_lz_core_audit"]["pre_vs_post_solstice_peeled_a_vs_e"]["fisher_p"])),
+        ("exp487_herbalA_area_vs_words_null_check", "null_result", float(r487["herbalA_physical_area_vs_text"]["area_vs_word_count"]["p_value"])),
+        ("exp487_pharma_lf_vs_words_null_check", "null_result", float(r487["pharma_labels_vs_prose"]["Lf_count_vs_prose_words"]["p_value"])),
+        ("exp487_zodiac_lz_vs_ring_words_null_check", "null_result", float(r487["zodiac_nymphs_vs_ring_words"]["Lz_count_vs_ring_words"]["p_value"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

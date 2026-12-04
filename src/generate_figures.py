@@ -14279,6 +14279,89 @@ def build_fig147_exp482_484(r482: dict, r483: dict, r484: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig148_exp485_487(r485: dict, r486: dict, r487: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 148: External Anchors vs 1,852 Core (Exp485), Syllabary Falsification (Exp486), and Countable Diagram Elements Audit (Exp487)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 148 — External Anchors (Exp485), Syllabary Falsification (Exp486) &amp; Countable Diagram Audit (Exp487)</text>')
+    lines.append('  <text x="28" y="53" class="note">f116v &amp; Zodiac Lz sit inside MS 408 core (Solstice OR=14.71); European syllabaries need 20x-36x more symbols; diagram counts are NULL vs text.</text>')
+
+    # Panel A (Top-Left): Exp485 External Anchors vs 1,852 Core
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. External Anchors vs 1,852 Peeled Core (Exp485)</text>')
+    ax0 = 186.0
+    z85 = r485["zodiac_lz_core_audit"]
+    f1r = r485["f1r_opening_folio_coverage"]
+    a_rows = [
+        ("f116v (oror/sheey)", 100.0, "2/2 (100%: ro=70, ee=694)", "#059669"),
+        ("f1r Peeled Core Cov", f1r["peeled_prose_cov_pct"], f"{f1r['raw_prose_cov_pct']:.1f}% -> {f1r['peeled_prose_cov_pct']:.1f}%", "#059669"),
+        ("Zodiac Lz Peeled Cov", z85["peeled_prose_coverage_pct"], f"{z85['raw_prose_coverage_pct']:.1f}% -> {z85['peeled_prose_coverage_pct']:.1f}%", "#2563eb"),
+        ("Zodiac Pre-Solstice a%", 117.0 / 137.0 * 100.0, "117 a vs 20 e (85.4%)", "#059669"),
+        ("Zodiac Post-Solstice a%", 35.0 / 123.0 * 100.0, "35 a vs 88 e (28.5%)", "#dc2626"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 24
+        bw = min(max((pct / 100.0) * 110.0, 6.0), 110.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="252" class="axis" style="font-size:6.8px;fill:#059669">• Solstice a/e dial survives inside peeled core stems (OR=14.71, p&lt;1e-20)!</text>')
+
+    # Panel B (Bottom-Left): Exp487 Countable Diagram Elements vs Text
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Countable Diagram Elements vs Text Counts (Exp487)</text>')
+    h87 = r487["herbalA_physical_area_vs_text"]
+    p87 = r487["pharma_labels_vs_prose"]
+    z87 = r487["zodiac_nymphs_vs_ring_words"]
+    bx0 = 202.0
+    b_rows = [
+        ("Herbal-A Green vs Words", h87["area_vs_word_count"]["spearman_r"], f"r={h87['area_vs_word_count']['spearman_r']:+.3f} (p={h87['area_vs_word_count']['p_value']:.3f} NULL)", "#94a3b8"),
+        ("Herbal-A Green vs TTR40", h87["area_vs_peeled_TTR40"]["spearman_r"], f"r={h87['area_vs_peeled_TTR40']['spearman_r']:+.3f} (p={h87['area_vs_peeled_TTR40']['p_value']:.3f} NULL)", "#94a3b8"),
+        ("Pharma Lf vs Words", p87["Lf_count_vs_prose_words"]["spearman_r"], f"r={p87['Lf_count_vs_prose_words']['spearman_r']:+.3f} (p={p87['Lf_count_vs_prose_words']['p_value']:.3f} NULL)", "#94a3b8"),
+        ("Pharma Lc Jars vs Words", p87["Lc_jar_count_vs_prose_words"]["spearman_r"], f"r={p87['Lc_jar_count_vs_prose_words']['spearman_r']:+.3f} (p={p87['Lc_jar_count_vs_prose_words']['p_value']:.3f} NULL)", "#94a3b8"),
+        ("Zodiac Lz vs Ring Words", z87["Lz_count_vs_ring_words"]["spearman_r"], f"r={z87['Lz_count_vs_ring_words']['spearman_r']:+.3f} (p={z87['Lz_count_vs_ring_words']['p_value']:.3f} NS)", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 24
+        bw = min(max((abs(rv) / 0.65) * 95.0, 6.0), 95.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.8px;fill:#475569">• Prose length/paragraphs do NOT scale with visible plant/jar counts (0/5 sig).</text>')
+
+    # Panel C (Right): Exp486 Syllabary 1-Glyph-Per-Syllable Falsification (95% Alphabet Size)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 1-Glyph-Per-Syllable Direct Test (Exp486, N=20,000)</text>')
+    sy = r486["systems"]
+    cx0 = 636.0
+    c_rows = [
+        ("MS408 Dual-Peeled", sy["MS408_DualPeeled_Chars"], "#059669"),
+        ("MS408 Raw EVA", sy["MS408_Raw_EVA_Chars"], "#059669"),
+        ("Latin Letters (Ctrl)", sy["Latin_Celsus_Letters"], "#2563eb"),
+        ("MS408 Multi-Blocks", sy["MS408_MultiChar_Blocks"], "#0891b2"),
+        ("Latin Syllabary", sy["Latin_Celsus_Syllabary"], "#dc2626"),
+        ("Old Italian Syllabary", sy["Old_Italian_Syllabary"], "#dc2626"),
+    ]
+    for idx, (lbl, m, col) in enumerate(c_rows):
+        yc = 124 + idx * 34
+        a95 = m["alphabet_size_95pct_cov"]
+        bw = min(max((a95 / 600.0) * 125.0, 6.0), 125.0)
+        txt = f"alpha95={a95} | H1={m['symbol_H1_bits']:.2f}b | {m['mean_symbols_per_word']:.2f}/w"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{escape(txt)}</text>')
+
+    vr = r486["key_verdict_ratios"]
+    lines.append('  <text x="482" y="346" class="val" style="font-size:7.3px;fill:#dc2626">Verdict: Uncollapsed European Syllabary FALSIFIED (20x-36x gap)!</text>')
+    lines.append(f'  <text x="482" y="370" class="axis" style="font-size:6.8px;fill:#1e293b">• Latin syllabary needs 508 symbols (95% cov) vs MS408 14 EVA ({vr["latin_syllabary_alpha95_over_ms408_eva"]:.1f}x) / 25 blocks ({vr["latin_syllabary_alpha95_over_ms408_blocks"]:.1f}x).</text>')
+    lines.append(f'  <text x="482" y="392" class="axis" style="font-size:6.8px;fill:#1e293b">• H1 entropy gap: Latin Syllabary 8.25b vs MS408 Blocks 4.57b (+{vr["latin_syllabary_H1_minus_ms408_blocks_bits"]:.2f} bits!).</text>')
+    lines.append('  <text x="482" y="414" class="axis" style="font-size:6.8px;fill:#1e293b">• MS408 sits strictly in alphabetic inventory size (13-25), NOT syllabic (500+).</text>')
+    lines.append('  <text x="482" y="444" class="val" style="font-size:7.0px;fill:#059669">-&gt; Rules out naive 1-glyph=1-syllable Latin/Italian without massive homophony.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.28.0 (Exp485-487): f116v/Zodiac Lz inside core (OR=14.71); European syllabary falsified (20x-36x); diagram counts NULL; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14752,6 +14835,9 @@ def generate_figures() -> list[Path]:
     r482 = json.loads((RESULTS_DIR / "exp482_abjad_latin_qap_double_centered_zero_diagonal_torture_test.json").read_text(encoding="utf-8"))
     r483 = json.loads((RESULTS_DIR / "exp483_abjad_latin_macer_apicius_replication_and_30pair_inspection.json").read_text(encoding="utf-8"))
     r484 = json.loads((RESULTS_DIR / "exp484_abjad_latin_30pair_character_level_1to1_consistency_test.json").read_text(encoding="utf-8"))
+    r485 = json.loads((RESULTS_DIR / "exp485_f116v_and_zodiac_marginal_anchors_vs_1852_core_stems.json").read_text(encoding="utf-8"))
+    r486 = json.loads((RESULTS_DIR / "exp486_syllabary_1char_per_syllable_latin_italian_compression_test.json").read_text(encoding="utf-8"))
+    r487 = json.loads((RESULTS_DIR / "exp487_countable_diagram_elements_vs_text_and_stem_counts_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14901,6 +14987,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig145_exp476_478_145fig_milestone_core_typology_ab_syntax_and_4class_pos.svg", build_fig145_exp476_478(r476, r477, r478)),
         (FIGURES_DIR / "fig146_exp479_481_480exp_milestone_4x4_grammar_abjad_qap_and_bracket_lock.svg", build_fig146_exp479_481(r479, r480, r481)),
         (FIGURES_DIR / "fig147_exp482_484_abjad_latin_qap_mirage_falsification_and_char_acid_test.svg", build_fig147_exp482_484(r482, r483, r484)),
+        (FIGURES_DIR / "fig148_exp485_487_anchors_syllabary_falsification_and_diagram_counts.svg", build_fig148_exp485_487(r485, r486, r487)),
     ]
     written = []
     for path, content in outputs:

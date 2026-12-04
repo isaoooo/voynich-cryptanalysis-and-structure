@@ -2095,3 +2095,19 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **Character-Level 1:1 Consistency Acid Test (`exp484`)**: Evaluating `Exp480`'s exact 30 proposed `(MS408_stem <-> Abjad_Latin_stem)` pairs finds **0 / 3 consistency signals**: character-pair MI is NULL (`+0.056b, p = 0.264`), stem length correlation is NULL (`r = -0.054, p = 0.776` vs PosCtrl `+0.458`), and frequency-rank correlation is negative (`r = -0.288, p = 0.122`). Thus the Abjad-Latin QAP mirage is cleanly falsified (`0` historical plaintext words claimed).
 
 ![Figure 147 — Falsification of Abjad-Latin QAP Mirage: Torture Test, NegCtrls & Character Acid Test](../figures/fig147_exp482_484_abjad_latin_qap_mirage_falsification_and_char_acid_test.svg)
+
+
+---
+
+## 145. External Anchors vs. 1,852 Core, Direct Syllabary Falsification & Countable Diagram Audit (`exp485`–`exp487`, `Fig. 148`, `v15.28.0`)
+
+- **`exp485_f116v_and_zodiac_marginal_anchors_vs_1852_core_stems.py`**: Audits external physical/marginal anchors (`f116v`, `Zodiac Lz`, `f1r`) directly against the dual-peeled `1,852` core-stem lexicon (`Exp473`).
+  - `f116v` Voynichese tokens (`n = 2`: `oror -> ro`, `sheey -> ee`) are **`2/2` (`100%`) high-frequency core stems** (`ro = 70` prose hits, peaking in Balneo `29` & Q20 `28`; `ee = 694` prose hits, peaking in Q20 `264` & Balneo `178`).
+  - `Zodiac Lz` (`n = 344` nymph labels): raw prose coverage jumps from **`58.14% -> 77.91%`** (`+19.77 pp`) after dual-peeling, AND the Pre-Solstice (`117 a vs 20 e`) vs Post-Solstice (`35 a vs 88 e`) vowel split survives **inside the peeled core stems** at **`OR = 14.709` (`Fisher p < 1e-20`)**!
+  - `f1r` opening folio (`n = 208` tokens): prose coverage rises from `83.17% -> 89.42%`.
+- **`exp486_syllabary_1char_per_syllable_latin_italian_compression_test.py`**: Direct matched-sample (`N = 20,000` words) test of the 1-glyph-per-syllable European hypothesis against `MS 408` (raw EVA, `43` multi-char blocks, dual-peeled core).
+  - Cleanly **falsifies** uncollapsed Latin/Italian syllabaries by an order of magnitude: `Latin_Celsus_Syllabary` needs **`508` symbols** for `95%` coverage (`H1 = 8.250b`, `H2 = 3.989b`) and `Old_Italian_Syllabary` needs **`576` symbols** (`H1 = 8.068b`), which is **`20.32x`** larger than MS 408 multi-char blocks (`25` symbols, `H1 = 4.571b`, `+3.679b` gap) and **`36.29x`** larger than raw EVA (`14` symbols, `H1 = 3.868b`). MS 408 sits strictly in alphabetic inventory size (`13`–`25`), not syllabic (`500+`).
+- **`exp487_countable_diagram_elements_vs_text_and_stem_counts_audit.py`**: Audits whether prose length, paragraph count, or peeled `TTR40` scales with countable diagram elements across 3 illustrated sections.
+  - Honest **0/5 NULL** result: Herbal-A `green_foliage_pct` (`n = 87`) vs words (`r = -0.105, p = 0.333`), vs paragraphs (`r = +0.004, p = 0.972`), vs peeled `TTR40` (`r = -0.117, p = 0.282`); Pharma (`n = 16`) `Lf` vs words (`r = +0.119, p = 0.660`), `Lc` jars vs words (`r = +0.258, p = 0.335`); Zodiac (`n = 12`) `Lz` nymphs vs ring words (`r = +0.545, p = 0.0668` NS). Zero historical plaintext words claimed.
+
+![Figure 148 — External Anchors, Syllabary Falsification & Countable Diagram Audit](../figures/fig148_exp485_487_anchors_syllabary_falsification_and_diagram_counts.svg)

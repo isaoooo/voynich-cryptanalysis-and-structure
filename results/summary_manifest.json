@@ -1,5 +1,5 @@
 {
-  "version": "15.27.0",
+  "version": "15.28.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -632,6 +632,12 @@
     "exp482_abjad_double_centered_z": 1.61,
     "exp483_old_italian_negctrl_z": 3.4,
     "exp484_abjad_char_mi_p": 0.2637,
-    "exp484_abjad_stem_len_r": -0.054
+    "exp484_abjad_stem_len_r": -0.054,
+    "exp485_zodiac_lz_peeled_cov_pct": 77.91,
+    "exp485_zodiac_solstice_ae_or": 14.709,
+    "exp486_latin_syllabary_alpha95_ratio_blocks": 20.32,
+    "exp486_latin_syllabary_h1_gap_bits": 3.679,
+    "exp487_herbalA_area_words_p": 0.33304,
+    "exp487_zodiac_lz_ring_r": 0.5451
   }
 }

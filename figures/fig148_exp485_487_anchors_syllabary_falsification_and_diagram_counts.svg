@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 148: External Anchors vs 1,852 Core (Exp485), Syllabary Falsification (Exp486), and Countable Diagram Elements Audit (Exp487)">
+  <title>Figure 148: External Anchors vs 1,852 Core (Exp485), Syllabary Falsification (Exp486), and Countable Diagram Elements Audit (Exp487)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 148 — External Anchors (Exp485), Syllabary Falsification (Exp486) &amp; Countable Diagram Audit (Exp487)</text>
+  <text x="28" y="53" class="note">f116v &amp; Zodiac Lz sit inside MS 408 core (Solstice OR=14.71); European syllabaries need 20x-36x more symbols; diagram counts are NULL vs text.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. External Anchors vs 1,852 Peeled Core (Exp485)</text>
+  <text x="178.0" y="116" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f116v (oror/sheey)</text>
+  <rect x="186.0" y="107" width="110.0" height="8" rx="2" fill="#059669"/>
+  <text x="301.0" y="116" class="val" style="font-size:6.6px">2/2 (100%: ro=70, ee=694)</text>
+  <text x="178.0" y="140" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f1r Peeled Core Cov</text>
+  <rect x="186.0" y="131" width="98.4" height="8" rx="2" fill="#059669"/>
+  <text x="289.4" y="140" class="val" style="font-size:6.6px">83.2% -&gt; 89.4%</text>
+  <text x="178.0" y="164" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Zodiac Lz Peeled Cov</text>
+  <rect x="186.0" y="155" width="85.7" height="8" rx="2" fill="#2563eb"/>
+  <text x="276.7" y="164" class="val" style="font-size:6.6px">58.1% -&gt; 77.9%</text>
+  <text x="178.0" y="188" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Zodiac Pre-Solstice a%</text>
+  <rect x="186.0" y="179" width="93.9" height="8" rx="2" fill="#059669"/>
+  <text x="284.9" y="188" class="val" style="font-size:6.6px">117 a vs 20 e (85.4%)</text>
+  <text x="178.0" y="212" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Zodiac Post-Solstice a%</text>
+  <rect x="186.0" y="203" width="31.3" height="8" rx="2" fill="#dc2626"/>
+  <text x="222.3" y="212" class="val" style="font-size:6.6px">35 a vs 88 e (28.5%)</text>
+  <text x="40" y="252" class="axis" style="font-size:6.8px;fill:#059669">• Solstice a/e dial survives inside peeled core stems (OR=14.71, p&lt;1e-20)!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Countable Diagram Elements vs Text Counts (Exp487)</text>
+  <text x="194.0" y="330" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Herbal-A Green vs Words</text>
+  <rect x="202.0" y="321" width="15.3" height="8" rx="2" fill="#94a3b8"/>
+  <text x="222.3" y="330" class="val" style="font-size:6.5px">r=-0.105 (p=0.333 NULL)</text>
+  <text x="194.0" y="354" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Herbal-A Green vs TTR40</text>
+  <rect x="202.0" y="345" width="17.1" height="8" rx="2" fill="#94a3b8"/>
+  <text x="224.1" y="354" class="val" style="font-size:6.5px">r=-0.117 (p=0.282 NULL)</text>
+  <text x="194.0" y="378" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Pharma Lf vs Words</text>
+  <rect x="202.0" y="369" width="17.4" height="8" rx="2" fill="#94a3b8"/>
+  <text x="224.4" y="378" class="val" style="font-size:6.5px">r=+0.119 (p=0.660 NULL)</text>
+  <text x="194.0" y="402" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Pharma Lc Jars vs Words</text>
+  <rect x="202.0" y="393" width="37.6" height="8" rx="2" fill="#94a3b8"/>
+  <text x="244.6" y="402" class="val" style="font-size:6.5px">r=+0.258 (p=0.335 NULL)</text>
+  <text x="194.0" y="426" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Zodiac Lz vs Ring Words</text>
+  <rect x="202.0" y="417" width="79.7" height="8" rx="2" fill="#d97706"/>
+  <text x="286.7" y="426" class="val" style="font-size:6.5px">r=+0.545 (p=0.067 NS)</text>
+  <text x="40" y="458" class="axis" style="font-size:6.8px;fill:#475569">• Prose length/paragraphs do NOT scale with visible plant/jar counts (0/5 sig).</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 1-Glyph-Per-Syllable Direct Test (Exp486, N=20,000)</text>
+  <text x="628.0" y="128" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 Dual-Peeled</text>
+  <rect x="636.0" y="119" width="6.0" height="9" rx="2" fill="#059669"/>
+  <text x="647.0" y="128" class="val" style="font-size:6.3px">alpha95=13 | H1=3.69b | 2.58/w</text>
+  <text x="628.0" y="162" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 Raw EVA</text>
+  <rect x="636.0" y="153" width="6.0" height="9" rx="2" fill="#059669"/>
+  <text x="647.0" y="162" class="val" style="font-size:6.3px">alpha95=14 | H1=3.87b | 4.84/w</text>
+  <text x="628.0" y="196" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Latin Letters (Ctrl)</text>
+  <rect x="636.0" y="187" width="6.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="647.0" y="196" class="val" style="font-size:6.3px">alpha95=16 | H1=3.99b | 5.60/w</text>
+  <text x="628.0" y="230" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 Multi-Blocks</text>
+  <rect x="636.0" y="221" width="6.0" height="9" rx="2" fill="#0891b2"/>
+  <text x="647.0" y="230" class="val" style="font-size:6.3px">alpha95=25 | H1=4.57b | 2.95/w</text>
+  <text x="628.0" y="264" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Latin Syllabary</text>
+  <rect x="636.0" y="255" width="105.8" height="9" rx="2" fill="#dc2626"/>
+  <text x="746.8" y="264" class="val" style="font-size:6.3px">alpha95=508 | H1=8.25b | 2.19/w</text>
+  <text x="628.0" y="298" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Old Italian Syllabary</text>
+  <rect x="636.0" y="289" width="120.0" height="9" rx="2" fill="#dc2626"/>
+  <text x="761.0" y="298" class="val" style="font-size:6.3px">alpha95=576 | H1=8.07b | 1.73/w</text>
+  <text x="482" y="346" class="val" style="font-size:7.3px;fill:#dc2626">Verdict: Uncollapsed European Syllabary FALSIFIED (20x-36x gap)!</text>
+  <text x="482" y="370" class="axis" style="font-size:6.8px;fill:#1e293b">• Latin syllabary needs 508 symbols (95% cov) vs MS408 14 EVA (36.3x) / 25 blocks (20.3x).</text>
+  <text x="482" y="392" class="axis" style="font-size:6.8px;fill:#1e293b">• H1 entropy gap: Latin Syllabary 8.25b vs MS408 Blocks 4.57b (+3.68 bits!).</text>
+  <text x="482" y="414" class="axis" style="font-size:6.8px;fill:#1e293b">• MS408 sits strictly in alphabetic inventory size (13-25), NOT syllabic (500+).</text>
+  <text x="482" y="444" class="val" style="font-size:7.0px;fill:#059669">-&gt; Rules out naive 1-glyph=1-syllable Latin/Italian without massive homophony.</text>
+  <text x="28" y="498" class="note">v15.28.0 (Exp485-487): f116v/Zodiac Lz inside core (OR=14.71); European syllabary falsified (20x-36x); diagram counts NULL; 0 plaintext.</text>
+</svg>

@@ -1,0 +1,65 @@
+{
+  "experiment": "Exp486",
+  "matched_N_words": 20000,
+  "systems": {
+    "MS408_Raw_EVA_Chars": {
+      "n_words": 20000,
+      "mean_symbols_per_word": 4.842,
+      "word_len_CV": 0.362,
+      "alphabet_total": 25,
+      "alphabet_size_95pct_cov": 14,
+      "symbol_H1_bits": 3.868,
+      "symbol_H2_bits": 2.111
+    },
+    "MS408_MultiChar_Blocks": {
+      "n_words": 20000,
+      "mean_symbols_per_word": 2.946,
+      "word_len_CV": 0.407,
+      "alphabet_total": 43,
+      "alphabet_size_95pct_cov": 25,
+      "symbol_H1_bits": 4.571,
+      "symbol_H2_bits": 2.862
+    },
+    "MS408_DualPeeled_Chars": {
+      "n_words": 20000,
+      "mean_symbols_per_word": 2.575,
+      "word_len_CV": 0.411,
+      "alphabet_total": 25,
+      "alphabet_size_95pct_cov": 13,
+      "symbol_H1_bits": 3.691,
+      "symbol_H2_bits": 2.478
+    },
+    "Latin_Celsus_Syllabary": {
+      "n_words": 20000,
+      "mean_symbols_per_word": 2.19,
+      "word_len_CV": 0.476,
+      "alphabet_total": 1238,
+      "alphabet_size_95pct_cov": 508,
+      "symbol_H1_bits": 8.25,
+      "symbol_H2_bits": 3.989
+    },
+    "Old_Italian_Syllabary": {
+      "n_words": 20000,
+      "mean_symbols_per_word": 1.727,
+      "word_len_CV": 0.47,
+      "alphabet_total": 1424,
+      "alphabet_size_95pct_cov": 576,
+      "symbol_H1_bits": 8.068,
+      "symbol_H2_bits": 3.99
+    },
+    "Latin_Celsus_Letters": {
+      "n_words": 20000,
+      "mean_symbols_per_word": 5.598,
+      "word_len_CV": 0.466,
+      "alphabet_total": 23,
+      "alphabet_size_95pct_cov": 16,
+      "symbol_H1_bits": 3.99,
+      "symbol_H2_bits": 3.305
+    }
+  },
+  "key_verdict_ratios": {
+    "latin_syllabary_alpha95_over_ms408_eva": 36.29,
+    "latin_syllabary_alpha95_over_ms408_blocks": 20.32,
+    "latin_syllabary_H1_minus_ms408_blocks_bits": 3.679
+  }
+}
