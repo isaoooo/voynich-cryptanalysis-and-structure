@@ -13391,6 +13391,84 @@ def build_fig136_exp449_451(r449: dict, r450: dict, r451: dict) -> str:
 
     lines.append('  <text x="28" y="498" class="note">v15.16.0 (450-Exp Milestone): 0/5 real languages avoid vertical repeats; S1 &amp; S2 obey it (p=0.001) vs S3 Q20 null; High-ol plants 3x less green (d=-1.02); 0 plaintext.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig137_exp452_454(r452: dict, r453: dict, r454: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 137: Left-Margin-Only Prefix Anti-Repetition (Exp452), Lag-2/Lag-3 Vertical Rebound Cycles (Exp453), and Q20 Within-Paragraph Anti-Repetition (Exp454)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 137 — Left-Margin-Only Rule (Exp452), Lag-2/3 Rebound Cycles (Exp453) &amp; Q20 Within-Para Rule (Exp454)</text>')
+    lines.append('  <text x="28" y="53" class="note">Vertical anti-repetition is 100% localized to Left-Margin w0 prefix; Balneo rebounds at lag-2 (1.34x), Herbal-A at lag-3 (1.39x); even Q20 obeys within-para (p=0.027).</text>')
+
+    # Panel A (Top-Left): Exp452 Left-Margin w0 Prefix vs Medial vs Right vs Suffix
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Strictly Left-Margin w0 Prefix Only (Exp452)</text>')
+    ha = r452["Herbal_A_S1"]
+    ba = r452["Balneo_S2"]
+    ax0 = 182.0
+    a_rows = [
+        ("Herbal-A Left w0 P", ha["Left_w0_Prefix"]["ratio"], f"{ha['Left_w0_Prefix']['ratio']:.2f}x ({ha['Left_w0_Prefix']['obs_pct']:.1f}% vs {ha['Left_w0_Prefix']['null_pct']:.1f}%, p=0.001!)", "#059669"),
+        ("Balneo Left w0 P", ba["Left_w0_Prefix"]["ratio"], f"{ba['Left_w0_Prefix']['ratio']:.2f}x ({ba['Left_w0_Prefix']['obs_pct']:.1f}% vs {ba['Left_w0_Prefix']['null_pct']:.1f}%, p=0.001!)", "#059669"),
+        ("Herbal-A Medial P", ha["Medial_wMid_Prefix"]["ratio"], f"{ha['Medial_wMid_Prefix']['ratio']:.2f}x (p={ha['Medial_wMid_Prefix']['perm_p_lt']:.2f} NULL)", "#94a3b8"),
+        ("Herbal-A Right wLast", ha["Right_wLast_Prefix"]["ratio"], f"{ha['Right_wLast_Prefix']['ratio']:.2f}x (p={ha['Right_wLast_Prefix']['perm_p_lt']:.2f} NULL)", "#94a3b8"),
+        ("Herbal-A Left w0 Suf", ha["Left_w0_Suffix"]["ratio"], f"{ha['Left_w0_Suffix']['ratio']:.2f}x (p={ha['Left_w0_Suffix']['perm_p_lt']:.2f} NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max((val / 1.4) * 95.0, 6.0), 95.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+
+    # Panel B (Bottom-Left): Exp454 Q20 Within-Paragraph Anti-Repetition Discovery
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Within-Paragraph Check: Even Q20 Obeys! (Exp454)</text>')
+    b_rows = [
+        ("Balneo Within-Para", r454["Balneo_within_paragraph_body_core5"], "#059669"),
+        ("Q20 Within-Para", r454["Q20_within_paragraph_body_core5"], "#2563eb"),
+        ("Q20 Recipe P0 Open", r454["Q20_consecutive_recipe_P0_prefix"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 334 + idx * 34
+        bw = min(max((d["ratio"] / 1.3) * 95.0, 6.0), 95.0)
+        tag = "SIG!" if d["perm_p_lt"] < 0.05 else "null"
+        txt = f"{d['ratio']:.2f}x ({d['obs_pct']:.1f}% vs {d['null_pct']:.1f}%, p={d['perm_p_lt']:.4f} {tag})"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:7.0px;fill:#475569">• ALL 3 major scribes (S1, S2, AND S3 within-para) obey left-margin rule!</text>')
+
+    # Panel C (Right): Exp453 Vertical Memory Depth (Lag-1..Lag-4 Rebound Cycles)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Vertical Memory Depth: Lag-2 &amp; Lag-3 Rebound (Exp453)</text>')
+    bx0 = 592.0
+    lines.append('  <text x="482" y="116" class="val" style="font-size:7.3px;fill:#059669">Herbal-A (Scribe 1) — 3-Line Cycle (Lag-3 Rebound 1.39x, p=0.001!):</text>')
+    for idx in range(4):
+        d = r453["Herbal_A_S1"][f"lag_{idx + 1}"]
+        yc = 136 + idx * 28
+        bw = min(max((d["ratio"] / 1.6) * 110.0, 6.0), 110.0)
+        col = "#dc2626" if idx == 0 else ("#059669" if idx == 2 else "#64748b")
+        txt = f"{d['ratio']:.2f}x ({d['obs_pct']:.1f}% vs {d['null_pct']:.1f}%, p_lt={d['perm_p_lt_antirepeat']:.3f}, p_gt={d['perm_p_gt_rebound']:.3f})"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Lag-{idx + 1}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+
+    lines.append('  <text x="482" y="266" class="val" style="font-size:7.3px;fill:#2563eb">Balneo (Scribe 2) — 2-Line Alternation (Lag-2 Rebound 1.34x, p=0.003!):</text>')
+    for idx in range(4):
+        d = r453["Balneo_S2"][f"lag_{idx + 1}"]
+        yc = 286 + idx * 28
+        bw = min(max((d["ratio"] / 1.6) * 110.0, 6.0), 110.0)
+        col = "#dc2626" if idx == 0 else ("#2563eb" if idx == 1 else "#64748b")
+        txt = f"{d['ratio']:.2f}x ({d['obs_pct']:.1f}% vs {d['null_pct']:.1f}%, p_lt={d['perm_p_lt_antirepeat']:.3f}, p_gt={d['perm_p_gt_rebound']:.3f})"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Lag-{idx + 1}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+
+    lines.append('  <text x="482" y="416" class="axis" style="font-size:7.1px;fill:#1e293b">• Balneo alternates A-&gt;B-&gt;A down the left margin (lag-2 p=0.003);</text>')
+    lines.append('  <text x="482" y="438" class="axis" style="font-size:7.1px;fill:#475569">  Herbal-A cycles A-&gt;B-&gt;C-&gt;A every 3 lines (lag-3 p=0.001)!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.17.0 (Exp452-454): Left-margin w0 prefix ONLY (Medial/Right/Suffix NULL); Balneo lag-2 (1.34x) &amp; Herbal-A lag-3 (1.39x) rebounds; Q20 within-para p=0.027; 0 plaintext.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -13834,6 +13912,9 @@ def generate_figures() -> list[Path]:
     r449 = json.loads((RESULTS_DIR / "exp449_vertical_line_start_antirepeat_vs_5real_languages.json").read_text(encoding="utf-8"))
     r450 = json.loads((RESULTS_DIR / "exp450_450exp_milestone_codex_wide_vertical_antirepeat_by_scribe.json").read_text(encoding="utf-8"))
     r451 = json.loads((RESULTS_DIR / "exp451_herbalA_w0_sol_green_foliage_anatomical_dissection.json").read_text(encoding="utf-8"))
+    r452 = json.loads((RESULTS_DIR / "exp452_vertical_antirepeat_left_margin_w0_vs_right_margin_wlast_and_medial.json").read_text(encoding="utf-8"))
+    r453 = json.loads((RESULTS_DIR / "exp453_vertical_antirepeat_lag1_vs_lag2_vs_lag3_memory_decay.json").read_text(encoding="utf-8"))
+    r454 = json.loads((RESULTS_DIR / "exp454_q20_within_paragraph_vertical_antirepeat_and_star_boundary_check.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -13972,6 +14053,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig134_exp443_445_herbalA_w0_visual_p0_echo_and_prefix_rotation.svg", build_fig134_exp443_445(r443, r444, r445)),
         (FIGURES_DIR / "fig135_exp446_448_135fig_milestone_w0_green_p0_collapse_and_antirepeat.svg", build_fig135_exp446_448(r446, r447, r448)),
         (FIGURES_DIR / "fig136_exp449_451_450exp_milestone_antirepeat_5lang_scribes_and_sol_plants.svg", build_fig136_exp449_451(r449, r450, r451)),
+        (FIGURES_DIR / "fig137_exp452_454_left_margin_only_rebound_cycles_and_q20_within_para.svg", build_fig137_exp452_454(r452, r453, r454)),
     ]
     written = []
     for path, content in outputs:

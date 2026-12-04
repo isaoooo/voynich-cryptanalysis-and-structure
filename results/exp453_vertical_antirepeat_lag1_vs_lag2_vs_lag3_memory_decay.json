@@ -1,0 +1,63 @@
+{
+  "experiment": "Exp453",
+  "Herbal_A_S1": {
+    "lag_1": {
+      "obs_pct": 3.35,
+      "null_pct": 14.23,
+      "ratio": 0.235,
+      "perm_p_lt_antirepeat": 0.001,
+      "perm_p_gt_rebound": 1.0
+    },
+    "lag_2": {
+      "obs_pct": 14.99,
+      "null_pct": 14.31,
+      "ratio": 1.047,
+      "perm_p_lt_antirepeat": 0.6923,
+      "perm_p_gt_rebound": 0.3107
+    },
+    "lag_3": {
+      "obs_pct": 19.95,
+      "null_pct": 14.33,
+      "ratio": 1.392,
+      "perm_p_lt_antirepeat": 1.0,
+      "perm_p_gt_rebound": 0.001
+    },
+    "lag_4": {
+      "obs_pct": 17.54,
+      "null_pct": 14.33,
+      "ratio": 1.224,
+      "perm_p_lt_antirepeat": 0.954,
+      "perm_p_gt_rebound": 0.049
+    }
+  },
+  "Balneo_S2": {
+    "lag_1": {
+      "obs_pct": 4.89,
+      "null_pct": 17.15,
+      "ratio": 0.285,
+      "perm_p_lt_antirepeat": 0.001,
+      "perm_p_gt_rebound": 1.0
+    },
+    "lag_2": {
+      "obs_pct": 23.03,
+      "null_pct": 17.19,
+      "ratio": 1.34,
+      "perm_p_lt_antirepeat": 0.998,
+      "perm_p_gt_rebound": 0.003
+    },
+    "lag_3": {
+      "obs_pct": 14.97,
+      "null_pct": 17.16,
+      "ratio": 0.873,
+      "perm_p_lt_antirepeat": 0.1129,
+      "perm_p_gt_rebound": 0.8901
+    },
+    "lag_4": {
+      "obs_pct": 18.63,
+      "null_pct": 17.14,
+      "ratio": 1.087,
+      "perm_p_lt_antirepeat": 0.7902,
+      "perm_p_gt_rebound": 0.2108
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "experiment": "Exp454",
+  "Q20_within_paragraph_body_core5": {
+    "n_groups_ge3": 115,
+    "n_adj_pairs_ge3": 391,
+    "obs_pct": 10.29,
+    "null_pct": 13.71,
+    "ratio": 0.751,
+    "perm_p_lt": 0.027
+  },
+  "Balneo_within_paragraph_body_core5": {
+    "n_groups_ge3": 80,
+    "n_adj_pairs_ge3": 578,
+    "obs_pct": 5.08,
+    "null_pct": 15.72,
+    "ratio": 0.323,
+    "perm_p_lt": 0.001
+  },
+  "Q20_consecutive_recipe_P0_prefix": {
+    "n_groups_ge3": 23,
+    "n_adj_pairs_ge3": 262,
+    "obs_pct": 38.55,
+    "null_pct": 35.14,
+    "ratio": 1.097,
+    "perm_p_lt": 0.9491
+  },
+  "Q20_consecutive_recipe_P0_gallows": {
+    "n_groups_ge3": 23,
+    "n_adj_pairs_ge3": 262,
+    "obs_pct": 35.11,
+    "null_pct": 32.92,
+    "ratio": 1.067,
+    "perm_p_lt": 0.8312
+  }
+}

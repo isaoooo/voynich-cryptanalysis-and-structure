@@ -405,6 +405,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r449 = load("exp449_vertical_line_start_antirepeat_vs_5real_languages.json")
     r450 = load("exp450_450exp_milestone_codex_wide_vertical_antirepeat_by_scribe.json")
     r451 = load("exp451_herbalA_w0_sol_green_foliage_anatomical_dissection.json")
+    r452 = load("exp452_vertical_antirepeat_left_margin_w0_vs_right_margin_wlast_and_medial.json")
+    r453 = load("exp453_vertical_antirepeat_lag1_vs_lag2_vs_lag3_memory_decay.json")
+    r454 = load("exp454_q20_within_paragraph_vertical_antirepeat_and_star_boundary_check.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1134,6 +1137,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp450_pharma_prose_antirepeat_perm", "positive_claim", float(r450["by_section"]["Pharma_Prose_A"]["core5_perm_p_lt"])),
         ("exp450_q20_scribe3_antirepeat_null_check", "null_result", float(r450["by_section"]["Q20_Recipes_B"]["core5_perm_p_lt"])),
         ("exp451_high20_vs_zero_sol_green_mw", "positive_claim", float(r451["all_16d_visual_profile_ranked"][0]["mw_p_high_vs_zero"])),
+        ("exp452_herbalA_left_w0_prefix_antirepeat_perm", "positive_claim", float(r452["Herbal_A_S1"]["Left_w0_Prefix"]["perm_p_lt"])),
+        ("exp452_herbalA_right_wlast_prefix_null_check", "null_result", float(r452["Herbal_A_S1"]["Right_wLast_Prefix"]["perm_p_lt"])),
+        ("exp452_balneo_left_w0_prefix_antirepeat_perm", "positive_claim", float(r452["Balneo_S2"]["Left_w0_Prefix"]["perm_p_lt"])),
+        ("exp453_herbalA_lag3_rebound_perm", "positive_claim", float(r453["Herbal_A_S1"]["lag_3"]["perm_p_gt_rebound"])),
+        ("exp453_balneo_lag2_rebound_perm", "positive_claim", float(r453["Balneo_S2"]["lag_2"]["perm_p_gt_rebound"])),
+        ("exp454_q20_within_para_antirepeat_perm", "positive_claim", float(r454["Q20_within_paragraph_body_core5"]["perm_p_lt"])),
+        ("exp454_balneo_within_para_antirepeat_perm", "positive_claim", float(r454["Balneo_within_paragraph_body_core5"]["perm_p_lt"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
