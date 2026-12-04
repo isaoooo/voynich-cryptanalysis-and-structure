@@ -1,0 +1,138 @@
+{
+  "experiment": "Exp458",
+  "herbalA_odd_vs_even_10pair_directed_flux": {
+    "n_odd_folios": 47,
+    "n_even_folios": 46,
+    "spearman_r": 0.5413,
+    "p_value": 0.10612339194642084,
+    "sign_agreement": "5/7",
+    "loop_edges_odd_vs_even": {
+      "P:o->P:qo": {
+        "odd": "32-18",
+        "even": "20-12"
+      },
+      "P:qo->P:ch": {
+        "odd": "12-4",
+        "even": "10-7"
+      },
+      "P:ch->P:o": {
+        "odd": "5-0",
+        "even": "10-3"
+      }
+    }
+  },
+  "herbalA_vertical_position_confound_control": {
+    "mean_rel_line_pos_0top_1bot": {
+      "P:o": 0.5196,
+      "P:ch": 0.4546,
+      "P:sh": 0.5711,
+      "P:d": 0.4586,
+      "P:qo": 0.4722
+    },
+    "obs_chi2": 23.351,
+    "position_preserving_null_mean_chi2": 7.978,
+    "perm_p_gt_position_ctrl": 0.001
+  },
+  "cross_scribe_directed_flip_test": {
+    "Herbal_A_S1_All": {
+      "n_groups": 93,
+      "obs_chi2": 23.351,
+      "null_flip_mean_chi2": 9.108,
+      "perm_p_directed": 0.007,
+      "loop_edges": {
+        "P:o->P:qo": {
+          "fwd": 52,
+          "rev": 30
+        },
+        "P:qo->P:ch": {
+          "fwd": 22,
+          "rev": 11
+        },
+        "P:ch->P:o": {
+          "fwd": 15,
+          "rev": 3
+        }
+      }
+    },
+    "Herbal_A_S1_Odd": {
+      "n_groups": 47,
+      "obs_chi2": 20.006,
+      "null_flip_mean_chi2": 8.541,
+      "perm_p_directed": 0.002,
+      "loop_edges": {
+        "P:o->P:qo": {
+          "fwd": 32,
+          "rev": 18
+        },
+        "P:qo->P:ch": {
+          "fwd": 12,
+          "rev": 4
+        },
+        "P:ch->P:o": {
+          "fwd": 5,
+          "rev": 0
+        }
+      }
+    },
+    "Herbal_A_S1_Even": {
+      "n_groups": 46,
+      "obs_chi2": 9.127,
+      "null_flip_mean_chi2": 8.513,
+      "perm_p_directed": 0.3696,
+      "loop_edges": {
+        "P:o->P:qo": {
+          "fwd": 20,
+          "rev": 12
+        },
+        "P:qo->P:ch": {
+          "fwd": 10,
+          "rev": 7
+        },
+        "P:ch->P:o": {
+          "fwd": 10,
+          "rev": 3
+        }
+      }
+    },
+    "Balneo_S2_All": {
+      "n_groups": 20,
+      "obs_chi2": 13.024,
+      "null_flip_mean_chi2": 6.69,
+      "perm_p_directed": 0.037,
+      "loop_edges": {
+        "P:o->P:qo": {
+          "fwd": 17,
+          "rev": 9
+        },
+        "P:qo->P:ch": {
+          "fwd": 17,
+          "rev": 10
+        },
+        "P:ch->P:o": {
+          "fwd": 2,
+          "rev": 1
+        }
+      }
+    },
+    "Q20_Recipes_S3_WithinPara": {
+      "n_groups": 110,
+      "obs_chi2": 10.159,
+      "null_flip_mean_chi2": 6.292,
+      "perm_p_directed": 0.1049,
+      "loop_edges": {
+        "P:o->P:qo": {
+          "fwd": 5,
+          "rev": 4
+        },
+        "P:qo->P:ch": {
+          "fwd": 6,
+          "rev": 1
+        },
+        "P:ch->P:o": {
+          "fwd": 0,
+          "rev": 4
+        }
+      }
+    }
+  }
+}

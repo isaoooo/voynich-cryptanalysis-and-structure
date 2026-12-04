@@ -1,0 +1,125 @@
+{
+  "experiment": "Exp459",
+  "Herbal_A_S1": {
+    "n_folios": 95,
+    "all_5_dials_vertical_lag1": {
+      "D1_Prefix": {
+        "n_pairs": 833,
+        "obs_pct": 7.08,
+        "null_pct": 14.9,
+        "ratio": 0.475,
+        "perm_p_lt": 0.001,
+        "perm_p_gt": 1.0
+      },
+      "D2_Gallows": {
+        "n_pairs": 833,
+        "obs_pct": 37.21,
+        "null_pct": 39.45,
+        "ratio": 0.943,
+        "perm_p_lt": 0.0519,
+        "perm_p_gt": 0.954
+      },
+      "D3_Vowel": {
+        "n_pairs": 833,
+        "obs_pct": 35.17,
+        "null_pct": 35.9,
+        "ratio": 0.98,
+        "perm_p_lt": 0.3167,
+        "perm_p_gt": 0.7083
+      },
+      "D4_RootFinal": {
+        "n_pairs": 833,
+        "obs_pct": 16.21,
+        "null_pct": 17.0,
+        "ratio": 0.953,
+        "perm_p_lt": 0.2527,
+        "perm_p_gt": 0.7832
+      },
+      "D5_Suffix": {
+        "n_pairs": 833,
+        "obs_pct": 14.53,
+        "null_pct": 14.16,
+        "ratio": 1.026,
+        "perm_p_lt": 0.6543,
+        "perm_p_gt": 0.3806
+      }
+    },
+    "peeled_root_vertical_lag1": {
+      "n_pairs": 833,
+      "obs_pct": 1.32,
+      "null_pct": 1.71,
+      "ratio": 0.773,
+      "perm_p_lt": 0.2168,
+      "perm_p_gt": 0.8761
+    },
+    "vertical_first_char_acrostic": {
+      "vertical_IoC": 0.1548,
+      "obs_bigram_H2_bits": 2.5895,
+      "shuffle_null_H2_bits": 2.7387,
+      "delta_H2_bits": -0.1492,
+      "perm_p_H2_lt_structured": 0.001,
+      "perm_p_H2_gt_antirepeat": 1.0
+    }
+  },
+  "Balneo_S2": {
+    "n_folios": 20,
+    "all_5_dials_vertical_lag1": {
+      "D1_Prefix": {
+        "n_pairs": 649,
+        "obs_pct": 14.33,
+        "null_pct": 21.27,
+        "ratio": 0.674,
+        "perm_p_lt": 0.001,
+        "perm_p_gt": 1.0
+      },
+      "D2_Gallows": {
+        "n_pairs": 649,
+        "obs_pct": 37.13,
+        "null_pct": 41.72,
+        "ratio": 0.89,
+        "perm_p_lt": 0.004,
+        "perm_p_gt": 0.997
+      },
+      "D3_Vowel": {
+        "n_pairs": 649,
+        "obs_pct": 30.66,
+        "null_pct": 29.88,
+        "ratio": 1.026,
+        "perm_p_lt": 0.7133,
+        "perm_p_gt": 0.3177
+      },
+      "D4_RootFinal": {
+        "n_pairs": 649,
+        "obs_pct": 18.03,
+        "null_pct": 15.88,
+        "ratio": 1.135,
+        "perm_p_lt": 0.95,
+        "perm_p_gt": 0.0579
+      },
+      "D5_Suffix": {
+        "n_pairs": 649,
+        "obs_pct": 17.41,
+        "null_pct": 13.63,
+        "ratio": 1.277,
+        "perm_p_lt": 1.0,
+        "perm_p_gt": 0.001
+      }
+    },
+    "peeled_root_vertical_lag1": {
+      "n_pairs": 649,
+      "obs_pct": 2.62,
+      "null_pct": 2.28,
+      "ratio": 1.148,
+      "perm_p_lt": 0.7862,
+      "perm_p_gt": 0.2957
+    },
+    "vertical_first_char_acrostic": {
+      "vertical_IoC": 0.1722,
+      "obs_bigram_H2_bits": 2.5917,
+      "shuffle_null_H2_bits": 2.7146,
+      "delta_H2_bits": -0.1229,
+      "perm_p_H2_lt_structured": 0.001,
+      "perm_p_H2_gt_antirepeat": 1.0
+    }
+  }
+}

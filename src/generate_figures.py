@@ -13557,6 +13557,96 @@ def build_fig138_exp455_457(r455: dict, r456: dict, r457: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig139_exp458_460(r458: dict, r459: dict, r460: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 139: 460-Exp Milestone — Cross-Scribe Directed P:o->P:qo->P:ch->P:o Loop (Exp458), 5-Dial Vertical Polarity Split (Exp459), and f49v/f66r/f57v Key Audit (Exp460)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 139 (460-Exp Milestone) — Cross-Scribe Loop (Exp458), 5-Dial Vertical Split (Exp459) &amp; f57v/f49v Keys (Exp460)</text>')
+    lines.append('  <text x="28" y="53" class="note">P:o-&gt;P:qo-&gt;P:ch-&gt;P:o points clockwise in 9/9 checks across Herbal-A Odd, Even &amp; Balneo S2 (pos-ctrl p=0.001); Balneo w0 prefix anti-repeats while suffix repeats!</text>')
+
+    # Panel A (Top-Left): Exp458 9/9 Clockwise Edge Agreement Across Herbal-A Odd, Even & Balneo S2
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 9/9 Clockwise Loop Across S1 (Odd/Even) &amp; S2 (Exp458)</text>')
+    cs = r458["cross_scribe_directed_flip_test"]
+    pc = r458["herbalA_vertical_position_confound_control"]
+    ax0 = 152.0
+    edge_rows = [
+        ("P:o -&gt; P:qo", cs["Herbal_A_S1_Odd"]["loop_edges"]["P:o->P:qo"], cs["Herbal_A_S1_Even"]["loop_edges"]["P:o->P:qo"], cs["Balneo_S2_All"]["loop_edges"]["P:o->P:qo"]),
+        ("P:qo -&gt; P:ch", cs["Herbal_A_S1_Odd"]["loop_edges"]["P:qo->P:ch"], cs["Herbal_A_S1_Even"]["loop_edges"]["P:qo->P:ch"], cs["Balneo_S2_All"]["loop_edges"]["P:qo->P:ch"]),
+        ("P:ch -&gt; P:o", cs["Herbal_A_S1_Odd"]["loop_edges"]["P:ch->P:o"], cs["Herbal_A_S1_Even"]["loop_edges"]["P:ch->P:o"], cs["Balneo_S2_All"]["loop_edges"]["P:ch->P:o"]),
+    ]
+    for idx, (lbl, o_d, e_d, b_d) in enumerate(edge_rows):
+        yc = 118 + idx * 34
+        tot_f = o_d["fwd"] + e_d["fwd"] + b_d["fwd"]
+        tot_r = o_d["rev"] + e_d["rev"] + b_d["rev"]
+        bw = min(max((tot_f / 75.0) * 105.0, 8.0), 105.0)
+        txt = f"Odd {o_d['fwd']}-{o_d['rev']} | Even {e_d['fwd']}-{e_d['rev']} | Bal {b_d['fwd']}-{b_d['rev']} ({tot_f}v{tot_r})"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="232" class="axis" style="font-size:7.0px;fill:#1e293b">• Herbal-A survives Vertical Position Control: chi2={pc["obs_chi2"]:.2f} vs {pc["position_preserving_null_mean_chi2"]:.2f} (p={pc["perm_p_gt_position_ctrl"]:.4f}!)</text>')
+    lines.append(f'  <text x="40" y="252" class="axis" style="font-size:7.0px;fill:#2563eb">• Balneo (S2) independently directed: chi2={cs["Balneo_S2_All"]["obs_chi2"]:.2f} vs {cs["Balneo_S2_All"]["null_flip_mean_chi2"]:.2f} (p={cs["Balneo_S2_All"]["perm_p_directed"]:.4f}!)</text>')
+
+    # Panel B (Bottom-Left): Exp460 f49v, f66r, f57v Margin/Wheel Key Audit
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Key Folios (f49v, f66r, f57v) vs Vertical Loop (Exp460)</text>')
+    f49 = r460["f49v_margin_key_column"]
+    f66 = r460["f66r_margin_key_column"]
+    f57 = r460["f57v_4ring_wheel"]
+    bx0 = 166.0
+    b_rows = [
+        ("f49v Margin (n=20)", f49["antirepeat_test"]["ratio"], f"0.0% vs {f49['antirepeat_test']['null_pct']:.1f}% (p={f49['antirepeat_test']['perm_p_lt']:.3f})", "#2563eb"),
+        ("f57v Ring 2 (n=52)", f57["per_ring_first_char_antirepeat"][1]["ratio"], f"0.0% vs {f57['per_ring_first_char_antirepeat'][1]['null_pct']:.1f}% (p={f57['per_ring_first_char_antirepeat'][1]['perm_p_lt']:.3f}!)", "#059669"),
+        ("f57v Ring 4 (n=33)", f57["per_ring_first_char_antirepeat"][3]["ratio"], f"0.0% vs {f57['per_ring_first_char_antirepeat'][3]['null_pct']:.1f}% (p={f57['per_ring_first_char_antirepeat'][3]['perm_p_lt']:.3f})", "#2563eb"),
+        ("f66r Margin (n=47)", f66["all_L_first_char_antirepeat"]["ratio"], f"{f66['all_L_first_char_antirepeat']['obs_pct']:.1f}% vs {f66['all_L_first_char_antirepeat']['null_pct']:.1f}% (NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, rat, txt, col) in enumerate(b_rows):
+        yc = 328 + idx * 28
+        bw = min(max((rat / 1.4) * 95.0, 5.0), 95.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="454" class="axis" style="font-size:7.0px;fill:#475569">• Matrix match to Herbal-A 20-cell: f57v r={f57["vs_herbalA_vertical_loop"]["spearman_r_vs_herbalA_20cell"]:+.3f}, f66r r={f66["vs_herbalA_vertical_loop"]["spearman_r_vs_herbalA_20cell"]:+.3f} (NULL)</text>')
+
+    # Panel C (Right): Exp459 All 5 Dials Down the Left-Margin w0 Column
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. All 5 Dials Down the w0 Column: Polarity Split! (Exp459)</text>')
+    cx0 = 598.0
+    lines.append('  <text x="482" y="116" class="val" style="font-size:7.3px;fill:#2563eb">Balneo (S2) w0 Column — Left Anti-Repeats vs Right REPEATS!:</text>')
+    bal5 = r459["Balneo_S2"]["all_5_dials_vertical_lag1"]
+    for idx, (dn, lbl) in enumerate([("D1_Prefix", "D1 Prefix"), ("D2_Gallows", "D2 Gallows"), ("D3_Vowel", "D3 Vowel"), ("D4_RootFinal", "D4 RootFinal"), ("D5_Suffix", "D5 Suffix")]):
+        d = bal5[dn]
+        yc = 136 + idx * 27
+        bw = min(max((d["ratio"] / 1.5) * 115.0, 6.0), 115.0)
+        col = "#dc2626" if d["perm_p_lt"] < 0.01 else ("#059669" if d["perm_p_gt"] < 0.01 else "#94a3b8")
+        tag = "ANTI!" if d["perm_p_lt"] < 0.01 else ("REPEAT!" if d["perm_p_gt"] < 0.01 else "flat")
+        txt = f"{d['ratio']:.2f}x ({d['obs_pct']:.1f}% vs {d['null_pct']:.1f}%, {tag})"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+
+    lines.append('  <text x="482" y="286" class="val" style="font-size:7.3px;fill:#059669">Herbal-A (S1) w0 Column — Strictly D1 Prefix Only:</text>')
+    ha5 = r459["Herbal_A_S1"]["all_5_dials_vertical_lag1"]
+    for idx, (dn, lbl) in enumerate([("D1_Prefix", "D1 Prefix"), ("D2_Gallows", "D2 Gallows"), ("D5_Suffix", "D5 Suffix")]):
+        d = ha5[dn]
+        yc = 306 + idx * 27
+        bw = min(max((d["ratio"] / 1.5) * 115.0, 6.0), 115.0)
+        col = "#dc2626" if d["perm_p_lt"] < 0.01 else "#94a3b8"
+        tag = "ANTI!" if d["perm_p_lt"] < 0.01 else "flat"
+        txt = f"{d['ratio']:.2f}x ({d['obs_pct']:.1f}% vs {d['null_pct']:.1f}%, {tag})"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+
+    ac_h = r459["Herbal_A_S1"]["vertical_first_char_acrostic"]
+    ac_b = r459["Balneo_S2"]["vertical_first_char_acrostic"]
+    lines.append(f'  <text x="482" y="408" class="axis" style="font-size:7.0px;fill:#1e293b">• Vertical 1st-char H2 drop: Herbal-A {ac_h["delta_H2_bits"]:+.3f}b, Balneo {ac_b["delta_H2_bits"]:+.3f}b (both p=0.001!)</text>')
+    lines.append('  <text x="482" y="430" class="axis" style="font-size:7.0px;fill:#475569">• Balneo w0 shows opposite vertical polarity: Prefix/Gallows anti-repeat, Suffix REPEATS!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.19.0 (460-Exp Milestone: Exp458-460): Cross-scribe P:o-&gt;P:qo-&gt;P:ch-&gt;P:o loop (9/9); Balneo D1/D2 vs D5 split; f57v Ring 2 0% repeats (p=0.04); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14003,6 +14093,9 @@ def generate_figures() -> list[Path]:
     r455 = json.loads((RESULTS_DIR / "exp455_balneo_lag2_alternating_pairs_and_period2_driver_dissection.json").read_text(encoding="utf-8"))
     r456 = json.loads((RESULTS_DIR / "exp456_herbalA_lag3_cycle_directionality_and_volvelle_order_test.json").read_text(encoding="utf-8"))
     r457 = json.loads((RESULTS_DIR / "exp457_left_margin_w0_prefix_to_line_interior_content_coupling.json").read_text(encoding="utf-8"))
+    r458 = json.loads((RESULTS_DIR / "exp458_directed_vertical_loop_odd_even_replication_and_cross_scribe_test.json").read_text(encoding="utf-8"))
+    r459 = json.loads((RESULTS_DIR / "exp459_vertical_w0_column_acrostic_and_all_slot_memory_scan.json").read_text(encoding="utf-8"))
+    r460 = json.loads((RESULTS_DIR / "exp460_460exp_milestone_f57v_f49v_f66r_margin_keys_vs_vertical_loop.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14143,6 +14236,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig136_exp449_451_450exp_milestone_antirepeat_5lang_scribes_and_sol_plants.svg", build_fig136_exp449_451(r449, r450, r451)),
         (FIGURES_DIR / "fig137_exp452_454_left_margin_only_rebound_cycles_and_q20_within_para.svg", build_fig137_exp452_454(r452, r453, r454)),
         (FIGURES_DIR / "fig138_exp455_457_balneo_1line_herbalA_directed_loop_and_w0_decoupling.svg", build_fig138_exp455_457(r455, r456, r457)),
+        (FIGURES_DIR / "fig139_exp458_460_460exp_milestone_cross_scribe_loop_5dial_split_and_keys.svg", build_fig139_exp458_460(r458, r459, r460)),
     ]
     written = []
     for path, content in outputs:

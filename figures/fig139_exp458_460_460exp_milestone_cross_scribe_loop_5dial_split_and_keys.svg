@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 139: 460-Exp Milestone — Cross-Scribe Directed P:o-&gt;P:qo-&gt;P:ch-&gt;P:o Loop (Exp458), 5-Dial Vertical Polarity Split (Exp459), and f49v/f66r/f57v Key Audit (Exp460)">
+  <title>Figure 139: 460-Exp Milestone — Cross-Scribe Directed P:o-&gt;P:qo-&gt;P:ch-&gt;P:o Loop (Exp458), 5-Dial Vertical Polarity Split (Exp459), and f49v/f66r/f57v Key Audit (Exp460)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 139 (460-Exp Milestone) — Cross-Scribe Loop (Exp458), 5-Dial Vertical Split (Exp459) &amp; f57v/f49v Keys (Exp460)</text>
+  <text x="28" y="53" class="note">P:o-&gt;P:qo-&gt;P:ch-&gt;P:o points clockwise in 9/9 checks across Herbal-A Odd, Even &amp; Balneo S2 (pos-ctrl p=0.001); Balneo w0 prefix anti-repeats while suffix repeats!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 9/9 Clockwise Loop Across S1 (Odd/Even) &amp; S2 (Exp458)</text>
+  <text x="144.0" y="122" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">P:o -&gt; P:qo</text>
+  <rect x="152.0" y="113" width="96.6" height="10" rx="2" fill="#059669"/>
+  <text x="253.6" y="122" class="val" style="font-size:6.5px">Odd 32-18 | Even 20-12 | Bal 17-9 (69v39)</text>
+  <text x="144.0" y="156" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">P:qo -&gt; P:ch</text>
+  <rect x="152.0" y="147" width="54.6" height="10" rx="2" fill="#059669"/>
+  <text x="211.6" y="156" class="val" style="font-size:6.5px">Odd 12-4 | Even 10-7 | Bal 17-10 (39v21)</text>
+  <text x="144.0" y="190" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">P:ch -&gt; P:o</text>
+  <rect x="152.0" y="181" width="23.8" height="10" rx="2" fill="#059669"/>
+  <text x="180.8" y="190" class="val" style="font-size:6.5px">Odd 5-0 | Even 10-3 | Bal 2-1 (17v4)</text>
+  <text x="40" y="232" class="axis" style="font-size:7.0px;fill:#1e293b">• Herbal-A survives Vertical Position Control: chi2=23.35 vs 7.98 (p=0.0010!)</text>
+  <text x="40" y="252" class="axis" style="font-size:7.0px;fill:#2563eb">• Balneo (S2) independently directed: chi2=13.02 vs 6.69 (p=0.0370!)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Key Folios (f49v, f66r, f57v) vs Vertical Loop (Exp460)</text>
+  <text x="158.0" y="332" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">f49v Margin (n=20)</text>
+  <rect x="166.0" y="323" width="5.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="176.0" y="332" class="val" style="font-size:6.8px">0.0% vs 10.9% (p=0.092)</text>
+  <text x="158.0" y="360" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">f57v Ring 2 (n=52)</text>
+  <rect x="166.0" y="351" width="5.0" height="9" rx="2" fill="#059669"/>
+  <text x="176.0" y="360" class="val" style="font-size:6.8px">0.0% vs 6.6% (p=0.040!)</text>
+  <text x="158.0" y="388" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">f57v Ring 4 (n=33)</text>
+  <rect x="166.0" y="379" width="5.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="176.0" y="388" class="val" style="font-size:6.8px">0.0% vs 6.3% (p=0.122)</text>
+  <text x="158.0" y="416" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">f66r Margin (n=47)</text>
+  <rect x="166.0" y="407" width="85.4" height="9" rx="2" fill="#94a3b8"/>
+  <text x="256.4" y="416" class="val" style="font-size:6.8px">10.9% vs 8.6% (NULL)</text>
+  <text x="40" y="454" class="axis" style="font-size:7.0px;fill:#475569">• Matrix match to Herbal-A 20-cell: f57v r=-0.090, f66r r=+0.139 (NULL)</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. All 5 Dials Down the w0 Column: Polarity Split! (Exp459)</text>
+  <text x="482" y="116" class="val" style="font-size:7.3px;fill:#2563eb">Balneo (S2) w0 Column — Left Anti-Repeats vs Right REPEATS!:</text>
+  <text x="590.0" y="140" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">D1 Prefix</text>
+  <rect x="598.0" y="131" width="51.7" height="9" rx="2" fill="#dc2626"/>
+  <text x="654.7" y="140" class="val" style="font-size:6.8px">0.67x (14.3% vs 21.3%, ANTI!)</text>
+  <text x="590.0" y="167" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">D2 Gallows</text>
+  <rect x="598.0" y="158" width="68.2" height="9" rx="2" fill="#dc2626"/>
+  <text x="671.2" y="167" class="val" style="font-size:6.8px">0.89x (37.1% vs 41.7%, ANTI!)</text>
+  <text x="590.0" y="194" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">D3 Vowel</text>
+  <rect x="598.0" y="185" width="78.7" height="9" rx="2" fill="#94a3b8"/>
+  <text x="681.7" y="194" class="val" style="font-size:6.8px">1.03x (30.7% vs 29.9%, flat)</text>
+  <text x="590.0" y="221" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">D4 RootFinal</text>
+  <rect x="598.0" y="212" width="87.0" height="9" rx="2" fill="#94a3b8"/>
+  <text x="690.0" y="221" class="val" style="font-size:6.8px">1.14x (18.0% vs 15.9%, flat)</text>
+  <text x="590.0" y="248" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">D5 Suffix</text>
+  <rect x="598.0" y="239" width="97.9" height="9" rx="2" fill="#059669"/>
+  <text x="700.9" y="248" class="val" style="font-size:6.8px">1.28x (17.4% vs 13.6%, REPEAT!)</text>
+  <text x="482" y="286" class="val" style="font-size:7.3px;fill:#059669">Herbal-A (S1) w0 Column — Strictly D1 Prefix Only:</text>
+  <text x="590.0" y="310" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">D1 Prefix</text>
+  <rect x="598.0" y="301" width="36.4" height="9" rx="2" fill="#dc2626"/>
+  <text x="639.4" y="310" class="val" style="font-size:6.8px">0.47x (7.1% vs 14.9%, ANTI!)</text>
+  <text x="590.0" y="337" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">D2 Gallows</text>
+  <rect x="598.0" y="328" width="72.3" height="9" rx="2" fill="#94a3b8"/>
+  <text x="675.3" y="337" class="val" style="font-size:6.8px">0.94x (37.2% vs 39.5%, flat)</text>
+  <text x="590.0" y="364" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">D5 Suffix</text>
+  <rect x="598.0" y="355" width="78.7" height="9" rx="2" fill="#94a3b8"/>
+  <text x="681.7" y="364" class="val" style="font-size:6.8px">1.03x (14.5% vs 14.2%, flat)</text>
+  <text x="482" y="408" class="axis" style="font-size:7.0px;fill:#1e293b">• Vertical 1st-char H2 drop: Herbal-A -0.149b, Balneo -0.123b (both p=0.001!)</text>
+  <text x="482" y="430" class="axis" style="font-size:7.0px;fill:#475569">• Balneo w0 shows opposite vertical polarity: Prefix/Gallows anti-repeat, Suffix REPEATS!</text>
+  <text x="28" y="498" class="note">v15.19.0 (460-Exp Milestone: Exp458-460): Cross-scribe P:o-&gt;P:qo-&gt;P:ch-&gt;P:o loop (9/9); Balneo D1/D2 vs D5 split; f57v Ring 2 0% repeats (p=0.04); 0 plaintext.</text>
+</svg>

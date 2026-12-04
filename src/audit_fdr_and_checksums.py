@@ -411,6 +411,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r455 = load("exp455_balneo_lag2_alternating_pairs_and_period2_driver_dissection.json")
     r456 = load("exp456_herbalA_lag3_cycle_directionality_and_volvelle_order_test.json")
     r457 = load("exp457_left_margin_w0_prefix_to_line_interior_content_coupling.json")
+    r458 = load("exp458_directed_vertical_loop_odd_even_replication_and_cross_scribe_test.json")
+    r459 = load("exp459_vertical_w0_column_acrostic_and_all_slot_memory_scan.json")
+    r460 = load("exp460_460exp_milestone_f57v_f49v_f66r_margin_keys_vs_vertical_loop.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1155,6 +1158,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp457_herbalA_w0_to_w2plus_pref_null_check", "null_result", float(r457["Herbal_A_S1"]["MI_w0_to_w2plus_prefix_bits"]["perm_p_gt"])),
         ("exp457_balneo_w0_to_w2plus_pref_null_check", "null_result", float(r457["Balneo_S2"]["MI_w0_to_w2plus_prefix_bits"]["perm_p_gt"])),
         ("exp457_q20_w0_to_w2plus_pref_null_check", "null_result", float(r457["Q20_Recipes_S3"]["MI_w0_to_w2plus_prefix_bits"]["perm_p_gt"])),
+        ("exp458_herbalA_directed_vs_pos_ctrl_perm", "positive_claim", float(r458["herbalA_vertical_position_confound_control"]["perm_p_gt_position_ctrl"])),
+        ("exp458_balneo_scribe2_directed_flip_perm", "positive_claim", float(r458["cross_scribe_directed_flip_test"]["Balneo_S2_All"]["perm_p_directed"])),
+        ("exp459_herbalA_acrostic_h2_drop_perm", "positive_claim", float(r459["Herbal_A_S1"]["vertical_first_char_acrostic"]["perm_p_H2_lt_structured"])),
+        ("exp459_balneo_d5_suffix_vertical_repeat_perm", "positive_claim", float(r459["Balneo_S2"]["all_5_dials_vertical_lag1"]["D5_Suffix"]["perm_p_gt"])),
+        ("exp459_balneo_d2_gallows_vertical_antirepeat_perm", "positive_claim", float(r459["Balneo_S2"]["all_5_dials_vertical_lag1"]["D2_Gallows"]["perm_p_lt"])),
+        ("exp460_f57v_ring2_antirepeat_perm", "positive_claim", float(r460["f57v_4ring_wheel"]["per_ring_first_char_antirepeat"][1]["perm_p_lt"])),
+        ("exp460_f57v_vs_herbalA_20cell_null_check", "null_result", float(r460["f57v_4ring_wheel"]["vs_herbalA_vertical_loop"]["p_value"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
