@@ -1,0 +1,64 @@
+{
+  "experiment": "Exp443",
+  "w0_vs_medial_pharma_Lf_overlap": {
+    "w0_token_Lf_pct": 4.81,
+    "medial_token_Lf_pct": 10.56,
+    "token_OR": 0.428,
+    "token_fisher_p": 2.498e-10,
+    "w0_type_Lf_pct": 2.73,
+    "medial_type_Lf_pct": 2.45,
+    "type_OR": 1.117,
+    "type_fisher_p": 0.7641
+  },
+  "w0_8feat_x_8visual_scan_scribe1_herbalA": {
+    "n_folios": 87,
+    "n_pairs": 64,
+    "raw_p_lt_005": 4,
+    "bh_fdr_lt_005": 1,
+    "min_bh_q": 0.0275,
+    "top6_pairs": [
+      {
+        "w0_feature": "S:ol",
+        "visual_trait": "green_foliage_pct",
+        "spearman_r": -0.3694,
+        "p_value": 0.00043,
+        "bh_q": 0.0275
+      },
+      {
+        "w0_feature": "P:ch",
+        "visual_trait": "red_crimson_pct",
+        "spearman_r": -0.2633,
+        "p_value": 0.01375,
+        "bh_q": 0.44
+      },
+      {
+        "w0_feature": "P:ch",
+        "visual_trait": "vertical_paint_centroid",
+        "spearman_r": -0.2456,
+        "p_value": 0.02184,
+        "bh_q": 0.4659
+      },
+      {
+        "w0_feature": "G:t",
+        "visual_trait": "blue_pigment_pct",
+        "spearman_r": 0.2259,
+        "p_value": 0.03536,
+        "bh_q": 0.5658
+      },
+      {
+        "w0_feature": "G:t",
+        "visual_trait": "root_to_canopy_ratio",
+        "spearman_r": 0.1946,
+        "p_value": 0.07091,
+        "bh_q": 0.7791
+      },
+      {
+        "w0_feature": "S:ol",
+        "visual_trait": "bot_root_paint_pct",
+        "spearman_r": -0.1932,
+        "p_value": 0.07304,
+        "bh_q": 0.7791
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "experiment": "Exp445",
+  "n_herbalA_folios_ge4_lines": 95,
+  "n_total_w0_headers": 1102,
+  "same_folio_w0_cohesion_vs_cross_folio_null": {
+    "lev1_obs_pct": 3.028,
+    "lev1_null_pct": 2.244,
+    "lev1_ratio": 1.35,
+    "lev1_perm_p_gt": 0.001,
+    "same_prefix_obs_pct": 12.22,
+    "same_prefix_null_pct": 11.78,
+    "same_prefix_perm_p_gt": 0.1479
+  },
+  "vertical_adjacent_line_w0_priming": {
+    "adj_lev1_obs_pct": 2.88,
+    "adj_lev1_null_pct": 2.919,
+    "adj_lev1_ratio": 0.99,
+    "adj_lev1_perm_p_gt": 0.5774,
+    "adj_prefix_obs_pct": 5.46,
+    "adj_prefix_null_pct": 11.84,
+    "adj_prefix_perm_p_gt": 1.0
+  }
+}

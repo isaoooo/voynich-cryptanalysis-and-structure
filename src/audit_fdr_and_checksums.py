@@ -396,6 +396,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r440 = load("exp440_440exp_milestone_period2_rhythm_vs_7real_corpora_and_table_ctrl.json")
     r441 = load("exp441_herbalA_line_internal_grammar_anatomy_vs_currierB.json")
     r442 = load("exp442_blind_even_folio_4channel_slot_sequence_predictor.json")
+    r443 = load("exp443_herbalA_w0_headers_vs_pharma_lf_and_16d_visuals.json")
+    r444 = load("exp444_herbalA_para_first_word_p0_vs_subsequent_w0_headers.json")
+    r445 = load("exp445_herbalA_same_folio_w0_header_cohesion_and_stem_sharing.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1107,6 +1110,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp442_blind_even_m1_over_m0_wilcoxon", "positive_claim", float(r442["nested_ce_gains_bits_per_token"]["M1_over_M0"]["wilcoxon_p"])),
         ("exp442_blind_even_m2_period2_over_m1_wilcoxon", "positive_claim", float(r442["nested_ce_gains_bits_per_token"]["M2_period2_over_M1"]["wilcoxon_p"])),
         ("exp442_blind_even_m3_pos_over_m2_wilcoxon", "positive_claim", float(r442["nested_ce_gains_bits_per_token"]["M3_pos_over_M2"]["wilcoxon_p"])),
+        ("exp443_w0_avoids_pharma_lf_fisher", "positive_claim", float(r443["w0_vs_medial_pharma_Lf_overlap"]["token_fisher_p"])),
+        ("exp443_w0_sol_vs_green_foliage_spearman", "positive_claim", float(r443["w0_8feat_x_8visual_scan_scribe1_herbalA"]["top6_pairs"][0]["p_value"])),
+        ("exp444_p0_vs_body_w0_hapax_fisher", "positive_claim", float(r444["P0_vs_Body_w0_tests"]["hapax_fisher_p"])),
+        ("exp444_p0_vs_body_w0_gpf_fisher", "positive_claim", float(r444["P0_vs_Body_w0_tests"]["gallows_pf_fisher_p"])),
+        ("exp444_p0_same_folio_lev1_echo_perm", "positive_claim", float(r444["P0_w0_same_folio_lev1_echo_test"]["perm_p_gt"])),
+        ("exp445_same_folio_w0_lev1_cohesion_perm", "positive_claim", float(r445["same_folio_w0_cohesion_vs_cross_folio_null"]["lev1_perm_p_gt"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

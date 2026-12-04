@@ -13176,6 +13176,80 @@ def build_fig133_exp440_442(r440: dict, r441: dict, r442: dict) -> str:
 
     lines.append('  <text x="28" y="498" class="note">v15.13.0 (440-Exp Milestone): Latin/Italian lack period-2 beat; Herbal-A w0 headers IDF=4.24b (p=7.4e-35); blind Currier-B M1+M2+Pos wins 21/21; 0 plaintext.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig134_exp443_445(r443: dict, r444: dict, r445: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 134: Herbal-A w0 Visual & Pharma Lf Audit (Exp443), P0_w0 Paragraph Titles & Same-Folio Echo (Exp444), and Vertical Prefix Anti-Repetition (Exp445)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 134 — Herbal-A w0 vs. Visuals (Exp443), P0_w0 Title Echo (Exp444) &amp; Vertical Rotation (Exp445)</text>')
+    lines.append('  <text x="28" y="53" class="note">Herbal-A w0 avoids Pharma Lf (OR=0.43), S:ol tracks green foliage (q=0.028), P0_w0 titles echo in-page (p=0.007), and consecutive lines rotate prefixes (2.2x anti-repeat).</text>')
+
+    # Panel A (Top-Left): Exp443 w0 vs Pharma Lf & 64-Pair Visual Scan
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Herbal-A w0 vs. Pharma Lf &amp; Visuals (Exp443)</text>')
+    ol = r443["w0_vs_medial_pharma_Lf_overlap"]
+    vs = r443["w0_8feat_x_8visual_scan_scribe1_herbalA"]
+    top_v = vs["top6_pairs"][0]
+    ax0 = 178.0
+    a_rows = [
+        ("Pharma Lf at w0", ol["w0_token_Lf_pct"], f"{ol['w0_token_Lf_pct']:.2f}% vs Med {ol['medial_token_Lf_pct']:.2f}% (OR=0.43, p=2.5e-10)", "#dc2626"),
+        ("w0 S:ol x Green", abs(top_v["spearman_r"]) * 100.0, f"r={top_v['spearman_r']:+.4f} (p={top_v['p_value']:.5f}, BH-q={top_v['bh_q']:.4f}!)", "#059669"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 124 + idx * 36
+        bw = min(max((val / 45.0) * 100.0, 8.0), 100.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="210" class="axis" style="font-size:7.1px;fill:#1e293b">• Pharma Lf ingredients sit in the MEDIAL body, not at w0 headers!</text>')
+    lines.append(f'  <text x="40" y="234" class="axis" style="font-size:7.1px;fill:#475569">• 1/64 w0 x Visual pairs survives BH-FDR (n={vs["n_folios"]} Scribe-1 Herbal-A)</text>')
+
+    # Panel B (Bottom-Left): Exp445 Same-Folio w0 Cohesion & Vertical Prefix Rotation
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Same-Folio w0 Cohesion &amp; Prefix Rotation (Exp445)</text>')
+    sf = r445["same_folio_w0_cohesion_vs_cross_folio_null"]
+    va = r445["vertical_adjacent_line_w0_priming"]
+    b_rows = [
+        ("Same-Folio Lev&lt;=1", sf["lev1_ratio"], f"{sf['lev1_obs_pct']:.2f}% vs null {sf['lev1_null_pct']:.2f}% ({sf['lev1_ratio']}x, p={sf['lev1_perm_p_gt']:.4f}!)", "#059669"),
+        ("Adj Line Prefix", va["adj_prefix_obs_pct"] / max(va["adj_prefix_null_pct"], 1e-6), f"{va['adj_prefix_obs_pct']:.1f}% vs null {va['adj_prefix_null_pct']:.1f}% (2.17x ANTI-REPEAT!)", "#2563eb"),
+    ]
+    for idx, (lbl, rat, txt, col) in enumerate(b_rows):
+        yc = 336 + idx * 36
+        bw = min(max((rat / 1.8) * 100.0, 8.0), 100.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="422" class="axis" style="font-size:7.1px;fill:#1e293b">• w0 headers share page vocabulary (1.35x) yet rotate prefixes across</text>')
+    lines.append('  <text x="40" y="444" class="axis" style="font-size:7.1px;fill:#475569">  consecutive lines (5.5% vs 11.8% null) — non-repeating item fields!</text>')
+
+    # Panel C (Right): Exp444 P0_w0 Paragraph-Opening Titles vs Body_w0
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. P0_w0 Paragraph Titles &amp; Same-Folio Echo (Exp444)</text>')
+    p0 = r444["P0_w0_para_start"]
+    bw0 = r444["Body_w0_line_start"]
+    ec = r444["P0_w0_same_folio_lev1_echo_test"]
+    bx0 = 616.0
+    c_rows = [
+        ("P0_w0 Global Hapax", p0["global_hapax_pct"], f"{p0['global_hapax_pct']:.1f}% vs Body_w0 {bw0['global_hapax_pct']:.1f}% (OR=4.05, p=6.4e-15!)", "#059669"),
+        ("P0_w0 Gallows p/f", p0["gallows_pf_pct"], f"{p0['gallows_pf_pct']:.1f}% vs Body_w0 {bw0['gallows_pf_pct']:.2f}% (OR=155.5, p=4.9e-57!)", "#7c3aed"),
+        ("P0_w0 Same-Folio Echo", ec["obs_same_folio_echo_pct"], f"{ec['obs_same_folio_echo_pct']:.1f}% vs null {ec['null_cross_folio_echo_pct']:.1f}% ({ec['lift_ratio']}x, p={ec['perm_p_gt']:.4f}!)", "#2563eb"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(c_rows):
+        yc = 132 + idx * 42
+        bw = min(max((pct / 55.0) * 105.0, 8.0), 105.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="276" class="val" style="font-size:7.3px;fill:#1e293b">3-Tier Herbal-A Word Hierarchy (IDF &amp; Length):</text>')
+    lines.append(f'  <text x="494" y="304" class="val" style="font-size:7.2px;fill:#059669">1. P0_w0 (Para Title): IDF = {p0["mean_idf_bits"]:.2f}b | len = {p0["mean_word_len"]:.2f} | hapax = {p0["global_hapax_pct"]:.1f}%</text>')
+    lines.append(f'  <text x="494" y="330" class="val" style="font-size:7.2px;fill:#2563eb">2. Body_w0 (Line Head): IDF = {bw0["mean_idf_bits"]:.2f}b | len = {bw0["mean_word_len"]:.2f} | hapax = {bw0["global_hapax_pct"]:.1f}%</text>')
+    lines.append(f'  <text x="494" y="356" class="axis" style="font-size:7.2px;fill:#64748b">3. Medial (Body Text) : IDF = {r444["Medial_words"]["mean_idf_bits"]:.2f}b | len = {r444["Medial_words"]["mean_word_len"]:.2f} | hapax = {r444["Medial_words"]["global_hapax_pct"]:.1f}%</text>')
+    lines.append('  <text x="482" y="402" class="axis" style="font-size:7.1px;fill:#1e293b">• Even though 46% of P0_w0 are global hapaxes (due to tall p/f gallows),</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#475569">  their Lev&lt;=1 stem echoes inside the SAME plant page (32.8% vs 26.4%)!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.14.0 (Exp443-445): w0 S:ol vs green foliage q=0.028; P0_w0 titles echo in-page (p=0.007); consecutive lines anti-repeat prefixes 2.17x; 0 plaintext.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -13610,6 +13684,9 @@ def generate_figures() -> list[Path]:
     r440 = json.loads((RESULTS_DIR / "exp440_440exp_milestone_period2_rhythm_vs_7real_corpora_and_table_ctrl.json").read_text(encoding="utf-8"))
     r441 = json.loads((RESULTS_DIR / "exp441_herbalA_line_internal_grammar_anatomy_vs_currierB.json").read_text(encoding="utf-8"))
     r442 = json.loads((RESULTS_DIR / "exp442_blind_even_folio_4channel_slot_sequence_predictor.json").read_text(encoding="utf-8"))
+    r443 = json.loads((RESULTS_DIR / "exp443_herbalA_w0_headers_vs_pharma_lf_and_16d_visuals.json").read_text(encoding="utf-8"))
+    r444 = json.loads((RESULTS_DIR / "exp444_herbalA_para_first_word_p0_vs_subsequent_w0_headers.json").read_text(encoding="utf-8"))
+    r445 = json.loads((RESULTS_DIR / "exp445_herbalA_same_folio_w0_header_cohesion_and_stem_sharing.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -13745,6 +13822,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig131_exp434_436_mat_content_topic_and_period2_cadence.svg", build_fig131_exp434_436(r434, r435, r436)),
         (FIGURES_DIR / "fig132_exp437_439_free_slots_split_word_falsified_and_codex_rhythm.svg", build_fig132_exp437_439(r437, r438, r439)),
         (FIGURES_DIR / "fig133_exp440_442_440exp_milestone_period2_corpora_herbalA_and_predictor.svg", build_fig133_exp440_442(r440, r441, r442)),
+        (FIGURES_DIR / "fig134_exp443_445_herbalA_w0_visual_p0_echo_and_prefix_rotation.svg", build_fig134_exp443_445(r443, r444, r445)),
     ]
     written = []
     for path, content in outputs:

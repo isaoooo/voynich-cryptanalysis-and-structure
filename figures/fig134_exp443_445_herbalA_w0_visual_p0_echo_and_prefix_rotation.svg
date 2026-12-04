@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 134: Herbal-A w0 Visual &amp; Pharma Lf Audit (Exp443), P0_w0 Paragraph Titles &amp; Same-Folio Echo (Exp444), and Vertical Prefix Anti-Repetition (Exp445)">
+  <title>Figure 134: Herbal-A w0 Visual &amp; Pharma Lf Audit (Exp443), P0_w0 Paragraph Titles &amp; Same-Folio Echo (Exp444), and Vertical Prefix Anti-Repetition (Exp445)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 134 — Herbal-A w0 vs. Visuals (Exp443), P0_w0 Title Echo (Exp444) &amp; Vertical Rotation (Exp445)</text>
+  <text x="28" y="53" class="note">Herbal-A w0 avoids Pharma Lf (OR=0.43), S:ol tracks green foliage (q=0.028), P0_w0 titles echo in-page (p=0.007), and consecutive lines rotate prefixes (2.2x anti-repeat).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Herbal-A w0 vs. Pharma Lf &amp; Visuals (Exp443)</text>
+  <text x="170.0" y="128" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Pharma Lf at w0</text>
+  <rect x="178.0" y="119" width="10.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="193.7" y="128" class="val" style="font-size:6.8px">4.81% vs Med 10.56% (OR=0.43, p=2.5e-10)</text>
+  <text x="170.0" y="164" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">w0 S:ol x Green</text>
+  <rect x="178.0" y="155" width="82.1" height="10" rx="2" fill="#059669"/>
+  <text x="265.1" y="164" class="val" style="font-size:6.8px">r=-0.3694 (p=0.00043, BH-q=0.0275!)</text>
+  <text x="40" y="210" class="axis" style="font-size:7.1px;fill:#1e293b">• Pharma Lf ingredients sit in the MEDIAL body, not at w0 headers!</text>
+  <text x="40" y="234" class="axis" style="font-size:7.1px;fill:#475569">• 1/64 w0 x Visual pairs survives BH-FDR (n=87 Scribe-1 Herbal-A)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Same-Folio w0 Cohesion &amp; Prefix Rotation (Exp445)</text>
+  <text x="170.0" y="340" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Same-Folio Lev&lt;=1</text>
+  <rect x="178.0" y="331" width="75.0" height="10" rx="2" fill="#059669"/>
+  <text x="258.0" y="340" class="val" style="font-size:6.8px">3.03% vs null 2.24% (1.35x, p=0.0010!)</text>
+  <text x="170.0" y="376" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Adj Line Prefix</text>
+  <rect x="178.0" y="367" width="25.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="208.6" y="376" class="val" style="font-size:6.8px">5.5% vs null 11.8% (2.17x ANTI-REPEAT!)</text>
+  <text x="40" y="422" class="axis" style="font-size:7.1px;fill:#1e293b">• w0 headers share page vocabulary (1.35x) yet rotate prefixes across</text>
+  <text x="40" y="444" class="axis" style="font-size:7.1px;fill:#475569">  consecutive lines (5.5% vs 11.8% null) — non-repeating item fields!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. P0_w0 Paragraph Titles &amp; Same-Folio Echo (Exp444)</text>
+  <text x="608.0" y="136" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">P0_w0 Global Hapax</text>
+  <rect x="616.0" y="127" width="87.8" height="10" rx="2" fill="#059669"/>
+  <text x="708.8" y="136" class="val" style="font-size:6.8px">46.0% vs Body_w0 17.4% (OR=4.05, p=6.4e-15!)</text>
+  <text x="608.0" y="178" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">P0_w0 Gallows p/f</text>
+  <rect x="616.0" y="169" width="76.8" height="10" rx="2" fill="#7c3aed"/>
+  <text x="697.8" y="178" class="val" style="font-size:6.8px">40.2% vs Body_w0 0.43% (OR=155.5, p=4.9e-57!)</text>
+  <text x="608.0" y="220" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">P0_w0 Same-Folio Echo</text>
+  <rect x="616.0" y="211" width="62.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="683.5" y="220" class="val" style="font-size:6.8px">32.8% vs null 26.4% (1.24x, p=0.0070!)</text>
+  <text x="482" y="276" class="val" style="font-size:7.3px;fill:#1e293b">3-Tier Herbal-A Word Hierarchy (IDF &amp; Length):</text>
+  <text x="494" y="304" class="val" style="font-size:7.2px;fill:#059669">1. P0_w0 (Para Title): IDF = 5.53b | len = 6.09 | hapax = 46.0%</text>
+  <text x="494" y="330" class="val" style="font-size:7.2px;fill:#2563eb">2. Body_w0 (Line Head): IDF = 3.88b | len = 5.06 | hapax = 17.4%</text>
+  <text x="494" y="356" class="axis" style="font-size:7.2px;fill:#64748b">3. Medial (Body Text) : IDF = 3.25b | len = 4.61 | hapax = 12.3%</text>
+  <text x="482" y="402" class="axis" style="font-size:7.1px;fill:#1e293b">• Even though 46% of P0_w0 are global hapaxes (due to tall p/f gallows),</text>
+  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#475569">  their Lev&lt;=1 stem echoes inside the SAME plant page (32.8% vs 26.4%)!</text>
+  <text x="28" y="498" class="note">v15.14.0 (Exp443-445): w0 S:ol vs green foliage q=0.028; P0_w0 titles echo in-page (p=0.007); consecutive lines anti-repeat prefixes 2.17x; 0 plaintext.</text>
+</svg>

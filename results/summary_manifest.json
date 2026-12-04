@@ -1,5 +1,5 @@
 {
-  "version": "15.13.0",
+  "version": "15.14.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -564,6 +564,10 @@
     "exp441_herbalA_start_end_r": 0.92,
     "exp441_herbalA_w0_idf": 4.244,
     "exp442_blind_even_m3_top1_pct": 48.29,
-    "exp442_blind_even_m3_top2_pct": 67.27
+    "exp442_blind_even_m3_top2_pct": 67.27,
+    "exp443_w0_sol_green_r": -0.3694,
+    "exp444_p0_hapax_pct": 45.98,
+    "exp444_p0_same_folio_echo_pct": 32.76,
+    "exp445_adj_line_same_prefix_pct": 5.46
   }
 }

@@ -1941,3 +1941,14 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **Blind Even-Folio 5-Channel Sequence Predictor (`exp442`)**: Trained strictly on Odd folios of `Q20 + Balneo` and evaluated blind on `21` Even folios (`5` channels: `PROC_QO, PROC_EDY, PROC_EY, MAT, OTHER`), every nested layer delivers significant out-of-sample cross-entropy gain: `M1 (Markov-1) > M0` (`+0.0557 b/tok, 21/21 folios, p = 4.77e-07`), `M2 (Period-2 Markov-2) > M1` (`+0.0038 b/tok, 14/21, p = 0.0323`), and `M3 (+Line-Zone) > M2` (`+0.0063 b/tok, 18/21, p = 6.53e-05`; `Top-1 = 48.29%`, `Top-2 = 67.27%`; `0` historical plaintext words claimed).
 
 ![Figure 133 — 440-Exp Milestone: Period-2 vs Real Corpora, Herbal-A Headers & Blind Predictor](../figures/fig133_exp440_442_440exp_milestone_period2_corpora_herbalA_and_predictor.svg)
+
+
+---
+
+## 131. Herbal-A `w0` Visuals, `P0_w0` Title Echo & Vertical Prefix Rotation (`exp443`–`exp445`, `Fig. 134`)
+
+- **Herbal-A `w0` Headers vs. Pharma `Lf` Labels & 16D Objective Beinecke Visuals (`exp443`)**: Herbal-A line-opening `w0` words strongly **avoid** Pharma `Lf` plant-part labels (`4.81%` vs medial `10.56%, OR = 0.428, Fisher p = 2.50e-10`), localizing Pharma `Lf` ingredients strictly to the medial body. Across `8` `w0`-only 5-dial features × `8` core Beinecke visual traits (`64` pairs, `n = 87` Scribe-1 Herbal-A folios), **`1 / 64` survives BH-FDR < 0.05**: **`w0 S:ol × green_foliage_pct` (`Spearman r = -0.3694, p = 0.00043, BH-q = 0.0275`)**.
+- **Herbal-A Paragraph-Opening `P0_w0` Titles vs. Body `w0` Headers & Same-Folio Echo (`exp444`)**: Paragraph-opening `P0_w0` words are **`45.98%` global hapaxes** vs `17.35%` for `Body_w0` (**`OR = 4.05, p = 6.44e-15`**), longer (`6.09` vs `5.06` chars, `p = 8.29e-12`), higher IDF (`5.527b` vs `3.882b`), and **`40.23%` tall `p/f` gallows** vs `0.43%` (**`OR = 155.48, p = 4.94e-57`**). Crucially, despite being `46%` global hapaxes, **`P0_w0` echoes (`Lev <= 1`) inside the rest of the SAME plant folio at `32.76%` vs cross-folio null `26.41%` (`1.24x, 1,000x perm p = 0.0070`)**.
+- **Same-Folio `w0` Header Cohesion & Vertical Prefix Anti-Repetition (`exp445`)**: Across Herbal-A plant folios (`>= 4` lines), `w0` headers on the same page share `Lev <= 1` similarity **`1.35x` above cross-folio null (`3.028%` vs `2.244%, p = 0.0010`)**, yet **consecutive adjacent lines actively avoid repeating the same prefix (`5.46%` vs within-folio shuffled null `11.84%` — `2.17x` anti-repetition)**, matching a non-repeating vertical item-field card (`0` historical plaintext words claimed).
+
+![Figure 134 — Herbal-A w0 Visuals, P0_w0 Title Echo & Vertical Prefix Rotation](../figures/fig134_exp443_445_herbalA_w0_visual_p0_echo_and_prefix_rotation.svg)
