@@ -429,6 +429,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r473 = load("exp473_unmasked_ms408_vocabulary_compression_and_zipf_vs_latin.json")
     r474 = load("exp474_unmasked_stems_herbalA_93folios_pairwise_visual_mantel_retest.json")
     r475 = load("exp475_low_green_l_ol_stems_pharma_shelf_tier_and_visual_cross_anchor.json")
+    r476 = load("exp476_dual_peeled_1852_core_stems_multilingual_typology_showdown.json")
+    r477 = load("exp477_dual_peeled_core_stems_currier_ab_cooccurrence_and_order_test.json")
+    r478 = load("exp478_145fig_milestone_top100_core_stems_unsupervised_pos_clustering.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1206,6 +1209,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp474_dual_peeled_distant_ge10_mantel_null_check", "null_result", float(r474["representations"]["Full_Dual_Peeled"]["distant_ge10_folios_mantel"]["perm_p_gt"])),
         ("exp475_pharma_lf_lol_shelf_tier_null_check", "null_result", float(r475["pharma_lf_shelf_tier_test"]["S_l_or_ol_labels"]["mw_p_two_sided"])),
         ("exp475_herbalA_body_only_ol_stems_green_null_check", "null_result", float(r475["green_foliage_body_only"]["p_value"])),
+        ("exp477_currier_ab_core_stem_freq_spearman", "positive_claim", float(r477["currier_ab_top100_jaccard"]["dual_peeled_freq_p"])),
+        ("exp477_currier_ab_line_pos_invariance_spearman", "positive_claim", float(r477["currier_ab_line_position_invariance"]["p_value"])),
+        ("exp477_currier_ab_directed_bigram_spearman", "positive_claim", float(r477["currier_ab_directed_stem_bigram_alignment"]["p_value"])),
+        ("exp478_top100_4class_blind_even_replication_spearman", "positive_claim", float(r478["blind_odd_even_4x11_cluster_replication"]["p_value"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

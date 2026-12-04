@@ -1,0 +1,81 @@
+{
+  "experiment": "Exp476",
+  "matched_N_tokens": 20000,
+  "ms408_dual_peeled_core": {
+    "n_tokens": 20000,
+    "vocab_V": 1852,
+    "mean_stem_len": 2.575,
+    "char_H1": 3.6911,
+    "char_H2": 2.4778,
+    "ttr_20k": 0.0926,
+    "zipf_alpha": 1.4751
+  },
+  "ranked_closest_benchmarks": [
+    {
+      "corpus": "Latin_Abjad_Consonantal",
+      "std_5d_dist": 2.003,
+      "n_tokens": 20000,
+      "vocab_V": 3614,
+      "mean_stem_len": 3.037,
+      "char_H1": 3.6563,
+      "char_H2": 3.1078,
+      "ttr_20k": 0.1807,
+      "zipf_alpha": 0.9239
+    },
+    {
+      "corpus": "Old_Italian_Dual_Peeled",
+      "std_5d_dist": 2.561,
+      "n_tokens": 20000,
+      "vocab_V": 3237,
+      "mean_stem_len": 3.393,
+      "char_H1": 4.135,
+      "char_H2": 3.1437,
+      "ttr_20k": 0.1618,
+      "zipf_alpha": 1.0467
+    },
+    {
+      "corpus": "Mandarin_Pinyin_Syllables",
+      "std_5d_dist": 2.81,
+      "n_tokens": 20000,
+      "vocab_V": 56,
+      "mean_stem_len": 2.434,
+      "char_H1": 3.3575,
+      "char_H2": 1.8151,
+      "ttr_20k": 0.0028,
+      "zipf_alpha": 2.4397
+    },
+    {
+      "corpus": "Latin_Celsus_Dual_Peeled",
+      "std_5d_dist": 2.971,
+      "n_tokens": 20000,
+      "vocab_V": 3374,
+      "mean_stem_len": 4.107,
+      "char_H1": 4.075,
+      "char_H2": 3.2577,
+      "ttr_20k": 0.1687,
+      "zipf_alpha": 0.8809
+    },
+    {
+      "corpus": "Old_Italian_Raw",
+      "std_5d_dist": 3.134,
+      "n_tokens": 20000,
+      "vocab_V": 4785,
+      "mean_stem_len": 4.269,
+      "char_H1": 4.0267,
+      "char_H2": 3.115,
+      "ttr_20k": 0.2392,
+      "zipf_alpha": 1.0176
+    },
+    {
+      "corpus": "Latin_Celsus_Raw",
+      "std_5d_dist": 4.269,
+      "n_tokens": 20000,
+      "vocab_V": 5338,
+      "mean_stem_len": 5.598,
+      "char_H1": 3.9898,
+      "char_H2": 3.3048,
+      "ttr_20k": 0.2669,
+      "zipf_alpha": 0.895
+    }
+  ]
+}

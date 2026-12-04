@@ -1,0 +1,102 @@
+{
+  "experiment": "Exp478",
+  "blind_odd_even_4x11_cluster_replication": {
+    "spearman_r": 0.9866,
+    "p_value": 1.096524071774982e-34
+  },
+  "silhouette_comparison_vs_latin": {
+    "MS408_top100_stems_cosine_silhouette": 0.2322,
+    "Latin_Celsus_top100_stems_cosine_silhouette": 0.2992,
+    "ratio_ms408_over_latin": 0.776
+  },
+  "discovered_4_functional_classes_blind_even": [
+    {
+      "cluster_id": 0,
+      "n_stems": 27,
+      "top8_stems": [
+        "ke",
+        "ka",
+        "ed",
+        "te",
+        "ee",
+        "lch",
+        "lke",
+        "kee"
+      ],
+      "mean_rel_pos": 0.5,
+      "w0_pct": 5.5,
+      "wLast_pct": 6.0,
+      "HerbalA_pct": 5.5,
+      "Balneo_pct": 33.8,
+      "Q20_pct": 37.4,
+      "P_qo_pct": 32.0,
+      "S_edy_pct": 34.7
+    },
+    {
+      "cluster_id": 1,
+      "n_stems": 41,
+      "top8_stems": [
+        "ai",
+        "ch",
+        "sh",
+        "ol",
+        "eo",
+        "cth",
+        "kch",
+        "tch"
+      ],
+      "mean_rel_pos": 0.49,
+      "w0_pct": 9.8,
+      "wLast_pct": 9.2,
+      "HerbalA_pct": 32.7,
+      "Balneo_pct": 15.6,
+      "Q20_pct": 23.1,
+      "P_qo_pct": 7.2,
+      "S_edy_pct": 4.1
+    },
+    {
+      "cluster_id": 2,
+      "n_stems": 17,
+      "top8_stems": [
+        "sa",
+        "y",
+        "so",
+        "sho",
+        "yke",
+        "tsh",
+        "cheo",
+        "che"
+      ],
+      "mean_rel_pos": 0.357,
+      "w0_pct": 33.5,
+      "wLast_pct": 6.8,
+      "HerbalA_pct": 28.2,
+      "Balneo_pct": 20.4,
+      "Q20_pct": 28.0,
+      "P_qo_pct": 3.4,
+      "S_edy_pct": 6.8
+    },
+    {
+      "cluster_id": 3,
+      "n_stems": 15,
+      "top8_stems": [
+        "ta",
+        "da",
+        "al",
+        "lk",
+        "dy",
+        "ra",
+        "lo",
+        "qok"
+      ],
+      "mean_rel_pos": 0.615,
+      "w0_pct": 4.9,
+      "wLast_pct": 21.7,
+      "HerbalA_pct": 14.5,
+      "Balneo_pct": 24.4,
+      "Q20_pct": 30.5,
+      "P_qo_pct": 17.2,
+      "S_edy_pct": 1.7
+    }
+  ]
+}

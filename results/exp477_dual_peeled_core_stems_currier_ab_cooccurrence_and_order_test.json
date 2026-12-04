@@ -1,0 +1,71 @@
+{
+  "experiment": "Exp477",
+  "currier_ab_top100_jaccard": {
+    "raw_words_jaccard": 0.3072,
+    "dual_peeled_stems_jaccard": 0.5038,
+    "jaccard_gain_ratio": 1.64,
+    "dual_peeled_freq_spearman_r": 0.4788,
+    "dual_peeled_freq_p": 5.5654460263664106e-09
+  },
+  "currier_ab_line_position_invariance": {
+    "n_shared_stems_ge20": 61,
+    "spearman_r": 0.7356,
+    "p_value": 1.4557709782797156e-11
+  },
+  "currier_ab_directed_stem_bigram_alignment": {
+    "n_tested_pairs_ge4_each": 180,
+    "spearman_r": 0.2056,
+    "p_value": 0.005630596257493593,
+    "sign_agreement": "91/153",
+    "top8_universal_directed_pairs": [
+      {
+        "pair": "or->al",
+        "currierA": "4-0",
+        "currierB": "8-1",
+        "mean_asym": 0.889
+      },
+      {
+        "pair": "s->ar",
+        "currierA": "8-1",
+        "currierB": "13-1",
+        "mean_asym": 0.817
+      },
+      {
+        "pair": "s->or",
+        "currierA": "7-0",
+        "currierB": "4-1",
+        "mean_asym": 0.8
+      },
+      {
+        "pair": "ka->ar",
+        "currierA": "7-0",
+        "currierB": "42-12",
+        "mean_asym": 0.778
+      },
+      {
+        "pair": "ee->cth",
+        "currierA": "6-2",
+        "currierB": "4-0",
+        "mean_asym": 0.75
+      },
+      {
+        "pair": "s->ai",
+        "currierA": "31-8",
+        "currierB": "45-3",
+        "mean_asym": 0.732
+      },
+      {
+        "pair": "to->ee",
+        "currierA": "8-1",
+        "currierB": "5-1",
+        "mean_asym": 0.722
+      },
+      {
+        "pair": "ke->do",
+        "currierA": "5-1",
+        "currierB": "6-1",
+        "mean_asym": 0.69
+      }
+    ]
+  }
+}

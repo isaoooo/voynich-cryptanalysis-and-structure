@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 145: 145-Figure Milestone — 1,852 Core-Stem 5D Multilingual Showdown (Exp476), Currier A/B Unified Stem Syntax (Exp477), and Blind 4-Class POS Discovery (Exp478)">
+  <title>Figure 145: 145-Figure Milestone — 1,852 Core-Stem 5D Multilingual Showdown (Exp476), Currier A/B Unified Stem Syntax (Exp477), and Blind 4-Class POS Discovery (Exp478)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 145 (145-Figure Milestone) — Core-Stem 5D Typology (Exp476), Unified A/B Syntax (Exp477) &amp; 4-Class POS (Exp478)</text>
+  <text x="28" y="53" class="note">MS 408 core stems (2.58 ch, H2=2.48b) sit nearest Abjad Latin (2.00) &amp; Stemmed Italian (2.56); A/B stem line-pos r=+0.736 (p=1.5e-11); 4-class POS replicates r=+0.987!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 1,852 Core Stems: 5D Distance vs 6 Corpora (Exp476)</text>
+  <text x="184.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Latin_Abjad_Consonantal</text>
+  <rect x="192.0" y="109" width="51.2" height="8" rx="2" fill="#059669"/>
+  <text x="248.2" y="118" class="val" style="font-size:6.5px">d5D=2.00 (len=3.04, H2=3.11)</text>
+  <text x="184.0" y="143" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Old_Italian_Dual_Peeled</text>
+  <rect x="192.0" y="134" width="65.4" height="8" rx="2" fill="#2563eb"/>
+  <text x="262.4" y="143" class="val" style="font-size:6.5px">d5D=2.56 (len=3.39, H2=3.14)</text>
+  <text x="184.0" y="168" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Mandarin_Pinyin_Syllables</text>
+  <rect x="192.0" y="159" width="71.8" height="8" rx="2" fill="#2563eb"/>
+  <text x="268.8" y="168" class="val" style="font-size:6.5px">d5D=2.81 (len=2.43, H2=1.82)</text>
+  <text x="184.0" y="193" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Latin_Celsus_Dual_Peeled</text>
+  <rect x="192.0" y="184" width="75.9" height="8" rx="2" fill="#94a3b8"/>
+  <text x="272.9" y="193" class="val" style="font-size:6.5px">d5D=2.97 (len=4.11, H2=3.26)</text>
+  <text x="184.0" y="218" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Old_Italian_Raw</text>
+  <rect x="192.0" y="209" width="80.1" height="8" rx="2" fill="#94a3b8"/>
+  <text x="277.1" y="218" class="val" style="font-size:6.5px">d5D=3.13 (len=4.27, H2=3.12)</text>
+  <text x="40" y="250" class="val" style="font-size:6.8px;fill:#059669">• Target MS408 Core: len=2.58ch, H1=3.69b, H2=2.48b, TTR=0.093, Zipf=1.48</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Dual-Peeling Unifies Currier A &amp; B Syntax (Exp477)</text>
+  <text x="178.0" y="332" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">A/B Top-100 Jaccard (Raw)</text>
+  <rect x="186.0" y="323" width="41.6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="232.6" y="332" class="val" style="font-size:6.6px">0.307</text>
+  <text x="178.0" y="359" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">A/B Top-100 (Dual-Peeled)</text>
+  <rect x="186.0" y="350" width="68.2" height="9" rx="2" fill="#2563eb"/>
+  <text x="259.2" y="359" class="val" style="font-size:6.6px">0.504 (1.64x!)</text>
+  <text x="178.0" y="386" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">A/B Line-Pos Invariance</text>
+  <rect x="186.0" y="377" width="99.5" height="9" rx="2" fill="#059669"/>
+  <text x="290.5" y="386" class="val" style="font-size:6.6px">r=+0.7356 (n=61, p=1.5e-11!)</text>
+  <text x="178.0" y="413" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">A/B Directed Stem Bigrams</text>
+  <rect x="186.0" y="404" width="27.8" height="9" rx="2" fill="#7c3aed"/>
+  <text x="218.8" y="413" class="val" style="font-size:6.6px">r=+0.2056 (p=0.0056!)</text>
+  <text x="40" y="454" class="axis" style="font-size:6.8px;fill:#475569">• Universal A+B pairs: s-&gt;ar (8v1/13v1), ka-&gt;ar (7v0/42v12), s-&gt;or (7v0/4v1), or-&gt;al (4v0/8v1)</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Unsupervised 4-Class POS on Top-100 Stems (Exp478)</text>
+  <text x="482" y="114" class="val" style="font-size:7.3px;fill:#059669">Blind Odd-&gt;Even 4x11 Replication: r = +0.9866 (p = 1.10e-34!)</text>
+  <text x="482" y="132" class="axis" style="font-size:6.9px;fill:#475569">Cosine Silhouette: MS408 = 0.232 vs Stemmed Latin = 0.299 (0.78x)</text>
+  <rect x="482" y="148" width="398" height="62" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="492" y="162" class="val" style="font-size:7.3px;fill:#2563eb">Class 0: Currier-B Procedural Core (n=27 stems)</text>
+  <text x="492" y="179" class="axis" style="font-size:6.7px;fill:#1e293b">pos=0.500 | w0=5.5% wLast=6.0% | HA=5.5% Bal=33.8% Q20=37.4%</text>
+  <text x="492" y="196" class="axis" style="font-size:6.8px;fill:#475569">Top stems: ke, ka, ed, te, ee, lch, lke</text>
+  <rect x="482" y="220" width="398" height="62" rx="5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
+  <text x="492" y="234" class="val" style="font-size:7.3px;fill:#059669">Class 1: Herbal-A / Botanical Core (n=41 stems)</text>
+  <text x="492" y="251" class="axis" style="font-size:6.7px;fill:#1e293b">pos=0.490 | w0=9.8% wLast=9.2% | HA=32.7% Bal=15.6% Q20=23.1%</text>
+  <text x="492" y="268" class="axis" style="font-size:6.8px;fill:#475569">Top stems: ai, ch, sh, ol, eo, cth, kch</text>
+  <rect x="482" y="292" width="398" height="62" rx="5" fill="#ffffff" stroke="#d97706" stroke-width="1.2"/>
+  <text x="492" y="306" class="val" style="font-size:7.3px;fill:#d97706">Class 2: Universal Line-Initial (w0) (n=17 stems)</text>
+  <text x="492" y="323" class="axis" style="font-size:6.7px;fill:#1e293b">pos=0.357 | w0=33.5% wLast=6.8% | HA=28.2% Bal=20.4% Q20=28.0%</text>
+  <text x="492" y="340" class="axis" style="font-size:6.8px;fill:#475569">Top stems: sa, y, so, sho, yke, tsh, cheo</text>
+  <rect x="482" y="364" width="398" height="62" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="492" y="378" class="val" style="font-size:7.3px;fill:#dc2626">Class 3: Universal Line-Final (wLast) (n=15 stems)</text>
+  <text x="492" y="395" class="axis" style="font-size:6.7px;fill:#1e293b">pos=0.615 | w0=4.9% wLast=21.7% | HA=14.5% Bal=24.4% Q20=30.5%</text>
+  <text x="492" y="412" class="axis" style="font-size:6.8px;fill:#475569">Top stems: ta, da, al, lk, dy, ra, lo</text>
+  <text x="28" y="498" class="note">v15.25.0 (145-Fig Milestone: Exp476-478): Core stems nearest Abjad Latin (d=2.00); A/B line-pos r=+0.736; 4-class POS replicates blind r=+0.9866 (p=1.1e-34); 0 plaintext.</text>
+</svg>

@@ -14061,6 +14061,76 @@ def build_fig144_exp473_475(r473: dict, r474: dict, r475: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig145_exp476_478(r476: dict, r477: dict, r478: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 145: 145-Figure Milestone — 1,852 Core-Stem 5D Multilingual Showdown (Exp476), Currier A/B Unified Stem Syntax (Exp477), and Blind 4-Class POS Discovery (Exp478)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 145 (145-Figure Milestone) — Core-Stem 5D Typology (Exp476), Unified A/B Syntax (Exp477) &amp; 4-Class POS (Exp478)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 core stems (2.58 ch, H2=2.48b) sit nearest Abjad Latin (2.00) &amp; Stemmed Italian (2.56); A/B stem line-pos r=+0.736 (p=1.5e-11); 4-class POS replicates r=+0.987!</text>')
+
+    # Panel A (Top-Left): Exp476 5D Distance from MS408_Dual_Peeled_Core
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 1,852 Core Stems: 5D Distance vs 6 Corpora (Exp476)</text>')
+    ax0 = 192.0
+    for idx, d in enumerate(r476["ranked_closest_benchmarks"][:5]):
+        yc = 114 + idx * 25
+        bw = min(max((d["std_5d_dist"] / 4.5) * 115.0, 6.0), 115.0)
+        col = "#059669" if idx == 0 else ("#2563eb" if idx <= 2 else "#94a3b8")
+        txt = f"d5D={d['std_5d_dist']:.2f} (len={d['mean_stem_len']:.2f}, H2={d['char_H2']:.2f})"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(d["corpus"])}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    m = r476["ms408_dual_peeled_core"]
+    lines.append(f'  <text x="40" y="250" class="val" style="font-size:6.8px;fill:#059669">• Target MS408 Core: len={m["mean_stem_len"]:.2f}ch, H1={m["char_H1"]:.2f}b, H2={m["char_H2"]:.2f}b, TTR={m["ttr_20k"]:.3f}, Zipf={m["zipf_alpha"]:.2f}</text>')
+
+    # Panel B (Bottom-Left): Exp477 Currier A vs Currier B Core-Stem Unification
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Dual-Peeling Unifies Currier A &amp; B Syntax (Exp477)</text>')
+    jc = r477["currier_ab_top100_jaccard"]
+    lp = r477["currier_ab_line_position_invariance"]
+    bg = r477["currier_ab_directed_stem_bigram_alignment"]
+    bx0 = 186.0
+    b_rows = [
+        ("A/B Top-100 Jaccard (Raw)", jc["raw_words_jaccard"], f"{jc['raw_words_jaccard']:.3f}", "#94a3b8"),
+        ("A/B Top-100 (Dual-Peeled)", jc["dual_peeled_stems_jaccard"], f"{jc['dual_peeled_stems_jaccard']:.3f} ({jc['jaccard_gain_ratio']:.2f}x!)", "#2563eb"),
+        ("A/B Line-Pos Invariance", lp["spearman_r"], f"r={lp['spearman_r']:+.4f} (n={lp['n_shared_stems_ge20']}, p=1.5e-11!)", "#059669"),
+        ("A/B Directed Stem Bigrams", bg["spearman_r"], f"r={bg['spearman_r']:+.4f} (p={bg['p_value']:.4f}!)", "#7c3aed"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 328 + idx * 27
+        bw = min(max((val / 0.85) * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:6.8px;fill:#475569">• Universal A+B pairs: s-&gt;ar (8v1/13v1), ka-&gt;ar (7v0/42v12), s-&gt;or (7v0/4v1), or-&gt;al (4v0/8v1)</text>')
+
+    # Panel C (Right): Exp478 4 Discovered Functional Classes (Blind Even Replication r=+0.9866!)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Unsupervised 4-Class POS on Top-100 Stems (Exp478)</text>')
+    oe = r478["blind_odd_even_4x11_cluster_replication"]
+    si = r478["silhouette_comparison_vs_latin"]
+    lines.append(f'  <text x="482" y="114" class="val" style="font-size:7.3px;fill:#059669">Blind Odd-&gt;Even 4x11 Replication: r = {oe["spearman_r"]:+.4f} (p = {oe["p_value"]:.2e}!)</text>')
+    lines.append(f'  <text x="482" y="132" class="axis" style="font-size:6.9px;fill:#475569">Cosine Silhouette: MS408 = {si["MS408_top100_stems_cosine_silhouette"]:.3f} vs Stemmed Latin = {si["Latin_Celsus_top100_stems_cosine_silhouette"]:.3f} ({si["ratio_ms408_over_latin"]:.2f}x)</text>')
+
+    cls_meta = [
+        ("Class 0: Currier-B Procedural Core", "#2563eb"),
+        ("Class 1: Herbal-A / Botanical Core", "#059669"),
+        ("Class 2: Universal Line-Initial (w0)", "#d97706"),
+        ("Class 3: Universal Line-Final (wLast)", "#dc2626"),
+    ]
+    for idx, d in enumerate(r478["discovered_4_functional_classes_blind_even"]):
+        yb = 160 + idx * 72
+        title, col = cls_meta[idx]
+        lines.append(f'  <rect x="482" y="{yb - 12}" width="398" height="62" rx="5" fill="#ffffff" stroke="{col}" stroke-width="1.2"/>')
+        lines.append(f'  <text x="492" y="{yb + 2}" class="val" style="font-size:7.3px;fill:{col}">{escape(title)} (n={d["n_stems"]} stems)</text>')
+        lines.append(f'  <text x="492" y="{yb + 19}" class="axis" style="font-size:6.7px;fill:#1e293b">pos={d["mean_rel_pos"]:.3f} | w0={d["w0_pct"]:.1f}% wLast={d["wLast_pct"]:.1f}% | HA={d["HerbalA_pct"]:.1f}% Bal={d["Balneo_pct"]:.1f}% Q20={d["Q20_pct"]:.1f}%</text>')
+        st_str = ", ".join(d["top8_stems"][:7])
+        lines.append(f'  <text x="492" y="{yb + 36}" class="axis" style="font-size:6.8px;fill:#475569">Top stems: {escape(st_str)}</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.25.0 (145-Fig Milestone: Exp476-478): Core stems nearest Abjad Latin (d=2.00); A/B line-pos r=+0.736; 4-class POS replicates blind r=+0.9866 (p=1.1e-34); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14525,6 +14595,9 @@ def generate_figures() -> list[Path]:
     r473 = json.loads((RESULTS_DIR / "exp473_unmasked_ms408_vocabulary_compression_and_zipf_vs_latin.json").read_text(encoding="utf-8"))
     r474 = json.loads((RESULTS_DIR / "exp474_unmasked_stems_herbalA_93folios_pairwise_visual_mantel_retest.json").read_text(encoding="utf-8"))
     r475 = json.loads((RESULTS_DIR / "exp475_low_green_l_ol_stems_pharma_shelf_tier_and_visual_cross_anchor.json").read_text(encoding="utf-8"))
+    r476 = json.loads((RESULTS_DIR / "exp476_dual_peeled_1852_core_stems_multilingual_typology_showdown.json").read_text(encoding="utf-8"))
+    r477 = json.loads((RESULTS_DIR / "exp477_dual_peeled_core_stems_currier_ab_cooccurrence_and_order_test.json").read_text(encoding="utf-8"))
+    r478 = json.loads((RESULTS_DIR / "exp478_145fig_milestone_top100_core_stems_unsupervised_pos_clustering.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14671,6 +14744,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig142_exp467_469_unmasked_w0_stems_compound_sol_anchor_and_wlast_ushape.svg", build_fig142_exp467_469(r467, r468, r469)),
         (FIGURES_DIR / "fig143_exp470_472_470exp_milestone_wlast_unmasking_dual_stems_and_ol_tracking.svg", build_fig143_exp470_472(r470, r471, r472)),
         (FIGURES_DIR / "fig144_exp473_475_vocab_compression_distant_mantel_and_w0_visual_lock.svg", build_fig144_exp473_475(r473, r474, r475)),
+        (FIGURES_DIR / "fig145_exp476_478_145fig_milestone_core_typology_ab_syntax_and_4class_pos.svg", build_fig145_exp476_478(r476, r477, r478)),
     ]
     written = []
     for path, content in outputs:
