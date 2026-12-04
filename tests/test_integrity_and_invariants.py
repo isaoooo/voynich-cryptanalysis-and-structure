@@ -1479,6 +1479,15 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         r304 = json.loads((ROOT / "results/exp304_semitic_templatic_vs_apriori_taxonomic_5slot_showdown.json").read_text(encoding="utf-8"))
         self.assertEqual(r304["headline_metrics"]["winner"], "A_Priori_Wilkins_5Slot_Code")
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
+        self.assertTrue((ROOT / "docs/MASTER_LEDGER_JA.md").is_file())
+        ml = json.loads((ROOT / "results/master_ledger_exp1_541.json").read_text(encoding="utf-8"))
+        self.assertEqual(ml["n_experiments_indexed"], 541)
+        self.assertEqual([e["exp_num"] for e in ml["experiments"]], list(range(1, 542)))
+        self.assertGreaterEqual(len(ml["unsolved_decipherment_walls"]), 4)
+        from check_prior_experiments import check_prior
+        m_chk = check_prior("-m continuing margin slack", wall="W4")
+        self.assertTrue(any(f["id"] == "B_FAL_01" for f in m_chk["warnings_falsified_hypotheses"]))
+        self.assertTrue(any(e["exp_id"] == "Exp65" for e in m_chk["top_matching_experiments"]))
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
         cr_path = ROOT / "src/verify_core_claims_cleanroom.py"

@@ -65,17 +65,17 @@
   <text x="614" y="234" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-l (Near Neutral)</text>
   <rect x="620" y="225" width="42.2" height="8" rx="2" fill="#94a3b8"/>
   <text x="667.2" y="234" class="val" style="font-size:6.2px;fill:#94a3b8">0.77x (9.9% vs 12.9%)</text>
-  <text x="614" y="270" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-am (Line-Margin ONLY)</text>
+  <text x="614" y="270" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-am (Continues Line-End)</text>
   <rect x="620" y="261" width="22.7" height="8" rx="2" fill="#dc2626"/>
   <text x="647.7" y="270" class="val" style="font-size:6.2px;fill:#dc2626">0.41x (7.0% vs 17.0%)</text>
-  <text x="614" y="306" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-m (Line-Margin ONLY)</text>
+  <text x="614" y="306" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-m (Continues Line-End)</text>
   <rect x="620" y="297" width="23.3" height="8" rx="2" fill="#b91c1c"/>
   <text x="648.3" y="306" class="val" style="font-size:6.2px;fill:#b91c1c">0.42x (8.7% vs 20.4%)</text>
   <line x1="482" y1="344" x2="880" y2="344" stroke="#cbd5e1" stroke-width="1"/>
   <text x="482" y="368" class="val" style="font-size:7.1px;fill:#0f172a">Para-Final vs Line-Final Dissociation (O-&gt;E r=+0.605):</text>
   <text x="482" y="392" class="axis" style="font-size:6.6px;fill:#dc2626">• -m/-am drops 2.4x at paragraph end (8.7% vs 20.4%, p=3.2e-9): it is a</text>
-  <text x="482" y="409" class="axis" style="font-size:6.6px;fill:#dc2626">  RIGHT-MARGIN LINE-WRAP marker, NOT a paragraph closer!</text>
+  <text x="482" y="409" class="axis" style="font-size:6.6px;fill:#dc2626">  CONTINUING line-end marker (not para-closer, non-crowding per Exp65)!</text>
   <text x="482" y="431" class="axis" style="font-size:6.6px;fill:#059669">• Para-final words are longer (5.46 vs 4.5 ch) &amp; boost -edy (1.86x), -in (1.71x).</text>
   <text x="482" y="453" class="axis" style="font-size:6.6px;fill:#1e293b">• Length-matched closing interior still shifts slightly (JSD=0.0153b, p=0.002).</text>
-  <text x="28" y="498" class="note">v15.46.0 (Exp539-541): Line 0 mixes framing roots + own-body topic preview across ALL words (17.3x p/f); -m is a right-margin wrap marker (0.42x at para-end); 0 plaintext.</text>
+  <text x="28" y="498" class="note">v15.46.0 (Exp539-541): Line 0 mixes framing roots + own-body topic preview across ALL words (17.3x p/f); -m marks continuing line-ends (0.42x at para-end); 0 plaintext.</text>
 </svg>

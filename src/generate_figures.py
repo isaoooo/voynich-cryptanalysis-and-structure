@@ -15731,8 +15731,8 @@ def build_fig166_exp539_541(r539: dict, r540: dict, r541: dict) -> str:
         ("-in (Para-Final UP)", ce["-in"], "#2563eb"),
         ("-y (Para-Final UP)", ce["-y"], "#7c3aed"),
         ("-l (Near Neutral)", ce["-l"], "#94a3b8"),
-        ("-am (Line-Margin ONLY)", ce["-am"], "#dc2626"),
-        ("-m (Line-Margin ONLY)", ce["-m"], "#b91c1c"),
+        ("-am (Continues Line-End)", ce["-am"], "#dc2626"),
+        ("-m (Continues Line-End)", ce["-m"], "#b91c1c"),
     ]
     for idx, (lbl, d, col) in enumerate(c_rows):
         yc = 122 + idx * 36
@@ -15744,12 +15744,12 @@ def build_fig166_exp539_541(r539: dict, r540: dict, r541: dict) -> str:
     lines.append('  <line x1="482" y1="344" x2="880" y2="344" stroke="#cbd5e1" stroke-width="1"/>')
     lines.append(f'  <text x="482" y="368" class="val" style="font-size:7.1px;fill:#0f172a">Para-Final vs Line-Final Dissociation (O-&gt;E r={pf["odd_to_even_ending_enrichment_r"]:+.3f}):</text>')
     lines.append(f'  <text x="482" y="392" class="axis" style="font-size:6.6px;fill:#dc2626">• -m/-am drops 2.4x at paragraph end (8.7% vs 20.4%, p=3.2e-9): it is a</text>')
-    lines.append('  <text x="482" y="409" class="axis" style="font-size:6.6px;fill:#dc2626">  RIGHT-MARGIN LINE-WRAP marker, NOT a paragraph closer!</text>')
+    lines.append('  <text x="482" y="409" class="axis" style="font-size:6.6px;fill:#dc2626">  CONTINUING line-end marker (not para-closer, non-crowding per Exp65)!</text>')
     lines.append(f'  <text x="482" y="431" class="axis" style="font-size:6.6px;fill:#059669">• Para-final words are longer ({pf["mean_para_final_word_chars"]} vs {pf["mean_body_line_final_word_chars"]} ch) &amp; boost -edy (1.86x), -in (1.71x).</text>')
     lm = r541["length_matched_truncation_control"]
     lines.append(f'  <text x="482" y="453" class="axis" style="font-size:6.6px;fill:#1e293b">• Length-matched closing interior still shifts slightly (JSD={lm["closing_interior_vs_length_matched_body_prefix_jsd_bits"]:.4f}b, p={lm["length_matched_perm_p"]}).</text>')
 
-    lines.append('  <text x="28" y="498" class="note">v15.46.0 (Exp539-541): Line 0 mixes framing roots + own-body topic preview across ALL words (17.3x p/f); -m is a right-margin wrap marker (0.42x at para-end); 0 plaintext.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.46.0 (Exp539-541): Line 0 mixes framing roots + own-body topic preview across ALL words (17.3x p/f); -m marks continuing line-ends (0.42x at para-end); 0 plaintext.</text>')
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
