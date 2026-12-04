@@ -15357,6 +15357,77 @@ def build_fig161_exp524_526(r524: dict, r525: dict, r526: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig162_exp527_529(r527: dict, r528: dict, r529: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 162: Section vs P0 1-Line Templates (Exp527), Herbal-A P0 Visual Null (Exp528) & Independent 1-Line Card Closure Test (Exp529)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 162 — Section vs P0 Templates (Exp527), P0 Visual Null (Exp528) &amp; Independent 1-Line Cards (Exp529)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Sections differ (3/3 p&lt;=0.014) while P0==Body (p=0.587); P0 visuals null (0/80); Independent 1-Line 97-Code Cards close wrap reset (-0.9% vs -1.5%)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp527 Section Specialization vs P0==Body
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 1-Line Template JSD: Sections vs P0=Body (Exp527)</text>')
+    s27 = r527["section_template_specialization"]
+    p27 = r527["paragraph_header_P0_vs_body"]
+    a_rows = [
+        ("Herbal-A vs Q20", s27["HerbalA_vs_Q20"]["jsd_bits"], s27["HerbalA_vs_Q20"]["perm_p_500x"], "#059669", "SIG"),
+        ("Balneo vs Q20", s27["Balneo_vs_Q20"]["jsd_bits"], s27["Balneo_vs_Q20"]["perm_p_500x"], "#2563eb", "SIG"),
+        ("Herbal-A vs Balneo", s27["HerbalA_vs_Balneo"]["jsd_bits"], s27["HerbalA_vs_Balneo"]["perm_p_500x"], "#7c3aed", "SIG"),
+        ("P0 Header vs Body", p27["jsd_bits"], p27["perm_p_500x"], "#94a3b8", "NULL"),
+    ]
+    for idx, (lbl, jsd, pv, col, tag) in enumerate(a_rows):
+        yc = 116 + idx * 32
+        bw = min(max((jsd / 0.35) * 140.0, 6.0), 140.0)
+        lines.append(f'  <text x="142" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px;fill:{col}">JSD={jsd:.3f}b (p={pv:.3f} {tag})</text>')
+    lines.append(f'  <text x="40" y="254" class="note" style="font-size:6.5px">P0 (n={p27["n_P0_even_lines"]}) uses the exact same template grammar as Body (n={p27["n_body_even_lines"]})!</text>')
+
+    # Panel B (Bottom-Left): Exp528 Herbal-A P0 Header Pure Roots vs 16D Visuals
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Herbal-A P0 Header Roots vs 16D Visuals (Exp528)</text>')
+    m28 = r528["mantel_P0_pure_roots_vs_16d_visuals"]
+    t28 = r528["trait_scan_10x8_80tests"]
+    lines.append(f'  <text x="40" y="334" class="val" style="font-size:7.2px;fill:#dc2626">Honest NULL across n={r528["n_herbalA_folios"]} Herbal-A Folios:</text>')
+    lines.append(f'  <text x="48" y="362" class="axis" style="font-size:6.9px;fill:#1e293b">• Mantel (All Pairs):      r = {m28["all_pairs_r"]:+.4f} (perm p = {m28["all_pairs_perm_p"]})</text>')
+    lines.append(f'  <text x="48" y="386" class="axis" style="font-size:6.9px;fill:#1e293b">• Mantel (Distant |df|&gt;=10): r = {m28["distant_df_ge10_r"]:+.4f} (perm p = {m28["distant_df_ge10_perm_p"]})</text>')
+    lines.append(f'  <text x="48" y="410" class="axis" style="font-size:6.9px;fill:#1e293b">• 80-Test BH-FDR Scan:     {t28["n_surviving_bh_fdr_005"]} / 80 hits (min q = {t28["min_bh_fdr_q"]})</text>')
+    lines.append('  <text x="40" y="454" class="note" style="font-size:6.6px">Confirms visual grounding stays strictly localized to w0 prefixes (Exp468/475).</text>')
+
+    # Panel C (Right): Exp529 Independent 1-Line Card Closure Test
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Independent 1-Line Card Closure Test (Exp529)</text>')
+    s29 = r529["systems"]
+    c_rows = [
+        ("MS 408 Real Voynich", s29["MS408_Real_Voynich"], "#059669", "TARGET"),
+        ("C3 97-Code 1L Cards", s29["C3_Latin_97Code_Independent_1Line_Cards"], "#2563eb", "#1 d=1.03"),
+        ("C3 97-Code Continuous", s29["C3_Latin_97Code_Continuous_Poem"], "#7c3aed", "#2 d=1.34"),
+        ("Latin Uncomp. Cards", s29["Latin_Uncompressed_Independent_Cards"], "#d97706", "#3 d=1.56"),
+        ("Timm-Schinner 2020", s29["Timm_Schinner_2020_SelfCite"], "#dc2626", "#4 d=3.80"),
+    ]
+    for idx, (lbl, d, col, tag) in enumerate(c_rows):
+        yc = 122 + idx * 54
+        wr = abs(d["line_wrap_retention_pct"])
+        bw = min(max((wr / 65.0) * 145.0, 4.0), 145.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.2px;fill:#0f172a">{lbl} [{tag}]</text>')
+        lines.append(f'  <rect x="482" y="{yc + 7}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{482 + bw + 6:.1f}" y="{yc + 15}" class="val" style="font-size:6.5px;fill:{col}">wrap={d["line_wrap_retention_pct"]:+.1f}% | cos={d["cross_domain_ctx_cos"]:.2f} | PMI={d["top25x25_pmi_r"]:+.2f}</text>')
+    lines.append('  <line x1="482" y1="398" x2="880" y2="398" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="422" class="val" style="font-size:7.2px;fill:#059669">Independent 1-Line Cards cut 3D distance by -{r529["card_vs_continuous_distance_reduction_pct"]:.1f}%!</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.7px;fill:#1e293b">Line-wrap retention drops +20.0% -&gt; -0.9%, matching MS 408 (-1.5%)!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.42.0 (Exp527-529): Sections specialize (3/3 p&lt;=0.014), P0==Body (p=0.587); P0 visuals null (0/80); Independent 1L 97-Code Cards close all 3 gates; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15872,6 +15943,9 @@ def generate_figures() -> list[Path]:
     r524 = json.loads((RESULTS_DIR / "exp524_68_pure_roots_unsupervised_family_clustering_and_replication.json").read_text(encoding="utf-8"))
     r525 = json.loads((RESULTS_DIR / "exp525_97block_1line_template_grammar_and_entropy_compression.json").read_text(encoding="utf-8"))
     r526 = json.loads((RESULTS_DIR / "exp526_cross_system_notation_showdown_stability_pmi_and_reset.json").read_text(encoding="utf-8"))
+    r527 = json.loads((RESULTS_DIR / "exp527_1line_templates_by_section_and_paragraph_header_vs_body.json").read_text(encoding="utf-8"))
+    r528 = json.loads((RESULTS_DIR / "exp528_herbalA_header_line_templates_and_roots_vs_16d_visuals.json").read_text(encoding="utf-8"))
+    r529 = json.loads((RESULTS_DIR / "exp529_independent_1line_card_latin_97code_3gate_closure_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16035,6 +16109,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig159_exp519_520_520exp_milestone_blind_qap_and_3matches_vs_3walls.svg", build_fig159_exp519_520(r519, r520)),
         (FIGURES_DIR / "fig160_exp521_523_160fig_milestone_compression_homonymy_and_qap_roles.svg", build_fig160_exp521_523(r521, r522, r523)),
         (FIGURES_DIR / "fig161_exp524_526_68root_continuum_1line_templates_and_6system_showdown.svg", build_fig161_exp524_526(r524, r525, r526)),
+        (FIGURES_DIR / "fig162_exp527_529_section_p0_templates_visual_null_and_1line_cards.svg", build_fig162_exp527_529(r527, r528, r529)),
     ]
     written = []
     for path, content in outputs:

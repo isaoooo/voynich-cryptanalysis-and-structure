@@ -477,6 +477,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r523 = load("exp523_160fig_milestone_top25_qap_matched_pairs_role_anatomy.json")
     r524 = load("exp524_68_pure_roots_unsupervised_family_clustering_and_replication.json")
     r525 = load("exp525_97block_1line_template_grammar_and_entropy_compression.json")
+    r527 = load("exp527_1line_templates_by_section_and_paragraph_header_vs_body.json")
+    r528 = load("exp528_herbalA_header_line_templates_and_roots_vs_16d_visuals.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1335,6 +1337,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp524_68roots_k5_blind_even_cohesion_null_check", "null_result", float(r524["blind_even_family_cohesion"]["perm_p_1000x"])),
         ("exp525_1line_top50_templates_odd_even_spearman", "positive_claim", float(r525["blind_odd_even_top50_template_p"])),
         ("exp525_1line_template_entropy_compression_perm", "positive_claim", float(r525["entropy_perm_p_200x"])),
+        ("exp527_section_1line_template_herbal_q20_jsd_perm", "positive_claim", float(r527["section_template_specialization"]["HerbalA_vs_Q20"]["perm_p_500x"])),
+        ("exp527_section_1line_template_herbal_balneo_jsd_perm", "positive_claim", float(r527["section_template_specialization"]["HerbalA_vs_Balneo"]["perm_p_500x"])),
+        ("exp527_p0_vs_body_1line_template_jsd_null_check", "null_result", float(r527["paragraph_header_P0_vs_body"]["perm_p_500x"])),
+        ("exp528_herbalA_p0_roots_visual_distant_mantel_null_check", "null_result", float(r528["mantel_P0_pure_roots_vs_16d_visuals"]["distant_df_ge10_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

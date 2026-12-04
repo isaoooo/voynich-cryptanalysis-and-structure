@@ -1,0 +1,49 @@
+{
+  "experiment": "Exp529",
+  "systems": {
+    "MS408_Real_Voynich": {
+      "cross_domain_ctx_cos": 0.4171,
+      "top25x25_pmi_r": 0.5353,
+      "line_wrap_retention_pct": -1.52
+    },
+    "C3_Latin_97Code_Independent_1Line_Cards": {
+      "cross_domain_ctx_cos": 0.5765,
+      "top25x25_pmi_r": 0.477,
+      "line_wrap_retention_pct": -0.9
+    },
+    "C3_Latin_97Code_Continuous_Poem": {
+      "cross_domain_ctx_cos": 0.5765,
+      "top25x25_pmi_r": 0.477,
+      "line_wrap_retention_pct": 19.98
+    },
+    "Latin_Uncompressed_Independent_Cards": {
+      "cross_domain_ctx_cos": 0.1393,
+      "top25x25_pmi_r": 0.5653,
+      "line_wrap_retention_pct": -3.11
+    },
+    "Timm_Schinner_2020_SelfCite": {
+      "cross_domain_ctx_cos": 0.2149,
+      "top25x25_pmi_r": 0.2559,
+      "line_wrap_retention_pct": 63.28
+    }
+  },
+  "ranked_closest_to_ms408": [
+    {
+      "system": "C3_Latin_97Code_Independent_1Line_Cards",
+      "dist_3d": 1.032
+    },
+    {
+      "system": "C3_Latin_97Code_Continuous_Poem",
+      "dist_3d": 1.336
+    },
+    {
+      "system": "Latin_Uncompressed_Independent_Cards",
+      "dist_3d": 1.561
+    },
+    {
+      "system": "Timm_Schinner_2020_SelfCite",
+      "dist_3d": 3.796
+    }
+  ],
+  "card_vs_continuous_distance_reduction_pct": 22.8
+}

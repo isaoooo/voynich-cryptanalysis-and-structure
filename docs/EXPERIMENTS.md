@@ -2309,3 +2309,18 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Beats `#2 Latin_Uncompressed` (`1.196`), `#3 Formal_1Line_97Code` (`2.227`, too rigid), `#4 Timm_Schinner_2020` (`2.362`, too loose), and `#5 Real_Python_Code` (`3.585`). Zero historical plaintext words claimed.
 
 ![Figure 161 — 68-Root Continuum Check, 1-Line Canonical Templates & 6-System 3-Gate Notation Showdown](../figures/fig161_exp524_526_68root_continuum_1line_templates_and_6system_showdown.svg)
+
+
+---
+
+## 159. Section vs `P0` 1-Line Templates, Herbal-A `P0` Visual Null & Independent 1-Line Card Closure (`exp527`–`exp529`, `Fig. 162`, `v15.42.0`)
+
+- **`exp527_1line_templates_by_section_and_paragraph_header_vs_body.py`**: Compares Blind Even 1-line `E/M/L` templates across sections and between paragraph-start (`P0`, `n = 340`) vs body (`n = 1,510`) lines.
+  - **3/3 Section Specialization**: `Herbal-A vs Q20` (`JSD = 0.2914b, p = 0.0020`), `Balneo vs Q20` (`0.2565b, p = 0.0140`), `Herbal-A vs Balneo` (`0.2264b, p = 0.0020`).
+  - **`P0 == Body` (Equal 1-Line Records)**: `JSD = 0.1851b (p = 0.5868` NULL), `E`-start `35.3% vs 38.3% (p = 0.322)`, `L`-end `30.3% vs 31.8% (p = 0.606)`.
+- **`exp528_herbalA_header_line_templates_and_roots_vs_16d_visuals.py`**: Tests Herbal-A `P0` header-line pure-68 roots (`n = 82` folios) against 16D botanical visual descriptors.
+  - Honest **NULL**: Mantel all `r = +0.0115 (p = 0.218)`, distant `|df| >= 10` `r = +0.0222 (p = 0.172)`, `0 / 80` BH-FDR `< 0.05` (`min q = 0.482`) — confirming visual grounding stays strictly on `w0` prefixes (`Exp468`/`Exp475`).
+- **`exp529_independent_1line_card_latin_97code_3gate_closure_test.py`**: Formats authentic `C3 97-Code Latin Notation` as **independent 1-line cards** (100% intact within-line Latin word order, independent across lines):
+  - Cuts 3D distance to MS 408 by **`-22.8%` (`1.336 -> 1.032`)** and closes the final gap (`line_wrap_retention`: `+19.98% -> -0.90%`, matching MS 408 `-1.52%`), outperforming Continuous Poem (`1.336`), Uncompressed Latin Cards (`1.561`), and Timm-Schinner (`3.796`). Zero historical plaintext words claimed.
+
+![Figure 162 — Section vs P0 1-Line Templates, Herbal-A P0 Visual Null & Independent 1-Line Card Closure](../figures/fig162_exp527_529_section_p0_templates_visual_null_and_1line_cards.svg)

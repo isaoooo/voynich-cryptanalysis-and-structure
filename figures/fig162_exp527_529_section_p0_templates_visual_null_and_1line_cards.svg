@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 162: Section vs P0 1-Line Templates (Exp527), Herbal-A P0 Visual Null (Exp528) &amp; Independent 1-Line Card Closure Test (Exp529)">
+  <title>Figure 162: Section vs P0 1-Line Templates (Exp527), Herbal-A P0 Visual Null (Exp528) &amp; Independent 1-Line Card Closure Test (Exp529)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 162 — Section vs P0 Templates (Exp527), P0 Visual Null (Exp528) &amp; Independent 1-Line Cards (Exp529)</text>
+  <text x="28" y="51" class="note">Sections differ (3/3 p&lt;=0.014) while P0==Body (p=0.587); P0 visuals null (0/80); Independent 1-Line 97-Code Cards close wrap reset (-0.9% vs -1.5%)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 1-Line Template JSD: Sections vs P0=Body (Exp527)</text>
+  <text x="142" y="120" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Herbal-A vs Q20</text>
+  <rect x="148" y="111" width="116.6" height="9" rx="2" fill="#059669"/>
+  <text x="270.6" y="120" class="val" style="font-size:6.5px;fill:#059669">JSD=0.291b (p=0.002 SIG)</text>
+  <text x="142" y="152" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Balneo vs Q20</text>
+  <rect x="148" y="143" width="102.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="256.6" y="152" class="val" style="font-size:6.5px;fill:#2563eb">JSD=0.257b (p=0.014 SIG)</text>
+  <text x="142" y="184" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Herbal-A vs Balneo</text>
+  <rect x="148" y="175" width="90.6" height="9" rx="2" fill="#7c3aed"/>
+  <text x="244.6" y="184" class="val" style="font-size:6.5px;fill:#7c3aed">JSD=0.226b (p=0.002 SIG)</text>
+  <text x="142" y="216" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">P0 Header vs Body</text>
+  <rect x="148" y="207" width="74.0" height="9" rx="2" fill="#94a3b8"/>
+  <text x="228.0" y="216" class="val" style="font-size:6.5px;fill:#94a3b8">JSD=0.185b (p=0.587 NULL)</text>
+  <text x="40" y="254" class="note" style="font-size:6.5px">P0 (n=340) uses the exact same template grammar as Body (n=1510)!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Herbal-A P0 Header Roots vs 16D Visuals (Exp528)</text>
+  <text x="40" y="334" class="val" style="font-size:7.2px;fill:#dc2626">Honest NULL across n=82 Herbal-A Folios:</text>
+  <text x="48" y="362" class="axis" style="font-size:6.9px;fill:#1e293b">• Mantel (All Pairs):      r = +0.0115 (perm p = 0.2176)</text>
+  <text x="48" y="386" class="axis" style="font-size:6.9px;fill:#1e293b">• Mantel (Distant |df|&gt;=10): r = +0.0222 (perm p = 0.1717)</text>
+  <text x="48" y="410" class="axis" style="font-size:6.9px;fill:#1e293b">• 80-Test BH-FDR Scan:     0 / 80 hits (min q = 0.4817)</text>
+  <text x="40" y="454" class="note" style="font-size:6.6px">Confirms visual grounding stays strictly localized to w0 prefixes (Exp468/475).</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Independent 1-Line Card Closure Test (Exp529)</text>
+  <text x="482" y="122" class="val" style="font-size:7.2px;fill:#0f172a">MS 408 Real Voynich [TARGET]</text>
+  <rect x="482" y="129" width="4.0" height="9" rx="2" fill="#059669"/>
+  <text x="492.0" y="137" class="val" style="font-size:6.5px;fill:#059669">wrap=-1.5% | cos=0.42 | PMI=+0.54</text>
+  <text x="482" y="176" class="val" style="font-size:7.2px;fill:#0f172a">C3 97-Code 1L Cards [#1 d=1.03]</text>
+  <rect x="482" y="183" width="4.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="492.0" y="191" class="val" style="font-size:6.5px;fill:#2563eb">wrap=-0.9% | cos=0.58 | PMI=+0.48</text>
+  <text x="482" y="230" class="val" style="font-size:7.2px;fill:#0f172a">C3 97-Code Continuous [#2 d=1.34]</text>
+  <rect x="482" y="237" width="44.6" height="9" rx="2" fill="#7c3aed"/>
+  <text x="532.6" y="245" class="val" style="font-size:6.5px;fill:#7c3aed">wrap=+20.0% | cos=0.58 | PMI=+0.48</text>
+  <text x="482" y="284" class="val" style="font-size:7.2px;fill:#0f172a">Latin Uncomp. Cards [#3 d=1.56]</text>
+  <rect x="482" y="291" width="6.9" height="9" rx="2" fill="#d97706"/>
+  <text x="494.9" y="299" class="val" style="font-size:6.5px;fill:#d97706">wrap=-3.1% | cos=0.14 | PMI=+0.57</text>
+  <text x="482" y="338" class="val" style="font-size:7.2px;fill:#0f172a">Timm-Schinner 2020 [#4 d=3.80]</text>
+  <rect x="482" y="345" width="141.2" height="9" rx="2" fill="#dc2626"/>
+  <text x="629.2" y="353" class="val" style="font-size:6.5px;fill:#dc2626">wrap=+63.3% | cos=0.21 | PMI=+0.26</text>
+  <line x1="482" y1="398" x2="880" y2="398" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="422" class="val" style="font-size:7.2px;fill:#059669">Independent 1-Line Cards cut 3D distance by -22.8%!</text>
+  <text x="482" y="446" class="axis" style="font-size:6.7px;fill:#1e293b">Line-wrap retention drops +20.0% -&gt; -0.9%, matching MS 408 (-1.5%)!</text>
+  <text x="28" y="498" class="note">v15.42.0 (Exp527-529): Sections specialize (3/3 p&lt;=0.014), P0==Body (p=0.587); P0 visuals null (0/80); Independent 1L 97-Code Cards close all 3 gates; 0 plaintext.</text>
+</svg>

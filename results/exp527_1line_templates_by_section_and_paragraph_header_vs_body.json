@@ -1,0 +1,82 @@
+{
+  "experiment": "Exp527",
+  "section_template_specialization": {
+    "HerbalA_vs_Q20": {
+      "jsd_bits": 0.2914,
+      "perm_p_500x": 0.002
+    },
+    "Balneo_vs_Q20": {
+      "jsd_bits": 0.2565,
+      "perm_p_500x": 0.014
+    },
+    "HerbalA_vs_Balneo": {
+      "jsd_bits": 0.2264,
+      "perm_p_500x": 0.002
+    },
+    "by_section": {
+      "Herbal_A": {
+        "n_even_lines": 477,
+        "top3_templates": [
+          {
+            "template": "E-M",
+            "pct": 10.3
+          },
+          {
+            "template": "M-E-M",
+            "pct": 10.1
+          },
+          {
+            "template": "M",
+            "pct": 9.9
+          }
+        ]
+      },
+      "Balneo": {
+        "n_even_lines": 383,
+        "top3_templates": [
+          {
+            "template": "M",
+            "pct": 8.9
+          },
+          {
+            "template": "M-L-M",
+            "pct": 6.8
+          },
+          {
+            "template": "M-E-M",
+            "pct": 6.0
+          }
+        ]
+      },
+      "Q20": {
+        "n_even_lines": 499,
+        "top3_templates": [
+          {
+            "template": "M-E-M",
+            "pct": 4.8
+          },
+          {
+            "template": "E-M-E-M",
+            "pct": 4.2
+          },
+          {
+            "template": "M-L-M",
+            "pct": 4.2
+          }
+        ]
+      }
+    }
+  },
+  "paragraph_header_P0_vs_body": {
+    "n_P0_even_lines": 340,
+    "n_body_even_lines": 1510,
+    "jsd_bits": 0.1851,
+    "perm_p_500x": 0.5868,
+    "P0_E_start_pct": 35.29,
+    "body_E_start_pct": 38.28,
+    "fisher_p_E_start": 0.32206,
+    "P0_L_end_pct": 30.29,
+    "body_L_end_pct": 31.79,
+    "fisher_p_L_end": 0.60592
+  }
+}

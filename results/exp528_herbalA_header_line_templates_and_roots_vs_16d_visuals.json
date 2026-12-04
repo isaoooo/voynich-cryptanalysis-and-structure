@@ -1,0 +1,38 @@
+{
+  "experiment": "Exp528",
+  "n_herbalA_folios": 82,
+  "mantel_P0_pure_roots_vs_16d_visuals": {
+    "all_pairs_r": 0.0115,
+    "all_pairs_perm_p": 0.2176,
+    "distant_df_ge10_r": 0.0222,
+    "distant_df_ge10_perm_p": 0.1717
+  },
+  "trait_scan_10x8_80tests": {
+    "n_tests": 80,
+    "n_surviving_bh_fdr_005": 0,
+    "min_bh_fdr_q": 0.4817,
+    "top3_pairs": [
+      {
+        "root": "sh",
+        "visual_trait": "blue_pigment_pct",
+        "spearman_r": -0.2043,
+        "raw_p": 0.06565,
+        "bh_fdr_q": 0.4817
+      },
+      {
+        "root": "ch",
+        "visual_trait": "bot_root_paint_pct",
+        "spearman_r": -0.2038,
+        "raw_p": 0.06623,
+        "bh_fdr_q": 0.4817
+      },
+      {
+        "root": "ch",
+        "visual_trait": "leaf_edge_serration_ratio",
+        "spearman_r": 0.2118,
+        "raw_p": 0.05608,
+        "bh_fdr_q": 0.4817
+      }
+    ]
+  }
+}

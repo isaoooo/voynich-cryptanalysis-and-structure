@@ -542,6 +542,9 @@ from exp523_160fig_milestone_top25_qap_matched_pairs_role_anatomy import run_exp
 from exp524_68_pure_roots_unsupervised_family_clustering_and_replication import run_exp524
 from exp525_97block_1line_template_grammar_and_entropy_compression import run_exp525
 from exp526_cross_system_notation_showdown_stability_pmi_and_reset import run_exp526
+from exp527_1line_templates_by_section_and_paragraph_header_vs_body import run_exp527
+from exp528_herbalA_header_line_templates_and_roots_vs_16d_visuals import run_exp528
+from exp529_independent_1line_card_latin_97code_3gate_closure_test import run_exp529
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -551,7 +554,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.41.0 — 526 Experiments, 161 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.42.0 — 529 Experiments, 162 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1095,6 +1098,9 @@ def main():
     r524 = run_exp524()
     r525 = run_exp525()
     r526 = run_exp526()
+    r527 = run_exp527()
+    r528 = run_exp528()
+    r529 = run_exp529()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1111,7 +1117,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.41.0",
+        "version": "15.42.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1821,6 +1827,10 @@ def main():
             "exp525_1line_top50_templates_r": r525["blind_odd_even_top50_template_r"],
             "exp525_forward_E_to_L_ratio": r525["forward_E_to_L_vs_reverse_L_to_E"]["ratio_fwd_over_rev"],
             "exp526_c3_latin_97code_dist3d": r526["ranked_closest_to_ms408"][0]["dist_3d"],
+            "exp527_section_hq_template_jsd": r527["section_template_specialization"]["HerbalA_vs_Q20"]["jsd_bits"],
+            "exp527_p0_vs_body_template_p": r527["paragraph_header_P0_vs_body"]["perm_p_500x"],
+            "exp528_herbalA_p0_visual_hits": r528["trait_scan_10x8_80tests"]["n_surviving_bh_fdr_005"],
+            "exp529_1line_cards_dist_red_pct": r529["card_vs_continuous_distance_reduction_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
