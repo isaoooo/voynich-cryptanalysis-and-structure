@@ -1,0 +1,90 @@
+{
+  "experiment": "Exp434",
+  "ms408_currierB_4channels": {
+    "PROC_QO": {
+      "n_tokens_total": 3864,
+      "n_unique_types_total": 509,
+      "ttr_at_500_mean": 0.2755,
+      "ttr_at_500_sd": 0.0143,
+      "entropy_bits_500_mean": 5.827,
+      "folio_mi_bits_500_mean": 3.1599,
+      "mean_token_idf_bits": 2.037
+    },
+    "PROC_EDY": {
+      "n_tokens_total": 2915,
+      "n_unique_types_total": 316,
+      "ttr_at_500_mean": 0.2219,
+      "ttr_at_500_sd": 0.0127,
+      "entropy_bits_500_mean": 5.276,
+      "folio_mi_bits_500_mean": 2.781,
+      "mean_token_idf_bits": 1.766
+    },
+    "PROC_EY": {
+      "n_tokens_total": 2055,
+      "n_unique_types_total": 381,
+      "ttr_at_500_mean": 0.2808,
+      "ttr_at_500_sd": 0.0157,
+      "entropy_bits_500_mean": 5.763,
+      "folio_mi_bits_500_mean": 3.1377,
+      "mean_token_idf_bits": 2.515
+    },
+    "MAT": {
+      "n_tokens_total": 2140,
+      "n_unique_types_total": 548,
+      "ttr_at_500_mean": 0.3717,
+      "ttr_at_500_sd": 0.0171,
+      "entropy_bits_500_mean": 6.599,
+      "folio_mi_bits_500_mean": 3.6996,
+      "mean_token_idf_bits": 3.202
+    }
+  },
+  "ms408_openness_ranking_most_to_least_open": [
+    "MAT",
+    "PROC_EY",
+    "PROC_QO",
+    "PROC_EDY"
+  ],
+  "ms408_pairwise_ttr500_mw_p": {
+    "MAT_vs_PROC_QO": 4.444e-67,
+    "PROC_QO_vs_PROC_EDY": 2.047e-66,
+    "PROC_EY_vs_PROC_EDY": 1.092e-66
+  },
+  "apicius_latin_positive_control": {
+    "LAT_PREP_CONJ": {
+      "n_tokens_total": 653,
+      "n_unique_types_total": 23,
+      "ttr_at_500_mean": 0.044,
+      "ttr_at_500_sd": 0.0019,
+      "entropy_bits_500_mean": 3.129,
+      "folio_mi_bits_500_mean": 0.9907,
+      "mean_token_idf_bits": 0.58
+    },
+    "LAT_VERB_IMP": {
+      "n_tokens_total": 240,
+      "n_unique_types_total": 70,
+      "ttr_at_500_mean": 0.2217,
+      "ttr_at_500_sd": 0.0131,
+      "entropy_bits_500_mean": 4.856,
+      "folio_mi_bits_500_mean": 2.7102,
+      "mean_token_idf_bits": 2.534
+    },
+    "LAT_MOD_ADV": {
+      "n_tokens_total": 141,
+      "n_unique_types_total": 18,
+      "ttr_at_500_mean": 0.1072,
+      "ttr_at_500_sd": 0.0092,
+      "entropy_bits_500_mean": 3.113,
+      "folio_mi_bits_500_mean": 2.0683,
+      "mean_token_idf_bits": 1.981
+    },
+    "LAT_NOUN_ING": {
+      "n_tokens_total": 2090,
+      "n_unique_types_total": 1056,
+      "ttr_at_500_mean": 0.6573,
+      "ttr_at_500_sd": 0.0185,
+      "entropy_bits_500_mean": 8.042,
+      "folio_mi_bits_500_mean": 4.2906,
+      "mean_token_idf_bits": 3.662
+    }
+  }
+}

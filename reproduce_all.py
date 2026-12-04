@@ -449,6 +449,9 @@ from exp430_pharma_same_shelf_lf_cooccurrence_on_herbal_folios import run_exp430
 from exp431_q20_other_channel_post_qo_grammar_dissection import run_exp431
 from exp432_currier_b_cross_section_microsyntax_q20_balneo_herbalb import run_exp432
 from exp433_q20_microsyntax_vs_medieval_latin_apicius_word_order import run_exp433
+from exp434_qo_vs_edy_vs_mat_lexical_openness_and_folio_specificity import run_exp434
+from exp435_qo_vs_edy_topic_transfer_balneo_vs_q20_cross_section import run_exp435
+from exp436_q20_line_clause_repetition_list_vs_prose_vs_latin import run_exp436
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -458,7 +461,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.10.0 — 433 Experiments, 130 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.11.0 — 436 Experiments, 131 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -909,6 +912,9 @@ def main():
     r431 = run_exp431()
     r432 = run_exp432()
     r433 = run_exp433()
+    r434 = run_exp434()
+    r435 = run_exp435()
+    r436 = run_exp436()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -925,7 +931,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.10.0",
+        "version": "15.11.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1475,6 +1481,12 @@ def main():
             "exp432_q20_vs_balneo_4x4_r": r432["cross_section_4x4_alignment"]["Q20_vs_Balneo"]["spearman_r"],
             "exp433_apicius_best24_r": r433["best_of_24_bijections"]["spearman_r"],
             "exp433_apicius_sov_r": r433["pre_registered_SOV_mapping_score"]["spearman_r"],
+            "exp434_mat_ttr500": r434["ms408_currierB_4channels"]["MAT"]["ttr_at_500_mean"],
+            "exp434_edy_ttr500": r434["ms408_currierB_4channels"]["PROC_EDY"]["ttr_at_500_mean"],
+            "exp435_mat_jsd400_bits": r435["channels"]["MAT"]["matched_jsd_400_bits_mean"],
+            "exp435_mat_lofo_auroc": r435["channels"]["MAT"]["lofo_balneo_vs_q20_auroc"],
+            "exp436_q20_edy_lag2_lift": r436["Q20_S_edy"]["lag1_to_4_lift"][1],
+            "exp436_balneo_edy_cv": r436["Balneo_S_edy"]["gap_cv"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

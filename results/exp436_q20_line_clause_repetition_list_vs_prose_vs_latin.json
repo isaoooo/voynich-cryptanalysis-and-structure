@@ -1,0 +1,147 @@
+{
+  "experiment": "Exp436",
+  "Q20_P_qo": {
+    "rate": 0.1647,
+    "mean_gap": 2.354,
+    "gap_cv": 0.7141,
+    "lag1_to_4_lift": [
+      1.427,
+      1.474,
+      1.242,
+      1.081
+    ],
+    "null_gap_cv": 0.7013,
+    "cv_perm_p_gt_clustered": 0.2028,
+    "cv_perm_p_lt_rhythmic": 0.8012,
+    "lag1_null_lift": 1.143,
+    "lag1_perm_p_gt": 0.001,
+    "lag2_null_lift": 1.142,
+    "lag2_perm_p_gt": 0.001
+  },
+  "Q20_S_edy": {
+    "rate": 0.1092,
+    "mean_gap": 2.898,
+    "gap_cv": 0.6539,
+    "lag1_to_4_lift": [
+      1.14,
+      1.442,
+      1.288,
+      1.189
+    ],
+    "null_gap_cv": 0.684,
+    "cv_perm_p_gt_clustered": 0.9371,
+    "cv_perm_p_lt_rhythmic": 0.0669,
+    "lag1_null_lift": 1.168,
+    "lag1_perm_p_gt": 0.6454,
+    "lag2_null_lift": 1.16,
+    "lag2_perm_p_gt": 0.001
+  },
+  "Q20_MAT": {
+    "rate": 0.1323,
+    "mean_gap": 3.216,
+    "gap_cv": 0.7331,
+    "lag1_to_4_lift": [
+      1.193,
+      1.084,
+      1.069,
+      0.96
+    ],
+    "null_gap_cv": 0.7025,
+    "cv_perm_p_gt_clustered": 0.04,
+    "cv_perm_p_lt_rhythmic": 0.961,
+    "lag1_null_lift": 1.123,
+    "lag1_perm_p_gt": 0.1389,
+    "lag2_null_lift": 1.127,
+    "lag2_perm_p_gt": 0.7383
+  },
+  "Balneo_P_qo": {
+    "rate": 0.2218,
+    "mean_gap": 2.392,
+    "gap_cv": 0.7125,
+    "lag1_to_4_lift": [
+      1.088,
+      1.224,
+      1.044,
+      1.095
+    ],
+    "null_gap_cv": 0.696,
+    "cv_perm_p_gt_clustered": 0.1588,
+    "cv_perm_p_lt_rhythmic": 0.8422,
+    "lag1_null_lift": 1.074,
+    "lag1_perm_p_gt": 0.3856,
+    "lag2_null_lift": 1.063,
+    "lag2_perm_p_gt": 0.001
+  },
+  "Balneo_S_edy": {
+    "rate": 0.177,
+    "mean_gap": 2.64,
+    "gap_cv": 0.6216,
+    "lag1_to_4_lift": [
+      0.879,
+      1.247,
+      1.2,
+      1.178
+    ],
+    "null_gap_cv": 0.6901,
+    "cv_perm_p_gt_clustered": 1.0,
+    "cv_perm_p_lt_rhythmic": 0.001,
+    "lag1_null_lift": 1.067,
+    "lag1_perm_p_gt": 0.999,
+    "lag2_null_lift": 1.056,
+    "lag2_perm_p_gt": 0.002
+  },
+  "Apicius_NOUN": {
+    "rate": 0.6308,
+    "mean_gap": 1.494,
+    "gap_cv": 0.5182,
+    "lag1_to_4_lift": [
+      0.951,
+      0.988,
+      1.022,
+      0.992
+    ],
+    "null_gap_cv": 0.5515,
+    "cv_perm_p_gt_clustered": 0.995,
+    "cv_perm_p_lt_rhythmic": 0.006,
+    "lag1_null_lift": 0.993,
+    "lag1_perm_p_gt": 1.0,
+    "lag2_null_lift": 0.993,
+    "lag2_perm_p_gt": 0.6643
+  },
+  "Apicius_VERB": {
+    "rate": 0.0719,
+    "mean_gap": 3.449,
+    "gap_cv": 0.5574,
+    "lag1_to_4_lift": [
+      0.779,
+      0.95,
+      1.169,
+      1.363
+    ],
+    "null_gap_cv": 0.6268,
+    "cv_perm_p_gt_clustered": 0.9471,
+    "cv_perm_p_lt_rhythmic": 0.0549,
+    "lag1_null_lift": 1.078,
+    "lag1_perm_p_gt": 0.9331,
+    "lag2_null_lift": 1.091,
+    "lag2_perm_p_gt": 0.7642
+  },
+  "Apicius_PREP": {
+    "rate": 0.197,
+    "mean_gap": 3.203,
+    "gap_cv": 0.5218,
+    "lag1_to_4_lift": [
+      0.372,
+      1.022,
+      1.046,
+      0.934
+    ],
+    "null_gap_cv": 0.6494,
+    "cv_perm_p_gt_clustered": 1.0,
+    "cv_perm_p_lt_rhythmic": 0.001,
+    "lag1_null_lift": 0.9,
+    "lag1_perm_p_gt": 1.0,
+    "lag2_null_lift": 0.899,
+    "lag2_perm_p_gt": 0.0599
+  }
+}

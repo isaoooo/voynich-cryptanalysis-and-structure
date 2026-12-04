@@ -1,0 +1,100 @@
+{
+  "experiment": "Exp435",
+  "topic_sensitivity_ranking_by_matched_jsd": [
+    "MAT",
+    "PROC_EY",
+    "PROC_QO",
+    "PROC_EDY"
+  ],
+  "top_vs_bottom_jsd_mw_p": 4.831e-67,
+  "channels": {
+    "PROC_QO": {
+      "n_balneo_tokens": 1493,
+      "n_q20_tokens": 1771,
+      "matched_jsd_400_bits_mean": 0.3177,
+      "matched_jsd_400_bits_sd": 0.0212,
+      "lofo_n_folios": 43,
+      "lofo_balneo_vs_q20_auroc": 0.9717,
+      "lofo_balneo_vs_q20_acc_pct": 86.0,
+      "lofo_mw_p": 1.352e-07,
+      "top4_balneo_words": [
+        "qolchedy",
+        "qoly",
+        "qolkain",
+        "qolky"
+      ],
+      "top4_q20_words": [
+        "qodaiin",
+        "qoeey",
+        "qokechy",
+        "qokeeody"
+      ]
+    },
+    "PROC_EDY": {
+      "n_balneo_tokens": 1207,
+      "n_q20_tokens": 1183,
+      "matched_jsd_400_bits_mean": 0.2631,
+      "matched_jsd_400_bits_sd": 0.0199,
+      "lofo_n_folios": 43,
+      "lofo_balneo_vs_q20_auroc": 0.9522,
+      "lofo_balneo_vs_q20_acc_pct": 83.7,
+      "lofo_mw_p": 4.361e-07,
+      "top4_balneo_words": [
+        "rshedy",
+        "shckhedy",
+        "salchedy",
+        "rsheedy"
+      ],
+      "top4_q20_words": [
+        "ytchedy",
+        "olkchedy",
+        "ypchedy",
+        "lkshedy"
+      ]
+    },
+    "PROC_EY": {
+      "n_balneo_tokens": 630,
+      "n_q20_tokens": 1070,
+      "matched_jsd_400_bits_mean": 0.32,
+      "matched_jsd_400_bits_sd": 0.0219,
+      "lofo_n_folios": 43,
+      "lofo_balneo_vs_q20_auroc": 0.95,
+      "lofo_balneo_vs_q20_acc_pct": 86.0,
+      "lofo_mw_p": 4.953e-07,
+      "top4_balneo_words": [
+        "rchey",
+        "solkeey",
+        "solchey",
+        "orchey"
+      ],
+      "top4_q20_words": [
+        "oteeey",
+        "keeey",
+        "lkeeey",
+        "cheeey"
+      ]
+    },
+    "MAT": {
+      "n_balneo_tokens": 281,
+      "n_q20_tokens": 1433,
+      "matched_jsd_400_bits_mean": 0.5973,
+      "matched_jsd_400_bits_sd": 0.028,
+      "lofo_n_folios": 43,
+      "lofo_balneo_vs_q20_auroc": 1.0,
+      "lofo_balneo_vs_q20_acc_pct": 100.0,
+      "lofo_mw_p": 2.295e-08,
+      "top4_balneo_words": [
+        "ytal",
+        "tchal",
+        "sheckhal",
+        "cthal"
+      ],
+      "top4_q20_words": [
+        "okaiin",
+        "y",
+        "ain",
+        "dar"
+      ]
+    }
+  }
+}

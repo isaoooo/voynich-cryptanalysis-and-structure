@@ -12955,6 +12955,78 @@ def build_fig130_exp431_433(r431: dict, r432: dict, r433: dict) -> str:
 
     lines.append('  <text x="28" y="498" class="note">v15.10.0 (130-Fig Milestone): Q20 &amp; Balneo share identical 4x4 micro-syntax (r=+0.927, p=2.6e-7); naive Latin SOV rejected (r=+0.10); 0 plaintext words.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig131_exp434_436(r434: dict, r435: dict, r436: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 131: Open-Class Content vs. Closed Operator Audit (Exp434), Balneo vs. Q20 Topic Sensitivity (Exp435), and Period-2 Alternating Cadence vs. Latin (Exp436)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 131 — MAT = #1 Content Class (Exp434–435) &amp; Period-2 [S:edy][P:qo] Cadence vs. Latin (Exp436)</text>')
+    lines.append('  <text x="28" y="53" class="note">MAT is the most open, topic-bound channel (100% Balneo vs Q20); S:edy &amp; P:qo lock into a period-2 alternating beat absent in Latin Apicius.</text>')
+
+    # Panel A (Top-Left): Exp434 Open-Class TTR@500 vs Apicius Positive Control
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Lexical Openness TTR@500 vs. Latin (Exp434)</text>')
+    ms4 = r434["ms408_currierB_4channels"]
+    lat4 = r434["apicius_latin_positive_control"]
+    ax0 = 166.0
+    a_rows = [
+        ("MAT (Lf/-ar/-al)", ms4["MAT"]["ttr_at_500_mean"], f"TTR={ms4['MAT']['ttr_at_500_mean']:.3f} | H={ms4['MAT']['entropy_bits_500_mean']:.2f}b | IDF={ms4['MAT']['mean_token_idf_bits']:.2f}b (#1 OPEN)", "#059669"),
+        ("PROC_EY (-ey)", ms4["PROC_EY"]["ttr_at_500_mean"], f"TTR={ms4['PROC_EY']['ttr_at_500_mean']:.3f} | H={ms4['PROC_EY']['entropy_bits_500_mean']:.2f}b | IDF={ms4['PROC_EY']['mean_token_idf_bits']:.2f}b", "#2563eb"),
+        ("PROC_QO (qo-)", ms4["PROC_QO"]["ttr_at_500_mean"], f"TTR={ms4['PROC_QO']['ttr_at_500_mean']:.3f} | H={ms4['PROC_QO']['entropy_bits_500_mean']:.2f}b | IDF={ms4['PROC_QO']['mean_token_idf_bits']:.2f}b", "#7c3aed"),
+        ("PROC_EDY (-edy)", ms4["PROC_EDY"]["ttr_at_500_mean"], f"TTR={ms4['PROC_EDY']['ttr_at_500_mean']:.3f} | H={ms4['PROC_EDY']['entropy_bits_500_mean']:.2f}b (#4 MOST CLOSED)", "#d97706"),
+        ("Latin NOUN / PREP", lat4["LAT_NOUN_ING"]["ttr_at_500_mean"], f"NOUN={lat4['LAT_NOUN_ING']['ttr_at_500_mean']:.3f} | VERB={lat4['LAT_VERB_IMP']['ttr_at_500_mean']:.3f} | PREP={lat4['LAT_PREP_CONJ']['ttr_at_500_mean']:.3f}", "#64748b"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 29
+        bw = min(max((val / 0.70) * 95.0, 6.0), 95.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+
+    # Panel B (Bottom-Left): Exp435 Balneo vs Q20 Topic Sensitivity (JSD@400 + LOFO AUROC)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Balneo vs. Q20 Topic Sensitivity (Exp435)</text>')
+    ch5 = r435["channels"]
+    b_rows = [
+        ("MAT (Lf/-ar/-al)", ch5["MAT"]["matched_jsd_400_bits_mean"], f"JSD={ch5['MAT']['matched_jsd_400_bits_mean']:.3f}b | LOFO 100.0% (AUROC 1.000!)", "#059669"),
+        ("PROC_EY (-ey)", ch5["PROC_EY"]["matched_jsd_400_bits_mean"], f"JSD={ch5['PROC_EY']['matched_jsd_400_bits_mean']:.3f}b | LOFO {ch5['PROC_EY']['lofo_balneo_vs_q20_acc_pct']:.1f}% (AUROC {ch5['PROC_EY']['lofo_balneo_vs_q20_auroc']:.3f})", "#2563eb"),
+        ("PROC_QO (qo-)", ch5["PROC_QO"]["matched_jsd_400_bits_mean"], f"JSD={ch5['PROC_QO']['matched_jsd_400_bits_mean']:.3f}b | LOFO {ch5['PROC_QO']['lofo_balneo_vs_q20_acc_pct']:.1f}% (AUROC {ch5['PROC_QO']['lofo_balneo_vs_q20_auroc']:.3f})", "#7c3aed"),
+        ("PROC_EDY (-edy)", ch5["PROC_EDY"]["matched_jsd_400_bits_mean"], f"JSD={ch5['PROC_EDY']['matched_jsd_400_bits_mean']:.3f}b | LOFO {ch5['PROC_EDY']['lofo_balneo_vs_q20_acc_pct']:.1f}% (most topic-invariant)", "#d97706"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 330 + idx * 31
+        bw = min(max((val / 0.65) * 95.0, 6.0), 95.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="460" class="axis" style="font-size:7.0px;fill:#475569">• MAT carries ~2.3x the topic shift of S:edy (p=4.8e-67) -&gt; confirms MAT = content!</text>')
+
+    # Panel C (Right): Exp436 Period-2 Alternating Beat (Lag-2 Lift vs Authentic Latin Apicius)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Period-2 [S:edy][P:qo] Cadence vs. Latin (Exp436)</text>')
+    bx0 = 602.0
+    c_rows = [
+        ("Q20 P:qo (lag-2)", r436["Q20_P_qo"]["lag1_to_4_lift"][1], f"L2={r436['Q20_P_qo']['lag1_to_4_lift'][1]:.3f}x (p={r436['Q20_P_qo']['lag2_perm_p_gt']:.4f}!!)", "#059669"),
+        ("Q20 S:edy (lag-2)", r436["Q20_S_edy"]["lag1_to_4_lift"][1], f"L2={r436['Q20_S_edy']['lag1_to_4_lift'][1]:.3f}x (p={r436['Q20_S_edy']['lag2_perm_p_gt']:.4f}!! L1 ns)", "#059669"),
+        ("Balneo S:edy (L2)", r436["Balneo_S_edy"]["lag1_to_4_lift"][1], f"L2={r436['Balneo_S_edy']['lag1_to_4_lift'][1]:.3f}x (p={r436['Balneo_S_edy']['lag2_perm_p_gt']:.4f}!! CV p=0.001)", "#2563eb"),
+        ("Balneo P:qo (L2)", r436["Balneo_P_qo"]["lag1_to_4_lift"][1], f"L2={r436['Balneo_P_qo']['lag1_to_4_lift'][1]:.3f}x (p={r436['Balneo_P_qo']['lag2_perm_p_gt']:.4f}!! L1 ns)", "#2563eb"),
+        ("Apicius NOUN (L2)", r436["Apicius_NOUN"]["lag1_to_4_lift"][1], f"L2={r436['Apicius_NOUN']['lag1_to_4_lift'][1]:.3f}x (p={r436['Apicius_NOUN']['lag2_perm_p_gt']:.3f} — NO BEAT)", "#94a3b8"),
+        ("Apicius VERB (L2)", r436["Apicius_VERB"]["lag1_to_4_lift"][1], f"L2={r436['Apicius_VERB']['lag1_to_4_lift'][1]:.3f}x (p={r436['Apicius_VERB']['lag2_perm_p_gt']:.3f} — NO BEAT)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(c_rows):
+        yc = 126 + idx * 36
+        bw = min(max((val / 1.65) * 110.0, 8.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="362" class="val" style="font-size:7.3px;fill:#059669">• Discovery: Both Q20 &amp; Balneo lock into a 2-word alternating cadence:</text>')
+    lines.append('  <text x="494" y="384" class="val" style="font-size:7.5px;fill:#1e293b">[S:edy] -&gt; [P:qo] -&gt; [S:edy] -&gt; [P:qo] ...  (lag-2 p = 0.0010!)</text>')
+    lines.append('  <text x="482" y="416" class="axis" style="font-size:7.1px;fill:#1e293b">• Balneo S:edy is strictly rhythmic (CV=0.622 vs null 0.690, p=0.0010).</text>')
+    lines.append('  <text x="482" y="438" class="axis" style="font-size:7.1px;fill:#475569">• Authentic Latin recipes (Apicius) show ZERO period-2 beat (0.95-0.99x).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.11.0 (Exp434-436): MAT=#1 content channel (TTR 0.372, 100% Balneo vs Q20); S:edy &amp; P:qo lock into period-2 beat (p=0.0010) absent in Latin; 0 plaintext.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -13380,6 +13452,9 @@ def generate_figures() -> list[Path]:
     r431 = json.loads((RESULTS_DIR / "exp431_q20_other_channel_post_qo_grammar_dissection.json").read_text(encoding="utf-8"))
     r432 = json.loads((RESULTS_DIR / "exp432_currier_b_cross_section_microsyntax_q20_balneo_herbalb.json").read_text(encoding="utf-8"))
     r433 = json.loads((RESULTS_DIR / "exp433_q20_microsyntax_vs_medieval_latin_apicius_word_order.json").read_text(encoding="utf-8"))
+    r434 = json.loads((RESULTS_DIR / "exp434_qo_vs_edy_vs_mat_lexical_openness_and_folio_specificity.json").read_text(encoding="utf-8"))
+    r435 = json.loads((RESULTS_DIR / "exp435_qo_vs_edy_topic_transfer_balneo_vs_q20_cross_section.json").read_text(encoding="utf-8"))
+    r436 = json.loads((RESULTS_DIR / "exp436_q20_line_clause_repetition_list_vs_prose_vs_latin.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -13512,6 +13587,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig128_exp425_427_freq_triangle_pharma_shelves_and_q20_2channel.svg", build_fig128_exp425_427(r425, r426, r427)),
         (FIGURES_DIR / "fig129_exp428_430_lf_visual_null_q20_microsyntax_and_pharma_coocc.svg", build_fig129_exp428_430(r428, r429, r430)),
         (FIGURES_DIR / "fig130_exp431_433_post_qo_currierb_universality_and_apicius_order.svg", build_fig130_exp431_433(r431, r432, r433)),
+        (FIGURES_DIR / "fig131_exp434_436_mat_content_topic_and_period2_cadence.svg", build_fig131_exp434_436(r434, r435, r436)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 131: Open-Class Content vs. Closed Operator Audit (Exp434), Balneo vs. Q20 Topic Sensitivity (Exp435), and Period-2 Alternating Cadence vs. Latin (Exp436)">
+  <title>Figure 131: Open-Class Content vs. Closed Operator Audit (Exp434), Balneo vs. Q20 Topic Sensitivity (Exp435), and Period-2 Alternating Cadence vs. Latin (Exp436)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 131 — MAT = #1 Content Class (Exp434–435) &amp; Period-2 [S:edy][P:qo] Cadence vs. Latin (Exp436)</text>
+  <text x="28" y="53" class="note">MAT is the most open, topic-bound channel (100% Balneo vs Q20); S:edy &amp; P:qo lock into a period-2 alternating beat absent in Latin Apicius.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Lexical Openness TTR@500 vs. Latin (Exp434)</text>
+  <text x="158.0" y="120" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">MAT (Lf/-ar/-al)</text>
+  <rect x="166.0" y="111" width="50.4" height="9" rx="2" fill="#059669"/>
+  <text x="221.4" y="120" class="val" style="font-size:6.6px">TTR=0.372 | H=6.60b | IDF=3.20b (#1 OPEN)</text>
+  <text x="158.0" y="149" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">PROC_EY (-ey)</text>
+  <rect x="166.0" y="140" width="38.1" height="9" rx="2" fill="#2563eb"/>
+  <text x="209.1" y="149" class="val" style="font-size:6.6px">TTR=0.281 | H=5.76b | IDF=2.52b</text>
+  <text x="158.0" y="178" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">PROC_QO (qo-)</text>
+  <rect x="166.0" y="169" width="37.4" height="9" rx="2" fill="#7c3aed"/>
+  <text x="208.4" y="178" class="val" style="font-size:6.6px">TTR=0.276 | H=5.83b | IDF=2.04b</text>
+  <text x="158.0" y="207" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">PROC_EDY (-edy)</text>
+  <rect x="166.0" y="198" width="30.1" height="9" rx="2" fill="#d97706"/>
+  <text x="201.1" y="207" class="val" style="font-size:6.6px">TTR=0.222 | H=5.28b (#4 MOST CLOSED)</text>
+  <text x="158.0" y="236" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Latin NOUN / PREP</text>
+  <rect x="166.0" y="227" width="89.2" height="9" rx="2" fill="#64748b"/>
+  <text x="260.2" y="236" class="val" style="font-size:6.6px">NOUN=0.657 | VERB=0.222 | PREP=0.044</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Balneo vs. Q20 Topic Sensitivity (Exp435)</text>
+  <text x="158.0" y="334" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">MAT (Lf/-ar/-al)</text>
+  <rect x="166.0" y="325" width="87.3" height="9" rx="2" fill="#059669"/>
+  <text x="258.3" y="334" class="val" style="font-size:6.7px">JSD=0.597b | LOFO 100.0% (AUROC 1.000!)</text>
+  <text x="158.0" y="365" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">PROC_EY (-ey)</text>
+  <rect x="166.0" y="356" width="46.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="217.8" y="365" class="val" style="font-size:6.7px">JSD=0.320b | LOFO 86.0% (AUROC 0.950)</text>
+  <text x="158.0" y="396" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">PROC_QO (qo-)</text>
+  <rect x="166.0" y="387" width="46.4" height="9" rx="2" fill="#7c3aed"/>
+  <text x="217.4" y="396" class="val" style="font-size:6.7px">JSD=0.318b | LOFO 86.0% (AUROC 0.972)</text>
+  <text x="158.0" y="427" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">PROC_EDY (-edy)</text>
+  <rect x="166.0" y="418" width="38.5" height="9" rx="2" fill="#d97706"/>
+  <text x="209.5" y="427" class="val" style="font-size:6.7px">JSD=0.263b | LOFO 83.7% (most topic-invariant)</text>
+  <text x="40" y="460" class="axis" style="font-size:7.0px;fill:#475569">• MAT carries ~2.3x the topic shift of S:edy (p=4.8e-67) -&gt; confirms MAT = content!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Period-2 [S:edy][P:qo] Cadence vs. Latin (Exp436)</text>
+  <text x="594.0" y="130" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Q20 P:qo (lag-2)</text>
+  <rect x="602.0" y="121" width="98.3" height="10" rx="2" fill="#059669"/>
+  <text x="705.3" y="130" class="val" style="font-size:6.8px">L2=1.474x (p=0.0010!!)</text>
+  <text x="594.0" y="166" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Q20 S:edy (lag-2)</text>
+  <rect x="602.0" y="157" width="96.1" height="10" rx="2" fill="#059669"/>
+  <text x="703.1" y="166" class="val" style="font-size:6.8px">L2=1.442x (p=0.0010!! L1 ns)</text>
+  <text x="594.0" y="202" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Balneo S:edy (L2)</text>
+  <rect x="602.0" y="193" width="83.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="690.1" y="202" class="val" style="font-size:6.8px">L2=1.247x (p=0.0020!! CV p=0.001)</text>
+  <text x="594.0" y="238" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Balneo P:qo (L2)</text>
+  <rect x="602.0" y="229" width="81.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="688.6" y="238" class="val" style="font-size:6.8px">L2=1.224x (p=0.0010!! L1 ns)</text>
+  <text x="594.0" y="274" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Apicius NOUN (L2)</text>
+  <rect x="602.0" y="265" width="65.9" height="10" rx="2" fill="#94a3b8"/>
+  <text x="672.9" y="274" class="val" style="font-size:6.8px">L2=0.988x (p=0.664 — NO BEAT)</text>
+  <text x="594.0" y="310" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Apicius VERB (L2)</text>
+  <rect x="602.0" y="301" width="63.3" height="10" rx="2" fill="#94a3b8"/>
+  <text x="670.3" y="310" class="val" style="font-size:6.8px">L2=0.950x (p=0.764 — NO BEAT)</text>
+  <text x="482" y="362" class="val" style="font-size:7.3px;fill:#059669">• Discovery: Both Q20 &amp; Balneo lock into a 2-word alternating cadence:</text>
+  <text x="494" y="384" class="val" style="font-size:7.5px;fill:#1e293b">[S:edy] -&gt; [P:qo] -&gt; [S:edy] -&gt; [P:qo] ...  (lag-2 p = 0.0010!)</text>
+  <text x="482" y="416" class="axis" style="font-size:7.1px;fill:#1e293b">• Balneo S:edy is strictly rhythmic (CV=0.622 vs null 0.690, p=0.0010).</text>
+  <text x="482" y="438" class="axis" style="font-size:7.1px;fill:#475569">• Authentic Latin recipes (Apicius) show ZERO period-2 beat (0.95-0.99x).</text>
+  <text x="28" y="498" class="note">v15.11.0 (Exp434-436): MAT=#1 content channel (TTR 0.372, 100% Balneo vs Q20); S:edy &amp; P:qo lock into period-2 beat (p=0.0010) absent in Latin; 0 plaintext.</text>
+</svg>

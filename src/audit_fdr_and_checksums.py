@@ -387,6 +387,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r431 = load("exp431_q20_other_channel_post_qo_grammar_dissection.json")
     r432 = load("exp432_currier_b_cross_section_microsyntax_q20_balneo_herbalb.json")
     r433 = load("exp433_q20_microsyntax_vs_medieval_latin_apicius_word_order.json")
+    r434 = load("exp434_qo_vs_edy_vs_mat_lexical_openness_and_folio_specificity.json")
+    r435 = load("exp435_qo_vs_edy_topic_transfer_balneo_vs_q20_cross_section.json")
+    r436 = load("exp436_q20_line_clause_repetition_list_vs_prose_vs_latin.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1075,6 +1078,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp432_balneo_edy_precedes_qo_perm", "positive_claim", float(r432["sections"]["Balneo"]["EDY_to_QO_vs_rev"]["perm_p_gt"])),
         ("exp432_balneo_ey_precedes_qo_perm", "positive_claim", float(r432["sections"]["Balneo"]["EY_to_QO_vs_rev"]["perm_p_gt"])),
         ("exp433_prereg_sov_apicius_null_check", "null_result", float(r433["pre_registered_SOV_mapping_score"]["p_value"])),
+        ("exp434_mat_gt_qo_openness_mw", "positive_claim", float(r434["ms408_pairwise_ttr500_mw_p"]["MAT_vs_PROC_QO"])),
+        ("exp434_qo_gt_edy_openness_mw", "positive_claim", float(r434["ms408_pairwise_ttr500_mw_p"]["PROC_QO_vs_PROC_EDY"])),
+        ("exp435_mat_lofo_balneo_q20_mw", "positive_claim", float(r435["channels"]["MAT"]["lofo_mw_p"])),
+        ("exp435_mat_gt_edy_jsd_mw", "positive_claim", float(r435["top_vs_bottom_jsd_mw_p"])),
+        ("exp436_q20_sedy_lag2_rhythm_perm", "positive_claim", float(r436["Q20_S_edy"]["lag2_perm_p_gt"])),
+        ("exp436_balneo_sedy_cv_rhythm_perm", "positive_claim", float(r436["Balneo_S_edy"]["cv_perm_p_lt_rhythmic"])),
+        ("exp436_balneo_pqo_lag2_rhythm_perm", "positive_claim", float(r436["Balneo_P_qo"]["lag2_perm_p_gt"])),
+        ("exp436_apicius_noun_lag2_null_check", "null_result", float(r436["Apicius_NOUN"]["lag2_perm_p_gt"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
