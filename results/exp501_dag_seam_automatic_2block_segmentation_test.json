@@ -1,0 +1,168 @@
+{
+  "experiment": "Exp501",
+  "streams": {
+    "MS408_DualPeeled_Core": {
+      "stream": "MS408_DualPeeled_Core",
+      "n_long_seam_tokens": 2216,
+      "dag_seam_both_attested_pct": 57.58,
+      "rand_split_both_attested_pct": 37.77,
+      "both_attested_OR": 2.236,
+      "fisher_p": 7.056e-40,
+      "dag_seam_either_attested_pct": 85.79,
+      "rand_split_either_attested_pct": 67.82,
+      "top10_recovered_compounds": [
+        [
+          "cheo -> ch + eo",
+          43
+        ],
+        [
+          "sheo -> sh + eo",
+          25
+        ],
+        [
+          "alch -> a + lch",
+          23
+        ],
+        [
+          "okch -> o + kch",
+          21
+        ],
+        [
+          "tcho -> tch + o",
+          19
+        ],
+        [
+          "kcho -> kch + o",
+          16
+        ],
+        [
+          "pched -> pch + ed",
+          14
+        ],
+        [
+          "otch -> o + tch",
+          12
+        ],
+        [
+          "ched -> ch + ed",
+          12
+        ],
+        [
+          "tcheo -> tch + eo",
+          11
+        ]
+      ]
+    },
+    "MS408_Raw_Words": {
+      "stream": "MS408_Raw_Words",
+      "n_long_seam_tokens": 8951,
+      "dag_seam_both_attested_pct": 62.82,
+      "rand_split_both_attested_pct": 20.49,
+      "both_attested_OR": 6.557,
+      "fisher_p": 0.0,
+      "dag_seam_either_attested_pct": 92.56,
+      "rand_split_either_attested_pct": 63.04,
+      "top10_recovered_compounds": [
+        [
+          "daiin -> d + aiin",
+          391
+        ],
+        [
+          "chol -> ch + ol",
+          184
+        ],
+        [
+          "chor -> ch + or",
+          108
+        ],
+        [
+          "dain -> d + ain",
+          101
+        ],
+        [
+          "shol -> sh + ol",
+          92
+        ],
+        [
+          "chckhy -> ch + ckhy",
+          76
+        ],
+        [
+          "lchedy -> l + chedy",
+          60
+        ],
+        [
+          "shor -> sh + or",
+          53
+        ],
+        [
+          "dair -> d + air",
+          52
+        ],
+        [
+          "qokol -> qok + ol",
+          51
+        ]
+      ]
+    },
+    "PosCtrl_Pinyin_2Syl_Compounds": {
+      "stream": "PosCtrl_Pinyin_2Syl_Compounds",
+      "n_long_seam_tokens": 4735,
+      "dag_seam_both_attested_pct": 85.83,
+      "rand_split_both_attested_pct": 6.0,
+      "both_attested_OR": 94.923,
+      "fisher_p": 0.0,
+      "dag_seam_either_attested_pct": 88.22,
+      "rand_split_either_attested_pct": 23.29,
+      "top10_recovered_compounds": [
+        [
+          "chan -> ch + an",
+          36
+        ],
+        [
+          "zhou -> zh + ou",
+          32
+        ],
+        [
+          "shan -> sh + an",
+          32
+        ],
+        [
+          "shen -> sh + en",
+          29
+        ],
+        [
+          "anan -> an + an",
+          26
+        ],
+        [
+          "zhen -> zh + en",
+          26
+        ],
+        [
+          "ansh -> an + sh",
+          25
+        ],
+        [
+          "cheng -> ch + eng",
+          25
+        ],
+        [
+          "ianzh -> ian + zh",
+          25
+        ],
+        [
+          "zhong -> zh + ong",
+          23
+        ]
+      ]
+    }
+  },
+  "even_same_folio_standalone_echo": {
+    "n_compounds_checked": 2216,
+    "same_folio_echo_pct": 62.36,
+    "other_folio_echo_pct": 47.97,
+    "odds_ratio": 1.797,
+    "fisher_p": 6.448e-22
+  }
+}

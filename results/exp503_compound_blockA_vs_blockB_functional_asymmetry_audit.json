@@ -1,0 +1,92 @@
+{
+  "experiment": "Exp503",
+  "n_even_compounds": 2216,
+  "lexical_openness": {
+    "V_BlockA": 229,
+    "V_BlockB": 512,
+    "H1_BlockA_bits": 5.937,
+    "H1_BlockB_bits": 7.01,
+    "top8_BlockA": [
+      [
+        "c",
+        187
+      ],
+      [
+        "pch",
+        124
+      ],
+      [
+        "o",
+        122
+      ],
+      [
+        "tch",
+        110
+      ],
+      [
+        "ch",
+        104
+      ],
+      [
+        "ec",
+        99
+      ],
+      [
+        "kch",
+        91
+      ],
+      [
+        "lch",
+        86
+      ]
+    ],
+    "top8_BlockB": [
+      [
+        "e",
+        153
+      ],
+      [
+        "eo",
+        136
+      ],
+      [
+        "kh",
+        122
+      ],
+      [
+        "o",
+        114
+      ],
+      [
+        "ed",
+        93
+      ],
+      [
+        "lch",
+        76
+      ],
+      [
+        "th",
+        70
+      ],
+      [
+        "l",
+        55
+      ]
+    ]
+  },
+  "folio_specificity_idf": {
+    "mean_IDF_BlockA_bits": 1.3825,
+    "mean_IDF_BlockB_bits": 2.1712,
+    "diff_A_minus_B_bits": -0.7888,
+    "wilcoxon_p": 7.886e-35
+  },
+  "blind_line_position_dominance": {
+    "n_compound_types_tested": 104,
+    "BlockA_standalone_r": 0.409,
+    "BlockA_p": 1.626e-05,
+    "BlockB_standalone_r": 0.2608,
+    "BlockB_p": 0.0075,
+    "dominant_half_for_syntax": "Block_A_Left"
+  }
+}

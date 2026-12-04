@@ -2170,3 +2170,19 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **`exp500_500exp_grand_milestone_10_mandatory_constraints_and_decipherment_frontier.py`** (**500-Experiment Grand Milestone**): Synthesizes all **500 experiments (`Exp1`–`Exp500`)** into **10 Mandatory Quantitative Constraints (`C01`–`C10`)** and **8 Falsified Hypothesis Families**, recording `5.705 bits/token` of unexplained within-folio core entropy and **`0` historical plaintext words claimed**.
 
 ![Figure 152 — 500-Experiment Grand Milestone: Shennong 1L Pinyin, DAG-Seam Compounds, 30x30 Skeleton Syntax & 10 Mandatory Constraints](../figures/fig152_exp497_500_500exp_grand_milestone_shennong_dag_seams_syntax_and_10constraints.svg)
+
+
+---
+
+## 150. Blind DAG-Seam 2-Block Segmentation, 745 Atomic Blocks & `[Left Grammar | Right Content]` Split (`exp501`–`exp503`, `Fig. 153`, `v15.33.0`)
+
+- **`exp501_dag_seam_automatic_2block_segmentation_test.py`**: Splits Blind Even-folio long words (`len >= 4`) strictly at the Odd-learned backward DAG seam (`pos(c_i) > pos(c_{i+1})`) with zero hand-coded rules.
+  - Recovers BOTH independently attested Odd-folio morphemes at **`57.58%` vs `37.77%` matched random split in Core (`OR = 2.236, p = 7.06e-40`)** and **`62.82%` vs `20.49%` in Raw (`OR = 6.557, p < 1e-300`)** (auto-splitting `daiin -> d + aiin`, `chol -> ch + ol`, `chor -> ch + or`, `cheo -> ch + eo`, `okch -> o + kch`).
+  - Furthermore, **`62.36%`** of split Even compounds echo a standalone `Block A` or `Block B` on the **exact same Even folio**, vs `47.97%` on another folio (**`OR = 1.80, p = 6.45e-22`**).
+- **`exp502_atomic_dag_block_vocabulary_compression_and_typology.py`**: Recursively splits all `34,685` core stems at backward DAG seams into 100% forward-ordered **Atomic DAG Blocks**.
+  - Compresses vocabulary from **`2,840` core stems -> `745` Atomic DAG Blocks (`-73.8%` reduction; `1.34` blocks/stem; `V95 = 97` blocks cover 95% of prose; `Top-50 = 88.5%`; `H1 = 5.97b`, `H2 = 4.71b` matching Old Italian syllables)** while preserving **`3/3` within-folio topic cohesion at `p = 0.001`** (`Herbal-A 1.45x, Balneo 1.19x, Q20 1.31x`).
+- **`exp503_compound_blockA_vs_blockB_functional_asymmetry_audit.py`**: Audits `n = 2,216` Blind Even 2-block compounds `[Block A | Block B]`:
+  - **`Block A` (Left Half) = Compact Grammatical/Positional Head**: `V = 229`, `H1 = 5.937b`, low folio specificity (`IDF = 1.383b`), stronger control over compound line position (`r = +0.4090, p = 1.63e-5` vs `Block B r = +0.2608`).
+  - **`Block B` (Right Half) = Open Folio-Specific Content Nucleus**: **`2.24x` wider vocabulary (`V = 512`, `H1 = 7.010b`)** and massively higher folio specificity (**`IDF = 2.171b` vs `1.383b`, `diff = +0.789 bits`, Wilcoxon `p = 7.89e-35`**). Zero historical plaintext words claimed.
+
+![Figure 153 — Blind DAG-Seam Splits, 745 Atomic DAG Blocks & Block A vs Block B Asymmetry](../figures/fig153_exp501_503_dag_seam_splits_745_atomic_blocks_and_blockA_vs_blockB.svg)

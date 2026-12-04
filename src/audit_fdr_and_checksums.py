@@ -454,6 +454,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r498 = load("exp498_core_stem_dag_violation_20pct_syllable_boundary_anatomy.json")
     r499 = load("exp499_top30_consonant_skeleton_bigram_syntax_and_fixed_idioms.json")
     r500 = load("exp500_500exp_grand_milestone_10_mandatory_constraints_and_decipherment_frontier.json")
+    r501 = load("exp501_dag_seam_automatic_2block_segmentation_test.json")
+    r502 = load("exp502_atomic_dag_block_vocabulary_compression_and_typology.json")
+    r503 = load("exp503_compound_blockA_vs_blockB_functional_asymmetry_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1271,6 +1274,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp499_top30_skel_30x30_odd_even_spearman", "positive_claim", float(r499["blind_odd_even_30x30_pmi"]["p_value"])),
         ("exp499_top30_skel_30x30_currier_ab_spearman", "positive_claim", float(r499["currier_ab_30x30_pmi"]["p_value"])),
         ("exp499_top12_skel_idioms_wrap_avoidance_fisher", "positive_claim", float(r499["top12_idiom_line_wrap_avoidance"]["fisher_p"])),
+        ("exp501_core_dag_seam_both_attested_fisher", "positive_claim", float(r501["streams"]["MS408_DualPeeled_Core"]["fisher_p"])),
+        ("exp501_raw_dag_seam_both_attested_fisher", "positive_claim", float(r501["streams"]["MS408_Raw_Words"]["fisher_p"])),
+        ("exp501_same_folio_standalone_echo_fisher", "positive_claim", float(r501["even_same_folio_standalone_echo"]["fisher_p"])),
+        ("exp502_herbalA_atomic_blocks_cohesion_perm", "positive_claim", float(r502["within_folio_cohesion"]["Herbal_A"]["perm_p"])),
+        ("exp503_blockB_gt_blockA_folio_idf_wilcoxon", "positive_claim", float(r503["folio_specificity_idf"]["wilcoxon_p"])),
+        ("exp503_blockA_standalone_line_pos_spearman", "positive_claim", float(r503["blind_line_position_dominance"]["BlockA_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

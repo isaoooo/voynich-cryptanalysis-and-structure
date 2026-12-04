@@ -1,0 +1,153 @@
+{
+  "experiment": "Exp502",
+  "full_corpus_compression": {
+    "n_core_stems_in": 34685,
+    "n_core_stems_split": 10372,
+    "pct_core_stems_split": 29.9,
+    "n_atomic_blocks_out": 46476,
+    "mean_blocks_per_stem": 1.34,
+    "vocab_core_stems": 2840,
+    "vocab_atomic_blocks": 745,
+    "vocab_reduction_pct": 73.77,
+    "top15_atomic_blocks": [
+      [
+        "o",
+        2952
+      ],
+      [
+        "ch",
+        2235
+      ],
+      [
+        "ai",
+        2071
+      ],
+      [
+        "ka",
+        1992
+      ],
+      [
+        "ke",
+        1958
+      ],
+      [
+        "l",
+        1841
+      ],
+      [
+        "c",
+        1622
+      ],
+      [
+        "sh",
+        1340
+      ],
+      [
+        "ed",
+        1328
+      ],
+      [
+        "e",
+        1183
+      ],
+      [
+        "eo",
+        1143
+      ],
+      [
+        "ta",
+        1054
+      ],
+      [
+        "a",
+        982
+      ],
+      [
+        "k",
+        973
+      ],
+      [
+        "ee",
+        932
+      ]
+    ]
+  },
+  "matched_20k_unit_typology": {
+    "MS408_Atomic_DAG_Blocks": {
+      "n_tokens": 20000,
+      "vocab_unique": 478,
+      "vocab_95pct_cov": 97,
+      "top50_cov_pct": 88.49,
+      "hapax_type_pct": 40.17,
+      "H1_bits": 5.973,
+      "H2_bits": 4.715,
+      "mean_unit_len_chars": 1.894
+    },
+    "MS408_DualPeeled_Core": {
+      "n_tokens": 20000,
+      "vocab_unique": 1852,
+      "vocab_95pct_cov": 852,
+      "top50_cov_pct": 71.43,
+      "hapax_type_pct": 63.88,
+      "H1_bits": 7.265,
+      "H2_bits": 5.033,
+      "mean_unit_len_chars": 2.575
+    },
+    "Mandarin_Pinyin_Syllables": {
+      "n_tokens": 20000,
+      "vocab_unique": 56,
+      "vocab_95pct_cov": 39,
+      "top50_cov_pct": 99.55,
+      "hapax_type_pct": 1.79,
+      "H1_bits": 5.187,
+      "H2_bits": 4.971,
+      "mean_unit_len_chars": 2.434
+    },
+    "Latin_Celsus_Syllables": {
+      "n_tokens": 20000,
+      "vocab_unique": 993,
+      "vocab_95pct_cov": 476,
+      "top50_cov_pct": 46.87,
+      "hapax_type_pct": 26.79,
+      "H1_bits": 8.213,
+      "H2_bits": 4.304,
+      "mean_unit_len_chars": 2.559
+    },
+    "Old_Italian_Syllables": {
+      "n_tokens": 20000,
+      "vocab_unique": 1156,
+      "vocab_95pct_cov": 522,
+      "top50_cov_pct": 56.4,
+      "hapax_type_pct": 30.97,
+      "H1_bits": 8.002,
+      "H2_bits": 4.707,
+      "mean_unit_len_chars": 2.47
+    }
+  },
+  "within_folio_cohesion": {
+    "Herbal_A": {
+      "n_target_tokens": 3371,
+      "n_target_types": 91,
+      "obs_same_folio_pair_pct": 3.7369,
+      "null_mean_pct": 2.5729,
+      "lift": 1.452,
+      "perm_p": 0.001
+    },
+    "Balneo": {
+      "n_target_tokens": 3199,
+      "n_target_types": 69,
+      "obs_same_folio_pair_pct": 3.7537,
+      "null_mean_pct": 3.1673,
+      "lift": 1.185,
+      "perm_p": 0.001
+    },
+    "Q20": {
+      "n_target_tokens": 4060,
+      "n_target_types": 131,
+      "obs_same_folio_pair_pct": 2.3599,
+      "null_mean_pct": 1.8035,
+      "lift": 1.309,
+      "perm_p": 0.001
+    }
+  }
+}

@@ -14665,6 +14665,86 @@ def build_fig152_exp497_500(r497: dict, r498: dict, r499: dict, r500: dict) -> s
     return "\n".join(lines) + "\n"
 
 
+def build_fig153_exp501_503(r501: dict, r502: dict, r503: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 153: Blind DAG-Seam 2-Block Segmentation (Exp501), 745 Atomic DAG Blocks Compression (Exp502), and Block A vs Block B Functional Asymmetry (Exp503)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 153 — Blind DAG-Seam Split (Exp501), 745 Atomic Blocks (Exp502) &amp; Block A vs B Asymmetry (Exp503)</text>')
+    lines.append('  <text x="28" y="53" class="note">DAG-seam splits recover real morphemes (OR=2.24 Core / 6.56 Raw); 745 atomic blocks (V95=97); [Left Grammar Block A] + [Right Content Block B]!</text>')
+
+    # Panel A (Top-Left): Exp501 Blind DAG-Seam Both-Attested Recovery vs Random Split
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Blind DAG-Seam Recovery vs Random Split (Exp501)</text>')
+    st01 = r501["streams"]
+    ec01 = r501["even_same_folio_standalone_echo"]
+    ax0 = 186.0
+    a_rows = [
+        ("MS408 Core (Seam vs Rnd)", st01["MS408_DualPeeled_Core"]["dag_seam_both_attested_pct"], f"57.6% vs 37.8% (OR=2.24, p=7.1e-40)", "#059669"),
+        ("MS408 Raw (Seam vs Rnd)", st01["MS408_Raw_Words"]["dag_seam_both_attested_pct"], f"62.8% vs 20.5% (OR=6.56, p&lt;1e-300)", "#059669"),
+        ("PosCtrl Pinyin 2-Syl", st01["PosCtrl_Pinyin_2Syl_Compounds"]["dag_seam_both_attested_pct"], f"85.8% vs 6.0% (OR=94.92, p&lt;1e-300)", "#2563eb"),
+        ("Same-Folio Echo (Even)", ec01["same_folio_echo_pct"], f"62.4% vs 48.0% other (OR=1.80, p=6.4e-22)", "#0891b2"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 29
+        bw = min(max((pct / 100.0) * 105.0, 6.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{txt}</text>')
+    lines.append('  <text x="40" y="252" class="axis" style="font-size:6.6px;fill:#059669">• Auto-splits: daiin-&gt;d+aiin, chol-&gt;ch+ol, cheo-&gt;ch+eo, okch-&gt;o+kch!</text>')
+
+    # Panel B (Bottom-Left): Exp502 Atomic DAG-Block Typology (Matched 20,000 units)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 745 Atomic DAG Blocks vs Syllables (Exp502, N=20k)</text>')
+    tp = r502["matched_20k_unit_typology"]
+    bx0 = 186.0
+    b_rows = [
+        ("MS408 Atomic Blocks", tp["MS408_Atomic_DAG_Blocks"], "#059669"),
+        ("MS408 Dual-Peeled Core", tp["MS408_DualPeeled_Core"], "#0891b2"),
+        ("Mandarin Pinyin Syls", tp["Mandarin_Pinyin_Syllables"], "#2563eb"),
+        ("Latin Celsus Syls", tp["Latin_Celsus_Syllables"], "#94a3b8"),
+        ("Old Italian Syls", tp["Old_Italian_Syllables"], "#94a3b8"),
+    ]
+    for idx, (lbl, m, col) in enumerate(b_rows):
+        yc = 326 + idx * 23
+        bw = min(max((m["H1_bits"] / 9.0) * 100.0, 6.0), 100.0)
+        txt = f"V95={m['vocab_95pct_cov']:3d} | H1={m['H1_bits']:.2f}b | H2={m['H2_bits']:.2f}b"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{txt}</text>')
+    lines.append('  <text x="40" y="460" class="axis" style="font-size:6.6px;fill:#475569">• 2,840 stems -&gt; 745 atomic blocks (-73.8%; V95=97; 3/3 cohesion p=0.001)!</text>')
+
+    # Panel C (Right): Exp503 Block A (Left) vs Block B (Right) Functional Double Dissociation
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Compound [Block A | Block B] Asymmetry (Exp503, n=2,216)</text>')
+    lo = r503["lexical_openness"]
+    fi = r503["folio_specificity_idf"]
+    lp = r503["blind_line_position_dominance"]
+    cx0 = 640.0
+    c_rows = [
+        ("Vocab Types V(A) vs V(B)", lo["V_BlockA"] / 550.0, lo["V_BlockB"] / 550.0, f"A={lo['V_BlockA']} vs B={lo['V_BlockB']} (2.24x wider!)"),
+        ("Entropy H1(A) vs H1(B)", lo["H1_BlockA_bits"] / 7.5, lo["H1_BlockB_bits"] / 7.5, f"A={lo['H1_BlockA_bits']:.2f}b vs B={lo['H1_BlockB_bits']:.2f}b"),
+        ("Folio IDF (Content!)", fi["mean_IDF_BlockA_bits"] / 2.4, fi["mean_IDF_BlockB_bits"] / 2.4, f"A={fi['mean_IDF_BlockA_bits']:.2f}b vs B={fi['mean_IDF_BlockB_bits']:.2f}b (p=7.9e-35)"),
+        ("Line-Pos Control r", lp["BlockA_standalone_r"] / 0.45, lp["BlockB_standalone_r"] / 0.45, f"A={lp['BlockA_standalone_r']:+.3f} vs B={lp['BlockB_standalone_r']:+.3f}"),
+    ]
+    for idx, (lbl, rA, rB, txt) in enumerate(c_rows):
+        yc = 132 + idx * 46
+        bwA = min(max(rA * 105.0, 6.0), 105.0)
+        bwB = min(max(rB * 105.0, 6.0), 105.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 7}" width="{bwA:.1f}" height="7" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc + 2}" width="{bwB:.1f}" height="7" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="482" y="{yc + 22}" class="val" style="font-size:6.5px;fill:#334155">Blue=Block A (Left) | Green=Block B (Right): {escape(txt)}</text>')
+
+    lines.append('  <line x1="482" y1="336" x2="880" y2="336" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="362" class="val" style="font-size:7.3px;fill:#059669">Verdict: Unambiguous [Left Grammar] + [Right Content] Split!</text>')
+    lines.append('  <text x="482" y="386" class="axis" style="font-size:6.8px;fill:#2563eb">• Block A (Left): Compact (V=229), low-IDF (1.38b), drives line position (r=+0.41).</text>')
+    lines.append('  <text x="482" y="408" class="axis" style="font-size:6.8px;fill:#059669">• Block B (Right): Open (V=512, 2.24x), high-IDF (2.17b, p=7.9e-35) = folio content!</text>')
+    lines.append('  <text x="482" y="440" class="val" style="font-size:7.0px;fill:#0f172a">-&gt; Isolates the true lexical/content nucleus strictly to Block B!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.33.0 (Exp501-503): DAG-seam splits OR=2.24/6.56; 745 atomic blocks (V95=97); [Left Grammar A] + [Right Content B] (p=7.9e-35); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15154,6 +15234,9 @@ def generate_figures() -> list[Path]:
     r498 = json.loads((RESULTS_DIR / "exp498_core_stem_dag_violation_20pct_syllable_boundary_anatomy.json").read_text(encoding="utf-8"))
     r499 = json.loads((RESULTS_DIR / "exp499_top30_consonant_skeleton_bigram_syntax_and_fixed_idioms.json").read_text(encoding="utf-8"))
     r500 = json.loads((RESULTS_DIR / "exp500_500exp_grand_milestone_10_mandatory_constraints_and_decipherment_frontier.json").read_text(encoding="utf-8"))
+    r501 = json.loads((RESULTS_DIR / "exp501_dag_seam_automatic_2block_segmentation_test.json").read_text(encoding="utf-8"))
+    r502 = json.loads((RESULTS_DIR / "exp502_atomic_dag_block_vocabulary_compression_and_typology.json").read_text(encoding="utf-8"))
+    r503 = json.loads((RESULTS_DIR / "exp503_compound_blockA_vs_blockB_functional_asymmetry_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -15308,6 +15391,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig150_exp491_493_150fig_milestone_core_contrasts_skeleton_and_3gate_showdown.svg", build_fig150_exp491_493(r491, r492, r493)),
         (FIGURES_DIR / "fig151_exp494_496_blind_char_dag_top30_skeletons_and_4gate_showdown.svg", build_fig151_exp494_496(r494, r495, r496)),
         (FIGURES_DIR / "fig152_exp497_500_500exp_grand_milestone_shennong_dag_seams_syntax_and_10constraints.svg", build_fig152_exp497_500(r497, r498, r499, r500)),
+        (FIGURES_DIR / "fig153_exp501_503_dag_seam_splits_745_atomic_blocks_and_blockA_vs_blockB.svg", build_fig153_exp501_503(r501, r502, r503)),
     ]
     written = []
     for path, content in outputs:
