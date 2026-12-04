@@ -1,5 +1,5 @@
 {
-  "version": "15.45.0",
+  "version": "15.46.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -725,6 +725,10 @@
     "exp536_line0_removed_vpos_r": 0.0522,
     "exp536_qo_prefix_driver_r": -0.5608,
     "exp537_zero_shot_other_prose_r": 0.5843,
-    "exp538_latin_macer_76ch_vpos_r": 0.6059
+    "exp538_latin_macer_76ch_vpos_r": 0.6059,
+    "exp539_line0_own_body_delta": 0.0372,
+    "exp540_no_word0_balneo_q20_r": 0.5135,
+    "exp540_line0_w1plus_pf_ratio": 17.262,
+    "exp541_para_final_m_drop_ratio": 0.424
   }
 }

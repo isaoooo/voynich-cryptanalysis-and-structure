@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 166: Line-0 Own-Body Preview (Exp539), Full-Line Header vs Word-0 Control (Exp540) &amp; Paragraph-Final vs Line-Final Marker Audit (Exp541)">
+  <title>Figure 166: Line-0 Own-Body Preview (Exp539), Full-Line Header vs Word-0 Control (Exp540) &amp; Paragraph-Final vs Line-Final Marker Audit (Exp541)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 166 — Line-0 Own-Body Preview (Exp539), Word-0 Removal Control (Exp540) &amp; Closing Marker (Exp541)</text>
+  <text x="28" y="51" class="note">Line 0 previews its own body above same-folio peers (p=3.7e-8); ENTIRE Line 0 is p/f Header Mode (17.3x w/o Word 0); Para-Final drops -m (0.42x) &amp; boosts -edy/-in!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Line-0 -&gt; Own Body vs Same-Folio Peer (Exp539)</text>
+  <text x="148" y="118" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">ALL Currier-B (n=468)</text>
+  <rect x="154" y="108" width="93.6" height="6" rx="1.5" fill="#059669"/>
+  <rect x="154" y="115" width="84.1" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="252.6" y="118" class="val" style="font-size:6.2px;fill:#059669">+0.037 (p=3.665e-08)</text>
+  <text x="148" y="142" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Q20 Recipes (n=231)</text>
+  <rect x="154" y="132" width="97.3" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="154" y="139" width="83.6" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="256.3" y="142" class="val" style="font-size:6.2px;fill:#2563eb">+0.053 (p=1.097e-08)</text>
+  <text x="148" y="166" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Other Prose (n=96)</text>
+  <rect x="154" y="156" width="83.0" height="6" rx="1.5" fill="#7c3aed"/>
+  <rect x="154" y="163" width="75.3" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="242.0" y="166" class="val" style="font-size:6.2px;fill:#7c3aed">+0.030 (p=0.04797)</text>
+  <text x="148" y="190" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Balneo (n=87)</text>
+  <rect x="154" y="180" width="101.9" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="154" y="187" width="99.4" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="260.9" y="190" class="val" style="font-size:6.2px;fill:#d97706">+0.010 (p=0.14792)</text>
+  <text x="148" y="214" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Herbal-A (n=147)</text>
+  <rect x="154" y="204" width="93.0" height="6" rx="1.5" fill="#94a3b8"/>
+  <rect x="154" y="211" width="90.0" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="252.0" y="214" class="val" style="font-size:6.2px;fill:#94a3b8">+0.012 (p=0.19367)</text>
+  <text x="40" y="255" class="note" style="font-size:6.4px">Top-6 Opening Roots repeat in own body only 13.1% (frame) vs Other-62 57.3% (topic)!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Line-0 Slot Anatomy &amp; Word-0 Removal (Exp540)</text>
+  <text x="142" y="330" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Slot 0 (First Word)</text>
+  <rect x="148" y="321" width="115.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="269.7" y="330" class="val" style="font-size:6.3px;fill:#dc2626">p/f 30.9x | Top6 6.8x</text>
+  <text x="142" y="357" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Slot 1 (Words 1..2)</text>
+  <rect x="148" y="348" width="52.9" height="8" rx="2" fill="#2563eb"/>
+  <text x="206.9" y="357" class="val" style="font-size:6.3px;fill:#2563eb">p/f 14.1x | Top6 9.1x</text>
+  <text x="142" y="384" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Slot 2 (Mid Line)</text>
+  <rect x="148" y="375" width="68.1" height="8" rx="2" fill="#059669"/>
+  <text x="222.1" y="384" class="val" style="font-size:6.3px;fill:#059669">p/f 18.2x | Top6 7.6x</text>
+  <text x="142" y="411" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Slot 3 (Final Word)</text>
+  <rect x="148" y="402" width="63.6" height="8" rx="2" fill="#7c3aed"/>
+  <text x="217.6" y="411" class="val" style="font-size:6.3px;fill:#7c3aed">p/f 17.0x | Top6 11.0x</text>
+  <text x="40" y="456" class="val" style="font-size:6.6px;fill:#059669">No-Word-0 Balneo&lt;-&gt;Q20 r=+0.513 (p=0.0007) — ENTIRE Line 0 is Header Mode!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Para-Final vs Body Line-Final Endings (Exp541)</text>
+  <text x="614" y="126" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-edy (Para-Final UP)</text>
+  <rect x="620" y="117" width="102.5" height="8" rx="2" fill="#059669"/>
+  <text x="727.5" y="126" class="val" style="font-size:6.2px;fill:#059669">1.86x (13.2% vs 7.1%)</text>
+  <text x="614" y="162" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-in (Para-Final UP)</text>
+  <rect x="620" y="153" width="93.8" height="8" rx="2" fill="#2563eb"/>
+  <text x="718.8" y="162" class="val" style="font-size:6.2px;fill:#2563eb">1.71x (17.5% vs 10.3%)</text>
+  <text x="614" y="198" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-y (Para-Final UP)</text>
+  <rect x="620" y="189" width="72.0" height="8" rx="2" fill="#7c3aed"/>
+  <text x="697.0" y="198" class="val" style="font-size:6.2px;fill:#7c3aed">1.31x (50.3% vs 38.4%)</text>
+  <text x="614" y="234" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-l (Near Neutral)</text>
+  <rect x="620" y="225" width="42.2" height="8" rx="2" fill="#94a3b8"/>
+  <text x="667.2" y="234" class="val" style="font-size:6.2px;fill:#94a3b8">0.77x (9.9% vs 12.9%)</text>
+  <text x="614" y="270" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-am (Line-Margin ONLY)</text>
+  <rect x="620" y="261" width="22.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="647.7" y="270" class="val" style="font-size:6.2px;fill:#dc2626">0.41x (7.0% vs 17.0%)</text>
+  <text x="614" y="306" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-m (Line-Margin ONLY)</text>
+  <rect x="620" y="297" width="23.3" height="8" rx="2" fill="#b91c1c"/>
+  <text x="648.3" y="306" class="val" style="font-size:6.2px;fill:#b91c1c">0.42x (8.7% vs 20.4%)</text>
+  <line x1="482" y1="344" x2="880" y2="344" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="368" class="val" style="font-size:7.1px;fill:#0f172a">Para-Final vs Line-Final Dissociation (O-&gt;E r=+0.605):</text>
+  <text x="482" y="392" class="axis" style="font-size:6.6px;fill:#dc2626">• -m/-am drops 2.4x at paragraph end (8.7% vs 20.4%, p=3.2e-9): it is a</text>
+  <text x="482" y="409" class="axis" style="font-size:6.6px;fill:#dc2626">  RIGHT-MARGIN LINE-WRAP marker, NOT a paragraph closer!</text>
+  <text x="482" y="431" class="axis" style="font-size:6.6px;fill:#059669">• Para-final words are longer (5.46 vs 4.5 ch) &amp; boost -edy (1.86x), -in (1.71x).</text>
+  <text x="482" y="453" class="axis" style="font-size:6.6px;fill:#1e293b">• Length-matched closing interior still shifts slightly (JSD=0.0153b, p=0.002).</text>
+  <text x="28" y="498" class="note">v15.46.0 (Exp539-541): Line 0 mixes framing roots + own-body topic preview across ALL words (17.3x p/f); -m is a right-margin wrap marker (0.42x at para-end); 0 plaintext.</text>
+</svg>

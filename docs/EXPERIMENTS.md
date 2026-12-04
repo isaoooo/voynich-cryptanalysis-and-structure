@@ -2372,3 +2372,22 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **`Authentic_Latin_Macer`**: Vertical Odd→Even **`r = +0.6059 (p = 4.38e-8)`**, Vertical-vs-Horizontal **`r = +0.012` (orthogonal!)**, Opening-vs-Closing JSD **`0.5549b (p = 0.002)`** (vs shuffled null `r = -0.233, p = 0.565`). Matches MS 408's 2D orthogonality, whereas MS 408's vertical shift concentrates specifically on Line 0 (`Exp536`). Zero historical plaintext words claimed.
 
 ![Figure 165 — 165-Figure Milestone: Line-0 Dissection, Zero-Shot Codex Transfer & 2D Grammar vs Authentic Latin Macer](../figures/fig165_exp536_538_165fig_milestone_line0_dissection_zeroshot_and_macer_2d.svg)
+
+
+---
+
+## 163. Line-0 Own-Body Preview, Full-Line Header Mode & Paragraph-Final vs Line-Final Marker Audit (`exp539`–`exp541`, `Fig. 166`)
+
+Building directly on the 2-stage `[Line-0 Header] -> [Homogeneous Body]` architecture established in `Exp536`–`Exp538`, we test what Line 0 actually does, whether its special grammar is confined to Word 0 (drop-cap) or spans the entire line, and whether the short paragraph-closing line carries a dedicated closer:
+
+1. **Line-0 Header Previews Its Own Paragraph Body Above Same-Folio Peers (`exp539`)**:
+   - Across `468` Currier-B/Other-Prose paragraphs with at least one same-folio peer paragraph, Line 0's pure-root vector matches its **own paragraph body (`cos = 0.3661`)** significantly better than **other paragraph bodies on the exact same folio (`0.3289`, `delta = +0.0372, Wilcoxon p = 3.67e-8`; blind Odd `+0.0335`, Even `+0.0413`)**. The effect peaks in **Q20 Starred Recipes (`n = 231`: `0.3806 vs 0.3273`, `delta = +0.0533, p = 1.10e-8`, raw words `p = 0.00158`)** and `Other_Prose` (`+0.0301, p = 0.048`).
+   - Crucially, **Top-6 Opening Roots (`fch, pch, pa, tsh, ted, to`)** repeat in their own body only **`13.1%`** of the time (vs `12.5%` in same-folio peers — Line-0-dedicated framing markers!), whereas the **Other-62 Pure Roots** on Line 0 repeat in their own body **`57.3%`** of the time (vs `53.6%` in same-folio peers — topic preview!).
+2. **Word-0 Removal Confound Control Proves Full-Line Header Mode (`exp540`)**:
+   - Removing **Word 0** of Line 0 completely STILL preserves the cross-scribe `Balneo<->Q20` vertical root correlation (**`r = +0.5135, p = 0.00070, n = 40`** vs full `+0.5514`).
+   - Dissecting all 4 intra-line slots shows that **`p/f`-gallows** are enriched not only on Word 0 (`60.69% vs 1.97%`, `30.9x`), but across **every remaining slot of Line 0**: Early `w1..2` (`14.1x`), Mid (`18.2x`), and Final Word (`17.0x`) — pooling across `Words 1..end` to **`15.86% vs 0.92%` (`17.26x, p = 2.02e-306`; blind Odd `13.89x`, Even `22.86x`)**. Likewise, **Top-6 Opening Roots** stay **`8.18x`** enriched across `Words 1..end` (`9.86% vs 1.21%, p = 6.13e-136`). Thus Line 0 is a **full-line Header Mode**, not a drop-cap first word!
+3. **Paragraph-Final Word vs Body Line-Final Word Dissociation (`exp541`)**:
+   - Comparing `485` paragraph-final words against `1,752` body line-final words reveals a sharp, blind-replicating split (`ending JSD = 0.0720 bits, perm p = 0.002`; **Odd→Even ending enrichment `r = +0.6052, p = 0.00365`**).
+   - Surprisingly, **`-m` (`-am`) DROPS by `2.4x`** at paragraph end (**`8.66% vs 20.43%`, `0.424x, p = 3.19e-9`**; `-am 7.01% vs 17.01%, p = 6.32e-8`), while paragraph-final words are longer (`5.46 vs 4.50` chars) and surge in **`-y` (`50.31% vs 38.41%, p = 3.13e-6`)**, **`-edy` (`13.20% vs 7.08%, 1.86x, p = 2.61e-5`)**, and **`-in` (`17.53% vs 10.27%, 1.71x, p = 1.75e-5`)**. This proves `-m/-am` is a **right-margin line-wrap marker** (triggered when a full line hits the right margin, absent when a short closing line ends early at `6.46` words!), while a length-matched closing-interior control still shows a small residual shift (`JSD = 0.0153 bits, p = 0.002`; `0` historical plaintext words claimed).
+
+![Figure 166 — Line-0 Own-Body Preview, Word-0 Removal Control & Paragraph-Final vs Line-Final Marker Audit](../figures/fig166_exp539_541_line0_preview_word0_removal_and_closing_marker.svg)

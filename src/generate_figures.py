@@ -15664,6 +15664,96 @@ def build_fig165_exp536_538(r536: dict, r537: dict, r538: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig166_exp539_541(r539: dict, r540: dict, r541: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 166: Line-0 Own-Body Preview (Exp539), Full-Line Header vs Word-0 Control (Exp540) & Paragraph-Final vs Line-Final Marker Audit (Exp541)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 166 — Line-0 Own-Body Preview (Exp539), Word-0 Removal Control (Exp540) &amp; Closing Marker (Exp541)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Line 0 previews its own body above same-folio peers (p=3.7e-8); ENTIRE Line 0 is p/f Header Mode (17.3x w/o Word 0); Para-Final drops -m (0.42x) &amp; boosts -edy/-in!</text>'
+    )
+
+    # Panel A (Top-Left): Exp539 Line-0 -> Own Body Preview vs Same-Folio Peer Control
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Line-0 -&gt; Own Body vs Same-Folio Peer (Exp539)</text>')
+    s39 = r539["section_preview_tests"]
+    a_rows = [
+        ("ALL Currier-B (n=468)", s39["ALL_CURRIER_B_PROSE"], "#059669"),
+        ("Q20 Recipes (n=231)", s39["Q20"], "#2563eb"),
+        ("Other Prose (n=96)", s39["Other_Prose"], "#7c3aed"),
+        ("Balneo (n=87)", s39["Balneo"], "#d97706"),
+        ("Herbal-A (n=147)", s39["Herbal_A"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yc = 114 + idx * 24
+        own = d["pure_roots_own_body_cos"]
+        fol = d["pure_roots_same_folio_other_cos"]
+        bw1 = min(max((own / 0.45) * 115.0, 5.0), 115.0)
+        bw2 = min(max((fol / 0.45) * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="154" y="{yc - 6}" width="{bw1:.1f}" height="6" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="154" y="{yc + 1}" width="{bw2:.1f}" height="5" rx="1.5" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{154 + max(bw1, bw2) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px;fill:{col}">+{d["pure_roots_delta_vs_same_folio"]:.3f} (p={d["pure_roots_p_vs_same_folio"]})</text>')
+    rr = r539["top6_vs_other62_body_repeat_rates"]
+    lines.append(f'  <text x="40" y="255" class="note" style="font-size:6.4px">Top-6 Opening Roots repeat in own body only {rr["top6_repeat_in_own_body_pct"]}% (frame) vs Other-62 {rr["other62_repeat_in_own_body_pct"]}% (topic)!</text>')
+
+    # Panel B (Bottom-Left): Exp540 Full-Line Header vs Word-0 Removal Confound Control
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Line-0 Slot Anatomy &amp; Word-0 Removal (Exp540)</text>')
+    sa = r540["slot_anatomy_balneo_q20"]
+    b_rows = [
+        ("Slot 0 (First Word)", sa["Slot0_FirstWord"]["features"]["pf_gallows"]["ratio_l0_over_body"], sa["Slot0_FirstWord"]["features"]["top6_open_root"]["ratio_l0_over_body"], "#dc2626"),
+        ("Slot 1 (Words 1..2)", sa["Slot1_Early_w1_2"]["features"]["pf_gallows"]["ratio_l0_over_body"], sa["Slot1_Early_w1_2"]["features"]["top6_open_root"]["ratio_l0_over_body"], "#2563eb"),
+        ("Slot 2 (Mid Line)", sa["Slot2_Mid"]["features"]["pf_gallows"]["ratio_l0_over_body"], sa["Slot2_Mid"]["features"]["top6_open_root"]["ratio_l0_over_body"], "#059669"),
+        ("Slot 3 (Final Word)", sa["Slot3_FinalWord"]["features"]["pf_gallows"]["ratio_l0_over_body"], sa["Slot3_FinalWord"]["features"]["top6_open_root"]["ratio_l0_over_body"], "#7c3aed"),
+    ]
+    for idx, (lbl, pf_r, t6_r, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max((pf_r / 32.0) * 120.0, 6.0), 120.0)
+        lines.append(f'  <text x="142" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px;fill:{col}">p/f {pf_r:.1f}x | Top6 {t6_r:.1f}x</text>')
+    w0t = r540["word0_removal_vertical_correlation_test"]
+    lines.append(f'  <text x="40" y="456" class="val" style="font-size:6.6px;fill:#059669">No-Word-0 Balneo&lt;-&gt;Q20 r={w0t["no_line0_word0_balneo_q20_r"]:+.3f} (p={w0t["no_line0_word0_p"]}) — ENTIRE Line 0 is Header Mode!</text>')
+
+    # Panel C (Right): Exp541 Paragraph-Final vs Body Line-Final Word Endings
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Para-Final vs Body Line-Final Endings (Exp541)</text>')
+    pf = r541["para_final_vs_body_line_final_word"]
+    ce = pf["candidate_endings"]
+    c_rows = [
+        ("-edy (Para-Final UP)", ce["-edy"], "#059669"),
+        ("-in (Para-Final UP)", ce["-in"], "#2563eb"),
+        ("-y (Para-Final UP)", ce["-y"], "#7c3aed"),
+        ("-l (Near Neutral)", ce["-l"], "#94a3b8"),
+        ("-am (Line-Margin ONLY)", ce["-am"], "#dc2626"),
+        ("-m (Line-Margin ONLY)", ce["-m"], "#b91c1c"),
+    ]
+    for idx, (lbl, d, col) in enumerate(c_rows):
+        yc = 122 + idx * 36
+        rat = d["ratio_pf_over_bf"]
+        bw = min(max((rat / 2.0) * 110.0, 6.0), 110.0)
+        lines.append(f'  <text x="614" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="620" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{620 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px;fill:{col}">{rat:.2f}x ({d["para_final_pct"]:.1f}% vs {d["body_line_final_pct"]:.1f}%)</text>')
+    lines.append('  <line x1="482" y1="344" x2="880" y2="344" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="368" class="val" style="font-size:7.1px;fill:#0f172a">Para-Final vs Line-Final Dissociation (O-&gt;E r={pf["odd_to_even_ending_enrichment_r"]:+.3f}):</text>')
+    lines.append(f'  <text x="482" y="392" class="axis" style="font-size:6.6px;fill:#dc2626">• -m/-am drops 2.4x at paragraph end (8.7% vs 20.4%, p=3.2e-9): it is a</text>')
+    lines.append('  <text x="482" y="409" class="axis" style="font-size:6.6px;fill:#dc2626">  RIGHT-MARGIN LINE-WRAP marker, NOT a paragraph closer!</text>')
+    lines.append(f'  <text x="482" y="431" class="axis" style="font-size:6.6px;fill:#059669">• Para-final words are longer ({pf["mean_para_final_word_chars"]} vs {pf["mean_body_line_final_word_chars"]} ch) &amp; boost -edy (1.86x), -in (1.71x).</text>')
+    lm = r541["length_matched_truncation_control"]
+    lines.append(f'  <text x="482" y="453" class="axis" style="font-size:6.6px;fill:#1e293b">• Length-matched closing interior still shifts slightly (JSD={lm["closing_interior_vs_length_matched_body_prefix_jsd_bits"]:.4f}b, p={lm["length_matched_perm_p"]}).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.46.0 (Exp539-541): Line 0 mixes framing roots + own-body topic preview across ALL words (17.3x p/f); -m is a right-margin wrap marker (0.42x at para-end); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16191,6 +16281,9 @@ def generate_figures() -> list[Path]:
     r536 = json.loads((RESULTS_DIR / "exp536_shared_balneo_q20_opening_vs_closing_roots_gallows_and_affix_atlas.json").read_text(encoding="utf-8"))
     r537 = json.loads((RESULTS_DIR / "exp537_herbalB_and_astro_paragraph_vertical_progression_transfer.json").read_text(encoding="utf-8"))
     r538 = json.loads((RESULTS_DIR / "exp538_165fig_milestone_latin_macer_apicius_paragraph_vertical_progression_benchmark.json").read_text(encoding="utf-8"))
+    r539 = json.loads((RESULTS_DIR / "exp539_line0_header_to_own_body_preview_and_exclusivity.json").read_text(encoding="utf-8"))
+    r540 = json.loads((RESULTS_DIR / "exp540_line0_header_internal_slot_grammar_and_opening_roots.json").read_text(encoding="utf-8"))
+    r541 = json.loads((RESULTS_DIR / "exp541_paragraph_closing_short_line_marker_and_truncation_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16358,6 +16451,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig163_exp530_532_530exp_milestone_card_chaining_substitutions_and_q20_progression.svg", build_fig163_exp530_532(r530, r531, r532)),
         (FIGURES_DIR / "fig164_exp533_535_vertical_axis_substitutions_and_balneo_q20_grammar.svg", build_fig164_exp533_535(r533, r534, r535)),
         (FIGURES_DIR / "fig165_exp536_538_165fig_milestone_line0_dissection_zeroshot_and_macer_2d.svg", build_fig165_exp536_538(r536, r537, r538)),
+        (FIGURES_DIR / "fig166_exp539_541_line0_preview_word0_removal_and_closing_marker.svg", build_fig166_exp539_541(r539, r540, r541)),
     ]
     written = []
     for path, content in outputs:

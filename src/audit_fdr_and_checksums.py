@@ -487,6 +487,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r536 = load("exp536_shared_balneo_q20_opening_vs_closing_roots_gallows_and_affix_atlas.json")
     r537 = load("exp537_herbalB_and_astro_paragraph_vertical_progression_transfer.json")
     r538 = load("exp538_165fig_milestone_latin_macer_apicius_paragraph_vertical_progression_benchmark.json")
+    r539 = load("exp539_line0_header_to_own_body_preview_and_exclusivity.json")
+    r540 = load("exp540_line0_header_internal_slot_grammar_and_opening_roots.json")
+    r541 = load("exp541_paragraph_closing_short_line_marker_and_truncation_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1364,6 +1367,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp537_zero_shot_other_prose_vpos_spearman", "positive_claim", float(r537["zero_shot_transfers"]["Unseen_Other_Prose"]["p_value"])),
         ("exp537_zero_shot_herbalB_vpos_spearman", "positive_claim", float(r537["zero_shot_transfers"]["Unseen_Herbal_B"]["p_value"])),
         ("exp538_latin_macer_76ch_odd_even_vpos_spearman", "positive_claim", float(r538["Authentic_Latin_Macer_76Chapters"]["odd_even_vertical_p"])),
+        ("exp539_line0_own_body_preview_vs_same_folio_wilcoxon", "positive_claim", float(r539["section_preview_tests"]["ALL_CURRIER_B_PROSE"]["pure_roots_p_vs_same_folio"])),
+        ("exp539_q20_line0_own_body_preview_vs_same_folio_wilcoxon", "positive_claim", float(r539["section_preview_tests"]["Q20"]["pure_roots_p_vs_same_folio"])),
+        ("exp540_line0_words1plus_pf_gallows_enrichment_chi2", "positive_claim", float(r540["line0_words1plus_vs_body_words1plus"]["features"]["pf_gallows"]["p_value"])),
+        ("exp540_word0_removed_balneo_q20_vertical_spearman", "positive_claim", float(r540["word0_removal_vertical_correlation_test"]["no_line0_word0_p"])),
+        ("exp541_para_final_vs_body_line_final_m_drop_chi2", "positive_claim", float(r541["para_final_vs_body_line_final_word"]["candidate_endings"]["-m"]["p_value"])),
+        ("exp541_para_final_ending_odd_even_replication_spearman", "positive_claim", float(r541["para_final_vs_body_line_final_word"]["odd_to_even_ending_enrichment_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
