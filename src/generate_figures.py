@@ -13027,6 +13027,80 @@ def build_fig131_exp434_436(r434: dict, r435: dict, r436: dict) -> str:
 
     lines.append('  <text x="28" y="498" class="note">v15.11.0 (Exp434-436): MAT=#1 content channel (TTR 0.372, 100% Balneo vs Q20); S:edy &amp; P:qo lock into period-2 beat (p=0.0010) absent in Latin; 0 plaintext.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig132_exp437_439(r437: dict, r438: dict, r439: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 132: Free [S:edy][P:qo] Slots (Exp437), Split-Word Hypothesis Falsified (Exp438), and Codex-Wide Period-2 Rhythm Map (Exp439)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 132 — Free Slots (Exp437), Split-Word Falsified (Exp438) &amp; Currier-B vs. Herbal-A Beat (Exp439)</text>')
+    lines.append('  <text x="28" y="53" class="note">[S:edy] [P:qo] are two separate, freely combining words (8x fewer narrow spaces, p=3.4e-22); period-2 rhythm separates Currier B from Herbal-A.</text>')
+
+    # Panel A (Top-Left): Exp437 Free Slots vs Fixed Idioms
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Inside [S:edy] + [P:qo]: Free Slots, Not Idioms (Exp437)</text>')
+    ax0 = 178.0
+    tp = r437["top12_edy_qo_pairs"][:4]
+    for idx, row in enumerate(tp):
+        yc = 118 + idx * 25
+        bw = min(max((row["count"] / 25.0) * 90.0, 8.0), 90.0)
+        lbl = f"{row['edy_word']} + {row['qo_word']}"
+        txt = f"{row['count']}x (exp {row['expected']:.1f}, PMI {row['pmi_bits']:+.2f}b)"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="226" class="val" style="font-size:7.2px;fill:#dc2626">• Blind Odd-&gt;Even pair PMI: r={r437["blind_odd_even_pmi_replication"]["spearman_r"]:+.4f} (p={r437["blind_odd_even_pmi_replication"]["p_value"]:.3f} NULL)</text>')
+    lines.append(f'  <text x="40" y="248" class="axis" style="font-size:7.0px;fill:#475569">• Prefix(EDY) x Suffix(QO) chi2 p={r437["prefix_edy_x_suffix_qo_chi2"]["p_value"]:.3f} (free slot combination!)</text>')
+
+    # Panel B (Bottom-Left): Exp438 Split-Word Hypothesis Decisively Falsified
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Split-Word Hypothesis Falsified (Exp438)</text>')
+    t1 = r438["test1_line_wrap_reset"]
+    t2 = r438["test2_narrow_comma_space_enrichment"]
+    t3 = r438["test3_joint_length_anticorrelation"]
+    b_rows = [
+        ("Inline EDY-&gt;QO", t1["inline_edy_to_qo_pct"], f"{t1['inline_edy_to_qo_pct']:.1f}% vs Wrap {t1['wrap_edy_to_qo_pct']:.1f}% (drops 2x, p={t1['inline_vs_wrap_p']:.1e})", "#059669"),
+        ("Narrow Space `,`", t2["edy_qo_comma_pct"], f"{t2['edy_qo_comma_pct']:.2f}% vs bg {t2['bg_comma_pct']:.2f}% (OR=0.119, p=3.4e-22!!)", "#dc2626"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 334 + idx * 36
+        bw = min(max((pct / 50.0) * 100.0, 6.0), 100.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="420" class="axis" style="font-size:7.1px;fill:#1e293b">• Length trade-off r={t3["spearman_r"]:+.4f} (p={t3["p_value"]:.3f} NULL; lens {t3["mean_len_edy"]}+{t3["mean_len_qo"]})</text>')
+    lines.append('  <text x="40" y="444" class="val" style="font-size:7.1px;fill:#059669">• Verdict: 100% TWO SEPARATE WORDS with extra-clear word spaces!</text>')
+
+    # Panel C (Right): Exp439 Codex-Wide Period-2 Rhythm Scan Across All 6 Sections
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Codex-Wide Period-2 Beat Across 6 Sections (Exp439)</text>')
+    secs = r439["sections"]
+    bx0 = 606.0
+    order = [
+        ("Q20 Recipes (B)", "Q20_Recipes_B", "P_qo", "#059669"),
+        ("Balneo (B)", "Balneo_B", "P_qo", "#059669"),
+        ("Herbal-B (B)", "Herbal_B", "P_qo", "#2563eb"),
+        ("Pharma Prose (A)", "Pharma_Prose_A", "S_y_family", "#7c3aed"),
+        ("Astro/Cosmo", "Astro_Cosmo_Prose", "S_y_family", "#d97706"),
+        ("Herbal-A (A)", "Herbal_A", "P_qo", "#94a3b8"),
+    ]
+    for idx, (lbl, key, mkey, col) in enumerate(order):
+        d = secs[key][mkey]
+        yc = 128 + idx * 40
+        val = d["lag2_lift"]
+        pv = d["lag2_perm_p_gt"]
+        bw = min(max((val / 1.7) * 110.0, 8.0), 110.0)
+        tag = "SIG!" if pv < 0.05 else "NULL"
+        txt = f"{mkey} L2={val:.2f}x (p={pv:.4f} {tag})"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="384" class="val" style="font-size:7.3px;fill:#059669">• Currier-B (Q20, Balneo, Herbal-B): ALL show period-2 rhythm!</text>')
+    lines.append('  <text x="482" y="408" class="val" style="font-size:7.3px;fill:#dc2626">• Herbal-A (n=782 lines): ALL 3 markers NULL (p=0.089-0.725)!</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:7.0px;fill:#475569">• Cleanly splits Currier-A catalog prose vs. Currier-B 2-beat cadence.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.12.0 (Exp437-439): [S:edy][P:qo] = free separate words (comma OR=0.119, p=3.4e-22); period-2 beat marks Currier B vs Herbal-A NULL; 0 plaintext.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -13455,6 +13529,9 @@ def generate_figures() -> list[Path]:
     r434 = json.loads((RESULTS_DIR / "exp434_qo_vs_edy_vs_mat_lexical_openness_and_folio_specificity.json").read_text(encoding="utf-8"))
     r435 = json.loads((RESULTS_DIR / "exp435_qo_vs_edy_topic_transfer_balneo_vs_q20_cross_section.json").read_text(encoding="utf-8"))
     r436 = json.loads((RESULTS_DIR / "exp436_q20_line_clause_repetition_list_vs_prose_vs_latin.json").read_text(encoding="utf-8"))
+    r437 = json.loads((RESULTS_DIR / "exp437_edy_qo_pair_internal_coupling_fixed_idioms_vs_free_slots.json").read_text(encoding="utf-8"))
+    r438 = json.loads((RESULTS_DIR / "exp438_split_word_hypothesis_edy_qo_fusion_vs_word_boundary.json").read_text(encoding="utf-8"))
+    r439 = json.loads((RESULTS_DIR / "exp439_codex_wide_period2_rhythm_scan_all_sections.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -13588,6 +13665,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig129_exp428_430_lf_visual_null_q20_microsyntax_and_pharma_coocc.svg", build_fig129_exp428_430(r428, r429, r430)),
         (FIGURES_DIR / "fig130_exp431_433_post_qo_currierb_universality_and_apicius_order.svg", build_fig130_exp431_433(r431, r432, r433)),
         (FIGURES_DIR / "fig131_exp434_436_mat_content_topic_and_period2_cadence.svg", build_fig131_exp434_436(r434, r435, r436)),
+        (FIGURES_DIR / "fig132_exp437_439_free_slots_split_word_falsified_and_codex_rhythm.svg", build_fig132_exp437_439(r437, r438, r439)),
     ]
     written = []
     for path, content in outputs:

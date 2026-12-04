@@ -390,6 +390,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r434 = load("exp434_qo_vs_edy_vs_mat_lexical_openness_and_folio_specificity.json")
     r435 = load("exp435_qo_vs_edy_topic_transfer_balneo_vs_q20_cross_section.json")
     r436 = load("exp436_q20_line_clause_repetition_list_vs_prose_vs_latin.json")
+    r437 = load("exp437_edy_qo_pair_internal_coupling_fixed_idioms_vs_free_slots.json")
+    r438 = load("exp438_split_word_hypothesis_edy_qo_fusion_vs_word_boundary.json")
+    r439 = load("exp439_codex_wide_period2_rhythm_scan_all_sections.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1086,6 +1089,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp436_balneo_sedy_cv_rhythm_perm", "positive_claim", float(r436["Balneo_S_edy"]["cv_perm_p_lt_rhythmic"])),
         ("exp436_balneo_pqo_lag2_rhythm_perm", "positive_claim", float(r436["Balneo_P_qo"]["lag2_perm_p_gt"])),
         ("exp436_apicius_noun_lag2_null_check", "null_result", float(r436["Apicius_NOUN"]["lag2_perm_p_gt"])),
+        ("exp437_edy_qo_odd_even_pmi_null_check", "null_result", float(r437["blind_odd_even_pmi_replication"]["p_value"])),
+        ("exp438_edy_qo_inline_vs_wrap_fisher", "positive_claim", float(r438["test1_line_wrap_reset"]["inline_vs_wrap_p"])),
+        ("exp438_edy_qo_comma_avoidance_fisher", "positive_claim", float(r438["test2_narrow_comma_space_enrichment"]["fisher_p"])),
+        ("exp438_edy_qo_length_anticorr_null_check", "null_result", float(r438["test3_joint_length_anticorrelation"]["p_value"])),
+        ("exp439_q20_pch_sh_lag2_rhythm_perm", "positive_claim", float(r439["sections"]["Q20_Recipes_B"]["P_ch_sh"]["lag2_perm_p_gt"])),
+        ("exp439_balneo_pch_sh_lag2_rhythm_perm", "positive_claim", float(r439["sections"]["Balneo_B"]["P_ch_sh"]["lag2_perm_p_gt"])),
+        ("exp439_pharma_sy_lag2_rhythm_perm", "positive_claim", float(r439["sections"]["Pharma_Prose_A"]["S_y_family"]["lag2_perm_p_gt"])),
+        ("exp439_herbalA_pqo_lag2_null_check", "null_result", float(r439["sections"]["Herbal_A"]["P_qo"]["lag2_perm_p_gt"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

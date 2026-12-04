@@ -1,0 +1,185 @@
+{
+  "experiment": "Exp439",
+  "sections": {
+    "Q20_Recipes_B": {
+      "n_lines_ge6": 1000,
+      "P_qo": {
+        "rate": 0.1647,
+        "lag1_lift": 1.427,
+        "lag2_lift": 1.474,
+        "lag2_perm_p_gt": 0.001,
+        "gap_cv": 0.7141,
+        "null_gap_cv": 0.7011,
+        "cv_perm_p_lt_rhythmic": 0.8112
+      },
+      "P_ch_sh": {
+        "rate": 0.2269,
+        "lag1_lift": 0.893,
+        "lag2_lift": 1.225,
+        "lag2_perm_p_gt": 0.001,
+        "gap_cv": 0.6085,
+        "null_gap_cv": 0.7025,
+        "cv_perm_p_lt_rhythmic": 0.001
+      },
+      "S_y_family": {
+        "rate": 0.3666,
+        "lag1_lift": 1.233,
+        "lag2_lift": 1.177,
+        "lag2_perm_p_gt": 0.001,
+        "gap_cv": 0.7065,
+        "null_gap_cv": 0.7156,
+        "cv_perm_p_lt_rhythmic": 0.2178
+      }
+    },
+    "Balneo_B": {
+      "n_lines_ge6": 704,
+      "P_qo": {
+        "rate": 0.2218,
+        "lag1_lift": 1.088,
+        "lag2_lift": 1.224,
+        "lag2_perm_p_gt": 0.001,
+        "gap_cv": 0.7125,
+        "null_gap_cv": 0.6957,
+        "cv_perm_p_lt_rhythmic": 0.8322
+      },
+      "P_ch_sh": {
+        "rate": 0.2291,
+        "lag1_lift": 0.641,
+        "lag2_lift": 1.192,
+        "lag2_perm_p_gt": 0.001,
+        "gap_cv": 0.5598,
+        "null_gap_cv": 0.6759,
+        "cv_perm_p_lt_rhythmic": 0.001
+      },
+      "S_y_family": {
+        "rate": 0.5015,
+        "lag1_lift": 1.004,
+        "lag2_lift": 1.049,
+        "lag2_perm_p_gt": 0.006,
+        "gap_cv": 0.6038,
+        "null_gap_cv": 0.6356,
+        "cv_perm_p_lt_rhythmic": 0.001
+      }
+    },
+    "Herbal_B": {
+      "n_lines_ge6": 319,
+      "P_qo": {
+        "rate": 0.0944,
+        "lag1_lift": 1.083,
+        "lag2_lift": 1.434,
+        "lag2_perm_p_gt": 0.036,
+        "gap_cv": 0.6504,
+        "null_gap_cv": 0.6643,
+        "cv_perm_p_lt_rhythmic": 0.3666
+      },
+      "P_ch_sh": {
+        "rate": 0.2286,
+        "lag1_lift": 1.029,
+        "lag2_lift": 1.149,
+        "lag2_perm_p_gt": 0.1229,
+        "gap_cv": 0.6818,
+        "null_gap_cv": 0.7097,
+        "cv_perm_p_lt_rhythmic": 0.0939
+      },
+      "S_y_family": {
+        "rate": 0.3827,
+        "lag1_lift": 1.198,
+        "lag2_lift": 1.188,
+        "lag2_perm_p_gt": 0.003,
+        "gap_cv": 0.7155,
+        "null_gap_cv": 0.6857,
+        "cv_perm_p_lt_rhythmic": 0.9351
+      }
+    },
+    "Herbal_A": {
+      "n_lines_ge6": 782,
+      "P_qo": {
+        "rate": 0.0807,
+        "lag1_lift": 1.791,
+        "lag2_lift": 1.164,
+        "lag2_perm_p_gt": 0.7253,
+        "gap_cv": 0.6685,
+        "null_gap_cv": 0.6406,
+        "cv_perm_p_lt_rhythmic": 0.7992
+      },
+      "P_ch_sh": {
+        "rate": 0.2445,
+        "lag1_lift": 1.226,
+        "lag2_lift": 1.195,
+        "lag2_perm_p_gt": 0.0889,
+        "gap_cv": 0.6299,
+        "null_gap_cv": 0.6728,
+        "cv_perm_p_lt_rhythmic": 0.007
+      },
+      "S_y_family": {
+        "rate": 0.2514,
+        "lag1_lift": 1.262,
+        "lag2_lift": 1.181,
+        "lag2_perm_p_gt": 0.2867,
+        "gap_cv": 0.6495,
+        "null_gap_cv": 0.6652,
+        "cv_perm_p_lt_rhythmic": 0.1379
+      }
+    },
+    "Pharma_Prose_A": {
+      "n_lines_ge6": 99,
+      "P_qo": {
+        "rate": 0.1151,
+        "lag1_lift": 1.202,
+        "lag2_lift": 1.5,
+        "lag2_perm_p_gt": 0.1039,
+        "gap_cv": 0.8901,
+        "null_gap_cv": 0.8728,
+        "cv_perm_p_lt_rhythmic": 0.5734
+      },
+      "P_ch_sh": {
+        "rate": 0.2665,
+        "lag1_lift": 0.981,
+        "lag2_lift": 1.089,
+        "lag2_perm_p_gt": 0.3896,
+        "gap_cv": 0.7265,
+        "null_gap_cv": 0.7923,
+        "cv_perm_p_lt_rhythmic": 0.1039
+      },
+      "S_y_family": {
+        "rate": 0.2257,
+        "lag1_lift": 1.231,
+        "lag2_lift": 1.344,
+        "lag2_perm_p_gt": 0.001,
+        "gap_cv": 0.7899,
+        "null_gap_cv": 0.8154,
+        "cv_perm_p_lt_rhythmic": 0.3596
+      }
+    },
+    "Astro_Cosmo_Prose": {
+      "n_lines_ge6": 79,
+      "P_qo": {
+        "rate": 0.1164,
+        "lag1_lift": 1.941,
+        "lag2_lift": 1.533,
+        "lag2_perm_p_gt": 0.6583,
+        "gap_cv": 0.7754,
+        "null_gap_cv": 0.7031,
+        "cv_perm_p_lt_rhythmic": 0.8032
+      },
+      "P_ch_sh": {
+        "rate": 0.2314,
+        "lag1_lift": 1.259,
+        "lag2_lift": 1.235,
+        "lag2_perm_p_gt": 0.2428,
+        "gap_cv": 0.6243,
+        "null_gap_cv": 0.6761,
+        "cv_perm_p_lt_rhythmic": 0.1578
+      },
+      "S_y_family": {
+        "rate": 0.3493,
+        "lag1_lift": 1.294,
+        "lag2_lift": 1.239,
+        "lag2_perm_p_gt": 0.029,
+        "gap_cv": 0.7176,
+        "null_gap_cv": 0.662,
+        "cv_perm_p_lt_rhythmic": 0.9171
+      }
+    }
+  }
+}

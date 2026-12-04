@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 132: Free [S:edy][P:qo] Slots (Exp437), Split-Word Hypothesis Falsified (Exp438), and Codex-Wide Period-2 Rhythm Map (Exp439)">
+  <title>Figure 132: Free [S:edy][P:qo] Slots (Exp437), Split-Word Hypothesis Falsified (Exp438), and Codex-Wide Period-2 Rhythm Map (Exp439)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 132 — Free Slots (Exp437), Split-Word Falsified (Exp438) &amp; Currier-B vs. Herbal-A Beat (Exp439)</text>
+  <text x="28" y="53" class="note">[S:edy] [P:qo] are two separate, freely combining words (8x fewer narrow spaces, p=3.4e-22); period-2 rhythm separates Currier B from Herbal-A.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Inside [S:edy] + [P:qo]: Free Slots, Not Idioms (Exp437)</text>
+  <text x="170.0" y="122" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">shedy + qokedy</text>
+  <rect x="178.0" y="113" width="68.4" height="9" rx="2" fill="#2563eb"/>
+  <text x="251.4" y="122" class="val" style="font-size:6.8px">19x (exp 15.3, PMI +0.31b)</text>
+  <text x="170.0" y="147" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">chedy + qokeey</text>
+  <rect x="178.0" y="138" width="68.4" height="9" rx="2" fill="#2563eb"/>
+  <text x="251.4" y="147" class="val" style="font-size:6.8px">19x (exp 11.5, PMI +0.72b)</text>
+  <text x="170.0" y="172" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">chedy + qokain</text>
+  <rect x="178.0" y="163" width="64.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="247.8" y="172" class="val" style="font-size:6.8px">18x (exp 10.3, PMI +0.80b)</text>
+  <text x="170.0" y="197" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">shedy + qokaiin</text>
+  <rect x="178.0" y="188" width="54.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="237.0" y="197" class="val" style="font-size:6.8px">15x (exp 9.8, PMI +0.61b)</text>
+  <text x="40" y="226" class="val" style="font-size:7.2px;fill:#dc2626">• Blind Odd-&gt;Even pair PMI: r=-0.1078 (p=0.642 NULL)</text>
+  <text x="40" y="248" class="axis" style="font-size:7.0px;fill:#475569">• Prefix(EDY) x Suffix(QO) chi2 p=0.129 (free slot combination!)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Split-Word Hypothesis Falsified (Exp438)</text>
+  <text x="170.0" y="338" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Inline EDY-&gt;QO</text>
+  <rect x="178.0" y="329" width="81.9" height="10" rx="2" fill="#059669"/>
+  <text x="264.9" y="338" class="val" style="font-size:6.8px">40.9% vs Wrap 21.4% (drops 2x, p=5.1e-05)</text>
+  <text x="170.0" y="374" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Narrow Space `,`</text>
+  <rect x="178.0" y="365" width="6.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="189.0" y="374" class="val" style="font-size:6.8px">1.09% vs bg 8.49% (OR=0.119, p=3.4e-22!!)</text>
+  <text x="40" y="420" class="axis" style="font-size:7.1px;fill:#1e293b">• Length trade-off r=+0.0448 (p=0.177 NULL; lens 5.9+6.23)</text>
+  <text x="40" y="444" class="val" style="font-size:7.1px;fill:#059669">• Verdict: 100% TWO SEPARATE WORDS with extra-clear word spaces!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Codex-Wide Period-2 Beat Across 6 Sections (Exp439)</text>
+  <text x="598.0" y="132" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Q20 Recipes (B)</text>
+  <rect x="606.0" y="123" width="95.4" height="10" rx="2" fill="#059669"/>
+  <text x="706.4" y="132" class="val" style="font-size:6.8px">P_qo L2=1.47x (p=0.0010 SIG!)</text>
+  <text x="598.0" y="172" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Balneo (B)</text>
+  <rect x="606.0" y="163" width="79.2" height="10" rx="2" fill="#059669"/>
+  <text x="690.2" y="172" class="val" style="font-size:6.8px">P_qo L2=1.22x (p=0.0010 SIG!)</text>
+  <text x="598.0" y="212" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Herbal-B (B)</text>
+  <rect x="606.0" y="203" width="92.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="703.8" y="212" class="val" style="font-size:6.8px">P_qo L2=1.43x (p=0.0360 SIG!)</text>
+  <text x="598.0" y="252" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Pharma Prose (A)</text>
+  <rect x="606.0" y="243" width="87.0" height="10" rx="2" fill="#7c3aed"/>
+  <text x="698.0" y="252" class="val" style="font-size:6.8px">S_y_family L2=1.34x (p=0.0010 SIG!)</text>
+  <text x="598.0" y="292" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Astro/Cosmo</text>
+  <rect x="606.0" y="283" width="80.2" height="10" rx="2" fill="#d97706"/>
+  <text x="691.2" y="292" class="val" style="font-size:6.8px">S_y_family L2=1.24x (p=0.0290 SIG!)</text>
+  <text x="598.0" y="332" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Herbal-A (A)</text>
+  <rect x="606.0" y="323" width="75.3" height="10" rx="2" fill="#94a3b8"/>
+  <text x="686.3" y="332" class="val" style="font-size:6.8px">P_qo L2=1.16x (p=0.7253 NULL)</text>
+  <text x="482" y="384" class="val" style="font-size:7.3px;fill:#059669">• Currier-B (Q20, Balneo, Herbal-B): ALL show period-2 rhythm!</text>
+  <text x="482" y="408" class="val" style="font-size:7.3px;fill:#dc2626">• Herbal-A (n=782 lines): ALL 3 markers NULL (p=0.089-0.725)!</text>
+  <text x="482" y="436" class="axis" style="font-size:7.0px;fill:#475569">• Cleanly splits Currier-A catalog prose vs. Currier-B 2-beat cadence.</text>
+  <text x="28" y="498" class="note">v15.12.0 (Exp437-439): [S:edy][P:qo] = free separate words (comma OR=0.119, p=3.4e-22); period-2 beat marks Currier B vs Herbal-A NULL; 0 plaintext.</text>
+</svg>

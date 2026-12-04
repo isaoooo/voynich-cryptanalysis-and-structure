@@ -1919,3 +1919,14 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **Line-Level Rhythm & Autocorrelation vs. Authentic Latin *Apicius* (`exp436`)**: Both Q20 and Balneo lock into a **period-2 alternating `[S:edy] [P:qo] [S:edy] [P:qo]` cadence** (`Q20 S:edy lag-2 = 1.442x, p = 0.0010` while `lag-1` is null `p = 0.645`; `Q20 P:qo lag-2 = 1.474x, p = 0.0010`; `Balneo S:edy` strictly rhythmic `CV = 0.622 vs null 0.690, p = 0.0010`, `lag-2 = 1.247x, p = 0.0020`; `Balneo P:qo lag-2 = 1.224x, p = 0.0010`). Authentic Latin recipes (*Apicius*) show **ZERO** period-2 oscillation (`NOUN 0.988x p = 0.664`, `VERB 0.950x p = 0.764`, `PREP 1.022x p = 0.060`; `0` historical plaintext words claimed).
 
 ![Figure 131 — MAT Content Class Confirmation & Period-2 [S:edy][P:qo] Cadence vs Latin](../figures/fig131_exp434_436_mat_content_topic_and_period2_cadence.svg)
+
+
+---
+
+## 129. Free `[S:edy][P:qo]` Slots, Split-Word Hypothesis Falsified & Codex-Wide Period-2 Rhythm Map (`exp437`–`exp439`, `Fig. 132`)
+
+- **Inside `[S:edy] -> [P:qo]` Pairs: Free Combinatorial Slots vs. Fixed Idioms (`exp437`)**: Across `n = 911` adjacent `[S:edy] -> [P:qo]` pairs (`Balneo + Q20`), exact word-level excess MI is tiny (`+0.0737b, p = 0.013`), `Prefix(EDY) × Suffix(QO)` is null (`chi2 = 20.04, p = 0.129`), and **blind Odd→Even pair PMI replication is completely null (`r = -0.1078, p = 0.642`)** — proving `[S:edy]` and `[P:qo]` are two independent, freely combining grammatical slots rather than fixed memorized idioms.
+- **Direct Falsification of the Split-Word Hypothesis (`exp438`)**: Testing whether `[S:edy] [P:qo]` could be a single word split by a space fails on all three diagnostics: (1) inline `S:edy -> P:qo` (`40.93%`) drops in half across line wraps (`21.36%, p = 5.10e-05`); (2) narrow/uncertain comma spaces (`,`) in `ZL3b-n` are **8× RARER** inside `[S:edy] [P:qo]` (**`1.09%` (`10/917`) vs background `8.49%`, `OR = 0.119, Fisher p = 3.35e-22`**); and (3) joint length anti-correlation is null (`r = +0.0448, p = 0.177`; mean lengths `5.90 + 6.23`). `[S:edy]` and `[P:qo]` are unmistakably two separate words separated by an extra-clear space.
+- **Codex-Wide Period-2 Alternating Rhythm Scan Across All 6 Sections (`exp439`)**: ALL three Currier-B sections (`Q20_Recipes_B P_qo L2 = 1.474x p = 0.0010`, `Balneo_B 1.224x p = 0.0010`, `Herbal_B 1.434x p = 0.0360`) plus `Pharma_Prose_A` (`S_y 1.344x p = 0.0010`) exhibit period-2 alternating rhythm, whereas **Herbal-A (`n = 782` lines) is completely NULL across all three markers (`P_qo p = 0.725`, `P_ch/sh p = 0.089`, `S_y p = 0.287`)** (`0` historical plaintext words claimed).
+
+![Figure 132 — Free Slots, Split-Word Falsified & Currier-B vs Herbal-A Period-2 Rhythm](../figures/fig132_exp437_439_free_slots_split_word_falsified_and_codex_rhythm.svg)

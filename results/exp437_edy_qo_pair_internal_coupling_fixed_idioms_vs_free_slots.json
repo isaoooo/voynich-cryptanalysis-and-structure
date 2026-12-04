@@ -1,0 +1,106 @@
+{
+  "experiment": "Exp437",
+  "n_edy_qo_pairs_balneo_and_q20": 911,
+  "word_level_mi_test": {
+    "obs_mi_bits": 2.2184,
+    "null_mi_bits": 2.1448,
+    "excess_mi_bits": 0.0737,
+    "perm_p_gt": 0.013
+  },
+  "prefix_edy_x_suffix_qo_chi2": {
+    "chi2": 20.041,
+    "dof": 14,
+    "p_value": 0.1289
+  },
+  "blind_odd_even_pmi_replication": {
+    "n_pairs_ge3_in_odd": 21,
+    "spearman_r": -0.1078,
+    "p_value": 0.6419
+  },
+  "top12_edy_qo_pairs": [
+    {
+      "edy_word": "shedy",
+      "qo_word": "qokedy",
+      "count": 19,
+      "expected": 15.29,
+      "pmi_bits": 0.313
+    },
+    {
+      "edy_word": "chedy",
+      "qo_word": "qokeey",
+      "count": 19,
+      "expected": 11.51,
+      "pmi_bits": 0.723
+    },
+    {
+      "edy_word": "chedy",
+      "qo_word": "qokain",
+      "count": 18,
+      "expected": 10.34,
+      "pmi_bits": 0.799
+    },
+    {
+      "edy_word": "shedy",
+      "qo_word": "qokaiin",
+      "count": 15,
+      "expected": 9.82,
+      "pmi_bits": 0.611
+    },
+    {
+      "edy_word": "shedy",
+      "qo_word": "qokeedy",
+      "count": 14,
+      "expected": 18.31,
+      "pmi_bits": -0.388
+    },
+    {
+      "edy_word": "shedy",
+      "qo_word": "qokeey",
+      "count": 13,
+      "expected": 13.03,
+      "pmi_bits": -0.003
+    },
+    {
+      "edy_word": "chedy",
+      "qo_word": "qokedy",
+      "count": 12,
+      "expected": 13.51,
+      "pmi_bits": -0.172
+    },
+    {
+      "edy_word": "shedy",
+      "qo_word": "qokain",
+      "count": 11,
+      "expected": 11.71,
+      "pmi_bits": -0.09
+    },
+    {
+      "edy_word": "chedy",
+      "qo_word": "qokeedy",
+      "count": 10,
+      "expected": 16.18,
+      "pmi_bits": -0.695
+    },
+    {
+      "edy_word": "sheedy",
+      "qo_word": "qokeedy",
+      "count": 8,
+      "expected": 3.94,
+      "pmi_bits": 1.022
+    },
+    {
+      "edy_word": "shedy",
+      "qo_word": "qokal",
+      "count": 8,
+      "expected": 6.8,
+      "pmi_bits": 0.235
+    },
+    {
+      "edy_word": "chedy",
+      "qo_word": "qokaiin",
+      "count": 8,
+      "expected": 8.68,
+      "pmi_bits": -0.117
+    }
+  ]
+}

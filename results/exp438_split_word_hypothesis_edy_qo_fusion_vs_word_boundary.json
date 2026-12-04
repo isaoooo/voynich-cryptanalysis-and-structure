@@ -1,0 +1,27 @@
+{
+  "experiment": "Exp438",
+  "test1_line_wrap_reset": {
+    "inline_edy_to_qo_pct": 40.93,
+    "wrap_edy_to_qo_pct": 21.36,
+    "wrap_bg_to_qo_pct": 13.9,
+    "inline_vs_wrap_OR": 2.551,
+    "inline_vs_wrap_p": 5.102e-05,
+    "wrap_edy_vs_bg_OR": 1.682,
+    "wrap_edy_vs_bg_p": 0.0422
+  },
+  "test2_narrow_comma_space_enrichment": {
+    "edy_qo_comma_pct": 1.09,
+    "bg_comma_pct": 8.49,
+    "edy_qo_comma_count": 10,
+    "edy_qo_dot_count": 907,
+    "odds_ratio": 0.119,
+    "fisher_p": 3.35e-22
+  },
+  "test3_joint_length_anticorrelation": {
+    "n_pairs": 911,
+    "mean_len_edy": 5.9,
+    "mean_len_qo": 6.23,
+    "spearman_r": 0.0448,
+    "p_value": 0.1767
+  }
+}

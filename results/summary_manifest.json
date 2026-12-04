@@ -1,5 +1,5 @@
 {
-  "version": "15.11.0",
+  "version": "15.12.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -555,6 +555,10 @@
     "exp435_mat_jsd400_bits": 0.5973,
     "exp435_mat_lofo_auroc": 1.0,
     "exp436_q20_edy_lag2_lift": 1.442,
-    "exp436_balneo_edy_cv": 0.6221
+    "exp436_balneo_edy_cv": 0.6221,
+    "exp437_edy_qo_odd_even_pmi_r": -0.1078,
+    "exp438_edy_qo_comma_or": 0.119,
+    "exp438_edy_qo_inline_pct": 40.93,
+    "exp439_herbalA_pqo_lag2_p": 0.7253
   }
 }

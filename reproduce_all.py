@@ -452,6 +452,9 @@ from exp433_q20_microsyntax_vs_medieval_latin_apicius_word_order import run_exp4
 from exp434_qo_vs_edy_vs_mat_lexical_openness_and_folio_specificity import run_exp434
 from exp435_qo_vs_edy_topic_transfer_balneo_vs_q20_cross_section import run_exp435
 from exp436_q20_line_clause_repetition_list_vs_prose_vs_latin import run_exp436
+from exp437_edy_qo_pair_internal_coupling_fixed_idioms_vs_free_slots import run_exp437
+from exp438_split_word_hypothesis_edy_qo_fusion_vs_word_boundary import run_exp438
+from exp439_codex_wide_period2_rhythm_scan_all_sections import run_exp439
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -461,7 +464,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.11.0 — 436 Experiments, 131 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.12.0 — 439 Experiments, 132 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -915,6 +918,9 @@ def main():
     r434 = run_exp434()
     r435 = run_exp435()
     r436 = run_exp436()
+    r437 = run_exp437()
+    r438 = run_exp438()
+    r439 = run_exp439()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -931,7 +937,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.11.0",
+        "version": "15.12.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1487,6 +1493,10 @@ def main():
             "exp435_mat_lofo_auroc": r435["channels"]["MAT"]["lofo_balneo_vs_q20_auroc"],
             "exp436_q20_edy_lag2_lift": r436["Q20_S_edy"]["lag1_to_4_lift"][1],
             "exp436_balneo_edy_cv": r436["Balneo_S_edy"]["gap_cv"],
+            "exp437_edy_qo_odd_even_pmi_r": r437["blind_odd_even_pmi_replication"]["spearman_r"],
+            "exp438_edy_qo_comma_or": r438["test2_narrow_comma_space_enrichment"]["odds_ratio"],
+            "exp438_edy_qo_inline_pct": r438["test1_line_wrap_reset"]["inline_edy_to_qo_pct"],
+            "exp439_herbalA_pqo_lag2_p": r439["sections"]["Herbal_A"]["P_qo"]["lag2_perm_p_gt"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
