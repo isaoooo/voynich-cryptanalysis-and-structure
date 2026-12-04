@@ -1,0 +1,131 @@
+{
+  "experiment": "Exp461",
+  "Herbal_A_S1": {
+    "vertical_left_margin": {
+      "n_sequences": 93,
+      "self_repeat": {
+        "obs_pct": 3.35,
+        "null_pct": 14.3,
+        "ratio": 0.234,
+        "perm_p_lt": 0.001
+      },
+      "directed_asymmetry": {
+        "obs_chi2": 23.351,
+        "flip_null_mean_chi2": 9.031,
+        "perm_p_directed": 0.005,
+        "loop_edges": {
+          "P:o->P:qo": {
+            "fwd": 52,
+            "rev": 30
+          },
+          "P:qo->P:ch": {
+            "fwd": 22,
+            "rev": 11
+          },
+          "P:ch->P:o": {
+            "fwd": 15,
+            "rev": 3
+          }
+        }
+      }
+    },
+    "horizontal_inline": {
+      "n_sequences": 928,
+      "self_repeat": {
+        "obs_pct": 18.29,
+        "null_pct": 16.88,
+        "ratio": 1.083,
+        "perm_p_lt": 0.996
+      },
+      "directed_asymmetry": {
+        "obs_chi2": 44.222,
+        "flip_null_mean_chi2": 7.754,
+        "perm_p_directed": 0.001,
+        "loop_edges": {
+          "P:o->P:qo": {
+            "fwd": 44,
+            "rev": 50
+          },
+          "P:qo->P:ch": {
+            "fwd": 99,
+            "rev": 54
+          },
+          "P:ch->P:o": {
+            "fwd": 106,
+            "rev": 114
+          }
+        }
+      }
+    },
+    "vertical_vs_horizontal_alignment": {
+      "offdiag_20cell_spearman_r": 0.1009,
+      "offdiag_20cell_p": 0.6720896356165533,
+      "directed_10flux_spearman_r": 0.3091,
+      "directed_10flux_p": 0.3848
+    }
+  },
+  "Balneo_S2": {
+    "vertical_left_margin": {
+      "n_sequences": 20,
+      "self_repeat": {
+        "obs_pct": 4.89,
+        "null_pct": 17.23,
+        "ratio": 0.284,
+        "perm_p_lt": 0.001
+      },
+      "directed_asymmetry": {
+        "obs_chi2": 13.024,
+        "flip_null_mean_chi2": 6.663,
+        "perm_p_directed": 0.04,
+        "loop_edges": {
+          "P:o->P:qo": {
+            "fwd": 17,
+            "rev": 9
+          },
+          "P:qo->P:ch": {
+            "fwd": 17,
+            "rev": 10
+          },
+          "P:ch->P:o": {
+            "fwd": 2,
+            "rev": 1
+          }
+        }
+      }
+    },
+    "horizontal_inline": {
+      "n_sequences": 669,
+      "self_repeat": {
+        "obs_pct": 15.47,
+        "null_pct": 16.99,
+        "ratio": 0.911,
+        "perm_p_lt": 0.005
+      },
+      "directed_asymmetry": {
+        "obs_chi2": 70.393,
+        "flip_null_mean_chi2": 7.339,
+        "perm_p_directed": 0.001,
+        "loop_edges": {
+          "P:o->P:qo": {
+            "fwd": 144,
+            "rev": 204
+          },
+          "P:qo->P:ch": {
+            "fwd": 214,
+            "rev": 186
+          },
+          "P:ch->P:o": {
+            "fwd": 103,
+            "rev": 95
+          }
+        }
+      }
+    },
+    "vertical_vs_horizontal_alignment": {
+      "offdiag_20cell_spearman_r": 0.3897,
+      "offdiag_20cell_p": 0.08941816957077524,
+      "directed_10flux_spearman_r": -0.4545,
+      "directed_10flux_p": 0.1869
+    }
+  }
+}

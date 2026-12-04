@@ -414,6 +414,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r458 = load("exp458_directed_vertical_loop_odd_even_replication_and_cross_scribe_test.json")
     r459 = load("exp459_vertical_w0_column_acrostic_and_all_slot_memory_scan.json")
     r460 = load("exp460_460exp_milestone_f57v_f49v_f66r_margin_keys_vs_vertical_loop.json")
+    r461 = load("exp461_horizontal_inline_vs_vertical_margin_directed_loop_comparison.json")
+    r462 = load("exp462_balneo_w0_vertical_suffix_clustering_and_line_body_sync.json")
+    r463 = load("exp463_140fig_milestone_full_6prefix_vertical_flowchart_herbalA_vs_balneo.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1165,6 +1168,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp459_balneo_d2_gallows_vertical_antirepeat_perm", "positive_claim", float(r459["Balneo_S2"]["all_5_dials_vertical_lag1"]["D2_Gallows"]["perm_p_lt"])),
         ("exp460_f57v_ring2_antirepeat_perm", "positive_claim", float(r460["f57v_4ring_wheel"]["per_ring_first_char_antirepeat"][1]["perm_p_lt"])),
         ("exp460_f57v_vs_herbalA_20cell_null_check", "null_result", float(r460["f57v_4ring_wheel"]["vs_herbalA_vertical_loop"]["p_value"])),
+        ("exp461_herbalA_horiz_self_repeat_null_check", "null_result", float(r461["Herbal_A_S1"]["horizontal_inline"]["self_repeat"]["perm_p_lt"])),
+        ("exp461_herbalA_vert_vs_horiz_10flux_null_check", "null_result", float(r461["Herbal_A_S1"]["vertical_vs_horizontal_alignment"]["directed_10flux_p"])),
+        ("exp461_balneo_vert_vs_horiz_10flux_null_check", "null_result", float(r461["Balneo_S2"]["vertical_vs_horizontal_alignment"]["directed_10flux_p"])),
+        ("exp462_balneo_sedy_vertical_repeat_perm", "positive_claim", float(r462["per_suffix_vertical_repeat"]["S:edy"]["perm_p_gt"])),
+        ("exp462_balneo_w0_suffix_body_sync_perm", "positive_claim", float(r462["w0_suffix_to_line_interior_w2plus_sync"]["perm_p_match_gt"])),
+        ("exp463_s1_vs_s2_20cell_cond_prob_spearman", "positive_claim", float(r463["cross_scribe_S1_vs_S2_vertical_alignment"]["offdiag_20cell_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

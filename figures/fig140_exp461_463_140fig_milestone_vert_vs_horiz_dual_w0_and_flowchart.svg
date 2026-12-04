@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 140: 140-Figure Milestone — Vertical vs Horizontal Axis Dissociation (Exp461), Balneo w0 Dual-Channel Suffix Sync (Exp462), and Canonical S1+S2 Vertical Flowchart (Exp463)">
+  <title>Figure 140: 140-Figure Milestone — Vertical vs Horizontal Axis Dissociation (Exp461), Balneo w0 Dual-Channel Suffix Sync (Exp462), and Canonical S1+S2 Vertical Flowchart (Exp463)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 140 (140-Figure Milestone) — Vertical-Only Loop (Exp461), Dual-Channel w0 (Exp462) &amp; Canonical Flowchart (Exp463)</text>
+  <text x="28" y="53" class="note">Horizontal inline syntax runs OPPOSITE to the vertical left-margin loop; S1 &amp; S2 share the canonical P0 -&gt; {P:o,P:d} -&gt; P:qo -&gt; P:ch -&gt; {P:o,P:d} vertical flowchart!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Vertical Margin vs Horizontal Inline Syntax (Exp461)</text>
+  <text x="170.0" y="118" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Herbal-A Vert Self-Rep</text>
+  <rect x="178.0" y="109" width="18.9" height="9" rx="2" fill="#059669"/>
+  <text x="201.9" y="118" class="val" style="font-size:6.8px">0.23x (p=0.001 ANTI!)</text>
+  <text x="170.0" y="144" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Herbal-A Horiz Self-Rep</text>
+  <rect x="178.0" y="135" width="87.5" height="9" rx="2" fill="#94a3b8"/>
+  <text x="270.5" y="144" class="val" style="font-size:6.8px">1.08x (p=0.996 NULL)</text>
+  <text x="170.0" y="170" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Balneo Vert Self-Rep</text>
+  <rect x="178.0" y="161" width="22.9" height="9" rx="2" fill="#059669"/>
+  <text x="205.9" y="170" class="val" style="font-size:6.8px">0.28x (p=0.001 ANTI!)</text>
+  <text x="170.0" y="196" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Balneo Horiz Self-Rep</text>
+  <rect x="178.0" y="187" width="73.6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="256.6" y="196" class="val" style="font-size:6.8px">0.91x (mild)</text>
+  <text x="40" y="232" class="axis" style="font-size:7.0px;fill:#dc2626">• P:o -&gt; P:qo flips direction! Vert: 52v30 (H-A) &amp; 17v9 (Bal) | Horiz: 44v50 &amp; 144v204!</text>
+  <text x="40" y="252" class="axis" style="font-size:7.0px;fill:#475569">• Vert vs Horiz 10-flux alignment: Herbal-A r=+0.31, Balneo r=-0.45 (decoupled!)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Balneo w0 Dual-Channel Suffix Clustering (Exp462)</text>
+  <text x="170.0" y="334" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Folio-Wide w0 Suffix</text>
+  <rect x="178.0" y="325" width="81.2" height="9" rx="2" fill="#2563eb"/>
+  <text x="264.2" y="334" class="val" style="font-size:6.7px">1.28x (17.4% vs 13.6%, p=0.001!)</text>
+  <text x="170.0" y="364" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Within-Para w0 Suffix</text>
+  <rect x="178.0" y="355" width="69.8" height="9" rx="2" fill="#94a3b8"/>
+  <text x="252.8" y="364" class="val" style="font-size:6.7px">1.10x (17.5% vs 15.9%, p=0.105)</text>
+  <text x="170.0" y="394" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">S:edy Vertical Repeat</text>
+  <rect x="178.0" y="385" width="80.6" height="9" rx="2" fill="#059669"/>
+  <text x="263.6" y="394" class="val" style="font-size:6.7px">1.27x (34.1% vs 26.8%, p=0.006!)</text>
+  <text x="40" y="434" class="axis" style="font-size:7.0px;fill:#1e293b">• Unlike w0 prefix (Exp457 NULL), w0 SUFFIX matches w2..wLast: 12.51% vs 11.44% (p=0.017!)</text>
+  <text x="40" y="454" class="axis" style="font-size:7.0px;fill:#475569">• 1-word dual-channel: w0 Prefix = vertical margin dial; w0 Suffix = paragraph/line register!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Canonical MS 408 Vertical Flowchart: S1 vs S2 (Exp463)</text>
+  <text x="482" y="114" class="val" style="font-size:7.3px;fill:#059669">S1 (Herbal-A) vs S2 (Balneo): 20-cell r = +0.4974 (p = 0.0257) | dir agree = 6/8</text>
+  <rect x="616" y="128" width="130" height="28" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="681" y="146" text-anchor="middle" class="val" style="font-size:8.0px;fill:#92400e">P0 Opener (p/f)</text>
+  <rect x="596" y="184" width="170" height="32" rx="6" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+  <text x="681" y="199" text-anchor="middle" class="val" style="font-size:8.0px;fill:#065f46">ENTRY: P:o / P:d</text>
+  <text x="681" y="211" text-anchor="middle" class="axis" style="font-size:6.5px;fill:#047857">S2 P:o 2.81x | S1 P:d 1.64x</text>
+  <rect x="736" y="264" width="130" height="32" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="801" y="279" text-anchor="middle" class="val" style="font-size:8.0px;fill:#1e40af">STAGE 2: P:qo</text>
+  <text x="801" y="291" text-anchor="middle" class="axis" style="font-size:6.5px;fill:#1d4ed8">avoided at L1 (0.43-0.60x)</text>
+  <rect x="496" y="264" width="130" height="32" rx="6" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="561" y="279" text-anchor="middle" class="val" style="font-size:8.0px;fill:#5b21b6">STAGE 3: P:ch</text>
+  <text x="561" y="291" text-anchor="middle" class="axis" style="font-size:6.5px;fill:#6d28d9">returns to P:o/P:d</text>
+  <line x1="681" y1="156" x2="681" y2="182" stroke="#d97706" stroke-width="2"/>
+  <line x1="746" y1="216" x2="788" y2="262" stroke="#059669" stroke-width="2"/>
+  <text x="804" y="244" class="val" style="font-size:6.6px;fill:#059669">70v39 / 67v56</text>
+  <line x1="734" y1="280" x2="628" y2="280" stroke="#2563eb" stroke-width="2"/>
+  <text x="681" y="275" text-anchor="middle" class="val" style="font-size:6.8px;fill:#2563eb">P:qo -&gt; P:ch (39v21)</text>
+  <line x1="574" y1="262" x2="616" y2="216" stroke="#7c3aed" stroke-width="2"/>
+  <text x="546" y="244" text-anchor="middle" class="val" style="font-size:6.6px;fill:#7c3aed">17v4 / 10v8</text>
+  <text x="482" y="328" class="val" style="font-size:7.2px;fill:#1e293b">Pooled Cross-Scribe Edges (Both S1 &amp; S2 Agree in Direction!):</text>
+  <text x="488" y="348" class="axis" style="font-size:6.9px;fill:#1e293b">• P:sh-&gt;P:ch: pooled 2-0     (S1 1-0 | S2 1-0)</text>
+  <text x="488" y="369" class="axis" style="font-size:6.9px;fill:#1e293b">• P:ch-&gt;P:o: pooled 17-4    (S1 15-3 | S2 2-1)</text>
+  <text x="488" y="390" class="axis" style="font-size:6.9px;fill:#1e293b">• P:qo-&gt;P:ch: pooled 39-21   (S1 22-11 | S2 17-10)</text>
+  <text x="488" y="411" class="axis" style="font-size:6.9px;fill:#1e293b">• P:o-&gt;P:qo: pooled 70-39   (S1 53-30 | S2 17-9)</text>
+  <text x="488" y="432" class="axis" style="font-size:6.9px;fill:#1e293b">• P:ch-&gt;P:d: pooled 10-8    (S1 8-7 | S2 2-1)</text>
+  <text x="28" y="498" class="note">v15.20.0 (140-Fig Milestone: Exp461-463): Vertical loop != Horizontal syntax; w0 dual-channel (Prefix=vertical, Suffix=register); S1+S2 canonical flowchart; 0 plaintext.</text>
+</svg>

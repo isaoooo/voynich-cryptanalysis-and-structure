@@ -1,0 +1,162 @@
+{
+  "experiment": "Exp463",
+  "Herbal_A_S1": {
+    "n_p0_entries": 107,
+    "p0_entry_distribution": {
+      "P:o": {
+        "count": 34,
+        "entry_pct": 31.78,
+        "body_baseline_pct": 29.82,
+        "lift": 1.066
+      },
+      "P:ch": {
+        "count": 10,
+        "entry_pct": 9.35,
+        "body_baseline_pct": 9.29,
+        "lift": 1.006
+      },
+      "P:sh": {
+        "count": 5,
+        "entry_pct": 4.67,
+        "body_baseline_pct": 8.39,
+        "lift": 0.557
+      },
+      "P:d": {
+        "count": 46,
+        "entry_pct": 42.99,
+        "body_baseline_pct": 26.25,
+        "lift": 1.638
+      },
+      "P:qo": {
+        "count": 12,
+        "entry_pct": 11.21,
+        "body_baseline_pct": 26.25,
+        "lift": 0.427
+      }
+    }
+  },
+  "Balneo_S2": {
+    "n_p0_entries": 54,
+    "p0_entry_distribution": {
+      "P:o": {
+        "count": 20,
+        "entry_pct": 37.04,
+        "body_baseline_pct": 13.17,
+        "lift": 2.813
+      },
+      "P:ch": {
+        "count": 3,
+        "entry_pct": 5.56,
+        "body_baseline_pct": 6.44,
+        "lift": 0.862
+      },
+      "P:sh": {
+        "count": 1,
+        "entry_pct": 1.85,
+        "body_baseline_pct": 5.88,
+        "lift": 0.315
+      },
+      "P:d": {
+        "count": 15,
+        "entry_pct": 27.78,
+        "body_baseline_pct": 28.57,
+        "lift": 0.972
+      },
+      "P:qo": {
+        "count": 15,
+        "entry_pct": 27.78,
+        "body_baseline_pct": 45.94,
+        "lift": 0.605
+      }
+    }
+  },
+  "cross_scribe_S1_vs_S2_vertical_alignment": {
+    "offdiag_20cell_cond_prob_spearman_r": 0.4974,
+    "offdiag_20cell_p": 0.025663127547470483,
+    "directed_10flux_spearman_r": 0.503,
+    "directed_10flux_p": 0.1383,
+    "directed_sign_agreement": "6/8"
+  },
+  "canonical_pooled_directed_flowchart_10edges": [
+    {
+      "dominant_edge": "P:sh->P:ch",
+      "pooled_fwd_vs_rev": "2-0",
+      "herbalA_S1": "1-0",
+      "balneo_S2": "1-0",
+      "both_scribes_same_direction": true,
+      "abs_mean_norm_flux": 1.0
+    },
+    {
+      "dominant_edge": "P:ch->P:o",
+      "pooled_fwd_vs_rev": "17-4",
+      "herbalA_S1": "15-3",
+      "balneo_S2": "2-1",
+      "both_scribes_same_direction": true,
+      "abs_mean_norm_flux": 0.5
+    },
+    {
+      "dominant_edge": "P:qo->P:ch",
+      "pooled_fwd_vs_rev": "39-21",
+      "herbalA_S1": "22-11",
+      "balneo_S2": "17-10",
+      "both_scribes_same_direction": true,
+      "abs_mean_norm_flux": 0.296
+    },
+    {
+      "dominant_edge": "P:o->P:qo",
+      "pooled_fwd_vs_rev": "70-39",
+      "herbalA_S1": "53-30",
+      "balneo_S2": "17-9",
+      "both_scribes_same_direction": true,
+      "abs_mean_norm_flux": 0.292
+    },
+    {
+      "dominant_edge": "P:ch->P:d",
+      "pooled_fwd_vs_rev": "10-8",
+      "herbalA_S1": "8-7",
+      "balneo_S2": "2-1",
+      "both_scribes_same_direction": true,
+      "abs_mean_norm_flux": 0.2
+    },
+    {
+      "dominant_edge": "P:d->P:qo",
+      "pooled_fwd_vs_rev": "67-56",
+      "herbalA_S1": "28-25",
+      "balneo_S2": "39-31",
+      "both_scribes_same_direction": true,
+      "abs_mean_norm_flux": 0.085
+    },
+    {
+      "dominant_edge": "P:d->P:o",
+      "pooled_fwd_vs_rev": "23-22",
+      "herbalA_S1": "21-16",
+      "balneo_S2": "2-6",
+      "both_scribes_same_direction": false,
+      "abs_mean_norm_flux": 0.182
+    },
+    {
+      "dominant_edge": "P:d->P:sh",
+      "pooled_fwd_vs_rev": "13-10",
+      "herbalA_S1": "12-5",
+      "balneo_S2": "1-5",
+      "both_scribes_same_direction": false,
+      "abs_mean_norm_flux": 0.127
+    },
+    {
+      "dominant_edge": "P:sh->P:o",
+      "pooled_fwd_vs_rev": "10-6",
+      "herbalA_S1": "10-6",
+      "balneo_S2": "0-0",
+      "both_scribes_same_direction": false,
+      "abs_mean_norm_flux": 0.125
+    },
+    {
+      "dominant_edge": "P:qo->P:sh",
+      "pooled_fwd_vs_rev": "22-16",
+      "herbalA_S1": "7-7",
+      "balneo_S2": "15-9",
+      "both_scribes_same_direction": false,
+      "abs_mean_norm_flux": 0.125
+    }
+  ]
+}

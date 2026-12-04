@@ -13647,6 +13647,99 @@ def build_fig139_exp458_460(r458: dict, r459: dict, r460: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig140_exp461_463(r461: dict, r462: dict, r463: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 140: 140-Figure Milestone — Vertical vs Horizontal Axis Dissociation (Exp461), Balneo w0 Dual-Channel Suffix Sync (Exp462), and Canonical S1+S2 Vertical Flowchart (Exp463)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 140 (140-Figure Milestone) — Vertical-Only Loop (Exp461), Dual-Channel w0 (Exp462) &amp; Canonical Flowchart (Exp463)</text>')
+    lines.append('  <text x="28" y="53" class="note">Horizontal inline syntax runs OPPOSITE to the vertical left-margin loop; S1 &amp; S2 share the canonical P0 -&gt; {P:o,P:d} -&gt; P:qo -&gt; P:ch -&gt; {P:o,P:d} vertical flowchart!</text>')
+
+    # Panel A (Top-Left): Exp461 Vertical vs Horizontal Axis Showdown
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Vertical Margin vs Horizontal Inline Syntax (Exp461)</text>')
+    ha461 = r461["Herbal_A_S1"]
+    ba461 = r461["Balneo_S2"]
+    ax0 = 178.0
+    a_rows = [
+        ("Herbal-A Vert Self-Rep", ha461["vertical_left_margin"]["self_repeat"]["ratio"], f"{ha461['vertical_left_margin']['self_repeat']['ratio']:.2f}x (p=0.001 ANTI!)", "#059669"),
+        ("Herbal-A Horiz Self-Rep", ha461["horizontal_inline"]["self_repeat"]["ratio"], f"{ha461['horizontal_inline']['self_repeat']['ratio']:.2f}x (p=0.996 NULL)", "#94a3b8"),
+        ("Balneo Vert Self-Rep", ba461["vertical_left_margin"]["self_repeat"]["ratio"], f"{ba461['vertical_left_margin']['self_repeat']['ratio']:.2f}x (p=0.001 ANTI!)", "#059669"),
+        ("Balneo Horiz Self-Rep", ba461["horizontal_inline"]["self_repeat"]["ratio"], f"{ba461['horizontal_inline']['self_repeat']['ratio']:.2f}x (mild)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 26
+        bw = min(max((val / 1.3) * 105.0, 6.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="232" class="axis" style="font-size:7.0px;fill:#dc2626">• P:o -&gt; P:qo flips direction! Vert: 52v30 (H-A) &amp; 17v9 (Bal) | Horiz: 44v50 &amp; 144v204!</text>')
+    lines.append(f'  <text x="40" y="252" class="axis" style="font-size:7.0px;fill:#475569">• Vert vs Horiz 10-flux alignment: Herbal-A r={ha461["vertical_vs_horizontal_alignment"]["directed_10flux_spearman_r"]:+.2f}, Balneo r={ba461["vertical_vs_horizontal_alignment"]["directed_10flux_spearman_r"]:+.2f} (decoupled!)</text>')
+
+    # Panel B (Bottom-Left): Exp462 Balneo Dual-Channel w0 Suffix Sync
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Balneo w0 Dual-Channel Suffix Clustering (Exp462)</text>')
+    fw = r462["folio_wide_w0_suffix_repeat"]
+    wp = r462["within_paragraph_w0_suffix_repeat"]
+    sedy = r462["per_suffix_vertical_repeat"]["S:edy"]
+    sy = r462["w0_suffix_to_line_interior_w2plus_sync"]
+    bx0 = 178.0
+    b_rows = [
+        ("Folio-Wide w0 Suffix", fw["ratio"], f"{fw['ratio']:.2f}x ({fw['obs_pct']:.1f}% vs {fw['null_pct']:.1f}%, p={fw['perm_p_gt']:.3f}!)", "#2563eb"),
+        ("Within-Para w0 Suffix", wp["ratio"], f"{wp['ratio']:.2f}x ({wp['obs_pct']:.1f}% vs {wp['null_pct']:.1f}%, p={wp['perm_p_gt']:.3f})", "#94a3b8"),
+        ("S:edy Vertical Repeat", sedy["ratio"], f"{sedy['ratio']:.2f}x ({sedy['obs_pct']:.1f}% vs {sedy['null_pct']:.1f}%, p={sedy['perm_p_gt']:.3f}!)", "#059669"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 330 + idx * 30
+        bw = min(max((val / 1.5) * 95.0, 6.0), 95.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="434" class="axis" style="font-size:7.0px;fill:#1e293b">• Unlike w0 prefix (Exp457 NULL), w0 SUFFIX matches w2..wLast: {sy["obs_exact_suffix_match_pct"]:.2f}% vs {sy["within_folio_null_match_pct"]:.2f}% (p={sy["perm_p_match_gt"]:.3f}!)</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:7.0px;fill:#475569">• 1-word dual-channel: w0 Prefix = vertical margin dial; w0 Suffix = paragraph/line register!</text>')
+
+    # Panel C (Right): Exp463 Complete Canonical S1+S2 Vertical Flowchart
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Canonical MS 408 Vertical Flowchart: S1 vs S2 (Exp463)</text>')
+    al = r463["cross_scribe_S1_vs_S2_vertical_alignment"]
+    lines.append(f'  <text x="482" y="114" class="val" style="font-size:7.3px;fill:#059669">S1 (Herbal-A) vs S2 (Balneo): 20-cell r = {al["offdiag_20cell_cond_prob_spearman_r"]:+.4f} (p = {al["offdiag_20cell_p"]:.4f}) | dir agree = {al["directed_sign_agreement"]}</text>')
+
+    # Visual state-machine diagram inside Panel C
+    # Nodes: P0 (top), {P:o, P:d} (upper-mid), P:qo (bottom-right), P:ch (bottom-left)
+    lines.append('  <rect x="616" y="128" width="130" height="28" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>')
+    lines.append('  <text x="681" y="146" text-anchor="middle" class="val" style="font-size:8.0px;fill:#92400e">P0 Opener (p/f)</text>')
+
+    lines.append('  <rect x="596" y="184" width="170" height="32" rx="6" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>')
+    lines.append('  <text x="681" y="199" text-anchor="middle" class="val" style="font-size:8.0px;fill:#065f46">ENTRY: P:o / P:d</text>')
+    lines.append('  <text x="681" y="211" text-anchor="middle" class="axis" style="font-size:6.5px;fill:#047857">S2 P:o 2.81x | S1 P:d 1.64x</text>')
+
+    lines.append('  <rect x="736" y="264" width="130" height="32" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>')
+    lines.append('  <text x="801" y="279" text-anchor="middle" class="val" style="font-size:8.0px;fill:#1e40af">STAGE 2: P:qo</text>')
+    lines.append('  <text x="801" y="291" text-anchor="middle" class="axis" style="font-size:6.5px;fill:#1d4ed8">avoided at L1 (0.43-0.60x)</text>')
+
+    lines.append('  <rect x="496" y="264" width="130" height="32" rx="6" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.5"/>')
+    lines.append('  <text x="561" y="279" text-anchor="middle" class="val" style="font-size:8.0px;fill:#5b21b6">STAGE 3: P:ch</text>')
+    lines.append('  <text x="561" y="291" text-anchor="middle" class="axis" style="font-size:6.5px;fill:#6d28d9">returns to P:o/P:d</text>')
+
+    # Arrows
+    lines.append('  <line x1="681" y1="156" x2="681" y2="182" stroke="#d97706" stroke-width="2"/>')
+    lines.append('  <line x1="746" y1="216" x2="788" y2="262" stroke="#059669" stroke-width="2"/>')
+    lines.append('  <text x="804" y="244" class="val" style="font-size:6.6px;fill:#059669">70v39 / 67v56</text>')
+    lines.append('  <line x1="734" y1="280" x2="628" y2="280" stroke="#2563eb" stroke-width="2"/>')
+    lines.append('  <text x="681" y="275" text-anchor="middle" class="val" style="font-size:6.8px;fill:#2563eb">P:qo -&gt; P:ch (39v21)</text>')
+    lines.append('  <line x1="574" y1="262" x2="616" y2="216" stroke="#7c3aed" stroke-width="2"/>')
+    lines.append('  <text x="546" y="244" text-anchor="middle" class="val" style="font-size:6.6px;fill:#7c3aed">17v4 / 10v8</text>')
+
+    # Pooled edge table
+    lines.append('  <text x="482" y="328" class="val" style="font-size:7.2px;fill:#1e293b">Pooled Cross-Scribe Edges (Both S1 &amp; S2 Agree in Direction!):</text>')
+    agree_edges = [e for e in r463["canonical_pooled_directed_flowchart_10edges"] if e["both_scribes_same_direction"]][:5]
+    for idx, e in enumerate(agree_edges):
+        yc = 348 + idx * 21
+        lines.append(f'  <text x="488" y="{yc}" class="axis" style="font-size:6.9px;fill:#1e293b">• {escape(e["dominant_edge"]):11s}: pooled {escape(e["pooled_fwd_vs_rev"]):6s}  (S1 {escape(e["herbalA_S1"])} | S2 {escape(e["balneo_S2"])})</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.20.0 (140-Fig Milestone: Exp461-463): Vertical loop != Horizontal syntax; w0 dual-channel (Prefix=vertical, Suffix=register); S1+S2 canonical flowchart; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14096,6 +14189,9 @@ def generate_figures() -> list[Path]:
     r458 = json.loads((RESULTS_DIR / "exp458_directed_vertical_loop_odd_even_replication_and_cross_scribe_test.json").read_text(encoding="utf-8"))
     r459 = json.loads((RESULTS_DIR / "exp459_vertical_w0_column_acrostic_and_all_slot_memory_scan.json").read_text(encoding="utf-8"))
     r460 = json.loads((RESULTS_DIR / "exp460_460exp_milestone_f57v_f49v_f66r_margin_keys_vs_vertical_loop.json").read_text(encoding="utf-8"))
+    r461 = json.loads((RESULTS_DIR / "exp461_horizontal_inline_vs_vertical_margin_directed_loop_comparison.json").read_text(encoding="utf-8"))
+    r462 = json.loads((RESULTS_DIR / "exp462_balneo_w0_vertical_suffix_clustering_and_line_body_sync.json").read_text(encoding="utf-8"))
+    r463 = json.loads((RESULTS_DIR / "exp463_140fig_milestone_full_6prefix_vertical_flowchart_herbalA_vs_balneo.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14237,6 +14333,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig137_exp452_454_left_margin_only_rebound_cycles_and_q20_within_para.svg", build_fig137_exp452_454(r452, r453, r454)),
         (FIGURES_DIR / "fig138_exp455_457_balneo_1line_herbalA_directed_loop_and_w0_decoupling.svg", build_fig138_exp455_457(r455, r456, r457)),
         (FIGURES_DIR / "fig139_exp458_460_460exp_milestone_cross_scribe_loop_5dial_split_and_keys.svg", build_fig139_exp458_460(r458, r459, r460)),
+        (FIGURES_DIR / "fig140_exp461_463_140fig_milestone_vert_vs_horiz_dual_w0_and_flowchart.svg", build_fig140_exp461_463(r461, r462, r463)),
     ]
     written = []
     for path, content in outputs:
