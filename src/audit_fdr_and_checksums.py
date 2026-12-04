@@ -435,6 +435,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r479 = load("exp479_4class_pos_inline_transition_grammar_vs_latin_and_italian.json")
     r480 = load("exp480_480exp_milestone_abjad_latin_vs_ms408_core_stems_qap_attack.json")
     r481 = load("exp481_class2_line_initial_and_class3_line_final_core_stems_anatomy.json")
+    r482 = load("exp482_abjad_latin_qap_double_centered_zero_diagonal_torture_test.json")
+    r483 = load("exp483_abjad_latin_macer_apicius_replication_and_30pair_inspection.json")
+    r484 = load("exp484_abjad_latin_30pair_character_level_1to1_consistency_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1223,6 +1226,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp480_ms408_vs_stemmed_italian_null_check", "null_result", float(r480["AttackB_MS408_Core_vs_Stemmed_Italian"]["holdout_perm_p"])),
         ("exp481_herbalA_c3_gt_c2_pos_mw", "positive_claim", float(r481["by_section_class2_vs_class3_pos"]["Herbal_A"]["mw_p_c3_gt_c2"])),
         ("exp481_q20_c3_gt_c2_pos_mw", "positive_claim", float(r481["by_section_class2_vs_class3_pos"]["Q20_Recipes"]["mw_p_c3_gt_c2"])),
+        ("exp482_posctrl_abjad_zero_diag_qap_perm", "positive_claim", float(r482["PosCtrl_Encrypted_Abjad_Latin"]["Zero_Diagonal_PMI"]["holdout_perm_p"])),
+        ("exp482_ms408_abjad_raw_reseed_null_check", "null_result", float(r482["Real_MS408_Core_vs_Abjad_Latin"]["Raw_Standardized_PMI"]["holdout_perm_p"])),
+        ("exp482_ms408_abjad_double_centered_null_check", "null_result", float(r482["Real_MS408_Core_vs_Abjad_Latin"]["Double_Centered_Zero_Diag"]["holdout_perm_p"])),
+        ("exp483_abjad_old_italian_negctrl_artifact_check", "null_result", float(r483["corpora"]["Abjad_Old_Italian_NegCtrl"]["double_centered_zero_diag"]["holdout_perm_p"])),
+        ("exp484_ms408_abjad_char_mi_null_check", "null_result", float(r484["Real_MS408_Core_vs_Abjad_Latin"]["perm_p_char_consistency"])),
+        ("exp484_ms408_abjad_stem_len_null_check", "null_result", float(r484["Real_MS408_Core_vs_Abjad_Latin"]["stem_length_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -364,6 +364,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig144_exp473_475_vocab_compression_distant_mantel_and_w0_visual_lock.svg",
             "figures/fig145_exp476_478_145fig_milestone_core_typology_ab_syntax_and_4class_pos.svg",
             "figures/fig146_exp479_481_480exp_milestone_4x4_grammar_abjad_qap_and_bracket_lock.svg",
+            "figures/fig147_exp482_484_abjad_latin_qap_mirage_falsification_and_char_acid_test.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)

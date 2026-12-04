@@ -1,0 +1,51 @@
+{
+  "experiment": "Exp484",
+  "PosCtrl_Monoalphabetic_Abjad_Latin": {
+    "char_pair_MI_bits": 1.6303,
+    "shuffled_pair_null_MI_bits": 1.6894,
+    "excess_MI_bits": -0.0591,
+    "perm_p_char_consistency": 0.6983,
+    "stem_length_spearman_r": 0.4578,
+    "stem_length_p": 0.011,
+    "freq_rank_spearman_r": 0.2249,
+    "freq_rank_p": 0.2321,
+    "top12_proposed_pairs": [
+      "vd<->tmn",
+      "qbl<->hc",
+      "bpq<->qd",
+      "b<->t",
+      "vb<->nn",
+      "cp<->tq",
+      "q<->n",
+      "bp<->nq",
+      "c<->s",
+      "rl<->cm",
+      "h<->nm",
+      "vqb<->snt"
+    ]
+  },
+  "Real_MS408_Core_vs_Abjad_Latin": {
+    "char_pair_MI_bits": 1.7576,
+    "shuffled_pair_null_MI_bits": 1.7019,
+    "excess_MI_bits": 0.0557,
+    "perm_p_char_consistency": 0.2637,
+    "stem_length_spearman_r": -0.0542,
+    "stem_length_p": 0.7761,
+    "freq_rank_spearman_r": -0.2885,
+    "freq_rank_p": 0.122,
+    "top12_proposed_pairs": [
+      "ai<->hc",
+      "ke<->nq",
+      "ka<->ss",
+      "ch<->tq",
+      "ed<->nm",
+      "ta<->qdm",
+      "da<->b",
+      "sh<->vr",
+      "te<->md",
+      "ee<->pr",
+      "ol<->x",
+      "eo<->qd"
+    ]
+  }
+}

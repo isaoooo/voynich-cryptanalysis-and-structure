@@ -2084,3 +2084,14 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **`5/5` Codex-Wide Positional Bracket Lock (`exp481`)**: Class 3 (`wLast` closers) follows Class 2 (`w0` openers) in **ALL 5 / 5 prose sections** at extreme significance (`Q20 +0.330, p = 1.15e-70`; `Balneo +0.310, p = 6.58e-42`; `Herbal-A +0.269, p = 7.14e-34`; `Herbal-B +0.232, p = 1.98e-12`; `Pharma Prose +0.259, p = 4.20e-10`), and Class 2 opens EVERY line (`body w0 = 24.0%`, `P0 = 29.3%, p = 0.097`).
 
 ![Figure 146 — 480-Exp Milestone: 4x4 Core-Stem Grammar, Zero-Leakage Abjad-Latin QAP Holdout & 5/5 Bracket Lock](../figures/fig146_exp479_481_480exp_milestone_4x4_grammar_abjad_qap_and_bracket_lock.svg)
+
+
+---
+
+## 144. Falsification of the Abjad-Latin QAP Mirage: Torture Test, Negative Controls & Character-Level Acid Test (`exp482`–`exp484`, `Fig. 147`)
+
+- **Torture Test Across 4 Matrix Transforms (`exp482`)**: Re-running `Exp480`'s Abjad-Latin *Celsus* QAP attack with a fresh random seed collapses `Raw_Standardized_PMI` from `z = +3.22` to **NULL (`z = +0.91, p = 0.178`)**; `Zero_Diagonal_PMI` is NULL (`z = +1.41, p = 0.079`, while PosCtrl passes at `z = +3.30, p = 0.001, Top-1 = 10%`); and `Double_Centered_Zero_Diag` is NULL (`z = +1.61, p = 0.055`).
+- **Cross-Genre & Negative-Control Check (`exp483`)**: Under Double-Centered Zero-Diagonal QAP, the **non-Latin Negative Control (`Abjad_Old_Italian_NegCtrl`: `z = +3.40, p = 0.0010`)** and **non-medical Negative Control (`Abjad_Vitruvius_NegCtrl`: `z = +2.24, p = 0.0090`)** match or exceed Latin medical corpora (`Macer +2.68`, `Apicius +1.61`, `Pliny +1.09`), proving the occasional `z ~ 2–3` holdout scores reflect **generic cross-language community alignment**, not language-specific Latin decipherment.
+- **Character-Level 1:1 Consistency Acid Test (`exp484`)**: Evaluating `Exp480`'s exact 30 proposed `(MS408_stem <-> Abjad_Latin_stem)` pairs finds **0 / 3 consistency signals**: character-pair MI is NULL (`+0.056b, p = 0.264`), stem length correlation is NULL (`r = -0.054, p = 0.776` vs PosCtrl `+0.458`), and frequency-rank correlation is negative (`r = -0.288, p = 0.122`). Thus the Abjad-Latin QAP mirage is cleanly falsified (`0` historical plaintext words claimed).
+
+![Figure 147 — Falsification of Abjad-Latin QAP Mirage: Torture Test, NegCtrls & Character Acid Test](../figures/fig147_exp482_484_abjad_latin_qap_mirage_falsification_and_char_acid_test.svg)

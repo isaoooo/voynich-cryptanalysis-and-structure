@@ -1,0 +1,67 @@
+{
+  "experiment": "Exp482",
+  "PosCtrl_Encrypted_Abjad_Latin": {
+    "Raw_Standardized_PMI": {
+      "train_fit_corr": 0.4283,
+      "blind_holdout_corr": 0.109,
+      "holdout_null_mean": -0.0017,
+      "holdout_z": 3.03,
+      "holdout_perm_p": 0.001,
+      "exact_top1_recovery_pct": 16.7
+    },
+    "Zero_Diagonal_PMI": {
+      "train_fit_corr": 0.4227,
+      "blind_holdout_corr": 0.1239,
+      "holdout_null_mean": -0.0001,
+      "holdout_z": 3.3,
+      "holdout_perm_p": 0.001,
+      "exact_top1_recovery_pct": 10.0
+    },
+    "Double_Centered_Zero_Diag": {
+      "train_fit_corr": 0.3483,
+      "blind_holdout_corr": 0.0349,
+      "holdout_null_mean": -0.0019,
+      "holdout_z": 1.05,
+      "holdout_perm_p": 0.1429,
+      "exact_top1_recovery_pct": 0.0
+    },
+    "Skew_Symmetric_Directional": {
+      "train_fit_corr": 0.4414,
+      "blind_holdout_corr": 0.0137,
+      "holdout_null_mean": -0.0011,
+      "holdout_z": 0.29,
+      "holdout_perm_p": 0.3896,
+      "exact_top1_recovery_pct": 0.0
+    }
+  },
+  "Real_MS408_Core_vs_Abjad_Latin": {
+    "Raw_Standardized_PMI": {
+      "train_fit_corr": 0.3148,
+      "blind_holdout_corr": 0.0309,
+      "holdout_null_mean": 0.0026,
+      "holdout_z": 0.91,
+      "holdout_perm_p": 0.1778
+    },
+    "Zero_Diagonal_PMI": {
+      "train_fit_corr": 0.3198,
+      "blind_holdout_corr": 0.0493,
+      "holdout_null_mean": 0.0007,
+      "holdout_z": 1.41,
+      "holdout_perm_p": 0.0789
+    },
+    "Double_Centered_Zero_Diag": {
+      "train_fit_corr": 0.3437,
+      "blind_holdout_corr": 0.0573,
+      "holdout_null_mean": -0.0003,
+      "holdout_z": 1.61,
+      "holdout_perm_p": 0.0549
+    },
+    "Skew_Symmetric_Directional": {
+      "train_fit_corr": 0.4741,
+      "blind_holdout_corr": 0.1131,
+      "holdout_null_mean": 0.0005,
+      "holdout_z": 2.37,
+      "holdout_perm_p": 0.012
+    }
+  }
+}

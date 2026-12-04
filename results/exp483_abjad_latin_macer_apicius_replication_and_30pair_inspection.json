@@ -1,0 +1,90 @@
+{
+  "experiment": "Exp483",
+  "corpora": {
+    "Abjad_Macer_Herbal": {
+      "n_words": 14089,
+      "raw_standardized_pmi": {
+        "train_fit_corr": 0.3021,
+        "blind_holdout_corr": 0.0774,
+        "holdout_null_mean": -0.0204,
+        "holdout_z": 3.07,
+        "holdout_perm_p": 0.002
+      },
+      "double_centered_zero_diag": {
+        "train_fit_corr": 0.3526,
+        "blind_holdout_corr": 0.0944,
+        "holdout_null_mean": 0.0007,
+        "holdout_z": 2.68,
+        "holdout_perm_p": 0.003
+      }
+    },
+    "Abjad_Apicius_Recipes": {
+      "n_words": 3315,
+      "raw_standardized_pmi": {
+        "train_fit_corr": 0.2914,
+        "blind_holdout_corr": 0.106,
+        "holdout_null_mean": 0.0023,
+        "holdout_z": 3.12,
+        "holdout_perm_p": 0.001
+      },
+      "double_centered_zero_diag": {
+        "train_fit_corr": 0.3217,
+        "blind_holdout_corr": 0.0556,
+        "holdout_null_mean": -0.0008,
+        "holdout_z": 1.61,
+        "holdout_perm_p": 0.046
+      }
+    },
+    "Abjad_Pliny_Herbal": {
+      "n_words": 18081,
+      "raw_standardized_pmi": {
+        "train_fit_corr": 0.2809,
+        "blind_holdout_corr": 0.0209,
+        "holdout_null_mean": -0.0131,
+        "holdout_z": 1.06,
+        "holdout_perm_p": 0.1379
+      },
+      "double_centered_zero_diag": {
+        "train_fit_corr": 0.3459,
+        "blind_holdout_corr": 0.0371,
+        "holdout_null_mean": 0.0009,
+        "holdout_z": 1.09,
+        "holdout_perm_p": 0.1349
+      }
+    },
+    "Abjad_Vitruvius_NegCtrl": {
+      "n_words": 6877,
+      "raw_standardized_pmi": {
+        "train_fit_corr": 0.2861,
+        "blind_holdout_corr": 0.0169,
+        "holdout_null_mean": -0.02,
+        "holdout_z": 1.16,
+        "holdout_perm_p": 0.1259
+      },
+      "double_centered_zero_diag": {
+        "train_fit_corr": 0.3406,
+        "blind_holdout_corr": 0.0812,
+        "holdout_null_mean": 0.0006,
+        "holdout_z": 2.24,
+        "holdout_perm_p": 0.009
+      }
+    },
+    "Abjad_Old_Italian_NegCtrl": {
+      "n_words": 24000,
+      "raw_standardized_pmi": {
+        "train_fit_corr": 0.2949,
+        "blind_holdout_corr": 0.0034,
+        "holdout_null_mean": -0.0218,
+        "holdout_z": 0.84,
+        "holdout_perm_p": 0.2068
+      },
+      "double_centered_zero_diag": {
+        "train_fit_corr": 0.349,
+        "blind_holdout_corr": 0.1182,
+        "holdout_null_mean": 0.0,
+        "holdout_z": 3.4,
+        "holdout_perm_p": 0.001
+      }
+    }
+  }
+}

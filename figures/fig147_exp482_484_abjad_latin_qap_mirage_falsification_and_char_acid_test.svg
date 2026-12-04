@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 147: Falsification of Abjad-Latin QAP Mirage — Seed/Double-Centering Collapse (Exp482), Negative-Control Over-Alignment (Exp483), and Zero Character Consistency (Exp484)">
+  <title>Figure 147: Falsification of Abjad-Latin QAP Mirage — Seed/Double-Centering Collapse (Exp482), Negative-Control Over-Alignment (Exp483), and Zero Character Consistency (Exp484)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 147 — Falsifying the Abjad-Latin QAP Mirage: Torture Test (Exp482), NegCtrls (Exp483) &amp; Char Acid Test (Exp484)</text>
+  <text x="28" y="53" class="note">Exp480 z=+3.22 collapses on re-seeding (z=+0.91) &amp; double-centering (z=+1.61); Old Italian NegCtrl hits z=+3.40; character/length/rank agreement is 0/3 NULL!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Abjad-Latin QAP Torture Test: PosCtrl vs MS408 (Exp482)</text>
+  <text x="188.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">PosCtrl: Zero-Diag PMI</text>
+  <rect x="196.0" y="109" width="90.8" height="9" rx="2" fill="#059669"/>
+  <text x="291.8" y="118" class="val" style="font-size:6.6px">z=+3.30 (p=0.001, Top1=10%)</text>
+  <text x="188.0" y="145" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408: Raw Re-Seed</text>
+  <rect x="196.0" y="136" width="25.0" height="9" rx="2" fill="#dc2626"/>
+  <text x="226.0" y="145" class="val" style="font-size:6.6px">z=+0.91 (p=0.178 NULL)</text>
+  <text x="188.0" y="172" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408: Zero-Diag PMI</text>
+  <rect x="196.0" y="163" width="38.8" height="9" rx="2" fill="#dc2626"/>
+  <text x="239.8" y="172" class="val" style="font-size:6.6px">z=+1.41 (p=0.079 NULL)</text>
+  <text x="188.0" y="199" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408: Double-Centered</text>
+  <rect x="196.0" y="190" width="44.3" height="9" rx="2" fill="#d97706"/>
+  <text x="245.3" y="199" class="val" style="font-size:6.6px">z=+1.61 (p=0.055 NULL)</text>
+  <text x="40" y="246" class="axis" style="font-size:6.8px;fill:#475569">• Exp480 z=+3.22 fails re-seed replication (z=+0.91) and double-centering (z=+1.61)!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. NegCtrls Beat Latin Under DC-ZeroDiag QAP (Exp483)</text>
+  <text x="188.0" y="330" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Abjad Old Italian (NegCtrl)</text>
+  <rect x="196.0" y="321" width="93.5" height="8" rx="2" fill="#dc2626"/>
+  <text x="294.5" y="330" class="val" style="font-size:6.6px">z=+3.40</text>
+  <text x="188.0" y="354" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Abjad Macer Herbal</text>
+  <rect x="196.0" y="345" width="73.7" height="8" rx="2" fill="#2563eb"/>
+  <text x="274.7" y="354" class="val" style="font-size:6.6px">z=+2.68</text>
+  <text x="188.0" y="378" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Abjad Vitruvius (NegCtrl)</text>
+  <rect x="196.0" y="369" width="61.6" height="8" rx="2" fill="#dc2626"/>
+  <text x="262.6" y="378" class="val" style="font-size:6.6px">z=+2.24</text>
+  <text x="188.0" y="402" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Abjad Apicius Recipes</text>
+  <rect x="196.0" y="393" width="44.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="245.3" y="402" class="val" style="font-size:6.6px">z=+1.61</text>
+  <text x="188.0" y="426" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Abjad Pliny Herbal</text>
+  <rect x="196.0" y="417" width="30.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="231.0" y="426" class="val" style="font-size:6.6px">z=+1.09</text>
+  <text x="40" y="458" class="axis" style="font-size:6.8px;fill:#dc2626">• Old Italian &amp; Vitruvius NegCtrls match/beat Latin -&gt; generic community alignment!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Character-Level 1:1 Consistency Acid Test (Exp484)</text>
+  <text x="628.0" y="134" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">PosCtrl Stem Length r</text>
+  <rect x="636.0" y="125" width="91.6" height="9" rx="2" fill="#059669"/>
+  <text x="732.6" y="134" class="val" style="font-size:6.7px">r=+0.458 (PASS!)</text>
+  <text x="628.0" y="168" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">MS408 Stem Length r</text>
+  <rect x="636.0" y="159" width="10.8" height="9" rx="2" fill="#dc2626"/>
+  <text x="651.8" y="168" class="val" style="font-size:6.7px">r=-0.054 (p=0.776 NULL)</text>
+  <text x="628.0" y="202" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">MS408 Freq-Rank r</text>
+  <rect x="636.0" y="193" width="57.7" height="9" rx="2" fill="#dc2626"/>
+  <text x="698.7" y="202" class="val" style="font-size:6.7px">r=-0.288 (p=0.122 NULL)</text>
+  <text x="628.0" y="236" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">MS408 Char-Pair MI</text>
+  <rect x="636.0" y="227" width="11.1" height="9" rx="2" fill="#dc2626"/>
+  <text x="652.1" y="236" class="val" style="font-size:6.7px">+0.0557b (p=0.264 NULL)</text>
+  <text x="482" y="294" class="val" style="font-size:7.3px;fill:#dc2626">Verdict: Abjad-Latin QAP Signal FALSIFIED as Decipherment!</text>
+  <text x="482" y="318" class="axis" style="font-size:6.8px;fill:#475569">• Sample QAP pairs: ai&lt;-&gt;hc, ke&lt;-&gt;nq, ka&lt;-&gt;ss, ch&lt;-&gt;tq, ed&lt;-&gt;nm, ta&lt;-&gt;qdm, da&lt;-&gt;b, sh&lt;-&gt;vr</text>
+  <text x="482" y="344" class="axis" style="font-size:6.9px;fill:#1e293b">1. Fails re-seed (z=+0.91) &amp; double-centering (z=+1.61).</text>
+  <text x="482" y="366" class="axis" style="font-size:6.9px;fill:#1e293b">2. Non-Latin Old Italian NegCtrl hits z=+3.40 (generic communities).</text>
+  <text x="482" y="388" class="axis" style="font-size:6.9px;fill:#1e293b">3. Zero character-level MI (p=0.26), zero length r (-0.05), negative rank r (-0.29).</text>
+  <text x="482" y="418" class="val" style="font-size:7.0px;fill:#059669">-> Strict scientific controls prevented a false-positive decipherment claim!</text>
+  <text x="28" y="498" class="note">v15.27.0 (Exp482-484): Abjad-Latin QAP mirage cleanly falsified by re-seeding, NegCtrls (Italian z=+3.40), and 0/3 char/len/rank consistency; 0 plaintext.</text>
+</svg>

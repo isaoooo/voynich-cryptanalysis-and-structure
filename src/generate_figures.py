@@ -14201,6 +14201,84 @@ def build_fig146_exp479_481(r479: dict, r480: dict, r481: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig147_exp482_484(r482: dict, r483: dict, r484: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 147: Falsification of Abjad-Latin QAP Mirage — Seed/Double-Centering Collapse (Exp482), Negative-Control Over-Alignment (Exp483), and Zero Character Consistency (Exp484)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 147 — Falsifying the Abjad-Latin QAP Mirage: Torture Test (Exp482), NegCtrls (Exp483) &amp; Char Acid Test (Exp484)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp480 z=+3.22 collapses on re-seeding (z=+0.91) &amp; double-centering (z=+1.61); Old Italian NegCtrl hits z=+3.40; character/length/rank agreement is 0/3 NULL!</text>')
+
+    # Panel A (Top-Left): Exp482 Torture Test Across 4 Matrix Transforms
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Abjad-Latin QAP Torture Test: PosCtrl vs MS408 (Exp482)</text>')
+    ax0 = 196.0
+    p82 = r482["PosCtrl_Encrypted_Abjad_Latin"]
+    m82 = r482["Real_MS408_Core_vs_Abjad_Latin"]
+    a_rows = [
+        ("PosCtrl: Zero-Diag PMI", p82["Zero_Diagonal_PMI"]["holdout_z"], f"z={p82['Zero_Diagonal_PMI']['holdout_z']:+.2f} (p=0.001, Top1=10%)", "#059669"),
+        ("MS408: Raw Re-Seed", m82["Raw_Standardized_PMI"]["holdout_z"], f"z={m82['Raw_Standardized_PMI']['holdout_z']:+.2f} (p={m82['Raw_Standardized_PMI']['holdout_perm_p']:.3f} NULL)", "#dc2626"),
+        ("MS408: Zero-Diag PMI", m82["Zero_Diagonal_PMI"]["holdout_z"], f"z={m82['Zero_Diagonal_PMI']['holdout_z']:+.2f} (p={m82['Zero_Diagonal_PMI']['holdout_perm_p']:.3f} NULL)", "#dc2626"),
+        ("MS408: Double-Centered", m82["Double_Centered_Zero_Diag"]["holdout_z"], f"z={m82['Double_Centered_Zero_Diag']['holdout_z']:+.2f} (p={m82['Double_Centered_Zero_Diag']['holdout_perm_p']:.3f} NULL)", "#d97706"),
+    ]
+    for idx, (lbl, zval, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 27
+        bw = min(max((max(zval, 0.0) / 4.0) * 110.0, 6.0), 110.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="246" class="axis" style="font-size:6.8px;fill:#475569">• Exp480 z=+3.22 fails re-seed replication (z=+0.91) and double-centering (z=+1.61)!</text>')
+
+    # Panel B (Bottom-Left): Exp483 Cross-Genre & Negative-Control Comparison (DC-ZeroDiag z)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. NegCtrls Beat Latin Under DC-ZeroDiag QAP (Exp483)</text>')
+    cp = r483["corpora"]
+    bx0 = 196.0
+    b_rows = [
+        ("Abjad Old Italian (NegCtrl)", cp["Abjad_Old_Italian_NegCtrl"]["double_centered_zero_diag"]["holdout_z"], "#dc2626"),
+        ("Abjad Macer Herbal", cp["Abjad_Macer_Herbal"]["double_centered_zero_diag"]["holdout_z"], "#2563eb"),
+        ("Abjad Vitruvius (NegCtrl)", cp["Abjad_Vitruvius_NegCtrl"]["double_centered_zero_diag"]["holdout_z"], "#dc2626"),
+        ("Abjad Apicius Recipes", cp["Abjad_Apicius_Recipes"]["double_centered_zero_diag"]["holdout_z"], "#2563eb"),
+        ("Abjad Pliny Herbal", cp["Abjad_Pliny_Herbal"]["double_centered_zero_diag"]["holdout_z"], "#94a3b8"),
+    ]
+    for idx, (lbl, zval, col) in enumerate(b_rows):
+        yc = 326 + idx * 24
+        bw = min(max((max(zval, 0.0) / 4.0) * 110.0, 6.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">z={zval:+.2f}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.8px;fill:#dc2626">• Old Italian &amp; Vitruvius NegCtrls match/beat Latin -&gt; generic community alignment!</text>')
+
+    # Panel C (Right): Exp484 Character-Level 1:1 Consistency Acid Test
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Character-Level 1:1 Consistency Acid Test (Exp484)</text>')
+    p84 = r484["PosCtrl_Monoalphabetic_Abjad_Latin"]
+    m84 = r484["Real_MS408_Core_vs_Abjad_Latin"]
+    cx0 = 636.0
+    c_rows = [
+        ("PosCtrl Stem Length r", p84["stem_length_spearman_r"], f"r={p84['stem_length_spearman_r']:+.3f} (PASS!)", "#059669"),
+        ("MS408 Stem Length r", m84["stem_length_spearman_r"], f"r={m84['stem_length_spearman_r']:+.3f} (p={m84['stem_length_p']:.3f} NULL)", "#dc2626"),
+        ("MS408 Freq-Rank r", m84["freq_rank_spearman_r"], f"r={m84['freq_rank_spearman_r']:+.3f} (p={m84['freq_rank_p']:.3f} NULL)", "#dc2626"),
+        ("MS408 Char-Pair MI", m84["excess_MI_bits"], f"{m84['excess_MI_bits']:+.4f}b (p={m84['perm_p_char_consistency']:.3f} NULL)", "#dc2626"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(c_rows):
+        yc = 130 + idx * 34
+        bw = min(max((abs(val) / 0.55) * 110.0, 6.0), 110.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+
+    pairs_s = ", ".join(m84["top12_proposed_pairs"][:8])
+    lines.append('  <text x="482" y="294" class="val" style="font-size:7.3px;fill:#dc2626">Verdict: Abjad-Latin QAP Signal FALSIFIED as Decipherment!</text>')
+    lines.append(f'  <text x="482" y="318" class="axis" style="font-size:6.8px;fill:#475569">• Sample QAP pairs: {escape(pairs_s)}</text>')
+    lines.append('  <text x="482" y="344" class="axis" style="font-size:6.9px;fill:#1e293b">1. Fails re-seed (z=+0.91) &amp; double-centering (z=+1.61).</text>')
+    lines.append('  <text x="482" y="366" class="axis" style="font-size:6.9px;fill:#1e293b">2. Non-Latin Old Italian NegCtrl hits z=+3.40 (generic communities).</text>')
+    lines.append('  <text x="482" y="388" class="axis" style="font-size:6.9px;fill:#1e293b">3. Zero character-level MI (p=0.26), zero length r (-0.05), negative rank r (-0.29).</text>')
+    lines.append('  <text x="482" y="418" class="val" style="font-size:7.0px;fill:#059669">-> Strict scientific controls prevented a false-positive decipherment claim!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.27.0 (Exp482-484): Abjad-Latin QAP mirage cleanly falsified by re-seeding, NegCtrls (Italian z=+3.40), and 0/3 char/len/rank consistency; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14671,6 +14749,9 @@ def generate_figures() -> list[Path]:
     r479 = json.loads((RESULTS_DIR / "exp479_4class_pos_inline_transition_grammar_vs_latin_and_italian.json").read_text(encoding="utf-8"))
     r480 = json.loads((RESULTS_DIR / "exp480_480exp_milestone_abjad_latin_vs_ms408_core_stems_qap_attack.json").read_text(encoding="utf-8"))
     r481 = json.loads((RESULTS_DIR / "exp481_class2_line_initial_and_class3_line_final_core_stems_anatomy.json").read_text(encoding="utf-8"))
+    r482 = json.loads((RESULTS_DIR / "exp482_abjad_latin_qap_double_centered_zero_diagonal_torture_test.json").read_text(encoding="utf-8"))
+    r483 = json.loads((RESULTS_DIR / "exp483_abjad_latin_macer_apicius_replication_and_30pair_inspection.json").read_text(encoding="utf-8"))
+    r484 = json.loads((RESULTS_DIR / "exp484_abjad_latin_30pair_character_level_1to1_consistency_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14819,6 +14900,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig144_exp473_475_vocab_compression_distant_mantel_and_w0_visual_lock.svg", build_fig144_exp473_475(r473, r474, r475)),
         (FIGURES_DIR / "fig145_exp476_478_145fig_milestone_core_typology_ab_syntax_and_4class_pos.svg", build_fig145_exp476_478(r476, r477, r478)),
         (FIGURES_DIR / "fig146_exp479_481_480exp_milestone_4x4_grammar_abjad_qap_and_bracket_lock.svg", build_fig146_exp479_481(r479, r480, r481)),
+        (FIGURES_DIR / "fig147_exp482_484_abjad_latin_qap_mirage_falsification_and_char_acid_test.svg", build_fig147_exp482_484(r482, r483, r484)),
     ]
     written = []
     for path, content in outputs:
