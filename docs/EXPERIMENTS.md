@@ -2155,3 +2155,18 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **ONLY real `MS408_DualPeeled_Core` passes `4/4`** (`DAG = 79.5%`, `KL = 3.97b`, `PosStd = 0.0906`, `Fano = 1.264`). `M2_Mandarin_Pinyin` (`3/4`) passes DAG+KL+Fano but fails 1-line `PosStd (0.031)`, while `M3_Apicius_1Line_Abjad` (`2/4`) passes PosStd+Fano but fails word DAG (`67.0%`) and KL (`1.57b`). Zero historical plaintext words claimed.
 
 ![Figure 151 — Blind Word-Internal Character DAG, Top-30 Skeletons Atlas & 4-Gate Mechanism Showdown](../figures/fig151_exp494_496_blind_char_dag_top30_skeletons_and_4gate_showdown.svg)
+
+
+---
+
+## 149. 500-Experiment Grand Milestone: Shennong 1-Line Pinyin, DAG-Seam Compounds, `30×30` Skeleton Syntax & 10 Mandatory Constraints (`exp497`–`exp500`, `Fig. 152`, `v15.32.0`)
+
+- **`exp497_authentic_shennong_bencao_pinyin_1line_herbal_4gate_test.py`**: Converts authentic Classical Chinese herbal entries (`data/corpora_compact/shennong_test.txt`) into 1-line Mandarin Pinyin clauses via `pinyin_mandarin.tsv`.
+  - Even with authentic 1-line herbal clause boundaries, *Shennong Bencao* passes only `3/4` gates (fails Gate 3 `PosStd = 0.0565` vs MS 408 `0.0906`) AND fails mid-paragraph Line-Wrap Reset (`InLine 0.0741b -> Wrap 0.1269b`, `171.1%` retention vs MS 408's drop to `27.8%` raw / `~0%` bias-corrected).
+- **`exp498_core_stem_dag_violation_20pct_syllable_boundary_anatomy.py`**: Dissects the `~20%` backward DAG violations (`Exp494`) by stem length on Blind Even folios.
+  - **`MS408_DualPeeled_Core`** backward violations spike monotonically with length: `len 2 = 14.8% -> len 3 = 23.5% -> len 4 = 28.5% -> len 5+ = 30.2%` (**`OR = 2.41, p = 4.36e-139`**), and **`MS408_Raw_Words`** jumps `7.7% -> 20.2%` (**`OR = 3.01, p = 5.66e-29`**). Matches the exact signature of 2-block compound concatenation (`PosCtrl Pinyin 1+2Syl Mix OR = 1.67, p = 2.78e-25` vs `NegCtrl 1Syl Only = 0.0%` at `len >= 4`).
+- **`exp499_top30_consonant_skeleton_bigram_syntax_and_fixed_idioms.py`**: Audits the `30 × 30` directed bigram PMI matrix of the Top-30 consonant skeletons (`88.74%` of prose):
+  - **Blind Odd→Even**: `r = +0.5571 (p = 1.61e-74)`; **Currier A vs B**: `r = +0.3459 (p = 1.07e-26)`; **Top-12 fixed skeleton idioms avoid line wraps**: `InLine 3.595% vs Wrap 1.907%` (**`OR = 1.92x, p = 6.98e-9`**).
+- **`exp500_500exp_grand_milestone_10_mandatory_constraints_and_decipherment_frontier.py`** (**500-Experiment Grand Milestone**): Synthesizes all **500 experiments (`Exp1`–`Exp500`)** into **10 Mandatory Quantitative Constraints (`C01`–`C10`)** and **8 Falsified Hypothesis Families**, recording `5.705 bits/token` of unexplained within-folio core entropy and **`0` historical plaintext words claimed**.
+
+![Figure 152 — 500-Experiment Grand Milestone: Shennong 1L Pinyin, DAG-Seam Compounds, 30x30 Skeleton Syntax & 10 Mandatory Constraints](../figures/fig152_exp497_500_500exp_grand_milestone_shennong_dag_seams_syntax_and_10constraints.svg)

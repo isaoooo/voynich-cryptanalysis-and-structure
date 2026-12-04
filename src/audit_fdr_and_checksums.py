@@ -450,6 +450,10 @@ def run_fdr_and_integrity_audit() -> dict:
     r494 = load("exp494_core_stem_strict_char_dag_topological_order_audit.json")
     r495 = load("exp495_top30_consonant_skeletons_cross_domain_and_vowel_atlas.json")
     r496 = load("exp496_dag_plus_line_slot_4mechanism_final_showdown.json")
+    r497 = load("exp497_authentic_shennong_bencao_pinyin_1line_herbal_4gate_test.json")
+    r498 = load("exp498_core_stem_dag_violation_20pct_syllable_boundary_anatomy.json")
+    r499 = load("exp499_top30_consonant_skeleton_bigram_syntax_and_fixed_idioms.json")
+    r500 = load("exp500_500exp_grand_milestone_10_mandatory_constraints_and_decipherment_frontier.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1262,6 +1266,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp494_ms408_raw_blind_char_dag_perm", "positive_claim", float(r494["by_stream"]["MS408_Raw_Words"]["perm_p"])),
         ("exp495_top30_skel_odd_even_pos_spearman", "positive_claim", float(r495["blind_odd_even_top30_replication"]["line_position_p"])),
         ("exp495_top30_skel_odd_even_herbalA_spearman", "positive_claim", float(r495["blind_odd_even_top30_replication"]["herbalA_share_p"])),
+        ("exp498_core_dag_viol_long_vs_short_fisher", "positive_claim", float(r498["streams"]["MS408_DualPeeled_Core"]["long_ge4_vs_len2_fisher"]["fisher_p"])),
+        ("exp498_raw_dag_viol_long_vs_short_fisher", "positive_claim", float(r498["streams"]["MS408_Raw_Words"]["long_ge4_vs_len2_fisher"]["fisher_p"])),
+        ("exp499_top30_skel_30x30_odd_even_spearman", "positive_claim", float(r499["blind_odd_even_30x30_pmi"]["p_value"])),
+        ("exp499_top30_skel_30x30_currier_ab_spearman", "positive_claim", float(r499["currier_ab_30x30_pmi"]["p_value"])),
+        ("exp499_top12_skel_idioms_wrap_avoidance_fisher", "positive_claim", float(r499["top12_idiom_line_wrap_avoidance"]["fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

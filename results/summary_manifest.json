@@ -1,5 +1,5 @@
 {
-  "version": "15.31.0",
+  "version": "15.32.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -657,6 +657,12 @@
     "exp495_top30_skel_cov_pct": 88.74,
     "exp495_top30_odd_even_pos_r": 0.8763,
     "exp496_ms408_gates_of_4": 4,
-    "exp496_pinyin_gates_of_4": 3
+    "exp496_pinyin_gates_of_4": 3,
+    "exp497_shennong_1line_gates_of_4": 3,
+    "exp498_core_dag_viol_long_or": 2.41,
+    "exp499_top30_skel_odd_even_pmi_r": 0.5571,
+    "exp499_top12_idiom_wrap_avoid_or": 1.92,
+    "exp500_total_experiments": 500,
+    "exp500_mandatory_constraints": 10
   }
 }

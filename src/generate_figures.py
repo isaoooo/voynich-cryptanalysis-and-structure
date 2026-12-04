@@ -14588,6 +14588,83 @@ def build_fig151_exp494_496(r494: dict, r495: dict, r496: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig152_exp497_500(r497: dict, r498: dict, r499: dict, r500: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 152 (500-EXPERIMENT GRAND MILESTONE): Shennong 1-Line Pinyin (Exp497), DAG-Seam Compound Anatomy (Exp498), 30x30 Skeleton Syntax (Exp499), and 10 Mandatory Constraints (Exp500)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 152 (500-EXP GRAND MILESTONE) — Shennong 1L (Exp497), DAG Seams (Exp498), Skeleton Syntax (Exp499) &amp; 10 Constraints (Exp500)</text>')
+    lines.append('  <text x="28" y="53" class="note">Shennong 1L Pinyin still fails Pos+Wrap (3/4); DAG violations spike 2.4x-3.0x in len&gt;=4 (p=4.4e-139); 30x30 skeleton syntax r=+0.56; 500 Exps complete!</text>')
+
+    # Panel A (Top-Left): Exp498 DAG Violation Rate by Word Length (2-Block Compound Signature!)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. DAG-Violation Spike in Longer Words (Exp498, Blind Even)</text>')
+    st98 = r498["streams"]
+    ax0 = 186.0
+    a_rows = [
+        ("MS408 Core (len2-&gt;5+)", st98["MS408_DualPeeled_Core"]["by_word_len"]["5+"]["violation_pct"], "14.8% -&gt; 23.5% -&gt; 28.5% -&gt; 30.2% (OR=2.41)", "#059669"),
+        ("MS408 Raw (len2-&gt;5+)", st98["MS408_Raw_Words"]["by_word_len"]["5+"]["violation_pct"], "7.7% -&gt; 25.4% -&gt; 20.1% -&gt; 20.2% (OR=3.01)", "#059669"),
+        ("PosCtrl Pinyin 1+2Syl", st98["PosCtrl_Pinyin_1and2Syl_Mix"]["by_word_len"]["4"]["violation_pct"], "15.9% -&gt; 3.9% -&gt; 27.8% -&gt; 22.2% (OR=1.67)", "#2563eb"),
+        ("NegCtrl Pinyin 1Syl", 0.5, "16.3% -&gt; 3.3% -&gt; 0.0% -&gt; 0.0% (OR=0.00)", "#dc2626"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 29
+        bw = min(max((val / 35.0) * 105.0, 5.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{txt}</text>')
+    lines.append('  <text x="40" y="252" class="axis" style="font-size:6.7px;fill:#059669">• Matches 2-block compound seam signature (p=4.36e-139) vs 1-syl 0.0%!</text>')
+
+    # Panel B (Bottom-Left): Exp497 Shennong 1-Line Pinyin & Exp499 30x30 Skeleton Syntax
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Shennong 1L Pinyin (Exp497) &amp; 30x30 Syntax (Exp499)</text>')
+    sh97 = r497["four_gate_showdown"]["Shennong_Bencao_1Line_Pinyin"]
+    wr97 = r497["ending_to_onset_line_wrap_reset"]
+    bx0 = 196.0
+    b_rows = [
+        ("Shennong 1L Pinyin Gates", 75.0, f"{sh97['n_gates_passed_of_4']}/4 (PosStd={sh97['gate3_top50_pos_std']:.4f} FAIL)", "#d97706"),
+        ("Shennong Wrap MI Ret", 100.0, f"{wr97['Shennong_Bencao_1Line_Pinyin']['wrap_retention_pct']:.1f}% (vs MS408 {wr97['MS408_Raw_Words']['wrap_retention_pct']:.1f}%)", "#dc2626"),
+        ("Exp499 Odd-&gt;Even 30x30", r499["blind_odd_even_30x30_pmi"]["spearman_r"] * 100.0, f"r={r499['blind_odd_even_30x30_pmi']['spearman_r']:+.4f} (p=1.6e-74)", "#059669"),
+        ("Exp499 Currier A vs B", r499["currier_ab_30x30_pmi"]["spearman_r"] * 100.0, f"r={r499['currier_ab_30x30_pmi']['spearman_r']:+.4f} (p=1.1e-26)", "#059669"),
+        ("Exp499 Top-12 Wrap Avoid", 64.0, f"OR={r499['top12_idiom_line_wrap_avoidance']['inline_over_wrap_OR']:.2f}x (p=7.0e-9)", "#2563eb"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 23
+        bw = min(max((pct / 100.0) * 105.0, 6.0), 105.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{txt}</text>')
+    lines.append('  <text x="40" y="460" class="axis" style="font-size:6.7px;fill:#475569">• Even authentic 1L Chinese herbals fail PosStd &amp; Wrap Reset vs MS 408!</text>')
+
+    # Panel C (Right): Exp500 500-EXPERIMENT GRAND MILESTONE — 10 Mandatory Constraints
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 500-EXP GRAND MILESTONE: 10 Mandatory Constraints (Exp500)</text>')
+    short_c = [
+        "C01. Mid-para Line-Wrap Reset (~0% MI; Zero-EVA pixels)",
+        "C02. 5/5 Codex Left-Margin Vertical Flowchart (67%, p=1.7e-7)",
+        "C03. Dual-Peel 58.7% -> 849 Consonant Skeletons (Top50=92.2%)",
+        "C04. Strict L-&gt;R Word-Internal DAG (79.8% Raw / 77.6% Core)",
+        "C05. 4-Class POS (r=+0.99) &amp; 30x30 Skeleton Syntax (r=+0.56)",
+        "C06. Zero-Shot OOV Core Morphology (r=+0.563, p=6.4e-4)",
+        "C07. Core a&lt;-&gt;e 8/8 Pos Shift &amp; Zodiac Solstice OR=14.71",
+        "C08. Compact 13-25 Symbol Inventory (NOT 500+ Eur. Syllabary)",
+        "C09. ONLY MS408 Passes 4/4 DAG+KL+PosStd+Fano Gates",
+        "C10. 5.705 bits/token Unexplained Core Reservoir (0 Plaintext!)",
+    ]
+    for idx, txt in enumerate(short_c):
+        yc = 116 + idx * 25
+        col = "#dc2626" if idx == 9 else "#0f172a"
+        lines.append(f'  <text x="482" y="{yc}" class="axis" style="font-size:6.7px;fill:{col}">{txt}</text>')
+
+    lines.append('  <line x1="482" y1="364" x2="880" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="388" class="val" style="font-size:7.3px;fill:#059669">500 Experiments / 152 Figures / 8 Falsified Families:</text>')
+    lines.append('  <text x="482" y="410" class="axis" style="font-size:6.7px;fill:#475569">Falsified: Naibbe, Cardan Grille, Wrapped Latin/Italian/Abjad, 500+ Syllabary,</text>')
+    lines.append('  <text x="482" y="428" class="axis" style="font-size:6.7px;fill:#475569">15c Cappelli, Abjad-Latin QAP, Rigid 3-Slot Code, Naive Organ/Jar Captioning.</text>')
+    lines.append('  <text x="482" y="454" class="val" style="font-size:7.0px;fill:#dc2626">Epistemic Integrity: 0 Historical Plaintext Words Claimed (5.71b Core Open)!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.32.0 (500-EXP GRAND MILESTONE, Exp497-500): Shennong 1L fails (3/4); DAG compound seams p=4.4e-139; 30x30 syntax r=+0.56; 10 constraints locked!</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15073,6 +15150,10 @@ def generate_figures() -> list[Path]:
     r494 = json.loads((RESULTS_DIR / "exp494_core_stem_strict_char_dag_topological_order_audit.json").read_text(encoding="utf-8"))
     r495 = json.loads((RESULTS_DIR / "exp495_top30_consonant_skeletons_cross_domain_and_vowel_atlas.json").read_text(encoding="utf-8"))
     r496 = json.loads((RESULTS_DIR / "exp496_dag_plus_line_slot_4mechanism_final_showdown.json").read_text(encoding="utf-8"))
+    r497 = json.loads((RESULTS_DIR / "exp497_authentic_shennong_bencao_pinyin_1line_herbal_4gate_test.json").read_text(encoding="utf-8"))
+    r498 = json.loads((RESULTS_DIR / "exp498_core_stem_dag_violation_20pct_syllable_boundary_anatomy.json").read_text(encoding="utf-8"))
+    r499 = json.loads((RESULTS_DIR / "exp499_top30_consonant_skeleton_bigram_syntax_and_fixed_idioms.json").read_text(encoding="utf-8"))
+    r500 = json.loads((RESULTS_DIR / "exp500_500exp_grand_milestone_10_mandatory_constraints_and_decipherment_frontier.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -15226,6 +15307,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig149_exp488_490_490exp_milestone_core_ae_compact_showdown_and_bit_budget.svg", build_fig149_exp488_490(r488, r489, r490)),
         (FIGURES_DIR / "fig150_exp491_493_150fig_milestone_core_contrasts_skeleton_and_3gate_showdown.svg", build_fig150_exp491_493(r491, r492, r493)),
         (FIGURES_DIR / "fig151_exp494_496_blind_char_dag_top30_skeletons_and_4gate_showdown.svg", build_fig151_exp494_496(r494, r495, r496)),
+        (FIGURES_DIR / "fig152_exp497_500_500exp_grand_milestone_shennong_dag_seams_syntax_and_10constraints.svg", build_fig152_exp497_500(r497, r498, r499, r500)),
     ]
     written = []
     for path, content in outputs:

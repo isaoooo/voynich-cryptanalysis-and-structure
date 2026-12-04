@@ -512,6 +512,10 @@ from exp493_150fig_milestone_abjad_vs_collapsed_syllabary_3gate_showdown import 
 from exp494_core_stem_strict_char_dag_topological_order_audit import run_exp494
 from exp495_top30_consonant_skeletons_cross_domain_and_vowel_atlas import run_exp495
 from exp496_dag_plus_line_slot_4mechanism_final_showdown import run_exp496
+from exp497_authentic_shennong_bencao_pinyin_1line_herbal_4gate_test import run_exp497
+from exp498_core_stem_dag_violation_20pct_syllable_boundary_anatomy import run_exp498
+from exp499_top30_consonant_skeleton_bigram_syntax_and_fixed_idioms import run_exp499
+from exp500_500exp_grand_milestone_10_mandatory_constraints_and_decipherment_frontier import run_exp500
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -521,7 +525,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.31.0 — 496 Experiments, 151 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.32.0 — 500 Experiments, 152 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1035,6 +1039,10 @@ def main():
     r494 = run_exp494()
     r495 = run_exp495()
     r496 = run_exp496()
+    r497 = run_exp497()
+    r498 = run_exp498()
+    r499 = run_exp499()
+    r500 = run_exp500()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1051,7 +1059,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.31.0",
+        "version": "15.32.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1709,6 +1717,12 @@ def main():
             "exp495_top30_odd_even_pos_r": r495["blind_odd_even_top30_replication"]["line_position_spearman_r"],
             "exp496_ms408_gates_of_4": r496["mechanisms"]["MS408_DualPeeled_Core"]["n_gates_passed_of_4"],
             "exp496_pinyin_gates_of_4": r496["mechanisms"]["M2_Mandarin_Pinyin_Wrapped"]["n_gates_passed_of_4"],
+            "exp497_shennong_1line_gates_of_4": r497["four_gate_showdown"]["Shennong_Bencao_1Line_Pinyin"]["n_gates_passed_of_4"],
+            "exp498_core_dag_viol_long_or": r498["streams"]["MS408_DualPeeled_Core"]["long_ge4_vs_len2_fisher"]["odds_ratio"],
+            "exp499_top30_skel_odd_even_pmi_r": r499["blind_odd_even_30x30_pmi"]["spearman_r"],
+            "exp499_top12_idiom_wrap_avoid_or": r499["top12_idiom_line_wrap_avoidance"]["inline_over_wrap_OR"],
+            "exp500_total_experiments": r500["total_experiments_completed"],
+            "exp500_mandatory_constraints": r500["n_mandatory_constraints"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

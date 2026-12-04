@@ -1,0 +1,81 @@
+{
+  "experiment": "Exp499",
+  "blind_odd_even_30x30_pmi": {
+    "n_cells": 900,
+    "spearman_r": 0.5571,
+    "p_value": 1.607e-74
+  },
+  "currier_ab_30x30_pmi": {
+    "n_cells": 900,
+    "spearman_r": 0.3459,
+    "p_value": 1.073e-26
+  },
+  "top12_fixed_skeleton_idioms": [
+    {
+      "pair": "tch -> kch",
+      "pmi_bits": 1.431,
+      "count": 44
+    },
+    {
+      "pair": "kch -> tch",
+      "pmi_bits": 1.298,
+      "count": 34
+    },
+    {
+      "pair": "ckh -> s",
+      "pmi_bits": 1.178,
+      "count": 34
+    },
+    {
+      "pair": "cth -> s",
+      "pmi_bits": 1.163,
+      "count": 32
+    },
+    {
+      "pair": "r -> V",
+      "pmi_bits": 1.121,
+      "count": 321
+    },
+    {
+      "pair": "s -> V",
+      "pmi_bits": 1.105,
+      "count": 242
+    },
+    {
+      "pair": "tch -> cth",
+      "pmi_bits": 0.929,
+      "count": 32
+    },
+    {
+      "pair": "s -> r",
+      "pmi_bits": 0.872,
+      "count": 72
+    },
+    {
+      "pair": "q -> V",
+      "pmi_bits": 0.834,
+      "count": 66
+    },
+    {
+      "pair": "sh -> tch",
+      "pmi_bits": 0.784,
+      "count": 35
+    },
+    {
+      "pair": "r -> l",
+      "pmi_bits": 0.772,
+      "count": 106
+    },
+    {
+      "pair": "ch -> cth",
+      "pmi_bits": 0.771,
+      "count": 84
+    }
+  ],
+  "top12_idiom_line_wrap_avoidance": {
+    "inline_rate_pct": 3.595,
+    "wrap_rate_pct": 1.907,
+    "inline_over_wrap_OR": 1.919,
+    "fisher_p": 6.981e-09
+  }
+}

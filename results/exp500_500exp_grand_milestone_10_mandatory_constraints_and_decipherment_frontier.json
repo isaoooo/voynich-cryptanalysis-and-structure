@@ -1,0 +1,94 @@
+{
+  "experiment": "Exp500_500Exp_Grand_Milestone",
+  "total_experiments_completed": 500,
+  "historical_plaintext_words_claimed": 0,
+  "unexplained_core_bits_per_token": 5.7053,
+  "n_mandatory_constraints": 10,
+  "n_falsified_families": 8,
+  "mandatory_10_constraints": [
+    {
+      "id": "C01_Line_Autonomous_Reset",
+      "constraint": "Mid-paragraph line wraps reset Ending->Onset MI to ~0%",
+      "metric": "-0.1% wrap retention (Exp13; Zero-EVA pixels Exp139)"
+    },
+    {
+      "id": "C02_Left_Margin_Vertical_Flowchart",
+      "constraint": "5/5 prose sections obey 2:1 clockwise vertical left-margin prefix flowchart",
+      "metric": "66.96% clockwise (152 vs 75, p=1.7e-7, Exp464)"
+    },
+    {
+      "id": "C03_Dual_Margin_Shell_Compression",
+      "constraint": "Dual-peeling collapses 58.7% of vocabulary & reveals 849 consonant skeletons",
+      "metric": "58.72% reduction -> 849 skeletons (Top-50=92.2%, Exp473/492)"
+    },
+    {
+      "id": "C04_Word_Internal_Strict_DAG",
+      "constraint": "Strict L->R word-internal topological character DAG (between Abjad & Pinyin)",
+      "metric": "Raw 79.77% / Core 77.59% blind (p=0.001, Exp494)"
+    },
+    {
+      "id": "C05_4Class_Core_Slot_Grammar",
+      "constraint": "Unsupervised K=4 core-stem POS grammar replicates blind Odd->Even & Currier A<->B",
+      "metric": "Odd->Even r=+0.9866 (Exp478); Skeleton 30x30 PMI r=+0.5571 (Exp499)"
+    },
+    {
+      "id": "C06_ZeroShot_OOV_Core_Morphology",
+      "constraint": "12 internal core-stem cues predict line position of strictly unseen OOV stems",
+      "metric": "Blind Even OOV r=+0.5632 (p=6.44e-4, Exp490)"
+    },
+    {
+      "id": "C07_Core_AE_Grammar_and_Solstice_Dial",
+      "constraint": "Internal a<->e minimal pairs shift line position 8/8 & Zodiac Solstice OR=14.71",
+      "metric": "8/8 pos +0.1789 (p=0.0078, Exp488) | Zodiac OR=14.71 (Exp485)"
+    },
+    {
+      "id": "C08_Compact_Alphabetic_Inventory",
+      "constraint": "95% token coverage achieved in 13-25 symbols (NOT 500+ European syllabary)",
+      "metric": "MS408 alpha95=13-25 vs Latin Syllabary 508 (20.3x gap, Exp486)"
+    },
+    {
+      "id": "C09_Simultaneous_4Gate_Intersection",
+      "constraint": "Simultaneously passes DAG + KL Asymmetry + Line-Pos Std + Block Burstiness",
+      "metric": "ONLY MS408 passes 4/4 (Pinyin 3/4, Apicius 1L-Abjad 2/4, Italian Abjad 0/4, Exp496)"
+    },
+    {
+      "id": "C10_Unexplained_WithinFolio_Core_Reservoir",
+      "constraint": "5.705 bits/token of unexplained within-folio core entropy remain undeciphered",
+      "metric": "H(Core)=7.459b -> H(Core|Sec,Fol)=5.705b (Exp490)"
+    }
+  ],
+  "falsified_hypothesis_families": [
+    {
+      "family": "Naibbe & Homophonic Substitution Ciphers",
+      "evidence": "Exp1, Exp24, Exp410-411: 0.5-2.5% noise on MS408 vs 21-34% on official controls"
+    },
+    {
+      "family": "Uncoupled Cardan Grille / Memoryless FST",
+      "evidence": "Exp16, Exp79A, Exp414: fail 11/19 gates & cross-line priming"
+    },
+    {
+      "family": "Wrapped Latin/Italian Prose & Abjads",
+      "evidence": "Exp79B, Exp493, Exp496: 0/4 gates, 2.7x-4.9x too weak on pos-lock & internal DAG"
+    },
+    {
+      "family": "Uncollapsed European Syllabary (1 glyph = 1 syl)",
+      "evidence": "Exp486: needs 508-576 symbols (20x-36x MS408 alpha95=13-25)"
+    },
+    {
+      "family": "Direct 15c Cappelli Abbreviation Expansion",
+      "evidence": "Exp401-403: lexical hit rate NULL vs shuffled controls"
+    },
+    {
+      "family": "Abjad-Latin Distributional QAP Decipherment",
+      "evidence": "Exp482-484: re-seed collapse z=+0.91, Italian NegCtrl z=+3.40, 0/3 char MI (p=0.2637)"
+    },
+    {
+      "family": "Rigid 3-Slot Disjoint Combinatorial Code",
+      "evidence": "Exp489: dist7D=5.078 (dead last), pos_lock=0.501 vs MS408 0.913"
+    },
+    {
+      "family": "Naive Pictorial / Organ / Jar Count Captioning",
+      "evidence": "Exp111, Exp138A, Exp487: 0/240 organ hits, 0/50 pigment hits, 0/5 diagram count correlations"
+    }
+  ]
+}

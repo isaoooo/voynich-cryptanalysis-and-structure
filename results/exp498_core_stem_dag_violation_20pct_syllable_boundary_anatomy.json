@@ -1,0 +1,249 @@
+{
+  "experiment": "Exp498",
+  "streams": {
+    "MS408_DualPeeled_Core": {
+      "stream": "MS408_DualPeeled_Core",
+      "by_word_len": {
+        "2": {
+          "n_bigrams": 10033,
+          "n_violations": 1484,
+          "violation_pct": 14.79
+        },
+        "3": {
+          "n_bigrams": 6609,
+          "n_violations": 1552,
+          "violation_pct": 23.48
+        },
+        "4": {
+          "n_bigrams": 4430,
+          "n_violations": 1263,
+          "violation_pct": 28.51
+        },
+        "5+": {
+          "n_bigrams": 5425,
+          "n_violations": 1640,
+          "violation_pct": 30.23
+        }
+      },
+      "long_ge4_vs_len2_fisher": {
+        "long_viol_pct": 29.46,
+        "short_viol_pct": 14.79,
+        "odds_ratio": 2.406,
+        "fisher_p": 4.36e-139
+      },
+      "top8_backward_bigrams": [
+        [
+          "h->e",
+          766
+        ],
+        [
+          "o->l",
+          707
+        ],
+        [
+          "a->l",
+          608
+        ],
+        [
+          "c->t",
+          466
+        ],
+        [
+          "c->k",
+          459
+        ],
+        [
+          "h->o",
+          448
+        ],
+        [
+          "o->k",
+          361
+        ],
+        [
+          "o->t",
+          251
+        ]
+      ]
+    },
+    "MS408_Raw_Words": {
+      "stream": "MS408_Raw_Words",
+      "by_word_len": {
+        "2": {
+          "n_bigrams": 1072,
+          "n_violations": 83,
+          "violation_pct": 7.74
+        },
+        "3": {
+          "n_bigrams": 3100,
+          "n_violations": 789,
+          "violation_pct": 25.45
+        },
+        "4": {
+          "n_bigrams": 8927,
+          "n_violations": 1793,
+          "violation_pct": 20.09
+        },
+        "5+": {
+          "n_bigrams": 50426,
+          "n_violations": 10188,
+          "violation_pct": 20.2
+        }
+      },
+      "long_ge4_vs_len2_fisher": {
+        "long_viol_pct": 20.19,
+        "short_viol_pct": 7.74,
+        "odds_ratio": 3.014,
+        "fisher_p": 5.655e-29
+      },
+      "top8_backward_bigrams": [
+        [
+          "d->a",
+          1850
+        ],
+        [
+          "h->o",
+          1819
+        ],
+        [
+          "e->o",
+          1370
+        ],
+        [
+          "c->t",
+          466
+        ],
+        [
+          "l->k",
+          460
+        ],
+        [
+          "c->k",
+          459
+        ],
+        [
+          "h->a",
+          390
+        ],
+        [
+          "l->c",
+          374
+        ]
+      ]
+    },
+    "PosCtrl_Pinyin_1and2Syl_Mix": {
+      "stream": "PosCtrl_Pinyin_1and2Syl_Mix",
+      "by_word_len": {
+        "2": {
+          "n_bigrams": 3128,
+          "n_violations": 498,
+          "violation_pct": 15.92
+        },
+        "3": {
+          "n_bigrams": 3158,
+          "n_violations": 123,
+          "violation_pct": 3.89
+        },
+        "4": {
+          "n_bigrams": 6596,
+          "n_violations": 1834,
+          "violation_pct": 27.8
+        },
+        "5+": {
+          "n_bigrams": 13447,
+          "n_violations": 2986,
+          "violation_pct": 22.21
+        }
+      },
+      "long_ge4_vs_len2_fisher": {
+        "long_viol_pct": 24.05,
+        "short_viol_pct": 15.92,
+        "odds_ratio": 1.672,
+        "fisher_p": 2.78e-25
+      },
+      "top8_backward_bigrams": [
+        [
+          "o->u",
+          672
+        ],
+        [
+          "a->i",
+          539
+        ],
+        [
+          "e->i",
+          482
+        ],
+        [
+          "i->u",
+          330
+        ],
+        [
+          "n->i",
+          298
+        ],
+        [
+          "g->i",
+          221
+        ],
+        [
+          "n->u",
+          217
+        ],
+        [
+          "h->a",
+          208
+        ]
+      ]
+    },
+    "NegCtrl_Pinyin_1Syl_Only": {
+      "stream": "NegCtrl_Pinyin_1Syl_Only",
+      "by_word_len": {
+        "2": {
+          "n_bigrams": 6249,
+          "n_violations": 1019,
+          "violation_pct": 16.31
+        },
+        "3": {
+          "n_bigrams": 6372,
+          "n_violations": 210,
+          "violation_pct": 3.3
+        },
+        "4": {
+          "n_bigrams": 1695,
+          "n_violations": 0,
+          "violation_pct": 0.0
+        },
+        "5+": {
+          "n_bigrams": 0,
+          "n_violations": 0,
+          "violation_pct": 0.0
+        }
+      },
+      "long_ge4_vs_len2_fisher": {
+        "long_viol_pct": 0.0,
+        "short_viol_pct": 16.31,
+        "odds_ratio": 0.0,
+        "fisher_p": 2.56e-115
+      },
+      "top8_backward_bigrams": [
+        [
+          "o->u",
+          407
+        ],
+        [
+          "a->i",
+          326
+        ],
+        [
+          "e->i",
+          312
+        ],
+        [
+          "i->u",
+          184
+        ]
+      ]
+    }
+  }
+}
