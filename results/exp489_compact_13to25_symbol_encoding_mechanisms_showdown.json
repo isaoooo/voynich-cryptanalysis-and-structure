@@ -1,0 +1,148 @@
+{
+  "experiment": "Exp489",
+  "matched_N_words": 20000,
+  "features_7d": [
+    "mean_len",
+    "len_CV",
+    "alpha95",
+    "H1_bits",
+    "H2_bits",
+    "TTR_20k",
+    "pos_lock_ratio"
+  ],
+  "systems": {
+    "MS408_DualPeeled_Core": {
+      "mean_len": 2.575,
+      "len_CV": 0.411,
+      "alpha95": 13,
+      "H1_bits": 3.691,
+      "H2_bits": 2.478,
+      "TTR_20k": 0.0926,
+      "H_first_bits": 3.511,
+      "H_last_bits": 3.229,
+      "pos_lock_ratio": 0.913
+    },
+    "Latin_Abjad_Consonants": {
+      "mean_len": 3.027,
+      "len_CV": 0.527,
+      "alpha95": 13,
+      "H1_bits": 3.631,
+      "H2_bits": 3.109,
+      "TTR_20k": 0.1804,
+      "H_first_bits": 3.726,
+      "H_last_bits": 3.028,
+      "pos_lock_ratio": 0.9301
+    },
+    "Old_Italian_Abjad_Consonants": {
+      "mean_len": 2.353,
+      "len_CV": 0.537,
+      "alpha95": 13,
+      "H1_bits": 3.721,
+      "H2_bits": 2.904,
+      "TTR_20k": 0.1228,
+      "H_first_bits": 3.617,
+      "H_last_bits": 3.383,
+      "pos_lock_ratio": 0.9407
+    },
+    "Latin_Medieval_Abbrev_Trunc3": {
+      "mean_len": 2.881,
+      "len_CV": 0.112,
+      "alpha95": 16,
+      "H1_bits": 3.932,
+      "H2_bits": 3.037,
+      "TTR_20k": 0.0533,
+      "H_first_bits": 4.019,
+      "H_last_bits": 3.323,
+      "pos_lock_ratio": 0.9337
+    },
+    "Mandarin_Pinyin_Letters": {
+      "mean_len": 2.434,
+      "len_CV": 0.247,
+      "alpha95": 11,
+      "H1_bits": 3.357,
+      "H2_bits": 1.815,
+      "TTR_20k": 0.0028,
+      "H_first_bits": 3.094,
+      "H_last_bits": 2.756,
+      "pos_lock_ratio": 0.8712
+    },
+    "Latin_Collapsed_16Class_Syllabary": {
+      "mean_len": 2.19,
+      "len_CV": 0.476,
+      "alpha95": 10,
+      "H1_bits": 3.218,
+      "H2_bits": 2.634,
+      "TTR_20k": 0.0722,
+      "H_first_bits": 3.34,
+      "H_last_bits": 2.639,
+      "pos_lock_ratio": 0.9289
+    },
+    "Combinatorial_3Slot_Taxonomic_Code": {
+      "mean_len": 3.146,
+      "len_CV": 0.279,
+      "alpha95": 9,
+      "H1_bits": 2.808,
+      "H2_bits": 1.324,
+      "TTR_20k": 0.0326,
+      "H_first_bits": 0.469,
+      "H_last_bits": 2.345,
+      "pos_lock_ratio": 0.5011
+    }
+  },
+  "ranked_closest_to_ms408_core": [
+    {
+      "mechanism": "Old_Italian_Abjad_Consonants",
+      "dist_7d": 1.403,
+      "mean_len": 2.353,
+      "alpha95": 13,
+      "H1_bits": 3.721,
+      "H2_bits": 2.904,
+      "pos_lock_ratio": 0.9407
+    },
+    {
+      "mechanism": "Latin_Collapsed_16Class_Syllabary",
+      "dist_7d": 2.332,
+      "mean_len": 2.19,
+      "alpha95": 10,
+      "H1_bits": 3.218,
+      "H2_bits": 2.634,
+      "pos_lock_ratio": 0.9289
+    },
+    {
+      "mechanism": "Latin_Abjad_Consonants",
+      "dist_7d": 2.46,
+      "mean_len": 3.027,
+      "alpha95": 13,
+      "H1_bits": 3.631,
+      "H2_bits": 3.109,
+      "pos_lock_ratio": 0.9301
+    },
+    {
+      "mechanism": "Mandarin_Pinyin_Letters",
+      "dist_7d": 2.655,
+      "mean_len": 2.434,
+      "alpha95": 11,
+      "H1_bits": 3.357,
+      "H2_bits": 1.815,
+      "pos_lock_ratio": 0.8712
+    },
+    {
+      "mechanism": "Latin_Medieval_Abbrev_Trunc3",
+      "dist_7d": 2.93,
+      "mean_len": 2.881,
+      "alpha95": 16,
+      "H1_bits": 3.932,
+      "H2_bits": 3.037,
+      "pos_lock_ratio": 0.9337
+    },
+    {
+      "mechanism": "Combinatorial_3Slot_Taxonomic_Code",
+      "dist_7d": 5.078,
+      "mean_len": 3.146,
+      "alpha95": 9,
+      "H1_bits": 2.808,
+      "H2_bits": 1.324,
+      "pos_lock_ratio": 0.5011
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "experiment": "Exp488",
+  "a_vs_e_minimal_pairs": {
+    "contrast": "a_vs_e",
+    "n_pairs": 8,
+    "line_position_shift": {
+      "mean_pos_1_minus_2": 0.1789,
+      "median_pos_1_minus_2": 0.1218,
+      "frac_pairs_1_later_than_2": 1.0,
+      "wilcoxon_p": 0.0078125
+    },
+    "blind_odd_even_ratio_replication": {
+      "n_pairs_tested": 8,
+      "spearman_r": 0.9762,
+      "p_value": 3.314e-05
+    },
+    "herbalA_vs_balneo_frac1_shift": {
+      "n_pairs_tested": 8,
+      "mean_herbalA_frac1": 0.5169,
+      "mean_balneo_frac1": 0.3407,
+      "mean_diff_herbalA_minus_balneo": 0.1762,
+      "wilcoxon_p": 0.03906
+    },
+    "herbalA_vs_q20_frac1_shift": {
+      "n_pairs_tested": 8,
+      "mean_herbalA_frac1": 0.5169,
+      "mean_q20_frac1": 0.4098,
+      "wilcoxon_p": 0.10938
+    },
+    "top12_pairs": [
+      {
+        "pair": "ka/ke",
+        "n_1": 1844,
+        "n_2": 1853,
+        "pos_1": 0.521,
+        "pos_2": 0.471,
+        "pos_diff_1_minus_2": 0.049,
+        "herbalA_frac_1": 0.531,
+        "balneo_frac_1": 0.482,
+        "q20_frac_1": 0.492
+      },
+      {
+        "pair": "ta/te",
+        "n_1": 962,
+        "n_2": 786,
+        "pos_1": 0.594,
+        "pos_2": 0.523,
+        "pos_diff_1_minus_2": 0.071,
+        "herbalA_frac_1": 0.674,
+        "balneo_frac_1": 0.429,
+        "q20_frac_1": 0.556
+      },
+      {
+        "pair": "da/de",
+        "n_1": 896,
+        "n_2": 13,
+        "pos_1": 0.608,
+        "pos_2": 0.436,
+        "pos_diff_1_minus_2": 0.172,
+        "herbalA_frac_1": 0.996,
+        "balneo_frac_1": 0.987,
+        "q20_frac_1": 0.954
+      },
+      {
+        "pair": "ea/ee",
+        "n_1": 150,
+        "n_2": 694,
+        "pos_1": 0.501,
+        "pos_2": 0.449,
+        "pos_diff_1_minus_2": 0.052,
+        "herbalA_frac_1": 0.339,
+        "balneo_frac_1": 0.087,
+        "q20_frac_1": 0.18
+      },
+      {
+        "pair": "ak/ek",
+        "n_1": 14,
+        "n_2": 176,
+        "pos_1": 0.551,
+        "pos_2": 0.49,
+        "pos_diff_1_minus_2": 0.061,
+        "herbalA_frac_1": 0.267,
+        "balneo_frac_1": 0.027,
+        "q20_frac_1": 0.171
+      },
+      {
+        "pair": "cha/che",
+        "n_1": 16,
+        "n_2": 81,
+        "pos_1": 0.636,
+        "pos_2": 0.318,
+        "pos_diff_1_minus_2": 0.318,
+        "herbalA_frac_1": 0.448,
+        "balneo_frac_1": 0.0,
+        "q20_frac_1": 0.067
+      },
+      {
+        "pair": "sha/she",
+        "n_1": 10,
+        "n_2": 60,
+        "pos_1": 0.72,
+        "pos_2": 0.256,
+        "pos_diff_1_minus_2": 0.464,
+        "herbalA_frac_1": 0.28,
+        "balneo_frac_1": 0.0,
+        "q20_frac_1": 0.059
+      },
+      {
+        "pair": "as/es",
+        "n_1": 15,
+        "n_2": 10,
+        "pos_1": 0.69,
+        "pos_2": 0.448,
+        "pos_diff_1_minus_2": 0.242,
+        "herbalA_frac_1": 0.6,
+        "balneo_frac_1": 0.714,
+        "q20_frac_1": 0.8
+      }
+    ]
+  },
+  "k_vs_t_control_minimal_pairs": {
+    "contrast": "k_vs_t",
+    "n_pairs": 48,
+    "line_position_shift": {
+      "mean_pos_1_minus_2": -0.0029,
+      "median_pos_1_minus_2": -0.0028,
+      "frac_pairs_1_later_than_2": 0.4375,
+      "wilcoxon_p": 0.89088762
+    },
+    "blind_odd_even_ratio_replication": {
+      "n_pairs_tested": 48,
+      "spearman_r": 0.5796,
+      "p_value": 1.58e-05
+    },
+    "herbalA_vs_balneo_frac1_shift": {
+      "n_pairs_tested": 24,
+      "mean_herbalA_frac1": 0.5371,
+      "mean_balneo_frac1": 0.5632,
+      "mean_diff_herbalA_minus_balneo": -0.0262,
+      "wilcoxon_p": 0.36153
+    },
+    "herbalA_vs_q20_frac1_shift": {
+      "n_pairs_tested": 40,
+      "mean_herbalA_frac1": 0.535,
+      "mean_q20_frac1": 0.5551,
+      "wilcoxon_p": 0.42634
+    },
+    "top12_pairs": [
+      {
+        "pair": "ka/ta",
+        "n_1": 1844,
+        "n_2": 962,
+        "pos_1": 0.521,
+        "pos_2": 0.594,
+        "pos_diff_1_minus_2": -0.074,
+        "herbalA_frac_1": 0.578,
+        "balneo_frac_1": 0.759,
+        "q20_frac_1": 0.613
+      },
+      {
+        "pair": "ke/te",
+        "n_1": 1853,
+        "n_2": 786,
+        "pos_1": 0.471,
+        "pos_2": 0.523,
+        "pos_diff_1_minus_2": -0.052,
+        "herbalA_frac_1": 0.714,
+        "balneo_frac_1": 0.718,
+        "q20_frac_1": 0.672
+      },
+      {
+        "pair": "kch/tch",
+        "n_1": 515,
+        "n_2": 503,
+        "pos_1": 0.458,
+        "pos_2": 0.423,
+        "pos_diff_1_minus_2": 0.035,
+        "herbalA_frac_1": 0.474,
+        "balneo_frac_1": 0.49,
+        "q20_frac_1": 0.545
+      },
+      {
+        "pair": "ckh/cth",
+        "n_1": 483,
+        "n_2": 516,
+        "pos_1": 0.5,
+        "pos_2": 0.576,
+        "pos_diff_1_minus_2": -0.076,
+        "herbalA_frac_1": 0.27,
+        "balneo_frac_1": 0.656,
+        "q20_frac_1": 0.624
+      },
+      {
+        "pair": "ko/to",
+        "n_1": 357,
+        "n_2": 300,
+        "pos_1": 0.468,
+        "pos_2": 0.422,
+        "pos_diff_1_minus_2": 0.047,
+        "herbalA_frac_1": 0.528,
+        "balneo_frac_1": 0.524,
+        "q20_frac_1": 0.471
+      },
+      {
+        "pair": "ok/ot",
+        "n_1": 219,
+        "n_2": 212,
+        "pos_1": 0.579,
+        "pos_2": 0.631,
+        "pos_diff_1_minus_2": -0.051,
+        "herbalA_frac_1": 0.474,
+        "balneo_frac_1": 0.465,
+        "q20_frac_1": 0.455
+      },
+      {
+        "pair": "lk/lt",
+        "n_1": 369,
+        "n_2": 31,
+        "pos_1": 0.584,
+        "pos_2": 0.775,
+        "pos_diff_1_minus_2": -0.191,
+        "herbalA_frac_1": null,
+        "balneo_frac_1": 0.907,
+        "q20_frac_1": 0.937
+      },
+      {
+        "pair": "yk/yt",
+        "n_1": 192,
+        "n_2": 198,
+        "pos_1": 0.491,
+        "pos_2": 0.509,
+        "pos_diff_1_minus_2": -0.017,
+        "herbalA_frac_1": 0.435,
+        "balneo_frac_1": 0.439,
+        "q20_frac_1": 0.5
+      },
+      {
+        "pair": "qok/qot",
+        "n_1": 172,
+        "n_2": 103,
+        "pos_1": 0.584,
+        "pos_2": 0.587,
+        "pos_diff_1_minus_2": -0.003,
+        "herbalA_frac_1": 0.409,
+        "balneo_frac_1": 0.697,
+        "q20_frac_1": 0.656
+      },
+      {
+        "pair": "ek/et",
+        "n_1": 176,
+        "n_2": 66,
+        "pos_1": 0.49,
+        "pos_2": 0.571,
+        "pos_diff_1_minus_2": -0.081,
+        "herbalA_frac_1": 0.458,
+        "balneo_frac_1": 0.667,
+        "q20_frac_1": 0.68
+      },
+      {
+        "pair": "kee/tee",
+        "n_1": 181,
+        "n_2": 54,
+        "pos_1": 0.468,
+        "pos_2": 0.488,
+        "pos_diff_1_minus_2": -0.02,
+        "herbalA_frac_1": 0.719,
+        "balneo_frac_1": 0.731,
+        "q20_frac_1": 0.72
+      },
+      {
+        "pair": "lke/lte",
+        "n_1": 186,
+        "n_2": 13,
+        "pos_1": 0.456,
+        "pos_2": 0.563,
+        "pos_diff_1_minus_2": -0.106,
+        "herbalA_frac_1": null,
+        "balneo_frac_1": 0.897,
+        "q20_frac_1": 0.946
+      }
+    ]
+  },
+  "zodiac_solstice_active_ae_pairs": {
+    "n_active_pairs": 2,
+    "n_dropping_pre_to_post": 2,
+    "pairs": [
+      {
+        "pair": "ka/ke",
+        "zod_pre_a_frac": 0.571,
+        "zod_post_a_frac": 0.417,
+        "zod_drop_pre_minus_post": 0.155,
+        "herbalA_a_frac": 0.531,
+        "balneo_a_frac": 0.482
+      },
+      {
+        "pair": "ta/te",
+        "zod_pre_a_frac": 0.867,
+        "zod_post_a_frac": 0.167,
+        "zod_drop_pre_minus_post": 0.7,
+        "herbalA_a_frac": 0.674,
+        "balneo_a_frac": 0.429
+      }
+    ]
+  }
+}

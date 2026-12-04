@@ -14362,6 +14362,85 @@ def build_fig148_exp485_487(r485: dict, r486: dict, r487: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig149_exp488_490(r488: dict, r489: dict, r490: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 149 (490-Exp Milestone): Core a/e Minimal Pairs (Exp488), Compact 13-25 Symbol Showdown (Exp489), and Core Internal Anatomy & Residual Bit Budget (Exp490)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 149 (490-Exp Milestone) — Core a/e Pairs (Exp488), 13-25 Symbol Showdown (Exp489) &amp; Core Bit Budget (Exp490)</text>')
+    lines.append('  <text x="28" y="53" class="note">8/8 peeled a&lt;-&gt;e pairs shift later (+0.179, p=0.0078) vs k&lt;-&gt;t NULL; Old Italian Abjad #1 (dist7D=1.40); 12 core cues predict OOV pos (r=+0.563).</text>')
+
+    # Panel A (Top-Left): Exp488 Peeled-Core a<->e Minimal Pairs vs k<->t Control
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Peeled-Core a&lt;-&gt;e Minimal Pairs vs k&lt;-&gt;t Ctrl (Exp488)</text>')
+    ae = r488["a_vs_e_minimal_pairs"]
+    kt = r488["k_vs_t_control_minimal_pairs"]
+    ax0 = 152.0
+    a_rows = [
+        ("sha/she (n=70)", 0.464, "+0.464 (pos 0.72 vs 0.26)", "#059669"),
+        ("cha/che (n=97)", 0.318, "+0.318 (pos 0.64 vs 0.32)", "#059669"),
+        ("as/es (n=25)", 0.242, "+0.242 (pos 0.69 vs 0.45)", "#059669"),
+        ("da/de (n=909)", 0.172, "+0.172 (pos 0.61 vs 0.44)", "#059669"),
+        ("ta/te (n=1,748)", 0.071, "+0.071 (Zod 87%-&gt;17%!)", "#2563eb"),
+        ("k&lt;-&gt;t Ctrl (48 pairs)", 0.003, "-0.003 (p=0.891 NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 110 + idx * 21
+        bw = min(max((val / 0.50) * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{txt}</text>')
+    lines.append(f'  <text x="40" y="254" class="axis" style="font-size:6.7px;fill:#059669">• 8/8 a&lt;-&gt;e later (p=0.0078, Odd-&gt;Even r={ae["blind_odd_even_ratio_replication"]["spearman_r"]:+.3f}); k&lt;-&gt;t Ctrl p={kt["line_position_shift"]["wilcoxon_p"]:.3f}!</text>')
+
+    # Panel B (Bottom-Left): Exp489 Compact 13-25 Symbol 7D Distance Showdown
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Compact 13-25 Symbol Showdown (Exp489, 7D Dist)</text>')
+    rk = r489["ranked_closest_to_ms408_core"]
+    bx0 = 196.0
+    b_cols = ["#059669", "#2563eb", "#2563eb", "#d97706", "#d97706", "#dc2626"]
+    for idx, row in enumerate(rk[:6]):
+        yc = 324 + idx * 21
+        dval = row["dist_7d"]
+        bw = min(max((dval / 5.5) * 105.0, 6.0), 105.0)
+        short_nm = row["mechanism"].replace("_Consonants", "").replace("_Syllabary", " Syl").replace("_Taxonomic_Code", " Code").replace("_Letters", "")
+        txt = f"d={dval:.2f} | a95={row['alpha95']} | lock={row['pos_lock_ratio']:.2f}"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{escape(short_nm)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{b_cols[idx]}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="460" class="axis" style="font-size:6.7px;fill:#475569">• Old Italian Abjad #1 (a95=13 exact, lock=0.94 vs 0.91); 3-Slot Code dead last (5.08)!</text>')
+
+    # Panel C (Right): Exp490 490-Exp Milestone — Core Internal Anatomy & Residual Bit Budget
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 490-Exp Milestone: Core Anatomy &amp; Bit Budget (Exp490)</text>')
+    bb = r490["core_stem_bit_budget"]
+    bp = r490["blind_odd_to_even_internal_cue_prediction"]
+    an = r490["internal_char_position_anatomy"]
+    cx0 = 636.0
+    c_rows = [
+        ("H(Core) Total Unigram", bb["H_core_unigram_bits"], f"{bb['H_core_unigram_bits']:.3f} bits/token", "#1e293b"),
+        ("I(Core ; Section)", bb["I_core_section_bits"], f"{bb['I_core_section_bits']:.3f} bits", "#2563eb"),
+        ("I(Core ; Zone | Sec)", bb["I_core_line_zone_given_sec_bits"], f"{bb['I_core_line_zone_given_sec_bits']:.3f} bits", "#2563eb"),
+        ("I(Core ; Folio | Sec)", bb["I_core_folio_given_sec_bits"], f"{bb['I_core_folio_given_sec_bits']:.3f} bits", "#059669"),
+        ("Residual H(Core|Sec,Fol)", bb["H_core_given_sec_folio_bits"], f"{bb['H_core_given_sec_folio_bits']:.3f} bits ({100.0 - bb['pct_unigram_explained_by_sec_plus_folio']:.1f}% left)", "#dc2626"),
+    ]
+    for idx, (lbl, bits, txt, col) in enumerate(c_rows):
+        yc = 124 + idx * 32
+        bw = min(max((bits / 8.0) * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="482" y1="286" x2="880" y2="286" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="310" class="val" style="font-size:7.3px;fill:#059669">Blind Odd -&gt; Even Prediction (12 Internal Core Cues Only):</text>')
+    lines.append(f'  <text x="482" y="334" class="axis" style="font-size:6.9px;fill:#1e293b">• Seen Core Stems Line Pos: r = {bp["line_position_seen_stems"]["spearman_r"]:+.4f} (p = {bp["line_position_seen_stems"]["p_value"]})</text>')
+    lines.append(f'  <text x="482" y="356" class="axis" style="font-size:6.9px;fill:#059669">• ZERO-SHOT OOV Stems (n={bp["line_position_zero_shot_oov_stems"]["n_oov_stems"]}): r = {bp["line_position_zero_shot_oov_stems"]["spearman_r"]:+.4f} (p = {bp["line_position_zero_shot_oov_stems"]["p_value"]})!</text>')
+    lines.append(f'  <text x="482" y="378" class="axis" style="font-size:6.9px;fill:#1e293b">• Herbal-A vs Currier-B Share: r = {bp["herbalA_vs_currierB_section_share"]["spearman_r"]:+.4f} (p = {bp["herbalA_vs_currierB_section_share"]["p_value"]})</text>')
+    lines.append(f'  <text x="482" y="404" class="axis" style="font-size:6.8px;fill:#475569">• Stem-Final Char H drops {an["H_global_char_bits"]:.2f}b -&gt; {an["H_last_char_bits"]:.2f}b (shuf {an["shuf_ctrl_H_last_bits"]:.2f}b).</text>')
+    lines.append('  <text x="482" y="438" class="val" style="font-size:7.0px;fill:#dc2626">-&gt; 5.71 bits/token of unexplained within-folio core information remain!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.29.0 (490-Exp Milestone, Exp488-490): 8/8 core a/e pos shift; Old Italian Abjad #1 (1.40); zero-shot core OOV r=+0.563; 5.71b core residual; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14838,6 +14917,9 @@ def generate_figures() -> list[Path]:
     r485 = json.loads((RESULTS_DIR / "exp485_f116v_and_zodiac_marginal_anchors_vs_1852_core_stems.json").read_text(encoding="utf-8"))
     r486 = json.loads((RESULTS_DIR / "exp486_syllabary_1char_per_syllable_latin_italian_compression_test.json").read_text(encoding="utf-8"))
     r487 = json.loads((RESULTS_DIR / "exp487_countable_diagram_elements_vs_text_and_stem_counts_audit.json").read_text(encoding="utf-8"))
+    r488 = json.loads((RESULTS_DIR / "exp488_peeled_core_a_vs_e_minimal_pairs_cross_section_anatomy.json").read_text(encoding="utf-8"))
+    r489 = json.loads((RESULTS_DIR / "exp489_compact_13to25_symbol_encoding_mechanisms_showdown.json").read_text(encoding="utf-8"))
+    r490 = json.loads((RESULTS_DIR / "exp490_490exp_milestone_1852_core_stems_internal_anatomy_and_residual_bits.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14988,6 +15070,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig146_exp479_481_480exp_milestone_4x4_grammar_abjad_qap_and_bracket_lock.svg", build_fig146_exp479_481(r479, r480, r481)),
         (FIGURES_DIR / "fig147_exp482_484_abjad_latin_qap_mirage_falsification_and_char_acid_test.svg", build_fig147_exp482_484(r482, r483, r484)),
         (FIGURES_DIR / "fig148_exp485_487_anchors_syllabary_falsification_and_diagram_counts.svg", build_fig148_exp485_487(r485, r486, r487)),
+        (FIGURES_DIR / "fig149_exp488_490_490exp_milestone_core_ae_compact_showdown_and_bit_budget.svg", build_fig149_exp488_490(r488, r489, r490)),
     ]
     written = []
     for path, content in outputs:

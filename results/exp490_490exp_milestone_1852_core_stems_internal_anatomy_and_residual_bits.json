@@ -1,0 +1,87 @@
+{
+  "experiment": "Exp490_490Exp_Milestone",
+  "corpus_summary": {
+    "n_prose_tokens": 34685,
+    "n_unique_core_stems": 2840,
+    "mean_core_len_chars": 2.625
+  },
+  "internal_char_position_anatomy": {
+    "H_global_char_bits": 3.6705,
+    "H_first_char_bits": 3.4949,
+    "H_middle_char_bits": 3.3767,
+    "H_last_char_bits": 3.2308,
+    "shuf_ctrl_H_first_bits": 3.6436,
+    "shuf_ctrl_H_last_bits": 3.6371,
+    "top5_first_chars": [
+      [
+        "k",
+        18.4
+      ],
+      [
+        "e",
+        11.5
+      ],
+      [
+        "t",
+        11.1
+      ],
+      [
+        "c",
+        11.0
+      ],
+      [
+        "a",
+        10.5
+      ]
+    ],
+    "top5_last_chars": [
+      [
+        "h",
+        22.5
+      ],
+      [
+        "e",
+        15.4
+      ],
+      [
+        "a",
+        14.2
+      ],
+      [
+        "o",
+        12.2
+      ],
+      [
+        "d",
+        8.8
+      ]
+    ]
+  },
+  "blind_odd_to_even_internal_cue_prediction": {
+    "line_position_seen_stems": {
+      "n_stems": 265,
+      "spearman_r": 0.483,
+      "p_value": 6.74e-17
+    },
+    "line_position_zero_shot_oov_stems": {
+      "n_oov_stems": 33,
+      "spearman_r": 0.5632,
+      "p_value": 0.00064
+    },
+    "herbalA_vs_currierB_section_share": {
+      "n_stems": 200,
+      "spearman_r": 0.5761,
+      "p_value": 4.421e-19
+    }
+  },
+  "core_stem_bit_budget": {
+    "H_core_unigram_bits": 7.4588,
+    "I_core_section_bits": 0.3977,
+    "I_core_line_zone_given_sec_bits": 0.4632,
+    "I_core_folio_given_sec_bits": 1.3559,
+    "I_core_prev_stem_given_sec_bits": 2.3134,
+    "H_core_given_sec_folio_bits": 5.7053,
+    "H_core_given_sec_prev_bits": 4.7477,
+    "pct_unigram_explained_by_sec_plus_folio": 23.51
+  }
+}

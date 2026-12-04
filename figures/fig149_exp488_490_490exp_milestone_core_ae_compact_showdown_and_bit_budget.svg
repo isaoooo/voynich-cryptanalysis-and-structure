@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 149 (490-Exp Milestone): Core a/e Minimal Pairs (Exp488), Compact 13-25 Symbol Showdown (Exp489), and Core Internal Anatomy &amp; Residual Bit Budget (Exp490)">
+  <title>Figure 149 (490-Exp Milestone): Core a/e Minimal Pairs (Exp488), Compact 13-25 Symbol Showdown (Exp489), and Core Internal Anatomy &amp; Residual Bit Budget (Exp490)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 149 (490-Exp Milestone) — Core a/e Pairs (Exp488), 13-25 Symbol Showdown (Exp489) &amp; Core Bit Budget (Exp490)</text>
+  <text x="28" y="53" class="note">8/8 peeled a&lt;-&gt;e pairs shift later (+0.179, p=0.0078) vs k&lt;-&gt;t NULL; Old Italian Abjad #1 (dist7D=1.40); 12 core cues predict OOV pos (r=+0.563).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Peeled-Core a&lt;-&gt;e Minimal Pairs vs k&lt;-&gt;t Ctrl (Exp488)</text>
+  <text x="144.0" y="114" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">sha/she (n=70)</text>
+  <rect x="152.0" y="105" width="106.7" height="8" rx="2" fill="#059669"/>
+  <text x="263.7" y="114" class="val" style="font-size:6.4px">+0.464 (pos 0.72 vs 0.26)</text>
+  <text x="144.0" y="135" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">cha/che (n=97)</text>
+  <rect x="152.0" y="126" width="73.1" height="8" rx="2" fill="#059669"/>
+  <text x="230.1" y="135" class="val" style="font-size:6.4px">+0.318 (pos 0.64 vs 0.32)</text>
+  <text x="144.0" y="156" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">as/es (n=25)</text>
+  <rect x="152.0" y="147" width="55.7" height="8" rx="2" fill="#059669"/>
+  <text x="212.7" y="156" class="val" style="font-size:6.4px">+0.242 (pos 0.69 vs 0.45)</text>
+  <text x="144.0" y="177" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">da/de (n=909)</text>
+  <rect x="152.0" y="168" width="39.6" height="8" rx="2" fill="#059669"/>
+  <text x="196.6" y="177" class="val" style="font-size:6.4px">+0.172 (pos 0.61 vs 0.44)</text>
+  <text x="144.0" y="198" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">ta/te (n=1,748)</text>
+  <rect x="152.0" y="189" width="16.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="173.3" y="198" class="val" style="font-size:6.4px">+0.071 (Zod 87%-&gt;17%!)</text>
+  <text x="144.0" y="219" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">k&lt;-&gt;t Ctrl (48 pairs)</text>
+  <rect x="152.0" y="210" width="5.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="162.0" y="219" class="val" style="font-size:6.4px">-0.003 (p=0.891 NULL)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.7px;fill:#059669">• 8/8 a&lt;-&gt;e later (p=0.0078, Odd-&gt;Even r=+0.976); k&lt;-&gt;t Ctrl p=0.891!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Compact 13-25 Symbol Showdown (Exp489, 7D Dist)</text>
+  <text x="188.0" y="328" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Old_Italian_Abjad</text>
+  <rect x="196.0" y="319" width="26.8" height="8" rx="2" fill="#059669"/>
+  <text x="227.8" y="328" class="val" style="font-size:6.3px">d=1.40 | a95=13 | lock=0.94</text>
+  <text x="188.0" y="349" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Latin_Collapsed_16Class Syl</text>
+  <rect x="196.0" y="340" width="44.5" height="8" rx="2" fill="#2563eb"/>
+  <text x="245.5" y="349" class="val" style="font-size:6.3px">d=2.33 | a95=10 | lock=0.93</text>
+  <text x="188.0" y="370" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Latin_Abjad</text>
+  <rect x="196.0" y="361" width="47.0" height="8" rx="2" fill="#2563eb"/>
+  <text x="248.0" y="370" class="val" style="font-size:6.3px">d=2.46 | a95=13 | lock=0.93</text>
+  <text x="188.0" y="391" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Mandarin_Pinyin</text>
+  <rect x="196.0" y="382" width="50.7" height="8" rx="2" fill="#d97706"/>
+  <text x="251.7" y="391" class="val" style="font-size:6.3px">d=2.65 | a95=11 | lock=0.87</text>
+  <text x="188.0" y="412" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Latin_Medieval_Abbrev_Trunc3</text>
+  <rect x="196.0" y="403" width="55.9" height="8" rx="2" fill="#d97706"/>
+  <text x="256.9" y="412" class="val" style="font-size:6.3px">d=2.93 | a95=16 | lock=0.93</text>
+  <text x="188.0" y="433" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Combinatorial_3Slot Code</text>
+  <rect x="196.0" y="424" width="96.9" height="8" rx="2" fill="#dc2626"/>
+  <text x="297.9" y="433" class="val" style="font-size:6.3px">d=5.08 | a95=9 | lock=0.50</text>
+  <text x="40" y="460" class="axis" style="font-size:6.7px;fill:#475569">• Old Italian Abjad #1 (a95=13 exact, lock=0.94 vs 0.91); 3-Slot Code dead last (5.08)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 490-Exp Milestone: Core Anatomy &amp; Bit Budget (Exp490)</text>
+  <text x="628.0" y="128" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H(Core) Total Unigram</text>
+  <rect x="636.0" y="119" width="107.2" height="9" rx="2" fill="#1e293b"/>
+  <text x="748.2" y="128" class="val" style="font-size:6.5px">7.459 bits/token</text>
+  <text x="628.0" y="160" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">I(Core ; Section)</text>
+  <rect x="636.0" y="151" width="6.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="647.0" y="160" class="val" style="font-size:6.5px">0.398 bits</text>
+  <text x="628.0" y="192" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">I(Core ; Zone | Sec)</text>
+  <rect x="636.0" y="183" width="6.7" height="9" rx="2" fill="#2563eb"/>
+  <text x="647.7" y="192" class="val" style="font-size:6.5px">0.463 bits</text>
+  <text x="628.0" y="224" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">I(Core ; Folio | Sec)</text>
+  <rect x="636.0" y="215" width="19.5" height="9" rx="2" fill="#059669"/>
+  <text x="660.5" y="224" class="val" style="font-size:6.5px">1.356 bits</text>
+  <text x="628.0" y="256" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Residual H(Core|Sec,Fol)</text>
+  <rect x="636.0" y="247" width="82.0" height="9" rx="2" fill="#dc2626"/>
+  <text x="723.0" y="256" class="val" style="font-size:6.5px">5.705 bits (76.5% left)</text>
+  <line x1="482" y1="286" x2="880" y2="286" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="310" class="val" style="font-size:7.3px;fill:#059669">Blind Odd -&gt; Even Prediction (12 Internal Core Cues Only):</text>
+  <text x="482" y="334" class="axis" style="font-size:6.9px;fill:#1e293b">• Seen Core Stems Line Pos: r = +0.4830 (p = 6.74e-17)</text>
+  <text x="482" y="356" class="axis" style="font-size:6.9px;fill:#059669">• ZERO-SHOT OOV Stems (n=33): r = +0.5632 (p = 0.00064)!</text>
+  <text x="482" y="378" class="axis" style="font-size:6.9px;fill:#1e293b">• Herbal-A vs Currier-B Share: r = +0.5761 (p = 4.421e-19)</text>
+  <text x="482" y="404" class="axis" style="font-size:6.8px;fill:#475569">• Stem-Final Char H drops 3.67b -&gt; 3.23b (shuf 3.64b).</text>
+  <text x="482" y="438" class="val" style="font-size:7.0px;fill:#dc2626">-&gt; 5.71 bits/token of unexplained within-folio core information remain!</text>
+  <text x="28" y="498" class="note">v15.29.0 (490-Exp Milestone, Exp488-490): 8/8 core a/e pos shift; Old Italian Abjad #1 (1.40); zero-shot core OOV r=+0.563; 5.71b core residual; 0 plaintext.</text>
+</svg>

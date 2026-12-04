@@ -2111,3 +2111,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Honest **0/5 NULL** result: Herbal-A `green_foliage_pct` (`n = 87`) vs words (`r = -0.105, p = 0.333`), vs paragraphs (`r = +0.004, p = 0.972`), vs peeled `TTR40` (`r = -0.117, p = 0.282`); Pharma (`n = 16`) `Lf` vs words (`r = +0.119, p = 0.660`), `Lc` jars vs words (`r = +0.258, p = 0.335`); Zodiac (`n = 12`) `Lz` nymphs vs ring words (`r = +0.545, p = 0.0668` NS). Zero historical plaintext words claimed.
 
 ![Figure 148 — External Anchors, Syllabary Falsification & Countable Diagram Audit](../figures/fig148_exp485_487_anchors_syllabary_falsification_and_diagram_counts.svg)
+
+
+---
+
+## 146. 490-Experiment Milestone: Peeled-Core `a/e` Minimal Pairs, Compact 13–25 Symbol Showdown & Core Internal Anatomy (`exp488`–`exp490`, `Fig. 149`, `v15.29.0`)
+
+- **`exp488_peeled_core_a_vs_e_minimal_pairs_cross_section_anatomy.py`**: Dissects all `8` attested `a <-> e` minimal pairs (`ka/ke, ta/te, da/de, ea/ee, ak/ek, cha/che, sha/she, as/es`; both `count >= 10`) inside dual-peeled core stems against `48` `k <-> t` minimal-pair internal controls.
+  - **100% Double Dissociation**: **`8 / 8` (`100%`)** `a <-> e` pairs place the `a`-member systematically later in the line (`mean pos_diff = +0.1789, Wilcoxon p = 0.0078125`), their `a/(a+e)` ratio replicates blind Odd→Even at **`r = +0.9762 (p = 3.31e-5)`**, Herbal-A vs Balneo shifts sharply (`0.517 vs 0.341, p = 0.0391`), and `2/2` Zodiac-active pairs (`ta/te 86.7% -> 16.7%`, `ka/ke 57.1% -> 41.7%`) drop Pre→Post Solstice! By contrast, `48` `k <-> t` control pairs are **flat NULL** in line position (`-0.0029, p = 0.8909`) and section (`p = 0.3615`).
+- **`exp489_compact_13to25_symbol_encoding_mechanisms_showdown.py`**: Pits `6` compact `13`–`25`-symbol mechanisms (`N = 20,000` words each) against `MS408_DualPeeled_Core` on `7` invariants (`mean_len, len_CV, alpha95, H1, H2, TTR_20k, pos_lock_ratio`).
+  - **`Old_Italian_Abjad_Consonants` ranks #1 (`dist7D = 1.403`, `alpha95 = 13` exact, `H1 = 3.72b` vs `3.69b`, `pos_lock = 0.941` vs `0.913`)**, ahead of `Latin_Collapsed_16Class_Syllabary` (`2.332`), `Latin_Abjad` (`2.460`), `Mandarin_Pinyin` (`2.655`), and `Latin_Abbrev_Trunc3` (`2.930`). A rigid `Combinatorial_3Slot_Taxonomic_Code` finishes **dead last (`dist7D = 5.078`, `pos_lock = 0.501`)**.
+- **`exp490_490exp_milestone_1852_core_stems_internal_anatomy_and_residual_bits.py`** (**490-Experiment Milestone**): Maps internal character entropy (`H_global = 3.670b -> H_last = 3.231b` vs shuffled `3.637b`), blind Odd→Even prediction from just `12` internal core cues (**Seen `r = +0.4830, p = 6.74e-17`**, **Zero-Shot OOV `n = 33, r = +0.5632, p = 6.44e-4`**, Section `r = +0.5761, p = 4.42e-19`), and the exact core bit budget (`H(Core) = 7.459b`, `I(Sec) = 0.398b`, `I(Zone|Sec) = 0.463b`, `I(Folio|Sec) = 1.356b`, leaving **`5.705 bits/token`** unexplained within-folio). Zero historical plaintext words claimed.
+
+![Figure 149 — 490-Experiment Milestone: Core a/e Minimal Pairs, Compact 13–25 Symbol Showdown & Core Bit Budget](../figures/fig149_exp488_490_490exp_milestone_core_ae_compact_showdown_and_bit_budget.svg)

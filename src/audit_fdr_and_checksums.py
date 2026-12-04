@@ -441,6 +441,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r485 = load("exp485_f116v_and_zodiac_marginal_anchors_vs_1852_core_stems.json")
     r486 = load("exp486_syllabary_1char_per_syllable_latin_italian_compression_test.json")
     r487 = load("exp487_countable_diagram_elements_vs_text_and_stem_counts_audit.json")
+    r488 = load("exp488_peeled_core_a_vs_e_minimal_pairs_cross_section_anatomy.json")
+    r489 = load("exp489_compact_13to25_symbol_encoding_mechanisms_showdown.json")
+    r490 = load("exp490_490exp_milestone_1852_core_stems_internal_anatomy_and_residual_bits.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1239,6 +1242,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp487_herbalA_area_vs_words_null_check", "null_result", float(r487["herbalA_physical_area_vs_text"]["area_vs_word_count"]["p_value"])),
         ("exp487_pharma_lf_vs_words_null_check", "null_result", float(r487["pharma_labels_vs_prose"]["Lf_count_vs_prose_words"]["p_value"])),
         ("exp487_zodiac_lz_vs_ring_words_null_check", "null_result", float(r487["zodiac_nymphs_vs_ring_words"]["Lz_count_vs_ring_words"]["p_value"])),
+        ("exp488_ae_minimal_pairs_line_pos_wilcoxon", "positive_claim", float(r488["a_vs_e_minimal_pairs"]["line_position_shift"]["wilcoxon_p"])),
+        ("exp488_ae_minimal_pairs_odd_even_spearman", "positive_claim", float(r488["a_vs_e_minimal_pairs"]["blind_odd_even_ratio_replication"]["p_value"])),
+        ("exp488_kt_control_line_pos_null_check", "null_result", float(r488["k_vs_t_control_minimal_pairs"]["line_position_shift"]["wilcoxon_p"])),
+        ("exp490_core_internal_cues_blind_even_seen_pos_spearman", "positive_claim", float(r490["blind_odd_to_even_internal_cue_prediction"]["line_position_seen_stems"]["p_value"])),
+        ("exp490_core_internal_cues_blind_even_oov_pos_spearman", "positive_claim", float(r490["blind_odd_to_even_internal_cue_prediction"]["line_position_zero_shot_oov_stems"]["p_value"])),
+        ("exp490_core_internal_cues_blind_even_sec_spearman", "positive_claim", float(r490["blind_odd_to_even_internal_cue_prediction"]["herbalA_vs_currierB_section_share"]["p_value"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
