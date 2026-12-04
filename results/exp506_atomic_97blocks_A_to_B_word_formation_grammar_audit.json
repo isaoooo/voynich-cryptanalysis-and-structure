@@ -1,0 +1,133 @@
+{
+  "experiment": "Exp506",
+  "n_total_2block_compounds": 4489,
+  "blind_even_selectivity": {
+    "n_even_compounds": 2216,
+    "obs_MI_bits": 3.6105,
+    "null_MI_mean_bits": 2.6168,
+    "excess_MI_bits": 0.9937,
+    "normalized_selectivity_U": 0.6082,
+    "perm_p_1000x": 0.001
+  },
+  "matrix_20x25_replication": {
+    "n_cells": 500,
+    "blind_odd_even_r": 0.9327,
+    "blind_odd_even_p": 1.084e-222,
+    "currier_ab_r": 0.4689,
+    "currier_ab_p": 1.06e-28
+  },
+  "top10_permitted_rules": [
+    {
+      "rule": "c + the",
+      "pmi_bits": 3.65,
+      "obs": 37,
+      "exp": 2.6
+    },
+    {
+      "rule": "a + lch",
+      "pmi_bits": 3.644,
+      "obs": 35,
+      "exp": 2.5
+    },
+    {
+      "rule": "c + khe",
+      "pmi_bits": 3.606,
+      "obs": 29,
+      "exp": 2.1
+    },
+    {
+      "rule": "c + tho",
+      "pmi_bits": 3.563,
+      "obs": 52,
+      "exp": 3.9
+    },
+    {
+      "rule": "o + kch",
+      "pmi_bits": 3.504,
+      "obs": 36,
+      "exp": 2.8
+    },
+    {
+      "rule": "o + tch",
+      "pmi_bits": 3.287,
+      "obs": 28,
+      "exp": 2.6
+    },
+    {
+      "rule": "oc + th",
+      "pmi_bits": 2.88,
+      "obs": 36,
+      "exp": 4.3
+    },
+    {
+      "rule": "ec + kh",
+      "pmi_bits": 2.708,
+      "obs": 109,
+      "exp": 14.6
+    },
+    {
+      "rule": "ec + th",
+      "pmi_bits": 2.477,
+      "obs": 60,
+      "exp": 9.5
+    },
+    {
+      "rule": "oc + kh",
+      "pmi_bits": 2.37,
+      "obs": 39,
+      "exp": 6.7
+    }
+  ],
+  "top10_forbidden_pairs": [
+    {
+      "pair": "ec x e",
+      "expected_if_free": 28.09,
+      "obs": 0
+    },
+    {
+      "pair": "ec x eo",
+      "expected_if_free": 23.44,
+      "obs": 0
+    },
+    {
+      "pair": "ch x e",
+      "expected_if_free": 22.67,
+      "obs": 0
+    },
+    {
+      "pair": "c x e",
+      "expected_if_free": 20.04,
+      "obs": 0
+    },
+    {
+      "pair": "c x eo",
+      "expected_if_free": 16.72,
+      "obs": 0
+    },
+    {
+      "pair": "sh x e",
+      "expected_if_free": 16.59,
+      "obs": 0
+    },
+    {
+      "pair": "o x e",
+      "expected_if_free": 14.78,
+      "obs": 0
+    },
+    {
+      "pair": "pch x kh",
+      "expected_if_free": 14.38,
+      "obs": 0
+    },
+    {
+      "pair": "ec x o",
+      "expected_if_free": 14.24,
+      "obs": 0
+    },
+    {
+      "pair": "tch x kh",
+      "expected_if_free": 13.78,
+      "obs": 0
+    }
+  ]
+}

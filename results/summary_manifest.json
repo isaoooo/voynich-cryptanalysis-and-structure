@@ -1,5 +1,5 @@
 {
-  "version": "15.33.0",
+  "version": "15.34.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -669,6 +669,11 @@
     "exp502_atomic_blocks_vocab": 745,
     "exp502_atomic_blocks_v95": 97,
     "exp503_blockB_gt_blockA_idf_diff": -0.7888,
-    "exp503_blockA_line_pos_r": 0.409
+    "exp503_blockA_line_pos_r": 0.409,
+    "exp504_lf_both_herbalA_q20_blockB_pct": 90.73,
+    "exp505_blockB_visual_fdr_hits": 0,
+    "exp506_ab_selectivity_U": 0.608,
+    "exp506_ab_20x25_odd_even_r": 0.9327,
+    "exp506_ab_20x25_currier_ab_r": 0.4689
   }
 }

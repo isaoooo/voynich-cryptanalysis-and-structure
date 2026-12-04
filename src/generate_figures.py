@@ -14745,6 +14745,87 @@ def build_fig153_exp501_503(r501: dict, r502: dict, r503: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig154_exp504_506(r504: dict, r505: dict, r506: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 154: Pure Block B 3-Section Bridge (Exp504), Herbal-A 16D Visual Null Control (Exp505), and Strict A->B Word-Formation Grammar (Exp506)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 154 — Block B 3-Section Bridge (Exp504), 16D Visual Null (Exp505) &amp; A-&gt;B Word-Formation Grammar (Exp506)</text>')
+    lines.append('  <text x="28" y="53" class="note">Pharma Lf-&gt;Herbal-A+Q20 hits 90.7% on Block B; Herbal-A 16D visual is 0/240 NULL; A-&gt;B word-formation replicates Odd-&gt;Even at r=+0.933!</text>')
+
+    # Panel A (Top-Left): Exp504 Pure Block B Cohesion & 3-Section Triangle Bridge
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Block B 3-Section Bridge &amp; Cohesion (Exp504)</text>')
+    br = r504["three_section_triangle_bridge"]
+    ch = r504["within_folio_cohesion"]
+    ax0 = 192.0
+    a_rows = [
+        ("Lf -&gt; Both H-A &amp; Q20 (Core)", br["Dual_Peeled_Core"]["lf_in_both_herbalA_and_q20_pct"], f"{br['Dual_Peeled_Core']['lf_in_both_herbalA_and_q20_pct']:.1f}%", "#94a3b8"),
+        ("Lf -&gt; Both H-A &amp; Q20 (BlkB)", br["Rightmost_Atomic_BlockB"]["lf_in_both_herbalA_and_q20_pct"], f"{br['Rightmost_Atomic_BlockB']['lf_in_both_herbalA_and_q20_pct']:.1f}% (+37.6 pp!)", "#059669"),
+        ("Med Triangle Share (BlkB)", br["Rightmost_Atomic_BlockB"]["med_triangle_share_pct"], f"{br['Rightmost_Atomic_BlockB']['med_triangle_share_pct']:.1f}% (100% shared!)", "#059669"),
+        ("Herbal-A AllRight Lift", ch["Herbal_A"]["All_Rightmost_Atomic"]["lift"] / 1.8 * 100.0, f"{ch['Herbal_A']['All_Rightmost_Atomic']['lift']:.2f}x (p=0.001)", "#2563eb"),
+        ("Q20 AllRight Lift", ch["Q20"]["All_Rightmost_Atomic"]["lift"] / 1.8 * 100.0, f"{ch['Q20']['All_Rightmost_Atomic']['lift']:.2f}x (p=0.001)", "#2563eb"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 24
+        bw = min(max((pct / 100.0) * 105.0, 6.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{txt}</text>')
+    lines.append('  <text x="40" y="252" class="axis" style="font-size:6.6px;fill:#059669">• Stripping Block A unifies 90.7% of Pharma Lf across Herbal-A &amp; Q20!</text>')
+
+    # Panel B (Bottom-Left): Exp505 Pure Block B vs Herbal-A 16D Visuals (Honest Null)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Block B vs Herbal-A 16D Visuals: NULL (Exp505, n=87)</text>')
+    m_all = r505["mantel_all_pairs"]
+    m_dist = r505["mantel_distant_ge10_folios"]
+    ts = r505["trait_scan_30x8_240tests"]
+    bx0 = 196.0
+    b_rows = [
+        ("Mantel All Pairs", abs(m_all["spearman_r"]) * 100.0, f"r={m_all['spearman_r']:+.4f} (p={m_all['perm_p_gt']:.3f} NULL)", "#94a3b8"),
+        ("Mantel Distant |df|&gt;=10", abs(m_dist["spearman_r"]) * 100.0, f"r={m_dist['spearman_r']:+.4f} (p={m_dist['perm_p_gt']:.3f} NULL)", "#94a3b8"),
+        ("240-Test BH-FDR Hits", 2.0, f"{ts['n_surviving_bh_fdr_005']}/240 (min q={ts['min_bh_fdr_q']:.3f} NULL)", "#dc2626"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 330 + idx * 32
+        bw = min(max((val / 15.0) * 90.0, 6.0), 90.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{txt}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:6.7px;fill:#475569">• Pure Block B shows 0/240 visual hits -&gt; confirms visual anchor is w0-only!</text>')
+
+    # Panel C (Right): Exp506 Strict Internal [Block A -> Block B] Word-Formation Grammar
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Strict [Block A -&gt; Block B] Word-Formation (Exp506)</text>')
+    sel = r506["blind_even_selectivity"]
+    rep = r506["matrix_20x25_replication"]
+    cx0 = 644.0
+    c_rows = [
+        ("Blind Even MI (bits)", sel["obs_MI_bits"] / 4.0 * 100.0, f"{sel['obs_MI_bits']:.3f}b vs Null {sel['null_MI_mean_bits']:.3f}b (+{sel['excess_MI_bits']:.2f}b)", "#059669"),
+        ("Selectivity U", sel["normalized_selectivity_U"] * 100.0, f"U={sel['normalized_selectivity_U']:.3f} (p=0.001)", "#059669"),
+        ("20x25 Odd-&gt;Even PMI", rep["blind_odd_even_r"] * 100.0, f"r={rep['blind_odd_even_r']:+.4f} (p=1.1e-222!)", "#059669"),
+        ("20x25 Currier A vs B", rep["currier_ab_r"] * 100.0, f"r={rep['currier_ab_r']:+.4f} (p=1.1e-28)", "#2563eb"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(c_rows):
+        yc = 128 + idx * 34
+        bw = min(max((pct / 100.0) * 105.0, 6.0), 105.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{txt}</text>')
+
+    perm_s = ", ".join(x["rule"] for x in r506["top10_permitted_rules"][:5])
+    forb_s = ", ".join(x["pair"] for x in r506["top10_forbidden_pairs"][:5])
+    lines.append('  <line x1="482" y1="278" x2="880" y2="278" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="304" class="val" style="font-size:7.3px;fill:#059669">Verdict: Tightly Gated Morphotactics (NOT Free Mixing)!</text>')
+    lines.append(f'  <text x="482" y="330" class="axis" style="font-size:6.7px;fill:#059669">• Top Permitted Rules: {escape(perm_s)}</text>')
+    lines.append(f'  <text x="482" y="352" class="axis" style="font-size:6.7px;fill:#dc2626">• Top Forbidden (obs=0): {escape(forb_s)}</text>')
+    lines.append('  <text x="482" y="382" class="axis" style="font-size:6.8px;fill:#1e293b">• 500-cell A-&gt;B grammar replicates blind at r=+0.9327 (p=1.1e-222) and</text>')
+    lines.append('  <text x="482" y="400" class="axis" style="font-size:6.8px;fill:#1e293b">  persists across Currier A &lt;-&gt; B (r=+0.4689, p=1.1e-28)!</text>')
+    lines.append('  <text x="482" y="434" class="val" style="font-size:7.0px;fill:#2563eb">-&gt; Exact word-formation rule table mapped (0 plaintext claimed).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.34.0 (Exp504-506): Lf-&gt;H-A+Q20 90.7% on Block B; 16D visual 0/240 NULL; A-&gt;B grammar r=+0.9327 (U=0.608, p=0.001); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15237,6 +15318,9 @@ def generate_figures() -> list[Path]:
     r501 = json.loads((RESULTS_DIR / "exp501_dag_seam_automatic_2block_segmentation_test.json").read_text(encoding="utf-8"))
     r502 = json.loads((RESULTS_DIR / "exp502_atomic_dag_block_vocabulary_compression_and_typology.json").read_text(encoding="utf-8"))
     r503 = json.loads((RESULTS_DIR / "exp503_compound_blockA_vs_blockB_functional_asymmetry_audit.json").read_text(encoding="utf-8"))
+    r504 = json.loads((RESULTS_DIR / "exp504_pure_blockB_3section_herbal_pharma_q20_bridge_test.json").read_text(encoding="utf-8"))
+    r505 = json.loads((RESULTS_DIR / "exp505_pure_blockB_herbalA_16d_visual_mantel_and_trait_scan.json").read_text(encoding="utf-8"))
+    r506 = json.loads((RESULTS_DIR / "exp506_atomic_97blocks_A_to_B_word_formation_grammar_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -15392,6 +15476,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig151_exp494_496_blind_char_dag_top30_skeletons_and_4gate_showdown.svg", build_fig151_exp494_496(r494, r495, r496)),
         (FIGURES_DIR / "fig152_exp497_500_500exp_grand_milestone_shennong_dag_seams_syntax_and_10constraints.svg", build_fig152_exp497_500(r497, r498, r499, r500)),
         (FIGURES_DIR / "fig153_exp501_503_dag_seam_splits_745_atomic_blocks_and_blockA_vs_blockB.svg", build_fig153_exp501_503(r501, r502, r503)),
+        (FIGURES_DIR / "fig154_exp504_506_blockB_3sec_bridge_visual_null_and_AB_word_formation.svg", build_fig154_exp504_506(r504, r505, r506)),
     ]
     written = []
     for path, content in outputs:

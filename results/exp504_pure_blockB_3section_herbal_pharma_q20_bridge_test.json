@@ -1,0 +1,101 @@
+{
+  "experiment": "Exp504",
+  "within_folio_cohesion": {
+    "Herbal_A": {
+      "Compound_Left_BlockA": {
+        "n_target_tokens": 1137,
+        "n_target_types": 41,
+        "obs_same_folio_pair_pct": 7.5349,
+        "null_mean_pct": 5.524,
+        "lift": 1.364,
+        "perm_p": 0.001
+      },
+      "Compound_Right_BlockB": {
+        "n_target_tokens": 1646,
+        "n_target_types": 40,
+        "obs_same_folio_pair_pct": 9.1429,
+        "null_mean_pct": 6.7633,
+        "lift": 1.352,
+        "perm_p": 0.001
+      },
+      "All_Rightmost_Atomic": {
+        "n_target_tokens": 3206,
+        "n_target_types": 75,
+        "obs_same_folio_pair_pct": 4.405,
+        "null_mean_pct": 3.0469,
+        "lift": 1.446,
+        "perm_p": 0.001
+      }
+    },
+    "Balneo": {
+      "Compound_Left_BlockA": {
+        "n_target_tokens": 1120,
+        "n_target_types": 38,
+        "obs_same_folio_pair_pct": 7.4198,
+        "null_mean_pct": 6.0555,
+        "lift": 1.225,
+        "perm_p": 0.001
+      },
+      "Compound_Right_BlockB": {
+        "n_target_tokens": 1247,
+        "n_target_types": 27,
+        "obs_same_folio_pair_pct": 9.6077,
+        "null_mean_pct": 8.7667,
+        "lift": 1.096,
+        "perm_p": 0.001
+      },
+      "All_Rightmost_Atomic": {
+        "n_target_tokens": 3453,
+        "n_target_types": 69,
+        "obs_same_folio_pair_pct": 3.792,
+        "null_mean_pct": 3.2353,
+        "lift": 1.172,
+        "perm_p": 0.001
+      }
+    },
+    "Q20": {
+      "Compound_Left_BlockA": {
+        "n_target_tokens": 1553,
+        "n_target_types": 53,
+        "obs_same_folio_pair_pct": 5.173,
+        "null_mean_pct": 4.1851,
+        "lift": 1.236,
+        "perm_p": 0.001
+      },
+      "Compound_Right_BlockB": {
+        "n_target_tokens": 1728,
+        "n_target_types": 45,
+        "obs_same_folio_pair_pct": 7.0616,
+        "null_mean_pct": 5.5638,
+        "lift": 1.269,
+        "perm_p": 0.001
+      },
+      "All_Rightmost_Atomic": {
+        "n_target_tokens": 4273,
+        "n_target_types": 118,
+        "obs_same_folio_pair_pct": 2.7951,
+        "null_mean_pct": 2.0941,
+        "lift": 1.335,
+        "perm_p": 0.001
+      }
+    }
+  },
+  "three_section_triangle_bridge": {
+    "Dual_Peeled_Core": {
+      "lf_in_herbalA_pct": 56.1,
+      "lf_in_q20_pct": 63.41,
+      "lf_in_both_herbalA_and_q20_pct": 53.17,
+      "n_med_lf_types": 43,
+      "n_med_triangle_types": 39,
+      "med_triangle_share_pct": 90.7
+    },
+    "Rightmost_Atomic_BlockB": {
+      "lf_in_herbalA_pct": 91.71,
+      "lf_in_q20_pct": 92.2,
+      "lf_in_both_herbalA_and_q20_pct": 90.73,
+      "n_med_lf_types": 30,
+      "n_med_triangle_types": 30,
+      "med_triangle_share_pct": 100.0
+    }
+  }
+}

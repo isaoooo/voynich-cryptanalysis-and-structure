@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 154: Pure Block B 3-Section Bridge (Exp504), Herbal-A 16D Visual Null Control (Exp505), and Strict A-&gt;B Word-Formation Grammar (Exp506)">
+  <title>Figure 154: Pure Block B 3-Section Bridge (Exp504), Herbal-A 16D Visual Null Control (Exp505), and Strict A-&gt;B Word-Formation Grammar (Exp506)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 154 — Block B 3-Section Bridge (Exp504), 16D Visual Null (Exp505) &amp; A-&gt;B Word-Formation Grammar (Exp506)</text>
+  <text x="28" y="53" class="note">Pharma Lf-&gt;Herbal-A+Q20 hits 90.7% on Block B; Herbal-A 16D visual is 0/240 NULL; A-&gt;B word-formation replicates Odd-&gt;Even at r=+0.933!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Block B 3-Section Bridge &amp; Cohesion (Exp504)</text>
+  <text x="184.0" y="116" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Lf -&gt; Both H-A &amp; Q20 (Core)</text>
+  <rect x="192.0" y="107" width="55.8" height="8" rx="2" fill="#94a3b8"/>
+  <text x="252.8" y="116" class="val" style="font-size:6.3px">53.2%</text>
+  <text x="184.0" y="140" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Lf -&gt; Both H-A &amp; Q20 (BlkB)</text>
+  <rect x="192.0" y="131" width="95.3" height="8" rx="2" fill="#059669"/>
+  <text x="292.3" y="140" class="val" style="font-size:6.3px">90.7% (+37.6 pp!)</text>
+  <text x="184.0" y="164" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Med Triangle Share (BlkB)</text>
+  <rect x="192.0" y="155" width="105.0" height="8" rx="2" fill="#059669"/>
+  <text x="302.0" y="164" class="val" style="font-size:6.3px">100.0% (100% shared!)</text>
+  <text x="184.0" y="188" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Herbal-A AllRight Lift</text>
+  <rect x="192.0" y="179" width="84.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="281.4" y="188" class="val" style="font-size:6.3px">1.45x (p=0.001)</text>
+  <text x="184.0" y="212" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Q20 AllRight Lift</text>
+  <rect x="192.0" y="203" width="77.9" height="8" rx="2" fill="#2563eb"/>
+  <text x="274.9" y="212" class="val" style="font-size:6.3px">1.33x (p=0.001)</text>
+  <text x="40" y="252" class="axis" style="font-size:6.6px;fill:#059669">• Stripping Block A unifies 90.7% of Pharma Lf across Herbal-A &amp; Q20!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Block B vs Herbal-A 16D Visuals: NULL (Exp505, n=87)</text>
+  <text x="188.0" y="334" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Mantel All Pairs</text>
+  <rect x="196.0" y="325" width="12.7" height="8" rx="2" fill="#94a3b8"/>
+  <text x="213.7" y="334" class="val" style="font-size:6.4px">r=+0.0211 (p=0.079 NULL)</text>
+  <text x="188.0" y="366" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Mantel Distant |df|&gt;=10</text>
+  <rect x="196.0" y="357" width="7.1" height="8" rx="2" fill="#94a3b8"/>
+  <text x="208.1" y="366" class="val" style="font-size:6.4px">r=+0.0118 (p=0.267 NULL)</text>
+  <text x="188.0" y="398" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">240-Test BH-FDR Hits</text>
+  <rect x="196.0" y="389" width="12.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="213.0" y="398" class="val" style="font-size:6.4px">0/240 (min q=0.417 NULL)</text>
+  <text x="40" y="454" class="axis" style="font-size:6.7px;fill:#475569">• Pure Block B shows 0/240 visual hits -&gt; confirms visual anchor is w0-only!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Strict [Block A -&gt; Block B] Word-Formation (Exp506)</text>
+  <text x="636.0" y="132" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Blind Even MI (bits)</text>
+  <rect x="644.0" y="123" width="94.8" height="9" rx="2" fill="#059669"/>
+  <text x="743.8" y="132" class="val" style="font-size:6.5px">3.611b vs Null 2.617b (+0.99b)</text>
+  <text x="636.0" y="166" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Selectivity U</text>
+  <rect x="644.0" y="157" width="63.9" height="9" rx="2" fill="#059669"/>
+  <text x="712.9" y="166" class="val" style="font-size:6.5px">U=0.608 (p=0.001)</text>
+  <text x="636.0" y="200" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">20x25 Odd-&gt;Even PMI</text>
+  <rect x="644.0" y="191" width="97.9" height="9" rx="2" fill="#059669"/>
+  <text x="746.9" y="200" class="val" style="font-size:6.5px">r=+0.9327 (p=1.1e-222!)</text>
+  <text x="636.0" y="234" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">20x25 Currier A vs B</text>
+  <rect x="644.0" y="225" width="49.2" height="9" rx="2" fill="#2563eb"/>
+  <text x="698.2" y="234" class="val" style="font-size:6.5px">r=+0.4689 (p=1.1e-28)</text>
+  <line x1="482" y1="278" x2="880" y2="278" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="304" class="val" style="font-size:7.3px;fill:#059669">Verdict: Tightly Gated Morphotactics (NOT Free Mixing)!</text>
+  <text x="482" y="330" class="axis" style="font-size:6.7px;fill:#059669">• Top Permitted Rules: c + the, a + lch, c + khe, c + tho, o + kch</text>
+  <text x="482" y="352" class="axis" style="font-size:6.7px;fill:#dc2626">• Top Forbidden (obs=0): ec x e, ec x eo, ch x e, c x e, c x eo</text>
+  <text x="482" y="382" class="axis" style="font-size:6.8px;fill:#1e293b">• 500-cell A-&gt;B grammar replicates blind at r=+0.9327 (p=1.1e-222) and</text>
+  <text x="482" y="400" class="axis" style="font-size:6.8px;fill:#1e293b">  persists across Currier A &lt;-&gt; B (r=+0.4689, p=1.1e-28)!</text>
+  <text x="482" y="434" class="val" style="font-size:7.0px;fill:#2563eb">-&gt; Exact word-formation rule table mapped (0 plaintext claimed).</text>
+  <text x="28" y="498" class="note">v15.34.0 (Exp504-506): Lf-&gt;H-A+Q20 90.7% on Block B; 16D visual 0/240 NULL; A-&gt;B grammar r=+0.9327 (U=0.608, p=0.001); 0 plaintext.</text>
+</svg>

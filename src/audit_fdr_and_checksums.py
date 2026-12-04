@@ -457,6 +457,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r501 = load("exp501_dag_seam_automatic_2block_segmentation_test.json")
     r502 = load("exp502_atomic_dag_block_vocabulary_compression_and_typology.json")
     r503 = load("exp503_compound_blockA_vs_blockB_functional_asymmetry_audit.json")
+    r504 = load("exp504_pure_blockB_3section_herbal_pharma_q20_bridge_test.json")
+    r505 = load("exp505_pure_blockB_herbalA_16d_visual_mantel_and_trait_scan.json")
+    r506 = load("exp506_atomic_97blocks_A_to_B_word_formation_grammar_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1280,6 +1283,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp502_herbalA_atomic_blocks_cohesion_perm", "positive_claim", float(r502["within_folio_cohesion"]["Herbal_A"]["perm_p"])),
         ("exp503_blockB_gt_blockA_folio_idf_wilcoxon", "positive_claim", float(r503["folio_specificity_idf"]["wilcoxon_p"])),
         ("exp503_blockA_standalone_line_pos_spearman", "positive_claim", float(r503["blind_line_position_dominance"]["BlockA_p"])),
+        ("exp504_herbalA_blockB_cohesion_perm", "positive_claim", float(r504["within_folio_cohesion"]["Herbal_A"]["Compound_Right_BlockB"]["perm_p"])),
+        ("exp504_q20_blockB_cohesion_perm", "positive_claim", float(r504["within_folio_cohesion"]["Q20"]["Compound_Right_BlockB"]["perm_p"])),
+        ("exp505_blockB_herbalA_distant_visual_mantel_null", "null_result", float(r505["mantel_distant_ge10_folios"]["perm_p_gt"])),
+        ("exp506_ab_word_formation_selectivity_perm", "positive_claim", float(r506["blind_even_selectivity"]["perm_p_1000x"])),
+        ("exp506_ab_20x25_odd_even_pmi_spearman", "positive_claim", float(r506["matrix_20x25_replication"]["blind_odd_even_p"])),
+        ("exp506_ab_20x25_currier_ab_pmi_spearman", "positive_claim", float(r506["matrix_20x25_replication"]["currier_ab_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

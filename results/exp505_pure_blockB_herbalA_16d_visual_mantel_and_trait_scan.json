@@ -1,0 +1,56 @@
+{
+  "experiment": "Exp505",
+  "n_herbalA_folios": 87,
+  "mantel_all_pairs": {
+    "n_pairs": 3741,
+    "spearman_r": 0.0211,
+    "perm_p_gt": 0.07892
+  },
+  "mantel_distant_ge10_folios": {
+    "n_pairs": 2620,
+    "spearman_r": 0.0118,
+    "perm_p_gt": 0.26673
+  },
+  "trait_scan_30x8_240tests": {
+    "n_tests": 240,
+    "n_surviving_bh_fdr_005": 0,
+    "min_bh_fdr_q": 0.41722,
+    "top5_pairs": [
+      {
+        "block": "yt",
+        "visual_feat": "blue_pigment_pct",
+        "spearman_r": 0.3176,
+        "p_value": 0.002723,
+        "bh_fdr_q": 0.41722
+      },
+      {
+        "block": "ai",
+        "visual_feat": "leaf_edge_serration_ratio",
+        "spearman_r": -0.2876,
+        "p_value": 0.00691,
+        "bh_fdr_q": 0.41722
+      },
+      {
+        "block": "yt",
+        "visual_feat": "leaf_edge_serration_ratio",
+        "spearman_r": 0.2818,
+        "p_value": 0.008182,
+        "bh_fdr_q": 0.41722
+      },
+      {
+        "block": "yd",
+        "visual_feat": "leaf_edge_serration_ratio",
+        "spearman_r": 0.2804,
+        "p_value": 0.008521,
+        "bh_fdr_q": 0.41722
+      },
+      {
+        "block": "ka",
+        "visual_feat": "green_foliage_pct",
+        "spearman_r": -0.2797,
+        "p_value": 0.008692,
+        "bh_fdr_q": 0.41722
+      }
+    ]
+  }
+}

@@ -2186,3 +2186,17 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **`Block B` (Right Half) = Open Folio-Specific Content Nucleus**: **`2.24x` wider vocabulary (`V = 512`, `H1 = 7.010b`)** and massively higher folio specificity (**`IDF = 2.171b` vs `1.383b`, `diff = +0.789 bits`, Wilcoxon `p = 7.89e-35`**). Zero historical plaintext words claimed.
 
 ![Figure 153 — Blind DAG-Seam Splits, 745 Atomic DAG Blocks & Block A vs Block B Asymmetry](../figures/fig153_exp501_503_dag_seam_splits_745_atomic_blocks_and_blockA_vs_blockB.svg)
+
+
+---
+
+## 151. Pure Block B 3-Section Bridge, Herbal-A 16D Visual Null & Strict `A -> B` Word-Formation Grammar (`exp504`–`exp506`, `Fig. 154`, `v15.34.0`)
+
+- **`exp504_pure_blockB_3section_herbal_pharma_q20_bridge_test.py`**: Strips Left Grammar `Block A` so every token maps to its Rightmost Atomic Content Block (`Block B`).
+  - `Pharma Lf -> BOTH Herbal-A & Q20` coverage jumps from **`53.17%` (Core) -> `90.73%` (Block B)**, and medium-frequency (`5..150`) 3-section triangle share hits **`100.0%`**, while `3/3` sections retain within-folio cohesion at `p = 0.001` (`Herbal-A 1.45x, Balneo 1.17x, Q20 1.33x`).
+- **`exp505_pure_blockB_herbalA_16d_visual_mantel_and_trait_scan.py`**: Retests Herbal-A (`n = 87` folios) `16D` objective visuals on Pure `Block B` profiles.
+  - Honest **NULL**: Mantel all pairs `r = +0.0211 (p = 0.079)`, distant `|df| >= 10` pairs `r = +0.0118 (p = 0.267)`, and exhaustive `30 × 8 = 240`-test scan yields **`0 / 240` BH-FDR `< 0.05` (`min q = 0.417`)** — confirming visual grounding is restricted to `w0` headers (`Exp468`/`Exp475`).
+- **`exp506_atomic_97blocks_A_to_B_word_formation_grammar_audit.py`**: Audits internal `[Block A -> Block B]` word-formation across `n = 4,489` 2-block compounds (`20 × 25 = 500` cells):
+  - **Tightly Gated Morphotactics**: Blind Even `MI = 3.611b` vs shuffled null `2.617b` (**`+0.994b` excess MI, `U = 0.608`, `p = 0.001`**); `20 × 25` PMI matrix replicates **Blind Odd→Even at `r = +0.9327 (p = 1.08e-222)`** and **Currier A vs B at `r = +0.4689 (p = 1.06e-28)`**. Zero historical plaintext words claimed.
+
+![Figure 154 — Pure Block B 3-Section Bridge, 16D Visual Null & Strict A->B Word-Formation Grammar](../figures/fig154_exp504_506_blockB_3sec_bridge_visual_null_and_AB_word_formation.svg)
