@@ -1,0 +1,66 @@
+{
+  "experiment": "Exp520",
+  "milestone": "520-Experiment Milestone",
+  "total_experiments_completed": 520,
+  "ms408_3layer_architecture": {
+    "total_core_blocks": 97,
+    "prose_coverage_pct": 94.21,
+    "n_left_head_blocks": 15,
+    "n_standalone_roots": 68,
+    "n_right_core_blocks": 14
+  },
+  "n_latin_matches": 3,
+  "n_decipherment_walls": 3,
+  "six_gate_scorecard": [
+    {
+      "gate": "1_Word_Internal_AB_Selectivity_r",
+      "status": "MATCH",
+      "ms408": 0.927,
+      "latin_macer_or_pref": 0.9637,
+      "summary": "MS 408 whole-block A->B selection (+0.927) mirrors Latin Prefix+Stem (+0.964)."
+    },
+    {
+      "gate": "2_Pure68_Inline_Position_Order_r",
+      "status": "MATCH",
+      "ms408": 0.8301,
+      "latin_macer": 0.8972,
+      "latin_apicius": 0.7443,
+      "summary": "MS 408 pure-root 1-line order (+0.830) sits directly between Macer (+0.897) & Apicius (+0.744)."
+    },
+    {
+      "gate": "3_Pure25x25_Inline_Bigram_PMI_r",
+      "status": "MATCH",
+      "ms408": 0.56,
+      "latin_macer": 0.5423,
+      "latin_apicius": 0.552,
+      "summary": "MS 408 adjacent root PMI (+0.560) matches Apicius (+0.552) & Macer (+0.542)."
+    },
+    {
+      "gate": "4_Line_Wrap_Ending_Onset_Retention_pct",
+      "status": "WALL",
+      "ms408": -0.74,
+      "latin_macer": 15.78,
+      "latin_apicius": 52.27,
+      "summary": "MS 408 resets completely (-0.74%) vs Latin Macer (15.78%) & Apicius (52.27%)."
+    },
+    {
+      "gate": "5_Vocabulary_Compactness_V95_Units",
+      "status": "WALL",
+      "ms408": 97,
+      "latin_macer": 1024,
+      "latin_apicius": 417,
+      "ratio_latin_over_ms408": 10.56,
+      "summary": "MS 408 needs only 97 atomic blocks for 95% prose vs Macer 1024 (10.6x) & Apicius 417 (4.3x) stems!"
+    },
+    {
+      "gate": "6_Direct_Top25_Root_Network_Blind_QAP_z",
+      "status": "WALL",
+      "posctrl_enc_macer_z": 0.62,
+      "ms408_vs_macer_pos_anchored_z": 3.307,
+      "ms408_vs_macer_zero_pos_z": 3.241,
+      "ms408_vs_apicius_zero_pos_z": 2.073,
+      "summary": "Shared 1-line flow aligns Macer/Apicius (z=+3.1..+3.3), but zero-pos pure PMI separates individual 1:1 root identity."
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

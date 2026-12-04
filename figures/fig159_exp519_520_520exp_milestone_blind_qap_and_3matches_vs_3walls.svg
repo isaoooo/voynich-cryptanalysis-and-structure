@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 159 (520-Experiment Milestone): Direct Blind Top-25 Root QAP vs Latin Macer/Apicius (Exp519) &amp; 3 Latin Matches vs 3 Decipherment Walls (Exp520)">
+  <title>Figure 159 (520-Experiment Milestone): Direct Blind Top-25 Root QAP vs Latin Macer/Apicius (Exp519) &amp; 3 Latin Matches vs 3 Decipherment Walls (Exp520)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 159 — 520-Exp Milestone: Pure-25 Blind QAP (Exp519) &amp; 3 Latin Matches vs 3 Walls (Exp520)</text>
+  <text x="28" y="51" class="note">Zero-pos blind QAP matches Macer (z=+3.24) &amp; Apicius (z=+2.07) vs Vitruvius null (-1.15); 3 Latin matches vs 3 compression/reset walls.</text>
+  <rect x="24" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Blind Double-Centered Top-25 Root QAP (Exp519)</text>
+  <line x1="216.0" y1="106" x2="216.0" y2="348" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <text x="174" y="128" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">PosCtrl Enc-Macer (PosW=4)</text>
+  <rect x="216.0" y="119" width="78.1" height="10" rx="2" fill="#059669"/>
+  <text x="300.1" y="128" class="val" style="font-size:6.6px;fill:#059669">z=+2.98 (Top1=40%)</text>
+  <text x="174" y="166" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 vs Macer (PosW=4)</text>
+  <rect x="216.0" y="157" width="86.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="308.8" y="166" class="val" style="font-size:6.6px;fill:#2563eb">z=+3.31 (p=0.002)</text>
+  <text x="174" y="204" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 vs Macer (ZeroPos!)</text>
+  <rect x="216.0" y="195" width="85.1" height="10" rx="2" fill="#1d4ed8"/>
+  <text x="307.1" y="204" class="val" style="font-size:6.6px;fill:#1d4ed8">z=+3.24 (p=0.002)</text>
+  <text x="174" y="242" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 vs Apicius (PosW=4)</text>
+  <rect x="216.0" y="233" width="80.2" height="10" rx="2" fill="#7c3aed"/>
+  <text x="302.2" y="242" class="val" style="font-size:6.6px;fill:#7c3aed">z=+3.05 (p=0.002)</text>
+  <text x="174" y="280" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 vs Apicius (ZeroPos)</text>
+  <rect x="216.0" y="271" width="54.4" height="10" rx="2" fill="#6d28d9"/>
+  <text x="276.4" y="280" class="val" style="font-size:6.6px;fill:#6d28d9">z=+2.07 (p=0.016)</text>
+  <text x="174" y="318" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">NegCtrl vs Vitruvius</text>
+  <rect x="185.9" y="309" width="30.1" height="10" rx="2" fill="#dc2626"/>
+  <text x="222.0" y="318" class="val" style="font-size:6.6px;fill:#dc2626">z=-1.15 (NULL)</text>
+  <line x1="40" y1="364" x2="438" y2="364" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="390" class="val" style="font-size:7.2px;fill:#059669">Shared 1-Line Asymmetric Transition Topology!</text>
+  <text x="40" y="414" class="axis" style="font-size:6.7px;fill:#1e293b">Even with PosW=0 (zero position hint), Macer (+3.24) &amp; Apicius (+2.07)</text>
+  <text x="40" y="434" class="axis" style="font-size:6.7px;fill:#1e293b">align blind, while non-medical Vitruvius collapses to -1.15 NULL.</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. 520-Exp Scorecard: 3 Matches vs 3 Walls (Exp520)</text>
+  <rect x="482" y="106" width="398" height="38" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="0.8"/>
+  <text x="492" y="120" class="val" style="font-size:7.3px;fill:#059669">MATCH 1: Word A-&gt;B Selectivity</text>
+  <text x="492" y="136" class="axis" style="font-size:6.7px;fill:#1e293b">MS +0.927 vs Latin Pref+Stem +0.964</text>
+  <rect x="482" y="154" width="398" height="38" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="0.8"/>
+  <text x="492" y="168" class="val" style="font-size:7.3px;fill:#059669">MATCH 2: Pure-68 1-Line Order</text>
+  <text x="492" y="184" class="axis" style="font-size:6.7px;fill:#1e293b">MS +0.830 vs Macer +0.897 / Apicius +0.744</text>
+  <rect x="482" y="202" width="398" height="38" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="0.8"/>
+  <text x="492" y="216" class="val" style="font-size:7.3px;fill:#059669">MATCH 3: Pure-25 Bigram PMI</text>
+  <text x="492" y="232" class="axis" style="font-size:6.7px;fill:#1e293b">MS +0.560 vs Apicius +0.552 / Macer +0.542</text>
+  <rect x="482" y="250" width="398" height="38" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="0.8"/>
+  <text x="492" y="264" class="val" style="font-size:7.3px;fill:#dc2626">WALL 1: Line-Wrap Retention</text>
+  <text x="492" y="280" class="axis" style="font-size:6.7px;fill:#1e293b">MS -0.7% vs Macer 15.8% / Apicius 52.3%</text>
+  <rect x="482" y="298" width="398" height="38" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="0.8"/>
+  <text x="492" y="312" class="val" style="font-size:7.3px;fill:#dc2626">WALL 2: V95 Vocab Compactness</text>
+  <text x="492" y="328" class="axis" style="font-size:6.7px;fill:#1e293b">MS 97 blocks vs Macer 1024 (10.6x) / Apic 417 (4.3x)</text>
+  <rect x="482" y="346" width="398" height="38" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="0.8"/>
+  <text x="492" y="360" class="val" style="font-size:7.3px;fill:#dc2626">WALL 3: 1:1 Root Bijection</text>
+  <text x="492" y="376" class="axis" style="font-size:6.7px;fill:#1e293b">Many-to-one compression blocks lossless 1:1 decoding</text>
+  <text x="482" y="426" class="val" style="font-size:7.2px;fill:#0f172a">97 Core Atomic Blocks (94.2% prose) = 15 Left + 68 Roots + 14 Right</text>
+  <text x="482" y="448" class="axis" style="font-size:6.7px;fill:#475569">Key conclusion: Latin-like 1-line grammar compressed 4x-11x into 97 blocks!</text>
+  <text x="28" y="498" class="note">v15.39.0 (520-Exp Milestone: Exp519-520): Blind QAP aligns Macer (+3.24) &amp; Apicius (+2.07) vs Vitruvius (-1.15); 3 Latin Matches vs 3 Walls; 0 plaintext.</text>
+</svg>

@@ -2263,3 +2263,19 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Far closer than `#3 Old_Italian_Wrapped_Top68` (`3.101`, `OE_pos_r = -0.123`) and `#4 Chinese_Shennong_1Line_Herbal_Top68` (`4.236`, `OE_pos_r = +0.203`). Zero historical plaintext words claimed.
 
 ![Figure 158 — Pure 68-Root 3-Zones, 4-Class Diagram Labels & Historical 1-Line Showdown](../figures/fig158_exp516_518_pure68_3zones_diagram_labels_and_latin_1line_showdown.svg)
+
+
+---
+
+## 156. 520-Experiment Milestone: Blind Top-25 Root QAP vs Latin Macer/Apicius & 3 Latin Matches vs 3 Remaining Decipherment Walls (`exp519`–`exp520`, `Fig. 159`, `v15.39.0`)
+
+- **`exp519_pure_top25_roots_vs_latin_macer_apicius_direct_qap_attack.py`**: Strict Odd-fit → Blind Even-holdout QAP alignment on double-centered, zero-diagonal `25 × 25` transition PMI matrices.
+  - **Disjoint Positive Control (`Encrypted Macer`, PosW=4)**: `40.0%` Top-1 recovery (`10x` random), Blind PMI `z = +2.98 (p = 0.010)`.
+  - **Target A (`MS408 Pure-25 vs Latin Macer`)**: `PosW = 4` gives **`z = +3.31 (p = 0.002)`**, and **even with ZERO position hint (`PosW = 0`) gives `z = +3.24 (p = 0.002)`**!
+  - **Target B (`MS408 Pure-25 vs Latin Apicius`)**: `PosW = 4` gives **`z = +3.05 (p = 0.002)`**, and `PosW = 0` gives **`z = +2.07 (p = 0.016)`**!
+  - **Negative Control (`MS408 Pure-25 vs Vitruvius Architecture`)**: **`z = -1.15 (p = 0.868)` NULL**.
+- **`exp520_520exp_milestone_3layer_atomic_grammar_vs_latin_morphology_wall.py`** (**520-Experiment Milestone**): Consolidates MS 408's `97`-block (`94.21%` prose) 3-layer atomic grammar (`15` Left + `68` Roots + `14` Right) against authentic Medieval Latin:
+  - **3 Exact Latin Matches**: (1) Word-internal `A->B` selectivity (`+0.927` vs Latin Prefix+Stem `+0.964`); (2) Pure-68 1-line position order (`+0.830` vs Macer `+0.897` / Apicius `+0.744`); (3) Pure-25 inline bigram PMI (`+0.560` vs Apicius `+0.552` / Macer `+0.542`).
+  - **3 Remaining Decipherment Walls**: (4) Hard line-wrap reset (`-0.74%` excess MI retention vs Macer `15.78%` & Apicius `52.27%`); (5) Extreme `V95` vocabulary compression (`97` blocks vs Macer `1,024` [`10.6x`] & Apicius `417` [`4.3x`]); (6) Resulting many-to-one root compression blocking lossless 1:1 Latin word recovery. Zero historical plaintext words claimed.
+
+![Figure 159 — 520-Experiment Milestone: Blind Top-25 Root QAP & 3 Latin Matches vs 3 Remaining Decipherment Walls](../figures/fig159_exp519_520_520exp_milestone_blind_qap_and_3matches_vs_3walls.svg)

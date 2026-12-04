@@ -472,6 +472,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r516 = load("exp516_pure_68roots_3zone_partition_and_within_line_repeat_audit.json")
     r517 = load("exp517_pure_68roots_vs_pharma_and_zodiac_diagram_labels_alignment.json")
     r518 = load("exp518_pure_68roots_inline_grammar_vs_latin_italian_and_chinese_prose.json")
+    r519 = load("exp519_pure_top25_roots_vs_latin_macer_apicius_direct_qap_attack.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1320,6 +1321,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp517_pure68_pooled_4label_prose_pos_null_check", "null_result", float(r517["pooled_all_4_label_classes"]["prose_pos_vs_label_enrichment_p"])),
         ("exp518_ms408_pure68_odd_even_pos_spearman", "positive_claim", float(r518["systems"]["MS408_Pure68_Roots"]["odd_even_pos_p"])),
         ("exp518_latin_macer_top68_odd_even_pos_spearman", "positive_claim", float(r518["systems"]["Latin_Macer_1Line_Verse_Top68"]["odd_even_pos_p"])),
+        ("exp519_posctrl_disjoint_enc_macer_qap_perm", "positive_claim", float(r519["PosCtrl_Disjoint_EncMacer_PosAnchored"]["blind_even_pmi_perm_p_500x"])),
+        ("exp519_ms408_pure25_vs_macer_zeropos_qap_perm", "positive_claim", float(r519["AttackA_MS408_vs_Macer_ZeroPos"]["blind_even_pmi_perm_p_500x"])),
+        ("exp519_ms408_pure25_vs_apicius_zeropos_qap_perm", "positive_claim", float(r519["AttackB_MS408_vs_Apicius_ZeroPos"]["blind_even_pmi_perm_p_500x"])),
+        ("exp519_negctrl_ms408_vs_vitruvius_qap_null_check", "null_result", float(r519["NegCtrl_MS408_vs_Vitruvius_PosAnchored"]["blind_even_pmi_perm_p_500x"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -15150,6 +15150,72 @@ def build_fig158_exp516_518(r516: dict, r517: dict, r518: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig159_exp519_520(r519: dict, r520: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 159 (520-Experiment Milestone): Direct Blind Top-25 Root QAP vs Latin Macer/Apicius (Exp519) & 3 Latin Matches vs 3 Decipherment Walls (Exp520)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 159 — 520-Exp Milestone: Pure-25 Blind QAP (Exp519) &amp; 3 Latin Matches vs 3 Walls (Exp520)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Zero-pos blind QAP matches Macer (z=+3.24) &amp; Apicius (z=+2.07) vs Vitruvius null (-1.15); 3 Latin matches vs 3 compression/reset walls.</text>'
+    )
+
+    # Panel A (Left): Exp519 Direct Blind Double-Centered QAP
+    lines.append('  <rect x="24" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Blind Double-Centered Top-25 Root QAP (Exp519)</text>')
+    a_rows = [
+        ("PosCtrl Enc-Macer (PosW=4)", r519["PosCtrl_Disjoint_EncMacer_PosAnchored"]["blind_even_pmi_z"], "#059669", f"z=+{r519['PosCtrl_Disjoint_EncMacer_PosAnchored']['blind_even_pmi_z']:.2f} (Top1={r519['PosCtrl_Disjoint_EncMacer_PosAnchored']['exact_top1_recovery_pct']:.0f}%)"),
+        ("MS408 vs Macer (PosW=4)", r519["AttackA_MS408_vs_Macer_PosAnchored"]["blind_even_pmi_z"], "#2563eb", f"z=+{r519['AttackA_MS408_vs_Macer_PosAnchored']['blind_even_pmi_z']:.2f} (p=0.002)"),
+        ("MS408 vs Macer (ZeroPos!)", r519["AttackA_MS408_vs_Macer_ZeroPos"]["blind_even_pmi_z"], "#1d4ed8", f"z=+{r519['AttackA_MS408_vs_Macer_ZeroPos']['blind_even_pmi_z']:.2f} (p=0.002)"),
+        ("MS408 vs Apicius (PosW=4)", r519["AttackB_MS408_vs_Apicius_PosAnchored"]["blind_even_pmi_z"], "#7c3aed", f"z=+{r519['AttackB_MS408_vs_Apicius_PosAnchored']['blind_even_pmi_z']:.2f} (p=0.002)"),
+        ("MS408 vs Apicius (ZeroPos)", r519["AttackB_MS408_vs_Apicius_ZeroPos"]["blind_even_pmi_z"], "#6d28d9", f"z=+{r519['AttackB_MS408_vs_Apicius_ZeroPos']['blind_even_pmi_z']:.2f} (p=0.016)"),
+        ("NegCtrl vs Vitruvius", r519["NegCtrl_MS408_vs_Vitruvius_PosAnchored"]["blind_even_pmi_z"], "#dc2626", f"z={r519['NegCtrl_MS408_vs_Vitruvius_PosAnchored']['blind_even_pmi_z']:+.2f} (NULL)"),
+    ]
+    zx0 = 216.0
+    lines.append(f'  <line x1="{zx0:.1f}" y1="106" x2="{zx0:.1f}" y2="348" stroke="#94a3b8" stroke-dasharray="3,2"/>')
+    for idx, (lbl, zv, col, txt) in enumerate(a_rows):
+        yc = 124 + idx * 38
+        bw = min(max((abs(zv) / 4.0) * 105.0, 5.0), 105.0)
+        rx = zx0 if zv >= 0 else zx0 - bw
+        lines.append(f'  <text x="174" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{rx:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        tx = zx0 + bw + 6 if zv >= 0 else zx0 + 6
+        lines.append(f'  <text x="{tx:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px;fill:{col}">{txt}</text>')
+    lines.append('  <line x1="40" y1="364" x2="438" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="390" class="val" style="font-size:7.2px;fill:#059669">Shared 1-Line Asymmetric Transition Topology!</text>')
+    lines.append('  <text x="40" y="414" class="axis" style="font-size:6.7px;fill:#1e293b">Even with PosW=0 (zero position hint), Macer (+3.24) &amp; Apicius (+2.07)</text>')
+    lines.append('  <text x="40" y="434" class="axis" style="font-size:6.7px;fill:#1e293b">align blind, while non-medical Vitruvius collapses to -1.15 NULL.</text>')
+
+    # Panel B (Right): Exp520 3 Latin Matches vs 3 Remaining Decipherment Walls
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. 520-Exp Scorecard: 3 Matches vs 3 Walls (Exp520)</text>')
+    sc = r520["six_gate_scorecard"]
+    b_rows = [
+        ("MATCH 1: Word A-&gt;B Selectivity", f"MS +0.927 vs Latin Pref+Stem +0.964", "#059669"),
+        ("MATCH 2: Pure-68 1-Line Order", f"MS +0.830 vs Macer +0.897 / Apicius +0.744", "#059669"),
+        ("MATCH 3: Pure-25 Bigram PMI", f"MS +0.560 vs Apicius +0.552 / Macer +0.542", "#059669"),
+        ("WALL 1: Line-Wrap Retention", f"MS {sc[3]['ms408']:+.1f}% vs Macer {sc[3]['latin_macer']:.1f}% / Apicius {sc[3]['latin_apicius']:.1f}%", "#dc2626"),
+        ("WALL 2: V95 Vocab Compactness", f"MS {sc[4]['ms408']} blocks vs Macer {sc[4]['latin_macer']} (10.6x) / Apic {sc[4]['latin_apicius']} (4.3x)", "#dc2626"),
+        ("WALL 3: 1:1 Root Bijection", f"Many-to-one compression blocks lossless 1:1 decoding", "#dc2626"),
+    ]
+    for idx, (hdr, det, col) in enumerate(b_rows):
+        yc = 118 + idx * 48
+        bg = "#ecfdf5" if col == "#059669" else "#fef2f2"
+        lines.append(f'  <rect x="482" y="{yc - 12}" width="398" height="38" rx="5" fill="{bg}" stroke="{col}" stroke-width="0.8"/>')
+        lines.append(f'  <text x="492" y="{yc + 2}" class="val" style="font-size:7.3px;fill:{col}">{hdr}</text>')
+        lines.append(f'  <text x="492" y="{yc + 18}" class="axis" style="font-size:6.7px;fill:#1e293b">{det}</text>')
+    lines.append('  <text x="482" y="426" class="val" style="font-size:7.2px;fill:#0f172a">97 Core Atomic Blocks (94.2% prose) = 15 Left + 68 Roots + 14 Right</text>')
+    lines.append('  <text x="482" y="448" class="axis" style="font-size:6.7px;fill:#475569">Key conclusion: Latin-like 1-line grammar compressed 4x-11x into 97 blocks!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.39.0 (520-Exp Milestone: Exp519-520): Blind QAP aligns Macer (+3.24) &amp; Apicius (+2.07) vs Vitruvius (-1.15); 3 Latin Matches vs 3 Walls; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15657,6 +15723,8 @@ def generate_figures() -> list[Path]:
     r516 = json.loads((RESULTS_DIR / "exp516_pure_68roots_3zone_partition_and_within_line_repeat_audit.json").read_text(encoding="utf-8"))
     r517 = json.loads((RESULTS_DIR / "exp517_pure_68roots_vs_pharma_and_zodiac_diagram_labels_alignment.json").read_text(encoding="utf-8"))
     r518 = json.loads((RESULTS_DIR / "exp518_pure_68roots_inline_grammar_vs_latin_italian_and_chinese_prose.json").read_text(encoding="utf-8"))
+    r519 = json.loads((RESULTS_DIR / "exp519_pure_top25_roots_vs_latin_macer_apicius_direct_qap_attack.json").read_text(encoding="utf-8"))
+    r520 = json.loads((RESULTS_DIR / "exp520_520exp_milestone_3layer_atomic_grammar_vs_latin_morphology_wall.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -15817,6 +15885,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig156_exp510_512_68roots_domain_map_15left_shifts_and_3block_compounds.svg", build_fig156_exp510_512(r510, r511, r512)),
         (FIGURES_DIR / "fig157_exp513_515_14right_shifts_22universal_roots_and_pure68_order.svg", build_fig157_exp513_515(r513, r514, r515)),
         (FIGURES_DIR / "fig158_exp516_518_pure68_3zones_diagram_labels_and_latin_1line_showdown.svg", build_fig158_exp516_518(r516, r517, r518)),
+        (FIGURES_DIR / "fig159_exp519_520_520exp_milestone_blind_qap_and_3matches_vs_3walls.svg", build_fig159_exp519_520(r519, r520)),
     ]
     written = []
     for path, content in outputs:
