@@ -479,6 +479,9 @@ from exp460_460exp_milestone_f57v_f49v_f66r_margin_keys_vs_vertical_loop import 
 from exp461_horizontal_inline_vs_vertical_margin_directed_loop_comparison import run_exp461
 from exp462_balneo_w0_vertical_suffix_clustering_and_line_body_sync import run_exp462
 from exp463_140fig_milestone_full_6prefix_vertical_flowchart_herbalA_vs_balneo import run_exp463
+from exp464_codex_wide_canonical_vertical_flowchart_all_sections_scan import run_exp464
+from exp465_vertical_flowchart_compliance_vs_quire_fatigue_and_visuals import run_exp465
+from exp466_vertical_flowchart_mechanism_showdown_cipher_vs_list_vs_prose import run_exp466
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -488,7 +491,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.20.0 — 463 Experiments, 140 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.21.0 — 466 Experiments, 141 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -969,6 +972,9 @@ def main():
     r461 = run_exp461()
     r462 = run_exp462()
     r463 = run_exp463()
+    r464 = run_exp464()
+    r465 = run_exp465()
+    r466 = run_exp466()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -985,7 +991,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.20.0",
+        "version": "15.21.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1583,6 +1589,11 @@ def main():
             "exp462_balneo_sedy_vertical_ratio": r462["per_suffix_vertical_repeat"]["S:edy"]["ratio"],
             "exp462_balneo_w0_suffix_sync_p": r462["w0_suffix_to_line_interior_w2plus_sync"]["perm_p_match_gt"],
             "exp463_s1_vs_s2_20cell_r": r463["cross_scribe_S1_vs_S2_vertical_alignment"]["offdiag_20cell_cond_prob_spearman_r"],
+            "exp464_unseen_3sec_clockwise_pct": r464["blind_unseen_3sections_pooled"]["loop_3edge_fwd_pct"],
+            "exp464_all_5sec_clockwise_pct": r464["all_5_prose_sections_pooled"]["loop_3edge_fwd_pct"],
+            "exp465_balneo_order_drift_r": r465["Balneo_S2"]["folio_order_drift"]["spearman_r"],
+            "exp466_m2_line_cipher_gates_of_4": r466["mechanisms"]["M2_Line_Keyed_Polyalphabetic_Cipher"]["n_gates_passed_of_4"],
+            "exp466_m4_left_margin_dial_gates_of_4": r466["mechanisms"]["M4_Autonomous_LeftMargin_PrefixDial"]["n_gates_passed_of_4"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

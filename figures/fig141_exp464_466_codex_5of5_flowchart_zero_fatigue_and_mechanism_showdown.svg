@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 141: 5/5 Codex-Wide Vertical Flowchart Universality (Exp464), Zero Top-vs-Bottom Fatigue (Exp465), and 4-Gate Mechanism Showdown (Exp466)">
+  <title>Figure 141: 5/5 Codex-Wide Vertical Flowchart Universality (Exp464), Zero Top-vs-Bottom Fatigue (Exp465), and 4-Gate Mechanism Showdown (Exp466)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 141 — 5/5 Codex-Wide Flowchart (Exp464), Zero Fatigue (Exp465) &amp; 4-Gate Mechanism Showdown (Exp466)</text>
+  <text x="28" y="53" class="note">ALL 5 prose sections (including 3 blind unseen sections: 30 vs 15, 66.7%, p=0.018!) obey the 2:1 clockwise loop; ONLY M4 (Autonomous Left-Margin Dial) passes 4/4!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 5/5 Prose Sections Obey 2:1 Clockwise Loop (Exp464)</text>
+  <text x="158.0" y="116" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Herbal-A (S1)</text>
+  <rect x="166.0" y="107" width="80.9" height="8" rx="2" fill="#059669"/>
+  <text x="251.9" y="116" class="val" style="font-size:6.6px">67.4% (87v42) | P0-&gt;qo=0.43x</text>
+  <text x="158.0" y="140" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Balneo (S2)</text>
+  <rect x="166.0" y="131" width="79.2" height="8" rx="2" fill="#059669"/>
+  <text x="250.2" y="140" class="val" style="font-size:6.6px">66.0% (35v18) | P0-&gt;qo=0.60x</text>
+  <text x="158.0" y="164" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Q20 Recipes (S3*)</text>
+  <rect x="166.0" y="155" width="78.5" height="8" rx="2" fill="#2563eb"/>
+  <text x="249.5" y="164" class="val" style="font-size:6.6px">65.4% (17v9) | P0-&gt;qo=0.29x</text>
+  <text x="158.0" y="188" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Herbal-B (*)</text>
+  <rect x="166.0" y="179" width="73.8" height="8" rx="2" fill="#2563eb"/>
+  <text x="244.8" y="188" class="val" style="font-size:6.6px">61.5% (8v5) | P0-&gt;qo=0.65x</text>
+  <text x="158.0" y="212" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Pharma Prose (*)</text>
+  <rect x="166.0" y="203" width="100.0" height="8" rx="2" fill="#2563eb"/>
+  <text x="271.0" y="212" class="val" style="font-size:6.6px">83.3% (5v1) | P0-&gt;qo=0.17x</text>
+  <text x="40" y="242" class="val" style="font-size:6.9px;fill:#2563eb">• Blind Unseen 3-Sec Pool (*): 30v15 (66.7%, p=0.0179!) | All 5: 152v75 (67.0%!)</text>
+  <text x="40" y="258" class="axis" style="font-size:6.8px;fill:#475569">• ALL 5/5 sections avoid P:qo after P0 (0.17x-0.65x) &amp; enrich P:o/P:d (1.18x-1.55x)!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Zero Page Fatigue &amp; Zero Visual Confound (Exp465)</text>
+  <text x="170.0" y="332" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Herbal-A Top-Half CW</text>
+  <rect x="178.0" y="323" width="94.7" height="8" rx="2" fill="#059669"/>
+  <text x="277.7" y="332" class="val" style="font-size:6.8px">67.6%</text>
+  <text x="170.0" y="357" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Herbal-A Bot-Half CW</text>
+  <rect x="178.0" y="348" width="93.3" height="8" rx="2" fill="#059669"/>
+  <text x="276.3" y="357" class="val" style="font-size:6.8px">66.7%</text>
+  <text x="170.0" y="382" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Balneo Top-Half CW</text>
+  <rect x="178.0" y="373" width="98.5" height="8" rx="2" fill="#2563eb"/>
+  <text x="281.5" y="382" class="val" style="font-size:6.8px">70.4%</text>
+  <text x="170.0" y="407" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Balneo Bot-Half CW</text>
+  <rect x="178.0" y="398" width="82.1" height="8" rx="2" fill="#2563eb"/>
+  <text x="265.1" y="407" class="val" style="font-size:6.8px">58.6%</text>
+  <text x="40" y="438" class="axis" style="font-size:6.9px;fill:#1e293b">• Zero top-vs-bottom fatigue (H-A p=1.00, Bal p=0.41); Balneo gets STRICTER (r=-0.45, p=0.047)</text>
+  <text x="40" y="456" class="axis" style="font-size:6.9px;fill:#475569">• Zero botanical confound (green foliage r=+0.03 p=0.79; root/canopy r=+0.10 p=0.34)</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 4-Gate Vertical Mechanism Showdown (Exp466)</text>
+  <text x="628.0" y="132" text-anchor="end" class="val" style="font-size:7.2px;fill:#1e293b">Real MS 408 (Target)</text>
+  <rect x="636.0" y="122" width="140.0" height="11" rx="2" fill="#059669"/>
+  <text x="782.0" y="132" class="val" style="font-size:7.4px;fill:#059669">4 / 4</text>
+  <text x="488" y="148" class="axis" style="font-size:6.6px;fill:#475569">L=0.24x | R=1.04x | CW=67% | MI=-0.002b</text>
+  <text x="628.0" y="184" text-anchor="end" class="val" style="font-size:7.2px;fill:#1e293b">M4: Left-Margin Dial</text>
+  <rect x="636.0" y="174" width="140.0" height="11" rx="2" fill="#059669"/>
+  <text x="782.0" y="184" class="val" style="font-size:7.4px;fill:#059669">4 / 4</text>
+  <text x="488" y="200" class="axis" style="font-size:6.6px;fill:#475569">L=0.00x | R=1.07x | CW=92% | MI=-0.002b</text>
+  <text x="628.0" y="236" text-anchor="end" class="val" style="font-size:7.2px;fill:#1e293b">M3: Field-List Template</text>
+  <rect x="636.0" y="226" width="70.0" height="11" rx="2" fill="#d97706"/>
+  <text x="712.0" y="236" class="val" style="font-size:7.4px;fill:#d97706">2 / 4</text>
+  <text x="488" y="252" class="axis" style="font-size:6.6px;fill:#475569">L=0.00x | R=0.61x | CW=100% | MI=+0.780b</text>
+  <text x="628.0" y="288" text-anchor="end" class="val" style="font-size:7.2px;fill:#1e293b">M1: Wrapped Latin Prose</text>
+  <rect x="636.0" y="278" width="35.0" height="11" rx="2" fill="#94a3b8"/>
+  <text x="677.0" y="288" class="val" style="font-size:7.4px;fill:#94a3b8">1 / 4</text>
+  <text x="488" y="304" class="axis" style="font-size:6.6px;fill:#475569">L=0.99x | R=1.10x | CW=53% | MI=+0.001b</text>
+  <text x="628.0" y="340" text-anchor="end" class="val" style="font-size:7.2px;fill:#1e293b">M2: Line-Keyed Cipher</text>
+  <rect x="636.0" y="330" width="6.0" height="11" rx="2" fill="#dc2626"/>
+  <text x="648.0" y="340" class="val" style="font-size:7.4px;fill:#dc2626">0 / 4</text>
+  <text x="488" y="356" class="axis" style="font-size:6.6px;fill:#475569">L=0.69x | R=0.75x | CW=0% | MI=+0.365b</text>
+  <text x="482" y="406" class="val" style="font-size:7.2px;fill:#059669">• Line-keyed cipher (0/4) &amp; field-list (2/4) FALSIFIED by V1/V3!</text>
+  <text x="482" y="428" class="axis" style="font-size:6.9px;fill:#475569">• ONLY M4 (Autonomous Left-Margin Prefix Dial + Register Words) hits 4/4!</text>
+  <text x="28" y="498" class="note">v15.21.0 (Exp464-466): 5/5 prose sections obey 2:1 clockwise loop (152v75, p=1.7e-7); zero fatigue; ONLY M4 (Autonomous Left-Margin Dial) passes 4/4; 0 plaintext.</text>
+</svg>

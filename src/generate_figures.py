@@ -13740,6 +13740,88 @@ def build_fig140_exp461_463(r461: dict, r462: dict, r463: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig141_exp464_466(r464: dict, r465: dict, r466: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 141: 5/5 Codex-Wide Vertical Flowchart Universality (Exp464), Zero Top-vs-Bottom Fatigue (Exp465), and 4-Gate Mechanism Showdown (Exp466)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 141 — 5/5 Codex-Wide Flowchart (Exp464), Zero Fatigue (Exp465) &amp; 4-Gate Mechanism Showdown (Exp466)</text>')
+    lines.append('  <text x="28" y="53" class="note">ALL 5 prose sections (including 3 blind unseen sections: 30 vs 15, 66.7%, p=0.018!) obey the 2:1 clockwise loop; ONLY M4 (Autonomous Left-Margin Dial) passes 4/4!</text>')
+
+    # Panel A (Top-Left): Exp464 5/5 Prose Sections Clockwise Loop Share
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 5/5 Prose Sections Obey 2:1 Clockwise Loop (Exp464)</text>')
+    ax0 = 166.0
+    bs = r464["by_section"]
+    sec_order = [
+        ("Herbal-A (S1)", bs["Herbal_A_S1"], "#059669"),
+        ("Balneo (S2)", bs["Balneo_S2"], "#059669"),
+        ("Q20 Recipes (S3*)", bs["Q20_Recipes_S3"], "#2563eb"),
+        ("Herbal-B (*)", bs["Herbal_B"], "#2563eb"),
+        ("Pharma Prose (*)", bs["Pharma_Prose_A"], "#2563eb"),
+    ]
+    for idx, (lbl, d, col) in enumerate(sec_order):
+        yc = 112 + idx * 24
+        pct = d["loop_3edge_fwd_pct"]
+        bw = min(max((pct / 100.0) * 120.0, 6.0), 120.0)
+        txt = f"{pct:.1f}% ({d['loop_3edge_pooled_fwd']}v{d['loop_3edge_pooled_rev']}) | P0->qo={d['p0_entry_qo_lift']:.2f}x"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    un = r464["blind_unseen_3sections_pooled"]
+    ap = r464["all_5_prose_sections_pooled"]
+    lines.append(f'  <text x="40" y="242" class="val" style="font-size:6.9px;fill:#2563eb">• Blind Unseen 3-Sec Pool (*): {un["loop_3edge_pooled_fwd"]}v{un["loop_3edge_pooled_rev"]} ({un["loop_3edge_fwd_pct"]:.1f}%, p={un["binom_p_gt_05"]:.4f}!) | All 5: {ap["loop_3edge_pooled_fwd"]}v{ap["loop_3edge_pooled_rev"]} (67.0%!)</text>')
+    lines.append(f'  <text x="40" y="258" class="axis" style="font-size:6.8px;fill:#475569">• ALL 5/5 sections avoid P:qo after P0 (0.17x-0.65x) &amp; enrich P:o/P:d (1.18x-1.55x)!</text>')
+
+    # Panel B (Bottom-Left): Exp465 Zero Fatigue & Zero Visual Confound
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Zero Page Fatigue &amp; Zero Visual Confound (Exp465)</text>')
+    hf = r465["Herbal_A_S1"]["top_vs_bottom_half_fatigue"]
+    bf = r465["Balneo_S2"]["top_vs_bottom_half_fatigue"]
+    bx0 = 178.0
+    b_rows = [
+        ("Herbal-A Top-Half CW", hf["top_cw_pct"], "#059669"),
+        ("Herbal-A Bot-Half CW", hf["bot_cw_pct"], "#059669"),
+        ("Balneo Top-Half CW", bf["top_cw_pct"], "#2563eb"),
+        ("Balneo Bot-Half CW", bf["bot_cw_pct"], "#2563eb"),
+    ]
+    for idx, (lbl, pct, col) in enumerate(b_rows):
+        yc = 328 + idx * 25
+        bw = min(max((pct / 100.0) * 140.0, 6.0), 140.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{pct:.1f}%</text>')
+    lines.append(f'  <text x="40" y="438" class="axis" style="font-size:6.9px;fill:#1e293b">• Zero top-vs-bottom fatigue (H-A p={hf["cw_fisher_p"]:.2f}, Bal p={bf["cw_fisher_p"]:.2f}); Balneo gets STRICTER (r=-0.45, p=0.047)</text>')
+    lines.append('  <text x="40" y="456" class="axis" style="font-size:6.9px;fill:#475569">• Zero botanical confound (green foliage r=+0.03 p=0.79; root/canopy r=+0.10 p=0.34)</text>')
+
+    # Panel C (Right): Exp466 4-Gate Vertical Mechanism Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 4-Gate Vertical Mechanism Showdown (Exp466)</text>')
+    mechs = r466["mechanisms"]
+    m_rows = [
+        ("Real MS 408 (Target)", mechs["0_Real_MS408_Empirical"], "#059669"),
+        ("M4: Left-Margin Dial", mechs["M4_Autonomous_LeftMargin_PrefixDial"], "#059669"),
+        ("M3: Field-List Template", mechs["M3_Medieval_Bulleted_Field_List"], "#d97706"),
+        ("M1: Wrapped Latin Prose", mechs["M1_Authentic_Wrapped_Latin_Prose"], "#94a3b8"),
+        ("M2: Line-Keyed Cipher", mechs["M2_Line_Keyed_Polyalphabetic_Cipher"], "#dc2626"),
+    ]
+    cx0 = 636.0
+    for idx, (lbl, d, col) in enumerate(m_rows):
+        yc = 128 + idx * 52
+        n_g = d["n_gates_passed_of_4"]
+        bw = max((n_g / 4.0) * 140.0, 6.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="val" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:7.4px;fill:{col}">{n_g} / 4</text>')
+        g_line = f"L={d['left_w0_ratio']:.2f}x | R={d['right_wLast_ratio']:.2f}x | CW={d['vert_cw_loop_pct']:.0f}% | MI={d['w0_to_w2plus_excess_MI_bits']:+.3f}b"
+        lines.append(f'  <text x="488" y="{yc + 20}" class="axis" style="font-size:6.6px;fill:#475569">{escape(g_line)}</text>')
+
+    lines.append('  <text x="482" y="406" class="val" style="font-size:7.2px;fill:#059669">• Line-keyed cipher (0/4) &amp; field-list (2/4) FALSIFIED by V1/V3!</text>')
+    lines.append('  <text x="482" y="428" class="axis" style="font-size:6.9px;fill:#475569">• ONLY M4 (Autonomous Left-Margin Prefix Dial + Register Words) hits 4/4!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.21.0 (Exp464-466): 5/5 prose sections obey 2:1 clockwise loop (152v75, p=1.7e-7); zero fatigue; ONLY M4 (Autonomous Left-Margin Dial) passes 4/4; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14192,6 +14274,9 @@ def generate_figures() -> list[Path]:
     r461 = json.loads((RESULTS_DIR / "exp461_horizontal_inline_vs_vertical_margin_directed_loop_comparison.json").read_text(encoding="utf-8"))
     r462 = json.loads((RESULTS_DIR / "exp462_balneo_w0_vertical_suffix_clustering_and_line_body_sync.json").read_text(encoding="utf-8"))
     r463 = json.loads((RESULTS_DIR / "exp463_140fig_milestone_full_6prefix_vertical_flowchart_herbalA_vs_balneo.json").read_text(encoding="utf-8"))
+    r464 = json.loads((RESULTS_DIR / "exp464_codex_wide_canonical_vertical_flowchart_all_sections_scan.json").read_text(encoding="utf-8"))
+    r465 = json.loads((RESULTS_DIR / "exp465_vertical_flowchart_compliance_vs_quire_fatigue_and_visuals.json").read_text(encoding="utf-8"))
+    r466 = json.loads((RESULTS_DIR / "exp466_vertical_flowchart_mechanism_showdown_cipher_vs_list_vs_prose.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14334,6 +14419,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig138_exp455_457_balneo_1line_herbalA_directed_loop_and_w0_decoupling.svg", build_fig138_exp455_457(r455, r456, r457)),
         (FIGURES_DIR / "fig139_exp458_460_460exp_milestone_cross_scribe_loop_5dial_split_and_keys.svg", build_fig139_exp458_460(r458, r459, r460)),
         (FIGURES_DIR / "fig140_exp461_463_140fig_milestone_vert_vs_horiz_dual_w0_and_flowchart.svg", build_fig140_exp461_463(r461, r462, r463)),
+        (FIGURES_DIR / "fig141_exp464_466_codex_5of5_flowchart_zero_fatigue_and_mechanism_showdown.svg", build_fig141_exp464_466(r464, r465, r466)),
     ]
     written = []
     for path, content in outputs:

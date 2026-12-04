@@ -1,0 +1,51 @@
+{
+  "experiment": "Exp465",
+  "Herbal_A_S1": {
+    "n_folios": 93,
+    "folio_order_drift": {
+      "spearman_r": -0.0782,
+      "p_value": 0.456
+    },
+    "line_count_corr": {
+      "spearman_r": -0.0505,
+      "p_value": 0.6305
+    },
+    "top_vs_bottom_half_fatigue": {
+      "top_repeat_pct": 2.47,
+      "bot_repeat_pct": 4.43,
+      "repeat_fisher_p": 0.3368,
+      "top_cw_pct": 67.61,
+      "bot_cw_pct": 66.67,
+      "cw_fisher_p": 1.0
+    },
+    "visual_complexity_checks": {
+      "green_foliage_pct": {
+        "spearman_r": 0.0283,
+        "p_value": 0.7947
+      },
+      "root_to_canopy_ratio": {
+        "spearman_r": 0.104,
+        "p_value": 0.3377
+      }
+    }
+  },
+  "Balneo_S2": {
+    "n_folios": 20,
+    "folio_order_drift": {
+      "spearman_r": -0.4498,
+      "p_value": 0.0466
+    },
+    "line_count_corr": {
+      "spearman_r": 0.1626,
+      "p_value": 0.4935
+    },
+    "top_vs_bottom_half_fatigue": {
+      "top_repeat_pct": 4.28,
+      "bot_repeat_pct": 5.59,
+      "repeat_fisher_p": 0.6239,
+      "top_cw_pct": 70.37,
+      "bot_cw_pct": 58.62,
+      "cw_fisher_p": 0.4123
+    }
+  }
+}

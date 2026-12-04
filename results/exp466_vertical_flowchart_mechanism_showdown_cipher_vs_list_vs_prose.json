@@ -1,0 +1,85 @@
+{
+  "experiment": "Exp466",
+  "mechanisms": {
+    "0_Real_MS408_Empirical": {
+      "left_w0_ratio": 0.236,
+      "right_wLast_ratio": 1.039,
+      "vert_cw_loop_pct": 66.9,
+      "horiz_cw_loop_pct": 53.3,
+      "w0_to_w2plus_excess_MI_bits": -0.00232,
+      "w0_suffix_vertical_ratio": 1.282,
+      "w0_suffix_body_sync_p": 0.017,
+      "gates": {
+        "V1_LeftOnly": true,
+        "V2_VertLoop": true,
+        "V3_Decoupled": true,
+        "V4_DualSuffix": true
+      },
+      "n_gates_passed_of_4": 4
+    },
+    "M1_Authentic_Wrapped_Latin_Prose": {
+      "left_w0_ratio": 0.995,
+      "right_wLast_ratio": 1.104,
+      "vert_cw_loop_pct": 53.2,
+      "horiz_cw_loop_pct": 47.2,
+      "w0_to_w2plus_excess_MI_bits": 0.0013,
+      "w0_suffix_vertical_ratio": 0.906,
+      "w0_suffix_body_sync_p": 0.0198,
+      "gates": {
+        "V1_LeftOnly": false,
+        "V2_VertLoop": false,
+        "V3_Decoupled": true,
+        "V4_DualSuffix": false
+      },
+      "n_gates_passed_of_4": 1
+    },
+    "M2_Line_Keyed_Polyalphabetic_Cipher": {
+      "left_w0_ratio": 0.695,
+      "right_wLast_ratio": 0.751,
+      "vert_cw_loop_pct": 0.0,
+      "horiz_cw_loop_pct": 0.0,
+      "w0_to_w2plus_excess_MI_bits": 0.3655,
+      "w0_suffix_vertical_ratio": 1.001,
+      "w0_suffix_body_sync_p": 0.198,
+      "gates": {
+        "V1_LeftOnly": false,
+        "V2_VertLoop": false,
+        "V3_Decoupled": false,
+        "V4_DualSuffix": false
+      },
+      "n_gates_passed_of_4": 0
+    },
+    "M3_Medieval_Bulleted_Field_List": {
+      "left_w0_ratio": 0.0,
+      "right_wLast_ratio": 0.615,
+      "vert_cw_loop_pct": 100.0,
+      "horiz_cw_loop_pct": 56.1,
+      "w0_to_w2plus_excess_MI_bits": 0.7797,
+      "w0_suffix_vertical_ratio": 1.998,
+      "w0_suffix_body_sync_p": 0.0099,
+      "gates": {
+        "V1_LeftOnly": false,
+        "V2_VertLoop": true,
+        "V3_Decoupled": false,
+        "V4_DualSuffix": true
+      },
+      "n_gates_passed_of_4": 2
+    },
+    "M4_Autonomous_LeftMargin_PrefixDial": {
+      "left_w0_ratio": 0.0,
+      "right_wLast_ratio": 1.068,
+      "vert_cw_loop_pct": 91.9,
+      "horiz_cw_loop_pct": 51.4,
+      "w0_to_w2plus_excess_MI_bits": -0.0015,
+      "w0_suffix_vertical_ratio": 1.769,
+      "w0_suffix_body_sync_p": 0.0099,
+      "gates": {
+        "V1_LeftOnly": true,
+        "V2_VertLoop": true,
+        "V3_Decoupled": true,
+        "V4_DualSuffix": true
+      },
+      "n_gates_passed_of_4": 4
+    }
+  }
+}
