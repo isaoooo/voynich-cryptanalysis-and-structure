@@ -1,0 +1,82 @@
+{
+  "experiment": "Exp532",
+  "n_q20_paragraphs_ge3_lines": 231,
+  "card_length_tokens": {
+    "Opening_mean_len": 10.65,
+    "Middle_mean_len": 11.37,
+    "Closing_mean_len": 6.66
+  },
+  "pure68_root_jsd_progression": {
+    "Opening_vs_Middle": {
+      "jsd_bits": 0.0773,
+      "perm_p_500x": 0.002
+    },
+    "Closing_vs_Middle": {
+      "jsd_bits": 0.0223,
+      "perm_p_500x": 0.004
+    },
+    "Opening_vs_Closing": {
+      "jsd_bits": 0.1068,
+      "perm_p_500x": 0.002
+    }
+  },
+  "blind_odd_even_vertical_root_pos": {
+    "n_roots_tested": 51,
+    "spearman_r": 0.5013,
+    "p_value": 0.00018
+  },
+  "top5_opening_roots": [
+    {
+      "root": "fch",
+      "mean_vpos": 0.012,
+      "count": 28
+    },
+    {
+      "root": "pch",
+      "mean_vpos": 0.061,
+      "count": 162
+    },
+    {
+      "root": "pa",
+      "mean_vpos": 0.141,
+      "count": 32
+    },
+    {
+      "root": "to",
+      "mean_vpos": 0.25,
+      "count": 67
+    },
+    {
+      "root": "ted",
+      "mean_vpos": 0.309,
+      "count": 36
+    }
+  ],
+  "top5_closing_roots": [
+    {
+      "root": "sa",
+      "mean_vpos": 0.642,
+      "count": 93
+    },
+    {
+      "root": "yk",
+      "mean_vpos": 0.601,
+      "count": 32
+    },
+    {
+      "root": "la",
+      "mean_vpos": 0.592,
+      "count": 56
+    },
+    {
+      "root": "kee",
+      "mean_vpos": 0.566,
+      "count": 87
+    },
+    {
+      "root": "so",
+      "mean_vpos": 0.564,
+      "count": 35
+    }
+  ]
+}

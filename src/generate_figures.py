@@ -15428,6 +15428,81 @@ def build_fig162_exp527_529(r527: dict, r528: dict, r529: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig163_exp530_532(r530: dict, r531: dict, r532: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 163 (530-Experiment Milestone): 1-Line Card Similarity & Chaining (Exp530), 1-Slot Minimal-Pair Substitutions (Exp531) & Q20 Star-Paragraph Progression (Exp532)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 163 — 530-Exp Milestone: Card Chaining (Exp530), 1-Slot Substitutions (Exp531) &amp; Q20 Progression (Exp532)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">3/3 sections chain adjacent cards (p&lt;=0.006); 6,016 1-slot substitutions replicate blind (0.75 vs 0.55, p=7.6e-102); Q20 recipes progress vertically (r=+0.501)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp530 Same-Folio & Adjacent Card Jaccard
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 1-Line Card Jaccard: Adj vs Same vs Diff (Exp530)</text>')
+    s30 = r530["by_section"]
+    for idx, (sec, lbl, col) in enumerate([("Herbal_A", "Herbal-A", "#059669"), ("Balneo", "Balneo", "#2563eb"), ("Q20", "Q20 Rec.", "#d97706")]):
+        d = s30[sec]
+        yc = 118 + idx * 46
+        bw_a = min(max((d["adjacent_mean_jaccard"] / 0.25) * 140.0, 8.0), 140.0)
+        bw_d = min(max((d["diff_folio_mean_jaccard"] / 0.25) * 140.0, 8.0), 140.0)
+        lines.append(f'  <text x="98" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="104" y="{yc - 7}" width="{bw_a:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <rect x="104" y="{yc + 3}" width="{bw_d:.1f}" height="7" rx="2" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{104 + bw_a + 6:.1f}" y="{yc + 3}" class="val" style="font-size:6.4px;fill:{col}">adj={d["adjacent_mean_jaccard"]:.3f} vs diff={d["diff_folio_mean_jaccard"]:.3f} (p={d["mw_p_adj_gt_nonadj"]})</text>')
+    lines.append('  <text x="40" y="256" class="note" style="font-size:6.5px">Colored = Adjacent lines (i,i+1) | Gray = Diff-folio. 3/3 sections chain topically!</text>')
+
+    # Panel B (Bottom-Left): Exp531 1-Slot Minimal-Pair Substitutions
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 1-Slot Minimal-Pair Root Substitutions (Exp531)</text>')
+    mp4 = r531["context_4gram_1slot_minimal_pairs"]
+    for idx, row in enumerate(mp4["top15_interchangeable_couples"][:5]):
+        yc = 324 + idx * 22
+        bw = min(max((row["count"] / 125.0) * 140.0, 8.0), 140.0)
+        lines.append(f'  <text x="108" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;font-family:monospace;fill:#1e293b">{escape(row["pair"])}</text>')
+        lines.append(f'  <rect x="114" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="#7c3aed"/>')
+        lines.append(f'  <text x="{114 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px;fill:#7c3aed">{row["count"]} frames (Even cos={row["even_ctx_cos"]:.3f})</text>')
+    lines.append(f'  <text x="40" y="446" class="val" style="font-size:6.7px;fill:#059669">Blind Even cos: Subst {mp4["blind_even_subst_mean_cos"]:.4f} vs Non {mp4["blind_even_nonsubst_mean_cos"]:.4f} (p={mp4["mw_p_subst_gt_nonsubst"]})!</text>')
+    lines.append(f'  <text x="40" y="463" class="note" style="font-size:6.4px">{r531["full_line_L4to8_1slot_minimal_pairs"]["n_total_occurrences"]} full-line + {mp4["n_total_occurrences"]:,} 4-gram 1-slot substitutions extracted.</text>')
+
+    # Panel C (Right): Exp532 Q20 Starred-Paragraph Vertical Progression
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append(f'  <text x="482" y="90" class="subtitle">C. Q20 Starred-Paragraph Progression (Exp532, n={r532["n_q20_paragraphs_ge3_lines"]})</text>')
+    cl = r532["card_length_tokens"]
+    jp = r532["pure68_root_jsd_progression"]
+    c_rows = [
+        ("Opening vs Closing JSD", jp["Opening_vs_Closing"]["jsd_bits"], jp["Opening_vs_Closing"]["perm_p_500x"], "#dc2626"),
+        ("Opening vs Middle JSD", jp["Opening_vs_Middle"]["jsd_bits"], jp["Opening_vs_Middle"]["perm_p_500x"], "#2563eb"),
+        ("Closing vs Middle JSD", jp["Closing_vs_Middle"]["jsd_bits"], jp["Closing_vs_Middle"]["perm_p_500x"], "#059669"),
+    ]
+    for idx, (lbl, jsd, pv, col) in enumerate(c_rows):
+        yc = 122 + idx * 38
+        bw = min(max((jsd / 0.12) * 145.0, 8.0), 145.0)
+        lines.append(f'  <text x="614" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="620" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{620 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px;fill:{col}">{jsd:.4f}b (p={pv:.3f})</text>')
+
+    vp = r532["blind_odd_even_vertical_root_pos"]
+    lines.append('  <line x1="482" y1="242" x2="880" y2="242" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="268" class="val" style="font-size:7.3px;fill:#059669">Blind Odd-&gt;Even Vertical Root Pos: r = {vp["spearman_r"]:+.4f} (p = {vp["p_value"]})!</text>')
+    lines.append(f'  <text x="482" y="294" class="axis" style="font-size:6.8px;fill:#1e293b">Card Length: Opening {cl["Opening_mean_len"]}w -&gt; Mid {cl["Middle_mean_len"]}w -&gt; Closing {cl["Closing_mean_len"]}w (Short!)</text>')
+    op_s = ", ".join(f"{x['root']}({x['mean_vpos']:.2f})" for x in r532["top5_opening_roots"])
+    cl_s = ", ".join(f"{x['root']}({x['mean_vpos']:.2f})" for x in r532["top5_closing_roots"])
+    lines.append(f'  <text x="482" y="332" class="val" style="font-size:6.9px;fill:#2563eb">Top Opening-Biased Roots: {escape(op_s)}</text>')
+    lines.append(f'  <text x="482" y="362" class="val" style="font-size:6.9px;fill:#dc2626">Top Closing-Biased Roots: {escape(cl_s)}</text>')
+    lines.append('  <text x="482" y="416" class="val" style="font-size:7.0px;fill:#0f172a">-&gt; Starred Q20 recipes are NOT unordered lists — they progress</text>')
+    lines.append('  <text x="482" y="436" class="val" style="font-size:7.0px;fill:#0f172a">   top-to-bottom from Opening cards to short Closing cards!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.43.0 (530-Exp Milestone: Exp530-532): 3/3 card chaining; 6,016 1-slot substitutions (p=7.6e-102); Q20 vertical progression (r=+0.501); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15946,6 +16021,9 @@ def generate_figures() -> list[Path]:
     r527 = json.loads((RESULTS_DIR / "exp527_1line_templates_by_section_and_paragraph_header_vs_body.json").read_text(encoding="utf-8"))
     r528 = json.loads((RESULTS_DIR / "exp528_herbalA_header_line_templates_and_roots_vs_16d_visuals.json").read_text(encoding="utf-8"))
     r529 = json.loads((RESULTS_DIR / "exp529_independent_1line_card_latin_97code_3gate_closure_test.json").read_text(encoding="utf-8"))
+    r530 = json.loads((RESULTS_DIR / "exp530_530exp_milestone_pure68_1line_card_similarity_and_within_folio_clustering.json").read_text(encoding="utf-8"))
+    r531 = json.loads((RESULTS_DIR / "exp531_near_duplicate_1line_cards_1slot_substitution_paradigm_extractor.json").read_text(encoding="utf-8"))
+    r532 = json.loads((RESULTS_DIR / "exp532_q20_star_paragraph_line_progression_first_vs_mid_vs_last_card.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16110,6 +16188,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig160_exp521_523_160fig_milestone_compression_homonymy_and_qap_roles.svg", build_fig160_exp521_523(r521, r522, r523)),
         (FIGURES_DIR / "fig161_exp524_526_68root_continuum_1line_templates_and_6system_showdown.svg", build_fig161_exp524_526(r524, r525, r526)),
         (FIGURES_DIR / "fig162_exp527_529_section_p0_templates_visual_null_and_1line_cards.svg", build_fig162_exp527_529(r527, r528, r529)),
+        (FIGURES_DIR / "fig163_exp530_532_530exp_milestone_card_chaining_substitutions_and_q20_progression.svg", build_fig163_exp530_532(r530, r531, r532)),
     ]
     written = []
     for path, content in outputs:

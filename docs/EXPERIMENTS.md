@@ -2324,3 +2324,20 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Cuts 3D distance to MS 408 by **`-22.8%` (`1.336 -> 1.032`)** and closes the final gap (`line_wrap_retention`: `+19.98% -> -0.90%`, matching MS 408 `-1.52%`), outperforming Continuous Poem (`1.336`), Uncompressed Latin Cards (`1.561`), and Timm-Schinner (`3.796`). Zero historical plaintext words claimed.
 
 ![Figure 162 — Section vs P0 1-Line Templates, Herbal-A P0 Visual Null & Independent 1-Line Card Closure](../figures/fig162_exp527_529_section_p0_templates_visual_null_and_1line_cards.svg)
+
+
+---
+
+## 160. 530-Experiment Milestone: 1-Line Card Chaining, 1-Slot Minimal-Pair Substitutions & Q20 Starred-Paragraph Progression (`exp530`–`exp532`, `Fig. 163`, `v15.43.0`)
+
+- **`exp530_530exp_milestone_pure68_1line_card_similarity_and_within_folio_clustering.py`** (**530-Experiment Milestone**): Measures pairwise Jaccard similarity of pure-68 1-line cards across `Herbal-A` (`n = 848`), `Balneo` (`701`), and `Q20` (`1,024`).
+  - **3/3 Same-Folio Clustering**: `Herbal-A 1.175x (p = 1.06e-18)`, `Balneo 1.108x (p = 2.49e-30)`, `Q20 1.174x (p = 2.96e-97)`; near-duplicate cards (`Jaccard >= 0.50`) jump `1.5x–1.8x` within folios.
+  - **3/3 Adjacent-Line Card Chaining**: Adjacent lines (`i, i+1`) share significantly more pure roots than non-adjacent lines on the **same folio** (`Herbal-A p = 0.0059`, `Balneo p = 1.52e-7`, `Q20 p = 0.00043`) despite hard character line-wrap reset!
+- **`exp531_near_duplicate_1line_cards_1slot_substitution_paradigm_extractor.py`**: Extracts exact 1-slot minimal-pair substitutions `[L1, L2, X, R1] <-> [L1, L2, Y, R1]`:
+  - Finds **`101` full-line `L=4..8` 1-slot pairs** and **`6,016` 4-gram minimal pairs** (led by `ka<->ke: 119`, `ch<->ka: 83`, `ed<->ke: 83`, `ai<->ch: 80`).
+  - **Blind Odd→Even validation**: Odd-discovered substitute couples achieve massively higher Blind Even context cosine (`0.7539 vs 0.5458, Mann-Whitney p = 7.62e-102`).
+- **`exp532_q20_star_paragraph_line_progression_first_vs_mid_vs_last_card.py`**: Audits `n = 231` Q20 starred paragraphs (`>= 3` lines):
+  - Opening (`10.65w`) → Middle (`11.37w`) → short Closing (`6.66w`) cards show **3/3 significant vocabulary progression** (`Opening vs Middle JSD = 0.0773b, p = 0.0020`; `Closing vs Middle 0.0223b, p = 0.0040`; `Opening vs Closing 0.1068b, p = 0.0020`).
+  - **Blind Odd→Even vertical root position across `n = 51` Q20 roots**: **`r = +0.5013 (p = 1.79e-4)`**. Zero historical plaintext words claimed.
+
+![Figure 163 — 530-Experiment Milestone: 1-Line Card Chaining, 1-Slot Minimal-Pair Substitutions & Q20 Progression](../figures/fig163_exp530_532_530exp_milestone_card_chaining_substitutions_and_q20_progression.svg)

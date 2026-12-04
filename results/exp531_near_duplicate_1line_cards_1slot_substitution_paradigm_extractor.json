@@ -1,0 +1,134 @@
+{
+  "experiment": "Exp531",
+  "full_line_L4to8_1slot_minimal_pairs": {
+    "n_total_occurrences": 101,
+    "n_unique_root_couples": 72,
+    "top10_couples": [
+      {
+        "pair": "ch<->kch",
+        "count": 5
+      },
+      {
+        "pair": "ai<->ch",
+        "count": 5
+      },
+      {
+        "pair": "ch<->sh",
+        "count": 4
+      },
+      {
+        "pair": "ch<->tch",
+        "count": 4
+      },
+      {
+        "pair": "ed<->ke",
+        "count": 4
+      },
+      {
+        "pair": "kch<->sh",
+        "count": 3
+      },
+      {
+        "pair": "ka<->ke",
+        "count": 3
+      },
+      {
+        "pair": "eo<->oa",
+        "count": 2
+      },
+      {
+        "pair": "ai<->ykch",
+        "count": 2
+      },
+      {
+        "pair": "ch<->ta",
+        "count": 2
+      }
+    ]
+  },
+  "context_4gram_1slot_minimal_pairs": {
+    "n_total_occurrences": 6016,
+    "n_unique_root_couples": 1021,
+    "n_odd_couples_ge2": 312,
+    "blind_even_subst_mean_cos": 0.7539,
+    "blind_even_nonsubst_mean_cos": 0.5458,
+    "mw_p_subst_gt_nonsubst": 7.619e-102,
+    "top15_interchangeable_couples": [
+      {
+        "pair": "ka<->ke",
+        "count": 119,
+        "even_ctx_cos": 0.781
+      },
+      {
+        "pair": "ch<->ka",
+        "count": 83,
+        "even_ctx_cos": 0.846
+      },
+      {
+        "pair": "ed<->ke",
+        "count": 83,
+        "even_ctx_cos": 0.876
+      },
+      {
+        "pair": "ai<->ch",
+        "count": 80,
+        "even_ctx_cos": 0.928
+      },
+      {
+        "pair": "ai<->ka",
+        "count": 77,
+        "even_ctx_cos": 0.823
+      },
+      {
+        "pair": "ka<->ta",
+        "count": 77,
+        "even_ctx_cos": 0.967
+      },
+      {
+        "pair": "ed<->ka",
+        "count": 76,
+        "even_ctx_cos": 0.896
+      },
+      {
+        "pair": "ai<->ke",
+        "count": 70,
+        "even_ctx_cos": 0.719
+      },
+      {
+        "pair": "ke<->te",
+        "count": 68,
+        "even_ctx_cos": 0.943
+      },
+      {
+        "pair": "ch<->ke",
+        "count": 64,
+        "even_ctx_cos": 0.691
+      },
+      {
+        "pair": "ka<->te",
+        "count": 57,
+        "even_ctx_cos": 0.841
+      },
+      {
+        "pair": "ke<->ta",
+        "count": 55,
+        "even_ctx_cos": 0.738
+      },
+      {
+        "pair": "ch<->ta",
+        "count": 53,
+        "even_ctx_cos": 0.809
+      },
+      {
+        "pair": "ch<->ed",
+        "count": 52,
+        "even_ctx_cos": 0.768
+      },
+      {
+        "pair": "da<->ka",
+        "count": 49,
+        "even_ctx_cos": 0.919
+      }
+    ]
+  }
+}

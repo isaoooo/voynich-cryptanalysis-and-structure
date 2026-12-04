@@ -1,0 +1,44 @@
+{
+  "experiment": "Exp530",
+  "milestone": "530-Experiment Milestone",
+  "total_experiments_completed": 530,
+  "by_section": {
+    "Herbal_A": {
+      "n_cards": 848,
+      "same_folio_mean_jaccard": 0.1757,
+      "diff_folio_mean_jaccard": 0.1496,
+      "same_over_diff_ratio": 1.175,
+      "mw_p_same_gt_diff": 1.058e-18,
+      "same_folio_neardup_ge050_pct": 4.08,
+      "diff_folio_neardup_ge050_pct": 2.68,
+      "adjacent_mean_jaccard": 0.1883,
+      "nonadjacent_same_folio_mean_jaccard": 0.1725,
+      "mw_p_adj_gt_nonadj": 0.00594
+    },
+    "Balneo": {
+      "n_cards": 701,
+      "same_folio_mean_jaccard": 0.1896,
+      "diff_folio_mean_jaccard": 0.1711,
+      "same_over_diff_ratio": 1.108,
+      "mw_p_same_gt_diff": 2.491e-30,
+      "same_folio_neardup_ge050_pct": 3.16,
+      "diff_folio_neardup_ge050_pct": 2.38,
+      "adjacent_mean_jaccard": 0.2159,
+      "nonadjacent_same_folio_mean_jaccard": 0.1881,
+      "mw_p_adj_gt_nonadj": 1.522e-07
+    },
+    "Q20": {
+      "n_cards": 1024,
+      "same_folio_mean_jaccard": 0.1685,
+      "diff_folio_mean_jaccard": 0.1436,
+      "same_over_diff_ratio": 1.174,
+      "mw_p_same_gt_diff": 2.956e-97,
+      "same_folio_neardup_ge050_pct": 1.35,
+      "diff_folio_neardup_ge050_pct": 0.75,
+      "adjacent_mean_jaccard": 0.1787,
+      "nonadjacent_same_folio_mean_jaccard": 0.1681,
+      "mw_p_adj_gt_nonadj": 0.00043
+    }
+  },
+  "plaintext_words_claimed": 0
+}
