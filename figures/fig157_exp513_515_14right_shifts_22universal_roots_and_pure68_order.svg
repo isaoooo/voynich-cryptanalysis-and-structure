@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 157: 14 Right-Core Push-Late Atlas (Exp513), 22 Codex-Universal Roots Audit (Exp514) &amp; Pure 68-Root Inline Grammar (Exp515)">
+  <title>Figure 157: 14 Right-Core Push-Late Atlas (Exp513), 22 Codex-Universal Roots Audit (Exp514) &amp; Pure 68-Root Inline Grammar (Exp515)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 157 — 14 Right-Core Shifts (Exp513), 22 Universal Roots (Exp514) &amp; Pure 68-Root Order (Exp515)</text>
+  <text x="28" y="51" class="note">Right blocks push roots later (+0.076, p=1.3e-5, r=+0.811); 22 universals stay bursty (Fano 3.98, r=+0.927); pure 68 roots keep order (r=+0.806).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 14 Right-Core Blocks: Paired Pos Shift (Exp513)</text>
+  <line x1="216.0" y1="102" x2="216.0" y2="232" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <text x="122" y="116" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">yd (n=2)</text>
+  <rect x="216.0" y="108" width="78.5" height="7" rx="2" fill="#dc2626"/>
+  <text x="299.5" y="116" class="val" style="font-size:6.3px;fill:#dc2626">+0.259 (PUSHES_LATE)</text>
+  <text x="122" y="137" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">t (n=11)</text>
+  <rect x="216.0" y="129" width="63.8" height="7" rx="2" fill="#dc2626"/>
+  <text x="284.8" y="137" class="val" style="font-size:6.3px;fill:#dc2626">+0.210 (PUSHES_LATE)</text>
+  <text x="122" y="158" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">y (n=8)</text>
+  <rect x="216.0" y="150" width="56.4" height="7" rx="2" fill="#dc2626"/>
+  <text x="277.4" y="158" class="val" style="font-size:6.3px;fill:#dc2626">+0.186 (PUSHES_LATE)</text>
+  <text x="122" y="179" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">ld (n=7)</text>
+  <rect x="216.0" y="171" width="55.8" height="7" rx="2" fill="#dc2626"/>
+  <text x="276.8" y="179" class="val" style="font-size:6.3px;fill:#dc2626">+0.184 (PUSHES_LATE)</text>
+  <text x="122" y="200" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">e (n=25)</text>
+  <rect x="193.2" y="192" width="22.8" height="7" rx="2" fill="#2563eb"/>
+  <text x="221.0" y="200" class="val" style="font-size:6.3px;fill:#2563eb">-0.075 (PULLS_EARLY)</text>
+  <text x="122" y="221" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">lsh (n=6)</text>
+  <rect x="189.6" y="213" width="26.4" height="7" rx="2" fill="#2563eb"/>
+  <text x="221.0" y="221" class="val" style="font-size:6.3px;fill:#2563eb">-0.087 (PULLS_EARLY)</text>
+  <text x="40" y="256" class="val" style="font-size:6.7px;fill:#dc2626">Pooled n=121: +0.0762 (p=1.287e-05) | Odd-&gt;Even r=+0.8112!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. 22 Universal vs 46 Specialist Roots (Exp514)</text>
+  <text x="112" y="330" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Folio Cov (%)</text>
+  <rect x="118" y="319" width="93.1" height="7" rx="2" fill="#059669"/>
+  <rect x="118" y="328" width="65.9" height="7" rx="2" fill="#64748b"/>
+  <text x="217.1" y="330" class="val" style="font-size:6.5px">Univ 48.6% vs Spec 34.4%</text>
+  <text x="112" y="366" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Ctx Entropy</text>
+  <rect x="118" y="355" width="98.8" height="7" rx="2" fill="#059669"/>
+  <rect x="118" y="364" width="92.2" height="7" rx="2" fill="#64748b"/>
+  <text x="222.8" y="366" class="val" style="font-size:6.5px">Univ 5.15b vs Spec 4.81b</text>
+  <text x="112" y="402" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Burstiness</text>
+  <rect x="118" y="391" width="91.6" height="7" rx="2" fill="#059669"/>
+  <rect x="118" y="400" width="92.0" height="7" rx="2" fill="#64748b"/>
+  <text x="216.0" y="402" class="val" style="font-size:6.5px">Univ 3.98 vs Spec 4.00 (Equal!)</text>
+  <text x="40" y="458" class="val" style="font-size:6.7px;fill:#0f172a">Odd-&gt;Even: Burst r=+0.927 | Pos r=+0.866 (Cross-domain content!)</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Pure 68-Root Inline Order &amp; Skeletons (Exp515)</text>
+  <text x="590" y="122" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Odd-&gt;Even Line Pos</text>
+  <rect x="598" y="113" width="116.9" height="9" rx="2" fill="#059669"/>
+  <text x="720.9" y="122" class="val" style="font-size:6.5px;fill:#059669">r=+0.8062 (p=1.095e-16)</text>
+  <text x="590" y="158" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Balneo vs Q20 Pos</text>
+  <rect x="598" y="149" width="103.7" height="9" rx="2" fill="#2563eb"/>
+  <text x="707.7" y="158" class="val" style="font-size:6.5px;fill:#2563eb">r=+0.716 (shared=50)</text>
+  <text x="590" y="194" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Herbal-A vs Q20 Pos</text>
+  <rect x="598" y="185" width="77.9" height="9" rx="2" fill="#7c3aed"/>
+  <text x="681.9" y="194" class="val" style="font-size:6.5px;fill:#7c3aed">r=+0.537 (shared=60)</text>
+  <text x="590" y="230" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">25x25 Bigram PMI</text>
+  <rect x="598" y="221" width="68.7" height="9" rx="2" fill="#d97706"/>
+  <text x="672.7" y="230" class="val" style="font-size:6.5px;fill:#d97706">r=+0.4737 (exMI=+0.056b)</text>
+  <line x1="482" y1="262" x2="880" y2="262" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="284" class="subtitle" style="font-size:9px">Pure-Root 3-Zone Section Skeletons (Top Enriched):</text>
+  <text x="482" y="310" class="val" style="font-size:7.2px;fill:#059669">Herbal-A:</text>
+  <text x="492" y="326" class="axis" style="font-size:6.7px;fill:#1e293b">Early [tsh, ksh, yte] -&gt; Mid [kai, ea, ypch] -&gt; Late [am, ar, da]</text>
+  <text x="482" y="356" class="val" style="font-size:7.2px;fill:#0891b2">Balneo:</text>
+  <text x="492" y="372" class="axis" style="font-size:6.7px;fill:#1e293b">Early [so, ksh, tch] -&gt; Mid [keed, ta, ked] -&gt; Late [lt, lo, ar]</text>
+  <text x="482" y="402" class="val" style="font-size:7.2px;fill:#d97706">Q20 Rec.:</text>
+  <text x="492" y="418" class="axis" style="font-size:6.7px;fill:#1e293b">Early [so, sa, eeo] -&gt; Mid [fch, lkch, ko] -&gt; Late [am, air, lt]</text>
+  <text x="482" y="458" class="val" style="font-size:6.9px;fill:#0f172a">-&gt; Pure roots retain strong inline order even with ALL wrappers stripped!</text>
+  <text x="28" y="498" class="note">v15.37.0 (Exp513-515): Right-14 push late (+0.076, r=+0.811); 22 universals are bursty cross-domain content (r=+0.927); pure-68 keep order (r=+0.806); 0 plaintext.</text>
+</svg>

@@ -2231,3 +2231,19 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Peaks **`2.3x` in Herbal-A (`5.72%`)** vs Balneo (`2.44%`) & Q20 (`2.64%`); stays line-position neutral (`0.484` vs 1-block `0.495`, `p = 0.209` null); and places the widest vocabulary and highest folio specificity in the **Middle root slot (`V = 132, IDF = 0.79b`)** vs Left (`121, 0.70b`) and Right (`120, 0.66b`). Zero historical plaintext words claimed.
 
 ![Figure 156 — 68 Standalone Roots Domain Map, 15 Left-Head Directional Shifts & 3-Block Stacked Compounds](../figures/fig156_exp510_512_68roots_domain_map_15left_shifts_and_3block_compounds.svg)
+
+
+---
+
+## 154. 14 Right-Core Push-Late Atlas, 22 Codex-Universal Roots Burstiness & Pure 68-Root Inline Grammar (`exp513`–`exp515`, `Fig. 157`, `v15.37.0`)
+
+- **`exp513_14_right_core_blocks_paired_shift_and_selectivity_atlas.py`**: Mirror of `Exp511` on the `14` Right-Core blocks (`n = 121` paired `[Left_A + Right_B]` vs standalone `[Left_A]`).
+  - Unlike Left-Head blocks (pooled zero), Right-Core blocks exert a **strong net Push-Late shift (`+0.0762, Wilcoxon p = 1.29e-5`)**, replicating **Blind Odd→Even at `r = +0.8112 (p = 0.00136)`**:
+    - **Push-Late core**: `t (+0.210, p = 9.8e-4)`, `y (+0.186, p = 0.023)`, `ld (+0.184)`, `l (+0.165, n = 28, p = 7.45e-8)`.
+    - **Pull-Early exception**: `e (-0.0752, n = 25, p = 0.00613)` with the widest left-partner entropy (`4.36b`, attaching to `ch, lch, sh`).
+- **`exp514_22_codex_universal_roots_function_word_vs_content_audit.py`**: Audits the exact `22` `Codex_Universal` roots (`Exp510`) vs `46` Section-Specialists.
+  - Universals cover significantly more folios (`48.56% vs 34.37%, IDF p = 0.00791`) and take wider neighbor contexts (`5.154b vs 4.810b, p = 0.01187`), **yet exhibit identical within-folio burstiness (`Fano 3.984 vs 3.999, p = 0.291`)**, with `12 / 22` strongly bursty and only `1 / 22` flat function-like. Blind Odd→Even replication: **burstiness `r = +0.9266 (p = 6.04e-10)`**, **line position `r = +0.8656 (p = 1.97e-7)`** — proving they are cross-domain content/process roots rather than flat function words.
+- **`exp515_pure_68roots_inline_order_and_section_skeleton_grammar.py`**: Strips all outer affixes AND all Left-Head/Right-Core wrappers so every line becomes a pure sequence of `68` standalone roots.
+  - Even wrapper-free, the `68` pure roots retain **strong blind-replicated inline position order (`Odd→Even r = +0.8062, p = 1.10e-16`; `Balneo vs Q20 r = +0.716`, `Herbal-A vs Q20 r = +0.537`)**, significant adjacent root-to-root excess MI (`+0.0563b, p = 0.0050`), and blind-replicated `25 × 25` transition PMI (`Odd→Even r = +0.4737, p = 2.78e-36`). Zero historical plaintext words claimed.
+
+![Figure 157 — 14 Right-Core Push-Late Shifts, 22 Universal Roots Burstiness & Pure 68-Root Inline Grammar](../figures/fig157_exp513_515_14right_shifts_22universal_roots_and_pure68_order.svg)

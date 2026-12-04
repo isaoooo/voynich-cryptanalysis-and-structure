@@ -1,5 +1,5 @@
 {
-  "version": "15.36.0",
+  "version": "15.37.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -685,6 +685,12 @@
     "exp511_15left_shift_odd_even_r": 0.8531,
     "exp511_15left_pooled_shift_p": 0.51396,
     "exp512_3block_herbalA_pct": 5.72,
-    "exp512_3block_vs_1block_pos_p": 0.20857
+    "exp512_3block_vs_1block_pos_p": 0.20857,
+    "exp513_14right_pooled_shift": 0.0762,
+    "exp513_14right_odd_even_r": 0.8112,
+    "exp514_22univ_folio_cov_pct": 48.56,
+    "exp514_22univ_fano_odd_even_r": 0.9266,
+    "exp515_pure68_pos_odd_even_r": 0.8062,
+    "exp515_pure68_pmi_odd_even_r": 0.4737
   }
 }

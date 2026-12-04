@@ -14978,6 +14978,97 @@ def build_fig156_exp510_512(r510: dict, r511: dict, r512: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig157_exp513_515(r513: dict, r514: dict, r515: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 157: 14 Right-Core Push-Late Atlas (Exp513), 22 Codex-Universal Roots Audit (Exp514) & Pure 68-Root Inline Grammar (Exp515)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 157 — 14 Right-Core Shifts (Exp513), 22 Universal Roots (Exp514) &amp; Pure 68-Root Order (Exp515)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Right blocks push roots later (+0.076, p=1.3e-5, r=+0.811); 22 universals stay bursty (Fano 3.98, r=+0.927); pure 68 roots keep order (r=+0.806).</text>'
+    )
+
+    # Panel A (Top-Left): Exp513 14 Right-Core Blocks Paired Shifts
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 14 Right-Core Blocks: Paired Pos Shift (Exp513)</text>')
+    rows13 = r513["right14_shift_atlas"]
+    show13 = rows13[:4] + rows13[-2:]
+    cx0 = 216.0
+    lines.append(f'  <line x1="{cx0:.1f}" y1="102" x2="{cx0:.1f}" y2="232" stroke="#94a3b8" stroke-dasharray="3,2"/>')
+    for idx, r in enumerate(show13):
+        yc = 112 + idx * 21
+        sh = r["mean_pos_shift"]
+        bw = min(max((abs(sh) / 0.28) * 85.0, 4.0), 85.0)
+        col = "#dc2626" if sh >= 0.04 else ("#2563eb" if sh <= -0.04 else "#94a3b8")
+        rx = cx0 if sh >= 0 else cx0 - bw
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{escape(r["right_block"])} (n={r["n_paired_lefts"]})</text>')
+        lines.append(f'  <rect x="{rx:.1f}" y="{yc - 4}" width="{bw:.1f}" height="7" rx="2" fill="{col}"/>')
+        tx = cx0 + bw + 5 if sh >= 0 else cx0 + 5
+        lines.append(f'  <text x="{tx:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px;fill:{col}">{sh:+.3f} ({r["direction"]})</text>')
+    p13 = r513["pooled_paired_shift_all_14"]
+    o13 = r513["blind_odd_even_shift_replication"]
+    lines.append(f'  <text x="40" y="256" class="val" style="font-size:6.7px;fill:#dc2626">Pooled n={p13["n_left_pairs"]}: {p13["mean_shift"]:+.4f} (p={p13["wilcoxon_p"]}) | Odd-&gt;Even r={o13["spearman_r"]:+.4f}!</text>')
+
+    # Panel B (Bottom-Left): Exp514 22 Codex-Universal Roots vs 46 Specialists
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 22 Universal vs 46 Specialist Roots (Exp514)</text>')
+    c14 = r514["universal_vs_specialist_comparison"]
+    b_rows = [
+        ("Folio Cov (%)", c14["universal_mean_folio_cov_pct"], c14["specialist_mean_folio_cov_pct"], 60.0, f"Univ {c14['universal_mean_folio_cov_pct']:.1f}% vs Spec {c14['specialist_mean_folio_cov_pct']:.1f}%"),
+        ("Ctx Entropy", c14["universal_mean_ctx_entropy_bits"], c14["specialist_mean_ctx_entropy_bits"], 6.0, f"Univ {c14['universal_mean_ctx_entropy_bits']:.2f}b vs Spec {c14['specialist_mean_ctx_entropy_bits']:.2f}b"),
+        ("Burstiness", c14["universal_mean_fano"], c14["specialist_mean_fano"], 5.0, f"Univ {c14['universal_mean_fano']:.2f} vs Spec {c14['specialist_mean_fano']:.2f} (Equal!)"),
+    ]
+    for idx, (lbl, uv, sv, vmax, txt) in enumerate(b_rows):
+        yc = 326 + idx * 36
+        bwu = min(max((uv / vmax) * 115.0, 5.0), 115.0)
+        bws = min(max((sv / vmax) * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="112" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="118" y="{yc - 7}" width="{bwu:.1f}" height="7" rx="2" fill="#059669"/>')
+        lines.append(f'  <rect x="118" y="{yc + 2}" width="{bws:.1f}" height="7" rx="2" fill="#64748b"/>')
+        lines.append(f'  <text x="{118 + max(bwu, bws) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{txt}</text>')
+    o14 = r514["blind_odd_even_universal22_replication"]
+    lines.append(f'  <text x="40" y="458" class="val" style="font-size:6.7px;fill:#0f172a">Odd-&gt;Even: Burst r={o14["fano_burstiness_spearman_r"]:+.3f} | Pos r={o14["mean_line_pos_spearman_r"]:+.3f} (Cross-domain content!)</text>')
+
+    # Panel C (Right): Exp515 Pure 68-Root Inline Order & Section Skeletons
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Pure 68-Root Inline Order &amp; Skeletons (Exp515)</text>')
+    p15 = r515["blind_odd_even_pure68_line_pos"]
+    cs15 = r515["cross_section_pure68_line_pos"]
+    bg15 = r515["pure68_inline_bigram_syntax"]
+    c_rows = [
+        ("Odd-&gt;Even Line Pos", p15["spearman_r"], "#059669", f"r={p15['spearman_r']:+.4f} (p={p15['p_value']})"),
+        ("Balneo vs Q20 Pos", cs15["Balneo_vs_Q20"]["spearman_r"], "#2563eb", f"r={cs15['Balneo_vs_Q20']['spearman_r']:+.3f} (shared={cs15['Balneo_vs_Q20']['n_shared']})"),
+        ("Herbal-A vs Q20 Pos", cs15["HerbalA_vs_Q20"]["spearman_r"], "#7c3aed", f"r={cs15['HerbalA_vs_Q20']['spearman_r']:+.3f} (shared={cs15['HerbalA_vs_Q20']['n_shared']})"),
+        ("25x25 Bigram PMI", bg15["top25x25_pmi_odd_even_r"], "#d97706", f"r={bg15['top25x25_pmi_odd_even_r']:+.4f} (exMI=+{bg15['excess_mi_bits']:.3f}b)"),
+    ]
+    for idx, (lbl, rv, col, txt) in enumerate(c_rows):
+        yc = 118 + idx * 36
+        bw = min(max((rv / 1.0) * 145.0, 5.0), 145.0)
+        lines.append(f'  <text x="590" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="598" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{598 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px;fill:{col}">{txt}</text>')
+
+    lines.append('  <line x1="482" y1="262" x2="880" y2="262" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="284" class="subtitle" style="font-size:9px">Pure-Root 3-Zone Section Skeletons (Top Enriched):</text>')
+    sk = r515["section_3zone_pure_root_skeletons"]
+    for idx, (sec_k, sec_lbl, col) in enumerate([("Herbal_A", "Herbal-A", "#059669"), ("Balneo", "Balneo", "#0891b2"), ("Q20", "Q20 Rec.", "#d97706")]):
+        yc = 310 + idx * 46
+        e_str = ", ".join(x["root"] for x in sk[sec_k]["Early"][:3])
+        m_str = ", ".join(x["root"] for x in sk[sec_k]["Mid"][:3])
+        l_str = ", ".join(x["root"] for x in sk[sec_k]["Late"][:3])
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.2px;fill:{col}">{sec_lbl}:</text>')
+        lines.append(f'  <text x="492" y="{yc + 16}" class="axis" style="font-size:6.7px;fill:#1e293b">Early [{escape(e_str)}] -&gt; Mid [{escape(m_str)}] -&gt; Late [{escape(l_str)}]</text>')
+    lines.append('  <text x="482" y="458" class="val" style="font-size:6.9px;fill:#0f172a">-&gt; Pure roots retain strong inline order even with ALL wrappers stripped!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.37.0 (Exp513-515): Right-14 push late (+0.076, r=+0.811); 22 universals are bursty cross-domain content (r=+0.927); pure-68 keep order (r=+0.806); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15479,6 +15570,9 @@ def generate_figures() -> list[Path]:
     r510 = json.loads((RESULTS_DIR / "exp510_68_standalone_roots_cross_section_and_domain_map.json").read_text(encoding="utf-8"))
     r511 = json.loads((RESULTS_DIR / "exp511_15_left_head_blocks_paired_line_position_shift_atlas.json").read_text(encoding="utf-8"))
     r512 = json.loads((RESULTS_DIR / "exp512_3block_stacked_compounds_left_root_right_anatomy.json").read_text(encoding="utf-8"))
+    r513 = json.loads((RESULTS_DIR / "exp513_14_right_core_blocks_paired_shift_and_selectivity_atlas.json").read_text(encoding="utf-8"))
+    r514 = json.loads((RESULTS_DIR / "exp514_22_codex_universal_roots_function_word_vs_content_audit.json").read_text(encoding="utf-8"))
+    r515 = json.loads((RESULTS_DIR / "exp515_pure_68roots_inline_order_and_section_skeleton_grammar.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -15637,6 +15731,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig154_exp504_506_blockB_3sec_bridge_visual_null_and_AB_word_formation.svg", build_fig154_exp504_506(r504, r505, r506)),
         (FIGURES_DIR / "fig155_exp507_509_155fig_milestone_wholeblock_AB_benchmark_and_97block_map.svg", build_fig155_exp507_509(r507, r508, r509)),
         (FIGURES_DIR / "fig156_exp510_512_68roots_domain_map_15left_shifts_and_3block_compounds.svg", build_fig156_exp510_512(r510, r511, r512)),
+        (FIGURES_DIR / "fig157_exp513_515_14right_shifts_22universal_roots_and_pure68_order.svg", build_fig157_exp513_515(r513, r514, r515)),
     ]
     written = []
     for path, content in outputs:

@@ -466,6 +466,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r510 = load("exp510_68_standalone_roots_cross_section_and_domain_map.json")
     r511 = load("exp511_15_left_head_blocks_paired_line_position_shift_atlas.json")
     r512 = load("exp512_3block_stacked_compounds_left_root_right_anatomy.json")
+    r513 = load("exp513_14_right_core_blocks_paired_shift_and_selectivity_atlas.json")
+    r514 = load("exp514_22_codex_universal_roots_function_word_vs_content_audit.json")
+    r515 = load("exp515_pure_68roots_inline_order_and_section_skeleton_grammar.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1304,6 +1307,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp510_68roots_q20_odd_even_spearman", "positive_claim", float(r510["blind_odd_even_domain_share_replication"]["Q20"]["p_value"])),
         ("exp511_15left_blocks_shift_odd_even_spearman", "positive_claim", float(r511["blind_odd_even_shift_replication"]["p_value"])),
         ("exp512_3block_vs_1block_line_pos_null_check", "null_result", float(r512["line_position_by_block_count"]["mw_p_3block_vs_1block"])),
+        ("exp513_14right_pooled_push_late_wilcoxon", "positive_claim", float(r513["pooled_paired_shift_all_14"]["wilcoxon_p"])),
+        ("exp513_14right_blocks_shift_odd_even_spearman", "positive_claim", float(r513["blind_odd_even_shift_replication"]["p_value"])),
+        ("exp514_22univ_vs_46spec_idf_mwu", "positive_claim", float(r514["universal_vs_specialist_comparison"]["mw_p_idf_univ_lt_spec"])),
+        ("exp514_22univ_fano_odd_even_spearman", "positive_claim", float(r514["blind_odd_even_universal22_replication"]["fano_burstiness_p"])),
+        ("exp515_pure68_roots_line_pos_odd_even_spearman", "positive_claim", float(r515["blind_odd_even_pure68_line_pos"]["p_value"])),
+        ("exp515_pure68_inline_bigram_pmi_odd_even_spearman", "positive_claim", float(r515["pure68_inline_bigram_syntax"]["top25x25_pmi_odd_even_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

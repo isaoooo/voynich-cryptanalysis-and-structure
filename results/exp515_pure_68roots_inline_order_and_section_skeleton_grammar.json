@@ -1,0 +1,286 @@
+{
+  "experiment": "Exp515",
+  "n_pure_root_tokens": 25369,
+  "n_even_root_bigrams": 10675,
+  "blind_odd_even_pure68_line_pos": {
+    "n_roots_tested": 68,
+    "spearman_r": 0.8062,
+    "p_value": 1.095e-16
+  },
+  "cross_section_pure68_line_pos": {
+    "HerbalA_vs_Q20": {
+      "n_shared": 60,
+      "spearman_r": 0.5375,
+      "p_value": 9.503e-06
+    },
+    "Balneo_vs_Q20": {
+      "n_shared": 50,
+      "spearman_r": 0.7155,
+      "p_value": 5.234e-09
+    },
+    "HerbalA_vs_Balneo": {
+      "n_shared": 44,
+      "spearman_r": 0.5274,
+      "p_value": 0.00023
+    }
+  },
+  "pure68_inline_bigram_syntax": {
+    "blind_even_real_mi_bits": 0.3676,
+    "within_line_shuffled_null_mi_bits": 0.3113,
+    "excess_mi_bits": 0.0563,
+    "perm_p_200x": 0.005,
+    "top25x25_pmi_odd_even_r": 0.4737,
+    "top25x25_pmi_odd_even_p": 2.775e-36
+  },
+  "section_3zone_pure_root_skeletons": {
+    "Herbal_A": {
+      "Early": [
+        {
+          "root": "tsh",
+          "lift": 1.63,
+          "count": 33
+        },
+        {
+          "root": "ksh",
+          "lift": 1.5,
+          "count": 35
+        },
+        {
+          "root": "yte",
+          "lift": 1.47,
+          "count": 12
+        },
+        {
+          "root": "yke",
+          "lift": 1.41,
+          "count": 17
+        },
+        {
+          "root": "so",
+          "lift": 1.29,
+          "count": 27
+        }
+      ],
+      "Mid": [
+        {
+          "root": "kai",
+          "lift": 1.83,
+          "count": 8
+        },
+        {
+          "root": "ea",
+          "lift": 1.34,
+          "count": 21
+        },
+        {
+          "root": "ypch",
+          "lift": 1.29,
+          "count": 12
+        },
+        {
+          "root": "kee",
+          "lift": 1.25,
+          "count": 12
+        },
+        {
+          "root": "pch",
+          "lift": 1.23,
+          "count": 39
+        }
+      ],
+      "Late": [
+        {
+          "root": "am",
+          "lift": 2.57,
+          "count": 14
+        },
+        {
+          "root": "ar",
+          "lift": 1.81,
+          "count": 72
+        },
+        {
+          "root": "da",
+          "lift": 1.56,
+          "count": 161
+        },
+        {
+          "root": "s",
+          "lift": 1.5,
+          "count": 102
+        },
+        {
+          "root": "ta",
+          "lift": 1.5,
+          "count": 76
+        }
+      ]
+    },
+    "Balneo": {
+      "Early": [
+        {
+          "root": "so",
+          "lift": 1.94,
+          "count": 62
+        },
+        {
+          "root": "ksh",
+          "lift": 1.75,
+          "count": 14
+        },
+        {
+          "root": "tch",
+          "lift": 1.56,
+          "count": 35
+        },
+        {
+          "root": "sa",
+          "lift": 1.43,
+          "count": 63
+        },
+        {
+          "root": "sh",
+          "lift": 1.42,
+          "count": 117
+        }
+      ],
+      "Mid": [
+        {
+          "root": "keed",
+          "lift": 1.42,
+          "count": 7
+        },
+        {
+          "root": "ta",
+          "lift": 1.26,
+          "count": 80
+        },
+        {
+          "root": "ked",
+          "lift": 1.22,
+          "count": 6
+        },
+        {
+          "root": "yke",
+          "lift": 1.2,
+          "count": 7
+        },
+        {
+          "root": "ch",
+          "lift": 1.19,
+          "count": 89
+        }
+      ],
+      "Late": [
+        {
+          "root": "lt",
+          "lift": 2.48,
+          "count": 17
+        },
+        {
+          "root": "lo",
+          "lift": 2.15,
+          "count": 65
+        },
+        {
+          "root": "ar",
+          "lift": 2.09,
+          "count": 32
+        },
+        {
+          "root": "la",
+          "lift": 1.73,
+          "count": 20
+        },
+        {
+          "root": "ked",
+          "lift": 1.6,
+          "count": 8
+        }
+      ]
+    },
+    "Q20": {
+      "Early": [
+        {
+          "root": "so",
+          "lift": 2.22,
+          "count": 31
+        },
+        {
+          "root": "sa",
+          "lift": 1.91,
+          "count": 71
+        },
+        {
+          "root": "eeo",
+          "lift": 1.84,
+          "count": 46
+        },
+        {
+          "root": "ksh",
+          "lift": 1.78,
+          "count": 15
+        },
+        {
+          "root": "eod",
+          "lift": 1.65,
+          "count": 34
+        }
+      ],
+      "Mid": [
+        {
+          "root": "fch",
+          "lift": 1.63,
+          "count": 16
+        },
+        {
+          "root": "lkch",
+          "lift": 1.56,
+          "count": 22
+        },
+        {
+          "root": "ko",
+          "lift": 1.44,
+          "count": 27
+        },
+        {
+          "root": "keo",
+          "lift": 1.28,
+          "count": 11
+        },
+        {
+          "root": "kee",
+          "lift": 1.24,
+          "count": 35
+        }
+      ],
+      "Late": [
+        {
+          "root": "am",
+          "lift": 2.96,
+          "count": 28
+        },
+        {
+          "root": "air",
+          "lift": 2.15,
+          "count": 14
+        },
+        {
+          "root": "lt",
+          "lift": 2.11,
+          "count": 11
+        },
+        {
+          "root": "kar",
+          "lift": 1.84,
+          "count": 9
+        },
+        {
+          "root": "lo",
+          "lift": 1.81,
+          "count": 56
+        }
+      ]
+    }
+  }
+}
