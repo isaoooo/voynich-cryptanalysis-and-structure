@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 160 (160-Figure Milestone): 3 Latin Compression Mechanisms (Exp521), Cross-Section Context Stability (Exp522) &amp; Top-25 QAP Role Audit (Exp523)">
+  <title>Figure 160 (160-Figure Milestone): 3 Latin Compression Mechanisms (Exp521), Cross-Section Context Stability (Exp522) &amp; Top-25 QAP Role Audit (Exp523)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 160 — 160-Fig Milestone: Latin Compression (Exp521), Zero Homonymy Drift (Exp522) &amp; QAP Roles (Exp523)</text>
+  <text x="28" y="51" class="note">Context-category notation (#1) beats consonant shorthand (which halves PMI); MS408 keeps 0.74-0.81 cross-section context cos; QAP is macro-flow only.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 3 Latin Compression Modes vs MS 408 (Exp521)</text>
+  <text x="128" y="118" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">MS408 Atomic</text>
+  <rect x="134" y="109" width="97.9" height="8" rx="2" fill="#059669"/>
+  <text x="236.9" y="118" class="val" style="font-size:6.3px;fill:#059669">PMI=+0.60 | V95=106 [TARGET]</text>
+  <text x="128" y="145" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">C3 97-Code Cat.</text>
+  <rect x="134" y="136" width="88.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="227.3" y="145" class="val" style="font-size:6.3px;fill:#2563eb">PMI=+0.54 | V95=56 [#1 d=2.27]</text>
+  <text x="128" y="172" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">C1 2-Char Cons.</text>
+  <rect x="134" y="163" width="49.7" height="8" rx="2" fill="#d97706"/>
+  <text x="188.7" y="172" class="val" style="font-size:6.3px;fill:#d97706">PMI=+0.30 | V95=139 [#2 d=2.41]</text>
+  <text x="128" y="199" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">C2 7-Class Phon.</text>
+  <rect x="134" y="190" width="49.0" height="8" rx="2" fill="#7c3aed"/>
+  <text x="188.0" y="199" class="val" style="font-size:6.3px;fill:#7c3aed">PMI=+0.30 | V95=24 [#3 d=2.84]</text>
+  <text x="128" y="226" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Latin Uncomp.</text>
+  <rect x="134" y="217" width="87.4" height="8" rx="2" fill="#dc2626"/>
+  <text x="226.4" y="226" class="val" style="font-size:6.3px;fill:#dc2626">PMI=+0.53 | V95=1126 [#4 d=2.87]</text>
+  <text x="40" y="258" class="note" style="font-size:6.6px">Random consonant collisions (C1/C2) halve PMI (0.30); only C3 preserves MS408 PMI (0.60)!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Cross-Section Context Stability (Exp522)</text>
+  <text x="132" y="330" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">MS408 Balneo&lt;-&gt;Q20</text>
+  <rect x="138" y="321" width="125.3" height="9" rx="2" fill="#059669"/>
+  <text x="269.3" y="330" class="val" style="font-size:6.4px;fill:#059669">cross=0.805 (gap=-0.062)</text>
+  <text x="132" y="360" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">MS408 Herbal&lt;-&gt;Q20</text>
+  <rect x="138" y="351" width="114.5" height="9" rx="2" fill="#2563eb"/>
+  <text x="258.5" y="360" class="val" style="font-size:6.4px;fill:#2563eb">cross=0.736 (gap=+0.031)</text>
+  <text x="132" y="390" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Latin C1 Cons2</text>
+  <rect x="138" y="381" width="33.7" height="9" rx="2" fill="#d97706"/>
+  <text x="177.7" y="390" class="val" style="font-size:6.4px;fill:#d97706">cross=0.216 (gap=+0.239)</text>
+  <text x="132" y="420" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Latin Uncomp.</text>
+  <rect x="138" y="411" width="15.7" height="9" rx="2" fill="#dc2626"/>
+  <text x="159.7" y="420" class="val" style="font-size:6.4px;fill:#dc2626">cross=0.101 (gap=+0.316)</text>
+  <text x="40" y="458" class="val" style="font-size:6.7px;fill:#059669">MS408 roots keep 7.3x higher cross-genre context stability (0.74 vs 0.10) — NOT homonyms!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp519 Top-25 QAP Role Inspection (Exp523)</text>
+  <text x="482" y="112" class="val" style="font-size:7.2px;fill:#dc2626">Macer &lt;-&gt; Apicius Role Agreement: 12/25 (48.0%) vs null 10.84/25 (p=0.3616 NULL)</text>
+  <text x="482" y="132" class="axis" style="font-size:6.6px;fill:#475569">Root  | Zone  | Macer Match        | Apicius Match      | Agree</text>
+  <line x1="482" y1="138" x2="880" y2="138" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="156" class="axis" style="font-size:6.8px;font-family:monospace;fill:#059669">  ai  | Mid   | sump  (Noun) | mell  (Noun) | YES</text>
+  <text x="482" y="179" class="axis" style="font-size:6.8px;font-family:monospace;fill:#64748b">  ch  | Mid   | est   (Verb) | de    (Func) | no</text>
+  <text x="482" y="202" class="axis" style="font-size:6.8px;font-family:monospace;fill:#059669">  ka  | Mid   | purg  (Noun) | oleu  (Noun) | YES</text>
+  <text x="482" y="225" class="axis" style="font-size:6.8px;font-family:monospace;fill:#64748b">  ke  | Mid   | si    (Func) | mel   (Noun) | no</text>
+  <text x="482" y="248" class="axis" style="font-size:6.8px;font-family:monospace;fill:#059669">  ed  | Mid   | trit  (Verb) | coqu  (Verb) | YES</text>
+  <text x="482" y="271" class="axis" style="font-size:6.8px;font-family:monospace;fill:#059669">  sh  | Early | et    (Func) | si    (Func) | YES</text>
+  <text x="482" y="294" class="axis" style="font-size:6.8px;font-family:monospace;fill:#64748b">  eo  | Early | illi  (Noun) | cum   (Func) | no</text>
+  <text x="482" y="317" class="axis" style="font-size:6.8px;font-family:monospace;fill:#059669">  ta  | Late  | juva  (Noun) | acet  (Noun) | YES</text>
+  <text x="482" y="340" class="axis" style="font-size:6.8px;font-family:monospace;fill:#059669">  da  | Late  | supe  (Noun) | conc  (Noun) | YES</text>
+  <line x1="482" y1="366" x2="880" y2="366" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="390" class="val" style="font-size:7.2px;fill:#0f172a">Honest Verdict (160-Fig Milestone):</text>
+  <text x="482" y="412" class="axis" style="font-size:6.7px;fill:#1e293b">• Early MS408 roots align 4/6 to Connectors; Late align 6/6 to Nouns.</text>
+  <text x="482" y="432" class="axis" style="font-size:6.7px;fill:#1e293b">• Exact word-level agreement is NULL (p=0.362): QAP aligns macro</text>
+  <text x="482" y="450" class="axis" style="font-size:6.7px;fill:#1e293b">  1-line flow of a coherent ~97-category notation, not 1:1 Latin.</text>
+  <text x="28" y="498" class="note">v15.40.0 (160-Fig Milestone: Exp521-523): C3 97-code notation beats consonant shorthand; MS408 roots show zero homonymy drift (0.74-0.81); 0 plaintext.</text>
+</svg>

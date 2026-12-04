@@ -1,0 +1,58 @@
+{
+  "experiment": "Exp521",
+  "systems": {
+    "MS408_Atomic_Blocks": {
+      "vocab_total": 631,
+      "v95_units": 106,
+      "h1_bits": 6.045,
+      "top68_odd_even_pos_r": 0.8311,
+      "top25x25_odd_even_pmi_r": 0.5962
+    },
+    "Latin_Uncompressed_4CharStems": {
+      "vocab_total": 1819,
+      "v95_units": 1126,
+      "h1_bits": 9.292,
+      "top68_odd_even_pos_r": 0.8653,
+      "top25x25_odd_even_pmi_r": 0.5323
+    },
+    "C1_Latin_2Char_Consonant_Abbrev": {
+      "vocab_total": 251,
+      "v95_units": 139,
+      "h1_bits": 6.813,
+      "top68_odd_even_pos_r": 0.8143,
+      "top25x25_odd_even_pmi_r": 0.3027
+    },
+    "C2_Latin_7Class_Phonetic_Collapse": {
+      "vocab_total": 37,
+      "v95_units": 24,
+      "h1_bits": 4.489,
+      "top68_odd_even_pos_r": 0.8095,
+      "top25x25_odd_even_pmi_r": 0.298
+    },
+    "C3_Latin_97Code_Context_Notation": {
+      "vocab_total": 98,
+      "v95_units": 56,
+      "h1_bits": 4.954,
+      "top68_odd_even_pos_r": 0.9053,
+      "top25x25_odd_even_pmi_r": 0.5372
+    }
+  },
+  "ranked_closest_to_ms408": [
+    {
+      "mechanism": "C3_Latin_97Code_Context_Notation",
+      "dist_4d": 2.269
+    },
+    {
+      "mechanism": "C1_Latin_2Char_Consonant_Abbrev",
+      "dist_4d": 2.412
+    },
+    {
+      "mechanism": "C2_Latin_7Class_Phonetic_Collapse",
+      "dist_4d": 2.841
+    },
+    {
+      "mechanism": "Latin_Uncompressed_4CharStems",
+      "dist_4d": 2.868
+    }
+  ]
+}

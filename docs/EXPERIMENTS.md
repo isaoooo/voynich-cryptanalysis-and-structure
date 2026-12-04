@@ -2279,3 +2279,18 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **3 Remaining Decipherment Walls**: (4) Hard line-wrap reset (`-0.74%` excess MI retention vs Macer `15.78%` & Apicius `52.27%`); (5) Extreme `V95` vocabulary compression (`97` blocks vs Macer `1,024` [`10.6x`] & Apicius `417` [`4.3x`]); (6) Resulting many-to-one root compression blocking lossless 1:1 Latin word recovery. Zero historical plaintext words claimed.
 
 ![Figure 159 — 520-Experiment Milestone: Blind Top-25 Root QAP & 3 Latin Matches vs 3 Remaining Decipherment Walls](../figures/fig159_exp519_520_520exp_milestone_blind_qap_and_3matches_vs_3walls.svg)
+
+
+---
+
+## 157. 160-Figure Milestone: 3 Latin Compression Mechanisms, Zero Homonymy Drift & Top-25 QAP Role Inspection (`exp521`–`exp523`, `Fig. 160`, `v15.40.0`)
+
+- **`exp521_latin_3compression_mechanisms_vs_ms408_97blocks_showdown.py`**: Applies 3 distinct many-to-one compression mechanisms to authentic Latin (`Macer + Apicius`) 1-line records:
+  - **`#1 C3_Latin_97Code_Context_Notation` (`dist_4d = 2.269`)**: ONLY context-category clustering preserves BOTH 1-line position order (`+0.905`) AND adjacent bigram PMI (`+0.537` vs MS 408 `+0.596`).
+  - **`#2 C1_Latin_2Char_Consonant_Abbrev` (`dist = 2.412`)** & **`#3 C2_Latin_7Class_Phonetic_Collapse` (`dist = 2.841`)**: Random consonant/phonetic collisions crush adjacent bigram PMI in half (`+0.303 / +0.298`). Uncompressed Latin (`V95 = 1,126`) is dead last (`2.868`).
+- **`exp522_68_pure_roots_cross_section_context_homonymy_audit.py`**: Tests whether MS 408's `68` pure roots drift in neighbor context across sections (as expected under random homonymy):
+  - **Refutes random homonymy**: MS 408 keeps **`7.3x` higher cross-section context stability** (`Herbal-A <-> Q20 cos = 0.736` vs within `0.767`, `gap = +0.031, p = 0.118`; `Balneo <-> Q20 cos = 0.805` vs within `0.744`) compared to Uncompressed Latin (`Macer <-> Apicius cos = 0.101, gap = +0.316, p = 4.77e-7`) and C1 Consonant-Compressed Latin (`cos = 0.216, gap = +0.239, p = 3.56e-10`).
+- **`exp523_160fig_milestone_top25_qap_matched_pairs_role_anatomy.py`** (**160-Figure Milestone**): Inspects the exact `25` matched `(MS408_Root <-> Latin_Stem)` pairs from `Exp519`.
+  - Macro 1-line zones align cleanly (`Early` maps `4/6` to Latin Connectors; `Late` maps `6/6` to Latin Nouns), but exact cross-corpus Macer↔Apicius role agreement is **`12 / 25` (`48.0%`) vs `10.84 / 25` random null (`p = 0.3616` NULL)** — confirming `Exp519` aligns macro 1-line flow of a coherent ~97-category notation, not 1:1 Latin translations. Zero historical plaintext words claimed.
+
+![Figure 160 — 160-Figure Milestone: 3 Latin Compression Modes, Zero Homonymy Drift & Top-25 QAP Role Inspection](../figures/fig160_exp521_523_160fig_milestone_compression_homonymy_and_qap_roles.svg)

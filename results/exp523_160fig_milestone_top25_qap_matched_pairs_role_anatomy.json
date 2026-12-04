@@ -1,0 +1,278 @@
+{
+  "experiment": "Exp523",
+  "milestone": "160-Figure Milestone",
+  "n_top_roots": 25,
+  "cross_corpus_role_agreement": {
+    "obs_exact_role_matches_of_25": 12,
+    "obs_match_pct": 48.0,
+    "null_mean_matches_of_25": 10.84,
+    "perm_p_1000x": 0.3616
+  },
+  "macer_role_counts_by_ms408_zone": {
+    "Mid": {
+      "Noun_Substance": 7,
+      "Verb_Action": 4,
+      "Function_Connector": 2
+    },
+    "Early": {
+      "Function_Connector": 4,
+      "Noun_Substance": 2
+    },
+    "Late": {
+      "Noun_Substance": 6
+    }
+  },
+  "top25_matched_pairs_table": [
+    {
+      "ms408_root": "ai",
+      "ms408_mean_pos": 0.513,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "sump",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "mell",
+      "apicius_role": "Noun_Substance",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "ch",
+      "ms408_mean_pos": 0.467,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "est",
+      "macer_role": "Verb_Action",
+      "apicius_matched_stem": "de",
+      "apicius_role": "Function_Connector",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "ka",
+      "ms408_mean_pos": 0.528,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "purg",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "oleu",
+      "apicius_role": "Noun_Substance",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "ke",
+      "ms408_mean_pos": 0.469,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "si",
+      "macer_role": "Function_Connector",
+      "apicius_matched_stem": "mel",
+      "apicius_role": "Noun_Substance",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "ed",
+      "ms408_mean_pos": 0.499,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "trit",
+      "macer_role": "Verb_Action",
+      "apicius_matched_stem": "coqu",
+      "apicius_role": "Verb_Action",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "sh",
+      "ms408_mean_pos": 0.374,
+      "ms408_zone": "Early",
+      "macer_matched_stem": "et",
+      "macer_role": "Function_Connector",
+      "apicius_matched_stem": "si",
+      "apicius_role": "Function_Connector",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "eo",
+      "ms408_mean_pos": 0.42,
+      "ms408_zone": "Early",
+      "macer_matched_stem": "illi",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "cum",
+      "apicius_role": "Function_Connector",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "ta",
+      "ms408_mean_pos": 0.602,
+      "ms408_zone": "Late",
+      "macer_matched_stem": "juva",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "acet",
+      "apicius_role": "Noun_Substance",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "da",
+      "ms408_mean_pos": 0.607,
+      "ms408_zone": "Late",
+      "macer_matched_stem": "supe",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "conc",
+      "apicius_role": "Noun_Substance",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "ee",
+      "ms408_mean_pos": 0.439,
+      "ms408_zone": "Early",
+      "macer_matched_stem": "vel",
+      "macer_role": "Function_Connector",
+      "apicius_matched_stem": "cumi",
+      "apicius_role": "Noun_Substance",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "te",
+      "ms408_mean_pos": 0.522,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "prae",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "vel",
+      "apicius_role": "Function_Connector",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "kch",
+      "ms408_mean_pos": 0.452,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "dicu",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "ut",
+      "apicius_role": "Function_Connector",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "tch",
+      "ms408_mean_pos": 0.418,
+      "ms408_zone": "Early",
+      "macer_matched_stem": "in",
+      "macer_role": "Function_Connector",
+      "apicius_matched_stem": "sale",
+      "apicius_role": "Noun_Substance",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "ar",
+      "ms408_mean_pos": 0.64,
+      "ms408_zone": "Late",
+      "macer_matched_stem": "dolo",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "infe",
+      "apicius_role": "Noun_Substance",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "lk",
+      "ms408_mean_pos": 0.572,
+      "ms408_zone": "Late",
+      "macer_matched_stem": "ejus",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "oleo",
+      "apicius_role": "Noun_Substance",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "s",
+      "ms408_mean_pos": 0.578,
+      "ms408_zone": "Late",
+      "macer_matched_stem": "prod",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "mitt",
+      "apicius_role": "Verb_Action",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "or",
+      "ms408_mean_pos": 0.514,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "vino",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "ligu",
+      "apicius_role": "Noun_Substance",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "od",
+      "ms408_mean_pos": 0.534,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "sic",
+      "macer_role": "Function_Connector",
+      "apicius_matched_stem": "in",
+      "apicius_role": "Function_Connector",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "pch",
+      "ms408_mean_pos": 0.467,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "cura",
+      "macer_role": "Verb_Action",
+      "apicius_matched_stem": "et",
+      "apicius_role": "Function_Connector",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "ko",
+      "ms408_mean_pos": 0.494,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "medi",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "diu",
+      "apicius_role": "Noun_Substance",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "to",
+      "ms408_mean_pos": 0.444,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "dici",
+      "macer_role": "Verb_Action",
+      "apicius_matched_stem": "elix",
+      "apicius_role": "Noun_Substance",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "sa",
+      "ms408_mean_pos": 0.404,
+      "ms408_zone": "Early",
+      "macer_matched_stem": "cum",
+      "macer_role": "Function_Connector",
+      "apicius_matched_stem": "pipe",
+      "apicius_role": "Noun_Substance",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "lo",
+      "ms408_mean_pos": 0.648,
+      "ms408_zone": "Late",
+      "macer_matched_stem": "saep",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "faci",
+      "apicius_role": "Verb_Action",
+      "role_agree": false
+    },
+    {
+      "ms408_root": "lke",
+      "ms408_mean_pos": 0.43,
+      "ms408_zone": "Early",
+      "macer_matched_stem": "succ",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "liqu",
+      "apicius_role": "Noun_Substance",
+      "role_agree": true
+    },
+    {
+      "ms408_root": "yk",
+      "ms408_mean_pos": 0.492,
+      "ms408_zone": "Mid",
+      "macer_matched_stem": "herb",
+      "macer_role": "Noun_Substance",
+      "apicius_matched_stem": "ex",
+      "apicius_role": "Function_Connector",
+      "role_agree": false
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

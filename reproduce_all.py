@@ -536,6 +536,9 @@ from exp517_pure_68roots_vs_pharma_and_zodiac_diagram_labels_alignment import ru
 from exp518_pure_68roots_inline_grammar_vs_latin_italian_and_chinese_prose import run_exp518
 from exp519_pure_top25_roots_vs_latin_macer_apicius_direct_qap_attack import run_exp519
 from exp520_520exp_milestone_3layer_atomic_grammar_vs_latin_morphology_wall import run_exp520
+from exp521_latin_3compression_mechanisms_vs_ms408_97blocks_showdown import run_exp521
+from exp522_68_pure_roots_cross_section_context_homonymy_audit import run_exp522
+from exp523_160fig_milestone_top25_qap_matched_pairs_role_anatomy import run_exp523
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -545,7 +548,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.39.0 — 520 Experiments, 159 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.40.0 — 523 Experiments, 160 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1083,6 +1086,9 @@ def main():
     r518 = run_exp518()
     r519 = run_exp519()
     r520 = run_exp520()
+    r521 = run_exp521()
+    r522 = run_exp522()
+    r523 = run_exp523()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1099,7 +1105,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.39.0",
+        "version": "15.40.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1800,6 +1806,11 @@ def main():
             "exp519_apicius_zeropos_qap_z": r519["AttackB_MS408_vs_Apicius_ZeroPos"]["blind_even_pmi_z"],
             "exp519_vitruvius_negctrl_z": r519["NegCtrl_MS408_vs_Vitruvius_PosAnchored"]["blind_even_pmi_z"],
             "exp520_v95_macer_over_ms408_ratio": r520["six_gate_scorecard"][4]["ratio_latin_over_ms408"],
+            "exp521_best_compression_dist4d": r521["ranked_closest_to_ms408"][0]["dist_4d"],
+            "exp521_cons2_pmi_r": r521["systems"]["C1_Latin_2Char_Consonant_Abbrev"]["top25x25_odd_even_pmi_r"],
+            "exp522_ms408_herbal_q20_cross_cos": r522["MS408_HerbalA_vs_Q20"]["mean_cross_cos"],
+            "exp522_latin_uncomp_cross_cos": r522["Latin_Uncompressed_Macer_vs_Apicius"]["mean_cross_cos"],
+            "exp523_macer_apicius_role_agree_p": r523["cross_corpus_role_agreement"]["perm_p_1000x"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,0 +1,367 @@
+{
+  "experiment": "Exp522",
+  "MS408_HerbalA_vs_Q20": {
+    "n_shared_units": 35,
+    "mean_within_cos": 0.7667,
+    "mean_cross_cos": 0.7359,
+    "mean_homonymy_gap": 0.0308,
+    "wilcoxon_p_gap_gt_0": 0.11776,
+    "top5_most_drifting": [
+      {
+        "unit": "ksh",
+        "count_A": 55,
+        "count_B": 23,
+        "within_reliability_cos": 0.7377,
+        "cross_domain_cos": 0.4708,
+        "homonymy_gap": 0.2669
+      },
+      {
+        "unit": "eee",
+        "count_A": 14,
+        "count_B": 13,
+        "within_reliability_cos": 0.5748,
+        "cross_domain_cos": 0.3499,
+        "homonymy_gap": 0.2248
+      },
+      {
+        "unit": "te",
+        "count_A": 47,
+        "count_B": 361,
+        "within_reliability_cos": 0.7956,
+        "cross_domain_cos": 0.594,
+        "homonymy_gap": 0.2016
+      },
+      {
+        "unit": "ta",
+        "count_A": 92,
+        "count_B": 469,
+        "within_reliability_cos": 0.9163,
+        "cross_domain_cos": 0.7494,
+        "homonymy_gap": 0.1668
+      },
+      {
+        "unit": "ke",
+        "count_A": 121,
+        "count_B": 761,
+        "within_reliability_cos": 0.8893,
+        "cross_domain_cos": 0.7357,
+        "homonymy_gap": 0.1536
+      }
+    ],
+    "top5_most_stable": [
+      {
+        "unit": "keeo",
+        "count_A": 15,
+        "count_B": 59,
+        "within_reliability_cos": 0.4077,
+        "cross_domain_cos": 0.7945,
+        "homonymy_gap": -0.3868
+      },
+      {
+        "unit": "fch",
+        "count_A": 21,
+        "count_B": 32,
+        "within_reliability_cos": 0.5046,
+        "cross_domain_cos": 0.6989,
+        "homonymy_gap": -0.1943
+      },
+      {
+        "unit": "kee",
+        "count_A": 24,
+        "count_B": 92,
+        "within_reliability_cos": 0.5098,
+        "cross_domain_cos": 0.6962,
+        "homonymy_gap": -0.1864
+      },
+      {
+        "unit": "aii",
+        "count_A": 25,
+        "count_B": 29,
+        "within_reliability_cos": 0.587,
+        "cross_domain_cos": 0.7673,
+        "homonymy_gap": -0.1804
+      },
+      {
+        "unit": "so",
+        "count_A": 62,
+        "count_B": 38,
+        "within_reliability_cos": 0.525,
+        "cross_domain_cos": 0.6717,
+        "homonymy_gap": -0.1467
+      }
+    ]
+  },
+  "MS408_Balneo_vs_Q20": {
+    "n_shared_units": 39,
+    "mean_within_cos": 0.7436,
+    "mean_cross_cos": 0.8055,
+    "mean_homonymy_gap": -0.0619,
+    "wilcoxon_p_gap_gt_0": 0.00336,
+    "top5_most_drifting": [
+      {
+        "unit": "sa",
+        "count_A": 116,
+        "count_B": 101,
+        "within_reliability_cos": 0.8636,
+        "cross_domain_cos": 0.8067,
+        "homonymy_gap": 0.0569
+      },
+      {
+        "unit": "ii",
+        "count_A": 12,
+        "count_B": 24,
+        "within_reliability_cos": 0.6203,
+        "cross_domain_cos": 0.5646,
+        "homonymy_gap": 0.0557
+      },
+      {
+        "unit": "ked",
+        "count_A": 16,
+        "count_B": 33,
+        "within_reliability_cos": 0.5209,
+        "cross_domain_cos": 0.4664,
+        "homonymy_gap": 0.0545
+      },
+      {
+        "unit": "ta",
+        "count_A": 206,
+        "count_B": 469,
+        "within_reliability_cos": 0.9382,
+        "cross_domain_cos": 0.9007,
+        "homonymy_gap": 0.0374
+      },
+      {
+        "unit": "fch",
+        "count_A": 13,
+        "count_B": 32,
+        "within_reliability_cos": 0.6176,
+        "cross_domain_cos": 0.5816,
+        "homonymy_gap": 0.036
+      }
+    ],
+    "top5_most_stable": [
+      {
+        "unit": "lt",
+        "count_A": 22,
+        "count_B": 16,
+        "within_reliability_cos": 0.2268,
+        "cross_domain_cos": 0.6018,
+        "homonymy_gap": -0.375
+      },
+      {
+        "unit": "kee",
+        "count_A": 19,
+        "count_B": 92,
+        "within_reliability_cos": 0.603,
+        "cross_domain_cos": 0.8688,
+        "homonymy_gap": -0.2658
+      },
+      {
+        "unit": "yt",
+        "count_A": 28,
+        "count_B": 27,
+        "within_reliability_cos": 0.4724,
+        "cross_domain_cos": 0.7314,
+        "homonymy_gap": -0.259
+      },
+      {
+        "unit": "ted",
+        "count_A": 12,
+        "count_B": 37,
+        "within_reliability_cos": 0.4482,
+        "cross_domain_cos": 0.6998,
+        "homonymy_gap": -0.2517
+      },
+      {
+        "unit": "yk",
+        "count_A": 27,
+        "count_B": 32,
+        "within_reliability_cos": 0.5937,
+        "cross_domain_cos": 0.8443,
+        "homonymy_gap": -0.2506
+      }
+    ]
+  },
+  "Latin_Uncompressed_Macer_vs_Apicius": {
+    "n_shared_units": 22,
+    "mean_within_cos": 0.4172,
+    "mean_cross_cos": 0.1008,
+    "mean_homonymy_gap": 0.3163,
+    "wilcoxon_p_gap_gt_0": 4.768e-07,
+    "top5_most_drifting": [
+      {
+        "unit": "cum",
+        "count_A": 292,
+        "count_B": 31,
+        "within_reliability_cos": 0.5584,
+        "cross_domain_cos": 0.0611,
+        "homonymy_gap": 0.4974
+      },
+      {
+        "unit": "vel",
+        "count_A": 86,
+        "count_B": 12,
+        "within_reliability_cos": 0.4756,
+        "cross_domain_cos": 0.0187,
+        "homonymy_gap": 0.4569
+      },
+      {
+        "unit": "sale",
+        "count_A": 17,
+        "count_B": 12,
+        "within_reliability_cos": 0.4651,
+        "cross_domain_cos": 0.0122,
+        "homonymy_gap": 0.4529
+      },
+      {
+        "unit": "sicc",
+        "count_A": 77,
+        "count_B": 8,
+        "within_reliability_cos": 0.4885,
+        "cross_domain_cos": 0.0414,
+        "homonymy_gap": 0.4471
+      },
+      {
+        "unit": "modi",
+        "count_A": 30,
+        "count_B": 10,
+        "within_reliability_cos": 0.4504,
+        "cross_domain_cos": 0.0071,
+        "homonymy_gap": 0.4432
+      }
+    ],
+    "top5_most_stable": [
+      {
+        "unit": "acet",
+        "count_A": 53,
+        "count_B": 28,
+        "within_reliability_cos": 0.6621,
+        "cross_domain_cos": 0.5882,
+        "homonymy_gap": 0.0739
+      },
+      {
+        "unit": "comp",
+        "count_A": 36,
+        "count_B": 8,
+        "within_reliability_cos": 0.1354,
+        "cross_domain_cos": 0.0,
+        "homonymy_gap": 0.1354
+      },
+      {
+        "unit": "sic",
+        "count_A": 127,
+        "count_B": 10,
+        "within_reliability_cos": 0.654,
+        "cross_domain_cos": 0.5056,
+        "homonymy_gap": 0.1484
+      },
+      {
+        "unit": "pipe",
+        "count_A": 12,
+        "count_B": 45,
+        "within_reliability_cos": 0.2936,
+        "cross_domain_cos": 0.1086,
+        "homonymy_gap": 0.185
+      },
+      {
+        "unit": "faci",
+        "count_A": 26,
+        "count_B": 18,
+        "within_reliability_cos": 0.3,
+        "cross_domain_cos": 0.0848,
+        "homonymy_gap": 0.2152
+      }
+    ]
+  },
+  "Latin_C1_Cons2_Macer_vs_Apicius": {
+    "n_shared_units": 53,
+    "mean_within_cos": 0.4554,
+    "mean_cross_cos": 0.2165,
+    "mean_homonymy_gap": 0.2389,
+    "wilcoxon_p_gap_gt_0": 3.559e-10,
+    "top5_most_drifting": [
+      {
+        "unit": "sp",
+        "count_A": 295,
+        "count_B": 29,
+        "within_reliability_cos": 0.7559,
+        "cross_domain_cos": 0.2231,
+        "homonymy_gap": 0.5328
+      },
+      {
+        "unit": "vn",
+        "count_A": 254,
+        "count_B": 12,
+        "within_reliability_cos": 0.5732,
+        "cross_domain_cos": 0.052,
+        "homonymy_gap": 0.5212
+      },
+      {
+        "unit": "d",
+        "count_A": 80,
+        "count_B": 33,
+        "within_reliability_cos": 0.6244,
+        "cross_domain_cos": 0.1053,
+        "homonymy_gap": 0.5191
+      },
+      {
+        "unit": "dr",
+        "count_A": 72,
+        "count_B": 12,
+        "within_reliability_cos": 0.5552,
+        "cross_domain_cos": 0.0432,
+        "homonymy_gap": 0.512
+      },
+      {
+        "unit": "cm",
+        "count_A": 392,
+        "count_B": 63,
+        "within_reliability_cos": 0.6675,
+        "cross_domain_cos": 0.1693,
+        "homonymy_gap": 0.4982
+      }
+    ],
+    "top5_most_stable": [
+      {
+        "unit": "lb",
+        "count_A": 35,
+        "count_B": 11,
+        "within_reliability_cos": 0.1235,
+        "cross_domain_cos": 0.204,
+        "homonymy_gap": -0.0804
+      },
+      {
+        "unit": "lx",
+        "count_A": 27,
+        "count_B": 15,
+        "within_reliability_cos": 0.2586,
+        "cross_domain_cos": 0.257,
+        "homonymy_gap": 0.0015
+      },
+      {
+        "unit": "lq",
+        "count_A": 13,
+        "count_B": 47,
+        "within_reliability_cos": 0.2052,
+        "cross_domain_cos": 0.1976,
+        "homonymy_gap": 0.0076
+      },
+      {
+        "unit": "cr",
+        "count_A": 269,
+        "count_B": 27,
+        "within_reliability_cos": 0.4984,
+        "cross_domain_cos": 0.4521,
+        "homonymy_gap": 0.0463
+      },
+      {
+        "unit": "mt",
+        "count_A": 47,
+        "count_B": 14,
+        "within_reliability_cos": 0.2268,
+        "cross_domain_cos": 0.1605,
+        "homonymy_gap": 0.0663
+      }
+    ]
+  }
+}

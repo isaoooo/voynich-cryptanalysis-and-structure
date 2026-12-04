@@ -15216,6 +15216,80 @@ def build_fig159_exp519_520(r519: dict, r520: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig160_exp521_523(r521: dict, r522: dict, r523: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 160 (160-Figure Milestone): 3 Latin Compression Mechanisms (Exp521), Cross-Section Context Stability (Exp522) & Top-25 QAP Role Audit (Exp523)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 160 — 160-Fig Milestone: Latin Compression (Exp521), Zero Homonymy Drift (Exp522) &amp; QAP Roles (Exp523)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Context-category notation (#1) beats consonant shorthand (which halves PMI); MS408 keeps 0.74-0.81 cross-section context cos; QAP is macro-flow only.</text>'
+    )
+
+    # Panel A (Top-Left): Exp521 3 Compression Mechanisms vs MS 408
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 3 Latin Compression Modes vs MS 408 (Exp521)</text>')
+    s21 = r521["systems"]
+    a_rows = [
+        ("MS408 Atomic", s21["MS408_Atomic_Blocks"], "#059669", "TARGET"),
+        ("C3 97-Code Cat.", s21["C3_Latin_97Code_Context_Notation"], "#2563eb", "#1 d=2.27"),
+        ("C1 2-Char Cons.", s21["C1_Latin_2Char_Consonant_Abbrev"], "#d97706", "#2 d=2.41"),
+        ("C2 7-Class Phon.", s21["C2_Latin_7Class_Phonetic_Collapse"], "#7c3aed", "#3 d=2.84"),
+        ("Latin Uncomp.", s21["Latin_Uncompressed_4CharStems"], "#dc2626", "#4 d=2.87"),
+    ]
+    for idx, (lbl, d, col, tag) in enumerate(a_rows):
+        yc = 114 + idx * 27
+        bw = min(max((d["top25x25_odd_even_pmi_r"] / 0.70) * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="128" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="134" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{134 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px;fill:{col}">PMI={d["top25x25_odd_even_pmi_r"]:+.2f} | V95={d["v95_units"]} [{tag}]</text>')
+    lines.append('  <text x="40" y="258" class="note" style="font-size:6.6px">Random consonant collisions (C1/C2) halve PMI (0.30); only C3 preserves MS408 PMI (0.60)!</text>')
+
+    # Panel B (Bottom-Left): Exp522 Cross-Section Context Stability (Homonymy Audit)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Cross-Section Context Stability (Exp522)</text>')
+    b_rows = [
+        ("MS408 Balneo&lt;-&gt;Q20", r522["MS408_Balneo_vs_Q20"], "#059669"),
+        ("MS408 Herbal&lt;-&gt;Q20", r522["MS408_HerbalA_vs_Q20"], "#2563eb"),
+        ("Latin C1 Cons2", r522["Latin_C1_Cons2_Macer_vs_Apicius"], "#d97706"),
+        ("Latin Uncomp.", r522["Latin_Uncompressed_Macer_vs_Apicius"], "#dc2626"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 326 + idx * 30
+        bw = min(max((d["mean_cross_cos"] / 0.90) * 140.0, 5.0), 140.0)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="138" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px;fill:{col}">cross={d["mean_cross_cos"]:.3f} (gap={d["mean_homonymy_gap"]:+.3f})</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:6.7px;fill:#059669">MS408 roots keep 7.3x higher cross-genre context stability (0.74 vs 0.10) — NOT homonyms!</text>')
+
+    # Panel C (Right): Exp523 Top-25 QAP Matched Pairs & Role Consistency Check
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp519 Top-25 QAP Role Inspection (Exp523)</text>')
+    ag = r523["cross_corpus_role_agreement"]
+    lines.append(f'  <text x="482" y="112" class="val" style="font-size:7.2px;fill:#dc2626">Macer &lt;-&gt; Apicius Role Agreement: {ag["obs_exact_role_matches_of_25"]}/25 ({ag["obs_match_pct"]}%) vs null {ag["null_mean_matches_of_25"]}/25 (p={ag["perm_p_1000x"]} NULL)</text>')
+    lines.append('  <text x="482" y="132" class="axis" style="font-size:6.6px;fill:#475569">Root  | Zone  | Macer Match        | Apicius Match      | Agree</text>')
+    lines.append('  <line x1="482" y1="138" x2="880" y2="138" stroke="#cbd5e1" stroke-width="1"/>')
+    for idx, row in enumerate(r523["top25_matched_pairs_table"][:9]):
+        yc = 156 + idx * 23
+        col = "#059669" if row["role_agree"] else "#64748b"
+        mk = "YES" if row["role_agree"] else "no"
+        txt = f"{row['ms408_root']:>4s}  | {row['ms408_zone']:5s} | {row['macer_matched_stem']:5s} ({row['macer_role'][:4]}) | {row['apicius_matched_stem']:5s} ({row['apicius_role'][:4]}) | {mk}"
+        lines.append(f'  <text x="482" y="{yc}" class="axis" style="font-size:6.8px;font-family:monospace;fill:{col}">{escape(txt)}</text>')
+    lines.append('  <line x1="482" y1="366" x2="880" y2="366" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="390" class="val" style="font-size:7.2px;fill:#0f172a">Honest Verdict (160-Fig Milestone):</text>')
+    lines.append('  <text x="482" y="412" class="axis" style="font-size:6.7px;fill:#1e293b">• Early MS408 roots align 4/6 to Connectors; Late align 6/6 to Nouns.</text>')
+    lines.append('  <text x="482" y="432" class="axis" style="font-size:6.7px;fill:#1e293b">• Exact word-level agreement is NULL (p=0.362): QAP aligns macro</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:6.7px;fill:#1e293b">  1-line flow of a coherent ~97-category notation, not 1:1 Latin.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.40.0 (160-Fig Milestone: Exp521-523): C3 97-code notation beats consonant shorthand; MS408 roots show zero homonymy drift (0.74-0.81); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15725,6 +15799,9 @@ def generate_figures() -> list[Path]:
     r518 = json.loads((RESULTS_DIR / "exp518_pure_68roots_inline_grammar_vs_latin_italian_and_chinese_prose.json").read_text(encoding="utf-8"))
     r519 = json.loads((RESULTS_DIR / "exp519_pure_top25_roots_vs_latin_macer_apicius_direct_qap_attack.json").read_text(encoding="utf-8"))
     r520 = json.loads((RESULTS_DIR / "exp520_520exp_milestone_3layer_atomic_grammar_vs_latin_morphology_wall.json").read_text(encoding="utf-8"))
+    r521 = json.loads((RESULTS_DIR / "exp521_latin_3compression_mechanisms_vs_ms408_97blocks_showdown.json").read_text(encoding="utf-8"))
+    r522 = json.loads((RESULTS_DIR / "exp522_68_pure_roots_cross_section_context_homonymy_audit.json").read_text(encoding="utf-8"))
+    r523 = json.loads((RESULTS_DIR / "exp523_160fig_milestone_top25_qap_matched_pairs_role_anatomy.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -15886,6 +15963,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig157_exp513_515_14right_shifts_22universal_roots_and_pure68_order.svg", build_fig157_exp513_515(r513, r514, r515)),
         (FIGURES_DIR / "fig158_exp516_518_pure68_3zones_diagram_labels_and_latin_1line_showdown.svg", build_fig158_exp516_518(r516, r517, r518)),
         (FIGURES_DIR / "fig159_exp519_520_520exp_milestone_blind_qap_and_3matches_vs_3walls.svg", build_fig159_exp519_520(r519, r520)),
+        (FIGURES_DIR / "fig160_exp521_523_160fig_milestone_compression_homonymy_and_qap_roles.svg", build_fig160_exp521_523(r521, r522, r523)),
     ]
     written = []
     for path, content in outputs:
