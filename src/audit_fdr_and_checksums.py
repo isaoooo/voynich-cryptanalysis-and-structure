@@ -469,6 +469,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r513 = load("exp513_14_right_core_blocks_paired_shift_and_selectivity_atlas.json")
     r514 = load("exp514_22_codex_universal_roots_function_word_vs_content_audit.json")
     r515 = load("exp515_pure_68roots_inline_order_and_section_skeleton_grammar.json")
+    r516 = load("exp516_pure_68roots_3zone_partition_and_within_line_repeat_audit.json")
+    r517 = load("exp517_pure_68roots_vs_pharma_and_zodiac_diagram_labels_alignment.json")
+    r518 = load("exp518_pure_68roots_inline_grammar_vs_latin_italian_and_chinese_prose.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1313,6 +1316,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp514_22univ_fano_odd_even_spearman", "positive_claim", float(r514["blind_odd_even_universal22_replication"]["fano_burstiness_p"])),
         ("exp515_pure68_roots_line_pos_odd_even_spearman", "positive_claim", float(r515["blind_odd_even_pure68_line_pos"]["p_value"])),
         ("exp515_pure68_inline_bigram_pmi_odd_even_spearman", "positive_claim", float(r515["pure68_inline_bigram_syntax"]["top25x25_pmi_odd_even_p"])),
+        ("exp516_pure68_within_line_adj_repeat_perm", "positive_claim", float(r516["within_line_same_root_repeats"]["perm_p_two_sided_300x"])),
+        ("exp517_pure68_pooled_4label_prose_pos_null_check", "null_result", float(r517["pooled_all_4_label_classes"]["prose_pos_vs_label_enrichment_p"])),
+        ("exp518_ms408_pure68_odd_even_pos_spearman", "positive_claim", float(r518["systems"]["MS408_Pure68_Roots"]["odd_even_pos_p"])),
+        ("exp518_latin_macer_top68_odd_even_pos_spearman", "positive_claim", float(r518["systems"]["Latin_Macer_1Line_Verse_Top68"]["odd_even_pos_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

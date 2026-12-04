@@ -2247,3 +2247,19 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Even wrapper-free, the `68` pure roots retain **strong blind-replicated inline position order (`Odd→Even r = +0.8062, p = 1.10e-16`; `Balneo vs Q20 r = +0.716`, `Herbal-A vs Q20 r = +0.537`)**, significant adjacent root-to-root excess MI (`+0.0563b, p = 0.0050`), and blind-replicated `25 × 25` transition PMI (`Odd→Even r = +0.4737, p = 2.78e-36`). Zero historical plaintext words claimed.
 
 ![Figure 157 — 14 Right-Core Push-Late Shifts, 22 Universal Roots Burstiness & Pure 68-Root Inline Grammar](../figures/fig157_exp513_515_14right_shifts_22universal_roots_and_pure68_order.svg)
+
+
+---
+
+## 155. Pure 68-Root 3-Zones, 4-Class Diagram Label Alignment & Historical 1-Line Grammar Showdown (`exp516`–`exp518`, `Fig. 158`, `v15.38.0`)
+
+- **`exp516_pure_68roots_3zone_partition_and_within_line_repeat_audit.py`**: Partitions the `68` pure standalone roots into `25` Early (`sh, eo, ee, tch, sa, lke`), `30` Mid (`ai, ch, ka, ke, ed, te`), and `13` Late (`ta, da, ar, lk, s, lo`) with **`75.0%` exact Blind Odd→Even 3-zone agreement**. When the same pure root repeats inside one line, it shows a slight **adjacent `d = 1` echo attraction (`36.73%` vs `33.81%` null, `1.086x, p = 0.0066`)**.
+- **`exp517_pure_68roots_vs_pharma_and_zodiac_diagram_labels_alignment.py`**: Aligns all 4 physical diagram label classes (`Pharma_Lf`, `Pharma_Lc`, `Zodiac_Lz`, `Balneo_Ln`) against the `68` pure prose roots.
+  - All 4 classes draw **`64.4%–68.8%`** of their tokens from the exact `68` prose roots, sitting slightly mid/late in prose (`0.515–0.534` vs `0.460–0.484` absent) with **no Early-zone bias (`pooled r = +0.1936, p = 0.114` null)**.
+- **`exp518_pure_68roots_inline_grammar_vs_latin_italian_and_chinese_prose.py`**: Benchmarks MS 408's wrapper-stripped pure `68`-root stream against `Top-68` roots of 4 authentic historical corpora on matched 1-line records:
+  - **`MS408_Pure68_Roots`**: `pos_std = 0.118, OE_pos_r = +0.830, exMI = +0.061b, PMI_r = +0.560`.
+  - **`#1 Latin_Macer_1Line_Verse_Top68` (`dist_4d = 1.175`)**: `pos_std = 0.169, OE_pos_r = +0.897, exMI = +0.281b, PMI_r = +0.542`.
+  - **`#2 Latin_Apicius_1Line_Recipe_Top68` (`dist_4d = 1.376`)**: `pos_std = 0.197, OE_pos_r = +0.744, exMI = +0.153b, PMI_r = +0.552`.
+  - Far closer than `#3 Old_Italian_Wrapped_Top68` (`3.101`, `OE_pos_r = -0.123`) and `#4 Chinese_Shennong_1Line_Herbal_Top68` (`4.236`, `OE_pos_r = +0.203`). Zero historical plaintext words claimed.
+
+![Figure 158 — Pure 68-Root 3-Zones, 4-Class Diagram Labels & Historical 1-Line Showdown](../figures/fig158_exp516_518_pure68_3zones_diagram_labels_and_latin_1line_showdown.svg)

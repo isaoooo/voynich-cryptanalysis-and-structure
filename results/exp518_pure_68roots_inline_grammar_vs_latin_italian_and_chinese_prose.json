@@ -1,0 +1,73 @@
+{
+  "experiment": "Exp518",
+  "systems": {
+    "MS408_Pure68_Roots": {
+      "n_lines_used": 4035,
+      "n_even_bigrams": 10629,
+      "pos_std_68roots": 0.1184,
+      "odd_even_pos_r": 0.8301,
+      "odd_even_pos_p": 2.138e-18,
+      "inline_excess_mi_bits": 0.0614,
+      "top25x25_pmi_odd_even_r": 0.56,
+      "top25x25_pmi_odd_even_p": 7.175e-53
+    },
+    "Latin_Macer_1Line_Verse_Top68": {
+      "n_lines_used": 2268,
+      "n_even_bigrams": 1730,
+      "pos_std_68roots": 0.1685,
+      "odd_even_pos_r": 0.8972,
+      "odd_even_pos_p": 4.068e-25,
+      "inline_excess_mi_bits": 0.2808,
+      "top25x25_pmi_odd_even_r": 0.5423,
+      "top25x25_pmi_odd_even_p": 4.566e-49
+    },
+    "Latin_Apicius_1Line_Recipe_Top68": {
+      "n_lines_used": 204,
+      "n_even_bigrams": 335,
+      "pos_std_68roots": 0.1969,
+      "odd_even_pos_r": 0.7443,
+      "odd_even_pos_p": 3.044e-09,
+      "inline_excess_mi_bits": 0.1531,
+      "top25x25_pmi_odd_even_r": 0.552,
+      "top25x25_pmi_odd_even_p": 3.926e-51
+    },
+    "Chinese_Shennong_1Line_Herbal_Top68": {
+      "n_lines_used": 2,
+      "n_even_bigrams": 69288,
+      "pos_std_68roots": 0.0894,
+      "odd_even_pos_r": 0.2027,
+      "odd_even_pos_p": 0.11107,
+      "inline_excess_mi_bits": 0.8574,
+      "top25x25_pmi_odd_even_r": 0.2218,
+      "top25x25_pmi_odd_even_p": 2.104e-08
+    },
+    "Old_Italian_Wrapped_Top68": {
+      "n_lines_used": 3000,
+      "n_even_bigrams": 4822,
+      "pos_std_68roots": 0.0275,
+      "odd_even_pos_r": -0.1233,
+      "odd_even_pos_p": 0.31653,
+      "inline_excess_mi_bits": 0.3563,
+      "top25x25_pmi_odd_even_r": 0.4698,
+      "top25x25_pmi_odd_even_p": 1.265e-35
+    }
+  },
+  "ranked_closest_to_ms408_pure68": [
+    {
+      "system": "Latin_Macer_1Line_Verse_Top68",
+      "dist_4d": 1.175
+    },
+    {
+      "system": "Latin_Apicius_1Line_Recipe_Top68",
+      "dist_4d": 1.376
+    },
+    {
+      "system": "Old_Italian_Wrapped_Top68",
+      "dist_4d": 3.101
+    },
+    {
+      "system": "Chinese_Shennong_1Line_Herbal_Top68",
+      "dist_4d": 4.236
+    }
+  ]
+}

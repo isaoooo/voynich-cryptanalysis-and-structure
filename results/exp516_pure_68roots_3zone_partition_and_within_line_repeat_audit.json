@@ -1,0 +1,55 @@
+{
+  "experiment": "Exp516",
+  "zone_counts": {
+    "Early": 25,
+    "Mid": 30,
+    "Late": 13
+  },
+  "odd_even_3zone_exact_agreement_pct": 75.0,
+  "zone_top6_examples": {
+    "Early": [
+      "sh",
+      "eo",
+      "ee",
+      "tch",
+      "sa",
+      "lke"
+    ],
+    "Mid": [
+      "ai",
+      "ch",
+      "ka",
+      "ke",
+      "ed",
+      "te"
+    ],
+    "Late": [
+      "ta",
+      "da",
+      "ar",
+      "lk",
+      "s",
+      "lo"
+    ]
+  },
+  "zone_idf_and_fano": {
+    "Early_mean_idf": 1.786,
+    "Mid_mean_idf": 1.402,
+    "Late_mean_idf": 1.634,
+    "kruskal_idf_p": 0.32519,
+    "Early_mean_fano": 2.712,
+    "Mid_mean_fano": 5.332,
+    "Late_mean_fano": 4.132,
+    "kruskal_fano_p": 0.07681
+  },
+  "within_line_same_root_repeats": {
+    "n_adjacent_d1": 1738,
+    "n_separated_d_ge2": 2994,
+    "real_adjacent_pct": 36.73,
+    "null_adjacent_pct": 33.81,
+    "adjacent_ratio_real_over_null": 1.086,
+    "real_mean_gap": 2.478,
+    "null_mean_gap": 2.654,
+    "perm_p_two_sided_300x": 0.0066
+  }
+}

@@ -15069,6 +15069,87 @@ def build_fig157_exp513_515(r513: dict, r514: dict, r515: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig158_exp516_518(r516: dict, r517: dict, r518: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 158: Pure 68-Root 3-Zone Partition (Exp516), 4-Class Diagram Label Alignment (Exp517) & Historical 1-Line Grammar Showdown (Exp518)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 158 — Pure 68-Root 3-Zones (Exp516), Diagram Labels (Exp517) &amp; Latin 1-Line Showdown (Exp518)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Pure 68 roots split 25/30/13 (75% Odd-&gt;Even); 64-69% of diagram labels use them (zone-neutral); MS408 matches Latin Macer/Apicius 1-line order!</text>'
+    )
+
+    # Panel A (Top-Left): Exp516 3-Zone Partition & Within-Line Repeat
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Pure 68-Root 3-Zone Partition &amp; Repeats (Exp516)</text>')
+    zc = r516["zone_counts"]
+    ze = r516["zone_top6_examples"]
+    a_rows = [
+        ("Early (&lt;0.44)", zc["Early"], "#2563eb", ", ".join(ze["Early"][:5])),
+        ("Mid (0.44-0.56)", zc["Mid"], "#059669", ", ".join(ze["Mid"][:5])),
+        ("Late (&gt;=0.56)", zc["Late"], "#dc2626", ", ".join(ze["Late"][:5])),
+    ]
+    for idx, (lbl, cnt, col, exs) in enumerate(a_rows):
+        yc = 116 + idx * 36
+        bw = min(max((cnt / 35.0) * 145.0, 10.0), 145.0)
+        lines.append(f'  <text x="120" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="128" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{128 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px;fill:{col}">{cnt} roots ({escape(exs)})</text>')
+    rep16 = r516["within_line_same_root_repeats"]
+    lines.append(f'  <text x="40" y="232" class="val" style="font-size:6.7px;fill:#059669">Odd-&gt;Even 3-Zone Exact Match: {r516["odd_even_3zone_exact_agreement_pct"]:.1f}%</text>')
+    lines.append(f'  <text x="40" y="252" class="note" style="font-size:6.6px">Same-root inline repeats: adj={rep16["real_adjacent_pct"]:.1f}% vs null={rep16["null_adjacent_pct"]:.1f}% ({rep16["adjacent_ratio_real_over_null"]:.2f}x, p={rep16["perm_p_two_sided_300x"]}).</text>')
+
+    # Panel B (Bottom-Left): Exp517 Physical Diagram Labels vs Pure 68 Roots
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 4 Physical Diagram Label Classes vs Pure 68 (Exp517)</text>')
+    bl17 = r517["by_label_class"]
+    b_rows = [
+        ("Pharma Plants Lf", bl17["Pharma_Lf"], "#059669"),
+        ("Pharma Jars Lc", bl17["Pharma_Lc"], "#2563eb"),
+        ("Zodiac Nymphs Lz", bl17["Zodiac_Lz"], "#7c3aed"),
+        ("Balneo Nymphs Ln", bl17["Balneo_Ln"], "#0891b2"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 326 + idx * 30
+        bw = min(max((d["pure68_coverage_pct"] / 100.0) * 145.0, 8.0), 145.0)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="138" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{d["pure68_coverage_pct"]:.1f}% cov | pos={d["mean_prose_pos_present"]:.3f} (r={d["prose_pos_vs_label_enrichment_r"]:+.2f})</text>')
+    p17 = r517["pooled_all_4_label_classes"]
+    lines.append(f'  <text x="40" y="458" class="val" style="font-size:6.7px;fill:#0f172a">Pooled prose-pos vs label enrichment: r={p17["prose_pos_vs_label_enrichment_r"]:+.3f} (p={p17["prose_pos_vs_label_enrichment_p"]} NULL — mid/late).</text>')
+
+    # Panel C (Right): Exp518 5-Corpus Top-68 Inline Grammar Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Pure-68 Inline Grammar vs Historical Texts (Exp518)</text>')
+    s18 = r518["systems"]
+    c_rows = [
+        ("MS 408 Pure-68 Roots", s18["MS408_Pure68_Roots"], "#059669", "TARGET"),
+        ("Latin Macer 1L Verse", s18["Latin_Macer_1Line_Verse_Top68"], "#2563eb", "#1 d=1.18"),
+        ("Latin Apicius 1L Rec.", s18["Latin_Apicius_1Line_Recipe_Top68"], "#7c3aed", "#2 d=1.38"),
+        ("Old Italian Wrapped", s18["Old_Italian_Wrapped_Top68"], "#d97706", "#3 d=3.10"),
+        ("Chinese Shennong 1L", s18["Chinese_Shennong_1Line_Herbal_Top68"], "#dc2626", "#4 d=4.24"),
+    ]
+    for idx, (lbl, d, col, tag) in enumerate(c_rows):
+        yc = 122 + idx * 54
+        rp = max(d["odd_even_pos_r"], 0.0)
+        bw = min(max((rp / 1.0) * 145.0, 5.0), 145.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.3px;fill:#0f172a">{lbl} [{tag}]</text>')
+        lines.append(f'  <rect x="482" y="{yc + 7}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{482 + bw + 6:.1f}" y="{yc + 15}" class="val" style="font-size:6.6px;fill:{col}">Pos r={d["odd_even_pos_r"]:+.3f} | PMI r={d["top25x25_pmi_odd_even_r"]:+.3f}</text>')
+        lines.append(f'  <text x="482" y="{yc + 31}" class="axis" style="font-size:6.4px;fill:#475569">pos_std={d["pos_std_68roots"]:.3f} | inline exMI={d["inline_excess_mi_bits"]:+.3f}b</text>')
+    lines.append('  <line x1="482" y1="398" x2="880" y2="398" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="422" class="val" style="font-size:7.3px;fill:#059669">MS 408 Pure-68 sits directly between Latin Macer &amp; Apicius!</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.7px;fill:#1e293b">Both pos order (+0.83 vs +0.90/+0.74) and PMI (+0.56 vs +0.54/+0.55) match.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.38.0 (Exp516-518): Pure-68 split 25/30/13 (75% O-&gt;E); 64-69% diagram labels use them; 1-line root grammar matches Latin Macer &amp; Apicius; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15573,6 +15654,9 @@ def generate_figures() -> list[Path]:
     r513 = json.loads((RESULTS_DIR / "exp513_14_right_core_blocks_paired_shift_and_selectivity_atlas.json").read_text(encoding="utf-8"))
     r514 = json.loads((RESULTS_DIR / "exp514_22_codex_universal_roots_function_word_vs_content_audit.json").read_text(encoding="utf-8"))
     r515 = json.loads((RESULTS_DIR / "exp515_pure_68roots_inline_order_and_section_skeleton_grammar.json").read_text(encoding="utf-8"))
+    r516 = json.loads((RESULTS_DIR / "exp516_pure_68roots_3zone_partition_and_within_line_repeat_audit.json").read_text(encoding="utf-8"))
+    r517 = json.loads((RESULTS_DIR / "exp517_pure_68roots_vs_pharma_and_zodiac_diagram_labels_alignment.json").read_text(encoding="utf-8"))
+    r518 = json.loads((RESULTS_DIR / "exp518_pure_68roots_inline_grammar_vs_latin_italian_and_chinese_prose.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -15732,6 +15816,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig155_exp507_509_155fig_milestone_wholeblock_AB_benchmark_and_97block_map.svg", build_fig155_exp507_509(r507, r508, r509)),
         (FIGURES_DIR / "fig156_exp510_512_68roots_domain_map_15left_shifts_and_3block_compounds.svg", build_fig156_exp510_512(r510, r511, r512)),
         (FIGURES_DIR / "fig157_exp513_515_14right_shifts_22universal_roots_and_pure68_order.svg", build_fig157_exp513_515(r513, r514, r515)),
+        (FIGURES_DIR / "fig158_exp516_518_pure68_3zones_diagram_labels_and_latin_1line_showdown.svg", build_fig158_exp516_518(r516, r517, r518)),
     ]
     written = []
     for path, content in outputs:

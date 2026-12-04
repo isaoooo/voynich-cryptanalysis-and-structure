@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 158: Pure 68-Root 3-Zone Partition (Exp516), 4-Class Diagram Label Alignment (Exp517) &amp; Historical 1-Line Grammar Showdown (Exp518)">
+  <title>Figure 158: Pure 68-Root 3-Zone Partition (Exp516), 4-Class Diagram Label Alignment (Exp517) &amp; Historical 1-Line Grammar Showdown (Exp518)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 158 — Pure 68-Root 3-Zones (Exp516), Diagram Labels (Exp517) &amp; Latin 1-Line Showdown (Exp518)</text>
+  <text x="28" y="51" class="note">Pure 68 roots split 25/30/13 (75% Odd-&gt;Even); 64-69% of diagram labels use them (zone-neutral); MS408 matches Latin Macer/Apicius 1-line order!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Pure 68-Root 3-Zone Partition &amp; Repeats (Exp516)</text>
+  <text x="120" y="120" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Early (&lt;0.44)</text>
+  <rect x="128" y="110" width="103.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="237.6" y="120" class="val" style="font-size:6.6px;fill:#2563eb">25 roots (sh, eo, ee, tch, sa)</text>
+  <text x="120" y="156" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Mid (0.44-0.56)</text>
+  <rect x="128" y="146" width="124.3" height="10" rx="2" fill="#059669"/>
+  <text x="258.3" y="156" class="val" style="font-size:6.6px;fill:#059669">30 roots (ai, ch, ka, ke, ed)</text>
+  <text x="120" y="192" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Late (&gt;=0.56)</text>
+  <rect x="128" y="182" width="53.9" height="10" rx="2" fill="#dc2626"/>
+  <text x="187.9" y="192" class="val" style="font-size:6.6px;fill:#dc2626">13 roots (ta, da, ar, lk, s)</text>
+  <text x="40" y="232" class="val" style="font-size:6.7px;fill:#059669">Odd-&gt;Even 3-Zone Exact Match: 75.0%</text>
+  <text x="40" y="252" class="note" style="font-size:6.6px">Same-root inline repeats: adj=36.7% vs null=33.8% (1.09x, p=0.0066).</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. 4 Physical Diagram Label Classes vs Pure 68 (Exp517)</text>
+  <text x="132" y="330" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Pharma Plants Lf</text>
+  <rect x="138" y="321" width="93.4" height="9" rx="2" fill="#059669"/>
+  <text x="237.4" y="330" class="val" style="font-size:6.5px">64.4% cov | pos=0.520 (r=+0.05)</text>
+  <text x="132" y="360" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Pharma Jars Lc</text>
+  <rect x="138" y="351" width="96.7" height="9" rx="2" fill="#2563eb"/>
+  <text x="240.7" y="360" class="val" style="font-size:6.5px">66.7% cov | pos=0.518 (r=-0.01)</text>
+  <text x="132" y="390" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Zodiac Nymphs Lz</text>
+  <rect x="138" y="381" width="98.2" height="9" rx="2" fill="#7c3aed"/>
+  <text x="242.2" y="390" class="val" style="font-size:6.5px">67.7% cov | pos=0.515 (r=+0.19)</text>
+  <text x="132" y="420" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Balneo Nymphs Ln</text>
+  <rect x="138" y="411" width="99.7" height="9" rx="2" fill="#0891b2"/>
+  <text x="243.7" y="420" class="val" style="font-size:6.5px">68.8% cov | pos=0.534 (r=+0.03)</text>
+  <text x="40" y="458" class="val" style="font-size:6.7px;fill:#0f172a">Pooled prose-pos vs label enrichment: r=+0.194 (p=0.11369 NULL — mid/late).</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Pure-68 Inline Grammar vs Historical Texts (Exp518)</text>
+  <text x="482" y="122" class="val" style="font-size:7.3px;fill:#0f172a">MS 408 Pure-68 Roots [TARGET]</text>
+  <rect x="482" y="129" width="120.4" height="10" rx="2" fill="#059669"/>
+  <text x="608.4" y="137" class="val" style="font-size:6.6px;fill:#059669">Pos r=+0.830 | PMI r=+0.560</text>
+  <text x="482" y="153" class="axis" style="font-size:6.4px;fill:#475569">pos_std=0.118 | inline exMI=+0.061b</text>
+  <text x="482" y="176" class="val" style="font-size:7.3px;fill:#0f172a">Latin Macer 1L Verse [#1 d=1.18]</text>
+  <rect x="482" y="183" width="130.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="618.1" y="191" class="val" style="font-size:6.6px;fill:#2563eb">Pos r=+0.897 | PMI r=+0.542</text>
+  <text x="482" y="207" class="axis" style="font-size:6.4px;fill:#475569">pos_std=0.169 | inline exMI=+0.281b</text>
+  <text x="482" y="230" class="val" style="font-size:7.3px;fill:#0f172a">Latin Apicius 1L Rec. [#2 d=1.38]</text>
+  <rect x="482" y="237" width="107.9" height="10" rx="2" fill="#7c3aed"/>
+  <text x="595.9" y="245" class="val" style="font-size:6.6px;fill:#7c3aed">Pos r=+0.744 | PMI r=+0.552</text>
+  <text x="482" y="261" class="axis" style="font-size:6.4px;fill:#475569">pos_std=0.197 | inline exMI=+0.153b</text>
+  <text x="482" y="284" class="val" style="font-size:7.3px;fill:#0f172a">Old Italian Wrapped [#3 d=3.10]</text>
+  <rect x="482" y="291" width="5.0" height="10" rx="2" fill="#d97706"/>
+  <text x="493.0" y="299" class="val" style="font-size:6.6px;fill:#d97706">Pos r=-0.123 | PMI r=+0.470</text>
+  <text x="482" y="315" class="axis" style="font-size:6.4px;fill:#475569">pos_std=0.028 | inline exMI=+0.356b</text>
+  <text x="482" y="338" class="val" style="font-size:7.3px;fill:#0f172a">Chinese Shennong 1L [#4 d=4.24]</text>
+  <rect x="482" y="345" width="29.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="517.4" y="353" class="val" style="font-size:6.6px;fill:#dc2626">Pos r=+0.203 | PMI r=+0.222</text>
+  <text x="482" y="369" class="axis" style="font-size:6.4px;fill:#475569">pos_std=0.089 | inline exMI=+0.857b</text>
+  <line x1="482" y1="398" x2="880" y2="398" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="422" class="val" style="font-size:7.3px;fill:#059669">MS 408 Pure-68 sits directly between Latin Macer &amp; Apicius!</text>
+  <text x="482" y="446" class="axis" style="font-size:6.7px;fill:#1e293b">Both pos order (+0.83 vs +0.90/+0.74) and PMI (+0.56 vs +0.54/+0.55) match.</text>
+  <text x="28" y="498" class="note">v15.38.0 (Exp516-518): Pure-68 split 25/30/13 (75% O-&gt;E); 64-69% diagram labels use them; 1-line root grammar matches Latin Macer &amp; Apicius; 0 plaintext.</text>
+</svg>

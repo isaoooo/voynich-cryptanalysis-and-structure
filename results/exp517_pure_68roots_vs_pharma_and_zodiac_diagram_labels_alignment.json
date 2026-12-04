@@ -1,0 +1,178 @@
+{
+  "experiment": "Exp517",
+  "pooled_all_4_label_classes": {
+    "total_matched_label_tokens": 433,
+    "prose_pos_vs_label_enrichment_r": 0.1936,
+    "prose_pos_vs_label_enrichment_p": 0.11369
+  },
+  "by_label_class": {
+    "Pharma_Lf": {
+      "n_label_tokens": 205,
+      "pure68_coverage_pct": 64.39,
+      "n_roots_seen_ge2": 24,
+      "mean_prose_pos_present": 0.5196,
+      "mean_prose_pos_absent": 0.4686,
+      "mw_p_present_vs_absent_pos": 0.0601,
+      "prose_pos_vs_label_enrichment_r": 0.0501,
+      "prose_pos_vs_label_enrichment_p": 0.68469,
+      "top5_enriched_roots": [
+        {
+          "root": "kar",
+          "log2_enrich": 3.65,
+          "count": 2,
+          "prose_pos": 0.803
+        },
+        {
+          "root": "tar",
+          "log2_enrich": 3.24,
+          "count": 2,
+          "prose_pos": 0.768
+        },
+        {
+          "root": "ykch",
+          "log2_enrich": 2.79,
+          "count": 3,
+          "prose_pos": 0.42
+        },
+        {
+          "root": "to",
+          "log2_enrich": 2.35,
+          "count": 13,
+          "prose_pos": 0.444
+        },
+        {
+          "root": "keo",
+          "log2_enrich": 2.11,
+          "count": 4,
+          "prose_pos": 0.463
+        }
+      ]
+    },
+    "Pharma_Lc": {
+      "n_label_tokens": 36,
+      "pure68_coverage_pct": 66.67,
+      "n_roots_seen_ge2": 5,
+      "mean_prose_pos_present": 0.5176,
+      "mean_prose_pos_absent": 0.4841,
+      "mw_p_present_vs_absent_pos": 0.26837,
+      "prose_pos_vs_label_enrichment_r": -0.0101,
+      "prose_pos_vs_label_enrichment_p": 0.93474,
+      "top5_enriched_roots": [
+        {
+          "root": "la",
+          "log2_enrich": 3.31,
+          "count": 3,
+          "prose_pos": 0.585
+        },
+        {
+          "root": "ko",
+          "log2_enrich": 1.28,
+          "count": 2,
+          "prose_pos": 0.494
+        },
+        {
+          "root": "sh",
+          "log2_enrich": 0.33,
+          "count": 3,
+          "prose_pos": 0.374
+        },
+        {
+          "root": "da",
+          "log2_enrich": 0.26,
+          "count": 2,
+          "prose_pos": 0.607
+        },
+        {
+          "root": "ka",
+          "log2_enrich": -0.85,
+          "count": 2,
+          "prose_pos": 0.528
+        }
+      ]
+    },
+    "Zodiac_Lz": {
+      "n_label_tokens": 344,
+      "pure68_coverage_pct": 67.73,
+      "n_roots_seen_ge2": 33,
+      "mean_prose_pos_present": 0.5153,
+      "mean_prose_pos_absent": 0.4596,
+      "mw_p_present_vs_absent_pos": 0.10529,
+      "prose_pos_vs_label_enrichment_r": 0.1862,
+      "prose_pos_vs_label_enrichment_p": 0.12849,
+      "top5_enriched_roots": [
+        {
+          "root": "kar",
+          "log2_enrich": 4.1,
+          "count": 5,
+          "prose_pos": 0.803
+        },
+        {
+          "root": "teo",
+          "log2_enrich": 3.62,
+          "count": 10,
+          "prose_pos": 0.51
+        },
+        {
+          "root": "tar",
+          "log2_enrich": 3.04,
+          "count": 3,
+          "prose_pos": 0.768
+        },
+        {
+          "root": "pa",
+          "log2_enrich": 2.96,
+          "count": 6,
+          "prose_pos": 0.49
+        },
+        {
+          "root": "ykee",
+          "log2_enrich": 2.87,
+          "count": 2,
+          "prose_pos": 0.295
+        }
+      ]
+    },
+    "Balneo_Ln": {
+      "n_label_tokens": 64,
+      "pure68_coverage_pct": 68.75,
+      "n_roots_seen_ge2": 10,
+      "mean_prose_pos_present": 0.5342,
+      "mean_prose_pos_absent": 0.4784,
+      "mw_p_present_vs_absent_pos": 0.04189,
+      "prose_pos_vs_label_enrichment_r": 0.028,
+      "prose_pos_vs_label_enrichment_p": 0.82092,
+      "top5_enriched_roots": [
+        {
+          "root": "ko",
+          "log2_enrich": 1.71,
+          "count": 4,
+          "prose_pos": 0.494
+        },
+        {
+          "root": "or",
+          "log2_enrich": 1.6,
+          "count": 4,
+          "prose_pos": 0.514
+        },
+        {
+          "root": "lo",
+          "log2_enrich": 1.48,
+          "count": 2,
+          "prose_pos": 0.648
+        },
+        {
+          "root": "lk",
+          "log2_enrich": 1.17,
+          "count": 3,
+          "prose_pos": 0.572
+        },
+        {
+          "root": "to",
+          "log2_enrich": 1.01,
+          "count": 2,
+          "prose_pos": 0.444
+        }
+      ]
+    }
+  }
+}
