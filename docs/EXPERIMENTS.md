@@ -2200,3 +2200,16 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **Tightly Gated Morphotactics**: Blind Even `MI = 3.611b` vs shuffled null `2.617b` (**`+0.994b` excess MI, `U = 0.608`, `p = 0.001`**); `20 × 25` PMI matrix replicates **Blind Odd→Even at `r = +0.9327 (p = 1.08e-222)`** and **Currier A vs B at `r = +0.4689 (p = 1.06e-28)`**. Zero historical plaintext words claimed.
 
 ![Figure 154 — Pure Block B 3-Section Bridge, 16D Visual Null & Strict A->B Word-Formation Grammar](../figures/fig154_exp504_506_blockB_3sec_bridge_visual_null_and_AB_word_formation.svg)
+
+
+---
+
+## 152. 155-Figure Milestone: Whole-Block `A -> B` Grammar, Natural-Language Benchmark & 97-Block 3-Role Map (`exp507`–`exp509`, `Fig. 155`, `v15.35.0`)
+
+- **`exp507_AB_grammar_boundary_char_vs_whole_block_class_dissection.py`**: Decomposes `Exp506`'s `r = +0.9327` `A -> B` rule into junction-character phonotactics (`last(A) -> first(B)`) vs whole-block morphological selection.
+  - Boundary chars explain only **`14.6%` of $R^2$ (`r = +0.3559`)**. After removing boundary-char expectations completely, **residual whole-block `A -> B` selection still replicates blind Odd→Even at `r = +0.9202 (p = 5.34e-205)`**, and within-junction stratified permutation (`1,000x`) confirms `+0.207 bits` excess MI (`p = 0.001`).
+- **`exp508_AB_selectivity_benchmark_vs_latin_italian_and_chinese_compounds.py`**: Benchmarks MS 408's `A -> B` selectivity (`n = 4,489` matched pairs) against 4 authentic natural-language compound systems.
+  - `MS408_2Block_Compounds` (`r = +0.9270, exMI = +0.999b`) closely mirrors **authentic `Latin_Real_Prefix_Plus_Stem` (`r = +0.9637, exMI = +1.010b`)**, far tighter than `Old_Italian_2Syl` (`+0.759`), `Latin_2Syl` (`+0.655`), and `Mandarin_Bencao_2Char` (`+0.350`).
+- **`exp509_155fig_milestone_97_atomic_blocks_3role_taxonomy_and_atlas.py`** (**155-Figure Milestone**): Classifies all **`97` core atomic blocks (`94.21%` prose coverage)** into `15` Left-Head Dominant (early `pos 0.414`: `o, c, a, d, r, qo, ...`), `14` Right-Core Dominant (late `pos 0.539`: `l, e, k, th, kh, y, ...`), and `68` Standalone-Universal blocks (`pos 0.486, IDF 1.548b`: `ch, ai, ka, ke, sh, ed, ...`), with blind Odd→Even replication **`r = +0.9560` (Standalone), `+0.9189` (Left-A), `+0.8503` (Right-B)**. Zero historical plaintext words claimed.
+
+![Figure 155 — 155-Figure Milestone: Whole-Block A->B Grammar, Natural-Language Benchmark & 97-Block 3-Role Map](../figures/fig155_exp507_509_155fig_milestone_wholeblock_AB_benchmark_and_97block_map.svg)

@@ -460,6 +460,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r504 = load("exp504_pure_blockB_3section_herbal_pharma_q20_bridge_test.json")
     r505 = load("exp505_pure_blockB_herbalA_16d_visual_mantel_and_trait_scan.json")
     r506 = load("exp506_atomic_97blocks_A_to_B_word_formation_grammar_audit.json")
+    r507 = load("exp507_AB_grammar_boundary_char_vs_whole_block_class_dissection.json")
+    r508 = load("exp508_AB_selectivity_benchmark_vs_latin_italian_and_chinese_compounds.json")
+    r509 = load("exp509_155fig_milestone_97_atomic_blocks_3role_taxonomy_and_atlas.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1289,6 +1292,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp506_ab_word_formation_selectivity_perm", "positive_claim", float(r506["blind_even_selectivity"]["perm_p_1000x"])),
         ("exp506_ab_20x25_odd_even_pmi_spearman", "positive_claim", float(r506["matrix_20x25_replication"]["blind_odd_even_p"])),
         ("exp506_ab_20x25_currier_ab_pmi_spearman", "positive_claim", float(r506["matrix_20x25_replication"]["currier_ab_p"])),
+        ("exp507_ab_beyond_junction_strat_perm", "positive_claim", float(r507["mi_decomposition_blind_even"]["within_junction_perm_p_1000x"])),
+        ("exp507_ab_residual_whole_block_spearman", "positive_claim", float(r507["pmi_20x25_blind_odd_even"]["residual_whole_block_p"])),
+        ("exp509_97blocks_standalone_odd_even_spearman", "positive_claim", float(r509["blind_odd_even_97block_replication"]["standalone_share_p"])),
+        ("exp509_97blocks_leftA_odd_even_spearman", "positive_claim", float(r509["blind_odd_even_97block_replication"]["left_A_share_p"])),
+        ("exp509_97blocks_rightB_odd_even_spearman", "positive_claim", float(r509["blind_odd_even_97block_replication"]["right_B_share_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

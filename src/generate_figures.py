@@ -14826,6 +14826,80 @@ def build_fig154_exp504_506(r504: dict, r505: dict, r506: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig155_exp507_509(r507: dict, r508: dict, r509: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 155 (155-Figure Milestone): Whole-Block vs Junction Dissection (Exp507), Natural-Language Compound Benchmark (Exp508), and 97 Atomic Blocks 3-Role Taxonomy (Exp509)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 155 (155-Fig Milestone) — Whole-Block A-&gt;B Rule (Exp507), Natural-Lang Benchmark (Exp508) &amp; 97-Block Map (Exp509)</text>')
+    lines.append('  <text x="28" y="53" class="note">85.4% of A-&gt;B rule is whole-block (residual r=+0.920); matches Latin Prefix+Stem (r=+0.964); 97 blocks cover 94.2% (3 roles r=+0.85..+0.96)!</text>')
+
+    # Panel A (Top-Left): Exp507 Boundary-Char vs Whole-Block Dissection
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Junction Char vs Whole-Block A-&gt;B Rule (Exp507)</text>')
+    pm = r507["pmi_20x25_blind_odd_even"]
+    md = r507["mi_decomposition_blind_even"]
+    ax0 = 192.0
+    a_rows = [
+        ("Full Block Odd-&gt;Even r", pm["full_block_r"] * 100.0, f"r={pm['full_block_r']:+.4f} (100% signal)", "#059669"),
+        ("Boundary-Char Only r", pm["boundary_char_only_r"] * 100.0, f"r={pm['boundary_char_only_r']:+.4f} ({pm['pct_r2_explained_by_boundary_char_alone']:.1f}% of R^2)", "#d97706"),
+        ("Residual Whole-Block r", pm["residual_whole_block_r"] * 100.0, f"r={pm['residual_whole_block_r']:+.4f} (p=5.3e-205!)", "#059669"),
+        ("Within-Junc Excess MI", 68.0, f"+{md['excess_MI_beyond_junction_bits']:.3f}b (p=0.001 PASS)", "#2563eb"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 29
+        bw = min(max((pct / 100.0) * 105.0, 6.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{txt}</text>')
+    lines.append('  <text x="40" y="252" class="axis" style="font-size:6.6px;fill:#059669">• 85.4% of R^2 survives after removing junction letters -&gt; true block classes!</text>')
+
+    # Panel B (Bottom-Left): Exp508 Natural-Language Compound Benchmark (20x25 Blind r)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. A-&gt;B Tightness vs Natural Languages (Exp508, n=4,489)</text>')
+    bx0 = 196.0
+    for idx, r in enumerate(r508["summary_table"]):
+        yc = 326 + idx * 23
+        rv = r["blind_20x25_pmi_r"]
+        bw = min(max(rv * 105.0, 6.0), 105.0)
+        col = "#059669" if "MS408" in r["system"] else ("#2563eb" if "Prefix" in r["system"] else "#94a3b8")
+        lbl = r["system"].replace("_Compounds", "").replace("_Words", "").replace("Latin_Real_", "Latin ")
+        txt = f"r={rv:+.3f} | exMI={r['excess_MI_bits']:+.2f}b | U={r['normalized_selectivity_U']:.2f}"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="460" class="axis" style="font-size:6.6px;fill:#475569">• MS408 (+0.927, +1.00b) closely tracks Latin Prefix+Stem (+0.964, +1.01b)!</text>')
+
+    # Panel C (Right): Exp509 155-Fig Milestone — 97 Core Atomic Blocks 3-Role Taxonomy
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 155-Fig Milestone: 97 Core Blocks 3-Role Map (Exp509)</text>')
+    rs = r509["three_role_summary"]
+    rep = r509["blind_odd_even_97block_replication"]
+    cx0 = 640.0
+    c_rows = [
+        ("Standalone Universal", rs["STANDALONE_UNIVERSAL"], "#059669"),
+        ("Left-Head Dominant (A)", rs["LEFT_HEAD_DOMINANT"], "#2563eb"),
+        ("Right-Core Dominant (B)", rs["RIGHT_CORE_DOMINANT"], "#d97706"),
+    ]
+    for idx, (lbl, m, col) in enumerate(c_rows):
+        yc = 132 + idx * 54
+        bw = min(max((m["n_blocks"] / 70.0) * 115.0, 10.0), 115.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 7}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 2}" class="val" style="font-size:6.8px;fill:{col}">n={m["n_blocks"]} (pos={m["mean_line_pos"]:.2f}, IDF={m["mean_folio_idf_bits"]:.2f}b)</text>')
+        top_s = ", ".join(m["top8_blocks"][:7])
+        lines.append(f'  <text x="482" y="{yc + 18}" class="axis" style="font-size:6.5px;fill:#475569">Top blocks: {escape(top_s)}</text>')
+
+    lines.append('  <line x1="482" y1="296" x2="880" y2="296" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="322" class="val" style="font-size:7.3px;fill:#059669">97 Blocks Cover {r509["prose_token_coverage_pct"]:.2f}% of All MS 408 Prose!</text>')
+    lines.append(f'  <text x="482" y="348" class="axis" style="font-size:6.8px;fill:#1e293b">• Blind Odd-&gt;Even Standalone Share: r = {rep["standalone_share_r"]:+.4f} (p = {rep["standalone_share_p"]})</text>')
+    lines.append(f'  <text x="482" y="370" class="axis" style="font-size:6.8px;fill:#1e293b">• Blind Odd-&gt;Even Left-A Share:     r = {rep["left_A_share_r"]:+.4f} (p = {rep["left_A_share_p"]})</text>')
+    lines.append(f'  <text x="482" y="392" class="axis" style="font-size:6.8px;fill:#1e293b">• Blind Odd-&gt;Even Right-B Share:    r = {rep["right_B_share_r"]:+.4f} (p = {rep["right_B_share_p"]})</text>')
+    lines.append('  <text x="482" y="426" class="val" style="font-size:7.0px;fill:#2563eb">-&gt; 15 Left-Heads (early) + 14 Right-Cores (late) + 68 Standalone Roots!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.35.0 (155-Fig Milestone, Exp507-509): Whole-block A-&gt;B r=+0.920; matches Latin Prefix+Stem; 97 blocks cover 94.2% (3 roles); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15321,6 +15395,9 @@ def generate_figures() -> list[Path]:
     r504 = json.loads((RESULTS_DIR / "exp504_pure_blockB_3section_herbal_pharma_q20_bridge_test.json").read_text(encoding="utf-8"))
     r505 = json.loads((RESULTS_DIR / "exp505_pure_blockB_herbalA_16d_visual_mantel_and_trait_scan.json").read_text(encoding="utf-8"))
     r506 = json.loads((RESULTS_DIR / "exp506_atomic_97blocks_A_to_B_word_formation_grammar_audit.json").read_text(encoding="utf-8"))
+    r507 = json.loads((RESULTS_DIR / "exp507_AB_grammar_boundary_char_vs_whole_block_class_dissection.json").read_text(encoding="utf-8"))
+    r508 = json.loads((RESULTS_DIR / "exp508_AB_selectivity_benchmark_vs_latin_italian_and_chinese_compounds.json").read_text(encoding="utf-8"))
+    r509 = json.loads((RESULTS_DIR / "exp509_155fig_milestone_97_atomic_blocks_3role_taxonomy_and_atlas.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -15477,6 +15554,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig152_exp497_500_500exp_grand_milestone_shennong_dag_seams_syntax_and_10constraints.svg", build_fig152_exp497_500(r497, r498, r499, r500)),
         (FIGURES_DIR / "fig153_exp501_503_dag_seam_splits_745_atomic_blocks_and_blockA_vs_blockB.svg", build_fig153_exp501_503(r501, r502, r503)),
         (FIGURES_DIR / "fig154_exp504_506_blockB_3sec_bridge_visual_null_and_AB_word_formation.svg", build_fig154_exp504_506(r504, r505, r506)),
+        (FIGURES_DIR / "fig155_exp507_509_155fig_milestone_wholeblock_AB_benchmark_and_97block_map.svg", build_fig155_exp507_509(r507, r508, r509)),
     ]
     written = []
     for path, content in outputs:

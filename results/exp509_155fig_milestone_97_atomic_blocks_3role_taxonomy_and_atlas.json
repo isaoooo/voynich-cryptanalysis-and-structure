@@ -1,0 +1,262 @@
+{
+  "experiment": "Exp509_155Fig_Milestone",
+  "n_blocks_classified": 97,
+  "prose_token_coverage_pct": 94.21,
+  "blind_odd_even_97block_replication": {
+    "standalone_share_r": 0.956,
+    "standalone_share_p": 2.111e-52,
+    "left_A_share_r": 0.9189,
+    "left_A_share_p": 3.624e-40,
+    "right_B_share_r": 0.8503,
+    "right_B_share_p": 3.139e-28
+  },
+  "three_role_summary": {
+    "LEFT_HEAD_DOMINANT": {
+      "n_blocks": 15,
+      "mean_line_pos": 0.414,
+      "mean_folio_idf_bits": 1.256,
+      "top8_blocks": [
+        "o",
+        "c",
+        "a",
+        "d",
+        "r",
+        "qo",
+        "ych",
+        "ec"
+      ]
+    },
+    "RIGHT_CORE_DOMINANT": {
+      "n_blocks": 14,
+      "mean_line_pos": 0.539,
+      "mean_folio_idf_bits": 0.745,
+      "top8_blocks": [
+        "l",
+        "e",
+        "k",
+        "th",
+        "kh",
+        "y",
+        "lch",
+        "t"
+      ]
+    },
+    "STANDALONE_UNIVERSAL": {
+      "n_blocks": 68,
+      "mean_line_pos": 0.486,
+      "mean_folio_idf_bits": 1.548,
+      "top8_blocks": [
+        "ch",
+        "ai",
+        "ka",
+        "ke",
+        "sh",
+        "ed",
+        "eo",
+        "ta"
+      ]
+    }
+  },
+  "top20_atlas_preview": [
+    {
+      "block": "o",
+      "count": 2952,
+      "role_class": "LEFT_HEAD_DOMINANT",
+      "standalone_pct": 4.9,
+      "left_A_pct": 53.2,
+      "right_B_pct": 41.9,
+      "mean_pos": 0.498,
+      "folio_idf_bits": 0.007
+    },
+    {
+      "block": "ch",
+      "count": 2235,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 71.7,
+      "left_A_pct": 22.7,
+      "right_B_pct": 5.6,
+      "mean_pos": 0.461,
+      "folio_idf_bits": 0.021
+    },
+    {
+      "block": "ai",
+      "count": 2071,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 97.1,
+      "left_A_pct": 1.5,
+      "right_B_pct": 1.4,
+      "mean_pos": 0.514,
+      "folio_idf_bits": 0.021
+    },
+    {
+      "block": "ka",
+      "count": 1992,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 92.6,
+      "left_A_pct": 6.4,
+      "right_B_pct": 1.1,
+      "mean_pos": 0.529,
+      "folio_idf_bits": 0.42
+    },
+    {
+      "block": "ke",
+      "count": 1958,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 94.6,
+      "left_A_pct": 0.3,
+      "right_B_pct": 5.1,
+      "mean_pos": 0.47,
+      "folio_idf_bits": 0.356
+    },
+    {
+      "block": "l",
+      "count": 1841,
+      "role_class": "RIGHT_CORE_DOMINANT",
+      "standalone_pct": 8.9,
+      "left_A_pct": 0.0,
+      "right_B_pct": 91.1,
+      "mean_pos": 0.589,
+      "folio_idf_bits": 0.079
+    },
+    {
+      "block": "c",
+      "count": 1622,
+      "role_class": "LEFT_HEAD_DOMINANT",
+      "standalone_pct": 0.1,
+      "left_A_pct": 97.8,
+      "right_B_pct": 2.1,
+      "mean_pos": 0.542,
+      "folio_idf_bits": 0.021
+    },
+    {
+      "block": "sh",
+      "count": 1340,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 63.2,
+      "left_A_pct": 29.0,
+      "right_B_pct": 7.8,
+      "mean_pos": 0.372,
+      "folio_idf_bits": 0.05
+    },
+    {
+      "block": "ed",
+      "count": 1328,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 83.0,
+      "left_A_pct": 1.8,
+      "right_B_pct": 15.2,
+      "mean_pos": 0.5,
+      "folio_idf_bits": 1.147
+    },
+    {
+      "block": "e",
+      "count": 1183,
+      "role_class": "RIGHT_CORE_DOMINANT",
+      "standalone_pct": 0.2,
+      "left_A_pct": 31.0,
+      "right_B_pct": 68.8,
+      "mean_pos": 0.411,
+      "folio_idf_bits": 0.171
+    },
+    {
+      "block": "eo",
+      "count": 1143,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 53.8,
+      "left_A_pct": 13.4,
+      "right_B_pct": 32.8,
+      "mean_pos": 0.42,
+      "folio_idf_bits": 0.303
+    },
+    {
+      "block": "ta",
+      "count": 1054,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 91.3,
+      "left_A_pct": 7.4,
+      "right_B_pct": 1.3,
+      "mean_pos": 0.602,
+      "folio_idf_bits": 0.497
+    },
+    {
+      "block": "a",
+      "count": 982,
+      "role_class": "LEFT_HEAD_DOMINANT",
+      "standalone_pct": 0.6,
+      "left_A_pct": 67.2,
+      "right_B_pct": 32.2,
+      "mean_pos": 0.642,
+      "folio_idf_bits": 0.311
+    },
+    {
+      "block": "k",
+      "count": 973,
+      "role_class": "RIGHT_CORE_DOMINANT",
+      "standalone_pct": 0.5,
+      "left_A_pct": 4.8,
+      "right_B_pct": 94.7,
+      "mean_pos": 0.525,
+      "folio_idf_bits": 0.109
+    },
+    {
+      "block": "ee",
+      "count": 932,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 74.5,
+      "left_A_pct": 11.1,
+      "right_B_pct": 14.5,
+      "mean_pos": 0.44,
+      "folio_idf_bits": 0.374
+    },
+    {
+      "block": "da",
+      "count": 916,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 97.8,
+      "left_A_pct": 1.9,
+      "right_B_pct": 0.3,
+      "mean_pos": 0.607,
+      "folio_idf_bits": 0.14
+    },
+    {
+      "block": "th",
+      "count": 872,
+      "role_class": "RIGHT_CORE_DOMINANT",
+      "standalone_pct": 0.0,
+      "left_A_pct": 0.0,
+      "right_B_pct": 100.0,
+      "mean_pos": 0.569,
+      "folio_idf_bits": 0.211
+    },
+    {
+      "block": "kh",
+      "count": 870,
+      "role_class": "RIGHT_CORE_DOMINANT",
+      "standalone_pct": 0.3,
+      "left_A_pct": 0.0,
+      "right_B_pct": 99.7,
+      "mean_pos": 0.484,
+      "folio_idf_bits": 0.269
+    },
+    {
+      "block": "te",
+      "count": 814,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 96.6,
+      "left_A_pct": 0.5,
+      "right_B_pct": 2.9,
+      "mean_pos": 0.523,
+      "folio_idf_bits": 0.756
+    },
+    {
+      "block": "kch",
+      "count": 810,
+      "role_class": "STANDALONE_UNIVERSAL",
+      "standalone_pct": 63.6,
+      "left_A_pct": 24.7,
+      "right_B_pct": 11.7,
+      "mean_pos": 0.448,
+      "folio_idf_bits": 0.211
+    }
+  ]
+}

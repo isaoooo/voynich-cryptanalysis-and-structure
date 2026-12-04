@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 155 (155-Figure Milestone): Whole-Block vs Junction Dissection (Exp507), Natural-Language Compound Benchmark (Exp508), and 97 Atomic Blocks 3-Role Taxonomy (Exp509)">
+  <title>Figure 155 (155-Figure Milestone): Whole-Block vs Junction Dissection (Exp507), Natural-Language Compound Benchmark (Exp508), and 97 Atomic Blocks 3-Role Taxonomy (Exp509)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 155 (155-Fig Milestone) — Whole-Block A-&gt;B Rule (Exp507), Natural-Lang Benchmark (Exp508) &amp; 97-Block Map (Exp509)</text>
+  <text x="28" y="53" class="note">85.4% of A-&gt;B rule is whole-block (residual r=+0.920); matches Latin Prefix+Stem (r=+0.964); 97 blocks cover 94.2% (3 roles r=+0.85..+0.96)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Junction Char vs Whole-Block A-&gt;B Rule (Exp507)</text>
+  <text x="184.0" y="118" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Full Block Odd-&gt;Even r</text>
+  <rect x="192.0" y="109" width="97.9" height="8" rx="2" fill="#059669"/>
+  <text x="294.9" y="118" class="val" style="font-size:6.3px">r=+0.9327 (100% signal)</text>
+  <text x="184.0" y="147" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Boundary-Char Only r</text>
+  <rect x="192.0" y="138" width="37.4" height="8" rx="2" fill="#d97706"/>
+  <text x="234.4" y="147" class="val" style="font-size:6.3px">r=+0.3559 (14.6% of R^2)</text>
+  <text x="184.0" y="176" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Residual Whole-Block r</text>
+  <rect x="192.0" y="167" width="96.6" height="8" rx="2" fill="#059669"/>
+  <text x="293.6" y="176" class="val" style="font-size:6.3px">r=+0.9202 (p=5.3e-205!)</text>
+  <text x="184.0" y="205" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Within-Junc Excess MI</text>
+  <rect x="192.0" y="196" width="71.4" height="8" rx="2" fill="#2563eb"/>
+  <text x="268.4" y="205" class="val" style="font-size:6.3px">+0.207b (p=0.001 PASS)</text>
+  <text x="40" y="252" class="axis" style="font-size:6.6px;fill:#059669">• 85.4% of R^2 survives after removing junction letters -&gt; true block classes!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. A-&gt;B Tightness vs Natural Languages (Exp508, n=4,489)</text>
+  <text x="188.0" y="330" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">MS408_2Block</text>
+  <rect x="196.0" y="321" width="97.3" height="8" rx="2" fill="#059669"/>
+  <text x="298.3" y="330" class="val" style="font-size:6.2px">r=+0.927 | exMI=+1.00b | U=0.61</text>
+  <text x="188.0" y="353" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Latin_Celsus_2Syl</text>
+  <rect x="196.0" y="344" width="68.8" height="8" rx="2" fill="#94a3b8"/>
+  <text x="269.8" y="353" class="val" style="font-size:6.2px">r=+0.655 | exMI=+1.32b | U=0.90</text>
+  <text x="188.0" y="376" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Old_Italian_2Syl</text>
+  <rect x="196.0" y="367" width="79.7" height="8" rx="2" fill="#94a3b8"/>
+  <text x="280.7" y="376" class="val" style="font-size:6.2px">r=+0.759 | exMI=+0.98b | U=0.75</text>
+  <text x="188.0" y="399" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Mandarin_Bencao_2Char</text>
+  <rect x="196.0" y="390" width="36.7" height="8" rx="2" fill="#94a3b8"/>
+  <text x="237.7" y="399" class="val" style="font-size:6.2px">r=+0.350 | exMI=+0.94b | U=0.59</text>
+  <text x="188.0" y="422" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Latin Prefix_Plus_Stem</text>
+  <rect x="196.0" y="413" width="101.2" height="8" rx="2" fill="#2563eb"/>
+  <text x="302.2" y="422" class="val" style="font-size:6.2px">r=+0.964 | exMI=+1.01b | U=0.94</text>
+  <text x="40" y="460" class="axis" style="font-size:6.6px;fill:#475569">• MS408 (+0.927, +1.00b) closely tracks Latin Prefix+Stem (+0.964, +1.01b)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 155-Fig Milestone: 97 Core Blocks 3-Role Map (Exp509)</text>
+  <text x="632.0" y="135" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Standalone Universal</text>
+  <rect x="640.0" y="125" width="111.7" height="10" rx="2" fill="#059669"/>
+  <text x="756.7" y="134" class="val" style="font-size:6.8px;fill:#059669">n=68 (pos=0.49, IDF=1.55b)</text>
+  <text x="482" y="150" class="axis" style="font-size:6.5px;fill:#475569">Top blocks: ch, ai, ka, ke, sh, ed, eo</text>
+  <text x="632.0" y="189" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Left-Head Dominant (A)</text>
+  <rect x="640.0" y="179" width="24.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="669.6" y="188" class="val" style="font-size:6.8px;fill:#2563eb">n=15 (pos=0.41, IDF=1.26b)</text>
+  <text x="482" y="204" class="axis" style="font-size:6.5px;fill:#475569">Top blocks: o, c, a, d, r, qo, ych</text>
+  <text x="632.0" y="243" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Right-Core Dominant (B)</text>
+  <rect x="640.0" y="233" width="23.0" height="10" rx="2" fill="#d97706"/>
+  <text x="668.0" y="242" class="val" style="font-size:6.8px;fill:#d97706">n=14 (pos=0.54, IDF=0.74b)</text>
+  <text x="482" y="258" class="axis" style="font-size:6.5px;fill:#475569">Top blocks: l, e, k, th, kh, y, lch</text>
+  <line x1="482" y1="296" x2="880" y2="296" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="322" class="val" style="font-size:7.3px;fill:#059669">97 Blocks Cover 94.21% of All MS 408 Prose!</text>
+  <text x="482" y="348" class="axis" style="font-size:6.8px;fill:#1e293b">• Blind Odd-&gt;Even Standalone Share: r = +0.9560 (p = 2.111e-52)</text>
+  <text x="482" y="370" class="axis" style="font-size:6.8px;fill:#1e293b">• Blind Odd-&gt;Even Left-A Share:     r = +0.9189 (p = 3.624e-40)</text>
+  <text x="482" y="392" class="axis" style="font-size:6.8px;fill:#1e293b">• Blind Odd-&gt;Even Right-B Share:    r = +0.8503 (p = 3.139e-28)</text>
+  <text x="482" y="426" class="val" style="font-size:7.0px;fill:#2563eb">-&gt; 15 Left-Heads (early) + 14 Right-Cores (late) + 68 Standalone Roots!</text>
+  <text x="28" y="498" class="note">v15.35.0 (155-Fig Milestone, Exp507-509): Whole-block A-&gt;B r=+0.920; matches Latin Prefix+Stem; 97 blocks cover 94.2% (3 roles); 0 plaintext.</text>
+</svg>

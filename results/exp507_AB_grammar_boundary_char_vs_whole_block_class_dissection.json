@@ -1,0 +1,20 @@
+{
+  "experiment": "Exp507",
+  "n_even_compounds": 2216,
+  "mi_decomposition_blind_even": {
+    "total_MI_A_B_bits": 3.6105,
+    "junction_only_MI_bits": 1.3363,
+    "within_junction_shuffled_null_MI_bits": 3.4035,
+    "excess_MI_beyond_junction_bits": 0.207,
+    "within_junction_perm_p_1000x": 0.001
+  },
+  "pmi_20x25_blind_odd_even": {
+    "full_block_r": 0.9327,
+    "full_block_p": 1.084e-222,
+    "boundary_char_only_r": 0.3559,
+    "boundary_char_only_p": 2.257e-16,
+    "residual_whole_block_r": 0.9202,
+    "residual_whole_block_p": 5.344e-205,
+    "pct_r2_explained_by_boundary_char_alone": 14.56
+  }
+}

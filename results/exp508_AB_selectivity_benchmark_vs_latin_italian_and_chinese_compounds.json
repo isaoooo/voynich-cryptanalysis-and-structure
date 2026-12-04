@@ -1,0 +1,118 @@
+{
+  "experiment": "Exp508",
+  "matched_n_pairs": 4489,
+  "systems": {
+    "MS408_2Block_Compounds": {
+      "system": "MS408_2Block_Compounds",
+      "n_pairs": 4489,
+      "V_A_half2": 230,
+      "V_B_half2": 515,
+      "obs_MI_bits": 3.601,
+      "excess_MI_bits": 0.999,
+      "normalized_selectivity_U": 0.607,
+      "blind_20x25_pmi_r": 0.927,
+      "blind_20x25_pmi_p": 3.036e-214
+    },
+    "Latin_Celsus_2Syl_Words": {
+      "system": "Latin_Celsus_2Syl_Words",
+      "n_pairs": 4489,
+      "V_A_half2": 306,
+      "V_B_half2": 961,
+      "obs_MI_bits": 6.506,
+      "excess_MI_bits": 1.323,
+      "normalized_selectivity_U": 0.9048,
+      "blind_20x25_pmi_r": 0.6549,
+      "blind_20x25_pmi_p": 1.401e-62
+    },
+    "Old_Italian_2Syl_Words": {
+      "system": "Old_Italian_2Syl_Words",
+      "n_pairs": 4489,
+      "V_A_half2": 504,
+      "V_B_half2": 707,
+      "obs_MI_bits": 5.931,
+      "excess_MI_bits": 0.98,
+      "normalized_selectivity_U": 0.7494,
+      "blind_20x25_pmi_r": 0.7588,
+      "blind_20x25_pmi_p": 9.13e-95
+    },
+    "Mandarin_Bencao_2Char_Words": {
+      "system": "Mandarin_Bencao_2Char_Words",
+      "n_pairs": 4489,
+      "V_A_half2": 235,
+      "V_B_half2": 244,
+      "obs_MI_bits": 4.063,
+      "excess_MI_bits": 0.939,
+      "normalized_selectivity_U": 0.5888,
+      "blind_20x25_pmi_r": 0.3496,
+      "blind_20x25_pmi_p": 8.095e-16
+    },
+    "Latin_Real_Prefix_Plus_Stem": {
+      "system": "Latin_Real_Prefix_Plus_Stem",
+      "n_pairs": 4489,
+      "V_A_half2": 10,
+      "V_B_half2": 1124,
+      "obs_MI_bits": 2.888,
+      "excess_MI_bits": 1.01,
+      "normalized_selectivity_U": 0.9413,
+      "blind_20x25_pmi_r": 0.9637,
+      "blind_20x25_pmi_p": 3.397e-144
+    }
+  },
+  "summary_table": [
+    {
+      "system": "MS408_2Block_Compounds",
+      "n_pairs": 4489,
+      "V_A_half2": 230,
+      "V_B_half2": 515,
+      "obs_MI_bits": 3.601,
+      "excess_MI_bits": 0.999,
+      "normalized_selectivity_U": 0.607,
+      "blind_20x25_pmi_r": 0.927,
+      "blind_20x25_pmi_p": 3.036e-214
+    },
+    {
+      "system": "Latin_Celsus_2Syl_Words",
+      "n_pairs": 4489,
+      "V_A_half2": 306,
+      "V_B_half2": 961,
+      "obs_MI_bits": 6.506,
+      "excess_MI_bits": 1.323,
+      "normalized_selectivity_U": 0.9048,
+      "blind_20x25_pmi_r": 0.6549,
+      "blind_20x25_pmi_p": 1.401e-62
+    },
+    {
+      "system": "Old_Italian_2Syl_Words",
+      "n_pairs": 4489,
+      "V_A_half2": 504,
+      "V_B_half2": 707,
+      "obs_MI_bits": 5.931,
+      "excess_MI_bits": 0.98,
+      "normalized_selectivity_U": 0.7494,
+      "blind_20x25_pmi_r": 0.7588,
+      "blind_20x25_pmi_p": 9.13e-95
+    },
+    {
+      "system": "Mandarin_Bencao_2Char_Words",
+      "n_pairs": 4489,
+      "V_A_half2": 235,
+      "V_B_half2": 244,
+      "obs_MI_bits": 4.063,
+      "excess_MI_bits": 0.939,
+      "normalized_selectivity_U": 0.5888,
+      "blind_20x25_pmi_r": 0.3496,
+      "blind_20x25_pmi_p": 8.095e-16
+    },
+    {
+      "system": "Latin_Real_Prefix_Plus_Stem",
+      "n_pairs": 4489,
+      "V_A_half2": 10,
+      "V_B_half2": 1124,
+      "obs_MI_bits": 2.888,
+      "excess_MI_bits": 1.01,
+      "normalized_selectivity_U": 0.9413,
+      "blind_20x25_pmi_r": 0.9637,
+      "blind_20x25_pmi_p": 3.397e-144
+    }
+  ]
+}
