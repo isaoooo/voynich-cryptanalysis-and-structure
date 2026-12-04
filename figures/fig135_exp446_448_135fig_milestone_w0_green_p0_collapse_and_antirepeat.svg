@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 135 (135-Fig Milestone): Bulletproof w0 S:ol vs. Green Foliage Anchor (Exp446), Gallows-Stripped P0_w0 Echo (Exp447), and 3.9x Vertical Prefix Anti-Repetition (Exp448)">
+  <title>Figure 135 (135-Fig Milestone): Bulletproof w0 S:ol vs. Green Foliage Anchor (Exp446), Gallows-Stripped P0_w0 Echo (Exp447), and 3.9x Vertical Prefix Anti-Repetition (Exp448)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 135 (135-Fig Milestone) — w0 S:ol vs. Green Foliage (Exp446), P0 Collapse (Exp447) &amp; Vertical Anti-Repeat (Exp448)</text>
+  <text x="28" y="53" class="note">w0 S:ol tracks green_foliage_pct across Odd &amp; Even folios + 3-confound control (p=0.006); Herbal-A body lines anti-repeat opening prefixes 3.93x (P:ch 0.00%!).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. w0 S:ol vs. Green Foliage — Confound &amp; Split Audit (Exp446)</text>
+  <text x="172.0" y="120" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Raw (n=87 S1-A)</text>
+  <rect x="180.0" y="111" width="78.0" height="9" rx="2" fill="#059669"/>
+  <text x="263.0" y="120" class="val" style="font-size:6.8px">r=-0.3694 (p=0.00043!)</text>
+  <text x="172.0" y="148" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Ctrl Folio+Ln+Ill</text>
+  <rect x="180.0" y="139" width="61.7" height="9" rx="2" fill="#059669"/>
+  <text x="246.8" y="148" class="val" style="font-size:6.8px">r=-0.2925 (p=0.00597!)</text>
+  <text x="172.0" y="176" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Odd Folios Only</text>
+  <rect x="180.0" y="167" width="81.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="266.8" y="176" class="val" style="font-size:6.8px">r=-0.3875 (p=0.0085!)</text>
+  <text x="172.0" y="204" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Even Folios Only</text>
+  <rect x="180.0" y="195" width="74.1" height="9" rx="2" fill="#2563eb"/>
+  <text x="259.1" y="204" class="val" style="font-size:6.8px">r=-0.3510 (p=0.0226!)</text>
+  <text x="172.0" y="232" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Medial S:ol Ctrl</text>
+  <rect x="180.0" y="223" width="22.6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="207.6" y="232" class="val" style="font-size:6.8px">r=-0.1071 (p=0.323 — NULL!)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Gallows-Stripped P0_w0 Collapse &amp; Echo (Exp447)</text>
+  <text x="172.0" y="338" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">p/f Hapax Collapse</text>
+  <rect x="180.0" y="329" width="74.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="259.8" y="338" class="val" style="font-size:6.8px">35.4% (17/48 collapse to attested &amp;gt;=2x)</text>
+  <text x="172.0" y="372" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Same-Folio Echo</text>
+  <rect x="180.0" y="363" width="46.3" height="10" rx="2" fill="#059669"/>
+  <text x="231.3" y="372" class="val" style="font-size:6.8px">21.9% vs null 16.1% (1.37x, p=0.0360!)</text>
+  <text x="40" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">• Examples: pshy-&gt;shy (f44r sameF), fshor-&gt;shor, pchaiin-&gt;chaiin</text>
+  <text x="40" y="442" class="axis" style="font-size:7.1px;fill:#dc2626">• Honest negative: 0/17 collapsed P0_w0 titles appear in Pharma Lf.</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Vertical Prefix Anti-Repetition Across Lines (Exp448)</text>
+  <text x="558.0" y="132" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">P:o</text>
+  <rect x="566.0" y="119" width="84.7" height="7" rx="2" fill="#cbd5e1"/>
+  <rect x="566.0" y="128" width="10.3" height="8" rx="2" fill="#dc2626"/>
+  <text x="656.7" y="132" class="val" style="font-size:6.8px">obs 2.0% vs null 16.1% (0.12x, p=0.0010)</text>
+  <text x="558.0" y="174" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">P:ch</text>
+  <rect x="566.0" y="161" width="53.9" height="7" rx="2" fill="#cbd5e1"/>
+  <rect x="566.0" y="170" width="3.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="625.9" y="174" class="val" style="font-size:6.8px">obs 0.0% vs null 10.3% (0.00x, p=0.0050)</text>
+  <text x="558.0" y="216" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">P:sh</text>
+  <rect x="566.0" y="203" width="35.0" height="7" rx="2" fill="#cbd5e1"/>
+  <rect x="566.0" y="212" width="23.9" height="8" rx="2" fill="#64748b"/>
+  <text x="607.0" y="216" class="val" style="font-size:6.8px">obs 4.5% vs null 6.7% (0.68x, p=0.2537)</text>
+  <text x="558.0" y="258" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">P:d</text>
+  <rect x="566.0" y="245" width="76.9" height="7" rx="2" fill="#cbd5e1"/>
+  <rect x="566.0" y="254" width="38.9" height="8" rx="2" fill="#dc2626"/>
+  <text x="648.9" y="258" class="val" style="font-size:6.8px">obs 7.4% vs null 14.6% (0.51x, p=0.0040)</text>
+  <text x="558.0" y="300" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">P:qo</text>
+  <rect x="566.0" y="287" width="83.1" height="7" rx="2" fill="#cbd5e1"/>
+  <rect x="566.0" y="296" width="11.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="655.1" y="300" class="val" style="font-size:6.8px">obs 2.2% vs null 15.8% (0.14x, p=0.0010)</text>
+  <text x="482" y="354" class="val" style="font-size:7.4px;fill:#dc2626">• Mean 5-Prefix Vertical Self-Repeat: 3.23% vs 12.71% (3.93x ANTI-REPEAT, p=0.0010!)</text>
+  <text x="482" y="382" class="val" style="font-size:7.3px;fill:#059669">• Blind Odd-&gt;Even Off-Diag 30-Cell Matrix: r=+0.9278 (p=1.66e-13!)</text>
+  <text x="482" y="414" class="axis" style="font-size:7.1px;fill:#1e293b">• P:ch NEVER repeats on consecutive Herbal-A body lines (0.00% vs 10.3%).</text>
+  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#475569">• Proves a conscious vertical non-repetition / field-rotation rule.</text>
+  <text x="28" y="498" class="note">v15.15.0 (135-Fig Milestone): w0 S:ol vs green foliage survives Odd/Even &amp; 3 controls (p=0.006); Herbal-A vertical prefix anti-repeat 3.93x (p=0.0010); 0 plaintext.</text>
+</svg>

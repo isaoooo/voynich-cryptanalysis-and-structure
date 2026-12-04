@@ -399,6 +399,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r443 = load("exp443_herbalA_w0_headers_vs_pharma_lf_and_16d_visuals.json")
     r444 = load("exp444_herbalA_para_first_word_p0_vs_subsequent_w0_headers.json")
     r445 = load("exp445_herbalA_same_folio_w0_header_cohesion_and_stem_sharing.json")
+    r446 = load("exp446_herbalA_w0_sol_vs_green_foliage_confound_and_split.json")
+    r447 = load("exp447_herbalA_p0_gallows_stripped_plant_title_roots.json")
+    r448 = load("exp448_herbalA_vertical_prefix_rotation_order_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1116,6 +1119,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp444_p0_vs_body_w0_gpf_fisher", "positive_claim", float(r444["P0_vs_Body_w0_tests"]["gallows_pf_fisher_p"])),
         ("exp444_p0_same_folio_lev1_echo_perm", "positive_claim", float(r444["P0_w0_same_folio_lev1_echo_test"]["perm_p_gt"])),
         ("exp445_same_folio_w0_lev1_cohesion_perm", "positive_claim", float(r445["same_folio_w0_cohesion_vs_cross_folio_null"]["lev1_perm_p_gt"])),
+        ("exp446_w0_sol_green_ctrl3_partial", "positive_claim", float(r446["controlled_for_folio_lines_and_illus_area"]["p_value"])),
+        ("exp446_w0_sol_green_even_split", "positive_claim", float(r446["split_half_replication"]["even_folios"]["p_value"])),
+        ("exp446_medial_sol_green_null_check", "null_result", float(r446["medial_sol_control"]["p_value"])),
+        ("exp447_p0_collapsed_same_folio_echo_perm", "positive_claim", float(r447["same_folio_collapsed_echo_test"]["perm_p_gt"])),
+        ("exp448_vertical_5prefix_antirepeat_perm", "positive_claim", float(r448["body_line_diagonal_antirepeat"]["perm_p_lt_antirepeat"])),
+        ("exp448_vertical_offdiag_30cell_odd_even", "positive_claim", float(r448["blind_odd_even_vertical_6x6"]["off_diagonal_30cells_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

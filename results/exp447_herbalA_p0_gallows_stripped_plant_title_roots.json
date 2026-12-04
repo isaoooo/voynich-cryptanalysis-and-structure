@@ -1,0 +1,125 @@
+{
+  "experiment": "Exp447",
+  "n_p0_pf_words_herbalA": 82,
+  "n_p0_pf_global_hapaxes": 48,
+  "hapax_collapse_to_attested_ge2_pct": 35.42,
+  "same_folio_collapsed_echo_test": {
+    "n_folios": 67,
+    "obs_same_folio_hit_pct": 21.95,
+    "null_cross_folio_hit_pct": 16.06,
+    "lift_ratio": 1.367,
+    "perm_p_gt": 0.036
+  },
+  "n_collapsed_in_pharma_Lf": 0,
+  "n_collapsed_in_all3_sameFolio_Lf_Q20": 0,
+  "top_collapsed_examples": [
+    {
+      "folio": "f44r",
+      "p0_word": "pshy",
+      "best_collapsed_base": "shy",
+      "base_non_p0_cnt": 98,
+      "in_same_folio_body": true,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": true
+    },
+    {
+      "folio": "f22v",
+      "p0_word": "fshor",
+      "best_collapsed_base": "shor",
+      "base_non_p0_cnt": 95,
+      "in_same_folio_body": false,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": true
+    },
+    {
+      "folio": "f17r",
+      "p0_word": "fshody",
+      "best_collapsed_base": "shody",
+      "base_non_p0_cnt": 53,
+      "in_same_folio_body": false,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": true
+    },
+    {
+      "folio": "f22r",
+      "p0_word": "pchaiin",
+      "best_collapsed_base": "chaiin",
+      "base_non_p0_cnt": 48,
+      "in_same_folio_body": false,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": true
+    },
+    {
+      "folio": "f32r",
+      "p0_word": "fchaiin",
+      "best_collapsed_base": "chaiin",
+      "base_non_p0_cnt": 48,
+      "in_same_folio_body": false,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": true
+    },
+    {
+      "folio": "f90v2",
+      "p0_word": "qocfhey",
+      "best_collapsed_base": "qockhey",
+      "base_non_p0_cnt": 18,
+      "in_same_folio_body": false,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": true
+    },
+    {
+      "folio": "f37r",
+      "p0_word": "pchotchy",
+      "best_collapsed_base": "chotchy",
+      "base_non_p0_cnt": 13,
+      "in_same_folio_body": false,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": false
+    },
+    {
+      "folio": "f13v",
+      "p0_word": "foldaiin",
+      "best_collapsed_base": "oldaiin",
+      "base_non_p0_cnt": 10,
+      "in_same_folio_body": false,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": false
+    },
+    {
+      "folio": "f49r",
+      "p0_word": "pychol",
+      "best_collapsed_base": "ychol",
+      "base_non_p0_cnt": 10,
+      "in_same_folio_body": false,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": true
+    },
+    {
+      "folio": "f38v",
+      "p0_word": "okchop",
+      "best_collapsed_base": "okcho",
+      "base_non_p0_cnt": 8,
+      "in_same_folio_body": false,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": true
+    },
+    {
+      "folio": "f15v",
+      "p0_word": "poror",
+      "best_collapsed_base": "oror",
+      "base_non_p0_cnt": 7,
+      "in_same_folio_body": false,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": true
+    },
+    {
+      "folio": "f29r",
+      "p0_word": "posaiin",
+      "best_collapsed_base": "osaiin",
+      "base_non_p0_cnt": 7,
+      "in_same_folio_body": false,
+      "in_pharma_Lf": false,
+      "in_q20_recipes": true
+    }
+  ]
+}

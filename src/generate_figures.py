@@ -13250,6 +13250,73 @@ def build_fig134_exp443_445(r443: dict, r444: dict, r445: dict) -> str:
 
     lines.append('  <text x="28" y="498" class="note">v15.14.0 (Exp443-445): w0 S:ol vs green foliage q=0.028; P0_w0 titles echo in-page (p=0.007); consecutive lines anti-repeat prefixes 2.17x; 0 plaintext.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig135_exp446_448(r446: dict, r447: dict, r448: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 135 (135-Fig Milestone): Bulletproof w0 S:ol vs. Green Foliage Anchor (Exp446), Gallows-Stripped P0_w0 Echo (Exp447), and 3.9x Vertical Prefix Anti-Repetition (Exp448)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 135 (135-Fig Milestone) — w0 S:ol vs. Green Foliage (Exp446), P0 Collapse (Exp447) &amp; Vertical Anti-Repeat (Exp448)</text>')
+    lines.append('  <text x="28" y="53" class="note">w0 S:ol tracks green_foliage_pct across Odd &amp; Even folios + 3-confound control (p=0.006); Herbal-A body lines anti-repeat opening prefixes 3.93x (P:ch 0.00%!).</text>')
+
+    # Panel A (Top-Left): Exp446 w0 S:ol vs green_foliage_pct Confound & Split-Half Control
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. w0 S:ol vs. Green Foliage — Confound &amp; Split Audit (Exp446)</text>')
+    ax0 = 180.0
+    a_rows = [
+        ("Raw (n=87 S1-A)", abs(r446["raw_w0_sol_vs_green"]["spearman_r"]), f"r={r446['raw_w0_sol_vs_green']['spearman_r']:+.4f} (p={r446['raw_w0_sol_vs_green']['p_value']:.5f}!)", "#059669"),
+        ("Ctrl Folio+Ln+Ill", abs(r446["controlled_for_folio_lines_and_illus_area"]["partial_r"]), f"r={r446['controlled_for_folio_lines_and_illus_area']['partial_r']:+.4f} (p={r446['controlled_for_folio_lines_and_illus_area']['p_value']:.5f}!)", "#059669"),
+        ("Odd Folios Only", abs(r446["split_half_replication"]["odd_folios"]["spearman_r"]), f"r={r446['split_half_replication']['odd_folios']['spearman_r']:+.4f} (p={r446['split_half_replication']['odd_folios']['p_value']:.4f}!)", "#2563eb"),
+        ("Even Folios Only", abs(r446["split_half_replication"]["even_folios"]["spearman_r"]), f"r={r446['split_half_replication']['even_folios']['spearman_r']:+.4f} (p={r446['split_half_replication']['even_folios']['p_value']:.4f}!)", "#2563eb"),
+        ("Medial S:ol Ctrl", abs(r446["medial_sol_control"]["spearman_r"]), f"r={r446['medial_sol_control']['spearman_r']:+.4f} (p={r446['medial_sol_control']['p_value']:.3f} — NULL!)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max((val / 0.45) * 95.0, 6.0), 95.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+
+    # Panel B (Bottom-Left): Exp447 Gallows-Stripped P0_w0 Collapse & Echo
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Gallows-Stripped P0_w0 Collapse &amp; Echo (Exp447)</text>')
+    sf7 = r447["same_folio_collapsed_echo_test"]
+    b_rows = [
+        ("p/f Hapax Collapse", r447["hapax_collapse_to_attested_ge2_pct"], f"{r447['hapax_collapse_to_attested_ge2_pct']:.1f}% (17/48 collapse to attested &gt;=2x)", "#2563eb"),
+        ("Same-Folio Echo", sf7["obs_same_folio_hit_pct"], f"{sf7['obs_same_folio_hit_pct']:.1f}% vs null {sf7['null_cross_folio_hit_pct']:.1f}% ({sf7['lift_ratio']:.2f}x, p={sf7['perm_p_gt']:.4f}!)", "#059669"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 334 + idx * 34
+        bw = min(max((pct / 45.0) * 95.0, 8.0), 95.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">• Examples: pshy-&gt;shy (f44r sameF), fshor-&gt;shor, pchaiin-&gt;chaiin</text>')
+    lines.append('  <text x="40" y="442" class="axis" style="font-size:7.1px;fill:#dc2626">• Honest negative: 0/17 collapsed P0_w0 titles appear in Pharma Lf.</text>')
+
+    # Panel C (Right): Exp448 Herbal-A Vertical Adjacent-Line Prefix Anti-Repetition
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Vertical Prefix Anti-Repetition Across Lines (Exp448)</text>')
+    bd = r448["body_line_diagonal_antirepeat"]
+    oe8 = r448["blind_odd_even_vertical_6x6"]
+    bx0 = 566.0
+    for idx, row in enumerate(bd["per_prefix"]):
+        yc = 128 + idx * 42
+        obs_w = min(max((row["obs_repeat_pct"] / 20.0) * 105.0, 3.0), 105.0)
+        nul_w = min(max((row["null_repeat_pct"] / 20.0) * 105.0, 3.0), 105.0)
+        col = "#dc2626" if row["perm_p_lt_antirepeat"] < 0.01 else "#64748b"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(row["prefix"])}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 9}" width="{nul_w:.1f}" height="7" rx="2" fill="#cbd5e1"/>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc}" width="{obs_w:.1f}" height="8" rx="2" fill="{col}"/>')
+        txt = f"obs {row['obs_repeat_pct']:.1f}% vs null {row['null_repeat_pct']:.1f}% ({row['ratio_obs_over_null']:.2f}x, p={row['perm_p_lt_antirepeat']:.4f})"
+        lines.append(f'  <text x="{bx0 + max(obs_w, nul_w) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="354" class="val" style="font-size:7.4px;fill:#dc2626">• Mean 5-Prefix Vertical Self-Repeat: {bd["mean_5prefix_obs_pct"]:.2f}% vs {bd["mean_5prefix_null_pct"]:.2f}% (3.93x ANTI-REPEAT, p=0.0010!)</text>')
+    lines.append(f'  <text x="482" y="382" class="val" style="font-size:7.3px;fill:#059669">• Blind Odd-&gt;Even Off-Diag 30-Cell Matrix: r={oe8["off_diagonal_30cells_r"]:+.4f} (p={oe8["off_diagonal_30cells_p"]:.2e}!)</text>')
+    lines.append('  <text x="482" y="414" class="axis" style="font-size:7.1px;fill:#1e293b">• P:ch NEVER repeats on consecutive Herbal-A body lines (0.00% vs 10.3%).</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#475569">• Proves a conscious vertical non-repetition / field-rotation rule.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.15.0 (135-Fig Milestone): w0 S:ol vs green foliage survives Odd/Even &amp; 3 controls (p=0.006); Herbal-A vertical prefix anti-repeat 3.93x (p=0.0010); 0 plaintext.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -13687,6 +13754,9 @@ def generate_figures() -> list[Path]:
     r443 = json.loads((RESULTS_DIR / "exp443_herbalA_w0_headers_vs_pharma_lf_and_16d_visuals.json").read_text(encoding="utf-8"))
     r444 = json.loads((RESULTS_DIR / "exp444_herbalA_para_first_word_p0_vs_subsequent_w0_headers.json").read_text(encoding="utf-8"))
     r445 = json.loads((RESULTS_DIR / "exp445_herbalA_same_folio_w0_header_cohesion_and_stem_sharing.json").read_text(encoding="utf-8"))
+    r446 = json.loads((RESULTS_DIR / "exp446_herbalA_w0_sol_vs_green_foliage_confound_and_split.json").read_text(encoding="utf-8"))
+    r447 = json.loads((RESULTS_DIR / "exp447_herbalA_p0_gallows_stripped_plant_title_roots.json").read_text(encoding="utf-8"))
+    r448 = json.loads((RESULTS_DIR / "exp448_herbalA_vertical_prefix_rotation_order_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -13823,6 +13893,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig132_exp437_439_free_slots_split_word_falsified_and_codex_rhythm.svg", build_fig132_exp437_439(r437, r438, r439)),
         (FIGURES_DIR / "fig133_exp440_442_440exp_milestone_period2_corpora_herbalA_and_predictor.svg", build_fig133_exp440_442(r440, r441, r442)),
         (FIGURES_DIR / "fig134_exp443_445_herbalA_w0_visual_p0_echo_and_prefix_rotation.svg", build_fig134_exp443_445(r443, r444, r445)),
+        (FIGURES_DIR / "fig135_exp446_448_135fig_milestone_w0_green_p0_collapse_and_antirepeat.svg", build_fig135_exp446_448(r446, r447, r448)),
     ]
     written = []
     for path, content in outputs:

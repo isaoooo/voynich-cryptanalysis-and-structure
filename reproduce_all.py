@@ -461,6 +461,9 @@ from exp442_blind_even_folio_4channel_slot_sequence_predictor import run_exp442
 from exp443_herbalA_w0_headers_vs_pharma_lf_and_16d_visuals import run_exp443
 from exp444_herbalA_para_first_word_p0_vs_subsequent_w0_headers import run_exp444
 from exp445_herbalA_same_folio_w0_header_cohesion_and_stem_sharing import run_exp445
+from exp446_herbalA_w0_sol_vs_green_foliage_confound_and_split import run_exp446
+from exp447_herbalA_p0_gallows_stripped_plant_title_roots import run_exp447
+from exp448_herbalA_vertical_prefix_rotation_order_audit import run_exp448
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -470,7 +473,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.14.0 — 445 Experiments, 134 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.15.0 — 448 Experiments, 135 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -933,6 +936,9 @@ def main():
     r443 = run_exp443()
     r444 = run_exp444()
     r445 = run_exp445()
+    r446 = run_exp446()
+    r447 = run_exp447()
+    r448 = run_exp448()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -949,7 +955,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.14.0",
+        "version": "15.15.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1518,6 +1524,11 @@ def main():
             "exp444_p0_hapax_pct": r444["P0_w0_para_start"]["global_hapax_pct"],
             "exp444_p0_same_folio_echo_pct": r444["P0_w0_same_folio_lev1_echo_test"]["obs_same_folio_echo_pct"],
             "exp445_adj_line_same_prefix_pct": r445["vertical_adjacent_line_w0_priming"]["adj_prefix_obs_pct"],
+            "exp446_w0_sol_green_ctrl3_r": r446["controlled_for_folio_lines_and_illus_area"]["partial_r"],
+            "exp446_w0_sol_green_even_r": r446["split_half_replication"]["even_folios"]["spearman_r"],
+            "exp447_p0_collapse_pct": r447["hapax_collapse_to_attested_ge2_pct"],
+            "exp448_body_5pref_repeat_pct": r448["body_line_diagonal_antirepeat"]["mean_5prefix_obs_pct"],
+            "exp448_vertical_offdiag_odd_even_r": r448["blind_odd_even_vertical_6x6"]["off_diagonal_30cells_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

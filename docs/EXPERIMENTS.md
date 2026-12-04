@@ -1952,3 +1952,14 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **Same-Folio `w0` Header Cohesion & Vertical Prefix Anti-Repetition (`exp445`)**: Across Herbal-A plant folios (`>= 4` lines), `w0` headers on the same page share `Lev <= 1` similarity **`1.35x` above cross-folio null (`3.028%` vs `2.244%, p = 0.0010`)**, yet **consecutive adjacent lines actively avoid repeating the same prefix (`5.46%` vs within-folio shuffled null `11.84%` — `2.17x` anti-repetition)**, matching a non-repeating vertical item-field card (`0` historical plaintext words claimed).
 
 ![Figure 134 — Herbal-A w0 Visuals, P0_w0 Title Echo & Vertical Prefix Rotation](../figures/fig134_exp443_445_herbalA_w0_visual_p0_echo_and_prefix_rotation.svg)
+
+
+---
+
+## 132. 135-Figure Milestone — Bulletproof `w0 S:ol` vs. Green Foliage, `P0` Collapse & `3.93×` Vertical Prefix Anti-Repetition (`exp446`–`exp448`, `Fig. 135`)
+
+- **Strict Confound Control & Split-Half Replication of `w0 S:ol × green_foliage_pct` (`exp446`)**: Across `87` Scribe-1 Currier-A Herbal folios, the negative correlation between line-opening `w0 S:ol` rate and objective Yale Beinecke PDF `green_foliage_pct` (`r = -0.3694, p = 0.00043`) survives folio-order control (`r = -0.3687, p = 0.00044`), survives **simultaneous control for folio-order + line-count + total illustration area (`partial r = -0.2925, p = 0.00597`)**, and **replicates independently in BOTH Odd folios (`r = -0.3875, p = 0.0085`) and Even folios (`r = -0.3510, p = 0.0226`)**, while Medial `S:ol` is completely NULL (`r = -0.1071, p = 0.323`) — isolating a genuine header-specific visual-text link.
+- **Gallows-Stripped Herbal-A `P0_w0` Title Roots (`exp447`)**: Replacing/stripping tall `p/f` gallows collapses **`35.42%` (`17 / 48`)** of `p/f` `P0_w0` global hapaxes onto attested non-initial words (`>= 2x`, e.g. `pshy -> shy`, `fshor -> shor`, `pchaiin -> chaiin`), and collapsed forms echo inside the **same plant folio** (`21.95%` vs null `16.06%, 1.367x, p = 0.0360`), while `0` appear in Pharma `Lf`.
+- **Herbal-A Vertical Prefix Anti-Repetition & Off-Diagonal Transition Order (`exp448`)**: Strictly on Herbal-A body lines (excluding `P0`), consecutive lines repeat the same opening prefix only **`3.23%`** of the time vs within-folio shuffled null **`12.71%` (`3.93x` anti-repetition, `p = 0.0010`)**, led by **`P:ch` (`0.00%` vs `10.27%, p = 0.0050`)**, **`P:o` (`1.96%` vs `16.13%, p = 0.0010`)**, and **`P:qo` (`2.22%` vs `15.82%, p = 0.0010`)**. Moreover, the blind Odd→Even off-diagonal `30`-cell vertical transition matrix replicates at **`Spearman r = +0.9278 (p = 1.66e-13)`** (`0` historical plaintext words claimed).
+
+![Figure 135 — 135-Fig Milestone: w0 S:ol vs Green Foliage, P0 Collapse & 3.93x Vertical Anti-Repetition](../figures/fig135_exp446_448_135fig_milestone_w0_green_p0_collapse_and_antirepeat.svg)
