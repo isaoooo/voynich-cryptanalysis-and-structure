@@ -1,0 +1,70 @@
+{
+  "experiment": "Exp481",
+  "n_sections_c3_gt_c2_sig_001": "5/5",
+  "by_section_class2_vs_class3_pos": {
+    "Herbal_A": {
+      "n_c2": 491,
+      "n_c3": 564,
+      "class2_mean_pos": 0.374,
+      "class3_mean_pos": 0.643,
+      "gap_c3_minus_c2": 0.269,
+      "mw_p_c3_gt_c2": 7.1427509483841835e-34
+    },
+    "Balneo": {
+      "n_c2": 339,
+      "n_c3": 912,
+      "class2_mean_pos": 0.331,
+      "class3_mean_pos": 0.641,
+      "gap_c3_minus_c2": 0.31,
+      "mw_p_c3_gt_c2": 6.577698516043593e-42
+    },
+    "Q20_Recipes": {
+      "n_c2": 488,
+      "n_c3": 1393,
+      "class2_mean_pos": 0.297,
+      "class3_mean_pos": 0.627,
+      "gap_c3_minus_c2": 0.33,
+      "mw_p_c3_gt_c2": 1.1537061856361267e-70
+    },
+    "Herbal_B": {
+      "n_c2": 135,
+      "n_c3": 444,
+      "class2_mean_pos": 0.377,
+      "class3_mean_pos": 0.609,
+      "gap_c3_minus_c2": 0.232,
+      "mw_p_c3_gt_c2": 1.980098940604609e-12
+    },
+    "Pharma_Prose": {
+      "n_c2": 128,
+      "n_c3": 163,
+      "class2_mean_pos": 0.364,
+      "class3_mean_pos": 0.622,
+      "gap_c3_minus_c2": 0.259,
+      "mw_p_c3_gt_c2": 4.203966871951499e-10
+    }
+  },
+  "class2_para_start_P0_vs_body_w0": {
+    "P0_w0_class2_pct": 29.3,
+    "body_w0_class2_pct": 24.02,
+    "odds_ratio_P0_over_body": 1.311,
+    "fisher_p": 0.09668
+  },
+  "folio_idf_by_class": {
+    "Class_0": {
+      "n_stems": 27,
+      "mean_folio_idf_bits": 1.969
+    },
+    "Class_1": {
+      "n_stems": 41,
+      "mean_folio_idf_bits": 1.328
+    },
+    "Class_2": {
+      "n_stems": 17,
+      "mean_folio_idf_bits": 1.907
+    },
+    "Class_3": {
+      "n_stems": 15,
+      "mean_folio_idf_bits": 1.568
+    }
+  }
+}

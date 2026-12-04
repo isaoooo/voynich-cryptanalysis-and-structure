@@ -432,6 +432,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r476 = load("exp476_dual_peeled_1852_core_stems_multilingual_typology_showdown.json")
     r477 = load("exp477_dual_peeled_core_stems_currier_ab_cooccurrence_and_order_test.json")
     r478 = load("exp478_145fig_milestone_top100_core_stems_unsupervised_pos_clustering.json")
+    r479 = load("exp479_4class_pos_inline_transition_grammar_vs_latin_and_italian.json")
+    r480 = load("exp480_480exp_milestone_abjad_latin_vs_ms408_core_stems_qap_attack.json")
+    r481 = load("exp481_class2_line_initial_and_class3_line_final_core_stems_anatomy.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1213,6 +1216,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp477_currier_ab_line_pos_invariance_spearman", "positive_claim", float(r477["currier_ab_line_position_invariance"]["p_value"])),
         ("exp477_currier_ab_directed_bigram_spearman", "positive_claim", float(r477["currier_ab_directed_stem_bigram_alignment"]["p_value"])),
         ("exp478_top100_4class_blind_even_replication_spearman", "positive_claim", float(r478["blind_odd_even_4x11_cluster_replication"]["p_value"])),
+        ("exp479_ms408_4x4_odd_even_spearman", "positive_claim", float(r479["ms408_blind_odd_even_4x4_transition"]["p_value"])),
+        ("exp479_ms408_4x4_currier_ab_spearman", "positive_claim", float(r479["ms408_currier_a_vs_b_4x4_transition"]["p_value"])),
+        ("exp480_posctrl_abjad_latin_qap_perm", "positive_claim", float(r480["PosCtrl_Encrypted_Abjad_Latin"]["holdout_perm_p"])),
+        ("exp480_ms408_vs_abjad_latin_holdout_perm", "positive_claim", float(r480["AttackA_MS408_Core_vs_Abjad_Latin"]["holdout_perm_p"])),
+        ("exp480_ms408_vs_stemmed_italian_null_check", "null_result", float(r480["AttackB_MS408_Core_vs_Stemmed_Italian"]["holdout_perm_p"])),
+        ("exp481_herbalA_c3_gt_c2_pos_mw", "positive_claim", float(r481["by_section_class2_vs_class3_pos"]["Herbal_A"]["mw_p_c3_gt_c2"])),
+        ("exp481_q20_c3_gt_c2_pos_mw", "positive_claim", float(r481["by_section_class2_vs_class3_pos"]["Q20_Recipes"]["mw_p_c3_gt_c2"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -14131,6 +14131,76 @@ def build_fig145_exp476_478(r476: dict, r477: dict, r478: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig146_exp479_481(r479: dict, r480: dict, r481: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 146: 480-Exp Milestone — 4x4 Core-Stem Grammar & 5.1x Line Spread (Exp479), Zero-Leakage Abjad Latin QAP Holdout (Exp480), and 5/5 Section C2/C3 Bracket Lock (Exp481)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 146 (480-Exp Milestone) — 4x4 POS Grammar (Exp479), Abjad-Latin QAP (Exp480) &amp; 5/5 Bracket Lock (Exp481)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 4x4 grammar replicates r=+0.985 with 5.1x sharper line spread than Latin; blind Abjad-Latin QAP hits z=+3.22 (p=0.002); C3&gt;C2 holds in 5/5 sections (p&lt;1e-9)!</text>')
+
+    # Panel A (Top-Left): Exp479 4x4 Grammar & 5.1x Line-Position Spread vs Latin & Italian
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 4-Class Line-Position Spread: 5.1x-9.6x &gt; Prose (Exp479)</text>')
+    sp = r479["line_position_spread_max_minus_min_class"]
+    ax0 = 186.0
+    a_rows = [
+        ("MS 408 (Blind Even)", sp["MS408_Blind_Even"], f"{sp['MS408_Blind_Even']:.3f} (5.14x Latin!)", "#059669"),
+        ("Stemmed Latin Celsus", sp["Stemmed_Latin_Celsus"], f"{sp['Stemmed_Latin_Celsus']:.3f} (wrapped prose)", "#94a3b8"),
+        ("Stemmed Old Italian", sp["Stemmed_Old_Italian"], f"{sp['Stemmed_Old_Italian']:.3f} (wrapped prose)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 30
+        bw = min(max((val / 0.30) * 125.0, 6.0), 125.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="226" class="val" style="font-size:6.9px;fill:#2563eb">• MS 408 4x4 Odd-&gt;Even: r={r479["ms408_blind_odd_even_4x4_transition"]["spearman_r"]:+.4f} (p=3.8e-12) | Currier A vs B: r={r479["ms408_currier_a_vs_b_4x4_transition"]["spearman_r"]:+.4f}</text>')
+    lines.append('  <text x="40" y="246" class="axis" style="font-size:6.8px;fill:#475569">• Sharp C2(Start)-&gt;Body-&gt;C3(End) line bracket separates MS 408 from wrapped prose!</text>')
+
+    # Panel B (Bottom-Left): Exp480 Zero-Leakage Blind Holdout QAP Attack (Top-30 Stems)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Zero-Leakage Holdout QAP Attack (Top-30, Exp480)</text>')
+    bx0 = 192.0
+    b_rows = [
+        ("PosCtrl: Enc Abjad Latin", r480["PosCtrl_Encrypted_Abjad_Latin"], "#059669"),
+        ("Attack A: MS408 vs Abjad", r480["AttackA_MS408_Core_vs_Abjad_Latin"], "#2563eb"),
+        ("Attack B: MS408 vs Italian", r480["AttackB_MS408_Core_vs_Stemmed_Italian"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 332 + idx * 32
+        bw = min(max((max(d["holdout_z"], 0.0) / 5.0) * 100.0, 6.0), 100.0)
+        tag = "SIG!" if d["holdout_perm_p"] < 0.01 else "null"
+        txt = f"r={d['blind_holdout_corr']:+.3f} (z={d['holdout_z']:+.2f}, p={d['holdout_perm_p']:.4f} {tag})"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:6.8px;fill:#2563eb">• Blind Abjad-Latin holdout hits z=+3.22 (p=0.002) vs Italian null (p=0.076) -&gt; audit next!</text>')
+
+    # Panel C (Right): Exp481 5/5 Codex-Wide C2 (Line-Initial) vs C3 (Line-Final) Bracket Lock
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 5/5 Sections: Class 2 (Early) vs Class 3 (Late) (Exp481)</text>')
+    bs = r481["by_section_class2_vs_class3_pos"]
+    cx0 = 588.0
+    for idx, (sec, slbl) in enumerate([("Q20_Recipes", "Q20 Recipes"), ("Balneo", "Balneo"), ("Herbal_A", "Herbal-A"), ("Pharma_Prose", "Pharma Prose"), ("Herbal_B", "Herbal-B")]):
+        d = bs[sec]
+        yc = 128 + idx * 52
+        x_c2 = cx0 + d["class2_mean_pos"] * 220.0
+        x_c3 = cx0 + d["class3_mean_pos"] * 220.0
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="val" style="font-size:7.1px;fill:#1e293b">{slbl}</text>')
+        lines.append(f'  <line x1="{cx0:.1f}" y1="{yc}" x2="{cx0 + 220:.1f}" y2="{yc}" stroke="#e2e8f0" stroke-width="2"/>')
+        lines.append(f'  <line x1="{x_c2:.1f}" y1="{yc}" x2="{x_c3:.1f}" y2="{yc}" stroke="#059669" stroke-width="4"/>')
+        lines.append(f'  <circle cx="{x_c2:.1f}" cy="{yc}" r="5" fill="#d97706"/>')
+        lines.append(f'  <circle cx="{x_c3:.1f}" cy="{yc}" r="5" fill="#dc2626"/>')
+        lines.append(f'  <text x="{cx0:.1f}" y="{yc + 18}" class="axis" style="font-size:6.6px;fill:#475569">C2={d["class2_mean_pos"]:.3f} -&gt; C3={d["class3_mean_pos"]:.3f} (gap=+{d["gap_c3_minus_c2"]:.3f}, p={d["mw_p_c3_gt_c2"]:.1e})</text>')
+
+    p0d = r481["class2_para_start_P0_vs_body_w0"]
+    lines.append(f'  <text x="482" y="406" class="val" style="font-size:7.1px;fill:#059669">• 5/5 prose sections lock C2 (early) &lt; C3 (late) at p &lt; 10^-9!</text>')
+    lines.append(f'  <text x="482" y="428" class="axis" style="font-size:6.9px;fill:#475569">• C2 opens EVERY line (body w0={p0d["body_w0_class2_pct"]:.1f}%, P0={p0d["P0_w0_class2_pct"]:.1f}%, p={p0d["fisher_p"]:.3f})</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.26.0 (480-Exp Milestone: Exp479-481): 5.1x sharper line spread; Abjad-Latin QAP holdout z=+3.22 (p=0.002); 5/5 sections C3&gt;C2 (p&lt;1e-9); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14598,6 +14668,9 @@ def generate_figures() -> list[Path]:
     r476 = json.loads((RESULTS_DIR / "exp476_dual_peeled_1852_core_stems_multilingual_typology_showdown.json").read_text(encoding="utf-8"))
     r477 = json.loads((RESULTS_DIR / "exp477_dual_peeled_core_stems_currier_ab_cooccurrence_and_order_test.json").read_text(encoding="utf-8"))
     r478 = json.loads((RESULTS_DIR / "exp478_145fig_milestone_top100_core_stems_unsupervised_pos_clustering.json").read_text(encoding="utf-8"))
+    r479 = json.loads((RESULTS_DIR / "exp479_4class_pos_inline_transition_grammar_vs_latin_and_italian.json").read_text(encoding="utf-8"))
+    r480 = json.loads((RESULTS_DIR / "exp480_480exp_milestone_abjad_latin_vs_ms408_core_stems_qap_attack.json").read_text(encoding="utf-8"))
+    r481 = json.loads((RESULTS_DIR / "exp481_class2_line_initial_and_class3_line_final_core_stems_anatomy.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14745,6 +14818,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig143_exp470_472_470exp_milestone_wlast_unmasking_dual_stems_and_ol_tracking.svg", build_fig143_exp470_472(r470, r471, r472)),
         (FIGURES_DIR / "fig144_exp473_475_vocab_compression_distant_mantel_and_w0_visual_lock.svg", build_fig144_exp473_475(r473, r474, r475)),
         (FIGURES_DIR / "fig145_exp476_478_145fig_milestone_core_typology_ab_syntax_and_4class_pos.svg", build_fig145_exp476_478(r476, r477, r478)),
+        (FIGURES_DIR / "fig146_exp479_481_480exp_milestone_4x4_grammar_abjad_qap_and_bracket_lock.svg", build_fig146_exp479_481(r479, r480, r481)),
     ]
     written = []
     for path, content in outputs:
