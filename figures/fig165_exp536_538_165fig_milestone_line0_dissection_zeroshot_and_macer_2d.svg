@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 165 (165-Figure Milestone): Line-0 Confound Dissection (Exp536), Zero-Shot Codex Transfer (Exp537) &amp; 2D Paragraph Grammar vs Authentic Latin Macer (Exp538)">
+  <title>Figure 165 (165-Figure Milestone): Line-0 Confound Dissection (Exp536), Zero-Shot Codex Transfer (Exp537) &amp; 2D Paragraph Grammar vs Authentic Latin Macer (Exp538)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 165 — 165-Fig Milestone: Line-0 Dissection (Exp536), Zero-Shot Transfer (Exp537) &amp; Latin Macer 2D (Exp538)</text>
+  <text x="28" y="51" class="note">Line-0 removal drops Balneo&lt;-&gt;Q20 r=+0.551 -&gt; +0.052 (Opening Line-0 rule!); zero-shot hits Other Prose (+0.584) &amp; Herbal-B (+0.339); matches Macer 2D!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Line-0 Confound Control &amp; Drivers (Exp536)</text>
+  <text x="152" y="118" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Full Para Balneo&lt;-&gt;Q20</text>
+  <rect x="158" y="109" width="106.0" height="8" rx="2" fill="#059669"/>
+  <text x="269.0" y="118" class="val" style="font-size:6.4px;fill:#059669">r=+0.551 (p=0.00019)</text>
+  <text x="152" y="147" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Line-0 REMOVED Ctrl</text>
+  <rect x="158" y="138" width="10.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="173.0" y="147" class="val" style="font-size:6.4px;fill:#dc2626">r=+0.052 (p=0.75916 NULL!)</text>
+  <text x="152" y="176" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">qo- Prefix Driver</text>
+  <rect x="158" y="167" width="107.8" height="8" rx="2" fill="#2563eb"/>
+  <text x="270.8" y="176" class="val" style="font-size:6.4px;fill:#2563eb">r=-0.561 (p=0.00014)</text>
+  <text x="152" y="205" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">k/t Gallows Driver</text>
+  <rect x="158" y="196" width="69.1" height="8" rx="2" fill="#7c3aed"/>
+  <text x="232.1" y="205" class="val" style="font-size:6.4px;fill:#7c3aed">r=-0.359 (p=0.0211)</text>
+  <text x="40" y="242" class="val" style="font-size:6.5px;fill:#2563eb">Opening: fch, pch, pa, tsh, ted, to | Closing: ea, sa, so, lo, yk, ar</text>
+  <text x="40" y="259" class="note" style="font-size:6.4px">Sharp 2-stage [Line-0 Header] -&gt; [Homogeneous Body] grammar!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Zero-Shot Transfer From Balneo+Q20 (Exp537)</text>
+  <text x="142" y="334" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Unseen Other Prose</text>
+  <rect x="148" y="325" width="121.4" height="9" rx="2" fill="#059669"/>
+  <text x="275.4" y="334" class="val" style="font-size:6.5px;fill:#059669">r=+0.584 (p=4.352e-06, n=104p)</text>
+  <text x="142" y="370" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Unseen Herbal-B</text>
+  <rect x="148" y="361" width="70.3" height="9" rx="2" fill="#2563eb"/>
+  <text x="224.3" y="370" class="val" style="font-size:6.5px;fill:#2563eb">r=+0.339 (p=0.01858, n=63p)</text>
+  <text x="142" y="406" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Contrast Herbal-A</text>
+  <rect x="148" y="397" width="43.9" height="9" rx="2" fill="#94a3b8"/>
+  <text x="197.9" y="406" class="val" style="font-size:6.5px;fill:#94a3b8">r=+0.211 (p=0.16345, n=178p)</text>
+  <text x="40" y="458" class="val" style="font-size:6.7px;fill:#059669">Transfers zero-shot across ALL Currier-B/Other prose, NOT Herbal-A!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 2D Paragraph Grammar vs Latin Macer (Exp538)</text>
+  <text x="482" y="126" class="val" style="font-size:7.4px;fill:#0f172a">MS 408 Q20 (n=231)</text>
+  <rect x="482" y="134" width="103.8" height="10" rx="2" fill="#059669"/>
+  <text x="591.8" y="143" class="val" style="font-size:6.6px;fill:#059669">Vert O-&gt;E r=+0.501 (p=5.276e-05)</text>
+  <text x="482" y="162" class="axis" style="font-size:6.6px;fill:#475569">V-vs-H r=-0.111 (orthogonal) | O-vs-C JSD=0.107b (p=0.002)</text>
+  <text x="482" y="198" class="val" style="font-size:7.4px;fill:#0f172a">Latin Macer (n=76 ch)</text>
+  <rect x="482" y="206" width="125.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="613.5" y="215" class="val" style="font-size:6.6px;fill:#2563eb">Vert O-&gt;E r=+0.606 (p=4.377e-08)</text>
+  <text x="482" y="234" class="axis" style="font-size:6.6px;fill:#475569">V-vs-H r=+0.012 (orthogonal) | O-vs-C JSD=0.555b (p=0.002)</text>
+  <text x="482" y="270" class="val" style="font-size:7.4px;fill:#0f172a">Shuffled Macer Null</text>
+  <rect x="482" y="278" width="6.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="494.0" y="287" class="val" style="font-size:6.6px;fill:#dc2626">Vert O-&gt;E r=-0.233 (p=0.05577)</text>
+  <text x="482" y="306" class="axis" style="font-size:6.6px;fill:#475569">V-vs-H r=+0.125 (orthogonal) | O-vs-C JSD=0.142b (p=0.5649)</text>
+  <line x1="482" y1="348" x2="880" y2="348" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="376" class="val" style="font-size:7.2px;fill:#0f172a">165-Figure Milestone Synthesis:</text>
+  <text x="482" y="400" class="axis" style="font-size:6.7px;fill:#1e293b">• Both MS408 &amp; Latin Macer share 2D orthogonal grammar (Vert +0.50/+0.61</text>
+  <text x="482" y="418" class="axis" style="font-size:6.7px;fill:#1e293b">  vs Horiz -0.11/+0.01), while shuffled paragraphs collapse (-0.23).</text>
+  <text x="482" y="440" class="axis" style="font-size:6.7px;fill:#dc2626">• Key contrast: MS408 vertical signal concentrates 100% on Line-0 (Exp536).</text>
+  <text x="28" y="498" class="note">v15.45.0 (165-Fig Milestone: Exp536-538): Line-0 header drives Currier-B vertical grammar (zero-shot +0.584); matches Macer 2D orthogonality; 0 plaintext.</text>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "version": "15.44.0",
+  "version": "15.45.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -721,6 +721,10 @@
     "exp533_vert_vs_horiz_r": -0.1109,
     "exp534_topic_contrast_pairs_n": 9,
     "exp535_balneo_vs_q20_vpos_r": 0.5514,
-    "exp535_herbalA_vpos_oe_r": 0.033
+    "exp535_herbalA_vpos_oe_r": 0.033,
+    "exp536_line0_removed_vpos_r": 0.0522,
+    "exp536_qo_prefix_driver_r": -0.5608,
+    "exp537_zero_shot_other_prose_r": 0.5843,
+    "exp538_latin_macer_76ch_vpos_r": 0.6059
   }
 }

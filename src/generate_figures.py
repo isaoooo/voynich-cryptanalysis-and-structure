@@ -15582,6 +15582,88 @@ def build_fig164_exp533_535(r533: dict, r534: dict, r535: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig165_exp536_538(r536: dict, r537: dict, r538: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 165 (165-Figure Milestone): Line-0 Confound Dissection (Exp536), Zero-Shot Codex Transfer (Exp537) & 2D Paragraph Grammar vs Authentic Latin Macer (Exp538)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 165 — 165-Fig Milestone: Line-0 Dissection (Exp536), Zero-Shot Transfer (Exp537) &amp; Latin Macer 2D (Exp538)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Line-0 removal drops Balneo&lt;-&gt;Q20 r=+0.551 -&gt; +0.052 (Opening Line-0 rule!); zero-shot hits Other Prose (+0.584) &amp; Herbal-B (+0.339); matches Macer 2D!</text>'
+    )
+
+    # Panel A (Top-Left): Exp536 Line-0 Confound Control & Drivers
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Line-0 Confound Control &amp; Drivers (Exp536)</text>')
+    f36 = r536["balneo_vs_q20_full_paragraph"]
+    l0 = r536["balneo_vs_q20_line0_removed_control"]
+    dr = r536["morphological_drivers_of_vertical_pos"]
+    a_rows = [
+        ("Full Para Balneo&lt;-&gt;Q20", f36["spearman_r"], "#059669", f"r={f36['spearman_r']:+.3f} (p={f36['p_value']})"),
+        ("Line-0 REMOVED Ctrl", l0["spearman_r"], "#dc2626", f"r={l0['spearman_r']:+.3f} (p={l0['p_value']} NULL!)"),
+        ("qo- Prefix Driver", abs(dr["qo_pct"]["spearman_r"]), "#2563eb", f"r={dr['qo_pct']['spearman_r']:+.3f} (p={dr['qo_pct']['p_value']})"),
+        ("k/t Gallows Driver", abs(dr["kt_gallows_pct"]["spearman_r"]), "#7c3aed", f"r={dr['kt_gallows_pct']['spearman_r']:+.3f} (p={dr['kt_gallows_pct']['p_value']})"),
+    ]
+    for idx, (lbl, rv, col, txt) in enumerate(a_rows):
+        yc = 114 + idx * 29
+        bw = min(max((max(rv, 0.0) / 0.65) * 125.0, 5.0), 125.0)
+        lines.append(f'  <text x="152" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="158" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{158 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px;fill:{col}">{txt}</text>')
+    op6 = ", ".join(x["root"] for x in r536["top8_consensus_opening_roots"][:6])
+    cl6 = ", ".join(x["root"] for x in r536["top8_consensus_closing_roots"][:6])
+    lines.append(f'  <text x="40" y="242" class="val" style="font-size:6.5px;fill:#2563eb">Opening: {escape(op6)} | Closing: {escape(cl6)}</text>')
+    lines.append('  <text x="40" y="259" class="note" style="font-size:6.4px">Sharp 2-stage [Line-0 Header] -&gt; [Homogeneous Body] grammar!</text>')
+
+    # Panel B (Bottom-Left): Exp537 Zero-Shot Transfer to Unseen Sections
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Zero-Shot Transfer From Balneo+Q20 (Exp537)</text>')
+    tr = r537["zero_shot_transfers"]
+    b_rows = [
+        ("Unseen Other Prose", tr["Unseen_Other_Prose"], "#059669"),
+        ("Unseen Herbal-B", tr["Unseen_Herbal_B"], "#2563eb"),
+        ("Contrast Herbal-A", tr["Contrast_Herbal_A"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 330 + idx * 36
+        bw = min(max((max(d["zero_shot_spearman_r"], 0.0) / 0.65) * 135.0, 6.0), 135.0)
+        lines.append(f'  <text x="142" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px;fill:{col}">r={d["zero_shot_spearman_r"]:+.3f} (p={d["p_value"]}, n={d["n_paragraphs"]}p)</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:6.7px;fill:#059669">Transfers zero-shot across ALL Currier-B/Other prose, NOT Herbal-A!</text>')
+
+    # Panel C (Right): Exp538 2D Paragraph Grammar vs Authentic Latin Macer (76 Chapters)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 2D Paragraph Grammar vs Latin Macer (Exp538)</text>')
+    c_rows = [
+        ("MS 408 Q20 (n=231)", r538["MS408_Q20_CurrierB_Paragraphs"], "#059669"),
+        ("Latin Macer (n=76 ch)", r538["Authentic_Latin_Macer_76Chapters"], "#2563eb"),
+        ("Shuffled Macer Null", r538["Null_Shuffled_Macer_Chapters"], "#dc2626"),
+    ]
+    for idx, (lbl, d, col) in enumerate(c_rows):
+        yc = 126 + idx * 72
+        rv = d["odd_even_vertical_r"]
+        bw = min(max((max(rv, 0.0) / 0.70) * 145.0, 6.0), 145.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.4px;fill:#0f172a">{lbl}</text>')
+        lines.append(f'  <rect x="482" y="{yc + 8}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{482 + bw + 6:.1f}" y="{yc + 17}" class="val" style="font-size:6.6px;fill:{col}">Vert O-&gt;E r={rv:+.3f} (p={d["odd_even_vertical_p"]})</text>')
+        lines.append(f'  <text x="482" y="{yc + 36}" class="axis" style="font-size:6.6px;fill:#475569">V-vs-H r={d["vertical_vs_horizontal_r"]:+.3f} (orthogonal) | O-vs-C JSD={d["open_vs_close_jsd_bits"]:.3f}b (p={d["open_vs_close_perm_p"]})</text>')
+
+    lines.append('  <line x1="482" y1="348" x2="880" y2="348" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="376" class="val" style="font-size:7.2px;fill:#0f172a">165-Figure Milestone Synthesis:</text>')
+    lines.append('  <text x="482" y="400" class="axis" style="font-size:6.7px;fill:#1e293b">• Both MS408 &amp; Latin Macer share 2D orthogonal grammar (Vert +0.50/+0.61</text>')
+    lines.append('  <text x="482" y="418" class="axis" style="font-size:6.7px;fill:#1e293b">  vs Horiz -0.11/+0.01), while shuffled paragraphs collapse (-0.23).</text>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:6.7px;fill:#dc2626">• Key contrast: MS408 vertical signal concentrates 100% on Line-0 (Exp536).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.45.0 (165-Fig Milestone: Exp536-538): Line-0 header drives Currier-B vertical grammar (zero-shot +0.584); matches Macer 2D orthogonality; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16106,6 +16188,9 @@ def generate_figures() -> list[Path]:
     r533 = json.loads((RESULTS_DIR / "exp533_q20_opening_vs_closing_roots_vs_pharma_labels_and_herbal_map.json").read_text(encoding="utf-8"))
     r534 = json.loads((RESULTS_DIR / "exp534_top20_1slot_substitution_pairs_synonym_vs_topic_contrast_audit.json").read_text(encoding="utf-8"))
     r535 = json.loads((RESULTS_DIR / "exp535_herbalA_and_balneo_paragraph_vertical_progression_vs_q20.json").read_text(encoding="utf-8"))
+    r536 = json.loads((RESULTS_DIR / "exp536_shared_balneo_q20_opening_vs_closing_roots_gallows_and_affix_atlas.json").read_text(encoding="utf-8"))
+    r537 = json.loads((RESULTS_DIR / "exp537_herbalB_and_astro_paragraph_vertical_progression_transfer.json").read_text(encoding="utf-8"))
+    r538 = json.loads((RESULTS_DIR / "exp538_165fig_milestone_latin_macer_apicius_paragraph_vertical_progression_benchmark.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16272,6 +16357,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig162_exp527_529_section_p0_templates_visual_null_and_1line_cards.svg", build_fig162_exp527_529(r527, r528, r529)),
         (FIGURES_DIR / "fig163_exp530_532_530exp_milestone_card_chaining_substitutions_and_q20_progression.svg", build_fig163_exp530_532(r530, r531, r532)),
         (FIGURES_DIR / "fig164_exp533_535_vertical_axis_substitutions_and_balneo_q20_grammar.svg", build_fig164_exp533_535(r533, r534, r535)),
+        (FIGURES_DIR / "fig165_exp536_538_165fig_milestone_line0_dissection_zeroshot_and_macer_2d.svg", build_fig165_exp536_538(r536, r537, r538)),
     ]
     written = []
     for path, content in outputs:

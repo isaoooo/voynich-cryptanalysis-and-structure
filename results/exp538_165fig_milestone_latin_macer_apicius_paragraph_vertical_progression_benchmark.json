@@ -1,0 +1,35 @@
+{
+  "experiment": "Exp538",
+  "milestone": "165-Figure Milestone",
+  "MS408_Q20_CurrierB_Paragraphs": {
+    "n_chapters_used": 231,
+    "n_roots_tested": 59,
+    "odd_even_vertical_r": 0.5012,
+    "odd_even_vertical_p": 5.276e-05,
+    "vertical_vs_horizontal_r": -0.1109,
+    "vertical_vs_horizontal_p": 0.42475,
+    "open_vs_close_jsd_bits": 0.1068,
+    "open_vs_close_perm_p": 0.002
+  },
+  "Authentic_Latin_Macer_76Chapters": {
+    "n_chapters_used": 76,
+    "n_roots_tested": 68,
+    "odd_even_vertical_r": 0.6059,
+    "odd_even_vertical_p": 4.377e-08,
+    "vertical_vs_horizontal_r": 0.0124,
+    "vertical_vs_horizontal_p": 0.91977,
+    "open_vs_close_jsd_bits": 0.5549,
+    "open_vs_close_perm_p": 0.002
+  },
+  "Null_Shuffled_Macer_Chapters": {
+    "n_chapters_used": 76,
+    "n_roots_tested": 68,
+    "odd_even_vertical_r": -0.2331,
+    "odd_even_vertical_p": 0.05577,
+    "vertical_vs_horizontal_r": 0.1254,
+    "vertical_vs_horizontal_p": 0.30825,
+    "open_vs_close_jsd_bits": 0.1425,
+    "open_vs_close_perm_p": 0.5649
+  },
+  "plaintext_words_claimed": 0
+}

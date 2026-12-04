@@ -484,6 +484,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r532 = load("exp532_q20_star_paragraph_line_progression_first_vs_mid_vs_last_card.json")
     r533 = load("exp533_q20_opening_vs_closing_roots_vs_pharma_labels_and_herbal_map.json")
     r535 = load("exp535_herbalA_and_balneo_paragraph_vertical_progression_vs_q20.json")
+    r536 = load("exp536_shared_balneo_q20_opening_vs_closing_roots_gallows_and_affix_atlas.json")
+    r537 = load("exp537_herbalB_and_astro_paragraph_vertical_progression_transfer.json")
+    r538 = load("exp538_165fig_milestone_latin_macer_apicius_paragraph_vertical_progression_benchmark.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1356,6 +1359,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp535_balneo_odd_even_vpos_spearman", "positive_claim", float(r535["by_section"]["Balneo"]["odd_even_vpos_p"])),
         ("exp535_cross_section_balneo_vs_q20_vpos_spearman", "positive_claim", float(r535["cross_section_vertical_root_pos"]["Balneo_vs_Q20"]["p_value"])),
         ("exp535_herbalA_odd_even_vpos_null_check", "null_result", float(r535["by_section"]["Herbal_A"]["odd_even_vpos_p"])),
+        ("exp536_balneo_q20_line0_removed_vpos_null_check", "null_result", float(r536["balneo_vs_q20_line0_removed_control"]["p_value"])),
+        ("exp536_vpos_vs_qo_prefix_driver_spearman", "positive_claim", float(r536["morphological_drivers_of_vertical_pos"]["qo_pct"]["p_value"])),
+        ("exp537_zero_shot_other_prose_vpos_spearman", "positive_claim", float(r537["zero_shot_transfers"]["Unseen_Other_Prose"]["p_value"])),
+        ("exp537_zero_shot_herbalB_vpos_spearman", "positive_claim", float(r537["zero_shot_transfers"]["Unseen_Herbal_B"]["p_value"])),
+        ("exp538_latin_macer_76ch_odd_even_vpos_spearman", "positive_claim", float(r538["Authentic_Latin_Macer_76Chapters"]["odd_even_vertical_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

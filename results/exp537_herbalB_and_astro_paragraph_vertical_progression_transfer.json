@@ -1,0 +1,24 @@
+{
+  "experiment": "Exp537",
+  "n_train_balneo_q20_paragraphs": 318,
+  "zero_shot_transfers": {
+    "Unseen_Herbal_B": {
+      "n_paragraphs": 63,
+      "n_shared_roots": 48,
+      "zero_shot_spearman_r": 0.3386,
+      "p_value": 0.01858
+    },
+    "Unseen_Other_Prose": {
+      "n_paragraphs": 104,
+      "n_shared_roots": 53,
+      "zero_shot_spearman_r": 0.5843,
+      "p_value": 4.352e-06
+    },
+    "Contrast_Herbal_A": {
+      "n_paragraphs": 178,
+      "n_shared_roots": 45,
+      "zero_shot_spearman_r": 0.2113,
+      "p_value": 0.16345
+    }
+  }
+}

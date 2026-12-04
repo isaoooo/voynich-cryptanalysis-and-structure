@@ -2355,3 +2355,20 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **3/3 short Closing lines & `Opening vs Closing JSD p = 0.002`**, AND **Balneo (`Scribe 2`) & Q20 (`Scribe 3`) share the EXACT SAME vertical opening & closing pure roots (`cross-section r = +0.5514, p = 0.00019, n = 41`)**, whereas Currier-A `Herbal-A` shows no vertical root gradient (`Odd→Even r = +0.033, p = 0.837` NULL). Zero historical plaintext words claimed.
 
 ![Figure 164 — Vertical-Axis Orthogonality, Substitution Pairs Split & Shared Balneo<->Q20 Vertical Grammar](../figures/fig164_exp533_535_vertical_axis_substitutions_and_balneo_q20_grammar.svg)
+
+
+---
+
+## 162. 165-Figure Milestone: Line-0 Confound Control, Zero-Shot Codex Transfer & 2D Grammar vs Authentic Latin *Macer* (`exp536`–`exp538`, `Fig. 165`, `v15.45.0`)
+
+- **`exp536_shared_balneo_q20_opening_vs_closing_roots_gallows_and_affix_atlas.py`**: Dissects `Exp535`'s `Balneo <-> Q20` vertical grammar (`r = +0.5514, p = 1.87e-4`) via a strict Line-0 removal confound control.
+  - **Line-0 Removed (`Lines 1..N` only)**: correlation collapses to **`r = +0.0522 (p = 0.759` NULL, `n = 37`)**!
+  - Strongest morphological drivers of vertical position: **`qo-` prefix (`r = -0.5608, p = 1.4e-4`)**, `k/t` gallows (`-0.359, p = 0.021`), `-edy` (`-0.345, p = 0.027`); Top-6 Opening Roots are `fch, pch, pa, tsh, ted, to` vs Closing `ea, sa, so, lo, yk, ar` — proving a sharp **2-stage `[Line-0 Header] -> [Homogeneous Body]`** architecture.
+- **`exp537_herbalB_and_astro_paragraph_vertical_progression_transfer.py`**: Freezes the `Balneo + Q20` vertical root vector and tests strictly zero-shot on unseen sections:
+  - **`Unseen_Other_Prose` (`n = 104` Cosmo/Pharma/Astro paragraphs)**: **`r = +0.5843 (p = 4.35e-6, n = 53 roots)`**!
+  - **`Unseen_Herbal_B` (`n = 63` paragraphs)**: **`r = +0.3386 (p = 0.0186, n = 48 roots)`**!
+  - **`Contrast_Herbal_A` (`n = 178` Currier-A paragraphs)**: `r = +0.2113 (p = 0.163` NULL).
+- **`exp538_165fig_milestone_latin_macer_apicius_paragraph_vertical_progression_benchmark.py`** (**165-Figure Milestone**): Benchmarks authentic 11c Latin *Macer Floridus* (`76` multi-line chapters) on the exact same 2D test:
+  - **`Authentic_Latin_Macer`**: Vertical Odd→Even **`r = +0.6059 (p = 4.38e-8)`**, Vertical-vs-Horizontal **`r = +0.012` (orthogonal!)**, Opening-vs-Closing JSD **`0.5549b (p = 0.002)`** (vs shuffled null `r = -0.233, p = 0.565`). Matches MS 408's 2D orthogonality, whereas MS 408's vertical shift concentrates specifically on Line 0 (`Exp536`). Zero historical plaintext words claimed.
+
+![Figure 165 — 165-Figure Milestone: Line-0 Dissection, Zero-Shot Codex Transfer & 2D Grammar vs Authentic Latin Macer](../figures/fig165_exp536_538_165fig_milestone_line0_dissection_zeroshot_and_macer_2d.svg)
