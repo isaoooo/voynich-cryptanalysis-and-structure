@@ -2294,3 +2294,18 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - Macro 1-line zones align cleanly (`Early` maps `4/6` to Latin Connectors; `Late` maps `6/6` to Latin Nouns), but exact cross-corpus Macer↔Apicius role agreement is **`12 / 25` (`48.0%`) vs `10.84 / 25` random null (`p = 0.3616` NULL)** — confirming `Exp519` aligns macro 1-line flow of a coherent ~97-category notation, not 1:1 Latin translations. Zero historical plaintext words claimed.
 
 ![Figure 160 — 160-Figure Milestone: 3 Latin Compression Modes, Zero Homonymy Drift & Top-25 QAP Role Inspection](../figures/fig160_exp521_523_160fig_milestone_compression_homonymy_and_qap_roles.svg)
+
+
+---
+
+## 158. 68-Root Continuum Check, 1-Line Canonical Templates & 6-System 3-Gate Notation Showdown (`exp524`–`exp526`, `Fig. 161`, `v15.41.0`)
+
+- **`exp524_68_pure_roots_unsupervised_family_clustering_and_replication.py`**: Clusters the `68` pure roots strictly on Odd folios (`K = 3..8`, peak silhouette `K* = 5` at `0.3415`), then tests Blind Even neighbor-vector cohesion.
+  - Honest continuum result: `same-family Even cos = 0.5650` vs `diff-family = 0.5548` (`gap = +0.0102, p = 0.2927` NULL), confirming the `68` pure roots form a **smooth continuous spectrum** rather than discrete isolated islands (`Exp95`).
+- **`exp525_97block_1line_template_grammar_and_entropy_compression.py`**: Encodes all `1,850` Blind Even prose lines into canonical Early (`E`) / Mid (`M`) / Late (`L`) run-length templates (zones learned strictly on Odd folios).
+  - **`16` canonical templates cover `50%` of all Blind Even lines** (`65` cover `80%`); Top-50 template frequencies replicate **Blind Odd→Even at `r = +0.8642 (p = 6.30e-16)`**; real template entropy (`6.538b`) is significantly tighter than within-line shuffled null (`6.673b`, **`saved +0.135b, p = 0.0050`**); and **forward `E -> L` lines (`197`) outnumber reverse `L -> E` lines (`18`) by `10.94x`**.
+- **`exp526_cross_system_notation_showdown_stability_pmi_and_reset.py`**: Benchmarks 6 real and formal systems on MS 408's 3-axis signature (Cross-Domain Context Stability, Top-25×25 Blind PMI, Line-Wrap Reset):
+  - **`#1 C3_Latin_97Code_Notation` (`dist_3d = 0.917`)**: `cos = 0.574, PMI = +0.531, wrap = +21.5%` (closest to MS 408 `cos = 0.417, PMI = +0.535, wrap = -0.52%`).
+  - Beats `#2 Latin_Uncompressed` (`1.196`), `#3 Formal_1Line_97Code` (`2.227`, too rigid), `#4 Timm_Schinner_2020` (`2.362`, too loose), and `#5 Real_Python_Code` (`3.585`). Zero historical plaintext words claimed.
+
+![Figure 161 — 68-Root Continuum Check, 1-Line Canonical Templates & 6-System 3-Gate Notation Showdown](../figures/fig161_exp524_526_68root_continuum_1line_templates_and_6system_showdown.svg)

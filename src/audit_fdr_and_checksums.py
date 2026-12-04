@@ -475,6 +475,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r519 = load("exp519_pure_top25_roots_vs_latin_macer_apicius_direct_qap_attack.json")
     r522 = load("exp522_68_pure_roots_cross_section_context_homonymy_audit.json")
     r523 = load("exp523_160fig_milestone_top25_qap_matched_pairs_role_anatomy.json")
+    r524 = load("exp524_68_pure_roots_unsupervised_family_clustering_and_replication.json")
+    r525 = load("exp525_97block_1line_template_grammar_and_entropy_compression.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1330,6 +1332,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp522_ms408_herbal_q20_homonymy_gap_null_check", "null_result", float(r522["MS408_HerbalA_vs_Q20"]["wilcoxon_p_gap_gt_0"])),
         ("exp522_latin_uncomp_macer_apicius_drift_wilcoxon", "positive_claim", float(r522["Latin_Uncompressed_Macer_vs_Apicius"]["wilcoxon_p_gap_gt_0"])),
         ("exp523_macer_apicius_exact_role_agree_null_check", "null_result", float(r523["cross_corpus_role_agreement"]["perm_p_1000x"])),
+        ("exp524_68roots_k5_blind_even_cohesion_null_check", "null_result", float(r524["blind_even_family_cohesion"]["perm_p_1000x"])),
+        ("exp525_1line_top50_templates_odd_even_spearman", "positive_claim", float(r525["blind_odd_even_top50_template_p"])),
+        ("exp525_1line_template_entropy_compression_perm", "positive_claim", float(r525["entropy_perm_p_200x"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

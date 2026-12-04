@@ -1,0 +1,70 @@
+{
+  "experiment": "Exp525",
+  "n_blind_even_lines": 1850,
+  "n_unique_even_templates": 287,
+  "templates_for_50pct_even_lines": 16,
+  "templates_for_80pct_even_lines": 65,
+  "blind_odd_even_top50_template_r": 0.8642,
+  "blind_odd_even_top50_template_p": 6.296e-16,
+  "blind_even_template_entropy_bits": 6.5377,
+  "shuffled_null_entropy_bits": 6.6727,
+  "entropy_compression_bits": 0.1349,
+  "entropy_perm_p_200x": 0.005,
+  "forward_E_to_L_vs_reverse_L_to_E": {
+    "n_E_start_L_end": 197,
+    "n_L_start_E_end": 18,
+    "ratio_fwd_over_rev": 10.94
+  },
+  "top10_blind_even_templates": [
+    {
+      "template": "E-M",
+      "count": 109,
+      "pct": 5.89
+    },
+    {
+      "template": "M-E-M",
+      "count": 108,
+      "pct": 5.84
+    },
+    {
+      "template": "M",
+      "count": 108,
+      "pct": 5.84
+    },
+    {
+      "template": "M-L-M",
+      "count": 82,
+      "pct": 4.43
+    },
+    {
+      "template": "M-L",
+      "count": 79,
+      "pct": 4.27
+    },
+    {
+      "template": "E-M-E-M",
+      "count": 68,
+      "pct": 3.68
+    },
+    {
+      "template": "E-M-L",
+      "count": 56,
+      "pct": 3.03
+    },
+    {
+      "template": "E-M-L-M",
+      "count": 51,
+      "pct": 2.76
+    },
+    {
+      "template": "E-M-E",
+      "count": 48,
+      "pct": 2.59
+    },
+    {
+      "template": "M-E-M-L",
+      "count": 38,
+      "pct": 2.05
+    }
+  ]
+}

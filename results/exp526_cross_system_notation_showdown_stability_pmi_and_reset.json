@@ -1,0 +1,57 @@
+{
+  "experiment": "Exp526",
+  "systems": {
+    "MS408_Real_Voynich": {
+      "cross_domain_ctx_cos": 0.4171,
+      "top25x25_pmi_r": 0.5353,
+      "line_wrap_retention_pct": -0.52
+    },
+    "Real_Python_Procedural_Code": {
+      "cross_domain_ctx_cos": 0.8469,
+      "top25x25_pmi_r": 0.9612,
+      "line_wrap_retention_pct": 81.85
+    },
+    "C3_Latin_97Code_Notation": {
+      "cross_domain_ctx_cos": 0.5743,
+      "top25x25_pmi_r": 0.5311,
+      "line_wrap_retention_pct": 21.52
+    },
+    "Formal_1Line_97Code_Notation": {
+      "cross_domain_ctx_cos": 0.8719,
+      "top25x25_pmi_r": 0.9082,
+      "line_wrap_retention_pct": 0.0
+    },
+    "Timm_Schinner_2020_SelfCite": {
+      "cross_domain_ctx_cos": 0.2149,
+      "top25x25_pmi_r": 0.2559,
+      "line_wrap_retention_pct": 57.82
+    },
+    "Latin_Uncompressed_Macer_Apicius": {
+      "cross_domain_ctx_cos": 0.1393,
+      "top25x25_pmi_r": 0.5653,
+      "line_wrap_retention_pct": 19.8
+    }
+  },
+  "ranked_closest_to_ms408": [
+    {
+      "system": "C3_Latin_97Code_Notation",
+      "dist_3d": 0.917
+    },
+    {
+      "system": "Latin_Uncompressed_Macer_Apicius",
+      "dist_3d": 1.196
+    },
+    {
+      "system": "Formal_1Line_97Code_Notation",
+      "dist_3d": 2.227
+    },
+    {
+      "system": "Timm_Schinner_2020_SelfCite",
+      "dist_3d": 2.362
+    },
+    {
+      "system": "Real_Python_Procedural_Code",
+      "dist_3d": 3.585
+    }
+  ]
+}

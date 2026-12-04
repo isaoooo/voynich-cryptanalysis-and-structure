@@ -15290,6 +15290,73 @@ def build_fig160_exp521_523(r521: dict, r522: dict, r523: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig161_exp524_526(r524: dict, r525: dict, r526: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 161: 68-Root Continuum Check (Exp524), 1-Line Canonical Template Grammar (Exp525) & 6-System 3-Gate Notation Showdown (Exp526)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 161 — 68-Root Continuum (Exp524), 1-Line Templates (Exp525) &amp; 6-System Notation Showdown (Exp526)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">68 roots form a continuum (p=0.293); 16 templates cover 50% of lines (r=+0.864, E-&gt;L 10.9x); C3 97-Code Latin Notation wins #1 (d=0.92)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp524 68-Root Family Sweep & Continuum Verdict
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 68-Root Unsupervised Families (Exp524)</text>')
+    for idx, fam in enumerate(r524["discovered_families"]):
+        yc = 114 + idx * 24
+        bw = min(max((fam["n_roots"] / 35.0) * 120.0, 6.0), 120.0)
+        exs = ", ".join(fam["top8_roots"][:5])
+        lines.append(f'  <text x="108" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Fam {fam["family_id"]} (p={fam["blind_even_mean_pos"]:.2f})</text>')
+        lines.append(f'  <rect x="114" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{114 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px;fill:#1e293b">n={fam["n_roots"]} [{escape(exs)}]</text>')
+    coh = r524["blind_even_family_cohesion"]
+    lines.append(f'  <text x="40" y="246" class="val" style="font-size:6.7px;fill:#d97706">Blind Even cohesion: same={coh["same_family_even_cos"]:.3f} vs diff={coh["diff_family_even_cos"]:.3f} (p={coh["perm_p_1000x"]} NULL)</text>')
+    lines.append('  <text x="40" y="261" class="note" style="font-size:6.4px">Smooth continuous spectrum (no isolated islands), matching Exp95 K*=1.</text>')
+
+    # Panel B (Bottom-Left): Exp525 1-Line Canonical Templates
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 1-Line Canonical Templates (Exp525, n=1,850)</text>')
+    for idx, row in enumerate(r525["top10_blind_even_templates"][:5]):
+        yc = 324 + idx * 23
+        bw = min(max((row["pct"] / 10.0) * 145.0, 8.0), 145.0)
+        lines.append(f'  <text x="130" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;font-family:monospace;fill:#1e293b">{escape(row["template"])}</text>')
+        lines.append(f'  <rect x="136" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{136 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px;fill:#059669">{row["count"]} lines ({row["pct"]:.1f}%)</text>')
+    fl = r525["forward_E_to_L_vs_reverse_L_to_E"]
+    lines.append(f'  <text x="40" y="446" class="val" style="font-size:6.7px;fill:#059669">50% in {r525["templates_for_50pct_even_lines"]} templates | Odd-&gt;Even r={r525["blind_odd_even_top50_template_r"]:+.4f} | H saved={r525["entropy_compression_bits"]:+.3f}b (p={r525["entropy_perm_p_200x"]})</text>')
+    lines.append(f'  <text x="40" y="463" class="val" style="font-size:6.7px;fill:#2563eb">Directional Arrow: E-&gt;L ({fl["n_E_start_L_end"]}) vs L-&gt;E ({fl["n_L_start_E_end"]}) = {fl["ratio_fwd_over_rev"]}x!</text>')
+
+    # Panel C (Right): Exp526 6-System 3-Gate Notation Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 6-System 3-Gate Notation Showdown (Exp526)</text>')
+    s26 = r526["systems"]
+    c_rows = [
+        ("MS 408 Real Voynich", s26["MS408_Real_Voynich"], "#059669", "TARGET"),
+        ("C3 97-Code Latin Not.", s26["C3_Latin_97Code_Notation"], "#2563eb", "#1 d=0.92"),
+        ("Latin Uncomp. 1-Line", s26["Latin_Uncompressed_Macer_Apicius"], "#7c3aed", "#2 d=1.20"),
+        ("Formal 1L 97-Code", s26["Formal_1Line_97Code_Notation"], "#0891b2", "#3 d=2.23"),
+        ("Timm-Schinner 2020", s26["Timm_Schinner_2020_SelfCite"], "#d97706", "#4 d=2.36"),
+        ("Real Python Code", s26["Real_Python_Procedural_Code"], "#dc2626", "#5 d=3.59"),
+    ]
+    for idx, (lbl, d, col, tag) in enumerate(c_rows):
+        yc = 118 + idx * 50
+        bw = min(max((d["cross_domain_ctx_cos"] / 1.0) * 140.0, 5.0), 140.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.2px;fill:#0f172a">{lbl} [{tag}]</text>')
+        lines.append(f'  <rect x="482" y="{yc + 6}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{482 + bw + 6:.1f}" y="{yc + 14}" class="val" style="font-size:6.4px;fill:{col}">cos={d["cross_domain_ctx_cos"]:.3f} | PMI={d["top25x25_pmi_r"]:+.3f} | wrap={d["line_wrap_retention_pct"]:+.1f}%</text>')
+    lines.append('  <line x1="482" y1="422" x2="880" y2="422" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="446" class="val" style="font-size:7.1px;fill:#059669">MS 408 beats rigid code &amp; self-citation — #1 is C3 97-Code Latin Notation!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.41.0 (Exp524-526): 68-root continuum (p=0.293); 16 templates=50% (E-&gt;L 10.9x, r=+0.864); C3 97-Code Latin Notation #1 (d=0.92); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -15802,6 +15869,9 @@ def generate_figures() -> list[Path]:
     r521 = json.loads((RESULTS_DIR / "exp521_latin_3compression_mechanisms_vs_ms408_97blocks_showdown.json").read_text(encoding="utf-8"))
     r522 = json.loads((RESULTS_DIR / "exp522_68_pure_roots_cross_section_context_homonymy_audit.json").read_text(encoding="utf-8"))
     r523 = json.loads((RESULTS_DIR / "exp523_160fig_milestone_top25_qap_matched_pairs_role_anatomy.json").read_text(encoding="utf-8"))
+    r524 = json.loads((RESULTS_DIR / "exp524_68_pure_roots_unsupervised_family_clustering_and_replication.json").read_text(encoding="utf-8"))
+    r525 = json.loads((RESULTS_DIR / "exp525_97block_1line_template_grammar_and_entropy_compression.json").read_text(encoding="utf-8"))
+    r526 = json.loads((RESULTS_DIR / "exp526_cross_system_notation_showdown_stability_pmi_and_reset.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -15964,6 +16034,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig158_exp516_518_pure68_3zones_diagram_labels_and_latin_1line_showdown.svg", build_fig158_exp516_518(r516, r517, r518)),
         (FIGURES_DIR / "fig159_exp519_520_520exp_milestone_blind_qap_and_3matches_vs_3walls.svg", build_fig159_exp519_520(r519, r520)),
         (FIGURES_DIR / "fig160_exp521_523_160fig_milestone_compression_homonymy_and_qap_roles.svg", build_fig160_exp521_523(r521, r522, r523)),
+        (FIGURES_DIR / "fig161_exp524_526_68root_continuum_1line_templates_and_6system_showdown.svg", build_fig161_exp524_526(r524, r525, r526)),
     ]
     written = []
     for path, content in outputs:

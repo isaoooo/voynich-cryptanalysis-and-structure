@@ -1,0 +1,86 @@
+{
+  "experiment": "Exp524",
+  "odd_silhouette_sweep": {
+    "K=3": 0.3053,
+    "K=4": 0.3358,
+    "K=5": 0.3415,
+    "K=6": 0.3145,
+    "K=7": 0.2773,
+    "K=8": 0.2719
+  },
+  "optimal_K": 5,
+  "optimal_odd_silhouette": 0.3415,
+  "blind_even_family_cohesion": {
+    "same_family_even_cos": 0.565,
+    "diff_family_even_cos": 0.5548,
+    "cohesion_gap": 0.0102,
+    "perm_p_1000x": 0.2927
+  },
+  "discovered_families": [
+    {
+      "family_id": 5,
+      "n_roots": 2,
+      "blind_even_mean_pos": 0.377,
+      "top8_roots": [
+        "eeo",
+        "eed"
+      ]
+    },
+    {
+      "family_id": 3,
+      "n_roots": 17,
+      "blind_even_mean_pos": 0.451,
+      "top8_roots": [
+        "ai",
+        "ed",
+        "eo",
+        "ee",
+        "od",
+        "yk",
+        "yt",
+        "eod"
+      ]
+    },
+    {
+      "family_id": 4,
+      "n_roots": 4,
+      "blind_even_mean_pos": 0.468,
+      "top8_roots": [
+        "yte",
+        "ked",
+        "kech",
+        "ykee"
+      ]
+    },
+    {
+      "family_id": 2,
+      "n_roots": 12,
+      "blind_even_mean_pos": 0.48,
+      "top8_roots": [
+        "ka",
+        "ta",
+        "da",
+        "ko",
+        "to",
+        "sa",
+        "so",
+        "ea"
+      ]
+    },
+    {
+      "family_id": 1,
+      "n_roots": 33,
+      "blind_even_mean_pos": 0.514,
+      "top8_roots": [
+        "ch",
+        "ke",
+        "sh",
+        "te",
+        "kch",
+        "tch",
+        "ar",
+        "pch"
+      ]
+    }
+  ]
+}
