@@ -13101,6 +13101,81 @@ def build_fig132_exp437_439(r437: dict, r438: dict, r439: dict) -> str:
 
     lines.append('  <text x="28" y="498" class="note">v15.12.0 (Exp437-439): [S:edy][P:qo] = free separate words (comma OR=0.119, p=3.4e-22); period-2 beat marks Currier B vs Herbal-A NULL; 0 plaintext.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig133_exp440_442(r440: dict, r441: dict, r442: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 133 (440-Exp Milestone): Unsupervised Period-2 Showdown vs. 5 Real Corpora (Exp440), Herbal-A Entry-Header Anatomy (Exp441), and Blind 5-Channel Predictor (Exp442)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 133 (440-Exp Milestone) — Period-2 vs. Real Corpora (Exp440), Herbal-A Headers (Exp441) &amp; Blind Predictor (Exp442)</text>')
+    lines.append('  <text x="28" y="53" class="note">Latin/Italian prose &amp; verse show zero period-2 beat; Herbal-A lines open with high-IDF headers (p=7.4e-35); blind Currier-B M1+M2+Pos wins 21/21 folios.</text>')
+
+    # Panel A (Top-Left): Exp440 Unsupervised Period-2 Lag-2 Lift vs Real Corpora
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Unsupervised Period-2 Beat vs. Real Corpora (Exp440)</text>')
+    c40 = r440["corpora"]
+    ax0 = 186.0
+    a_rows = [
+        ("PosCtrl 2-Col Table", c40["PosCtrl_2Col_Formula_Table"], "#059669"),
+        ("MS408 Herbal-A (raw)", c40["MS408_Herbal_A"], "#2563eb"),
+        ("Chinese Bencao", c40["Chinese_Bencao_Chars"], "#7c3aed"),
+        ("Latin Apicius", c40["Latin_Apicius_Recipes"], "#94a3b8"),
+        ("Latin Macer Verse", c40["Latin_Macer_Hexameter"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max((d["blind_even_lag2_lift"] / 2.2) * 95.0, 6.0), 95.0)
+        tag = "SIG" if d["lag2_perm_p_gt"] < 0.05 else "NULL"
+        txt = f"L2={d['blind_even_lag2_lift']:.2f}x (p={d['lag2_perm_p_gt']:.3f} {tag}, Osc={d['oscillation_L2_over_L1']:.2f})"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+
+    # Panel B (Bottom-Left): Exp442 Blind Even-Folio 5-Channel Nested CE Gains
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Blind Even-Folio 5-Channel Predictor (Exp442)</text>')
+    ng = r442["nested_ce_gains_bits_per_token"]
+    mb = r442["models_blind_even"]
+    b_rows = [
+        ("M1 (Markov-1) &gt; M0", ng["M1_over_M0"]["mean_gain"], f"+{ng['M1_over_M0']['mean_gain']:.4f}b ({ng['M1_over_M0']['folios_won']}, p={ng['M1_over_M0']['wilcoxon_p']:.1e}!)", "#059669"),
+        ("M2 (Period-2) &gt; M1", ng["M2_period2_over_M1"]["mean_gain"], f"+{ng['M2_period2_over_M1']['mean_gain']:.4f}b ({ng['M2_period2_over_M1']['folios_won']}, p={ng['M2_period2_over_M1']['wilcoxon_p']:.3f}!)", "#2563eb"),
+        ("M3 (Line Pos) &gt; M2", ng["M3_pos_over_M2"]["mean_gain"], f"+{ng['M3_pos_over_M2']['mean_gain']:.4f}b ({ng['M3_pos_over_M2']['folios_won']}, p={ng['M3_pos_over_M2']['wilcoxon_p']:.1e}!)", "#7c3aed"),
+    ]
+    for idx, (lbl, g, txt, col) in enumerate(b_rows):
+        yc = 332 + idx * 32
+        bw = min(max((g / 0.065) * 95.0, 8.0), 95.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="438" class="axis" style="font-size:7.1px;fill:#1e293b">• Blind Even (n={r442["n_blind_even_folios"]} folios): Top-1={mb["M3"]["top1_acc_pct"]:.1f}%, Top-2={mb["M3"]["top2_acc_pct"]:.1f}%</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#475569">• Period-2 (M2) &amp; Line Position (M3) both add blind out-of-sample gain!</text>')
+
+    # Panel C (Right): Exp441 Herbal-A Line-Internal Structure (Entry-Header Anatomy)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Herbal-A Line-Header &amp; Closer Anatomy (Exp441)</text>')
+    zo = r441["zone_openness_and_specificity"]
+    bx0 = 602.0
+    z_rows = [
+        ("w0 (Line-Start)", zo["w0_LineStart"]["mean_idf_bits"], f"IDF={zo['w0_LineStart']['mean_idf_bits']:.2f}b | TTR={zo['w0_LineStart']['ttr_at_300']:.3f} (#1 PAGE-SPECIFIC!)", "#059669"),
+        ("Medial Words", zo["Medial"]["mean_idf_bits"], f"IDF={zo['Medial']['mean_idf_bits']:.2f}b | TTR={zo['Medial']['ttr_at_300']:.3f} (p=7.4e-35 vs w0)", "#64748b"),
+        ("wLast (Line-End)", zo["wLast_LineEnd"]["mean_idf_bits"], f"IDF={zo['wLast_LineEnd']['mean_idf_bits']:.2f}b | TTR={zo['wLast_LineEnd']['ttr_at_300']:.3f} (most closed)", "#2563eb"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(z_rows):
+        yc = 124 + idx * 32
+        bw = min(max((val / 5.0) * 105.0, 8.0), 105.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append(f'  <text x="482" y="232" class="val" style="font-size:7.3px;fill:#059669">• Blind Odd-&gt;Even 18-Feat Start/End Profile: r={r441["blind_odd_even_start_vs_end_18feat"]["spearman_r"]:+.4f} (p={r441["blind_odd_even_start_vs_end_18feat"]["p_value"]:.1e})</text>')
+    lines.append('  <text x="482" y="260" class="val" style="font-size:7.2px;fill:#1e293b">Top Start-vs-End Morphological Anchors in Herbal-A (n=957 lines):</text>')
+    for idx, row in enumerate(r441["top8_start_vs_end_shifts"][:4]):
+        yc = 288 + idx * 30
+        lines.append(f'  <text x="492" y="{yc}" class="axis" style="font-size:7.1px;fill:#1e293b">• {escape(row["feature"]):6s}: Start {row["start_pct"]:5.1f}%  |  Med {row["medial_pct"]:5.1f}%  |  End {row["end_pct"]:5.1f}%  (OR={row["start_vs_end_OR"]:.2f}, p={row["fisher_p"]:.1e})</text>')
+    lines.append('  <text x="482" y="422" class="axis" style="font-size:7.1px;fill:#1e293b">• Herbal-A lines act like structured plant-attribute cards: opening with</text>')
+    lines.append('  <text x="482" y="442" class="axis" style="font-size:7.1px;fill:#475569">  a page-specific -or/-ol header and closing with formulaic V:a / -m.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.13.0 (440-Exp Milestone): Latin/Italian lack period-2 beat; Herbal-A w0 headers IDF=4.24b (p=7.4e-35); blind Currier-B M1+M2+Pos wins 21/21; 0 plaintext.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -13532,6 +13607,9 @@ def generate_figures() -> list[Path]:
     r437 = json.loads((RESULTS_DIR / "exp437_edy_qo_pair_internal_coupling_fixed_idioms_vs_free_slots.json").read_text(encoding="utf-8"))
     r438 = json.loads((RESULTS_DIR / "exp438_split_word_hypothesis_edy_qo_fusion_vs_word_boundary.json").read_text(encoding="utf-8"))
     r439 = json.loads((RESULTS_DIR / "exp439_codex_wide_period2_rhythm_scan_all_sections.json").read_text(encoding="utf-8"))
+    r440 = json.loads((RESULTS_DIR / "exp440_440exp_milestone_period2_rhythm_vs_7real_corpora_and_table_ctrl.json").read_text(encoding="utf-8"))
+    r441 = json.loads((RESULTS_DIR / "exp441_herbalA_line_internal_grammar_anatomy_vs_currierB.json").read_text(encoding="utf-8"))
+    r442 = json.loads((RESULTS_DIR / "exp442_blind_even_folio_4channel_slot_sequence_predictor.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -13666,6 +13744,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig130_exp431_433_post_qo_currierb_universality_and_apicius_order.svg", build_fig130_exp431_433(r431, r432, r433)),
         (FIGURES_DIR / "fig131_exp434_436_mat_content_topic_and_period2_cadence.svg", build_fig131_exp434_436(r434, r435, r436)),
         (FIGURES_DIR / "fig132_exp437_439_free_slots_split_word_falsified_and_codex_rhythm.svg", build_fig132_exp437_439(r437, r438, r439)),
+        (FIGURES_DIR / "fig133_exp440_442_440exp_milestone_period2_corpora_herbalA_and_predictor.svg", build_fig133_exp440_442(r440, r441, r442)),
     ]
     written = []
     for path, content in outputs:

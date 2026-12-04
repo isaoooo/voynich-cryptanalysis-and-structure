@@ -1,0 +1,115 @@
+{
+  "experiment": "Exp440",
+  "ranked_by_oscillation_L2_over_L1": [
+    "PosCtrl_2Col_Formula_Table",
+    "Old_Italian_Prose",
+    "MS408_Herbal_A",
+    "Chinese_Bencao_Chars",
+    "Latin_Celsus_Prose",
+    "MS408_Balneo_B",
+    "Latin_Macer_Hexameter",
+    "Latin_Apicius_Recipes",
+    "MS408_Q20_Recipes_B"
+  ],
+  "corpora": {
+    "MS408_Q20_Recipes_B": {
+      "n_even_lines": 500,
+      "blind_even_X_to_Y": 53,
+      "blind_even_Y_to_X": 25,
+      "asym_ratio_X_to_Y": 2.12,
+      "blind_even_lag1_lift": 1.355,
+      "blind_even_lag2_lift": 1.222,
+      "null_lag2_lift": 1.111,
+      "oscillation_L2_over_L1": 0.902,
+      "lag2_perm_p_gt": 0.1918
+    },
+    "MS408_Balneo_B": {
+      "n_even_lines": 352,
+      "blind_even_X_to_Y": 18,
+      "blind_even_Y_to_X": 22,
+      "asym_ratio_X_to_Y": 0.818,
+      "blind_even_lag1_lift": 0.956,
+      "blind_even_lag2_lift": 1.226,
+      "null_lag2_lift": 1.064,
+      "oscillation_L2_over_L1": 1.282,
+      "lag2_perm_p_gt": 0.1129
+    },
+    "MS408_Herbal_A": {
+      "n_even_lines": 391,
+      "blind_even_X_to_Y": 12,
+      "blind_even_Y_to_X": 5,
+      "asym_ratio_X_to_Y": 2.4,
+      "blind_even_lag1_lift": 1.049,
+      "blind_even_lag2_lift": 1.892,
+      "null_lag2_lift": 1.248,
+      "oscillation_L2_over_L1": 1.803,
+      "lag2_perm_p_gt": 0.014
+    },
+    "PosCtrl_2Col_Formula_Table": {
+      "n_even_lines": 200,
+      "blind_even_X_to_Y": 28,
+      "blind_even_Y_to_X": 13,
+      "asym_ratio_X_to_Y": 2.154,
+      "blind_even_lag1_lift": 0.33,
+      "blind_even_lag2_lift": 1.282,
+      "null_lag2_lift": 0.847,
+      "oscillation_L2_over_L1": 3.882,
+      "lag2_perm_p_gt": 0.007
+    },
+    "Latin_Apicius_Recipes": {
+      "n_even_lines": 165,
+      "blind_even_X_to_Y": 27,
+      "blind_even_Y_to_X": 2,
+      "asym_ratio_X_to_Y": 13.5,
+      "blind_even_lag1_lift": 0.659,
+      "blind_even_lag2_lift": 0.814,
+      "null_lag2_lift": 0.912,
+      "oscillation_L2_over_L1": 1.235,
+      "lag2_perm_p_gt": 0.7163
+    },
+    "Latin_Macer_Hexameter": {
+      "n_even_lines": 400,
+      "blind_even_X_to_Y": 54,
+      "blind_even_Y_to_X": 2,
+      "asym_ratio_X_to_Y": 27.0,
+      "blind_even_lag1_lift": 0.628,
+      "blind_even_lag2_lift": 0.784,
+      "null_lag2_lift": 0.896,
+      "oscillation_L2_over_L1": 1.249,
+      "lag2_perm_p_gt": 0.6913
+    },
+    "Latin_Celsus_Prose": {
+      "n_even_lines": 400,
+      "blind_even_X_to_Y": 22,
+      "blind_even_Y_to_X": 5,
+      "asym_ratio_X_to_Y": 4.4,
+      "blind_even_lag1_lift": 0.904,
+      "blind_even_lag2_lift": 1.274,
+      "null_lag2_lift": 1.099,
+      "oscillation_L2_over_L1": 1.409,
+      "lag2_perm_p_gt": 0.1319
+    },
+    "Old_Italian_Prose": {
+      "n_even_lines": 400,
+      "blind_even_X_to_Y": 135,
+      "blind_even_Y_to_X": 6,
+      "asym_ratio_X_to_Y": 22.5,
+      "blind_even_lag1_lift": 0.306,
+      "blind_even_lag2_lift": 0.609,
+      "null_lag2_lift": 0.851,
+      "oscillation_L2_over_L1": 1.987,
+      "lag2_perm_p_gt": 0.999
+    },
+    "Chinese_Bencao_Chars": {
+      "n_even_lines": 400,
+      "blind_even_X_to_Y": 74,
+      "blind_even_Y_to_X": 20,
+      "asym_ratio_X_to_Y": 3.7,
+      "blind_even_lag1_lift": 0.862,
+      "blind_even_lag2_lift": 1.51,
+      "null_lag2_lift": 1.2,
+      "oscillation_L2_over_L1": 1.753,
+      "lag2_perm_p_gt": 0.038
+    }
+  }
+}

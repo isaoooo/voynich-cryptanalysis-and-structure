@@ -455,6 +455,9 @@ from exp436_q20_line_clause_repetition_list_vs_prose_vs_latin import run_exp436
 from exp437_edy_qo_pair_internal_coupling_fixed_idioms_vs_free_slots import run_exp437
 from exp438_split_word_hypothesis_edy_qo_fusion_vs_word_boundary import run_exp438
 from exp439_codex_wide_period2_rhythm_scan_all_sections import run_exp439
+from exp440_440exp_milestone_period2_rhythm_vs_7real_corpora_and_table_ctrl import run_exp440
+from exp441_herbalA_line_internal_grammar_anatomy_vs_currierB import run_exp441
+from exp442_blind_even_folio_4channel_slot_sequence_predictor import run_exp442
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -464,7 +467,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.12.0 — 439 Experiments, 132 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.13.0 — 442 Experiments, 133 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -921,6 +924,9 @@ def main():
     r437 = run_exp437()
     r438 = run_exp438()
     r439 = run_exp439()
+    r440 = run_exp440()
+    r441 = run_exp441()
+    r442 = run_exp442()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -937,7 +943,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.12.0",
+        "version": "15.13.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1497,6 +1503,11 @@ def main():
             "exp438_edy_qo_comma_or": r438["test2_narrow_comma_space_enrichment"]["odds_ratio"],
             "exp438_edy_qo_inline_pct": r438["test1_line_wrap_reset"]["inline_edy_to_qo_pct"],
             "exp439_herbalA_pqo_lag2_p": r439["sections"]["Herbal_A"]["P_qo"]["lag2_perm_p_gt"],
+            "exp440_posctrl_table_osc": r440["corpora"]["PosCtrl_2Col_Formula_Table"]["oscillation_L2_over_L1"],
+            "exp441_herbalA_start_end_r": r441["blind_odd_even_start_vs_end_18feat"]["spearman_r"],
+            "exp441_herbalA_w0_idf": r441["zone_openness_and_specificity"]["w0_LineStart"]["mean_idf_bits"],
+            "exp442_blind_even_m3_top1_pct": r442["models_blind_even"]["M3"]["top1_acc_pct"],
+            "exp442_blind_even_m3_top2_pct": r442["models_blind_even"]["M3"]["top2_acc_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,0 +1,50 @@
+{
+  "experiment": "Exp442",
+  "n_blind_even_folios": 21,
+  "n_blind_even_tokens": 8680,
+  "models_blind_even": {
+    "M0": {
+      "blind_even_ce_bits": 2.0392,
+      "top1_acc_pct": 46.57,
+      "top2_acc_pct": 65.43
+    },
+    "M1": {
+      "blind_even_ce_bits": 1.9827,
+      "top1_acc_pct": 48.03,
+      "top2_acc_pct": 66.81
+    },
+    "M2": {
+      "blind_even_ce_bits": 1.9791,
+      "top1_acc_pct": 48.03,
+      "top2_acc_pct": 67.24
+    },
+    "M3": {
+      "blind_even_ce_bits": 1.9728,
+      "top1_acc_pct": 48.29,
+      "top2_acc_pct": 67.27
+    }
+  },
+  "nested_ce_gains_bits_per_token": {
+    "M1_over_M0": {
+      "mean_gain": 0.0557,
+      "folios_won": "21/21",
+      "wilcoxon_p": 4.768e-07
+    },
+    "M2_period2_over_M1": {
+      "mean_gain": 0.0038,
+      "folios_won": "14/21",
+      "wilcoxon_p": 0.03232
+    },
+    "M3_pos_over_M2": {
+      "mean_gain": 0.0063,
+      "folios_won": "18/21",
+      "wilcoxon_p": 6.533e-05
+    },
+    "M3_total_over_M0": {
+      "mean_gain": 0.0659,
+      "folios_won": "21/21",
+      "wilcoxon_p": 4.768e-07
+    }
+  },
+  "post_edy_blind_even_top1_acc_pct": 40.97
+}

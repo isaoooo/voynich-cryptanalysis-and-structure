@@ -393,6 +393,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r437 = load("exp437_edy_qo_pair_internal_coupling_fixed_idioms_vs_free_slots.json")
     r438 = load("exp438_split_word_hypothesis_edy_qo_fusion_vs_word_boundary.json")
     r439 = load("exp439_codex_wide_period2_rhythm_scan_all_sections.json")
+    r440 = load("exp440_440exp_milestone_period2_rhythm_vs_7real_corpora_and_table_ctrl.json")
+    r441 = load("exp441_herbalA_line_internal_grammar_anatomy_vs_currierB.json")
+    r442 = load("exp442_blind_even_folio_4channel_slot_sequence_predictor.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1097,6 +1100,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp439_balneo_pch_sh_lag2_rhythm_perm", "positive_claim", float(r439["sections"]["Balneo_B"]["P_ch_sh"]["lag2_perm_p_gt"])),
         ("exp439_pharma_sy_lag2_rhythm_perm", "positive_claim", float(r439["sections"]["Pharma_Prose_A"]["S_y_family"]["lag2_perm_p_gt"])),
         ("exp439_herbalA_pqo_lag2_null_check", "null_result", float(r439["sections"]["Herbal_A"]["P_qo"]["lag2_perm_p_gt"])),
+        ("exp440_posctrl_2col_table_lag2_perm", "positive_claim", float(r440["corpora"]["PosCtrl_2Col_Formula_Table"]["lag2_perm_p_gt"])),
+        ("exp440_latin_apicius_lag2_null_check", "null_result", float(r440["corpora"]["Latin_Apicius_Recipes"]["lag2_perm_p_gt"])),
+        ("exp441_herbalA_start_end_odd_even_spearman", "positive_claim", float(r441["blind_odd_even_start_vs_end_18feat"]["p_value"])),
+        ("exp441_herbalA_w0_gt_med_idf_mw", "positive_claim", float(r441["zone_openness_and_specificity"]["w0_vs_medial_idf_mw_p"])),
+        ("exp442_blind_even_m1_over_m0_wilcoxon", "positive_claim", float(r442["nested_ce_gains_bits_per_token"]["M1_over_M0"]["wilcoxon_p"])),
+        ("exp442_blind_even_m2_period2_over_m1_wilcoxon", "positive_claim", float(r442["nested_ce_gains_bits_per_token"]["M2_period2_over_M1"]["wilcoxon_p"])),
+        ("exp442_blind_even_m3_pos_over_m2_wilcoxon", "positive_claim", float(r442["nested_ce_gains_bits_per_token"]["M3_pos_over_M2"]["wilcoxon_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

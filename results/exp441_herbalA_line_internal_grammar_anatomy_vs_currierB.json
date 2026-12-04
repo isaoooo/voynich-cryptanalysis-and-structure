@@ -1,0 +1,94 @@
+{
+  "experiment": "Exp441",
+  "n_herbalA_lines_ge5": 957,
+  "blind_odd_even_start_vs_end_18feat": {
+    "spearman_r": 0.92,
+    "p_value": 6.562e-08
+  },
+  "top8_start_vs_end_shifts": [
+    {
+      "feature": "S:m",
+      "start_pct": 0.52,
+      "medial_pct": 1.13,
+      "end_pct": 5.64,
+      "start_vs_end_OR": 0.088,
+      "fisher_p": 1.009e-11
+    },
+    {
+      "feature": "S:or",
+      "start_pct": 14.73,
+      "medial_pct": 8.88,
+      "end_pct": 1.88,
+      "start_vs_end_OR": 9.014,
+      "fisher_p": 1.044e-26
+    },
+    {
+      "feature": "V:a",
+      "start_pct": 8.05,
+      "medial_pct": 11.7,
+      "end_pct": 28.42,
+      "start_vs_end_OR": 0.22,
+      "fisher_p": 6.318e-32
+    },
+    {
+      "feature": "S:ol",
+      "start_pct": 11.08,
+      "medial_pct": 13.1,
+      "end_pct": 2.82,
+      "start_vs_end_OR": 4.29,
+      "fisher_p": 5.095e-13
+    },
+    {
+      "feature": "S:al",
+      "start_pct": 0.73,
+      "medial_pct": 1.98,
+      "end_pct": 2.51,
+      "start_vs_end_OR": 0.286,
+      "fisher_p": 0.003086
+    },
+    {
+      "feature": "P:ch",
+      "start_pct": 4.7,
+      "medial_pct": 20.81,
+      "end_pct": 13.79,
+      "start_vs_end_OR": 0.308,
+      "fisher_p": 4.653e-12
+    },
+    {
+      "feature": "P:qo",
+      "start_pct": 13.48,
+      "medial_pct": 7.7,
+      "end_pct": 4.81,
+      "start_vs_end_OR": 3.085,
+      "fisher_p": 3.635e-11
+    },
+    {
+      "feature": "G:p",
+      "start_pct": 5.75,
+      "medial_pct": 3.69,
+      "end_pct": 2.19,
+      "start_vs_end_OR": 2.718,
+      "fisher_p": 8.807e-05
+    }
+  ],
+  "zone_openness_and_specificity": {
+    "w0_LineStart": {
+      "n_tokens": 957,
+      "ttr_at_300": 0.6612,
+      "mean_idf_bits": 4.236
+    },
+    "Medial": {
+      "n_tokens": 5146,
+      "ttr_at_300": 0.64,
+      "mean_idf_bits": 3.291
+    },
+    "wLast_LineEnd": {
+      "n_tokens": 957,
+      "ttr_at_300": 0.6015,
+      "mean_idf_bits": 3.845
+    },
+    "w0_vs_medial_idf_mw_p": 7.38e-35,
+    "w0_vs_medial_ttr300_mw_p": 2.479e-14
+  },
+  "adjacent_same_prefix_rate_pct": 19.74
+}
