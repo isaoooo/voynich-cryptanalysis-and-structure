@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 144: 58.7% Dual-Peeled Vocabulary Compression (Exp473), Distant-Folio Mantel Control (Exp474), and w0-Specific Visual Localization (Exp475)">
+  <title>Figure 144: 58.7% Dual-Peeled Vocabulary Compression (Exp473), Distant-Folio Mantel Control (Exp474), and w0-Specific Visual Localization (Exp475)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 144 — 58.7% Stem Compression (Exp473), Distant-Quire Mantel Control (Exp474) &amp; w0-Only Visual Lock (Exp475)</text>
+  <text x="28" y="53" class="note">Full dual-peeling collapses MS 408 vocab by 58.7% (4,486-&gt;1,852); distant-quire visual Mantel is NULL (p=0.18); low-green -l/-ol link is strictly w0-localized (body p=0.28)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Vocab Compression vs Latin &amp; Italian (N=20k, Exp473)</text>
+  <text x="178.0" y="116" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Latin Celsus (real)</text>
+  <rect x="186.0" y="107" width="109.6" height="8" rx="2" fill="#94a3b8"/>
+  <text x="300.6" y="116" class="val" style="font-size:6.5px">V=5,338 | Hap=16.1% | Zipf=0.90</text>
+  <text x="178.0" y="140" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Old Italian (real)</text>
+  <rect x="186.0" y="131" width="98.3" height="8" rx="2" fill="#94a3b8"/>
+  <text x="289.3" y="140" class="val" style="font-size:6.5px">V=4,785 | Hap=15.3% | Zipf=1.02</text>
+  <text x="178.0" y="164" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 Raw</text>
+  <rect x="186.0" y="155" width="92.1" height="8" rx="2" fill="#2563eb"/>
+  <text x="283.1" y="164" class="val" style="font-size:6.5px">V=4,486 | Hap=15.2% | Zipf=1.05</text>
+  <text x="178.0" y="188" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 Margin-Unmasked</text>
+  <rect x="186.0" y="179" width="88.9" height="8" rx="2" fill="#2563eb"/>
+  <text x="279.9" y="188" class="val" style="font-size:6.5px">V=4,329 | Hap=14.7% | Zipf=1.06</text>
+  <text x="178.0" y="212" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 Full Dual-Peeled</text>
+  <rect x="186.0" y="203" width="38.0" height="8" rx="2" fill="#059669"/>
+  <text x="229.0" y="212" class="val" style="font-size:6.5px">V=1,852 | Hap=5.9% | Zipf=1.48</text>
+  <text x="40" y="246" class="val" style="font-size:6.9px;fill:#059669">• Dual-peeling cuts vocab -58.7% (hapax -9.3pp) -&gt; compact ~1,850-stem core!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Herbal-A Visual Mantel: All vs Distant (|df|&gt;=10, Exp474)</text>
+  <text x="178.0" y="332" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Dual-Peeled (All pairs)</text>
+  <rect x="186.0" y="323" width="83.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="273.9" y="332" class="val" style="font-size:6.7px">r=+0.0316 (p=0.0240 SIG)</text>
+  <text x="178.0" y="359" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Margin-Unmasked (All)</text>
+  <rect x="186.0" y="350" width="68.2" height="9" rx="2" fill="#2563eb"/>
+  <text x="259.2" y="359" class="val" style="font-size:6.7px">r=+0.0260 (p=0.0390 SIG)</text>
+  <text x="178.0" y="386" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Raw Words (All pairs)</text>
+  <rect x="186.0" y="377" width="51.7" height="9" rx="2" fill="#94a3b8"/>
+  <text x="242.7" y="386" class="val" style="font-size:6.7px">r=+0.0197 (p=0.0999 NULL)</text>
+  <text x="178.0" y="413" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Dual-Peeled (Dist &gt;=10)</text>
+  <rect x="186.0" y="404" width="49.6" height="9" rx="2" fill="#dc2626"/>
+  <text x="240.6" y="413" class="val" style="font-size:6.7px">r=+0.0189 (p=0.1818 NULL)</text>
+  <text x="40" y="454" class="axis" style="font-size:6.8px;fill:#475569">• Removing quire proximity (|df|&gt;=10) collapses whole-page visual Mantel to NULL (p=0.18)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Visual Lock Lives Strictly in w0, NOT Body/Shelf (Exp475)</text>
+  <text x="628.0" y="136" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">w0 S:l/S:ol (Exp468 ref)</text>
+  <rect x="636.0" y="127" width="100.3" height="10" rx="2" fill="#059669"/>
+  <text x="741.3" y="136" class="val" style="font-size:6.8px">r=-0.376 (p=0.00033!!)</text>
+  <text x="628.0" y="172" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">All-Words top15 stems</text>
+  <rect x="636.0" y="163" width="56.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="697.2" y="172" class="val" style="font-size:6.8px">r=-0.211 (p=0.0501)</text>
+  <text x="628.0" y="208" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Body-Only w1+ top15</text>
+  <rect x="636.0" y="199" width="31.2" height="10" rx="2" fill="#dc2626"/>
+  <text x="672.2" y="208" class="val" style="font-size:6.8px">r=-0.117 (p=0.281 NULL)</text>
+  <text x="482" y="258" class="val" style="font-size:7.3px;fill:#1e293b">Pharma Lf Shelf-Tier Check (0.0=Top .. 1.0=Bottom):</text>
+  <text x="488" y="282" class="axis" style="font-size:7.0px;fill:#475569">• All S:l/S:ol Lf labels (n=21): mean pos 0.461 vs 0.505 (MW p=0.550 NULL)</text>
+  <text x="488" y="304" class="axis" style="font-size:7.0px;fill:#475569">• Top-15 peeled stems Lf (n=8): mean pos 0.419 vs 0.503 (MW p=0.456 NULL)</text>
+  <text x="482" y="354" class="val" style="font-size:7.3px;fill:#059669">Key Epistemic Takeaway (Exp473-475):</text>
+  <text x="488" y="378" class="axis" style="font-size:6.9px;fill:#1e293b">1. 58.7% of MS 408 surface types are prefix+suffix inflections over ~1,852 stems.</text>
+  <text x="488" y="400" class="axis" style="font-size:6.9px;fill:#1e293b">2. Distant-quire whole-page visual Mantel is NULL even after dual-peeling.</text>
+  <text x="488" y="422" class="axis" style="font-size:6.9px;fill:#1e293b">3. The genuine low-green visual link lives STRICTLY in Left-Margin w0!</text>
+  <text x="28" y="498" class="note">v15.24.0 (Exp473-475): Dual-peeling compresses vocab -58.7% (4,486-&gt;1,852); distant Mantel NULL (p=0.18); low-green anchor strictly w0-localized (body p=0.28); 0 plaintext.</text>
+</svg>

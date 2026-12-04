@@ -1,0 +1,57 @@
+{
+  "experiment": "Exp473",
+  "matched_N_tokens": 20000,
+  "streams": {
+    "MS408_Raw": {
+      "n_tokens": 20000,
+      "vocab_V": 4486,
+      "ttr": 0.2243,
+      "hapax_pct_of_tokens": 15.22,
+      "hapax_pct_of_types": 67.86,
+      "zipf_alpha_r10_500": 1.0471,
+      "heaps_beta": 0.7216
+    },
+    "MS408_Margin_Unmasked": {
+      "n_tokens": 20000,
+      "vocab_V": 4329,
+      "ttr": 0.2165,
+      "hapax_pct_of_tokens": 14.66,
+      "hapax_pct_of_types": 67.73,
+      "zipf_alpha_r10_500": 1.0622,
+      "heaps_beta": 0.7177
+    },
+    "MS408_Full_Dual_Peeled": {
+      "n_tokens": 20000,
+      "vocab_V": 1852,
+      "ttr": 0.0926,
+      "hapax_pct_of_tokens": 5.92,
+      "hapax_pct_of_types": 63.88,
+      "zipf_alpha_r10_500": 1.4751,
+      "heaps_beta": 0.6683
+    },
+    "Authentic_Latin_Celsus": {
+      "n_tokens": 20000,
+      "vocab_V": 5338,
+      "ttr": 0.2669,
+      "hapax_pct_of_tokens": 16.05,
+      "hapax_pct_of_types": 60.12,
+      "zipf_alpha_r10_500": 0.895,
+      "heaps_beta": 0.7332
+    },
+    "Authentic_Old_Italian": {
+      "n_tokens": 20000,
+      "vocab_V": 4785,
+      "ttr": 0.2392,
+      "hapax_pct_of_tokens": 15.3,
+      "hapax_pct_of_types": 63.95,
+      "zipf_alpha_r10_500": 1.0176,
+      "heaps_beta": 0.7339
+    }
+  },
+  "compression_summary": {
+    "margin_unmasked_vocab_reduction_pct": 3.5,
+    "dual_peeled_vocab_reduction_pct": 58.72,
+    "margin_unmasked_hapax_token_drop_pp": 0.56,
+    "dual_peeled_hapax_token_drop_pp": 9.3
+  }
+}

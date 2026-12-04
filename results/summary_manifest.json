@@ -1,5 +1,5 @@
 {
-  "version": "15.23.0",
+  "version": "15.24.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -612,6 +612,11 @@
     "exp470_q20_unmasked_wlast_ratio": 1.241,
     "exp470_herbalA_mg_collapse_pct": 66.0,
     "exp471_herbalA_w0_wlast_jacc_ratio": 1.142,
-    "exp472_herbalA_vs_balneo_ol_or": 5.22
+    "exp472_herbalA_vs_balneo_ol_or": 5.22,
+    "exp473_dual_peeled_vocab_reduction_pct": 58.72,
+    "exp473_dual_peeled_vocab_V": 1852,
+    "exp474_dual_peeled_distant_mantel_p": 0.1818,
+    "exp475_pharma_lf_lol_shelf_p": 0.5498,
+    "exp475_herbalA_body_only_green_p": 0.28069
   }
 }

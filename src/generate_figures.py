@@ -13978,6 +13978,89 @@ def build_fig143_exp470_472(r470: dict, r471: dict, r472: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig144_exp473_475(r473: dict, r474: dict, r475: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 144: 58.7% Dual-Peeled Vocabulary Compression (Exp473), Distant-Folio Mantel Control (Exp474), and w0-Specific Visual Localization (Exp475)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 144 — 58.7% Stem Compression (Exp473), Distant-Quire Mantel Control (Exp474) &amp; w0-Only Visual Lock (Exp475)</text>')
+    lines.append('  <text x="28" y="53" class="note">Full dual-peeling collapses MS 408 vocab by 58.7% (4,486-&gt;1,852); distant-quire visual Mantel is NULL (p=0.18); low-green -l/-ol link is strictly w0-localized (body p=0.28)!</text>')
+
+    # Panel A (Top-Left): Exp473 Vocabulary Size & Hapax Compression vs Latin & Old Italian (N=20,000)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Vocab Compression vs Latin &amp; Italian (N=20k, Exp473)</text>')
+    st = r473["streams"]
+    ax0 = 186.0
+    a_rows = [
+        ("Latin Celsus (real)", st["Authentic_Latin_Celsus"], "#94a3b8"),
+        ("Old Italian (real)", st["Authentic_Old_Italian"], "#94a3b8"),
+        ("MS408 Raw", st["MS408_Raw"], "#2563eb"),
+        ("MS408 Margin-Unmasked", st["MS408_Margin_Unmasked"], "#2563eb"),
+        ("MS408 Full Dual-Peeled", st["MS408_Full_Dual_Peeled"], "#059669"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yc = 112 + idx * 24
+        bw = min(max((d["vocab_V"] / 5600.0) * 115.0, 6.0), 115.0)
+        txt = f"V={d['vocab_V']:,} | Hap={d['hapax_pct_of_tokens']:.1f}% | Zipf={d['zipf_alpha_r10_500']:.2f}"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    cs = r473["compression_summary"]
+    lines.append(f'  <text x="40" y="246" class="val" style="font-size:6.9px;fill:#059669">• Dual-peeling cuts vocab -{cs["dual_peeled_vocab_reduction_pct"]:.1f}% (hapax -{cs["dual_peeled_hapax_token_drop_pp"]:.1f}pp) -&gt; compact ~1,850-stem core!</text>')
+
+    # Panel B (Bottom-Left): Exp474 Herbal-A 16D Visual x Lexical Mantel (All vs Distant |df|>=10)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Herbal-A Visual Mantel: All vs Distant (|df|&gt;=10, Exp474)</text>')
+    rp = r474["representations"]
+    bx0 = 186.0
+    b_rows = [
+        ("Dual-Peeled (All pairs)", rp["Full_Dual_Peeled"]["all_pairs_mantel"], "#2563eb"),
+        ("Margin-Unmasked (All)", rp["Margin_Unmasked"]["all_pairs_mantel"], "#2563eb"),
+        ("Raw Words (All pairs)", rp["Raw_Words"]["all_pairs_mantel"], "#94a3b8"),
+        ("Dual-Peeled (Dist >=10)", rp["Full_Dual_Peeled"]["distant_ge10_folios_mantel"], "#dc2626"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 328 + idx * 27
+        bw = min(max((max(d["mantel_spearman_r"], 0.0) / 0.04) * 105.0, 6.0), 105.0)
+        tag = "SIG" if d["perm_p_gt"] < 0.05 else "NULL"
+        txt = f"r={d['mantel_spearman_r']:+.4f} (p={d['perm_p_gt']:.4f} {tag})"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:6.8px;fill:#475569">• Removing quire proximity (|df|&gt;=10) collapses whole-page visual Mantel to NULL (p=0.18)!</text>')
+
+    # Panel C (Right): Exp475 w0-Specific Visual Lock vs Body-Only & Pharma Shelf Nulls
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Visual Lock Lives Strictly in w0, NOT Body/Shelf (Exp475)</text>')
+    cx0 = 636.0
+    gb = r475["green_foliage_body_only"]
+    ga = r475["green_foliage_all_words"]
+    pl = r475["pharma_lf_shelf_tier_test"]["S_l_or_ol_labels"]
+    ps = r475["pharma_lf_shelf_tier_test"]["top15_peeled_stems_labels"]
+    c_rows = [
+        ("w0 S:l/S:ol (Exp468 ref)", 0.3762, "r=-0.376 (p=0.00033!!)", "#059669"),
+        ("All-Words top15 stems", abs(ga["spearman_r"]), f"r={ga['spearman_r']:+.3f} (p={ga['p_value']:.4f})", "#2563eb"),
+        ("Body-Only w1+ top15", abs(gb["spearman_r"]), f"r={gb['spearman_r']:+.3f} (p={gb['p_value']:.3f} NULL)", "#dc2626"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(c_rows):
+        yc = 132 + idx * 36
+        bw = min(max((val / 0.45) * 120.0, 6.0), 120.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+
+    lines.append('  <text x="482" y="258" class="val" style="font-size:7.3px;fill:#1e293b">Pharma Lf Shelf-Tier Check (0.0=Top .. 1.0=Bottom):</text>')
+    lines.append(f'  <text x="488" y="282" class="axis" style="font-size:7.0px;fill:#475569">• All S:l/S:ol Lf labels (n={pl["n_labels"]}): mean pos {pl["mean_shelf_pos_0top_1bot"]:.3f} vs {pl["other_mean_shelf_pos"]:.3f} (MW p={pl["mw_p_two_sided"]:.3f} NULL)</text>')
+    lines.append(f'  <text x="488" y="304" class="axis" style="font-size:7.0px;fill:#475569">• Top-15 peeled stems Lf (n={ps["n_labels"]}): mean pos {ps["mean_shelf_pos_0top_1bot"]:.3f} vs {ps["other_mean_shelf_pos"]:.3f} (MW p={ps["mw_p_two_sided"]:.3f} NULL)</text>')
+
+    lines.append('  <text x="482" y="354" class="val" style="font-size:7.3px;fill:#059669">Key Epistemic Takeaway (Exp473-475):</text>')
+    lines.append('  <text x="488" y="378" class="axis" style="font-size:6.9px;fill:#1e293b">1. 58.7% of MS 408 surface types are prefix+suffix inflections over ~1,852 stems.</text>')
+    lines.append('  <text x="488" y="400" class="axis" style="font-size:6.9px;fill:#1e293b">2. Distant-quire whole-page visual Mantel is NULL even after dual-peeling.</text>')
+    lines.append('  <text x="488" y="422" class="axis" style="font-size:6.9px;fill:#1e293b">3. The genuine low-green visual link lives STRICTLY in Left-Margin w0!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.24.0 (Exp473-475): Dual-peeling compresses vocab -58.7% (4,486-&gt;1,852); distant Mantel NULL (p=0.18); low-green anchor strictly w0-localized (body p=0.28); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14439,6 +14522,9 @@ def generate_figures() -> list[Path]:
     r470 = json.loads((RESULTS_DIR / "exp470_470exp_milestone_right_margin_wlast_suffix_unmasking_test.json").read_text(encoding="utf-8"))
     r471 = json.loads((RESULTS_DIR / "exp471_dual_margin_unmasked_stems_herbalA_to_pharma_lf_bridge.json").read_text(encoding="utf-8"))
     r472 = json.loads((RESULTS_DIR / "exp472_herbalA_compound_w0_l_ol_stems_cross_section_tracking.json").read_text(encoding="utf-8"))
+    r473 = json.loads((RESULTS_DIR / "exp473_unmasked_ms408_vocabulary_compression_and_zipf_vs_latin.json").read_text(encoding="utf-8"))
+    r474 = json.loads((RESULTS_DIR / "exp474_unmasked_stems_herbalA_93folios_pairwise_visual_mantel_retest.json").read_text(encoding="utf-8"))
+    r475 = json.loads((RESULTS_DIR / "exp475_low_green_l_ol_stems_pharma_shelf_tier_and_visual_cross_anchor.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14584,6 +14670,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig141_exp464_466_codex_5of5_flowchart_zero_fatigue_and_mechanism_showdown.svg", build_fig141_exp464_466(r464, r465, r466)),
         (FIGURES_DIR / "fig142_exp467_469_unmasked_w0_stems_compound_sol_anchor_and_wlast_ushape.svg", build_fig142_exp467_469(r467, r468, r469)),
         (FIGURES_DIR / "fig143_exp470_472_470exp_milestone_wlast_unmasking_dual_stems_and_ol_tracking.svg", build_fig143_exp470_472(r470, r471, r472)),
+        (FIGURES_DIR / "fig144_exp473_475_vocab_compression_distant_mantel_and_w0_visual_lock.svg", build_fig144_exp473_475(r473, r474, r475)),
     ]
     written = []
     for path, content in outputs:

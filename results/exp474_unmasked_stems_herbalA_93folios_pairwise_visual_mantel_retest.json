@@ -1,0 +1,48 @@
+{
+  "experiment": "Exp474",
+  "n_herbalA_folios": 87,
+  "representations": {
+    "Raw_Words": {
+      "all_pairs_mantel": {
+        "n_pairs": 3741,
+        "mantel_spearman_r": 0.0197,
+        "null_mean_r": -0.0001,
+        "perm_p_gt": 0.0999
+      },
+      "distant_ge10_folios_mantel": {
+        "n_pairs": 2620,
+        "mantel_spearman_r": 0.0072,
+        "null_mean_r": 0.0012,
+        "perm_p_gt": 0.3936
+      }
+    },
+    "Margin_Unmasked": {
+      "all_pairs_mantel": {
+        "n_pairs": 3741,
+        "mantel_spearman_r": 0.026,
+        "null_mean_r": -0.0005,
+        "perm_p_gt": 0.039
+      },
+      "distant_ge10_folios_mantel": {
+        "n_pairs": 2620,
+        "mantel_spearman_r": 0.0084,
+        "null_mean_r": 0.0002,
+        "perm_p_gt": 0.3437
+      }
+    },
+    "Full_Dual_Peeled": {
+      "all_pairs_mantel": {
+        "n_pairs": 3741,
+        "mantel_spearman_r": 0.0316,
+        "null_mean_r": -0.0003,
+        "perm_p_gt": 0.024
+      },
+      "distant_ge10_folios_mantel": {
+        "n_pairs": 2620,
+        "mantel_spearman_r": 0.0189,
+        "null_mean_r": -0.0,
+        "perm_p_gt": 0.1818
+      }
+    }
+  }
+}

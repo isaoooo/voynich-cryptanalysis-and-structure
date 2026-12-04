@@ -1,0 +1,81 @@
+{
+  "experiment": "Exp475",
+  "pharma_lf_shelf_tier_test": {
+    "S_l_or_ol_labels": {
+      "n_labels": 21,
+      "mean_shelf_pos_0top_1bot": 0.4612,
+      "other_mean_shelf_pos": 0.5046,
+      "mw_p_two_sided": 0.54985
+    },
+    "top15_peeled_stems_labels": {
+      "n_labels": 8,
+      "mean_shelf_pos_0top_1bot": 0.4189,
+      "other_mean_shelf_pos": 0.5034,
+      "mw_p_two_sided": 0.45612
+    }
+  },
+  "herbalA_body_only_w1plus_top15_stems_vs_16d_top5": [
+    {
+      "feature": "horizontal_paint_std",
+      "spearman_r": 0.162,
+      "p_value": 0.13379
+    },
+    {
+      "feature": "green_foliage_pct",
+      "spearman_r": -0.117,
+      "p_value": 0.28069
+    },
+    {
+      "feature": "pigment_hue_entropy_bits",
+      "spearman_r": 0.1165,
+      "p_value": 0.28243
+    },
+    {
+      "feature": "vertical_paint_centroid",
+      "spearman_r": -0.1155,
+      "p_value": 0.28681
+    },
+    {
+      "feature": "horiz_paint_right_minus_left_pct",
+      "spearman_r": -0.1102,
+      "p_value": 0.30971
+    }
+  ],
+  "herbalA_all_words_top15_stems_vs_16d_top5": [
+    {
+      "feature": "green_foliage_pct",
+      "spearman_r": -0.2107,
+      "p_value": 0.05012
+    },
+    {
+      "feature": "vertical_paint_centroid",
+      "spearman_r": -0.1471,
+      "p_value": 0.17383
+    },
+    {
+      "feature": "horizontal_paint_std",
+      "spearman_r": 0.1457,
+      "p_value": 0.17826
+    },
+    {
+      "feature": "pigment_hue_entropy_bits",
+      "spearman_r": 0.1249,
+      "p_value": 0.24918
+    },
+    {
+      "feature": "horiz_paint_right_minus_left_pct",
+      "spearman_r": -0.1141,
+      "p_value": 0.29252
+    }
+  ],
+  "green_foliage_body_only": {
+    "feature": "green_foliage_pct",
+    "spearman_r": -0.117,
+    "p_value": 0.28069
+  },
+  "green_foliage_all_words": {
+    "feature": "green_foliage_pct",
+    "spearman_r": -0.2107,
+    "p_value": 0.05012
+  }
+}

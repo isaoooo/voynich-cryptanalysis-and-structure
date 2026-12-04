@@ -2051,3 +2051,14 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **Cross-Section Tracking of Low-Green Compound `-l/-ol` Stems (`exp472`)**: The top peeled stems behind Herbal-A's #1/#2 visual anchor (`tchol, chol, tol, kol, ychol, tshol, kchol, ycheol`) concentrate overwhelmingly in **Herbal-A (`7.56%`) and Pharma (`5.14%`, including `9/205` Pharma `Lf` plant labels: `okol, chol, shol, oteol, ytchol, otol`)** vs Balneo (`1.54%`, **`OR = 5.22x, p = 1.18e-73`**), Q20 (`1.49%`), Herbal-B (`1.36%`), and Zodiac (`1.63%`; `0` historical plaintext words claimed).
 
 ![Figure 143 — 470-Exp Milestone: Right-Margin wLast Unmasking, Dual-Margin Same-Folio Stems & Herbal-A/Pharma -l/-ol Tracking](../figures/fig143_exp470_472_470exp_milestone_wlast_unmasking_dual_stems_and_ol_tracking.svg)
+
+
+---
+
+## 141. `58.7%` Dual-Peeled Vocabulary Compression, Distant-Quire Mantel Control & Strictly `w0`-Localized Visual Lock (`exp473`–`exp475`, `Fig. 144`)
+
+- **Margin-Unmasked & Dual-Peeled Vocabulary Compression vs. Latin & Old Italian (`exp473`)**: At matched `N = 20,000` tokens, raw MS 408 (`V = 4,486`, `HapTok = 15.22%`, `Zipf = 1.047`, `Heaps = 0.722`) closely tracks authentic Old Italian (`V = 4,785`, `HapTok = 15.30%`, `Zipf = 1.018`, `Heaps = 0.734`); margin-unmasking (`P0 p/f`, `w0` rot-prefix, `wLast -m/-g`) trims `-3.50%` (`V = 4,329`), whereas **full dual-peeling collapses `58.72%` of surface types (`4,486 -> 1,852` stems)** and cuts token hapax rate by `-9.30` pp (`15.22% -> 5.92%`), exposing a remarkably compact `~1,850`-stem combinatorial core.
+- **Distant-Quire (`|df| >= 10`) Herbal-A Visual Mantel Control (`exp474`)**: Although dual-peeling lifts all-pairs Herbal-A 16D visual × lexical Mantel from `r = +0.0197 (p = 0.100)` to `r = +0.0316 (p = 0.024)`, restricting strictly to **distant folio pairs (`|df| >= 10`, eliminating quire proximity)** collapses ALL 3 representations to **NULL** (`Raw r = +0.007, p = 0.394`; `Margin-Unmasked r = +0.008, p = 0.344`; `Full Dual-Peeled r = +0.019, p = 0.182`).
+- **Pharma Shelf-Tier & Body-Only (`w1..wLast`) Visual Localization Check (`exp475`)**: On Pharma `Lf` plant labels, `-l/-ol` labels (`0.461` vs `0.505`, `p = 0.550`) and top-15 peeled stems (`0.419` vs `0.503`, `p = 0.456`) show no significant shelf-tier bias. Crucially, on Herbal-A, **body-only (`w1..wLast`) top-15 `-l/-ol` stems vs `green_foliage_pct` are NULL (`r = -0.117, p = 0.281`)**, proving the strong `r = -0.376 (p = 0.00033)` visual anchor lives **strictly in the Left-Margin `w0` slot** (`0` historical plaintext words claimed).
+
+![Figure 144 — 58.7% Stem Compression, Distant-Quire Mantel Control & w0-Only Visual Lock](../figures/fig144_exp473_475_vocab_compression_distant_mantel_and_w0_visual_lock.svg)
