@@ -1,5 +1,5 @@
 {
-  "version": "15.30.0",
+  "version": "15.31.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -651,6 +651,12 @@
     "exp492_consonant_skel_vocab": 849,
     "exp492_pharma_lf_skel_cov_pct": 81.46,
     "exp493_pos_std_ratio_vs_italian_abjad": 2.78,
-    "exp493_kl_asym_ratio_vs_italian_abjad": 2.62
+    "exp493_kl_asym_ratio_vs_italian_abjad": 2.62,
+    "exp494_ms408_core_blind_dag_pct": 77.59,
+    "exp494_pinyin_blind_dag_pct": 91.42,
+    "exp495_top30_skel_cov_pct": 88.74,
+    "exp495_top30_odd_even_pos_r": 0.8763,
+    "exp496_ms408_gates_of_4": 4,
+    "exp496_pinyin_gates_of_4": 3
   }
 }

@@ -1,0 +1,148 @@
+{
+  "experiment": "Exp496",
+  "matched_N_words": 20000,
+  "mechanisms": {
+    "MS408_DualPeeled_Core": {
+      "mechanism": "MS408_DualPeeled_Core",
+      "gate1_blind_dag_pct": 79.49,
+      "gate2_char_kl_asym_bits": 3.9652,
+      "gate3_top50_pos_std": 0.0906,
+      "gate4_med_fano": 1.2635,
+      "gates_passed": {
+        "G1_DAG_ge_75pct": true,
+        "G2_KL_ge_2_50b": true,
+        "G3_PosStd_ge_0_075": true,
+        "G4_Fano_ge_1_20": true
+      },
+      "n_gates_passed_of_4": 4
+    },
+    "M1_Old_Italian_Abjad_Wrapped": {
+      "mechanism": "M1_Old_Italian_Abjad_Wrapped",
+      "gate1_blind_dag_pct": 68.84,
+      "gate2_char_kl_asym_bits": 1.511,
+      "gate3_top50_pos_std": 0.0326,
+      "gate4_med_fano": 1.0522,
+      "gates_passed": {
+        "G1_DAG_ge_75pct": false,
+        "G2_KL_ge_2_50b": false,
+        "G3_PosStd_ge_0_075": false,
+        "G4_Fano_ge_1_20": false
+      },
+      "n_gates_passed_of_4": 0
+    },
+    "M2_Mandarin_Pinyin_Wrapped": {
+      "mechanism": "M2_Mandarin_Pinyin_Wrapped",
+      "gate1_blind_dag_pct": 91.41,
+      "gate2_char_kl_asym_bits": 9.1458,
+      "gate3_top50_pos_std": 0.0311,
+      "gate4_med_fano": 1.2656,
+      "gates_passed": {
+        "G1_DAG_ge_75pct": true,
+        "G2_KL_ge_2_50b": true,
+        "G3_PosStd_ge_0_075": false,
+        "G4_Fano_ge_1_20": true
+      },
+      "n_gates_passed_of_4": 3
+    },
+    "M3_Apicius_1Line_Recipe_Abjad": {
+      "mechanism": "M3_Apicius_1Line_Recipe_Abjad",
+      "gate1_blind_dag_pct": 66.97,
+      "gate2_char_kl_asym_bits": 1.5671,
+      "gate3_top50_pos_std": 0.0799,
+      "gate4_med_fano": 1.3537,
+      "gates_passed": {
+        "G1_DAG_ge_75pct": false,
+        "G2_KL_ge_2_50b": false,
+        "G3_PosStd_ge_0_075": true,
+        "G4_Fano_ge_1_20": true
+      },
+      "n_gates_passed_of_4": 2
+    },
+    "M4_Constructive_DAG_Slot_Notation": {
+      "mechanism": "M4_Constructive_DAG_Slot_Notation",
+      "gate1_blind_dag_pct": 100.0,
+      "gate2_char_kl_asym_bits": 11.2263,
+      "gate3_top50_pos_std": 0.2643,
+      "gate4_med_fano": 1.0587,
+      "gates_passed": {
+        "G1_DAG_ge_75pct": true,
+        "G2_KL_ge_2_50b": true,
+        "G3_PosStd_ge_0_075": true,
+        "G4_Fano_ge_1_20": false
+      },
+      "n_gates_passed_of_4": 3
+    }
+  },
+  "summary_table": [
+    {
+      "mechanism": "MS408_DualPeeled_Core",
+      "gate1_blind_dag_pct": 79.49,
+      "gate2_char_kl_asym_bits": 3.9652,
+      "gate3_top50_pos_std": 0.0906,
+      "gate4_med_fano": 1.2635,
+      "gates_passed": {
+        "G1_DAG_ge_75pct": true,
+        "G2_KL_ge_2_50b": true,
+        "G3_PosStd_ge_0_075": true,
+        "G4_Fano_ge_1_20": true
+      },
+      "n_gates_passed_of_4": 4
+    },
+    {
+      "mechanism": "M1_Old_Italian_Abjad_Wrapped",
+      "gate1_blind_dag_pct": 68.84,
+      "gate2_char_kl_asym_bits": 1.511,
+      "gate3_top50_pos_std": 0.0326,
+      "gate4_med_fano": 1.0522,
+      "gates_passed": {
+        "G1_DAG_ge_75pct": false,
+        "G2_KL_ge_2_50b": false,
+        "G3_PosStd_ge_0_075": false,
+        "G4_Fano_ge_1_20": false
+      },
+      "n_gates_passed_of_4": 0
+    },
+    {
+      "mechanism": "M2_Mandarin_Pinyin_Wrapped",
+      "gate1_blind_dag_pct": 91.41,
+      "gate2_char_kl_asym_bits": 9.1458,
+      "gate3_top50_pos_std": 0.0311,
+      "gate4_med_fano": 1.2656,
+      "gates_passed": {
+        "G1_DAG_ge_75pct": true,
+        "G2_KL_ge_2_50b": true,
+        "G3_PosStd_ge_0_075": false,
+        "G4_Fano_ge_1_20": true
+      },
+      "n_gates_passed_of_4": 3
+    },
+    {
+      "mechanism": "M3_Apicius_1Line_Recipe_Abjad",
+      "gate1_blind_dag_pct": 66.97,
+      "gate2_char_kl_asym_bits": 1.5671,
+      "gate3_top50_pos_std": 0.0799,
+      "gate4_med_fano": 1.3537,
+      "gates_passed": {
+        "G1_DAG_ge_75pct": false,
+        "G2_KL_ge_2_50b": false,
+        "G3_PosStd_ge_0_075": true,
+        "G4_Fano_ge_1_20": true
+      },
+      "n_gates_passed_of_4": 2
+    },
+    {
+      "mechanism": "M4_Constructive_DAG_Slot_Notation",
+      "gate1_blind_dag_pct": 100.0,
+      "gate2_char_kl_asym_bits": 11.2263,
+      "gate3_top50_pos_std": 0.2643,
+      "gate4_med_fano": 1.0587,
+      "gates_passed": {
+        "G1_DAG_ge_75pct": true,
+        "G2_KL_ge_2_50b": true,
+        "G3_PosStd_ge_0_075": true,
+        "G4_Fano_ge_1_20": false
+      },
+      "n_gates_passed_of_4": 3
+    }
+  ]
+}

@@ -509,6 +509,9 @@ from exp490_490exp_milestone_1852_core_stems_internal_anatomy_and_residual_bits 
 from exp491_core_stem_all_char_contrasts_grammar_vs_lexical_scan import run_exp491
 from exp492_vowel_neutralized_consonant_skeleton_cohesion_and_compression import run_exp492
 from exp493_150fig_milestone_abjad_vs_collapsed_syllabary_3gate_showdown import run_exp493
+from exp494_core_stem_strict_char_dag_topological_order_audit import run_exp494
+from exp495_top30_consonant_skeletons_cross_domain_and_vowel_atlas import run_exp495
+from exp496_dag_plus_line_slot_4mechanism_final_showdown import run_exp496
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -518,7 +521,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.30.0 — 493 Experiments, 150 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.31.0 — 496 Experiments, 151 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1029,6 +1032,9 @@ def main():
     r491 = run_exp491()
     r492 = run_exp492()
     r493 = run_exp493()
+    r494 = run_exp494()
+    r495 = run_exp495()
+    r496 = run_exp496()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1045,7 +1051,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.30.0",
+        "version": "15.31.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1697,6 +1703,12 @@ def main():
             "exp492_pharma_lf_skel_cov_pct": r492["pharma_lf_to_herbalA_bridge"]["skeleton_cov_in_herbalA_pct"],
             "exp493_pos_std_ratio_vs_italian_abjad": r493["key_ratios"]["ms408_over_italian_abjad_pos_std"],
             "exp493_kl_asym_ratio_vs_italian_abjad": r493["key_ratios"]["ms408_over_italian_abjad_asym_kl"],
+            "exp494_ms408_core_blind_dag_pct": r494["by_stream"]["MS408_DualPeeled_Core"]["blind_forward_dag_pct"],
+            "exp494_pinyin_blind_dag_pct": r494["by_stream"]["Mandarin_Pinyin_Syllables"]["blind_forward_dag_pct"],
+            "exp495_top30_skel_cov_pct": r495["top30_prose_coverage_pct"],
+            "exp495_top30_odd_even_pos_r": r495["blind_odd_even_top30_replication"]["line_position_spearman_r"],
+            "exp496_ms408_gates_of_4": r496["mechanisms"]["MS408_DualPeeled_Core"]["n_gates_passed_of_4"],
+            "exp496_pinyin_gates_of_4": r496["mechanisms"]["M2_Mandarin_Pinyin_Wrapped"]["n_gates_passed_of_4"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

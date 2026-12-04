@@ -1,0 +1,115 @@
+{
+  "experiment": "Exp494",
+  "ranked_by_blind_forward_dag_pct": [
+    {
+      "stream": "Mandarin_Pinyin_Syllables",
+      "n_test_bigrams": 14316,
+      "blind_forward_dag_pct": 91.42,
+      "null_mean_pct": 49.59,
+      "z_score": 3.57,
+      "perm_p": 0.001,
+      "frozen_train_order": "ywcsvuiazeonghr"
+    },
+    {
+      "stream": "MS408_Raw_Words",
+      "n_test_bigrams": 63525,
+      "blind_forward_dag_pct": 79.77,
+      "null_mean_pct": 49.97,
+      "z_score": 4.7,
+      "perm_p": 0.001,
+      "frozen_train_order": "psqoktachilerndy"
+    },
+    {
+      "stream": "MS408_DualPeeled_Core",
+      "n_test_bigrams": 26497,
+      "blind_forward_dag_pct": 77.59,
+      "null_mean_pct": 49.97,
+      "z_score": 3.56,
+      "perm_p": 0.001,
+      "frozen_train_order": "lyqktepfsodaichr"
+    },
+    {
+      "stream": "Old_Italian_Abjad_Consonants",
+      "n_test_bigrams": 11743,
+      "blind_forward_dag_pct": 68.84,
+      "null_mean_pct": 49.82,
+      "z_score": 3.38,
+      "perm_p": 0.001,
+      "frozen_train_order": "fvdcqhmspbglntrz"
+    },
+    {
+      "stream": "Latin_Abjad_Consonants",
+      "n_test_bigrams": 18467,
+      "blind_forward_dag_pct": 65.38,
+      "null_mean_pct": 49.94,
+      "z_score": 4.08,
+      "perm_p": 0.001,
+      "frozen_train_order": "fvxhcpglrnqdbstm"
+    },
+    {
+      "stream": "Latin_Celsus_Full_Words",
+      "n_test_bigrams": 40659,
+      "blind_forward_dag_pct": 60.94,
+      "null_mean_pct": 50.09,
+      "z_score": 4.66,
+      "perm_p": 0.001,
+      "frozen_train_order": "pcrdqulioabemnst"
+    }
+  ],
+  "by_stream": {
+    "Mandarin_Pinyin_Syllables": {
+      "stream": "Mandarin_Pinyin_Syllables",
+      "n_test_bigrams": 14316,
+      "blind_forward_dag_pct": 91.42,
+      "null_mean_pct": 49.59,
+      "z_score": 3.57,
+      "perm_p": 0.001,
+      "frozen_train_order": "ywcsvuiazeonghr"
+    },
+    "MS408_Raw_Words": {
+      "stream": "MS408_Raw_Words",
+      "n_test_bigrams": 63525,
+      "blind_forward_dag_pct": 79.77,
+      "null_mean_pct": 49.97,
+      "z_score": 4.7,
+      "perm_p": 0.001,
+      "frozen_train_order": "psqoktachilerndy"
+    },
+    "MS408_DualPeeled_Core": {
+      "stream": "MS408_DualPeeled_Core",
+      "n_test_bigrams": 26497,
+      "blind_forward_dag_pct": 77.59,
+      "null_mean_pct": 49.97,
+      "z_score": 3.56,
+      "perm_p": 0.001,
+      "frozen_train_order": "lyqktepfsodaichr"
+    },
+    "Old_Italian_Abjad_Consonants": {
+      "stream": "Old_Italian_Abjad_Consonants",
+      "n_test_bigrams": 11743,
+      "blind_forward_dag_pct": 68.84,
+      "null_mean_pct": 49.82,
+      "z_score": 3.38,
+      "perm_p": 0.001,
+      "frozen_train_order": "fvdcqhmspbglntrz"
+    },
+    "Latin_Abjad_Consonants": {
+      "stream": "Latin_Abjad_Consonants",
+      "n_test_bigrams": 18467,
+      "blind_forward_dag_pct": 65.38,
+      "null_mean_pct": 49.94,
+      "z_score": 4.08,
+      "perm_p": 0.001,
+      "frozen_train_order": "fvxhcpglrnqdbstm"
+    },
+    "Latin_Celsus_Full_Words": {
+      "stream": "Latin_Celsus_Full_Words",
+      "n_test_bigrams": 40659,
+      "blind_forward_dag_pct": 60.94,
+      "null_mean_pct": 50.09,
+      "z_score": 4.66,
+      "perm_p": 0.001,
+      "frozen_train_order": "pcrdqulioabemnst"
+    }
+  }
+}

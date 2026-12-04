@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 151: Blind Word-Internal Character DAG (Exp494), Top-30 Consonant Skeletons Atlas (Exp495), and 4-Gate Mechanism Showdown (Exp496)">
+  <title>Figure 151: Blind Word-Internal Character DAG (Exp494), Top-30 Consonant Skeletons Atlas (Exp495), and 4-Gate Mechanism Showdown (Exp496)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 151 — Blind Word-Internal DAG (Exp494), Top-30 Skeletons Atlas (Exp495) &amp; 4-Gate Showdown (Exp496)</text>
+  <text x="28" y="53" class="note">MS408 Core hits 77.6% blind DAG (between Pinyin 91.4% &amp; Abjads 65-69%); Top-30 skeletons cover 88.7% (r=+0.88); ONLY MS408 passes 4/4!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Blind Word-Internal Character DAG (Exp494)</text>
+  <text x="178.0" y="114" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Mandarin_Pinyin</text>
+  <rect x="186.0" y="105" width="105.1" height="8" rx="2" fill="#2563eb"/>
+  <text x="296.1" y="114" class="val" style="font-size:6.4px">91.42% (z=+3.57, p=0.001)</text>
+  <text x="178.0" y="135" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">MS408_Raw_Words</text>
+  <rect x="186.0" y="126" width="91.7" height="8" rx="2" fill="#059669"/>
+  <text x="282.7" y="135" class="val" style="font-size:6.4px">79.77% (z=+4.70, p=0.001)</text>
+  <text x="178.0" y="156" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">MS408_DualPeeled_Core</text>
+  <rect x="186.0" y="147" width="89.2" height="8" rx="2" fill="#059669"/>
+  <text x="280.2" y="156" class="val" style="font-size:6.4px">77.59% (z=+3.56, p=0.001)</text>
+  <text x="178.0" y="177" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Old_Italian_Abjad</text>
+  <rect x="186.0" y="168" width="79.2" height="8" rx="2" fill="#94a3b8"/>
+  <text x="270.2" y="177" class="val" style="font-size:6.4px">68.84% (z=+3.38, p=0.001)</text>
+  <text x="178.0" y="198" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Latin_Abjad</text>
+  <rect x="186.0" y="189" width="75.2" height="8" rx="2" fill="#94a3b8"/>
+  <text x="266.2" y="198" class="val" style="font-size:6.4px">65.38% (z=+4.08, p=0.001)</text>
+  <text x="178.0" y="219" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Latin_Celsus</text>
+  <rect x="186.0" y="210" width="70.1" height="8" rx="2" fill="#94a3b8"/>
+  <text x="261.1" y="219" class="val" style="font-size:6.4px">60.94% (z=+4.66, p=0.001)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.7px;fill:#059669">• MS408 Raw (79.8%) &amp; Core (77.6%) sit +9 to +17 pp above Italian/Latin!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Top-30 Consonant Skeletons Atlas (Exp495, 88.7% Cov)</text>
+  <text x="120.0" y="328" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">skel "k"</text>
+  <rect x="128.0" y="319" width="95.4" height="8" rx="2" fill="#2563eb"/>
+  <text x="228.4" y="328" class="val" style="font-size:6.2px">16.4% | pos=0.49 | Balneo | a/e/o=34/49/17</text>
+  <text x="120.0" y="349" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">skel "V"</text>
+  <rect x="128.0" y="340" width="71.9" height="8" rx="2" fill="#2563eb"/>
+  <text x="204.9" y="349" class="val" style="font-size:6.2px">12.3% | pos=0.47 | Herbal_A | a/e/o=47/33/20</text>
+  <text x="120.0" y="370" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">skel "d"</text>
+  <rect x="128.0" y="361" width="52.1" height="8" rx="2" fill="#2563eb"/>
+  <text x="185.1" y="370" class="val" style="font-size:6.2px">8.9% | pos=0.56 | Balneo | a/e/o=33/44/23</text>
+  <text x="120.0" y="391" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">skel "t"</text>
+  <rect x="128.0" y="382" width="50.9" height="8" rx="2" fill="#2563eb"/>
+  <text x="183.9" y="391" class="val" style="font-size:6.2px">8.7% | pos=0.54 | Zodiac_Lz | a/e/o=35/40/24</text>
+  <text x="120.0" y="412" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">skel "ch"</text>
+  <rect x="128.0" y="403" width="35.6" height="8" rx="2" fill="#2563eb"/>
+  <text x="168.6" y="412" class="val" style="font-size:6.2px">6.1% | pos=0.43 | Herbal_A | a/e/o=4/47/49</text>
+  <text x="120.0" y="433" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">skel "l"</text>
+  <rect x="128.0" y="424" width="28.2" height="8" rx="2" fill="#2563eb"/>
+  <text x="161.2" y="433" class="val" style="font-size:6.2px">4.8% | pos=0.58 | Balneo | a/e/o=37/4/59</text>
+  <text x="40" y="460" class="axis" style="font-size:6.7px;fill:#059669">• Blind Odd-&gt;Even Top-30: Pos r=+0.876 (p=2.2e-10) | Herbal-A r=+0.840!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 4-Gate DAG + Line-Slot Showdown (Exp496, N=20,000)</text>
+  <text x="482" y="110" class="axis" style="font-size:6.8px;fill:#475569">Gates: [1] DAG&gt;=75%  [2] KL&gt;=2.5b  [3] PosStd&gt;=0.075  [4] Fano&gt;=1.20</text>
+  <text x="652.0" y="144" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">MS408_DualPeeled_Core</text>
+  <rect x="660.0" y="135" width="120.0" height="10" rx="2" fill="#059669"/>
+  <text x="786.0" y="144" class="val" style="font-size:7.2px;fill:#059669">4/4</text>
+  <text x="482" y="158" class="axis" style="font-size:6.4px;fill:#475569">DAG=79.5% | KL=3.97b | Pos=0.091 | Fano=1.26</text>
+  <text x="652.0" y="186" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">M1_Old_Italian_Abjad</text>
+  <rect x="660.0" y="177" width="6.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="672.0" y="186" class="val" style="font-size:7.2px;fill:#dc2626">0/4</text>
+  <text x="482" y="200" class="axis" style="font-size:6.4px;fill:#475569">DAG=68.8% | KL=1.51b | Pos=0.033 | Fano=1.05</text>
+  <text x="652.0" y="228" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">M2_Mandarin_Pinyin</text>
+  <rect x="660.0" y="219" width="90.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="756.0" y="228" class="val" style="font-size:7.2px;fill:#2563eb">3/4</text>
+  <text x="482" y="242" class="axis" style="font-size:6.4px;fill:#475569">DAG=91.4% | KL=9.15b | Pos=0.031 | Fano=1.27</text>
+  <text x="652.0" y="270" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">M3_Apicius_1Line 1L-Abj</text>
+  <rect x="660.0" y="261" width="60.0" height="10" rx="2" fill="#d97706"/>
+  <text x="726.0" y="270" class="val" style="font-size:7.2px;fill:#d97706">2/4</text>
+  <text x="482" y="284" class="axis" style="font-size:6.4px;fill:#475569">DAG=67.0% | KL=1.57b | Pos=0.080 | Fano=1.35</text>
+  <text x="652.0" y="312" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">M4_Constructive_DAG_Slot</text>
+  <rect x="660.0" y="303" width="90.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="756.0" y="312" class="val" style="font-size:7.2px;fill:#2563eb">3/4</text>
+  <text x="482" y="326" class="axis" style="font-size:6.4px;fill:#475569">DAG=100.0% | KL=11.23b | Pos=0.264 | Fano=1.06</text>
+  <line x1="482" y1="364" x2="880" y2="364" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="388" class="val" style="font-size:7.2px;fill:#059669">Verdict: ONLY Real MS 408 Core Passes 4/4 Gates!</text>
+  <text x="482" y="410" class="axis" style="font-size:6.8px;fill:#1e293b">• Pinyin (3/4) matches DAG+KL+Fano but fails 1-line PosStd (0.031).</text>
+  <text x="482" y="430" class="axis" style="font-size:6.8px;fill:#1e293b">• Apicius 1L-Abjad (2/4) matches Pos+Fano but fails word DAG &amp; KL.</text>
+  <text x="482" y="452" class="val" style="font-size:6.9px;fill:#2563eb">-&gt; MS408 sits at exact intersection: Strict Syllable-DAG x 1-Line Record!</text>
+  <text x="28" y="498" class="note">v15.31.0 (Exp494-496): Blind DAG 77.6% (p=0.001); Top-30 skeletons cover 88.7% (r=+0.88); ONLY MS408 passes 4/4 DAG+Line gates; 0 plaintext.</text>
+</svg>

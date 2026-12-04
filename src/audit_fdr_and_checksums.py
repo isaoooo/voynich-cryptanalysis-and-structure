@@ -447,6 +447,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r491 = load("exp491_core_stem_all_char_contrasts_grammar_vs_lexical_scan.json")
     r492 = load("exp492_vowel_neutralized_consonant_skeleton_cohesion_and_compression.json")
     r493 = load("exp493_150fig_milestone_abjad_vs_collapsed_syllabary_3gate_showdown.json")
+    r494 = load("exp494_core_stem_strict_char_dag_topological_order_audit.json")
+    r495 = load("exp495_top30_consonant_skeletons_cross_domain_and_vowel_atlas.json")
+    r496 = load("exp496_dag_plus_line_slot_4mechanism_final_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1255,6 +1258,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp491_core_top2_ly_pos_switch_wilcoxon", "positive_claim", float(r491["top10_strongest_pos_switches"][1]["pos_wilcoxon_p"])),
         ("exp492_herbalA_consonant_skel_cohesion_perm", "positive_claim", float(r492["within_folio_cohesion"]["Herbal_A"]["Consonant_Skeleton"]["perm_p"])),
         ("exp492_q20_consonant_skel_cohesion_perm", "positive_claim", float(r492["within_folio_cohesion"]["Q20"]["Consonant_Skeleton"]["perm_p"])),
+        ("exp494_ms408_core_blind_char_dag_perm", "positive_claim", float(r494["by_stream"]["MS408_DualPeeled_Core"]["perm_p"])),
+        ("exp494_ms408_raw_blind_char_dag_perm", "positive_claim", float(r494["by_stream"]["MS408_Raw_Words"]["perm_p"])),
+        ("exp495_top30_skel_odd_even_pos_spearman", "positive_claim", float(r495["blind_odd_even_top30_replication"]["line_position_p"])),
+        ("exp495_top30_skel_odd_even_herbalA_spearman", "positive_claim", float(r495["blind_odd_even_top30_replication"]["herbalA_share_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

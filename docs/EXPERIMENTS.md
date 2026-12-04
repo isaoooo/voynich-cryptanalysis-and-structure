@@ -2141,3 +2141,17 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
   - **Gate 3 (Internal `L -> R` Character Bigram Asymmetry `KL(P(a,b)||P(b,a))`)**: `MS408 = 3.965 bits` — **`2.62x`** `Old_Italian_Abjad` (`1.511b`), **`2.71x`** `Latin_16Class_Syllabary` (`1.461b`), **`4.95x`** `Latin_Abjad` (`0.801b`). Zero historical plaintext words claimed.
 
 ![Figure 150 — 150-Figure Milestone: Core Contrasts, Consonant Skeleton & 3-Gate Compact Showdown](../figures/fig150_exp491_493_150fig_milestone_core_contrasts_skeleton_and_3gate_showdown.svg)
+
+
+---
+
+## 148. Blind Word-Internal Character DAG, Top-30 Skeletons Atlas & 4-Gate Mechanism Showdown (`exp494`–`exp496`, `Fig. 151`, `v15.31.0`)
+
+- **`exp494_core_stem_strict_char_dag_topological_order_audit.py`**: Learns the optimal 1D topological character order strictly on Half 1 (Odd folios for MS 408) and evaluates blind forward-order compliance (`%` of non-self adjacent bigrams `c1 != c2` flowing strictly `L -> R`) on Half 2 (Even folios).
+  - `MS408_Raw_Words` reaches **`79.77%` (`z = +4.70, p = 0.001`)** and `MS408_DualPeeled_Core` reaches **`77.59%` (`z = +3.56, p = 0.001`)**, sitting **`+9` to `+17` pp** above `Old_Italian_Abjad` (`68.84%`), `Latin_Abjad` (`65.38%`), and `Latin_Celsus` (`60.94%`), approaching strict phonological-DAG `Mandarin_Pinyin` (`91.42%`).
+- **`exp495_top30_consonant_skeletons_cross_domain_and_vowel_atlas.py`**: Maps the Top-30 consonant skeletons (`88.74%` of all MS 408 prose) across all 6 codex domains (`Herbal_A, Balneo, Q20, Pharma_Lf, Pharma_Lc, Zodiac_Lz`) and internal vowel shares (`a/e/o`).
+  - Blind Odd→Even replication across Top-30 skeletons: line position **`r = +0.8763 (p = 2.22e-10)`**, Herbal-A share **`r = +0.8403 (p = 6.31e-9)`**. Clean specializations emerge (`sh/ch/kch` early Herbal-A; `r` late Pharma `Lf`; `t` peak Zodiac `Lz`; `k/d/l` Balneo).
+- **`exp496_dag_plus_line_slot_4mechanism_final_showdown.py`**: 4-gate simultaneous showdown (`DAG >= 75%`, `KL >= 2.50b`, `PosStd >= 0.075`, `Fano >= 1.20`, matched `N = 20,000`):
+  - **ONLY real `MS408_DualPeeled_Core` passes `4/4`** (`DAG = 79.5%`, `KL = 3.97b`, `PosStd = 0.0906`, `Fano = 1.264`). `M2_Mandarin_Pinyin` (`3/4`) passes DAG+KL+Fano but fails 1-line `PosStd (0.031)`, while `M3_Apicius_1Line_Abjad` (`2/4`) passes PosStd+Fano but fails word DAG (`67.0%`) and KL (`1.57b`). Zero historical plaintext words claimed.
+
+![Figure 151 — Blind Word-Internal Character DAG, Top-30 Skeletons Atlas & 4-Gate Mechanism Showdown](../figures/fig151_exp494_496_blind_char_dag_top30_skeletons_and_4gate_showdown.svg)
