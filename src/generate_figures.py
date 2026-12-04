@@ -13897,6 +13897,87 @@ def build_fig142_exp467_469(r467: dict, r468: dict, r469: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig143_exp470_472(r470: dict, r471: dict, r472: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 143: 470-Exp Milestone — Right-Margin wLast Unmasking (Exp470), Dual-Margin Same-Folio Stems (Exp471), and Herbal-A/Pharma Low-Green -l/-ol Stems (Exp472)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 143 (470-Exp Milestone) — Right-Margin wLast Unmasking (Exp470), Dual-Margin Stems (Exp471) &amp; -l/-ol Tracking (Exp472)</text>')
+    lines.append('  <text x="28" y="53" class="note">Peeling wLast closing suffixes unmasks same-folio stems in Herbal-A (1.45x) &amp; Q20 (1.24x, p=0.001); low-green -l/-ol stems concentrate 5.2x in Herbal-A &amp; Pharma (p=1.2e-73)!</text>')
+
+    # Panel A (Top-Left): Exp470 Right-Margin wLast Unmasking
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Right-Margin wLast Suffix Unmasking (Exp470)</text>')
+    ax0 = 186.0
+    ha70 = r470["Herbal_A_S1"]
+    ba70 = r470["Balneo_S2"]
+    q270 = r470["Q20_Recipes_S3"]
+    a_rows = [
+        ("Herbal-A Unmasked wLast", ha70["strictly_unmasked_peeled_wLast_same_folio_echo"]["ratio"], f"{ha70['strictly_unmasked_peeled_wLast_same_folio_echo']['ratio']:.2f}x ({ha70['strictly_unmasked_peeled_wLast_same_folio_echo']['obs_pct']:.1f}% vs {ha70['strictly_unmasked_peeled_wLast_same_folio_echo']['cross_folio_null_pct']:.1f}%, p=0.001!)", "#059669"),
+        ("Q20 Unmasked wLast", q270["strictly_unmasked_peeled_wLast_same_folio_echo"]["ratio"], f"{q270['strictly_unmasked_peeled_wLast_same_folio_echo']['ratio']:.2f}x ({q270['strictly_unmasked_peeled_wLast_same_folio_echo']['obs_pct']:.1f}% vs {q270['strictly_unmasked_peeled_wLast_same_folio_echo']['cross_folio_null_pct']:.1f}%, p=0.001!)", "#2563eb"),
+        ("Balneo Unmasked wLast", ba70["strictly_unmasked_peeled_wLast_same_folio_echo"]["ratio"], f"{ba70['strictly_unmasked_peeled_wLast_same_folio_echo']['ratio']:.2f}x (p={ba70['strictly_unmasked_peeled_wLast_same_folio_echo']['perm_p_gt']:.2f} NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 30
+        bw = min(max((val / 1.6) * 95.0, 6.0), 95.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="226" class="axis" style="font-size:6.9px;fill:#1e293b">• -m/-g hapax collapse to attested (&gt;=2x): Herbal-A {ha70["wLast_hapax_collapse"]["mg_swap_collapse_pct"]:.0f}%, Balneo {ba70["wLast_hapax_collapse"]["mg_swap_collapse_pct"]:.0f}%, Q20 {q270["wLast_hapax_collapse"]["mg_swap_collapse_pct"]:.0f}%!</text>')
+    lines.append('  <text x="40" y="246" class="axis" style="font-size:6.8px;fill:#475569">• Mirror symmetry: BOTH Left w0 (1.45x) &amp; Right wLast (1.45x) hide folio stems under margin masks!</text>')
+
+    # Panel B (Bottom-Left): Exp471 Dual-Margin Same-Folio Cohesion
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Dual-Margin Unmasked Stems: w0 &lt;-&gt; wLast (Exp471)</text>')
+    co = r471["herbalA_left_w0_vs_right_wLast_peeled_same_folio_cohesion"]
+    tr_r = r471["rare_med_3section_triangle_raw"]
+    tr_p = r471["rare_med_3section_triangle_dual_peeled"]
+    bx0 = 186.0
+    b_rows = [
+        ("w0 &lt;-&gt; wLast Same-Folio", co["ratio"], f"{co['ratio']:.2f}x (Jacc {co['obs_mean_jaccard']:.4f} vs {co['cross_folio_null_jaccard']:.4f}, p={co['perm_p_gt']:.3f}!)", "#059669"),
+        ("3-Sec Triangle (Dual-Peel)", tr_p["odds_ratio"] / 2.0, f"OR={tr_p['odds_ratio']:.2f} (hits={tr_p['n_3section_triangle_hits']}, p={tr_p['fisher_p']:.2f} trend)", "#2563eb"),
+        ("3-Sec Triangle (Raw)", tr_r["odds_ratio"] / 2.0, f"OR={tr_r['odds_ratio']:.2f} (hits={tr_r['n_3section_triangle_hits']}, p=1.00 NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 332 + idx * 32
+        bw = min(max((val / 1.5) * 95.0, 6.0), 95.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:6.8px;fill:#475569">• Peeling BOTH margins links left &amp; right ends of the same plant folio (1.14x, p=0.035)!</text>')
+
+    # Panel C (Right): Exp472 Low-Green Plant Compound -l/-ol Stems Across All 6 Sections
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Low-Green Compound -l/-ol Stems Across 6 Sections (Exp472)</text>')
+    cx0 = 592.0
+    sp = r472["cross_section_profile"]
+    sec_list = [
+        ("Herbal-A", sp["Herbal_A"], "#059669"),
+        ("Pharma", sp["Pharma"], "#059669"),
+        ("Zodiac", sp["Zodiac"], "#94a3b8"),
+        ("Balneo", sp["Balneo"], "#94a3b8"),
+        ("Q20 Recipes", sp["Q20_Recipes"], "#94a3b8"),
+        ("Herbal-B", sp["Herbal_B"], "#94a3b8"),
+    ]
+    for idx, (slbl, d, col) in enumerate(sec_list):
+        yc = 122 + idx * 34
+        val = d["peeled_stem_hit_pct"]
+        bw = min(max((val / 8.5) * 165.0, 6.0), 165.0)
+        txt = f"{val:.2f}% peeled ({d['raw_hit_pct']:.2f}% raw)"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{slbl}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+
+    stems_top = ", ".join(d["stem"] for d in r472["top15_peeled_stems"][:8])
+    lf_top = ", ".join(d["word"] for d in r472["pharma_lf_matches"]["top_lf_words"][:6])
+    lines.append(f'  <text x="482" y="346" class="val" style="font-size:7.2px;fill:#059669">• Herbal-A vs Balneo OR = {r472["herbalA_vs_balneo_peeled_stem_OR"]:.2f}x (p = {r472["herbalA_vs_balneo_fisher_p"]:.2e}!)</text>')
+    lines.append(f'  <text x="482" y="370" class="axis" style="font-size:6.8px;fill:#1e293b">• Top peeled stems: {escape(stems_top)}</text>')
+    lines.append(f'  <text x="482" y="392" class="axis" style="font-size:6.8px;fill:#1e293b">• Pharma Lf matches ({r472["pharma_lf_matches"]["n_hits"]}/{r472["pharma_lf_matches"]["total_lf_tokens"]}): {escape(lf_top)}</text>')
+    lines.append('  <text x="482" y="416" class="axis" style="font-size:6.8px;fill:#475569">• Strictly Herbal-A + Pharma botanical/materia medica vocabulary (5.2x over Balneo)!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.23.0 (470-Exp Milestone: Exp470-472): wLast unmasking 1.45x (H-A) &amp; 1.24x (Q20, p=0.001); w0&lt;-&gt;wLast 1.14x; -l/-ol stems 5.2x Herbal-A/Pharma (p=1.2e-73); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -14355,6 +14436,9 @@ def generate_figures() -> list[Path]:
     r467 = json.loads((RESULTS_DIR / "exp467_peeled_w0_roots_same_folio_echo_and_pharma_lf_matching.json").read_text(encoding="utf-8"))
     r468 = json.loads((RESULTS_DIR / "exp468_herbalA_w0_sol_green_foliage_peeled_root_and_prefix_dissection.json").read_text(encoding="utf-8"))
     r469 = json.loads((RESULTS_DIR / "exp469_right_margin_wlast_function_summary_vs_nextline_preview_all5.json").read_text(encoding="utf-8"))
+    r470 = json.loads((RESULTS_DIR / "exp470_470exp_milestone_right_margin_wlast_suffix_unmasking_test.json").read_text(encoding="utf-8"))
+    r471 = json.loads((RESULTS_DIR / "exp471_dual_margin_unmasked_stems_herbalA_to_pharma_lf_bridge.json").read_text(encoding="utf-8"))
+    r472 = json.loads((RESULTS_DIR / "exp472_herbalA_compound_w0_l_ol_stems_cross_section_tracking.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -14499,6 +14583,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig140_exp461_463_140fig_milestone_vert_vs_horiz_dual_w0_and_flowchart.svg", build_fig140_exp461_463(r461, r462, r463)),
         (FIGURES_DIR / "fig141_exp464_466_codex_5of5_flowchart_zero_fatigue_and_mechanism_showdown.svg", build_fig141_exp464_466(r464, r465, r466)),
         (FIGURES_DIR / "fig142_exp467_469_unmasked_w0_stems_compound_sol_anchor_and_wlast_ushape.svg", build_fig142_exp467_469(r467, r468, r469)),
+        (FIGURES_DIR / "fig143_exp470_472_470exp_milestone_wlast_unmasking_dual_stems_and_ol_tracking.svg", build_fig143_exp470_472(r470, r471, r472)),
     ]
     written = []
     for path, content in outputs:

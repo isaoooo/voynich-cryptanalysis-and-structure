@@ -423,6 +423,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r467 = load("exp467_peeled_w0_roots_same_folio_echo_and_pharma_lf_matching.json")
     r468 = load("exp468_herbalA_w0_sol_green_foliage_peeled_root_and_prefix_dissection.json")
     r469 = load("exp469_right_margin_wlast_function_summary_vs_nextline_preview_all5.json")
+    r470 = load("exp470_470exp_milestone_right_margin_wlast_suffix_unmasking_test.json")
+    r471 = load("exp471_dual_margin_unmasked_stems_herbalA_to_pharma_lf_bridge.json")
+    r472 = load("exp472_herbalA_compound_w0_l_ol_stems_cross_section_tracking.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1191,6 +1194,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp468_herbalA_compound_w0_sol_green_spearman", "positive_claim", float(r468["short_vs_compound_w0_sol"]["compound_len_ge5"]["p_value"])),
         ("exp468_herbalA_short_w0_sol_green_null_check", "null_result", float(r468["short_vs_compound_w0_sol"]["short_len_le4"]["p_value"])),
         ("exp469_herbalA_wlast_next_line_preview_perm", "positive_claim", float(r469["Herbal_A_S1"]["wLast_next_line_preview_suffix_match"]["perm_p_gt"])),
+        ("exp470_herbalA_unmasked_wlast_echo_perm", "positive_claim", float(r470["Herbal_A_S1"]["strictly_unmasked_peeled_wLast_same_folio_echo"]["perm_p_gt"])),
+        ("exp470_q20_unmasked_wlast_echo_perm", "positive_claim", float(r470["Q20_Recipes_S3"]["strictly_unmasked_peeled_wLast_same_folio_echo"]["perm_p_gt"])),
+        ("exp471_dual_peeled_triangle_null_check", "null_result", float(r471["rare_med_3section_triangle_dual_peeled"]["fisher_p"])),
+        ("exp472_herbalA_vs_balneo_ol_stems_fisher", "positive_claim", float(r472["herbalA_vs_balneo_fisher_p"])),
+        ("exp472_q20_ol_stems_pos_null_check", "null_result", float(r472["q20_recipe_position"]["mw_p_two_sided"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

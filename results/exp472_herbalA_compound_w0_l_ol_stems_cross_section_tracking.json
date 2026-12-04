@@ -1,0 +1,200 @@
+{
+  "experiment": "Exp472",
+  "n_unique_herbalA_compound_w0_l_ol": 48,
+  "n_recurrent_peeled_stems_ge2": 12,
+  "top15_compound_w0_raw": [
+    {
+      "word": "otchol",
+      "count": 7
+    },
+    {
+      "word": "qotol",
+      "count": 7
+    },
+    {
+      "word": "qokol",
+      "count": 5
+    },
+    {
+      "word": "dchol",
+      "count": 5
+    },
+    {
+      "word": "ychol",
+      "count": 5
+    },
+    {
+      "word": "tshol",
+      "count": 4
+    },
+    {
+      "word": "ycheol",
+      "count": 3
+    },
+    {
+      "word": "pcheol",
+      "count": 2
+    },
+    {
+      "word": "qotchol",
+      "count": 2
+    },
+    {
+      "word": "tchol",
+      "count": 2
+    },
+    {
+      "word": "qokchol",
+      "count": 2
+    },
+    {
+      "word": "ochol",
+      "count": 2
+    },
+    {
+      "word": "kchol",
+      "count": 2
+    },
+    {
+      "word": "okolshol",
+      "count": 1
+    },
+    {
+      "word": "oteol",
+      "count": 1
+    }
+  ],
+  "top15_peeled_stems": [
+    {
+      "stem": "tchol",
+      "count": 11
+    },
+    {
+      "stem": "chol",
+      "count": 7
+    },
+    {
+      "stem": "tol",
+      "count": 7
+    },
+    {
+      "stem": "kol",
+      "count": 5
+    },
+    {
+      "stem": "ychol",
+      "count": 5
+    },
+    {
+      "stem": "tshol",
+      "count": 5
+    },
+    {
+      "stem": "kchol",
+      "count": 4
+    },
+    {
+      "stem": "ycheol",
+      "count": 3
+    },
+    {
+      "stem": "pcheol",
+      "count": 2
+    },
+    {
+      "stem": "shol",
+      "count": 2
+    },
+    {
+      "stem": "kcheol",
+      "count": 2
+    },
+    {
+      "stem": "pchol",
+      "count": 2
+    },
+    {
+      "stem": "kolshol",
+      "count": 1
+    },
+    {
+      "stem": "teol",
+      "count": 1
+    },
+    {
+      "stem": "okeeol",
+      "count": 1
+    }
+  ],
+  "cross_section_profile": {
+    "Herbal_A": {
+      "total_tokens": 7994,
+      "raw_hit_pct": 3.5,
+      "peeled_stem_hit_pct": 7.56
+    },
+    "Pharma": {
+      "total_tokens": 2547,
+      "raw_hit_pct": 3.18,
+      "peeled_stem_hit_pct": 5.14
+    },
+    "Herbal_B": {
+      "total_tokens": 3463,
+      "raw_hit_pct": 0.64,
+      "peeled_stem_hit_pct": 1.36
+    },
+    "Q20_Recipes": {
+      "total_tokens": 10838,
+      "raw_hit_pct": 0.61,
+      "peeled_stem_hit_pct": 1.49
+    },
+    "Balneo": {
+      "total_tokens": 6935,
+      "raw_hit_pct": 0.66,
+      "peeled_stem_hit_pct": 1.54
+    },
+    "Zodiac": {
+      "total_tokens": 1291,
+      "raw_hit_pct": 0.39,
+      "peeled_stem_hit_pct": 1.63
+    }
+  },
+  "herbalA_vs_balneo_peeled_stem_OR": 5.216,
+  "herbalA_vs_balneo_fisher_p": 1.1783925178517909e-73,
+  "pharma_lf_matches": {
+    "total_lf_tokens": 205,
+    "n_hits": 9,
+    "hit_pct": 4.39,
+    "top_lf_words": [
+      {
+        "word": "okol",
+        "count": 4
+      },
+      {
+        "word": "chol",
+        "count": 1
+      },
+      {
+        "word": "shol",
+        "count": 1
+      },
+      {
+        "word": "oteol",
+        "count": 1
+      },
+      {
+        "word": "ytchol",
+        "count": 1
+      },
+      {
+        "word": "otol",
+        "count": 1
+      }
+    ]
+  },
+  "q20_recipe_position": {
+    "n_hits": 187,
+    "mean_rel_pos_hits": 0.4736,
+    "mean_rel_pos_other": 0.5005,
+    "mw_p_two_sided": 0.21811
+  }
+}

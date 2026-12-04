@@ -1,0 +1,70 @@
+{
+  "experiment": "Exp471",
+  "herbalA_left_w0_vs_right_wLast_peeled_same_folio_cohesion": {
+    "n_folios": 95,
+    "obs_mean_jaccard": 0.0626,
+    "cross_folio_null_jaccard": 0.0548,
+    "ratio": 1.142,
+    "perm_p_gt": 0.035
+  },
+  "rare_med_3section_triangle_raw": {
+    "n_herbalA_rare_med_vocab": 874,
+    "n_3section_triangle_hits": 25,
+    "contingency_2x2": [
+      [
+        25,
+        14
+      ],
+      [
+        537,
+        298
+      ]
+    ],
+    "odds_ratio": 0.991,
+    "fisher_p": 1.0,
+    "top_triangle_items": [
+      "otor",
+      "chos",
+      "choky",
+      "oteol",
+      "olaiin",
+      "ches",
+      "opchy",
+      "okor",
+      "okam",
+      "os",
+      "dary",
+      "okeody"
+    ]
+  },
+  "rare_med_3section_triangle_dual_peeled": {
+    "n_herbalA_rare_med_vocab": 372,
+    "n_3section_triangle_hits": 22,
+    "contingency_2x2": [
+      [
+        22,
+        4
+      ],
+      [
+        246,
+        100
+      ]
+    ],
+    "odds_ratio": 2.236,
+    "fisher_p": 0.1758412669697748,
+    "top_triangle_items": [
+      "ld",
+      "kche",
+      "po",
+      "ockh",
+      "tar",
+      "os",
+      "tol",
+      "sar",
+      "kar",
+      "aro",
+      "ls",
+      "aiin"
+    ]
+  }
+}

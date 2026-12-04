@@ -1,0 +1,98 @@
+{
+  "experiment": "Exp470",
+  "Herbal_A_S1": {
+    "n_folios": 95,
+    "wLast_hapax_collapse": {
+      "n_wLast_hapaxes": 193,
+      "n_mg_hapaxes": 50,
+      "mg_swap_collapse_pct": 66.0,
+      "mg_examples": [
+        "arg->ar",
+        "chodalg->chodal",
+        "cheteg->chetey",
+        "alg->al",
+        "otchg->otch",
+        "qotcholg->qotchol",
+        "ylg->yl",
+        "keom->keo"
+      ],
+      "general_peel_to_attested_pct": 28.5
+    },
+    "raw_wLast_same_folio_echo": {
+      "n_wLast": 928,
+      "obs_pct": 22.41,
+      "cross_folio_null_pct": 17.52,
+      "ratio": 1.279,
+      "perm_p_gt": 0.001
+    },
+    "strictly_unmasked_peeled_wLast_same_folio_echo": {
+      "n_unmasked_wLast": 376,
+      "obs_pct": 20.48,
+      "cross_folio_null_pct": 14.17,
+      "ratio": 1.445,
+      "perm_p_gt": 0.001
+    }
+  },
+  "Balneo_S2": {
+    "n_folios": 20,
+    "wLast_hapax_collapse": {
+      "n_wLast_hapaxes": 91,
+      "n_mg_hapaxes": 8,
+      "mg_swap_collapse_pct": 50.0,
+      "mg_examples": [
+        "chekam->chekar",
+        "qokalom->qokalor",
+        "dym->dy",
+        "teedam->teedar"
+      ],
+      "general_peel_to_attested_pct": 32.97
+    },
+    "raw_wLast_same_folio_echo": {
+      "n_wLast": 669,
+      "obs_pct": 39.46,
+      "cross_folio_null_pct": 34.37,
+      "ratio": 1.148,
+      "perm_p_gt": 0.001
+    },
+    "strictly_unmasked_peeled_wLast_same_folio_echo": {
+      "n_unmasked_wLast": 211,
+      "obs_pct": 27.96,
+      "cross_folio_null_pct": 27.16,
+      "ratio": 1.029,
+      "perm_p_gt": 0.3666
+    }
+  },
+  "Q20_Recipes_S3": {
+    "n_folios": 22,
+    "wLast_hapax_collapse": {
+      "n_wLast_hapaxes": 176,
+      "n_mg_hapaxes": 49,
+      "mg_swap_collapse_pct": 48.98,
+      "mg_examples": [
+        "okaim->okai",
+        "chekaim->chekain",
+        "opaiim->opaiir",
+        "olcham->olchar",
+        "chckhom->chckhor",
+        "oam->oar",
+        "alkeedym->alkeedy",
+        "shalg->shal"
+      ],
+      "general_peel_to_attested_pct": 31.82
+    },
+    "raw_wLast_same_folio_echo": {
+      "n_wLast": 751,
+      "obs_pct": 25.83,
+      "cross_folio_null_pct": 23.34,
+      "ratio": 1.107,
+      "perm_p_gt": 0.01
+    },
+    "strictly_unmasked_peeled_wLast_same_folio_echo": {
+      "n_unmasked_wLast": 340,
+      "obs_pct": 29.12,
+      "cross_folio_null_pct": 23.47,
+      "ratio": 1.24,
+      "perm_p_gt": 0.001
+    }
+  }
+}

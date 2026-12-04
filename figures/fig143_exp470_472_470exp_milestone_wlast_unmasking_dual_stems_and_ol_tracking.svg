@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 143: 470-Exp Milestone — Right-Margin wLast Unmasking (Exp470), Dual-Margin Same-Folio Stems (Exp471), and Herbal-A/Pharma Low-Green -l/-ol Stems (Exp472)">
+  <title>Figure 143: 470-Exp Milestone — Right-Margin wLast Unmasking (Exp470), Dual-Margin Same-Folio Stems (Exp471), and Herbal-A/Pharma Low-Green -l/-ol Stems (Exp472)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 143 (470-Exp Milestone) — Right-Margin wLast Unmasking (Exp470), Dual-Margin Stems (Exp471) &amp; -l/-ol Tracking (Exp472)</text>
+  <text x="28" y="53" class="note">Peeling wLast closing suffixes unmasks same-folio stems in Herbal-A (1.45x) &amp; Q20 (1.24x, p=0.001); low-green -l/-ol stems concentrate 5.2x in Herbal-A &amp; Pharma (p=1.2e-73)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Right-Margin wLast Suffix Unmasking (Exp470)</text>
+  <text x="178.0" y="122" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Herbal-A Unmasked wLast</text>
+  <rect x="186.0" y="113" width="85.8" height="9" rx="2" fill="#059669"/>
+  <text x="276.8" y="122" class="val" style="font-size:6.6px">1.45x (20.5% vs 14.2%, p=0.001!)</text>
+  <text x="178.0" y="152" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Q20 Unmasked wLast</text>
+  <rect x="186.0" y="143" width="73.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="264.6" y="152" class="val" style="font-size:6.6px">1.24x (29.1% vs 23.5%, p=0.001!)</text>
+  <text x="178.0" y="182" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Balneo Unmasked wLast</text>
+  <rect x="186.0" y="173" width="61.1" height="9" rx="2" fill="#94a3b8"/>
+  <text x="252.1" y="182" class="val" style="font-size:6.6px">1.03x (p=0.37 NULL)</text>
+  <text x="40" y="226" class="axis" style="font-size:6.9px;fill:#1e293b">• -m/-g hapax collapse to attested (&gt;=2x): Herbal-A 66%, Balneo 50%, Q20 49%!</text>
+  <text x="40" y="246" class="axis" style="font-size:6.8px;fill:#475569">• Mirror symmetry: BOTH Left w0 (1.45x) &amp; Right wLast (1.45x) hide folio stems under margin masks!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Dual-Margin Unmasked Stems: w0 &lt;-&gt; wLast (Exp471)</text>
+  <text x="178.0" y="336" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">w0 &lt;-&gt; wLast Same-Folio</text>
+  <rect x="186.0" y="327" width="72.3" height="9" rx="2" fill="#059669"/>
+  <text x="263.3" y="336" class="val" style="font-size:6.6px">1.14x (Jacc 0.0626 vs 0.0548, p=0.035!)</text>
+  <text x="178.0" y="368" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">3-Sec Triangle (Dual-Peel)</text>
+  <rect x="186.0" y="359" width="70.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="261.8" y="368" class="val" style="font-size:6.6px">OR=2.24 (hits=22, p=0.18 trend)</text>
+  <text x="178.0" y="400" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">3-Sec Triangle (Raw)</text>
+  <rect x="186.0" y="391" width="31.4" height="9" rx="2" fill="#94a3b8"/>
+  <text x="222.4" y="400" class="val" style="font-size:6.6px">OR=0.99 (hits=25, p=1.00 NULL)</text>
+  <text x="40" y="454" class="axis" style="font-size:6.8px;fill:#475569">• Peeling BOTH margins links left &amp; right ends of the same plant folio (1.14x, p=0.035)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Low-Green Compound -l/-ol Stems Across 6 Sections (Exp472)</text>
+  <text x="584.0" y="126" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Herbal-A</text>
+  <rect x="592.0" y="117" width="146.8" height="10" rx="2" fill="#059669"/>
+  <text x="743.8" y="126" class="val" style="font-size:6.8px">7.56% peeled (3.50% raw)</text>
+  <text x="584.0" y="160" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Pharma</text>
+  <rect x="592.0" y="151" width="99.8" height="10" rx="2" fill="#059669"/>
+  <text x="696.8" y="160" class="val" style="font-size:6.8px">5.14% peeled (3.18% raw)</text>
+  <text x="584.0" y="194" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Zodiac</text>
+  <rect x="592.0" y="185" width="31.6" height="10" rx="2" fill="#94a3b8"/>
+  <text x="628.6" y="194" class="val" style="font-size:6.8px">1.63% peeled (0.39% raw)</text>
+  <text x="584.0" y="228" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Balneo</text>
+  <rect x="592.0" y="219" width="29.9" height="10" rx="2" fill="#94a3b8"/>
+  <text x="626.9" y="228" class="val" style="font-size:6.8px">1.54% peeled (0.66% raw)</text>
+  <text x="584.0" y="262" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Q20 Recipes</text>
+  <rect x="592.0" y="253" width="28.9" height="10" rx="2" fill="#94a3b8"/>
+  <text x="625.9" y="262" class="val" style="font-size:6.8px">1.49% peeled (0.61% raw)</text>
+  <text x="584.0" y="296" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Herbal-B</text>
+  <rect x="592.0" y="287" width="26.4" height="10" rx="2" fill="#94a3b8"/>
+  <text x="623.4" y="296" class="val" style="font-size:6.8px">1.36% peeled (0.64% raw)</text>
+  <text x="482" y="346" class="val" style="font-size:7.2px;fill:#059669">• Herbal-A vs Balneo OR = 5.22x (p = 1.18e-73!)</text>
+  <text x="482" y="370" class="axis" style="font-size:6.8px;fill:#1e293b">• Top peeled stems: tchol, chol, tol, kol, ychol, tshol, kchol, ycheol</text>
+  <text x="482" y="392" class="axis" style="font-size:6.8px;fill:#1e293b">• Pharma Lf matches (9/205): okol, chol, shol, oteol, ytchol, otol</text>
+  <text x="482" y="416" class="axis" style="font-size:6.8px;fill:#475569">• Strictly Herbal-A + Pharma botanical/materia medica vocabulary (5.2x over Balneo)!</text>
+  <text x="28" y="498" class="note">v15.23.0 (470-Exp Milestone: Exp470-472): wLast unmasking 1.45x (H-A) &amp; 1.24x (Q20, p=0.001); w0&lt;-&gt;wLast 1.14x; -l/-ol stems 5.2x Herbal-A/Pharma (p=1.2e-73); 0 plaintext.</text>
+</svg>

@@ -2040,3 +2040,14 @@ While `Gen_LineReset_Domino_FST` suffices to match MS 408's local 6-axis summary
 - **Right-Margin `wLast` Anatomy & Universal U-Shaped Line Profile (`exp469`)**: Across all 3 major sections, BOTH margins (`w0` and `wLast`) form a sharp **U-shaped hapax & IDF profile** (`wLast` is `2.0x–2.6x` more hapax-rich than `wMid`: Herbal-A `20.8% vs 10.6%`, Balneo `13.6% vs 5.5%`, Q20 `23.4% vs 8.9%`). Furthermore, Herbal-A `wLast` suffixes weakly preview the **next line's interior (`10.82%` vs `9.61%, 1.126x, p = 0.0070`)**, whereas Balneo `wLast` matches its own line (`1.081x, p = 0.049`; `0` historical plaintext words claimed).
 
 ![Figure 142 — Unmasked w0 Stems, Compound w0 S:l/S:ol Visual Anchor & Right-Margin wLast U-Shaped Hapax Profile](../figures/fig142_exp467_469_unmasked_w0_stems_compound_sol_anchor_and_wlast_ushape.svg)
+
+
+---
+
+## 140. 470-Experiment Milestone — Right-Margin `wLast` Suffix Unmasking, Dual-Margin Same-Folio Stems & Herbal-A/Pharma `-l/-ol` Tracking (`exp470`–`exp472`, `Fig. 143`)
+
+- **470-Experiment Milestone: Right-Margin `wLast` Unmasking (`exp470`)**: Swapping/stripping line-closing `-m/-g` collapses **`66.0%` (`33/50`)** of Herbal-A, **`50.0%`** of Balneo, and **`49.0%`** of Q20 `-m/-g` `wLast` global hapaxes onto attested words (`>= 2x`). Even more decisively, strictly for `wLast` tokens that NEVER appear raw in their own folio's interior (`w0..wLast-1`), peeling the line-closing suffix **unmasks genuine same-folio stems in BOTH Herbal-A (`20.48%` vs `14.17%, 1.45x, p = 0.0010` — matching Left `w0`'s exact `1.45x`!) AND Q20 Recipes (`29.12%` vs `23.47%, 1.24x, p = 0.0010`)**.
+- **Dual-Margin Unmasked Stems: Left `w0` <-> Right `wLast` (`exp471`)**: Peeling BOTH left-margin prefixes and right-margin suffixes proves that `w0` and `wLast` on the SAME Herbal-A plant folio share exact pure stems above cross-folio null (`Jaccard 0.0626` vs `0.0548, 1.14x, p = 0.0350`), while raising the rare/medium (`freq <= 30`) 3-section triangle (`Herbal-A × Pharma Lf × Q20`) odds ratio from `0.99` (raw) to `2.24` (`p = 0.176`, non-significant trend).
+- **Cross-Section Tracking of Low-Green Compound `-l/-ol` Stems (`exp472`)**: The top peeled stems behind Herbal-A's #1/#2 visual anchor (`tchol, chol, tol, kol, ychol, tshol, kchol, ycheol`) concentrate overwhelmingly in **Herbal-A (`7.56%`) and Pharma (`5.14%`, including `9/205` Pharma `Lf` plant labels: `okol, chol, shol, oteol, ytchol, otol`)** vs Balneo (`1.54%`, **`OR = 5.22x, p = 1.18e-73`**), Q20 (`1.49%`), Herbal-B (`1.36%`), and Zodiac (`1.63%`; `0` historical plaintext words claimed).
+
+![Figure 143 — 470-Exp Milestone: Right-Margin wLast Unmasking, Dual-Margin Same-Folio Stems & Herbal-A/Pharma -l/-ol Tracking](../figures/fig143_exp470_472_470exp_milestone_wlast_unmasking_dual_stems_and_ol_tracking.svg)
