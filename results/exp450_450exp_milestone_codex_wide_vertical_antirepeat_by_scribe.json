@@ -1,0 +1,141 @@
+{
+  "experiment": "Exp450",
+  "n_sections_antirepeat_sig_lt005": "3/6",
+  "n_scribes_antirepeat_sig_lt005": "2/5",
+  "by_section": {
+    "Herbal_A": {
+      "n_folios": 95,
+      "n_adj_pairs": 833,
+      "all_prefix_obs_pct": 7.08,
+      "all_prefix_null_pct": 14.96,
+      "all_prefix_ratio": 0.474,
+      "all_prefix_perm_p_lt": 0.001,
+      "core5_obs_pct": 3.5,
+      "core5_null_pct": 14.37,
+      "core5_ratio": 0.244,
+      "core5_perm_p_lt": 0.001
+    },
+    "Herbal_B": {
+      "n_folios": 32,
+      "n_adj_pairs": 267,
+      "all_prefix_obs_pct": 11.24,
+      "all_prefix_null_pct": 15.19,
+      "all_prefix_ratio": 0.74,
+      "all_prefix_perm_p_lt": 0.026,
+      "core5_obs_pct": 7.27,
+      "core5_null_pct": 11.76,
+      "core5_ratio": 0.619,
+      "core5_perm_p_lt": 0.0509
+    },
+    "Balneo_B": {
+      "n_folios": 20,
+      "n_adj_pairs": 649,
+      "all_prefix_obs_pct": 14.33,
+      "all_prefix_null_pct": 21.35,
+      "all_prefix_ratio": 0.671,
+      "all_prefix_perm_p_lt": 0.001,
+      "core5_obs_pct": 4.89,
+      "core5_null_pct": 17.22,
+      "core5_ratio": 0.284,
+      "core5_perm_p_lt": 0.001
+    },
+    "Q20_Recipes_B": {
+      "n_folios": 23,
+      "n_adj_pairs": 760,
+      "all_prefix_obs_pct": 19.61,
+      "all_prefix_null_pct": 19.87,
+      "all_prefix_ratio": 0.987,
+      "all_prefix_perm_p_lt": 0.4505,
+      "core5_obs_pct": 14.88,
+      "core5_null_pct": 16.11,
+      "core5_ratio": 0.924,
+      "core5_perm_p_lt": 0.2328
+    },
+    "Pharma_Prose_A": {
+      "n_folios": 8,
+      "n_adj_pairs": 76,
+      "all_prefix_obs_pct": 7.89,
+      "all_prefix_null_pct": 14.03,
+      "all_prefix_ratio": 0.563,
+      "all_prefix_perm_p_lt": 0.0559,
+      "core5_obs_pct": 4.88,
+      "core5_null_pct": 13.23,
+      "core5_ratio": 0.369,
+      "core5_perm_p_lt": 0.027
+    },
+    "Astro_Cosmo_Prose": {
+      "n_folios": 11,
+      "n_adj_pairs": 75,
+      "all_prefix_obs_pct": 17.33,
+      "all_prefix_null_pct": 16.84,
+      "all_prefix_ratio": 1.029,
+      "all_prefix_perm_p_lt": 0.6334,
+      "core5_obs_pct": 10.53,
+      "core5_null_pct": 12.16,
+      "core5_ratio": 0.866,
+      "core5_perm_p_lt": 0.3337
+    }
+  },
+  "by_scribe": {
+    "Scribe_1": {
+      "n_folios": 112,
+      "n_adj_pairs": 1013,
+      "all_prefix_obs_pct": 8.09,
+      "all_prefix_null_pct": 15.05,
+      "all_prefix_ratio": 0.538,
+      "all_prefix_perm_p_lt": 0.001,
+      "core5_obs_pct": 4.44,
+      "core5_null_pct": 14.66,
+      "core5_ratio": 0.303,
+      "core5_perm_p_lt": 0.001
+    },
+    "Scribe_2": {
+      "n_folios": 46,
+      "n_adj_pairs": 977,
+      "all_prefix_obs_pct": 13.61,
+      "all_prefix_null_pct": 19.65,
+      "all_prefix_ratio": 0.693,
+      "all_prefix_perm_p_lt": 0.001,
+      "core5_obs_pct": 5.52,
+      "core5_null_pct": 15.88,
+      "core5_ratio": 0.348,
+      "core5_perm_p_lt": 0.001
+    },
+    "Scribe_3": {
+      "n_folios": 31,
+      "n_adj_pairs": 842,
+      "all_prefix_obs_pct": 17.58,
+      "all_prefix_null_pct": 18.73,
+      "all_prefix_ratio": 0.939,
+      "all_prefix_perm_p_lt": 0.1978,
+      "core5_obs_pct": 12.8,
+      "core5_null_pct": 15.04,
+      "core5_ratio": 0.851,
+      "core5_perm_p_lt": 0.0919
+    },
+    "Scribe_4": {
+      "n_folios": 8,
+      "n_adj_pairs": 29,
+      "all_prefix_obs_pct": 10.34,
+      "all_prefix_null_pct": 14.29,
+      "all_prefix_ratio": 0.724,
+      "all_prefix_perm_p_lt": 0.3157,
+      "core5_obs_pct": 5.26,
+      "core5_null_pct": 9.98,
+      "core5_ratio": 0.527,
+      "core5_perm_p_lt": 0.1139
+    },
+    "Scribe_5": {
+      "n_folios": 7,
+      "n_adj_pairs": 68,
+      "all_prefix_obs_pct": 10.29,
+      "all_prefix_null_pct": 12.28,
+      "all_prefix_ratio": 0.838,
+      "all_prefix_perm_p_lt": 0.3786,
+      "core5_obs_pct": 11.43,
+      "core5_null_pct": 11.58,
+      "core5_ratio": 0.987,
+      "core5_perm_p_lt": 0.4815
+    }
+  }
+}

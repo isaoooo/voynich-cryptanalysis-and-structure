@@ -1,0 +1,77 @@
+{
+  "experiment": "Exp449",
+  "streams": {
+    "MS408_Herbal_A_Body": {
+      "n_folios": 95,
+      "n_adj_pairs": 833,
+      "all_char_obs_pct": 6.24,
+      "all_char_null_pct": 16.56,
+      "all_char_ratio": 0.377,
+      "all_char_perm_p_lt": 0.001,
+      "top5_obs_pct": 7.38,
+      "top5_null_pct": 17.93,
+      "top5_ratio": 0.411,
+      "top5_perm_p_lt": 0.001
+    },
+    "Latin_Celsus_Prose": {
+      "n_folios": 90,
+      "n_adj_pairs": 720,
+      "all_char_obs_pct": 8.89,
+      "all_char_null_pct": 7.9,
+      "all_char_ratio": 1.125,
+      "all_char_perm_p_lt": 0.8771,
+      "top5_obs_pct": 12.5,
+      "top5_null_pct": 10.2,
+      "top5_ratio": 1.226,
+      "top5_perm_p_lt": 0.95
+    },
+    "Latin_Apicius_Recipes": {
+      "n_folios": 41,
+      "n_adj_pairs": 328,
+      "all_char_obs_pct": 8.54,
+      "all_char_null_pct": 7.39,
+      "all_char_ratio": 1.155,
+      "all_char_perm_p_lt": 0.8601,
+      "top5_obs_pct": 10.06,
+      "top5_null_pct": 9.74,
+      "top5_ratio": 1.033,
+      "top5_perm_p_lt": 0.5894
+    },
+    "Latin_Macer_Hexameter": {
+      "n_folios": 90,
+      "n_adj_pairs": 720,
+      "all_char_obs_pct": 7.5,
+      "all_char_null_pct": 7.52,
+      "all_char_ratio": 0.998,
+      "all_char_perm_p_lt": 0.5165,
+      "top5_obs_pct": 12.36,
+      "top5_null_pct": 11.49,
+      "top5_ratio": 1.076,
+      "top5_perm_p_lt": 0.7453
+    },
+    "Old_Italian_Prose": {
+      "n_folios": 90,
+      "n_adj_pairs": 720,
+      "all_char_obs_pct": 7.22,
+      "all_char_null_pct": 6.81,
+      "all_char_ratio": 1.061,
+      "all_char_perm_p_lt": 0.7233,
+      "top5_obs_pct": 10.79,
+      "top5_null_pct": 10.04,
+      "top5_ratio": 1.075,
+      "top5_perm_p_lt": 0.7093
+    },
+    "Chinese_Bencao": {
+      "n_folios": 90,
+      "n_adj_pairs": 720,
+      "all_char_obs_pct": 1.39,
+      "all_char_null_pct": 0.68,
+      "all_char_ratio": 2.041,
+      "all_char_perm_p_lt": 0.998,
+      "top5_obs_pct": 1.64,
+      "top5_null_pct": 1.08,
+      "top5_ratio": 1.512,
+      "top5_perm_p_lt": 0.7732
+    }
+  }
+}

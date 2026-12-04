@@ -402,6 +402,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r446 = load("exp446_herbalA_w0_sol_vs_green_foliage_confound_and_split.json")
     r447 = load("exp447_herbalA_p0_gallows_stripped_plant_title_roots.json")
     r448 = load("exp448_herbalA_vertical_prefix_rotation_order_audit.json")
+    r449 = load("exp449_vertical_line_start_antirepeat_vs_5real_languages.json")
+    r450 = load("exp450_450exp_milestone_codex_wide_vertical_antirepeat_by_scribe.json")
+    r451 = load("exp451_herbalA_w0_sol_green_foliage_anatomical_dissection.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1125,6 +1128,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp447_p0_collapsed_same_folio_echo_perm", "positive_claim", float(r447["same_folio_collapsed_echo_test"]["perm_p_gt"])),
         ("exp448_vertical_5prefix_antirepeat_perm", "positive_claim", float(r448["body_line_diagonal_antirepeat"]["perm_p_lt_antirepeat"])),
         ("exp448_vertical_offdiag_30cell_odd_even", "positive_claim", float(r448["blind_odd_even_vertical_6x6"]["off_diagonal_30cells_p"])),
+        ("exp449_ms408_herbalA_char_antirepeat_perm", "positive_claim", float(r449["streams"]["MS408_Herbal_A_Body"]["all_char_perm_p_lt"])),
+        ("exp449_latin_celsus_antirepeat_null_check", "null_result", float(r449["streams"]["Latin_Celsus_Prose"]["all_char_perm_p_lt"])),
+        ("exp450_balneo_scribe2_antirepeat_perm", "positive_claim", float(r450["by_section"]["Balneo_B"]["core5_perm_p_lt"])),
+        ("exp450_pharma_prose_antirepeat_perm", "positive_claim", float(r450["by_section"]["Pharma_Prose_A"]["core5_perm_p_lt"])),
+        ("exp450_q20_scribe3_antirepeat_null_check", "null_result", float(r450["by_section"]["Q20_Recipes_B"]["core5_perm_p_lt"])),
+        ("exp451_high20_vs_zero_sol_green_mw", "positive_claim", float(r451["all_16d_visual_profile_ranked"][0]["mw_p_high_vs_zero"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

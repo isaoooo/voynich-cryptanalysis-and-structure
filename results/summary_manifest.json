@@ -1,5 +1,5 @@
 {
-  "version": "15.15.0",
+  "version": "15.16.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -573,6 +573,10 @@
     "exp446_w0_sol_green_even_r": -0.351,
     "exp447_p0_collapse_pct": 35.42,
     "exp448_body_5pref_repeat_pct": 3.23,
-    "exp448_vertical_offdiag_odd_even_r": 0.9278
+    "exp448_vertical_offdiag_odd_even_r": 0.9278,
+    "exp449_ms408_char_antirepeat_ratio": 0.377,
+    "exp450_balneo_core5_ratio": 0.284,
+    "exp450_q20_core5_ratio": 0.924,
+    "exp451_high20_vs_zero_green_d": -1.02
   }
 }

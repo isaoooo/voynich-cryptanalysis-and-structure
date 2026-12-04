@@ -1,0 +1,322 @@
+{
+  "experiment": "Exp451",
+  "n_scribe1_herbalA_folios": 87,
+  "n_high20_folios": 20,
+  "n_zero_sol_folios": 25,
+  "top12_w0_sol_words": [
+    {
+      "word": "shol",
+      "count": 10
+    },
+    {
+      "word": "chol",
+      "count": 9
+    },
+    {
+      "word": "otchol",
+      "count": 7
+    },
+    {
+      "word": "qotol",
+      "count": 7
+    },
+    {
+      "word": "qokol",
+      "count": 5
+    },
+    {
+      "word": "dchol",
+      "count": 5
+    },
+    {
+      "word": "ychol",
+      "count": 5
+    },
+    {
+      "word": "tshol",
+      "count": 4
+    },
+    {
+      "word": "otol",
+      "count": 4
+    },
+    {
+      "word": "ycheol",
+      "count": 3
+    },
+    {
+      "word": "okol",
+      "count": 3
+    },
+    {
+      "word": "tchol",
+      "count": 2
+    }
+  ],
+  "all_16d_visual_profile_ranked": [
+    {
+      "trait": "green_foliage_pct",
+      "spearman_r_all87": -0.3694,
+      "spearman_p_all87": 0.00043,
+      "high20_mean": 1.612,
+      "zero_mean": 5.079,
+      "cohens_d_high_vs_zero": -1.018,
+      "mw_p_high_vs_zero": 0.00029
+    },
+    {
+      "trait": "total_illustration_pct",
+      "spearman_r_all87": -0.2865,
+      "spearman_p_all87": 0.00714,
+      "high20_mean": 10.742,
+      "zero_mean": 14.522,
+      "cohens_d_high_vs_zero": -1.108,
+      "mw_p_high_vs_zero": 0.00212
+    },
+    {
+      "trait": "mid_foliage_paint_pct",
+      "spearman_r_all87": -0.2264,
+      "spearman_p_all87": 0.03501,
+      "high20_mean": 14.524,
+      "zero_mean": 21.922,
+      "cohens_d_high_vs_zero": -0.969,
+      "mw_p_high_vs_zero": 0.01018
+    },
+    {
+      "trait": "bot_root_paint_pct",
+      "spearman_r_all87": -0.1932,
+      "spearman_p_all87": 0.07304,
+      "high20_mean": 7.473,
+      "zero_mean": 10.935,
+      "cohens_d_high_vs_zero": -0.701,
+      "mw_p_high_vs_zero": 0.03662
+    },
+    {
+      "trait": "leaf_edge_serration_ratio",
+      "spearman_r_all87": 0.1595,
+      "spearman_p_all87": 0.14015,
+      "high20_mean": 37.344,
+      "zero_mean": 31.94,
+      "cohens_d_high_vs_zero": 0.671,
+      "mw_p_high_vs_zero": 0.02594
+    },
+    {
+      "trait": "horiz_paint_right_minus_left_pct",
+      "spearman_r_all87": -0.1513,
+      "spearman_p_all87": 0.16177,
+      "high20_mean": 1.438,
+      "zero_mean": 5.061,
+      "cohens_d_high_vs_zero": -0.419,
+      "mw_p_high_vs_zero": 0.06938
+    },
+    {
+      "trait": "blue_pigment_pct",
+      "spearman_r_all87": 0.138,
+      "spearman_p_all87": 0.20251,
+      "high20_mean": 4.247,
+      "zero_mean": 3.484,
+      "cohens_d_high_vs_zero": 0.304,
+      "mw_p_high_vs_zero": 0.27793
+    },
+    {
+      "trait": "vertical_paint_centroid",
+      "spearman_r_all87": -0.1078,
+      "spearman_p_all87": 0.32017,
+      "high20_mean": 0.483,
+      "zero_mean": 0.512,
+      "cohens_d_high_vs_zero": -0.38,
+      "mw_p_high_vs_zero": 0.2217
+    },
+    {
+      "trait": "top_canopy_paint_pct",
+      "spearman_r_all87": -0.0756,
+      "spearman_p_all87": 0.48633,
+      "high20_mean": 10.236,
+      "zero_mean": 10.715,
+      "cohens_d_high_vs_zero": -0.069,
+      "mw_p_high_vs_zero": 0.6073
+    },
+    {
+      "trait": "dark_root_umber_pct",
+      "spearman_r_all87": -0.064,
+      "spearman_p_all87": 0.55582,
+      "high20_mean": 2.371,
+      "zero_mean": 3.412,
+      "cohens_d_high_vs_zero": -0.405,
+      "mw_p_high_vs_zero": 0.2582
+    },
+    {
+      "trait": "canopy_blossom_color_pct",
+      "spearman_r_all87": 0.0564,
+      "spearman_p_all87": 0.60386,
+      "high20_mean": 6.41,
+      "zero_mean": 5.352,
+      "cohens_d_high_vs_zero": 0.226,
+      "mw_p_high_vs_zero": 0.41744
+    },
+    {
+      "trait": "red_crimson_pct",
+      "spearman_r_all87": -0.0533,
+      "spearman_p_all87": 0.62376,
+      "high20_mean": 2.512,
+      "zero_mean": 2.547,
+      "cohens_d_high_vs_zero": -0.021,
+      "mw_p_high_vs_zero": 0.93628
+    },
+    {
+      "trait": "horizontal_paint_std",
+      "spearman_r_all87": 0.0517,
+      "spearman_p_all87": 0.63436,
+      "high20_mean": 0.263,
+      "zero_mean": 0.25,
+      "cohens_d_high_vs_zero": 0.312,
+      "mw_p_high_vs_zero": 0.37917
+    },
+    {
+      "trait": "root_to_canopy_ratio",
+      "spearman_r_all87": -0.0484,
+      "spearman_p_all87": 0.65606,
+      "high20_mean": 1.14,
+      "zero_mean": 1.916,
+      "cohens_d_high_vs_zero": -0.396,
+      "mw_p_high_vs_zero": 0.50042
+    },
+    {
+      "trait": "root_branching_edge_ratio",
+      "spearman_r_all87": -0.0345,
+      "spearman_p_all87": 0.75083,
+      "high20_mean": 17.528,
+      "zero_mean": 17.909,
+      "cohens_d_high_vs_zero": -0.086,
+      "mw_p_high_vs_zero": 0.41744
+    },
+    {
+      "trait": "pigment_hue_entropy_bits",
+      "spearman_r_all87": 0.0328,
+      "spearman_p_all87": 0.7633,
+      "high20_mean": 1.861,
+      "zero_mean": 1.789,
+      "cohens_d_high_vs_zero": 0.182,
+      "mw_p_high_vs_zero": 0.86398
+    }
+  ],
+  "top8_high_w0_sol_folios": [
+    {
+      "folio": "f11r",
+      "w0_sol_pct": 42.9,
+      "green_foliage_pct": 2.7,
+      "sol_words": [
+        "tshol",
+        "dchol",
+        "tchol"
+      ]
+    },
+    {
+      "folio": "f5v",
+      "w0_sol_pct": 40.0,
+      "green_foliage_pct": 2.58,
+      "sol_words": [
+        "dchol",
+        "shokeeol"
+      ]
+    },
+    {
+      "folio": "f28v",
+      "w0_sol_pct": 37.5,
+      "green_foliage_pct": 0.39,
+      "sol_words": [
+        "kshol",
+        "otol",
+        "pchol"
+      ]
+    },
+    {
+      "folio": "f17r",
+      "w0_sol_pct": 27.3,
+      "green_foliage_pct": 0.19,
+      "sol_words": [
+        "chol",
+        "shol",
+        "otchol"
+      ]
+    },
+    {
+      "folio": "f22r",
+      "w0_sol_pct": 25.0,
+      "green_foliage_pct": 1.73,
+      "sol_words": [
+        "qokol",
+        "kchol",
+        "kchol"
+      ]
+    },
+    {
+      "folio": "f53r",
+      "w0_sol_pct": 25.0,
+      "green_foliage_pct": 0.93,
+      "sol_words": [
+        "qotchol",
+        "otol"
+      ]
+    },
+    {
+      "folio": "f28r",
+      "w0_sol_pct": 22.2,
+      "green_foliage_pct": 0.01,
+      "sol_words": [
+        "qokchol",
+        "ytchol"
+      ]
+    },
+    {
+      "folio": "f4r",
+      "w0_sol_pct": 22.2,
+      "green_foliage_pct": 0.17,
+      "sol_words": [
+        "otchol",
+        "qotchol"
+      ]
+    }
+  ],
+  "top8_zero_w0_sol_green_folios": [
+    {
+      "folio": "f25v",
+      "w0_sol_pct": 0.0,
+      "green_foliage_pct": 16.19
+    },
+    {
+      "folio": "f2v",
+      "w0_sol_pct": 0.0,
+      "green_foliage_pct": 14.59
+    },
+    {
+      "folio": "f25r",
+      "w0_sol_pct": 0.0,
+      "green_foliage_pct": 11.79
+    },
+    {
+      "folio": "f37v",
+      "w0_sol_pct": 0.0,
+      "green_foliage_pct": 8.93
+    },
+    {
+      "folio": "f7v",
+      "w0_sol_pct": 0.0,
+      "green_foliage_pct": 6.75
+    },
+    {
+      "folio": "f54r",
+      "w0_sol_pct": 0.0,
+      "green_foliage_pct": 6.47
+    },
+    {
+      "folio": "f7r",
+      "w0_sol_pct": 0.0,
+      "green_foliage_pct": 6.3
+    },
+    {
+      "folio": "f5r",
+      "w0_sol_pct": 0.0,
+      "green_foliage_pct": 6.26
+    }
+  ]
+}

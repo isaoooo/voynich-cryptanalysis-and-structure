@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 136 (450-Exp Milestone): Vertical Anti-Repetition vs. 5 Real Languages (Exp449), Scribe 1 &amp; 2 vs. Scribe 3 Dissociation (Exp450), and w0 S:ol Visual Profile (Exp451)">
+  <title>Figure 136 (450-Exp Milestone): Vertical Anti-Repetition vs. 5 Real Languages (Exp449), Scribe 1 &amp; 2 vs. Scribe 3 Dissociation (Exp450), and w0 S:ol Visual Profile (Exp451)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 136 (450-Exp Milestone) — Vertical Anti-Repeat vs. 5 Languages (Exp449), Scribe Split (Exp450) &amp; -ol Plants (Exp451)</text>
+  <text x="28" y="53" class="note">0/5 natural languages avoid vertical line-start repeats; BOTH Scribe 1 (Herbal-A) &amp; Scribe 2 (Balneo) strictly obey it (p=0.001), while Scribe 3 (Q20) does not!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Vertical Line-Start Repeat Ratio vs. 5 Languages (Exp449)</text>
+  <text x="172.0" y="120" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">MS408 Herbal-A</text>
+  <rect x="180.0" y="111" width="23.9" height="9" rx="2" fill="#059669"/>
+  <text x="208.9" y="120" class="val" style="font-size:6.6px">0.38x (6.2% vs 16.6%, p=0.001 ANTI-REPEAT!)</text>
+  <text x="172.0" y="148" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Latin Macer Verse</text>
+  <rect x="180.0" y="139" width="63.2" height="9" rx="2" fill="#94a3b8"/>
+  <text x="248.2" y="148" class="val" style="font-size:6.6px">1.00x (7.5% vs 7.5%, p=0.516 normal)</text>
+  <text x="172.0" y="176" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Old Italian Prose</text>
+  <rect x="180.0" y="167" width="67.2" height="9" rx="2" fill="#94a3b8"/>
+  <text x="252.2" y="176" class="val" style="font-size:6.6px">1.06x (7.2% vs 6.8%, p=0.723 normal)</text>
+  <text x="172.0" y="204" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Latin Celsus Prose</text>
+  <rect x="180.0" y="195" width="71.2" height="9" rx="2" fill="#94a3b8"/>
+  <text x="256.2" y="204" class="val" style="font-size:6.6px">1.12x (8.9% vs 7.9%, p=0.877 normal)</text>
+  <text x="172.0" y="232" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Latin Apicius</text>
+  <rect x="180.0" y="223" width="73.2" height="9" rx="2" fill="#94a3b8"/>
+  <text x="258.1" y="232" class="val" style="font-size:6.6px">1.16x (8.5% vs 7.4%, p=0.860 normal)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. High-w0 S:ol vs. Zero-S:ol Plants (Exp451, d=-1.02)</text>
+  <text x="172.0" y="334" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">green foliage</text>
+  <rect x="180.0" y="325" width="74.4" height="9" rx="2" fill="#059669"/>
+  <text x="259.4" y="334" class="val" style="font-size:6.6px">d=-1.02 (1.6 vs 5.1, p=0.0003)</text>
+  <text x="172.0" y="362" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">total illustration</text>
+  <rect x="180.0" y="353" width="81.0" height="9" rx="2" fill="#059669"/>
+  <text x="266.0" y="362" class="val" style="font-size:6.6px">d=-1.11 (10.7 vs 14.5, p=0.0021)</text>
+  <text x="172.0" y="390" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">mid foliage paint</text>
+  <rect x="180.0" y="381" width="70.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="255.8" y="390" class="val" style="font-size:6.6px">d=-0.97 (14.5 vs 21.9, p=0.0102)</text>
+  <text x="172.0" y="418" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">bot root paint</text>
+  <rect x="180.0" y="409" width="51.2" height="9" rx="2" fill="#2563eb"/>
+  <text x="236.2" y="418" class="val" style="font-size:6.6px">d=-0.70 (7.5 vs 10.9, p=0.0366)</text>
+  <text x="40" y="454" class="axis" style="font-size:7.0px;fill:#475569">• Top w0 -ol words: shol (10), chol (9), otchol (7), qotol (7), qokol (5)</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Vertical Anti-Repeat by Section &amp; Scribe (Exp450)</text>
+  <text x="594.0" y="130" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Herbal-A (S1)</text>
+  <rect x="602.0" y="121" width="23.3" height="10" rx="2" fill="#059669"/>
+  <text x="630.3" y="130" class="val" style="font-size:6.7px">0.24x (3.5% vs 14.4%, p=0.001 OBEYS!)</text>
+  <text x="594.0" y="166" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Balneo (S2)</text>
+  <rect x="602.0" y="157" width="27.1" height="10" rx="2" fill="#059669"/>
+  <text x="634.1" y="166" class="val" style="font-size:6.7px">0.28x (4.9% vs 17.2%, p=0.001 OBEYS!)</text>
+  <text x="594.0" y="202" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Pharma Prose (A)</text>
+  <rect x="602.0" y="193" width="35.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="642.2" y="202" class="val" style="font-size:6.7px">0.37x (4.9% vs 13.2%, p=0.027 OBEYS!)</text>
+  <text x="594.0" y="238" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Herbal-B</text>
+  <rect x="602.0" y="229" width="59.1" height="10" rx="2" fill="#64748b"/>
+  <text x="666.1" y="238" class="val" style="font-size:6.7px">0.62x (7.3% vs 11.8%, p=0.051 none)</text>
+  <text x="594.0" y="274" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Astro/Cosmo</text>
+  <rect x="602.0" y="265" width="82.7" height="10" rx="2" fill="#94a3b8"/>
+  <text x="689.7" y="274" class="val" style="font-size:6.7px">0.87x (10.5% vs 12.2%, p=0.334 none)</text>
+  <text x="594.0" y="310" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Q20 Recipes (S3)</text>
+  <rect x="602.0" y="301" width="88.2" height="10" rx="2" fill="#dc2626"/>
+  <text x="695.2" y="310" class="val" style="font-size:6.7px">0.92x (14.9% vs 16.1%, p=0.233 none)</text>
+  <text x="482" y="356" class="val" style="font-size:7.3px;fill:#059669">• Scribe 1 (0.30x, p=0.001) &amp; Scribe 2 (0.35x, p=0.001): STRICT RULE!</text>
+  <text x="482" y="382" class="val" style="font-size:7.3px;fill:#dc2626">• Scribe 3 / Q20 (0.85x, p=0.092) &amp; Scribe 5 (0.99x): NO RULE!</text>
+  <text x="482" y="414" class="axis" style="font-size:7.1px;fill:#1e293b">• Balneo (S2) bridges BOTH worlds: Q20 horizontal grammar (r=+0.93)</text>
+  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#475569">  AND Herbal-A vertical line-start anti-repetition (0.28x, p=0.0010)!</text>
+  <text x="28" y="498" class="note">v15.16.0 (450-Exp Milestone): 0/5 real languages avoid vertical repeats; S1 &amp; S2 obey it (p=0.001) vs S3 Q20 null; High-ol plants 3x less green (d=-1.02); 0 plaintext.</text>
+</svg>

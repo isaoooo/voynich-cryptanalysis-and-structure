@@ -464,6 +464,9 @@ from exp445_herbalA_same_folio_w0_header_cohesion_and_stem_sharing import run_ex
 from exp446_herbalA_w0_sol_vs_green_foliage_confound_and_split import run_exp446
 from exp447_herbalA_p0_gallows_stripped_plant_title_roots import run_exp447
 from exp448_herbalA_vertical_prefix_rotation_order_audit import run_exp448
+from exp449_vertical_line_start_antirepeat_vs_5real_languages import run_exp449
+from exp450_450exp_milestone_codex_wide_vertical_antirepeat_by_scribe import run_exp450
+from exp451_herbalA_w0_sol_green_foliage_anatomical_dissection import run_exp451
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -473,7 +476,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.15.0 — 448 Experiments, 135 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.16.0 — 451 Experiments, 136 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -939,6 +942,9 @@ def main():
     r446 = run_exp446()
     r447 = run_exp447()
     r448 = run_exp448()
+    r449 = run_exp449()
+    r450 = run_exp450()
+    r451 = run_exp451()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -955,7 +961,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.15.0",
+        "version": "15.16.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1529,6 +1535,10 @@ def main():
             "exp447_p0_collapse_pct": r447["hapax_collapse_to_attested_ge2_pct"],
             "exp448_body_5pref_repeat_pct": r448["body_line_diagonal_antirepeat"]["mean_5prefix_obs_pct"],
             "exp448_vertical_offdiag_odd_even_r": r448["blind_odd_even_vertical_6x6"]["off_diagonal_30cells_r"],
+            "exp449_ms408_char_antirepeat_ratio": r449["streams"]["MS408_Herbal_A_Body"]["all_char_ratio"],
+            "exp450_balneo_core5_ratio": r450["by_section"]["Balneo_B"]["core5_ratio"],
+            "exp450_q20_core5_ratio": r450["by_section"]["Q20_Recipes_B"]["core5_ratio"],
+            "exp451_high20_vs_zero_green_d": r451["all_16d_visual_profile_ranked"][0]["cohens_d_high_vs_zero"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

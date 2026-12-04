@@ -13317,6 +13317,80 @@ def build_fig135_exp446_448(r446: dict, r447: dict, r448: dict) -> str:
 
     lines.append('  <text x="28" y="498" class="note">v15.15.0 (135-Fig Milestone): w0 S:ol vs green foliage survives Odd/Even &amp; 3 controls (p=0.006); Herbal-A vertical prefix anti-repeat 3.93x (p=0.0010); 0 plaintext.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig136_exp449_451(r449: dict, r450: dict, r451: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 136 (450-Exp Milestone): Vertical Anti-Repetition vs. 5 Real Languages (Exp449), Scribe 1 & 2 vs. Scribe 3 Dissociation (Exp450), and w0 S:ol Visual Profile (Exp451)")
+    lines.append('  <text x="28" y="34" class="title">Fig. 136 (450-Exp Milestone) — Vertical Anti-Repeat vs. 5 Languages (Exp449), Scribe Split (Exp450) &amp; -ol Plants (Exp451)</text>')
+    lines.append('  <text x="28" y="53" class="note">0/5 natural languages avoid vertical line-start repeats; BOTH Scribe 1 (Herbal-A) &amp; Scribe 2 (Balneo) strictly obey it (p=0.001), while Scribe 3 (Q20) does not!</text>')
+
+    # Panel A (Top-Left): Exp449 MS408 Herbal-A vs 5 Real Languages
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Vertical Line-Start Repeat Ratio vs. 5 Languages (Exp449)</text>')
+    st = r449["streams"]
+    ax0 = 180.0
+    a_rows = [
+        ("MS408 Herbal-A", st["MS408_Herbal_A_Body"], "#059669"),
+        ("Latin Macer Verse", st["Latin_Macer_Hexameter"], "#94a3b8"),
+        ("Old Italian Prose", st["Old_Italian_Prose"], "#94a3b8"),
+        ("Latin Celsus Prose", st["Latin_Celsus_Prose"], "#94a3b8"),
+        ("Latin Apicius", st["Latin_Apicius_Recipes"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max((d["all_char_ratio"] / 1.5) * 95.0, 6.0), 95.0)
+        tag = "ANTI-REPEAT!" if d["all_char_perm_p_lt"] < 0.01 else "normal"
+        txt = f"{d['all_char_ratio']:.2f}x ({d['all_char_obs_pct']:.1f}% vs {d['all_char_null_pct']:.1f}%, p={d['all_char_perm_p_lt']:.3f} {tag})"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+
+    # Panel B (Bottom-Left): Exp451 High-20 vs Zero w0 S:ol Visual Profile
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. High-w0 S:ol vs. Zero-S:ol Plants (Exp451, d=-1.02)</text>')
+    tp = r451["all_16d_visual_profile_ranked"][:4]
+    for idx, row in enumerate(tp):
+        yc = 330 + idx * 28
+        bw = min(max((abs(row["cohens_d_high_vs_zero"]) / 1.3) * 95.0, 8.0), 95.0)
+        col = "#059669" if row["mw_p_high_vs_zero"] < 0.01 else "#2563eb"
+        lbl = row["trait"].replace("_pct", "").replace("_", " ")[:18]
+        txt = f"d={row['cohens_d_high_vs_zero']:+.2f} ({row['high20_mean']:.1f} vs {row['zero_mean']:.1f}, p={row['mw_p_high_vs_zero']:.4f})"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:7.0px;fill:#475569">• Top w0 -ol words: shol (10), chol (9), otchol (7), qotol (7), qokol (5)</text>')
+
+    # Panel C (Right): Exp450 Codex-Wide Vertical Anti-Repetition by Section & Scribe
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Vertical Anti-Repeat by Section &amp; Scribe (Exp450)</text>')
+    sec = r450["by_section"]
+    scr = r450["by_scribe"]
+    bx0 = 602.0
+    c_rows = [
+        ("Herbal-A (S1)", sec["Herbal_A"], "#059669"),
+        ("Balneo (S2)", sec["Balneo_B"], "#059669"),
+        ("Pharma Prose (A)", sec["Pharma_Prose_A"], "#2563eb"),
+        ("Herbal-B", sec["Herbal_B"], "#64748b"),
+        ("Astro/Cosmo", sec["Astro_Cosmo_Prose"], "#94a3b8"),
+        ("Q20 Recipes (S3)", sec["Q20_Recipes_B"], "#dc2626"),
+    ]
+    for idx, (lbl, d, col) in enumerate(c_rows):
+        yc = 126 + idx * 36
+        bw = min(max((d["core5_ratio"] / 1.1) * 105.0, 6.0), 105.0)
+        tag = "OBEYS!" if d["core5_perm_p_lt"] < 0.05 else "none"
+        txt = f"{d['core5_ratio']:.2f}x ({d['core5_obs_pct']:.1f}% vs {d['core5_null_pct']:.1f}%, p={d['core5_perm_p_lt']:.3f} {tag})"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="356" class="val" style="font-size:7.3px;fill:#059669">• Scribe 1 (0.30x, p=0.001) &amp; Scribe 2 (0.35x, p=0.001): STRICT RULE!</text>')
+    lines.append('  <text x="482" y="382" class="val" style="font-size:7.3px;fill:#dc2626">• Scribe 3 / Q20 (0.85x, p=0.092) &amp; Scribe 5 (0.99x): NO RULE!</text>')
+    lines.append('  <text x="482" y="414" class="axis" style="font-size:7.1px;fill:#1e293b">• Balneo (S2) bridges BOTH worlds: Q20 horizontal grammar (r=+0.93)</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#475569">  AND Herbal-A vertical line-start anti-repetition (0.28x, p=0.0010)!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.16.0 (450-Exp Milestone): 0/5 real languages avoid vertical repeats; S1 &amp; S2 obey it (p=0.001) vs S3 Q20 null; High-ol plants 3x less green (d=-1.02); 0 plaintext.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -13757,6 +13831,9 @@ def generate_figures() -> list[Path]:
     r446 = json.loads((RESULTS_DIR / "exp446_herbalA_w0_sol_vs_green_foliage_confound_and_split.json").read_text(encoding="utf-8"))
     r447 = json.loads((RESULTS_DIR / "exp447_herbalA_p0_gallows_stripped_plant_title_roots.json").read_text(encoding="utf-8"))
     r448 = json.loads((RESULTS_DIR / "exp448_herbalA_vertical_prefix_rotation_order_audit.json").read_text(encoding="utf-8"))
+    r449 = json.loads((RESULTS_DIR / "exp449_vertical_line_start_antirepeat_vs_5real_languages.json").read_text(encoding="utf-8"))
+    r450 = json.loads((RESULTS_DIR / "exp450_450exp_milestone_codex_wide_vertical_antirepeat_by_scribe.json").read_text(encoding="utf-8"))
+    r451 = json.loads((RESULTS_DIR / "exp451_herbalA_w0_sol_green_foliage_anatomical_dissection.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -13894,6 +13971,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig133_exp440_442_440exp_milestone_period2_corpora_herbalA_and_predictor.svg", build_fig133_exp440_442(r440, r441, r442)),
         (FIGURES_DIR / "fig134_exp443_445_herbalA_w0_visual_p0_echo_and_prefix_rotation.svg", build_fig134_exp443_445(r443, r444, r445)),
         (FIGURES_DIR / "fig135_exp446_448_135fig_milestone_w0_green_p0_collapse_and_antirepeat.svg", build_fig135_exp446_448(r446, r447, r448)),
+        (FIGURES_DIR / "fig136_exp449_451_450exp_milestone_antirepeat_5lang_scribes_and_sol_plants.svg", build_fig136_exp449_451(r449, r450, r451)),
     ]
     written = []
     for path, content in outputs:
