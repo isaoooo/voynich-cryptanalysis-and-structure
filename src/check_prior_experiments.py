@@ -126,7 +126,7 @@ def check_prior(query: str, title: str = "", wall: str = "", top_n: int = 12) ->
     # 4. Individual Experiments (Exp1..Exp541)
     exp_hits = []
     for rec in ledger["experiments"]:
-        blob = f"{rec['exp_id']} {rec['script']} {rec['json_title']} {rec['headline']}"
+        blob = f"{rec['exp_id']} {rec['script']} {rec.get('title', '')} {rec['headline']}"
         sc, hits = _score_text(tokens, blob)
         if sc > 0:
             exp_hits.append({

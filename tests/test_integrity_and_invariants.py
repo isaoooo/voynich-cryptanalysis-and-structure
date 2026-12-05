@@ -1480,10 +1480,24 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r304["headline_metrics"]["winner"], "A_Priori_Wilkins_5Slot_Code")
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
         self.assertTrue((ROOT / "docs/MASTER_LEDGER_JA.md").is_file())
-        ml = json.loads((ROOT / "results/master_ledger_exp1_541.json").read_text(encoding="utf-8"))
+        ml_txt = (ROOT / "results/master_ledger_exp1_541.json").read_text(encoding="utf-8")
+        ml_md = (ROOT / "docs/MASTER_LEDGER_JA.md").read_text(encoding="utf-8")
+        for nickname in ("外部レビュー", "AI1", "AI2", "AI3"):
+            self.assertNotIn(nickname, ml_txt)
+            self.assertNotIn(nickname, ml_md)
+        ml = json.loads(ml_txt)
         self.assertEqual(ml["n_experiments_indexed"], 541)
         self.assertEqual([e["exp_num"] for e in ml["experiments"]], list(range(1, 542)))
         self.assertGreaterEqual(len(ml["unsolved_decipherment_walls"]), 4)
+        by_num = {e["exp_num"]: e for e in ml["experiments"]}
+        self.assertEqual(by_num[13]["figure"], "Fig. 1")
+        self.assertEqual(by_num[14]["figure"], "Fig. 2")
+        self.assertEqual(by_num[16]["figure"], "Fig. 3")
+        for e in ml["experiments"]:
+            self.assertTrue(e["title"].strip(), f"Empty title in Exp{e['exp_num']}")
+            self.assertIn(e["status"], {"supported", "refuted", "partial", "null"})
+            self.assertIn(e["primary_theme"], e["themes"])
+            self.assertLessEqual(len(e["themes"]), 3)
         from check_prior_experiments import check_prior
         m_chk = check_prior("-m continuing margin slack", wall="W4")
         self.assertTrue(any(f["id"] == "B_FAL_01" for f in m_chk["warnings_falsified_hypotheses"]))
