@@ -1,0 +1,53 @@
+{
+  "experiment": "Exp552",
+  "title": "Line-0 p-Only vs f-Only Header Functional Dissection (Partners, Body & Sections)",
+  "prior_check": [
+    "Exp294",
+    "Exp543",
+    "Exp545",
+    "Exp549"
+  ],
+  "line0_group_counts": {
+    "F_ONLY": 27,
+    "BOTH": 146,
+    "P_ONLY": 240,
+    "NONE": 72
+  },
+  "p_only_vs_f_only_tests": {
+    "n_p_only": 240,
+    "n_f_only": 27,
+    "same_line0_nonpf_jsd_bits": 0.05895,
+    "same_line0_nonpf_perm_p_500x": 0.0798,
+    "body_roots_jsd_bits": 0.02062,
+    "body_roots_perm_p_500x": 0.525,
+    "p_only_mean_lines": 5.3,
+    "f_only_mean_lines": 5.59,
+    "para_len_mw_p": 0.38466
+  },
+  "section_p_vs_f_distribution": {
+    "chi2": 33.079,
+    "p_value": 3.1e-07,
+    "by_section": {
+      "Q20": {
+        "p_tokens": 410,
+        "f_tokens": 79,
+        "f_share_pct": 16.16
+      },
+      "Balneo": {
+        "p_tokens": 135,
+        "f_tokens": 26,
+        "f_share_pct": 16.15
+      },
+      "Herbal_B": {
+        "p_tokens": 109,
+        "f_tokens": 59,
+        "f_share_pct": 35.12
+      },
+      "Other_Prose": {
+        "p_tokens": 174,
+        "f_tokens": 63,
+        "f_share_pct": 26.58
+      }
+    }
+  }
+}

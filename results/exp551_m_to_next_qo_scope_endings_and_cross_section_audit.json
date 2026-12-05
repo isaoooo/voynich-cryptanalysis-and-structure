@@ -1,0 +1,122 @@
+{
+  "experiment": "Exp551",
+  "title": "Scope, 5-Ending Comparison & Cross-Section Audit of [-m] -> [newline] -> [qo-] Avoidance",
+  "prior_check": [
+    "Exp13",
+    "Exp431",
+    "Exp542",
+    "Exp546",
+    "Exp548"
+  ],
+  "spatial_scope": {
+    "next_line_w0_qo_after_m_pct": 8.46,
+    "next_line_w0_qo_after_nonm_pct": 18.84,
+    "next_line_w0_or": 0.398,
+    "next_line_w0_p": 2.328e-05,
+    "next_line_interior_qo_after_m_pct": 14.74,
+    "next_line_interior_qo_after_nonm_pct": 17.58,
+    "next_line_interior_mw_p": 0.01975,
+    "own_line_interior_qo_m_pct": 19.02,
+    "own_line_interior_qo_nonm_pct": 20.67,
+    "own_line_interior_mw_p": 0.23739
+  },
+  "five_endings_to_next_w0_qo": {
+    "blind_odd_even_spearman_r": 0.9,
+    "blind_odd_even_p": 0.03739,
+    "endings": [
+      {
+        "ending": "-m",
+        "n_lines": 272,
+        "next_w0_qo_pct": 8.46,
+        "odd_pct": 10.32,
+        "even_pct": 6.85,
+        "fisher_or_vs_rest": 0.398,
+        "fisher_p": 2.328e-05
+      },
+      {
+        "ending": "-y",
+        "n_lines": 494,
+        "next_w0_qo_pct": 19.43,
+        "odd_pct": 19.83,
+        "even_pct": 19.08,
+        "fisher_or_vs_rest": 1.358,
+        "fisher_p": 0.04741
+      },
+      {
+        "ending": "-n",
+        "n_lines": 151,
+        "next_w0_qo_pct": 13.25,
+        "odd_pct": 12.05,
+        "even_pct": 14.71,
+        "fisher_or_vs_rest": 0.738,
+        "fisher_p": 0.24793
+      },
+      {
+        "ending": "-l",
+        "n_lines": 171,
+        "next_w0_qo_pct": 19.88,
+        "odd_pct": 23.08,
+        "even_pct": 17.2,
+        "fisher_or_vs_rest": 1.281,
+        "fisher_p": 0.22837
+      },
+      {
+        "ending": "-r",
+        "n_lines": 106,
+        "next_w0_qo_pct": 22.64,
+        "odd_pct": 23.53,
+        "even_pct": 21.82,
+        "fisher_or_vs_rest": 1.515,
+        "fisher_p": 0.10224
+      }
+    ]
+  },
+  "by_section": {
+    "Q20": {
+      "n_m": 111,
+      "n_nonm": 289,
+      "after_m_qo_pct": 6.31,
+      "after_nonm_qo_pct": 11.76,
+      "fisher_or": 0.505,
+      "fisher_p": 0.14004
+    },
+    "Balneo": {
+      "n_m": 39,
+      "n_nonm": 384,
+      "after_m_qo_pct": 17.95,
+      "after_nonm_qo_pct": 28.91,
+      "fisher_or": 0.538,
+      "fisher_p": 0.18945
+    },
+    "Herbal_B": {
+      "n_m": 46,
+      "n_nonm": 146,
+      "after_m_qo_pct": 6.52,
+      "after_nonm_qo_pct": 10.96,
+      "fisher_or": 0.567,
+      "fisher_p": 0.57192
+    },
+    "Other_Prose": {
+      "n_m": 76,
+      "n_nonm": 232,
+      "after_m_qo_pct": 7.89,
+      "after_nonm_qo_pct": 15.95,
+      "fisher_or": 0.452,
+      "fisher_p": 0.08789
+    }
+  },
+  "blind_odd_even_m_vs_nonm": {
+    "Odd": {
+      "after_m_qo_pct": 10.32,
+      "after_nonm_qo_pct": 19.28,
+      "fisher_or": 0.482,
+      "fisher_p": 0.01797
+    },
+    "Even": {
+      "after_m_qo_pct": 6.85,
+      "after_nonm_qo_pct": 18.43,
+      "fisher_or": 0.325,
+      "fisher_p": 0.00035
+    }
+  }
+}

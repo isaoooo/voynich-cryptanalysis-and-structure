@@ -76,6 +76,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (545, 549, "derived_from", "Maps standardized p/f header lexicon separated from non-p/f topic preview"),
     (547, 550, "synthesizes", "550-exp milestone: all 4 channels (68 roots, 29 modifiers, bigrams, raw) distinguish same-folio paragraphs"),
     (511, 550, "synthesizes", "Shows 15 Left-Head + 14 Right-Core modifiers match 68 roots in paragraph differentiation (p=2.1e-6)"),
+    (548, 551, "derived_from", "Confirms [-m]->[newline]->[qo-] avoidance in 4/4 sections & Odd/Even with 5-ending ladder (r=+0.90)"),
+    (549, 552, "derived_from", "Reveals 2.2x higher Line-0 f-share in Herbal_B (p=3.1e-7) while P_ONLY vs F_ONLY body is null (p=0.525)"),
+    (550, 553, "derived_from", "Proves 68 roots & 29 modifiers are largely non-redundant (r=+0.144) and combine to 32.05% Top-1 retrieval"),
     # Line-wrap reset & Zero-EVA lineage
     (13, 17, "derived_from", "Cross-line d=1 priming alongside line-wrap reset"),
     (13, 129, "derived_from", "Reproduces line-wrap reset on raw Zero-EVA DINOv2 pixels"),

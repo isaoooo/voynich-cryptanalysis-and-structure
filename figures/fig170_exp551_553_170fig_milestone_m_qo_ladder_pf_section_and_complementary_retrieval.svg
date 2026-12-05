@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 170 (170-Figure Milestone): 5-Ending -&gt; Next qo- Ladder (Exp551), Section p vs f Split (Exp552) &amp; 68-Root + 29-Modifier Complementary Retrieval (Exp553)">
+  <title>Figure 170 (170-Figure Milestone): 5-Ending -&gt; Next qo- Ladder (Exp551), Section p vs f Split (Exp552) &amp; 68-Root + 29-Modifier Complementary Retrieval (Exp553)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 170 (170-Fig Milestone) — 5-Ending -&gt; Next qo- Ladder (Exp551), p/f Section Split (Exp552) &amp; Complementary Retrieval (Exp553)</text>
+  <text x="28" y="51" class="note">[-m] -&gt; [newline] -&gt; [qo-] drop holds in 4/4 sections &amp; Odd/Even (5-ending O-&gt;E r=+0.90); Herbal-B uses 2.2x more f (p=3.1e-7); Roots+Mods hit 32.1% Top-1 retrieval!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 5-Ending -&gt; Next-Line w0 qo- Ladder (Exp551)</text>
+  <text x="82" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">-m</text>
+  <rect x="88" y="109" width="49.1" height="8" rx="2" fill="#dc2626"/>
+  <text x="143.1" y="118" class="val" style="font-size:6.2px;fill:#dc2626">8.5% (Odd 10.3% / Even 6.8%)</text>
+  <text x="82" y="142" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">-n</text>
+  <rect x="88" y="133" width="76.9" height="8" rx="2" fill="#d97706"/>
+  <text x="170.9" y="142" class="val" style="font-size:6.2px;fill:#d97706">13.2% (Odd 12.1% / Even 14.7%)</text>
+  <text x="82" y="166" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">-y</text>
+  <rect x="88" y="157" width="112.7" height="8" rx="2" fill="#2563eb"/>
+  <text x="206.7" y="166" class="val" style="font-size:6.2px;fill:#2563eb">19.4% (Odd 19.8% / Even 19.1%)</text>
+  <text x="82" y="190" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">-l</text>
+  <rect x="88" y="181" width="115.3" height="8" rx="2" fill="#7c3aed"/>
+  <text x="209.3" y="190" class="val" style="font-size:6.2px;fill:#7c3aed">19.9% (Odd 23.1% / Even 17.2%)</text>
+  <text x="82" y="214" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">-r</text>
+  <rect x="88" y="205" width="131.3" height="8" rx="2" fill="#059669"/>
+  <text x="225.3" y="214" class="val" style="font-size:6.2px;fill:#059669">22.6% (Odd 23.5% / Even 21.8%)</text>
+  <text x="40" y="254" class="val" style="font-size:6.4px;fill:#059669">4/4 sections OR=0.45..0.57 | 5-end O-&gt;E r=+0.90 (p=0.03739) | Own-line qo- NULL (p=0.23739)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Line-0 f-Share by Section &amp; Body Null (Exp552)</text>
+  <text x="136" y="330" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Herbal_B (2.2x f!)</text>
+  <rect x="142" y="321" width="122.9" height="8" rx="2" fill="#dc2626"/>
+  <text x="270.9" y="330" class="val" style="font-size:6.2px;fill:#dc2626">35.1% f (59f / 109p)</text>
+  <text x="136" y="357" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Other_Prose</text>
+  <rect x="142" y="348" width="93.0" height="8" rx="2" fill="#d97706"/>
+  <text x="241.0" y="357" class="val" style="font-size:6.2px;fill:#d97706">26.6% f (63f / 174p)</text>
+  <text x="136" y="384" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Q20 Recipes</text>
+  <rect x="142" y="375" width="56.6" height="8" rx="2" fill="#2563eb"/>
+  <text x="204.6" y="384" class="val" style="font-size:6.2px;fill:#2563eb">16.2% f (79f / 410p)</text>
+  <text x="136" y="411" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Balneo</text>
+  <rect x="142" y="402" width="56.5" height="8" rx="2" fill="#059669"/>
+  <text x="204.5" y="411" class="val" style="font-size:6.2px;fill:#059669">16.1% f (26f / 135p)</text>
+  <text x="40" y="456" class="val" style="font-size:6.4px;fill:#1e293b">Section chi2=33.079 (p=3.1e-7) | P_ONLY vs F_ONLY body NULL (p=0.525)</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Within-Folio Top-1 Retrieval: Roots + Mods (Exp553)</text>
+  <text x="482" y="128" class="val" style="font-size:7.2px;fill:#0f172a">Combined (68 Roots + 29 Mods)</text>
+  <rect x="482" y="136" width="151.8" height="10" rx="2" fill="#059669"/>
+  <text x="639.8" y="145" class="val" style="font-size:6.4px;fill:#059669">32.05% (Odd 32.7% / Even 31.4%)</text>
+  <text x="482" y="178" class="val" style="font-size:7.2px;fill:#0f172a">68 Pure Roots Alone</text>
+  <rect x="482" y="186" width="139.7" height="10" rx="2" fill="#2563eb"/>
+  <text x="627.7" y="195" class="val" style="font-size:6.4px;fill:#2563eb">29.49% (Odd 29.4% / Even 29.6%)</text>
+  <text x="482" y="228" class="val" style="font-size:7.2px;fill:#0f172a">29 Modifiers Alone</text>
+  <rect x="482" y="236" width="132.6" height="10" rx="2" fill="#7c3aed"/>
+  <text x="620.6" y="245" class="val" style="font-size:6.4px;fill:#7c3aed">27.99% (Odd 26.2% / Even 30.0%)</text>
+  <text x="482" y="278" class="val" style="font-size:7.2px;fill:#0f172a">Random Chance Baseline</text>
+  <rect x="482" y="286" width="94.1" height="10" rx="2" fill="#94a3b8"/>
+  <text x="582.1" y="295" class="val" style="font-size:6.4px;fill:#94a3b8">19.87% (1 / n_paragraphs_on_folio)</text>
+  <line x1="482" y1="336" x2="880" y2="336" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="362" class="val" style="font-size:7.1px;fill:#0f172a">170-Figure Milestone Synthesis (W1/W2 Complementarity):</text>
+  <text x="482" y="388" class="axis" style="font-size:6.6px;fill:#059669">• Low inter-channel correlation (r=+0.144, R^2~2%): Roots &amp; Mods are</text>
+  <text x="482" y="406" class="axis" style="font-size:6.6px;fill:#059669">  mostly non-redundant, lifting Top-1 retrieval to 32.05% in BOTH Odd &amp; Even!</text>
+  <text x="482" y="430" class="axis" style="font-size:6.6px;fill:#1e293b">• Residual lift when other channel &lt;=0: Roots +0.028 (p=0.05739),</text>
+  <text x="482" y="447" class="axis" style="font-size:6.6px;fill:#1e293b">  Mods +0.015 (p=0.43419).</text>
+  <text x="28" y="498" class="note">v15.50.0 (170-Fig Milestone: Exp551-553): -m-&gt;qo- avoidance holds 4/4 sections (r=+0.90); Herbal-B 2.2x f-heavy (p=3.1e-7); Roots+Mods complementary (32.1%); 0 plaintext.</text>
+</svg>

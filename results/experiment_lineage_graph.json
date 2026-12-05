@@ -1,16 +1,16 @@
 {
-  "version": "15.49.0",
+  "version": "15.50.0",
   "is_dag_verified": true,
-  "n_nodes": 550,
-  "n_edges": 770,
+  "n_nodes": 553,
+  "n_edges": 781,
   "status_counts": {
     "refuted": 39,
-    "supported": 428,
+    "supported": 431,
     "null": 67,
     "partial": 16
   },
   "edge_relation_counts": {
-    "derived_from": 646,
+    "derived_from": 657,
     "refutes": 13,
     "synthesizes": 90,
     "narrows": 21
@@ -465,6 +465,11 @@
           "exp_id": "Exp546",
           "exp_num": 546,
           "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp551",
+          "exp_num": 551,
+          "relation": "derived_from"
         }
       ]
     },
@@ -9420,6 +9425,11 @@
           "exp_id": "Exp304",
           "exp_num": 304,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp553",
+          "exp_num": 553,
+          "relation": "derived_from"
         }
       ]
     },
@@ -9751,6 +9761,11 @@
         {
           "exp_id": "Exp549",
           "exp_num": 549,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp552",
+          "exp_num": 552,
           "relation": "derived_from"
         }
       ]
@@ -14263,6 +14278,11 @@
           "exp_id": "Exp435",
           "exp_num": 435,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp551",
+          "exp_num": 551,
+          "relation": "derived_from"
         }
       ]
     },
@@ -17894,6 +17914,11 @@
           "exp_id": "Exp548",
           "exp_num": 548,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp551",
+          "exp_num": 551,
+          "relation": "derived_from"
         }
       ]
     },
@@ -17942,6 +17967,11 @@
         {
           "exp_id": "Exp549",
           "exp_num": 549,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp552",
+          "exp_num": 552,
           "relation": "derived_from"
         }
       ]
@@ -18015,6 +18045,11 @@
         {
           "exp_id": "Exp549",
           "exp_num": 549,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp552",
+          "exp_num": 552,
           "relation": "derived_from"
         }
       ]
@@ -18099,6 +18134,11 @@
           "exp_id": "Exp550",
           "exp_num": 550,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp553",
+          "exp_num": 553,
+          "relation": "derived_from"
         }
       ]
     },
@@ -18138,7 +18178,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp551",
+          "exp_num": 551,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp549",
@@ -18177,7 +18223,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp552",
+          "exp_num": 552,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp550",
@@ -18208,6 +18260,121 @@
           "exp_id": "Exp547",
           "exp_num": 547,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp553",
+          "exp_num": 553,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp551",
+      "exp_num": 551,
+      "title": "Scope, 5-Ending Comparison & Cross-Section Audit of [-m] -> [newline] -> [qo-] Avoidance",
+      "headline": "Exp551: Scope, Ending Specificity & Cross-Section Audit of [-m] -> [newline] -> [qo-] Avoidance. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 170",
+      "script": "src/exp551_m_to_next_qo_scope_endings_and_cross_section_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp13",
+          "exp_num": 13,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp431",
+          "exp_num": 431,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp542",
+          "exp_num": 542,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp548",
+          "exp_num": 548,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp552",
+      "exp_num": 552,
+      "title": "Line-0 p-Only vs f-Only Header Functional Dissection (Partners, Body & Sections)",
+      "headline": "Exp552: Line-0 p-Only vs f-Only Header Functional Dissection (Same-Line Partners, Body & Sections). Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 170",
+      "script": "src/exp552_line0_p_vs_f_partners_and_body_contrast.py",
+      "parents": [
+        {
+          "exp_id": "Exp294",
+          "exp_num": 294,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp543",
+          "exp_num": 543,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp545",
+          "exp_num": 545,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp549",
+          "exp_num": 549,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp553",
+      "exp_num": 553,
+      "title": "Orthogonal Independence Test: 68 Pure Roots vs 29 Modifiers Inside Multi-Paragraph Folios",
+      "headline": "Exp553: Are 68 Pure Roots and 29 Modifiers (15 Left-Head + 14 Right-Core) Independent Information Channels Inside a Folio?",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 170",
+      "script": "src/exp553_within_folio_68roots_vs_29modifiers_orthogonal_channel_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp283",
+          "exp_num": 283,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp547",
+          "exp_num": 547,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp550",
+          "exp_num": 550,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -18501,6 +18668,15 @@
       "relation": "narrows",
       "note": "Shows next-line w0 prefix shifts after -m (p=0.004) despite char-level wrap domino reset",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp13",
+      "target": "Exp551",
+      "source_num": 13,
+      "target_num": 551,
+      "relation": "derived_from",
+      "note": "Cited in Exp551 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp14",
@@ -21959,6 +22135,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp283",
+      "target": "Exp553",
+      "source_num": 283,
+      "target_num": 553,
+      "relation": "derived_from",
+      "note": "Cited in Exp553 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp284",
       "target": "Exp287",
       "source_num": 284,
@@ -22073,6 +22258,15 @@
       "target_num": 549,
       "relation": "derived_from",
       "note": "Cited in Exp549 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp294",
+      "target": "Exp552",
+      "source_num": 294,
+      "target_num": 552,
+      "relation": "derived_from",
+      "note": "Cited in Exp552 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -23759,6 +23953,15 @@
       "evidence_source": "theme_chain"
     },
     {
+      "source": "Exp431",
+      "target": "Exp551",
+      "source_num": 431,
+      "target_num": 551,
+      "relation": "derived_from",
+      "note": "Cited in Exp551 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp433",
       "target": "Exp434",
       "source_num": 433,
@@ -25100,6 +25303,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp542",
+      "target": "Exp551",
+      "source_num": 542,
+      "target_num": 551,
+      "relation": "derived_from",
+      "note": "Cited in Exp551 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp543",
       "target": "Exp545",
       "source_num": 543,
@@ -25118,6 +25330,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp543",
+      "target": "Exp552",
+      "source_num": 543,
+      "target_num": 552,
+      "relation": "derived_from",
+      "note": "Cited in Exp552 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp545",
       "target": "Exp549",
       "source_num": 545,
@@ -25125,6 +25346,15 @@
       "relation": "derived_from",
       "note": "Maps standardized p/f header lexicon separated from non-p/f topic preview",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp545",
+      "target": "Exp552",
+      "source_num": 545,
+      "target_num": 552,
+      "relation": "derived_from",
+      "note": "Cited in Exp552 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp546",
@@ -25142,6 +25372,42 @@
       "target_num": 550,
       "relation": "synthesizes",
       "note": "550-exp milestone: all 4 channels (68 roots, 29 modifiers, bigrams, raw) distinguish same-folio paragraphs",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp547",
+      "target": "Exp553",
+      "source_num": 547,
+      "target_num": 553,
+      "relation": "derived_from",
+      "note": "Cited in Exp553 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp548",
+      "target": "Exp551",
+      "source_num": 548,
+      "target_num": 551,
+      "relation": "derived_from",
+      "note": "Confirms [-m]->[newline]->[qo-] avoidance in 4/4 sections & Odd/Even with 5-ending ladder (r=+0.90)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp549",
+      "target": "Exp552",
+      "source_num": 549,
+      "target_num": 552,
+      "relation": "derived_from",
+      "note": "Reveals 2.2x higher Line-0 f-share in Herbal_B (p=3.1e-7) while P_ONLY vs F_ONLY body is null (p=0.525)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp550",
+      "target": "Exp553",
+      "source_num": 550,
+      "target_num": 553,
+      "relation": "derived_from",
+      "note": "Proves 68 roots & 29 modifiers are largely non-redundant (r=+0.144) and combine to 32.05% Top-1 retrieval",
       "evidence_source": "curated"
     }
   ]

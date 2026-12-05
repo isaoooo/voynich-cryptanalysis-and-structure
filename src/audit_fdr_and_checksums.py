@@ -499,6 +499,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r548 = load("exp548_m_line_end_to_next_w0_prefix_and_flowchart_audit.json")
     r549 = load("exp549_line0_pf_header_lexicon_anatomy_and_cross_section_overlap.json")
     r550 = load("exp550_550exp_milestone_within_folio_bigram_and_modifier_channel_audit.json")
+    r551 = load("exp551_m_to_next_qo_scope_endings_and_cross_section_audit.json")
+    r552 = load("exp552_line0_p_vs_f_partners_and_body_contrast.json")
+    r553 = load("exp553_within_folio_68roots_vs_29modifiers_orthogonal_channel_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1404,6 +1407,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp550_within_folio_68roots_split_half_wilcoxon", "positive_claim", float(r550["split_half_own_para_vs_same_folio_peer"]["single_68roots"]["wilcoxon_p"])),
         ("exp550_within_folio_modifiers29_split_half_wilcoxon", "positive_claim", float(r550["split_half_own_para_vs_same_folio_peer"]["modifiers_29"]["wilcoxon_p"])),
         ("exp550_modifier29_disp_odd_even_null_check", "null_result", float(r550["modifier29_dispersion_odd_even"]["p_value"])),
+        ("exp551_m_to_next_qo_blind_even_fisher", "positive_claim", float(r551["blind_odd_even_m_vs_nonm"]["Even"]["fisher_p"])),
+        ("exp551_five_endings_next_qo_odd_even_spearman", "positive_claim", float(r551["five_endings_to_next_w0_qo"]["blind_odd_even_p"])),
+        ("exp551_own_line_interior_qo_null_check", "null_result", float(r551["spatial_scope"]["own_line_interior_mw_p"])),
+        ("exp552_section_p_vs_f_chi2", "positive_claim", float(r552["section_p_vs_f_distribution"]["p_value"])),
+        ("exp552_p_only_vs_f_only_body_null_check", "null_result", float(r552["p_only_vs_f_only_tests"]["body_roots_perm_p_500x"])),
+        ("exp553_roots68_vs_mods29_lift_spearman", "positive_claim", float(r553["lift_correlation"]["p_value"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

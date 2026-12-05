@@ -1,6 +1,6 @@
 {
-  "version": "15.49.0",
-  "n_experiments_indexed": 550,
+  "version": "15.50.0",
+  "n_experiments_indexed": 553,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -319,9 +319,10 @@
         "Exp541",
         "Exp542",
         "Exp546",
-        "Exp548"
+        "Exp548",
+        "Exp551"
       ],
-      "summary_ja": "【-m の全事実の統合】①行の途中では約1%台だが、行の最終語（L-1）で不連続に急増する（17.0%, Exp30B）。②段落最終の短い行（3〜5語）でも直前語0.68%→最終語8.84%へ跳ねる（Exp48A）。③ただしスキャン画像測定で「物理的な右端余白の狭さ・文字詰め」は完全無関係と証明済み（p=0.898, 余白>=35%でも13.1%出現, Exp65A）。④行内部の-m/-gの直後で位置リセットは起きない（p=0.957, Exp121B）。⑤L-1の一発語から-m/-gを剥がすと66.0%が本文の既知語根に戻る（Exp470）。⑥【Exp541・542で確定】継続行末（20.4%）と段落末（8.7%）を1語単位で長さ一致させても継続行末の方が1.78倍多い（CMH p=0.00307; 継続行は長さ相関r=+0.944、段落末は無相関p=0.500）。⑦【最新Exp546・548】長さ一致の継続行同士でも、-m行は最終語以外の内部語根構成が異なり（p=0.008, O->E r=+0.356）、改行を跨いだ次行冒頭w0で `qo-` だけが2.5倍激減する（8.5% vs 18.8%, OR=0.398, p=2.3e-5）。"
+      "summary_ja": "【-m の全事実の統合】①行の途中では約1%台だが、行の最終語（L-1）で不連続に急増する（17.0%, Exp30B）。②段落最終の短い行（3〜5語）でも直前語0.68%→最終語8.84%へ跳ねる（Exp48A）。③物理的な右端余白の狭さは完全無関係（p=0.898, Exp65A）。④行内部の-m/-g直後のリセットは不発（p=0.957, Exp121B）。⑤L-1の一発語から-m/-gを剥がすと66.0%が既知語根に戻る（Exp470）。⑥【Exp541・542】1語単位で長さ一致させても継続行末の方が1.78倍多い（CMH p=0.00307; 継続行長さ相関r=+0.944 vs 段落末p=0.500）。⑦【Exp546・548・551】長さ一致の継続行同士でも-m行は内部語根構成が異なり（p=0.008）、改行を跨いだ次行頭w0で `qo-` が全4章（OR=0.45..0.57）・奇数偶数とも激減（5語尾階段 -m 8.5% < -n 13.3% < -y 19.4% < -l 19.9% < -r 22.6%, O->E r=+0.90; 自ライン内部qo-は無関係p=0.237）。"
     },
     {
       "id": "B_EST_03",
@@ -682,24 +683,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_M_To_Next_QO_Suppression_Mechanism",
-      "title_ja": "疑問1：Exp548で判明した `[-m] → [改行] → [qo-]` の2.5倍回避（p=2.3e-5）は、行末 `-m` 自体の制約なのか、それとも `-m` の直前語や行全体の語彙状態によるものか？（W4）",
-      "why_new_ja": "Exp546・548は長さ一致の継続行で `-m` の直後の次行頭 `qo-` が激減することを初めて発見した。次行頭だけでなく次行全体の `qo-` 率や、他の行末語尾（`-y/-n/-l/-r`）との対照、さらに同じ制約がCurrier Bの全章（Balneo/Q20/Herbal-B）で一貫するかは未検証。"
+      "id": "Q1_M_Next_Line_NonQO_Replacement_And_Card_Shift",
+      "title_ja": "疑問1：Exp551で `[-m] → [改行] → [qo-]` 回避が全4章で一貫し、5語尾階段（`-m < -n < -y < -l < -r`）が再現する（r=+0.90）と確定したが、`-m` の次行は `qo-` を避ける代わりに「どの1行テンプレート（Exp525）」や「どの段落内位置」へ切り替わっているのか？（W4）",
+      "why_new_ja": "Exp548・551は次行頭 `qo-` 率の急落を特定したが、それが次行全体の1行テンプレート骨格（Exp525の上位16テンプレート）の切り替わり（例：句の区切り・別カード種別への移行）を伴うかは未検証。"
     },
     {
-      "id": "Q2_Line0_P_vs_F_Functional_Roles",
-      "title_ja": "疑問2：Exp549で1行目見出し語彙の `p` 語（左側・1語目寄り29.8%）と `f` 語（中央寄り9.7%）が位置を棲み分け、通常語根とも選択的に組み合わさる（MI p=0.002）と判明したが、`p` 語と `f` 語では「どの通常語根とペアになるか」や「段落の本文内容」が違うのか？（W4）",
-      "why_new_ja": "Exp549は全p/f合算での通常語根との共起（MI p=0.002）とp/fの位置分離を示したが、p専用 vs f専用の共起パートナーや本文への影響の差は未解体。"
+      "id": "Q2_Full_Stack_Paragraph_Retrieval_Ceiling",
+      "title_ja": "疑問2：Exp553で68純語根＋29修飾ブロックの相補統合により同一ページ内段落的中率が32.1%へ上がったが、さらに「外側接頭辞/接尾辞」と「Line 0 非p/f見出し」を加えた全層統合でどこまで段落を識別でき、どの層が最大の情報源か？（W1/W2）",
+      "why_new_ja": "W1/W2（同一ページ内5.705ビット/語）の直接分解。Exp553は本文の68純語根と29修飾ブロックの2層のみを比較したが、外側接辞（qo/ch/sh/-edy/-in等）とLine 0見出しを含めた4層アブレーション（寄与度順位付け）は未実施。"
     },
     {
-      "id": "Q3_Within_Folio_4Channel_Independence",
-      "title_ja": "疑問3：Exp550で同一ページ内の段落差を「68純語根・29修飾ブロック・2語根ペア・生単語」の4層すべてが運んでいると証明されたが、68純語根と29修飾ブロックは「同じ段落差の言い換え」なのか、それとも「独立した2つの情報チャネル」なのか？（W1/W2）",
-      "why_new_ja": "W1/W2（同一ページ内5.705ビット/語の正体）の本丸。Exp550の4層のうち、純68語根を制御した上で29修飾ブロックや外側接辞が追加の段落識別情報を持つか（直交分解）は未検証。"
+      "id": "Q3_HerbalB_F_Header_Anomaly_vs_Scribe_Dialects",
+      "title_ja": "疑問3：Exp552で薬草Bだけ1行目の `f` 比率が35.1%（Q20・浴場の16.2%の2.2倍, p=3.1e-7）と突出していたが、これは書記（Davis Scribe 2 vs 3）の違いか、薬草Bというジャンル固有の見出し規約か？（W4/E）",
+      "why_new_ja": "Exp27/31は書記ごとの表記癖とセクション原稿の分離を示したが、1行目の `p` vs `f` の2.2倍差が書記帰属で説明できるか、同一書記（Scribe 2の浴場 vs 薬草B）でも残るかは未検証。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーと今回切り出した構造単位との厳密照合が必要。"
+      "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーと今回切り出した独立情報層との厳密照合が必要。"
     }
   ],
   "experiments": [
@@ -15496,6 +15497,93 @@
           "role": "null_result",
           "raw_p": 0.20928,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 551,
+      "exp_id": "Exp551",
+      "script": "src/exp551_m_to_next_qo_scope_endings_and_cross_section_audit.py",
+      "result_json": "results/exp551_m_to_next_qo_scope_endings_and_cross_section_audit.json",
+      "figure": "Fig. 170",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/2) alongside 1 negative/null control(s)",
+      "title": "Scope, 5-Ending Comparison & Cross-Section Audit of [-m] -> [newline] -> [qo-] Avoidance",
+      "headline": "Exp551: Scope, Ending Specificity & Cross-Section Audit of [-m] -> [newline] -> [qo-] Avoidance. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp551_m_to_next_qo_blind_even_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.00035,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp551_five_endings_next_qo_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.03739,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp551_own_line_interior_qo_null_check",
+          "role": "null_result",
+          "raw_p": 0.23739,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 552,
+      "exp_id": "Exp552",
+      "script": "src/exp552_line0_p_vs_f_partners_and_body_contrast.py",
+      "result_json": "results/exp552_line0_p_vs_f_partners_and_body_contrast.json",
+      "figure": "Fig. 170",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Line-0 p-Only vs f-Only Header Functional Dissection (Partners, Body & Sections)",
+      "headline": "Exp552: Line-0 p-Only vs f-Only Header Functional Dissection (Same-Line Partners, Body & Sections). Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp552_section_p_vs_f_chi2",
+          "role": "positive_claim",
+          "raw_p": 3.1e-07,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp552_p_only_vs_f_only_body_null_check",
+          "role": "null_result",
+          "raw_p": 0.525,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 553,
+      "exp_id": "Exp553",
+      "script": "src/exp553_within_folio_68roots_vs_29modifiers_orthogonal_channel_audit.py",
+      "result_json": "results/exp553_within_folio_68roots_vs_29modifiers_orthogonal_channel_audit.json",
+      "figure": "Fig. 170",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Orthogonal Independence Test: 68 Pure Roots vs 29 Modifiers Inside Multi-Paragraph Folios",
+      "headline": "Exp553: Are 68 Pure Roots and 29 Modifiers (15 Left-Head + 14 Right-Core) Independent Information Channels Inside a Folio?",
+      "fdr_tests": [
+        {
+          "test_id": "exp553_roots68_vs_mods29_lift_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.00184,
+          "survives_fdr_005": true
         }
       ]
     }

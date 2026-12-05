@@ -2444,3 +2444,22 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - Splitting each paragraph's body lines (`1..N`) into even vs odd lines across `468` multi-paragraph Currier-B/Other paragraphs proves that same-folio paragraphs are strongly distinct across **ALL 4 channels**: **68 pure roots (`0.454 vs 0.399, +0.055, p = 1.13e-9`)**, **29 modifiers (`0.418 vs 0.363, +0.055, p = 2.12e-6`)**, **2-root bigrams (`1.503x, p = 0.042`)**, and **raw words (`1.280x, p = 1.78e-8`)**. As with `Exp547`, the 29 modifiers' switching rank is NULL Odd→Even (`p = 0.209`), confirming flexible whole-inventory encoding (`0` historical plaintext words claimed).
 
 ![Figure 169 — 550-Experiment Milestone: -m -> Next qo- Drop, Line-0 p/f Lexicon & 4-Channel Paragraph Split](../figures/fig169_exp548_550_550exp_milestone_m_qo_drop_pf_lexicon_and_4channel_split.svg)
+
+
+---
+
+## 167. 170-Figure Milestone: 5-Ending → Next `qo-` Ladder, Section `p/f` Split & Complementary 68-Root + 29-Modifier Retrieval (`exp551`–`exp553`, `Fig. 170`, `v15.50.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp13`, `Exp283`, `Exp294`, `Exp431`, `Exp542`, `Exp546`–`Exp550`):
+
+1. **Scope, 5-Ending Ladder & Cross-Section Audit of `[-m] -> [newline] -> [qo-]` Avoidance (`exp551`)**:
+   - The `qo-` drop after `-m` holds in **all 4/4 Currier-B/Other sections** (`Q20 OR=0.505`, `Balneo 0.538`, `Herbal_B 0.567`, `Other_Prose 0.452`) and replicates blind in both **Odd (`OR = 0.482, p = 0.018`)** and **Even (`OR = 0.325, p = 0.00035`)**.
+   - Across all 5 major line-final endings, next-line `w0` `qo-` forms a blind-replicating ladder (`-m 8.46% < -n 13.25% < -y 19.43% < -l 19.88% < -r 22.64%`, **Odd→Even `r = +0.900, p = 0.037`**). Spatially, the effect peaks at next-line `w0` (`p = 2.33e-5`), leaks mildly into next-line interior (`14.74% vs 17.58%, p = 0.020`), and is **NULL on the `-m` line's own interior (`19.02% vs 20.67%, p = 0.237`)**.
+2. **Line-0 `p`-Only vs `f`-Only Functional Dissection (`exp552`)**:
+   - Line-0 `f`-share shows a dramatic section split (**`chi2 = 33.08, p = 3.1e-7`**): `Herbal_B` uses **`35.12%` `f`** (`2.2x` higher than `Q20 16.16%` and `Balneo 16.15%`; `Other_Prose 26.58%`).
+   - Within the same section, however, `P_ONLY` (`n = 240`) vs `F_ONLY` (`n = 27`) paragraphs show **NULL** difference in body pure-68 roots (`perm p = 0.525`) and paragraph length (`p = 0.385`), and only borderline difference in same-Line-0 non-`p/f` partners (`p = 0.080`).
+3. **170-Figure Milestone — Complementary Independence of `68` Pure Roots vs `29` Modifiers (`exp553`)**:
+   - Across `468` multi-paragraph Currier-B/Other paragraphs (body lines `1..N`), `68`-root lift and `29`-modifier lift correlate only weakly (**`r = +0.1437, p = 0.00184`**, `R^2 ~ 2%`).
+   - Combining both channels lifts within-folio Top-1 own-paragraph retrieval to **`32.05%`** (**Odd `32.66%` / Even `31.36%`**), beating `68` pure roots alone (`29.49%`), `29` modifiers alone (`27.99%`), and random chance (`19.87%`) in both halves (`0` historical plaintext words claimed).
+
+![Figure 170 — 170-Figure Milestone: 5-Ending -> Next qo- Ladder, Section p/f Split & Complementary Retrieval](../figures/fig170_exp551_553_170fig_milestone_m_qo_ladder_pf_section_and_complementary_retrieval.svg)

@@ -16004,6 +16004,84 @@ def build_fig169_exp548_550(r548: dict, r549: dict, r550: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig170_exp551_553(r551: dict, r552: dict, r553: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 170 (170-Figure Milestone): 5-Ending -> Next qo- Ladder (Exp551), Section p vs f Split (Exp552) & 68-Root + 29-Modifier Complementary Retrieval (Exp553)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 170 (170-Fig Milestone) — 5-Ending -&gt; Next qo- Ladder (Exp551), p/f Section Split (Exp552) &amp; Complementary Retrieval (Exp553)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">[-m] -&gt; [newline] -&gt; [qo-] drop holds in 4/4 sections &amp; Odd/Even (5-ending O-&gt;E r=+0.90); Herbal-B uses 2.2x more f (p=3.1e-7); Roots+Mods hit 32.1% Top-1 retrieval!</text>'
+    )
+
+    # Panel A (Top-Left): Exp551 5-Ending -> Next-Line w0 qo- Ladder
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 5-Ending -&gt; Next-Line w0 qo- Ladder (Exp551)</text>')
+    ends = sorted(r551["five_endings_to_next_w0_qo"]["endings"], key=lambda x: x["next_w0_qo_pct"])
+    cols_a = ["#dc2626", "#d97706", "#2563eb", "#7c3aed", "#059669"]
+    for idx, (row, col) in enumerate(zip(ends, cols_a)):
+        yc = 114 + idx * 24
+        bw = min(max((row["next_w0_qo_pct"] / 25.0) * 145.0, 6.0), 145.0)
+        lines.append(f'  <text x="82" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{row["ending"]}</text>')
+        lines.append(f'  <rect x="88" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{88 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px;fill:{col}">{row["next_w0_qo_pct"]:.1f}% (Odd {row["odd_pct"]:.1f}% / Even {row["even_pct"]:.1f}%)</text>')
+    oe5 = r551["five_endings_to_next_w0_qo"]
+    sp = r551["spatial_scope"]
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:6.4px;fill:#059669">4/4 sections OR=0.45..0.57 | 5-end O-&gt;E r={oe5["blind_odd_even_spearman_r"]:+.2f} (p={oe5["blind_odd_even_p"]}) | Own-line qo- NULL (p={sp["own_line_interior_mw_p"]})</text>')
+
+    # Panel B (Bottom-Left): Exp552 Section p vs f Share on Line 0
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Line-0 f-Share by Section &amp; Body Null (Exp552)</text>')
+    bs = r552["section_p_vs_f_distribution"]["by_section"]
+    b_rows = [
+        ("Herbal_B (2.2x f!)", bs["Herbal_B"], "#dc2626"),
+        ("Other_Prose", bs["Other_Prose"], "#d97706"),
+        ("Q20 Recipes", bs["Q20"], "#2563eb"),
+        ("Balneo", bs["Balneo"], "#059669"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max((d["f_share_pct"] / 40.0) * 140.0, 6.0), 140.0)
+        lines.append(f'  <text x="136" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="142" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{142 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px;fill:{col}">{d["f_share_pct"]:.1f}% f ({d["f_tokens"]}f / {d["p_tokens"]}p)</text>')
+    pf2 = r552["p_only_vs_f_only_tests"]
+    lines.append(f'  <text x="40" y="456" class="val" style="font-size:6.4px;fill:#1e293b">Section chi2={r552["section_p_vs_f_distribution"]["chi2"]} (p=3.1e-7) | P_ONLY vs F_ONLY body NULL (p={pf2["body_roots_perm_p_500x"]})</text>')
+
+    # Panel C (Right): Exp553 Complementary Within-Folio Top-1 Paragraph Retrieval
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Within-Folio Top-1 Retrieval: Roots + Mods (Exp553)</text>')
+    ret = r553["within_folio_top1_retrieval_pct"]
+    c_rows = [
+        ("Combined (68 Roots + 29 Mods)", ret["combined_all"], f'{ret["combined_all"]:.2f}% (Odd {ret["combined_odd"]:.1f}% / Even {ret["combined_even"]:.1f}%)', "#059669"),
+        ("68 Pure Roots Alone", ret["roots68_all"], f'{ret["roots68_all"]:.2f}% (Odd {ret["roots68_odd"]:.1f}% / Even {ret["roots68_even"]:.1f}%)', "#2563eb"),
+        ("29 Modifiers Alone", ret["mods29_all"], f'{ret["mods29_all"]:.2f}% (Odd {ret["mods29_odd"]:.1f}% / Even {ret["mods29_even"]:.1f}%)', "#7c3aed"),
+        ("Random Chance Baseline", ret["chance_baseline_pct"], f'{ret["chance_baseline_pct"]:.2f}% (1 / n_paragraphs_on_folio)', "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(c_rows):
+        yc = 128 + idx * 50
+        bw = min(max((val / 38.0) * 180.0, 6.0), 180.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.2px;fill:#0f172a">{lbl}</text>')
+        lines.append(f'  <rect x="482" y="{yc + 8}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{482 + bw + 6:.1f}" y="{yc + 17}" class="val" style="font-size:6.4px;fill:{col}">{txt}</text>')
+    lines.append('  <line x1="482" y1="336" x2="880" y2="336" stroke="#cbd5e1" stroke-width="1"/>')
+    lc = r553["lift_correlation"]
+    ri = r553["strict_residual_independence"]
+    lines.append('  <text x="482" y="362" class="val" style="font-size:7.1px;fill:#0f172a">170-Figure Milestone Synthesis (W1/W2 Complementarity):</text>')
+    lines.append(f'  <text x="482" y="388" class="axis" style="font-size:6.6px;fill:#059669">• Low inter-channel correlation (r={lc["spearman_r_roots_vs_mods"]:+.3f}, R^2~2%): Roots &amp; Mods are</text>')
+    lines.append('  <text x="482" y="406" class="axis" style="font-size:6.6px;fill:#059669">  mostly non-redundant, lifting Top-1 retrieval to 32.05% in BOTH Odd &amp; Even!</text>')
+    lines.append(f'  <text x="482" y="430" class="axis" style="font-size:6.6px;fill:#1e293b">• Residual lift when other channel &lt;=0: Roots +{ri["roots68_when_mods29_le0_mean_lift"]:.3f} (p={ri["roots68_when_mods29_le0_wilcoxon_p"]}),</text>')
+    lines.append(f'  <text x="482" y="447" class="axis" style="font-size:6.6px;fill:#1e293b">  Mods +{ri["mods29_when_roots68_le0_mean_lift"]:.3f} (p={ri["mods29_when_roots68_le0_wilcoxon_p"]}).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.50.0 (170-Fig Milestone: Exp551-553): -m-&gt;qo- avoidance holds 4/4 sections (r=+0.90); Herbal-B 2.2x f-heavy (p=3.1e-7); Roots+Mods complementary (32.1%); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16543,6 +16621,9 @@ def generate_figures() -> list[Path]:
     r548 = json.loads((RESULTS_DIR / "exp548_m_line_end_to_next_w0_prefix_and_flowchart_audit.json").read_text(encoding="utf-8"))
     r549 = json.loads((RESULTS_DIR / "exp549_line0_pf_header_lexicon_anatomy_and_cross_section_overlap.json").read_text(encoding="utf-8"))
     r550 = json.loads((RESULTS_DIR / "exp550_550exp_milestone_within_folio_bigram_and_modifier_channel_audit.json").read_text(encoding="utf-8"))
+    r551 = json.loads((RESULTS_DIR / "exp551_m_to_next_qo_scope_endings_and_cross_section_audit.json").read_text(encoding="utf-8"))
+    r552 = json.loads((RESULTS_DIR / "exp552_line0_p_vs_f_partners_and_body_contrast.json").read_text(encoding="utf-8"))
+    r553 = json.loads((RESULTS_DIR / "exp553_within_folio_68roots_vs_29modifiers_orthogonal_channel_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16714,6 +16795,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig167_exp542_544_length_matched_m_pf_stripping_null_and_top6_typology.svg", build_fig167_exp542_544(r542, r543, r544)),
         (FIGURES_DIR / "fig168_exp545_547_nonpf_preview_m_nextline_and_para_dispersion.svg", build_fig168_exp545_547(r545, r546, r547)),
         (FIGURES_DIR / "fig169_exp548_550_550exp_milestone_m_qo_drop_pf_lexicon_and_4channel_split.svg", build_fig169_exp548_550(r548, r549, r550)),
+        (FIGURES_DIR / "fig170_exp551_553_170fig_milestone_m_qo_ladder_pf_section_and_complementary_retrieval.svg", build_fig170_exp551_553(r551, r552, r553)),
     ]
     written = []
     for path, content in outputs:
