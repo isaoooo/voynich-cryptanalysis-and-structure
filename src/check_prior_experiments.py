@@ -346,7 +346,8 @@ def _format_human(res: dict) -> str:
             lines.append(f"  - NULL {n['test_id']} (p = {n['raw_p']})")
         lines.append("")
     if res["top_matching_experiments"]:
-        lines.append(f"[TOP {len(res['top_matching_experiments'])} MATCHING EXPERIMENTS IN Exp1-Exp{len(_load_ledger()['experiments'])}]")
+        n_idx = json.loads(LEDGER_PATH.read_text(encoding="utf-8")).get("n_experiments_indexed", 544)
+        lines.append(f"[TOP {len(res['top_matching_experiments'])} MATCHING EXPERIMENTS IN Exp1-Exp{n_idx}]")
         for x in res["top_matching_experiments"]:
             fig = f" [{x['figure']}]" if x["figure"] else ""
             lines.append(f"  * {x['exp_id']}{fig} [{x['status']}] (score={x['score']}): {x['headline']}")
