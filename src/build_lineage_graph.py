@@ -1,0 +1,668 @@
+#!/usr/bin/env python3
+"""
+Builds the Directed Acyclic Lineage Graph (DAG) across ALL 541 Experiments (`Exp1`-`Exp541`):
+  1. `results/experiment_lineage_graph.json` — Machine-readable DAG for AI & `check_prior_experiments.py`
+  2. `docs/experiment_lineage.html` — Single-file interactive human viewer (vis-network CDN)
+     with 6-theme filter, status filter (Active-only vs Include Refuted/Null), search,
+     and right-hand detail panel (title, 1-line conclusion, parents, children, edge types).
+
+Graph rules:
+  - Strict DAG (every edge u -> v satisfies u < v; verified acyclic via Kahn topological sort).
+  - Node statuses (colors):
+      * supported (green #16a34a): Supported / Active
+      * refuted   (red   #dc2626): Refuted / Falsified
+      * partial   (amber #d97706): Partial / Open / Narrowed
+      * null      (gray  #64748b): Null / Inconclusive
+  - Edge types:
+      * derived_from (solid gray-slate): Derivation / Follow-up
+      * refutes      (red dashed):       Direct refutation of a hypothesis
+      * narrows      (red dashed):       Confounds / narrows scope while parent core survives
+      * synthesizes  (thick blue):       Multi-experiment synthesis / integration
+"""
+import ast
+import json
+import re
+from collections import defaultdict, deque
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LEDGER_PATH = ROOT / "results" / "master_ledger_exp1_541.json"
+EXP_MD_PATH = ROOT / "docs" / "EXPERIMENTS.md"
+OUT_JSON = ROOT / "results" / "experiment_lineage_graph.json"
+OUT_HTML = ROOT / "docs" / "experiment_lineage.html"
+
+THEME_LABELS_JA = {
+    "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
+    "B_Line_Structure": "テーマB：1行の仕組み",
+    "C_Paragraph_Structure": "テーマC：段落の仕組み",
+    "D_Word_Anatomy": "テーマD：単語の解体図",
+    "E_Codicology_and_Materiality": "テーマE：書記・物理特徴",
+    "F_Illustrations_and_Anchors": "テーマF：挿絵・ラベル・アンカー",
+}
+
+# Explicit high-precision curated edges (u, v, relation, note)
+# Guarantees multi-parent syntheses (blue thick) and refutes/narrows (red dashed) are exact.
+CURATED_EDGES: list[tuple[int, int, str, str]] = [
+    # -m & Line-End lineage (explicitly requested multi-parent synthesis)
+    (30, 48, "derived_from", "Tests L-1 -m step on short paragraph-final lines"),
+    (30, 65, "narrows", "Rules out physical right-margin crowding while keeping L-1 -m step"),
+    (48, 65, "narrows", "Confirms short-line -m is independent of physical parchment slack"),
+    (65, 71, "derived_from", "Double dissociation: -m grammar vs paleographic doubt"),
+    (30, 121, "narrows", "Refutes interior post-m/-g clause reset (121B null p=0.957)"),
+    (30, 470, "derived_from", "Unmasks -m/-g wLast hapaxes (66% collapse to body stems)"),
+    (30, 541, "synthesizes", "Integrates L-1 -m step into para-final vs body line-final test"),
+    (48, 541, "synthesizes", "Integrates short closing-line -m (8.84%) vs continuing line-end (20.4%)"),
+    (65, 541, "synthesizes", "Integrates physical margin-slack null into continuing line-end interpretation"),
+    (470, 541, "synthesizes", "Integrates wLast -m unmasking with paragraph-final -m drop"),
+    # Line-wrap reset & Zero-EVA lineage
+    (13, 17, "derived_from", "Cross-line d=1 priming alongside line-wrap reset"),
+    (13, 129, "derived_from", "Reproduces line-wrap reset on raw Zero-EVA DINOv2 pixels"),
+    (129, 135, "derived_from", "Strictly binarized height-normalized Zero-EVA pixel grammar"),
+    (135, 139, "synthesizes", "Strictly inductive Odd-only Zero-EVA replication"),
+    (13, 139, "synthesizes", "Confirms line-wrap reset independently of EVA transcription"),
+    # Scribe DINOv2 / Ghost Codex / Padding / Abjad QAP refutations & narrowings
+    (124, 129, "narrows", "Text-band-only DINOv2 drops 5-scribe LOQO to null (layout confound)"),
+    (151, 156, "narrows", "Fixes padding dilution in HierLineVAE"),
+    (140, 147, "refutes", "Real 9-language benchmark refutes natural agglutinative match"),
+    (150, 157, "narrows", "Replaces synthetic notation probes with 100% real ABC/SMILES"),
+    (157, 162, "synthesizes", "Unified 128/240 real notation vs natural language map"),
+    (189, 192, "narrows", "Degree-preserving PMI check on Herbal-A vs Latin"),
+    (190, 191, "narrows", "High-pass filter refutes f56v<->f87r while retaining f58v<->f65r"),
+    (201, 203, "refutes", "Deep audit refutes Zodiac Latin-month monoalphabetic phonetic crib"),
+    (241, 242, "narrows", "Zero-leakage Odd->Even holdout narrows exploratory Q20 avalanche"),
+    (104, 132, "refutes", "Grayscale DINOv2 refutes botanical twin lexical sharing (p=0.084)"),
+    (58, 68, "narrows", "Whole-leaf DINOv2 null; localized root/foliage crops modest"),
+    (68, 69, "narrows", "100% grayscale hue-stripped control on botanical crops"),
+    (318, 320, "narrows", "Q20 3 archetypes differ in length, but initial gallows is null (p=0.616)"),
+    (328, 331, "narrows", "Herbal-A t-root markers fail blind transfer to Pharma & Herbal-B"),
+    (365, 368, "narrows", "Line-medial-only confound control on 7-section solstice polarity"),
+    (423, 425, "narrows", "Frequency-matched control on 3-section triangle words"),
+    (443, 446, "narrows", "Confound control & Odd->Even replication on w0 S:ol vs green foliage"),
+    (446, 451, "derived_from", "Anatomical & lexical dissection of w0 S:ol vs green foliage"),
+    (451, 468, "derived_from", "Prefix-by-prefix invariance of w0 S:ol visual anchor (d=-1.02)"),
+    (480, 482, "refutes", "Double-centered zero-diagonal torture test refutes Exp480 QAP (z=+0.91)"),
+    (480, 483, "refutes", "Old Italian NegCtrl z=+3.40 refutes Exp480 Latin specificity"),
+    (480, 484, "refutes", "Character-level 1:1 MI null (p=0.264) refutes Exp480 mapping"),
+    # Cipher elimination synthesis
+    (401, 412, "synthesizes", "Cappelli 1:1 falsification integrated into 410-exp scorecard"),
+    (405, 412, "synthesizes", "Ligature shorthand falsification integrated"),
+    (406, 412, "synthesizes", "Abjad falsification integrated"),
+    (407, 412, "synthesizes", "Transposition/anagram falsification integrated"),
+    (408, 412, "synthesizes", "Bijective 1:1 MCMC falsification integrated"),
+    (410, 412, "synthesizes", "Polyalphabetic Alberti falsification integrated"),
+    (411, 412, "synthesizes", "Homophonic 15c cipher falsification integrated"),
+    # 500-exp milestone & 97-block / 68-root / 1-line card / Line-0 architecture
+    (494, 500, "synthesizes", "Word-internal strict DAG into 10 mandatory constraints"),
+    (496, 500, "synthesizes", "4-gate mechanism showdown into 500-exp milestone"),
+    (497, 500, "synthesizes", "Shennong Pinyin 1-line benchmark into 500-exp milestone"),
+    (494, 501, "derived_from", "Automatic 2-block segmentation at backward DAG seams"),
+    (498, 501, "derived_from", "Uses 20% DAG violation seam anatomy for segmentation"),
+    (501, 502, "derived_from", "Recursive DAG-seam splitting yields atomic block vocabulary"),
+    (502, 509, "synthesizes", "Classifies 97 core atomic blocks (68 roots + 15 left + 14 right)"),
+    (509, 510, "derived_from", "Domain map of 68 standalone roots"),
+    (509, 511, "derived_from", "Line-position shift atlas of 15 left-head blocks"),
+    (509, 513, "derived_from", "Line-position shift atlas of 14 right-core blocks"),
+    (510, 514, "derived_from", "Function-word vs content audit of 22 universal roots"),
+    (509, 515, "derived_from", "Wrapper-stripped pure 68-root inline order"),
+    (515, 516, "derived_from", "3-zone line partition of pure 68 roots"),
+    (515, 517, "derived_from", "Pure 68 roots vs physical diagram labels"),
+    (515, 518, "derived_from", "Pure 68-root inline grammar vs Latin/Italian/Chinese"),
+    (518, 519, "derived_from", "Blind QAP of top-25 pure roots vs Macer/Apicius"),
+    (519, 523, "narrows", "Macer<->Apicius exact role agreement null (p=0.362)"),
+    (509, 520, "synthesizes", "3-layer atomic grammar vs Latin morphology wall"),
+    (518, 520, "synthesizes", "Integrates 1-line Latin match into 520-exp scorecard"),
+    (519, 520, "synthesizes", "Integrates blind QAP match into 520-exp scorecard"),
+    (520, 521, "derived_from", "3 Latin compression mechanisms showdown"),
+    (520, 522, "derived_from", "Cross-section context stability refutes random homonymy"),
+    (521, 526, "synthesizes", "6-system 3-gate notation showdown (C3 97-code wins)"),
+    (522, 526, "synthesizes", "Integrates context stability into 3-gate showdown"),
+    (525, 527, "derived_from", "1-line templates by section & P0 vs body"),
+    (525, 529, "synthesizes", "Independent 1-line card C3 Latin closure test"),
+    (526, 529, "synthesizes", "Closes line-wrap reset gap via 1-line card format"),
+    (529, 530, "derived_from", "1-line card similarity & adjacent chaining"),
+    (530, 531, "derived_from", "1-slot substitution minimal-pair extractor"),
+    (531, 534, "derived_from", "Top-15 substitutions: 9 topic contrasts vs 5 synonyms"),
+    (530, 532, "derived_from", "Q20 starred paragraph vertical progression"),
+    (532, 533, "derived_from", "Vertical vs horizontal orthogonality (r=-0.111)"),
+    (532, 535, "derived_from", "Cross-section Balneo<->Q20 shared vertical grammar (r=+0.551)"),
+    (535, 536, "narrows", "Line-0 removal drops Balneo<->Q20 r=+0.551->+0.052 (2-stage rule)"),
+    (536, 537, "derived_from", "Zero-shot transfer to Unseen Other Prose (+0.584) & Herbal-B (+0.339)"),
+    (532, 538, "synthesizes", "165-fig milestone 2D benchmark vs Latin Macer (76 chapters)"),
+    (536, 538, "synthesizes", "Contrasts Macer full-chapter gradient vs MS 408 Line-0 focus"),
+    (536, 539, "derived_from", "Tests whether Line 0 previews its own paragraph body (+0.037, p=3.7e-8)"),
+    (537, 539, "derived_from", "Tests own-body preview across all Currier-B/Other sections"),
+    (536, 540, "derived_from", "Word-0 removal control proves full-line Header Mode (17.3x p/f)"),
+    (539, 540, "derived_from", "Dissects slot locations of Top-6 framing roots across Line 0"),
+    # Earlier core syntheses
+    (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
+    (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
+    (22, 447, "derived_from", "Herbal-A P0_w0 p/f gallows stripping & same-folio echo"),
+    (22, 539, "synthesizes", "Re-examines paragraph header->body echo on Pure-68 roots"),
+    (352, 539, "synthesizes", "Reconciles Q20 peeled-root echo null with Pure-68 Line-0 preview"),
+    (458, 464, "derived_from", "Extends Herbal-A vertical prefix loop to 5/5 prose sections"),
+    (176, 179, "derived_from", "ECC mechanism decomposition & inter-transcriber self-repair"),
+]
+
+
+def _extract_docstring_refs(script_path: Path, exp_num: int) -> list[int]:
+    """Extract earlier experiment IDs explicitly cited in the module docstring."""
+    txt = script_path.read_text(encoding="utf-8", errors="ignore")
+    try:
+        mod = ast.parse(txt)
+        doc = ast.get_docstring(mod) or ""
+    except Exception:
+        doc = ""
+    refs = []
+    seen = set()
+    for m in re.finditer(r"\bexp\s*(\d{1,3})\b", doc, flags=re.I):
+        ref = int(m.group(1))
+        if 1 <= ref < exp_num and ref not in seen:
+            refs.append(ref)
+            seen.add(ref)
+    # Also detect ranges like Exp401-Exp411 or exp1-exp50 only if small span (<=4)
+    for m in re.finditer(r"\bexp(\d{1,3})\s*[-–]\s*(?:exp)?(\d{1,3})\b", doc, flags=re.I):
+        a, b = int(m.group(1)), int(m.group(2))
+        if 1 <= a < b < exp_num and (b - a) <= 4:
+            for r in range(a, b + 1):
+                if r not in seen:
+                    refs.append(r)
+                    seen.add(r)
+    return refs
+
+
+def _verify_dag(node_ids: list[int], edges: list[dict]) -> bool:
+    """Verify strict acyclicity using Kahn's algorithm."""
+    indeg = {n: 0 for n in node_ids}
+    adj = defaultdict(list)
+    for e in edges:
+        u, v = e["source_num"], e["target_num"]
+        if u not in indeg or v not in indeg or u == v:
+            return False
+        adj[u].append(v)
+        indeg[v] += 1
+    q = deque([n for n, d in indeg.items() if d == 0])
+    visited = 0
+    while q:
+        u = q.popleft()
+        visited += 1
+        for v in adj[u]:
+            indeg[v] -= 1
+            if indeg[v] == 0:
+                q.append(v)
+    return visited == len(node_ids)
+
+
+def build_lineage_graph() -> dict:
+    ledger = json.loads(LEDGER_PATH.read_text(encoding="utf-8"))
+    exps = ledger["experiments"]
+    by_num = {e["exp_num"]: e for e in exps}
+
+    edge_map: dict[tuple[int, int], dict] = {}
+
+    def _add_edge(u: int, v: int, relation: str, note: str, source: str):
+        if u not in by_num or v not in by_num or u >= v:
+            return
+        key = (u, v)
+        priority = {"curated": 3, "docstring": 2, "theme_chain": 1}
+        if key in edge_map and priority[edge_map[key]["evidence_source"]] >= priority[source]:
+            return
+        edge_map[key] = {
+            "source": f"Exp{u}",
+            "target": f"Exp{v}",
+            "source_num": u,
+            "target_num": v,
+            "relation": relation,
+            "note": note,
+            "evidence_source": source,
+        }
+
+    # 1. Add all curated high-precision edges first
+    for u, v, rel, note in CURATED_EDGES:
+        _add_edge(u, v, rel, note, "curated")
+
+    # 2. Extract docstring-cited parent experiments for all 541 experiments
+    for e in exps:
+        n = e["exp_num"]
+        refs = _extract_docstring_refs(ROOT / e["script"], n)
+        if not refs:
+            continue
+        # Keep up to 4 most recent direct parent references (or up to 6 for milestone syntheses)
+        is_synth = any(k in e["title"].lower() or k in e["script"].lower() for k in ("milestone", "synthesis", "scorecard", "showdown", "unified"))
+        max_parents = 6 if is_synth else 4
+        picked = sorted(refs, reverse=True)[:max_parents]
+        is_refute_child = e["status"] == "refuted" or any(k in e["title"].lower() for k in ("refut", "falsif", "mirage"))
+        for u in picked:
+            if (u, n) in edge_map:
+                continue
+            if is_synth and len(picked) >= 3:
+                rel = "synthesizes"
+            elif is_refute_child and by_num[u]["status"] in ("partial", "refuted"):
+                rel = "refutes"
+            else:
+                rel = "derived_from"
+            _add_edge(u, n, rel, f"Cited in Exp{n} docstring", "docstring")
+
+    # 3. For any experiment still having 0 parents (except first in its primary_theme),
+    # link lightly to the previous experiment in the same primary_theme so lineage chains connect.
+    has_parent = {v for (_, v) in edge_map}
+    last_in_theme: dict[str, int] = {}
+    for e in exps:
+        n = e["exp_num"]
+        pt = e["primary_theme"]
+        if n not in has_parent and pt in last_in_theme:
+            prev_n = last_in_theme[pt]
+            _add_edge(prev_n, n, "derived_from", f"Sequential progression in {pt}", "theme_chain")
+            has_parent.add(n)
+        last_in_theme[pt] = n
+
+    edges = sorted(edge_map.values(), key=lambda x: (x["source_num"], x["target_num"]))
+    node_ids = [e["exp_num"] for e in exps]
+    assert _verify_dag(node_ids, edges), "Cycle or invalid reference detected in lineage graph!"
+
+    # Build quick adjacency summaries on nodes
+    parents_of = defaultdict(list)
+    children_of = defaultdict(list)
+    for ed in edges:
+        parents_of[ed["target_num"]].append({"exp_id": ed["source"], "exp_num": ed["source_num"], "relation": ed["relation"]})
+        children_of[ed["source_num"]].append({"exp_id": ed["target"], "exp_num": ed["target_num"], "relation": ed["relation"]})
+
+    nodes = []
+    for e in exps:
+        n = e["exp_num"]
+        nodes.append({
+            "id": e["exp_id"],
+            "exp_num": n,
+            "title": e["title"],
+            "headline": e["headline"],
+            "primary_theme": e["primary_theme"],
+            "primary_theme_ja": THEME_LABELS_JA.get(e["primary_theme"], e["primary_theme"]),
+            "themes": e["themes"],
+            "status": e["status"],
+            "status_reason": e["status_reason"],
+            "figure": e["figure"],
+            "script": e["script"],
+            "parents": parents_of[n],
+            "children": children_of[n],
+        })
+
+    rel_counts = defaultdict(int)
+    for ed in edges:
+        rel_counts[ed["relation"]] += 1
+    stat_counts = defaultdict(int)
+    for nd in nodes:
+        stat_counts[nd["status"]] += 1
+
+    graph = {
+        "version": ledger["version"],
+        "is_dag_verified": True,
+        "n_nodes": len(nodes),
+        "n_edges": len(edges),
+        "status_counts": dict(stat_counts),
+        "edge_relation_counts": dict(rel_counts),
+        "theme_labels_ja": THEME_LABELS_JA,
+        "nodes": nodes,
+        "edges": edges,
+    }
+    OUT_JSON.write_text(json.dumps(graph, indent=2, ensure_ascii=False), encoding="utf-8")
+    _write_html_viewer(graph)
+    print(f"Built Lineage DAG: {OUT_JSON.relative_to(ROOT)} ({len(nodes)} nodes, {len(edges)} edges, DAG=True)")
+    print(f"Built HTML Viewer: {OUT_HTML.relative_to(ROOT)}")
+    print("Edge counts:", dict(rel_counts))
+    return graph
+
+
+def _write_html_viewer(graph: dict) -> None:
+    """Write standalone single-file interactive vis-network browser viewer."""
+    # Compact payload embedded in HTML
+    compact_nodes = [
+        {
+            "id": n["exp_num"],
+            "exp_id": n["id"],
+            "title": n["title"],
+            "headline": n["headline"],
+            "primary_theme": n["primary_theme"],
+            "primary_theme_ja": n["primary_theme_ja"],
+            "themes": n["themes"],
+            "status": n["status"],
+            "status_reason": n["status_reason"],
+            "figure": n["figure"] or "-",
+            "parents": n["parents"],
+            "children": n["children"],
+        }
+        for n in graph["nodes"]
+    ]
+    compact_edges = [
+        {
+            "from": e["source_num"],
+            "to": e["target_num"],
+            "relation": e["relation"],
+            "note": e["note"],
+        }
+        for e in graph["edges"]
+    ]
+    data_json = json.dumps(
+        {
+            "nodes": compact_nodes,
+            "edges": compact_edges,
+            "themes": THEME_LABELS_JA,
+            "stats": {
+                "n_nodes": graph["n_nodes"],
+                "n_edges": graph["n_edges"],
+                "status_counts": graph["status_counts"],
+                "edge_relation_counts": graph["edge_relation_counts"],
+            },
+        },
+        ensure_ascii=False,
+    ).replace("</", "<\\/")
+
+    html = f"""<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voynich MS 408 — 全541実験 系譜グラフ (DAG Explorer)</title>
+  <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+  <style>
+    * {{ box-sizing: border-box; }}
+    body {{
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", sans-serif;
+      background: #0f172a; color: #e2e8f0; display: flex; flex-direction: column; height: 100vh;
+    }}
+    header {{
+      background: #1e293b; border-bottom: 1px solid #334155; padding: 10px 16px;
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    }}
+    header h1 {{ font-size: 15px; margin: 0 12px 0 0; color: #f8fafc; white-space: nowrap; }}
+    .ctrl {{ display: flex; align-items: center; gap: 6px; font-size: 12px; }}
+    select, input[type="text"], button {{
+      background: #0f172a; color: #f1f5f9; border: 1px solid #475569; border-radius: 6px;
+      padding: 5px 9px; font-size: 12px;
+    }}
+    button {{ cursor: pointer; background: #2563eb; border-color: #2563eb; }}
+    button.sec {{ background: #334155; border-color: #475569; }}
+    button:hover {{ opacity: 0.9; }}
+    .legend {{
+      background: #111827; border-bottom: 1px solid #1f2937; padding: 6px 16px;
+      display: flex; flex-wrap: wrap; gap: 14px; font-size: 11px; color: #cbd5e1; align-items: center;
+    }}
+    .dot {{ display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }}
+    .line-sample {{ display: inline-block; width: 22px; height: 0; vertical-align: middle; margin-right: 4px; }}
+    .main {{ flex: 1; display: flex; min-height: 0; }}
+    #network {{ flex: 1; background: #0b1120; }}
+    aside {{
+      width: 370px; background: #1e293b; border-left: 1px solid #334155;
+      padding: 14px 16px; overflow-y: auto; font-size: 13px;
+    }}
+    .badge {{
+      display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600;
+      margin-right: 6px;
+    }}
+    .st-supported {{ background: #166534; color: #dcfce7; }}
+    .st-refuted   {{ background: #991b1b; color: #fee2e2; }}
+    .st-partial   {{ background: #92400e; color: #fef3c7; }}
+    .st-null      {{ background: #475569; color: #f1f5f9; }}
+    .panel-sec {{ margin-top: 14px; padding-top: 10px; border-top: 1px solid #334155; }}
+    .panel-sec h3 {{ font-size: 12px; color: #94a3b8; margin: 0 0 6px 0; text-transform: uppercase; }}
+    .rel-link {{
+      display: inline-block; margin: 2px 4px 2px 0; padding: 3px 7px; border-radius: 5px;
+      background: #0f172a; border: 1px solid #475569; color: #93c5fd; cursor: pointer; font-size: 11px;
+    }}
+    .rel-link:hover {{ background: #1d4ed8; color: #fff; }}
+    .rel-refutes, .rel-narrows {{ border-color: #dc2626; color: #fca5a5; }}
+    .rel-synthesizes {{ border-color: #3b82f6; color: #bfdbfe; }}
+    .count-pill {{ margin-left: auto; font-size: 11px; color: #94a3b8; }}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MS 408 全541実験 系譜DAGビューア</h1>
+    <div class="ctrl">
+      <label for="themeSel">テーマ:</label>
+      <select id="themeSel">
+        <option value="ALL">全テーマ（541件）</option>
+        <option value="A_Cipher_and_Language">テーマA：暗号・言語の正体</option>
+        <option value="B_Line_Structure">テーマB：1行の仕組み</option>
+        <option value="C_Paragraph_Structure">テーマC：段落の仕組み</option>
+        <option value="D_Word_Anatomy">テーマD：単語の解体図</option>
+        <option value="E_Codicology_and_Materiality">テーマE：書記・物理特徴</option>
+        <option value="F_Illustrations_and_Anchors">テーマF：挿絵・ラベル・アンカー</option>
+      </select>
+    </div>
+    <div class="ctrl">
+      <label for="statusSel">ステータス:</label>
+      <select id="statusSel">
+        <option value="ALL">反証・偶然の枝も含める（全て）</option>
+        <option value="ACTIVE_ONLY">確定・生存＋部分的のみ</option>
+        <option value="SUPPORTED_ONLY">確定・生存（緑）のみ</option>
+        <option value="REFUTED_NULL">反証（赤）＆偶然（灰）のみ</option>
+      </select>
+    </div>
+    <div class="ctrl">
+      <input id="searchBox" type="text" placeholder="実験番号 (例: 541) またはキーワード..." size="28" />
+      <button id="searchBtn">検索</button>
+      <button id="resetBtn" class="sec">リセット</button>
+    </div>
+    <span id="visibleCount" class="count-pill"></span>
+  </header>
+  <div class="legend">
+    <span><i class="dot" style="background:#16a34a"></i>確定・生存 (Supported)</span>
+    <span><i class="dot" style="background:#dc2626"></i>反証・棄却 (Refuted)</span>
+    <span><i class="dot" style="background:#d97706"></i>部分的・継続 (Partial)</span>
+    <span><i class="dot" style="background:#64748b"></i>偶然レベル (Null)</span>
+    <span>|</span>
+    <span><i class="line-sample" style="border-top:2px solid #94a3b8"></i>派生 (derived_from)</span>
+    <span><i class="line-sample" style="border-top:2px dashed #ef4444"></i>反証・限定 (refutes / narrows)</span>
+    <span><i class="line-sample" style="border-top:3.5px solid #3b82f6"></i>統合 (synthesizes)</span>
+  </div>
+  <div class="main">
+    <div id="network"></div>
+    <aside id="detailPanel">
+      <h2 style="margin-top:0;font-size:15px;color:#f8fafc;">ノードをクリックして詳細を表示</h2>
+      <p style="color:#94a3b8;line-height:1.6;">
+        左のグラフから実験ノードをクリックするか、上部の検索欄に実験番号（例：<code>541</code> や <code>480</code>）を入力すると、
+        タイトル・1行結論・親実験（派生元／統合元）・子実験（派生先／反証枝）が表示されます。
+      </p>
+      <div class="panel-sec">
+        <h3>クイック注目ノード</h3>
+        <div>
+          <span class="rel-link" onclick="focusExp(541)">Exp541 (-m統合)</span>
+          <span class="rel-link" onclick="focusExp(536)">Exp536 (Line-0限定)</span>
+          <span class="rel-link" onclick="focusExp(480)">Exp480 (反証例)</span>
+          <span class="rel-link" onclick="focusExp(500)">Exp500 (10制約)</span>
+          <span class="rel-link" onclick="focusExp(509)">Exp509 (97ブロック)</span>
+          <span class="rel-link" onclick="focusExp(65)">Exp65 (物理余白否定)</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    const GRAPH_DATA = {data_json};
+    const NODE_MAP = new Map(GRAPH_DATA.nodes.map(n => [n.id, n]));
+    const STATUS_COLOR = {{
+      supported: {{ background: "#16a34a", border: "#86efac" }},
+      refuted:   {{ background: "#dc2626", border: "#fca5a5" }},
+      partial:   {{ background: "#d97706", border: "#fcd34d" }},
+      null:      {{ background: "#64748b", border: "#cbd5e1" }},
+    }};
+    const STATUS_JA = {{
+      supported: "緑：確定・生存 (Supported)",
+      refuted:   "赤：反証・棄却 (Refuted)",
+      partial:   "黄：部分的・継続 (Partial)",
+      null:      "灰：偶然レベル (Null)",
+    }};
+
+    let network = null;
+    let visNodes = new vis.DataSet([]);
+    let visEdges = new vis.DataSet([]);
+
+    function edgeStyle(e) {{
+      if (e.relation === "refutes" || e.relation === "narrows") {{
+        return {{ color: {{ color: "#ef4444", highlight: "#f87171" }}, dashes: [6, 4], width: 2.2 }};
+      }}
+      if (e.relation === "synthesizes") {{
+        return {{ color: {{ color: "#3b82f6", highlight: "#60a5fa" }}, dashes: false, width: 3.4 }};
+      }}
+      return {{ color: {{ color: "#64748b", highlight: "#cbd5e1" }}, dashes: false, width: 1.3 }};
+    }}
+
+    function renderGraph() {{
+      const themeVal = document.getElementById("themeSel").value;
+      const statusVal = document.getElementById("statusSel").value;
+      const q = document.getElementById("searchBox").value.trim().toLowerCase();
+      const qNumMatch = q.match(/^(?:exp)?(\\d+)$/);
+      const qNum = qNumMatch ? parseInt(qNumMatch[1], 10) : null;
+
+      const keptIds = new Set();
+      for (const n of GRAPH_DATA.nodes) {{
+        if (themeVal !== "ALL" && n.primary_theme !== themeVal && !n.themes.includes(themeVal)) continue;
+        if (statusVal === "ACTIVE_ONLY" && !(n.status === "supported" || n.status === "partial")) continue;
+        if (statusVal === "SUPPORTED_ONLY" && n.status !== "supported") continue;
+        if (statusVal === "REFUTED_NULL" && !(n.status === "refuted" || n.status === "null")) continue;
+        if (q) {{
+          const hitNum = (qNum !== null && n.id === qNum);
+          const blob = (n.exp_id + " " + n.title + " " + n.headline + " " + n.status_reason).toLowerCase();
+          if (!hitNum && !blob.includes(q)) continue;
+        }}
+        keptIds.add(n.id);
+      }}
+
+      // If searching a specific experiment, also include immediate parents & children so lineage is visible
+      if (q && keptIds.size > 0 && keptIds.size <= 15) {{
+        const neighbors = new Set();
+        for (const id of keptIds) {{
+          const n = NODE_MAP.get(id);
+          if (!n) continue;
+          n.parents.forEach(p => neighbors.add(p.exp_num));
+          n.children.forEach(c => neighbors.add(c.exp_num));
+        }}
+        neighbors.forEach(id => keptIds.add(id));
+      }}
+
+      const vNodes = [];
+      for (const id of keptIds) {{
+        const n = NODE_MAP.get(id);
+        const col = STATUS_COLOR[n.status] || STATUS_COLOR.null;
+        vNodes.push({{
+          id: n.id,
+          label: n.exp_id,
+          title: `${{n.exp_id}}: ${{n.title}}`,
+          color: {{ background: col.background, border: col.border, highlight: {{ background: col.background, border: "#ffffff" }} }},
+          font: {{ color: "#f8fafc", size: 11 }},
+          shape: "box",
+          margin: 5,
+        }});
+      }}
+
+      const vEdges = [];
+      for (const e of GRAPH_DATA.edges) {{
+        if (keptIds.has(e.from) && keptIds.has(e.to)) {{
+          const st = edgeStyle(e);
+          vEdges.push({{
+            from: e.from,
+            to: e.to,
+            arrows: "to",
+            title: `${{e.relation}}: ${{e.note}}`,
+            ...st,
+          }});
+        }}
+      }}
+
+      document.getElementById("visibleCount").textContent = `表示中: ${{vNodes.length}} / ${{GRAPH_DATA.stats.n_nodes}} 実験 (${{vEdges.length}} 本の矢印)`;
+      visNodes = new vis.DataSet(vNodes);
+      visEdges = new vis.DataSet(vEdges);
+
+      const container = document.getElementById("network");
+      const options = {{
+        layout: {{ improvedLayout: vNodes.length <= 160 }},
+        physics: {{
+          enabled: true,
+          solver: "forceAtlas2Based",
+          forceAtlas2Based: {{ gravitationalConstant: -42, centralGravity: 0.012, springLength: 95, springConstant: 0.08 }},
+          stabilization: {{ iterations: vNodes.length > 200 ? 80 : 140 }},
+        }},
+        interaction: {{ hover: true, navigationButtons: true }},
+      }};
+      if (network) network.destroy();
+      network = new vis.Network(container, {{ nodes: visNodes, edges: visEdges }}, options);
+      network.on("click", params => {{
+        if (params.nodes.length > 0) showDetail(params.nodes[0]);
+      }});
+      if (qNum !== null && keptIds.has(qNum)) {{
+        showDetail(qNum);
+      }}
+    }}
+
+    function showDetail(expNum) {{
+      const n = NODE_MAP.get(expNum);
+      if (!n) return;
+      const pHtml = n.parents.length
+        ? n.parents.map(p => `<span class="rel-link rel-${{p.relation}}" onclick="focusExp(${{p.exp_num}})">${{p.exp_id}} (${{p.relation}})</span>`).join("")
+        : '<span style="color:#64748b">なし（起点ノード）</span>';
+      const cHtml = n.children.length
+        ? n.children.map(c => `<span class="rel-link rel-${{c.relation}}" onclick="focusExp(${{c.exp_num}})">${{c.exp_id}} (${{c.relation}})</span>`).join("")
+        : '<span style="color:#64748b">なし（最新末端）</span>';
+      document.getElementById("detailPanel").innerHTML = `
+        <div style="margin-bottom:8px;">
+          <span class="badge st-${{n.status}}">${{STATUS_JA[n.status] || n.status}}</span>
+          <span style="font-size:11px;color:#94a3b8;">${{n.figure}}</span>
+        </div>
+        <h2 style="margin:4px 0 8px 0;font-size:16px;color:#f8fafc;">${{n.exp_id}}</h2>
+        <div style="font-weight:600;color:#e2e8f0;margin-bottom:8px;line-height:1.45;">${{n.title}}</div>
+        <div style="font-size:12px;color:#cbd5e1;line-height:1.55;">${{n.headline}}</div>
+        <div class="panel-sec">
+          <h3>主テーマ</h3>
+          <div>${{n.primary_theme_ja}}</div>
+        </div>
+        <div class="panel-sec">
+          <h3>ステータス根拠（1行結論）</h3>
+          <div style="color:#e2e8f0;line-height:1.5;">${{n.status_reason}}</div>
+        </div>
+        <div class="panel-sec">
+          <h3>親実験（派生元・統合元）</h3>
+          <div>${{pHtml}}</div>
+        </div>
+        <div class="panel-sec">
+          <h3>子実験（派生先・反証枝）</h3>
+          <div>${{cHtml}}</div>
+        </div>
+      `;
+    }}
+
+    function focusExp(expNum) {{
+      if (!visNodes.get(expNum)) {{
+        document.getElementById("themeSel").value = "ALL";
+        document.getElementById("statusSel").value = "ALL";
+        document.getElementById("searchBox").value = String(expNum);
+        renderGraph();
+      }}
+      showDetail(expNum);
+      if (network && visNodes.get(expNum)) {{
+        network.selectNodes([expNum]);
+        network.focus(expNum, {{ scale: 1.1, animation: true }});
+      }}
+    }}
+
+    document.getElementById("themeSel").addEventListener("change", renderGraph);
+    document.getElementById("statusSel").addEventListener("change", renderGraph);
+    document.getElementById("searchBtn").addEventListener("click", renderGraph);
+    document.getElementById("searchBox").addEventListener("keydown", e => {{ if (e.key === "Enter") renderGraph(); }});
+    document.getElementById("resetBtn").addEventListener("click", () => {{
+      document.getElementById("themeSel").value = "ALL";
+      document.getElementById("statusSel").value = "ALL";
+      document.getElementById("searchBox").value = "";
+      renderGraph();
+    }});
+
+    // Default to Theme C (clean initial view) so 541 nodes don't overwhelm on first paint
+    document.getElementById("themeSel").value = "C_Paragraph_Structure";
+    renderGraph();
+  </script>
+</body>
+</html>
+"""
+    OUT_HTML.write_text(html, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    build_lineage_graph()

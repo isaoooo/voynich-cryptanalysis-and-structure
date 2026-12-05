@@ -1498,10 +1498,57 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             self.assertIn(e["status"], {"supported", "refuted", "partial", "null"})
             self.assertIn(e["primary_theme"], e["themes"])
             self.assertLessEqual(len(e["themes"]), 3)
-        from check_prior_experiments import check_prior
+        from check_prior_experiments import check_prior, trace_lineage
         m_chk = check_prior("-m continuing margin slack", wall="W4")
         self.assertTrue(any(f["id"] == "B_FAL_01" for f in m_chk["warnings_falsified_hypotheses"]))
         self.assertTrue(any(e["exp_id"] == "Exp65" for e in m_chk["top_matching_experiments"]))
+
+        # Verify Lineage DAG JSON (referential integrity, strict acyclicity, valid statuses/edges) & HTML viewer
+        lg_path = ROOT / "results/experiment_lineage_graph.json"
+        lh_path = ROOT / "docs/experiment_lineage.html"
+        self.assertTrue(lg_path.is_file())
+        self.assertTrue(lh_path.is_file())
+        lg_txt = lg_path.read_text(encoding="utf-8")
+        for nickname in ("外部レビュー", "AI1", "AI2", "AI3"):
+            self.assertNotIn(nickname, lg_txt)
+        lg = json.loads(lg_txt)
+        self.assertEqual(lg["n_nodes"], 541)
+        self.assertTrue(lg["is_dag_verified"])
+        node_nums = {n["exp_num"] for n in lg["nodes"]}
+        self.assertEqual(node_nums, set(range(1, 542)))
+        indeg = {n: 0 for n in node_nums}
+        adj = {n: [] for n in node_nums}
+        for ed in lg["edges"]:
+            u, v = ed["source_num"], ed["target_num"]
+            self.assertIn(u, node_nums)
+            self.assertIn(v, node_nums)
+            self.assertNotEqual(u, v)
+            self.assertIn(ed["relation"], {"derived_from", "refutes", "narrows", "synthesizes"})
+            adj[u].append(v)
+            indeg[v] += 1
+        # Kahn topological sort verifies zero cycles
+        q = [n for n, d in indeg.items() if d == 0]
+        visited = 0
+        while q:
+            u = q.pop()
+            visited += 1
+            for v in adj[u]:
+                indeg[v] -= 1
+                if indeg[v] == 0:
+                    q.append(v)
+        self.assertEqual(visited, 541, "Cycle detected in experiment_lineage_graph.json!")
+        # Verify lineage tracer extracts multi-parent synthesis (Exp541) and refuted branches (Exp480)
+        tr541 = trace_lineage(541)
+        anc541 = {a["exp_num"] for a in tr541["ancestors"]}
+        self.assertTrue({30, 48, 65}.issubset(anc541))
+        self.assertTrue(len(tr541["siblings"]) >= 1)
+        tr480 = trace_lineage(480)
+        warn480 = {w["exp_num"] for w in tr480["refuted_or_null_descendant_warnings"]}
+        self.assertTrue({482, 483, 484}.issubset(warn480))
+        lh_txt = lh_path.read_text(encoding="utf-8")
+        self.assertIn("vis-network", lh_txt)
+        self.assertIn("themeSel", lh_txt)
+        self.assertIn("statusSel", lh_txt)
 
         # Verify standalone clean-room script imports ZERO modules from src/ and reproduces core invariants
         cr_path = ROOT / "src/verify_core_claims_cleanroom.py"
