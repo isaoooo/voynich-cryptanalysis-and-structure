@@ -1,0 +1,57 @@
+{
+  "experiment": "Exp550",
+  "title": "550-Experiment Milestone: Within-Folio Paragraph Differentiation Across 4 Channels (Roots, Bigrams, 29 Modifiers, Raw Words)",
+  "prior_check": [
+    "Exp317",
+    "Exp511",
+    "Exp513",
+    "Exp547"
+  ],
+  "split_half_own_para_vs_same_folio_peer": {
+    "single_68roots": {
+      "n_paragraphs": 468,
+      "own_para_split_cos": 0.4542,
+      "same_folio_peer_cos": 0.3992,
+      "delta": 0.055,
+      "lift_ratio": 1.138,
+      "wilcoxon_p": 1.131e-09,
+      "odd_delta": 0.054,
+      "even_delta": 0.0562
+    },
+    "root_bigrams": {
+      "n_paragraphs": 468,
+      "own_para_split_cos": 0.0707,
+      "same_folio_peer_cos": 0.0471,
+      "delta": 0.0237,
+      "lift_ratio": 1.503,
+      "wilcoxon_p": 0.04194,
+      "odd_delta": 0.0231,
+      "even_delta": 0.0243
+    },
+    "modifiers_29": {
+      "n_paragraphs": 468,
+      "own_para_split_cos": 0.4177,
+      "same_folio_peer_cos": 0.3626,
+      "delta": 0.055,
+      "lift_ratio": 1.152,
+      "wilcoxon_p": 2.116e-06,
+      "odd_delta": 0.0407,
+      "even_delta": 0.0712
+    },
+    "raw_words": {
+      "n_paragraphs": 468,
+      "own_para_split_cos": 0.1403,
+      "same_folio_peer_cos": 0.1096,
+      "delta": 0.0306,
+      "lift_ratio": 1.28,
+      "wilcoxon_p": 1.778e-08,
+      "odd_delta": 0.0348,
+      "even_delta": 0.026
+    }
+  },
+  "modifier29_dispersion_odd_even": {
+    "n_shared_modifiers": 19,
+    "spearman_r": -0.3018,
+    "p_value": 0.20928
+  }
+}

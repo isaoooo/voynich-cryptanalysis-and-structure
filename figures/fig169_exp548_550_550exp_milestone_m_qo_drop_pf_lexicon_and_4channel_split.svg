@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 169 (550-Experiment Milestone): -m -&gt; Next-Line qo- Suppression (Exp548), Line-0 p/f Header Lexicon (Exp549) &amp; 4-Channel Within-Folio Paragraph Differentiation (Exp550)">
+  <title>Figure 169 (550-Experiment Milestone): -m -&gt; Next-Line qo- Suppression (Exp548), Line-0 p/f Header Lexicon (Exp549) &amp; 4-Channel Within-Folio Paragraph Differentiation (Exp550)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 169 (550-Exp Milestone) — -m -&gt; Next qo- Drop (Exp548), Line-0 p/f Lexicon (Exp549) &amp; 4-Channel Para Split (Exp550)</text>
+  <text x="28" y="51" class="note">After -m, next-line qo- drops 2.5x (8.5% vs 18.8%, p=2.3e-5); p sits earlier than f on Line 0 (p=5e-5, Balneo&lt;-&gt;Q20 cos=0.862); 68 roots &amp; 29 modifiers both distinguish same-folio paragraphs (p&lt;2e-6).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Next-Line w0 Prefix After -m vs Non-m (Exp548)</text>
+  <text x="132" y="118" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">qo- (SHARP DROP)</text>
+  <rect x="138" y="109" width="48.1" height="5.5" rx="1.5" fill="#dc2626"/>
+  <rect x="138" y="115" width="107.0" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="250.0" y="118" class="val" style="font-size:6.1px;fill:#dc2626">8.5% vs 18.8% (OR=0.40, p=2.328e-05)</text>
+  <text x="132" y="142" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">da- (Neutral)</text>
+  <rect x="138" y="133" width="52.2" height="5.5" rx="1.5" fill="#64748b"/>
+  <rect x="138" y="139" width="48.6" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="195.2" y="142" class="val" style="font-size:6.1px;fill:#64748b">9.2% vs 8.6% (OR=1.08, p=0.71837)</text>
+  <text x="132" y="166" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">sh- (Slight Up)</text>
+  <rect x="138" y="157" width="37.6" height="5.5" rx="1.5" fill="#2563eb"/>
+  <rect x="138" y="163" width="28.1" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="180.6" y="166" class="val" style="font-size:6.1px;fill:#2563eb">6.6% vs 5.0% (OR=1.36, p=0.28732)</text>
+  <text x="132" y="190" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">o- (Slight Up)</text>
+  <rect x="138" y="181" width="27.2" height="5.5" rx="1.5" fill="#059669"/>
+  <rect x="138" y="187" width="15.1" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="170.2" y="190" class="val" style="font-size:6.1px;fill:#059669">4.8% vs 2.7% (OR=1.83, p=0.07865)</text>
+  <text x="132" y="214" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">ch- (Neutral)</text>
+  <rect x="138" y="205" width="20.9" height="5.5" rx="1.5" fill="#94a3b8"/>
+  <rect x="138" y="211" width="18.4" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="163.9" y="214" class="val" style="font-size:6.1px;fill:#94a3b8">3.7% vs 3.2% (OR=1.14, p=0.70541)</text>
+  <text x="40" y="254" class="val" style="font-size:6.4px;fill:#dc2626">[-m] -&gt; [newline] -&gt; [qo-] is avoided 2.5x (p=2.3e-5); Exp464 clockwise 50.0% vs 72.73% (p=0.1174).</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Line-0 Distinct p/f Header Lexicon (Exp549)</text>
+  <text x="136" y="330" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">p-Word0 Share</text>
+  <rect x="142" y="321" width="34.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="181.3" y="330" class="val" style="font-size:6.1px;fill:#2563eb">29.8% (pos=0.414, n=828)</text>
+  <text x="136" y="357" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">f-Word0 Share</text>
+  <rect x="142" y="348" width="11.1" height="8" rx="2" fill="#7c3aed"/>
+  <text x="158.1" y="357" class="val" style="font-size:6.1px;fill:#7c3aed">9.7% (pos=0.513, MW p=5e-05)</text>
+  <text x="136" y="384" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Balneo&lt;-&gt;Q20 Cos</text>
+  <rect x="142" y="375" width="99.1" height="8" rx="2" fill="#059669"/>
+  <text x="246.1" y="384" class="val" style="font-size:6.1px;fill:#059669">cos=0.862 (r=+0.450, p=0.00355)</text>
+  <text x="136" y="411" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Same-L0 p/f MI</text>
+  <rect x="142" y="402" width="80.2" height="8" rx="2" fill="#d97706"/>
+  <text x="227.2" y="411" class="val" style="font-size:6.1px;fill:#d97706">MI=0.1395b vs null 0.1068b (p=0.002)</text>
+  <text x="40" y="456" class="val" style="font-size:6.4px;fill:#059669">Standardized cross-section header lexicon (O-&gt;E r=+0.464): pch, pa, cph, fch, po!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 550-Exp Milestone: 4-Channel Para Split-Half (Exp550)</text>
+  <text x="482" y="126" class="val" style="font-size:7.2px;fill:#0f172a">68 Pure Roots</text>
+  <rect x="482" y="133" width="127.2" height="7" rx="1.5" fill="#059669"/>
+  <rect x="482" y="142" width="111.8" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="615.2" y="142" class="val" style="font-size:6.3px;fill:#059669">0.454 vs 0.399 (1.14x, p=1.131e-09)</text>
+  <text x="482" y="178" class="val" style="font-size:7.2px;fill:#0f172a">29 Modifiers (L15+R14)</text>
+  <rect x="482" y="185" width="117.0" height="7" rx="1.5" fill="#2563eb"/>
+  <rect x="482" y="194" width="101.5" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="605.0" y="194" class="val" style="font-size:6.3px;fill:#2563eb">0.418 vs 0.363 (1.15x, p=2.116e-06)</text>
+  <text x="482" y="230" class="val" style="font-size:7.2px;fill:#0f172a">2-Root Bigrams</text>
+  <rect x="482" y="237" width="19.8" height="7" rx="1.5" fill="#7c3aed"/>
+  <rect x="482" y="246" width="13.2" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="507.8" y="246" class="val" style="font-size:6.3px;fill:#7c3aed">0.071 vs 0.047 (1.50x, p=0.04194)</text>
+  <text x="482" y="282" class="val" style="font-size:7.2px;fill:#0f172a">Raw Surface Words</text>
+  <rect x="482" y="289" width="39.3" height="7" rx="1.5" fill="#d97706"/>
+  <rect x="482" y="298" width="30.7" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="527.3" y="298" class="val" style="font-size:6.3px;fill:#d97706">0.140 vs 0.110 (1.28x, p=1.778e-08)</text>
+  <line x1="482" y1="340" x2="880" y2="340" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="366" class="val" style="font-size:7.1px;fill:#0f172a">550-Experiment Milestone Takeaway (Body Lines 1..N):</text>
+  <text x="482" y="390" class="axis" style="font-size:6.6px;fill:#059669">• Same-folio paragraphs are strongly distinct across ALL 4 channels:</text>
+  <text x="482" y="408" class="axis" style="font-size:6.6px;fill:#059669">  68 Roots (+0.055, p=1.1e-9), 29 Modifiers (+0.055, p=2.1e-6), Bigrams (1.50x).</text>
+  <text x="482" y="432" class="axis" style="font-size:6.6px;fill:#dc2626">• Modifier-29 switching rank O-&gt;E is also NULL (r=-0.302, p=0.20928),</text>
+  <text x="482" y="449" class="axis" style="font-size:6.6px;fill:#1e293b">  confirming flexible whole-inventory encoding rather than fixed topic-only tags.</text>
+  <text x="28" y="498" class="note">v15.49.0 (550-Exp Milestone: Exp548-550): -m repels next-line qo- 2.5x (p=2.3e-5); p/f header lexicon shared Balneo&lt;-&gt;Q20 (cos=0.862); 4/4 channels split same-folio paragraphs; 0 plaintext.</text>
+</svg>

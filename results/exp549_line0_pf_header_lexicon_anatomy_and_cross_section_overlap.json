@@ -1,0 +1,80 @@
+{
+  "experiment": "Exp549",
+  "title": "Anatomy of Line-0 Distinct p/f Header Lexicon (Position, Cross-Section Overlap & Co-Occurrence)",
+  "prior_check": [
+    "Exp294",
+    "Exp540",
+    "Exp543",
+    "Exp545"
+  ],
+  "n_line0_paragraphs": 485,
+  "p_vs_f_positioning": {
+    "n_p_tokens": 828,
+    "n_f_tokens": 227,
+    "p_mean_rel_pos": 0.4141,
+    "f_mean_rel_pos": 0.5127,
+    "pos_mw_p": 5e-05,
+    "p_word0_share_pct": 29.83,
+    "f_word0_share_pct": 9.69,
+    "word0_fisher_or": 3.961,
+    "word0_fisher_p": 0.0
+  },
+  "cross_section_pf_lexicon_sharing": {
+    "n_top_pf_stems": 40,
+    "blind_odd_even_freq_spearman_r": 0.4643,
+    "blind_odd_even_freq_p": 0.00255,
+    "balneo_vs_q20_cosine": 0.862,
+    "balneo_vs_q20_spearman_r": 0.4503,
+    "balneo_vs_q20_spearman_p": 0.00355,
+    "q20_vs_other_prose_cosine": 0.7594,
+    "balneo_vs_other_prose_cosine": 0.6908,
+    "top10_line0_pf_stems": [
+      [
+        "pch",
+        153
+      ],
+      [
+        "pa",
+        38
+      ],
+      [
+        "cph",
+        34
+      ],
+      [
+        "fch",
+        30
+      ],
+      [
+        "po",
+        30
+      ],
+      [
+        "pche",
+        29
+      ],
+      [
+        "pched",
+        26
+      ],
+      [
+        "ypch",
+        21
+      ],
+      [
+        "psh",
+        17
+      ],
+      [
+        "pol",
+        16
+      ]
+    ]
+  },
+  "same_line0_pf_to_nonpf_cooccurrence": {
+    "n_lines_with_both": 411,
+    "observed_mi_bits": 0.1395,
+    "null_mean_mi_bits": 0.1068,
+    "perm_p_500x": 0.002
+  }
+}

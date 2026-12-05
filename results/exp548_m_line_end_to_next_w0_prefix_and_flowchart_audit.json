@@ -1,0 +1,154 @@
+{
+  "experiment": "Exp548",
+  "title": "Dissecting -m Line-End -> Next-Line w0 Prefix Coupling & Flowchart Interaction",
+  "prior_check": [
+    "Exp13",
+    "Exp457",
+    "Exp464",
+    "Exp542",
+    "Exp546"
+  ],
+  "n_continuing_lines_8_to_12w": 1323,
+  "next_line_w0_prefix_profile": {
+    "blind_odd_even_9prefix_spearman_r": 0.1,
+    "blind_odd_even_9prefix_p": 0.79797,
+    "ranked_prefixes": [
+      {
+        "prefix": "o",
+        "after_m_pct": 4.78,
+        "after_nonm_pct": 2.66,
+        "fisher_or": 1.834,
+        "fisher_p": 0.07865,
+        "log_or": 0.592
+      },
+      {
+        "prefix": "ol",
+        "after_m_pct": 2.94,
+        "after_nonm_pct": 2.0,
+        "fisher_or": 1.486,
+        "fisher_p": 0.35321,
+        "log_or": 0.412
+      },
+      {
+        "prefix": "sh",
+        "after_m_pct": 6.62,
+        "after_nonm_pct": 4.95,
+        "fisher_or": 1.361,
+        "fisher_p": 0.28732,
+        "log_or": 0.297
+      },
+      {
+        "prefix": "ok",
+        "after_m_pct": 2.57,
+        "after_nonm_pct": 2.09,
+        "fisher_or": 1.236,
+        "fisher_p": 0.6424,
+        "log_or": 0.241
+      },
+      {
+        "prefix": "ch",
+        "after_m_pct": 3.68,
+        "after_nonm_pct": 3.24,
+        "fisher_or": 1.142,
+        "fisher_p": 0.70541,
+        "log_or": 0.15
+      },
+      {
+        "prefix": "ot",
+        "after_m_pct": 1.47,
+        "after_nonm_pct": 1.43,
+        "fisher_or": 1.031,
+        "fisher_p": 1.0,
+        "log_or": 0.103
+      },
+      {
+        "prefix": "da",
+        "after_m_pct": 9.19,
+        "after_nonm_pct": 8.56,
+        "fisher_or": 1.081,
+        "fisher_p": 0.71837,
+        "log_or": 0.073
+      },
+      {
+        "prefix": "other",
+        "after_m_pct": 60.29,
+        "after_nonm_pct": 56.23,
+        "fisher_or": 1.182,
+        "fisher_p": 0.24295,
+        "log_or": 0.06
+      },
+      {
+        "prefix": "qo",
+        "after_m_pct": 8.46,
+        "after_nonm_pct": 18.84,
+        "fisher_or": 0.398,
+        "fisher_p": 2.328e-05,
+        "log_or": -0.794
+      }
+    ]
+  },
+  "own_line_w0_prefix_confound_check": {
+    "blind_odd_even_9prefix_spearman_r": 0.1333,
+    "blind_odd_even_9prefix_p": 0.73237,
+    "top3": [
+      {
+        "prefix": "ok",
+        "after_m_pct": 3.31,
+        "after_nonm_pct": 2.57,
+        "fisher_or": 1.298,
+        "fisher_p": 0.53002,
+        "log_or": 0.277
+      },
+      {
+        "prefix": "sh",
+        "after_m_pct": 5.51,
+        "after_nonm_pct": 4.76,
+        "fisher_or": 1.168,
+        "fisher_p": 0.6366,
+        "log_or": 0.158
+      },
+      {
+        "prefix": "ch",
+        "after_m_pct": 2.57,
+        "after_nonm_pct": 2.38,
+        "fisher_or": 1.084,
+        "fisher_p": 0.82582,
+        "log_or": 0.116
+      }
+    ],
+    "bottom3": [
+      {
+        "prefix": "ol",
+        "after_m_pct": 2.21,
+        "after_nonm_pct": 3.04,
+        "fisher_or": 0.718,
+        "fisher_p": 0.54631,
+        "log_or": -0.27
+      },
+      {
+        "prefix": "o",
+        "after_m_pct": 2.94,
+        "after_nonm_pct": 4.57,
+        "fisher_or": 0.633,
+        "fisher_p": 0.30995,
+        "log_or": -0.402
+      },
+      {
+        "prefix": "ot",
+        "after_m_pct": 0.74,
+        "after_nonm_pct": 1.71,
+        "fisher_or": 0.425,
+        "fisher_p": 0.40035,
+        "log_or": -0.662
+      }
+    ]
+  },
+  "exp464_clockwise_flowchart_interaction": {
+    "after_m_clockwise_pct": 50.0,
+    "after_m_n": 14,
+    "after_nonm_clockwise_pct": 72.73,
+    "after_nonm_n": 77,
+    "fisher_or": 0.375,
+    "fisher_p": 0.1174
+  }
+}

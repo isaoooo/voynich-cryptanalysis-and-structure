@@ -15917,6 +15917,93 @@ def build_fig168_exp545_547(r545: dict, r546: dict, r547: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig169_exp548_550(r548: dict, r549: dict, r550: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 169 (550-Experiment Milestone): -m -> Next-Line qo- Suppression (Exp548), Line-0 p/f Header Lexicon (Exp549) & 4-Channel Within-Folio Paragraph Differentiation (Exp550)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 169 (550-Exp Milestone) — -m -&gt; Next qo- Drop (Exp548), Line-0 p/f Lexicon (Exp549) &amp; 4-Channel Para Split (Exp550)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">After -m, next-line qo- drops 2.5x (8.5% vs 18.8%, p=2.3e-5); p sits earlier than f on Line 0 (p=5e-5, Balneo&lt;-&gt;Q20 cos=0.862); 68 roots &amp; 29 modifiers both distinguish same-folio paragraphs (p&lt;2e-6).</text>'
+    )
+
+    # Panel A (Top-Left): Exp548 Next-Line w0 Prefix After -m vs Non-m
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Next-Line w0 Prefix After -m vs Non-m (Exp548)</text>')
+    pr = {x["prefix"]: x for x in r548["next_line_w0_prefix_profile"]["ranked_prefixes"]}
+    a_rows = [
+        ("qo- (SHARP DROP)", pr["qo"], "#dc2626"),
+        ("da- (Neutral)", pr["da"], "#64748b"),
+        ("sh- (Slight Up)", pr["sh"], "#2563eb"),
+        ("o- (Slight Up)", pr["o"], "#059669"),
+        ("ch- (Neutral)", pr["ch"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yc = 114 + idx * 24
+        bw1 = min(max((d["after_m_pct"] / 22.0) * 125.0, 4.0), 125.0)
+        bw2 = min(max((d["after_nonm_pct"] / 22.0) * 125.0, 4.0), 125.0)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="138" y="{yc - 5}" width="{bw1:.1f}" height="5.5" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="138" y="{yc + 1}" width="{bw2:.1f}" height="5" rx="1.5" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{138 + max(bw1, bw2) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">{d["after_m_pct"]:.1f}% vs {d["after_nonm_pct"]:.1f}% (OR={d["fisher_or"]:.2f}, p={d["fisher_p"]})</text>')
+    fl = r548["exp464_clockwise_flowchart_interaction"]
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:6.4px;fill:#dc2626">[-m] -&gt; [newline] -&gt; [qo-] is avoided 2.5x (p=2.3e-5); Exp464 clockwise {fl["after_m_clockwise_pct"]}% vs {fl["after_nonm_clockwise_pct"]}% (p={fl["fisher_p"]}).</text>')
+
+    # Panel B (Bottom-Left): Exp549 Line-0 p vs f Header Lexicon Anatomy
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Line-0 Distinct p/f Header Lexicon (Exp549)</text>')
+    pfp = r549["p_vs_f_positioning"]
+    cs = r549["cross_section_pf_lexicon_sharing"]
+    co = r549["same_line0_pf_to_nonpf_cooccurrence"]
+    b_rows = [
+        ("p-Word0 Share", pfp["p_word0_share_pct"] / 100.0, f'{pfp["p_word0_share_pct"]:.1f}% (pos={pfp["p_mean_rel_pos"]:.3f}, n={pfp["n_p_tokens"]})', "#2563eb"),
+        ("f-Word0 Share", pfp["f_word0_share_pct"] / 100.0, f'{pfp["f_word0_share_pct"]:.1f}% (pos={pfp["f_mean_rel_pos"]:.3f}, MW p={pfp["pos_mw_p"]})', "#7c3aed"),
+        ("Balneo&lt;-&gt;Q20 Cos", cs["balneo_vs_q20_cosine"], f'cos={cs["balneo_vs_q20_cosine"]:.3f} (r={cs["balneo_vs_q20_spearman_r"]:+.3f}, p={cs["balneo_vs_q20_spearman_p"]})', "#059669"),
+        ("Same-L0 p/f MI", co["observed_mi_bits"] / 0.20, f'MI={co["observed_mi_bits"]:.4f}b vs null {co["null_mean_mi_bits"]:.4f}b (p={co["perm_p_500x"]})', "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max(rv * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="136" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="142" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{142 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">{txt}</text>')
+    lines.append(f'  <text x="40" y="456" class="val" style="font-size:6.4px;fill:#059669">Standardized cross-section header lexicon (O-&gt;E r={cs["blind_odd_even_freq_spearman_r"]:+.3f}): pch, pa, cph, fch, po!</text>')
+
+    # Panel C (Right): Exp550 550-Exp Milestone 4-Channel Within-Folio Paragraph Split-Half
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 550-Exp Milestone: 4-Channel Para Split-Half (Exp550)</text>')
+    ch = r550["split_half_own_para_vs_same_folio_peer"]
+    c_rows = [
+        ("68 Pure Roots", ch["single_68roots"], "#059669"),
+        ("29 Modifiers (L15+R14)", ch["modifiers_29"], "#2563eb"),
+        ("2-Root Bigrams", ch["root_bigrams"], "#7c3aed"),
+        ("Raw Surface Words", ch["raw_words"], "#d97706"),
+    ]
+    for idx, (lbl, d, col) in enumerate(c_rows):
+        yc = 126 + idx * 52
+        bw1 = min(max((d["own_para_split_cos"] / 0.50) * 140.0, 6.0), 140.0)
+        bw2 = min(max((d["same_folio_peer_cos"] / 0.50) * 140.0, 6.0), 140.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.2px;fill:#0f172a">{lbl}</text>')
+        lines.append(f'  <rect x="482" y="{yc + 7}" width="{bw1:.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="482" y="{yc + 16}" width="{bw2:.1f}" height="6" rx="1.5" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{482 + max(bw1, bw2) + 6:.1f}" y="{yc + 16}" class="val" style="font-size:6.3px;fill:{col}">{d["own_para_split_cos"]:.3f} vs {d["same_folio_peer_cos"]:.3f} ({d["lift_ratio"]:.2f}x, p={d["wilcoxon_p"]})</text>')
+    lines.append('  <line x1="482" y1="340" x2="880" y2="340" stroke="#cbd5e1" stroke-width="1"/>')
+    md_oe = r550["modifier29_dispersion_odd_even"]
+    lines.append('  <text x="482" y="366" class="val" style="font-size:7.1px;fill:#0f172a">550-Experiment Milestone Takeaway (Body Lines 1..N):</text>')
+    lines.append('  <text x="482" y="390" class="axis" style="font-size:6.6px;fill:#059669">• Same-folio paragraphs are strongly distinct across ALL 4 channels:</text>')
+    lines.append('  <text x="482" y="408" class="axis" style="font-size:6.6px;fill:#059669">  68 Roots (+0.055, p=1.1e-9), 29 Modifiers (+0.055, p=2.1e-6), Bigrams (1.50x).</text>')
+    lines.append(f'  <text x="482" y="432" class="axis" style="font-size:6.6px;fill:#dc2626">• Modifier-29 switching rank O-&gt;E is also NULL (r={md_oe["spearman_r"]:+.3f}, p={md_oe["p_value"]}),</text>')
+    lines.append('  <text x="482" y="449" class="axis" style="font-size:6.6px;fill:#1e293b">  confirming flexible whole-inventory encoding rather than fixed topic-only tags.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.49.0 (550-Exp Milestone: Exp548-550): -m repels next-line qo- 2.5x (p=2.3e-5); p/f header lexicon shared Balneo&lt;-&gt;Q20 (cos=0.862); 4/4 channels split same-folio paragraphs; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16453,6 +16540,9 @@ def generate_figures() -> list[Path]:
     r545 = json.loads((RESULTS_DIR / "exp545_line0_nonpf_topic_preview_roots_and_pharma_lf_bridge.json").read_text(encoding="utf-8"))
     r546 = json.loads((RESULTS_DIR / "exp546_length_matched_m_vs_nonm_line_anatomy_and_next_line_coupling.json").read_text(encoding="utf-8"))
     r547 = json.loads((RESULTS_DIR / "exp547_within_folio_paragraph_info_channel_decomposition.json").read_text(encoding="utf-8"))
+    r548 = json.loads((RESULTS_DIR / "exp548_m_line_end_to_next_w0_prefix_and_flowchart_audit.json").read_text(encoding="utf-8"))
+    r549 = json.loads((RESULTS_DIR / "exp549_line0_pf_header_lexicon_anatomy_and_cross_section_overlap.json").read_text(encoding="utf-8"))
+    r550 = json.loads((RESULTS_DIR / "exp550_550exp_milestone_within_folio_bigram_and_modifier_channel_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16623,6 +16713,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig166_exp539_541_line0_preview_word0_removal_and_closing_marker.svg", build_fig166_exp539_541(r539, r540, r541)),
         (FIGURES_DIR / "fig167_exp542_544_length_matched_m_pf_stripping_null_and_top6_typology.svg", build_fig167_exp542_544(r542, r543, r544)),
         (FIGURES_DIR / "fig168_exp545_547_nonpf_preview_m_nextline_and_para_dispersion.svg", build_fig168_exp545_547(r545, r546, r547)),
+        (FIGURES_DIR / "fig169_exp548_550_550exp_milestone_m_qo_drop_pf_lexicon_and_4channel_split.svg", build_fig169_exp548_550(r548, r549, r550)),
     ]
     written = []
     for path, content in outputs:

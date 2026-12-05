@@ -1,5 +1,5 @@
 {
-  "version": "15.48.0",
+  "version": "15.49.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -735,6 +735,9 @@
     "exp544_top6_framing_cohesion_p": 0.001,
     "exp545_nonpf_line0_delta": 0.037,
     "exp546_m_next_w0_prefix_p": 0.004,
-    "exp547_within_folio_disp_oe_p": 0.83276
+    "exp547_within_folio_disp_oe_p": 0.83276,
+    "exp548_m_next_qo_or": 0.398,
+    "exp549_pf_balneo_q20_cos": 0.862,
+    "exp550_modifiers29_para_delta": 0.055
   }
 }

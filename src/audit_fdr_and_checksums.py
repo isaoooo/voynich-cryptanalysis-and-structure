@@ -496,6 +496,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r545 = load("exp545_line0_nonpf_topic_preview_roots_and_pharma_lf_bridge.json")
     r546 = load("exp546_length_matched_m_vs_nonm_line_anatomy_and_next_line_coupling.json")
     r547 = load("exp547_within_folio_paragraph_info_channel_decomposition.json")
+    r548 = load("exp548_m_line_end_to_next_w0_prefix_and_flowchart_audit.json")
+    r549 = load("exp549_line0_pf_header_lexicon_anatomy_and_cross_section_overlap.json")
+    r550 = load("exp550_550exp_milestone_within_folio_bigram_and_modifier_channel_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1393,6 +1396,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp546_m_vs_nonm_interior_roots_odd_even_spearman", "positive_claim", float(r546["interior_root_anatomy_excl_final_word"]["blind_odd_even_root_lor_p"])),
         ("exp546_m_to_next_line_w0_prefix_perm", "positive_claim", float(r546["next_line_coupling"]["next_w0_prefix_perm_p_500x"])),
         ("exp547_within_folio_para_disp_odd_even_null_check", "null_result", float(r547["blind_odd_even_replication"]["p_value"])),
+        ("exp548_m_to_next_w0_qo_suppression_fisher", "positive_claim", float(next(x["fisher_p"] for x in r548["next_line_w0_prefix_profile"]["ranked_prefixes"] if x["prefix"] == "qo"))),
+        ("exp548_m_flowchart_interaction_null_check", "null_result", float(r548["exp464_clockwise_flowchart_interaction"]["fisher_p"])),
+        ("exp549_line0_p_vs_f_rel_pos_mw", "positive_claim", float(r549["p_vs_f_positioning"]["pos_mw_p"])),
+        ("exp549_line0_pf_balneo_q20_spearman", "positive_claim", float(r549["cross_section_pf_lexicon_sharing"]["balneo_vs_q20_spearman_p"])),
+        ("exp549_line0_pf_nonpf_coocc_mi_perm", "positive_claim", float(r549["same_line0_pf_to_nonpf_cooccurrence"]["perm_p_500x"])),
+        ("exp550_within_folio_68roots_split_half_wilcoxon", "positive_claim", float(r550["split_half_own_para_vs_same_folio_peer"]["single_68roots"]["wilcoxon_p"])),
+        ("exp550_within_folio_modifiers29_split_half_wilcoxon", "positive_claim", float(r550["split_half_own_para_vs_same_folio_peer"]["modifiers_29"]["wilcoxon_p"])),
+        ("exp550_modifier29_disp_odd_even_null_check", "null_result", float(r550["modifier29_dispersion_odd_even"]["p_value"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -2427,3 +2427,20 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - On `67` multi-paragraph Currier-B/Other folios (body lines `1..N` only), `40/56` pure-68 roots exceed Poisson-null `1.0` (`median = 1.103`), yet the root-level switching ranking fails blind Odd→Even replication (**`r = -0.032, p = 0.833` NULL**) and Q20↔Balneo agreement (`r = -0.032, p = 0.871` NULL). Nearly all 68 roots participate mildly and interchangeably rather than splitting into a fixed topic-only subset (`0` historical plaintext words claimed).
 
 ![Figure 168 — Line-0 Non-p/f Preview, Length-Matched -m Next-Line Coupling & Within-Folio Paragraph Dispersion](../figures/fig168_exp545_547_nonpf_preview_m_nextline_and_para_dispersion.svg)
+
+
+---
+
+## 166. 550-Experiment Milestone: `-m` → Next-Line `qo-` Drop, Line-0 `p/f` Lexicon & 4-Channel Within-Folio Paragraph Split (`exp548`–`exp550`, `Fig. 169`, `v15.49.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp13`, `Exp294`, `Exp317`, `Exp457`, `Exp464`, `Exp511`, `Exp513`, `Exp540`, `Exp542`, `Exp543`, `Exp545`–`Exp547`):
+
+1. **`-m` Line-End → Next-Line `w0` Prefix Dissection (`exp548`)**:
+   - Dissecting `Exp546`'s next-line shift across `1,323` length-matched (`8..12w`) continuing lines reveals a sharp, surgical **`2.5x` avoidance of `[-m] -> [newline] -> [qo-]`** (`8.46% vs 18.84%, Fisher OR = 0.398, p = 2.33e-5`), with no corresponding `qo-` bias on the line's own `w0` and a non-significant dip in `Exp464`'s clockwise flowchart (`50.0% vs 72.7%, p = 0.117`).
+2. **Line-0 Distinct `p/f` Header Lexicon Anatomy (`exp549`)**:
+   - Inside Line 0 (`n = 485` paragraphs), `p`-words sit significantly **earlier (`mean pos 0.414`, `29.8%` at Word 0)** than `f`-words (`0.513`, `9.7%` at Word 0; `MW p = 5e-5`, `Word-0 OR = 3.96, p < 1e-10`).
+   - `Balneo` and `Q20` share a highly standardized `Line-0` `p/f` lexicon (**`cos = 0.862, Spearman r = +0.450, p = 0.00355`**; blind Odd→Even `r = +0.464, p = 0.00255`; top stems `pch, pa, cph, fch, po`), and `p/f` stems selectively co-occur with specific non-`p/f` pure roots on the same Line 0 (**`MI = 0.1395b vs null 0.1068b, 500x perm p = 0.002`**).
+3. **550-Experiment Milestone — 4-Channel Within-Folio Paragraph Differentiation (`exp550`)**:
+   - Splitting each paragraph's body lines (`1..N`) into even vs odd lines across `468` multi-paragraph Currier-B/Other paragraphs proves that same-folio paragraphs are strongly distinct across **ALL 4 channels**: **68 pure roots (`0.454 vs 0.399, +0.055, p = 1.13e-9`)**, **29 modifiers (`0.418 vs 0.363, +0.055, p = 2.12e-6`)**, **2-root bigrams (`1.503x, p = 0.042`)**, and **raw words (`1.280x, p = 1.78e-8`)**. As with `Exp547`, the 29 modifiers' switching rank is NULL Odd→Even (`p = 0.209`), confirming flexible whole-inventory encoding (`0` historical plaintext words claimed).
+
+![Figure 169 — 550-Experiment Milestone: -m -> Next qo- Drop, Line-0 p/f Lexicon & 4-Channel Paragraph Split](../figures/fig169_exp548_550_550exp_milestone_m_qo_drop_pf_lexicon_and_4channel_split.svg)

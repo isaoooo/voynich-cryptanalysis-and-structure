@@ -1,6 +1,6 @@
 {
-  "version": "15.48.0",
-  "n_experiments_indexed": 547,
+  "version": "15.49.0",
+  "n_experiments_indexed": 550,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -317,9 +317,11 @@
         "Exp469",
         "Exp470",
         "Exp541",
-        "Exp542"
+        "Exp542",
+        "Exp546",
+        "Exp548"
       ],
-      "summary_ja": "【-m の全事実の統合】①行の途中では約1%台だが、行の最終語（L-1）で不連続に急増する（17.0%, Exp30B）。②段落最終の短い行（3〜5語）でも直前語0.68%→最終語8.84%へ跳ねる（Exp48A）。③ただしスキャン画像測定で「物理的な右端余白の狭さ・文字詰め」は完全無関係と証明済み（p=0.898, 余白>=35%でも13.1%出現, Exp65A）。④行内部の-m/-gの直後で位置リセットは起きない（p=0.957, Exp121B）。⑤L-1の一発語から-m/-gを剥がすと66.0%が本文の既知語根に戻る（Exp470）。⑥【Exp541・Exp542で完全決着】次の行へ続く本文行末（20.4%）と段落終わりの最終語（8.7%）を比べると段落終わりで2.4倍激減し、さらに3〜14語の1語単位で長さを厳密に揃えても継続行末の方が1.78倍多い（MH OR=1.78, CMH p=0.00307, 7/9層; 継続行は長さ相関r=+0.944、段落末はp=0.500無相関; 薬草A不発p=0.078）＝-mは物理余白でも行の長さでもなく、Currier B特有の「次の行へ続く行末（継続行末）」の合図。"
+      "summary_ja": "【-m の全事実の統合】①行の途中では約1%台だが、行の最終語（L-1）で不連続に急増する（17.0%, Exp30B）。②段落最終の短い行（3〜5語）でも直前語0.68%→最終語8.84%へ跳ねる（Exp48A）。③ただしスキャン画像測定で「物理的な右端余白の狭さ・文字詰め」は完全無関係と証明済み（p=0.898, 余白>=35%でも13.1%出現, Exp65A）。④行内部の-m/-gの直後で位置リセットは起きない（p=0.957, Exp121B）。⑤L-1の一発語から-m/-gを剥がすと66.0%が本文の既知語根に戻る（Exp470）。⑥【Exp541・542で確定】継続行末（20.4%）と段落末（8.7%）を1語単位で長さ一致させても継続行末の方が1.78倍多い（CMH p=0.00307; 継続行は長さ相関r=+0.944、段落末は無相関p=0.500）。⑦【最新Exp546・548】長さ一致の継続行同士でも、-m行は最終語以外の内部語根構成が異なり（p=0.008, O->E r=+0.356）、改行を跨いだ次行冒頭w0で `qo-` だけが2.5倍激減する（8.5% vs 18.8%, OR=0.398, p=2.3e-5）。"
     },
     {
       "id": "B_EST_03",
@@ -418,9 +420,12 @@
         "Exp538",
         "Exp539",
         "Exp540",
-        "Exp544"
+        "Exp544",
+        "Exp545",
+        "Exp549",
+        "Exp550"
       ],
-      "summary_ja": "【1行目・段落構造の全貌】①段落の縦軸と1行内の横語順は互いに直交（独立, r=-0.111, Exp533 / ラテン語Macerでも+0.012, Exp538）。②Currier B系全体（Balneo↔Q20 r=+0.551, 他散文ゼロショット +0.584, Herbal-B +0.339）で縦の語根位置が共通するが、1行目（Line 0）を除くと2行目以降は完全に均一・無勾配へ崩壊する（r=+0.052 NULL, Exp536）。③【重要！】Word 0（最初の1語）だけを消しても相関（r=+0.514, p=0.0007）と2語目以降のp/f装飾文字（17.3倍）・Top-6見出し語根（8.2倍）がそのまま残る＝『最初の1語だけの飾り文字』ではなく1行まるごと見出し専用モード（Exp540）。④その1行目は同じページの他段落より「自分の段落の本文」を予告し（p=3.7e-8; Q20 p=1.1e-8）、見出し枠6語（本文再登場13.1%）と主題予告62語（再登場57.3%）が混在し（Exp539）、見出し6大枠組み語根は本文語彙プロファイルを微小ながら有意にまとめる（同章内p=0.001, 盲検p=0.024; ただし段落長には無関係p=0.493, Exp544）。⑤なお左余白w0の時計回り接頭辞フローチャート（o->qo->ch->o）は全5散文セクション中5セクションすべてで成立（66.96%, p=1.7e-7, Exp464）。一方Herbal-AにはB系共通の段落縦勾配がなく（r=+0.033〜+0.211 NULL, Exp535/537/539）、Herbal-AではP0_w0のp/f剥がしで35.4%〜44.7%が既知語幹に戻る（Exp22/447）。"
+      "summary_ja": "【1行目・段落構造の全貌】①段落の縦軸と1行内の横語順は互いに直交（独立, r=-0.111, Exp533 / ラテン語Macerでも+0.012, Exp538）。②Currier B系全体で縦の語根位置が共通するが、1行目（Line 0）を除くと2行目以降は均一・無勾配へ崩壊（r=+0.052 NULL, Exp536）。③Word 0を除いても2語目以降にp/f装飾文字（17.3倍）・Top-6見出し語根（8.2倍）が広がる1行まるごと見出しモード（Exp540）。④【Exp539・545・549で役割完全分離】自分の段落の本文予告は「非p/fの通常単語」が100%担い（p=3.85e-7 vs p/f単独p=0.596 NULL）、一方のp/f語群は「pが左・1語目寄り(29.8%)、fが中央寄り(9.7%)」と位置を棲み分けつつ、Balneo↔Q20で共通の見出し専用語彙（cos=0.862; pch/pa/cph/fch/po）を形成し、同1行目の通常語根とも選択的に組み合わさる（MI p=0.002）。⑤【Exp550】1行目を除いた本文だけでも、同一ページ内の段落差は68純語根（p=1.1e-9）・29修飾ブロック（p=2.1e-6）・2語根ペア（1.50倍）・生単語の4層すべてで強く成立。"
     },
     {
       "id": "C_FAL_01",
@@ -677,24 +682,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Line0_NonPF_Topic_Preview_Words",
-      "title_ja": "疑問1：Exp543でp/f単語が「着せ替え」ではないと否定された今、Line 0 の「非p/fの通常語根」のうち具体的にどの語根が自分の本文を最も強く予告し、他章（薬学ラベルLf等）とどう繋がるか？（W4）",
-      "why_new_ja": "Exp539は全68純語根合算での自段落予告（p=3.7e-8）を示し、Exp543はp/f単語がその担い手ではない（p=0.209 NULL）と切り分けた。残る『非p/f見出し語根』の個別予告力ランキングと薬学Lfラベルとの交差は未検証。"
+      "id": "Q1_M_To_Next_QO_Suppression_Mechanism",
+      "title_ja": "疑問1：Exp548で判明した `[-m] → [改行] → [qo-]` の2.5倍回避（p=2.3e-5）は、行末 `-m` 自体の制約なのか、それとも `-m` の直前語や行全体の語彙状態によるものか？（W4）",
+      "why_new_ja": "Exp546・548は長さ一致の継続行で `-m` の直後の次行頭 `qo-` が激減することを初めて発見した。次行頭だけでなく次行全体の `qo-` 率や、他の行末語尾（`-y/-n/-l/-r`）との対照、さらに同じ制約がCurrier Bの全章（Balneo/Q20/Herbal-B）で一貫するかは未検証。"
     },
     {
-      "id": "Q2_Continuing_m_Trigger_Inside_Line",
-      "title_ja": "疑問2：Exp542で長さを揃えても `-m` が継続行末で1.78倍多く、しかも継続行の長さに応じて直線的に増える（r=+0.944）と確定したが、同じ語数の継続行の中で「-m で終わる行」と「-y/-l/-r で終わる行」は行内テンプレートや次行の冒頭語が違うのか？（W4/W2）",
-      "why_new_ja": "Exp13は改行跨ぎの直前語末→次行頭の文字ドミノが0%へリセットすることを示したが、行末-mの有無が『次の行の純68語根・テンプレート種類』や『その行自身の構造』と連動するかは未検証。"
+      "id": "Q2_Line0_P_vs_F_Functional_Roles",
+      "title_ja": "疑問2：Exp549で1行目見出し語彙の `p` 語（左側・1語目寄り29.8%）と `f` 語（中央寄り9.7%）が位置を棲み分け、通常語根とも選択的に組み合わさる（MI p=0.002）と判明したが、`p` 語と `f` 語では「どの通常語根とペアになるか」や「段落の本文内容」が違うのか？（W4）",
+      "why_new_ja": "Exp549は全p/f合算での通常語根との共起（MI p=0.002）とp/fの位置分離を示したが、p専用 vs f専用の共起パートナーや本文への影響の差は未解体。"
     },
     {
-      "id": "Q3_Within_Folio_Card_Diversity_5_705_Bits",
-      "title_ja": "疑問3：同一ページ内に残る5.705ビット/語の正体（同じページ内の複数段落・1行カード同士で何が入れ替わり、どの純68語根が独立情報チャネルを担っているか）（W1/W2）",
-      "why_new_ja": "W1/W2の本丸。Exp530/531/534の近接1行カード置換を段落レベル・ページ内対比へ拡張し、段落ごとに切り替わる『主題語根』と全段落共通の『定型操作語根』を情報量ベースで分離する検証が未実施。"
+      "id": "Q3_Within_Folio_4Channel_Independence",
+      "title_ja": "疑問3：Exp550で同一ページ内の段落差を「68純語根・29修飾ブロック・2語根ペア・生単語」の4層すべてが運んでいると証明されたが、68純語根と29修飾ブロックは「同じ段落差の言い換え」なのか、それとも「独立した2つの情報チャネル」なのか？（W1/W2）",
+      "why_new_ja": "W1/W2（同一ページ内5.705ビット/語の正体）の本丸。Exp550の4層のうち、純68語根を制御した上で29修飾ブロックや外側接辞が追加の段落識別情報を持つか（直交分解）は未検証。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーと非p/f主題語根の厳密な照合枠組みが必要。"
+      "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーと今回切り出した構造単位との厳密照合が必要。"
     }
   ],
   "experiments": [
@@ -15390,6 +15395,106 @@
           "test_id": "exp547_within_folio_para_disp_odd_even_null_check",
           "role": "null_result",
           "raw_p": 0.83276,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 548,
+      "exp_id": "Exp548",
+      "script": "src/exp548_m_line_end_to_next_w0_prefix_and_flowchart_audit.py",
+      "result_json": "results/exp548_m_line_end_to_next_w0_prefix_and_flowchart_audit.json",
+      "figure": "Fig. 169",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Dissecting -m Line-End -> Next-Line w0 Prefix Coupling & Flowchart Interaction",
+      "headline": "Exp548: Dissecting -m Line-End -> Next-Line w0 Prefix Coupling & Left-Margin Flowchart Interaction. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp548_m_to_next_w0_qo_suppression_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.328e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp548_m_flowchart_interaction_null_check",
+          "role": "null_result",
+          "raw_p": 0.1174,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 549,
+      "exp_id": "Exp549",
+      "script": "src/exp549_line0_pf_header_lexicon_anatomy_and_cross_section_overlap.py",
+      "result_json": "results/exp549_line0_pf_header_lexicon_anatomy_and_cross_section_overlap.json",
+      "figure": "Fig. 169",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Anatomy of Line-0 Distinct p/f Header Lexicon (Position, Cross-Section Overlap & Co-Occurrence)",
+      "headline": "Exp549: Anatomy of Line-0's Distinct p/f Header Lexicon — Position, Cross-Section Sharing & Co-Occurrence. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp549_line0_p_vs_f_rel_pos_mw",
+          "role": "positive_claim",
+          "raw_p": 5e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp549_line0_pf_balneo_q20_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.00355,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp549_line0_pf_nonpf_coocc_mi_perm",
+          "role": "positive_claim",
+          "raw_p": 0.002,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 550,
+      "exp_id": "Exp550",
+      "script": "src/exp550_550exp_milestone_within_folio_bigram_and_modifier_channel_audit.py",
+      "result_json": "results/exp550_550exp_milestone_within_folio_bigram_and_modifier_channel_audit.json",
+      "figure": "Fig. 169",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "550-Experiment Milestone: Within-Folio Paragraph Differentiation Across 4 Channels (Roots, Bigrams, 29 Modifiers, Raw Words)",
+      "headline": "Exp550 (550-Experiment Milestone): Within-Folio Paragraph Differentiation — Pure 68 Roots vs 2-Root Bigrams vs 29 Modifier Blocks (15 Left-Head + 14 Right-Core).",
+      "fdr_tests": [
+        {
+          "test_id": "exp550_within_folio_68roots_split_half_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 1.131e-09,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp550_within_folio_modifiers29_split_half_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 2.116e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp550_modifier29_disp_odd_even_null_check",
+          "role": "null_result",
+          "raw_p": 0.20928,
           "survives_fdr_005": false
         }
       ]

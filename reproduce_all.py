@@ -563,6 +563,9 @@ from exp544_line0_top6_framing_roots_vs_paragraph_typology import run_exp544
 from exp545_line0_nonpf_topic_preview_roots_and_pharma_lf_bridge import run_exp545
 from exp546_length_matched_m_vs_nonm_line_anatomy_and_next_line_coupling import run_exp546
 from exp547_within_folio_paragraph_info_channel_decomposition import run_exp547
+from exp548_m_line_end_to_next_w0_prefix_and_flowchart_audit import run_exp548
+from exp549_line0_pf_header_lexicon_anatomy_and_cross_section_overlap import run_exp549
+from exp550_550exp_milestone_within_folio_bigram_and_modifier_channel_audit import run_exp550
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -572,7 +575,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.48.0 — 547 Experiments, 168 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.49.0 — 550 Experiments, 169 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1137,6 +1140,9 @@ def main():
     r545 = run_exp545()
     r546 = run_exp546()
     r547 = run_exp547()
+    r548 = run_exp548()
+    r549 = run_exp549()
+    r550 = run_exp550()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1153,7 +1159,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.48.0",
+        "version": "15.49.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1889,6 +1895,9 @@ def main():
             "exp545_nonpf_line0_delta": r545["line0_pf_vs_nonpf_preview"]["non_pf_line0"]["delta"],
             "exp546_m_next_w0_prefix_p": r546["next_line_coupling"]["next_w0_prefix_perm_p_500x"],
             "exp547_within_folio_disp_oe_p": r547["blind_odd_even_replication"]["p_value"],
+            "exp548_m_next_qo_or": next(x["fisher_or"] for x in r548["next_line_w0_prefix_profile"]["ranked_prefixes"] if x["prefix"] == "qo"),
+            "exp549_pf_balneo_q20_cos": r549["cross_section_pf_lexicon_sharing"]["balneo_vs_q20_cosine"],
+            "exp550_modifiers29_para_delta": r550["split_half_own_para_vs_same_folio_peer"]["modifiers_29"]["delta"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

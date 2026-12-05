@@ -70,6 +70,12 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (13, 546, "narrows", "Shows next-line w0 prefix shifts after -m (p=0.004) despite char-level wrap domino reset"),
     (514, 547, "derived_from", "Tests within-folio paragraph-switching dispersion across pure-68 roots (blind Odd->Even null p=0.833)"),
     (524, 547, "derived_from", "Confirms smooth continuum: 40/56 roots switch mildly with no fixed topic-only hierarchy"),
+    (546, 548, "derived_from", "Isolates next-line shift as sharp 2.5x avoidance of [-m] -> [newline] -> [qo-] (p=2.3e-5)"),
+    (464, 548, "derived_from", "Tests whether -m interacts with left-margin clockwise flowchart (p=0.117 null)"),
+    (543, 549, "derived_from", "Dissects Line-0 distinct p/f header lexicon: p earlier than f (p=5e-5), Balneo<->Q20 cos=0.862, MI p=0.002"),
+    (545, 549, "derived_from", "Maps standardized p/f header lexicon separated from non-p/f topic preview"),
+    (547, 550, "synthesizes", "550-exp milestone: all 4 channels (68 roots, 29 modifiers, bigrams, raw) distinguish same-folio paragraphs"),
+    (511, 550, "synthesizes", "Shows 15 Left-Head + 14 Right-Core modifiers match 68 roots in paragraph differentiation (p=2.1e-6)"),
     # Line-wrap reset & Zero-EVA lineage
     (13, 17, "derived_from", "Cross-line d=1 priming alongside line-wrap reset"),
     (13, 129, "derived_from", "Reproduces line-wrap reset on raw Zero-EVA DINOv2 pixels"),
