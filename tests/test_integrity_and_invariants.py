@@ -384,6 +384,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig164_exp533_535_vertical_axis_substitutions_and_balneo_q20_grammar.svg",
             "figures/fig165_exp536_538_165fig_milestone_line0_dissection_zeroshot_and_macer_2d.svg",
             "figures/fig166_exp539_541_line0_preview_word0_removal_and_closing_marker.svg",
+            "figures/fig167_exp542_544_length_matched_m_pf_stripping_null_and_top6_typology.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -1480,14 +1481,14 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         self.assertEqual(r304["headline_metrics"]["winner"], "A_Priori_Wilkins_5Slot_Code")
         self.assertTrue((ROOT / "docs/PLAIN_GUIDE_JA.md").is_file())
         self.assertTrue((ROOT / "docs/MASTER_LEDGER_JA.md").is_file())
-        ml_txt = (ROOT / "results/master_ledger_exp1_541.json").read_text(encoding="utf-8")
+        ml_txt = (ROOT / "results/master_ledger.json").read_text(encoding="utf-8")
         ml_md = (ROOT / "docs/MASTER_LEDGER_JA.md").read_text(encoding="utf-8")
         for nickname in ("外部レビュー", "AI1", "AI2", "AI3"):
             self.assertNotIn(nickname, ml_txt)
             self.assertNotIn(nickname, ml_md)
         ml = json.loads(ml_txt)
-        self.assertEqual(ml["n_experiments_indexed"], 541)
-        self.assertEqual([e["exp_num"] for e in ml["experiments"]], list(range(1, 542)))
+        self.assertEqual(ml["n_experiments_indexed"], 544)
+        self.assertEqual([e["exp_num"] for e in ml["experiments"]], list(range(1, 545)))
         self.assertGreaterEqual(len(ml["unsolved_decipherment_walls"]), 4)
         by_num = {e["exp_num"]: e for e in ml["experiments"]}
         self.assertEqual(by_num[13]["figure"], "Fig. 1")
@@ -1512,10 +1513,10 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         for nickname in ("外部レビュー", "AI1", "AI2", "AI3"):
             self.assertNotIn(nickname, lg_txt)
         lg = json.loads(lg_txt)
-        self.assertEqual(lg["n_nodes"], 541)
+        self.assertEqual(lg["n_nodes"], 544)
         self.assertTrue(lg["is_dag_verified"])
         node_nums = {n["exp_num"] for n in lg["nodes"]}
-        self.assertEqual(node_nums, set(range(1, 542)))
+        self.assertEqual(node_nums, set(range(1, 545)))
         indeg = {n: 0 for n in node_nums}
         adj = {n: [] for n in node_nums}
         for ed in lg["edges"]:
@@ -1536,12 +1537,18 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                 indeg[v] -= 1
                 if indeg[v] == 0:
                     q.append(v)
-        self.assertEqual(visited, 541, "Cycle detected in experiment_lineage_graph.json!")
-        # Verify lineage tracer extracts multi-parent synthesis (Exp541) and refuted branches (Exp480)
+        self.assertEqual(visited, 544, "Cycle detected in experiment_lineage_graph.json!")
+        # Verify lineage tracer extracts multi-parent synthesis (Exp541, Exp542) and refuted branches (Exp480, Exp540->543)
         tr541 = trace_lineage(541)
         anc541 = {a["exp_num"] for a in tr541["ancestors"]}
         self.assertTrue({30, 48, 65}.issubset(anc541))
         self.assertTrue(len(tr541["siblings"]) >= 1)
+        tr542 = trace_lineage(542)
+        anc542 = {a["exp_num"] for a in tr542["ancestors"]}
+        self.assertTrue({48, 65, 541}.issubset(anc542))
+        tr540 = trace_lineage(540)
+        warn540 = {w["exp_num"] for w in tr540["refuted_or_null_descendant_warnings"]}
+        self.assertIn(543, warn540)
         tr480 = trace_lineage(480)
         warn480 = {w["exp_num"] for w in tr480["refuted_or_null_descendant_warnings"]}
         self.assertTrue({482, 483, 484}.issubset(warn480))

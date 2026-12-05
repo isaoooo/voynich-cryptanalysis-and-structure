@@ -1,19 +1,19 @@
 {
-  "version": "15.46.0",
+  "version": "15.47.0",
   "is_dag_verified": true,
-  "n_nodes": 541,
-  "n_edges": 739,
+  "n_nodes": 544,
+  "n_edges": 749,
   "status_counts": {
-    "refuted": 38,
-    "supported": 422,
+    "refuted": 39,
+    "supported": 423,
     "null": 66,
-    "partial": 15
+    "partial": 16
   },
   "edge_relation_counts": {
-    "derived_from": 625,
+    "derived_from": 630,
     "refutes": 13,
-    "synthesizes": 83,
-    "narrows": 18
+    "synthesizes": 86,
+    "narrows": 20
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -795,6 +795,11 @@
           "exp_id": "Exp539",
           "exp_num": 539,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp543",
+          "exp_num": 543,
+          "relation": "derived_from"
         }
       ]
     },
@@ -1761,6 +1766,11 @@
           "exp_id": "Exp541",
           "exp_num": 541,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp542",
+          "exp_num": 542,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -2304,6 +2314,11 @@
         {
           "exp_id": "Exp541",
           "exp_num": 541,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp542",
+          "exp_num": 542,
           "relation": "synthesizes"
         }
       ]
@@ -10552,6 +10567,11 @@
           "exp_id": "Exp322",
           "exp_num": 322,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp544",
+          "exp_num": 544,
+          "relation": "derived_from"
         }
       ]
     },
@@ -14700,7 +14720,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp543",
+          "exp_num": 543,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp448",
@@ -17646,6 +17672,16 @@
           "exp_id": "Exp540",
           "exp_num": 540,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp543",
+          "exp_num": 543,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp544",
+          "exp_num": 544,
+          "relation": "derived_from"
         }
       ]
     },
@@ -17675,7 +17711,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp543",
+          "exp_num": 543,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp544",
+          "exp_num": 544,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp541",
@@ -17720,6 +17767,117 @@
         {
           "exp_id": "Exp536",
           "exp_num": 536,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp542",
+          "exp_num": 542,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp542",
+      "exp_num": 542,
+      "title": "Length-Matched Continuing-Line-End vs Paragraph-Final -m Marker Test",
+      "headline": "Exp542: Length-Matched Continuing-Line-End vs Paragraph-Final -m Marker Test. Prior-check (src/check_prior_experiments.py) context",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 167",
+      "script": "src/exp542_length_matched_continuing_vs_para_final_m_marker.py",
+      "parents": [
+        {
+          "exp_id": "Exp48",
+          "exp_num": 48,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp65",
+          "exp_num": 65,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp541",
+          "exp_num": 541,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp543",
+      "exp_num": 543,
+      "title": "Line-0 Words 1..end p/f Gallows Stripping vs Own-Body Echo",
+      "headline": "Exp543: Line-0 Words 1..end p/f Gallows Stripping — Do Header-Mode Words Collapse to Ordinary Body Words of Their OWN Paragraph?",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "refuted",
+      "status_reason": "Line-0 Words 1..end p/f stripping collapses less than body k/t control (63.9% vs 69.7%) and yields null own-body echo (p=0.209), refuting cosmetic-wrapper hypothesis",
+      "figure": "Fig. 167",
+      "script": "src/exp543_line0_words1plus_pf_stripping_vs_own_body.py",
+      "parents": [
+        {
+          "exp_id": "Exp22",
+          "exp_num": 22,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp447",
+          "exp_num": 447,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp539",
+          "exp_num": 539,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp540",
+          "exp_num": 540,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp544",
+      "exp_num": 544,
+      "title": "Line-0 Top-6 Framing Roots (Words 1..end) vs Paragraph Body Typology",
+      "headline": "Exp544: Do Line-0 Top-6 Framing Roots (fch, pch, pa, tsh, ted, to) Classify Their Paragraph? Prior-check context",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "partial",
+      "status_reason": "Dominant Line-0 Top-6 framing root weakly coheres body root profiles (p=0.001, blind p=0.024) but is null for paragraph length (p=0.493) and Q20-only (p=0.094)",
+      "figure": "Fig. 167",
+      "script": "src/exp544_line0_top6_framing_roots_vs_paragraph_typology.py",
+      "parents": [
+        {
+          "exp_id": "Exp320",
+          "exp_num": 320,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp539",
+          "exp_num": 539,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp540",
+          "exp_num": 540,
           "relation": "derived_from"
         }
       ],
@@ -18205,6 +18363,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp22",
+      "target": "Exp543",
+      "source_num": 22,
+      "target_num": 543,
+      "relation": "derived_from",
+      "note": "Cited in Exp543 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp23",
       "target": "Exp25",
       "source_num": 23,
@@ -18628,6 +18795,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp48",
+      "target": "Exp542",
+      "source_num": 48,
+      "target_num": 542,
+      "relation": "synthesizes",
+      "note": "Reconciles short-line -m rate with length-matched continuing vs para-final contrast",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp50",
       "target": "Exp54",
       "source_num": 50,
@@ -18805,6 +18981,15 @@
       "target_num": 541,
       "relation": "synthesizes",
       "note": "Integrates physical margin-slack null into continuing line-end interpretation",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp65",
+      "target": "Exp542",
+      "source_num": 65,
+      "target_num": 542,
+      "relation": "synthesizes",
+      "note": "Combines physical margin-slack null with exact word-count control for -m",
       "evidence_source": "curated"
     },
     {
@@ -21841,6 +22026,15 @@
       "evidence_source": "theme_chain"
     },
     {
+      "source": "Exp320",
+      "target": "Exp544",
+      "source_num": 320,
+      "target_num": 544,
+      "relation": "derived_from",
+      "note": "Retains Exp320 Word-0 gallows null as internal negative control (blind p=0.407)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp321",
       "target": "Exp323",
       "source_num": 321,
@@ -23344,6 +23538,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp447",
+      "target": "Exp543",
+      "source_num": 447,
+      "target_num": 543,
+      "relation": "derived_from",
+      "note": "Extends Word-0 p/f gallows stripping to Currier-B Line-0 Words 1..end",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp448",
       "target": "Exp449",
       "source_num": 448,
@@ -24376,6 +24579,51 @@
       "target_num": 540,
       "relation": "derived_from",
       "note": "Dissects slot locations of Top-6 framing roots across Line 0",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp539",
+      "target": "Exp543",
+      "source_num": 539,
+      "target_num": 543,
+      "relation": "narrows",
+      "note": "Separates non-p/f own-body topic preview from distinct Line-0 p/f header lexicon",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp539",
+      "target": "Exp544",
+      "source_num": 539,
+      "target_num": 544,
+      "relation": "derived_from",
+      "note": "Tests whether Line-0 Top-6 framing roots classify paragraph body root profiles",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp540",
+      "target": "Exp543",
+      "source_num": 540,
+      "target_num": 543,
+      "relation": "narrows",
+      "note": "Tests whether Line-0 Words 1..end p/f tokens are cosmetic wrappers over own-body words (REFUTED, p=0.209)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp540",
+      "target": "Exp544",
+      "source_num": 540,
+      "target_num": 544,
+      "relation": "derived_from",
+      "note": "Uses Words 1..end Top-6 framing roots instead of Word-0 drop-cap",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp541",
+      "target": "Exp542",
+      "source_num": 541,
+      "target_num": 542,
+      "relation": "synthesizes",
+      "note": "Removes line-length confound via exact 3..14-word MH stratification (OR=1.78, p=0.0031)",
       "evidence_source": "curated"
     }
   ]

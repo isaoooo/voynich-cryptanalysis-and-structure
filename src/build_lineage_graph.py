@@ -26,7 +26,7 @@ from collections import defaultdict, deque
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LEDGER_PATH = ROOT / "results" / "master_ledger_exp1_541.json"
+LEDGER_PATH = ROOT / "results" / "master_ledger.json"
 EXP_MD_PATH = ROOT / "docs" / "EXPERIMENTS.md"
 OUT_JSON = ROOT / "results" / "experiment_lineage_graph.json"
 OUT_HTML = ROOT / "docs" / "experiment_lineage.html"
@@ -54,6 +54,15 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (48, 541, "synthesizes", "Integrates short closing-line -m (8.84%) vs continuing line-end (20.4%)"),
     (65, 541, "synthesizes", "Integrates physical margin-slack null into continuing line-end interpretation"),
     (470, 541, "synthesizes", "Integrates wLast -m unmasking with paragraph-final -m drop"),
+    (541, 542, "synthesizes", "Removes line-length confound via exact 3..14-word MH stratification (OR=1.78, p=0.0031)"),
+    (65, 542, "synthesizes", "Combines physical margin-slack null with exact word-count control for -m"),
+    (48, 542, "synthesizes", "Reconciles short-line -m rate with length-matched continuing vs para-final contrast"),
+    (540, 543, "narrows", "Tests whether Line-0 Words 1..end p/f tokens are cosmetic wrappers over own-body words (REFUTED, p=0.209)"),
+    (539, 543, "narrows", "Separates non-p/f own-body topic preview from distinct Line-0 p/f header lexicon"),
+    (447, 543, "derived_from", "Extends Word-0 p/f gallows stripping to Currier-B Line-0 Words 1..end"),
+    (539, 544, "derived_from", "Tests whether Line-0 Top-6 framing roots classify paragraph body root profiles"),
+    (540, 544, "derived_from", "Uses Words 1..end Top-6 framing roots instead of Word-0 drop-cap"),
+    (320, 544, "derived_from", "Retains Exp320 Word-0 gallows null as internal negative control (blind p=0.407)"),
     # Line-wrap reset & Zero-EVA lineage
     (13, 17, "derived_from", "Cross-line d=1 priming alongside line-wrap reset"),
     (13, 129, "derived_from", "Reproduces line-wrap reset on raw Zero-EVA DINOv2 pixels"),
@@ -360,7 +369,7 @@ def _write_html_viewer(graph: dict) -> None:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Voynich MS 408 — 全541実験 系譜グラフ (DAG Explorer)</title>
+  <title>Voynich MS 408 — 全{graph["n_nodes"]}実験 系譜グラフ (DAG Explorer)</title>
   <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
   <style>
     * {{ box-sizing: border-box; }}
@@ -415,11 +424,11 @@ def _write_html_viewer(graph: dict) -> None:
 </head>
 <body>
   <header>
-    <h1>MS 408 全541実験 系譜DAGビューア</h1>
+    <h1>MS 408 全{graph["n_nodes"]}実験 系譜DAGビューア</h1>
     <div class="ctrl">
       <label for="themeSel">テーマ:</label>
       <select id="themeSel">
-        <option value="ALL">全テーマ（541件）</option>
+        <option value="ALL">全テーマ（{graph["n_nodes"]}件）</option>
         <option value="A_Cipher_and_Language">テーマA：暗号・言語の正体</option>
         <option value="B_Line_Structure">テーマB：1行の仕組み</option>
         <option value="C_Paragraph_Structure">テーマC：段落の仕組み</option>
@@ -465,6 +474,8 @@ def _write_html_viewer(graph: dict) -> None:
       <div class="panel-sec">
         <h3>クイック注目ノード</h3>
         <div>
+          <span class="rel-link" onclick="focusExp(542)">Exp542 (-m長さ統制)</span>
+          <span class="rel-link" onclick="focusExp(543)">Exp543 (p/f反証)</span>
           <span class="rel-link" onclick="focusExp(541)">Exp541 (-m統合)</span>
           <span class="rel-link" onclick="focusExp(536)">Exp536 (Line-0限定)</span>
           <span class="rel-link" onclick="focusExp(480)">Exp480 (反証例)</span>

@@ -15754,6 +15754,88 @@ def build_fig166_exp539_541(r539: dict, r540: dict, r541: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig167_exp542_544(r542: dict, r543: dict, r544: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 167: Length-Matched Continuing -m Marker (Exp542), Line-0 p/f Stripping Null (Exp543) & Top-6 Framing Root Body Typology (Exp544)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 167 — Length-Matched -m Marker (Exp542), Line-0 p/f Stripping Null (Exp543) &amp; Top-6 Framing Typology (Exp544)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Exact word-count matching confirms -m marks continuing line-ends (MH OR=1.78, p=0.0031); Line-0 p/f stripping is NULL for own-body echo (p=0.209); Top-6 frames weakly cohere body (p=0.001).</text>'
+    )
+
+    # Panel A (Top-Left): Exp542 Exact Word-Count Stratified -m Rate (Continuing vs Para-Final)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exact Length-Matched -m Rate in Currier-B (Exp542)</text>')
+    cb = r542["groups"]["CurrierB_Other"]
+    strata = [s for s in cb["strata"] if 5 <= s["n_words"] <= 11]
+    for idx, s in enumerate(strata):
+        yc = 110 + idx * 19
+        bw1 = min(max((s["cont_m_pct"] / 30.0) * 145.0, 4.0), 145.0)
+        bw2 = min(max((s["final_m_pct"] / 30.0) * 145.0, 4.0), 145.0)
+        lines.append(f'  <text x="92" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{s["n_words"]} words</text>')
+        lines.append(f'  <rect x="98" y="{yc - 5}" width="{bw1:.1f}" height="5.5" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <rect x="98" y="{yc + 1}" width="{bw2:.1f}" height="5" rx="1.5" fill="#dc2626"/>')
+        lines.append(f'  <text x="{98 + max(bw1, bw2) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:#1e293b">Cont {s["cont_m_pct"]:.1f}% vs Final {s["final_m_pct"]:.1f}%</text>')
+    mh = cb["length_matched_mh_all"]
+    ha = r542["groups"]["Herbal_A"]["length_matched_mh_all"]
+    lines.append(f'  <text x="40" y="255" class="val" style="font-size:6.4px;fill:#059669">MH OR={mh["mh_or_cont_over_final"]:.2f} (p={mh["cmh_p"]}, {cb["strata_cont_gt_final"]} strata) | Cont len r=+{cb["length_vs_m_spearman_continuing"]["r"]:.3f} | Herbal-A NULL (p={ha["cmh_p"]})</text>')
+
+    # Panel B (Bottom-Left): Exp543 Line-0 Words 1..end p/f Stripping & Own-Body Echo Null
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Line-0 Words 1..end p/f Stripping Audit (Exp543 — NULL)</text>')
+    cr = r543["collapse_rates"]
+    ec = r543["own_body_echo_w1plus"]
+    b_rows = [
+        ("L0 W0 p/f Collapse", cr["L0_W0_pf"]["attested_collapse_pct"], f'{cr["L0_W0_pf"]["attested_collapse_pct"]:.1f}% (n={cr["L0_W0_pf"]["n"]})', "#7c3aed"),
+        ("L0 W1+ p/f Collapse", cr["L0_W1plus_pf"]["attested_collapse_pct"], f'{cr["L0_W1plus_pf"]["attested_collapse_pct"]:.1f}% (n={cr["L0_W1plus_pf"]["n"]}) &lt; Control!', "#dc2626"),
+        ("Body k/t Control", cr["Body_kt_symmetric_control"]["attested_collapse_pct"], f'{cr["Body_kt_symmetric_control"]["attested_collapse_pct"]:.1f}% (n={cr["Body_kt_symmetric_control"]["n"]})', "#64748b"),
+        ("Own-Body Echo", ec["own_body_echo_pct"], f'{ec["own_body_echo_pct"]:.2f}% vs Peer {ec["same_folio_peer_echo_pct"]:.2f}% (perm p={ec["within_folio_perm_p_1000x"]})', "#d97706"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max((val / 80.0) * 125.0, 6.0), 125.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="154" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="456" class="val" style="font-size:6.4px;fill:#dc2626">Refutes naive "p/f = cosmetic hat over own-body words": p/f words are a distinct header lexicon!</text>')
+
+    # Panel C (Right): Exp544 Top-6 Framing Roots vs Paragraph Body Typology
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Line-0 Top-6 Framing Roots vs Body Typology (Exp544)</text>')
+    f_all = r544["ALL_CurrierB_Other"]["frame_top6_key"]
+    g_all = r544["ALL_CurrierB_Other"]["comparator_word0_gallows_key_exp320"]
+    f_q20 = r544["Q20_only"]["frame_top6_key"]
+    g_q20 = r544["Q20_only"]["comparator_word0_gallows_key_exp320"]
+    c_rows = [
+        ("ALL Top-6 Frame Cohesion", 1.0 - f_all["cohesion_perm_p_1000x"], f'JSD={f_all["within_label_body_jsd"]:.4f} vs null {f_all["null_mean_jsd"]:.4f} (p={f_all["cohesion_perm_p_1000x"]})', "#059669"),
+        ("ALL Top-6 Blind O-&gt;E", f_all["blind_odd_to_even_acc"], f'Acc={f_all["blind_odd_to_even_acc"]:.3f} (perm p={f_all["blind_acc_perm_p_500x"]}, n={f_all["n_even_classified"]})', "#2563eb"),
+        ("ALL Word-0 Gallows O-&gt;E", g_all["blind_odd_to_even_acc"], f'Acc={g_all["blind_odd_to_even_acc"]:.3f} (perm p={g_all["blind_acc_perm_p_500x"]} NULL — Exp320)', "#94a3b8"),
+        ("Q20 Top-6 Frame Cohesion", 1.0 - f_q20["cohesion_perm_p_1000x"], f'JSD={f_q20["within_label_body_jsd"]:.4f} (p={f_q20["cohesion_perm_p_1000x"]} borderline)', "#d97706"),
+        ("Q20 Word-0 Gallows", 1.0 - g_q20["cohesion_perm_p_1000x"], f'JSD={g_q20["within_label_body_jsd"]:.4f} (p={g_q20["cohesion_perm_p_1000x"]} NULL)', "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 122 + idx * 40
+        bw = min(max(rv * 110.0, 6.0), 110.0)
+        lines.append(f'  <text x="618" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="624" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{624 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">{txt}</text>')
+    lines.append('  <line x1="482" y1="336" x2="880" y2="336" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#0f172a">Honest Partial Verdict (Body Profile YES, Length NO):</text>')
+    lines.append(f'  <text x="482" y="384" class="axis" style="font-size:6.6px;fill:#059669">• Dominant Line-0 Top-6 root (pch/to/fch/pa/ted/tsh) weakly predicts body</text>')
+    lines.append('  <text x="482" y="401" class="axis" style="font-size:6.6px;fill:#059669">  root distribution (within-section p=0.001, blind O-&gt;E p=0.024, tiny delta).</text>')
+    lines.append(f'  <text x="482" y="423" class="axis" style="font-size:6.6px;fill:#dc2626">• Paragraph length is completely NULL (lines p={f_all["kruskal_lines_p"]}, tokens p={f_all["kruskal_tokens_p"]}).</text>')
+    lines.append('  <text x="482" y="445" class="axis" style="font-size:6.6px;fill:#1e293b">• Word-0 gallows fails blind O-&gt;E (p=0.407), replicating Exp320 null control.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.47.0 (Exp542-544): -m survives exact length matching (OR=1.78, p=0.0031); Line-0 p/f stripping is NULL (p=0.209); Top-6 frames weakly cohere body (p=0.001); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16284,6 +16366,9 @@ def generate_figures() -> list[Path]:
     r539 = json.loads((RESULTS_DIR / "exp539_line0_header_to_own_body_preview_and_exclusivity.json").read_text(encoding="utf-8"))
     r540 = json.loads((RESULTS_DIR / "exp540_line0_header_internal_slot_grammar_and_opening_roots.json").read_text(encoding="utf-8"))
     r541 = json.loads((RESULTS_DIR / "exp541_paragraph_closing_short_line_marker_and_truncation_test.json").read_text(encoding="utf-8"))
+    r542 = json.loads((RESULTS_DIR / "exp542_length_matched_continuing_vs_para_final_m_marker.json").read_text(encoding="utf-8"))
+    r543 = json.loads((RESULTS_DIR / "exp543_line0_words1plus_pf_stripping_vs_own_body.json").read_text(encoding="utf-8"))
+    r544 = json.loads((RESULTS_DIR / "exp544_line0_top6_framing_roots_vs_paragraph_typology.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16452,6 +16537,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig164_exp533_535_vertical_axis_substitutions_and_balneo_q20_grammar.svg", build_fig164_exp533_535(r533, r534, r535)),
         (FIGURES_DIR / "fig165_exp536_538_165fig_milestone_line0_dissection_zeroshot_and_macer_2d.svg", build_fig165_exp536_538(r536, r537, r538)),
         (FIGURES_DIR / "fig166_exp539_541_line0_preview_word0_removal_and_closing_marker.svg", build_fig166_exp539_541(r539, r540, r541)),
+        (FIGURES_DIR / "fig167_exp542_544_length_matched_m_pf_stripping_null_and_top6_typology.svg", build_fig167_exp542_544(r542, r543, r544)),
     ]
     written = []
     for path, content in outputs:

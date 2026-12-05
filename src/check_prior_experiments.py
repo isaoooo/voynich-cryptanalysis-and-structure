@@ -22,7 +22,7 @@ from collections import deque
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LEDGER_PATH = ROOT / "results" / "master_ledger_exp1_541.json"
+LEDGER_PATH = ROOT / "results" / "master_ledger.json"
 LINEAGE_PATH = ROOT / "results" / "experiment_lineage_graph.json"
 FDR_PATH = ROOT / "results" / "fdr_and_integrity_audit.json"
 
@@ -346,7 +346,7 @@ def _format_human(res: dict) -> str:
             lines.append(f"  - NULL {n['test_id']} (p = {n['raw_p']})")
         lines.append("")
     if res["top_matching_experiments"]:
-        lines.append(f"[TOP {len(res['top_matching_experiments'])} MATCHING EXPERIMENTS IN Exp1-Exp541]")
+        lines.append(f"[TOP {len(res['top_matching_experiments'])} MATCHING EXPERIMENTS IN Exp1-Exp{len(_load_ledger()['experiments'])}]")
         for x in res["top_matching_experiments"]:
             fig = f" [{x['figure']}]" if x["figure"] else ""
             lines.append(f"  * {x['exp_id']}{fig} [{x['status']}] (score={x['score']}): {x['headline']}")

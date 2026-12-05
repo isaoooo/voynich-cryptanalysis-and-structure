@@ -1,0 +1,130 @@
+{
+  "experiment": "Exp543",
+  "title": "Line-0 Words 1..end p/f Gallows Stripping vs Own-Body Echo",
+  "prior_check": [
+    "Exp22",
+    "Exp294",
+    "Exp447",
+    "Exp539",
+    "Exp540"
+  ],
+  "n_currierB_other_paragraphs": 485,
+  "collapse_rates": {
+    "L0_W0_pf": {
+      "n": 270,
+      "attested_collapse_pct": 60.74
+    },
+    "L0_W1plus_pf": {
+      "n": 793,
+      "attested_collapse_pct": 63.93
+    },
+    "Body_kt_symmetric_control": {
+      "n": 9803,
+      "attested_collapse_pct": 69.65
+    },
+    "w1plus_vs_control_fisher_or": 0.772,
+    "w1plus_vs_control_fisher_p": 0.0009,
+    "blind_odd_w1plus_pct": 67.99,
+    "blind_even_w1plus_pct": 59.74
+  },
+  "own_body_echo_w1plus": {
+    "n_paragraphs": 283,
+    "own_body_echo_pct": 16.26,
+    "same_folio_peer_echo_pct": 14.61,
+    "lift_ratio": 1.113,
+    "wilcoxon_p": 0.69194,
+    "within_folio_perm_p_1000x": 0.2088,
+    "odd_mean_diff": 0.017,
+    "even_mean_diff": 0.0158
+  },
+  "examples": [
+    {
+      "folio": "f1r",
+      "line0_word": "cphey",
+      "collapsed_bases_in_own_body": [
+        "chey",
+        "ckhey",
+        "cthey"
+      ]
+    },
+    {
+      "folio": "f31v",
+      "line0_word": "checfhy",
+      "collapsed_bases_in_own_body": [
+        "checkhy",
+        "checthy"
+      ]
+    },
+    {
+      "folio": "f40r",
+      "line0_word": "cfhdy",
+      "collapsed_bases_in_own_body": [
+        "chdy"
+      ]
+    },
+    {
+      "folio": "f43r",
+      "line0_word": "ypar",
+      "collapsed_bases_in_own_body": [
+        "ykar"
+      ]
+    },
+    {
+      "folio": "f43v",
+      "line0_word": "chepy",
+      "collapsed_bases_in_own_body": [
+        "cheky",
+        "chey"
+      ]
+    },
+    {
+      "folio": "f48v",
+      "line0_word": "fchedy",
+      "collapsed_bases_in_own_body": [
+        "chedy"
+      ]
+    },
+    {
+      "folio": "f57r",
+      "line0_word": "cheop",
+      "collapsed_bases_in_own_body": [
+        "cheo"
+      ]
+    },
+    {
+      "folio": "f58r",
+      "line0_word": "opy",
+      "collapsed_bases_in_own_body": [
+        "oty"
+      ]
+    },
+    {
+      "folio": "f58v",
+      "line0_word": "opaiin",
+      "collapsed_bases_in_own_body": [
+        "otaiin"
+      ]
+    },
+    {
+      "folio": "f58v",
+      "line0_word": "opaiin",
+      "collapsed_bases_in_own_body": [
+        "otaiin"
+      ]
+    },
+    {
+      "folio": "f65v",
+      "line0_word": "yfchey",
+      "collapsed_bases_in_own_body": [
+        "ytchey"
+      ]
+    },
+    {
+      "folio": "f66v",
+      "line0_word": "sheefy",
+      "collapsed_bases_in_own_body": [
+        "sheeky"
+      ]
+    }
+  ]
+}

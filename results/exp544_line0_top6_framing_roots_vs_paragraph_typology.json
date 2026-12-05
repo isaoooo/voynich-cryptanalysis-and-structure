@@ -1,0 +1,127 @@
+{
+  "experiment": "Exp544",
+  "title": "Line-0 Top-6 Framing Roots (Words 1..end) vs Paragraph Body Typology",
+  "prior_check": [
+    "Exp318",
+    "Exp320",
+    "Exp539",
+    "Exp540"
+  ],
+  "n_paragraphs": 485,
+  "body_vocab_size": 40,
+  "ALL_CurrierB_Other": {
+    "frame_top6_key": {
+      "n_paragraphs": 485,
+      "label_counts": {
+        "NONE": 231,
+        "pch": 136,
+        "to": 38,
+        "fch": 31,
+        "pa": 23,
+        "ted": 14,
+        "tsh": 12
+      },
+      "within_label_body_jsd": 0.19551,
+      "null_mean_jsd": 0.19704,
+      "cohesion_perm_p_1000x": 0.001,
+      "blind_odd_to_even_acc": 0.2284,
+      "blind_even_majority_baseline": 0.4784,
+      "blind_acc_perm_p_500x": 0.024,
+      "n_even_classified": 232,
+      "kruskal_lines_p": 0.49319,
+      "kruskal_tokens_p": 0.63102,
+      "mean_lines_by_label": {
+        "NONE": 5.58,
+        "fch": 5.68,
+        "pa": 6.09,
+        "pch": 5.9,
+        "to": 5.18,
+        "tsh": 4.58,
+        "ted": 4.43
+      }
+    },
+    "comparator_word0_gallows_key_exp320": {
+      "n_paragraphs": 485,
+      "label_counts": {
+        "p": 248,
+        "t": 110,
+        "k": 71,
+        "none": 34,
+        "f": 22
+      },
+      "within_label_body_jsd": 0.19722,
+      "null_mean_jsd": 0.19784,
+      "cohesion_perm_p_1000x": 0.03,
+      "blind_odd_to_even_acc": 0.2716,
+      "blind_even_majority_baseline": 0.5043,
+      "blind_acc_perm_p_500x": 0.4072,
+      "n_even_classified": 232,
+      "kruskal_lines_p": 0.77647,
+      "kruskal_tokens_p": 0.68619,
+      "mean_lines_by_label": {
+        "f": 5.55,
+        "none": 5.5,
+        "p": 5.64,
+        "k": 5.54,
+        "t": 5.65
+      }
+    }
+  },
+  "Q20_only": {
+    "frame_top6_key": {
+      "n_paragraphs": 231,
+      "label_counts": {
+        "NONE": 96,
+        "pch": 76,
+        "to": 23,
+        "fch": 12,
+        "ted": 11,
+        "pa": 10,
+        "tsh": 3
+      },
+      "within_label_body_jsd": 0.18902,
+      "null_mean_jsd": 0.18985,
+      "cohesion_perm_p_1000x": 0.0939,
+      "blind_odd_to_even_acc": 0.3438,
+      "blind_even_majority_baseline": 0.4688,
+      "blind_acc_perm_p_500x": 0.0778,
+      "n_even_classified": 96,
+      "kruskal_lines_p": 0.6329,
+      "kruskal_tokens_p": 0.33389,
+      "mean_lines_by_label": {
+        "NONE": 4.43,
+        "pch": 4.12,
+        "to": 4.04,
+        "pa": 4.7,
+        "fch": 3.5,
+        "ted": 4.18
+      }
+    },
+    "comparator_word0_gallows_key_exp320": {
+      "n_paragraphs": 231,
+      "label_counts": {
+        "p": 128,
+        "t": 44,
+        "k": 30,
+        "f": 15,
+        "none": 14
+      },
+      "within_label_body_jsd": 0.19107,
+      "null_mean_jsd": 0.1915,
+      "cohesion_perm_p_1000x": 0.1978,
+      "blind_odd_to_even_acc": 0.3364,
+      "blind_even_majority_baseline": 0.5327,
+      "blind_acc_perm_p_500x": 0.022,
+      "n_even_classified": 107,
+      "kruskal_lines_p": 0.66742,
+      "kruskal_tokens_p": 0.57109,
+      "mean_lines_by_label": {
+        "p": 4.1,
+        "none": 5.71,
+        "k": 4.47,
+        "t": 3.89,
+        "f": 4.33
+      }
+    }
+  }
+}

@@ -490,6 +490,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r539 = load("exp539_line0_header_to_own_body_preview_and_exclusivity.json")
     r540 = load("exp540_line0_header_internal_slot_grammar_and_opening_roots.json")
     r541 = load("exp541_paragraph_closing_short_line_marker_and_truncation_test.json")
+    r542 = load("exp542_length_matched_continuing_vs_para_final_m_marker.json")
+    r543 = load("exp543_line0_words1plus_pf_stripping_vs_own_body.json")
+    r544 = load("exp544_line0_top6_framing_roots_vs_paragraph_typology.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1373,6 +1376,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp540_word0_removed_balneo_q20_vertical_spearman", "positive_claim", float(r540["word0_removal_vertical_correlation_test"]["no_line0_word0_p"])),
         ("exp541_para_final_vs_body_line_final_m_drop_chi2", "positive_claim", float(r541["para_final_vs_body_line_final_word"]["candidate_endings"]["-m"]["p_value"])),
         ("exp541_para_final_ending_odd_even_replication_spearman", "positive_claim", float(r541["para_final_vs_body_line_final_word"]["odd_to_even_ending_enrichment_p"])),
+        ("exp542_length_matched_continuing_vs_para_final_m_cmh", "positive_claim", float(r542["groups"]["CurrierB_Other"]["length_matched_mh_all"]["cmh_p"])),
+        ("exp542_continuing_line_len_vs_m_spearman", "positive_claim", float(r542["groups"]["CurrierB_Other"]["length_vs_m_spearman_continuing"]["p"])),
+        ("exp542_herbalA_length_matched_m_null_check", "null_result", float(r542["groups"]["Herbal_A"]["length_matched_mh_all"]["cmh_p"])),
+        ("exp543_line0_w1plus_pf_own_body_echo_null_check", "null_result", float(r543["own_body_echo_w1plus"]["within_folio_perm_p_1000x"])),
+        ("exp544_line0_top6_framing_body_cohesion_perm", "positive_claim", float(r544["ALL_CurrierB_Other"]["frame_top6_key"]["cohesion_perm_p_1000x"])),
+        ("exp544_line0_top6_framing_blind_odd_even_perm", "positive_claim", float(r544["ALL_CurrierB_Other"]["frame_top6_key"]["blind_acc_perm_p_500x"])),
+        ("exp544_line0_top6_framing_para_len_null_check", "null_result", float(r544["ALL_CurrierB_Other"]["frame_top6_key"]["kruskal_lines_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

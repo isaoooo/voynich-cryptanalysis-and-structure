@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 167: Length-Matched Continuing -m Marker (Exp542), Line-0 p/f Stripping Null (Exp543) &amp; Top-6 Framing Root Body Typology (Exp544)">
+  <title>Figure 167: Length-Matched Continuing -m Marker (Exp542), Line-0 p/f Stripping Null (Exp543) &amp; Top-6 Framing Root Body Typology (Exp544)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 167 — Length-Matched -m Marker (Exp542), Line-0 p/f Stripping Null (Exp543) &amp; Top-6 Framing Typology (Exp544)</text>
+  <text x="28" y="51" class="note">Exact word-count matching confirms -m marks continuing line-ends (MH OR=1.78, p=0.0031); Line-0 p/f stripping is NULL for own-body echo (p=0.209); Top-6 frames weakly cohere body (p=0.001).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exact Length-Matched -m Rate in Currier-B (Exp542)</text>
+  <text x="92" y="114" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">5 words</text>
+  <rect x="98" y="105" width="69.1" height="5.5" rx="1.5" fill="#2563eb"/>
+  <rect x="98" y="111" width="23.9" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="172.1" y="114" class="val" style="font-size:6.0px;fill:#1e293b">Cont 14.3% vs Final 4.9%</text>
+  <text x="92" y="133" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">6 words</text>
+  <rect x="98" y="124" width="45.1" height="5.5" rx="1.5" fill="#2563eb"/>
+  <rect x="98" y="130" width="32.2" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="148.1" y="133" class="val" style="font-size:6.0px;fill:#1e293b">Cont 9.3% vs Final 6.7%</text>
+  <text x="92" y="152" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">7 words</text>
+  <rect x="98" y="143" width="86.1" height="5.5" rx="1.5" fill="#2563eb"/>
+  <rect x="98" y="149" width="47.7" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="189.1" y="152" class="val" style="font-size:6.0px;fill:#1e293b">Cont 17.8% vs Final 9.9%</text>
+  <text x="92" y="171" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">8 words</text>
+  <rect x="98" y="162" width="60.7" height="5.5" rx="1.5" fill="#2563eb"/>
+  <rect x="98" y="168" width="28.9" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="163.7" y="171" class="val" style="font-size:6.0px;fill:#1e293b">Cont 12.6% vs Final 6.0%</text>
+  <text x="92" y="190" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">9 words</text>
+  <rect x="98" y="181" width="87.0" height="5.5" rx="1.5" fill="#2563eb"/>
+  <rect x="98" y="187" width="40.3" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="190.0" y="190" class="val" style="font-size:6.0px;fill:#1e293b">Cont 18.0% vs Final 8.3%</text>
+  <text x="92" y="209" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">10 words</text>
+  <rect x="98" y="200" width="94.5" height="5.5" rx="1.5" fill="#2563eb"/>
+  <rect x="98" y="206" width="63.6" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="197.5" y="209" class="val" style="font-size:6.0px;fill:#1e293b">Cont 19.6% vs Final 13.2%</text>
+  <text x="92" y="228" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">11 words</text>
+  <rect x="98" y="219" width="109.2" height="5.5" rx="1.5" fill="#2563eb"/>
+  <rect x="98" y="225" width="69.1" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="212.2" y="228" class="val" style="font-size:6.0px;fill:#1e293b">Cont 22.6% vs Final 14.3%</text>
+  <text x="40" y="255" class="val" style="font-size:6.4px;fill:#059669">MH OR=1.78 (p=0.00307, 7/9 strata) | Cont len r=+0.944 | Herbal-A NULL (p=0.0779)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Line-0 Words 1..end p/f Stripping Audit (Exp543 — NULL)</text>
+  <text x="148" y="330" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">L0 W0 p/f Collapse</text>
+  <rect x="154" y="321" width="94.9" height="8" rx="2" fill="#7c3aed"/>
+  <text x="253.9" y="330" class="val" style="font-size:6.1px;fill:#7c3aed">60.7% (n=270)</text>
+  <text x="148" y="357" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">L0 W1+ p/f Collapse</text>
+  <rect x="154" y="348" width="99.9" height="8" rx="2" fill="#dc2626"/>
+  <text x="258.9" y="357" class="val" style="font-size:6.1px;fill:#dc2626">63.9% (n=793) &lt; Control!</text>
+  <text x="148" y="384" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Body k/t Control</text>
+  <rect x="154" y="375" width="108.8" height="8" rx="2" fill="#64748b"/>
+  <text x="267.8" y="384" class="val" style="font-size:6.1px;fill:#64748b">69.7% (n=9803)</text>
+  <text x="148" y="411" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Own-Body Echo</text>
+  <rect x="154" y="402" width="25.4" height="8" rx="2" fill="#d97706"/>
+  <text x="184.4" y="411" class="val" style="font-size:6.1px;fill:#d97706">16.26% vs Peer 14.61% (perm p=0.2088)</text>
+  <text x="40" y="456" class="val" style="font-size:6.4px;fill:#dc2626">Refutes naive "p/f = cosmetic hat over own-body words": p/f words are a distinct header lexicon!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Line-0 Top-6 Framing Roots vs Body Typology (Exp544)</text>
+  <text x="618" y="126" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">ALL Top-6 Frame Cohesion</text>
+  <rect x="624" y="117" width="109.9" height="8" rx="2" fill="#059669"/>
+  <text x="738.9" y="126" class="val" style="font-size:6.0px;fill:#059669">JSD=0.1955 vs null 0.1970 (p=0.001)</text>
+  <text x="618" y="166" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">ALL Top-6 Blind O-&gt;E</text>
+  <rect x="624" y="157" width="25.1" height="8" rx="2" fill="#2563eb"/>
+  <text x="654.1" y="166" class="val" style="font-size:6.0px;fill:#2563eb">Acc=0.228 (perm p=0.024, n=232)</text>
+  <text x="618" y="206" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">ALL Word-0 Gallows O-&gt;E</text>
+  <rect x="624" y="197" width="29.9" height="8" rx="2" fill="#94a3b8"/>
+  <text x="658.9" y="206" class="val" style="font-size:6.0px;fill:#94a3b8">Acc=0.272 (perm p=0.4072 NULL — Exp320)</text>
+  <text x="618" y="246" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Q20 Top-6 Frame Cohesion</text>
+  <rect x="624" y="237" width="99.7" height="8" rx="2" fill="#d97706"/>
+  <text x="728.7" y="246" class="val" style="font-size:6.0px;fill:#d97706">JSD=0.1890 (p=0.0939 borderline)</text>
+  <text x="618" y="286" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Q20 Word-0 Gallows</text>
+  <rect x="624" y="277" width="88.2" height="8" rx="2" fill="#dc2626"/>
+  <text x="717.2" y="286" class="val" style="font-size:6.0px;fill:#dc2626">JSD=0.1911 (p=0.1978 NULL)</text>
+  <line x1="482" y1="336" x2="880" y2="336" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#0f172a">Honest Partial Verdict (Body Profile YES, Length NO):</text>
+  <text x="482" y="384" class="axis" style="font-size:6.6px;fill:#059669">• Dominant Line-0 Top-6 root (pch/to/fch/pa/ted/tsh) weakly predicts body</text>
+  <text x="482" y="401" class="axis" style="font-size:6.6px;fill:#059669">  root distribution (within-section p=0.001, blind O-&gt;E p=0.024, tiny delta).</text>
+  <text x="482" y="423" class="axis" style="font-size:6.6px;fill:#dc2626">• Paragraph length is completely NULL (lines p=0.49319, tokens p=0.63102).</text>
+  <text x="482" y="445" class="axis" style="font-size:6.6px;fill:#1e293b">• Word-0 gallows fails blind O-&gt;E (p=0.407), replicating Exp320 null control.</text>
+  <text x="28" y="498" class="note">v15.47.0 (Exp542-544): -m survives exact length matching (OR=1.78, p=0.0031); Line-0 p/f stripping is NULL (p=0.209); Top-6 frames weakly cohere body (p=0.001); 0 plaintext.</text>
+</svg>

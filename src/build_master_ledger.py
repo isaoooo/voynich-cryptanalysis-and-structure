@@ -15,7 +15,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT_JSON = ROOT / "results" / "master_ledger_exp1_541.json"
+OUT_JSON = ROOT / "results" / "master_ledger.json"
 OUT_MD = ROOT / "docs" / "MASTER_LEDGER_JA.md"
 
 UNSOLVED_DECIPHERMENT_WALLS = [
@@ -125,8 +125,8 @@ CURATED_CLAIMS = [
         "theme": "B_Line_Structure",
         "status": "ESTABLISHED",
         "keywords": ["-m", "m", "-am", "line-final", "wlast", "ending", "margin", "short line", "continuing", "closing", "-edy", "-in", "-y", "g"],
-        "exps": ["Exp30", "Exp48", "Exp65", "Exp71", "Exp121", "Exp469", "Exp470", "Exp541"],
-        "summary_ja": "【-m の全事実の統合】①行の途中では約1%台だが、行の最終語（L-1）で不連続に急増する（17.0%, Exp30B）。②段落最終の短い行（3〜5語）でも直前語0.68%→最終語8.84%へ跳ねる（Exp48A）。③ただしスキャン画像測定で「物理的な右端余白の狭さ・文字詰め」は完全無関係と証明済み（p=0.898, 余白>=35%でも13.1%出現, Exp65A）。④行内部の-m/-gの直後で位置リセットは起きない（p=0.957, Exp121B）。⑤L-1の一発語から-m/-gを剥がすと66.0%が本文の既知語根に戻る（Exp470）。⑥【最新Exp541】次の行へ続く本文行末（20.4%）と段落終わりの最終語（8.7%）を直接比べると段落終わりで2.4倍激減し、代わりに-edy(1.86x)・-in(1.71x)・-yが増える＝-mは物理余白でも段落末でもなく「次の行へ続く行末（継続行末）」に強く偏る記号。",
+        "exps": ["Exp30", "Exp48", "Exp65", "Exp71", "Exp121", "Exp469", "Exp470", "Exp541", "Exp542"],
+        "summary_ja": "【-m の全事実の統合】①行の途中では約1%台だが、行の最終語（L-1）で不連続に急増する（17.0%, Exp30B）。②段落最終の短い行（3〜5語）でも直前語0.68%→最終語8.84%へ跳ねる（Exp48A）。③ただしスキャン画像測定で「物理的な右端余白の狭さ・文字詰め」は完全無関係と証明済み（p=0.898, 余白>=35%でも13.1%出現, Exp65A）。④行内部の-m/-gの直後で位置リセットは起きない（p=0.957, Exp121B）。⑤L-1の一発語から-m/-gを剥がすと66.0%が本文の既知語根に戻る（Exp470）。⑥【Exp541・Exp542で完全決着】次の行へ続く本文行末（20.4%）と段落終わりの最終語（8.7%）を比べると段落終わりで2.4倍激減し、さらに3〜14語の1語単位で長さを厳密に揃えても継続行末の方が1.78倍多い（MH OR=1.78, CMH p=0.00307, 7/9層; 継続行は長さ相関r=+0.944、段落末はp=0.500無相関; 薬草A不発p=0.078）＝-mは物理余白でも行の長さでもなく、Currier B特有の「次の行へ続く行末（継続行末）」の合図。",
     },
     {
         "id": "B_EST_03",
@@ -151,16 +151,16 @@ CURATED_CLAIMS = [
         "theme": "C_Paragraph_Structure",
         "status": "ESTABLISHED",
         "keywords": ["line 0", "p0", "header", "gallows", "p/f", "pf", "fch", "pch", "pa", "tsh", "ted", "to", "qo", "word 0", "drop-cap", "preview", "balneo", "q20", "herbal_b", "other_prose", "vertical", "flowchart"],
-        "exps": ["Exp22", "Exp350", "Exp352", "Exp444", "Exp447", "Exp458", "Exp464", "Exp532", "Exp533", "Exp535", "Exp536", "Exp537", "Exp538", "Exp539", "Exp540"],
-        "summary_ja": "【1行目・段落構造の全貌】①段落の縦軸と1行内の横語順は互いに直交（独立, r=-0.111, Exp533 / ラテン語Macerでも+0.012, Exp538）。②Currier B系全体（Balneo↔Q20 r=+0.551, 他散文ゼロショット +0.584, Herbal-B +0.339）で縦の語根位置が共通するが、1行目（Line 0）を除くと2行目以降は完全に均一・無勾配へ崩壊する（r=+0.052 NULL, Exp536）。③【重要！】Word 0（最初の1語）だけを消しても相関（r=+0.514, p=0.0007）と2語目以降のp/f装飾文字（17.3倍）・Top-6見出し語根（8.2倍）がそのまま残る＝『最初の1語だけの飾り文字』ではなく1行まるごと見出し専用モード（Exp540）。④その1行目は同じページの他段落より「自分の段落の本文」を予告し（p=3.7e-8; Q20 p=1.1e-8）、見出し枠6語（本文再登場13.1%）と主題予告62語（再登場57.3%）が混在する（Exp539）。⑤なお左余白w0の時計回り接頭辞フローチャート（o->qo->ch->o）は全5散文セクション中5セクションすべてで成立（66.96%, p=1.7e-7, Exp464）。一方Herbal-AにはB系共通の段落縦勾配がなく（r=+0.033〜+0.211 NULL, Exp535/537/539）、Herbal-AではP0_w0のp/f剥がしで35.4%〜44.7%が既知語幹に戻る（Exp22/447）。",
+        "exps": ["Exp22", "Exp350", "Exp352", "Exp444", "Exp447", "Exp458", "Exp464", "Exp532", "Exp533", "Exp535", "Exp536", "Exp537", "Exp538", "Exp539", "Exp540", "Exp544"],
+        "summary_ja": "【1行目・段落構造の全貌】①段落の縦軸と1行内の横語順は互いに直交（独立, r=-0.111, Exp533 / ラテン語Macerでも+0.012, Exp538）。②Currier B系全体（Balneo↔Q20 r=+0.551, 他散文ゼロショット +0.584, Herbal-B +0.339）で縦の語根位置が共通するが、1行目（Line 0）を除くと2行目以降は完全に均一・無勾配へ崩壊する（r=+0.052 NULL, Exp536）。③【重要！】Word 0（最初の1語）だけを消しても相関（r=+0.514, p=0.0007）と2語目以降のp/f装飾文字（17.3倍）・Top-6見出し語根（8.2倍）がそのまま残る＝『最初の1語だけの飾り文字』ではなく1行まるごと見出し専用モード（Exp540）。④その1行目は同じページの他段落より「自分の段落の本文」を予告し（p=3.7e-8; Q20 p=1.1e-8）、見出し枠6語（本文再登場13.1%）と主題予告62語（再登場57.3%）が混在し（Exp539）、見出し6大枠組み語根は本文語彙プロファイルを微小ながら有意にまとめる（同章内p=0.001, 盲検p=0.024; ただし段落長には無関係p=0.493, Exp544）。⑤なお左余白w0の時計回り接頭辞フローチャート（o->qo->ch->o）は全5散文セクション中5セクションすべてで成立（66.96%, p=1.7e-7, Exp464）。一方Herbal-AにはB系共通の段落縦勾配がなく（r=+0.033〜+0.211 NULL, Exp535/537/539）、Herbal-AではP0_w0のp/f剥がしで35.4%〜44.7%が既知語幹に戻る（Exp22/447）。",
     },
     {
         "id": "C_FAL_01",
         "theme": "C_Paragraph_Structure",
         "status": "FALSIFIED",
-        "keywords": ["line 0", "boilerplate", "drop-cap", "q20 recipe steps", "vertical gradient inside body", "fatigue", "archetype", "gallows"],
-        "exps": ["Exp30", "Exp52", "Exp158", "Exp320", "Exp350", "Exp465", "Exp527", "Exp536", "Exp540"],
-        "summary_ja": "【否定済み】①ページ上から下への語彙変化が書記の疲労・筆跡劣化だという説（Exp52/465: 疑問符や順守率は上下で不変; Exp30でLine1除外後は弱化）、②Currier B段落が「手順1→2→3」と本文内部まで連続変化しているという説（Exp536: 1行目除去でr=+0.052完全消滅）、③1行目の特徴が最初の1語だけの装飾（ドロップキャップ）に過ぎないという説（Exp540: Words 1..endでも17.3xで反証）、④Q20の段落最初の1語の飾り文字（p/f/k/t）がレシピ3類型を分けるという説（Exp320: chi2 p=0.616で不発）、⑤Q20の段落内で特定材料がそのまま反復されるという前提（Exp350/352: 表面語反復はわずかでラテン料理書Apiciusより遥かに小さい; 純68語根ならLine0→Body予告が出るのがExp539の発見）。",
+        "keywords": ["line 0", "boilerplate", "drop-cap", "q20 recipe steps", "vertical gradient inside body", "fatigue", "archetype", "gallows", "pf strip", "cosmetic wrapper"],
+        "exps": ["Exp30", "Exp52", "Exp158", "Exp320", "Exp350", "Exp465", "Exp527", "Exp536", "Exp540", "Exp543"],
+        "summary_ja": "【否定済み】①ページ上から下への語彙変化が書記の疲労・筆跡劣化だという説（Exp52/465: 疑問符や順守率は上下で不変; Exp30でLine1除外後は弱化）、②Currier B段落が「手順1→2→3」と本文内部まで連続変化しているという説（Exp536: 1行目除去でr=+0.052完全消滅）、③1行目の特徴が最初の1語だけの装飾（ドロップキャップ）に過ぎないという説（Exp540: Words 1..endでも17.3xで反証）、④Q20の段落最初の1語の飾り文字（p/f/k/t）がレシピ3類型を分けるという説（Exp320: chi2 p=0.616, Exp544盲検p=0.407で不発）、⑤Q20の段落内で特定材料がそのまま反復されるという前提（Exp350/352: 表面語反復はわずかでラテン料理書Apiciusより遥かに小さい; 純68語根ならLine0→Body予告が出るのがExp539の発見）、⑥【最新Exp543】1行目2語目以降のp/f単語が「自分の本文単語にp/f帽子をかぶせただけの着せ替え」という説（崩壊率63.9%<本文k/t対照69.7%, 自段落本文エコーp=0.209 NULLで反証＝見出し専用の別語彙）。",
     },
 
     # --- Theme D: Word Internal Structure (Affixes, 68 Pure Roots, Substitutions) ---
@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Exact_Line0_Header_Content_vs_Gallery",
-        "title_ja": "疑問1：Line 0（1行目見出しモード）に含まれる p/f 付き単語は、装飾を外すと本文の普通単語に一致するのか？",
-        "why_new_ja": "Exp22とExp447は段落最初の1語（Word 0）だけ・主にHerbal-Aで調べたが、Exp540でCurrier B系ではLine 0の「2語目以降（Words 1..end）」にもp/f（17.3倍）とTop-6見出し語根（8.2倍）が満遍なく広がっていると判明した。2語目以降のp/f単語の正体は未検証。",
+        "id": "Q1_Line0_NonPF_Topic_Preview_Words",
+        "title_ja": "疑問1：Exp543でp/f単語が「着せ替え」ではないと否定された今、Line 0 の「非p/fの通常語根」のうち具体的にどの語根が自分の本文を最も強く予告し、他章（薬学ラベルLf等）とどう繋がるか？（W4）",
+        "why_new_ja": "Exp539は全68純語根合算での自段落予告（p=3.7e-8）を示し、Exp543はp/f単語がその担い手ではない（p=0.209 NULL）と切り分けた。残る『非p/f見出し語根』の個別予告力ランキングと薬学Lfラベルとの交差は未検証。",
     },
     {
-        "id": "Q2_Continuing_LineEnd_m_vs_Length",
-        "title_ja": "疑問2：-m/-am は「行の語数（長さ）」のせいで増えるのか、「まだ次の行へ続く（非段落末）」こと自体が原因か？",
-        "why_new_ja": "Exp30B・Exp48A・Exp65A・Exp541をすべて踏まえた厳密統制として、「同じ短い語数・中程度の語数の行」どうしで『継続行末』と『段落末』を比較した検定がまだない。これを行えば -m の機能定義が完全確定する。",
+        "id": "Q2_Continuing_m_Trigger_Inside_Line",
+        "title_ja": "疑問2：Exp542で長さを揃えても `-m` が継続行末で1.78倍多く、しかも継続行の長さに応じて直線的に増える（r=+0.944）と確定したが、同じ語数の継続行の中で「-m で終わる行」と「-y/-l/-r で終わる行」は行内テンプレートや次行の冒頭語が違うのか？（W4/W2）",
+        "why_new_ja": "Exp13は改行跨ぎの直前語末→次行頭の文字ドミノが0%へリセットすることを示したが、行末-mの有無が『次の行の純68語根・テンプレート種類』や『その行自身の構造』と連動するかは未検証。",
     },
     {
-        "id": "Q3_Top6_Framing_Roots_Typology",
-        "title_ja": "疑問3：Line 0 見出し専用6大語根（fch/pch/pa/tsh/ted/to）と左頭15ブロックは、各段落の「ジャンル・対象」を分類しているのか？",
-        "why_new_ja": "Exp539はこれら6語根が本文に13.1%しか出ない「枠組み語」だと示したが、これらの種類によってその段落の長さ・本文語彙・星印の色/種類などが実際に分かれるかは未検証（W4に直結）。",
+        "id": "Q3_Within_Folio_Card_Diversity_5_705_Bits",
+        "title_ja": "疑問3：同一ページ内に残る5.705ビット/語の正体（同じページ内の複数段落・1行カード同士で何が入れ替わり、どの純68語根が独立情報チャネルを担っているか）（W1/W2）",
+        "why_new_ja": "W1/W2の本丸。Exp530/531/534の近接1行カード置換を段落レベル・ページ内対比へ拡張し、段落ごとに切り替わる『主題語根』と全段落共通の『定型操作語根』を情報量ベースで分離する検証が未実施。",
     },
     {
-        "id": "Q4_Within_Folio_Card_Diversity_5_705_Bits",
-        "title_ja": "疑問4：同一ページ内に残る5.705ビット/語の正体（1行カード同士が何を伝え分けており、どう68純語根が組み合わさるか）",
-        "why_new_ja": "W1/W2の本丸。同じページ・同じセクション内で1行カード間や段落間で何が入れ替わっているのか（Exp531/534の類義語vsトピック対比の一般化）が未解明。",
+        "id": "Q4_External_Bilingual_Crib_Bridge",
+        "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
+        "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーと非p/f主題語根の厳密な照合枠組みが必要。",
     },
 ]
 
@@ -365,6 +365,8 @@ EXPLICIT_STATUS = {
     523: ("null", "Macer<->Apicius exact top-25 QAP role agreement null (12/25, p=0.362)"),
     524: ("null", "68 pure roots discrete Even-folio family islands null (p=0.293; smooth continuum)"),
     528: ("null", "Herbal-A P0 pure-68 roots vs 16D botanical visuals 0/80 BH-FDR null"),
+    543: ("refuted", "Line-0 Words 1..end p/f stripping collapses less than body k/t control (63.9% vs 69.7%) and yields null own-body echo (p=0.209), refuting cosmetic-wrapper hypothesis"),
+    544: ("partial", "Dominant Line-0 Top-6 framing root weakly coheres body root profiles (p=0.001, blind p=0.024) but is null for paragraph length (p=0.493) and Q20-only (p=0.094)"),
 }
 
 
@@ -470,8 +472,14 @@ def build_ledger() -> dict:
             })
 
     fig_map = _extract_fig_map()
+    exp_nums = sorted(
+        int(m.group(1))
+        for p in ROOT.glob("src/exp*_*.py")
+        if (m := re.match(r"exp(\d+)_", p.name))
+    )
+    max_exp = exp_nums[-1] if exp_nums else 544
     exp_records = []
-    for n in range(1, 542):
+    for n in range(1, max_exp + 1):
         sp = sorted(ROOT.glob(f"src/exp{n}_*.py"))[0]
         jp = sorted(ROOT.glob(f"results/exp{n}_*.json"))[0]
         src_txt = sp.read_text(encoding="utf-8", errors="ignore")
@@ -509,7 +517,7 @@ def build_ledger() -> dict:
         })
 
     ledger = {
-        "version": "15.46.0",
+        "version": "15.47.0",
         "n_experiments_indexed": len(exp_records),
         "historical_plaintext_words_claimed": 0,
         "unsolved_decipherment_walls": UNSOLVED_DECIPHERMENT_WALLS,
@@ -520,11 +528,12 @@ def build_ledger() -> dict:
     OUT_JSON.write_text(json.dumps(ledger, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # Build Plain-Japanese Markdown Master Ledger
+    n_tot = len(exp_records)
     lines = [
-        "# ヴォイニッチ手稿 全541実験・確定済み／否定済みマスター台帳（`Exp1`–`Exp541`）",
+        f"# ヴォイニッチ手稿 全{n_tot}実験・確定済み／否定済みマスター台帳（`Exp1`–`Exp{n_tot}`）",
         "",
-        f"> **作成目的**：実験数が **{len(exp_records)}件** を超えた現在、「過去のどの実験で何が確定し、何が否定されたか」を毎回の提案・解釈の前に自動照合し、重複・見落とし・過去実験との矛盾をゼロにするための公式マスター台帳です。",
-        "> **自動照合ツール**：新実験を提案・設計する際は必ず [`src/check_prior_experiments.py`](../src/check_prior_experiments.py) を実行して本書および全541件と突き合わせます。",
+        f"> **作成目的**：実験数が **{n_tot}件** を超えた現在、「過去のどの実験で何が確定し、何が否定されたか」を毎回の提案・解釈の前に自動照合し、重複・見落とし・過去実験との矛盾をゼロにするための公式マスター台帳です。",
+        f"> **自動照合ツール**：新実験を提案・設計する際は必ず [`src/check_prior_experiments.py`](../src/check_prior_experiments.py) を実行して本書および全{n_tot}件と突き合わせます。",
         "> **現在の到達点**：歴史的に証明できた平文単語数 **`0語`**（構造と文法は精密に解明、意味の解読はまだ未達成）。",
         "",
         "---",
@@ -576,7 +585,7 @@ def build_ledger() -> dict:
 
     lines.append("---")
     lines.append("")
-    lines.append("## 4. 全541実験・主テーマ＆ステータス集計（重複なし合計541件）")
+    lines.append(f"## 4. 全{n_tot}実験・主テーマ＆ステータス集計（重複なし合計{n_tot}件）")
     lines.append("")
     prim_counts: dict[str, list[int]] = {tk: [] for tk, _ in theme_titles}
     stat_counts: dict[str, int] = {"supported": 0, "refuted": 0, "partial": 0, "null": 0}
@@ -591,14 +600,14 @@ def build_ledger() -> dict:
         lines.append(f"| {ttitle} | {len(nums)} | {sample} |")
     lines.append("")
     lines.append(
-        f"**ステータス内訳（全541件）**："
+        f"**ステータス内訳（全{n_tot}件）**："
         f"緑・確定/生存 (`supported`): **{stat_counts['supported']}件** ／ "
         f"赤・反証/棄却 (`refuted`): **{stat_counts['refuted']}件** ／ "
         f"黄・部分的/継続 (`partial`): **{stat_counts['partial']}件** ／ "
         f"灰・偶然レベル (`null`): **{stat_counts['null']}件**"
     )
     lines.append("")
-    lines.append(f"*全{len(exp_records)}件（`Exp1`–`Exp{len(exp_records)}`）の完全機械可読インデックスは [`results/master_ledger_exp1_541.json`](../results/master_ledger_exp1_541.json) に収録し、`src/check_prior_experiments.py` によって毎回自動照合されます。*")
+    lines.append(f"*全{n_tot}件（`Exp1`–`Exp{n_tot}`）の完全機械可読インデックスは [`results/master_ledger.json`](../results/master_ledger.json) に収録し、`src/check_prior_experiments.py` によって毎回自動照合されます。*")
     lines.append("")
 
     OUT_MD.write_text("\n".join(lines), encoding="utf-8")
