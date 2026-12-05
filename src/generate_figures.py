@@ -15836,6 +15836,87 @@ def build_fig167_exp542_544(r542: dict, r543: dict, r544: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig168_exp545_547(r545: dict, r546: dict, r547: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 168: Line-0 Non-p/f vs p/f Preview Dissociation (Exp545), Length-Matched -m Interior & Next-Line Coupling (Exp546) & Within-Folio Paragraph Dispersion Null (Exp547)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 168 — Non-p/f Preview (Exp545), -m Interior &amp; Next-Line Coupling (Exp546) &amp; Within-Folio Dispersion Null (Exp547)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Line-0 preview lives 100% in non-p/f words (p=3.9e-7 vs p/f NULL p=0.596); -m lines shift interior roots (p=0.008) &amp; next-line w0 prefix (p=0.004); fixed para-switching rank NULL (p=0.833).</text>'
+    )
+
+    # Panel A (Top-Left): Exp545 Non-p/f vs p/f Line-0 Preview
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Line-0 Non-p/f vs p/f Own-Body Preview (Exp545)</text>')
+    sp = r545["line0_pf_vs_nonpf_preview"]
+    a_rows = [
+        ("Non-p/f Line 0", sp["non_pf_line0"], "#059669"),
+        ("Non-p/f (No Top6)", sp["non_pf_excl_top6"], "#2563eb"),
+        ("p/f-only Line 0", sp["pf_only_line0"], "#dc2626"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yc = 118 + idx * 34
+        bw1 = min(max((d["own_body_cos"] / 0.45) * 125.0, 5.0), 125.0)
+        bw2 = min(max((d["same_folio_peer_cos"] / 0.45) * 125.0, 5.0), 125.0)
+        lines.append(f'  <text x="142" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yc - 6}" width="{bw1:.1f}" height="6" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="148" y="{yc + 1}" width="{bw2:.1f}" height="5" rx="1.5" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{148 + max(bw1, bw2) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">+{d["delta"]:.4f} (p={d["wilcoxon_p"]})</text>')
+    dl = r545["preview_lift_vs_diagram_labels"]
+    oe45 = r545["per_root_preview_odd_even_replication"]
+    lines.append(f'  <text x="40" y="232" class="axis" style="font-size:6.4px;fill:#1e293b">• Per-root Odd-&gt;Even rank: r={oe45["spearman_r"]:+.3f} (p={oe45["p_value"]} NULL)</text>')
+    lines.append(f'  <text x="40" y="252" class="axis" style="font-size:6.4px;fill:#1e293b">• Preview vs Pharma Lf labels: r={dl["vs_pharma_lf_spearman_r"]:+.3f} (p={dl["vs_pharma_lf_p"]} NULL)</text>')
+
+    # Panel B (Bottom-Left): Exp546 -m vs Non-m Interior & Next-Line Coupling
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Length-Matched -m Line &amp; Next-Line Coupling (Exp546)</text>')
+    ia = r546["interior_root_anatomy_excl_final_word"]
+    nc = r546["next_line_coupling"]
+    b_rows = [
+        ("Interior Roots JSD", 1.0 - ia["length_stratified_perm_p_500x"], f'JSD={ia["jsd_bits"]:.4f}b (perm p={ia["length_stratified_perm_p_500x"]})', "#059669"),
+        ("Interior Blind O-&gt;E", ia["blind_odd_even_root_lor_r"], f'r={ia["blind_odd_even_root_lor_r"]:+.3f} (p={ia["blind_odd_even_root_lor_p"]})', "#2563eb"),
+        ("Next-Line w0 Prefix", 1.0 - nc["next_w0_prefix_perm_p_500x"], f'JSD={nc["next_w0_prefix_jsd_bits"]:.4f}b (perm p={nc["next_w0_prefix_perm_p_500x"]})', "#7c3aed"),
+        ("Next-Line Penult OR", nc["m_followed_by_para_final_pct"] / 100.0, f'{nc["m_followed_by_para_final_pct"]:.1f}% vs {nc["nonm_followed_by_para_final_pct"]:.1f}% (p={nc["penultimate_fisher_p"]})', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max(rv * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="146" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="152" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{152 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">{txt}</text>')
+    lines.append(f'  <text x="40" y="456" class="val" style="font-size:6.4px;fill:#059669">-m lines differ internally (O-&gt;E r=+0.356) AND couple to next line w0 prefix (p=0.004)!</text>')
+
+    # Panel C (Right): Exp547 Within-Folio Paragraph-to-Paragraph Dispersion (Body Only)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Within-Folio Paragraph Dispersion of 68 Roots (Exp547)</text>')
+    top6_d = r547["top10_paragraph_switching_topic_roots"][:6]
+    for idx, row in enumerate(top6_d):
+        yc = 120 + idx * 28
+        bw = min(max((row["within_folio_para_dispersion"] / 2.0) * 140.0, 8.0), 140.0)
+        lines.append(f'  <text x="530" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{row["root"]}</text>')
+        lines.append(f'  <rect x="536" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{536 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px;fill:#1e293b">disp={row["within_folio_para_dispersion"]:.2f} (occ={row["occ"]}, IDF={row["folio_idf_bits"]:.2f}b)</text>')
+    lines.append('  <line x1="482" y1="300" x2="880" y2="300" stroke="#cbd5e1" stroke-width="1"/>')
+    oe47 = r547["blind_odd_even_replication"]
+    qb47 = r547["cross_section_q20_vs_balneo"]
+    c47 = r547["correlations"]
+    lines.append('  <text x="482" y="326" class="val" style="font-size:7.1px;fill:#0f172a">Honest Null on Fixed Switching-Root Hierarchy:</text>')
+    lines.append(f'  <text x="482" y="352" class="axis" style="font-size:6.6px;fill:#1e293b">• {r547["roots_above_null_1_0"]} roots exceed null 1.0 (median disp={r547["median_dispersion"]:.3f} across {r547["n_multi_paragraph_folios"]} folios).</text>')
+    lines.append(f'  <text x="482" y="374" class="axis" style="font-size:6.6px;fill:#dc2626">• Blind Odd-&gt;Even rank replication: r={oe47["spearman_r"]:+.3f} (p={oe47["p_value"]} NULL).</text>')
+    lines.append(f'  <text x="482" y="396" class="axis" style="font-size:6.6px;fill:#dc2626">• Cross-section Q20 vs Balneo rank: r={qb47["spearman_r"]:+.3f} (p={qb47["p_value"]} NULL).</text>')
+    lines.append(f'  <text x="482" y="418" class="axis" style="font-size:6.6px;fill:#1e293b">• Horiz-pos r={c47["dispersion_vs_horiz_pos_r"]:+.3f} (p={c47["dispersion_vs_horiz_pos_p"]}); IDF r={c47["dispersion_vs_folio_idf_r"]:+.3f} (p={c47["dispersion_vs_folio_idf_p"]}).</text>')
+    lines.append('  <text x="482" y="444" class="val" style="font-size:6.6px;fill:#059669">Takeaway: Nearly all 68 roots share mild switching uniformly (no fixed topic-only subset).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.48.0 (Exp545-547): Non-p/f drives 100% of Line-0 preview (p=3.9e-7); -m couples to interior roots (p=0.008) &amp; next-line w0 prefix (p=0.004); fixed switching rank NULL; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16369,6 +16450,9 @@ def generate_figures() -> list[Path]:
     r542 = json.loads((RESULTS_DIR / "exp542_length_matched_continuing_vs_para_final_m_marker.json").read_text(encoding="utf-8"))
     r543 = json.loads((RESULTS_DIR / "exp543_line0_words1plus_pf_stripping_vs_own_body.json").read_text(encoding="utf-8"))
     r544 = json.loads((RESULTS_DIR / "exp544_line0_top6_framing_roots_vs_paragraph_typology.json").read_text(encoding="utf-8"))
+    r545 = json.loads((RESULTS_DIR / "exp545_line0_nonpf_topic_preview_roots_and_pharma_lf_bridge.json").read_text(encoding="utf-8"))
+    r546 = json.loads((RESULTS_DIR / "exp546_length_matched_m_vs_nonm_line_anatomy_and_next_line_coupling.json").read_text(encoding="utf-8"))
+    r547 = json.loads((RESULTS_DIR / "exp547_within_folio_paragraph_info_channel_decomposition.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16538,6 +16622,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig165_exp536_538_165fig_milestone_line0_dissection_zeroshot_and_macer_2d.svg", build_fig165_exp536_538(r536, r537, r538)),
         (FIGURES_DIR / "fig166_exp539_541_line0_preview_word0_removal_and_closing_marker.svg", build_fig166_exp539_541(r539, r540, r541)),
         (FIGURES_DIR / "fig167_exp542_544_length_matched_m_pf_stripping_null_and_top6_typology.svg", build_fig167_exp542_544(r542, r543, r544)),
+        (FIGURES_DIR / "fig168_exp545_547_nonpf_preview_m_nextline_and_para_dispersion.svg", build_fig168_exp545_547(r545, r546, r547)),
     ]
     written = []
     for path, content in outputs:

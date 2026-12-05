@@ -367,6 +367,7 @@ EXPLICIT_STATUS = {
     528: ("null", "Herbal-A P0 pure-68 roots vs 16D botanical visuals 0/80 BH-FDR null"),
     543: ("refuted", "Line-0 Words 1..end p/f stripping collapses less than body k/t control (63.9% vs 69.7%) and yields null own-body echo (p=0.209), refuting cosmetic-wrapper hypothesis"),
     544: ("partial", "Dominant Line-0 Top-6 framing root weakly coheres body root profiles (p=0.001, blind p=0.024) but is null for paragraph length (p=0.493) and Q20-only (p=0.094)"),
+    547: ("null", "Within-folio paragraph dispersion ranking of pure-68 roots fails blind Odd->Even (r=-0.032, p=0.833) and Q20<->Balneo (p=0.871) replication"),
 }
 
 
@@ -517,7 +518,7 @@ def build_ledger() -> dict:
         })
 
     ledger = {
-        "version": "15.47.0",
+        "version": "15.48.0",
         "n_experiments_indexed": len(exp_records),
         "historical_plaintext_words_claimed": 0,
         "unsolved_decipherment_walls": UNSOLVED_DECIPHERMENT_WALLS,

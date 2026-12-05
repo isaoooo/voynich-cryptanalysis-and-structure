@@ -1,6 +1,6 @@
 {
-  "version": "15.47.0",
-  "n_experiments_indexed": 544,
+  "version": "15.48.0",
+  "n_experiments_indexed": 547,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -15297,6 +15297,99 @@
           "test_id": "exp544_line0_top6_framing_para_len_null_check",
           "role": "null_result",
           "raw_p": 0.49319,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 545,
+      "exp_id": "Exp545",
+      "script": "src/exp545_line0_nonpf_topic_preview_roots_and_pharma_lf_bridge.py",
+      "result_json": "results/exp545_line0_nonpf_topic_preview_roots_and_pharma_lf_bridge.json",
+      "figure": "Fig. 168",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 2 negative/null control(s)",
+      "title": "Line-0 Non-p/f Topic-Preview Root Ranking & Pharma Lf Label Bridge",
+      "headline": "Exp545: Line-0 Non-p/f Topic-Preview Root Ranking & Pharma Lf Label Cross-Check. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp545_line0_nonpf_own_body_preview_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 3.852e-07,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp545_line0_pf_only_own_body_preview_null_check",
+          "role": "null_result",
+          "raw_p": 0.5963,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp545_preview_vs_pharma_lf_null_check",
+          "role": "null_result",
+          "raw_p": 0.11737,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 546,
+      "exp_id": "Exp546",
+      "script": "src/exp546_length_matched_m_vs_nonm_line_anatomy_and_next_line_coupling.py",
+      "result_json": "results/exp546_length_matched_m_vs_nonm_line_anatomy_and_next_line_coupling.json",
+      "figure": "Fig. 168",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Length-Matched Continuing -m vs Non-m Line Anatomy & Next-Line Coupling",
+      "headline": "Exp546: Length-Matched Continuing -m vs Non-m Line Anatomy & Next-Line Coupling. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp546_m_vs_nonm_interior_roots_perm",
+          "role": "positive_claim",
+          "raw_p": 0.008,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp546_m_vs_nonm_interior_roots_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.0241,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp546_m_to_next_line_w0_prefix_perm",
+          "role": "positive_claim",
+          "raw_p": 0.004,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 547,
+      "exp_id": "Exp547",
+      "script": "src/exp547_within_folio_paragraph_info_channel_decomposition.py",
+      "result_json": "results/exp547_within_folio_paragraph_info_channel_decomposition.json",
+      "figure": "Fig. 168",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "null",
+      "status_reason": "Within-folio paragraph dispersion ranking of pure-68 roots fails blind Odd->Even (r=-0.032, p=0.833) and Q20<->Balneo (p=0.871) replication",
+      "title": "Within-Folio Paragraph-to-Paragraph Information Channel Decomposition (Pure 68 Roots, Body Lines Only)",
+      "headline": "Exp547: Within-Folio Paragraph-to-Paragraph Information Channel Decomposition of Pure 68 Roots. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp547_within_folio_para_disp_odd_even_null_check",
+          "role": "null_result",
+          "raw_p": 0.83276,
           "survives_fdr_005": false
         }
       ]

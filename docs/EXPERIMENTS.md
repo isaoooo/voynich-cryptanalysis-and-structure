@@ -2409,3 +2409,21 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - Across `ALL_CurrierB_Other`, grouping paragraphs by dominant Top-6 framing root achieves statistically significant within-section body cohesion (**`within-label JSD = 0.19551` vs null `0.19704`, `1,000x perm p = 0.001`**) and blind `Odd -> Even` nearest-centroid accuracy above permutation chance (`acc = 0.2284, 500x perm p = 0.024`, though effect size is tiny and below the `NONE`-majority baseline `0.4784`). By contrast, paragraph length is completely **NULL** (`lines Kruskal p = 0.493`, `tokens p = 0.631`), `Q20_only` is borderline (`cohesion p = 0.0939`), and the `Exp320` Word-0 gallows comparator fails blind `Odd -> Even` (`p = 0.407` NULL). Zero historical plaintext words claimed.
 
 ![Figure 167 — Length-Matched -m Marker, Line-0 p/f Stripping Null & Top-6 Framing Root Body Typology](../figures/fig167_exp542_544_length_matched_m_pf_stripping_null_and_top6_typology.svg)
+
+
+---
+
+## 165. Line-0 Non-`p/f` Preview Dissociation, Length-Matched `-m` Next-Line Coupling & Within-Folio Dispersion Null (`exp545`–`exp547`, `Fig. 168`, `v15.48.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp13`, `Exp65`, `Exp121`, `Exp314`, `Exp517`, `Exp524`, `Exp533`, `Exp539`, `Exp542`, `Exp543`):
+
+1. **Line-0 Non-`p/f` vs `p/f` Own-Body Preview Dissociation & Pharma `Lf` Bridge (`exp545`)**:
+   - Splitting Line 0 into **non-`p/f` tokens (`n = 466` paragraphs)** vs **`p/f`-only tokens (`n = 307`)** proves that `Exp539`'s own-body preview lives **100% in the non-`p/f` words (`cos 0.3755 vs 0.3384, delta = +0.0370, Wilcoxon p = 3.85e-7`; Odd `+0.0316`, Even `+0.0432`; excluding Top-6 `+0.0371, p = 7.92e-7`)**, whereas `p/f`-only Line-0 tokens are **NULL (`0.0852 vs 0.0790, p = 0.596`)**, independently confirming `Exp543`.
+   - Per-root preview lift does NOT form a fixed Odd→Even ranking (`r = +0.122, p = 0.454` NULL) and does NOT enrich Pharma `Lf` labels (`r = +0.227, p = 0.117` NULL; Fisher `p = 0.542`).
+2. **Length-Matched Continuing `-m` vs Non-`-m` Line Anatomy & Next-Line Coupling (`exp546`)**:
+   - Across `1,323` exact length-matched (`8..12` words) continuing body lines (`272` `-m` vs `1,051` non-`-m`), `-m`-ending lines differ significantly in their **interior pure-68 roots (excluding the final word)**: **`JSD = 0.00881 bits, 500x length-stratified perm p = 0.008`**, and the root-by-root enrichment **replicates blind Odd→Even (`r = +0.3561, p = 0.0241`)**.
+   - Crucially, even though character-level `Ending -> Onset` domino resets across line breaks (`Exp13`), an `-m`-ending line significantly shifts the **NEXT line's opening `w0` prefix (`JSD = 0.01925 bits, 500x perm p = 0.004`)** and is followed by slightly longer next lines (`9.33 vs 8.94` words, `MW p = 0.0118`; penultimate-line effect borderline `OR = 1.30, p = 0.082`).
+3. **Within-Folio Paragraph-to-Paragraph Dispersion Decomposition (`exp547` — Honest Null)**:
+   - On `67` multi-paragraph Currier-B/Other folios (body lines `1..N` only), `40/56` pure-68 roots exceed Poisson-null `1.0` (`median = 1.103`), yet the root-level switching ranking fails blind Odd→Even replication (**`r = -0.032, p = 0.833` NULL**) and Q20↔Balneo agreement (`r = -0.032, p = 0.871` NULL). Nearly all 68 roots participate mildly and interchangeably rather than splitting into a fixed topic-only subset (`0` historical plaintext words claimed).
+
+![Figure 168 — Line-0 Non-p/f Preview, Length-Matched -m Next-Line Coupling & Within-Folio Paragraph Dispersion](../figures/fig168_exp545_547_nonpf_preview_m_nextline_and_para_dispersion.svg)

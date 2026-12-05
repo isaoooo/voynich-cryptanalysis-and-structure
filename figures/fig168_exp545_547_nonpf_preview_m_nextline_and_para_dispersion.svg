@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 168: Line-0 Non-p/f vs p/f Preview Dissociation (Exp545), Length-Matched -m Interior &amp; Next-Line Coupling (Exp546) &amp; Within-Folio Paragraph Dispersion Null (Exp547)">
+  <title>Figure 168: Line-0 Non-p/f vs p/f Preview Dissociation (Exp545), Length-Matched -m Interior &amp; Next-Line Coupling (Exp546) &amp; Within-Folio Paragraph Dispersion Null (Exp547)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 168 — Non-p/f Preview (Exp545), -m Interior &amp; Next-Line Coupling (Exp546) &amp; Within-Folio Dispersion Null (Exp547)</text>
+  <text x="28" y="51" class="note">Line-0 preview lives 100% in non-p/f words (p=3.9e-7 vs p/f NULL p=0.596); -m lines shift interior roots (p=0.008) &amp; next-line w0 prefix (p=0.004); fixed para-switching rank NULL (p=0.833).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Line-0 Non-p/f vs p/f Own-Body Preview (Exp545)</text>
+  <text x="142" y="122" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Non-p/f Line 0</text>
+  <rect x="148" y="112" width="104.3" height="6" rx="1.5" fill="#059669"/>
+  <rect x="148" y="119" width="94.0" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="257.3" y="122" class="val" style="font-size:6.1px;fill:#059669">+0.0370 (p=3.852e-07)</text>
+  <text x="142" y="156" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Non-p/f (No Top6)</text>
+  <rect x="148" y="146" width="105.8" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="148" y="153" width="95.5" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="258.8" y="156" class="val" style="font-size:6.1px;fill:#2563eb">+0.0371 (p=7.915e-07)</text>
+  <text x="142" y="190" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">p/f-only Line 0</text>
+  <rect x="148" y="180" width="23.7" height="6" rx="1.5" fill="#dc2626"/>
+  <rect x="148" y="187" width="21.9" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="176.7" y="190" class="val" style="font-size:6.1px;fill:#dc2626">+0.0062 (p=0.5963)</text>
+  <text x="40" y="232" class="axis" style="font-size:6.4px;fill:#1e293b">• Per-root Odd-&gt;Even rank: r=+0.122 (p=0.45418 NULL)</text>
+  <text x="40" y="252" class="axis" style="font-size:6.4px;fill:#1e293b">• Preview vs Pharma Lf labels: r=+0.227 (p=0.11737 NULL)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Length-Matched -m Line &amp; Next-Line Coupling (Exp546)</text>
+  <text x="146" y="330" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Interior Roots JSD</text>
+  <rect x="152" y="321" width="114.1" height="8" rx="2" fill="#059669"/>
+  <text x="271.1" y="330" class="val" style="font-size:6.1px;fill:#059669">JSD=0.0088b (perm p=0.008)</text>
+  <text x="146" y="357" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Interior Blind O-&gt;E</text>
+  <rect x="152" y="348" width="41.0" height="8" rx="2" fill="#2563eb"/>
+  <text x="198.0" y="357" class="val" style="font-size:6.1px;fill:#2563eb">r=+0.356 (p=0.0241)</text>
+  <text x="146" y="384" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Next-Line w0 Prefix</text>
+  <rect x="152" y="375" width="114.5" height="8" rx="2" fill="#7c3aed"/>
+  <text x="271.5" y="384" class="val" style="font-size:6.1px;fill:#7c3aed">JSD=0.0192b (perm p=0.004)</text>
+  <text x="146" y="411" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Next-Line Penult OR</text>
+  <rect x="152" y="402" width="37.6" height="8" rx="2" fill="#94a3b8"/>
+  <text x="194.6" y="411" class="val" style="font-size:6.1px;fill:#94a3b8">32.7% vs 27.2% (p=0.0824)</text>
+  <text x="40" y="456" class="val" style="font-size:6.4px;fill:#059669">-m lines differ internally (O-&gt;E r=+0.356) AND couple to next line w0 prefix (p=0.004)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Within-Folio Paragraph Dispersion of 68 Roots (Exp547)</text>
+  <text x="530" y="124" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">ytch</text>
+  <rect x="536" y="115" width="130.0" height="8" rx="2" fill="#2563eb"/>
+  <text x="672.0" y="124" class="val" style="font-size:6.2px;fill:#1e293b">disp=1.86 (occ=8, IDF=1.60b)</text>
+  <text x="530" y="152" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">lkch</text>
+  <rect x="536" y="143" width="101.2" height="8" rx="2" fill="#2563eb"/>
+  <text x="643.2" y="152" class="val" style="font-size:6.2px;fill:#1e293b">disp=1.45 (occ=21, IDF=2.78b)</text>
+  <text x="530" y="180" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">ked</text>
+  <rect x="536" y="171" width="100.9" height="8" rx="2" fill="#2563eb"/>
+  <text x="642.9" y="180" class="val" style="font-size:6.2px;fill:#1e293b">disp=1.44 (occ=12, IDF=2.44b)</text>
+  <text x="530" y="208" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">sai</text>
+  <rect x="536" y="199" width="99.7" height="8" rx="2" fill="#2563eb"/>
+  <text x="641.7" y="208" class="val" style="font-size:6.2px;fill:#1e293b">disp=1.42 (occ=6, IDF=2.99b)</text>
+  <text x="530" y="236" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">to</text>
+  <rect x="536" y="227" width="98.0" height="8" rx="2" fill="#2563eb"/>
+  <text x="640.0" y="236" class="val" style="font-size:6.2px;fill:#1e293b">disp=1.40 (occ=68, IDF=0.37b)</text>
+  <text x="530" y="264" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">te</text>
+  <rect x="536" y="255" width="95.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="637.3" y="264" class="val" style="font-size:6.2px;fill:#1e293b">disp=1.36 (occ=461, IDF=0.76b)</text>
+  <line x1="482" y1="300" x2="880" y2="300" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="326" class="val" style="font-size:7.1px;fill:#0f172a">Honest Null on Fixed Switching-Root Hierarchy:</text>
+  <text x="482" y="352" class="axis" style="font-size:6.6px;fill:#1e293b">• 40/56 roots exceed null 1.0 (median disp=1.103 across 67 folios).</text>
+  <text x="482" y="374" class="axis" style="font-size:6.6px;fill:#dc2626">• Blind Odd-&gt;Even rank replication: r=-0.032 (p=0.83276 NULL).</text>
+  <text x="482" y="396" class="axis" style="font-size:6.6px;fill:#dc2626">• Cross-section Q20 vs Balneo rank: r=-0.032 (p=0.87103 NULL).</text>
+  <text x="482" y="418" class="axis" style="font-size:6.6px;fill:#1e293b">• Horiz-pos r=+0.029 (p=0.83441); IDF r=-0.229 (p=0.08932).</text>
+  <text x="482" y="444" class="val" style="font-size:6.6px;fill:#059669">Takeaway: Nearly all 68 roots share mild switching uniformly (no fixed topic-only subset).</text>
+  <text x="28" y="498" class="note">v15.48.0 (Exp545-547): Non-p/f drives 100% of Line-0 preview (p=3.9e-7); -m couples to interior roots (p=0.008) &amp; next-line w0 prefix (p=0.004); fixed switching rank NULL; 0 plaintext.</text>
+</svg>

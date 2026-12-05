@@ -1,0 +1,238 @@
+{
+  "experiment": "Exp545",
+  "title": "Line-0 Non-p/f Topic-Preview Root Ranking & Pharma Lf Label Bridge",
+  "prior_check": [
+    "Exp517",
+    "Exp533",
+    "Exp539",
+    "Exp543"
+  ],
+  "line0_pf_vs_nonpf_preview": {
+    "non_pf_line0": {
+      "n_paragraphs": 466,
+      "own_body_cos": 0.3755,
+      "same_folio_peer_cos": 0.3384,
+      "delta": 0.037,
+      "wilcoxon_p": 3.852e-07,
+      "odd_delta": 0.0316,
+      "even_delta": 0.0432
+    },
+    "pf_only_line0": {
+      "n_paragraphs": 307,
+      "own_body_cos": 0.0852,
+      "same_folio_peer_cos": 0.079,
+      "delta": 0.0062,
+      "wilcoxon_p": 0.5963,
+      "odd_delta": 0.007,
+      "even_delta": 0.0054
+    },
+    "non_pf_excl_top6": {
+      "n_paragraphs": 464,
+      "own_body_cos": 0.381,
+      "same_folio_peer_cos": 0.3439,
+      "delta": 0.0371,
+      "wilcoxon_p": 7.915e-07,
+      "odd_delta": 0.0322,
+      "even_delta": 0.0426
+    }
+  },
+  "per_root_preview_odd_even_replication": {
+    "n_shared_roots": 40,
+    "spearman_r": 0.1218,
+    "p_value": 0.45418
+  },
+  "preview_lift_vs_diagram_labels": {
+    "n_roots_tested": 49,
+    "vs_pharma_lf_spearman_r": 0.2266,
+    "vs_pharma_lf_p": 0.11737,
+    "vs_zodiac_lz_spearman_r": 0.297,
+    "vs_zodiac_lz_p": 0.03824,
+    "top15_in_pharma_lf": "10/15 vs rest 19/34",
+    "top15_pharma_lf_fisher_or": 1.579,
+    "top15_pharma_lf_fisher_p": 0.54245
+  },
+  "top12_preview_roots": [
+    {
+      "root": "am",
+      "is_top6": false,
+      "n_l0_paras": 11,
+      "own_body_pct": 36.36,
+      "peer_body_pct": 10.78,
+      "lift_pp": 25.58,
+      "pharma_lf_count": 1,
+      "zodiac_lz_count": 3
+    },
+    {
+      "root": "aii",
+      "is_top6": false,
+      "n_l0_paras": 11,
+      "own_body_pct": 36.36,
+      "peer_body_pct": 12.25,
+      "lift_pp": 24.11,
+      "pharma_lf_count": 0,
+      "zodiac_lz_count": 0
+    },
+    {
+      "root": "ar",
+      "is_top6": false,
+      "n_l0_paras": 61,
+      "own_body_pct": 67.21,
+      "peer_body_pct": 45.79,
+      "lift_pp": 21.42,
+      "pharma_lf_count": 12,
+      "zodiac_lz_count": 19
+    },
+    {
+      "root": "yte",
+      "is_top6": false,
+      "n_l0_paras": 10,
+      "own_body_pct": 30.0,
+      "peer_body_pct": 10.0,
+      "lift_pp": 20.0,
+      "pharma_lf_count": 0,
+      "zodiac_lz_count": 2
+    },
+    {
+      "root": "kech",
+      "is_top6": false,
+      "n_l0_paras": 10,
+      "own_body_pct": 20.0,
+      "peer_body_pct": 1.0,
+      "lift_pp": 19.0,
+      "pharma_lf_count": 1,
+      "zodiac_lz_count": 0
+    },
+    {
+      "root": "keo",
+      "is_top6": false,
+      "n_l0_paras": 16,
+      "own_body_pct": 37.5,
+      "peer_body_pct": 23.99,
+      "lift_pp": 13.51,
+      "pharma_lf_count": 4,
+      "zodiac_lz_count": 10
+    },
+    {
+      "root": "yk",
+      "is_top6": false,
+      "n_l0_paras": 11,
+      "own_body_pct": 45.45,
+      "peer_body_pct": 32.74,
+      "lift_pp": 12.72,
+      "pharma_lf_count": 0,
+      "zodiac_lz_count": 2
+    },
+    {
+      "root": "keeo",
+      "is_top6": false,
+      "n_l0_paras": 15,
+      "own_body_pct": 20.0,
+      "peer_body_pct": 8.36,
+      "lift_pp": 11.64,
+      "pharma_lf_count": 1,
+      "zodiac_lz_count": 3
+    },
+    {
+      "root": "to",
+      "is_top6": true,
+      "n_l0_paras": 58,
+      "own_body_pct": 29.31,
+      "peer_body_pct": 18.35,
+      "lift_pp": 10.96,
+      "pharma_lf_count": 13,
+      "zodiac_lz_count": 7
+    },
+    {
+      "root": "ee",
+      "is_top6": false,
+      "n_l0_paras": 80,
+      "own_body_pct": 75.0,
+      "peer_body_pct": 64.78,
+      "lift_pp": 10.22,
+      "pharma_lf_count": 0,
+      "zodiac_lz_count": 6
+    },
+    {
+      "root": "eo",
+      "is_top6": false,
+      "n_l0_paras": 97,
+      "own_body_pct": 76.29,
+      "peer_body_pct": 67.29,
+      "lift_pp": 9.0,
+      "pharma_lf_count": 3,
+      "zodiac_lz_count": 7
+    },
+    {
+      "root": "lk",
+      "is_top6": false,
+      "n_l0_paras": 64,
+      "own_body_pct": 57.81,
+      "peer_body_pct": 49.83,
+      "lift_pp": 7.98,
+      "pharma_lf_count": 2,
+      "zodiac_lz_count": 2
+    }
+  ],
+  "bottom6_preview_roots": [
+    {
+      "root": "ked",
+      "is_top6": false,
+      "n_l0_paras": 20,
+      "own_body_pct": 15.0,
+      "peer_body_pct": 23.46,
+      "lift_pp": -8.46,
+      "pharma_lf_count": 0,
+      "zodiac_lz_count": 1
+    },
+    {
+      "root": "ea",
+      "is_top6": false,
+      "n_l0_paras": 12,
+      "own_body_pct": 25.0,
+      "peer_body_pct": 33.77,
+      "lift_pp": -8.77,
+      "pharma_lf_count": 0,
+      "zodiac_lz_count": 2
+    },
+    {
+      "root": "la",
+      "is_top6": false,
+      "n_l0_paras": 14,
+      "own_body_pct": 14.29,
+      "peer_body_pct": 23.64,
+      "lift_pp": -9.36,
+      "pharma_lf_count": 1,
+      "zodiac_lz_count": 9
+    },
+    {
+      "root": "lke",
+      "is_top6": false,
+      "n_l0_paras": 29,
+      "own_body_pct": 20.69,
+      "peer_body_pct": 30.13,
+      "lift_pp": -9.44,
+      "pharma_lf_count": 0,
+      "zodiac_lz_count": 0
+    },
+    {
+      "root": "air",
+      "is_top6": false,
+      "n_l0_paras": 10,
+      "own_body_pct": 0.0,
+      "peer_body_pct": 12.78,
+      "lift_pp": -12.78,
+      "pharma_lf_count": 0,
+      "zodiac_lz_count": 1
+    },
+    {
+      "root": "yt",
+      "is_top6": false,
+      "n_l0_paras": 17,
+      "own_body_pct": 29.41,
+      "peer_body_pct": 44.39,
+      "lift_pp": -14.98,
+      "pharma_lf_count": 1,
+      "zodiac_lz_count": 1
+    }
+  ]
+}

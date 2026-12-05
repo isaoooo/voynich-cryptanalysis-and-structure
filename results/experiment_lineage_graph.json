@@ -1,19 +1,19 @@
 {
-  "version": "15.47.0",
+  "version": "15.48.0",
   "is_dag_verified": true,
-  "n_nodes": 544,
-  "n_edges": 749,
+  "n_nodes": 547,
+  "n_edges": 759,
   "status_counts": {
     "refuted": 39,
-    "supported": 423,
-    "null": 66,
+    "supported": 425,
+    "null": 67,
     "partial": 16
   },
   "edge_relation_counts": {
-    "derived_from": 630,
+    "derived_from": 638,
     "refutes": 13,
-    "synthesizes": 86,
-    "narrows": 20
+    "synthesizes": 87,
+    "narrows": 21
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -460,6 +460,11 @@
           "exp_id": "Exp188",
           "exp_num": 188,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp546",
+          "exp_num": 546,
+          "relation": "narrows"
         }
       ]
     },
@@ -2320,6 +2325,11 @@
           "exp_id": "Exp542",
           "exp_num": 542,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp546",
+          "exp_num": 546,
+          "relation": "derived_from"
         }
       ]
     },
@@ -16789,7 +16799,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp547",
+          "exp_num": 547,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp515",
@@ -16826,6 +16842,11 @@
         {
           "exp_id": "Exp518",
           "exp_num": 518,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp547",
+          "exp_num": 547,
           "relation": "derived_from"
         }
       ]
@@ -16885,7 +16906,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp545",
+          "exp_num": 545,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp518",
@@ -17130,7 +17157,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp547",
+          "exp_num": 547,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp525",
@@ -17682,6 +17715,16 @@
           "exp_id": "Exp544",
           "exp_num": 544,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp545",
+          "exp_num": 545,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp547",
+          "exp_num": 547,
+          "relation": "derived_from"
         }
       ]
     },
@@ -17809,7 +17852,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp546",
+          "exp_num": 546,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp543",
@@ -17847,7 +17896,13 @@
           "relation": "narrows"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp545",
+          "exp_num": 545,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp544",
@@ -17878,6 +17933,110 @@
         {
           "exp_id": "Exp540",
           "exp_num": 540,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp545",
+      "exp_num": 545,
+      "title": "Line-0 Non-p/f Topic-Preview Root Ranking & Pharma Lf Label Bridge",
+      "headline": "Exp545: Line-0 Non-p/f Topic-Preview Root Ranking & Pharma Lf Label Cross-Check. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 2 negative/null control(s)",
+      "figure": "Fig. 168",
+      "script": "src/exp545_line0_nonpf_topic_preview_roots_and_pharma_lf_bridge.py",
+      "parents": [
+        {
+          "exp_id": "Exp517",
+          "exp_num": 517,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp539",
+          "exp_num": 539,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp543",
+          "exp_num": 543,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp546",
+      "exp_num": 546,
+      "title": "Length-Matched Continuing -m vs Non-m Line Anatomy & Next-Line Coupling",
+      "headline": "Exp546: Length-Matched Continuing -m vs Non-m Line Anatomy & Next-Line Coupling. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 168",
+      "script": "src/exp546_length_matched_m_vs_nonm_line_anatomy_and_next_line_coupling.py",
+      "parents": [
+        {
+          "exp_id": "Exp13",
+          "exp_num": 13,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp65",
+          "exp_num": 65,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp542",
+          "exp_num": 542,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp547",
+      "exp_num": 547,
+      "title": "Within-Folio Paragraph-to-Paragraph Information Channel Decomposition (Pure 68 Roots, Body Lines Only)",
+      "headline": "Exp547: Within-Folio Paragraph-to-Paragraph Information Channel Decomposition of Pure 68 Roots. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "null",
+      "status_reason": "Within-folio paragraph dispersion ranking of pure-68 roots fails blind Odd->Even (r=-0.032, p=0.833) and Q20<->Balneo (p=0.871) replication",
+      "figure": "Fig. 168",
+      "script": "src/exp547_within_folio_paragraph_info_channel_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp514",
+          "exp_num": 514,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp515",
+          "exp_num": 515,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp524",
+          "exp_num": 524,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp539",
+          "exp_num": 539,
           "relation": "derived_from"
         }
       ],
@@ -18163,6 +18322,15 @@
       "relation": "derived_from",
       "note": "Cited in Exp188 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp13",
+      "target": "Exp546",
+      "source_num": 13,
+      "target_num": 546,
+      "relation": "narrows",
+      "note": "Shows next-line w0 prefix shifts after -m (p=0.004) despite char-level wrap domino reset",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp14",
@@ -18991,6 +19159,15 @@
       "relation": "synthesizes",
       "note": "Combines physical margin-slack null with exact word-count control for -m",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp65",
+      "target": "Exp546",
+      "source_num": 65,
+      "target_num": 546,
+      "relation": "derived_from",
+      "note": "Cited in Exp546 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp66",
@@ -24249,6 +24426,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp514",
+      "target": "Exp547",
+      "source_num": 514,
+      "target_num": 547,
+      "relation": "derived_from",
+      "note": "Tests within-folio paragraph-switching dispersion across pure-68 roots (blind Odd->Even null p=0.833)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp515",
       "target": "Exp516",
       "source_num": 515,
@@ -24276,6 +24462,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp515",
+      "target": "Exp547",
+      "source_num": 515,
+      "target_num": 547,
+      "relation": "derived_from",
+      "note": "Cited in Exp547 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp516",
       "target": "Exp517",
       "source_num": 516,
@@ -24283,6 +24478,15 @@
       "relation": "derived_from",
       "note": "Cited in Exp517 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp517",
+      "target": "Exp545",
+      "source_num": 517,
+      "target_num": 545,
+      "relation": "derived_from",
+      "note": "Tests whether high-preview roots enrich Pharma Lf diagram labels (null p=0.117)",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp518",
@@ -24372,6 +24576,15 @@
       "target_num": 526,
       "relation": "synthesizes",
       "note": "Integrates context stability into 3-gate showdown",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp524",
+      "target": "Exp547",
+      "source_num": 524,
+      "target_num": 547,
+      "relation": "derived_from",
+      "note": "Confirms smooth continuum: 40/56 roots switch mildly with no fixed topic-only hierarchy",
       "evidence_source": "curated"
     },
     {
@@ -24600,6 +24813,24 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp539",
+      "target": "Exp545",
+      "source_num": 539,
+      "target_num": 545,
+      "relation": "derived_from",
+      "note": "Isolates non-p/f Line-0 tokens as 100% driver of own-body preview (p=3.85e-7)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp539",
+      "target": "Exp547",
+      "source_num": 539,
+      "target_num": 547,
+      "relation": "derived_from",
+      "note": "Cited in Exp547 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp540",
       "target": "Exp543",
       "source_num": 540,
@@ -24624,6 +24855,24 @@
       "target_num": 542,
       "relation": "synthesizes",
       "note": "Removes line-length confound via exact 3..14-word MH stratification (OR=1.78, p=0.0031)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp542",
+      "target": "Exp546",
+      "source_num": 542,
+      "target_num": 546,
+      "relation": "derived_from",
+      "note": "Tests length-matched -m vs non-m interior root anatomy (p=0.008) & next-line w0 prefix (p=0.004)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp543",
+      "target": "Exp545",
+      "source_num": 543,
+      "target_num": 545,
+      "relation": "synthesizes",
+      "note": "Confirms p/f-only Line-0 tokens are null for own-body preview (p=0.596)",
       "evidence_source": "curated"
     }
   ]

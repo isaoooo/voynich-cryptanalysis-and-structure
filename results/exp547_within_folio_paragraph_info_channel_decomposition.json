@@ -1,0 +1,197 @@
+{
+  "experiment": "Exp547",
+  "title": "Within-Folio Paragraph-to-Paragraph Information Channel Decomposition (Pure 68 Roots, Body Lines Only)",
+  "prior_check": [
+    "Exp314",
+    "Exp514",
+    "Exp515",
+    "Exp524",
+    "Exp530",
+    "Exp539"
+  ],
+  "n_multi_paragraph_folios": 67,
+  "n_roots_evaluated": 56,
+  "mean_dispersion": 1.116,
+  "median_dispersion": 1.103,
+  "roots_above_null_1_0": "40/56",
+  "blind_odd_even_replication": {
+    "n_shared_roots": 46,
+    "spearman_r": -0.032,
+    "p_value": 0.83276
+  },
+  "cross_section_q20_vs_balneo": {
+    "n_shared_roots": 29,
+    "spearman_r": -0.0315,
+    "p_value": 0.87103
+  },
+  "correlations": {
+    "dispersion_vs_folio_idf_r": -0.2292,
+    "dispersion_vs_folio_idf_p": 0.08932,
+    "dispersion_vs_horiz_pos_r": 0.0286,
+    "dispersion_vs_horiz_pos_p": 0.83441
+  },
+  "top10_paragraph_switching_topic_roots": [
+    {
+      "root": "ytch",
+      "within_folio_para_dispersion": 1.857,
+      "df": 9,
+      "occ": 8,
+      "folio_idf_bits": 1.599,
+      "mean_horiz_pos": 0.427
+    },
+    {
+      "root": "lkch",
+      "within_folio_para_dispersion": 1.446,
+      "df": 32,
+      "occ": 21,
+      "folio_idf_bits": 2.78,
+      "mean_horiz_pos": 0.485
+    },
+    {
+      "root": "ked",
+      "within_folio_para_dispersion": 1.441,
+      "df": 18,
+      "occ": 12,
+      "folio_idf_bits": 2.439,
+      "mean_horiz_pos": 0.577
+    },
+    {
+      "root": "sai",
+      "within_folio_para_dispersion": 1.424,
+      "df": 9,
+      "occ": 6,
+      "folio_idf_bits": 2.986,
+      "mean_horiz_pos": 0.377
+    },
+    {
+      "root": "to",
+      "within_folio_para_dispersion": 1.4,
+      "df": 69,
+      "occ": 68,
+      "folio_idf_bits": 0.374,
+      "mean_horiz_pos": 0.443
+    },
+    {
+      "root": "te",
+      "within_folio_para_dispersion": 1.361,
+      "df": 271,
+      "occ": 461,
+      "folio_idf_bits": 0.756,
+      "mean_horiz_pos": 0.521
+    },
+    {
+      "root": "aii",
+      "within_folio_para_dispersion": 1.356,
+      "df": 17,
+      "occ": 10,
+      "folio_idf_bits": 1.879,
+      "mean_horiz_pos": 0.545
+    },
+    {
+      "root": "kee",
+      "within_folio_para_dispersion": 1.335,
+      "df": 95,
+      "occ": 87,
+      "folio_idf_bits": 1.365,
+      "mean_horiz_pos": 0.455
+    },
+    {
+      "root": "yke",
+      "within_folio_para_dispersion": 1.308,
+      "df": 39,
+      "occ": 19,
+      "folio_idf_bits": 1.557,
+      "mean_horiz_pos": 0.351
+    },
+    {
+      "root": "lk",
+      "within_folio_para_dispersion": 1.293,
+      "df": 254,
+      "occ": 314,
+      "folio_idf_bits": 1.42,
+      "mean_horiz_pos": 0.572
+    }
+  ],
+  "bottom10_folio_constant_operator_roots": [
+    {
+      "root": "eod",
+      "within_folio_para_dispersion": 0.914,
+      "df": 40,
+      "occ": 17,
+      "folio_idf_bits": 1.599,
+      "mean_horiz_pos": 0.388
+    },
+    {
+      "root": "ted",
+      "within_folio_para_dispersion": 0.909,
+      "df": 14,
+      "occ": 8,
+      "folio_idf_bits": 2.477,
+      "mean_horiz_pos": 0.539
+    },
+    {
+      "root": "pch",
+      "within_folio_para_dispersion": 0.896,
+      "df": 26,
+      "occ": 27,
+      "folio_idf_bits": 0.709,
+      "mean_horiz_pos": 0.466
+    },
+    {
+      "root": "lkee",
+      "within_folio_para_dispersion": 0.887,
+      "df": 20,
+      "occ": 12,
+      "folio_idf_bits": 2.879,
+      "mean_horiz_pos": 0.354
+    },
+    {
+      "root": "eed",
+      "within_folio_para_dispersion": 0.863,
+      "df": 28,
+      "occ": 14,
+      "folio_idf_bits": 2.986,
+      "mean_horiz_pos": 0.367
+    },
+    {
+      "root": "teeo",
+      "within_folio_para_dispersion": 0.857,
+      "df": 26,
+      "occ": 9,
+      "folio_idf_bits": 2.932,
+      "mean_horiz_pos": 0.352
+    },
+    {
+      "root": "lt",
+      "within_folio_para_dispersion": 0.844,
+      "df": 6,
+      "occ": 6,
+      "folio_idf_bits": 2.642,
+      "mean_horiz_pos": 0.715
+    },
+    {
+      "root": "keo",
+      "within_folio_para_dispersion": 0.819,
+      "df": 30,
+      "occ": 41,
+      "folio_idf_bits": 1.401,
+      "mean_horiz_pos": 0.463
+    },
+    {
+      "root": "teo",
+      "within_folio_para_dispersion": 0.674,
+      "df": 20,
+      "occ": 14,
+      "folio_idf_bits": 1.959,
+      "mean_horiz_pos": 0.51
+    },
+    {
+      "root": "am",
+      "within_folio_para_dispersion": 0.582,
+      "df": 27,
+      "occ": 19,
+      "folio_idf_bits": 2.102,
+      "mean_horiz_pos": 0.93
+    }
+  ]
+}

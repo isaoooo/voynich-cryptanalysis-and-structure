@@ -560,6 +560,9 @@ from exp541_paragraph_closing_short_line_marker_and_truncation_test import run_e
 from exp542_length_matched_continuing_vs_para_final_m_marker import run_exp542
 from exp543_line0_words1plus_pf_stripping_vs_own_body import run_exp543
 from exp544_line0_top6_framing_roots_vs_paragraph_typology import run_exp544
+from exp545_line0_nonpf_topic_preview_roots_and_pharma_lf_bridge import run_exp545
+from exp546_length_matched_m_vs_nonm_line_anatomy_and_next_line_coupling import run_exp546
+from exp547_within_folio_paragraph_info_channel_decomposition import run_exp547
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -569,7 +572,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.47.0 — 544 Experiments, 167 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.48.0 — 547 Experiments, 168 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1131,6 +1134,9 @@ def main():
     r542 = run_exp542()
     r543 = run_exp543()
     r544 = run_exp544()
+    r545 = run_exp545()
+    r546 = run_exp546()
+    r547 = run_exp547()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1147,7 +1153,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.47.0",
+        "version": "15.48.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1880,6 +1886,9 @@ def main():
             "exp542_length_matched_mh_or": r542["groups"]["CurrierB_Other"]["length_matched_mh_all"]["mh_or_cont_over_final"],
             "exp543_pf_w1plus_own_body_echo_p": r543["own_body_echo_w1plus"]["within_folio_perm_p_1000x"],
             "exp544_top6_framing_cohesion_p": r544["ALL_CurrierB_Other"]["frame_top6_key"]["cohesion_perm_p_1000x"],
+            "exp545_nonpf_line0_delta": r545["line0_pf_vs_nonpf_preview"]["non_pf_line0"]["delta"],
+            "exp546_m_next_w0_prefix_p": r546["next_line_coupling"]["next_w0_prefix_perm_p_500x"],
+            "exp547_within_folio_disp_oe_p": r547["blind_odd_even_replication"]["p_value"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

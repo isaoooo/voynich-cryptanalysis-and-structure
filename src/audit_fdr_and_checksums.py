@@ -493,6 +493,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r542 = load("exp542_length_matched_continuing_vs_para_final_m_marker.json")
     r543 = load("exp543_line0_words1plus_pf_stripping_vs_own_body.json")
     r544 = load("exp544_line0_top6_framing_roots_vs_paragraph_typology.json")
+    r545 = load("exp545_line0_nonpf_topic_preview_roots_and_pharma_lf_bridge.json")
+    r546 = load("exp546_length_matched_m_vs_nonm_line_anatomy_and_next_line_coupling.json")
+    r547 = load("exp547_within_folio_paragraph_info_channel_decomposition.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1383,6 +1386,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp544_line0_top6_framing_body_cohesion_perm", "positive_claim", float(r544["ALL_CurrierB_Other"]["frame_top6_key"]["cohesion_perm_p_1000x"])),
         ("exp544_line0_top6_framing_blind_odd_even_perm", "positive_claim", float(r544["ALL_CurrierB_Other"]["frame_top6_key"]["blind_acc_perm_p_500x"])),
         ("exp544_line0_top6_framing_para_len_null_check", "null_result", float(r544["ALL_CurrierB_Other"]["frame_top6_key"]["kruskal_lines_p"])),
+        ("exp545_line0_nonpf_own_body_preview_wilcoxon", "positive_claim", float(r545["line0_pf_vs_nonpf_preview"]["non_pf_line0"]["wilcoxon_p"])),
+        ("exp545_line0_pf_only_own_body_preview_null_check", "null_result", float(r545["line0_pf_vs_nonpf_preview"]["pf_only_line0"]["wilcoxon_p"])),
+        ("exp545_preview_vs_pharma_lf_null_check", "null_result", float(r545["preview_lift_vs_diagram_labels"]["vs_pharma_lf_p"])),
+        ("exp546_m_vs_nonm_interior_roots_perm", "positive_claim", float(r546["interior_root_anatomy_excl_final_word"]["length_stratified_perm_p_500x"])),
+        ("exp546_m_vs_nonm_interior_roots_odd_even_spearman", "positive_claim", float(r546["interior_root_anatomy_excl_final_word"]["blind_odd_even_root_lor_p"])),
+        ("exp546_m_to_next_line_w0_prefix_perm", "positive_claim", float(r546["next_line_coupling"]["next_w0_prefix_perm_p_500x"])),
+        ("exp547_within_folio_para_disp_odd_even_null_check", "null_result", float(r547["blind_odd_even_replication"]["p_value"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -63,6 +63,13 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (539, 544, "derived_from", "Tests whether Line-0 Top-6 framing roots classify paragraph body root profiles"),
     (540, 544, "derived_from", "Uses Words 1..end Top-6 framing roots instead of Word-0 drop-cap"),
     (320, 544, "derived_from", "Retains Exp320 Word-0 gallows null as internal negative control (blind p=0.407)"),
+    (539, 545, "derived_from", "Isolates non-p/f Line-0 tokens as 100% driver of own-body preview (p=3.85e-7)"),
+    (543, 545, "synthesizes", "Confirms p/f-only Line-0 tokens are null for own-body preview (p=0.596)"),
+    (517, 545, "derived_from", "Tests whether high-preview roots enrich Pharma Lf diagram labels (null p=0.117)"),
+    (542, 546, "derived_from", "Tests length-matched -m vs non-m interior root anatomy (p=0.008) & next-line w0 prefix (p=0.004)"),
+    (13, 546, "narrows", "Shows next-line w0 prefix shifts after -m (p=0.004) despite char-level wrap domino reset"),
+    (514, 547, "derived_from", "Tests within-folio paragraph-switching dispersion across pure-68 roots (blind Odd->Even null p=0.833)"),
+    (524, 547, "derived_from", "Confirms smooth continuum: 40/56 roots switch mildly with no fixed topic-only hierarchy"),
     # Line-wrap reset & Zero-EVA lineage
     (13, 17, "derived_from", "Cross-line d=1 priming alongside line-wrap reset"),
     (13, 129, "derived_from", "Reproduces line-wrap reset on raw Zero-EVA DINOv2 pixels"),
@@ -201,7 +208,7 @@ def _verify_dag(node_ids: list[int], edges: list[dict]) -> bool:
     return visited == len(node_ids)
 
 
-def build_lineage_graph() -> dict:
+def build_lineage_graph(write_html: bool = True) -> dict:
     ledger = json.loads(LEDGER_PATH.read_text(encoding="utf-8"))
     exps = ledger["experiments"]
     by_num = {e["exp_num"]: e for e in exps}
@@ -313,9 +320,10 @@ def build_lineage_graph() -> dict:
         "edges": edges,
     }
     OUT_JSON.write_text(json.dumps(graph, indent=2, ensure_ascii=False), encoding="utf-8")
-    _write_html_viewer(graph)
     print(f"Built Lineage DAG: {OUT_JSON.relative_to(ROOT)} ({len(nodes)} nodes, {len(edges)} edges, DAG=True)")
-    print(f"Built HTML Viewer: {OUT_HTML.relative_to(ROOT)}")
+    if write_html:
+        _write_html_viewer(graph)
+        print(f"Built HTML Viewer: {OUT_HTML.relative_to(ROOT)}")
     print("Edge counts:", dict(rel_counts))
     return graph
 
@@ -676,4 +684,5 @@ def _write_html_viewer(graph: dict) -> None:
 
 
 if __name__ == "__main__":
-    build_lineage_graph()
+    import sys
+    build_lineage_graph(write_html="--no-html" not in sys.argv)

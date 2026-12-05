@@ -1,0 +1,45 @@
+{
+  "experiment": "Exp546",
+  "title": "Length-Matched Continuing -m vs Non-m Line Anatomy & Next-Line Coupling",
+  "prior_check": [
+    "Exp13",
+    "Exp65",
+    "Exp121",
+    "Exp541",
+    "Exp542"
+  ],
+  "n_continuing_body_lines_8_to_12w": 1323,
+  "n_m_lines": 272,
+  "n_nonm_lines": 1051,
+  "interior_root_anatomy_excl_final_word": {
+    "jsd_bits": 0.00881,
+    "length_stratified_perm_p_500x": 0.008,
+    "blind_odd_even_root_lor_r": 0.3561,
+    "blind_odd_even_root_lor_p": 0.0241
+  },
+  "next_line_coupling": {
+    "next_w0_prefix_jsd_bits": 0.01925,
+    "next_w0_prefix_perm_p_500x": 0.004,
+    "m_mean_next_line_words": 9.33,
+    "nonm_mean_next_line_words": 8.94,
+    "next_line_len_mw_p": 0.01182,
+    "m_followed_by_para_final_pct": 32.72,
+    "nonm_followed_by_para_final_pct": 27.21,
+    "penultimate_fisher_or": 1.301,
+    "penultimate_fisher_p": 0.0824,
+    "blind_odd_even_penultimate": {
+      "Odd": {
+        "m_next_final_pct": 34.13,
+        "nonm_next_final_pct": 30.42,
+        "or": 1.185,
+        "p": 0.45186
+      },
+      "Even": {
+        "m_next_final_pct": 31.51,
+        "nonm_next_final_pct": 24.27,
+        "or": 1.435,
+        "p": 0.08827
+      }
+    }
+  }
+}
