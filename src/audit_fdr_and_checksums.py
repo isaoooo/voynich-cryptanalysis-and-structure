@@ -619,6 +619,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r668 = load("exp668_balneo_folio_aiin_swing_parchment_vs_register.json")
     r669 = load("exp669_external_benchmark_99pct_phonotactic_line_closer_split.json")
     r670 = load("exp670_670exp_milestone_f86v6_full_ms_2axis_scan.json")
+    r671 = load("exp671_currierB_cross_section_aiin_edy_ar_replication.json")
+    r672 = load("exp672_multiscale_spatial_turnon_aiin_edy_ar_line_para_folio.json")
+    r673 = load("exp673_codex_wide_paragraph_length_vs_line0_pf_and_qo_scaling.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1804,6 +1807,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp668_balneo_qo_vs_aiin_null_check", "null_result", float(r668["folio_register_correlations"]["qo_pct"]["all_p"])),
         ("exp668_balneo_in_n_vs_aiin_null_check", "null_result", float(r668["folio_register_correlations"]["in_n_pct"]["all_p"])),
         ("exp670_7d_joint_odd_even_centroid_spearman", "positive_claim", float(r670["joint_7d_odd_even_centroid_p"])),
+        ("exp671_curB_pooled_secdemeaned_commA_aiin_spearman", "positive_claim", float(r671["subsets"]["CurB_Pooled_SecDemeaned"]["correlations"]["comm_a"]["all_p"])),
+        ("exp671_stars_H3_commA_aiin_null_check", "null_result", float(r671["subsets"]["Stars_S_H3"]["correlations"]["comm_a"]["all_p"])),
+        ("exp672_balneo_para_demeaned_line_edy_null_check", "null_result", float(r672["hand2_balneo"]["scale1_para_demeaned_line"]["edy_p"])),
+        ("exp672_balneo_folio_demeaned_para_edy_null_check", "null_result", float(r672["hand2_balneo"]["scale2_folio_demeaned_para"]["edy_p"])),
+        ("exp673_folio_demeaned_paralen_l0pf_null_check", "null_result", float(r673["scaling_by_group"]["All_MS408_FolioDemeaned"]["l0_pf_p"])),
+        ("exp673_stars_paralen_vs_w0_qo_spearman", "positive_claim", float(r673["scaling_by_group"]["S"]["w0_qo_p"])),
+        ("exp673_herbalA_paralen_vs_l0len_spearman", "positive_claim", float(r673["scaling_by_group"]["H_A"]["l0_len_p"])),
+        ("exp673_f86v6_vs_all_long_paras_l0pf_fisher", "positive_claim", float(r673["f86v6_length_matched_control"]["ALL_LONG"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

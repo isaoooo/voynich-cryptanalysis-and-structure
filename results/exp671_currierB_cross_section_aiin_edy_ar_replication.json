@@ -1,0 +1,335 @@
+{
+  "experiment": "Exp671: Cross-Section Replication of Balneo's aiin% <-> -edy/-ar 2-Register Coupling Across Currier-B (B, S, H_B)",
+  "subsets": {
+    "Balneo_B_H2": {
+      "n_folios": 20,
+      "correlations": {
+        "edy_pct": {
+          "all_r": 0.6777,
+          "all_p": 0.001026,
+          "noqo_r": 0.6266,
+          "noqo_p": 0.003117
+        },
+        "ar_pct": {
+          "all_r": -0.6439,
+          "all_p": 0.002188,
+          "noqo_r": -0.6077,
+          "noqo_p": 0.004476
+        },
+        "comm_a": {
+          "all_r": 0.6747,
+          "all_p": 0.001102,
+          "noqo_r": 0.6341,
+          "noqo_p": 0.002679
+        },
+        "ol_pct": {
+          "all_r": -0.2414,
+          "all_p": 0.3051,
+          "noqo_r": -0.1407,
+          "noqo_p": 0.5542
+        },
+        "ey_pct": {
+          "all_r": -0.2309,
+          "all_p": 0.3273,
+          "noqo_r": -0.2234,
+          "noqo_p": 0.3438
+        },
+        "qo_pct": {
+          "all_r": -0.0158,
+          "all_p": 0.9473,
+          "noqo_r": 0.0233,
+          "noqo_p": 0.9223
+        },
+        "in_n_pct": {
+          "all_r": -0.0263,
+          "all_p": 0.9123,
+          "noqo_r": -0.0489,
+          "noqo_p": 0.8378
+        }
+      }
+    },
+    "Stars_S_H3": {
+      "n_folios": 22,
+      "correlations": {
+        "edy_pct": {
+          "all_r": -0.4387,
+          "all_p": 0.04109,
+          "noqo_r": -0.388,
+          "noqo_p": 0.07435
+        },
+        "ar_pct": {
+          "all_r": 0.1914,
+          "all_p": 0.3935,
+          "noqo_r": 0.2468,
+          "noqo_p": 0.2681
+        },
+        "comm_a": {
+          "all_r": -0.0412,
+          "all_p": 0.8555,
+          "noqo_r": 0.0158,
+          "noqo_p": 0.9443
+        },
+        "ol_pct": {
+          "all_r": -0.0198,
+          "all_p": 0.9304,
+          "noqo_r": -0.0418,
+          "noqo_p": 0.8535
+        },
+        "ey_pct": {
+          "all_r": -0.6657,
+          "all_p": 0.0007204,
+          "noqo_r": -0.7038,
+          "noqo_p": 0.0002575
+        },
+        "qo_pct": {
+          "all_r": -0.4643,
+          "all_p": 0.0295,
+          "noqo_r": -0.4305,
+          "noqo_p": 0.04549
+        },
+        "in_n_pct": {
+          "all_r": 0.1756,
+          "all_p": 0.4344,
+          "noqo_r": 0.1124,
+          "noqo_p": 0.6185
+        }
+      }
+    },
+    "HerbalB_All": {
+      "n_folios": 30,
+      "correlations": {
+        "edy_pct": {
+          "all_r": 0.1939,
+          "all_p": 0.3045,
+          "noqo_r": 0.2046,
+          "noqo_p": 0.2782
+        },
+        "ar_pct": {
+          "all_r": -0.297,
+          "all_p": 0.111,
+          "noqo_r": -0.266,
+          "noqo_p": 0.1553
+        },
+        "comm_a": {
+          "all_r": 0.1764,
+          "all_p": 0.3512,
+          "noqo_r": 0.1693,
+          "noqo_p": 0.3711
+        },
+        "ol_pct": {
+          "all_r": 0.0247,
+          "all_p": 0.8969,
+          "noqo_r": 0.0036,
+          "noqo_p": 0.9851
+        },
+        "ey_pct": {
+          "all_r": 0.1632,
+          "all_p": 0.3888,
+          "noqo_r": 0.1769,
+          "noqo_p": 0.3497
+        },
+        "qo_pct": {
+          "all_r": -0.0435,
+          "all_p": 0.8193,
+          "noqo_r": -0.0592,
+          "noqo_p": 0.7559
+        },
+        "in_n_pct": {
+          "all_r": -0.3126,
+          "all_p": 0.0926,
+          "noqo_r": -0.3183,
+          "noqo_p": 0.08644
+        }
+      }
+    },
+    "HerbalB_H2_only": {
+      "n_folios": 19,
+      "correlations": {
+        "edy_pct": {
+          "all_r": 0.2888,
+          "all_p": 0.2304,
+          "noqo_r": 0.2773,
+          "noqo_p": 0.2504
+        },
+        "ar_pct": {
+          "all_r": -0.3565,
+          "all_p": 0.1341,
+          "noqo_r": -0.3405,
+          "noqo_p": 0.1537
+        },
+        "comm_a": {
+          "all_r": 0.1721,
+          "all_p": 0.4812,
+          "noqo_r": 0.1597,
+          "noqo_p": 0.5137
+        },
+        "ol_pct": {
+          "all_r": 0.1756,
+          "all_p": 0.4721,
+          "noqo_r": 0.1834,
+          "noqo_p": 0.4523
+        },
+        "ey_pct": {
+          "all_r": 0.4012,
+          "all_p": 0.08865,
+          "noqo_r": 0.4116,
+          "noqo_p": 0.07998
+        },
+        "qo_pct": {
+          "all_r": 0.1159,
+          "all_p": 0.6366,
+          "noqo_r": 0.1457,
+          "noqo_p": 0.5518
+        },
+        "in_n_pct": {
+          "all_r": -0.2669,
+          "all_p": 0.2693,
+          "noqo_r": -0.2203,
+          "noqo_p": 0.3649
+        }
+      }
+    },
+    "CurB_Pooled_SecDemeaned": {
+      "n_folios": 73,
+      "correlations": {
+        "edy_pct": {
+          "all_r": 0.1635,
+          "all_p": 0.1668,
+          "noqo_r": 0.1766,
+          "noqo_p": 0.135
+        },
+        "ar_pct": {
+          "all_r": -0.2242,
+          "all_p": 0.05652,
+          "noqo_r": -0.1899,
+          "noqo_p": 0.1076
+        },
+        "comm_a": {
+          "all_r": 0.3224,
+          "all_p": 0.005399,
+          "noqo_r": 0.3217,
+          "noqo_p": 0.005512
+        },
+        "ol_pct": {
+          "all_r": -0.0631,
+          "all_p": 0.5959,
+          "noqo_r": -0.0589,
+          "noqo_p": 0.6205
+        },
+        "ey_pct": {
+          "all_r": -0.2626,
+          "all_p": 0.02479,
+          "noqo_r": -0.2613,
+          "noqo_p": 0.02555
+        },
+        "qo_pct": {
+          "all_r": -0.0607,
+          "all_p": 0.6097,
+          "noqo_r": -0.0565,
+          "noqo_p": 0.6348
+        },
+        "in_n_pct": {
+          "all_r": -0.0945,
+          "all_p": 0.4264,
+          "noqo_r": -0.1197,
+          "noqo_p": 0.313
+        }
+      }
+    },
+    "CurB_Odd_SecDemeaned": {
+      "n_folios": 38,
+      "correlations": {
+        "edy_pct": {
+          "all_r": 0.1614,
+          "all_p": 0.333,
+          "noqo_r": 0.172,
+          "noqo_p": 0.3017
+        },
+        "ar_pct": {
+          "all_r": -0.2301,
+          "all_p": 0.1645,
+          "noqo_r": -0.1897,
+          "noqo_p": 0.2539
+        },
+        "comm_a": {
+          "all_r": 0.2249,
+          "all_p": 0.1746,
+          "noqo_r": 0.2419,
+          "noqo_p": 0.1433
+        },
+        "ol_pct": {
+          "all_r": 0.1104,
+          "all_p": 0.5093,
+          "noqo_r": 0.1142,
+          "noqo_p": 0.4946
+        },
+        "ey_pct": {
+          "all_r": -0.2602,
+          "all_p": 0.1146,
+          "noqo_r": -0.2659,
+          "noqo_p": 0.1066
+        },
+        "qo_pct": {
+          "all_r": -0.1254,
+          "all_p": 0.4531,
+          "noqo_r": -0.096,
+          "noqo_p": 0.5665
+        },
+        "in_n_pct": {
+          "all_r": -0.0201,
+          "all_p": 0.9045,
+          "noqo_r": -0.0467,
+          "noqo_p": 0.7806
+        }
+      }
+    },
+    "CurB_Even_SecDemeaned": {
+      "n_folios": 35,
+      "correlations": {
+        "edy_pct": {
+          "all_r": 0.1367,
+          "all_p": 0.4336,
+          "noqo_r": 0.151,
+          "noqo_p": 0.3866
+        },
+        "ar_pct": {
+          "all_r": -0.2616,
+          "all_p": 0.1289,
+          "noqo_r": -0.2053,
+          "noqo_p": 0.2367
+        },
+        "comm_a": {
+          "all_r": 0.402,
+          "all_p": 0.01668,
+          "noqo_r": 0.3574,
+          "noqo_p": 0.03502
+        },
+        "ol_pct": {
+          "all_r": -0.2989,
+          "all_p": 0.08112,
+          "noqo_r": -0.2852,
+          "noqo_p": 0.09681
+        },
+        "ey_pct": {
+          "all_r": -0.2776,
+          "all_p": 0.1064,
+          "noqo_r": -0.2611,
+          "noqo_p": 0.1298
+        },
+        "qo_pct": {
+          "all_r": -0.0514,
+          "all_p": 0.7693,
+          "noqo_r": -0.0878,
+          "noqo_p": 0.6159
+        },
+        "in_n_pct": {
+          "all_r": -0.2622,
+          "all_p": 0.1281,
+          "noqo_r": -0.2796,
+          "noqo_p": 0.1038
+        }
+      }
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

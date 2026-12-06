@@ -1,0 +1,56 @@
+{
+  "experiment": "Exp672: Multi-Scale Spatial Turn-On of aiin<->edy / ain<->ar Coupling (Line vs Paragraph vs Folio)",
+  "hand2_balneo": {
+    "scale1_raw_line": {
+      "n_aiin": 395,
+      "n_ain": 479,
+      "edy_aiin_pct": 25.22,
+      "edy_ain_pct": 21.37,
+      "edy_p": 0.002743,
+      "ar_aiin_pct": 4.51,
+      "ar_ain_pct": 5.69,
+      "ar_p": 0.1137
+    },
+    "scale1_para_demeaned_line": {
+      "edy_delta_pp": 0.265,
+      "edy_p": 0.927,
+      "ar_delta_pp": -0.28,
+      "ar_p": 0.2009
+    },
+    "scale2_folio_demeaned_para": {
+      "n_paras": 77,
+      "n_folios": 20,
+      "edy_r": 0.0699,
+      "edy_p": 0.5458,
+      "ar_r": -0.1259,
+      "ar_p": 0.2754
+    }
+  },
+  "all_currier_b": {
+    "scale1_raw_line": {
+      "n_aiin": 2303,
+      "n_ain": 1368,
+      "edy_aiin_pct": 14.15,
+      "edy_ain_pct": 15.83,
+      "edy_p": 0.003017,
+      "ar_aiin_pct": 8.43,
+      "ar_ain_pct": 7.96,
+      "ar_p": 0.05561
+    },
+    "scale1_para_demeaned_line": {
+      "edy_delta_pp": 0.35,
+      "edy_p": 0.1997,
+      "ar_delta_pp": -0.226,
+      "ar_p": 0.9329
+    },
+    "scale2_folio_demeaned_para": {
+      "n_paras": 392,
+      "n_folios": 67,
+      "edy_r": 0.0142,
+      "edy_p": 0.7794,
+      "ar_r": -0.1049,
+      "ar_p": 0.03798
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

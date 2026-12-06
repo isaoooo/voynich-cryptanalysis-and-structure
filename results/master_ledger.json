@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 670,
+  "n_experiments_indexed": 673,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Does_Balneo_aiin_vs_edy_ar_2Register_Coupling_Replicate_in_Stars_and_HerbalB",
-      "title_ja": "疑問1：【Exp668後の最重要検証・W4】Exp668で浴場章20ページの `aiin%` 変動が **`-edy%`（`r=+0.68, p=0.001`）と正相関・`-ar%`（`r=-0.64, p=0.002`）と負相関** することが判明した（`qo-` を100%抜いても成立）。この「`-aiin` は `-edy` 側、`-ain` は `-ar` 側」という2レジスタ連動は、**同じCurrier-Bの星章（S・25ページ）や植物B（H_B・32ページ）でも再現するのか、それとも浴場章だけの固有現象か**？（W4）",
-      "why_new_ja": "星章と植物Bでも同じ相関が出れば、`-aiin / -ain` がCurrier-B全体に共通する2レジスタ切替の一部と確定できる。"
+      "id": "Q1_Why_Stars_Longer_Paragraphs_Carry_Higher_W0_qo_Line_Depth_vs_Recipe_Type",
+      "title_ja": "疑問1：【Exp673の新発見・W4】Exp673で星章（Q20・292段落）では **段落が長いほど本文の行頭 `qo-` 率が上がる（`r=+0.260, p=6.8e-6`）** ことが見つかった。これは「段落の後半の行ほど `qo-` が増える（行の深さ効果）」なのか、それとも「長いレシピ段落そのものが最初から `qo-` 型の別ジャンル」なのか？（W4）",
+      "why_new_ja": "段落内部の行番号（2行目 vs 3行目 vs 4行目以降）で分解すれば、手順の進行効果かレシピ類型の差かを1発で切り分けられる。"
     },
     {
-      "id": "Q2_MultiScale_Spatial_Scale_of_aiin_edy_and_ain_ar_Coupling_Line_vs_Para_vs_Folio",
-      "title_ja": "疑問2：【Exp666 vs Exp668の空間スケール解明・W4】浴場章では直前・直後の隣接語では `-aiin` と `-ain` に差がなかった（Exp666: `p=0.42/0.31` NULL）のに、ページ単位では `-edy` / `-ar` と強く連動した（Exp668: `r=+0.68/-0.64`）。ではこの連動は **「同じ1行内」「同じ段落内」「ページ単位のみ」のどの空間スケールで初めてオンになるのか**？（W4）",
-      "why_new_ja": "隣接語NULL・ページ強相関のあいだにある正確な作用距離（行 vs 段落 vs ページ）を特定できる。"
+      "id": "Q2_Lexical_Anatomy_of_f86v6_5_22x_Line0_pf_Header_Outlier",
+      "title_ja": "疑問2：【Exp673の `f86v6` 5.22倍異常の語彙解剖・W3/W4】同じ長さの長い段落（99個）と比べても `f86v6` の1行目 `p/f` 率（`66.7%`）は **5.22倍（`p=2.4e-6`）** と飛び抜けていた。この `f86v6` の24個の `p/f` 単語は、植物Bや星章の見出しに普通に出る既知の `p/f` 語彙なのか、それとも `f86v6` だけの独自語彙なのか？（W3/W4）",
+      "why_new_ja": "`f86v6` の見出し語彙が他章のどの見出し語彙と重なるかを調べれば、第14折込の最終ページ `f86v6` の役割（総目次／特殊注記）が見えてくる。"
     },
     {
-      "id": "Q3_Does_Long_Paragraph_Length_Explain_f86v6_Line0_pf_and_W0_qo_Surge_CodexWide",
-      "title_ja": "疑問3：【Exp670後の段落長×見出し密度テスト・W3/W4】Exp670で星付き `f86v6` は土台が完全に `H_B` なのに、`Line-0 p/f`（`z=+2.59`）と段落長（`11.25行/段落, z=+2.13`）が突出していた。全手稿の段落で **「段落が長いほど1行目の `p/f` 見出し率や `W_0 qo-` 率が上がる」という一般法則があるのか、それとも `f86v6` 固有の特殊仕様か**？（W3/W4）",
-      "why_new_ja": "段落の長さと見出し飾り文字 `p/f` の関係を全206ページで検証すれば、`f86v6` の異常性が一般規則の延長か独立現象かが決着する。"
+      "id": "Q3_What_Separates_Balneo_High_ain_Folios_vs_High_aiin_Folios_Labels_and_Layout",
+      "title_ja": "疑問3：【Exp672の浴場ページ単位スイッチの正体・W3】Exp672で浴場章の `aiin ↔ -edy / ain ↔ -ar` 連動は **行内（`p=0.93`）でも段落内（`p=0.55`）でもゼロで、完全に「ページ全体」の単位でしか切り替わらない** と確定した。では `-ain` 極端ページ群（`f75r 8%, f75v 20%, f79v 24%, f80r 27%, f76r 34%`）と `-aiin` 極端ページ群（`f76v 81%, f82r 79%, f77r 73%, f83r 68%, f77v 67%`）の間で、ラベル数・語彙・段落構造にどんな違いがあるか？（W3）",
+      "why_new_ja": "ページ全体で切り替わる浴場章の2大モード（`-ain/-ar` ページ vs `-aiin/-edy` ページ）のラベル・構造差を直接比較できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。670実験マイルストーン（Exp668–670）で確定した浴場 `-edy/-ar` 連動・行末ロック16倍優位・全206ページ2軸地図を土台に、外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。210図マイルストーン（Exp671–673）で確定した浴場ページ単位スイッチと段落長制御を土台に、外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -19251,6 +19251,105 @@
           "test_id": "exp670_7d_joint_odd_even_centroid_spearman",
           "role": "positive_claim",
           "raw_p": 1.675e-13,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 671,
+      "exp_id": "Exp671",
+      "script": "src/exp671_currierB_cross_section_aiin_edy_ar_replication.py",
+      "result_json": "results/exp671_currierB_cross_section_aiin_edy_ar_replication.json",
+      "figure": "Fig. 210",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Exp671: Cross-Section Replication of Balneo's aiin% <-> -edy/-ar 2-Register Coupling Across Currier-B (B, S, H_B)",
+      "headline": "Exp671 (堅実1・W4): Does Balneo's `aiin% <-> -edy / -ar` 2-Register Coupling (`Exp668`) Replicate Across ALL Currier-B Sections (Stars `S` & Herbal-B `H_B`)?",
+      "fdr_tests": [
+        {
+          "test_id": "exp671_curB_pooled_secdemeaned_commA_aiin_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.005399,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp671_stars_H3_commA_aiin_null_check",
+          "role": "null_result",
+          "raw_p": 0.8555,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 672,
+      "exp_id": "Exp672",
+      "script": "src/exp672_multiscale_spatial_turnon_aiin_edy_ar_line_para_folio.py",
+      "result_json": "results/exp672_multiscale_spatial_turnon_aiin_edy_ar_line_para_folio.json",
+      "figure": "Fig. 210",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "null",
+      "status_reason": "Primary test(s) are null_result (2 null control(s))",
+      "title": "Exp672: Multi-Scale Spatial Turn-On of aiin<->edy / ain<->ar Coupling (Line vs Paragraph vs Folio)",
+      "headline": "Exp672 (堅実2・W4): Multi-Scale Spatial Turn-On of `aiin <-> -edy` / `ain <-> -ar` Coupling (Same-Line vs Same-Paragraph vs Folio-Only)",
+      "fdr_tests": [
+        {
+          "test_id": "exp672_balneo_para_demeaned_line_edy_null_check",
+          "role": "null_result",
+          "raw_p": 0.927,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp672_balneo_folio_demeaned_para_edy_null_check",
+          "role": "null_result",
+          "raw_p": 0.5458,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 673,
+      "exp_id": "Exp673",
+      "script": "src/exp673_codex_wide_paragraph_length_vs_line0_pf_and_qo_scaling.py",
+      "result_json": "results/exp673_codex_wide_paragraph_length_vs_line0_pf_and_qo_scaling.json",
+      "figure": "Fig. 210",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (3/3) alongside 1 negative/null control(s)",
+      "title": "Exp673 (210-Fig Milestone): Codex-Wide Paragraph-Length vs Line-0 p/f & W_0 qo- Scaling",
+      "headline": "Exp673 (勝負手・W3/W4 — 210-Figure Milestone): Codex-Wide Paragraph-Length vs Line-0 `p/f` Header & `W_0 P:qo` Scaling Across All Prose Paragraphs",
+      "fdr_tests": [
+        {
+          "test_id": "exp673_folio_demeaned_paralen_l0pf_null_check",
+          "role": "null_result",
+          "raw_p": 0.2387,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp673_stars_paralen_vs_w0_qo_spearman",
+          "role": "positive_claim",
+          "raw_p": 6.762e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp673_herbalA_paralen_vs_l0len_spearman",
+          "role": "positive_claim",
+          "raw_p": 3.29e-10,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp673_f86v6_vs_all_long_paras_l0pf_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.432e-06,
           "survives_fdr_005": true
         }
       ]

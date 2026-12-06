@@ -686,6 +686,9 @@ from exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars import run_exp667
 from exp668_balneo_folio_aiin_swing_parchment_vs_register import run_exp668
 from exp669_external_benchmark_99pct_phonotactic_line_closer_split import run_exp669
 from exp670_670exp_milestone_f86v6_full_ms_2axis_scan import run_exp670
+from exp671_currierB_cross_section_aiin_edy_ar_replication import run_exp671
+from exp672_multiscale_spatial_turnon_aiin_edy_ar_line_para_folio import run_exp672
+from exp673_codex_wide_paragraph_length_vs_line0_pf_and_qo_scaling import run_exp673
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -695,7 +698,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.89.0 — 670-Exp Milestone: 670 Experiments, 209 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.90.0 — 210-Fig Milestone: 673 Experiments, 210 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1383,6 +1386,9 @@ def main():
     r668 = run_exp668()
     r669 = run_exp669()
     r670 = run_exp670()
+    r671 = run_exp671()
+    r672 = run_exp672()
+    r673 = run_exp673()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2258,6 +2264,9 @@ def main():
             "exp668_balneo_edy_aiin_r": r668["folio_register_correlations"]["edy_pct"]["all_r"],
             "exp669_ms408_wlast_or_vs_ext_ratio": r669["summary"]["wlast_or_ratio_vs_max_ext"],
             "exp670_7d_oe_centroid_r": r670["joint_7d_odd_even_centroid_r"],
+            "exp671_curB_pooled_commA_aiin_r": r671["subsets"]["CurB_Pooled_SecDemeaned"]["correlations"]["comm_a"]["all_r"],
+            "exp672_balneo_para_demeaned_edy_p": r672["hand2_balneo"]["scale1_para_demeaned_line"]["edy_p"],
+            "exp673_f86v6_vs_long_paras_l0pf_or": r673["f86v6_length_matched_control"]["ALL_LONG"]["f86v6_vs_ctrl_or"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

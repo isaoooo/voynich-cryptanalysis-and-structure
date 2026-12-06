@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 670,
-  "n_edges": 977,
+  "n_nodes": 673,
+  "n_edges": 981,
   "status_counts": {
     "refuted": 40,
-    "supported": 538,
-    "null": 74,
+    "supported": 540,
+    "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 796,
+    "derived_from": 800,
     "refutes": 15,
     "synthesizes": 133,
     "narrows": 33
@@ -22474,6 +22474,11 @@
           "exp_id": "Exp668",
           "exp_num": 668,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp672",
+          "exp_num": 672,
+          "relation": "derived_from"
         }
       ]
     },
@@ -22543,7 +22548,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp671",
+          "exp_num": 671,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp672",
+          "exp_num": 672,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp669",
@@ -22587,6 +22603,86 @@
           "exp_id": "Exp667",
           "exp_num": 667,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp673",
+          "exp_num": 673,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp671",
+      "exp_num": 671,
+      "title": "Exp671: Cross-Section Replication of Balneo's aiin% <-> -edy/-ar 2-Register Coupling Across Currier-B (B, S, H_B)",
+      "headline": "Exp671 (堅実1・W4): Does Balneo's `aiin% <-> -edy / -ar` 2-Register Coupling (`Exp668`) Replicate Across ALL Currier-B Sections (Stars `S` & Herbal-B `H_B`)?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 210",
+      "script": "src/exp671_currierB_cross_section_aiin_edy_ar_replication.py",
+      "parents": [
+        {
+          "exp_id": "Exp668",
+          "exp_num": 668,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp672",
+      "exp_num": 672,
+      "title": "Exp672: Multi-Scale Spatial Turn-On of aiin<->edy / ain<->ar Coupling (Line vs Paragraph vs Folio)",
+      "headline": "Exp672 (堅実2・W4): Multi-Scale Spatial Turn-On of `aiin <-> -edy` / `ain <-> -ar` Coupling (Same-Line vs Same-Paragraph vs Folio-Only)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "null",
+      "status_reason": "Primary test(s) are null_result (2 null control(s))",
+      "figure": "Fig. 210",
+      "script": "src/exp672_multiscale_spatial_turnon_aiin_edy_ar_line_para_folio.py",
+      "parents": [
+        {
+          "exp_id": "Exp666",
+          "exp_num": 666,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp668",
+          "exp_num": 668,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp673",
+      "exp_num": 673,
+      "title": "Exp673 (210-Fig Milestone): Codex-Wide Paragraph-Length vs Line-0 p/f & W_0 qo- Scaling",
+      "headline": "Exp673 (勝負手・W3/W4 — 210-Figure Milestone): Codex-Wide Paragraph-Length vs Line-0 `p/f` Header & `W_0 P:qo` Scaling Across All Prose Paragraphs",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (3/3) alongside 1 negative/null control(s)",
+      "figure": "Fig. 210",
+      "script": "src/exp673_codex_wide_paragraph_length_vs_line0_pf_and_qo_scaling.py",
+      "parents": [
+        {
+          "exp_id": "Exp670",
+          "exp_num": 670,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -31378,12 +31474,48 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp666",
+      "target": "Exp672",
+      "source_num": 666,
+      "target_num": 672,
+      "relation": "derived_from",
+      "note": "Cited in Exp672 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp667",
       "target": "Exp670",
       "source_num": 667,
       "target_num": 670,
       "relation": "synthesizes",
       "note": "670-Experiment Milestone: Full-MS 206-folio 2-axis scan (7D Odd->Even centroid r=+0.901 p=1.7e-13) places 9/10 Substrate neighbors of f86v6 in H_B/Q14 (f94r, f34r, f33r, f86v5) while marking f86v6 as an extreme +5.51 SD Line-0 p/f outlier from S — confirming f86v6 is a header-dense H_B page",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp668",
+      "target": "Exp671",
+      "source_num": 668,
+      "target_num": 671,
+      "relation": "derived_from",
+      "note": "Cross-section Currier-B test proves Balneo's aiin%<->-edy/-ar coupling (r=+0.68/-0.64) is Balneo-specific: Stars H3 Comm A is NULL (r=-0.04, p=0.86), Herbal-B is weak/NS (p=0.11..0.35), while pooled section-demeaned Currier-B Comm A remains positive (r=+0.322, p=0.0054)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp668",
+      "target": "Exp672",
+      "source_num": 668,
+      "target_num": 672,
+      "relation": "derived_from",
+      "note": "Multi-scale spatial turn-on audit proves Balneo's aiin<->edy/ar coupling vanishes completely at Line scale (para-demeaned p=0.93 NULL) and Paragraph scale (folio-demeaned p=0.55 NULL), operating strictly at the Whole-Folio scale",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp670",
+      "target": "Exp673",
+      "source_num": 670,
+      "target_num": 673,
+      "relation": "derived_from",
+      "note": "210-Figure Milestone: Codex-wide audit of 739 prose paragraphs proves folio-demeaned paragraph length does NOT raise Line-0 p/f (p=0.24 NULL; Stars W_0 qo- r=+0.26 p=6.8e-6; H_A L0_len r=-0.45 p=3.3e-10), and f86v6 remains a 5.22x Line-0 p/f outlier (p=2.4e-6) even against 99 length-matched long paragraphs",
       "evidence_source": "curated"
     }
   ]

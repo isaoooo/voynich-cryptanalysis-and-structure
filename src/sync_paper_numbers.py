@@ -548,6 +548,9 @@ def sync_paper_numbers() -> Path:
     r668 = load("exp668_balneo_folio_aiin_swing_parchment_vs_register.json")
     r669 = load("exp669_external_benchmark_99pct_phonotactic_line_closer_split.json")
     r670 = load("exp670_670exp_milestone_f86v6_full_ms_2axis_scan.json")
+    r671 = load("exp671_currierB_cross_section_aiin_edy_ar_replication.json")
+    r672 = load("exp672_multiscale_spatial_turnon_aiin_edy_ar_line_para_folio.json")
+    r673 = load("exp673_codex_wide_paragraph_length_vs_line0_pf_and_qo_scaling.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1263,6 +1266,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixSixEightEdyAiinR}}{{{r668['folio_register_correlations']['edy_pct']['all_r']:+.3f}}}",
         f"\\newcommand{{\\ExpSixSixNineWlastRatio}}{{{r669['summary']['wlast_or_ratio_vs_max_ext']:.1f}}}",
         f"\\newcommand{{\\ExpSixSevenZeroSevenDR}}{{{r670['joint_7d_odd_even_centroid_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSixSevenOneCurBCommAR}}{{{r671['subsets']['CurB_Pooled_SecDemeaned']['correlations']['comm_a']['all_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSixSevenTwoLineDmP}}{{{r672['hand2_balneo']['scale1_para_demeaned_line']['edy_p']:.3f}}}",
+        f"\\newcommand{{\\ExpSixSevenThreeLongPfOr}}{{{r673['f86v6_length_matched_control']['ALL_LONG']['f86v6_vs_ctrl_or']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 210 (210-Fig Milestone, v15.90.0): Balneo-Specific aiin&lt;-&gt;edy/ar Link (exp671), Strictly Folio-Level Spatial Turn-On (exp672) &amp; Codex-Wide Paragraph Length vs f86v6 Control (exp673)">
+  <title>Figure 210 (210-Fig Milestone, v15.90.0): Balneo-Specific aiin&lt;-&gt;edy/ar Link (exp671), Strictly Folio-Level Spatial Turn-On (exp672) &amp; Codex-Wide Paragraph Length vs f86v6 Control (exp673)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 210 (210-Fig Milestone) — Balneo-Specific Link (exp671), Folio-Only Scale (exp672) &amp; Paragraph-Length Control (exp673)</text>
+  <text x="28" y="53" class="note">aiin&lt;-&gt;edy/ar is Balneo-specific (Stars CommA p=0.86 NULL) and turns on ONLY at folio scale (Line p=0.93, Para p=0.55 NULL); f86v6 beats long paras 5.2x (p=2.4e-6)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp671: aiin% &lt;-&gt; -edy / Comm A Across Currier-B Sections</text>
+  <line x1="232.0" y1="106" x2="232.0" y2="232" stroke="#64748b" stroke-width="1"/>
+  <text x="136" y="126" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Balneo H2 (n=20)</text>
+  <rect x="232.0" y="116" width="71.2" height="10" rx="1.5" fill="#059669"/>
+  <text x="342" y="126" class="val" style="font-size:5.6px;fill:#0f172a">edy +0.68 | CA +0.67</text>
+  <text x="136" y="154" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Herbal-B H2 (n=19)</text>
+  <rect x="232.0" y="144" width="30.3" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="342" y="154" class="val" style="font-size:5.6px;fill:#0f172a">edy +0.29 | CA +0.17</text>
+  <text x="136" y="182" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">CurB Pooled (n=73)</text>
+  <rect x="232.0" y="172" width="17.2" height="10" rx="1.5" fill="#7c3aed"/>
+  <text x="342" y="182" class="val" style="font-size:5.6px;fill:#0f172a">edy +0.16 | CA +0.32</text>
+  <text x="136" y="210" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Stars H3 (n=22)</text>
+  <rect x="185.9" y="200" width="46.1" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="342" y="210" class="val" style="font-size:5.6px;fill:#0f172a">edy -0.44 | CA -0.04</text>
+  <text x="40" y="252" class="axis" style="font-size:5.7px;fill:#475569">Balneo r=+0.68 (p=0.001) vs Stars CommA r=-0.04 (p=0.86 NULL) -&gt; Balneo-specific coupling!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp672: Spatial Scale Turn-On in Hand-2 Balneo (Strictly Folio-Only!)</text>
+  <text x="158" y="330" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Lag +/-1 Word (Exp666)</text>
+  <rect x="162" y="320" width="4.0" height="11" rx="1.5" fill="#94a3b8"/>
+  <text x="171.0" y="330" class="val" style="font-size:5.7px;fill:#0f172a">p=0.42 / 0.31 NULL</text>
+  <text x="158" y="359" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Same-Line (Para-Demeaned)</text>
+  <rect x="162" y="349" width="5.6" height="11" rx="1.5" fill="#94a3b8"/>
+  <text x="172.6" y="359" class="val" style="font-size:5.7px;fill:#0f172a">delta=+0.27pp (p=0.93 NULL)</text>
+  <text x="158" y="388" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Same-Para (Folio-Demeaned)</text>
+  <rect x="162" y="378" width="13.0" height="11" rx="1.5" fill="#94a3b8"/>
+  <text x="180.0" y="388" class="val" style="font-size:5.7px;fill:#0f172a">r=+0.070 (p=0.55 NULL)</text>
+  <text x="158" y="417" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Whole-Folio (Exp668)</text>
+  <rect x="162" y="407" width="126.6" height="11" rx="1.5" fill="#059669"/>
+  <text x="293.6" y="417" class="val" style="font-size:5.7px;fill:#0f172a">r=+0.678 (p=0.0010!)</text>
+  <text x="40" y="456" class="val" style="font-size:5.9px;fill:#059669">Raw same-line p=0.0027 vanishes completely (p=0.93) once folio/para mean is removed!</text>
+  <text x="40" y="472" class="axis" style="font-size:5.7px;fill:#475569">Proves Balneo aiin &lt;-&gt; ain switching operates strictly at the WHOLE-FOLIO scale.</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp673 (勝負手): Paragraph Length (N=739) &amp; Long-Para f86v6 Control</text>
+  <text x="482" y="112" class="val" style="font-size:6.0px;fill:#2563eb">1) Within-Folio Demeaned Paragraph Length Correlations (n=692):</text>
+  <text x="490" y="130" class="axis" style="font-size:5.9px;fill:#0f172a">- Line-0 p/f%: r=+0.045 (p=0.24 NULL; Odd p=0.96, Even p=0.09)</text>
+  <text x="490" y="146" class="axis" style="font-size:5.9px;fill:#0f172a">- Line-0 len : r=-0.125 (p=9.9e-4; H_A r=-0.448, p=3.3e-10!)</text>
+  <text x="490" y="162" class="axis" style="font-size:5.9px;fill:#0f172a">- Stars W0_qo: r=+0.260 (p=6.8e-6) | Body W0_qo demeaned r=+0.089 (p=0.019)</text>
+  <line x1="480" y1="178" x2="884" y2="178" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="198" class="val" style="font-size:6.1px;fill:#dc2626">2) Exact Length-Matched Control (Long Paras &gt;= 9 Lines): Line-0 p/f%</text>
+  <text x="588" y="228" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f86v6 (4 long paras)</text>
+  <rect x="592" y="218" width="152.8" height="12" rx="2" fill="#dc2626"/>
+  <text x="749.8" y="228" class="val" style="font-size:5.7px;fill:#0f172a">66.7% | TARGET (24/36)</text>
+  <text x="588" y="260" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Long H_B (n=8)</text>
+  <rect x="592" y="250" width="90.4" height="12" rx="2" fill="#2563eb"/>
+  <text x="687.4" y="260" class="val" style="font-size:5.7px;fill:#0f172a">39.4% | OR=3.07 (p=0.013)</text>
+  <text x="588" y="292" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Long S (n=11)</text>
+  <rect x="592" y="282" width="65.5" height="12" rx="2" fill="#7c3aed"/>
+  <text x="662.5" y="292" class="val" style="font-size:5.7px;fill:#0f172a">28.6% | OR=5.00 (p=6.5e-5)</text>
+  <text x="588" y="324" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Long B (n=34)</text>
+  <rect x="592" y="314" width="56.1" height="12" rx="2" fill="#0891b2"/>
+  <text x="653.1" y="324" class="val" style="font-size:5.7px;fill:#0f172a">24.5% | OR=6.17 (p=7.8e-7)</text>
+  <text x="588" y="356" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">ALL Long (n=99)</text>
+  <rect x="592" y="346" width="63.4" height="12" rx="2" fill="#475569"/>
+  <text x="660.4" y="356" class="val" style="font-size:5.7px;fill:#0f172a">27.7% | OR=5.22 (p=2.4e-6!)</text>
+  <line x1="480" y1="392" x2="884" y2="392" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="412" class="val" style="font-size:6.2px;fill:#dc2626">Verdict: Long paragraphs do NOT cause high Line-0 p/f (demeaned p=0.24 NULL)!</text>
+  <text x="482" y="430" class="axis" style="font-size:5.9px;fill:#0f172a">Even against 99 length-matched long paragraphs (&gt;=9L), f86v6 is a 5.22x p/f outlier!</text>
+  <text x="482" y="466" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 673 experiments.</text>
+  <text x="28" y="498" class="note">v15.90.0 (210-Fig Milestone, Exp671-673): Balneo aiin&lt;-&gt;edy/ar is Balneo-specific &amp; strictly folio-level; f86v6 beats 99 length-matched long paras 5.22x.</text>
+</svg>

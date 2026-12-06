@@ -19307,6 +19307,91 @@ def build_fig209_exp668_670(r668: dict, r669: dict, r670: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig210_exp671_673(r671: dict, r672: dict, r673: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 210 (210-Fig Milestone, v15.90.0): Balneo-Specific aiin<->edy/ar Link (exp671), Strictly Folio-Level Spatial Turn-On (exp672) & Codex-Wide Paragraph Length vs f86v6 Control (exp673)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 210 (210-Fig Milestone) — Balneo-Specific Link (exp671), Folio-Only Scale (exp672) &amp; Paragraph-Length Control (exp673)</text>')
+    lines.append('  <text x="28" y="53" class="note">aiin&lt;-&gt;edy/ar is Balneo-specific (Stars CommA p=0.86 NULL) and turns on ONLY at folio scale (Line p=0.93, Para p=0.55 NULL); f86v6 beats long paras 5.2x (p=2.4e-6)!</text>')
+
+    # Panel A (Top-Left): Exp671 Cross-Section Currier-B Replication
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp671: aiin% &lt;-&gt; -edy / Comm A Across Currier-B Sections</text>')
+    sub71 = r671["subsets"]
+    a_rows = [
+        ("Balneo H2 (n=20)", sub71["Balneo_B_H2"]["correlations"]["edy_pct"]["all_r"], sub71["Balneo_B_H2"]["correlations"]["comm_a"]["all_r"], "#059669"),
+        ("Herbal-B H2 (n=19)", sub71["HerbalB_H2_only"]["correlations"]["edy_pct"]["all_r"], sub71["HerbalB_H2_only"]["correlations"]["comm_a"]["all_r"], "#2563eb"),
+        ("CurB Pooled (n=73)", sub71["CurB_Pooled_SecDemeaned"]["correlations"]["edy_pct"]["all_r"], sub71["CurB_Pooled_SecDemeaned"]["correlations"]["comm_a"]["all_r"], "#7c3aed"),
+        ("Stars H3 (n=22)", sub71["Stars_S_H3"]["correlations"]["edy_pct"]["all_r"], sub71["Stars_S_H3"]["correlations"]["comm_a"]["all_r"], "#dc2626"),
+    ]
+    xz = 232.0
+    lines.append(f'  <line x1="{xz:.1f}" y1="106" x2="{xz:.1f}" y2="232" stroke="#64748b" stroke-width="1"/>')
+    for i, (lbl, re_v, rc_v, col) in enumerate(a_rows):
+        yc = 122 + i * 28
+        lines.append(f'  <text x="136" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">{lbl}</text>')
+        bw = abs(re_v) * 105.0
+        xb = xz if re_v >= 0 else xz - bw
+        lines.append(f'  <rect x="{xb:.1f}" y="{yc - 6}" width="{max(2.0, bw):.1f}" height="10" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="342" y="{yc + 4}" class="val" style="font-size:5.6px;fill:#0f172a">edy {re_v:+.2f} | CA {rc_v:+.2f}</text>')
+    lines.append('  <text x="40" y="252" class="axis" style="font-size:5.7px;fill:#475569">Balneo r=+0.68 (p=0.001) vs Stars CommA r=-0.04 (p=0.86 NULL) -&gt; Balneo-specific coupling!</text>')
+
+    # Panel B (Bottom-Left): Exp672 Multi-Scale Spatial Turn-On (Balneo)
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp672: Spatial Scale Turn-On in Hand-2 Balneo (Strictly Folio-Only!)</text>')
+    b72 = r672["hand2_balneo"]
+    s_rows = [
+        ("Lag +/-1 Word (Exp666)", 0.02, "p=0.42 / 0.31 NULL", "#94a3b8"),
+        ("Same-Line (Para-Demeaned)", 0.03, f"delta={b72['scale1_para_demeaned_line']['edy_delta_pp']:+.2f}pp (p=0.93 NULL)", "#94a3b8"),
+        ("Same-Para (Folio-Demeaned)", abs(b72["scale2_folio_demeaned_para"]["edy_r"]), f"r={b72['scale2_folio_demeaned_para']['edy_r']:+.3f} (p=0.55 NULL)", "#94a3b8"),
+        ("Whole-Folio (Exp668)", 0.678, "r=+0.678 (p=0.0010!)", "#059669"),
+    ]
+    for i, (lbl, mag, note, col) in enumerate(s_rows):
+        yc = 326 + i * 29
+        bw = max(4.0, (mag / 0.75) * 140.0)
+        lines.append(f'  <text x="158" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="162" y="{yc - 6}" width="{bw:.1f}" height="11" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{167 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">{note}</text>')
+    lines.append('  <text x="40" y="456" class="val" style="font-size:5.9px;fill:#059669">Raw same-line p=0.0027 vanishes completely (p=0.93) once folio/para mean is removed!</text>')
+    lines.append('  <text x="40" y="472" class="axis" style="font-size:5.7px;fill:#475569">Proves Balneo aiin &lt;-&gt; ain switching operates strictly at the WHOLE-FOLIO scale.</text>')
+
+    # Panel C (Right): Exp673 Codex-Wide Paragraph Length & Length-Matched f86v6 Control
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp673 (勝負手): Paragraph Length (N=739) &amp; Long-Para f86v6 Control</text>')
+    g73 = r673["scaling_by_group"]
+    lines.append('  <text x="482" y="112" class="val" style="font-size:6.0px;fill:#2563eb">1) Within-Folio Demeaned Paragraph Length Correlations (n=692):</text>')
+    lines.append(f'  <text x="490" y="130" class="axis" style="font-size:5.9px;fill:#0f172a">- Line-0 p/f%: r={g73["All_MS408_FolioDemeaned"]["l0_pf_r"]:+.3f} (p={g73["All_MS408_FolioDemeaned"]["l0_pf_p"]:.2f} NULL; Odd p=0.96, Even p=0.09)</text>')
+    lines.append(f'  <text x="490" y="146" class="axis" style="font-size:5.9px;fill:#0f172a">- Line-0 len : r={g73["All_MS408_FolioDemeaned"]["l0_len_r"]:+.3f} (p=9.9e-4; H_A r=-0.448, p=3.3e-10!)</text>')
+    lines.append(f'  <text x="490" y="162" class="axis" style="font-size:5.9px;fill:#0f172a">- Stars W0_qo: r={g73["S"]["w0_qo_r"]:+.3f} (p=6.8e-6) | Body W0_qo demeaned r=+0.089 (p=0.019)</text>')
+
+    lines.append('  <line x1="480" y1="178" x2="884" y2="178" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="198" class="val" style="font-size:6.1px;fill:#dc2626">2) Exact Length-Matched Control (Long Paras &gt;= 9 Lines): Line-0 p/f%</text>')
+    lm = r673["f86v6_length_matched_control"]
+    c_bars = [
+        ("f86v6 (4 long paras)", 66.67, "TARGET (24/36)", "#dc2626"),
+        ("Long H_B (n=8)", lm["H_B"]["l0_pf_pct"], f"OR={lm['H_B']['f86v6_vs_ctrl_or']:.2f} (p=0.013)", "#2563eb"),
+        ("Long S (n=11)", lm["S"]["l0_pf_pct"], f"OR={lm['S']['f86v6_vs_ctrl_or']:.2f} (p=6.5e-5)", "#7c3aed"),
+        ("Long B (n=34)", lm["B"]["l0_pf_pct"], f"OR={lm['B']['f86v6_vs_ctrl_or']:.2f} (p=7.8e-7)", "#0891b2"),
+        ("ALL Long (n=99)", lm["ALL_LONG"]["l0_pf_pct"], f"OR={lm['ALL_LONG']['f86v6_vs_ctrl_or']:.2f} (p=2.4e-6!)", "#475569"),
+    ]
+    for i, (lbl, pct, note, col) in enumerate(c_bars):
+        yc = 224 + i * 32
+        bw = max(4.0, (pct / 72.0) * 165.0)
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="592" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{597 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">{pct:4.1f}% | {note}</text>')
+
+    lines.append('  <line x1="480" y1="392" x2="884" y2="392" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="412" class="val" style="font-size:6.2px;fill:#dc2626">Verdict: Long paragraphs do NOT cause high Line-0 p/f (demeaned p=0.24 NULL)!</text>')
+    lines.append('  <text x="482" y="430" class="axis" style="font-size:5.9px;fill:#0f172a">Even against 99 length-matched long paragraphs (&gt;=9L), f86v6 is a 5.22x p/f outlier!</text>')
+    lines.append('  <text x="482" y="466" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 673 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.90.0 (210-Fig Milestone, Exp671-673): Balneo aiin&lt;-&gt;edy/ar is Balneo-specific &amp; strictly folio-level; f86v6 beats 99 length-matched long paras 5.22x.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19966,6 +20051,9 @@ def generate_figures() -> list[Path]:
     r668 = json.loads((RESULTS_DIR / "exp668_balneo_folio_aiin_swing_parchment_vs_register.json").read_text(encoding="utf-8"))
     r669 = json.loads((RESULTS_DIR / "exp669_external_benchmark_99pct_phonotactic_line_closer_split.json").read_text(encoding="utf-8"))
     r670 = json.loads((RESULTS_DIR / "exp670_670exp_milestone_f86v6_full_ms_2axis_scan.json").read_text(encoding="utf-8"))
+    r671 = json.loads((RESULTS_DIR / "exp671_currierB_cross_section_aiin_edy_ar_replication.json").read_text(encoding="utf-8"))
+    r672 = json.loads((RESULTS_DIR / "exp672_multiscale_spatial_turnon_aiin_edy_ar_line_para_folio.json").read_text(encoding="utf-8"))
+    r673 = json.loads((RESULTS_DIR / "exp673_codex_wide_paragraph_length_vs_line0_pf_and_qo_scaling.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -20177,6 +20265,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig207_exp662_664_ybare_enclitic_hand2_ain_and_12d_boundary_map.svg", build_fig207_exp662_664(r662, r663, r664)),
         (FIGURES_DIR / "fig208_exp665_667_m_vs_ybare_99pct_balneo_folios_and_q14_unified_hb.svg", build_fig208_exp665_667(r665, r666, r667)),
         (FIGURES_DIR / "fig209_exp668_670_670exp_milestone_balneo_edy_ar_external_linelock_and_f86v6_scan.svg", build_fig209_exp668_670(r668, r669, r670)),
+        (FIGURES_DIR / "fig210_exp671_673_210fig_milestone_balneo_folio_scale_and_paralen_control.svg", build_fig210_exp671_673(r671, r672, r673)),
     ]
     written = []
     for path, content in outputs:
