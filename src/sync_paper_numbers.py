@@ -446,6 +446,9 @@ def sync_paper_numbers() -> Path:
     r566 = load("exp566_edy_vs_in_pure68_root_inventory_and_section_consistency.json")
     r567 = load("exp567_edy_vs_ey_minimal_pair_section_invariance_and_left_context.json")
     r568 = load("exp568_cross_language_720bijection_and_physical_label_suffix_anchor.json")
+    r569 = load("exp569_edy_ey_self_chain_inline_vs_linewrap_and_switch_triggers.json")
+    r570 = load("exp570_570exp_milestone_balneo_label_vs_prose_same_stem_y_vs_edy_pairs.json")
+    r571 = load("exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1059,6 +1062,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveSixSixDisjQoEdy}}{{{r566['disjoint_qo_pct_edy_high']:.2f}\\%}}",
         f"\\newcommand{{\\ExpFiveSixSevenPrevEdyPp}}{{{r567['all_currier_b']['prev_suffix_diff_pp']['edy']['mean_diff_pp']:+.2f}}}",
         f"\\newcommand{{\\ExpFiveSixEightLabEdyOr}}{{{r568['part_b_physical_label_anchor']['edy_collapse_all_labels_vs_prose_or']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveSixNineWrapOr}}{{{r569['line_wrap_last_edy_ey_to_next_first_edy_ey']['all']['fisher_or']:.2f}}}",
+        f"\\newcommand{{\\ExpFiveSevenZeroShOr}}{{{r570['shared_stem_controlled_y_vs_edy_shift']['fisher_or_y_over_edy_in_labels']:.2f}}}",
+        f"\\newcommand{{\\ExpFiveSevenOneQTwoYPos}}{{{r571['part_b_pharma_lf_y_vs_olor_prose_transfer']['q20_line_pos_lf_y_mean']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

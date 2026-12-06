@@ -1,0 +1,78 @@
+{
+  "experiment": "Exp570 (570-Experiment Milestone): Same-Stem Label-vs-Prose Suffix Switching (X+y on Labels vs X+edy in Prose)",
+  "balneo_y_labels_n": 31,
+  "balneo_y_labels_matching_balneo_prose_X_edy": 6,
+  "balneo_y_labels_matching_balneo_prose_X_edy_pct": 19.35,
+  "balneo_y_labels_matching_balneo_prose_X_y_pct": 35.48,
+  "balneo_y_labels_matching_balneo_prose_any_pct": 54.84,
+  "pharma_lf_y_labels_matching_balneo_prose_X_edy_pct": 10.0,
+  "balneo_vs_pharma_X_edy_overlap_or": 2.16,
+  "balneo_vs_pharma_X_edy_overlap_p": 0.319,
+  "same_folio_balneo_y_to_prose_edy": {
+    "obs_hits": 3,
+    "null_mean_hits": 2.82,
+    "perm_p_1000x": 0.6484
+  },
+  "same_folio_all_balneo_labels_to_prose_any_stem": {
+    "n_labels": 126,
+    "obs_hits": 52,
+    "null_mean_hits": 52.97,
+    "perm_p_1000x": 0.6623
+  },
+  "shared_stem_controlled_y_vs_edy_shift": {
+    "n_shared_stems": 38,
+    "label_y_vs_edy": [
+      14,
+      13
+    ],
+    "prose_y_vs_edy": [
+      228,
+      746
+    ],
+    "fisher_or_y_over_edy_in_labels": 3.524,
+    "fisher_p": 0.002008,
+    "odd_label_y_vs_edy": [
+      7,
+      6
+    ],
+    "even_label_y_vs_edy": [
+      7,
+      7
+    ]
+  },
+  "zodiac_y_labels_matching_currierB_X_edy_pct": 11.63,
+  "top_balneo_same_stem_label_y_vs_prose_edy_pairs": [
+    {
+      "stem": "lch",
+      "label_y": 1,
+      "label_edy": 0,
+      "prose_y": 5,
+      "prose_edy": 51,
+      "prose_edy_share_pct": 91.1
+    },
+    {
+      "stem": "ot",
+      "label_y": 1,
+      "label_edy": 4,
+      "prose_y": 16,
+      "prose_edy": 45,
+      "prose_edy_share_pct": 73.8
+    },
+    {
+      "stem": "olk",
+      "label_y": 1,
+      "label_edy": 0,
+      "prose_y": 12,
+      "prose_edy": 19,
+      "prose_edy_share_pct": 61.3
+    },
+    {
+      "stem": "olsh",
+      "label_y": 1,
+      "label_edy": 0,
+      "prose_y": 0,
+      "prose_edy": 15,
+      "prose_edy_share_pct": 100.0
+    }
+  ]
+}

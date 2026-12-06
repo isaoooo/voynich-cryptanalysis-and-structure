@@ -178,6 +178,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (563, 567, "derived_from", "Left-context self-chains (23/24 prev -edy/+9.7pp, prev -ey/-12.7pp) & section breakdown"),
     (565, 568, "refutes", "Shuffled Italian NegCtrl (r=+0.678, rank 2/720) refutes Exp565 6!=720 bijection as frequency mirage"),
     (388, 568, "derived_from", "Dialect-controlled physical diagram label anchor (-edy collapse OR=0.165, within-Balneo -y OR=4.30)"),
+    (567, 569, "derived_from", "-edy/-ey self-chains cross mid-paragraph line wraps (OR=2.49, p=1.6e-20) via paragraph register"),
+    (568, 570, "derived_from", "570-Exp Milestone: 38 shared Balneo stems flip -edy->-y on @Ln labels (OR=3.52, p=0.002); same-folio null"),
+    (568, 571, "derived_from", "Zodiac Pre-Solstice 0% -edy vs Post 12.6% (OR=3.71) & Pharma @Lf -y vs -ol/-or Q20 pos split (p=2e-9)"),
+    (485, 571, "synthesizes", "Extends Zodiac solstice anchor from V:a/V:e vowels to 6-suffix register"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

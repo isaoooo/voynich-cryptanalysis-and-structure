@@ -584,6 +584,9 @@ from exp565_torture_tested_6suffix_to_latin_inflection_720bijection import run_e
 from exp566_edy_vs_in_pure68_root_inventory_and_section_consistency import run_exp566
 from exp567_edy_vs_ey_minimal_pair_section_invariance_and_left_context import run_exp567
 from exp568_cross_language_720bijection_and_physical_label_suffix_anchor import run_exp568
+from exp569_edy_ey_self_chain_inline_vs_linewrap_and_switch_triggers import run_exp569
+from exp570_570exp_milestone_balneo_label_vs_prose_same_stem_y_vs_edy_pairs import run_exp570
+from exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer import run_exp571
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -593,7 +596,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.55.0 — 568 Experiments, 175 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.56.0 — 571 Experiments, 176 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1179,6 +1182,9 @@ def main():
     r566 = run_exp566()
     r567 = run_exp567()
     r568 = run_exp568()
+    r569 = run_exp569()
+    r570 = run_exp570()
+    r571 = run_exp571()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1952,6 +1958,9 @@ def main():
             "exp566_disjoint_qo_mwu_p": r566["disjoint_qo_mwu_p"],
             "exp567_prev_edy_self_chain_pp": r567["all_currier_b"]["prev_suffix_diff_pp"]["edy"]["mean_diff_pp"],
             "exp568_labels_edy_collapse_or": r568["part_b_physical_label_anchor"]["edy_collapse_all_labels_vs_prose_or"],
+            "exp569_linewrap_edy_ey_or": r569["line_wrap_last_edy_ey_to_next_first_edy_ey"]["all"]["fisher_or"],
+            "exp570_balneo_shared_stem_y_or": r570["shared_stem_controlled_y_vs_edy_shift"]["fisher_or_y_over_edy_in_labels"],
+            "exp571_q20_lf_y_vs_olor_pos_p": r571["part_b_pharma_lf_y_vs_olor_prose_transfer"]["q20_line_pos_mwu_p"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

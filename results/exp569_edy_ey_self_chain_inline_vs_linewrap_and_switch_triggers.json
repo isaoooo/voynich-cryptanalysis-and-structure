@@ -1,0 +1,249 @@
+{
+  "experiment": "Exp569: Inline vs Cross-Line-Break Persistence & Switch-Trigger Anatomy of -edy/-ey Self-Chains",
+  "inline_adjacent_edy_ey": {
+    "all": {
+      "n_edy_ey_pairs": 2332,
+      "counts_ee_ey_ye_yy": [
+        1005,
+        418,
+        357,
+        552
+      ],
+      "same_pct": 66.77,
+      "expected_same_pct": 51.85,
+      "excess_same_pp": 14.91,
+      "fisher_or": 3.7176,
+      "fisher_p": 1.005e-50
+    },
+    "odd": {
+      "n_edy_ey_pairs": 1123,
+      "counts_ee_ey_ye_yy": [
+        444,
+        211,
+        175,
+        293
+      ],
+      "same_pct": 65.63,
+      "expected_same_pct": 50.85,
+      "excess_same_pp": 14.78,
+      "fisher_or": 3.5231,
+      "fisher_p": 4.47e-24
+    },
+    "even": {
+      "n_edy_ey_pairs": 1209,
+      "counts_ee_ey_ye_yy": [
+        561,
+        207,
+        182,
+        259
+      ],
+      "same_pct": 67.82,
+      "expected_same_pct": 53.1,
+      "excess_same_pp": 14.73,
+      "fisher_or": 3.8567,
+      "fisher_p": 1.494e-27
+    }
+  },
+  "inline_next_edy_ey_skip_other": {
+    "all": {
+      "n_edy_ey_pairs": 4565,
+      "counts_ee_ey_ye_yy": [
+        1809,
+        746,
+        878,
+        1132
+      ],
+      "same_pct": 64.42,
+      "expected_same_pct": 51.06,
+      "excess_same_pp": 13.37,
+      "fisher_or": 3.1265,
+      "fisher_p": 1.246e-76
+    },
+    "odd": {
+      "n_edy_ey_pairs": 2296,
+      "counts_ee_ey_ye_yy": [
+        823,
+        372,
+        462,
+        639
+      ],
+      "same_pct": 63.68,
+      "expected_same_pct": 50.24,
+      "excess_same_pp": 13.43,
+      "fisher_or": 3.06,
+      "fisher_p": 7.636e-39
+    },
+    "even": {
+      "n_edy_ey_pairs": 2269,
+      "counts_ee_ey_ye_yy": [
+        986,
+        374,
+        416,
+        493
+      ],
+      "same_pct": 65.18,
+      "expected_same_pct": 52.34,
+      "excess_same_pp": 12.84,
+      "fisher_or": 3.1243,
+      "fisher_p": 1.536e-37
+    }
+  },
+  "line_wrap_adjacent_wlast_to_w0": {
+    "all": {
+      "n_edy_ey_pairs": 71,
+      "counts_ee_ey_ye_yy": [
+        33,
+        14,
+        13,
+        11
+      ],
+      "same_pct": 61.97,
+      "expected_same_pct": 54.79,
+      "excess_same_pp": 7.18,
+      "fisher_or": 1.9945,
+      "fisher_p": 0.1996
+    },
+    "odd": {
+      "n_edy_ey_pairs": 34,
+      "counts_ee_ey_ye_yy": [
+        17,
+        8,
+        3,
+        6
+      ],
+      "same_pct": 67.65,
+      "expected_same_pct": 54.15,
+      "excess_same_pp": 13.49,
+      "fisher_or": 4.25,
+      "fisher_p": 0.1157
+    },
+    "even": {
+      "n_edy_ey_pairs": 37,
+      "counts_ee_ey_ye_yy": [
+        16,
+        6,
+        10,
+        5
+      ],
+      "same_pct": 56.76,
+      "expected_same_pct": 53.83,
+      "excess_same_pp": 2.92,
+      "fisher_or": 1.3333,
+      "fisher_p": 0.7277
+    }
+  },
+  "line_wrap_last_edy_ey_to_next_first_edy_ey": {
+    "all": {
+      "n_edy_ey_pairs": 1770,
+      "counts_ee_ey_ye_yy": [
+        593,
+        436,
+        262,
+        479
+      ],
+      "same_pct": 60.56,
+      "expected_same_pct": 49.72,
+      "excess_same_pp": 10.84,
+      "fisher_or": 2.4866,
+      "fisher_p": 1.572e-20
+    },
+    "odd": {
+      "n_edy_ey_pairs": 896,
+      "counts_ee_ey_ye_yy": [
+        270,
+        245,
+        129,
+        252
+      ],
+      "same_pct": 58.26,
+      "expected_same_pct": 49.18,
+      "excess_same_pp": 9.08,
+      "fisher_or": 2.1528,
+      "fisher_p": 3.379e-08
+    },
+    "even": {
+      "n_edy_ey_pairs": 874,
+      "counts_ee_ey_ye_yy": [
+        323,
+        191,
+        133,
+        227
+      ],
+      "same_pct": 62.93,
+      "expected_same_pct": 50.38,
+      "excess_same_pp": 12.55,
+      "fisher_or": 2.8863,
+      "fisher_p": 4.698e-14
+    }
+  },
+  "within_paragraph_line_to_next_line_centered_autocorr": {
+    "n_line_pairs": 1061,
+    "all_r": -0.1194,
+    "all_p": 9.68e-05,
+    "odd_r": -0.1246,
+    "even_r": -0.1171
+  },
+  "switch_trigger_bridges_1word": {
+    "n_stay": 668,
+    "n_switch": 401,
+    "baseline_switch_pct": 37.51,
+    "top_prefixes": [
+      {
+        "prefix": "ol",
+        "n_total": 21,
+        "switch_pct": 52.38,
+        "switch_or": 1.856,
+        "fisher_p": 0.1749
+      },
+      {
+        "prefix": "s",
+        "n_total": 24,
+        "switch_pct": 29.17,
+        "switch_or": 0.68,
+        "fisher_p": 0.5233
+      },
+      {
+        "prefix": "l",
+        "n_total": 50,
+        "switch_pct": 42.0,
+        "switch_or": 1.218,
+        "fisher_p": 0.5503
+      },
+      {
+        "prefix": "ok",
+        "n_total": 67,
+        "switch_pct": 34.33,
+        "switch_or": 0.863,
+        "fisher_p": 0.605
+      },
+      {
+        "prefix": "sh",
+        "n_total": 61,
+        "switch_pct": 34.43,
+        "switch_or": 0.868,
+        "fisher_p": 0.6837
+      },
+      {
+        "prefix": "ch",
+        "n_total": 118,
+        "switch_pct": 35.59,
+        "switch_or": 0.911,
+        "fisher_p": 0.6876
+      },
+      {
+        "prefix": "o",
+        "n_total": 27,
+        "switch_pct": 33.33,
+        "switch_or": 0.829,
+        "fisher_p": 0.6933
+      },
+      {
+        "prefix": "d",
+        "n_total": 37,
+        "switch_pct": 40.54,
+        "switch_or": 1.141,
+        "fisher_p": 0.7311
+      }
+    ]
+  }
+}

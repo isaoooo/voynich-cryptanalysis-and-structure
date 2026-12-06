@@ -517,6 +517,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r566 = load("exp566_edy_vs_in_pure68_root_inventory_and_section_consistency.json")
     r567 = load("exp567_edy_vs_ey_minimal_pair_section_invariance_and_left_context.json")
     r568 = load("exp568_cross_language_720bijection_and_physical_label_suffix_anchor.json")
+    r569 = load("exp569_edy_ey_self_chain_inline_vs_linewrap_and_switch_triggers.json")
+    r570 = load("exp570_570exp_milestone_balneo_label_vs_prose_same_stem_y_vs_edy_pairs.json")
+    r571 = load("exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1462,6 +1465,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp568_within_balneo_labels_y_surge_fisher", "positive_claim", float(r568["part_b_physical_label_anchor"]["within_balneo_ln_vs_prose_y_p"])),
         ("exp568_4label_types_6suffix_chi2", "positive_claim", float(r568["part_b_physical_label_anchor"]["label_4type_x_6suffix_p"])),
         ("exp568_shuffled_italian_720perm_mirage_check", "exploratory", float(r568["part_a_external_720_bijection"]["shuffled_italian_negctrl"]["blind_even_exact_720perm_p"])),
+        ("exp569_inline_edy_ey_self_chain_fisher", "positive_claim", float(r569["inline_adjacent_edy_ey"]["all"]["fisher_p"])),
+        ("exp569_linewrap_last_to_first_edy_ey_fisher", "positive_claim", float(r569["line_wrap_last_edy_ey_to_next_first_edy_ey"]["all"]["fisher_p"])),
+        ("exp570_balneo_shared_stem_label_y_vs_prose_edy_fisher", "positive_claim", float(r570["shared_stem_controlled_y_vs_edy_shift"]["fisher_p"])),
+        ("exp570_balneo_same_folio_label_stem_null_check", "null_result", float(r570["same_folio_all_balneo_labels_to_prose_any_stem"]["perm_p_1000x"])),
+        ("exp571_zodiac_solstice_y_vs_edyey_fisher", "positive_claim", float(r571["part_a_zodiac_solstice_6suffix"]["y_vs_edyey_pre_vs_post_p"])),
+        ("exp571_pharma_lf_y_vs_olor_q20_line_pos_mwu", "positive_claim", float(r571["part_b_pharma_lf_y_vs_olor_prose_transfer"]["q20_line_pos_mwu_p"])),
+        ("exp571_pharma_lf_y_vs_olor_herbalA_line_pos_mwu", "positive_claim", float(r571["part_b_pharma_lf_y_vs_olor_prose_transfer"]["herbalA_line_pos_mwu_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

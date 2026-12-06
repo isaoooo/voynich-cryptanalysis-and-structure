@@ -1,5 +1,5 @@
 {
-  "version": "15.55.0",
+  "version": "15.56.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -756,6 +756,9 @@
     "exp565_apicius_blind_even_r": 0.5422,
     "exp566_disjoint_qo_mwu_p": 0.00085,
     "exp567_prev_edy_self_chain_pp": 9.68,
-    "exp568_labels_edy_collapse_or": 0.1645
+    "exp568_labels_edy_collapse_or": 0.1645,
+    "exp569_linewrap_edy_ey_or": 2.4866,
+    "exp570_balneo_shared_stem_y_or": 3.52,
+    "exp571_q20_lf_y_vs_olor_pos_p": 1.99e-09
   }
 }

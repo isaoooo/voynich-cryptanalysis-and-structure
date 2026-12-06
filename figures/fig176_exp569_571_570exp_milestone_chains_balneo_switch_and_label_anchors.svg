@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 176: 570-Experiment Milestone — -edy/-ey Cross-Line Chains (Exp569), Same-Stem Balneo Label-vs-Prose Switch (Exp570) &amp; Zodiac/Pharma Physical Label Transfer (Exp571)">
+  <title>Figure 176: 570-Experiment Milestone — -edy/-ey Cross-Line Chains (Exp569), Same-Stem Balneo Label-vs-Prose Switch (Exp570) &amp; Zodiac/Pharma Physical Label Transfer (Exp571)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 176 — 570-Exp Milestone: -edy/-ey Chains (Exp569), Balneo Label Switch (Exp570) &amp; Zodiac/Pharma Transfer (Exp571)</text>
+  <text x="28" y="51" class="note">-edy/-ey self-chains cross line wraps (OR=2.49, p=1.6e-20); same Balneo stems switch -edy-&gt;-y on labels (OR=3.52); Zodiac Pre-Solstice has 0% -edy &amp; Pharma Lf -y vs -ol/-or splits Q20 pos (p=2e-9)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. -edy/-ey Self-Chains: Inline vs Line-Wrap (Exp569)</text>
+  <text x="136" y="122" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Inline Adjacent</text>
+  <rect x="142" y="113" width="101.8" height="8" rx="2" fill="#059669"/>
+  <text x="248.8" y="122" class="val" style="font-size:6.0px;fill:#059669">OR=3.72 (66.77% vs 51.85%, p=1.005e-50)</text>
+  <text x="136" y="151" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Inline Skip-Oth</text>
+  <rect x="142" y="142" width="85.6" height="8" rx="2" fill="#2563eb"/>
+  <text x="232.6" y="151" class="val" style="font-size:6.0px;fill:#2563eb">OR=3.13 (64.42% vs 51.06%, p=1.246e-76)</text>
+  <text x="136" y="180" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Wrap Last-&gt;First</text>
+  <rect x="142" y="171" width="68.1" height="8" rx="2" fill="#7c3aed"/>
+  <text x="215.1" y="180" class="val" style="font-size:6.0px;fill:#7c3aed">OR=2.49 (60.56% vs 49.72%, p=1.572e-20)</text>
+  <text x="136" y="209" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Para-Centered L2L</text>
+  <rect x="142" y="200" width="13.7" height="8" rx="2" fill="#94a3b8"/>
+  <text x="160.7" y="209" class="val" style="font-size:6.0px;fill:#94a3b8">r=-0.119 (Odd -0.125 / Even -0.117)</text>
+  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">Self-chains cross line wraps via paragraph register; no 1-word switch trigger (p=0.175)!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. 570-Exp Milestone: Balneo Same-Stem Switch (Exp570)</text>
+  <text x="150" y="334" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Shared-Stem Label -y%</text>
+  <rect x="156" y="325" width="85.2" height="8" rx="2" fill="#059669"/>
+  <text x="246.2" y="334" class="val" style="font-size:6.0px;fill:#059669">14/27 (51.9% -y, Odd 7/6, Even 7/7)</text>
+  <text x="150" y="366" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Shared-Stem Prose -y%</text>
+  <rect x="156" y="357" width="38.5" height="8" rx="2" fill="#2563eb"/>
+  <text x="199.5" y="366" class="val" style="font-size:6.0px;fill:#2563eb">228/974 (23.4% -y | OR=3.524, p=0.002)</text>
+  <text x="150" y="398" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Same-Folio Stem Match</text>
+  <rect x="156" y="389" width="82.1" height="8" rx="2" fill="#94a3b8"/>
+  <text x="243.1" y="398" class="val" style="font-size:6.0px;fill:#94a3b8">52 vs null 52.97 (p=0.6623 NULL)</text>
+  <text x="40" y="438" class="axis" style="font-size:6.2px;fill:#1e293b">Top pairs: lchy/lchedy(51), oty/otedy(45), olky/olkedy(19), olshy/olshedy(15)</text>
+  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">Same 38 Balneo stems flip -edy -&gt; -y on labels (section-wide pool, not single-page)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Physical Anchors: Zodiac Solstice &amp; Pharma Transfer (Exp571)</text>
+  <text x="482" y="116" class="val" style="font-size:6.9px;fill:#2563eb">Part A: Zodiac @Lz Labels Across Summer Solstice</text>
+  <text x="598" y="142" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Pre-Solstice (n=43)</text>
+  <rect x="604" y="132" width="109.9" height="6" rx="1.5" fill="#059669"/>
+  <rect x="604" y="139" width="2.0" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="718.9" y="142" class="val" style="font-size:6.1px;fill:#1e293b">-y 81.4% | -edy 0.0%</text>
+  <text x="598" y="172" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Post-Solstice (n=87)</text>
+  <rect x="604" y="162" width="79.1" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="604" y="169" width="17.0" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="688.1" y="172" class="val" style="font-size:6.1px;fill:#1e293b">-y 58.6% | -edy 12.6%</text>
+  <text x="482" y="206" class="val" style="font-size:6.3px;fill:#059669">Pre-Solstice has 0.0% -edy vs 12.6% Post (-y vs -edy/-ey OR=3.706, p=0.015)</text>
+  <line x1="482" y1="224" x2="880" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="246" class="val" style="font-size:6.9px;fill:#7c3aed">Part B: Pharma @Lf -y vs -ol/-or Line Position in Prose!</text>
+  <text x="614" y="276" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Q20: Lf -y (n=67)</text>
+  <rect x="620" y="266" width="132.3" height="10" rx="2" fill="#dc2626"/>
+  <text x="757.3" y="276" class="val" style="font-size:6.2px;fill:#dc2626">pos = 0.715</text>
+  <text x="614" y="310" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Q20: Lf -ol/-or (n=211)</text>
+  <rect x="620" y="300" width="83.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="708.4" y="310" class="val" style="font-size:6.2px;fill:#2563eb">pos = 0.451</text>
+  <text x="614" y="344" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Herbal-A: Lf -y (n=177)</text>
+  <rect x="620" y="334" width="102.1" height="10" rx="2" fill="#d97706"/>
+  <text x="727.1" y="344" class="val" style="font-size:6.2px;fill:#d97706">pos = 0.552</text>
+  <text x="614" y="378" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Herbal-A: Lf -ol/-or</text>
+  <rect x="620" y="368" width="80.0" height="10" rx="2" fill="#059669"/>
+  <text x="705.0" y="378" class="val" style="font-size:6.2px;fill:#059669">pos = 0.432</text>
+  <text x="482" y="422" class="val" style="font-size:6.3px;fill:#dc2626">Q20 Lf -y vs -ol/-or: 0.715 vs 0.451 (p=1.994e-09, Odd &amp; Even p&lt;3e-5!)</text>
+  <text x="482" y="440" class="val" style="font-size:6.3px;fill:#059669">Herbal-A Lf -y vs -ol/-or: 0.552 vs 0.432 (p=1.711e-06) | Transfer: -ol/-or 1.7x</text>
+  <text x="482" y="458" class="axis" style="font-size:6.2px;fill:#1e293b">Physical anchors separate -y (late/jar/pre-solstice) vs -ol/-or (mid-line plant)!</text>
+  <text x="28" y="498" class="note">v15.56.0 (Exp569-571, 570-Exp Milestone): -edy/-ey chains cross wraps; Balneo stems flip -edy-&gt;-y on labels; Zodiac solstice &amp; Pharma Lf prose pos split (p=2e-9); 0 plaintext.</text>
+</svg>

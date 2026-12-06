@@ -1,18 +1,18 @@
 {
-  "version": "15.55.0",
+  "version": "15.56.0",
   "is_dag_verified": true,
-  "n_nodes": 568,
-  "n_edges": 814,
+  "n_nodes": 571,
+  "n_edges": 821,
   "status_counts": {
     "refuted": 40,
-    "supported": 442,
+    "supported": 444,
     "null": 69,
-    "partial": 17
+    "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 680,
+    "derived_from": 686,
     "refutes": 15,
-    "synthesizes": 96,
+    "synthesizes": 97,
     "narrows": 23
   },
   "theme_labels_ja": {
@@ -474,6 +474,11 @@
         {
           "exp_id": "Exp554",
           "exp_num": 554,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp569",
+          "exp_num": 569,
           "relation": "derived_from"
         }
       ]
@@ -10850,6 +10855,11 @@
           "exp_id": "Exp334",
           "exp_num": 334,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp571",
+          "exp_num": 571,
+          "relation": "derived_from"
         }
       ]
     },
@@ -15641,6 +15651,11 @@
           "exp_id": "Exp485",
           "exp_num": 485,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp571",
+          "exp_num": 571,
+          "relation": "derived_from"
         }
       ]
     },
@@ -15945,6 +15960,11 @@
           "exp_id": "Exp488",
           "exp_num": 488,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp571",
+          "exp_num": 571,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -18971,7 +18991,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp569",
+          "exp_num": 569,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp568",
@@ -18999,6 +19025,107 @@
           "exp_id": "Exp565",
           "exp_num": 565,
           "relation": "refutes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp570",
+          "exp_num": 570,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp571",
+          "exp_num": 571,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp569",
+      "exp_num": 569,
+      "title": "Exp569: Inline vs Cross-Line-Break Persistence & Switch-Trigger Anatomy of -edy/-ey Self-Chains",
+      "headline": "Exp569: Inline vs Cross-Line-Break Persistence & Switch-Trigger Anatomy of -edy/-ey Self-Chains. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 176",
+      "script": "src/exp569_edy_ey_self_chain_inline_vs_linewrap_and_switch_triggers.py",
+      "parents": [
+        {
+          "exp_id": "Exp13",
+          "exp_num": 13,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp567",
+          "exp_num": 567,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp570",
+      "exp_num": 570,
+      "title": "Exp570 (570-Experiment Milestone): Same-Stem Label-vs-Prose Suffix Switching (X+y on Labels vs X+edy in Prose)",
+      "headline": "Exp570 (570-Experiment Milestone): Same-Stem Label-vs-Prose Suffix Switching (`X+y` on Physical Labels vs `X+edy` in Prose). Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "partial",
+      "status_reason": "Strictly holding 38 shared Balneo stems constant confirms -edy->-y flip on @Ln labels (OR=3.52, p=0.002, Odd/Even replicated), while same-folio label-to-prose stem matching is null (p=0.662)",
+      "figure": "Fig. 176",
+      "script": "src/exp570_570exp_milestone_balneo_label_vs_prose_same_stem_y_vs_edy_pairs.py",
+      "parents": [
+        {
+          "exp_id": "Exp568",
+          "exp_num": 568,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp571",
+      "exp_num": 571,
+      "title": "Exp571 (External Physical-Anchor Probe): Zodiac Solstice Suffix Shift & Pharma @Lf -y vs -ol/-or Prose Transfer",
+      "headline": "Exp571 (External Physical-Anchor Probe / 勝負手 — Zodiac Solstice Suffix Shift & Pharma @Lf -y vs -ol/-or Prose Transfer) Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 176",
+      "script": "src/exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer.py",
+      "parents": [
+        {
+          "exp_id": "Exp327",
+          "exp_num": 327,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp475",
+          "exp_num": 475,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp485",
+          "exp_num": 485,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp568",
+          "exp_num": 568,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -19309,6 +19436,15 @@
       "target_num": 554,
       "relation": "derived_from",
       "note": "Cited in Exp554 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp13",
+      "target": "Exp569",
+      "source_num": 13,
+      "target_num": 569,
+      "relation": "derived_from",
+      "note": "Cited in Exp569 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -23326,6 +23462,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp327",
+      "target": "Exp571",
+      "source_num": 327,
+      "target_num": 571,
+      "relation": "derived_from",
+      "note": "Cited in Exp571 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp328",
       "target": "Exp331",
       "source_num": 328,
@@ -25054,6 +25199,15 @@
       "evidence_source": "theme_chain"
     },
     {
+      "source": "Exp475",
+      "target": "Exp571",
+      "source_num": 475,
+      "target_num": 571,
+      "relation": "derived_from",
+      "note": "Cited in Exp571 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp476",
       "target": "Exp479",
       "source_num": 476,
@@ -25169,6 +25323,15 @@
       "relation": "derived_from",
       "note": "Cited in Exp488 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp485",
+      "target": "Exp571",
+      "source_num": 485,
+      "target_num": 571,
+      "relation": "synthesizes",
+      "note": "Extends Zodiac solstice anchor from V:a/V:e vowels to 6-suffix register",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp486",
@@ -26329,6 +26492,33 @@
       "target_num": 568,
       "relation": "refutes",
       "note": "Shuffled Italian NegCtrl (r=+0.678, rank 2/720) refutes Exp565 6!=720 bijection as frequency mirage",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp567",
+      "target": "Exp569",
+      "source_num": 567,
+      "target_num": 569,
+      "relation": "derived_from",
+      "note": "-edy/-ey self-chains cross mid-paragraph line wraps (OR=2.49, p=1.6e-20) via paragraph register",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp568",
+      "target": "Exp570",
+      "source_num": 568,
+      "target_num": 570,
+      "relation": "derived_from",
+      "note": "570-Exp Milestone: 38 shared Balneo stems flip -edy->-y on @Ln labels (OR=3.52, p=0.002); same-folio null",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp568",
+      "target": "Exp571",
+      "source_num": 568,
+      "target_num": 571,
+      "relation": "derived_from",
+      "note": "Zodiac Pre-Solstice 0% -edy vs Post 12.6% (OR=3.71) & Pharma @Lf -y vs -ol/-or Q20 pos split (p=2e-9)",
       "evidence_source": "curated"
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "version": "15.55.0",
-  "n_experiments_indexed": 568,
+  "version": "15.56.0",
+  "n_experiments_indexed": 571,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Edy_Ey_Local_Chain_RunLength_and_Boundary",
-      "title_ja": "疑問1：Exp567で発見した同一語幹 `-edy`→`-edy` / `-ey`→`-ey` の粘着連鎖（23/24組, p<2e-5）は、行内だけの局所連鎖か、改行を跨いでも続くのか？また連鎖の長さ（ラン長）と切り替わり地点にどの語・接頭辞が挟まるのか？（W4）",
-      "why_new_ja": "Exp567は直前語レベルでの強力な自己連鎖を確定させたが、改行跨ぎリセット（Exp13）との関係や、`-edy`連鎖から`-ey`連鎖へ切り替える境界トリガー語は未解明。"
+      "id": "Q1_Edy_Ey_Paragraph_Register_vs_Line0_Trigger",
+      "title_ja": "疑問1：Exp569で `-edy`/`-ey` 粘着連鎖は改行を跨いで段落単位のレジスタで持続し、行内の1語スイッチ語はないと判明した。では段落内で `-edy` 優位と `-ey` 優位を切り替えている主因は「1行目見出し（Exp561）」か「語幹・接頭辞の選択」か？（W4）",
+      "why_new_ja": "Exp569は改行跨ぎの持続（OR=2.49）と1語トリガー不在（p=0.175）を確定させた。次は段落全体の `-edy`/`-ey` 比率を最も強く説明する独立要因（1行目・直前段落・セクション内位置）を切り分ける。"
     },
     {
-      "id": "Q2_Within_Section_Label_vs_Prose_Y_vs_Edy_Stem_Overlap",
-      "title_ja": "疑問2：Exp568後半で確定した「浴場内部の物理ラベル`@Ln`での`-y` 4.30倍急増＆`-edy` 0.35倍激減」は、ラベルと本文で同じ語幹を共有しつつ語尾だけ`-y`へ付け替えているのか、それとも別語幹なのか？（W3/W4）",
-      "why_new_ja": "Exp568は同じ浴場ページ内でも物理ラベルが`-y`へ強く偏り`-edy`が落ちることを確定させたが、同一語幹の最小対（例：ラベル`X+y` vs 本文`X+edy`）として対応するかは未検証。"
+      "id": "Q2_Pharma_Lf_Y_vs_OLOR_Same_Stem_Minimal_Pairs",
+      "title_ja": "疑問2：Exp571後半で薬学植物ラベル `@Lf` の `-y` 語はQ20本文の終盤（0.715）、`-ol/-or` 語は中盤（0.451, p=2e-9）へ分離すると確定した。これは語幹の違いではなく「同じ語幹に `-y` vs `-ol/-or` が付いたときの位置差」か、それとも別語幹（異なる植物部位・役割）か？（W3/W4）",
+      "why_new_ja": "Exp571は薬学ラベルの `-y` 対 `-ol/-or` がQ20・薬草Aの両方で明確に行位置を分けることを証明したが、同一語幹統制（最小対）で接尾辞自身の位置効果と語幹の性質を切り分ける検証は未実施。"
     },
     {
-      "id": "Q3_External_Physical_Label_Noun_Suffix_vs_Medieval_Illustrated_Glosses",
-      "title_ja": "疑問3：【外部勝負手枠】Exp568でシャッフル負対照により6!=720遷移照合の錯覚（Exp565）を完全排除できた一方、物理ラベル上の`-y`急増（薬瓶`@Lc` 100%・黄道`@Lz` 66%・植物`@Lf` 54%・浴場`@Ln` 50%）という確固たる物理アンカーを得た。これを**`f116v`欄外・黄道帯12ヶ月サイクル・薬学`@Lf`/`@Lc`の物理配置（棚段・絵の大きさ・繰り返し率）**と直接照合し、`-y`/`-ol`/`-or`が具体物カテゴリを分けるか検証できるか？（W3）",
-      "why_new_ja": "Exp568後半で4種類の物理ラベル間で6接尾辞分布が強く異なる（chi2=70.3, p=3.95e-9）ことが確定。次は物理ラベル自身の空間配置・繰り返し・外部中世図版ラベル（植物名・容器名）の構造と直接照合して意味の壁に迫る。"
+      "id": "Q3_External_Zodiac_Solstice_Edy_vs_VaVe_and_f116v_Anchor",
+      "title_ja": "疑問3：【外部勝負手枠】Exp571前半で黄道帯 `@Lz` の夏至前 `-edy 0.0%` vs 夏至後 `12.6%`（OR=3.71, p=0.015）を発見した。これは `Exp327/485` の夏至/冬至 `V:a <-> V:e` 反転と独立の第2物理アンカーか、それとも同じ書記・方言（Currier A/B）切替の反映か？さらに黄道12ヶ月の円環テキスト（`@Cc`/`@Cr`）と `f116v` 欄外語を直接照合して実体を見極める。（W3）",
+      "why_new_ja": "黄道帯の夏至境界はMS 408で最も確実な物理・暦アンカーの一つ。夏至後の `-edy` 急増が `V:a/V:e` 反転や書記切替と独立かを厳密統制し、円環本文（`@Cc`/`@Cr`）とも対照する。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568Aが示した通り、内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない（シャッフル負対照での厳格検証が必須）。物理ラベルアンカー（Exp568B）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568Aが示した通り、内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない。物理ラベルアンカー（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -16053,6 +16053,100 @@
           "test_id": "exp568_shuffled_italian_720perm_mirage_check",
           "role": "exploratory",
           "raw_p": 0.00278,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 569,
+      "exp_id": "Exp569",
+      "script": "src/exp569_edy_ey_self_chain_inline_vs_linewrap_and_switch_triggers.py",
+      "result_json": "results/exp569_edy_ey_self_chain_inline_vs_linewrap_and_switch_triggers.json",
+      "figure": "Fig. 176",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp569: Inline vs Cross-Line-Break Persistence & Switch-Trigger Anatomy of -edy/-ey Self-Chains",
+      "headline": "Exp569: Inline vs Cross-Line-Break Persistence & Switch-Trigger Anatomy of -edy/-ey Self-Chains. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp569_inline_edy_ey_self_chain_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.005e-50,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp569_linewrap_last_to_first_edy_ey_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.572e-20,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 570,
+      "exp_id": "Exp570",
+      "script": "src/exp570_570exp_milestone_balneo_label_vs_prose_same_stem_y_vs_edy_pairs.py",
+      "result_json": "results/exp570_570exp_milestone_balneo_label_vs_prose_same_stem_y_vs_edy_pairs.json",
+      "figure": "Fig. 176",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "partial",
+      "status_reason": "Strictly holding 38 shared Balneo stems constant confirms -edy->-y flip on @Ln labels (OR=3.52, p=0.002, Odd/Even replicated), while same-folio label-to-prose stem matching is null (p=0.662)",
+      "title": "Exp570 (570-Experiment Milestone): Same-Stem Label-vs-Prose Suffix Switching (X+y on Labels vs X+edy in Prose)",
+      "headline": "Exp570 (570-Experiment Milestone): Same-Stem Label-vs-Prose Suffix Switching (`X+y` on Physical Labels vs `X+edy` in Prose). Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp570_balneo_shared_stem_label_y_vs_prose_edy_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.002008,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp570_balneo_same_folio_label_stem_null_check",
+          "role": "null_result",
+          "raw_p": 0.6623,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 571,
+      "exp_id": "Exp571",
+      "script": "src/exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer.py",
+      "result_json": "results/exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer.json",
+      "figure": "Fig. 176",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp571 (External Physical-Anchor Probe): Zodiac Solstice Suffix Shift & Pharma @Lf -y vs -ol/-or Prose Transfer",
+      "headline": "Exp571 (External Physical-Anchor Probe / 勝負手 — Zodiac Solstice Suffix Shift & Pharma @Lf -y vs -ol/-or Prose Transfer) Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp571_zodiac_solstice_y_vs_edyey_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.01519,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp571_pharma_lf_y_vs_olor_q20_line_pos_mwu",
+          "role": "positive_claim",
+          "raw_p": 1.994e-09,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp571_pharma_lf_y_vs_olor_herbalA_line_pos_mwu",
+          "role": "positive_claim",
+          "raw_p": 1.711e-06,
           "survives_fdr_005": true
         }
       ]

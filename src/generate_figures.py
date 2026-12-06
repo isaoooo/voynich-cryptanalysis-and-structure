@@ -16486,6 +16486,103 @@ def build_fig175_exp566_568(r566: dict, r567: dict, r568: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig176_exp569_571(r569: dict, r570: dict, r571: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 176: 570-Experiment Milestone — -edy/-ey Cross-Line Chains (Exp569), Same-Stem Balneo Label-vs-Prose Switch (Exp570) & Zodiac/Pharma Physical Label Transfer (Exp571)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 176 — 570-Exp Milestone: -edy/-ey Chains (Exp569), Balneo Label Switch (Exp570) &amp; Zodiac/Pharma Transfer (Exp571)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">-edy/-ey self-chains cross line wraps (OR=2.49, p=1.6e-20); same Balneo stems switch -edy-&gt;-y on labels (OR=3.52); Zodiac Pre-Solstice has 0% -edy &amp; Pharma Lf -y vs -ol/-or splits Q20 pos (p=2e-9)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp569 Inline vs Line-Wrap -edy/-ey Self-Chains
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. -edy/-ey Self-Chains: Inline vs Line-Wrap (Exp569)</text>')
+    ia = r569["inline_adjacent_edy_ey"]["all"]
+    isk = r569["inline_next_edy_ey_skip_other"]["all"]
+    wl = r569["line_wrap_last_edy_ey_to_next_first_edy_ey"]["all"]
+    l2l = r569["within_paragraph_line_to_next_line_centered_autocorr"]
+    a_rows = [
+        ("Inline Adjacent", ia["fisher_or"], f'OR={ia["fisher_or"]:.2f} ({ia["same_pct"]}% vs {ia["expected_same_pct"]}%, p={ia["fisher_p"]})', "#059669"),
+        ("Inline Skip-Oth", isk["fisher_or"], f'OR={isk["fisher_or"]:.2f} ({isk["same_pct"]}% vs {isk["expected_same_pct"]}%, p={isk["fisher_p"]})', "#2563eb"),
+        ("Wrap Last-&gt;First", wl["fisher_or"], f'OR={wl["fisher_or"]:.2f} ({wl["same_pct"]}% vs {wl["expected_same_pct"]}%, p={wl["fisher_p"]})', "#7c3aed"),
+        ("Para-Centered L2L", 0.5, f'r={l2l["all_r"]:+.3f} (Odd {l2l["odd_r"]:+.3f} / Even {l2l["even_r"]:+.3f})', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 29
+        bw = min(max((rv / 4.2) * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="136" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="142" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{142 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">Self-chains cross line wraps via paragraph register; no 1-word switch trigger (p=0.175)!</text>')
+
+    # Panel B (Bottom-Left): Exp570 Balneo Same-Stem Label -y vs Prose -edy
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 570-Exp Milestone: Balneo Same-Stem Switch (Exp570)</text>')
+    sh = r570["shared_stem_controlled_y_vs_edy_shift"]
+    sf = r570["same_folio_all_balneo_labels_to_prose_any_stem"]
+    b_rows = [
+        ("Shared-Stem Label -y%", 100.0 * sh["label_y_vs_edy"][0] / max(sum(sh["label_y_vs_edy"]), 1), f'{sh["label_y_vs_edy"][0]}/{sum(sh["label_y_vs_edy"])} (51.9% -y, Odd 7/6, Even 7/7)', "#059669"),
+        ("Shared-Stem Prose -y%", 100.0 * sh["prose_y_vs_edy"][0] / max(sum(sh["prose_y_vs_edy"]), 1), f'{sh["prose_y_vs_edy"][0]}/{sum(sh["prose_y_vs_edy"])} (23.4% -y | OR={sh["fisher_or_y_over_edy_in_labels"]}, p=0.002)', "#2563eb"),
+        ("Same-Folio Stem Match", 50.0, f'{sf["obs_hits"]} vs null {sf["null_mean_hits"]} (p={sf["perm_p_1000x"]} NULL)', "#94a3b8"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 330 + idx * 32
+        bw = min(max((pct / 70.0) * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="438" class="axis" style="font-size:6.2px;fill:#1e293b">Top pairs: lchy/lchedy(51), oty/otedy(45), olky/olkedy(19), olshy/olshedy(15)</text>')
+    lines.append('  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">Same 38 Balneo stems flip -edy -&gt; -y on labels (section-wide pool, not single-page)!</text>')
+
+    # Panel C (Right): Exp571 Zodiac Solstice Suffixes & Pharma @Lf -y vs -ol/-or Prose Pos
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Physical Anchors: Zodiac Solstice &amp; Pharma Transfer (Exp571)</text>')
+    za = r571["part_a_zodiac_solstice_6suffix"]
+    pb = r571["part_b_pharma_lf_y_vs_olor_prose_transfer"]
+    lines.append('  <text x="482" y="116" class="val" style="font-size:6.9px;fill:#2563eb">Part A: Zodiac @Lz Labels Across Summer Solstice</text>')
+    z_rows = [
+        ("Pre-Solstice (n=43)", za["pre_solstice_pcts"]["y"], za["pre_solstice_pcts"]["edy"], "#059669"),
+        ("Post-Solstice (n=87)", za["post_solstice_pcts"]["y"], za["post_solstice_pcts"]["edy"], "#d97706"),
+    ]
+    for idx, (lbl, yp, ep, col) in enumerate(z_rows):
+        yc = 138 + idx * 30
+        bw_y = min(max((yp / 100.0) * 135.0, 3.0), 135.0)
+        bw_e = min(max((ep / 100.0) * 135.0, 2.0), 135.0)
+        lines.append(f'  <text x="598" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="604" y="{yc - 6}" width="{bw_y:.1f}" height="6" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="604" y="{yc + 1}" width="{bw_e:.1f}" height="5" rx="1.5" fill="#dc2626"/>')
+        lines.append(f'  <text x="{604 + max(bw_y, bw_e) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:#1e293b">-y {yp:.1f}% | -edy {ep:.1f}%</text>')
+    lines.append(f'  <text x="482" y="206" class="val" style="font-size:6.3px;fill:#059669">Pre-Solstice has 0.0% -edy vs 12.6% Post (-y vs -edy/-ey OR={za["y_vs_edyey_pre_vs_post_or"]}, p=0.015)</text>')
+
+    lines.append('  <line x1="482" y1="224" x2="880" y2="224" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="246" class="val" style="font-size:6.9px;fill:#7c3aed">Part B: Pharma @Lf -y vs -ol/-or Line Position in Prose!</text>')
+    p_rows = [
+        ("Q20: Lf -y (n=67)", pb["q20_line_pos_lf_y_mean"], "#dc2626"),
+        ("Q20: Lf -ol/-or (n=211)", pb["q20_line_pos_lf_olor_mean"], "#2563eb"),
+        ("Herbal-A: Lf -y (n=177)", pb["herbalA_line_pos_lf_y_mean"], "#d97706"),
+        ("Herbal-A: Lf -ol/-or", pb["herbalA_line_pos_lf_olor_mean"], "#059669"),
+    ]
+    for idx, (lbl, posv, col) in enumerate(p_rows):
+        yc = 272 + idx * 34
+        bw = min(max(posv * 185.0, 6.0), 185.0)
+        lines.append(f'  <text x="614" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="620" y="{yc - 6}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{620 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px;fill:{col}">pos = {posv:.3f}</text>')
+    lines.append(f'  <text x="482" y="422" class="val" style="font-size:6.3px;fill:#dc2626">Q20 Lf -y vs -ol/-or: 0.715 vs 0.451 (p={pb["q20_line_pos_mwu_p"]}, Odd &amp; Even p&lt;3e-5!)</text>')
+    lines.append(f'  <text x="482" y="440" class="val" style="font-size:6.3px;fill:#059669">Herbal-A Lf -y vs -ol/-or: 0.552 vs 0.432 (p={pb["herbalA_line_pos_mwu_p"]}) | Transfer: -ol/-or 1.7x</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.2px;fill:#1e293b">Physical anchors separate -y (late/jar/pre-solstice) vs -ol/-or (mid-line plant)!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.56.0 (Exp569-571, 570-Exp Milestone): -edy/-ey chains cross wraps; Balneo stems flip -edy-&gt;-y on labels; Zodiac solstice &amp; Pharma Lf prose pos split (p=2e-9); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17043,6 +17140,9 @@ def generate_figures() -> list[Path]:
     r566 = json.loads((RESULTS_DIR / "exp566_edy_vs_in_pure68_root_inventory_and_section_consistency.json").read_text(encoding="utf-8"))
     r567 = json.loads((RESULTS_DIR / "exp567_edy_vs_ey_minimal_pair_section_invariance_and_left_context.json").read_text(encoding="utf-8"))
     r568 = json.loads((RESULTS_DIR / "exp568_cross_language_720bijection_and_physical_label_suffix_anchor.json").read_text(encoding="utf-8"))
+    r569 = json.loads((RESULTS_DIR / "exp569_edy_ey_self_chain_inline_vs_linewrap_and_switch_triggers.json").read_text(encoding="utf-8"))
+    r570 = json.loads((RESULTS_DIR / "exp570_570exp_milestone_balneo_label_vs_prose_same_stem_y_vs_edy_pairs.json").read_text(encoding="utf-8"))
+    r571 = json.loads((RESULTS_DIR / "exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17220,6 +17320,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig173_exp560_562_560exp_milestone_suffix_tradeoff_line0_preview_and_apicius_probe.svg", build_fig173_exp560_562(r560, r561, r562)),
         (FIGURES_DIR / "fig174_exp563_565_edy_ey_pairs_edy_in_dissection_and_720perm_latin_bijection.svg", build_fig174_exp563_565(r563, r564, r565)),
         (FIGURES_DIR / "fig175_exp566_568_disjoint_edy_in_self_chains_and_label_anchor.svg", build_fig175_exp566_568(r566, r567, r568)),
+        (FIGURES_DIR / "fig176_exp569_571_570exp_milestone_chains_balneo_switch_and_label_anchors.svg", build_fig176_exp569_571(r569, r570, r571)),
     ]
     written = []
     for path, content in outputs:

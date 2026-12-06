@@ -1,0 +1,63 @@
+{
+  "experiment": "Exp571 (External Physical-Anchor Probe): Zodiac Solstice Suffix Shift & Pharma @Lf -y vs -ol/-or Prose Transfer",
+  "part_a_zodiac_solstice_6suffix": {
+    "pre_solstice_n": 43,
+    "post_solstice_n": 87,
+    "pre_solstice_pcts": {
+      "edy": 0.0,
+      "ey": 11.6,
+      "in": 0.0,
+      "or": 2.3,
+      "ol": 4.7,
+      "y": 81.4
+    },
+    "post_solstice_pcts": {
+      "edy": 12.6,
+      "ey": 18.4,
+      "in": 1.1,
+      "or": 2.3,
+      "ol": 6.9,
+      "y": 58.6
+    },
+    "chi2_6suffix": 7.62,
+    "chi2_p": 0.1787,
+    "y_vs_edyey_pre_vs_post_or": 3.706,
+    "y_vs_edyey_pre_vs_post_p": 0.01519
+  },
+  "part_b_pharma_lf_y_vs_olor_prose_transfer": {
+    "n_lf_y_types": 47,
+    "n_lf_olor_types": 34,
+    "q20_transfer_y_pct": 31.9,
+    "q20_transfer_olor_pct": 52.9,
+    "q20_transfer_fisher_or": 0.417,
+    "q20_transfer_fisher_p": 0.06962,
+    "herbalA_transfer_y_pct": 25.5,
+    "herbalA_transfer_olor_pct": 47.1,
+    "herbalA_transfer_fisher_or": 0.386,
+    "herbalA_transfer_fisher_p": 0.05914,
+    "q20_line_pos_lf_y_mean": 0.7152,
+    "q20_line_pos_lf_olor_mean": 0.451,
+    "q20_line_pos_n_y_ol": [
+      67,
+      211
+    ],
+    "q20_line_pos_mwu_p": 1.994e-09,
+    "q20_line_pos_odd_y_vs_ol": [
+      0.7395,
+      0.4479
+    ],
+    "q20_line_pos_odd_p": 2.521e-05,
+    "q20_line_pos_even_y_vs_ol": [
+      0.6999,
+      0.454
+    ],
+    "q20_line_pos_even_p": 1.949e-05,
+    "herbalA_line_pos_lf_y_mean": 0.5521,
+    "herbalA_line_pos_lf_olor_mean": 0.4322,
+    "herbalA_line_pos_n_y_ol": [
+      177,
+      602
+    ],
+    "herbalA_line_pos_mwu_p": 1.711e-06
+  }
+}

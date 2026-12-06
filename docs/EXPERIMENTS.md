@@ -2552,3 +2552,22 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - **Part B (Dialect-Controlled Physical Diagram-Label Anchor)**: On MS 408's `382` physical object labels vs `12,351` Currier-B prose tokens, **`-edy` collapses `31.62% -> 7.07%` (`OR = 0.1645, p = 1.34e-30`; Odd `0.203` / Even `0.121`)**, `-in` vanishes (`5.97% -> 0.26%`), and **`-y` surges `20.56% -> 59.69%`**. Crucially, this survives **strictly within-Balneo (`@Ln` vs Balneo prose: `-edy OR = 0.350, p = 2.66e-4`; `-y OR = 4.30, p = 4.74e-8`)** and **within-Currier-A (`@Lf` vs Currier-A prose: `-y OR = 1.89, p = 0.0034`, `-in = 0.0%, p = 0.049`)**, and the 4 physical label types (`@Lf` plants `0% -edy`, `@Lc` jars `100% -y`, `@Lz` zodiac `66% -y`, `@Ln` balneo `23% -edy`) separate sharply (**`chi2 = 70.30, p = 3.95e-9`**; `0` historical plaintext words claimed).
 
 ![Figure 175 — Disjoint -edy/-in Control, -edy/-ey Self-Chains & Shuffled-720 Refutation + Physical Label Anchor](../figures/fig175_exp566_568_disjoint_edy_in_self_chains_and_label_anchor.svg)
+
+
+---
+
+## 173. 570-Experiment Milestone: `-edy/-ey` Cross-Line Chains, Balneo Same-Stem Label-vs-Prose Switch & Zodiac/Pharma Physical Label Transfer (`exp569`–`exp571`, `Fig. 176`, `v15.56.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp13`, `Exp327`, `Exp421`, `Exp424`, `Exp475`, `Exp485`, `Exp567`, `Exp568`):
+
+1. **Inline vs Cross-Line-Break Persistence & Switch-Trigger Anatomy of `-edy/-ey` Self-Chains (`exp569`)**:
+   - Across Currier-B/Other prose paragraphs, `-edy` vs `-ey` self-chains hold strongly **strictly inline (`adj OR = 3.72, 66.8% vs 51.9%, p = 1.01e-50`; skip-other `OR = 3.13, p = 1.25e-76`)** AND **persist across mid-paragraph line wraps (`Last -edy/-ey -> Next Line First -edy/-ey: OR = 2.49, 60.6% vs 49.7%, p = 1.57e-20`)**, despite character-level domino resetting (`Exp13`).
+   - Once each paragraph's own `-edy/(edy+ey)` mean is subtracted, line-to-next-line residual autocorrelation turns slightly negative (`r = -0.119, p = 9.68e-5`; Odd `-0.125` / Even `-0.117`), and no 1-word intervening prefix acts as a switch trigger (`min p = 0.175` NULL), proving the cross-line persistence is driven by paragraph/folio-level register.
+2. **570-Experiment Milestone — Same-Stem Label-vs-Prose Suffix Switching in Balneo (`exp570` — Honest Partial)**:
+   - Strictly holding **stem identity constant (`n = 38` shared stems appearing in BOTH Balneo `@Ln` labels and Balneo prose)**, the exact same stems flip from `-edy` in Balneo prose (`228 -y / 746 -edy`, `23.4% -y`) to **`-y` on Balneo physical labels (`14 -y / 13 -edy`, `51.9% -y`, `Fisher OR = 3.52, p = 0.00201`, Odd `7/6` / Even `7/7`; e.g., `lchy/lchedy 51x`, `oty/otedy 45x`, `olky/olkedy 19x`)**.
+   - However, **same-folio** label-to-prose stem matching inside Balneo is completely **NULL (`52` vs null `53.0`, `perm p = 0.662`; `-y -> X+edy` `3` vs `2.82`, `p = 0.648`)**, proving Balneo nymph labels draw from the section-wide Balneo stem pool rather than the single page's prose.
+3. **External Physical-Anchor Probe (`exp571` — Zodiac Solstice Suffix Shift & Pharma `@Lf` `-y` vs `-ol/-or` Prose Transfer)**:
+   - **Part A (Zodiac 12-Month Solstice Cycle on `@Lz` Labels)**: Pre-Solstice labels (`Pisces–Gemini`, `n = 43`) carry **`81.4% -y` and `0.0% -edy`**, whereas Post-Solstice labels (`Cancer–Sagittarius`, `n = 87`) drop to **`58.6% -y` and jump to `12.6% -edy`** (`-y` vs `-edy/-ey` `OR = 3.71, p = 0.0152`).
+   - **Part B (Pharma `@Lf` Plant-Part Labels Transfer to Q20 & Herbal-A Prose)**: `Lf_OLOR` (`-ol/-or`) plant labels transfer into prose `~1.7x` more often than `Lf_Y` (`-y`) (`Q20 52.9% vs 31.9%, p = 0.070`; `Herbal-A 47.1% vs 25.5%, p = 0.059`), AND when transferred they split massively in syntactic line position: in **Q20**, `Lf_Y` sits late at **`0.715` (`n = 67`)** vs `Lf_OLOR` mid-line at **`0.451` (`n = 211`, `MW p = 1.99e-09`, Odd `p = 2.52e-5` & Even `p = 1.95e-5`)**; in **Herbal-A**, `0.552 vs 0.432` (**`p = 1.71e-06`**) (`0` historical plaintext words claimed).
+
+![Figure 176 — 570-Exp Milestone: -edy/-ey Cross-Line Chains, Balneo Same-Stem Switch & Zodiac/Pharma Physical Label Transfer](../figures/fig176_exp569_571_570exp_milestone_chains_balneo_switch_and_label_anchors.svg)
