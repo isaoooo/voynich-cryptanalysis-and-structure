@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 685,
-  "n_edges": 998,
+  "n_nodes": 688,
+  "n_edges": 1004,
   "status_counts": {
     "refuted": 40,
-    "supported": 552,
+    "supported": 555,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 816,
+    "derived_from": 818,
     "refutes": 15,
-    "synthesizes": 134,
+    "synthesizes": 138,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -2294,6 +2294,11 @@
           "exp_id": "Exp76",
           "exp_num": 76,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp687",
+          "exp_num": 687,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -23033,6 +23038,16 @@
           "exp_id": "Exp684",
           "exp_num": 684,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp686",
+          "exp_num": 686,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp687",
+          "exp_num": 687,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -23057,7 +23072,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp687",
+          "exp_num": 687,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp688",
+          "exp_num": 688,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp685",
@@ -23077,6 +23103,96 @@
         {
           "exp_id": "Exp583",
           "exp_num": 583,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp686",
+      "exp_num": 686,
+      "title": "Exp686 (Breakthrough 1): Causal Decomposition of MS 408's Positive Adjacent Word-Length Correlation (r=+0.1556)",
+      "headline": "Exp686 (Breakthrough 1): Causal Decomposition of MS 408's Positive Adjacent Word-Length Correlation (adj_len_r = +0.1556, p = 3.45e-135 — Opposite Sign to Every European Natural Language)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (3/3) alongside 1 negative/null control(s)",
+      "figure": "Fig. 215",
+      "script": "src/exp686_positive_adj_len_r_01556_causal_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp683",
+          "exp_num": 683,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp687",
+          "exp_num": 687,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp687",
+      "exp_num": 687,
+      "title": "Exp687 (Breakthrough 2): 9-Mechanism 7-Fingerprint Breakthrough Showdown (Incl. adj_len_r & k1000_merge_pct)",
+      "headline": "Exp687 (Breakthrough 2): 9-Mechanism 7-Fingerprint Breakthrough Showdown =========================================================================",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 215",
+      "script": "src/exp687_mechanism_class_7fingerprint_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp63",
+          "exp_num": 63,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp683",
+          "exp_num": 683,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp684",
+          "exp_num": 684,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp686",
+          "exp_num": 686,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp688",
+      "exp_num": 688,
+      "title": "Exp688 (Breakthrough 3): EVA Multi-Stroke Glyph Collapse & Unsupervised BPE Entropy/Length Audit",
+      "headline": "Exp688 (Breakthrough 3): Testing the EVA Multi-Stroke / Glyph-Decomposition Hypothesis (Does Collapsing Multi-Stroke EVA Units Restore Natural-Language h2 ~ 2.4 bits & Erase adj_len_r?)",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 215",
+      "script": "src/exp688_eva_multistroke_glyph_collapse_entropy_and_len_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp684",
+          "exp_num": 684,
           "relation": "derived_from"
         }
       ],
@@ -24243,6 +24359,15 @@
       "target_num": 76,
       "relation": "derived_from",
       "note": "Cited in Exp76 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp63",
+      "target": "Exp687",
+      "source_num": 63,
+      "target_num": 687,
+      "relation": "synthesizes",
+      "note": "Cited in Exp687 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -32064,6 +32189,51 @@
       "target_num": 684,
       "relation": "derived_from",
       "note": "Breakthrough 2: Reverse de-spacing greedy PMI merge (K=1000) proves MS 408 spaces are TRUE word boundaries (merge 4.44%, dH2 +0.030b, repeat5 8.50%, TTR 0.201) matching Normal Latin (4.41%, +0.036b) and 6.7x-13.7x away from SylSplit Latin (29.56%, +0.412b)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp683",
+      "target": "Exp686",
+      "source_num": 683,
+      "target_num": 686,
+      "relation": "derived_from",
+      "note": "Breakthrough 1: Causal decomposition of MS 408's positive adj_len_r=+0.1703 (p=2.0e-198) proves it is 100% strictly local lag-1 within-line (excess over 200x within-line shuffle z=+19.97; lag-2 z=-1.50 NULL; across line-wrap p=0.52 NULL), universal across 5/5 scribes (+0.11..+0.19), and driven 2.65x more by stripped affix length (+0.189) than peeled stems (+0.071)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp683",
+      "target": "Exp687",
+      "source_num": 683,
+      "target_num": 687,
+      "relation": "synthesizes",
+      "note": "Cited in Exp687 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp684",
+      "target": "Exp687",
+      "source_num": 684,
+      "target_num": 687,
+      "relation": "synthesizes",
+      "note": "Cited in Exp687 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp684",
+      "target": "Exp688",
+      "source_num": 684,
+      "target_num": 688,
+      "relation": "derived_from",
+      "note": "Breakthrough 3: EVA multi-stroke glyph & BPE collapse proves BPE-35 lifts MS 408 h2 from 1.606 to 2.373 (matching Normal Latin 2.421 & Italian 2.309), showing low h2 is largely multi-stroke EVA decomposition — yet positive adj_len_r persists at EVERY collapse scale (+0.086..+0.198 vs Latin -0.045 & Italian -0.155)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp686",
+      "target": "Exp687",
+      "source_num": 686,
+      "target_num": 687,
+      "relation": "synthesizes",
+      "note": "Breakthrough 2: 9-mechanism 7-fingerprint showdown proves 0/8 external mechanisms reach adj_len_r >= +0.05 (Timm-Schinner +0.012, 18-gate De-Novo SlotWorkshop +0.033, Greshko Naibbe -0.025, Latin/Italian/Abjad/SylSplit -0.014..-0.134), establishing a new Gate-20 structural fingerprint",
       "evidence_source": "curated"
     }
   ]

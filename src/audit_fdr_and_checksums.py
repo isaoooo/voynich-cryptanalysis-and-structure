@@ -634,6 +634,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r683 = load("exp683_syllable_split_natural_language_6fingerprint_showdown.json")
     r684 = load("exp684_reverse_despacing_pmi_merge_audit.json")
     r685 = load("exp685_6lang_10month_zodiac_blind_alignment.json")
+    r686 = load("exp686_positive_adj_len_r_01556_causal_decomposition.json")
+    r687 = load("exp687_mechanism_class_7fingerprint_showdown.json")
+    r688 = load("exp688_eva_multistroke_glyph_collapse_entropy_and_len_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1859,6 +1862,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp685_ms408_vs_latin_months_mantel_null_check", "null_result", float(r685["candidates"]["Latin_Months"]["mantel_p"])),
         ("exp685_ms408_vs_italian_months_mantel_null_check", "null_result", float(r685["candidates"]["Italian_Months"]["mantel_p"])),
         ("exp685_ms408_vs_french_zodiac_best_mantel_null_check", "null_result", float(r685["candidates"]["French_Zodiac"]["mantel_p"])),
+        ("exp686_folio_plus_slot_demeaned_adj_len_spearman", "positive_claim", float(r686["scale_decomposition"]["Folio_Plus_Slot_Demeaned"]["spearman_p"])),
+        ("exp686_within_line_demeaned_adj_len_perm", "positive_claim", float(r686["scale_decomposition"]["Line_Demeaned_vs_WithinLineShuffle"]["perm_p"])),
+        ("exp686_stripped_affix_len_adj_spearman", "positive_claim", float(r686["ablations"]["Stripped_Affix_Len_Only"]["p"])),
+        ("exp686_across_line_wrap_adj_len_null_check", "null_result", float(r686["line_wrap_and_adj_lines"]["Across_LineWrap_Raw"]["p"])),
+        ("exp688_paleo_L2_adj_len_spearman", "positive_claim", float(r688["regime_A_paleographic_ligatures_ms408"]["L2_Plus_Minims_ee_ii_iin_aiin"]["adj_len_p"])),
+        ("exp688_bpe50_ms408_adj_len_spearman", "positive_claim", float(r688["regime_B_bpe_curves"]["Voynich_MS408"][5]["adj_len_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,0 +1,214 @@
+{
+  "experiment": "Exp687 (Breakthrough 2): 9-Mechanism 7-Fingerprint Breakthrough Showdown (Incl. adj_len_r & k1000_merge_pct)",
+  "mechanisms": [
+    {
+      "mechanism": "Voynich_MS408_Actual",
+      "n_lines": 4092,
+      "n_tokens": 34799,
+      "mean_tok_len": 4.99,
+      "h2_bits": 1.606,
+      "inline_excess_mi": 0.188,
+      "wrap_retention_pct": 5.4,
+      "max_wlast_or": 27.35,
+      "max_wlast_end": "g",
+      "adj_len_r": 0.1703,
+      "adj_len_p": 2.03e-198,
+      "k1000_merge_pct": 6.86,
+      "dist_7d_to_ms408": 0.0
+    },
+    {
+      "mechanism": "DeNovo_15c_SlotWorkshop",
+      "n_lines": 3456,
+      "n_tokens": 29934,
+      "mean_tok_len": 5.44,
+      "h2_bits": 1.606,
+      "inline_excess_mi": 0.1977,
+      "wrap_retention_pct": -0.8,
+      "max_wlast_or": 1.0,
+      "max_wlast_end": "-",
+      "adj_len_r": 0.0329,
+      "adj_len_p": 8.918e-08,
+      "k1000_merge_pct": 9.38,
+      "dist_7d_to_ms408": 3.504
+    },
+    {
+      "mechanism": "TimmSchinner_Official",
+      "n_lines": 1228,
+      "n_tokens": 10954,
+      "mean_tok_len": 4.72,
+      "h2_bits": 1.588,
+      "inline_excess_mi": 0.0338,
+      "wrap_retention_pct": 150.2,
+      "max_wlast_or": 13.0,
+      "max_wlast_end": "m",
+      "adj_len_r": 0.0122,
+      "adj_len_p": 0.2298,
+      "k1000_merge_pct": 5.03,
+      "dist_7d_to_ms408": 3.455
+    },
+    {
+      "mechanism": "Greshko_Naibbe_Official",
+      "n_lines": 4218,
+      "n_tokens": 33744,
+      "mean_tok_len": 5.39,
+      "h2_bits": 1.578,
+      "inline_excess_mi": 0.0017,
+      "wrap_retention_pct": -51.1,
+      "max_wlast_or": 1.26,
+      "max_wlast_end": "m",
+      "adj_len_r": -0.025,
+      "adj_len_p": 1.788e-05,
+      "k1000_merge_pct": 5.09,
+      "dist_7d_to_ms408": 4.19
+    },
+    {
+      "mechanism": "Abjad_Latin_Celsus",
+      "n_lines": 3125,
+      "n_tokens": 25000,
+      "mean_tok_len": 3.01,
+      "h2_bits": 2.441,
+      "inline_excess_mi": 0.0194,
+      "wrap_retention_pct": 91.4,
+      "max_wlast_or": 1.17,
+      "max_wlast_end": "q",
+      "adj_len_r": -0.0379,
+      "adj_len_p": 2.123e-08,
+      "k1000_merge_pct": 8.92,
+      "dist_7d_to_ms408": 5.25
+    },
+    {
+      "mechanism": "Abjad_Old_Italian",
+      "n_lines": 3125,
+      "n_tokens": 25000,
+      "mean_tok_len": 2.16,
+      "h2_bits": 2.148,
+      "inline_excess_mi": 0.0794,
+      "wrap_retention_pct": 112.8,
+      "max_wlast_or": 1.18,
+      "max_wlast_end": "l",
+      "adj_len_r": -0.1343,
+      "adj_len_p": 1.623e-88,
+      "k1000_merge_pct": 20.69,
+      "dist_7d_to_ms408": 6.107
+    },
+    {
+      "mechanism": "Medieval_Latin_Macer",
+      "n_lines": 2268,
+      "n_tokens": 13964,
+      "mean_tok_len": 5.85,
+      "h2_bits": 2.391,
+      "inline_excess_mi": 0.2658,
+      "wrap_retention_pct": 3.3,
+      "max_wlast_or": 2.08,
+      "max_wlast_end": "m",
+      "adj_len_r": -0.0141,
+      "adj_len_p": 0.1276,
+      "k1000_merge_pct": 6.9,
+      "dist_7d_to_ms408": 4.136
+    },
+    {
+      "mechanism": "Medieval_Latin_Apicius",
+      "n_lines": 204,
+      "n_tokens": 1581,
+      "mean_tok_len": 5.61,
+      "h2_bits": 2.035,
+      "inline_excess_mi": 0.139,
+      "wrap_retention_pct": 20.9,
+      "max_wlast_or": 2.44,
+      "max_wlast_end": "s",
+      "adj_len_r": -0.0722,
+      "adj_len_p": 0.007346,
+      "k1000_merge_pct": 6.32,
+      "dist_7d_to_ms408": 4.016
+    },
+    {
+      "mechanism": "SyllableSplit_Latin",
+      "n_lines": 6248,
+      "n_tokens": 54128,
+      "mean_tok_len": 2.57,
+      "h2_bits": 1.698,
+      "inline_excess_mi": 0.3504,
+      "wrap_retention_pct": 11.0,
+      "max_wlast_or": 2.64,
+      "max_wlast_end": "t",
+      "adj_len_r": -0.0593,
+      "adj_len_p": 1.504e-38,
+      "k1000_merge_pct": 26.85,
+      "dist_7d_to_ms408": 5.069
+    }
+  ],
+  "ranked_closest_to_ms408": [
+    {
+      "rank": 1,
+      "mechanism": "TimmSchinner_Official",
+      "dist_7d": 3.455,
+      "adj_len_r": 0.0122,
+      "h2_bits": 1.588,
+      "k1000_merge_pct": 5.03
+    },
+    {
+      "rank": 2,
+      "mechanism": "DeNovo_15c_SlotWorkshop",
+      "dist_7d": 3.504,
+      "adj_len_r": 0.0329,
+      "h2_bits": 1.606,
+      "k1000_merge_pct": 9.38
+    },
+    {
+      "rank": 3,
+      "mechanism": "Medieval_Latin_Apicius",
+      "dist_7d": 4.016,
+      "adj_len_r": -0.0722,
+      "h2_bits": 2.035,
+      "k1000_merge_pct": 6.32
+    },
+    {
+      "rank": 4,
+      "mechanism": "Medieval_Latin_Macer",
+      "dist_7d": 4.136,
+      "adj_len_r": -0.0141,
+      "h2_bits": 2.391,
+      "k1000_merge_pct": 6.9
+    },
+    {
+      "rank": 5,
+      "mechanism": "Greshko_Naibbe_Official",
+      "dist_7d": 4.19,
+      "adj_len_r": -0.025,
+      "h2_bits": 1.578,
+      "k1000_merge_pct": 5.09
+    },
+    {
+      "rank": 6,
+      "mechanism": "SyllableSplit_Latin",
+      "dist_7d": 5.069,
+      "adj_len_r": -0.0593,
+      "h2_bits": 1.698,
+      "k1000_merge_pct": 26.85
+    },
+    {
+      "rank": 7,
+      "mechanism": "Abjad_Latin_Celsus",
+      "dist_7d": 5.25,
+      "adj_len_r": -0.0379,
+      "h2_bits": 2.441,
+      "k1000_merge_pct": 8.92
+    },
+    {
+      "rank": 8,
+      "mechanism": "Abjad_Old_Italian",
+      "dist_7d": 6.107,
+      "adj_len_r": -0.1343,
+      "h2_bits": 2.148,
+      "k1000_merge_pct": 20.69
+    }
+  ],
+  "summary": {
+    "rank1_closest_mechanism": "TimmSchinner_Official",
+    "rank1_dist_7d": 3.455,
+    "rank2_closest_mechanism": "DeNovo_15c_SlotWorkshop",
+    "rank2_dist_7d": 3.504,
+    "n_external_with_pos_adj_len_r_ge_005": 0
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,0 +1,242 @@
+{
+  "experiment": "Exp688 (Breakthrough 3): EVA Multi-Stroke Glyph Collapse & Unsupervised BPE Entropy/Length Audit",
+  "regime_A_paleographic_ligatures_ms408": {
+    "L0_Raw_EVA": {
+      "alphabet_size": 25,
+      "mean_glyph_len": 4.99,
+      "h1_bits": 2.108,
+      "h2_bits": 1.606,
+      "adj_len_r": 0.1703,
+      "adj_len_p": 2.03e-198
+    },
+    "L1_Benches_and_Gallows": {
+      "alphabet_size": 31,
+      "mean_glyph_len": 4.46,
+      "h1_bits": 2.235,
+      "h2_bits": 1.714,
+      "adj_len_r": 0.1514,
+      "adj_len_p": 6.935e-157
+    },
+    "L2_Plus_Minims_ee_ii_iin_aiin": {
+      "alphabet_size": 36,
+      "mean_glyph_len": 3.95,
+      "h1_bits": 2.424,
+      "h2_bits": 1.907,
+      "adj_len_r": 0.1981,
+      "adj_len_p": 2.066e-269
+    },
+    "L3_Plus_Compounds_qo_dy_ey_ol_ar_or_al": {
+      "alphabet_size": 44,
+      "mean_glyph_len": 3.1,
+      "h1_bits": 2.831,
+      "h2_bits": 2.261,
+      "adj_len_r": 0.134,
+      "adj_len_p": 6.442e-123
+    }
+  },
+  "regime_B_bpe_curves": {
+    "Voynich_MS408": [
+      {
+        "alphabet_size": 25,
+        "mean_glyph_len": 4.99,
+        "h1_bits": 2.108,
+        "h2_bits": 1.606,
+        "adj_len_r": 0.1703,
+        "adj_len_p": 2.03e-198,
+        "bpe_merges": 0,
+        "last_merge": "-"
+      },
+      {
+        "alphabet_size": 30,
+        "mean_glyph_len": 4.03,
+        "h1_bits": 2.407,
+        "h2_bits": 1.823,
+        "adj_len_r": 0.1469,
+        "adj_len_p": 9.377e-148,
+        "bpe_merges": 5,
+        "last_merge": "o+l"
+      },
+      {
+        "alphabet_size": 35,
+        "mean_glyph_len": 3.45,
+        "h1_bits": 2.677,
+        "h2_bits": 2.013,
+        "adj_len_r": 0.1267,
+        "adj_len_p": 3.756e-110,
+        "bpe_merges": 10,
+        "last_merge": "ai+in"
+      },
+      {
+        "alphabet_size": 45,
+        "mean_glyph_len": 2.82,
+        "h1_bits": 3.054,
+        "h2_bits": 2.211,
+        "adj_len_r": 0.1067,
+        "adj_len_p": 1.969e-78,
+        "bpe_merges": 20,
+        "last_merge": "che+dy"
+      },
+      {
+        "alphabet_size": 60,
+        "mean_glyph_len": 2.43,
+        "h1_bits": 3.317,
+        "h2_bits": 2.373,
+        "adj_len_r": 0.0918,
+        "adj_len_p": 1.879e-58,
+        "bpe_merges": 35,
+        "last_merge": "ch+o"
+      },
+      {
+        "alphabet_size": 75,
+        "mean_glyph_len": 2.22,
+        "h1_bits": 3.496,
+        "h2_bits": 2.386,
+        "adj_len_r": 0.0858,
+        "adj_len_p": 2.649e-51,
+        "bpe_merges": 50,
+        "last_merge": "sh+o"
+      }
+    ],
+    "Normal_Latin_Celsus": [
+      {
+        "alphabet_size": 24,
+        "mean_glyph_len": 5.57,
+        "h1_bits": 3.306,
+        "h2_bits": 2.421,
+        "adj_len_r": -0.0294,
+        "adj_len_p": 2.833e-07,
+        "bpe_merges": 0,
+        "last_merge": "-"
+      },
+      {
+        "alphabet_size": 29,
+        "mean_glyph_len": 5.07,
+        "h1_bits": 3.443,
+        "h2_bits": 2.449,
+        "adj_len_r": -0.0318,
+        "adj_len_p": 2.859e-08,
+        "bpe_merges": 5,
+        "last_merge": "e+s"
+      },
+      {
+        "alphabet_size": 34,
+        "mean_glyph_len": 4.72,
+        "h1_bits": 3.567,
+        "h2_bits": 2.457,
+        "adj_len_r": -0.0234,
+        "adj_len_p": 4.52e-05,
+        "bpe_merges": 10,
+        "last_merge": "o+r"
+      },
+      {
+        "alphabet_size": 44,
+        "mean_glyph_len": 4.26,
+        "h1_bits": 3.702,
+        "h2_bits": 2.407,
+        "adj_len_r": -0.0353,
+        "adj_len_p": 7.6e-10,
+        "bpe_merges": 20,
+        "last_merge": "a+e"
+      },
+      {
+        "alphabet_size": 59,
+        "mean_glyph_len": 3.84,
+        "h1_bits": 3.84,
+        "h2_bits": 2.265,
+        "adj_len_r": -0.044,
+        "adj_len_p": 1.673e-14,
+        "bpe_merges": 35,
+        "last_merge": "e+x"
+      },
+      {
+        "alphabet_size": 74,
+        "mean_glyph_len": 3.58,
+        "h1_bits": 3.916,
+        "h2_bits": 2.155,
+        "adj_len_r": -0.0452,
+        "adj_len_p": 2.94e-15,
+        "bpe_merges": 50,
+        "last_merge": "n+e"
+      }
+    ],
+    "Normal_Old_Italian": [
+      {
+        "alphabet_size": 23,
+        "mean_glyph_len": 3.81,
+        "h1_bits": 3.112,
+        "h2_bits": 2.309,
+        "adj_len_r": -0.1521,
+        "adj_len_p": 6.164e-157,
+        "bpe_merges": 0,
+        "last_merge": "-"
+      },
+      {
+        "alphabet_size": 28,
+        "mean_glyph_len": 3.53,
+        "h1_bits": 3.244,
+        "h2_bits": 2.3,
+        "adj_len_r": -0.1515,
+        "adj_len_p": 9.832e-156,
+        "bpe_merges": 5,
+        "last_merge": "a+n"
+      },
+      {
+        "alphabet_size": 33,
+        "mean_glyph_len": 3.33,
+        "h1_bits": 3.331,
+        "h2_bits": 2.299,
+        "adj_len_r": -0.1539,
+        "adj_len_p": 1.199e-160,
+        "bpe_merges": 10,
+        "last_merge": "l+a"
+      },
+      {
+        "alphabet_size": 42,
+        "mean_glyph_len": 3.04,
+        "h1_bits": 3.472,
+        "h2_bits": 2.292,
+        "adj_len_r": -0.1458,
+        "adj_len_p": 2.781e-144,
+        "bpe_merges": 20,
+        "last_merge": "i+l"
+      },
+      {
+        "alphabet_size": 57,
+        "mean_glyph_len": 2.73,
+        "h1_bits": 3.646,
+        "h2_bits": 2.169,
+        "adj_len_r": -0.159,
+        "adj_len_p": 1.351e-171,
+        "bpe_merges": 35,
+        "last_merge": "l+i"
+      },
+      {
+        "alphabet_size": 72,
+        "mean_glyph_len": 2.5,
+        "h1_bits": 3.783,
+        "h2_bits": 2.071,
+        "adj_len_r": -0.1547,
+        "adj_len_p": 2.526e-162,
+        "bpe_merges": 50,
+        "last_merge": "r+e"
+      }
+    ]
+  },
+  "summary": {
+    "ms408_raw_h2": 1.606,
+    "ms408_paleo_L2_h2": 1.907,
+    "ms408_paleo_L2_len": 3.95,
+    "ms408_paleo_L2_adj_len_r": 0.1981,
+    "ms408_paleo_L3_h2": 2.261,
+    "ms408_paleo_L3_adj_len_r": 0.134,
+    "ms408_bpe20_h2": 2.211,
+    "ms408_bpe20_adj_len_r": 0.1067,
+    "ms408_bpe50_h2": 2.386,
+    "ms408_bpe50_adj_len_r": 0.0858,
+    "latin_raw_h2": 2.421,
+    "latin_bpe20_h2": 2.407,
+    "italian_raw_h2": 2.309,
+    "italian_bpe20_h2": 2.292
+  },
+  "historical_plaintext_words_claimed": 0
+}

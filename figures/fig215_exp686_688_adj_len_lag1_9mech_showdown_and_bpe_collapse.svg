@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 215 (215-Figure Milestone): Lag-1 Affix-Length Coupling (exp686), 9-Mechanism 7-Fingerprint Showdown (exp687) &amp; EVA Multi-Stroke BPE Collapse (exp688)">
+  <title>Figure 215 (215-Figure Milestone): Lag-1 Affix-Length Coupling (exp686), 9-Mechanism 7-Fingerprint Showdown (exp687) &amp; EVA Multi-Stroke BPE Collapse (exp688)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 215 — 215-Fig Milestone: Lag-1 Adj-Len Coupling (exp686), 9-Mechanism Showdown (exp687) &amp; EVA BPE Collapse (exp688)</text>
+  <text x="28" y="53" class="note">adj_len_r=+0.170 is 100% local lag-1 within-line (z=+19.97, wrap p=0.52 NULL, affix +0.189); 0/8 mechanisms match; BPE lifts h2 1.61-&gt;2.37 while adj_r stays +!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp686: Causal Dissection of adj_len_r=+0.1703 (Lag-1 Only!)</text>
+  <line x1="175.0" y1="100" x2="175.0" y2="246" stroke="#64748b" stroke-width="1"/>
+  <text x="166" y="114" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Global Lag-1</text>
+  <rect x="175.0" y="106" width="110.7" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="290.7" y="114" class="val" style="font-size:5.6px;fill:#0f172a">+0.1703</text>
+  <text x="166" y="134" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Affix Len Only</text>
+  <rect x="175.0" y="126" width="122.8" height="8" rx="1.5" fill="#b91c1c"/>
+  <text x="302.9" y="134" class="val" style="font-size:5.6px;fill:#0f172a">+0.1890</text>
+  <text x="166" y="154" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Interior W1..WL-1</text>
+  <rect x="175.0" y="146" width="122.1" height="8" rx="1.5" fill="#ea580c"/>
+  <text x="302.1" y="154" class="val" style="font-size:5.6px;fill:#0f172a">+0.1879</text>
+  <text x="166" y="174" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Folio+Slot Demean</text>
+  <rect x="175.0" y="166" width="83.9" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="263.9" y="174" class="val" style="font-size:5.6px;fill:#0f172a">+0.1290</text>
+  <text x="166" y="194" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">No NearDup (d&gt;1)</text>
+  <rect x="175.0" y="186" width="86.1" height="8" rx="1.5" fill="#0891b2"/>
+  <text x="266.1" y="194" class="val" style="font-size:5.6px;fill:#0f172a">+0.1325</text>
+  <text x="166" y="214" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Lag-2 (excess)</text>
+  <rect x="170.2" y="206" width="4.8" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="180.0" y="214" class="val" style="font-size:5.6px;fill:#0f172a">-0.0074</text>
+  <text x="166" y="234" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Across Line-Wrap</text>
+  <rect x="175.0" y="226" width="7.2" height="8" rx="1.5" fill="#64748b"/>
+  <text x="187.2" y="234" class="val" style="font-size:5.6px;fill:#0f172a">+0.0111</text>
+  <text x="40" y="261" class="val" style="font-size:5.7px;fill:#dc2626">Within-line excess z=+19.97 (Lag-2 z=-1.50, Wrap p=0.52 NULL) | All 5 Scribes (+0.11..+0.19)!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp687: 9-Mechanism Showdown — 0 / 8 External Match adj_len_r!</text>
+  <line x1="225.0" y1="312" x2="225.0" y2="458" stroke="#64748b" stroke-width="1"/>
+  <text x="158" y="324" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">MS408</text>
+  <rect x="225.0" y="316.5" width="71.5" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="315" y="324" class="val" style="font-size:5.4px;fill:#0f172a">r=+0.170 | d7D=0.00</text>
+  <text x="158" y="342" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">DeNovo_15c_SlotWorks</text>
+  <rect x="225.0" y="334.5" width="13.8" height="7" rx="1.5" fill="#2563eb"/>
+  <text x="315" y="342" class="val" style="font-size:5.4px;fill:#0f172a">r=+0.033 | d7D=3.50</text>
+  <text x="158" y="360" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">TimmSchinner</text>
+  <rect x="225.0" y="352.5" width="5.1" height="7" rx="1.5" fill="#2563eb"/>
+  <text x="315" y="360" class="val" style="font-size:5.4px;fill:#0f172a">r=+0.012 | d7D=3.46</text>
+  <text x="158" y="378" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Greshko_Naibbe</text>
+  <rect x="214.5" y="370.5" width="10.5" height="7" rx="1.5" fill="#64748b"/>
+  <text x="315" y="378" class="val" style="font-size:5.4px;fill:#0f172a">r=-0.025 | d7D=4.19</text>
+  <text x="158" y="396" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Abjad_Latin_Celsus</text>
+  <rect x="209.1" y="388.5" width="15.9" height="7" rx="1.5" fill="#64748b"/>
+  <text x="315" y="396" class="val" style="font-size:5.4px;fill:#0f172a">r=-0.038 | d7D=5.25</text>
+  <text x="158" y="414" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Abjad_Old_Italian</text>
+  <rect x="168.6" y="406.5" width="56.4" height="7" rx="1.5" fill="#64748b"/>
+  <text x="315" y="414" class="val" style="font-size:5.4px;fill:#0f172a">r=-0.134 | d7D=6.11</text>
+  <text x="158" y="432" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Macer</text>
+  <rect x="219.1" y="424.5" width="5.9" height="7" rx="1.5" fill="#64748b"/>
+  <text x="315" y="432" class="val" style="font-size:5.4px;fill:#0f172a">r=-0.014 | d7D=4.14</text>
+  <text x="158" y="450" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Apicius</text>
+  <rect x="194.7" y="442.5" width="30.3" height="7" rx="1.5" fill="#64748b"/>
+  <text x="315" y="450" class="val" style="font-size:5.4px;fill:#0f172a">r=-0.072 | d7D=4.02</text>
+  <text x="40" y="473" class="val" style="font-size:5.6px;fill:#2563eb">Even 18-gate SlotWorkshop (+0.033) &amp; Timm-Schinner (+0.012) miss MS 408 (+0.170) by 5x-14x!</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp688: EVA Multi-Stroke &amp; BPE Collapse (h2 vs adj_len_r)</text>
+  <text x="482" y="109" class="axis" style="font-size:5.9px;fill:#64748b">Regime A: Paleographic EVA Ligatures on MS 408 (h2 rises, adj_r STAYS POSITIVE!):</text>
+  <text x="588" y="134" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">L0 Raw EVA (25)</text>
+  <rect x="594" y="125" width="86.5" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="685.5" y="134" class="val" style="font-size:5.5px;fill:#0f172a">h2=1.61b | len=4.99 | r=+0.170</text>
+  <text x="588" y="158" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">L1 Benches/Gal (31)</text>
+  <rect x="594" y="149" width="92.3" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="691.3" y="158" class="val" style="font-size:5.5px;fill:#0f172a">h2=1.71b | len=4.46 | r=+0.151</text>
+  <text x="588" y="182" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">L2 +ee/ii/aiin (36)</text>
+  <rect x="594" y="173" width="102.7" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="701.7" y="182" class="val" style="font-size:5.5px;fill:#0f172a">h2=1.91b | len=3.95 | r=+0.198</text>
+  <text x="588" y="206" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">L3 +qo/dy/ol (44)</text>
+  <rect x="594" y="197" width="121.7" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="720.7" y="206" class="val" style="font-size:5.5px;fill:#0f172a">h2=2.26b | len=3.10 | r=+0.134</text>
+  <line x1="480" y1="226" x2="884" y2="226" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="245" class="axis" style="font-size:5.9px;fill:#64748b">Regime B: Unsupervised BPE (K=0 -&gt; K=50) MS 408 vs Latin &amp; Italian:</text>
+  <text x="588" y="268" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">MS408 BPE K=0</text>
+  <rect x="594" y="260" width="86.5" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="685.5" y="268" class="val" style="font-size:5.4px;fill:#0f172a">h2=1.61b | len=4.99 | r=+0.170</text>
+  <text x="588" y="288" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">MS408 BPE K=20</text>
+  <rect x="594" y="280" width="119.1" height="8" rx="1.5" fill="#ea580c"/>
+  <text x="718.1" y="288" class="val" style="font-size:5.4px;fill:#0f172a">h2=2.21b | len=2.82 | r=+0.107</text>
+  <text x="588" y="308" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">MS408 BPE K=35</text>
+  <rect x="594" y="300" width="127.8" height="8" rx="1.5" fill="#059669"/>
+  <text x="726.8" y="308" class="val" style="font-size:5.4px;fill:#0f172a">h2=2.37b | len=2.43 | r=+0.092</text>
+  <text x="588" y="328" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">MS408 BPE K=50</text>
+  <rect x="594" y="320" width="128.5" height="8" rx="1.5" fill="#059669"/>
+  <text x="727.5" y="328" class="val" style="font-size:5.4px;fill:#0f172a">h2=2.39b | len=2.22 | r=+0.086</text>
+  <text x="588" y="348" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">Latin BPE K=0</text>
+  <rect x="594" y="340" width="130.4" height="8" rx="1.5" fill="#64748b"/>
+  <text x="729.4" y="348" class="val" style="font-size:5.4px;fill:#0f172a">h2=2.42b | len=5.57 | r=-0.029</text>
+  <text x="588" y="368" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">Latin BPE K=35</text>
+  <rect x="594" y="360" width="122.0" height="8" rx="1.5" fill="#64748b"/>
+  <text x="721.0" y="368" class="val" style="font-size:5.4px;fill:#0f172a">h2=2.27b | len=3.84 | r=-0.044</text>
+  <text x="588" y="388" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">Italian BPE K=0</text>
+  <rect x="594" y="380" width="124.3" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="723.3" y="388" class="val" style="font-size:5.4px;fill:#0f172a">h2=2.31b | len=3.81 | r=-0.152</text>
+  <text x="588" y="408" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">Italian BPE K=35</text>
+  <rect x="594" y="400" width="116.8" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="715.8" y="408" class="val" style="font-size:5.4px;fill:#0f172a">h2=2.17b | len=2.73 | r=-0.159</text>
+  <line x1="480" y1="428" x2="884" y2="428" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="445" class="val" style="font-size:5.9px;fill:#059669">Breakthrough Split: BPE-35 lifts MS 408 h2 to 2.37b (== Latin 2.42b!),</text>
+  <text x="482" y="460" class="val" style="font-size:5.9px;fill:#dc2626">YET adj_len_r stays +0.086..+0.198 at EVERY scale (Latin -0.04, Ital -0.15)!</text>
+  <text x="482" y="474" class="axis" style="font-size:5.7px;fill:#64748b">0 unproven historical plaintext words claimed across all 688 experiments.</text>
+  <text x="28" y="498" class="note">v15.95.0 (215-Figure Milestone, Exp686-688): New Gate-20 local lag-1 affix-length coupling (z=+19.97, 0/8 external); BPE solves h2=1.61 but not adj_len_r.</text>
+</svg>

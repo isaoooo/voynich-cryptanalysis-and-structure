@@ -1,0 +1,196 @@
+{
+  "experiment": "Exp686 (Breakthrough 1): Causal Decomposition of MS 408's Positive Adjacent Word-Length Correlation (r=+0.1556)",
+  "scale_decomposition": {
+    "Global_Raw": {
+      "n": 30707,
+      "spearman_r": 0.1703,
+      "spearman_p": 2.03e-198,
+      "pearson_r": 0.1616
+    },
+    "Section_Demeaned": {
+      "n": 30707,
+      "spearman_r": 0.1591,
+      "spearman_p": 2.587e-173,
+      "pearson_r": 0.1517
+    },
+    "Folio_Demeaned": {
+      "n": 30707,
+      "spearman_r": 0.1327,
+      "spearman_p": 1.122e-120,
+      "pearson_r": 0.1275
+    },
+    "Slot_Demeaned": {
+      "n": 30707,
+      "spearman_r": 0.1717,
+      "spearman_p": 7.074e-202,
+      "pearson_r": 0.1586
+    },
+    "Folio_Plus_Slot_Demeaned": {
+      "n": 30707,
+      "spearman_r": 0.129,
+      "spearman_p": 4.58e-114,
+      "pearson_r": 0.1235
+    },
+    "Line_Demeaned_vs_WithinLineShuffle": {
+      "n": 30650,
+      "obs_pearson_r": -0.0225,
+      "shuf_null_mean_r": -0.1292,
+      "excess_delta_r": 0.1066,
+      "perm_z": 18.85,
+      "perm_p": 0.005
+    }
+  },
+  "lag_decay": {
+    "lag_1": {
+      "n": 30707,
+      "obs_r": 0.1703,
+      "obs_p": 2.03e-198,
+      "within_line_shuf_r": 0.0735,
+      "excess_over_line_shuf": 0.0968,
+      "perm_z": 19.97
+    },
+    "lag_2": {
+      "n": 26615,
+      "obs_r": 0.0666,
+      "obs_p": 1.413e-27,
+      "within_line_shuf_r": 0.0741,
+      "excess_over_line_shuf": -0.0074,
+      "perm_z": -1.5
+    },
+    "lag_3": {
+      "n": 22580,
+      "obs_r": 0.0605,
+      "obs_p": 8.677e-20,
+      "within_line_shuf_r": 0.0742,
+      "excess_over_line_shuf": -0.0136,
+      "perm_z": -2.25
+    },
+    "lag_4": {
+      "n": 18690,
+      "obs_r": 0.0525,
+      "obs_p": 6.781e-13,
+      "within_line_shuf_r": 0.074,
+      "excess_over_line_shuf": -0.0215,
+      "perm_z": -3.3
+    }
+  },
+  "line_wrap_and_adj_lines": {
+    "Across_LineWrap_Raw": {
+      "n": 3350,
+      "spearman_r": 0.0111,
+      "p": 0.5199
+    },
+    "Across_LineWrap_FolioDemeaned": {
+      "n": 3350,
+      "spearman_r": -0.0043,
+      "p": 0.8047
+    },
+    "AdjLine_MeanLen_Raw": {
+      "n": 3350,
+      "spearman_r": 0.214,
+      "p": 5.138e-36
+    },
+    "AdjLine_MeanLen_FolioDemeaned": {
+      "n": 3350,
+      "spearman_r": 0.0276,
+      "p": 0.1105
+    }
+  },
+  "ablations": {
+    "No_Exact_Repeats_d0": {
+      "n": 30420,
+      "spearman_r": 0.1633,
+      "p": 8.115e-181
+    },
+    "No_NearDup_Lev_le1": {
+      "n": 29314,
+      "spearman_r": 0.1325,
+      "p": 5.463e-115
+    },
+    "Interior_Only_W1_to_WLm1": {
+      "n": 22580,
+      "spearman_r": 0.1879,
+      "p": 1.61e-178
+    },
+    "Interior_FolioDemeaned": {
+      "n": 22580,
+      "spearman_r": 0.146,
+      "p": 8.458e-108
+    },
+    "Peeled_Stems_Only": {
+      "n": 30707,
+      "spearman_r": 0.0714,
+      "p": 5.848e-36
+    },
+    "Stripped_Affix_Len_Only": {
+      "n": 30707,
+      "spearman_r": 0.189,
+      "p": 8.325e-245
+    }
+  },
+  "stratification": {
+    "Dialect": {
+      "A": {
+        "n": 9674,
+        "spearman_r": 0.1165,
+        "p": 1.395e-30
+      },
+      "B": {
+        "n": 20580,
+        "spearman_r": 0.1844,
+        "p": 6.641e-157
+      }
+    },
+    "Parity": {
+      "Even": {
+        "n": 14895,
+        "spearman_r": 0.1667,
+        "p": 3.193e-93
+      },
+      "Odd": {
+        "n": 15812,
+        "spearman_r": 0.1736,
+        "p": 3.395e-107
+      }
+    },
+    "Scribe": {
+      "Hand_1": {
+        "n": 9004,
+        "spearman_r": 0.1114,
+        "p": 2.924e-26
+      },
+      "Hand_2": {
+        "n": 9578,
+        "spearman_r": 0.1685,
+        "p": 6.052e-62
+      },
+      "Hand_3": {
+        "n": 10517,
+        "spearman_r": 0.1888,
+        "p": 5.932e-85
+      },
+      "Hand_4": {
+        "n": 414,
+        "spearman_r": 0.1558,
+        "p": 0.001476
+      },
+      "Hand_5": {
+        "n": 779,
+        "spearman_r": 0.161,
+        "p": 6.273e-06
+      }
+    }
+  },
+  "summary": {
+    "global_raw_r": 0.1703,
+    "folio_demeaned_r": 0.1327,
+    "folio_plus_slot_demeaned_r": 0.129,
+    "retention_after_folio_pct": 77.9,
+    "retention_after_fol_slot_pct": 75.7,
+    "within_line_excess_delta_r": 0.1066,
+    "within_line_perm_z": 18.85,
+    "across_wrap_raw_r": 0.0111,
+    "across_wrap_fol_r": -0.0043
+  },
+  "historical_plaintext_words_claimed": 0
+}

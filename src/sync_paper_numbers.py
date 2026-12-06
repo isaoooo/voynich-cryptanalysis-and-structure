@@ -563,6 +563,9 @@ def sync_paper_numbers() -> Path:
     r683 = load("exp683_syllable_split_natural_language_6fingerprint_showdown.json")
     r684 = load("exp684_reverse_despacing_pmi_merge_audit.json")
     r685 = load("exp685_6lang_10month_zodiac_blind_alignment.json")
+    r686 = load("exp686_positive_adj_len_r_01556_causal_decomposition.json")
+    r687 = load("exp687_mechanism_class_7fingerprint_showdown.json")
+    r688 = load("exp688_eva_multistroke_glyph_collapse_entropy_and_len_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1293,6 +1296,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixEightThreeAdjLenR}}{{{r683['corpora'][0]['adj_len_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixEightFourMergePct}}{{{r684['corpora'][0]['merge_curve']['K1000']['merge_rate_pct']:.2f}\\%}}",
         f"\\newcommand{{\\ExpSixEightFiveBonfHits}}{{{r685['n_surviving_bonferroni_0042']}}}",
+        f"\\newcommand{{\\ExpSixEightSixLagOneZ}}{{{r686['lag_decay']['lag_1']['perm_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSixEightSevenExtPosN}}{{{r687['summary']['n_external_with_pos_adj_len_r_ge_005']}}}",
+        f"\\newcommand{{\\ExpSixEightEightBpeThreeFiveH}}{{{r688['regime_B_bpe_curves']['Voynich_MS408'][4]['h2_bits']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

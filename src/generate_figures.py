@@ -19706,6 +19706,109 @@ def build_fig214_exp683_685(r683: dict, r684: dict, r685: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig215_exp686_688(r686: dict, r687: dict, r688: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 215 (215-Figure Milestone): Lag-1 Affix-Length Coupling (exp686), 9-Mechanism 7-Fingerprint Showdown (exp687) & EVA Multi-Stroke BPE Collapse (exp688)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 215 — 215-Fig Milestone: Lag-1 Adj-Len Coupling (exp686), 9-Mechanism Showdown (exp687) &amp; EVA BPE Collapse (exp688)</text>')
+    lines.append('  <text x="28" y="53" class="note">adj_len_r=+0.170 is 100% local lag-1 within-line (z=+19.97, wrap p=0.52 NULL, affix +0.189); 0/8 mechanisms match; BPE lifts h2 1.61-&gt;2.37 while adj_r stays +!</text>')
+
+    # Panel A (Top-Left): Exp686 Lag-1 Only & Line-Wrap Reset + Ablation
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp686: Causal Dissection of adj_len_r=+0.1703 (Lag-1 Only!)</text>')
+    sc = r686["scale_decomposition"]
+    ab = r686["ablations"]
+    lw = r686["line_wrap_and_adj_lines"]
+    lg = r686["lag_decay"]
+    rows_a = [
+        ("Global Lag-1", sc["Global_Raw"]["spearman_r"], "#dc2626"),
+        ("Affix Len Only", ab["Stripped_Affix_Len_Only"]["spearman_r"], "#b91c1c"),
+        ("Interior W1..WL-1", ab["Interior_Only_W1_to_WLm1"]["spearman_r"], "#ea580c"),
+        ("Folio+Slot Demean", sc["Folio_Plus_Slot_Demeaned"]["spearman_r"], "#2563eb"),
+        ("No NearDup (d&gt;1)", ab["No_NearDup_Lev_le1"]["spearman_r"], "#0891b2"),
+        ("Lag-2 (excess)", lg["lag_2"]["excess_over_line_shuf"], "#94a3b8"),
+        ("Across Line-Wrap", lw["Across_LineWrap_Raw"]["spearman_r"], "#64748b"),
+    ]
+    xz_a = 175.0
+    lines.append(f'  <line x1="{xz_a:.1f}" y1="100" x2="{xz_a:.1f}" y2="246" stroke="#64748b" stroke-width="1"/>')
+    for i, (lbl, rv, col) in enumerate(rows_a):
+        yc = 110 + i * 20
+        bw = abs(rv) * 650.0
+        xb = xz_a if rv >= 0 else xz_a - bw
+        lines.append(f'  <text x="166" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{xb:.1f}" y="{yc - 4}" width="{max(2.0, bw):.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{max(xz_a, xb + bw) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:#0f172a">{rv:+.4f}</text>')
+    lines.append('  <text x="40" y="261" class="val" style="font-size:5.7px;fill:#dc2626">Within-line excess z=+19.97 (Lag-2 z=-1.50, Wrap p=0.52 NULL) | All 5 Scribes (+0.11..+0.19)!</text>')
+
+    # Panel B (Bottom-Left): Exp687 9-Mechanism 7-Fingerprint Showdown (adj_len_r & d7D)
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp687: 9-Mechanism Showdown — 0 / 8 External Match adj_len_r!</text>')
+    xz_b = 225.0
+    lines.append(f'  <line x1="{xz_b:.1f}" y1="312" x2="{xz_b:.1f}" y2="458" stroke="#64748b" stroke-width="1"/>')
+    for i, m in enumerate(r687["mechanisms"][:8]):
+        yc = 320 + i * 18
+        rv = m["adj_len_r"]
+        bw = abs(rv) * 420.0
+        xb = xz_b if rv >= 0 else xz_b - bw
+        col = "#dc2626" if m["mechanism"] == "Voynich_MS408_Actual" else ("#2563eb" if rv > 0 else "#64748b")
+        nm = m["mechanism"].replace("Voynich_", "").replace("_Actual", "").replace("_Official", "").replace("Medieval_Latin_", "")
+        lines.append(f'  <text x="158" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">{nm[:20]}</text>')
+        lines.append(f'  <rect x="{xb:.1f}" y="{yc - 3.5}" width="{max(2.0, bw):.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="315" y="{yc + 4}" class="val" style="font-size:5.4px;fill:#0f172a">r={rv:+.3f} | d7D={m["dist_7d_to_ms408"]:.2f}</text>')
+    lines.append('  <text x="40" y="473" class="val" style="font-size:5.6px;fill:#2563eb">Even 18-gate SlotWorkshop (+0.033) &amp; Timm-Schinner (+0.012) miss MS 408 (+0.170) by 5x-14x!</text>')
+
+    # Panel C (Right): Exp688 EVA Multi-Stroke Ligature & Unsupervised BPE Collapse
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp688: EVA Multi-Stroke &amp; BPE Collapse (h2 vs adj_len_r)</text>')
+    lines.append('  <text x="482" y="109" class="axis" style="font-size:5.9px;fill:#64748b">Regime A: Paleographic EVA Ligatures on MS 408 (h2 rises, adj_r STAYS POSITIVE!):</text>')
+    pal = r688["regime_A_paleographic_ligatures_ms408"]
+    pal_rows = [
+        ("L0 Raw EVA (25)", pal["L0_Raw_EVA"]),
+        ("L1 Benches/Gal (31)", pal["L1_Benches_and_Gallows"]),
+        ("L2 +ee/ii/aiin (36)", pal["L2_Plus_Minims_ee_ii_iin_aiin"]),
+        ("L3 +qo/dy/ol (44)", pal["L3_Plus_Compounds_qo_dy_ey_ol_ar_or_al"]),
+    ]
+    for i, (lbl, d) in enumerate(pal_rows):
+        yc = 130 + i * 24
+        bw = (d["h2_bits"] / 2.6) * 140.0
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="594" y="{yc - 5}" width="{bw:.1f}" height="10" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <text x="{599 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px;fill:#0f172a">h2={d["h2_bits"]:.2f}b | len={d["mean_glyph_len"]:.2f} | r={d["adj_len_r"]:+.3f}</text>')
+
+    lines.append('  <line x1="480" y1="226" x2="884" y2="226" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="245" class="axis" style="font-size:5.9px;fill:#64748b">Regime B: Unsupervised BPE (K=0 -&gt; K=50) MS 408 vs Latin &amp; Italian:</text>')
+    b_ms = r688["regime_B_bpe_curves"]["Voynich_MS408"]
+    b_la = r688["regime_B_bpe_curves"]["Normal_Latin_Celsus"]
+    b_it = r688["regime_B_bpe_curves"]["Normal_Old_Italian"]
+    b_show = [
+        ("MS408 BPE K=0", b_ms[0], "#dc2626"),
+        ("MS408 BPE K=20", b_ms[3], "#ea580c"),
+        ("MS408 BPE K=35", b_ms[4], "#059669"),
+        ("MS408 BPE K=50", b_ms[5], "#059669"),
+        ("Latin BPE K=0", b_la[0], "#64748b"),
+        ("Latin BPE K=35", b_la[4], "#64748b"),
+        ("Italian BPE K=0", b_it[0], "#94a3b8"),
+        ("Italian BPE K=35", b_it[4], "#94a3b8"),
+    ]
+    for i, (lbl, d, col) in enumerate(b_show):
+        yc = 264 + i * 20
+        bw = (d["h2_bits"] / 2.6) * 140.0
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="594" y="{yc - 4}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{599 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px;fill:#0f172a">h2={d["h2_bits"]:.2f}b | len={d["mean_glyph_len"]:.2f} | r={d["adj_len_r"]:+.3f}</text>')
+
+    lines.append('  <line x1="480" y1="428" x2="884" y2="428" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="445" class="val" style="font-size:5.9px;fill:#059669">Breakthrough Split: BPE-35 lifts MS 408 h2 to 2.37b (== Latin 2.42b!),</text>')
+    lines.append('  <text x="482" y="460" class="val" style="font-size:5.9px;fill:#dc2626">YET adj_len_r stays +0.086..+0.198 at EVERY scale (Latin -0.04, Ital -0.15)!</text>')
+    lines.append('  <text x="482" y="474" class="axis" style="font-size:5.7px;fill:#64748b">0 unproven historical plaintext words claimed across all 688 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.95.0 (215-Figure Milestone, Exp686-688): New Gate-20 local lag-1 affix-length coupling (z=+19.97, 0/8 external); BPE solves h2=1.61 but not adj_len_r.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -20380,6 +20483,9 @@ def generate_figures() -> list[Path]:
     r683 = json.loads((RESULTS_DIR / "exp683_syllable_split_natural_language_6fingerprint_showdown.json").read_text(encoding="utf-8"))
     r684 = json.loads((RESULTS_DIR / "exp684_reverse_despacing_pmi_merge_audit.json").read_text(encoding="utf-8"))
     r685 = json.loads((RESULTS_DIR / "exp685_6lang_10month_zodiac_blind_alignment.json").read_text(encoding="utf-8"))
+    r686 = json.loads((RESULTS_DIR / "exp686_positive_adj_len_r_01556_causal_decomposition.json").read_text(encoding="utf-8"))
+    r687 = json.loads((RESULTS_DIR / "exp687_mechanism_class_7fingerprint_showdown.json").read_text(encoding="utf-8"))
+    r688 = json.loads((RESULTS_DIR / "exp688_eva_multistroke_glyph_collapse_entropy_and_len_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -20596,6 +20702,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig212_exp677_679_line1_postheader_o_balneo_ablation_and_f86v6_rank1.svg", build_fig212_exp677_679(r677, r678, r679)),
         (FIGURES_DIR / "fig213_exp680_682_680exp_milestone_w0_line1_law_nonpf_control_and_3stage_benchmark.svg", build_fig213_exp680_682(r680, r681, r682)),
         (FIGURES_DIR / "fig214_exp683_685_syllable_split_falsified_despacing_and_6lang_zodiac.svg", build_fig214_exp683_685(r683, r684, r685)),
+        (FIGURES_DIR / "fig215_exp686_688_adj_len_lag1_9mech_showdown_and_bpe_collapse.svg", build_fig215_exp686_688(r686, r687, r688)),
     ]
     written = []
     for path, content in outputs:
