@@ -1,0 +1,52 @@
+{
+  "experiment": "Exp749_Section_Stratified_SameLeaf_RV_2D_Coherence",
+  "sections": {
+    "Herbal_A": {
+      "n_rv": 42,
+      "n_dist": 431,
+      "rv_mean": 1.216,
+      "dist_mean": 1.516,
+      "diff": -0.3,
+      "mw_p": 0.013853456105839166
+    },
+    "Herbal_B": {
+      "n_rv": 12,
+      "n_dist": 39,
+      "rv_mean": 1.085,
+      "dist_mean": 1.069,
+      "diff": 0.016,
+      "mw_p": 0.5486026763196815
+    },
+    "Balneo": {
+      "n_rv": 9,
+      "n_dist": 162,
+      "rv_mean": 0.781,
+      "dist_mean": 0.881,
+      "diff": -0.1,
+      "mw_p": 0.30074138237518844
+    },
+    "Stars": {
+      "n_rv": 11,
+      "n_dist": 221,
+      "rv_mean": 0.736,
+      "dist_mean": 0.992,
+      "diff": -0.256,
+      "mw_p": 0.04969736141016441
+    },
+    "Continuous_Balneo_Stars": {
+      "n_rv": 20,
+      "n_dist": 383,
+      "rv_mean": 0.756,
+      "dist_mean": 0.945,
+      "diff": -0.189,
+      "mw_p": 0.045462195904465826
+    }
+  },
+  "summary": {
+    "herbalA_rv_p": 0.013853456105839166,
+    "herbalA_diff": -0.3,
+    "continuous_bs_rv_p": 0.045462195904465826,
+    "continuous_bs_diff": -0.189
+  },
+  "historical_plaintext_words_claimed": 0
+}

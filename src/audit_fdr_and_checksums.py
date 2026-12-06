@@ -696,6 +696,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r745 = load("exp745_745exp_milestone_herbalA_folio_2d_coordinate_vs_16d_botanical_visuals.json")
     r746 = load("exp746_facing_spread_vs_same_leaf_2d_axis_coherence.json")
     r747 = load("exp747_line_edge_w0_and_wlast_16d_visual_scan_herbalA.json")
+    r749 = load("exp749_section_stratified_same_leaf_rv_2d_coherence.json")
+    r750 = load("exp750_750exp_milestone_strict_freq_matched_wlast_by_6_diagram_classes.json")
+    r751 = load("exp751_750exp_grand_milestone_hoax7_hybrid_vs_ms408_3_untuned_tests.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2017,6 +2020,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp746_facing_spread_2d_null", "null_control", float(r746["summary"]["facing_vs_distant_p"])),
         ("exp747_w0_16d_visual_null", "null_control", float(r747["summary"]["w0_min_partial_q"])),
         ("exp747_wlast_16d_visual_null", "null_control", float(r747["summary"]["wlast_min_partial_q"])),
+        ("exp749_herbalA_same_leaf_rv_2d_mw", "positive_claim", float(r749["summary"]["herbalA_rv_p"])),
+        ("exp749_continuous_bs_same_leaf_rv_2d_mw", "positive_claim", float(r749["summary"]["continuous_bs_rv_p"])),
+        ("exp750_non_pharma_4class_5_50_wlast_fisher", "positive_claim", float(r750["summary"]["non_pharma_wlast_p"])),
+        ("exp750_lz_zodiac_5_50_wlast_fisher", "positive_claim", float(r750["per_class"]["Lz"]["pooled_wlast_p"])),
+        ("exp751_zodiac_12month_cyclic_harmonic_perm", "positive_claim", float(r751["summary"]["u1_zodiac_p"])),
+        ("exp751_pharma_lf_herbalA_q20_freqrank_spearman", "positive_claim", float(r751["summary"]["u2_pharma_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

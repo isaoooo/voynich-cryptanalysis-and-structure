@@ -626,6 +626,9 @@ def sync_paper_numbers() -> Path:
     r746 = load("exp746_facing_spread_vs_same_leaf_2d_axis_coherence.json")
     r747 = load("exp747_line_edge_w0_and_wlast_16d_visual_scan_herbalA.json")
     r748 = load("exp748_235fig_milestone_final_2family_origin_scorecard_6_walls.json")
+    r749 = load("exp749_section_stratified_same_leaf_rv_2d_coherence.json")
+    r750 = load("exp750_750exp_milestone_strict_freq_matched_wlast_by_6_diagram_classes.json")
+    r751 = load("exp751_750exp_grand_milestone_hoax7_hybrid_vs_ms408_3_untuned_tests.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1419,6 +1422,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenFourSixFaceP}}{{{r746['summary']['facing_vs_distant_p']:.3f}}}",
         f"\\newcommand{{\\ExpSevenFourSevenWZeroFdr}}{{{r747['summary']['w0_n_fdr_partial']}}}",
         f"\\newcommand{{\\ExpSevenFourEightFamA}}{{{r748['summary']['family_A_structured_code_walls']}}}",
+        f"\\newcommand{{\\ExpSevenFourNineHaP}}{{{r749['summary']['herbalA_rv_p']:.4f}}}",
+        f"\\newcommand{{\\ExpSevenFiveZeroNpOr}}{{{r750['summary']['non_pharma_wlast_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenFiveOneUOneR}}{{{r751['summary']['u1_zodiac_r2']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

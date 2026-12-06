@@ -1,5 +1,5 @@
 {
-  "version": "15.115.0",
+  "version": "15.116.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -936,6 +936,9 @@
     "exp745_n_fdr_partial": 0,
     "exp746_facing_vs_dist_p": 0.3889,
     "exp747_w0_n_fdr": 0,
-    "exp748_family_A_walls": 3
+    "exp748_family_A_walls": 3,
+    "exp749_herbalA_rv_p": 0.0139,
+    "exp750_non_pharma_or": 2.322,
+    "exp751_ms408_untuned_3walls": 3
   }
 }

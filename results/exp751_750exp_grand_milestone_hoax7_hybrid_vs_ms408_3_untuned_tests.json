@@ -1,0 +1,94 @@
+{
+  "experiment": "Exp751_750Exp_Grand_Milestone_Hoax7_Hybrid_vs_MS408_3_Untuned_Tests",
+  "milestone": "750-Experiment Grand Milestone",
+  "partA_10gates": {
+    "MS408_Real_CurB": {
+      "name": "MS408_Real_CurB",
+      "StInt": 0.0381,
+      "AfInt": 0.1533,
+      "Wrap": 2.2,
+      "sdL1": 13.39,
+      "sdL2": -1.01,
+      "Fano": 1.186,
+      "WithinPara_z": 4.93,
+      "gates": {
+        "G1_ZeroIntStem_le_010b": true,
+        "G2_PosIntAffix_ge_006b": true,
+        "G3_WrapReset_le_20pct": true,
+        "G4_sdL1_z_ge_4": true,
+        "G5_sdL2_z_le_25": true,
+        "G6_Fano_ge_110": true,
+        "G7_WithinPara_z_ge_3": true,
+        "G8_Distant_WithinPara_Null_lt_2": true,
+        "G9_MultiLine_ExactRep_z_ge_25": true,
+        "G10_DiagLabel_Wlast_OR_ge_18": false
+      },
+      "n_gates_passed": 7,
+      "WPara_Distant_z": -0.5,
+      "n_gates_passed_of_8": 8,
+      "d1_rep_z": 6.75,
+      "diag_wlast_or": 0.93,
+      "n_gates_passed_of_10": 9
+    },
+    "Hoax7_Hybrid": {
+      "name": "Hoax7_Hybrid",
+      "StInt": -0.0129,
+      "AfInt": 0.1232,
+      "Wrap": 0.0,
+      "sdL1": 25.51,
+      "sdL2": 0.31,
+      "Fano": 1.259,
+      "WithinPara_z": -0.43,
+      "gates": {
+        "G1_ZeroIntStem_le_010b": true,
+        "G2_PosIntAffix_ge_006b": true,
+        "G3_WrapReset_le_20pct": false,
+        "G4_sdL1_z_ge_4": true,
+        "G5_sdL2_z_le_25": true,
+        "G6_Fano_ge_110": true,
+        "G7_WithinPara_z_ge_3": false,
+        "G8_Distant_WithinPara_Null_lt_2": true,
+        "G9_MultiLine_ExactRep_z_ge_25": true,
+        "G10_DiagLabel_Wlast_OR_ge_18": true
+      },
+      "n_gates_passed": 5,
+      "WPara_Distant_z": 0.2,
+      "n_gates_passed_of_8": 6,
+      "d1_rep_z": 11.66,
+      "diag_wlast_or": 4.35,
+      "n_gates_passed_of_10": 8
+    }
+  },
+  "partB_3_untuned_physical_walls": {
+    "U1_Zodiac_12Month_Harmonic": {
+      "ms408_r2": 0.778,
+      "ms408_p": 0.00399800099950025,
+      "hoax7_r2": 0.0649,
+      "hoax7_p": 0.7261369315342329
+    },
+    "U2_Pharma_Lf_HerbalA_Q20_FreqRank": {
+      "n_stems": 41,
+      "ms408_r": 0.4621,
+      "ms408_p": 0.0023529969030670434,
+      "hoax7_r": -0.3649,
+      "hoax7_p": 0.018982560178456502
+    },
+    "U3_ZeroShot_Unseen_Diagram_Transfer": {
+      "ms408_astro_auroc": 0.6795,
+      "ms408_cosmo_auroc": 0.7029,
+      "ms408_cosmo_p": 6.240041375920053e-08,
+      "hoax7_unseen_auroc": 0.5531
+    }
+  },
+  "summary": {
+    "ms408_10gates": 9,
+    "hoax7_10gates": 8,
+    "ms408_untuned_3walls": 3,
+    "hoax7_untuned_3walls": 0,
+    "u1_zodiac_r2": 0.778,
+    "u1_zodiac_p": 0.00399800099950025,
+    "u2_pharma_r": 0.4621,
+    "u2_pharma_p": 0.0023529969030670434
+  },
+  "historical_plaintext_words_claimed": 0
+}

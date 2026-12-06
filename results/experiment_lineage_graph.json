@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 748,
-  "n_edges": 1089,
+  "n_nodes": 751,
+  "n_edges": 1095,
   "status_counts": {
     "refuted": 42,
-    "supported": 607,
+    "supported": 610,
     "null": 81,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 874,
+    "derived_from": 879,
     "refutes": 17,
-    "synthesizes": 163,
+    "synthesizes": 164,
     "narrows": 35
   },
   "theme_labels_ja": {
@@ -24725,7 +24725,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp751",
+          "exp_num": 751,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp734",
@@ -24812,7 +24818,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp751",
+          "exp_num": 751,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp737",
@@ -24845,6 +24857,11 @@
         {
           "exp_id": "Exp747",
           "exp_num": 747,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp750",
+          "exp_num": 750,
           "relation": "derived_from"
         }
       ]
@@ -25031,6 +25048,11 @@
           "exp_id": "Exp746",
           "exp_num": 746,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp749",
+          "exp_num": 749,
+          "relation": "derived_from"
         }
       ]
     },
@@ -25113,7 +25135,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp749",
+          "exp_num": 749,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp747",
@@ -25194,6 +25222,97 @@
           "exp_id": "Exp747",
           "exp_num": 747,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp751",
+          "exp_num": 751,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp749",
+      "exp_num": 749,
+      "title": "Exp749_Section_Stratified_SameLeaf_RV_2D_Coherence",
+      "headline": "Exp749 (Solid 1): Section-Stratified Same-Leaf (R/V) 2D (V:a, -l) Coherence ===========================================================================",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/2)",
+      "figure": "Fig. 236",
+      "script": "src/exp749_section_stratified_same_leaf_rv_2d_coherence.py",
+      "parents": [
+        {
+          "exp_id": "Exp743",
+          "exp_num": 743,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp746",
+          "exp_num": 746,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp750",
+      "exp_num": 750,
+      "title": "Exp750_750Exp_Milestone_Strict_FreqMatched_Wlast_By_6_Diagram_Classes",
+      "headline": "Exp750 (Solid 2 — 750-Experiment Milestone): Strict Frequency-Matched (5..50) Diagram W_last Lock Broken Down by Each of the 6 Physical Diagram Classes",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 236",
+      "script": "src/exp750_750exp_milestone_strict_freq_matched_wlast_by_6_diagram_classes.py",
+      "parents": [
+        {
+          "exp_id": "Exp737",
+          "exp_num": 737,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp751",
+      "exp_num": 751,
+      "title": "Exp751_750Exp_Grand_Milestone_Hoax7_Hybrid_vs_MS408_3_Untuned_Tests",
+      "headline": "Exp751 (Core Bet — 750-Experiment Grand Milestone): Hoax7 Hybrid Adversarial Stress-Test vs MS 408 on 10 Text/Memory Gates + 3 Untuned Physical-Anchor Walls",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 236",
+      "script": "src/exp751_750exp_grand_milestone_hoax7_hybrid_vs_ms408_3_untuned_tests.py",
+      "parents": [
+        {
+          "exp_id": "Exp733",
+          "exp_num": 733,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp736",
+          "exp_num": 736,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp748",
+          "exp_num": 748,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -34876,6 +34995,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp733",
+      "target": "Exp751",
+      "source_num": 733,
+      "target_num": 751,
+      "relation": "derived_from",
+      "note": "Cited in Exp751 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp734",
       "target": "Exp737",
       "source_num": 734,
@@ -34894,6 +35022,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp736",
+      "target": "Exp751",
+      "source_num": 736,
+      "target_num": 751,
+      "relation": "derived_from",
+      "note": "Extends Exp736 10-gate Hoax6 showdown with same-line exact stem repeat (Hoax7) plus 3 untuned physical-anchor walls",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp737",
       "target": "Exp747",
       "source_num": 737,
@@ -34901,6 +35038,15 @@
       "relation": "derived_from",
       "note": "Cited in Exp747 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp737",
+      "target": "Exp750",
+      "source_num": 737,
+      "target_num": 750,
+      "relation": "derived_from",
+      "note": "750-Exp Milestone strict 5..50 freq-matched W_last lock broken down by 6 individual diagram classes: 5/6 classes sig p<0.05 (Lf 5.35, Lc 5.56, Lt 5.71, Ln 2.07, Lz 2.56; NonPharma 4-Class OR=2.32, p=1.1e-8)",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp738",
@@ -34975,6 +35121,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp743",
+      "target": "Exp749",
+      "source_num": 743,
+      "target_num": 749,
+      "relation": "derived_from",
+      "note": "Cited in Exp749 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp745",
       "target": "Exp747",
       "source_num": 745,
@@ -34993,6 +35148,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp746",
+      "target": "Exp749",
+      "source_num": 746,
+      "target_num": 749,
+      "relation": "derived_from",
+      "note": "Section-stratified same-leaf R/V 2D coherence holds inside single-plant Herbal_A (n=42, p=0.0139) and Stars (p=0.0497) / Continuous B+S (p=0.0455)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp747",
       "target": "Exp748",
       "source_num": 747,
@@ -35000,6 +35164,15 @@
       "relation": "derived_from",
       "note": "Cited in Exp748 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp748",
+      "target": "Exp751",
+      "source_num": 748,
+      "target_num": 751,
+      "relation": "synthesizes",
+      "note": "750-Exp Grand Milestone Hoax7 Hybrid adversarial stress-test vs MS 408: Hoax7 reaches 8/10 text/memory gates (MS408 9/10) yet collapses 0/3 vs MS408 3/3 on untuned physical-anchor walls (Zodiac R2=0.778, Pharma r=+0.462, Unseen Cosmo 0.703)",
+      "evidence_source": "curated"
     }
   ]
 }

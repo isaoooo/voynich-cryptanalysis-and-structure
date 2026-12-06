@@ -21354,6 +21354,88 @@ def build_fig235_exp746_748(r746: dict, r747: dict, r748: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig236_exp749_751(r749: dict, r750: dict, r751: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 236 (750-Experiment Grand Milestone): Section Same-Leaf R/V 2D (Exp749), Strict 5..50 W_last by 6 Classes (Exp750) & Hoax7 vs MS 408 Untuned 3-Wall Stress-Test (Exp751)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 236 (750-Exp Grand Milestone) — Section R/V 2D (Exp749), 6-Class W_last (Exp750) &amp; Hoax7 vs MS408 (Exp751)</text>')
+    lines.append('  <text x="28" y="53" class="note">Same-leaf R/V 2D holds in Herbal-A (p=0.014) &amp; Stars (p=0.050); 5/6 diagram classes pass strict 5..50 W_last (NonPharma p=1.1e-8); Untuned 3-Wall: MS408 3/3 vs Hoax7 0/3.</text>')
+
+    # Panel A (Top-Left): Exp749 Section-Stratified Same-Leaf R/V 2D Difference (R/V - Distant)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp749: Same-Leaf R/V 2D Coherence by Section (Diff &lt; 0)</text>')
+    ax0 = 152.0
+    s49 = r749["sections"]
+    a_rows = [
+        ("Herbal_A (n=42)", abs(s49["Herbal_A"]["diff"]), f"d={s49['Herbal_A']['rv_mean']:.2f} vs {s49['Herbal_A']['dist_mean']:.2f} (p={s49['Herbal_A']['mw_p']:.4f}*)", "#059669"),
+        ("Stars (n=11)", abs(s49["Stars"]["diff"]), f"d={s49['Stars']['rv_mean']:.2f} vs {s49['Stars']['dist_mean']:.2f} (p={s49['Stars']['mw_p']:.4f}*)", "#059669"),
+        ("Balneo (n=9)", abs(s49["Balneo"]["diff"]), f"d={s49['Balneo']['rv_mean']:.2f} vs {s49['Balneo']['dist_mean']:.2f} (p={s49['Balneo']['mw_p']:.3f})", "#2563eb"),
+        ("Herbal_B (n=12)", abs(s49["Herbal_B"]["diff"]), f"d={s49['Herbal_B']['rv_mean']:.2f} vs {s49['Herbal_B']['dist_mean']:.2f} (p={s49['Herbal_B']['mw_p']:.3f} NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, dv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 30
+        bw = min(max(dv * 260.0, 8.0), 100.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="250" class="axis" style="font-size:7.1px;fill:#059669">R/V leaf coherence holds inside single-plant Herbal-A (p=0.0139) &amp; B+S (p=0.0455).</text>')
+
+    # Panel B (Bottom-Left): Exp750 Strict 5..50 Freq-Matched W_last Lock by 6 Classes
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp750 (750-Exp): Strict 5..50 W_last OR by 6 Classes</text>')
+    bx0 = 136.0
+    pc = r750["per_class"]
+    np4 = r750["non_pharma_pooled"]
+    b_rows = [
+        ("Lf Pharma", pc["Lf"]["mh_wlast_or"], f"MH={pc['Lf']['mh_wlast_or']:.2f} (p={pc['Lf']['pooled_wlast_p']:.1e})", "#059669"),
+        ("Lc Jars", pc["Lc"]["mh_wlast_or"], f"MH={pc['Lc']['mh_wlast_or']:.2f} (p={pc['Lc']['pooled_wlast_p']:.1e})", "#059669"),
+        ("Lt Tubes", pc["Lt"]["mh_wlast_or"], f"MH={pc['Lt']['mh_wlast_or']:.2f} (p={pc['Lt']['pooled_wlast_p']:.1e})", "#059669"),
+        ("Lz Zodiac", pc["Lz"]["mh_wlast_or"], f"MH={pc['Lz']['mh_wlast_or']:.2f} (p={pc['Lz']['pooled_wlast_p']:.1e})", "#059669"),
+        ("Ln Nymphs", pc["Ln"]["mh_wlast_or"], f"MH={pc['Ln']['mh_wlast_or']:.2f} (p={pc['Ln']['pooled_wlast_p']:.2f}*)", "#2563eb"),
+        ("Ls Stars", pc["Ls"]["mh_wlast_or"], f"MH={pc['Ls']['mh_wlast_or']:.2f} (p={pc['Ls']['pooled_wlast_p']:.2f} ns)", "#94a3b8"),
+        ("NonPharma4", np4["mh_wlast_or"], f"MH={np4['mh_wlast_or']:.2f} (OR={np4['pooled_wlast_or']:.2f}, p={np4['pooled_wlast_p']:.1e})", "#7c3aed"),
+    ]
+    for idx, (lbl, orv, txt, col) in enumerate(b_rows):
+        yc = 320 + idx * 21
+        bw = min(max(orv * 18.0, 10.0), 125.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+
+    # Panel C (Right): Exp751 750-Exp Grand Milestone Hoax7 Hybrid vs MS 408 on 10 Gates + 3 Untuned Walls
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp751 (750-Exp Grand): Hoax7 Hybrid vs MS 408</text>')
+    s51 = r751["summary"]
+    pb = r751["partB_3_untuned_physical_walls"]
+    cx0 = 600.0
+    c_rows = [
+        ("10-Gate Text/Mem", s51["ms408_10gates"] / 10.0, s51["hoax7_10gates"] / 10.0, f"MS408 {s51['ms408_10gates']}/10 vs Hoax7 {s51['hoax7_10gates']}/10"),
+        ("U1 Zodiac 12m R2", pb["U1_Zodiac_12Month_Harmonic"]["ms408_r2"], pb["U1_Zodiac_12Month_Harmonic"]["hoax7_r2"], f"MS408 {pb['U1_Zodiac_12Month_Harmonic']['ms408_r2']:.3f} (p=0.004) vs {pb['U1_Zodiac_12Month_Harmonic']['hoax7_r2']:.3f}"),
+        ("U2 Pharma Freq r", max(pb["U2_Pharma_Lf_HerbalA_Q20_FreqRank"]["ms408_r"], 0.0), max(pb["U2_Pharma_Lf_HerbalA_Q20_FreqRank"]["hoax7_r"], 0.0), f"MS408 {pb['U2_Pharma_Lf_HerbalA_Q20_FreqRank']['ms408_r']:+.3f} (p=0.002) vs {pb['U2_Pharma_Lf_HerbalA_Q20_FreqRank']['hoax7_r']:+.3f}"),
+        ("U3 Unseen AUROC", pb["U3_ZeroShot_Unseen_Diagram_Transfer"]["ms408_cosmo_auroc"], pb["U3_ZeroShot_Unseen_Diagram_Transfer"]["hoax7_unseen_auroc"], f"MS408 {pb['U3_ZeroShot_Unseen_Diagram_Transfer']['ms408_cosmo_auroc']:.3f} vs Hoax7 {pb['U3_ZeroShot_Unseen_Diagram_Transfer']['hoax7_unseen_auroc']:.3f}"),
+    ]
+    for idx, (lbl, mv, hv, txt) in enumerate(c_rows):
+        yc = 122 + idx * 54
+        bmw = min(max(mv * 125.0, 6.0), 125.0)
+        bhw = min(max(hv * 125.0, 6.0), 125.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 9}" width="{bmw:.1f}" height="9" rx="2" fill="#059669"/>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc + 2}" width="{bhw:.1f}" height="9" rx="2" fill="#d97706"/>')
+        lines.append(f'  <text x="{cx0 + max(bmw, bhw) + 6:.1f}" y="{yc + 3}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="344" x2="882" y2="344" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="368" class="subtitle" style="font-size:9px;fill:#059669">750-Exp Grand Verdict: Untuned 3-Wall MS408={s51["ms408_untuned_3walls"]}/3 vs Hoax7={s51["hoax7_untuned_3walls"]}/3</text>')
+    lines.append('  <text x="482" y="392" class="axis" style="font-size:7.1px;fill:#d97706">• Green=MS408 Real | Orange=Hoax7 Hybrid (passes 8/10 text/memory gates).</text>')
+    lines.append('  <text x="482" y="412" class="axis" style="font-size:7.1px;fill:#059669">• Untuned physical anchors cleanly separate MS408 (3/3) from Hoax7 (0/3):</text>')
+    lines.append('  <text x="482" y="430" class="axis" style="font-size:7.0px;fill:#1e293b">  12m Zodiac harmonic R2=0.778, Pharma Lf rank r=+0.462, Unseen Cosmo 0.703.</text>')
+    lines.append('  <text x="482" y="452" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 751 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.116.0 (750-Exp Grand Milestone, Exp749-751): R/V 2D holds in Herbal-A; 5/6 diagram classes pass 5..50 W_last; MS408 3/3 vs Hoax7 0/3 on untuned physical anchors.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22091,6 +22173,9 @@ def generate_figures() -> list[Path]:
     r746 = json.loads((RESULTS_DIR / "exp746_facing_spread_vs_same_leaf_2d_axis_coherence.json").read_text(encoding="utf-8"))
     r747 = json.loads((RESULTS_DIR / "exp747_line_edge_w0_and_wlast_16d_visual_scan_herbalA.json").read_text(encoding="utf-8"))
     r748 = json.loads((RESULTS_DIR / "exp748_235fig_milestone_final_2family_origin_scorecard_6_walls.json").read_text(encoding="utf-8"))
+    r749 = json.loads((RESULTS_DIR / "exp749_section_stratified_same_leaf_rv_2d_coherence.json").read_text(encoding="utf-8"))
+    r750 = json.loads((RESULTS_DIR / "exp750_750exp_milestone_strict_freq_matched_wlast_by_6_diagram_classes.json").read_text(encoding="utf-8"))
+    r751 = json.loads((RESULTS_DIR / "exp751_750exp_grand_milestone_hoax7_hybrid_vs_ms408_3_untuned_tests.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22328,6 +22413,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig233_exp740_742_740exp_milestone_notop20_folio2x2_and_skew.svg", build_fig233_exp740_742(r740, r741, r742)),
         (FIGURES_DIR / "fig234_exp743_745_745exp_milestone_conjoint_repeat_and_16dnull.svg", build_fig234_exp743_745(r743, r744, r745)),
         (FIGURES_DIR / "fig235_exp746_748_235fig_milestone_spread_edge16d_and_2family.svg", build_fig235_exp746_748(r746, r747, r748)),
+        (FIGURES_DIR / "fig236_exp749_751_750exp_grand_milestone_rv_6class_and_hoax7.svg", build_fig236_exp749_751(r749, r750, r751)),
     ]
     written = []
     for path, content in outputs:

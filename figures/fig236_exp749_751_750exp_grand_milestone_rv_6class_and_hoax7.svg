@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 236 (750-Experiment Grand Milestone): Section Same-Leaf R/V 2D (Exp749), Strict 5..50 W_last by 6 Classes (Exp750) &amp; Hoax7 vs MS 408 Untuned 3-Wall Stress-Test (Exp751)">
+  <title>Figure 236 (750-Experiment Grand Milestone): Section Same-Leaf R/V 2D (Exp749), Strict 5..50 W_last by 6 Classes (Exp750) &amp; Hoax7 vs MS 408 Untuned 3-Wall Stress-Test (Exp751)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 236 (750-Exp Grand Milestone) — Section R/V 2D (Exp749), 6-Class W_last (Exp750) &amp; Hoax7 vs MS408 (Exp751)</text>
+  <text x="28" y="53" class="note">Same-leaf R/V 2D holds in Herbal-A (p=0.014) &amp; Stars (p=0.050); 5/6 diagram classes pass strict 5..50 W_last (NonPharma p=1.1e-8); Untuned 3-Wall: MS408 3/3 vs Hoax7 0/3.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp749: Same-Leaf R/V 2D Coherence by Section (Diff &lt; 0)</text>
+  <text x="144.0" y="118" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Herbal_A (n=42)</text>
+  <rect x="152.0" y="109" width="78.0" height="10" rx="2" fill="#059669"/>
+  <text x="235.0" y="118" class="val" style="font-size:6.8px">d=1.22 vs 1.52 (p=0.0139*)</text>
+  <text x="144.0" y="148" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Stars (n=11)</text>
+  <rect x="152.0" y="139" width="66.6" height="10" rx="2" fill="#059669"/>
+  <text x="223.6" y="148" class="val" style="font-size:6.8px">d=0.74 vs 0.99 (p=0.0497*)</text>
+  <text x="144.0" y="178" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Balneo (n=9)</text>
+  <rect x="152.0" y="169" width="26.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="183.0" y="178" class="val" style="font-size:6.8px">d=0.78 vs 0.88 (p=0.301)</text>
+  <text x="144.0" y="208" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Herbal_B (n=12)</text>
+  <rect x="152.0" y="199" width="8.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="165.0" y="208" class="val" style="font-size:6.8px">d=1.08 vs 1.07 (p=0.549 NULL)</text>
+  <text x="40" y="250" class="axis" style="font-size:7.1px;fill:#059669">R/V leaf coherence holds inside single-plant Herbal-A (p=0.0139) &amp; B+S (p=0.0455).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp750 (750-Exp): Strict 5..50 W_last OR by 6 Classes</text>
+  <text x="128.0" y="323" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Lf Pharma</text>
+  <rect x="136.0" y="315" width="97.5" height="9" rx="2" fill="#059669"/>
+  <text x="238.5" y="323" class="val" style="font-size:6.6px">MH=5.42 (p=1.1e-17)</text>
+  <text x="128.0" y="344" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Lc Jars</text>
+  <rect x="136.0" y="336" width="118.9" height="9" rx="2" fill="#059669"/>
+  <text x="259.9" y="344" class="val" style="font-size:6.6px">MH=6.60 (p=4.6e-05)</text>
+  <text x="128.0" y="365" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Lt Tubes</text>
+  <rect x="136.0" y="357" width="89.9" height="9" rx="2" fill="#059669"/>
+  <text x="230.9" y="365" class="val" style="font-size:6.6px">MH=4.99 (p=8.2e-05)</text>
+  <text x="128.0" y="386" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Lz Zodiac</text>
+  <rect x="136.0" y="378" width="52.7" height="9" rx="2" fill="#059669"/>
+  <text x="193.7" y="386" class="val" style="font-size:6.6px">MH=2.93 (p=1.9e-08)</text>
+  <text x="128.0" y="407" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Ln Nymphs</text>
+  <rect x="136.0" y="399" width="39.7" height="9" rx="2" fill="#2563eb"/>
+  <text x="180.7" y="407" class="val" style="font-size:6.6px">MH=2.20 (p=0.01*)</text>
+  <text x="128.0" y="428" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Ls Stars</text>
+  <rect x="136.0" y="420" width="26.7" height="9" rx="2" fill="#94a3b8"/>
+  <text x="167.7" y="428" class="val" style="font-size:6.6px">MH=1.48 (p=0.23 ns)</text>
+  <text x="128.0" y="449" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">NonPharma4</text>
+  <rect x="136.0" y="441" width="45.0" height="9" rx="2" fill="#7c3aed"/>
+  <text x="186.0" y="449" class="val" style="font-size:6.6px">MH=2.50 (OR=2.32, p=1.1e-08)</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp751 (750-Exp Grand): Hoax7 Hybrid vs MS 408</text>
+  <text x="592.0" y="126" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">10-Gate Text/Mem</text>
+  <rect x="600.0" y="113" width="112.5" height="9" rx="2" fill="#059669"/>
+  <rect x="600.0" y="124" width="100.0" height="9" rx="2" fill="#d97706"/>
+  <text x="718.5" y="125" class="val" style="font-size:6.6px">MS408 9/10 vs Hoax7 8/10</text>
+  <text x="592.0" y="180" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">U1 Zodiac 12m R2</text>
+  <rect x="600.0" y="167" width="97.2" height="9" rx="2" fill="#059669"/>
+  <rect x="600.0" y="178" width="8.1" height="9" rx="2" fill="#d97706"/>
+  <text x="703.2" y="179" class="val" style="font-size:6.6px">MS408 0.778 (p=0.004) vs 0.065</text>
+  <text x="592.0" y="234" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">U2 Pharma Freq r</text>
+  <rect x="600.0" y="221" width="57.8" height="9" rx="2" fill="#059669"/>
+  <rect x="600.0" y="232" width="6.0" height="9" rx="2" fill="#d97706"/>
+  <text x="663.8" y="233" class="val" style="font-size:6.6px">MS408 +0.462 (p=0.002) vs -0.365</text>
+  <text x="592.0" y="288" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">U3 Unseen AUROC</text>
+  <rect x="600.0" y="275" width="87.9" height="9" rx="2" fill="#059669"/>
+  <rect x="600.0" y="286" width="69.1" height="9" rx="2" fill="#d97706"/>
+  <text x="693.9" y="287" class="val" style="font-size:6.6px">MS408 0.703 vs Hoax7 0.553</text>
+  <line x1="480" y1="344" x2="882" y2="344" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="368" class="subtitle" style="font-size:9px;fill:#059669">750-Exp Grand Verdict: Untuned 3-Wall MS408=3/3 vs Hoax7=0/3</text>
+  <text x="482" y="392" class="axis" style="font-size:7.1px;fill:#d97706">• Green=MS408 Real | Orange=Hoax7 Hybrid (passes 8/10 text/memory gates).</text>
+  <text x="482" y="412" class="axis" style="font-size:7.1px;fill:#059669">• Untuned physical anchors cleanly separate MS408 (3/3) from Hoax7 (0/3):</text>
+  <text x="482" y="430" class="axis" style="font-size:7.0px;fill:#1e293b">  12m Zodiac harmonic R2=0.778, Pharma Lf rank r=+0.462, Unseen Cosmo 0.703.</text>
+  <text x="482" y="452" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 751 experiments.</text>
+  <text x="28" y="498" class="note">v15.116.0 (750-Exp Grand Milestone, Exp749-751): R/V 2D holds in Herbal-A; 5/6 diagram classes pass 5..50 W_last; MS408 3/3 vs Hoax7 0/3 on untuned physical anchors.</text>
+</svg>

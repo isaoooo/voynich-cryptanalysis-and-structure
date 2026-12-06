@@ -1,0 +1,98 @@
+{
+  "experiment": "Exp750_750Exp_Milestone_Strict_FreqMatched_Wlast_By_6_Diagram_Classes",
+  "milestone": "750-Experiment Milestone",
+  "per_class": {
+    "Lf": {
+      "n_stems_5_50": 18,
+      "n_occ": 197,
+      "lab_wlast_pct": 28.93,
+      "ctrl_wlast_pct": 7.08,
+      "pooled_wlast_or": 5.346,
+      "pooled_wlast_p": 1.1170090964874149e-17,
+      "mh_wlast_or": 5.415,
+      "pooled_edy_or": 0.189,
+      "pooled_edy_p": 2.2906751501668316e-14,
+      "mh_edy_or": 0.208
+    },
+    "Lc": {
+      "n_stems_5_50": 3,
+      "n_occ": 37,
+      "lab_wlast_pct": 29.73,
+      "ctrl_wlast_pct": 7.08,
+      "pooled_wlast_or": 5.556,
+      "pooled_wlast_p": 4.558521331601921e-05,
+      "mh_wlast_or": 6.603,
+      "pooled_edy_or": 0.189,
+      "pooled_edy_p": 0.0010779101336364308,
+      "mh_edy_or": 0.199
+    },
+    "Lt": {
+      "n_stems_5_50": 4,
+      "n_occ": 33,
+      "lab_wlast_pct": 30.3,
+      "ctrl_wlast_pct": 7.08,
+      "pooled_wlast_or": 5.709,
+      "pooled_wlast_p": 8.244326935321623e-05,
+      "mh_wlast_or": 4.994,
+      "pooled_edy_or": 0.214,
+      "pooled_edy_p": 0.0039408832677356115,
+      "mh_edy_or": 0.263
+    },
+    "Ln": {
+      "n_stems_5_50": 10,
+      "n_occ": 125,
+      "lab_wlast_pct": 13.6,
+      "ctrl_wlast_pct": 7.08,
+      "pooled_wlast_or": 2.067,
+      "pooled_wlast_p": 0.012694057714887809,
+      "mh_wlast_or": 2.204,
+      "pooled_edy_or": 1.008,
+      "pooled_edy_p": 1.0,
+      "mh_edy_or": 0.982
+    },
+    "Lz": {
+      "n_stems_5_50": 31,
+      "n_occ": 423,
+      "lab_wlast_pct": 16.31,
+      "ctrl_wlast_pct": 7.08,
+      "pooled_wlast_or": 2.56,
+      "pooled_wlast_p": 1.8543763481308573e-08,
+      "mh_wlast_or": 2.929,
+      "pooled_edy_or": 0.672,
+      "pooled_edy_p": 0.0013089768857729993,
+      "mh_edy_or": 0.679
+    },
+    "Ls": {
+      "n_stems_5_50": 12,
+      "n_occ": 140,
+      "lab_wlast_pct": 10.0,
+      "ctrl_wlast_pct": 7.08,
+      "pooled_wlast_or": 1.459,
+      "pooled_wlast_p": 0.23499422780202395,
+      "mh_wlast_or": 1.482,
+      "pooled_edy_or": 0.316,
+      "pooled_edy_p": 5.826287823680858e-07,
+      "mh_edy_or": 0.338
+    }
+  },
+  "non_pharma_pooled": {
+    "n_stems_5_50": 49,
+    "n_occ": 619,
+    "lab_wlast_pct": 15.02,
+    "ctrl_wlast_pct": 7.08,
+    "pooled_wlast_or": 2.322,
+    "pooled_wlast_p": 1.0896830970686091e-08,
+    "mh_wlast_or": 2.499,
+    "pooled_edy_or": 0.603,
+    "pooled_edy_p": 2.3296859113060116e-06,
+    "mh_edy_or": 0.613
+  },
+  "summary": {
+    "n_classes_sig_05_of_6": 5,
+    "n_classes_mh_gt_15_of_6": 5,
+    "non_pharma_wlast_or": 2.322,
+    "non_pharma_wlast_p": 1.0896830970686091e-08,
+    "non_pharma_mh_or": 2.499
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -367,6 +367,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (730, 748, "synthesizes", "235-Fig Milestone Final 6-Wall 2-Family Origin Scorecard: Family A (Diagram-Anchored Structured Code) 3/6 vs Family B (Procedural Self-Echo) 2/6 vs Hybrid 1/6 -> HYBRID_SEMI_PROCEDURAL_DIAGRAM_REFERENCED"),
     (742, 748, "synthesizes", "Feeds Wall 5 (NoTop20 repeat + null O->E affix skew) into 235-Fig Milestone 6-Wall Origin Scorecard"),
     (745, 748, "synthesizes", "Feeds Wall 6 (leaf 2D reliability vs 0/32 Herbal-A 16D visual null) into 235-Fig Milestone 6-Wall Origin Scorecard"),
+    (746, 749, "derived_from", "Section-stratified same-leaf R/V 2D coherence holds inside single-plant Herbal_A (n=42, p=0.0139) and Stars (p=0.0497) / Continuous B+S (p=0.0455)"),
+    (737, 750, "derived_from", "750-Exp Milestone strict 5..50 freq-matched W_last lock broken down by 6 individual diagram classes: 5/6 classes sig p<0.05 (Lf 5.35, Lc 5.56, Lt 5.71, Ln 2.07, Lz 2.56; NonPharma 4-Class OR=2.32, p=1.1e-8)"),
+    (748, 751, "synthesizes", "750-Exp Grand Milestone Hoax7 Hybrid adversarial stress-test vs MS 408: Hoax7 reaches 8/10 text/memory gates (MS408 9/10) yet collapses 0/3 vs MS408 3/3 on untuned physical-anchor walls (Zodiac R2=0.778, Pharma r=+0.462, Unseen Cosmo 0.703)"),
+    (736, 751, "derived_from", "Extends Exp736 10-gate Hoax6 showdown with same-line exact stem repeat (Hoax7) plus 3 untuned physical-anchor walls"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
