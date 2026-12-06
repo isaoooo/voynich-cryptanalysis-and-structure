@@ -1,0 +1,242 @@
+{
+  "experiment": "Exp703_StemInvariant_StatefulAffix_and_Inverse_Stem_Showdown",
+  "partA_forward_6gate_test": {
+    "MS408_DualDebiased_BPE35": {
+      "name": "MS408_DualDebiased_BPE35",
+      "n_lines": 3383,
+      "n_words": 27028,
+      "mean_len": 2.626,
+      "h2_bits": 3.376,
+      "cv": 0.467,
+      "inline_mi_bits": 0.0723,
+      "wrap_ret_pct": 11.9,
+      "raw_adj_len_r": 0.0877,
+      "raw_adj_len_p": 1.3196984306288263e-41,
+      "slot_demeaned_lag1_exc": 0.0441,
+      "slot_demeaned_lag1_z": 7.96,
+      "slot_demeaned_lag2_exc": -0.0169,
+      "slot_demeaned_lag2_z": -2.68,
+      "fano_burstiness": 1.211,
+      "gates": {
+        "G1_h2_290_to_360": true,
+        "G2_cv_035_to_060": true,
+        "G3_wrap_reset_le_20pct": true,
+        "G4_slot_demeaned_lag1_z_ge_4": true,
+        "G5_lag2_null_le_25": true,
+        "G6_folio_fano_ge_105": true
+      },
+      "n_gates_passed": 6
+    },
+    "StemInv_StatefulAffix_Macer": {
+      "name": "StemInv_StatefulAffix_Macer",
+      "n_lines": 2268,
+      "n_words": 13964,
+      "mean_len": 6.416,
+      "h2_bits": 3.154,
+      "cv": 0.391,
+      "inline_mi_bits": 0.9796,
+      "wrap_ret_pct": 0.0,
+      "raw_adj_len_r": 0.0286,
+      "raw_adj_len_p": 0.0019537459043818127,
+      "slot_demeaned_lag1_exc": 0.0101,
+      "slot_demeaned_lag1_z": 1.33,
+      "slot_demeaned_lag2_exc": -0.0139,
+      "slot_demeaned_lag2_z": -1.4,
+      "fano_burstiness": 1.033,
+      "gates": {
+        "G1_h2_290_to_360": true,
+        "G2_cv_035_to_060": true,
+        "G3_wrap_reset_le_20pct": true,
+        "G4_slot_demeaned_lag1_z_ge_4": false,
+        "G5_lag2_null_le_25": true,
+        "G6_folio_fano_ge_105": false
+      },
+      "n_gates_passed": 4,
+      "keyed_decryption_acc_pct": 100.0
+    },
+    "StemInv_StatefulAffix_Apicius": {
+      "name": "StemInv_StatefulAffix_Apicius",
+      "n_lines": 414,
+      "n_words": 3312,
+      "mean_len": 5.331,
+      "h2_bits": 3.215,
+      "cv": 0.288,
+      "inline_mi_bits": 0.9558,
+      "wrap_ret_pct": 0.0,
+      "raw_adj_len_r": 0.0576,
+      "raw_adj_len_p": 0.0019190410429437775,
+      "slot_demeaned_lag1_exc": 0.0238,
+      "slot_demeaned_lag1_z": 1.48,
+      "slot_demeaned_lag2_exc": 0.0443,
+      "slot_demeaned_lag2_z": 2.67,
+      "fano_burstiness": 1.462,
+      "gates": {
+        "G1_h2_290_to_360": true,
+        "G2_cv_035_to_060": false,
+        "G3_wrap_reset_le_20pct": true,
+        "G4_slot_demeaned_lag1_z_ge_4": false,
+        "G5_lag2_null_le_25": false,
+        "G6_folio_fano_ge_105": true
+      },
+      "n_gates_passed": 3,
+      "keyed_decryption_acc_pct": 100.0
+    }
+  },
+  "partB_inverse_stem_showdown": {
+    "profiles_5d": [
+      {
+        "name": "MS408_CommaFused_PeeledStems",
+        "n_tokens": 27028,
+        "vocab_V": 3232,
+        "zipf_slope": -1.343,
+        "len_cv": 0.693,
+        "fano_burstiness": 1.187,
+        "top50_antisym_pct": 5.03,
+        "wrap_ret_pct": 41.8
+      },
+      {
+        "name": "PosCtrl_Stripped_CipherApicius",
+        "n_tokens": 3312,
+        "vocab_V": 1226,
+        "zipf_slope": -0.844,
+        "len_cv": 0.365,
+        "fano_burstiness": 1.873,
+        "top50_antisym_pct": 37.98,
+        "wrap_ret_pct": 172.6
+      },
+      {
+        "name": "Latin_Macer_1Line",
+        "n_tokens": 13964,
+        "vocab_V": 3894,
+        "zipf_slope": -0.757,
+        "len_cv": 0.381,
+        "fano_burstiness": 1.057,
+        "top50_antisym_pct": 42.03,
+        "wrap_ret_pct": 0.0
+      },
+      {
+        "name": "Latin_Apicius",
+        "n_tokens": 3312,
+        "vocab_V": 1226,
+        "zipf_slope": -0.844,
+        "len_cv": 0.445,
+        "fano_burstiness": 1.873,
+        "top50_antisym_pct": 37.98,
+        "wrap_ret_pct": 33.7
+      },
+      {
+        "name": "Latin_Celsus",
+        "n_tokens": 120000,
+        "vocab_V": 15089,
+        "zipf_slope": -0.904,
+        "len_cv": 0.482,
+        "fano_burstiness": 1.147,
+        "top50_antisym_pct": 32.26,
+        "wrap_ret_pct": 108.4
+      },
+      {
+        "name": "OldItalian_Dante",
+        "n_tokens": 11441,
+        "vocab_V": 2992,
+        "zipf_slope": -1.016,
+        "len_cv": 0.572,
+        "fano_burstiness": 1.121,
+        "top50_antisym_pct": 38.2,
+        "wrap_ret_pct": 10.8
+      },
+      {
+        "name": "Mandarin_Pinyin_Bencao",
+        "n_tokens": 190000,
+        "vocab_V": 385,
+        "zipf_slope": -1.67,
+        "len_cv": 0.286,
+        "fano_burstiness": 1.456,
+        "top50_antisym_pct": 4.63,
+        "wrap_ret_pct": 101.6
+      }
+    ],
+    "dist5d_to_MS408_PeeledStems": {
+      "Latin_Macer_1Line": 4.043,
+      "Latin_Apicius": 3.949,
+      "Latin_Celsus": 3.064,
+      "OldItalian_Dante": 2.684,
+      "Mandarin_Pinyin_Bencao": 3.622
+    },
+    "dist5d_to_PosCtrl_StrippedCipherApicius": {
+      "Latin_Macer_1Line": 3.904,
+      "Latin_Apicius": 2.481,
+      "Latin_Celsus": 2.674,
+      "OldItalian_Dante": 4.003,
+      "Mandarin_Pinyin_Bencao": 3.949
+    },
+    "blind_top20_qap_PosCtrl": {
+      "Latin_Macer_1Line": {
+        "blind_even_r": 0.1325,
+        "perm_z": 2.49,
+        "perm_p": 0.0149
+      },
+      "Latin_Apicius": {
+        "blind_even_r": 1.0,
+        "perm_z": 17.49,
+        "perm_p": 0.005
+      },
+      "Latin_Celsus": {
+        "blind_even_r": 0.2197,
+        "perm_z": 3.65,
+        "perm_p": 0.005
+      },
+      "OldItalian_Dante": {
+        "blind_even_r": 0.2306,
+        "perm_z": 3.93,
+        "perm_p": 0.005
+      },
+      "Mandarin_Pinyin_Bencao": {
+        "blind_even_r": 0.2741,
+        "perm_z": 4.08,
+        "perm_p": 0.005
+      }
+    },
+    "blind_top20_qap_MS408_PeeledStems": {
+      "Latin_Macer_1Line": {
+        "blind_even_r": 0.1898,
+        "perm_z": 2.99,
+        "perm_p": 0.005
+      },
+      "Latin_Apicius": {
+        "blind_even_r": 0.2112,
+        "perm_z": 2.7,
+        "perm_p": 0.005
+      },
+      "Latin_Celsus": {
+        "blind_even_r": 0.351,
+        "perm_z": 3.65,
+        "perm_p": 0.005
+      },
+      "OldItalian_Dante": {
+        "blind_even_r": 0.3828,
+        "perm_z": 3.83,
+        "perm_p": 0.005
+      },
+      "Mandarin_Pinyin_Bencao": {
+        "blind_even_r": 0.5836,
+        "perm_z": 4.3,
+        "perm_p": 0.005
+      }
+    }
+  },
+  "summary": {
+    "partA_macer_gates_of_6": 4,
+    "partA_apicius_gates_of_6": 3,
+    "partA_apicius_fano": 1.462,
+    "partA_apicius_cv": 0.288,
+    "partA_apicius_sdL1_z": 1.48,
+    "partB_posctrl_best_lang": "Latin_Apicius",
+    "partB_posctrl_best_z": 17.49,
+    "partB_posctrl_best_r": 1.0,
+    "partB_ms408_best_lang": "Mandarin_Pinyin_Bencao",
+    "partB_ms408_best_z": 4.3,
+    "partB_ms408_best_r": 0.5836,
+    "partB_ms408_best_p": 0.005
+  },
+  "historical_plaintext_words_claimed": 0
+}

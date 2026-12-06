@@ -1,5 +1,5 @@
 {
-  "version": "15.99.0",
+  "version": "15.100.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -888,6 +888,9 @@
     "exp697_h1_vs_h2_seam_r": 0.9079,
     "exp698_hapax_seam_z": 2.94,
     "exp699_it2a_attested_or": 18.3,
-    "exp700_ms408_dual_gates": 6
+    "exp700_ms408_dual_gates": 6,
+    "exp701_h2_vs_h3_seam_pmi_r": 0.8041,
+    "exp702_sel_zl_vocab_v": 6352,
+    "exp703_ms408_peeled_antisym_pct": 5.0
   }
 }

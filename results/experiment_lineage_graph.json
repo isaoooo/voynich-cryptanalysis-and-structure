@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 700,
-  "n_edges": 1025,
+  "n_nodes": 703,
+  "n_edges": 1028,
   "status_counts": {
     "refuted": 40,
-    "supported": 567,
+    "supported": 570,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 833,
+    "derived_from": 836,
     "refutes": 15,
     "synthesizes": 144,
     "narrows": 33
@@ -23585,7 +23585,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp701",
+          "exp_num": 701,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp699",
@@ -23608,7 +23614,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp702",
+          "exp_num": 702,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp700",
@@ -23629,6 +23641,83 @@
           "exp_id": "Exp696",
           "exp_num": 696,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp703",
+          "exp_num": 703,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp701",
+      "exp_num": 701,
+      "title": "Exp701_PostFusion_Seam_Matrix_Cross_Scribe_and_Dialect",
+      "headline": "Exp701 (Solid 1): Is the Post-Fusion Seam Grammar Universal Across Currier A/B and All 5 Scribes? ==================================================================================================",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 220",
+      "script": "src/exp701_post_fusion_seam_matrix_cross_scribe_and_dialect.py",
+      "parents": [
+        {
+          "exp_id": "Exp698",
+          "exp_num": 698,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp702",
+      "exp_num": 702,
+      "title": "Exp702_Selective_Attested_Comma_Fusion_Sensitivity",
+      "headline": "Exp702 (Solid 2): Selective Attested-Only Comma Fusion Sensitivity Audit ========================================================================",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 220",
+      "script": "src/exp702_selective_attested_comma_fusion_sensitivity.py",
+      "parents": [
+        {
+          "exp_id": "Exp699",
+          "exp_num": 699,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp703",
+      "exp_num": 703,
+      "title": "Exp703_StemInvariant_StatefulAffix_and_Inverse_Stem_Showdown",
+      "headline": "Exp703 (Core Decipherment/Origin Bet) Part A — Forward Test: Does a 100%-Lossless Stem-Invariant Stateful-Affix Cipher Over Real Latin",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 220",
+      "script": "src/exp703_stem_invariant_stateful_affix_and_inverse_stem_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp700",
+          "exp_num": 700,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -32858,6 +32947,33 @@
       "target_num": 700,
       "relation": "synthesizes",
       "note": "700-Exp Milestone Core Mechanism Showdown on dual-debiased MS 408 (6/6): falsifies Polygraphia column-tables (1/6, slot-demeaned lag-1 flips -19/-36) & Latin sandhi (sdL1=-6.0/-9.8); Stateful 2-Table Latin Cipher reproduces wrap+sdL1+sdL2 triad but exposes CV/h2/Fano wall (3/6)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp698",
+      "target": "Exp701",
+      "source_num": 698,
+      "target_num": 701,
+      "relation": "derived_from",
+      "note": "Cross-scribe and cross-dialect post-fusion Seam grammar: CurA z=+5.11, CurB z=+18.73, CurA vs CurB PMI r=+0.566 (p=6.1e-12), H2 vs H3 r=+0.804, 4/5 scribes z>=2",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp699",
+      "target": "Exp702",
+      "source_num": 699,
+      "target_num": 702,
+      "relation": "derived_from",
+      "note": "Selective attested-only comma fusion: fusing only the 795 ZL-attested `,` lowers V (6372->6352) & hapax (69.0%->67.0%) while preserving Seam z=+20.34 and 5-Sec LOFO=87.70%",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp700",
+      "target": "Exp703",
+      "source_num": 700,
+      "target_num": 703,
+      "relation": "derived_from",
+      "note": "Stem-invariant stateful-affix cipher restores Fano (1.46) but 1-char affix is too weak for sdL1 (+1.48 vs +7.96); inverse peeled MS408 stems show only 5.0% antisymmetry vs Latin/Italian 32-42% and noise-floor QAP (vs PosCtrl r=+1.000 z=+17.5)",
       "evidence_source": "curated"
     }
   ]

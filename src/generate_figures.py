@@ -20139,6 +20139,90 @@ def build_fig219_exp698_700(r698: dict, r699: dict, r700: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig220_exp701_703(r701: dict, r702: dict, r703: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 220 (220-Figure Milestone): Cross-Scribe Post-Fusion Seam Grammar (exp701), Selective Attested Comma Fusion (exp702) & Stem-Invariant Cipher vs Inverse Peeled-Stem Showdown (exp703)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 220 (220-Fig Milestone) — Scribe Seam (exp701), Selective Fusion (exp702) &amp; Peeled-Stem Showdown (exp703)</text>')
+    lines.append('  <text x="28" y="53" class="note">Seam grammar holds across CurA/B (r=+0.566) &amp; H2/H3 (r=+0.804); selective fusion trims V/hapax; peeled MS408 stems have 5.0% antisymmetry vs Latin 32-42%.</text>')
+
+    # Panel A (Top-Left): Exp701 Cross-Scribe & Dialect Seam Grammar
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp701: Post-Fusion Seam Across Dialects &amp; 5 Scribes</text>')
+    bd = r701["by_dialect"]
+    bs = r701["by_scribe"]
+    a_rows = [
+        ("Currier B", bd["Currier_B"]["perm_z"], f"z={bd['Currier_B']['perm_z']:+.2f} (exc {bd['Currier_B']['excess_r']:+.3f})", "#059669"),
+        ("Currier A", bd["Currier_A"]["perm_z"], f"z={bd['Currier_A']['perm_z']:+.2f} (exc {bd['Currier_A']['excess_r']:+.3f})", "#2563eb"),
+        ("Hand 3 (B)", bs["Hand_3"]["perm_z"], f"z={bs['Hand_3']['perm_z']:+.2f} (n={bs['Hand_3']['n_pairs']})", "#0284c7"),
+        ("Hand 2 (B)", bs["Hand_2"]["perm_z"], f"z={bs['Hand_2']['perm_z']:+.2f} (n={bs['Hand_2']['n_pairs']})", "#7c3aed"),
+        ("Hand 1 (A)", bs["Hand_1"]["perm_z"], f"z={bs['Hand_1']['perm_z']:+.2f} (n={bs['Hand_1']['n_pairs']})", "#d97706"),
+        ("Hand 5 / H4", bs["Hand_5"]["perm_z"], f"H5 z={bs['Hand_5']['perm_z']:+.2f} | H4 z={bs['Hand_4']['perm_z']:+.2f}", "#64748b"),
+    ]
+    ax0 = 132.0
+    for idx, (lbl, zv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 21
+        bw = min(max(zv * 6.8, 5.0), 145.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{escape(txt)}</text>')
+    pmi701 = r701["pmi_matrix_replication"]
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:7.4px;fill:#059669">PMI r: CurA vs CurB {pmi701["Currier_A_vs_B"]["spearman_r"]:+.3f} (p=6.1e-12) | H2 vs H3 {pmi701["Hand_2_vs_Hand_3"]["spearman_r"]:+.3f}</text>')
+
+    # Panel B (Bottom-Left): Exp702 Selective Attested-Only Comma Fusion
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp702: 4 Comma-Fusion Regimes (V, Hapax &amp; Seam z)</text>')
+    reg = r702["regimes"]
+    b_rows = [
+        ("Raw (0 fused)", reg["Raw_NoFusion"]["seam_z"], f"V={reg['Raw_NoFusion']['vocab_V']} hap={reg['Raw_NoFusion']['hapax_pct']:.1f}% Sm_z={reg['Raw_NoFusion']['seam_z']:+.1f}", "#64748b"),
+        ("Sel-ZL (795)", reg["Selective_ZL_Attested"]["seam_z"], f"V={reg['Selective_ZL_Attested']['vocab_V']} hap={reg['Selective_ZL_Attested']['hapax_pct']:.1f}% Sm_z={reg['Selective_ZL_Attested']['seam_z']:+.1f}", "#059669"),
+        ("Sel-IT2a (1049)", reg["Selective_IT2a_Attested"]["seam_z"], f"V={reg['Selective_IT2a_Attested']['vocab_V']} hap={reg['Selective_IT2a_Attested']['hapax_pct']:.1f}% Sm_z={reg['Selective_IT2a_Attested']['seam_z']:+.1f}", "#2563eb"),
+        ("Full 100% (2127)", reg["Full_100pct_Fusion"]["seam_z"], f"V={reg['Full_100pct_Fusion']['vocab_V']} hap={reg['Full_100pct_Fusion']['hapax_pct']:.1f}% Sm_z={reg['Full_100pct_Fusion']['seam_z']:+.1f}", "#7c3aed"),
+    ]
+    bx0 = 136.0
+    for idx, (lbl, zv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 24
+        bw = min(max(zv * 4.5, 5.0), 130.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="446" class="axis" style="font-size:7.3px;fill:#334155">Selective ZL fusion (795 attested `,`) lowers V (6372-&gt;6352) &amp; hapax (69.0%-&gt;67.0%),</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:7.3px;fill:#334155">while Seam z stays +20.3 and 5-Sec LOFO stays 87.7%.</text>')
+
+    # Panel C (Right): Exp703 Part A & Part B
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp703: Stem-Invariant Cipher &amp; Peeled-Stem Showdown</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:7.2px;fill:#64748b">Part B: Top-50 Stem Co-Occurrence Antisymmetry % (Word-Order Directionality):</text>')
+    profs = r703["partB_inverse_stem_showdown"]["profiles_5d"]
+    cx0 = 612.0
+    for idx, pr in enumerate(profs):
+        yc = 130 + idx * 25
+        av = pr["top50_antisym_pct"]
+        bw = min(max(av * 2.8, 5.0), 125.0)
+        col = "#dc2626" if "MS408" in pr["name"] else ("#059669" if "PosCtrl" in pr["name"] else ("#d97706" if "Pinyin" in pr["name"] else "#2563eb"))
+        short_nm = pr["name"].replace("MS408_CommaFused_PeeledStems", "MS408 PeeledStems").replace("PosCtrl_Stripped_CipherApicius", "PosCtrl CipherLat").replace("Mandarin_Pinyin_Bencao", "Mandarin Pinyin").replace("OldItalian_Dante", "Italian Dante")
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(short_nm)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{av:.1f}% | Zipf {pr["zipf_slope"]:+.2f} Fano {pr["fano_burstiness"]:.2f}</text>')
+
+    lines.append('  <line x1="480" y1="312" x2="882" y2="312" stroke="#cbd5e1" stroke-width="1"/>')
+    s703 = r703["summary"]
+    lines.append('  <text x="482" y="332" class="subtitle" style="font-size:9px">Part A (Forward) &amp; Part B (Blind Top-20 QAP) Verdict:</text>')
+    lines.append(f'  <text x="482" y="352" class="axis" style="font-size:7.2px;fill:#1e293b">• Part A Stem-Invariant Affix Cipher (100% lossless): restores Fano ({s703["partA_apicius_fano"]:.2f})</text>')
+    lines.append(f'  <text x="482" y="366" class="axis" style="font-size:7.2px;fill:#1e293b">  &amp; h2 (3.15-3.21), but 1-char affix is too weak for sdL1 ({s703["partA_apicius_sdL1_z"]:+.2f} vs MS408 +7.96).</text>')
+    lines.append(f'  <text x="482" y="388" class="axis" style="font-size:7.2px;fill:#059669">• Part B PosCtrl (Stripped Cipher Apicius) QAP -&gt; Latin Apicius: r={s703["partB_posctrl_best_r"]:+.3f} (z={s703["partB_posctrl_best_z"]:+.1f}).</text>')
+    lines.append('  <text x="482" y="406" class="axis" style="font-size:7.2px;fill:#dc2626">• MS408 Peeled Stems vs Latin/Italian QAP: r=+0.19..+0.38 (z=2.7-3.8 = noise floor);</text>')
+    lines.append('  <text x="482" y="422" class="axis" style="font-size:7.2px;fill:#dc2626">  stem antisymmetry is only 5.0% (6-8x below Latin/Italian 32-42%).</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:7.2px;fill:#334155">=&gt; Almost all word-order directionality in MS 408 resides in boundary affixes,</text>')
+    lines.append('  <text x="482" y="460" class="axis" style="font-size:7.2px;fill:#334155">   NOT in European-style stem syntax (0 historical plaintext words claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.100.0 (220-Fig Milestone, Exp701-703): Seam grammar is codex-wide; selective fusion cleans V/hapax; peeled MS408 stems lack European word-order asymmetry.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -20828,6 +20912,9 @@ def generate_figures() -> list[Path]:
     r698 = json.loads((RESULTS_DIR / "exp698_non_comma_seam_coupling_drivers_after_100pct_fusion.json").read_text(encoding="utf-8"))
     r699 = json.loads((RESULTS_DIR / "exp699_comma_fused_currier_ab_and_section_vocabulary_audit.json").read_text(encoding="utf-8"))
     r700 = json.loads((RESULTS_DIR / "exp700_700exp_milestone_dual_debiased_mechanism_showdown.json").read_text(encoding="utf-8"))
+    r701 = json.loads((RESULTS_DIR / "exp701_post_fusion_seam_matrix_cross_scribe_and_dialect.json").read_text(encoding="utf-8"))
+    r702 = json.loads((RESULTS_DIR / "exp702_selective_attested_comma_fusion_sensitivity.json").read_text(encoding="utf-8"))
+    r703 = json.loads((RESULTS_DIR / "exp703_stem_invariant_stateful_affix_and_inverse_stem_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21049,6 +21136,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig217_exp692_694_bpe35_abjad_falsified_bare_comma_28x_and_gate20.svg", build_fig217_exp692_694(r692, r693, r694)),
         (FIGURES_DIR / "fig218_exp695_697_comma_fusion_dual_debiased_and_seam_atlas.svg", build_fig218_exp695_697(r695, r696, r697)),
         (FIGURES_DIR / "fig219_exp698_700_700exp_milestone_seam_vocab_and_mechanisms.svg", build_fig219_exp698_700(r698, r699, r700)),
+        (FIGURES_DIR / "fig220_exp701_703_220fig_milestone_scribe_seam_selective_and_peeled_stems.svg", build_fig220_exp701_703(r701, r702, r703)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,103 @@
+{
+  "experiment": "Exp701_PostFusion_Seam_Matrix_Cross_Scribe_and_Dialect",
+  "by_dialect": {
+    "Currier_A": {
+      "n_pairs": 7050,
+      "obs_r": 0.0616,
+      "obs_p": 2.2458703915172185e-07,
+      "shuf_mean_r": 0.0058,
+      "excess_r": 0.0558,
+      "perm_z": 5.11,
+      "perm_p": 0.0099
+    },
+    "Currier_B": {
+      "n_pairs": 16629,
+      "obs_r": 0.1566,
+      "obs_p": 9.502613125568184e-92,
+      "shuf_mean_r": 0.025,
+      "excess_r": 0.1315,
+      "perm_z": 18.73,
+      "perm_p": 0.0099
+    }
+  },
+  "by_scribe": {
+    "Hand_1": {
+      "n_pairs": 6523,
+      "obs_r": 0.0572,
+      "obs_p": 3.836148918001461e-06,
+      "shuf_mean_r": 0.0063,
+      "excess_r": 0.0509,
+      "perm_z": 4.75,
+      "perm_p": 0.0099
+    },
+    "Hand_2": {
+      "n_pairs": 7699,
+      "obs_r": 0.1296,
+      "obs_p": 3.312993527789517e-30,
+      "shuf_mean_r": 0.0265,
+      "excess_r": 0.1031,
+      "perm_z": 10.35,
+      "perm_p": 0.0099
+    },
+    "Hand_3": {
+      "n_pairs": 8574,
+      "obs_r": 0.1738,
+      "obs_p": 3.848697179658646e-59,
+      "shuf_mean_r": 0.0251,
+      "excess_r": 0.1487,
+      "perm_z": 14.76,
+      "perm_p": 0.0099
+    },
+    "Hand_4": {
+      "n_pairs": 338,
+      "obs_r": 0.1094,
+      "obs_p": 0.04443753464079644,
+      "shuf_mean_r": 0.0228,
+      "excess_r": 0.0866,
+      "perm_z": 1.67,
+      "perm_p": 0.0495
+    },
+    "Hand_5": {
+      "n_pairs": 556,
+      "obs_r": 0.1468,
+      "obs_p": 0.0005165920710967469,
+      "shuf_mean_r": 0.029,
+      "excess_r": 0.1178,
+      "perm_z": 2.97,
+      "perm_p": 0.0099
+    }
+  },
+  "pmi_matrix_replication": {
+    "Currier_A_vs_B": {
+      "n_shared_cells": 125,
+      "spearman_r": 0.566,
+      "p": 6.048564985764702e-12
+    },
+    "Hand_1_vs_Hand_2": {
+      "n_shared_cells": 128,
+      "spearman_r": 0.4996,
+      "p": 1.9256263860833663e-09
+    },
+    "Hand_2_vs_Hand_3": {
+      "n_shared_cells": 143,
+      "spearman_r": 0.8041,
+      "p": 1.205298208202781e-33
+    },
+    "Hand_1_vs_Hand_3": {
+      "n_shared_cells": 133,
+      "spearman_r": 0.5647,
+      "p": 1.442379663233788e-12
+    }
+  },
+  "summary": {
+    "curA_seam_z": 5.11,
+    "curB_seam_z": 18.73,
+    "curA_vs_B_pmi_r": 0.566,
+    "curA_vs_B_pmi_p": 6.048564985764702e-12,
+    "h2_vs_h3_pmi_r": 0.8041,
+    "h1_vs_h2_pmi_r": 0.4996,
+    "n_scribes_sig_z_ge_2": 4,
+    "n_scribes_tested": 5
+  },
+  "historical_plaintext_words_claimed": 0
+}

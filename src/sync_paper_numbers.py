@@ -578,6 +578,9 @@ def sync_paper_numbers() -> Path:
     r698 = load("exp698_non_comma_seam_coupling_drivers_after_100pct_fusion.json")
     r699 = load("exp699_comma_fused_currier_ab_and_section_vocabulary_audit.json")
     r700 = load("exp700_700exp_milestone_dual_debiased_mechanism_showdown.json")
+    r701 = load("exp701_post_fusion_seam_matrix_cross_scribe_and_dialect.json")
+    r702 = load("exp702_selective_attested_comma_fusion_sensitivity.json")
+    r703 = load("exp703_stem_invariant_stateful_affix_and_inverse_stem_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1323,6 +1326,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixNineEightHapaxZ}}{{{r698['summary']['hapax_eq1_seam_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSixNineNineItOr}}{{{r699['summary']['attested_it2a_or']:.2f}}}",
         f"\\newcommand{{\\ExpSevenZeroZeroMsGates}}{{{r700['summary']['ms408_dual_gates_of_6']}}}",
+        f"\\newcommand{{\\ExpSevenZeroOneHTwoThreeR}}{{{r701['summary']['h2_vs_h3_pmi_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSevenZeroTwoSelV}}{{{r702['summary']['sel_zl_vocab_V']}}}",
+        f"\\newcommand{{\\ExpSevenZeroThreeAntiPct}}{{{r703['partB_inverse_stem_showdown']['profiles_5d'][0]['top50_antisym_pct']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

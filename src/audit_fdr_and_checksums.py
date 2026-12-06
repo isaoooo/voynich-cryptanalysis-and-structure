@@ -649,6 +649,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r698 = load("exp698_non_comma_seam_coupling_drivers_after_100pct_fusion.json")
     r699 = load("exp699_comma_fused_currier_ab_and_section_vocabulary_audit.json")
     r700 = load("exp700_700exp_milestone_dual_debiased_mechanism_showdown.json")
+    r701 = load("exp701_post_fusion_seam_matrix_cross_scribe_and_dialect.json")
+    r702 = load("exp702_selective_attested_comma_fusion_sensitivity.json")
+    r703 = load("exp703_stem_invariant_stateful_affix_and_inverse_stem_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1906,6 +1909,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp699_comma_fused_attested_in_zl_clear_fisher", "positive_claim", max(float(r699["lexical_attestation_test"]["zl_clear_ge1"]["fisher_p"]), 1e-300)),
         ("exp699_comma_fused_attested_in_it2a_fisher", "positive_claim", max(float(r699["lexical_attestation_test"]["it2a_external_ge1"]["fisher_p"]), 1e-300)),
         ("exp700_ms408_dual_debiased_raw_adj_len_spearman", "positive_claim", float(r700["streams"][0]["raw_adj_len_p"])),
+        ("exp701_curA_vs_curB_post_fusion_seam_pmi_spearman", "positive_claim", float(r701["pmi_matrix_replication"]["Currier_A_vs_B"]["p"])),
+        ("exp701_hand2_vs_hand3_post_fusion_seam_pmi_spearman", "positive_claim", float(r701["pmi_matrix_replication"]["Hand_2_vs_Hand_3"]["p"])),
+        ("exp701_hand1_vs_hand3_post_fusion_seam_pmi_spearman", "positive_claim", float(r701["pmi_matrix_replication"]["Hand_1_vs_Hand_3"]["p"])),
+        ("exp703_posctrl_stripped_cipher_apicius_qap_perm", "positive_claim", float(r703["partB_inverse_stem_showdown"]["blind_top20_qap_PosCtrl"]["Latin_Apicius"]["perm_p"])),
+        ("exp703_ms408_peeled_stems_vs_latin_macer_qap_null", "null_control", float(r703["partB_inverse_stem_showdown"]["blind_top20_qap_MS408_PeeledStems"]["Latin_Macer_1Line"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

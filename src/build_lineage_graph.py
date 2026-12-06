@@ -317,6 +317,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (695, 698, "derived_from", "Non-comma Seam coupling ablation after 100% fusion: survives dropping Top-200 bigrams (z=+19.25), qo-/-edy (z=+14.38), ALL BARE->BARE (z=+18.18), rare <=5 (z=+6.32) & hapax=1 pairs (z=+2.94); blind Odd->Even Seam PMI r=+0.8423"),
     (695, 699, "derived_from", "Comma-fused vocabulary validation: 39.73% of ZL ',' fusions attested in clear '.' ZL (OR=11.38) & 51.86% in IT2a-n (OR=18.30); Currier A/B cosine 0.4845->0.4367 & 5-Sec LOFO 87.70%->88.24%"),
     (696, 700, "synthesizes", "700-Exp Milestone Core Mechanism Showdown on dual-debiased MS 408 (6/6): falsifies Polygraphia column-tables (1/6, slot-demeaned lag-1 flips -19/-36) & Latin sandhi (sdL1=-6.0/-9.8); Stateful 2-Table Latin Cipher reproduces wrap+sdL1+sdL2 triad but exposes CV/h2/Fano wall (3/6)"),
+    (698, 701, "derived_from", "Cross-scribe and cross-dialect post-fusion Seam grammar: CurA z=+5.11, CurB z=+18.73, CurA vs CurB PMI r=+0.566 (p=6.1e-12), H2 vs H3 r=+0.804, 4/5 scribes z>=2"),
+    (699, 702, "derived_from", "Selective attested-only comma fusion: fusing only the 795 ZL-attested `,` lowers V (6372->6352) & hapax (69.0%->67.0%) while preserving Seam z=+20.34 and 5-Sec LOFO=87.70%"),
+    (700, 703, "derived_from", "Stem-invariant stateful-affix cipher restores Fano (1.46) but 1-char affix is too weak for sdL1 (+1.48 vs +7.96); inverse peeled MS408 stems show only 5.0% antisymmetry vs Latin/Italian 32-42% and noise-floor QAP (vs PosCtrl r=+1.000 z=+17.5)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
