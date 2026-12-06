@@ -20850,6 +20850,78 @@ def build_fig228_exp725_727(r725: dict, r726: dict, r727: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig229_exp728_730(r728: dict, r729: dict, r730: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 229 (730-Experiment Milestone): Universal 6-Class Diagram W_last Lock (Exp728), Cross-Line Echo Persistence (Exp729) & 5 Physical-Diagram Locks Audit (Exp730)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 229 (730-Exp Milestone) — 6-Class W_last (Exp728), Cross-Line Echo (Exp729) &amp; 5 Physical Locks (Exp730)</text>')
+    lines.append('  <text x="28" y="53" class="note">5/6 diagram classes lock to W_last in prose (OR=2.18-5.17); stem echo crosses line breaks (34-91% ret vs 0% affix reset); 5 physical locks total -log10(p)=41.02!</text>')
+
+    # Panel A (Top-Left): Exp728 6-Class Diagram Label Length-Matched W_last Lock
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp728: Length-Matched W_last Lock (All 6 Diagram Classes)</text>')
+    ax0 = 148.0
+    cls_order = ["Lf_Pharma_Plants", "Lc_Pharma_Jars", "Lt_Balneo_Tubes", "Lz_Zodiac_Nymphs", "Ln_Balneo_Nymphs", "Ls_Astro_Stars"]
+    for idx, ck in enumerate(cls_order):
+        cr = r728["classes"][ck]
+        yc = 112 + idx * 23
+        orv = cr["len3p_wlast_or"]
+        bw = min(max(orv * 20.0, 8.0), 115.0)
+        col = "#059669" if cr["len3p_wlast_p"] < 0.01 else ("#2563eb" if cr["len3p_wlast_p"] < 0.05 else "#94a3b8")
+        lbl = ck.replace("_", " ")[:14]
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">len3+ OR={orv:.2f} (p={cr["len3p_wlast_p"]:.1e}) | MH={cr["mh_wlast_or"]:.2f}</text>')
+    lines.append('  <text x="40" y="256" class="axis" style="font-size:7.1px;fill:#059669">5/6 diagram classes sig at p&lt;0.01 (6/6 MH&gt;1.40): universal label-&gt;prose nominal slot!</text>')
+
+    # Panel B (Bottom-Left): Exp729 Cross-Line Echo Persistence vs Affix Reset
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp729: Stem Echo Crosses Line Breaks (vs 0% Affix Reset)</text>')
+    rB = r729["results"]["Currier_B"]
+    rA = r729["results"]["Currier_A"]
+    bx0 = 152.0
+    b_rows = [
+        ("Affix Seam Wrap", 2.2, "2.2% retention (~0% COMPLETE RESET at line break)", "#dc2626"),
+        ("CurB Ortho Echo", rB["adj_line_retention_close_pct"], f"{rB['adj_line_retention_close_pct']:.1f}% ret into Line i+1 (z={rB['d1_vs_d2_close_z']:+.2f}, p=0.012)", "#2563eb"),
+        ("CurA Ortho Echo", rA["adj_line_retention_close_pct"], f"{rA['adj_line_retention_close_pct']:.1f}% ret into Line i+1 (z={rA['d1_vs_d2_close_z']:+.2f}, p=0.012)", "#2563eb"),
+        ("CurB Exact Repeat", rB["adj_line_retention_rep_pct"], f"{rB['adj_line_retention_rep_pct']:.1f}% ret into Line i+1 (z={rB['d1_vs_d2_rep_z']:+.2f}, p=0.012)", "#059669"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max(pct * 1.15, 6.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:7.1px;fill:#2563eb">Double dissociation: affixes reset 100% at line breaks; stems persist across lines!</text>')
+
+    # Panel C (Right): Exp730 730-Exp Milestone 5 Physical-Diagram Locks Audit
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp730 (730-Exp): 5 Physical-Diagram Locks (-log10 p)</text>')
+    cx0 = 610.0
+    short_nms = ["L1: 6-Class x 10Suf", "L2: Zodiac Solstice", "L3: Pharma Lf/Lc", "L4: Balneo Lt -al", "L5: Herbal w0 Green"]
+    for idx, (lk, snm) in enumerate(zip(r730["locks"], short_nms)):
+        yc = 124 + idx * 40
+        nlp = lk["neg_log10_p"]
+        bw = min(max(nlp * 7.8, 10.0), 115.0)
+        col = "#d97706" if lk["hoax_resistance"].startswith("MODERATE") else "#059669"
+        tag = "MOD" if lk["hoax_resistance"].startswith("MODERATE") else "HIGH"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(snm)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">-log10p={nlp:.2f} (p={lk["p"]:.1e}) [{tag}]</text>')
+
+    lines.append('  <line x1="480" y1="332" x2="882" y2="332" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="356" class="subtitle" style="font-size:9px">730-Experiment Milestone Physical-Anchor Verdict:</text>')
+    lines.append(f'  <text x="482" y="380" class="axis" style="font-size:7.2px;fill:#059669">• Combined 5 physical locks: -log10(p) = {r730["summary"]["combined_neg_log10_p"]:.2f} (4/4 HIGH &lt; 0.01).</text>')
+    lines.append('  <text x="482" y="400" class="axis" style="font-size:7.2px;fill:#1e293b">• While Hoax5 passed 8/8 text-only gates (Exp727), a diagram-blind</text>')
+    lines.append('  <text x="482" y="418" class="axis" style="font-size:7.2px;fill:#1e293b">  generator CANNOT explain single-scribe same-page physical locks.</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 730 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.109.0 (730-Exp Milestone, Exp728-730): 5/6 diagram labels lock to W_last; stem echo crosses lines (34-91% vs 0% affix reset); 5 physical locks -log10(p)=41.02.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21566,6 +21638,9 @@ def generate_figures() -> list[Path]:
     r725 = json.loads((RESULTS_DIR / "exp725_within_line_orthographic_echo_lag1_vs_lag2plus_audit.json").read_text(encoding="utf-8"))
     r726 = json.loads((RESULTS_DIR / "exp726_length_matched_control_of_24_pharma_bridge_wlast_lock.json").read_text(encoding="utf-8"))
     r727 = json.loads((RESULTS_DIR / "exp727_725exp_milestone_selfecho_hoax_7of7_gate_decider.json").read_text(encoding="utf-8"))
+    r728 = json.loads((RESULTS_DIR / "exp728_universal_length_matched_wlast_lock_across_6_diagram_labels.json").read_text(encoding="utf-8"))
+    r729 = json.loads((RESULTS_DIR / "exp729_cross_line_reset_of_orthographic_stem_echo.json").read_text(encoding="utf-8"))
+    r730 = json.loads((RESULTS_DIR / "exp730_730exp_milestone_5_physical_diagram_locks_hoax_killer_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21796,6 +21871,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig226_exp719_721_720exp_milestone_pairs_bridge_and_hoax_7gate.svg", build_fig226_exp719_721(r719, r720, r721)),
         (FIGURES_DIR / "fig227_exp722_724_bridge_slot_echo_collapse_and_latin_mm.svg", build_fig227_exp722_724(r722, r723, r724)),
         (FIGURES_DIR / "fig228_exp725_727_725exp_milestone_echo_lenctrl_and_8of8_hoax.svg", build_fig228_exp725_727(r725, r726, r727)),
+        (FIGURES_DIR / "fig229_exp728_730_730exp_milestone_6class_echo_and_5locks.svg", build_fig229_exp728_730(r728, r729, r730)),
     ]
     written = []
     for path, content in outputs:

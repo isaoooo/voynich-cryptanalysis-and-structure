@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 727,
+  "n_experiments_indexed": 730,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Universal_LengthMatched_Wlast_Lock_Across_All_6_Diagram_Labels",
-      "title_ja": "疑問1：【堅実1・`Exp726` の語長統制済み行末名詞ロック（`OR=4.26〜5.72`）は薬学 `@Lf` だけか、全6種の図版ラベル共通の本文アンカーか？・W3/W4】`Exp727` でテキスト統計関門が `8/8` 飽和したため、物理図版ラベル（`@Lf/@Lc/@Ln/@Lt/@Lz/@Ls`）の語幹が本文中で語長を揃えても行末・非述語スロットに固定されるかを全6種で検証する。（W3/W4）",
-      "why_new_ja": "図版ラベルと本文の文法スロットが全章で連動しているなら、無意味な手続き生成では説明できない物理アンカーがさらに広がる。"
+      "id": "Q1_Suffix_Controlled_Test_of_6Class_Diagram_Wlast_Lock",
+      "title_ja": "疑問1：【堅実1・`Exp728` の5/6図版ラベル行末ロック（`OR=2.18〜5.17`）は「接尾辞の共通性（単独ラベル＝行末語尾）」のせいか、接尾辞を固定しても語幹固有に行末へ集まるのか？・W3/W4】同じ接尾辞（例：`-y` のみ、`-l/-r` のみ）の中で比較しても、図版ラベル語幹が非ラベル語幹より行末に偏るかを検証する。（W3/W4）",
+      "why_new_ja": "接尾辞の音韻一致による見かけの効果か、語幹自体の名詞的役割（ラベル対象＝行末スロット）かを切り分けられる。"
     },
     {
-      "id": "Q2_CrossLine_Reset_of_Orthographic_Stem_Echo",
-      "title_ja": "疑問2：【堅実2・`Exp725` の行内全域の綴り反響（`Lag-2+ z=+9.96/+5.13`）は改行をまたぐとリセットされるか？・W1/W2】同じ行の中では離れた語でも綴りが反響するが、次の行（`Line i -> Line i+1`）へ移った瞬間に消えるのか、それとも段落内で次行にも漏れるのかを検証する。（W1/W2）",
-      "why_new_ja": "改行で完全にリセットされるなら「1行単位の自己引用／生成ユニット」、次行に漏れるなら「書記の短期視覚コピー」とメカニズムを切り分けられる。"
+      "id": "Q2_MultiLine_Decay_HalfLife_of_Stem_Echo_and_Exact_Repeat",
+      "title_ja": "疑問2：【堅実2・`Exp729` で次行へ34〜91%残った語幹の綴り反響・同一反復は、何行先（`dLine=0,1,2,3,4,5+`）まで減衰するのか？・W1/W2】改行で100%切れる接辞と対照的に、語幹の反響・反復の半減期（行数）をA/B両方言で測定し、書記の短期記憶・視線窓の物理サイズを特定する。（W1/W2）",
+      "why_new_ja": "語幹反響が1〜2行で消える「書記の短期コピー窓」なのか、段落全体に広がる「話題持続」なのかを確定できる。"
     },
     {
-      "id": "Q3_730Exp_Milestone_5_Physical_Diagram_Locks_Hoax_Killer_Audit",
-      "title_ja": "疑問3：【本丸・730実験節目 — テキスト統計だけでは偽書を排除できない今、5大「物理図版×テキスト連動アンカー」を厳格統制で一斉監査し、無意味生成との決着点を探る・W3/W4】6種ラベル接尾辞行列・黄道12ヶ月至点反転・薬学植物vs容器の本文移行と語長統制行末ロック・浴場管 `-al` 3.74倍・薬草A `w0 S:ol` 緑葉相関の5大物理アンカーを単一書記・同一ページ統制で同時監査し、偽書仮説が越えられない最小情報量を定量化する。（W3/W4）",
-      "why_new_ja": "テキスト統計が `8/8` 飽和した後の、真偽・起源を決める唯一の主戦場（物理図版アンカー）の総決算になる。"
+      "id": "Q3_230Fig_Milestone_Unified_4Axis_Physical_Feature_Table_ZeroShot_Transfer",
+      "title_ja": "疑問3：【本丸・230図表節目 — 4大高耐性物理ロック（至点 `V:a/V:e`・浴場管 `-al`・薬学 `Lf/Lc`・薬草A `w0 S:ol`）から抽出した特徴は、未知の図版ページ（宇宙論・ロゼッタ・星章）へゼロショット転移するか？・W3/W4】`Exp730` で確定した4大高耐性物理ロックを1つの構造特徴表に統合し、学習に一切使っていない宇宙論・ロゼッタ・星章の物理要素（円環・星・小図）を盲検予測できるかを検証する。（W3/W4）",
+      "why_new_ja": "もし未知の図版セクションへゼロショット転移すれば、単なるページ別の思いつきではなく「手稿全体を通じた一貫した物理指示体系」と実証できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -5543,7 +5543,7 @@
           "test_id": "exp187_parchment_vs_lexical_jump_spearman_perm",
           "role": "exploratory",
           "raw_p": 0.03539,
-          "survives_fdr_005": false
+          "survives_fdr_005": true
         },
         {
           "test_id": "exp187_parchment_vs_bigram_jump_spearman_perm",
@@ -20836,6 +20836,89 @@
       "title": "Exp727_725Exp_Milestone_SelfEcho_Hoax_8Gate_Decider",
       "headline": "Exp727 (Core Bet — 725-Experiment Milestone): Can a Zero-Meaning Self-Echo Procedural Hoax Pass ALL 8/8 Statistical Gates (Exp721 7 Gates + Exp723 Distant-Pair Within-Para Null)?",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 728,
+      "exp_id": "Exp728",
+      "script": "src/exp728_universal_length_matched_wlast_lock_across_6_diagram_labels.py",
+      "result_json": "results/exp728_universal_length_matched_wlast_lock_across_6_diagram_labels.json",
+      "figure": "Fig. 229",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp728_Universal_Length_Matched_Wlast_Lock_Across_6_Diagram_Labels",
+      "headline": "Exp728 (Solid 1): Universal Length-Matched W_last Nominal Lock Across All 6 Diagram Label Classes =================================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp728_lf_len3p_wlast_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.2885642994590507e-20,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp728_lz_len3p_wlast_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.589644673718442e-08,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 729,
+      "exp_id": "Exp729",
+      "script": "src/exp729_cross_line_reset_of_orthographic_stem_echo.py",
+      "result_json": "results/exp729_cross_line_reset_of_orthographic_stem_echo.json",
+      "figure": "Fig. 229",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure",
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp729_Cross_Line_Reset_of_Orthographic_Stem_Echo",
+      "headline": "Exp729 (Solid 2): Does Line-Wide Orthographic Stem Echo Reset at Line Breaks? =============================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp729_curB_adj_line_echo_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0123,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 730,
+      "exp_id": "Exp730",
+      "script": "src/exp730_730exp_milestone_5_physical_diagram_locks_hoax_killer_audit.py",
+      "result_json": "results/exp730_730exp_milestone_5_physical_diagram_locks_hoax_killer_audit.json",
+      "figure": "Fig. 229",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp730_730Exp_Milestone_5_Physical_Diagram_Locks_Hoax_Killer_Audit",
+      "headline": "Exp730 (Core Bet — 730-Experiment Milestone): Unified Audit of the 5 Physical-Diagram Locks ===========================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp730_lock2_zodiac_solstice_fisher",
+          "role": "positive_claim",
+          "raw_p": 5.156136428603664e-12,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp730_lock4_balneo_lt_al_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0005769184648112158,
+          "survives_fdr_005": true
+        }
+      ]
     }
   ]
 }

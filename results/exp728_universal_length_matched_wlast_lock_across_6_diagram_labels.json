@@ -1,0 +1,76 @@
+{
+  "experiment": "Exp728_Universal_Length_Matched_Wlast_Lock_Across_6_Diagram_Labels",
+  "classes": {
+    "Lf_Pharma_Plants": {
+      "n_stems_in_prose": 36,
+      "n_occ_len3p": 223,
+      "mh_wlast_or": 3.285,
+      "mh_edy_ey_or": 0.191,
+      "len3p_wlast_or": 5.098,
+      "len3p_wlast_p": 2.2885642994590507e-20,
+      "len3p_edy_ey_or": 0.194,
+      "len3p_edy_ey_p": 2.516642103103162e-15
+    },
+    "Lc_Pharma_Jars": {
+      "n_stems_in_prose": 5,
+      "n_occ_len3p": 46,
+      "mh_wlast_or": 3.449,
+      "mh_edy_ey_or": 0.171,
+      "len3p_wlast_or": 5.174,
+      "len3p_wlast_p": 5.673813021038047e-06,
+      "len3p_edy_ey_or": 0.154,
+      "len3p_edy_ey_p": 0.0001272129136436716
+    },
+    "Ln_Balneo_Nymphs": {
+      "n_stems_in_prose": 14,
+      "n_occ_len3p": 130,
+      "mh_wlast_or": 3.25,
+      "mh_edy_ey_or": 0.866,
+      "len3p_wlast_or": 2.178,
+      "len3p_wlast_p": 0.0038615387247234586,
+      "len3p_edy_ey_or": 0.981,
+      "len3p_edy_ey_p": 1.0
+    },
+    "Lt_Balneo_Tubes": {
+      "n_stems_in_prose": 9,
+      "n_occ_len3p": 44,
+      "mh_wlast_or": 4.329,
+      "mh_edy_ey_or": 0.129,
+      "len3p_wlast_or": 4.484,
+      "len3p_wlast_p": 7.198703817696287e-05,
+      "len3p_edy_ey_or": 0.162,
+      "len3p_edy_ey_p": 0.0001936604700292241
+    },
+    "Lz_Zodiac_Nymphs": {
+      "n_stems_in_prose": 56,
+      "n_occ_len3p": 466,
+      "mh_wlast_or": 2.457,
+      "mh_edy_ey_or": 0.584,
+      "len3p_wlast_or": 2.317,
+      "len3p_wlast_p": 2.589644673718442e-08,
+      "len3p_edy_ey_or": 0.626,
+      "len3p_edy_ey_p": 9.410067975889862e-05
+    },
+    "Ls_Astro_Stars": {
+      "n_stems_in_prose": 22,
+      "n_occ_len3p": 161,
+      "mh_wlast_or": 1.401,
+      "mh_edy_ey_or": 0.426,
+      "len3p_wlast_or": 1.604,
+      "len3p_wlast_p": 0.060840102568187594,
+      "len3p_edy_ey_or": 0.278,
+      "len3p_edy_ey_p": 9.730323187187001e-09
+    }
+  },
+  "summary": {
+    "n_classes_sig_wlast_of_6": 5,
+    "n_classes_sig_repel_edy_of_6": 5,
+    "lf_len3p_wlast_or": 5.098,
+    "lf_len3p_wlast_p": 2.2885642994590507e-20,
+    "lz_len3p_wlast_or": 2.317,
+    "lz_len3p_wlast_p": 2.589644673718442e-08,
+    "ls_len3p_wlast_or": 1.604,
+    "ls_len3p_wlast_p": 0.060840102568187594
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 727,
-  "n_edges": 1060,
+  "n_nodes": 730,
+  "n_edges": 1063,
   "status_counts": {
     "refuted": 41,
-    "supported": 593,
+    "supported": 596,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 855,
+    "derived_from": 857,
     "refutes": 16,
-    "synthesizes": 156,
+    "synthesizes": 157,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -24442,7 +24442,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp729",
+          "exp_num": 729,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp726",
@@ -24466,7 +24472,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp728",
+          "exp_num": 728,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp727",
@@ -24496,6 +24508,83 @@
         {
           "exp_id": "Exp723",
           "exp_num": 723,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp730",
+          "exp_num": 730,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp728",
+      "exp_num": 728,
+      "title": "Exp728_Universal_Length_Matched_Wlast_Lock_Across_6_Diagram_Labels",
+      "headline": "Exp728 (Solid 1): Universal Length-Matched W_last Nominal Lock Across All 6 Diagram Label Classes =================================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 229",
+      "script": "src/exp728_universal_length_matched_wlast_lock_across_6_diagram_labels.py",
+      "parents": [
+        {
+          "exp_id": "Exp726",
+          "exp_num": 726,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp729",
+      "exp_num": 729,
+      "title": "Exp729_Cross_Line_Reset_of_Orthographic_Stem_Echo",
+      "headline": "Exp729 (Solid 2): Does Line-Wide Orthographic Stem Echo Reset at Line Breaks? =============================================================================",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 229",
+      "script": "src/exp729_cross_line_reset_of_orthographic_stem_echo.py",
+      "parents": [
+        {
+          "exp_id": "Exp725",
+          "exp_num": 725,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp730",
+      "exp_num": 730,
+      "title": "Exp730_730Exp_Milestone_5_Physical_Diagram_Locks_Hoax_Killer_Audit",
+      "headline": "Exp730 (Core Bet — 730-Experiment Milestone): Unified Audit of the 5 Physical-Diagram Locks ===========================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 229",
+      "script": "src/exp730_730exp_milestone_5_physical_diagram_locks_hoax_killer_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp727",
+          "exp_num": 727,
           "relation": "synthesizes"
         }
       ],
@@ -34042,6 +34131,33 @@
       "relation": "synthesizes",
       "note": "Cited in Exp727 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp725",
+      "target": "Exp729",
+      "source_num": 725,
+      "target_num": 729,
+      "relation": "derived_from",
+      "note": "Double dissociation at physical line breaks: unlike 100% affix reset, stem orthographic echo retains 34.2% CurB / 49.0% CurA and exact stem repeat retains 90.5% CurB / 57.6% CurA into Line i+1 (z=+4.0..+7.5, p=0.012)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp726",
+      "target": "Exp728",
+      "source_num": 726,
+      "target_num": 728,
+      "relation": "derived_from",
+      "note": "5/6 physical diagram label classes (6/6 MH>1.40) obey length-matched W_last nominal lock in prose: Lf OR=5.10 (p=2.3e-20), Lc 5.17, Lt 4.48, Lz 2.32, Ln 2.18",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp727",
+      "target": "Exp730",
+      "source_num": 727,
+      "target_num": 730,
+      "relation": "synthesizes",
+      "note": "730-Exp Milestone unified audit of 5 physical-diagram locks: combined -log10(p)=41.02 with 4/4 high-resistance single-scribe/same-page physical locks p<0.01, separating MS408 from diagram-blind procedural generators",
+      "evidence_source": "curated"
     }
   ]
 }

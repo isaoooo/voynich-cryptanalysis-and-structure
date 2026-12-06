@@ -1,0 +1,57 @@
+{
+  "experiment": "Exp730_730Exp_Milestone_5_Physical_Diagram_Locks_Hoax_Killer_Audit",
+  "milestone": "730-Experiment Milestone",
+  "locks": [
+    {
+      "id": "Lock1_6Class_x_10Suffix_Matrix",
+      "control": "Cross-section diagram label taxonomy (n=789)",
+      "effect": "chi2=160.4, V=0.202",
+      "p": 7.333780703685982e-15,
+      "neg_log10_p": 14.13,
+      "hoax_resistance": "MODERATE (section-specific tables could fake cross-section, NOT same-page)"
+    },
+    {
+      "id": "Lock2_Zodiac_Hand4_Solstice_Va_Ve",
+      "control": "100% single-scribe Hand-4 Zodiac @Lz (Pre vs Post Solstice)",
+      "effect": "OR=12.38 (Pre 103:7 vs Post 63:53)",
+      "p": 5.156136428603664e-12,
+      "neg_log10_p": 11.29,
+      "hoax_resistance": "HIGH (single scribe, continuous 12-month calendar axis)"
+    },
+    {
+      "id": "Lock3_Pharma_Lf_vs_Lc_Prose_and_Wlast",
+      "control": "Same-folio Pharma Lf vs Lc + Exp726 len==3 W_last lock",
+      "effect": "Lf/Lc prose OR=12.47 (102/192 vs 3/36); len3 W_last OR=4.26",
+      "p": 7.169864871250987e-11,
+      "neg_log10_p": 10.14,
+      "hoax_resistance": "HIGH (same-page physical object split + cross-section grammar slot)"
+    },
+    {
+      "id": "Lock4_Balneo_SamePage_Lt_Tubes_al",
+      "control": "100% single-scribe Hand-2 same-page Balneo @Lt vs Prose",
+      "effect": "OR=3.74 (19.6% vs 6.1%)",
+      "p": 0.0005769184648112158,
+      "neg_log10_p": 3.24,
+      "hoax_resistance": "HIGH (same page, same scribe, physical tube vs prose split)"
+    },
+    {
+      "id": "Lock5_HerbalA_Scribe1_w0_Sol_Green",
+      "control": "Single-scribe Herbal-A controlled for folio lines & illus area",
+      "effect": "partial r=-0.292",
+      "p": 0.00597,
+      "neg_log10_p": 2.22,
+      "hoax_resistance": "HIGH (continuous RGB botanical visual trait vs line-initial suffix)"
+    }
+  ],
+  "summary": {
+    "n_locks_sig_001": 5,
+    "n_high_resistance_sig_001": 4,
+    "combined_neg_log10_p": 41.02,
+    "lock1_p": 7.333780703685982e-15,
+    "lock2_solstice_p": 5.156136428603664e-12,
+    "lock3_pharma_lf_lc_p": 2.561079005651094e-07,
+    "lock4_balneo_lt_al_p": 0.0005769184648112158,
+    "lock5_herbal_green_p": 0.00597
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -676,6 +676,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r725 = load("exp725_within_line_orthographic_echo_lag1_vs_lag2plus_audit.json")
     r726 = load("exp726_length_matched_control_of_24_pharma_bridge_wlast_lock.json")
     r727 = load("exp727_725exp_milestone_selfecho_hoax_7of7_gate_decider.json")
+    r728 = load("exp728_universal_length_matched_wlast_lock_across_6_diagram_labels.json")
+    r729 = load("exp729_cross_line_reset_of_orthographic_stem_echo.json")
+    r730 = load("exp730_730exp_milestone_5_physical_diagram_locks_hoax_killer_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1964,6 +1967,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp725_curA_lag2plus_ortho_echo_perm", "positive_claim", float(r725["results"]["Currier_A"]["lag2plus_nonadj_nonident"]["perm_p"])),
         ("exp726_len3_24bridge_wlast_fisher", "positive_claim", float(r726["summary"]["len3_wlast_p"])),
         ("exp726_len4_24bridge_wlast_fisher", "positive_claim", float(r726["summary"]["len4_wlast_p"])),
+        ("exp728_lf_len3p_wlast_fisher", "positive_claim", float(r728["summary"]["lf_len3p_wlast_p"])),
+        ("exp728_lz_len3p_wlast_fisher", "positive_claim", float(r728["summary"]["lz_len3p_wlast_p"])),
+        ("exp729_curB_adj_line_echo_perm", "positive_claim", float(r729["summary"]["curB_adj_line_close_p"])),
+        ("exp730_lock2_zodiac_solstice_fisher", "positive_claim", float(r730["summary"]["lock2_solstice_p"])),
+        ("exp730_lock4_balneo_lt_al_fisher", "positive_claim", float(r730["summary"]["lock4_balneo_lt_al_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,5 +1,5 @@
 {
-  "version": "15.108.0",
+  "version": "15.109.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -915,6 +915,9 @@
     "exp724_ms408_df1_lift": 4.01,
     "exp725_curB_lag2plus_z": 9.96,
     "exp726_mh_wlast_or": 2.302,
-    "exp727_hoax5_gates_of_8": 8
+    "exp727_hoax5_gates_of_8": 8,
+    "exp728_n_classes_sig_wlast": 5,
+    "exp729_curB_adj_ret_pct": 34.2,
+    "exp730_combined_neglog10_p": 41.02
   }
 }

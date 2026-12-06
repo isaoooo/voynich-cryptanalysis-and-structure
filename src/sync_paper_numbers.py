@@ -605,6 +605,9 @@ def sync_paper_numbers() -> Path:
     r725 = load("exp725_within_line_orthographic_echo_lag1_vs_lag2plus_audit.json")
     r726 = load("exp726_length_matched_control_of_24_pharma_bridge_wlast_lock.json")
     r727 = load("exp727_725exp_milestone_selfecho_hoax_7of7_gate_decider.json")
+    r728 = load("exp728_universal_length_matched_wlast_lock_across_6_diagram_labels.json")
+    r729 = load("exp729_cross_line_reset_of_orthographic_stem_echo.json")
+    r730 = load("exp730_730exp_milestone_5_physical_diagram_locks_hoax_killer_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1377,6 +1380,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenTwoFiveLagTwoZ}}{{{r725['summary']['curB_lag2plus_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSevenTwoSixMhOr}}{{{r726['summary']['mh_wlast_or']:.2f}}}",
         f"\\newcommand{{\\ExpSevenTwoSevenHoaxEight}}{{{r727['summary']['hoax5_selfecho_gates_of_8']}}}",
+        f"\\newcommand{{\\ExpSevenTwoEightNSig}}{{{r728['summary']['n_classes_sig_wlast_of_6']}}}",
+        f"\\newcommand{{\\ExpSevenTwoNineCurBRet}}{{{r729['summary']['curB_adj_line_retention_close_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSevenThreeZeroCombLogP}}{{{r730['summary']['combined_neg_log10_p']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

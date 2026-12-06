@@ -344,6 +344,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (723, 725, "derived_from", "Within-line orthographic stem echo is line-wide in BOTH Currier B (Lag-2+ z=+9.96, Lag-1 z=+5.61, ExactRep z=+6.03) and Currier A (Lag-2+ z=+5.13, ExactRep z=+7.59), opposite to Latin Apicius/Macer (Lag-2+ NULL, ExactRep z=-3.27..-6.25)"),
     (722, 726, "derived_from", "Strict stem-length-matched control proves 24 Pharma bridge W_last lock strengthens on longer stems (len==3 OR=4.26 p=7.2e-11, edy/ey OR=0.00 p=3.6e-16; len>=4 OR=5.72 p=2.4e-6; MH OR=2.30), refuting short-stem artifact"),
     (721, 727, "synthesizes", "725-Exp Milestone 8-gate decider: zero-meaning Hoax5_Regime_SelfEcho (5 regimes + 4-state seam + 1-char self-echo) passes ALL 8/8 text-only statistical gates alongside MS408_Real_CurB, establishing that only physical/diagram cross-section anchors or external cribs can falsify procedural generators"),
+    (726, 728, "derived_from", "5/6 physical diagram label classes (6/6 MH>1.40) obey length-matched W_last nominal lock in prose: Lf OR=5.10 (p=2.3e-20), Lc 5.17, Lt 4.48, Lz 2.32, Ln 2.18"),
+    (725, 729, "derived_from", "Double dissociation at physical line breaks: unlike 100% affix reset, stem orthographic echo retains 34.2% CurB / 49.0% CurA and exact stem repeat retains 90.5% CurB / 57.6% CurA into Line i+1 (z=+4.0..+7.5, p=0.012)"),
+    (727, 730, "synthesizes", "730-Exp Milestone unified audit of 5 physical-diagram locks: combined -log10(p)=41.02 with 4/4 high-resistance single-scribe/same-page physical locks p<0.01, separating MS408 from diagram-blind procedural generators"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
