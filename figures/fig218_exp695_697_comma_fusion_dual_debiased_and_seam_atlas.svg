@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 218: Comma-Fusion &amp; Multi-Transcriber Survival (exp695), Dual-Debiased MS 408 (exp696) &amp; Cross-Scribe Narrow Comma Atlas (exp697)">
+  <title>Figure 218: Comma-Fusion &amp; Multi-Transcriber Survival (exp695), Dual-Debiased MS 408 (exp696) &amp; Cross-Scribe Narrow Comma Atlas (exp697)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 218 — Comma-Fusion Survival (exp695), Dual-Debiased MS 408 (exp696) &amp; Cross-Scribe Comma Atlas (exp697)</text>
+  <text x="28" y="53" class="note">Fusing 2,127 `,` gaps removes ~20-29% noise, yet 71% of L1 excess (z=+14.3) &amp; 78% of Seam (z=+17.9) survive across ZL/IT/FG; char-seam `,` replicates r=+0.80..+0.91.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp695: Lag-1 Adj-Len Survival After 100% Comma Fusion</text>
+  <text x="158" y="116" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">Raw_CommaAsSpace</text>
+  <rect x="163" y="108" width="129.6" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="297.6" y="116" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.161 (exc=+0.098, z=+20.7)</text>
+  <text x="158" y="138" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">CommaFused_All</text>
+  <rect x="163" y="130" width="92.5" height="8" rx="1.5" fill="#059669"/>
+  <text x="260.5" y="138" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.129 (exc=+0.070, z=+14.3)</text>
+  <text x="158" y="160" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">CommaFused_CurrierA</text>
+  <rect x="163" y="152" width="75.0" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="243.0" y="160" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.090 (exc=+0.057, z=+6.2)</text>
+  <text x="158" y="182" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">CommaFused_CurrierB</text>
+  <rect x="163" y="174" width="102.6" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="270.6" y="182" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.140 (exc=+0.078, z=+12.6)</text>
+  <text x="158" y="204" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">IT2a (IT)</text>
+  <rect x="163" y="196" width="123.6" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="291.6" y="204" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.166 (exc=+0.094, z=+18.8)</text>
+  <text x="158" y="226" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">FG2a (FG)</text>
+  <rect x="163" y="218" width="69.1" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="237.1" y="226" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.103 (exc=+0.052, z=+11.5)</text>
+  <text x="40" y="256" class="val" style="font-size:5.7px;fill:#059669">71.4% excess (z=+14.3) &amp; 77.5% Seam (z=+17.9) survive 100% `,` fusion; clear `.` r=+0.135!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp697: Narrow Comma `,` Gaps — Pen-Lift Seams (H1-H3 r=+0.80..+0.91)</text>
+  <text x="158" y="330" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">BARE,BARE -&gt; 1w in IT</text>
+  <rect x="163" y="322" width="145.8" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="313.8" y="330" class="val" style="font-size:5.6px;fill:#0f172a">47.02%</text>
+  <text x="158" y="352" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">All `,` -&gt; 1w in IT</text>
+  <rect x="163" y="344" width="101.4" height="8" rx="1.5" fill="#ea580c"/>
+  <text x="269.4" y="352" class="val" style="font-size:5.6px;fill:#0f172a">32.72%</text>
+  <text x="158" y="374" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Aff,Aff -&gt; 1w in IT</text>
+  <rect x="163" y="366" width="25.1" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="193.1" y="374" class="val" style="font-size:5.6px;fill:#0f172a">8.09%</text>
+  <text x="158" y="396" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Clear `.` -&gt; 1w in IT</text>
+  <rect x="163" y="388" width="3.1" height="8" rx="1.5" fill="#64748b"/>
+  <text x="171.1" y="396" class="val" style="font-size:5.6px;fill:#0f172a">1.01%</text>
+  <line x1="38" y1="414" x2="440" y2="414" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="432" class="val" style="font-size:5.7px;fill:#2563eb">Cross-Scribe Seam r: H1vH2=+0.908 | H2vH3=+0.855 | H1vH3=+0.796</text>
+  <text x="40" y="450" class="axis" style="font-size:5.6px;fill:#0f172a">Top `,` seams: o,r (52%), o,k (51%), o,l (44%), l,k (43%), o,d (36%), s,a (35%).</text>
+  <text x="40" y="468" class="axis" style="font-size:5.6px;fill:#64748b">IT2a fuses 47.0% of ZL BARE,BARE vs 1.0% of clear `.` (OR=47.7, p&lt;1e-300).</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp696: Dual-Debiased MS 408 (Comma-Fused + BPE-35)</text>
+  <text x="482" y="109" class="axis" style="font-size:5.9px;fill:#64748b">Removing BOTH `,` splits and EVA multi-stroke units simultaneously:</text>
+  <text x="482" y="132" class="val" style="font-size:5.6px;fill:#475569">Stream                   Len    CV   Skew    h2   Wrap%  Mrg%   adj_r</text>
+  <line x1="480" y1="138" x2="884" y2="138" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="480" y="148" width="404" height="24" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="164" class="val" style="font-size:5.5px;fill:#1e293b">MS408_Raw_ZL3b</text>
+  <text x="606" y="164" class="axis" style="font-size:5.5px;fill:#0f172a">5.08</text>
+  <text x="638" y="164" class="val" style="font-size:5.5px;fill:#1e293b">0.378</text>
+  <text x="676" y="164" class="axis" style="font-size:5.5px;fill:#0f172a">+0.53</text>
+  <text x="714" y="164" class="val" style="font-size:5.5px;fill:#1e293b">1.60</text>
+  <text x="750" y="164" class="axis" style="font-size:5.5px;fill:#0f172a">  2.1</text>
+  <text x="790" y="164" class="axis" style="font-size:5.5px;fill:#0f172a"> 6.4%</text>
+  <text x="836" y="164" class="val" style="font-size:5.5px;fill:#1e293b">+0.161</text>
+  <rect x="480" y="180" width="404" height="24" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="196" class="val" style="font-size:5.5px;fill:#1e293b">MS408_CommaFused_EVA</text>
+  <text x="606" y="196" class="axis" style="font-size:5.5px;fill:#0f172a">5.47</text>
+  <text x="638" y="196" class="val" style="font-size:5.5px;fill:#1e293b">0.367</text>
+  <text x="676" y="196" class="axis" style="font-size:5.5px;fill:#0f172a">+0.98</text>
+  <text x="714" y="196" class="val" style="font-size:5.5px;fill:#1e293b">1.64</text>
+  <text x="750" y="196" class="axis" style="font-size:5.5px;fill:#0f172a">  1.7</text>
+  <text x="790" y="196" class="axis" style="font-size:5.5px;fill:#0f172a"> 4.5%</text>
+  <text x="836" y="196" class="val" style="font-size:5.5px;fill:#1e293b">+0.129</text>
+  <rect x="480" y="212" width="404" height="24" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="228" class="val" style="font-size:5.5px;fill:#1e293b">MS408_CommaFused_Paleo</text>
+  <text x="606" y="228" class="axis" style="font-size:5.5px;fill:#0f172a">4.33</text>
+  <text x="638" y="228" class="val" style="font-size:5.5px;fill:#1e293b">0.394</text>
+  <text x="676" y="228" class="axis" style="font-size:5.5px;fill:#0f172a">+0.99</text>
+  <text x="714" y="228" class="val" style="font-size:5.5px;fill:#1e293b">1.96</text>
+  <text x="750" y="228" class="axis" style="font-size:5.5px;fill:#0f172a">  1.8</text>
+  <text x="790" y="228" class="axis" style="font-size:5.5px;fill:#0f172a"> 4.5%</text>
+  <text x="836" y="228" class="val" style="font-size:5.5px;fill:#1e293b">+0.158</text>
+  <rect x="480" y="244" width="404" height="24" rx="3" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="260" class="val" style="font-size:5.5px;fill:#059669">MS408_CommaFused_BPE35</text>
+  <text x="606" y="260" class="axis" style="font-size:5.5px;fill:#0f172a">2.64</text>
+  <text x="638" y="260" class="val" style="font-size:5.5px;fill:#059669">0.470</text>
+  <text x="676" y="260" class="axis" style="font-size:5.5px;fill:#0f172a">+1.41</text>
+  <text x="714" y="260" class="val" style="font-size:5.5px;fill:#059669">2.48</text>
+  <text x="750" y="260" class="axis" style="font-size:5.5px;fill:#0f172a">  8.5</text>
+  <text x="790" y="260" class="axis" style="font-size:5.5px;fill:#0f172a"> 4.5%</text>
+  <text x="836" y="260" class="val" style="font-size:5.5px;fill:#059669">+0.089</text>
+  <rect x="480" y="276" width="404" height="24" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="292" class="val" style="font-size:5.5px;fill:#1e293b">Normal_Latin_Celsus</text>
+  <text x="606" y="292" class="axis" style="font-size:5.5px;fill:#0f172a">5.57</text>
+  <text x="638" y="292" class="val" style="font-size:5.5px;fill:#1e293b">0.471</text>
+  <text x="676" y="292" class="axis" style="font-size:5.5px;fill:#0f172a">+0.64</text>
+  <text x="714" y="292" class="val" style="font-size:5.5px;fill:#1e293b">2.42</text>
+  <text x="750" y="292" class="axis" style="font-size:5.5px;fill:#0f172a"> 94.9</text>
+  <text x="790" y="292" class="axis" style="font-size:5.5px;fill:#0f172a"> 7.3%</text>
+  <text x="836" y="292" class="val" style="font-size:5.5px;fill:#1e293b">-0.029</text>
+  <rect x="480" y="308" width="404" height="24" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="324" class="val" style="font-size:5.5px;fill:#1e293b">Normal_Old_Italian</text>
+  <text x="606" y="324" class="axis" style="font-size:5.5px;fill:#0f172a">3.81</text>
+  <text x="638" y="324" class="val" style="font-size:5.5px;fill:#1e293b">0.587</text>
+  <text x="676" y="324" class="axis" style="font-size:5.5px;fill:#0f172a">+0.72</text>
+  <text x="714" y="324" class="val" style="font-size:5.5px;fill:#1e293b">2.31</text>
+  <text x="750" y="324" class="axis" style="font-size:5.5px;fill:#0f172a"> 93.7</text>
+  <text x="790" y="324" class="axis" style="font-size:5.5px;fill:#0f172a">16.2%</text>
+  <text x="836" y="324" class="val" style="font-size:5.5px;fill:#1e293b">-0.152</text>
+  <rect x="480" y="340" width="404" height="24" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="356" class="val" style="font-size:5.5px;fill:#1e293b">Abjad_Latin_Celsus</text>
+  <text x="606" y="356" class="axis" style="font-size:5.5px;fill:#0f172a">3.02</text>
+  <text x="638" y="356" class="val" style="font-size:5.5px;fill:#1e293b">0.529</text>
+  <text x="676" y="356" class="axis" style="font-size:5.5px;fill:#0f172a">+0.71</text>
+  <text x="714" y="356" class="val" style="font-size:5.5px;fill:#1e293b">2.45</text>
+  <text x="750" y="356" class="axis" style="font-size:5.5px;fill:#0f172a">118.5</text>
+  <text x="790" y="356" class="axis" style="font-size:5.5px;fill:#0f172a">10.8%</text>
+  <text x="836" y="356" class="val" style="font-size:5.5px;fill:#1e293b">-0.037</text>
+  <line x1="480" y1="388" x2="884" y2="388" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="408" class="val" style="font-size:5.9px;fill:#059669">Noise Removed vs. Genuine Properties Surviving Both Biases:</text>
+  <text x="482" y="424" class="axis" style="font-size:5.7px;fill:#0f172a">• Normalized (transcription bias): CV 0.470 (==Latin 0.471), h2 2.48b, Skew +1.41.</text>
+  <text x="482" y="440" class="axis" style="font-size:5.7px;fill:#dc2626">• Surviving (real): Line-wrap reset (8.5% vs 94-119%) &amp; adj_len_r (+0.089 vs -0.03).</text>
+  <text x="482" y="456" class="axis" style="font-size:5.7px;fill:#0f172a">• Unsolved: True glyph meanings &amp; underlying language/code remain open.</text>
+  <text x="482" y="472" class="axis" style="font-size:5.7px;fill:#64748b">0 unproven historical plaintext words claimed across all 697 experiments.</text>
+  <text x="28" y="498" class="note">v15.98.0 (Exp695-697): 71% of L1 excess &amp; 78% of Seam survive 100% `,` fusion + IT2a/FG2a; dual-debiased CV=0.470 &amp; h2=2.48b match Latin, while reset &amp; adj_r remain.</text>
+</svg>

@@ -572,6 +572,9 @@ def sync_paper_numbers() -> Path:
     r692 = load("exp692_bpe35_collapsed_glyph_abjad_latin_cipher_showdown.json")
     r693 = load("exp693_bare_to_bare_55pct_covariance_anatomy.json")
     r694 = load("exp694_gate20_seam_coupled_slot_workshop_validation.json")
+    r695 = load("exp695_comma_fusion_and_it2a_adj_len_r_survival_test.json")
+    r696 = load("exp696_dual_debiased_comma_fused_bpe35_rediagnosis.json")
+    r697 = load("exp697_narrow_comma_gap_scribe_vs_morpheme_boundary_atlas.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1311,6 +1314,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixNineTwoBpeAbjR}}{{{r692['summary']['ms408_bpe35_vs_abjad_r']:+.3f}}}",
         f"\\newcommand{{\\ExpSixNineThreeCommaOr}}{{{r693['narrow_comma_gap_test']['fisher_or']:.2f}}}",
         f"\\newcommand{{\\ExpSixNineFourSeamZ}}{{{r694['summary']['new_gate20_seam_z']:+.1f}}}",
+        f"\\newcommand{{\\ExpSixNineFiveFusedZ}}{{{r695['summary']['fused_lag1_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSixNineSixDualH}}{{{r696['summary']['fused_bpe35_h2']:.3f}}}",
+        f"\\newcommand{{\\ExpSixNineSevenSeamR}}{{{r697['cross_scribe_char_seam_replication']['Hand_1_vs_Hand_2']['spearman_r']:+.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

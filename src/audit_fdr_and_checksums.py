@@ -643,6 +643,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r692 = load("exp692_bpe35_collapsed_glyph_abjad_latin_cipher_showdown.json")
     r693 = load("exp693_bare_to_bare_55pct_covariance_anatomy.json")
     r694 = load("exp694_gate20_seam_coupled_slot_workshop_validation.json")
+    r695 = load("exp695_comma_fusion_and_it2a_adj_len_r_survival_test.json")
+    r696 = load("exp696_dual_debiased_comma_fused_bpe35_rediagnosis.json")
+    r697 = load("exp697_narrow_comma_gap_scribe_vs_morpheme_boundary_atlas.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1886,6 +1889,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp693_bare_to_bare_late_pos_mwu", "positive_claim", float(r693["basic_counts"]["pos_mwu_p"])),
         ("exp693_unaffixed_run_ge2_perm", "positive_claim", float(r693["unaffixed_run_clustering_200x"]["run_ge_2"]["perm_p"])),
         ("exp693_unaffixed_run_ge3_perm", "positive_claim", float(r693["unaffixed_run_clustering_200x"]["run_ge_3"]["perm_p"])),
+        ("exp695_comma_fused_all_lag1_spearman", "positive_claim", float(r695["streams"][1]["lag1_obs_p"])),
+        ("exp695_it2a_takahashi_lag1_spearman", "positive_claim", float(r695["streams"][4]["lag1_obs_p"])),
+        ("exp695_fg2a_friedman_lag1_spearman", "positive_claim", float(r695["streams"][5]["lag1_obs_p"])),
+        ("exp695_clear_dot_only_adj_len_spearman", "positive_claim", float(r695["clear_dot_only_pairs"]["p"])),
+        ("exp696_dual_debiased_bpe35_adj_len_spearman", "positive_claim", float(r696["profiles"][3]["adj_len_p"])),
+        ("exp697_h1_vs_h2_char_seam_comma_spearman", "positive_claim", float(r697["cross_scribe_char_seam_replication"]["Hand_1_vs_Hand_2"]["p"])),
+        ("exp697_it2a_all_comma_vs_cleardot_fusion_fisher", "positive_claim", max(float(r697["it2a_independent_fusion_verification"]["All_comma_vs_ClearDot_p"]), 1e-300)),
     ]
 
     def _assign_claim_family(tid: str) -> str:

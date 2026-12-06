@@ -1,5 +1,5 @@
 {
-  "version": "15.97.0",
+  "version": "15.98.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -882,6 +882,9 @@
     "exp691_toy_seam_lag1_z": 12.22,
     "exp692_bpe35_abjad_blind_r": 0.516,
     "exp693_bare_bare_comma_or": 28.35,
-    "exp694_gate20_seam_z": 28.4
+    "exp694_gate20_seam_z": 28.4,
+    "exp695_fused_lag1_z": 14.34,
+    "exp696_dual_debiased_h2": 2.484,
+    "exp697_h1_vs_h2_seam_r": 0.9079
   }
 }

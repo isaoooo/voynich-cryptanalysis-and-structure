@@ -311,6 +311,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (690, 692, "derived_from", "Breakthrough 1: Direct blind Odd->Even Top-18 symbol-transition QAP on BPE-35 & Paleo-L2 collapsed MS 408 falsifies 1:1 Abjad Latin cipher (MS408 BPE-35 r=+0.516 barely above within-word Shuffled NegCtrl +0.479 vs Cross-Author PosCtrls +0.797 77.8% & +0.951 94.4%)"),
     (689, 693, "derived_from", "Breakthrough 2: Anatomy of BARE->BARE pairs (55.2% of Gate-20 covariance, n=3572) uncovers a 28.35x narrow/uncertain comma `,` gap enrichment (31.99% vs Aff->Aff 1.63%, p<1e-300; top bigrams s aiin/or aiin/ar aiin/o l), plus 1.30x-1.78x unaffixed run clustering (z=+9.72)"),
     (691, 694, "synthesizes", "Breakthrough 3: Gate-20 constructive closure shows adding ONE Seam rule (Suf_i->Pref_{i+1}) to a zero-MS408-word slot generator lifts lag-1 adj_len z from +3.3 (Exp63) to +15.5 (Sm_z=+28.4, Wrap 1.5%)"),
+    (693, 695, "derived_from", "100% comma-fusion survival test across ZL3b-n, IT2a-n & FG2a-n: 20-29% of adj_len_r is comma over-splitting noise, yet 71.4% of lag-1 excess (z=+14.34) and 77.5% of Seam coupling (z=+17.85) survive on clear '.' spaces"),
+    (695, 696, "synthesizes", "Dual-debiased MS 408 (100% CommaFused + BPE-35) normalizes CV=0.470, h2=2.484b, Skew=+1.405, and k1000=4.55%, isolating ONLY line-break reset (8.5%) and positive adj_len_r (+0.0890) as surviving non-Latin phenomena"),
+    (693, 697, "derived_from", "Scribe vs character-seam anatomy of narrow comma gaps: cross-scribe seam propensity H1 vs H2 r=+0.9079 (p=1.3e-13) and 47.02% of ZL BARE,BARE pairs fused as single words in IT2a-n (OR=47.66 vs '.')"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

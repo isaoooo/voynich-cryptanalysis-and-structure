@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 694,
-  "n_edges": 1017,
+  "n_nodes": 697,
+  "n_edges": 1022,
   "status_counts": {
     "refuted": 40,
-    "supported": 561,
+    "supported": 564,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 827,
+    "derived_from": 831,
     "refutes": 15,
-    "synthesizes": 142,
+    "synthesizes": 143,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -23232,6 +23232,11 @@
           "exp_id": "Exp690",
           "exp_num": 690,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp696",
+          "exp_num": 696,
+          "relation": "derived_from"
         }
       ]
     },
@@ -23396,7 +23401,23 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp695",
+          "exp_num": 695,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp696",
+          "exp_num": 696,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp697",
+          "exp_num": 697,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp694",
@@ -23437,6 +23458,92 @@
           "exp_id": "Exp691",
           "exp_num": 691,
           "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp695",
+      "exp_num": 695,
+      "title": "Exp695: Comma-Fusion (100% `,` Fused) & Independent Transcription (IT2a-n / FG2a-n) Audit of adj_len_r & Seam Coupling",
+      "headline": "Exp695: Does Fusing All Narrow `,` Comma Gaps (and Independent IT2a-n / FG2a-n Transcriptions) Erase MS 408's Positive Adjacent Word-Length Correlation (adj_len_r = +0.170) & Seam Coupling?",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "figure": "Fig. 218",
+      "script": "src/exp695_comma_fusion_and_it2a_adj_len_r_survival_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp693",
+          "exp_num": 693,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp696",
+          "exp_num": 696,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp696",
+      "exp_num": 696,
+      "title": "Exp696: Dual-Debiased MS 408 Re-Diagnosis (100% Comma-Fused + BPE-35 / Paleo-L2 Collapse)",
+      "headline": "Exp696: Dual-Debiased MS 408 Re-Diagnosis — Removing BOTH Narrow Comma `,` Splits AND Multi-Stroke EVA Ligatures (BPE-35 & Paleo-L2) Simultaneously",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 218",
+      "script": "src/exp696_dual_debiased_comma_fused_bpe35_rediagnosis.py",
+      "parents": [
+        {
+          "exp_id": "Exp688",
+          "exp_num": 688,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp693",
+          "exp_num": 693,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp695",
+          "exp_num": 695,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp697",
+      "exp_num": 697,
+      "title": "Exp697: Scribe vs. Morpheme-Boundary Anatomy of Narrow Comma `,` Gaps Across 5 Scribes & Independent IT2a-n",
+      "headline": "Exp697: Scribe vs. Morpheme-Boundary Anatomy of Narrow Comma `,` Gaps Across All 5 Scribes and Independent Takahashi (IT2a-n) Transcription",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 218",
+      "script": "src/exp697_narrow_comma_gap_scribe_vs_morpheme_boundary_atlas.py",
+      "parents": [
+        {
+          "exp_id": "Exp693",
+          "exp_num": 693,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -32543,6 +32650,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp688",
+      "target": "Exp696",
+      "source_num": 688,
+      "target_num": 696,
+      "relation": "derived_from",
+      "note": "Cited in Exp696 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp689",
       "target": "Exp691",
       "source_num": 689,
@@ -32594,6 +32710,42 @@
       "target_num": 694,
       "relation": "synthesizes",
       "note": "Breakthrough 3: Gate-20 constructive closure shows adding ONE Seam rule (Suf_i->Pref_{i+1}) to a zero-MS408-word slot generator lifts lag-1 adj_len z from +3.3 (Exp63) to +15.5 (Sm_z=+28.4, Wrap 1.5%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp693",
+      "target": "Exp695",
+      "source_num": 693,
+      "target_num": 695,
+      "relation": "derived_from",
+      "note": "100% comma-fusion survival test across ZL3b-n, IT2a-n & FG2a-n: 20-29% of adj_len_r is comma over-splitting noise, yet 71.4% of lag-1 excess (z=+14.34) and 77.5% of Seam coupling (z=+17.85) survive on clear '.' spaces",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp693",
+      "target": "Exp696",
+      "source_num": 693,
+      "target_num": 696,
+      "relation": "derived_from",
+      "note": "Cited in Exp696 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp693",
+      "target": "Exp697",
+      "source_num": 693,
+      "target_num": 697,
+      "relation": "derived_from",
+      "note": "Scribe vs character-seam anatomy of narrow comma gaps: cross-scribe seam propensity H1 vs H2 r=+0.9079 (p=1.3e-13) and 47.02% of ZL BARE,BARE pairs fused as single words in IT2a-n (OR=47.66 vs '.')",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp695",
+      "target": "Exp696",
+      "source_num": 695,
+      "target_num": 696,
+      "relation": "synthesizes",
+      "note": "Dual-debiased MS 408 (100% CommaFused + BPE-35) normalizes CV=0.470, h2=2.484b, Skew=+1.405, and k1000=4.55%, isolating ONLY line-break reset (8.5%) and positive adj_len_r (+0.0890) as surviving non-Latin phenomena",
       "evidence_source": "curated"
     }
   ]

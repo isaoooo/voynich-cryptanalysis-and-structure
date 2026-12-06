@@ -19970,6 +19970,84 @@ def build_fig217_exp692_694(r692: dict, r693: dict, r694: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig218_exp695_697(r695: dict, r696: dict, r697: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 218: Comma-Fusion & Multi-Transcriber Survival (exp695), Dual-Debiased MS 408 (exp696) & Cross-Scribe Narrow Comma Atlas (exp697)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 218 — Comma-Fusion Survival (exp695), Dual-Debiased MS 408 (exp696) &amp; Cross-Scribe Comma Atlas (exp697)</text>')
+    lines.append('  <text x="28" y="53" class="note">Fusing 2,127 `,` gaps removes ~20-29% noise, yet 71% of L1 excess (z=+14.3) &amp; 78% of Seam (z=+17.9) survive across ZL/IT/FG; char-seam `,` replicates r=+0.80..+0.91.</text>')
+
+    # Panel A (Top-Left): Exp695 Comma-Fusion & Multi-Transcriber Survival
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp695: Lag-1 Adj-Len Survival After 100% Comma Fusion</text>')
+    for i, s in enumerate(r695["streams"]):
+        yc = 112 + i * 22
+        er = max(0.0, s["lag1_excess_r"])
+        bw = max(4.0, (er / 0.11) * 145.0)
+        col = "#dc2626" if "Raw" in s["stream"] else ("#059669" if "CommaFused_All" in s["stream"] else "#2563eb")
+        nm = s["stream"].replace("ZL3b_", "").replace("_Takahashi_EVA", " (IT)").replace("_Friedman_FSG", " (FG)")
+        lines.append(f'  <text x="158" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">{nm[:22]}</text>')
+        lines.append(f'  <rect x="163" y="{yc - 4}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{168 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px;fill:#0f172a">r={s["lag1_obs_r"]:+.3f} (exc={er:+.3f}, z={s["lag1_perm_z"]:+.1f})</text>')
+    lines.append('  <text x="40" y="256" class="val" style="font-size:5.7px;fill:#059669">71.4% excess (z=+14.3) &amp; 77.5% Seam (z=+17.9) survive 100% `,` fusion; clear `.` r=+0.135!</text>')
+
+    # Panel B (Bottom-Left): Exp697 Cross-Scribe Comma Seam Replication & IT2a Fusion
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp697: Narrow Comma `,` Gaps — Pen-Lift Seams (H1-H3 r=+0.80..+0.91)</text>')
+    it_r = r697["it2a_independent_fusion_verification"]["rates"]
+    rows_b = [
+        ("BARE,BARE -&gt; 1w in IT", it_r["BARE_comma_BARE"]["fused_pct"], "#dc2626"),
+        ("All `,` -&gt; 1w in IT", it_r["All_comma"]["fused_pct"], "#ea580c"),
+        ("Aff,Aff -&gt; 1w in IT", it_r["Aff_comma_Aff"]["fused_pct"], "#2563eb"),
+        ("Clear `.` -&gt; 1w in IT", it_r["All_clear_dot"]["fused_pct"], "#64748b"),
+    ]
+    for i, (lbl, pct, col) in enumerate(rows_b):
+        yc = 326 + i * 22
+        bw = max(3.0, (pct / 50.0) * 155.0)
+        lines.append(f'  <text x="158" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="163" y="{yc - 4}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{168 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:#0f172a">{pct:.2f}%</text>')
+    lines.append('  <line x1="38" y1="414" x2="440" y2="414" stroke="#cbd5e1" stroke-width="1"/>')
+    xs = r697["cross_scribe_char_seam_replication"]
+    lines.append(f'  <text x="40" y="432" class="val" style="font-size:5.7px;fill:#2563eb">Cross-Scribe Seam r: H1vH2={xs["Hand_1_vs_Hand_2"]["spearman_r"]:+.3f} | H2vH3={xs["Hand_2_vs_Hand_3"]["spearman_r"]:+.3f} | H1vH3={xs["Hand_1_vs_Hand_3"]["spearman_r"]:+.3f}</text>')
+    lines.append('  <text x="40" y="450" class="axis" style="font-size:5.6px;fill:#0f172a">Top `,` seams: o,r (52%), o,k (51%), o,l (44%), l,k (43%), o,d (36%), s,a (35%).</text>')
+    lines.append('  <text x="40" y="468" class="axis" style="font-size:5.6px;fill:#64748b">IT2a fuses 47.0% of ZL BARE,BARE vs 1.0% of clear `.` (OR=47.7, p&lt;1e-300).</text>')
+
+    # Panel C (Right): Exp696 Dual-Debiased MS 408 Re-Diagnosis Table
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp696: Dual-Debiased MS 408 (Comma-Fused + BPE-35)</text>')
+    lines.append('  <text x="482" y="109" class="axis" style="font-size:5.9px;fill:#64748b">Removing BOTH `,` splits and EVA multi-stroke units simultaneously:</text>')
+    lines.append('  <text x="482" y="132" class="val" style="font-size:5.6px;fill:#475569">Stream                   Len    CV   Skew    h2   Wrap%  Mrg%   adj_r</text>')
+    lines.append('  <line x1="480" y1="138" x2="884" y2="138" stroke="#cbd5e1" stroke-width="1"/>')
+    for i, p in enumerate(r696["profiles"]):
+        yc = 160 + i * 32
+        is_db = "BPE35" in p["stream"]
+        bg = "#ecfdf5" if is_db else ("#ffffff" if i % 2 == 0 else "#f1f5f9")
+        col = "#059669" if is_db else "#1e293b"
+        lines.append(f'  <rect x="480" y="{yc - 12}" width="404" height="24" rx="3" fill="{bg}" stroke="#e2e8f0" stroke-width="0.6"/>')
+        lines.append(f'  <text x="485" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{p["stream"][:22]}</text>')
+        lines.append(f'  <text x="606" y="{yc + 4}" class="axis" style="font-size:5.5px;fill:#0f172a">{p["mean_len"]:4.2f}</text>')
+        lines.append(f'  <text x="638" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{p["len_cv"]:5.3f}</text>')
+        lines.append(f'  <text x="676" y="{yc + 4}" class="axis" style="font-size:5.5px;fill:#0f172a">{p["len_skewness"]:+5.2f}</text>')
+        lines.append(f'  <text x="714" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{p["h2_bits"]:4.2f}</text>')
+        lines.append(f'  <text x="750" y="{yc + 4}" class="axis" style="font-size:5.5px;fill:#0f172a">{p["wrap_ret_pct"]:5.1f}</text>')
+        lines.append(f'  <text x="790" y="{yc + 4}" class="axis" style="font-size:5.5px;fill:#0f172a">{p["k1000_merge_pct"]:4.1f}%</text>')
+        lines.append(f'  <text x="836" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{p["adj_len_r"]:+.3f}</text>')
+
+    lines.append('  <line x1="480" y1="388" x2="884" y2="388" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="408" class="val" style="font-size:5.9px;fill:#059669">Noise Removed vs. Genuine Properties Surviving Both Biases:</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:5.7px;fill:#0f172a">• Normalized (transcription bias): CV 0.470 (==Latin 0.471), h2 2.48b, Skew +1.41.</text>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:5.7px;fill:#dc2626">• Surviving (real): Line-wrap reset (8.5% vs 94-119%) &amp; adj_len_r (+0.089 vs -0.03).</text>')
+    lines.append('  <text x="482" y="456" class="axis" style="font-size:5.7px;fill:#0f172a">• Unsolved: True glyph meanings &amp; underlying language/code remain open.</text>')
+    lines.append('  <text x="482" y="472" class="axis" style="font-size:5.7px;fill:#64748b">0 unproven historical plaintext words claimed across all 697 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.98.0 (Exp695-697): 71% of L1 excess &amp; 78% of Seam survive 100% `,` fusion + IT2a/FG2a; dual-debiased CV=0.470 &amp; h2=2.48b match Latin, while reset &amp; adj_r remain.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -20653,6 +20731,9 @@ def generate_figures() -> list[Path]:
     r692 = json.loads((RESULTS_DIR / "exp692_bpe35_collapsed_glyph_abjad_latin_cipher_showdown.json").read_text(encoding="utf-8"))
     r693 = json.loads((RESULTS_DIR / "exp693_bare_to_bare_55pct_covariance_anatomy.json").read_text(encoding="utf-8"))
     r694 = json.loads((RESULTS_DIR / "exp694_gate20_seam_coupled_slot_workshop_validation.json").read_text(encoding="utf-8"))
+    r695 = json.loads((RESULTS_DIR / "exp695_comma_fusion_and_it2a_adj_len_r_survival_test.json").read_text(encoding="utf-8"))
+    r696 = json.loads((RESULTS_DIR / "exp696_dual_debiased_comma_fused_bpe35_rediagnosis.json").read_text(encoding="utf-8"))
+    r697 = json.loads((RESULTS_DIR / "exp697_narrow_comma_gap_scribe_vs_morpheme_boundary_atlas.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -20872,6 +20953,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig215_exp686_688_adj_len_lag1_9mech_showdown_and_bpe_collapse.svg", build_fig215_exp686_688(r686, r687, r688)),
         (FIGURES_DIR / "fig216_exp689_691_690exp_milestone_seam_coupling_bpe35_abjad_and_toy_proof.svg", build_fig216_exp689_691(r689, r690, r691)),
         (FIGURES_DIR / "fig217_exp692_694_bpe35_abjad_falsified_bare_comma_28x_and_gate20.svg", build_fig217_exp692_694(r692, r693, r694)),
+        (FIGURES_DIR / "fig218_exp695_697_comma_fusion_dual_debiased_and_seam_atlas.svg", build_fig218_exp695_697(r695, r696, r697)),
     ]
     written = []
     for path, content in outputs:

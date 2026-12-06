@@ -1,0 +1,194 @@
+{
+  "experiment": "Exp697: Scribe vs. Morpheme-Boundary Anatomy of Narrow Comma `,` Gaps Across 5 Scribes & Independent IT2a-n",
+  "scribe_stratification": {
+    "chi2": 14.13,
+    "p": 0.006903,
+    "by_scribe": {
+      "Hand_1": {
+        "comma": 623,
+        "total": 7159,
+        "comma_pct": 8.7
+      },
+      "Hand_2": {
+        "comma": 639,
+        "total": 8341,
+        "comma_pct": 7.66
+      },
+      "Hand_3": {
+        "comma": 773,
+        "total": 9351,
+        "comma_pct": 8.27
+      },
+      "Hand_4": {
+        "comma": 14,
+        "total": 353,
+        "comma_pct": 3.97
+      },
+      "Hand_5": {
+        "comma": 47,
+        "total": 603,
+        "comma_pct": 7.79
+      }
+    }
+  },
+  "dialect_stratification": {
+    "fisher_or": 1.117,
+    "p": 0.02398,
+    "by_dialect": {
+      "A": {
+        "comma": 678,
+        "total": 7742,
+        "comma_pct": 8.76
+      },
+      "B": {
+        "comma": 1429,
+        "total": 18064,
+        "comma_pct": 7.91
+      }
+    }
+  },
+  "cross_scribe_char_seam_replication": {
+    "Hand_1_vs_Hand_2": {
+      "n_shared_seams": 34,
+      "spearman_r": 0.9079,
+      "p": 1.264e-13
+    },
+    "Hand_1_vs_Hand_3": {
+      "n_shared_seams": 44,
+      "spearman_r": 0.7956,
+      "p": 1.099e-10
+    },
+    "Hand_2_vs_Hand_3": {
+      "n_shared_seams": 43,
+      "spearman_r": 0.8551,
+      "p": 2.895e-13
+    }
+  },
+  "top12_comma_prone_char_seams": [
+    {
+      "seam": "o,r",
+      "comma": 46,
+      "total": 88,
+      "comma_pct": 52.3,
+      "or": 12.65,
+      "p": 3.476e-27
+    },
+    {
+      "seam": "o,k",
+      "comma": 50,
+      "total": 98,
+      "comma_pct": 51.0,
+      "or": 12.05,
+      "p": 8.889e-29
+    },
+    {
+      "seam": "o,l",
+      "comma": 80,
+      "total": 180,
+      "comma_pct": 44.4,
+      "or": 9.37,
+      "p": 1.354e-39
+    },
+    {
+      "seam": "l,k",
+      "comma": 129,
+      "total": 301,
+      "comma_pct": 42.9,
+      "or": 8.97,
+      "p": 5.627e-61
+    },
+    {
+      "seam": "o,d",
+      "comma": 34,
+      "total": 94,
+      "comma_pct": 36.2,
+      "or": 6.5,
+      "p": 2.274e-14
+    },
+    {
+      "seam": "s,a",
+      "comma": 82,
+      "total": 233,
+      "comma_pct": 35.2,
+      "or": 6.35,
+      "p": 1.067e-31
+    },
+    {
+      "seam": "l,a",
+      "comma": 43,
+      "total": 128,
+      "comma_pct": 33.6,
+      "or": 5.82,
+      "p": 1.999e-16
+    },
+    {
+      "seam": "o,s",
+      "comma": 19,
+      "total": 65,
+      "comma_pct": 29.2,
+      "or": 4.71,
+      "p": 5.701e-07
+    },
+    {
+      "seam": "r,a",
+      "comma": 217,
+      "total": 762,
+      "comma_pct": 28.5,
+      "or": 4.9,
+      "p": 6.631e-64
+    },
+    {
+      "seam": "o,c",
+      "comma": 28,
+      "total": 123,
+      "comma_pct": 22.8,
+      "or": 3.37,
+      "p": 4.659e-07
+    },
+    {
+      "seam": "l,y",
+      "comma": 20,
+      "total": 107,
+      "comma_pct": 18.7,
+      "or": 2.62,
+      "p": 0.0004656
+    },
+    {
+      "seam": "y,k",
+      "comma": 82,
+      "total": 451,
+      "comma_pct": 18.2,
+      "or": 2.58,
+      "p": 5.778e-12
+    }
+  ],
+  "it2a_independent_fusion_verification": {
+    "rates": {
+      "BARE_comma_BARE": {
+        "fused_in_IT": 449,
+        "total": 955,
+        "fused_pct": 47.02
+      },
+      "Aff_comma_Aff": {
+        "fused_in_IT": 19,
+        "total": 235,
+        "fused_pct": 8.09
+      },
+      "All_comma": {
+        "fused_in_IT": 695,
+        "total": 2124,
+        "fused_pct": 32.72
+      },
+      "All_clear_dot": {
+        "fused_in_IT": 243,
+        "total": 24056,
+        "fused_pct": 1.01
+      }
+    },
+    "BARE_comma_vs_Aff_comma_or": 10.09,
+    "BARE_comma_vs_Aff_comma_p": 1.989e-32,
+    "All_comma_vs_ClearDot_or": 47.66,
+    "All_comma_vs_ClearDot_p": 0.0
+  },
+  "historical_plaintext_words_claimed": 0
+}
