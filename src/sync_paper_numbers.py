@@ -671,6 +671,9 @@ def sync_paper_numbers() -> Path:
     r791 = load("exp791_currierA_vs_currierB_line0_header_parent_first_inversion.json")
     r792 = load("exp792_lev1_vs_lev2_recurrence_cliff_ms408_vs_latin.json")
     r793 = load("exp793_250fig_grand_milestone_hoax11_vs_ms408_10wall_showdown.json")
+    r794 = load("exp794_w4_folio_signature_core_parents_anatomy.json")
+    r795 = load("exp795_audit_of_15_crossfolio_s3_and_14_repeated_s2l2_stems.json")
+    r796 = load("exp796_demutated_r2_herbalA_folio_signature_vs_16d_visuals.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1509,6 +1512,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenNineOneHaOr}}{{{r791['CurA_HerbalA']['s2_vs_parent_line0_or']:.2f}}}",
         f"\\newcommand{{\\ExpSevenNineTwoCliff}}{{{r792['ms408']['l1_to_l2_wf_ratio']:.2f}}}",
         f"\\newcommand{{\\ExpSevenNineThreeHoaxEleven}}{{{r793['hoax11_pass_of_10']}}}",
+        f"\\newcommand{{\\ExpSevenNineFourSigZ}}{{{r794['within_section_top3_sig_match']['z_score']:+.2f}}}",
+        f"\\newcommand{{\\ExpSevenNineFiveSThreeRv}}{{{r795['cross_folio_s3']['same_leaf_rv']}}}",
+        f"\\newcommand{{\\ExpSevenNineSixFdr}}{{{r796['top15_x_16d_scan']['n_fdr_005']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

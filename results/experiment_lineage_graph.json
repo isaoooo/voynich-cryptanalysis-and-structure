@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 793,
-  "n_edges": 1155,
+  "n_nodes": 796,
+  "n_edges": 1159,
   "status_counts": {
     "refuted": 42,
-    "supported": 651,
+    "supported": 654,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 920,
+    "derived_from": 923,
     "refutes": 18,
-    "synthesizes": 178,
+    "synthesizes": 179,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -25126,6 +25126,11 @@
           "exp_id": "Exp748",
           "exp_num": 748,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp796",
+          "exp_num": 796,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -26175,6 +26180,11 @@
           "exp_id": "Exp781",
           "exp_num": 781,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp796",
+          "exp_num": 796,
+          "relation": "derived_from"
         }
       ]
     },
@@ -26686,7 +26696,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp795",
+          "exp_num": 795,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp793",
@@ -26707,6 +26723,86 @@
           "exp_id": "Exp790",
           "exp_num": 790,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp794",
+          "exp_num": 794,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp794",
+      "exp_num": 794,
+      "title": "Exp794_W4_Folio_Signature_Core_Parents_Anatomy",
+      "headline": "Exp794 (Solid 1): Dissecting MS 408's W4 Folio-Signature Core Parents Which Sections & Which Ranks 31..100 Stems Drive the 2.00x Top-1 Jump?",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 251",
+      "script": "src/exp794_w4_folio_signature_core_parents_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp793",
+          "exp_num": 793,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp795",
+      "exp_num": 795,
+      "title": "Exp795_Audit_of_15_CrossFolio_S3_and_14_Repeated_S2L2_Stems",
+      "headline": "Exp795 (Solid 2): Exhaustive Forensic Audit of the 15 Cross-Folio S3 (Lev>2) Stems & 14 Within-Folio Repeated S2_L2 (Lev==2) Stems",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 251",
+      "script": "src/exp795_audit_of_15_crossfolio_s3_and_14_repeated_s2l2_stems.py",
+      "parents": [
+        {
+          "exp_id": "Exp792",
+          "exp_num": 792,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp796",
+      "exp_num": 796,
+      "title": "Exp796_Demutated_r2_HerbalA_Folio_Signature_vs_16D_Visuals",
+      "headline": "Exp796 (Core Bet): De-Mutated (r=2) Herbal-A Folio-Signature Core Stems vs 16D Botanical Visual Features & Same-Leaf R/V Visual-Text Coupling",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 251",
+      "script": "src/exp796_demutated_r2_herbalA_folio_signature_vs_16d_visuals.py",
+      "parents": [
+        {
+          "exp_id": "Exp745",
+          "exp_num": 745,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp777",
+          "exp_num": 777,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -36569,6 +36665,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp745",
+      "target": "Exp796",
+      "source_num": 745,
+      "target_num": 796,
+      "relation": "synthesizes",
+      "note": "Even after r=2 de-mutation, Scribe-1 Herbal_A (n=87) shows 0/240 BH-FDR links to 16D visuals (Mantel perm p=0.915, R/V vis-vs-text p=0.399 NULL), proving Herbal_A R/V sharing is codicological/session continuity",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp746",
       "target": "Exp749",
       "source_num": 746,
@@ -36947,6 +37052,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp777",
+      "target": "Exp796",
+      "source_num": 777,
+      "target_num": 796,
+      "relation": "derived_from",
+      "note": "Cited in Exp796 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp778",
       "target": "Exp780",
       "source_num": 778,
@@ -37106,6 +37220,24 @@
       "target_num": 793,
       "relation": "synthesizes",
       "note": "250-Figure Grand Milestone Hoax11 vs MS 408 (5/10 vs 10/10): isolates W4 unique folio-core signatures (2.00x vs 1.02x) and physical W9 Herbal_A R/V (p=0.418) & W10 Zodiac Solar (r=-0.125) as the irreducible core",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp792",
+      "target": "Exp795",
+      "source_num": 792,
+      "target_num": 795,
+      "relation": "derived_from",
+      "note": "Exhaustive audit of 15 cross-folio S3 & 14 repeated S2_L2 stems: 0/15 Same-Leaf R/V, 0/15 Diagram Labels; mostly long Line-0 p-/t- headers (pchdair, psheol), not hidden botanical cribs",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp793",
+      "target": "Exp794",
+      "source_num": 793,
+      "target_num": 794,
+      "relation": "derived_from",
+      "note": "Dissects W4 folio-signature core parents: within-section Odd->Even Top-3 TF-IDF signatures persist at 22.0% vs 13.6% (+8.4pp, z=+3.26, p=0.0020), led by Stars (+26.3pp) & Herbal_A (+6.8pp)",
       "evidence_source": "curated"
     }
   ]

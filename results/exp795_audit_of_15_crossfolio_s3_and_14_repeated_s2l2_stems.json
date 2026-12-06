@@ -1,0 +1,413 @@
+{
+  "experiment": "Exp795_Audit_of_15_CrossFolio_S3_and_14_Repeated_S2L2_Stems",
+  "cross_folio_s3": {
+    "n_types": 15,
+    "same_leaf_rv": 0,
+    "adj_le2": 2,
+    "same_section": 6,
+    "obs_same_sec_pct": 40.0,
+    "exp_same_sec_pct": 31.8,
+    "in_diagram_labels": 0,
+    "items": [
+      {
+        "stem": "arodl",
+        "len": 5,
+        "folios": [
+          "f107r",
+          "f43v"
+        ],
+        "sections": [
+          "Stars",
+          "Herbal_B"
+        ],
+        "same_leaf_rv": false,
+        "same_section": false,
+        "min_folio_gap": 85,
+        "in_labels": 0
+      },
+      {
+        "stem": "arolke",
+        "len": 6,
+        "folios": [
+          "f108r",
+          "f80v"
+        ],
+        "sections": [
+          "Stars",
+          "Balneo"
+        ],
+        "same_leaf_rv": false,
+        "same_section": false,
+        "min_folio_gap": 133,
+        "in_labels": 0
+      },
+      {
+        "stem": "dan",
+        "len": 3,
+        "folios": [
+          "f32v",
+          "f42r"
+        ],
+        "sections": [
+          "Herbal_A",
+          "Herbal_A"
+        ],
+        "same_leaf_rv": false,
+        "same_section": true,
+        "min_folio_gap": 21,
+        "in_labels": 0
+      },
+      {
+        "stem": "eodair",
+        "len": 6,
+        "folios": [
+          "f103r",
+          "f105v"
+        ],
+        "sections": [
+          "Stars",
+          "Stars"
+        ],
+        "same_leaf_rv": false,
+        "same_section": true,
+        "min_folio_gap": 5,
+        "in_labels": 0
+      },
+      {
+        "stem": "eodsho",
+        "len": 6,
+        "folios": [
+          "f49v",
+          "f96r"
+        ],
+        "sections": [
+          "Herbal_A",
+          "Herbal_A"
+        ],
+        "same_leaf_rv": false,
+        "same_section": true,
+        "min_folio_gap": 69,
+        "in_labels": 0
+      },
+      {
+        "stem": "kolches",
+        "len": 7,
+        "folios": [
+          "f106v",
+          "f89r2"
+        ],
+        "sections": [
+          "Stars",
+          "Pharma"
+        ],
+        "same_leaf_rv": false,
+        "same_section": false,
+        "min_folio_gap": 150,
+        "in_labels": 0
+      },
+      {
+        "stem": "lcheckh",
+        "len": 7,
+        "folios": [
+          "f78v",
+          "f82r"
+        ],
+        "sections": [
+          "Balneo",
+          "Balneo"
+        ],
+        "same_leaf_rv": false,
+        "same_section": true,
+        "min_folio_gap": 9,
+        "in_labels": 0
+      },
+      {
+        "stem": "lshals",
+        "len": 6,
+        "folios": [
+          "f116r",
+          "f82v"
+        ],
+        "sections": [
+          "Stars",
+          "Balneo"
+        ],
+        "same_leaf_rv": false,
+        "same_section": false,
+        "min_folio_gap": 123,
+        "in_labels": 0
+      },
+      {
+        "stem": "olols",
+        "len": 5,
+        "folios": [
+          "f58r",
+          "f5r"
+        ],
+        "sections": [
+          "Stars",
+          "Herbal_A"
+        ],
+        "same_leaf_rv": false,
+        "same_section": false,
+        "min_folio_gap": 2,
+        "in_labels": 0
+      },
+      {
+        "stem": "pchdair",
+        "len": 7,
+        "folios": [
+          "f104r",
+          "f114v",
+          "f115v",
+          "f46r",
+          "f94v"
+        ],
+        "sections": [
+          "Stars",
+          "Stars",
+          "Stars",
+          "Herbal_B",
+          "Herbal_B"
+        ],
+        "same_leaf_rv": false,
+        "same_section": false,
+        "min_folio_gap": 2,
+        "in_labels": 0
+      },
+      {
+        "stem": "pcheodair",
+        "len": 9,
+        "folios": [
+          "f106r",
+          "f111v"
+        ],
+        "sections": [
+          "Stars",
+          "Stars"
+        ],
+        "same_leaf_rv": false,
+        "same_section": true,
+        "min_folio_gap": 9,
+        "in_labels": 0
+      },
+      {
+        "stem": "pdalsh",
+        "len": 6,
+        "folios": [
+          "f75r",
+          "f83r"
+        ],
+        "sections": [
+          "Balneo",
+          "Balneo"
+        ],
+        "same_leaf_rv": false,
+        "same_section": true,
+        "min_folio_gap": 17,
+        "in_labels": 0
+      },
+      {
+        "stem": "podaiir",
+        "len": 7,
+        "folios": [
+          "f36r",
+          "f58r"
+        ],
+        "sections": [
+          "Herbal_A",
+          "Stars"
+        ],
+        "same_leaf_rv": false,
+        "same_section": false,
+        "min_folio_gap": 47,
+        "in_labels": 0
+      },
+      {
+        "stem": "psheol",
+        "len": 6,
+        "folios": [
+          "f58r",
+          "f76v",
+          "f80v"
+        ],
+        "sections": [
+          "Stars",
+          "Balneo",
+          "Balneo"
+        ],
+        "same_leaf_rv": false,
+        "same_section": false,
+        "min_folio_gap": 10,
+        "in_labels": 0
+      },
+      {
+        "stem": "tsheod",
+        "len": 6,
+        "folios": [
+          "f114v",
+          "f50v"
+        ],
+        "sections": [
+          "Stars",
+          "Herbal_B"
+        ],
+        "same_leaf_rv": false,
+        "same_section": false,
+        "min_folio_gap": 88,
+        "in_labels": 0
+      }
+    ]
+  },
+  "within_folio_repeated_s2_l2": {
+    "n_instances": 14,
+    "same_line_d0": 0,
+    "adj_line_d1": 1,
+    "distant_d2plus": 13,
+    "local_d0_or_d1_pct": 7.1,
+    "items": [
+      {
+        "stem": "sheod",
+        "folio": "f104r",
+        "section": "Stars",
+        "line_indices": [
+          28,
+          35
+        ],
+        "min_line_dist": 7
+      },
+      {
+        "stem": "tshod",
+        "folio": "f106v",
+        "section": "Stars",
+        "line_indices": [
+          8,
+          21
+        ],
+        "min_line_dist": 13
+      },
+      {
+        "stem": "arsh",
+        "folio": "f106v",
+        "section": "Stars",
+        "line_indices": [
+          10,
+          13
+        ],
+        "min_line_dist": 3
+      },
+      {
+        "stem": "rar",
+        "folio": "f108v",
+        "section": "Stars",
+        "line_indices": [
+          4,
+          16
+        ],
+        "min_line_dist": 12
+      },
+      {
+        "stem": "pcheos",
+        "folio": "f114r",
+        "section": "Stars",
+        "line_indices": [
+          0,
+          34
+        ],
+        "min_line_dist": 34
+      },
+      {
+        "stem": "pchoct",
+        "folio": "f16v",
+        "section": "Herbal_A",
+        "line_indices": [
+          0,
+          6
+        ],
+        "min_line_dist": 6
+      },
+      {
+        "stem": "tal",
+        "folio": "f55v",
+        "section": "Herbal_B",
+        "line_indices": [
+          4,
+          7
+        ],
+        "min_line_dist": 3
+      },
+      {
+        "stem": "tal",
+        "folio": "f58r",
+        "section": "Stars",
+        "line_indices": [
+          4,
+          6,
+          31
+        ],
+        "min_line_dist": 2
+      },
+      {
+        "stem": "alols",
+        "folio": "f58r",
+        "section": "Stars",
+        "line_indices": [
+          32,
+          39
+        ],
+        "min_line_dist": 7
+      },
+      {
+        "stem": "lkesh",
+        "folio": "f78v",
+        "section": "Balneo",
+        "line_indices": [
+          13,
+          24
+        ],
+        "min_line_dist": 11
+      },
+      {
+        "stem": "arpch",
+        "folio": "f79r",
+        "section": "Balneo",
+        "line_indices": [
+          0,
+          20
+        ],
+        "min_line_dist": 20
+      },
+      {
+        "stem": "polsh",
+        "folio": "f80v",
+        "section": "Balneo",
+        "line_indices": [
+          6,
+          36
+        ],
+        "min_line_dist": 30
+      },
+      {
+        "stem": "lcheck",
+        "folio": "f82r",
+        "section": "Balneo",
+        "line_indices": [
+          1,
+          30
+        ],
+        "min_line_dist": 29
+      },
+      {
+        "stem": "solke",
+        "folio": "f83r",
+        "section": "Balneo",
+        "line_indices": [
+          19,
+          20,
+          47
+        ],
+        "min_line_dist": 1
+      }
+    ]
+  }
+}

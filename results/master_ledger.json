@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 793,
+  "n_experiments_indexed": 796,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Dissecting_MS408_W4_Folio_Signature_Core_Parents",
-      "title_ja": "疑問1：【堅実1・`Exp793` で無意味生成器 `Hoax11` が失敗した `W4`（`r=0->2` 逆還元で MS 408 だけ Top-1 葉特定率が `2.00倍` へ倍増 vs `Hoax11` `1.02倍`）を駆動しているのは、具体的にどの章のどの `Ranks 31..100` 親語幹か？・W2/W4】奇数・偶数行の両方で支配的に反復する「葉固有の代表親語幹（1〜3語）」の存在と章別寄与を特定する。（W2/W4）",
-      "why_new_ja": "無意味な章一様サンプリングでは再現できない「ページ固有コア署名」の正体を直接解剖できる。"
+      "id": "Q1_Zodiac_12Month_Exact_Medieval_Astronomical_and_Galenic_Curve",
+      "title_ja": "疑問1：【堅実1・層2/4・方針A】黄道 `@Lz` の2つの生存ダイヤル（`V:a/V:e` と `-edy/-ey`）は、真の太陽赤緯・北緯45度/50度の日照時間・ユリウス暦月日数・中世ガレノス四気質（温湿/温乾/冷乾/冷湿）のどの実在体系と最も厳密に一致するか？（W3）",
+      "why_new_ja": "無意味モデルが破れない唯一の明確な図版ロック `W10` が、天文学的スカラーか中世医学の季節気質表かを直接特定できる。"
     },
     {
-      "id": "Q2_Audit_of_15_CrossFolio_S3_and_14_Repeated_S2L2_Stems",
-      "title_ja": "疑問2：【堅実2・`Exp792` で MS 408 の `S3 (Lev>2)` 葉内反復が `0/560 (0.00%)` と完全ゼロだった一方、ごく少数だけ葉横断反復する `15` 語の `S3` 語幹（`2.8%`）と葉内反復する `14` 語の `S2_L2` 語幹は、同一葉表裏（`R/V`）・共役二葉・特定図版に偏る特別なアンカーか、偶然の衝突か？・W3/W4】全29例の所在・葉間距離・挿絵セクションを網羅監査する。（W3/W4）",
-      "why_new_ja": "変異エンジンから外れた希少反復語の中に、隠れた固有名詞・技術アンカーが潜んでいないか最終確認できる。"
+      "id": "Q2_Stars_W4_Signature_Folios_vs_Zodiac_Solar_Dial_and_Marginal_Stars",
+      "title_ja": "疑問2：【堅実2・層2/4・方針A】`Exp794` で最強の葉固有署名（`+26.3pp`）を示した星付きレシピ章（`f103r`〜`f116r`・25葉）の `V:a/V:e` 分布と上位代表親語幹は、黄道12ヶ月の季節ダイヤル（`Exp760` で `r=+0.757` 転移）や余白の星印数・段落構造と連動しているか？（W3）",
+      "why_new_ja": "`W4`（星付きの葉固有署名）と `W10`（黄道太陽ダイヤル）を直接接続し、星付きレシピ群が季節・体液カテゴリで分類されているかを検証できる。"
     },
     {
-      "id": "Q3_Demutated_r2_HerbalA_Folio_Signature_vs_16D_Botanical_Visuals",
-      "title_ja": "疑問3：【本丸・`Exp777` の `r=2` 脱変異（盲検葉特定率を `2.00倍` に引き上げたノイズ除去済み語幹流）を薬草Aの85葉に適用した場合、生の2D軸では帰無（`Exp745`）だった「薬草Aの葉固有コア署名」と16次元植物挿絵特徴の間に隠れた連動が現れるか、それとも薬草Aの `R/V` 共有は純粋に書誌・テキスト内連続性か？・W3/W4】層2〜4の残余核である薬草Aに対して脱変異後の直接視覚照合を仕掛ける。（W3/W4）",
-      "why_new_ja": "局所変異ノイズを剥がしたクリーンな葉署名で16D植物視覚を再スキャンし、層2〜4の隠れた信号の有無を直接検証できる。"
+      "id": "Q3_15th_Century_PenAndPaper_Instrument_Showdown_Volvelle_vs_Table_vs_Shorthand",
+      "title_ja": "疑問3：【本丸・層3/4・方針B】「約100親語幹＋語端DAG1文字変異（`+e/+o/+l/+d`）＋`L1→L2` 急落（`S3=0/560`）＋黄道 `V:a/V:e` 季節切替」という MS 408 の構造を、15世紀の人間が紙とペンで実行可能な実在道具3種（①`f57v` 型同心回転円盤ボルベル、②15世紀アルベルティ/トリテミウス式多表列グリッド、③中世速記・語根修飾グリッド）のどれが最も忠実に再現できるか？（W1/W2/W4）",
+      "why_new_ja": "Hoax調整を終了し、15世紀の歴史的実在メカニズム（紙とペンで実行可能な道具）の特定へ直接踏み込む。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -22569,6 +22569,74 @@
           "test_id": "exp793_hoax11_herbalA_rv_jacc_null",
           "role": "null_control",
           "raw_p": 0.4179,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 794,
+      "exp_id": "Exp794",
+      "script": "src/exp794_w4_folio_signature_core_parents_anatomy.py",
+      "result_json": "results/exp794_w4_folio_signature_core_parents_anatomy.json",
+      "figure": "Fig. 251",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp794_W4_Folio_Signature_Core_Parents_Anatomy",
+      "headline": "Exp794 (Solid 1): Dissecting MS 408's W4 Folio-Signature Core Parents Which Sections & Which Ranks 31..100 Stems Drive the 2.00x Top-1 Jump?",
+      "fdr_tests": [
+        {
+          "test_id": "exp794_ms408_within_sec_top3_sig_perm",
+          "role": "positive_claim",
+          "raw_p": 0.002,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 795,
+      "exp_id": "Exp795",
+      "script": "src/exp795_audit_of_15_crossfolio_s3_and_14_repeated_s2l2_stems.py",
+      "result_json": "results/exp795_audit_of_15_crossfolio_s3_and_14_repeated_s2l2_stems.json",
+      "figure": "Fig. 251",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp795_Audit_of_15_CrossFolio_S3_and_14_Repeated_S2L2_Stems",
+      "headline": "Exp795 (Solid 2): Exhaustive Forensic Audit of the 15 Cross-Folio S3 (Lev>2) Stems & 14 Within-Folio Repeated S2_L2 (Lev==2) Stems",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 796,
+      "exp_id": "Exp796",
+      "script": "src/exp796_demutated_r2_herbalA_folio_signature_vs_16d_visuals.py",
+      "result_json": "results/exp796_demutated_r2_herbalA_folio_signature_vs_16d_visuals.json",
+      "figure": "Fig. 251",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp796_Demutated_r2_HerbalA_Folio_Signature_vs_16D_Visuals",
+      "headline": "Exp796 (Core Bet): De-Mutated (r=2) Herbal-A Folio-Signature Core Stems vs 16D Botanical Visual Features & Same-Leaf R/V Visual-Text Coupling",
+      "fdr_tests": [
+        {
+          "test_id": "exp796_demut_r2_herbalA_mantel_null",
+          "role": "null_control",
+          "raw_p": 0.9151,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp796_demut_r2_herbalA_rv_vis_txt_null",
+          "role": "null_control",
+          "raw_p": 0.3987,
           "survives_fdr_005": false
         }
       ]

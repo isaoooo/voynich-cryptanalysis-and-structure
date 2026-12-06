@@ -1,0 +1,64 @@
+{
+  "experiment": "Exp796_Demutated_r2_HerbalA_Folio_Signature_vs_16D_Visuals",
+  "n_folios": 87,
+  "mantel_16d_vs_core_cos": {
+    "raw_partial_r": -0.0168,
+    "raw_partial_p": 0.3032,
+    "demut_r2_partial_r": -0.0162,
+    "demut_r2_partial_p": 0.3216,
+    "demut_r2_node_perm_r": -0.0207,
+    "demut_r2_node_perm_p": 0.9151
+  },
+  "top15_x_16d_scan": {
+    "n_tests": 240,
+    "n_fdr_005": 0,
+    "min_q_fdr": 0.1251,
+    "top5": [
+      {
+        "stem": "ckhe",
+        "feature": "canopy_blossom_color_pct",
+        "partial_r": -0.3589,
+        "p": 0.0006410239896448308,
+        "q_fdr": 0.1251,
+        "sig_fdr_005": false
+      },
+      {
+        "stem": "sch",
+        "feature": "pigment_hue_entropy_bits",
+        "partial_r": -0.3456,
+        "p": 0.0010422733895171996,
+        "q_fdr": 0.1251,
+        "sig_fdr_005": false
+      },
+      {
+        "stem": "ckhe",
+        "feature": "top_canopy_paint_pct",
+        "partial_r": -0.3201,
+        "p": 0.0025061498228252863,
+        "q_fdr": 0.1457,
+        "sig_fdr_005": false
+      },
+      {
+        "stem": "oke",
+        "feature": "pigment_hue_entropy_bits",
+        "partial_r": -0.3156,
+        "p": 0.002905346355517134,
+        "q_fdr": 0.1457,
+        "sig_fdr_005": false
+      },
+      {
+        "stem": "tcho",
+        "feature": "dark_root_umber_pct",
+        "partial_r": -0.3142,
+        "p": 0.0030350348867436133,
+        "q_fdr": 0.1457,
+        "sig_fdr_005": false
+      }
+    ]
+  },
+  "same_leaf_rv_visual_vs_text": {
+    "n_leaves": 43,
+    "spearman_r": -0.132,
+    "p": 0.3987
+  }
+}

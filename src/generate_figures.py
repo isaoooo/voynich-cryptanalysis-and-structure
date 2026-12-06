@@ -22538,6 +22538,86 @@ def build_fig250_exp791_793(r791: dict, r792: dict, r793: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig251_exp794_796(r794: dict, r795: dict, r796: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 251: W4 Folio-Signature Core Parents (Exp794), Audit of 15 Cross-Folio S3 & 14 S2_L2 Repeats (Exp795) & De-Mutated Herbal-A vs 16D Visuals Null (Exp796)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 251 — W4 Folio Signatures (Exp794), 15 S3 / 14 S2_L2 Audit (Exp795) &amp; De-Mutated Herbal-A vs 16D Null (Exp796)</text>')
+    lines.append('  <text x="28" y="53" class="note">Within-section Top-3 signatures hit +8.4pp (p=0.002, Stars +26.3pp); 15 S3 repeats = 0/15 R/V &amp; 0/15 labels; De-mutated Herbal-A vs 16D = 0/240 NULL.</text>')
+
+    # Panel A (Top-Left): Exp794 Within-Section Odd->Even Top-3 Signature Parent Match
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp794: W4 Within-Section Odd-&gt;Even Top-3 Signatures</text>')
+    ax0 = 136.0
+    sig_sec = r794["within_section_top3_sig_match"]["by_section"]
+    for idx, sec in enumerate(("Stars", "Herbal_A", "Pharma", "Balneo", "Herbal_B")):
+        v = sig_sec[sec]
+        yc = 114 + idx * 26
+        bw = min(max((v["obs_pct"] / 52.0) * 105.0, 8.0), 105.0)
+        col = "#059669" if v["excess_pp"] >= 5.0 else "#94a3b8"
+        txt = f"Obs {v['obs_pct']:4.1f}% vs Null {v['null_pct']:4.1f}% ({v['excess_pp']:+5.1f}pp)"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(sec)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+    sm = r794["within_section_top3_sig_match"]
+    lines.append(f'  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">ALL MS408: {sm["obs_pct"]:.1f}% vs {sm["null_pct"]:.1f}% (z={sm["z_score"]:+.2f}, p={sm["perm_p"]:.4f}); 4/15 top stems in labels.</text>')
+
+    # Panel B (Bottom-Left): Exp795 Audit of 15 Cross-Folio S3 & 14 Repeated S2_L2
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp795: Audit of 15 Cross-Folio S3 &amp; 14 S2_L2 Repeats</text>')
+    bx0 = 160.0
+    cs3 = r795["cross_folio_s3"]
+    rl2 = r795["within_folio_repeated_s2_l2"]
+    b_rows = [
+        ("S3 Same-Leaf R/V", 0.0, f"{cs3['same_leaf_rv']}/{cs3['n_types']} (0.0% — ZERO R/V plant-name anchors)", "#dc2626"),
+        ("S3 In Labels", 0.0, f"{cs3['in_diagram_labels']}/{cs3['n_types']} (0.0% — ZERO diagram label anchors)", "#dc2626"),
+        ("S3 Same-Section", cs3["obs_same_sec_pct"], f"{cs3['same_section']}/{cs3['n_types']} ({cs3['obs_same_sec_pct']:.1f}% vs {cs3['exp_same_sec_pct']:.1f}% rand)", "#94a3b8"),
+        ("S2_L2 Distant d>=2", 100.0 * rl2["distant_d2plus"] / max(rl2["n_instances"], 1), f"{rl2['distant_d2plus']}/{rl2['n_instances']} distant lines (p/t headers: pchdair, psheol)", "#0284c7"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 100.0) * 85.0, 5.0), 85.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#64748b">The 15 cross-folio S3 stems are mostly long p-/t- headers, not botanical cribs.</text>')
+
+    # Panel C (Right): Exp796 De-Mutated (r=2) Herbal-A vs 16D Botanical Visuals (Clean Null)
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append(f'  <text x="482" y="90" class="subtitle">C. Exp796: De-Mutated r=2 Herbal-A (n={r796["n_folios"]}) vs 16D Visuals</text>')
+    m96 = r796["mantel_16d_vs_core_cos"]
+    t96 = r796["top15_x_16d_scan"]
+    rv96 = r796["same_leaf_rv_visual_vs_text"]
+    cx0 = 606.0
+    c_rows = [
+        ("Mantel Raw r0", abs(m96["raw_partial_r"]) * 100.0, f"partial r={m96['raw_partial_r']:+.4f} (p={m96['raw_partial_p']:.3f} NULL)", "#94a3b8"),
+        ("Mantel DeMut r2", abs(m96["demut_r2_partial_r"]) * 100.0, f"partial r={m96['demut_r2_partial_r']:+.4f} (perm p={m96['demut_r2_node_perm_p']:.3f} NULL)", "#dc2626"),
+        ("Top15 x 16D FDR", 0.0, f"{t96['n_fdr_005']}/{t96['n_tests']} BH-FDR &lt; 0.05 (min q={t96['min_q_fdr']:.3f} NULL)", "#dc2626"),
+        ("R/V Vis vs Text", abs(rv96["spearman_r"]) * 100.0, f"n={rv96['n_leaves']} leaves: r={rv96['spearman_r']:+.4f} (p={rv96['p']:.3f} NULL)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 118 + idx * 38
+        bw = min(max((rv / 30.0) * 75.0, 6.0), 75.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="290" x2="882" y2="290" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="318" class="subtitle" style="font-size:8.6px">Layer 2 / Layer 4 Strategic Pivot Verdict:</text>')
+    lines.append('  <text x="482" y="344" class="val" style="font-size:7.1px;fill:#dc2626">• Herbal_A R/V sharing (W9) is codicological/session continuity,</text>')
+    lines.append('  <text x="482" y="362" class="axis" style="font-size:7.1px;fill:#1e293b">  NOT botanical drawing similarity (0/240 FDR, R/V p=0.399).</text>')
+    lines.append('  <text x="482" y="384" class="val" style="font-size:7.1px;fill:#059669">• Real folio-specific cores concentrate in Stars (+26.3pp, W4)</text>')
+    lines.append('  <text x="482" y="402" class="axis" style="font-size:7.1px;fill:#1e293b">  and Zodiac 12-month solar declination (W10, r=+0.837).</text>')
+    lines.append('  <text x="482" y="424" class="val" style="font-size:7.1px;fill:#0284c7">• Next (Exp797+): Direct medieval knowledge (Track A) &amp;</text>')
+    lines.append('  <text x="482" y="442" class="axis" style="font-size:7.1px;fill:#1e293b">  15c pen-and-paper mechanism tests (Track B); Hoax series retired.</text>')
+    lines.append('  <text x="482" y="464" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 796 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.131.0 (Exp794-796): Stars W4 +26.3pp (p=0.002); S3 0/15 R/V &amp; labels; De-mutated Herbal-A vs 16D visuals 0/240 NULL.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23320,6 +23400,9 @@ def generate_figures() -> list[Path]:
     r791 = json.loads((RESULTS_DIR / "exp791_currierA_vs_currierB_line0_header_parent_first_inversion.json").read_text(encoding="utf-8"))
     r792 = json.loads((RESULTS_DIR / "exp792_lev1_vs_lev2_recurrence_cliff_ms408_vs_latin.json").read_text(encoding="utf-8"))
     r793 = json.loads((RESULTS_DIR / "exp793_250fig_grand_milestone_hoax11_vs_ms408_10wall_showdown.json").read_text(encoding="utf-8"))
+    r794 = json.loads((RESULTS_DIR / "exp794_w4_folio_signature_core_parents_anatomy.json").read_text(encoding="utf-8"))
+    r795 = json.loads((RESULTS_DIR / "exp795_audit_of_15_crossfolio_s3_and_14_repeated_s2l2_stems.json").read_text(encoding="utf-8"))
+    r796 = json.loads((RESULTS_DIR / "exp796_demutated_r2_herbalA_folio_signature_vs_16d_visuals.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -23572,6 +23655,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig248_exp785_787_785exp_milestone_branching_balneo_and_hoax9.svg", build_fig248_exp785_787(r785, r786, r787)),
         (FIGURES_DIR / "fig249_exp788_790_790exp_milestone_hapax_curAB_and_hoax10.svg", build_fig249_exp788_790(r788, r789, r790)),
         (FIGURES_DIR / "fig250_exp791_793_250fig_grand_milestone_line0_cliff_and_hoax11.svg", build_fig250_exp791_793(r791, r792, r793)),
+        (FIGURES_DIR / "fig251_exp794_796_w4_signatures_s3_audit_and_demut_visual_null.svg", build_fig251_exp794_796(r794, r795, r796)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,172 @@
+{
+  "experiment": "Exp794_W4_Folio_Signature_Core_Parents_Anatomy",
+  "section_top1_r0_vs_r2": {
+    "Herbal_A": {
+      "n": 95,
+      "r0_hits": 1,
+      "r2_hits": 2
+    },
+    "Herbal_B": {
+      "n": 33,
+      "r0_hits": 1,
+      "r2_hits": 1
+    },
+    "Balneo": {
+      "n": 19,
+      "r0_hits": 1,
+      "r2_hits": 3
+    },
+    "Pharma": {
+      "n": 16,
+      "r0_hits": 0,
+      "r2_hits": 1
+    },
+    "Stars": {
+      "n": 25,
+      "r0_hits": 2,
+      "r2_hits": 4
+    }
+  },
+  "within_section_top3_sig_match": {
+    "obs_pct": 22.0,
+    "null_pct": 13.6,
+    "excess_pp": 8.4,
+    "z_score": 3.26,
+    "perm_p": 0.002,
+    "by_section": {
+      "Pharma": {
+        "obs_pct": 18.8,
+        "null_pct": 15.6,
+        "excess_pp": 3.2
+      },
+      "Stars": {
+        "obs_pct": 48.0,
+        "null_pct": 21.7,
+        "excess_pp": 26.3
+      },
+      "Herbal_A": {
+        "obs_pct": 13.7,
+        "null_pct": 6.9,
+        "excess_pp": 6.8
+      },
+      "Herbal_B": {
+        "obs_pct": 3.0,
+        "null_pct": 6.6,
+        "excess_pp": -3.5
+      },
+      "Balneo": {
+        "obs_pct": 21.1,
+        "null_pct": 19.8,
+        "excess_pp": 1.2
+      }
+    }
+  },
+  "top15_signature_parents": [
+    {
+      "stem": "ched",
+      "oe_sig_folios": 5,
+      "dom_section": "Stars",
+      "total_prose_cnt": 29,
+      "in_diagram_labels_cnt": 0
+    },
+    {
+      "stem": "lkch",
+      "oe_sig_folios": 3,
+      "dom_section": "Stars",
+      "total_prose_cnt": 36,
+      "in_diagram_labels_cnt": 0
+    },
+    {
+      "stem": "pched",
+      "oe_sig_folios": 2,
+      "dom_section": "Stars",
+      "total_prose_cnt": 33,
+      "in_diagram_labels_cnt": 0
+    },
+    {
+      "stem": "ksh",
+      "oe_sig_folios": 2,
+      "dom_section": "Stars",
+      "total_prose_cnt": 25,
+      "in_diagram_labels_cnt": 0
+    },
+    {
+      "stem": "oct",
+      "oe_sig_folios": 2,
+      "dom_section": "Herbal_A",
+      "total_prose_cnt": 27,
+      "in_diagram_labels_cnt": 0
+    },
+    {
+      "stem": "eol",
+      "oe_sig_folios": 2,
+      "dom_section": "Herbal_A",
+      "total_prose_cnt": 13,
+      "in_diagram_labels_cnt": 4
+    },
+    {
+      "stem": "als",
+      "oe_sig_folios": 2,
+      "dom_section": "Herbal_A",
+      "total_prose_cnt": 23,
+      "in_diagram_labels_cnt": 5
+    },
+    {
+      "stem": "ckhe",
+      "oe_sig_folios": 2,
+      "dom_section": "Herbal_A",
+      "total_prose_cnt": 35,
+      "in_diagram_labels_cnt": 0
+    },
+    {
+      "stem": "chod",
+      "oe_sig_folios": 2,
+      "dom_section": "Herbal_A",
+      "total_prose_cnt": 19,
+      "in_diagram_labels_cnt": 0
+    },
+    {
+      "stem": "ockh",
+      "oe_sig_folios": 1,
+      "dom_section": "Pharma",
+      "total_prose_cnt": 15,
+      "in_diagram_labels_cnt": 1
+    },
+    {
+      "stem": "eke",
+      "oe_sig_folios": 1,
+      "dom_section": "Pharma",
+      "total_prose_cnt": 20,
+      "in_diagram_labels_cnt": 0
+    },
+    {
+      "stem": "qok",
+      "oe_sig_folios": 1,
+      "dom_section": "Stars",
+      "total_prose_cnt": 18,
+      "in_diagram_labels_cnt": 0
+    },
+    {
+      "stem": "cheo",
+      "oe_sig_folios": 1,
+      "dom_section": "Stars",
+      "total_prose_cnt": 29,
+      "in_diagram_labels_cnt": 1
+    },
+    {
+      "stem": "chl",
+      "oe_sig_folios": 1,
+      "dom_section": "Herbal_A",
+      "total_prose_cnt": 30,
+      "in_diagram_labels_cnt": 0
+    },
+    {
+      "stem": "otc",
+      "oe_sig_folios": 1,
+      "dom_section": "Herbal_A",
+      "total_prose_cnt": 15,
+      "in_diagram_labels_cnt": 0
+    }
+  ],
+  "top15_in_diagram_labels": 4
+}

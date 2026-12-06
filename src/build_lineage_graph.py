@@ -413,6 +413,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (789, 791, "derived_from", "Herbal_A front-loads S2 variants on Paragraph Line-0 (23.2% vs Parent 16.8%, OR=1.50, Fisher p=0.0142) while Currier B Line-0 is neutral (p=0.139); removing Line-0 flips Herbal_A Parent-First -1.54pp->+2.29pp"),
     (790, 792, "derived_from", "4-tier recurrence cliff: MS 408 drops 3.42x from S2_L1 (4.10%) to S2_L2 (1.20%, OR=3.52, p=1.16e-6) and hits 0/560 (0.00%) within-folio S3 repeats vs length-matched Abjad Latin 1.23x drop & 6.36% (153/2404) S3 repeats"),
     (790, 793, "synthesizes", "250-Figure Grand Milestone Hoax11 vs MS 408 (5/10 vs 10/10): isolates W4 unique folio-core signatures (2.00x vs 1.02x) and physical W9 Herbal_A R/V (p=0.418) & W10 Zodiac Solar (r=-0.125) as the irreducible core"),
+    (793, 794, "derived_from", "Dissects W4 folio-signature core parents: within-section Odd->Even Top-3 TF-IDF signatures persist at 22.0% vs 13.6% (+8.4pp, z=+3.26, p=0.0020), led by Stars (+26.3pp) & Herbal_A (+6.8pp)"),
+    (792, 795, "derived_from", "Exhaustive audit of 15 cross-folio S3 & 14 repeated S2_L2 stems: 0/15 Same-Leaf R/V, 0/15 Diagram Labels; mostly long Line-0 p-/t- headers (pchdair, psheol), not hidden botanical cribs"),
+    (745, 796, "synthesizes", "Even after r=2 de-mutation, Scribe-1 Herbal_A (n=87) shows 0/240 BH-FDR links to 16D visuals (Mantel perm p=0.915, R/V vis-vs-text p=0.399 NULL), proving Herbal_A R/V sharing is codicological/session continuity"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
