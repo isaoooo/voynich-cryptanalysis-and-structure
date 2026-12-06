@@ -626,6 +626,9 @@ from exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown 
 from exp608_unified_qo_blocker_audit_inline_vs_crossline import run_exp608
 from exp609_verso_vs_recto_q1_top_and_q5_bottom_seesaw_redistribution_test import run_exp609
 from exp610_external_pure_antisymmetric_directed_flow_qap_showdown import run_exp610
+from exp611_ms408_low_antisymmetry_36pct_root_cause_dissection import run_exp611
+from exp612_qo_post_context_and_line_final_m_clause_boundary_anatomy import run_exp612
+from exp613_external_12corpora_genre_and_cipher_antisymmetry_showdown import run_exp613
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -635,7 +638,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.69.0 — 610 Experiments, 189 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.70.0 — 613 Experiments, 190 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1263,6 +1266,9 @@ def main():
     r608 = run_exp608()
     r609 = run_exp609()
     r610 = run_exp610()
+    r611 = run_exp611()
+    r612 = run_exp612()
+    r613 = run_exp613()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2078,6 +2084,9 @@ def main():
             "exp608_odd_even_26trigger_qo_r": r608["blind_odd_vs_even_trigger_profile_replication"]["spearman_r"],
             "exp609_curA_qo_paired_q5_p": r609["analyses"][3]["all_paired_leaves"]["Q5_bottom20_pct"]["wilcoxon_p"],
             "exp610_ms408_antisym_var_pct": r610["antisymmetric_variance_pct_of_M"]["MS408_Currier_B"],
+            "exp611_ms408_vs_celsus_boot_z": r611["token_matched_200x_bootstrap_vs_ms408"]["Latin_Celsus"]["ms408_z_vs_corpus"],
+            "exp612_post_m_w1_edy_p": r612["line_final_m_anatomy"]["next_line_W1_after_m"][-1]["fisher_p"],
+            "exp613_apicius_rank1_dist": r613["closest_external_ranking"][0]["dist_to_ms408_2d"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,0 +1,267 @@
+{
+  "experiment": "Exp612: Complete Currier-B Clause-Boundary Architecture (`W_{qo+1}` Right Context + Line-Final `-m` Internal & Cross-Line `W_0/W_1` Anatomy)",
+  "post_qo_W_plus_1_full": [
+    {
+      "cat": "S:edy",
+      "n_after_qo": 629,
+      "pct_after_qo": 15.47,
+      "pct_bg": 11.07,
+      "fisher_or": 1.47,
+      "log2_or": 0.484,
+      "fisher_p": 2.157e-14
+    },
+    {
+      "cat": "P:qo",
+      "n_after_qo": 806,
+      "pct_after_qo": 19.83,
+      "pct_bg": 15.59,
+      "fisher_or": 1.339,
+      "log2_or": 0.347,
+      "fisher_p": 8.927e-11
+    },
+    {
+      "cat": "S:y",
+      "n_after_qo": 559,
+      "pct_after_qo": 13.75,
+      "pct_bg": 12.78,
+      "fisher_or": 1.088,
+      "log2_or": 0.106,
+      "fisher_p": 0.09945
+    },
+    {
+      "cat": "S:ol/al",
+      "n_after_qo": 400,
+      "pct_after_qo": 9.84,
+      "pct_bg": 9.4,
+      "fisher_or": 1.052,
+      "log2_or": 0.067,
+      "fisher_p": 0.3922
+    },
+    {
+      "cat": "S:ey",
+      "n_after_qo": 330,
+      "pct_after_qo": 8.12,
+      "pct_bg": 7.97,
+      "fisher_or": 1.021,
+      "log2_or": 0.029,
+      "fisher_p": 0.75
+    },
+    {
+      "cat": "S:or/ar",
+      "n_after_qo": 344,
+      "pct_after_qo": 8.46,
+      "pct_bg": 8.91,
+      "fisher_or": 0.945,
+      "log2_or": -0.073,
+      "fisher_p": 0.3771
+    },
+    {
+      "cat": "S:in",
+      "n_after_qo": 387,
+      "pct_after_qo": 9.52,
+      "pct_bg": 11.73,
+      "fisher_or": 0.792,
+      "log2_or": -0.3,
+      "fisher_p": 4.295e-05
+    },
+    {
+      "cat": "OTHER",
+      "n_after_qo": 344,
+      "pct_after_qo": 8.46,
+      "pct_bg": 11.07,
+      "fisher_or": 0.743,
+      "log2_or": -0.386,
+      "fisher_p": 5.706e-07
+    },
+    {
+      "cat": "LINE_END",
+      "n_after_qo": 266,
+      "pct_after_qo": 6.54,
+      "pct_bg": 11.47,
+      "fisher_or": 0.54,
+      "log2_or": -0.808,
+      "fisher_p": 2.218e-22
+    }
+  ],
+  "post_qo_odd_even_replication": {
+    "n_cats": 9,
+    "spearman_r": 1.0,
+    "spearman_p": 0.0
+  },
+  "post_qo_shuffled_negctrl_top_and_bottom": {
+    "top": {
+      "cat": "S:edy",
+      "n_after_qo": 575,
+      "pct_after_qo": 14.15,
+      "pct_bg": 11.04,
+      "fisher_or": 1.327,
+      "log2_or": 0.358,
+      "fisher_p": 4.108e-08
+    },
+    "bottom": {
+      "cat": "S:or/ar",
+      "n_after_qo": 317,
+      "pct_after_qo": 7.8,
+      "pct_bg": 9.7,
+      "fisher_or": 0.787,
+      "log2_or": -0.313,
+      "fisher_p": 0.0001283
+    }
+  },
+  "line_final_m_anatomy": {
+    "n_m_lines": 442,
+    "n_non_m_lines": 1997,
+    "line_length": {
+      "m_mean": 10.32,
+      "non_m_mean": 9.24,
+      "mwu_p": 2.294e-17
+    },
+    "body_edy_rate_pct": {
+      "m_mean": 17.19,
+      "non_m_mean": 19.25,
+      "mwu_p": 0.032
+    },
+    "body_qo_rate_pct": {
+      "m_mean": 17.68,
+      "non_m_mean": 19.15,
+      "mwu_p": 0.1391
+    },
+    "next_line_W0_after_m": [
+      {
+        "cat": "S:in",
+        "pct_after_m": 23.9,
+        "pct_after_non_m": 18.02,
+        "fisher_or": 1.429,
+        "log2_or": 0.41,
+        "fisher_p": 0.006594
+      },
+      {
+        "cat": "OTHER",
+        "pct_after_m": 16.01,
+        "pct_after_non_m": 12.31,
+        "fisher_or": 1.358,
+        "log2_or": 0.384,
+        "fisher_p": 0.04715
+      },
+      {
+        "cat": "S:ey",
+        "pct_after_m": 10.21,
+        "pct_after_non_m": 9.24,
+        "fisher_or": 1.117,
+        "log2_or": 0.153,
+        "fisher_p": 0.5239
+      },
+      {
+        "cat": "S:ol/al",
+        "pct_after_m": 11.14,
+        "pct_after_non_m": 10.9,
+        "fisher_or": 1.024,
+        "log2_or": 0.039,
+        "fisher_p": 0.8648
+      },
+      {
+        "cat": "S:y",
+        "pct_after_m": 9.74,
+        "pct_after_non_m": 10.07,
+        "fisher_or": 0.964,
+        "log2_or": -0.037,
+        "fisher_p": 0.9293
+      },
+      {
+        "cat": "S:or/ar",
+        "pct_after_m": 12.3,
+        "pct_after_non_m": 13.45,
+        "fisher_or": 0.902,
+        "log2_or": -0.121,
+        "fisher_p": 0.5821
+      },
+      {
+        "cat": "S:edy",
+        "pct_after_m": 9.74,
+        "pct_after_non_m": 11.73,
+        "fisher_or": 0.812,
+        "log2_or": -0.257,
+        "fisher_p": 0.275
+      },
+      {
+        "cat": "P:qo",
+        "pct_after_m": 6.96,
+        "pct_after_non_m": 14.28,
+        "fisher_or": 0.449,
+        "log2_or": -1.018,
+        "fisher_p": 1.67e-05
+      }
+    ],
+    "next_line_W1_after_m": [
+      {
+        "cat": "S:ey",
+        "pct_after_m": 16.24,
+        "pct_after_non_m": 13.08,
+        "fisher_or": 1.288,
+        "log2_or": 0.317,
+        "fisher_p": 0.08804
+      },
+      {
+        "cat": "S:in",
+        "pct_after_m": 15.08,
+        "pct_after_non_m": 12.31,
+        "fisher_or": 1.266,
+        "log2_or": 0.299,
+        "fisher_p": 0.1296
+      },
+      {
+        "cat": "OTHER",
+        "pct_after_m": 12.06,
+        "pct_after_non_m": 9.97,
+        "fisher_or": 1.239,
+        "log2_or": 0.283,
+        "fisher_p": 0.2203
+      },
+      {
+        "cat": "S:y",
+        "pct_after_m": 11.37,
+        "pct_after_non_m": 10.44,
+        "fisher_or": 1.101,
+        "log2_or": 0.132,
+        "fisher_p": 0.546
+      },
+      {
+        "cat": "S:ol/al",
+        "pct_after_m": 11.83,
+        "pct_after_non_m": 11.73,
+        "fisher_or": 1.01,
+        "log2_or": 0.02,
+        "fisher_p": 0.9342
+      },
+      {
+        "cat": "S:or/ar",
+        "pct_after_m": 9.05,
+        "pct_after_non_m": 9.81,
+        "fisher_or": 0.914,
+        "log2_or": -0.105,
+        "fisher_p": 0.7184
+      },
+      {
+        "cat": "P:qo",
+        "pct_after_m": 15.55,
+        "pct_after_non_m": 16.98,
+        "fisher_or": 0.9,
+        "log2_or": -0.121,
+        "fisher_p": 0.5205
+      },
+      {
+        "cat": "S:edy",
+        "pct_after_m": 8.82,
+        "pct_after_non_m": 15.68,
+        "fisher_or": 0.52,
+        "log2_or": -0.817,
+        "fisher_p": 0.0001436
+      }
+    ]
+  },
+  "next_line_W0_after_m_odd_even_replication": {
+    "n_cats": 8,
+    "spearman_r": 0.4762,
+    "spearman_p": 0.2329
+  }
+}

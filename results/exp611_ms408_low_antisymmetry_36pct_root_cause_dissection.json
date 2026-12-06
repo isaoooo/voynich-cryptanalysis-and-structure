@@ -1,0 +1,322 @@
+{
+  "experiment": "Exp611: Root-Cause Dissection of MS 408's Low Top-15 Antisymmetric Energy (36.2% vs 51-62% in Natural Languages)",
+  "section_and_dialect_isolation": {
+    "MS408_Currier_B_Full": {
+      "n_lines": 2439,
+      "n_tokens": 23006,
+      "k": 15,
+      "antisym_var_pct": 36.19,
+      "sym_var_pct": 63.81,
+      "odd_even_S_r": 0.7357,
+      "odd_even_S_p": 3.918e-19,
+      "odd_even_A_r": 0.5951,
+      "odd_even_A_p": 2.153e-11
+    },
+    "MS408_Currier_B_Balneo_S2": {
+      "n_lines": 725,
+      "n_tokens": 6213,
+      "k": 15,
+      "antisym_var_pct": 45.3,
+      "sym_var_pct": 54.7,
+      "odd_even_S_r": 0.5133,
+      "odd_even_S_p": 2.146e-08,
+      "odd_even_A_r": 0.4442,
+      "odd_even_A_p": 2.069e-06
+    },
+    "MS408_Currier_B_Q20_Recipes_S3": {
+      "n_lines": 1080,
+      "n_tokens": 10829,
+      "k": 15,
+      "antisym_var_pct": 40.68,
+      "sym_var_pct": 59.32,
+      "odd_even_S_r": 0.5721,
+      "odd_even_S_p": 1.833e-10,
+      "odd_even_A_r": 0.4756,
+      "odd_even_A_p": 2.938e-07
+    },
+    "MS408_Currier_B_HerbalB": {
+      "n_lines": 374,
+      "n_tokens": 3456,
+      "k": 15,
+      "antisym_var_pct": 44.96,
+      "sym_var_pct": 55.04,
+      "odd_even_S_r": 0.3734,
+      "odd_even_S_p": 8.733e-05,
+      "odd_even_A_r": 0.2025,
+      "odd_even_A_p": 0.03831
+    },
+    "MS408_Currier_A_Full": {
+      "n_lines": 1515,
+      "n_tokens": 11154,
+      "k": 15,
+      "antisym_var_pct": 51.67,
+      "sym_var_pct": 48.33,
+      "odd_even_S_r": 0.2583,
+      "odd_even_S_p": 0.00781,
+      "odd_even_A_r": 0.142,
+      "odd_even_A_p": 0.1484
+    },
+    "Latin_Celsus_MatchedLen": {
+      "n_lines": 2439,
+      "n_tokens": 21951,
+      "k": 15,
+      "antisym_var_pct": 54.79,
+      "sym_var_pct": 45.21,
+      "odd_even_S_r": 0.6329,
+      "odd_even_S_p": 4.392e-13,
+      "odd_even_A_r": 0.6468,
+      "odd_even_A_p": 9.092e-14
+    },
+    "Old_Italian_MatchedLen": {
+      "n_lines": 2439,
+      "n_tokens": 21951,
+      "k": 15,
+      "antisym_var_pct": 47.25,
+      "sym_var_pct": 52.75,
+      "odd_even_S_r": 0.873,
+      "odd_even_S_p": 6.892e-34,
+      "odd_even_A_r": 0.9112,
+      "odd_even_A_p": 1.819e-41
+    }
+  },
+  "vocabulary_scale_sweep": {
+    "Top_10": {
+      "MS408_Currier_B": {
+        "n_lines": 2439,
+        "n_tokens": 23006,
+        "k": 10,
+        "antisym_var_pct": 38.97,
+        "sym_var_pct": 61.03,
+        "odd_even_S_r": 0.7682,
+        "odd_even_S_p": 7.317e-10,
+        "odd_even_A_r": 0.7139,
+        "odd_even_A_p": 3.681e-08
+      },
+      "Latin_Celsus_Matched": {
+        "n_lines": 2439,
+        "n_tokens": 21951,
+        "k": 10,
+        "antisym_var_pct": 53.43,
+        "sym_var_pct": 46.57,
+        "odd_even_S_r": 0.766,
+        "odd_even_S_p": 8.687e-10,
+        "odd_even_A_r": 0.7843,
+        "odd_even_A_p": 1.852e-10
+      },
+      "Old_Italian_Matched": {
+        "n_lines": 2439,
+        "n_tokens": 21951,
+        "k": 10,
+        "antisym_var_pct": 48.71,
+        "sym_var_pct": 51.29,
+        "odd_even_S_r": 0.9341,
+        "odd_even_S_p": 7.598e-21,
+        "odd_even_A_r": 0.9527,
+        "odd_even_A_p": 7.336e-24
+      }
+    },
+    "Top_15": {
+      "MS408_Currier_B": {
+        "n_lines": 2439,
+        "n_tokens": 23006,
+        "k": 15,
+        "antisym_var_pct": 36.19,
+        "sym_var_pct": 63.81,
+        "odd_even_S_r": 0.7357,
+        "odd_even_S_p": 3.918e-19,
+        "odd_even_A_r": 0.5951,
+        "odd_even_A_p": 2.153e-11
+      },
+      "Latin_Celsus_Matched": {
+        "n_lines": 2439,
+        "n_tokens": 21951,
+        "k": 15,
+        "antisym_var_pct": 54.79,
+        "sym_var_pct": 45.21,
+        "odd_even_S_r": 0.6329,
+        "odd_even_S_p": 4.392e-13,
+        "odd_even_A_r": 0.6468,
+        "odd_even_A_p": 9.092e-14
+      },
+      "Old_Italian_Matched": {
+        "n_lines": 2439,
+        "n_tokens": 21951,
+        "k": 15,
+        "antisym_var_pct": 47.25,
+        "sym_var_pct": 52.75,
+        "odd_even_S_r": 0.873,
+        "odd_even_S_p": 6.892e-34,
+        "odd_even_A_r": 0.9112,
+        "odd_even_A_p": 1.819e-41
+      }
+    },
+    "Top_25": {
+      "MS408_Currier_B": {
+        "n_lines": 2439,
+        "n_tokens": 23006,
+        "k": 25,
+        "antisym_var_pct": 40.0,
+        "sym_var_pct": 60.0,
+        "odd_even_S_r": 0.6048,
+        "odd_even_S_p": 2.568e-31,
+        "odd_even_A_r": 0.4756,
+        "odd_even_A_p": 2.437e-18
+      },
+      "Latin_Celsus_Matched": {
+        "n_lines": 2439,
+        "n_tokens": 21951,
+        "k": 25,
+        "antisym_var_pct": 53.92,
+        "sym_var_pct": 46.08,
+        "odd_even_S_r": 0.4993,
+        "odd_even_S_p": 2.549e-20,
+        "odd_even_A_r": 0.539,
+        "odd_even_A_p": 5.233e-24
+      },
+      "Old_Italian_Matched": {
+        "n_lines": 2439,
+        "n_tokens": 21951,
+        "k": 25,
+        "antisym_var_pct": 48.24,
+        "sym_var_pct": 51.76,
+        "odd_even_S_r": 0.8096,
+        "odd_even_S_p": 6.602e-71,
+        "odd_even_A_r": 0.8168,
+        "odd_even_A_p": 3.803e-73
+      }
+    },
+    "Top_40": {
+      "MS408_Currier_B": {
+        "n_lines": 2439,
+        "n_tokens": 23006,
+        "k": 40,
+        "antisym_var_pct": 40.48,
+        "sym_var_pct": 59.52,
+        "odd_even_S_r": 0.4895,
+        "odd_even_S_p": 3.143e-48,
+        "odd_even_A_r": 0.3598,
+        "odd_even_A_p": 2.972e-25
+      },
+      "Latin_Celsus_Matched": {
+        "n_lines": 2439,
+        "n_tokens": 21951,
+        "k": 40,
+        "antisym_var_pct": 54.37,
+        "sym_var_pct": 45.63,
+        "odd_even_S_r": 0.4198,
+        "odd_even_S_p": 1.186e-34,
+        "odd_even_A_r": 0.5036,
+        "odd_even_A_p": 2.138e-51
+      },
+      "Old_Italian_Matched": {
+        "n_lines": 2439,
+        "n_tokens": 21951,
+        "k": 40,
+        "antisym_var_pct": 52.45,
+        "sym_var_pct": 47.55,
+        "odd_even_S_r": 0.7184,
+        "odd_even_S_p": 8.905e-125,
+        "odd_even_A_r": 0.7233,
+        "odd_even_A_p": 3.185e-127
+      }
+    }
+  },
+  "token_matched_200x_bootstrap_vs_ms408": {
+    "Latin_Celsus": {
+      "mean_antisym_pct": 60.48,
+      "sd_antisym_pct": 3.34,
+      "ms408_z_vs_corpus": -7.26,
+      "empirical_p_ms408_lower": 0.005
+    },
+    "Old_Italian": {
+      "mean_antisym_pct": 51.6,
+      "sd_antisym_pct": 2.31,
+      "ms408_z_vs_corpus": -6.68,
+      "empirical_p_ms408_lower": 0.005
+    }
+  },
+  "ms408_top8_symmetric_bidirectional_pairs": [
+    {
+      "pair": "ar <-> al",
+      "S": 1.953,
+      "A": 0.114
+    },
+    {
+      "pair": "aiin <-> or",
+      "S": 1.816,
+      "A": -1.516
+    },
+    {
+      "pair": "qokeedy <-> qokedy",
+      "S": 1.727,
+      "A": 0.019
+    },
+    {
+      "pair": "qokain <-> shey",
+      "S": 1.505,
+      "A": -0.502
+    },
+    {
+      "pair": "aiin <-> ar",
+      "S": 1.474,
+      "A": -1.177
+    },
+    {
+      "pair": "qokeedy <-> qokeey",
+      "S": 1.399,
+      "A": 0.221
+    },
+    {
+      "pair": "ar <-> or",
+      "S": 1.201,
+      "A": -0.12
+    },
+    {
+      "pair": "ol <-> aiin",
+      "S": 1.193,
+      "A": 0.588
+    }
+  ],
+  "ms408_top8_antisymmetric_directed_pairs": [
+    {
+      "dir": "or -> aiin",
+      "A": 1.516,
+      "S": 1.816
+    },
+    {
+      "dir": "or -> shedy",
+      "A": 1.261,
+      "S": -0.514
+    },
+    {
+      "dir": "qokain -> ol",
+      "A": 1.239,
+      "S": -0.408
+    },
+    {
+      "dir": "qokeedy -> qokain",
+      "A": 1.178,
+      "S": -0.142
+    },
+    {
+      "dir": "ar -> aiin",
+      "A": 1.177,
+      "S": 1.474
+    },
+    {
+      "dir": "qokain -> ar",
+      "A": 1.151,
+      "S": -0.327
+    },
+    {
+      "dir": "qokaiin -> or",
+      "A": 1.088,
+      "S": -0.255
+    },
+    {
+      "dir": "qokeedy -> qokaiin",
+      "A": 1.086,
+      "S": -0.043
+    }
+  ]
+}

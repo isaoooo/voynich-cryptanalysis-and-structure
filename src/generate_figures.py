@@ -17632,6 +17632,90 @@ def build_fig189_exp608_610(r608: dict, r609: dict, r610: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig190_exp611_613(r611: dict, r612: dict, r613: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 190: Low-Antisymmetry Root-Cause Dissection (Exp611), Post-qo & Line-Final -m Clause-Boundary Anatomy (Exp612), and 12-Corpus Cross-Genre & Cipher Antisymmetry Showdown (Exp613)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 190 — Low-Antisymmetry Dissection (Exp611), Post-qo/-m Boundaries (Exp612) &amp; 12-Corpus Showdown (Exp613)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp611 proves MS 408 36.2% antisymmetry is -6.7..-7.3 SD below natural prose; Exp612 maps W_{qo+1} &amp; post-m W0/W1; Exp613 ranks Apicius #1 (0.704) &amp; falsifies Timm-Schinner A-flow.</text>')
+
+    # Panel A (Top-Left): Exp611 Section & Scale Sweep of Antisymmetry %
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Low-Antisymmetry Dissection Across Sections &amp; Scales (Exp611)</text>')
+    sec = r611["section_and_dialect_isolation"]
+    a_rows = [
+        ("MS408 Cur-B Full", sec["MS408_Currier_B_Full"]["antisym_var_pct"], "#dc2626", f'36.2% (S r=+0.74 &gt; A r=+0.60)'),
+        ("Cur-B Q20 (S3)", sec["MS408_Currier_B_Q20_Recipes_S3"]["antisym_var_pct"], "#dc2626", f'40.7% (S r=+0.57 &gt; A r=+0.48)'),
+        ("Cur-B Balneo (S2)", sec["MS408_Currier_B_Balneo_S2"]["antisym_var_pct"], "#d97706", f'45.3% (S r=+0.51 &gt; A r=+0.44)'),
+        ("Old Italian (match)", sec["Old_Italian_MatchedLen"]["antisym_var_pct"], "#2563eb", f'47.3% (boot 51.6%, z=-6.68)'),
+        ("Latin Celsus (match)", sec["Latin_Celsus_MatchedLen"]["antisym_var_pct"], "#059669", f'54.8% (boot 60.5%, z=-7.26)'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(a_rows):
+        yc = 112 + idx * 25
+        bw = min(max(val / 65.0 * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="138" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="252" class="val" style="font-size:5.9px;fill:#dc2626">Top symmetric pairs: ar&lt;-&gt;al (S=+1.95), qokeedy&lt;-&gt;qokedy (S=+1.73, A=+0.02!).</text>')
+
+    # Panel B (Bottom-Left): Exp612 Post-qo & Post-m Next-Line W0/W1 Shift
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Post-qo Right Context &amp; Cross-Line Post-m W0/W1 Shift (Exp612)</text>')
+    m_an = r612["line_final_m_anatomy"]
+    w0_in = m_an["next_line_W0_after_m"][0]
+    w0_qo = m_an["next_line_W0_after_m"][-1]
+    w1_edy = m_an["next_line_W1_after_m"][-1]
+    b_rows = [
+        ("W_{qo+1}: S:edy", 15.47, "#059669", "15.5% vs 11.1% bg (OR=1.47, p=2.2e-14)"),
+        ("W_{qo+1}: LINE_END", 6.54, "#dc2626", "6.5% vs 11.5% bg (OR=0.54, p=2.2e-22)"),
+        ("Post-m W0: S:in", w0_in["pct_after_m"], "#2563eb", f'{w0_in["pct_after_m"]:.1f}% vs {w0_in["pct_after_non_m"]:.1f}% (OR=1.43, p=0.0066)'),
+        ("Post-m W0: P:qo", w0_qo["pct_after_m"], "#dc2626", f'{w0_qo["pct_after_m"]:.1f}% vs {w0_qo["pct_after_non_m"]:.1f}% (OR=0.45, p=1.7e-5)'),
+        ("Post-m W1: S:edy", w1_edy["pct_after_m"], "#d97706", f'{w1_edy["pct_after_m"]:.1f}% vs {w1_edy["pct_after_non_m"]:.1f}% (OR=0.52, p=1.4e-4!)'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(b_rows):
+        yc = 320 + idx * 25
+        bw = min(max(val / 28.0 * 105.0, 5.0), 105.0)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="138" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:5.9px;fill:#059669">W_{qo+1} Odd-&gt;Even r=+1.000 (9/9) | Line-final -m reshapes BOTH W0 (-qo/+in) &amp; W1 (-edy)!</text>')
+
+    # Panel C (Right): Exp613 12-Corpus Cross-Genre & Cipher Antisymmetry Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 12-Corpus Genre &amp; Cipher Antisymmetry Showdown (Exp613)</text>')
+    picks = [
+        ("MS408 Currier-B", r613["all_corpora"][0], "#dc2626"),
+        ("#1 Latin Apicius", r613["all_corpora"][8], "#059669"),
+        ("#2 Dante Verse", r613["all_corpora"][7], "#2563eb"),
+        ("#3 Latin Isidore", r613["all_corpora"][9], "#059669"),
+        ("#4 Naibbe Cipher", r613["all_corpora"][12], "#7c3aed"),
+        ("Old Italian Prose", r613["all_corpora"][5], "#2563eb"),
+        ("Chinese Bencao", r613["all_corpora"][10], "#d97706"),
+        ("Latin Celsus Prose", r613["all_corpora"][2], "#2563eb"),
+        ("Latin Macer Verse", r613["all_corpora"][6], "#2563eb"),
+        ("Timm-Schinner 2020", r613["all_corpora"][13], "#64748b"),
+    ]
+    for idx, (lbl, c, col) in enumerate(picks):
+        yc = 114 + idx * 28
+        av = c["antisym_var_pct"]
+        bw = min(max(av / 62.0 * 115.0, 4.0), 115.0)
+        lines.append(f'  <text x="582" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.8px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="588" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{588 + bw + 5:.1f}" y="{yc + 4}" class="axis" style="font-size:5.5px;fill:#334155">A={av:.1f}% | rS={c["odd_even_S_r"]:+.2f} rA={c["odd_even_A_r"]:+.2f}</text>')
+    fm = r613["family_mean_antisym_var_pct"]
+    lines.append('  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="414" class="val" style="font-size:6.0px;fill:#059669">#1 Closest External: Latin Apicius (dist=0.704, A=43.8%, rS=+0.61 &gt; rA=+0.47!)</text>')
+    lines.append(f'  <text x="482" y="432" class="val" style="font-size:6.0px;fill:#7c3aed">Family means: Prose {fm["Prose"]:.1f}% | Verse {fm["Verse"]:.1f}% | Catalog {fm["Recipe_Catalog"]:.1f}% | Cipher {fm["Cipher_Gen"]:.1f}%</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:5.8px;fill:#64748b">Timm-Schinner FAILS A-flow (rA=+0.11, p=0.26 NULL); Naibbe matches A=39.5%. 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.70.0 (Exp611-613): MS 408 36.2% antisymmetry is -6.7..-7.3 SD below prose; post-m reshapes next W0 &amp; W1; Apicius Recipes #1 closest (0.704) while Timm-Schinner fails A-flow.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -18231,6 +18315,9 @@ def generate_figures() -> list[Path]:
     r608 = json.loads((RESULTS_DIR / "exp608_unified_qo_blocker_audit_inline_vs_crossline.json").read_text(encoding="utf-8"))
     r609 = json.loads((RESULTS_DIR / "exp609_verso_vs_recto_q1_top_and_q5_bottom_seesaw_redistribution_test.json").read_text(encoding="utf-8"))
     r610 = json.loads((RESULTS_DIR / "exp610_external_pure_antisymmetric_directed_flow_qap_showdown.json").read_text(encoding="utf-8"))
+    r611 = json.loads((RESULTS_DIR / "exp611_ms408_low_antisymmetry_36pct_root_cause_dissection.json").read_text(encoding="utf-8"))
+    r612 = json.loads((RESULTS_DIR / "exp612_qo_post_context_and_line_final_m_clause_boundary_anatomy.json").read_text(encoding="utf-8"))
+    r613 = json.loads((RESULTS_DIR / "exp613_external_12corpora_genre_and_cipher_antisymmetry_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -18422,6 +18509,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig187_exp602_604_top50_constituents_gregory_rule_and_top15_qap_showdown.svg", build_fig187_exp602_604(r602, r603, r604)),
         (FIGURES_DIR / "fig188_exp605_607_4word_frame_verso_quintile_ramp_and_qap_specificity.svg", build_fig188_exp605_607(r605, r606, r607)),
         (FIGURES_DIR / "fig189_exp608_610_unified_qo_blockers_verso_seesaw_and_antisym_qap.svg", build_fig189_exp608_610(r608, r609, r610)),
+        (FIGURES_DIR / "fig190_exp611_613_low_antisym_dissection_post_m_boundary_and_12corpora_showdown.svg", build_fig190_exp611_613(r611, r612, r613)),
     ]
     written = []
     for path, content in outputs:

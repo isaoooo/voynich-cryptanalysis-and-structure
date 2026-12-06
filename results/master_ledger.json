@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 610,
+  "n_experiments_indexed": 613,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_MS408_Low_Antisymmetry_36pct_vs_Natural_51to62pct_Root_Cause",
-      "title_ja": "疑問1：Exp610でMS 408 Currier-Bの上位15機能語PMI行列における**純粋な反対称（一方向フロー）エネルギー比率がわずか `36.2%`** であり、欧州・漢文の全5自然言語（`50.7%–62.0%`）を大きく下回ることが判明した。この「異常に高い対称共起（`63.8%`）」は **語順自由度・セクション混在・それとも局所スロット反復／テンプレート構造** のどれに由来するのか？（W4）",
-      "why_new_ja": "自然言語の全5コーパスが `51%–62%` の反対称比率を示すのに MS 408 だけ `36.2%` という明確な構造ギャップは、MS 408 の上位語が「一方向統語」以上に「双方向的な共起ペア／枠組み」に支配されている可能性を示す新指標である。"
+      "id": "Q1_Symmetric_Variant_Pairs_ar_al_qokeedy_qokedy_Synonym_vs_Register",
+      "title_ja": "疑問1：Exp611でMS 408 Currier-Bの低反対称性（`36.2%`、ラテン語Celsus比 `-7.26 SD`）を支える主因として **`ar<->al` (`S=+1.95, A=+0.11`)・`qokeedy<->qokedy` (`S=+1.73, A=+0.02`)・`qokeedy<->qokeey` (`S=+1.40`) といった超対称な双方向共起ペア** が浮上した。これら `S` 上位ペアを1語に縮約（異形態統合）すると反対称比率は自然言語並み（`50–60%`）に跳ね上がるのか、それとも語順そのものが対称的なのか？（W4）",
+      "why_new_ja": "もし `qokeedy/qokedy` や `ar/al` のような近接異形態ペアの双方向共起が `S` を膨らませているだけなら、形態縮約後に自然言語の `50–60%` 有向フローが姿を現す可能性がある（逆に縮約しても `36–40%` のままなら真の非線形・並列列挙構造が確定する）。"
     },
     {
-      "id": "Q2_Unified_Qo_Launcher_Blocker_Clause_Boundary_Architecture",
-      "title_ja": "疑問2：Exp608で Currier-B の `qo-` が「`-edy/-ey` で起動（`31–39%`）し、行内 `[R+L]/aiin/-in/-or` で遮断（`2–7%`）、改行跨ぎでは行末 `-m` のみが遮断（`7.0% vs 12.9%, p=1.7e-5`）」という二層制御に従うことが奇偶 `r=+0.922` で確定した。では **行末 `-m` の直前にある行内構造（`-edy` との共起や節長）と、`qo-` の後続語（述語か名詞句か）** を繋いで1本の完全な節境界モデルを組めるか？（W4）",
-      "why_new_ja": "行内の `qo-` 起動/遮断と改行跨ぎの `-m` 遮断が連動するなら、物理的な行境界を越えて機能する数少ない統語・談話境界（節の切れ目）を直接同定できる。"
+      "id": "Q2_Post_m_NextLine_W0_W1_Frame_Reset_vs_Paragraph_Boundary",
+      "title_ja": "疑問2：Exp612で行末 `-m` が次行の `W_0`（`qo-` 半減・`S:in` 急増 `p=0.0066`）だけでなく **次行の2語目 `W_1`（`-edy` 半減 `8.8% vs 15.7%, p=1.4e-4`）** まで書き換えていることが判明した。これは「段落最終行の `-m` による次段落1行目（Line 0）効果」なのか、それとも **段落内部の継続行末 `-m`（Exp542/548）でも `W_0/W_1` が丸ごと切り替わる真の節境界** なのか？（W4）",
+      "why_new_ja": "段落末 `-m`（次行が新段落の1行目）と段落内の途中行末 `-m` を厳密分離すれば、`W_0/W_1` の書き換えが段落切替の副産物か、段落内部の純粋な節境界シグナルかを一発で決着できる。"
     },
     {
-      "id": "Q3_External_Controlled_NonLinear_and_Template_Antisymmetry_Showdown",
-      "title_ja": "疑問3：【外部勝負手枠】Exp610で純粋反対称 `A` のQAPが欧州順方向特異性を反証した（反転欧州 `+3.03` > 漢文 `+2.34` > 順方向欧州 `+2.07`）。そこで次は **「同じ `36%` 級の低反対称エネルギー」を生む外部実文書ジャンル（箇条書きレシピ・薬局方リスト・表形式目録・中世暗号文・語順シャッフル混合）** を対決させ、MS 408 の上位15語 `A/S` 比率と節境界の物理的起源を突き止める。（W3）",
-      "why_new_ja": "連続散文の欧州語・漢文がいずれも `51–62%` 反対称であるなら、どの外部実文書形式・符号化形式が `36%` の低反対称と高い `S` ハブ構造を同時再現できるかを検証するのが最も直接的な外部対決になる。"
+      "id": "Q3_External_Apicius_and_Homophonic_Split_2D_Convergence_Showdown",
+      "title_ja": "疑問3：【外部勝負手枠】Exp613で全12外部コーパス中 **1位 `Latin Apicius` レシピ集（`dist=0.704, A=43.8%, r_S=+0.61 > r_A=+0.47`）** が唯一の `r_S > r_A` 自然言語となり、`Greshko Naibbe` 換字も低反対称（`39.5%`）に接近した（一方 `Timm-Schinner` は有向フロー `r_A=+0.11, p=0.26` で完全脱落）。では **Apicius レシピ集に「1語→2異形態」の軽度同音分割をかけた対照群** と **MS 408 の異形態縮約版** を直接対決させると、両者はどこまで収束するのか？（W3）",
+      "why_new_ja": "「簡潔な箇条書きレシピ構造（Apicius）」と「局所的な異形態・同音分岐（Naibbe的効果）」のどちらが MS 408 の `36.2%` 反対称＆高 `S` ハブを定量的に再現するかを、実歴史コーパス上で直接検証できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/610が示した通り、内部統計や上位15語QAPのみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・`qo-` 起動/遮断＆低反対称 `36.2%` 指標（Exp608/610）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/610が示した通り、内部統計や上位15語QAPのみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・Apicius型低反対称＆`qo-/-m` 節境界（Exp608/611–613）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -17390,6 +17390,111 @@
           "test_id": "exp610_negctrl_shuffled_ms408_pure_antisym_null_check",
           "role": "null_result",
           "raw_p": 0.4715,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 611,
+      "exp_id": "Exp611",
+      "script": "src/exp611_ms408_low_antisymmetry_36pct_root_cause_dissection.py",
+      "result_json": "results/exp611_ms408_low_antisymmetry_36pct_root_cause_dissection.json",
+      "figure": "Fig. 190",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp611: Root-Cause Dissection of MS 408's Low Top-15 Antisymmetric Energy (36.2% vs 51-62% in Natural Languages)",
+      "headline": "Exp611: Root-Cause Dissection of MS 408's Low Top-15 Antisymmetric Energy (36.2% vs 50.7-62.0% in Natural Languages) Single-Section/Single-Scribe Controls, Vocabulary Scale Sweep (K=10,15,25,40),",
+      "fdr_tests": [
+        {
+          "test_id": "exp611_ms408_low_antisym_vs_celsus_200x_boot",
+          "role": "positive_claim",
+          "raw_p": 0.005,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp611_ms408_low_antisym_vs_old_italian_200x_boot",
+          "role": "positive_claim",
+          "raw_p": 0.005,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp611_ms408_odd_even_S_replication_pearson",
+          "role": "positive_claim",
+          "raw_p": 3.918e-19,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 612,
+      "exp_id": "Exp612",
+      "script": "src/exp612_qo_post_context_and_line_final_m_clause_boundary_anatomy.py",
+      "result_json": "results/exp612_qo_post_context_and_line_final_m_clause_boundary_anatomy.json",
+      "figure": "Fig. 190",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp612: Complete Currier-B Clause-Boundary Architecture (`W_{qo+1}` Right Context + Line-Final `-m` Internal & Cross-Line `W_0/W_1` Anatomy)",
+      "headline": "Exp612: Complete Currier-B Clause-Boundary Architecture — Post-`qo-` Right Context (`W_{qo+1}`), Internal Structure of Line-Final `-m` Lines, and Cross-Line Post-`-m` Opening (`W_0, W_1`)",
+      "fdr_tests": [
+        {
+          "test_id": "exp612_post_qo_avoid_line_end_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.218e-22,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp612_post_m_next_line_w1_edy_drop_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0001436,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp612_m_lines_longer_mwu",
+          "role": "positive_claim",
+          "raw_p": 2.294e-17,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 613,
+      "exp_id": "Exp613",
+      "script": "src/exp613_external_12corpora_genre_and_cipher_antisymmetry_showdown.py",
+      "result_json": "results/exp613_external_12corpora_genre_and_cipher_antisymmetry_showdown.json",
+      "figure": "Fig. 190",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 2 negative/null control(s)",
+      "title": "Exp613 (External Decipherment Confrontation): 12-Corpus Cross-Genre & Cipher/Generator Showdown on MS 408's Low-Antisymmetry (36.2%) + High-Symmetric-Hub Signature",
+      "headline": "Exp613 (External Decipherment Confrontation / 勝負手) 12-Corpus Cross-Genre & Cipher/Generator Showdown on MS 408's Low-Antisymmetry (36.2%) +",
+      "fdr_tests": [
+        {
+          "test_id": "exp613_apicius_odd_even_S_replication_pearson",
+          "role": "positive_claim",
+          "raw_p": 7.026e-12,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp613_timm_schinner_A_flow_null_check",
+          "role": "null_result",
+          "raw_p": 0.26,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp613_shuffled_ms408_A_flow_null_check",
+          "role": "null_result",
+          "raw_p": 0.2587,
           "survives_fdr_005": false
         }
       ]

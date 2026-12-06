@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 190: Low-Antisymmetry Root-Cause Dissection (Exp611), Post-qo &amp; Line-Final -m Clause-Boundary Anatomy (Exp612), and 12-Corpus Cross-Genre &amp; Cipher Antisymmetry Showdown (Exp613)">
+  <title>Figure 190: Low-Antisymmetry Root-Cause Dissection (Exp611), Post-qo &amp; Line-Final -m Clause-Boundary Anatomy (Exp612), and 12-Corpus Cross-Genre &amp; Cipher Antisymmetry Showdown (Exp613)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 190 — Low-Antisymmetry Dissection (Exp611), Post-qo/-m Boundaries (Exp612) &amp; 12-Corpus Showdown (Exp613)</text>
+  <text x="28" y="53" class="note">Exp611 proves MS 408 36.2% antisymmetry is -6.7..-7.3 SD below natural prose; Exp612 maps W_{qo+1} &amp; post-m W0/W1; Exp613 ranks Apicius #1 (0.704) &amp; falsifies Timm-Schinner A-flow.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Low-Antisymmetry Dissection Across Sections &amp; Scales (Exp611)</text>
+  <text x="132" y="116" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">MS408 Cur-B Full</text>
+  <rect x="138" y="107" width="64.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="207.0" y="116" class="val" style="font-size:5.7px;fill:#dc2626">36.2% (S r=+0.74 &gt; A r=+0.60)</text>
+  <text x="132" y="141" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Cur-B Q20 (S3)</text>
+  <rect x="138" y="132" width="72.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="215.0" y="141" class="val" style="font-size:5.7px;fill:#dc2626">40.7% (S r=+0.57 &gt; A r=+0.48)</text>
+  <text x="132" y="166" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Cur-B Balneo (S2)</text>
+  <rect x="138" y="157" width="80.1" height="8" rx="2" fill="#d97706"/>
+  <text x="223.1" y="166" class="val" style="font-size:5.7px;fill:#d97706">45.3% (S r=+0.51 &gt; A r=+0.44)</text>
+  <text x="132" y="191" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Old Italian (match)</text>
+  <rect x="138" y="182" width="83.6" height="8" rx="2" fill="#2563eb"/>
+  <text x="226.6" y="191" class="val" style="font-size:5.7px;fill:#2563eb">47.3% (boot 51.6%, z=-6.68)</text>
+  <text x="132" y="216" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Latin Celsus (match)</text>
+  <rect x="138" y="207" width="96.9" height="8" rx="2" fill="#059669"/>
+  <text x="239.9" y="216" class="val" style="font-size:5.7px;fill:#059669">54.8% (boot 60.5%, z=-7.26)</text>
+  <text x="40" y="252" class="val" style="font-size:5.9px;fill:#dc2626">Top symmetric pairs: ar&lt;-&gt;al (S=+1.95), qokeedy&lt;-&gt;qokedy (S=+1.73, A=+0.02!).</text>
+  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Post-qo Right Context &amp; Cross-Line Post-m W0/W1 Shift (Exp612)</text>
+  <text x="132" y="324" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">W_{qo+1}: S:edy</text>
+  <rect x="138" y="315" width="58.0" height="8" rx="2" fill="#059669"/>
+  <text x="201.0" y="324" class="val" style="font-size:5.6px;fill:#059669">15.5% vs 11.1% bg (OR=1.47, p=2.2e-14)</text>
+  <text x="132" y="349" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">W_{qo+1}: LINE_END</text>
+  <rect x="138" y="340" width="24.5" height="8" rx="2" fill="#dc2626"/>
+  <text x="167.5" y="349" class="val" style="font-size:5.6px;fill:#dc2626">6.5% vs 11.5% bg (OR=0.54, p=2.2e-22)</text>
+  <text x="132" y="374" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Post-m W0: S:in</text>
+  <rect x="138" y="365" width="89.6" height="8" rx="2" fill="#2563eb"/>
+  <text x="232.6" y="374" class="val" style="font-size:5.6px;fill:#2563eb">23.9% vs 18.0% (OR=1.43, p=0.0066)</text>
+  <text x="132" y="399" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Post-m W0: P:qo</text>
+  <rect x="138" y="390" width="26.1" height="8" rx="2" fill="#dc2626"/>
+  <text x="169.1" y="399" class="val" style="font-size:5.6px;fill:#dc2626">7.0% vs 14.3% (OR=0.45, p=1.7e-5)</text>
+  <text x="132" y="424" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Post-m W1: S:edy</text>
+  <rect x="138" y="415" width="33.1" height="8" rx="2" fill="#d97706"/>
+  <text x="176.1" y="424" class="val" style="font-size:5.6px;fill:#d97706">8.8% vs 15.7% (OR=0.52, p=1.4e-4!)</text>
+  <text x="40" y="460" class="val" style="font-size:5.9px;fill:#059669">W_{qo+1} Odd-&gt;Even r=+1.000 (9/9) | Line-final -m reshapes BOTH W0 (-qo/+in) &amp; W1 (-edy)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 12-Corpus Genre &amp; Cipher Antisymmetry Showdown (Exp613)</text>
+  <text x="582" y="118" text-anchor="end" class="axis" style="font-size:5.8px;fill:#dc2626">MS408 Currier-B</text>
+  <rect x="588" y="109" width="70.9" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="663.9" y="118" class="axis" style="font-size:5.5px;fill:#334155">A=38.2% | rS=+0.69 rA=+0.59</text>
+  <text x="582" y="146" text-anchor="end" class="axis" style="font-size:5.8px;fill:#059669">#1 Latin Apicius</text>
+  <rect x="588" y="137" width="81.2" height="8" rx="1.5" fill="#059669"/>
+  <text x="674.2" y="146" class="axis" style="font-size:5.5px;fill:#334155">A=43.8% | rS=+0.61 rA=+0.47</text>
+  <text x="582" y="174" text-anchor="end" class="axis" style="font-size:5.8px;fill:#2563eb">#2 Dante Verse</text>
+  <rect x="588" y="165" width="91.4" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="684.4" y="174" class="axis" style="font-size:5.5px;fill:#334155">A=49.3% | rS=+0.59 rA=+0.62</text>
+  <text x="582" y="202" text-anchor="end" class="axis" style="font-size:5.8px;fill:#059669">#3 Latin Isidore</text>
+  <rect x="588" y="193" width="93.6" height="8" rx="1.5" fill="#059669"/>
+  <text x="686.6" y="202" class="axis" style="font-size:5.5px;fill:#334155">A=50.5% | rS=+0.67 rA=+0.72</text>
+  <text x="582" y="230" text-anchor="end" class="axis" style="font-size:5.8px;fill:#7c3aed">#4 Naibbe Cipher</text>
+  <rect x="588" y="221" width="73.2" height="8" rx="1.5" fill="#7c3aed"/>
+  <text x="666.2" y="230" class="axis" style="font-size:5.5px;fill:#334155">A=39.5% | rS=+0.45 rA=+0.39</text>
+  <text x="582" y="258" text-anchor="end" class="axis" style="font-size:5.8px;fill:#2563eb">Old Italian Prose</text>
+  <rect x="588" y="249" width="93.1" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="686.1" y="258" class="axis" style="font-size:5.5px;fill:#334155">A=50.2% | rS=+0.82 rA=+0.77</text>
+  <text x="582" y="286" text-anchor="end" class="axis" style="font-size:5.8px;fill:#d97706">Chinese Bencao</text>
+  <rect x="588" y="277" width="97.4" height="8" rx="1.5" fill="#d97706"/>
+  <text x="690.4" y="286" class="axis" style="font-size:5.5px;fill:#334155">A=52.5% | rS=+0.80 rA=+0.75</text>
+  <text x="582" y="314" text-anchor="end" class="axis" style="font-size:5.8px;fill:#2563eb">Latin Celsus Prose</text>
+  <rect x="588" y="305" width="99.6" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="692.6" y="314" class="axis" style="font-size:5.5px;fill:#334155">A=53.7% | rS=+0.63 rA=+0.63</text>
+  <text x="582" y="342" text-anchor="end" class="axis" style="font-size:5.8px;fill:#2563eb">Latin Macer Verse</text>
+  <rect x="588" y="333" width="105.6" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="698.6" y="342" class="axis" style="font-size:5.5px;fill:#334155">A=57.0% | rS=+0.64 rA=+0.64</text>
+  <text x="582" y="370" text-anchor="end" class="axis" style="font-size:5.8px;fill:#64748b">Timm-Schinner 2020</text>
+  <rect x="588" y="361" width="84.0" height="8" rx="1.5" fill="#64748b"/>
+  <text x="677.0" y="370" class="axis" style="font-size:5.5px;fill:#334155">A=45.3% | rS=+0.29 rA=+0.11</text>
+  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="414" class="val" style="font-size:6.0px;fill:#059669">#1 Closest External: Latin Apicius (dist=0.704, A=43.8%, rS=+0.61 &gt; rA=+0.47!)</text>
+  <text x="482" y="432" class="val" style="font-size:6.0px;fill:#7c3aed">Family means: Prose 54.6% | Verse 53.1% | Catalog 50.3% | Cipher 42.4%</text>
+  <text x="482" y="450" class="axis" style="font-size:5.8px;fill:#64748b">Timm-Schinner FAILS A-flow (rA=+0.11, p=0.26 NULL); Naibbe matches A=39.5%. 0 plaintext.</text>
+  <text x="28" y="498" class="note">v15.70.0 (Exp611-613): MS 408 36.2% antisymmetry is -6.7..-7.3 SD below prose; post-m reshapes next W0 &amp; W1; Apicius Recipes #1 closest (0.704) while Timm-Schinner fails A-flow.</text>
+</svg>

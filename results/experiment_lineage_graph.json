@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 610,
-  "n_edges": 878,
+  "n_nodes": 613,
+  "n_edges": 881,
   "status_counts": {
     "refuted": 40,
-    "supported": 481,
+    "supported": 484,
     "null": 71,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 722,
+    "derived_from": 724,
     "refutes": 15,
-    "synthesizes": 114,
+    "synthesizes": 115,
     "narrows": 27
   },
   "theme_labels_ja": {
@@ -20397,7 +20397,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp612",
+          "exp_num": 612,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp609",
@@ -20441,6 +20447,86 @@
           "exp_id": "Exp607",
           "exp_num": 607,
           "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp611",
+          "exp_num": 611,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp613",
+          "exp_num": 613,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp611",
+      "exp_num": 611,
+      "title": "Exp611: Root-Cause Dissection of MS 408's Low Top-15 Antisymmetric Energy (36.2% vs 51-62% in Natural Languages)",
+      "headline": "Exp611: Root-Cause Dissection of MS 408's Low Top-15 Antisymmetric Energy (36.2% vs 50.7-62.0% in Natural Languages) Single-Section/Single-Scribe Controls, Vocabulary Scale Sweep (K=10,15,25,40),",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 190",
+      "script": "src/exp611_ms408_low_antisymmetry_36pct_root_cause_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp610",
+          "exp_num": 610,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp612",
+      "exp_num": 612,
+      "title": "Exp612: Complete Currier-B Clause-Boundary Architecture (`W_{qo+1}` Right Context + Line-Final `-m` Internal & Cross-Line `W_0/W_1` Anatomy)",
+      "headline": "Exp612: Complete Currier-B Clause-Boundary Architecture — Post-`qo-` Right Context (`W_{qo+1}`), Internal Structure of Line-Final `-m` Lines, and Cross-Line Post-`-m` Opening (`W_0, W_1`)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 190",
+      "script": "src/exp612_qo_post_context_and_line_final_m_clause_boundary_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp608",
+          "exp_num": 608,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp613",
+      "exp_num": 613,
+      "title": "Exp613 (External Decipherment Confrontation): 12-Corpus Cross-Genre & Cipher/Generator Showdown on MS 408's Low-Antisymmetry (36.2%) + High-Symmetric-Hub Signature",
+      "headline": "Exp613 (External Decipherment Confrontation / 勝負手) 12-Corpus Cross-Genre & Cipher/Generator Showdown on MS 408's Low-Antisymmetry (36.2%) +",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 2 negative/null control(s)",
+      "figure": "Fig. 190",
+      "script": "src/exp613_external_12corpora_genre_and_cipher_antisymmetry_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp610",
+          "exp_num": 610,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -28347,6 +28433,33 @@
       "target_num": 610,
       "relation": "narrows",
       "note": "Orthogonal S vs A Top-15 QAP showdown falsifies Forward-European exclusivity (pure A: Mirror +3.03 > Chinese +2.34 > Fwd +2.07; PosCtrl +3.19, Shuf +0.09) and uncovers a sharp antisymmetric-energy gap: MS 408 36.2% vs 50.7-62.0% in all 5 natural languages",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp608",
+      "target": "Exp612",
+      "source_num": 608,
+      "target_num": 612,
+      "relation": "derived_from",
+      "note": "Completes Currier-B clause-boundary anatomy: W_{qo+1} replicates Odd->Even r=+1.000 (avoids LINE_END OR=0.54, p=2.2e-22), and line-final -m reshapes BOTH next-line W0 (-qo/+in) AND W1 (-edy 8.8% vs 15.7%, p=1.4e-4)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp610",
+      "target": "Exp611",
+      "source_num": 610,
+      "target_num": 611,
+      "relation": "derived_from",
+      "note": "Root-cause dissection of MS 408's 36.2% antisymmetry: -7.26 SD below token-matched Celsus (p=0.005) and -6.68 SD below Old Italian (p=0.005) across Top-10..40 and single sections; driven by ultra-symmetric bidirectional clusters (ar<->al S=+1.95, qokeedy<->qokedy S=+1.73, A=+0.02)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp610",
+      "target": "Exp613",
+      "source_num": 610,
+      "target_num": 613,
+      "relation": "synthesizes",
+      "note": "12-corpus cross-genre & cipher antisymmetry showdown: Latin Apicius Recipes ranks #1 closest to MS 408 (dist=0.704, A=43.8%, only natural corpus with r_S>r_A), Greshko Naibbe hits A=39.5%, while Timm-Schinner fails A-flow (r_A=+0.11, p=0.26 NULL)",
       "evidence_source": "curated"
     }
   ]

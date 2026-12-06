@@ -227,6 +227,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (605, 608, "derived_from", "Unified Currier-B qo- blocker/launcher audit (Odd->Even r=+0.922, p=2.2e-11): inline [R+L]/aiin/-in/-or block qo- (2.3-7.8%, [R+L] vs L-only OR=0.154, p=5.9e-5), -edy/-ey launch qo- (31-39%), cross-line ONLY -m blocks qo- (6.96% vs 12.94%, p=1.7e-5)"),
     (606, 609, "derived_from", "Paired-leaf Recto-vs-Verso seesaw test: whole-page mean is 100% conserved (p=0.34-1.00), while Verso diverges significantly at Q5 (Cur-B -ey +4.59pp p=0.0096; Cur-A qo- -4.28pp p=0.0039 on both Odd & Even leaves)"),
     (607, 610, "narrows", "Orthogonal S vs A Top-15 QAP showdown falsifies Forward-European exclusivity (pure A: Mirror +3.03 > Chinese +2.34 > Fwd +2.07; PosCtrl +3.19, Shuf +0.09) and uncovers a sharp antisymmetric-energy gap: MS 408 36.2% vs 50.7-62.0% in all 5 natural languages"),
+    (610, 611, "derived_from", "Root-cause dissection of MS 408's 36.2% antisymmetry: -7.26 SD below token-matched Celsus (p=0.005) and -6.68 SD below Old Italian (p=0.005) across Top-10..40 and single sections; driven by ultra-symmetric bidirectional clusters (ar<->al S=+1.95, qokeedy<->qokedy S=+1.73, A=+0.02)"),
+    (608, 612, "derived_from", "Completes Currier-B clause-boundary anatomy: W_{qo+1} replicates Odd->Even r=+1.000 (avoids LINE_END OR=0.54, p=2.2e-22), and line-final -m reshapes BOTH next-line W0 (-qo/+in) AND W1 (-edy 8.8% vs 15.7%, p=1.4e-4)"),
+    (610, 613, "synthesizes", "12-corpus cross-genre & cipher antisymmetry showdown: Latin Apicius Recipes ranks #1 closest to MS 408 (dist=0.704, A=43.8%, only natural corpus with r_S>r_A), Greshko Naibbe hits A=39.5%, while Timm-Schinner fails A-flow (r_A=+0.11, p=0.26 NULL)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

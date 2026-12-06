@@ -488,6 +488,9 @@ def sync_paper_numbers() -> Path:
     r608 = load("exp608_unified_qo_blocker_audit_inline_vs_crossline.json")
     r609 = load("exp609_verso_vs_recto_q1_top_and_q5_bottom_seesaw_redistribution_test.json")
     r610 = load("exp610_external_pure_antisymmetric_directed_flow_qap_showdown.json")
+    r611 = load("exp611_ms408_low_antisymmetry_36pct_root_cause_dissection.json")
+    r612 = load("exp612_qo_post_context_and_line_final_m_clause_boundary_anatomy.json")
+    r613 = load("exp613_external_12corpora_genre_and_cipher_antisymmetry_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1143,6 +1146,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixZeroEightQoProfileR}}{{{r608['blind_odd_vs_even_trigger_profile_replication']['spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixZeroNineCurAQFiveP}}{{{r609['analyses'][3]['all_paired_leaves']['Q5_bottom20_pct']['wilcoxon_p']:.4f}}}",
         f"\\newcommand{{\\ExpSixOneZeroMsAntiPct}}{{{r610['antisymmetric_variance_pct_of_M']['MS408_Currier_B']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSixOneOneCelsBootZ}}{{{r611['token_matched_200x_bootstrap_vs_ms408']['Latin_Celsus']['ms408_z_vs_corpus']:+.2f}}}",
+        f"\\newcommand{{\\ExpSixOneTwoPostMWOneEdyOr}}{{{r612['line_final_m_anatomy']['next_line_W1_after_m'][-1]['fisher_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixOneThreeApicDist}}{{{r613['closest_external_ranking'][0]['dist_to_ms408_2d']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,325 @@
+{
+  "experiment": "Exp613 (External Decipherment Confrontation): 12-Corpus Cross-Genre & Cipher/Generator Showdown on MS 408's Low-Antisymmetry (36.2%) + High-Symmetric-Hub Signature",
+  "family_mean_antisym_var_pct": {
+    "Prose": 54.59,
+    "Verse": 53.11,
+    "Recipe_Catalog": 50.31,
+    "Cipher_Gen": 42.39
+  },
+  "all_corpora": [
+    {
+      "label": "MS408_Currier_B",
+      "family": "MS408",
+      "n_lines": 2200,
+      "n_tokens": 20626,
+      "antisym_var_pct": 38.21,
+      "odd_even_S_r": 0.6932,
+      "odd_even_S_p": 2.5e-16,
+      "odd_even_A_r": 0.5889,
+      "odd_even_A_p": 3.921e-11,
+      "signal_A_share_pct": 41.9,
+      "dist_to_ms408_2d": 0.0
+    },
+    {
+      "label": "MS408_Currier_A",
+      "family": "MS408",
+      "n_lines": 1515,
+      "n_tokens": 11154,
+      "antisym_var_pct": 51.67,
+      "odd_even_S_r": 0.2583,
+      "odd_even_S_p": 0.00781,
+      "odd_even_A_r": 0.142,
+      "odd_even_A_p": 0.1484,
+      "signal_A_share_pct": 23.2,
+      "dist_to_ms408_2d": 2.557
+    },
+    {
+      "label": "Latin_Celsus_Prose",
+      "family": "Prose",
+      "n_lines": 2200,
+      "n_tokens": 19800,
+      "antisym_var_pct": 53.69,
+      "odd_even_S_r": 0.6297,
+      "odd_even_S_p": 6.217e-13,
+      "odd_even_A_r": 0.6338,
+      "odd_even_A_p": 3.947e-13,
+      "signal_A_share_pct": 50.3,
+      "dist_to_ms408_2d": 1.58
+    },
+    {
+      "label": "Latin_Pliny_Prose",
+      "family": "Prose",
+      "n_lines": 2009,
+      "n_tokens": 18081,
+      "antisym_var_pct": 54.42,
+      "odd_even_S_r": 0.701,
+      "odd_even_S_p": 8.361e-17,
+      "odd_even_A_r": 0.8042,
+      "odd_even_A_p": 5.132e-25,
+      "signal_A_share_pct": 56.8,
+      "dist_to_ms408_2d": 1.621
+    },
+    {
+      "label": "Latin_Vitruvius_Prose",
+      "family": "Prose",
+      "n_lines": 764,
+      "n_tokens": 6876,
+      "antisym_var_pct": 60.05,
+      "odd_even_S_r": 0.2958,
+      "odd_even_S_p": 0.002187,
+      "odd_even_A_r": 0.5169,
+      "odd_even_A_p": 1.65e-08,
+      "signal_A_share_pct": 75.3,
+      "dist_to_ms408_2d": 2.953
+    },
+    {
+      "label": "Old_Italian_Prose",
+      "family": "Prose",
+      "n_lines": 2200,
+      "n_tokens": 19800,
+      "antisym_var_pct": 50.22,
+      "odd_even_S_r": 0.8173,
+      "odd_even_S_p": 2.088e-26,
+      "odd_even_A_r": 0.7683,
+      "odd_even_A_p": 1.128e-21,
+      "signal_A_share_pct": 46.9,
+      "dist_to_ms408_2d": 1.352
+    },
+    {
+      "label": "Latin_Macer_Verse",
+      "family": "Verse",
+      "n_lines": 1565,
+      "n_tokens": 14085,
+      "antisym_var_pct": 56.95,
+      "odd_even_S_r": 0.6408,
+      "odd_even_S_p": 1.817e-13,
+      "odd_even_A_r": 0.642,
+      "odd_even_A_p": 1.585e-13,
+      "signal_A_share_pct": 50.1,
+      "dist_to_ms408_2d": 1.892
+    },
+    {
+      "label": "Italian_Dante_Verse",
+      "family": "Verse",
+      "n_lines": 1275,
+      "n_tokens": 11475,
+      "antisym_var_pct": 49.27,
+      "odd_even_S_r": 0.5859,
+      "odd_even_S_p": 5.177e-11,
+      "odd_even_A_r": 0.6198,
+      "odd_even_A_p": 1.801e-12,
+      "signal_A_share_pct": 52.8,
+      "dist_to_ms408_2d": 1.229
+    },
+    {
+      "label": "Latin_Apicius_Recipes",
+      "family": "Recipe_Catalog",
+      "n_lines": 368,
+      "n_tokens": 3312,
+      "antisym_var_pct": 43.76,
+      "odd_even_S_r": 0.6065,
+      "odd_even_S_p": 7.026e-12,
+      "odd_even_A_r": 0.4717,
+      "odd_even_A_p": 3.789e-07,
+      "signal_A_share_pct": 37.7,
+      "dist_to_ms408_2d": 0.704
+    },
+    {
+      "label": "Latin_Isidore_Catalog",
+      "family": "Recipe_Catalog",
+      "n_lines": 1043,
+      "n_tokens": 9387,
+      "antisym_var_pct": 50.45,
+      "odd_even_S_r": 0.6664,
+      "odd_even_S_p": 8.629e-15,
+      "odd_even_A_r": 0.7207,
+      "odd_even_A_p": 4.429e-18,
+      "signal_A_share_pct": 53.9,
+      "dist_to_ms408_2d": 1.231
+    },
+    {
+      "label": "Chinese_Bencao_Catalog",
+      "family": "Recipe_Catalog",
+      "n_lines": 2200,
+      "n_tokens": 19800,
+      "antisym_var_pct": 52.5,
+      "odd_even_S_r": 0.8047,
+      "odd_even_S_p": 4.616e-25,
+      "odd_even_A_r": 0.7458,
+      "odd_even_A_p": 7.075e-20,
+      "signal_A_share_pct": 46.2,
+      "dist_to_ms408_2d": 1.534
+    },
+    {
+      "label": "Chinese_Shennong_Catalog",
+      "family": "Recipe_Catalog",
+      "n_lines": 2200,
+      "n_tokens": 19800,
+      "antisym_var_pct": 54.53,
+      "odd_even_S_r": 0.8086,
+      "odd_even_S_p": 1.791e-25,
+      "odd_even_A_r": 0.8507,
+      "odd_even_A_p": 1.58e-30,
+      "signal_A_share_pct": 52.5,
+      "dist_to_ms408_2d": 1.731
+    },
+    {
+      "label": "Greshko_Naibbe_Pliny_Cipher",
+      "family": "Cipher_Gen",
+      "n_lines": 2200,
+      "n_tokens": 19800,
+      "antisym_var_pct": 39.48,
+      "odd_even_S_r": 0.4451,
+      "odd_even_S_p": 1.956e-06,
+      "odd_even_A_r": 0.3917,
+      "odd_even_A_p": 3.593e-05,
+      "signal_A_share_pct": 43.6,
+      "dist_to_ms408_2d": 1.247
+    },
+    {
+      "label": "Timm_Schinner_2020_SelfCitation",
+      "family": "Cipher_Gen",
+      "n_lines": 1217,
+      "n_tokens": 10953,
+      "antisym_var_pct": 45.31,
+      "odd_even_S_r": 0.2941,
+      "odd_even_S_p": 0.002321,
+      "odd_even_A_r": 0.1109,
+      "odd_even_A_p": 0.26,
+      "signal_A_share_pct": 12.4,
+      "dist_to_ms408_2d": 2.118
+    },
+    {
+      "label": "NegCtrl_Shuffled_MS408",
+      "family": "Null_Control",
+      "n_lines": 2200,
+      "n_tokens": 20626,
+      "antisym_var_pct": 35.11,
+      "odd_even_S_r": 0.4195,
+      "odd_even_S_p": 8.393e-06,
+      "odd_even_A_r": -0.1112,
+      "odd_even_A_p": 0.2587,
+      "signal_A_share_pct": 0.0,
+      "dist_to_ms408_2d": 1.403
+    }
+  ],
+  "closest_external_ranking": [
+    {
+      "rank": 1,
+      "label": "Latin_Apicius_Recipes",
+      "family": "Recipe_Catalog",
+      "antisym_var_pct": 43.76,
+      "odd_even_S_r": 0.6065,
+      "odd_even_A_r": 0.4717,
+      "dist_to_ms408_2d": 0.704
+    },
+    {
+      "rank": 2,
+      "label": "Italian_Dante_Verse",
+      "family": "Verse",
+      "antisym_var_pct": 49.27,
+      "odd_even_S_r": 0.5859,
+      "odd_even_A_r": 0.6198,
+      "dist_to_ms408_2d": 1.229
+    },
+    {
+      "rank": 3,
+      "label": "Latin_Isidore_Catalog",
+      "family": "Recipe_Catalog",
+      "antisym_var_pct": 50.45,
+      "odd_even_S_r": 0.6664,
+      "odd_even_A_r": 0.7207,
+      "dist_to_ms408_2d": 1.231
+    },
+    {
+      "rank": 4,
+      "label": "Greshko_Naibbe_Pliny_Cipher",
+      "family": "Cipher_Gen",
+      "antisym_var_pct": 39.48,
+      "odd_even_S_r": 0.4451,
+      "odd_even_A_r": 0.3917,
+      "dist_to_ms408_2d": 1.247
+    },
+    {
+      "rank": 5,
+      "label": "Old_Italian_Prose",
+      "family": "Prose",
+      "antisym_var_pct": 50.22,
+      "odd_even_S_r": 0.8173,
+      "odd_even_A_r": 0.7683,
+      "dist_to_ms408_2d": 1.352
+    },
+    {
+      "rank": 6,
+      "label": "NegCtrl_Shuffled_MS408",
+      "family": "Null_Control",
+      "antisym_var_pct": 35.11,
+      "odd_even_S_r": 0.4195,
+      "odd_even_A_r": -0.1112,
+      "dist_to_ms408_2d": 1.403
+    },
+    {
+      "rank": 7,
+      "label": "Chinese_Bencao_Catalog",
+      "family": "Recipe_Catalog",
+      "antisym_var_pct": 52.5,
+      "odd_even_S_r": 0.8047,
+      "odd_even_A_r": 0.7458,
+      "dist_to_ms408_2d": 1.534
+    },
+    {
+      "rank": 8,
+      "label": "Latin_Celsus_Prose",
+      "family": "Prose",
+      "antisym_var_pct": 53.69,
+      "odd_even_S_r": 0.6297,
+      "odd_even_A_r": 0.6338,
+      "dist_to_ms408_2d": 1.58
+    },
+    {
+      "rank": 9,
+      "label": "Latin_Pliny_Prose",
+      "family": "Prose",
+      "antisym_var_pct": 54.42,
+      "odd_even_S_r": 0.701,
+      "odd_even_A_r": 0.8042,
+      "dist_to_ms408_2d": 1.621
+    },
+    {
+      "rank": 10,
+      "label": "Chinese_Shennong_Catalog",
+      "family": "Recipe_Catalog",
+      "antisym_var_pct": 54.53,
+      "odd_even_S_r": 0.8086,
+      "odd_even_A_r": 0.8507,
+      "dist_to_ms408_2d": 1.731
+    },
+    {
+      "rank": 11,
+      "label": "Latin_Macer_Verse",
+      "family": "Verse",
+      "antisym_var_pct": 56.95,
+      "odd_even_S_r": 0.6408,
+      "odd_even_A_r": 0.642,
+      "dist_to_ms408_2d": 1.892
+    },
+    {
+      "rank": 12,
+      "label": "Timm_Schinner_2020_SelfCitation",
+      "family": "Cipher_Gen",
+      "antisym_var_pct": 45.31,
+      "odd_even_S_r": 0.2941,
+      "odd_even_A_r": 0.1109,
+      "dist_to_ms408_2d": 2.118
+    },
+    {
+      "rank": 13,
+      "label": "Latin_Vitruvius_Prose",
+      "family": "Prose",
+      "antisym_var_pct": 60.05,
+      "odd_even_S_r": 0.2958,
+      "odd_even_A_r": 0.5169,
+      "dist_to_ms408_2d": 2.953
+    }
+  ]
+}

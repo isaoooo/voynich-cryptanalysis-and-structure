@@ -559,6 +559,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r608 = load("exp608_unified_qo_blocker_audit_inline_vs_crossline.json")
     r609 = load("exp609_verso_vs_recto_q1_top_and_q5_bottom_seesaw_redistribution_test.json")
     r610 = load("exp610_external_pure_antisymmetric_directed_flow_qap_showdown.json")
+    r611 = load("exp611_ms408_low_antisymmetry_36pct_root_cause_dissection.json")
+    r612 = load("exp612_qo_post_context_and_line_final_m_clause_boundary_anatomy.json")
+    r613 = load("exp613_external_12corpora_genre_and_cipher_antisymmetry_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1607,6 +1610,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp610_posctrl_encrypted_macer_pure_antisym_qap_perm", "positive_claim", float(r610["comparisons"][0]["pure_antisymmetric_A"]["blind_even_perm_p"])),
         ("exp610_rev_celsus_mirror_pure_antisym_qap_perm", "positive_claim", float(r610["comparisons"][6]["pure_antisymmetric_A"]["blind_even_perm_p"])),
         ("exp610_negctrl_shuffled_ms408_pure_antisym_null_check", "null_result", float(r610["comparisons"][9]["pure_antisymmetric_A"]["blind_even_perm_p"])),
+        ("exp611_ms408_low_antisym_vs_celsus_200x_boot", "positive_claim", float(r611["token_matched_200x_bootstrap_vs_ms408"]["Latin_Celsus"]["empirical_p_ms408_lower"])),
+        ("exp611_ms408_low_antisym_vs_old_italian_200x_boot", "positive_claim", float(r611["token_matched_200x_bootstrap_vs_ms408"]["Old_Italian"]["empirical_p_ms408_lower"])),
+        ("exp611_ms408_odd_even_S_replication_pearson", "positive_claim", float(r611["section_and_dialect_isolation"]["MS408_Currier_B_Full"]["odd_even_S_p"])),
+        ("exp612_post_qo_avoid_line_end_fisher", "positive_claim", float(r612["post_qo_W_plus_1_full"][-1]["fisher_p"])),
+        ("exp612_post_m_next_line_w1_edy_drop_fisher", "positive_claim", float(r612["line_final_m_anatomy"]["next_line_W1_after_m"][-1]["fisher_p"])),
+        ("exp612_m_lines_longer_mwu", "positive_claim", float(r612["line_final_m_anatomy"]["line_length"]["mwu_p"])),
+        ("exp613_apicius_odd_even_S_replication_pearson", "positive_claim", float(r613["all_corpora"][8]["odd_even_S_p"])),
+        ("exp613_timm_schinner_A_flow_null_check", "null_result", float(r613["all_corpora"][13]["odd_even_A_p"])),
+        ("exp613_shuffled_ms408_A_flow_null_check", "null_result", float(r613["all_corpora"][14]["odd_even_A_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
