@@ -1,0 +1,104 @@
+{
+  "experiment": "Exp676 (勝負手): Balneo Two Whole-Folio Modes — Labels, Layout & Zero-Circularity Non-in_n LOFO",
+  "median_aiin_pct": 41.66,
+  "low_aiin_folios": [
+    "f75r",
+    "f75v",
+    "f76r",
+    "f78v",
+    "f79r",
+    "f79v",
+    "f80r",
+    "f80v",
+    "f81r",
+    "f82v"
+  ],
+  "high_aiin_folios": [
+    "f76v",
+    "f77r",
+    "f77v",
+    "f78r",
+    "f81v",
+    "f82r",
+    "f83r",
+    "f83v",
+    "f84r",
+    "f84v"
+  ],
+  "structural_and_label_audit": {
+    "n_tokens": {
+      "low_mean": 372.4,
+      "high_mean": 321.1,
+      "mw_p": 0.1212,
+      "spearman_r": -0.3956,
+      "spearman_p": 0.08422
+    },
+    "n_lbl": {
+      "low_mean": 6.9,
+      "high_mean": 6.6,
+      "mw_p": 0.3685,
+      "spearman_r": 0.1272,
+      "spearman_p": 0.593
+    },
+    "lbl_pct": {
+      "low_mean": 1.83,
+      "high_mean": 2.08,
+      "mw_p": 0.2574,
+      "spearman_r": 0.1783,
+      "spearman_p": 0.4519
+    },
+    "n_paras": {
+      "low_mean": 5.6,
+      "high_mean": 4.2,
+      "mw_p": 0.236,
+      "spearman_r": -0.3017,
+      "spearman_p": 0.1962
+    },
+    "lines_per_para": {
+      "low_mean": 9.15,
+      "high_mean": 10.81,
+      "mw_p": 0.4272,
+      "spearman_r": 0.1941,
+      "spearman_p": 0.4121
+    },
+    "words_per_line": {
+      "low_mean": 8.92,
+      "high_mean": 8.34,
+      "mw_p": 0.4495,
+      "spearman_r": -0.082,
+      "spearman_p": 0.731
+    },
+    "l0_pf_pct": {
+      "low_mean": 25.49,
+      "high_mean": 20.24,
+      "mw_p": 0.7336,
+      "spearman_r": 0.1475,
+      "spearman_p": 0.5349
+    },
+    "wl_m_pct": {
+      "low_mean": 8.81,
+      "high_mean": 5.79,
+      "mw_p": 0.1615,
+      "spearman_r": -0.4337,
+      "spearman_p": 0.05605
+    },
+    "wl_yb_pct": {
+      "low_mean": 26.03,
+      "high_mean": 22.21,
+      "mw_p": 0.1979,
+      "spearman_r": -0.2524,
+      "spearman_p": 0.2829
+    }
+  },
+  "zero_circularity_lofo": {
+    "n_features": 13,
+    "accuracy_pct": 85.0,
+    "hits": 17,
+    "n": 20,
+    "auroc": 0.84,
+    "mw_p": 0.005665,
+    "continuous_r": 0.6574,
+    "continuous_p": 0.001634
+  },
+  "historical_plaintext_words_claimed": 0
+}

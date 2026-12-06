@@ -1,0 +1,222 @@
+{
+  "experiment": "Exp674: Why Longer Paragraphs in Stars Carry Higher W_0 P:qo — Line-Depth Ramp vs Recipe-Type Effect",
+  "sections": {
+    "S": {
+      "n_paras": 292,
+      "depth_profile": {
+        "0": {
+          "hits": 8,
+          "n": 292,
+          "pct": 2.74
+        },
+        "1": {
+          "hits": 7,
+          "n": 292,
+          "pct": 2.4
+        },
+        "2": {
+          "hits": 24,
+          "n": 239,
+          "pct": 10.04
+        },
+        "3": {
+          "hits": 10,
+          "n": 125,
+          "pct": 8.0
+        },
+        "4": {
+          "hits": 6,
+          "n": 56,
+          "pct": 10.71
+        },
+        "5+": {
+          "hits": 19,
+          "n": 160,
+          "pct": 11.88
+        }
+      },
+      "pooled_L2plus_vs_L1": {
+        "l1_pct": 2.4,
+        "l2plus_pct": 10.17,
+        "or": 4.611,
+        "p": 1.709e-05
+      },
+      "hypA_within_long_L2plus_vs_L1": {
+        "l1_pct": 5.36,
+        "l2plus_pct": 10.98,
+        "or": 2.178,
+        "p": 0.2392
+      },
+      "hypB_line1_only_long_vs_short": {
+        "short_pct": 0.6,
+        "med_pct": 4.35,
+        "long_pct": 5.36,
+        "or": 9.396,
+        "p": 0.04982,
+        "spearman_r": 0.1048,
+        "spearman_p": 0.07379
+      },
+      "hypB_line2_only_long_vs_3L": {
+        "short3_pct": 12.28,
+        "long_pct": 7.14,
+        "or": 0.549,
+        "p": 0.4284
+      },
+      "odd_even_line1": {
+        "odd": {
+          "short_pct": 1.06,
+          "long_pct": 4.0
+        },
+        "even": {
+          "short_pct": 0.0,
+          "long_pct": 6.45
+        }
+      }
+    },
+    "B": {
+      "n_paras": 88,
+      "depth_profile": {
+        "0": {
+          "hits": 9,
+          "n": 88,
+          "pct": 10.23
+        },
+        "1": {
+          "hits": 16,
+          "n": 88,
+          "pct": 18.18
+        },
+        "2": {
+          "hits": 32,
+          "n": 85,
+          "pct": 37.65
+        },
+        "3": {
+          "hits": 21,
+          "n": 80,
+          "pct": 26.25
+        },
+        "4": {
+          "hits": 21,
+          "n": 70,
+          "pct": 30.0
+        },
+        "5+": {
+          "hits": 83,
+          "n": 328,
+          "pct": 25.3
+        }
+      },
+      "pooled_L2plus_vs_L1": {
+        "l1_pct": 18.18,
+        "l2plus_pct": 27.89,
+        "or": 1.74,
+        "p": 0.06854
+      },
+      "hypA_within_long_L2plus_vs_L1": {
+        "l1_pct": 21.43,
+        "l2plus_pct": 27.88,
+        "or": 1.418,
+        "p": 0.3171
+      },
+      "hypB_line1_only_long_vs_short": {
+        "short_pct": 12.5,
+        "med_pct": 0.0,
+        "long_pct": 21.43,
+        "or": 1.909,
+        "p": 1.0,
+        "spearman_r": 0.0606,
+        "spearman_p": 0.575
+      },
+      "hypB_line2_only_long_vs_3L": {
+        "short3_pct": 60.0,
+        "long_pct": 37.14,
+        "or": 0.394,
+        "p": 0.3687
+      },
+      "odd_even_line1": {
+        "odd": {
+          "short_pct": 0.0,
+          "long_pct": 24.32
+        },
+        "even": {
+          "short_pct": 20.0,
+          "long_pct": 18.18
+        }
+      }
+    },
+    "H_B": {
+      "n_paras": 66,
+      "depth_profile": {
+        "0": {
+          "hits": 0,
+          "n": 66,
+          "pct": 0.0
+        },
+        "1": {
+          "hits": 4,
+          "n": 66,
+          "pct": 6.06
+        },
+        "2": {
+          "hits": 9,
+          "n": 63,
+          "pct": 14.29
+        },
+        "3": {
+          "hits": 3,
+          "n": 56,
+          "pct": 5.36
+        },
+        "4": {
+          "hits": 6,
+          "n": 49,
+          "pct": 12.24
+        },
+        "5+": {
+          "hits": 4,
+          "n": 77,
+          "pct": 5.19
+        }
+      },
+      "pooled_L2plus_vs_L1": {
+        "l1_pct": 6.06,
+        "l2plus_pct": 8.98,
+        "or": 1.529,
+        "p": 0.6175
+      },
+      "hypA_within_long_L2plus_vs_L1": {
+        "l1_pct": 4.08,
+        "l2plus_pct": 9.82,
+        "or": 2.559,
+        "p": 0.2704
+      },
+      "hypB_line1_only_long_vs_short": {
+        "short_pct": 20.0,
+        "med_pct": 0.0,
+        "long_pct": 4.08,
+        "or": 0.17,
+        "p": 0.1297,
+        "spearman_r": -0.1033,
+        "spearman_p": 0.4091
+      },
+      "hypB_line2_only_long_vs_3L": {
+        "short3_pct": 0.0,
+        "long_pct": 18.37,
+        "or": Infinity,
+        "p": 0.5833
+      },
+      "odd_even_line1": {
+        "odd": {
+          "short_pct": 0.0,
+          "long_pct": 0.0
+        },
+        "even": {
+          "short_pct": 33.33,
+          "long_pct": 10.0
+        }
+      }
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

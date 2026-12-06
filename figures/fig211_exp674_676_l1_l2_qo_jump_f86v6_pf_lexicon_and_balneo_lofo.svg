@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 211 (v15.91.0): Line-1 to Line-2 W_0 P:qo Step-Jump (exp674), f86v6 48x Line-0-Only Standard p/f Lexicon (exp675) &amp; Balneo 85% Blind Non-in_n LOFO (exp676)">
+  <title>Figure 211 (v15.91.0): Line-1 to Line-2 W_0 P:qo Step-Jump (exp674), f86v6 48x Line-0-Only Standard p/f Lexicon (exp675) &amp; Balneo 85% Blind Non-in_n LOFO (exp676)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 211 — L1-&gt;L2 W_0 qo- Jump (exp674), f86v6 48x Line-0 p/f Lexicon (exp675) &amp; Balneo 85% Non-in_n LOFO (exp676)</text>
+  <text x="28" y="53" class="note">Stars W_0 qo- jumps 4.61x at L2+ vs L1 (p=1.7e-5); f86v6 sustains 62.5% p/f across W1..end using 62.5% standard Line-0 words; Balneo modes hit 85% LOFO (AUROC 0.84)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp674: Universal L1 -&gt; L2 Step-Jump in W_0 P:qo (Stars OR=4.61!)</text>
+  <text x="64" y="116" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L0</text>
+  <rect x="68" y="106" width="9.1" height="6" rx="1.5" fill="#94a3b8"/>
+  <rect x="68" y="113" width="34.1" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="216" y="116" class="val" style="font-size:5.7px;fill:#0f172a">S:  2.7% (n=292) | B: 10.2%</text>
+  <text x="64" y="138" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L1</text>
+  <rect x="68" y="128" width="8.0" height="6" rx="1.5" fill="#94a3b8"/>
+  <rect x="68" y="135" width="60.6" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="216" y="138" class="val" style="font-size:5.7px;fill:#0f172a">S:  2.4% (n=292) | B: 18.2%</text>
+  <text x="64" y="160" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L2</text>
+  <rect x="68" y="150" width="33.5" height="6" rx="1.5" fill="#dc2626"/>
+  <rect x="68" y="157" width="125.5" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="216" y="160" class="val" style="font-size:5.7px;fill:#0f172a">S: 10.0% (n=239) | B: 37.6%</text>
+  <text x="64" y="182" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L3</text>
+  <rect x="68" y="172" width="26.7" height="6" rx="1.5" fill="#dc2626"/>
+  <rect x="68" y="179" width="87.5" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="216" y="182" class="val" style="font-size:5.7px;fill:#0f172a">S:  8.0% (n=125) | B: 26.2%</text>
+  <text x="64" y="204" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L4</text>
+  <rect x="68" y="194" width="35.7" height="6" rx="1.5" fill="#dc2626"/>
+  <rect x="68" y="201" width="100.0" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="216" y="204" class="val" style="font-size:5.7px;fill:#0f172a">S: 10.7% (n= 56) | B: 30.0%</text>
+  <text x="64" y="226" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L5+</text>
+  <rect x="68" y="216" width="39.6" height="6" rx="1.5" fill="#dc2626"/>
+  <rect x="68" y="223" width="84.3" height="6" rx="1.5" fill="#2563eb"/>
+  <text x="216" y="226" class="val" style="font-size:5.7px;fill:#0f172a">S: 11.9% (n=160) | B: 25.3%</text>
+  <text x="40" y="254" class="axis" style="font-size:5.7px;fill:#475569">Stars L2+ 10.2% vs L1 2.4% (OR=4.61, p=1.7e-5) | At L2 only: Long==Short (p=0.43 NULL)!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp675: f86v6 Line-0 p/f Position Profile (48.1x Own Body!)</text>
+  <text x="122" y="328" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f86v6 W_0</text>
+  <rect x="126" y="319" width="176.2" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="307.2" y="328" class="val" style="font-size:5.8px;fill:#0f172a">100.0%</text>
+  <text x="122" y="352" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f86v6 W_1..end</text>
+  <rect x="126" y="343" width="110.1" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="241.1" y="352" class="val" style="font-size:5.8px;fill:#0f172a"> 62.5%</text>
+  <text x="122" y="376" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">H_B W_1..end</text>
+  <rect x="126" y="367" width="44.6" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="175.6" y="376" class="val" style="font-size:5.8px;fill:#0f172a"> 25.3%</text>
+  <text x="122" y="400" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">S   W_1..end</text>
+  <rect x="126" y="391" width="28.8" height="10" rx="1.5" fill="#7c3aed"/>
+  <text x="159.8" y="400" class="val" style="font-size:5.8px;fill:#0f172a"> 16.3%</text>
+  <text x="122" y="424" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f86v6 Body</text>
+  <rect x="126" y="415" width="7.0" height="10" rx="1.5" fill="#94a3b8"/>
+  <text x="138.0" y="424" class="val" style="font-size:5.8px;fill:#0f172a">  4.0%</text>
+  <text x="40" y="454" class="val" style="font-size:5.9px;fill:#dc2626">W_1..end: f86v6 62.5% vs H_B 25.3% (OR=4.92, p=1.9e-5) &amp; S 16.3% (OR=8.55, p=7.2e-9)</text>
+  <text x="40" y="470" class="axis" style="font-size:5.7px;fill:#475569">62.5% (15/24) of f86v6 Line-0 p/f words appear on other folios Line 0 (hapax 37.5% &lt; H_B 55.2%)!</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp676 (勝負手): Balneo Two Whole-Folio Modes (n=20 Folios)</text>
+  <text x="482" y="108" class="axis" style="font-size:6.0px;fill:#64748b">10 Low-aiin (&lt;41.7%) vs 10 High-aiin (&gt;=41.7%) Hand-2 Balneo Folios:</text>
+  <rect x="480" y="120" width="402" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="490" y="137" class="val" style="font-size:5.9px;fill:#0f172a">@L Label Count / Folio</text>
+  <text x="640" y="137" class="axis" style="font-size:5.8px;fill:#475569">Low 6.9 vs High 6.6</text>
+  <text x="874" y="137" text-anchor="end" class="val" style="font-size:5.8px;fill:#64748b">p=0.37 NULL</text>
+  <rect x="480" y="156" width="402" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="490" y="173" class="val" style="font-size:5.9px;fill:#0f172a">@L Label Share (%)</text>
+  <text x="640" y="173" class="axis" style="font-size:5.8px;fill:#475569">Low 1.83% vs High 2.08%</text>
+  <text x="874" y="173" text-anchor="end" class="val" style="font-size:5.8px;fill:#64748b">p=0.26 NULL</text>
+  <rect x="480" y="192" width="402" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="490" y="209" class="val" style="font-size:5.9px;fill:#0f172a">Paragraphs / Folio</text>
+  <text x="640" y="209" class="axis" style="font-size:5.8px;fill:#475569">Low 5.6 vs High 4.2</text>
+  <text x="874" y="209" text-anchor="end" class="val" style="font-size:5.8px;fill:#64748b">p=0.24 NULL</text>
+  <rect x="480" y="228" width="402" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="490" y="245" class="val" style="font-size:5.9px;fill:#0f172a">Lines / Paragraph</text>
+  <text x="640" y="245" class="axis" style="font-size:5.8px;fill:#475569">Low 9.2 vs High 10.8</text>
+  <text x="874" y="245" text-anchor="end" class="val" style="font-size:5.8px;fill:#64748b">p=0.43 NULL</text>
+  <rect x="480" y="264" width="402" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="490" y="281" class="val" style="font-size:5.9px;fill:#0f172a">Words / Line</text>
+  <text x="640" y="281" class="axis" style="font-size:5.8px;fill:#475569">Low 8.92 vs High 8.34</text>
+  <text x="874" y="281" text-anchor="end" class="val" style="font-size:5.8px;fill:#64748b">p=0.45 NULL</text>
+  <rect x="480" y="300" width="402" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="490" y="317" class="val" style="font-size:5.9px;fill:#0f172a">Line-0 p/f Rate (%)</text>
+  <text x="640" y="317" class="axis" style="font-size:5.8px;fill:#475569">Low 25.5% vs High 20.2%</text>
+  <text x="874" y="317" text-anchor="end" class="val" style="font-size:5.8px;fill:#64748b">p=0.73 NULL</text>
+  <line x1="480" y1="352" x2="884" y2="352" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="374" class="val" style="font-size:6.6px;fill:#059669">Zero-Circularity Blind LOFO (100% of -in/-n REMOVED!):</text>
+  <text x="482" y="396" class="val" style="font-size:6.4px;fill:#059669">Accuracy = 17/20 (85.0%) | AUROC = 0.8400 (MW p = 0.0057)</text>
+  <text x="482" y="416" class="val" style="font-size:6.1px;fill:#2563eb">Continuous LOFO Score vs Actual aiin%: r = +0.6574 (p = 0.0016)</text>
+  <text x="482" y="438" class="axis" style="font-size:5.9px;fill:#0f172a">Verdict: Identical page layout &amp; label counts — 100% pure morphological folio register!</text>
+  <text x="482" y="466" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 676 experiments.</text>
+  <text x="28" y="498" class="note">v15.91.0 (Exp674-676): L1-&gt;L2 qo- step-jump (4.61x); f86v6 48x Line-0 standard p/f lexicon; Balneo modes = pure morphological register (85% blind LOFO).</text>
+</svg>

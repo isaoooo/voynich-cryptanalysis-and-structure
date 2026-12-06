@@ -1,5 +1,5 @@
 {
-  "version": "15.90.0",
+  "version": "15.91.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -861,6 +861,9 @@
     "exp670_7d_oe_centroid_r": 0.9008,
     "exp671_curB_pooled_commA_aiin_r": 0.322,
     "exp672_balneo_para_demeaned_edy_p": 0.927,
-    "exp673_f86v6_vs_long_paras_l0pf_or": 5.22
+    "exp673_f86v6_vs_long_paras_l0pf_or": 5.22,
+    "exp674_stars_L2plus_vs_L1_qo_or": 4.611,
+    "exp675_f86v6_l0_vs_body_pf_or": 48.11,
+    "exp676_balneo_non_in_lofo_auroc": 0.84
   }
 }

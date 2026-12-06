@@ -551,6 +551,9 @@ def sync_paper_numbers() -> Path:
     r671 = load("exp671_currierB_cross_section_aiin_edy_ar_replication.json")
     r672 = load("exp672_multiscale_spatial_turnon_aiin_edy_ar_line_para_folio.json")
     r673 = load("exp673_codex_wide_paragraph_length_vs_line0_pf_and_qo_scaling.json")
+    r674 = load("exp674_stars_paragraph_length_w0_qo_depth_vs_type.json")
+    r675 = load("exp675_f86v6_line0_pf_header_lexical_and_positional_anatomy.json")
+    r676 = load("exp676_balneo_two_folio_modes_labels_layout_and_lofo.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1269,6 +1272,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixSevenOneCurBCommAR}}{{{r671['subsets']['CurB_Pooled_SecDemeaned']['correlations']['comm_a']['all_r']:+.3f}}}",
         f"\\newcommand{{\\ExpSixSevenTwoLineDmP}}{{{r672['hand2_balneo']['scale1_para_demeaned_line']['edy_p']:.3f}}}",
         f"\\newcommand{{\\ExpSixSevenThreeLongPfOr}}{{{r673['f86v6_length_matched_control']['ALL_LONG']['f86v6_vs_ctrl_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixSevenFourStarsJumpOr}}{{{r674['sections']['S']['pooled_L2plus_vs_L1']['or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixSevenFiveLzeroBodyOr}}{{{r675['f86v6_l0_vs_body']['or']:.1f}}}",
+        f"\\newcommand{{\\ExpSixSevenSixBalneoAuroc}}{{{r676['zero_circularity_lofo']['auroc']:.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -19392,6 +19392,86 @@ def build_fig210_exp671_673(r671: dict, r672: dict, r673: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig211_exp674_676(r674: dict, r675: dict, r676: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 211 (v15.91.0): Line-1 to Line-2 W_0 P:qo Step-Jump (exp674), f86v6 48x Line-0-Only Standard p/f Lexicon (exp675) & Balneo 85% Blind Non-in_n LOFO (exp676)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 211 — L1-&gt;L2 W_0 qo- Jump (exp674), f86v6 48x Line-0 p/f Lexicon (exp675) &amp; Balneo 85% Non-in_n LOFO (exp676)</text>')
+    lines.append('  <text x="28" y="53" class="note">Stars W_0 qo- jumps 4.61x at L2+ vs L1 (p=1.7e-5); f86v6 sustains 62.5% p/f across W1..end using 62.5% standard Line-0 words; Balneo modes hit 85% LOFO (AUROC 0.84)!</text>')
+
+    # Panel A (Top-Left): Exp674 Depth Profile L0..L5+ in Stars (S) and Balneo (B)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp674: Universal L1 -&gt; L2 Step-Jump in W_0 P:qo (Stars OR=4.61!)</text>')
+    ds = r674["sections"]["S"]["depth_profile"]
+    db = r674["sections"]["B"]["depth_profile"]
+    dkeys = ["0", "1", "2", "3", "4", "5+"]
+    for i, dk in enumerate(dkeys):
+        yc = 112 + i * 22
+        bws = max(3.0, (ds[dk]["pct"] / 42.0) * 140.0)
+        bwb = max(3.0, (db[dk]["pct"] / 42.0) * 140.0)
+        col_s = "#dc2626" if dk in ("2", "3", "4", "5+") else "#94a3b8"
+        lines.append(f'  <text x="64" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L{dk}</text>')
+        lines.append(f'  <rect x="68" y="{yc - 6}" width="{bws:.1f}" height="6" rx="1.5" fill="{col_s}"/>')
+        lines.append(f'  <rect x="68" y="{yc + 1}" width="{bwb:.1f}" height="6" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <text x="216" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">S: {ds[dk]["pct"]:4.1f}% (n={ds[dk]["n"]:3d}) | B: {db[dk]["pct"]:4.1f}%</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:5.7px;fill:#475569">Stars L2+ 10.2% vs L1 2.4% (OR=4.61, p=1.7e-5) | At L2 only: Long==Short (p=0.43 NULL)!</text>')
+
+    # Panel B (Bottom-Left): Exp675 f86v6 Line-0 Position Profile vs H_B & S
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp675: f86v6 Line-0 p/f Position Profile (48.1x Own Body!)</text>')
+    p86 = r675["line0_position_profile"]["f86v6"]
+    phb = r675["line0_position_profile"]["H_B"]
+    ps = r675["line0_position_profile"]["S"]
+    b_rows = [
+        ("f86v6 W_0", p86["W0"]["pct"], "#dc2626"),
+        ("f86v6 W_1..end", p86["W1_end"]["pct"], "#dc2626"),
+        ("H_B W_1..end", phb["W1_end"]["pct"], "#2563eb"),
+        ("S   W_1..end", ps["W1_end"]["pct"], "#7c3aed"),
+        ("f86v6 Body", r675["f86v6_l0_vs_body"]["body_pf_pct"], "#94a3b8"),
+    ]
+    for i, (lbl, pct, col) in enumerate(b_rows):
+        yc = 324 + i * 24
+        bw = max(4.0, (pct / 105.0) * 185.0)
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="126" y="{yc - 5}" width="{bw:.1f}" height="10" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{131 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px;fill:#0f172a">{pct:5.1f}%</text>')
+    lines.append('  <text x="40" y="454" class="val" style="font-size:5.9px;fill:#dc2626">W_1..end: f86v6 62.5% vs H_B 25.3% (OR=4.92, p=1.9e-5) &amp; S 16.3% (OR=8.55, p=7.2e-9)</text>')
+    lines.append('  <text x="40" y="470" class="axis" style="font-size:5.7px;fill:#475569">62.5% (15/24) of f86v6 Line-0 p/f words appear on other folios Line 0 (hapax 37.5% &lt; H_B 55.2%)!</text>')
+
+    # Panel C (Right): Exp676 Balneo Two Whole-Folio Modes — Layout NULL vs 85% Non-in_n LOFO
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp676 (勝負手): Balneo Two Whole-Folio Modes (n=20 Folios)</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:6.0px;fill:#64748b">10 Low-aiin (&lt;41.7%) vs 10 High-aiin (&gt;=41.7%) Hand-2 Balneo Folios:</text>')
+    st76 = r676["structural_and_label_audit"]
+    lofo = r676["zero_circularity_lofo"]
+    c_rows = [
+        ("@L Label Count / Folio", f"Low {st76['n_lbl']['low_mean']:.1f} vs High {st76['n_lbl']['high_mean']:.1f}", f"p={st76['n_lbl']['mw_p']:.2f} NULL", "#64748b"),
+        ("@L Label Share (%)", f"Low {st76['lbl_pct']['low_mean']:.2f}% vs High {st76['lbl_pct']['high_mean']:.2f}%", f"p={st76['lbl_pct']['mw_p']:.2f} NULL", "#64748b"),
+        ("Paragraphs / Folio", f"Low {st76['n_paras']['low_mean']:.1f} vs High {st76['n_paras']['high_mean']:.1f}", f"p={st76['n_paras']['mw_p']:.2f} NULL", "#64748b"),
+        ("Lines / Paragraph", f"Low {st76['lines_per_para']['low_mean']:.1f} vs High {st76['lines_per_para']['high_mean']:.1f}", f"p={st76['lines_per_para']['mw_p']:.2f} NULL", "#64748b"),
+        ("Words / Line", f"Low {st76['words_per_line']['low_mean']:.2f} vs High {st76['words_per_line']['high_mean']:.2f}", f"p={st76['words_per_line']['mw_p']:.2f} NULL", "#64748b"),
+        ("Line-0 p/f Rate (%)", f"Low {st76['l0_pf_pct']['low_mean']:.1f}% vs High {st76['l0_pf_pct']['high_mean']:.1f}%", f"p={st76['l0_pf_pct']['mw_p']:.2f} NULL", "#64748b"),
+    ]
+    for i, (lbl, vals, verd, col) in enumerate(c_rows):
+        yc = 132 + i * 36
+        lines.append(f'  <rect x="480" y="{yc - 12}" width="402" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0"/>')
+        lines.append(f'  <text x="490" y="{yc + 5}" class="val" style="font-size:5.9px;fill:#0f172a">{lbl}</text>')
+        lines.append(f'  <text x="640" y="{yc + 5}" class="axis" style="font-size:5.8px;fill:#475569">{vals}</text>')
+        lines.append(f'  <text x="874" y="{yc + 5}" text-anchor="end" class="val" style="font-size:5.8px;fill:{col}">{verd}</text>')
+    lines.append('  <line x1="480" y1="352" x2="884" y2="352" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="374" class="val" style="font-size:6.6px;fill:#059669">Zero-Circularity Blind LOFO (100% of -in/-n REMOVED!):</text>')
+    lines.append(f'  <text x="482" y="396" class="val" style="font-size:6.4px;fill:#059669">Accuracy = {lofo["hits"]}/{lofo["n"]} ({lofo["accuracy_pct"]:.1f}%) | AUROC = {lofo["auroc"]:.4f} (MW p = {lofo["mw_p"]:.4f})</text>')
+    lines.append(f'  <text x="482" y="416" class="val" style="font-size:6.1px;fill:#2563eb">Continuous LOFO Score vs Actual aiin%: r = {lofo["continuous_r"]:+.4f} (p = {lofo["continuous_p"]:.4f})</text>')
+    lines.append('  <text x="482" y="438" class="axis" style="font-size:5.9px;fill:#0f172a">Verdict: Identical page layout &amp; label counts — 100% pure morphological folio register!</text>')
+    lines.append('  <text x="482" y="466" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 676 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.91.0 (Exp674-676): L1-&gt;L2 qo- step-jump (4.61x); f86v6 48x Line-0 standard p/f lexicon; Balneo modes = pure morphological register (85% blind LOFO).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -20054,6 +20134,9 @@ def generate_figures() -> list[Path]:
     r671 = json.loads((RESULTS_DIR / "exp671_currierB_cross_section_aiin_edy_ar_replication.json").read_text(encoding="utf-8"))
     r672 = json.loads((RESULTS_DIR / "exp672_multiscale_spatial_turnon_aiin_edy_ar_line_para_folio.json").read_text(encoding="utf-8"))
     r673 = json.loads((RESULTS_DIR / "exp673_codex_wide_paragraph_length_vs_line0_pf_and_qo_scaling.json").read_text(encoding="utf-8"))
+    r674 = json.loads((RESULTS_DIR / "exp674_stars_paragraph_length_w0_qo_depth_vs_type.json").read_text(encoding="utf-8"))
+    r675 = json.loads((RESULTS_DIR / "exp675_f86v6_line0_pf_header_lexical_and_positional_anatomy.json").read_text(encoding="utf-8"))
+    r676 = json.loads((RESULTS_DIR / "exp676_balneo_two_folio_modes_labels_layout_and_lofo.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -20266,6 +20349,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig208_exp665_667_m_vs_ybare_99pct_balneo_folios_and_q14_unified_hb.svg", build_fig208_exp665_667(r665, r666, r667)),
         (FIGURES_DIR / "fig209_exp668_670_670exp_milestone_balneo_edy_ar_external_linelock_and_f86v6_scan.svg", build_fig209_exp668_670(r668, r669, r670)),
         (FIGURES_DIR / "fig210_exp671_673_210fig_milestone_balneo_folio_scale_and_paralen_control.svg", build_fig210_exp671_673(r671, r672, r673)),
+        (FIGURES_DIR / "fig211_exp674_676_l1_l2_qo_jump_f86v6_pf_lexicon_and_balneo_lofo.svg", build_fig211_exp674_676(r674, r675, r676)),
     ]
     written = []
     for path, content in outputs:

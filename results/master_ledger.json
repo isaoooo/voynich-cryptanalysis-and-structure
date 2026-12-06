@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 673,
+  "n_experiments_indexed": 676,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Why_Stars_Longer_Paragraphs_Carry_Higher_W0_qo_Line_Depth_vs_Recipe_Type",
-      "title_ja": "疑問1：【Exp673の新発見・W4】Exp673で星章（Q20・292段落）では **段落が長いほど本文の行頭 `qo-` 率が上がる（`r=+0.260, p=6.8e-6`）** ことが見つかった。これは「段落の後半の行ほど `qo-` が増える（行の深さ効果）」なのか、それとも「長いレシピ段落そのものが最初から `qo-` 型の別ジャンル」なのか？（W4）",
-      "why_new_ja": "段落内部の行番号（2行目 vs 3行目 vs 4行目以降）で分解すれば、手順の進行効果かレシピ類型の差かを1発で切り分けられる。"
+      "id": "Q1_Why_Line1_Suppresses_W0_qo_Across_All_3_CurrierB_Sections_Line0_m_vs_PostHeader_Slot",
+      "title_ja": "疑問1：【Exp674の新発見・W4】Exp674で星章（`2.4% → 10.2%, OR=4.61, p=1.7e-5`）・浴場（`18.2% → 37.6%`）・植物B（`6.1% → 14.3%`）の3章すべてで、**段落2行目（`Line 1`）だけ行頭 `qo-` が強く抑えられ、3行目（`Line 2`）から一気に跳ねる段差** が見つかった。これは1行目（`Line 0`）が `-m` で終わるせいなのか、それとも `Line 0` が `-m` で終わらない場合でも `Line 1` 自体に独自の「見出し直後ルール」があるのか？（W4）",
+      "why_new_ja": "`Line 0` の行末語尾（`-m` vs 非 `-m`）を統制すれば、既知の `-m → 次行 qo- 抑圧` の副産物か、独立した「段落2行目の専用文法」かが1発で決着する。"
     },
     {
-      "id": "Q2_Lexical_Anatomy_of_f86v6_5_22x_Line0_pf_Header_Outlier",
-      "title_ja": "疑問2：【Exp673の `f86v6` 5.22倍異常の語彙解剖・W3/W4】同じ長さの長い段落（99個）と比べても `f86v6` の1行目 `p/f` 率（`66.7%`）は **5.22倍（`p=2.4e-6`）** と飛び抜けていた。この `f86v6` の24個の `p/f` 単語は、植物Bや星章の見出しに普通に出る既知の `p/f` 語彙なのか、それとも `f86v6` だけの独自語彙なのか？（W3/W4）",
-      "why_new_ja": "`f86v6` の見出し語彙が他章のどの見出し語彙と重なるかを調べれば、第14折込の最終ページ `f86v6` の役割（総目次／特殊注記）が見えてくる。"
+      "id": "Q2_Feature_Drivers_and_Label_Echo_of_Balneo_85pct_Non_in_LOFO_Two_Folio_Modes",
+      "title_ja": "疑問2：【Exp676の浴場2モード85%盲検LOFOの深掘り・W3/W4】Exp676で浴場章20ページの2モードはページ構造・ラベル数が完全同一（9指標すべてNULL）なのに、`-in/-n` を100%抜いた語尾・語頭だけで **85.0%（AUROC=0.840, p=0.0057）** で盲検予測できた。この2モードを最も強く分けている具体的な語尾・語頭は何か？ またその違いは同じページの図表ラベル（`@L`）にも反映されているか？（W3/W4）",
+      "why_new_ja": "浴場章の2大ページモードを駆動する最小特徴セットと図表ラベルとの連動を確定できる。"
     },
     {
-      "id": "Q3_What_Separates_Balneo_High_ain_Folios_vs_High_aiin_Folios_Labels_and_Layout",
-      "title_ja": "疑問3：【Exp672の浴場ページ単位スイッチの正体・W3】Exp672で浴場章の `aiin ↔ -edy / ain ↔ -ar` 連動は **行内（`p=0.93`）でも段落内（`p=0.55`）でもゼロで、完全に「ページ全体」の単位でしか切り替わらない** と確定した。では `-ain` 極端ページ群（`f75r 8%, f75v 20%, f79v 24%, f80r 27%, f76r 34%`）と `-aiin` 極端ページ群（`f76v 81%, f82r 79%, f77r 73%, f83r 68%, f77v 67%`）の間で、ラベル数・語彙・段落構造にどんな違いがあるか？（W3）",
-      "why_new_ja": "ページ全体で切り替わる浴場章の2大モード（`-ain/-ar` ページ vs `-aiin/-edy` ページ）のラベル・構造差を直接比較できる。"
+      "id": "Q3_CodexWide_Scan_of_Line0_W1end_pf_Header_Density_Across_All_206_Folios",
+      "title_ja": "疑問3：【Exp675後の全手稿スキャン・W3】Exp675で `f86v6` は1行目の2語目以降（`W_1..end`）でも `62.5%` の高率で `p/f` を維持し（`H_B 25.3%` の4.9倍、`S 16.3%` の8.6倍）、しかもその62.5%が他ページの1行目にも出る標準見出し語だった。全206ページの中で、`f86v6` と同じく `W_1..end` の `p/f` 密度が飛び抜けて高いページはどこに集中しているか（折込・章境界・特定書記）？（W3）",
+      "why_new_ja": "高密度 `Line-0 p/f` ページの全手稿分布を地図化すれば、見出し行を強調する書記・折込上のルールが見える。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。210図マイルストーン（Exp671–673）で確定した浴場ページ単位スイッチと段落長制御を土台に、外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp674–676で確定した `L1→L2` `qo-` 段差・`f86v6` 標準見出し語彙・浴場85%非`-in` LOFOを土台に、外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -19351,6 +19351,105 @@
           "role": "positive_claim",
           "raw_p": 2.432e-06,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 674,
+      "exp_id": "Exp674",
+      "script": "src/exp674_stars_paragraph_length_w0_qo_depth_vs_type.py",
+      "result_json": "results/exp674_stars_paragraph_length_w0_qo_depth_vs_type.json",
+      "figure": "Fig. 211",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Exp674: Why Longer Paragraphs in Stars Carry Higher W_0 P:qo — Line-Depth Ramp vs Recipe-Type Effect",
+      "headline": "Exp674 (堅実1・W4): Why Do Longer Paragraphs in Stars (`S`, n=292) Carry Higher `W_0 P:qo`? (Line-Depth Ramp vs Recipe-Type Effect)",
+      "fdr_tests": [
+        {
+          "test_id": "exp674_stars_pooled_L2plus_vs_L1_w0_qo_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.709e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp674_stars_line2_long_vs_3L_null_check",
+          "role": "null_result",
+          "raw_p": 0.4284,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 675,
+      "exp_id": "Exp675",
+      "script": "src/exp675_f86v6_line0_pf_header_lexical_and_positional_anatomy.py",
+      "result_json": "results/exp675_f86v6_line0_pf_header_lexical_and_positional_anatomy.json",
+      "figure": "Fig. 211",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp675: Lexical & Positional Anatomy of f86v6's 5.22x Line-0 p/f Header Outlier",
+      "headline": "Exp675 (堅実2・W3/W4): Lexical Anatomy of `f86v6`'s 5.22x `Line-0 p/f` Header Outlier (24/36 Tokens) ====================================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp675_f86v6_l0_vs_own_body_pf_fisher",
+          "role": "positive_claim",
+          "raw_p": 9.724e-21,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp675_f86v6_vs_HB_W1end_pf_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.903e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp675_f86v6_vs_S_W1end_pf_fisher",
+          "role": "positive_claim",
+          "raw_p": 7.204e-09,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 676,
+      "exp_id": "Exp676",
+      "script": "src/exp676_balneo_two_folio_modes_labels_layout_and_lofo.py",
+      "result_json": "results/exp676_balneo_two_folio_modes_labels_layout_and_lofo.json",
+      "figure": "Fig. 211",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp676 (勝負手): Balneo Two Whole-Folio Modes — Labels, Layout & Zero-Circularity Non-in_n LOFO",
+      "headline": "Exp676 (勝負手・W3): Deep Structural, Label & Non-`aiin` LOFO Anatomy of Balneo's Two Whole-Folio Modes (10 Low-`aiin` / `-ain`-Rich Folios vs 10 High-`aiin` Folios)",
+      "fdr_tests": [
+        {
+          "test_id": "exp676_balneo_non_in_lofo_auroc_mwu",
+          "role": "positive_claim",
+          "raw_p": 0.005665,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp676_balneo_non_in_lofo_continuous_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.001634,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp676_balneo_label_count_mode_null_check",
+          "role": "null_result",
+          "raw_p": 0.3685,
+          "survives_fdr_005": false
         }
       ]
     }

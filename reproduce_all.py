@@ -689,6 +689,9 @@ from exp670_670exp_milestone_f86v6_full_ms_2axis_scan import run_exp670
 from exp671_currierB_cross_section_aiin_edy_ar_replication import run_exp671
 from exp672_multiscale_spatial_turnon_aiin_edy_ar_line_para_folio import run_exp672
 from exp673_codex_wide_paragraph_length_vs_line0_pf_and_qo_scaling import run_exp673
+from exp674_stars_paragraph_length_w0_qo_depth_vs_type import run_exp674
+from exp675_f86v6_line0_pf_header_lexical_and_positional_anatomy import run_exp675
+from exp676_balneo_two_folio_modes_labels_layout_and_lofo import run_exp676
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -698,7 +701,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.90.0 — 210-Fig Milestone: 673 Experiments, 210 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.91.0 — 676 Experiments, 211 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1389,6 +1392,9 @@ def main():
     r671 = run_exp671()
     r672 = run_exp672()
     r673 = run_exp673()
+    r674 = run_exp674()
+    r675 = run_exp675()
+    r676 = run_exp676()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2267,6 +2273,9 @@ def main():
             "exp671_curB_pooled_commA_aiin_r": r671["subsets"]["CurB_Pooled_SecDemeaned"]["correlations"]["comm_a"]["all_r"],
             "exp672_balneo_para_demeaned_edy_p": r672["hand2_balneo"]["scale1_para_demeaned_line"]["edy_p"],
             "exp673_f86v6_vs_long_paras_l0pf_or": r673["f86v6_length_matched_control"]["ALL_LONG"]["f86v6_vs_ctrl_or"],
+            "exp674_stars_L2plus_vs_L1_qo_or": r674["sections"]["S"]["pooled_L2plus_vs_L1"]["or"],
+            "exp675_f86v6_l0_vs_body_pf_or": r675["f86v6_l0_vs_body"]["or"],
+            "exp676_balneo_non_in_lofo_auroc": r676["zero_circularity_lofo"]["auroc"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

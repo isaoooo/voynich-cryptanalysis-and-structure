@@ -622,6 +622,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r671 = load("exp671_currierB_cross_section_aiin_edy_ar_replication.json")
     r672 = load("exp672_multiscale_spatial_turnon_aiin_edy_ar_line_para_folio.json")
     r673 = load("exp673_codex_wide_paragraph_length_vs_line0_pf_and_qo_scaling.json")
+    r674 = load("exp674_stars_paragraph_length_w0_qo_depth_vs_type.json")
+    r675 = load("exp675_f86v6_line0_pf_header_lexical_and_positional_anatomy.json")
+    r676 = load("exp676_balneo_two_folio_modes_labels_layout_and_lofo.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1815,6 +1818,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp673_stars_paralen_vs_w0_qo_spearman", "positive_claim", float(r673["scaling_by_group"]["S"]["w0_qo_p"])),
         ("exp673_herbalA_paralen_vs_l0len_spearman", "positive_claim", float(r673["scaling_by_group"]["H_A"]["l0_len_p"])),
         ("exp673_f86v6_vs_all_long_paras_l0pf_fisher", "positive_claim", float(r673["f86v6_length_matched_control"]["ALL_LONG"]["p"])),
+        ("exp674_stars_pooled_L2plus_vs_L1_w0_qo_fisher", "positive_claim", float(r674["sections"]["S"]["pooled_L2plus_vs_L1"]["p"])),
+        ("exp674_stars_line2_long_vs_3L_null_check", "null_result", float(r674["sections"]["S"]["hypB_line2_only_long_vs_3L"]["p"])),
+        ("exp675_f86v6_l0_vs_own_body_pf_fisher", "positive_claim", float(r675["f86v6_l0_vs_body"]["p"])),
+        ("exp675_f86v6_vs_HB_W1end_pf_fisher", "positive_claim", float(r675["line0_position_profile"]["f86v6_vs_HB_W1end"]["p"])),
+        ("exp675_f86v6_vs_S_W1end_pf_fisher", "positive_claim", float(r675["line0_position_profile"]["f86v6_vs_S_W1end"]["p"])),
+        ("exp676_balneo_non_in_lofo_auroc_mwu", "positive_claim", float(r676["zero_circularity_lofo"]["mw_p"])),
+        ("exp676_balneo_non_in_lofo_continuous_spearman", "positive_claim", float(r676["zero_circularity_lofo"]["continuous_p"])),
+        ("exp676_balneo_label_count_mode_null_check", "null_result", float(r676["structural_and_label_audit"]["n_lbl"]["mw_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
