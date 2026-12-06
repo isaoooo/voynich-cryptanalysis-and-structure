@@ -647,6 +647,9 @@ def sync_paper_numbers() -> Path:
     r767 = load("exp767_zodiac_decouple_latin_signs_hebrew_vs_solar_declination.json")
     r768 = load("exp768_zodiac_non_ae_residual_tokens_12month_scan.json")
     r769 = load("exp769_whole_ms_nontop100_orthodist_topic_and_latin_control.json")
+    r770 = load("exp770_770exp_milestone_length_matched_abjad_latin_and_lev1_control.json")
+    r771 = load("exp771_zodiac_unified_final_y_vs_va_12month_compression.json")
+    r772 = load("exp772_ms408_s2_levle2_parent_cooccurrence_lexicon_vs_mutation.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1461,6 +1464,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenSixSevenDeclHebP}}{{{r767['summary']['decl_given_hebrew_p']:.4f}}}",
         f"\\newcommand{{\\ExpSevenSixEightYbareQ}}{{{next(m['q_fdr'] for m in r768['metrics'] if m['metric'] == 'ends_y_bare_pct'):.4f}}}",
         f"\\newcommand{{\\ExpSevenSixNineMsLofo}}{{{r769['summary']['ms408_s3_lofo_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSevenSevenZeroAbjLofo}}{{{r770['summary']['abjad_r1_lofo']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSevenSevenOneMTwoR}}{{{r771['summary']['m2_lomo_r2']:.3f}}}",
+        f"\\newcommand{{\\ExpSevenSevenTwoFolZ}}{{{r772['summary']['ms408_fol_z']:+.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,5 +1,5 @@
 {
-  "version": "15.122.0",
+  "version": "15.123.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -957,6 +957,9 @@
     "exp766_top_model_r": -0.89,
     "exp767_decl_given_heb_p": 0.0335,
     "exp768_ybare_q": 0.0159,
-    "exp769_ms408_s3_lofo": 11.7
+    "exp769_ms408_s3_lofo": 11.7,
+    "exp770_abjad_r1_lofo": 100.0,
+    "exp771_m2_lomo_r2": 0.346,
+    "exp772_ms408_fol_z": 7.19
   }
 }

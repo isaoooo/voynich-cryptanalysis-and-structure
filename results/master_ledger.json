@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 769,
+  "n_experiments_indexed": 772,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Length_Matched_RawWord_and_Abjad_Latin_Control_for_Exp769",
-      "title_ja": "疑問1：【堅実1（770実験節目）・`Exp769` の MS 408 `S3 (Lev>2)` 崩壊（`9.1%`, LOFO `11.7%`, 反復 `0.28%` vs ラテン語 `63.5%`, `100%`, `6.90%`）は、語幹長の差による交絡ではないか？・W1/W2】語長を厳密に揃えた「MS 408 生単語 vs 語長一致・アブジャドラテン語」および `Lev<=1` 基準でも同じ格差が残るかを検証する。（W1/W2）",
-      "why_new_ja": "語長差による編集距離の交絡を完全排除し、MS 408 の希少語彙構造が自然言語と本質的に異なるかを確定できる。"
+      "id": "Q1_S2_Parent_Cooccurrence_Stratified_by_5Sections_and_5Scribes",
+      "title_ja": "疑問1：【堅実1・`Exp772` の `S2 (Lev==1)` 同一葉親語幹共起（`+7.20pp, z=+7.19`、ラテン語の `4.1倍`）は、全5章・全5書記に普遍的か、それとも特定の方言・書記に偏るか？・W1/W2】5章別・5書記別に `S2` 親語幹共起の超過量と `z` 値を分解し、写本共通の生成機構か個別書記の癖かを特定する。（W1/W2）",
+      "why_new_ja": "局所変異生成が写本全体の共通ルールか特定書記（例：書記1や書記2）固有の現象かを直接切り分けられる。"
     },
     {
-      "id": "Q2_Zodiac_Unified_Final_Y_vs_Va_12Month_Compression_Audit",
-      "title_ja": "疑問2：【堅実2・`Exp764`/`Exp768` で黄道 `@Lz` の冬に同時急増した `-edy`, `-ey`, `-y_bare` の3語尾は、実は単一の「語末 `-y` vs `V:a`」二項切替で100%統合できるか？・W3/W4】全 `@Lz` 語を語末 `-y` 群 vs `V:a` 群に統合し、太陽赤緯との相関・AICc・同一語基反転を検証する。（W3/W4）",
-      "why_new_ja": "黄道12ヶ月の複数語尾変動が1本の単純ルール（`-y` 対 `V:a`）に還元できるかを確定できる。"
+      "id": "Q2_S2_Parent_Child_Temporal_Order_and_Edit_Operation_Anatomy",
+      "title_ja": "疑問2：【堅実2・同一葉で共起する `Top-100 親語幹` と `S2 (Lev==1) 子語幹` には「親が先に出て子が後に出る」時間的方向性（前→後）や、特定の1文字変異操作（置換 vs 挿入 vs 削除・どの文字ペア）の偏りがあるか？・W2/W4】ページ上の初出順（親先 vs 子先）と1文字編集操作の内訳をラテン語対照と比較する。（W2/W4）",
+      "why_new_ja": "書記がページを書き進めながら親語幹を1文字変異させているのか、静的な共通語彙テンプレートから引いているのかを直接判定できる。"
     },
     {
-      "id": "Q3_MS408_S2_LevLE2_Stems_Parent_Cooccurrence_Real_Lexicon_vs_Mutation",
-      "title_ja": "疑問3：【本丸・MS 408 の内容語幹の `54.9%` を占める `S2 (Lev<=2)` 語幹は、独立した別単語（層4）なのか、それとも同一葉に出現する「上位100親語幹の局所的な綴り変異（層3）」なのか？・W1/W2/W4】各 `S2` 語幹の最近傍 Top-100 親語幹が「同じ葉（および同じ行）」に偶然以上に共起するかを、語長・文字組成を揃えたラテン語陽性対照と直接比較する。（W1/W2/W4）",
-      "why_new_ja": "MS 408 の中核を占める `54.9%` の語幹群が「独立した語彙（層4）」か「約100個の親語幹からの局所変異生成（層3）」かを直接判定できる。"
+      "id": "Q3_Reverse_Collapse_S2_to_Active_SameFolio_Parent_Topic_Test",
+      "title_ja": "疑問3：【本丸・`S2 (Lev==1)` 語幹を「同一葉に実在する最近傍 Top-100 親語幹」へ逆還元（修復）したとき、MS 408 の章分類精度・A↔B共通語彙・トピック再現性は向上するか、それともラテン語のように別単語を潰して劣化するのか？・W1/W2/W4】同一葉親語幹への逆還元前後で5章LOFO・Odd→Even共起・A↔B重なりを計測し、アブジャドラテン語対照と直接比較する。（W1/W2/W4）",
+      "why_new_ja": "もし逆還元で MS 408 の構造が浄化・向上しラテン語が劣化するなら、`S2` 語幹が独立語彙（層4）ではなく親語幹の局所変種（層3）である決定的裏付けになる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -21995,6 +21995,80 @@
       "title": "Exp769_Whole_MS_NonTop100_OrthoDist_Topic_and_Latin_Control",
       "headline": "Exp769 (Core Bet — Layer 3 vs Layer 4 Whole-Manuscript Lexicon Audit) Does MS 408's Ortho-Distant Non-Top-100 Vocabulary (Lev>2 from Top-100)",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 770,
+      "exp_id": "Exp770",
+      "script": "src/exp770_770exp_milestone_length_matched_abjad_latin_and_lev1_control.py",
+      "result_json": "results/exp770_770exp_milestone_length_matched_abjad_latin_and_lev1_control.json",
+      "figure": "Fig. 243",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp770_770Exp_Milestone_Length_Matched_Abjad_Latin_and_Lev1_Control",
+      "headline": "Exp770 (Solid 1 — 770-Experiment Milestone): Length-Matched Abjad Latin & Strict Lev<=1 Control for Exp769's Whole-MS S3 (Lev>2) Lexicon Collapse",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 771,
+      "exp_id": "Exp771",
+      "script": "src/exp771_zodiac_unified_final_y_vs_va_12month_compression.py",
+      "result_json": "results/exp771_zodiac_unified_final_y_vs_va_12month_compression.json",
+      "figure": "Fig. 243",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp771_Zodiac_Unified_Final_Y_vs_Va_12Month_Compression",
+      "headline": "Exp771 (Solid 2): Does One Single Binary Rule — Final `-y` (*y) vs `V:a` Unify All Three Zodiac @Lz Winter Endings (-edy, -ey, -y_bare)?",
+      "fdr_tests": [
+        {
+          "test_id": "exp771_zodiac_unified_anyy_solar_decl_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.003041093369038174,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 772,
+      "exp_id": "Exp772",
+      "script": "src/exp772_ms408_s2_levle2_parent_cooccurrence_lexicon_vs_mutation.py",
+      "result_json": "results/exp772_ms408_s2_levle2_parent_cooccurrence_lexicon_vs_mutation.json",
+      "figure": "Fig. 243",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp772_MS408_S2_Lev1_Parent_Cooccurrence_Lexicon_vs_Mutation",
+      "headline": "Exp772 (Core Bet — Layer 3 vs Layer 4 Direct Test on MS 408's 54.9% S2 Core) Are MS 408's S2 (Lev==1 from Top-100) Stems Independent Lexical Words or",
+      "fdr_tests": [
+        {
+          "test_id": "exp772_ms408_s2_lev1_same_folio_parent_perm",
+          "role": "positive_claim",
+          "raw_p": 0.004975124378109453,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp772_ms408_s2_lev1_same_line_parent_perm",
+          "role": "positive_claim",
+          "raw_p": 0.03482587064676617,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp772_abjad_latin_same_line_parent_null",
+          "role": "null_control",
+          "raw_p": 0.13930348258706468,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 769,
-  "n_edges": 1116,
+  "n_nodes": 772,
+  "n_edges": 1121,
   "status_counts": {
     "refuted": 42,
-    "supported": 627,
+    "supported": 630,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 891,
-    "refutes": 17,
-    "synthesizes": 170,
+    "derived_from": 894,
+    "refutes": 18,
+    "synthesizes": 171,
     "narrows": 38
   },
   "theme_labels_ja": {
@@ -25734,6 +25734,11 @@
           "exp_id": "Exp768",
           "exp_num": 768,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp771",
+          "exp_num": 771,
+          "relation": "derived_from"
         }
       ]
     },
@@ -25845,7 +25850,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp771",
+          "exp_num": 771,
+          "relation": "refutes"
+        }
+      ]
     },
     {
       "id": "Exp769",
@@ -25865,6 +25876,102 @@
         {
           "exp_id": "Exp765",
           "exp_num": 765,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp770",
+          "exp_num": 770,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp772",
+          "exp_num": 772,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp770",
+      "exp_num": 770,
+      "title": "Exp770_770Exp_Milestone_Length_Matched_Abjad_Latin_and_Lev1_Control",
+      "headline": "Exp770 (Solid 1 — 770-Experiment Milestone): Length-Matched Abjad Latin & Strict Lev<=1 Control for Exp769's Whole-MS S3 (Lev>2) Lexicon Collapse",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 243",
+      "script": "src/exp770_770exp_milestone_length_matched_abjad_latin_and_lev1_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp769",
+          "exp_num": 769,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp772",
+          "exp_num": 772,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp771",
+      "exp_num": 771,
+      "title": "Exp771_Zodiac_Unified_Final_Y_vs_Va_12Month_Compression",
+      "headline": "Exp771 (Solid 2): Does One Single Binary Rule — Final `-y` (*y) vs `V:a` Unify All Three Zodiac @Lz Winter Endings (-edy, -ey, -y_bare)?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 243",
+      "script": "src/exp771_zodiac_unified_final_y_vs_va_12month_compression.py",
+      "parents": [
+        {
+          "exp_id": "Exp764",
+          "exp_num": 764,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp768",
+          "exp_num": 768,
+          "relation": "refutes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp772",
+      "exp_num": 772,
+      "title": "Exp772_MS408_S2_Lev1_Parent_Cooccurrence_Lexicon_vs_Mutation",
+      "headline": "Exp772 (Core Bet — Layer 3 vs Layer 4 Direct Test on MS 408's 54.9% S2 Core) Are MS 408's S2 (Lev==1 from Top-100) Stems Independent Lexical Words or",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 243",
+      "script": "src/exp772_ms408_s2_levle2_parent_cooccurrence_lexicon_vs_mutation.py",
+      "parents": [
+        {
+          "exp_id": "Exp769",
+          "exp_num": 769,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp770",
+          "exp_num": 770,
           "relation": "synthesizes"
         }
       ],
@@ -35899,6 +36006,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp764",
+      "target": "Exp771",
+      "source_num": 764,
+      "target_num": 771,
+      "relation": "derived_from",
+      "note": "Cited in Exp771 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp765",
       "target": "Exp769",
       "source_num": 765,
@@ -35914,6 +36030,42 @@
       "target_num": 767,
       "relation": "narrows",
       "note": "Decouples Exp766 n=12 collinearity: Hebrew|Decl collapses (p=0.202) while Decl|Hebrew survives (p=0.034), and 4/4 non-a/e lexical controls (len & l/r for Latin/Hebrew) are NULL (p=0.41..0.81)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp768",
+      "target": "Exp771",
+      "source_num": 768,
+      "target_num": 771,
+      "relation": "refutes",
+      "note": "Unifying all -y endings into AnyY halves Zodiac LOMO R^2 (0.696->0.346) and leaks into @Cc rings (p=0.031), confirming V:a vs V:e is the sharp dial",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp769",
+      "target": "Exp770",
+      "source_num": 769,
+      "target_num": 770,
+      "relation": "derived_from",
+      "note": "770-Exp Milestone length-matched Abjad & Trunc-5 Latin control refutes length confound: at matched 4.2c Lev<=1, MS 408 S3 repeat is 9.9x below Abjad Latin (0.81% vs 8.02%, LOFO 38.8% vs 100.0%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp769",
+      "target": "Exp772",
+      "source_num": 769,
+      "target_num": 772,
+      "relation": "derived_from",
+      "note": "Cited in Exp772 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp770",
+      "target": "Exp772",
+      "source_num": 770,
+      "target_num": 772,
+      "relation": "synthesizes",
+      "note": "S2 (Lev==1) Top-100 parent co-occurrence audit: MS 408 S2 tokens co-occur with their exact Top-100 1-edit parent on the SAME FOLIO at 4.1x Abjad Latin (+7.20pp, z=+7.19, p=0.0050) and SAME LINE (z=+2.09, p=0.035 vs Latin NULL p=0.139)",
       "evidence_source": "curated"
     }
   ]

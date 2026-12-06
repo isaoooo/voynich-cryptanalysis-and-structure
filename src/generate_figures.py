@@ -21908,6 +21908,87 @@ def build_fig242_exp767_769(r767: dict, r768: dict, r769: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig243_exp770_772(r770: dict, r771: dict, r772: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 243 (770-Exp Milestone): Length-Matched Abjad Latin Control (Exp770), Zodiac Unified -y Falsification (Exp771) & S2 Top-100 Parent Co-Occurrence (Exp772)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 243 (770-Exp Milestone) — Length-Matched Control (Exp770), Zodiac -y Test (Exp771) &amp; S2 Parent Mutation (Exp772)</text>')
+    lines.append('  <text x="28" y="53" class="note">At matched 4.2c length, MS 408 Lev&gt;1 repeat is 9.9x below Abjad Latin (0.81% vs 8.02%); S2 Lev==1 co-occurs with Top-100 parents 4.1x Latin (+7.2pp, z=+7.19)!</text>')
+
+    # Panel A (Top-Left): Exp770 Length-Matched S3 Within-Folio Repeat & LOFO
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp770 (770-Exp): S3 Tail vs Length-Matched Abjad Latin</text>')
+    ax0 = 166.0
+    ca = r770["control_A_radius2_length_matched"]
+    cb = r770["control_B_radius1_strict"]
+    a_rows = [
+        ("MS408 Raw r2 (5.5c)", ca["MS408_RawWords_r2"]["strata"]["S3_LevGT2"]["folrep_pct"], f"Rep {ca['MS408_RawWords_r2']['strata']['S3_LevGT2']['folrep_pct']:.2f}% | LOFO {ca['MS408_RawWords_r2']['strata']['S3_LevGT2']['lofo_pct']:.1f}%", "#dc2626"),
+        ("Latin Abjad r2 (4.2c)", ca["Latin_Abjad_r2"]["strata"]["S3_LevGT2"]["folrep_pct"], f"Rep {ca['Latin_Abjad_r2']['strata']['S3_LevGT2']['folrep_pct']:.2f}% (5.9x) | LOFO {ca['Latin_Abjad_r2']['strata']['S3_LevGT2']['lofo_pct']:.1f}%", "#059669"),
+        ("Latin Trunc5 r2 (4.8c)", ca["Latin_Trunc5_r2"]["strata"]["S3_LevGT2"]["folrep_pct"], f"Rep {ca['Latin_Trunc5_r2']['strata']['S3_LevGT2']['folrep_pct']:.2f}% (10.9x) | LOFO {ca['Latin_Trunc5_r2']['strata']['S3_LevGT2']['lofo_pct']:.1f}%", "#059669"),
+        ("MS408 Peel r1 (4.2c)", cb["MS408_Peeled_r1"]["strata"]["S3_LevGT1"]["folrep_pct"], f"Rep {cb['MS408_Peeled_r1']['strata']['S3_LevGT1']['folrep_pct']:.2f}% | LOFO {cb['MS408_Peeled_r1']['strata']['S3_LevGT1']['lofo_pct']:.1f}%", "#dc2626"),
+        ("Latin Abjad r1 (4.2c)", cb["Latin_Abjad_r1"]["strata"]["S3_LevGT1"]["folrep_pct"], f"Rep {cb['Latin_Abjad_r1']['strata']['S3_LevGT1']['folrep_pct']:.2f}% (9.9x) | LOFO {cb['Latin_Abjad_r1']['strata']['S3_LevGT1']['lofo_pct']:.1f}%", "#059669"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 28
+        bw = min(max((rv / 12.0) * 105.0, 8.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="258" class="axis" style="font-size:7.0px;fill:#dc2626">Length confound refuted: even vs SHORTER Abjad Latin, MS 408 S3 collapses!</text>')
+
+    # Panel B (Bottom-Left): Exp771 Zodiac Unified -y vs V:a/V:e LOMO R^2
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp771: Zodiac M1 (V:a/V:e) vs Unified Final -y (LOMO R2)</text>')
+    bx0 = 166.0
+    m1, m2, m3 = r771["M1_baseline_va_vs_ve"], r771["M2_unified_va_vs_anyy"], r771["M3_unfiltered_anyy_pct"]
+    b_rows = [
+        ("M1 V:a/(V:a+V:e)", m1["lomo_r2"], f"LOMO R2={m1['lomo_r2']:.3f} | R2={m1['ols_r2']:.3f} | @Cc NULL", "#059669"),
+        ("M2 V:a/(V:a+AnyY)", m2["lomo_r2"], f"LOMO R2={m2['lomo_r2']:.3f} | R2={m2['ols_r2']:.3f} (2x worse)", "#d97706"),
+        ("M3 Unfiltered AnyY%", m3["lomo_r2"], f"LOMO R2={m3['lomo_r2']:.3f} | R2={m3['ols_r2']:.3f}", "#94a3b8"),
+        ("@Cc Ring AnyY%", 0.20, f"r={r771['cc_ring_anyy_control']['r']:+.3f} (p={r771['cc_ring_anyy_control']['p']:.3f} leaks!)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max(rv * 130.0, 10.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#059669">Core Zodiac signal is strictly V:a vs V:e (LOMO R2=0.696), NOT generic -y.</text>')
+
+    # Panel C (Right): Exp772 S2 (Lev==1) Top-100 Parent Co-Occurrence Excess
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp772 (Core): S2 (Lev==1) Top-100 Parent Co-Occurrence</text>')
+    cx0 = 626.0
+    ms72 = r772["ms408_peeled"]
+    lt72 = r772["abjad_latin_control"]
+    c_rows = [
+        ("MS408 Same-Folio", ms72["same_folio_excess_pp"], f"+{ms72['same_folio_excess_pp']:.2f}pp (z=+{ms72['same_folio_z']:.2f}, p={ms72['same_folio_p']:.4f}*)", "#7c3aed"),
+        ("Latin Same-Folio", lt72["same_folio_excess_pp"], f"+{lt72['same_folio_excess_pp']:.2f}pp (z=+{lt72['same_folio_z']:.2f}, 4.1x weaker)", "#059669"),
+        ("MS408 Same-Line", ms72["same_line_excess_pp"] * 5.0, f"+{ms72['same_line_excess_pp']:.2f}pp (z=+{ms72['same_line_z']:.2f}, p={ms72['same_line_p']:.4f}*)", "#0284c7"),
+        ("Latin Same-Line", lt72["same_line_excess_pp"] * 5.0, f"+{lt72['same_line_excess_pp']:.2f}pp (z=+{lt72['same_line_z']:.2f}, p={lt72['same_line_p']:.3f} NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 124 + idx * 42
+        bw = min(max((rv / 8.0) * 105.0, 10.0), 105.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="332" class="subtitle" style="font-size:8.6px">Layer 3 vs Layer 4 Synthesis (Exp770 + Exp772):</text>')
+    lines.append('  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#7c3aed">• MS 408 S2 (Lev==1) tokens co-occur with their exact Top-100 1-edit</text>')
+    lines.append('  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  parent on the SAME FOLIO at 4.1x Abjad Latin (+7.20pp, z=+7.19)</text>')
+    lines.append('  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">  and on the SAME LINE (z=+2.09, p=0.035 vs Latin NULL p=0.139).</text>')
+    lines.append('  <text x="482" y="418" class="val" style="font-size:7.1px;fill:#dc2626">• Combined with Exp770 (S3 repeat 9.9x below Latin), a major share of</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#1e293b">  MS 408 mid-rare stems behaves as local mutation of active Top-100 cores.</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 772 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.123.0 (770-Exp Milestone, Exp770-772): Length confound refuted (9.9x); V:a/V:e beats -y (LOMO 0.696); S2 parent co-occ 4.1x Latin (z=+7.19).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22666,6 +22747,9 @@ def generate_figures() -> list[Path]:
     r767 = json.loads((RESULTS_DIR / "exp767_zodiac_decouple_latin_signs_hebrew_vs_solar_declination.json").read_text(encoding="utf-8"))
     r768 = json.loads((RESULTS_DIR / "exp768_zodiac_non_ae_residual_tokens_12month_scan.json").read_text(encoding="utf-8"))
     r769 = json.loads((RESULTS_DIR / "exp769_whole_ms_nontop100_orthodist_topic_and_latin_control.json").read_text(encoding="utf-8"))
+    r770 = json.loads((RESULTS_DIR / "exp770_770exp_milestone_length_matched_abjad_latin_and_lev1_control.json").read_text(encoding="utf-8"))
+    r771 = json.loads((RESULTS_DIR / "exp771_zodiac_unified_final_y_vs_va_12month_compression.json").read_text(encoding="utf-8"))
+    r772 = json.loads((RESULTS_DIR / "exp772_ms408_s2_levle2_parent_cooccurrence_lexicon_vs_mutation.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22910,6 +22994,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig240_exp761_763_240fig_milestone_herbal_ortho_zodiac_rings_and_6x4_census.svg", build_fig240_exp761_763(r761, r762, r763)),
         (FIGURES_DIR / "fig241_exp764_766_zero_edy_herbal_closure_and_6lang_zodiac.svg", build_fig241_exp764_766(r764, r765, r766)),
         (FIGURES_DIR / "fig242_exp767_769_decouple_nonae_and_whole_ms_lexicon_collapse.svg", build_fig242_exp767_769(r767, r768, r769)),
+        (FIGURES_DIR / "fig243_exp770_772_770exp_milestone_lenctrl_zodiac_y_and_s2_parent.svg", build_fig243_exp770_772(r770, r771, r772)),
     ]
     written = []
     for path, content in outputs:

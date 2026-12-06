@@ -1,0 +1,40 @@
+{
+  "experiment": "Exp771_Zodiac_Unified_Final_Y_vs_Va_12Month_Compression",
+  "M1_baseline_va_vs_ve": {
+    "spearman_r": 0.8366,
+    "p": 0.0006933663849484285,
+    "ols_r2": 0.7702,
+    "lomo_r2": 0.696,
+    "aicc": 68.63,
+    "jk_sig_of_12": 12
+  },
+  "M2_unified_va_vs_anyy": {
+    "spearman_r": 0.7754,
+    "p": 0.003041093369038174,
+    "ols_r2": 0.5024,
+    "lomo_r2": 0.3464,
+    "aicc": 69.27,
+    "jk_sig_of_12": 12
+  },
+  "M3_unfiltered_anyy_pct": {
+    "spearman_r": -0.7754,
+    "p": 0.003041093369038174,
+    "ols_r2": 0.4895,
+    "lomo_r2": 0.3099,
+    "aicc": 61.18,
+    "jk_sig_of_12": 12
+  },
+  "cc_ring_anyy_control": {
+    "r": -0.6221,
+    "p": 0.030756593336766672
+  },
+  "summary": {
+    "m2_r": 0.7754,
+    "m2_p": 0.003041093369038174,
+    "m2_lomo_r2": 0.3464,
+    "m3_r": -0.7754,
+    "m3_p": 0.003041093369038174,
+    "m3_lomo_r2": 0.3099,
+    "cc_anyy_p": 0.030756593336766672
+  }
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 243 (770-Exp Milestone): Length-Matched Abjad Latin Control (Exp770), Zodiac Unified -y Falsification (Exp771) &amp; S2 Top-100 Parent Co-Occurrence (Exp772)">
+  <title>Figure 243 (770-Exp Milestone): Length-Matched Abjad Latin Control (Exp770), Zodiac Unified -y Falsification (Exp771) &amp; S2 Top-100 Parent Co-Occurrence (Exp772)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 243 (770-Exp Milestone) — Length-Matched Control (Exp770), Zodiac -y Test (Exp771) &amp; S2 Parent Mutation (Exp772)</text>
+  <text x="28" y="53" class="note">At matched 4.2c length, MS 408 Lev&gt;1 repeat is 9.9x below Abjad Latin (0.81% vs 8.02%); S2 Lev==1 co-occurs with Top-100 parents 4.1x Latin (+7.2pp, z=+7.19)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp770 (770-Exp): S3 Tail vs Length-Matched Abjad Latin</text>
+  <text x="158.0" y="118" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">MS408 Raw r2 (5.5c)</text>
+  <rect x="166.0" y="109" width="9.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="180.4" y="118" class="val" style="font-size:6.4px">Rep 1.07% | LOFO 44.7%</text>
+  <text x="158.0" y="146" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin Abjad r2 (4.2c)</text>
+  <rect x="166.0" y="137" width="55.7" height="10" rx="2" fill="#059669"/>
+  <text x="226.7" y="146" class="val" style="font-size:6.4px">Rep 6.36% (5.9x) | LOFO 99.1%</text>
+  <text x="158.0" y="174" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin Trunc5 r2 (4.8c)</text>
+  <rect x="166.0" y="165" width="101.7" height="10" rx="2" fill="#059669"/>
+  <text x="272.7" y="174" class="val" style="font-size:6.4px">Rep 11.62% (10.9x) | LOFO 100.0%</text>
+  <text x="158.0" y="202" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">MS408 Peel r1 (4.2c)</text>
+  <rect x="166.0" y="193" width="8.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="179.0" y="202" class="val" style="font-size:6.4px">Rep 0.81% | LOFO 38.8%</text>
+  <text x="158.0" y="230" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin Abjad r1 (4.2c)</text>
+  <rect x="166.0" y="221" width="70.2" height="10" rx="2" fill="#059669"/>
+  <text x="241.2" y="230" class="val" style="font-size:6.4px">Rep 8.02% (9.9x) | LOFO 100.0%</text>
+  <text x="40" y="258" class="axis" style="font-size:7.0px;fill:#dc2626">Length confound refuted: even vs SHORTER Abjad Latin, MS 408 S3 collapses!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp771: Zodiac M1 (V:a/V:e) vs Unified Final -y (LOMO R2)</text>
+  <text x="158.0" y="328" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">M1 V:a/(V:a+V:e)</text>
+  <rect x="166.0" y="319" width="90.5" height="10" rx="2" fill="#059669"/>
+  <text x="261.5" y="328" class="val" style="font-size:6.5px">LOMO R2=0.696 | R2=0.770 | @Cc NULL</text>
+  <text x="158.0" y="358" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">M2 V:a/(V:a+AnyY)</text>
+  <rect x="166.0" y="349" width="45.0" height="10" rx="2" fill="#d97706"/>
+  <text x="216.0" y="358" class="val" style="font-size:6.5px">LOMO R2=0.346 | R2=0.502 (2x worse)</text>
+  <text x="158.0" y="388" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">M3 Unfiltered AnyY%</text>
+  <rect x="166.0" y="379" width="40.3" height="10" rx="2" fill="#94a3b8"/>
+  <text x="211.3" y="388" class="val" style="font-size:6.5px">LOMO R2=0.310 | R2=0.489</text>
+  <text x="158.0" y="418" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">@Cc Ring AnyY%</text>
+  <rect x="166.0" y="409" width="26.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="197.0" y="418" class="val" style="font-size:6.5px">r=-0.622 (p=0.031 leaks!)</text>
+  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#059669">Core Zodiac signal is strictly V:a vs V:e (LOMO R2=0.696), NOT generic -y.</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp772 (Core): S2 (Lev==1) Top-100 Parent Co-Occurrence</text>
+  <text x="618.0" y="128" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">MS408 Same-Folio</text>
+  <rect x="626.0" y="119" width="94.5" height="10" rx="2" fill="#7c3aed"/>
+  <text x="725.5" y="128" class="val" style="font-size:6.5px">+7.20pp (z=+7.19, p=0.0050*)</text>
+  <text x="618.0" y="170" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Latin Same-Folio</text>
+  <rect x="626.0" y="161" width="23.0" height="10" rx="2" fill="#059669"/>
+  <text x="654.0" y="170" class="val" style="font-size:6.5px">+1.75pp (z=+2.78, 4.1x weaker)</text>
+  <text x="618.0" y="212" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">MS408 Same-Line</text>
+  <rect x="626.0" y="203" width="41.3" height="10" rx="2" fill="#0284c7"/>
+  <text x="672.3" y="212" class="val" style="font-size:6.5px">+0.63pp (z=+2.09, p=0.0348*)</text>
+  <text x="618.0" y="254" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Latin Same-Line</text>
+  <rect x="626.0" y="245" width="19.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="650.0" y="254" class="val" style="font-size:6.5px">+0.29pp (z=+1.22, p=0.139 NULL)</text>
+  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="332" class="subtitle" style="font-size:8.6px">Layer 3 vs Layer 4 Synthesis (Exp770 + Exp772):</text>
+  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#7c3aed">• MS 408 S2 (Lev==1) tokens co-occur with their exact Top-100 1-edit</text>
+  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  parent on the SAME FOLIO at 4.1x Abjad Latin (+7.20pp, z=+7.19)</text>
+  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">  and on the SAME LINE (z=+2.09, p=0.035 vs Latin NULL p=0.139).</text>
+  <text x="482" y="418" class="val" style="font-size:7.1px;fill:#dc2626">• Combined with Exp770 (S3 repeat 9.9x below Latin), a major share of</text>
+  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#1e293b">  MS 408 mid-rare stems behaves as local mutation of active Top-100 cores.</text>
+  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 772 experiments.</text>
+  <text x="28" y="498" class="note">v15.123.0 (770-Exp Milestone, Exp770-772): Length confound refuted (9.9x); V:a/V:e beats -y (LOMO 0.696); S2 parent co-occ 4.1x Latin (z=+7.19).</text>
+</svg>

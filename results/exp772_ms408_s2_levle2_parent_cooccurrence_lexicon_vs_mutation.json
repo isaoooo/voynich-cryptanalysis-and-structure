@@ -1,0 +1,39 @@
+{
+  "experiment": "Exp772_MS408_S2_Lev1_Parent_Cooccurrence_Lexicon_vs_Mutation",
+  "ms408_peeled": {
+    "n_s2_lev1_tokens": 2140,
+    "same_folio_obs_pct": 34.02,
+    "same_folio_null_pct": 26.82,
+    "same_folio_excess_pp": 7.2,
+    "same_folio_z": 7.19,
+    "same_folio_p": 0.004975124378109453,
+    "same_line_obs_pct": 2.66,
+    "same_line_null_pct": 2.03,
+    "same_line_excess_pp": 0.63,
+    "same_line_z": 2.09,
+    "same_line_p": 0.03482587064676617
+  },
+  "abjad_latin_control": {
+    "n_s2_lev1_tokens": 4532,
+    "same_folio_obs_pct": 39.06,
+    "same_folio_null_pct": 37.31,
+    "same_folio_excess_pp": 1.75,
+    "same_folio_z": 2.78,
+    "same_folio_p": 0.009950248756218905,
+    "same_line_obs_pct": 3.11,
+    "same_line_null_pct": 2.82,
+    "same_line_excess_pp": 0.29,
+    "same_line_z": 1.22,
+    "same_line_p": 0.13930348258706468
+  },
+  "summary": {
+    "ms408_fol_excess_pp": 7.2,
+    "ms408_fol_z": 7.19,
+    "ms408_fol_p": 0.004975124378109453,
+    "ms408_line_excess_pp": 0.63,
+    "ms408_line_z": 2.09,
+    "ms408_line_p": 0.03482587064676617,
+    "latin_fol_z": 2.78,
+    "latin_line_z": 1.22
+  }
+}

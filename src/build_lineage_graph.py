@@ -389,6 +389,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (766, 767, "narrows", "Decouples Exp766 n=12 collinearity: Hebrew|Decl collapses (p=0.202) while Decl|Hebrew survives (p=0.034), and 4/4 non-a/e lexical controls (len & l/r for Latin/Hebrew) are NULL (p=0.41..0.81)"),
     (764, 768, "derived_from", "Strictly non-A/E residual @Lz tokens (31.1%) show 2/6 BH-FDR survivors: Winter also boosts -y_bare (r=-0.782, q=0.016) and non-A/E share (r=-0.685, q=0.042)"),
     (765, 769, "synthesizes", "Whole-MS 3-stratum lexicon audit vs 3-genre Medieval Latin: 90.9% of MS 408 content stems sit inside Top-100 + Lev<=2, leaving S3 (Lev>2) at 9.1% share, 11.7% LOFO (<20% chance) & 0.28% repeat vs Latin S3 63.5% (7.0x), 100.0% LOFO & 6.90% repeat (24.6x)"),
+    (769, 770, "derived_from", "770-Exp Milestone length-matched Abjad & Trunc-5 Latin control refutes length confound: at matched 4.2c Lev<=1, MS 408 S3 repeat is 9.9x below Abjad Latin (0.81% vs 8.02%, LOFO 38.8% vs 100.0%)"),
+    (768, 771, "refutes", "Unifying all -y endings into AnyY halves Zodiac LOMO R^2 (0.696->0.346) and leaks into @Cc rings (p=0.031), confirming V:a vs V:e is the sharp dial"),
+    (770, 772, "synthesizes", "S2 (Lev==1) Top-100 parent co-occurrence audit: MS 408 S2 tokens co-occur with their exact Top-100 1-edit parent on the SAME FOLIO at 4.1x Abjad Latin (+7.20pp, z=+7.19, p=0.0050) and SAME LINE (z=+2.09, p=0.035 vs Latin NULL p=0.139)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
