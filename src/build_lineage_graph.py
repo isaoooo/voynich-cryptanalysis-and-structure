@@ -377,6 +377,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (754, 755, "derived_from", "12-fold leave-one-month-out jackknife passes 12/12 (max p=0.0038), while same-page Hand-4 @Cc circular rings are NULL vs Solar Declination (r=+0.246, p=0.442), ruling out global page fatigue"),
     (752, 756, "derived_from", "4-level Herbal-A content-stem Jaccard comparison confirms coherence is specific to Same-Leaf R/V (n=45, p=0.0115), while Facing Spread (p=0.158) and Conjoint Bifolio (p=0.061) are non-significant"),
     (754, 757, "derived_from", "Model showdown + partial correlation: Daylight 45N (R2=0.771, AICc=68.58) and Solar Declination (R2=0.770) beat Linear Drift (R2=0.756, dAICc=+0.73), with Partial r(V:a, SolarDecl | LinearOrder)=+0.650 (p=0.022) vs Linear|SolarDecl NULL (p=0.245)"),
+    (755, 758, "derived_from", "Vowel-neutral base audit proves exact same bases (77.4% shared with @Cc) flip V:a +21.5pp Summer vs Winter (6/6 nz, OR=12.0, p=1.3e-7) and +28.0pp @Lz vs @Cc in Summer (OR=8.79, p=4.2e-8) while Winter @Lz==@Cc (OR=1.03, p=1.00 NULL)"),
+    (756, 759, "derived_from", "Herbal-A same-leaf R/V sharing is concentrated 5.85x in HerbalA-Exclusive local stems (p=1.1e-5, OR=4.27 p=0.0065, mean df 32.6 vs 37.2 p=0.014), whereas Pharma @Lf bridges are NULL (p=0.208)"),
+    (758, 760, "synthesizes", "760-Exp Milestone cross-section V:a dial audit: Zodiac->Prose base r=+0.757 (p=0.011), CurA same-base V:a shifts W_last (+10.5pp, p=4.1e-5), CurB suppresses right qo- (-18.5pp, p=4.0e-5, pos NULL), @L vs Prose OR=2.13 (p=4.9e-9), and folio topic | order is modest (+0.09..+0.18 in 3/4 sections, Balneo NULL)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

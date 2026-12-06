@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 239 (760-Exp Milestone): Zodiac Same-Base V:a Flip (Exp758), Herbal-A Exclusive R/V Stems (Exp759) &amp; Cross-Section V:a Dial Layer 3-4 Audit (Exp760)">
+  <title>Figure 239 (760-Exp Milestone): Zodiac Same-Base V:a Flip (Exp758), Herbal-A Exclusive R/V Stems (Exp759) &amp; Cross-Section V:a Dial Layer 3-4 Audit (Exp760)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 239 (760-Exp Milestone) — Zodiac Same-Base Flip (Exp758), Herbal-A Local Stems (Exp759) &amp; V:a Dial Audit (Exp760)</text>
+  <text x="28" y="53" class="note">Exact same bases flip V:a in Summer @Lz (+28pp vs @Cc, OR=12.0); Herbal-A R/V = 5.85x HerbalA-exclusive stems; Prose V:a = CurA W_last / CurB -qo dial.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp758: Zodiac Same-Base V:a/V:e Flip (@Lz vs @Cc)</text>
+  <text x="144.0" y="118" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Shared Bases r</text>
+  <rect x="152.0" y="109" width="87.4" height="10" rx="2" fill="#059669"/>
+  <text x="244.4" y="118" class="val" style="font-size:6.5px">r=+0.833 (p=0.0008) [77.4% tok]</text>
+  <text x="144.0" y="146" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">@Lz-Excl Bases r</text>
+  <rect x="152.0" y="137" width="87.1" height="10" rx="2" fill="#059669"/>
+  <text x="244.1" y="146" class="val" style="font-size:6.5px">r=+0.830 (p=0.0008)</text>
+  <text x="144.0" y="174" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Hi vs Lo SameBase</text>
+  <rect x="152.0" y="165" width="92.4" height="10" rx="2" fill="#0284c7"/>
+  <text x="249.4" y="174" class="val" style="font-size:6.5px">+21.4pp (6/6 nz, OR=12.0, p=1.3e-7)</text>
+  <text x="144.0" y="202" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Sum @Lz vs @Cc</text>
+  <rect x="152.0" y="193" width="81.9" height="10" rx="2" fill="#7c3aed"/>
+  <text x="238.9" y="202" class="val" style="font-size:6.5px">+28.0pp (OR=8.79, p=4.2e-8)</text>
+  <text x="144.0" y="230" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Win @Lz vs @Cc</text>
+  <rect x="152.0" y="221" width="12.6" height="10" rx="2" fill="#94a3b8"/>
+  <text x="169.6" y="230" class="val" style="font-size:6.5px">OR=1.03 (p=1.00 NULL — identical!)</text>
+  <text x="40" y="258" class="axis" style="font-size:7.0px;fill:#059669">Productive within-base vowel dial turned ON in Summer @Lz and OFF in Winter.</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp759: Herbal-A R/V vs Distant Ratio by Stem Class</text>
+  <text x="144.0" y="328" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">HerbalA-Exclusive</text>
+  <rect x="152.0" y="319" width="112.1" height="10" rx="2" fill="#059669"/>
+  <text x="269.1" y="328" class="val" style="font-size:6.7px">5.85x (p=3.4e-05* | OR=4.27)</text>
+  <text x="144.0" y="358" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Rare df 2..5</text>
+  <rect x="152.0" y="349" width="35.9" height="10" rx="2" fill="#0284c7"/>
+  <text x="192.9" y="358" class="val" style="font-size:6.7px">1.87x (p=0.068)</text>
+  <text x="144.0" y="388" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">CrossSec Hub</text>
+  <rect x="152.0" y="379" width="23.7" height="10" rx="2" fill="#d97706"/>
+  <text x="180.7" y="388" class="val" style="font-size:6.7px">1.24x (p=0.048)</text>
+  <text x="144.0" y="418" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Pharma @Lf Bridge</text>
+  <rect x="152.0" y="409" width="23.2" height="10" rx="2" fill="#94a3b8"/>
+  <text x="180.2" y="418" class="val" style="font-size:6.7px">1.21x (p=0.208 NULL)</text>
+  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#059669">R/V sharing is driven by HerbalA-exclusive local stems (mean df 32.6 vs 37.2, p=0.014).</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp760 (760-Exp Milestone): V:a Dial Across Prose &amp; Labels</text>
+  <text x="598.0" y="122" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">T1 Zod-&gt;Prose r</text>
+  <rect x="606.0" y="113" width="79.5" height="10" rx="2" fill="#059669"/>
+  <text x="690.5" y="122" class="val" style="font-size:6.5px">r=+0.757 (p=0.0112, n=10 bases)</text>
+  <text x="598.0" y="156" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">T2 CurA W_last</text>
+  <rect x="606.0" y="147" width="75.6" height="10" rx="2" fill="#0284c7"/>
+  <text x="686.6" y="156" class="val" style="font-size:6.5px">+10.5pp (pos +0.104, p=4.1e-5)</text>
+  <text x="598.0" y="190" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">T2 CurB -qo</text>
+  <rect x="606.0" y="181" width="86.1" height="10" rx="2" fill="#7c3aed"/>
+  <text x="697.1" y="190" class="val" style="font-size:6.5px">-18.5pp right qo- (p=4.0e-5; pos NULL)</text>
+  <text x="598.0" y="224" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">T2 @L vs Prose</text>
+  <rect x="606.0" y="215" width="68.2" height="10" rx="2" fill="#059669"/>
+  <text x="679.2" y="224" class="val" style="font-size:6.5px">Pooled OR=2.13 (p=4.9e-9)</text>
+  <text x="598.0" y="258" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">T3 Topic |Ord</text>
+  <rect x="606.0" y="249" width="18.7" height="10" rx="2" fill="#d97706"/>
+  <text x="629.7" y="258" class="val" style="font-size:6.5px">Stars +0.178 | HB +0.169 | HA +0.088</text>
+  <text x="598.0" y="292" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">T3 Balneo NULL</text>
+  <rect x="606.0" y="283" width="10.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="621.0" y="292" class="val" style="font-size:6.5px">r=-0.058 (p=0.45 NULL)</text>
+  <line x1="480" y1="328" x2="882" y2="328" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="352" class="subtitle" style="font-size:8.6px">Layer 3-4 Synthesis Verdict (760 Experiments):</text>
+  <text x="482" y="376" class="val" style="font-size:7.1px;fill:#059669">• Prose V:a &lt;-&gt; V:e = morphosyntactic dial (CurA W_last, CurB -qo seam)</text>
+  <text x="482" y="396" class="axis" style="font-size:7.1px;fill:#1e293b">  with zero paragraph-stage shift (para_q p&gt;0.37) &amp; modest topic r=0.09-0.18.</text>
+  <text x="482" y="418" class="val" style="font-size:7.1px;fill:#0284c7">• Zodiac @Lz repurposes this exact base dial for Solar Declination (OR=12.0).</text>
+  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 760 experiments.</text>
+  <text x="28" y="498" class="note">v15.119.0 (760-Exp Milestone, Exp758-760): Same-base Zodiac flip (OR=12.0), 5.85x HerbalA-exclusive R/V stems &amp; cross-section V:a dial anatomy.</text>
+</svg>

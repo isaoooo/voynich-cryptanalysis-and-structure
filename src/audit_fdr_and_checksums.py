@@ -705,6 +705,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r755 = load("exp755_zodiac_solar_declination_jackknife_and_rings_rc_audit.json")
     r756 = load("exp756_herbalA_content_vocab_leaf_vs_spread_vs_conjoint.json")
     r757 = load("exp757_zodiac_cyclic_rebound_vs_linear_folio_drift_and_diagram_counts.json")
+    r758 = load("exp758_zodiac_lz_vs_cc_same_folio_stem_vowel_flip_audit.json")
+    r759 = load("exp759_herbalA_same_leaf_rv_shared_content_stem_anatomy.json")
+    r760 = load("exp760_760exp_milestone_zodiac_va_dial_cross_section_semantic_vs_phonetic_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2044,6 +2047,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp756_herbalA_facing_spread_vocab_null", "null_control", float(r756["summary"]["face_p"])),
         ("exp757_zodiac_solar_decl_given_linear_partial", "positive_claim", float(r757["summary"]["partial_decl_given_lin_p"])),
         ("exp757_zodiac_linear_given_solar_decl_null", "null_control", float(r757["summary"]["partial_lin_given_decl_p"])),
+        ("exp758_zodiac_same_base_seasonal_flip_fisher", "positive_claim", float(r758["summary"]["within_base_season_fisher_p"])),
+        ("exp758_zodiac_winter_lz_vs_cc_same_base_null", "null_control", float(r758["within_base_lz_vs_cc"]["low_decl_fisher_p"])),
+        ("exp759_herbalA_exclusive_rv_enrichment_mw", "positive_claim", float(r759["summary"]["herbalA_excl_p"])),
+        ("exp759_herbalA_pharma_lf_rv_null", "null_control", float(r759["by_hub_class"]["Pharma_Lf_Bridge"]["p"])),
+        ("exp760_zodiac_to_prose_base_va_spearman", "positive_claim", float(r760["summary"]["t1_zod_prose_p"])),
+        ("exp760_curB_same_base_va_right_qo_wilcoxon", "positive_claim", float(r760["test2_same_base_minimal_pairs"]["currier_B"]["right_qo_pp"]["p"])),
+        ("exp760_curA_same_base_va_wlast_wilcoxon", "positive_claim", float(r760["test2_same_base_minimal_pairs"]["currier_A"]["wlast_pp"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

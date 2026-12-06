@@ -21595,6 +21595,90 @@ def build_fig238_exp755_757(r755: dict, r756: dict, r757: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig239_exp758_760(r758: dict, r759: dict, r760: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 239 (760-Exp Milestone): Zodiac Same-Base V:a Flip (Exp758), Herbal-A Exclusive R/V Stems (Exp759) & Cross-Section V:a Dial Layer 3-4 Audit (Exp760)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 239 (760-Exp Milestone) — Zodiac Same-Base Flip (Exp758), Herbal-A Local Stems (Exp759) &amp; V:a Dial Audit (Exp760)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exact same bases flip V:a in Summer @Lz (+28pp vs @Cc, OR=12.0); Herbal-A R/V = 5.85x HerbalA-exclusive stems; Prose V:a = CurA W_last / CurB -qo dial.</text>')
+
+    # Panel A (Top-Left): Exp758 Within-Base Zodiac @Lz vs @Cc Flip
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp758: Zodiac Same-Base V:a/V:e Flip (@Lz vs @Cc)</text>')
+    ax0 = 152.0
+    s58 = r758["summary"]
+    wb = r758["within_base_lz_vs_cc"]
+    a_rows = [
+        ("Shared Bases r", s58["shared_decl_r"], f"r={s58['shared_decl_r']:+.3f} (p={s58['shared_decl_p']:.4f}) [77.4% tok]", "#059669"),
+        ("@Lz-Excl Bases r", s58["excl_decl_r"], f"r={s58['excl_decl_r']:+.3f} (p={s58['excl_decl_p']:.4f})", "#059669"),
+        ("Hi vs Lo SameBase", 0.88, f"+{s58['within_base_season_diff_pp']:.1f}pp (6/6 nz, OR={s58['within_base_season_or']:.1f}, p=1.3e-7)", "#0284c7"),
+        ("Sum @Lz vs @Cc", 0.78, f"+{wb['high_decl_mean_diff_pp']:.1f}pp (OR={wb['high_decl_pooled_or']:.2f}, p=4.2e-8)", "#7c3aed"),
+        ("Win @Lz vs @Cc", 0.12, f"OR={wb['low_decl_pooled_or']:.2f} (p=1.00 NULL — identical!)", "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 28
+        bw = min(max(rv * 105.0, 10.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="258" class="axis" style="font-size:7.0px;fill:#059669">Productive within-base vowel dial turned ON in Summer @Lz and OFF in Winter.</text>')
+
+    # Panel B (Bottom-Left): Exp759 Herbal-A R/V Shared Content-Stem Anatomy
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp759: Herbal-A R/V vs Distant Ratio by Stem Class</text>')
+    bx0 = 152.0
+    hb = r759["by_hub_class"]
+    db = r759["by_df_bin"]
+    b_rows = [
+        ("HerbalA-Exclusive", hb["HerbalA_Exclusive"]["ratio"], f"{hb['HerbalA_Exclusive']['ratio']:.2f}x (p={hb['HerbalA_Exclusive']['p']:.1e}* | OR=4.27)", "#059669"),
+        ("Rare df 2..5", db["Rare_df2_5"]["ratio"], f"{db['Rare_df2_5']['ratio']:.2f}x (p={db['Rare_df2_5']['p']:.3f})", "#0284c7"),
+        ("CrossSec Hub", hb["CrossSec_Prose_Hub"]["ratio"], f"{hb['CrossSec_Prose_Hub']['ratio']:.2f}x (p={hb['CrossSec_Prose_Hub']['p']:.3f})", "#d97706"),
+        ("Pharma @Lf Bridge", hb["Pharma_Lf_Bridge"]["ratio"], f"{hb['Pharma_Lf_Bridge']['ratio']:.2f}x (p={hb['Pharma_Lf_Bridge']['p']:.3f} NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 6.0) * 115.0, 12.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#059669">R/V sharing is driven by HerbalA-exclusive local stems (mean df 32.6 vs 37.2, p=0.014).</text>')
+
+    # Panel C (Right): Exp760 760-Exp Milestone Cross-Section V:a Dial Audit (Layer 3-4)
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp760 (760-Exp Milestone): V:a Dial Across Prose &amp; Labels</text>')
+    cx0 = 606.0
+    s60 = r760["summary"]
+    t2b = r760["test2_same_base_minimal_pairs"]["currier_B"]
+    t2a = r760["test2_same_base_minimal_pairs"]["currier_A"]
+    t3 = r760["test3_folio_va_vs_topic_distance"]
+    c_rows = [
+        ("T1 Zod->Prose r", s60["t1_zod_prose_r"], f"r={s60['t1_zod_prose_r']:+.3f} (p={s60['t1_zod_prose_p']:.4f}, n=10 bases)", "#059669"),
+        ("T2 CurA W_last", 0.72, f"+{t2a['wlast_pp']['mean_diff']:.1f}pp (pos +{t2a['pos']['mean_diff']:.3f}, p=4.1e-5)", "#0284c7"),
+        ("T2 CurB -qo", 0.82, f"{t2b['right_qo_pp']['mean_diff']:.1f}pp right qo- (p=4.0e-5; pos NULL)", "#7c3aed"),
+        ("T2 @L vs Prose", 0.65, f"Pooled OR={s60['t2_lab_vs_prose_or']:.2f} (p=4.9e-9)", "#059669"),
+        ("T3 Topic |Ord", t3["Stars"]["partial_r_ctrl_order"], f"Stars +{t3['Stars']['partial_r_ctrl_order']:.3f} | HB +{t3['Herbal_B']['partial_r_ctrl_order']:.3f} | HA +{t3['Herbal_A']['partial_r_ctrl_order']:.3f}", "#d97706"),
+        ("T3 Balneo NULL", 0.08, f"r={t3['Balneo']['partial_r_ctrl_order']:+.3f} (p={t3['Balneo']['partial_p_ctrl_order']:.2f} NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 118 + idx * 34
+        bw = min(max(abs(rv) * 105.0, 10.0), 105.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="328" x2="882" y2="328" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="352" class="subtitle" style="font-size:8.6px">Layer 3-4 Synthesis Verdict (760 Experiments):</text>')
+    lines.append('  <text x="482" y="376" class="val" style="font-size:7.1px;fill:#059669">• Prose V:a &lt;-&gt; V:e = morphosyntactic dial (CurA W_last, CurB -qo seam)</text>')
+    lines.append('  <text x="482" y="396" class="axis" style="font-size:7.1px;fill:#1e293b">  with zero paragraph-stage shift (para_q p&gt;0.37) &amp; modest topic r=0.09-0.18.</text>')
+    lines.append('  <text x="482" y="418" class="val" style="font-size:7.1px;fill:#0284c7">• Zodiac @Lz repurposes this exact base dial for Solar Declination (OR=12.0).</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 760 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.119.0 (760-Exp Milestone, Exp758-760): Same-base Zodiac flip (OR=12.0), 5.85x HerbalA-exclusive R/V stems &amp; cross-section V:a dial anatomy.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22341,6 +22425,9 @@ def generate_figures() -> list[Path]:
     r755 = json.loads((RESULTS_DIR / "exp755_zodiac_solar_declination_jackknife_and_rings_rc_audit.json").read_text(encoding="utf-8"))
     r756 = json.loads((RESULTS_DIR / "exp756_herbalA_content_vocab_leaf_vs_spread_vs_conjoint.json").read_text(encoding="utf-8"))
     r757 = json.loads((RESULTS_DIR / "exp757_zodiac_cyclic_rebound_vs_linear_folio_drift_and_diagram_counts.json").read_text(encoding="utf-8"))
+    r758 = json.loads((RESULTS_DIR / "exp758_zodiac_lz_vs_cc_same_folio_stem_vowel_flip_audit.json").read_text(encoding="utf-8"))
+    r759 = json.loads((RESULTS_DIR / "exp759_herbalA_same_leaf_rv_shared_content_stem_anatomy.json").read_text(encoding="utf-8"))
+    r760 = json.loads((RESULTS_DIR / "exp760_760exp_milestone_zodiac_va_dial_cross_section_semantic_vs_phonetic_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22581,6 +22668,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig236_exp749_751_750exp_grand_milestone_rv_6class_and_hoax7.svg", build_fig236_exp749_751(r749, r750, r751)),
         (FIGURES_DIR / "fig237_exp752_754_herbal_rv_decomp_pharma_ctrl_and_solar_decl.svg", build_fig237_exp752_754(r752, r753, r754)),
         (FIGURES_DIR / "fig238_exp755_757_zodiac_jackknife_herbal_leaf_and_linear_ctrl.svg", build_fig238_exp755_757(r755, r756, r757)),
+        (FIGURES_DIR / "fig239_exp758_760_760exp_milestone_zodiac_flip_herbal_excl_and_va_dial.svg", build_fig239_exp758_760(r758, r759, r760)),
     ]
     written = []
     for path, content in outputs:

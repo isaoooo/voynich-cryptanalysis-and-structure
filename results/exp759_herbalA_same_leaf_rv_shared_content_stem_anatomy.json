@@ -1,0 +1,90 @@
+{
+  "experiment": "Exp759_HerbalA_SameLeaf_RV_Shared_Content_Stem_Anatomy",
+  "n_rv_pairs": 45,
+  "n_dist_pairs": 352,
+  "by_df_bin": {
+    "Rare_df2_5": {
+      "rv_mean": 0.0083,
+      "dist_mean": 0.0045,
+      "ratio": 1.871,
+      "p": 0.06792756400473329
+    },
+    "Mid_df6_15": {
+      "rv_mean": 0.0893,
+      "dist_mean": 0.0549,
+      "ratio": 1.626,
+      "p": 0.13973337424745158
+    },
+    "Broad_df16_40": {
+      "rv_mean": 0.1574,
+      "dist_mean": 0.1224,
+      "ratio": 1.286,
+      "p": 0.12156208252573314
+    },
+    "VeryBroad_df41p": {
+      "rv_mean": 0.437,
+      "dist_mean": 0.3823,
+      "ratio": 1.143,
+      "p": 0.1346215435331044
+    }
+  },
+  "by_hub_class": {
+    "HerbalA_Exclusive": {
+      "rv_mean": 0.0099,
+      "dist_mean": 0.0017,
+      "ratio": 5.848,
+      "p": 3.439620937709442e-05
+    },
+    "Pharma_Lf_Bridge": {
+      "rv_mean": 0.2333,
+      "dist_mean": 0.1926,
+      "ratio": 1.211,
+      "p": 0.20753277546494742
+    },
+    "CrossSec_Prose_Hub": {
+      "rv_mean": 0.0871,
+      "dist_mean": 0.0706,
+      "ratio": 1.235,
+      "p": 0.04830848972389196
+    }
+  },
+  "by_line_position": {
+    "w0": {
+      "rv_mean": 0.0438,
+      "dist_mean": 0.0347,
+      "ratio": 1.264,
+      "p": 0.08377261210995224
+    },
+    "int": {
+      "rv_mean": 0.0749,
+      "dist_mean": 0.057,
+      "ratio": 1.314,
+      "p": 0.02484192253847178
+    },
+    "wl": {
+      "rv_mean": 0.0068,
+      "dist_mean": 0.004,
+      "ratio": 1.688,
+      "p": 0.11797051031869787
+    }
+  },
+  "shared_stem_profile": {
+    "rv_mean_df": 32.64,
+    "dist_mean_df": 37.21,
+    "p_rv_df_lower": 0.013876423665460418,
+    "rv_herbalA_excl_pct": 5.11,
+    "dist_herbalA_excl_pct": 1.25,
+    "or_herbalA_excl": 4.27,
+    "p_herbalA_excl": 0.006536684171530089
+  },
+  "summary": {
+    "rare_df2_5_ratio": 1.871,
+    "rare_df2_5_p": 0.06792756400473329,
+    "mid_df6_15_ratio": 1.626,
+    "mid_df6_15_p": 0.13973337424745158,
+    "broad_df16_40_p": 0.12156208252573314,
+    "herbalA_excl_p": 3.439620937709442e-05,
+    "cross_sec_hub_p": 0.04830848972389196,
+    "p_rv_df_lower": 0.013876423665460418
+  }
+}
