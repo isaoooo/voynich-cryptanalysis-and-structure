@@ -1,0 +1,364 @@
+{
+  "experiment": "Exp645: Complete 100%-Coverage 6 Physical Label Classes × 10 Exhaustive Suffix Classes Matrix",
+  "global_6x10_all_labels": {
+    "n_labels": 789,
+    "chi2": 141.56,
+    "dof": 45,
+    "p": 6.461e-12,
+    "cramers_v": 0.1894
+  },
+  "strictly_nonliquid_6x6": {
+    "n_nonliquid_labels": 579,
+    "chi2": 60.622,
+    "dof": 25,
+    "p": 8.579e-05,
+    "cramers_v": 0.1447,
+    "perm1000_p": 0.003
+  },
+  "class_profiles": {
+    "Lc": {
+      "n_tokens": 36,
+      "counts": {
+        "al": 3,
+        "ol": 0,
+        "ar": 0,
+        "or": 0,
+        "edy": 0,
+        "ey": 0,
+        "dy_other": 5,
+        "y_bare": 13,
+        "in_n": 4,
+        "OTHER_cons": 11
+      },
+      "pcts": {
+        "al": 8.33,
+        "ol": 0.0,
+        "ar": 0.0,
+        "or": 0.0,
+        "edy": 0.0,
+        "ey": 0.0,
+        "dy_other": 13.89,
+        "y_bare": 36.11,
+        "in_n": 11.11,
+        "OTHER_cons": 30.56
+      }
+    },
+    "Lf": {
+      "n_tokens": 205,
+      "counts": {
+        "al": 7,
+        "ol": 21,
+        "ar": 15,
+        "or": 18,
+        "edy": 0,
+        "ey": 4,
+        "dy_other": 21,
+        "y_bare": 51,
+        "in_n": 15,
+        "OTHER_cons": 53
+      },
+      "pcts": {
+        "al": 3.41,
+        "ol": 10.24,
+        "ar": 7.32,
+        "or": 8.78,
+        "edy": 0.0,
+        "ey": 1.95,
+        "dy_other": 10.24,
+        "y_bare": 24.88,
+        "in_n": 7.32,
+        "OTHER_cons": 25.85
+      }
+    },
+    "Lz": {
+      "n_tokens": 344,
+      "counts": {
+        "al": 31,
+        "ol": 8,
+        "ar": 31,
+        "or": 3,
+        "edy": 11,
+        "ey": 21,
+        "dy_other": 39,
+        "y_bare": 87,
+        "in_n": 29,
+        "OTHER_cons": 84
+      },
+      "pcts": {
+        "al": 9.01,
+        "ol": 2.33,
+        "ar": 9.01,
+        "or": 0.87,
+        "edy": 3.2,
+        "ey": 6.1,
+        "dy_other": 11.34,
+        "y_bare": 25.29,
+        "in_n": 8.43,
+        "OTHER_cons": 24.42
+      }
+    },
+    "Ln": {
+      "n_tokens": 64,
+      "counts": {
+        "al": 8,
+        "ol": 4,
+        "ar": 5,
+        "or": 2,
+        "edy": 8,
+        "ey": 0,
+        "dy_other": 9,
+        "y_bare": 19,
+        "in_n": 3,
+        "OTHER_cons": 6
+      },
+      "pcts": {
+        "al": 12.5,
+        "ol": 6.25,
+        "ar": 7.81,
+        "or": 3.12,
+        "edy": 12.5,
+        "ey": 0.0,
+        "dy_other": 14.06,
+        "y_bare": 29.69,
+        "in_n": 4.69,
+        "OTHER_cons": 9.38
+      }
+    },
+    "Lt": {
+      "n_tokens": 56,
+      "counts": {
+        "al": 11,
+        "ol": 8,
+        "ar": 1,
+        "or": 2,
+        "edy": 6,
+        "ey": 2,
+        "dy_other": 3,
+        "y_bare": 11,
+        "in_n": 5,
+        "OTHER_cons": 7
+      },
+      "pcts": {
+        "al": 19.64,
+        "ol": 14.29,
+        "ar": 1.79,
+        "or": 3.57,
+        "edy": 10.71,
+        "ey": 3.57,
+        "dy_other": 5.36,
+        "y_bare": 19.64,
+        "in_n": 8.93,
+        "OTHER_cons": 12.5
+      }
+    },
+    "Ls": {
+      "n_tokens": 84,
+      "counts": {
+        "al": 4,
+        "ol": 8,
+        "ar": 12,
+        "or": 8,
+        "edy": 2,
+        "ey": 4,
+        "dy_other": 10,
+        "y_bare": 18,
+        "in_n": 3,
+        "OTHER_cons": 15
+      },
+      "pcts": {
+        "al": 4.76,
+        "ol": 9.52,
+        "ar": 14.29,
+        "or": 9.52,
+        "edy": 2.38,
+        "ey": 4.76,
+        "dy_other": 11.9,
+        "y_bare": 21.43,
+        "in_n": 3.57,
+        "OTHER_cons": 17.86
+      }
+    }
+  },
+  "significant_cells_fdr_lt_0_05": [
+    {
+      "class": "Lz",
+      "suffix": "or",
+      "count": 3,
+      "class_pct": 0.87,
+      "other_pct": 6.74,
+      "fisher_or": 0.122,
+      "fisher_p": 1.782e-05,
+      "bh_fdr_q": 0.001069
+    },
+    {
+      "class": "Lz",
+      "suffix": "ol",
+      "count": 8,
+      "class_pct": 2.33,
+      "other_pct": 9.21,
+      "fisher_or": 0.235,
+      "fisher_p": 4.242e-05,
+      "bh_fdr_q": 0.001273
+    },
+    {
+      "class": "Lf",
+      "suffix": "or",
+      "count": 18,
+      "class_pct": 8.78,
+      "other_pct": 2.57,
+      "fisher_or": 3.651,
+      "fisher_p": 0.0003747,
+      "bh_fdr_q": 0.006823
+    },
+    {
+      "class": "Lf",
+      "suffix": "edy",
+      "count": 0,
+      "class_pct": 0.0,
+      "other_pct": 4.62,
+      "fisher_or": 0.0,
+      "fisher_p": 0.0004549,
+      "bh_fdr_q": 0.006823
+    },
+    {
+      "class": "Ln",
+      "suffix": "edy",
+      "count": 8,
+      "class_pct": 12.5,
+      "other_pct": 2.62,
+      "fisher_or": 5.308,
+      "fisher_p": 0.0007802,
+      "bh_fdr_q": 0.009362
+    },
+    {
+      "class": "Lf",
+      "suffix": "al",
+      "count": 7,
+      "class_pct": 3.41,
+      "other_pct": 9.76,
+      "fisher_or": 0.327,
+      "fisher_p": 0.002845,
+      "bh_fdr_q": 0.02845
+    },
+    {
+      "class": "Lt",
+      "suffix": "al",
+      "count": 11,
+      "class_pct": 19.64,
+      "other_pct": 7.23,
+      "fisher_or": 3.136,
+      "fisher_p": 0.003386,
+      "bh_fdr_q": 0.02902
+    }
+  ],
+  "same_dialect_CurrierA_Lc_Jars_vs_Lf_Plants": {
+    "al": {
+      "Lc_pct": 8.33,
+      "Lf_pct": 3.41,
+      "fisher_or": 2.571,
+      "fisher_p": 0.1745
+    },
+    "ol": {
+      "Lc_pct": 0.0,
+      "Lf_pct": 10.24,
+      "fisher_or": 0.0,
+      "fisher_p": 0.05071
+    },
+    "ar": {
+      "Lc_pct": 0.0,
+      "Lf_pct": 7.32,
+      "fisher_or": 0.0,
+      "fisher_p": 0.1363
+    },
+    "or": {
+      "Lc_pct": 0.0,
+      "Lf_pct": 8.78,
+      "fisher_or": 0.0,
+      "fisher_p": 0.08331
+    },
+    "edy": {
+      "Lc_pct": 0.0,
+      "Lf_pct": 0.0,
+      "fisher_or": NaN,
+      "fisher_p": 1.0
+    },
+    "ey": {
+      "Lc_pct": 0.0,
+      "Lf_pct": 1.95,
+      "fisher_or": 0.0,
+      "fisher_p": 1.0
+    },
+    "dy_other": {
+      "Lc_pct": 13.89,
+      "Lf_pct": 10.24,
+      "fisher_or": 1.413,
+      "fisher_p": 0.559
+    },
+    "y_bare": {
+      "Lc_pct": 36.11,
+      "Lf_pct": 24.88,
+      "fisher_or": 1.707,
+      "fisher_p": 0.2183
+    },
+    "in_n": {
+      "Lc_pct": 11.11,
+      "Lf_pct": 7.32,
+      "fisher_or": 1.583,
+      "fisher_p": 0.4985
+    },
+    "OTHER_cons": {
+      "Lc_pct": 30.56,
+      "Lf_pct": 25.85,
+      "fisher_or": 1.262,
+      "fisher_p": 0.545
+    }
+  },
+  "Lc_jar_words_by_suffix": {
+    "al": [
+      "ofyskydal",
+      "daramdal",
+      "oparal"
+    ],
+    "dy_other": [
+      "otaldy",
+      "okoraldy",
+      "tsholdy",
+      "yteoldy",
+      "okoldody"
+    ],
+    "y_bare": [
+      "otorchety",
+      "okchshy",
+      "ykocfhy",
+      "odory",
+      "korainy",
+      "choeesy",
+      "otory",
+      "opaloiiry",
+      "okaramy",
+      "darolaly",
+      "okolaly",
+      "soaimy",
+      "okolky"
+    ],
+    "in_n": [
+      "okain",
+      "yorain",
+      "koeeorain",
+      "keoraiiin"
+    ],
+    "OTHER_cons": [
+      "okalyd",
+      "otoram",
+      "ykyd",
+      "otold",
+      "okaradag",
+      "oralas",
+      "daarod",
+      "ddardsh",
+      "kodaiig",
+      "loeekadag",
+      "porshols"
+    ]
+  }
+}

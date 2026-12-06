@@ -659,6 +659,9 @@ from exp640_640exp_milestone_external_4ending_latin_italian_showdown import run_
 from exp641_standalone_vs_stemmed_4liquid_left_right_grammar_dissection import run_exp641
 from exp642_zodiac_12month_label_vs_ring_opposite_L_dissection import run_exp642
 from exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown import run_exp643
+from exp644_currier_ab_shared_stem_4liquid_conversion_and_slot_attenuation import run_exp644
+from exp645_full_100pct_6label_by_10suffix_physical_classification_matrix import run_exp645
+from exp646_zeroshot_physical_classifier_projection_rosettes_and_cosmo import run_exp646
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -668,7 +671,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.80.0 — 643 Experiments, 200 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.81.0 — 646 Experiments, 201 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1329,6 +1332,9 @@ def main():
     r641 = run_exp641()
     r642 = run_exp642()
     r643 = run_exp643()
+    r644 = run_exp644()
+    r645 = run_exp645()
+    r646 = run_exp646()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2177,6 +2183,9 @@ def main():
             "exp641_curB_stemmed_L_qo_or": r641["Currier_B"]["Stemmed_ge4char"]["right_neighbors"]["L_vs_R_next_P_qo"]["fisher_or"],
             "exp642_zodiac_lz_outer_L_or": r642["concentric_layer_breakdown"]["Lz_OuterHalf"]["post_vs_pre_or"],
             "exp643_rank1_mirror_dante_d3d": r643["ranked_closest_external_to_ms408_3d"][0]["dist_3d_to_ms408"],
+            "exp644_ab_shared_Va_or": r644["suffix_migration_on_identical_stems"]["B_vs_A_Va_over_Vo_fisher_or"],
+            "exp645_6x10_labels_cramers_v": r645["global_6x10_all_labels"]["cramers_v"],
+            "exp646_cosmo_fros_chi2": r646["cosmo_plus_fros_4liquid_heterogeneity"]["chi2"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

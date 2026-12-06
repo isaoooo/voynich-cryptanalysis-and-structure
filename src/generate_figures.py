@@ -18548,6 +18548,103 @@ def build_fig200_exp641_643(r641: dict, r642: dict, r643: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig201_exp644_646(r644: dict, r645: dict, r646: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 201: Currier A/B Shared-Stem 4-Liquid Conversion (Exp644), 100%-Coverage 6x10 Physical Label Matrix (Exp645) & Zero-Shot Rosettes/Cosmo Projection (Exp646)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 201 — A/B Shared-Stem Conversion (Exp644), 100% 6×10 Label Matrix (Exp645) &amp; Zero-Shot Rosettes/Cosmo Projection (Exp646)</text>')
+    lines.append('  <text x="28" y="53" class="note">Identical stems shift V:a 4.92x A-&gt;B (p=9.5e-95) yet keep IDENTICAL V:a&gt;V:o slot (+0.097 vs +0.099); 6×10 labels p=6.5e-12; Cosmo+fRos heterogeneity p=2.8e-13!</text>')
+
+    # Panel A (Top-Left): Exp644 Currier-A vs Currier-B Shared-Stem Tracking
+    lines.append('  <rect x="24" y="68" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 40 Shared A&lt;-&gt;B Stems: Suffix Migration &amp; Slot Unity (Exp644)</text>')
+    d44 = r644["dual_dialect_same_stem_Va_vs_Vo_position"]
+    ic = r644["boundary_vs_interior_position_control"]
+    a_rows = [
+        ("13 Dual Stems: CurA Δpos", d44["mean_delta_A"], "#2563eb", f'+0.097 (p=7.3e-4; 12/13 V:a&gt;V:o)'),
+        ("13 Dual Stems: CurB Δpos", d44["mean_delta_B"], "#dc2626", f'+0.099 (p=0.0061; A vs B p=0.54 SAME!)'),
+        ("CurB Interior-Only Δpos", ic["B"]["strictly_interior_Va_minus_Vo"], "#059669", f'+0.071 (90% retained, p=8.5e-11!)'),
+        ("CurA Interior-Only Δpos", ic["A"]["strictly_interior_Va_minus_Vo"], "#7c3aed", f'+0.054 (47% retained, p=9.8e-5)'),
+        ("40-Stem V:a Share A-&gt;B", 0.11, "#d97706", f'18.1% -&gt; 52.1% (OR=4.92, p=9.5e-95!)'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(a_rows):
+        yc = 114 + idx * 26
+        bw = min(max(abs(val) / 0.12 * 74.0, 5.0), 74.0)
+        lines.append(f'  <text x="152" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="158" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{158 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.2px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="250" class="val" style="font-size:5.6px;fill:#dc2626">Same 40 stems also preserve -l-&gt;qo launching in BOTH CurB (p=8.1e-4) &amp; CurA (p=0.055)!</text>')
+
+    # Panel B (Bottom-Left): Exp645 Complete 100% 6x10 Physical Label Suffix Matrix
+    lines.append('  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="296" class="subtitle">B. 100%-Coverage 6×10 Physical Label Matrix (n=789, Exp645)</text>')
+    b_rows = [
+        ("Ln Nymphs: -edy (q=0.009)", 12.5, "#dc2626", "12.5% vs 2.6% other (OR=5.31, p=7.8e-4)"),
+        ("Lt Tubes: -al (q=0.029)", 19.64, "#2563eb", "19.6% vs 7.2% other (OR=3.14, p=0.0034)"),
+        ("Lf Plants: -or (q=0.007)", 8.78, "#059669", "8.8% vs 2.6% (OR=3.65); bans -edy (0%)"),
+        ("Lz Zodiac: bans -or/-ol", 0.87, "#7c3aed", "-or 0.9% (q=0.0011), -ol 2.3% (q=0.0013)"),
+        ("Lc Jars: -y_bare + cons", 66.7, "#d97706", "y_bare 36.1% + cons 30.6% (0% ol/ar/or/edy)"),
+        ("Non-Liquid 6×6 (n=579)", 25.0, "#0d9488", "chi2=60.62, p=8.6e-5 (1000x perm p=0.003!)"),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(b_rows):
+        yc = 318 + idx * 23
+        bw = min(max(val / 70.0 * 74.0, 5.0), 74.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.6px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.2px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="464" class="val" style="font-size:5.6px;fill:#059669">Global 6×10 chi2=141.6 (p=6.5e-12, V=0.189); 7/60 cells pass BH-FDR&lt;0.05!</text>')
+
+    # Panel C (Right): Exp646 Zero-Shot Projection onto Rosettes (<fRos>) & Cosmological Folios
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Zero-Shot Projection: Rosettes &amp; Cosmo Folios (Exp646)</text>')
+    suf_cols = {"-al": "#dc2626", "-ol": "#2563eb", "-ar": "#d97706", "-or": "#059669"}
+    lx = 482
+    for nm in ("-al", "-ol", "-ar", "-or"):
+        lines.append(f'  <rect x="{lx}" y="102" width="10" height="8" rx="1.5" fill="{suf_cols[nm]}"/>')
+        lines.append(f'  <text x="{lx + 14}" y="109" class="axis" style="font-size:6.0px;fill:#1e293b">{nm}</text>')
+        lx += 48
+    lines.append('  <text x="690" y="109" class="axis" style="font-size:5.5px;fill:#475569">Zero-shot 4-liquid projection</text>')
+
+    # Pick key representative Cosmo + fRos targets
+    proj_map = {x["target"]: x for x in r646["rosettes_fRos_projections"] + r646["cosmo_per_folio_projections"]}
+    c_order = [
+        ("f70r2 (H4 Cosmo)", "f70r2_H4", "#1 Ln/Lt (74% -l, cos=0.980)"),
+        ("f70r1 (H4 Cosmo)", "f70r1_H4", "#1 Ln/Lt (64% -l, cos=0.986)"),
+        ("f57v (H1 Wheel)", "f57v_H1", "#1 Lz (81% V:a, cos=0.981)"),
+        ("f69v (H4 Cosmo)", "f69v_H4", "#1 Lz (76% V:a, cos=0.982)"),
+        ("fRos ALL (H4 Map)", "fRos_ALL", "#1 Lz (74% V:a, L0==Rings p=0.995!)"),
+        ("f85r2 (H2 Panel)", "f85r2_H2", "#1 Ls Stars (75% -r, cos=0.908)"),
+        ("f86v3 (H2 Panel)", "f86v3_H2", "#1 Ls Stars (65% -r, cos=0.989)"),
+        ("f86v4 (H2 Panel)", "f86v4_H2", "#1 Ls Stars (78% -r, cos=0.937)"),
+    ]
+    for idx, (lbl, key, note_txt) in enumerate(c_order):
+        yc = 130 + idx * 29
+        st = proj_map[key]
+        pw = st["liq_pcts"]
+        lines.append(f'  <text x="572" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">{lbl}</text>')
+        xcur = 578.0
+        bar_tot = 142.0
+        for s in ("-al", "-ol", "-ar", "-or"):
+            seg = (pw[s] / 100.0) * bar_tot
+            if seg > 0.5:
+                lines.append(f'  <rect x="{xcur:.1f}" y="{yc - 5}" width="{seg:.1f}" height="10" fill="{suf_cols[s]}"/>')
+                xcur += seg
+        lines.append(f'  <text x="725" y="{yc + 4}" class="val" style="font-size:5.0px;fill:#334155">{note_txt}</text>')
+
+    lines.append('  <line x1="482" y1="364" x2="880" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="384" class="val" style="font-size:6.0px;fill:#dc2626">11 Cosmo+fRos Units Heterogeneity: chi2=123.3 (p=2.80e-13)!</text>')
+    lines.append('  <text x="482" y="402" class="axis" style="font-size:5.6px;fill:#1e293b">• Rosettes &lt;fRos&gt; projects #1 Lz Zodiac (cos=0.931); L0 Labels == Rings (p=0.995)!</text>')
+    lines.append('  <text x="482" y="419" class="axis" style="font-size:5.6px;fill:#1e293b">• All 3 Hand-2 Quire-14 Panels (f85r2/f86v3/v4) project #1 Ls Stars (65-78% -r)!</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:5.6px;fill:#1e293b">• Late Hand-4 Cosmo (f70r1/r2) flips to 64-74% -l (#1 Ln/Lt, cos=0.98) before Zodiac!</text>')
+    lines.append('  <text x="482" y="454" class="axis" style="font-size:5.5px;fill:#64748b">Zero parameters fit on Cosmo/Rosettes. 0 unproven historical plaintext words claimed.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.81.0 (Exp644-646): A/B identical stems keep same V:a&gt;V:o slot (+0.097/+0.099); 6×10 labels p=6.5e-12; Zero-shot Cosmo+fRos chi2=123.3 (p=2.8e-13); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19180,6 +19277,9 @@ def generate_figures() -> list[Path]:
     r641 = json.loads((RESULTS_DIR / "exp641_standalone_vs_stemmed_4liquid_left_right_grammar_dissection.json").read_text(encoding="utf-8"))
     r642 = json.loads((RESULTS_DIR / "exp642_zodiac_12month_label_vs_ring_opposite_L_dissection.json").read_text(encoding="utf-8"))
     r643 = json.loads((RESULTS_DIR / "exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown.json").read_text(encoding="utf-8"))
+    r644 = json.loads((RESULTS_DIR / "exp644_currier_ab_shared_stem_4liquid_conversion_and_slot_attenuation.json").read_text(encoding="utf-8"))
+    r645 = json.loads((RESULTS_DIR / "exp645_full_100pct_6label_by_10suffix_physical_classification_matrix.json").read_text(encoding="utf-8"))
+    r646 = json.loads((RESULTS_DIR / "exp646_zeroshot_physical_classifier_projection_rosettes_and_cosmo.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -19382,6 +19482,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig198_exp635_637_cross_scribe_switch_prose_4liquid_and_hand4_celestial.svg", build_fig198_exp635_637(r635, r636, r637)),
         (FIGURES_DIR / "fig199_exp638_640_640exp_milestone_zodiac_12m_2d_lr_and_external_4ending.svg", build_fig199_exp638_640(r638, r639, r640)),
         (FIGURES_DIR / "fig200_exp641_643_200fig_grand_milestone_stemmed_4liquid_zodiac_and_15corpora.svg", build_fig200_exp641_643(r641, r642, r643)),
+        (FIGURES_DIR / "fig201_exp644_646_ab_shared_stems_6x10_labels_and_zeroshot_rosettes_cosmo.svg", build_fig201_exp644_646(r644, r645, r646)),
     ]
     written = []
     for path, content in outputs:

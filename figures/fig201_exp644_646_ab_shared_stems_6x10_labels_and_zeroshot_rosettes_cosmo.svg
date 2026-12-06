@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 201: Currier A/B Shared-Stem 4-Liquid Conversion (Exp644), 100%-Coverage 6x10 Physical Label Matrix (Exp645) &amp; Zero-Shot Rosettes/Cosmo Projection (Exp646)">
+  <title>Figure 201: Currier A/B Shared-Stem 4-Liquid Conversion (Exp644), 100%-Coverage 6x10 Physical Label Matrix (Exp645) &amp; Zero-Shot Rosettes/Cosmo Projection (Exp646)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 201 — A/B Shared-Stem Conversion (Exp644), 100% 6×10 Label Matrix (Exp645) &amp; Zero-Shot Rosettes/Cosmo Projection (Exp646)</text>
+  <text x="28" y="53" class="note">Identical stems shift V:a 4.92x A-&gt;B (p=9.5e-95) yet keep IDENTICAL V:a&gt;V:o slot (+0.097 vs +0.099); 6×10 labels p=6.5e-12; Cosmo+fRos heterogeneity p=2.8e-13!</text>
+  <rect x="24" y="68" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 40 Shared A&lt;-&gt;B Stems: Suffix Migration &amp; Slot Unity (Exp644)</text>
+  <text x="152" y="118" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">13 Dual Stems: CurA Δpos</text>
+  <rect x="158" y="109" width="59.8" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="222.8" y="118" class="val" style="font-size:5.2px;fill:#2563eb">+0.097 (p=7.3e-4; 12/13 V:a&gt;V:o)</text>
+  <text x="152" y="144" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">13 Dual Stems: CurB Δpos</text>
+  <rect x="158" y="135" width="61.3" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="224.3" y="144" class="val" style="font-size:5.2px;fill:#dc2626">+0.099 (p=0.0061; A vs B p=0.54 SAME!)</text>
+  <text x="152" y="170" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">CurB Interior-Only Δpos</text>
+  <rect x="158" y="161" width="43.5" height="8" rx="1.5" fill="#059669"/>
+  <text x="206.5" y="170" class="val" style="font-size:5.2px;fill:#059669">+0.071 (90% retained, p=8.5e-11!)</text>
+  <text x="152" y="196" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">CurA Interior-Only Δpos</text>
+  <rect x="158" y="187" width="33.3" height="8" rx="1.5" fill="#7c3aed"/>
+  <text x="196.3" y="196" class="val" style="font-size:5.2px;fill:#7c3aed">+0.054 (47% retained, p=9.8e-5)</text>
+  <text x="152" y="222" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">40-Stem V:a Share A-&gt;B</text>
+  <rect x="158" y="213" width="67.8" height="8" rx="1.5" fill="#d97706"/>
+  <text x="230.8" y="222" class="val" style="font-size:5.2px;fill:#d97706">18.1% -&gt; 52.1% (OR=4.92, p=9.5e-95!)</text>
+  <text x="40" y="250" class="val" style="font-size:5.6px;fill:#dc2626">Same 40 stems also preserve -l-&gt;qo launching in BOTH CurB (p=8.1e-4) &amp; CurA (p=0.055)!</text>
+  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="296" class="subtitle">B. 100%-Coverage 6×10 Physical Label Matrix (n=789, Exp645)</text>
+  <text x="150" y="322" text-anchor="end" class="axis" style="font-size:5.6px;fill:#dc2626">Ln Nymphs: -edy (q=0.009)</text>
+  <rect x="156" y="313" width="13.2" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="174.2" y="322" class="val" style="font-size:5.2px;fill:#dc2626">12.5% vs 2.6% other (OR=5.31, p=7.8e-4)</text>
+  <text x="150" y="345" text-anchor="end" class="axis" style="font-size:5.6px;fill:#2563eb">Lt Tubes: -al (q=0.029)</text>
+  <rect x="156" y="336" width="20.8" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="181.8" y="345" class="val" style="font-size:5.2px;fill:#2563eb">19.6% vs 7.2% other (OR=3.14, p=0.0034)</text>
+  <text x="150" y="368" text-anchor="end" class="axis" style="font-size:5.6px;fill:#059669">Lf Plants: -or (q=0.007)</text>
+  <rect x="156" y="359" width="9.3" height="8" rx="1.5" fill="#059669"/>
+  <text x="170.3" y="368" class="val" style="font-size:5.2px;fill:#059669">8.8% vs 2.6% (OR=3.65); bans -edy (0%)</text>
+  <text x="150" y="391" text-anchor="end" class="axis" style="font-size:5.6px;fill:#7c3aed">Lz Zodiac: bans -or/-ol</text>
+  <rect x="156" y="382" width="5.0" height="8" rx="1.5" fill="#7c3aed"/>
+  <text x="166.0" y="391" class="val" style="font-size:5.2px;fill:#7c3aed">-or 0.9% (q=0.0011), -ol 2.3% (q=0.0013)</text>
+  <text x="150" y="414" text-anchor="end" class="axis" style="font-size:5.6px;fill:#d97706">Lc Jars: -y_bare + cons</text>
+  <rect x="156" y="405" width="70.5" height="8" rx="1.5" fill="#d97706"/>
+  <text x="231.5" y="414" class="val" style="font-size:5.2px;fill:#d97706">y_bare 36.1% + cons 30.6% (0% ol/ar/or/edy)</text>
+  <text x="150" y="437" text-anchor="end" class="axis" style="font-size:5.6px;fill:#0d9488">Non-Liquid 6×6 (n=579)</text>
+  <rect x="156" y="428" width="26.4" height="8" rx="1.5" fill="#0d9488"/>
+  <text x="187.4" y="437" class="val" style="font-size:5.2px;fill:#0d9488">chi2=60.62, p=8.6e-5 (1000x perm p=0.003!)</text>
+  <text x="40" y="464" class="val" style="font-size:5.6px;fill:#059669">Global 6×10 chi2=141.6 (p=6.5e-12, V=0.189); 7/60 cells pass BH-FDR&lt;0.05!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Zero-Shot Projection: Rosettes &amp; Cosmo Folios (Exp646)</text>
+  <rect x="482" y="102" width="10" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="496" y="109" class="axis" style="font-size:6.0px;fill:#1e293b">-al</text>
+  <rect x="530" y="102" width="10" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="544" y="109" class="axis" style="font-size:6.0px;fill:#1e293b">-ol</text>
+  <rect x="578" y="102" width="10" height="8" rx="1.5" fill="#d97706"/>
+  <text x="592" y="109" class="axis" style="font-size:6.0px;fill:#1e293b">-ar</text>
+  <rect x="626" y="102" width="10" height="8" rx="1.5" fill="#059669"/>
+  <text x="640" y="109" class="axis" style="font-size:6.0px;fill:#1e293b">-or</text>
+  <text x="690" y="109" class="axis" style="font-size:5.5px;fill:#475569">Zero-shot 4-liquid projection</text>
+  <text x="572" y="134" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">f70r2 (H4 Cosmo)</text>
+  <rect x="578.0" y="125" width="73.0" height="10" fill="#dc2626"/>
+  <rect x="651.0" y="125" width="32.7" height="10" fill="#2563eb"/>
+  <rect x="683.6" y="125" width="34.5" height="10" fill="#d97706"/>
+  <rect x="718.2" y="125" width="2.0" height="10" fill="#059669"/>
+  <text x="725" y="134" class="val" style="font-size:5.0px;fill:#334155">#1 Ln/Lt (74% -l, cos=0.980)</text>
+  <text x="572" y="163" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">f70r1 (H4 Cosmo)</text>
+  <rect x="578.0" y="154" width="56.8" height="10" fill="#dc2626"/>
+  <rect x="634.8" y="154" width="34.1" height="10" fill="#2563eb"/>
+  <rect x="668.9" y="154" width="45.4" height="10" fill="#d97706"/>
+  <rect x="714.3" y="154" width="5.7" height="10" fill="#059669"/>
+  <text x="725" y="163" class="val" style="font-size:5.0px;fill:#334155">#1 Ln/Lt (64% -l, cos=0.986)</text>
+  <text x="572" y="192" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">f57v (H1 Wheel)</text>
+  <rect x="578.0" y="183" width="74.1" height="10" fill="#dc2626"/>
+  <rect x="652.1" y="183" width="12.4" height="10" fill="#2563eb"/>
+  <rect x="664.5" y="183" width="43.2" height="10" fill="#d97706"/>
+  <rect x="707.6" y="183" width="12.4" height="10" fill="#059669"/>
+  <text x="725" y="192" class="val" style="font-size:5.0px;fill:#334155">#1 Lz (81% V:a, cos=0.981)</text>
+  <text x="572" y="221" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">f69v (H4 Cosmo)</text>
+  <rect x="578.0" y="212" width="47.3" height="10" fill="#dc2626"/>
+  <rect x="625.3" y="212" width="17.2" height="10" fill="#2563eb"/>
+  <rect x="642.5" y="212" width="60.2" height="10" fill="#d97706"/>
+  <rect x="702.7" y="212" width="17.2" height="10" fill="#059669"/>
+  <text x="725" y="221" class="val" style="font-size:5.0px;fill:#334155">#1 Lz (76% V:a, cos=0.982)</text>
+  <text x="572" y="250" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">fRos ALL (H4 Map)</text>
+  <rect x="578.0" y="241" width="36.1" height="10" fill="#dc2626"/>
+  <rect x="614.1" y="241" width="12.8" height="10" fill="#2563eb"/>
+  <rect x="626.8" y="241" width="68.7" height="10" fill="#d97706"/>
+  <rect x="695.6" y="241" width="24.4" height="10" fill="#059669"/>
+  <text x="725" y="250" class="val" style="font-size:5.0px;fill:#334155">#1 Lz (74% V:a, L0==Rings p=0.995!)</text>
+  <text x="572" y="279" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">f85r2 (H2 Panel)</text>
+  <rect x="578.0" y="270" width="15.2" height="10" fill="#dc2626"/>
+  <rect x="593.2" y="270" width="20.3" height="10" fill="#2563eb"/>
+  <rect x="613.5" y="270" width="86.2" height="10" fill="#d97706"/>
+  <rect x="699.7" y="270" width="20.3" height="10" fill="#059669"/>
+  <text x="725" y="279" class="val" style="font-size:5.0px;fill:#334155">#1 Ls Stars (75% -r, cos=0.908)</text>
+  <text x="572" y="308" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">f86v3 (H2 Panel)</text>
+  <rect x="578.0" y="299" width="21.3" height="10" fill="#dc2626"/>
+  <rect x="599.3" y="299" width="28.4" height="10" fill="#2563eb"/>
+  <rect x="627.7" y="299" width="60.4" height="10" fill="#d97706"/>
+  <rect x="688.0" y="299" width="31.9" height="10" fill="#059669"/>
+  <text x="725" y="308" class="val" style="font-size:5.0px;fill:#334155">#1 Ls Stars (65% -r, cos=0.989)</text>
+  <text x="572" y="337" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">f86v4 (H2 Panel)</text>
+  <rect x="578.0" y="328" width="3.6" height="10" fill="#dc2626"/>
+  <rect x="581.5" y="328" width="28.4" height="10" fill="#2563eb"/>
+  <rect x="609.9" y="328" width="81.6" height="10" fill="#d97706"/>
+  <rect x="691.6" y="328" width="28.4" height="10" fill="#059669"/>
+  <text x="725" y="337" class="val" style="font-size:5.0px;fill:#334155">#1 Ls Stars (78% -r, cos=0.937)</text>
+  <line x1="482" y1="364" x2="880" y2="364" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="384" class="val" style="font-size:6.0px;fill:#dc2626">11 Cosmo+fRos Units Heterogeneity: chi2=123.3 (p=2.80e-13)!</text>
+  <text x="482" y="402" class="axis" style="font-size:5.6px;fill:#1e293b">• Rosettes &lt;fRos&gt; projects #1 Lz Zodiac (cos=0.931); L0 Labels == Rings (p=0.995)!</text>
+  <text x="482" y="419" class="axis" style="font-size:5.6px;fill:#1e293b">• All 3 Hand-2 Quire-14 Panels (f85r2/f86v3/v4) project #1 Ls Stars (65-78% -r)!</text>
+  <text x="482" y="436" class="axis" style="font-size:5.6px;fill:#1e293b">• Late Hand-4 Cosmo (f70r1/r2) flips to 64-74% -l (#1 Ln/Lt, cos=0.98) before Zodiac!</text>
+  <text x="482" y="454" class="axis" style="font-size:5.5px;fill:#64748b">Zero parameters fit on Cosmo/Rosettes. 0 unproven historical plaintext words claimed.</text>
+  <text x="28" y="498" class="note">v15.81.0 (Exp644-646): A/B identical stems keep same V:a&gt;V:o slot (+0.097/+0.099); 6×10 labels p=6.5e-12; Zero-shot Cosmo+fRos chi2=123.3 (p=2.8e-13); 0 plaintext.</text>
+</svg>

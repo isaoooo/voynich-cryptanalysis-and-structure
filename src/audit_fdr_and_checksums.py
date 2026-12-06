@@ -592,6 +592,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r641 = load("exp641_standalone_vs_stemmed_4liquid_left_right_grammar_dissection.json")
     r642 = load("exp642_zodiac_12month_label_vs_ring_opposite_L_dissection.json")
     r643 = load("exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown.json")
+    r644 = load("exp644_currier_ab_shared_stem_4liquid_conversion_and_slot_attenuation.json")
+    r645 = load("exp645_full_100pct_6label_by_10suffix_physical_classification_matrix.json")
+    r646 = load("exp646_zeroshot_physical_classifier_projection_rosettes_and_cosmo.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1707,6 +1710,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp642_zodiac_lz_outer_half_post_L_fisher", "positive_claim", float(r642["concentric_layer_breakdown"]["Lz_OuterHalf"]["post_vs_pre_p"])),
         ("exp642_zodiac_lz_L_vs_word_len_null_check", "null_result", float(r642["confound_controls"]["Lz_L_vs_mean_word_len"]["p"])),
         ("exp643_greshko_naibbe_4liquid_pos_null_check", "null_result", float(r643["all_15_corpora"][12]["kruskal_p"])),
+        ("exp644_ab_shared_40stems_Va_over_Vo_migration_fisher", "positive_claim", float(r644["suffix_migration_on_identical_stems"]["B_vs_A_Va_over_Vo_fisher_p"])),
+        ("exp644_curB_13dual_stems_Va_gt_Vo_pos_wilcoxon", "positive_claim", float(r644["dual_dialect_same_stem_Va_vs_Vo_position"]["B_vs_0_wilcoxon_p"])),
+        ("exp644_curB_strictly_interior_Va_gt_Vo_mwu", "positive_claim", float(r644["boundary_vs_interior_position_control"]["B"]["strictly_interior_p"])),
+        ("exp645_all_6label_by_10suffix_chi2", "positive_claim", float(r645["global_6x10_all_labels"]["p"])),
+        ("exp645_strictly_nonliquid_6x6_chi2", "positive_claim", float(r645["strictly_nonliquid_6x6"]["p"])),
+        ("exp646_cosmo_plus_fros_11units_4liquid_heterogeneity_chi2", "positive_claim", float(r646["cosmo_plus_fros_4liquid_heterogeneity"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

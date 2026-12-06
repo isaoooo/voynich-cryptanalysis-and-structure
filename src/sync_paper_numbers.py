@@ -521,6 +521,9 @@ def sync_paper_numbers() -> Path:
     r641 = load("exp641_standalone_vs_stemmed_4liquid_left_right_grammar_dissection.json")
     r642 = load("exp642_zodiac_12month_label_vs_ring_opposite_L_dissection.json")
     r643 = load("exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown.json")
+    r644 = load("exp644_currier_ab_shared_stem_4liquid_conversion_and_slot_attenuation.json")
+    r645 = load("exp645_full_100pct_6label_by_10suffix_physical_classification_matrix.json")
+    r646 = load("exp646_zeroshot_physical_classifier_projection_rosettes_and_cosmo.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1209,6 +1212,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixFourOneStemmedLQoOr}}{{{r641['Currier_B']['Stemmed_ge4char']['right_neighbors']['L_vs_R_next_P_qo']['fisher_or']:.2f}}}",
         f"\\newcommand{{\\ExpSixFourTwoOuterLzLOr}}{{{r642['concentric_layer_breakdown']['Lz_OuterHalf']['post_vs_pre_or']:.1f}}}",
         f"\\newcommand{{\\ExpSixFourThreeMirrorDanteD}}{{{r643['ranked_closest_external_to_ms408_3d'][0]['dist_3d_to_ms408']:.3f}}}",
+        f"\\newcommand{{\\ExpSixFourFourVaOr}}{{{r644['suffix_migration_on_identical_stems']['B_vs_A_Va_over_Vo_fisher_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixFourFiveSixTenV}}{{{r645['global_6x10_all_labels']['cramers_v']:.3f}}}",
+        f"\\newcommand{{\\ExpSixFourSixCosmoChi}}{{{r646['cosmo_plus_fros_4liquid_heterogeneity']['chi2']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 643,
-  "n_edges": 933,
+  "n_nodes": 646,
+  "n_edges": 940,
   "status_counts": {
     "refuted": 40,
-    "supported": 512,
+    "supported": 515,
     "null": 73,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 760,
+    "derived_from": 767,
     "refutes": 15,
     "synthesizes": 127,
     "narrows": 31
@@ -5560,6 +5560,11 @@
         {
           "exp_id": "Exp174",
           "exp_num": 174,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp646",
+          "exp_num": 646,
           "relation": "derived_from"
         }
       ]
@@ -19734,6 +19739,11 @@
           "exp_id": "Exp589",
           "exp_num": 589,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp646",
+          "exp_num": 646,
+          "relation": "derived_from"
         }
       ]
     },
@@ -21340,6 +21350,16 @@
           "exp_id": "Exp640",
           "exp_num": 640,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp645",
+          "exp_num": 645,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp646",
+          "exp_num": 646,
+          "relation": "derived_from"
         }
       ]
     },
@@ -21550,6 +21570,11 @@
           "exp_id": "Exp643",
           "exp_num": 643,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp644",
+          "exp_num": 644,
+          "relation": "derived_from"
         }
       ]
     },
@@ -21574,7 +21599,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp644",
+          "exp_num": 644,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp642",
@@ -21623,6 +21654,102 @@
           "exp_id": "Exp640",
           "exp_num": 640,
           "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp644",
+      "exp_num": 644,
+      "title": "Exp644: Cross-Dialect (`Currier-A` <-> `Currier-B`) Shared-Stem Tracking of `-al / -ol / -ar / -or`",
+      "headline": "Exp644: Cross-Dialect (`Currier-A` <-> `Currier-B`) Shared-Stem Tracking of `-al / -ol / -ar / -or` Why Does Currier-A Exhibit 4/6 Significant Same-Stem Line-Position Shifts While Currier-B Exhibits",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 201",
+      "script": "src/exp644_currier_ab_shared_stem_4liquid_conversion_and_slot_attenuation.py",
+      "parents": [
+        {
+          "exp_id": "Exp640",
+          "exp_num": 640,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp641",
+          "exp_num": 641,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp645",
+      "exp_num": 645,
+      "title": "Exp645: Complete 100%-Coverage 6 Physical Label Classes × 10 Exhaustive Suffix Classes Matrix",
+      "headline": "Exp645: Complete 100%-Coverage `6 Physical Label Classes × 10 Exhaustive Suffix Classes` Physical-Object Classification Matrix — Cracking the Remaining 73% Non-Liquid Labels",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 201",
+      "script": "src/exp645_full_100pct_6label_by_10suffix_physical_classification_matrix.py",
+      "parents": [
+        {
+          "exp_id": "Exp634",
+          "exp_num": 634,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp646",
+          "exp_num": 646,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp646",
+      "exp_num": 646,
+      "title": "Exp646 (勝負手): Zero-Shot Physical-Classifier Projection Onto Rosettes (<fRos>) & Cosmological Diagrams (`section == C`)",
+      "headline": "Exp646 (Physical-Anchor Zero-Shot Projection / 勝負手 — W3) Zero-Shot Projection of the Exp634/637/645 Physical-Object Suffix Classifier Onto the Rosettes",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 201",
+      "script": "src/exp646_zeroshot_physical_classifier_projection_rosettes_and_cosmo.py",
+      "parents": [
+        {
+          "exp_id": "Exp170",
+          "exp_num": 170,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp586",
+          "exp_num": 586,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp634",
+          "exp_num": 634,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp645",
+          "exp_num": 645,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -23869,6 +23996,15 @@
       "relation": "derived_from",
       "note": "Sequential progression in F_Illustrations_and_Anchors",
       "evidence_source": "theme_chain"
+    },
+    {
+      "source": "Exp170",
+      "target": "Exp646",
+      "source_num": 170,
+      "target_num": 646,
+      "relation": "derived_from",
+      "note": "Cited in Exp646 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp171",
@@ -29361,6 +29497,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp586",
+      "target": "Exp646",
+      "source_num": 586,
+      "target_num": 646,
+      "relation": "derived_from",
+      "note": "Cited in Exp646 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp587",
       "target": "Exp590",
       "source_num": 587,
@@ -29973,6 +30118,24 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp634",
+      "target": "Exp645",
+      "source_num": 634,
+      "target_num": 645,
+      "relation": "derived_from",
+      "note": "Full 100%-coverage 6 Physical Label Classes x 10 Exhaustive Suffix Classes matrix (n=789): global chi2=141.56 (p=6.5e-12, V=0.189), strictly non-liquid 6x6 (n=579) chi2=60.62 (p=8.6e-5, perm p=0.003), 7/60 cells BH-FDR<0.05 (Ln -edy OR=5.31, Lf -edy 0%, Lc Jars 36% -y_bare + 31% OTHER_cons)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp634",
+      "target": "Exp646",
+      "source_num": 634,
+      "target_num": 646,
+      "relation": "derived_from",
+      "note": "Cited in Exp646 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp636",
       "target": "Exp639",
       "source_num": 636,
@@ -30024,6 +30187,33 @@
       "target_num": 643,
       "relation": "synthesizes",
       "note": "200-Figure Grand Milestone 15-corpus 3D quadrant showdown: #1 Mirror Dante Real Verse (d3D=0.507, 3.2x closer than #2 Chinese Bencao) matches Slot+Right-JSD, while Greshko Naibbe (d=3.43) & Timm-Schinner (d=2.65) both fail slot-locking, and even Mirror Dante lacks CurA's 4/6 same-stem positional pairs",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp640",
+      "target": "Exp644",
+      "source_num": 640,
+      "target_num": 644,
+      "relation": "derived_from",
+      "note": "Cited in Exp644 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp641",
+      "target": "Exp644",
+      "source_num": 641,
+      "target_num": 644,
+      "relation": "derived_from",
+      "note": "Cross-dialect A<->B tracking of 40 shared liquid stems proves V:a surges 4.92x A->B (p=9.5e-95), while the 13 dual-dialect stems keep an IDENTICAL V:a>V:o line-position shift in CurA (+0.097, p=7.3e-4) & CurB (+0.099, p=0.0061; A vs B p=0.542; 12/13 positive in both) and CurB retains 90.0% strictly inside line interior (p=8.5e-11)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp645",
+      "target": "Exp646",
+      "source_num": 645,
+      "target_num": 646,
+      "relation": "derived_from",
+      "note": "Zero-shot physical-classifier projection onto Rosettes (<fRos>) & 10 Cosmo folios reveals massive heterogeneity (chi2=123.34, p=2.8e-13): <fRos> maps #1 Lz Zodiac (cos=0.931; L0==Rings p=0.995), Hand-2 Quire-14 panels map #1 Ls Stars (65-78% -r, cos=0.908-0.989), and late Hand-4 f70r1/r2 flip to 64-74% -l (#1 Ln/Lt) right before Zodiac f70v2",
       "evidence_source": "curated"
     }
   ]

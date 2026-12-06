@@ -1,0 +1,181 @@
+{
+  "experiment": "Exp644: Cross-Dialect (`Currier-A` <-> `Currier-B`) Shared-Stem Tracking of `-al / -ol / -ar / -or`",
+  "n_shared_liquid_stems_ge5_each": 40,
+  "suffix_migration_on_identical_stems": {
+    "Currier_A": {
+      "n_6suf": 2113,
+      "n_4liq": 1664,
+      "pct_of_6suf": {
+        "-al": 6.25,
+        "-ol": 38.48,
+        "-ar": 8.0,
+        "-or": 26.03,
+        "-edy": 0.52,
+        "-ey": 20.73
+      },
+      "pct_within_4liq": {
+        "-al": 7.93,
+        "-ol": 48.86,
+        "-ar": 10.16,
+        "-or": 33.05
+      },
+      "Va_within_4liq_pct": 18.09
+    },
+    "Currier_B": {
+      "n_6suf": 4576,
+      "n_4liq": 1602,
+      "pct_of_6suf": {
+        "-al": 8.26,
+        "-ol": 11.56,
+        "-ar": 9.97,
+        "-or": 5.22,
+        "-edy": 40.1,
+        "-ey": 24.89
+      },
+      "pct_within_4liq": {
+        "-al": 23.6,
+        "-ol": 33.02,
+        "-ar": 28.46,
+        "-or": 14.92
+      },
+      "Va_within_4liq_pct": 52.06
+    },
+    "B_vs_A_Va_over_Vo_fisher_or": 4.917,
+    "B_vs_A_Va_over_Vo_fisher_p": 9.475e-95
+  },
+  "dual_dialect_same_stem_Va_vs_Vo_position": {
+    "n_dual_stems": 13,
+    "mean_delta_A": 0.097,
+    "A_vs_0_wilcoxon_p": 0.0007324,
+    "mean_delta_B": 0.0994,
+    "B_vs_0_wilcoxon_p": 0.006104,
+    "A_minus_B_wilcoxon_p": 0.5417,
+    "A_vs_B_stem_delta_spearman_r": 0.2637,
+    "A_vs_B_stem_delta_spearman_p": 0.3839,
+    "stems": [
+      {
+        "stem": "ch",
+        "n_A": 488,
+        "n_B": 200,
+        "delta_A": 0.1733,
+        "delta_B": 0.0441
+      },
+      {
+        "stem": "che",
+        "n_A": 142,
+        "n_B": 174,
+        "delta_A": 0.0049,
+        "delta_B": 0.1023
+      },
+      {
+        "stem": "cth",
+        "n_A": 110,
+        "n_B": 9,
+        "delta_A": 0.1236,
+        "delta_B": 0.204
+      },
+      {
+        "stem": "dal",
+        "n_A": 10,
+        "n_B": 11,
+        "delta_A": 0.1694,
+        "delta_B": 0.2828
+      },
+      {
+        "stem": "od",
+        "n_A": 17,
+        "n_B": 24,
+        "delta_A": 0.1335,
+        "delta_B": 0.1034
+      },
+      {
+        "stem": "ok",
+        "n_A": 108,
+        "n_B": 229,
+        "delta_A": 0.0979,
+        "delta_B": 0.0879
+      },
+      {
+        "stem": "oke",
+        "n_A": 59,
+        "n_B": 32,
+        "delta_A": -0.0268,
+        "delta_B": -0.0924
+      },
+      {
+        "stem": "ot",
+        "n_A": 78,
+        "n_B": 261,
+        "delta_A": 0.2055,
+        "delta_B": 0.042
+      },
+      {
+        "stem": "pch",
+        "n_A": 12,
+        "n_B": 13,
+        "delta_A": 0.0414,
+        "delta_B": 0.4373
+      },
+      {
+        "stem": "sh",
+        "n_A": 196,
+        "n_B": 113,
+        "delta_A": 0.0293,
+        "delta_B": 0.0153
+      },
+      {
+        "stem": "she",
+        "n_A": 68,
+        "n_B": 116,
+        "delta_A": 0.143,
+        "delta_B": 0.0254
+      },
+      {
+        "stem": "yk",
+        "n_A": 25,
+        "n_B": 35,
+        "delta_A": 0.1164,
+        "delta_B": 0.033
+      },
+      {
+        "stem": "yt",
+        "n_A": 34,
+        "n_B": 27,
+        "delta_A": 0.0492,
+        "delta_B": 0.0077
+      }
+    ]
+  },
+  "boundary_vs_interior_position_control": {
+    "A": {
+      "mean_line_len": 7.64,
+      "all_tokens_Va_minus_Vo": 0.1159,
+      "all_tokens_p": 2.824e-13,
+      "strictly_interior_Va_minus_Vo": 0.054,
+      "strictly_interior_p": 9.817e-05,
+      "interior_retention_pct": 46.6
+    },
+    "B": {
+      "mean_line_len": 9.52,
+      "all_tokens_Va_minus_Vo": 0.0784,
+      "all_tokens_p": 8.553e-11,
+      "strictly_interior_Va_minus_Vo": 0.0706,
+      "strictly_interior_p": 8.45e-11,
+      "interior_retention_pct": 90.0
+    }
+  },
+  "shared_stem_L_vs_R_next_qo_launching": {
+    "A": {
+      "L_next_qo_pct": 7.0,
+      "R_next_qo_pct": 4.66,
+      "fisher_or": 1.538,
+      "fisher_p": 0.05491
+    },
+    "B": {
+      "L_next_qo_pct": 13.78,
+      "R_next_qo_pct": 8.3,
+      "fisher_or": 1.767,
+      "fisher_p": 0.0008059
+    }
+  }
+}
