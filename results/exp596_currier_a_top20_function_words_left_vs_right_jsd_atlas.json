@@ -1,0 +1,1002 @@
+{
+  "experiment": "Exp596: Currier-A Top-20 High-Frequency Function-Word Left vs Right JSD Asymmetry Atlas",
+  "n_targets": 20,
+  "role_summary": {
+    "LEFT_TRIGGERED": 5,
+    "SYMMETRIC": 13,
+    "RIGHT_GOVERNING": 2
+  },
+  "blind_odd_even_replication": {
+    "n_replicated_targets": 20,
+    "pearson_r": 0.8138,
+    "pearson_p": 1.272e-05,
+    "spearman_rho": 0.6205,
+    "spearman_p": 0.003508
+  },
+  "cross_dialect_currier_a_vs_b": {
+    "n_shared_words": 14,
+    "shared_words": [
+      {
+        "word": "aiin",
+        "curA_asym": 0.34,
+        "curB_asym": 0.3712
+      },
+      {
+        "word": "saiin",
+        "curA_asym": -0.0525,
+        "curB_asym": 0.1612
+      },
+      {
+        "word": "ar",
+        "curA_asym": 0.1285,
+        "curB_asym": 0.1398
+      },
+      {
+        "word": "qokeey",
+        "curA_asym": 0.0178,
+        "curB_asym": 0.1079
+      },
+      {
+        "word": "daiin",
+        "curA_asym": 0.0238,
+        "curB_asym": 0.067
+      },
+      {
+        "word": "shey",
+        "curA_asym": 0.0396,
+        "curB_asym": 0.0568
+      },
+      {
+        "word": "ol",
+        "curA_asym": 0.0269,
+        "curB_asym": 0.0552
+      },
+      {
+        "word": "chey",
+        "curA_asym": 0.1036,
+        "curB_asym": 0.0545
+      },
+      {
+        "word": "dar",
+        "curA_asym": -0.0341,
+        "curB_asym": 0.0402
+      },
+      {
+        "word": "okaiin",
+        "curA_asym": -0.0358,
+        "curB_asym": 0.0111
+      },
+      {
+        "word": "otaiin",
+        "curA_asym": -0.2,
+        "curB_asym": 0.0017
+      },
+      {
+        "word": "dal",
+        "curA_asym": -0.0402,
+        "curB_asym": -0.0067
+      },
+      {
+        "word": "or",
+        "curA_asym": -0.0007,
+        "curB_asym": -0.0101
+      },
+      {
+        "word": "chol",
+        "curA_asym": -0.0077,
+        "curB_asym": -0.036
+      }
+    ],
+    "pearson_r": 0.7766,
+    "pearson_p": 0.001087,
+    "spearman_rho": 0.5033,
+    "spearman_p": 0.06656
+  },
+  "shuffled_negative_control_summary": {
+    "mean_abs_asym_real": 0.0601,
+    "mean_abs_asym_shuf": 0.0189,
+    "ratio_real_over_shuf": 3.17
+  },
+  "atlas_sorted_by_asym": [
+    {
+      "n": 84,
+      "jsd_l": 0.4932,
+      "jsd_r": 0.1532,
+      "asym_l_minus_r": 0.34,
+      "ratio_lr": 3.219,
+      "boot_p_l_gt_r": 0.0,
+      "boot_p_r_gt_l": 1.0,
+      "line_start_pct": 1.19,
+      "line_end_pct": 17.86,
+      "mean_pos": 0.613,
+      "top_left": [
+        [
+          "s",
+          22
+        ],
+        [
+          "or",
+          20
+        ],
+        [
+          "ar",
+          8
+        ]
+      ],
+      "top_right": [
+        [
+          "LINE_END",
+          15
+        ],
+        [
+          "ol",
+          12
+        ],
+        [
+          "al",
+          8
+        ]
+      ],
+      "role": "LEFT_TRIGGERED",
+      "target": "aiin",
+      "odd_asym": 0.2839,
+      "even_asym": 0.4071,
+      "shuf_negctrl_asym": -0.0141
+    },
+    {
+      "n": 66,
+      "jsd_l": 0.2712,
+      "jsd_r": 0.1092,
+      "asym_l_minus_r": 0.162,
+      "ratio_lr": 2.483,
+      "boot_p_l_gt_r": 0.0,
+      "boot_p_r_gt_l": 1.0,
+      "line_start_pct": 0.0,
+      "line_end_pct": 4.55,
+      "mean_pos": 0.503,
+      "top_left": [
+        [
+          "ol",
+          22
+        ],
+        [
+          "or",
+          10
+        ],
+        [
+          "s",
+          5
+        ]
+      ],
+      "top_right": [
+        [
+          "ol",
+          12
+        ],
+        [
+          "in",
+          9
+        ],
+        [
+          "ey",
+          7
+        ]
+      ],
+      "role": "LEFT_TRIGGERED",
+      "target": "cheol",
+      "odd_asym": 0.2016,
+      "even_asym": 0.1473,
+      "shuf_negctrl_asym": -0.0346
+    },
+    {
+      "n": 88,
+      "jsd_l": 0.2436,
+      "jsd_r": 0.14,
+      "asym_l_minus_r": 0.1036,
+      "ratio_lr": 1.74,
+      "boot_p_l_gt_r": 0.0175,
+      "boot_p_r_gt_l": 0.9825,
+      "line_start_pct": 0.0,
+      "line_end_pct": 3.41,
+      "mean_pos": 0.458,
+      "top_left": [
+        [
+          "ol",
+          17
+        ],
+        [
+          "or",
+          16
+        ],
+        [
+          "ey",
+          10
+        ]
+      ],
+      "top_right": [
+        [
+          "ey",
+          18
+        ],
+        [
+          "in",
+          12
+        ],
+        [
+          "ol",
+          10
+        ]
+      ],
+      "role": "LEFT_TRIGGERED",
+      "target": "chey",
+      "odd_asym": 0.0766,
+      "even_asym": 0.0789,
+      "shuf_negctrl_asym": -0.0332
+    },
+    {
+      "n": 94,
+      "jsd_l": 0.2183,
+      "jsd_r": 0.1408,
+      "asym_l_minus_r": 0.0775,
+      "ratio_lr": 1.551,
+      "boot_p_l_gt_r": 0.05,
+      "boot_p_r_gt_l": 0.95,
+      "line_start_pct": 0.0,
+      "line_end_pct": 26.6,
+      "mean_pos": 0.644,
+      "top_left": [
+        [
+          "in",
+          30
+        ],
+        [
+          "or",
+          16
+        ],
+        [
+          "hy",
+          14
+        ]
+      ],
+      "top_right": [
+        [
+          "LINE_END",
+          25
+        ],
+        [
+          "in",
+          15
+        ],
+        [
+          "hy",
+          9
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "cthy",
+      "odd_asym": 0.0707,
+      "even_asym": 0.0857,
+      "shuf_negctrl_asym": -0.0053
+    },
+    {
+      "n": 89,
+      "jsd_l": 0.1753,
+      "jsd_r": 0.1019,
+      "asym_l_minus_r": 0.0733,
+      "ratio_lr": 1.719,
+      "boot_p_l_gt_r": 0.0325,
+      "boot_p_r_gt_l": 0.9675,
+      "line_start_pct": 13.48,
+      "line_end_pct": 13.48,
+      "mean_pos": 0.456,
+      "top_left": [
+        [
+          "or",
+          19
+        ],
+        [
+          "LINE_START",
+          12
+        ],
+        [
+          "in",
+          8
+        ]
+      ],
+      "top_right": [
+        [
+          "in",
+          16
+        ],
+        [
+          "LINE_END",
+          12
+        ],
+        [
+          "hy",
+          11
+        ]
+      ],
+      "role": "LEFT_TRIGGERED",
+      "target": "y",
+      "odd_asym": 0.0819,
+      "even_asym": 0.0035,
+      "shuf_negctrl_asym": 0.0263
+    },
+    {
+      "n": 177,
+      "jsd_l": 0.1294,
+      "jsd_r": 0.0956,
+      "asym_l_minus_r": 0.0338,
+      "ratio_lr": 1.353,
+      "boot_p_l_gt_r": 0.0825,
+      "boot_p_r_gt_l": 0.9175,
+      "line_start_pct": 4.52,
+      "line_end_pct": 3.95,
+      "mean_pos": 0.424,
+      "top_left": [
+        [
+          "or",
+          43
+        ],
+        [
+          "ol",
+          34
+        ],
+        [
+          "in",
+          20
+        ]
+      ],
+      "top_right": [
+        [
+          "ol",
+          24
+        ],
+        [
+          "hy",
+          22
+        ],
+        [
+          "or",
+          22
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "chor",
+      "odd_asym": 0.0593,
+      "even_asym": -0.0047,
+      "shuf_negctrl_asym": 0.0064
+    },
+    {
+      "n": 106,
+      "jsd_l": 0.1262,
+      "jsd_r": 0.0993,
+      "asym_l_minus_r": 0.0269,
+      "ratio_lr": 1.271,
+      "boot_p_l_gt_r": 0.245,
+      "boot_p_r_gt_l": 0.755,
+      "line_start_pct": 12.26,
+      "line_end_pct": 4.72,
+      "mean_pos": 0.434,
+      "top_left": [
+        [
+          "ol",
+          25
+        ],
+        [
+          "or",
+          19
+        ],
+        [
+          "in",
+          16
+        ]
+      ],
+      "top_right": [
+        [
+          "in",
+          17
+        ],
+        [
+          "ey",
+          14
+        ],
+        [
+          "ol",
+          14
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "ol",
+      "odd_asym": -0.0422,
+      "even_asym": 0.0973,
+      "shuf_negctrl_asym": -0.0049
+    },
+    {
+      "n": 199,
+      "jsd_l": 0.1005,
+      "jsd_r": 0.0763,
+      "asym_l_minus_r": 0.0242,
+      "ratio_lr": 1.317,
+      "boot_p_l_gt_r": 0.145,
+      "boot_p_r_gt_l": 0.855,
+      "line_start_pct": 2.51,
+      "line_end_pct": 13.57,
+      "mean_pos": 0.6,
+      "top_left": [
+        [
+          "in",
+          25
+        ],
+        [
+          "hy",
+          25
+        ],
+        [
+          "ol",
+          24
+        ]
+      ],
+      "top_right": [
+        [
+          "in",
+          42
+        ],
+        [
+          "LINE_END",
+          27
+        ],
+        [
+          "ol",
+          20
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "s",
+      "odd_asym": 0.0106,
+      "even_asym": 0.0163,
+      "shuf_negctrl_asym": 0.0121
+    },
+    {
+      "n": 495,
+      "jsd_l": 0.067,
+      "jsd_r": 0.0432,
+      "asym_l_minus_r": 0.0238,
+      "ratio_lr": 1.55,
+      "boot_p_l_gt_r": 0.03,
+      "boot_p_r_gt_l": 0.97,
+      "line_start_pct": 12.12,
+      "line_end_pct": 20.61,
+      "mean_pos": 0.579,
+      "top_left": [
+        [
+          "ol",
+          118
+        ],
+        [
+          "hy",
+          61
+        ],
+        [
+          "LINE_START",
+          60
+        ]
+      ],
+      "top_right": [
+        [
+          "LINE_END",
+          102
+        ],
+        [
+          "ol",
+          56
+        ],
+        [
+          "in",
+          52
+        ]
+      ],
+      "role": "LEFT_TRIGGERED",
+      "target": "daiin",
+      "odd_asym": 0.0065,
+      "even_asym": 0.0327,
+      "shuf_negctrl_asym": -0.0059
+    },
+    {
+      "n": 104,
+      "jsd_l": 0.1297,
+      "jsd_r": 0.1304,
+      "asym_l_minus_r": -0.0007,
+      "ratio_lr": 0.995,
+      "boot_p_l_gt_r": 0.5725,
+      "boot_p_r_gt_l": 0.4275,
+      "line_start_pct": 19.23,
+      "line_end_pct": 4.81,
+      "mean_pos": 0.416,
+      "top_left": [
+        [
+          "LINE_START",
+          20
+        ],
+        [
+          "or",
+          14
+        ],
+        [
+          "in",
+          11
+        ]
+      ],
+      "top_right": [
+        [
+          "in",
+          24
+        ],
+        [
+          "ol",
+          15
+        ],
+        [
+          "hy",
+          9
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "or",
+      "odd_asym": -0.0309,
+      "even_asym": 0.0075,
+      "shuf_negctrl_asym": 0.0293
+    },
+    {
+      "n": 117,
+      "jsd_l": 0.1325,
+      "jsd_r": 0.1354,
+      "asym_l_minus_r": -0.0029,
+      "ratio_lr": 0.979,
+      "boot_p_l_gt_r": 0.695,
+      "boot_p_r_gt_l": 0.305,
+      "line_start_pct": 10.26,
+      "line_end_pct": 0.85,
+      "mean_pos": 0.392,
+      "top_left": [
+        [
+          "ol",
+          30
+        ],
+        [
+          "in",
+          18
+        ],
+        [
+          "or",
+          15
+        ]
+      ],
+      "top_right": [
+        [
+          "ol",
+          25
+        ],
+        [
+          "in",
+          23
+        ],
+        [
+          "hy",
+          11
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "shol",
+      "odd_asym": -0.0325,
+      "even_asym": 0.0129,
+      "shuf_negctrl_asym": 0.0136
+    },
+    {
+      "n": 98,
+      "jsd_l": 0.1106,
+      "jsd_r": 0.1148,
+      "asym_l_minus_r": -0.0041,
+      "ratio_lr": 0.964,
+      "boot_p_l_gt_r": 0.585,
+      "boot_p_r_gt_l": 0.415,
+      "line_start_pct": 14.29,
+      "line_end_pct": 19.39,
+      "mean_pos": 0.602,
+      "top_left": [
+        [
+          "in",
+          20
+        ],
+        [
+          "ol",
+          15
+        ],
+        [
+          "LINE_START",
+          14
+        ]
+      ],
+      "top_right": [
+        [
+          "LINE_END",
+          19
+        ],
+        [
+          "in",
+          9
+        ],
+        [
+          "or",
+          8
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "dain",
+      "odd_asym": -0.0054,
+      "even_asym": 0.0518,
+      "shuf_negctrl_asym": 0.0403
+    },
+    {
+      "n": 274,
+      "jsd_l": 0.1218,
+      "jsd_r": 0.1295,
+      "asym_l_minus_r": -0.0077,
+      "ratio_lr": 0.94,
+      "boot_p_l_gt_r": 0.675,
+      "boot_p_r_gt_l": 0.325,
+      "line_start_pct": 4.01,
+      "line_end_pct": 0.73,
+      "mean_pos": 0.432,
+      "top_left": [
+        [
+          "ol",
+          87
+        ],
+        [
+          "or",
+          37
+        ],
+        [
+          "in",
+          27
+        ]
+      ],
+      "top_right": [
+        [
+          "ol",
+          66
+        ],
+        [
+          "in",
+          62
+        ],
+        [
+          "or",
+          22
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "chol",
+      "odd_asym": 0.0163,
+      "even_asym": -0.0467,
+      "shuf_negctrl_asym": 0.0171
+    },
+    {
+      "n": 124,
+      "jsd_l": 0.1446,
+      "jsd_r": 0.1592,
+      "asym_l_minus_r": -0.0146,
+      "ratio_lr": 0.908,
+      "boot_p_l_gt_r": 0.695,
+      "boot_p_r_gt_l": 0.305,
+      "line_start_pct": 1.61,
+      "line_end_pct": 38.71,
+      "mean_pos": 0.722,
+      "top_left": [
+        [
+          "ol",
+          28
+        ],
+        [
+          "in",
+          17
+        ],
+        [
+          "hy",
+          16
+        ]
+      ],
+      "top_right": [
+        [
+          "LINE_END",
+          48
+        ],
+        [
+          "in",
+          12
+        ],
+        [
+          "hy",
+          11
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "dy",
+      "odd_asym": -0.0599,
+      "even_asym": 0.0035,
+      "shuf_negctrl_asym": 0.0186
+    },
+    {
+      "n": 69,
+      "jsd_l": 0.1657,
+      "jsd_r": 0.1958,
+      "asym_l_minus_r": -0.0301,
+      "ratio_lr": 0.846,
+      "boot_p_l_gt_r": 0.7925,
+      "boot_p_r_gt_l": 0.2075,
+      "line_start_pct": 17.39,
+      "line_end_pct": 2.9,
+      "mean_pos": 0.348,
+      "top_left": [
+        [
+          "LINE_START",
+          12
+        ],
+        [
+          "or",
+          11
+        ],
+        [
+          "in",
+          9
+        ]
+      ],
+      "top_right": [
+        [
+          "ol",
+          15
+        ],
+        [
+          "hy",
+          15
+        ],
+        [
+          "in",
+          12
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "shor",
+      "odd_asym": -0.1443,
+      "even_asym": -0.0341,
+      "shuf_negctrl_asym": 0.0595
+    },
+    {
+      "n": 98,
+      "jsd_l": 0.108,
+      "jsd_r": 0.1422,
+      "asym_l_minus_r": -0.0341,
+      "ratio_lr": 0.76,
+      "boot_p_l_gt_r": 0.825,
+      "boot_p_r_gt_l": 0.175,
+      "line_start_pct": 13.27,
+      "line_end_pct": 27.55,
+      "mean_pos": 0.633,
+      "top_left": [
+        [
+          "ol",
+          16
+        ],
+        [
+          "LINE_START",
+          13
+        ],
+        [
+          "hy",
+          11
+        ]
+      ],
+      "top_right": [
+        [
+          "LINE_END",
+          27
+        ],
+        [
+          "ey",
+          10
+        ],
+        [
+          "ol",
+          10
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "dar",
+      "odd_asym": -0.0402,
+      "even_asym": 0.0149,
+      "shuf_negctrl_asym": -0.0221
+    },
+    {
+      "n": 110,
+      "jsd_l": 0.1522,
+      "jsd_r": 0.1889,
+      "asym_l_minus_r": -0.0367,
+      "ratio_lr": 0.806,
+      "boot_p_l_gt_r": 0.765,
+      "boot_p_r_gt_l": 0.235,
+      "line_start_pct": 1.82,
+      "line_end_pct": 3.64,
+      "mean_pos": 0.49,
+      "top_left": [
+        [
+          "ol",
+          19
+        ],
+        [
+          "or",
+          19
+        ],
+        [
+          "in",
+          13
+        ]
+      ],
+      "top_right": [
+        [
+          "in",
+          23
+        ],
+        [
+          "hy",
+          20
+        ],
+        [
+          "or",
+          9
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "chy",
+      "odd_asym": -0.0605,
+      "even_asym": -0.0061,
+      "shuf_negctrl_asym": 0.0234
+    },
+    {
+      "n": 80,
+      "jsd_l": 0.1793,
+      "jsd_r": 0.2195,
+      "asym_l_minus_r": -0.0402,
+      "ratio_lr": 0.817,
+      "boot_p_l_gt_r": 0.8025,
+      "boot_p_r_gt_l": 0.1975,
+      "line_start_pct": 0.0,
+      "line_end_pct": 30.0,
+      "mean_pos": 0.694,
+      "top_left": [
+        [
+          "in",
+          16
+        ],
+        [
+          "ol",
+          11
+        ],
+        [
+          "ey",
+          10
+        ]
+      ],
+      "top_right": [
+        [
+          "LINE_END",
+          24
+        ],
+        [
+          "dy",
+          12
+        ],
+        [
+          "ol",
+          7
+        ]
+      ],
+      "role": "SYMMETRIC",
+      "target": "dal",
+      "odd_asym": -0.0347,
+      "even_asym": -0.0208,
+      "shuf_negctrl_asym": 0.0005
+    },
+    {
+      "n": 65,
+      "jsd_l": 0.165,
+      "jsd_r": 0.2419,
+      "asym_l_minus_r": -0.0769,
+      "ratio_lr": 0.682,
+      "boot_p_l_gt_r": 0.9725,
+      "boot_p_r_gt_l": 0.0275,
+      "line_start_pct": 12.31,
+      "line_end_pct": 1.54,
+      "mean_pos": 0.446,
+      "top_left": [
+        [
+          "or",
+          9
+        ],
+        [
+          "hy",
+          9
+        ],
+        [
+          "in",
+          8
+        ]
+      ],
+      "top_right": [
+        [
+          "l",
+          8
+        ],
+        [
+          "ey",
+          8
+        ],
+        [
+          "hy",
+          7
+        ]
+      ],
+      "role": "RIGHT_GOVERNING",
+      "target": "o",
+      "odd_asym": -0.1594,
+      "even_asym": -0.0489,
+      "shuf_negctrl_asym": 0.0033
+    },
+    {
+      "n": 103,
+      "jsd_l": 0.1123,
+      "jsd_r": 0.2008,
+      "asym_l_minus_r": -0.0885,
+      "ratio_lr": 0.559,
+      "boot_p_l_gt_r": 0.9975,
+      "boot_p_r_gt_l": 0.0025,
+      "line_start_pct": 28.16,
+      "line_end_pct": 0.0,
+      "mean_pos": 0.313,
+      "top_left": [
+        [
+          "LINE_START",
+          29
+        ],
+        [
+          "in",
+          13
+        ],
+        [
+          "ol",
+          13
+        ]
+      ],
+      "top_right": [
+        [
+          "hy",
+          17
+        ],
+        [
+          "ol",
+          15
+        ],
+        [
+          "or",
+          13
+        ]
+      ],
+      "role": "RIGHT_GOVERNING",
+      "target": "sho",
+      "odd_asym": -0.085,
+      "even_asym": -0.1074,
+      "shuf_negctrl_asym": 0.0084
+    }
+  ]
+}

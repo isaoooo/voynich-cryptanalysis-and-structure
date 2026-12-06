@@ -210,6 +210,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (591, 593, "derived_from", "Extends Currier-A Verso qo- gradient to within-paragraph, facing-opening, Herbal-B, and 200x line-shuffle controls"),
     (592, 594, "derived_from", "Closed-class Left vs Right JSD atlas across top-24 Currier-B function words: 15/22 LEFT_TRIGGERED (even ol 2.36x, p=0.000), 0/22 RIGHT_GOVERNING; Odd->Even r=+0.892 (p=2.4e-8)"),
     (592, 595, "synthesizes", "External micro-syntax showdown: Latin Macer Wackernagel ranks #1 (z=2.51) and 3/3 Wackernagel groups match Left>Right vs 0/5 preps, while exposing MS 408's unique physical line-start lock (-21.2pp)"),
+    (594, 596, "derived_from", "Currier-A Top-20 Left/Right JSD atlas: 5L / 2R (sho p=0.0025, o p=0.028), Odd->Even r=+0.814 (p=1.3e-5), cross-dialect A<->B r=+0.777 (p=0.00109)"),
+    (593, 597, "derived_from", "Multivariate OLS & uniform-width control prove Verso-only gradient is pure page-scale vertical drift (Cur-B -ey rel_page_y p=1.75e-11, line_len p=0.643 NULL; Cur-A qo- p=8.1e-4)"),
+    (594, 598, "synthesizes", "External 6-corpora Top-20 Left/Right showdown: MS 408 Cur-B 16L/0R (+0.088b) unmatched by 4/4 European corpora (all negative, 6-13R) and 2/2 Classical Chinese corpora (balanced 7-9L/4-6R)"),
+    (596, 598, "synthesizes", "Integrates Currier-A (6L/1R, 85.7% Left) alongside Currier-B (16L/0R) against 6 external historical corpora"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

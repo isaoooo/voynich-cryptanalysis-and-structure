@@ -17223,6 +17223,93 @@ def build_fig184_exp593_595(r593: dict, r594: dict, r595: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig185_exp596_598(r596: dict, r597: dict, r598: dict) -> str:
+    """Fig. 185 (v15.65.0): Currier-A Top-20 Atlas, Verso Page-Scale Trigger Proof & 6-Corpora External Left/Right Showdown."""
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 185 (v15.65.0): Currier-A Top-20 Atlas (Exp596), Verso Physical Trigger OLS (Exp597) & 6-Corpora External Showdown (Exp598)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 185 (v15.65.0) — Currier-A Atlas (Exp596), Verso Trigger OLS (Exp597) &amp; 6-Corpora Showdown (Exp598)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="note">Cur-A Odd-&gt;Even r=+0.814 &amp; A&lt;-&gt;B r=+0.777 (sho/o Right-Gov) | Verso -ey pure page_y (p=1.7e-11, line_len NS) | Cur-B 16L/0R vs 0/6 external</text>'
+    )
+
+    # Panel A (Top-Left): Exp596 Currier-A Top-20 Asymmetry & A<->B Replication
+    lines.append('  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Currier-A Top-20 Left vs Right JSD Atlas (Exp596)</text>')
+    by_a = {x["target"]: x for x in r596["atlas_sorted_by_asym"]}
+    a_picks = ["aiin", "cheol", "chey", "daiin", "o", "sho"]
+    ax0 = 195.0
+    lines.append(f'  <line x1="{ax0}" y1="104" x2="{ax0}" y2="236" stroke="#94a3b8" stroke-dasharray="3,2"/>')
+    for idx, nm in enumerate(a_picks):
+        row = by_a[nm]
+        yc = 114 + idx * 21
+        av = row["asym_l_minus_r"]
+        bw = min(max(abs(av) / 0.36 * 85.0, 4.0), 85.0)
+        bx = ax0 if av >= 0 else ax0 - bw
+        col = "#059669" if row["role"] == "LEFT_TRIGGERED" else ("#dc2626" if row["role"] == "RIGHT_GOVERNING" else "#94a3b8")
+        lines.append(f'  <text x="86" y="{yc + 4}" text-anchor="end" class="val" style="font-size:6.3px;fill:{col}">{nm}</text>')
+        lines.append(f'  <rect x="{bx:.1f}" y="{yc - 4}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="290" y="{yc + 4}" class="axis" style="font-size:5.8px;fill:#334155">{av:+.3f}b | L/R={row["ratio_lr"]:.2f}x ({row["role"][:5]})</text>')
+    rep96 = r596["blind_odd_even_replication"]
+    ab96 = r596["cross_dialect_currier_a_vs_b"]
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:6.1px;fill:#2563eb">Cur-A: 5L / 2R (sho p=0.0025, o p=0.028) | Odd-&gt;Even r={rep96["pearson_r"]:+.3f} | A&lt;-&gt;B r={ab96["pearson_r"]:+.3f}</text>')
+
+    # Panel B (Bottom-Left): Exp597 Verso Physical Trigger Multivariate OLS
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Verso Multivariate Trigger OLS &amp; Uniform-Width Control (Exp597)</text>')
+    ey_v = r597["currier_b_q20_balneo_ey"]["ols_verso"]["predictors"]
+    ey_r = r597["currier_b_q20_balneo_ey"]["ols_recto"]["predictors"]
+    qo_v = r597["currier_a_qo"]["ols_verso"]["predictors"]
+    uw_ey = r597["currier_b_q20_balneo_ey"]["uniform_width_only_control"]
+    b_rows = [
+        ("Cur-B Verso -ey ~ page_y", abs(ey_v["rel_page_y"]["std_beta"]) / 0.25, f'beta={ey_v["rel_page_y"]["std_beta"]:+.3f} (t={ey_v["rel_page_y"]["t_stat"]:+.2f}, p=1.7e-11!)', "#059669"),
+        ("Cur-B Recto -ey ~ page_y", abs(ey_r["rel_page_y"]["std_beta"]) / 0.25, f'beta={ey_r["rel_page_y"]["std_beta"]:+.3f} (t={ey_r["rel_page_y"]["t_stat"]:+.2f}, p=0.617 NULL)', "#94a3b8"),
+        ("Cur-B Verso -ey ~ line_len", abs(ey_v["line_len"]["std_beta"]) / 0.25, f'beta={ey_v["line_len"]["std_beta"]:+.3f} (p=0.643 NULL: not cutout!)', "#94a3b8"),
+        ("Cur-B Uniform-Width -ey", abs(uw_ey["verso_mean"]) / 0.14, f'V {uw_ey["verso_mean"]:+.3f} vs R {uw_ey["recto_mean"]:+.3f} (paired p={uw_ey["paired_wilcoxon_p"]})', "#2563eb"),
+        ("Cur-A Verso qo- ~ page_y", abs(qo_v["rel_page_y"]["std_beta"]) / 0.25, f'beta={qo_v["rel_page_y"]["std_beta"]:+.3f} (p=8.1e-4 | line_len p=0.349)', "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 320 + idx * 26
+        bw = min(max(rv * 85.0, 5.0), 85.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:6.2px;fill:#059669">Pure page-scale vertical Verso writing drift — NOT illustration cutout narrowing!</text>')
+
+    # Panel C (Right): Exp598 6-Corpora External Top-20 Left vs Right Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Top-20 Function-Word Asymmetry Across 6 Historical Corpora (Exp598)</text>')
+    cx0 = 678.0
+    lines.append(f'  <line x1="{cx0}" y1="108" x2="{cx0}" y2="394" stroke="#94a3b8" stroke-dasharray="3,2"/>')
+    lines.append(f'  <text x="{cx0 - 6}" y="106" text-anchor="end" class="axis" style="font-size:5.9px;fill:#dc2626">&lt;- Right-Gov Dominant</text>')
+    lines.append(f'  <text x="{cx0 + 6}" y="106" class="axis" style="font-size:5.9px;fill:#059669">Left-Triggered Dominant -&gt;</text>')
+    for idx, c in enumerate(r598["corpora"]):
+        yc = 124 + idx * 30
+        ma = c["mean_asym_bits"]
+        bw = min(max(abs(ma) / 0.10 * 95.0, 3.0), 95.0)
+        bx = cx0 if ma >= 0 else cx0 - bw
+        nm = c["corpus"].replace("_Top20", "").replace("_NegCtrl", "")
+        col = "#059669" if "MS408_Currier" in c["corpus"] and "Shuf" not in c["corpus"] else (
+            "#64748b" if "Shuf" in c["corpus"] else ("#d97706" if "Chinese" in c["corpus"] else "#dc2626")
+        )
+        lines.append(f'  <text x="482" y="{yc + 3}" class="val" style="font-size:6.0px;fill:{col}">{nm[:22]}</text>')
+        lines.append(f'  <rect x="{bx:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="780" y="{yc + 3}" class="axis" style="font-size:5.7px;fill:#334155">{c["n_left_triggered"]}L/{c["n_right_governing"]}R ({ma:+.3f}b)</text>')
+    lines.append('  <line x1="482" y1="404" x2="880" y2="404" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="422" class="val" style="font-size:6.3px;fill:#059669">MS 408 Cur-B: 16L / 0R (100% Left, +0.088b) — UNMATCHED by 6/6 corpora!</text>')
+    lines.append('  <text x="482" y="440" class="val" style="font-size:6.3px;fill:#dc2626">ALL 4 European corpora (Latin/Italian) are NEGATIVE (6-13 Right-Gov)!</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.0px;fill:#64748b">Classical Chinese is balanced (7-9L vs 4-6R, +0.001..+0.006b); 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.65.0 (Exp596-598): Cur-A 5L/2R (A&lt;-&gt;B r=+0.777); Verso -ey is pure page_y (p=1.7e-11, not cutouts); MS 408 Cur-B 16L/0R unmatched by 6/6 external corpora; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17807,6 +17894,9 @@ def generate_figures() -> list[Path]:
     r593 = json.loads((RESULTS_DIR / "exp593_verso_only_gradient_root_cause_herbalB_astro_and_facing_opening.json").read_text(encoding="utf-8"))
     r594 = json.loads((RESULTS_DIR / "exp594_closed_class_function_words_left_vs_right_jsd_asymmetry_atlas.json").read_text(encoding="utf-8"))
     r595 = json.loads((RESULTS_DIR / "exp595_external_latin_wackernagel_2ndpos_microsyntax_showdown.json").read_text(encoding="utf-8"))
+    r596 = json.loads((RESULTS_DIR / "exp596_currier_a_top20_function_words_left_vs_right_jsd_atlas.json").read_text(encoding="utf-8"))
+    r597 = json.loads((RESULTS_DIR / "exp597_verso_within_paragraph_gradient_physical_trigger_dissection.json").read_text(encoding="utf-8"))
+    r598 = json.loads((RESULTS_DIR / "exp598_external_5lang_6corpora_top20_function_words_left_vs_right_atlas_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17993,6 +18083,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig182_exp587_589_left_triggers_same_leaf_verso_and_zodiac_concentric.svg", build_fig182_exp587_589(r587, r588, r589)),
         (FIGURES_DIR / "fig183_exp590_592_590exp_milestone_curA_triggers_verso_qo_and_medieval_corpora.svg", build_fig183_exp590_592(r590, r591, r592)),
         (FIGURES_DIR / "fig184_exp593_595_verso_root_cause_left_triggered_atlas_and_wackernagel_showdown.svg", build_fig184_exp593_595(r593, r594, r595)),
+        (FIGURES_DIR / "fig185_exp596_598_curA_atlas_verso_trigger_ols_and_6corpora_showdown.svg", build_fig185_exp596_598(r596, r597, r598)),
     ]
     written = []
     for path, content in outputs:

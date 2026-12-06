@@ -1,0 +1,194 @@
+{
+  "experiment": "Exp598 (External Decipherment Confrontation): Top-20 Function-Word Left vs Right JSD Atlas Across MS 408 & 6 Authentic Historical Corpora",
+  "corpora": [
+    {
+      "corpus": "MS408_CurrierB_Top20",
+      "n_evaluated": 20,
+      "n_left_triggered": 16,
+      "n_right_governing": 0,
+      "n_symmetric": 4,
+      "left_share_of_directional_pct": 100.0,
+      "mean_asym_bits": 0.0881,
+      "median_asym_bits": 0.0631,
+      "mean_abs_asym_bits": 0.0899,
+      "top3_left_triggered": [
+        "aiin(+0.371)",
+        "al(+0.250)",
+        "y(+0.160)"
+      ],
+      "top3_right_governing": [
+        "or(-0.010)",
+        "qokar(-0.007)",
+        "okaiin(+0.011)"
+      ]
+    },
+    {
+      "corpus": "MS408_CurrierA_Top20",
+      "n_evaluated": 20,
+      "n_left_triggered": 6,
+      "n_right_governing": 1,
+      "n_symmetric": 13,
+      "left_share_of_directional_pct": 85.7,
+      "mean_asym_bits": 0.0264,
+      "median_asym_bits": -0.0018,
+      "mean_abs_asym_bits": 0.0601,
+      "top3_left_triggered": [
+        "aiin(+0.340)",
+        "cheol(+0.162)",
+        "chey(+0.104)"
+      ],
+      "top3_right_governing": [
+        "sho(-0.088)",
+        "o(-0.077)",
+        "dal(-0.040)"
+      ]
+    },
+    {
+      "corpus": "MS408_CurrierB_Shuffled_NegCtrl",
+      "n_evaluated": 20,
+      "n_left_triggered": 1,
+      "n_right_governing": 0,
+      "n_symmetric": 19,
+      "left_share_of_directional_pct": 100.0,
+      "mean_asym_bits": 0.0,
+      "median_asym_bits": -0.0004,
+      "mean_abs_asym_bits": 0.0057,
+      "top3_left_triggered": [
+        "dar(+0.024)",
+        "shey(+0.009)",
+        "chedy(+0.006)"
+      ],
+      "top3_right_governing": [
+        "qokeedy(-0.015)",
+        "al(-0.008)",
+        "daiin(-0.008)"
+      ]
+    },
+    {
+      "corpus": "Latin_Celsus_Prose_Top20",
+      "n_evaluated": 20,
+      "n_left_triggered": 6,
+      "n_right_governing": 8,
+      "n_symmetric": 6,
+      "left_share_of_directional_pct": 42.9,
+      "mean_asym_bits": -0.0158,
+      "median_asym_bits": -0.0027,
+      "mean_abs_asym_bits": 0.1037,
+      "top3_left_triggered": [
+        "sunt(+0.264)",
+        "est(+0.177)",
+        "quoque(+0.147)"
+      ],
+      "top3_right_governing": [
+        "ad(-0.288)",
+        "ex(-0.280)",
+        "p(-0.193)"
+      ]
+    },
+    {
+      "corpus": "Latin_Apicius_Recipes_Top20",
+      "n_evaluated": 20,
+      "n_left_triggered": 1,
+      "n_right_governing": 7,
+      "n_symmetric": 12,
+      "left_share_of_directional_pct": 12.5,
+      "mean_asym_bits": -0.0726,
+      "median_asym_bits": -0.0892,
+      "mean_abs_asym_bits": 0.1065,
+      "top3_left_triggered": [
+        "facies(+0.217)",
+        "cuminum(+0.051)",
+        "oleum(+0.028)"
+      ],
+      "top3_right_governing": [
+        "ex(-0.248)",
+        "in(-0.206)",
+        "teres(-0.199)"
+      ]
+    },
+    {
+      "corpus": "Latin_Macer_Hexameter_Top20",
+      "n_evaluated": 20,
+      "n_left_triggered": 3,
+      "n_right_governing": 6,
+      "n_symmetric": 11,
+      "left_share_of_directional_pct": 33.3,
+      "mean_asym_bits": -0.009,
+      "median_asym_bits": -0.0227,
+      "mean_abs_asym_bits": 0.0973,
+      "top3_left_triggered": [
+        "vino(+0.352)",
+        "sumpta(+0.276)",
+        "ejus(+0.087)"
+      ],
+      "top3_right_governing": [
+        "cum(-0.424)",
+        "non(-0.107)",
+        "quod(-0.097)"
+      ]
+    },
+    {
+      "corpus": "Old_Italian_Prose_Top20",
+      "n_evaluated": 20,
+      "n_left_triggered": 4,
+      "n_right_governing": 13,
+      "n_symmetric": 3,
+      "left_share_of_directional_pct": 23.5,
+      "mean_asym_bits": -0.0579,
+      "median_asym_bits": -0.0732,
+      "mean_abs_asym_bits": 0.115,
+      "top3_left_triggered": [
+        "io(+0.272)",
+        "e(+0.111)",
+        "è(+0.099)"
+      ],
+      "top3_right_governing": [
+        "ch(-0.240)",
+        "la(-0.236)",
+        "li(-0.228)"
+      ]
+    },
+    {
+      "corpus": "Classical_Chinese_Bencao_Top20",
+      "n_evaluated": 20,
+      "n_left_triggered": 9,
+      "n_right_governing": 4,
+      "n_symmetric": 7,
+      "left_share_of_directional_pct": 69.2,
+      "mean_asym_bits": 0.0009,
+      "median_asym_bits": 0.0142,
+      "mean_abs_asym_bits": 0.054,
+      "top3_left_triggered": [
+        "草(+0.191)",
+        "黄(+0.083)",
+        "热(+0.066)"
+      ],
+      "top3_right_governing": [
+        "本(-0.296)",
+        "为(-0.091)",
+        "不(-0.056)"
+      ]
+    },
+    {
+      "corpus": "Classical_Chinese_Shennong_Top20",
+      "n_evaluated": 20,
+      "n_left_triggered": 7,
+      "n_right_governing": 6,
+      "n_symmetric": 7,
+      "left_share_of_directional_pct": 53.8,
+      "mean_asym_bits": 0.0059,
+      "median_asym_bits": 0.0094,
+      "mean_abs_asym_bits": 0.116,
+      "top3_left_triggered": [
+        "名(+0.329)",
+        "曰(+0.297)",
+        "味(+0.170)"
+      ],
+      "top3_right_governing": [
+        "一(-0.419)",
+        "目(-0.308)",
+        "月(-0.150)"
+      ]
+    }
+  ]
+}

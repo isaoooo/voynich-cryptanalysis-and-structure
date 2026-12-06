@@ -1,0 +1,219 @@
+{
+  "experiment": "Exp597: Multivariate Physical-Trigger Dissection of Verso-Only Within-Paragraph Gradient",
+  "currier_a_qo": {
+    "target": "Currier-A qo- prefix",
+    "ols_recto": {
+      "n": 665,
+      "r2": 0.0064,
+      "predictors": {
+        "rel_page_y": {
+          "std_beta": -0.0447,
+          "t_stat": -1.04,
+          "p_value": 0.2985
+        },
+        "rel_para_y": {
+          "std_beta": 0.0149,
+          "t_stat": 0.338,
+          "p_value": 0.7355
+        },
+        "line_len": {
+          "std_beta": -0.0717,
+          "t_stat": -1.785,
+          "p_value": 0.07472
+        }
+      }
+    },
+    "ols_verso": {
+      "n": 634,
+      "r2": 0.0481,
+      "predictors": {
+        "rel_page_y": {
+          "std_beta": -0.1542,
+          "t_stat": -3.367,
+          "p_value": 0.0008073
+        },
+        "rel_para_y": {
+          "std_beta": -0.0766,
+          "t_stat": -1.649,
+          "p_value": 0.09971
+        },
+        "line_len": {
+          "std_beta": 0.0385,
+          "t_stat": 0.938,
+          "p_value": 0.3487
+        }
+      }
+    },
+    "uniform_width_only_control": {
+      "n_leaves": 50,
+      "recto_mean": 0.0008,
+      "verso_mean": -0.0501,
+      "diff_v_minus_r": -0.0509,
+      "paired_wilcoxon_p": 0.2531,
+      "recto_vs_zero_p": 0.8184,
+      "verso_vs_zero_p": 0.05422
+    },
+    "all_body_lines_ref": {
+      "n_leaves": 50,
+      "recto_mean": -0.0188,
+      "verso_mean": -0.0926,
+      "diff_v_minus_r": -0.0738,
+      "paired_wilcoxon_p": 0.007844,
+      "recto_vs_zero_p": 0.226,
+      "verso_vs_zero_p": 3.821e-06
+    },
+    "physical_line_len_slope_confound_check": {
+      "n_leaves": 50,
+      "recto_mean": -1.644,
+      "verso_mean": -2.9976,
+      "diff_v_minus_r": -1.3536,
+      "paired_wilcoxon_p": 0.02826,
+      "recto_vs_zero_p": 0.0002857,
+      "verso_vs_zero_p": 6.264e-10
+    }
+  },
+  "currier_b_q20_balneo_edy": {
+    "target": "Currier-B Q20/Balneo -edy suffix",
+    "ols_recto": {
+      "n": 957,
+      "r2": 0.0727,
+      "predictors": {
+        "rel_page_y": {
+          "std_beta": -0.1293,
+          "t_stat": -4.059,
+          "p_value": 5.342e-05
+        },
+        "rel_para_y": {
+          "std_beta": -0.1688,
+          "t_stat": -4.991,
+          "p_value": 7.144e-07
+        },
+        "line_len": {
+          "std_beta": -0.2621,
+          "t_stat": -7.669,
+          "p_value": 4.285e-14
+        }
+      }
+    },
+    "ols_verso": {
+      "n": 894,
+      "r2": 0.0778,
+      "predictors": {
+        "rel_page_y": {
+          "std_beta": -0.1974,
+          "t_stat": -6.049,
+          "p_value": 2.146e-09
+        },
+        "rel_para_y": {
+          "std_beta": -0.1807,
+          "t_stat": -5.107,
+          "p_value": 4e-07
+        },
+        "line_len": {
+          "std_beta": -0.1876,
+          "t_stat": -5.293,
+          "p_value": 1.52e-07
+        }
+      }
+    },
+    "uniform_width_only_control": {
+      "n_leaves": 21,
+      "recto_mean": -0.0838,
+      "verso_mean": -0.1156,
+      "diff_v_minus_r": -0.0319,
+      "paired_wilcoxon_p": 0.4319,
+      "recto_vs_zero_p": 0.04208,
+      "verso_vs_zero_p": 0.002151
+    },
+    "all_body_lines_ref": {
+      "n_leaves": 21,
+      "recto_mean": -0.0531,
+      "verso_mean": -0.1123,
+      "diff_v_minus_r": -0.0592,
+      "paired_wilcoxon_p": 0.2572,
+      "recto_vs_zero_p": 0.1571,
+      "verso_vs_zero_p": 0.001374
+    },
+    "physical_line_len_slope_confound_check": {
+      "n_leaves": 21,
+      "recto_mean": -1.7481,
+      "verso_mean": -1.3403,
+      "diff_v_minus_r": 0.4078,
+      "paired_wilcoxon_p": 0.6333,
+      "recto_vs_zero_p": 0.002857,
+      "verso_vs_zero_p": 0.002151
+    }
+  },
+  "currier_b_q20_balneo_ey": {
+    "target": "Currier-B Q20/Balneo -ey suffix",
+    "ols_recto": {
+      "n": 957,
+      "r2": 0.01,
+      "predictors": {
+        "rel_page_y": {
+          "std_beta": 0.0165,
+          "t_stat": 0.501,
+          "p_value": 0.6165
+        },
+        "rel_para_y": {
+          "std_beta": 0.0989,
+          "t_stat": 2.831,
+          "p_value": 0.004744
+        },
+        "line_len": {
+          "std_beta": 0.0071,
+          "t_stat": 0.202,
+          "p_value": 0.8401
+        }
+      }
+    },
+    "ols_verso": {
+      "n": 894,
+      "r2": 0.059,
+      "predictors": {
+        "rel_page_y": {
+          "std_beta": 0.2246,
+          "t_stat": 6.814,
+          "p_value": 1.745e-11
+        },
+        "rel_para_y": {
+          "std_beta": 0.0766,
+          "t_stat": 2.142,
+          "p_value": 0.03246
+        },
+        "line_len": {
+          "std_beta": 0.0166,
+          "t_stat": 0.464,
+          "p_value": 0.643
+        }
+      }
+    },
+    "uniform_width_only_control": {
+      "n_leaves": 21,
+      "recto_mean": 0.0043,
+      "verso_mean": 0.1183,
+      "diff_v_minus_r": 0.114,
+      "paired_wilcoxon_p": 0.003279,
+      "recto_vs_zero_p": 0.9729,
+      "verso_vs_zero_p": 8.392e-05
+    },
+    "all_body_lines_ref": {
+      "n_leaves": 21,
+      "recto_mean": 0.0046,
+      "verso_mean": 0.1105,
+      "diff_v_minus_r": 0.106,
+      "paired_wilcoxon_p": 0.002857,
+      "recto_vs_zero_p": 1.0,
+      "verso_vs_zero_p": 0.0001049
+    },
+    "physical_line_len_slope_confound_check": {
+      "n_leaves": 21,
+      "recto_mean": -1.7481,
+      "verso_mean": -1.3403,
+      "diff_v_minus_r": 0.4078,
+      "paired_wilcoxon_p": 0.6333,
+      "recto_vs_zero_p": 0.002857,
+      "verso_vs_zero_p": 0.002151
+    }
+  }
+}

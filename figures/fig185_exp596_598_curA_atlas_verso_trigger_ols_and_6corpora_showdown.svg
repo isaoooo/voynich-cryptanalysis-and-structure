@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 185 (v15.65.0): Currier-A Top-20 Atlas (Exp596), Verso Physical Trigger OLS (Exp597) &amp; 6-Corpora External Showdown (Exp598)">
+  <title>Figure 185 (v15.65.0): Currier-A Top-20 Atlas (Exp596), Verso Physical Trigger OLS (Exp597) &amp; 6-Corpora External Showdown (Exp598)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 185 (v15.65.0) — Currier-A Atlas (Exp596), Verso Trigger OLS (Exp597) &amp; 6-Corpora Showdown (Exp598)</text>
+  <text x="28" y="54" class="note">Cur-A Odd-&gt;Even r=+0.814 &amp; A&lt;-&gt;B r=+0.777 (sho/o Right-Gov) | Verso -ey pure page_y (p=1.7e-11, line_len NS) | Cur-B 16L/0R vs 0/6 external</text>
+  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Currier-A Top-20 Left vs Right JSD Atlas (Exp596)</text>
+  <line x1="195.0" y1="104" x2="195.0" y2="236" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <text x="86" y="118" text-anchor="end" class="val" style="font-size:6.3px;fill:#059669">aiin</text>
+  <rect x="195.0" y="110" width="80.3" height="8" rx="1.5" fill="#059669"/>
+  <text x="290" y="118" class="axis" style="font-size:5.8px;fill:#334155">+0.340b | L/R=3.22x (LEFT_)</text>
+  <text x="86" y="139" text-anchor="end" class="val" style="font-size:6.3px;fill:#059669">cheol</text>
+  <rect x="195.0" y="131" width="38.2" height="8" rx="1.5" fill="#059669"/>
+  <text x="290" y="139" class="axis" style="font-size:5.8px;fill:#334155">+0.162b | L/R=2.48x (LEFT_)</text>
+  <text x="86" y="160" text-anchor="end" class="val" style="font-size:6.3px;fill:#059669">chey</text>
+  <rect x="195.0" y="152" width="24.5" height="8" rx="1.5" fill="#059669"/>
+  <text x="290" y="160" class="axis" style="font-size:5.8px;fill:#334155">+0.104b | L/R=1.74x (LEFT_)</text>
+  <text x="86" y="181" text-anchor="end" class="val" style="font-size:6.3px;fill:#059669">daiin</text>
+  <rect x="195.0" y="173" width="5.6" height="8" rx="1.5" fill="#059669"/>
+  <text x="290" y="181" class="axis" style="font-size:5.8px;fill:#334155">+0.024b | L/R=1.55x (LEFT_)</text>
+  <text x="86" y="202" text-anchor="end" class="val" style="font-size:6.3px;fill:#dc2626">o</text>
+  <rect x="176.8" y="194" width="18.2" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="290" y="202" class="axis" style="font-size:5.8px;fill:#334155">-0.077b | L/R=0.68x (RIGHT)</text>
+  <text x="86" y="223" text-anchor="end" class="val" style="font-size:6.3px;fill:#dc2626">sho</text>
+  <rect x="174.1" y="215" width="20.9" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="290" y="223" class="axis" style="font-size:5.8px;fill:#334155">-0.088b | L/R=0.56x (RIGHT)</text>
+  <text x="40" y="254" class="val" style="font-size:6.1px;fill:#2563eb">Cur-A: 5L / 2R (sho p=0.0025, o p=0.028) | Odd-&gt;Even r=+0.814 | A&lt;-&gt;B r=+0.777</text>
+  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Verso Multivariate Trigger OLS &amp; Uniform-Width Control (Exp597)</text>
+  <text x="150" y="324" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Cur-B Verso -ey ~ page_y</text>
+  <rect x="156" y="315" width="76.4" height="8" rx="2" fill="#059669"/>
+  <text x="237.4" y="324" class="val" style="font-size:5.7px;fill:#059669">beta=+0.225 (t=+6.81, p=1.7e-11!)</text>
+  <text x="150" y="350" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Cur-B Recto -ey ~ page_y</text>
+  <rect x="156" y="341" width="5.6" height="8" rx="2" fill="#94a3b8"/>
+  <text x="166.6" y="350" class="val" style="font-size:5.7px;fill:#94a3b8">beta=+0.017 (t=+0.50, p=0.617 NULL)</text>
+  <text x="150" y="376" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Cur-B Verso -ey ~ line_len</text>
+  <rect x="156" y="367" width="5.6" height="8" rx="2" fill="#94a3b8"/>
+  <text x="166.6" y="376" class="val" style="font-size:5.7px;fill:#94a3b8">beta=+0.017 (p=0.643 NULL: not cutout!)</text>
+  <text x="150" y="402" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Cur-B Uniform-Width -ey</text>
+  <rect x="156" y="393" width="71.8" height="8" rx="2" fill="#2563eb"/>
+  <text x="232.8" y="402" class="val" style="font-size:5.7px;fill:#2563eb">V +0.118 vs R +0.004 (paired p=0.003279)</text>
+  <text x="150" y="428" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Cur-A Verso qo- ~ page_y</text>
+  <rect x="156" y="419" width="52.4" height="8" rx="2" fill="#dc2626"/>
+  <text x="213.4" y="428" class="val" style="font-size:5.7px;fill:#dc2626">beta=-0.154 (p=8.1e-4 | line_len p=0.349)</text>
+  <text x="40" y="460" class="val" style="font-size:6.2px;fill:#059669">Pure page-scale vertical Verso writing drift — NOT illustration cutout narrowing!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Top-20 Function-Word Asymmetry Across 6 Historical Corpora (Exp598)</text>
+  <line x1="678.0" y1="108" x2="678.0" y2="394" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <text x="672.0" y="106" text-anchor="end" class="axis" style="font-size:5.9px;fill:#dc2626">&lt;- Right-Gov Dominant</text>
+  <text x="684.0" y="106" class="axis" style="font-size:5.9px;fill:#059669">Left-Triggered Dominant -&gt;</text>
+  <text x="482" y="127" class="val" style="font-size:6.0px;fill:#059669">MS408_CurrierB</text>
+  <rect x="678.0" y="119" width="83.7" height="8" rx="1.5" fill="#059669"/>
+  <text x="780" y="127" class="axis" style="font-size:5.7px;fill:#334155">16L/0R (+0.088b)</text>
+  <text x="482" y="157" class="val" style="font-size:6.0px;fill:#059669">MS408_CurrierA</text>
+  <rect x="678.0" y="149" width="25.1" height="8" rx="1.5" fill="#059669"/>
+  <text x="780" y="157" class="axis" style="font-size:5.7px;fill:#334155">6L/1R (+0.026b)</text>
+  <text x="482" y="187" class="val" style="font-size:6.0px;fill:#64748b">MS408_CurrierB_Shuffle</text>
+  <rect x="678.0" y="179" width="3.0" height="8" rx="1.5" fill="#64748b"/>
+  <text x="780" y="187" class="axis" style="font-size:5.7px;fill:#334155">1L/0R (+0.000b)</text>
+  <text x="482" y="217" class="val" style="font-size:6.0px;fill:#dc2626">Latin_Celsus_Prose</text>
+  <rect x="663.0" y="209" width="15.0" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="780" y="217" class="axis" style="font-size:5.7px;fill:#334155">6L/8R (-0.016b)</text>
+  <text x="482" y="247" class="val" style="font-size:6.0px;fill:#dc2626">Latin_Apicius_Recipes</text>
+  <rect x="609.0" y="239" width="69.0" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="780" y="247" class="axis" style="font-size:5.7px;fill:#334155">1L/7R (-0.073b)</text>
+  <text x="482" y="277" class="val" style="font-size:6.0px;fill:#dc2626">Latin_Macer_Hexameter</text>
+  <rect x="669.5" y="269" width="8.5" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="780" y="277" class="axis" style="font-size:5.7px;fill:#334155">3L/6R (-0.009b)</text>
+  <text x="482" y="307" class="val" style="font-size:6.0px;fill:#dc2626">Old_Italian_Prose</text>
+  <rect x="623.0" y="299" width="55.0" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="780" y="307" class="axis" style="font-size:5.7px;fill:#334155">4L/13R (-0.058b)</text>
+  <text x="482" y="337" class="val" style="font-size:6.0px;fill:#d97706">Classical_Chinese_Benc</text>
+  <rect x="678.0" y="329" width="3.0" height="8" rx="1.5" fill="#d97706"/>
+  <text x="780" y="337" class="axis" style="font-size:5.7px;fill:#334155">9L/4R (+0.001b)</text>
+  <text x="482" y="367" class="val" style="font-size:6.0px;fill:#d97706">Classical_Chinese_Shen</text>
+  <rect x="678.0" y="359" width="5.6" height="8" rx="1.5" fill="#d97706"/>
+  <text x="780" y="367" class="axis" style="font-size:5.7px;fill:#334155">7L/6R (+0.006b)</text>
+  <line x1="482" y1="404" x2="880" y2="404" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="422" class="val" style="font-size:6.3px;fill:#059669">MS 408 Cur-B: 16L / 0R (100% Left, +0.088b) — UNMATCHED by 6/6 corpora!</text>
+  <text x="482" y="440" class="val" style="font-size:6.3px;fill:#dc2626">ALL 4 European corpora (Latin/Italian) are NEGATIVE (6-13 Right-Gov)!</text>
+  <text x="482" y="458" class="axis" style="font-size:6.0px;fill:#64748b">Classical Chinese is balanced (7-9L vs 4-6R, +0.001..+0.006b); 0 plaintext.</text>
+  <text x="28" y="498" class="note">v15.65.0 (Exp596-598): Cur-A 5L/2R (A&lt;-&gt;B r=+0.777); Verso -ey is pure page_y (p=1.7e-11, not cutouts); MS 408 Cur-B 16L/0R unmatched by 6/6 external corpora; 0 plaintext.</text>
+</svg>

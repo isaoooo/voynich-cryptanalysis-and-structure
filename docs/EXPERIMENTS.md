@@ -2723,3 +2723,27 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - **Honest Micro-Syntax Gap**: Unlike chunked Latin prose (`slot1_diff = +0.41pp`), MS 408's `daiin` (`27.04%` at Slot #1) vs `[P+aiin]` (`5.80%` at Slot #1, jumping to `16.67%` at Slot #2; `diff = -21.24pp`) is hard-locked to **physical line boundaries** (`0` historical plaintext words claimed).
 
 ![Figure 184 — Verso Root Cause, 15/22 Left-Triggered Atlas & Latin Wackernagel Micro-Syntax Showdown](../figures/fig184_exp593_595_verso_root_cause_left_triggered_atlas_and_wackernagel_showdown.svg)
+
+
+---
+
+## 182. Currier-A Top-20 Left/Right Atlas, Verso Page-Scale Trigger OLS & 6-Corpora External Top-20 Asymmetry Showdown (`exp596`–`exp598`, `Fig. 185`, `v15.65.0`)
+
+1. **Currier-A Top-20 High-Frequency Function-Word Left vs Right JSD Asymmetry Atlas (`exp596`)**:
+   - Evaluates the Top-20 most frequent Currier-A prose words on exact `JSD_left` vs `JSD_right` (2-char endings + `LINE_START`/`LINE_END`, 400x bootstrap): **`5` `LEFT_TRIGGERED`** (`aiin +0.340b, L/R = 3.22x`, `cheol +0.162b`, `chey +0.104b`), **`13` `SYMMETRIC`**, and **`2` genuinely `RIGHT_GOVERNING`** words (**`sho`: `-0.0885b, L/R = 0.559x, boot p = 0.0025`, `28.2%` line-start, `0.0%` line-end, `pos = 0.313`**; **`o`: `-0.0769b, p = 0.0275`**).
+   - **Blind Odd→Even Folio Replication**: **`Pearson r = +0.8138 (p = 1.27e-5)` / `Spearman rho = +0.6205 (p = 0.00351)`**, `3.17x` above within-line shuffled null.
+   - **Cross-Dialect Currier-A vs Currier-B Replication (`14` shared closed-class words)**: **`Pearson r = +0.7766 (p = 0.00109)`** (`aiin +0.340 vs +0.371`, `ar +0.129 vs +0.140`, `ol +0.027 vs +0.055`).
+2. **Multivariate Physical-Trigger Dissection of the Verso-Only Gradient (`exp597`)**:
+   - Jointly regresses body-line `qo_rate` (Currier-A) and `edy_rate`/`ey_rate` (Currier-B Q20/Balneo) on `rel_page_y` (whole-page vertical position), `rel_para_y` (within-paragraph position), and `line_len` (cutout line width) separately on Recto vs Verso:
+     - **Currier-B Q20/Balneo `-ey` (`n = 894` Verso vs `957` Recto)**: On **Verso**, `rel_page_y` is overwhelming (**`std_beta = +0.2246, t = +6.814, p = 1.75e-11`**) while **`line_len` is NULL (`p = 0.643`)**; on **Recto**, `rel_page_y` is completely **NULL (`std_beta = +0.0165, p = 0.617`)**. Restricting strictly to **uniform-width full lines** (excluding narrowed cutouts, `21` leaves) preserves the Verso-only `-ey` surge (`+0.1183 vs +0.0043, paired Wilcoxon p = 0.00328`, Verso vs 0 `p = 8.39e-5`, Recto vs 0 `p = 0.973`), while physical `line_len` slope does not differ Recto vs Verso (`p = 0.633`).
+     - **Currier-A `qo-` (`n = 634` Verso vs `665` Recto)**: On **Verso**, `rel_page_y` is the ONLY significant predictor (**`std_beta = -0.1542, t = -3.367, p = 8.07e-4`**; `line_len p = 0.349` NULL), whereas Recto is **NULL (`p = 0.299`)**.
+   - Proves the Verso-only gradient is a **pure page-scale vertical Verso writing drift**, NOT an illustration-cutout width artifact.
+3. **External Decipherment Confrontation (`exp598` — Top-20 Function-Word Left vs Right Atlas Across 6 Authentic Historical Corpora)**:
+   - Applies the exact same Top-20 `JSD_L - JSD_R` atlas to MS 408 (`Currier-B`, `Currier-A`, `Shuffled NegCtrl`) vs 6 historical corpora across 3 languages:
+     - **`MS408_CurrierB_Top20`**: **`16 Left / 0 Right` (`100.0% Left, mean = +0.0881b, median = +0.0631b`)** (vs Shuffled NegCtrl `1L/0R, 19 Sym, mean = 0.0000b, 15.8x` collapse).
+     - **`MS408_CurrierA_Top20`**: **`6 Left / 1 Right` (`85.7% Left, mean = +0.0264b`)**.
+     - **ALL 4 European Prepositional Corpora are NEGATIVE (`RIGHT_GOVERNING` dominant)**: `Latin_Apicius` (`1L/7R, 12.5% Left, -0.0726b`), `Old_Italian` (`4L/13R, 23.5% Left, -0.0579b`), `Latin_Macer` (`3L/6R, 33.3% Left, -0.0090b`), `Latin_Celsus` (`6L/8R, 42.9% Left, -0.0158b`).
+     - **Classical Chinese Herbal Corpora are BALANCED**: `Shennong` (`7L/6R, 53.8% Left, +0.0059b`), `Bencao` (`9L/4R, 69.2% Left, +0.0009b`).
+   - Proves MS 408 Currier-B's extreme `16L / 0R` Left→Right word-selection asymmetry is unmatched by European prepositional prose/verse AND Classical Chinese (`0` historical plaintext words claimed).
+
+![Figure 185 — Currier-A Top-20 Atlas, Verso Trigger OLS & 6-Corpora External Top-20 Showdown](../figures/fig185_exp596_598_curA_atlas_verso_trigger_ols_and_6corpora_showdown.svg)

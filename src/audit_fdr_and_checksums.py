@@ -544,6 +544,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r593 = load("exp593_verso_only_gradient_root_cause_herbalB_astro_and_facing_opening.json")
     r594 = load("exp594_closed_class_function_words_left_vs_right_jsd_asymmetry_atlas.json")
     r595 = load("exp595_external_latin_wackernagel_2ndpos_microsyntax_showdown.json")
+    r596 = load("exp596_currier_a_top20_function_words_left_vs_right_jsd_atlas.json")
+    r597 = load("exp597_verso_within_paragraph_gradient_physical_trigger_dissection.json")
+    r598 = load("exp598_external_5lang_6corpora_top20_function_words_left_vs_right_atlas_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1553,6 +1556,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp594_closed_class_22target_asym_odd_even_pearson", "positive_claim", float(r594["blind_odd_even_replication"]["pearson_p"])),
         ("exp594_closed_class_22target_asym_odd_even_spearman", "positive_claim", float(r594["blind_odd_even_replication"]["spearman_p"])),
         ("exp594_ol_left_triggered_boot", "positive_claim", max(float(next(x["boot_p_l_gt_r"] for x in r594["atlas_sorted_by_asym"] if x["target"] == "ol")), 1.0 / 401.0)),
+        ("exp596_currier_a_top20_asym_odd_even_pearson", "positive_claim", float(r596["blind_odd_even_replication"]["pearson_p"])),
+        ("exp596_currier_a_vs_b_14shared_asym_pearson", "positive_claim", float(r596["cross_dialect_currier_a_vs_b"]["pearson_p"])),
+        ("exp596_currier_a_sho_right_governing_boot", "positive_claim", max(float(next(x["boot_p_r_gt_l"] for x in r596["atlas_sorted_by_asym"] if x["target"] == "sho")), 1.0 / 401.0)),
+        ("exp597_currier_b_verso_ey_rel_page_y_ols", "positive_claim", float(r597["currier_b_q20_balneo_ey"]["ols_verso"]["predictors"]["rel_page_y"]["p_value"])),
+        ("exp597_currier_b_uniform_width_verso_vs_recto_ey_wilcoxon", "positive_claim", float(r597["currier_b_q20_balneo_ey"]["uniform_width_only_control"]["paired_wilcoxon_p"])),
+        ("exp597_currier_a_verso_qo_rel_page_y_ols", "positive_claim", float(r597["currier_a_qo"]["ols_verso"]["predictors"]["rel_page_y"]["p_value"])),
+        ("exp597_currier_b_recto_ey_rel_page_y_null_check", "null_result", float(r597["currier_b_q20_balneo_ey"]["ols_recto"]["predictors"]["rel_page_y"]["p_value"])),
+        ("exp597_currier_b_verso_ey_line_len_null_check", "null_result", float(r597["currier_b_q20_balneo_ey"]["ols_verso"]["predictors"]["line_len"]["p_value"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

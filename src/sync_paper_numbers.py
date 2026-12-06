@@ -473,6 +473,9 @@ def sync_paper_numbers() -> Path:
     r593 = load("exp593_verso_only_gradient_root_cause_herbalB_astro_and_facing_opening.json")
     r594 = load("exp594_closed_class_function_words_left_vs_right_jsd_asymmetry_atlas.json")
     r595 = load("exp595_external_latin_wackernagel_2ndpos_microsyntax_showdown.json")
+    r596 = load("exp596_currier_a_top20_function_words_left_vs_right_jsd_atlas.json")
+    r597 = load("exp597_verso_within_paragraph_gradient_physical_trigger_dissection.json")
+    r598 = load("exp598_external_5lang_6corpora_top20_function_words_left_vs_right_atlas_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1113,6 +1116,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveNineThreeWithinParaQo}}{{{r593['within_paragraph_slope_paired']['currier_a_within_para_qo']['b_mean']:.4f}}}",
         f"\\newcommand{{\\ExpFiveNineFourOeR}}{{{r594['blind_odd_even_replication']['pearson_r']:.4f}}}",
         f"\\newcommand{{\\ExpFiveNineFiveMacerDist}}{{{r595['closest_external_class_ranking'][0]['z_dist_to_ms408']:.3f}}}",
+        f"\\newcommand{{\\ExpFiveNineSixABSharedR}}{{{r596['cross_dialect_currier_a_vs_b']['pearson_r']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveNineSevenVersoEyBeta}}{{{r597['currier_b_q20_balneo_ey']['ols_verso']['predictors']['rel_page_y']['std_beta']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveNineEightCurBMeanAsym}}{{{r598['corpora'][0]['mean_asym_bits']:.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

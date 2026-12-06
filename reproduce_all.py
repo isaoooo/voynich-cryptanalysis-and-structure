@@ -611,6 +611,9 @@ from exp592_external_medieval_corpora_closed_class_trigger_showdown import run_e
 from exp593_verso_only_gradient_root_cause_herbalB_astro_and_facing_opening import run_exp593
 from exp594_closed_class_function_words_left_vs_right_jsd_asymmetry_atlas import run_exp594
 from exp595_external_latin_wackernagel_2ndpos_microsyntax_showdown import run_exp595
+from exp596_currier_a_top20_function_words_left_vs_right_jsd_atlas import run_exp596
+from exp597_verso_within_paragraph_gradient_physical_trigger_dissection import run_exp597
+from exp598_external_5lang_6corpora_top20_function_words_left_vs_right_atlas_showdown import run_exp598
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -620,7 +623,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.64.0 — 595 Experiments, 184 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.65.0 — 598 Experiments, 185 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1233,6 +1236,9 @@ def main():
     r593 = run_exp593()
     r594 = run_exp594()
     r595 = run_exp595()
+    r596 = run_exp596()
+    r597 = run_exp597()
+    r598 = run_exp598()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2033,6 +2039,9 @@ def main():
             "exp593_curA_within_para_verso_qo_p": r593["within_paragraph_slope_paired"]["currier_a_within_para_qo"]["b_vs_zero_p"],
             "exp594_closed_class_22target_oe_r": r594["blind_odd_even_replication"]["pearson_r"],
             "exp595_macer_wackernagel_z_dist": r595["closest_external_class_ranking"][0]["z_dist_to_ms408"],
+            "exp596_curA_vs_B_shared_r": r596["cross_dialect_currier_a_vs_b"]["pearson_r"],
+            "exp597_curB_verso_ey_page_y_p": r597["currier_b_q20_balneo_ey"]["ols_verso"]["predictors"]["rel_page_y"]["p_value"],
+            "exp598_curB_top20_left_count": r598["corpora"][0]["n_left_triggered"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
