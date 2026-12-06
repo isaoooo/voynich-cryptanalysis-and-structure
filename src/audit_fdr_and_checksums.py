@@ -652,6 +652,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r701 = load("exp701_post_fusion_seam_matrix_cross_scribe_and_dialect.json")
     r702 = load("exp702_selective_attested_comma_fusion_sensitivity.json")
     r703 = load("exp703_stem_invariant_stateful_affix_and_inverse_stem_showdown.json")
+    r704 = load("exp704_section_stratified_peeled_stem_antisymmetry.json")
+    r705 = load("exp705_currier_ab_seam_matrix_diff_anatomy.json")
+    r706 = load("exp706_order_free_stem_set_vs_ordered_affix_information_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1914,6 +1917,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp701_hand1_vs_hand3_post_fusion_seam_pmi_spearman", "positive_claim", float(r701["pmi_matrix_replication"]["Hand_1_vs_Hand_3"]["p"])),
         ("exp703_posctrl_stripped_cipher_apicius_qap_perm", "positive_claim", float(r703["partB_inverse_stem_showdown"]["blind_top20_qap_PosCtrl"]["Latin_Apicius"]["perm_p"])),
         ("exp703_ms408_peeled_stems_vs_latin_macer_qap_null", "null_control", float(r703["partB_inverse_stem_showdown"]["blind_top20_qap_MS408_PeeledStems"]["Latin_Macer_1Line"]["perm_p"])),
+        ("exp705_curA_vs_curB_seam_pmi_spearman", "positive_claim", float(r705["full_A_vs_B_p"])),
+        ("exp705_blind_odd_even_delta_pmi_B_minus_A_spearman", "positive_claim", float(r705["blind_odd_even_delta_pmi_replication"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

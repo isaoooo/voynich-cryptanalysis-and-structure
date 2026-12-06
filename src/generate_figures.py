@@ -20223,6 +20223,95 @@ def build_fig220_exp701_703(r701: dict, r702: dict, r703: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig221_exp704_706(r704: dict, r705: dict, r706: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 221: 5-Section Matched-N Stem Antisymmetry (exp704), Currier A vs B Seam Diff Anatomy (exp705) & Order-Free Stem vs Ordered Affix Bit Decomposition (exp706)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 221 — 5-Sec Stem Asymmetry (exp704), Currier A/B Seam Diff (exp705) &amp; Stem vs Affix Order Bits (exp706)</text>')
+    lines.append('  <text x="28" y="53" class="note">All 5 MS 408 sections show 11.8x weaker stem asymmetry than Latin; MS 408 is the ONLY corpus where Affix order (+0.246b) beats Stem order (+0.160b).</text>')
+
+    # Panel A (Top-Left): Exp704 Matched-N=2000 Excess Antisymmetry
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp704: Matched-N (2,000w) Excess Stem Antisymmetry</text>')
+    st704 = r704["ms408_peeled_stems_by_section"]
+    lt704 = r704["latin_baselines_matched_n"]
+    a_rows = [
+        ("Latin Apicius", lt704["Latin_Apicius"]["excess_above_shuffle_pct"], "#2563eb"),
+        ("Latin Celsus", lt704["Latin_Celsus"]["excess_above_shuffle_pct"], "#2563eb"),
+        ("Latin Macer", lt704["Latin_Macer"]["excess_above_shuffle_pct"], "#0284c7"),
+        ("MS408 Herbal A", st704["Herbal_A"]["excess_above_shuffle_pct"], "#dc2626"),
+        ("MS408 Herbal B", st704["Herbal_B"]["excess_above_shuffle_pct"], "#dc2626"),
+        ("MS408 Balneo/S/P", r704["summary"]["ms408_5sec_mean_stem_excess_pct"], "#dc2626"),
+    ]
+    ax0 = 140.0
+    for idx, (lbl, ev, col) in enumerate(a_rows):
+        yc = 112 + idx * 21
+        bw = min(max(ev * 11.0, 5.0), 150.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{ev:+.2f}% above shuffle</text>')
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:7.4px;fill:#dc2626">5-Sec mean = {r704["summary"]["ms408_5sec_mean_stem_excess_pct"]:+.2f}% vs Latin {r704["summary"]["latin_3corp_mean_excess_pct"]:+.2f}% ({r704["summary"]["ratio_latin_over_ms408_stem_excess"]:.1f}x gap)</text>')
+
+    # Panel B (Bottom-Left): Exp705 Currier A vs B Seam Diff
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp705: Currier A vs B Seam PMI Difference Anatomy</text>')
+    s705 = r705["summary"]
+    b_rows = [
+        ("A vs B PMI r", s705["full_ab_pmi_r"], f"r={s705['full_ab_pmi_r']:+.4f} ({r705['n_shared_cells_ge8']} cells)", "#2563eb"),
+        ("Sign Agreement", s705["sign_agreement_pct"] / 100.0, f"{s705['sign_agreement_pct']:.1f}% same sign", "#059669"),
+        ("O->E ΔPMI (B-A)", s705["delta_pmi_odd_even_r"], f"r={s705['delta_pmi_odd_even_r']:+.4f} (p={s705['delta_pmi_odd_even_p']:.1e})", "#7c3aed"),
+        ("No qo/edy A vs B", s705["no_qo_edy_ab_pmi_r"], f"r={s705['no_qo_edy_ab_pmi_r']:+.4f} (still shifts)", "#d97706"),
+    ]
+    bx0 = 140.0
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 24
+        bw = min(max(rv * 135.0, 5.0), 140.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="446" class="axis" style="font-size:7.2px;fill:#334155">Top B&gt;A: ly-&gt;ch (+1.33), al-&gt;ch (+1.25), aiin-&gt;y (+1.18)</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:7.2px;fill:#334155">Top A&gt;B: aiin-&gt;qot (-2.24), in-&gt;qo (-1.69), in-&gt;qok (-1.48)</text>')
+
+    # Panel C (Right): Exp706 Stem vs Affix Order Bits
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp706: Blind Odd-&gt;Even Stem vs Affix Order (bits/word)</text>')
+    lines.append('  <text x="482" y="106" class="axis" style="font-size:7.1px;fill:#64748b">Bar = Stem Share % of Order Info (Blue = Natural Lang 75-99%, Red = MS408 36-41%):</text>')
+    cx0 = 606.0
+    for idx, cr in enumerate(r706["corpora"]):
+        yc = 128 + idx * 29
+        sh = cr["stem_share_of_order_pct"]
+        bw = min(max(sh * 1.15, 5.0), 118.0)
+        col = "#dc2626" if "MS408" in cr["name"] else ("#059669" if "PosCtrl" in cr["name"] else ("#64748b" if "NegCtrl" in cr["name"] else "#2563eb"))
+        snm = (
+            cr["name"]
+            .replace("MS408_All_SelFused", "MS408 All")
+            .replace("MS408_Currier_A", "MS408 CurA")
+            .replace("MS408_Currier_B", "MS408 CurB")
+            .replace("Latin_Macer_1Line", "Latin Macer")
+            .replace("Latin_Apicius_Recipes", "Latin Apicius")
+            .replace("Latin_Celsus_Prose", "Latin Celsus")
+            .replace("OldItalian_Dante", "Italian Dante")
+            .replace("Mandarin_Pinyin_Bencao", "Pinyin Bencao")
+            .replace("PosCtrl_StatefulCipher_Apicius", "PosCtrl Cipher")
+            .replace("NegCtrl_UnorderedStemList_Apicius", "NegCtrl Bag")
+        )
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(snm)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        info = f"{sh:4.1f}% | St={cr['stem_order_bits']:+.2f}b Af={cr['affix_order_bits']:+.2f}b"
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(info)}</text>')
+
+    lines.append('  <line x1="480" y1="422" x2="882" y2="422" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:7.2px;fill:#dc2626">• MS408 stems carry only +0.160b (4-6x below Latin/Italian/CipherLatin +0.66..+0.93b).</text>')
+    lines.append('  <text x="482" y="456" class="axis" style="font-size:7.2px;fill:#334155">• Yet MS408 stems beat pure random bag (+0.038b), while Affix (+0.246b) &gt; Stem (+0.160b).</text>')
+    lines.append('  <text x="482" y="471" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 706 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.101.0 (Exp704-706): 5/5 MS408 sections lack Latin stem asymmetry; CurA/B seam shift replicates blind; MS408 is affix-ordered (+0.246b &gt; stem +0.160b).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -20915,6 +21004,9 @@ def generate_figures() -> list[Path]:
     r701 = json.loads((RESULTS_DIR / "exp701_post_fusion_seam_matrix_cross_scribe_and_dialect.json").read_text(encoding="utf-8"))
     r702 = json.loads((RESULTS_DIR / "exp702_selective_attested_comma_fusion_sensitivity.json").read_text(encoding="utf-8"))
     r703 = json.loads((RESULTS_DIR / "exp703_stem_invariant_stateful_affix_and_inverse_stem_showdown.json").read_text(encoding="utf-8"))
+    r704 = json.loads((RESULTS_DIR / "exp704_section_stratified_peeled_stem_antisymmetry.json").read_text(encoding="utf-8"))
+    r705 = json.loads((RESULTS_DIR / "exp705_currier_ab_seam_matrix_diff_anatomy.json").read_text(encoding="utf-8"))
+    r706 = json.loads((RESULTS_DIR / "exp706_order_free_stem_set_vs_ordered_affix_information_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21137,6 +21229,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig218_exp695_697_comma_fusion_dual_debiased_and_seam_atlas.svg", build_fig218_exp695_697(r695, r696, r697)),
         (FIGURES_DIR / "fig219_exp698_700_700exp_milestone_seam_vocab_and_mechanisms.svg", build_fig219_exp698_700(r698, r699, r700)),
         (FIGURES_DIR / "fig220_exp701_703_220fig_milestone_scribe_seam_selective_and_peeled_stems.svg", build_fig220_exp701_703(r701, r702, r703)),
+        (FIGURES_DIR / "fig221_exp704_706_section_asymmetry_ab_diff_and_stem_affix_bits.svg", build_fig221_exp704_706(r704, r705, r706)),
     ]
     written = []
     for path, content in outputs:

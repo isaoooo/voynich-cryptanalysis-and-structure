@@ -581,6 +581,9 @@ def sync_paper_numbers() -> Path:
     r701 = load("exp701_post_fusion_seam_matrix_cross_scribe_and_dialect.json")
     r702 = load("exp702_selective_attested_comma_fusion_sensitivity.json")
     r703 = load("exp703_stem_invariant_stateful_affix_and_inverse_stem_showdown.json")
+    r704 = load("exp704_section_stratified_peeled_stem_antisymmetry.json")
+    r705 = load("exp705_currier_ab_seam_matrix_diff_anatomy.json")
+    r706 = load("exp706_order_free_stem_set_vs_ordered_affix_information_test.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1329,6 +1332,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenZeroOneHTwoThreeR}}{{{r701['summary']['h2_vs_h3_pmi_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSevenZeroTwoSelV}}{{{r702['summary']['sel_zl_vocab_V']}}}",
         f"\\newcommand{{\\ExpSevenZeroThreeAntiPct}}{{{r703['partB_inverse_stem_showdown']['profiles_5d'][0]['top50_antisym_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSevenZeroFourLatRat}}{{{r704['summary']['ratio_latin_over_ms408_stem_excess']:.1f}}}",
+        f"\\newcommand{{\\ExpSevenZeroFiveDeltaR}}{{{r705['summary']['delta_pmi_odd_even_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSevenZeroSixStemSh}}{{{r706['summary']['ms408_stem_share_pct']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

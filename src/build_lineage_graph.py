@@ -320,6 +320,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (698, 701, "derived_from", "Cross-scribe and cross-dialect post-fusion Seam grammar: CurA z=+5.11, CurB z=+18.73, CurA vs CurB PMI r=+0.566 (p=6.1e-12), H2 vs H3 r=+0.804, 4/5 scribes z>=2"),
     (699, 702, "derived_from", "Selective attested-only comma fusion: fusing only the 795 ZL-attested `,` lowers V (6372->6352) & hapax (69.0%->67.0%) while preserving Seam z=+20.34 and 5-Sec LOFO=87.70%"),
     (700, 703, "derived_from", "Stem-invariant stateful-affix cipher restores Fano (1.46) but 1-char affix is too weak for sdL1 (+1.48 vs +7.96); inverse peeled MS408 stems show only 5.0% antisymmetry vs Latin/Italian 32-42% and noise-floor QAP (vs PosCtrl r=+1.000 z=+17.5)"),
+    (703, 704, "derived_from", "Matched-N=2,000 5-section peeled-stem antisymmetry: all 5 MS408 sections average +0.87% above shuffle vs Latin +10.28% (11.8x gap)"),
+    (701, 705, "derived_from", "Currier A vs B seam PMI difference anatomy: 74.4% sign agreement (r=+0.586), with blind Odd->Even ΔPMI (B-A) replication r=+0.5472 (p=3.8e-9)"),
+    (703, 706, "synthesizes", "Blind Odd->Even stem-vs-affix order-bit decomposition: MS408 is the sole corpus where Affix order (+0.246b) beats Stem order (+0.160b, StemShare 39.4% vs natural languages 75.5-98.8% & Encrypted Latin +0.661b), while beating pure unordered bag (+0.038b)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

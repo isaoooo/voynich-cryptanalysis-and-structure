@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 221: 5-Section Matched-N Stem Antisymmetry (exp704), Currier A vs B Seam Diff Anatomy (exp705) &amp; Order-Free Stem vs Ordered Affix Bit Decomposition (exp706)">
+  <title>Figure 221: 5-Section Matched-N Stem Antisymmetry (exp704), Currier A vs B Seam Diff Anatomy (exp705) &amp; Order-Free Stem vs Ordered Affix Bit Decomposition (exp706)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 221 — 5-Sec Stem Asymmetry (exp704), Currier A/B Seam Diff (exp705) &amp; Stem vs Affix Order Bits (exp706)</text>
+  <text x="28" y="53" class="note">All 5 MS 408 sections show 11.8x weaker stem asymmetry than Latin; MS 408 is the ONLY corpus where Affix order (+0.246b) beats Stem order (+0.160b).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp704: Matched-N (2,000w) Excess Stem Antisymmetry</text>
+  <text x="132.0" y="116" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Latin Apicius</text>
+  <rect x="140.0" y="107" width="128.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="273.8" y="116" class="val" style="font-size:7.2px">+11.71% above shuffle</text>
+  <text x="132.0" y="137" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Latin Celsus</text>
+  <rect x="140.0" y="128" width="124.4" height="9" rx="2" fill="#2563eb"/>
+  <text x="269.4" y="137" class="val" style="font-size:7.2px">+11.31% above shuffle</text>
+  <text x="132.0" y="158" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Latin Macer</text>
+  <rect x="140.0" y="149" width="86.0" height="9" rx="2" fill="#0284c7"/>
+  <text x="231.0" y="158" class="val" style="font-size:7.2px">+7.82% above shuffle</text>
+  <text x="132.0" y="179" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">MS408 Herbal A</text>
+  <rect x="140.0" y="170" width="18.1" height="9" rx="2" fill="#dc2626"/>
+  <text x="163.2" y="179" class="val" style="font-size:7.2px">+1.65% above shuffle</text>
+  <text x="132.0" y="200" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">MS408 Herbal B</text>
+  <rect x="140.0" y="191" width="12.3" height="9" rx="2" fill="#dc2626"/>
+  <text x="157.3" y="200" class="val" style="font-size:7.2px">+1.12% above shuffle</text>
+  <text x="132.0" y="221" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">MS408 Balneo/S/P</text>
+  <rect x="140.0" y="212" width="9.6" height="9" rx="2" fill="#dc2626"/>
+  <text x="154.6" y="221" class="val" style="font-size:7.2px">+0.87% above shuffle</text>
+  <text x="40" y="254" class="val" style="font-size:7.4px;fill:#dc2626">5-Sec mean = +0.87% vs Latin +10.28% (11.9x gap)</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp705: Currier A vs B Seam PMI Difference Anatomy</text>
+  <text x="132.0" y="330" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">A vs B PMI r</text>
+  <rect x="140.0" y="321" width="79.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="224.0" y="330" class="val" style="font-size:7.2px">r=+0.5855 (129 cells)</text>
+  <text x="132.0" y="354" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Sign Agreement</text>
+  <rect x="140.0" y="345" width="100.5" height="10" rx="2" fill="#059669"/>
+  <text x="245.5" y="354" class="val" style="font-size:7.2px">74.4% same sign</text>
+  <text x="132.0" y="378" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">O-&gt;E ΔPMI (B-A)</text>
+  <rect x="140.0" y="369" width="73.9" height="10" rx="2" fill="#7c3aed"/>
+  <text x="218.9" y="378" class="val" style="font-size:7.2px">r=+0.5472 (p=3.8e-09)</text>
+  <text x="132.0" y="402" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">No qo/edy A vs B</text>
+  <rect x="140.0" y="393" width="71.0" height="10" rx="2" fill="#d97706"/>
+  <text x="216.0" y="402" class="val" style="font-size:7.2px">r=+0.5258 (still shifts)</text>
+  <text x="40" y="446" class="axis" style="font-size:7.2px;fill:#334155">Top B&gt;A: ly-&gt;ch (+1.33), al-&gt;ch (+1.25), aiin-&gt;y (+1.18)</text>
+  <text x="40" y="462" class="axis" style="font-size:7.2px;fill:#334155">Top A&gt;B: aiin-&gt;qot (-2.24), in-&gt;qo (-1.69), in-&gt;qok (-1.48)</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp706: Blind Odd-&gt;Even Stem vs Affix Order (bits/word)</text>
+  <text x="482" y="106" class="axis" style="font-size:7.1px;fill:#64748b">Bar = Stem Share % of Order Info (Blue = Natural Lang 75-99%, Red = MS408 36-41%):</text>
+  <text x="598.0" y="132" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 All</text>
+  <rect x="606.0" y="122" width="45.3" height="11" rx="2" fill="#dc2626"/>
+  <text x="656.3" y="132" class="val" style="font-size:6.9px">39.4% | St=+0.16b Af=+0.25b</text>
+  <text x="598.0" y="161" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 CurA</text>
+  <rect x="606.0" y="151" width="46.8" height="11" rx="2" fill="#dc2626"/>
+  <text x="657.8" y="161" class="val" style="font-size:6.9px">40.7% | St=+0.12b Af=+0.17b</text>
+  <text x="598.0" y="190" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 CurB</text>
+  <rect x="606.0" y="180" width="41.6" height="11" rx="2" fill="#dc2626"/>
+  <text x="652.6" y="190" class="val" style="font-size:6.9px">36.2% | St=+0.17b Af=+0.30b</text>
+  <text x="598.0" y="219" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin Macer</text>
+  <rect x="606.0" y="209" width="90.7" height="11" rx="2" fill="#2563eb"/>
+  <text x="701.7" y="219" class="val" style="font-size:6.9px">78.9% | St=+0.93b Af=+0.25b</text>
+  <text x="598.0" y="248" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin Apicius</text>
+  <rect x="606.0" y="238" width="87.9" height="11" rx="2" fill="#2563eb"/>
+  <text x="698.9" y="248" class="val" style="font-size:6.9px">76.4% | St=+0.66b Af=+0.20b</text>
+  <text x="598.0" y="277" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin Celsus</text>
+  <rect x="606.0" y="267" width="102.3" height="11" rx="2" fill="#2563eb"/>
+  <text x="713.4" y="277" class="val" style="font-size:6.9px">89.0% | St=+0.93b Af=+0.11b</text>
+  <text x="598.0" y="306" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Italian Dante</text>
+  <rect x="606.0" y="296" width="86.8" height="11" rx="2" fill="#2563eb"/>
+  <text x="697.8" y="306" class="val" style="font-size:6.9px">75.5% | St=+0.68b Af=+0.22b</text>
+  <text x="598.0" y="335" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Pinyin Bencao</text>
+  <rect x="606.0" y="325" width="113.6" height="11" rx="2" fill="#2563eb"/>
+  <text x="724.6" y="335" class="val" style="font-size:6.9px">98.8% | St=+0.40b Af=+0.00b</text>
+  <text x="598.0" y="364" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">PosCtrl Cipher</text>
+  <rect x="606.0" y="354" width="55.7" height="11" rx="2" fill="#059669"/>
+  <text x="666.7" y="364" class="val" style="font-size:6.9px">48.4% | St=+0.66b Af=+0.70b</text>
+  <text x="598.0" y="393" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">NegCtrl Bag</text>
+  <rect x="606.0" y="383" width="19.9" height="11" rx="2" fill="#64748b"/>
+  <text x="630.9" y="393" class="val" style="font-size:6.9px">17.3% | St=+0.04b Af=+0.18b</text>
+  <line x1="480" y1="422" x2="882" y2="422" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="440" class="axis" style="font-size:7.2px;fill:#dc2626">• MS408 stems carry only +0.160b (4-6x below Latin/Italian/CipherLatin +0.66..+0.93b).</text>
+  <text x="482" y="456" class="axis" style="font-size:7.2px;fill:#334155">• Yet MS408 stems beat pure random bag (+0.038b), while Affix (+0.246b) &gt; Stem (+0.160b).</text>
+  <text x="482" y="471" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 706 experiments.</text>
+  <text x="28" y="498" class="note">v15.101.0 (Exp704-706): 5/5 MS408 sections lack Latin stem asymmetry; CurA/B seam shift replicates blind; MS408 is affix-ordered (+0.246b &gt; stem +0.160b).</text>
+</svg>

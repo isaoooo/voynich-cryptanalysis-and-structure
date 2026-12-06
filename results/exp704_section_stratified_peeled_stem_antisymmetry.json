@@ -1,0 +1,134 @@
+{
+  "experiment": "Exp704_Section_Stratified_Peeled_Stem_Antisymmetry",
+  "ms408_peeled_stems_by_section": {
+    "Herbal_A": {
+      "n_tokens": 6237,
+      "full_antisym_pct": 10.49,
+      "matched_target_n": 2000,
+      "matched_mean_pct": 19.14,
+      "matched_sd_pct": 1.14,
+      "shuf_mean_pct": 17.49,
+      "excess_above_shuffle_pct": 1.65
+    },
+    "Herbal_B": {
+      "n_tokens": 2566,
+      "full_antisym_pct": 13.74,
+      "matched_target_n": 2000,
+      "matched_mean_pct": 15.33,
+      "matched_sd_pct": 0.5,
+      "shuf_mean_pct": 14.21,
+      "excess_above_shuffle_pct": 1.12
+    },
+    "Balneo": {
+      "n_tokens": 5604,
+      "full_antisym_pct": 8.0,
+      "matched_target_n": 2000,
+      "matched_mean_pct": 12.46,
+      "matched_sd_pct": 0.79,
+      "shuf_mean_pct": 11.68,
+      "excess_above_shuffle_pct": 0.78
+    },
+    "Pharma": {
+      "n_tokens": 1828,
+      "full_antisym_pct": 13.79,
+      "matched_target_n": 1828,
+      "matched_mean_pct": 13.92,
+      "matched_sd_pct": 0.11,
+      "shuf_mean_pct": 13.63,
+      "excess_above_shuffle_pct": 0.29
+    },
+    "Stars": {
+      "n_tokens": 10024,
+      "full_antisym_pct": 6.75,
+      "matched_target_n": 2000,
+      "matched_mean_pct": 14.58,
+      "matched_sd_pct": 0.8,
+      "shuf_mean_pct": 14.08,
+      "excess_above_shuffle_pct": 0.49
+    }
+  },
+  "ms408_raw_words_by_section": {
+    "Herbal_A": {
+      "n_tokens": 6237,
+      "full_antisym_pct": 23.15,
+      "matched_target_n": 2000,
+      "matched_mean_pct": 32.5,
+      "matched_sd_pct": 2.01,
+      "shuf_mean_pct": 32.83,
+      "excess_above_shuffle_pct": -0.33
+    },
+    "Herbal_B": {
+      "n_tokens": 2566,
+      "full_antisym_pct": 34.92,
+      "matched_target_n": 2000,
+      "matched_mean_pct": 37.29,
+      "matched_sd_pct": 1.22,
+      "shuf_mean_pct": 38.77,
+      "excess_above_shuffle_pct": -1.47
+    },
+    "Balneo": {
+      "n_tokens": 5604,
+      "full_antisym_pct": 22.27,
+      "matched_target_n": 2000,
+      "matched_mean_pct": 29.73,
+      "matched_sd_pct": 1.63,
+      "shuf_mean_pct": 30.31,
+      "excess_above_shuffle_pct": -0.58
+    },
+    "Pharma": {
+      "n_tokens": 1828,
+      "full_antisym_pct": 37.71,
+      "matched_target_n": 1828,
+      "matched_mean_pct": 37.67,
+      "matched_sd_pct": 0.12,
+      "shuf_mean_pct": 35.35,
+      "excess_above_shuffle_pct": 2.33
+    },
+    "Stars": {
+      "n_tokens": 10024,
+      "full_antisym_pct": 23.98,
+      "matched_target_n": 2000,
+      "matched_mean_pct": 37.06,
+      "matched_sd_pct": 2.23,
+      "shuf_mean_pct": 39.31,
+      "excess_above_shuffle_pct": -2.25
+    }
+  },
+  "latin_baselines_matched_n": {
+    "Latin_Macer": {
+      "n_tokens": 13964,
+      "full_antisym_pct": 43.26,
+      "matched_target_n": 2000,
+      "matched_mean_pct": 46.41,
+      "matched_sd_pct": 1.57,
+      "shuf_mean_pct": 38.58,
+      "excess_above_shuffle_pct": 7.82
+    },
+    "Latin_Apicius": {
+      "n_tokens": 3312,
+      "full_antisym_pct": 36.33,
+      "matched_target_n": 2000,
+      "matched_mean_pct": 38.42,
+      "matched_sd_pct": 1.59,
+      "shuf_mean_pct": 26.71,
+      "excess_above_shuffle_pct": 11.71
+    },
+    "Latin_Celsus": {
+      "n_tokens": 120000,
+      "full_antisym_pct": 31.21,
+      "matched_target_n": 2000,
+      "matched_mean_pct": 47.07,
+      "matched_sd_pct": 1.77,
+      "shuf_mean_pct": 35.76,
+      "excess_above_shuffle_pct": 11.31
+    }
+  },
+  "summary": {
+    "ms408_5sec_mean_stem_excess_pct": 0.87,
+    "ms408_5sec_max_stem_excess_pct": 1.65,
+    "ms408_5sec_min_stem_excess_pct": 0.29,
+    "latin_3corp_mean_excess_pct": 10.28,
+    "ratio_latin_over_ms408_stem_excess": 11.87
+  },
+  "historical_plaintext_words_claimed": 0
+}

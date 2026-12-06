@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 703,
-  "n_edges": 1028,
+  "n_nodes": 706,
+  "n_edges": 1031,
   "status_counts": {
     "refuted": 40,
-    "supported": 570,
+    "supported": 573,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 836,
+    "derived_from": 838,
     "refutes": 15,
-    "synthesizes": 144,
+    "synthesizes": 145,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -23673,7 +23673,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp705",
+          "exp_num": 705,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp702",
@@ -23718,6 +23724,86 @@
           "exp_id": "Exp700",
           "exp_num": 700,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp704",
+          "exp_num": 704,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp706",
+          "exp_num": 706,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp704",
+      "exp_num": 704,
+      "title": "Exp704_Section_Stratified_Peeled_Stem_Antisymmetry",
+      "headline": "Exp704 (Solid 1): Is MS 408's Ultra-Low Peeled-Stem Word-Order Antisymmetry (5.0%) Uniform Across All 5 Sections Under Equal-N Subsampling?",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 221",
+      "script": "src/exp704_section_stratified_peeled_stem_antisymmetry.py",
+      "parents": [
+        {
+          "exp_id": "Exp703",
+          "exp_num": 703,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp705",
+      "exp_num": 705,
+      "title": "Exp705_Currier_AB_Seam_Matrix_Diff_Anatomy",
+      "headline": "Exp705 (Solid 2): What Exact (Suf_i, Pref_{i+1}) Seam Rules Differ Between Currier A and B? ===========================================================================================",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 221",
+      "script": "src/exp705_currier_ab_seam_matrix_diff_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp701",
+          "exp_num": 701,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp706",
+      "exp_num": 706,
+      "title": "Exp706_OrderFree_StemSet_vs_Ordered_Affix_Information_Test",
+      "headline": "Exp706 (Core Decipherment/Origin Bet) Order-Free Root Set vs. Ordered Affix Grammar — Blind Bit-Level Decomposition of MS 408 vs.",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 221",
+      "script": "src/exp706_order_free_stem_set_vs_ordered_affix_information_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp703",
+          "exp_num": 703,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -32974,6 +33060,33 @@
       "target_num": 703,
       "relation": "derived_from",
       "note": "Stem-invariant stateful-affix cipher restores Fano (1.46) but 1-char affix is too weak for sdL1 (+1.48 vs +7.96); inverse peeled MS408 stems show only 5.0% antisymmetry vs Latin/Italian 32-42% and noise-floor QAP (vs PosCtrl r=+1.000 z=+17.5)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp701",
+      "target": "Exp705",
+      "source_num": 701,
+      "target_num": 705,
+      "relation": "derived_from",
+      "note": "Currier A vs B seam PMI difference anatomy: 74.4% sign agreement (r=+0.586), with blind Odd->Even ΔPMI (B-A) replication r=+0.5472 (p=3.8e-9)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp703",
+      "target": "Exp704",
+      "source_num": 703,
+      "target_num": 704,
+      "relation": "derived_from",
+      "note": "Matched-N=2,000 5-section peeled-stem antisymmetry: all 5 MS408 sections average +0.87% above shuffle vs Latin +10.28% (11.8x gap)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp703",
+      "target": "Exp706",
+      "source_num": 703,
+      "target_num": 706,
+      "relation": "synthesizes",
+      "note": "Blind Odd->Even stem-vs-affix order-bit decomposition: MS408 is the sole corpus where Affix order (+0.246b) beats Stem order (+0.160b, StemShare 39.4% vs natural languages 75.5-98.8% & Encrypted Latin +0.661b), while beating pure unordered bag (+0.038b)",
       "evidence_source": "curated"
     }
   ]
