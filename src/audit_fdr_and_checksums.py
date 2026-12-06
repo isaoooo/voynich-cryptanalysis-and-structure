@@ -583,6 +583,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r632 = load("exp632_recto_olal_vs_verso_ey_same_stem_tradeoff_audit.json")
     r633 = load("exp633_currier_a_line0_w0_vs_w1end_paragraph_register_preview.json")
     r634 = load("exp634_full_manuscript_6label_by_4liquid_suffix_matrix.json")
+    r635 = load("exp635_shared_stems_recto_verso_switch_by_scribe_and_lineslot.json")
+    r636 = load("exp636_prose_2d_factorial_anatomy_4liquid_suffixes.json")
+    r637 = load("exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1680,6 +1683,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp633_currier_a_line0_w1end_b_reg_score_null_check", "null_result", float(r633["strict_ge3_lines_per_para"]["metrics"]["Exp630_B_reg_score"]["w1e"]["all_spearman_p"])),
         ("exp634_6label_by_4liquid_suffix_chi2", "positive_claim", float(r634["global_contingency"]["p_6x4_liquid_only"])),
         ("exp634_astro_lz_zodiac_vs_ls_stars_4liquid_chi2", "positive_claim", float(r634["dialect_controls"]["Astro_Lz_Zodiac_vs_Ls_Stars"]["chi2_4liq_p"])),
+        ("exp635_q20_scribe3_verso_shared_ey_surge_fisher", "positive_claim", float(r635["by_section_and_scribe"]["Q20_Recipes_Scribe3"]["verso"]["counts"]["shared_ey"]["fisher_p"])),
+        ("exp635_balneo_scribe2_vs_q20_scribe3_26stem_spearman", "positive_claim", float(r635["cross_scribe_26stem_verso_ey_replication"]["balneo_S2_vs_q20_S3_spearman_p"])),
+        ("exp636_currier_a_same_stem_ar_vs_or_pos_wilcoxon", "positive_claim", float(r636["Currier_A_prose"]["same_stem_minimal_pairs"]["ar_vs_or_vowel_a_vs_o_on_r"]["pos_wilcoxon_p"])),
+        ("exp636_currier_b_odd_even_20cell_4liquid_spearman", "positive_claim", float(r636["Currier_B_prose"]["blind_odd_even_20cell_profile"]["spearman_p"])),
+        ("exp637_same_folio_astro_Ls_stars_vs_rings_or_fisher", "positive_claim", float(r637["key_comparisons"]["All_Ls_Stars_vs_SameFolio_Rings"]["suffix_or_all_tokens_p"])),
+        ("exp637_hand4_astro_rings_vs_zodiac_rings_4liquid_null_check", "null_result", float(r637["key_comparisons"]["H4_Astro_Rings_vs_H4_Zodiac_Rings"]["chi2_4liq_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

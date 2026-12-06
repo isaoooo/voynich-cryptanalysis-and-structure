@@ -1,0 +1,250 @@
+{
+  "experiment": "Exp636: Prose 2D Factorial Anatomy (`V:a/V:o` × `-l/-r`) of the 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`)",
+  "Currier_B_prose": {
+    "n_liquid_tokens": 4552,
+    "profiles": {
+      "-al": {
+        "n": 1159,
+        "mean_pos": 0.5341,
+        "w0_pct": 7.59,
+        "wlast_pct": 11.04,
+        "next_qo_pct": 8.44,
+        "next_in_pct": 14.16,
+        "prev_edy_pct": 20.54
+      },
+      "-ol": {
+        "n": 1207,
+        "mean_pos": 0.4154,
+        "w0_pct": 16.65,
+        "wlast_pct": 6.3,
+        "next_qo_pct": 13.0,
+        "next_in_pct": 13.79,
+        "prev_edy_pct": 20.48
+      },
+      "-ar": {
+        "n": 1562,
+        "mean_pos": 0.4949,
+        "w0_pct": 13.25,
+        "wlast_pct": 5.7,
+        "next_qo_pct": 6.38,
+        "next_in_pct": 15.14,
+        "prev_edy_pct": 16.01
+      },
+      "-or": {
+        "n": 624,
+        "mean_pos": 0.4555,
+        "w0_pct": 19.87,
+        "wlast_pct": 9.78,
+        "next_qo_pct": 6.39,
+        "next_in_pct": 17.41,
+        "prev_edy_pct": 16.4
+      }
+    },
+    "factorial_all_tokens_pos": {
+      "Va_mean_pos": 0.5116,
+      "Vo_mean_pos": 0.4291,
+      "Va_minus_Vo": 0.0825,
+      "Va_vs_Vo_mwu_p": 8.713e-18,
+      "L_mean_pos": 0.4735,
+      "R_mean_pos": 0.4837,
+      "L_minus_R": -0.0101,
+      "L_vs_R_mwu_p": 0.268
+    },
+    "same_stem_minimal_pairs": {
+      "al_vs_ol_vowel_a_vs_o_on_l": {
+        "n_shared_stems": 20,
+        "pos_diff_s1_minus_s2": 0.0642,
+        "pos_n_positive": 14,
+        "pos_wilcoxon_p": 0.07585,
+        "next_qo_diff_pp": -3.54,
+        "next_qo_wilcoxon_p": 0.06263,
+        "next_in_diff_pp": 3.76,
+        "next_in_wilcoxon_p": 0.211
+      },
+      "ar_vs_or_vowel_a_vs_o_on_r": {
+        "n_shared_stems": 19,
+        "pos_diff_s1_minus_s2": 0.0027,
+        "pos_n_positive": 11,
+        "pos_wilcoxon_p": 0.49,
+        "next_qo_diff_pp": -1.38,
+        "next_qo_wilcoxon_p": 0.7006,
+        "next_in_diff_pp": 0.81,
+        "next_in_wilcoxon_p": 0.2659
+      },
+      "al_vs_ar_coda_l_vs_r_on_a": {
+        "n_shared_stems": 29,
+        "pos_diff_s1_minus_s2": 0.016,
+        "pos_n_positive": 15,
+        "pos_wilcoxon_p": 0.848,
+        "next_qo_diff_pp": 2.06,
+        "next_qo_wilcoxon_p": 0.4688,
+        "next_in_diff_pp": -2.3,
+        "next_in_wilcoxon_p": 0.6751
+      },
+      "ol_vs_or_coda_l_vs_r_on_o": {
+        "n_shared_stems": 23,
+        "pos_diff_s1_minus_s2": -0.047,
+        "pos_n_positive": 10,
+        "pos_wilcoxon_p": 0.2595,
+        "next_qo_diff_pp": 7.3,
+        "next_qo_wilcoxon_p": 0.005673,
+        "next_in_diff_pp": -3.67,
+        "next_in_wilcoxon_p": 0.2626
+      }
+    },
+    "blind_odd_even_20cell_profile": {
+      "spearman_r": 0.9263,
+      "spearman_p": 4.644e-09
+    }
+  },
+  "Currier_A_prose": {
+    "n_liquid_tokens": 3359,
+    "profiles": {
+      "-al": {
+        "n": 388,
+        "mean_pos": 0.5848,
+        "w0_pct": 6.19,
+        "wlast_pct": 19.07,
+        "next_qo_pct": 9.24,
+        "next_in_pct": 9.87,
+        "prev_edy_pct": 0.55
+      },
+      "-ol": {
+        "n": 1475,
+        "mean_pos": 0.4372,
+        "w0_pct": 13.42,
+        "wlast_pct": 4.07,
+        "next_qo_pct": 7.42,
+        "next_in_pct": 17.74,
+        "prev_edy_pct": 0.16
+      },
+      "-ar": {
+        "n": 471,
+        "mean_pos": 0.5171,
+        "w0_pct": 15.92,
+        "wlast_pct": 14.86,
+        "next_qo_pct": 5.49,
+        "next_in_pct": 13.72,
+        "prev_edy_pct": 0.25
+      },
+      "-or": {
+        "n": 1025,
+        "mean_pos": 0.364,
+        "w0_pct": 24.59,
+        "wlast_pct": 3.8,
+        "next_qo_pct": 5.17,
+        "next_in_pct": 14.3,
+        "prev_edy_pct": 0.13
+      }
+    },
+    "factorial_all_tokens_pos": {
+      "Va_mean_pos": 0.5477,
+      "Vo_mean_pos": 0.4072,
+      "Va_minus_Vo": 0.1404,
+      "Va_vs_Vo_mwu_p": 5.887e-27,
+      "L_mean_pos": 0.468,
+      "R_mean_pos": 0.4122,
+      "L_minus_R": 0.0558,
+      "L_vs_R_mwu_p": 8.186e-08
+    },
+    "same_stem_minimal_pairs": {
+      "al_vs_ol_vowel_a_vs_o_on_l": {
+        "n_shared_stems": 11,
+        "pos_diff_s1_minus_s2": 0.1329,
+        "pos_n_positive": 9,
+        "pos_wilcoxon_p": 0.03223,
+        "next_qo_diff_pp": 3.59,
+        "next_qo_wilcoxon_p": 0.375,
+        "next_in_diff_pp": -8.81,
+        "next_in_wilcoxon_p": 0.01367
+      },
+      "ar_vs_or_vowel_a_vs_o_on_r": {
+        "n_shared_stems": 13,
+        "pos_diff_s1_minus_s2": 0.1346,
+        "pos_n_positive": 13,
+        "pos_wilcoxon_p": 0.0002441,
+        "next_qo_diff_pp": -2.84,
+        "next_qo_wilcoxon_p": 0.4766,
+        "next_in_diff_pp": 0.28,
+        "next_in_wilcoxon_p": 0.6848
+      },
+      "al_vs_ar_coda_l_vs_r_on_a": {
+        "n_shared_stems": 12,
+        "pos_diff_s1_minus_s2": 0.0729,
+        "pos_n_positive": 8,
+        "pos_wilcoxon_p": 0.1099,
+        "next_qo_diff_pp": 3.53,
+        "next_qo_wilcoxon_p": 0.2344,
+        "next_in_diff_pp": -3.23,
+        "next_in_wilcoxon_p": 0.7646
+      },
+      "ol_vs_or_coda_l_vs_r_on_o": {
+        "n_shared_stems": 31,
+        "pos_diff_s1_minus_s2": 0.0901,
+        "pos_n_positive": 26,
+        "pos_wilcoxon_p": 3.57e-05,
+        "next_qo_diff_pp": 1.58,
+        "next_qo_wilcoxon_p": 0.4237,
+        "next_in_diff_pp": 2.11,
+        "next_in_wilcoxon_p": 0.1124
+      }
+    },
+    "blind_odd_even_20cell_profile": {
+      "spearman_r": 0.6271,
+      "spearman_p": 0.003085
+    }
+  },
+  "section_x_4liquid_matrix": {
+    "all_5sections_chi2": 1254.929,
+    "all_5sections_p": 2.557e-261,
+    "within_CurrierB_3sections_chi2": 157.42,
+    "within_CurrierB_3sections_p": 2.083e-31,
+    "per_section": {
+      "H_A": {
+        "n_liquid": 2286,
+        "pct_within_liquid": {
+          "-al": 8.84,
+          "-ol": 43.79,
+          "-ar": 12.9,
+          "-or": 34.47
+        }
+      },
+      "P_A": {
+        "n_liquid": 760,
+        "pct_within_liquid": {
+          "-al": 9.61,
+          "-ol": 54.34,
+          "-ar": 10.13,
+          "-or": 25.92
+        }
+      },
+      "H_B": {
+        "n_liquid": 625,
+        "pct_within_liquid": {
+          "-al": 22.24,
+          "-ol": 18.72,
+          "-ar": 45.92,
+          "-or": 13.12
+        }
+      },
+      "B_B": {
+        "n_liquid": 1296,
+        "pct_within_liquid": {
+          "-al": 28.16,
+          "-ol": 36.96,
+          "-ar": 22.38,
+          "-or": 12.5
+        }
+      },
+      "S_B": {
+        "n_liquid": 2083,
+        "pct_within_liquid": {
+          "-al": 25.88,
+          "-ol": 24.05,
+          "-ar": 35.91,
+          "-or": 14.16
+        }
+      }
+    }
+  }
+}

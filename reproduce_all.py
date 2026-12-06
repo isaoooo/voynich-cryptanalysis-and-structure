@@ -650,6 +650,9 @@ from exp631_balneo_tubes_Lt_vs_nymphs_Ln_same_page_olal_and_stem_switch_audit im
 from exp632_recto_olal_vs_verso_ey_same_stem_tradeoff_audit import run_exp632
 from exp633_currier_a_line0_w0_vs_w1end_paragraph_register_preview import run_exp633
 from exp634_full_manuscript_6label_by_4liquid_suffix_matrix import run_exp634
+from exp635_shared_stems_recto_verso_switch_by_scribe_and_lineslot import run_exp635
+from exp636_prose_2d_factorial_anatomy_4liquid_suffixes import run_exp636
+from exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit import run_exp637
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -659,7 +662,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.77.0 — 634 Experiments, 197 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.78.0 — 637 Experiments, 198 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1311,6 +1314,9 @@ def main():
     r632 = run_exp632()
     r633 = run_exp633()
     r634 = run_exp634()
+    r635 = run_exp635()
+    r636 = run_exp636()
+    r637 = run_exp637()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2150,6 +2156,9 @@ def main():
             "exp632_verso_shared_stem_ey_pp": r632["verso_Q1_to_Q5"]["breakdown"]["shared_stem_ey"]["Q5_minus_Q1_pp"],
             "exp633_currier_a_w1end_comp_r": r633["strict_ge3_lines_per_para"]["metrics"]["A_composite_bench_qo_minus_liqnas"]["w1e"]["all_spearman_r"],
             "exp634_6label_4liquid_cramers_v": r634["global_contingency"]["cramers_v_6x4"],
+            "exp635_balneo_q20_26stem_r": r635["cross_scribe_26stem_verso_ey_replication"]["balneo_S2_vs_q20_S3_spearman_r"],
+            "exp636_curB_odd_even_4liq_r": r636["Currier_B_prose"]["blind_odd_even_20cell_profile"]["spearman_r"],
+            "exp637_same_folio_Ls_vs_ring_or_or": r637["key_comparisons"]["All_Ls_Stars_vs_SameFolio_Rings"]["suffix_or_all_tokens_or"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

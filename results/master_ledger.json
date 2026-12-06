@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 634,
+  "n_experiments_indexed": 637,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_6Label_4Liquid_2D_Classifier_V_a_vs_V_o_and_l_vs_r_In_Prose",
-      "title_ja": "疑問1：【物理アンカー直結】Exp634で全6種の図版ラベル×4名詞語尾（`-al/-ol/-ar/-or`）に巨大な2次元分類構造（`chi2=60.14, p=2.4e-7, V=0.309, perm p=0.001`：**`Lz`黄道85% `V:a` vs `Lf`植物64% `V:o`、`Lt`配管86% `-l` vs `Ls`星63% `-r`**、同天体域`Lz vs Ls p=3.9e-4`、19組の横断最小対語幹`ot-/ok-/op-`）が確定した！ では **本文（Currier-B / A）に出現する `-al/-ol/-ar/-or` の4語尾も同じ2次元軸（`V:a/V:o` × `-l/-r`）で、行内位置・隣接語・章別トピックを綺麗に分割するのか**？（W3）",
-      "why_new_ja": "物理図版ラベル側で見つかった2次元分類（`V:a/V:o` × `-l/-r`）が本文中の名詞句文法とそのまま繋がっていれば、4語尾の意味・機能区分をラベルから本文全体へ直接橋渡しできる。"
+      "id": "Q1_6x4_Physical_Object_Liquid_Suffix_vs_Historical_Latin_Italian_Gender_Case_Endings",
+      "title_ja": "疑問1：【外部言語対決・W3】Exp634/636/637で4つの流音名詞語尾（`-al/-ol/-ar/-or`）が **物理図版ラベルでは純粋な対象分類（Hand-4同頁対照で星`Ls`は`-or` 12.8倍/`-r` 7.9倍、黄道`Lz`は`V:a` 3.3倍、水管`Lt`は`-l` 86%、植物`Lf`は`V:o` 64%）、本文でも同一語幹上で厳密な2D位置・文法差（CurA `13/13 ar>or`, `26/31 ol>or`, CurB `O->E r=+0.926`）** を持つことが確定した！ では **実際の15世紀ラテン語・古イタリア語・中高ドイツ語の4名詞格／性語尾（例：`-a/-o/-e/-i`, `-us/-a/-um/-is`）** で同じ「2×2位置差×次語接続×ラベル対本文の語尾切替」が再現できるのか、それとも人工的2D分類符号なのか？（W3）",
+      "why_new_ja": "4流音語尾の2D構造（`a/o` × `l/r`）が自然言語の屈折体系（格・性・数）の写像なのか、それとも2次元属性コード（Wilkins/Llull型分類子）なのかを外部コーパスとの直接定量対決で切り分けられる。"
     },
     {
-      "id": "Q2_Astro_Lz_vs_Ls_Same_Domain_Liquid_Split_and_Zodiac_Solstice_Link",
-      "title_ja": "疑問2：Exp634の同一天体ドメイン対決で、同じ占星・天文図版なのに **星ラベル`Ls`が黄道ニンフ`Lz`より`-or`を11倍（`9.52% vs 0.87%, p=1.6e-4`）・`-ol`を4倍（`9.52% vs 2.33%, p=0.0053`）多く持つ** ことが判明した。これは天体章の筆写者・ページ差（Hand 4内部）によるものか、それとも **同一フォリオ内の星とニンフ／円環でも厳密に成立する対象カテゴリ差** なのか？（W3）",
-      "why_new_ja": "同一ページ・同一書記（Hand 4）内で星(`Ls`)と黄道ニンフ(`Lz`)・円環(`@RC`)の4語尾分布を突き合わせれば、筆写者交絡を100%排した純粋な天体対象分類子が確定できる。"
+      "id": "Q2_Zodiac_Pre_vs_Post_Solstice_R_to_L_Liquid_Shift_Audit",
+      "title_ja": "疑問2：Exp637で黄道ニンフラベル`Lz`は夏至の前後とも`V:a`優勢（`92.7%`・`75.0%`）を保ちつつ、**夏至前で`-r`優勢（`58.5%`）→夏至後で`-l`優勢（`68.8%`, `p=0.033`）へ切り替わる** 兆候が出た。この12ヶ月を通じた`-r -> -l`シフトは、Exp577/583の夏至`-edy`・`V:e`アンカーや黄道円環`@RC`とも連動しているのか？（W3）",
+      "why_new_ja": "もし`-r -> -l`が黄道12ヶ月の季節軸とも連動していれば、物理分類（星`-r` vs 水管`-l`）と季節軸（夏至前`-r` vs 夏至後`-l`）が1つの属性対（例：乾/湿・熱/冷）へ統合される可能性がある。"
     },
     {
-      "id": "Q3_Why_26_Shared_Stems_Flip_olal_on_Recto_vs_ey_on_Verso_By_Section",
-      "title_ja": "疑問3：Exp632で26個の共有語幹（`ch/sh/che/she/ok/ot`等）が裏面`-ey`急増の`71.1%`・`-edy`減の`74.1%`を担い、同一語幹比`ey/(ey+ol/al)`が裏面`+12.5pp (p=0.019)` vs 表面`-5.3pp`へ反転することが確定した。この **26共有語幹の表裏反転は Q20 と Balneo の両章で独立に成立するのか**、また段落内のどの行位置で最も強く切り替わるのか？（W4）",
-      "why_new_ja": "表裏の語尾切替が章や書記（Scribe 2 Balneo vs Scribe 3 Q20）を跨いで共通するなら、物理的な表裏レイアウトと語彙レジスタ制御の普遍機構が特定できる。"
+      "id": "Q3_Why_HerbalB_Recto_Flips_Minus41pp_Shared_Stem_ey_Share",
+      "title_ja": "疑問3：Exp635で26共有語幹の裏ページ`-ey`急増がScribe 2（Balneo）とScribe 3（Q20）で独立再現（`r=+0.470, p=0.016`）し行内部に集中する一方、**Herbal-B表ページでは共有語幹`-ol/al`が`+4.80pp (p=0.0049)`急増して`ey`比率が`-41.3pp (p=0.014)`反転する** 強い信号が出た。Currier-B全頁の表裏反転を駆動する最小の語幹・書記・レイアウト条件は何か？（W4）",
+      "why_new_ja": "Scribe 2/3を跨ぐ共通機構とHerbal-B特有の表ページ反転を統合すれば、写本全体の表裏ページ構成ルールが完成する。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625が示した通り、内部統計や上位15語QAPのみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月夏至アンカー（Exp583/589）・物理ラベル全6類の`Comm B`アンカー（Exp628）・全6種図版ラベル×4名詞語尾の2D分類マトリクス（Exp631/634）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Hand-4同頁統制を突破した天体星`Ls`（`-or` 12.8倍）vs 黄道`Lz`（`V:a` 3.3倍）vs 水管`Lt`（`-al` 3.7倍）vs 植物`Lf`（`-or/-ol`）の4流音語尾2D物理アンカー（Exp631/634/637）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -18095,6 +18095,95 @@
           "role": "positive_claim",
           "raw_p": 0.0003863,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 635,
+      "exp_id": "Exp635",
+      "script": "src/exp635_shared_stems_recto_verso_switch_by_scribe_and_lineslot.py",
+      "result_json": "results/exp635_shared_stems_recto_verso_switch_by_scribe_and_lineslot.json",
+      "figure": "Fig. 198",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp635: Section/Scribe (Balneo S2 vs Q20 S3) & Line-Slot Dissection of the 26 Shared Stems' Recto ol/al vs Verso ey Switch",
+      "headline": "Exp635: Section/Scribe (Balneo Scribe-2 vs Q20 Scribe-3) & Line-Slot (`W_0` vs Interior vs `W_last`) Dissection of the 26 Shared Stems' Recto `ol/al` vs Verso `ey` Switch!",
+      "fdr_tests": [
+        {
+          "test_id": "exp635_q20_scribe3_verso_shared_ey_surge_fisher",
+          "role": "positive_claim",
+          "raw_p": 8.945e-08,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp635_balneo_scribe2_vs_q20_scribe3_26stem_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.01553,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 636,
+      "exp_id": "Exp636",
+      "script": "src/exp636_prose_2d_factorial_anatomy_4liquid_suffixes.py",
+      "result_json": "results/exp636_prose_2d_factorial_anatomy_4liquid_suffixes.json",
+      "figure": "Fig. 198",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp636: Prose 2D Factorial Anatomy (`V:a/V:o` × `-l/-r`) of the 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`)",
+      "headline": "Exp636: Prose 2D Factorial Anatomy (`V:a/V:o` × `-l/-r`) of the 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`) — Bridging Exp634's Physical-Label 2D Classifier Directly Into Body Prose!",
+      "fdr_tests": [
+        {
+          "test_id": "exp636_currier_a_same_stem_ar_vs_or_pos_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.0002441,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp636_currier_b_odd_even_20cell_4liquid_spearman",
+          "role": "positive_claim",
+          "raw_p": 4.644e-09,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 637,
+      "exp_id": "Exp637",
+      "script": "src/exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit.py",
+      "result_json": "results/exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit.json",
+      "figure": "Fig. 198",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Exp637 (勝負手): Single-Scribe (Hand 4) Celestial Domain — Stars (Ls) vs Zodiac Nymphs (Lz) vs Circular Rings (@RC) on 4 Liquid Suffixes",
+      "headline": "Exp637 (Physical-Anchor Confrontation / 勝負手 — W3) Single-Scribe (Hand 4) Celestial Domain Confrontation — Astro Stars (`Ls`) vs Zodiac Nymphs (`Lz`)",
+      "fdr_tests": [
+        {
+          "test_id": "exp637_same_folio_astro_Ls_stars_vs_rings_or_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.004836,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp637_hand4_astro_rings_vs_zodiac_rings_4liquid_null_check",
+          "role": "null_result",
+          "raw_p": 0.1231,
+          "survives_fdr_005": false
         }
       ]
     }

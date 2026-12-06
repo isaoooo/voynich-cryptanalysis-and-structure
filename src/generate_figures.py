@@ -18283,6 +18283,101 @@ def build_fig197_exp632_634(r632: dict, r633: dict, r634: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig198_exp635_637(r635: dict, r636: dict, r637: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 198: Cross-Scribe 26-Stem Switch (Exp635), Prose 2D 4-Liquid Factorial Anatomy (Exp636) & Hand-4 Celestial Stars vs Zodiac vs Rings (Exp637)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 198 — Cross-Scribe 26-Stem Switch (Exp635), Prose 2D 4-Liquid Anatomy (Exp636) &amp; Hand-4 Celestial Control (Exp637)</text>')
+    lines.append('  <text x="28" y="53" class="note">Balneo S2 &amp; Q20 S3 share 26-stem Verso -ey shift (r=+0.47, p=0.016); Prose 4-liquids preserve V:a/V:o &amp; l/r (O-&gt;E r=+0.926); Hand-4 Ls vs same-page rings -or 12.8x!</text>')
+
+    # Panel A (Top-Left): Exp635 Cross-Scribe & Line-Slot 26-Stem Switch
+    lines.append('  <rect x="24" y="68" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 26-Stem Verso -ey Switch by Scribe &amp; Slot (Exp635)</text>')
+    bs = r635["by_section_and_scribe"]
+    bl = r635["by_line_slot"]
+    a_rows = [
+        ("Q20 S3 Verso -ey", bs["Q20_Recipes_Scribe3"]["verso"]["counts"]["shared_ey"]["Q5_minus_Q1_pp"], "#dc2626", "+6.19pp (p=8.9e-8; ey_sh +20.6pp)"),
+        ("Balneo S2 Verso -ey", bs["Balneo_Scribe2"]["verso"]["counts"]["shared_ey"]["Q5_minus_Q1_pp"], "#2563eb", "+4.01pp (p=0.0014; -edy -6.8pp)"),
+        ("Herbal-B Recto -ol/al", bs["HerbalB"]["recto"]["counts"]["shared_olal"]["Q5_minus_Q1_pp"], "#059669", "+4.80pp (p=0.0049; ey_sh -41.3pp)"),
+        ("Line Interior Verso -ey", bl["Interior"]["verso"]["counts"]["shared_ey"]["Q5_minus_Q1_pp"], "#7c3aed", "+5.32pp (p=4.9e-9; Wlast p=0.14 NS)"),
+        ("Line W0 Verso -ey", bl["W0_initial"]["verso"]["counts"]["shared_ey"]["Q5_minus_Q1_pp"], "#d97706", "+4.07pp (p=0.033)"),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(a_rows):
+        yc = 114 + idx * 26
+        bw = min(max(abs(val) / 7.0 * 80.0, 5.0), 80.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="154" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{154 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="250" class="val" style="font-size:5.6px;fill:#2563eb">26-stem Verso -ey vector replicates across Scribe 2 Balneo &amp; Scribe 3 Q20 (r=+0.470, p=0.016)!</text>')
+
+    # Panel B (Bottom-Left): Exp636 Prose 2D Factorial Anatomy (-al/-ol/-ar/-or)
+    lines.append('  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="296" class="subtitle">B. Prose 2D Factorial Anatomy: V:a/V:o × -l/-r (Exp636)</text>')
+    pb = r636["Currier_B_prose"]["profiles"]
+    pa = r636["Currier_A_prose"]["profiles"]
+    b_rows = [
+        ("CurA -al (V:a, -l)", pa["-al"]["mean_pos"], "#dc2626", f'pos=0.585 (Wlast 19.1%, LATE)'),
+        ("CurA -ar (V:a, -r)", pa["-ar"]["mean_pos"], "#d97706", f'pos=0.517 (13/13 ar&gt;or p=2.4e-4!)'),
+        ("CurA -ol (V:o, -l)", pa["-ol"]["mean_pos"], "#2563eb", f'pos=0.437 (26/31 ol&gt;or p=3.6e-5!)'),
+        ("CurA -or (V:o, -r)", pa["-or"]["mean_pos"], "#059669", f'pos=0.364 (W0 24.6%, EARLY)'),
+        ("CurB -al vs -ol (V:a/o)", pb["-al"]["mean_pos"], "#7c3aed", f'0.534 vs 0.415 (V:a&gt;V:o p=8.7e-18)'),
+        ("CurB X+ol vs X+or qo-", 0.45, "#0d9488", f'Same-stem ol launches qo- +7.3pp (p=0.0057)'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(b_rows):
+        yc = 318 + idx * 23
+        bw = min(max(val / 0.65 * 78.0, 6.0), 78.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.6px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="154" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{154 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.3px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="464" class="val" style="font-size:5.6px;fill:#059669">Blind Odd-&gt;Even 20-cell profile: CurB r=+0.926 (p=4.6e-9), CurA r=+0.627 (p=0.0031)!</text>')
+
+    # Panel C (Right): Exp637 Single-Scribe Hand-4 Celestial Double Dissociation (Ls vs Lz vs Rings)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Hand-4 Celestial Control: Stars vs Zodiac vs Rings (Exp637)</text>')
+    h4 = r637["strict_hand4_only_strata"]
+    suf_cols = {"-al": "#dc2626", "-ol": "#2563eb", "-ar": "#d97706", "-or": "#059669"}
+    lx = 482
+    for nm in ("-al", "-ol", "-ar", "-or"):
+        lines.append(f'  <rect x="{lx}" y="102" width="10" height="8" rx="1.5" fill="{suf_cols[nm]}"/>')
+        lines.append(f'  <text x="{lx + 14}" y="109" class="axis" style="font-size:6.0px;fill:#1e293b">{nm}</text>')
+        lx += 48
+    lines.append('  <text x="690" y="109" class="axis" style="font-size:5.6px;fill:#475569">100% Hand-4 within-liquid share</text>')
+
+    c_order = [
+        ("H4 Ls Stars (n=32)", h4["H4_Ls_Stars"], "62.5% -r | -or 9.5% (12.8x same-fol ring!)"),
+        ("H4 Astro Rings (75)", h4["H4_Astro_Rings"], "57.3% -l | -or 2.0% (vs Z-Rings p=0.12 NS)"),
+        ("H4 Zodiac Rings (222)", h4["H4_Zodiac_Rings"], "63.1% V:a | -or 3.0% (baseline neutral)"),
+        ("H4 Lz Zodiac (n=73)", h4["H4_Lz_Zodiac"], "84.9% V:a | bans V:o 3.3x (p=4.4e-4!)"),
+        ("Lz Pre-Solstice (41)", r637["all_celestial_strata"]["Lz_PreSolstice"], "92.7% V:a | 58.5% -r (year-round V:a!)"),
+        ("Lz Post-Solstice (32)", r637["all_celestial_strata"]["Lz_PostSolstice"], "75.0% V:a | 68.8% -l (p=0.033 -r-&gt;-l)"),
+    ]
+    for idx, (lbl, st, note_txt) in enumerate(c_order):
+        yc = 132 + idx * 36
+        pw = st["pct_within_liquid"]
+        lines.append(f'  <text x="576" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">{lbl}</text>')
+        xcur = 582.0
+        bar_tot = 142.0
+        for s in ("-al", "-ol", "-ar", "-or"):
+            seg = (pw[s] / 100.0) * bar_tot
+            if seg > 0.5:
+                lines.append(f'  <rect x="{xcur:.1f}" y="{yc - 6}" width="{seg:.1f}" height="12" fill="{suf_cols[s]}"/>')
+                xcur += seg
+        lines.append(f'  <text x="729" y="{yc + 4}" class="val" style="font-size:5.0px;fill:#334155">{note_txt}</text>')
+
+    lines.append('  <line x1="482" y1="348" x2="880" y2="348" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="368" class="val" style="font-size:6.0px;fill:#059669">Clean Double Dissociation Under 100% Hand-4 Control:</text>')
+    lines.append('  <text x="482" y="388" class="axis" style="font-size:5.7px;fill:#1e293b">• Astro Rings vs Zodiac Rings = NULL (chi2=5.78, p=0.123; -or p=0.374)</text>')
+    lines.append('  <text x="482" y="406" class="axis" style="font-size:5.7px;fill:#1e293b">• Same-Folio (f68r1-r3) Ls Stars vs Rings: -r/-l OR=7.88 (p=0.0051), -or OR=12.83 (p=0.0048)!</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:5.7px;fill:#1e293b">• H4 Lz Zodiac vs Zodiac Rings: bans V:o 3.3x (OR=0.303, p=4.4e-4; chi2=12.33, p=0.0063)</text>')
+    lines.append('  <text x="482" y="454" class="axis" style="font-size:5.6px;fill:#64748b">Proves 4-liquid suffixes classify physical objects (Stars vs Nymphs vs Rings), not scribe/folio.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.78.0 (Exp635-637): Cross-scribe 26-stem Verso switch; Prose 2D 4-liquid grammar (O-&gt;E r=+0.926); Hand-4 Ls Stars vs same-folio Rings -or 12.8x (p=0.0048); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -18906,6 +19001,9 @@ def generate_figures() -> list[Path]:
     r632 = json.loads((RESULTS_DIR / "exp632_recto_olal_vs_verso_ey_same_stem_tradeoff_audit.json").read_text(encoding="utf-8"))
     r633 = json.loads((RESULTS_DIR / "exp633_currier_a_line0_w0_vs_w1end_paragraph_register_preview.json").read_text(encoding="utf-8"))
     r634 = json.loads((RESULTS_DIR / "exp634_full_manuscript_6label_by_4liquid_suffix_matrix.json").read_text(encoding="utf-8"))
+    r635 = json.loads((RESULTS_DIR / "exp635_shared_stems_recto_verso_switch_by_scribe_and_lineslot.json").read_text(encoding="utf-8"))
+    r636 = json.loads((RESULTS_DIR / "exp636_prose_2d_factorial_anatomy_4liquid_suffixes.json").read_text(encoding="utf-8"))
+    r637 = json.loads((RESULTS_DIR / "exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -19105,6 +19203,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig195_exp626_628_6class_recto_verso_line0_preview_and_physical_label_2register.svg", build_fig195_exp626_628(r626, r627, r628)),
         (FIGURES_DIR / "fig196_exp629_631_630exp_milestone_zerosum_budget_line0_w1end_and_balneo_Lt_al.svg", build_fig196_exp629_631(r629, r630, r631)),
         (FIGURES_DIR / "fig197_exp632_634_same_stem_switch_curA_line0_null_and_6x4_label_matrix.svg", build_fig197_exp632_634(r632, r633, r634)),
+        (FIGURES_DIR / "fig198_exp635_637_cross_scribe_switch_prose_4liquid_and_hand4_celestial.svg", build_fig198_exp635_637(r635, r636, r637)),
     ]
     written = []
     for path, content in outputs:

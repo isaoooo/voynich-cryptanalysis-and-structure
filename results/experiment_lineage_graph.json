@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 634,
-  "n_edges": 916,
+  "n_nodes": 637,
+  "n_edges": 922,
   "status_counts": {
     "refuted": 40,
-    "supported": 504,
+    "supported": 507,
     "null": 72,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 745,
+    "derived_from": 751,
     "refutes": 15,
     "synthesizes": 125,
     "narrows": 31
@@ -10308,6 +10308,11 @@
           "exp_id": "Exp311",
           "exp_num": 311,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp637",
+          "exp_num": 637,
+          "relation": "derived_from"
         }
       ]
     },
@@ -11204,6 +11209,11 @@
           "exp_id": "Exp583",
           "exp_num": 583,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp637",
+          "exp_num": 637,
+          "relation": "derived_from"
         }
       ]
     },
@@ -19816,7 +19826,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp637",
+          "exp_num": 637,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp590",
@@ -21236,7 +21252,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp635",
+          "exp_num": 635,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp633",
@@ -21281,6 +21303,103 @@
           "exp_id": "Exp631",
           "exp_num": 631,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp636",
+          "exp_num": 636,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp637",
+          "exp_num": 637,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp635",
+      "exp_num": 635,
+      "title": "Exp635: Section/Scribe (Balneo S2 vs Q20 S3) & Line-Slot Dissection of the 26 Shared Stems' Recto ol/al vs Verso ey Switch",
+      "headline": "Exp635: Section/Scribe (Balneo Scribe-2 vs Q20 Scribe-3) & Line-Slot (`W_0` vs Interior vs `W_last`) Dissection of the 26 Shared Stems' Recto `ol/al` vs Verso `ey` Switch!",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 198",
+      "script": "src/exp635_shared_stems_recto_verso_switch_by_scribe_and_lineslot.py",
+      "parents": [
+        {
+          "exp_id": "Exp632",
+          "exp_num": 632,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp636",
+      "exp_num": 636,
+      "title": "Exp636: Prose 2D Factorial Anatomy (`V:a/V:o` × `-l/-r`) of the 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`)",
+      "headline": "Exp636: Prose 2D Factorial Anatomy (`V:a/V:o` × `-l/-r`) of the 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`) — Bridging Exp634's Physical-Label 2D Classifier Directly Into Body Prose!",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 198",
+      "script": "src/exp636_prose_2d_factorial_anatomy_4liquid_suffixes.py",
+      "parents": [
+        {
+          "exp_id": "Exp634",
+          "exp_num": 634,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp637",
+      "exp_num": 637,
+      "title": "Exp637 (勝負手): Single-Scribe (Hand 4) Celestial Domain — Stars (Ls) vs Zodiac Nymphs (Lz) vs Circular Rings (@RC) on 4 Liquid Suffixes",
+      "headline": "Exp637 (Physical-Anchor Confrontation / 勝負手 — W3) Single-Scribe (Hand 4) Celestial Domain Confrontation — Astro Stars (`Ls`) vs Zodiac Nymphs (`Lz`)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 198",
+      "script": "src/exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp310",
+          "exp_num": 310,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp336",
+          "exp_num": 336,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp589",
+          "exp_num": 589,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp634",
+          "exp_num": 634,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -25419,6 +25538,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp310",
+      "target": "Exp637",
+      "source_num": 310,
+      "target_num": 637,
+      "relation": "derived_from",
+      "note": "Cited in Exp637 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp312",
       "target": "Exp313",
       "source_num": 312,
@@ -25839,6 +25967,15 @@
       "target_num": 583,
       "relation": "synthesizes",
       "note": "Cited in Exp583 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp336",
+      "target": "Exp637",
+      "source_num": 336,
+      "target_num": 637,
+      "relation": "derived_from",
+      "note": "Cited in Exp637 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -29019,6 +29156,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp589",
+      "target": "Exp637",
+      "source_num": 589,
+      "target_num": 637,
+      "relation": "derived_from",
+      "note": "Cited in Exp637 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp591",
       "target": "Exp593",
       "source_num": 591,
@@ -29529,6 +29675,33 @@
       "target_num": 634,
       "relation": "synthesizes",
       "note": "Full-manuscript 6 Physical Label Classes x 4 Liquid Suffixes (-al/-ol/-ar/-or) matrix: chi2=60.14 (p=2.4e-7, V=0.309, perm p=0.001) reveals 2D classifier split (Lz 85% V:a vs Lf 64% V:o; Lt 86% -l vs Ls 63% -r; Astro Lz vs Ls p=3.9e-4; 19 cross-class minimal-pair stems)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp632",
+      "target": "Exp635",
+      "source_num": 632,
+      "target_num": 635,
+      "relation": "derived_from",
+      "note": "26-shared-stem Verso -ey surge replicates independently in Scribe-2 Balneo (+4.01pp, p=0.0014) and Scribe-3 Q20 (+6.19pp, p=8.9e-8; cross-scribe 26-stem r=+0.470, p=0.016), localized to line interior (p=4.9e-9), while Herbal-B Recto flips shared ey share -41.3pp (p=0.014)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp634",
+      "target": "Exp636",
+      "source_num": 634,
+      "target_num": 636,
+      "relation": "derived_from",
+      "note": "Prose 2D factorial anatomy of -al/-ol/-ar/-or bridges physical labels into prose: V:a>V:o pos in CurB (p=8.7e-18) & CurA (p=5.9e-27; 13/13 ar>or p=2.4e-4), l>r in CurA (26/31 ol>or p=3.6e-5) & CurB next qo- (+7.3pp p=0.0057); blind O->E 20-cell r=+0.926 (p=4.6e-9)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp634",
+      "target": "Exp637",
+      "source_num": 634,
+      "target_num": 637,
+      "relation": "derived_from",
+      "note": "100% single-scribe Hand-4 celestial double dissociation: Astro vs Zodiac Rings NULL (p=0.123), while same-folio (f68r1-r3) Ls Stars enrich -or 12.8x (p=0.0048) & -r/-l 7.88x (p=0.0051) vs own rings, and Lz Zodiac suppresses V:o 3.3x vs Zodiac rings (p=4.4e-4)",
       "evidence_source": "curated"
     }
   ]

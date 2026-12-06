@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 198: Cross-Scribe 26-Stem Switch (Exp635), Prose 2D 4-Liquid Factorial Anatomy (Exp636) &amp; Hand-4 Celestial Stars vs Zodiac vs Rings (Exp637)">
+  <title>Figure 198: Cross-Scribe 26-Stem Switch (Exp635), Prose 2D 4-Liquid Factorial Anatomy (Exp636) &amp; Hand-4 Celestial Stars vs Zodiac vs Rings (Exp637)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 198 — Cross-Scribe 26-Stem Switch (Exp635), Prose 2D 4-Liquid Anatomy (Exp636) &amp; Hand-4 Celestial Control (Exp637)</text>
+  <text x="28" y="53" class="note">Balneo S2 &amp; Q20 S3 share 26-stem Verso -ey shift (r=+0.47, p=0.016); Prose 4-liquids preserve V:a/V:o &amp; l/r (O-&gt;E r=+0.926); Hand-4 Ls vs same-page rings -or 12.8x!</text>
+  <rect x="24" y="68" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 26-Stem Verso -ey Switch by Scribe &amp; Slot (Exp635)</text>
+  <text x="148" y="118" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Q20 S3 Verso -ey</text>
+  <rect x="154" y="109" width="70.7" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="229.7" y="118" class="val" style="font-size:5.4px;fill:#dc2626">+6.19pp (p=8.9e-8; ey_sh +20.6pp)</text>
+  <text x="148" y="144" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Balneo S2 Verso -ey</text>
+  <rect x="154" y="135" width="45.8" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="204.8" y="144" class="val" style="font-size:5.4px;fill:#2563eb">+4.01pp (p=0.0014; -edy -6.8pp)</text>
+  <text x="148" y="170" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Herbal-B Recto -ol/al</text>
+  <rect x="154" y="161" width="54.9" height="8" rx="1.5" fill="#059669"/>
+  <text x="213.9" y="170" class="val" style="font-size:5.4px;fill:#059669">+4.80pp (p=0.0049; ey_sh -41.3pp)</text>
+  <text x="148" y="196" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Line Interior Verso -ey</text>
+  <rect x="154" y="187" width="60.8" height="8" rx="1.5" fill="#7c3aed"/>
+  <text x="219.8" y="196" class="val" style="font-size:5.4px;fill:#7c3aed">+5.32pp (p=4.9e-9; Wlast p=0.14 NS)</text>
+  <text x="148" y="222" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Line W0 Verso -ey</text>
+  <rect x="154" y="213" width="46.5" height="8" rx="1.5" fill="#d97706"/>
+  <text x="205.5" y="222" class="val" style="font-size:5.4px;fill:#d97706">+4.07pp (p=0.033)</text>
+  <text x="40" y="250" class="val" style="font-size:5.6px;fill:#2563eb">26-stem Verso -ey vector replicates across Scribe 2 Balneo &amp; Scribe 3 Q20 (r=+0.470, p=0.016)!</text>
+  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="296" class="subtitle">B. Prose 2D Factorial Anatomy: V:a/V:o × -l/-r (Exp636)</text>
+  <text x="148" y="322" text-anchor="end" class="axis" style="font-size:5.6px;fill:#dc2626">CurA -al (V:a, -l)</text>
+  <rect x="154" y="313" width="70.2" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="229.2" y="322" class="val" style="font-size:5.3px;fill:#dc2626">pos=0.585 (Wlast 19.1%, LATE)</text>
+  <text x="148" y="345" text-anchor="end" class="axis" style="font-size:5.6px;fill:#d97706">CurA -ar (V:a, -r)</text>
+  <rect x="154" y="336" width="62.1" height="8" rx="1.5" fill="#d97706"/>
+  <text x="221.1" y="345" class="val" style="font-size:5.3px;fill:#d97706">pos=0.517 (13/13 ar&gt;or p=2.4e-4!)</text>
+  <text x="148" y="368" text-anchor="end" class="axis" style="font-size:5.6px;fill:#2563eb">CurA -ol (V:o, -l)</text>
+  <rect x="154" y="359" width="52.5" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="211.5" y="368" class="val" style="font-size:5.3px;fill:#2563eb">pos=0.437 (26/31 ol&gt;or p=3.6e-5!)</text>
+  <text x="148" y="391" text-anchor="end" class="axis" style="font-size:5.6px;fill:#059669">CurA -or (V:o, -r)</text>
+  <rect x="154" y="382" width="43.7" height="8" rx="1.5" fill="#059669"/>
+  <text x="202.7" y="391" class="val" style="font-size:5.3px;fill:#059669">pos=0.364 (W0 24.6%, EARLY)</text>
+  <text x="148" y="414" text-anchor="end" class="axis" style="font-size:5.6px;fill:#7c3aed">CurB -al vs -ol (V:a/o)</text>
+  <rect x="154" y="405" width="64.1" height="8" rx="1.5" fill="#7c3aed"/>
+  <text x="223.1" y="414" class="val" style="font-size:5.3px;fill:#7c3aed">0.534 vs 0.415 (V:a&gt;V:o p=8.7e-18)</text>
+  <text x="148" y="437" text-anchor="end" class="axis" style="font-size:5.6px;fill:#0d9488">CurB X+ol vs X+or qo-</text>
+  <rect x="154" y="428" width="54.0" height="8" rx="1.5" fill="#0d9488"/>
+  <text x="213.0" y="437" class="val" style="font-size:5.3px;fill:#0d9488">Same-stem ol launches qo- +7.3pp (p=0.0057)</text>
+  <text x="40" y="464" class="val" style="font-size:5.6px;fill:#059669">Blind Odd-&gt;Even 20-cell profile: CurB r=+0.926 (p=4.6e-9), CurA r=+0.627 (p=0.0031)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Hand-4 Celestial Control: Stars vs Zodiac vs Rings (Exp637)</text>
+  <rect x="482" y="102" width="10" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="496" y="109" class="axis" style="font-size:6.0px;fill:#1e293b">-al</text>
+  <rect x="530" y="102" width="10" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="544" y="109" class="axis" style="font-size:6.0px;fill:#1e293b">-ol</text>
+  <rect x="578" y="102" width="10" height="8" rx="1.5" fill="#d97706"/>
+  <text x="592" y="109" class="axis" style="font-size:6.0px;fill:#1e293b">-ar</text>
+  <rect x="626" y="102" width="10" height="8" rx="1.5" fill="#059669"/>
+  <text x="640" y="109" class="axis" style="font-size:6.0px;fill:#1e293b">-or</text>
+  <text x="690" y="109" class="axis" style="font-size:5.6px;fill:#475569">100% Hand-4 within-liquid share</text>
+  <text x="576" y="136" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">H4 Ls Stars (n=32)</text>
+  <rect x="582.0" y="126" width="17.8" height="12" fill="#dc2626"/>
+  <rect x="599.8" y="126" width="35.5" height="12" fill="#2563eb"/>
+  <rect x="635.2" y="126" width="53.2" height="12" fill="#d97706"/>
+  <rect x="688.5" y="126" width="35.5" height="12" fill="#059669"/>
+  <text x="729" y="136" class="val" style="font-size:5.0px;fill:#334155">62.5% -r | -or 9.5% (12.8x same-fol ring!)</text>
+  <text x="576" y="172" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">H4 Astro Rings (75)</text>
+  <rect x="582.0" y="162" width="28.4" height="12" fill="#dc2626"/>
+  <rect x="610.4" y="162" width="53.0" height="12" fill="#2563eb"/>
+  <rect x="663.4" y="162" width="43.6" height="12" fill="#d97706"/>
+  <rect x="707.0" y="162" width="17.0" height="12" fill="#059669"/>
+  <text x="729" y="172" class="val" style="font-size:5.0px;fill:#334155">57.3% -l | -or 2.0% (vs Z-Rings p=0.12 NS)</text>
+  <text x="576" y="208" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">H4 Zodiac Rings (222)</text>
+  <rect x="582.0" y="198" width="43.5" height="12" fill="#dc2626"/>
+  <rect x="625.5" y="198" width="34.5" height="12" fill="#2563eb"/>
+  <rect x="660.0" y="198" width="46.1" height="12" fill="#d97706"/>
+  <rect x="706.1" y="198" width="17.9" height="12" fill="#059669"/>
+  <text x="729" y="208" class="val" style="font-size:5.0px;fill:#334155">63.1% V:a | -or 3.0% (baseline neutral)</text>
+  <text x="576" y="244" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">H4 Lz Zodiac (n=73)</text>
+  <rect x="582.0" y="234" width="60.3" height="12" fill="#dc2626"/>
+  <rect x="642.3" y="234" width="15.6" height="12" fill="#2563eb"/>
+  <rect x="657.9" y="234" width="60.3" height="12" fill="#d97706"/>
+  <rect x="718.2" y="234" width="5.8" height="12" fill="#059669"/>
+  <text x="729" y="244" class="val" style="font-size:5.0px;fill:#334155">84.9% V:a | bans V:o 3.3x (p=4.4e-4!)</text>
+  <text x="576" y="280" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Lz Pre-Solstice (41)</text>
+  <rect x="582.0" y="270" width="52.0" height="12" fill="#dc2626"/>
+  <rect x="634.0" y="270" width="6.9" height="12" fill="#2563eb"/>
+  <rect x="640.9" y="270" width="79.7" height="12" fill="#d97706"/>
+  <rect x="720.5" y="270" width="3.5" height="12" fill="#059669"/>
+  <text x="729" y="280" class="val" style="font-size:5.0px;fill:#334155">92.7% V:a | 58.5% -r (year-round V:a!)</text>
+  <text x="576" y="316" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Lz Post-Solstice (32)</text>
+  <rect x="582.0" y="306" width="71.0" height="12" fill="#dc2626"/>
+  <rect x="653.0" y="306" width="26.6" height="12" fill="#2563eb"/>
+  <rect x="679.6" y="306" width="35.5" height="12" fill="#d97706"/>
+  <rect x="715.1" y="306" width="8.9" height="12" fill="#059669"/>
+  <text x="729" y="316" class="val" style="font-size:5.0px;fill:#334155">75.0% V:a | 68.8% -l (p=0.033 -r-&gt;-l)</text>
+  <line x1="482" y1="348" x2="880" y2="348" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="368" class="val" style="font-size:6.0px;fill:#059669">Clean Double Dissociation Under 100% Hand-4 Control:</text>
+  <text x="482" y="388" class="axis" style="font-size:5.7px;fill:#1e293b">• Astro Rings vs Zodiac Rings = NULL (chi2=5.78, p=0.123; -or p=0.374)</text>
+  <text x="482" y="406" class="axis" style="font-size:5.7px;fill:#1e293b">• Same-Folio (f68r1-r3) Ls Stars vs Rings: -r/-l OR=7.88 (p=0.0051), -or OR=12.83 (p=0.0048)!</text>
+  <text x="482" y="424" class="axis" style="font-size:5.7px;fill:#1e293b">• H4 Lz Zodiac vs Zodiac Rings: bans V:o 3.3x (OR=0.303, p=4.4e-4; chi2=12.33, p=0.0063)</text>
+  <text x="482" y="454" class="axis" style="font-size:5.6px;fill:#64748b">Proves 4-liquid suffixes classify physical objects (Stars vs Nymphs vs Rings), not scribe/folio.</text>
+  <text x="28" y="498" class="note">v15.78.0 (Exp635-637): Cross-scribe 26-stem Verso switch; Prose 2D 4-liquid grammar (O-&gt;E r=+0.926); Hand-4 Ls Stars vs same-folio Rings -or 12.8x (p=0.0048); 0 plaintext.</text>
+</svg>

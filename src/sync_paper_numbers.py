@@ -512,6 +512,9 @@ def sync_paper_numbers() -> Path:
     r632 = load("exp632_recto_olal_vs_verso_ey_same_stem_tradeoff_audit.json")
     r633 = load("exp633_currier_a_line0_w0_vs_w1end_paragraph_register_preview.json")
     r634 = load("exp634_full_manuscript_6label_by_4liquid_suffix_matrix.json")
+    r635 = load("exp635_shared_stems_recto_verso_switch_by_scribe_and_lineslot.json")
+    r636 = load("exp636_prose_2d_factorial_anatomy_4liquid_suffixes.json")
+    r637 = load("exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1191,6 +1194,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixThreeTwoSharedEyPp}}{{{r632['verso_Q1_to_Q5']['breakdown']['shared_stem_ey']['Q5_minus_Q1_pp']:+.2f}}}",
         f"\\newcommand{{\\ExpSixThreeThreeCurANullR}}{{{r633['strict_ge3_lines_per_para']['metrics']['A_composite_bench_qo_minus_liqnas']['w1e']['all_spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixThreeFourSixFourV}}{{{r634['global_contingency']['cramers_v_6x4']:.3f}}}",
+        f"\\newcommand{{\\ExpSixThreeFiveXscribeR}}{{{r635['cross_scribe_26stem_verso_ey_replication']['balneo_S2_vs_q20_S3_spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixThreeSixCurBOeR}}{{{r636['Currier_B_prose']['blind_odd_even_20cell_profile']['spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixThreeSevenSameFolOr}}{{{r637['key_comparisons']['All_Ls_Stars_vs_SameFolio_Rings']['suffix_or_all_tokens_or']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

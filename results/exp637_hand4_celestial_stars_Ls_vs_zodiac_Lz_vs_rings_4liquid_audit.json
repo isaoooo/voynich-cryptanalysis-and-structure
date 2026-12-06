@@ -1,0 +1,453 @@
+{
+  "experiment": "Exp637 (勝負手): Single-Scribe (Hand 4) Celestial Domain — Stars (Ls) vs Zodiac Nymphs (Lz) vs Circular Rings (@RC) on 4 Liquid Suffixes",
+  "ls_breakdown_by_hand": {
+    "4": {
+      "n_tokens": 84,
+      "n_liquid": 32,
+      "liquid_pct": 38.1,
+      "counts": {
+        "al": 4,
+        "ol": 8,
+        "ar": 12,
+        "or": 8
+      },
+      "pct_of_all": {
+        "-al": 4.76,
+        "-ol": 9.52,
+        "-ar": 14.29,
+        "-or": 9.52
+      },
+      "pct_within_liquid": {
+        "-al": 12.5,
+        "-ol": 25.0,
+        "-ar": 37.5,
+        "-or": 25.0
+      },
+      "Va_within_liquid_pct": 50.0,
+      "Vo_within_liquid_pct": 50.0,
+      "L_within_liquid_pct": 37.5,
+      "R_within_liquid_pct": 62.5
+    }
+  },
+  "ls_breakdown_by_section": {
+    "A": {
+      "n_tokens": 84,
+      "n_liquid": 32,
+      "liquid_pct": 38.1,
+      "counts": {
+        "al": 4,
+        "ol": 8,
+        "ar": 12,
+        "or": 8
+      },
+      "pct_of_all": {
+        "-al": 4.76,
+        "-ol": 9.52,
+        "-ar": 14.29,
+        "-or": 9.52
+      },
+      "pct_within_liquid": {
+        "-al": 12.5,
+        "-ol": 25.0,
+        "-ar": 37.5,
+        "-or": 25.0
+      },
+      "Va_within_liquid_pct": 50.0,
+      "Vo_within_liquid_pct": 50.0,
+      "L_within_liquid_pct": 37.5,
+      "R_within_liquid_pct": 62.5
+    }
+  },
+  "all_celestial_strata": {
+    "Astro_Rings_All": {
+      "n_tokens": 448,
+      "n_liquid": 75,
+      "liquid_pct": 16.74,
+      "counts": {
+        "al": 15,
+        "ol": 28,
+        "ar": 23,
+        "or": 9
+      },
+      "pct_of_all": {
+        "-al": 3.35,
+        "-ol": 6.25,
+        "-ar": 5.13,
+        "-or": 2.01
+      },
+      "pct_within_liquid": {
+        "-al": 20.0,
+        "-ol": 37.33,
+        "-ar": 30.67,
+        "-or": 12.0
+      },
+      "Va_within_liquid_pct": 50.67,
+      "Vo_within_liquid_pct": 49.33,
+      "L_within_liquid_pct": 57.33,
+      "R_within_liquid_pct": 42.67
+    },
+    "Cosmo_Rings_All": {
+      "n_tokens": 955,
+      "n_liquid": 201,
+      "liquid_pct": 21.05,
+      "counts": {
+        "al": 55,
+        "ol": 40,
+        "ar": 87,
+        "or": 19
+      },
+      "pct_of_all": {
+        "-al": 5.76,
+        "-ol": 4.19,
+        "-ar": 9.11,
+        "-or": 1.99
+      },
+      "pct_within_liquid": {
+        "-al": 27.36,
+        "-ol": 19.9,
+        "-ar": 43.28,
+        "-or": 9.45
+      },
+      "Va_within_liquid_pct": 70.65,
+      "Vo_within_liquid_pct": 29.35,
+      "L_within_liquid_pct": 47.26,
+      "R_within_liquid_pct": 52.74
+    },
+    "Ls_Stars_All": {
+      "n_tokens": 84,
+      "n_liquid": 32,
+      "liquid_pct": 38.1,
+      "counts": {
+        "al": 4,
+        "ol": 8,
+        "ar": 12,
+        "or": 8
+      },
+      "pct_of_all": {
+        "-al": 4.76,
+        "-ol": 9.52,
+        "-ar": 14.29,
+        "-or": 9.52
+      },
+      "pct_within_liquid": {
+        "-al": 12.5,
+        "-ol": 25.0,
+        "-ar": 37.5,
+        "-or": 25.0
+      },
+      "Va_within_liquid_pct": 50.0,
+      "Vo_within_liquid_pct": 50.0,
+      "L_within_liquid_pct": 37.5,
+      "R_within_liquid_pct": 62.5
+    },
+    "Lz_PostSolstice": {
+      "n_tokens": 192,
+      "n_liquid": 32,
+      "liquid_pct": 16.67,
+      "counts": {
+        "al": 16,
+        "ol": 6,
+        "ar": 8,
+        "or": 2
+      },
+      "pct_of_all": {
+        "-al": 8.33,
+        "-ol": 3.12,
+        "-ar": 4.17,
+        "-or": 1.04
+      },
+      "pct_within_liquid": {
+        "-al": 50.0,
+        "-ol": 18.75,
+        "-ar": 25.0,
+        "-or": 6.25
+      },
+      "Va_within_liquid_pct": 75.0,
+      "Vo_within_liquid_pct": 25.0,
+      "L_within_liquid_pct": 68.75,
+      "R_within_liquid_pct": 31.25
+    },
+    "Lz_PreSolstice": {
+      "n_tokens": 152,
+      "n_liquid": 41,
+      "liquid_pct": 26.97,
+      "counts": {
+        "al": 15,
+        "ol": 2,
+        "ar": 23,
+        "or": 1
+      },
+      "pct_of_all": {
+        "-al": 9.87,
+        "-ol": 1.32,
+        "-ar": 15.13,
+        "-or": 0.66
+      },
+      "pct_within_liquid": {
+        "-al": 36.59,
+        "-ol": 4.88,
+        "-ar": 56.1,
+        "-or": 2.44
+      },
+      "Va_within_liquid_pct": 92.68,
+      "Vo_within_liquid_pct": 7.32,
+      "L_within_liquid_pct": 41.46,
+      "R_within_liquid_pct": 58.54
+    },
+    "Lz_Zodiac_All": {
+      "n_tokens": 344,
+      "n_liquid": 73,
+      "liquid_pct": 21.22,
+      "counts": {
+        "al": 31,
+        "ol": 8,
+        "ar": 31,
+        "or": 3
+      },
+      "pct_of_all": {
+        "-al": 9.01,
+        "-ol": 2.33,
+        "-ar": 9.01,
+        "-or": 0.87
+      },
+      "pct_within_liquid": {
+        "-al": 42.47,
+        "-ol": 10.96,
+        "-ar": 42.47,
+        "-or": 4.11
+      },
+      "Va_within_liquid_pct": 84.93,
+      "Vo_within_liquid_pct": 15.07,
+      "L_within_liquid_pct": 53.42,
+      "R_within_liquid_pct": 46.58
+    },
+    "Zodiac_Rings_All": {
+      "n_tokens": 947,
+      "n_liquid": 222,
+      "liquid_pct": 23.44,
+      "counts": {
+        "al": 68,
+        "ol": 54,
+        "ar": 72,
+        "or": 28
+      },
+      "pct_of_all": {
+        "-al": 7.18,
+        "-ol": 5.7,
+        "-ar": 7.6,
+        "-or": 2.96
+      },
+      "pct_within_liquid": {
+        "-al": 30.63,
+        "-ol": 24.32,
+        "-ar": 32.43,
+        "-or": 12.61
+      },
+      "Va_within_liquid_pct": 63.06,
+      "Vo_within_liquid_pct": 36.94,
+      "L_within_liquid_pct": 54.95,
+      "R_within_liquid_pct": 45.05
+    }
+  },
+  "strict_hand4_only_strata": {
+    "H4_Astro_Rings": {
+      "n_tokens": 448,
+      "n_liquid": 75,
+      "liquid_pct": 16.74,
+      "counts": {
+        "al": 15,
+        "ol": 28,
+        "ar": 23,
+        "or": 9
+      },
+      "pct_of_all": {
+        "-al": 3.35,
+        "-ol": 6.25,
+        "-ar": 5.13,
+        "-or": 2.01
+      },
+      "pct_within_liquid": {
+        "-al": 20.0,
+        "-ol": 37.33,
+        "-ar": 30.67,
+        "-or": 12.0
+      },
+      "Va_within_liquid_pct": 50.67,
+      "Vo_within_liquid_pct": 49.33,
+      "L_within_liquid_pct": 57.33,
+      "R_within_liquid_pct": 42.67
+    },
+    "H4_Ls_Stars": {
+      "n_tokens": 84,
+      "n_liquid": 32,
+      "liquid_pct": 38.1,
+      "counts": {
+        "al": 4,
+        "ol": 8,
+        "ar": 12,
+        "or": 8
+      },
+      "pct_of_all": {
+        "-al": 4.76,
+        "-ol": 9.52,
+        "-ar": 14.29,
+        "-or": 9.52
+      },
+      "pct_within_liquid": {
+        "-al": 12.5,
+        "-ol": 25.0,
+        "-ar": 37.5,
+        "-or": 25.0
+      },
+      "Va_within_liquid_pct": 50.0,
+      "Vo_within_liquid_pct": 50.0,
+      "L_within_liquid_pct": 37.5,
+      "R_within_liquid_pct": 62.5
+    },
+    "H4_Lz_Zodiac": {
+      "n_tokens": 344,
+      "n_liquid": 73,
+      "liquid_pct": 21.22,
+      "counts": {
+        "al": 31,
+        "ol": 8,
+        "ar": 31,
+        "or": 3
+      },
+      "pct_of_all": {
+        "-al": 9.01,
+        "-ol": 2.33,
+        "-ar": 9.01,
+        "-or": 0.87
+      },
+      "pct_within_liquid": {
+        "-al": 42.47,
+        "-ol": 10.96,
+        "-ar": 42.47,
+        "-or": 4.11
+      },
+      "Va_within_liquid_pct": 84.93,
+      "Vo_within_liquid_pct": 15.07,
+      "L_within_liquid_pct": 53.42,
+      "R_within_liquid_pct": 46.58
+    },
+    "H4_Zodiac_Rings": {
+      "n_tokens": 947,
+      "n_liquid": 222,
+      "liquid_pct": 23.44,
+      "counts": {
+        "al": 68,
+        "ol": 54,
+        "ar": 72,
+        "or": 28
+      },
+      "pct_of_all": {
+        "-al": 7.18,
+        "-ol": 5.7,
+        "-ar": 7.6,
+        "-or": 2.96
+      },
+      "pct_within_liquid": {
+        "-al": 30.63,
+        "-ol": 24.32,
+        "-ar": 32.43,
+        "-or": 12.61
+      },
+      "Va_within_liquid_pct": 63.06,
+      "Vo_within_liquid_pct": 36.94,
+      "L_within_liquid_pct": 54.95,
+      "R_within_liquid_pct": 45.05
+    }
+  },
+  "key_comparisons": {
+    "H4_Ls_Stars_vs_H4_Lz_Zodiac": {
+      "n1": 84,
+      "n2": 344,
+      "chi2_4liq": 18.273,
+      "chi2_4liq_p": 0.0003863,
+      "Vo_vs_Va_within_liq_or": 5.636,
+      "Vo_vs_Va_within_liq_p": 0.0004547,
+      "R_vs_L_within_liq_or": 1.912,
+      "R_vs_L_within_liq_p": 0.1445,
+      "suffix_or_all_tokens_or": 11.965,
+      "suffix_or_all_tokens_p": 0.0001626
+    },
+    "H4_Astro_Rings_vs_H4_Zodiac_Rings": {
+      "n1": 448,
+      "n2": 947,
+      "chi2_4liq": 5.775,
+      "chi2_4liq_p": 0.1231,
+      "Vo_vs_Va_within_liq_or": 1.662,
+      "Vo_vs_Va_within_liq_p": 0.07604,
+      "R_vs_L_within_liq_or": 0.908,
+      "R_vs_L_within_liq_p": 0.7885,
+      "suffix_or_all_tokens_or": 0.673,
+      "suffix_or_all_tokens_p": 0.3737
+    },
+    "H4_Ls_Stars_vs_H4_Astro_Rings": {
+      "n1": 84,
+      "n2": 448,
+      "chi2_4liq": 4.431,
+      "chi2_4liq_p": 0.2186,
+      "Vo_vs_Va_within_liq_or": 1.027,
+      "Vo_vs_Va_within_liq_p": 1.0,
+      "R_vs_L_within_liq_or": 2.24,
+      "R_vs_L_within_liq_p": 0.09032,
+      "suffix_or_all_tokens_or": 5.135,
+      "suffix_or_all_tokens_p": 0.002031
+    },
+    "H4_Lz_Zodiac_vs_H4_Zodiac_Rings": {
+      "n1": 344,
+      "n2": 947,
+      "chi2_4liq": 12.326,
+      "chi2_4liq_p": 0.006346,
+      "Vo_vs_Va_within_liq_or": 0.303,
+      "Vo_vs_Va_within_liq_p": 0.000436,
+      "R_vs_L_within_liq_or": 1.064,
+      "R_vs_L_within_liq_p": 0.8924,
+      "suffix_or_all_tokens_or": 0.289,
+      "suffix_or_all_tokens_p": 0.03737
+    },
+    "All_Ls_Stars_vs_SameFolio_Rings": {
+      "n1": 67,
+      "n2": 111,
+      "chi2_4liq": 10.009,
+      "chi2_4liq_p": 0.01849,
+      "Vo_vs_Va_within_liq_or": 0.656,
+      "Vo_vs_Va_within_liq_p": 0.747,
+      "R_vs_L_within_liq_or": 7.875,
+      "R_vs_L_within_liq_p": 0.005089,
+      "suffix_or_all_tokens_or": 12.833,
+      "suffix_or_all_tokens_p": 0.004836
+    },
+    "Zodiac_Lz_PreSolstice_vs_PostSolstice": {
+      "n1": 152,
+      "n2": 192,
+      "chi2_4liq": 8.645,
+      "chi2_4liq_p": 0.0344,
+      "Vo_vs_Va_within_liq_or": 0.237,
+      "Vo_vs_Va_within_liq_p": 0.04972,
+      "R_vs_L_within_liq_or": 3.106,
+      "R_vs_L_within_liq_p": 0.03276,
+      "suffix_or_all_tokens_or": 0.629,
+      "suffix_or_all_tokens_p": 1.0
+    },
+    "All_Astro_Rings_vs_All_Zodiac_Rings": {
+      "n1": 448,
+      "n2": 947,
+      "chi2_4liq": 5.775,
+      "chi2_4liq_p": 0.1231,
+      "Vo_vs_Va_within_liq_or": 1.662,
+      "Vo_vs_Va_within_liq_p": 0.07604,
+      "R_vs_L_within_liq_or": 0.908,
+      "R_vs_L_within_liq_p": 0.7885,
+      "suffix_or_all_tokens_or": 0.673,
+      "suffix_or_all_tokens_p": 0.3737
+    }
+  },
+  "same_folio_ls_ring_folios": [
+    "f68r1",
+    "f68r2",
+    "f68r3"
+  ]
+}

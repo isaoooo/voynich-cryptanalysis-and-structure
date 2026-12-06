@@ -1,0 +1,505 @@
+{
+  "experiment": "Exp635: Section/Scribe (Balneo S2 vs Q20 S3) & Line-Slot Dissection of the 26 Shared Stems' Recto ol/al vs Verso ey Switch",
+  "n_shared_stems": 26,
+  "by_section_and_scribe": {
+    "Balneo_Scribe2": {
+      "recto": {
+        "n_Q1": 686,
+        "n_Q5": 515,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 26,
+            "Q1_pct": 3.79,
+            "Q5_n": 18,
+            "Q5_pct": 3.5,
+            "Q5_minus_Q1_pp": -0.29,
+            "fisher_or": 0.919,
+            "fisher_p": 0.8771
+          },
+          "shared_ey": {
+            "Q1_n": 40,
+            "Q1_pct": 5.83,
+            "Q5_n": 28,
+            "Q5_pct": 5.44,
+            "Q5_minus_Q1_pp": -0.39,
+            "fisher_or": 0.929,
+            "fisher_p": 0.802
+          },
+          "shared_edy": {
+            "Q1_n": 68,
+            "Q1_pct": 9.91,
+            "Q5_n": 64,
+            "Q5_pct": 12.43,
+            "Q5_minus_Q1_pp": 2.51,
+            "fisher_or": 1.29,
+            "fisher_p": 0.1918
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 60.61,
+          "Q5_pct": 60.87,
+          "delta_pp": 0.26,
+          "fisher_or": 1.011,
+          "fisher_p": 1.0
+        }
+      },
+      "verso": {
+        "n_Q1": 664,
+        "n_Q5": 627,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 16,
+            "Q1_pct": 2.41,
+            "Q5_n": 30,
+            "Q5_pct": 4.78,
+            "Q5_minus_Q1_pp": 2.38,
+            "fisher_or": 2.035,
+            "fisher_p": 0.02406
+          },
+          "shared_ey": {
+            "Q1_n": 21,
+            "Q1_pct": 3.16,
+            "Q5_n": 45,
+            "Q5_pct": 7.18,
+            "Q5_minus_Q1_pp": 4.01,
+            "fisher_or": 2.367,
+            "fisher_p": 0.001405
+          },
+          "shared_edy": {
+            "Q1_n": 117,
+            "Q1_pct": 17.62,
+            "Q5_n": 68,
+            "Q5_pct": 10.85,
+            "Q5_minus_Q1_pp": -6.78,
+            "fisher_or": 0.569,
+            "fisher_p": 0.0006064
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 56.76,
+          "Q5_pct": 60.0,
+          "delta_pp": 3.24,
+          "fisher_or": 1.143,
+          "fisher_p": 0.8388
+        }
+      }
+    },
+    "Q20_Recipes_Scribe3": {
+      "recto": {
+        "n_Q1": 1203,
+        "n_Q5": 1124,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 34,
+            "Q1_pct": 2.83,
+            "Q5_n": 47,
+            "Q5_pct": 4.18,
+            "Q5_minus_Q1_pp": 1.36,
+            "fisher_or": 1.5,
+            "fisher_p": 0.08916
+          },
+          "shared_ey": {
+            "Q1_n": 69,
+            "Q1_pct": 5.74,
+            "Q5_n": 82,
+            "Q5_pct": 7.3,
+            "Q5_minus_Q1_pp": 1.56,
+            "fisher_or": 1.293,
+            "fisher_p": 0.1304
+          },
+          "shared_edy": {
+            "Q1_n": 121,
+            "Q1_pct": 10.06,
+            "Q5_n": 74,
+            "Q5_pct": 6.58,
+            "Q5_minus_Q1_pp": -3.47,
+            "fisher_or": 0.63,
+            "fisher_p": 0.002697
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 66.99,
+          "Q5_pct": 63.57,
+          "delta_pp": -3.42,
+          "fisher_or": 0.86,
+          "fisher_p": 0.6777
+        }
+      },
+      "verso": {
+        "n_Q1": 1044,
+        "n_Q5": 1019,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 46,
+            "Q1_pct": 4.41,
+            "Q5_n": 45,
+            "Q5_pct": 4.42,
+            "Q5_minus_Q1_pp": 0.01,
+            "fisher_or": 1.002,
+            "fisher_p": 1.0
+          },
+          "shared_ey": {
+            "Q1_n": 46,
+            "Q1_pct": 4.41,
+            "Q5_n": 108,
+            "Q5_pct": 10.6,
+            "Q5_minus_Q1_pp": 6.19,
+            "fisher_or": 2.572,
+            "fisher_p": 8.945e-08
+          },
+          "shared_edy": {
+            "Q1_n": 82,
+            "Q1_pct": 7.85,
+            "Q5_n": 52,
+            "Q5_pct": 5.1,
+            "Q5_minus_Q1_pp": -2.75,
+            "fisher_or": 0.631,
+            "fisher_p": 0.01224
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 50.0,
+          "Q5_pct": 70.59,
+          "delta_pp": 20.59,
+          "fisher_or": 2.4,
+          "fisher_p": 0.001644
+        }
+      }
+    },
+    "HerbalB": {
+      "recto": {
+        "n_Q1": 354,
+        "n_Q5": 251,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 7,
+            "Q1_pct": 1.98,
+            "Q5_n": 17,
+            "Q5_pct": 6.77,
+            "Q5_minus_Q1_pp": 4.8,
+            "fisher_or": 3.601,
+            "fisher_p": 0.004893
+          },
+          "shared_ey": {
+            "Q1_n": 9,
+            "Q1_pct": 2.54,
+            "Q5_n": 3,
+            "Q5_pct": 1.2,
+            "Q5_minus_Q1_pp": -1.35,
+            "fisher_or": 0.464,
+            "fisher_p": 0.376
+          },
+          "shared_edy": {
+            "Q1_n": 15,
+            "Q1_pct": 4.24,
+            "Q5_n": 13,
+            "Q5_pct": 5.18,
+            "Q5_minus_Q1_pp": 0.94,
+            "fisher_or": 1.234,
+            "fisher_p": 0.6952
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 56.25,
+          "Q5_pct": 15.0,
+          "delta_pp": -41.25,
+          "fisher_or": 0.137,
+          "fisher_p": 0.01395
+        }
+      },
+      "verso": {
+        "n_Q1": 332,
+        "n_Q5": 286,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 6,
+            "Q1_pct": 1.81,
+            "Q5_n": 12,
+            "Q5_pct": 4.2,
+            "Q5_minus_Q1_pp": 2.39,
+            "fisher_or": 2.38,
+            "fisher_p": 0.09459
+          },
+          "shared_ey": {
+            "Q1_n": 10,
+            "Q1_pct": 3.01,
+            "Q5_n": 13,
+            "Q5_pct": 4.55,
+            "Q5_minus_Q1_pp": 1.53,
+            "fisher_or": 1.533,
+            "fisher_p": 0.3951
+          },
+          "shared_edy": {
+            "Q1_n": 26,
+            "Q1_pct": 7.83,
+            "Q5_n": 19,
+            "Q5_pct": 6.64,
+            "Q5_minus_Q1_pp": -1.19,
+            "fisher_or": 0.838,
+            "fisher_p": 0.6425
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 62.5,
+          "Q5_pct": 52.0,
+          "delta_pp": -10.5,
+          "fisher_or": 0.65,
+          "fisher_p": 0.5396
+        }
+      }
+    }
+  },
+  "cross_scribe_26stem_verso_ey_replication": {
+    "balneo_S2_vs_q20_S3_spearman_r": 0.4695,
+    "balneo_S2_vs_q20_S3_spearman_p": 0.01553,
+    "n_stems_positive_in_both": 10
+  },
+  "by_line_slot": {
+    "W0_initial": {
+      "recto": {
+        "n_Q1": 235,
+        "n_Q5": 241,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 5,
+            "Q1_pct": 2.13,
+            "Q5_n": 5,
+            "Q5_pct": 2.07,
+            "Q5_minus_Q1_pp": -0.05,
+            "fisher_or": 0.975,
+            "fisher_p": 1.0
+          },
+          "shared_ey": {
+            "Q1_n": 6,
+            "Q1_pct": 2.55,
+            "Q5_n": 8,
+            "Q5_pct": 3.32,
+            "Q5_minus_Q1_pp": 0.77,
+            "fisher_or": 1.31,
+            "fisher_p": 0.7876
+          },
+          "shared_edy": {
+            "Q1_n": 3,
+            "Q1_pct": 1.28,
+            "Q5_n": 10,
+            "Q5_pct": 4.15,
+            "Q5_minus_Q1_pp": 2.87,
+            "fisher_or": 3.348,
+            "fisher_p": 0.08821
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 54.55,
+          "Q5_pct": 61.54,
+          "delta_pp": 6.99,
+          "fisher_or": 1.333,
+          "fisher_p": 1.0
+        }
+      },
+      "verso": {
+        "n_Q1": 206,
+        "n_Q5": 217,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 6,
+            "Q1_pct": 2.91,
+            "Q5_n": 6,
+            "Q5_pct": 2.76,
+            "Q5_minus_Q1_pp": -0.15,
+            "fisher_or": 0.948,
+            "fisher_p": 1.0
+          },
+          "shared_ey": {
+            "Q1_n": 3,
+            "Q1_pct": 1.46,
+            "Q5_n": 12,
+            "Q5_pct": 5.53,
+            "Q5_minus_Q1_pp": 4.07,
+            "fisher_or": 3.961,
+            "fisher_p": 0.03292
+          },
+          "shared_edy": {
+            "Q1_n": 5,
+            "Q1_pct": 2.43,
+            "Q5_n": 6,
+            "Q5_pct": 2.76,
+            "Q5_minus_Q1_pp": 0.34,
+            "fisher_or": 1.143,
+            "fisher_p": 1.0
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 33.33,
+          "Q5_pct": 66.67,
+          "delta_pp": 33.33,
+          "fisher_or": 4.0,
+          "fisher_p": 0.1266
+        }
+      }
+    },
+    "Interior": {
+      "recto": {
+        "n_Q1": 1940,
+        "n_Q5": 1569,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 64,
+            "Q1_pct": 3.3,
+            "Q5_n": 77,
+            "Q5_pct": 4.91,
+            "Q5_minus_Q1_pp": 1.61,
+            "fisher_or": 1.513,
+            "fisher_p": 0.01931
+          },
+          "shared_ey": {
+            "Q1_n": 114,
+            "Q1_pct": 5.88,
+            "Q5_n": 113,
+            "Q5_pct": 7.2,
+            "Q5_minus_Q1_pp": 1.33,
+            "fisher_or": 1.243,
+            "fisher_p": 0.1131
+          },
+          "shared_edy": {
+            "Q1_n": 208,
+            "Q1_pct": 10.72,
+            "Q5_n": 149,
+            "Q5_pct": 9.5,
+            "Q5_minus_Q1_pp": -1.23,
+            "fisher_or": 0.874,
+            "fisher_p": 0.2387
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 64.04,
+          "Q5_pct": 59.47,
+          "delta_pp": -4.57,
+          "fisher_or": 0.824,
+          "fisher_p": 0.3918
+        }
+      },
+      "verso": {
+        "n_Q1": 1628,
+        "n_Q5": 1498,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 59,
+            "Q1_pct": 3.62,
+            "Q5_n": 75,
+            "Q5_pct": 5.01,
+            "Q5_minus_Q1_pp": 1.38,
+            "fisher_or": 1.402,
+            "fisher_p": 0.06329
+          },
+          "shared_ey": {
+            "Q1_n": 71,
+            "Q1_pct": 4.36,
+            "Q5_n": 145,
+            "Q5_pct": 9.68,
+            "Q5_minus_Q1_pp": 5.32,
+            "fisher_or": 2.35,
+            "fisher_p": 4.86e-09
+          },
+          "shared_edy": {
+            "Q1_n": 206,
+            "Q1_pct": 12.65,
+            "Q5_n": 121,
+            "Q5_pct": 8.08,
+            "Q5_minus_Q1_pp": -4.58,
+            "fisher_or": 0.607,
+            "fisher_p": 3.105e-05
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 54.62,
+          "Q5_pct": 65.91,
+          "delta_pp": 11.29,
+          "fisher_or": 1.607,
+          "fisher_p": 0.04072
+        }
+      }
+    },
+    "Wlast_final": {
+      "recto": {
+        "n_Q1": 235,
+        "n_Q5": 241,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 4,
+            "Q1_pct": 1.7,
+            "Q5_n": 7,
+            "Q5_pct": 2.9,
+            "Q5_minus_Q1_pp": 1.2,
+            "fisher_or": 1.728,
+            "fisher_p": 0.5444
+          },
+          "shared_ey": {
+            "Q1_n": 5,
+            "Q1_pct": 2.13,
+            "Q5_n": 1,
+            "Q5_pct": 0.41,
+            "Q5_minus_Q1_pp": -1.71,
+            "fisher_or": 0.192,
+            "fisher_p": 0.1184
+          },
+          "shared_edy": {
+            "Q1_n": 13,
+            "Q1_pct": 5.53,
+            "Q5_n": 13,
+            "Q5_pct": 5.39,
+            "Q5_minus_Q1_pp": -0.14,
+            "fisher_or": 0.974,
+            "fisher_p": 1.0
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 55.56,
+          "Q5_pct": 12.5,
+          "delta_pp": -43.06,
+          "fisher_or": 0.114,
+          "fisher_p": 0.1312
+        }
+      },
+      "verso": {
+        "n_Q1": 206,
+        "n_Q5": 217,
+        "counts": {
+          "shared_olal": {
+            "Q1_n": 3,
+            "Q1_pct": 1.46,
+            "Q5_n": 6,
+            "Q5_pct": 2.76,
+            "Q5_minus_Q1_pp": 1.31,
+            "fisher_or": 1.924,
+            "fisher_p": 0.5045
+          },
+          "shared_ey": {
+            "Q1_n": 3,
+            "Q1_pct": 1.46,
+            "Q5_n": 9,
+            "Q5_pct": 4.15,
+            "Q5_minus_Q1_pp": 2.69,
+            "fisher_or": 2.928,
+            "fisher_p": 0.1419
+          },
+          "shared_edy": {
+            "Q1_n": 14,
+            "Q1_pct": 6.8,
+            "Q5_n": 12,
+            "Q5_pct": 5.53,
+            "Q5_minus_Q1_pp": -1.27,
+            "fisher_or": 0.803,
+            "fisher_p": 0.6868
+          }
+        },
+        "within_shared_ey_share": {
+          "Q1_pct": 50.0,
+          "Q5_pct": 60.0,
+          "delta_pp": 10.0,
+          "fisher_or": 1.5,
+          "fisher_p": 1.0
+        }
+      }
+    }
+  }
+}
