@@ -608,6 +608,9 @@ def sync_paper_numbers() -> Path:
     r728 = load("exp728_universal_length_matched_wlast_lock_across_6_diagram_labels.json")
     r729 = load("exp729_cross_line_reset_of_orthographic_stem_echo.json")
     r730 = load("exp730_730exp_milestone_5_physical_diagram_locks_hoax_killer_audit.json")
+    r731 = load("exp731_suffix_controlled_6class_diagram_wlast_lock.json")
+    r732 = load("exp732_multiline_decay_halflife_of_stem_echo_and_exact_repeat.json")
+    r733 = load("exp733_230fig_milestone_zeroshot_physical_feature_transfer_to_unseen_diagrams.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1383,6 +1386,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenTwoEightNSig}}{{{r728['summary']['n_classes_sig_wlast_of_6']}}}",
         f"\\newcommand{{\\ExpSevenTwoNineCurBRet}}{{{r729['summary']['curB_adj_line_retention_close_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpSevenThreeZeroCombLogP}}{{{r730['summary']['combined_neg_log10_p']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenThreeOneMhZeroM}}{{{r731['summary']['mh_zero_m_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenThreeTwoRepHL}}{{{r732['summary']['curB_halflife_rep_lines']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenThreeThreeCosmoAuc}}{{{r733['summary']['t2_cosmo_labels_vs_prose_auroc']:.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

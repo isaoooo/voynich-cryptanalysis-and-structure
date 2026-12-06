@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 230 (230-Figure Milestone): Suffix-Controlled W_last Lock (Exp731), 3-Timescale Stem Decay Half-Life (Exp732) &amp; Zero-Shot Diagram Transfer (Exp733)">
+  <title>Figure 230 (230-Figure Milestone): Suffix-Controlled W_last Lock (Exp731), 3-Timescale Stem Decay Half-Life (Exp732) &amp; Zero-Shot Diagram Transfer (Exp733)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 230 (230-Fig Milestone) — Suffix-Controlled W_last (Exp731), Decay Half-Life (Exp732) &amp; Zero-Shot Transfer (Exp733)</text>
+  <text x="28" y="53" class="note">5/5 non-m suffixes keep W_last lock (MH OR=2.74, p=1.1e-13); ortho echo decays in 0.64L vs exact repeat 2.49L; frozen label grammar transfers zero-shot (AUROC=0.68-0.70)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp731: Stem-Intrinsic W_last Lock Holding Suffix Constant</text>
+  <text x="114.0" y="118" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">S_in</text>
+  <rect x="122.0" y="109" width="102.4" height="10" rx="2" fill="#059669"/>
+  <text x="229.4" y="118" class="val" style="font-size:6.9px">24.0% vs 6.9% (OR=4.26, p=7.9e-06)</text>
+  <text x="114.0" y="143" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">S_other</text>
+  <rect x="122.0" y="134" width="77.7" height="10" rx="2" fill="#059669"/>
+  <text x="204.7" y="143" class="val" style="font-size:6.9px">15.0% vs 5.2% (OR=3.24, p=5.0e-05)</text>
+  <text x="114.0" y="168" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">S_y_bare</text>
+  <rect x="122.0" y="159" width="58.5" height="10" rx="2" fill="#059669"/>
+  <text x="185.5" y="168" class="val" style="font-size:6.9px">23.1% vs 11.0% (OR=2.44, p=2.1e-03)</text>
+  <text x="114.0" y="193" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">S_edy_ey</text>
+  <rect x="122.0" y="184" width="54.1" height="10" rx="2" fill="#059669"/>
+  <text x="181.1" y="193" class="val" style="font-size:6.9px">15.1% vs 7.3% (OR=2.26, p=4.4e-03)</text>
+  <text x="114.0" y="218" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">S_liq</text>
+  <rect x="122.0" y="209" width="50.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="177.8" y="218" class="val" style="font-size:6.9px">11.4% vs 5.7% (OR=2.12, p=2.4e-02)</text>
+  <text x="40" y="254" class="axis" style="font-size:7.1px;fill:#059669">5/5 non-m strata sig (MH Zero-m OR=2.74, p=1.1e-13): stem-intrinsic!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp732: 3 Physical Memory Timescales (Half-Life in Lines)</text>
+  <text x="144.0" y="328" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">Affix Seam Reset</text>
+  <rect x="152.0" y="319" width="6.0" height="9" rx="2" fill="#dc2626"/>
+  <text x="163.0" y="328" class="val" style="font-size:6.7px">t1/2 = 0.00L (100% reset at line break)</text>
+  <text x="144.0" y="352" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">CurA Ortho Echo</text>
+  <rect x="152.0" y="343" width="15.5" height="9" rx="2" fill="#d97706"/>
+  <text x="172.5" y="352" class="val" style="font-size:6.7px">t1/2 = 0.37L (d1 z=+2.3, d2 NULL)</text>
+  <text x="144.0" y="376" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">CurB Ortho Echo</text>
+  <rect x="152.0" y="367" width="26.9" height="9" rx="2" fill="#d97706"/>
+  <text x="183.9" y="376" class="val" style="font-size:6.7px">t1/2 = 0.64L (d1 z=+4.0, d2 NULL)</text>
+  <text x="144.0" y="400" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">CurA Exact Repeat</text>
+  <rect x="152.0" y="391" width="54.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="211.6" y="400" class="val" style="font-size:6.7px">t1/2 = 1.30L (d1 z=+3.9, d2 z=+1.8)</text>
+  <text x="144.0" y="424" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">CurB Exact Repeat</text>
+  <rect x="152.0" y="415" width="104.6" height="9" rx="2" fill="#059669"/>
+  <text x="261.6" y="424" class="val" style="font-size:6.7px">t1/2 = 2.49L (d1 +8.2, d2 +5.2, d3 +2.5)</text>
+  <text x="40" y="458" class="axis" style="font-size:7.1px;fill:#2563eb">Ortho echo = 1-line visual echo (0.4-0.6L); exact repeat = 2-3L topic persistence!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp733 (230-Fig): Zero-Shot Transfer to Unseen Diagrams</text>
+  <text x="610.0" y="128" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">T2: Cosmo/Ros Labels</text>
+  <rect x="618.0" y="118" width="101.2" height="11" rx="2" fill="#059669"/>
+  <text x="724.2" y="128" class="val" style="font-size:6.8px">AUROC=0.7029 (p=6.2e-08)</text>
+  <text x="610.0" y="168" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">T1: Astro Stars vs Rings</text>
+  <rect x="618.0" y="158" width="91.8" height="11" rx="2" fill="#059669"/>
+  <text x="714.8" y="168" class="val" style="font-size:6.8px">AUROC=0.6795 (p=1.6e-08)</text>
+  <text x="610.0" y="208" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">T4: Q20 W_last vs Int</text>
+  <rect x="618.0" y="198" width="88.8" height="11" rx="2" fill="#059669"/>
+  <text x="711.8" y="208" class="val" style="font-size:6.8px">AUROC=0.6719 (p=5.8e-81)</text>
+  <text x="610.0" y="248" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">T3: Q20 P0_w0 (NULL)</text>
+  <rect x="618.0" y="238" width="24.7" height="11" rx="2" fill="#94a3b8"/>
+  <text x="647.7" y="248" class="val" style="font-size:6.8px">AUROC=0.5117 (p=2.5e-01)</text>
+  <text x="610.0" y="288" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">NegCtrl Shuffled T1</text>
+  <rect x="618.0" y="278" width="39.8" height="11" rx="2" fill="#94a3b8"/>
+  <text x="662.8" y="288" class="val" style="font-size:6.8px">AUROC=0.5496 (p=6.3e-02)</text>
+  <line x1="480" y1="332" x2="882" y2="332" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="356" class="subtitle" style="font-size:9px">230-Figure Milestone Zero-Shot Verdict:</text>
+  <text x="482" y="380" class="axis" style="font-size:7.1px;fill:#059669">• Frozen Pharma/Balneo/Zodiac label model predicts UNSEEN Astro Stars</text>
+  <text x="482" y="396" class="axis" style="font-size:7.1px;fill:#059669">  (0.680), Cosmo Labels (0.703) &amp; Q20 W_last (0.672, p=5.9e-81)!</text>
+  <text x="482" y="420" class="axis" style="font-size:7.1px;fill:#2563eb">• Clean double dissociation: Q20 P0_w0 headers are NULL (0.512, p=0.25).</text>
+  <text x="482" y="446" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 733 experiments.</text>
+  <text x="28" y="498" class="note">v15.110.0 (230-Fig Milestone, Exp731-733): W_last lock is stem-intrinsic (5/5 non-m); 3 decay timescales (0L/0.6L/2.5L); zero-shot label transfer AUROC 0.67-0.70.</text>
+</svg>

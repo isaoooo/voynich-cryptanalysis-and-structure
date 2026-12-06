@@ -746,6 +746,9 @@ from exp727_725exp_milestone_selfecho_hoax_7of7_gate_decider import run_exp727
 from exp728_universal_length_matched_wlast_lock_across_6_diagram_labels import run_exp728
 from exp729_cross_line_reset_of_orthographic_stem_echo import run_exp729
 from exp730_730exp_milestone_5_physical_diagram_locks_hoax_killer_audit import run_exp730
+from exp731_suffix_controlled_6class_diagram_wlast_lock import run_exp731
+from exp732_multiline_decay_halflife_of_stem_echo_and_exact_repeat import run_exp732
+from exp733_230fig_milestone_zeroshot_physical_feature_transfer_to_unseen_diagrams import run_exp733
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -755,7 +758,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.109.0 — 730 Experiments, 229 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.110.0 — 733 Experiments, 230 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1503,6 +1506,9 @@ def main():
     r728 = run_exp728()
     r729 = run_exp729()
     r730 = run_exp730()
+    r731 = run_exp731()
+    r732 = run_exp732()
+    r733 = run_exp733()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2443,6 +2449,9 @@ def main():
             "exp728_n_classes_sig_wlast": r728["summary"]["n_classes_sig_wlast_of_6"],
             "exp729_curB_adj_ret_pct": r729["summary"]["curB_adj_line_retention_close_pct"],
             "exp730_combined_neglog10_p": r730["summary"]["combined_neg_log10_p"],
+            "exp731_mh_zero_m_or": r731["summary"]["mh_zero_m_or"],
+            "exp732_curB_rep_halflife": r732["summary"]["curB_halflife_rep_lines"],
+            "exp733_zeroshot_cosmo_auroc": r733["summary"]["t2_cosmo_labels_vs_prose_auroc"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

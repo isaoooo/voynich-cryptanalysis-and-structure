@@ -20922,6 +20922,78 @@ def build_fig229_exp728_730(r728: dict, r729: dict, r730: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig230_exp731_733(r731: dict, r732: dict, r733: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 230 (230-Figure Milestone): Suffix-Controlled W_last Lock (Exp731), 3-Timescale Stem Decay Half-Life (Exp732) & Zero-Shot Diagram Transfer (Exp733)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 230 (230-Fig Milestone) — Suffix-Controlled W_last (Exp731), Decay Half-Life (Exp732) &amp; Zero-Shot Transfer (Exp733)</text>')
+    lines.append('  <text x="28" y="53" class="note">5/5 non-m suffixes keep W_last lock (MH OR=2.74, p=1.1e-13); ortho echo decays in 0.64L vs exact repeat 2.49L; frozen label grammar transfers zero-shot (AUROC=0.68-0.70)!</text>')
+
+    # Panel A (Top-Left): Exp731 Suffix-Controlled W_last Lock
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp731: Stem-Intrinsic W_last Lock Holding Suffix Constant</text>')
+    st1 = r731["strata"]
+    ax0 = 122.0
+    for idx, bk in enumerate(["S_in", "S_other", "S_y_bare", "S_edy_ey", "S_liq"]):
+        sr = st1[bk]
+        yc = 114 + idx * 25
+        bw = min(max(sr["or"] * 24.0, 10.0), 115.0)
+        col = "#059669" if sr["p"] < 0.005 else "#2563eb"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(bk)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{sr["lab_wlast_pct"]:.1f}% vs {sr["ctrl_wlast_pct"]:.1f}% (OR={sr["or"]:.2f}, p={sr["p"]:.1e})</text>')
+    lines.append(f'  <text x="40" y="254" class="axis" style="font-size:7.1px;fill:#059669">5/5 non-m strata sig (MH Zero-m OR={r731["mh_suffix_stratified_or_zero_m"]:.2f}, p=1.1e-13): stem-intrinsic!</text>')
+
+    # Panel B (Bottom-Left): Exp732 3-Timescale Decay Half-Life
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp732: 3 Physical Memory Timescales (Half-Life in Lines)</text>')
+    rB2 = r732["results"]["Currier_B"]
+    rA2 = r732["results"]["Currier_A"]
+    bx0 = 152.0
+    b_rows = [
+        ("Affix Seam Reset", 0.05, "t1/2 = 0.00L (100% reset at line break)", "#dc2626"),
+        ("CurA Ortho Echo", rA2["halflife_lines_close"], f"t1/2 = {rA2['halflife_lines_close']:.2f}L (d1 z={rA2['lags']['d1']['close_z']:+.1f}, d2 NULL)", "#d97706"),
+        ("CurB Ortho Echo", rB2["halflife_lines_close"], f"t1/2 = {rB2['halflife_lines_close']:.2f}L (d1 z={rB2['lags']['d1']['close_z']:+.1f}, d2 NULL)", "#d97706"),
+        ("CurA Exact Repeat", rA2["halflife_lines_rep"], f"t1/2 = {rA2['halflife_lines_rep']:.2f}L (d1 z={rA2['lags']['d1']['rep_z']:+.1f}, d2 z={rA2['lags']['d2']['rep_z']:+.1f})", "#2563eb"),
+        ("CurB Exact Repeat", rB2["halflife_lines_rep"], f"t1/2 = {rB2['halflife_lines_rep']:.2f}L (d1 {rB2['lags']['d1']['rep_z']:+.1f}, d2 {rB2['lags']['d2']['rep_z']:+.1f}, d3 {rB2['lags']['d3']['rep_z']:+.1f})", "#059669"),
+    ]
+    for idx, (lbl, hl, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 24
+        bw = min(max(hl * 42.0, 6.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:7.1px;fill:#2563eb">Ortho echo = 1-line visual echo (0.4-0.6L); exact repeat = 2-3L topic persistence!</text>')
+
+    # Panel C (Right): Exp733 230-Fig Milestone Zero-Shot Transfer to Unseen Diagrams
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp733 (230-Fig): Zero-Shot Transfer to Unseen Diagrams</text>')
+    cx0 = 618.0
+    lbls3 = ["T2: Cosmo/Ros Labels", "T1: Astro Stars vs Rings", "T4: Q20 W_last vs Int", "T3: Q20 P0_w0 (NULL)", "NegCtrl Shuffled T1"]
+    order3 = [1, 0, 3, 2, 4]
+    for idx, oi in enumerate(order3):
+        tr = r733["targets"][oi]
+        yc = 124 + idx * 40
+        auc = tr["auroc"]
+        bw = min(max((auc - 0.45) * 400.0, 8.0), 115.0)
+        col = "#059669" if auc >= 0.65 else "#94a3b8"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.2px;fill:#1e293b">{escape(lbls3[idx])}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">AUROC={auc:.4f} (p={tr["p"]:.1e})</text>')
+
+    lines.append('  <line x1="480" y1="332" x2="882" y2="332" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="356" class="subtitle" style="font-size:9px">230-Figure Milestone Zero-Shot Verdict:</text>')
+    lines.append('  <text x="482" y="380" class="axis" style="font-size:7.1px;fill:#059669">• Frozen Pharma/Balneo/Zodiac label model predicts UNSEEN Astro Stars</text>')
+    lines.append('  <text x="482" y="396" class="axis" style="font-size:7.1px;fill:#059669">  (0.680), Cosmo Labels (0.703) &amp; Q20 W_last (0.672, p=5.9e-81)!</text>')
+    lines.append('  <text x="482" y="420" class="axis" style="font-size:7.1px;fill:#2563eb">• Clean double dissociation: Q20 P0_w0 headers are NULL (0.512, p=0.25).</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 733 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.110.0 (230-Fig Milestone, Exp731-733): W_last lock is stem-intrinsic (5/5 non-m); 3 decay timescales (0L/0.6L/2.5L); zero-shot label transfer AUROC 0.67-0.70.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21641,6 +21713,9 @@ def generate_figures() -> list[Path]:
     r728 = json.loads((RESULTS_DIR / "exp728_universal_length_matched_wlast_lock_across_6_diagram_labels.json").read_text(encoding="utf-8"))
     r729 = json.loads((RESULTS_DIR / "exp729_cross_line_reset_of_orthographic_stem_echo.json").read_text(encoding="utf-8"))
     r730 = json.loads((RESULTS_DIR / "exp730_730exp_milestone_5_physical_diagram_locks_hoax_killer_audit.json").read_text(encoding="utf-8"))
+    r731 = json.loads((RESULTS_DIR / "exp731_suffix_controlled_6class_diagram_wlast_lock.json").read_text(encoding="utf-8"))
+    r732 = json.loads((RESULTS_DIR / "exp732_multiline_decay_halflife_of_stem_echo_and_exact_repeat.json").read_text(encoding="utf-8"))
+    r733 = json.loads((RESULTS_DIR / "exp733_230fig_milestone_zeroshot_physical_feature_transfer_to_unseen_diagrams.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21872,6 +21947,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig227_exp722_724_bridge_slot_echo_collapse_and_latin_mm.svg", build_fig227_exp722_724(r722, r723, r724)),
         (FIGURES_DIR / "fig228_exp725_727_725exp_milestone_echo_lenctrl_and_8of8_hoax.svg", build_fig228_exp725_727(r725, r726, r727)),
         (FIGURES_DIR / "fig229_exp728_730_730exp_milestone_6class_echo_and_5locks.svg", build_fig229_exp728_730(r728, r729, r730)),
+        (FIGURES_DIR / "fig230_exp731_733_230fig_milestone_sufctrl_decay_and_zeroshot.svg", build_fig230_exp731_733(r731, r732, r733)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,55 @@
+{
+  "experiment": "Exp733_230Fig_Milestone_ZeroShot_Physical_Feature_Transfer",
+  "milestone": "230-Figure Milestone",
+  "n_train_label_tokens": 705,
+  "n_train_prose_tokens": 20020,
+  "targets": [
+    {
+      "target": "T1_AstroCosmo_Stars_vs_Rings",
+      "n_pos": 84,
+      "n_neg": 1403,
+      "auroc": 0.6795,
+      "p": 1.5622825728225288e-08
+    },
+    {
+      "target": "T2_CosmoRosettes_Labels_vs_Prose",
+      "n_pos": 62,
+      "n_neg": 657,
+      "auroc": 0.7029,
+      "p": 6.240041375920053e-08
+    },
+    {
+      "target": "T3_Q20_P0w0_vs_BodyProse",
+      "n_pos": 292,
+      "n_neg": 11294,
+      "auroc": 0.5117,
+      "p": 0.2470091827172387
+    },
+    {
+      "target": "T4_Q20_Wlast_vs_Interior",
+      "n_pos": 1147,
+      "n_neg": 9246,
+      "auroc": 0.6719,
+      "p": 5.848390179655161e-81
+    },
+    {
+      "target": "NegCtrl_ShuffledWeights_T1",
+      "n_pos": 84,
+      "n_neg": 1403,
+      "auroc": 0.5496,
+      "p": 0.06327420577602423
+    }
+  ],
+  "summary": {
+    "t1_astro_stars_vs_rings_auroc": 0.6795,
+    "t1_astro_stars_vs_rings_p": 1.5622825728225288e-08,
+    "t2_cosmo_labels_vs_prose_auroc": 0.7029,
+    "t2_cosmo_labels_vs_prose_p": 6.240041375920053e-08,
+    "t3_q20_p0w0_auroc": 0.5117,
+    "t3_q20_p0w0_p": 0.2470091827172387,
+    "t4_q20_wlast_auroc": 0.6719,
+    "t4_q20_wlast_p": 5.848390179655161e-81,
+    "negctrl_auroc": 0.5496
+  },
+  "historical_plaintext_words_claimed": 0
+}

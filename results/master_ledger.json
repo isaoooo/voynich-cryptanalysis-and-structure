@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 730,
+  "n_experiments_indexed": 733,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Suffix_Controlled_Test_of_6Class_Diagram_Wlast_Lock",
-      "title_ja": "疑問1：【堅実1・`Exp728` の5/6図版ラベル行末ロック（`OR=2.18〜5.17`）は「接尾辞の共通性（単独ラベル＝行末語尾）」のせいか、接尾辞を固定しても語幹固有に行末へ集まるのか？・W3/W4】同じ接尾辞（例：`-y` のみ、`-l/-r` のみ）の中で比較しても、図版ラベル語幹が非ラベル語幹より行末に偏るかを検証する。（W3/W4）",
-      "why_new_ja": "接尾辞の音韻一致による見かけの効果か、語幹自体の名詞的役割（ラベル対象＝行末スロット）かを切り分けられる。"
+      "id": "Q1_Wlast_DiagramLabel_Share_Across_All_5_Prose_Sections",
+      "title_ja": "疑問1：【堅実1・`Exp731` で語幹固有の行末ロック（`MH OR=2.74`）が確定した今、全5章の本文行末 `W_last` はどれほど図版ラベル語幹で構成されているか？・W3/W4】薬草A・浴場・星章Q20などの行末語が図版ラベル語幹をどれだけ含み、`-m/-y` を除いても一貫した名詞スロットとして機能するかを解剖する。（W3/W4）",
+      "why_new_ja": "本文の「行末＝図版対象／名詞スロット」という構造が全章でどれほど普遍的かを定量化できる。"
     },
     {
-      "id": "Q2_MultiLine_Decay_HalfLife_of_Stem_Echo_and_Exact_Repeat",
-      "title_ja": "疑問2：【堅実2・`Exp729` で次行へ34〜91%残った語幹の綴り反響・同一反復は、何行先（`dLine=0,1,2,3,4,5+`）まで減衰するのか？・W1/W2】改行で100%切れる接辞と対照的に、語幹の反響・反復の半減期（行数）をA/B両方言で測定し、書記の短期記憶・視線窓の物理サイズを特定する。（W1/W2）",
-      "why_new_ja": "語幹反響が1〜2行で消える「書記の短期コピー窓」なのか、段落全体に広がる「話題持続」なのかを確定できる。"
+      "id": "Q2_3Timescale_Decay_Curve_vs_Latin_and_TimmSchinner",
+      "title_ja": "疑問2：【堅実2・`Exp732` の3時間スケール（接辞0行・綴り反響0.4〜0.6行・同一反復1.3〜2.5行）はラテン語やTimm-Schinner自己引用とどう違うか？・W1/W2】同じ段落内減衰曲線測定を中世ラテン語（Apicius/Macer）と自己引用モデル（Timm-Schinner）へ適用し、MS 408 固有の「1行反響＋2.5行反復」がどの生成メカニズムと一致するかを直接比較する。（W1/W2）",
+      "why_new_ja": "自己引用モデルが同じ2重の半減期（0.6行 vs 2.5行）を出せるのか、それとも崩壊するのかを直接検証できる。"
     },
     {
-      "id": "Q3_230Fig_Milestone_Unified_4Axis_Physical_Feature_Table_ZeroShot_Transfer",
-      "title_ja": "疑問3：【本丸・230図表節目 — 4大高耐性物理ロック（至点 `V:a/V:e`・浴場管 `-al`・薬学 `Lf/Lc`・薬草A `w0 S:ol`）から抽出した特徴は、未知の図版ページ（宇宙論・ロゼッタ・星章）へゼロショット転移するか？・W3/W4】`Exp730` で確定した4大高耐性物理ロックを1つの構造特徴表に統合し、学習に一切使っていない宇宙論・ロゼッタ・星章の物理要素（円環・星・小図）を盲検予測できるかを検証する。（W3/W4）",
-      "why_new_ja": "もし未知の図版セクションへゼロショット転移すれば、単なるページ別の思いつきではなく「手稿全体を通じた一貫した物理指示体系」と実証できる。"
+      "id": "Q3_1Line_Structured_Record_Latin_vs_DiagramAware_Hoax_Showdown",
+      "title_ja": "疑問3：【本丸・1行定型ラテン薬草・レシピ記録（行末名詞スロット配置） vs 図版連動手続き偽書の直接対決・W1/W3】これまでの全制約（行内語幹語順ゼロ・改行接辞リセット・3時間スケール減衰・図版ラベル行末ロック・未知図版ゼロショット転移）を、1行定型ラテン記録と図版連動偽書で同時採点し、どちらが実物構造に近いかを検証する。（W1/W3）",
+      "why_new_ja": "「有意味な1行定型記録」と「挿絵を見た偽書」の直接比較に踏み込む核心テストになる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -20917,6 +20917,96 @@
           "role": "positive_claim",
           "raw_p": 0.0005769184648112158,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 731,
+      "exp_id": "Exp731",
+      "script": "src/exp731_suffix_controlled_6class_diagram_wlast_lock.py",
+      "result_json": "results/exp731_suffix_controlled_6class_diagram_wlast_lock.json",
+      "figure": "Fig. 230",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp731_Suffix_Controlled_6Class_Diagram_Wlast_Lock",
+      "headline": "Exp731 (Solid 1): Strict Suffix-Controlled Audit of the 6-Class Diagram Label W_last Lock =========================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp731_zero_m_suffix_ctrl_wlast_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.1422831569713472e-13,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 732,
+      "exp_id": "Exp732",
+      "script": "src/exp732_multiline_decay_halflife_of_stem_echo_and_exact_repeat.py",
+      "result_json": "results/exp732_multiline_decay_halflife_of_stem_echo_and_exact_repeat.json",
+      "figure": "Fig. 230",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp732_MultiLine_Decay_HalfLife_of_Stem_Echo_and_Exact_Repeat",
+      "headline": "Exp732 (Solid 2): Multi-Line Decay Curve & Half-Life of Stem Orthographic Echo & Exact Repeat =============================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp732_curB_d2_exact_rep_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0123,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 733,
+      "exp_id": "Exp733",
+      "script": "src/exp733_230fig_milestone_zeroshot_physical_feature_transfer_to_unseen_diagrams.py",
+      "result_json": "results/exp733_230fig_milestone_zeroshot_physical_feature_transfer_to_unseen_diagrams.json",
+      "figure": "Fig. 230",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp733_230Fig_Milestone_ZeroShot_Physical_Feature_Transfer",
+      "headline": "Exp733 (Core Bet — 230-Figure Milestone): Zero-Shot Transfer of Frozen Physical-Diagram Grammar to Unseen Diagram Domains (Astro/Cosmo Rings, Rosettes & Q20 Star Headers)",
+      "fdr_tests": [
+        {
+          "test_id": "exp733_zeroshot_astro_stars_mw",
+          "role": "positive_claim",
+          "raw_p": 1.5622825728225288e-08,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp733_zeroshot_cosmo_labels_mw",
+          "role": "positive_claim",
+          "raw_p": 6.240041375920053e-08,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp733_zeroshot_q20_wlast_mw",
+          "role": "positive_claim",
+          "raw_p": 5.848390179655161e-81,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp733_zeroshot_q20_p0w0_null",
+          "role": "null_control",
+          "raw_p": 0.2470091827172387,
+          "survives_fdr_005": false
         }
       ]
     }

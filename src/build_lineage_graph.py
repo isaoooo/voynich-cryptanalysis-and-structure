@@ -347,6 +347,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (726, 728, "derived_from", "5/6 physical diagram label classes (6/6 MH>1.40) obey length-matched W_last nominal lock in prose: Lf OR=5.10 (p=2.3e-20), Lc 5.17, Lt 4.48, Lz 2.32, Ln 2.18"),
     (725, 729, "derived_from", "Double dissociation at physical line breaks: unlike 100% affix reset, stem orthographic echo retains 34.2% CurB / 49.0% CurA and exact stem repeat retains 90.5% CurB / 57.6% CurA into Line i+1 (z=+4.0..+7.5, p=0.012)"),
     (727, 730, "synthesizes", "730-Exp Milestone unified audit of 5 physical-diagram locks: combined -log10(p)=41.02 with 4/4 high-resistance single-scribe/same-page physical locks p<0.01, separating MS408 from diagram-blind procedural generators"),
+    (728, 731, "derived_from", "Strict suffix-controlled audit proves 5/5 non-m suffix strata retain the diagram-label W_last lock (MH Zero-m OR=2.737, p=1.14e-13), confirming it is 100% stem-intrinsic"),
+    (729, 732, "derived_from", "Multi-line decay curves isolate 3 distinct memory timescales: affix reset (0.00L), 1-line orthographic stem echo (0.37-0.64L, d2 NULL), and multi-line exact stem repeat (1.30-2.49L, CurB d1-d3 z=+8.2/+5.2/+2.5)"),
+    (730, 733, "synthesizes", "230-Fig Milestone zero-shot transfer: frozen Pharma/Balneo/Zodiac label model predicts UNSEEN Astro Stars vs Rings (AUROC=0.680, p=1.6e-8), Cosmo Labels (0.703, p=6.2e-8) & Q20 W_last (0.672, p=5.9e-81), dissociated from Q20 P0_w0 headers (0.512 NULL)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

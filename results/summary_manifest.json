@@ -1,5 +1,5 @@
 {
-  "version": "15.109.0",
+  "version": "15.110.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -918,6 +918,9 @@
     "exp727_hoax5_gates_of_8": 8,
     "exp728_n_classes_sig_wlast": 5,
     "exp729_curB_adj_ret_pct": 34.2,
-    "exp730_combined_neglog10_p": 41.02
+    "exp730_combined_neglog10_p": 41.02,
+    "exp731_mh_zero_m_or": 2.737,
+    "exp732_curB_rep_halflife": 2.49,
+    "exp733_zeroshot_cosmo_auroc": 0.7029
   }
 }

@@ -679,6 +679,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r728 = load("exp728_universal_length_matched_wlast_lock_across_6_diagram_labels.json")
     r729 = load("exp729_cross_line_reset_of_orthographic_stem_echo.json")
     r730 = load("exp730_730exp_milestone_5_physical_diagram_locks_hoax_killer_audit.json")
+    r731 = load("exp731_suffix_controlled_6class_diagram_wlast_lock.json")
+    r732 = load("exp732_multiline_decay_halflife_of_stem_echo_and_exact_repeat.json")
+    r733 = load("exp733_230fig_milestone_zeroshot_physical_feature_transfer_to_unseen_diagrams.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1972,6 +1975,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp729_curB_adj_line_echo_perm", "positive_claim", float(r729["summary"]["curB_adj_line_close_p"])),
         ("exp730_lock2_zodiac_solstice_fisher", "positive_claim", float(r730["summary"]["lock2_solstice_p"])),
         ("exp730_lock4_balneo_lt_al_fisher", "positive_claim", float(r730["summary"]["lock4_balneo_lt_al_p"])),
+        ("exp731_zero_m_suffix_ctrl_wlast_fisher", "positive_claim", float(r731["zero_m_p"])),
+        ("exp732_curB_d2_exact_rep_perm", "positive_claim", float(r732["results"]["Currier_B"]["lags"]["d2"]["rep_p"])),
+        ("exp733_zeroshot_astro_stars_mw", "positive_claim", float(r733["summary"]["t1_astro_stars_vs_rings_p"])),
+        ("exp733_zeroshot_cosmo_labels_mw", "positive_claim", float(r733["summary"]["t2_cosmo_labels_vs_prose_p"])),
+        ("exp733_zeroshot_q20_wlast_mw", "positive_claim", float(r733["summary"]["t4_q20_wlast_p"])),
+        ("exp733_zeroshot_q20_p0w0_null", "null_control", float(r733["summary"]["t3_q20_p0w0_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

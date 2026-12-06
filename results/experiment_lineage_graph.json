@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 730,
-  "n_edges": 1063,
+  "n_nodes": 733,
+  "n_edges": 1066,
   "status_counts": {
     "refuted": 41,
-    "supported": 596,
+    "supported": 599,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 857,
+    "derived_from": 859,
     "refutes": 16,
-    "synthesizes": 157,
+    "synthesizes": 158,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -24540,7 +24540,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp731",
+          "exp_num": 731,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp729",
@@ -24565,7 +24571,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp732",
+          "exp_num": 732,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp730",
@@ -24585,6 +24597,84 @@
         {
           "exp_id": "Exp727",
           "exp_num": 727,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp733",
+          "exp_num": 733,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp731",
+      "exp_num": 731,
+      "title": "Exp731_Suffix_Controlled_6Class_Diagram_Wlast_Lock",
+      "headline": "Exp731 (Solid 1): Strict Suffix-Controlled Audit of the 6-Class Diagram Label W_last Lock =========================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 230",
+      "script": "src/exp731_suffix_controlled_6class_diagram_wlast_lock.py",
+      "parents": [
+        {
+          "exp_id": "Exp728",
+          "exp_num": 728,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp732",
+      "exp_num": 732,
+      "title": "Exp732_MultiLine_Decay_HalfLife_of_Stem_Echo_and_Exact_Repeat",
+      "headline": "Exp732 (Solid 2): Multi-Line Decay Curve & Half-Life of Stem Orthographic Echo & Exact Repeat =============================================================================================",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 230",
+      "script": "src/exp732_multiline_decay_halflife_of_stem_echo_and_exact_repeat.py",
+      "parents": [
+        {
+          "exp_id": "Exp729",
+          "exp_num": 729,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp733",
+      "exp_num": 733,
+      "title": "Exp733_230Fig_Milestone_ZeroShot_Physical_Feature_Transfer",
+      "headline": "Exp733 (Core Bet — 230-Figure Milestone): Zero-Shot Transfer of Frozen Physical-Diagram Grammar to Unseen Diagram Domains (Astro/Cosmo Rings, Rosettes & Q20 Star Headers)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 230",
+      "script": "src/exp733_230fig_milestone_zeroshot_physical_feature_transfer_to_unseen_diagrams.py",
+      "parents": [
+        {
+          "exp_id": "Exp730",
+          "exp_num": 730,
           "relation": "synthesizes"
         }
       ],
@@ -34157,6 +34247,33 @@
       "target_num": 730,
       "relation": "synthesizes",
       "note": "730-Exp Milestone unified audit of 5 physical-diagram locks: combined -log10(p)=41.02 with 4/4 high-resistance single-scribe/same-page physical locks p<0.01, separating MS408 from diagram-blind procedural generators",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp728",
+      "target": "Exp731",
+      "source_num": 728,
+      "target_num": 731,
+      "relation": "derived_from",
+      "note": "Strict suffix-controlled audit proves 5/5 non-m suffix strata retain the diagram-label W_last lock (MH Zero-m OR=2.737, p=1.14e-13), confirming it is 100% stem-intrinsic",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp729",
+      "target": "Exp732",
+      "source_num": 729,
+      "target_num": 732,
+      "relation": "derived_from",
+      "note": "Multi-line decay curves isolate 3 distinct memory timescales: affix reset (0.00L), 1-line orthographic stem echo (0.37-0.64L, d2 NULL), and multi-line exact stem repeat (1.30-2.49L, CurB d1-d3 z=+8.2/+5.2/+2.5)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp730",
+      "target": "Exp733",
+      "source_num": 730,
+      "target_num": 733,
+      "relation": "synthesizes",
+      "note": "230-Fig Milestone zero-shot transfer: frozen Pharma/Balneo/Zodiac label model predicts UNSEEN Astro Stars vs Rings (AUROC=0.680, p=1.6e-8), Cosmo Labels (0.703, p=6.2e-8) & Q20 W_last (0.672, p=5.9e-81), dissociated from Q20 P0_w0 headers (0.512 NULL)",
       "evidence_source": "curated"
     }
   ]
