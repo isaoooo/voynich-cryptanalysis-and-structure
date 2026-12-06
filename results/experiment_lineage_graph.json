@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 763,
-  "n_edges": 1109,
+  "n_nodes": 766,
+  "n_edges": 1113,
   "status_counts": {
     "refuted": 42,
-    "supported": 621,
+    "supported": 624,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 887,
+    "derived_from": 890,
     "refutes": 17,
-    "synthesizes": 168,
+    "synthesizes": 169,
     "narrows": 37
   },
   "theme_labels_ja": {
@@ -25475,6 +25475,11 @@
           "exp_id": "Exp759",
           "exp_num": 759,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp765",
+          "exp_num": 765,
+          "relation": "derived_from"
         }
       ]
     },
@@ -25628,7 +25633,13 @@
           "relation": "narrows"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp765",
+          "exp_num": 765,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp762",
@@ -25681,6 +25692,91 @@
         {
           "exp_id": "Exp760",
           "exp_num": 760,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp764",
+          "exp_num": 764,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp766",
+          "exp_num": 766,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp764",
+      "exp_num": 764,
+      "title": "Exp764_Zodiac_Va_vs_Edy_Independence_Zero_Edy_Control",
+      "headline": "Exp764 (Solid 1): Are Zodiac @Lz's Two BH-FDR Survivors — D1 (V:a/V:e) and D6 (-edy/-ey) — Independent Seasonal Dials or One Single Winter -edy Surge?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 241",
+      "script": "src/exp764_zodiac_va_vs_edy_independence_zero_edy_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp763",
+          "exp_num": 763,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp765",
+      "exp_num": 765,
+      "title": "Exp765_HerbalA_Full_Content_Vocab_RV_After_Top100_Lev2_Filter",
+      "headline": "Exp765 (Solid 2): Does Herbal-A's Full Content-Stem R/V Sharing (Exp756 p=0.0115) Survive Stripping Lev<=2 Variants of Top-100 Common Stems?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 241",
+      "script": "src/exp765_herbalA_full_content_vocab_rv_after_top100_lev2_filter.py",
+      "parents": [
+        {
+          "exp_id": "Exp756",
+          "exp_num": 756,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp761",
+          "exp_num": 761,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp766",
+      "exp_num": 766,
+      "title": "Exp766_Zodiac_12Month_Declination_vs_6Lang_Months_and_Medieval_Astrology",
+      "headline": "Exp766 (Core Bet — Layer 3 vs Layer 4 Fork): Zodiac @Lz 12-Month Wave vs Astronomical Scalars, Medieval Astrological Tables & 6-Language Month/Sign Vowels",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 241",
+      "script": "src/exp766_zodiac_12month_declination_vs_6lang_months_and_medieval_astrology.py",
+      "parents": [
+        {
+          "exp_id": "Exp763",
+          "exp_num": 763,
           "relation": "synthesizes"
         }
       ],
@@ -35616,6 +35712,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp756",
+      "target": "Exp765",
+      "source_num": 756,
+      "target_num": 765,
+      "relation": "derived_from",
+      "note": "Cited in Exp765 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp758",
       "target": "Exp760",
       "source_num": 758,
@@ -35667,6 +35772,33 @@
       "target_num": 763,
       "relation": "synthesizes",
       "note": "240-Figure Milestone 6-Dial x 4-Physical-Domain BH-FDR census: ONLY 2/24 cells pass BH-FDR < 0.05 and BOTH are Zodiac @Lz Solar Declination (D1 V:a/V:e r=+0.837 q=0.017; D6 -edy/-ey r=-0.925 q=0.034), while Pharma Lf/Lc (0/6), Balneo Lt/Ln (0/6) & Herbal-A Green (0/6) are ALL NULL",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp761",
+      "target": "Exp765",
+      "source_num": 761,
+      "target_num": 765,
+      "relation": "derived_from",
+      "note": "Full Herbal-A content-stem R/V closure: Ranks 31..100 (1.22x, p=0.024) + NonTop100 Lev<=2 (1.84x, p=0.031) account for 100% of R/V sharing while NonTop100 Lev>2 collapses to 0.00x (p=0.643 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp763",
+      "target": "Exp764",
+      "source_num": 763,
+      "target_num": 764,
+      "relation": "derived_from",
+      "note": "Zero-edy control proves Zodiac @Lz V:a/(V:a+ey/ee) survives 100% -edy removal (r=+0.832, p=0.0008, 12/12 JK, Same-Base OR=8.36 p=2.6e-5), with all 3 components (V:a +0.875, -ey/-ee -0.839, -edy -0.896) moving independently",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp763",
+      "target": "Exp766",
+      "source_num": 763,
+      "target_num": 766,
+      "relation": "synthesizes",
+      "note": "17-model Zodiac 12-month showdown: Astronomical 2/2 BH-FDR (Solar Decl +0.837, Daylight +0.795), Medieval Astrology 0/3 NULL, and catches n=12 seasonal collinearity where inverted Latin Signs (r=-0.890) & Hebrew Months (+0.761) also fire",
       "evidence_source": "curated"
     }
   ]

@@ -21757,6 +21757,80 @@ def build_fig240_exp761_763(r761: dict, r762: dict, r763: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig241_exp764_766(r764: dict, r765: dict, r766: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 241: Zodiac Zero-edy Control (Exp764), Herbal-A Full Content R/V Collapse (Exp765) & 12-Month Showdown vs 6 Languages & Astrology (Exp766)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 241 — Zodiac Zero-edy Control (Exp764), Herbal-A R/V Closure (Exp765) &amp; 6-Language/Astrology Showdown (Exp766)</text>')
+    lines.append('  <text x="28" y="53" class="note">Zero-edy V:a still hits r=+0.832 (12/12 JK, Same-Base OR=8.36); Herbal-A NonTop100 Lev&gt;2 = 0.00x NULL; Latin Signs r=-0.890 (inverted!) collinear with Solar Decl.</text>')
+
+    # Panel A (Top-Left): Exp764 Zero-edy Independence Control
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp764: Zodiac @Lz Zero-edy Control (All 3 Move Independently)</text>')
+    ax0 = 160.0
+    s64 = r764["summary"]
+    a_rows = [
+        ("Zero-edy V:a/(a+e)", s64["zero_edy_r"], f"r={s64['zero_edy_r']:+.3f} (p={s64['zero_edy_p']:.4f}, 12/12 JK, SB OR={s64['zero_edy_same_base_or']:.1f})", "#059669"),
+        ("Pure V:a% (all)", r764["components_vs_solar_decl"]["va_share_all"]["r"], f"r={r764['components_vs_solar_decl']['va_share_all']['r']:+.3f} (p={r764['components_vs_solar_decl']['va_share_all']['p']:.4f})", "#0284c7"),
+        ("Pure -ey/-ee% (-edy)", abs(s64["ey_nonedy_r"]), f"r={s64['ey_nonedy_r']:+.3f} (p={s64['ey_nonedy_p']:.4f})", "#7c3aed"),
+        ("Pure -edy% (all)", abs(s64["edy_share_r"]), f"r={s64['edy_share_r']:+.3f} (p={s64['edy_share_p']:.4f})", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 32
+        bw = min(max(rv * 105.0, 10.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="256" class="axis" style="font-size:7.0px;fill:#059669">Removing 100% of -edy leaves V:a vs -ey/-ee fully intact (Same-Base OR=8.36)!</text>')
+
+    # Panel B (Bottom-Left): Exp765 Herbal-A Full Content-Stem R/V Stratification
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp765: Herbal-A Full Content R/V Ratio (Top-100 Lev Filter)</text>')
+    bx0 = 160.0
+    st65 = r765["strata"]
+    b_rows = [
+        ("All Content (NoT30)", st65["All_Content"]["ratio"], f"{st65['All_Content']['ratio']:.2f}x (p={st65['All_Content']['p']:.4f}*)", "#059669"),
+        ("Ranks 31..100", st65["Ranks31_100"]["ratio"], f"{st65['Ranks31_100']['ratio']:.2f}x (p={st65['Ranks31_100']['p']:.4f}*)", "#0284c7"),
+        ("NonT100 Lev<=2", st65["NonTop100_LevLE2"]["ratio"], f"{st65['NonTop100_LevLE2']['ratio']:.2f}x (p={st65['NonTop100_LevLE2']['p']:.4f}*)", "#7c3aed"),
+        ("NonT100 Lev>2", st65["NonTop100_OrthoDist_GT2"]["ratio"], f"{st65['NonTop100_OrthoDist_GT2']['ratio']:.2f}x (0/45 pairs, p={st65['NonTop100_OrthoDist_GT2']['p']:.3f} NULL)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 2.0) * 110.0, 8.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#dc2626">100% of Herbal-A R/V vocab sharing = Top-100 stems + their Lev&lt;=2 variants.</text>')
+
+    # Panel C (Right): Exp766 17-Model Zodiac 12-Month Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp766 (Core): Zodiac @Lz vs Astronomy, Astrology &amp; 6 Languages</text>')
+    cx0 = 636.0
+    top7 = r766["ranked_models"][:7]
+    for idx, row in enumerate(top7):
+        yc = 118 + idx * 30
+        bw = min(max(row["abs_r"] * 105.0, 10.0), 105.0)
+        col = "#059669" if row["group"] == "Astronomical" else ("#d97706" if row["r"] < 0 else "#0284c7")
+        lbl = row["model"].split("_", 1)[1][:19]
+        tag = f"r={row['r']:+.3f} (q={row['q_fdr']:.4f})"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(tag)}</text>')
+
+    lines.append('  <line x1="480" y1="334" x2="882" y2="334" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="358" class="subtitle" style="font-size:8.6px">Layer 3 vs Layer 4 Diagnostic Catch (n=12 Collinearity):</text>')
+    lines.append('  <text x="482" y="382" class="val" style="font-size:7.1px;fill:#059669">• Astronomy: 2/2 BH-FDR (Solar Decl +0.837, Daylight +0.795).</text>')
+    lines.append('  <text x="482" y="400" class="axis" style="font-size:7.1px;fill:#dc2626">• Medieval Astrology (Diurnal, Ptolemy, Hemi): 0/3 BH-FDR NULL.</text>')
+    lines.append('  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#d97706">• Caution: Latin Signs hits r=-0.890 (INVERTED sign!) &amp; Hebrew +0.761 —</text>')
+    lines.append('  <text x="482" y="434" class="axis" style="font-size:7.0px;fill:#1e293b">  n=12 seasonal collinearity must be decoupled via partial r &amp; non-a/e features!</text>')
+    lines.append('  <text x="482" y="454" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 766 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.121.0 (Exp764-766): Zero-edy V:a survives (r=+0.832, SB OR=8.36); Herbal-A Lev&gt;2 = 0.00x; n=12 Latin-Signs collinearity caught.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22509,6 +22583,9 @@ def generate_figures() -> list[Path]:
     r761 = json.loads((RESULTS_DIR / "exp761_herbalA_exclusive_rv_stems_ortho_echo_vs_distinct_vocab.json").read_text(encoding="utf-8"))
     r762 = json.loads((RESULTS_DIR / "exp762_zodiac_summer_va_flip_outer_vs_inner_ring_and_decan_angle.json").read_text(encoding="utf-8"))
     r763 = json.loads((RESULTS_DIR / "exp763_240fig_milestone_6dial_x_4domain_productive_parameter_census.json").read_text(encoding="utf-8"))
+    r764 = json.loads((RESULTS_DIR / "exp764_zodiac_va_vs_edy_independence_zero_edy_control.json").read_text(encoding="utf-8"))
+    r765 = json.loads((RESULTS_DIR / "exp765_herbalA_full_content_vocab_rv_after_top100_lev2_filter.json").read_text(encoding="utf-8"))
+    r766 = json.loads((RESULTS_DIR / "exp766_zodiac_12month_declination_vs_6lang_months_and_medieval_astrology.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22751,6 +22828,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig238_exp755_757_zodiac_jackknife_herbal_leaf_and_linear_ctrl.svg", build_fig238_exp755_757(r755, r756, r757)),
         (FIGURES_DIR / "fig239_exp758_760_760exp_milestone_zodiac_flip_herbal_excl_and_va_dial.svg", build_fig239_exp758_760(r758, r759, r760)),
         (FIGURES_DIR / "fig240_exp761_763_240fig_milestone_herbal_ortho_zodiac_rings_and_6x4_census.svg", build_fig240_exp761_763(r761, r762, r763)),
+        (FIGURES_DIR / "fig241_exp764_766_zero_edy_herbal_closure_and_6lang_zodiac.svg", build_fig241_exp764_766(r764, r765, r766)),
     ]
     written = []
     for path, content in outputs:

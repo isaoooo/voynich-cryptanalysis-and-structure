@@ -641,6 +641,9 @@ def sync_paper_numbers() -> Path:
     r761 = load("exp761_herbalA_exclusive_rv_stems_ortho_echo_vs_distinct_vocab.json")
     r762 = load("exp762_zodiac_summer_va_flip_outer_vs_inner_ring_and_decan_angle.json")
     r763 = load("exp763_240fig_milestone_6dial_x_4domain_productive_parameter_census.json")
+    r764 = load("exp764_zodiac_va_vs_edy_independence_zero_edy_control.json")
+    r765 = load("exp765_herbalA_full_content_vocab_rv_after_top100_lev2_filter.json")
+    r766 = load("exp766_zodiac_12month_declination_vs_6lang_months_and_medieval_astrology.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1449,6 +1452,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenSixOneOrthoP}}{{{r761['summary']['ortho_distant_p']:.3f}}}",
         f"\\newcommand{{\\ExpSevenSixTwoOuterR}}{{{r762['summary']['outer_r']:+.3f}}}",
         f"\\newcommand{{\\ExpSevenSixThreeNFdr}}{{{r763['summary']['n_fdr_survivors_of_24']}}}",
+        f"\\newcommand{{\\ExpSevenSixFourZeroEdyR}}{{{r764['summary']['zero_edy_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSevenSixFiveOrthoP}}{{{r765['summary']['nontop100_orthodist_p']:.3f}}}",
+        f"\\newcommand{{\\ExpSevenSixSixTopR}}{{{r766['summary']['top_model_r']:+.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

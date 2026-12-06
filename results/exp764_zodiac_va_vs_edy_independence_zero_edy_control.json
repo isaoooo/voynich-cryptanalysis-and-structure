@@ -1,0 +1,183 @@
+{
+  "experiment": "Exp764_Zodiac_Va_vs_Edy_Independence_Zero_Edy_Control",
+  "zero_edy_va_vs_ey": {
+    "r": 0.8316,
+    "p": 0.0007983671028551978,
+    "jk_n_sig_of_12": 12,
+    "jk_min_r": 0.7882,
+    "all_hi_vs_lo_or": 7.082,
+    "all_hi_vs_lo_p": 9.018158879857896e-08,
+    "same_base_hi_vs_lo_or": 8.364,
+    "same_base_hi_vs_lo_p": 2.5999192559839665e-05
+  },
+  "components_vs_solar_decl": {
+    "edy_share_all": {
+      "r": -0.896,
+      "p": 8.024748162703508e-05
+    },
+    "ey_ee_share_nonedy": {
+      "r": -0.8386,
+      "p": 0.0006534296970650445
+    },
+    "va_share_all": {
+      "r": 0.8752,
+      "p": 0.0001925007296486346
+    }
+  },
+  "months": [
+    {
+      "folio": "f70v2",
+      "sign": "Pisces",
+      "decl": -6.07,
+      "n_tot": 34,
+      "n_edy": 0,
+      "na_noedy": 22,
+      "ne_noedy": 1,
+      "va_zero_edy_pct": 95.7,
+      "edy_pct": 0.0,
+      "ey_nonedy_pct": 2.9
+    },
+    {
+      "folio": "f70v1",
+      "sign": "Aries",
+      "decl": 6.07,
+      "n_tot": 25,
+      "n_edy": 0,
+      "na_noedy": 16,
+      "ne_noedy": 2,
+      "va_zero_edy_pct": 88.9,
+      "edy_pct": 0.0,
+      "ey_nonedy_pct": 8.0
+    },
+    {
+      "folio": "f71r",
+      "sign": "Taurus",
+      "decl": 16.57,
+      "n_tot": 17,
+      "n_edy": 0,
+      "na_noedy": 11,
+      "ne_noedy": 2,
+      "va_zero_edy_pct": 84.6,
+      "edy_pct": 0.0,
+      "ey_nonedy_pct": 11.8
+    },
+    {
+      "folio": "f71v",
+      "sign": "Gemini",
+      "decl": 22.64,
+      "n_tot": 22,
+      "n_edy": 0,
+      "na_noedy": 17,
+      "ne_noedy": 0,
+      "va_zero_edy_pct": 100.0,
+      "edy_pct": 0.0,
+      "ey_nonedy_pct": 0.0
+    },
+    {
+      "folio": "f72r1",
+      "sign": "Cancer",
+      "decl": 22.64,
+      "n_tot": 23,
+      "n_edy": 0,
+      "na_noedy": 18,
+      "ne_noedy": 1,
+      "va_zero_edy_pct": 94.7,
+      "edy_pct": 0.0,
+      "ey_nonedy_pct": 4.3
+    },
+    {
+      "folio": "f72r2",
+      "sign": "Leo",
+      "decl": 16.57,
+      "n_tot": 31,
+      "n_edy": 0,
+      "na_noedy": 19,
+      "ne_noedy": 1,
+      "va_zero_edy_pct": 95.0,
+      "edy_pct": 0.0,
+      "ey_nonedy_pct": 3.2
+    },
+    {
+      "folio": "f72r3",
+      "sign": "Virgo",
+      "decl": 6.07,
+      "n_tot": 39,
+      "n_edy": 0,
+      "na_noedy": 23,
+      "ne_noedy": 3,
+      "va_zero_edy_pct": 88.5,
+      "edy_pct": 0.0,
+      "ey_nonedy_pct": 7.7
+    },
+    {
+      "folio": "f72v3",
+      "sign": "Libra",
+      "decl": -6.07,
+      "n_tot": 34,
+      "n_edy": 1,
+      "na_noedy": 12,
+      "ne_noedy": 8,
+      "va_zero_edy_pct": 60.0,
+      "edy_pct": 2.9,
+      "ey_nonedy_pct": 24.2
+    },
+    {
+      "folio": "f72v2",
+      "sign": "Scorpio",
+      "decl": -16.57,
+      "n_tot": 31,
+      "n_edy": 2,
+      "na_noedy": 8,
+      "ne_noedy": 4,
+      "va_zero_edy_pct": 66.7,
+      "edy_pct": 6.5,
+      "ey_nonedy_pct": 13.8
+    },
+    {
+      "folio": "f72v1",
+      "sign": "Sagittarius",
+      "decl": -22.64,
+      "n_tot": 28,
+      "n_edy": 2,
+      "na_noedy": 5,
+      "ne_noedy": 9,
+      "va_zero_edy_pct": 35.7,
+      "edy_pct": 7.1,
+      "ey_nonedy_pct": 34.6
+    },
+    {
+      "folio": "f73r",
+      "sign": "Capricorn",
+      "decl": -22.64,
+      "n_tot": 30,
+      "n_edy": 6,
+      "na_noedy": 9,
+      "ne_noedy": 7,
+      "va_zero_edy_pct": 56.2,
+      "edy_pct": 20.0,
+      "ey_nonedy_pct": 29.2
+    },
+    {
+      "folio": "f73v",
+      "sign": "Aquarius",
+      "decl": -16.57,
+      "n_tot": 30,
+      "n_edy": 2,
+      "na_noedy": 6,
+      "ne_noedy": 9,
+      "va_zero_edy_pct": 40.0,
+      "edy_pct": 6.7,
+      "ey_nonedy_pct": 32.1
+    }
+  ],
+  "summary": {
+    "zero_edy_r": 0.8316,
+    "zero_edy_p": 0.0007983671028551978,
+    "zero_edy_same_base_or": 8.364,
+    "zero_edy_same_base_p": 2.5999192559839665e-05,
+    "edy_share_r": -0.896,
+    "edy_share_p": 8.024748162703508e-05,
+    "ey_nonedy_r": -0.8386,
+    "ey_nonedy_p": 0.0006534296970650445
+  }
+}

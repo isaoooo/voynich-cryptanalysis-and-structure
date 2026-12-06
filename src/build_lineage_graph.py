@@ -383,6 +383,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (759, 761, "narrows", "Removing stems within Lev<=2 of Top-100 common stems collapses Herbal-A R/V HerbalA-Exclusive sharing from 5.37x to 0.00x (0/45 pairs, p=0.643 NULL), proving R/V exclusive sharing consists of local ortho-variants of common stems"),
     (758, 762, "derived_from", "Spatial resolution of Zodiac @Lz: BOTH Outer (r=+0.917, p=2.7e-5) and Inner (r=+0.769, p=0.0034) concentric nymph rings track Solar Declination in lockstep (r=+0.853, diff -1.5pp NULL), while within-month decan slope is NULL (r=-0.396, p=0.203)"),
     (760, 763, "synthesizes", "240-Figure Milestone 6-Dial x 4-Physical-Domain BH-FDR census: ONLY 2/24 cells pass BH-FDR < 0.05 and BOTH are Zodiac @Lz Solar Declination (D1 V:a/V:e r=+0.837 q=0.017; D6 -edy/-ey r=-0.925 q=0.034), while Pharma Lf/Lc (0/6), Balneo Lt/Ln (0/6) & Herbal-A Green (0/6) are ALL NULL"),
+    (763, 764, "derived_from", "Zero-edy control proves Zodiac @Lz V:a/(V:a+ey/ee) survives 100% -edy removal (r=+0.832, p=0.0008, 12/12 JK, Same-Base OR=8.36 p=2.6e-5), with all 3 components (V:a +0.875, -ey/-ee -0.839, -edy -0.896) moving independently"),
+    (761, 765, "derived_from", "Full Herbal-A content-stem R/V closure: Ranks 31..100 (1.22x, p=0.024) + NonTop100 Lev<=2 (1.84x, p=0.031) account for 100% of R/V sharing while NonTop100 Lev>2 collapses to 0.00x (p=0.643 NULL)"),
+    (763, 766, "synthesizes", "17-model Zodiac 12-month showdown: Astronomical 2/2 BH-FDR (Solar Decl +0.837, Daylight +0.795), Medieval Astrology 0/3 NULL, and catches n=12 seasonal collinearity where inverted Latin Signs (r=-0.890) & Hebrew Months (+0.761) also fire"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

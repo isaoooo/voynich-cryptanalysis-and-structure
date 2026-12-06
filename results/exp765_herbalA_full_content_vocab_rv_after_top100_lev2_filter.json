@@ -1,0 +1,38 @@
+{
+  "experiment": "Exp765_HerbalA_Full_Content_Vocab_RV_After_Top100_Lev2_Filter",
+  "n_rv_pairs": 45,
+  "n_dist_pairs": 352,
+  "strata": {
+    "All_Content": {
+      "rv_mean": 0.0762,
+      "dist_mean": 0.0601,
+      "ratio": 1.268,
+      "p": 0.020542975196749764
+    },
+    "Ranks31_100": {
+      "rv_mean": 0.2459,
+      "dist_mean": 0.202,
+      "ratio": 1.218,
+      "p": 0.024265650063187254
+    },
+    "NonTop100_LevLE2": {
+      "rv_mean": 0.0248,
+      "dist_mean": 0.0135,
+      "ratio": 1.837,
+      "p": 0.030901836783367994
+    },
+    "NonTop100_OrthoDist_GT2": {
+      "rv_mean": 0.0,
+      "dist_mean": 0.0007,
+      "ratio": 0.0,
+      "p": 0.6426286548177247
+    }
+  },
+  "summary": {
+    "all_content_p": 0.020542975196749764,
+    "ranks31_100_p": 0.024265650063187254,
+    "nontop100_levle2_p": 0.030901836783367994,
+    "nontop100_orthodist_ratio": 0.0,
+    "nontop100_orthodist_p": 0.6426286548177247
+  }
+}

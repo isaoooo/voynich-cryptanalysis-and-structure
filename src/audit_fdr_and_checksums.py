@@ -711,6 +711,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r761 = load("exp761_herbalA_exclusive_rv_stems_ortho_echo_vs_distinct_vocab.json")
     r762 = load("exp762_zodiac_summer_va_flip_outer_vs_inner_ring_and_decan_angle.json")
     r763 = load("exp763_240fig_milestone_6dial_x_4domain_productive_parameter_census.json")
+    r764 = load("exp764_zodiac_va_vs_edy_independence_zero_edy_control.json")
+    r765 = load("exp765_herbalA_full_content_vocab_rv_after_top100_lev2_filter.json")
+    r766 = load("exp766_zodiac_12month_declination_vs_6lang_months_and_medieval_astrology.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2062,6 +2065,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp762_zodiac_inner_ring_solar_decl_spearman", "positive_claim", float(r762["summary"]["inner_p"])),
         ("exp762_zodiac_within_month_decan_null", "null_control", float(r762["summary"]["decan_p"])),
         ("exp763_census_zodiac_edy_ey_solar_decl_spearman", "positive_claim", float(next(c["p"] for c in r763["cells"] if c["domain"] == "P1_Zodiac_SolarDecl" and c["dial"] == "D6_Edy_vs_Ey"))),
+        ("exp764_zodiac_zero_edy_va_solar_decl_spearman", "positive_claim", float(r764["summary"]["zero_edy_p"])),
+        ("exp764_zodiac_zero_edy_same_base_fisher", "positive_claim", float(r764["summary"]["zero_edy_same_base_p"])),
+        ("exp765_herbalA_nontop100_levle2_rv_mw", "positive_claim", float(r765["summary"]["nontop100_levle2_p"])),
+        ("exp765_herbalA_nontop100_orthodist_rv_null", "null_control", float(r765["summary"]["nontop100_orthodist_p"])),
+        ("exp766_zodiac_posctrl_latin_italian_months", "positive_claim", float(r766["summary"]["posctrl_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

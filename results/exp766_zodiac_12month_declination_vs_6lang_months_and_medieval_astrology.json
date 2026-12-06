@@ -1,0 +1,174 @@
+{
+  "experiment": "Exp766_Zodiac_12Month_Declination_vs_6Lang_Months_and_Medieval_Astrology",
+  "positive_control_latin_vs_italian_months": {
+    "r": 0.9048,
+    "p": 5.2491765567408576e-05
+  },
+  "ranked_models": [
+    {
+      "model": "C7_Latin_Signs",
+      "group": "Linguistic_6Lang",
+      "r": -0.89,
+      "abs_r": 0.89,
+      "p": 0.00010539740366314927,
+      "q_fdr": 0.001792,
+      "survives_fdr_005": true
+    },
+    {
+      "model": "A1_Solar_Declination_0param",
+      "group": "Astronomical",
+      "r": 0.8366,
+      "abs_r": 0.8366,
+      "p": 0.0006933663849484285,
+      "q_fdr": 0.005894,
+      "survives_fdr_005": true
+    },
+    {
+      "model": "A2_Daylight_45N_0param",
+      "group": "Astronomical",
+      "r": 0.7951,
+      "abs_r": 0.7951,
+      "p": 0.001994597846301114,
+      "q_fdr": 0.011303,
+      "survives_fdr_005": true
+    },
+    {
+      "model": "C6_Hebrew_Months",
+      "group": "Linguistic_6Lang",
+      "r": 0.7609,
+      "abs_r": 0.7609,
+      "p": 0.004053250899688904,
+      "q_fdr": 0.017226,
+      "survives_fdr_005": true
+    },
+    {
+      "model": "C5_Spanish_Months",
+      "group": "Linguistic_6Lang",
+      "r": 0.7265,
+      "abs_r": 0.7265,
+      "p": 0.007451182557365065,
+      "q_fdr": 0.023387,
+      "survives_fdr_005": true
+    },
+    {
+      "model": "C11_Spanish_Signs",
+      "group": "Linguistic_6Lang",
+      "r": -0.7202,
+      "abs_r": 0.7202,
+      "p": 0.008254346720625515,
+      "q_fdr": 0.023387,
+      "survives_fdr_005": true
+    },
+    {
+      "model": "C8_Italian_Signs",
+      "group": "Linguistic_6Lang",
+      "r": -0.6685,
+      "abs_r": 0.6685,
+      "p": 0.01748053439642478,
+      "q_fdr": 0.042453,
+      "survives_fdr_005": true
+    },
+    {
+      "model": "B3_Northern_vs_Southern_Hemi",
+      "group": "Astrological",
+      "r": 0.6287,
+      "abs_r": 0.6287,
+      "p": 0.028524614812521887,
+      "q_fdr": 0.060615,
+      "survives_fdr_005": false
+    },
+    {
+      "model": "B2_Ptolemaic_Planetary_Sphere",
+      "group": "Astrological",
+      "r": -0.5513,
+      "abs_r": 0.5513,
+      "p": 0.0632006177112518,
+      "q_fdr": 0.115811,
+      "survives_fdr_005": false
+    },
+    {
+      "model": "C4_French_Months",
+      "group": "Linguistic_6Lang",
+      "r": 0.543,
+      "abs_r": 0.543,
+      "p": 0.06812417962879429,
+      "q_fdr": 0.115811,
+      "survives_fdr_005": false
+    },
+    {
+      "model": "C2_Italian_Months",
+      "group": "Linguistic_6Lang",
+      "r": 0.5261,
+      "abs_r": 0.5261,
+      "p": 0.07889758894765413,
+      "q_fdr": 0.121933,
+      "survives_fdr_005": false
+    },
+    {
+      "model": "C1_Latin_Months",
+      "group": "Linguistic_6Lang",
+      "r": 0.3993,
+      "abs_r": 0.3993,
+      "p": 0.1985193102209191,
+      "q_fdr": 0.281236,
+      "survives_fdr_005": false
+    },
+    {
+      "model": "C9_German_Signs",
+      "group": "Linguistic_6Lang",
+      "r": -0.3698,
+      "abs_r": 0.3698,
+      "p": 0.2368041262923482,
+      "q_fdr": 0.309667,
+      "survives_fdr_005": false
+    },
+    {
+      "model": "C10_French_Signs",
+      "group": "Linguistic_6Lang",
+      "r": -0.3416,
+      "abs_r": 0.3416,
+      "p": 0.27708293713858906,
+      "q_fdr": 0.336458,
+      "survives_fdr_005": false
+    },
+    {
+      "model": "C12_Hebrew_Signs",
+      "group": "Linguistic_6Lang",
+      "r": 0.3258,
+      "abs_r": 0.3258,
+      "p": 0.30140873728178663,
+      "q_fdr": 0.341597,
+      "survives_fdr_005": false
+    },
+    {
+      "model": "C3_German_Months",
+      "group": "Linguistic_6Lang",
+      "r": 0.2962,
+      "abs_r": 0.2962,
+      "p": 0.3499270494265768,
+      "q_fdr": 0.371797,
+      "survives_fdr_005": false
+    },
+    {
+      "model": "B1_Diurnal_vs_Nocturnal",
+      "group": "Astrological",
+      "r": -0.0725,
+      "abs_r": 0.0725,
+      "p": 0.8227117876385076,
+      "q_fdr": 0.822712,
+      "survives_fdr_005": false
+    }
+  ],
+  "summary": {
+    "posctrl_r": 0.9048,
+    "posctrl_p": 5.2491765567408576e-05,
+    "n_astronomical_fdr": 2,
+    "n_astrological_fdr": 0,
+    "n_linguistic_fdr": 5,
+    "top_model": "C7_Latin_Signs",
+    "top_model_r": -0.89,
+    "top_model_p": 0.00010539740366314927,
+    "best_linguistic_model": "C7_Latin_Signs",
+    "best_linguistic_p": 0.00010539740366314927
+  }
+}
