@@ -19225,6 +19225,88 @@ def build_fig208_exp665_667(r665: dict, r666: dict, r667: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig209_exp668_670(r668: dict, r669: dict, r670: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 209 (670-Exp Milestone, v15.89.0): Balneo aiin% Tracks -edy/-ar Register (exp668), External Phonotactic vs Line-Lock Benchmark (exp669) & Full-MS 206-Folio f86v6 Scan (exp670)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 209 (670-Exp Milestone) — Balneo -edy/-ar Link (exp668), External Line-Lock (exp669) &amp; 206-Folio f86v6 Scan (exp670)</text>')
+    lines.append('  <text x="28" y="53" class="note">Balneo aiin% tracks -edy (r=+0.68) vs -ar (r=-0.64) even with qo- removed; MS 408 beats external W_last OR by 16x; f86v6 = H_B (+5.5 SD from S)!</text>')
+
+    # Panel A (Top-Left): Exp668 Balneo Folio aiin% Drivers (All vs Non-qo Control)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp668: What Drives Balneo aiin% (20 Folios, All vs Non-qo)</text>')
+    c68 = r668["folio_register_correlations"]
+    a_rows = [
+        ("-edy% (Comm A)", c68["edy_pct"]["all_r"], c68["edy_pct"]["noqo_r"]),
+        ("Comm A Score", c68["comm_a"]["all_r"], c68["comm_a"]["noqo_r"]),
+        ("Lag-1 Adj Folio", r668["physical_parchment"]["lag1_autocorr_r"], 0.0),
+        ("qo-% (NULL)", c68["qo_pct"]["all_r"], c68["qo_pct"]["noqo_r"]),
+        ("-in_n% (NULL)", c68["in_n_pct"]["all_r"], c68["in_n_pct"]["noqo_r"]),
+        ("-ar% (Comm B)", c68["ar_pct"]["all_r"], c68["ar_pct"]["noqo_r"]),
+    ]
+    x_zero = 235.0
+    lines.append(f'  <line x1="{x_zero:.1f}" y1="104" x2="{x_zero:.1f}" y2="236" stroke="#64748b" stroke-width="1"/>')
+    for i, (lbl, ra, rn) in enumerate(a_rows):
+        yc = 115 + i * 21
+        lines.append(f'  <text x="128" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">{lbl}</text>')
+        bw = abs(ra) * 95.0
+        xb = x_zero if ra >= 0 else x_zero - bw
+        col = "#059669" if ra >= 0.4 else ("#dc2626" if ra <= -0.4 else "#94a3b8")
+        lines.append(f'  <rect x="{xb:.1f}" y="{yc - 5}" width="{max(2.0, bw):.1f}" height="10" rx="1.5" fill="{col}"/>')
+        txt_extra = f"r={ra:+.2f} (no-qo {rn:+.2f})" if lbl != "Lag-1 Adj Folio" else f"r={ra:+.2f} (p=0.017)"
+        lines.append(f'  <text x="336" y="{yc + 4}" class="val" style="font-size:5.6px;fill:#0f172a">{txt_extra}</text>')
+    lines.append('  <text x="40" y="258" class="axis" style="font-size:5.7px;fill:#475569">Bifolio B1..B5 R^2=45.6% (p=0.042) | aiin tracks -edy (+0.68, p=0.001) vs ain tracks -ar (-0.64, p=0.002)!</text>')
+
+    # Panel B (Bottom-Left): Exp669 External Cross-Linguistic Benchmark
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp669: External Benchmark — Phonotactics (V) vs Line-Lock (OR)</text>')
+    for i, cr in enumerate(r669["corpora"][:5]):
+        yc = 326 + i * 25
+        bw = max(3.0, min(180.0, (cr["top1_wlast_or"] / 21.0) * 180.0))
+        col = "#dc2626" if cr["corpus"] == "Voynich_MS408_Actual" else "#64748b"
+        nm = cr["corpus"].replace("Voynich_", "").replace("_Prose", "")
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">{nm}</text>')
+        lines.append(f'  <rect x="136" y="{yc - 5}" width="{bw:.1f}" height="10" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{141 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">OR={cr["top1_wlast_or"]:5.2f} | BestV={cr["best_pair_cramers_v"]:.2f} | J={cr["joint_score_or_x_v"]:.2f}</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:5.9px;fill:#dc2626">MS 408 W_last OR=20.02 = 16.0x Max External (1.25) &amp; Joint 8.1x (8.28 vs 1.03)!</text>')
+    lines.append('  <text x="40" y="473" class="axis" style="font-size:5.7px;fill:#475569">Natural langs match phonotactic V (Latin 0.85, Italian 0.92, Pinyin 1.00) but NEVER lock W_last!</text>')
+
+    # Panel C (Right): Exp670 670-Exp Milestone Full-MS 206-Folio f86v6 Scan
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp670 (670-Exp Milestone): Full-MS 206-Folio Scan for f86v6</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:6.0px;fill:#64748b">7D Joint Odd-&gt;Even Centroid r=+0.901 (p=1.7e-13) | Top Nearest Neighbors:</text>')
+    lines.append('  <text x="482" y="128" class="val" style="font-size:6.1px;fill:#2563eb">1) Substrate 4D Alone (9/10 H_B or Q14!): -l%, V:a%, aiin%, Vocab</text>')
+    for i, x in enumerate(r670["nearest_neighbors"]["substrate_4d"][:5]):
+        yc = 146 + i * 19
+        bw = max(4.0, x["cos"] * 145.0)
+        lines.append(f'  <text x="546" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">{x["folio"]} ({x["sec"]})</text>')
+        lines.append(f'  <rect x="550" y="{yc - 5}" width="{bw:.1f}" height="10" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <text x="{555 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">cos={x["cos"]:+.3f} (-l {x["l_pct"]:.0f}%, aiin {x["aiin_pct"]:.0f}%)</text>')
+
+    lines.append('  <text x="482" y="256" class="val" style="font-size:6.1px;fill:#7c3aed">2) Combined Joint 7D Profile (5 H_B, 4 H_A, 1 S):</text>')
+    for i, x in enumerate(r670["nearest_neighbors"]["joint_7d"][:5]):
+        yc = 274 + i * 19
+        bw = max(4.0, x["cos"] * 145.0)
+        lines.append(f'  <text x="546" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">{x["folio"]} ({x["sec"]})</text>')
+        lines.append(f'  <rect x="550" y="{yc - 5}" width="{bw:.1f}" height="10" rx="1.5" fill="#7c3aed"/>')
+        lines.append(f'  <text x="{555 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">cos={x["cos"]:+.3f} (pf {x["l0_pf_pct"]:.0f}%, L/P {x["lpp"]:.1f})</text>')
+
+    lines.append('  <line x1="480" y1="376" x2="884" y2="376" stroke="#cbd5e1" stroke-width="1"/>')
+    zhb = r670["f86v6_zscores"]["in_H_B"]
+    zs = r670["f86v6_zscores"]["in_S"]
+    lines.append(f'  <text x="482" y="396" class="val" style="font-size:6.1px;fill:#059669">Within H_B (n={zhb["n_folios"]}): Substrate normal (-l z={zhb["z_l_pct"]:+.2f}, aiin z={zhb["z_aiin_pct"]:+.2f})</text>')
+    lines.append(f'  <text x="492" y="412" class="axis" style="font-size:5.9px;fill:#0f172a">Elevated L0_pf (z={zhb["z_l0_pf"]:+.2f}) &amp; long paragraphs (L/P z={zhb["z_lpp"]:+.2f})</text>')
+    lines.append(f'  <text x="482" y="432" class="val" style="font-size:6.1px;fill:#dc2626">Within S (n={zs["n_folios"]}): EXTREME OUTLIER! L0_pf z={zs["z_l0_pf"]:+.2f}, qo z={zs["z_w0_qo"]:+.2f}, -l z={zs["z_l_pct"]:+.2f}</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:5.9px;fill:#0f172a">Verdict: f86v6 is a header-dense, long-paragraph Herbal-B page (NOT a Q20 Stars folio)!</text>')
+    lines.append('  <text x="482" y="470" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 670 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.89.0 (670-Exp Milestone, Exp668-670): Balneo aiin% tracks -edy/-ar (r=+0.68/-0.64); MS 408 W_last lock 16x external; f86v6 = header-dense H_B.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19881,6 +19963,9 @@ def generate_figures() -> list[Path]:
     r665 = json.loads((RESULTS_DIR / "exp665_continuing_m_vs_enclitic_ybare_complementary_distribution.json").read_text(encoding="utf-8"))
     r666 = json.loads((RESULTS_DIR / "exp666_within_hand2_balneo_ain_uniformity_and_syntax.json").read_text(encoding="utf-8"))
     r667 = json.loads((RESULTS_DIR / "exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars.json").read_text(encoding="utf-8"))
+    r668 = json.loads((RESULTS_DIR / "exp668_balneo_folio_aiin_swing_parchment_vs_register.json").read_text(encoding="utf-8"))
+    r669 = json.loads((RESULTS_DIR / "exp669_external_benchmark_99pct_phonotactic_line_closer_split.json").read_text(encoding="utf-8"))
+    r670 = json.loads((RESULTS_DIR / "exp670_670exp_milestone_f86v6_full_ms_2axis_scan.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -20091,6 +20176,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig206_exp659_661_660exp_milestone_aiin_domain_wordwide_anova_and_ybare_closer.svg", build_fig206_exp659_661(r659, r660, r661)),
         (FIGURES_DIR / "fig207_exp662_664_ybare_enclitic_hand2_ain_and_12d_boundary_map.svg", build_fig207_exp662_664(r662, r663, r664)),
         (FIGURES_DIR / "fig208_exp665_667_m_vs_ybare_99pct_balneo_folios_and_q14_unified_hb.svg", build_fig208_exp665_667(r665, r666, r667)),
+        (FIGURES_DIR / "fig209_exp668_670_670exp_milestone_balneo_edy_ar_external_linelock_and_f86v6_scan.svg", build_fig209_exp668_670(r668, r669, r670)),
     ]
     written = []
     for path, content in outputs:

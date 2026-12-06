@@ -616,6 +616,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r665 = load("exp665_continuing_m_vs_enclitic_ybare_complementary_distribution.json")
     r666 = load("exp666_within_hand2_balneo_ain_uniformity_and_syntax.json")
     r667 = load("exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars.json")
+    r668 = load("exp668_balneo_folio_aiin_swing_parchment_vs_register.json")
+    r669 = load("exp669_external_benchmark_99pct_phonotactic_line_closer_split.json")
+    r670 = load("exp670_670exp_milestone_f86v6_full_ms_2axis_scan.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1793,6 +1796,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp667_f86v6_vs_Q14HB_w0_qo_fisher", "positive_claim", float(r667["layer3_paragraph_and_headers"]["f86v6_vs_Q14HB_w0_qo"]["p"])),
         ("exp667_f86v6_vs_Q14HB_l0_pf_fisher", "positive_claim", float(r667["layer3_paragraph_and_headers"]["f86v6_vs_Q14HB_l0_pf"]["p"])),
         ("exp667_f86v6_vs_Q14HB_vocab_S_shift_null_check", "null_result", float(r667["layer1_content_vocab_cosine"]["f86v6_vs_Q14HB_S_shift_perm_p"])),
+        ("exp668_balneo_edy_vs_aiin_spearman", "positive_claim", float(r668["folio_register_correlations"]["edy_pct"]["all_p"])),
+        ("exp668_balneo_edy_vs_aiin_noqo_spearman", "positive_claim", float(r668["folio_register_correlations"]["edy_pct"]["noqo_p"])),
+        ("exp668_balneo_ar_vs_aiin_spearman", "positive_claim", float(r668["folio_register_correlations"]["ar_pct"]["all_p"])),
+        ("exp668_balneo_bifolio_r2_perm", "positive_claim", float(r668["physical_parchment"]["bifolio_perm_p"])),
+        ("exp668_balneo_lag1_autocorr_spearman", "positive_claim", float(r668["physical_parchment"]["lag1_autocorr_p"])),
+        ("exp668_balneo_qo_vs_aiin_null_check", "null_result", float(r668["folio_register_correlations"]["qo_pct"]["all_p"])),
+        ("exp668_balneo_in_n_vs_aiin_null_check", "null_result", float(r668["folio_register_correlations"]["in_n_pct"]["all_p"])),
+        ("exp670_7d_joint_odd_even_centroid_spearman", "positive_claim", float(r670["joint_7d_odd_even_centroid_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

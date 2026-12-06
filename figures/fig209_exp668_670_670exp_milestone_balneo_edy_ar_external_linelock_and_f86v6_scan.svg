@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 209 (670-Exp Milestone, v15.89.0): Balneo aiin% Tracks -edy/-ar Register (exp668), External Phonotactic vs Line-Lock Benchmark (exp669) &amp; Full-MS 206-Folio f86v6 Scan (exp670)">
+  <title>Figure 209 (670-Exp Milestone, v15.89.0): Balneo aiin% Tracks -edy/-ar Register (exp668), External Phonotactic vs Line-Lock Benchmark (exp669) &amp; Full-MS 206-Folio f86v6 Scan (exp670)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 209 (670-Exp Milestone) — Balneo -edy/-ar Link (exp668), External Line-Lock (exp669) &amp; 206-Folio f86v6 Scan (exp670)</text>
+  <text x="28" y="53" class="note">Balneo aiin% tracks -edy (r=+0.68) vs -ar (r=-0.64) even with qo- removed; MS 408 beats external W_last OR by 16x; f86v6 = H_B (+5.5 SD from S)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp668: What Drives Balneo aiin% (20 Folios, All vs Non-qo)</text>
+  <line x1="235.0" y1="104" x2="235.0" y2="236" stroke="#64748b" stroke-width="1"/>
+  <text x="128" y="119" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">-edy% (Comm A)</text>
+  <rect x="235.0" y="110" width="64.4" height="10" rx="1.5" fill="#059669"/>
+  <text x="336" y="119" class="val" style="font-size:5.6px;fill:#0f172a">r=+0.68 (no-qo +0.63)</text>
+  <text x="128" y="140" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Comm A Score</text>
+  <rect x="235.0" y="131" width="64.1" height="10" rx="1.5" fill="#059669"/>
+  <text x="336" y="140" class="val" style="font-size:5.6px;fill:#0f172a">r=+0.67 (no-qo +0.63)</text>
+  <text x="128" y="161" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Lag-1 Adj Folio</text>
+  <rect x="235.0" y="152" width="51.4" height="10" rx="1.5" fill="#059669"/>
+  <text x="336" y="161" class="val" style="font-size:5.6px;fill:#0f172a">r=+0.54 (p=0.017)</text>
+  <text x="128" y="182" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">qo-% (NULL)</text>
+  <rect x="233.5" y="173" width="2.0" height="10" rx="1.5" fill="#94a3b8"/>
+  <text x="336" y="182" class="val" style="font-size:5.6px;fill:#0f172a">r=-0.02 (no-qo +0.02)</text>
+  <text x="128" y="203" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">-in_n% (NULL)</text>
+  <rect x="232.5" y="194" width="2.5" height="10" rx="1.5" fill="#94a3b8"/>
+  <text x="336" y="203" class="val" style="font-size:5.6px;fill:#0f172a">r=-0.03 (no-qo -0.05)</text>
+  <text x="128" y="224" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">-ar% (Comm B)</text>
+  <rect x="173.8" y="215" width="61.2" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="336" y="224" class="val" style="font-size:5.6px;fill:#0f172a">r=-0.64 (no-qo -0.61)</text>
+  <text x="40" y="258" class="axis" style="font-size:5.7px;fill:#475569">Bifolio B1..B5 R^2=45.6% (p=0.042) | aiin tracks -edy (+0.68, p=0.001) vs ain tracks -ar (-0.64, p=0.002)!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp669: External Benchmark — Phonotactics (V) vs Line-Lock (OR)</text>
+  <text x="132" y="330" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">MS408_Actual</text>
+  <rect x="136" y="321" width="171.6" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="312.6" y="330" class="val" style="font-size:5.7px;fill:#0f172a">OR=20.02 | BestV=0.73 | J=8.28</text>
+  <text x="132" y="355" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">MS408_ShufLine</text>
+  <rect x="136" y="346" width="9.2" height="10" rx="1.5" fill="#64748b"/>
+  <text x="150.2" y="355" class="val" style="font-size:5.7px;fill:#0f172a">OR= 1.08 | BestV=0.73 | J=0.32</text>
+  <text x="132" y="380" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Latin_Celsus</text>
+  <rect x="136" y="371" width="9.7" height="10" rx="1.5" fill="#64748b"/>
+  <text x="150.7" y="380" class="val" style="font-size:5.7px;fill:#0f172a">OR= 1.13 | BestV=0.84 | J=0.00</text>
+  <text x="132" y="405" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Old_Italian</text>
+  <rect x="136" y="396" width="10.7" height="10" rx="1.5" fill="#64748b"/>
+  <text x="151.7" y="405" class="val" style="font-size:5.7px;fill:#0f172a">OR= 1.25 | BestV=0.92 | J=0.64</text>
+  <text x="132" y="430" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Mandarin_Pinyin</text>
+  <rect x="136" y="421" width="8.8" height="10" rx="1.5" fill="#64748b"/>
+  <text x="149.8" y="430" class="val" style="font-size:5.7px;fill:#0f172a">OR= 1.02 | BestV=1.00 | J=1.02</text>
+  <text x="40" y="458" class="val" style="font-size:5.9px;fill:#dc2626">MS 408 W_last OR=20.02 = 16.0x Max External (1.25) &amp; Joint 8.1x (8.28 vs 1.03)!</text>
+  <text x="40" y="473" class="axis" style="font-size:5.7px;fill:#475569">Natural langs match phonotactic V (Latin 0.85, Italian 0.92, Pinyin 1.00) but NEVER lock W_last!</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp670 (670-Exp Milestone): Full-MS 206-Folio Scan for f86v6</text>
+  <text x="482" y="108" class="axis" style="font-size:6.0px;fill:#64748b">7D Joint Odd-&gt;Even Centroid r=+0.901 (p=1.7e-13) | Top Nearest Neighbors:</text>
+  <text x="482" y="128" class="val" style="font-size:6.1px;fill:#2563eb">1) Substrate 4D Alone (9/10 H_B or Q14!): -l%, V:a%, aiin%, Vocab</text>
+  <text x="546" y="150" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f94r (H_B)</text>
+  <rect x="550" y="141" width="143.3" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="698.3" y="150" class="val" style="font-size:5.7px;fill:#0f172a">cos=+0.989 (-l 36%, aiin 81%)</text>
+  <text x="546" y="169" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f34r (H_B)</text>
+  <rect x="550" y="160" width="143.3" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="698.3" y="169" class="val" style="font-size:5.7px;fill:#0f172a">cos=+0.988 (-l 30%, aiin 90%)</text>
+  <text x="546" y="188" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f33r (H_B)</text>
+  <rect x="550" y="179" width="143.1" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="698.1" y="188" class="val" style="font-size:5.7px;fill:#0f172a">cos=+0.987 (-l 32%, aiin 94%)</text>
+  <text x="546" y="207" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f86v5 (T)</text>
+  <rect x="550" y="198" width="140.6" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="695.6" y="207" class="val" style="font-size:5.7px;fill:#0f172a">cos=+0.970 (-l 39%, aiin 85%)</text>
+  <text x="546" y="226" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f40r (H_B)</text>
+  <rect x="550" y="217" width="139.9" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="694.9" y="226" class="val" style="font-size:5.7px;fill:#0f172a">cos=+0.965 (-l 26%, aiin 88%)</text>
+  <text x="482" y="256" class="val" style="font-size:6.1px;fill:#7c3aed">2) Combined Joint 7D Profile (5 H_B, 4 H_A, 1 S):</text>
+  <text x="546" y="278" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f40v (H_B)</text>
+  <rect x="550" y="269" width="118.3" height="10" rx="1.5" fill="#7c3aed"/>
+  <text x="673.3" y="278" class="val" style="font-size:5.7px;fill:#0f172a">cos=+0.816 (pf 40%, L/P 9.5)</text>
+  <text x="546" y="297" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f16v (H_A)</text>
+  <rect x="550" y="288" width="114.6" height="10" rx="1.5" fill="#7c3aed"/>
+  <text x="669.5" y="297" class="val" style="font-size:5.7px;fill:#0f172a">cos=+0.790 (pf 64%, L/P 6.5)</text>
+  <text x="546" y="316" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f33r (H_B)</text>
+  <rect x="550" y="307" width="112.9" height="10" rx="1.5" fill="#7c3aed"/>
+  <text x="667.9" y="316" class="val" style="font-size:5.7px;fill:#0f172a">cos=+0.779 (pf 56%, L/P 7.0)</text>
+  <text x="546" y="335" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f50r (H_B)</text>
+  <rect x="550" y="326" width="111.5" height="10" rx="1.5" fill="#7c3aed"/>
+  <text x="666.5" y="335" class="val" style="font-size:5.7px;fill:#0f172a">cos=+0.769 (pf 56%, L/P 10.0)</text>
+  <text x="546" y="354" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">f58r (S)</text>
+  <rect x="550" y="345" width="110.3" height="10" rx="1.5" fill="#7c3aed"/>
+  <text x="665.3" y="354" class="val" style="font-size:5.7px;fill:#0f172a">cos=+0.760 (pf 46%, L/P 13.7)</text>
+  <line x1="480" y1="376" x2="884" y2="376" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="396" class="val" style="font-size:6.1px;fill:#059669">Within H_B (n=32): Substrate normal (-l z=-0.35, aiin z=+0.45)</text>
+  <text x="492" y="412" class="axis" style="font-size:5.9px;fill:#0f172a">Elevated L0_pf (z=+2.59) &amp; long paragraphs (L/P z=+2.13)</text>
+  <text x="482" y="432" class="val" style="font-size:6.1px;fill:#dc2626">Within S (n=25): EXTREME OUTLIER! L0_pf z=+5.51, qo z=+2.72, -l z=-1.87</text>
+  <text x="482" y="450" class="axis" style="font-size:5.9px;fill:#0f172a">Verdict: f86v6 is a header-dense, long-paragraph Herbal-B page (NOT a Q20 Stars folio)!</text>
+  <text x="482" y="470" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 670 experiments.</text>
+  <text x="28" y="498" class="note">v15.89.0 (670-Exp Milestone, Exp668-670): Balneo aiin% tracks -edy/-ar (r=+0.68/-0.64); MS 408 W_last lock 16x external; f86v6 = header-dense H_B.</text>
+</svg>

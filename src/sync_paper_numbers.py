@@ -545,6 +545,9 @@ def sync_paper_numbers() -> Path:
     r665 = load("exp665_continuing_m_vs_enclitic_ybare_complementary_distribution.json")
     r666 = load("exp666_within_hand2_balneo_ain_uniformity_and_syntax.json")
     r667 = load("exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars.json")
+    r668 = load("exp668_balneo_folio_aiin_swing_parchment_vs_register.json")
+    r669 = load("exp669_external_benchmark_99pct_phonotactic_line_closer_split.json")
+    r670 = load("exp670_670exp_milestone_f86v6_full_ms_2axis_scan.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1257,6 +1260,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixSixFiveCramersV}}{{{r665['phonological_complementary_distribution']['cramers_v']:.4f}}}",
         f"\\newcommand{{\\ExpSixSixSixBalneoChi}}{{{r666['folio_audit']['homogeneity_chi2']:.1f}}}",
         f"\\newcommand{{\\ExpSixSixSevenQoOr}}{{{r667['layer3_paragraph_and_headers']['f86v6_vs_Q14HB_w0_qo']['or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixSixEightEdyAiinR}}{{{r668['folio_register_correlations']['edy_pct']['all_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSixSixNineWlastRatio}}{{{r669['summary']['wlast_or_ratio_vs_max_ext']:.1f}}}",
+        f"\\newcommand{{\\ExpSixSevenZeroSevenDR}}{{{r670['joint_7d_odd_even_centroid_r']:+.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

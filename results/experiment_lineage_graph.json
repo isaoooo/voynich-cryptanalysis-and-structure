@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 667,
-  "n_edges": 974,
+  "n_nodes": 670,
+  "n_edges": 977,
   "status_counts": {
     "refuted": 40,
-    "supported": 535,
+    "supported": 538,
     "null": 74,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 794,
+    "derived_from": 796,
     "refutes": 15,
-    "synthesizes": 132,
+    "synthesizes": 133,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -22440,7 +22440,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp669",
+          "exp_num": 669,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp666",
@@ -22463,7 +22469,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp668",
+          "exp_num": 668,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp667",
@@ -22499,6 +22511,82 @@
           "exp_id": "Exp664",
           "exp_num": 664,
           "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp670",
+          "exp_num": 670,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp668",
+      "exp_num": 668,
+      "title": "Exp668: What Drives Hand-2 Balneo's 8.3%..81.4% Folio-to-Folio aiin% Swing?",
+      "headline": "Exp668 (堅実1・W3/W4): What Drives Hand-2 Balneo's 8.3%..81.4% Folio-to-Folio `aiin%` Swing? =============================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (4/5) alongside 2 negative/null control(s)",
+      "figure": "Fig. 209",
+      "script": "src/exp668_balneo_folio_aiin_swing_parchment_vs_register.py",
+      "parents": [
+        {
+          "exp_id": "Exp666",
+          "exp_num": 666,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp669",
+      "exp_num": 669,
+      "title": "Exp669: External Cross-Linguistic Benchmark of MS 408's 99% Vowel/Consonant Line-Closer Split",
+      "headline": "Exp669 (堅実2・W4): External Cross-Linguistic Benchmark of MS 408's 99% Vowel-Before-`-m` vs Consonant-Before-`-y_bare` Line-Closing Split (`Exp665`)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 209",
+      "script": "src/exp669_external_benchmark_99pct_phonotactic_line_closer_split.py",
+      "parents": [
+        {
+          "exp_id": "Exp665",
+          "exp_num": 665,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp670",
+      "exp_num": 670,
+      "title": "Exp670 (670-Exp Milestone): Full-Manuscript 2-Axis Nearest-Neighbor & Outlier Scan for Starred f86v6",
+      "headline": "Exp670 (670-Experiment Milestone・勝負手・W3/W4): Full-Manuscript 226-Folio Nearest-Neighbor & 2-Axis Hybrid Scan for Starred `f86v6` (`H_B` Substrate + 6.6x `W_0 qo-` + 4.4x `Line-0 p/f`)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 209",
+      "script": "src/exp670_670exp_milestone_f86v6_full_ms_2axis_scan.py",
+      "parents": [
+        {
+          "exp_id": "Exp667",
+          "exp_num": 667,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -31269,6 +31357,33 @@
       "target_num": 667,
       "relation": "narrows",
       "note": "4-layer independent audit of Quire 14 narrows Exp664: ALL of Quire 14 (<fRos>, f85r1, f86v3, f86v5, AND f86v6) shares ONE unified H_B substrate across Vocab (perm p=0.78 NULL), aiin% (83.9-86.5% p=0.85), and 4-Liquid (-l 34-37%, V:a 63-64% p=0.92..1.00); f86v6 projected to S ONLY due to its 6.63x W_0 qo- (p=0.0021) and 4.44x Line-0 p/f (p=1.1e-4) surge",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp665",
+      "target": "Exp669",
+      "source_num": 665,
+      "target_num": 669,
+      "relation": "derived_from",
+      "note": "External cross-linguistic benchmark of phonotactics (V) vs line-final locking (W_last OR): natural languages match phonotactic V (Latin 0.85, Old Italian 0.92, Pinyin 1.00), but MS 408's W_last lock (OR=20.02) beats ALL external corpora (max 1.25) by 16.0x (Joint OR*V 8.28 vs 1.03 = 8.1x)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp666",
+      "target": "Exp668",
+      "source_num": 666,
+      "target_num": 668,
+      "relation": "derived_from",
+      "note": "Hand-2 Balneo's 8.3%..81.4% folio-to-folio aiin% swing tracks 2-register -edy% (r=+0.678 p=0.0010) vs -ar% (r=-0.644 p=0.0022), holding identically after removing 100% of qo- stems (r=+0.627/-0.608, p=0.0031/0.0045), plus Bifolio R^2=45.6% (p=0.042) and lag-1 r=+0.542 (p=0.017), while qo-% & -in_n% are NULL (p>0.91)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp667",
+      "target": "Exp670",
+      "source_num": 667,
+      "target_num": 670,
+      "relation": "synthesizes",
+      "note": "670-Experiment Milestone: Full-MS 206-folio 2-axis scan (7D Odd->Even centroid r=+0.901 p=1.7e-13) places 9/10 Substrate neighbors of f86v6 in H_B/Q14 (f94r, f34r, f33r, f86v5) while marking f86v6 as an extreme +5.51 SD Line-0 p/f outlier from S — confirming f86v6 is a header-dense H_B page",
       "evidence_source": "curated"
     }
   ]

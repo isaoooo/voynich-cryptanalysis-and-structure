@@ -683,6 +683,9 @@ from exp664_zeroshot_12d_pure_domain_boundary_folios import run_exp664
 from exp665_continuing_m_vs_enclitic_ybare_complementary_distribution import run_exp665
 from exp666_within_hand2_balneo_ain_uniformity_and_syntax import run_exp666
 from exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars import run_exp667
+from exp668_balneo_folio_aiin_swing_parchment_vs_register import run_exp668
+from exp669_external_benchmark_99pct_phonotactic_line_closer_split import run_exp669
+from exp670_670exp_milestone_f86v6_full_ms_2axis_scan import run_exp670
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -692,7 +695,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.88.0 — 667 Experiments, 208 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.89.0 — 670-Exp Milestone: 670 Experiments, 209 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1377,6 +1380,9 @@ def main():
     r665 = run_exp665()
     r666 = run_exp666()
     r667 = run_exp667()
+    r668 = run_exp668()
+    r669 = run_exp669()
+    r670 = run_exp670()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2249,6 +2255,9 @@ def main():
             "exp665_m_vs_ybare_cramers_v": r665["phonological_complementary_distribution"]["cramers_v"],
             "exp666_balneo_20fol_aiin_chi2": r666["folio_audit"]["homogeneity_chi2"],
             "exp667_f86v6_w0_qo_or": r667["layer3_paragraph_and_headers"]["f86v6_vs_Q14HB_w0_qo"]["or"],
+            "exp668_balneo_edy_aiin_r": r668["folio_register_correlations"]["edy_pct"]["all_r"],
+            "exp669_ms408_wlast_or_vs_ext_ratio": r669["summary"]["wlast_or_ratio_vs_max_ext"],
+            "exp670_7d_oe_centroid_r": r670["joint_7d_odd_even_centroid_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
