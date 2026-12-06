@@ -21517,6 +21517,84 @@ def build_fig237_exp752_754(r752: dict, r753: dict, r754: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig238_exp755_757(r755: dict, r756: dict, r757: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 238: Zodiac 12-Fold Jackknife & @Cc Rings Null (Exp755), Herbal-A 4-Unit Vocab Sharing (Exp756) & Solar Declination vs Linear Folio Drift (Exp757)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 238 — Zodiac Jackknife &amp; @Cc Null (Exp755), Herbal-A Leaf Vocab (Exp756) &amp; Linear Drift Control (Exp757)</text>')
+    lines.append('  <text x="28" y="53" class="note">@Lz Solar Declination passes 12/12 jackknife (max p=0.0038) while same-page @Cc rings are NULL (p=0.44); Herbal-A vocab=Leaf R/V (p=0.012); Partial SolarDecl|Linear p=0.022.</text>')
+
+    # Panel A (Top-Left): Exp755 12-Fold Jackknife & @Cc Rings Double Dissociation
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp755: @Lz 12-Fold Jackknife vs Same-Page @Cc Rings</text>')
+    ax0 = 152.0
+    s55 = r755["summary"]
+    a_rows = [
+        ("@Lz Jackknife Min", s55["jk_min_r"], f"12/12 p<0.05 | min r={s55['jk_min_r']:+.3f} (max p={s55['jk_max_p']:.4f})", "#059669"),
+        ("@Cc Rings V:a", max(s55["rc_va_decl_r"], 0.0), f"r={s55['rc_va_decl_r']:+.3f} (p={s55['rc_va_decl_p']:.3f} NULL)", "#dc2626"),
+        ("@Lz vs @Cc V:a", max(r755["rings_rc"]["lz_vs_rc_va_r"], 0.0), f"r={r755['rings_rc']['lz_vs_rc_va_r']:+.3f} (p={r755['rings_rc']['lz_vs_rc_va_p']:.3f} NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 122 + idx * 36
+        bw = min(max(rv * 115.0, 10.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="248" class="axis" style="font-size:7.1px;fill:#059669">Same-page @Cc rings do NOT drift (p=0.44), ruling out Hand-4 global page fatigue.</text>')
+
+    # Panel B (Bottom-Left): Exp756 Herbal-A 4-Unit Content-Stem Jaccard
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp756: Herbal-A Content Vocab Jaccard (4 Physical Units)</text>')
+    bx0 = 152.0
+    g56 = r756["groups"]
+    b_rows = [
+        ("Same-Leaf R/V", g56["Same_Leaf_RV"]["mean_jacc"], f"{g56['Same_Leaf_RV']['mean_jacc']:.4f} (n={g56['Same_Leaf_RV']['n']}, p={g56['Same_Leaf_RV']['mw_p_vs_dist']:.4f}*)", "#059669"),
+        ("Facing Spread", g56["Facing_Spread"]["mean_jacc"], f"{g56['Facing_Spread']['mean_jacc']:.4f} (n={g56['Facing_Spread']['n']}, p={g56['Facing_Spread']['mw_p_vs_dist']:.3f} NULL)", "#94a3b8"),
+        ("Conjoint Sheet", g56["Conjoint_Bifolio"]["mean_jacc"], f"{g56['Conjoint_Bifolio']['mean_jacc']:.4f} (n={g56['Conjoint_Bifolio']['n']}, p={g56['Conjoint_Bifolio']['mw_p_vs_dist']:.3f} ns)", "#d97706"),
+        ("Distant Same-Q", g56["Distant_SameQuire"]["mean_jacc"], f"{g56['Distant_SameQuire']['mean_jacc']:.4f} (baseline)", "#cbd5e1"),
+    ]
+    for idx, (lbl, jv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max(jv * 1350.0, 10.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:7.1px;fill:#059669">Single leaf (recto+verso) is the primary unit of Herbal-A content-stem grouping.</text>')
+
+    # Panel C (Right): Exp757 Zodiac Solar Declination vs Linear Folio Drift & 45N Daylight
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp757 (Core): Solar Declination vs Linear Folio Drift</text>')
+    cx0 = 602.0
+    m57 = r757["models"]
+    c_rows = [
+        ("M2 Daylight 45N", m57["M2_Daylight_45N_0param"]["r2"], f"R2={m57['M2_Daylight_45N_0param']['r2']:.3f} | AICc={m57['M2_Daylight_45N_0param']['aicc']:.2f} (#1)", "#059669"),
+        ("M1 Solar Decl", m57["M1_Solar_Declination_0param"]["r2"], f"R2={m57['M1_Solar_Declination_0param']['r2']:.3f} | AICc={m57['M1_Solar_Declination_0param']['aicc']:.2f} (r=+0.837)", "#059669"),
+        ("M0 Linear Drift", m57["M0_Linear_Folio_Drift"]["r2"], f"R2={m57['M0_Linear_Folio_Drift']['r2']:.3f} | AICc={m57['M0_Linear_Folio_Drift']['aicc']:.2f} (dAICc=+0.73)", "#d97706"),
+        ("M4 Nymph Count", m57["M4_Diagram_Nymph_Count"]["r2"], f"R2={m57['M4_Diagram_Nymph_Count']['r2']:.3f} | AICc={m57['M4_Diagram_Nymph_Count']['aicc']:.2f} (p=0.17)", "#94a3b8"),
+        ("M5 Ring Words", m57["M5_Diagram_Ring_Words"]["r2"], f"R2={m57['M5_Diagram_Ring_Words']['r2']:.3f} | AICc={m57['M5_Diagram_Ring_Words']['aicc']:.2f} (p=0.08)", "#94a3b8"),
+    ]
+    for idx, (lbl, r2v, txt, col) in enumerate(c_rows):
+        yc = 122 + idx * 36
+        bw = min(max(r2v * 140.0, 8.0), 115.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>')
+    s57 = r757["summary"]
+    lines.append('  <text x="482" y="330" class="subtitle" style="font-size:8.8px">Partial-Correlation Decider (Controlling Linear Order):</text>')
+    lines.append(f'  <text x="482" y="354" class="val" style="font-size:7.3px;fill:#059669">• Partial r(V:a, SolarDecl | LinearOrder) = {s57["partial_decl_given_lin_r"]:+.3f} (p = {s57["partial_decl_given_lin_p"]:.4f}*)</text>')
+    lines.append(f'  <text x="482" y="376" class="axis" style="font-size:7.3px;fill:#dc2626">• Partial r(V:a, LinearOrder | SolarDecl) = {r757["partial_controls"]["linear_given_solar_decl_r"]:+.3f} (p = {s57["partial_lin_given_decl_p"]:.4f} NULL)</text>')
+    lines.append('  <text x="482" y="402" class="axis" style="font-size:7.0px;fill:#1e293b">• Honest caveat: Aquarius (f73v) is 35.3% (no winter-end rebound), so dAICc=+0.73;</text>')
+    lines.append('  <text x="482" y="420" class="axis" style="font-size:7.0px;fill:#1e293b">  yet spring rise to Gemini + @Cc ring NULL (Exp755) cleanly favor Solar Declination.</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 757 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.118.0 (Exp755-757): 12/12 jackknife &amp; @Cc ring NULL; Herbal-A vocab=Leaf R/V; Partial SolarDecl|Linear p=0.022 vs Linear|SolarDecl p=0.245 NULL.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22260,6 +22338,9 @@ def generate_figures() -> list[Path]:
     r752 = json.loads((RESULTS_DIR / "exp752_herbalA_same_leaf_rv_axis1_axis2_vs_vocab_decomposition.json").read_text(encoding="utf-8"))
     r753 = json.loads((RESULTS_DIR / "exp753_pharma_lf_herbalA_q20_freqrank_vs_nonlabel_control.json").read_text(encoding="utf-8"))
     r754 = json.loads((RESULTS_DIR / "exp754_zodiac_12month_lomo_phase_vs_solar_declination_and_4elements.json").read_text(encoding="utf-8"))
+    r755 = json.loads((RESULTS_DIR / "exp755_zodiac_solar_declination_jackknife_and_rings_rc_audit.json").read_text(encoding="utf-8"))
+    r756 = json.loads((RESULTS_DIR / "exp756_herbalA_content_vocab_leaf_vs_spread_vs_conjoint.json").read_text(encoding="utf-8"))
+    r757 = json.loads((RESULTS_DIR / "exp757_zodiac_cyclic_rebound_vs_linear_folio_drift_and_diagram_counts.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22499,6 +22580,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig235_exp746_748_235fig_milestone_spread_edge16d_and_2family.svg", build_fig235_exp746_748(r746, r747, r748)),
         (FIGURES_DIR / "fig236_exp749_751_750exp_grand_milestone_rv_6class_and_hoax7.svg", build_fig236_exp749_751(r749, r750, r751)),
         (FIGURES_DIR / "fig237_exp752_754_herbal_rv_decomp_pharma_ctrl_and_solar_decl.svg", build_fig237_exp752_754(r752, r753, r754)),
+        (FIGURES_DIR / "fig238_exp755_757_zodiac_jackknife_herbal_leaf_and_linear_ctrl.svg", build_fig238_exp755_757(r755, r756, r757)),
     ]
     written = []
     for path, content in outputs:

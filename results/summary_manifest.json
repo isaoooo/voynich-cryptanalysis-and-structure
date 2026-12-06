@@ -1,5 +1,5 @@
 {
-  "version": "15.117.0",
+  "version": "15.118.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -942,6 +942,9 @@
     "exp751_ms408_untuned_3walls": 3,
     "exp752_herbalA_rv_l_p": 0.0264,
     "exp753_lf_gt_ctrl_p": 0.0705,
-    "exp754_solar_decl_r": 0.8
+    "exp754_solar_decl_r": 0.8,
+    "exp755_jk_n_sig": 12,
+    "exp756_rv_jacc_p": 0.0115,
+    "exp757_partial_decl_p": 0.022
   }
 }

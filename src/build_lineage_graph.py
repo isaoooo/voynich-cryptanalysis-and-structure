@@ -374,6 +374,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (749, 752, "derived_from", "Decomposes Herbal-A same-leaf R/V coherence (n=42) into Axis 2 (-l, p=0.0264) + content-stem Jaccard (p=0.0254), while Axis 1 (V:a) is NULL (p=0.206)"),
     (751, 753, "narrows", "Freq-matched non-label control (2000x r=+0.320 vs Pharma @Lf +0.462, z=+1.48 p=0.0705) honestly narrows Wall U2"),
     (751, 754, "derived_from", "Strict LOMO harmonic R2=+0.605 (p=0.0015) and 0-param Solar Declination r=+0.800 (p=0.0018, peak ~Gemini) decisively beat Medieval 4-Element ANOVA (p=0.896 NULL) and Binary Solstice Step (R2=0.315)"),
+    (754, 755, "derived_from", "12-fold leave-one-month-out jackknife passes 12/12 (max p=0.0038), while same-page Hand-4 @Cc circular rings are NULL vs Solar Declination (r=+0.246, p=0.442), ruling out global page fatigue"),
+    (752, 756, "derived_from", "4-level Herbal-A content-stem Jaccard comparison confirms coherence is specific to Same-Leaf R/V (n=45, p=0.0115), while Facing Spread (p=0.158) and Conjoint Bifolio (p=0.061) are non-significant"),
+    (754, 757, "derived_from", "Model showdown + partial correlation: Daylight 45N (R2=0.771, AICc=68.58) and Solar Declination (R2=0.770) beat Linear Drift (R2=0.756, dAICc=+0.73), with Partial r(V:a, SolarDecl | LinearOrder)=+0.650 (p=0.022) vs Linear|SolarDecl NULL (p=0.245)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 238: Zodiac 12-Fold Jackknife &amp; @Cc Rings Null (Exp755), Herbal-A 4-Unit Vocab Sharing (Exp756) &amp; Solar Declination vs Linear Folio Drift (Exp757)">
+  <title>Figure 238: Zodiac 12-Fold Jackknife &amp; @Cc Rings Null (Exp755), Herbal-A 4-Unit Vocab Sharing (Exp756) &amp; Solar Declination vs Linear Folio Drift (Exp757)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 238 — Zodiac Jackknife &amp; @Cc Null (Exp755), Herbal-A Leaf Vocab (Exp756) &amp; Linear Drift Control (Exp757)</text>
+  <text x="28" y="53" class="note">@Lz Solar Declination passes 12/12 jackknife (max p=0.0038) while same-page @Cc rings are NULL (p=0.44); Herbal-A vocab=Leaf R/V (p=0.012); Partial SolarDecl|Linear p=0.022.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp755: @Lz 12-Fold Jackknife vs Same-Page @Cc Rings</text>
+  <text x="144.0" y="126" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">@Lz Jackknife Min</text>
+  <rect x="152.0" y="117" width="90.9" height="10" rx="2" fill="#059669"/>
+  <text x="247.9" y="126" class="val" style="font-size:6.8px">12/12 p&lt;0.05 | min r=+0.790 (max p=0.0038)</text>
+  <text x="144.0" y="162" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">@Cc Rings V:a</text>
+  <rect x="152.0" y="153" width="28.2" height="10" rx="2" fill="#dc2626"/>
+  <text x="185.2" y="162" class="val" style="font-size:6.8px">r=+0.246 (p=0.442 NULL)</text>
+  <text x="144.0" y="198" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">@Lz vs @Cc V:a</text>
+  <rect x="152.0" y="189" width="35.8" height="10" rx="2" fill="#94a3b8"/>
+  <text x="192.8" y="198" class="val" style="font-size:6.8px">r=+0.312 (p=0.324 NULL)</text>
+  <text x="40" y="248" class="axis" style="font-size:7.1px;fill:#059669">Same-page @Cc rings do NOT drift (p=0.44), ruling out Hand-4 global page fatigue.</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp756: Herbal-A Content Vocab Jaccard (4 Physical Units)</text>
+  <text x="144.0" y="328" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Same-Leaf R/V</text>
+  <rect x="152.0" y="319" width="102.9" height="10" rx="2" fill="#059669"/>
+  <text x="259.9" y="328" class="val" style="font-size:6.8px">0.0762 (n=45, p=0.0115*)</text>
+  <text x="144.0" y="358" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Facing Spread</text>
+  <rect x="152.0" y="349" width="90.2" height="10" rx="2" fill="#94a3b8"/>
+  <text x="247.2" y="358" class="val" style="font-size:6.8px">0.0668 (n=29, p=0.158 NULL)</text>
+  <text x="144.0" y="388" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Conjoint Sheet</text>
+  <rect x="152.0" y="379" width="89.9" height="10" rx="2" fill="#d97706"/>
+  <text x="246.9" y="388" class="val" style="font-size:6.8px">0.0666 (n=80, p=0.061 ns)</text>
+  <text x="144.0" y="418" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Distant Same-Q</text>
+  <rect x="152.0" y="409" width="79.1" height="10" rx="2" fill="#cbd5e1"/>
+  <text x="236.1" y="418" class="val" style="font-size:6.8px">0.0586 (baseline)</text>
+  <text x="40" y="458" class="axis" style="font-size:7.1px;fill:#059669">Single leaf (recto+verso) is the primary unit of Herbal-A content-stem grouping.</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp757 (Core): Solar Declination vs Linear Folio Drift</text>
+  <text x="594.0" y="126" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">M2 Daylight 45N</text>
+  <rect x="602.0" y="117" width="108.0" height="10" rx="2" fill="#059669"/>
+  <text x="715.0" y="126" class="val" style="font-size:6.7px">R2=0.771 | AICc=68.58 (#1)</text>
+  <text x="594.0" y="162" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">M1 Solar Decl</text>
+  <rect x="602.0" y="153" width="107.8" height="10" rx="2" fill="#059669"/>
+  <text x="714.8" y="162" class="val" style="font-size:6.7px">R2=0.770 | AICc=68.63 (r=+0.837)</text>
+  <text x="594.0" y="198" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">M0 Linear Drift</text>
+  <rect x="602.0" y="189" width="105.8" height="10" rx="2" fill="#d97706"/>
+  <text x="712.8" y="198" class="val" style="font-size:6.7px">R2=0.756 | AICc=69.36 (dAICc=+0.73)</text>
+  <text x="594.0" y="234" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">M4 Nymph Count</text>
+  <rect x="602.0" y="225" width="42.9" height="10" rx="2" fill="#94a3b8"/>
+  <text x="649.9" y="234" class="val" style="font-size:6.7px">R2=0.306 | AICc=81.89 (p=0.17)</text>
+  <text x="594.0" y="270" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">M5 Ring Words</text>
+  <rect x="602.0" y="261" width="22.3" height="10" rx="2" fill="#94a3b8"/>
+  <text x="629.3" y="270" class="val" style="font-size:6.7px">R2=0.159 | AICc=84.20 (p=0.08)</text>
+  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="330" class="subtitle" style="font-size:8.8px">Partial-Correlation Decider (Controlling Linear Order):</text>
+  <text x="482" y="354" class="val" style="font-size:7.3px;fill:#059669">• Partial r(V:a, SolarDecl | LinearOrder) = +0.650 (p = 0.0220*)</text>
+  <text x="482" y="376" class="axis" style="font-size:7.3px;fill:#dc2626">• Partial r(V:a, LinearOrder | SolarDecl) = -0.364 (p = 0.2453 NULL)</text>
+  <text x="482" y="402" class="axis" style="font-size:7.0px;fill:#1e293b">• Honest caveat: Aquarius (f73v) is 35.3% (no winter-end rebound), so dAICc=+0.73;</text>
+  <text x="482" y="420" class="axis" style="font-size:7.0px;fill:#1e293b">  yet spring rise to Gemini + @Cc ring NULL (Exp755) cleanly favor Solar Declination.</text>
+  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 757 experiments.</text>
+  <text x="28" y="498" class="note">v15.118.0 (Exp755-757): 12/12 jackknife &amp; @Cc ring NULL; Herbal-A vocab=Leaf R/V; Partial SolarDecl|Linear p=0.022 vs Linear|SolarDecl p=0.245 NULL.</text>
+</svg>

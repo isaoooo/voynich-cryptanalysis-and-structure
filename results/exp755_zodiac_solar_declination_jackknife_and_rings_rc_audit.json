@@ -1,0 +1,87 @@
+{
+  "experiment": "Exp755_Zodiac_Solar_Declination_Jackknife_and_Rings_RC_Audit",
+  "jackknife_12fold": [
+    {
+      "omitted": "Pisces",
+      "r": 0.9291,
+      "p": 3.561263678336675e-05
+    },
+    {
+      "omitted": "Aries",
+      "r": 0.8604,
+      "p": 0.000676183951952458
+    },
+    {
+      "omitted": "Taurus",
+      "r": 0.8604,
+      "p": 0.000676183951952458
+    },
+    {
+      "omitted": "Gemini",
+      "r": 0.7991,
+      "p": 0.003170372869476582
+    },
+    {
+      "omitted": "Cancer",
+      "r": 0.8539,
+      "p": 0.0008225551857995721
+    },
+    {
+      "omitted": "Leo",
+      "r": 0.8467,
+      "p": 0.0010101636559500175
+    },
+    {
+      "omitted": "Virgo",
+      "r": 0.8604,
+      "p": 0.000676183951952458
+    },
+    {
+      "omitted": "Libra",
+      "r": 0.79,
+      "p": 0.0038173876554122937
+    },
+    {
+      "omitted": "Scorpio",
+      "r": 0.79,
+      "p": 0.0038173876554122937
+    },
+    {
+      "omitted": "Sagittarius",
+      "r": 0.7945,
+      "p": 0.003483046606635283
+    },
+    {
+      "omitted": "Capricorn",
+      "r": 0.8037,
+      "p": 0.002879029653516305
+    },
+    {
+      "omitted": "Aquarius",
+      "r": 0.8009,
+      "p": 0.0030510602951477027
+    }
+  ],
+  "jackknife_summary": {
+    "n_sig_05_of_12": 12,
+    "min_r": 0.79,
+    "max_r": 0.9291,
+    "max_p": 0.0038173876554122937
+  },
+  "rings_rc": {
+    "va_vs_solar_decl_r": 0.2456,
+    "va_vs_solar_decl_p": 0.4416097888649524,
+    "vl_vs_solar_decl_r": 0.5298,
+    "vl_vs_solar_decl_p": 0.076437879382336,
+    "lz_vs_rc_va_r": 0.3117,
+    "lz_vs_rc_va_p": 0.3239439412499513
+  },
+  "summary": {
+    "jk_n_sig_of_12": 12,
+    "jk_min_r": 0.79,
+    "jk_max_p": 0.0038173876554122937,
+    "rc_va_decl_r": 0.2456,
+    "rc_va_decl_p": 0.4416097888649524
+  },
+  "historical_plaintext_words_claimed": 0
+}

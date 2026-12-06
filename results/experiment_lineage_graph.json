@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 754,
-  "n_edges": 1098,
+  "n_nodes": 757,
+  "n_edges": 1101,
   "status_counts": {
     "refuted": 42,
-    "supported": 612,
+    "supported": 615,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 881,
+    "derived_from": 884,
     "refutes": 17,
     "synthesizes": 164,
     "narrows": 36
@@ -25355,7 +25355,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp756",
+          "exp_num": 756,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp753",
@@ -25398,6 +25404,86 @@
         {
           "exp_id": "Exp751",
           "exp_num": 751,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp755",
+          "exp_num": 755,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp757",
+          "exp_num": 757,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp755",
+      "exp_num": 755,
+      "title": "Exp755_Zodiac_Solar_Declination_Jackknife_and_Rings_RC_Audit",
+      "headline": "Exp755 (Solid 1): Zodiac 12-Month Solar Declination Jackknife Robustness & Concentric Circular Rings (@RC) Phase Comparison",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 238",
+      "script": "src/exp755_zodiac_solar_declination_jackknife_and_rings_rc_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp754",
+          "exp_num": 754,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp756",
+      "exp_num": 756,
+      "title": "Exp756_HerbalA_Content_Vocab_Leaf_vs_Spread_vs_Conjoint",
+      "headline": "Exp756 (Solid 2): Herbal-A Content-Stem Vocabulary Sharing Across Same-Leaf (R/V) vs Facing Spread vs Conjoint Bifolio vs Distant Same-Quire",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 238",
+      "script": "src/exp756_herbalA_content_vocab_leaf_vs_spread_vs_conjoint.py",
+      "parents": [
+        {
+          "exp_id": "Exp752",
+          "exp_num": 752,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp757",
+      "exp_num": 757,
+      "title": "Exp757_Zodiac_Cyclic_Rebound_vs_Linear_Folio_Drift_and_Diagram_Counts",
+      "headline": "Exp757 (Core Bet): Zodiac 12-Month Cyclic Rebound vs Monotonic Linear Folio Drift (f70v2 -> f73v), 45N Daylight Hours & Diagram Element Counts",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 238",
+      "script": "src/exp757_zodiac_cyclic_rebound_vs_linear_folio_drift_and_diagram_counts.py",
+      "parents": [
+        {
+          "exp_id": "Exp754",
+          "exp_num": 754,
           "relation": "derived_from"
         }
       ],
@@ -35285,6 +35371,33 @@
       "target_num": 754,
       "relation": "derived_from",
       "note": "Strict LOMO harmonic R2=+0.605 (p=0.0015) and 0-param Solar Declination r=+0.800 (p=0.0018, peak ~Gemini) decisively beat Medieval 4-Element ANOVA (p=0.896 NULL) and Binary Solstice Step (R2=0.315)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp752",
+      "target": "Exp756",
+      "source_num": 752,
+      "target_num": 756,
+      "relation": "derived_from",
+      "note": "4-level Herbal-A content-stem Jaccard comparison confirms coherence is specific to Same-Leaf R/V (n=45, p=0.0115), while Facing Spread (p=0.158) and Conjoint Bifolio (p=0.061) are non-significant",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp754",
+      "target": "Exp755",
+      "source_num": 754,
+      "target_num": 755,
+      "relation": "derived_from",
+      "note": "12-fold leave-one-month-out jackknife passes 12/12 (max p=0.0038), while same-page Hand-4 @Cc circular rings are NULL vs Solar Declination (r=+0.246, p=0.442), ruling out global page fatigue",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp754",
+      "target": "Exp757",
+      "source_num": 754,
+      "target_num": 757,
+      "relation": "derived_from",
+      "note": "Model showdown + partial correlation: Daylight 45N (R2=0.771, AICc=68.58) and Solar Declination (R2=0.770) beat Linear Drift (R2=0.756, dAICc=+0.73), with Partial r(V:a, SolarDecl | LinearOrder)=+0.650 (p=0.022) vs Linear|SolarDecl NULL (p=0.245)",
       "evidence_source": "curated"
     }
   ]

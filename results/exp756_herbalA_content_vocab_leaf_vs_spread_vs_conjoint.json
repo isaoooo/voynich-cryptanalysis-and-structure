@@ -1,0 +1,33 @@
+{
+  "experiment": "Exp756_HerbalA_Content_Vocab_Leaf_vs_Spread_vs_Conjoint",
+  "groups": {
+    "Same_Leaf_RV": {
+      "n": 45,
+      "mean_jacc": 0.0762,
+      "mw_p_vs_dist": 0.011523623469455997
+    },
+    "Facing_Spread": {
+      "n": 29,
+      "mean_jacc": 0.0668,
+      "mw_p_vs_dist": 0.15761524550939776
+    },
+    "Conjoint_Bifolio": {
+      "n": 80,
+      "mean_jacc": 0.0666,
+      "mw_p_vs_dist": 0.061338894207764075
+    },
+    "Distant_SameQuire": {
+      "n": 357,
+      "mean_jacc": 0.0586
+    }
+  },
+  "summary": {
+    "rv_jacc": 0.0762,
+    "rv_p": 0.011523623469455997,
+    "face_jacc": 0.0668,
+    "face_p": 0.15761524550939776,
+    "conj_jacc": 0.0666,
+    "conj_p": 0.061338894207764075
+  },
+  "historical_plaintext_words_claimed": 0
+}

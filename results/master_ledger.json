@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 754,
+  "n_experiments_indexed": 757,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Zodiac_Solar_Declination_Jackknife_and_Rings_RC_Check",
-      "title_ja": "疑問1：【堅実1・`Exp754` の黄道12ヶ月太陽赤緯正弦波（`r=+0.800, p=0.0018`）は、任意の1ヶ月を除外するジャックナイフ検定でも崩れず、同心円リング（`@RC`）でも同じ位相で成立するか？・W3/W4】1〜2葉の外れ値依存でないことを12通りの1ヶ月抜きで確かめ、ラベル `@Lz` とリング `@RC` の太陽赤緯位相を比較する。（W3/W4）",
-      "why_new_ja": "黄道帯の太陽赤緯信号の頑健性と、図版ラベル対円環テキストの位相一致／分離を厳密に確認できる。"
+      "id": "Q1_Zodiac_Lz_vs_Cc_SameFolio_Stem_Vowel_Flip_Audit",
+      "title_ja": "疑問1：【堅実1・`Exp755`/`Exp757` で分離した黄道 `@Lz`（太陽赤緯 `r=+0.837`）と同一葉 `@Cc` リング（帰無 `r=+0.246, p=0.442`）は、共有語幹でも母音 `V:a`↔`V:e` を切り替えるか、それとも別語幹群を使うか？・W3/W4】全12ヶ月で `@Lz` と `@Cc` の共有語幹・語尾・長さを直接比較し、ラベル固有の季節変調の仕組みを特定する。（W3/W4）",
+      "why_new_ja": "同一筆記者（Hand-4）・同一ページ上でラベルとリングがどう役割分担しているかを語幹レベルで直接切り分けられる。"
     },
     {
-      "id": "Q2_HerbalA_Content_Vocab_Leaf_vs_FacingSpread_vs_Conjoint",
-      "title_ja": "疑問2：【堅実2・`Exp752` の薬草A内容語彙共有（`R/V p=0.0254`）は、同一葉の表裏に固有か、見開き（`fNv`↔`f(N+1)r`）や共役バイフォリオでも同様に起きているか？・W3/W4】書記1の薬草Aで内容語彙 Jaccard を「表裏・見開き・共役・遠方」の4水準で一斉比較し、薬草ページの物理的まとまり単位を確定する。（W3/W4）",
-      "why_new_ja": "薬草Aの語彙共有が1葉表裏の物理単位か、見開き・羊皮紙シート単位かを直接切り分けられる。"
+      "id": "Q2_HerbalA_SameLeaf_RV_Shared_Content_Stem_Anatomy",
+      "title_ja": "疑問2：【堅実2・`Exp756` で確定した薬草Aの同一葉 `R/V` 内容語彙共有（`p=0.0115`、見開き・共役は非有意）を担う共有語幹は、薬草ページ特有の植物語幹か、それとも全章共通の汎用ハブ語幹か？・W3/W4】45葉の表裏で共有される内容語幹を抽出し、頻度階層・`W_last` 偏り・薬学 `@Lf` / レシピ Q20 への接続率を検証する。（W3/W4）",
+      "why_new_ja": "表裏で別々の植物が描かれた薬草Aで「なぜ1葉の表裏だけ語彙が揃うのか」（植物の近縁性か執筆時の短期語彙キャッシュか）を切り分けられる。"
     },
     {
-      "id": "Q3_Zodiac_Cyclic_Rebound_vs_Linear_Folio_Drift_and_Diagram_Counts",
-      "title_ja": "疑問3：【本丸・`Exp754` の太陽赤緯信号（`r=+0.800`）は「単なる書記のページ順直線ドリフト（`f70v2→f73v`）」で説明できるか、それとも冬至（射手・山羊）から魚・牡羊への「周期的な再上昇（巡回回帰）」が直線ドリフトを反証するか？・W1/W3/W4】直線ドリフト・二次曲線・太陽赤緯（北緯45度日照時間）・図版要素数（ニンフ数・リング語数）を同一モデル比較（AIC/偏相関）で直接対決させる。（W1/W3/W4）",
-      "why_new_ja": "「黄道12葉のページ順に沿って書記の癖が単調変化しただけ」という最大の交絡仮説を、周期回帰と日照モデルで直接検証・反証できる。"
+      "id": "Q3_Cross_Section_Transfer_of_Zodiac_Va_Dial_to_Prose_and_Diagrams",
+      "title_ja": "疑問3：【本丸（760実験節目）・黄道 `@Lz` で太陽赤緯に強く連動した `V:a`↔`V:e` ダイヤルは、薬草A・薬学・浴場・星付きレシピの散文や他図版でも「特定の意味・機能軸（季節・体液・処置段階・語幹選択）」を担っているのか、それとも純粋な音韻・書記切替ダイヤルか？・W1/W3/W4】黄道で `V:a` 側／`V:e` 側に強く偏る語幹・最小対を全写本の他章へ直接追跡し、層3（生成機構）と層4（意味対応）の境界を検証する。（W1/W3/W4）",
+      "why_new_ja": "現在最も頑健な物理アンカーである黄道 `V:a` 信号を写本全体へ直接接続し、音韻ダイヤルか意味パラメータかを正面から検証する。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -21571,6 +21571,93 @@
           "test_id": "exp754_zodiac_4elements_anova_null",
           "role": "null_control",
           "raw_p": 0.8958971390133378,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 755,
+      "exp_id": "Exp755",
+      "script": "src/exp755_zodiac_solar_declination_jackknife_and_rings_rc_audit.py",
+      "result_json": "results/exp755_zodiac_solar_declination_jackknife_and_rings_rc_audit.json",
+      "figure": "Fig. 238",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp755_Zodiac_Solar_Declination_Jackknife_and_Rings_RC_Audit",
+      "headline": "Exp755 (Solid 1): Zodiac 12-Month Solar Declination Jackknife Robustness & Concentric Circular Rings (@RC) Phase Comparison",
+      "fdr_tests": [
+        {
+          "test_id": "exp755_zodiac_lz_jackknife_max_p",
+          "role": "positive_claim",
+          "raw_p": 0.0038173876554122937,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp755_zodiac_cc_rings_solar_decl_null",
+          "role": "null_control",
+          "raw_p": 0.4416097888649524,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 756,
+      "exp_id": "Exp756",
+      "script": "src/exp756_herbalA_content_vocab_leaf_vs_spread_vs_conjoint.py",
+      "result_json": "results/exp756_herbalA_content_vocab_leaf_vs_spread_vs_conjoint.json",
+      "figure": "Fig. 238",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp756_HerbalA_Content_Vocab_Leaf_vs_Spread_vs_Conjoint",
+      "headline": "Exp756 (Solid 2): Herbal-A Content-Stem Vocabulary Sharing Across Same-Leaf (R/V) vs Facing Spread vs Conjoint Bifolio vs Distant Same-Quire",
+      "fdr_tests": [
+        {
+          "test_id": "exp756_herbalA_same_leaf_rv_vocab_mw",
+          "role": "positive_claim",
+          "raw_p": 0.011523623469455997,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp756_herbalA_facing_spread_vocab_null",
+          "role": "null_control",
+          "raw_p": 0.15761524550939776,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 757,
+      "exp_id": "Exp757",
+      "script": "src/exp757_zodiac_cyclic_rebound_vs_linear_folio_drift_and_diagram_counts.py",
+      "result_json": "results/exp757_zodiac_cyclic_rebound_vs_linear_folio_drift_and_diagram_counts.json",
+      "figure": "Fig. 238",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp757_Zodiac_Cyclic_Rebound_vs_Linear_Folio_Drift_and_Diagram_Counts",
+      "headline": "Exp757 (Core Bet): Zodiac 12-Month Cyclic Rebound vs Monotonic Linear Folio Drift (f70v2 -> f73v), 45N Daylight Hours & Diagram Element Counts",
+      "fdr_tests": [
+        {
+          "test_id": "exp757_zodiac_solar_decl_given_linear_partial",
+          "role": "positive_claim",
+          "raw_p": 0.022034190932365295,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp757_zodiac_linear_given_solar_decl_null",
+          "role": "null_control",
+          "raw_p": 0.2452650007307772,
           "survives_fdr_005": false
         }
       ]

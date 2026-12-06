@@ -632,6 +632,9 @@ def sync_paper_numbers() -> Path:
     r752 = load("exp752_herbalA_same_leaf_rv_axis1_axis2_vs_vocab_decomposition.json")
     r753 = load("exp753_pharma_lf_herbalA_q20_freqrank_vs_nonlabel_control.json")
     r754 = load("exp754_zodiac_12month_lomo_phase_vs_solar_declination_and_4elements.json")
+    r755 = load("exp755_zodiac_solar_declination_jackknife_and_rings_rc_audit.json")
+    r756 = load("exp756_herbalA_content_vocab_leaf_vs_spread_vs_conjoint.json")
+    r757 = load("exp757_zodiac_cyclic_rebound_vs_linear_folio_drift_and_diagram_counts.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1431,6 +1434,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenFiveTwoRvLP}}{{{r752['summary']['axis2_l_p']:.4f}}}",
         f"\\newcommand{{\\ExpSevenFiveThreeLfP}}{{{r753['summary']['p_lf_gt_ctrl']:.4f}}}",
         f"\\newcommand{{\\ExpSevenFiveFourSolR}}{{{r754['summary']['solar_decl_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSevenFiveFiveJkN}}{{{r755['summary']['jk_n_sig_of_12']}}}",
+        f"\\newcommand{{\\ExpSevenFiveSixRvP}}{{{r756['summary']['rv_p']:.4f}}}",
+        f"\\newcommand{{\\ExpSevenFiveSevenPartP}}{{{r757['summary']['partial_decl_given_lin_p']:.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

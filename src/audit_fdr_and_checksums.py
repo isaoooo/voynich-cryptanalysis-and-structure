@@ -702,6 +702,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r752 = load("exp752_herbalA_same_leaf_rv_axis1_axis2_vs_vocab_decomposition.json")
     r753 = load("exp753_pharma_lf_herbalA_q20_freqrank_vs_nonlabel_control.json")
     r754 = load("exp754_zodiac_12month_lomo_phase_vs_solar_declination_and_4elements.json")
+    r755 = load("exp755_zodiac_solar_declination_jackknife_and_rings_rc_audit.json")
+    r756 = load("exp756_herbalA_content_vocab_leaf_vs_spread_vs_conjoint.json")
+    r757 = load("exp757_zodiac_cyclic_rebound_vs_linear_folio_drift_and_diagram_counts.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2035,6 +2038,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp754_zodiac_lomo_harmonic_va_perm", "positive_claim", float(r754["summary"]["va_lomo_perm_p"])),
         ("exp754_zodiac_solar_declination_0param_spearman", "positive_claim", float(r754["summary"]["solar_decl_p"])),
         ("exp754_zodiac_4elements_anova_null", "null_control", float(r754["summary"]["four_elem_va_p"])),
+        ("exp755_zodiac_lz_jackknife_max_p", "positive_claim", float(r755["summary"]["jk_max_p"])),
+        ("exp755_zodiac_cc_rings_solar_decl_null", "null_control", float(r755["summary"]["rc_va_decl_p"])),
+        ("exp756_herbalA_same_leaf_rv_vocab_mw", "positive_claim", float(r756["summary"]["rv_p"])),
+        ("exp756_herbalA_facing_spread_vocab_null", "null_control", float(r756["summary"]["face_p"])),
+        ("exp757_zodiac_solar_decl_given_linear_partial", "positive_claim", float(r757["summary"]["partial_decl_given_lin_p"])),
+        ("exp757_zodiac_linear_given_solar_decl_null", "null_control", float(r757["summary"]["partial_lin_given_decl_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

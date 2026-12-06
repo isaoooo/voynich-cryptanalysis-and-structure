@@ -1,0 +1,63 @@
+{
+  "experiment": "Exp757_Zodiac_Cyclic_Rebound_vs_Linear_Folio_Drift_and_Diagram_Counts",
+  "models": {
+    "M0_Linear_Folio_Drift": {
+      "r2": 0.7558,
+      "aicc": 69.36,
+      "spearman_r": -0.8161,
+      "spearman_p": 0.001205154365632128
+    },
+    "M1_Solar_Declination_0param": {
+      "r2": 0.7702,
+      "aicc": 68.63,
+      "spearman_r": 0.8366,
+      "spearman_p": 0.0006933663849484285
+    },
+    "M2_Daylight_45N_0param": {
+      "r2": 0.7713,
+      "aicc": 68.58,
+      "spearman_r": 0.7951,
+      "spearman_p": 0.001994597846301114
+    },
+    "M3_Full_Cyclic_Harmonic": {
+      "r2": 0.778,
+      "aicc": 72.94,
+      "spearman_r": null,
+      "spearman_p": null
+    },
+    "M4_Diagram_Nymph_Count": {
+      "r2": 0.3065,
+      "aicc": 81.89,
+      "spearman_r": -0.4208,
+      "spearman_p": 0.17308551606116904
+    },
+    "M5_Diagram_Ring_Words": {
+      "r2": 0.1592,
+      "aicc": 84.2,
+      "spearman_r": 0.5256,
+      "spearman_p": 0.0792707652049171
+    }
+  },
+  "partial_controls": {
+    "solar_decl_given_linear_r": 0.6503,
+    "solar_decl_given_linear_p": 0.022034190932365295,
+    "linear_given_solar_decl_r": -0.3636,
+    "linear_given_solar_decl_p": 0.2452650007307772,
+    "delta_aicc_linear_minus_solardecl": 0.73
+  },
+  "cyclic_rebound": {
+    "trough_virgo_capricorn_mean": 54.98,
+    "aquarius_f73v_va": 35.29,
+    "spring_pisces_gemini_mean": 92.29
+  },
+  "summary": {
+    "linear_r2": 0.7558,
+    "solar_decl_r2": 0.7702,
+    "daylight_45n_r2": 0.7713,
+    "delta_aicc": 0.73,
+    "partial_decl_given_lin_r": 0.6503,
+    "partial_decl_given_lin_p": 0.022034190932365295,
+    "partial_lin_given_decl_p": 0.2452650007307772
+  },
+  "historical_plaintext_words_claimed": 0
+}
