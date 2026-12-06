@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 247: Hoax8(alpha) Mixing-Fraction Calibration (Exp782), @Lc Pharma Jar 51.7% S3 Audit (Exp783) &amp; Unified 10-Wall Layer 1-4 Stress-Test (Exp784)">
+  <title>Figure 247: Hoax8(alpha) Mixing-Fraction Calibration (Exp782), @Lc Pharma Jar 51.7% S3 Audit (Exp783) &amp; Unified 10-Wall Layer 1-4 Stress-Test (Exp784)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 247 — Hoax8(alpha) Calibration (Exp782), @Lc 51.7% S3 Audit (Exp783) &amp; 10-Wall Layer 1-4 Showdown (Exp784)</text>
+  <text x="28" y="53" class="note">Calibrated alpha*=0.15-0.25 matches MS408 W2/W3; @Lc S3 survives length-matching (p=0.001) yet has 0/15 repeats; Hoax8 scores 3/10 vs MS408 9/10.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp782: Hoax8(alpha) Sweep — Exact Mixing Fraction</text>
+  <text x="140.0" y="118" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">alpha=0.00</text>
+  <rect x="148.0" y="109" width="8.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="161.0" y="118" class="val" style="font-size:6.4px">W2=+1.5pp | W3=+0.5pp | d5W=3.93</text>
+  <text x="140.0" y="144" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">alpha=0.15</text>
+  <rect x="148.0" y="135" width="21.4" height="10" rx="2" fill="#059669"/>
+  <text x="174.4" y="144" class="val" style="font-size:6.4px">W2=+7.1pp | W3=+5.3pp | d5W=2.77</text>
+  <text x="140.0" y="170" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">alpha=0.25</text>
+  <rect x="148.0" y="161" width="30.8" height="10" rx="2" fill="#059669"/>
+  <text x="183.8" y="170" class="val" style="font-size:6.4px">W2=+10.3pp | W3=+8.1pp | d5W=2.58</text>
+  <text x="140.0" y="196" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">alpha=0.50</text>
+  <rect x="148.0" y="187" width="62.9" height="10" rx="2" fill="#94a3b8"/>
+  <text x="215.9" y="196" class="val" style="font-size:6.4px">W2=+21.0pp | W3=+15.1pp | d5W=4.91</text>
+  <text x="140.0" y="222" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">alpha=1.00</text>
+  <rect x="148.0" y="213" width="96.6" height="10" rx="2" fill="#94a3b8"/>
+  <text x="249.6" y="222" class="val" style="font-size:6.4px">W2=+32.2pp | W3=+20.9pp | d5W=7.72</text>
+  <text x="40" y="256" class="axis" style="font-size:6.9px;fill:#0284c7">MS408 target: W2=+7.2pp, W3=+4.3pp -&gt; alpha*=0.15-0.25 (Stars 31.5%, H_A 22.0%).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp783: @Lc Pharma Jars 51.7% S3 Forensic Audit</text>
+  <text x="154.0" y="328" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">@Lc Obs S3%</text>
+  <rect x="162.0" y="319" width="75.6" height="10" rx="2" fill="#7c3aed"/>
+  <text x="242.6" y="328" class="val" style="font-size:6.4px">51.7% (15/29, mean len 5.00c)</text>
+  <text x="154.0" y="358" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">LenMatch @Lf</text>
+  <rect x="162.0" y="349" width="47.5" height="10" rx="2" fill="#0284c7"/>
+  <text x="214.5" y="358" class="val" style="font-size:6.4px">32.5% expected (boot p=0.0040)</text>
+  <text x="154.0" y="388" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">LenMatch Prose</text>
+  <rect x="162.0" y="379" width="36.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="203.0" y="388" class="val" style="font-size:6.4px">24.6% expected (boot p=0.0010)</text>
+  <text x="154.0" y="418" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">@Lc 4c-Core HA</text>
+  <rect x="162.0" y="409" width="87.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="254.7" y="418" class="val" style="font-size:6.4px">60.0% share 4c Herbal_A core | 0/15 repeats!</text>
+  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#dc2626">Not a recurring lexicon (0/15 repeats): unique elaborated coinages on Herbal_A cores.</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp784: 10-Wall Layer 1-4 (MS408 9/10 vs Hoax8 3/10)</text>
+  <text x="594.0" y="122" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W2 S2 CoOcc</text>
+  <rect x="602.0" y="113" width="82.0" height="10" rx="2" fill="#059669"/>
+  <text x="689.0" y="122" class="val" style="font-size:6.2px">MS +7.3pp | H8 +9.8pp (BOTH PASS)</text>
+  <text x="594.0" y="158" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W6 Vocab V</text>
+  <rect x="602.0" y="149" width="88.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="695.0" y="158" class="val" style="font-size:6.2px">MS 2441 | H8 5898 (2.42x EXPLOSION - FAIL!)</text>
+  <text x="594.0" y="194" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W7 LineReset</text>
+  <rect x="602.0" y="185" width="82.0" height="10" rx="2" fill="#059669"/>
+  <text x="689.0" y="194" class="val" style="font-size:6.2px">MS 0.188b (ret 8.5%) | H8 ret 0.2% (PASS)</text>
+  <text x="594.0" y="230" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W9 Herbal R/V</text>
+  <rect x="602.0" y="221" width="88.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="695.0" y="230" class="val" style="font-size:6.2px">MS p=0.0027 (PASS) | H8 p=0.409 (NULL FAIL!)</text>
+  <text x="594.0" y="266" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W10 Zodiac</text>
+  <rect x="602.0" y="257" width="88.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="695.0" y="266" class="val" style="font-size:6.2px">MS r=+0.837 (PASS) | H8 r=+0.053 (NULL FAIL!)</text>
+  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="334" class="subtitle" style="font-size:8.6px">Exact Failure Boundary of Zero-Meaning Hoax8(alpha*):</text>
+  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#dc2626">• 1. Lexical Pool Closure (W6/W1): Unconstrained mutations</text>
+  <text x="482" y="378" class="axis" style="font-size:7.1px;fill:#1e293b">  explode V by 2.42x (5,898 vs 2,441); MS408 stays bounded.</text>
+  <text x="482" y="400" class="val" style="font-size:7.1px;fill:#dc2626">• 2. Physical Continuity (W9/W10): Zero-meaning Hoax8 fails</text>
+  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">  Herbal_A R/V leaf sharing (p=0.41) &amp; Zodiac solar lock (p=0.87).</text>
+  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 784 experiments.</text>
+  <text x="28" y="498" class="note">v15.127.0 (Exp782-784): alpha*=0.15-0.25 calibrated; @Lc 51.7% S3 = 0/15 unique coinages; Hoax8 breaks on W6 vocab &amp; W9/W10 physical locks.</text>
+</svg>

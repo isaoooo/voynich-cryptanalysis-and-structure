@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 781,
-  "n_edges": 1137,
+  "n_nodes": 784,
+  "n_edges": 1141,
   "status_counts": {
     "refuted": 42,
-    "supported": 639,
+    "supported": 642,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 907,
+    "derived_from": 910,
     "refutes": 18,
-    "synthesizes": 174,
+    "synthesizes": 175,
     "narrows": 38
   },
   "theme_labels_ja": {
@@ -26266,7 +26266,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp783",
+          "exp_num": 783,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp781",
@@ -26301,6 +26307,97 @@
         {
           "exp_id": "Exp778",
           "exp_num": 778,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp782",
+          "exp_num": 782,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp784",
+          "exp_num": 784,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp782",
+      "exp_num": 782,
+      "title": "Exp782_Calibrated_Hoax8_Local_Mutation_Mixing_Fraction_Alpha",
+      "headline": "Exp782 (Solid 1): Quantitative Calibration of MS 408's Local-Mutation Mixing Fraction alpha* in Hoax8(alpha) & Section/Scribe Stratification",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 247",
+      "script": "src/exp782_calibrated_hoax8_local_mutation_mixing_fraction_alpha.py",
+      "parents": [
+        {
+          "exp_id": "Exp781",
+          "exp_num": 781,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp784",
+          "exp_num": 784,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp783",
+      "exp_num": 783,
+      "title": "Exp783_Pharma_Lc_Container_Labels_51pct_S3_Forensic_Audit",
+      "headline": "Exp783 (Solid 2): Forensic Audit of Pharma Container Labels (@Lc, 51.7% S3) Length-Matched Control, Compounding & Cross-Folio Repeat Test",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 247",
+      "script": "src/exp783_pharma_lc_container_labels_51pct_s3_forensic_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp780",
+          "exp_num": 780,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp784",
+      "exp_num": 784,
+      "title": "Exp784_Calibrated_Hoax8_10Wall_Unified_Layer1to4_Stress_Test",
+      "headline": "Exp784 (Core Bet): Unified 10-Wall Layer 1-4 Stress-Test of Calibrated Zero-Meaning Hoax8(alpha*) vs Real MS 408",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 247",
+      "script": "src/exp784_calibrated_hoax8_10wall_unified_layer1to4_stress_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp781",
+          "exp_num": 781,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp782",
+          "exp_num": 782,
           "relation": "synthesizes"
         }
       ],
@@ -36539,6 +36636,42 @@
       "target_num": 781,
       "relation": "synthesizes",
       "note": "Zero-meaning Parent-Mutation Generator Hoax8 passes 5/5 directional Layer-3/4 walls vs MS 408 (Abjad Latin fails 4/5), while its ~4x overshoot on W2/W3 (+31pp vs +7pp) shows MS 408 mixes ~25% local mutations with global/fixed S2",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp780",
+      "target": "Exp783",
+      "source_num": 780,
+      "target_num": 783,
+      "relation": "derived_from",
+      "note": "@Lc Pharma jar labels 51.7% S3 survives exact length-matching (vs Prose 24.6% p=0.0010, @Lf 32.5% p=0.0040) yet has 0/15 repeats anywhere in MS 408 (unique elaborated coinages on Herbal_A 4-char cores)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp781",
+      "target": "Exp782",
+      "source_num": 781,
+      "target_num": 782,
+      "relation": "derived_from",
+      "note": "Hoax8(alpha) sweep calibrates MS 408 local-mutation share to alpha*=0.15-0.25 (Stars 31.5%, Herbal_A 22.0%, Balneo 4.9%; Hand_3 32.0%, Hand_1 22.3%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp781",
+      "target": "Exp784",
+      "source_num": 781,
+      "target_num": 784,
+      "relation": "derived_from",
+      "note": "Cited in Exp784 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp782",
+      "target": "Exp784",
+      "source_num": 782,
+      "target_num": 784,
+      "relation": "synthesizes",
+      "note": "Unified 10-wall Layer 1-4 stress-test (MS 408 9/10 vs Calibrated Hoax8 3/10) pinpoints two failure walls: W6 vocabulary explosion (5898 vs 2441, 2.42x) and W9/W10 physical continuity (Herbal_A R/V & Zodiac Solar NULL)",
       "evidence_source": "curated"
     }
   ]

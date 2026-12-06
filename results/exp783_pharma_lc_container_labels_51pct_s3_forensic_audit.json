@@ -1,0 +1,41 @@
+{
+  "experiment": "Exp783_Pharma_Lc_Container_Labels_51pct_S3_Forensic_Audit",
+  "mean_stem_len": {
+    "Lc": 5.0,
+    "Lf": 4.51,
+    "Lz": 4.1,
+    "Prose": 4.22
+  },
+  "length_matched_s3_test": {
+    "lc_n": 29,
+    "lc_s3_n": 15,
+    "lc_s3_pct": 51.7,
+    "prose_len_matched_exp_pct": 24.6,
+    "prose_len_matched_p": 0.001,
+    "lf_len_matched_exp_pct": 32.5,
+    "lf_len_matched_p": 0.004
+  },
+  "lc_s3_anatomy": {
+    "starts_o_raw_pct": 40.0,
+    "has_gallows_pct": 53.3,
+    "contains_top100_substr_pct": 40.0,
+    "four_char_core_in_herbalA_pct": 60.0,
+    "cross_folio_lc_repeats": 0,
+    "exact_in_any_prose": 0,
+    "exact_in_herbalA": 0,
+    "exact_in_stars": 0,
+    "exact_in_lf": 0,
+    "s3_examples": [
+      "otorchety",
+      "ofyskydal",
+      "daramdal",
+      "korainy",
+      "opaloiiry",
+      "okoraldy",
+      "okaradag",
+      "okaramy",
+      "darolaly",
+      "daarod"
+    ]
+  }
+}

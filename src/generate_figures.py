@@ -22234,6 +22234,83 @@ def build_fig246_exp779_781(r779: dict, r780: dict, r781: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig247_exp782_784(r782: dict, r783: dict, r784: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 247: Hoax8(alpha) Mixing-Fraction Calibration (Exp782), @Lc Pharma Jar 51.7% S3 Audit (Exp783) & Unified 10-Wall Layer 1-4 Stress-Test (Exp784)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 247 — Hoax8(alpha) Calibration (Exp782), @Lc 51.7% S3 Audit (Exp783) &amp; 10-Wall Layer 1-4 Showdown (Exp784)</text>')
+    lines.append('  <text x="28" y="53" class="note">Calibrated alpha*=0.15-0.25 matches MS408 W2/W3; @Lc S3 survives length-matching (p=0.001) yet has 0/15 repeats; Hoax8 scores 3/10 vs MS408 9/10.</text>')
+
+    # Panel A (Top-Left): Exp782 alpha Sweep W2 & W3 vs MS 408
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp782: Hoax8(alpha) Sweep — Exact Mixing Fraction</text>')
+    ax0 = 148.0
+    ms_w2 = r782["ms408_target"]["W2_s2_parent_coocc_delta_pp"]
+    ms_w3 = r782["ms408_target"]["W3_parent_first_delta_pp"]
+    sw_pick = [x for x in r782["alpha_sweep"] if x["alpha"] in (0.0, 0.15, 0.25, 0.5, 1.0)]
+    for idx, x in enumerate(sw_pick):
+        yc = 114 + idx * 26
+        bw = min(max((x["W2_s2_parent_coocc_delta_pp"] / 35.0) * 105.0, 8.0), 105.0)
+        col = "#059669" if x["alpha"] in (0.15, 0.25) else "#94a3b8"
+        txt = f"W2={x['W2_s2_parent_coocc_delta_pp']:+.1f}pp | W3={x['W3_parent_first_delta_pp']:+.1f}pp | d5W={x['dist_5w']:.2f}"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">alpha={x["alpha"]:.2f}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="256" class="axis" style="font-size:6.9px;fill:#0284c7">MS408 target: W2={ms_w2:+.1f}pp, W3={ms_w3:+.1f}pp -&gt; alpha*=0.15-0.25 (Stars 31.5%, H_A 22.0%).</text>')
+
+    # Panel B (Bottom-Left): Exp783 @Lc Pharma Container Labels 51.7% S3 Forensic Audit
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp783: @Lc Pharma Jars 51.7% S3 Forensic Audit</text>')
+    bx0 = 162.0
+    lt = r783["length_matched_s3_test"]
+    an = r783["lc_s3_anatomy"]
+    b_rows = [
+        ("@Lc Obs S3%", lt["lc_s3_pct"], f"{lt['lc_s3_pct']:.1f}% ({lt['lc_s3_n']}/{lt['lc_n']}, mean len {r783['mean_stem_len']['Lc']:.2f}c)", "#7c3aed"),
+        ("LenMatch @Lf", lt["lf_len_matched_exp_pct"], f"{lt['lf_len_matched_exp_pct']:.1f}% expected (boot p={lt['lf_len_matched_p']:.4f})", "#0284c7"),
+        ("LenMatch Prose", lt["prose_len_matched_exp_pct"], f"{lt['prose_len_matched_exp_pct']:.1f}% expected (boot p={lt['prose_len_matched_p']:.4f})", "#94a3b8"),
+        ("@Lc 4c-Core HA", an["four_char_core_in_herbalA_pct"], f"{an['four_char_core_in_herbalA_pct']:.1f}% share 4c Herbal_A core | 0/15 repeats!", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 65.0) * 95.0, 12.0), 95.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#dc2626">Not a recurring lexicon (0/15 repeats): unique elaborated coinages on Herbal_A cores.</text>')
+
+    # Panel C (Right): Exp784 Unified 10-Wall Layer 1-4 Stress-Test
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append(f'  <text x="482" y="90" class="subtitle">C. Exp784: 10-Wall Layer 1-4 (MS408 {r784["ms408_pass_of_10"]}/10 vs Hoax8 {r784["hoax8_pass_of_10"]}/10)</text>')
+    m84 = r784["ms408_metrics"]
+    h84 = r784["hoax8_metrics"]
+    cx0 = 602.0
+    c_rows = [
+        ("W2 S2 CoOcc", f"MS {m84['W2_s2_parent_coocc_delta_pp']:+.1f}pp | H8 {h84['W2_s2_parent_coocc_delta_pp']:+.1f}pp (BOTH PASS)", "#059669", 82.0),
+        ("W6 Vocab V", f"MS {m84['W6_vocab_V']} | H8 {h84['W6_vocab_V']} (2.42x EXPLOSION - FAIL!)", "#dc2626", 88.0),
+        ("W7 LineReset", f"MS {m84['W7_inline_mi']:.3f}b (ret {m84['W7_wrap_ret_pct']:.1f}%) | H8 ret {h84['W7_wrap_ret_pct']:.1f}% (PASS)", "#059669", 82.0),
+        ("W9 Herbal R/V", f"MS p={m84['W9_herbalA_rv_p']:.4f} (PASS) | H8 p={h84['W9_herbalA_rv_p']:.3f} (NULL FAIL!)", "#dc2626", 88.0),
+        ("W10 Zodiac", f"MS r={m84['W10_zodiac_solar_r']:+.3f} (PASS) | H8 r={h84['W10_zodiac_solar_r']:+.3f} (NULL FAIL!)", "#dc2626", 88.0),
+    ]
+    for idx, (lbl, txt, col, bw) in enumerate(c_rows):
+        yc = 118 + idx * 36
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="334" class="subtitle" style="font-size:8.6px">Exact Failure Boundary of Zero-Meaning Hoax8(alpha*):</text>')
+    lines.append('  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#dc2626">• 1. Lexical Pool Closure (W6/W1): Unconstrained mutations</text>')
+    lines.append('  <text x="482" y="378" class="axis" style="font-size:7.1px;fill:#1e293b">  explode V by 2.42x (5,898 vs 2,441); MS408 stays bounded.</text>')
+    lines.append('  <text x="482" y="400" class="val" style="font-size:7.1px;fill:#dc2626">• 2. Physical Continuity (W9/W10): Zero-meaning Hoax8 fails</text>')
+    lines.append('  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">  Herbal_A R/V leaf sharing (p=0.41) &amp; Zodiac solar lock (p=0.87).</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 784 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.127.0 (Exp782-784): alpha*=0.15-0.25 calibrated; @Lc 51.7% S3 = 0/15 unique coinages; Hoax8 breaks on W6 vocab &amp; W9/W10 physical locks.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23004,6 +23081,9 @@ def generate_figures() -> list[Path]:
     r779 = json.loads((RESULTS_DIR / "exp779_s2_mutation_position_and_char_dag_compliance.json").read_text(encoding="utf-8"))
     r780 = json.loads((RESULTS_DIR / "exp780_780exp_milestone_diagram_labels_s2_parent_coocc_and_collapse.json").read_text(encoding="utf-8"))
     r781 = json.loads((RESULTS_DIR / "exp781_hoax8_parent_mutation_generator_vs_ms408_5_new_walls.json").read_text(encoding="utf-8"))
+    r782 = json.loads((RESULTS_DIR / "exp782_calibrated_hoax8_local_mutation_mixing_fraction_alpha.json").read_text(encoding="utf-8"))
+    r783 = json.loads((RESULTS_DIR / "exp783_pharma_lc_container_labels_51pct_s3_forensic_audit.json").read_text(encoding="utf-8"))
+    r784 = json.loads((RESULTS_DIR / "exp784_calibrated_hoax8_10wall_unified_layer1to4_stress_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -23252,6 +23332,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig244_exp773_775_775exp_milestone_scribes_parent_first_and_collapse.svg", build_fig244_exp773_775(r773, r774, r775)),
         (FIGURES_DIR / "fig245_exp776_778_245fig_milestone_mut_alpha_radius_and_demut_order.svg", build_fig245_exp776_778(r776, r777, r778)),
         (FIGURES_DIR / "fig246_exp779_781_780exp_milestone_dag_mut_labels_and_hoax8.svg", build_fig246_exp779_781(r779, r780, r781)),
+        (FIGURES_DIR / "fig247_exp782_784_alpha_calib_lc_s3_and_10wall_hoax8.svg", build_fig247_exp782_784(r782, r783, r784)),
     ]
     written = []
     for path, content in outputs:

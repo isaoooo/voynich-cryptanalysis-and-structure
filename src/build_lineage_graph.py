@@ -401,6 +401,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (776, 779, "derived_from", "S2 1-char mutations target stem edges (78.0% Start/End vs 53.0% uniform) and strongly obey MS 408 L->R char-DAG (73.15% vs 67.04%, z=+8.76, p=0.0050; Bigram z=+20.09), refuting accidental copying slips"),
     (772, 780, "derived_from", "780-Exp Milestone diagram labels L-class audit: Label S2 -> Same-Folio Prose is NULL (p=0.259), whereas Label S2 -> Same-Folio Labels hits +10.34pp (z=+4.66, p=0.0010) with 0/77 S3 repeats; @Lc jars stand out at 51.7% S3"),
     (778, 781, "synthesizes", "Zero-meaning Parent-Mutation Generator Hoax8 passes 5/5 directional Layer-3/4 walls vs MS 408 (Abjad Latin fails 4/5), while its ~4x overshoot on W2/W3 (+31pp vs +7pp) shows MS 408 mixes ~25% local mutations with global/fixed S2"),
+    (781, 782, "derived_from", "Hoax8(alpha) sweep calibrates MS 408 local-mutation share to alpha*=0.15-0.25 (Stars 31.5%, Herbal_A 22.0%, Balneo 4.9%; Hand_3 32.0%, Hand_1 22.3%)"),
+    (780, 783, "derived_from", "@Lc Pharma jar labels 51.7% S3 survives exact length-matching (vs Prose 24.6% p=0.0010, @Lf 32.5% p=0.0040) yet has 0/15 repeats anywhere in MS 408 (unique elaborated coinages on Herbal_A 4-char cores)"),
+    (782, 784, "synthesizes", "Unified 10-wall Layer 1-4 stress-test (MS 408 9/10 vs Calibrated Hoax8 3/10) pinpoints two failure walls: W6 vocabulary explosion (5898 vs 2441, 2.42x) and W9/W10 physical continuity (Herbal_A R/V & Zodiac Solar NULL)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

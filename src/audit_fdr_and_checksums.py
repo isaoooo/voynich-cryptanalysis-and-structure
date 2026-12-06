@@ -729,6 +729,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r779 = load("exp779_s2_mutation_position_and_char_dag_compliance.json")
     r780 = load("exp780_780exp_milestone_diagram_labels_s2_parent_coocc_and_collapse.json")
     r781 = load("exp781_hoax8_parent_mutation_generator_vs_ms408_5_new_walls.json")
+    r782 = load("exp782_calibrated_hoax8_local_mutation_mixing_fraction_alpha.json")
+    r783 = load("exp783_pharma_lc_container_labels_51pct_s3_forensic_audit.json")
+    r784 = load("exp784_calibrated_hoax8_10wall_unified_layer1to4_stress_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2104,6 +2107,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp779_s2_mut_bigram_ll_randpos_perm", "positive_claim", float(r779["ALL_INS_SUB"]["randpos_samechar_bi_p"])),
         ("exp780_label_s2_to_label_same_folio_perm", "positive_claim", float(r780["label_to_label_coocc"]["perm_p"])),
         ("exp780_label_s2_to_prose_same_folio_null", "null_control", float(r780["label_to_prose_coocc"]["perm_p"])),
+        ("exp783_lc_s3_vs_len_matched_prose_boot", "positive_claim", float(r783["length_matched_s3_test"]["prose_len_matched_p"])),
+        ("exp783_lc_s3_vs_len_matched_lf_boot", "positive_claim", float(r783["length_matched_s3_test"]["lf_len_matched_p"])),
+        ("exp784_ms408_herbalA_rv_jacc_mw", "positive_claim", float(r784["ms408_metrics"]["W9_herbalA_rv_p"])),
+        ("exp784_hoax8_herbalA_rv_jacc_null", "null_control", float(r784["hoax8_metrics"]["W9_herbalA_rv_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

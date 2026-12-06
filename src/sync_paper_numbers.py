@@ -659,6 +659,9 @@ def sync_paper_numbers() -> Path:
     r779 = load("exp779_s2_mutation_position_and_char_dag_compliance.json")
     r780 = load("exp780_780exp_milestone_diagram_labels_s2_parent_coocc_and_collapse.json")
     r781 = load("exp781_hoax8_parent_mutation_generator_vs_ms408_5_new_walls.json")
+    r782 = load("exp782_calibrated_hoax8_local_mutation_mixing_fraction_alpha.json")
+    r783 = load("exp783_pharma_lc_container_labels_51pct_s3_forensic_audit.json")
+    r784 = load("exp784_calibrated_hoax8_10wall_unified_layer1to4_stress_test.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1485,6 +1488,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenSevenNineDagZ}}{{{r779['ALL_INS_SUB']['randpos_samechar_dag_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSevenEightZeroLblZ}}{{{r780['label_to_label_coocc']['z_score']:+.2f}}}",
         f"\\newcommand{{\\ExpSevenEightOneHoaxPass}}{{{r781['hoax8_pass_count']}}}",
+        f"\\newcommand{{\\ExpSevenEightTwoAlphaStar}}{{{r782['best_alpha']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenEightThreeLcP}}{{{r783['length_matched_s3_test']['prose_len_matched_p']:.4f}}}",
+        f"\\newcommand{{\\ExpSevenEightFourHoaxTen}}{{{r784['hoax8_pass_of_10']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

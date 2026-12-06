@@ -1,5 +1,5 @@
 {
-  "version": "15.126.0",
+  "version": "15.127.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -969,6 +969,9 @@
     "exp778_ms408_dem_bits": -0.6547,
     "exp779_dag_randpos_z": 8.76,
     "exp780_label_to_label_z": 4.66,
-    "exp781_hoax8_pass_count": 5
+    "exp781_hoax8_pass_count": 5,
+    "exp782_best_alpha": 0.25,
+    "exp783_lc_len_matched_p": 0.001,
+    "exp784_hoax8_pass_of_10": 3
   }
 }
