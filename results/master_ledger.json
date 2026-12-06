@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 697,
+  "n_experiments_indexed": 700,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Non_Comma_Seam_Coupling_Drivers_After_100pct_Fusion",
-      "title_ja": "疑問1：【堅実1・100%コンマ結合後も残る77.5%の継ぎ目結合（`z = +17.85`）を生む明確な `.` 空白ペアの正体・W1/W2】`Exp695` で狭い空白 `,` をすべて結合しても残った明確な `.` 空白上の継ぎ目連動（`77.5%, z = +17.85`）は、少数の定型連語によるものか、それとも語彙全体にわたる音韻・形態の境界規則なのかを特定する。（W1/W2）",
-      "why_new_ja": "転写ノイズ（`,` 過分割）を完全に剥がした後に残る純粋な単語間結合の駆動源を特定できる。"
+      "id": "Q1_Cross_Scribe_and_CurrierAB_Invariance_of_PostFusion_Seam_Matrix",
+      "title_ja": "疑問1：【堅実1・100%コンマ結合後の継ぎ目PMI行列（`r = +0.842`）は Currier A/B および全5書記で共通か？・W1/W2】`Exp698` で孤立語ペア（`z = +2.94`）まで貫く語彙全体の境界規則が確認された。この `(Suf_i, Pref_{i+1})` 行列が Currier A/B や5書記で同一規則なのか、方言・書記ごとの差分があるのかを検証する。（W1/W2）",
+      "why_new_ja": "境界規則が「手稿全体の共通文法」か「書記・方言ごとの運用差」かを切り分けられる。"
     },
     {
-      "id": "Q2_Comma_Fused_Currier_AB_and_Section_Vocabulary_Overlap",
-      "title_ja": "疑問2：【堅実2・コンマ100%結合後の真の語彙における Currier A/B 境界と5セクション語彙構造の再測定・W1/W4】`2,127` 箇所の狭い空白 `,` を1語に戻した単語列で、Currier A/B 間の共有語彙・セクション境界・接辞構造がどう変化するかを検証する。（W1/W4）",
-      "why_new_ja": "ペン上げによる過分割ノイズを除いた語彙単位で、手稿全体の方言・セクション構造の輪郭を正確に測り直せる。"
+      "id": "Q2_Attested_Only_Selective_Comma_Fusion_Sensitivity",
+      "title_ja": "疑問2：【堅実2・既知語になるコンマ（`51.9%`）だけを結合する選択的コンマ結合テスト・W2/W4】`Exp699` で `ZL3b-n` の狭い空白 `,` のうち `51.86%` は `IT2a-n` に実在する1語だが、残り `48.14%` は新造語になることが判明した。実在語になる `,` のみを結合した「選択的結合」で語彙数・孤立語率・`adj_len_r` を再検証する。（W2/W4）",
+      "why_new_ja": "100%強制結合による過剰結合ノイズを防ぎ、最も古文書学的に妥当な単語境界列を確定できる。"
     },
     {
-      "id": "Q3_700Exp_Core_Mechanism_Test_Polygraphia_vs_Sandhi_vs_Stateful_Cipher",
-      "title_ja": "疑問3：【核心検証・700実験マイルストーン・二重バイアス除去済み（`CommaFused + BPE-35`）MS 408の生成メカニズム直接対決・W1/W3】`Exp696` で `h2 = 2.48`・`CV = 0.47`・`歪度 +1.41` が自然言語水準へ正常化し、非ラテン異常が「改行リセット（`8.5%`）」と「正の隣接語長相関（`+0.089`）」の2点だけに絞られた。この二重バイアス除去済み列に対し、①多表式コードブック／列選択表（Polygraphia型）、②音韻連声（サンドヒ）を持つ実在言語、③文脈依存型換字／語彙表暗号の3系統を同一の情報理論分解・陽性/陰性対照で直接対決させる。（W1/W3）",
-      "why_new_ja": "転写バイアスを剥がした素顔のMS 408に対し、残った2つの非ラテン特徴を本当に生み出す生成原理そのものを直接検証できる。"
+      "id": "Q3_Stem_Invariant_Stateful_Affix_Cipher_and_Inverse_Stem_Decipherment",
+      "title_ja": "疑問3：【核心検証・語幹不変の状態遷移接辞暗号 vs 逆向き語幹層の直接言語照合・W1/W3】`Exp700` で列選択表（Polygraphia型）と音韻連声（サンドヒ）が棄却され、状態遷移2表暗号のみが「改行リセット＋スロット補正後 `lag-1 > 0`＋`lag-2 <= 0`」を再現した一方、語全体を2表に分けると `CV`/`Fano` が崩れる壁が露出した。語幹を固定したまま接辞のみを状態遷移させる100%可逆モデルが全6ゲートを満たすか検証し、同時に逆向きにMS 408のコンマ結合済み語幹層を剥ぎ出して多言語（ラテン・伊・独・オック・漢語等）の語幹構造と直接照合する。（W1/W3）",
+      "why_new_ja": "順方向（語幹不変の状態遷移規則）と逆方向（剥ぎ出した語幹層の元言語照合）を同時に叩ける。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692が示した通り、単純な1対1換字や分布統計のみでは確定平文語に到達しない。二重バイアス除去済みのデータ上で生成メカニズムを絞り込みつつ、外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700が示した通り、現時点で確定平文語は0語。生成原理をさらに絞り込みつつ、外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -20098,6 +20098,99 @@
           "test_id": "exp697_it2a_all_comma_vs_cleardot_fusion_fisher",
           "role": "positive_claim",
           "raw_p": 1e-300,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 698,
+      "exp_id": "Exp698",
+      "script": "src/exp698_non_comma_seam_coupling_drivers_after_100pct_fusion.py",
+      "result_json": "results/exp698_non_comma_seam_coupling_drivers_after_100pct_fusion.json",
+      "figure": "Fig. 219",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "title": "Exp698_NonComma_Seam_Coupling_Drivers_After_100pct_Fusion",
+      "headline": "Exp698 (Solid 1): What Exact Non-Comma Word/Morpheme Pairs Drive the Surviving 77.5% Seam Coupling (z = +17.85) After 100% Comma Fusion?",
+      "fdr_tests": [
+        {
+          "test_id": "exp698_post_fusion_drop_top200_seam_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0099,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp698_post_fusion_rare_le5_seam_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0099,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp698_post_fusion_hapax_eq1_seam_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0099,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp698_blind_odd_even_seam_pmi_spearman",
+          "role": "positive_claim",
+          "raw_p": 7.874467074304187e-42,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 699,
+      "exp_id": "Exp699",
+      "script": "src/exp699_comma_fused_currier_ab_and_section_vocabulary_audit.py",
+      "result_json": "results/exp699_comma_fused_currier_ab_and_section_vocabulary_audit.json",
+      "figure": "Fig. 219",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp699_CommaFused_CurrierAB_and_Section_Vocabulary_Audit",
+      "headline": "Exp699 (Solid 2): Comma-Fused Vocabulary Validation, Currier A/B Overlap & 5-Section Structure ==============================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp699_comma_fused_attested_in_zl_clear_fisher",
+          "role": "positive_claim",
+          "raw_p": 1e-300,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp699_comma_fused_attested_in_it2a_fisher",
+          "role": "positive_claim",
+          "raw_p": 1e-300,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 700,
+      "exp_id": "Exp700",
+      "script": "src/exp700_700exp_milestone_dual_debiased_mechanism_showdown.py",
+      "result_json": "results/exp700_700exp_milestone_dual_debiased_mechanism_showdown.json",
+      "figure": "Fig. 219",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp700_700Exp_Milestone_DualDebiased_Core_Mechanism_Showdown",
+      "headline": "Exp700 (700-Experiment Milestone — Core Mechanism Showdown) Direct Test of 3 Competing Origin Mechanisms on Dual-Debiased (`CommaFused + BPE-35`) MS 408",
+      "fdr_tests": [
+        {
+          "test_id": "exp700_ms408_dual_debiased_raw_adj_len_spearman",
+          "role": "positive_claim",
+          "raw_p": 1.3196984306288263e-41,
           "survives_fdr_005": true
         }
       ]

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 219 (700-Experiment Milestone): Lexicon-Wide Non-Comma Seam Coupling (exp698), Comma-Fused Vocabulary Validation (exp699) &amp; Core Mechanism Showdown (exp700)">
+  <title>Figure 219 (700-Experiment Milestone): Lexicon-Wide Non-Comma Seam Coupling (exp698), Comma-Fused Vocabulary Validation (exp699) &amp; Core Mechanism Showdown (exp700)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 219 (700-Exp Milestone) — Non-Comma Seam (exp698), Fused Vocab (exp699) &amp; Core Mechanisms (exp700)</text>
+  <text x="28" y="53" class="note">Seam coupling survives on hapax pairs (z=+2.94) &amp; blind O-&gt;E PMI (r=+0.842); fused `,` words are attested 11-18x; Polygraphia &amp; Sandhi fail slot-demeaned lag-1.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp698: Post-Fusion Seam Ablation &amp; Blind O-&gt;E PMI</text>
+  <text x="140.0" y="116" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Full 100% Fused</text>
+  <rect x="148.0" y="107" width="130.5" height="9" rx="2" fill="#059669"/>
+  <text x="283.5" y="116" class="val" style="font-size:7.2px">z=+20.07 (exc +0.114)</text>
+  <text x="140.0" y="137" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Drop Top-200 BG</text>
+  <rect x="148.0" y="128" width="125.1" height="9" rx="2" fill="#2563eb"/>
+  <text x="278.1" y="137" class="val" style="font-size:7.2px">z=+19.25 (exc +0.112)</text>
+  <text x="140.0" y="158" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Drop qo- &amp; -edy</text>
+  <rect x="148.0" y="149" width="93.5" height="9" rx="2" fill="#0284c7"/>
+  <text x="246.5" y="158" class="val" style="font-size:7.2px">z=+14.38 (exc +0.095)</text>
+  <text x="140.0" y="179" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Drop ALL BARE-&gt;B</text>
+  <rect x="148.0" y="170" width="118.2" height="9" rx="2" fill="#7c3aed"/>
+  <text x="271.2" y="179" class="val" style="font-size:7.2px">z=+18.18 (exc +0.097)</text>
+  <text x="140.0" y="200" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Rare (both &lt;=5)</text>
+  <rect x="148.0" y="191" width="41.1" height="9" rx="2" fill="#d97706"/>
+  <text x="194.1" y="200" class="val" style="font-size:7.2px">z=+6.32 (n=2521)</text>
+  <text x="140.0" y="221" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Hapax (both =1)</text>
+  <rect x="148.0" y="212" width="19.1" height="9" rx="2" fill="#dc2626"/>
+  <text x="172.1" y="221" class="val" style="font-size:7.2px">z=+2.94 (n=892)</text>
+  <text x="40" y="254" class="val" style="font-size:7.5px;fill:#059669">Blind Odd-&gt;Even Seam PMI (151 cells): r=+0.8423 (p=7.9e-42)</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp699: Fused `,` Lexical Attestation &amp; 5-Section LOFO</text>
+  <text x="140.0" y="330" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Fused `,` in ZL `.`</text>
+  <rect x="148.0" y="321" width="57.6" height="10" rx="2" fill="#059669"/>
+  <text x="210.6" y="330" class="val" style="font-size:7.2px">39.7% vs `.` 5.5% (OR=11.4)</text>
+  <text x="140.0" y="354" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Fused `,` in IT2a</text>
+  <rect x="148.0" y="345" width="75.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="228.2" y="354" class="val" style="font-size:7.2px">51.9% vs `.` 5.6% (OR=18.3)</text>
+  <text x="140.0" y="378" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">5-Sec LOFO Raw</text>
+  <rect x="148.0" y="369" width="127.2" height="10" rx="2" fill="#64748b"/>
+  <text x="280.2" y="378" class="val" style="font-size:7.2px">87.70% (AB cos=0.484)</text>
+  <text x="140.0" y="402" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">5-Sec LOFO Fused</text>
+  <rect x="148.0" y="393" width="127.9" height="10" rx="2" fill="#7c3aed"/>
+  <text x="280.9" y="402" class="val" style="font-size:7.2px">88.24% (AB cos=0.437)</text>
+  <text x="40" y="446" class="axis" style="font-size:7.3px;fill:#334155">51.9% of ZL `,` fusions are attested single words in IT2a (OR=18.30);</text>
+  <text x="40" y="462" class="axis" style="font-size:7.3px;fill:#334155">Currier A/B separation sharpens (0.485-&gt;0.437) and 5-Sec LOFO reaches 88.24%.</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp700 (700-Exp): Dual-Debiased Mechanism Showdown (6 Gates)</text>
+  <text x="482" y="106" class="axis" style="font-size:7.1px;fill:#64748b">Slot-demeaned lag-1 z (sdL1) &amp; lag-2 z (sdL2) separate all 3 origin classes:</text>
+  <text x="594.0" y="132" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 DualDebiased</text>
+  <rect x="602.0" y="122" width="86.0" height="11" rx="2" fill="#059669"/>
+  <text x="693.0" y="132" class="val" style="font-size:6.8px">6/6 | sdL1=+7.5 L2=-2.7 F=1.21</text>
+  <text x="594.0" y="159" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin Macer 1L</text>
+  <rect x="602.0" y="149" width="71.7" height="11" rx="2" fill="#64748b"/>
+  <text x="678.7" y="159" class="val" style="font-size:6.8px">5/6 | sdL1=-5.3 L2=+0.8 F=1.06</text>
+  <text x="594.0" y="186" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin Apicius</text>
+  <rect x="602.0" y="176" width="57.3" height="11" rx="2" fill="#64748b"/>
+  <text x="664.3" y="186" class="val" style="font-size:6.8px">4/6 | sdL1=-5.1 L2=+1.6 F=1.87</text>
+  <text x="594.0" y="213" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Italian Dante 1L</text>
+  <rect x="602.0" y="203" width="57.3" height="11" rx="2" fill="#64748b"/>
+  <text x="664.3" y="213" class="val" style="font-size:6.8px">4/6 | sdL1=-11.7 L2=+3.5 F=1.12</text>
+  <text x="594.0" y="240" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Abjad Celsus</text>
+  <rect x="602.0" y="230" width="71.7" height="11" rx="2" fill="#64748b"/>
+  <text x="678.7" y="240" class="val" style="font-size:6.8px">5/6 | sdL1=+5.9 L2=-7.1 F=1.13</text>
+  <text x="594.0" y="267" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MechA1 Polygraphia</text>
+  <rect x="602.0" y="257" width="14.3" height="11" rx="2" fill="#dc2626"/>
+  <text x="621.3" y="267" class="val" style="font-size:6.8px">1/6 | sdL1=-19.2 L2=+22.8 F=0.98</text>
+  <text x="594.0" y="294" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MechA2 Poly-Row</text>
+  <rect x="602.0" y="284" width="14.3" height="11" rx="2" fill="#dc2626"/>
+  <text x="621.3" y="294" class="val" style="font-size:6.8px">1/6 | sdL1=-35.6 L2=+42.4 F=0.99</text>
+  <text x="594.0" y="321" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MechB1 Sandhi-Eli</text>
+  <rect x="602.0" y="311" width="71.7" height="11" rx="2" fill="#d97706"/>
+  <text x="678.7" y="321" class="val" style="font-size:6.8px">5/6 | sdL1=-6.0 L2=+0.9 F=1.06</text>
+  <text x="594.0" y="348" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MechB2 Sandhi-Clu</text>
+  <rect x="602.0" y="338" width="43.0" height="11" rx="2" fill="#d97706"/>
+  <text x="650.0" y="348" class="val" style="font-size:6.8px">3/6 | sdL1=-9.8 L2=+3.0 F=1.04</text>
+  <text x="594.0" y="375" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MechC1 2TabCipher</text>
+  <rect x="602.0" y="365" width="43.0" height="11" rx="2" fill="#2563eb"/>
+  <text x="650.0" y="375" class="val" style="font-size:6.8px">3/6 | sdL1=+17.1 L2=-4.9 F=1.03</text>
+  <text x="594.0" y="402" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MechC2 NomenCiph</text>
+  <rect x="602.0" y="392" width="43.0" height="11" rx="2" fill="#2563eb"/>
+  <text x="650.0" y="402" class="val" style="font-size:6.8px">3/6 | sdL1=+19.7 L2=-5.6 F=1.03</text>
+  <line x1="480" y1="426" x2="882" y2="426" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="443" class="axis" style="font-size:7.1px;fill:#dc2626">• MechA Polygraphia FALSIFIED: slot-demeaned lag-1 flips -19/-36, lag-2 +23/+42.</text>
+  <text x="482" y="457" class="axis" style="font-size:7.1px;fill:#d97706">• MechB Sandhi FALSIFIED: raw r1 &lt; 0 &amp; sdL1 = -6.0 / -9.8.</text>
+  <text x="482" y="471" class="axis" style="font-size:7.1px;fill:#2563eb">• MechC Stateful 2-Table (100% lossless) matches triad, but lowers CV/Fano (0 plaintext).</text>
+  <text x="28" y="498" class="note">v15.99.0 (700-Exp Milestone, Exp698-700): Non-comma seam is lexicon-wide (hapax z=+2.94); Polygraphia &amp; Sandhi falsified; stateful cipher isolates CV/Fano wall.</text>
+</svg>

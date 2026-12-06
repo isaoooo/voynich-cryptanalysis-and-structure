@@ -575,6 +575,9 @@ def sync_paper_numbers() -> Path:
     r695 = load("exp695_comma_fusion_and_it2a_adj_len_r_survival_test.json")
     r696 = load("exp696_dual_debiased_comma_fused_bpe35_rediagnosis.json")
     r697 = load("exp697_narrow_comma_gap_scribe_vs_morpheme_boundary_atlas.json")
+    r698 = load("exp698_non_comma_seam_coupling_drivers_after_100pct_fusion.json")
+    r699 = load("exp699_comma_fused_currier_ab_and_section_vocabulary_audit.json")
+    r700 = load("exp700_700exp_milestone_dual_debiased_mechanism_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1317,6 +1320,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixNineFiveFusedZ}}{{{r695['summary']['fused_lag1_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSixNineSixDualH}}{{{r696['summary']['fused_bpe35_h2']:.3f}}}",
         f"\\newcommand{{\\ExpSixNineSevenSeamR}}{{{r697['cross_scribe_char_seam_replication']['Hand_1_vs_Hand_2']['spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixNineEightHapaxZ}}{{{r698['summary']['hapax_eq1_seam_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSixNineNineItOr}}{{{r699['summary']['attested_it2a_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenZeroZeroMsGates}}{{{r700['summary']['ms408_dual_gates_of_6']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

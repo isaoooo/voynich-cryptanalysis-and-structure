@@ -646,6 +646,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r695 = load("exp695_comma_fusion_and_it2a_adj_len_r_survival_test.json")
     r696 = load("exp696_dual_debiased_comma_fused_bpe35_rediagnosis.json")
     r697 = load("exp697_narrow_comma_gap_scribe_vs_morpheme_boundary_atlas.json")
+    r698 = load("exp698_non_comma_seam_coupling_drivers_after_100pct_fusion.json")
+    r699 = load("exp699_comma_fused_currier_ab_and_section_vocabulary_audit.json")
+    r700 = load("exp700_700exp_milestone_dual_debiased_mechanism_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1896,6 +1899,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp696_dual_debiased_bpe35_adj_len_spearman", "positive_claim", float(r696["profiles"][3]["adj_len_p"])),
         ("exp697_h1_vs_h2_char_seam_comma_spearman", "positive_claim", float(r697["cross_scribe_char_seam_replication"]["Hand_1_vs_Hand_2"]["p"])),
         ("exp697_it2a_all_comma_vs_cleardot_fusion_fisher", "positive_claim", max(float(r697["it2a_independent_fusion_verification"]["All_comma_vs_ClearDot_p"]), 1e-300)),
+        ("exp698_post_fusion_drop_top200_seam_perm", "positive_claim", float(r698["ablation_battery"]["Drop_Top200_Bigrams"]["perm_p"])),
+        ("exp698_post_fusion_rare_le5_seam_perm", "positive_claim", float(r698["ablation_battery"]["Rare_Pairs_Both_Le5"]["perm_p"])),
+        ("exp698_post_fusion_hapax_eq1_seam_perm", "positive_claim", float(r698["ablation_battery"]["Hapax_Pairs_Both_Eq1"]["perm_p"])),
+        ("exp698_blind_odd_even_seam_pmi_spearman", "positive_claim", float(r698["blind_odd_even_seam_pmi"]["p"])),
+        ("exp699_comma_fused_attested_in_zl_clear_fisher", "positive_claim", max(float(r699["lexical_attestation_test"]["zl_clear_ge1"]["fisher_p"]), 1e-300)),
+        ("exp699_comma_fused_attested_in_it2a_fisher", "positive_claim", max(float(r699["lexical_attestation_test"]["it2a_external_ge1"]["fisher_p"]), 1e-300)),
+        ("exp700_ms408_dual_debiased_raw_adj_len_spearman", "positive_claim", float(r700["streams"][0]["raw_adj_len_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

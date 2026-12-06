@@ -20048,6 +20048,97 @@ def build_fig218_exp695_697(r695: dict, r696: dict, r697: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig219_exp698_700(r698: dict, r699: dict, r700: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 219 (700-Experiment Milestone): Lexicon-Wide Non-Comma Seam Coupling (exp698), Comma-Fused Vocabulary Validation (exp699) & Core Mechanism Showdown (exp700)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 219 (700-Exp Milestone) — Non-Comma Seam (exp698), Fused Vocab (exp699) &amp; Core Mechanisms (exp700)</text>')
+    lines.append('  <text x="28" y="53" class="note">Seam coupling survives on hapax pairs (z=+2.94) &amp; blind O-&gt;E PMI (r=+0.842); fused `,` words are attested 11-18x; Polygraphia &amp; Sandhi fail slot-demeaned lag-1.</text>')
+
+    # Panel A (Top-Left): Exp698 Ablation Battery
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp698: Post-Fusion Seam Ablation &amp; Blind O-&gt;E PMI</text>')
+    ab = r698["ablation_battery"]
+    a_rows = [
+        ("Full 100% Fused", ab["Full_CommaFused"]["perm_z"], f"z={ab['Full_CommaFused']['perm_z']:+.2f} (exc {ab['Full_CommaFused']['excess_r']:+.3f})", "#059669"),
+        ("Drop Top-200 BG", ab["Drop_Top200_Bigrams"]["perm_z"], f"z={ab['Drop_Top200_Bigrams']['perm_z']:+.2f} (exc {ab['Drop_Top200_Bigrams']['excess_r']:+.3f})", "#2563eb"),
+        ("Drop qo- & -edy", ab["Drop_qo_and_edy"]["perm_z"], f"z={ab['Drop_qo_and_edy']['perm_z']:+.2f} (exc {ab['Drop_qo_and_edy']['excess_r']:+.3f})", "#0284c7"),
+        ("Drop ALL BARE->B", ab["Drop_ALL_BARE_to_BARE"]["perm_z"], f"z={ab['Drop_ALL_BARE_to_BARE']['perm_z']:+.2f} (exc {ab['Drop_ALL_BARE_to_BARE']['excess_r']:+.3f})", "#7c3aed"),
+        ("Rare (both <=5)", ab["Rare_Pairs_Both_Le5"]["perm_z"], f"z={ab['Rare_Pairs_Both_Le5']['perm_z']:+.2f} (n={ab['Rare_Pairs_Both_Le5']['n_pairs']})", "#d97706"),
+        ("Hapax (both =1)", ab["Hapax_Pairs_Both_Eq1"]["perm_z"], f"z={ab['Hapax_Pairs_Both_Eq1']['perm_z']:+.2f} (n={ab['Hapax_Pairs_Both_Eq1']['n_pairs']})", "#dc2626"),
+    ]
+    ax0 = 148.0
+    for idx, (lbl, zv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 21
+        bw = min(max(zv * 6.5, 4.0), 145.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{escape(txt)}</text>')
+    oe698 = r698["blind_odd_even_seam_pmi"]
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:7.5px;fill:#059669">Blind Odd-&gt;Even Seam PMI ({oe698["n_shared_cells_ge10"]} cells): r={oe698["spearman_r"]:+.4f} (p={oe698["p"]:.1e})</text>')
+
+    # Panel B (Bottom-Left): Exp699 Comma-Fused Vocabulary Validation & Section Structure
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp699: Fused `,` Lexical Attestation &amp; 5-Section LOFO</text>')
+    lat = r699["lexical_attestation_test"]
+    s699 = r699["summary"]
+    b_rows = [
+        ("Fused `,` in ZL `.`", s699["comma_attested_zl_pct"], f"{s699['comma_attested_zl_pct']:.1f}% vs `.` {s699['dot_attested_zl_pct']:.1f}% (OR={s699['attested_zl_or']:.1f})", "#059669"),
+        ("Fused `,` in IT2a", s699["comma_attested_it2a_pct"], f"{s699['comma_attested_it2a_pct']:.1f}% vs `.` {lat['it2a_external_ge1']['dot_pct']:.1f}% (OR={s699['attested_it2a_or']:.1f})", "#2563eb"),
+        ("5-Sec LOFO Raw", s699["raw_5sec_lofo_pct"], f"{s699['raw_5sec_lofo_pct']:.2f}% (AB cos={s699['raw_ab_cos']:.3f})", "#64748b"),
+        ("5-Sec LOFO Fused", s699["fused_5sec_lofo_pct"], f"{s699['fused_5sec_lofo_pct']:.2f}% (AB cos={s699['fused_ab_cos']:.3f})", "#7c3aed"),
+    ]
+    bx0 = 148.0
+    for idx, (lbl, pv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 24
+        bw = min(max(pv * 1.45, 5.0), 145.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="446" class="axis" style="font-size:7.3px;fill:#334155">51.9% of ZL `,` fusions are attested single words in IT2a (OR=18.30);</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:7.3px;fill:#334155">Currier A/B separation sharpens (0.485-&gt;0.437) and 5-Sec LOFO reaches 88.24%.</text>')
+
+    # Panel C (Right): Exp700 700-Exp Milestone Core Mechanism Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp700 (700-Exp): Dual-Debiased Mechanism Showdown (6 Gates)</text>')
+    lines.append('  <text x="482" y="106" class="axis" style="font-size:7.1px;fill:#64748b">Slot-demeaned lag-1 z (sdL1) &amp; lag-2 z (sdL2) separate all 3 origin classes:</text>')
+    by_nm = {s["name"]: s for s in r700["streams"]}
+    c_order = [
+        ("MS408_DualDebiased_BPE35", "MS408 DualDebiased", "#059669"),
+        ("Real_Latin_Macer_1Line", "Latin Macer 1L", "#64748b"),
+        ("Real_Latin_Apicius", "Latin Apicius", "#64748b"),
+        ("Real_Italian_Dante_Verse", "Italian Dante 1L", "#64748b"),
+        ("Real_Abjad_Latin_Celsus", "Abjad Celsus", "#64748b"),
+        ("MechA1_Polygraphia_IndepCols", "MechA1 Polygraphia", "#dc2626"),
+        ("MechA2_Polygraphia_RowRegister", "MechA2 Poly-Row", "#dc2626"),
+        ("MechB1_Sandhi_Elision_Latin", "MechB1 Sandhi-Eli", "#d97706"),
+        ("MechB2_Sandhi_Cluster_Latin", "MechB2 Sandhi-Clu", "#d97706"),
+        ("MechC1_Stateful2Table_LatinCipher", "MechC1 2TabCipher", "#2563eb"),
+        ("MechC2_StatefulNomenclator_Latin", "MechC2 NomenCiph", "#2563eb"),
+    ]
+    cx0 = 602.0
+    for idx, (key, lbl, col) in enumerate(c_order):
+        st = by_nm[key]
+        yc = 128 + idx * 27
+        g = st["n_gates_passed"]
+        bw = max(8.0, (g / 6.0) * 86.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        info = f"{g}/6 | sdL1={st['slot_demeaned_lag1_z']:+.1f} L2={st['slot_demeaned_lag2_z']:+.1f} F={st['fano_burstiness']:.2f}"
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(info)}</text>')
+
+    lines.append('  <line x1="480" y1="426" x2="882" y2="426" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="443" class="axis" style="font-size:7.1px;fill:#dc2626">• MechA Polygraphia FALSIFIED: slot-demeaned lag-1 flips -19/-36, lag-2 +23/+42.</text>')
+    lines.append('  <text x="482" y="457" class="axis" style="font-size:7.1px;fill:#d97706">• MechB Sandhi FALSIFIED: raw r1 &lt; 0 &amp; sdL1 = -6.0 / -9.8.</text>')
+    lines.append('  <text x="482" y="471" class="axis" style="font-size:7.1px;fill:#2563eb">• MechC Stateful 2-Table (100% lossless) matches triad, but lowers CV/Fano (0 plaintext).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.99.0 (700-Exp Milestone, Exp698-700): Non-comma seam is lexicon-wide (hapax z=+2.94); Polygraphia &amp; Sandhi falsified; stateful cipher isolates CV/Fano wall.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -20734,6 +20825,9 @@ def generate_figures() -> list[Path]:
     r695 = json.loads((RESULTS_DIR / "exp695_comma_fusion_and_it2a_adj_len_r_survival_test.json").read_text(encoding="utf-8"))
     r696 = json.loads((RESULTS_DIR / "exp696_dual_debiased_comma_fused_bpe35_rediagnosis.json").read_text(encoding="utf-8"))
     r697 = json.loads((RESULTS_DIR / "exp697_narrow_comma_gap_scribe_vs_morpheme_boundary_atlas.json").read_text(encoding="utf-8"))
+    r698 = json.loads((RESULTS_DIR / "exp698_non_comma_seam_coupling_drivers_after_100pct_fusion.json").read_text(encoding="utf-8"))
+    r699 = json.loads((RESULTS_DIR / "exp699_comma_fused_currier_ab_and_section_vocabulary_audit.json").read_text(encoding="utf-8"))
+    r700 = json.loads((RESULTS_DIR / "exp700_700exp_milestone_dual_debiased_mechanism_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -20954,6 +21048,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig216_exp689_691_690exp_milestone_seam_coupling_bpe35_abjad_and_toy_proof.svg", build_fig216_exp689_691(r689, r690, r691)),
         (FIGURES_DIR / "fig217_exp692_694_bpe35_abjad_falsified_bare_comma_28x_and_gate20.svg", build_fig217_exp692_694(r692, r693, r694)),
         (FIGURES_DIR / "fig218_exp695_697_comma_fusion_dual_debiased_and_seam_atlas.svg", build_fig218_exp695_697(r695, r696, r697)),
+        (FIGURES_DIR / "fig219_exp698_700_700exp_milestone_seam_vocab_and_mechanisms.svg", build_fig219_exp698_700(r698, r699, r700)),
     ]
     written = []
     for path, content in outputs:

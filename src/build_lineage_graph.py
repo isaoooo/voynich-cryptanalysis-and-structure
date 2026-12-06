@@ -314,6 +314,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (693, 695, "derived_from", "100% comma-fusion survival test across ZL3b-n, IT2a-n & FG2a-n: 20-29% of adj_len_r is comma over-splitting noise, yet 71.4% of lag-1 excess (z=+14.34) and 77.5% of Seam coupling (z=+17.85) survive on clear '.' spaces"),
     (695, 696, "synthesizes", "Dual-debiased MS 408 (100% CommaFused + BPE-35) normalizes CV=0.470, h2=2.484b, Skew=+1.405, and k1000=4.55%, isolating ONLY line-break reset (8.5%) and positive adj_len_r (+0.0890) as surviving non-Latin phenomena"),
     (693, 697, "derived_from", "Scribe vs character-seam anatomy of narrow comma gaps: cross-scribe seam propensity H1 vs H2 r=+0.9079 (p=1.3e-13) and 47.02% of ZL BARE,BARE pairs fused as single words in IT2a-n (OR=47.66 vs '.')"),
+    (695, 698, "derived_from", "Non-comma Seam coupling ablation after 100% fusion: survives dropping Top-200 bigrams (z=+19.25), qo-/-edy (z=+14.38), ALL BARE->BARE (z=+18.18), rare <=5 (z=+6.32) & hapax=1 pairs (z=+2.94); blind Odd->Even Seam PMI r=+0.8423"),
+    (695, 699, "derived_from", "Comma-fused vocabulary validation: 39.73% of ZL ',' fusions attested in clear '.' ZL (OR=11.38) & 51.86% in IT2a-n (OR=18.30); Currier A/B cosine 0.4845->0.4367 & 5-Sec LOFO 87.70%->88.24%"),
+    (696, 700, "synthesizes", "700-Exp Milestone Core Mechanism Showdown on dual-debiased MS 408 (6/6): falsifies Polygraphia column-tables (1/6, slot-demeaned lag-1 flips -19/-36) & Latin sandhi (sdL1=-6.0/-9.8); Stateful 2-Table Latin Cipher reproduces wrap+sdL1+sdL2 triad but exposes CV/h2/Fano wall (3/6)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

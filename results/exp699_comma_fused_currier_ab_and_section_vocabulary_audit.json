@@ -1,0 +1,125 @@
+{
+  "experiment": "Exp699_CommaFused_CurrierAB_and_Section_Vocabulary_Audit",
+  "lexical_attestation_test": {
+    "n_comma_pairs": 2127,
+    "n_dot_pairs": 24073,
+    "zl_clear_ge1": {
+      "comma_hit": 845,
+      "comma_pct": 39.73,
+      "dot_hit": 1318,
+      "dot_pct": 5.48,
+      "fisher_or": 11.38,
+      "fisher_p": 0.0
+    },
+    "zl_clear_ge2": {
+      "comma_hit": 661,
+      "comma_pct": 31.08,
+      "dot_hit": 802,
+      "dot_pct": 3.33,
+      "fisher_or": 13.08,
+      "fisher_p": 0.0
+    },
+    "it2a_external_ge1": {
+      "comma_hit": 1103,
+      "comma_pct": 51.86,
+      "dot_hit": 1338,
+      "dot_pct": 5.56,
+      "fisher_or": 18.3,
+      "fisher_p": 0.0
+    },
+    "top10_attested_fused_words": [
+      {
+        "word": "saiin",
+        "comma_n": 24,
+        "clear_dot_n": 99
+      },
+      {
+        "word": "oraiin",
+        "comma_n": 22,
+        "clear_dot_n": 24
+      },
+      {
+        "word": "ol",
+        "comma_n": 13,
+        "clear_dot_n": 322
+      },
+      {
+        "word": "sar",
+        "comma_n": 8,
+        "clear_dot_n": 44
+      },
+      {
+        "word": "araiin",
+        "comma_n": 8,
+        "clear_dot_n": 5
+      },
+      {
+        "word": "olshedy",
+        "comma_n": 8,
+        "clear_dot_n": 20
+      },
+      {
+        "word": "raiin",
+        "comma_n": 8,
+        "clear_dot_n": 50
+      },
+      {
+        "word": "olaiin",
+        "comma_n": 7,
+        "clear_dot_n": 38
+      },
+      {
+        "word": "orain",
+        "comma_n": 7,
+        "clear_dot_n": 12
+      },
+      {
+        "word": "olkaiin",
+        "comma_n": 7,
+        "clear_dot_n": 25
+      }
+    ]
+  },
+  "raw_vs_comma_fused_structure": {
+    "Raw_ZL3b": {
+      "n_tokens": 29808,
+      "vocab_V": 6372,
+      "hapax_pct": 69.01,
+      "currier_ab_top100_jaccard": 0.2903,
+      "currier_ab_cosine": 0.4845,
+      "currier_ab_jsd_bits": 0.4843,
+      "five_section_lofo_acc_pct": 87.7,
+      "five_section_n_folios": 187,
+      "five_section_mean_pairwise_jsd_bits": 0.5122
+    },
+    "CommaFused_ZL3b": {
+      "n_tokens": 27681,
+      "vocab_V": 7191,
+      "hapax_pct": 72.33,
+      "currier_ab_top100_jaccard": 0.2579,
+      "currier_ab_cosine": 0.4367,
+      "currier_ab_jsd_bits": 0.5337,
+      "five_section_lofo_acc_pct": 88.24,
+      "five_section_n_folios": 187,
+      "five_section_mean_pairwise_jsd_bits": 0.5588
+    },
+    "delta_fused_minus_raw": {
+      "vocab_V": 819,
+      "hapax_pct": 3.32,
+      "currier_ab_cosine": -0.0478,
+      "five_section_lofo_acc_pct": 0.54
+    }
+  },
+  "summary": {
+    "comma_attested_zl_pct": 39.73,
+    "dot_attested_zl_pct": 5.48,
+    "attested_zl_or": 11.38,
+    "comma_attested_it2a_pct": 51.86,
+    "attested_it2a_or": 18.3,
+    "raw_5sec_lofo_pct": 87.7,
+    "fused_5sec_lofo_pct": 88.24,
+    "raw_ab_cos": 0.4845,
+    "fused_ab_cos": 0.4367
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 697,
-  "n_edges": 1022,
+  "n_nodes": 700,
+  "n_edges": 1025,
   "status_counts": {
     "refuted": 40,
-    "supported": 564,
+    "supported": 567,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 831,
+    "derived_from": 833,
     "refutes": 15,
-    "synthesizes": 143,
+    "synthesizes": 144,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -23488,6 +23488,16 @@
           "exp_id": "Exp696",
           "exp_num": 696,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp698",
+          "exp_num": 698,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp699",
+          "exp_num": 699,
+          "relation": "derived_from"
         }
       ]
     },
@@ -23522,7 +23532,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp700",
+          "exp_num": 700,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp697",
@@ -23544,6 +23560,75 @@
           "exp_id": "Exp693",
           "exp_num": 693,
           "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp698",
+      "exp_num": 698,
+      "title": "Exp698_NonComma_Seam_Coupling_Drivers_After_100pct_Fusion",
+      "headline": "Exp698 (Solid 1): What Exact Non-Comma Word/Morpheme Pairs Drive the Surviving 77.5% Seam Coupling (z = +17.85) After 100% Comma Fusion?",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "figure": "Fig. 219",
+      "script": "src/exp698_non_comma_seam_coupling_drivers_after_100pct_fusion.py",
+      "parents": [
+        {
+          "exp_id": "Exp695",
+          "exp_num": 695,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp699",
+      "exp_num": 699,
+      "title": "Exp699_CommaFused_CurrierAB_and_Section_Vocabulary_Audit",
+      "headline": "Exp699 (Solid 2): Comma-Fused Vocabulary Validation, Currier A/B Overlap & 5-Section Structure ==============================================================================================",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 219",
+      "script": "src/exp699_comma_fused_currier_ab_and_section_vocabulary_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp695",
+          "exp_num": 695,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp700",
+      "exp_num": 700,
+      "title": "Exp700_700Exp_Milestone_DualDebiased_Core_Mechanism_Showdown",
+      "headline": "Exp700 (700-Experiment Milestone — Core Mechanism Showdown) Direct Test of 3 Competing Origin Mechanisms on Dual-Debiased (`CommaFused + BPE-35`) MS 408",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 219",
+      "script": "src/exp700_700exp_milestone_dual_debiased_mechanism_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp696",
+          "exp_num": 696,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -32746,6 +32831,33 @@
       "target_num": 696,
       "relation": "synthesizes",
       "note": "Dual-debiased MS 408 (100% CommaFused + BPE-35) normalizes CV=0.470, h2=2.484b, Skew=+1.405, and k1000=4.55%, isolating ONLY line-break reset (8.5%) and positive adj_len_r (+0.0890) as surviving non-Latin phenomena",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp695",
+      "target": "Exp698",
+      "source_num": 695,
+      "target_num": 698,
+      "relation": "derived_from",
+      "note": "Non-comma Seam coupling ablation after 100% fusion: survives dropping Top-200 bigrams (z=+19.25), qo-/-edy (z=+14.38), ALL BARE->BARE (z=+18.18), rare <=5 (z=+6.32) & hapax=1 pairs (z=+2.94); blind Odd->Even Seam PMI r=+0.8423",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp695",
+      "target": "Exp699",
+      "source_num": 695,
+      "target_num": 699,
+      "relation": "derived_from",
+      "note": "Comma-fused vocabulary validation: 39.73% of ZL ',' fusions attested in clear '.' ZL (OR=11.38) & 51.86% in IT2a-n (OR=18.30); Currier A/B cosine 0.4845->0.4367 & 5-Sec LOFO 87.70%->88.24%",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp696",
+      "target": "Exp700",
+      "source_num": 696,
+      "target_num": 700,
+      "relation": "synthesizes",
+      "note": "700-Exp Milestone Core Mechanism Showdown on dual-debiased MS 408 (6/6): falsifies Polygraphia column-tables (1/6, slot-demeaned lag-1 flips -19/-36) & Latin sandhi (sdL1=-6.0/-9.8); Stateful 2-Table Latin Cipher reproduces wrap+sdL1+sdL2 triad but exposes CV/h2/Fano wall (3/6)",
       "evidence_source": "curated"
     }
   ]
