@@ -16897,6 +16897,91 @@ def build_fig180_exp581_583(r581: dict, r582: dict, r583: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig181_exp584_586(r584: dict, r585: dict, r586: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 181: [P+aiin] vs daiin Context Equivalence (Exp584), Verso Interior-Only & Codicology Controls (Exp585) & Zero-Shot Astro/Cosmo Dual-Anchor Null (Exp586)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 181 — [P+aiin] vs daiin (Exp584), Verso Interior/Quire Controls (Exp585) &amp; Astro/Cosmo Zero-Shot Null (Exp586)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">[P+aiin] matches daiin pos &amp; right context (cos=0.945) but differs on left (p=0.002); Verso drift survives 7/7 controls (interior p=0.0054); Zodiac dual-anchor lock is Zodiac-specific (Astro/Cosmo p=0.713 NULL)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp584 [P+aiin] vs daiin Context Comparison
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. [or/ar/ol/al/s + aiin] vs daiin Contexts (Exp584)</text>')
+    lp = r584["line_position"]
+    lc = r584["left_context_suffix_comparison"]["pair_vs_daiin"]
+    rc = r584["right_context_prefix_comparison"]["pair_vs_daiin"]
+    a_rows = [
+        ("Right Context Cos", rc["cosine"], f'cos={rc["cosine"]:.3f} (JSD={rc["jsd_bits"]}b, p={rc["perm_p"]} eq)', "#059669"),
+        ("Left Context Cos", lc["cosine"], f'cos={lc["cosine"]:.3f} (JSD={lc["jsd_bits"]}b, p={lc["perm_p"]} DIFF!)', "#dc2626"),
+        ("Line Pos [P+aiin]", lp["pair_aiin_start_mean"], f'{lp["pair_aiin_start_mean"]:.3f} vs daiin {lp["daiin_mean"]:.3f} (p={lp["pair_vs_daiin_mwu_p"]} eq)', "#2563eb"),
+        ("Bare aiin Pos", lp["bare_aiin_mean"], f'{lp["bare_aiin_mean"]:.3f} (later; folio r={r584["same_folio_pair_vs_daiin_correlation"]["spearman_r"]:+.3f} NULL)', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 29
+        bw = min(max(rv * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="142" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">[P+aiin] shares daiin slot &amp; right continuation (cos=0.945), distinct left trigger!</text>')
+
+    # Panel B (Bottom-Left): Exp585 Verso 7/7 Subgroup Controls
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Verso Drift Survives 7/7 Controls (Exp585)</text>')
+    ec = r585["endpoint_removal_controls"]
+    qc = r585["quire_codicology_controls"]
+    b_rows = [
+        ("All Verso (n=146)", abs(r585["all_verso"]["r"]), f'r={r585["all_verso"]["r"]:+.3f} (p={r585["all_verso"]["p"]})', "#dc2626"),
+        ("Interior Only (n=102)", abs(ec["strictly_interior_paragraphs_only"]["r"]), f'r={ec["strictly_interior_paragraphs_only"]["r"]:+.3f} (p={ec["strictly_interior_paragraphs_only"]["p"]}!)', "#059669"),
+        ("Outer Bifolia (n=95)", abs(qc["outer_bifolia"]["r"]), f'r={qc["outer_bifolia"]["r"]:+.3f} (p={qc["outer_bifolia"]["p"]})', "#2563eb"),
+        ("Inner Bifolia (n=51)", abs(qc["inner_bifolia"]["r"]), f'r={qc["inner_bifolia"]["r"]:+.3f} (p={qc["inner_bifolia"]["p"]})', "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max((rv / 0.52) * 120.0, 6.0), 120.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="154" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">Continuous page-wide Verso gradient: holds in interior paras, low/high density &amp; all quire halves!</text>')
+
+    # Panel C (Right): Exp586 Honest Null — Dual-Anchor Lock Is Zodiac-Specific!
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Zero-Shot Astro/Cosmo Projection: Honest Null (Exp586)</text>')
+    oos = r586["oos_dual_anchor_ve_vs_edy_lock"]
+    ac = r586["section_A_astro_vs_section_C_cosmo"]
+    lines.append('  <text x="482" y="116" class="val" style="font-size:6.8px;fill:#dc2626">Dual-Anchor Lock (V:e% &lt;-&gt; -edy%): Zodiac vs Unseen Diagrams:</text>')
+    c_rows = [
+        ("Zodiac 12m (Exp583)", 0.8877, "r = +0.888 (p = 1.16e-4, LOFO 11/12)", "#059669"),
+        ("Unseen Astro+Cosmo", oos["spearman_r"], f'r = {oos["spearman_r"]:+.3f} (p = {oos["p"]} NULL!)', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 142 + idx * 34
+        bw = min(max((abs(rv) / 0.95) * 135.0, 5.0), 135.0)
+        lines.append(f'  <text x="606" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="612" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{612 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">{txt}</text>')
+    lines.append('  <line x1="482" y1="216" x2="880" y2="216" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="240" class="val" style="font-size:6.8px;fill:#1e293b">Sample Zero-Shot Projections (Astro A vs Cosmo C: MW p=0.645):</text>')
+    sample_fols = [r for r in r586["projected_folios"] if r["folio"] in ("f57v", "f67r1", "f67r2", "f68r1", "f68v3", "f69r", "f85r2")]
+    for idx, r in enumerate(sample_fols):
+        yc = 264 + idx * 22
+        col = "#dc2626" if r["predicted_pole"] == "POST_SOLSTICE" else "#2563eb"
+        lines.append(f'  <text x="482" y="{yc}" class="axis" style="font-size:6.3px;fill:#1e293b">{r["folio"]:6s} ({r["section"]:4s}): V:e={r["ve_pct"]:4.1f}%, -edy={r["edy_pct"]:4.1f}%</text>')
+        lines.append(f'  <text x="690" y="{yc}" class="val" style="font-size:6.3px;fill:{col}">-&gt; {r["predicted_pole"]} ({r["solstice_score"]:+.2f})</text>')
+    lines.append('  <text x="482" y="432" class="val" style="font-size:6.4px;fill:#dc2626">Honest Null Verdict: V:e &lt;-&gt; -edy coupling is SPECIFIC to the 12-month</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:6.3px;fill:#1e293b">Zodiac calendar (not a generic Astro/Cosmo correlation); 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.61.0 (Exp584-586): [P+aiin] parallels daiin on right (cos=0.945) with distinct left (p=0.002); Verso survives 7/7 controls; Astro/Cosmo dual-anchor lock is NULL (p=0.713); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17469,6 +17554,9 @@ def generate_figures() -> list[Path]:
     r581 = json.loads((RESULTS_DIR / "exp581_closed_class_in_top5_function_words_syntactic_dissection.json").read_text(encoding="utf-8"))
     r582 = json.loads((RESULTS_DIR / "exp582_verso_sawtooth_full_feature_covary_scan_q20_and_balneo.json").read_text(encoding="utf-8"))
     r583 = json.loads((RESULTS_DIR / "exp583_180fig_milestone_zodiac_dual_solstice_anchor_and_external_latin_regime.json").read_text(encoding="utf-8"))
+    r584 = json.loads((RESULTS_DIR / "exp584_two_word_particle_aiin_phrases_vs_daiin_context_equivalence.json").read_text(encoding="utf-8"))
+    r585 = json.loads((RESULTS_DIR / "exp585_verso_4feature_sawtooth_codicological_quire_and_layout_audit.json").read_text(encoding="utf-8"))
+    r586 = json.loads((RESULTS_DIR / "exp586_zodiac_dual_solstice_anchor_zeroshot_projection_to_astro_cosmo_diagrams.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17651,6 +17739,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig178_exp575_577_sawtooth_drift_6suffix_table_and_zodiac_12month_edy.svg", build_fig178_exp575_577(r575, r576, r577)),
         (FIGURES_DIR / "fig179_exp578_580_580exp_milestone_verso_sawtooth_in_class_and_zodiac_step.svg", build_fig179_exp578_580(r578, r579, r580)),
         (FIGURES_DIR / "fig180_exp581_583_180fig_milestone_in_top5_verso_4feat_and_dual_solstice.svg", build_fig180_exp581_583(r581, r582, r583)),
+        (FIGURES_DIR / "fig181_exp584_586_pair_aiin_verso_controls_and_astro_cosmo_null.svg", build_fig181_exp584_586(r584, r585, r586)),
     ]
     written = []
     for path, content in outputs:

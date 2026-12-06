@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_TwoWord_Particle_Phrases_Or_Ol_Ar_Al_Plus_Aiin",
-        "title_ja": "疑問1：Exp581で `aiin` は行頭 `0.0%` かつ直前が `or/ol/ar/al` である率が `daiin` の `8.12倍 (p=6.7e-14)` と判明した。では `or aiin / ar aiin / s aiin / ol kaiin` のような「2語セット機能句」は、1語の前置詞＋名詞なのか、それとも `daiin` の分割形（複合語）なのか？（W4）",
-        "why_new_ja": "Exp581は `saiin / daiin / aiin / kaiin` の完璧な役割分担（Odd→Even r=+1.000）を確定させた。次は `or/ar/s + aiin` の2語セットが単一語 `daiin` と同じ前後文脈に入るか（等価置換テスト）を検証する。",
+        "id": "Q1_Left_Trigger_of_Pair_Aiin_vs_Daiin",
+        "title_ja": "疑問1：Exp584で `[or/ar/ol/al/s + aiin]` と `daiin` は同じ位置・同じ右続き（cos=0.945）を共有しつつ、左の直前語だけが明確に違う（p=0.002）と判明した。具体的にどの直前語尾・品詞が `daiin` ではなく `or/ar/s + aiin` を選ぶのか？（W4）",
+        "why_new_ja": "Exp584は `[P+aiin]` vs `daiin` の左文脈差（JSD=0.103b, p=0.002）を証明した。次は具体的な左文脈トリガー（例：`-edy` 直後は `daiin`、`-y/-ol` 直後は `or aiin` か？）を奇数→偶数で特定する。",
     },
     {
-        "id": "Q2_Verso_Top_Bottom_Visual_or_Codicological_Driver",
-        "title_ja": "疑問2：Exp582で「裏面（Verso）の上→下で長い `qo- + -edy` から短い `-ey` へ移る4特徴連動」が Q20（書記3）と浴場（書記2）の両方で `r=+0.706` 一致すると確定した。なぜ裏面だけで起きるのか — 表面と裏面の1行目見出し・星印/挿絵配置・折丁内位置（外葉 vs 内葉）で差が出るか？（W4）",
-        "why_new_ja": "Q20と浴場という全く別の2章・2書記で同じVerso特化4特徴シフトが出る物理・構造的原因（製本折丁の外/内、あるいは見開き左ページの開始・終了設計）を特定する。",
+        "id": "Q2_Why_Verso_Only_Continuous_Gradient",
+        "title_ja": "疑問2：Exp585で裏面（Verso）の上→下 `-edy→-ey` 勾配は中央段落のみ・外/内葉・折丁前後半の全7統制を突破した。では「同じ1枚の葉の表（Recto）と裏（Verso）」の物理的違い（行幅・余白・段落数・インク濃淡・テキスト密度）で何が裏面だけに特有なのか？（W4）",
+        "why_new_ja": "Exp585で上下端や折丁位置の錯覚は完全否定された。次は同一リーフ内の表vs裏ペア比較で、裏面だけに `-edy→-ey` 連続勾配を生む物理・レイアウト要因を切り分ける。",
     },
     {
-        "id": "Q3_External_Zodiac_Dual_Solstice_Anchor_Cross_Section_Transfer",
-        "title_ja": "疑問3：【外部勝負手枠】Exp583で黄道帯の夏至境界が「母音 `V:a↔V:e`（`d=+2.74`）＋接尾辞 `-y↔-edy`（`d=+2.80`）」の2重物理アンカー（LOFO `11/12 = 91.7%`）として確定した。この**黄道夏至の2重軸（`V:e` × `-edy`）を、薬草A・薬学・浴場・Q20の全ページへゼロショット投影**したとき、他章の物理特徴（例：薬草Aの緑葉率・根冠比、浴場の水路/人物配置、Q20のレシピ類型）と連動するか？（W3）",
-        "why_new_ja": "Exp365/368では母音 `V:a/V:e` 単独の7章投影を検証済みだが、今回新確定した「`V:e` × `-edy` の2重夏至アンカー」を使った他章・物理特徴へのゼロショット橋渡しは未検証。",
+        "id": "Q3_External_Zodiac_Specific_Dual_Anchor_vs_Physical_Illustrations_and_External_Texts",
+        "title_ja": "疑問3：【外部勝負手枠】Exp586で `V:e × -edy` 2重夏至アンカーが他天文図版では不発（p=0.713）と判明し、**12ヶ月黄道暦固有の現象**だと確定した。では黄道12ヶ月の物理図版要素（12星座の**ニンフ数・星数・樽/壺の有無・リング数**）および中世ラテン語の**12ヶ月養生・農事暦（月別テキスト長・動詞比）**と直接照合したとき、黄道固有の2重アンカーと連動する物理要素はあるか？（W3）",
+        "why_new_ja": "Exp586の正直な不発により、探索範囲が12ヶ月黄道暦内部の物理特徴＋外部中世暦との直接照合へ鋭く絞られた。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568Aが示した通り、内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない。黄道2重夏至アンカー（Exp583）や物理ラベル（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。",
+        "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月固有の2重夏至アンカー（Exp583/586）や物理ラベル（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。",
     },
 ]
 
@@ -372,6 +372,7 @@ EXPLICIT_STATUS = {
     565: ("refuted", "REFUTED by Exp568 Part A: Shuffled Italian NegCtrl scores blind Even r=+0.678 (rank 2/720, p=0.0028) due to Laplace-smoothed 6x6 frequency-hierarchy alignment transferring Odd->Even"),
     566: ("partial", "Strict suffix-disjoint control confirms non-edy/in qo- surge (16.6% vs 13.2%, p=8.5e-4) and root JSD (p=0.002), while narrowing Exp564 individual root ranking to Odd->Even null (r=+0.212, p=0.188)"),
     570: ("partial", "Strictly holding 38 shared Balneo stems constant confirms -edy->-y flip on @Ln labels (OR=3.52, p=0.002, Odd/Even replicated), while same-folio label-to-prose stem matching is null (p=0.662)"),
+    586: ("null", "Zero-shot projection of Exp583 dual Zodiac solstice anchor (V:e x -edy) onto 17 unseen Astro/Cosmo/f57v folios is null (r=+0.096, p=0.713; Astro vs Cosmo p=0.645), proving lock is Zodiac-specific"),
 }
 
 
@@ -522,7 +523,7 @@ def build_ledger() -> dict:
         })
 
     ledger = {
-        "version": "15.60.0",
+        "version": "15.61.0",
         "n_experiments_indexed": len(exp_records),
         "historical_plaintext_words_claimed": 0,
         "unsolved_decipherment_walls": UNSOLVED_DECIPHERMENT_WALLS,

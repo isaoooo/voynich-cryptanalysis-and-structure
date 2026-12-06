@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 181: [P+aiin] vs daiin Context Equivalence (Exp584), Verso Interior-Only &amp; Codicology Controls (Exp585) &amp; Zero-Shot Astro/Cosmo Dual-Anchor Null (Exp586)">
+  <title>Figure 181: [P+aiin] vs daiin Context Equivalence (Exp584), Verso Interior-Only &amp; Codicology Controls (Exp585) &amp; Zero-Shot Astro/Cosmo Dual-Anchor Null (Exp586)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 181 — [P+aiin] vs daiin (Exp584), Verso Interior/Quire Controls (Exp585) &amp; Astro/Cosmo Zero-Shot Null (Exp586)</text>
+  <text x="28" y="51" class="note">[P+aiin] matches daiin pos &amp; right context (cos=0.945) but differs on left (p=0.002); Verso drift survives 7/7 controls (interior p=0.0054); Zodiac dual-anchor lock is Zodiac-specific (Astro/Cosmo p=0.713 NULL)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. [or/ar/ol/al/s + aiin] vs daiin Contexts (Exp584)</text>
+  <text x="142" y="122" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Right Context Cos</text>
+  <rect x="148" y="113" width="108.7" height="8" rx="2" fill="#059669"/>
+  <text x="261.7" y="122" class="val" style="font-size:6.0px;fill:#059669">cos=0.945 (JSD=0.03553b, p=0.0519 eq)</text>
+  <text x="142" y="151" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Left Context Cos</text>
+  <rect x="148" y="142" width="96.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="249.7" y="151" class="val" style="font-size:6.0px;fill:#dc2626">cos=0.841 (JSD=0.10338b, p=0.002 DIFF!)</text>
+  <text x="142" y="180" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Line Pos [P+aiin]</text>
+  <rect x="148" y="171" width="51.6" height="8" rx="2" fill="#2563eb"/>
+  <text x="204.6" y="180" class="val" style="font-size:6.0px;fill:#2563eb">0.449 vs daiin 0.416 (p=0.162 eq)</text>
+  <text x="142" y="209" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Bare aiin Pos</text>
+  <rect x="148" y="200" width="63.2" height="8" rx="2" fill="#94a3b8"/>
+  <text x="216.2" y="209" class="val" style="font-size:6.0px;fill:#94a3b8">0.550 (later; folio r=+0.109 NULL)</text>
+  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">[P+aiin] shares daiin slot &amp; right continuation (cos=0.945), distinct left trigger!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Verso Drift Survives 7/7 Controls (Exp585)</text>
+  <text x="148" y="330" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">All Verso (n=146)</text>
+  <rect x="154" y="321" width="101.1" height="8" rx="2" fill="#dc2626"/>
+  <text x="260.1" y="330" class="val" style="font-size:6.0px;fill:#dc2626">r=-0.438 (p=3.236e-08)</text>
+  <text x="148" y="357" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Interior Only (n=102)</text>
+  <rect x="154" y="348" width="63.1" height="8" rx="2" fill="#059669"/>
+  <text x="222.1" y="357" class="val" style="font-size:6.0px;fill:#059669">r=-0.274 (p=0.005393!)</text>
+  <text x="148" y="384" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Outer Bifolia (n=95)</text>
+  <rect x="154" y="375" width="109.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="268.3" y="384" class="val" style="font-size:6.0px;fill:#2563eb">r=-0.474 (p=1.244e-06)</text>
+  <text x="148" y="411" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Inner Bifolia (n=51)</text>
+  <rect x="154" y="402" width="83.6" height="8" rx="2" fill="#7c3aed"/>
+  <text x="242.6" y="411" class="val" style="font-size:6.0px;fill:#7c3aed">r=-0.362 (p=0.008978)</text>
+  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">Continuous page-wide Verso gradient: holds in interior paras, low/high density &amp; all quire halves!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Zero-Shot Astro/Cosmo Projection: Honest Null (Exp586)</text>
+  <text x="482" y="116" class="val" style="font-size:6.8px;fill:#dc2626">Dual-Anchor Lock (V:e% &lt;-&gt; -edy%): Zodiac vs Unseen Diagrams:</text>
+  <text x="606" y="146" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Zodiac 12m (Exp583)</text>
+  <rect x="612" y="137" width="126.1" height="8" rx="2" fill="#059669"/>
+  <text x="743.1" y="146" class="val" style="font-size:6.1px;fill:#059669">r = +0.888 (p = 1.16e-4, LOFO 11/12)</text>
+  <text x="606" y="180" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Unseen Astro+Cosmo</text>
+  <rect x="612" y="171" width="13.7" height="8" rx="2" fill="#94a3b8"/>
+  <text x="630.7" y="180" class="val" style="font-size:6.1px;fill:#94a3b8">r = +0.096 (p = 0.7133 NULL!)</text>
+  <line x1="482" y1="216" x2="880" y2="216" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="240" class="val" style="font-size:6.8px;fill:#1e293b">Sample Zero-Shot Projections (Astro A vs Cosmo C: MW p=0.645):</text>
+  <text x="482" y="264" class="axis" style="font-size:6.3px;fill:#1e293b">f57v   (f57v): V:e=43.9%, -edy= 0.0%</text>
+  <text x="690" y="264" class="val" style="font-size:6.3px;fill:#2563eb">-&gt; PRE_SOLSTICE (-0.12)</text>
+  <text x="482" y="286" class="axis" style="font-size:6.3px;fill:#1e293b">f67r1  (A   ): V:e=56.6%, -edy= 9.8%</text>
+  <text x="690" y="286" class="val" style="font-size:6.3px;fill:#dc2626">-&gt; POST_SOLSTICE (+0.57)</text>
+  <text x="482" y="308" class="axis" style="font-size:6.3px;fill:#1e293b">f67r2  (A   ): V:e=34.4%, -edy= 0.0%</text>
+  <text x="690" y="308" class="val" style="font-size:6.3px;fill:#2563eb">-&gt; PRE_SOLSTICE (-0.21)</text>
+  <text x="482" y="330" class="axis" style="font-size:6.3px;fill:#1e293b">f68r1  (A   ): V:e=75.0%, -edy= 7.7%</text>
+  <text x="690" y="330" class="val" style="font-size:6.3px;fill:#dc2626">-&gt; POST_SOLSTICE (+0.61)</text>
+  <text x="482" y="352" class="axis" style="font-size:6.3px;fill:#1e293b">f68v3  (C   ): V:e=70.7%, -edy= 3.5%</text>
+  <text x="690" y="352" class="val" style="font-size:6.3px;fill:#2563eb">-&gt; PRE_SOLSTICE (+0.33)</text>
+  <text x="482" y="374" class="axis" style="font-size:6.3px;fill:#1e293b">f69r   (C   ): V:e=37.8%, -edy= 1.9%</text>
+  <text x="690" y="374" class="val" style="font-size:6.3px;fill:#2563eb">-&gt; PRE_SOLSTICE (-0.07)</text>
+  <text x="482" y="396" class="axis" style="font-size:6.3px;fill:#1e293b">f85r2  (C   ): V:e=45.4%, -edy=41.1%</text>
+  <text x="690" y="396" class="val" style="font-size:6.3px;fill:#dc2626">-&gt; POST_SOLSTICE (+2.30)</text>
+  <text x="482" y="432" class="val" style="font-size:6.4px;fill:#dc2626">Honest Null Verdict: V:e &lt;-&gt; -edy coupling is SPECIFIC to the 12-month</text>
+  <text x="482" y="450" class="axis" style="font-size:6.3px;fill:#1e293b">Zodiac calendar (not a generic Astro/Cosmo correlation); 0 plaintext.</text>
+  <text x="28" y="498" class="note">v15.61.0 (Exp584-586): [P+aiin] parallels daiin on right (cos=0.945) with distinct left (p=0.002); Verso survives 7/7 controls; Astro/Cosmo dual-anchor lock is NULL (p=0.713); 0 plaintext.</text>
+</svg>

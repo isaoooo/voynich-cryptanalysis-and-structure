@@ -1,0 +1,53 @@
+{
+  "experiment": "Exp584: Context Equivalence Test \u2014 [or/ar/ol/al/s]+aiin Phrases vs Single-Word daiin",
+  "counts": {
+    "n_pair_aiin": 138,
+    "n_daiin": 429,
+    "n_bare_aiin": 283
+  },
+  "line_position": {
+    "pair_aiin_start_mean": 0.4485,
+    "daiin_mean": 0.4159,
+    "bare_aiin_mean": 0.5496,
+    "pair_vs_daiin_mwu_p": 0.162,
+    "odd_pair_vs_daiin": [
+      0.481,
+      0.421
+    ],
+    "odd_p": 0.1358,
+    "even_pair_vs_daiin": [
+      0.41,
+      0.411
+    ],
+    "even_p": 0.695
+  },
+  "left_context_suffix_comparison": {
+    "pair_vs_daiin": {
+      "jsd_bits": 0.10338,
+      "perm_p": 0.002,
+      "cosine": 0.8405
+    },
+    "pair_vs_bare_aiin": {
+      "jsd_bits": 0.17842,
+      "perm_p": 0.002,
+      "cosine": 0.656
+    }
+  },
+  "right_context_prefix_comparison": {
+    "pair_vs_daiin": {
+      "jsd_bits": 0.03553,
+      "perm_p": 0.0519,
+      "cosine": 0.9452
+    },
+    "pair_vs_bare_aiin": {
+      "jsd_bits": 0.01979,
+      "perm_p": 0.505,
+      "cosine": 0.9576
+    }
+  },
+  "same_folio_pair_vs_daiin_correlation": {
+    "n_folios": 103,
+    "spearman_r": 0.1087,
+    "p": 0.2743
+  }
+}

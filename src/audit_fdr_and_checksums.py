@@ -532,6 +532,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r581 = load("exp581_closed_class_in_top5_function_words_syntactic_dissection.json")
     r582 = load("exp582_verso_sawtooth_full_feature_covary_scan_q20_and_balneo.json")
     r583 = load("exp583_180fig_milestone_zodiac_dual_solstice_anchor_and_external_latin_regime.json")
+    r584 = load("exp584_two_word_particle_aiin_phrases_vs_daiin_context_equivalence.json")
+    r585 = load("exp585_verso_4feature_sawtooth_codicological_quire_and_layout_audit.json")
+    r586 = load("exp586_zodiac_dual_solstice_anchor_zeroshot_projection_to_astro_cosmo_diagrams.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1511,6 +1514,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp582_verso_ey_rise_spearman", "positive_claim", float(r582["feature_scan_ranked"][0]["verso_p"])),
         ("exp582_verso_q20_balneo_12feat_spearman", "positive_claim", float(r582["q20_vs_balneo_verso_12feat_p"])),
         ("exp583_zodiac_dual_solstice_anchor_spearman", "positive_claim", float(r583["part_a_zodiac_dual_solstice_anchors"]["anchor1_ve_vs_anchor2_edy_p"])),
+        ("exp584_pair_aiin_vs_daiin_left_context_perm", "positive_claim", float(r584["left_context_suffix_comparison"]["pair_vs_daiin"]["perm_p"])),
+        ("exp584_pair_aiin_vs_daiin_pos_null_check", "null_result", float(r584["line_position"]["pair_vs_daiin_mwu_p"])),
+        ("exp585_verso_interior_only_paragraphs_spearman", "positive_claim", float(r585["endpoint_removal_controls"]["strictly_interior_paragraphs_only"]["p"])),
+        ("exp585_verso_outer_bifolia_spearman", "positive_claim", float(r585["quire_codicology_controls"]["outer_bifolia"]["p"])),
+        ("exp586_oos_astro_cosmo_ve_edy_lock_null_check", "null_result", float(r586["oos_dual_anchor_ve_vs_edy_lock"]["p"])),
+        ("exp586_astro_vs_cosmo_solstice_score_null_check", "null_result", float(r586["section_A_astro_vs_section_C_cosmo"]["mwu_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

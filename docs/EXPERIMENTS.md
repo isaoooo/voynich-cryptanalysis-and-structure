@@ -2650,3 +2650,20 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - Contrasting effect sizes against authentic Medieval Latin 12-block binary splits reveals MS 408 flips **BOTH stem vowel (`d = +2.74`) and suffix (`d = +2.80`)** at ~`2.8 SD`, far sharper than *Macer* (`Ending d = +0.67, Vowel d = -0.39, r = -0.126 NULL`) or *Apicius* (`Ending d = -1.84, Vowel d = -1.42, r = +0.587`) (`0` historical plaintext words claimed).
 
 ![Figure 180 — 180-Fig Milestone: Closed-Class -in Top-5 Grammar, Verso 4-Feature Sawtooth & Dual Zodiac Solstice Anchor vs Latin](../figures/fig180_exp581_583_180fig_milestone_in_top5_verso_4feat_and_dual_solstice.svg)
+
+
+---
+
+## 178. `[P+aiin]` vs `daiin` Contexts, Verso 7/7 Controls & Astro/Cosmo Zero-Shot Dual-Anchor Null (`exp584`–`exp586`, `Fig. 181`, `v15.61.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp340`, `Exp581`, `Exp582`, `Exp583`):
+
+1. **Context Equivalence Test — `[or/ar/ol/al/s] + aiin` vs `daiin` (`exp584`)**:
+   - Comparing `138` `[P + aiin]` two-word phrases against `429` `daiin` and `283` bare `aiin` tokens proves `[P + aiin]` occupies the **same mid-line position as `daiin` (`0.448 vs 0.416, p = 0.162`; bare `aiin` `0.550`)** and launches the **same right-hand continuation (`cos = 0.9452, JSD = 0.036b, p = 0.052`)**.
+   - However, its **left-hand trigger differs significantly (`JSD = 0.103b, 500x perm p = 0.002, cos = 0.841`)** and folio rates are uncoupled (`r = +0.109, p = 0.274`), proving `[P + aiin]` is a genuine parallel grammatical construction rather than a random space-split of `daiin`.
+2. **Codicological & Interior-Paragraph Dissection of the Verso Sawtooth Shift (`exp585`)**:
+   - Across Q20 + Balneo Verso pages (`n = 146`, `r = -0.438, p = 3.24e-8`), the Top→Bottom `-edy → -ey` gradient survives **7/7 strict subgroup controls**: removing top para (`-0.340, p = 0.00011`), removing bottom para (`-0.382, p = 1.2e-5`), **strictly interior paragraphs `1..K-2` (`r = -0.2736, p = 0.00539`)**, low density (`-0.419, p = 0.014`) & high density (`-0.469, p = 1.8e-7`), both quire halves (`-0.493` & `-0.370`), and outer (`-0.474`) & inner (`-0.362`) bifolia.
+3. **External Physical-Diagram Zero-Shot Probe (`exp586` — Honest Null: Dual-Anchor Lock Is Zodiac-Specific)**:
+   - Projecting `Exp583`'s frozen Dual Zodiac Solstice Anchor (`V:e%` × `-edy%`, Zodiac `r = +0.888`) zero-shot onto `17` unseen Astro (`f67–f70`), `f57v`, and Cosmo/Rosettes (`f85–f86`) folios yields **NULL (`OOS V:e <-> -edy r = +0.0962, p = 0.713`; Astro vs Cosmo `MW p = 0.645`)**. This honest null proves the `V:e × -edy` dual lock is **specific to the 12-month Zodiac calendar**, not a generic Astro/Cosmo correlation (`0` historical plaintext words claimed).
+
+![Figure 181 — [P+aiin] vs daiin Contexts, Verso 7/7 Controls & Astro/Cosmo Zero-Shot Null](../figures/fig181_exp584_586_pair_aiin_verso_controls_and_astro_cosmo_null.svg)

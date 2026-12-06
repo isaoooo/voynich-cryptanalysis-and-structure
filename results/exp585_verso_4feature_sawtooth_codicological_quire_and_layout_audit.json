@@ -1,0 +1,59 @@
+{
+  "experiment": "Exp585: Codicological & Interior-Paragraph Dissection of the Verso Sawtooth Shift",
+  "all_verso": {
+    "n": 146,
+    "r": -0.438,
+    "p": 3.236e-08
+  },
+  "endpoint_removal_controls": {
+    "remove_top_para_only": {
+      "n": 124,
+      "r": -0.3402,
+      "p": 0.0001107
+    },
+    "remove_bottom_para_only": {
+      "n": 124,
+      "r": -0.382,
+      "p": 1.197e-05
+    },
+    "strictly_interior_paragraphs_only": {
+      "n": 102,
+      "r": -0.2736,
+      "p": 0.005393
+    }
+  },
+  "paragraph_density_stratification": {
+    "low_density_le6_paras": {
+      "n": 34,
+      "r": -0.419,
+      "p": 0.01365
+    },
+    "high_density_ge7_paras": {
+      "n": 112,
+      "r": -0.4689,
+      "p": 1.842e-07
+    }
+  },
+  "quire_codicology_controls": {
+    "first_half_of_quire": {
+      "n": 78,
+      "r": -0.4925,
+      "p": 4.635e-06
+    },
+    "second_half_of_quire": {
+      "n": 68,
+      "r": -0.3695,
+      "p": 0.001926
+    },
+    "outer_bifolia": {
+      "n": 95,
+      "r": -0.4737,
+      "p": 1.244e-06
+    },
+    "inner_bifolia": {
+      "n": 51,
+      "r": -0.3623,
+      "p": 0.008978
+    }
+  }
+}

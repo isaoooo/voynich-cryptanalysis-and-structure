@@ -1,5 +1,5 @@
 {
-  "version": "15.60.0",
+  "version": "15.61.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -771,6 +771,9 @@
     "exp580_solstice_step_pooled_loo_r2": 0.5709,
     "exp581_aiin_post_particle_or": 8.12,
     "exp582_verso_q20_balneo_12feat_r": 0.7063,
-    "exp583_zodiac_dual_lofo_acc_pct": 91.7
+    "exp583_zodiac_dual_lofo_acc_pct": 91.7,
+    "exp584_pair_aiin_right_cos": 0.9452,
+    "exp585_verso_interior_r": -0.2736,
+    "exp586_astro_cosmo_ve_edy_p": 0.713
   }
 }

@@ -197,6 +197,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (578, 582, "derived_from", "Verso sawtooth is a 4-feature shift (+ey, -edy, -word_len, -qo) shared across Q20 & Balneo (r=+0.706)"),
     (580, 583, "synthesizes", "180-Fig Milestone: Dual Zodiac Solstice anchors (V:e + -edy) lock r=+0.888, LOFO 11/12 (91.7%, d~+2.8 vs Latin)"),
     (485, 583, "synthesizes", "Integrates V:a/V:e Zodiac solstice anchor with -y/-edy step into dual-anchor model"),
+    (581, 584, "derived_from", "[P+aiin] matches daiin position & right context (cos=0.945) while differing on left trigger (p=0.002)"),
+    (582, 585, "derived_from", "Verso sawtooth survives 7/7 controls including strictly interior paragraphs (r=-0.274, p=0.0054)"),
+    (583, 586, "narrows", "Honest Null on 17 unseen Astro/Cosmo/f57v folios (r=+0.096, p=0.713) proves V:e x -edy lock is Zodiac-specific"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

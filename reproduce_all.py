@@ -599,6 +599,9 @@ from exp580_580exp_milestone_zodiac_12month_full_scan_linear_vs_solstice_step im
 from exp581_closed_class_in_top5_function_words_syntactic_dissection import run_exp581
 from exp582_verso_sawtooth_full_feature_covary_scan_q20_and_balneo import run_exp582
 from exp583_180fig_milestone_zodiac_dual_solstice_anchor_and_external_latin_regime import run_exp583
+from exp584_two_word_particle_aiin_phrases_vs_daiin_context_equivalence import run_exp584
+from exp585_verso_4feature_sawtooth_codicological_quire_and_layout_audit import run_exp585
+from exp586_zodiac_dual_solstice_anchor_zeroshot_projection_to_astro_cosmo_diagrams import run_exp586
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -608,7 +611,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.60.0 — 583 Experiments, 180 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.61.0 — 586 Experiments, 181 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1209,6 +1212,9 @@ def main():
     r581 = run_exp581()
     r582 = run_exp582()
     r583 = run_exp583()
+    r584 = run_exp584()
+    r585 = run_exp585()
+    r586 = run_exp586()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1997,6 +2003,9 @@ def main():
             "exp581_aiin_post_particle_or": r581["aiin_vs_daiin_preceded_by_or_ol_ar_al"]["fisher_or"],
             "exp582_verso_q20_balneo_12feat_r": r582["q20_vs_balneo_verso_12feat_spearman_r"],
             "exp583_zodiac_dual_lofo_acc_pct": r583["part_a_zodiac_dual_solstice_anchors"]["lofo_12folio_combined_dual_anchor"]["acc_pct"],
+            "exp584_pair_aiin_right_cos": r584["right_context_prefix_comparison"]["pair_vs_daiin"]["cosine"],
+            "exp585_verso_interior_r": r585["endpoint_removal_controls"]["strictly_interior_paragraphs_only"]["r"],
+            "exp586_astro_cosmo_ve_edy_p": r586["oos_dual_anchor_ve_vs_edy_lock"]["p"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

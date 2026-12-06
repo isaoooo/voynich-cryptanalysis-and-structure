@@ -1,0 +1,172 @@
+{
+  "experiment": "Exp586: Zero-Shot Projection of Dual Zodiac Solstice Anchor to Astro (f67-f70), f57v & Cosmo/Rosettes (f85-f86)",
+  "n_unseen_diagram_folios": 17,
+  "oos_dual_anchor_ve_vs_edy_lock": {
+    "spearman_r": 0.0962,
+    "p": 0.7133
+  },
+  "section_A_astro_vs_section_C_cosmo": {
+    "astro_n": 8,
+    "astro_mean_score": 0.352,
+    "astro_post_solstice_count": "3/8",
+    "cosmo_n": 8,
+    "cosmo_mean_score": 0.837,
+    "cosmo_post_solstice_count": "3/8",
+    "mwu_p": 0.6454
+  },
+  "projected_folios": [
+    {
+      "folio": "f57v",
+      "section": "f57v",
+      "n_6suf": 20,
+      "ve_pct": 43.86,
+      "edy_pct": 0.0,
+      "solstice_score": -0.124,
+      "predicted_pole": "PRE_SOLSTICE"
+    },
+    {
+      "folio": "f67r1",
+      "section": "A",
+      "n_6suf": 51,
+      "ve_pct": 56.56,
+      "edy_pct": 9.8,
+      "solstice_score": 0.568,
+      "predicted_pole": "POST_SOLSTICE"
+    },
+    {
+      "folio": "f67r2",
+      "section": "A",
+      "n_6suf": 54,
+      "ve_pct": 34.38,
+      "edy_pct": 0.0,
+      "solstice_score": -0.211,
+      "predicted_pole": "PRE_SOLSTICE"
+    },
+    {
+      "folio": "f67v1",
+      "section": "A",
+      "n_6suf": 33,
+      "ve_pct": 65.38,
+      "edy_pct": 0.0,
+      "solstice_score": 0.073,
+      "predicted_pole": "PRE_SOLSTICE"
+    },
+    {
+      "folio": "f68r1",
+      "section": "A",
+      "n_6suf": 39,
+      "ve_pct": 75.0,
+      "edy_pct": 7.69,
+      "solstice_score": 0.613,
+      "predicted_pole": "POST_SOLSTICE"
+    },
+    {
+      "folio": "f68r2",
+      "section": "A",
+      "n_6suf": 47,
+      "ve_pct": 82.61,
+      "edy_pct": 0.0,
+      "solstice_score": 0.231,
+      "predicted_pole": "PRE_SOLSTICE"
+    },
+    {
+      "folio": "f68r3",
+      "section": "A",
+      "n_6suf": 51,
+      "ve_pct": 78.0,
+      "edy_pct": 11.76,
+      "solstice_score": 0.88,
+      "predicted_pole": "POST_SOLSTICE"
+    },
+    {
+      "folio": "f68v1",
+      "section": "A",
+      "n_6suf": 40,
+      "ve_pct": 75.0,
+      "edy_pct": 2.5,
+      "solstice_score": 0.308,
+      "predicted_pole": "PRE_SOLSTICE"
+    },
+    {
+      "folio": "f68v2",
+      "section": "A",
+      "n_6suf": 50,
+      "ve_pct": 70.42,
+      "edy_pct": 4.0,
+      "solstice_score": 0.354,
+      "predicted_pole": "PRE_SOLSTICE"
+    },
+    {
+      "folio": "f68v3",
+      "section": "C",
+      "n_6suf": 85,
+      "ve_pct": 70.65,
+      "edy_pct": 3.53,
+      "solstice_score": 0.329,
+      "predicted_pole": "PRE_SOLSTICE"
+    },
+    {
+      "folio": "f69r",
+      "section": "C",
+      "n_6suf": 52,
+      "ve_pct": 37.76,
+      "edy_pct": 1.92,
+      "solstice_score": -0.067,
+      "predicted_pole": "PRE_SOLSTICE"
+    },
+    {
+      "folio": "f69v",
+      "section": "C",
+      "n_6suf": 42,
+      "ve_pct": 55.26,
+      "edy_pct": 2.38,
+      "solstice_score": 0.12,
+      "predicted_pole": "PRE_SOLSTICE"
+    },
+    {
+      "folio": "f70r1",
+      "section": "C",
+      "n_6suf": 34,
+      "ve_pct": 52.86,
+      "edy_pct": 2.94,
+      "solstice_score": 0.131,
+      "predicted_pole": "PRE_SOLSTICE"
+    },
+    {
+      "folio": "f70r2",
+      "section": "C",
+      "n_6suf": 74,
+      "ve_pct": 43.9,
+      "edy_pct": 8.11,
+      "solstice_score": 0.353,
+      "predicted_pole": "PRE_SOLSTICE"
+    },
+    {
+      "folio": "f85r2",
+      "section": "C",
+      "n_6suf": 56,
+      "ve_pct": 45.35,
+      "edy_pct": 41.07,
+      "solstice_score": 2.302,
+      "predicted_pole": "POST_SOLSTICE"
+    },
+    {
+      "folio": "f86v3",
+      "section": "C",
+      "n_6suf": 126,
+      "ve_pct": 48.84,
+      "edy_pct": 26.19,
+      "solstice_score": 1.46,
+      "predicted_pole": "POST_SOLSTICE"
+    },
+    {
+      "folio": "f86v4",
+      "section": "C",
+      "n_6suf": 70,
+      "ve_pct": 63.64,
+      "edy_pct": 34.29,
+      "solstice_score": 2.071,
+      "predicted_pole": "POST_SOLSTICE"
+    }
+  ]
+}

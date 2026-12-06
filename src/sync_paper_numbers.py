@@ -461,6 +461,9 @@ def sync_paper_numbers() -> Path:
     r581 = load("exp581_closed_class_in_top5_function_words_syntactic_dissection.json")
     r582 = load("exp582_verso_sawtooth_full_feature_covary_scan_q20_and_balneo.json")
     r583 = load("exp583_180fig_milestone_zodiac_dual_solstice_anchor_and_external_latin_regime.json")
+    r584 = load("exp584_two_word_particle_aiin_phrases_vs_daiin_context_equivalence.json")
+    r585 = load("exp585_verso_4feature_sawtooth_codicological_quire_and_layout_audit.json")
+    r586 = load("exp586_zodiac_dual_solstice_anchor_zeroshot_projection_to_astro_cosmo_diagrams.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1089,6 +1092,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveEightOneAiinOr}}{{{r581['aiin_vs_daiin_preceded_by_or_ol_ar_al']['fisher_or']:.2f}}}",
         f"\\newcommand{{\\ExpFiveEightTwoQbR}}{{{r582['q20_vs_balneo_verso_12feat_spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpFiveEightThreeLofoAcc}}{{{r583['part_a_zodiac_dual_solstice_anchors']['lofo_12folio_combined_dual_anchor']['acc_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpFiveEightFourRightCos}}{{{r584['right_context_prefix_comparison']['pair_vs_daiin']['cosine']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveEightFiveIntR}}{{{r585['endpoint_removal_controls']['strictly_interior_paragraphs_only']['r']:+.4f}}}",
+        f"\\newcommand{{\\ExpFiveEightSixOosP}}{{{r586['oos_dual_anchor_ve_vs_edy_lock']['p']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)
