@@ -242,6 +242,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (620, 623, "derived_from", "4-level nested ANOVA of Currier-B 2-register score localizes 20.47% of variance to between-paragraphs-in-folio (vs 13.36% null, z=+7.95, p=0.005); pure Comm A & Comm B subcorpora jump to 43.0%/44.3% antisymmetry"),
     (621, 624, "synthesizes", "Grand unification double dissociation: Comm A->B page-progress drift occurs on BOTH Recto (p=3.1e-7) and Verso (p=5.0e-9; paired seesaw NULL p=0.716), cleanly separating universal both-sides page progress from Verso-only -ey surge"),
     (620, 625, "narrows", "Deconfounded pure word-order M_pure Top-15 QAP showdown cleanly closes the QAP arc: PosCtrl +3.81 (p=0.002), NegCtrl -0.34 (p=0.63), while Fwd Euro (+1.98), Mirror (+2.41), and Chinese (+2.47) confirm universal natural-language topology without single-family exclusivity"),
+    (624, 626, "derived_from", "6-class Recto vs Verso dissection proves P:qo (-5.5/-5.8pp) and S:edy (-4.9/-9.6pp) drop universally on BOTH sides (p<6e-5), whereas ONLY S:ey is Verso-specific (Verso +7.9pp p=1.0e-10 vs Recto p=0.929)"),
+    (623, 627, "derived_from", "Line-0 register score predicts its own paragraph body's 2-register mode strictly within the same folio (demeaned r=+0.198, p=6.7e-5; 200x shuffle p=0.005; Even r=+0.275, p=1.5e-4), while decorative p/f headers are orthogonal (p=0.535)"),
+    (625, 628, "synthesizes", "Physical diagram labels (all 6 classes, n=789) anchor overwhelmingly to Comm B (90.6%, OR=0.146, p=6.0e-38; Lf/Lc=100% Comm B), confirmed on exact same-page Scribe-2 Balneo control (Labels 75.8% vs Prose 47.3%, p=4.6e-6; Lt Tubes S:ol/al 33.9%)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 625,
-  "n_edges": 904,
+  "n_nodes": 628,
+  "n_edges": 909,
   "status_counts": {
     "refuted": 40,
-    "supported": 496,
+    "supported": 499,
     "null": 71,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 736,
+    "derived_from": 740,
     "refutes": 15,
-    "synthesizes": 123,
+    "synthesizes": 124,
     "narrows": 30
   },
   "theme_labels_ja": {
@@ -20354,6 +20354,11 @@
           "exp_id": "Exp609",
           "exp_num": 609,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp626",
+          "exp_num": 626,
+          "relation": "derived_from"
         }
       ]
     },
@@ -20718,6 +20723,11 @@
           "exp_id": "Exp624",
           "exp_num": 624,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp628",
+          "exp_num": 628,
+          "relation": "derived_from"
         }
       ]
     },
@@ -20924,7 +20934,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp627",
+          "exp_num": 627,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp624",
@@ -20957,7 +20973,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp626",
+          "exp_num": 626,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp625",
@@ -20988,6 +21010,91 @@
           "exp_id": "Exp620",
           "exp_num": 620,
           "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp628",
+          "exp_num": 628,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp626",
+      "exp_num": 626,
+      "title": "Exp626: 6-Class Morphological Dissection of Both-Sides Universal vs Verso-Only Page-Progress Drift in Currier-B",
+      "headline": "Exp626: 6-Class Morphological Dissection of Universal Both-Sides (`Recto + Verso`) vs Verso-Only (`V - R`) Page-Progress Drift in Currier-B (`P:qo`, `S:edy`, `S:ey`, `S:in`,",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 195",
+      "script": "src/exp626_six_class_bothsides_vs_verso_only_page_progress_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp606",
+          "exp_num": 606,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp624",
+          "exp_num": 624,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp627",
+      "exp_num": 627,
+      "title": "Exp627: Blind Prediction of Within-Folio Paragraph 2-Register Body Score From Line-0 Header Features",
+      "headline": "Exp627: Blind Prediction of Within-Folio Paragraph 2-Register Body Score (`Comm A` vs `Comm B`) From Line-0 Header Features (`p/f` Gallows, Line-0 Register Score, Line-0 Length, Paragraph Length),",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 195",
+      "script": "src/exp627_line0_header_predicts_within_folio_paragraph_2register_body.py",
+      "parents": [
+        {
+          "exp_id": "Exp623",
+          "exp_num": 623,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp628",
+      "exp_num": 628,
+      "title": "Exp628 (Physical-Anchor Confrontation): All 6 Physical Diagram Label Classes Mapped Onto Currier-B's 2-Register Axis (`Comm A` vs `Comm B`)",
+      "headline": "Exp628 (Physical-Anchor Decipherment Confrontation / 勝負手) All 6 Physical Diagram Label Classes (`Lc` Pharma Jars, `Lf` Plant Parts, `Lz` Zodiac Nymphs,",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 195",
+      "script": "src/exp628_physical_diagram_labels_mapped_onto_currier_b_2register_axis.py",
+      "parents": [
+        {
+          "exp_id": "Exp617",
+          "exp_num": 617,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp625",
+          "exp_num": 625,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -28906,6 +29013,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp606",
+      "target": "Exp626",
+      "source_num": 606,
+      "target_num": 626,
+      "relation": "derived_from",
+      "note": "Cited in Exp626 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp607",
       "target": "Exp610",
       "source_num": 607,
@@ -29077,6 +29193,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp617",
+      "target": "Exp628",
+      "source_num": 617,
+      "target_num": 628,
+      "relation": "derived_from",
+      "note": "Cited in Exp628 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp618",
       "target": "Exp621",
       "source_num": 618,
@@ -29129,6 +29254,33 @@
       "relation": "derived_from",
       "note": "Cited in Exp623 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp623",
+      "target": "Exp627",
+      "source_num": 623,
+      "target_num": 627,
+      "relation": "derived_from",
+      "note": "Line-0 register score predicts its own paragraph body's 2-register mode strictly within the same folio (demeaned r=+0.198, p=6.7e-5; 200x shuffle p=0.005; Even r=+0.275, p=1.5e-4), while decorative p/f headers are orthogonal (p=0.535)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp624",
+      "target": "Exp626",
+      "source_num": 624,
+      "target_num": 626,
+      "relation": "derived_from",
+      "note": "6-class Recto vs Verso dissection proves P:qo (-5.5/-5.8pp) and S:edy (-4.9/-9.6pp) drop universally on BOTH sides (p<6e-5), whereas ONLY S:ey is Verso-specific (Verso +7.9pp p=1.0e-10 vs Recto p=0.929)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp625",
+      "target": "Exp628",
+      "source_num": 625,
+      "target_num": 628,
+      "relation": "synthesizes",
+      "note": "Physical diagram labels (all 6 classes, n=789) anchor overwhelmingly to Comm B (90.6%, OR=0.146, p=6.0e-38; Lf/Lc=100% Comm B), confirmed on exact same-page Scribe-2 Balneo control (Labels 75.8% vs Prose 47.3%, p=4.6e-6; Lt Tubes S:ol/al 33.9%)",
+      "evidence_source": "curated"
     }
   ]
 }

@@ -1,0 +1,261 @@
+{
+  "experiment": "Exp628 (Physical-Anchor Confrontation): All 6 Physical Diagram Label Classes Mapped Onto Currier-B's 2-Register Axis (`Comm A` vs `Comm B`)",
+  "prose_baselines": {
+    "Currier_B_Prose_Full": {
+      "n_tokens": 23047,
+      "n_commA": 7078,
+      "n_commB": 9961,
+      "commA_share_of_AB_pct": 41.54,
+      "commB_share_of_AB_pct": 58.46,
+      "register_score_R": -0.1692,
+      "breakdown_pct": {
+        "P:qo": 17.65,
+        "S:edy": 17.28,
+        "S:in": 16.77,
+        "S:ol/al": 12.92,
+        "S:or/ar": 11.78,
+        "S:ey": 11.43
+      },
+      "fisher_or_commA_vs_ref": 1.0,
+      "fisher_p_vs_ref": 1.0
+    },
+    "Currier_B_Balneo_S2_Prose": {
+      "n_tokens": 6240,
+      "n_commA": 2667,
+      "n_commB": 2389,
+      "commA_share_of_AB_pct": 52.75,
+      "commB_share_of_AB_pct": 47.25,
+      "register_score_R": 0.055,
+      "breakdown_pct": {
+        "P:qo": 24.31,
+        "S:edy": 25.98,
+        "S:in": 13.51,
+        "S:ol/al": 17.39,
+        "S:or/ar": 8.57,
+        "S:ey": 11.96
+      },
+      "fisher_or_commA_vs_ref": 1.571,
+      "fisher_p_vs_ref": 8.479e-45
+    },
+    "Currier_A_Prose_Full": {
+      "n_tokens": 11231,
+      "n_commA": 1108,
+      "n_commB": 5730,
+      "commA_share_of_AB_pct": 16.2,
+      "commB_share_of_AB_pct": 83.8,
+      "register_score_R": -0.6759,
+      "breakdown_pct": {
+        "P:qo": 9.69,
+        "S:edy": 0.2,
+        "S:in": 15.01,
+        "S:ol/al": 17.89,
+        "S:or/ar": 14.81,
+        "S:ey": 8.58
+      },
+      "fisher_or_commA_vs_ref": 0.272,
+      "fisher_p_vs_ref": 0.0
+    }
+  },
+  "diagram_labels_vs_currier_b_prose": {
+    "ALL_6_Physical_Labels_Pooled": {
+      "n_tokens": 789,
+      "n_commA": 31,
+      "n_commB": 299,
+      "commA_share_of_AB_pct": 9.39,
+      "commB_share_of_AB_pct": 90.61,
+      "register_score_R": -0.8121,
+      "breakdown_pct": {
+        "P:qo": 0.63,
+        "S:edy": 3.42,
+        "S:in": 6.59,
+        "S:ol/al": 14.58,
+        "S:or/ar": 13.05,
+        "S:ey": 3.93
+      },
+      "fisher_or_commA_vs_ref": 0.146,
+      "fisher_p_vs_ref": 6.03e-38
+    },
+    "Lc_Pharma_Jars": {
+      "n_tokens": 36,
+      "n_commA": 0,
+      "n_commB": 7,
+      "commA_share_of_AB_pct": 0.0,
+      "commB_share_of_AB_pct": 100.0,
+      "register_score_R": -1.0,
+      "breakdown_pct": {
+        "P:qo": 0.0,
+        "S:edy": 0.0,
+        "S:in": 11.11,
+        "S:ol/al": 8.33,
+        "S:or/ar": 0.0,
+        "S:ey": 0.0
+      },
+      "fisher_or_commA_vs_ref": 0.0,
+      "fisher_p_vs_ref": 0.04645
+    },
+    "Lf_Pharma_Plants": {
+      "n_tokens": 205,
+      "n_commA": 0,
+      "n_commB": 77,
+      "commA_share_of_AB_pct": 0.0,
+      "commB_share_of_AB_pct": 100.0,
+      "register_score_R": -1.0,
+      "breakdown_pct": {
+        "P:qo": 0.0,
+        "S:edy": 0.0,
+        "S:in": 5.85,
+        "S:ol/al": 13.66,
+        "S:or/ar": 16.1,
+        "S:ey": 1.95
+      },
+      "fisher_or_commA_vs_ref": 0.0,
+      "fisher_p_vs_ref": 2.204e-18
+    },
+    "Ln_Balneo_Nymphs": {
+      "n_tokens": 64,
+      "n_commA": 10,
+      "n_commB": 21,
+      "commA_share_of_AB_pct": 32.26,
+      "commB_share_of_AB_pct": 67.74,
+      "register_score_R": -0.3548,
+      "breakdown_pct": {
+        "P:qo": 3.12,
+        "S:edy": 12.5,
+        "S:in": 3.12,
+        "S:ol/al": 18.75,
+        "S:or/ar": 12.5,
+        "S:ey": 0.0
+      },
+      "fisher_or_commA_vs_ref": 0.67,
+      "fisher_p_vs_ref": 0.363
+    },
+    "Ls_Star_Labels": {
+      "n_tokens": 84,
+      "n_commA": 3,
+      "n_commB": 38,
+      "commA_share_of_AB_pct": 7.32,
+      "commB_share_of_AB_pct": 92.68,
+      "register_score_R": -0.8537,
+      "breakdown_pct": {
+        "P:qo": 1.19,
+        "S:edy": 2.38,
+        "S:in": 3.57,
+        "S:ol/al": 14.29,
+        "S:or/ar": 23.81,
+        "S:ey": 4.76
+      },
+      "fisher_or_commA_vs_ref": 0.111,
+      "fisher_p_vs_ref": 1.575e-06
+    },
+    "Lt_Balneo_Tubes": {
+      "n_tokens": 56,
+      "n_commA": 6,
+      "n_commB": 29,
+      "commA_share_of_AB_pct": 17.14,
+      "commB_share_of_AB_pct": 82.86,
+      "register_score_R": -0.6571,
+      "breakdown_pct": {
+        "P:qo": 1.79,
+        "S:edy": 10.71,
+        "S:in": 8.93,
+        "S:ol/al": 33.93,
+        "S:or/ar": 5.36,
+        "S:ey": 3.57
+      },
+      "fisher_or_commA_vs_ref": 0.291,
+      "fisher_p_vs_ref": 0.003076
+    },
+    "Lz_Zodiac_Nymphs": {
+      "n_tokens": 344,
+      "n_commA": 12,
+      "n_commB": 127,
+      "commA_share_of_AB_pct": 8.63,
+      "commB_share_of_AB_pct": 91.37,
+      "register_score_R": -0.8273,
+      "breakdown_pct": {
+        "P:qo": 0.29,
+        "S:edy": 3.2,
+        "S:in": 7.56,
+        "S:ol/al": 11.92,
+        "S:or/ar": 11.34,
+        "S:ey": 6.1
+      },
+      "fisher_or_commA_vs_ref": 0.133,
+      "fisher_p_vs_ref": 8.131e-18
+    }
+  },
+  "same_page_scribe2_balneo_control": {
+    "Balneo_Prose_S2": {
+      "n_tokens": 6240,
+      "n_commA": 2667,
+      "n_commB": 2389,
+      "commA_share_of_AB_pct": 52.75,
+      "commB_share_of_AB_pct": 47.25,
+      "register_score_R": 0.055,
+      "breakdown_pct": {
+        "P:qo": 24.31,
+        "S:edy": 25.98,
+        "S:in": 13.51,
+        "S:ol/al": 17.39,
+        "S:or/ar": 8.57,
+        "S:ey": 11.96
+      },
+      "fisher_or_commA_vs_ref": 1.0,
+      "fisher_p_vs_ref": 1.0
+    },
+    "Balneo_Labels_Ln_plus_Lt_S2": {
+      "n_tokens": 120,
+      "n_commA": 16,
+      "n_commB": 50,
+      "commA_share_of_AB_pct": 24.24,
+      "commB_share_of_AB_pct": 75.76,
+      "register_score_R": -0.5152,
+      "breakdown_pct": {
+        "P:qo": 2.5,
+        "S:edy": 11.67,
+        "S:in": 5.83,
+        "S:ol/al": 25.83,
+        "S:or/ar": 9.17,
+        "S:ey": 1.67
+      },
+      "fisher_or_commA_vs_ref": 0.287,
+      "fisher_p_vs_ref": 4.606e-06
+    },
+    "Balneo_Nymphs_Ln_Only": {
+      "n_tokens": 64,
+      "n_commA": 10,
+      "n_commB": 21,
+      "commA_share_of_AB_pct": 32.26,
+      "commB_share_of_AB_pct": 67.74,
+      "register_score_R": -0.3548,
+      "breakdown_pct": {
+        "P:qo": 3.12,
+        "S:edy": 12.5,
+        "S:in": 3.12,
+        "S:ol/al": 18.75,
+        "S:or/ar": 12.5,
+        "S:ey": 0.0
+      },
+      "fisher_or_commA_vs_ref": 0.427,
+      "fisher_p_vs_ref": 0.02917
+    },
+    "Balneo_Tubes_Lt_Only": {
+      "n_tokens": 56,
+      "n_commA": 6,
+      "n_commB": 29,
+      "commA_share_of_AB_pct": 17.14,
+      "commB_share_of_AB_pct": 82.86,
+      "register_score_R": -0.6571,
+      "breakdown_pct": {
+        "P:qo": 1.79,
+        "S:edy": 10.71,
+        "S:in": 8.93,
+        "S:ol/al": 33.93,
+        "S:or/ar": 5.36,
+        "S:ey": 3.57
+      },
+      "fisher_or_commA_vs_ref": 0.185,
+      "fisher_p_vs_ref": 2.241e-05
+    }
+  }
+}

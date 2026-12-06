@@ -18026,6 +18026,87 @@ def build_fig194_exp623_625(r623: dict, r624: dict, r625: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig195_exp626_628(r626: dict, r627: dict, r628: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 195: 6-Class Both-Sides vs Verso-Only Page-Progress Dissection (Exp626), Line-0 Header Predicting Within-Folio Paragraph 2-Register Body (Exp627), and All 6 Physical Diagram Label Classes Mapped Onto Currier-B's 2-Register Axis (Exp628)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 195 — 6-Class Recto/Verso Split (Exp626), Line-0 Register Preview (Exp627) &amp; Physical Labels on 2-Register Axis (Exp628)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp626 isolates P:qo/S:edy (both sides) vs S:ey (Verso-only); Exp627 proves Line-0 previews body register; Exp628 anchors Comm B to physical labels (90.6%, Balneo S2 p=4.6e-6).</text>')
+
+    # Panel A (Top-Left): Exp626 6-Class Recto vs Verso Drift
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 6-Class Recto vs Verso Page-Progress Dissection (Exp626)</text>')
+    for idx, c in enumerate(r626["classes"][:5]):
+        yc = 112 + idx * 25
+        rr = c["recto"]["spearman_r"]
+        rv = c["verso"]["spearman_r"]
+        bwr = min(max(abs(rr) / 0.22 * 85.0, 3.0), 85.0)
+        bwv = min(max(abs(rv) / 0.22 * 85.0, 3.0), 85.0)
+        col = "#dc2626" if c["regime"] == "VERSO_ONLY_SPECIFIC" else ("#059669" if c["regime"] == "BOTH_SIDES_UNIVERSAL" else "#64748b")
+        lines.append(f'  <text x="90" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:{col}">{c["class"]}</text>')
+        lines.append(f'  <rect x="96" y="{yc - 6}" width="{bwr:.1f}" height="5" rx="1" fill="#94a3b8"/>')
+        lines.append(f'  <rect x="96" y="{yc + 0}" width="{bwv:.1f}" height="6" rx="1" fill="{col}"/>')
+        lines.append(f'  <text x="{96 + max(bwr, bwv) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">R={rr:+.3f} | V={rv:+.3f} ({c["regime"].replace("_", " ")})</text>')
+    lines.append('  <text x="40" y="252" class="val" style="font-size:5.8px;fill:#dc2626">P:qo &amp; S:edy drop on BOTH sides (p&lt;6e-5); ONLY S:ey is Verso-specific (V p=1e-10 vs R p=0.93)!</text>')
+
+    # Panel B (Bottom-Left): Exp627 Line-0 Header Predicting Within-Folio Body Register
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Line-0 Header Predicts Same-Folio Body Register (Exp627)</text>')
+    a27 = r627["all_multi_para_folios"]
+    e27 = r627["even_folios"]
+    b_rows = [
+        ("Raw L0 -&gt; Body", a27["raw_l0_reg_vs_body_reg"]["spearman_r"], "#059669", f'r={a27["raw_l0_reg_vs_body_reg"]["spearman_r"]:+.3f} (p=5.9e-10, n=401 paras)'),
+        ("Within-Folio DM", a27["within_folio_demeaned_l0_reg_vs_body_reg"]["spearman_r"], "#2563eb", f'r={a27["within_folio_demeaned_l0_reg_vs_body_reg"]["spearman_r"]:+.3f} (p=6.7e-5; perm p=0.005!)'),
+        ("Blind Even DM", e27["within_folio_demeaned_l0_reg_vs_body_reg"]["spearman_r"], "#2563eb", f'r={e27["within_folio_demeaned_l0_reg_vs_body_reg"]["spearman_r"]:+.3f} (p=1.5e-4; Odd Pearson p=0.026)'),
+        ("L0 p/f Rate DM", abs(a27["within_folio_demeaned_l0_pf_rate_vs_body_reg"]["spearman_r"]), "#64748b", f'r={a27["within_folio_demeaned_l0_pf_rate_vs_body_reg"]["spearman_r"]:+.3f} (p=0.535 NULL; w0_p p=0.78)'),
+        ("Para Length DM", abs(a27["within_folio_demeaned_n_lines_vs_body_reg"]["spearman_r"]), "#64748b", f'r={a27["within_folio_demeaned_n_lines_vs_body_reg"]["spearman_r"]:+.3f} (p=0.256 NULL; l0_len p=0.23)'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(b_rows):
+        yc = 320 + idx * 25
+        bw = min(max(val / 0.35 * 105.0, 4.0), 105.0)
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="128" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{128 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:5.8px;fill:#2563eb">Line-0 register previews its own body (perm p=0.005); decorative p/f headers are orthogonal!</text>')
+
+    # Panel C (Right): Exp628 Physical Diagram Labels on 2-Register Axis (Comm B %)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Physical Diagram Labels on 2-Register Axis: Comm B % (Exp628)</text>')
+    pb = r628["prose_baselines"]
+    dl = r628["diagram_labels_vs_currier_b_prose"]
+    sp = r628["same_page_scribe2_balneo_control"]
+    picks_c = [
+        ("Balneo Prose (S2)", pb["Currier_B_Balneo_S2_Prose"], "#dc2626"),
+        ("Currier-B Prose", pb["Currier_B_Prose_Full"], "#d97706"),
+        ("Balneo Nymphs Ln", sp["Balneo_Nymphs_Ln_Only"], "#2563eb"),
+        ("Balneo Labels S2", sp["Balneo_Labels_Ln_plus_Lt_S2"], "#2563eb"),
+        ("Balneo Tubes Lt", sp["Balneo_Tubes_Lt_Only"], "#059669"),
+        ("ALL 6 Labels Pool", dl["ALL_6_Physical_Labels_Pooled"], "#059669"),
+        ("Zodiac Nymphs Lz", dl["Lz_Zodiac_Nymphs"], "#059669"),
+        ("Star Labels Ls", dl["Ls_Star_Labels"], "#059669"),
+        ("Pharma Plants Lf", dl["Lf_Pharma_Plants"], "#059669"),
+        ("Pharma Jars Lc", dl["Lc_Pharma_Jars"], "#059669"),
+    ]
+    for idx, (lbl, c, col) in enumerate(picks_c):
+        yc = 114 + idx * 28
+        cb = c["commB_share_of_AB_pct"]
+        bw = min(max(cb / 105.0 * 125.0, 5.0), 125.0)
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="594" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{594 + bw + 5:.1f}" y="{yc + 4}" class="axis" style="font-size:5.4px;fill:#334155">CommB {cb:.1f}% | qo {c["breakdown_pct"]["P:qo"]:.1f}%</text>')
+    lines.append('  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="414" class="val" style="font-size:5.9px;fill:#059669">ALL 6 label classes: 90.6% Comm B (OR=0.146, p=6.0e-38)! Lf/Lc=100% Comm B (0% qo/edy)!</text>')
+    lines.append('  <text x="482" y="432" class="val" style="font-size:5.9px;fill:#2563eb">Same-Page Scribe-2 Balneo: Labels 75.8% Comm B vs Prose 47.3% (p=4.6e-6; qo drops 10x!)</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:5.8px;fill:#64748b">Physical anchor: Comm B = Nominal/Entity register; Comm A = Prose Action/Predicate. 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.75.0 (Exp626-628): P:qo/S:edy drop both sides vs S:ey Verso-only; Line-0 previews body register (p=6.7e-5); Physical labels anchor Comm B (90.6%, Balneo S2 p=4.6e-6).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -18640,6 +18721,9 @@ def generate_figures() -> list[Path]:
     r623 = json.loads((RESULTS_DIR / "exp623_four_level_hierarchical_variance_decomposition_2register_score.json").read_text(encoding="utf-8"))
     r624 = json.loads((RESULTS_DIR / "exp624_verso_drift_and_2register_commA_to_commB_grand_unification.json").read_text(encoding="utf-8"))
     r625 = json.loads((RESULTS_DIR / "exp625_external_deconfounded_pure_wordorder_M_pure_top15_qap_showdown.json").read_text(encoding="utf-8"))
+    r626 = json.loads((RESULTS_DIR / "exp626_six_class_bothsides_vs_verso_only_page_progress_dissection.json").read_text(encoding="utf-8"))
+    r627 = json.loads((RESULTS_DIR / "exp627_line0_header_predicts_within_folio_paragraph_2register_body.json").read_text(encoding="utf-8"))
+    r628 = json.loads((RESULTS_DIR / "exp628_physical_diagram_labels_mapped_onto_currier_b_2register_axis.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -18836,6 +18920,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig192_exp617_619_symmetric_S_communities_m_decay_and_local_swap_showdown.svg", build_fig192_exp617_619(r617, r618, r619)),
         (FIGURES_DIR / "fig193_exp620_622_620exp_milestone_pure_wordorder_pmi_register_flip_and_latin_mix.svg", build_fig193_exp620_622(r620, r621, r622)),
         (FIGURES_DIR / "fig194_exp623_625_4level_variance_bothsides_drift_and_Mpure_qap.svg", build_fig194_exp623_625(r623, r624, r625)),
+        (FIGURES_DIR / "fig195_exp626_628_6class_recto_verso_line0_preview_and_physical_label_2register.svg", build_fig195_exp626_628(r626, r627, r628)),
     ]
     written = []
     for path, content in outputs:

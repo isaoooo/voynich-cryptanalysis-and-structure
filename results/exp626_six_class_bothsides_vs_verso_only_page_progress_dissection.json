@@ -1,0 +1,150 @@
+{
+  "experiment": "Exp626: 6-Class Morphological Dissection of Both-Sides Universal vs Verso-Only Page-Progress Drift in Currier-B",
+  "n_paired_leaves": 35,
+  "classes": [
+    {
+      "class": "P:qo",
+      "regime": "BOTH_SIDES_UNIVERSAL",
+      "recto": {
+        "spearman_r": -0.1251,
+        "spearman_p": 2.16e-05,
+        "Q1_pct": 21.63,
+        "Q5_pct": 16.13,
+        "Q5_minus_Q1_pp": -5.5
+      },
+      "verso": {
+        "spearman_r": -0.1357,
+        "spearman_p": 1.479e-05,
+        "Q1_pct": 20.38,
+        "Q5_pct": 14.62,
+        "Q5_minus_Q1_pp": -5.77
+      },
+      "paired_leaf_V_minus_R_seesaw_pp": 1.26,
+      "paired_leaf_seesaw_wilcoxon_p": 0.6918,
+      "odd_recto_r": -0.1321,
+      "even_recto_r": -0.1149,
+      "odd_verso_r": -0.1353,
+      "even_verso_r": -0.1359
+    },
+    {
+      "class": "S:edy",
+      "regime": "BOTH_SIDES_UNIVERSAL",
+      "recto": {
+        "spearman_r": -0.1186,
+        "spearman_p": 5.702e-05,
+        "Q1_pct": 21.24,
+        "Q5_pct": 16.33,
+        "Q5_minus_Q1_pp": -4.9
+      },
+      "verso": {
+        "spearman_r": -0.1785,
+        "spearman_p": 1.09e-08,
+        "Q1_pct": 22.14,
+        "Q5_pct": 12.52,
+        "Q5_minus_Q1_pp": -9.62
+      },
+      "paired_leaf_V_minus_R_seesaw_pp": -5.17,
+      "paired_leaf_seesaw_wilcoxon_p": 0.06997,
+      "odd_recto_r": -0.1007,
+      "even_recto_r": -0.1381,
+      "odd_verso_r": -0.1618,
+      "even_verso_r": -0.1984
+    },
+    {
+      "class": "S:ey",
+      "regime": "VERSO_ONLY_SPECIFIC",
+      "recto": {
+        "spearman_r": -0.0027,
+        "spearman_p": 0.9285,
+        "Q1_pct": 11.08,
+        "Q5_pct": 11.82,
+        "Q5_minus_Q1_pp": 0.75
+      },
+      "verso": {
+        "spearman_r": 0.2015,
+        "spearman_p": 9.963e-11,
+        "Q1_pct": 8.79,
+        "Q5_pct": 16.66,
+        "Q5_minus_Q1_pp": 7.87
+      },
+      "paired_leaf_V_minus_R_seesaw_pp": 5.47,
+      "paired_leaf_seesaw_wilcoxon_p": 0.03562,
+      "odd_recto_r": -0.0546,
+      "even_recto_r": 0.0524,
+      "odd_verso_r": 0.2133,
+      "even_verso_r": 0.1892
+    },
+    {
+      "class": "S:in",
+      "regime": "WEAK_OR_FLAT",
+      "recto": {
+        "spearman_r": 0.0987,
+        "spearman_p": 0.0008133,
+        "Q1_pct": 13.77,
+        "Q5_pct": 17.39,
+        "Q5_minus_Q1_pp": 3.61
+      },
+      "verso": {
+        "spearman_r": 0.0655,
+        "spearman_p": 0.03722,
+        "Q1_pct": 16.52,
+        "Q5_pct": 18.84,
+        "Q5_minus_Q1_pp": 2.32
+      },
+      "paired_leaf_V_minus_R_seesaw_pp": -1.98,
+      "paired_leaf_seesaw_wilcoxon_p": 1.0,
+      "odd_recto_r": 0.0658,
+      "even_recto_r": 0.1321,
+      "odd_verso_r": 0.0721,
+      "even_verso_r": 0.0588
+    },
+    {
+      "class": "S:ol/al",
+      "regime": "WEAK_OR_FLAT",
+      "recto": {
+        "spearman_r": 0.0572,
+        "spearman_p": 0.05272,
+        "Q1_pct": 11.04,
+        "Q5_pct": 14.5,
+        "Q5_minus_Q1_pp": 3.46
+      },
+      "verso": {
+        "spearman_r": -0.0168,
+        "spearman_p": 0.5936,
+        "Q1_pct": 13.92,
+        "Q5_pct": 15.09,
+        "Q5_minus_Q1_pp": 1.17
+      },
+      "paired_leaf_V_minus_R_seesaw_pp": -2.15,
+      "paired_leaf_seesaw_wilcoxon_p": 0.2908,
+      "odd_recto_r": 0.0918,
+      "even_recto_r": 0.0229,
+      "odd_verso_r": -0.0061,
+      "even_verso_r": -0.0271
+    },
+    {
+      "class": "S:or/ar",
+      "regime": "WEAK_OR_FLAT",
+      "recto": {
+        "spearman_r": -0.0151,
+        "spearman_p": 0.6087,
+        "Q1_pct": 11.17,
+        "Q5_pct": 11.41,
+        "Q5_minus_Q1_pp": 0.24
+      },
+      "verso": {
+        "spearman_r": 0.0011,
+        "spearman_p": 0.9731,
+        "Q1_pct": 9.44,
+        "Q5_pct": 9.42,
+        "Q5_minus_Q1_pp": -0.02
+      },
+      "paired_leaf_V_minus_R_seesaw_pp": 2.56,
+      "paired_leaf_seesaw_wilcoxon_p": 0.633,
+      "odd_recto_r": -0.0713,
+      "even_recto_r": 0.0423,
+      "odd_verso_r": -0.046,
+      "even_verso_r": 0.0484
+    }
+  ]
+}

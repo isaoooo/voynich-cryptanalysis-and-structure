@@ -574,6 +574,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r623 = load("exp623_four_level_hierarchical_variance_decomposition_2register_score.json")
     r624 = load("exp624_verso_drift_and_2register_commA_to_commB_grand_unification.json")
     r625 = load("exp625_external_deconfounded_pure_wordorder_M_pure_top15_qap_showdown.json")
+    r626 = load("exp626_six_class_bothsides_vs_verso_only_page_progress_dissection.json")
+    r627 = load("exp627_line0_header_predicts_within_folio_paragraph_2register_body.json")
+    r628 = load("exp628_physical_diagram_labels_mapped_onto_currier_b_2register_axis.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1652,6 +1655,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp624_paired_leaf_R_morph_seesaw_null_check", "null_result", float(r624["paired_leaf_R_morph_test"]["seesaw_wilcoxon_p"])),
         ("exp625_posctrl_encrypted_macer_Mpure_qap_perm", "positive_claim", float(r625["comparisons"][0]["M_pure_wordorder"]["blind_even_perm_p"])),
         ("exp625_negctrl_shuffled_ms408_Mpure_qap_null_check", "null_result", float(r625["comparisons"][9]["M_pure_wordorder"]["blind_even_perm_p"])),
+        ("exp626_recto_qo_universal_page_drop_spearman", "positive_claim", float(r626["classes"][0]["recto"]["spearman_p"])),
+        ("exp626_verso_ey_specific_surge_spearman", "positive_claim", float(r626["classes"][2]["verso"]["spearman_p"])),
+        ("exp626_recto_ey_flat_null_check", "null_result", float(r626["classes"][2]["recto"]["spearman_p"])),
+        ("exp627_within_folio_demeaned_l0_to_body_register_spearman", "positive_claim", float(r627["all_multi_para_folios"]["within_folio_demeaned_l0_reg_vs_body_reg"]["spearman_p"])),
+        ("exp627_l0_pf_rate_body_register_null_check", "null_result", float(r627["all_multi_para_folios"]["within_folio_demeaned_l0_pf_rate_vs_body_reg"]["spearman_p"])),
+        ("exp628_all6_physical_labels_commB_anchor_fisher", "positive_claim", float(r628["diagram_labels_vs_currier_b_prose"]["ALL_6_Physical_Labels_Pooled"]["fisher_p_vs_ref"])),
+        ("exp628_same_page_scribe2_balneo_labels_vs_prose_commB_fisher", "positive_claim", float(r628["same_page_scribe2_balneo_control"]["Balneo_Labels_Ln_plus_Lt_S2"]["fisher_p_vs_ref"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

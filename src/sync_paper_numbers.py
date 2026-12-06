@@ -503,6 +503,9 @@ def sync_paper_numbers() -> Path:
     r623 = load("exp623_four_level_hierarchical_variance_decomposition_2register_score.json")
     r624 = load("exp624_verso_drift_and_2register_commA_to_commB_grand_unification.json")
     r625 = load("exp625_external_deconfounded_pure_wordorder_M_pure_top15_qap_showdown.json")
+    r626 = load("exp626_six_class_bothsides_vs_verso_only_page_progress_dissection.json")
+    r627 = load("exp627_line0_header_predicts_within_folio_paragraph_2register_body.json")
+    r628 = load("exp628_physical_diagram_labels_mapped_onto_currier_b_2register_axis.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1173,6 +1176,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixTwoThreeParaVarPct}}{{{r623['full_currier_b']['pct_var_between_paragraphs_in_folio']:.1f}\\%}}",
         f"\\newcommand{{\\ExpSixTwoFourRectoR}}{{{r624['currier_b_all_quintiles']['r']['full_page_spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixTwoFiveMpureFwdZ}}{{{r625['group_mean_blind_even_z']['M_pure_wordorder']['Forward_European_mean_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSixTwoSixVersoEyR}}{{{r626['classes'][2]['verso']['spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixTwoSevenDmLZeroR}}{{{r627['all_multi_para_folios']['within_folio_demeaned_l0_reg_vs_body_reg']['spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixTwoEightLblCommBPct}}{{{r628['diagram_labels_vs_currier_b_prose']['ALL_6_Physical_Labels_Pooled']['commB_share_of_AB_pct']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

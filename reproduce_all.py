@@ -641,6 +641,9 @@ from exp622_external_2register_latin_line_mixture_3d_convergence_showdown import
 from exp623_four_level_hierarchical_variance_decomposition_2register_score import run_exp623
 from exp624_verso_drift_and_2register_commA_to_commB_grand_unification import run_exp624
 from exp625_external_deconfounded_pure_wordorder_M_pure_top15_qap_showdown import run_exp625
+from exp626_six_class_bothsides_vs_verso_only_page_progress_dissection import run_exp626
+from exp627_line0_header_predicts_within_folio_paragraph_2register_body import run_exp627
+from exp628_physical_diagram_labels_mapped_onto_currier_b_2register_axis import run_exp628
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -650,7 +653,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.74.0 — 625 Experiments, 194 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.75.0 — 628 Experiments, 195 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1293,6 +1296,9 @@ def main():
     r623 = run_exp623()
     r624 = run_exp624()
     r625 = run_exp625()
+    r626 = run_exp626()
+    r627 = run_exp627()
+    r628 = run_exp628()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2123,6 +2129,9 @@ def main():
             "exp623_para_in_folio_var_pct": r623["full_currier_b"]["pct_var_between_paragraphs_in_folio"],
             "exp624_recto_commA_to_B_r": r624["currier_b_all_quintiles"]["r"]["full_page_spearman_r"],
             "exp625_Mpure_fwd_euro_z": r625["group_mean_blind_even_z"]["M_pure_wordorder"]["Forward_European_mean_z"],
+            "exp626_verso_ey_spearman_r": r626["classes"][2]["verso"]["spearman_r"],
+            "exp627_within_folio_l0_body_r": r627["all_multi_para_folios"]["within_folio_demeaned_l0_reg_vs_body_reg"]["spearman_r"],
+            "exp628_all6_labels_commB_pct": r628["diagram_labels_vs_currier_b_prose"]["ALL_6_Physical_Labels_Pooled"]["commB_share_of_AB_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

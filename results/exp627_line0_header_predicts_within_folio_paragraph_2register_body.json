@@ -1,0 +1,89 @@
+{
+  "experiment": "Exp627: Blind Prediction of Within-Folio Paragraph 2-Register Body Score From Line-0 Header Features",
+  "all_multi_para_folios": {
+    "n_paragraphs": 401,
+    "raw_l0_reg_vs_body_reg": {
+      "spearman_r": 0.3029,
+      "spearman_p": 5.923e-10
+    },
+    "within_folio_demeaned_l0_reg_vs_body_reg": {
+      "spearman_r": 0.1977,
+      "spearman_p": 6.721e-05,
+      "pearson_r": 0.1975,
+      "pearson_p": 6.857e-05
+    },
+    "within_folio_demeaned_n_lines_vs_body_reg": {
+      "spearman_r": 0.0568,
+      "spearman_p": 0.2561
+    },
+    "within_folio_demeaned_l0_len_vs_body_reg": {
+      "spearman_r": -0.0599,
+      "spearman_p": 0.231
+    },
+    "within_folio_demeaned_l0_pf_rate_vs_body_reg": {
+      "spearman_r": 0.0311,
+      "spearman_p": 0.5351
+    },
+    "w0_p_vs_non_pf_body_dm_mwu_p": 0.783,
+    "w0_p_vs_w0_f_body_dm_mwu_p": 0.4177
+  },
+  "odd_folios": {
+    "n_paragraphs": 215,
+    "raw_l0_reg_vs_body_reg": {
+      "spearman_r": 0.3041,
+      "spearman_p": 5.597e-06
+    },
+    "within_folio_demeaned_l0_reg_vs_body_reg": {
+      "spearman_r": 0.1236,
+      "spearman_p": 0.07044,
+      "pearson_r": 0.1514,
+      "pearson_p": 0.02641
+    },
+    "within_folio_demeaned_n_lines_vs_body_reg": {
+      "spearman_r": 0.0837,
+      "spearman_p": 0.2217
+    },
+    "within_folio_demeaned_l0_len_vs_body_reg": {
+      "spearman_r": -0.0959,
+      "spearman_p": 0.1609
+    },
+    "within_folio_demeaned_l0_pf_rate_vs_body_reg": {
+      "spearman_r": 0.0903,
+      "spearman_p": 0.1873
+    },
+    "w0_p_vs_non_pf_body_dm_mwu_p": 0.7271,
+    "w0_p_vs_w0_f_body_dm_mwu_p": 0.1842
+  },
+  "even_folios": {
+    "n_paragraphs": 186,
+    "raw_l0_reg_vs_body_reg": {
+      "spearman_r": 0.2704,
+      "spearman_p": 0.0001892
+    },
+    "within_folio_demeaned_l0_reg_vs_body_reg": {
+      "spearman_r": 0.275,
+      "spearman_p": 0.0001459,
+      "pearson_r": 0.2447,
+      "pearson_p": 0.0007643
+    },
+    "within_folio_demeaned_n_lines_vs_body_reg": {
+      "spearman_r": 0.027,
+      "spearman_p": 0.7141
+    },
+    "within_folio_demeaned_l0_len_vs_body_reg": {
+      "spearman_r": -0.0282,
+      "spearman_p": 0.7021
+    },
+    "within_folio_demeaned_l0_pf_rate_vs_body_reg": {
+      "spearman_r": -0.0295,
+      "spearman_p": 0.6894
+    },
+    "w0_p_vs_non_pf_body_dm_mwu_p": 0.4341,
+    "w0_p_vs_w0_f_body_dm_mwu_p": 0.8914
+  },
+  "within_folio_line0_shuffle_negctrl_200x": {
+    "obs_demeaned_spearman_r": 0.1977,
+    "null_mean_r": 0.0013,
+    "perm_p_200x": 0.005
+  }
+}
