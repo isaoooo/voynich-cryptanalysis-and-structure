@@ -1,5 +1,5 @@
 {
-  "version": "15.51.0",
+  "version": "15.52.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -744,6 +744,9 @@
     "exp553_combined_top1_ret_pct": 32.05,
     "exp554_next_tpl_perm_p": 0.0579,
     "exp555_s3_herbalB_vs_q20_or": 5.67,
-    "exp556_affixes_only_top1_pct": 32.69
+    "exp556_affixes_only_top1_pct": 32.69,
+    "exp557_per_affix_disp_oe_r": 0.651,
+    "exp558_herbalB_qb_f_cos": 0.6415,
+    "exp559_macer_affix_stem_ratio": 0.462
   }
 }

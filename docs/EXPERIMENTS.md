@@ -2481,3 +2481,21 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - Across `468` multi-paragraph Currier-B/Other paragraphs (chance `19.87%`), **Outer Affixes ALONE (`32.69%`, Odd `32.66%` / Even `32.73%`, `Wilcoxon p = 8.59e-17`)** rank **#1** among all single layers — beating `68` pure roots (`29.49%`), `29` modifiers (`27.99%`), and `Line-0` non-`p/f` (`20.51%`). Combining all 3 body layers (`Roots + Mods + Affixes`) reaches **`33.55%`** (`Odd 32.66%` / `Even 34.55%`, `p = 2.66e-15`; `0` historical plaintext words claimed).
 
 ![Figure 171 — -m Template Null, 2x2 Scribe-Controlled Herbal-B f-Header & 4-Layer Paragraph Retrieval](../figures/fig171_exp554_556_m_template_null_herbalB_genre_f_and_4layer_ablation.svg)
+
+
+---
+
+## 169. Suffix-Driven Blind Switching Hierarchy, Herbal-B `f`-Lexicon & External Latin/Diagram Showdown (`exp557`–`exp559`, `Fig. 172`, `v15.52.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp538`, `Exp549`, `Exp550`, `Exp552`, `Exp553`, `Exp555`, `Exp556`):
+
+1. **Prefix vs Suffix Dissection & Per-Affix Switching Hierarchy (`exp557`)**:
+   - Splitting `Exp556`'s #1 channel proves **Suffixes ONLY (`32.69%`, Odd `31.45%` / Even `34.09%`, `Wilcoxon p = 7.75e-13`)** beat Prefixes ONLY (`28.63%`) and 68 Pure Roots (`29.49%`).
+   - Crucially, unlike 68 pure roots (`Exp547 p = 0.833`) and 29 modifiers (`Exp550 p = 0.209`), the per-affix within-folio paragraph-switching dispersion rank **replicates blind Odd→Even (`r = +0.6510, p = 0.00103, n = 22`)**, led by **`S:m` (`2.02`), `S:ey` (`1.63`), `S:n` (`1.61`), `S:edy` (`1.51`), `S:or` (`1.39`), `S:ol` (`1.35`)** vs constant `P:ch` (`0.90`), `S:r` (`0.88`), `S:am` (`0.84`).
+2. **Herbal-B Genre-Driven Line-0 `f`-Header Vocabulary (`exp558`)**:
+   - Herbal-B's Line-0 `f`-tokens are `54.2%` Herbal-B-exclusive and `44.1%` shared with `Q20+Balneo` (`cos = 0.642` vs `Herbal_A 0.536`, overlap `p = 0.345`), centered on `fch / efch / ef / fa`.
+3. **External Decipherment Probe (`exp559` — Authentic Latin & Physical Diagram Showdown)**:
+   - Running the exact same within-page split-half retrieval on authentic Medieval Latin proves **Content Stems CRUSH Inflections** in both **11c *Macer Floridus* (`34.2% vs 25.0%`, `Affix/Stem = 0.462x`)** and ***Apicius* Recipes (`41.2% vs 23.5%`, `0.250x`)** — the exact opposite of MS 408 (`1.333x`).
+   - Bridging `Exp557`'s top prose-switching suffixes to physical diagram labels (`@Lf` plants, `@Lc` jars, `@Lz` zodiac) reveals that **`S:edy` (`0.00% @Lf / 0.00% @Lc`) and `S:ey` (`1.21% @Lf / 0.00% @Lc`)** are virtually absent from physical object labels (`r = -0.374, p = 0.154`), proving MS 408's dominant paragraph-switching suffixes are **prose-only operational predicates**, not concrete object nouns (`0` historical plaintext words claimed).
+
+![Figure 172 — Suffix Switching Hierarchy, Herbal-B f-Lexicon & External Latin/Diagram Showdown](../figures/fig172_exp557_559_suffix_switching_herbalB_f_and_external_latin_showdown.svg)

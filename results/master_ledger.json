@@ -1,6 +1,6 @@
 {
-  "version": "15.51.0",
-  "n_experiments_indexed": 556,
+  "version": "15.52.0",
+  "n_experiments_indexed": 559,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -683,24 +683,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Outer_Affix_Paragraph_Register_Drivers",
-      "title_ja": "疑問1：Exp556で「外側の接頭辞・接尾辞だけ」が68純語根を上回り同一ページ内段落識別の1位（32.7%, p=8.6e-17）となったが、具体的にどの接頭辞（qo-/ch-/sh-等）とどの接尾辞（-edy/-in/-ol/-ar等）が段落を分けているのか？（W1/W2/W4）",
-      "why_new_ja": "Exp556は外側接辞の合算が最強であることを初めて発見したが、接頭辞単独 vs 接尾辞単独の寄与度分解と、どの具体的接辞がページ内段落切り替えの主役か（奇数→偶数再現）は未検証。"
+      "id": "Q1_Suffix_Register_Modes_edy_vs_ey_vs_or_ol",
+      "title_ja": "疑問1：Exp557で「接尾辞だけ」が32.7%で最強＆奇数→偶数順位再現（r=+0.651, p=0.001）し、Exp559で `-edy/-ey` が図版ラベルにほぼ0%の散文専用述語だと判明したが、同一ページ内の段落は `-edy` 優位型 vs `-ey` 優位型 vs `-or/-ol` 優位型の明確な操作モードに分かれるのか？（W1/W2）",
+      "why_new_ja": "Exp557で初めて盲検再現する段落切り替え軸（接尾辞）が確定した。段落同士が `-edy` と `-ey` で排他的に切り替わるのか（負相関か共存か）、Q20と浴場で同じ切り替わり方をするかは未検証。"
     },
     {
-      "id": "Q2_HerbalB_F_Header_Vocabulary_Content",
-      "title_ja": "疑問2：Exp555で薬草Bの `f` 見出し急増（S2: 34.0%, S3: 52.2%）が100%原本・ジャンル由来だと証明されたが、薬草Bで多用される `f` 単語は浴場・Q20と「同じ `f` 語彙の頻度増」なのか、「薬草B専用の植物見出し `f` 語彙」なのか？（W4）",
-      "why_new_ja": "Exp555は書記交絡を完全排除してジャンル規約を証明したが、薬草Bの `f` 語彙の中身（`fch` 等が共通か、薬草B固有語彙か、薬草Aの `f` と繋がるか）は未検証。"
+      "id": "Q2_Line0_Header_Predicts_Body_Suffix_Register",
+      "title_ja": "疑問2：1行目の見出し（`p/f`語彙および非`p/f`語根）は、その段落本文の「最強チャネルである接尾辞レジスタ（`-edy` 対 `-ey` 対 `-or/-ol`）」を予告しているのか？（W4）",
+      "why_new_ja": "Exp539/545はLine 0が本文の『純68語根』を予告すると証明したが、Exp557で段落差の主役が『接尾辞（-edy/-ey/-or/-ol）』だと判明した今、Line 0（特にp/f語彙）が本文の接尾辞モードを指定しているかは未検証。"
     },
     {
-      "id": "Q3_Within_Folio_Paragraph_Register_Clustering",
-      "title_ja": "疑問3：同一ページ内の段落が「外側の接辞レジスタ」で強く分かれる（Exp556）なら、Q20や浴場の段落は「接辞レジスタによる明確な数タイプ（操作モード）」に分かれるのか、それとも滑らかな連続体なのか？（W1/W2）",
-      "why_new_ja": "Exp318はQ20の5スロット全体で3類型を抽出したが、外側接辞レジスタ（Exp556の最強チャネル）だけで浴場・Q20共通の段落モードが盲検再現するかは未検証。"
+      "id": "Q3_External_Latin_Verb_Mood_And_Physical_Star_Anchor",
+      "title_ja": "疑問3：【外部勝負手枠】MS 408の散文専用述語接尾辞（`-edy`/`-ey`）と図版名詞接尾辞（`-or`/`-ol`）の比率・切り替わり方は、本物のラテン語手順書（Macer/Apicius）の『命令動詞 vs 名詞』対比や、Q20の星印（色・塗り潰し・尾の有無など物理図像特徴）と直接一致するか？（W3）",
+      "why_new_ja": "Exp559でラテン語薬草書・料理書は語幹優位（0.25〜0.46倍）vs MS 408は接尾辞優位（1.33倍）と判明した。次の一手として、Q20星印・黄道帯・薬学ラベル等の外部物理特徴と `-edy`/`-ey`/`-or`/`-ol` レジスタの直接対決が必要。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーと今回切り出した最強チャネルとの厳密照合が必要。"
+      "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーと今回特定した散文述語 vs 図版名詞の対比を直接照合する枠組みが必要。"
     }
   ],
   "experiments": [
@@ -15674,6 +15674,96 @@
           "role": "positive_claim",
           "raw_p": 2.661e-15,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 557,
+      "exp_id": "Exp557",
+      "script": "src/exp557_outer_affix_prefix_vs_suffix_paragraph_register_drivers.py",
+      "result_json": "results/exp557_outer_affix_prefix_vs_suffix_paragraph_register_drivers.json",
+      "figure": "Fig. 172",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Dissecting Outer Affixes (Exp556 #1 Channel) — Prefixes vs Suffixes & Per-Affix Dispersion Drivers",
+      "headline": "Exp557: Dissecting Outer Affixes (Exp556 #1 Channel) — Prefixes vs Suffixes & Per-Affix Drivers. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp557_suffixes_only_para_retrieval_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 7.753e-13,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp557_per_affix_dispersion_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.00103,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 558,
+      "exp_id": "Exp558",
+      "script": "src/exp558_herbalB_f_header_vocabulary_shared_vs_herbal_specific.py",
+      "result_json": "results/exp558_herbalB_f_header_vocabulary_shared_vs_herbal_specific.json",
+      "figure": "Fig. 172",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "null",
+      "status_reason": "Primary test(s) are null_result (1 null control(s))",
+      "title": "Herbal-B Genre-Driven Line-0 f-Header Vocabulary — Shared Currier-B vs Herbal-A Bridge",
+      "headline": "Exp558: Anatomy of Herbal-B's Genre-Driven Line-0 f-Header Vocabulary (Shared B-Lexicon vs Herbal-A Bridge). Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp558_herbalB_f_qb_vs_ha_overlap_null_check",
+          "role": "null_result",
+          "raw_p": 0.34536,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 559,
+      "exp_id": "Exp559",
+      "script": "src/exp559_external_latin_and_diagram_affix_vs_stem_showdown.py",
+      "result_json": "results/exp559_external_latin_and_diagram_affix_vs_stem_showdown.json",
+      "figure": "Fig. 172",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "External Decipherment Probe: MS 408 Affix>Stem Paragraph Signature vs Authentic Latin (Macer/Apicius/Vitruvius) & Physical Diagram Labels",
+      "headline": "Exp559 (External Decipherment Probe / 勝負手): Direct Confrontation of MS 408's \"Outer Affixes > Pure Roots\" Paragraph-Retrieval Signature Against Authentic Medieval Latin Corpora (Macer Floridus, Apicius, Vitruvius)",
+      "fdr_tests": [
+        {
+          "test_id": "exp559_latin_macer_stems_para_retrieval_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.00065,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp559_latin_apicius_stems_para_retrieval_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.00116,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp559_para_disp_vs_diagram_label_null_check",
+          "role": "null_result",
+          "raw_p": 0.1538,
+          "survives_fdr_005": false
         }
       ]
     }

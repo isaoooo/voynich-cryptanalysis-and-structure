@@ -1,0 +1,146 @@
+{
+  "experiment": "Exp558",
+  "title": "Herbal-B Genre-Driven Line-0 f-Header Vocabulary \u2014 Shared Currier-B vs Herbal-A Bridge",
+  "prior_check": [
+    "Exp549",
+    "Exp552",
+    "Exp555"
+  ],
+  "section_f_profiles": {
+    "Herbal_B": {
+      "tokens": 59,
+      "unique_stems": 38,
+      "ttr": 0.644,
+      "hapax_pct": 76.32,
+      "fch_family_pct": 42.37,
+      "top8_stems": [
+        [
+          "fch",
+          7
+        ],
+        [
+          "efch",
+          4
+        ],
+        [
+          "ef",
+          4
+        ],
+        [
+          "fa",
+          4
+        ],
+        [
+          "lfch",
+          3
+        ],
+        [
+          "eef",
+          2
+        ],
+        [
+          "cfh",
+          2
+        ],
+        [
+          "yfch",
+          2
+        ]
+      ]
+    },
+    "Q20_plus_Balneo": {
+      "tokens": 105,
+      "unique_stems": 59,
+      "ttr": 0.562,
+      "hapax_pct": 77.97,
+      "fch_family_pct": 55.24,
+      "top8_stems": [
+        [
+          "fch",
+          23
+        ],
+        [
+          "lfch",
+          5
+        ],
+        [
+          "fched",
+          5
+        ],
+        [
+          "fche",
+          5
+        ],
+        [
+          "fsh",
+          4
+        ],
+        [
+          "cfh",
+          3
+        ],
+        [
+          "eef",
+          2
+        ],
+        [
+          "olfch",
+          2
+        ]
+      ]
+    },
+    "Herbal_A": {
+      "tokens": 65,
+      "unique_stems": 42,
+      "ttr": 0.646,
+      "hapax_pct": 80.95,
+      "fch_family_pct": 36.92,
+      "top8_stems": [
+        [
+          "fch",
+          10
+        ],
+        [
+          "cfh",
+          7
+        ],
+        [
+          "fcho",
+          3
+        ],
+        [
+          "fchol",
+          3
+        ],
+        [
+          "fo",
+          2
+        ],
+        [
+          "cfhh",
+          2
+        ],
+        [
+          "fsh",
+          2
+        ],
+        [
+          "for",
+          2
+        ]
+      ]
+    }
+  },
+  "herbalB_f_stem_similarity": {
+    "cos_HerbalB_vs_Q20Balneo": 0.6415,
+    "cos_HerbalB_vs_HerbalA": 0.5359,
+    "cos_HerbalA_vs_Q20Balneo": 0.7194,
+    "herbalB_tokens_in_Q20Balneo_pct": 44.07,
+    "herbalB_tokens_in_HerbalA_pct": 33.9,
+    "herbalB_exclusive_tokens_pct": 54.24,
+    "qb_vs_ha_token_overlap_fisher_or": 1.536,
+    "qb_vs_ha_token_overlap_fisher_p": 0.34536,
+    "fch_family_hb_vs_qb_fisher_or": 0.596,
+    "fch_family_hb_vs_qb_fisher_p": 0.14318
+  }
+}

@@ -16164,6 +16164,82 @@ def build_fig171_exp554_556(r554: dict, r555: dict, r556: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig172_exp557_559(r557: dict, r558: dict, r559: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 172: Suffix-Driven Blind Paragraph-Switching Hierarchy (Exp557), Herbal-B f-Lexicon (Exp558) & External Latin/Diagram Affix-vs-Stem Showdown (Exp559)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 172 — Suffix Switching Hierarchy (Exp557), Herbal-B f-Lexicon (Exp558) &amp; External Latin/Diagram Showdown (Exp559)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Suffixes ALONE hit 32.7% with blind O-&gt;E switching rank r=+0.651 (p=0.001); Latin Macer/Apicius have Stems&gt;&gt;Affixes (0.46x/0.25x) vs MS408 (1.33x); -edy is 0.0% on @Lf/@Lc!</text>'
+    )
+
+    # Panel A (Top-Left): Exp557 Top Switching Suffixes (Blind Odd->Even r=+0.651)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Suffix-Driven Paragraph Switching Rank (Exp557)</text>')
+    top_a = [x for x in r557["top10_switching_affixes"] if x["occ"] >= 80][:5]
+    for idx, row in enumerate(top_a):
+        yc = 114 + idx * 24
+        bw = min(max((row["dispersion"] / 1.8) * 145.0, 6.0), 145.0)
+        lines.append(f'  <text x="88" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{row["affix"]}</text>')
+        lines.append(f'  <rect x="94" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{94 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px;fill:#1e293b">disp={row["dispersion"]:.2f} (n={row["occ"]})</text>')
+    oe57 = r557["per_affix_dispersion_odd_even"]
+    ps57 = r557["prefix_vs_suffix_retrieval"]
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">Suffixes ONLY {ps57["suffixes_only"]["top1_all_pct"]}% &gt; Prefixes {ps57["prefixes_only"]["top1_all_pct"]}% | Blind O-&gt;E rank r={oe57["spearman_r"]:+.3f} (p={oe57["p_value"]})!</text>')
+
+    # Panel B (Bottom-Left): Exp558 Herbal-B f-Header Vocabulary Overlap
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Herbal-B Line-0 f-Header Vocabulary Bridge (Exp558)</text>')
+    sim = r558["herbalB_f_stem_similarity"]
+    b_rows = [
+        ("Herbal-B Exclusive", sim["herbalB_exclusive_tokens_pct"], "#dc2626"),
+        ("Shared w/ Q20+Balneo", sim["herbalB_tokens_in_Q20Balneo_pct"], "#2563eb"),
+        ("Shared w/ Herbal-A", sim["herbalB_tokens_in_HerbalA_pct"], "#059669"),
+    ]
+    for idx, (lbl, val, col) in enumerate(b_rows):
+        yc = 330 + idx * 32
+        bw = min(max((val / 65.0) * 145.0, 6.0), 145.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px;fill:{col}">{val:.1f}% of Herbal-B f-tokens</text>')
+    lines.append(f'  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#1e293b">cos(HB, Q20+Bal)={sim["cos_HerbalB_vs_Q20Balneo"]:.3f} vs cos(HB, HA)={sim["cos_HerbalB_vs_HerbalA"]:.3f} (no HA bias p={sim["qb_vs_ha_token_overlap_fisher_p"]}).</text>')
+
+    # Panel C (Right): Exp559 External Latin & Physical Diagram Label Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. External Latin &amp; Diagram Showdown (Exp559 勝負手)</text>')
+    pa = r559["partA_external_latin_showdown"]
+    c_rows = [
+        ("MS 408 Currier-B", pa["MS408_CurrierB_Other"], "#059669"),
+        ("Latin Macer 11c Herbal", pa["Latin_Macer_Floridus_11c"], "#2563eb"),
+        ("Latin Apicius Recipes", pa["Latin_Apicius_Recipes"], "#7c3aed"),
+        ("Latin Vitruvius NegCtrl", pa["Latin_Vitruvius_NegCtrl"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(c_rows):
+        yc = 122 + idx * 52
+        bw1 = min(max((d["affixes_only_top1_pct"] / 45.0) * 145.0, 6.0), 145.0)
+        bw2 = min(max((d["stems_only_top1_pct"] / 45.0) * 145.0, 6.0), 145.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.1px;fill:#0f172a">{lbl} (Affix/Stem={d["affix_over_stem_gain_ratio"]:.2f}x)</text>')
+        lines.append(f'  <rect x="482" y="{yc + 7}" width="{bw1:.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="482" y="{yc + 16}" width="{bw2:.1f}" height="6" rx="1.5" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{482 + max(bw1, bw2) + 6:.1f}" y="{yc + 16}" class="val" style="font-size:6.2px;fill:{col}">Affix {d["affixes_only_top1_pct"]:.1f}% vs Stem {d["stems_only_top1_pct"]:.1f}%</text>')
+    lines.append('  <line x1="482" y1="336" x2="880" y2="336" stroke="#cbd5e1" stroke-width="1"/>')
+    pb = r559["partB_physical_diagram_label_bridge"]
+    lines.append('  <text x="482" y="362" class="val" style="font-size:7.1px;fill:#0f172a">External Verdict (Latin + Physical Diagrams):</text>')
+    lines.append('  <text x="482" y="388" class="axis" style="font-size:6.6px;fill:#059669">• Latin Macer (0.46x) &amp; Apicius (0.25x) are STEM-driven; MS408 (1.33x)</text>')
+    lines.append('  <text x="482" y="406" class="axis" style="font-size:6.6px;fill:#059669">  is SUFFIX-driven (top switchers -edy/-ey = 0.0%-1.2% on @Lf/@Lc!).</text>')
+    lines.append(f'  <text x="482" y="430" class="axis" style="font-size:6.6px;fill:#dc2626">• Prose para-switching vs diagram label rate: r={pb["para_dispersion_vs_diagram_rate_r"]:+.3f} (p={pb["para_dispersion_vs_diagram_rate_p"]} NULL).</text>')
+    lines.append('  <text x="482" y="448" class="axis" style="font-size:6.6px;fill:#1e293b">• Proves -edy/-ey are prose-only operational predicates, not object nouns!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.52.0 (Exp557-559): Suffixes drive 32.7% &amp; blind O-&gt;E rank r=+0.651 (p=0.001); Latin Macer/Apicius are stem-driven vs MS408 suffix-driven; -edy 0% on @Lf/@Lc; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16709,6 +16785,9 @@ def generate_figures() -> list[Path]:
     r554 = json.loads((RESULTS_DIR / "exp554_m_to_next_line_1line_template_and_card_shift_audit.json").read_text(encoding="utf-8"))
     r555 = json.loads((RESULTS_DIR / "exp555_herbalB_f_header_scribe_vs_genre_confound_control.json").read_text(encoding="utf-8"))
     r556 = json.loads((RESULTS_DIR / "exp556_within_folio_4layer_paragraph_retrieval_ablation.json").read_text(encoding="utf-8"))
+    r557 = json.loads((RESULTS_DIR / "exp557_outer_affix_prefix_vs_suffix_paragraph_register_drivers.json").read_text(encoding="utf-8"))
+    r558 = json.loads((RESULTS_DIR / "exp558_herbalB_f_header_vocabulary_shared_vs_herbal_specific.json").read_text(encoding="utf-8"))
+    r559 = json.loads((RESULTS_DIR / "exp559_external_latin_and_diagram_affix_vs_stem_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16882,6 +16961,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig169_exp548_550_550exp_milestone_m_qo_drop_pf_lexicon_and_4channel_split.svg", build_fig169_exp548_550(r548, r549, r550)),
         (FIGURES_DIR / "fig170_exp551_553_170fig_milestone_m_qo_ladder_pf_section_and_complementary_retrieval.svg", build_fig170_exp551_553(r551, r552, r553)),
         (FIGURES_DIR / "fig171_exp554_556_m_template_null_herbalB_genre_f_and_4layer_ablation.svg", build_fig171_exp554_556(r554, r555, r556)),
+        (FIGURES_DIR / "fig172_exp557_559_suffix_switching_herbalB_f_and_external_latin_showdown.svg", build_fig172_exp557_559(r557, r558, r559)),
     ]
     written = []
     for path, content in outputs:

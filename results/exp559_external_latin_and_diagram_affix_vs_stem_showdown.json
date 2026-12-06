@@ -1,0 +1,122 @@
+{
+  "experiment": "Exp559",
+  "title": "External Decipherment Probe: MS 408 Affix>Stem Paragraph Signature vs Authentic Latin (Macer/Apicius/Vitruvius) & Physical Diagram Labels",
+  "prior_check": [
+    "Exp538",
+    "Exp556",
+    "Exp557"
+  ],
+  "partA_external_latin_showdown": {
+    "MS408_CurrierB_Other": {
+      "n_paragraphs": 468,
+      "chance_pct": 19.87,
+      "stems_only_top1_pct": 29.49,
+      "affixes_only_top1_pct": 32.69,
+      "affix_over_stem_gain_ratio": 1.333
+    },
+    "Latin_Macer_Floridus_11c": {
+      "n_paragraphs": 76,
+      "chance_pct": 17.11,
+      "stems_only_top1_pct": 34.21,
+      "stems_lift": 0.031,
+      "stems_wilcoxon_p": 0.00065,
+      "affixes_only_top1_pct": 25.0,
+      "affixes_lift": 0.038,
+      "affixes_wilcoxon_p": 0.00121,
+      "affix_over_stem_gain_ratio": 0.462
+    },
+    "Latin_Apicius_Recipes": {
+      "n_paragraphs": 34,
+      "chance_pct": 17.65,
+      "stems_only_top1_pct": 41.18,
+      "stems_lift": 0.0862,
+      "stems_wilcoxon_p": 0.00116,
+      "affixes_only_top1_pct": 23.53,
+      "affixes_lift": 0.0954,
+      "affixes_wilcoxon_p": 0.00934,
+      "affix_over_stem_gain_ratio": 0.25
+    },
+    "Latin_Vitruvius_NegCtrl": {
+      "n_paragraphs": 126,
+      "chance_pct": 16.67,
+      "stems_only_top1_pct": 20.63,
+      "stems_lift": 0.0219,
+      "stems_wilcoxon_p": 0.02423,
+      "affixes_only_top1_pct": 25.4,
+      "affixes_lift": 0.0355,
+      "affixes_wilcoxon_p": 0.00146,
+      "affix_over_stem_gain_ratio": 2.2
+    }
+  },
+  "partB_physical_diagram_label_bridge": {
+    "n_affixes_bridged": 16,
+    "para_dispersion_vs_diagram_rate_r": -0.3738,
+    "para_dispersion_vs_diagram_rate_p": 0.1538,
+    "top_affixes_on_diagrams": [
+      {
+        "affix": "S:m",
+        "para_dispersion": 2.019,
+        "pharma_Lf_pct": 0.61,
+        "pharma_Lc_pct": 0.0,
+        "zodiac_Lz_pct": 0.35,
+        "diagram_total_pct": 0.95
+      },
+      {
+        "affix": "S:ey",
+        "para_dispersion": 1.626,
+        "pharma_Lf_pct": 1.21,
+        "pharma_Lc_pct": 0.0,
+        "zodiac_Lz_pct": 3.66,
+        "diagram_total_pct": 4.87
+      },
+      {
+        "affix": "S:n",
+        "para_dispersion": 1.613,
+        "pharma_Lf_pct": 1.21,
+        "pharma_Lc_pct": 0.0,
+        "zodiac_Lz_pct": 0.52,
+        "diagram_total_pct": 1.73
+      },
+      {
+        "affix": "S:edy",
+        "para_dispersion": 1.512,
+        "pharma_Lf_pct": 0.0,
+        "pharma_Lc_pct": 0.0,
+        "zodiac_Lz_pct": 1.92,
+        "diagram_total_pct": 1.92
+      },
+      {
+        "affix": "S:om",
+        "para_dispersion": 1.466,
+        "pharma_Lf_pct": 0.61,
+        "pharma_Lc_pct": 0.0,
+        "zodiac_Lz_pct": 0.52,
+        "diagram_total_pct": 1.13
+      },
+      {
+        "affix": "S:or",
+        "para_dispersion": 1.389,
+        "pharma_Lf_pct": 5.45,
+        "pharma_Lc_pct": 0.0,
+        "zodiac_Lz_pct": 0.52,
+        "diagram_total_pct": 5.98
+      },
+      {
+        "affix": "S:ol",
+        "para_dispersion": 1.352,
+        "pharma_Lf_pct": 6.36,
+        "pharma_Lc_pct": 0.0,
+        "zodiac_Lz_pct": 1.39,
+        "diagram_total_pct": 7.76
+      },
+      {
+        "affix": "P:o",
+        "para_dispersion": 1.227,
+        "pharma_Lf_pct": 30.91,
+        "pharma_Lc_pct": 34.55,
+        "zodiac_Lz_pct": 40.07,
+        "diagram_total_pct": 105.52
+      }
+    ]
+  }
+}

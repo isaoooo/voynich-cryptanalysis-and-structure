@@ -505,6 +505,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r554 = load("exp554_m_to_next_line_1line_template_and_card_shift_audit.json")
     r555 = load("exp555_herbalB_f_header_scribe_vs_genre_confound_control.json")
     r556 = load("exp556_within_folio_4layer_paragraph_retrieval_ablation.json")
+    r557 = load("exp557_outer_affix_prefix_vs_suffix_paragraph_register_drivers.json")
+    r558 = load("exp558_herbalB_f_header_vocabulary_shared_vs_herbal_specific.json")
+    r559 = load("exp559_external_latin_and_diagram_affix_vs_stem_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1422,6 +1425,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp555_same_genre_herbalB_s2_vs_s3_null_check", "null_result", float(r555["controlled_contrasts"]["same_genre_HerbalB_S2_vs_S3"]["fisher_p"])),
         ("exp556_outer_affixes_only_para_retrieval_wilcoxon", "positive_claim", float(r556["layer_results"]["L3_Affixes_only"]["wilcoxon_p"])),
         ("exp556_body_3layer_stack_para_retrieval_wilcoxon", "positive_claim", float(r556["layer_results"]["ABL_minus_Line0"]["wilcoxon_p"])),
+        ("exp557_suffixes_only_para_retrieval_wilcoxon", "positive_claim", float(r557["prefix_vs_suffix_retrieval"]["suffixes_only"]["wilcoxon_p"])),
+        ("exp557_per_affix_dispersion_odd_even_spearman", "positive_claim", float(r557["per_affix_dispersion_odd_even"]["p_value"])),
+        ("exp558_herbalB_f_qb_vs_ha_overlap_null_check", "null_result", float(r558["herbalB_f_stem_similarity"]["qb_vs_ha_token_overlap_fisher_p"])),
+        ("exp559_latin_macer_stems_para_retrieval_wilcoxon", "positive_claim", float(r559["partA_external_latin_showdown"]["Latin_Macer_Floridus_11c"]["stems_wilcoxon_p"])),
+        ("exp559_latin_apicius_stems_para_retrieval_wilcoxon", "positive_claim", float(r559["partA_external_latin_showdown"]["Latin_Apicius_Recipes"]["stems_wilcoxon_p"])),
+        ("exp559_para_disp_vs_diagram_label_null_check", "null_result", float(r559["partB_physical_diagram_label_bridge"]["para_dispersion_vs_diagram_rate_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

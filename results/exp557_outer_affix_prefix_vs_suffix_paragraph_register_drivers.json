@@ -1,0 +1,139 @@
+{
+  "experiment": "Exp557",
+  "title": "Dissecting Outer Affixes (Exp556 #1 Channel) \u2014 Prefixes vs Suffixes & Per-Affix Dispersion Drivers",
+  "prior_check": [
+    "Exp550",
+    "Exp553",
+    "Exp556"
+  ],
+  "n_paragraphs": 468,
+  "chance_baseline_pct": 19.87,
+  "prefix_vs_suffix_retrieval": {
+    "prefixes_only": {
+      "top1_all_pct": 28.63,
+      "top1_odd_pct": 27.42,
+      "top1_even_pct": 30.0,
+      "mean_cos_lift": 0.0424,
+      "wilcoxon_p": 1.721e-11
+    },
+    "suffixes_only": {
+      "top1_all_pct": 32.69,
+      "top1_odd_pct": 31.45,
+      "top1_even_pct": 34.09,
+      "mean_cos_lift": 0.06,
+      "wilcoxon_p": 7.753e-13
+    },
+    "both_affixes": {
+      "top1_all_pct": 32.69,
+      "top1_odd_pct": 32.66,
+      "top1_even_pct": 32.73,
+      "mean_cos_lift": 0.053,
+      "wilcoxon_p": 8.593e-17
+    }
+  },
+  "per_affix_dispersion_odd_even": {
+    "n_shared_affixes": 22,
+    "spearman_r": 0.651,
+    "p_value": 0.00103
+  },
+  "top10_switching_affixes": [
+    {
+      "affix": "S:m",
+      "dispersion": 2.019,
+      "occ": 20,
+      "df": 25
+    },
+    {
+      "affix": "S:ey",
+      "dispersion": 1.626,
+      "occ": 2158,
+      "df": 347
+    },
+    {
+      "affix": "S:n",
+      "dispersion": 1.613,
+      "occ": 89,
+      "df": 85
+    },
+    {
+      "affix": "S:edy",
+      "dispersion": 1.512,
+      "occ": 2447,
+      "df": 320
+    },
+    {
+      "affix": "S:om",
+      "dispersion": 1.466,
+      "occ": 21,
+      "df": 15
+    },
+    {
+      "affix": "S:or",
+      "dispersion": 1.389,
+      "occ": 376,
+      "df": 288
+    },
+    {
+      "affix": "S:ol",
+      "dispersion": 1.352,
+      "occ": 793,
+      "df": 335
+    },
+    {
+      "affix": "P:o",
+      "dispersion": 1.227,
+      "occ": 3029,
+      "df": 349
+    },
+    {
+      "affix": "S:s",
+      "dispersion": 1.224,
+      "occ": 294,
+      "df": 245
+    },
+    {
+      "affix": "S:in",
+      "dispersion": 1.221,
+      "occ": 501,
+      "df": 324
+    }
+  ],
+  "bottom6_constant_affixes": [
+    {
+      "affix": "P:d",
+      "dispersion": 1.067,
+      "occ": 1139,
+      "df": 349
+    },
+    {
+      "affix": "P:qo",
+      "dispersion": 1.046,
+      "occ": 2844,
+      "df": 346
+    },
+    {
+      "affix": "S:y",
+      "dispersion": 0.988,
+      "occ": 1505,
+      "df": 349
+    },
+    {
+      "affix": "P:ch",
+      "dispersion": 0.897,
+      "occ": 2658,
+      "df": 349
+    },
+    {
+      "affix": "S:r",
+      "dispersion": 0.884,
+      "occ": 592,
+      "df": 331
+    },
+    {
+      "affix": "S:am",
+      "dispersion": 0.839,
+      "occ": 218,
+      "df": 215
+    }
+  ]
+}

@@ -83,6 +83,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (552, 555, "derived_from", "2x2 Davis Scribe x Genre control proves Herbal-B f-header surge is 100% genre-driven across S2 & S3"),
     (31, 555, "synthesizes", "Applies Exp31 same-section Scribe 2 vs Scribe 3 framework to Line-0 p/f headers"),
     (553, 556, "derived_from", "4-layer ablation reveals Outer Affixes ALONE win #1 (32.69%, p=8.6e-17); Body 3-layer stack hits 33.55%"),
+    (556, 557, "derived_from", "Isolates #1 channel to Suffixes ONLY (32.69%) & discovers first blind O->E switching rank (r=+0.651, p=0.001)"),
+    (555, 558, "derived_from", "Maps Herbal-B genre f-header vocabulary (54.2% exclusive + 44.1% shared Currier-B)"),
+    (557, 559, "synthesizes", "External probe: contrasts MS408 Affix>Stem (1.33x) vs Latin Macer (0.46x)/Apicius (0.25x) & shows -edy=0% on @Lf/@Lc"),
+    (538, 559, "synthesizes", "Reuses authentic Macer/Apicius Latin chapters for external affix-vs-stem paragraph showdown"),
     # Line-wrap reset & Zero-EVA lineage
     (13, 17, "derived_from", "Cross-line d=1 priming alongside line-wrap reset"),
     (13, 129, "derived_from", "Reproduces line-wrap reset on raw Zero-EVA DINOv2 pixels"),

@@ -1,18 +1,18 @@
 {
-  "version": "15.51.0",
+  "version": "15.52.0",
   "is_dag_verified": true,
-  "n_nodes": 556,
-  "n_edges": 792,
+  "n_nodes": 559,
+  "n_edges": 799,
   "status_counts": {
     "refuted": 39,
-    "supported": 433,
-    "null": 68,
+    "supported": 435,
+    "null": 69,
     "partial": 16
   },
   "edge_relation_counts": {
-    "derived_from": 666,
+    "derived_from": 670,
     "refutes": 13,
-    "synthesizes": 91,
+    "synthesizes": 94,
     "narrows": 22
   },
   "theme_labels_ja": {
@@ -17730,7 +17730,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp559",
+          "exp_num": 559,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp539",
@@ -18264,6 +18270,11 @@
           "exp_id": "Exp555",
           "exp_num": 555,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp558",
+          "exp_num": 558,
+          "relation": "derived_from"
         }
       ]
     },
@@ -18396,6 +18407,11 @@
           "exp_id": "Exp555",
           "exp_num": 555,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp558",
+          "exp_num": 558,
+          "relation": "derived_from"
         }
       ]
     },
@@ -18514,7 +18530,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp558",
+          "exp_num": 558,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp556",
@@ -18546,6 +18568,115 @@
           "exp_id": "Exp553",
           "exp_num": 553,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp557",
+          "exp_num": 557,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp559",
+          "exp_num": 559,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp557",
+      "exp_num": 557,
+      "title": "Dissecting Outer Affixes (Exp556 #1 Channel) — Prefixes vs Suffixes & Per-Affix Dispersion Drivers",
+      "headline": "Exp557: Dissecting Outer Affixes (Exp556 #1 Channel) — Prefixes vs Suffixes & Per-Affix Drivers. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 172",
+      "script": "src/exp557_outer_affix_prefix_vs_suffix_paragraph_register_drivers.py",
+      "parents": [
+        {
+          "exp_id": "Exp556",
+          "exp_num": 556,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp559",
+          "exp_num": 559,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp558",
+      "exp_num": 558,
+      "title": "Herbal-B Genre-Driven Line-0 f-Header Vocabulary — Shared Currier-B vs Herbal-A Bridge",
+      "headline": "Exp558: Anatomy of Herbal-B's Genre-Driven Line-0 f-Header Vocabulary (Shared B-Lexicon vs Herbal-A Bridge). Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "null",
+      "status_reason": "Primary test(s) are null_result (1 null control(s))",
+      "figure": "Fig. 172",
+      "script": "src/exp558_herbalB_f_header_vocabulary_shared_vs_herbal_specific.py",
+      "parents": [
+        {
+          "exp_id": "Exp549",
+          "exp_num": 549,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp552",
+          "exp_num": 552,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp555",
+          "exp_num": 555,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp559",
+      "exp_num": 559,
+      "title": "External Decipherment Probe: MS 408 Affix>Stem Paragraph Signature vs Authentic Latin (Macer/Apicius/Vitruvius) & Physical Diagram Labels",
+      "headline": "Exp559 (External Decipherment Probe / 勝負手): Direct Confrontation of MS 408's \"Outer Affixes > Pure Roots\" Paragraph-Retrieval Signature Against Authentic Medieval Latin Corpora (Macer Floridus, Apicius, Vitruvius)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 172",
+      "script": "src/exp559_external_latin_and_diagram_affix_vs_stem_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp538",
+          "exp_num": 538,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp556",
+          "exp_num": 556,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp557",
+          "exp_num": 557,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -25411,6 +25542,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp538",
+      "target": "Exp559",
+      "source_num": 538,
+      "target_num": 559,
+      "relation": "synthesizes",
+      "note": "Reuses authentic Macer/Apicius Latin chapters for external affix-vs-stem paragraph showdown",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp539",
       "target": "Exp540",
       "source_num": 539,
@@ -25636,6 +25776,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp549",
+      "target": "Exp558",
+      "source_num": 549,
+      "target_num": 558,
+      "relation": "derived_from",
+      "note": "Cited in Exp558 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp550",
       "target": "Exp553",
       "source_num": 550,
@@ -25672,12 +25821,57 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp552",
+      "target": "Exp558",
+      "source_num": 552,
+      "target_num": 558,
+      "relation": "derived_from",
+      "note": "Cited in Exp558 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp553",
       "target": "Exp556",
       "source_num": 553,
       "target_num": 556,
       "relation": "derived_from",
       "note": "4-layer ablation reveals Outer Affixes ALONE win #1 (32.69%, p=8.6e-17); Body 3-layer stack hits 33.55%",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp555",
+      "target": "Exp558",
+      "source_num": 555,
+      "target_num": 558,
+      "relation": "derived_from",
+      "note": "Maps Herbal-B genre f-header vocabulary (54.2% exclusive + 44.1% shared Currier-B)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp556",
+      "target": "Exp557",
+      "source_num": 556,
+      "target_num": 557,
+      "relation": "derived_from",
+      "note": "Isolates #1 channel to Suffixes ONLY (32.69%) & discovers first blind O->E switching rank (r=+0.651, p=0.001)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp556",
+      "target": "Exp559",
+      "source_num": 556,
+      "target_num": 559,
+      "relation": "synthesizes",
+      "note": "Cited in Exp559 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp557",
+      "target": "Exp559",
+      "source_num": 557,
+      "target_num": 559,
+      "relation": "synthesizes",
+      "note": "External probe: contrasts MS408 Affix>Stem (1.33x) vs Latin Macer (0.46x)/Apicius (0.25x) & shows -edy=0% on @Lf/@Lc",
       "evidence_source": "curated"
     }
   ]
