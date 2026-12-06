@@ -602,6 +602,9 @@ def sync_paper_numbers() -> Path:
     r722 = load("exp722_24_pharma_bridge_hubs_position_and_affix_grammar.json")
     r723 = load("exp723_currierB_sameline_pairs_orthographic_echo_vs_lexical_audit.json")
     r724 = load("exp724_24_bridge_hubs_vs_medieval_latin_materia_medica_structure.json")
+    r725 = load("exp725_within_line_orthographic_echo_lag1_vs_lag2plus_audit.json")
+    r726 = load("exp726_length_matched_control_of_24_pharma_bridge_wlast_lock.json")
+    r727 = load("exp727_725exp_milestone_selfecho_hoax_7of7_gate_decider.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1371,6 +1374,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenTwoTwoWlastOr}}{{{r722['summary']['all_wlast_or']:.2f}}}",
         f"\\newcommand{{\\ExpSevenTwoThreeDistZ}}{{{r723['summary']['distant_within_para_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSevenTwoFourDfOneLift}}{{{r724['summary']['ms408_df1_lift']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenTwoFiveLagTwoZ}}{{{r725['summary']['curB_lag2plus_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSevenTwoSixMhOr}}{{{r726['summary']['mh_wlast_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenTwoSevenHoaxEight}}{{{r727['summary']['hoax5_selfecho_gates_of_8']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

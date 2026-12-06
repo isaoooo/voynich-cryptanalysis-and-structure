@@ -341,6 +341,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (720, 722, "derived_from", "24 Pharma @Lf bridge hubs occupy a dedicated late/W_last nominal slot (pos 0.591 vs 0.457 p=5.6e-14, W_last OR=3.00 p=4.4e-18) and repel -edy/-ey (OR=0.14 p=1.5e-27) across Herbal-A and Q20"),
     (719, 723, "refutes", "Excluding orthographically close pairs (Lev<=2 or shared 2-char prefix) collapses Exp716 Currier-B within-paragraph same-line pairing from z=+4.81 to z=-0.41 (p=0.654 NULL), proving 100% of within-paragraph pairing was orthographic echo"),
     (720, 724, "synthesizes", "24 Pharma bridge hubs vs authentic Medieval Latin Macer-Apicius materia medica: MS408 matches Herbal-A lift (4.01x vs 4.18x, beating Zipf 1.50x) yet trails Latin recipe lift (2.18x vs 8.53x) and cross-sec r (+0.17 vs +0.41), sitting closer to NegCtrl Macer-Vitruvius (2.09 vs 3.26)"),
+    (723, 725, "derived_from", "Within-line orthographic stem echo is line-wide in BOTH Currier B (Lag-2+ z=+9.96, Lag-1 z=+5.61, ExactRep z=+6.03) and Currier A (Lag-2+ z=+5.13, ExactRep z=+7.59), opposite to Latin Apicius/Macer (Lag-2+ NULL, ExactRep z=-3.27..-6.25)"),
+    (722, 726, "derived_from", "Strict stem-length-matched control proves 24 Pharma bridge W_last lock strengthens on longer stems (len==3 OR=4.26 p=7.2e-11, edy/ey OR=0.00 p=3.6e-16; len>=4 OR=5.72 p=2.4e-6; MH OR=2.30), refuting short-stem artifact"),
+    (721, 727, "synthesizes", "725-Exp Milestone 8-gate decider: zero-meaning Hoax5_Regime_SelfEcho (5 regimes + 4-state seam + 1-char self-echo) passes ALL 8/8 text-only statistical gates alongside MS408_Real_CurB, establishing that only physical/diagram cross-section anchors or external cribs can falsify procedural generators"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

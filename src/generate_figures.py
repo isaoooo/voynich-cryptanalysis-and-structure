@@ -20776,6 +20776,80 @@ def build_fig227_exp722_724(r722: dict, r723: dict, r724: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig228_exp725_727(r725: dict, r726: dict, r727: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 228 (725-Experiment Milestone): Line-Wide Ortho Echo (Exp725), Length-Matched Bridge W_last Lock (Exp726) & 8/8 Zero-Meaning Self-Echo Hoax Decider (Exp727)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 228 (725-Exp Milestone) — Line-Wide Echo (Exp725), Length-Matched W_last (Exp726) &amp; 8/8 Self-Echo Hoax (Exp727)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS408 has line-wide ortho echo (Lag2+ z=+9.96/+5.13 vs Latin NULL); 24 bridges survive length control (OR=4.26-5.72); Hoax5 passes ALL 8/8 text-only gates!</text>')
+
+    # Panel A (Top-Left): Exp725 Lag-1 vs Lag-2+ Orthographic Echo
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp725: Within-Line Ortho Echo (Lag-2+ &amp; Exact Repeat z)</text>')
+    ax0 = 136.0
+    a_rows = [
+        ("MS408 CurB Lag2+", r725["results"]["Currier_B"]["lag2plus_nonadj_nonident"]["perm_z"], f"z={r725['results']['Currier_B']['lag2plus_nonadj_nonident']['perm_z']:+.2f} | Lag1 {r725['results']['Currier_B']['lag1_adjacent_nonident']['perm_z']:+.2f} | Rep {r725['results']['Currier_B']['same_line_exact_repeat']['perm_z']:+.2f}", "#2563eb"),
+        ("MS408 CurA Lag2+", r725["results"]["Currier_A"]["lag2plus_nonadj_nonident"]["perm_z"], f"z={r725['results']['Currier_A']['lag2plus_nonadj_nonident']['perm_z']:+.2f} | Lag1 {r725['results']['Currier_A']['lag1_adjacent_nonident']['perm_z']:+.2f} | Rep {r725['results']['Currier_A']['same_line_exact_repeat']['perm_z']:+.2f}", "#059669"),
+        ("Latin Apicius", r725["results"]["Latin_Apicius"]["lag2plus_nonadj_nonident"]["perm_z"], f"Lag2+ z={r725['results']['Latin_Apicius']['lag2plus_nonadj_nonident']['perm_z']:+.2f} (NULL) | Rep {r725['results']['Latin_Apicius']['same_line_exact_repeat']['perm_z']:+.2f}", "#94a3b8"),
+        ("Latin Macer", r725["results"]["Latin_Macer"]["lag2plus_nonadj_nonident"]["perm_z"], f"Lag2+ z={r725['results']['Latin_Macer']['lag2plus_nonadj_nonident']['perm_z']:+.2f} (NULL) | Rep {r725['results']['Latin_Macer']['same_line_exact_repeat']['perm_z']:+.2f}", "#dc2626"),
+    ]
+    for idx, (lbl, zv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max(max(zv, 0.0) * 11.0, 8.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="252" class="axis" style="font-size:7.1px;fill:#2563eb">Line-wide echo + exact repeat (z=+6..+7.6) in A &amp; B vs Latin anti-repetition (-3..-6).</text>')
+
+    # Panel B (Bottom-Left): Exp726 Length-Matched Control of 24 Pharma Bridge W_last
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp726: Strict Length-Matched 24-Bridge W_last Lock</text>')
+    st6 = r726["strata"]
+    bx0 = 136.0
+    b_rows = [
+        ("len == 2 (10)", st6["len_eq_2"]["wlast_or"], f"W_last {st6['len_eq_2']['bridge_wlast_pct']:.1f}% vs {st6['len_eq_2']['ctrl_wlast_pct']:.1f}% (OR={st6['len_eq_2']['wlast_or']:.2f}, p=0.058)", "#d97706"),
+        ("len == 3 (10)", st6["len_eq_3"]["wlast_or"], f"W_last {st6['len_eq_3']['bridge_wlast_pct']:.1f}% vs {st6['len_eq_3']['ctrl_wlast_pct']:.1f}% (OR={st6['len_eq_3']['wlast_or']:.2f}, p=7.2e-11)", "#059669"),
+        ("len >= 4 (4)", st6["len_ge_4"]["wlast_or"], f"W_last {st6['len_ge_4']['bridge_wlast_pct']:.1f}% vs {st6['len_ge_4']['ctrl_wlast_pct']:.1f}% (OR={st6['len_ge_4']['wlast_or']:.2f}, p=2.4e-6)", "#2563eb"),
+    ]
+    for idx, (lbl, orv, txt, col) in enumerate(b_rows):
+        yc = 330 + idx * 32
+        bw = min(max(orv * 18.0, 10.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="446" class="axis" style="font-size:7.1px;fill:#059669">MH common OR: W_last={r726["mh_common_or_wlast"]:.2f}, edy/ey={r726["mh_common_or_edy_ey"]:.2f} (NOT a short-stem artifact!).</text>')
+
+    # Panel C (Right): Exp727 725-Exp Milestone 8/8 Self-Echo Hoax Decider
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp727 (725-Exp): Zero-Meaning Self-Echo Hoax (8 Gates)</text>')
+    cx0 = 610.0
+    for idx, sr in enumerate(r727["systems"]):
+        yc = 132 + idx * 54
+        ng = sr["n_gates_passed_of_8"]
+        bw = (ng / 8.0) * 115.0
+        col = "#2563eb" if "MS408" in sr["name"] else "#dc2626"
+        snm = "MS408 Real CurB" if "MS408" in sr["name"] else "Hoax5 SelfEcho"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(snm)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="13" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{ng}/8 | Fano={sr["Fano"]:.2f} WPara={sr["WithinPara_z"]:+.2f} Dist={sr["WPara_Distant_z"]:+.2f}</text>')
+
+    lines.append('  <line x1="480" y1="252" x2="882" y2="252" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="276" class="subtitle" style="font-size:9px">725-Experiment Milestone Epistemic Boundary:</text>')
+    lines.append('  <text x="482" y="300" class="axis" style="font-size:7.2px;fill:#dc2626">• DECISIVE: Hoax5 (5 Regimes + 4-State Seam + 1-Char Self-Echo)</text>')
+    lines.append('  <text x="482" y="318" class="axis" style="font-size:7.2px;fill:#dc2626">  passes ALL 8/8 text-only statistical gates simultaneously!</text>')
+    lines.append('  <text x="482" y="344" class="axis" style="font-size:7.2px;fill:#1e293b">• StInt=-0.025, AfInt=+0.102, Wrap=0.3%, sdL1=+30.1, sdL2=-0.8,</text>')
+    lines.append('  <text x="482" y="362" class="axis" style="font-size:7.2px;fill:#1e293b">  Fano=1.23, WParaZ=+3.03, DistantZ=-3.18 (zero meaning!).</text>')
+    lines.append('  <text x="482" y="392" class="axis" style="font-size:7.2px;fill:#059669">• IMPLICATION: Text-only stats CANNOT refute a procedural hoax;</text>')
+    lines.append('  <text x="482" y="410" class="axis" style="font-size:7.2px;fill:#059669">  only diagram-anchored cross-section locks (Exp720/722/726, Zodiac</text>')
+    lines.append('  <text x="482" y="428" class="axis" style="font-size:7.2px;fill:#059669">  solstice, 6-class label grammar) or external cribs can decide.</text>')
+    lines.append('  <text x="482" y="452" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 727 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.108.0 (725-Exp Milestone, Exp725-727): Line-wide ortho echo in A &amp; B; 24-bridge W_last survives length control (OR=4.26-5.72); Hoax5 passes 8/8 text gates!</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21489,6 +21563,9 @@ def generate_figures() -> list[Path]:
     r722 = json.loads((RESULTS_DIR / "exp722_24_pharma_bridge_hubs_position_and_affix_grammar.json").read_text(encoding="utf-8"))
     r723 = json.loads((RESULTS_DIR / "exp723_currierB_sameline_pairs_orthographic_echo_vs_lexical_audit.json").read_text(encoding="utf-8"))
     r724 = json.loads((RESULTS_DIR / "exp724_24_bridge_hubs_vs_medieval_latin_materia_medica_structure.json").read_text(encoding="utf-8"))
+    r725 = json.loads((RESULTS_DIR / "exp725_within_line_orthographic_echo_lag1_vs_lag2plus_audit.json").read_text(encoding="utf-8"))
+    r726 = json.loads((RESULTS_DIR / "exp726_length_matched_control_of_24_pharma_bridge_wlast_lock.json").read_text(encoding="utf-8"))
+    r727 = json.loads((RESULTS_DIR / "exp727_725exp_milestone_selfecho_hoax_7of7_gate_decider.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21718,6 +21795,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig225_exp716_718_225fig_milestone_para_notop30_and_anchors.svg", build_fig225_exp716_718(r716, r717, r718)),
         (FIGURES_DIR / "fig226_exp719_721_720exp_milestone_pairs_bridge_and_hoax_7gate.svg", build_fig226_exp719_721(r719, r720, r721)),
         (FIGURES_DIR / "fig227_exp722_724_bridge_slot_echo_collapse_and_latin_mm.svg", build_fig227_exp722_724(r722, r723, r724)),
+        (FIGURES_DIR / "fig228_exp725_727_725exp_milestone_echo_lenctrl_and_8of8_hoax.svg", build_fig228_exp725_727(r725, r726, r727)),
     ]
     written = []
     for path, content in outputs:

@@ -1,5 +1,5 @@
 {
-  "version": "15.107.0",
+  "version": "15.108.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -912,6 +912,9 @@
     "exp721_hoax_max_gates": 6,
     "exp722_24bridge_wlast_or": 3.0,
     "exp723_distant_within_para_z": -0.41,
-    "exp724_ms408_df1_lift": 4.01
+    "exp724_ms408_df1_lift": 4.01,
+    "exp725_curB_lag2plus_z": 9.96,
+    "exp726_mh_wlast_or": 2.302,
+    "exp727_hoax5_gates_of_8": 8
   }
 }

@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 724,
-  "n_edges": 1054,
+  "n_nodes": 727,
+  "n_edges": 1060,
   "status_counts": {
     "refuted": 41,
-    "supported": 590,
+    "supported": 593,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 852,
+    "derived_from": 855,
     "refutes": 16,
-    "synthesizes": 153,
+    "synthesizes": 156,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -24144,6 +24144,11 @@
           "exp_id": "Exp723",
           "exp_num": 723,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp725",
+          "exp_num": 725,
+          "relation": "derived_from"
         }
       ]
     },
@@ -24266,6 +24271,11 @@
           "exp_id": "Exp724",
           "exp_num": 724,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp727",
+          "exp_num": 727,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -24301,6 +24311,11 @@
           "exp_id": "Exp724",
           "exp_num": 724,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp727",
+          "exp_num": 727,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -24326,7 +24341,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp726",
+          "exp_num": 726,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp723",
@@ -24354,7 +24375,18 @@
           "relation": "refutes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp725",
+          "exp_num": 725,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp727",
+          "exp_num": 727,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp724",
@@ -24380,6 +24412,91 @@
           "exp_id": "Exp721",
           "exp_num": 721,
           "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp725",
+      "exp_num": 725,
+      "title": "Exp725_Within_Line_Orthographic_Echo_Lag1_vs_Lag2Plus",
+      "headline": "Exp725 (Solid 1): Within-Line Orthographic Stem Echo — Adjacent Lag-1 vs Non-Adjacent Lag-2+ ============================================================================================",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 228",
+      "script": "src/exp725_within_line_orthographic_echo_lag1_vs_lag2plus_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp716",
+          "exp_num": 716,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp723",
+          "exp_num": 723,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp726",
+      "exp_num": 726,
+      "title": "Exp726_Length_Matched_Control_of_24_Pharma_Bridge_Wlast_Lock",
+      "headline": "Exp726 (Solid 2): Strict Stem-Length-Matched Control of the 24 Pharma Bridge W_last Lock ========================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 228",
+      "script": "src/exp726_length_matched_control_of_24_pharma_bridge_wlast_lock.py",
+      "parents": [
+        {
+          "exp_id": "Exp722",
+          "exp_num": 722,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp727",
+      "exp_num": 727,
+      "title": "Exp727_725Exp_Milestone_SelfEcho_Hoax_8Gate_Decider",
+      "headline": "Exp727 (Core Bet — 725-Experiment Milestone): Can a Zero-Meaning Self-Echo Procedural Hoax Pass ALL 8/8 Statistical Gates (Exp721 7 Gates + Exp723 Distant-Pair Within-Para Null)?",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 228",
+      "script": "src/exp727_725exp_milestone_selfecho_hoax_7of7_gate_decider.py",
+      "parents": [
+        {
+          "exp_id": "Exp720",
+          "exp_num": 720,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp721",
+          "exp_num": 721,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp723",
+          "exp_num": 723,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -33819,6 +33936,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp716",
+      "target": "Exp725",
+      "source_num": 716,
+      "target_num": 725,
+      "relation": "derived_from",
+      "note": "Cited in Exp725 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp717",
       "target": "Exp718",
       "source_num": 717,
@@ -33864,12 +33990,57 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp720",
+      "target": "Exp727",
+      "source_num": 720,
+      "target_num": 727,
+      "relation": "synthesizes",
+      "note": "Cited in Exp727 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp721",
       "target": "Exp724",
       "source_num": 721,
       "target_num": 724,
       "relation": "derived_from",
       "note": "Cited in Exp724 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp721",
+      "target": "Exp727",
+      "source_num": 721,
+      "target_num": 727,
+      "relation": "synthesizes",
+      "note": "725-Exp Milestone 8-gate decider: zero-meaning Hoax5_Regime_SelfEcho (5 regimes + 4-state seam + 1-char self-echo) passes ALL 8/8 text-only statistical gates alongside MS408_Real_CurB, establishing that only physical/diagram cross-section anchors or external cribs can falsify procedural generators",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp722",
+      "target": "Exp726",
+      "source_num": 722,
+      "target_num": 726,
+      "relation": "derived_from",
+      "note": "Strict stem-length-matched control proves 24 Pharma bridge W_last lock strengthens on longer stems (len==3 OR=4.26 p=7.2e-11, edy/ey OR=0.00 p=3.6e-16; len>=4 OR=5.72 p=2.4e-6; MH OR=2.30), refuting short-stem artifact",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp723",
+      "target": "Exp725",
+      "source_num": 723,
+      "target_num": 725,
+      "relation": "derived_from",
+      "note": "Within-line orthographic stem echo is line-wide in BOTH Currier B (Lag-2+ z=+9.96, Lag-1 z=+5.61, ExactRep z=+6.03) and Currier A (Lag-2+ z=+5.13, ExactRep z=+7.59), opposite to Latin Apicius/Macer (Lag-2+ NULL, ExactRep z=-3.27..-6.25)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp723",
+      "target": "Exp727",
+      "source_num": 723,
+      "target_num": 727,
+      "relation": "synthesizes",
+      "note": "Cited in Exp727 docstring",
       "evidence_source": "docstring"
     }
   ]

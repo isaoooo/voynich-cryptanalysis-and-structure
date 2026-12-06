@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 228 (725-Experiment Milestone): Line-Wide Ortho Echo (Exp725), Length-Matched Bridge W_last Lock (Exp726) &amp; 8/8 Zero-Meaning Self-Echo Hoax Decider (Exp727)">
+  <title>Figure 228 (725-Experiment Milestone): Line-Wide Ortho Echo (Exp725), Length-Matched Bridge W_last Lock (Exp726) &amp; 8/8 Zero-Meaning Self-Echo Hoax Decider (Exp727)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 228 (725-Exp Milestone) — Line-Wide Echo (Exp725), Length-Matched W_last (Exp726) &amp; 8/8 Self-Echo Hoax (Exp727)</text>
+  <text x="28" y="53" class="note">MS408 has line-wide ortho echo (Lag2+ z=+9.96/+5.13 vs Latin NULL); 24 bridges survive length control (OR=4.26-5.72); Hoax5 passes ALL 8/8 text-only gates!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp725: Within-Line Ortho Echo (Lag-2+ &amp; Exact Repeat z)</text>
+  <text x="128.0" y="120" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">MS408 CurB Lag2+</text>
+  <rect x="136.0" y="111" width="109.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="250.6" y="120" class="val" style="font-size:6.9px">z=+9.96 | Lag1 +5.61 | Rep +6.03</text>
+  <text x="128.0" y="148" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">MS408 CurA Lag2+</text>
+  <rect x="136.0" y="139" width="56.4" height="10" rx="2" fill="#059669"/>
+  <text x="197.4" y="148" class="val" style="font-size:6.9px">z=+5.13 | Lag1 +2.57 | Rep +7.59</text>
+  <text x="128.0" y="176" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Latin Apicius</text>
+  <rect x="136.0" y="167" width="15.6" height="10" rx="2" fill="#94a3b8"/>
+  <text x="156.6" y="176" class="val" style="font-size:6.9px">Lag2+ z=+1.42 (NULL) | Rep -3.27</text>
+  <text x="128.0" y="204" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Latin Macer</text>
+  <rect x="136.0" y="195" width="8.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="149.0" y="204" class="val" style="font-size:6.9px">Lag2+ z=+0.08 (NULL) | Rep -6.25</text>
+  <text x="40" y="252" class="axis" style="font-size:7.1px;fill:#2563eb">Line-wide echo + exact repeat (z=+6..+7.6) in A &amp; B vs Latin anti-repetition (-3..-6).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp726: Strict Length-Matched 24-Bridge W_last Lock</text>
+  <text x="128.0" y="334" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">len == 2 (10)</text>
+  <rect x="136.0" y="325" width="25.2" height="10" rx="2" fill="#d97706"/>
+  <text x="166.2" y="334" class="val" style="font-size:6.9px">W_last 23.6% vs 18.1% (OR=1.40, p=0.058)</text>
+  <text x="128.0" y="366" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">len == 3 (10)</text>
+  <rect x="136.0" y="357" width="76.7" height="10" rx="2" fill="#059669"/>
+  <text x="217.7" y="366" class="val" style="font-size:6.9px">W_last 36.7% vs 12.0% (OR=4.26, p=7.2e-11)</text>
+  <text x="128.0" y="398" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">len &gt;= 4 (4)</text>
+  <rect x="136.0" y="389" width="103.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="244.0" y="398" class="val" style="font-size:6.9px">W_last 33.3% vs 8.0% (OR=5.72, p=2.4e-6)</text>
+  <text x="40" y="446" class="axis" style="font-size:7.1px;fill:#059669">MH common OR: W_last=2.30, edy/ey=0.24 (NOT a short-stem artifact!).</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp727 (725-Exp): Zero-Meaning Self-Echo Hoax (8 Gates)</text>
+  <text x="602.0" y="136" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">MS408 Real CurB</text>
+  <rect x="610.0" y="126" width="115.0" height="13" rx="2" fill="#2563eb"/>
+  <text x="730.0" y="136" class="val" style="font-size:7.0px">8/8 | Fano=1.19 WPara=+5.25 Dist=-0.43</text>
+  <text x="602.0" y="190" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Hoax5 SelfEcho</text>
+  <rect x="610.0" y="180" width="115.0" height="13" rx="2" fill="#dc2626"/>
+  <text x="730.0" y="190" class="val" style="font-size:7.0px">8/8 | Fano=1.23 WPara=+3.03 Dist=-3.18</text>
+  <line x1="480" y1="252" x2="882" y2="252" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="276" class="subtitle" style="font-size:9px">725-Experiment Milestone Epistemic Boundary:</text>
+  <text x="482" y="300" class="axis" style="font-size:7.2px;fill:#dc2626">• DECISIVE: Hoax5 (5 Regimes + 4-State Seam + 1-Char Self-Echo)</text>
+  <text x="482" y="318" class="axis" style="font-size:7.2px;fill:#dc2626">  passes ALL 8/8 text-only statistical gates simultaneously!</text>
+  <text x="482" y="344" class="axis" style="font-size:7.2px;fill:#1e293b">• StInt=-0.025, AfInt=+0.102, Wrap=0.3%, sdL1=+30.1, sdL2=-0.8,</text>
+  <text x="482" y="362" class="axis" style="font-size:7.2px;fill:#1e293b">  Fano=1.23, WParaZ=+3.03, DistantZ=-3.18 (zero meaning!).</text>
+  <text x="482" y="392" class="axis" style="font-size:7.2px;fill:#059669">• IMPLICATION: Text-only stats CANNOT refute a procedural hoax;</text>
+  <text x="482" y="410" class="axis" style="font-size:7.2px;fill:#059669">  only diagram-anchored cross-section locks (Exp720/722/726, Zodiac</text>
+  <text x="482" y="428" class="axis" style="font-size:7.2px;fill:#059669">  solstice, 6-class label grammar) or external cribs can decide.</text>
+  <text x="482" y="452" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 727 experiments.</text>
+  <text x="28" y="498" class="note">v15.108.0 (725-Exp Milestone, Exp725-727): Line-wide ortho echo in A &amp; B; 24-bridge W_last survives length control (OR=4.26-5.72); Hoax5 passes 8/8 text gates!</text>
+</svg>

@@ -1,0 +1,60 @@
+{
+  "experiment": "Exp726_Length_Matched_Control_of_24_Pharma_Bridge_Wlast_Lock",
+  "strata": {
+    "len_eq_2": {
+      "n_bridge_stems": 10,
+      "n_bridge_occ": 271,
+      "n_ctrl_stems": 48,
+      "n_ctrl_occ": 674,
+      "bridge_wlast_pct": 23.62,
+      "ctrl_wlast_pct": 18.1,
+      "wlast_or": 1.399,
+      "wlast_p": 0.05772702501177267,
+      "bridge_edy_pct": 1.11,
+      "ctrl_edy_pct": 6.97,
+      "edy_or": 0.149,
+      "edy_p": 7.769516376456779e-05
+    },
+    "len_eq_3": {
+      "n_bridge_stems": 10,
+      "n_bridge_occ": 120,
+      "n_ctrl_stems": 100,
+      "n_ctrl_occ": 1154,
+      "bridge_wlast_pct": 36.67,
+      "ctrl_wlast_pct": 11.96,
+      "wlast_or": 4.262,
+      "wlast_p": 7.169864871250987e-11,
+      "bridge_edy_pct": 0.0,
+      "ctrl_edy_pct": 27.12,
+      "edy_or": 0.0,
+      "edy_p": 3.57740648556926e-16
+    },
+    "len_ge_4": {
+      "n_bridge_stems": 4,
+      "n_bridge_occ": 45,
+      "n_ctrl_stems": 117,
+      "n_ctrl_occ": 1381,
+      "bridge_wlast_pct": 33.33,
+      "ctrl_wlast_pct": 8.04,
+      "wlast_or": 5.721,
+      "wlast_p": 2.420228352389673e-06,
+      "bridge_edy_pct": 35.56,
+      "ctrl_edy_pct": 32.01,
+      "edy_or": 1.172,
+      "edy_p": 0.6282352290171
+    }
+  },
+  "mh_common_or_wlast": 2.302,
+  "mh_common_or_edy_ey": 0.242,
+  "summary": {
+    "mh_wlast_or": 2.302,
+    "mh_edy_ey_or": 0.242,
+    "len2_wlast_or": 1.399,
+    "len2_wlast_p": 0.05772702501177267,
+    "len3_wlast_or": 4.262,
+    "len3_wlast_p": 7.169864871250987e-11,
+    "len4_wlast_or": 5.721,
+    "len4_wlast_p": 2.420228352389673e-06
+  },
+  "historical_plaintext_words_claimed": 0
+}

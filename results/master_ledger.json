@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 724,
+  "n_experiments_indexed": 727,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_WithinLine_Orthographic_Stem_Echo_Spatial_Anatomy",
-      "title_ja": "疑問1：【堅実1・`Exp723` で判明した段落内同一行の綴り反響（`Lev<=2`）は「隣接語コピー」か「行内全域の反響」か？・W1/W2】`Exp723` でB方言の段落内同一行ペア（`z=+4.81`）が綴り類似（`Lev<=2`）を除くと完全にゼロ（`z=-0.41, p=0.65`）へ崩壊した。この綴り反響が隣接語（距離1）に集中するのか、同じ行の離れた位置（距離2+）にも広がるのかをA/B両方言で検証する。（W1/W2）",
-      "why_new_ja": "自己引用（直前の語を少し変えて書く）による機械的反響か、行全体の語彙共有かを切り分けられる。"
+      "id": "Q1_Universal_LengthMatched_Wlast_Lock_Across_All_6_Diagram_Labels",
+      "title_ja": "疑問1：【堅実1・`Exp726` の語長統制済み行末名詞ロック（`OR=4.26〜5.72`）は薬学 `@Lf` だけか、全6種の図版ラベル共通の本文アンカーか？・W3/W4】`Exp727` でテキスト統計関門が `8/8` 飽和したため、物理図版ラベル（`@Lf/@Lc/@Ln/@Lt/@Lz/@Ls`）の語幹が本文中で語長を揃えても行末・非述語スロットに固定されるかを全6種で検証する。（W3/W4）",
+      "why_new_ja": "図版ラベルと本文の文法スロットが全章で連動しているなら、無意味な手続き生成では説明できない物理アンカーがさらに広がる。"
     },
     {
-      "id": "Q2_Length_Matched_Control_of_24_Pharma_Bridge_Wlast_Lock",
-      "title_ja": "疑問2：【堅実2・薬学24橋渡し語幹の行末集中（`W_last OR=3.00`）は「2文字の短語幹だから」という語長交絡か？・W3/W4】`Exp722` で24語幹が行末へ3倍集中したが、上位に `ls/ld/an/tc/pc` のような2文字語幹が多い。語長を厳密に揃えた対照（`len==2` 同士、`len>=3` 同士）でも行末集中と `-edy/-ey` 回避が残るか検証する。（W3/W4）",
-      "why_new_ja": "音韻・語長による見かけの行末偏りか、真に薬学ラベル固有の名詞スロットかを確定できる。"
+      "id": "Q2_CrossLine_Reset_of_Orthographic_Stem_Echo",
+      "title_ja": "疑問2：【堅実2・`Exp725` の行内全域の綴り反響（`Lag-2+ z=+9.96/+5.13`）は改行をまたぐとリセットされるか？・W1/W2】同じ行の中では離れた語でも綴りが反響するが、次の行（`Line i -> Line i+1`）へ移った瞬間に消えるのか、それとも段落内で次行にも漏れるのかを検証する。（W1/W2）",
+      "why_new_ja": "改行で完全にリセットされるなら「1行単位の自己引用／生成ユニット」、次行に漏れるなら「書記の短期視覚コピー」とメカニズムを切り分けられる。"
     },
     {
-      "id": "Q3_725Exp_Milestone_SelfEcho_Hoax_7of7_vs_CrossSection_Anchor_Test",
-      "title_ja": "疑問3：【本丸・725実験節目 — 段落内ペアが綴り反響だけだった今、「綴り反響つき無意味偽書（`Regime + SelfEcho + StatefulSeam`）」は全7関門を7/7突破できるか？・W1/W3】`Exp723` で意味的同一行ペアが否定されたため、無意味な綴り反響（`Lev<=2`）を1つ足した手続き生成モデルが `Exp721` の全7関門（7/7）を完全突破できるか、そして「物理図版ラベルとの章横断アンカー（`Exp720/722`）」だけが偽書と実物を分ける最終防壁になるかを検証する。（W1/W3）",
-      "why_new_ja": "統計的特徴のすべてを無意味手続き生成が再現できるなら、解読・真偽判定の軸足を100%物理・外部アンカーへ移す確定的根拠になる。"
+      "id": "Q3_730Exp_Milestone_5_Physical_Diagram_Locks_Hoax_Killer_Audit",
+      "title_ja": "疑問3：【本丸・730実験節目 — テキスト統計だけでは偽書を排除できない今、5大「物理図版×テキスト連動アンカー」を厳格統制で一斉監査し、無意味生成との決着点を探る・W3/W4】6種ラベル接尾辞行列・黄道12ヶ月至点反転・薬学植物vs容器の本文移行と語長統制行末ロック・浴場管 `-al` 3.74倍・薬草A `w0 S:ol` 緑葉相関の5大物理アンカーを単一書記・同一ページ統制で同時監査し、偽書仮説が越えられない最小情報量を定量化する。（W3/W4）",
+      "why_new_ja": "テキスト統計が `8/8` 飽和した後の、真偽・起源を決める唯一の主戦場（物理図版アンカー）の総決算になる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -20760,6 +20760,81 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp724_24_Bridge_Hubs_vs_Medieval_Latin_Materia_Medica_Structure",
       "headline": "Exp724 (Core Bet): 24 Pharma @Lf Bridge Hubs vs Authentic Medieval Latin Materia Medica =======================================================================================",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 725,
+      "exp_id": "Exp725",
+      "script": "src/exp725_within_line_orthographic_echo_lag1_vs_lag2plus_audit.py",
+      "result_json": "results/exp725_within_line_orthographic_echo_lag1_vs_lag2plus_audit.json",
+      "figure": "Fig. 228",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp725_Within_Line_Orthographic_Echo_Lag1_vs_Lag2Plus",
+      "headline": "Exp725 (Solid 1): Within-Line Orthographic Stem Echo — Adjacent Lag-1 vs Non-Adjacent Lag-2+ ============================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp725_curB_lag2plus_ortho_echo_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0123,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp725_curA_lag2plus_ortho_echo_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0123,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 726,
+      "exp_id": "Exp726",
+      "script": "src/exp726_length_matched_control_of_24_pharma_bridge_wlast_lock.py",
+      "result_json": "results/exp726_length_matched_control_of_24_pharma_bridge_wlast_lock.json",
+      "figure": "Fig. 228",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp726_Length_Matched_Control_of_24_Pharma_Bridge_Wlast_Lock",
+      "headline": "Exp726 (Solid 2): Strict Stem-Length-Matched Control of the 24 Pharma Bridge W_last Lock ========================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp726_len3_24bridge_wlast_fisher",
+          "role": "positive_claim",
+          "raw_p": 7.169864871250987e-11,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp726_len4_24bridge_wlast_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.420228352389673e-06,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 727,
+      "exp_id": "Exp727",
+      "script": "src/exp727_725exp_milestone_selfecho_hoax_7of7_gate_decider.py",
+      "result_json": "results/exp727_725exp_milestone_selfecho_hoax_7of7_gate_decider.json",
+      "figure": "Fig. 228",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp727_725Exp_Milestone_SelfEcho_Hoax_8Gate_Decider",
+      "headline": "Exp727 (Core Bet — 725-Experiment Milestone): Can a Zero-Meaning Self-Echo Procedural Hoax Pass ALL 8/8 Statistical Gates (Exp721 7 Gates + Exp723 Distant-Pair Within-Para Null)?",
       "fdr_tests": []
     }
   ]

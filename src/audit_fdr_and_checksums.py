@@ -673,6 +673,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r722 = load("exp722_24_pharma_bridge_hubs_position_and_affix_grammar.json")
     r723 = load("exp723_currierB_sameline_pairs_orthographic_echo_vs_lexical_audit.json")
     r724 = load("exp724_24_bridge_hubs_vs_medieval_latin_materia_medica_structure.json")
+    r725 = load("exp725_within_line_orthographic_echo_lag1_vs_lag2plus_audit.json")
+    r726 = load("exp726_length_matched_control_of_24_pharma_bridge_wlast_lock.json")
+    r727 = load("exp727_725exp_milestone_selfecho_hoax_7of7_gate_decider.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1957,6 +1960,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp722_24bridge_repel_edy_ey_fisher", "positive_claim", float(r722["summary"]["all_edy_ey_p"])),
         ("exp723_curB_distant_pairs_oe_spearman", "positive_claim", float(r723["summary"]["distant_oe_p"])),
         ("exp723_curB_within_para_distant_null", "null_control", float(r723["summary"]["distant_within_para_p"])),
+        ("exp725_curB_lag2plus_ortho_echo_perm", "positive_claim", float(r725["summary"]["curB_lag2plus_p"])),
+        ("exp725_curA_lag2plus_ortho_echo_perm", "positive_claim", float(r725["results"]["Currier_A"]["lag2plus_nonadj_nonident"]["perm_p"])),
+        ("exp726_len3_24bridge_wlast_fisher", "positive_claim", float(r726["summary"]["len3_wlast_p"])),
+        ("exp726_len4_24bridge_wlast_fisher", "positive_claim", float(r726["summary"]["len4_wlast_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
