@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 191: Allomorph-Collapse Antisymmetry Test (Exp614), Within-Paragraph Continuing -m Next-Line W0/W1 Separation (Exp615), and 3D Latin Apicius/Celsus Homophonic-Split Convergence Showdown (Exp616)">
+  <title>Figure 191: Allomorph-Collapse Antisymmetry Test (Exp614), Within-Paragraph Continuing -m Next-Line W0/W1 Separation (Exp615), and 3D Latin Apicius/Celsus Homophonic-Split Convergence Showdown (Exp616)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 191 — Allomorph-Collapse Test (Exp614), Continuing -m W0/W1 Switch (Exp615) &amp; 3D Split Showdown (Exp616)</text>
+  <text x="28" y="53" class="note">Exp614 proves 34-36% antisymmetry survives full allomorph collapse; Exp615 isolates continuing -m W0/W1 switch; Exp616 shows Raw Apicius #1 (0.916) beats homophonic splits.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Progressive Allomorph Collapse on Currier-B (Exp614)</text>
+  <text x="132" y="116" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L0 Raw Currier-B</text>
+  <rect x="138" y="107" width="75.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="218.7" y="116" class="val" style="font-size:5.7px;fill:#dc2626">36.2% (rS=+0.74 &gt; rA=+0.60)</text>
+  <text x="132" y="141" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L1 Collapse ee-&gt;e</text>
+  <rect x="138" y="132" width="71.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="214.0" y="141" class="val" style="font-size:5.7px;fill:#dc2626">34.0% (rS=+0.79 &gt; rA=+0.60)</text>
+  <text x="132" y="166" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L2 ee+ii+ch/sh</text>
+  <rect x="138" y="157" width="75.5" height="8" rx="2" fill="#d97706"/>
+  <text x="218.5" y="166" class="val" style="font-size:5.7px;fill:#d97706">36.1% (rS=+0.73 &gt; rA=+0.64)</text>
+  <text x="132" y="191" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L3 +ar/al+or/ol</text>
+  <rect x="138" y="182" width="70.9" height="8" rx="2" fill="#dc2626"/>
+  <text x="213.9" y="191" class="val" style="font-size:5.7px;fill:#dc2626">33.9% (vs Rand 39.1%, p=0.96)</text>
+  <text x="132" y="216" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">L4 Peeled Stems</text>
+  <rect x="138" y="207" width="73.2" height="8" rx="2" fill="#7c3aed"/>
+  <text x="216.2" y="216" class="val" style="font-size:5.7px;fill:#7c3aed">35.0% (rS=+0.60 &gt; rA=+0.40)</text>
+  <text x="40" y="252" class="val" style="font-size:5.9px;fill:#dc2626">FALSIFIES allomorph artifact: low antisymmetry (34-36%) is intrinsic to core syntax!</text>
+  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Strictly Within-Paragraph Continuing -m Switch (Exp615)</text>
+  <text x="132" y="324" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">W0 P:qo (all cont)</text>
+  <rect x="138" y="315" width="26.4" height="8" rx="2" fill="#dc2626"/>
+  <text x="169.4" y="324" class="val" style="font-size:5.6px;fill:#dc2626">7.5% vs 16.4% (OR=0.42, p=3.3e-6)</text>
+  <text x="132" y="349" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">W0 P:qo (len 8-12)</text>
+  <rect x="138" y="340" width="26.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="169.7" y="349" class="val" style="font-size:5.6px;fill:#dc2626">7.6% vs 15.8% (OR=0.44, p=1.2e-4)</text>
+  <text x="132" y="374" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">W0 S:in (all cont)</text>
+  <rect x="138" y="365" width="88.8" height="8" rx="2" fill="#2563eb"/>
+  <text x="231.8" y="374" class="val" style="font-size:5.6px;fill:#2563eb">25.4% vs 19.1% (OR=1.44, p=0.0080)</text>
+  <text x="132" y="399" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">W1 S:edy (all cont)</text>
+  <rect x="138" y="390" width="32.5" height="8" rx="2" fill="#d97706"/>
+  <text x="175.6" y="399" class="val" style="font-size:5.6px;fill:#d97706">9.3% vs 15.8% (OR=0.55, p=7.7e-4)</text>
+  <text x="132" y="424" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">W1 S:edy (len 8-12)</text>
+  <rect x="138" y="415" width="30.0" height="8" rx="2" fill="#d97706"/>
+  <text x="173.0" y="424" class="val" style="font-size:5.6px;fill:#d97706">8.6% vs 15.0% (OR=0.53, p=0.0024)</text>
+  <text x="40" y="460" class="val" style="font-size:5.9px;fill:#059669">100% within-paragraph &amp; length-matched! Cross-para Line0 is NULL (p=0.39).</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 3D Convergence: Raw vs Split Apicius &amp; Celsus (Exp616)</text>
+  <text x="588" y="120" text-anchor="end" class="axis" style="font-size:5.8px;fill:#059669">Apicius Raw (k=0) #1</text>
+  <rect x="594" y="111" width="35.1" height="8" rx="1.5" fill="#059669"/>
+  <text x="634.1" y="120" class="axis" style="font-size:5.5px;fill:#334155">d3D=0.92 | A=43.8% rS=+0.61</text>
+  <text x="588" y="150" text-anchor="end" class="axis" style="font-size:5.8px;fill:#2563eb">Apicius Sticky k=10</text>
+  <rect x="594" y="141" width="65.5" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="664.5" y="150" class="axis" style="font-size:5.5px;fill:#334155">d3D=1.71 | A=42.4% rS=+0.48</text>
+  <text x="588" y="180" text-anchor="end" class="axis" style="font-size:5.8px;fill:#d97706">Apicius Random k=10</text>
+  <rect x="594" y="171" width="84.5" height="8" rx="1.5" fill="#d97706"/>
+  <text x="683.5" y="180" class="axis" style="font-size:5.5px;fill:#334155">d3D=2.20 | A=45.2% rS=+0.38</text>
+  <text x="588" y="210" text-anchor="end" class="axis" style="font-size:5.8px;fill:#dc2626">Apicius Random k=15</text>
+  <rect x="594" y="201" width="111.1" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="710.1" y="210" class="axis" style="font-size:5.5px;fill:#334155">d3D=2.90 | A=51.6% rS=+0.29</text>
+  <text x="588" y="240" text-anchor="end" class="axis" style="font-size:5.8px;fill:#64748b">Celsus Raw (k=0)</text>
+  <rect x="594" y="231" width="61.2" height="8" rx="1.5" fill="#64748b"/>
+  <text x="660.2" y="240" class="axis" style="font-size:5.5px;fill:#334155">d3D=1.60 | A=53.7% rS=+0.63</text>
+  <text x="588" y="270" text-anchor="end" class="axis" style="font-size:5.8px;fill:#059669">Celsus Sticky k=5 #2</text>
+  <rect x="594" y="261" width="40.7" height="8" rx="1.5" fill="#059669"/>
+  <text x="639.7" y="270" class="axis" style="font-size:5.5px;fill:#334155">d3D=1.06 | A=47.9% rS=+0.61</text>
+  <text x="588" y="300" text-anchor="end" class="axis" style="font-size:5.8px;fill:#2563eb">Celsus Random k=5 #3</text>
+  <rect x="594" y="291" width="43.3" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="642.3" y="300" class="axis" style="font-size:5.5px;fill:#334155">d3D=1.13 | A=47.5% rS=+0.59</text>
+  <text x="588" y="330" text-anchor="end" class="axis" style="font-size:5.8px;fill:#d97706">Celsus Sticky k=10</text>
+  <rect x="594" y="321" width="70.7" height="8" rx="1.5" fill="#d97706"/>
+  <text x="669.7" y="330" class="axis" style="font-size:5.5px;fill:#334155">d3D=1.84 | A=49.3% rS=+0.45</text>
+  <text x="588" y="360" text-anchor="end" class="axis" style="font-size:5.8px;fill:#dc2626">Celsus Random k=15</text>
+  <rect x="594" y="351" width="90.7" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="689.7" y="360" class="axis" style="font-size:5.5px;fill:#334155">d3D=2.37 | A=52.7% rS=+0.37</text>
+  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="414" class="val" style="font-size:6.0px;fill:#059669">Raw Apicius (#1, d=0.916) beats ALL split models; splitting Apicius degrades rS/rA!</text>
+  <text x="482" y="432" class="val" style="font-size:6.0px;fill:#2563eb">Celsus Sticky k=5 improves (1.60-&gt;1.06) yet stalls at A=47.9% vs MS 408 38.2%.</text>
+  <text x="482" y="450" class="axis" style="font-size:5.8px;fill:#64748b">Together with Exp614: MS 408 low-A is order-flexible recipe/list syntax, not homophony.</text>
+  <text x="28" y="498" class="note">v15.71.0 (Exp614-616): Allomorph collapse keeps A=34-36%; continuing -m switches next W0 &amp; W1 (len-matched p=1.2e-4/2.4e-3); Raw Apicius #1 (0.916) beats homophonic splits.</text>
+</svg>

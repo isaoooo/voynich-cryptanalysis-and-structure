@@ -1,0 +1,178 @@
+{
+  "experiment": "Exp615: Strict Separation of Within-Paragraph Continuing `-m` vs Cross-Paragraph `-m` on Next-Line `W_0` & `W_1`",
+  "within_paragraph_continuing_all": {
+    "n_pairs": 1959,
+    "W0_P_qo": {
+      "n_after_m": 398,
+      "n_after_non_m": 1561,
+      "pct_after_m": 7.54,
+      "pct_after_non_m": 16.4,
+      "fisher_or": 0.416,
+      "fisher_p": 3.321e-06
+    },
+    "W0_S_in": {
+      "n_after_m": 398,
+      "n_after_non_m": 1561,
+      "pct_after_m": 25.38,
+      "pct_after_non_m": 19.15,
+      "fisher_or": 1.435,
+      "fisher_p": 0.008013
+    },
+    "W1_S_edy": {
+      "n_after_m": 398,
+      "n_after_non_m": 1561,
+      "pct_after_m": 9.3,
+      "pct_after_non_m": 15.82,
+      "fisher_or": 0.545,
+      "fisher_p": 0.000774
+    },
+    "W1_P_qo": {
+      "n_after_m": 398,
+      "n_after_non_m": 1561,
+      "pct_after_m": 16.33,
+      "pct_after_non_m": 17.17,
+      "fisher_or": 0.942,
+      "fisher_p": 0.7649
+    }
+  },
+  "within_paragraph_continuing_len8_to_12": {
+    "n_pairs": 1528,
+    "W0_P_qo": {
+      "n_after_m": 315,
+      "n_after_non_m": 1213,
+      "pct_after_m": 7.62,
+      "pct_after_non_m": 15.83,
+      "fisher_or": 0.439,
+      "fisher_p": 0.0001236
+    },
+    "W0_S_in": {
+      "n_after_m": 315,
+      "n_after_non_m": 1213,
+      "pct_after_m": 26.35,
+      "pct_after_non_m": 20.2,
+      "fisher_or": 1.414,
+      "fisher_p": 0.02076
+    },
+    "W1_S_edy": {
+      "n_after_m": 315,
+      "n_after_non_m": 1213,
+      "pct_after_m": 8.57,
+      "pct_after_non_m": 15.0,
+      "fisher_or": 0.531,
+      "fisher_p": 0.002366
+    },
+    "W1_P_qo": {
+      "n_after_m": 315,
+      "n_after_non_m": 1213,
+      "pct_after_m": 16.83,
+      "pct_after_non_m": 16.74,
+      "fisher_or": 1.006,
+      "fisher_p": 1.0
+    }
+  },
+  "within_paragraph_continuing_odd_folios": {
+    "n_pairs": 992,
+    "W0_P_qo": {
+      "n_after_m": 190,
+      "n_after_non_m": 802,
+      "pct_after_m": 8.95,
+      "pct_after_non_m": 15.59,
+      "fisher_or": 0.532,
+      "fisher_p": 0.02072
+    },
+    "W0_S_in": {
+      "n_after_m": 190,
+      "n_after_non_m": 802,
+      "pct_after_m": 25.79,
+      "pct_after_non_m": 19.45,
+      "fisher_or": 1.439,
+      "fisher_p": 0.05832
+    },
+    "W1_S_edy": {
+      "n_after_m": 190,
+      "n_after_non_m": 802,
+      "pct_after_m": 12.11,
+      "pct_after_non_m": 14.96,
+      "fisher_or": 0.783,
+      "fisher_p": 0.3587
+    },
+    "W1_P_qo": {
+      "n_after_m": 190,
+      "n_after_non_m": 802,
+      "pct_after_m": 16.32,
+      "pct_after_non_m": 15.84,
+      "fisher_or": 1.036,
+      "fisher_p": 0.9122
+    }
+  },
+  "within_paragraph_continuing_even_folios": {
+    "n_pairs": 967,
+    "W0_P_qo": {
+      "n_after_m": 208,
+      "n_after_non_m": 759,
+      "pct_after_m": 6.25,
+      "pct_after_non_m": 17.26,
+      "fisher_or": 0.32,
+      "fisher_p": 3.834e-05
+    },
+    "W0_S_in": {
+      "n_after_m": 208,
+      "n_after_non_m": 759,
+      "pct_after_m": 25.0,
+      "pct_after_non_m": 18.84,
+      "fisher_or": 1.436,
+      "fisher_p": 0.05174
+    },
+    "W1_S_edy": {
+      "n_after_m": 208,
+      "n_after_non_m": 759,
+      "pct_after_m": 6.73,
+      "pct_after_non_m": 16.73,
+      "fisher_or": 0.359,
+      "fisher_p": 0.0001468
+    },
+    "W1_P_qo": {
+      "n_after_m": 208,
+      "n_after_non_m": 759,
+      "pct_after_m": 16.35,
+      "pct_after_non_m": 18.58,
+      "fisher_or": 0.856,
+      "fisher_p": 0.5419
+    }
+  },
+  "cross_paragraph_boundary_new_para_Line0": {
+    "n_pairs": 398,
+    "W0_P_qo": {
+      "n_after_m": 33,
+      "n_after_non_m": 365,
+      "pct_after_m": 0.0,
+      "pct_after_non_m": 5.21,
+      "fisher_or": 0.0,
+      "fisher_p": 0.3874
+    },
+    "W0_S_in": {
+      "n_after_m": 33,
+      "n_after_non_m": 365,
+      "pct_after_m": 6.06,
+      "pct_after_non_m": 13.15,
+      "fisher_or": 0.426,
+      "fisher_p": 0.407
+    },
+    "W1_S_edy": {
+      "n_after_m": 33,
+      "n_after_non_m": 365,
+      "pct_after_m": 3.03,
+      "pct_after_non_m": 15.07,
+      "fisher_or": 0.176,
+      "fisher_p": 0.06553
+    },
+    "W1_P_qo": {
+      "n_after_m": 33,
+      "n_after_non_m": 365,
+      "pct_after_m": 6.06,
+      "pct_after_non_m": 16.16,
+      "fisher_or": 0.335,
+      "fisher_p": 0.2026
+    }
+  }
+}

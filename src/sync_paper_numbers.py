@@ -491,6 +491,9 @@ def sync_paper_numbers() -> Path:
     r611 = load("exp611_ms408_low_antisymmetry_36pct_root_cause_dissection.json")
     r612 = load("exp612_qo_post_context_and_line_final_m_clause_boundary_anatomy.json")
     r613 = load("exp613_external_12corpora_genre_and_cipher_antisymmetry_showdown.json")
+    r614 = load("exp614_allomorph_collapse_antisymmetry_recovery_test.json")
+    r615 = load("exp615_continuing_vs_parafinal_m_nextline_w0_w1_separation.json")
+    r616 = load("exp616_external_apicius_celsus_homophonic_split_3d_convergence_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1149,6 +1152,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixOneOneCelsBootZ}}{{{r611['token_matched_200x_bootstrap_vs_ms408']['Latin_Celsus']['ms408_z_vs_corpus']:+.2f}}}",
         f"\\newcommand{{\\ExpSixOneTwoPostMWOneEdyOr}}{{{r612['line_final_m_anatomy']['next_line_W1_after_m'][-1]['fisher_or']:.2f}}}",
         f"\\newcommand{{\\ExpSixOneThreeApicDist}}{{{r613['closest_external_ranking'][0]['dist_to_ms408_2d']:.3f}}}",
+        f"\\newcommand{{\\ExpSixOneFourLThreeAntiPct}}{{{r614['collapse_levels']['L3_Collapse_L2_plus_aral_orol']['antisym_var_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSixOneFiveContWOneEdyOr}}{{{r615['within_paragraph_continuing_len8_to_12']['W1_S_edy']['fisher_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixOneSixApicRawThreeD}}{{{r616['top5_closest_to_ms408_3d'][0]['dist_3d_to_ms408']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

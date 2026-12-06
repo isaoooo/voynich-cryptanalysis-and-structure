@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 613,
+  "n_experiments_indexed": 616,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Symmetric_Variant_Pairs_ar_al_qokeedy_qokedy_Synonym_vs_Register",
-      "title_ja": "疑問1：Exp611でMS 408 Currier-Bの低反対称性（`36.2%`、ラテン語Celsus比 `-7.26 SD`）を支える主因として **`ar<->al` (`S=+1.95, A=+0.11`)・`qokeedy<->qokedy` (`S=+1.73, A=+0.02`)・`qokeedy<->qokeey` (`S=+1.40`) といった超対称な双方向共起ペア** が浮上した。これら `S` 上位ペアを1語に縮約（異形態統合）すると反対称比率は自然言語並み（`50–60%`）に跳ね上がるのか、それとも語順そのものが対称的なのか？（W4）",
-      "why_new_ja": "もし `qokeedy/qokedy` や `ar/al` のような近接異形態ペアの双方向共起が `S` を膨らませているだけなら、形態縮約後に自然言語の `50–60%` 有向フローが姿を現す可能性がある（逆に縮約しても `36–40%` のままなら真の非線形・並列列挙構造が確定する）。"
+      "id": "Q1_Intrinsic_Low_Antisymmetry_34to36pct_Bidirectional_Cluster_Syntax",
+      "title_ja": "疑問1：Exp614とExp616の両面検証により、MS 408 Currier-Bの低反対称性（`34%–36%`）・高対称共起（`r_S=+0.74 > r_A=+0.60`）は **異形態縮約でも消えず（`33.9%`）、ラテン語への同音分割でも再現できない（`Apicius Raw #1`）** ことが確定した。では MS 408 の上位語が作る対称共起ネットワーク `S` は **いくつの語彙モジュール（共起コミュニティ）に分かれ、それが Balneo・Q20・Herbal-B 間で不変な文法クラスなのか、それともセクション固有のトピック束なのか**？（W4）",
+      "why_new_ja": "対称行列 `S` のコミュニティ構造がセクション横断（文法クラス）かセクション固有（トピック束）かを奇偶・セクション横断で分離すれば、なぜ `S` が `64%` を占めるのかの最終機構が特定できる。"
     },
     {
-      "id": "Q2_Post_m_NextLine_W0_W1_Frame_Reset_vs_Paragraph_Boundary",
-      "title_ja": "疑問2：Exp612で行末 `-m` が次行の `W_0`（`qo-` 半減・`S:in` 急増 `p=0.0066`）だけでなく **次行の2語目 `W_1`（`-edy` 半減 `8.8% vs 15.7%, p=1.4e-4`）** まで書き換えていることが判明した。これは「段落最終行の `-m` による次段落1行目（Line 0）効果」なのか、それとも **段落内部の継続行末 `-m`（Exp542/548）でも `W_0/W_1` が丸ごと切り替わる真の節境界** なのか？（W4）",
-      "why_new_ja": "段落末 `-m`（次行が新段落の1行目）と段落内の途中行末 `-m` を厳密分離すれば、`W_0/W_1` の書き換えが段落切替の副産物か、段落内部の純粋な節境界シグナルかを一発で決着できる。"
+      "id": "Q2_Continuing_m_2Word_CrossLine_Reset_Does_It_Extend_to_W2_and_Scribe_Universality",
+      "title_ja": "疑問2：Exp615で、段落内部の継続行末 `-m`（行長8–12統制でも成立）が **次行の `W_0`（`P:qo` 半減 `p=1.2e-4`, `S:in` 増 `p=0.021`）だけでなく `W_1`（`S:edy` 半減 `p=0.0024`）まで書き換える** ことが確定した。この改行跨ぎの枠組み切替は **次行の `W_2` や行全体まで波及するのか、また Scribe 2（Balneo）と Scribe 3（Q20）の両方で同じ強さで起きているのか**？（W4）",
+      "why_new_ja": "段落内部の改行を跨いで `W_0, W_1`（あるいは行全体）の文法モードを切り替える `-m` の到達距離と書記普遍性を測れば、物理行境界を越える談話単位（節・手順ステップ）の正確な長さが測れる。"
     },
     {
-      "id": "Q3_External_Apicius_and_Homophonic_Split_2D_Convergence_Showdown",
-      "title_ja": "疑問3：【外部勝負手枠】Exp613で全12外部コーパス中 **1位 `Latin Apicius` レシピ集（`dist=0.704, A=43.8%, r_S=+0.61 > r_A=+0.47`）** が唯一の `r_S > r_A` 自然言語となり、`Greshko Naibbe` 換字も低反対称（`39.5%`）に接近した（一方 `Timm-Schinner` は有向フロー `r_A=+0.11, p=0.26` で完全脱落）。では **Apicius レシピ集に「1語→2異形態」の軽度同音分割をかけた対照群** と **MS 408 の異形態縮約版** を直接対決させると、両者はどこまで収束するのか？（W3）",
-      "why_new_ja": "「簡潔な箇条書きレシピ構造（Apicius）」と「局所的な異形態・同音分岐（Naibbe的効果）」のどちらが MS 408 の `36.2%` 反対称＆高 `S` ハブを定量的に再現するかを、実歴史コーパス上で直接検証できる。"
+      "id": "Q3_External_OrderFree_List_vs_Apicius_Slot_Permutation_Showdown",
+      "title_ja": "疑問3：【外部勝負手枠】Exp616で無加工の簡潔レシピ集『Apicius』（`A=43.8%, dist=0.916`）がすべての同音分割モデルを破り1位となった。では **『Apicius』の語順を局所窓（2〜3語単位の並列材料列挙）で入れ替えた対照群** や **中世ラテン処方集・薬草本草の「並列名詞句」区間** と MS 408 の `S/A` 構造を対決させ、どの程度の並列語順自由度が MS 408 の `36.2%` と `r_S=+0.74 > r_A=+0.60` をドンピシャ再現するかを定量検証する。（W3）",
+      "why_new_ja": "同音換字説が `Exp614/616` で退けられた以上、自然言語レシピにおける「並列成分の語順自由度（2〜3語局所置換）」が MS 408 の exact `(A=36–38%, r_S=0.69, r_A=0.59)` を再現するかを直接テストするのが最も鋭い外部対決となる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/610が示した通り、内部統計や上位15語QAPのみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・Apicius型低反対称＆`qo-/-m` 節境界（Exp608/611–613）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/610が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・継続行末 `-m` の2語節切替＆Apicius型並列構文（Exp614–616）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -17498,6 +17498,86 @@
           "survives_fdr_005": false
         }
       ]
+    },
+    {
+      "exp_num": 614,
+      "exp_id": "Exp614",
+      "script": "src/exp614_allomorph_collapse_antisymmetry_recovery_test.py",
+      "result_json": "results/exp614_allomorph_collapse_antisymmetry_recovery_test.json",
+      "figure": "Fig. 191",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Exp614: Progressive Allomorph-Collapse Antisymmetry Recovery Test on MS 408 Currier-B",
+      "headline": "Exp614: Progressive Allomorph-Collapse Antisymmetry Recovery Test on MS 408 Currier-B Does Merging Ultra-Symmetric Near-Twin Pairs (`qokeedy/qokedy`, `ar/al`, `aiin/ain`, `ch/sh`)",
+      "fdr_tests": [
+        {
+          "test_id": "exp614_L3_allomorph_collapse_S_replication_pearson",
+          "role": "positive_claim",
+          "raw_p": 1.728e-17,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp614_L3_allomorph_collapse_recovery_null_check",
+          "role": "null_result",
+          "raw_p": 0.9608,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 615,
+      "exp_id": "Exp615",
+      "script": "src/exp615_continuing_vs_parafinal_m_nextline_w0_w1_separation.py",
+      "result_json": "results/exp615_continuing_vs_parafinal_m_nextline_w0_w1_separation.json",
+      "figure": "Fig. 191",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp615: Strict Separation of Within-Paragraph Continuing `-m` vs Cross-Paragraph `-m` on Next-Line `W_0` & `W_1`",
+      "headline": "Exp615: Strict Separation of Within-Paragraph Continuing Line-Final `-m` vs Cross-Paragraph Line-Final `-m` on Next-Line `W_0` (`-qo/+in`) and `W_1` (`-edy`), with Length-Matched Control",
+      "fdr_tests": [
+        {
+          "test_id": "exp615_continuing_m_len_matched_w0_qo_drop_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0001236,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp615_continuing_m_len_matched_w1_edy_drop_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.002366,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp615_cross_para_m_w0_qo_null_check",
+          "role": "null_result",
+          "raw_p": 0.3874,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 616,
+      "exp_id": "Exp616",
+      "script": "src/exp616_external_apicius_celsus_homophonic_split_3d_convergence_showdown.py",
+      "result_json": "results/exp616_external_apicius_celsus_homophonic_split_3d_convergence_showdown.json",
+      "figure": "Fig. 191",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp616 (External Decipherment Confrontation): 3D Convergence of Latin Apicius & Celsus Under Random Homophonic vs Sticky Register-Allomorph Splitting",
+      "headline": "Exp616 (External Decipherment Confrontation / 勝負手) 3D `(Antisymmetry %, r_S, r_A)` Convergence Showdown — Authentic Latin `Apicius` Recipes &",
+      "fdr_tests": []
     }
   ]
 }

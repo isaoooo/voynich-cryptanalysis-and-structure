@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 613,
-  "n_edges": 881,
+  "n_nodes": 616,
+  "n_edges": 884,
   "status_counts": {
     "refuted": 40,
-    "supported": 484,
+    "supported": 487,
     "null": 71,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 724,
+    "derived_from": 725,
     "refutes": 15,
-    "synthesizes": 115,
-    "narrows": 27
+    "synthesizes": 116,
+    "narrows": 28
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -20483,7 +20483,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp614",
+          "exp_num": 614,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp612",
@@ -20506,7 +20512,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp615",
+          "exp_num": 615,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp613",
@@ -20526,6 +20538,81 @@
         {
           "exp_id": "Exp610",
           "exp_num": 610,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp616",
+          "exp_num": 616,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp614",
+      "exp_num": 614,
+      "title": "Exp614: Progressive Allomorph-Collapse Antisymmetry Recovery Test on MS 408 Currier-B",
+      "headline": "Exp614: Progressive Allomorph-Collapse Antisymmetry Recovery Test on MS 408 Currier-B Does Merging Ultra-Symmetric Near-Twin Pairs (`qokeedy/qokedy`, `ar/al`, `aiin/ain`, `ch/sh`)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 191",
+      "script": "src/exp614_allomorph_collapse_antisymmetry_recovery_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp611",
+          "exp_num": 611,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp615",
+      "exp_num": 615,
+      "title": "Exp615: Strict Separation of Within-Paragraph Continuing `-m` vs Cross-Paragraph `-m` on Next-Line `W_0` & `W_1`",
+      "headline": "Exp615: Strict Separation of Within-Paragraph Continuing Line-Final `-m` vs Cross-Paragraph Line-Final `-m` on Next-Line `W_0` (`-qo/+in`) and `W_1` (`-edy`), with Length-Matched Control",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 191",
+      "script": "src/exp615_continuing_vs_parafinal_m_nextline_w0_w1_separation.py",
+      "parents": [
+        {
+          "exp_id": "Exp612",
+          "exp_num": 612,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp616",
+      "exp_num": 616,
+      "title": "Exp616 (External Decipherment Confrontation): 3D Convergence of Latin Apicius & Celsus Under Random Homophonic vs Sticky Register-Allomorph Splitting",
+      "headline": "Exp616 (External Decipherment Confrontation / 勝負手) 3D `(Antisymmetry %, r_S, r_A)` Convergence Showdown — Authentic Latin `Apicius` Recipes &",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 191",
+      "script": "src/exp616_external_apicius_celsus_homophonic_split_3d_convergence_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp613",
+          "exp_num": 613,
           "relation": "synthesizes"
         }
       ],
@@ -28460,6 +28547,33 @@
       "target_num": 613,
       "relation": "synthesizes",
       "note": "12-corpus cross-genre & cipher antisymmetry showdown: Latin Apicius Recipes ranks #1 closest to MS 408 (dist=0.704, A=43.8%, only natural corpus with r_S>r_A), Greshko Naibbe hits A=39.5%, while Timm-Schinner fails A-flow (r_A=+0.11, p=0.26 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp611",
+      "target": "Exp614",
+      "source_num": 611,
+      "target_num": 614,
+      "relation": "narrows",
+      "note": "Progressive allomorph collapse (ee->e, ii->i, ch/sh, ar/al, or/ol, peeled stems) NEVER restores 50-60% antisymmetry (stays 33.9-36.2%, vs random merge 39.1%, p=0.96), proving low antisymmetry is intrinsic to core syntax",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp612",
+      "target": "Exp615",
+      "source_num": 612,
+      "target_num": 615,
+      "relation": "derived_from",
+      "note": "Strictly within-paragraph continuing -m (incl. length-matched 8..12) drives the entire next-line 2-word switch: W0 P:qo OR=0.44 (p=1.2e-4), W0 S:in OR=1.41 (p=0.021), W1 S:edy OR=0.53 (p=0.0024); cross-para Line0 is NULL (p=0.39)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp613",
+      "target": "Exp616",
+      "source_num": 613,
+      "target_num": 616,
+      "relation": "synthesizes",
+      "note": "3D convergence showdown on Latin Apicius & Celsus under Random Homophonic vs Sticky Allomorph splitting: Raw Apicius (#1, d=0.916) beats all split models; Celsus Sticky k=5 improves (1.60->1.06) yet stalls at A=47.9%",
       "evidence_source": "curated"
     }
   ]

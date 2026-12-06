@@ -562,6 +562,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r611 = load("exp611_ms408_low_antisymmetry_36pct_root_cause_dissection.json")
     r612 = load("exp612_qo_post_context_and_line_final_m_clause_boundary_anatomy.json")
     r613 = load("exp613_external_12corpora_genre_and_cipher_antisymmetry_showdown.json")
+    r614 = load("exp614_allomorph_collapse_antisymmetry_recovery_test.json")
+    r615 = load("exp615_continuing_vs_parafinal_m_nextline_w0_w1_separation.json")
+    r616 = load("exp616_external_apicius_celsus_homophonic_split_3d_convergence_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1619,6 +1622,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp613_apicius_odd_even_S_replication_pearson", "positive_claim", float(r613["all_corpora"][8]["odd_even_S_p"])),
         ("exp613_timm_schinner_A_flow_null_check", "null_result", float(r613["all_corpora"][13]["odd_even_A_p"])),
         ("exp613_shuffled_ms408_A_flow_null_check", "null_result", float(r613["all_corpora"][14]["odd_even_A_p"])),
+        ("exp614_L3_allomorph_collapse_S_replication_pearson", "positive_claim", float(r614["collapse_levels"]["L3_Collapse_L2_plus_aral_orol"]["odd_even_S_p"])),
+        ("exp614_L3_allomorph_collapse_recovery_null_check", "null_result", float(r614["random_6pair_merge_negctrl_50x"]["empirical_p_L3_gt_random_merge"])),
+        ("exp615_continuing_m_len_matched_w0_qo_drop_fisher", "positive_claim", float(r615["within_paragraph_continuing_len8_to_12"]["W0_P_qo"]["fisher_p"])),
+        ("exp615_continuing_m_len_matched_w1_edy_drop_fisher", "positive_claim", float(r615["within_paragraph_continuing_len8_to_12"]["W1_S_edy"]["fisher_p"])),
+        ("exp615_cross_para_m_w0_qo_null_check", "null_result", float(r615["cross_paragraph_boundary_new_para_Line0"]["W0_P_qo"]["fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

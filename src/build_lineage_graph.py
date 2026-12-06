@@ -230,6 +230,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (610, 611, "derived_from", "Root-cause dissection of MS 408's 36.2% antisymmetry: -7.26 SD below token-matched Celsus (p=0.005) and -6.68 SD below Old Italian (p=0.005) across Top-10..40 and single sections; driven by ultra-symmetric bidirectional clusters (ar<->al S=+1.95, qokeedy<->qokedy S=+1.73, A=+0.02)"),
     (608, 612, "derived_from", "Completes Currier-B clause-boundary anatomy: W_{qo+1} replicates Odd->Even r=+1.000 (avoids LINE_END OR=0.54, p=2.2e-22), and line-final -m reshapes BOTH next-line W0 (-qo/+in) AND W1 (-edy 8.8% vs 15.7%, p=1.4e-4)"),
     (610, 613, "synthesizes", "12-corpus cross-genre & cipher antisymmetry showdown: Latin Apicius Recipes ranks #1 closest to MS 408 (dist=0.704, A=43.8%, only natural corpus with r_S>r_A), Greshko Naibbe hits A=39.5%, while Timm-Schinner fails A-flow (r_A=+0.11, p=0.26 NULL)"),
+    (611, 614, "narrows", "Progressive allomorph collapse (ee->e, ii->i, ch/sh, ar/al, or/ol, peeled stems) NEVER restores 50-60% antisymmetry (stays 33.9-36.2%, vs random merge 39.1%, p=0.96), proving low antisymmetry is intrinsic to core syntax"),
+    (612, 615, "derived_from", "Strictly within-paragraph continuing -m (incl. length-matched 8..12) drives the entire next-line 2-word switch: W0 P:qo OR=0.44 (p=1.2e-4), W0 S:in OR=1.41 (p=0.021), W1 S:edy OR=0.53 (p=0.0024); cross-para Line0 is NULL (p=0.39)"),
+    (613, 616, "synthesizes", "3D convergence showdown on Latin Apicius & Celsus under Random Homophonic vs Sticky Allomorph splitting: Raw Apicius (#1, d=0.916) beats all split models; Celsus Sticky k=5 improves (1.60->1.06) yet stalls at A=47.9%"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

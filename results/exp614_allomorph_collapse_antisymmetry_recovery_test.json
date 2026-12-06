@@ -1,0 +1,136 @@
+{
+  "experiment": "Exp614: Progressive Allomorph-Collapse Antisymmetry Recovery Test on MS 408 Currier-B",
+  "collapse_levels": {
+    "L0_Raw_Currier_B": {
+      "top15_vocab": [
+        "chedy",
+        "ol",
+        "shedy",
+        "aiin",
+        "qokeedy",
+        "daiin",
+        "qokain",
+        "qokedy",
+        "ar",
+        "qokeey",
+        "or",
+        "chey",
+        "qokaiin",
+        "shey",
+        "al"
+      ],
+      "antisym_var_pct": 36.19,
+      "odd_even_S_r": 0.7357,
+      "odd_even_S_p": 3.918e-19,
+      "odd_even_A_r": 0.5951,
+      "odd_even_A_p": 2.153e-11,
+      "signal_A_share_pct": 39.6
+    },
+    "L1_Collapse_ee_to_e": {
+      "top15_vocab": [
+        "qokedy",
+        "chedy",
+        "shedy",
+        "ol",
+        "chey",
+        "qokey",
+        "aiin",
+        "daiin",
+        "shey",
+        "qokain",
+        "ar",
+        "or",
+        "qokaiin",
+        "otedy",
+        "okedy"
+      ],
+      "antisym_var_pct": 33.98,
+      "odd_even_S_r": 0.7903,
+      "odd_even_S_p": 1.199e-23,
+      "odd_even_A_r": 0.5982,
+      "odd_even_A_p": 1.598e-11,
+      "signal_A_share_pct": 36.4
+    },
+    "L2_Collapse_ee_ii_chsh": {
+      "top15_vocab": [
+        "chedy",
+        "chey",
+        "qokedy",
+        "qokain",
+        "ain",
+        "dain",
+        "ol",
+        "qokey",
+        "okain",
+        "ar",
+        "or",
+        "otedy",
+        "okedy",
+        "otain",
+        "al"
+      ],
+      "antisym_var_pct": 36.09,
+      "odd_even_S_r": 0.7279,
+      "odd_even_S_p": 1.414e-18,
+      "odd_even_A_r": 0.6368,
+      "odd_even_A_p": 2.839e-13,
+      "signal_A_share_pct": 43.4
+    },
+    "L3_Collapse_L2_plus_aral_orol": {
+      "top15_vocab": [
+        "chedy",
+        "chey",
+        "OL",
+        "qokedy",
+        "qokain",
+        "ain",
+        "AL",
+        "dain",
+        "qokey",
+        "okain",
+        "otedy",
+        "okedy",
+        "otain",
+        "dar",
+        "cheol"
+      ],
+      "antisym_var_pct": 33.93,
+      "odd_even_S_r": 0.7118,
+      "odd_even_S_p": 1.728e-17,
+      "odd_even_A_r": 0.5892,
+      "odd_even_A_p": 3.787e-11,
+      "signal_A_share_pct": 40.7
+    },
+    "L4_Dual_Peeled_Core_Stems": {
+      "top15_vocab": [
+        "ed",
+        "ke",
+        "ee",
+        "ai",
+        "ol",
+        "ar",
+        "al",
+        "ey",
+        "or",
+        "ka",
+        "ain",
+        "kai",
+        "te",
+        "ch",
+        "dy"
+      ],
+      "antisym_var_pct": 34.99,
+      "odd_even_S_r": 0.6028,
+      "odd_even_S_p": 1.016e-11,
+      "odd_even_A_r": 0.3982,
+      "odd_even_A_p": 2.587e-05,
+      "signal_A_share_pct": 30.4
+    }
+  },
+  "random_6pair_merge_negctrl_50x": {
+    "mean_antisym_pct": 39.05,
+    "sd_antisym_pct": 2.92,
+    "L3_allomorph_collapse_z_vs_random_merge": -1.75,
+    "empirical_p_L3_gt_random_merge": 0.9608
+  }
+}

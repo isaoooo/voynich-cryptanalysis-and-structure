@@ -17716,6 +17716,87 @@ def build_fig190_exp611_613(r611: dict, r612: dict, r613: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig191_exp614_616(r614: dict, r615: dict, r616: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 191: Allomorph-Collapse Antisymmetry Test (Exp614), Within-Paragraph Continuing -m Next-Line W0/W1 Separation (Exp615), and 3D Latin Apicius/Celsus Homophonic-Split Convergence Showdown (Exp616)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 191 — Allomorph-Collapse Test (Exp614), Continuing -m W0/W1 Switch (Exp615) &amp; 3D Split Showdown (Exp616)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp614 proves 34-36% antisymmetry survives full allomorph collapse; Exp615 isolates continuing -m W0/W1 switch; Exp616 shows Raw Apicius #1 (0.916) beats homophonic splits.</text>')
+
+    # Panel A (Top-Left): Exp614 Allomorph Collapse Levels
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Progressive Allomorph Collapse on Currier-B (Exp614)</text>')
+    lv = r614["collapse_levels"]
+    a_rows = [
+        ("L0 Raw Currier-B", lv["L0_Raw_Currier_B"]["antisym_var_pct"], "#dc2626", f'36.2% (rS=+0.74 &gt; rA=+0.60)'),
+        ("L1 Collapse ee-&gt;e", lv["L1_Collapse_ee_to_e"]["antisym_var_pct"], "#dc2626", f'34.0% (rS=+0.79 &gt; rA=+0.60)'),
+        ("L2 ee+ii+ch/sh", lv["L2_Collapse_ee_ii_chsh"]["antisym_var_pct"], "#d97706", f'36.1% (rS=+0.73 &gt; rA=+0.64)'),
+        ("L3 +ar/al+or/ol", lv["L3_Collapse_L2_plus_aral_orol"]["antisym_var_pct"], "#dc2626", f'33.9% (vs Rand 39.1%, p=0.96)'),
+        ("L4 Peeled Stems", lv["L4_Dual_Peeled_Core_Stems"]["antisym_var_pct"], "#7c3aed", f'35.0% (rS=+0.60 &gt; rA=+0.40)'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(a_rows):
+        yc = 112 + idx * 25
+        bw = min(max(val / 55.0 * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="138" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="252" class="val" style="font-size:5.9px;fill:#dc2626">FALSIFIES allomorph artifact: low antisymmetry (34-36%) is intrinsic to core syntax!</text>')
+
+    # Panel B (Bottom-Left): Exp615 Within-Paragraph Continuing -m (All & Len 8..12)
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Strictly Within-Paragraph Continuing -m Switch (Exp615)</text>')
+    ca = r615["within_paragraph_continuing_all"]
+    cl = r615["within_paragraph_continuing_len8_to_12"]
+    b_rows = [
+        ("W0 P:qo (all cont)", ca["W0_P_qo"]["pct_after_m"], "#dc2626", f'{ca["W0_P_qo"]["pct_after_m"]:.1f}% vs {ca["W0_P_qo"]["pct_after_non_m"]:.1f}% (OR=0.42, p=3.3e-6)'),
+        ("W0 P:qo (len 8-12)", cl["W0_P_qo"]["pct_after_m"], "#dc2626", f'{cl["W0_P_qo"]["pct_after_m"]:.1f}% vs {cl["W0_P_qo"]["pct_after_non_m"]:.1f}% (OR=0.44, p=1.2e-4)'),
+        ("W0 S:in (all cont)", ca["W0_S_in"]["pct_after_m"], "#2563eb", f'{ca["W0_S_in"]["pct_after_m"]:.1f}% vs {ca["W0_S_in"]["pct_after_non_m"]:.1f}% (OR=1.44, p=0.0080)'),
+        ("W1 S:edy (all cont)", ca["W1_S_edy"]["pct_after_m"], "#d97706", f'{ca["W1_S_edy"]["pct_after_m"]:.1f}% vs {ca["W1_S_edy"]["pct_after_non_m"]:.1f}% (OR=0.55, p=7.7e-4)'),
+        ("W1 S:edy (len 8-12)", cl["W1_S_edy"]["pct_after_m"], "#d97706", f'{cl["W1_S_edy"]["pct_after_m"]:.1f}% vs {cl["W1_S_edy"]["pct_after_non_m"]:.1f}% (OR=0.53, p=0.0024)'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(b_rows):
+        yc = 320 + idx * 25
+        bw = min(max(val / 30.0 * 105.0, 5.0), 105.0)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="138" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:5.9px;fill:#059669">100% within-paragraph &amp; length-matched! Cross-para Line0 is NULL (p=0.39).</text>')
+
+    # Panel C (Right): Exp616 3D Convergence Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 3D Convergence: Raw vs Split Apicius &amp; Celsus (Exp616)</text>')
+    conds = r616["all_conditions"]
+    picks = [
+        ("Apicius Raw (k=0) #1", conds[0], "#059669"),
+        ("Apicius Sticky k=10", conds[5], "#2563eb"),
+        ("Apicius Random k=10", conds[2], "#d97706"),
+        ("Apicius Random k=15", conds[3], "#dc2626"),
+        ("Celsus Raw (k=0)", conds[7], "#64748b"),
+        ("Celsus Sticky k=5 #2", conds[11], "#059669"),
+        ("Celsus Random k=5 #3", conds[8], "#2563eb"),
+        ("Celsus Sticky k=10", conds[12], "#d97706"),
+        ("Celsus Random k=15", conds[10], "#dc2626"),
+    ]
+    for idx, (lbl, c, col) in enumerate(picks):
+        yc = 116 + idx * 30
+        d3 = c["dist_3d_to_ms408"]
+        bw = min(max(d3 / 3.0 * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.8px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="594" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{594 + bw + 5:.1f}" y="{yc + 4}" class="axis" style="font-size:5.5px;fill:#334155">d3D={d3:.2f} | A={c["mean_antisym_pct"]:.1f}% rS={c["mean_odd_even_S_r"]:+.2f}</text>')
+    lines.append('  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="414" class="val" style="font-size:6.0px;fill:#059669">Raw Apicius (#1, d=0.916) beats ALL split models; splitting Apicius degrades rS/rA!</text>')
+    lines.append('  <text x="482" y="432" class="val" style="font-size:6.0px;fill:#2563eb">Celsus Sticky k=5 improves (1.60-&gt;1.06) yet stalls at A=47.9% vs MS 408 38.2%.</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:5.8px;fill:#64748b">Together with Exp614: MS 408 low-A is order-flexible recipe/list syntax, not homophony.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.71.0 (Exp614-616): Allomorph collapse keeps A=34-36%; continuing -m switches next W0 &amp; W1 (len-matched p=1.2e-4/2.4e-3); Raw Apicius #1 (0.916) beats homophonic splits.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -18318,6 +18399,9 @@ def generate_figures() -> list[Path]:
     r611 = json.loads((RESULTS_DIR / "exp611_ms408_low_antisymmetry_36pct_root_cause_dissection.json").read_text(encoding="utf-8"))
     r612 = json.loads((RESULTS_DIR / "exp612_qo_post_context_and_line_final_m_clause_boundary_anatomy.json").read_text(encoding="utf-8"))
     r613 = json.loads((RESULTS_DIR / "exp613_external_12corpora_genre_and_cipher_antisymmetry_showdown.json").read_text(encoding="utf-8"))
+    r614 = json.loads((RESULTS_DIR / "exp614_allomorph_collapse_antisymmetry_recovery_test.json").read_text(encoding="utf-8"))
+    r615 = json.loads((RESULTS_DIR / "exp615_continuing_vs_parafinal_m_nextline_w0_w1_separation.json").read_text(encoding="utf-8"))
+    r616 = json.loads((RESULTS_DIR / "exp616_external_apicius_celsus_homophonic_split_3d_convergence_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -18510,6 +18594,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig188_exp605_607_4word_frame_verso_quintile_ramp_and_qap_specificity.svg", build_fig188_exp605_607(r605, r606, r607)),
         (FIGURES_DIR / "fig189_exp608_610_unified_qo_blockers_verso_seesaw_and_antisym_qap.svg", build_fig189_exp608_610(r608, r609, r610)),
         (FIGURES_DIR / "fig190_exp611_613_low_antisym_dissection_post_m_boundary_and_12corpora_showdown.svg", build_fig190_exp611_613(r611, r612, r613)),
+        (FIGURES_DIR / "fig191_exp614_616_allomorph_collapse_continuing_m_and_3d_split_showdown.svg", build_fig191_exp614_616(r614, r615, r616)),
     ]
     written = []
     for path, content in outputs:
