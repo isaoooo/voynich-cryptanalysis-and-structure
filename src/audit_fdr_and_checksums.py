@@ -726,6 +726,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r776 = load("exp776_s2_mutation_character_alphabet_hand1_vs_hand3.json")
     r777 = load("exp777_reverse_collapse_radius_lev1_vs_lev2_saturation_test.json")
     r778 = load("exp778_245fig_milestone_demutated_core_lexicon_order_bits_and_bridge.json")
+    r779 = load("exp779_s2_mutation_position_and_char_dag_compliance.json")
+    r780 = load("exp780_780exp_milestone_diagram_labels_s2_parent_coocc_and_collapse.json")
+    r781 = load("exp781_hoax8_parent_mutation_generator_vs_ms408_5_new_walls.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2097,6 +2100,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp775_ms408_reverse_collapse_cos_wilcoxon", "positive_claim", float(r775["summary"]["ms408_cos_p"])),
         ("exp776_hand1_vs_hand3_ins_alphabet_spearman", "positive_claim", float(r776["summary"]["h1_vs_h3_ins_p"])),
         ("exp777_ms408_r2_vs_r1_collapse_cos_wilcoxon", "positive_claim", float(r777["summary"]["ms408_r2_vs_r1_p"])),
+        ("exp779_s2_mut_dag_compliance_randpos_perm", "positive_claim", float(r779["ALL_INS_SUB"]["randpos_samechar_dag_p"])),
+        ("exp779_s2_mut_bigram_ll_randpos_perm", "positive_claim", float(r779["ALL_INS_SUB"]["randpos_samechar_bi_p"])),
+        ("exp780_label_s2_to_label_same_folio_perm", "positive_claim", float(r780["label_to_label_coocc"]["perm_p"])),
+        ("exp780_label_s2_to_prose_same_folio_null", "null_control", float(r780["label_to_prose_coocc"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

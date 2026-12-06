@@ -656,6 +656,9 @@ def sync_paper_numbers() -> Path:
     r776 = load("exp776_s2_mutation_character_alphabet_hand1_vs_hand3.json")
     r777 = load("exp777_reverse_collapse_radius_lev1_vs_lev2_saturation_test.json")
     r778 = load("exp778_245fig_milestone_demutated_core_lexicon_order_bits_and_bridge.json")
+    r779 = load("exp779_s2_mutation_position_and_char_dag_compliance.json")
+    r780 = load("exp780_780exp_milestone_diagram_labels_s2_parent_coocc_and_collapse.json")
+    r781 = load("exp781_hoax8_parent_mutation_generator_vs_ms408_5_new_walls.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1479,6 +1482,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenSevenSixInsR}}{{{r776['summary']['h1_vs_h3_ins_r']:+.3f}}}",
         f"\\newcommand{{\\ExpSevenSevenSevenRTwoTop}}{{{r777['summary']['ms408_r2_top1']:.2f}\\%}}",
         f"\\newcommand{{\\ExpSevenSevenEightDemB}}{{{r778['summary']['ms408_dem_int_bits']:+.3f}}}",
+        f"\\newcommand{{\\ExpSevenSevenNineDagZ}}{{{r779['ALL_INS_SUB']['randpos_samechar_dag_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSevenEightZeroLblZ}}{{{r780['label_to_label_coocc']['z_score']:+.2f}}}",
+        f"\\newcommand{{\\ExpSevenEightOneHoaxPass}}{{{r781['hoax8_pass_count']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 246 (780-Experiment Milestone): S2 Mutation Edge/DAG Compliance (Exp779), Diagram Labels Co-Occurrence (Exp780) &amp; Hoax8 vs MS408 5-Wall Showdown (Exp781)">
+  <title>Figure 246 (780-Experiment Milestone): S2 Mutation Edge/DAG Compliance (Exp779), Diagram Labels Co-Occurrence (Exp780) &amp; Hoax8 vs MS408 5-Wall Showdown (Exp781)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 246 (780-Experiment Milestone) — DAG Compliance (Exp779), Diagram Labels (Exp780) &amp; Hoax8 5-Wall Showdown (Exp781)</text>
+  <text x="28" y="53" class="note">S2 edits hit stem edges (78%) &amp; obey char-DAG (z=+8.76, Bigram z=+20.09); labels mutate within-channel (+10.3pp, p=0.001); Hoax8 passes 5/5 walls (with 4x excess).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp779: S2 Mutations Obey Edges &amp; Char-DAG (n=640)</text>
+  <text x="150.0" y="120" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Edge Pos (S+E)</text>
+  <rect x="158.0" y="111" width="74.1" height="10" rx="2" fill="#7c3aed"/>
+  <text x="237.1" y="120" class="val" style="font-size:6.4px">78.0% vs 53.0% uniform (Mid 22.0%)</text>
+  <text x="150.0" y="150" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">INS Char-DAG</text>
+  <rect x="158.0" y="141" width="73.3" height="10" rx="2" fill="#059669"/>
+  <text x="236.3" y="150" class="val" style="font-size:6.4px">77.2% vs 68.1% rand (z=+11.1)</text>
+  <text x="150.0" y="180" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">SUB Char-DAG</text>
+  <rect x="158.0" y="171" width="66.7" height="10" rx="2" fill="#0284c7"/>
+  <text x="229.7" y="180" class="val" style="font-size:6.4px">70.3% vs 66.2% rand (z=+4.1)</text>
+  <text x="150.0" y="210" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">ALL Bigram z</text>
+  <rect x="158.0" y="201" width="76.3" height="10" rx="2" fill="#059669"/>
+  <text x="239.3" y="210" class="val" style="font-size:6.4px">Obs -2.83 vs -3.75 (z=+20.1, p=0.005)</text>
+  <text x="40" y="254" class="axis" style="font-size:7.0px;fill:#059669">Not accidental slips: edits target stem boundaries and respect L-&gt;R grammar.</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp780 (780-Exp Milestone): Diagram Labels (L-Class)</text>
+  <text x="150.0" y="328" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">L -&gt; SameFolio L</text>
+  <rect x="158.0" y="319" width="14.8" height="10" rx="2" fill="#059669"/>
+  <text x="177.8" y="328" class="val" style="font-size:6.3px">16.4% vs 6.1% (+10.3pp, z=+4.66, p=0.001)</text>
+  <text x="150.0" y="358" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">L -&gt; Body (P+C+R)</text>
+  <rect x="158.0" y="349" width="21.8" height="10" rx="2" fill="#d97706"/>
+  <text x="184.8" y="358" class="val" style="font-size:6.3px">24.3% vs 18.9% (+5.3pp, z=+1.53, p=0.078)</text>
+  <text x="150.0" y="388" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">L -&gt; Prose (P)</text>
+  <rect x="158.0" y="379" width="17.4" height="10" rx="2" fill="#94a3b8"/>
+  <text x="180.4" y="388" class="val" style="font-size:6.3px">19.3% vs 16.3% (+3.0pp, z=+0.83, NULL)</text>
+  <text x="150.0" y="418" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Labels S1+S2</text>
+  <rect x="158.0" y="409" width="72.1" height="10" rx="2" fill="#0284c7"/>
+  <text x="235.1" y="418" class="val" style="font-size:6.3px">80.1% in Top100+Lev2 | Lc S3=51.7% | S3 rep 0/77</text>
+  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#059669">Labels mutate within-channel (+10.3pp, p=0.001), independent of prose (p=0.26).</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp781 (Core Bet): Hoax8 vs MS 408 vs Latin (5 Walls)</text>
+  <text x="594.0" y="122" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W1 S3 Repeat%</text>
+  <rect x="602.0" y="113" width="88.0" height="10" rx="2" fill="#059669"/>
+  <text x="695.0" y="122" class="val" style="font-size:6.2px">MS 0.81% | H8 0.65% | Lat 8.02%</text>
+  <text x="594.0" y="158" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W2 S2 CoOcc</text>
+  <rect x="602.0" y="149" width="76.0" height="10" rx="2" fill="#d97706"/>
+  <text x="683.0" y="158" class="val" style="font-size:6.2px">MS +7.3pp | H8 +31.3pp* | Lat +1.8pp</text>
+  <text x="594.0" y="194" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W3 Parent1st</text>
+  <rect x="602.0" y="185" width="76.0" height="10" rx="2" fill="#d97706"/>
+  <text x="683.0" y="194" class="val" style="font-size:6.2px">MS +4.4pp | H8 +16.4pp* | Lat -0.1pp</text>
+  <text x="594.0" y="230" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W4 r2/r0 Top1</text>
+  <rect x="602.0" y="221" width="88.0" height="10" rx="2" fill="#059669"/>
+  <text x="695.0" y="230" class="val" style="font-size:6.2px">MS 2.00x | H8 1.38x | Lat 0.41x (DOWN)</text>
+  <text x="594.0" y="266" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W5 Int Order</text>
+  <rect x="602.0" y="257" width="88.0" height="10" rx="2" fill="#059669"/>
+  <text x="695.0" y="266" class="val" style="font-size:6.2px">MS -0.66b | H8 -0.94b | Lat +0.56b</text>
+  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="334" class="subtitle" style="font-size:8.6px">780-Exp Milestone Verdict (Hoax8 5/5 PASS):</text>
+  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#059669">• Zero-meaning Hoax8 matches ALL 5 directional walls of MS 408</text>
+  <text x="482" y="378" class="axis" style="font-size:7.1px;fill:#1e293b">  where natural-language Abjad Latin fails 4/5 (W1, W3, W4, W5).</text>
+  <text x="482" y="400" class="val" style="font-size:7.1px;fill:#d97706">• *Honest Gap: Hoax8 overshoots W2/W3 by ~4x (+31pp vs +7pp),</text>
+  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">  showing MS 408 mixes ~25% local mutations with global/fixed S2.</text>
+  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 781 experiments.</text>
+  <text x="28" y="498" class="note">v15.126.0 (780-Experiment Milestone, Exp779-781): DAG-compliant edge edits (z=+8.76); within-label mutations (p=0.001); Hoax8 5/5 directional pass.</text>
+</svg>

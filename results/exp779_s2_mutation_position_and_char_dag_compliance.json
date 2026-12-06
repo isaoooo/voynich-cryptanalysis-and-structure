@@ -1,0 +1,84 @@
+{
+  "experiment": "Exp779_S2_Mutation_Position_and_Char_DAG_Compliance",
+  "INS": {
+    "n_pairs": 267,
+    "pos_pct": {
+      "Start": 36.3,
+      "Middle": 25.5,
+      "End": 38.2
+    },
+    "uniform_exp_pct": {
+      "Start": 22.7,
+      "Middle": 54.6,
+      "End": 22.7
+    },
+    "obs_dag_pct": 77.19,
+    "randpos_samechar_dag_pct": 68.11,
+    "randpos_samechar_dag_z": 11.1,
+    "randpos_samechar_dag_p": 0.004975124378109453,
+    "randpos_bgchar_dag_pct": 69.61,
+    "randpos_bgchar_dag_z": 8.78,
+    "randpos_bgchar_dag_p": 0.004975124378109453,
+    "obs_bigram_ll": -2.549,
+    "randpos_samechar_bi_ll": -3.454,
+    "randpos_samechar_bi_z": 13.62,
+    "randpos_samechar_bi_p": 0.004975124378109453,
+    "randpos_bgchar_bi_ll": -3.7,
+    "randpos_bgchar_bi_z": 19.98,
+    "randpos_bgchar_bi_p": 0.004975124378109453
+  },
+  "SUB": {
+    "n_pairs": 373,
+    "pos_pct": {
+      "Start": 41.6,
+      "Middle": 19.6,
+      "End": 38.9
+    },
+    "uniform_exp_pct": {
+      "Start": 29.2,
+      "Middle": 41.7,
+      "End": 29.2
+    },
+    "obs_dag_pct": 70.26,
+    "randpos_samechar_dag_pct": 66.23,
+    "randpos_samechar_dag_z": 4.12,
+    "randpos_samechar_dag_p": 0.004975124378109453,
+    "randpos_bgchar_dag_pct": 65.917,
+    "randpos_bgchar_dag_z": 3.29,
+    "randpos_bgchar_dag_p": 0.004975124378109453,
+    "obs_bigram_ll": -3.033,
+    "randpos_samechar_bi_ll": -3.957,
+    "randpos_samechar_bi_z": 18.45,
+    "randpos_samechar_bi_p": 0.004975124378109453,
+    "randpos_bgchar_bi_ll": -3.967,
+    "randpos_bgchar_bi_z": 15.69,
+    "randpos_bgchar_bi_p": 0.004975124378109453
+  },
+  "ALL_INS_SUB": {
+    "n_pairs": 640,
+    "pos_pct": {
+      "Start": 39.4,
+      "Middle": 22.0,
+      "End": 38.6
+    },
+    "uniform_exp_pct": {
+      "Start": 26.5,
+      "Middle": 47.1,
+      "End": 26.5
+    },
+    "obs_dag_pct": 73.15,
+    "randpos_samechar_dag_pct": 67.039,
+    "randpos_samechar_dag_z": 8.76,
+    "randpos_samechar_dag_p": 0.004975124378109453,
+    "randpos_bgchar_dag_pct": 67.616,
+    "randpos_bgchar_dag_z": 6.31,
+    "randpos_bgchar_dag_p": 0.004975124378109453,
+    "obs_bigram_ll": -2.831,
+    "randpos_samechar_bi_ll": -3.745,
+    "randpos_samechar_bi_z": 20.09,
+    "randpos_samechar_bi_p": 0.004975124378109453,
+    "randpos_bgchar_bi_ll": -3.857,
+    "randpos_bgchar_bi_z": 26.47,
+    "randpos_bgchar_bi_p": 0.004975124378109453
+  }
+}

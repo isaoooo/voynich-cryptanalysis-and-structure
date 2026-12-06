@@ -398,6 +398,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (774, 776, "derived_from", "1-char mutation alphabet: +e/+o/+l/+d carry 60.0% of insertions (1.52-1.81x bg) shared across Hand-1 & Hand-3 (r=+0.683, p=0.0025), with top swaps c->s and k->t/f/p"),
     (775, 777, "derived_from", "Zero-leakage radius sweep r=0->1->2 monotonically DOUBLES MS 408 blind Odd->Even Top-1 (2.66%->4.26%->5.32%, 2.00x; cosine +53%, r2>r1 p=0.0011) while CRUSHING Abjad Latin -62.2% (32.74%->12.39%)"),
     (775, 778, "synthesizes", "245-Fig Milestone de-mutated core lexicon audit: de-mutation lifts Currier A<->B r (+0.680->+0.725) & Jacc (0.460->0.471), YET blind within-line interior stem order remains -0.655b vs Abjad Latin +0.861b (1.52-bit chasm)"),
+    (776, 779, "derived_from", "S2 1-char mutations target stem edges (78.0% Start/End vs 53.0% uniform) and strongly obey MS 408 L->R char-DAG (73.15% vs 67.04%, z=+8.76, p=0.0050; Bigram z=+20.09), refuting accidental copying slips"),
+    (772, 780, "derived_from", "780-Exp Milestone diagram labels L-class audit: Label S2 -> Same-Folio Prose is NULL (p=0.259), whereas Label S2 -> Same-Folio Labels hits +10.34pp (z=+4.66, p=0.0010) with 0/77 S3 repeats; @Lc jars stand out at 51.7% S3"),
+    (778, 781, "synthesizes", "Zero-meaning Parent-Mutation Generator Hoax8 passes 5/5 directional Layer-3/4 walls vs MS 408 (Abjad Latin fails 4/5), while its ~4x overshoot on W2/W3 (+31pp vs +7pp) shows MS 408 mixes ~25% local mutations with global/fixed S2"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

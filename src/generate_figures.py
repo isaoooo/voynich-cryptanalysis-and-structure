@@ -22147,6 +22147,93 @@ def build_fig245_exp776_778(r776: dict, r777: dict, r778: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig246_exp779_781(r779: dict, r780: dict, r781: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 246 (780-Experiment Milestone): S2 Mutation Edge/DAG Compliance (Exp779), Diagram Labels Co-Occurrence (Exp780) & Hoax8 vs MS408 5-Wall Showdown (Exp781)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 246 (780-Experiment Milestone) — DAG Compliance (Exp779), Diagram Labels (Exp780) &amp; Hoax8 5-Wall Showdown (Exp781)</text>')
+    lines.append('  <text x="28" y="53" class="note">S2 edits hit stem edges (78%) &amp; obey char-DAG (z=+8.76, Bigram z=+20.09); labels mutate within-channel (+10.3pp, p=0.001); Hoax8 passes 5/5 walls (with 4x excess).</text>')
+
+    # Panel A (Top-Left): Exp779 Edge Concentration & Char-DAG / Bigram Compliance
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp779: S2 Mutations Obey Edges &amp; Char-DAG (n=640)</text>')
+    ax0 = 158.0
+    a79 = r779["ALL_INS_SUB"]
+    ins79 = r779["INS"]
+    sub79 = r779["SUB"]
+    edge_obs = a79["pos_pct"]["Start"] + a79["pos_pct"]["End"]
+    edge_exp = a79["uniform_exp_pct"]["Start"] + a79["uniform_exp_pct"]["End"]
+    a_rows = [
+        ("Edge Pos (S+E)", edge_obs, f"{edge_obs:.1f}% vs {edge_exp:.1f}% uniform (Mid {a79['pos_pct']['Middle']:.1f}%)", "#7c3aed"),
+        ("INS Char-DAG", ins79["obs_dag_pct"], f"{ins79['obs_dag_pct']:.1f}% vs {ins79['randpos_samechar_dag_pct']:.1f}% rand (z={ins79['randpos_samechar_dag_z']:+.1f})", "#059669"),
+        ("SUB Char-DAG", sub79["obs_dag_pct"], f"{sub79['obs_dag_pct']:.1f}% vs {sub79['randpos_samechar_dag_pct']:.1f}% rand (z={sub79['randpos_samechar_dag_z']:+.1f})", "#0284c7"),
+        ("ALL Bigram z", min(a79["randpos_samechar_bi_z"] * 4.0, 95.0), f"Obs {a79['obs_bigram_ll']:.2f} vs {a79['randpos_samechar_bi_ll']:.2f} (z={a79['randpos_samechar_bi_z']:+.1f}, p=0.005)", "#059669"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 30
+        bw = min(max((rv / 100.0) * 95.0, 12.0), 95.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:7.0px;fill:#059669">Not accidental slips: edits target stem boundaries and respect L-&gt;R grammar.</text>')
+
+    # Panel B (Bottom-Left): Exp780 780-Exp Milestone Diagram Labels
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp780 (780-Exp Milestone): Diagram Labels (L-Class)</text>')
+    bx0 = 158.0
+    ll = r780["label_to_label_coocc"]
+    lp = r780["label_to_prose_coocc"]
+    lb = r780["label_to_body_coocc"]
+    t_all = r780["tier_breakdown"]["LABELS_ALL"]
+    t_lc = r780["tier_breakdown"]["Lc"]
+    b_rows = [
+        ("L -> SameFolio L", ll["obs_pct"], f"{ll['obs_pct']:.1f}% vs {ll['null_pct']:.1f}% (+{ll['delta_pp']:.1f}pp, z={ll['z_score']:+.2f}, p={ll['perm_p']:.3f})", "#059669"),
+        ("L -> Body (P+C+R)", lb["obs_pct"], f"{lb['obs_pct']:.1f}% vs {lb['null_pct']:.1f}% (+{lb['delta_pp']:.1f}pp, z={lb['z_score']:+.2f}, p={lb['perm_p']:.3f})", "#d97706"),
+        ("L -> Prose (P)", lp["obs_pct"], f"{lp['obs_pct']:.1f}% vs {lp['null_pct']:.1f}% (+{lp['delta_pp']:.1f}pp, z={lp['z_score']:+.2f}, NULL)", "#94a3b8"),
+        ("Labels S1+S2", 100.0 - t_all["S3_lev_gt2_pct"], f"{100.0 - t_all['S3_lev_gt2_pct']:.1f}% in Top100+Lev2 | Lc S3={t_lc['S3_lev_gt2_pct']:.1f}% | S3 rep 0/77", "#0284c7"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 100.0) * 90.0, 12.0), 90.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#059669">Labels mutate within-channel (+10.3pp, p=0.001), independent of prose (p=0.26).</text>')
+
+    # Panel C (Right): Exp781 Core Bet Hoax8 vs MS 408 vs Abjad Latin (5 Walls)
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp781 (Core Bet): Hoax8 vs MS 408 vs Latin (5 Walls)</text>')
+    m81 = r781["ms408"]
+    h81 = r781["hoax8"]
+    l81 = r781["abjad_latin"]
+    cx0 = 602.0
+    c_rows = [
+        ("W1 S3 Repeat%", f"MS {m81['W1_s3_within_folio_repeat_pct']:.2f}% | H8 {h81['W1_s3_within_folio_repeat_pct']:.2f}% | Lat {l81['W1_s3_within_folio_repeat_pct']:.2f}%", "#059669", 88.0),
+        ("W2 S2 CoOcc", f"MS {m81['W2_s2_parent_coocc_delta_pp']:+.1f}pp | H8 {h81['W2_s2_parent_coocc_delta_pp']:+.1f}pp* | Lat {l81['W2_s2_parent_coocc_delta_pp']:+.1f}pp", "#d97706", 76.0),
+        ("W3 Parent1st", f"MS {m81['W3_parent_first_delta_pp']:+.1f}pp | H8 {h81['W3_parent_first_delta_pp']:+.1f}pp* | Lat {l81['W3_parent_first_delta_pp']:+.1f}pp", "#d97706", 76.0),
+        ("W4 r2/r0 Top1", f"MS {m81['W4_r2_over_r0_top1_ratio']:.2f}x | H8 {h81['W4_r2_over_r0_top1_ratio']:.2f}x | Lat {l81['W4_r2_over_r0_top1_ratio']:.2f}x (DOWN)", "#059669", 88.0),
+        ("W5 Int Order", f"MS {m81['W5_demutated_interior_order_bits']:+.2f}b | H8 {h81['W5_demutated_interior_order_bits']:+.2f}b | Lat {l81['W5_demutated_interior_order_bits']:+.2f}b", "#059669", 88.0),
+    ]
+    for idx, (lbl, txt, col, bw) in enumerate(c_rows):
+        yc = 118 + idx * 36
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="334" class="subtitle" style="font-size:8.6px">780-Exp Milestone Verdict (Hoax8 {r781["hoax8_pass_count"]}/5 PASS):</text>')
+    lines.append('  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#059669">• Zero-meaning Hoax8 matches ALL 5 directional walls of MS 408</text>')
+    lines.append('  <text x="482" y="378" class="axis" style="font-size:7.1px;fill:#1e293b">  where natural-language Abjad Latin fails 4/5 (W1, W3, W4, W5).</text>')
+    lines.append('  <text x="482" y="400" class="val" style="font-size:7.1px;fill:#d97706">• *Honest Gap: Hoax8 overshoots W2/W3 by ~4x (+31pp vs +7pp),</text>')
+    lines.append('  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">  showing MS 408 mixes ~25% local mutations with global/fixed S2.</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 781 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.126.0 (780-Experiment Milestone, Exp779-781): DAG-compliant edge edits (z=+8.76); within-label mutations (p=0.001); Hoax8 5/5 directional pass.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22914,6 +23001,9 @@ def generate_figures() -> list[Path]:
     r776 = json.loads((RESULTS_DIR / "exp776_s2_mutation_character_alphabet_hand1_vs_hand3.json").read_text(encoding="utf-8"))
     r777 = json.loads((RESULTS_DIR / "exp777_reverse_collapse_radius_lev1_vs_lev2_saturation_test.json").read_text(encoding="utf-8"))
     r778 = json.loads((RESULTS_DIR / "exp778_245fig_milestone_demutated_core_lexicon_order_bits_and_bridge.json").read_text(encoding="utf-8"))
+    r779 = json.loads((RESULTS_DIR / "exp779_s2_mutation_position_and_char_dag_compliance.json").read_text(encoding="utf-8"))
+    r780 = json.loads((RESULTS_DIR / "exp780_780exp_milestone_diagram_labels_s2_parent_coocc_and_collapse.json").read_text(encoding="utf-8"))
+    r781 = json.loads((RESULTS_DIR / "exp781_hoax8_parent_mutation_generator_vs_ms408_5_new_walls.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -23161,6 +23251,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig243_exp770_772_770exp_milestone_lenctrl_zodiac_y_and_s2_parent.svg", build_fig243_exp770_772(r770, r771, r772)),
         (FIGURES_DIR / "fig244_exp773_775_775exp_milestone_scribes_parent_first_and_collapse.svg", build_fig244_exp773_775(r773, r774, r775)),
         (FIGURES_DIR / "fig245_exp776_778_245fig_milestone_mut_alpha_radius_and_demut_order.svg", build_fig245_exp776_778(r776, r777, r778)),
+        (FIGURES_DIR / "fig246_exp779_781_780exp_milestone_dag_mut_labels_and_hoax8.svg", build_fig246_exp779_781(r779, r780, r781)),
     ]
     written = []
     for path, content in outputs:

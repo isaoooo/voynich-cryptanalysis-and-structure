@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 778,
-  "n_edges": 1128,
+  "n_nodes": 781,
+  "n_edges": 1137,
   "status_counts": {
     "refuted": 42,
-    "supported": 636,
+    "supported": 639,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 899,
+    "derived_from": 907,
     "refutes": 18,
-    "synthesizes": 173,
+    "synthesizes": 174,
     "narrows": 38
   },
   "theme_labels_ja": {
@@ -16340,6 +16340,11 @@
           "exp_id": "Exp501",
           "exp_num": 501,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp779",
+          "exp_num": 779,
+          "relation": "derived_from"
         }
       ]
     },
@@ -25894,6 +25899,11 @@
           "exp_id": "Exp772",
           "exp_num": 772,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp780",
+          "exp_num": 780,
+          "relation": "derived_from"
         }
       ]
     },
@@ -25995,6 +26005,16 @@
           "exp_id": "Exp775",
           "exp_num": 775,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp780",
+          "exp_num": 780,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp781",
+          "exp_num": 781,
+          "relation": "derived_from"
         }
       ]
     },
@@ -26047,6 +26067,11 @@
         {
           "exp_id": "Exp776",
           "exp_num": 776,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp781",
+          "exp_num": 781,
           "relation": "derived_from"
         }
       ]
@@ -26106,7 +26131,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp779",
+          "exp_num": 779,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp777",
@@ -26129,7 +26160,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp781",
+          "exp_num": 781,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp778",
@@ -26154,6 +26191,116 @@
         {
           "exp_id": "Exp775",
           "exp_num": 775,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp780",
+          "exp_num": 780,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp781",
+          "exp_num": 781,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp779",
+      "exp_num": 779,
+      "title": "Exp779_S2_Mutation_Position_and_Char_DAG_Compliance",
+      "headline": "Exp779 (Solid 1): Exact Stem Position & Character-DAG Compliance of MS 408 S2 (Lev==1) Parent->Child Mutations",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 246",
+      "script": "src/exp779_s2_mutation_position_and_char_dag_compliance.py",
+      "parents": [
+        {
+          "exp_id": "Exp494",
+          "exp_num": 494,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp776",
+          "exp_num": 776,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp780",
+      "exp_num": 780,
+      "title": "Exp780_780Exp_Milestone_Diagram_Labels_S2_Parent_CoOcc",
+      "headline": "Exp780 (Solid 2 — 780-Experiment Milestone): Diagram Labels (L-class) S1/S2/S3 Tier Breakdown & Cross-Channel Same-Folio Prose Parent Co-Occurrence Test",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 246",
+      "script": "src/exp780_780exp_milestone_diagram_labels_s2_parent_coocc_and_collapse.py",
+      "parents": [
+        {
+          "exp_id": "Exp769",
+          "exp_num": 769,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp772",
+          "exp_num": 772,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp778",
+          "exp_num": 778,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp781",
+      "exp_num": 781,
+      "title": "Exp781_Hoax8_Parent_Mutation_Generator_vs_MS408_5_New_Walls",
+      "headline": "Exp781 (Core Bet): Minimal Zero-Meaning Parent-Mutation Generator (Hoax8) vs Real MS 408 & Abjad Medieval Latin Across ALL 5 New Layer-3/4 Walls",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 246",
+      "script": "src/exp781_hoax8_parent_mutation_generator_vs_ms408_5_new_walls.py",
+      "parents": [
+        {
+          "exp_id": "Exp772",
+          "exp_num": 772,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp774",
+          "exp_num": 774,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp777",
+          "exp_num": 777,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp778",
+          "exp_num": 778,
           "relation": "synthesizes"
         }
       ],
@@ -32651,6 +32798,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp494",
+      "target": "Exp779",
+      "source_num": 494,
+      "target_num": 779,
+      "relation": "derived_from",
+      "note": "Cited in Exp779 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp495",
       "target": "Exp499",
       "source_num": 495,
@@ -36251,6 +36407,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp769",
+      "target": "Exp780",
+      "source_num": 769,
+      "target_num": 780,
+      "relation": "derived_from",
+      "note": "Cited in Exp780 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp770",
       "target": "Exp772",
       "source_num": 770,
@@ -36287,6 +36452,24 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp772",
+      "target": "Exp780",
+      "source_num": 772,
+      "target_num": 780,
+      "relation": "derived_from",
+      "note": "780-Exp Milestone diagram labels L-class audit: Label S2 -> Same-Folio Prose is NULL (p=0.259), whereas Label S2 -> Same-Folio Labels hits +10.34pp (z=+4.66, p=0.0010) with 0/77 S3 repeats; @Lc jars stand out at 51.7% S3",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp772",
+      "target": "Exp781",
+      "source_num": 772,
+      "target_num": 781,
+      "relation": "derived_from",
+      "note": "Cited in Exp781 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp774",
       "target": "Exp776",
       "source_num": 774,
@@ -36294,6 +36477,15 @@
       "relation": "derived_from",
       "note": "1-char mutation alphabet: +e/+o/+l/+d carry 60.0% of insertions (1.52-1.81x bg) shared across Hand-1 & Hand-3 (r=+0.683, p=0.0025), with top swaps c->s and k->t/f/p",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp774",
+      "target": "Exp781",
+      "source_num": 774,
+      "target_num": 781,
+      "relation": "derived_from",
+      "note": "Cited in Exp781 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp775",
@@ -36311,6 +36503,42 @@
       "target_num": 778,
       "relation": "synthesizes",
       "note": "245-Fig Milestone de-mutated core lexicon audit: de-mutation lifts Currier A<->B r (+0.680->+0.725) & Jacc (0.460->0.471), YET blind within-line interior stem order remains -0.655b vs Abjad Latin +0.861b (1.52-bit chasm)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp776",
+      "target": "Exp779",
+      "source_num": 776,
+      "target_num": 779,
+      "relation": "derived_from",
+      "note": "S2 1-char mutations target stem edges (78.0% Start/End vs 53.0% uniform) and strongly obey MS 408 L->R char-DAG (73.15% vs 67.04%, z=+8.76, p=0.0050; Bigram z=+20.09), refuting accidental copying slips",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp777",
+      "target": "Exp781",
+      "source_num": 777,
+      "target_num": 781,
+      "relation": "derived_from",
+      "note": "Cited in Exp781 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp778",
+      "target": "Exp780",
+      "source_num": 778,
+      "target_num": 780,
+      "relation": "derived_from",
+      "note": "Cited in Exp780 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp778",
+      "target": "Exp781",
+      "source_num": 778,
+      "target_num": 781,
+      "relation": "synthesizes",
+      "note": "Zero-meaning Parent-Mutation Generator Hoax8 passes 5/5 directional Layer-3/4 walls vs MS 408 (Abjad Latin fails 4/5), while its ~4x overshoot on W2/W3 (+31pp vs +7pp) shows MS 408 mixes ~25% local mutations with global/fixed S2",
       "evidence_source": "curated"
     }
   ]

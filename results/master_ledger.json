@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 778,
+  "n_experiments_indexed": 781,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_S2_Mutation_Position_and_CharDAG_Compliance_Test",
-      "title_ja": "疑問1：【堅実1・`Exp776` の1文字挿入（`+e/+o/+l/+d`）と置換（`c->s, k->t/f/p`）は語幹のどの位置（先頭・中央・末尾）で起きており、MS 408 の厳格な左→右文字順序（DAG, `Exp494`）を守っているか？・W2/W4】ランダムな書き間違い（誤記）か、文法規則に従った意図的な変種生成かを位置分布と DAG 遵守率で切り分ける。（W2/W4）",
-      "why_new_ja": "局所変異が「筆写時の偶発的誤記」か「規則に従った手続き的変種生成」かを直接判定できる。"
+      "id": "Q1_Calibrated_Hoax8_Local_Mutation_Mixing_Fraction_Alpha",
+      "title_ja": "疑問1：【堅実1・`Exp781` で `Hoax8` が `W2/W3` を約4倍超過した原因を切り分け、MS 408 の `S2` 語幹のうち「同一葉の活動親語幹からの局所変異（割合 `alpha`）」と「章共通の固定 `S2` 語彙（`1-alpha`）」の正確な混合比 `alpha*` を章別・書記別に推定できるか？・W2/W4】`Hoax8(alpha)` を `alpha=0..1` で走査し、MS 408 の実測 `W2/W3` と一致する正確な `alpha*` を決定する。（W2/W4）",
+      "why_new_ja": "局所変異が S2 全体の何割を占め、残り何割が固定語彙（またはページ横断記憶）なのかを定量確定できる。"
     },
     {
-      "id": "Q2_Diagram_Labels_S2_Parent_Cooccurrence_and_Collapse_Test",
-      "title_ja": "疑問2：【堅実2（780実験節目）・`Exp772`〜`Exp777` で確定した「Top-100 親語幹の局所変異」は、薬学 `@Lf`・浴場 `@Lt/@Ln`・黄道 `@Lz` などの図版ラベルでも同じように起きているか、それとも図版ラベルは局所変異から独立しているか？・W3/W4】全6図版クラスのラベル語幹で `S2` 比率と同一葉散文親語幹との共起率を検証する。（W3/W4）",
-      "why_new_ja": "図版ラベルが散文と同じ変異エンジンから生成されているか、別の固定語彙かを切り分けられる。"
+      "id": "Q2_Pharma_Lc_Container_Labels_51pct_S3_Forensic_Audit",
+      "title_ja": "疑問2：【堅実2・`Exp780` で唯一 `S3 (Lev>2)` が `51.7%` と突出した薬学の薬瓶ラベル `@Lc` は、単なる長語・複合語化による見かけの距離か、それとも他ラベルと異なる固有の語彙体系（葉横断反復あり）か？・W3/W4】`@Lc` の `S3` 語幹を語長統制・接頭辞分解・葉横断反復で監査し、`@Lf` や薬草A散文との関係を検証する。（W3/W4）",
+      "why_new_ja": "全ラベル中で唯一変異エンジンから外れた `@Lc` 薬瓶ラベルの正体を特定できる。"
     },
     {
-      "id": "Q3_Constructive_Hoax8_ParentMutation_Generator_vs_MS408_5NewWalls",
-      "title_ja": "疑問3：【本丸・`Exp769`〜`Exp778` で特定した新5大関門（`S3` 反復崩壊・`S2` 同一葉親共起・親先時間因果・`r=0..2` 逆還元2倍化・行内語幹無順序）を、最小限の「約100親語幹＋1〜2文字局所変異生成器（`Hoax8`）」は5/5すべて同時再現できるか？・W1/W2/W4】無意味な `Hoax8` と MS 408 を新5大関門で直接対決させ、手続き的変異生成モデルで説明しきれる範囲と残余ギャップを確定する。（W1/W2/W4）",
-      "why_new_ja": "層3の生成メカニズムを構成的に実証し、なお説明できない層4（意味・図版）の残余ギャップを正確に切り出せる。"
+      "id": "Q3_Calibrated_Hoax8_10Wall_Unified_Layer1to4_Stress_Test",
+      "title_ja": "疑問3：【本丸・混合比 `alpha*` を較正した最小限の無意味生成器 `Hoax8(alpha*)` は、層3〜4の新5大関門（`Exp781`）だけでなく、層1〜2の古典的関門（Zipf/Heaps/Chao1・改行リセット・薬草A同一葉 `R/V` 共有・黄道12ヶ月太陽赤緯ロック）を含む統合10関門をどこまで突破し、どこで破綻するか？・W1/W2/W4】無意味生成モデルが破綻する正確な関門を特定し、非手続き的構造が残る領域をピンポイントで切り出す。（W1/W2/W4）",
+      "why_new_ja": "層1〜4を横断する単一の統合関門テストにより、手続き的変異モデルで説明可能な上限と残余ギャップを確定できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -22212,6 +22212,80 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp778_245Fig_Milestone_DeMutated_Core_Lexicon_Order_Bits_and_Bridge",
       "headline": "Exp778 (Core Bet — 245-Figure Milestone): De-Mutated MS 408 Core Lexicon Audit — Does Removing Local Page-Mutations Reveal Hidden Layer-4 Order?",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 779,
+      "exp_id": "Exp779",
+      "script": "src/exp779_s2_mutation_position_and_char_dag_compliance.py",
+      "result_json": "results/exp779_s2_mutation_position_and_char_dag_compliance.json",
+      "figure": "Fig. 246",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp779_S2_Mutation_Position_and_Char_DAG_Compliance",
+      "headline": "Exp779 (Solid 1): Exact Stem Position & Character-DAG Compliance of MS 408 S2 (Lev==1) Parent->Child Mutations",
+      "fdr_tests": [
+        {
+          "test_id": "exp779_s2_mut_dag_compliance_randpos_perm",
+          "role": "positive_claim",
+          "raw_p": 0.004975124378109453,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp779_s2_mut_bigram_ll_randpos_perm",
+          "role": "positive_claim",
+          "raw_p": 0.004975124378109453,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 780,
+      "exp_id": "Exp780",
+      "script": "src/exp780_780exp_milestone_diagram_labels_s2_parent_coocc_and_collapse.py",
+      "result_json": "results/exp780_780exp_milestone_diagram_labels_s2_parent_coocc_and_collapse.json",
+      "figure": "Fig. 246",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp780_780Exp_Milestone_Diagram_Labels_S2_Parent_CoOcc",
+      "headline": "Exp780 (Solid 2 — 780-Experiment Milestone): Diagram Labels (L-class) S1/S2/S3 Tier Breakdown & Cross-Channel Same-Folio Prose Parent Co-Occurrence Test",
+      "fdr_tests": [
+        {
+          "test_id": "exp780_label_s2_to_label_same_folio_perm",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp780_label_s2_to_prose_same_folio_null",
+          "role": "null_control",
+          "raw_p": 0.2587,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 781,
+      "exp_id": "Exp781",
+      "script": "src/exp781_hoax8_parent_mutation_generator_vs_ms408_5_new_walls.py",
+      "result_json": "results/exp781_hoax8_parent_mutation_generator_vs_ms408_5_new_walls.json",
+      "figure": "Fig. 246",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp781_Hoax8_Parent_Mutation_Generator_vs_MS408_5_New_Walls",
+      "headline": "Exp781 (Core Bet): Minimal Zero-Meaning Parent-Mutation Generator (Hoax8) vs Real MS 408 & Abjad Medieval Latin Across ALL 5 New Layer-3/4 Walls",
       "fdr_tests": []
     }
   ]

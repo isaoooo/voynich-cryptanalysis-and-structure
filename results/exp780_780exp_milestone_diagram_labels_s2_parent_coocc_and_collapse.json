@@ -1,0 +1,100 @@
+{
+  "experiment": "Exp780_780Exp_Milestone_Diagram_Labels_S2_Parent_CoOcc",
+  "tier_breakdown": {
+    "PROSE_ALL": {
+      "n_content": 6142,
+      "S1_r31_100_pct": 26.0,
+      "S2_lev1_pct": 42.6,
+      "S2_lev2_pct": 21.3,
+      "S3_lev_gt2_pct": 10.1
+    },
+    "LABELS_ALL": {
+      "n_content": 386,
+      "S1_r31_100_pct": 14.2,
+      "S2_lev1_pct": 39.6,
+      "S2_lev2_pct": 26.2,
+      "S3_lev_gt2_pct": 19.9
+    },
+    "Lf": {
+      "n_content": 95,
+      "S1_r31_100_pct": 10.5,
+      "S2_lev1_pct": 34.7,
+      "S2_lev2_pct": 30.5,
+      "S3_lev_gt2_pct": 24.2
+    },
+    "Lc": {
+      "n_content": 29,
+      "S1_r31_100_pct": 10.3,
+      "S2_lev1_pct": 17.2,
+      "S2_lev2_pct": 20.7,
+      "S3_lev_gt2_pct": 51.7
+    },
+    "Lt": {
+      "n_content": 19,
+      "S1_r31_100_pct": 5.3,
+      "S2_lev1_pct": 42.1,
+      "S2_lev2_pct": 31.6,
+      "S3_lev_gt2_pct": 21.1
+    },
+    "Ln": {
+      "n_content": 17,
+      "S1_r31_100_pct": 29.4,
+      "S2_lev1_pct": 41.2,
+      "S2_lev2_pct": 23.5,
+      "S3_lev_gt2_pct": 5.9
+    },
+    "Lz": {
+      "n_content": 134,
+      "S1_r31_100_pct": 22.4,
+      "S2_lev1_pct": 41.8,
+      "S2_lev2_pct": 22.4,
+      "S3_lev_gt2_pct": 13.4
+    },
+    "Ls": {
+      "n_content": 35,
+      "S1_r31_100_pct": 11.4,
+      "S2_lev1_pct": 51.4,
+      "S2_lev2_pct": 22.9,
+      "S3_lev_gt2_pct": 14.3
+    },
+    "L0": {
+      "n_content": 48,
+      "S1_r31_100_pct": 2.1,
+      "S2_lev1_pct": 47.9,
+      "S2_lev2_pct": 27.1,
+      "S3_lev_gt2_pct": 22.9
+    }
+  },
+  "label_to_prose_coocc": {
+    "n_folios": 39,
+    "n_s2_tokens": 83,
+    "obs_pct": 19.28,
+    "null_pct": 16.26,
+    "delta_pp": 3.02,
+    "z_score": 0.83,
+    "perm_p": 0.2587
+  },
+  "label_to_body_coocc": {
+    "n_folios": 54,
+    "n_s2_tokens": 136,
+    "obs_pct": 24.26,
+    "null_pct": 18.95,
+    "delta_pp": 5.32,
+    "z_score": 1.53,
+    "perm_p": 0.0779
+  },
+  "label_to_label_coocc": {
+    "n_folios": 44,
+    "n_s2_tokens": 134,
+    "obs_pct": 16.42,
+    "null_pct": 6.07,
+    "delta_pp": 10.34,
+    "z_score": 4.66,
+    "perm_p": 0.001
+  },
+  "label_s3_within_folio_repeat": {
+    "repeated": 0,
+    "total": 77,
+    "pct": 0.0
+  }
+}
