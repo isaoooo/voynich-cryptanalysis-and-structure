@@ -1,0 +1,214 @@
+{
+  "experiment": "Exp601 (External Decipherment Confrontation): Symmetric Whole-Word & Near-Seam Directional Asymmetry vs Forward & Mirror-Reversed Corpora",
+  "corpora": [
+    {
+      "corpus": "MS408_CurrierB",
+      "whole_word_symmetric": {
+        "n_left": 3,
+        "n_right": 2,
+        "n_sym": 15,
+        "mean_jsd_l": 0.1314,
+        "mean_jsd_r": 0.1222,
+        "mean_asym": 0.0092
+      },
+      "near_seam_symmetric": {
+        "n_left": 5,
+        "n_right": 12,
+        "n_sym": 3,
+        "mean_jsd_l": 0.1634,
+        "mean_jsd_r": 0.176,
+        "mean_asym": -0.0127
+      }
+    },
+    {
+      "corpus": "MS408_CurrierA",
+      "whole_word_symmetric": {
+        "n_left": 2,
+        "n_right": 7,
+        "n_sym": 11,
+        "mean_jsd_l": 0.1586,
+        "mean_jsd_r": 0.1568,
+        "mean_asym": 0.0017
+      },
+      "near_seam_symmetric": {
+        "n_left": 2,
+        "n_right": 13,
+        "n_sym": 5,
+        "mean_jsd_l": 0.1673,
+        "mean_jsd_r": 0.2081,
+        "mean_asym": -0.0408
+      }
+    },
+    {
+      "corpus": "MS408_CurrierB_Shuffled_NegCtrl",
+      "whole_word_symmetric": {
+        "n_left": 0,
+        "n_right": 0,
+        "n_sym": 20,
+        "mean_jsd_l": 0.0643,
+        "mean_jsd_r": 0.0673,
+        "mean_asym": -0.003
+      },
+      "near_seam_symmetric": {
+        "n_left": 0,
+        "n_right": 17,
+        "n_sym": 3,
+        "mean_jsd_l": 0.0557,
+        "mean_jsd_r": 0.0795,
+        "mean_asym": -0.0238
+      }
+    },
+    {
+      "corpus": "Latin_Celsus_Forward",
+      "whole_word_symmetric": {
+        "n_left": 9,
+        "n_right": 9,
+        "n_sym": 2,
+        "mean_jsd_l": 0.1116,
+        "mean_jsd_r": 0.1094,
+        "mean_asym": 0.0023
+      },
+      "near_seam_symmetric": {
+        "n_left": 8,
+        "n_right": 10,
+        "n_sym": 2,
+        "mean_jsd_l": 0.1646,
+        "mean_jsd_r": 0.1537,
+        "mean_asym": 0.0108
+      }
+    },
+    {
+      "corpus": "Latin_Celsus_MirrorReversed_PostPos",
+      "whole_word_symmetric": {
+        "n_left": 9,
+        "n_right": 9,
+        "n_sym": 2,
+        "mean_jsd_l": 0.1092,
+        "mean_jsd_r": 0.1116,
+        "mean_asym": -0.0024
+      },
+      "near_seam_symmetric": {
+        "n_left": 10,
+        "n_right": 7,
+        "n_sym": 3,
+        "mean_jsd_l": 0.1807,
+        "mean_jsd_r": 0.1269,
+        "mean_asym": 0.0538
+      }
+    },
+    {
+      "corpus": "Latin_Apicius_Forward",
+      "whole_word_symmetric": {
+        "n_left": 1,
+        "n_right": 6,
+        "n_sym": 13,
+        "mean_jsd_l": 0.2862,
+        "mean_jsd_r": 0.2854,
+        "mean_asym": 0.0008
+      },
+      "near_seam_symmetric": {
+        "n_left": 0,
+        "n_right": 14,
+        "n_sym": 6,
+        "mean_jsd_l": 0.3804,
+        "mean_jsd_r": 0.5174,
+        "mean_asym": -0.1369
+      }
+    },
+    {
+      "corpus": "Latin_Apicius_MirrorReversed_PostPos",
+      "whole_word_symmetric": {
+        "n_left": 6,
+        "n_right": 1,
+        "n_sym": 13,
+        "mean_jsd_l": 0.2854,
+        "mean_jsd_r": 0.2862,
+        "mean_asym": -0.0008
+      },
+      "near_seam_symmetric": {
+        "n_left": 3,
+        "n_right": 7,
+        "n_sym": 10,
+        "mean_jsd_l": 0.453,
+        "mean_jsd_r": 0.4699,
+        "mean_asym": -0.0168
+      }
+    },
+    {
+      "corpus": "Latin_Macer_Forward",
+      "whole_word_symmetric": {
+        "n_left": 5,
+        "n_right": 3,
+        "n_sym": 12,
+        "mean_jsd_l": 0.1815,
+        "mean_jsd_r": 0.1632,
+        "mean_asym": 0.0183
+      },
+      "near_seam_symmetric": {
+        "n_left": 2,
+        "n_right": 14,
+        "n_sym": 4,
+        "mean_jsd_l": 0.2835,
+        "mean_jsd_r": 0.3606,
+        "mean_asym": -0.0771
+      }
+    },
+    {
+      "corpus": "Old_Italian_Forward",
+      "whole_word_symmetric": {
+        "n_left": 7,
+        "n_right": 12,
+        "n_sym": 1,
+        "mean_jsd_l": 0.1739,
+        "mean_jsd_r": 0.1925,
+        "mean_asym": -0.0186
+      },
+      "near_seam_symmetric": {
+        "n_left": 4,
+        "n_right": 14,
+        "n_sym": 2,
+        "mean_jsd_l": 0.1991,
+        "mean_jsd_r": 0.2481,
+        "mean_asym": -0.049
+      }
+    },
+    {
+      "corpus": "Old_Italian_MirrorReversed_PostPos",
+      "whole_word_symmetric": {
+        "n_left": 12,
+        "n_right": 7,
+        "n_sym": 1,
+        "mean_jsd_l": 0.1925,
+        "mean_jsd_r": 0.1739,
+        "mean_asym": 0.0185
+      },
+      "near_seam_symmetric": {
+        "n_left": 15,
+        "n_right": 5,
+        "n_sym": 0,
+        "mean_jsd_l": 0.2568,
+        "mean_jsd_r": 0.1663,
+        "mean_asym": 0.0905
+      }
+    },
+    {
+      "corpus": "Classical_Chinese_Bencao",
+      "whole_word_symmetric": {
+        "n_left": 8,
+        "n_right": 4,
+        "n_sym": 8,
+        "mean_jsd_l": 0.1228,
+        "mean_jsd_r": 0.1219,
+        "mean_asym": 0.0009
+      },
+      "near_seam_symmetric": {
+        "n_left": 8,
+        "n_right": 4,
+        "n_sym": 8,
+        "mean_jsd_l": 0.1228,
+        "mean_jsd_r": 0.1219,
+        "mean_asym": 0.0009
+      }
+    }
+  ]
+}

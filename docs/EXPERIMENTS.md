@@ -2747,3 +2747,23 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - Proves MS 408 Currier-B's extreme `16L / 0R` Left→Right word-selection asymmetry is unmatched by European prepositional prose/verse AND Classical Chinese (`0` historical plaintext words claimed).
 
 ![Figure 185 — Currier-A Top-20 Atlas, Verso Trigger OLS & 6-Corpora External Top-20 Showdown](../figures/fig185_exp596_598_curA_atlas_verso_trigger_ols_and_6corpora_showdown.svg)
+
+
+---
+
+## 183. 600-Experiment Grand Milestone: Currier-A `sho -> GALLOWS`, Seam-Controlled `16L/0R` Self-Correction & Symmetric Mirror-Corpora Showdown (`exp599`–`exp601`, `Fig. 186`, `v15.66.0`)
+
+1. **Anatomy of Currier-A's Right-Governing `sho` & `o` and Their Currier-B Fate (`exp599`)**:
+   - In Currier-A, `sho` (`n = 103`, `28.2%` line-start) strongly governs **GALLOWS-initial words (`k/t/p/f`) immediately to its right (`25.24% vs 6.83% bg, Fisher OR = 4.608, p = 6.14e-9`)** while strongly avoiding `da-` (`1.94% vs 9.79%, OR = 0.182, p = 0.00380`). Across the other 10 prefix categories, `sho` is near-flat (`Odd->Even r = +0.203, p = 0.527`).
+   - Across dialects, `sho` drops **`15.17x`** in Currier-B (`9.23 -> 0.61 / 1k, p = 1.26e-35`), alongside `shol` (`-4.23x`), `shor` (`-5.47x`), and `shy` (`-4.33x`), while **`shedy` surges `100x` (`2 -> 420, p = 2.95e-69`)** and `shey` rises (`59 -> 201, p = 5.29e-4`).
+2. **600-Experiment Grand Milestone — Seam-Controlled Decomposition of Currier-B's `16L / 0R` Asymmetry (`exp600` — Crucial Scientific Self-Correction)**:
+   - Testing 5 seam-controlled ablations on the exact same Top-20 Currier-B words resolves a subtle measurement confound in `Exp594`/`Exp598`:
+     - `1_Ending_vs_Ending` (`w_{i-1}[-2:]` vs `w_{i+1}[-2:]` — `Exp594`/`Exp598` ref): `16L / 0R` (`0.1634b vs 0.0753b, +0.0881b`) — because `w_{i-1}[-2:]` sits at the adjacent `Exp13` domino seam while `w_{i+1}[-2:]` sits on the far side!
+     - `2_Onset_vs_Onset` (`w_{i-1}[:2]` vs `w_{i+1}[:2]` — seam flipped to Right): **immediately flips to `1L / 10R` (`0.1343b vs 0.1760b, -0.0418b`)**!
+     - `3_NearSeam_Symmetric` (`w_{i-1}[-2:]` vs `w_{i+1}[:2]`): `5L / 10R` (`0.1634b vs 0.1760b, -0.0127b`).
+     - `5_WholeWord_Symmetric` (100% symmetric Top-60 full words on Left vs Right): **`4L / 2R / 14 SYMMETRIC` (`0.1314b vs 0.1222b, +0.0092b`)** — isolating **genuine Left-Triggered postpositives (`aiin +0.183b`, `al +0.086b`, `daiin +0.044b`, surviving 5/5 ablations)** AND **genuine Right-Governing heads (`or -0.104b`, `ol -0.045b`)**!
+3. **External Decipherment Confrontation (`exp601` — 100%-Symmetric Whole-Word & Near-Seam Showdown vs Forward & Mirror-Reversed Corpora)**:
+   - Under `WholeWord_Symmetric`, `MS408_CurrierB_Shuffled_NegCtrl` collapses cleanly to **`0L / 0R / 20 Sym (-0.0030b)`**, and mirror-reversing prepositional European prose flips direction cleanly (`Old_Italian 7L/12R -0.0186b -> Mirror 12L/7R +0.0185b`; `Latin_Apicius 1L/6R -> Mirror 6L/1R`).
+   - Free of seam bias, **MS 408 Currier-B (`3L / 2R / 15 Sym, +0.0092b`)** and **Currier-A (`2L / 7R / 11 Sym, +0.0017b`)** sit squarely inside **mixed bidirectional natural-language syntax** (comparable to *Macer* `5L/3R`, *Apicius* `1L/6R`, and *Bencao* `8L/4R`), cleanly refining `Exp594`/`Exp598` (`0` historical plaintext words claimed).
+
+![Figure 186 — 600-Exp Grand Milestone: sho->GALLOWS, Seam-Controlled Audit & Symmetric Mirror Showdown](../figures/fig186_exp599_601_600exp_grand_milestone_sho_seam_audit_and_symmetric_mirror_showdown.svg)

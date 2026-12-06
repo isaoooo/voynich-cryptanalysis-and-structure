@@ -1,19 +1,19 @@
 {
-  "version": "15.65.0",
+  "version": "15.66.0",
   "is_dag_verified": true,
-  "n_nodes": 598,
-  "n_edges": 863,
+  "n_nodes": 601,
+  "n_edges": 868,
   "status_counts": {
     "refuted": 40,
-    "supported": 469,
+    "supported": 472,
     "null": 71,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 714,
+    "derived_from": 715,
     "refutes": 15,
-    "synthesizes": 110,
-    "narrows": 24
+    "synthesizes": 112,
+    "narrows": 26
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -480,6 +480,11 @@
           "exp_id": "Exp569",
           "exp_num": 569,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp600",
+          "exp_num": 600,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -19961,6 +19966,11 @@
           "exp_id": "Exp598",
           "exp_num": 598,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp600",
+          "exp_num": 600,
+          "relation": "narrows"
         }
       ]
     },
@@ -20013,6 +20023,11 @@
           "exp_id": "Exp598",
           "exp_num": 598,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp599",
+          "exp_num": 599,
+          "relation": "derived_from"
         }
       ]
     },
@@ -20062,6 +20077,98 @@
         {
           "exp_id": "Exp596",
           "exp_num": 596,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp600",
+          "exp_num": 600,
+          "relation": "narrows"
+        }
+      ]
+    },
+    {
+      "id": "Exp599",
+      "exp_num": 599,
+      "title": "Exp599: Anatomy of Currier-A Right-Governing `sho` & `o` and Their Currier-B Fate",
+      "headline": "Exp599: Anatomy of Currier-A's Only Two Right-Governing Top-20 Words (`sho` and `o`) & Their Fate/Correspondence in Currier-B.",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (3/3) alongside 1 negative/null control(s)",
+      "figure": "Fig. 186",
+      "script": "src/exp599_currier_a_right_governing_sho_o_syntax_and_currier_b_correspondence.py",
+      "parents": [
+        {
+          "exp_id": "Exp596",
+          "exp_num": 596,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp600",
+      "exp_num": 600,
+      "title": "Exp600 (600-Experiment Grand Milestone): Seam-Controlled Decomposition of Currier-B 16L/0R Asymmetry (Character Domino vs Pure Syntax)",
+      "headline": "Exp600 (600-EXPERIMENT GRAND MILESTONE) Decomposing MS 408 Currier-B's Extreme `16 Left / 0 Right` Asymmetry",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 186",
+      "script": "src/exp600_600exp_milestone_currier_b_16L_0R_domino_vs_pure_stem_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp13",
+          "exp_num": 13,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp594",
+          "exp_num": 594,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp598",
+          "exp_num": 598,
+          "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp601",
+          "exp_num": 601,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp601",
+      "exp_num": 601,
+      "title": "Exp601 (External Decipherment Confrontation): Symmetric Whole-Word & Near-Seam Directional Asymmetry vs Forward & Mirror-Reversed Corpora",
+      "headline": "Exp601 (External Decipherment Confrontation / 勝負手) Symmetric Whole-Word & Near-Seam Top-20 Directional Asymmetry Showdown",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 186",
+      "script": "src/exp601_external_postpositional_mirror_latin_italian_and_symmetric_word_jsd_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp600",
+          "exp_num": 600,
           "relation": "synthesizes"
         }
       ],
@@ -20382,6 +20489,15 @@
       "target_num": 569,
       "relation": "derived_from",
       "note": "Cited in Exp569 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp13",
+      "target": "Exp600",
+      "source_num": 13,
+      "target_num": 600,
+      "relation": "synthesizes",
+      "note": "Cited in Exp600 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -27828,12 +27944,48 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp594",
+      "target": "Exp600",
+      "source_num": 594,
+      "target_num": 600,
+      "relation": "narrows",
+      "note": "600-Exp Milestone self-correction: 5 seam ablations prove Exp594's 16L/0R was inflated by Ending_vs_Ending domino seam; symmetric Whole-Word yields 4L(aiin/al/daiin) + 2R(or/ol)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp596",
       "target": "Exp598",
       "source_num": 596,
       "target_num": 598,
       "relation": "synthesizes",
       "note": "Integrates Currier-A (6L/1R, 85.7% Left) alongside Currier-B (16L/0R) against 6 external historical corpora",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp596",
+      "target": "Exp599",
+      "source_num": 596,
+      "target_num": 599,
+      "relation": "derived_from",
+      "note": "Currier-A right-governing sho governs right GALLOWS (OR=4.61, p=6.1e-9), avoids da- (p=0.0038), drops 15.2x in Currier-B where shedy surges 100x",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp598",
+      "target": "Exp600",
+      "source_num": 598,
+      "target_num": 600,
+      "relation": "narrows",
+      "note": "Resolves Ending_vs_Ending seam bias in Exp598 by flipping to Onset_vs_Onset (1L/10R) and 100%-symmetric WholeWord_Top60 (4L/2R)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp600",
+      "target": "Exp601",
+      "source_num": 600,
+      "target_num": 601,
+      "relation": "synthesizes",
+      "note": "Symmetric Whole-Word external showdown vs Forward & Mirror-Reversed Latin/Italian & Chinese: Shuffled=0L/0R, Mirror flips Italian 7L/12R->12L/7R, MS 408 matches mixed bidirectional syntax",
       "evidence_source": "curated"
     }
   ]

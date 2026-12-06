@@ -547,6 +547,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r596 = load("exp596_currier_a_top20_function_words_left_vs_right_jsd_atlas.json")
     r597 = load("exp597_verso_within_paragraph_gradient_physical_trigger_dissection.json")
     r598 = load("exp598_external_5lang_6corpora_top20_function_words_left_vs_right_atlas_showdown.json")
+    r599 = load("exp599_currier_a_right_governing_sho_o_syntax_and_currier_b_correspondence.json")
+    r600 = load("exp600_600exp_milestone_currier_b_16L_0R_domino_vs_pure_stem_decomposition.json")
+    r601 = load("exp601_external_postpositional_mirror_latin_italian_and_symmetric_word_jsd_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1564,6 +1567,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp597_currier_a_verso_qo_rel_page_y_ols", "positive_claim", float(r597["currier_a_qo"]["ols_verso"]["predictors"]["rel_page_y"]["p_value"])),
         ("exp597_currier_b_recto_ey_rel_page_y_null_check", "null_result", float(r597["currier_b_q20_balneo_ey"]["ols_recto"]["predictors"]["rel_page_y"]["p_value"])),
         ("exp597_currier_b_verso_ey_line_len_null_check", "null_result", float(r597["currier_b_q20_balneo_ey"]["ols_verso"]["predictors"]["line_len"]["p_value"])),
+        ("exp599_currier_a_sho_governs_right_gallows_fisher", "positive_claim", float(r599["sho_currier_a_right_profile"]["next_prefix_enrichment"][0]["fisher_p"])),
+        ("exp599_currier_a_sho_avoids_right_da_fisher", "positive_claim", float(r599["sho_currier_a_right_profile"]["next_prefix_enrichment"][-1]["fisher_p"])),
+        ("exp599_sho_currier_a_vs_b_freq_drop_fisher", "positive_claim", float(r599["currier_a_vs_b_frequency_shift"][0]["fisher_p"])),
+        ("exp599_sho_12cat_prefix_odd_even_null_check", "null_result", float(r599["sho_blind_odd_even_replication"]["prefix_spearman_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

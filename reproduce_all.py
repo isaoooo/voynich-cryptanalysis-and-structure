@@ -614,6 +614,9 @@ from exp595_external_latin_wackernagel_2ndpos_microsyntax_showdown import run_ex
 from exp596_currier_a_top20_function_words_left_vs_right_jsd_atlas import run_exp596
 from exp597_verso_within_paragraph_gradient_physical_trigger_dissection import run_exp597
 from exp598_external_5lang_6corpora_top20_function_words_left_vs_right_atlas_showdown import run_exp598
+from exp599_currier_a_right_governing_sho_o_syntax_and_currier_b_correspondence import run_exp599
+from exp600_600exp_milestone_currier_b_16L_0R_domino_vs_pure_stem_decomposition import run_exp600
+from exp601_external_postpositional_mirror_latin_italian_and_symmetric_word_jsd_showdown import run_exp601
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -623,7 +626,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.65.0 — 598 Experiments, 185 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.66.0 — 601 Experiments, 186 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1239,6 +1242,9 @@ def main():
     r596 = run_exp596()
     r597 = run_exp597()
     r598 = run_exp598()
+    r599 = run_exp599()
+    r600 = run_exp600()
+    r601 = run_exp601()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2042,6 +2048,9 @@ def main():
             "exp596_curA_vs_B_shared_r": r596["cross_dialect_currier_a_vs_b"]["pearson_r"],
             "exp597_curB_verso_ey_page_y_p": r597["currier_b_q20_balneo_ey"]["ols_verso"]["predictors"]["rel_page_y"]["p_value"],
             "exp598_curB_top20_left_count": r598["corpora"][0]["n_left_triggered"],
+            "exp599_sho_gallows_or": r599["sho_currier_a_right_profile"]["next_prefix_enrichment"][0]["fisher_or"],
+            "exp600_wholeword_sym_mean_asym": r600["summary"][4]["mean_asym"],
+            "exp601_italian_mirror_flip_asym": r601["corpora"][9]["whole_word_symmetric"]["mean_asym"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

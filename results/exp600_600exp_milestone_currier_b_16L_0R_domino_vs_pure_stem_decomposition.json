@@ -1,0 +1,1017 @@
+{
+  "experiment": "Exp600 (600-Experiment Grand Milestone): Seam-Controlled Decomposition of Currier-B 16L/0R Asymmetry (Character Domino vs Pure Syntax)",
+  "summary": [
+    {
+      "ablation": "1_Ending_vs_Ending (Exp594_Ref: NearL vs FarR)",
+      "n_left": 16,
+      "n_right": 0,
+      "n_symmetric": 4,
+      "mean_jsd_l": 0.1634,
+      "mean_jsd_r": 0.0753,
+      "mean_asym": 0.0881,
+      "median_asym": 0.0631,
+      "top3_left": [
+        "aiin(+0.371)",
+        "al(+0.250)",
+        "y(+0.160)"
+      ],
+      "top3_right": [
+        "or(-0.010)",
+        "qokar(-0.007)",
+        "okaiin(+0.011)"
+      ]
+    },
+    {
+      "ablation": "2_Onset_vs_Onset (FlippedSeam: FarL vs NearR)",
+      "n_left": 1,
+      "n_right": 10,
+      "n_symmetric": 9,
+      "mean_jsd_l": 0.1343,
+      "mean_jsd_r": 0.176,
+      "mean_asym": -0.0418,
+      "median_asym": -0.0461,
+      "top3_left": [
+        "aiin(+0.092)",
+        "al(+0.043)",
+        "y(+0.004)"
+      ],
+      "top3_right": [
+        "or(-0.207)",
+        "ar(-0.096)",
+        "shedy(-0.079)"
+      ]
+    },
+    {
+      "ablation": "3_NearSeam_Symmetric (NearL_End vs NearR_Onset)",
+      "n_left": 5,
+      "n_right": 10,
+      "n_symmetric": 5,
+      "mean_jsd_l": 0.1634,
+      "mean_jsd_r": 0.176,
+      "mean_asym": -0.0127,
+      "median_asym": -0.0312,
+      "top3_left": [
+        "aiin(+0.247)",
+        "al(+0.136)",
+        "y(+0.070)"
+      ],
+      "top3_right": [
+        "or(-0.210)",
+        "qokar(-0.119)",
+        "okaiin(-0.084)"
+      ]
+    },
+    {
+      "ablation": "4_FarSide_DominoFree (FarL_Onset vs FarR_End)",
+      "n_left": 18,
+      "n_right": 0,
+      "n_symmetric": 2,
+      "mean_jsd_l": 0.1343,
+      "mean_jsd_r": 0.0753,
+      "mean_asym": 0.059,
+      "median_asym": 0.048,
+      "top3_left": [
+        "aiin(+0.216)",
+        "al(+0.156)",
+        "y(+0.095)"
+      ],
+      "top3_right": [
+        "or(-0.007)",
+        "qokedy(+0.019)",
+        "qokeedy(+0.024)"
+      ]
+    },
+    {
+      "ablation": "5_WholeWord_Symmetric (Top60_Word L vs R)",
+      "n_left": 4,
+      "n_right": 2,
+      "n_symmetric": 14,
+      "mean_jsd_l": 0.1314,
+      "mean_jsd_r": 0.1222,
+      "mean_asym": 0.0092,
+      "median_asym": -0.0045,
+      "top3_left": [
+        "aiin(+0.183)",
+        "al(+0.086)",
+        "daiin(+0.044)"
+      ],
+      "top3_right": [
+        "or(-0.104)",
+        "ol(-0.045)",
+        "okaiin(-0.031)"
+      ]
+    }
+  ],
+  "ablations_detail": [
+    {
+      "ablation": "1_Ending_vs_Ending (Exp594_Ref: NearL vs FarR)",
+      "n_left": 16,
+      "n_right": 0,
+      "n_symmetric": 4,
+      "mean_jsd_l": 0.1634,
+      "mean_jsd_r": 0.0753,
+      "mean_asym": 0.0881,
+      "median_asym": 0.0631,
+      "top3_left": [
+        "aiin(+0.371)",
+        "al(+0.250)",
+        "y(+0.160)"
+      ],
+      "top3_right": [
+        "or(-0.010)",
+        "qokar(-0.007)",
+        "okaiin(+0.011)"
+      ],
+      "per_word": [
+        {
+          "word": "aiin",
+          "n": 367,
+          "jsd_l": 0.4297,
+          "jsd_r": 0.0585,
+          "asym": 0.3712,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "al",
+          "n": 185,
+          "jsd_l": 0.3258,
+          "jsd_r": 0.0763,
+          "asym": 0.2496,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "y",
+          "n": 164,
+          "jsd_l": 0.2466,
+          "jsd_r": 0.0863,
+          "asym": 0.1603,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "ar",
+          "n": 264,
+          "jsd_l": 0.2274,
+          "jsd_r": 0.0876,
+          "asym": 0.1398,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokeey",
+          "n": 262,
+          "jsd_l": 0.176,
+          "jsd_r": 0.0681,
+          "asym": 0.1079,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokedy",
+          "n": 272,
+          "jsd_l": 0.2023,
+          "jsd_r": 0.097,
+          "asym": 0.1053,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokeedy",
+          "n": 307,
+          "jsd_l": 0.191,
+          "jsd_r": 0.094,
+          "asym": 0.097,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "shedy",
+          "n": 420,
+          "jsd_l": 0.1348,
+          "jsd_r": 0.0625,
+          "asym": 0.0723,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "chedy",
+          "n": 491,
+          "jsd_l": 0.1075,
+          "jsd_r": 0.038,
+          "asym": 0.0695,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "daiin",
+          "n": 305,
+          "jsd_l": 0.1296,
+          "jsd_r": 0.0626,
+          "asym": 0.067,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokal",
+          "n": 169,
+          "jsd_l": 0.141,
+          "jsd_r": 0.0817,
+          "asym": 0.0593,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "shey",
+          "n": 201,
+          "jsd_l": 0.1395,
+          "jsd_r": 0.0827,
+          "asym": 0.0568,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "ol",
+          "n": 422,
+          "jsd_l": 0.0957,
+          "jsd_r": 0.0405,
+          "asym": 0.0552,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "chey",
+          "n": 247,
+          "jsd_l": 0.1256,
+          "jsd_r": 0.0711,
+          "asym": 0.0545,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "dar",
+          "n": 184,
+          "jsd_l": 0.103,
+          "jsd_r": 0.0628,
+          "asym": 0.0402,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokain",
+          "n": 275,
+          "jsd_l": 0.1419,
+          "jsd_r": 0.1043,
+          "asym": 0.0376,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokaiin",
+          "n": 243,
+          "jsd_l": 0.0929,
+          "jsd_r": 0.0674,
+          "asym": 0.0255,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "okaiin",
+          "n": 168,
+          "jsd_l": 0.0763,
+          "jsd_r": 0.0652,
+          "asym": 0.0111,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokar",
+          "n": 141,
+          "jsd_l": 0.0959,
+          "jsd_r": 0.1035,
+          "asym": -0.0075,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "or",
+          "n": 259,
+          "jsd_l": 0.0849,
+          "jsd_r": 0.095,
+          "asym": -0.0101,
+          "role": "SYMMETRIC"
+        }
+      ]
+    },
+    {
+      "ablation": "2_Onset_vs_Onset (FlippedSeam: FarL vs NearR)",
+      "n_left": 1,
+      "n_right": 10,
+      "n_symmetric": 9,
+      "mean_jsd_l": 0.1343,
+      "mean_jsd_r": 0.176,
+      "mean_asym": -0.0418,
+      "median_asym": -0.0461,
+      "top3_left": [
+        "aiin(+0.092)",
+        "al(+0.043)",
+        "y(+0.004)"
+      ],
+      "top3_right": [
+        "or(-0.207)",
+        "ar(-0.096)",
+        "shedy(-0.079)"
+      ],
+      "per_word": [
+        {
+          "word": "aiin",
+          "n": 367,
+          "jsd_l": 0.2748,
+          "jsd_r": 0.1823,
+          "asym": 0.0925,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "al",
+          "n": 185,
+          "jsd_l": 0.2322,
+          "jsd_r": 0.1897,
+          "asym": 0.0425,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "y",
+          "n": 164,
+          "jsd_l": 0.1808,
+          "jsd_r": 0.1769,
+          "asym": 0.0038,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokal",
+          "n": 169,
+          "jsd_l": 0.1594,
+          "jsd_r": 0.1679,
+          "asym": -0.0085,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokeey",
+          "n": 262,
+          "jsd_l": 0.1093,
+          "jsd_r": 0.1213,
+          "asym": -0.012,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "chedy",
+          "n": 491,
+          "jsd_l": 0.0928,
+          "jsd_r": 0.1077,
+          "asym": -0.0149,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokedy",
+          "n": 272,
+          "jsd_l": 0.1162,
+          "jsd_r": 0.1348,
+          "asym": -0.0186,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "daiin",
+          "n": 305,
+          "jsd_l": 0.123,
+          "jsd_r": 0.1504,
+          "asym": -0.0274,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "dar",
+          "n": 184,
+          "jsd_l": 0.114,
+          "jsd_r": 0.15,
+          "asym": -0.0359,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokain",
+          "n": 275,
+          "jsd_l": 0.1377,
+          "jsd_r": 0.1773,
+          "asym": -0.0396,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "qokeedy",
+          "n": 307,
+          "jsd_l": 0.1177,
+          "jsd_r": 0.1702,
+          "asym": -0.0525,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "qokar",
+          "n": 141,
+          "jsd_l": 0.1623,
+          "jsd_r": 0.2154,
+          "asym": -0.0531,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "shey",
+          "n": 201,
+          "jsd_l": 0.1427,
+          "jsd_r": 0.2005,
+          "asym": -0.0578,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "okaiin",
+          "n": 168,
+          "jsd_l": 0.0994,
+          "jsd_r": 0.1599,
+          "asym": -0.0605,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "chey",
+          "n": 247,
+          "jsd_l": 0.1198,
+          "jsd_r": 0.1877,
+          "asym": -0.0679,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "qokaiin",
+          "n": 243,
+          "jsd_l": 0.1004,
+          "jsd_r": 0.1708,
+          "asym": -0.0704,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "ol",
+          "n": 422,
+          "jsd_l": 0.0787,
+          "jsd_r": 0.1513,
+          "asym": -0.0727,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "shedy",
+          "n": 420,
+          "jsd_l": 0.1008,
+          "jsd_r": 0.1798,
+          "asym": -0.079,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "ar",
+          "n": 264,
+          "jsd_l": 0.1348,
+          "jsd_r": 0.2311,
+          "asym": -0.0963,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "or",
+          "n": 259,
+          "jsd_l": 0.0882,
+          "jsd_r": 0.2954,
+          "asym": -0.2072,
+          "role": "RIGHT_GOVERNING"
+        }
+      ]
+    },
+    {
+      "ablation": "3_NearSeam_Symmetric (NearL_End vs NearR_Onset)",
+      "n_left": 5,
+      "n_right": 10,
+      "n_symmetric": 5,
+      "mean_jsd_l": 0.1634,
+      "mean_jsd_r": 0.176,
+      "mean_asym": -0.0127,
+      "median_asym": -0.0312,
+      "top3_left": [
+        "aiin(+0.247)",
+        "al(+0.136)",
+        "y(+0.070)"
+      ],
+      "top3_right": [
+        "or(-0.210)",
+        "qokar(-0.119)",
+        "okaiin(-0.084)"
+      ],
+      "per_word": [
+        {
+          "word": "aiin",
+          "n": 367,
+          "jsd_l": 0.4297,
+          "jsd_r": 0.1823,
+          "asym": 0.2474,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "al",
+          "n": 185,
+          "jsd_l": 0.3258,
+          "jsd_r": 0.1897,
+          "asym": 0.1362,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "y",
+          "n": 164,
+          "jsd_l": 0.2466,
+          "jsd_r": 0.1769,
+          "asym": 0.0696,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokedy",
+          "n": 272,
+          "jsd_l": 0.2023,
+          "jsd_r": 0.1348,
+          "asym": 0.0675,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokeey",
+          "n": 262,
+          "jsd_l": 0.176,
+          "jsd_r": 0.1213,
+          "asym": 0.0547,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokeedy",
+          "n": 307,
+          "jsd_l": 0.191,
+          "jsd_r": 0.1702,
+          "asym": 0.0208,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "chedy",
+          "n": 491,
+          "jsd_l": 0.1075,
+          "jsd_r": 0.1077,
+          "asym": -0.0002,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "ar",
+          "n": 264,
+          "jsd_l": 0.2274,
+          "jsd_r": 0.2311,
+          "asym": -0.0037,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "daiin",
+          "n": 305,
+          "jsd_l": 0.1296,
+          "jsd_r": 0.1504,
+          "asym": -0.0208,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokal",
+          "n": 169,
+          "jsd_l": 0.141,
+          "jsd_r": 0.1679,
+          "asym": -0.0269,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokain",
+          "n": 275,
+          "jsd_l": 0.1419,
+          "jsd_r": 0.1773,
+          "asym": -0.0354,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "shedy",
+          "n": 420,
+          "jsd_l": 0.1348,
+          "jsd_r": 0.1798,
+          "asym": -0.045,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "dar",
+          "n": 184,
+          "jsd_l": 0.103,
+          "jsd_r": 0.15,
+          "asym": -0.047,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "ol",
+          "n": 422,
+          "jsd_l": 0.0957,
+          "jsd_r": 0.1513,
+          "asym": -0.0556,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "shey",
+          "n": 201,
+          "jsd_l": 0.1395,
+          "jsd_r": 0.2005,
+          "asym": -0.0611,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "chey",
+          "n": 247,
+          "jsd_l": 0.1256,
+          "jsd_r": 0.1877,
+          "asym": -0.0621,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "qokaiin",
+          "n": 243,
+          "jsd_l": 0.0929,
+          "jsd_r": 0.1708,
+          "asym": -0.0779,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "okaiin",
+          "n": 168,
+          "jsd_l": 0.0763,
+          "jsd_r": 0.1599,
+          "asym": -0.0836,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "qokar",
+          "n": 141,
+          "jsd_l": 0.0959,
+          "jsd_r": 0.2154,
+          "asym": -0.1195,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "or",
+          "n": 259,
+          "jsd_l": 0.0849,
+          "jsd_r": 0.2954,
+          "asym": -0.2105,
+          "role": "RIGHT_GOVERNING"
+        }
+      ]
+    },
+    {
+      "ablation": "4_FarSide_DominoFree (FarL_Onset vs FarR_End)",
+      "n_left": 18,
+      "n_right": 0,
+      "n_symmetric": 2,
+      "mean_jsd_l": 0.1343,
+      "mean_jsd_r": 0.0753,
+      "mean_asym": 0.059,
+      "median_asym": 0.048,
+      "top3_left": [
+        "aiin(+0.216)",
+        "al(+0.156)",
+        "y(+0.095)"
+      ],
+      "top3_right": [
+        "or(-0.007)",
+        "qokedy(+0.019)",
+        "qokeedy(+0.024)"
+      ],
+      "per_word": [
+        {
+          "word": "aiin",
+          "n": 367,
+          "jsd_l": 0.2748,
+          "jsd_r": 0.0585,
+          "asym": 0.2164,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "al",
+          "n": 185,
+          "jsd_l": 0.2322,
+          "jsd_r": 0.0763,
+          "asym": 0.1559,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "y",
+          "n": 164,
+          "jsd_l": 0.1808,
+          "jsd_r": 0.0863,
+          "asym": 0.0945,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokal",
+          "n": 169,
+          "jsd_l": 0.1594,
+          "jsd_r": 0.0817,
+          "asym": 0.0777,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "daiin",
+          "n": 305,
+          "jsd_l": 0.123,
+          "jsd_r": 0.0626,
+          "asym": 0.0604,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "shey",
+          "n": 201,
+          "jsd_l": 0.1427,
+          "jsd_r": 0.0827,
+          "asym": 0.06,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokar",
+          "n": 141,
+          "jsd_l": 0.1623,
+          "jsd_r": 0.1035,
+          "asym": 0.0589,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "chedy",
+          "n": 491,
+          "jsd_l": 0.0928,
+          "jsd_r": 0.038,
+          "asym": 0.0548,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "dar",
+          "n": 184,
+          "jsd_l": 0.114,
+          "jsd_r": 0.0628,
+          "asym": 0.0512,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "chey",
+          "n": 247,
+          "jsd_l": 0.1198,
+          "jsd_r": 0.0711,
+          "asym": 0.0487,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "ar",
+          "n": 264,
+          "jsd_l": 0.1348,
+          "jsd_r": 0.0876,
+          "asym": 0.0473,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokeey",
+          "n": 262,
+          "jsd_l": 0.1093,
+          "jsd_r": 0.0681,
+          "asym": 0.0412,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "shedy",
+          "n": 420,
+          "jsd_l": 0.1008,
+          "jsd_r": 0.0625,
+          "asym": 0.0382,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "ol",
+          "n": 422,
+          "jsd_l": 0.0787,
+          "jsd_r": 0.0405,
+          "asym": 0.0381,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "okaiin",
+          "n": 168,
+          "jsd_l": 0.0994,
+          "jsd_r": 0.0652,
+          "asym": 0.0343,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokain",
+          "n": 275,
+          "jsd_l": 0.1377,
+          "jsd_r": 0.1043,
+          "asym": 0.0334,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokaiin",
+          "n": 243,
+          "jsd_l": 0.1004,
+          "jsd_r": 0.0674,
+          "asym": 0.033,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokeedy",
+          "n": 307,
+          "jsd_l": 0.1177,
+          "jsd_r": 0.094,
+          "asym": 0.0236,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokedy",
+          "n": 272,
+          "jsd_l": 0.1162,
+          "jsd_r": 0.097,
+          "asym": 0.0192,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "or",
+          "n": 259,
+          "jsd_l": 0.0882,
+          "jsd_r": 0.095,
+          "asym": -0.0068,
+          "role": "SYMMETRIC"
+        }
+      ]
+    },
+    {
+      "ablation": "5_WholeWord_Symmetric (Top60_Word L vs R)",
+      "n_left": 4,
+      "n_right": 2,
+      "n_symmetric": 14,
+      "mean_jsd_l": 0.1314,
+      "mean_jsd_r": 0.1222,
+      "mean_asym": 0.0092,
+      "median_asym": -0.0045,
+      "top3_left": [
+        "aiin(+0.183)",
+        "al(+0.086)",
+        "daiin(+0.044)"
+      ],
+      "top3_right": [
+        "or(-0.104)",
+        "ol(-0.045)",
+        "okaiin(-0.031)"
+      ],
+      "per_word": [
+        {
+          "word": "aiin",
+          "n": 367,
+          "jsd_l": 0.2942,
+          "jsd_r": 0.1107,
+          "asym": 0.1835,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "al",
+          "n": 185,
+          "jsd_l": 0.2044,
+          "jsd_r": 0.1182,
+          "asym": 0.0862,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "daiin",
+          "n": 305,
+          "jsd_l": 0.1265,
+          "jsd_r": 0.0823,
+          "asym": 0.0442,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokeey",
+          "n": 262,
+          "jsd_l": 0.1337,
+          "jsd_r": 0.0921,
+          "asym": 0.0416,
+          "role": "LEFT_TRIGGERED"
+        },
+        {
+          "word": "qokedy",
+          "n": 272,
+          "jsd_l": 0.1484,
+          "jsd_r": 0.1115,
+          "asym": 0.037,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "y",
+          "n": 164,
+          "jsd_l": 0.1613,
+          "jsd_r": 0.1311,
+          "asym": 0.0302,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "ar",
+          "n": 264,
+          "jsd_l": 0.15,
+          "jsd_r": 0.1277,
+          "asym": 0.0223,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "chedy",
+          "n": 491,
+          "jsd_l": 0.092,
+          "jsd_r": 0.0851,
+          "asym": 0.0068,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokeedy",
+          "n": 307,
+          "jsd_l": 0.1523,
+          "jsd_r": 0.1504,
+          "asym": 0.0019,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "chey",
+          "n": 247,
+          "jsd_l": 0.113,
+          "jsd_r": 0.1156,
+          "asym": -0.0026,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokal",
+          "n": 169,
+          "jsd_l": 0.1325,
+          "jsd_r": 0.1389,
+          "asym": -0.0064,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokaiin",
+          "n": 243,
+          "jsd_l": 0.1136,
+          "jsd_r": 0.1201,
+          "asym": -0.0065,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokain",
+          "n": 275,
+          "jsd_l": 0.1309,
+          "jsd_r": 0.1389,
+          "asym": -0.008,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "shedy",
+          "n": 420,
+          "jsd_l": 0.0988,
+          "jsd_r": 0.1087,
+          "asym": -0.0099,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "qokar",
+          "n": 141,
+          "jsd_l": 0.1453,
+          "jsd_r": 0.1599,
+          "asym": -0.0146,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "shey",
+          "n": 201,
+          "jsd_l": 0.1187,
+          "jsd_r": 0.1353,
+          "asym": -0.0166,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "dar",
+          "n": 184,
+          "jsd_l": 0.0818,
+          "jsd_r": 0.1055,
+          "asym": -0.0237,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "okaiin",
+          "n": 168,
+          "jsd_l": 0.0953,
+          "jsd_r": 0.1265,
+          "asym": -0.0312,
+          "role": "SYMMETRIC"
+        },
+        {
+          "word": "ol",
+          "n": 422,
+          "jsd_l": 0.0528,
+          "jsd_r": 0.0983,
+          "asym": -0.0455,
+          "role": "RIGHT_GOVERNING"
+        },
+        {
+          "word": "or",
+          "n": 259,
+          "jsd_l": 0.0828,
+          "jsd_r": 0.187,
+          "asym": -0.1042,
+          "role": "RIGHT_GOVERNING"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 186 (600-Exp Grand Milestone): Currier-A sho-&gt;GALLOWS (Exp599), Seam-Controlled Decomposition (Exp600) &amp; Symmetric Mirror Showdown (Exp601)">
+  <title>Figure 186 (600-Exp Grand Milestone): Currier-A sho-&gt;GALLOWS (Exp599), Seam-Controlled Decomposition (Exp600) &amp; Symmetric Mirror Showdown (Exp601)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 186 (600-Exp Grand Milestone) — sho-&gt;GALLOWS (Exp599), Seam Audit (Exp600) &amp; Symmetric Mirror Showdown (Exp601)</text>
+  <text x="28" y="54" class="note">sho governs right GALLOWS (OR=4.61, p=6.1e-9) | Exp600 resolves 16L/0R seam confound -&gt; true 4L(aiin/al/daiin) + 2R(or/ol) | Symmetric Whole-Word aligns MS 408 with mixed syntax</text>
+  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Currier-A Right-Governing `sho` &amp; Currier-B Fate (Exp599)</text>
+  <text x="136" y="120" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">sho -> GALLOWS</text>
+  <rect x="142" y="111" width="71.5" height="8" rx="2" fill="#059669"/>
+  <text x="218.5" y="120" class="val" style="font-size:5.7px;fill:#059669">25.2% vs 6.8% bg (OR=4.61, p=6.1e-9!)</text>
+  <text x="136" y="151" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">sho -> da- (avoid)</text>
+  <rect x="142" y="142" width="6.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="153.0" y="151" class="val" style="font-size:5.7px;fill:#dc2626">1.9% vs 9.8% bg (OR=0.18, p=0.0038)</text>
+  <text x="136" y="182" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">sho Cur-A vs Cur-B</text>
+  <rect x="142" y="173" width="72.2" height="8" rx="2" fill="#2563eb"/>
+  <text x="219.2" y="182" class="val" style="font-size:5.7px;fill:#2563eb">Cur-A 103 (9.2/k) -&gt; Cur-B 14 (0.6/k, -15.2x, p=1.3e-35)</text>
+  <text x="136" y="213" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">shedy Cur-A -&gt; B</text>
+  <rect x="142" y="204" width="80.8" height="8" rx="2" fill="#7c3aed"/>
+  <text x="227.8" y="213" class="val" style="font-size:5.7px;fill:#7c3aed">Cur-A 2 (0.2/k) -&gt; Cur-B 420 (18.3/k, +100x, p=2.9e-69)</text>
+  <text x="40" y="252" class="val" style="font-size:6.1px;fill:#059669">`sho` is a Currier-A GALLOWS-governing head (replaced by `shedy/shey` in Currier-B).</text>
+  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. 600-Exp Milestone: 5 Seam Ablations on Currier-B Top-20 (Exp600)</text>
+  <line x1="205.0" y1="312" x2="205.0" y2="444" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <text x="122" y="328" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">1. End vs End (Ref)</text>
+  <rect x="205.0" y="320" width="68.7" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="292" y="328" class="val" style="font-size:5.7px;fill:#2563eb">16L/0R (+0.088b)</text>
+  <text x="122" y="352" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">2. Ons vs Ons (Flip)</text>
+  <rect x="172.4" y="344" width="32.6" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="292" y="352" class="val" style="font-size:5.7px;fill:#dc2626">1L/10R (-0.042b)</text>
+  <text x="122" y="376" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">3. NearSeam (Sym)</text>
+  <rect x="195.1" y="368" width="9.9" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="292" y="376" class="val" style="font-size:5.7px;fill:#dc2626">5L/10R (-0.013b)</text>
+  <text x="122" y="400" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">4. FarSide (NoDom)</text>
+  <rect x="205.0" y="392" width="46.0" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="292" y="400" class="val" style="font-size:5.7px;fill:#2563eb">18L/0R (+0.059b)</text>
+  <text x="122" y="424" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">5. WholeWord (Sym)</text>
+  <rect x="205.0" y="416" width="7.2" height="8" rx="1.5" fill="#059669"/>
+  <text x="292" y="424" class="val" style="font-size:5.7px;fill:#059669">4L/2R (+0.009b)</text>
+  <text x="40" y="460" class="val" style="font-size:6.1px;fill:#059669">True Whole-Word: LEFT = aiin(+0.18), al(+0.09), daiin(+0.04) | RIGHT = or(-0.10), ol(-0.05)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 100%-Symmetric Whole-Word JSD vs Mirror Corpora (Exp601 勝負手)</text>
+  <line x1="695.0" y1="108" x2="695.0" y2="404" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <text x="689.0" y="106" text-anchor="end" class="axis" style="font-size:5.8px;fill:#dc2626">&lt;- Right-Gov</text>
+  <text x="701.0" y="106" class="axis" style="font-size:5.8px;fill:#059669">Left-Trig -&gt;</text>
+  <text x="482" y="125" class="val" style="font-size:5.8px;fill:#059669">MS408_CurrierB</text>
+  <rect x="695.0" y="118" width="27.6" height="7" rx="1.5" fill="#059669"/>
+  <text x="780" y="125" class="axis" style="font-size:5.6px;fill:#334155">3L/2R (+0.009b)</text>
+  <text x="482" y="150" class="val" style="font-size:5.8px;fill:#059669">MS408_CurrierA</text>
+  <rect x="695.0" y="143" width="5.1" height="7" rx="1.5" fill="#059669"/>
+  <text x="780" y="150" class="axis" style="font-size:5.6px;fill:#334155">2L/7R (+0.002b)</text>
+  <text x="482" y="175" class="val" style="font-size:5.8px;fill:#64748b">MS408_CurrierB_Shuffled</text>
+  <rect x="686.0" y="168" width="9.0" height="7" rx="1.5" fill="#64748b"/>
+  <text x="780" y="175" class="axis" style="font-size:5.6px;fill:#334155">0L/0R (-0.003b)</text>
+  <text x="482" y="200" class="val" style="font-size:5.8px;fill:#dc2626">Latin_Celsus (Fwd)</text>
+  <rect x="695.0" y="193" width="6.9" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="780" y="200" class="axis" style="font-size:5.6px;fill:#334155">9L/9R (+0.002b)</text>
+  <text x="482" y="225" class="val" style="font-size:5.8px;fill:#2563eb">Latin_Celsus (MIRROR)</text>
+  <rect x="687.8" y="218" width="7.2" height="7" rx="1.5" fill="#2563eb"/>
+  <text x="780" y="225" class="axis" style="font-size:5.6px;fill:#334155">9L/9R (-0.002b)</text>
+  <text x="482" y="250" class="val" style="font-size:5.8px;fill:#dc2626">Latin_Apicius (Fwd)</text>
+  <rect x="695.0" y="243" width="3.0" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="780" y="250" class="axis" style="font-size:5.6px;fill:#334155">1L/6R (+0.001b)</text>
+  <text x="482" y="275" class="val" style="font-size:5.8px;fill:#2563eb">Latin_Apicius (MIRROR)</text>
+  <rect x="692.0" y="268" width="3.0" height="7" rx="1.5" fill="#2563eb"/>
+  <text x="780" y="275" class="axis" style="font-size:5.6px;fill:#334155">6L/1R (-0.001b)</text>
+  <text x="482" y="300" class="val" style="font-size:5.8px;fill:#dc2626">Latin_Macer (Fwd)</text>
+  <rect x="695.0" y="293" width="54.9" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="780" y="300" class="axis" style="font-size:5.6px;fill:#334155">5L/3R (+0.018b)</text>
+  <text x="482" y="325" class="val" style="font-size:5.8px;fill:#dc2626">Old_Italian (Fwd)</text>
+  <rect x="639.2" y="318" width="55.8" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="780" y="325" class="axis" style="font-size:5.6px;fill:#334155">7L/12R (-0.019b)</text>
+  <text x="482" y="350" class="val" style="font-size:5.8px;fill:#2563eb">Old_Italian (MIRROR)</text>
+  <rect x="695.0" y="343" width="55.5" height="7" rx="1.5" fill="#2563eb"/>
+  <text x="780" y="350" class="axis" style="font-size:5.6px;fill:#334155">12L/7R (+0.018b)</text>
+  <text x="482" y="375" class="val" style="font-size:5.8px;fill:#dc2626">Classical_Chinese_Bencao</text>
+  <rect x="695.0" y="368" width="3.0" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="780" y="375" class="axis" style="font-size:5.6px;fill:#334155">8L/4R (+0.001b)</text>
+  <line x1="482" y1="412" x2="880" y2="412" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="429" class="val" style="font-size:6.2px;fill:#059669">Shuffled NegCtrl = EXACT 0L/0R/20Sym! Mirror-Reversal flips Old Italian 7L/12R -&gt; 12L/7R!</text>
+  <text x="482" y="446" class="val" style="font-size:6.2px;fill:#2563eb">MS 408 Cur-B (3L/2R, +0.009b) &amp; Cur-A (2L/7R) match MIXED syntax (Macer/Apicius/Bencao)!</text>
+  <text x="482" y="463" class="axis" style="font-size:5.9px;fill:#64748b">Exp600+601 cleanly narrow Exp594/598 seam bias; 0 historical plaintext words claimed.</text>
+  <text x="28" y="498" class="note">v15.66.0 (600-Exp Grand Milestone, Exp599-601): sho-&gt;GALLOWS (p=6.1e-9); Exp600 solves 16L/0R seam confound; MS 408 has BOTH true postpositives (aiin/al/daiin) &amp; heads (or/ol/sho); 0 plaintext.</text>
+</svg>

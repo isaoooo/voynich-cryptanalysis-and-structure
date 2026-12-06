@@ -17310,6 +17310,89 @@ def build_fig185_exp596_598(r596: dict, r597: dict, r598: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig186_exp599_601(r599: dict, r600: dict, r601: dict) -> str:
+    """Fig. 186 (v15.66.0 / 600-Exp Grand Milestone): Currier-A sho->GALLOWS, Seam-Controlled 16L/0R Self-Correction & Symmetric Whole-Word Mirror Showdown."""
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 186 (600-Exp Grand Milestone): Currier-A sho->GALLOWS (Exp599), Seam-Controlled Decomposition (Exp600) & Symmetric Mirror Showdown (Exp601)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 186 (600-Exp Grand Milestone) — sho-&gt;GALLOWS (Exp599), Seam Audit (Exp600) &amp; Symmetric Mirror Showdown (Exp601)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="note">sho governs right GALLOWS (OR=4.61, p=6.1e-9) | Exp600 resolves 16L/0R seam confound -&gt; true 4L(aiin/al/daiin) + 2R(or/ol) | Symmetric Whole-Word aligns MS 408 with mixed syntax</text>'
+    )
+
+    # Panel A (Top-Left): Exp599 Currier-A `sho` Right-Government & Currier-B Fate
+    lines.append('  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Currier-A Right-Governing `sho` &amp; Currier-B Fate (Exp599)</text>')
+    sho_p = r599["sho_currier_a_right_profile"]["next_prefix_enrichment"]
+    g_row = sho_p[0]
+    da_row = sho_p[-1]
+    ab_map = {x["word"]: x for x in r599["currier_a_vs_b_frequency_shift"]}
+    a_rows = [
+        ("sho -> GALLOWS", g_row["pct_after_target"] / 30.0, f'{g_row["pct_after_target"]:.1f}% vs {g_row["pct_bg"]:.1f}% bg (OR={g_row["fisher_or"]:.2f}, p=6.1e-9!)', "#059669"),
+        ("sho -> da- (avoid)", da_row["pct_after_target"] / 30.0, f'{da_row["pct_after_target"]:.1f}% vs {da_row["pct_bg"]:.1f}% bg (OR={da_row["fisher_or"]:.2f}, p=0.0038)', "#dc2626"),
+        ("sho Cur-A vs Cur-B", 0.85, f'Cur-A {ab_map["sho"]["curA_n"]} (9.2/k) -&gt; Cur-B {ab_map["sho"]["curB_n"]} (0.6/k, -15.2x, p=1.3e-35)', "#2563eb"),
+        ("shedy Cur-A -&gt; B", 0.95, f'Cur-A {ab_map["shedy"]["curA_n"]} (0.2/k) -&gt; Cur-B {ab_map["shedy"]["curB_n"]} (18.3/k, +100x, p=2.9e-69)', "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 31
+        bw = min(max(rv * 85.0, 6.0), 85.0)
+        lines.append(f'  <text x="136" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="142" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{142 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="252" class="val" style="font-size:6.1px;fill:#059669">`sho` is a Currier-A GALLOWS-governing head (replaced by `shedy/shey` in Currier-B).</text>')
+
+    # Panel B (Bottom-Left): Exp600 (600-Exp Milestone) 5 Seam-Controlled Ablations
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. 600-Exp Milestone: 5 Seam Ablations on Currier-B Top-20 (Exp600)</text>')
+    bx0 = 205.0
+    lines.append(f'  <line x1="{bx0}" y1="312" x2="{bx0}" y2="444" stroke="#94a3b8" stroke-dasharray="3,2"/>')
+    short_lbls = ["1. End vs End (Ref)", "2. Ons vs Ons (Flip)", "3. NearSeam (Sym)", "4. FarSide (NoDom)", "5. WholeWord (Sym)"]
+    for idx, (ab, sl) in enumerate(zip(r600["summary"], short_lbls)):
+        yc = 324 + idx * 24
+        ma = ab["mean_asym"]
+        bw = min(max(abs(ma) / 0.10 * 78.0, 4.0), 78.0)
+        bx = bx0 if ma >= 0 else bx0 - bw
+        col = "#059669" if idx == 4 else ("#dc2626" if ma < 0 else "#2563eb")
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">{sl}</text>')
+        lines.append(f'  <rect x="{bx:.1f}" y="{yc - 4}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="292" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{col}">{ab["n_left"]}L/{ab["n_right"]}R ({ma:+.3f}b)</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:6.1px;fill:#059669">True Whole-Word: LEFT = aiin(+0.18), al(+0.09), daiin(+0.04) | RIGHT = or(-0.10), ol(-0.05)!</text>')
+
+    # Panel C (Right): Exp601 Symmetric Whole-Word Top-20 Across External & Mirror-Reversed Corpora
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 100%-Symmetric Whole-Word JSD vs Mirror Corpora (Exp601 勝負手)</text>')
+    cx0 = 695.0
+    lines.append(f'  <line x1="{cx0}" y1="108" x2="{cx0}" y2="404" stroke="#94a3b8" stroke-dasharray="3,2"/>')
+    lines.append(f'  <text x="{cx0 - 6}" y="106" text-anchor="end" class="axis" style="font-size:5.8px;fill:#dc2626">&lt;- Right-Gov</text>')
+    lines.append(f'  <text x="{cx0 + 6}" y="106" class="axis" style="font-size:5.8px;fill:#059669">Left-Trig -&gt;</text>')
+    for idx, c in enumerate(r601["corpora"]):
+        yc = 122 + idx * 25
+        ww = c["whole_word_symmetric"]
+        ma = ww["mean_asym"]
+        bw = min(max(abs(ma) / 0.025 * 75.0, 3.0), 75.0)
+        bx = cx0 if ma >= 0 else cx0 - bw
+        nm = c["corpus"].replace("_MirrorReversed_PostPos", " (MIRROR)").replace("_Forward", " (Fwd)").replace("_NegCtrl", "")
+        col = "#059669" if "MS408_Currier" in c["corpus"] and "Shuf" not in c["corpus"] else (
+            "#64748b" if "Shuf" in c["corpus"] else ("#2563eb" if "MIRROR" in nm else "#dc2626")
+        )
+        lines.append(f'  <text x="482" y="{yc + 3}" class="val" style="font-size:5.8px;fill:{col}">{nm[:24]}</text>')
+        lines.append(f'  <rect x="{bx:.1f}" y="{yc - 4}" width="{bw:.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="780" y="{yc + 3}" class="axis" style="font-size:5.6px;fill:#334155">{ww["n_left"]}L/{ww["n_right"]}R ({ma:+.3f}b)</text>')
+    lines.append('  <line x1="482" y1="412" x2="880" y2="412" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="429" class="val" style="font-size:6.2px;fill:#059669">Shuffled NegCtrl = EXACT 0L/0R/20Sym! Mirror-Reversal flips Old Italian 7L/12R -&gt; 12L/7R!</text>')
+    lines.append('  <text x="482" y="446" class="val" style="font-size:6.2px;fill:#2563eb">MS 408 Cur-B (3L/2R, +0.009b) &amp; Cur-A (2L/7R) match MIXED syntax (Macer/Apicius/Bencao)!</text>')
+    lines.append('  <text x="482" y="463" class="axis" style="font-size:5.9px;fill:#64748b">Exp600+601 cleanly narrow Exp594/598 seam bias; 0 historical plaintext words claimed.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.66.0 (600-Exp Grand Milestone, Exp599-601): sho-&gt;GALLOWS (p=6.1e-9); Exp600 solves 16L/0R seam confound; MS 408 has BOTH true postpositives (aiin/al/daiin) &amp; heads (or/ol/sho); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17897,6 +17980,9 @@ def generate_figures() -> list[Path]:
     r596 = json.loads((RESULTS_DIR / "exp596_currier_a_top20_function_words_left_vs_right_jsd_atlas.json").read_text(encoding="utf-8"))
     r597 = json.loads((RESULTS_DIR / "exp597_verso_within_paragraph_gradient_physical_trigger_dissection.json").read_text(encoding="utf-8"))
     r598 = json.loads((RESULTS_DIR / "exp598_external_5lang_6corpora_top20_function_words_left_vs_right_atlas_showdown.json").read_text(encoding="utf-8"))
+    r599 = json.loads((RESULTS_DIR / "exp599_currier_a_right_governing_sho_o_syntax_and_currier_b_correspondence.json").read_text(encoding="utf-8"))
+    r600 = json.loads((RESULTS_DIR / "exp600_600exp_milestone_currier_b_16L_0R_domino_vs_pure_stem_decomposition.json").read_text(encoding="utf-8"))
+    r601 = json.loads((RESULTS_DIR / "exp601_external_postpositional_mirror_latin_italian_and_symmetric_word_jsd_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -18084,6 +18170,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig183_exp590_592_590exp_milestone_curA_triggers_verso_qo_and_medieval_corpora.svg", build_fig183_exp590_592(r590, r591, r592)),
         (FIGURES_DIR / "fig184_exp593_595_verso_root_cause_left_triggered_atlas_and_wackernagel_showdown.svg", build_fig184_exp593_595(r593, r594, r595)),
         (FIGURES_DIR / "fig185_exp596_598_curA_atlas_verso_trigger_ols_and_6corpora_showdown.svg", build_fig185_exp596_598(r596, r597, r598)),
+        (FIGURES_DIR / "fig186_exp599_601_600exp_grand_milestone_sho_seam_audit_and_symmetric_mirror_showdown.svg", build_fig186_exp599_601(r599, r600, r601)),
     ]
     written = []
     for path, content in outputs:

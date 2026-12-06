@@ -476,6 +476,9 @@ def sync_paper_numbers() -> Path:
     r596 = load("exp596_currier_a_top20_function_words_left_vs_right_jsd_atlas.json")
     r597 = load("exp597_verso_within_paragraph_gradient_physical_trigger_dissection.json")
     r598 = load("exp598_external_5lang_6corpora_top20_function_words_left_vs_right_atlas_showdown.json")
+    r599 = load("exp599_currier_a_right_governing_sho_o_syntax_and_currier_b_correspondence.json")
+    r600 = load("exp600_600exp_milestone_currier_b_16L_0R_domino_vs_pure_stem_decomposition.json")
+    r601 = load("exp601_external_postpositional_mirror_latin_italian_and_symmetric_word_jsd_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1119,6 +1122,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveNineSixABSharedR}}{{{r596['cross_dialect_currier_a_vs_b']['pearson_r']:.4f}}}",
         f"\\newcommand{{\\ExpFiveNineSevenVersoEyBeta}}{{{r597['currier_b_q20_balneo_ey']['ols_verso']['predictors']['rel_page_y']['std_beta']:.4f}}}",
         f"\\newcommand{{\\ExpFiveNineEightCurBMeanAsym}}{{{r598['corpora'][0]['mean_asym_bits']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveNineNineShoGalOr}}{{{r599['sho_currier_a_right_profile']['next_prefix_enrichment'][0]['fisher_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixZeroZeroWholeWordAsym}}{{{r600['summary'][4]['mean_asym']:.4f}}}",
+        f"\\newcommand{{\\ExpSixZeroOneItMirrorAsym}}{{{r601['corpora'][9]['whole_word_symmetric']['mean_asym']:.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

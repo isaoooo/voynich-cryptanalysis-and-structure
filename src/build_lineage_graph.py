@@ -214,6 +214,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (593, 597, "derived_from", "Multivariate OLS & uniform-width control prove Verso-only gradient is pure page-scale vertical drift (Cur-B -ey rel_page_y p=1.75e-11, line_len p=0.643 NULL; Cur-A qo- p=8.1e-4)"),
     (594, 598, "synthesizes", "External 6-corpora Top-20 Left/Right showdown: MS 408 Cur-B 16L/0R (+0.088b) unmatched by 4/4 European corpora (all negative, 6-13R) and 2/2 Classical Chinese corpora (balanced 7-9L/4-6R)"),
     (596, 598, "synthesizes", "Integrates Currier-A (6L/1R, 85.7% Left) alongside Currier-B (16L/0R) against 6 external historical corpora"),
+    (596, 599, "derived_from", "Currier-A right-governing sho governs right GALLOWS (OR=4.61, p=6.1e-9), avoids da- (p=0.0038), drops 15.2x in Currier-B where shedy surges 100x"),
+    (594, 600, "narrows", "600-Exp Milestone self-correction: 5 seam ablations prove Exp594's 16L/0R was inflated by Ending_vs_Ending domino seam; symmetric Whole-Word yields 4L(aiin/al/daiin) + 2R(or/ol)"),
+    (598, 600, "narrows", "Resolves Ending_vs_Ending seam bias in Exp598 by flipping to Onset_vs_Onset (1L/10R) and 100%-symmetric WholeWord_Top60 (4L/2R)"),
+    (600, 601, "synthesizes", "Symmetric Whole-Word external showdown vs Forward & Mirror-Reversed Latin/Italian & Chinese: Shuffled=0L/0R, Mirror flips Italian 7L/12R->12L/7R, MS 408 matches mixed bidirectional syntax"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
