@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Edy_vs_Ey_Minimal_Pair_Semantic_Context",
-        "title_ja": "疑問1：Exp560で同一ページ内で排他的に切り替わると確定した `-edy` と `-ey`（Q20 r=-0.20, Balneo r=-0.33）は、同じ語幹に付いた最小対（例：`chedy` vs `chey`, `shedy` vs `shey`）で前後の文脈・行内位置がどう違うのか？（W4）",
-        "why_new_ja": "Exp560は段落レベルでの `-edy` vs `-ey` の負相関を確定させたが、同一語幹の `-edy` 語と `-ey` 語が「同じ動詞の時制・法の違い（例：命令形 vs 完了分詞）」のように文脈分離するかは未検証。",
+        "id": "Q1_Edy_vs_In_Pure68_Root_Inventory",
+        "title_ja": "疑問1：Exp564で確定した「`-edy`優位段落 vs `-in`優位段落の本文純68語根の差」（同一ページ内JSD p=0.002・奇数→偶数 r=+0.443）は、具体的にどの語根群（例：`daiin/aiin`系の枠語か、材料・操作語根か）が駆動しているのか？（W4）",
+        "why_new_ja": "Exp564は2モード間で本文語根構成と `qo-` 率（17.9% vs 14.6%）が分離することを証明したが、各モードを駆動する個別語根リストと章ごとの共通性（Q20/Balneo/Herbal-B）は未解体。",
     },
     {
-        "id": "Q2_Edy_vs_In_Strongest_Negative_Tradeoff",
-        "title_ja": "疑問2：Exp560で実は `-edy` vs `-in` が全15組中もっとも強い負相関（r=-0.184, p=8.1e-5）を示したが、`-in` 優位段落（例：`daiin/aiin`系）は `-edy` 優位段落と何が違うのか？（W1/W2）",
-        "why_new_ja": "Exp541で `-in` と `-edy` はともに段落末で増える一方、Exp560では本文全体で強く反発することが判明。本文中の `-in` 優位モードと `-edy` 優位モードの語彙・長さ・位置の違いは未解体。",
+        "id": "Q2_Edy_vs_Ey_Minimal_Pair_Section_and_LeftContext",
+        "title_ja": "疑問2：Exp563で確定した同一語幹 `-edy` vs `-ey` の最小対差（`-edy`が+0.060後ろ・次語`qo-`を+8.5pp誘発）は、Q20・Balneo・Herbal-Bの各章単独でも不変か？また直前語（左文脈）は `-ey` と `-edy` をどう選別するか？（W4）",
+        "why_new_ja": "Exp563はCurrier-B全体で24最小対の右側・位置差を確定させたが、章別不変性と左文脈（何が来ると `-ey` でなく `-edy` になるか）は未検証。",
     },
     {
-        "id": "Q3_External_Latin_Verb_Endings_vs_MS408_Edy_Ey_Direct_Map",
-        "title_ja": "疑問3：【外部勝負手枠】MS 408の6大接尾辞（`-edy, -ey, -in, -or, -ol, -y`）の「行内位置 × 段落間交代 × 遷移PMI」の3軸プロファイルを、本物のラテン語手順書『アピキウス』『ケルスス』の6大活用語尾（命令動詞・定形動詞・対格・奪格・属格等）と1対1直接照合できるか？（W3）",
-        "why_new_ja": "Exp562でMS 408の `-edy/-ey` vs `-or/-ol` が『アピキウス』の動詞 vs 名詞交代と一致する一方、挿絵色彩とは無相関と判明。次は外部ラテン手順書の具体的な活用語尾クラスとの1対1構造対応（全6!=720順列検定）で意味役割を直接絞り込む。",
+        "id": "Q3_Cross_Language_and_Physical_Anchor_Suffix_Test",
+        "title_ja": "疑問3：【外部勝負手枠】Exp565の6×6接尾辞遷移対応（r=+0.545）は、アピキウスだけでなく負対照ウィトルウィウス建築論でも全く同等に成立し「ラテン語固有のレシピ特異性」ではなく「汎用的な動詞／名詞フロー」と判明した。古イタリア語など非ラテン語中世コーパスや、薬学`@Lf`植物 vs `@Lc`薬瓶・黄道帯・`f116v`物理アンカーに直接ぶつけると差がつくか？（W3）",
+        "why_new_ja": "Exp565の厳密検証（対角除外・二重中心化・負対照）で汎用ラテン語構文フローまでは確認されたが、言語特異性（ラテン語 vs 古イタリア語）と物理アンカー上での接尾辞6種の役割差は未検証。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーとの照合を継続する。",
+        "why_new_ja": "Exp134/142/520/565が示した通り内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lf/Lcラベル等の物理アンカーとの照合を継続する。",
     },
 ]
 
@@ -369,6 +369,7 @@ EXPLICIT_STATUS = {
     544: ("partial", "Dominant Line-0 Top-6 framing root weakly coheres body root profiles (p=0.001, blind p=0.024) but is null for paragraph length (p=0.493) and Q20-only (p=0.094)"),
     547: ("null", "Within-folio paragraph dispersion ranking of pure-68 roots fails blind Odd->Even (r=-0.032, p=0.833) and Q20<->Balneo (p=0.871) replication"),
     554: ("null", "Next-line canonical 1-line template shift after -m is null/borderline (p=0.058, switch p=0.679, root cosine p=0.158)"),
+    565: ("partial", "Double-centered zero-diag 6!=720 bijection hits blind Even on Apicius (r=+0.542, p=0.0125), Macer (+0.547), AND Vitruvius NegCtrl (+0.546, p=0.011) equally — generic Latin Verb/Noun flow, not recipe-specific"),
 }
 
 
@@ -519,7 +520,7 @@ def build_ledger() -> dict:
         })
 
     ledger = {
-        "version": "15.53.0",
+        "version": "15.54.0",
         "n_experiments_indexed": len(exp_records),
         "historical_plaintext_words_claimed": 0,
         "unsolved_decipherment_walls": UNSOLVED_DECIPHERMENT_WALLS,

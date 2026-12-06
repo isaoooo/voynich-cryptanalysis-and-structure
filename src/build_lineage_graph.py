@@ -170,6 +170,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (537, 539, "derived_from", "Tests own-body preview across all Currier-B/Other sections"),
     (536, 540, "derived_from", "Word-0 removal control proves full-line Header Mode (17.3x p/f)"),
     (539, 540, "derived_from", "Dissects slot locations of Top-6 framing roots across Line 0"),
+    (560, 563, "derived_from", "Same-stem minimal-pair anatomy of -edy vs -ey (20/24 later, +8.5pp next qo-)"),
+    (560, 564, "derived_from", "Within-folio dissection of EDY_HIGH vs IN_HIGH paragraphs (pure-68 root r=+0.443)"),
+    (562, 565, "derived_from", "Torture-tested 6!=720 bijection of 6 suffixes to Latin inflection classes"),
+    (482, 565, "synthesizes", "Applies double-centered zero-diagonal + NegCtrl safeguard (Vitruvius matches Apicius)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

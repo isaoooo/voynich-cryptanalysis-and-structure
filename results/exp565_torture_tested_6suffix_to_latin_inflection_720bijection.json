@@ -1,0 +1,65 @@
+{
+  "experiment": "Exp565",
+  "title": "Torture-Tested 6! = 720 Bijection: MS 408 6 Suffixes vs Authentic Latin Inflections (Double-Centered, Zero-Diagonal, Blind Odd->Even + NegCtrls)",
+  "prior_check": [
+    "Exp480",
+    "Exp482",
+    "Exp483",
+    "Exp560",
+    "Exp562"
+  ],
+  "ms408_odd_vs_even_double_centered_self_r": 0.8411,
+  "corpora_blind_even_720perm": {
+    "Apicius_Recipes_Target": {
+      "odd_train_best_r": 0.6449,
+      "blind_even_frozen_r": 0.5422,
+      "blind_even_rank_of_720": 9,
+      "blind_even_exact_720perm_p": 0.0125,
+      "even_null_mean_r": 0.0,
+      "even_null_sd_r": 0.2344,
+      "blind_even_z": 2.31,
+      "frozen_odd_mapping": {
+        "ol": "V_ACT",
+        "edy": "V_IMP_INF",
+        "or": "N_NOM_US",
+        "in": "N_ACC_UM",
+        "y": "N_GEN_DAT_IS",
+        "ey": "N_ABL_PL"
+      }
+    },
+    "Macer_Floridus_Verse_Control": {
+      "odd_train_best_r": 0.632,
+      "blind_even_frozen_r": 0.5467,
+      "blind_even_rank_of_720": 4,
+      "blind_even_exact_720perm_p": 0.00556,
+      "even_null_mean_r": 0.0,
+      "even_null_sd_r": 0.2505,
+      "blind_even_z": 2.18,
+      "frozen_odd_mapping": {
+        "edy": "V_ACT",
+        "in": "V_IMP_INF",
+        "ol": "N_NOM_US",
+        "y": "N_ACC_UM",
+        "or": "N_GEN_DAT_IS",
+        "ey": "N_ABL_PL"
+      }
+    },
+    "Vitruvius_Architecture_NegCtrl": {
+      "odd_train_best_r": 0.7268,
+      "blind_even_frozen_r": 0.5458,
+      "blind_even_rank_of_720": 8,
+      "blind_even_exact_720perm_p": 0.01111,
+      "even_null_mean_r": 0.0,
+      "even_null_sd_r": 0.2454,
+      "blind_even_z": 2.22,
+      "frozen_odd_mapping": {
+        "edy": "V_ACT",
+        "in": "V_IMP_INF",
+        "ol": "N_NOM_US",
+        "y": "N_ACC_UM",
+        "or": "N_GEN_DAT_IS",
+        "ey": "N_ABL_PL"
+      }
+    }
+  }
+}

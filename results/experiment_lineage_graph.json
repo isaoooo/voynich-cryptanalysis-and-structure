@@ -1,18 +1,18 @@
 {
-  "version": "15.53.0",
+  "version": "15.54.0",
   "is_dag_verified": true,
-  "n_nodes": 562,
-  "n_edges": 804,
+  "n_nodes": 565,
+  "n_edges": 810,
   "status_counts": {
     "refuted": 39,
-    "supported": 438,
+    "supported": 440,
     "null": 69,
-    "partial": 16
+    "partial": 17
   },
   "edge_relation_counts": {
-    "derived_from": 674,
+    "derived_from": 679,
     "refutes": 13,
-    "synthesizes": 95,
+    "synthesizes": 96,
     "narrows": 22
   },
   "theme_labels_ja": {
@@ -14299,6 +14299,11 @@
           "exp_id": "Exp551",
           "exp_num": 551,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp563",
+          "exp_num": 563,
+          "relation": "derived_from"
         }
       ]
     },
@@ -15787,6 +15792,11 @@
           "exp_id": "Exp484",
           "exp_num": 484,
           "relation": "refutes"
+        },
+        {
+          "exp_id": "Exp565",
+          "exp_num": 565,
+          "relation": "derived_from"
         }
       ]
     },
@@ -15839,6 +15849,11 @@
           "exp_id": "Exp519",
           "exp_num": 519,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp565",
+          "exp_num": 565,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -18728,7 +18743,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp563",
+          "exp_num": 563,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp564",
+          "exp_num": 564,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp561",
@@ -18782,6 +18808,97 @@
         {
           "exp_id": "Exp559",
           "exp_num": 559,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp565",
+          "exp_num": 565,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp563",
+      "exp_num": 563,
+      "title": "Same-Stem Minimal-Pair Anatomy of -edy vs -ey (Line Position, Next qo- Attraction & Line-Final Rate)",
+      "headline": "Exp563: Same-Stem Minimal-Pair Anatomy of -edy vs -ey (chedy/chey, shedy/shey, qokedy/qokey, ...). Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 174",
+      "script": "src/exp563_edy_vs_ey_same_stem_minimal_pair_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp431",
+          "exp_num": 431,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp560",
+          "exp_num": 560,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp564",
+      "exp_num": 564,
+      "title": "Dissecting -edy-Dominant vs -in-Dominant Paragraphs Inside the Same Folio",
+      "headline": "Exp564: Dissecting the #1 Strongest Within-Folio Paragraph Trade-Off — -edy-Dominant vs -in-Dominant Paragraphs. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 174",
+      "script": "src/exp564_edy_vs_in_strongest_paragraph_tradeoff_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp560",
+          "exp_num": 560,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp565",
+      "exp_num": 565,
+      "title": "Torture-Tested 6! = 720 Bijection: MS 408 6 Suffixes vs Authentic Latin Inflections (Double-Centered, Zero-Diagonal, Blind Odd->Even + NegCtrls)",
+      "headline": "Exp565 (External Decipherment Probe / 勝負手 — Torture-Tested 6! = 720 Bijection) Direct 1-to-1 Alignment of MS 408's 6 Major Suffixes (-edy, -ey, -in, -or, -ol, -y) to Authentic",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "partial",
+      "status_reason": "Double-centered zero-diag 6!=720 bijection hits blind Even on Apicius (r=+0.542, p=0.0125), Macer (+0.547), AND Vitruvius NegCtrl (+0.546, p=0.011) equally — generic Latin Verb/Noun flow, not recipe-specific",
+      "figure": "Fig. 174",
+      "script": "src/exp565_torture_tested_6suffix_to_latin_inflection_720bijection.py",
+      "parents": [
+        {
+          "exp_id": "Exp480",
+          "exp_num": 480,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp482",
+          "exp_num": 482,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp562",
+          "exp_num": 562,
           "relation": "derived_from"
         }
       ],
@@ -24397,6 +24514,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp431",
+      "target": "Exp563",
+      "source_num": 431,
+      "target_num": 563,
+      "relation": "derived_from",
+      "note": "Cited in Exp563 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp433",
       "target": "Exp434",
       "source_num": 433,
@@ -24883,6 +25009,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp480",
+      "target": "Exp565",
+      "source_num": 480,
+      "target_num": 565,
+      "relation": "derived_from",
+      "note": "Cited in Exp565 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp482",
       "target": "Exp519",
       "source_num": 482,
@@ -24890,6 +25025,15 @@
       "relation": "derived_from",
       "note": "Cited in Exp519 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp482",
+      "target": "Exp565",
+      "source_num": 482,
+      "target_num": 565,
+      "relation": "synthesizes",
+      "note": "Applies double-centered zero-diagonal + NegCtrl safeguard (Vitruvius matches Apicius)",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp484",
@@ -26023,6 +26167,33 @@
       "target_num": 562,
       "relation": "derived_from",
       "note": "External probe: MS408 -edy/-ey vs -or/-ol (-0.205) mirrors Apicius Verb/Noun (-0.646), while Balneo/Herbal-B visuals are null",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp560",
+      "target": "Exp563",
+      "source_num": 560,
+      "target_num": 563,
+      "relation": "derived_from",
+      "note": "Same-stem minimal-pair anatomy of -edy vs -ey (20/24 later, +8.5pp next qo-)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp560",
+      "target": "Exp564",
+      "source_num": 560,
+      "target_num": 564,
+      "relation": "derived_from",
+      "note": "Within-folio dissection of EDY_HIGH vs IN_HIGH paragraphs (pure-68 root r=+0.443)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp562",
+      "target": "Exp565",
+      "source_num": 562,
+      "target_num": 565,
+      "relation": "derived_from",
+      "note": "Torture-tested 6!=720 bijection of 6 suffixes to Latin inflection classes",
       "evidence_source": "curated"
     }
   ]

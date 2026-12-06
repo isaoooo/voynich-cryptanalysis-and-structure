@@ -1,6 +1,6 @@
 {
-  "version": "15.53.0",
-  "n_experiments_indexed": 562,
+  "version": "15.54.0",
+  "n_experiments_indexed": 565,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Edy_vs_Ey_Minimal_Pair_Semantic_Context",
-      "title_ja": "疑問1：Exp560で同一ページ内で排他的に切り替わると確定した `-edy` と `-ey`（Q20 r=-0.20, Balneo r=-0.33）は、同じ語幹に付いた最小対（例：`chedy` vs `chey`, `shedy` vs `shey`）で前後の文脈・行内位置がどう違うのか？（W4）",
-      "why_new_ja": "Exp560は段落レベルでの `-edy` vs `-ey` の負相関を確定させたが、同一語幹の `-edy` 語と `-ey` 語が「同じ動詞の時制・法の違い（例：命令形 vs 完了分詞）」のように文脈分離するかは未検証。"
+      "id": "Q1_Edy_vs_In_Pure68_Root_Inventory",
+      "title_ja": "疑問1：Exp564で確定した「`-edy`優位段落 vs `-in`優位段落の本文純68語根の差」（同一ページ内JSD p=0.002・奇数→偶数 r=+0.443）は、具体的にどの語根群（例：`daiin/aiin`系の枠語か、材料・操作語根か）が駆動しているのか？（W4）",
+      "why_new_ja": "Exp564は2モード間で本文語根構成と `qo-` 率（17.9% vs 14.6%）が分離することを証明したが、各モードを駆動する個別語根リストと章ごとの共通性（Q20/Balneo/Herbal-B）は未解体。"
     },
     {
-      "id": "Q2_Edy_vs_In_Strongest_Negative_Tradeoff",
-      "title_ja": "疑問2：Exp560で実は `-edy` vs `-in` が全15組中もっとも強い負相関（r=-0.184, p=8.1e-5）を示したが、`-in` 優位段落（例：`daiin/aiin`系）は `-edy` 優位段落と何が違うのか？（W1/W2）",
-      "why_new_ja": "Exp541で `-in` と `-edy` はともに段落末で増える一方、Exp560では本文全体で強く反発することが判明。本文中の `-in` 優位モードと `-edy` 優位モードの語彙・長さ・位置の違いは未解体。"
+      "id": "Q2_Edy_vs_Ey_Minimal_Pair_Section_and_LeftContext",
+      "title_ja": "疑問2：Exp563で確定した同一語幹 `-edy` vs `-ey` の最小対差（`-edy`が+0.060後ろ・次語`qo-`を+8.5pp誘発）は、Q20・Balneo・Herbal-Bの各章単独でも不変か？また直前語（左文脈）は `-ey` と `-edy` をどう選別するか？（W4）",
+      "why_new_ja": "Exp563はCurrier-B全体で24最小対の右側・位置差を確定させたが、章別不変性と左文脈（何が来ると `-ey` でなく `-edy` になるか）は未検証。"
     },
     {
-      "id": "Q3_External_Latin_Verb_Endings_vs_MS408_Edy_Ey_Direct_Map",
-      "title_ja": "疑問3：【外部勝負手枠】MS 408の6大接尾辞（`-edy, -ey, -in, -or, -ol, -y`）の「行内位置 × 段落間交代 × 遷移PMI」の3軸プロファイルを、本物のラテン語手順書『アピキウス』『ケルスス』の6大活用語尾（命令動詞・定形動詞・対格・奪格・属格等）と1対1直接照合できるか？（W3）",
-      "why_new_ja": "Exp562でMS 408の `-edy/-ey` vs `-or/-ol` が『アピキウス』の動詞 vs 名詞交代と一致する一方、挿絵色彩とは無相関と判明。次は外部ラテン手順書の具体的な活用語尾クラスとの1対1構造対応（全6!=720順列検定）で意味役割を直接絞り込む。"
+      "id": "Q3_Cross_Language_and_Physical_Anchor_Suffix_Test",
+      "title_ja": "疑問3：【外部勝負手枠】Exp565の6×6接尾辞遷移対応（r=+0.545）は、アピキウスだけでなく負対照ウィトルウィウス建築論でも全く同等に成立し「ラテン語固有のレシピ特異性」ではなく「汎用的な動詞／名詞フロー」と判明した。古イタリア語など非ラテン語中世コーパスや、薬学`@Lf`植物 vs `@Lc`薬瓶・黄道帯・`f116v`物理アンカーに直接ぶつけると差がつくか？（W3）",
+      "why_new_ja": "Exp565の厳密検証（対角除外・二重中心化・負対照）で汎用ラテン語構文フローまでは確認されたが、言語特異性（ラテン語 vs 古イタリア語）と物理アンカー上での接尾辞6種の役割差は未検証。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/565が示した通り内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lf/Lcラベル等の物理アンカーとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -15859,6 +15859,94 @@
           "role": "null_result",
           "raw_p": 0.38294,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 563,
+      "exp_id": "Exp563",
+      "script": "src/exp563_edy_vs_ey_same_stem_minimal_pair_anatomy.py",
+      "result_json": "results/exp563_edy_vs_ey_same_stem_minimal_pair_anatomy.json",
+      "figure": "Fig. 174",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Same-Stem Minimal-Pair Anatomy of -edy vs -ey (Line Position, Next qo- Attraction & Line-Final Rate)",
+      "headline": "Exp563: Same-Stem Minimal-Pair Anatomy of -edy vs -ey (chedy/chey, shedy/shey, qokedy/qokey, ...). Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp563_edy_vs_ey_same_stem_line_pos_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.00011,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp563_edy_vs_ey_same_stem_next_qo_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.00109,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 564,
+      "exp_id": "Exp564",
+      "script": "src/exp564_edy_vs_in_strongest_paragraph_tradeoff_dissection.py",
+      "result_json": "results/exp564_edy_vs_in_strongest_paragraph_tradeoff_dissection.json",
+      "figure": "Fig. 174",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Dissecting -edy-Dominant vs -in-Dominant Paragraphs Inside the Same Folio",
+      "headline": "Exp564: Dissecting the #1 Strongest Within-Folio Paragraph Trade-Off — -edy-Dominant vs -in-Dominant Paragraphs. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp564_edy_vs_in_para_roots_within_folio_perm",
+          "role": "positive_claim",
+          "raw_p": 0.002,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp564_edy_vs_in_para_roots_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.00417,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 565,
+      "exp_id": "Exp565",
+      "script": "src/exp565_torture_tested_6suffix_to_latin_inflection_720bijection.py",
+      "result_json": "results/exp565_torture_tested_6suffix_to_latin_inflection_720bijection.json",
+      "figure": "Fig. 174",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "partial",
+      "status_reason": "Double-centered zero-diag 6!=720 bijection hits blind Even on Apicius (r=+0.542, p=0.0125), Macer (+0.547), AND Vitruvius NegCtrl (+0.546, p=0.011) equally — generic Latin Verb/Noun flow, not recipe-specific",
+      "title": "Torture-Tested 6! = 720 Bijection: MS 408 6 Suffixes vs Authentic Latin Inflections (Double-Centered, Zero-Diagonal, Blind Odd->Even + NegCtrls)",
+      "headline": "Exp565 (External Decipherment Probe / 勝負手 — Torture-Tested 6! = 720 Bijection) Direct 1-to-1 Alignment of MS 408's 6 Major Suffixes (-edy, -ey, -in, -or, -ol, -y) to Authentic",
+      "fdr_tests": [
+        {
+          "test_id": "exp565_apicius_6suffix_blind_even_720perm",
+          "role": "positive_claim",
+          "raw_p": 0.0125,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp565_vitruvius_negctrl_6suffix_blind_even_720perm",
+          "role": "exploratory",
+          "raw_p": 0.01111,
+          "survives_fdr_005": true
         }
       ]
     }

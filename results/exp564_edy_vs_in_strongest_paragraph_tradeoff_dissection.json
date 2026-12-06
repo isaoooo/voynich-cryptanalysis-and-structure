@@ -1,0 +1,37 @@
+{
+  "experiment": "Exp564",
+  "title": "Dissecting -edy-Dominant vs -in-Dominant Paragraphs Inside the Same Folio",
+  "prior_check": [
+    "Exp541",
+    "Exp560"
+  ],
+  "n_paragraphs": 456,
+  "body_pure68_root_contrast": {
+    "jsd_bits": 0.02087,
+    "within_folio_perm_p_500x": 0.002,
+    "blind_odd_even_root_lor_r": 0.4433,
+    "blind_odd_even_root_lor_p": 0.00417
+  },
+  "structural_contrasts": {
+    "n_lines": {
+      "edy_high_mean": 5.77,
+      "in_high_mean": 5.44,
+      "mw_p": 0.51154
+    },
+    "n_body_tokens": {
+      "edy_high_mean": 45.61,
+      "in_high_mean": 40.59,
+      "mw_p": 0.49186
+    },
+    "qo_prefix_pct": {
+      "edy_high_mean": 17.91,
+      "in_high_mean": 14.6,
+      "mw_p": 0.00039
+    },
+    "line0_pf_header_pct": {
+      "edy_high_mean": 22.91,
+      "in_high_mean": 22.29,
+      "mw_p": 0.74607
+    }
+  }
+}

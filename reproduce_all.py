@@ -578,6 +578,9 @@ from exp559_external_latin_and_diagram_affix_vs_stem_showdown import run_exp559
 from exp560_560exp_milestone_within_folio_suffix_register_tradeoff_modes import run_exp560
 from exp561_line0_header_predicts_body_suffix_register import run_exp561
 from exp562_external_latin_verb_noun_and_visual_predicate_ratio_showdown import run_exp562
+from exp563_edy_vs_ey_same_stem_minimal_pair_anatomy import run_exp563
+from exp564_edy_vs_in_strongest_paragraph_tradeoff_dissection import run_exp564
+from exp565_torture_tested_6suffix_to_latin_inflection_720bijection import run_exp565
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -587,7 +590,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.53.0 — 562 Experiments, 173 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.54.0 — 565 Experiments, 174 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1167,6 +1170,9 @@ def main():
     r560 = run_exp560()
     r561 = run_exp561()
     r562 = run_exp562()
+    r563 = run_exp563()
+    r564 = run_exp564()
+    r565 = run_exp565()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1183,7 +1189,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.53.0",
+        "version": "15.54.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1934,6 +1940,9 @@ def main():
             "exp560_suffix_15pair_oe_r": r560["matrix_15pair_replications"]["blind_odd_even_r"],
             "exp561_line0_suf_delta": r561["line0_suffix_to_body_suffix_preview"]["l0_all"]["delta"],
             "exp562_apicius_verb_noun_r": r562["partA_verb_vs_noun_tradeoff"]["Latin_Apicius_Recipes"]["folio_centered_verb_vs_noun_r"],
+            "exp563_edy_ey_pos_delta": r563["line_position_edy_minus_ey"]["mean_delta"],
+            "exp564_edy_in_root_oe_r": r564["body_pure68_root_contrast"]["blind_odd_even_root_lor_r"],
+            "exp565_apicius_blind_even_r": r565["corpora_blind_even_720perm"]["Apicius_Recipes_Target"]["blind_even_frozen_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

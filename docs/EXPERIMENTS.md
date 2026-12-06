@@ -2517,3 +2517,19 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - By contrast, the targeted physical illustration test on `19` Balneo folios (`blue_pigment p = 0.383`, `total_illustration p = 0.943`) and `24` Herbal-B folios (`green_foliage p = 0.777`, `root_to_canopy p = 0.388`) is **NULL** (`0` historical plaintext words claimed).
 
 ![Figure 173 — 560-Experiment Milestone: Suffix Trade-Offs, Line-0 Suffix Preview & External Apicius/Visual Probe](../figures/fig173_exp560_562_560exp_milestone_suffix_tradeoff_line0_preview_and_apicius_probe.svg)
+
+
+---
+
+## 171. Same-Stem `-edy` vs `-ey` Minimal Pairs, `-edy` vs `-in` Paragraph Dissection & Torture-Tested `6! = 720` Latin Bijection (`exp563`–`exp565`, `Fig. 174`, `v15.54.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp431`, `Exp480`, `Exp482`, `Exp483`, `Exp541`, `Exp560`, `Exp562`):
+
+1. **Same-Stem `-edy` vs `-ey` Minimal-Pair Anatomy (`exp563`)**:
+   - Across all `24` Currier-B/Other same-stem minimal pairs (`>= 15` occ each; `chedy/chey`, `shedy/shey`, `qokeedy/qokeey`, `okeedy/okeey`, etc.), `-edy` sits **systematically later in the line (`20/24` pairs, `mean +0.0601, Wilcoxon p = 0.00011`; Odd `+0.057` / Even `+0.076`)**, attracts a following `qo-` word **more strongly (`18/24` pairs, `+8.48 pp, p = 0.00109`)**, and occurs more often at line-end (`20/24, +3.2 pp, p = 0.00137`).
+2. **`-edy`-Dominant vs `-in`-Dominant Same-Folio Paragraphs (`exp564`)**:
+   - Splitting `456` folio-centered paragraphs by `-edy - -in` shows sharp divergence in **body pure-68 roots (`JSD = 0.0209b, 500x within-folio perm p = 0.002`; blind Odd→Even root log-OR `r = +0.4433, p = 0.00417`)** and `qo-` prefix rate (`17.91% vs 14.60%, MW p = 0.00039`), with zero difference in paragraph length (`p = 0.512`) or Line-0 `p/f` rate (`p = 0.746`).
+3. **Torture-Tested `6! = 720` Bijection to Authentic Latin Inflections (`exp565` — `Exp482` Safeguard Protocol)**:
+   - Applying strict zero-diagonal, iterative double-centering, blind Odd→Even permutation freezing, and negative controls reveals that MS 408's 6-suffix transition matrix (`Odd<->Even self r = +0.8411`) aligns significantly on blind Even with ***Apicius* Recipes (`r = +0.5422, rank 9/720, p = 0.0125`)**, **11c *Macer* Verse (`r = +0.5467, rank 4/720, p = 0.00556`)**, **AND *Vitruvius* Architecture NegCtrl (`r = +0.5458, rank 8/720, p = 0.0111`)** equally — mapping `-edy -> VERB` and `-or -> NOUN` across all three! The negative control thus proves the alignment captures **generic Latin Verb/Noun syntactic flow**, NOT recipe-only specificity (`0` historical plaintext words claimed).
+
+![Figure 174 — Same-Stem -edy vs -ey Pairs, -edy vs -in Paragraphs & Torture-Tested 720-Perm Latin Bijection](../figures/fig174_exp563_565_edy_ey_pairs_edy_in_dissection_and_720perm_latin_bijection.svg)

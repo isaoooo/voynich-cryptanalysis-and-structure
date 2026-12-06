@@ -511,6 +511,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r560 = load("exp560_560exp_milestone_within_folio_suffix_register_tradeoff_modes.json")
     r561 = load("exp561_line0_header_predicts_body_suffix_register.json")
     r562 = load("exp562_external_latin_verb_noun_and_visual_predicate_ratio_showdown.json")
+    r563 = load("exp563_edy_vs_ey_same_stem_minimal_pair_anatomy.json")
+    r564 = load("exp564_edy_vs_in_strongest_paragraph_tradeoff_dissection.json")
+    r565 = load("exp565_torture_tested_6suffix_to_latin_inflection_720bijection.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1441,6 +1444,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp562_ms408_edyey_vs_orol_tradeoff_spearman", "positive_claim", float(r562["partA_verb_vs_noun_tradeoff"]["MS408_CurrierB_edyey_vs_orol"]["p_value"])),
         ("exp562_latin_apicius_verb_vs_noun_tradeoff_spearman", "positive_claim", float(r562["partA_verb_vs_noun_tradeoff"]["Latin_Apicius_Recipes"]["p_value"])),
         ("exp562_balneo_visual_predicate_idx_null_check", "null_result", float(r562["partB_physical_illustration_bridge"]["Balneo_folios"]["tests"]["blue_pigment_pct"]["predicate_idx_p"])),
+        ("exp563_edy_vs_ey_same_stem_line_pos_wilcoxon", "positive_claim", float(r563["line_position_edy_minus_ey"]["wilcoxon_p"])),
+        ("exp563_edy_vs_ey_same_stem_next_qo_wilcoxon", "positive_claim", float(r563["next_qo_attraction_edy_minus_ey"]["wilcoxon_p"])),
+        ("exp564_edy_vs_in_para_roots_within_folio_perm", "positive_claim", float(r564["body_pure68_root_contrast"]["within_folio_perm_p_500x"])),
+        ("exp564_edy_vs_in_para_roots_odd_even_spearman", "positive_claim", float(r564["body_pure68_root_contrast"]["blind_odd_even_root_lor_p"])),
+        ("exp565_apicius_6suffix_blind_even_720perm", "positive_claim", float(r565["corpora_blind_even_720perm"]["Apicius_Recipes_Target"]["blind_even_exact_720perm_p"])),
+        ("exp565_vitruvius_negctrl_6suffix_blind_even_720perm", "exploratory", float(r565["corpora_blind_even_720perm"]["Vitruvius_Architecture_NegCtrl"]["blind_even_exact_720perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

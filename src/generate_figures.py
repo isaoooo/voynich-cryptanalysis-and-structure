@@ -16317,6 +16317,82 @@ def build_fig173_exp560_562(r560: dict, r561: dict, r562: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig174_exp563_565(r563: dict, r564: dict, r565: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 174: Same-Stem -edy vs -ey Minimal Pairs (Exp563), -edy vs -in Paragraph Dissection (Exp564) & Torture-Tested 6! = 720 Latin Bijection (Exp565)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 174 — -edy vs -ey Minimal Pairs (Exp563), -edy vs -in Paragraphs (Exp564) &amp; Torture-Tested 720-Perm Latin Bijection (Exp565)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Across 24 same-stem pairs, -edy sits later (20/24, p=0.00011) &amp; boosts next qo- (+8.5pp); -edy vs -in shifts pure-68 roots (p=0.002); 720-perm hits ALL 3 Latin genres equally (r~+0.545)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp563 Top Same-Stem -edy vs -ey Minimal Pairs (Next qo-%)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Same-Stem -edy vs -ey Next-qo% (Exp563, n=24 pairs)</text>')
+    for idx, row in enumerate(r563["top10_minimal_pairs"][:5]):
+        yc = 114 + idx * 24
+        bw1 = min(max((row["next_qo_edy_pct"] / 55.0) * 135.0, 5.0), 135.0)
+        bw2 = min(max((row["next_qo_ey_pct"] / 55.0) * 135.0, 5.0), 135.0)
+        lines.append(f'  <text x="108" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{row["stem"]}+edy/ey</text>')
+        lines.append(f'  <rect x="114" y="{yc - 6}" width="{bw1:.1f}" height="6" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <rect x="114" y="{yc + 1}" width="{bw2:.1f}" height="5" rx="1.5" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{114 + max(bw1, bw2) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:#2563eb">{row["next_qo_edy_pct"]:.0f}% vs {row["next_qo_ey_pct"]:.0f}% (pos {row["delta_pos"]:+.2f})</text>')
+    lp = r563["line_position_edy_minus_ey"]
+    nq = r563["next_qo_attraction_edy_minus_ey"]
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">-edy later 20/24 (p={lp["wilcoxon_p"]}) | +next qo- 18/24 (+{nq["mean_delta_pp"]}pp, p={nq["wilcoxon_p"]})</text>')
+
+    # Panel B (Bottom-Left): Exp564 -edy-High vs -in-High Same-Folio Paragraphs
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. -edy-High vs -in-High Same-Folio Paragraphs (Exp564)</text>')
+    rc = r564["body_pure68_root_contrast"]
+    sc = r564["structural_contrasts"]
+    b_rows = [
+        ("Pure-68 Roots JSD", 1.0 - rc["within_folio_perm_p_500x"], f'JSD={rc["jsd_bits"]:.4f}b (perm p={rc["within_folio_perm_p_500x"]})', "#059669"),
+        ("Roots Blind O-&gt;E", rc["blind_odd_even_root_lor_r"], f'r={rc["blind_odd_even_root_lor_r"]:+.3f} (p={rc["blind_odd_even_root_lor_p"]})', "#2563eb"),
+        ("Body qo- Prefix", sc["qo_prefix_pct"]["edy_high_mean"] / 25.0, f'{sc["qo_prefix_pct"]["edy_high_mean"]}% vs {sc["qo_prefix_pct"]["in_high_mean"]}% (p={sc["qo_prefix_pct"]["mw_p"]})', "#7c3aed"),
+        ("Para Length (Lines)", sc["n_lines"]["edy_high_mean"] / 8.0, f'{sc["n_lines"]["edy_high_mean"]} vs {sc["n_lines"]["in_high_mean"]} lines (p={sc["n_lines"]["mw_p"]} NULL)', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max(rv * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="140" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="146" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{146 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">-edy vs -in splits pure-68 roots (O-&gt;E r=+0.443) &amp; qo- rate, NOT length or L0 p/f!</text>')
+
+    # Panel C (Right): Exp565 Torture-Tested 6!=720 Blind Even Latin Bijection + NegCtrls
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Torture-Tested 6!=720 Latin Bijection (Exp565 勝負手)</text>')
+    cb = r565["corpora_blind_even_720perm"]
+    c_rows = [
+        ("Apicius Recipes (Target)", cb["Apicius_Recipes_Target"], "#059669"),
+        ("Macer Verse (Control)", cb["Macer_Floridus_Verse_Control"], "#2563eb"),
+        ("Vitruvius Arch (NegCtrl!)", cb["Vitruvius_Architecture_NegCtrl"], "#dc2626"),
+    ]
+    for idx, (lbl, d, col) in enumerate(c_rows):
+        yc = 128 + idx * 58
+        bw = min(max((d["blind_even_frozen_r"] / 0.70) * 145.0, 6.0), 145.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.2px;fill:#0f172a">{lbl}</text>')
+        lines.append(f'  <rect x="482" y="{yc + 8}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{482 + bw + 6:.1f}" y="{yc + 17}" class="val" style="font-size:6.3px;fill:{col}">Blind Even r={d["blind_even_frozen_r"]:+.3f} (rank {d["blind_even_rank_of_720"]}/720, p={d["blind_even_exact_720perm_p"]})</text>')
+    lines.append('  <line x1="482" y1="312" x2="880" y2="312" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="338" class="val" style="font-size:7.1px;fill:#0f172a">Honest Torture-Test Verdict (Exp482 Safeguard Works!):</text>')
+    lines.append('  <text x="482" y="364" class="axis" style="font-size:6.6px;fill:#059669">• Double-centered zero-diag 6x6 aligns blind Even (r=+0.542..+0.547)</text>')
+    lines.append('  <text x="482" y="382" class="axis" style="font-size:6.6px;fill:#059669">  and consistently maps -edy -&gt; Latin VERB &amp; -or -&gt; Latin NOUN.</text>')
+    lines.append('  <text x="482" y="408" class="axis" style="font-size:6.6px;fill:#dc2626">• CRITICAL: Vitruvius NegCtrl (r=+0.546, p=0.011) matches Apicius (+0.542)!</text>')
+    lines.append('  <text x="482" y="426" class="axis" style="font-size:6.6px;fill:#dc2626">  -&gt; Reflects generic Latin Verb/Noun syntax, NOT recipe-only specificity.</text>')
+    lines.append(f'  <text x="482" y="448" class="axis" style="font-size:6.5px;fill:#1e293b">• MS408 self-consistency Odd&lt;-&gt;Even double-centered r={r565["ms408_odd_vs_even_double_centered_self_r"]:+.3f}.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.54.0 (Exp563-565): -edy sits later &amp; launches qo- (20/24 pairs); -edy vs -in splits pure-68 roots (p=0.002); 720-perm hits generic Latin (incl. Vitruvius NegCtrl); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16868,6 +16944,9 @@ def generate_figures() -> list[Path]:
     r560 = json.loads((RESULTS_DIR / "exp560_560exp_milestone_within_folio_suffix_register_tradeoff_modes.json").read_text(encoding="utf-8"))
     r561 = json.loads((RESULTS_DIR / "exp561_line0_header_predicts_body_suffix_register.json").read_text(encoding="utf-8"))
     r562 = json.loads((RESULTS_DIR / "exp562_external_latin_verb_noun_and_visual_predicate_ratio_showdown.json").read_text(encoding="utf-8"))
+    r563 = json.loads((RESULTS_DIR / "exp563_edy_vs_ey_same_stem_minimal_pair_anatomy.json").read_text(encoding="utf-8"))
+    r564 = json.loads((RESULTS_DIR / "exp564_edy_vs_in_strongest_paragraph_tradeoff_dissection.json").read_text(encoding="utf-8"))
+    r565 = json.loads((RESULTS_DIR / "exp565_torture_tested_6suffix_to_latin_inflection_720bijection.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17043,6 +17122,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig171_exp554_556_m_template_null_herbalB_genre_f_and_4layer_ablation.svg", build_fig171_exp554_556(r554, r555, r556)),
         (FIGURES_DIR / "fig172_exp557_559_suffix_switching_herbalB_f_and_external_latin_showdown.svg", build_fig172_exp557_559(r557, r558, r559)),
         (FIGURES_DIR / "fig173_exp560_562_560exp_milestone_suffix_tradeoff_line0_preview_and_apicius_probe.svg", build_fig173_exp560_562(r560, r561, r562)),
+        (FIGURES_DIR / "fig174_exp563_565_edy_ey_pairs_edy_in_dissection_and_720perm_latin_bijection.svg", build_fig174_exp563_565(r563, r564, r565)),
     ]
     written = []
     for path, content in outputs:

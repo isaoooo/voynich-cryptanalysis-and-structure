@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 174: Same-Stem -edy vs -ey Minimal Pairs (Exp563), -edy vs -in Paragraph Dissection (Exp564) &amp; Torture-Tested 6! = 720 Latin Bijection (Exp565)">
+  <title>Figure 174: Same-Stem -edy vs -ey Minimal Pairs (Exp563), -edy vs -in Paragraph Dissection (Exp564) &amp; Torture-Tested 6! = 720 Latin Bijection (Exp565)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 174 — -edy vs -ey Minimal Pairs (Exp563), -edy vs -in Paragraphs (Exp564) &amp; Torture-Tested 720-Perm Latin Bijection (Exp565)</text>
+  <text x="28" y="51" class="note">Across 24 same-stem pairs, -edy sits later (20/24, p=0.00011) &amp; boosts next qo- (+8.5pp); -edy vs -in shifts pure-68 roots (p=0.002); 720-perm hits ALL 3 Latin genres equally (r~+0.545)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Same-Stem -edy vs -ey Next-qo% (Exp563, n=24 pairs)</text>
+  <text x="108" y="118" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">ch+edy/ey</text>
+  <rect x="114" y="108" width="99.9" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="114" y="115" width="70.0" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="218.9" y="118" class="val" style="font-size:6.1px;fill:#2563eb">41% vs 28% (pos +0.09)</text>
+  <text x="108" y="142" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">sh+edy/ey</text>
+  <rect x="114" y="132" width="121.7" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="114" y="139" width="111.7" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="240.7" y="142" class="val" style="font-size:6.1px;fill:#2563eb">50% vs 46% (pos +0.05)</text>
+  <text x="108" y="166" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">qoke+edy/ey</text>
+  <rect x="114" y="156" width="103.3" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="114" y="163" width="70.2" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="222.3" y="166" class="val" style="font-size:6.1px;fill:#2563eb">42% vs 29% (pos +0.00)</text>
+  <text x="108" y="190" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">qok+edy/ey</text>
+  <rect x="114" y="180" width="75.1" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="114" y="187" width="69.0" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="194.1" y="190" class="val" style="font-size:6.1px;fill:#2563eb">31% vs 28% (pos +0.02)</text>
+  <text x="108" y="214" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">oke+edy/ey</text>
+  <rect x="114" y="204" width="83.5" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="114" y="211" width="59.6" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="202.5" y="214" class="val" style="font-size:6.1px;fill:#2563eb">34% vs 24% (pos +0.10)</text>
+  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">-edy later 20/24 (p=0.00011) | +next qo- 18/24 (+8.48pp, p=0.00109)</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. -edy-High vs -in-High Same-Folio Paragraphs (Exp564)</text>
+  <text x="140" y="330" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Pure-68 Roots JSD</text>
+  <rect x="146" y="321" width="114.8" height="8" rx="2" fill="#059669"/>
+  <text x="265.8" y="330" class="val" style="font-size:6.1px;fill:#059669">JSD=0.0209b (perm p=0.002)</text>
+  <text x="140" y="357" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Roots Blind O-&gt;E</text>
+  <rect x="146" y="348" width="51.0" height="8" rx="2" fill="#2563eb"/>
+  <text x="202.0" y="357" class="val" style="font-size:6.1px;fill:#2563eb">r=+0.443 (p=0.00417)</text>
+  <text x="140" y="384" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Body qo- Prefix</text>
+  <rect x="146" y="375" width="82.4" height="8" rx="2" fill="#7c3aed"/>
+  <text x="233.4" y="384" class="val" style="font-size:6.1px;fill:#7c3aed">17.91% vs 14.6% (p=0.00039)</text>
+  <text x="140" y="411" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Para Length (Lines)</text>
+  <rect x="146" y="402" width="82.9" height="8" rx="2" fill="#94a3b8"/>
+  <text x="233.9" y="411" class="val" style="font-size:6.1px;fill:#94a3b8">5.77 vs 5.44 lines (p=0.51154 NULL)</text>
+  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">-edy vs -in splits pure-68 roots (O-&gt;E r=+0.443) &amp; qo- rate, NOT length or L0 p/f!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Torture-Tested 6!=720 Latin Bijection (Exp565 勝負手)</text>
+  <text x="482" y="128" class="val" style="font-size:7.2px;fill:#0f172a">Apicius Recipes (Target)</text>
+  <rect x="482" y="136" width="112.3" height="10" rx="2" fill="#059669"/>
+  <text x="600.3" y="145" class="val" style="font-size:6.3px;fill:#059669">Blind Even r=+0.542 (rank 9/720, p=0.0125)</text>
+  <text x="482" y="186" class="val" style="font-size:7.2px;fill:#0f172a">Macer Verse (Control)</text>
+  <rect x="482" y="194" width="113.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="601.2" y="203" class="val" style="font-size:6.3px;fill:#2563eb">Blind Even r=+0.547 (rank 4/720, p=0.00556)</text>
+  <text x="482" y="244" class="val" style="font-size:7.2px;fill:#0f172a">Vitruvius Arch (NegCtrl!)</text>
+  <rect x="482" y="252" width="113.1" height="10" rx="2" fill="#dc2626"/>
+  <text x="601.1" y="261" class="val" style="font-size:6.3px;fill:#dc2626">Blind Even r=+0.546 (rank 8/720, p=0.01111)</text>
+  <line x1="482" y1="312" x2="880" y2="312" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="338" class="val" style="font-size:7.1px;fill:#0f172a">Honest Torture-Test Verdict (Exp482 Safeguard Works!):</text>
+  <text x="482" y="364" class="axis" style="font-size:6.6px;fill:#059669">• Double-centered zero-diag 6x6 aligns blind Even (r=+0.542..+0.547)</text>
+  <text x="482" y="382" class="axis" style="font-size:6.6px;fill:#059669">  and consistently maps -edy -&gt; Latin VERB &amp; -or -&gt; Latin NOUN.</text>
+  <text x="482" y="408" class="axis" style="font-size:6.6px;fill:#dc2626">• CRITICAL: Vitruvius NegCtrl (r=+0.546, p=0.011) matches Apicius (+0.542)!</text>
+  <text x="482" y="426" class="axis" style="font-size:6.6px;fill:#dc2626">  -&gt; Reflects generic Latin Verb/Noun syntax, NOT recipe-only specificity.</text>
+  <text x="482" y="448" class="axis" style="font-size:6.5px;fill:#1e293b">• MS408 self-consistency Odd&lt;-&gt;Even double-centered r=+0.841.</text>
+  <text x="28" y="498" class="note">v15.54.0 (Exp563-565): -edy sits later &amp; launches qo- (20/24 pairs); -edy vs -in splits pure-68 roots (p=0.002); 720-perm hits generic Latin (incl. Vitruvius NegCtrl); 0 plaintext.</text>
+</svg>
