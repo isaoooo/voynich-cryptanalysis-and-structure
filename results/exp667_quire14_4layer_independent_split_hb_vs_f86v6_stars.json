@@ -1,0 +1,252 @@
+{
+  "experiment": "Exp667 (勝負手): 4-Layer Independent Audit of Quire-14's Internal Split (Q14_HB vs Starred f86v6=S)",
+  "layer1_content_vocab_cosine": {
+    "by_group": {
+      "Q14_HB": {
+        "n_tokens": 1013,
+        "sims": {
+          "H_B": 0.5577,
+          "S": 0.5725,
+          "B": 0.4297,
+          "H_A": 0.3139
+        },
+        "best": "S",
+        "best_odd": "H_B",
+        "best_even": "S",
+        "S_minus_HB": 0.0148
+      },
+      "f86v6": {
+        "n_tokens": 487,
+        "sims": {
+          "H_B": 0.4844,
+          "S": 0.4656,
+          "B": 0.3958,
+          "H_A": 0.2348
+        },
+        "best": "H_B",
+        "best_odd": "H_B",
+        "best_even": "S",
+        "S_minus_HB": -0.0188
+      },
+      "Q14_MID": {
+        "n_tokens": 342,
+        "sims": {
+          "H_B": 0.3375,
+          "S": 0.3504,
+          "B": 0.3262,
+          "H_A": 0.1145
+        },
+        "best": "S",
+        "best_odd": "H_B",
+        "best_even": "S",
+        "S_minus_HB": 0.0129
+      },
+      "fRos": {
+        "n_tokens": 535,
+        "sims": {
+          "H_B": 0.3913,
+          "S": 0.3337,
+          "B": 0.2886,
+          "H_A": 0.104
+        },
+        "best": "H_B",
+        "best_odd": "H_B",
+        "best_even": "H_B",
+        "S_minus_HB": -0.0576
+      }
+    },
+    "f86v6_vs_Q14HB_S_shift_obs": -0.0337,
+    "f86v6_vs_Q14HB_S_shift_perm_p": 0.7812
+  },
+  "layer2_aiin_ratio": {
+    "by_group": {
+      "H_B": {
+        "aiin": 377,
+        "ain": 114,
+        "n": 491,
+        "aiin_pct": 76.78
+      },
+      "Q14_HB": {
+        "aiin": 154,
+        "ain": 24,
+        "n": 178,
+        "aiin_pct": 86.52
+      },
+      "fRos": {
+        "aiin": 47,
+        "ain": 9,
+        "n": 56,
+        "aiin_pct": 83.93
+      },
+      "f86v6": {
+        "aiin": 76,
+        "ain": 13,
+        "n": 89,
+        "aiin_pct": 85.39
+      },
+      "S": {
+        "aiin": 1325,
+        "ain": 746,
+        "n": 2071,
+        "aiin_pct": 63.98
+      },
+      "B": {
+        "aiin": 371,
+        "ain": 428,
+        "n": 799,
+        "aiin_pct": 46.43
+      }
+    },
+    "Q14_HB_vs_f86v6": {
+      "or": 1.098,
+      "p": 0.8516
+    }
+  },
+  "layer3_paragraph_and_headers": {
+    "by_group": {
+      "H_B": {
+        "n_prose_lines": 377,
+        "n_paras": 66,
+        "lines_per_para": 5.71,
+        "l0_pf_hits": 174,
+        "l0_tokens": 631,
+        "l0_pf_pct": 27.58,
+        "w0_qo_hits": 26,
+        "w0_qo_pct": 6.9
+      },
+      "Q14_HB": {
+        "n_prose_lines": 110,
+        "n_paras": 20,
+        "lines_per_para": 5.5,
+        "l0_pf_hits": 63,
+        "l0_tokens": 203,
+        "l0_pf_pct": 31.03,
+        "w0_qo_hits": 4,
+        "w0_qo_pct": 3.64
+      },
+      "f86v6": {
+        "n_prose_lines": 45,
+        "n_paras": 4,
+        "lines_per_para": 11.25,
+        "l0_pf_hits": 24,
+        "l0_tokens": 36,
+        "l0_pf_pct": 66.67,
+        "w0_qo_hits": 9,
+        "w0_qo_pct": 20.0
+      },
+      "S": {
+        "n_prose_lines": 1164,
+        "n_paras": 292,
+        "lines_per_para": 3.99,
+        "l0_pf_hits": 635,
+        "l0_tokens": 3099,
+        "l0_pf_pct": 20.49,
+        "w0_qo_hits": 74,
+        "w0_qo_pct": 6.36
+      },
+      "B": {
+        "n_prose_lines": 745,
+        "n_paras": 94,
+        "lines_per_para": 7.93,
+        "l0_pf_hits": 152,
+        "l0_tokens": 805,
+        "l0_pf_pct": 18.88,
+        "w0_qo_hits": 184,
+        "w0_qo_pct": 24.7
+      }
+    },
+    "f86v6_vs_Q14HB_l0_pf": {
+      "or": 4.444,
+      "p": 0.0001091
+    },
+    "f86v6_vs_Q14HB_w0_qo": {
+      "or": 6.625,
+      "p": 0.002057
+    }
+  },
+  "layer4_liquids_and_wlast_m": {
+    "by_group": {
+      "H_B": {
+        "liq_n": 808,
+        "l_pct": 38.0,
+        "va_pct": 62.25,
+        "al": 154,
+        "ol": 153,
+        "ar": 349,
+        "or": 152,
+        "wlast_m_n": 80,
+        "prose_lines": 377,
+        "wlast_m_pct": 21.22
+      },
+      "Q14_HB": {
+        "liq_n": 276,
+        "l_pct": 35.14,
+        "va_pct": 63.04,
+        "al": 50,
+        "ol": 47,
+        "ar": 124,
+        "or": 55,
+        "wlast_m_n": 37,
+        "prose_lines": 110,
+        "wlast_m_pct": 33.64
+      },
+      "fRos": {
+        "liq_n": 179,
+        "l_pct": 37.43,
+        "va_pct": 64.25,
+        "al": 39,
+        "ol": 28,
+        "ar": 76,
+        "or": 36,
+        "wlast_m_n": 0,
+        "prose_lines": 0,
+        "wlast_m_pct": 0.0
+      },
+      "f86v6": {
+        "liq_n": 186,
+        "l_pct": 34.41,
+        "va_pct": 62.9,
+        "al": 30,
+        "ol": 34,
+        "ar": 87,
+        "or": 35,
+        "wlast_m_n": 11,
+        "prose_lines": 45,
+        "wlast_m_pct": 24.44
+      },
+      "S": {
+        "liq_n": 2860,
+        "l_pct": 50.84,
+        "va_pct": 62.55,
+        "al": 791,
+        "ol": 663,
+        "ar": 998,
+        "or": 408,
+        "wlast_m_n": 271,
+        "prose_lines": 1163,
+        "wlast_m_pct": 23.3
+      },
+      "B": {
+        "liq_n": 1662,
+        "l_pct": 67.15,
+        "va_pct": 43.14,
+        "al": 402,
+        "ol": 714,
+        "ar": 315,
+        "or": 231,
+        "wlast_m_n": 57,
+        "prose_lines": 732,
+        "wlast_m_pct": 7.79
+      }
+    },
+    "f86v6_vs_Q14HB_va": {
+      "or": 0.994,
+      "p": 1.0
+    },
+    "f86v6_vs_Q14HB_l": {
+      "or": 0.968,
+      "p": 0.9208
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

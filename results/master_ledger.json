@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 664,
+  "n_experiments_indexed": 667,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Complementary_Distribution_of_Enclitic_y_vs_Continuing_m_on_Same_lrn_Base_Words",
-      "title_ja": "疑問1：【Exp662後の最重要検証・W4】Exp662で行末の純 `-y_bare` は **既存の完全な `-l/-r/-n` 語（`ar→ary 88.9% OR=102`, `ol→oly 69.6% OR=27.4`, `al→aly`, `dal→daly`）へ直接接尾する「付着型（enclitic）行末 `-y`」**（24/27語幹で有意、`OR=5.19, p=2.3e-57`）と確定した。では同じ `-l/-r/-n` 基底語に対して **継続行専用の `-m`（`Exp470/542/661`）と全行中立の付着 `-y` はどのように棲み分けているのか**（同一基底語の `-m` vs `-y` 競合・次行 `qo-`・段落内位置の直接対決）？（W4）",
-      "why_new_ja": "2種の独立した行末終止規則（`-m` vs 付着 `-y`）が同一基底語上で音韻的・統語的にどう補完し合うかを確定すれば、行末文法が完全閉合する。"
+      "id": "Q1_What_Drives_the_8pct_to_81pct_Folio_to_Folio_aiin_Swing_Inside_Hand2_Balneo",
+      "title_ja": "疑問1：【Exp666後の最重要検証・W3/W4】Exp666で同一書記Hand-2の浴場章20ページの内部で、`aiin/(aiin+ain)` 比は局所構文（前後語・行位置・表裏）とは無関係（すべてNULL）なのに、**ページ間では `8.3%〜81.4%` と激しく変動（`chi2=152.6, p=7.1e-23`）** することが判明した。このページ間の激しい振れは **二折丁（バイフォリオ／シングリオン）の物理単位と同期しているのか、それとも各ページの `qo-` / `-edy` / `-ol` 構成（2レジスタ比）と連動しているのか**？（W3/W4）",
+      "why_new_ja": "浴場章の `-ain` 変動が「物理シート単位の執筆状態」か「ページごとの内容トピック（2レジスタ比）」かを1発で切り分けられる。"
     },
     {
-      "id": "Q2_Within_Hand2_Balneo_Internal_Structure_of_the_12of12_StemWide_ain_Flip",
-      "title_ja": "疑問2：【Exp663の浴場 `-ain` 12/12語幹一斉反転の内部解剖・W3/W4】Exp663で同一書記Hand-2内でも浴場章だけ **12/12全共有語幹が一斉に `-ain` 側へ反転（`Wilcoxon p=4.9e-4`, Top-8語幹除外後も `p=1.2e-5`）** し、Hand-2のQ14宇宙論（`81.1%`）はHerbal-B（`80.8%`）と完全一致した。では **浴場章（`f75r–f84v` + `f76r`）の内部で `-ain` 比率は全フォリオ一律なのか、それとも特定の図像（管/浴槽/テキスト専用 `f76r`）や前後語（`qo- / -edy / -ol`）に連動して変動するのか**？（W3/W4）",
-      "why_new_ja": "12/12語幹に及ぶ浴場固有の `-aiin → -ain` 切替がフォリオ横断の均一レジスタか、局所的文脈・図像トリガーかを切り分けられる。"
+      "id": "Q2_External_CrossLinguistic_Benchmark_of_the_99pct_Vowel_m_vs_Consonant_y_LineCloser_Split",
+      "title_ja": "疑問2：【Exp665の99%音韻相補分布の外部比較・W4】Exp665で行末の2大終止語尾は **`-m` の直前が99.3%母音（`a/o/i/e`）、純 `-y_bare` の直前が98.9%子音（`h/l/k/r/t/s`）** というほぼ完璧な音韻棲み分け（`V=0.981, OR=11,914`、Currier A/Bで `68% vs 67%` 完全一致）を示した。この「母音後 `-m` vs 子音後 `-y`」の99%相補分布は、ラテン語・古イタリア語・略記法・人工生成器のどれに最も近い構造なのか？（W4）",
+      "why_new_ja": "99%精度の母音/子音条件付き語尾切替（音韻異形態）は自然言語の形態音韻規則か人工的な符号化規則かを外部コーパスと直接比較して判定できる。"
     },
     {
-      "id": "Q3_Quire14_Foldout_Split_fRos_f85r1_f86v3_f86v5_HB_vs_Starred_f86v6_Stars_Deep_Audit",
-      "title_ja": "疑問3：【Exp664のゼロショット12D境界地図の深掘り・W3】Exp664で書記ノイズ完全除去12D純粋ドメイン分類器（5章LOFO `82.4%`）が **Hand-2が書いた星付きページ `f86v6` をゼロショットで星章/レシピ（`S`, `+0.61`）へ、一方 `<fRos>` (`+0.61`)・`f85r1` (`+0.67`)・`f86v3` (`+0.32`)・`f86v5` (`+0.34`) を `H_B` へ** 鮮やかに分離した。このQ14折込内部の `H_B` 群 vs 星付き `f86v6`（`S`）の分裂は、純68語根・Line-0見出し・`aiin/ain` 比でも再現するか？（W3）",
-      "why_new_ja": "同一書記Hand-2の同一折込（Quire 14）の中で星マークの有無とテキストのジャンル（`H_B` vs `S`）が一致しているかを多層特徴で独立検証できる。"
+      "id": "Q3_670Exp_Milestone_Mapping_f86v6_Hybrid_Signature_Across_All_226_Folios",
+      "title_ja": "疑問3：【670実験マイルストーン・Exp667後の全手稿スキャン・W3】Exp667で Quire 14（`<fRos>, f85r1, f86v3, f86v5, f86v6`）は語彙・`aiin%`・4流音の3層で **単一の `Herbal-B (H_B)` 基盤を共有** しつつ、`f86v6` だけが **`W_0 qo-` 6.6倍・`Line-0 p/f` 4.4倍** と突出することが確定した。この `f86v6` 型ハイブリッド（`H_B` 基盤＋高 `qo-`・高 `p/f`・長段落）は全226ページ中のどのページ群と最も近いのか？（W3）",
+      "why_new_ja": "星付き `f86v6` の正体が「Herbal-Bの特殊まとめページ」なのか「浴場／星章への橋渡しページ」なのかを全226ページの最近傍探索で確定できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp662–664で確定した付着行末 `-y`・Hand-2浴場12/12 `-ain` 規則・書記除去12D境界地図を土台に、外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp665–667で確定した99%音韻相補分布・浴場ページ間 `-ain` 変動・Quire 14 統一 `H_B` 基盤を土台に、外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -19048,6 +19048,111 @@
           "role": "positive_claim",
           "raw_p": 0.0004998,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 665,
+      "exp_id": "Exp665",
+      "script": "src/exp665_continuing_m_vs_enclitic_ybare_complementary_distribution.py",
+      "result_json": "results/exp665_continuing_m_vs_enclitic_ybare_complementary_distribution.json",
+      "figure": "Fig. 208",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp665: Same-Base-Word Showdown — Continuing -m vs Enclitic -y_bare Complementary Distribution",
+      "headline": "Exp665 (堅実1・W4): Same-Base-Word Showdown — Continuing `-m` vs Enclitic `-y` at Line-Final `W_last` =====================================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp665_m_vs_ybare_prechar_4x2_chi2",
+          "role": "positive_claim",
+          "raw_p": 1.414e-261,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp665_m_vs_ylrn_next_qo_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.006498,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp665_curA_vs_curB_m_vs_ylrn_null_check",
+          "role": "null_result",
+          "raw_p": 0.7385,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 666,
+      "exp_id": "Exp666",
+      "script": "src/exp666_within_hand2_balneo_ain_uniformity_and_syntax.py",
+      "result_json": "results/exp666_within_hand2_balneo_ain_uniformity_and_syntax.json",
+      "figure": "Fig. 208",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp666: Inside Hand-2 Balneo — Folio Uniformity, f76r Text-Only, Prefix & Local Syntax Audit",
+      "headline": "Exp666 (堅実2・W3/W4): Inside Hand-2 Balneo (f75r-f84v + f76r) — Is the 12/12 `-ain` Surge a Uniform Chapter Register or Driven by Folio Order, Recto/Verso, or Local Neighbor Syntax?",
+      "fdr_tests": [
+        {
+          "test_id": "exp666_balneo_20folios_aiin_homogeneity_chi2",
+          "role": "positive_claim",
+          "raw_p": 7.065e-23,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp666_balneo_prefix_aiin_chi2",
+          "role": "positive_claim",
+          "raw_p": 3.028e-08,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp666_balneo_left_neighbor_aiin_null_check",
+          "role": "null_result",
+          "raw_p": 0.4183,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 667,
+      "exp_id": "Exp667",
+      "script": "src/exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars.py",
+      "result_json": "results/exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars.json",
+      "figure": "Fig. 208",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp667 (勝負手): 4-Layer Independent Audit of Quire-14's Internal Split (Q14_HB vs Starred f86v6=S)",
+      "headline": "Exp667 (勝負手・W3): Multi-Layer Independent Verification of Quire-14's Internal Genre Split (Hand-2 Unstarred `f85r1/f86v3/f86v5/<fRos>` = `H_B` vs Hand-2 Starred `f86v6` = `S`)",
+      "fdr_tests": [
+        {
+          "test_id": "exp667_f86v6_vs_Q14HB_w0_qo_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.002057,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp667_f86v6_vs_Q14HB_l0_pf_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0001091,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp667_f86v6_vs_Q14HB_vocab_S_shift_null_check",
+          "role": "null_result",
+          "raw_p": 0.7812,
+          "survives_fdr_005": false
         }
       ]
     }

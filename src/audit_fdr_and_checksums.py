@@ -613,6 +613,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r662 = load("exp662_peeling_line_final_pure_ybare_stem_collapse.json")
     r663 = load("exp663_hand2_single_scribe_balneo_ain_surge_control.json")
     r664 = load("exp664_zeroshot_12d_pure_domain_boundary_folios.json")
+    r665 = load("exp665_continuing_m_vs_enclitic_ybare_complementary_distribution.json")
+    r666 = load("exp666_within_hand2_balneo_ain_uniformity_and_syntax.json")
+    r667 = load("exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1781,6 +1784,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp663_hand3_stars_vs_herbalB_ain_null_check", "null_result", float(r663["hand3_control"]["p"])),
         ("exp664_12d_odd_even_centroid_spearman", "positive_claim", float(r664["training_5sec"]["odd_even_centroid_p"])),
         ("exp664_target_group_12d_coherence_perm", "positive_claim", float(r664["target_projection_summary"]["group_coherence_perm_p"])),
+        ("exp665_m_vs_ybare_prechar_4x2_chi2", "positive_claim", float(r665["phonological_complementary_distribution"]["p"])),
+        ("exp665_m_vs_ylrn_next_qo_fisher", "positive_claim", float(r665["behavioral_comparison"]["ylrn_vs_m_next_qo"]["p"])),
+        ("exp665_curA_vs_curB_m_vs_ylrn_null_check", "null_result", float(r665["dialect_split"]["p"])),
+        ("exp666_balneo_20folios_aiin_homogeneity_chi2", "positive_claim", float(r666["folio_audit"]["homogeneity_p"])),
+        ("exp666_balneo_prefix_aiin_chi2", "positive_claim", float(r666["prefix_stratification"]["p"])),
+        ("exp666_balneo_left_neighbor_aiin_null_check", "null_result", float(r666["local_syntax"]["left_7class_p"])),
+        ("exp667_f86v6_vs_Q14HB_w0_qo_fisher", "positive_claim", float(r667["layer3_paragraph_and_headers"]["f86v6_vs_Q14HB_w0_qo"]["p"])),
+        ("exp667_f86v6_vs_Q14HB_l0_pf_fisher", "positive_claim", float(r667["layer3_paragraph_and_headers"]["f86v6_vs_Q14HB_l0_pf"]["p"])),
+        ("exp667_f86v6_vs_Q14HB_vocab_S_shift_null_check", "null_result", float(r667["layer1_content_vocab_cosine"]["f86v6_vs_Q14HB_S_shift_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -542,6 +542,9 @@ def sync_paper_numbers() -> Path:
     r662 = load("exp662_peeling_line_final_pure_ybare_stem_collapse.json")
     r663 = load("exp663_hand2_single_scribe_balneo_ain_surge_control.json")
     r664 = load("exp664_zeroshot_12d_pure_domain_boundary_folios.json")
+    r665 = load("exp665_continuing_m_vs_enclitic_ybare_complementary_distribution.json")
+    r666 = load("exp666_within_hand2_balneo_ain_uniformity_and_syntax.json")
+    r667 = load("exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1251,6 +1254,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixSixTwoLrnOr}}{{{r662['pre_y_groups']['complete_lrn']['or']:.2f}}}",
         f"\\newcommand{{\\ExpSixSixThreeHtwoAinOr}}{{{r663['hand2_3section']['B_vs_HB_all']['ain_or']:.2f}}}",
         f"\\newcommand{{\\ExpSixSixFourLofoPct}}{{{r664['training_5sec']['lofo_zcos_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSixSixFiveCramersV}}{{{r665['phonological_complementary_distribution']['cramers_v']:.4f}}}",
+        f"\\newcommand{{\\ExpSixSixSixBalneoChi}}{{{r666['folio_audit']['homogeneity_chi2']:.1f}}}",
+        f"\\newcommand{{\\ExpSixSixSevenQoOr}}{{{r667['layer3_paragraph_and_headers']['f86v6_vs_Q14HB_w0_qo']['or']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

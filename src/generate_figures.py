@@ -19144,6 +19144,87 @@ def build_fig207_exp662_664(r662: dict, r663: dict, r664: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig208_exp665_667(r665: dict, r666: dict, r667: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 208 (v15.88.0): 99% Phonological Split of -m vs -y_bare (exp665), Hand-2 Balneo Folio-Level -ain Swings (exp666) & Quire-14 Unified H_B Substrate (exp667)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 208 — 99% Vowel/Consonant Split of -m vs -y_bare (exp665), Balneo Folio Swings (exp666) &amp; Q14 Unified H_B (exp667)</text>')
+    lines.append('  <text x="28" y="53" class="note">-m follows Vowels 99.3% vs -y_bare follows Consonants 98.9% (V=0.981, CurA==CurB); Balneo ain swings 8%-81% by folio (syntax NULL); Q14 shares 1 H_B substrate!</text>')
+
+    # Panel A (Top-Left): Exp665 99% Phonological Complementary Distribution
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp665: Near-100% Phonological Split of -m vs -y_bare (V = 0.981!)</text>')
+    pc = r665["phonological_complementary_distribution"]["by_class"]
+    rows_a = [
+        ("Vowels (a/o/i/e)", pc["VOWEL_aoie"]["m_pct"], pc["VOWEL_aoie"]["y_pct"]),
+        ("Liq/Nas (l/r/n)", pc["LIQ_NAS_lrn"]["m_pct"], pc["LIQ_NAS_lrn"]["y_pct"]),
+        ("Gallows (k/t)", pc["GALLOWS_kt"]["m_pct"], pc["GALLOWS_kt"]["y_pct"]),
+        ("Other (h/s/...)", pc["OTHER"]["m_pct"], pc["OTHER"]["y_pct"]),
+    ]
+    for i, (lbl, mp, yp) in enumerate(rows_a):
+        yc = 114 + i * 26
+        bw1 = max(2.0, (mp / 100.0) * 150.0)
+        bw2 = max(2.0, (yp / 100.0) * 150.0)
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="126" y="{yc - 6}" width="{bw1:.1f}" height="6" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <rect x="126" y="{yc + 1}" width="{bw2:.1f}" height="6" rx="1.5" fill="#dc2626"/>')
+        lines.append(f'  <text x="282" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">-m {mp:5.1f}% | -y {yp:5.1f}%</text>')
+    lines.append('  <text x="40" y="232" class="val" style="font-size:6.0px;fill:#2563eb">Blue=Before -m (99.3% Vowel!) | Red=Before -y_bare (98.9% Consonant!)</text>')
+    lines.append('  <text x="40" y="248" class="axis" style="font-size:5.8px;fill:#0f172a">OR=11,914 (chi2=1207.9, p=1.4e-261) | CurA 68.1% == CurB 66.8% (p=0.74 NULL)</text>')
+    lines.append('  <text x="40" y="262" class="axis" style="font-size:5.8px;fill:#475569">Next-line qo-: -m 7.6% vs enclitic -l/-r/-n+y 15.9% (OR=2.30, p=0.0065)</text>')
+
+    # Panel B (Bottom-Left): Exp666 Inside Hand-2 Balneo (20 Folios)
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp666: Inside Hand-2 Balneo (20 Folios, chi2=152.6, p=7.1e-23)</text>')
+    bfols = r666["folio_audit"]["by_folio"]
+    x0_b = 42.0
+    bw_b = 17.5
+    for i, frow in enumerate(bfols[:20]):
+        xh = x0_b + i * 19.5
+        bh = max(3.0, (frow["aiin_pct"] / 100.0) * 95.0)
+        col = "#dc2626" if frow["is_text_only"] else ("#f59e0b" if frow["aiin_pct"] < 50.0 else "#2563eb")
+        lines.append(f'  <rect x="{xh:.1f}" y="{412 - bh:.1f}" width="{bw_b:.1f}" height="{bh:.1f}" rx="1.5" fill="{col}"/>')
+        if i % 4 == 0 or frow["is_text_only"]:
+            lines.append(f'  <text x="{xh + 8:.1f}" y="424" text-anchor="middle" class="axis" style="font-size:5.3px;fill:#475569">{frow["folio"]}</text>')
+    lines.append('  <line x1="38" y1="364.5" x2="438" y2="364.5" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>')
+    lines.append('  <text x="40" y="444" class="val" style="font-size:5.9px;fill:#dc2626">Folio swing 8.3%..81.4% (f76r text-only 34.2%!) | Prefix chi2=43.4 (p=3e-8)</text>')
+    lines.append('  <text x="40" y="460" class="axis" style="font-size:5.8px;fill:#475569">ALL Local Controls NULL: Recto=Verso (p=0.63), Pos (p=0.61), Left/Right (p=0.42/0.31)</text>')
+    lines.append('  <text x="40" y="474" class="axis" style="font-size:5.7px;fill:#64748b">Dashed line = 50% | Red = f76r | Orange = &lt;50% aiin | Blue = &gt;=50% aiin</text>')
+
+    # Panel C (Right): Exp667 4-Layer Independent Audit of Quire 14 Split
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp667 (勝負手): 4-Layer Audit of Quire 14 (Q14_HB vs f86v6)</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:6.0px;fill:#64748b">Testing whether Hand-2 starred f86v6 truly switches to Q20 Stars (S) or stays H_B:</text>')
+    l2 = r667["layer2_aiin_ratio"]["by_group"]
+    l3 = r667["layer3_paragraph_and_headers"]["by_group"]
+    l4 = r667["layer4_liquids_and_wlast_m"]["by_group"]
+    comp_rows = [
+        ("Layer 1: Vocab cos (H_B vs S)", "Q14_HB: .56/.57 | f86v6: .48/.47", "H_B (perm p=0.78 NULL)", "#2563eb"),
+        ("Layer 2: aiin/(aiin+ain)%", f"H_B 76.8 | Q14 86.5 | f86v6 {l2['f86v6']['aiin_pct']:.1f}", "MATCH H_B (p=0.85 NULL)", "#2563eb"),
+        ("Layer 4a: 4-Liquid -l%", f"H_B 38.0 | Q14 35.1 | f86v6 {l4['f86v6']['l_pct']:.1f}", "MATCH H_B (S=50.8%!)", "#2563eb"),
+        ("Layer 4b: 4-Liquid V:a%", f"H_B 62.3 | Q14 63.0 | f86v6 {l4['f86v6']['va_pct']:.1f}", "EXACT H_B (p=1.00!)", "#2563eb"),
+        ("Layer 3a: Line-0 p/f%", f"Q14 31.0% -> f86v6 {l3['f86v6']['l0_pf_pct']:.1f}%", "SURGE OR=4.44 (p=1e-4)", "#dc2626"),
+        ("Layer 3b: W_0 P:qo%", f"Q14 3.6% -> f86v6 {l3['f86v6']['w0_qo_pct']:.1f}%", "SURGE OR=6.63 (p=0.002)", "#dc2626"),
+    ]
+    for i, (m_nm, vals, verd, col) in enumerate(comp_rows):
+        yc = 134 + i * 42
+        lines.append(f'  <rect x="480" y="{yc - 14}" width="402" height="34" rx="5" fill="#ffffff" stroke="#e2e8f0"/>')
+        lines.append(f'  <text x="490" y="{yc - 1}" class="val" style="font-size:6.1px;fill:#0f172a">{m_nm}</text>')
+        lines.append(f'  <text x="490" y="{yc + 13}" class="axis" style="font-size:5.8px;fill:#475569">{vals}</text>')
+        lines.append(f'  <text x="874" y="{yc + 6}" text-anchor="end" class="val" style="font-size:5.9px;fill:{col}">{verd}</text>')
+    lines.append('  <line x1="480" y1="386" x2="884" y2="386" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="406" class="val" style="font-size:6.3px;fill:#2563eb">Honest Correction of Exp664: ALL Q14 (incl. fRos &amp; f86v6) = 1 H_B Substrate!</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:5.9px;fill:#0f172a">3/4 independent layers (Vocab, aiin%, 4-Liquid) keep f86v6 firmly in Herbal-B (H_B).</text>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:5.9px;fill:#dc2626">Exp664 projected f86v6-&gt;S ONLY because of its 6.6x W_0 qo- &amp; 4.4x Line-0 p/f surge!</text>')
+    lines.append('  <text x="482" y="466" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 667 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.88.0 (Exp665-667): 99% vowel/consonant split of -m vs -y_bare; Balneo -ain swings by folio (syntax NULL); Quire 14 shares 1 unified H_B substrate.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19797,6 +19878,9 @@ def generate_figures() -> list[Path]:
     r662 = json.loads((RESULTS_DIR / "exp662_peeling_line_final_pure_ybare_stem_collapse.json").read_text(encoding="utf-8"))
     r663 = json.loads((RESULTS_DIR / "exp663_hand2_single_scribe_balneo_ain_surge_control.json").read_text(encoding="utf-8"))
     r664 = json.loads((RESULTS_DIR / "exp664_zeroshot_12d_pure_domain_boundary_folios.json").read_text(encoding="utf-8"))
+    r665 = json.loads((RESULTS_DIR / "exp665_continuing_m_vs_enclitic_ybare_complementary_distribution.json").read_text(encoding="utf-8"))
+    r666 = json.loads((RESULTS_DIR / "exp666_within_hand2_balneo_ain_uniformity_and_syntax.json").read_text(encoding="utf-8"))
+    r667 = json.loads((RESULTS_DIR / "exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -20006,6 +20090,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig205_exp656_658_in_n_subvariants_ok_ot_factorial_and_loso_double_dissociation.svg", build_fig205_exp656_658(r656, r657, r658)),
         (FIGURES_DIR / "fig206_exp659_661_660exp_milestone_aiin_domain_wordwide_anova_and_ybare_closer.svg", build_fig206_exp659_661(r659, r660, r661)),
         (FIGURES_DIR / "fig207_exp662_664_ybare_enclitic_hand2_ain_and_12d_boundary_map.svg", build_fig207_exp662_664(r662, r663, r664)),
+        (FIGURES_DIR / "fig208_exp665_667_m_vs_ybare_99pct_balneo_folios_and_q14_unified_hb.svg", build_fig208_exp665_667(r665, r666, r667)),
     ]
     written = []
     for path, content in outputs:

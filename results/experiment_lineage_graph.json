@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 664,
-  "n_edges": 967,
+  "n_nodes": 667,
+  "n_edges": 974,
   "status_counts": {
     "refuted": 40,
-    "supported": 532,
+    "supported": 535,
     "null": 74,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 788,
+    "derived_from": 794,
     "refutes": 15,
     "synthesizes": 132,
-    "narrows": 32
+    "narrows": 33
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -17963,6 +17963,11 @@
           "exp_id": "Exp549",
           "exp_num": 549,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp667",
+          "exp_num": 667,
+          "relation": "derived_from"
         }
       ]
     },
@@ -21854,6 +21859,11 @@
           "exp_id": "Exp651",
           "exp_num": 651,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp667",
+          "exp_num": 667,
+          "relation": "derived_from"
         }
       ]
     },
@@ -22217,6 +22227,11 @@
           "exp_id": "Exp663",
           "exp_num": 663,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp667",
+          "exp_num": 667,
+          "relation": "derived_from"
         }
       ]
     },
@@ -22297,6 +22312,11 @@
           "exp_id": "Exp662",
           "exp_num": 662,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp665",
+          "exp_num": 665,
+          "relation": "derived_from"
         }
       ]
     },
@@ -22326,7 +22346,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp665",
+          "exp_num": 665,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp663",
@@ -22351,7 +22377,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp666",
+          "exp_num": 666,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp664",
@@ -22372,6 +22404,101 @@
           "exp_id": "Exp660",
           "exp_num": 660,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp667",
+          "exp_num": 667,
+          "relation": "narrows"
+        }
+      ]
+    },
+    {
+      "id": "Exp665",
+      "exp_num": 665,
+      "title": "Exp665: Same-Base-Word Showdown — Continuing -m vs Enclitic -y_bare Complementary Distribution",
+      "headline": "Exp665 (堅実1・W4): Same-Base-Word Showdown — Continuing `-m` vs Enclitic `-y` at Line-Final `W_last` =====================================================================================================",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 208",
+      "script": "src/exp665_continuing_m_vs_enclitic_ybare_complementary_distribution.py",
+      "parents": [
+        {
+          "exp_id": "Exp661",
+          "exp_num": 661,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp662",
+          "exp_num": 662,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp666",
+      "exp_num": 666,
+      "title": "Exp666: Inside Hand-2 Balneo — Folio Uniformity, f76r Text-Only, Prefix & Local Syntax Audit",
+      "headline": "Exp666 (堅実2・W3/W4): Inside Hand-2 Balneo (f75r-f84v + f76r) — Is the 12/12 `-ain` Surge a Uniform Chapter Register or Driven by Folio Order, Recto/Verso, or Local Neighbor Syntax?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 208",
+      "script": "src/exp666_within_hand2_balneo_ain_uniformity_and_syntax.py",
+      "parents": [
+        {
+          "exp_id": "Exp663",
+          "exp_num": 663,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp667",
+      "exp_num": 667,
+      "title": "Exp667 (勝負手): 4-Layer Independent Audit of Quire-14's Internal Split (Q14_HB vs Starred f86v6=S)",
+      "headline": "Exp667 (勝負手・W3): Multi-Layer Independent Verification of Quire-14's Internal Genre Split (Hand-2 Unstarred `f85r1/f86v3/f86v5/<fRos>` = `H_B` vs Hand-2 Starred `f86v6` = `S`)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 208",
+      "script": "src/exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars.py",
+      "parents": [
+        {
+          "exp_id": "Exp540",
+          "exp_num": 540,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp648",
+          "exp_num": 648,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp659",
+          "exp_num": 659,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp664",
+          "exp_num": 664,
+          "relation": "narrows"
         }
       ],
       "children": []
@@ -29534,6 +29661,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp540",
+      "target": "Exp667",
+      "source_num": 540,
+      "target_num": 667,
+      "relation": "derived_from",
+      "note": "Cited in Exp667 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp541",
       "target": "Exp542",
       "source_num": 541,
@@ -30929,6 +31065,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp648",
+      "target": "Exp667",
+      "source_num": 648,
+      "target_num": 667,
+      "relation": "derived_from",
+      "note": "Cited in Exp667 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp649",
       "target": "Exp650",
       "source_num": 649,
@@ -31064,6 +31209,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp659",
+      "target": "Exp667",
+      "source_num": 659,
+      "target_num": 667,
+      "relation": "derived_from",
+      "note": "Cited in Exp667 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp660",
       "target": "Exp664",
       "source_num": 660,
@@ -31079,6 +31233,42 @@
       "target_num": 662,
       "relation": "derived_from",
       "note": "Peeling line-final pure -y_bare collapses 67.9% into attested interior words (OR=1.51 vs interior p=2.2e-6; OR=1.96 vs -dy/-ey p=5.7e-10), driven by a 6.03x surge of enclitic -y appended onto complete -l/-r/-n words (37.7% vs 9.1% p=6.5e-70; 24/27 paired stems OR=5.19 p=2.3e-57; ar->ary 88.9% OR=102, ol->oly 69.6% OR=27.4)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp661",
+      "target": "Exp665",
+      "source_num": 661,
+      "target_num": 665,
+      "relation": "derived_from",
+      "note": "Cited in Exp665 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp662",
+      "target": "Exp665",
+      "source_num": 662,
+      "target_num": 665,
+      "relation": "derived_from",
+      "note": "Near-100% phonological complementary distribution between MS 408's two universal line-closers: 99.27% of W_last -m follow a VOWEL (a/o/i/e) vs 98.87% of W_last pure -y_bare follow a CONSONANT (h/l/k/r/t/s) (chi2=1207.9, p=1.4e-261, V=0.9807, OR=11914; CurA 68.1% == CurB 66.8% p=0.74 NULL; next qo- OR=2.30 p=0.0065)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp663",
+      "target": "Exp666",
+      "source_num": 663,
+      "target_num": 666,
+      "relation": "derived_from",
+      "note": "Inside Hand-2 Balneo (20 folios, n=881), aiin/(aiin+ain) swings sharply by folio (8.3%..81.4%, chi2=152.6 p=7.1e-23; text-only f76r 34.2% p=0.036; prefix chi2=43.4 p=3.0e-8) while ALL local controls (Recto/Verso p=0.63, front-to-back p=0.18, line pos p=0.61, left/right neighbors p=0.42/0.31) are NULL",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp664",
+      "target": "Exp667",
+      "source_num": 664,
+      "target_num": 667,
+      "relation": "narrows",
+      "note": "4-layer independent audit of Quire 14 narrows Exp664: ALL of Quire 14 (<fRos>, f85r1, f86v3, f86v5, AND f86v6) shares ONE unified H_B substrate across Vocab (perm p=0.78 NULL), aiin% (83.9-86.5% p=0.85), and 4-Liquid (-l 34-37%, V:a 63-64% p=0.92..1.00); f86v6 projected to S ONLY due to its 6.63x W_0 qo- (p=0.0021) and 4.44x Line-0 p/f (p=1.1e-4) surge",
       "evidence_source": "curated"
     }
   ]

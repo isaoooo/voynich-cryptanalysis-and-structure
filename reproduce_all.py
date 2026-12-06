@@ -680,6 +680,9 @@ from exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test import 
 from exp662_peeling_line_final_pure_ybare_stem_collapse import run_exp662
 from exp663_hand2_single_scribe_balneo_ain_surge_control import run_exp663
 from exp664_zeroshot_12d_pure_domain_boundary_folios import run_exp664
+from exp665_continuing_m_vs_enclitic_ybare_complementary_distribution import run_exp665
+from exp666_within_hand2_balneo_ain_uniformity_and_syntax import run_exp666
+from exp667_quire14_4layer_independent_split_hb_vs_f86v6_stars import run_exp667
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -689,7 +692,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.87.0 — 664 Experiments, 207 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.88.0 — 667 Experiments, 208 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1371,6 +1374,9 @@ def main():
     r662 = run_exp662()
     r663 = run_exp663()
     r664 = run_exp664()
+    r665 = run_exp665()
+    r666 = run_exp666()
+    r667 = run_exp667()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2240,6 +2246,9 @@ def main():
             "exp662_ybare_complete_lrn_or": r662["pre_y_groups"]["complete_lrn"]["or"],
             "exp663_hand2_balneo_vs_hb_ain_or": r663["hand2_3section"]["B_vs_HB_all"]["ain_or"],
             "exp664_12d_5sec_lofo_pct": r664["training_5sec"]["lofo_zcos_pct"],
+            "exp665_m_vs_ybare_cramers_v": r665["phonological_complementary_distribution"]["cramers_v"],
+            "exp666_balneo_20fol_aiin_chi2": r666["folio_audit"]["homogeneity_chi2"],
+            "exp667_f86v6_w0_qo_or": r667["layer3_paragraph_and_headers"]["f86v6_vs_Q14HB_w0_qo"]["or"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

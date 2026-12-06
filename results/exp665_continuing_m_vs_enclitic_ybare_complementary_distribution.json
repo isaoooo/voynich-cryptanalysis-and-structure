@@ -1,0 +1,381 @@
+{
+  "experiment": "Exp665: Same-Base-Word Showdown — Continuing -m vs Enclitic -y_bare Complementary Distribution",
+  "phonological_complementary_distribution": {
+    "n_m": 551,
+    "n_ybare": 705,
+    "chi2": 1207.9,
+    "p": 1.414e-261,
+    "cramers_v": 0.9807,
+    "by_class": {
+      "VOWEL_aoie": {
+        "m_n": 547,
+        "m_pct": 99.27,
+        "y_n": 8,
+        "y_pct": 1.13
+      },
+      "LIQ_NAS_lrn": {
+        "m_n": 1,
+        "m_pct": 0.18,
+        "y_n": 266,
+        "y_pct": 37.73
+      },
+      "GALLOWS_kt": {
+        "m_n": 0,
+        "m_pct": 0.0,
+        "y_n": 195,
+        "y_pct": 27.66
+      },
+      "OTHER": {
+        "m_n": 3,
+        "m_pct": 0.54,
+        "y_n": 236,
+        "y_pct": 33.48
+      }
+    },
+    "vowel_before_m_or": 11914.34,
+    "vowel_before_m_p": 0.0,
+    "vowel_before_m_odd_or": 13794.0,
+    "vowel_before_m_odd_p": 1.272e-161,
+    "vowel_before_m_even_or": 10827.5,
+    "vowel_before_m_even_p": 6.369e-184,
+    "lrn_before_y_or": 333.26,
+    "lrn_before_y_p": 3.426e-77,
+    "top_pre_m_chars": [
+      [
+        "a",
+        438
+      ],
+      [
+        "o",
+        79
+      ],
+      [
+        "i",
+        29
+      ],
+      [
+        "y",
+        2
+      ],
+      [
+        "l",
+        1
+      ],
+      [
+        "e",
+        1
+      ],
+      [
+        "d",
+        1
+      ]
+    ],
+    "top_pre_y_chars": [
+      [
+        "h",
+        199
+      ],
+      [
+        "l",
+        144
+      ],
+      [
+        "k",
+        116
+      ],
+      [
+        "r",
+        113
+      ],
+      [
+        "t",
+        79
+      ],
+      [
+        "s",
+        15
+      ],
+      [
+        "p",
+        10
+      ],
+      [
+        "n",
+        9
+      ]
+    ]
+  },
+  "dialect_split": {
+    "currier_A": {
+      "y_other": 204,
+      "m": 154,
+      "y_lrn": 72
+    },
+    "currier_B": {
+      "y_lrn": 189,
+      "m": 381,
+      "y_other": 229
+    },
+    "A_vs_B_enclitic_y_over_m_or": 0.942,
+    "p": 0.7385
+  },
+  "behavioral_comparison": {
+    "by_closer": {
+      "m_all": {
+        "cont_n": 484,
+        "pfin_n": 67,
+        "cont_pct": 87.84,
+        "next_qo_hits": 26,
+        "next_qo_tot": 341,
+        "next_qo_pct": 7.62
+      },
+      "y_lrn": {
+        "cont_n": 217,
+        "pfin_n": 49,
+        "cont_pct": 81.58,
+        "next_qo_hits": 25,
+        "next_qo_tot": 157,
+        "next_qo_pct": 15.92
+      },
+      "y_other": {
+        "cont_n": 363,
+        "pfin_n": 76,
+        "cont_pct": 82.69,
+        "next_qo_hits": 30,
+        "next_qo_tot": 180,
+        "next_qo_pct": 16.67
+      }
+    },
+    "m_vs_ylrn_continuing": {
+      "or": 1.631,
+      "p": 0.01863
+    },
+    "ylrn_vs_m_next_qo": {
+      "or": 2.295,
+      "p": 0.006498
+    }
+  },
+  "same_base_triples": [
+    {
+      "base": "ar",
+      "base_wl": 24,
+      "base_int": 306,
+      "m_form": "am",
+      "m_wl": 57,
+      "m_int": 16,
+      "y_form": "ary",
+      "y_wl": 16,
+      "y_int": 2
+    },
+    {
+      "base": "al",
+      "base_wl": 28,
+      "base_int": 188,
+      "m_form": "am",
+      "m_wl": 57,
+      "m_int": 16,
+      "y_form": "aly",
+      "y_wl": 9,
+      "y_int": 10
+    },
+    {
+      "base": "ol",
+      "base_wl": 41,
+      "base_int": 489,
+      "m_form": "om",
+      "m_wl": 14,
+      "m_int": 6,
+      "y_form": "oly",
+      "y_wl": 39,
+      "y_int": 17
+    },
+    {
+      "base": "or",
+      "base_wl": 17,
+      "base_int": 349,
+      "m_form": "om",
+      "m_wl": 14,
+      "m_int": 6,
+      "y_form": "ory",
+      "y_wl": 9,
+      "y_int": 5
+    },
+    {
+      "base": "dar",
+      "base_wl": 43,
+      "base_int": 243,
+      "m_form": "dam",
+      "m_wl": 54,
+      "m_int": 30,
+      "y_form": "dary",
+      "y_wl": 11,
+      "y_int": 5
+    },
+    {
+      "base": "dal",
+      "base_wl": 48,
+      "base_int": 166,
+      "m_form": "dam",
+      "m_wl": 54,
+      "m_int": 30,
+      "y_form": "daly",
+      "y_wl": 13,
+      "y_int": 13
+    },
+    {
+      "base": "okal",
+      "base_wl": 13,
+      "base_int": 121,
+      "m_form": "okam",
+      "m_wl": 20,
+      "m_int": 9,
+      "y_form": "okaly",
+      "y_wl": 6,
+      "y_int": 10
+    },
+    {
+      "base": "otal",
+      "base_wl": 11,
+      "base_int": 114,
+      "m_form": "otam",
+      "m_wl": 28,
+      "m_int": 16,
+      "y_form": "otaly",
+      "y_wl": 2,
+      "y_int": 7
+    },
+    {
+      "base": "okar",
+      "base_wl": 3,
+      "base_int": 118,
+      "m_form": "okam",
+      "m_wl": 20,
+      "m_int": 9,
+      "y_form": "okary",
+      "y_wl": 5,
+      "y_int": 1
+    },
+    {
+      "base": "otar",
+      "base_wl": 6,
+      "base_int": 120,
+      "m_form": "otam",
+      "m_wl": 28,
+      "m_int": 16,
+      "y_form": "otary",
+      "y_wl": 2,
+      "y_int": 3
+    },
+    {
+      "base": "daiin",
+      "base_wl": 130,
+      "base_int": 686,
+      "m_form": "daiim",
+      "m_wl": 1,
+      "m_int": 2,
+      "y_form": "daiiny",
+      "y_wl": 2,
+      "y_int": 1
+    },
+    {
+      "base": "qokal",
+      "base_wl": 14,
+      "base_int": 177,
+      "m_form": "qokam",
+      "m_wl": 21,
+      "m_int": 4,
+      "y_form": "qokaly",
+      "y_wl": 3,
+      "y_int": 14
+    },
+    {
+      "base": "qokar",
+      "base_wl": 3,
+      "base_int": 154,
+      "m_form": "qokam",
+      "m_wl": 21,
+      "m_int": 4,
+      "y_form": "qokary",
+      "y_wl": 0,
+      "y_int": 0
+    },
+    {
+      "base": "chol",
+      "base_wl": 4,
+      "base_int": 374,
+      "m_form": "chom",
+      "m_wl": 6,
+      "m_int": 7,
+      "y_form": "choly",
+      "y_wl": 3,
+      "y_int": 10
+    },
+    {
+      "base": "chor",
+      "base_wl": 7,
+      "base_int": 201,
+      "m_form": "chom",
+      "m_wl": 6,
+      "m_int": 7,
+      "y_form": "chory",
+      "y_wl": 7,
+      "y_int": 4
+    },
+    {
+      "base": "shol",
+      "base_wl": 4,
+      "base_int": 175,
+      "m_form": "shom",
+      "m_wl": 0,
+      "m_int": 4,
+      "y_form": "sholy",
+      "y_wl": 1,
+      "y_int": 2
+    },
+    {
+      "base": "shor",
+      "base_wl": 2,
+      "base_int": 93,
+      "m_form": "shom",
+      "m_wl": 0,
+      "m_int": 4,
+      "y_form": "shory",
+      "y_wl": 4,
+      "y_int": 1
+    },
+    {
+      "base": "sor",
+      "base_wl": 2,
+      "base_int": 48,
+      "m_form": "som",
+      "m_wl": 0,
+      "m_int": 2,
+      "y_form": "sory",
+      "y_wl": 0,
+      "y_int": 1
+    },
+    {
+      "base": "sol",
+      "base_wl": 2,
+      "base_int": 62,
+      "m_form": "som",
+      "m_wl": 0,
+      "m_int": 2,
+      "y_form": "soly",
+      "y_wl": 1,
+      "y_int": 1
+    },
+    {
+      "base": "aiin",
+      "base_wl": 39,
+      "base_int": 420,
+      "m_form": "aiim",
+      "m_wl": 0,
+      "m_int": 1,
+      "y_form": "aiiny",
+      "y_wl": 2,
+      "y_int": 0
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}
