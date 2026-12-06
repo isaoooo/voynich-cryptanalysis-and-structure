@@ -248,6 +248,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (626, 629, "derived_from", "100%-closed zero-sum page budget (exact 0.00 pp): P:qo+S:edy drop on both sides (-8.2/-10.8 pp) and S:in rises universally (+3.2/+2.7 pp), while secondary receiver bifurcates into S:ol/al on Recto (+3.91 pp, p=0.022) vs S:ey on Verso (+6.67 pp, p=3.6e-11)"),
     (627, 630, "derived_from", "630-Exp Milestone: Line-0 W0 alone is NULL (p=0.726); W1..end carries 100% of within-folio 2-register preview (Comm A r=+0.206 p=3.1e-5; Comm B r=+0.148 p=0.0029; non-p/f perm p=0.005)"),
     (628, 631, "derived_from", "Same-page Scribe-2 Balneo physical anchor: Lt Tubes enrich -al ONLY by 3.74x vs Balneo prose (19.6% vs 6.1%, p=5.8e-4; -ol NS p=0.52), switch olkal/otal <-> olkedy(19x)/otedy(45x), while Ln Nymph words sit LATE in both Balneo (p=0.0049) & Q20 prose (p=2.6e-5)"),
+    (629, 632, "derived_from", "Same-stem Recto ol/al vs Verso ey tradeoff: 26 shared stems (ch/sh/che/she/ok/ot) carry 71.1% of Verso -ey surge (p=2.0e-10) & 74.1% of -edy drop (p=2.8e-5), flipping shared ey/(ey+ol/al) +12.5pp on Verso (p=0.019, Wilcoxon p=0.010) vs -5.3pp on Recto"),
+    (630, 633, "narrows", "Honest Null in Currier-A (n=81 multi-para folios, all 6 axes p=0.28..0.29, perm p=0.22..0.82) proves Exp630's Line-0 W1..end 2-register preview is strictly Currier-B-specific"),
+    (631, 634, "synthesizes", "Full-manuscript 6 Physical Label Classes x 4 Liquid Suffixes (-al/-ol/-ar/-or) matrix: chi2=60.14 (p=2.4e-7, V=0.309, perm p=0.001) reveals 2D classifier split (Lz 85% V:a vs Lf 64% V:o; Lt 86% -l vs Ls 63% -r; Astro Lz vs Ls p=3.9e-4; 19 cross-class minimal-pair stems)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

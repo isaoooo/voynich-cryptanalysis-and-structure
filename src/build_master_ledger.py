@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Codex_Wide_al_vs_ol_Physical_Anchor_Audit_All_6_Label_Classes",
-        "title_ja": "疑問1：【物理アンカー直結】Exp631で同一ページ・同一書記S2のBalneo配管`Lt`ラベルだけが **`-al`語尾を`3.74倍`濃縮（`19.6% vs 6.1%, p=5.8e-4`、`-ol`は`p=0.52`無差）** し、しかも`olkal/otal`が本文で`olkedy(19x)/otedy(45x)`へ切り替わることが判明した！ では **全6種の図版ラベル（薬学容器`Lc`・植物`Lf`・黄道`Lz`・浴場ニンフ`Ln`・配管`Lt`・星`Ls`）すべてで `-al` vs `-ol` vs `-ar` vs `-or` の4語尾マトリクス** を組むと、物理対象カテゴリごとに明確な語尾棲み分けが現れるのか？（W3）",
-        "why_new_ja": "配管`Lt`での`-al` 3.74倍濃縮が偶然か、それとも`-al / -ol / -ar / -or`の4つの名詞語尾が全6種の物理図版カテゴリ（容器・植物・水路・人物・天体）を系統的に分類しているのかを一発で検証できる。",
+        "id": "Q1_6Label_4Liquid_2D_Classifier_V_a_vs_V_o_and_l_vs_r_In_Prose",
+        "title_ja": "疑問1：【物理アンカー直結】Exp634で全6種の図版ラベル×4名詞語尾（`-al/-ol/-ar/-or`）に巨大な2次元分類構造（`chi2=60.14, p=2.4e-7, V=0.309, perm p=0.001`：**`Lz`黄道85% `V:a` vs `Lf`植物64% `V:o`、`Lt`配管86% `-l` vs `Ls`星63% `-r`**、同天体域`Lz vs Ls p=3.9e-4`、19組の横断最小対語幹`ot-/ok-/op-`）が確定した！ では **本文（Currier-B / A）に出現する `-al/-ol/-ar/-or` の4語尾も同じ2次元軸（`V:a/V:o` × `-l/-r`）で、行内位置・隣接語・章別トピックを綺麗に分割するのか**？（W3）",
+        "why_new_ja": "物理図版ラベル側で見つかった2次元分類（`V:a/V:o` × `-l/-r`）が本文中の名詞句文法とそのまま繋がっていれば、4語尾の意味・機能区分をラベルから本文全体へ直接橋渡しできる。",
     },
     {
-        "id": "Q2_Why_Recto_Receives_S_olal_While_Verso_Receives_S_ey_Same_Leaf_Tradeoff",
-        "title_ja": "疑問2：Exp629の100%ゼロサム収支で、表裏共通の`P:qo+S:edy`減少分（`-8〜-11pp`）の受け皿が **表面では`S:ol/al`（`+3.91pp`）＋`S:in`（`+3.17pp`）、裏面では`S:ey`（`+6.67pp, p=3.6e-11`）＋`S:in`（`+2.65pp`）** へ綺麗に二股分岐することが確定した。では **同一語幹上で表面下端の`X+ol/al`と裏面下端の`X+ey`が直接入れ替わっているのか**、それとも別々の語幹が増えているのか？（W4）",
-        "why_new_ja": "表面の`S:ol/al`増と裏面の`S:ey`増が同じ語幹の屈折切替なのか別語彙の増減なのかを切り分ければ、左右ページで受け皿が変わる正確な言語的・編集的理由が絞れる。",
+        "id": "Q2_Astro_Lz_vs_Ls_Same_Domain_Liquid_Split_and_Zodiac_Solstice_Link",
+        "title_ja": "疑問2：Exp634の同一天体ドメイン対決で、同じ占星・天文図版なのに **星ラベル`Ls`が黄道ニンフ`Lz`より`-or`を11倍（`9.52% vs 0.87%, p=1.6e-4`）・`-ol`を4倍（`9.52% vs 2.33%, p=0.0053`）多く持つ** ことが判明した。これは天体章の筆写者・ページ差（Hand 4内部）によるものか、それとも **同一フォリオ内の星とニンフ／円環でも厳密に成立する対象カテゴリ差** なのか？（W3）",
+        "why_new_ja": "同一ページ・同一書記（Hand 4）内で星(`Ls`)と黄道ニンフ(`Lz`)・円環(`@RC`)の4語尾分布を突き合わせれば、筆写者交絡を100%排した純粋な天体対象分類子が確定できる。",
     },
     {
-        "id": "Q3_Line0_W1end_Register_Preview_Which_Exact_Words_and_Does_It_Hold_In_Currier_A",
-        "title_ja": "疑問3：Exp630（630実験マイルストーン）でLine 0の同フォリオ内2レジスタ予告は`W_0`ゼロ（`p=0.726`）・**`W_1..end`が100%担う（`Comm A p=3.1e-5`, `Comm B p=0.0029`, `Non-p/f p=7.5e-4`）** ことが確定した。この「`W_0`除外の`W_1..end`段落モード宣言」は **Currier-Aの複数段落フォリオでも同じように成立するのか**？（W4）",
-        "why_new_ja": "Currier-AとBで「`W_0`は独立タイトル、`W_1..end`が段落本文モードを宣言」という2層構造が共通するかを検証すれば、手稿全体の段落設計原理が統一される。",
+        "id": "Q3_Why_26_Shared_Stems_Flip_olal_on_Recto_vs_ey_on_Verso_By_Section",
+        "title_ja": "疑問3：Exp632で26個の共有語幹（`ch/sh/che/she/ok/ot`等）が裏面`-ey`急増の`71.1%`・`-edy`減の`74.1%`を担い、同一語幹比`ey/(ey+ol/al)`が裏面`+12.5pp (p=0.019)` vs 表面`-5.3pp`へ反転することが確定した。この **26共有語幹の表裏反転は Q20 と Balneo の両章で独立に成立するのか**、また段落内のどの行位置で最も強く切り替わるのか？（W4）",
+        "why_new_ja": "表裏の語尾切替が章や書記（Scribe 2 Balneo vs Scribe 3 Q20）を跨いで共通するなら、物理的な表裏レイアウトと語彙レジスタ制御の普遍機構が特定できる。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586/625が示した通り、内部統計や上位15語QAPのみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月夏至アンカー（Exp583/589）・物理ラベル全6類の`Comm B`アンカー（Exp628）・Balneo配管`Lt`の`-al` 3.74倍濃縮＆`Ln`ニンフの本文後半スロット（Exp631）を起点に外部対訳手がかりとの照合を継続する。",
+        "why_new_ja": "Exp134/142/520/568A/586/625が示した通り、内部統計や上位15語QAPのみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月夏至アンカー（Exp583/589）・物理ラベル全6類の`Comm B`アンカー（Exp628）・全6種図版ラベル×4名詞語尾の2D分類マトリクス（Exp631/634）を起点に外部対訳手がかりとの照合を継続する。",
     },
 ]
 
@@ -373,6 +373,7 @@ EXPLICIT_STATUS = {
     566: ("partial", "Strict suffix-disjoint control confirms non-edy/in qo- surge (16.6% vs 13.2%, p=8.5e-4) and root JSD (p=0.002), while narrowing Exp564 individual root ranking to Odd->Even null (r=+0.212, p=0.188)"),
     570: ("partial", "Strictly holding 38 shared Balneo stems constant confirms -edy->-y flip on @Ln labels (OR=3.52, p=0.002, Odd/Even replicated), while same-folio label-to-prose stem matching is null (p=0.662)"),
     586: ("null", "Zero-shot projection of Exp583 dual Zodiac solstice anchor (V:e x -edy) onto 17 unseen Astro/Cosmo/f57v folios is null (r=+0.096, p=0.713; Astro vs Cosmo p=0.645), proving lock is Zodiac-specific"),
+    633: ("null", "Currier-A multi-paragraph folios (n=81) completely lack Currier-B's Line-0 W1..end within-folio register preview across all 6 axes (composite p=0.292, perm p=0.816), proving Exp630's Line-0 preview is strictly Currier-B-specific"),
 }
 
 

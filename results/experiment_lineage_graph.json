@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 631,
-  "n_edges": 913,
+  "n_nodes": 634,
+  "n_edges": 916,
   "status_counts": {
     "refuted": 40,
-    "supported": 502,
-    "null": 71,
+    "supported": 504,
+    "null": 72,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 744,
+    "derived_from": 745,
     "refutes": 15,
-    "synthesizes": 124,
-    "narrows": 30
+    "synthesizes": 125,
+    "narrows": 31
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -21143,7 +21143,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp632",
+          "exp_num": 632,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp630",
@@ -21166,7 +21172,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp633",
+          "exp_num": 633,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp631",
@@ -21193,6 +21205,82 @@
           "exp_id": "Exp628",
           "exp_num": 628,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp634",
+          "exp_num": 634,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp632",
+      "exp_num": 632,
+      "title": "Exp632: Same-Stem Suffix Tradeoff Audit (`X+ol/al` on Recto Bottom vs `X+ey` on Verso Bottom) in Currier-B",
+      "headline": "Exp632: Same-Stem Suffix Tradeoff Audit (`X+ol/al` on Recto Bottom vs `X+ey` on Verso Bottom) in Currier-B — Do the EXACT Same Stems Switch Suffixes Between Recto and Verso, or Do Distinct",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 197",
+      "script": "src/exp632_recto_olal_vs_verso_ey_same_stem_tradeoff_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp629",
+          "exp_num": 629,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp633",
+      "exp_num": 633,
+      "title": "Exp633: Currier-A Multi-Paragraph Line-0 `W_0` vs `W_1..end` Register Preview Audit",
+      "headline": "Exp633: Currier-A Multi-Paragraph Line-0 `W_0` vs `W_1..end` Register Preview Audit Does Currier-A Exhibit the Same \"`W_0` NULL vs `W_1..end` Paragraph-Body Preview\" Rule",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "null",
+      "status_reason": "Currier-A multi-paragraph folios (n=81) completely lack Currier-B's Line-0 W1..end within-folio register preview across all 6 axes (composite p=0.292, perm p=0.816), proving Exp630's Line-0 preview is strictly Currier-B-specific",
+      "figure": "Fig. 197",
+      "script": "src/exp633_currier_a_line0_w0_vs_w1end_paragraph_register_preview.py",
+      "parents": [
+        {
+          "exp_id": "Exp630",
+          "exp_num": 630,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp634",
+      "exp_num": 634,
+      "title": "Exp634 (勝負手): Full-Manuscript 6 Physical Label Classes × 4 Liquid Nominal Suffixes (-al, -ol, -ar, -or) Matrix",
+      "headline": "Exp634 (Physical-Anchor Decipherment Confrontation / 勝負手) Full-Manuscript `6 Physical Label Classes × 4 Liquid Nominal Suffixes (-al, -ol, -ar, -or)`",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 197",
+      "script": "src/exp634_full_manuscript_6label_by_4liquid_suffix_matrix.py",
+      "parents": [
+        {
+          "exp_id": "Exp631",
+          "exp_num": 631,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -29414,6 +29502,33 @@
       "target_num": 631,
       "relation": "derived_from",
       "note": "Same-page Scribe-2 Balneo physical anchor: Lt Tubes enrich -al ONLY by 3.74x vs Balneo prose (19.6% vs 6.1%, p=5.8e-4; -ol NS p=0.52), switch olkal/otal <-> olkedy(19x)/otedy(45x), while Ln Nymph words sit LATE in both Balneo (p=0.0049) & Q20 prose (p=2.6e-5)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp629",
+      "target": "Exp632",
+      "source_num": 629,
+      "target_num": 632,
+      "relation": "derived_from",
+      "note": "Same-stem Recto ol/al vs Verso ey tradeoff: 26 shared stems (ch/sh/che/she/ok/ot) carry 71.1% of Verso -ey surge (p=2.0e-10) & 74.1% of -edy drop (p=2.8e-5), flipping shared ey/(ey+ol/al) +12.5pp on Verso (p=0.019, Wilcoxon p=0.010) vs -5.3pp on Recto",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp630",
+      "target": "Exp633",
+      "source_num": 630,
+      "target_num": 633,
+      "relation": "narrows",
+      "note": "Honest Null in Currier-A (n=81 multi-para folios, all 6 axes p=0.28..0.29, perm p=0.22..0.82) proves Exp630's Line-0 W1..end 2-register preview is strictly Currier-B-specific",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp631",
+      "target": "Exp634",
+      "source_num": 631,
+      "target_num": 634,
+      "relation": "synthesizes",
+      "note": "Full-manuscript 6 Physical Label Classes x 4 Liquid Suffixes (-al/-ol/-ar/-or) matrix: chi2=60.14 (p=2.4e-7, V=0.309, perm p=0.001) reveals 2D classifier split (Lz 85% V:a vs Lf 64% V:o; Lt 86% -l vs Ls 63% -r; Astro Lz vs Ls p=3.9e-4; 19 cross-class minimal-pair stems)",
       "evidence_source": "curated"
     }
   ]

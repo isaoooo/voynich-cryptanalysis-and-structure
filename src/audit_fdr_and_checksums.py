@@ -580,6 +580,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r629 = load("exp629_exhaustive_mutually_exclusive_recto_vs_verso_page_budget.json")
     r630 = load("exp630_630exp_milestone_line0_w0_vs_w1end_paragraph_2register_preview.json")
     r631 = load("exp631_balneo_tubes_Lt_vs_nymphs_Ln_same_page_olal_and_stem_switch_audit.json")
+    r632 = load("exp632_recto_olal_vs_verso_ey_same_stem_tradeoff_audit.json")
+    r633 = load("exp633_currier_a_line0_w0_vs_w1end_paragraph_register_preview.json")
+    r634 = load("exp634_full_manuscript_6label_by_4liquid_suffix_matrix.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1671,6 +1674,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp630_line0_w0_only_preview_null_check", "null_result", float(r630["predictors"]["W0_only_reg_vs_body_reg"]["all_spearman_p"])),
         ("exp631_balneo_Lt_tubes_al_only_vs_prose_fisher", "positive_claim", float(r631["suffix_enrichment_tests"]["Lt_vs_BalneoProse_S_al_only"]["fisher_p"])),
         ("exp631_balneo_Ln_nymphs_late_slot_q20_prose_mwu", "positive_claim", float(r631["prose_tracking_in_q20"]["Ln_words_in_Q20_prose"]["pos_mwu_p"])),
+        ("exp632_verso_shared_stem_ey_surge_fisher", "positive_claim", float(r632["verso_Q1_to_Q5"]["breakdown"]["shared_stem_ey"]["fisher_p"])),
+        ("exp632_within_shared_stems_verso_ey_share_shift_fisher", "positive_claim", float(r632["within_shared_stems_ey_vs_olal_ratio"]["verso_Q1_to_Q5"]["fisher_p"])),
+        ("exp633_currier_a_line0_w1end_composite_preview_null_check", "null_result", float(r633["strict_ge3_lines_per_para"]["metrics"]["A_composite_bench_qo_minus_liqnas"]["w1e"]["all_spearman_p"])),
+        ("exp633_currier_a_line0_w1end_b_reg_score_null_check", "null_result", float(r633["strict_ge3_lines_per_para"]["metrics"]["Exp630_B_reg_score"]["w1e"]["all_spearman_p"])),
+        ("exp634_6label_by_4liquid_suffix_chi2", "positive_claim", float(r634["global_contingency"]["p_6x4_liquid_only"])),
+        ("exp634_astro_lz_zodiac_vs_ls_stars_4liquid_chi2", "positive_claim", float(r634["dialect_controls"]["Astro_Lz_Zodiac_vs_Ls_Stars"]["chi2_4liq_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

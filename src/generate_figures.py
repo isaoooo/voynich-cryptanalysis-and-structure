@@ -18187,6 +18187,102 @@ def build_fig196_exp629_631(r629: dict, r630: dict, r631: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig197_exp632_634(r632: dict, r633: dict, r634: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 197: Same-Stem Recto ol/al vs Verso ey Tradeoff (Exp632), Currier-A Line-0 Preview Null (Exp633) & 6-Label x 4-Liquid Matrix (Exp634)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 197 — Same-Stem Switch (Exp632), Currier-A Line-0 Null (Exp633) &amp; 6×4 Physical-Label Matrix (Exp634)</text>')
+    lines.append('  <text x="28" y="53" class="note">26 shared stems drive 71% of Verso -ey surge (p=2.0e-10); Currier-A lacks B Line-0 preview (NULL p=0.29); 6 Labels × 4 Liquids chi2=60.1 (p=2.4e-7, V=0.309)!</text>')
+
+    # Panel A (Top-Left): Exp632 Same-Stem Tradeoff (Recto ol/al vs Verso ey)
+    lines.append('  <rect x="24" y="68" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Same-Stem Suffix Tradeoff: Recto ol/al vs Verso ey (Exp632)</text>')
+    rb = r632["recto_Q1_to_Q5"]["breakdown"]
+    vb = r632["verso_Q1_to_Q5"]["breakdown"]
+    a_rows = [
+        ("Verso: Shared-Stem -ey", vb["shared_stem_ey"]["Q5_minus_Q1_pp"], "#dc2626", f'+4.82pp (71% of surge, p=2.0e-10)'),
+        ("Verso: Shared-Stem -edy", vb["shared_stem_edy"]["Q5_minus_Q1_pp"], "#2563eb", f'-3.83pp (74% of drop, p=2.8e-5)'),
+        ("Recto: Shared-Stem -ol/al", rb["shared_stem_olal"]["Q5_minus_Q1_pp"], "#059669", f'+1.31pp (p=0.024; she/che/ok/sh/ot)'),
+        ("Recto: Excl-Stem -ol/al", rb["exclusive_stem_olal"]["Q5_minus_Q1_pp"], "#0d9488", f'+1.09pp (d/s/p: dol/dal/sol/sal)'),
+        ("Shared ey/(ey+ol/al): V vs R", 12.51, "#7c3aed", f'Verso +12.5pp (p=0.019) vs Recto -5.3pp'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(a_rows):
+        yc = 114 + idx * 26
+        bw = min(max(abs(val) / 13.0 * 80.0, 5.0), 80.0)
+        lines.append(f'  <text x="158" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="164" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{164 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="250" class="val" style="font-size:5.6px;fill:#dc2626">26 shared stems (ch/sh/che/she/ok/ot) carry genuine suffix switch (Wilcoxon p=0.010)!</text>')
+
+    # Panel B (Bottom-Left): Exp633 Currier-A Line-0 W0 vs W1..end Null
+    lines.append('  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="296" class="subtitle">B. Currier-A Multi-Para Line-0 Preview Audit: NULL (Exp633)</text>')
+    m33 = r633["strict_ge3_lines_per_para"]["metrics"]
+    b_rows = [
+        ("CurB Ref (Exp630) W1..end", 0.1927, "#059669", "r=+0.193 (p=1.0e-4, shuf p=0.005)"),
+        ("CurA Composite W1..end", m33["A_composite_bench_qo_minus_liqnas"]["w1e"]["all_spearman_r"], "#64748b", "r=-0.076 (p=0.29, shuf p=0.82 NULL)"),
+        ("CurA P:ch/sh W1..end", m33["A_P_ch_sh"]["w1e"]["all_spearman_r"], "#64748b", "r=-0.076 (p=0.29, shuf p=0.80 NULL)"),
+        ("CurA S:liq/nas W1..end", m33["A_S_liq_nas"]["w1e"]["all_spearman_r"], "#64748b", "r=-0.077 (p=0.28, shuf p=0.77 NULL)"),
+        ("CurA B-RegScore W1..end", m33["Exp630_B_reg_score"]["w1e"]["all_spearman_r"], "#64748b", "r=+0.075 (p=0.29, shuf p=0.22 NULL)"),
+        ("CurA P:qo W1..end (Fail O/E)", m33["A_P_qo"]["w1e"]["all_spearman_r"], "#d97706", "Odd -0.13 vs Even +0.45 (shuf p=0.09)"),
+    ]
+    for idx, (lbl, rv, col, txt) in enumerate(b_rows):
+        yc = 318 + idx * 23
+        bw = min(max(abs(rv) / 0.25 * 78.0, 4.0), 78.0)
+        lines.append(f'  <text x="155" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.6px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="161" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{161 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="464" class="val" style="font-size:5.6px;fill:#2563eb">Line-0 W1..end 2-register preview is STRICTLY Currier-B-specific (n=81 CurA folios NULL)!</text>')
+
+    # Panel C (Right): Exp634 Full-Manuscript 6 Physical Label Classes x 4 Liquid Suffixes (-al/-ol/-ar/-or)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 6 Physical Label Classes × 4 Liquid Suffixes (Exp634)</text>')
+    cp = r634["class_profiles"]
+    suf_cols = {"al": "#dc2626", "ol": "#2563eb", "ar": "#d97706", "or": "#059669"}
+    # Legend
+    lx = 482
+    for suf, nm in (("al", "-al"), ("ol", "-ol"), ("ar", "-ar"), ("or", "-or")):
+        lines.append(f'  <rect x="{lx}" y="102" width="10" height="8" rx="1.5" fill="{suf_cols[suf]}"/>')
+        lines.append(f'  <text x="{lx + 14}" y="109" class="axis" style="font-size:6.0px;fill:#1e293b">{nm}</text>')
+        lx += 48
+    lines.append('  <text x="690" y="109" class="axis" style="font-size:5.6px;fill:#475569">Share within liquid suffixes (100%)</text>')
+
+    c_order = [
+        ("Lt Tubes (n=22)", "Lt", "86% -l (al 50% + ol 36%; ar 5% q=0.015)"),
+        ("Lz Zodiac (n=73)", "Lz", "85% V:a (al 42% + ar 42%; or 4% q=0.006)"),
+        ("Ln Nymphs (n=19)", "Ln", "68% V:a (al 42% + ar 26%)"),
+        ("Ls Stars (n=32)", "Ls", "63% -r (ar 38% + or 25%; vs Lz p=3.9e-4)"),
+        ("Lf Plants (n=61)", "Lf", "64% V:o (ol 34% + or 30%; al 11% q=0.003)"),
+        ("Lc Jars (n=3/36)", "Lc", "92% non-liquid (0% ol/ar/or; p=0.011 vs A)"),
+    ]
+    for idx, (lbl, key, note_txt) in enumerate(c_order):
+        yc = 132 + idx * 36
+        pw = cp[key]["pct_within_liquid"]
+        lines.append(f'  <text x="562" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">{lbl}</text>')
+        xcur = 568.0
+        bar_tot = 155.0
+        for s in ("al", "ol", "ar", "or"):
+            pct = pw[s]
+            seg = (pct / 100.0) * bar_tot
+            if seg > 0.5:
+                lines.append(f'  <rect x="{xcur:.1f}" y="{yc - 6}" width="{seg:.1f}" height="12" fill="{suf_cols[s]}"/>')
+                xcur += seg
+        lines.append(f'  <text x="728" y="{yc + 4}" class="val" style="font-size:5.1px;fill:#334155">{note_txt}</text>')
+
+    lines.append('  <line x1="482" y1="348" x2="880" y2="348" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="368" class="val" style="font-size:6.0px;fill:#059669">Global 6×4 Liquid Contingency: chi2=60.14, p=2.38e-7, V=0.309 (1000x perm p=0.001)!</text>')
+    lines.append('  <text x="482" y="388" class="axis" style="font-size:5.7px;fill:#1e293b">• 2D Classifier Split: V:a (Lz Zodiac 85%) vs V:o (Lf Plants 64%); -l (Lt Tubes 86%) vs -r (Ls Stars 63%)</text>')
+    lines.append('  <text x="482" y="406" class="axis" style="font-size:5.7px;fill:#1e293b">• Same-Domain Control: Astro Lz Zodiac vs Ls Stars chi2=18.27 (p=3.86e-4; -or 11x on Stars!)</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:5.7px;fill:#1e293b">• 19 Cross-Class Minimal-Pair Stems: ot- (otal/otar 9/9 on Lz; otal/otol 3/3 on Lt; otor on Lf/Ls)</text>')
+    lines.append('  <text x="482" y="454" class="axis" style="font-size:5.6px;fill:#64748b">7/24 cells pass BH-FDR&lt;0.05 within liquids (6/24 all labels). 0 unproven plaintext claimed.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.77.0 (Exp632-634): Same-stem Recto ol/al vs Verso ey switch; Currier-A Line-0 NULL; 6 Labels × 4 Liquids chi2=60.14 (p=2.4e-7, V=0.309); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -18807,6 +18903,9 @@ def generate_figures() -> list[Path]:
     r629 = json.loads((RESULTS_DIR / "exp629_exhaustive_mutually_exclusive_recto_vs_verso_page_budget.json").read_text(encoding="utf-8"))
     r630 = json.loads((RESULTS_DIR / "exp630_630exp_milestone_line0_w0_vs_w1end_paragraph_2register_preview.json").read_text(encoding="utf-8"))
     r631 = json.loads((RESULTS_DIR / "exp631_balneo_tubes_Lt_vs_nymphs_Ln_same_page_olal_and_stem_switch_audit.json").read_text(encoding="utf-8"))
+    r632 = json.loads((RESULTS_DIR / "exp632_recto_olal_vs_verso_ey_same_stem_tradeoff_audit.json").read_text(encoding="utf-8"))
+    r633 = json.loads((RESULTS_DIR / "exp633_currier_a_line0_w0_vs_w1end_paragraph_register_preview.json").read_text(encoding="utf-8"))
+    r634 = json.loads((RESULTS_DIR / "exp634_full_manuscript_6label_by_4liquid_suffix_matrix.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -19005,6 +19104,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig194_exp623_625_4level_variance_bothsides_drift_and_Mpure_qap.svg", build_fig194_exp623_625(r623, r624, r625)),
         (FIGURES_DIR / "fig195_exp626_628_6class_recto_verso_line0_preview_and_physical_label_2register.svg", build_fig195_exp626_628(r626, r627, r628)),
         (FIGURES_DIR / "fig196_exp629_631_630exp_milestone_zerosum_budget_line0_w1end_and_balneo_Lt_al.svg", build_fig196_exp629_631(r629, r630, r631)),
+        (FIGURES_DIR / "fig197_exp632_634_same_stem_switch_curA_line0_null_and_6x4_label_matrix.svg", build_fig197_exp632_634(r632, r633, r634)),
     ]
     written = []
     for path, content in outputs:

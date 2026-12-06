@@ -1,0 +1,519 @@
+{
+  "experiment": "Exp633: Currier-A Multi-Paragraph Line-0 `W_0` vs `W_1..end` Register Preview Audit",
+  "strict_ge3_lines_per_para": {
+    "n_folios": 81,
+    "n_paragraphs": 197,
+    "metrics": {
+      "A_composite_bench_qo_minus_liqnas": {
+        "full0": {
+          "all_spearman_r": -0.1137,
+          "all_spearman_p": 0.1115,
+          "odd_r": -0.0741,
+          "odd_p": 0.4663,
+          "even_r": -0.1603,
+          "even_p": 0.1149,
+          "perm200_null_mean": -0.0037,
+          "perm200_p": 0.8756
+        },
+        "w0": {
+          "all_spearman_r": -0.1633,
+          "all_spearman_p": 0.02186,
+          "odd_r": -0.2328,
+          "odd_p": 0.02043,
+          "even_r": -0.083,
+          "even_p": 0.4164,
+          "perm200_null_mean": -0.0045,
+          "perm200_p": 0.9453
+        },
+        "w1e": {
+          "all_spearman_r": -0.0755,
+          "all_spearman_p": 0.2917,
+          "odd_r": -0.0368,
+          "odd_p": 0.7174,
+          "even_r": -0.1238,
+          "even_p": 0.2247,
+          "perm200_null_mean": -0.0039,
+          "perm200_p": 0.8159
+        },
+        "nonpf": {
+          "all_spearman_r": -0.1197,
+          "all_spearman_p": 0.09393,
+          "odd_r": -0.1229,
+          "odd_p": 0.2256,
+          "even_r": -0.1352,
+          "even_p": 0.1844,
+          "perm200_null_mean": 0.0076,
+          "perm200_p": 0.9204
+        }
+      },
+      "A_P_ch_sh": {
+        "full0": {
+          "all_spearman_r": -0.0852,
+          "all_spearman_p": 0.2341,
+          "odd_r": 0.0096,
+          "odd_p": 0.9248,
+          "even_r": -0.1785,
+          "even_p": 0.07868,
+          "perm200_null_mean": 0.0168,
+          "perm200_p": 0.8657
+        },
+        "w0": {
+          "all_spearman_r": -0.0538,
+          "all_spearman_p": 0.4531,
+          "odd_r": 0.0484,
+          "odd_p": 0.6342,
+          "even_r": -0.1743,
+          "even_p": 0.08612,
+          "perm200_null_mean": -0.0021,
+          "perm200_p": 0.7612
+        },
+        "w1e": {
+          "all_spearman_r": -0.0757,
+          "all_spearman_p": 0.2906,
+          "odd_r": 0.0203,
+          "odd_p": 0.8416,
+          "even_r": -0.1716,
+          "even_p": 0.09109,
+          "perm200_null_mean": -0.0071,
+          "perm200_p": 0.796
+        },
+        "nonpf": {
+          "all_spearman_r": -0.076,
+          "all_spearman_p": 0.2883,
+          "odd_r": 0.0124,
+          "odd_p": 0.9028,
+          "even_r": -0.1462,
+          "even_p": 0.1508,
+          "perm200_null_mean": 0.0033,
+          "perm200_p": 0.8109
+        }
+      },
+      "A_P_qo": {
+        "full0": {
+          "all_spearman_r": 0.1343,
+          "all_spearman_p": 0.05984,
+          "odd_r": -0.2071,
+          "odd_p": 0.03966,
+          "even_r": 0.4892,
+          "even_p": 3.193e-07,
+          "perm200_null_mean": -0.0026,
+          "perm200_p": 0.0697
+        },
+        "w0": {
+          "all_spearman_r": -0.0802,
+          "all_spearman_p": 0.2626,
+          "odd_r": -0.2082,
+          "odd_p": 0.03864,
+          "even_r": 0.0949,
+          "even_p": 0.3528,
+          "perm200_null_mean": 0.0073,
+          "perm200_p": 0.7711
+        },
+        "w1e": {
+          "all_spearman_r": 0.1639,
+          "all_spearman_p": 0.02137,
+          "odd_r": -0.1313,
+          "odd_p": 0.1952,
+          "even_r": 0.4512,
+          "even_p": 3.116e-06,
+          "perm200_null_mean": 0.0092,
+          "perm200_p": 0.0896
+        },
+        "nonpf": {
+          "all_spearman_r": 0.0601,
+          "all_spearman_p": 0.4011,
+          "odd_r": -0.1861,
+          "odd_p": 0.06511,
+          "even_r": 0.3248,
+          "even_p": 0.0011,
+          "perm200_null_mean": -0.0029,
+          "perm200_p": 0.2438
+        }
+      },
+      "A_S_liq_nas": {
+        "full0": {
+          "all_spearman_r": -0.1524,
+          "all_spearman_p": 0.03254,
+          "odd_r": -0.0426,
+          "odd_p": 0.6752,
+          "even_r": -0.276,
+          "even_p": 0.005945,
+          "perm200_null_mean": -0.0111,
+          "perm200_p": 0.9353
+        },
+        "w0": {
+          "all_spearman_r": -0.2004,
+          "all_spearman_p": 0.004748,
+          "odd_r": -0.3218,
+          "odd_p": 0.001164,
+          "even_r": -0.0481,
+          "even_p": 0.6383,
+          "perm200_null_mean": -0.0119,
+          "perm200_p": 0.9701
+        },
+        "w1e": {
+          "all_spearman_r": -0.0772,
+          "all_spearman_p": 0.2808,
+          "odd_r": 0.0848,
+          "odd_p": 0.4038,
+          "even_r": -0.2633,
+          "even_p": 0.008806,
+          "perm200_null_mean": -0.0071,
+          "perm200_p": 0.7662
+        },
+        "nonpf": {
+          "all_spearman_r": -0.15,
+          "all_spearman_p": 0.03533,
+          "odd_r": -0.0448,
+          "odd_p": 0.6599,
+          "even_r": -0.2828,
+          "even_p": 0.004788,
+          "perm200_null_mean": 0.0004,
+          "perm200_p": 0.9353
+        }
+      },
+      "A_S_y": {
+        "full0": {
+          "all_spearman_r": -0.0928,
+          "all_spearman_p": 0.1945,
+          "odd_r": -0.1046,
+          "odd_p": 0.303,
+          "even_r": -0.0745,
+          "even_p": 0.466,
+          "perm200_null_mean": 0.0081,
+          "perm200_p": 0.8458
+        },
+        "w0": {
+          "all_spearman_r": -0.0966,
+          "all_spearman_p": 0.1769,
+          "odd_r": -0.1963,
+          "odd_p": 0.0515,
+          "even_r": -0.0135,
+          "even_p": 0.8953,
+          "perm200_null_mean": 0.0006,
+          "perm200_p": 0.8607
+        },
+        "w1e": {
+          "all_spearman_r": -0.0311,
+          "all_spearman_p": 0.6645,
+          "odd_r": -0.0146,
+          "odd_p": 0.8861,
+          "even_r": -0.0348,
+          "even_p": 0.7335,
+          "perm200_null_mean": -0.0019,
+          "perm200_p": 0.6318
+        },
+        "nonpf": {
+          "all_spearman_r": -0.0766,
+          "all_spearman_p": 0.285,
+          "odd_r": -0.0952,
+          "odd_p": 0.3484,
+          "even_r": -0.0598,
+          "even_p": 0.5583,
+          "perm200_null_mean": -0.0052,
+          "perm200_p": 0.7711
+        }
+      },
+      "Exp630_B_reg_score": {
+        "full0": {
+          "all_spearman_r": -0.0175,
+          "all_spearman_p": 0.8073,
+          "odd_r": -0.2728,
+          "odd_p": 0.006301,
+          "even_r": 0.2558,
+          "even_p": 0.01101,
+          "perm200_null_mean": 0.0061,
+          "perm200_p": 0.607
+        },
+        "w0": {
+          "all_spearman_r": -0.1325,
+          "all_spearman_p": 0.06339,
+          "odd_r": -0.3059,
+          "odd_p": 0.002077,
+          "even_r": 0.085,
+          "even_p": 0.4054,
+          "perm200_null_mean": 0.0008,
+          "perm200_p": 0.9104
+        },
+        "w1e": {
+          "all_spearman_r": 0.0771,
+          "all_spearman_p": 0.2813,
+          "odd_r": -0.1125,
+          "odd_p": 0.2677,
+          "even_r": 0.2601,
+          "even_p": 0.009698,
+          "perm200_null_mean": -0.0052,
+          "perm200_p": 0.2139
+        },
+        "nonpf": {
+          "all_spearman_r": 0.021,
+          "all_spearman_p": 0.7699,
+          "odd_r": -0.1439,
+          "odd_p": 0.1553,
+          "even_r": 0.185,
+          "even_p": 0.06814,
+          "perm200_null_mean": -0.0009,
+          "perm200_p": 0.408
+        }
+      }
+    }
+  },
+  "broad_ge2_lines_per_para": {
+    "n_folios": 81,
+    "n_paragraphs": 200,
+    "metrics": {
+      "A_composite_bench_qo_minus_liqnas": {
+        "full0": {
+          "all_spearman_r": -0.1138,
+          "all_spearman_p": 0.1086,
+          "odd_r": -0.0796,
+          "odd_p": 0.429,
+          "even_r": -0.1531,
+          "even_p": 0.1302,
+          "perm200_null_mean": -0.0049,
+          "perm200_p": 0.8657
+        },
+        "w0": {
+          "all_spearman_r": -0.1659,
+          "all_spearman_p": 0.01887,
+          "odd_r": -0.2361,
+          "odd_p": 0.01744,
+          "even_r": -0.0822,
+          "even_p": 0.4184,
+          "perm200_null_mean": 0.0049,
+          "perm200_p": 0.9751
+        },
+        "w1e": {
+          "all_spearman_r": -0.0746,
+          "all_spearman_p": 0.2936,
+          "odd_r": -0.0391,
+          "odd_p": 0.6977,
+          "even_r": -0.1192,
+          "even_p": 0.2398,
+          "perm200_null_mean": -0.0048,
+          "perm200_p": 0.7562
+        },
+        "nonpf": {
+          "all_spearman_r": -0.1218,
+          "all_spearman_p": 0.0859,
+          "odd_r": -0.1339,
+          "odd_p": 0.1819,
+          "even_r": -0.1284,
+          "even_p": 0.2052,
+          "perm200_null_mean": -0.0035,
+          "perm200_p": 0.9055
+        }
+      },
+      "A_P_ch_sh": {
+        "full0": {
+          "all_spearman_r": -0.1102,
+          "all_spearman_p": 0.1203,
+          "odd_r": -0.0199,
+          "odd_p": 0.8435,
+          "even_r": -0.1958,
+          "even_p": 0.05208,
+          "perm200_null_mean": 0.0028,
+          "perm200_p": 0.8408
+        },
+        "w0": {
+          "all_spearman_r": -0.0543,
+          "all_spearman_p": 0.4451,
+          "odd_r": 0.0439,
+          "odd_p": 0.6629,
+          "even_r": -0.1747,
+          "even_p": 0.08375,
+          "perm200_null_mean": -0.0111,
+          "perm200_p": 0.7562
+        },
+        "w1e": {
+          "all_spearman_r": -0.0983,
+          "all_spearman_p": 0.1662,
+          "odd_r": -0.0116,
+          "odd_p": 0.9081,
+          "even_r": -0.1836,
+          "even_p": 0.06889,
+          "perm200_null_mean": 0.0031,
+          "perm200_p": 0.8557
+        },
+        "nonpf": {
+          "all_spearman_r": -0.0909,
+          "all_spearman_p": 0.2007,
+          "odd_r": -0.0065,
+          "odd_p": 0.9484,
+          "even_r": -0.1584,
+          "even_p": 0.1173,
+          "perm200_null_mean": 0.0106,
+          "perm200_p": 0.8557
+        }
+      },
+      "A_P_qo": {
+        "full0": {
+          "all_spearman_r": 0.1268,
+          "all_spearman_p": 0.07347,
+          "odd_r": -0.224,
+          "odd_p": 0.02431,
+          "even_r": 0.4846,
+          "even_p": 3.721e-07,
+          "perm200_null_mean": 0.0048,
+          "perm200_p": 0.1095
+        },
+        "w0": {
+          "all_spearman_r": -0.0769,
+          "all_spearman_p": 0.2788,
+          "odd_r": -0.1917,
+          "odd_p": 0.05485,
+          "even_r": 0.0893,
+          "even_p": 0.3795,
+          "perm200_null_mean": -0.0011,
+          "perm200_p": 0.7264
+        },
+        "w1e": {
+          "all_spearman_r": 0.1633,
+          "all_spearman_p": 0.02087,
+          "odd_r": -0.1393,
+          "odd_p": 0.1646,
+          "even_r": 0.4467,
+          "even_p": 3.578e-06,
+          "perm200_null_mean": 0.0111,
+          "perm200_p": 0.0547
+        },
+        "nonpf": {
+          "all_spearman_r": 0.0613,
+          "all_spearman_p": 0.3882,
+          "odd_r": -0.1847,
+          "odd_p": 0.06441,
+          "even_r": 0.3235,
+          "even_p": 0.001089,
+          "perm200_null_mean": 0.0127,
+          "perm200_p": 0.3234
+        }
+      },
+      "A_S_liq_nas": {
+        "full0": {
+          "all_spearman_r": -0.1287,
+          "all_spearman_p": 0.06937,
+          "odd_r": -0.0405,
+          "odd_p": 0.6874,
+          "even_r": -0.228,
+          "even_p": 0.02323,
+          "perm200_null_mean": -0.0049,
+          "perm200_p": 0.9502
+        },
+        "w0": {
+          "all_spearman_r": -0.2045,
+          "all_spearman_p": 0.003684,
+          "odd_r": -0.3322,
+          "odd_p": 0.0006896,
+          "even_r": -0.0458,
+          "even_p": 0.6524,
+          "perm200_null_mean": 0.0024,
+          "perm200_p": 1.0
+        },
+        "w1e": {
+          "all_spearman_r": -0.0504,
+          "all_spearman_p": 0.4788,
+          "odd_r": 0.094,
+          "odd_p": 0.3496,
+          "even_r": -0.2124,
+          "even_p": 0.03481,
+          "perm200_null_mean": 0.0093,
+          "perm200_p": 0.7214
+        },
+        "nonpf": {
+          "all_spearman_r": -0.1376,
+          "all_spearman_p": 0.05205,
+          "odd_r": -0.0656,
+          "odd_p": 0.5147,
+          "even_r": -0.2359,
+          "even_p": 0.01872,
+          "perm200_null_mean": 0.0056,
+          "perm200_p": 0.9602
+        }
+      },
+      "A_S_y": {
+        "full0": {
+          "all_spearman_r": -0.0657,
+          "all_spearman_p": 0.3556,
+          "odd_r": -0.0576,
+          "odd_p": 0.567,
+          "even_r": -0.0707,
+          "even_p": 0.4869,
+          "perm200_null_mean": 0.0039,
+          "perm200_p": 0.7363
+        },
+        "w0": {
+          "all_spearman_r": -0.1191,
+          "all_spearman_p": 0.09304,
+          "odd_r": -0.2384,
+          "odd_p": 0.01635,
+          "even_r": -0.0155,
+          "even_p": 0.8791,
+          "perm200_null_mean": -0.0004,
+          "perm200_p": 0.9303
+        },
+        "w1e": {
+          "all_spearman_r": -0.0035,
+          "all_spearman_p": 0.9607,
+          "odd_r": 0.0366,
+          "odd_p": 0.7163,
+          "even_r": -0.0348,
+          "even_p": 0.7327,
+          "perm200_null_mean": -0.0007,
+          "perm200_p": 0.5473
+        },
+        "nonpf": {
+          "all_spearman_r": -0.0496,
+          "all_spearman_p": 0.4857,
+          "odd_r": -0.0483,
+          "odd_p": 0.6313,
+          "even_r": -0.0587,
+          "even_p": 0.5641,
+          "perm200_null_mean": 0.0026,
+          "perm200_p": 0.6866
+        }
+      },
+      "Exp630_B_reg_score": {
+        "full0": {
+          "all_spearman_r": -0.0255,
+          "all_spearman_p": 0.7198,
+          "odd_r": -0.2947,
+          "odd_p": 0.002773,
+          "even_r": 0.2608,
+          "even_p": 0.009131,
+          "perm200_null_mean": 0.0022,
+          "perm200_p": 0.597
+        },
+        "w0": {
+          "all_spearman_r": -0.1296,
+          "all_spearman_p": 0.06739,
+          "odd_r": -0.2983,
+          "odd_p": 0.002447,
+          "even_r": 0.0843,
+          "even_p": 0.4069,
+          "perm200_null_mean": -0.0032,
+          "perm200_p": 0.9055
+        },
+        "w1e": {
+          "all_spearman_r": 0.0751,
+          "all_spearman_p": 0.2905,
+          "odd_r": -0.1259,
+          "odd_p": 0.2095,
+          "even_r": 0.2643,
+          "even_p": 0.008209,
+          "perm200_null_mean": -0.0045,
+          "perm200_p": 0.2239
+        },
+        "nonpf": {
+          "all_spearman_r": 0.0039,
+          "all_spearman_p": 0.9568,
+          "odd_r": -0.163,
+          "odd_p": 0.1034,
+          "even_r": 0.1758,
+          "even_p": 0.08173,
+          "perm200_null_mean": -0.0017,
+          "perm200_p": 0.4627
+        }
+      }
+    }
+  }
+}
