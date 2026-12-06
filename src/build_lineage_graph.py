@@ -236,6 +236,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (614, 617, "derived_from", "Symmetric S network is 100% cross-section universal (Balneo vs Q20 r_S=+0.640, p=2.0e-13) and splits into 2 registers ([-edy/qo-] vs [ol/ar/aiin/-ey], Even z=+4.33, Balneo +4.05, Q20 +4.27) that survive within-line shuffling (z=+3.34), revealing line-level register segregation as the root cause of S=64%"),
     (615, 618, "derived_from", "Continuing -m's cross-line switch forms a sharp 3-word oscillating decay horizon (W0 P:qo p=3.3e-6, W1 S:edy p=7.7e-4, W2 P:qo p=0.0015, W3+ NULL) with matching direction in both Scribe 2 Balneo and Scribe 3 Q20"),
     (616, 619, "narrows", "Local parallel-window swapping (p_swap=0.1..0.5) on Apicius/Celsus/Old Italian falsifies random local order freedom: swapping drops A% to 38-41% but destroys directed r_A (0.47->0.25), leaving Raw Apicius #1 (d=0.916)"),
+    (617, 620, "synthesizes", "620-Exp Milestone: subtracting within-line shuffled PMI (M_pure = M_obs - M_shuf) lifts MS 408 Currier-B antisymmetry by +23.28 pp straight from 36.19% to 59.47% (natural-language band 52-63%) and flips to r_A (+0.570) > r_S (+0.447), solving the Exp610-619 mystery"),
+    (618, 621, "derived_from", "2-register line score clusters in multi-line blocks inside paragraphs (Lag-1 z=+5.12, p=0.005) while continuing -m flips next-line W0..W2 (-0.172, p=1.8e-4) and full-line (-0.113, p=7.3e-4; Odd & Even p<0.028) toward Comm B"),
+    (619, 622, "synthesizes", "Authentic 2-register Latin/Romance line-mixture showdown: 2-text mixes yield +6.7..+12.6 pp line-level inflation vs MS 408's +23.3 pp (2x sharper segregation), leaving Raw Apicius #1 (d=0.916)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

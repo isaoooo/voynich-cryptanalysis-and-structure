@@ -497,6 +497,9 @@ def sync_paper_numbers() -> Path:
     r617 = load("exp617_symmetric_pmi_community_cross_section_invariance.json")
     r618 = load("exp618_continuing_m_spatial_decay_w0_to_body_and_scribe_universality.json")
     r619 = load("exp619_external_local_parallel_window_swap_3d_convergence_showdown.json")
+    r620 = load("exp620_620exp_milestone_within_line_shuffle_subtraction_pure_wordorder_pmi.json")
+    r621 = load("exp621_two_register_line_score_autocorrelation_and_continuing_m_flip.json")
+    r622 = load("exp622_external_2register_latin_line_mixture_3d_convergence_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1161,6 +1164,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixOneSevenBalQTwoSR}}{{{r617['cross_section_matrix_correlations']['Balneo_vs_Q20_S']['pearson_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixOneEightWTwoQoOr}}{{{r618['spatial_decay_W0_to_W4plus']['W2']['P_qo']['fisher_or']:.2f}}}",
         f"\\newcommand{{\\ExpSixOneNineApicSwapOneD}}{{{r619['all_conditions'][1]['dist_3d_to_ms408']:.3f}}}",
+        f"\\newcommand{{\\ExpSixTwoZeroMsPureAntiPct}}{{{r620['corpora'][0]['pure_wordorder_M_obs_minus_M_shuf']['antisym_var_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSixTwoOneRegLagOneZ}}{{{r621['within_paragraph_register_autocorrelation']['lag_1']['perm_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSixTwoTwoMixTwoD}}{{{r622['ranked_closest_to_ms408_3d'][1]['dist_3d_to_ms408']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

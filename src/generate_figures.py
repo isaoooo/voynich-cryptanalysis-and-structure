@@ -17877,6 +17877,81 @@ def build_fig192_exp617_619(r617: dict, r618: dict, r619: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig193_exp620_622(r620: dict, r621: dict, r622: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 193 (620-Experiment Milestone): Within-Line Shuffle Subtraction Pure Word-Order PMI (Exp620), 2-Register Line Autocorrelation & Continuing -m Flip (Exp621), and 2-Register Latin Mixture 3D Showdown (Exp622)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 193 — 620-Exp Milestone: Pure Word-Order PMI (Exp620), 2-Register Flip (Exp621) &amp; Latin Mixture Showdown (Exp622)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp620 solves the 36.2% mystery: subtracting line-level shuffle lifts MS 408 by +23.3 pp straight to 59.5% (natural-language range!) with r_A (+0.57) &gt; r_S (+0.45).</text>')
+
+    # Panel A (Top-Left): Exp620 Raw vs Pure Word-Order Antisymmetry %
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Raw M_obs vs Pure Word-Order (M_obs - M_shuf) (Exp620)</text>')
+    picks_a = [
+        ("MS408 Cur-B Full", r620["corpora"][0], "#dc2626"),
+        ("MS408 Q20 (S3)", r620["corpora"][2], "#d97706"),
+        ("Latin Apicius", r620["corpora"][4], "#059669"),
+        ("Old Italian", r620["corpora"][5], "#2563eb"),
+        ("Latin Celsus", r620["corpora"][3], "#2563eb"),
+    ]
+    for idx, (lbl, c, col) in enumerate(picks_a):
+        yc = 112 + idx * 25
+        raw_v = c["raw_M_obs"]["antisym_var_pct"]
+        pure_v = c["pure_wordorder_M_obs_minus_M_shuf"]["antisym_var_pct"]
+        dv = c["pure_wordorder_M_obs_minus_M_shuf"]["delta_antisym_pp"]
+        bw_r = min(max(raw_v / 68.0 * 110.0, 5.0), 110.0)
+        bw_p = min(max(pure_v / 68.0 * 110.0, 5.0), 110.0)
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="128" y="{yc - 6}" width="{bw_r:.1f}" height="5" rx="1" fill="#94a3b8"/>')
+        lines.append(f'  <rect x="128" y="{yc + 0}" width="{bw_p:.1f}" height="6" rx="1" fill="{col}"/>')
+        lines.append(f'  <text x="{128 + max(bw_r, bw_p) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:{col}">{raw_v:.1f}% -&gt; {pure_v:.1f}% ({dv:+.1f} pp!)</text>')
+    lines.append('  <text x="40" y="252" class="val" style="font-size:5.8px;fill:#059669">MS 408 jumps +23.3 pp to 59.5% &amp; flips to r_A (+0.57) &gt; r_S (+0.45)! Shuf NegCtrl r_A p=0.49 NULL.</text>')
+
+    # Panel B (Bottom-Left): Exp621 Register Autocorrelation & Continuing -m Flip
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. 2-Register Block Clustering &amp; Continuing -m Flip (Exp621)</text>')
+    lg = r621["within_paragraph_register_autocorrelation"]
+    fl = r621["continuing_m_register_flip"]
+    b_rows = [
+        ("Lag-1 Autocorr", lg["lag_1"]["obs_r"], "#059669", f'r={lg["lag_1"]["obs_r"]:+.3f} vs null {lg["lag_1"]["within_para_shuf_null_mean_r"]:+.3f} (z=+5.12, p=0.005)'),
+        ("Lag-2 Autocorr", lg["lag_2"]["obs_r"], "#2563eb", f'r={lg["lag_2"]["obs_r"]:+.3f} vs null {lg["lag_2"]["within_para_shuf_null_mean_r"]:+.3f} (z=+2.16, p=0.020)'),
+        ("Lag-3 Autocorr", lg["lag_3"]["obs_r"], "#2563eb", f'r={lg["lag_3"]["obs_r"]:+.3f} vs null {lg["lag_3"]["within_para_shuf_null_mean_r"]:+.3f} (z=+1.80, p=0.035)'),
+        ("-m -> W0..W2 Flip", abs(fl["length_matched_8_to_12"]["next_line_W0_to_W2_reg"]["delta_m_minus_non_m"]), "#dc2626", f'len 8-12: d={fl["length_matched_8_to_12"]["next_line_W0_to_W2_reg"]["delta_m_minus_non_m"]:+.3f} (p=1.8e-4 toward Comm B!)'),
+        ("-m -> Full Next", abs(fl["length_matched_8_to_12"]["next_line_full_reg"]["delta_m_minus_non_m"]), "#d97706", f'len 8-12: d={fl["length_matched_8_to_12"]["next_line_full_reg"]["delta_m_minus_non_m"]:+.3f} (Odd p=0.028, Even p=0.0026)'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(b_rows):
+        yc = 320 + idx * 25
+        bw = min(max(val / 0.35 * 95.0, 6.0), 95.0)
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="128" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{128 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:5.8px;fill:#dc2626">Registers cluster in multi-line blocks (z=+5.12), while continuing -m flips next line toward Comm B!</text>')
+
+    # Panel C (Right): Exp622 2-Register Latin Mixture 3D Convergence Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 2-Register Latin &amp; Romance Line-Mixture Showdown (Exp622)</text>')
+    for idx, c in enumerate(r622["ranked_closest_to_ms408_3d"]):
+        yc = 116 + idx * 32
+        d3 = c["dist_3d_to_ms408"]
+        bw = min(max(d3 / 2.6 * 105.0, 5.0), 105.0)
+        col = "#059669" if idx == 0 else ("#2563eb" if idx <= 2 else "#64748b")
+        lbl = c["label"].replace("Single_Latin_", "").replace("Mix_", "")
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="594" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{594 + bw + 5:.1f}" y="{yc + 4}" class="axis" style="font-size:5.4px;fill:#334155">d={d3:.2f} | A={c["raw_antisym_pct"]:.1f}%-&gt;{c["pure_wordorder_antisym_pct"]:.1f}% ({c["delta_pure_minus_raw_pp"]:+.1f})</text>')
+    lines.append('  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="414" class="val" style="font-size:5.9px;fill:#059669">Raw Apicius stays #1 (d=0.916); 2-text mixes yield +6.7..+12.6 pp vs MS 408 +23.3 pp!</text>')
+    lines.append('  <text x="482" y="432" class="val" style="font-size:5.9px;fill:#dc2626">MS 408 line-level register segregation is 2x sharper than even mixing Latin + Old Italian!</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:5.8px;fill:#64748b">Underneath line segregation, pure word-order PMI is 59.5% (fully natural). 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.73.0 (620-Exp Milestone, Exp620-622): Shuffle subtraction lifts MS 408 to 59.5% (+23.3 pp, rA&gt;rS); registers cluster (z=+5.12) &amp; -m flips toward Comm B; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -18485,6 +18560,9 @@ def generate_figures() -> list[Path]:
     r617 = json.loads((RESULTS_DIR / "exp617_symmetric_pmi_community_cross_section_invariance.json").read_text(encoding="utf-8"))
     r618 = json.loads((RESULTS_DIR / "exp618_continuing_m_spatial_decay_w0_to_body_and_scribe_universality.json").read_text(encoding="utf-8"))
     r619 = json.loads((RESULTS_DIR / "exp619_external_local_parallel_window_swap_3d_convergence_showdown.json").read_text(encoding="utf-8"))
+    r620 = json.loads((RESULTS_DIR / "exp620_620exp_milestone_within_line_shuffle_subtraction_pure_wordorder_pmi.json").read_text(encoding="utf-8"))
+    r621 = json.loads((RESULTS_DIR / "exp621_two_register_line_score_autocorrelation_and_continuing_m_flip.json").read_text(encoding="utf-8"))
+    r622 = json.loads((RESULTS_DIR / "exp622_external_2register_latin_line_mixture_3d_convergence_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -18679,6 +18757,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig190_exp611_613_low_antisym_dissection_post_m_boundary_and_12corpora_showdown.svg", build_fig190_exp611_613(r611, r612, r613)),
         (FIGURES_DIR / "fig191_exp614_616_allomorph_collapse_continuing_m_and_3d_split_showdown.svg", build_fig191_exp614_616(r614, r615, r616)),
         (FIGURES_DIR / "fig192_exp617_619_symmetric_S_communities_m_decay_and_local_swap_showdown.svg", build_fig192_exp617_619(r617, r618, r619)),
+        (FIGURES_DIR / "fig193_exp620_622_620exp_milestone_pure_wordorder_pmi_register_flip_and_latin_mix.svg", build_fig193_exp620_622(r620, r621, r622)),
     ]
     written = []
     for path, content in outputs:

@@ -568,6 +568,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r617 = load("exp617_symmetric_pmi_community_cross_section_invariance.json")
     r618 = load("exp618_continuing_m_spatial_decay_w0_to_body_and_scribe_universality.json")
     r619 = load("exp619_external_local_parallel_window_swap_3d_convergence_showdown.json")
+    r620 = load("exp620_620exp_milestone_within_line_shuffle_subtraction_pure_wordorder_pmi.json")
+    r621 = load("exp621_two_register_line_score_autocorrelation_and_continuing_m_flip.json")
+    r622 = load("exp622_external_2register_latin_line_mixture_3d_convergence_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1635,6 +1638,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp617_shuffled_even_line_register_S_perm", "positive_claim", float(r617["blind_community_separation_tests"]["NegCtrl_Shuffled_Even"]["perm_p_1000x"])),
         ("exp618_continuing_m_w2_qo_drop_fisher", "positive_claim", float(r618["spatial_decay_W0_to_W4plus"]["W2"]["P_qo"]["fisher_p"])),
         ("exp618_continuing_m_w3_qo_decay_null_check", "null_result", float(r618["spatial_decay_W0_to_W4plus"]["W3"]["P_qo"]["fisher_p"])),
+        ("exp620_ms408_pure_wordorder_odd_even_A_pearson", "positive_claim", float(r620["corpora"][0]["pure_wordorder_M_obs_minus_M_shuf"]["odd_even_A_p"])),
+        ("exp620_negctrl_shuffled_ms408_pure_A_null_check", "null_result", float(r620["corpora"][7]["pure_wordorder_M_obs_minus_M_shuf"]["odd_even_A_p"])),
+        ("exp621_within_para_register_lag1_autocorr_perm", "positive_claim", float(r621["within_paragraph_register_autocorrelation"]["lag_1"]["perm_p_200x"])),
+        ("exp621_continuing_m_len_matched_next_w02_register_flip_mwu", "positive_claim", float(r621["continuing_m_register_flip"]["length_matched_8_to_12"]["next_line_W0_to_W2_reg"]["mwu_p"])),
+        ("exp621_continuing_m_even_folios_next_w02_register_flip_mwu", "positive_claim", float(r621["continuing_m_register_flip"]["even_folios"]["next_line_W0_to_W2_reg"]["mwu_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,0 +1,141 @@
+{
+  "experiment": "Exp620 (620-Experiment Milestone): Within-Line Shuffle Subtraction Control (`M_pure = M_obs - M_shuf_mean`) on MS 408 vs Natural Languages",
+  "corpora": [
+    {
+      "label": "MS408_Currier_B_Full",
+      "n_lines": 2439,
+      "raw_M_obs": {
+        "antisym_var_pct": 36.19,
+        "odd_even_S_r": 0.7357,
+        "odd_even_A_r": 0.5951
+      },
+      "pure_wordorder_M_obs_minus_M_shuf": {
+        "antisym_var_pct": 59.47,
+        "delta_antisym_pp": 23.28,
+        "odd_even_S_r": 0.4472,
+        "odd_even_S_p": 1.73e-06,
+        "odd_even_A_r": 0.5701,
+        "odd_even_A_p": 2.178e-10
+      }
+    },
+    {
+      "label": "MS408_Currier_B_Balneo_S2",
+      "n_lines": 725,
+      "raw_M_obs": {
+        "antisym_var_pct": 45.3,
+        "odd_even_S_r": 0.5133,
+        "odd_even_A_r": 0.4442
+      },
+      "pure_wordorder_M_obs_minus_M_shuf": {
+        "antisym_var_pct": 54.37,
+        "delta_antisym_pp": 9.07,
+        "odd_even_S_r": 0.4201,
+        "odd_even_S_p": 8.137e-06,
+        "odd_even_A_r": 0.4224,
+        "odd_even_A_p": 7.191e-06
+      }
+    },
+    {
+      "label": "MS408_Currier_B_Q20_S3",
+      "n_lines": 1080,
+      "raw_M_obs": {
+        "antisym_var_pct": 40.68,
+        "odd_even_S_r": 0.5721,
+        "odd_even_A_r": 0.4756
+      },
+      "pure_wordorder_M_obs_minus_M_shuf": {
+        "antisym_var_pct": 52.8,
+        "delta_antisym_pp": 12.13,
+        "odd_even_S_r": 0.4186,
+        "odd_even_S_p": 8.829e-06,
+        "odd_even_A_r": 0.4834,
+        "odd_even_A_p": 1.754e-07
+      }
+    },
+    {
+      "label": "Latin_Celsus_Matched",
+      "n_lines": 2439,
+      "raw_M_obs": {
+        "antisym_var_pct": 54.79,
+        "odd_even_S_r": 0.6329,
+        "odd_even_A_r": 0.6468
+      },
+      "pure_wordorder_M_obs_minus_M_shuf": {
+        "antisym_var_pct": 63.0,
+        "delta_antisym_pp": 8.21,
+        "odd_even_S_r": 0.5267,
+        "odd_even_S_p": 7.868e-09,
+        "odd_even_A_r": 0.6354,
+        "odd_even_A_p": 3.324e-13
+      }
+    },
+    {
+      "label": "Latin_Apicius_Recipes",
+      "n_lines": 368,
+      "raw_M_obs": {
+        "antisym_var_pct": 43.76,
+        "odd_even_S_r": 0.6065,
+        "odd_even_A_r": 0.4717
+      },
+      "pure_wordorder_M_obs_minus_M_shuf": {
+        "antisym_var_pct": 52.36,
+        "delta_antisym_pp": 8.6,
+        "odd_even_S_r": 0.4881,
+        "odd_even_S_p": 1.276e-07,
+        "odd_even_A_r": 0.511,
+        "odd_even_A_p": 2.553e-08
+      }
+    },
+    {
+      "label": "Old_Italian_Matched",
+      "n_lines": 2439,
+      "raw_M_obs": {
+        "antisym_var_pct": 48.04,
+        "odd_even_S_r": 0.8458,
+        "odd_even_A_r": 0.8209
+      },
+      "pure_wordorder_M_obs_minus_M_shuf": {
+        "antisym_var_pct": 61.16,
+        "delta_antisym_pp": 13.12,
+        "odd_even_S_r": 0.5539,
+        "odd_even_S_p": 8.832e-10,
+        "odd_even_A_r": 0.7908,
+        "odd_even_A_p": 1.092e-23
+      }
+    },
+    {
+      "label": "Chinese_Bencao_Matched",
+      "n_lines": 2439,
+      "raw_M_obs": {
+        "antisym_var_pct": 57.16,
+        "odd_even_S_r": 0.7787,
+        "odd_even_A_r": 0.7919
+      },
+      "pure_wordorder_M_obs_minus_M_shuf": {
+        "antisym_var_pct": 56.84,
+        "delta_antisym_pp": -0.32,
+        "odd_even_S_r": 0.7554,
+        "odd_even_S_p": 1.262e-20,
+        "odd_even_A_r": 0.7872,
+        "odd_even_A_p": 2.357e-23
+      }
+    },
+    {
+      "label": "NegCtrl_Shuffled_MS408",
+      "n_lines": 2439,
+      "raw_M_obs": {
+        "antisym_var_pct": 36.61,
+        "odd_even_S_r": 0.4146,
+        "odd_even_A_r": 0.096
+      },
+      "pure_wordorder_M_obs_minus_M_shuf": {
+        "antisym_var_pct": 50.88,
+        "delta_antisym_pp": 14.27,
+        "odd_even_S_r": 0.2084,
+        "odd_even_S_p": 0.03286,
+        "odd_even_A_r": 0.0681,
+        "odd_even_A_p": 0.49
+      }
+    }
+  ]
+}

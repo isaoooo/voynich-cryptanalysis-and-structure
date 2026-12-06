@@ -1,0 +1,109 @@
+{
+  "experiment": "Exp621: 2-Register Line Score (`Comm A [-edy/qo-]` vs `Comm B [ol/ar/aiin/-ey]`) Autocorrelation & Continuing `-m` Register-Flip Test",
+  "within_paragraph_register_autocorrelation": {
+    "lag_1": {
+      "obs_r": 0.3108,
+      "within_para_shuf_null_mean_r": 0.2407,
+      "perm_z": 5.12,
+      "perm_p_200x": 0.005
+    },
+    "lag_2": {
+      "obs_r": 0.2929,
+      "within_para_shuf_null_mean_r": 0.2525,
+      "perm_z": 2.16,
+      "perm_p_200x": 0.0199
+    },
+    "lag_3": {
+      "obs_r": 0.2981,
+      "within_para_shuf_null_mean_r": 0.2585,
+      "perm_z": 1.8,
+      "perm_p_200x": 0.0348
+    }
+  },
+  "continuing_m_register_flip": {
+    "all_continuing": {
+      "n_m": 398,
+      "n_non_m": 1561,
+      "current_line_reg": {
+        "m_mean": -0.1729,
+        "non_m_mean": -0.1156,
+        "mwu_p": 0.04476
+      },
+      "next_line_W0_to_W2_reg": {
+        "m_mean": -0.3719,
+        "non_m_mean": -0.198,
+        "delta_m_minus_non_m": -0.1739,
+        "mwu_p": 1.803e-05
+      },
+      "next_line_full_reg": {
+        "m_mean": -0.2785,
+        "non_m_mean": -0.168,
+        "delta_m_minus_non_m": -0.1105,
+        "mwu_p": 0.0002656
+      }
+    },
+    "length_matched_8_to_12": {
+      "n_m": 315,
+      "n_non_m": 1213,
+      "current_line_reg": {
+        "m_mean": -0.1537,
+        "non_m_mean": -0.1118,
+        "mwu_p": 0.1999
+      },
+      "next_line_W0_to_W2_reg": {
+        "m_mean": -0.3873,
+        "non_m_mean": -0.2149,
+        "delta_m_minus_non_m": -0.1724,
+        "mwu_p": 0.0001822
+      },
+      "next_line_full_reg": {
+        "m_mean": -0.287,
+        "non_m_mean": -0.1743,
+        "delta_m_minus_non_m": -0.1127,
+        "mwu_p": 0.0007299
+      }
+    },
+    "odd_folios": {
+      "n_m": 190,
+      "n_non_m": 802,
+      "current_line_reg": {
+        "m_mean": -0.2058,
+        "non_m_mean": -0.1403,
+        "mwu_p": 0.1333
+      },
+      "next_line_W0_to_W2_reg": {
+        "m_mean": -0.3421,
+        "non_m_mean": -0.2402,
+        "delta_m_minus_non_m": -0.1019,
+        "mwu_p": 0.06221
+      },
+      "next_line_full_reg": {
+        "m_mean": -0.2936,
+        "non_m_mean": -0.1967,
+        "delta_m_minus_non_m": -0.0969,
+        "mwu_p": 0.02786
+      }
+    },
+    "even_folios": {
+      "n_m": 208,
+      "n_non_m": 759,
+      "current_line_reg": {
+        "m_mean": -0.1428,
+        "non_m_mean": -0.0896,
+        "mwu_p": 0.1471
+      },
+      "next_line_W0_to_W2_reg": {
+        "m_mean": -0.399,
+        "non_m_mean": -0.1533,
+        "delta_m_minus_non_m": -0.2458,
+        "mwu_p": 2.131e-05
+      },
+      "next_line_full_reg": {
+        "m_mean": -0.2648,
+        "non_m_mean": -0.1376,
+        "delta_m_minus_non_m": -0.1272,
+        "mwu_p": 0.002637
+      }
+    }
+  }
+}

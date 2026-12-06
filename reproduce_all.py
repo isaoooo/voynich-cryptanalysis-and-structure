@@ -635,6 +635,9 @@ from exp616_external_apicius_celsus_homophonic_split_3d_convergence_showdown imp
 from exp617_symmetric_pmi_community_cross_section_invariance import run_exp617
 from exp618_continuing_m_spatial_decay_w0_to_body_and_scribe_universality import run_exp618
 from exp619_external_local_parallel_window_swap_3d_convergence_showdown import run_exp619
+from exp620_620exp_milestone_within_line_shuffle_subtraction_pure_wordorder_pmi import run_exp620
+from exp621_two_register_line_score_autocorrelation_and_continuing_m_flip import run_exp621
+from exp622_external_2register_latin_line_mixture_3d_convergence_showdown import run_exp622
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -644,7 +647,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.72.0 — 619 Experiments, 192 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.73.0 — 622 Experiments, 193 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1281,6 +1284,9 @@ def main():
     r617 = run_exp617()
     r618 = run_exp618()
     r619 = run_exp619()
+    r620 = run_exp620()
+    r621 = run_exp621()
+    r622 = run_exp622()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2105,6 +2111,9 @@ def main():
             "exp617_balneo_q20_S_r": r617["cross_section_matrix_correlations"]["Balneo_vs_Q20_S"]["pearson_r"],
             "exp618_continuing_m_w2_qo_p": r618["spatial_decay_W0_to_W4plus"]["W2"]["P_qo"]["fisher_p"],
             "exp619_apicius_raw_beats_swap_3d": r619["top5_closest_to_ms408_3d"][0]["dist_3d_to_ms408"],
+            "exp620_ms408_pure_wordorder_antisym_pct": r620["corpora"][0]["pure_wordorder_M_obs_minus_M_shuf"]["antisym_var_pct"],
+            "exp621_within_para_reg_lag1_z": r621["within_paragraph_register_autocorrelation"]["lag_1"]["perm_z"],
+            "exp622_mix_celsus_oldit_3d": r622["ranked_closest_to_ms408_3d"][1]["dist_3d_to_ms408"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

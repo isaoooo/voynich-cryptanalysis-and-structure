@@ -1,0 +1,172 @@
+{
+  "experiment": "Exp622 (External Decipherment Confrontation): Authentic 2-Register Latin & Romance Line-Mixture 3D Convergence Showdown",
+  "ms408_currier_b_target": {
+    "antisym_var_pct": 38.21,
+    "odd_even_S_r": 0.6932,
+    "odd_even_A_r": 0.5889
+  },
+  "all_mixtures": [
+    {
+      "label": "Single_Latin_Apicius_Baseline",
+      "n_lines": 368,
+      "raw_antisym_pct": 43.76,
+      "pure_wordorder_antisym_pct": 53.92,
+      "delta_pure_minus_raw_pp": 10.16,
+      "odd_even_S_r": 0.6065,
+      "odd_even_A_r": 0.4717,
+      "dist_3d_to_ms408": 0.916
+    },
+    {
+      "label": "Single_Latin_Celsus_Baseline",
+      "n_lines": 2200,
+      "raw_antisym_pct": 53.69,
+      "pure_wordorder_antisym_pct": 63.1,
+      "delta_pure_minus_raw_pp": 9.41,
+      "odd_even_S_r": 0.6297,
+      "odd_even_A_r": 0.6338,
+      "dist_3d_to_ms408": 1.596
+    },
+    {
+      "label": "Mix_Apicius_plus_Celsus",
+      "n_lines": 736,
+      "raw_antisym_pct": 48.0,
+      "pure_wordorder_antisym_pct": 58.45,
+      "delta_pure_minus_raw_pp": 10.45,
+      "odd_even_S_r": 0.3268,
+      "odd_even_A_r": 0.33,
+      "dist_3d_to_ms408": 2.448
+    },
+    {
+      "label": "Mix_Macer_plus_Apicius",
+      "n_lines": 736,
+      "raw_antisym_pct": 55.08,
+      "pure_wordorder_antisym_pct": 59.11,
+      "delta_pure_minus_raw_pp": 4.04,
+      "odd_even_S_r": 0.6336,
+      "odd_even_A_r": 0.597,
+      "dist_3d_to_ms408": 1.713
+    },
+    {
+      "label": "Mix_Pliny_plus_Apicius",
+      "n_lines": 736,
+      "raw_antisym_pct": 44.87,
+      "pure_wordorder_antisym_pct": 51.97,
+      "delta_pure_minus_raw_pp": 7.1,
+      "odd_even_S_r": 0.4985,
+      "odd_even_A_r": 0.3693,
+      "dist_3d_to_ms408": 1.612
+    },
+    {
+      "label": "Mix_Celsus_plus_Macer",
+      "n_lines": 2200,
+      "raw_antisym_pct": 52.27,
+      "pure_wordorder_antisym_pct": 64.91,
+      "delta_pure_minus_raw_pp": 12.64,
+      "odd_even_S_r": 0.6192,
+      "odd_even_A_r": 0.5599,
+      "dist_3d_to_ms408": 1.461
+    },
+    {
+      "label": "Mix_Celsus_plus_OldItalian",
+      "n_lines": 2200,
+      "raw_antisym_pct": 47.39,
+      "pure_wordorder_antisym_pct": 54.04,
+      "delta_pure_minus_raw_pp": 6.65,
+      "odd_even_S_r": 0.758,
+      "odd_even_A_r": 0.804,
+      "dist_3d_to_ms408": 1.451
+    },
+    {
+      "label": "Mix_WithinCelsus_2Register_Lines",
+      "n_lines": 2200,
+      "raw_antisym_pct": 53.3,
+      "pure_wordorder_antisym_pct": 61.67,
+      "delta_pure_minus_raw_pp": 8.37,
+      "odd_even_S_r": 0.5922,
+      "odd_even_A_r": 0.6207,
+      "dist_3d_to_ms408": 1.599
+    }
+  ],
+  "ranked_closest_to_ms408_3d": [
+    {
+      "label": "Single_Latin_Apicius_Baseline",
+      "n_lines": 368,
+      "raw_antisym_pct": 43.76,
+      "pure_wordorder_antisym_pct": 53.92,
+      "delta_pure_minus_raw_pp": 10.16,
+      "odd_even_S_r": 0.6065,
+      "odd_even_A_r": 0.4717,
+      "dist_3d_to_ms408": 0.916
+    },
+    {
+      "label": "Mix_Celsus_plus_OldItalian",
+      "n_lines": 2200,
+      "raw_antisym_pct": 47.39,
+      "pure_wordorder_antisym_pct": 54.04,
+      "delta_pure_minus_raw_pp": 6.65,
+      "odd_even_S_r": 0.758,
+      "odd_even_A_r": 0.804,
+      "dist_3d_to_ms408": 1.451
+    },
+    {
+      "label": "Mix_Celsus_plus_Macer",
+      "n_lines": 2200,
+      "raw_antisym_pct": 52.27,
+      "pure_wordorder_antisym_pct": 64.91,
+      "delta_pure_minus_raw_pp": 12.64,
+      "odd_even_S_r": 0.6192,
+      "odd_even_A_r": 0.5599,
+      "dist_3d_to_ms408": 1.461
+    },
+    {
+      "label": "Single_Latin_Celsus_Baseline",
+      "n_lines": 2200,
+      "raw_antisym_pct": 53.69,
+      "pure_wordorder_antisym_pct": 63.1,
+      "delta_pure_minus_raw_pp": 9.41,
+      "odd_even_S_r": 0.6297,
+      "odd_even_A_r": 0.6338,
+      "dist_3d_to_ms408": 1.596
+    },
+    {
+      "label": "Mix_WithinCelsus_2Register_Lines",
+      "n_lines": 2200,
+      "raw_antisym_pct": 53.3,
+      "pure_wordorder_antisym_pct": 61.67,
+      "delta_pure_minus_raw_pp": 8.37,
+      "odd_even_S_r": 0.5922,
+      "odd_even_A_r": 0.6207,
+      "dist_3d_to_ms408": 1.599
+    },
+    {
+      "label": "Mix_Pliny_plus_Apicius",
+      "n_lines": 736,
+      "raw_antisym_pct": 44.87,
+      "pure_wordorder_antisym_pct": 51.97,
+      "delta_pure_minus_raw_pp": 7.1,
+      "odd_even_S_r": 0.4985,
+      "odd_even_A_r": 0.3693,
+      "dist_3d_to_ms408": 1.612
+    },
+    {
+      "label": "Mix_Macer_plus_Apicius",
+      "n_lines": 736,
+      "raw_antisym_pct": 55.08,
+      "pure_wordorder_antisym_pct": 59.11,
+      "delta_pure_minus_raw_pp": 4.04,
+      "odd_even_S_r": 0.6336,
+      "odd_even_A_r": 0.597,
+      "dist_3d_to_ms408": 1.713
+    },
+    {
+      "label": "Mix_Apicius_plus_Celsus",
+      "n_lines": 736,
+      "raw_antisym_pct": 48.0,
+      "pure_wordorder_antisym_pct": 58.45,
+      "delta_pure_minus_raw_pp": 10.45,
+      "odd_even_S_r": 0.3268,
+      "odd_even_A_r": 0.33,
+      "dist_3d_to_ms408": 2.448
+    }
+  ]
+}
