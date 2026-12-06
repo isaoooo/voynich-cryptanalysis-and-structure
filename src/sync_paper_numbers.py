@@ -566,6 +566,9 @@ def sync_paper_numbers() -> Path:
     r686 = load("exp686_positive_adj_len_r_01556_causal_decomposition.json")
     r687 = load("exp687_mechanism_class_7fingerprint_showdown.json")
     r688 = load("exp688_eva_multistroke_glyph_collapse_entropy_and_len_audit.json")
+    r689 = load("exp689_4channel_affix_length_coupling_and_top_drivers.json")
+    r690 = load("exp690_690exp_milestone_bpe35_collapsed_ms408_rediagnosis.json")
+    r691 = load("exp691_nonlinguistic_and_diverse_corpora_lag1_adj_len_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1299,6 +1302,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixEightSixLagOneZ}}{{{r686['lag_decay']['lag_1']['perm_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSixEightSevenExtPosN}}{{{r687['summary']['n_external_with_pos_adj_len_r_ge_005']}}}",
         f"\\newcommand{{\\ExpSixEightEightBpeThreeFiveH}}{{{r688['regime_B_bpe_curves']['Voynich_MS408'][4]['h2_bits']:.3f}}}",
+        f"\\newcommand{{\\ExpSixEightNineSeamZ}}{{{r689['summary']['seam_perm_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSixNineZeroAbjadDist}}{{{r690['summary']['closest_external_to_bpe35_dist']:.3f}}}",
+        f"\\newcommand{{\\ExpSixNineOneToyZ}}{{{r691['summary']['toy_seam_lag1_perm_z']:+.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

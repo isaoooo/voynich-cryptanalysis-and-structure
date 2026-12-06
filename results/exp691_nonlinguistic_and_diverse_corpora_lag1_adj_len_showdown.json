@@ -1,0 +1,123 @@
+{
+  "experiment": "Exp691 (Breakthrough 3): Cross-Typology & Constructive Seam-Only Lag-1 Adj-Len Showdown",
+  "corpora": [
+    {
+      "corpus": "Voynich_MS408_Actual",
+      "n_lines": 4035,
+      "lag1_obs_r": 0.1701,
+      "lag1_obs_p": 9.408e-198,
+      "lag1_excess_r": 0.0963,
+      "lag1_perm_z": 21.23,
+      "lag2_excess_r": -0.0081,
+      "lag2_perm_z": -1.68,
+      "wrap_obs_r": 0.0549,
+      "wrap_obs_p": 0.0004863
+    },
+    {
+      "corpus": "Constructive_Seam_Only_Toy",
+      "n_lines": 3800,
+      "lag1_obs_r": 0.0949,
+      "lag1_obs_p": 3.115e-50,
+      "lag1_excess_r": 0.0648,
+      "lag1_perm_z": 12.22,
+      "lag2_excess_r": -0.0169,
+      "lag2_perm_z": -3.51,
+      "wrap_obs_r": -0.0054,
+      "wrap_obs_p": 0.7381
+    },
+    {
+      "corpus": "Dante_Divina_Commedia_Verse",
+      "n_lines": 1602,
+      "lag1_obs_r": -0.1269,
+      "lag1_obs_p": 1.305e-36,
+      "lag1_excess_r": -0.076,
+      "lag1_perm_z": -9.91,
+      "lag2_excess_r": 0.0314,
+      "lag2_perm_z": 3.39,
+      "wrap_obs_r": -0.0403,
+      "wrap_obs_p": 0.107
+    },
+    {
+      "corpus": "Medieval_Latin_Macer_Verse",
+      "n_lines": 2268,
+      "lag1_obs_r": -0.0141,
+      "lag1_obs_p": 0.1276,
+      "lag1_excess_r": -0.0038,
+      "lag1_perm_z": -0.57,
+      "lag2_excess_r": 0.0055,
+      "lag2_perm_z": 0.67,
+      "wrap_obs_r": 0.0182,
+      "wrap_obs_p": 0.387
+    },
+    {
+      "corpus": "Medieval_Latin_Apicius_Rec",
+      "n_lines": 204,
+      "lag1_obs_r": -0.0722,
+      "lag1_obs_p": 0.007346,
+      "lag1_excess_r": -0.0443,
+      "lag1_perm_z": -2.09,
+      "lag2_excess_r": 0.0326,
+      "lag2_perm_z": 1.25,
+      "wrap_obs_r": -0.0188,
+      "wrap_obs_p": 0.7906
+    },
+    {
+      "corpus": "Latin_Pliny_NatHist",
+      "n_lines": 2260,
+      "lag1_obs_r": -0.0148,
+      "lag1_obs_p": 0.06327,
+      "lag1_excess_r": -0.0127,
+      "lag1_perm_z": -1.89,
+      "lag2_excess_r": -0.0109,
+      "lag2_perm_z": -1.43,
+      "wrap_obs_r": -0.0334,
+      "wrap_obs_p": 0.1126
+    },
+    {
+      "corpus": "Latin_Isidore_Etymologiae",
+      "n_lines": 1173,
+      "lag1_obs_r": -0.0008,
+      "lag1_obs_p": 0.9455,
+      "lag1_excess_r": 0.0087,
+      "lag1_perm_z": 0.83,
+      "lag2_excess_r": -0.0449,
+      "lag2_perm_z": -3.89,
+      "wrap_obs_r": 0.0139,
+      "wrap_obs_p": 0.6356
+    },
+    {
+      "corpus": "Latin_Vitruvius_Arch",
+      "n_lines": 859,
+      "lag1_obs_r": -0.0339,
+      "lag1_obs_p": 0.008472,
+      "lag1_excess_r": -0.027,
+      "lag1_perm_z": -2.66,
+      "lag2_excess_r": 0.0033,
+      "lag2_perm_z": 0.25,
+      "wrap_obs_r": -0.021,
+      "wrap_obs_p": 0.5395
+    },
+    {
+      "corpus": "Mandarin_Pinyin_Bencao",
+      "n_lines": 3125,
+      "lag1_obs_r": 0.0028,
+      "lag1_obs_p": 0.68,
+      "lag1_excess_r": -0.0055,
+      "lag1_perm_z": -1.07,
+      "lag2_excess_r": -0.0115,
+      "lag2_perm_z": -1.9,
+      "wrap_obs_r": -0.005,
+      "wrap_obs_p": 0.7805
+    }
+  ],
+  "summary": {
+    "ms408_lag1_excess_r": 0.0963,
+    "ms408_lag1_perm_z": 21.23,
+    "toy_seam_lag1_excess_r": 0.0648,
+    "toy_seam_lag1_perm_z": 12.22,
+    "toy_seam_lag2_perm_z": -3.51,
+    "toy_seam_wrap_p": 0.7381,
+    "n_external_real_corpora_with_lag1_excess_gt_003_and_z3": 0
+  },
+  "historical_plaintext_words_claimed": 0
+}

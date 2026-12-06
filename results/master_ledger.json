@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 688,
+  "n_experiments_indexed": 691,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Which_Exact_Affix_Channel_Drives_Lag1_AdjLen_z_1997",
-      "title_ja": "疑問1：【ブレイクスルー1・`Exp686` の新発見 `z = +19.97` の正体を4チャンネル分解・W1/W2】`Exp686` で正の隣接語長相関（`+0.1703`）は完全に「同じ行の1語隣だけ（`lag 2` と改行跨ぎはゼロ）」かつ **接辞の長さ（`r = +0.189`）** が語幹（`+0.071`）の `2.65倍` 強く駆動していた。これは「接頭辞↔接頭辞」「接尾辞↔接尾辞」「**前語の語尾↔次語の語頭（継ぎ目ドミノ）**」のどのチャンネルが正体なのか？（W1/W2）",
-      "why_new_ja": "既存モデル8種すべて（Timm-Schinner・Naibbe・18ゲート生成器すら）が不合格だった新指紋（Gate-20）の物理メカニズムを1発で特定できる。"
+      "id": "Q1_Direct_Decipherment_Test_on_BPE35_Collapsed_Alphabet_vs_Abjad_Latin",
+      "title_ja": "疑問1：【ブレイクスルー1・`Exp690` の衝撃：`BPE-35` 統合後の記号列は「母音抜きラテン語（アブジャド）」と直接対応するのか？・W1】`Exp690` でEVAの多画グリフを統合（`BPE-35`）すると、`h2`（`2.37`）・語長の歪度（`+0.84`）・ばらつき（`CV 0.44`）・誤り検出率（`72.6%`）の4指標が一斉に正常化し、**`#1` で母音抜きラテン語（`d5D = 1.68`）に最接近**した。過去の暗号解読テストはすべて生のEVA文字で行っていたが、この **統合グリフ列（`BPE-35` / `Paleo-L2`）の上で直接、母音抜きラテン語・古イタリア語との記号2-gram構造照合** を行うとどうなるか？（W1）",
+      "why_new_ja": "EVA転写の分割バイアスを取り除いた「本来の記号単位」で、初めての直接解読・言語構造照合を行える。"
     },
     {
-      "id": "Q2_Does_Paleographic_BPE35_Collapsed_MS408_Match_Known_Writing_Systems",
-      "title_ja": "疑問2：【ブレイクスルー2・`Exp688` の多画グリフ統合（`h2 = 2.37`）後のMS 408を再診断・W1】`Exp688` でEVAの連字（`ch/sh/ee/ii/aiin`等）を1記号へ統合すると `h2` が `1.61 → 2.37`（ラテン語 `2.42`・イタリア語 `2.31` 並み）へ回復した。この統合後の新記号列で測り直したとき、**語長分布（二項分布vsジップ分布）・誤り訂正率（ECC）・単語エントロピー**はどの実在文字体系・略記法に最も近づくのか？（W1）",
-      "why_new_ja": "EVA転写の「1記号を複数文字に分解する癖」を取り除いた本来の姿で、MS 408の本当の正体を測り直せる。"
+      "id": "Q2_Anatomy_of_BARE_to_BARE_55pct_Covariance_Driver_from_Exp689",
+      "title_ja": "疑問2：【ブレイクスルー2・`Exp689` で全体の `55.2%` を占めた `BARE -> BARE`（裸の語同士の連続, `n = 3,572`）の正体解剖・W2/W4】`Exp689` でGate-20（`z = +27.61`）の主犯が「前語の語尾→次語の語頭の継ぎ目」であり、その共分散の半分以上（`55.2%`）を「飾りのない短い語同士の連続（`BARE -> BARE`）」が担っていた。この `BARE -> BARE` は行のどの位置に集まり、狭い空白（`,`）や高い結びつき（PMI）を持つのか、あるいは3語以上連続する「裸の語ブロック」なのか？（W2/W4）",
+      "why_new_ja": "Gate-20の55%を生む具体語ペアの実態を突き止めることで、MS 408特有の単語間継ぎ目ルールの意味に直結できる。"
     },
     {
-      "id": "Q3_Does_Any_Real_NonLinguistic_Notation_Produce_Positive_Lag1_AdjLen_r",
-      "title_ja": "疑問3：【ブレイクスルー3・実在の非言語記法（楽譜・化学式・漢文・略記）で `lag-1` 正の語長相関が出るか検証・W1/W3】`Exp687` でヨーロッパ自然言語・暗号・生成モデルは `0 / 8` で全滅した。では **実在の楽譜（ABC）・化学式（SMILES）・漢文本草・定型表** のような「構造化記法」なら、MS 408と同じ「`lag-1` 限定の正の語長相関」を自然に生み出せるのか？（W1/W3）",
-      "why_new_ja": "「自然言語・暗号では出ないが、特定の構造化記法なら出る」か、それとも「MS 408固有の接辞連動規則」かを切り分けられる。"
+      "id": "Q3_Gate20_Upgraded_Slot_Seam_Constructive_Model",
+      "title_ja": "疑問3：【ブレイクスルー3・継ぎ目結合を組み込んだ「20ゲートモデル」の検証・W1】`Exp691` の1パラメータ継ぎ目トイモデルが `L1 z = +12.22 / L2 z = -3.51 / Wrap p = 0.74` を再現した。これを本格的なスロット文法モデルに統合し、`Gate-20` と `BPE-35` 正常化を同時に満たせるか検証する。（W1）",
+      "why_new_ja": "20個すべての独立した統計指紋を同時に再現する最小構成のメカニズムを確定できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685が示した通り、内部統計や単純な1対1音韻照合では歴史的平文語0語の壁を超えられない。Exp686–688で確定した「Gate-20 局所1語隣・接辞長結合」と「BPE-35多画グリフ統合によるh2回復」を土台に、真の符号化機構の特定と外部アンカー探索を進める。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685が示した通り、内部統計や単純な1対1音韻照合では歴史的平文語0語の壁を超えられない。690実験マイルストーン（Exp689–691）で確立した「継ぎ目結合（z=+27.61）」と「BPE-35多画グリフ統合による3大異常の同時正常化」を武器に、本来の記号単位での外部照合へ進む。"
     }
   ],
   "experiments": [
@@ -19833,6 +19833,92 @@
           "role": "positive_claim",
           "raw_p": 2.649e-51,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 689,
+      "exp_id": "Exp689",
+      "script": "src/exp689_4channel_affix_length_coupling_and_top_drivers.py",
+      "result_json": "results/exp689_4channel_affix_length_coupling_and_top_drivers.json",
+      "figure": "Fig. 216",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (3/3) alongside 1 negative/null control(s)",
+      "title": "Exp689 (Breakthrough 1): 4-Channel Morphological Decomposition & Causal Ablation of Lag-1 Adj-Len Coupling",
+      "headline": "Exp689 (Breakthrough 1): 4-Channel Morphological Decomposition & Causal Ablation of MS 408's Lag-1 Adjacent Word-Length Coupling (z = +19.97, Affix Len r = +0.189)",
+      "fdr_tests": [
+        {
+          "test_id": "exp689_seam_suf_to_next_pref_spearman",
+          "role": "positive_claim",
+          "raw_p": 1.069e-223,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp689_seam_suf_to_next_pref_perm",
+          "role": "positive_claim",
+          "raw_p": 0.005,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp689_drop_qo_and_edy_adj_len_spearman",
+          "role": "positive_claim",
+          "raw_p": 2.232e-71,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp689_outer_pref_to_next_suf_null_check",
+          "role": "null_result",
+          "raw_p": 0.5124,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 690,
+      "exp_id": "Exp690",
+      "script": "src/exp690_690exp_milestone_bpe35_collapsed_ms408_rediagnosis.py",
+      "result_json": "results/exp690_690exp_milestone_bpe35_collapsed_ms408_rediagnosis.json",
+      "figure": "Fig. 216",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp690 (690-Exp Milestone / Breakthrough 2): Re-Diagnosing MS 408 After Multi-Stroke EVA Collapse (Paleo-L2 & BPE-35)",
+      "headline": "Exp690 (690-Experiment Milestone / Breakthrough 2): Re-Diagnosing MS 408 After Multi-Stroke EVA Glyph Collapse (Paleo-L2 & BPE-35) — Word-Length Symmetry, ECC Redundancy & Writing-System Map",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 691,
+      "exp_id": "Exp691",
+      "script": "src/exp691_nonlinguistic_and_diverse_corpora_lag1_adj_len_showdown.py",
+      "result_json": "results/exp691_nonlinguistic_and_diverse_corpora_lag1_adj_len_showdown.json",
+      "figure": "Fig. 216",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Exp691 (Breakthrough 3): Cross-Typology & Constructive Seam-Only Lag-1 Adj-Len Showdown",
+      "headline": "Exp691 (Breakthrough 3): Cross-Typology & Constructive Lag-1 Adj-Len Test (Verse, Classical Chinese, Latin Genres, Pinyin & Minimal Seam-Coupled Toy Generator)",
+      "fdr_tests": [
+        {
+          "test_id": "exp691_constructive_seam_toy_lag1_spearman",
+          "role": "positive_claim",
+          "raw_p": 3.115e-50,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp691_constructive_seam_toy_wrap_null_check",
+          "role": "null_result",
+          "raw_p": 0.7381,
+          "survives_fdr_005": false
         }
       ]
     }

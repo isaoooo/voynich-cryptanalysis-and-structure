@@ -1,0 +1,161 @@
+{
+  "experiment": "Exp690 (690-Exp Milestone / Breakthrough 2): Re-Diagnosing MS 408 After Multi-Stroke EVA Collapse (Paleo-L2 & BPE-35)",
+  "profiles": [
+    {
+      "stream": "MS408_Raw_EVA",
+      "alphabet_size": 24,
+      "mean_len": 4.99,
+      "len_cv": 0.358,
+      "len_skewness": 0.028,
+      "h2_bits": 1.606,
+      "h_word_bits": 10.21,
+      "ttr": 0.2012,
+      "ecc_detect_pct": 88.2,
+      "ecc_unique_repair_pct": 24.2,
+      "adj_len_r": 0.1703,
+      "dist_5d_to_bpe35": 3.903,
+      "dist_5d_to_raw_ms408": 0.0
+    },
+    {
+      "stream": "MS408_Paleo_L2",
+      "alphabet_size": 35,
+      "mean_len": 3.95,
+      "len_cv": 0.381,
+      "len_skewness": 0.225,
+      "h2_bits": 1.907,
+      "h_word_bits": 10.21,
+      "ttr": 0.2012,
+      "ecc_detect_pct": 85.6,
+      "ecc_unique_repair_pct": 9.2,
+      "adj_len_r": 0.1981,
+      "dist_5d_to_bpe35": 2.999,
+      "dist_5d_to_raw_ms408": 1.063
+    },
+    {
+      "stream": "MS408_BPE35_Collapsed",
+      "alphabet_size": 59,
+      "mean_len": 2.43,
+      "len_cv": 0.439,
+      "len_skewness": 0.835,
+      "h2_bits": 2.373,
+      "h_word_bits": 10.21,
+      "ttr": 0.2012,
+      "ecc_detect_pct": 72.6,
+      "ecc_unique_repair_pct": 3.5,
+      "adj_len_r": 0.0918,
+      "dist_5d_to_bpe35": 0.0,
+      "dist_5d_to_raw_ms408": 3.903
+    },
+    {
+      "stream": "Normal_Latin_Celsus",
+      "alphabet_size": 24,
+      "mean_len": 5.57,
+      "len_cv": 0.471,
+      "len_skewness": 0.637,
+      "h2_bits": 2.421,
+      "h_word_bits": 10.59,
+      "ttr": 0.2196,
+      "ecc_detect_pct": 97.2,
+      "ecc_unique_repair_pct": 63.8,
+      "adj_len_r": -0.0294,
+      "dist_5d_to_bpe35": 2.818,
+      "dist_5d_to_raw_ms408": 3.652
+    },
+    {
+      "stream": "Normal_Old_Italian",
+      "alphabet_size": 22,
+      "mean_len": 3.81,
+      "len_cv": 0.587,
+      "len_skewness": 0.716,
+      "h2_bits": 2.309,
+      "h_word_bits": 9.49,
+      "ttr": 0.1777,
+      "ecc_detect_pct": 90.6,
+      "ecc_unique_repair_pct": 33.7,
+      "adj_len_r": -0.1521,
+      "dist_5d_to_bpe35": 3.231,
+      "dist_5d_to_raw_ms408": 4.738
+    },
+    {
+      "stream": "Abjad_Latin_Celsus",
+      "alphabet_size": 18,
+      "mean_len": 3.02,
+      "len_cv": 0.529,
+      "len_skewness": 0.708,
+      "h2_bits": 2.452,
+      "h_word_bits": 9.53,
+      "ttr": 0.1426,
+      "ecc_detect_pct": 66.2,
+      "ecc_unique_repair_pct": 12.7,
+      "adj_len_r": -0.0367,
+      "dist_5d_to_bpe35": 1.678,
+      "dist_5d_to_raw_ms408": 4.586
+    },
+    {
+      "stream": "Mandarin_Pinyin",
+      "alphabet_size": 26,
+      "mean_len": 3.01,
+      "len_cv": 0.295,
+      "len_skewness": 0.562,
+      "h2_bits": 1.139,
+      "h_word_bits": 7.32,
+      "ttr": 0.0106,
+      "ecc_detect_pct": 81.9,
+      "ecc_unique_repair_pct": 17.8,
+      "adj_len_r": -0.0043,
+      "dist_5d_to_bpe35": 3.46,
+      "dist_5d_to_raw_ms408": 2.828
+    }
+  ],
+  "closest_external_to_bpe35": [
+    {
+      "rank": 1,
+      "stream": "Abjad_Latin_Celsus",
+      "dist_5d": 1.678,
+      "h2": 2.452,
+      "ecc_det": 66.2,
+      "cv": 0.529,
+      "skew": 0.708
+    },
+    {
+      "rank": 2,
+      "stream": "Normal_Latin_Celsus",
+      "dist_5d": 2.818,
+      "h2": 2.421,
+      "ecc_det": 97.2,
+      "cv": 0.471,
+      "skew": 0.637
+    },
+    {
+      "rank": 3,
+      "stream": "Normal_Old_Italian",
+      "dist_5d": 3.231,
+      "h2": 2.309,
+      "ecc_det": 90.6,
+      "cv": 0.587,
+      "skew": 0.716
+    },
+    {
+      "rank": 4,
+      "stream": "Mandarin_Pinyin",
+      "dist_5d": 3.46,
+      "h2": 1.139,
+      "ecc_det": 81.9,
+      "cv": 0.295,
+      "skew": 0.562
+    }
+  ],
+  "summary": {
+    "raw_ecc_detect_pct": 88.2,
+    "bpe35_ecc_detect_pct": 72.6,
+    "latin_ecc_detect_pct": 97.2,
+    "raw_len_cv": 0.358,
+    "bpe35_len_cv": 0.439,
+    "latin_len_cv": 0.471,
+    "bpe35_len_skew": 0.835,
+    "latin_len_skew": 0.637,
+    "closest_external_to_bpe35_name": "Abjad_Latin_Celsus",
+    "closest_external_to_bpe35_dist": 1.678
+  },
+  "historical_plaintext_words_claimed": 0
+}

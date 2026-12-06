@@ -1,0 +1,454 @@
+{
+  "experiment": "Exp689 (Breakthrough 1): 4-Channel Morphological Decomposition & Causal Ablation of Lag-1 Adj-Len Coupling",
+  "channels_full_ms408": {
+    "Total_WLen": {
+      "n": 30707,
+      "obs_r": 0.1703,
+      "obs_p": 2.03e-198,
+      "shuf_mean_r": 0.0742,
+      "excess_r": 0.096,
+      "perm_z": 20.4,
+      "perm_p": 0.005
+    },
+    "Seam_Suf_to_NextPref": {
+      "n": 30707,
+      "obs_r": 0.1807,
+      "obs_p": 1.069e-223,
+      "shuf_mean_r": 0.0348,
+      "excess_r": 0.1459,
+      "perm_z": 27.61,
+      "perm_p": 0.005
+    },
+    "Pref_to_NextPref": {
+      "n": 30707,
+      "obs_r": 0.1313,
+      "obs_p": 3.256e-118,
+      "shuf_mean_r": 0.0453,
+      "excess_r": 0.086,
+      "perm_z": 18.88,
+      "perm_p": 0.005
+    },
+    "Suf_to_NextSuf": {
+      "n": 30707,
+      "obs_r": 0.0697,
+      "obs_p": 2.287e-34,
+      "shuf_mean_r": 0.0466,
+      "excess_r": 0.023,
+      "perm_z": 4.96,
+      "perm_p": 0.005
+    },
+    "Outer_Pref_to_NextSuf": {
+      "n": 30707,
+      "obs_r": 0.0386,
+      "obs_p": 1.25e-11,
+      "shuf_mean_r": 0.0351,
+      "excess_r": 0.0035,
+      "perm_z": 0.63,
+      "perm_p": 0.5124
+    },
+    "Stem_to_NextStem": {
+      "n": 30707,
+      "obs_r": 0.0714,
+      "obs_p": 5.848e-36,
+      "shuf_mean_r": 0.0604,
+      "excess_r": 0.011,
+      "perm_z": 2.29,
+      "perm_p": 0.0249
+    },
+    "Affix_to_NextAffix": {
+      "n": 30707,
+      "obs_r": 0.189,
+      "obs_p": 8.325e-245,
+      "shuf_mean_r": 0.0742,
+      "excess_r": 0.1147,
+      "perm_z": 23.72,
+      "perm_p": 0.005
+    }
+  },
+  "channels_currier_A": {
+    "Total_WLen": {
+      "n": 9674,
+      "obs_r": 0.1165,
+      "obs_p": 1.395e-30,
+      "shuf_mean_r": 0.0558,
+      "excess_r": 0.0607,
+      "perm_z": 7.8,
+      "perm_p": 0.0099
+    },
+    "Seam_Suf_to_NextPref": {
+      "n": 9674,
+      "obs_r": 0.0851,
+      "obs_p": 5.261e-17,
+      "shuf_mean_r": 0.0106,
+      "excess_r": 0.0744,
+      "perm_z": 7.93,
+      "perm_p": 0.0099
+    },
+    "Pref_to_NextPref": {
+      "n": 9674,
+      "obs_r": 0.0764,
+      "obs_p": 5.108e-14,
+      "shuf_mean_r": 0.0313,
+      "excess_r": 0.0451,
+      "perm_z": 5.69,
+      "perm_p": 0.0099
+    },
+    "Suf_to_NextSuf": {
+      "n": 9674,
+      "obs_r": 0.0337,
+      "obs_p": 0.0009024,
+      "shuf_mean_r": 0.0341,
+      "excess_r": -0.0004,
+      "perm_z": -0.05,
+      "perm_p": 0.9604
+    },
+    "Outer_Pref_to_NextSuf": {
+      "n": 9674,
+      "obs_r": 0.0222,
+      "obs_p": 0.02865,
+      "shuf_mean_r": 0.0107,
+      "excess_r": 0.0115,
+      "perm_z": 1.36,
+      "perm_p": 0.198
+    },
+    "Stem_to_NextStem": {
+      "n": 9674,
+      "obs_r": 0.0365,
+      "obs_p": 0.0003277,
+      "shuf_mean_r": 0.0406,
+      "excess_r": -0.0041,
+      "perm_z": -0.52,
+      "perm_p": 0.6733
+    },
+    "Affix_to_NextAffix": {
+      "n": 9674,
+      "obs_r": 0.0985,
+      "obs_p": 2.734e-22,
+      "shuf_mean_r": 0.0406,
+      "excess_r": 0.0579,
+      "perm_z": 6.62,
+      "perm_p": 0.0099
+    }
+  },
+  "channels_currier_B": {
+    "Total_WLen": {
+      "n": 20580,
+      "obs_r": 0.1844,
+      "obs_p": 6.641e-157,
+      "shuf_mean_r": 0.0711,
+      "excess_r": 0.1134,
+      "perm_z": 21.0,
+      "perm_p": 0.0099
+    },
+    "Seam_Suf_to_NextPref": {
+      "n": 20580,
+      "obs_r": 0.201,
+      "obs_p": 1.741e-186,
+      "shuf_mean_r": 0.031,
+      "excess_r": 0.17,
+      "perm_z": 28.39,
+      "perm_p": 0.0099
+    },
+    "Pref_to_NextPref": {
+      "n": 20580,
+      "obs_r": 0.1421,
+      "obs_p": 2.58e-93,
+      "shuf_mean_r": 0.0427,
+      "excess_r": 0.0994,
+      "perm_z": 17.68,
+      "perm_p": 0.0099
+    },
+    "Suf_to_NextSuf": {
+      "n": 20580,
+      "obs_r": 0.0592,
+      "obs_p": 1.962e-17,
+      "shuf_mean_r": 0.0273,
+      "excess_r": 0.0319,
+      "perm_z": 5.59,
+      "perm_p": 0.0099
+    },
+    "Outer_Pref_to_NextSuf": {
+      "n": 20580,
+      "obs_r": 0.0295,
+      "obs_p": 2.314e-05,
+      "shuf_mean_r": 0.0319,
+      "excess_r": -0.0024,
+      "perm_z": -0.4,
+      "perm_p": 0.6634
+    },
+    "Stem_to_NextStem": {
+      "n": 20580,
+      "obs_r": 0.0791,
+      "obs_p": 6.701e-30,
+      "shuf_mean_r": 0.062,
+      "excess_r": 0.0171,
+      "perm_z": 3.07,
+      "perm_p": 0.0099
+    },
+    "Affix_to_NextAffix": {
+      "n": 20580,
+      "obs_r": 0.1949,
+      "obs_p": 2.879e-175,
+      "shuf_mean_r": 0.0594,
+      "excess_r": 0.1354,
+      "perm_z": 24.2,
+      "perm_p": 0.0099
+    }
+  },
+  "channels_odd_folios": {
+    "Total_WLen": {
+      "n": 15812,
+      "obs_r": 0.1736,
+      "obs_p": 3.395e-107,
+      "shuf_mean_r": 0.0769,
+      "excess_r": 0.0967,
+      "perm_z": 14.91,
+      "perm_p": 0.0099
+    },
+    "Seam_Suf_to_NextPref": {
+      "n": 15812,
+      "obs_r": 0.1819,
+      "obs_p": 9.83e-118,
+      "shuf_mean_r": 0.0365,
+      "excess_r": 0.1454,
+      "perm_z": 23.79,
+      "perm_p": 0.0099
+    },
+    "Pref_to_NextPref": {
+      "n": 15812,
+      "obs_r": 0.1279,
+      "obs_p": 1.136e-58,
+      "shuf_mean_r": 0.0472,
+      "excess_r": 0.0807,
+      "perm_z": 11.38,
+      "perm_p": 0.0099
+    },
+    "Suf_to_NextSuf": {
+      "n": 15812,
+      "obs_r": 0.0641,
+      "obs_p": 6.988e-16,
+      "shuf_mean_r": 0.0414,
+      "excess_r": 0.0227,
+      "perm_z": 3.07,
+      "perm_p": 0.0099
+    },
+    "Outer_Pref_to_NextSuf": {
+      "n": 15812,
+      "obs_r": 0.0381,
+      "obs_p": 1.637e-06,
+      "shuf_mean_r": 0.0363,
+      "excess_r": 0.0018,
+      "perm_z": 0.3,
+      "perm_p": 0.6931
+    },
+    "Stem_to_NextStem": {
+      "n": 15812,
+      "obs_r": 0.0754,
+      "obs_p": 2.113e-21,
+      "shuf_mean_r": 0.063,
+      "excess_r": 0.0124,
+      "perm_z": 1.85,
+      "perm_p": 0.0594
+    },
+    "Affix_to_NextAffix": {
+      "n": 15812,
+      "obs_r": 0.1838,
+      "obs_p": 3.793e-120,
+      "shuf_mean_r": 0.0744,
+      "excess_r": 0.1093,
+      "perm_z": 15.69,
+      "perm_p": 0.0099
+    }
+  },
+  "channels_even_folios": {
+    "Total_WLen": {
+      "n": 14895,
+      "obs_r": 0.1667,
+      "obs_p": 3.193e-93,
+      "shuf_mean_r": 0.0724,
+      "excess_r": 0.0942,
+      "perm_z": 13.78,
+      "perm_p": 0.0099
+    },
+    "Seam_Suf_to_NextPref": {
+      "n": 14895,
+      "obs_r": 0.1793,
+      "obs_p": 7.375e-108,
+      "shuf_mean_r": 0.0333,
+      "excess_r": 0.146,
+      "perm_z": 21.11,
+      "perm_p": 0.0099
+    },
+    "Pref_to_NextPref": {
+      "n": 14895,
+      "obs_r": 0.1348,
+      "obs_p": 2.176e-61,
+      "shuf_mean_r": 0.0441,
+      "excess_r": 0.0907,
+      "perm_z": 12.39,
+      "perm_p": 0.0099
+    },
+    "Suf_to_NextSuf": {
+      "n": 14895,
+      "obs_r": 0.0755,
+      "obs_p": 2.681e-20,
+      "shuf_mean_r": 0.0523,
+      "excess_r": 0.0233,
+      "perm_z": 3.37,
+      "perm_p": 0.0099
+    },
+    "Outer_Pref_to_NextSuf": {
+      "n": 14895,
+      "obs_r": 0.0393,
+      "obs_p": 1.649e-06,
+      "shuf_mean_r": 0.0357,
+      "excess_r": 0.0036,
+      "perm_z": 0.49,
+      "perm_p": 0.604
+    },
+    "Stem_to_NextStem": {
+      "n": 14895,
+      "obs_r": 0.067,
+      "obs_p": 2.701e-16,
+      "shuf_mean_r": 0.0584,
+      "excess_r": 0.0086,
+      "perm_z": 1.19,
+      "perm_p": 0.2475
+    },
+    "Affix_to_NextAffix": {
+      "n": 14895,
+      "obs_r": 0.1942,
+      "obs_p": 1.547e-126,
+      "shuf_mean_r": 0.0759,
+      "excess_r": 0.1183,
+      "perm_z": 19.28,
+      "perm_p": 0.0099
+    }
+  },
+  "ablations": {
+    "Baseline_All_Words": {
+      "n_pairs": 30707,
+      "obs_r": 0.1703,
+      "obs_p": 2.03e-198,
+      "shuf_r": 0.0747,
+      "excess_r": 0.0955,
+      "perm_z": 21.13
+    },
+    "Drop_Short_len_le2": {
+      "n_pairs": 27389,
+      "obs_r": 0.1271,
+      "obs_p": 5.502e-99,
+      "shuf_r": 0.0669,
+      "excess_r": 0.0602,
+      "perm_z": 12.95
+    },
+    "Drop_Short_len_le3": {
+      "n_pairs": 24172,
+      "obs_r": 0.1067,
+      "obs_p": 4.26e-62,
+      "shuf_r": 0.0598,
+      "excess_r": 0.0469,
+      "perm_z": 8.21
+    },
+    "Drop_qo_Words": {
+      "n_pairs": 25519,
+      "obs_r": 0.1333,
+      "obs_p": 1.614e-101,
+      "shuf_r": 0.0661,
+      "excess_r": 0.0672,
+      "perm_z": 13.82
+    },
+    "Drop_edy_Words": {
+      "n_pairs": 26697,
+      "obs_r": 0.1412,
+      "obs_p": 5.438e-119,
+      "shuf_r": 0.0621,
+      "excess_r": 0.0791,
+      "perm_z": 15.28
+    },
+    "Drop_aiin_ain_Words": {
+      "n_pairs": 25462,
+      "obs_r": 0.1698,
+      "obs_p": 4.796e-164,
+      "shuf_r": 0.0833,
+      "excess_r": 0.0865,
+      "perm_z": 18.71
+    },
+    "Drop_qo_AND_edy": {
+      "n_pairs": 22491,
+      "obs_r": 0.1187,
+      "obs_p": 2.232e-71,
+      "shuf_r": 0.0609,
+      "excess_r": 0.0579,
+      "perm_z": 10.59
+    }
+  },
+  "top10_seam_covariance_drivers": [
+    {
+      "seam_pair": "BARE->BARE",
+      "n": 3572,
+      "cov_share_pct": 55.15
+    },
+    {
+      "seam_pair": "edy->qok",
+      "n": 541,
+      "cov_share_pct": 7.79
+    },
+    {
+      "seam_pair": "y->BARE",
+      "n": 673,
+      "cov_share_pct": 5.26
+    },
+    {
+      "seam_pair": "aiin->ch",
+      "n": 306,
+      "cov_share_pct": 3.21
+    },
+    {
+      "seam_pair": "BARE->d",
+      "n": 567,
+      "cov_share_pct": 2.65
+    },
+    {
+      "seam_pair": "edy->qot",
+      "n": 181,
+      "cov_share_pct": 2.63
+    },
+    {
+      "seam_pair": "ey->qok",
+      "n": 393,
+      "cov_share_pct": 2.6
+    },
+    {
+      "seam_pair": "edy->qo",
+      "n": 143,
+      "cov_share_pct": 2.46
+    },
+    {
+      "seam_pair": "edy->ch",
+      "n": 270,
+      "cov_share_pct": 2.29
+    },
+    {
+      "seam_pair": "aiin->sh",
+      "n": 159,
+      "cov_share_pct": 1.85
+    }
+  ],
+  "summary": {
+    "rank1_affix_channel": "Seam_Suf_to_NextPref",
+    "rank1_excess_r": 0.1459,
+    "rank1_perm_z": 27.61,
+    "seam_excess_r": 0.1459,
+    "seam_perm_z": 27.61,
+    "pref_pref_excess_r": 0.086,
+    "pref_pref_perm_z": 18.88,
+    "suf_suf_excess_r": 0.023,
+    "suf_suf_perm_z": 4.96,
+    "stem_stem_excess_r": 0.011,
+    "stem_stem_perm_z": 2.29,
+    "drop_len_le2_excess_r": 0.0602,
+    "drop_qo_edy_excess_r": 0.0579
+  },
+  "historical_plaintext_words_claimed": 0
+}

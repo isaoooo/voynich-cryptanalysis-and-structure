@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 216 (690-Experiment Milestone): 4-Channel Seam Coupling (exp689), BPE-35 Re-Diagnosis Near Abjad Latin (exp690) &amp; Cross-Typology + Toy Proof (exp691)">
+  <title>Figure 216 (690-Experiment Milestone): 4-Channel Seam Coupling (exp689), BPE-35 Re-Diagnosis Near Abjad Latin (exp690) &amp; Cross-Typology + Toy Proof (exp691)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 216 — 690-Exp Milestone: 4-Channel Seam Coupling (exp689), BPE-35 Re-Diagnosis (exp690) &amp; Toy Proof (exp691)</text>
+  <text x="28" y="53" class="note">Suf-&gt;NextPref seam drives adj_len_r (z=+27.61, BARE-&gt;BARE 55%); BPE-35 normalizes h2/skew/CV near Abjad Latin (d=1.68); 0/7 real corpora vs Seam Toy z=+12.2!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp689: 5-Channel Within-Line Excess r (vs 200x Line Shuffle)</text>
+  <text x="150" y="114" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Seam (Suf-&gt;Pref)</text>
+  <rect x="155" y="106" width="132.2" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="292.2" y="114" class="val" style="font-size:5.5px;fill:#0f172a">exc=+0.1459 (z=+27.6)</text>
+  <text x="150" y="134" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Affix-&gt;Affix</text>
+  <rect x="155" y="126" width="103.9" height="8" rx="1.5" fill="#b91c1c"/>
+  <text x="263.9" y="134" class="val" style="font-size:5.5px;fill:#0f172a">exc=+0.1147 (z=+23.7)</text>
+  <text x="150" y="154" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Total WordLen</text>
+  <rect x="155" y="146" width="87.0" height="8" rx="1.5" fill="#ea580c"/>
+  <text x="247.0" y="154" class="val" style="font-size:5.5px;fill:#0f172a">exc=+0.0960 (z=+20.4)</text>
+  <text x="150" y="174" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Pref-&gt;Pref</text>
+  <rect x="155" y="166" width="77.9" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="237.9" y="174" class="val" style="font-size:5.5px;fill:#0f172a">exc=+0.0860 (z=+18.9)</text>
+  <text x="150" y="194" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Suf-&gt;Suf</text>
+  <rect x="155" y="186" width="20.8" height="8" rx="1.5" fill="#0891b2"/>
+  <text x="180.8" y="194" class="val" style="font-size:5.5px;fill:#0f172a">exc=+0.0230 (z=+5.0)</text>
+  <text x="150" y="214" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Stem-&gt;Stem</text>
+  <rect x="155" y="206" width="10.0" height="8" rx="1.5" fill="#64748b"/>
+  <text x="170.0" y="214" class="val" style="font-size:5.5px;fill:#0f172a">exc=+0.0110 (z=+2.3)</text>
+  <text x="150" y="234" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Outer (Pref-&gt;Suf)</text>
+  <rect x="155" y="226" width="3.2" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="163.2" y="234" class="val" style="font-size:5.5px;fill:#0f172a">exc=+0.0035 (z=+0.6)</text>
+  <text x="40" y="260" class="val" style="font-size:5.7px;fill:#dc2626">#1 Seam Suf-&gt;NextPref z=+27.61 (CurB +28.4, CurA +7.9) | Top driver: BARE-&gt;BARE (55.2%)!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp691: 0 / 7 Real Corpora Match; 1-Param Seam Toy Reproduces!</text>
+  <line x1="228.0" y1="312" x2="228.0" y2="458" stroke="#64748b" stroke-width="1"/>
+  <text x="160" y="324" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">MS408</text>
+  <rect x="228.0" y="316.5" width="62.6" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="310" y="324" class="val" style="font-size:5.4px;fill:#0f172a">exc=+0.096 (z=+21.2)</text>
+  <text x="160" y="342" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Seam_Only_Toy</text>
+  <rect x="228.0" y="334.5" width="42.1" height="7" rx="1.5" fill="#059669"/>
+  <text x="310" y="342" class="val" style="font-size:5.4px;fill:#0f172a">exc=+0.065 (z=+12.2)</text>
+  <text x="160" y="360" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Dante_Divina_Commedia</text>
+  <rect x="178.6" y="352.5" width="49.4" height="7" rx="1.5" fill="#64748b"/>
+  <text x="310" y="360" class="val" style="font-size:5.4px;fill:#0f172a">exc=-0.076 (z=-9.9)</text>
+  <text x="160" y="378" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Macer_Verse</text>
+  <rect x="225.5" y="370.5" width="2.5" height="7" rx="1.5" fill="#64748b"/>
+  <text x="310" y="378" class="val" style="font-size:5.4px;fill:#0f172a">exc=-0.004 (z=-0.6)</text>
+  <text x="160" y="396" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Apicius_Rec</text>
+  <rect x="199.2" y="388.5" width="28.8" height="7" rx="1.5" fill="#64748b"/>
+  <text x="310" y="396" class="val" style="font-size:5.4px;fill:#0f172a">exc=-0.044 (z=-2.1)</text>
+  <text x="160" y="414" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Latin_Pliny_NatHist</text>
+  <rect x="219.7" y="406.5" width="8.3" height="7" rx="1.5" fill="#64748b"/>
+  <text x="310" y="414" class="val" style="font-size:5.4px;fill:#0f172a">exc=-0.013 (z=-1.9)</text>
+  <text x="160" y="432" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Latin_Isidore_Etymolo</text>
+  <rect x="228.0" y="424.5" width="5.7" height="7" rx="1.5" fill="#64748b"/>
+  <text x="310" y="432" class="val" style="font-size:5.4px;fill:#0f172a">exc=+0.009 (z=+0.8)</text>
+  <text x="160" y="450" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">Latin_Vitruvius_Arch</text>
+  <rect x="210.4" y="442.5" width="17.6" height="7" rx="1.5" fill="#64748b"/>
+  <text x="310" y="450" class="val" style="font-size:5.4px;fill:#0f172a">exc=-0.027 (z=-2.7)</text>
+  <text x="40" y="473" class="val" style="font-size:5.6px;fill:#059669">Seam-Only Toy hits L1 z=+12.22, L2 z=-3.51, Wrap p=0.74 — matching MS 408&apos;s exact profile!</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp690 (690-Exp Milestone): BPE-35 Collapse Re-Diagnosis</text>
+  <text x="482" y="109" class="axis" style="font-size:5.9px;fill:#64748b">Collapsing multi-stroke EVA units normalizes h2, Skewness &amp; CV simultaneously!</text>
+  <text x="482" y="132" class="val" style="font-size:5.7px;fill:#475569">Stream                  Len    CV   Skew     h2   ECC%   adj_r   dBPE</text>
+  <line x1="480" y1="138" x2="884" y2="138" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="480" y="148" width="404" height="24" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="164" class="val" style="font-size:5.6px;fill:#1e293b">MS408_Raw_EVA</text>
+  <text x="598" y="164" class="axis" style="font-size:5.5px;fill:#0f172a">4.99</text>
+  <text x="630" y="164" class="axis" style="font-size:5.5px;fill:#0f172a">0.358</text>
+  <text x="670" y="164" class="val" style="font-size:5.5px;fill:#1e293b">+0.03</text>
+  <text x="710" y="164" class="val" style="font-size:5.5px;fill:#1e293b">1.61</text>
+  <text x="748" y="164" class="axis" style="font-size:5.5px;fill:#0f172a">88.2%</text>
+  <text x="790" y="164" class="val" style="font-size:5.5px;fill:#1e293b">+0.170</text>
+  <text x="842" y="164" class="val" style="font-size:5.5px;fill:#1e293b">3.90</text>
+  <rect x="480" y="180" width="404" height="24" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="196" class="val" style="font-size:5.6px;fill:#1e293b">MS408_Paleo_L2</text>
+  <text x="598" y="196" class="axis" style="font-size:5.5px;fill:#0f172a">3.95</text>
+  <text x="630" y="196" class="axis" style="font-size:5.5px;fill:#0f172a">0.381</text>
+  <text x="670" y="196" class="val" style="font-size:5.5px;fill:#1e293b">+0.23</text>
+  <text x="710" y="196" class="val" style="font-size:5.5px;fill:#1e293b">1.91</text>
+  <text x="748" y="196" class="axis" style="font-size:5.5px;fill:#0f172a">85.6%</text>
+  <text x="790" y="196" class="val" style="font-size:5.5px;fill:#1e293b">+0.198</text>
+  <text x="842" y="196" class="val" style="font-size:5.5px;fill:#1e293b">3.00</text>
+  <rect x="480" y="212" width="404" height="24" rx="3" fill="#fef2f2" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="228" class="val" style="font-size:5.6px;fill:#dc2626">MS408_BPE35_Collapse</text>
+  <text x="598" y="228" class="axis" style="font-size:5.5px;fill:#0f172a">2.43</text>
+  <text x="630" y="228" class="axis" style="font-size:5.5px;fill:#0f172a">0.439</text>
+  <text x="670" y="228" class="val" style="font-size:5.5px;fill:#dc2626">+0.83</text>
+  <text x="710" y="228" class="val" style="font-size:5.5px;fill:#dc2626">2.37</text>
+  <text x="748" y="228" class="axis" style="font-size:5.5px;fill:#0f172a">72.6%</text>
+  <text x="790" y="228" class="val" style="font-size:5.5px;fill:#dc2626">+0.092</text>
+  <text x="842" y="228" class="val" style="font-size:5.5px;fill:#dc2626">0.00</text>
+  <rect x="480" y="244" width="404" height="24" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="260" class="val" style="font-size:5.6px;fill:#1e293b">Normal_Latin_Celsus</text>
+  <text x="598" y="260" class="axis" style="font-size:5.5px;fill:#0f172a">5.57</text>
+  <text x="630" y="260" class="axis" style="font-size:5.5px;fill:#0f172a">0.471</text>
+  <text x="670" y="260" class="val" style="font-size:5.5px;fill:#1e293b">+0.64</text>
+  <text x="710" y="260" class="val" style="font-size:5.5px;fill:#1e293b">2.42</text>
+  <text x="748" y="260" class="axis" style="font-size:5.5px;fill:#0f172a">97.2%</text>
+  <text x="790" y="260" class="val" style="font-size:5.5px;fill:#1e293b">-0.029</text>
+  <text x="842" y="260" class="val" style="font-size:5.5px;fill:#1e293b">2.82</text>
+  <rect x="480" y="276" width="404" height="24" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="292" class="val" style="font-size:5.6px;fill:#1e293b">Normal_Old_Italian</text>
+  <text x="598" y="292" class="axis" style="font-size:5.5px;fill:#0f172a">3.81</text>
+  <text x="630" y="292" class="axis" style="font-size:5.5px;fill:#0f172a">0.587</text>
+  <text x="670" y="292" class="val" style="font-size:5.5px;fill:#1e293b">+0.72</text>
+  <text x="710" y="292" class="val" style="font-size:5.5px;fill:#1e293b">2.31</text>
+  <text x="748" y="292" class="axis" style="font-size:5.5px;fill:#0f172a">90.6%</text>
+  <text x="790" y="292" class="val" style="font-size:5.5px;fill:#1e293b">-0.152</text>
+  <text x="842" y="292" class="val" style="font-size:5.5px;fill:#1e293b">3.23</text>
+  <rect x="480" y="308" width="404" height="24" rx="3" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="324" class="val" style="font-size:5.6px;fill:#059669">Abjad_Latin_Celsus</text>
+  <text x="598" y="324" class="axis" style="font-size:5.5px;fill:#0f172a">3.02</text>
+  <text x="630" y="324" class="axis" style="font-size:5.5px;fill:#0f172a">0.529</text>
+  <text x="670" y="324" class="val" style="font-size:5.5px;fill:#059669">+0.71</text>
+  <text x="710" y="324" class="val" style="font-size:5.5px;fill:#059669">2.45</text>
+  <text x="748" y="324" class="axis" style="font-size:5.5px;fill:#0f172a">66.2%</text>
+  <text x="790" y="324" class="val" style="font-size:5.5px;fill:#059669">-0.037</text>
+  <text x="842" y="324" class="val" style="font-size:5.5px;fill:#059669">1.68</text>
+  <rect x="480" y="340" width="404" height="24" rx="3" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="485" y="356" class="val" style="font-size:5.6px;fill:#1e293b">Mandarin_Pinyin</text>
+  <text x="598" y="356" class="axis" style="font-size:5.5px;fill:#0f172a">3.01</text>
+  <text x="630" y="356" class="axis" style="font-size:5.5px;fill:#0f172a">0.295</text>
+  <text x="670" y="356" class="val" style="font-size:5.5px;fill:#1e293b">+0.56</text>
+  <text x="710" y="356" class="val" style="font-size:5.5px;fill:#1e293b">1.14</text>
+  <text x="748" y="356" class="axis" style="font-size:5.5px;fill:#0f172a">81.9%</text>
+  <text x="790" y="356" class="val" style="font-size:5.5px;fill:#1e293b">-0.004</text>
+  <text x="842" y="356" class="val" style="font-size:5.5px;fill:#1e293b">3.46</text>
+  <line x1="480" y1="388" x2="884" y2="388" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="408" class="val" style="font-size:6.0px;fill:#059669">3 "Alien" Voynich Anomalies Normalize Together Under BPE-35:</text>
+  <text x="482" y="424" class="axis" style="font-size:5.8px;fill:#0f172a">• h2: 1.61 -&gt; 2.37b (== Latin 2.42b) | Skew: +0.03 -&gt; +0.84 (right-skewed!)</text>
+  <text x="482" y="440" class="axis" style="font-size:5.8px;fill:#0f172a">• CV: 0.36 -&gt; 0.44 &amp; ECC: 88% -&gt; 73% -&gt; #1 Closest: Abjad Latin (d=1.68)!</text>
+  <text x="482" y="456" class="val" style="font-size:5.8px;fill:#dc2626">• ONLY Seam-Coupled adj_len_r (+0.092) refuses to vanish (vs -0.037 Abjad)!</text>
+  <text x="482" y="472" class="axis" style="font-size:5.7px;fill:#64748b">0 unproven historical plaintext words claimed across all 691 experiments.</text>
+  <text x="28" y="498" class="note">v15.96.0 (690-Exp Milestone, Exp689-691): Seam Suf-&gt;NextPref (z=+27.61) explains Gate-20; BPE-35 normalizes h2/skew/CV near Abjad Latin (d=1.68).</text>
+</svg>

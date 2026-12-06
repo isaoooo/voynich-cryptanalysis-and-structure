@@ -637,6 +637,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r686 = load("exp686_positive_adj_len_r_01556_causal_decomposition.json")
     r687 = load("exp687_mechanism_class_7fingerprint_showdown.json")
     r688 = load("exp688_eva_multistroke_glyph_collapse_entropy_and_len_audit.json")
+    r689 = load("exp689_4channel_affix_length_coupling_and_top_drivers.json")
+    r690 = load("exp690_690exp_milestone_bpe35_collapsed_ms408_rediagnosis.json")
+    r691 = load("exp691_nonlinguistic_and_diverse_corpora_lag1_adj_len_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1868,6 +1871,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp686_across_line_wrap_adj_len_null_check", "null_result", float(r686["line_wrap_and_adj_lines"]["Across_LineWrap_Raw"]["p"])),
         ("exp688_paleo_L2_adj_len_spearman", "positive_claim", float(r688["regime_A_paleographic_ligatures_ms408"]["L2_Plus_Minims_ee_ii_iin_aiin"]["adj_len_p"])),
         ("exp688_bpe50_ms408_adj_len_spearman", "positive_claim", float(r688["regime_B_bpe_curves"]["Voynich_MS408"][5]["adj_len_p"])),
+        ("exp689_seam_suf_to_next_pref_spearman", "positive_claim", float(r689["channels_full_ms408"]["Seam_Suf_to_NextPref"]["obs_p"])),
+        ("exp689_seam_suf_to_next_pref_perm", "positive_claim", float(r689["channels_full_ms408"]["Seam_Suf_to_NextPref"]["perm_p"])),
+        ("exp689_drop_qo_and_edy_adj_len_spearman", "positive_claim", float(r689["ablations"]["Drop_qo_AND_edy"]["obs_p"])),
+        ("exp689_outer_pref_to_next_suf_null_check", "null_result", float(r689["channels_full_ms408"]["Outer_Pref_to_NextSuf"]["perm_p"])),
+        ("exp691_constructive_seam_toy_lag1_spearman", "positive_claim", float(r691["corpora"][1]["lag1_obs_p"])),
+        ("exp691_constructive_seam_toy_wrap_null_check", "null_result", float(r691["corpora"][1]["wrap_obs_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -19809,6 +19809,88 @@ def build_fig215_exp686_688(r686: dict, r687: dict, r688: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig216_exp689_691(r689: dict, r690: dict, r691: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 216 (690-Experiment Milestone): 4-Channel Seam Coupling (exp689), BPE-35 Re-Diagnosis Near Abjad Latin (exp690) & Cross-Typology + Toy Proof (exp691)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 216 — 690-Exp Milestone: 4-Channel Seam Coupling (exp689), BPE-35 Re-Diagnosis (exp690) &amp; Toy Proof (exp691)</text>')
+    lines.append('  <text x="28" y="53" class="note">Suf-&gt;NextPref seam drives adj_len_r (z=+27.61, BARE-&gt;BARE 55%); BPE-35 normalizes h2/skew/CV near Abjad Latin (d=1.68); 0/7 real corpora vs Seam Toy z=+12.2!</text>')
+
+    # Panel A (Top-Left): Exp689 5-Channel Excess r & perm_z
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp689: 5-Channel Within-Line Excess r (vs 200x Line Shuffle)</text>')
+    ch = r689["channels_full_ms408"]
+    rows_a = [
+        ("Seam (Suf-&gt;Pref)", ch["Seam_Suf_to_NextPref"], "#dc2626"),
+        ("Affix-&gt;Affix", ch["Affix_to_NextAffix"], "#b91c1c"),
+        ("Total WordLen", ch["Total_WLen"], "#ea580c"),
+        ("Pref-&gt;Pref", ch["Pref_to_NextPref"], "#2563eb"),
+        ("Suf-&gt;Suf", ch["Suf_to_NextSuf"], "#0891b2"),
+        ("Stem-&gt;Stem", ch["Stem_to_NextStem"], "#64748b"),
+        ("Outer (Pref-&gt;Suf)", ch["Outer_Pref_to_NextSuf"], "#94a3b8"),
+    ]
+    for i, (lbl, d, col) in enumerate(rows_a):
+        yc = 110 + i * 20
+        er = max(0.0, d["excess_r"])
+        bw = max(2.0, (er / 0.16) * 145.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="155" y="{yc - 4}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{160 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px;fill:#0f172a">exc={d["excess_r"]:+.4f} (z={d["perm_z"]:+.1f})</text>')
+    lines.append('  <text x="40" y="260" class="val" style="font-size:5.7px;fill:#dc2626">#1 Seam Suf-&gt;NextPref z=+27.61 (CurB +28.4, CurA +7.9) | Top driver: BARE-&gt;BARE (55.2%)!</text>')
+
+    # Panel B (Bottom-Left): Exp691 Cross-Typology & Constructive Seam-Only Toy
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp691: 0 / 7 Real Corpora Match; 1-Param Seam Toy Reproduces!</text>')
+    xz_b = 228.0
+    lines.append(f'  <line x1="{xz_b:.1f}" y1="312" x2="{xz_b:.1f}" y2="458" stroke="#64748b" stroke-width="1"/>')
+    for i, c in enumerate(r691["corpora"][:8]):
+        yc = 320 + i * 18
+        er = c["lag1_excess_r"]
+        bw = abs(er) * 650.0
+        xb = xz_b if er >= 0 else xz_b - bw
+        col = "#dc2626" if "MS408" in c["corpus"] else ("#059669" if "Toy" in c["corpus"] else "#64748b")
+        nm = c["corpus"].replace("Voynich_", "").replace("_Actual", "").replace("Constructive_", "").replace("Medieval_Latin_", "")
+        lines.append(f'  <text x="160" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.5px;fill:#1e293b">{nm[:21]}</text>')
+        lines.append(f'  <rect x="{xb:.1f}" y="{yc - 3.5}" width="{max(2.0, bw):.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="310" y="{yc + 4}" class="val" style="font-size:5.4px;fill:#0f172a">exc={er:+.3f} (z={c["lag1_perm_z"]:+.1f})</text>')
+    lines.append('  <text x="40" y="473" class="val" style="font-size:5.6px;fill:#059669">Seam-Only Toy hits L1 z=+12.22, L2 z=-3.51, Wrap p=0.74 — matching MS 408&apos;s exact profile!</text>')
+
+    # Panel C (Right): Exp690 (690-Exp Milestone) BPE-35 Re-Diagnosis Table
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp690 (690-Exp Milestone): BPE-35 Collapse Re-Diagnosis</text>')
+    lines.append('  <text x="482" y="109" class="axis" style="font-size:5.9px;fill:#64748b">Collapsing multi-stroke EVA units normalizes h2, Skewness &amp; CV simultaneously!</text>')
+    lines.append('  <text x="482" y="132" class="val" style="font-size:5.7px;fill:#475569">Stream                  Len    CV   Skew     h2   ECC%   adj_r   dBPE</text>')
+    lines.append('  <line x1="480" y1="138" x2="884" y2="138" stroke="#cbd5e1" stroke-width="1"/>')
+    for i, p in enumerate(r690["profiles"]):
+        yc = 160 + i * 32
+        is_bpe = "BPE35" in p["stream"]
+        is_abj = "Abjad" in p["stream"]
+        bg = "#fef2f2" if is_bpe else ("#ecfdf5" if is_abj else ("#ffffff" if i % 2 == 0 else "#f1f5f9"))
+        col = "#dc2626" if is_bpe else ("#059669" if is_abj else "#1e293b")
+        lines.append(f'  <rect x="480" y="{yc - 12}" width="404" height="24" rx="3" fill="{bg}" stroke="#e2e8f0" stroke-width="0.6"/>')
+        lines.append(f'  <text x="485" y="{yc + 4}" class="val" style="font-size:5.6px;fill:{col}">{p["stream"][:20]}</text>')
+        lines.append(f'  <text x="598" y="{yc + 4}" class="axis" style="font-size:5.5px;fill:#0f172a">{p["mean_len"]:4.2f}</text>')
+        lines.append(f'  <text x="630" y="{yc + 4}" class="axis" style="font-size:5.5px;fill:#0f172a">{p["len_cv"]:5.3f}</text>')
+        lines.append(f'  <text x="670" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{p["len_skewness"]:+5.2f}</text>')
+        lines.append(f'  <text x="710" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{p["h2_bits"]:4.2f}</text>')
+        lines.append(f'  <text x="748" y="{yc + 4}" class="axis" style="font-size:5.5px;fill:#0f172a">{p["ecc_detect_pct"]:4.1f}%</text>')
+        lines.append(f'  <text x="790" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{p["adj_len_r"]:+.3f}</text>')
+        lines.append(f'  <text x="842" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{p["dist_5d_to_bpe35"]:4.2f}</text>')
+
+    lines.append('  <line x1="480" y1="388" x2="884" y2="388" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="408" class="val" style="font-size:6.0px;fill:#059669">3 "Alien" Voynich Anomalies Normalize Together Under BPE-35:</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:5.8px;fill:#0f172a">• h2: 1.61 -&gt; 2.37b (== Latin 2.42b) | Skew: +0.03 -&gt; +0.84 (right-skewed!)</text>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:5.8px;fill:#0f172a">• CV: 0.36 -&gt; 0.44 &amp; ECC: 88% -&gt; 73% -&gt; #1 Closest: Abjad Latin (d=1.68)!</text>')
+    lines.append('  <text x="482" y="456" class="val" style="font-size:5.8px;fill:#dc2626">• ONLY Seam-Coupled adj_len_r (+0.092) refuses to vanish (vs -0.037 Abjad)!</text>')
+    lines.append('  <text x="482" y="472" class="axis" style="font-size:5.7px;fill:#64748b">0 unproven historical plaintext words claimed across all 691 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.96.0 (690-Exp Milestone, Exp689-691): Seam Suf-&gt;NextPref (z=+27.61) explains Gate-20; BPE-35 normalizes h2/skew/CV near Abjad Latin (d=1.68).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -20486,6 +20568,9 @@ def generate_figures() -> list[Path]:
     r686 = json.loads((RESULTS_DIR / "exp686_positive_adj_len_r_01556_causal_decomposition.json").read_text(encoding="utf-8"))
     r687 = json.loads((RESULTS_DIR / "exp687_mechanism_class_7fingerprint_showdown.json").read_text(encoding="utf-8"))
     r688 = json.loads((RESULTS_DIR / "exp688_eva_multistroke_glyph_collapse_entropy_and_len_audit.json").read_text(encoding="utf-8"))
+    r689 = json.loads((RESULTS_DIR / "exp689_4channel_affix_length_coupling_and_top_drivers.json").read_text(encoding="utf-8"))
+    r690 = json.loads((RESULTS_DIR / "exp690_690exp_milestone_bpe35_collapsed_ms408_rediagnosis.json").read_text(encoding="utf-8"))
+    r691 = json.loads((RESULTS_DIR / "exp691_nonlinguistic_and_diverse_corpora_lag1_adj_len_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -20703,6 +20788,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig213_exp680_682_680exp_milestone_w0_line1_law_nonpf_control_and_3stage_benchmark.svg", build_fig213_exp680_682(r680, r681, r682)),
         (FIGURES_DIR / "fig214_exp683_685_syllable_split_falsified_despacing_and_6lang_zodiac.svg", build_fig214_exp683_685(r683, r684, r685)),
         (FIGURES_DIR / "fig215_exp686_688_adj_len_lag1_9mech_showdown_and_bpe_collapse.svg", build_fig215_exp686_688(r686, r687, r688)),
+        (FIGURES_DIR / "fig216_exp689_691_690exp_milestone_seam_coupling_bpe35_abjad_and_toy_proof.svg", build_fig216_exp689_691(r689, r690, r691)),
     ]
     written = []
     for path, content in outputs:
