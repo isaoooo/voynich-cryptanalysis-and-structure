@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Conjoint_Bifolio_vs_ReadingAdjacent_2D_Axis_Coherence",
-        "title_ja": "疑問1：【堅実1・`Exp741` で全173ページに確定した2D座標（`V:a r=+0.77`, `-l r=+0.67`）は「同じ1枚の羊皮紙（共役バイフォリオ）」で揃うか、ページ独立の話題か？・W3/W4】同一クワイア・同一書記内で、共役バイフォリオ対と隣接ページ対の2D距離を直接比較し、書記の執筆セッション由来かページ内容由来かを切り分ける。（W3/W4）",
-        "why_new_ja": "もし共役バイフォリオで揃わずにページ独立なら「個別ページの内容座標」、揃うなら「執筆時の設定／セッション状態」と確定できる。",
+        "id": "Q1_Facing_Spread_vs_SameLeaf_2D_Axis_Coherence",
+        "title_ja": "疑問1：【堅実1・`Exp743` で葉単位（`R/V p=0.038`）と判明した2D座標（`V:a, -l`）は「見開き対向ページ（`fNv`↔`f(N+1)r`）」でも揃うか？・W3/W4】共役バイフォリオでは帰無（`p=0.75`）だった2D座標が、開いた見開き2ページで連続するのか、1葉ごとに独立なのかを切り分ける。（W3/W4）",
+        "why_new_ja": "執筆時の物理的な見開き単位の連続性か、1葉1テーマの独立性かを確定できる。",
     },
     {
-        "id": "Q2_NoTop20_ContentStem_Repeats_DiagramLabel_vs_ProseOnly",
-        "title_ja": "疑問2：【堅実2・`Exp740` で残った純粋内容語幹（`NoTop20`）の同一行反復（`z=+5.95 / +4.16`）は「図版ラベル語幹」に偏るか、本文専用語幹か？・W1/W2】薬草A・浴場・Q20で同じ行に2回以上出る純粋内容語幹の上位を抽出し、物理図版ラベルとの重なりを検証する。（W1/W2）",
-        "why_new_ja": "内容語幹の同一行反復が「対象物名の再言及」なのか「無差別な書記反復」なのかを切り分けられる。",
+        "id": "Q2_LineEdge_w0_and_Wlast_Only_16D_Visual_Scan_in_HerbalA",
+        "title_ja": "疑問2：【堅実2・`Exp745` でページ全体では0/32帰無だった16D植物視覚相関は、行端（`w_0` と `W_last`）だけに絞ると現れるか？・W3/W4】本文全体では行内語に埋もれて0/32帰無だった `V:a/-l` と16D視覚特徴を、行頭 `w_0`（`Exp446` の緑葉アンカー）と行末 `W_last`（`Exp737` のラベルスロット）に限定して再検証する。（W3/W4）",
+        "why_new_ja": "視覚情報が本文全体ではなく行頭・行末の枠スロットだけに局在しているかを直接検証できる。",
     },
     {
-        "id": "Q3_745Exp_Milestone_HerbalA_Folio_2D_Coordinate_vs_16D_Botanical_Visuals",
-        "title_ja": "疑問3：【本丸・745実験節目 — 単一書記薬草A（76ページ）で高信頼に再現したページ固有の2D座標（`V:a r=+0.63`, `-l r=+0.46`）は、16次元の植物挿絵特徴（根・緑葉・花・対称性・重心等）と連動しているか？・W3/W4】黄道帯で夏至/冬至を分けた `V:a/V:e` 軸と浴場管を分けた `-l/-r` 軸が、薬草Aの植物挿絵の物理特徴とも連動するかをページ順統制のもとで直接検証する。（W3/W4）",
-        "why_new_ja": "もし黄道帯と同じ `V:a/V:e` 軸が薬草の視覚特徴とも連動すれば、章をまたぐ共通の意味分類軸の直接証拠になる。",
+        "id": "Q3_235Fig_Milestone_Final_2Family_Origin_Scorecard_6_Empirical_Walls",
+        "title_ja": "疑問3：【本丸・235図表節目（750実験準備） — 生き残った最終2陣営（`陣営A：図版連動・構造化非散文コード` vs `陣営B：図版参照つき無意味手続き生成`）を6大経験的防壁で最終対決させる・W1/W3/W4】黄道12ヶ月至点反転・薬学 `Lf/Lc` 移行＆頻度統制行末ロック・浴場管 `-al`・未知図版ゼロショット転移・純粋内容語幹同一行反復＆接辞非対称帰無・葉固有2D座標と薬草視覚帰無の6防壁を一斉採点する。（W1/W3/W4）",
+        "why_new_ja": "750実験の大節目に向けて、これまでの全証拠が最終2陣営のどちらをどれだけ支持・反証するかを1枚の表に確定できる。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
+        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
     },
 ]
 
@@ -378,6 +378,8 @@ EXPLICIT_STATUS = {
     723: ("refuted", "Excluding orthographically close pairs (Lev<=2 or shared 2-char prefix) collapses Exp716 Currier-B within-paragraph same-line pairing from z=+4.81 to z=-0.41 (p=0.654 NULL), proving 100% of within-paragraph pairing was orthographic echo"),
     734: ("null", "Unrestricted reverse-search of W_last diagram-label share across 5 prose sections is 0/5 significant (Balneo OR=1.60 p=0.068, Herbal_A 0.68, Stars 0.67), exposing a frequency-floor (2-4 vs 5+) confound in Exp728/731"),
     742: ("refuted", "Directed affix progression on same-line exact stem repeats is refuted as Latin-like grammatical case/tense skew (CurA z=+0.24 NULL, CurB blind O->E r=+0.237 p=0.436 NULL, Hoax6 exceeds MS408 at z=+5.96 from 4-state drift)"),
+    744: ("null", "Frequency-matched (5..50, len>=3) repeating NoTop20 content stems are not enriched in physical diagram labels (33.3% vs 25.0%, OR=1.50, p=0.447 NULL)"),
+    745: ("null", "Scribe-1 Herbal-A folio-level 2D (V:a, -l) coordinates show 0/32 raw and 0/32 partial BH-FDR survivors against 16D botanical visual features (n=85 folios, min q=0.300)"),
 }
 
 

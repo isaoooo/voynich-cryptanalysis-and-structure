@@ -21204,6 +21204,77 @@ def build_fig233_exp740_742(r740: dict, r741: dict, r742: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig234_exp743_745(r743: dict, r744: dict, r745: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 234 (745-Experiment Milestone): Conjoint Bifolio 2D Null (Exp743), Repeating Content Stems vs Labels (Exp744) & Herbal-A 2D vs 16D Visuals Null (Exp745)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 234 (745-Exp Milestone) — Conjoint 2D Null (Exp743), Repeat vs Labels (Exp744) &amp; Herbal-A 2D Visuals (Exp745)</text>')
+    lines.append('  <text x="28" y="53" class="note">Folio 2D coordinate is leaf-specific (R/V p=0.038 vs conjoint p=0.75 NULL); content repeat != diagram labels (p=0.45); Herbal-A 2D vs 16D visuals is 0/32 BH-FDR NULL.</text>')
+
+    # Panel A (Top-Left): Exp743 Conjoint Bifolio vs Same-Leaf R/V vs Non-Conjoint 2D Distance
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp743: Folio 2D (V:a, -l) Distance — Leaf vs Conjoint Sheet</text>')
+    ax0 = 152.0
+    a_rows = [
+        ("Same-Leaf R/V", r743["same_leaf_rv_2d_mean"], f"d2D={r743['same_leaf_rv_2d_mean']:.3f} (n={r743['n_pairs']['same_leaf_rv']}, p=0.0384*)", "#059669"),
+        ("Conjoint Bifolio", r743["conjoint_2d_mean"], f"d2D={r743['conjoint_2d_mean']:.3f} (n={r743['n_pairs']['conjoint_bifolio']}, p=0.754 NULL)", "#dc2626"),
+        ("Same-Q NonConj", r743["nonconjoint_2d_mean"], f"d2D={r743['nonconjoint_2d_mean']:.3f} (n={r743['n_pairs']['same_quire_nonconjoint']}, baseline)", "#94a3b8"),
+    ]
+    for idx, (lbl, dv, txt, col) in enumerate(a_rows):
+        yc = 120 + idx * 34
+        bw = min(max(dv * 85.0, 10.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="246" class="axis" style="font-size:7.1px;fill:#059669">Folio 2D coordinate is leaf-specific (NOT a parchment-sheet / bifolio sitting artifact).</text>')
+
+    # Panel B (Bottom-Left): Exp744 Same-Line Repeating Content Stems vs Diagram Labels
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp744: NoTop20 Repeating Stems in Diagram Labels (NULL)</text>')
+    bx0 = 148.0
+    p_rep = 100.0 * r744["repeating_ge1_in_diag"] / max(r744["repeating_ge1_n"], 1)
+    p_non = 100.0 * r744["nonrep_in_diag"] / max(r744["nonrep_n"], 1)
+    b_rows = [
+        ("Repeating >=1", p_rep, f"{p_rep:.1f}% ({r744['repeating_ge1_in_diag']}/{r744['repeating_ge1_n']}) | OR={r744['or_ge1_vs_nonrep']:.2f}, p={r744['p_ge1_vs_nonrep']:.2f} NULL", "#d97706"),
+        ("Non-Repeating", p_non, f"{p_non:.1f}% ({r744['nonrep_in_diag']}/{r744['nonrep_n']}) freq-matched 5..50", "#94a3b8"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(b_rows):
+        yc = 334 + idx * 36
+        bw = min(max(pct * 2.5, 10.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    t4b = ", ".join(x["stem"] for x in r744["top8_curB_notop20"][:4])
+    lines.append(f'  <text x="40" y="424" class="axis" style="font-size:7.1px;fill:#334155">Top CurB NoTop20 repeaters: {escape(t4b)} (general prose + label stems).</text>')
+    lines.append('  <text x="40" y="446" class="axis" style="font-size:7.1px;fill:#dc2626">Same-line content repeat is NOT preferentially driven by diagram labels (p=0.45).</text>')
+
+    # Panel C (Right): Exp745 745-Exp Milestone Herbal-A 2D vs 16D Botanical Visuals (0/32 BH-FDR)
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp745 (745-Exp): Herbal-A 2D vs 16D Visuals (0/32 FDR)</text>')
+    cx0 = 640.0
+    for idx, tr in enumerate(r745["top5_partial"]):
+        yc = 124 + idx * 40
+        rv = abs(tr["partial_r"])
+        bw = min(max(rv * 320.0, 10.0), 110.0)
+        col = "#d97706" if tr["partial_p"] < 0.05 else "#94a3b8"
+        lbl = f"{tr['axis'].replace('Axis', 'A')}: {tr['feature'][:18]}"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">r={tr["partial_r"]:+.3f} (p={tr["partial_p"]:.3f}, q={tr["partial_bh_q"]:.2f})</text>')
+
+    lines.append('  <line x1="480" y1="332" x2="882" y2="332" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="356" class="subtitle" style="font-size:9px">745-Experiment Milestone Honest Null Verdict:</text>')
+    lines.append('  <text x="482" y="380" class="axis" style="font-size:7.1px;fill:#dc2626">• 0/32 raw and 0/32 partial BH-FDR survivors across 85 Scribe-1 Herbal-A folios.</text>')
+    lines.append('  <text x="482" y="400" class="axis" style="font-size:7.1px;fill:#1e293b">• Axis 1 (V:a, Zodiac Solstice OR=12.4) shows ZERO link to Herbal visuals (q=0.63).</text>')
+    lines.append('  <text x="482" y="420" class="axis" style="font-size:7.1px;fill:#1e293b">• Axis 2 (-l) shows only weak nominal green/area trend (q=0.30, echoes Exp446 w0).</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 745 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.114.0 (745-Exp Milestone, Exp743-745): Folio 2D is leaf-specific (conjoint NULL); repeat != labels (p=0.45); Herbal-A 2D vs 16D visuals 0/32 BH-FDR NULL.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21935,6 +22006,9 @@ def generate_figures() -> list[Path]:
     r740 = json.loads((RESULTS_DIR / "exp740_nontop10_content_stem_sameline_exact_repetition_test.json").read_text(encoding="utf-8"))
     r741 = json.loads((RESULTS_DIR / "exp741_folio_level_odd_even_line_reliability_of_2x2_axes.json").read_text(encoding="utf-8"))
     r742 = json.loads((RESULTS_DIR / "exp742_740exp_milestone_directed_paradigm_progression_on_sameline_repeats.json").read_text(encoding="utf-8"))
+    r743 = json.loads((RESULTS_DIR / "exp743_conjoint_bifolio_vs_reading_adjacent_2d_axis_coherence.json").read_text(encoding="utf-8"))
+    r744 = json.loads((RESULTS_DIR / "exp744_notop20_content_stem_repeats_diagram_label_vs_prose_only.json").read_text(encoding="utf-8"))
+    r745 = json.loads((RESULTS_DIR / "exp745_745exp_milestone_herbalA_folio_2d_coordinate_vs_16d_botanical_visuals.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22170,6 +22244,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig231_exp734_736_wlast_catch_decay_ext_and_10gate.svg", build_fig231_exp734_736(r734, r735, r736)),
         (FIGURES_DIR / "fig232_exp737_739_freqmatch_wlast_repeat_and_2x2plane.svg", build_fig232_exp737_739(r737, r738, r739)),
         (FIGURES_DIR / "fig233_exp740_742_740exp_milestone_notop20_folio2x2_and_skew.svg", build_fig233_exp740_742(r740, r741, r742)),
+        (FIGURES_DIR / "fig234_exp743_745_745exp_milestone_conjoint_repeat_and_16dnull.svg", build_fig234_exp743_745(r743, r744, r745)),
     ]
     written = []
     for path, content in outputs:

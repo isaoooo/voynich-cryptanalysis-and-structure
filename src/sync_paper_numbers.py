@@ -620,6 +620,9 @@ def sync_paper_numbers() -> Path:
     r740 = load("exp740_nontop10_content_stem_sameline_exact_repetition_test.json")
     r741 = load("exp741_folio_level_odd_even_line_reliability_of_2x2_axes.json")
     r742 = load("exp742_740exp_milestone_directed_paradigm_progression_on_sameline_repeats.json")
+    r743 = load("exp743_conjoint_bifolio_vs_reading_adjacent_2d_axis_coherence.json")
+    r744 = load("exp744_notop20_content_stem_repeats_diagram_label_vs_prose_only.json")
+    r745 = load("exp745_745exp_milestone_herbalA_folio_2d_coordinate_vs_16d_botanical_visuals.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1407,6 +1410,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenFourZeroNoTopZ}}{{{r740['summary']['curB_notop20_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSevenFourOneCodexR}}{{{r741['summary']['codex_axis1_r']:+.3f}}}",
         f"\\newcommand{{\\ExpSevenFourTwoOeR}}{{{r742['summary']['curB_oe_skew_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSevenFourThreeConjP}}{{{r743['summary']['conj_2d_p']:.3f}}}",
+        f"\\newcommand{{\\ExpSevenFourFourOrOne}}{{{r744['summary']['or_ge1']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenFourFiveNFdr}}{{{r745['summary']['n_fdr_partial']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

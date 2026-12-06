@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 742,
-  "n_edges": 1077,
+  "n_nodes": 745,
+  "n_edges": 1080,
   "status_counts": {
     "refuted": 42,
     "supported": 606,
-    "null": 76,
+    "null": 79,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 866,
+    "derived_from": 868,
     "refutes": 17,
     "synthesizes": 160,
-    "narrows": 34
+    "narrows": 35
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -24912,7 +24912,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp744",
+          "exp_num": 744,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp741",
@@ -24935,7 +24941,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp743",
+          "exp_num": 743,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp745",
+          "exp_num": 745,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp742",
@@ -24957,6 +24974,76 @@
           "exp_id": "Exp738",
           "exp_num": 738,
           "relation": "refutes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp743",
+      "exp_num": 743,
+      "title": "Exp743_Conjoint_Bifolio_vs_ReadingAdjacent_2D_Axis_Coherence",
+      "headline": "Exp743 (Solid 1): Conjoint Bifolio vs Same-Quire Non-Conjoint Coherence of Folio 2D Axes ========================================================================================",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "null",
+      "status_reason": "Primary positive claim(s) did not survive BH-FDR < 0.05 (0/1)",
+      "figure": "Fig. 234",
+      "script": "src/exp743_conjoint_bifolio_vs_reading_adjacent_2d_axis_coherence.py",
+      "parents": [
+        {
+          "exp_id": "Exp741",
+          "exp_num": 741,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp744",
+      "exp_num": 744,
+      "title": "Exp744_NoTop20_ContentStem_Repeats_DiagramLabel_vs_ProseOnly",
+      "headline": "Exp744 (Solid 2): Are Repeating Pure Content Stems (NoTop20) Diagram Labels or Prose-Only? ==========================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "null",
+      "status_reason": "Frequency-matched (5..50, len>=3) repeating NoTop20 content stems are not enriched in physical diagram labels (33.3% vs 25.0%, OR=1.50, p=0.447 NULL)",
+      "figure": "Fig. 234",
+      "script": "src/exp744_notop20_content_stem_repeats_diagram_label_vs_prose_only.py",
+      "parents": [
+        {
+          "exp_id": "Exp740",
+          "exp_num": 740,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp745",
+      "exp_num": 745,
+      "title": "Exp745_745Exp_Milestone_HerbalA_Folio_2D_Coordinate_vs_16D_Botanical_Visuals",
+      "headline": "Exp745 (Core Bet — 745-Experiment Milestone): Does Scribe-1 Herbal-A's Folio-Level 2D Coordinate (V:a/V:e x -l/-r) Track Any of the 16D Botanical Illustration Features?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "null",
+      "status_reason": "Scribe-1 Herbal-A folio-level 2D (V:a, -l) coordinates show 0/32 raw and 0/32 partial BH-FDR survivors against 16D botanical visual features (n=85 folios, min q=0.300)",
+      "figure": "Fig. 234",
+      "script": "src/exp745_745exp_milestone_herbalA_folio_2d_coordinate_vs_16d_botanical_visuals.py",
+      "parents": [
+        {
+          "exp_id": "Exp741",
+          "exp_num": 741,
+          "relation": "narrows"
         }
       ],
       "children": []
@@ -34654,6 +34741,33 @@
       "target_num": 741,
       "relation": "derived_from",
       "note": "Folio-level Odd-vs-Even line reliability across 173 folios confirms BOTH Axis 1 V:a (r=+0.769, p=4.1e-35) and Axis 2 -l (r=+0.671, p=5.9e-24), holding strictly within Herbal_A, Stars, Herbal_B & Balneo",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp740",
+      "target": "Exp744",
+      "source_num": 740,
+      "target_num": 744,
+      "relation": "derived_from",
+      "note": "Frequency-matched (5..50, len>=3) same-line repeating NoTop20 content stems are not preferentially diagram labels (33.3% vs 25.0%, OR=1.50, p=0.447 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp741",
+      "target": "Exp743",
+      "source_num": 741,
+      "target_num": 743,
+      "relation": "derived_from",
+      "note": "Conjoint bifolio vs same-leaf R/V 2D coherence: folio 2D (V:a, -l) coordinate is leaf-specific (same-leaf R/V p=0.0384) and NOT a conjoint parchment-sheet artifact (p=0.754 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp741",
+      "target": "Exp745",
+      "source_num": 741,
+      "target_num": 745,
+      "relation": "narrows",
+      "note": "745-Exp Milestone Herbal-A 2D vs 16D botanical visuals: 0/32 raw and 0/32 partial BH-FDR survivors across 85 Scribe-1 Herbal-A folios (min q=0.300; V:a q=0.627), keeping visual-text coupling localized to specific physical locks",
       "evidence_source": "curated"
     }
   ]

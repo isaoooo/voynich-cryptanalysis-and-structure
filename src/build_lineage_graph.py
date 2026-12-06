@@ -359,6 +359,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (738, 740, "derived_from", "Pure content-stem same-line exact repetition survives removing Top-10 & Top-20 stems in both CurB (z=+5.95/+6.64) and CurA (+4.03/+4.16), opposite to Latin Apicius (+0.24 NULL) and Macer (-5.48)"),
     (739, 741, "derived_from", "Folio-level Odd-vs-Even line reliability across 173 folios confirms BOTH Axis 1 V:a (r=+0.769, p=4.1e-35) and Axis 2 -l (r=+0.671, p=5.9e-24), holding strictly within Herbal_A, Stars, Herbal_B & Balneo"),
     (738, 742, "refutes", "740-Exp Milestone directed affix progression audit refutes Latin-like grammatical case/tense skew on same-line stem repeats (CurA z=+0.24 NULL, CurB O->E r=+0.237 p=0.44 NULL, Hoax6 exceeds MS408 at z=+5.96)"),
+    (741, 743, "derived_from", "Conjoint bifolio vs same-leaf R/V 2D coherence: folio 2D (V:a, -l) coordinate is leaf-specific (same-leaf R/V p=0.0384) and NOT a conjoint parchment-sheet artifact (p=0.754 NULL)"),
+    (740, 744, "derived_from", "Frequency-matched (5..50, len>=3) same-line repeating NoTop20 content stems are not preferentially diagram labels (33.3% vs 25.0%, OR=1.50, p=0.447 NULL)"),
+    (741, 745, "narrows", "745-Exp Milestone Herbal-A 2D vs 16D botanical visuals: 0/32 raw and 0/32 partial BH-FDR survivors across 85 Scribe-1 Herbal-A folios (min q=0.300; V:a q=0.627), keeping visual-text coupling localized to specific physical locks"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

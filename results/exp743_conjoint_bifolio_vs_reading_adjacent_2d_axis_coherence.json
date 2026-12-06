@@ -1,0 +1,25 @@
+{
+  "experiment": "Exp743_Conjoint_Bifolio_vs_ReadingAdjacent_2D_Axis_Coherence",
+  "n_folios_with_2d": 196,
+  "n_pairs": {
+    "same_leaf_rv": 81,
+    "conjoint_bifolio": 224,
+    "same_quire_nonconjoint": 799
+  },
+  "same_leaf_rv_2d_mean": 1.062,
+  "conjoint_2d_mean": 1.228,
+  "nonconjoint_2d_mean": 1.223,
+  "rv_vs_nonconj_2d_p": 0.03844830971452589,
+  "conj_vs_nonconj_2d_p": 0.7540142959334537,
+  "conj_vs_nonconj_va_p": 0.2716848685785092,
+  "conj_vs_nonconj_l_p": 0.940996881161105,
+  "summary": {
+    "conj_2d_mean": 1.228,
+    "nonconj_2d_mean": 1.223,
+    "conj_2d_p": 0.7540142959334537,
+    "conj_va_p": 0.2716848685785092,
+    "conj_l_p": 0.940996881161105,
+    "rv_2d_p": 0.03844830971452589
+  },
+  "historical_plaintext_words_claimed": 0
+}

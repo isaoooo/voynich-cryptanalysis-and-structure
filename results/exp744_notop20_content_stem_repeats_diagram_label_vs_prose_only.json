@@ -1,0 +1,103 @@
+{
+  "experiment": "Exp744_NoTop20_ContentStem_Repeats_DiagramLabel_vs_ProseOnly",
+  "n_univ_5_50": 136,
+  "repeating_ge1_in_diag": 8,
+  "repeating_ge1_n": 24,
+  "nonrep_in_diag": 28,
+  "nonrep_n": 112,
+  "or_ge1_vs_nonrep": 1.5,
+  "p_ge1_vs_nonrep": 0.447120240935461,
+  "or_ge2_vs_nonrep": 1.8,
+  "p_ge2_vs_nonrep": 0.4242115835298419,
+  "top8_curB_notop20": [
+    {
+      "stem": "pch",
+      "repeats": 30,
+      "in_diagram": true
+    },
+    {
+      "stem": "lke",
+      "repeats": 14,
+      "in_diagram": true
+    },
+    {
+      "stem": "air",
+      "repeats": 10,
+      "in_diagram": true
+    },
+    {
+      "stem": "lsh",
+      "repeats": 6,
+      "in_diagram": false
+    },
+    {
+      "stem": "eck",
+      "repeats": 4,
+      "in_diagram": false
+    },
+    {
+      "stem": "lkch",
+      "repeats": 4,
+      "in_diagram": false
+    },
+    {
+      "stem": "lche",
+      "repeats": 4,
+      "in_diagram": true
+    },
+    {
+      "stem": "eed",
+      "repeats": 4,
+      "in_diagram": true
+    }
+  ],
+  "top8_curA_notop20": [
+    {
+      "stem": "cth",
+      "repeats": 9,
+      "in_diagram": true
+    },
+    {
+      "stem": "pch",
+      "repeats": 4,
+      "in_diagram": true
+    },
+    {
+      "stem": "ckh",
+      "repeats": 4,
+      "in_diagram": true
+    },
+    {
+      "stem": "air",
+      "repeats": 3,
+      "in_diagram": true
+    },
+    {
+      "stem": "eos",
+      "repeats": 2,
+      "in_diagram": true
+    },
+    {
+      "stem": "eod",
+      "repeats": 1,
+      "in_diagram": true
+    },
+    {
+      "stem": "kch",
+      "repeats": 1,
+      "in_diagram": true
+    },
+    {
+      "stem": "fch",
+      "repeats": 1,
+      "in_diagram": false
+    }
+  ],
+  "summary": {
+    "or_ge1": 1.5,
+    "p_ge1": 0.447120240935461,
+    "or_ge2": 1.8,
+    "p_ge2": 0.4242115835298419
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 234 (745-Experiment Milestone): Conjoint Bifolio 2D Null (Exp743), Repeating Content Stems vs Labels (Exp744) &amp; Herbal-A 2D vs 16D Visuals Null (Exp745)">
+  <title>Figure 234 (745-Experiment Milestone): Conjoint Bifolio 2D Null (Exp743), Repeating Content Stems vs Labels (Exp744) &amp; Herbal-A 2D vs 16D Visuals Null (Exp745)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 234 (745-Exp Milestone) — Conjoint 2D Null (Exp743), Repeat vs Labels (Exp744) &amp; Herbal-A 2D Visuals (Exp745)</text>
+  <text x="28" y="53" class="note">Folio 2D coordinate is leaf-specific (R/V p=0.038 vs conjoint p=0.75 NULL); content repeat != diagram labels (p=0.45); Herbal-A 2D vs 16D visuals is 0/32 BH-FDR NULL.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp743: Folio 2D (V:a, -l) Distance — Leaf vs Conjoint Sheet</text>
+  <text x="144.0" y="124" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Same-Leaf R/V</text>
+  <rect x="152.0" y="115" width="90.3" height="10" rx="2" fill="#059669"/>
+  <text x="247.3" y="124" class="val" style="font-size:6.9px">d2D=1.062 (n=81, p=0.0384*)</text>
+  <text x="144.0" y="158" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Conjoint Bifolio</text>
+  <rect x="152.0" y="149" width="104.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="261.4" y="158" class="val" style="font-size:6.9px">d2D=1.228 (n=224, p=0.754 NULL)</text>
+  <text x="144.0" y="192" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Same-Q NonConj</text>
+  <rect x="152.0" y="183" width="104.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="261.0" y="192" class="val" style="font-size:6.9px">d2D=1.223 (n=799, baseline)</text>
+  <text x="40" y="246" class="axis" style="font-size:7.1px;fill:#059669">Folio 2D coordinate is leaf-specific (NOT a parchment-sheet / bifolio sitting artifact).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp744: NoTop20 Repeating Stems in Diagram Labels (NULL)</text>
+  <text x="140.0" y="338" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Repeating &gt;=1</text>
+  <rect x="148.0" y="329" width="83.3" height="10" rx="2" fill="#d97706"/>
+  <text x="236.3" y="338" class="val" style="font-size:6.9px">33.3% (8/24) | OR=1.50, p=0.45 NULL</text>
+  <text x="140.0" y="374" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Non-Repeating</text>
+  <rect x="148.0" y="365" width="62.5" height="10" rx="2" fill="#94a3b8"/>
+  <text x="215.5" y="374" class="val" style="font-size:6.9px">25.0% (28/112) freq-matched 5..50</text>
+  <text x="40" y="424" class="axis" style="font-size:7.1px;fill:#334155">Top CurB NoTop20 repeaters: pch, lke, air, lsh (general prose + label stems).</text>
+  <text x="40" y="446" class="axis" style="font-size:7.1px;fill:#dc2626">Same-line content repeat is NOT preferentially driven by diagram labels (p=0.45).</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp745 (745-Exp): Herbal-A 2D vs 16D Visuals (0/32 FDR)</text>
+  <text x="632.0" y="128" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">A2_L: total_illustration</text>
+  <rect x="640.0" y="118" width="83.5" height="11" rx="2" fill="#d97706"/>
+  <text x="728.5" y="128" class="val" style="font-size:6.7px">r=-0.261 (p=0.016, q=0.30)</text>
+  <text x="632.0" y="168" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">A2_L: mid_foliage_paint_</text>
+  <rect x="640.0" y="158" width="81.2" height="11" rx="2" fill="#d97706"/>
+  <text x="726.2" y="168" class="val" style="font-size:6.7px">r=-0.254 (p=0.019, q=0.30)</text>
+  <text x="632.0" y="208" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">A2_L: green_foliage_pct</text>
+  <rect x="640.0" y="198" width="76.3" height="11" rx="2" fill="#d97706"/>
+  <text x="721.3" y="208" class="val" style="font-size:6.7px">r=-0.238 (p=0.028, q=0.30)</text>
+  <text x="632.0" y="248" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">A1_Va: blue_pigment_pct</text>
+  <rect x="640.0" y="238" width="61.4" height="11" rx="2" fill="#94a3b8"/>
+  <text x="706.4" y="248" class="val" style="font-size:6.7px">r=+0.192 (p=0.078, q=0.63)</text>
+  <text x="632.0" y="288" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">A2_L: pigment_hue_entrop</text>
+  <rect x="640.0" y="278" width="57.0" height="11" rx="2" fill="#94a3b8"/>
+  <text x="702.0" y="288" class="val" style="font-size:6.7px">r=+0.178 (p=0.103, q=0.66)</text>
+  <line x1="480" y1="332" x2="882" y2="332" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="356" class="subtitle" style="font-size:9px">745-Experiment Milestone Honest Null Verdict:</text>
+  <text x="482" y="380" class="axis" style="font-size:7.1px;fill:#dc2626">• 0/32 raw and 0/32 partial BH-FDR survivors across 85 Scribe-1 Herbal-A folios.</text>
+  <text x="482" y="400" class="axis" style="font-size:7.1px;fill:#1e293b">• Axis 1 (V:a, Zodiac Solstice OR=12.4) shows ZERO link to Herbal visuals (q=0.63).</text>
+  <text x="482" y="420" class="axis" style="font-size:7.1px;fill:#1e293b">• Axis 2 (-l) shows only weak nominal green/area trend (q=0.30, echoes Exp446 w0).</text>
+  <text x="482" y="446" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 745 experiments.</text>
+  <text x="28" y="498" class="note">v15.114.0 (745-Exp Milestone, Exp743-745): Folio 2D is leaf-specific (conjoint NULL); repeat != labels (p=0.45); Herbal-A 2D vs 16D visuals 0/32 BH-FDR NULL.</text>
+</svg>

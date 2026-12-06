@@ -1,0 +1,69 @@
+{
+  "experiment": "Exp745_745Exp_Milestone_HerbalA_Folio_2D_Coordinate_vs_16D_Botanical_Visuals",
+  "milestone": "745-Experiment Milestone",
+  "n_scribe1_herbalA_folios": 85,
+  "n_tests": 32,
+  "n_bh_fdr_raw": 0,
+  "n_bh_fdr_partial": 0,
+  "top5_partial": [
+    {
+      "axis": "Axis2_L",
+      "feature": "total_illustration_pct",
+      "raw_r": -0.1854,
+      "raw_p": 0.08944044858286386,
+      "partial_r": -0.2609,
+      "partial_p": 0.015888904000077458,
+      "raw_bh_q": 0.5724,
+      "partial_bh_q": 0.2997
+    },
+    {
+      "axis": "Axis2_L",
+      "feature": "mid_foliage_paint_pct",
+      "raw_r": -0.2342,
+      "raw_p": 0.03096714227694338,
+      "partial_r": -0.2539,
+      "partial_p": 0.019040644524016787,
+      "raw_bh_q": 0.3303,
+      "partial_bh_q": 0.2997
+    },
+    {
+      "axis": "Axis2_L",
+      "feature": "green_foliage_pct",
+      "raw_r": -0.2621,
+      "raw_p": 0.015365223500042813,
+      "partial_r": -0.2383,
+      "partial_p": 0.028099447324033962,
+      "raw_bh_q": 0.327,
+      "partial_bh_q": 0.2997
+    },
+    {
+      "axis": "Axis1_Va",
+      "feature": "blue_pigment_pct",
+      "raw_r": 0.2006,
+      "raw_p": 0.06558931118149082,
+      "partial_r": 0.192,
+      "partial_p": 0.07836648736372154,
+      "raw_bh_q": 0.5247,
+      "partial_bh_q": 0.6269
+    },
+    {
+      "axis": "Axis2_L",
+      "feature": "pigment_hue_entropy_bits",
+      "raw_r": 0.2511,
+      "raw_p": 0.02043572173837499,
+      "partial_r": 0.1782,
+      "partial_p": 0.10284136151674263,
+      "raw_bh_q": 0.327,
+      "partial_bh_q": 0.6582
+    }
+  ],
+  "summary": {
+    "n_folios": 85,
+    "n_fdr_raw": 0,
+    "n_fdr_partial": 0,
+    "min_partial_p": 0.015888904000077458,
+    "min_partial_q": 0.2997,
+    "top_pair": "Axis2_L:total_illustration_pct"
+  },
+  "historical_plaintext_words_claimed": 0
+}

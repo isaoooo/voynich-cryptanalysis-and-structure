@@ -691,6 +691,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r740 = load("exp740_nontop10_content_stem_sameline_exact_repetition_test.json")
     r741 = load("exp741_folio_level_odd_even_line_reliability_of_2x2_axes.json")
     r742 = load("exp742_740exp_milestone_directed_paradigm_progression_on_sameline_repeats.json")
+    r743 = load("exp743_conjoint_bifolio_vs_reading_adjacent_2d_axis_coherence.json")
+    r744 = load("exp744_notop20_content_stem_repeats_diagram_label_vs_prose_only.json")
+    r745 = load("exp745_745exp_milestone_herbalA_folio_2d_coordinate_vs_16d_botanical_visuals.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2004,6 +2007,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp741_codex_folio_axis1_va_spearman", "positive_claim", float(r741["summary"]["codex_axis1_p"])),
         ("exp741_codex_folio_axis2_l_spearman", "positive_claim", float(r741["summary"]["codex_axis2_p"])),
         ("exp742_curB_sameline_affix_oe_skew_null", "null_control", float(r742["summary"]["curB_oe_skew_p"])),
+        ("exp743_same_leaf_rv_2d_coherence_mw", "positive_claim", float(r743["summary"]["rv_2d_p"])),
+        ("exp743_conjoint_bifolio_2d_null", "null_control", float(r743["summary"]["conj_2d_p"])),
+        ("exp744_repeating_notop20_diagram_null", "null_control", float(r744["summary"]["p_ge1"])),
+        ("exp745_herbalA_2d_vs_16d_visual_null", "null_control", float(r745["summary"]["min_partial_q"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
