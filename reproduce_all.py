@@ -695,6 +695,9 @@ from exp676_balneo_two_folio_modes_labels_layout_and_lofo import run_exp676
 from exp677_line1_qo_suppression_non_m_control_and_replacement import run_exp677
 from exp678_balneo_lofo_feature_ablation_and_label_echo import run_exp678
 from exp679_full_ms_scan_line0_w1end_pf_header_density import run_exp679
+from exp680_680exp_milestone_line1_o_surge_curA_scope_and_lexicon import run_exp680
+from exp681_line1_o_surge_line0_pf_loop_confound_control import run_exp681
+from exp682_external_benchmark_3stage_paragraph_opening import run_exp682
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -704,7 +707,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.92.0 — 679 Experiments, 212 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.93.0 — 680-Exp Milestone: 682 Experiments, 213 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1401,6 +1404,9 @@ def main():
     r677 = run_exp677()
     r678 = run_exp678()
     r679 = run_exp679()
+    r680 = run_exp680()
+    r681 = run_exp681()
+    r682 = run_exp682()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2285,6 +2291,9 @@ def main():
             "exp677_non_m_line1_o_surge_or": r677["line1_replacement_onsets"]["by_onset"]["o"]["l1_vs_l2p_or"],
             "exp678_balneo_only2_edy_ar_auroc": r678["ablation_lofo"]["Only_2_edy_ar"]["auroc"],
             "exp679_f86v6_codex_rank": r679["f86v6_rank"],
+            "exp680_curB_line1_w0_o_or": r680["w0_o_surge"]["Dial_B"]["or"],
+            "exp681_curB_line1_o_nonpf_or": r681["results"]["Currier_B"]["o_after_nonpf"]["vs_l2_or"],
+            "exp682_L1_jsd_ratio_vs_ext": r682["summary"]["L1_ratio_vs_max_ext"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

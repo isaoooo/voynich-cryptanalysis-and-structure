@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 679,
-  "n_edges": 990,
+  "n_nodes": 682,
+  "n_edges": 995,
   "status_counts": {
     "refuted": 40,
-    "supported": 546,
+    "supported": 549,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 809,
+    "derived_from": 813,
     "refutes": 15,
-    "synthesizes": 133,
+    "synthesizes": 134,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -15204,6 +15204,11 @@
           "exp_id": "Exp464",
           "exp_num": 464,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp681",
+          "exp_num": 681,
+          "relation": "derived_from"
         }
       ]
     },
@@ -22842,7 +22847,23 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp680",
+          "exp_num": 680,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp681",
+          "exp_num": 681,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp682",
+          "exp_num": 682,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp678",
@@ -22886,6 +22907,92 @@
           "exp_id": "Exp675",
           "exp_num": 675,
           "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp680",
+      "exp_num": 680,
+      "title": "Exp680 (680-Exp Milestone): Line-1 Post-Header o- Surge — Currier-A Replication, W_0-Only Scope & Sub-Classes",
+      "headline": "Exp680 (680-Experiment Milestone・堅実1・W4): Anatomy of the `Line-1` `o-` Surge (`Exp677`) Currier-A Replication, `W_0`-Only vs Interior (`W_1..end`) Scope & Exact `o-` Sub-Classes",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 213",
+      "script": "src/exp680_680exp_milestone_line1_o_surge_curA_scope_and_lexicon.py",
+      "parents": [
+        {
+          "exp_id": "Exp677",
+          "exp_num": 677,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp682",
+          "exp_num": 682,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp681",
+      "exp_num": 681,
+      "title": "Exp681: Confound Control — Is Line-1 W_0 o- Surge Driven by Line-0 W_0 p/f Loop?",
+      "headline": "Exp681 (堅実2・W4): Confound Control — Is `Line 1`'s `W_0 o-` Surge Driven by the Left-Margin Vertical Prefix Loop (`Line-0 W_0 p/f -> Line-1 W_0 o-`), OR Is It Independent of `Line-0 W_0`?",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 213",
+      "script": "src/exp681_line1_o_surge_line0_pf_loop_confound_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp458",
+          "exp_num": 458,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp677",
+          "exp_num": 677,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp682",
+      "exp_num": 682,
+      "title": "Exp682 (勝負手): External Cross-Linguistic Benchmark of MS 408's 3-Stage Paragraph Opening (L0 != L1 != L2+)",
+      "headline": "Exp682 (勝負手・W3/W4): External Cross-Linguistic Benchmark of MS 408's 3-Stage Paragraph Opening (`Line 0` != `Line 1` != `Lines 2+` at `W_0`) vs Medieval Latin (*Apicius*, *Macer*, *Celsus*) &",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 213",
+      "script": "src/exp682_external_benchmark_3stage_paragraph_opening.py",
+      "parents": [
+        {
+          "exp_id": "Exp677",
+          "exp_num": 677,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp680",
+          "exp_num": 680,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -28923,6 +29030,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp458",
+      "target": "Exp681",
+      "source_num": 458,
+      "target_num": 681,
+      "relation": "derived_from",
+      "note": "Cited in Exp681 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp459",
       "target": "Exp461",
       "source_num": 459,
@@ -31800,6 +31916,42 @@
       "target_num": 678,
       "relation": "derived_from",
       "note": "Balneo LOFO ablation shows just 2 features (-edy d=+1.89 p=0.0017 & -ar d=-0.83) achieve 16/20=80.0% (AUROC=0.800, p=0.013), while diagram @L labels stay 100% invariant across the two prose modes (0/5 significant, p=0.22..0.84)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp677",
+      "target": "Exp680",
+      "source_num": 677,
+      "target_num": 680,
+      "relation": "derived_from",
+      "note": "680-Experiment Milestone: Line-1 o- surge is strictly W_0-only (CurB OR=3.63 p=3.4e-15 across H_B/B/S, Odd & Even replicated; Pharma OR=3.13 p=0.038; interior W_1..end NULL p=0.67/0.26; 0/6 o- subclass shift)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp677",
+      "target": "Exp681",
+      "source_num": 677,
+      "target_num": 681,
+      "relation": "derived_from",
+      "note": "Line-0 W_0 p/f vertical loop confound refuted: Line-1 W_0 o- surges 4.08x (p=2.9e-10) even after non-p/f Line 0 (p/f==non-p/f p=0.50 NULL), and Line-1 W_0 qo- suppression holds across BOTH Currier B AND Currier A (OR=0.16, p=7.9e-6)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp677",
+      "target": "Exp682",
+      "source_num": 677,
+      "target_num": 682,
+      "relation": "derived_from",
+      "note": "Cited in Exp682 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp680",
+      "target": "Exp682",
+      "source_num": 680,
+      "target_num": 682,
+      "relation": "synthesizes",
+      "note": "External cross-linguistic benchmark of MS 408's 3-stage paragraph opening (L0 != L1 != L2+ at W_0): MS 408 beats Celsus & Old Italian by 103.2x on Stage-1 L0 JSD and 15.8x on Stage-2 L1 JSD (CurB p=3.2e-21, CurA p=6.1e-11; Celsus p=0.99 NULL)",
       "evidence_source": "curated"
     }
   ]

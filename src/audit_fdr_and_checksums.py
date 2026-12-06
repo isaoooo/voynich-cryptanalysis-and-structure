@@ -628,6 +628,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r677 = load("exp677_line1_qo_suppression_non_m_control_and_replacement.json")
     r678 = load("exp678_balneo_lofo_feature_ablation_and_label_echo.json")
     r679 = load("exp679_full_ms_scan_line0_w1end_pf_header_density.json")
+    r680 = load("exp680_680exp_milestone_line1_o_surge_curA_scope_and_lexicon.json")
+    r681 = load("exp681_line1_o_surge_line0_pf_loop_confound_control.json")
+    r682 = load("exp682_external_benchmark_3stage_paragraph_opening.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1838,6 +1841,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp679_line0_w1end_pf_6section_chi2", "positive_claim", float(r679["section_breakdown"]["p"])),
         ("exp679_line0_w1end_pf_5scribe_chi2", "positive_claim", float(r679["scribe_breakdown"]["p"])),
         ("exp679_quire_boundary_pf_null_check", "null_result", float(r679["codicological_controls"]["quire_boundary_p"])),
+        ("exp680_curB_line1_w0_o_surge_fisher", "positive_claim", float(r680["w0_o_surge"]["Dial_B"]["p"])),
+        ("exp680_pharma_line1_w0_o_surge_fisher", "positive_claim", float(r680["w0_o_surge"]["P"]["p"])),
+        ("exp680_curB_line1_interior_w1end_o_null_check", "null_result", float(r680["interior_w1end_control"]["Dial_B"]["p"])),
+        ("exp681_curB_line1_o_after_nonpf_fisher", "positive_claim", float(r681["results"]["Currier_B"]["o_after_nonpf"]["vs_l2_p"])),
+        ("exp681_curA_line1_qo_suppression_after_nonpf_fisher", "positive_claim", float(r681["results"]["Currier_A"]["qo_after_nonpf"]["vs_l2_p"])),
+        ("exp681_pooled_l0_pf_vs_nonpf_on_line1_o_null_check", "null_result", float(r681["results"]["Pooled_AB"]["o_pf_vs_nonpf"]["p"])),
+        ("exp682_curB_L1_vs_L2p_w0_chi2", "positive_claim", float(r682["corpora"][0]["L1_vs_L2p_p"])),
+        ("exp682_curA_L1_vs_L2p_w0_chi2", "positive_claim", float(r682["corpora"][1]["L1_vs_L2p_p"])),
+        ("exp682_celsus_L1_vs_L2p_w0_null_check", "null_result", float(r682["corpora"][3]["L1_vs_L2p_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

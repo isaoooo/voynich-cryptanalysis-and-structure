@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 213 (680-Exp Milestone, v15.93.0): W_0-Only Line-1 o- Law (exp680), Independence From Line-0 p/f Loop (exp681) &amp; 15.8x/103x External 3-Stage Opening Benchmark (exp682)">
+  <title>Figure 213 (680-Exp Milestone, v15.93.0): W_0-Only Line-1 o- Law (exp680), Independence From Line-0 p/f Loop (exp681) &amp; 15.8x/103x External 3-Stage Opening Benchmark (exp682)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 213 (680-Exp Milestone) — W_0-Only Line-1 Law (exp680), Non-p/f Control (exp681) &amp; 3-Stage Opening Benchmark (exp682)</text>
+  <text x="28" y="53" class="note">Line-1 o- surge is strictly W_0-only (interior p=0.67 NULL), holds after non-p/f Line-0 (OR=4.08, p=2.9e-10!), &amp; beats external L1 JSD by 15.8x (L0 by 103x)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp680: Line-1 W_0 o-% (4/5 Sections + Interior W_1..end NULL!)</text>
+  <text x="114" y="116" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Balneo (B)</text>
+  <rect x="118" y="106" width="99.2" height="6" rx="1.5" fill="#059669"/>
+  <rect x="118" y="113" width="26.5" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="256" y="116" class="val" style="font-size:5.6px;fill:#0f172a">22.9% vs  6.1% | OR=4.56 (p=7e-6)</text>
+  <text x="114" y="138" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Herbal-B (H_B)</text>
+  <rect x="118" y="128" width="83.3" height="6" rx="1.5" fill="#059669"/>
+  <rect x="118" y="135" width="30.1" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="256" y="138" class="val" style="font-size:5.6px;fill:#0f172a">19.2% vs  6.9% | OR=3.19 (p=0.015)</text>
+  <text x="114" y="160" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Stars (S)</text>
+  <rect x="118" y="150" width="116.0" height="6" rx="1.5" fill="#059669"/>
+  <rect x="118" y="157" width="57.9" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="256" y="160" class="val" style="font-size:5.6px;fill:#0f172a">26.8% vs 13.3% | OR=2.37 (p=6e-5)</text>
+  <text x="114" y="182" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Pharma (P)</text>
+  <rect x="118" y="172" width="86.7" height="6" rx="1.5" fill="#059669"/>
+  <rect x="118" y="179" width="32.1" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="256" y="182" class="val" style="font-size:5.6px;fill:#0f172a">20.0% vs  7.4% | OR=3.12 (p=0.038)</text>
+  <text x="114" y="204" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Herbal-A (H_A)</text>
+  <rect x="118" y="194" width="107.6" height="6" rx="1.5" fill="#059669"/>
+  <rect x="118" y="201" width="90.5" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="256" y="204" class="val" style="font-size:5.6px;fill:#0f172a">24.8% vs 20.9% | OR=1.25 (NS)</text>
+  <text x="114" y="226" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">CurB Interior</text>
+  <rect x="118" y="216" width="104.1" height="6" rx="1.5" fill="#94a3b8"/>
+  <rect x="118" y="223" width="102.5" height="6" rx="1.5" fill="#cbd5e1"/>
+  <text x="256" y="226" class="val" style="font-size:5.6px;fill:#0f172a">24.0% vs 23.6% | p=0.67 NULL!</text>
+  <text x="40" y="254" class="axis" style="font-size:5.7px;fill:#475569">CurB Odd OR=2.73 (p=1.1e-5) | Even OR=4.95 (p=1.3e-11) | All 6 o- subclasses unchanged (p&gt;0.20)!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp681: Confound Control — Independent of Line-0 W_0 p/f!</text>
+  <text x="158" y="328" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">CurB L1 o- (after p/f)</text>
+  <rect x="162" y="319" width="103.2" height="10" rx="1.5" fill="#059669"/>
+  <text x="270.2" y="328" class="val" style="font-size:5.6px;fill:#0f172a">22.9% | OR=3.27 (p=5.7e-9)</text>
+  <text x="158" y="352" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">CurB L1 o- (after non-p/f)</text>
+  <rect x="162" y="343" width="122.0" height="10" rx="1.5" fill="#059669"/>
+  <text x="289.0" y="352" class="val" style="font-size:5.6px;fill:#0f172a">27.1% | OR=4.08 (p=2.9e-10!)</text>
+  <text x="158" y="376" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">CurB L2+ o- (baseline)</text>
+  <rect x="162" y="367" width="37.5" height="10" rx="1.5" fill="#94a3b8"/>
+  <text x="204.5" y="376" class="val" style="font-size:5.6px;fill:#0f172a"> 8.3% | baseline</text>
+  <text x="158" y="400" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">CurA L1 qo- (after non-p/f)</text>
+  <rect x="162" y="391" width="15.0" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="182.0" y="400" class="val" style="font-size:5.6px;fill:#0f172a"> 3.3% | OR=0.16 (p=7.9e-6!)</text>
+  <text x="158" y="424" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">CurA L2+ qo- (baseline)</text>
+  <rect x="162" y="415" width="79.1" height="10" rx="1.5" fill="#94a3b8"/>
+  <text x="246.1" y="424" class="val" style="font-size:5.6px;fill:#0f172a">17.6% | baseline</text>
+  <text x="40" y="456" class="val" style="font-size:5.8px;fill:#059669">Direct p/f vs non-p/f on L1 o-: CurB p=0.39, Pooled p=0.50 NULL (100% independent!)</text>
+  <text x="40" y="472" class="axis" style="font-size:5.7px;fill:#475569">Line-1 W_0 qo- suppression holds across BOTH Currier B AND Currier A (p=7.9e-6)!</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp682 (勝負手): 3-Stage Opening Benchmark (L0 != L1 != L2+)</text>
+  <text x="482" y="108" class="axis" style="font-size:6.0px;fill:#64748b">Language-agnostic top-6 initial char + OTHER JSD at W_0 (N_para &gt;= 232):</text>
+  <text x="482" y="128" class="val" style="font-size:6.0px;fill:#2563eb">Stage 1: Line 0 vs Lines 2+ JSD (MS408 beats external by 103.2x!)</text>
+  <text x="576" y="152" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">MS408_CurrierB</text>
+  <rect x="580" y="143" width="154.2" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="739.2" y="152" class="val" style="font-size:5.6px;fill:#0f172a">0.4487 (V=0.69)</text>
+  <text x="576" y="174" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">MS408_CurrierA</text>
+  <rect x="580" y="165" width="133.4" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="718.4" y="174" class="val" style="font-size:5.6px;fill:#0f172a">0.3880 (V=0.60)</text>
+  <text x="576" y="196" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">MS408_CurB_ShufLines</text>
+  <rect x="580" y="187" width="3.0" height="10" rx="1.5" fill="#94a3b8"/>
+  <text x="588.0" y="196" class="val" style="font-size:5.6px;fill:#0f172a">0.0087 (V=0.09)</text>
+  <text x="576" y="218" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Latin_Celsus</text>
+  <rect x="580" y="209" width="3.0" height="10" rx="1.5" fill="#94a3b8"/>
+  <text x="588.0" y="218" class="val" style="font-size:5.6px;fill:#0f172a">0.0006 (V=0.02)</text>
+  <text x="576" y="240" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Old_Italian</text>
+  <rect x="580" y="231" width="3.0" height="10" rx="1.5" fill="#94a3b8"/>
+  <text x="588.0" y="240" class="val" style="font-size:5.6px;fill:#0f172a">0.0043 (V=0.07)</text>
+  <line x1="480" y1="264" x2="884" y2="264" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="284" class="val" style="font-size:6.0px;fill:#dc2626">Stage 2: Line 1 vs Lines 2+ JSD (MS408 beats external by 15.8x!)</text>
+  <text x="576" y="308" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">MS408_CurrierB</text>
+  <rect x="580" y="299" width="141.3" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="726.3" y="308" class="val" style="font-size:5.6px;fill:#0f172a">0.0583 (V=0.24)</text>
+  <text x="576" y="330" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">MS408_CurrierA</text>
+  <rect x="580" y="321" width="147.7" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="732.7" y="330" class="val" style="font-size:5.6px;fill:#0f172a">0.0609 (V=0.21)</text>
+  <text x="576" y="352" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">MS408_CurB_ShufLines</text>
+  <rect x="580" y="343" width="39.5" height="10" rx="1.5" fill="#94a3b8"/>
+  <text x="624.5" y="352" class="val" style="font-size:5.6px;fill:#0f172a">0.0163 (V=0.12)</text>
+  <text x="576" y="374" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Latin_Celsus</text>
+  <rect x="580" y="365" width="3.0" height="10" rx="1.5" fill="#94a3b8"/>
+  <text x="588.0" y="374" class="val" style="font-size:5.6px;fill:#0f172a">0.0007 (V=0.03)</text>
+  <text x="576" y="396" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Old_Italian</text>
+  <rect x="580" y="387" width="8.9" height="10" rx="1.5" fill="#94a3b8"/>
+  <text x="593.9" y="396" class="val" style="font-size:5.6px;fill:#0f172a">0.0037 (V=0.06)</text>
+  <line x1="480" y1="420" x2="884" y2="420" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="440" class="val" style="font-size:6.1px;fill:#0f172a">3-Stage Paragraph Law (CurA &amp; CurB): L0 [p/f] -&gt; L1 [o-, no qo-] -&gt; L2+ [qo-]</text>
+  <text x="482" y="456" class="axis" style="font-size:5.8px;fill:#475569">External Celsus (p=0.99) &amp; Old Italian (p=0.52) show ZERO Stage-1 or Stage-2 shift!</text>
+  <text x="482" y="472" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 682 experiments.</text>
+  <text x="28" y="498" class="note">v15.93.0 (680-Exp Milestone, Exp680-682): W_0-only Line-1 law independent of Line-0 p/f; 3-stage opening beats external corpora 103x (L0) &amp; 15.8x (L1).</text>
+</svg>

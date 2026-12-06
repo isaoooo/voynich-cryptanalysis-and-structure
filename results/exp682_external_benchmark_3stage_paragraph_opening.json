@@ -1,0 +1,69 @@
+{
+  "experiment": "Exp682 (勝負手): External Cross-Linguistic Benchmark of MS 408's 3-Stage Paragraph Opening (L0 != L1 != L2+)",
+  "corpora": [
+    {
+      "corpus": "Voynich_CurrierB",
+      "n_paras_ge3L": 417,
+      "n_l2p_lines": 1507,
+      "L0_vs_L2p_jsd": 0.44872,
+      "L0_vs_L2p_v": 0.6905,
+      "L0_vs_L2p_p": 7.119e-195,
+      "L1_vs_L2p_jsd": 0.05825,
+      "L1_vs_L2p_v": 0.2381,
+      "L1_vs_L2p_p": 3.211e-21
+    },
+    {
+      "corpus": "Voynich_CurrierA",
+      "n_paras_ge3L": 232,
+      "n_l2p_lines": 1089,
+      "L0_vs_L2p_jsd": 0.38797,
+      "L0_vs_L2p_v": 0.5954,
+      "L0_vs_L2p_p": 5.819e-98,
+      "L1_vs_L2p_jsd": 0.06089,
+      "L1_vs_L2p_v": 0.212,
+      "L1_vs_L2p_p": 6.112e-11
+    },
+    {
+      "corpus": "Voynich_CurB_ShufLines",
+      "n_paras_ge3L": 417,
+      "n_l2p_lines": 1507,
+      "L0_vs_L2p_jsd": 0.00869,
+      "L0_vs_L2p_v": 0.0924,
+      "L0_vs_L2p_p": 0.01167,
+      "L1_vs_L2p_jsd": 0.01626,
+      "L1_vs_L2p_v": 0.123,
+      "L1_vs_L2p_p": 5.79e-05
+    },
+    {
+      "corpus": "Latin_Celsus_Wrapped",
+      "n_paras_ge3L": 350,
+      "n_l2p_lines": 1050,
+      "L0_vs_L2p_jsd": 0.00055,
+      "L0_vs_L2p_v": 0.0241,
+      "L0_vs_L2p_p": 0.9918,
+      "L1_vs_L2p_jsd": 0.00068,
+      "L1_vs_L2p_v": 0.0263,
+      "L1_vs_L2p_p": 0.9867
+    },
+    {
+      "corpus": "Old_Italian_Wrapped",
+      "n_paras_ge3L": 350,
+      "n_l2p_lines": 1050,
+      "L0_vs_L2p_jsd": 0.00435,
+      "L0_vs_L2p_v": 0.0665,
+      "L0_vs_L2p_p": 0.4013,
+      "L1_vs_L2p_jsd": 0.00368,
+      "L1_vs_L2p_v": 0.0607,
+      "L1_vs_L2p_p": 0.5228
+    }
+  ],
+  "summary": {
+    "ms408_curB_L0_jsd": 0.44872,
+    "max_ext_L0_jsd": 0.00435,
+    "L0_ratio_vs_max_ext": 103.15,
+    "ms408_curB_L1_jsd": 0.05825,
+    "max_ext_L1_jsd": 0.00368,
+    "L1_ratio_vs_max_ext": 15.83
+  },
+  "historical_plaintext_words_claimed": 0
+}

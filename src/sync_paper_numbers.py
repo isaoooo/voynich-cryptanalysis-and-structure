@@ -557,6 +557,9 @@ def sync_paper_numbers() -> Path:
     r677 = load("exp677_line1_qo_suppression_non_m_control_and_replacement.json")
     r678 = load("exp678_balneo_lofo_feature_ablation_and_label_echo.json")
     r679 = load("exp679_full_ms_scan_line0_w1end_pf_header_density.json")
+    r680 = load("exp680_680exp_milestone_line1_o_surge_curA_scope_and_lexicon.json")
+    r681 = load("exp681_line1_o_surge_line0_pf_loop_confound_control.json")
+    r682 = load("exp682_external_benchmark_3stage_paragraph_opening.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1281,6 +1284,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixSevenSevenLineOneOOr}}{{{r677['line1_replacement_onsets']['by_onset']['o']['l1_vs_l2p_or']:.2f}}}",
         f"\\newcommand{{\\ExpSixSevenEightOnlyTwoAuroc}}{{{r678['ablation_lofo']['Only_2_edy_ar']['auroc']:.4f}}}",
         f"\\newcommand{{\\ExpSixSevenNineRank}}{{{r679['f86v6_rank']}}}",
+        f"\\newcommand{{\\ExpSixEightZeroCurBLineOneOOr}}{{{r680['w0_o_surge']['Dial_B']['or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixEightOneNonPfOOr}}{{{r681['results']['Currier_B']['o_after_nonpf']['vs_l2_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixEightTwoLOneRatio}}{{{r682['summary']['L1_ratio_vs_max_ext']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -296,6 +296,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (674, 677, "derived_from", "Line-0 -m confound refuted (Line-0==Body -m, p=0.64 NULL); with 100% of prev -m removed, Line 1 exhibits a dedicated post-header onset grammar (chi2=99.2, p=3.7e-19): W_0 o- explodes 3.68x (24.9% vs 8.3%, p=1.7e-14) while W_0 qo- drops 0.28x (6.4% vs 19.8%, p=4.1e-10; Odd & Even replicated)"),
     (676, 678, "derived_from", "Balneo LOFO ablation shows just 2 features (-edy d=+1.89 p=0.0017 & -ar d=-0.83) achieve 16/20=80.0% (AUROC=0.800, p=0.013), while diagram @L labels stay 100% invariant across the two prose modes (0/5 significant, p=0.22..0.84)"),
     (675, 679, "derived_from", "Full-MS 150-folio scan of Line-0 W_1..end p/f density ranks f86v6 #1/150 codex-wide (62.5%), with Q14 (30.9%) > H_B (23.0%) > H_A (18.9%) > P (17.2%) > S (16.3%) > B (14.4%) (chi2=46.9, p=6.0e-9) and Quire boundary (p=1.00) & Recto/Verso (p=0.21) NULL"),
+    (677, 680, "derived_from", "680-Experiment Milestone: Line-1 o- surge is strictly W_0-only (CurB OR=3.63 p=3.4e-15 across H_B/B/S, Odd & Even replicated; Pharma OR=3.13 p=0.038; interior W_1..end NULL p=0.67/0.26; 0/6 o- subclass shift)"),
+    (677, 681, "derived_from", "Line-0 W_0 p/f vertical loop confound refuted: Line-1 W_0 o- surges 4.08x (p=2.9e-10) even after non-p/f Line 0 (p/f==non-p/f p=0.50 NULL), and Line-1 W_0 qo- suppression holds across BOTH Currier B AND Currier A (OR=0.16, p=7.9e-6)"),
+    (680, 682, "synthesizes", "External cross-linguistic benchmark of MS 408's 3-stage paragraph opening (L0 != L1 != L2+ at W_0): MS 408 beats Celsus & Old Italian by 103.2x on Stage-1 L0 JSD and 15.8x on Stage-2 L1 JSD (CurB p=3.2e-21, CurA p=6.1e-11; Celsus p=0.99 NULL)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

@@ -1,0 +1,216 @@
+{
+  "experiment": "Exp681: Confound Control — Is Line-1 W_0 o- Surge Driven by Line-0 W_0 p/f Loop?",
+  "results": {
+    "Currier_B": {
+      "o_after_pf": {
+        "pct": 22.94,
+        "n": 218,
+        "vs_l2_or": 3.271,
+        "vs_l2_p": 5.654e-09
+      },
+      "o_after_nonpf": {
+        "pct": 27.1,
+        "n": 155,
+        "vs_l2_or": 4.085,
+        "vs_l2_p": 2.932e-10
+      },
+      "o_l2p": {
+        "pct": 8.34,
+        "n": 1175
+      },
+      "o_pf_vs_nonpf": {
+        "or": 0.801,
+        "p": 0.3942
+      },
+      "qo_after_pf": {
+        "pct": 4.13,
+        "n": 218,
+        "vs_l2_or": 0.179,
+        "vs_l2_p": 9.12e-10
+      },
+      "qo_after_nonpf": {
+        "pct": 9.68,
+        "n": 155,
+        "vs_l2_or": 0.445,
+        "vs_l2_p": 0.002657
+      },
+      "qo_l2p": {
+        "pct": 19.4,
+        "n": 1175
+      },
+      "qo_pf_vs_nonpf": {
+        "or": 0.402,
+        "p": 0.05181
+      }
+    },
+    "Currier_A": {
+      "o_after_pf": {
+        "pct": 23.33,
+        "n": 90,
+        "vs_l2_or": 1.281,
+        "vs_l2_p": 0.3326
+      },
+      "o_after_nonpf": {
+        "pct": 23.33,
+        "n": 120,
+        "vs_l2_or": 1.281,
+        "vs_l2_p": 0.2744
+      },
+      "o_l2p": {
+        "pct": 19.2,
+        "n": 922
+      },
+      "o_pf_vs_nonpf": {
+        "or": 1.0,
+        "p": 1.0
+      },
+      "qo_after_pf": {
+        "pct": 8.89,
+        "n": 90,
+        "vs_l2_or": 0.458,
+        "vs_l2_p": 0.03784
+      },
+      "qo_after_nonpf": {
+        "pct": 3.33,
+        "n": 120,
+        "vs_l2_or": 0.162,
+        "vs_l2_p": 7.934e-06
+      },
+      "qo_l2p": {
+        "pct": 17.57,
+        "n": 922
+      },
+      "qo_pf_vs_nonpf": {
+        "or": 2.829,
+        "p": 0.131
+      }
+    },
+    "Pooled_AB": {
+      "o_after_pf": {
+        "pct": 23.05,
+        "n": 308,
+        "vs_l2_or": 1.985,
+        "vs_l2_p": 1.164e-05
+      },
+      "o_after_nonpf": {
+        "pct": 25.45,
+        "n": 275,
+        "vs_l2_or": 2.262,
+        "vs_l2_p": 3.881e-07
+      },
+      "o_l2p": {
+        "pct": 13.11,
+        "n": 2097
+      },
+      "o_pf_vs_nonpf": {
+        "or": 0.877,
+        "p": 0.4998
+      },
+      "qo_after_pf": {
+        "pct": 5.52,
+        "n": 308,
+        "vs_l2_or": 0.256,
+        "vs_l2_p": 3.288e-10
+      },
+      "qo_after_nonpf": {
+        "pct": 6.91,
+        "n": 275,
+        "vs_l2_or": 0.325,
+        "vs_l2_p": 1.717e-07
+      },
+      "qo_l2p": {
+        "pct": 18.6,
+        "n": 2097
+      },
+      "qo_pf_vs_nonpf": {
+        "or": 0.787,
+        "p": 0.4964
+      }
+    },
+    "Pooled_Odd": {
+      "o_after_pf": {
+        "pct": 19.75,
+        "n": 162,
+        "vs_l2_or": 1.513,
+        "vs_l2_p": 0.05744
+      },
+      "o_after_nonpf": {
+        "pct": 28.06,
+        "n": 139,
+        "vs_l2_or": 2.397,
+        "vs_l2_p": 5.876e-05
+      },
+      "o_l2p": {
+        "pct": 13.99,
+        "n": 1022
+      },
+      "o_pf_vs_nonpf": {
+        "or": 0.631,
+        "p": 0.1029
+      },
+      "qo_after_pf": {
+        "pct": 5.56,
+        "n": 162,
+        "vs_l2_or": 0.246,
+        "vs_l2_p": 3.429e-06
+      },
+      "qo_after_nonpf": {
+        "pct": 7.19,
+        "n": 139,
+        "vs_l2_or": 0.325,
+        "vs_l2_p": 0.0002187
+      },
+      "qo_l2p": {
+        "pct": 19.28,
+        "n": 1022
+      },
+      "qo_pf_vs_nonpf": {
+        "or": 0.759,
+        "p": 0.6378
+      }
+    },
+    "Pooled_Even": {
+      "o_after_pf": {
+        "pct": 26.71,
+        "n": 146,
+        "vs_l2_or": 2.604,
+        "vs_l2_p": 1.188e-05
+      },
+      "o_after_nonpf": {
+        "pct": 22.79,
+        "n": 136,
+        "vs_l2_or": 2.109,
+        "vs_l2_p": 0.001903
+      },
+      "o_l2p": {
+        "pct": 12.28,
+        "n": 1075
+      },
+      "o_pf_vs_nonpf": {
+        "or": 1.235,
+        "p": 0.4916
+      },
+      "qo_after_pf": {
+        "pct": 5.48,
+        "n": 146,
+        "vs_l2_or": 0.265,
+        "vs_l2_p": 4.104e-05
+      },
+      "qo_after_nonpf": {
+        "pct": 6.62,
+        "n": 136,
+        "vs_l2_or": 0.324,
+        "vs_l2_p": 0.0003663
+      },
+      "qo_l2p": {
+        "pct": 17.95,
+        "n": 1075
+      },
+      "qo_pf_vs_nonpf": {
+        "or": 0.818,
+        "p": 0.804
+      }
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}
