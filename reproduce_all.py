@@ -665,6 +665,9 @@ from exp646_zeroshot_physical_classifier_projection_rosettes_and_cosmo import ru
 from exp647_rosettes_9discs_individual_4liquid_and_10suffix_physical_map import run_exp647
 from exp648_hand2_cosmo_vs_balneo_LR_flip_and_hand4_f70r_zodiac_bridge import run_exp648
 from exp649_lc_pharma_jars_container_grammar_and_lf_prose_contrast import run_exp649
+from exp650_650exp_milestone_unified_2d_10suffix_physical_and_prose_atlas import run_exp650
+from exp651_5scribes_by_7sections_orthogonal_variance_decomposition_4liquids import run_exp651
+from exp652_lc_pharma_jars_vs_special_nonprose_headers_p0_f66r_f57v import run_exp652
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -674,7 +677,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.82.0 — 649 Experiments, 202 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.83.0 — 652 Experiments, 203 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1341,6 +1344,9 @@ def main():
     r647 = run_exp647()
     r648 = run_exp648()
     r649 = run_exp649()
+    r650 = run_exp650()
+    r651 = run_exp651()
+    r652 = run_exp652()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2195,6 +2201,9 @@ def main():
             "exp647_fros_9disc_4liq_p": r647["global_heterogeneity"]["9disc_x_4liquid"]["p"],
             "exp648_hand2_q14_vs_balneo_R_or": r648["part_A_hand2_single_scribe"]["tests"]["Q14_All_vs_Balneo_Prose_R_over_L"]["or"],
             "exp649_lc_vs_lf_lofo_auroc": r649["lofo_container_vs_plant_classifier"]["lofo_auroc"],
+            "exp650_lofo_5sec_10suf_top1_pct": r650["lofo_unseen_folio_5section_classifier"]["top1_acc_pct"],
+            "exp651_unique_sec_given_scr_L_pct": r651["L_share_decomposition"]["unique_section_given_scribe_pct"],
+            "exp652_lc_vs_p0_starts_o_or": r652["direct_comparisons"]["Lc_vs_All_P0_w0"]["starts_o"]["or"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

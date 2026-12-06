@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 203 (650-Exp Milestone, v15.83.0): Unified 15-Domain Atlas (exp650), 5x7 Orthogonal ANOVA (exp651) &amp; Lc Jars vs P0 Headers (exp652)">
+  <title>Figure 203 (650-Exp Milestone, v15.83.0): Unified 15-Domain Atlas (exp650), 5x7 Orthogonal ANOVA (exp651) &amp; Lc Jars vs P0 Headers (exp652)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 203 (650-Exp Milestone) — Unified 15-Domain Atlas (exp650), 5×7 Scribe/Section ANOVA (exp651) &amp; Lc vs Headers (exp652)</text>
+  <text x="28" y="53" class="note">10-suf LOFO 5-section=80.2% (Top-2 95.7%, O-&gt;E r=+0.947); Section dominates BOTH -l% (+29.5%, 3.1x Scribe) &amp; V:a% (Scribe|Section NULL p=0.25); Lc!=P0 (o- 21.4x)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp650: Unified 2D Liquid Map (V:a% vs -l%) + LOFO 80.2%</text>
+  <rect x="72" y="102" width="352" height="136" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="248" y="253" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#475569">V:a Share (-al/-ar % of Liquids)  [O-&gt;E 60-cell r=+0.947, p=3.4e-30]</text>
+  <text x="36" y="170" text-anchor="middle" transform="rotate(-90 36 170)" class="axis" style="font-size:6.2px;fill:#475569">-l Share (%)</text>
+  <circle cx="176.3" cy="198.0" r="4.0" fill="#d97706" stroke="#ffffff" stroke-width="0.8"/>
+  <text x="181.3" y="194.0" class="val" style="font-size:5.8px;fill:#d97706">Lf</text>
+  <circle cx="377.0" cy="187.8" r="4.0" fill="#7c3aed" stroke="#ffffff" stroke-width="0.8"/>
+  <text x="361.0" y="191.8" class="val" style="font-size:5.8px;fill:#7c3aed">Lz</text>
+  <circle cx="292.0" cy="171.1" r="4.0" fill="#0f766e" stroke="#ffffff" stroke-width="0.8"/>
+  <text x="297.0" y="175.1" class="val" style="font-size:5.8px;fill:#0f766e">Ln</text>
+  <circle cx="250.2" cy="120.7" r="4.0" fill="#059669" stroke="#ffffff" stroke-width="0.8"/>
+  <text x="255.2" y="124.7" class="val" style="font-size:5.8px;fill:#059669">Lt</text>
+  <circle cx="232.0" cy="214.1" r="4.0" fill="#2563eb" stroke="#ffffff" stroke-width="0.8"/>
+  <text x="237.0" y="218.1" class="val" style="font-size:5.8px;fill:#2563eb">Ls</text>
+  <rect x="281.7" y="212.3" width="6.4" height="6.4" fill="#9333ea" opacity="0.82"/>
+  <text x="289.9" y="219.5" class="val" style="font-size:5.8px;fill:#9333ea">fRos</text>
+  <rect x="301.3" y="179.6" width="6.4" height="6.4" fill="#6366f1" opacity="0.82"/>
+  <text x="309.5" y="178.8" class="val" style="font-size:5.8px;fill:#6366f1">ZodR</text>
+  <rect x="116.2" y="182.5" width="6.4" height="6.4" fill="#b45309" opacity="0.82"/>
+  <text x="124.4" y="189.7" class="val" style="font-size:5.8px;fill:#b45309">H_A</text>
+  <rect x="105.8" y="162.3" width="6.4" height="6.4" fill="#92400e" opacity="0.82"/>
+  <text x="114.0" y="162.5" class="val" style="font-size:5.8px;fill:#92400e">P</text>
+  <rect x="277.6" y="210.1" width="6.4" height="6.4" fill="#1d4ed8" opacity="0.82"/>
+  <text x="285.8" y="209.3" class="val" style="font-size:5.8px;fill:#1d4ed8">H_B</text>
+  <rect x="199.7" y="154.5" width="6.4" height="6.4" fill="#047857" opacity="0.82"/>
+  <text x="207.9" y="161.7" class="val" style="font-size:5.8px;fill:#047857">Baln</text>
+  <rect x="279.0" y="185.4" width="6.4" height="6.4" fill="#4f46e5" opacity="0.82"/>
+  <text x="287.2" y="192.6" class="val" style="font-size:5.8px;fill:#4f46e5">Q20</text>
+  <text x="40" y="264" class="axis" style="font-size:5.8px;fill:#334155">Circles=Labels, Squares=Prose/Rings. LOFO 10-suf 5-Section=80.2% (150/187, p=0.001, Top-2=95.7%).</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp651: 5 Scribes × 7 Sections Orthogonal ANOVA (n=208 fols)</text>
+  <text x="168" y="328" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">-l%: Unique Section|Scribe</text>
+  <rect x="172" y="318" width="49.2" height="12" rx="2" fill="#059669"/>
+  <text x="226.2" y="328" class="val" style="font-size:5.9px;fill:#0f172a">+29.5% (F=12.4, p=4.2e-13)</text>
+  <text x="168" y="355" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">-l%: Unique Scribe|Section</text>
+  <rect x="172" y="345" width="16.0" height="12" rx="2" fill="#2563eb"/>
+  <text x="193.0" y="355" class="val" style="font-size:5.9px;fill:#0f172a">+9.6% (3.1x smaller, p=2.6e-5)</text>
+  <text x="168" y="382" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">V:a%: Total Section R2</text>
+  <rect x="172" y="372" width="119.4" height="12" rx="2" fill="#7c3aed"/>
+  <text x="296.4" y="382" class="val" style="font-size:5.9px;fill:#0f172a">71.6% (Both=72.4%)</text>
+  <text x="168" y="409" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">V:a%: Unique Section|Scribe</text>
+  <rect x="172" y="399" width="14.4" height="12" rx="2" fill="#0f766e"/>
+  <text x="191.4" y="409" class="val" style="font-size:5.9px;fill:#0f172a">+8.7% (F=8.8, p=2.2e-9)</text>
+  <text x="168" y="436" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">V:a%: Unique Scribe|Section</text>
+  <rect x="172" y="426" width="4.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="181.0" y="436" class="val" style="font-size:5.9px;fill:#0f172a">+0.77% (NULL p=0.245!)</text>
+  <text x="40" y="472" class="axis" style="font-size:5.8px;fill:#475569">Herbal-B S2==S3 (p=0.20/0.56 NULL); within S3 Q20 vs H_B -l OR=1.71 (p=0.0026): Domain &gt;&gt; Scribe!</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp652 (勝負手): Lc Jars vs P0_w0 Headers, f66r &amp; f57v</text>
+  <text x="482" y="108" class="axis" style="font-size:6.1px;fill:#64748b">6D Morphological Distance to Lc_Pharma_Jars (lower = closer) &amp; Key Dissociations</text>
+  <text x="588" y="132" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">Lf_Pharma_Plants</text>
+  <rect x="593" y="123" width="75.8" height="11" rx="2" fill="#d97706"/>
+  <text x="673.8" y="132" class="val" style="font-size:5.8px;fill:#0f172a">d=3.14 (len=5.7, pf=10%)</text>
+  <text x="588" y="156" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">HerbalA_P0_w0</text>
+  <rect x="593" y="147" width="96.9" height="11" rx="2" fill="#7c3aed"/>
+  <text x="694.9" y="156" class="val" style="font-size:5.8px;fill:#0f172a">d=4.01 (len=6.1, pf=47%)</text>
+  <text x="588" y="180" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">All_P0_w0</text>
+  <rect x="593" y="171" width="99.5" height="11" rx="2" fill="#7c3aed"/>
+  <text x="697.5" y="180" class="val" style="font-size:5.8px;fill:#0f172a">d=4.12 (len=6.3, pf=53%)</text>
+  <text x="588" y="204" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">Q20_P0_w0</text>
+  <rect x="593" y="195" width="99.9" height="11" rx="2" fill="#7c3aed"/>
+  <text x="697.9" y="204" class="val" style="font-size:5.8px;fill:#0f172a">d=4.14 (len=6.5, pf=61%)</text>
+  <text x="588" y="228" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">Balneo_P0_w0</text>
+  <rect x="593" y="219" width="109.6" height="11" rx="2" fill="#7c3aed"/>
+  <text x="707.6" y="228" class="val" style="font-size:5.8px;fill:#0f172a">d=4.54 (len=6.2, pf=53%)</text>
+  <text x="588" y="252" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">Pharma_P0_w0</text>
+  <rect x="593" y="243" width="115.3" height="11" rx="2" fill="#7c3aed"/>
+  <text x="713.3" y="252" class="val" style="font-size:5.8px;fill:#0f172a">d=4.77 (len=6.2, pf=36%)</text>
+  <text x="588" y="276" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">HerbalA_Body</text>
+  <rect x="593" y="267" width="118.8" height="11" rx="2" fill="#64748b"/>
+  <text x="716.8" y="276" class="val" style="font-size:5.8px;fill:#0f172a">d=4.91 (len=4.7, pf=4%)</text>
+  <text x="588" y="300" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">f66r_Margin_Key</text>
+  <rect x="593" y="291" width="121.2" height="11" rx="2" fill="#64748b"/>
+  <text x="719.2" y="300" class="val" style="font-size:5.8px;fill:#0f172a">d=5.02 (len=2.5, pf=14%)</text>
+  <line x1="480" y1="322" x2="884" y2="322" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="344" class="val" style="font-size:7.0px;fill:#dc2626">Double Dissociation: Lc Jars != @P0_w0 Paragraph Headers!</text>
+  <text x="482" y="366" class="axis" style="font-size:6.2px;fill:#0f172a">• Starts with o-: Lc 52.8% vs All_P0 5.0% (OR=21.4x, p=2.7e-14!)</text>
+  <text x="482" y="384" class="axis" style="font-size:6.2px;fill:#0f172a">• p/f Gallows: Lc 13.9% vs All_P0 52.8% (OR=0.14, p=3.4e-6!)</text>
+  <text x="482" y="402" class="axis" style="font-size:6.2px;fill:#0f172a">• Same-Page Pharma_P0: o- 52.8% vs 2.3% (p=1.1e-7); absent 91.7% vs 50.0%</text>
+  <text x="482" y="422" class="val" style="font-size:6.3px;fill:#059669">• Yet 24/31 (77.4%) of Lc 4-char cores appear in Herbal-A prose!</text>
+  <text x="482" y="442" class="axis" style="font-size:5.9px;fill:#475569">Verdict: Lc = Currier-A stems wrapped in an o- + G:k + non-liquid container frame.</text>
+  <text x="482" y="460" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 652 experiments.</text>
+  <text x="28" y="498" class="note">v15.83.0 (650-Exp Milestone, Exp650-652): 10-suf LOFO 80.2% (O-&gt;E r=+0.947); Section dominates 4-liquids over Scribe; Lc Jars = o-+G:k container frame != P0 headers.</text>
+</svg>

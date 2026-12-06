@@ -18727,6 +18727,101 @@ def build_fig202_exp647_649(r647: dict, r648: dict, r649: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig203_exp650_652(r650: dict, r651: dict, r652: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 203 (650-Exp Milestone, v15.83.0): Unified 15-Domain Atlas (exp650), 5x7 Orthogonal ANOVA (exp651) & Lc Jars vs P0 Headers (exp652)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 203 (650-Exp Milestone) — Unified 15-Domain Atlas (exp650), 5×7 Scribe/Section ANOVA (exp651) &amp; Lc vs Headers (exp652)</text>')
+    lines.append('  <text x="28" y="53" class="note">10-suf LOFO 5-section=80.2% (Top-2 95.7%, O-&gt;E r=+0.947); Section dominates BOTH -l% (+29.5%, 3.1x Scribe) &amp; V:a% (Scribe|Section NULL p=0.25); Lc!=P0 (o- 21.4x)!</text>')
+
+    # Panel A (Top-Left): Exp650 Unified 2D Scatter (Va% vs -l%) of 14 Key Manuscript Domains
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp650: Unified 2D Liquid Map (V:a% vs -l%) + LOFO 80.2%</text>')
+    # Plot box: x in [72..424] (Va 10..95%), y in [238..106] (L 25..92%)
+    lines.append('  <rect x="72" y="102" width="352" height="136" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>')
+    lines.append('  <text x="248" y="253" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#475569">V:a Share (-al/-ar % of Liquids)  [O-&gt;E 60-cell r=+0.947, p=3.4e-30]</text>')
+    lines.append('  <text x="36" y="170" text-anchor="middle" transform="rotate(-90 36 170)" class="axis" style="font-size:6.2px;fill:#475569">-l Share (%)</text>')
+    plot_doms = [
+        ("Lbl_Lf", "Lf", "#d97706", 5, -4),
+        ("Lbl_Lz", "Lz", "#7c3aed", -16, 4),
+        ("Lbl_Ln", "Ln", "#0f766e", 5, 4),
+        ("Lbl_Lt", "Lt", "#059669", 5, 4),
+        ("Lbl_Ls", "Ls", "#2563eb", 5, 4),
+        ("Diag_fRos", "fRos", "#9333ea", 5, 4),
+        ("Rings_Zodiac", "ZodR", "#6366f1", 5, -4),
+        ("Prose_H_A", "H_A", "#b45309", 5, 4),
+        ("Prose_P", "P", "#92400e", 5, -3),
+        ("Prose_H_B", "H_B", "#1d4ed8", 5, -4),
+        ("Prose_B", "Baln", "#047857", 5, 4),
+        ("Prose_S", "Q20", "#4f46e5", 5, 4),
+    ]
+    for dkey, short, col, dx, dy in plot_doms:
+        info = r650["domains"][dkey]
+        px = 72.0 + ((info["Va_pct"] - 10.0) / 85.0) * 340.0
+        py = 238.0 - ((info["L_pct"] - 25.0) / 68.0) * 130.0
+        px = max(78.0, min(414.0, px))
+        py = max(108.0, min(232.0, py))
+        is_lbl = dkey.startswith("Lbl_")
+        if is_lbl:
+            lines.append(f'  <circle cx="{px:.1f}" cy="{py:.1f}" r="4.0" fill="{col}" stroke="#ffffff" stroke-width="0.8"/>')
+        else:
+            lines.append(f'  <rect x="{px - 3.2:.1f}" y="{py - 3.2:.1f}" width="6.4" height="6.4" fill="{col}" opacity="0.82"/>')
+        lines.append(f'  <text x="{px + dx:.1f}" y="{py + dy:.1f}" class="val" style="font-size:5.8px;fill:{col}">{short}</text>')
+    lines.append('  <text x="40" y="264" class="axis" style="font-size:5.8px;fill:#334155">Circles=Labels, Squares=Prose/Rings. LOFO 10-suf 5-Section=80.2% (150/187, p=0.001, Top-2=95.7%).</text>')
+
+    # Panel B (Bottom-Left): Exp651 5 Scribes x 7 Sections Orthogonal Variance Decomposition
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp651: 5 Scribes × 7 Sections Orthogonal ANOVA (n=208 fols)</text>')
+    dL = r651["L_share_decomposition"]
+    dV = r651["Va_share_decomposition"]
+    bars_b = [
+        ("-l%: Unique Section|Scribe", dL["unique_section_given_scribe_pct"], "#059669", f"+{dL['unique_section_given_scribe_pct']:.1f}% (F=12.4, p=4.2e-13)"),
+        ("-l%: Unique Scribe|Section", dL["unique_scribe_given_section_pct"], "#2563eb", f"+{dL['unique_scribe_given_section_pct']:.1f}% (3.1x smaller, p=2.6e-5)"),
+        ("V:a%: Total Section R2", dV["r2_section_pct"], "#7c3aed", f"{dV['r2_section_pct']:.1f}% (Both={dV['r2_both_pct']:.1f}%)"),
+        ("V:a%: Unique Section|Scribe", dV["unique_section_given_scribe_pct"], "#0f766e", f"+{dV['unique_section_given_scribe_pct']:.1f}% (F=8.8, p=2.2e-9)"),
+        ("V:a%: Unique Scribe|Section", dV["unique_scribe_given_section_pct"], "#dc2626", f"+{dV['unique_scribe_given_section_pct']:.2f}% (NULL p=0.245!)"),
+    ]
+    for i, (lbl, val, col, note) in enumerate(bars_b):
+        yc = 324 + i * 27
+        bw = max(4.0, (val / 75.0) * 125.0)
+        lines.append(f'  <text x="168" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="172" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{177 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.9px;fill:#0f172a">{note}</text>')
+    lines.append('  <text x="40" y="472" class="axis" style="font-size:5.8px;fill:#475569">Herbal-B S2==S3 (p=0.20/0.56 NULL); within S3 Q20 vs H_B -l OR=1.71 (p=0.0026): Domain &gt;&gt; Scribe!</text>')
+
+    # Panel C (Right): Exp652 Lc Pharma Jars vs P0_w0 Headers, f66r & f57v
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp652 (勝負手): Lc Jars vs P0_w0 Headers, f66r &amp; f57v</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:6.1px;fill:#64748b">6D Morphological Distance to Lc_Pharma_Jars (lower = closer) &amp; Key Dissociations</text>')
+    for i, row in enumerate(r652["ranked_6d_proximity_to_Lc"][:8]):
+        yc = 128 + i * 24
+        reg = row["register"]
+        d6 = row["dist_6d_to_Lc"]
+        pr = r652["register_profiles"][reg]
+        bw = max(6.0, (d6 / 6.0) * 145.0)
+        col = "#d97706" if "Lf" in reg else ("#7c3aed" if "P0" in reg else "#64748b")
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">{reg[:16]}</text>')
+        lines.append(f'  <rect x="593" y="{yc - 5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{598 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px;fill:#0f172a">d={d6:.2f} (len={pr["mean_len"]:.1f}, pf={pr["pf_gallows_pct"]:.0f}%)</text>')
+    lines.append('  <line x1="480" y1="322" x2="884" y2="322" stroke="#cbd5e1" stroke-width="1"/>')
+    c_all = r652["direct_comparisons"]["Lc_vs_All_P0_w0"]
+    c_ph = r652["direct_comparisons"]["Lc_vs_Pharma_P0_w0"]
+    c4 = r652["core4_overlap"]
+    lines.append('  <text x="482" y="344" class="val" style="font-size:7.0px;fill:#dc2626">Double Dissociation: Lc Jars != @P0_w0 Paragraph Headers!</text>')
+    lines.append(f'  <text x="482" y="366" class="axis" style="font-size:6.2px;fill:#0f172a">• Starts with o-: Lc {c_all["starts_o"]["pct1"]:.1f}% vs All_P0 {c_all["starts_o"]["pct2"]:.1f}% (OR={c_all["starts_o"]["or"]:.1f}x, p=2.7e-14!)</text>')
+    lines.append(f'  <text x="482" y="384" class="axis" style="font-size:6.2px;fill:#0f172a">• p/f Gallows: Lc {c_all["pf_gallows"]["pct1"]:.1f}% vs All_P0 {c_all["pf_gallows"]["pct2"]:.1f}% (OR={c_all["pf_gallows"]["or"]:.2f}, p=3.4e-6!)</text>')
+    lines.append(f'  <text x="482" y="402" class="axis" style="font-size:6.2px;fill:#0f172a">• Same-Page Pharma_P0: o- {c_ph["starts_o"]["pct1"]:.1f}% vs {c_ph["starts_o"]["pct2"]:.1f}% (p=1.1e-7); absent {c_ph["body_absent"]["pct1"]:.1f}% vs {c_ph["body_absent"]["pct2"]:.1f}%</text>')
+    lines.append(f'  <text x="482" y="422" class="val" style="font-size:6.3px;fill:#059669">• Yet {c4["overlap_HerbalA_Body"]}/{c4["n_Lc_core4"]} (77.4%) of Lc 4-char cores appear in Herbal-A prose!</text>')
+    lines.append('  <text x="482" y="442" class="axis" style="font-size:5.9px;fill:#475569">Verdict: Lc = Currier-A stems wrapped in an o- + G:k + non-liquid container frame.</text>')
+    lines.append('  <text x="482" y="460" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 652 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.83.0 (650-Exp Milestone, Exp650-652): 10-suf LOFO 80.2% (O-&gt;E r=+0.947); Section dominates 4-liquids over Scribe; Lc Jars = o-+G:k container frame != P0 headers.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19365,6 +19460,9 @@ def generate_figures() -> list[Path]:
     r647 = json.loads((RESULTS_DIR / "exp647_rosettes_9discs_individual_4liquid_and_10suffix_physical_map.json").read_text(encoding="utf-8"))
     r648 = json.loads((RESULTS_DIR / "exp648_hand2_cosmo_vs_balneo_LR_flip_and_hand4_f70r_zodiac_bridge.json").read_text(encoding="utf-8"))
     r649 = json.loads((RESULTS_DIR / "exp649_lc_pharma_jars_container_grammar_and_lf_prose_contrast.json").read_text(encoding="utf-8"))
+    r650 = json.loads((RESULTS_DIR / "exp650_650exp_milestone_unified_2d_10suffix_physical_and_prose_atlas.json").read_text(encoding="utf-8"))
+    r651 = json.loads((RESULTS_DIR / "exp651_5scribes_by_7sections_orthogonal_variance_decomposition_4liquids.json").read_text(encoding="utf-8"))
+    r652 = json.loads((RESULTS_DIR / "exp652_lc_pharma_jars_vs_special_nonprose_headers_p0_f66r_f57v.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -19569,6 +19667,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig200_exp641_643_200fig_grand_milestone_stemmed_4liquid_zodiac_and_15corpora.svg", build_fig200_exp641_643(r641, r642, r643)),
         (FIGURES_DIR / "fig201_exp644_646_ab_shared_stems_6x10_labels_and_zeroshot_rosettes_cosmo.svg", build_fig201_exp644_646(r644, r645, r646)),
         (FIGURES_DIR / "fig202_exp647_649_rosettes_9discs_cosmo_reversals_and_lc_jars.svg", build_fig202_exp647_649(r647, r648, r649)),
+        (FIGURES_DIR / "fig203_exp650_652_650exp_milestone_unified_atlas_5x7_anova_and_lc_headers.svg", build_fig203_exp650_652(r650, r651, r652)),
     ]
     written = []
     for path, content in outputs:

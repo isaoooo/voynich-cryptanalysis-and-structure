@@ -598,6 +598,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r647 = load("exp647_rosettes_9discs_individual_4liquid_and_10suffix_physical_map.json")
     r648 = load("exp648_hand2_cosmo_vs_balneo_LR_flip_and_hand4_f70r_zodiac_bridge.json")
     r649 = load("exp649_lc_pharma_jars_container_grammar_and_lf_prose_contrast.json")
+    r650 = load("exp650_650exp_milestone_unified_2d_10suffix_physical_and_prose_atlas.json")
+    r651 = load("exp651_5scribes_by_7sections_orthogonal_variance_decomposition_4liquids.json")
+    r652 = load("exp652_lc_pharma_jars_vs_special_nonprose_headers_p0_f66r_f57v.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1728,6 +1731,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp649_lc_jars_global_prose_ban_fisher", "positive_claim", float(r649["full_manuscript_prose_reverse_lookup"]["Lc_vs_Lf_prose_attestation_p"])),
         ("exp649_lc_vs_lf_lofo_classifier_perm", "positive_claim", float(r649["lofo_container_vs_plant_classifier"]["perm2000_p"])),
         ("exp649_lc_compound_extension_null_check", "null_result", float(r649["compound_extension_test"]["perm1000_p"])),
+        ("exp650_blind_odd_even_60cell_10suffix_spearman", "positive_claim", float(r650["blind_odd_even_prose_atlas"]["60cell_10suffix_p"])),
+        ("exp650_lofo_unseen_folio_5section_10suffix_perm", "positive_claim", float(r650["lofo_unseen_folio_5section_classifier"]["perm1000_p"])),
+        ("exp651_unique_section_given_scribe_L_share_anova", "positive_claim", float(r651["L_share_decomposition"]["unique_section_p"])),
+        ("exp651_unique_section_given_scribe_Va_share_anova", "positive_claim", float(r651["Va_share_decomposition"]["unique_section_p"])),
+        ("exp651_unique_scribe_given_section_Va_null_check", "null_result", float(r651["Va_share_decomposition"]["unique_scribe_p"])),
+        ("exp652_lc_vs_all_p0_starts_o_fisher", "positive_claim", float(r652["direct_comparisons"]["Lc_vs_All_P0_w0"]["starts_o"]["p"])),
+        ("exp652_lc_vs_all_p0_pf_gallows_fisher", "positive_claim", float(r652["direct_comparisons"]["Lc_vs_All_P0_w0"]["pf_gallows"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

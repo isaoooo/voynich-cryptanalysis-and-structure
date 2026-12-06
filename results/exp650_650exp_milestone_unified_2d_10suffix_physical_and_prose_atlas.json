@@ -1,0 +1,482 @@
+{
+  "experiment": "Exp650 (650-Experiment Milestone): Unified 15-Domain 2D & 10-Suffix Physical-Label + Prose Atlas",
+  "global_contingency": {
+    "15domain_x_10suffix": {
+      "n_tokens": 35442,
+      "chi2": 6800.75,
+      "dof": 126,
+      "p": 0.0,
+      "cramers_v": 0.146
+    },
+    "15domain_x_4liquid": {
+      "n_liquid": 9715,
+      "chi2": 1726.57,
+      "dof": 42,
+      "p": 0.0,
+      "cramers_v": 0.2434
+    }
+  },
+  "blind_odd_even_prose_atlas": {
+    "n_prose_sections": 6,
+    "60cell_10suffix_r": 0.9466,
+    "60cell_10suffix_p": 3.417e-30,
+    "24cell_4liquid_r": 0.8998,
+    "24cell_4liquid_p": 2.211e-09
+  },
+  "lofo_unseen_folio_5section_classifier": {
+    "n_folios": 187,
+    "top1_hits": 150,
+    "top1_acc_pct": 80.21,
+    "top2_acc_pct": 95.72,
+    "perm1000_p": 0.001,
+    "per_section_acc": {
+      "Prose_H_A": {
+        "hits": 76,
+        "total": 95,
+        "pct": 80.0
+      },
+      "Prose_P": {
+        "hits": 13,
+        "total": 16,
+        "pct": 81.2
+      },
+      "Prose_H_B": {
+        "hits": 25,
+        "total": 32,
+        "pct": 78.1
+      },
+      "Prose_B": {
+        "hits": 18,
+        "total": 19,
+        "pct": 94.7
+      },
+      "Prose_S": {
+        "hits": 18,
+        "total": 25,
+        "pct": 72.0
+      }
+    }
+  },
+  "zero_shot_label_to_domain_links": {
+    "Lbl_Lf": {
+      "top2_by_4liq": [
+        [
+          "Prose_H_A",
+          0.9632
+        ],
+        [
+          "Prose_P",
+          0.9209
+        ]
+      ],
+      "top2_by_10suf": [
+        [
+          "Prose_H_A",
+          0.9352
+        ],
+        [
+          "Diag_Cosmo",
+          0.8893
+        ]
+      ]
+    },
+    "Lbl_Lt": {
+      "top2_by_4liq": [
+        [
+          "Prose_B",
+          0.8666
+        ],
+        [
+          "Rings_Zodiac",
+          0.7964
+        ]
+      ],
+      "top2_by_10suf": [
+        [
+          "Prose_H_A",
+          0.7809
+        ],
+        [
+          "Rings_Zodiac",
+          0.7763
+        ]
+      ]
+    },
+    "Lbl_Ln": {
+      "top2_by_4liq": [
+        [
+          "Rings_Zodiac",
+          0.9731
+        ],
+        [
+          "Prose_S",
+          0.9534
+        ]
+      ],
+      "top2_by_10suf": [
+        [
+          "Prose_H_B",
+          0.801
+        ],
+        [
+          "Prose_H_A",
+          0.7114
+        ]
+      ]
+    },
+    "Lbl_Lz": {
+      "top2_by_4liq": [
+        [
+          "Rings_Zodiac",
+          0.9601
+        ],
+        [
+          "Diag_Cosmo",
+          0.9572
+        ]
+      ],
+      "top2_by_10suf": [
+        [
+          "Rings_Zodiac",
+          0.907
+        ],
+        [
+          "Diag_Cosmo",
+          0.9021
+        ]
+      ]
+    },
+    "Lbl_Ls": {
+      "top2_by_4liq": [
+        [
+          "Prose_H_B",
+          0.9743
+        ],
+        [
+          "Prose_S",
+          0.936
+        ]
+      ],
+      "top2_by_10suf": [
+        [
+          "Prose_H_A",
+          0.8677
+        ],
+        [
+          "Rings_Zodiac",
+          0.8501
+        ]
+      ]
+    },
+    "Lbl_Lc": {
+      "top2_by_4liq": [
+        [
+          "Rings_Zodiac",
+          0.622
+        ],
+        [
+          "Prose_S",
+          0.53
+        ]
+      ],
+      "top2_by_10suf": [
+        [
+          "Prose_H_A",
+          0.8213
+        ],
+        [
+          "Diag_Cosmo",
+          0.8189
+        ]
+      ]
+    }
+  },
+  "domains": {
+    "Lbl_Lc": {
+      "n_tokens": 36,
+      "n_liquid": 3,
+      "liquid_pct": 8.33,
+      "Va_pct": 100.0,
+      "L_pct": 100.0,
+      "suf10_pcts": {
+        "al": 8.33,
+        "ol": 0.0,
+        "ar": 0.0,
+        "or": 0.0,
+        "edy": 0.0,
+        "ey": 0.0,
+        "dy_other": 13.89,
+        "y_bare": 36.11,
+        "in_n": 11.11,
+        "OTHER_cons": 30.56
+      }
+    },
+    "Lbl_Lf": {
+      "n_tokens": 205,
+      "n_liquid": 61,
+      "liquid_pct": 29.76,
+      "Va_pct": 36.07,
+      "L_pct": 45.9,
+      "suf10_pcts": {
+        "al": 3.41,
+        "ol": 10.24,
+        "ar": 7.32,
+        "or": 8.78,
+        "edy": 0.0,
+        "ey": 1.95,
+        "dy_other": 10.73,
+        "y_bare": 24.88,
+        "in_n": 7.32,
+        "OTHER_cons": 25.37
+      }
+    },
+    "Lbl_Lz": {
+      "n_tokens": 344,
+      "n_liquid": 80,
+      "liquid_pct": 23.26,
+      "Va_pct": 86.25,
+      "L_pct": 51.25,
+      "suf10_pcts": {
+        "al": 9.59,
+        "ol": 2.33,
+        "ar": 10.47,
+        "or": 0.87,
+        "edy": 3.2,
+        "ey": 6.1,
+        "dy_other": 11.92,
+        "y_bare": 25.0,
+        "in_n": 8.43,
+        "OTHER_cons": 22.09
+      }
+    },
+    "Lbl_Ln": {
+      "n_tokens": 64,
+      "n_liquid": 20,
+      "liquid_pct": 31.25,
+      "Va_pct": 65.0,
+      "L_pct": 60.0,
+      "suf10_pcts": {
+        "al": 12.5,
+        "ol": 6.25,
+        "ar": 7.81,
+        "or": 4.69,
+        "edy": 12.5,
+        "ey": 0.0,
+        "dy_other": 14.06,
+        "y_bare": 29.69,
+        "in_n": 4.69,
+        "OTHER_cons": 7.81
+      }
+    },
+    "Lbl_Lt": {
+      "n_tokens": 56,
+      "n_liquid": 22,
+      "liquid_pct": 39.29,
+      "Va_pct": 54.55,
+      "L_pct": 86.36,
+      "suf10_pcts": {
+        "al": 19.64,
+        "ol": 14.29,
+        "ar": 1.79,
+        "or": 3.57,
+        "edy": 10.71,
+        "ey": 3.57,
+        "dy_other": 5.36,
+        "y_bare": 21.43,
+        "in_n": 8.93,
+        "OTHER_cons": 10.71
+      }
+    },
+    "Lbl_Ls": {
+      "n_tokens": 84,
+      "n_liquid": 32,
+      "liquid_pct": 38.1,
+      "Va_pct": 50.0,
+      "L_pct": 37.5,
+      "suf10_pcts": {
+        "al": 4.76,
+        "ol": 9.52,
+        "ar": 14.29,
+        "or": 9.52,
+        "edy": 2.38,
+        "ey": 4.76,
+        "dy_other": 13.1,
+        "y_bare": 21.43,
+        "in_n": 3.57,
+        "OTHER_cons": 16.67
+      }
+    },
+    "Diag_fRos": {
+      "n_tokens": 471,
+      "n_liquid": 174,
+      "liquid_pct": 36.94,
+      "Va_pct": 63.22,
+      "L_pct": 36.78,
+      "suf10_pcts": {
+        "al": 7.86,
+        "ol": 5.73,
+        "ar": 15.5,
+        "or": 7.86,
+        "edy": 9.55,
+        "ey": 2.34,
+        "dy_other": 9.34,
+        "y_bare": 9.34,
+        "in_n": 13.38,
+        "OTHER_cons": 19.11
+      }
+    },
+    "Diag_Cosmo": {
+      "n_tokens": 1017,
+      "n_liquid": 269,
+      "liquid_pct": 26.45,
+      "Va_pct": 71.38,
+      "L_pct": 46.47,
+      "suf10_pcts": {
+        "al": 7.08,
+        "ol": 5.21,
+        "ar": 11.8,
+        "or": 2.36,
+        "edy": 3.74,
+        "ey": 8.06,
+        "dy_other": 9.73,
+        "y_bare": 12.59,
+        "in_n": 5.6,
+        "OTHER_cons": 33.82
+      }
+    },
+    "Rings_Zodiac": {
+      "n_tokens": 947,
+      "n_liquid": 273,
+      "liquid_pct": 28.83,
+      "Va_pct": 68.13,
+      "L_pct": 53.85,
+      "suf10_pcts": {
+        "al": 9.61,
+        "ol": 5.91,
+        "ar": 10.03,
+        "or": 3.27,
+        "edy": 4.22,
+        "ey": 14.57,
+        "dy_other": 6.97,
+        "y_bare": 12.57,
+        "in_n": 11.51,
+        "OTHER_cons": 21.33
+      }
+    },
+    "Prose_H_A": {
+      "n_tokens": 7967,
+      "n_liquid": 2456,
+      "liquid_pct": 30.83,
+      "Va_pct": 21.86,
+      "L_pct": 52.36,
+      "suf10_pcts": {
+        "al": 2.72,
+        "ol": 13.42,
+        "ar": 4.02,
+        "or": 10.67,
+        "edy": 0.06,
+        "ey": 6.88,
+        "dy_other": 6.01,
+        "y_bare": 18.98,
+        "in_n": 16.46,
+        "OTHER_cons": 20.79
+      }
+    },
+    "Prose_P": {
+      "n_tokens": 2306,
+      "n_liquid": 852,
+      "liquid_pct": 36.95,
+      "Va_pct": 19.25,
+      "L_pct": 62.91,
+      "suf10_pcts": {
+        "al": 3.47,
+        "ol": 19.77,
+        "ar": 3.64,
+        "or": 10.06,
+        "edy": 0.52,
+        "ey": 14.53,
+        "dy_other": 8.37,
+        "y_bare": 8.89,
+        "in_n": 13.83,
+        "OTHER_cons": 16.91
+      }
+    },
+    "Prose_H_B": {
+      "n_tokens": 3462,
+      "n_liquid": 807,
+      "liquid_pct": 23.31,
+      "Va_pct": 62.21,
+      "L_pct": 37.92,
+      "suf10_pcts": {
+        "al": 4.42,
+        "ol": 4.42,
+        "ar": 10.08,
+        "or": 4.39,
+        "edy": 13.37,
+        "ey": 6.33,
+        "dy_other": 13.06,
+        "y_bare": 12.74,
+        "in_n": 14.9,
+        "OTHER_cons": 16.29
+      }
+    },
+    "Prose_B": {
+      "n_tokens": 6240,
+      "n_liquid": 1620,
+      "liquid_pct": 25.96,
+      "Va_pct": 42.72,
+      "L_pct": 66.98,
+      "suf10_pcts": {
+        "al": 6.14,
+        "ol": 11.25,
+        "ar": 4.95,
+        "or": 3.62,
+        "edy": 25.98,
+        "ey": 11.96,
+        "dy_other": 4.17,
+        "y_bare": 11.31,
+        "in_n": 13.65,
+        "OTHER_cons": 6.97
+      }
+    },
+    "Prose_S": {
+      "n_tokens": 11586,
+      "n_liquid": 2860,
+      "liquid_pct": 24.68,
+      "Va_pct": 62.55,
+      "L_pct": 50.84,
+      "suf10_pcts": {
+        "al": 6.83,
+        "ol": 5.72,
+        "ar": 8.61,
+        "or": 3.52,
+        "edy": 13.68,
+        "ey": 12.57,
+        "dy_other": 5.14,
+        "y_bare": 8.76,
+        "in_n": 18.93,
+        "OTHER_cons": 16.24
+      }
+    },
+    "Prose_C": {
+      "n_tokens": 657,
+      "n_liquid": 186,
+      "liquid_pct": 28.31,
+      "Va_pct": 53.76,
+      "L_pct": 53.23,
+      "suf10_pcts": {
+        "al": 7.15,
+        "ol": 7.91,
+        "ar": 8.07,
+        "or": 5.18,
+        "edy": 8.52,
+        "ey": 14.76,
+        "dy_other": 7.76,
+        "y_bare": 9.13,
+        "in_n": 16.59,
+        "OTHER_cons": 14.92
+      }
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

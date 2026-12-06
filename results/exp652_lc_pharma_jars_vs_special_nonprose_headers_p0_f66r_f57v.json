@@ -1,0 +1,341 @@
+{
+  "experiment": "Exp652 (勝負手): Lc Pharma Jars vs Special Non-Prose/Header Vocabularies (P0_w0, f66r, f57v)",
+  "ranked_6d_proximity_to_Lc": [
+    {
+      "register": "Lf_Pharma_Plants",
+      "dist_6d_to_Lc": 3.1364,
+      "n_tokens": 205
+    },
+    {
+      "register": "HerbalA_P0_w0",
+      "dist_6d_to_Lc": 4.0088,
+      "n_tokens": 179
+    },
+    {
+      "register": "All_P0_w0",
+      "dist_6d_to_Lc": 4.1153,
+      "n_tokens": 745
+    },
+    {
+      "register": "Q20_P0_w0",
+      "dist_6d_to_Lc": 4.1351,
+      "n_tokens": 292
+    },
+    {
+      "register": "Balneo_P0_w0",
+      "dist_6d_to_Lc": 4.5355,
+      "n_tokens": 94
+    },
+    {
+      "register": "Pharma_P0_w0",
+      "dist_6d_to_Lc": 4.7707,
+      "n_tokens": 44
+    },
+    {
+      "register": "HerbalA_Body",
+      "dist_6d_to_Lc": 4.9149,
+      "n_tokens": 7788
+    },
+    {
+      "register": "f66r_Margin_Key",
+      "dist_6d_to_Lc": 5.0154,
+      "n_tokens": 51
+    },
+    {
+      "register": "Pharma_Body",
+      "dist_6d_to_Lc": 5.7012,
+      "n_tokens": 2262
+    },
+    {
+      "register": "f57v_4Ring_Key",
+      "dist_6d_to_Lc": 5.7121,
+      "n_tokens": 178
+    }
+  ],
+  "register_profiles": {
+    "Lc_Pharma_Jars": {
+      "n_tokens": 36,
+      "mean_len": 6.944,
+      "body_prose_absent_pct": 91.67,
+      "ol_ar_or_pct": 0.0,
+      "y_bare_pct": 36.11,
+      "OTHER_cons_pct": 30.56,
+      "any_gallows_pct": 75.0,
+      "pf_gallows_pct": 13.89,
+      "gk_pct": 47.22,
+      "starts_o_pct": 52.78,
+      "dist_6d_to_Lc": 0.0
+    },
+    "Pharma_P0_w0": {
+      "n_tokens": 44,
+      "mean_len": 6.205,
+      "body_prose_absent_pct": 50.0,
+      "ol_ar_or_pct": 47.73,
+      "y_bare_pct": 13.64,
+      "OTHER_cons_pct": 9.09,
+      "any_gallows_pct": 84.09,
+      "pf_gallows_pct": 36.36,
+      "gk_pct": 27.27,
+      "starts_o_pct": 2.27,
+      "dist_6d_to_Lc": 4.7707
+    },
+    "HerbalA_P0_w0": {
+      "n_tokens": 179,
+      "mean_len": 6.084,
+      "body_prose_absent_pct": 53.07,
+      "ol_ar_or_pct": 36.31,
+      "y_bare_pct": 15.64,
+      "OTHER_cons_pct": 18.99,
+      "any_gallows_pct": 93.85,
+      "pf_gallows_pct": 47.49,
+      "gk_pct": 24.02,
+      "starts_o_pct": 3.91,
+      "dist_6d_to_Lc": 4.0088
+    },
+    "Q20_P0_w0": {
+      "n_tokens": 292,
+      "mean_len": 6.541,
+      "body_prose_absent_pct": 63.01,
+      "ol_ar_or_pct": 29.45,
+      "y_bare_pct": 9.25,
+      "OTHER_cons_pct": 17.81,
+      "any_gallows_pct": 93.84,
+      "pf_gallows_pct": 60.62,
+      "gk_pct": 18.84,
+      "starts_o_pct": 2.05,
+      "dist_6d_to_Lc": 4.1351
+    },
+    "Balneo_P0_w0": {
+      "n_tokens": 94,
+      "mean_len": 6.213,
+      "body_prose_absent_pct": 46.81,
+      "ol_ar_or_pct": 31.91,
+      "y_bare_pct": 9.57,
+      "OTHER_cons_pct": 5.32,
+      "any_gallows_pct": 91.49,
+      "pf_gallows_pct": 53.19,
+      "gk_pct": 24.47,
+      "starts_o_pct": 8.51,
+      "dist_6d_to_Lc": 4.5355
+    },
+    "All_P0_w0": {
+      "n_tokens": 745,
+      "mean_len": 6.336,
+      "body_prose_absent_pct": 55.97,
+      "ol_ar_or_pct": 31.54,
+      "y_bare_pct": 11.41,
+      "OTHER_cons_pct": 15.7,
+      "any_gallows_pct": 92.75,
+      "pf_gallows_pct": 52.75,
+      "gk_pct": 21.07,
+      "starts_o_pct": 4.97,
+      "dist_6d_to_Lc": 4.1153
+    },
+    "Lf_Pharma_Plants": {
+      "n_tokens": 205,
+      "mean_len": 5.668,
+      "body_prose_absent_pct": 44.39,
+      "ol_ar_or_pct": 26.34,
+      "y_bare_pct": 24.88,
+      "OTHER_cons_pct": 25.37,
+      "any_gallows_pct": 57.07,
+      "pf_gallows_pct": 10.24,
+      "gk_pct": 26.34,
+      "starts_o_pct": 50.24,
+      "dist_6d_to_Lc": 3.1364
+    },
+    "f66r_Margin_Key": {
+      "n_tokens": 51,
+      "mean_len": 2.471,
+      "body_prose_absent_pct": 19.61,
+      "ol_ar_or_pct": 3.92,
+      "y_bare_pct": 23.53,
+      "OTHER_cons_pct": 64.71,
+      "any_gallows_pct": 31.37,
+      "pf_gallows_pct": 13.73,
+      "gk_pct": 7.84,
+      "starts_o_pct": 11.76,
+      "dist_6d_to_Lc": 5.0154
+    },
+    "f57v_4Ring_Key": {
+      "n_tokens": 178,
+      "mean_len": 2.5,
+      "body_prose_absent_pct": 23.6,
+      "ol_ar_or_pct": 7.3,
+      "y_bare_pct": 9.55,
+      "OTHER_cons_pct": 66.85,
+      "any_gallows_pct": 32.58,
+      "pf_gallows_pct": 8.43,
+      "gk_pct": 14.61,
+      "starts_o_pct": 19.1,
+      "dist_6d_to_Lc": 5.7121
+    },
+    "Pharma_Body": {
+      "n_tokens": 2262,
+      "mean_len": 4.913,
+      "body_prose_absent_pct": 0.0,
+      "ol_ar_or_pct": 33.2,
+      "y_bare_pct": 8.8,
+      "OTHER_cons_pct": 17.06,
+      "any_gallows_pct": 42.57,
+      "pf_gallows_pct": 3.4,
+      "gk_pct": 30.95,
+      "starts_o_pct": 22.1,
+      "dist_6d_to_Lc": 5.7012
+    },
+    "HerbalA_Body": {
+      "n_tokens": 7788,
+      "mean_len": 4.707,
+      "body_prose_absent_pct": 0.0,
+      "ol_ar_or_pct": 27.91,
+      "y_bare_pct": 19.05,
+      "OTHER_cons_pct": 20.83,
+      "any_gallows_pct": 45.27,
+      "pf_gallows_pct": 3.93,
+      "gk_pct": 20.15,
+      "starts_o_pct": 14.91,
+      "dist_6d_to_Lc": 4.9149
+    }
+  },
+  "direct_comparisons": {
+    "Lc_vs_Pharma_P0_w0": {
+      "len_mw_p": 0.04379,
+      "body_absent": {
+        "pct1": 91.67,
+        "pct2": 50.0,
+        "or": 11.0,
+        "p": 6.907e-05
+      },
+      "ol_ar_or": {
+        "pct1": 0.0,
+        "pct2": 47.73,
+        "or": 0.0,
+        "p": 2.316e-07
+      },
+      "pf_gallows": {
+        "pct1": 13.89,
+        "pct2": 36.36,
+        "or": 0.282,
+        "p": 0.03958
+      },
+      "gk_gallows": {
+        "pct1": 47.22,
+        "pct2": 27.27,
+        "or": 2.386,
+        "p": 0.1011
+      },
+      "starts_o": {
+        "pct1": 52.78,
+        "pct2": 2.27,
+        "or": 48.059,
+        "p": 1.091e-07
+      }
+    },
+    "Lc_vs_HerbalA_P0_w0": {
+      "len_mw_p": 0.003617,
+      "body_absent": {
+        "pct1": 91.67,
+        "pct2": 53.07,
+        "or": 9.726,
+        "p": 9.209e-06
+      },
+      "ol_ar_or": {
+        "pct1": 0.0,
+        "pct2": 36.31,
+        "or": 0.0,
+        "p": 6.389e-07
+      },
+      "pf_gallows": {
+        "pct1": 13.89,
+        "pct2": 47.49,
+        "or": 0.178,
+        "p": 0.0001564
+      },
+      "gk_gallows": {
+        "pct1": 47.22,
+        "pct2": 24.02,
+        "or": 2.83,
+        "p": 0.007501
+      },
+      "starts_o": {
+        "pct1": 52.78,
+        "pct2": 3.91,
+        "or": 27.462,
+        "p": 4.09e-12
+      }
+    },
+    "Lc_vs_All_P0_w0": {
+      "len_mw_p": 0.03121,
+      "body_absent": {
+        "pct1": 91.67,
+        "pct2": 55.97,
+        "or": 8.652,
+        "p": 7.122e-06
+      },
+      "ol_ar_or": {
+        "pct1": 0.0,
+        "pct2": 31.54,
+        "or": 0.0,
+        "p": 2.462e-06
+      },
+      "pf_gallows": {
+        "pct1": 13.89,
+        "pct2": 52.75,
+        "or": 0.144,
+        "p": 3.448e-06
+      },
+      "gk_gallows": {
+        "pct1": 47.22,
+        "pct2": 21.07,
+        "or": 3.351,
+        "p": 0.0007032
+      },
+      "starts_o": {
+        "pct1": 52.78,
+        "pct2": 4.97,
+        "or": 21.386,
+        "p": 2.698e-14
+      }
+    },
+    "Pharma_P0_w0_vs_Pharma_Body": {
+      "len_mw_p": 9.859e-07,
+      "body_absent": {
+        "pct1": 50.0,
+        "pct2": 0.0,
+        "or": 999.0,
+        "p": 2.72e-41
+      },
+      "ol_ar_or": {
+        "pct1": 47.73,
+        "pct2": 33.2,
+        "or": 1.837,
+        "p": 0.0523
+      },
+      "pf_gallows": {
+        "pct1": 36.36,
+        "pct2": 3.4,
+        "or": 16.215,
+        "p": 2.215e-12
+      },
+      "gk_gallows": {
+        "pct1": 27.27,
+        "pct2": 30.95,
+        "or": 0.837,
+        "p": 0.742
+      },
+      "starts_o": {
+        "pct1": 2.27,
+        "pct2": 22.1,
+        "or": 0.082,
+        "p": 0.0003523
+      }
+    }
+  },
+  "core4_overlap": {
+    "n_Lc_core4": 31,
+    "overlap_All_P0_w0": 9,
+    "overlap_Lf": 13,
+    "overlap_HerbalA_Body": 24
+  },
+  "historical_plaintext_words_claimed": 0
+}

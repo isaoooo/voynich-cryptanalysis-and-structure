@@ -1,0 +1,126 @@
+{
+  "experiment": "Exp651: Orthogonal Variance Decomposition of 4-Liquid Axes Across All 5 Scribes × 7 Sections",
+  "L_share_decomposition": {
+    "n_folios": 208,
+    "r2_scribe_pct": 3.84,
+    "r2_section_pct": 23.76,
+    "r2_both_pct": 33.34,
+    "shared_confounded_pct": -5.74,
+    "unique_section_given_scribe_pct": 29.5,
+    "unique_section_F": 12.389,
+    "unique_section_p": 4.217e-13,
+    "unique_section_perm_p": 0.001,
+    "unique_scribe_given_section_pct": 9.58,
+    "unique_scribe_F": 7.04,
+    "unique_scribe_p": 2.574e-05,
+    "unique_scribe_perm_p": 0.001
+  },
+  "Va_share_decomposition": {
+    "n_folios": 208,
+    "r2_scribe_pct": 63.74,
+    "r2_section_pct": 71.62,
+    "r2_both_pct": 72.4,
+    "shared_confounded_pct": 62.96,
+    "unique_section_given_scribe_pct": 8.66,
+    "unique_section_F": 8.784,
+    "unique_section_p": 2.2e-09,
+    "unique_section_perm_p": 0.001,
+    "unique_scribe_given_section_pct": 0.77,
+    "unique_scribe_F": 1.372,
+    "unique_scribe_p": 0.2452,
+    "unique_scribe_perm_p": 0.3117
+  },
+  "scribe_by_section_cells": {
+    "H1_C": {
+      "n_folios": 1,
+      "n_liq": 25,
+      "L_pct": 56.0,
+      "Va_pct": 84.0
+    },
+    "H1_H_A": {
+      "n_folios": 90,
+      "n_liq": 2419,
+      "L_pct": 52.79,
+      "Va_pct": 21.99
+    },
+    "H1_P": {
+      "n_folios": 16,
+      "n_liq": 916,
+      "L_pct": 61.9,
+      "Va_pct": 20.63
+    },
+    "H2_B": {
+      "n_folios": 19,
+      "n_liq": 1662,
+      "L_pct": 67.15,
+      "Va_pct": 43.14
+    },
+    "H2_C": {
+      "n_folios": 3,
+      "n_liq": 153,
+      "L_pct": 28.76,
+      "Va_pct": 52.94
+    },
+    "H2_H_B": {
+      "n_folios": 19,
+      "n_liq": 547,
+      "L_pct": 32.72,
+      "Va_pct": 62.34
+    },
+    "H3_H_B": {
+      "n_folios": 6,
+      "n_liq": 143,
+      "L_pct": 38.46,
+      "Va_pct": 59.44
+    },
+    "H3_S": {
+      "n_folios": 24,
+      "n_liq": 2738,
+      "L_pct": 51.68,
+      "Va_pct": 63.15
+    },
+    "H4_A": {
+      "n_folios": 8,
+      "n_liq": 200,
+      "L_pct": 48.0,
+      "Va_pct": 53.5
+    },
+    "H4_C": {
+      "n_folios": 6,
+      "n_liq": 277,
+      "L_pct": 59.93,
+      "Va_pct": 68.59
+    },
+    "H4_Z": {
+      "n_folios": 12,
+      "n_liq": 353,
+      "L_pct": 53.26,
+      "Va_pct": 72.24
+    },
+    "H5_H_B": {
+      "n_folios": 4,
+      "n_liq": 101,
+      "L_pct": 61.39,
+      "Va_pct": 62.38
+    }
+  },
+  "key_controls": {
+    "within_Scribe3_Q20_vs_HerbalB_L": {
+      "or": 1.711,
+      "p": 0.002563
+    },
+    "within_Scribe3_Q20_vs_HerbalB_Va": {
+      "or": 1.169,
+      "p": 0.3755
+    },
+    "within_HerbalB_Scribe2_vs_Scribe3_L": {
+      "or": 0.778,
+      "p": 0.1988
+    },
+    "within_HerbalB_Scribe2_vs_Scribe3_Va": {
+      "or": 1.13,
+      "p": 0.5623
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

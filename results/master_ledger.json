@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 649,
+  "n_experiments_indexed": 652,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_650Exp_Milestone_Unified_Physical_Anchor_Atlas_and_NonLiquid_Prose_Grammar",
-      "title_ja": "疑問1：【650実験マイルストーン本丸・W3/W4】Exp634–649で全789物理図版ラベル（`Lc/Lf/Lz/Ln/Lt/Ls`）＋ロゼッタ9円盤＋宇宙論10葉の **4流音（`-al/-ol/-ar/-or`）および10語尾の完全物理分類体系** が完成し、単一書記統制（Hand-2浴場↔Q14宇宙論 `OR=5.02`、Hand-4星`-or` `12.8x`・`f70r1/r2→f70v2`接続）も突破した。では **`Exp650`（650実験マイルストーン）として、全6物理対象＋宇宙論/ロゼッタ＋全7本文セクションを単一の2D/10語尾座標系へ統合し、未知フォリオ・未知ラベルの盲検予測精度と『物理コードの統一設計図』を確定** できるか？（W3/W4）",
-      "why_new_ja": "個別に確立した4流音2D文法・非流音6×6・Hand-2/Hand-4単一書記反転・`Lc`容器コードを1つの統合検証ベンチマークへ束ね、全手稿の物理・文法対応を一望する。"
+      "id": "Q1_Non_Liquid_Suffixes_y_bare_dy_in_OTHER_cons_5x7_Orthogonal_ANOVA",
+      "title_ja": "疑問1：【650実験マイルストーン後の次手・W4】Exp651で4流音2軸（`-l%`, `V:a%`）はいずれも書記差ではなく **セクション（物理ドメイン）差が支配** することを証明した（`V:a%` で書記固有分散 `+0.77% p=0.245` 完全Null！）。では残り6つの **非流音語尾（`-edy`, `-ey`, `-dy_other`, `-y_bare`, `-in_n`, `OTHER_cons`）** を同じ5書記×7セクション直交ANOVAにかけると、どの語尾が「純粋な物理ドメイン標識」で、どの語尾が「書記の癖」なのか？（W4）",
+      "why_new_ja": "10語尾すべてについて「物理ドメイン成分 vs 書記癖成分」の完全仕分け表を作れば、LOFO 80.2%（Exp650）の真の駆動因が書記交絡ゼロで確定する。"
     },
     {
-      "id": "Q2_Balneo_L_Outlier_Inside_Hand2_and_Scribe3_Q20_Compare",
-      "title_ja": "疑問2：【Hand-2の唯一の`-l`特異点＝浴場・W3】Exp648で同一書記Hand-2の3セクションを比較した結果、**Herbal-B（`-r` 67.1%）とQuire-14宇宙論（`-r` 71.2%）は一致し、浴場Balneo（`-l` 67.0%）だけが唯一の`-l`極端領域** だった。では同じCurrier-Bの **Scribe-3（Q20レシピ vs Herbal-B）および全5書記×全セクション** で `-l / -r` 軸を分解すると、`-l`（`-al/-ol`）は「浴場・水管・黄道Pre-Solstice」に特有の液体／流動標識なのか？（W3）",
-      "why_new_ja": "Hand-2の3セクション比較（Exp648）を全5書記×全7セクションへ拡張し、書記差とセクション（物理領域）差を完全に直交分解する。"
+      "id": "Q2_Lc_Container_Frame_o_plus_Gk_Reverse_Search_In_Prose",
+      "title_ja": "疑問2：【薬壺 `Lc` の `o- + G:k + 非流音` 枠の本文逆探知・W3】Exp652で薬壺 `Lc`（36語）は `@P0_w0` 見出し語と真逆（`o-` 21.4倍, `p/f` 0.14倍）でありながら、**4文字語幹の77.4%（24/31）はHerbal-A本文に実在する** と判明した。つまり `Lc` は「既存の植物語幹＋`o-`＋`G:k`＋非流音（`-y_bare`/`OTHER_cons`）」という容器枠で生成されている可能性がある。本文中に現れる `o- + G:k + 非流音` 語群（例：`okchy`, `okody`, `otky` 等）のセクション分布・行位置・前後文脈を追跡すると、薬学・処方（Q20）で「容器／器具」の役割を示すか？（W3）",
+      "why_new_ja": "`Lc` 36語そのものは本文から91.7%排除されるが、`Exp652` で見えた「`o-`＋`G:k`＋非流音」という容器形態枠を本文側へ逆投影する検証はまだ未実施。"
     },
     {
-      "id": "Q3_Lc_Container_Code_vs_HerbalA_P0_and_External_Apothecary_Vessel_Nomenclature",
-      "title_ja": "疑問3：【薬壺 `Lc` の孤立性・W3】Exp649で薬壺 `Lc`（`n=36`）は本文出現率わずか`8.3%`（`Lf` 53.1%, `OR=0.080`）・`-ol/-ar/-or` 0%・長語（6.94文字）と判明し、単純な`[Lf+接尾]`合成も否定された（`p=0.333`）。では **`Lc` の36語は薬学図版以外の特殊ラベル（`f57v`・`f66r`・段落冒頭`@P0`の見出し語）や中世薬局の容器語（*vas, ampulla, olla, pixis* 等）の構造特性** とどう対応するか？（W3）",
-      "why_new_ja": "`Lc`が本文から91.7%排除される特殊語彙であるため、他の非本文・見出し特殊語彙（`@P0`・`f66r`・`f57v`）との照合で「見出し／容器ラベル専用語彙」の正体を突ける。"
+      "id": "Q3_External_Cross_Genre_Suffix_Domain_Separation_Benchmark",
+      "title_ja": "疑問3：【外部対照の勝負手・W1/W4】Exp650でMS 408は **語幹・接頭辞を一切使わず「10語尾の比率だけ」で未知フォリオの5セクションを80.2%（Top-2 95.7%）当てた**。実在の中世ラテン語・古イタリア語・漢文・Naibbe暗号・Timm-Schinnerでも「語尾10種だけ」で複数ジャンル／章を80%以上分類できるのか？（W1/W4）",
+      "why_new_ja": "語幹ゼロ・語尾10種のみでのLOFO 80.2%という極端なドメイン分離度が自然言語の文体差の範囲内か、MS 408特有の分類子文法なのかを外部コーパスで直接対決させる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp647–649で確立した単一書記統制の物理アンカー（Hand-2浴場`-l` vs 宇宙論`-r`、Hand-4星`-or` vs 黄道`V:a`、薬壺`Lc`容器コード）を650実験マイルストーンへ統合しつつ、外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。650実験マイルストーン（Exp650–652）で書記交絡ゼロの物理ドメイン標識と容器枠を確立した上で、外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -18551,6 +18551,102 @@
           "role": "null_result",
           "raw_p": 0.3327,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 650,
+      "exp_id": "Exp650",
+      "script": "src/exp650_650exp_milestone_unified_2d_10suffix_physical_and_prose_atlas.py",
+      "result_json": "results/exp650_650exp_milestone_unified_2d_10suffix_physical_and_prose_atlas.json",
+      "figure": "Fig. 203",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp650 (650-Experiment Milestone): Unified 15-Domain 2D & 10-Suffix Physical-Label + Prose Atlas",
+      "headline": "Exp650 (650-Experiment Milestone — W3/W4): Unified 2D (`V:a/V:o` × `-l/-r`) & 10-Suffix Physical-Label + Prose Atlas ====================================================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp650_blind_odd_even_60cell_10suffix_spearman",
+          "role": "positive_claim",
+          "raw_p": 3.417e-30,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp650_lofo_unseen_folio_5section_10suffix_perm",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 651,
+      "exp_id": "Exp651",
+      "script": "src/exp651_5scribes_by_7sections_orthogonal_variance_decomposition_4liquids.py",
+      "result_json": "results/exp651_5scribes_by_7sections_orthogonal_variance_decomposition_4liquids.json",
+      "figure": "Fig. 203",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp651: Orthogonal Variance Decomposition of 4-Liquid Axes Across All 5 Scribes × 7 Sections",
+      "headline": "Exp651 (堅実2・W3): Orthogonal Variance Decomposition of the 4-Liquid Axes (`-l%` & `V:a%`) Across All 5 Davis Scribes × All 7 Manuscript Sections",
+      "fdr_tests": [
+        {
+          "test_id": "exp651_unique_section_given_scribe_L_share_anova",
+          "role": "positive_claim",
+          "raw_p": 4.217e-13,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp651_unique_section_given_scribe_Va_share_anova",
+          "role": "positive_claim",
+          "raw_p": 2.2e-09,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp651_unique_scribe_given_section_Va_null_check",
+          "role": "null_result",
+          "raw_p": 0.2452,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 652,
+      "exp_id": "Exp652",
+      "script": "src/exp652_lc_pharma_jars_vs_special_nonprose_headers_p0_f66r_f57v.py",
+      "result_json": "results/exp652_lc_pharma_jars_vs_special_nonprose_headers_p0_f66r_f57v.json",
+      "figure": "Fig. 203",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp652 (勝負手): Lc Pharma Jars vs Special Non-Prose/Header Vocabularies (P0_w0, f66r, f57v)",
+      "headline": "Exp652 (勝負手・W3): Confronting `Lc` Pharma Jars (`n = 36`, 91.7% Prose-Absent) Against MS 408's Other Specialized Header/Key Vocabularies (`@P0_w0` Headers, `Pharma @P0_w0`, `f66r` Margin Key, `f57v` Rings)",
+      "fdr_tests": [
+        {
+          "test_id": "exp652_lc_vs_all_p0_starts_o_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.698e-14,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp652_lc_vs_all_p0_pf_gallows_fisher",
+          "role": "positive_claim",
+          "raw_p": 3.448e-06,
+          "survives_fdr_005": true
         }
       ]
     }

@@ -527,6 +527,9 @@ def sync_paper_numbers() -> Path:
     r647 = load("exp647_rosettes_9discs_individual_4liquid_and_10suffix_physical_map.json")
     r648 = load("exp648_hand2_cosmo_vs_balneo_LR_flip_and_hand4_f70r_zodiac_bridge.json")
     r649 = load("exp649_lc_pharma_jars_container_grammar_and_lf_prose_contrast.json")
+    r650 = load("exp650_650exp_milestone_unified_2d_10suffix_physical_and_prose_atlas.json")
+    r651 = load("exp651_5scribes_by_7sections_orthogonal_variance_decomposition_4liquids.json")
+    r652 = load("exp652_lc_pharma_jars_vs_special_nonprose_headers_p0_f66r_f57v.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1221,6 +1224,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixFourSevenFrosNineP}}{{{r647['global_heterogeneity']['9disc_x_4liquid']['p']:.3f}}}",
         f"\\newcommand{{\\ExpSixFourEightHandTwoROr}}{{{r648['part_A_hand2_single_scribe']['tests']['Q14_All_vs_Balneo_Prose_R_over_L']['or']:.2f}}}",
         f"\\newcommand{{\\ExpSixFourNineLcLofoAuroc}}{{{r649['lofo_container_vs_plant_classifier']['lofo_auroc']:.4f}}}",
+        f"\\newcommand{{\\ExpSixFiveZeroLofoAcc}}{{{r650['lofo_unseen_folio_5section_classifier']['top1_acc_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSixFiveOneSecLPct}}{{{r651['L_share_decomposition']['unique_section_given_scribe_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSixFiveTwoLcOOr}}{{{r652['direct_comparisons']['Lc_vs_All_P0_w0']['starts_o']['or']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)
