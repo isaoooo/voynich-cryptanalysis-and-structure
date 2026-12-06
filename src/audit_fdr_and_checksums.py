@@ -699,6 +699,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r749 = load("exp749_section_stratified_same_leaf_rv_2d_coherence.json")
     r750 = load("exp750_750exp_milestone_strict_freq_matched_wlast_by_6_diagram_classes.json")
     r751 = load("exp751_750exp_grand_milestone_hoax7_hybrid_vs_ms408_3_untuned_tests.json")
+    r752 = load("exp752_herbalA_same_leaf_rv_axis1_axis2_vs_vocab_decomposition.json")
+    r753 = load("exp753_pharma_lf_herbalA_q20_freqrank_vs_nonlabel_control.json")
+    r754 = load("exp754_zodiac_12month_lomo_phase_vs_solar_declination_and_4elements.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2026,6 +2029,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp750_lz_zodiac_5_50_wlast_fisher", "positive_claim", float(r750["per_class"]["Lz"]["pooled_wlast_p"])),
         ("exp751_zodiac_12month_cyclic_harmonic_perm", "positive_claim", float(r751["summary"]["u1_zodiac_p"])),
         ("exp751_pharma_lf_herbalA_q20_freqrank_spearman", "positive_claim", float(r751["summary"]["u2_pharma_p"])),
+        ("exp752_herbalA_rv_axis2_l_mw", "positive_claim", float(r752["summary"]["axis2_l_p"])),
+        ("exp752_herbalA_rv_vocab_jacc_mw", "positive_claim", float(r752["summary"]["vocab_jacc_p"])),
+        ("exp753_pharma_lf_over_freqmatched_ctrl_null", "null_control", float(r753["summary"]["p_lf_gt_ctrl"])),
+        ("exp754_zodiac_lomo_harmonic_va_perm", "positive_claim", float(r754["summary"]["va_lomo_perm_p"])),
+        ("exp754_zodiac_solar_declination_0param_spearman", "positive_claim", float(r754["summary"]["solar_decl_p"])),
+        ("exp754_zodiac_4elements_anova_null", "null_control", float(r754["summary"]["four_elem_va_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

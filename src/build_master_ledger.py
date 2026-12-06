@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_HerbalA_SameLeaf_RV_Axis1_vs_Axis2_vs_Vocab_Decomposition",
-        "title_ja": "疑問1：【堅実1・`Exp749` で1ページ1植物の薬草Aでも成立した同一葉表裏（`R/V p=0.014`）の一致は、`Axis 1 (V:a)`・`Axis 2 (-l)`・内容語彙のどれが主因か？・W3/W4】薬草A 42葉の表裏一致を3チャンネルに分解し、執筆セッションの形態ダイヤルの持ち越しか、植物語彙の共有かを切り分ける。（W3/W4）",
-        "why_new_ja": "表裏で異なる植物が描かれた薬草A葉でなぜ2D座標が揃うのか、物理的執筆単位と語彙共有を初めて分離できる。",
+        "id": "Q1_Zodiac_Solar_Declination_Jackknife_and_Rings_RC_Check",
+        "title_ja": "疑問1：【堅実1・`Exp754` の黄道12ヶ月太陽赤緯正弦波（`r=+0.800, p=0.0018`）は、任意の1ヶ月を除外するジャックナイフ検定でも崩れず、同心円リング（`@RC`）でも同じ位相で成立するか？・W3/W4】1〜2葉の外れ値依存でないことを12通りの1ヶ月抜きで確かめ、ラベル `@Lz` とリング `@RC` の太陽赤緯位相を比較する。（W3/W4）",
+        "why_new_ja": "黄道帯の太陽赤緯信号の頑健性と、図版ラベル対円環テキストの位相一致／分離を厳密に確認できる。",
     },
     {
-        "id": "Q2_Pharma_Lf_HerbalA_Q20_FreqRank_vs_LengthMatched_NonLabel_Control",
-        "title_ja": "疑問2：【堅実2・`Exp751` の薬学 `Lf → 薬草A/Q20` 頻度順位相関（`r=+0.462, p=0.0023`）は、同語長・同頻度の非ラベル一般語幹より本当に強いか？・W3/W4】`Wall U2` が図版ラベル固有の領域間結合か、語彙全体の一般的な頻度階層かを厳格な非ラベル対照群で検証する。（W3/W4）",
-        "why_new_ja": "`Wall U2` のクロスセクション結合が図版ラベルに固有の現象かを厳密に確認できる。",
+        "id": "Q2_HerbalA_Content_Vocab_Leaf_vs_FacingSpread_vs_Conjoint",
+        "title_ja": "疑問2：【堅実2・`Exp752` の薬草A内容語彙共有（`R/V p=0.0254`）は、同一葉の表裏に固有か、見開き（`fNv`↔`f(N+1)r`）や共役バイフォリオでも同様に起きているか？・W3/W4】書記1の薬草Aで内容語彙 Jaccard を「表裏・見開き・共役・遠方」の4水準で一斉比較し、薬草ページの物理的まとまり単位を確定する。（W3/W4）",
+        "why_new_ja": "薬草Aの語彙共有が1葉表裏の物理単位か、見開き・羊皮紙シート単位かを直接切り分けられる。",
     },
     {
-        "id": "Q3_Zodiac_12Month_LOMO_Circular_Phase_vs_Solar_Declination_and_4Elements",
-        "title_ja": "疑問3：【本丸・`Exp751` で検出された黄道12ヶ月連続正弦波（`R^2=0.778, p=0.0040`）は、1ヶ月抜き交差検証（`LOMO`）で未知の月の角度を予測でき、太陽赤緯（日照時間）と中世四元素（火・土・風・水＝温冷×乾湿）のどちらに一致するか？・W1/W3/W4】黄道12葉の2D座標から未知の月の位相をブラインド予測し、物理的太陽赤緯モデル vs 占星術的四元素（`Hot/Cold × Wet/Dry`）モデルを直接対決させる。（W1/W3/W4）",
-        "why_new_ja": "黄道帯の強い周期信号が「季節（太陽高度・日照）」なのか「中世四元素の2軸体系」なのかをブラインド交差検証で直接識別できる。",
+        "id": "Q3_Zodiac_Cyclic_Rebound_vs_Linear_Folio_Drift_and_Diagram_Counts",
+        "title_ja": "疑問3：【本丸・`Exp754` の太陽赤緯信号（`r=+0.800`）は「単なる書記のページ順直線ドリフト（`f70v2→f73v`）」で説明できるか、それとも冬至（射手・山羊）から魚・牡羊への「周期的な再上昇（巡回回帰）」が直線ドリフトを反証するか？・W1/W3/W4】直線ドリフト・二次曲線・太陽赤緯（北緯45度日照時間）・図版要素数（ニンフ数・リング語数）を同一モデル比較（AIC/偏相関）で直接対決させる。（W1/W3/W4）",
+        "why_new_ja": "「黄道12葉のページ順に沿って書記の癖が単調変化しただけ」という最大の交絡仮説を、周期回帰と日照モデルで直接検証・反証できる。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
+        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
     },
 ]
 
@@ -382,6 +382,7 @@ EXPLICIT_STATUS = {
     745: ("null", "Scribe-1 Herbal-A folio-level 2D (V:a, -l) coordinates show 0/32 raw and 0/32 partial BH-FDR survivors against 16D botanical visual features (n=85 folios, min q=0.300)"),
     746: ("null", "Open two-page facing spreads (fNv <-> f(N+1)r, n=50) show NULL 2D (V:a, -l) coherence (d2D=1.170 vs distant 1.226, MW p=0.389), confirming coherence is leaf-specific (R/V p=0.0406)"),
     747: ("null", "Line-edge-only (w_0 n=46 & W_last n=52) 16D botanical visual scan in Scribe-1 Herbal-A yields 0/32 raw and 0/32 partial BH-FDR survivors on BOTH edges (min q=0.829 / 0.907)"),
+    753: ("partial", "Pharma @Lf Herbal-A vs Q20 freq-rank correlation (r=+0.462) sits moderately above 2000x freq-matched non-label controls (r=+0.320, z=+1.48, p=0.0705 borderline), honestly narrowing Wall U2"),
 }
 
 

@@ -1,0 +1,192 @@
+{
+  "experiment": "Exp754_Zodiac_12Month_LOMO_Phase_vs_Solar_Declination_and_4Elements",
+  "months": [
+    {
+      "folio": "f70v2",
+      "sign": "Pisces",
+      "element": "Water",
+      "temp": "Cold",
+      "moist": "Wet",
+      "m": 0,
+      "va": 95.65,
+      "vl": 45.45,
+      "edy": 0.0,
+      "solar_decl_deg": -6.07
+    },
+    {
+      "folio": "f70v1",
+      "sign": "Aries",
+      "element": "Fire",
+      "temp": "Hot",
+      "moist": "Dry",
+      "m": 1,
+      "va": 88.89,
+      "vl": 62.5,
+      "edy": 0.08,
+      "solar_decl_deg": 6.07
+    },
+    {
+      "folio": "f71r",
+      "sign": "Taurus",
+      "element": "Earth",
+      "temp": "Cold",
+      "moist": "Dry",
+      "m": 2,
+      "va": 84.62,
+      "vl": 20.0,
+      "edy": 0.0588,
+      "solar_decl_deg": 16.57
+    },
+    {
+      "folio": "f71v",
+      "sign": "Gemini",
+      "element": "Air",
+      "temp": "Hot",
+      "moist": "Wet",
+      "m": 3,
+      "va": 100.0,
+      "vl": 0.0,
+      "edy": 0.0,
+      "solar_decl_deg": 22.64
+    },
+    {
+      "folio": "f72r1",
+      "sign": "Cancer",
+      "element": "Water",
+      "temp": "Cold",
+      "moist": "Wet",
+      "m": 4,
+      "va": 94.74,
+      "vl": 40.0,
+      "edy": 0.0435,
+      "solar_decl_deg": 22.64
+    },
+    {
+      "folio": "f72r2",
+      "sign": "Leo",
+      "element": "Fire",
+      "temp": "Hot",
+      "moist": "Dry",
+      "m": 5,
+      "va": 95.0,
+      "vl": 50.0,
+      "edy": 0.0323,
+      "solar_decl_deg": 16.57
+    },
+    {
+      "folio": "f72r3",
+      "sign": "Virgo",
+      "element": "Earth",
+      "temp": "Cold",
+      "moist": "Dry",
+      "m": 6,
+      "va": 88.46,
+      "vl": 75.0,
+      "edy": 0.0769,
+      "solar_decl_deg": 6.07
+    },
+    {
+      "folio": "f72v3",
+      "sign": "Libra",
+      "element": "Air",
+      "temp": "Hot",
+      "moist": "Wet",
+      "m": 7,
+      "va": 57.14,
+      "vl": 100.0,
+      "edy": 0.1471,
+      "solar_decl_deg": -6.07
+    },
+    {
+      "folio": "f72v2",
+      "sign": "Scorpio",
+      "element": "Water",
+      "temp": "Cold",
+      "moist": "Wet",
+      "m": 8,
+      "va": 57.14,
+      "vl": 16.67,
+      "edy": 0.129,
+      "solar_decl_deg": -16.57
+    },
+    {
+      "folio": "f72v1",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "temp": "Hot",
+      "moist": "Dry",
+      "m": 9,
+      "va": 31.25,
+      "vl": 75.0,
+      "edy": 0.1429,
+      "solar_decl_deg": -22.64
+    },
+    {
+      "folio": "f73r",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "temp": "Cold",
+      "moist": "Dry",
+      "m": 10,
+      "va": 40.91,
+      "vl": 66.67,
+      "edy": 0.2333,
+      "solar_decl_deg": -22.64
+    },
+    {
+      "folio": "f73v",
+      "sign": "Aquarius",
+      "element": "Air",
+      "temp": "Hot",
+      "moist": "Wet",
+      "m": 11,
+      "va": 35.29,
+      "vl": 66.67,
+      "edy": 0.1333,
+      "solar_decl_deg": -16.57
+    }
+  ],
+  "partA_lomo_harmonic": {
+    "va_lomo_r2": 0.6053,
+    "va_lomo_perm_p": 0.0014992503748125937,
+    "va_lomo_spearman_r": 0.69,
+    "vl_lomo_r2": -0.2543,
+    "vl_lomo_perm_p": 0.2098950524737631
+  },
+  "partB_competing_models": {
+    "M1_Solar_Declination": {
+      "va_spearman_r": 0.8,
+      "va_p": 0.001780545451689389,
+      "vl_spearman_r": -0.5248,
+      "vl_p": 0.07977471212699233,
+      "empirical_peak_month_idx": 3.31,
+      "empirical_peak_sign": "Gemini"
+    },
+    "M2_Medieval_4Elements": {
+      "va_anova_F": 0.196,
+      "va_anova_p": 0.8958971390133378,
+      "va_hot_cold_p": 0.8725590308923818,
+      "va_wet_dry_p": 0.5745038102346656,
+      "vl_anova_F": 0.464,
+      "vl_anova_p": 0.7152093535944801,
+      "vl_hot_cold_p": 0.3768039278697133,
+      "vl_wet_dry_p": 0.33497274465939986
+    },
+    "M3_Binary_Solstice_Step": {
+      "va_step_r2": 0.3149,
+      "va_step_mw_p": 0.03701222216830133,
+      "pre_mean": 92.29,
+      "post_mean": 62.4913
+    }
+  },
+  "summary": {
+    "va_lomo_r2": 0.6053,
+    "va_lomo_perm_p": 0.0014992503748125937,
+    "solar_decl_r": 0.8,
+    "solar_decl_p": 0.001780545451689389,
+    "four_elem_va_p": 0.8958971390133378,
+    "step_r2": 0.3149,
+    "peak_sign": "Gemini"
+  },
+  "historical_plaintext_words_claimed": 0
+}

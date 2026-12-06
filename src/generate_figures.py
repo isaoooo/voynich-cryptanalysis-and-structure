@@ -21436,6 +21436,87 @@ def build_fig236_exp749_751(r749: dict, r750: dict, r751: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig237_exp752_754(r752: dict, r753: dict, r754: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 237: Herbal-A R/V 3-Channel Decomposition (Exp752), Pharma @Lf Freq-Matched Control (Exp753) & Zodiac 12-Month Solar Declination vs 4-Element Grid (Exp754)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 237 — Herbal-A R/V Decomp (Exp752), Pharma Control (Exp753) &amp; Zodiac Solar Declination (Exp754)</text>')
+    lines.append('  <text x="28" y="53" class="note">Herbal-A R/V is driven by -l (p=0.026) &amp; content vocab (p=0.025); Pharma Lf vs freq-matched ctrl p=0.071; Zodiac V:a tracks 0-param Solar Declination r=+0.800 (p=0.0018) vs 4-Elem NULL.</text>')
+
+    # Panel A (Top-Left): Exp752 Herbal-A Same-Leaf R/V 3-Channel Decomposition
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp752: Herbal-A Same-Leaf R/V (n=42) 3-Channel Split</text>')
+    ax0 = 152.0
+    ch = r752["channels"]
+    a_rows = [
+        ("Axis 1 (V:a) |dz|", ch["Axis1_Va_abs_dz"]["rv_mean"] / ch["Axis1_Va_abs_dz"]["dist_mean"], f"{ch['Axis1_Va_abs_dz']['rv_mean']:.3f} vs {ch['Axis1_Va_abs_dz']['dist_mean']:.3f} (p={ch['Axis1_Va_abs_dz']['mw_p']:.3f} NULL)", "#94a3b8"),
+        ("Axis 2 (-l) |dz|", ch["Axis2_L_abs_dz"]["rv_mean"] / ch["Axis2_L_abs_dz"]["dist_mean"], f"{ch['Axis2_L_abs_dz']['rv_mean']:.3f} vs {ch['Axis2_L_abs_dz']['dist_mean']:.3f} (p={ch['Axis2_L_abs_dz']['mw_p']:.4f}*)", "#059669"),
+        ("Vocab Jaccard", ch["Content_Vocab_Jaccard"]["rv_mean"] / ch["Content_Vocab_Jaccard"]["dist_mean"], f"{ch['Content_Vocab_Jaccard']['rv_mean']:.4f} vs {ch['Content_Vocab_Jaccard']['dist_mean']:.4f} (p={ch['Content_Vocab_Jaccard']['mw_p']:.4f}*)", "#2563eb"),
+    ]
+    for idx, (lbl, rat, txt, col) in enumerate(a_rows):
+        yc = 122 + idx * 36
+        bw = min(max(rat * 80.0, 10.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="248" class="axis" style="font-size:7.1px;fill:#059669">Herbal-A R/V leaves share Axis 2 (-l) &amp; content stems, NOT Axis 1 (V:a).</text>')
+
+    # Panel B (Bottom-Left): Exp753 Pharma @Lf vs Freq-Matched Non-Label Control
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp753: Pharma @Lf Freq-Rank vs Matched Non-Label Ctrl</text>')
+    bx0 = 158.0
+    s53 = r753["summary"]
+    b_rows = [
+        ("Pharma @Lf (n=41)", s53["lf_r"], f"r={s53['lf_r']:+.3f} (both={r753['pharma_lf']['both_present_pct']:.1f}%)", "#059669"),
+        ("Matched Ctrl (2000x)", s53["ctrl_mean_r"], f"r={s53['ctrl_mean_r']:+.3f} +/- {r753['freq_matched_non_label_2000x']['sd_r']:.3f} (z={s53['lf_z_over_ctrl']:+.2f}, p={s53['p_lf_gt_ctrl']:.3f})", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 338 + idx * 38
+        bw = min(max(rv * 180.0, 10.0), 105.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="424" class="axis" style="font-size:7.1px;fill:#d97706">Honest narrowing: much of Wall U2 (+0.46) reflects shared-lexicon freq hierarchy</text>')
+    lines.append('  <text x="40" y="442" class="axis" style="font-size:7.1px;fill:#334155">(matched ctrl +0.32; Lf lift z=+1.48, p=0.071 borderline).</text>')
+
+    # Panel C (Right): Exp754 Zodiac 12-Month Solar Declination vs 4-Element Grid & Binary Step
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp754 (Core): Zodiac 12m V:a vs Solar Declination</text>')
+    # Plot 12 months V:a as mini bar/point profile
+    px0, pw, py0, ph = 502.0, 366.0, 114.0, 130.0
+    lines.append(f'  <rect x="{px0:.1f}" y="{py0:.1f}" width="{pw:.1f}" height="{ph:.1f}" fill="#ffffff" stroke="#cbd5e1"/>')
+    ms = r754["months"]
+    pts_va, pts_dc = [], []
+    for idx, mr in enumerate(ms):
+        x = px0 + 16.0 + idx * (pw - 32.0) / 11.0
+        yv = py0 + ph - 12.0 - (mr["va"] / 100.0) * (ph - 24.0)
+        yd = py0 + ph - 12.0 - ((mr["solar_decl_deg"] + 24.0) / 48.0) * (ph - 24.0)
+        pts_va.append(f"{x:.1f},{yv:.1f}")
+        pts_dc.append(f"{x:.1f},{yd:.1f}")
+        lines.append(f'  <circle cx="{x:.1f}" cy="{yv:.1f}" r="3.2" fill="#059669"/>')
+        lines.append(f'  <text x="{x:.1f}" y="{py0 + ph + 12:.1f}" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">{mr["sign"][:3]}</text>')
+    lines.append(f'  <polyline points="{" ".join(pts_va)}" fill="none" stroke="#059669" stroke-width="1.8"/>')
+    lines.append(f'  <polyline points="{" ".join(pts_dc)}" fill="none" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4,3"/>')
+    lines.append('  <text x="506" y="128" class="val" style="font-size:6.8px;fill:#059669">Solid: Zodiac @Lz V:a%</text>')
+    lines.append('  <text x="660" y="128" class="val" style="font-size:6.8px;fill:#d97706">Dashed: Solar Declination (0-param)</text>')
+
+    lines.append('  <line x1="480" y1="274" x2="882" y2="274" stroke="#cbd5e1" stroke-width="1"/>')
+    s54 = r754["summary"]
+    pb = r754["partB_competing_models"]
+    lines.append('  <text x="482" y="296" class="subtitle" style="font-size:8.8px">Head-to-Head Model Verdict (12 Months):</text>')
+    lines.append(f'  <text x="482" y="320" class="val" style="font-size:7.3px;fill:#059669">• Strict LOMO Harmonic: R2={s54["va_lomo_r2"]:+.3f} (perm p={s54["va_lomo_perm_p"]:.4f}), r={r754["partA_lomo_harmonic"]["va_lomo_spearman_r"]:+.3f}</text>')
+    lines.append(f'  <text x="482" y="342" class="val" style="font-size:7.3px;fill:#059669">• M1 Solar Declination (0-param): r={s54["solar_decl_r"]:+.3f} (p={s54["solar_decl_p"]:.4f}), peak ~{s54["peak_sign"]}</text>')
+    lines.append(f'  <text x="482" y="364" class="axis" style="font-size:7.2px;fill:#dc2626">• M2 Medieval 4-Elements: TOTAL NULL (V:a F={pb["M2_Medieval_4Elements"]["va_anova_F"]:.2f}, p={s54["four_elem_va_p"]:.3f}; -l p={pb["M2_Medieval_4Elements"]["vl_anova_p"]:.3f})</text>')
+    lines.append(f'  <text x="482" y="386" class="axis" style="font-size:7.2px;fill:#d97706">• M3 Binary Solstice Step: R2={s54["step_r2"]:.3f} (half the continuous sinusoid!)</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:7.0px;fill:#1e293b">Zodiac V:a tracks continuous annual solar altitude/daylight, NOT 4-element humors.</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 754 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.117.0 (Exp752-754): Herbal-A R/V=-l+vocab; Pharma Lf ctrl p=0.071; Zodiac V:a tracks 0-param Solar Declination r=+0.800 (LOMO R2=+0.605, 4-Elements NULL).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22176,6 +22257,9 @@ def generate_figures() -> list[Path]:
     r749 = json.loads((RESULTS_DIR / "exp749_section_stratified_same_leaf_rv_2d_coherence.json").read_text(encoding="utf-8"))
     r750 = json.loads((RESULTS_DIR / "exp750_750exp_milestone_strict_freq_matched_wlast_by_6_diagram_classes.json").read_text(encoding="utf-8"))
     r751 = json.loads((RESULTS_DIR / "exp751_750exp_grand_milestone_hoax7_hybrid_vs_ms408_3_untuned_tests.json").read_text(encoding="utf-8"))
+    r752 = json.loads((RESULTS_DIR / "exp752_herbalA_same_leaf_rv_axis1_axis2_vs_vocab_decomposition.json").read_text(encoding="utf-8"))
+    r753 = json.loads((RESULTS_DIR / "exp753_pharma_lf_herbalA_q20_freqrank_vs_nonlabel_control.json").read_text(encoding="utf-8"))
+    r754 = json.loads((RESULTS_DIR / "exp754_zodiac_12month_lomo_phase_vs_solar_declination_and_4elements.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22414,6 +22498,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig234_exp743_745_745exp_milestone_conjoint_repeat_and_16dnull.svg", build_fig234_exp743_745(r743, r744, r745)),
         (FIGURES_DIR / "fig235_exp746_748_235fig_milestone_spread_edge16d_and_2family.svg", build_fig235_exp746_748(r746, r747, r748)),
         (FIGURES_DIR / "fig236_exp749_751_750exp_grand_milestone_rv_6class_and_hoax7.svg", build_fig236_exp749_751(r749, r750, r751)),
+        (FIGURES_DIR / "fig237_exp752_754_herbal_rv_decomp_pharma_ctrl_and_solar_decl.svg", build_fig237_exp752_754(r752, r753, r754)),
     ]
     written = []
     for path, content in outputs:

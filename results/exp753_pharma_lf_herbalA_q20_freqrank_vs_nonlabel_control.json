@@ -1,0 +1,28 @@
+{
+  "experiment": "Exp753_Pharma_Lf_HerbalA_Q20_FreqRank_vs_NonLabel_Control",
+  "pharma_lf": {
+    "n_stems": 41,
+    "spearman_r": 0.4621,
+    "spearman_p": 0.0023529969030670434,
+    "both_present_pct": 51.22
+  },
+  "non_label_all": {
+    "n_stems": 1737,
+    "spearman_r": -0.5443,
+    "spearman_p": 1.4107379869644804e-134
+  },
+  "freq_matched_non_label_2000x": {
+    "mean_r": 0.3203,
+    "sd_r": 0.0957,
+    "lf_z_over_ctrl": 1.48,
+    "p_lf_gt_ctrl": 0.0704647676161919,
+    "both_present_pct": 42.01
+  },
+  "summary": {
+    "lf_r": 0.4621,
+    "ctrl_mean_r": 0.3203,
+    "lf_z_over_ctrl": 1.48,
+    "p_lf_gt_ctrl": 0.0704647676161919
+  },
+  "historical_plaintext_words_claimed": 0
+}

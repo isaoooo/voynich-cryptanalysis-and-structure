@@ -1,0 +1,28 @@
+{
+  "experiment": "Exp752_HerbalA_SameLeaf_RV_Axis1_Axis2_vs_Vocab_Decomposition",
+  "n_rv": 42,
+  "n_dist": 431,
+  "channels": {
+    "Axis1_Va_abs_dz": {
+      "rv_mean": 0.8871,
+      "dist_mean": 1.02,
+      "mw_p": 0.2059004936193412
+    },
+    "Axis2_L_abs_dz": {
+      "rv_mean": 0.8229,
+      "dist_mean": 1.0863,
+      "mw_p": 0.02636613316275011
+    },
+    "Content_Vocab_Jaccard": {
+      "rv_mean": 0.077,
+      "dist_mean": 0.0608,
+      "mw_p": 0.025410246493012437
+    }
+  },
+  "summary": {
+    "axis1_va_p": 0.2059004936193412,
+    "axis2_l_p": 0.02636613316275011,
+    "vocab_jacc_p": 0.025410246493012437
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -767,6 +767,9 @@ from exp748_235fig_milestone_final_2family_origin_scorecard_6_walls import run_e
 from exp749_section_stratified_same_leaf_rv_2d_coherence import run_exp749
 from exp750_750exp_milestone_strict_freq_matched_wlast_by_6_diagram_classes import run_exp750
 from exp751_750exp_grand_milestone_hoax7_hybrid_vs_ms408_3_untuned_tests import run_exp751
+from exp752_herbalA_same_leaf_rv_axis1_axis2_vs_vocab_decomposition import run_exp752
+from exp753_pharma_lf_herbalA_q20_freqrank_vs_nonlabel_control import run_exp753
+from exp754_zodiac_12month_lomo_phase_vs_solar_declination_and_4elements import run_exp754
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -776,7 +779,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.116.0 — 751 Experiments, 236 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.117.0 — 754 Experiments, 237 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1545,6 +1548,9 @@ def main():
     r749 = run_exp749()
     r750 = run_exp750()
     r751 = run_exp751()
+    r752 = run_exp752()
+    r753 = run_exp753()
+    r754 = run_exp754()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2506,6 +2512,9 @@ def main():
             "exp749_herbalA_rv_p": r749["summary"]["herbalA_rv_p"],
             "exp750_non_pharma_or": r750["summary"]["non_pharma_wlast_or"],
             "exp751_ms408_untuned_3walls": r751["summary"]["ms408_untuned_3walls"],
+            "exp752_herbalA_rv_l_p": r752["summary"]["axis2_l_p"],
+            "exp753_lf_gt_ctrl_p": r753["summary"]["p_lf_gt_ctrl"],
+            "exp754_solar_decl_r": r754["summary"]["solar_decl_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

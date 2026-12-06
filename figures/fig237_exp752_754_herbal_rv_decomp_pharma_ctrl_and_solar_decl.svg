@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 237: Herbal-A R/V 3-Channel Decomposition (Exp752), Pharma @Lf Freq-Matched Control (Exp753) &amp; Zodiac 12-Month Solar Declination vs 4-Element Grid (Exp754)">
+  <title>Figure 237: Herbal-A R/V 3-Channel Decomposition (Exp752), Pharma @Lf Freq-Matched Control (Exp753) &amp; Zodiac 12-Month Solar Declination vs 4-Element Grid (Exp754)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 237 — Herbal-A R/V Decomp (Exp752), Pharma Control (Exp753) &amp; Zodiac Solar Declination (Exp754)</text>
+  <text x="28" y="53" class="note">Herbal-A R/V is driven by -l (p=0.026) &amp; content vocab (p=0.025); Pharma Lf vs freq-matched ctrl p=0.071; Zodiac V:a tracks 0-param Solar Declination r=+0.800 (p=0.0018) vs 4-Elem NULL.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp752: Herbal-A Same-Leaf R/V (n=42) 3-Channel Split</text>
+  <text x="144.0" y="126" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Axis 1 (V:a) |dz|</text>
+  <rect x="152.0" y="117" width="69.6" height="10" rx="2" fill="#94a3b8"/>
+  <text x="226.6" y="126" class="val" style="font-size:6.8px">0.887 vs 1.020 (p=0.206 NULL)</text>
+  <text x="144.0" y="162" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Axis 2 (-l) |dz|</text>
+  <rect x="152.0" y="153" width="60.6" height="10" rx="2" fill="#059669"/>
+  <text x="217.6" y="162" class="val" style="font-size:6.8px">0.823 vs 1.086 (p=0.0264*)</text>
+  <text x="144.0" y="198" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Vocab Jaccard</text>
+  <rect x="152.0" y="189" width="101.3" height="10" rx="2" fill="#2563eb"/>
+  <text x="258.3" y="198" class="val" style="font-size:6.8px">0.0770 vs 0.0608 (p=0.0254*)</text>
+  <text x="40" y="248" class="axis" style="font-size:7.1px;fill:#059669">Herbal-A R/V leaves share Axis 2 (-l) &amp; content stems, NOT Axis 1 (V:a).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp753: Pharma @Lf Freq-Rank vs Matched Non-Label Ctrl</text>
+  <text x="150.0" y="342" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Pharma @Lf (n=41)</text>
+  <rect x="158.0" y="333" width="83.2" height="10" rx="2" fill="#059669"/>
+  <text x="246.2" y="342" class="val" style="font-size:6.8px">r=+0.462 (both=51.2%)</text>
+  <text x="150.0" y="380" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Matched Ctrl (2000x)</text>
+  <rect x="158.0" y="371" width="57.7" height="10" rx="2" fill="#d97706"/>
+  <text x="220.7" y="380" class="val" style="font-size:6.8px">r=+0.320 +/- 0.096 (z=+1.48, p=0.070)</text>
+  <text x="40" y="424" class="axis" style="font-size:7.1px;fill:#d97706">Honest narrowing: much of Wall U2 (+0.46) reflects shared-lexicon freq hierarchy</text>
+  <text x="40" y="442" class="axis" style="font-size:7.1px;fill:#334155">(matched ctrl +0.32; Lf lift z=+1.48, p=0.071 borderline).</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp754 (Core): Zodiac 12m V:a vs Solar Declination</text>
+  <rect x="502.0" y="114.0" width="366.0" height="130.0" fill="#ffffff" stroke="#cbd5e1"/>
+  <circle cx="518.0" cy="130.6" r="3.2" fill="#059669"/>
+  <text x="518.0" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Pis</text>
+  <circle cx="548.4" cy="137.8" r="3.2" fill="#059669"/>
+  <text x="548.4" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Ari</text>
+  <circle cx="578.7" cy="142.3" r="3.2" fill="#059669"/>
+  <text x="578.7" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Tau</text>
+  <circle cx="609.1" cy="126.0" r="3.2" fill="#059669"/>
+  <text x="609.1" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Gem</text>
+  <circle cx="639.5" cy="131.6" r="3.2" fill="#059669"/>
+  <text x="639.5" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Can</text>
+  <circle cx="669.8" cy="131.3" r="3.2" fill="#059669"/>
+  <text x="669.8" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Leo</text>
+  <circle cx="700.2" cy="138.2" r="3.2" fill="#059669"/>
+  <text x="700.2" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Vir</text>
+  <circle cx="730.5" cy="171.4" r="3.2" fill="#059669"/>
+  <text x="730.5" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Lib</text>
+  <circle cx="760.9" cy="171.4" r="3.2" fill="#059669"/>
+  <text x="760.9" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Sco</text>
+  <circle cx="791.3" cy="198.9" r="3.2" fill="#059669"/>
+  <text x="791.3" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Sag</text>
+  <circle cx="821.6" cy="188.6" r="3.2" fill="#059669"/>
+  <text x="821.6" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Cap</text>
+  <circle cx="852.0" cy="194.6" r="3.2" fill="#059669"/>
+  <text x="852.0" y="256.0" text-anchor="middle" class="axis" style="font-size:6.2px;fill:#334155">Aqu</text>
+  <polyline points="518.0,130.6 548.4,137.8 578.7,142.3 609.1,126.0 639.5,131.6 669.8,131.3 700.2,138.2 730.5,171.4 760.9,171.4 791.3,198.9 821.6,188.6 852.0,194.6" fill="none" stroke="#059669" stroke-width="1.8"/>
+  <polyline points="518.0,192.4 548.4,165.6 578.7,142.4 609.1,129.0 639.5,129.0 669.8,142.4 700.2,165.6 730.5,192.4 760.9,215.6 791.3,229.0 821.6,229.0 852.0,215.6" fill="none" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="506" y="128" class="val" style="font-size:6.8px;fill:#059669">Solid: Zodiac @Lz V:a%</text>
+  <text x="660" y="128" class="val" style="font-size:6.8px;fill:#d97706">Dashed: Solar Declination (0-param)</text>
+  <line x1="480" y1="274" x2="882" y2="274" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="296" class="subtitle" style="font-size:8.8px">Head-to-Head Model Verdict (12 Months):</text>
+  <text x="482" y="320" class="val" style="font-size:7.3px;fill:#059669">• Strict LOMO Harmonic: R2=+0.605 (perm p=0.0015), r=+0.690</text>
+  <text x="482" y="342" class="val" style="font-size:7.3px;fill:#059669">• M1 Solar Declination (0-param): r=+0.800 (p=0.0018), peak ~Gemini</text>
+  <text x="482" y="364" class="axis" style="font-size:7.2px;fill:#dc2626">• M2 Medieval 4-Elements: TOTAL NULL (V:a F=0.20, p=0.896; -l p=0.715)</text>
+  <text x="482" y="386" class="axis" style="font-size:7.2px;fill:#d97706">• M3 Binary Solstice Step: R2=0.315 (half the continuous sinusoid!)</text>
+  <text x="482" y="424" class="axis" style="font-size:7.0px;fill:#1e293b">Zodiac V:a tracks continuous annual solar altitude/daylight, NOT 4-element humors.</text>
+  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 754 experiments.</text>
+  <text x="28" y="498" class="note">v15.117.0 (Exp752-754): Herbal-A R/V=-l+vocab; Pharma Lf ctrl p=0.071; Zodiac V:a tracks 0-param Solar Declination r=+0.800 (LOMO R2=+0.605, 4-Elements NULL).</text>
+</svg>

@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 751,
-  "n_edges": 1095,
+  "n_nodes": 754,
+  "n_edges": 1098,
   "status_counts": {
     "refuted": 42,
-    "supported": 610,
+    "supported": 612,
     "null": 81,
-    "partial": 18
+    "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 879,
+    "derived_from": 881,
     "refutes": 17,
     "synthesizes": 164,
-    "narrows": 35
+    "narrows": 36
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -25258,7 +25258,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp752",
+          "exp_num": 752,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp750",
@@ -25313,6 +25319,86 @@
           "exp_id": "Exp748",
           "exp_num": 748,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp753",
+          "exp_num": 753,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp754",
+          "exp_num": 754,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp752",
+      "exp_num": 752,
+      "title": "Exp752_HerbalA_SameLeaf_RV_Axis1_Axis2_vs_Vocab_Decomposition",
+      "headline": "Exp752 (Solid 1): Decomposing Herbal-A Same-Leaf (R/V) Coherence Into Axis 1 (V:a), Axis 2 (-l), and Peeled Content-Stem Vocabulary Jaccard",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 237",
+      "script": "src/exp752_herbalA_same_leaf_rv_axis1_axis2_vs_vocab_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp749",
+          "exp_num": 749,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp753",
+      "exp_num": 753,
+      "title": "Exp753_Pharma_Lf_HerbalA_Q20_FreqRank_vs_NonLabel_Control",
+      "headline": "Exp753 (Solid 2): Pharma @Lf -> Herbal-A vs Q20 Frequency-Rank Correlation vs Length- & Frequency-Matched Non-Label Prose Controls",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "partial",
+      "status_reason": "Pharma @Lf Herbal-A vs Q20 freq-rank correlation (r=+0.462) sits moderately above 2000x freq-matched non-label controls (r=+0.320, z=+1.48, p=0.0705 borderline), honestly narrowing Wall U2",
+      "figure": "Fig. 237",
+      "script": "src/exp753_pharma_lf_herbalA_q20_freqrank_vs_nonlabel_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp751",
+          "exp_num": 751,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp754",
+      "exp_num": 754,
+      "title": "Exp754_Zodiac_12Month_LOMO_Phase_vs_Solar_Declination_and_4Elements",
+      "headline": "Exp754 (Core Bet): Zodiac 12-Month Leave-One-Month-Out (LOMO) Circular Phase Prediction — Physical Solar Declination vs Medieval 4-Element Humoral Grid",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 237",
+      "script": "src/exp754_zodiac_12month_lomo_phase_vs_solar_declination_and_4elements.py",
+      "parents": [
+        {
+          "exp_id": "Exp751",
+          "exp_num": 751,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -35172,6 +35258,33 @@
       "target_num": 751,
       "relation": "synthesizes",
       "note": "750-Exp Grand Milestone Hoax7 Hybrid adversarial stress-test vs MS 408: Hoax7 reaches 8/10 text/memory gates (MS408 9/10) yet collapses 0/3 vs MS408 3/3 on untuned physical-anchor walls (Zodiac R2=0.778, Pharma r=+0.462, Unseen Cosmo 0.703)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp749",
+      "target": "Exp752",
+      "source_num": 749,
+      "target_num": 752,
+      "relation": "derived_from",
+      "note": "Decomposes Herbal-A same-leaf R/V coherence (n=42) into Axis 2 (-l, p=0.0264) + content-stem Jaccard (p=0.0254), while Axis 1 (V:a) is NULL (p=0.206)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp751",
+      "target": "Exp753",
+      "source_num": 751,
+      "target_num": 753,
+      "relation": "narrows",
+      "note": "Freq-matched non-label control (2000x r=+0.320 vs Pharma @Lf +0.462, z=+1.48 p=0.0705) honestly narrows Wall U2",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp751",
+      "target": "Exp754",
+      "source_num": 751,
+      "target_num": 754,
+      "relation": "derived_from",
+      "note": "Strict LOMO harmonic R2=+0.605 (p=0.0015) and 0-param Solar Declination r=+0.800 (p=0.0018, peak ~Gemini) decisively beat Medieval 4-Element ANOVA (p=0.896 NULL) and Binary Solstice Step (R2=0.315)",
       "evidence_source": "curated"
     }
   ]

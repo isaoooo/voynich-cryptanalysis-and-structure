@@ -371,6 +371,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (737, 750, "derived_from", "750-Exp Milestone strict 5..50 freq-matched W_last lock broken down by 6 individual diagram classes: 5/6 classes sig p<0.05 (Lf 5.35, Lc 5.56, Lt 5.71, Ln 2.07, Lz 2.56; NonPharma 4-Class OR=2.32, p=1.1e-8)"),
     (748, 751, "synthesizes", "750-Exp Grand Milestone Hoax7 Hybrid adversarial stress-test vs MS 408: Hoax7 reaches 8/10 text/memory gates (MS408 9/10) yet collapses 0/3 vs MS408 3/3 on untuned physical-anchor walls (Zodiac R2=0.778, Pharma r=+0.462, Unseen Cosmo 0.703)"),
     (736, 751, "derived_from", "Extends Exp736 10-gate Hoax6 showdown with same-line exact stem repeat (Hoax7) plus 3 untuned physical-anchor walls"),
+    (749, 752, "derived_from", "Decomposes Herbal-A same-leaf R/V coherence (n=42) into Axis 2 (-l, p=0.0264) + content-stem Jaccard (p=0.0254), while Axis 1 (V:a) is NULL (p=0.206)"),
+    (751, 753, "narrows", "Freq-matched non-label control (2000x r=+0.320 vs Pharma @Lf +0.462, z=+1.48 p=0.0705) honestly narrows Wall U2"),
+    (751, 754, "derived_from", "Strict LOMO harmonic R2=+0.605 (p=0.0015) and 0-param Solar Declination r=+0.800 (p=0.0018, peak ~Gemini) decisively beat Medieval 4-Element ANOVA (p=0.896 NULL) and Binary Solstice Step (R2=0.315)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
