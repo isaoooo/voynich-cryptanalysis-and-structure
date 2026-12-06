@@ -1,5 +1,5 @@
 {
-  "version": "15.91.0",
+  "version": "15.92.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -864,6 +864,9 @@
     "exp673_f86v6_vs_long_paras_l0pf_or": 5.22,
     "exp674_stars_L2plus_vs_L1_qo_or": 4.611,
     "exp675_f86v6_l0_vs_body_pf_or": 48.11,
-    "exp676_balneo_non_in_lofo_auroc": 0.84
+    "exp676_balneo_non_in_lofo_auroc": 0.84,
+    "exp677_non_m_line1_o_surge_or": 3.679,
+    "exp678_balneo_only2_edy_ar_auroc": 0.8,
+    "exp679_f86v6_codex_rank": 1
   }
 }

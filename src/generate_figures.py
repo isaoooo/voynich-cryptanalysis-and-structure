@@ -19472,6 +19472,79 @@ def build_fig211_exp674_676(r674: dict, r675: dict, r676: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig212_exp677_679(r677: dict, r678: dict, r679: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 212 (v15.92.0): Dedicated Line-1 Post-Header Grammar o- 3.68x / qo- 0.28x (exp677), Balneo -edy/-ar Ablation & Label Null (exp678) & Full-MS #1/150 f86v6 Scan (exp679)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 212 — Line-1 Post-Header o- 3.68x Law (exp677), Balneo -edy/-ar Ablation (exp678) &amp; #1/150 f86v6 Scan (exp679)</text>')
+    lines.append('  <text x="28" y="53" class="note">With 100% prev -m removed, Line 1 flips W_0 from qo- (6.4%) to o- (24.9%, p=1.7e-14!); Only -edy/-ar hits 80% Balneo LOFO (@L NULL); f86v6 ranks #1/150 in MS 408!</text>')
+
+    # Panel A (Top-Left): Exp677 Line-1 vs Line-2+ 7-Class W_0 Onsets (100% Non-m)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp677: Line-1 vs Line-2+ W_0 Onsets (100% Non-m, chi2=99.2!)</text>')
+    on7 = r677["line1_replacement_onsets"]["by_onset"]
+    for i, k in enumerate(["o", "d", "qo", "s", "sh", "ch"]):
+        yc = 112 + i * 22
+        bw1 = max(3.0, (on7[k]["l1_pct"] / 30.0) * 145.0)
+        bw2 = max(3.0, (on7[k]["l2p_pct"] / 30.0) * 145.0)
+        col1 = "#059669" if k == "o" else ("#dc2626" if k == "qo" else "#2563eb")
+        lines.append(f'  <text x="64" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{k}-</text>')
+        lines.append(f'  <rect x="68" y="{yc - 6}" width="{bw1:.1f}" height="6" rx="1.5" fill="{col1}"/>')
+        lines.append(f'  <rect x="68" y="{yc + 1}" width="{bw2:.1f}" height="6" rx="1.5" fill="#94a3b8"/>')
+        lines.append(f'  <text x="220" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">L1 {on7[k]["l1_pct"]:4.1f}% vs L2+ {on7[k]["l2p_pct"]:4.1f}% (OR={on7[k]["l1_vs_l2p_or"]:.2f})</text>')
+    lines.append('  <text x="40" y="252" class="val" style="font-size:5.8px;fill:#059669">Line-0 -m==Body (p=0.64 NULL) | Non-m L1: o- 3.68x (p=1.7e-14), qo- 0.28x (p=4.1e-10)!</text>')
+
+    # Panel B (Bottom-Left): Exp678 Balneo Ablation LOFO & @L Label Null
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp678: Balneo LOFO Ablation &amp; Diagram Label (@L) Invariance</text>')
+    ab = r678["ablation_lofo"]
+    ab_rows = [
+        ("All 13 Non-in_n", ab["All_13_NonIn"]["auroc"], f"{ab['All_13_NonIn']['hits']}/20 (p={ab['All_13_NonIn']['mw_p']:.4f})", "#059669"),
+        ("Only 2 (-edy, -ar)", ab["Only_2_edy_ar"]["auroc"], f"{ab['Only_2_edy_ar']['hits']}/20 (p={ab['Only_2_edy_ar']['mw_p']:.4f})", "#2563eb"),
+        ("Drop -edy/-ar (11)", ab["Drop_edy_ar_11"]["auroc"], f"{ab['Drop_edy_ar_11']['hits']}/20 (p={ab['Drop_edy_ar_11']['mw_p']:.3f} NS)", "#94a3b8"),
+    ]
+    for i, (lbl, auc, note, col) in enumerate(ab_rows):
+        yc = 328 + i * 28
+        bw = max(4.0, (auc / 1.0) * 155.0)
+        lines.append(f'  <text x="140" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="144" y="{yc - 6}" width="{bw:.1f}" height="11" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{149 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">{auc:.2f} | {note}</text>')
+    lines.append('  <line x1="36" y1="414" x2="442" y2="414" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="434" class="val" style="font-size:5.9px;fill:#0f172a">Top Driver: -edy d=+1.89 (p=0.0017, r=+0.703) | p_o d=-0.98 | -ol d=-0.84 | -ar d=-0.83</text>')
+    lines.append('  <text x="40" y="452" class="axis" style="font-size:5.8px;fill:#475569">Diagram @L Labels (n=69 vs 66): 0/5 features echo prose mode (edy p=0.78, ar/or p=0.36 NULL)!</text>')
+    lines.append('  <text x="40" y="468" class="axis" style="font-size:5.7px;fill:#64748b">Proves Balneo modes are a prose-only morphological register driven primarily by -edy/-ar.</text>')
+
+    # Panel C (Right): Exp679 Full-MS 150-Folio Line-0 W_1..end p/f Density Scan
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp679 (勝負手): Full-MS Line-0 W_1..end p/f Scan (n=150 Folios)</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:6.0px;fill:#64748b">f86v6 ranks #1/150 codex-wide! (6-Sec chi2=46.9, p=6.0e-9; Q-Bound p=1.00 NULL)</text>')
+    for i, r in enumerate(r679["top15_folios"][:8]):
+        yc = 130 + i * 21
+        bw = max(4.0, (r["w1e_pf_pct"] / 68.0) * 170.0)
+        col = "#dc2626" if r["folio"] == "f86v6" else ("#2563eb" if r["sec"] in ("H_B", "Q14") else "#64748b")
+        lines.append(f'  <text x="548" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">#{i+1} {r["folio"]} ({r["sec"]})</text>')
+        lines.append(f'  <rect x="552" y="{yc - 5}" width="{bw:.1f}" height="10" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{557 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">{r["w1e_pf_pct"]:4.1f}% ({r["w1e_pf"]}/{r["w1e_n"]})</text>')
+    lines.append('  <line x1="480" y1="300" x2="884" y2="300" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="320" class="val" style="font-size:6.1px;fill:#2563eb">Section Ranking (Odd-&gt;Even r = +0.714):</text>')
+    sb = r679["section_breakdown"]["by_section"]
+    for i, s in enumerate(["Q14", "H_B", "H_A", "P", "S", "B"]):
+        yc = 338 + i * 17
+        bw = max(4.0, (sb[s]["pct"] / 35.0) * 160.0)
+        col = "#dc2626" if s == "Q14" else ("#2563eb" if s == "H_B" else "#64748b")
+        lines.append(f'  <text x="520" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">{s}</text>')
+        lines.append(f'  <rect x="524" y="{yc - 4}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{529 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:#0f172a">{sb[s]["pct"]:4.1f}% ({sb[s]["hits"]}/{sb[s]["n"]})</text>')
+    lines.append('  <text x="482" y="454" class="axis" style="font-size:5.8px;fill:#475569">Quire Boundary==Interior (17.9% vs 17.9%, p=1.00) | Recto==Verso (p=0.21) | Body p=0.11</text>')
+    lines.append('  <text x="482" y="470" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 679 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.92.0 (Exp677-679): Line-1 dedicated post-header o- 3.68x rule; Balneo -edy/-ar 80% LOFO (@L NULL); f86v6 #1/150 in MS 408.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -20137,6 +20210,9 @@ def generate_figures() -> list[Path]:
     r674 = json.loads((RESULTS_DIR / "exp674_stars_paragraph_length_w0_qo_depth_vs_type.json").read_text(encoding="utf-8"))
     r675 = json.loads((RESULTS_DIR / "exp675_f86v6_line0_pf_header_lexical_and_positional_anatomy.json").read_text(encoding="utf-8"))
     r676 = json.loads((RESULTS_DIR / "exp676_balneo_two_folio_modes_labels_layout_and_lofo.json").read_text(encoding="utf-8"))
+    r677 = json.loads((RESULTS_DIR / "exp677_line1_qo_suppression_non_m_control_and_replacement.json").read_text(encoding="utf-8"))
+    r678 = json.loads((RESULTS_DIR / "exp678_balneo_lofo_feature_ablation_and_label_echo.json").read_text(encoding="utf-8"))
+    r679 = json.loads((RESULTS_DIR / "exp679_full_ms_scan_line0_w1end_pf_header_density.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -20350,6 +20426,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig209_exp668_670_670exp_milestone_balneo_edy_ar_external_linelock_and_f86v6_scan.svg", build_fig209_exp668_670(r668, r669, r670)),
         (FIGURES_DIR / "fig210_exp671_673_210fig_milestone_balneo_folio_scale_and_paralen_control.svg", build_fig210_exp671_673(r671, r672, r673)),
         (FIGURES_DIR / "fig211_exp674_676_l1_l2_qo_jump_f86v6_pf_lexicon_and_balneo_lofo.svg", build_fig211_exp674_676(r674, r675, r676)),
+        (FIGURES_DIR / "fig212_exp677_679_line1_postheader_o_balneo_ablation_and_f86v6_rank1.svg", build_fig212_exp677_679(r677, r678, r679)),
     ]
     written = []
     for path, content in outputs:

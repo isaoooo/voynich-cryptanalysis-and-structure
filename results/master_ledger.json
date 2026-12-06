@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 676,
+  "n_experiments_indexed": 679,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Why_Line1_Suppresses_W0_qo_Across_All_3_CurrierB_Sections_Line0_m_vs_PostHeader_Slot",
-      "title_ja": "疑問1：【Exp674の新発見・W4】Exp674で星章（`2.4% → 10.2%, OR=4.61, p=1.7e-5`）・浴場（`18.2% → 37.6%`）・植物B（`6.1% → 14.3%`）の3章すべてで、**段落2行目（`Line 1`）だけ行頭 `qo-` が強く抑えられ、3行目（`Line 2`）から一気に跳ねる段差** が見つかった。これは1行目（`Line 0`）が `-m` で終わるせいなのか、それとも `Line 0` が `-m` で終わらない場合でも `Line 1` 自体に独自の「見出し直後ルール」があるのか？（W4）",
-      "why_new_ja": "`Line 0` の行末語尾（`-m` vs 非 `-m`）を統制すれば、既知の `-m → 次行 qo- 抑圧` の副産物か、独立した「段落2行目の専用文法」かが1発で決着する。"
+      "id": "Q1_680Exp_Milestone_Anatomy_of_Line1_PostHeader_o_Surge_CurrierA_and_Interior_Test",
+      "title_ja": "疑問1：【680実験マイルストーン・Exp677の新発見深掘り・W4】Exp677で直前行 `-m` を100%除外しても、**段落2行目（`Line 1`）だけ行頭 `W_0` が `qo-`（`6.4%`）から `o-`（`24.9%, 3.68倍, p=1.7e-14`）へ激変する「見出し直後ルール」** が見つかった。この `Line 1` の `o-` 急増は **Currier A（植物A・薬学）でも起きるか？ また `W_0` 1語目だけの現象か、それとも `Line 1` 全体（`W_1..end`）に広がるのか**？（W4）",
+      "why_new_ja": "段落の2行目が「1語目だけの左端遷移」か「2行目全体が別モード」かを切り分け、Currier A/Bの普遍性を確定できる。"
     },
     {
-      "id": "Q2_Feature_Drivers_and_Label_Echo_of_Balneo_85pct_Non_in_LOFO_Two_Folio_Modes",
-      "title_ja": "疑問2：【Exp676の浴場2モード85%盲検LOFOの深掘り・W3/W4】Exp676で浴場章20ページの2モードはページ構造・ラベル数が完全同一（9指標すべてNULL）なのに、`-in/-n` を100%抜いた語尾・語頭だけで **85.0%（AUROC=0.840, p=0.0057）** で盲検予測できた。この2モードを最も強く分けている具体的な語尾・語頭は何か？ またその違いは同じページの図表ラベル（`@L`）にも反映されているか？（W3/W4）",
-      "why_new_ja": "浴場章の2大ページモードを駆動する最小特徴セットと図表ラベルとの連動を確定できる。"
+      "id": "Q2_Is_Line1_o_Surge_Caused_by_Line0_W0_pf_Vertical_Prefix_Loop_Exp458_464",
+      "title_ja": "疑問2：【Exp677 vs Exp458/464の交絡検証・W4】段落1行目（`Line 0`）の先頭語 `W_0` は多くが飾り文字 `p/f` で始まる。では `Line 1` の `W_0 o-` 急増（`3.68倍`）は **`Line 0` の先頭が `p/f` の直後だけで起きる縦ループ（`p/f → o-`）なのか、それとも `Line 0` が `p/f` で始まらない段落でも同じように `o-` が急増するのか**？（W4）",
+      "why_new_ja": "既知の左端縦ループ（Exp458/464）による副産物か、独立した「段落2行目の構文規則」かを1発で切り分けられる。"
     },
     {
-      "id": "Q3_CodexWide_Scan_of_Line0_W1end_pf_Header_Density_Across_All_206_Folios",
-      "title_ja": "疑問3：【Exp675後の全手稿スキャン・W3】Exp675で `f86v6` は1行目の2語目以降（`W_1..end`）でも `62.5%` の高率で `p/f` を維持し（`H_B 25.3%` の4.9倍、`S 16.3%` の8.6倍）、しかもその62.5%が他ページの1行目にも出る標準見出し語だった。全206ページの中で、`f86v6` と同じく `W_1..end` の `p/f` 密度が飛び抜けて高いページはどこに集中しているか（折込・章境界・特定書記）？（W3）",
-      "why_new_ja": "高密度 `Line-0 p/f` ページの全手稿分布を地図化すれば、見出し行を強調する書記・折込上のルールが見える。"
+      "id": "Q3_External_Benchmark_of_MS408_3Stage_Paragraph_Opening_L0_L1_L2plus",
+      "title_ja": "疑問3：【勝負手・3段階段落構造の外部比較・W3/W4】MS 408 の段落は **1行目（`p/f` 見出し）→ 2行目（`o-` 開始）→ 3行目以降（`qo-` 本文）** という明確な3段階構造を持つことが判明した。中世ラテン語の料理書（Apicius）・本草詩（Macer）・医学書（Celsus）の段落でも「1行目≠2行目≠3行目以降」の3段階構造が起きるのかを直接比較する。（W3/W4）",
+      "why_new_ja": "3段階の段落冒頭構造が歴史的な処方・本草文書の定型なのか、MS 408 独自の記録フォーマットなのかを外部コーパスで直接判定できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp674–676で確定した `L1→L2` `qo-` 段差・`f86v6` 標準見出し語彙・浴場85%非`-in` LOFOを土台に、外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp677–679で確定した段落2行目の `o-` 急増法則・浴場 `-edy/-ar` 2特徴LOFO・`f86v6` 全手稿1位を土台に、外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -19449,6 +19449,111 @@
           "test_id": "exp676_balneo_label_count_mode_null_check",
           "role": "null_result",
           "raw_p": 0.3685,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 677,
+      "exp_id": "Exp677",
+      "script": "src/exp677_line1_qo_suppression_non_m_control_and_replacement.py",
+      "result_json": "results/exp677_line1_qo_suppression_non_m_control_and_replacement.json",
+      "figure": "Fig. 212",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (3/3) alongside 1 negative/null control(s)",
+      "title": "Exp677: Line-1 W_0 P:qo Suppression — Line-0 -m Confound Control & Replacement Onset",
+      "headline": "Exp677 (堅実1・W4): Why Does `Line 1` Suppress `W_0 P:qo` Across Currier-B (`Exp674`)? `Line-0 -m` Confound vs Dedicated Post-Header Rule",
+      "fdr_tests": [
+        {
+          "test_id": "exp677_non_m_pooled_L2plus_vs_L1_qo_fisher",
+          "role": "positive_claim",
+          "raw_p": 4.076e-10,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp677_non_m_line1_7class_onset_chi2",
+          "role": "positive_claim",
+          "raw_p": 3.741e-19,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp677_non_m_line1_o_surge_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.687e-14,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp677_line0_vs_body_m_rate_null_check",
+          "role": "null_result",
+          "raw_p": 0.6401,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 678,
+      "exp_id": "Exp678",
+      "script": "src/exp678_balneo_lofo_feature_ablation_and_label_echo.py",
+      "result_json": "results/exp678_balneo_lofo_feature_ablation_and_label_echo.json",
+      "figure": "Fig. 212",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Exp678: Balneo 85% Non-in_n LOFO Feature Ablation & Diagram Label (@L) Echo Test",
+      "headline": "Exp678 (堅実2・W3/W4): Feature-by-Feature Dissection of Balneo's 85.0% Non-`-in_n` LOFO (`Exp676`) & Diagram Label (`@L`) Mode-Echo Test",
+      "fdr_tests": [
+        {
+          "test_id": "exp678_balneo_only2_edy_ar_lofo_mwu",
+          "role": "positive_claim",
+          "raw_p": 0.01287,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp678_balneo_label_edy_echo_null_check",
+          "role": "null_result",
+          "raw_p": 0.7796,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 679,
+      "exp_id": "Exp679",
+      "script": "src/exp679_full_ms_scan_line0_w1end_pf_header_density.py",
+      "result_json": "results/exp679_full_ms_scan_line0_w1end_pf_header_density.json",
+      "figure": "Fig. 212",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp679 (勝負手): Full-Manuscript Scan of Line-0 W_1..end p/f Header Density",
+      "headline": "Exp679 (勝負手・W3): Full-Manuscript 206-Folio Scan of `Line-0 W_1..end` `p/f` Header Density (`Exp675`) ========================================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp679_line0_w1end_pf_6section_chi2",
+          "role": "positive_claim",
+          "raw_p": 6.041e-09,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp679_line0_w1end_pf_5scribe_chi2",
+          "role": "positive_claim",
+          "raw_p": 6.865e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp679_quire_boundary_pf_null_check",
+          "role": "null_result",
+          "raw_p": 1.0,
           "survives_fdr_005": false
         }
       ]

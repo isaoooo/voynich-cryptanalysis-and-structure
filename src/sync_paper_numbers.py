@@ -554,6 +554,9 @@ def sync_paper_numbers() -> Path:
     r674 = load("exp674_stars_paragraph_length_w0_qo_depth_vs_type.json")
     r675 = load("exp675_f86v6_line0_pf_header_lexical_and_positional_anatomy.json")
     r676 = load("exp676_balneo_two_folio_modes_labels_layout_and_lofo.json")
+    r677 = load("exp677_line1_qo_suppression_non_m_control_and_replacement.json")
+    r678 = load("exp678_balneo_lofo_feature_ablation_and_label_echo.json")
+    r679 = load("exp679_full_ms_scan_line0_w1end_pf_header_density.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1275,6 +1278,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixSevenFourStarsJumpOr}}{{{r674['sections']['S']['pooled_L2plus_vs_L1']['or']:.2f}}}",
         f"\\newcommand{{\\ExpSixSevenFiveLzeroBodyOr}}{{{r675['f86v6_l0_vs_body']['or']:.1f}}}",
         f"\\newcommand{{\\ExpSixSevenSixBalneoAuroc}}{{{r676['zero_circularity_lofo']['auroc']:.4f}}}",
+        f"\\newcommand{{\\ExpSixSevenSevenLineOneOOr}}{{{r677['line1_replacement_onsets']['by_onset']['o']['l1_vs_l2p_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixSevenEightOnlyTwoAuroc}}{{{r678['ablation_lofo']['Only_2_edy_ar']['auroc']:.4f}}}",
+        f"\\newcommand{{\\ExpSixSevenNineRank}}{{{r679['f86v6_rank']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

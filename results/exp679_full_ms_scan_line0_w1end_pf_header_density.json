@@ -1,0 +1,294 @@
+{
+  "experiment": "Exp679 (勝負手): Full-Manuscript Scan of Line-0 W_1..end p/f Header Density",
+  "n_folios_scanned": 150,
+  "f86v6_rank": 1,
+  "top15_folios": [
+    {
+      "folio": "f86v6",
+      "sec": "Q14",
+      "hand": "H2",
+      "quire": "N",
+      "is_q_boundary": true,
+      "side": "V",
+      "is_odd": false,
+      "w1e_pf": 20,
+      "w1e_n": 32,
+      "w1e_pf_pct": 62.5,
+      "body_pf_pct": 3.99
+    },
+    {
+      "folio": "f24v",
+      "sec": "H_A",
+      "hand": "H1",
+      "quire": "C",
+      "is_q_boundary": true,
+      "side": "V",
+      "is_odd": false,
+      "w1e_pf": 6,
+      "w1e_n": 11,
+      "w1e_pf_pct": 54.55,
+      "body_pf_pct": 1.41
+    },
+    {
+      "folio": "f81r",
+      "sec": "B",
+      "hand": "H2",
+      "quire": "M",
+      "is_q_boundary": false,
+      "side": "R",
+      "is_odd": true,
+      "w1e_pf": 6,
+      "w1e_n": 11,
+      "w1e_pf_pct": 54.55,
+      "body_pf_pct": 3.05
+    },
+    {
+      "folio": "f58r",
+      "sec": "S",
+      "hand": "H3",
+      "quire": "H",
+      "is_q_boundary": false,
+      "side": "R",
+      "is_odd": false,
+      "w1e_pf": 11,
+      "w1e_n": 23,
+      "w1e_pf_pct": 47.83,
+      "body_pf_pct": 2.56
+    },
+    {
+      "folio": "f20v",
+      "sec": "H_A",
+      "hand": "H1",
+      "quire": "C",
+      "is_q_boundary": false,
+      "side": "V",
+      "is_odd": false,
+      "w1e_pf": 8,
+      "w1e_n": 17,
+      "w1e_pf_pct": 47.06,
+      "body_pf_pct": 0.0
+    },
+    {
+      "folio": "f9v",
+      "sec": "H_A",
+      "hand": "H1",
+      "quire": "B",
+      "is_q_boundary": true,
+      "side": "V",
+      "is_odd": true,
+      "w1e_pf": 8,
+      "w1e_n": 17,
+      "w1e_pf_pct": 47.06,
+      "body_pf_pct": 1.49
+    },
+    {
+      "folio": "f13r",
+      "sec": "H_A",
+      "hand": "H1",
+      "quire": "B",
+      "is_q_boundary": false,
+      "side": "R",
+      "is_odd": true,
+      "w1e_pf": 7,
+      "w1e_n": 15,
+      "w1e_pf_pct": 46.67,
+      "body_pf_pct": 0.0
+    },
+    {
+      "folio": "f65v",
+      "sec": "H",
+      "hand": "H3",
+      "quire": "H",
+      "is_q_boundary": false,
+      "side": "V",
+      "is_odd": true,
+      "w1e_pf": 6,
+      "w1e_n": 13,
+      "w1e_pf_pct": 46.15,
+      "body_pf_pct": 6.67
+    },
+    {
+      "folio": "f26r",
+      "sec": "H_B",
+      "hand": "H2",
+      "quire": "D",
+      "is_q_boundary": false,
+      "side": "R",
+      "is_odd": false,
+      "w1e_pf": 8,
+      "w1e_n": 19,
+      "w1e_pf_pct": 42.11,
+      "body_pf_pct": 0.0
+    },
+    {
+      "folio": "f89v1",
+      "sec": "P",
+      "hand": "H1",
+      "quire": "O",
+      "is_q_boundary": false,
+      "side": "V",
+      "is_odd": true,
+      "w1e_pf": 7,
+      "w1e_n": 17,
+      "w1e_pf_pct": 41.18,
+      "body_pf_pct": 0.0
+    },
+    {
+      "folio": "f26v",
+      "sec": "H_B",
+      "hand": "H2",
+      "quire": "D",
+      "is_q_boundary": false,
+      "side": "V",
+      "is_odd": false,
+      "w1e_pf": 4,
+      "w1e_n": 10,
+      "w1e_pf_pct": 40.0,
+      "body_pf_pct": 8.64
+    },
+    {
+      "folio": "f54r",
+      "sec": "H_A",
+      "hand": "H1",
+      "quire": "G",
+      "is_q_boundary": false,
+      "side": "R",
+      "is_odd": false,
+      "w1e_pf": 5,
+      "w1e_n": 13,
+      "w1e_pf_pct": 38.46,
+      "body_pf_pct": 0.0
+    },
+    {
+      "folio": "f17r",
+      "sec": "H_A",
+      "hand": "H1",
+      "quire": "C",
+      "is_q_boundary": true,
+      "side": "R",
+      "is_odd": true,
+      "w1e_pf": 8,
+      "w1e_n": 21,
+      "w1e_pf_pct": 38.1,
+      "body_pf_pct": 7.55
+    },
+    {
+      "folio": "f76r",
+      "sec": "T",
+      "hand": "H2",
+      "quire": "M",
+      "is_q_boundary": false,
+      "side": "R",
+      "is_odd": false,
+      "w1e_pf": 15,
+      "w1e_n": 41,
+      "w1e_pf_pct": 36.59,
+      "body_pf_pct": 1.55
+    },
+    {
+      "folio": "f58v",
+      "sec": "S",
+      "hand": "H3",
+      "quire": "H",
+      "is_q_boundary": false,
+      "side": "V",
+      "is_odd": false,
+      "w1e_pf": 12,
+      "w1e_n": 33,
+      "w1e_pf_pct": 36.36,
+      "body_pf_pct": 2.38
+    }
+  ],
+  "section_breakdown": {
+    "by_section": {
+      "Q14": {
+        "n_folios": 5,
+        "hits": 71,
+        "n": 230,
+        "pct": 30.87
+      },
+      "H_B": {
+        "n_folios": 24,
+        "hits": 115,
+        "n": 501,
+        "pct": 22.95
+      },
+      "P": {
+        "n_folios": 15,
+        "hits": 71,
+        "n": 412,
+        "pct": 17.23
+      },
+      "B": {
+        "n_folios": 19,
+        "hits": 102,
+        "n": 711,
+        "pct": 14.35
+      },
+      "S": {
+        "n_folios": 25,
+        "hits": 458,
+        "n": 2807,
+        "pct": 16.32
+      },
+      "H_A": {
+        "n_folios": 55,
+        "hits": 166,
+        "n": 879,
+        "pct": 18.89
+      }
+    },
+    "chi2": 46.87,
+    "p": 6.041e-09,
+    "odd_even_r": 0.7143,
+    "odd_even_p": 0.1108
+  },
+  "scribe_breakdown": {
+    "by_scribe": {
+      "H1": {
+        "n_folios": 71,
+        "hits": 243,
+        "n": 1324,
+        "pct": 18.35
+      },
+      "H2": {
+        "n_folios": 41,
+        "hits": 262,
+        "n": 1319,
+        "pct": 19.86
+      },
+      "H3": {
+        "n_folios": 29,
+        "hits": 462,
+        "n": 2781,
+        "pct": 16.61
+      },
+      "H4": {
+        "n_folios": 3,
+        "hits": 3,
+        "n": 64,
+        "pct": 4.69
+      },
+      "H5": {
+        "n_folios": 5,
+        "hits": 37,
+        "n": 117,
+        "pct": 31.62
+      }
+    },
+    "chi2": 29.28,
+    "p": 6.865e-06
+  },
+  "codicological_controls": {
+    "quire_boundary_pct": 17.89,
+    "quire_interior_pct": 17.88,
+    "quire_boundary_or": 1.001,
+    "quire_boundary_p": 1.0,
+    "recto_mean_pct": 20.57,
+    "verso_mean_pct": 19.09,
+    "recto_verso_p": 0.2073,
+    "body_pf_r": 0.1296,
+    "body_pf_p": 0.1139
+  },
+  "historical_plaintext_words_claimed": 0
+}

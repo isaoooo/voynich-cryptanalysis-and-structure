@@ -1,0 +1,167 @@
+{
+  "experiment": "Exp678: Balneo 85% Non-in_n LOFO Feature Ablation & Diagram Label (@L) Echo Test",
+  "feature_ranking": {
+    "edy": {
+      "low_mean": 24.4,
+      "high_mean": 35.06,
+      "cohens_d": 1.89,
+      "mw_p": 0.001706,
+      "spearman_r": 0.7025,
+      "spearman_p": 0.0005526
+    },
+    "ey": {
+      "low_mean": 15.32,
+      "high_mean": 11.76,
+      "cohens_d": -0.746,
+      "mw_p": 0.1041,
+      "spearman_r": -0.1963,
+      "spearman_p": 0.4068
+    },
+    "dy_oth": {
+      "low_mean": 4.9,
+      "high_mean": 5.07,
+      "cohens_d": 0.081,
+      "mw_p": 0.9698,
+      "spearman_r": -0.2264,
+      "spearman_p": 0.3371
+    },
+    "al": {
+      "low_mean": 6.59,
+      "high_mean": 8.23,
+      "cohens_d": 0.435,
+      "mw_p": 0.6232,
+      "spearman_r": 0.1941,
+      "spearman_p": 0.4123
+    },
+    "ol": {
+      "low_mean": 14.56,
+      "high_mean": 11.25,
+      "cohens_d": -0.844,
+      "mw_p": 0.1212,
+      "spearman_r": -0.2791,
+      "spearman_p": 0.2335
+    },
+    "ar": {
+      "low_mean": 6.47,
+      "high_mean": 5.02,
+      "cohens_d": -0.833,
+      "mw_p": 0.06402,
+      "spearman_r": -0.6371,
+      "spearman_p": 0.002519
+    },
+    "or": {
+      "low_mean": 4.62,
+      "high_mean": 3.64,
+      "cohens_d": -0.631,
+      "mw_p": 0.162,
+      "spearman_r": -0.364,
+      "spearman_p": 0.1146
+    },
+    "y_bare": {
+      "low_mean": 14.68,
+      "high_mean": 11.63,
+      "cohens_d": -0.744,
+      "mw_p": 0.1212,
+      "spearman_r": -0.5431,
+      "spearman_p": 0.01335
+    },
+    "p_qo": {
+      "low_mean": 21.53,
+      "high_mean": 23.04,
+      "cohens_d": 0.347,
+      "mw_p": 0.7913,
+      "spearman_r": 0.0707,
+      "spearman_p": 0.7671
+    },
+    "p_ch": {
+      "low_mean": 11.94,
+      "high_mean": 14.47,
+      "cohens_d": 0.69,
+      "mw_p": 0.1859,
+      "spearman_r": 0.5431,
+      "spearman_p": 0.01335
+    },
+    "p_sh": {
+      "low_mean": 12.6,
+      "high_mean": 12.06,
+      "cohens_d": -0.188,
+      "mw_p": 0.8501,
+      "spearman_r": 0.1015,
+      "spearman_p": 0.6701
+    },
+    "p_o": {
+      "low_mean": 25.46,
+      "high_mean": 18.38,
+      "cohens_d": -0.975,
+      "mw_p": 0.06402,
+      "spearman_r": -0.4994,
+      "spearman_p": 0.02496
+    },
+    "p_d": {
+      "low_mean": 6.34,
+      "high_mean": 8.18,
+      "cohens_d": 0.71,
+      "mw_p": 0.1405,
+      "spearman_r": 0.0511,
+      "spearman_p": 0.8304
+    }
+  },
+  "ablation_lofo": {
+    "All_13_NonIn": {
+      "hits": 17,
+      "n": 20,
+      "acc_pct": 85.0,
+      "auroc": 0.84,
+      "mw_p": 0.005665
+    },
+    "Only_2_edy_ar": {
+      "hits": 16,
+      "n": 20,
+      "acc_pct": 80.0,
+      "auroc": 0.8,
+      "mw_p": 0.01287
+    },
+    "Drop_edy_ar_11": {
+      "hits": 14,
+      "n": 20,
+      "acc_pct": 70.0,
+      "auroc": 0.68,
+      "mw_p": 0.09294
+    }
+  },
+  "label_echo": {
+    "n_low_labels": 69,
+    "n_high_labels": 66,
+    "edy": {
+      "low_pct": 11.59,
+      "high_pct": 9.09,
+      "or": 0.762,
+      "p": 0.7796
+    },
+    "ar_or": {
+      "low_pct": 5.8,
+      "high_pct": 10.61,
+      "or": 1.928,
+      "p": 0.3587
+    },
+    "al_ol": {
+      "low_pct": 21.74,
+      "high_pct": 24.24,
+      "or": 1.152,
+      "p": 0.8384
+    },
+    "y_bare": {
+      "low_pct": 21.74,
+      "high_pct": 24.24,
+      "or": 1.152,
+      "p": 0.8384
+    },
+    "starts_o": {
+      "low_pct": 50.72,
+      "high_pct": 62.12,
+      "or": 1.593,
+      "p": 0.225
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

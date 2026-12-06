@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 212 (v15.92.0): Dedicated Line-1 Post-Header Grammar o- 3.68x / qo- 0.28x (exp677), Balneo -edy/-ar Ablation &amp; Label Null (exp678) &amp; Full-MS #1/150 f86v6 Scan (exp679)">
+  <title>Figure 212 (v15.92.0): Dedicated Line-1 Post-Header Grammar o- 3.68x / qo- 0.28x (exp677), Balneo -edy/-ar Ablation &amp; Label Null (exp678) &amp; Full-MS #1/150 f86v6 Scan (exp679)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 212 — Line-1 Post-Header o- 3.68x Law (exp677), Balneo -edy/-ar Ablation (exp678) &amp; #1/150 f86v6 Scan (exp679)</text>
+  <text x="28" y="53" class="note">With 100% prev -m removed, Line 1 flips W_0 from qo- (6.4%) to o- (24.9%, p=1.7e-14!); Only -edy/-ar hits 80% Balneo LOFO (@L NULL); f86v6 ranks #1/150 in MS 408!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp677: Line-1 vs Line-2+ W_0 Onsets (100% Non-m, chi2=99.2!)</text>
+  <text x="64" y="116" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">o-</text>
+  <rect x="68" y="106" width="120.5" height="6" rx="1.5" fill="#059669"/>
+  <rect x="68" y="113" width="40.0" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="220" y="116" class="val" style="font-size:5.7px;fill:#0f172a">L1 24.9% vs L2+  8.3% (OR=3.68)</text>
+  <text x="64" y="138" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">d-</text>
+  <rect x="68" y="128" width="109.3" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="68" y="135" width="81.4" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="220" y="138" class="val" style="font-size:5.7px;fill:#0f172a">L1 22.6% vs L2+ 16.8% (OR=1.44)</text>
+  <text x="64" y="160" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">qo-</text>
+  <rect x="68" y="150" width="30.8" height="6" rx="1.5" fill="#dc2626"/>
+  <rect x="68" y="157" width="95.7" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="220" y="160" class="val" style="font-size:5.7px;fill:#0f172a">L1  6.4% vs L2+ 19.8% (OR=0.28)</text>
+  <text x="64" y="182" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">s-</text>
+  <rect x="68" y="172" width="58.8" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="68" y="179" width="81.8" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="220" y="182" class="val" style="font-size:5.7px;fill:#0f172a">L1 12.2% vs L2+ 16.9% (OR=0.68)</text>
+  <text x="64" y="204" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">sh-</text>
+  <rect x="68" y="194" width="14.0" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="68" y="201" width="21.1" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="220" y="204" class="val" style="font-size:5.7px;fill:#0f172a">L1  2.9% vs L2+  4.4% (OR=0.65)</text>
+  <text x="64" y="226" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">ch-</text>
+  <rect x="68" y="216" width="9.8" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="68" y="223" width="17.1" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="220" y="226" class="val" style="font-size:5.7px;fill:#0f172a">L1  2.0% vs L2+  3.5% (OR=0.56)</text>
+  <text x="40" y="252" class="val" style="font-size:5.8px;fill:#059669">Line-0 -m==Body (p=0.64 NULL) | Non-m L1: o- 3.68x (p=1.7e-14), qo- 0.28x (p=4.1e-10)!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp678: Balneo LOFO Ablation &amp; Diagram Label (@L) Invariance</text>
+  <text x="140" y="332" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">All 13 Non-in_n</text>
+  <rect x="144" y="322" width="130.2" height="11" rx="1.5" fill="#059669"/>
+  <text x="279.2" y="332" class="val" style="font-size:5.7px;fill:#0f172a">0.84 | 17/20 (p=0.0057)</text>
+  <text x="140" y="360" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Only 2 (-edy, -ar)</text>
+  <rect x="144" y="350" width="124.0" height="11" rx="1.5" fill="#2563eb"/>
+  <text x="273.0" y="360" class="val" style="font-size:5.7px;fill:#0f172a">0.80 | 16/20 (p=0.0129)</text>
+  <text x="140" y="388" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">Drop -edy/-ar (11)</text>
+  <rect x="144" y="378" width="105.4" height="11" rx="1.5" fill="#94a3b8"/>
+  <text x="254.4" y="388" class="val" style="font-size:5.7px;fill:#0f172a">0.68 | 14/20 (p=0.093 NS)</text>
+  <line x1="36" y1="414" x2="442" y2="414" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="434" class="val" style="font-size:5.9px;fill:#0f172a">Top Driver: -edy d=+1.89 (p=0.0017, r=+0.703) | p_o d=-0.98 | -ol d=-0.84 | -ar d=-0.83</text>
+  <text x="40" y="452" class="axis" style="font-size:5.8px;fill:#475569">Diagram @L Labels (n=69 vs 66): 0/5 features echo prose mode (edy p=0.78, ar/or p=0.36 NULL)!</text>
+  <text x="40" y="468" class="axis" style="font-size:5.7px;fill:#64748b">Proves Balneo modes are a prose-only morphological register driven primarily by -edy/-ar.</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp679 (勝負手): Full-MS Line-0 W_1..end p/f Scan (n=150 Folios)</text>
+  <text x="482" y="108" class="axis" style="font-size:6.0px;fill:#64748b">f86v6 ranks #1/150 codex-wide! (6-Sec chi2=46.9, p=6.0e-9; Q-Bound p=1.00 NULL)</text>
+  <text x="548" y="134" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">#1 f86v6 (Q14)</text>
+  <rect x="552" y="125" width="156.2" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="713.2" y="134" class="val" style="font-size:5.7px;fill:#0f172a">62.5% (20/32)</text>
+  <text x="548" y="155" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">#2 f24v (H_A)</text>
+  <rect x="552" y="146" width="136.4" height="10" rx="1.5" fill="#64748b"/>
+  <text x="693.4" y="155" class="val" style="font-size:5.7px;fill:#0f172a">54.5% (6/11)</text>
+  <text x="548" y="176" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">#3 f81r (B)</text>
+  <rect x="552" y="167" width="136.4" height="10" rx="1.5" fill="#64748b"/>
+  <text x="693.4" y="176" class="val" style="font-size:5.7px;fill:#0f172a">54.5% (6/11)</text>
+  <text x="548" y="197" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">#4 f58r (S)</text>
+  <rect x="552" y="188" width="119.6" height="10" rx="1.5" fill="#64748b"/>
+  <text x="676.6" y="197" class="val" style="font-size:5.7px;fill:#0f172a">47.8% (11/23)</text>
+  <text x="548" y="218" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">#5 f20v (H_A)</text>
+  <rect x="552" y="209" width="117.7" height="10" rx="1.5" fill="#64748b"/>
+  <text x="674.6" y="218" class="val" style="font-size:5.7px;fill:#0f172a">47.1% (8/17)</text>
+  <text x="548" y="239" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">#6 f9v (H_A)</text>
+  <rect x="552" y="230" width="117.7" height="10" rx="1.5" fill="#64748b"/>
+  <text x="674.6" y="239" class="val" style="font-size:5.7px;fill:#0f172a">47.1% (8/17)</text>
+  <text x="548" y="260" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">#7 f13r (H_A)</text>
+  <rect x="552" y="251" width="116.7" height="10" rx="1.5" fill="#64748b"/>
+  <text x="673.7" y="260" class="val" style="font-size:5.7px;fill:#0f172a">46.7% (7/15)</text>
+  <text x="548" y="281" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">#8 f65v (H)</text>
+  <rect x="552" y="272" width="115.4" height="10" rx="1.5" fill="#64748b"/>
+  <text x="672.4" y="281" class="val" style="font-size:5.7px;fill:#0f172a">46.1% (6/13)</text>
+  <line x1="480" y1="300" x2="884" y2="300" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="320" class="val" style="font-size:6.1px;fill:#2563eb">Section Ranking (Odd-&gt;Even r = +0.714):</text>
+  <text x="520" y="342" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Q14</text>
+  <rect x="524" y="334" width="141.1" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="670.1" y="342" class="val" style="font-size:5.6px;fill:#0f172a">30.9% (71/230)</text>
+  <text x="520" y="359" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">H_B</text>
+  <rect x="524" y="351" width="104.9" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="633.9" y="359" class="val" style="font-size:5.6px;fill:#0f172a">22.9% (115/501)</text>
+  <text x="520" y="376" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">H_A</text>
+  <rect x="524" y="368" width="86.4" height="8" rx="1.5" fill="#64748b"/>
+  <text x="615.4" y="376" class="val" style="font-size:5.6px;fill:#0f172a">18.9% (166/879)</text>
+  <text x="520" y="393" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">P</text>
+  <rect x="524" y="385" width="78.8" height="8" rx="1.5" fill="#64748b"/>
+  <text x="607.8" y="393" class="val" style="font-size:5.6px;fill:#0f172a">17.2% (71/412)</text>
+  <text x="520" y="410" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">S</text>
+  <rect x="524" y="402" width="74.6" height="8" rx="1.5" fill="#64748b"/>
+  <text x="603.6" y="410" class="val" style="font-size:5.6px;fill:#0f172a">16.3% (458/2807)</text>
+  <text x="520" y="427" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">B</text>
+  <rect x="524" y="419" width="65.6" height="8" rx="1.5" fill="#64748b"/>
+  <text x="594.6" y="427" class="val" style="font-size:5.6px;fill:#0f172a">14.3% (102/711)</text>
+  <text x="482" y="454" class="axis" style="font-size:5.8px;fill:#475569">Quire Boundary==Interior (17.9% vs 17.9%, p=1.00) | Recto==Verso (p=0.21) | Body p=0.11</text>
+  <text x="482" y="470" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 679 experiments.</text>
+  <text x="28" y="498" class="note">v15.92.0 (Exp677-679): Line-1 dedicated post-header o- 3.68x rule; Balneo -edy/-ar 80% LOFO (@L NULL); f86v6 #1/150 in MS 408.</text>
+</svg>

@@ -625,6 +625,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r674 = load("exp674_stars_paragraph_length_w0_qo_depth_vs_type.json")
     r675 = load("exp675_f86v6_line0_pf_header_lexical_and_positional_anatomy.json")
     r676 = load("exp676_balneo_two_folio_modes_labels_layout_and_lofo.json")
+    r677 = load("exp677_line1_qo_suppression_non_m_control_and_replacement.json")
+    r678 = load("exp678_balneo_lofo_feature_ablation_and_label_echo.json")
+    r679 = load("exp679_full_ms_scan_line0_w1end_pf_header_density.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1826,6 +1829,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp676_balneo_non_in_lofo_auroc_mwu", "positive_claim", float(r676["zero_circularity_lofo"]["mw_p"])),
         ("exp676_balneo_non_in_lofo_continuous_spearman", "positive_claim", float(r676["zero_circularity_lofo"]["continuous_p"])),
         ("exp676_balneo_label_count_mode_null_check", "null_result", float(r676["structural_and_label_audit"]["n_lbl"]["mw_p"])),
+        ("exp677_non_m_pooled_L2plus_vs_L1_qo_fisher", "positive_claim", float(r677["strict_non_m_preceded_L2plus_vs_L1"]["POOLED"]["p"])),
+        ("exp677_non_m_line1_7class_onset_chi2", "positive_claim", float(r677["line1_replacement_onsets"]["p"])),
+        ("exp677_non_m_line1_o_surge_fisher", "positive_claim", float(r677["line1_replacement_onsets"]["by_onset"]["o"]["p"])),
+        ("exp677_line0_vs_body_m_rate_null_check", "null_result", float(r677["prev_line_m_rates"]["POOLED"]["p"])),
+        ("exp678_balneo_only2_edy_ar_lofo_mwu", "positive_claim", float(r678["ablation_lofo"]["Only_2_edy_ar"]["mw_p"])),
+        ("exp678_balneo_label_edy_echo_null_check", "null_result", float(r678["label_echo"]["edy"]["p"])),
+        ("exp679_line0_w1end_pf_6section_chi2", "positive_claim", float(r679["section_breakdown"]["p"])),
+        ("exp679_line0_w1end_pf_5scribe_chi2", "positive_claim", float(r679["scribe_breakdown"]["p"])),
+        ("exp679_quire_boundary_pf_null_check", "null_result", float(r679["codicological_controls"]["quire_boundary_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

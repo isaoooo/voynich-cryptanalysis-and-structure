@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 676,
-  "n_edges": 986,
+  "n_nodes": 679,
+  "n_edges": 990,
   "status_counts": {
     "refuted": 40,
-    "supported": 543,
+    "supported": 546,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 805,
+    "derived_from": 809,
     "refutes": 15,
     "synthesizes": 133,
     "narrows": 33
@@ -18355,6 +18355,11 @@
           "exp_id": "Exp661",
           "exp_num": 661,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp677",
+          "exp_num": 677,
+          "relation": "derived_from"
         }
       ]
     },
@@ -22735,7 +22740,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp677",
+          "exp_num": 677,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp675",
@@ -22763,7 +22774,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp679",
+          "exp_num": 679,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp676",
@@ -22788,6 +22805,86 @@
         {
           "exp_id": "Exp672",
           "exp_num": 672,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp678",
+          "exp_num": 678,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp677",
+      "exp_num": 677,
+      "title": "Exp677: Line-1 W_0 P:qo Suppression — Line-0 -m Confound Control & Replacement Onset",
+      "headline": "Exp677 (堅実1・W4): Why Does `Line 1` Suppress `W_0 P:qo` Across Currier-B (`Exp674`)? `Line-0 -m` Confound vs Dedicated Post-Header Rule",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (3/3) alongside 1 negative/null control(s)",
+      "figure": "Fig. 212",
+      "script": "src/exp677_line1_qo_suppression_non_m_control_and_replacement.py",
+      "parents": [
+        {
+          "exp_id": "Exp548",
+          "exp_num": 548,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp674",
+          "exp_num": 674,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp678",
+      "exp_num": 678,
+      "title": "Exp678: Balneo 85% Non-in_n LOFO Feature Ablation & Diagram Label (@L) Echo Test",
+      "headline": "Exp678 (堅実2・W3/W4): Feature-by-Feature Dissection of Balneo's 85.0% Non-`-in_n` LOFO (`Exp676`) & Diagram Label (`@L`) Mode-Echo Test",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 212",
+      "script": "src/exp678_balneo_lofo_feature_ablation_and_label_echo.py",
+      "parents": [
+        {
+          "exp_id": "Exp676",
+          "exp_num": 676,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp679",
+      "exp_num": 679,
+      "title": "Exp679 (勝負手): Full-Manuscript Scan of Line-0 W_1..end p/f Header Density",
+      "headline": "Exp679 (勝負手・W3): Full-Manuscript 206-Folio Scan of `Line-0 W_1..end` `p/f` Header Density (`Exp675`) ========================================================================================================",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 212",
+      "script": "src/exp679_full_ms_scan_line0_w1end_pf_header_density.py",
+      "parents": [
+        {
+          "exp_id": "Exp675",
+          "exp_num": 675,
           "relation": "derived_from"
         }
       ],
@@ -30113,6 +30210,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp548",
+      "target": "Exp677",
+      "source_num": 548,
+      "target_num": 677,
+      "relation": "derived_from",
+      "note": "Cited in Exp677 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp549",
       "target": "Exp552",
       "source_num": 549,
@@ -31667,6 +31773,33 @@
       "target_num": 675,
       "relation": "derived_from",
       "note": "f86v6's p/f surge is strictly Line-0-only (66.7% vs 4.0% own body, OR=48.1, p=9.7e-21) using standard MS 408 Line-0 vocabulary (62.5% attested on other folios' Line 0; hapax 37.5% < H_B 55.2%), sustained across W_1..end (62.5% vs H_B 25.3% p=1.9e-5 & S 16.3% p=7.2e-9)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp674",
+      "target": "Exp677",
+      "source_num": 674,
+      "target_num": 677,
+      "relation": "derived_from",
+      "note": "Line-0 -m confound refuted (Line-0==Body -m, p=0.64 NULL); with 100% of prev -m removed, Line 1 exhibits a dedicated post-header onset grammar (chi2=99.2, p=3.7e-19): W_0 o- explodes 3.68x (24.9% vs 8.3%, p=1.7e-14) while W_0 qo- drops 0.28x (6.4% vs 19.8%, p=4.1e-10; Odd & Even replicated)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp675",
+      "target": "Exp679",
+      "source_num": 675,
+      "target_num": 679,
+      "relation": "derived_from",
+      "note": "Full-MS 150-folio scan of Line-0 W_1..end p/f density ranks f86v6 #1/150 codex-wide (62.5%), with Q14 (30.9%) > H_B (23.0%) > H_A (18.9%) > P (17.2%) > S (16.3%) > B (14.4%) (chi2=46.9, p=6.0e-9) and Quire boundary (p=1.00) & Recto/Verso (p=0.21) NULL",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp676",
+      "target": "Exp678",
+      "source_num": 676,
+      "target_num": 678,
+      "relation": "derived_from",
+      "note": "Balneo LOFO ablation shows just 2 features (-edy d=+1.89 p=0.0017 & -ar d=-0.83) achieve 16/20=80.0% (AUROC=0.800, p=0.013), while diagram @L labels stay 100% invariant across the two prose modes (0/5 significant, p=0.22..0.84)",
       "evidence_source": "curated"
     }
   ]
