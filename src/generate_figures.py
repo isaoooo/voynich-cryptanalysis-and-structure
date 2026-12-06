@@ -22464,6 +22464,80 @@ def build_fig249_exp788_790(r788: dict, r789: dict, r790: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig250_exp791_793(r791: dict, r792: dict, r793: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 250 (250-Figure Grand Milestone): Currier-A Line-0 Header Inversion (Exp791), Lev==1 vs Lev==2 Recurrence Cliff (Exp792) & Hoax11 10-Wall Showdown (Exp793)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 250 (250-Figure Grand Milestone) — Line-0 Inversion (Exp791), L1-&gt;L2 Cliff (Exp792) &amp; Hoax11 10-Wall (Exp793)</text>')
+    lines.append('  <text x="28" y="53" class="note">Herbal_A S2 enriches Line-0 (OR=1.50, p=0.014); MS408 S3 repeat is 0/560 (0.00%) vs Latin 6.36% (L1-&gt;L2 cliff 3.42x); Hoax11 5/10 vs MS408 10/10.</text>')
+
+    # Panel A (Top-Left): Exp791 Currier A Line-0 Header Inversion vs Currier B
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp791: Currier-A Line-0 Header Inversion vs Currier-B</text>')
+    ax0 = 160.0
+    ca, cb = r791["CurA_HerbalA"], r791["CurB_StarsBal"]
+    a_rows = [
+        ("CurA Line-0 S2%", ca["s2_in_line0_pct"], f"S2={ca['s2_in_line0_pct']:.1f}% vs Parent={ca['parent_in_line0_pct']:.1f}% (OR={ca['s2_vs_parent_line0_or']:.2f}, p=0.014!)", "#7c3aed"),
+        ("CurA PF Full->Body", ca["pf_body_no_line0"]["delta_pp"] + 2.0, f"Full {ca['pf_full_folio']['delta_pp']:+.2f}pp -> Body {ca['pf_body_no_line0']['delta_pp']:+.2f}pp (+3.8pp flip!)", "#0284c7"),
+        ("CurB Line-0 S2%", cb["s2_in_line0_pct"], f"S2={cb['s2_in_line0_pct']:.1f}% vs Parent={cb['parent_in_line0_pct']:.1f}% (OR={cb['s2_vs_parent_line0_or']:.2f}, p=0.14 NULL)", "#94a3b8"),
+        ("CurB PF Full->Body", cb["pf_full_folio"]["delta_pp"] + 2.0, f"Full {cb['pf_full_folio']['delta_pp']:+.2f}pp (z={cb['pf_full_folio']['z_score']:+.2f}) | Body {cb['pf_body_no_line0']['delta_pp']:+.2f}pp", "#059669"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 30
+        bw = min(max((rv / 40.0) * 90.0, 12.0), 90.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#7c3aed">Herbal_A Line-0 headers front-load S2 variants (OR=1.50), masking body Parent-First.</text>')
+
+    # Panel B (Bottom-Left): Exp792 4-Tier Within-Folio Repeat Cliff MS 408 vs Abjad Latin
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp792: 4-Tier Recurrence Cliff (MS 408 vs Abjad Latin)</text>')
+    bx0 = 148.0
+    m92, l92 = r792["ms408"]["tiers"], r792["abjad_latin"]["tiers"]
+    for idx, t in enumerate(("S1", "S2_L1", "S2_L2", "S3")):
+        yc = 324 + idx * 30
+        mv, lv = m92[t]["wf_repeat_pct"], l92[t]["wf_repeat_pct"]
+        bw = min(max((mv / 20.0) * 85.0, 4.0), 85.0)
+        col = "#059669" if t in ("S1", "S2_L1") else "#dc2626"
+        txt = f"MS408 {mv:5.2f}% (df2 {m92[t]['cross_folio_df2_pct']:4.1f}%) | Latin {lv:5.2f}% (df2 {l92[t]['cross_folio_df2_pct']:4.1f}%)"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(t)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#dc2626">MS408 L1-&gt;L2 cliff={r792["ms408"]["l1_to_l2_wf_ratio"]:.2f}x (p=1.2e-6) &amp; S3=0/560 (0.00%) vs Latin 1.23x &amp; 6.36%!</text>')
+
+    # Panel C (Right): Exp793 250-Figure Grand Milestone 10-Wall Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append(f'  <text x="482" y="90" class="subtitle">C. Exp793 (250-Fig): Hoax11 (MS408 {r793["ms408_pass_of_10"]}/10 vs Hoax11 {r793["hoax11_pass_of_10"]}/10)</text>')
+    m93, h93 = r793["ms408_metrics"], r793["hoax11_metrics"]
+    cx0 = 602.0
+    c_rows = [
+        ("W2/W5/W6/W7/W8", f"H11 V={h93['W6_vocab_V']} (Hap {h93['W6_hapax_pct']:.1f}%), W2={h93['W2_s2_parent_coocc_delta_pp']:+.1f}pp (5 PASS)", "#059669", 84.0),
+        ("W1/W3 Rank-Shift", f"H11 W1={h93['W1_s3_within_folio_repeat_pct']:.2f}%, W3={h93['W3_parent_first_delta_pp']:+.2f}pp (displaced Top100)", "#d97706", 74.0),
+        ("W4 r2/r0 Top-1", f"MS {m93['W4_r2_over_r0_top1_ratio']:.2f}x (+53% cos) | H11 {h93['W4_r2_over_r0_top1_ratio']:.2f}x (+25% cos, FAIL!)", "#dc2626", 82.0),
+        ("W9 Herbal R/V", f"MS p={m93['W9_herbalA_rv_p']:.4f} (PASS) | H11 p={h93['W9_herbalA_rv_p']:.3f} (NULL FAIL!)", "#dc2626", 88.0),
+        ("W10 Zodiac", f"MS r={m93['W10_zodiac_solar_r']:+.3f} (PASS) | H11 r={h93['W10_zodiac_solar_r']:+.3f} (NULL FAIL!)", "#dc2626", 88.0),
+    ]
+    for idx, (lbl, txt, col, bw) in enumerate(c_rows):
+        yc = 118 + idx * 36
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="334" class="subtitle" style="font-size:8.6px">250-Figure Grand Milestone Synthesis (793 Experiments):</text>')
+    lines.append('  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#059669">• Layer 3 Mechanism: MS 408 S3 repeat is 0/560 (0.00%) with a</text>')
+    lines.append('  <text x="482" y="378" class="axis" style="font-size:7.1px;fill:#1e293b">  3.42x L1-&gt;L2 cliff; Herbal_A front-loads S2 on Line-0 (OR=1.50).</text>')
+    lines.append('  <text x="482" y="400" class="val" style="font-size:7.1px;fill:#dc2626">• Irreducible Core: Zero-meaning Hoax8-11 fail W4 (unique page</text>')
+    lines.append('  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">  cores), W9 (Herbal R/V leaf) &amp; W10 (Zodiac solar lock).</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 793 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.130.0 (250-Figure Grand Milestone, Exp791-793): Line-0 inversion (p=0.014); S3=0/560 (0.00%); Hoax11 5/10 vs MS408 10/10.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23243,6 +23317,9 @@ def generate_figures() -> list[Path]:
     r788 = json.loads((RESULTS_DIR / "exp788_anatomy_of_ms408_69pct_stem_hapax_tail.json").read_text(encoding="utf-8"))
     r789 = json.loads((RESULTS_DIR / "exp789_length_controlled_currierB_vs_currierA_mutation_engine.json").read_text(encoding="utf-8"))
     r790 = json.loads((RESULTS_DIR / "exp790_790exp_milestone_hoax10_pitman_yor_vs_ms408_10walls.json").read_text(encoding="utf-8"))
+    r791 = json.loads((RESULTS_DIR / "exp791_currierA_vs_currierB_line0_header_parent_first_inversion.json").read_text(encoding="utf-8"))
+    r792 = json.loads((RESULTS_DIR / "exp792_lev1_vs_lev2_recurrence_cliff_ms408_vs_latin.json").read_text(encoding="utf-8"))
+    r793 = json.loads((RESULTS_DIR / "exp793_250fig_grand_milestone_hoax11_vs_ms408_10wall_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -23494,6 +23571,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig247_exp782_784_alpha_calib_lc_s3_and_10wall_hoax8.svg", build_fig247_exp782_784(r782, r783, r784)),
         (FIGURES_DIR / "fig248_exp785_787_785exp_milestone_branching_balneo_and_hoax9.svg", build_fig248_exp785_787(r785, r786, r787)),
         (FIGURES_DIR / "fig249_exp788_790_790exp_milestone_hapax_curAB_and_hoax10.svg", build_fig249_exp788_790(r788, r789, r790)),
+        (FIGURES_DIR / "fig250_exp791_793_250fig_grand_milestone_line0_cliff_and_hoax11.svg", build_fig250_exp791_793(r791, r792, r793)),
     ]
     written = []
     for path, content in outputs:

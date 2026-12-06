@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 250 (250-Figure Grand Milestone): Currier-A Line-0 Header Inversion (Exp791), Lev==1 vs Lev==2 Recurrence Cliff (Exp792) &amp; Hoax11 10-Wall Showdown (Exp793)">
+  <title>Figure 250 (250-Figure Grand Milestone): Currier-A Line-0 Header Inversion (Exp791), Lev==1 vs Lev==2 Recurrence Cliff (Exp792) &amp; Hoax11 10-Wall Showdown (Exp793)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 250 (250-Figure Grand Milestone) — Line-0 Inversion (Exp791), L1-&gt;L2 Cliff (Exp792) &amp; Hoax11 10-Wall (Exp793)</text>
+  <text x="28" y="53" class="note">Herbal_A S2 enriches Line-0 (OR=1.50, p=0.014); MS408 S3 repeat is 0/560 (0.00%) vs Latin 6.36% (L1-&gt;L2 cliff 3.42x); Hoax11 5/10 vs MS408 10/10.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp791: Currier-A Line-0 Header Inversion vs Currier-B</text>
+  <text x="152.0" y="120" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">CurA Line-0 S2%</text>
+  <rect x="160.0" y="111" width="52.2" height="10" rx="2" fill="#7c3aed"/>
+  <text x="217.2" y="120" class="val" style="font-size:6.3px">S2=23.2% vs Parent=16.8% (OR=1.50, p=0.014!)</text>
+  <text x="152.0" y="150" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">CurA PF Full-&gt;Body</text>
+  <rect x="160.0" y="141" width="12.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="177.0" y="150" class="val" style="font-size:6.3px">Full -1.54pp -&gt; Body +2.29pp (+3.8pp flip!)</text>
+  <text x="152.0" y="180" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">CurB Line-0 S2%</text>
+  <rect x="160.0" y="171" width="77.8" height="10" rx="2" fill="#94a3b8"/>
+  <text x="242.8" y="180" class="val" style="font-size:6.3px">S2=34.6% vs Parent=31.4% (OR=1.16, p=0.14 NULL)</text>
+  <text x="152.0" y="210" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">CurB PF Full-&gt;Body</text>
+  <rect x="160.0" y="201" width="19.1" height="10" rx="2" fill="#059669"/>
+  <text x="184.1" y="210" class="val" style="font-size:6.3px">Full +6.48pp (z=+2.79) | Body +4.74pp</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#7c3aed">Herbal_A Line-0 headers front-load S2 variants (OR=1.50), masking body Parent-First.</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp792: 4-Tier Recurrence Cliff (MS 408 vs Abjad Latin)</text>
+  <text x="140.0" y="328" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">S1</text>
+  <rect x="148.0" y="319" width="73.9" height="10" rx="2" fill="#059669"/>
+  <text x="226.9" y="328" class="val" style="font-size:6.2px">MS408 17.38% (df2 100.0%) | Latin 25.99% (df2 100.0%)</text>
+  <text x="140.0" y="358" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">S2_L1</text>
+  <rect x="148.0" y="349" width="17.4" height="10" rx="2" fill="#059669"/>
+  <text x="170.4" y="358" class="val" style="font-size:6.2px">MS408  4.10% (df2 50.6%) | Latin 10.95% (df2 63.4%)</text>
+  <text x="140.0" y="388" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">S2_L2</text>
+  <rect x="148.0" y="379" width="5.1" height="10" rx="2" fill="#dc2626"/>
+  <text x="158.1" y="388" class="val" style="font-size:6.2px">MS408  1.20% (df2 18.0%) | Latin  8.89% (df2 41.9%)</text>
+  <text x="140.0" y="418" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">S3</text>
+  <rect x="148.0" y="409" width="4.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="157.0" y="418" class="val" style="font-size:6.2px">MS408  0.00% (df2  2.8%) | Latin  6.36% (df2 28.3%)</text>
+  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#dc2626">MS408 L1-&gt;L2 cliff=3.42x (p=1.2e-6) &amp; S3=0/560 (0.00%) vs Latin 1.23x &amp; 6.36%!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp793 (250-Fig): Hoax11 (MS408 10/10 vs Hoax11 5/10)</text>
+  <text x="594.0" y="122" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">W2/W5/W6/W7/W8</text>
+  <rect x="602.0" y="113" width="84.0" height="10" rx="2" fill="#059669"/>
+  <text x="691.0" y="122" class="val" style="font-size:6.2px">H11 V=2902 (Hap 78.7%), W2=+12.4pp (5 PASS)</text>
+  <text x="594.0" y="158" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">W1/W3 Rank-Shift</text>
+  <rect x="602.0" y="149" width="74.0" height="10" rx="2" fill="#d97706"/>
+  <text x="681.0" y="158" class="val" style="font-size:6.2px">H11 W1=5.05%, W3=+9.07pp (displaced Top100)</text>
+  <text x="594.0" y="194" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">W4 r2/r0 Top-1</text>
+  <rect x="602.0" y="185" width="82.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="689.0" y="194" class="val" style="font-size:6.2px">MS 2.00x (+53% cos) | H11 1.02x (+25% cos, FAIL!)</text>
+  <text x="594.0" y="230" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">W9 Herbal R/V</text>
+  <rect x="602.0" y="221" width="88.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="695.0" y="230" class="val" style="font-size:6.2px">MS p=0.0027 (PASS) | H11 p=0.418 (NULL FAIL!)</text>
+  <text x="594.0" y="266" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">W10 Zodiac</text>
+  <rect x="602.0" y="257" width="88.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="695.0" y="266" class="val" style="font-size:6.2px">MS r=+0.837 (PASS) | H11 r=-0.125 (NULL FAIL!)</text>
+  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="334" class="subtitle" style="font-size:8.6px">250-Figure Grand Milestone Synthesis (793 Experiments):</text>
+  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#059669">• Layer 3 Mechanism: MS 408 S3 repeat is 0/560 (0.00%) with a</text>
+  <text x="482" y="378" class="axis" style="font-size:7.1px;fill:#1e293b">  3.42x L1-&gt;L2 cliff; Herbal_A front-loads S2 on Line-0 (OR=1.50).</text>
+  <text x="482" y="400" class="val" style="font-size:7.1px;fill:#dc2626">• Irreducible Core: Zero-meaning Hoax8-11 fail W4 (unique page</text>
+  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">  cores), W9 (Herbal R/V leaf) &amp; W10 (Zodiac solar lock).</text>
+  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 793 experiments.</text>
+  <text x="28" y="498" class="note">v15.130.0 (250-Figure Grand Milestone, Exp791-793): Line-0 inversion (p=0.014); S3=0/560 (0.00%); Hoax11 5/10 vs MS408 10/10.</text>
+</svg>

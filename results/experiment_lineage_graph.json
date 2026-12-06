@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 790,
-  "n_edges": 1152,
+  "n_nodes": 793,
+  "n_edges": 1155,
   "status_counts": {
     "refuted": 42,
-    "supported": 648,
+    "supported": 651,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 918,
+    "derived_from": 920,
     "refutes": 18,
-    "synthesizes": 177,
+    "synthesizes": 178,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -26595,7 +26595,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp791",
+          "exp_num": 791,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp790",
@@ -26620,6 +26626,86 @@
         {
           "exp_id": "Exp787",
           "exp_num": 787,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp792",
+          "exp_num": 792,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp793",
+          "exp_num": 793,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp791",
+      "exp_num": 791,
+      "title": "Exp791_CurrierA_vs_CurrierB_Line0_Header_ParentFirst_Inversion",
+      "headline": "Exp791 (Solid 1): Why Is Currier A (Herbal_A) Symmetric (-1.54pp) While Currier B (Stars+Balneo) Is Parent-First (+5.78pp)? — Line-0 Header &",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 250",
+      "script": "src/exp791_currierA_vs_currierB_line0_header_parent_first_inversion.py",
+      "parents": [
+        {
+          "exp_id": "Exp789",
+          "exp_num": 789,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp792",
+      "exp_num": 792,
+      "title": "Exp792_Lev1_vs_Lev2_Recurrence_Cliff_MS408_vs_Latin",
+      "headline": "Exp792 (Solid 2): The Lev==1 vs Lev==2 Recurrence Cliff in MS 408 vs Length-Matched Abjad Medieval Latin",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 250",
+      "script": "src/exp792_lev1_vs_lev2_recurrence_cliff_ms408_vs_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp790",
+          "exp_num": 790,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp793",
+      "exp_num": 793,
+      "title": "Exp793_250Fig_Grand_Milestone_Hoax11_vs_MS408_10Wall_Showdown",
+      "headline": "Exp793 (Core Bet — 250-Figure Grand Milestone): Hoax11 (Lev1-Only Recurring Core + One-Off Lev>=2 Tail) vs MS 408 & Abjad Latin Across All 10 Walls",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 250",
+      "script": "src/exp793_250fig_grand_milestone_hoax11_vs_ms408_10wall_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp790",
+          "exp_num": 790,
           "relation": "synthesizes"
         }
       ],
@@ -36993,6 +37079,33 @@
       "target_num": 790,
       "relation": "synthesizes",
       "note": "790-Exp Milestone Pitman-Yor Hoax10 hits 6/10 closing W6 (V=2827, Hap=75.8% matching MS 408 2441/69.9%), while W1 exposes Lev==1-only recurrence in MS 408 and physical W9/W10 remain 0/2 unbroken",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp789",
+      "target": "Exp791",
+      "source_num": 789,
+      "target_num": 791,
+      "relation": "derived_from",
+      "note": "Herbal_A front-loads S2 variants on Paragraph Line-0 (23.2% vs Parent 16.8%, OR=1.50, Fisher p=0.0142) while Currier B Line-0 is neutral (p=0.139); removing Line-0 flips Herbal_A Parent-First -1.54pp->+2.29pp",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp790",
+      "target": "Exp792",
+      "source_num": 790,
+      "target_num": 792,
+      "relation": "derived_from",
+      "note": "4-tier recurrence cliff: MS 408 drops 3.42x from S2_L1 (4.10%) to S2_L2 (1.20%, OR=3.52, p=1.16e-6) and hits 0/560 (0.00%) within-folio S3 repeats vs length-matched Abjad Latin 1.23x drop & 6.36% (153/2404) S3 repeats",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp790",
+      "target": "Exp793",
+      "source_num": 790,
+      "target_num": 793,
+      "relation": "synthesizes",
+      "note": "250-Figure Grand Milestone Hoax11 vs MS 408 (5/10 vs 10/10): isolates W4 unique folio-core signatures (2.00x vs 1.02x) and physical W9 Herbal_A R/V (p=0.418) & W10 Zodiac Solar (r=-0.125) as the irreducible core",
       "evidence_source": "curated"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 790,
+  "n_experiments_indexed": 793,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_CurrierA_Line0_Header_Inversion_of_ParentFirst",
-      "title_ja": "疑問1：【堅実1・`Exp789` で薬草A（Currier A）は同一葉共起が強い（`+8.00pp, z=+5.34`）のに親先時間因果だけ帰無（`-1.54pp`）だったのに対し、Currier B は同語数83語でも親先（`+5.78pp`）が成立したのはなぜか？・W2/W4】薬草Aの `S2` 子語幹が段落1行目（見出し行 `Line 0`）に先出する頻度や段落内順序を Currier B と直接比較する。（W2/W4）",
-      "why_new_ja": "Currier A の「非順序・対称型」と Currier B の「上から下への親先逐次変異型」という2つの運用差の物理的原因を特定できる。"
+      "id": "Q1_Dissecting_MS408_W4_Folio_Signature_Core_Parents",
+      "title_ja": "疑問1：【堅実1・`Exp793` で無意味生成器 `Hoax11` が失敗した `W4`（`r=0->2` 逆還元で MS 408 だけ Top-1 葉特定率が `2.00倍` へ倍増 vs `Hoax11` `1.02倍`）を駆動しているのは、具体的にどの章のどの `Ranks 31..100` 親語幹か？・W2/W4】奇数・偶数行の両方で支配的に反復する「葉固有の代表親語幹（1〜3語）」の存在と章別寄与を特定する。（W2/W4）",
+      "why_new_ja": "無意味な章一様サンプリングでは再現できない「ページ固有コア署名」の正体を直接解剖できる。"
     },
     {
-      "id": "Q2_Lev1_vs_Lev2_Recurrence_Cliff_in_MS408_vs_Latin",
-      "title_ja": "疑問2：【堅実2・`Exp790` の `W1` で露出した「MS 408 では `Lev==1` のみが葉内反復し、`Lev>=2` はほぼ1回限り（`0.81%`）」という断絶は、全4層（`S1 / S2_L1 / S2_L2 / S3`）でアブジャドラテン語とどれだけ鋭く乖離するか？・W2/W4】4層ごとの葉内反復率・葉横断反復率を直接計測し、変異半径の厳密な崖を確定する。（W2/W4）",
-      "why_new_ja": "`Lev==1`（反復可能な近傍変種）と `Lev>=2`（ほぼ1回限りの派生）の境界を定量確定できる。"
+      "id": "Q2_Audit_of_15_CrossFolio_S3_and_14_Repeated_S2L2_Stems",
+      "title_ja": "疑問2：【堅実2・`Exp792` で MS 408 の `S3 (Lev>2)` 葉内反復が `0/560 (0.00%)` と完全ゼロだった一方、ごく少数だけ葉横断反復する `15` 語の `S3` 語幹（`2.8%`）と葉内反復する `14` 語の `S2_L2` 語幹は、同一葉表裏（`R/V`）・共役二葉・特定図版に偏る特別なアンカーか、偶然の衝突か？・W3/W4】全29例の所在・葉間距離・挿絵セクションを網羅監査する。（W3/W4）",
+      "why_new_ja": "変異エンジンから外れた希少反復語の中に、隠れた固有名詞・技術アンカーが潜んでいないか最終確認できる。"
     },
     {
-      "id": "Q3_250Fig_Milestone_Hoax11_Lev1Only_Recurring_vs_MS408_10Walls",
-      "title_ja": "疑問3：【本丸（250図表大節目）・`Hoax10` の `Lev==2` を反復コアから1回限り孤立語の裾へ移した無意味生成器 `Hoax11` は、テキスト単独8関門（`W1`〜`W8`）を `8/8` 完全制覇し、MS 408 と無意味モデルの境界を `W9`（薬草A表裏）・`W10`（黄道太陽赤緯）の2物理関門のみへ確定できるか？・W1/W2/W4】250図表大節目の10関門最終決戦として `MS 408` vs `Hoax11` vs `Abjad Latin` を対決させる。（W1/W2/W4）",
-      "why_new_ja": "無意味生成モデルがテキスト単独8関門を完全制覇する到達点と、なお破れない2物理関門を250図表大節目として確定できる。"
+      "id": "Q3_Demutated_r2_HerbalA_Folio_Signature_vs_16D_Botanical_Visuals",
+      "title_ja": "疑問3：【本丸・`Exp777` の `r=2` 脱変異（盲検葉特定率を `2.00倍` に引き上げたノイズ除去済み語幹流）を薬草Aの85葉に適用した場合、生の2D軸では帰無（`Exp745`）だった「薬草Aの葉固有コア署名」と16次元植物挿絵特徴の間に隠れた連動が現れるか、それとも薬草Aの `R/V` 共有は純粋に書誌・テキスト内連続性か？・W3/W4】層2〜4の残余核である薬草Aに対して脱変異後の直接視覚照合を仕掛ける。（W3/W4）",
+      "why_new_ja": "局所変異ノイズを剥がしたクリーンな葉署名で16D植物視覚を再スキャンし、層2〜4の隠れた信号の有無を直接検証できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -22494,6 +22494,81 @@
           "test_id": "exp790_hoax10_zodiac_solar_null",
           "role": "null_control",
           "raw_p": 0.6882,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 791,
+      "exp_id": "Exp791",
+      "script": "src/exp791_currierA_vs_currierB_line0_header_parent_first_inversion.py",
+      "result_json": "results/exp791_currierA_vs_currierB_line0_header_parent_first_inversion.json",
+      "figure": "Fig. 250",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp791_CurrierA_vs_CurrierB_Line0_Header_ParentFirst_Inversion",
+      "headline": "Exp791 (Solid 1): Why Is Currier A (Herbal_A) Symmetric (-1.54pp) While Currier B (Stars+Balneo) Is Parent-First (+5.78pp)? — Line-0 Header &",
+      "fdr_tests": [
+        {
+          "test_id": "exp791_herbalA_s2_line0_enrichment_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.014173780925916538,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp791_curB_s2_line0_enrichment_null",
+          "role": "null_control",
+          "raw_p": 0.13889909210300866,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 792,
+      "exp_id": "Exp792",
+      "script": "src/exp792_lev1_vs_lev2_recurrence_cliff_ms408_vs_latin.py",
+      "result_json": "results/exp792_lev1_vs_lev2_recurrence_cliff_ms408_vs_latin.json",
+      "figure": "Fig. 250",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp792_Lev1_vs_Lev2_Recurrence_Cliff_MS408_vs_Latin",
+      "headline": "Exp792 (Solid 2): The Lev==1 vs Lev==2 Recurrence Cliff in MS 408 vs Length-Matched Abjad Medieval Latin",
+      "fdr_tests": [
+        {
+          "test_id": "exp792_ms408_l1_to_l2_recurrence_cliff_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.162463467305017e-06,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 793,
+      "exp_id": "Exp793",
+      "script": "src/exp793_250fig_grand_milestone_hoax11_vs_ms408_10wall_showdown.py",
+      "result_json": "results/exp793_250fig_grand_milestone_hoax11_vs_ms408_10wall_showdown.json",
+      "figure": "Fig. 250",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp793_250Fig_Grand_Milestone_Hoax11_vs_MS408_10Wall_Showdown",
+      "headline": "Exp793 (Core Bet — 250-Figure Grand Milestone): Hoax11 (Lev1-Only Recurring Core + One-Off Lev>=2 Tail) vs MS 408 & Abjad Latin Across All 10 Walls",
+      "fdr_tests": [
+        {
+          "test_id": "exp793_hoax11_herbalA_rv_jacc_null",
+          "role": "null_control",
+          "raw_p": 0.4179,
           "survives_fdr_005": false
         }
       ]

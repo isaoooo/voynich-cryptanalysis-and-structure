@@ -668,6 +668,9 @@ def sync_paper_numbers() -> Path:
     r788 = load("exp788_anatomy_of_ms408_69pct_stem_hapax_tail.json")
     r789 = load("exp789_length_controlled_currierB_vs_currierA_mutation_engine.json")
     r790 = load("exp790_790exp_milestone_hoax10_pitman_yor_vs_ms408_10walls.json")
+    r791 = load("exp791_currierA_vs_currierB_line0_header_parent_first_inversion.json")
+    r792 = load("exp792_lev1_vs_lev2_recurrence_cliff_ms408_vs_latin.json")
+    r793 = load("exp793_250fig_grand_milestone_hoax11_vs_ms408_10wall_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1503,6 +1506,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenEightEightHapZ}}{{{r788['ms408']['same_folio_lev1_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSevenEightNineCurBPf}}{{{r789['short_scale_80tok']['stars_balneo_chunked']['w3_parent_first_delta_pp']:+.2f}}}",
         f"\\newcommand{{\\ExpSevenNineZeroHoaxTen}}{{{r790['hoax10_pass_of_10']}}}",
+        f"\\newcommand{{\\ExpSevenNineOneHaOr}}{{{r791['CurA_HerbalA']['s2_vs_parent_line0_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenNineTwoCliff}}{{{r792['ms408']['l1_to_l2_wf_ratio']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenNineThreeHoaxEleven}}{{{r793['hoax11_pass_of_10']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

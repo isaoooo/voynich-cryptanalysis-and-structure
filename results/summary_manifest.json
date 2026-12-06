@@ -1,5 +1,5 @@
 {
-  "version": "15.129.0",
+  "version": "15.130.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -978,6 +978,9 @@
     "exp787_hoax9_pass_of_10": 5,
     "exp788_ms408_hapax_l1_z": 6.0,
     "exp789_curB_83t_pf_pp": 5.78,
-    "exp790_hoax10_pass_of_10": 6
+    "exp790_hoax10_pass_of_10": 6,
+    "exp791_herbalA_l0_or": 1.5,
+    "exp792_ms408_l1_l2_ratio": 3.42,
+    "exp793_hoax11_pass_of_10": 5
   }
 }

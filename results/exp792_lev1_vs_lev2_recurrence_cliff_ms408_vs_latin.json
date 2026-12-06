@@ -1,0 +1,73 @@
+{
+  "experiment": "Exp792_Lev1_vs_Lev2_Recurrence_Cliff_MS408_vs_Latin",
+  "ms408": {
+    "tiers": {
+      "S1": {
+        "n_types": 70,
+        "wf_instances": 1168,
+        "wf_repeated": 203,
+        "wf_repeat_pct": 17.38,
+        "cross_folio_df2_pct": 100.0
+      },
+      "S2_L1": {
+        "n_types": 896,
+        "wf_instances": 2271,
+        "wf_repeated": 93,
+        "wf_repeat_pct": 4.1,
+        "cross_folio_df2_pct": 50.6
+      },
+      "S2_L2": {
+        "n_types": 904,
+        "wf_instances": 1168,
+        "wf_repeated": 14,
+        "wf_repeat_pct": 1.2,
+        "cross_folio_df2_pct": 18.0
+      },
+      "S3": {
+        "n_types": 541,
+        "wf_instances": 560,
+        "wf_repeated": 0,
+        "wf_repeat_pct": 0.0,
+        "cross_folio_df2_pct": 2.8
+      }
+    },
+    "l1_to_l2_wf_ratio": 3.42,
+    "l1_to_l2_fisher_or": 3.52,
+    "l1_to_l2_fisher_p": 1.162463467305017e-06
+  },
+  "abjad_latin": {
+    "tiers": {
+      "S1": {
+        "n_types": 70,
+        "wf_instances": 1824,
+        "wf_repeated": 474,
+        "wf_repeat_pct": 25.99,
+        "cross_folio_df2_pct": 100.0
+      },
+      "S2_L1": {
+        "n_types": 1240,
+        "wf_instances": 5059,
+        "wf_repeated": 554,
+        "wf_repeat_pct": 10.95,
+        "cross_folio_df2_pct": 63.4
+      },
+      "S2_L2": {
+        "n_types": 1976,
+        "wf_instances": 4555,
+        "wf_repeated": 405,
+        "wf_repeat_pct": 8.89,
+        "cross_folio_df2_pct": 41.9
+      },
+      "S3": {
+        "n_types": 1450,
+        "wf_instances": 2404,
+        "wf_repeated": 153,
+        "wf_repeat_pct": 6.36,
+        "cross_folio_df2_pct": 28.3
+      }
+    },
+    "l1_to_l2_wf_ratio": 1.23,
+    "l1_to_l2_fisher_or": 1.26,
+    "l1_to_l2_fisher_p": 0.0008310023977024544
+  }
+}

@@ -410,6 +410,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (785, 788, "derived_from", "MS 408 1,706 stem hapaxes (69.9% of V) sit +4.21pp (z=+6.00, p=0.0050) at Lev==1 from a same-folio active stem, anchoring 2.0x more to Top-100 cores (58.4%) than Abjad Latin (29.6%)"),
     (786, 789, "derived_from", "Folio-length-controlled Currier A vs B comparison: W4 r0->r2 cosine gain is a folio-length effect (+17.8% in 4-folio Herbal_A), whereas W3 Parent-First order is genuinely Currier-B-specific (+5.78pp even in 83-tok chunks vs Herbal_A -1.54pp/-1.09pp)"),
     (787, 790, "synthesizes", "790-Exp Milestone Pitman-Yor Hoax10 hits 6/10 closing W6 (V=2827, Hap=75.8% matching MS 408 2441/69.9%), while W1 exposes Lev==1-only recurrence in MS 408 and physical W9/W10 remain 0/2 unbroken"),
+    (789, 791, "derived_from", "Herbal_A front-loads S2 variants on Paragraph Line-0 (23.2% vs Parent 16.8%, OR=1.50, Fisher p=0.0142) while Currier B Line-0 is neutral (p=0.139); removing Line-0 flips Herbal_A Parent-First -1.54pp->+2.29pp"),
+    (790, 792, "derived_from", "4-tier recurrence cliff: MS 408 drops 3.42x from S2_L1 (4.10%) to S2_L2 (1.20%, OR=3.52, p=1.16e-6) and hits 0/560 (0.00%) within-folio S3 repeats vs length-matched Abjad Latin 1.23x drop & 6.36% (153/2404) S3 repeats"),
+    (790, 793, "synthesizes", "250-Figure Grand Milestone Hoax11 vs MS 408 (5/10 vs 10/10): isolates W4 unique folio-core signatures (2.00x vs 1.02x) and physical W9 Herbal_A R/V (p=0.418) & W10 Zodiac Solar (r=-0.125) as the irreducible core"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
