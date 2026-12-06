@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 745,
-  "n_edges": 1080,
+  "n_nodes": 748,
+  "n_edges": 1089,
   "status_counts": {
     "refuted": 42,
-    "supported": 606,
-    "null": 79,
+    "supported": 607,
+    "null": 81,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 868,
+    "derived_from": 874,
     "refutes": 17,
-    "synthesizes": 160,
+    "synthesizes": 163,
     "narrows": 35
   },
   "theme_labels_ja": {
@@ -14847,6 +14847,11 @@
           "exp_id": "Exp451",
           "exp_num": 451,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp747",
+          "exp_num": 747,
+          "relation": "derived_from"
         }
       ]
     },
@@ -24526,6 +24531,11 @@
           "exp_id": "Exp736",
           "exp_num": 736,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp748",
+          "exp_num": 748,
+          "relation": "derived_from"
         }
       ]
     },
@@ -24624,6 +24634,11 @@
         {
           "exp_id": "Exp739",
           "exp_num": 739,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp748",
+          "exp_num": 748,
           "relation": "synthesizes"
         }
       ]
@@ -24826,7 +24841,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp747",
+          "exp_num": 747,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp738",
@@ -24976,7 +24997,13 @@
           "relation": "refutes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp748",
+          "exp_num": 748,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp743",
@@ -24999,7 +25026,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp746",
+          "exp_num": 746,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp744",
@@ -25044,6 +25077,123 @@
           "exp_id": "Exp741",
           "exp_num": 741,
           "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp747",
+          "exp_num": 747,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp748",
+          "exp_num": 748,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp746",
+      "exp_num": 746,
+      "title": "Exp746_Facing_Spread_vs_SameLeaf_2D_Axis_Coherence",
+      "headline": "Exp746 (Solid 1): Facing Two-Page Spread (fNv <-> f(N+1)r) vs Same-Leaf 2D Axis Coherence =========================================================================================",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "null",
+      "status_reason": "Open two-page facing spreads (fNv <-> f(N+1)r, n=50) show NULL 2D (V:a, -l) coherence (d2D=1.170 vs distant 1.226, MW p=0.389), confirming coherence is leaf-specific (R/V p=0.0406)",
+      "figure": "Fig. 235",
+      "script": "src/exp746_facing_spread_vs_same_leaf_2d_axis_coherence.py",
+      "parents": [
+        {
+          "exp_id": "Exp743",
+          "exp_num": 743,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp747",
+      "exp_num": 747,
+      "title": "Exp747_LineEdge_w0_and_Wlast_16D_Visual_Scan_HerbalA",
+      "headline": "Exp747 (Solid 2): Line-Edge-Only (w_0 & W_last) 16D Botanical Visual Scan in Herbal-A =====================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "null",
+      "status_reason": "Line-edge-only (w_0 n=46 & W_last n=52) 16D botanical visual scan in Scribe-1 Herbal-A yields 0/32 raw and 0/32 partial BH-FDR survivors on BOTH edges (min q=0.829 / 0.907)",
+      "figure": "Fig. 235",
+      "script": "src/exp747_line_edge_w0_and_wlast_16d_visual_scan_herbalA.py",
+      "parents": [
+        {
+          "exp_id": "Exp446",
+          "exp_num": 446,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp737",
+          "exp_num": 737,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp745",
+          "exp_num": 745,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp748",
+          "exp_num": 748,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp748",
+      "exp_num": 748,
+      "title": "Exp748_235Fig_Milestone_Final_2Family_Origin_Scorecard_6_Walls",
+      "headline": "Exp748 (Core Bet — 235-Figure Milestone): Final 2-Family Origin Scorecard Across 6 Empirical Walls ==================================================================================================",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 235",
+      "script": "src/exp748_235fig_milestone_final_2family_origin_scorecard_6_walls.py",
+      "parents": [
+        {
+          "exp_id": "Exp727",
+          "exp_num": 727,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp730",
+          "exp_num": 730,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp742",
+          "exp_num": 742,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp745",
+          "exp_num": 745,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp747",
+          "exp_num": 747,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -30982,6 +31132,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp446",
+      "target": "Exp747",
+      "source_num": 446,
+      "target_num": 747,
+      "relation": "derived_from",
+      "note": "Cited in Exp747 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp447",
       "target": "Exp543",
       "source_num": 447,
@@ -34636,6 +34795,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp727",
+      "target": "Exp748",
+      "source_num": 727,
+      "target_num": 748,
+      "relation": "derived_from",
+      "note": "Cited in Exp748 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp728",
       "target": "Exp731",
       "source_num": 728,
@@ -34681,6 +34849,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp730",
+      "target": "Exp748",
+      "source_num": 730,
+      "target_num": 748,
+      "relation": "synthesizes",
+      "note": "235-Fig Milestone Final 6-Wall 2-Family Origin Scorecard: Family A (Diagram-Anchored Structured Code) 3/6 vs Family B (Procedural Self-Echo) 2/6 vs Hybrid 1/6 -> HYBRID_SEMI_PROCEDURAL_DIAGRAM_REFERENCED",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp731",
       "target": "Exp734",
       "source_num": 731,
@@ -34715,6 +34892,15 @@
       "relation": "derived_from",
       "note": "Anatomy of MS408 positive same-line exact stem repetition: both Lag-1 & Lag-2+ strongly positive across CurB (z=+5.31/+3.84), CurA (+3.97/+5.82) & H1-H3, with 80-89% carrying DIFFERENT affixes (paradigm variation)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp737",
+      "target": "Exp747",
+      "source_num": 737,
+      "target_num": 747,
+      "relation": "derived_from",
+      "note": "Cited in Exp747 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp738",
@@ -34769,6 +34955,51 @@
       "relation": "narrows",
       "note": "745-Exp Milestone Herbal-A 2D vs 16D botanical visuals: 0/32 raw and 0/32 partial BH-FDR survivors across 85 Scribe-1 Herbal-A folios (min q=0.300; V:a q=0.627), keeping visual-text coupling localized to specific physical locks",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp742",
+      "target": "Exp748",
+      "source_num": 742,
+      "target_num": 748,
+      "relation": "synthesizes",
+      "note": "Feeds Wall 5 (NoTop20 repeat + null O->E affix skew) into 235-Fig Milestone 6-Wall Origin Scorecard",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp743",
+      "target": "Exp746",
+      "source_num": 743,
+      "target_num": 746,
+      "relation": "derived_from",
+      "note": "Facing spread (fNv <-> f(N+1)r) vs same-leaf R/V 2D coherence: open spreads do NOT cohere (d2D=1.170 vs distant 1.226, p=0.389 NULL), confirming leaf-specific R/V coherence (p=0.0406)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp745",
+      "target": "Exp747",
+      "source_num": 745,
+      "target_num": 747,
+      "relation": "derived_from",
+      "note": "Line-edge-only (w_0 & W_last) 16D botanical visual scan in Scribe-1 Herbal-A: 0/32 raw and 0/32 partial BH-FDR survivors on BOTH edges (min q=0.829 / 0.907)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp745",
+      "target": "Exp748",
+      "source_num": 745,
+      "target_num": 748,
+      "relation": "synthesizes",
+      "note": "Feeds Wall 6 (leaf 2D reliability vs 0/32 Herbal-A 16D visual null) into 235-Fig Milestone 6-Wall Origin Scorecard",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp747",
+      "target": "Exp748",
+      "source_num": 747,
+      "target_num": 748,
+      "relation": "derived_from",
+      "note": "Cited in Exp748 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

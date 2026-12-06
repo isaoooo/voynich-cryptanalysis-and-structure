@@ -1,0 +1,22 @@
+{
+  "experiment": "Exp746_Facing_Spread_vs_SameLeaf_2D_Axis_Coherence",
+  "n_pairs": {
+    "same_leaf_rv": 81,
+    "facing_spread": 50,
+    "same_quire_distant": 851
+  },
+  "same_leaf_rv_mean": 1.067,
+  "facing_spread_mean": 1.17,
+  "distant_mean": 1.226,
+  "rv_vs_distant_p": 0.04059537864619466,
+  "facing_vs_distant_p": 0.3889344982726858,
+  "rv_vs_facing_p": 0.39508385733786155,
+  "summary": {
+    "rv_mean": 1.067,
+    "facing_mean": 1.17,
+    "distant_mean": 1.226,
+    "facing_vs_distant_p": 0.3889344982726858,
+    "rv_vs_distant_p": 0.04059537864619466
+  },
+  "historical_plaintext_words_claimed": 0
+}

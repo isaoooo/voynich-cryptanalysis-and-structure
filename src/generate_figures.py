@@ -21275,6 +21275,85 @@ def build_fig234_exp743_745(r743: dict, r744: dict, r745: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig235_exp746_748(r746: dict, r747: dict, r748: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 235 (235-Figure Milestone): Facing Spread 2D Null (Exp746), Line-Edge 16D Visual Null (Exp747) & Final 6-Wall 2-Family Origin Scorecard (Exp748)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 235 (235-Fig Milestone) — Facing Spread Null (Exp746), Edge 16D Null (Exp747) &amp; 6-Wall Origin Scorecard (Exp748)</text>')
+    lines.append('  <text x="28" y="53" class="note">2D coordinate is leaf-specific (R/V p=0.041 vs facing spread p=0.39 NULL); Herbal-A w_0 &amp; W_last 16D visuals 0/32 FDR; 6-Wall Verdict: 3A / 2B / 1 Hybrid.</text>')
+
+    # Panel A (Top-Left): Exp746 Facing Spread vs Same-Leaf R/V vs Distant Same-Quire
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp746: Folio 2D (V:a, -l) — Same-Leaf vs Facing Spread</text>')
+    ax0 = 152.0
+    a_rows = [
+        ("Same-Leaf R/V", r746["same_leaf_rv_mean"], f"d2D={r746['same_leaf_rv_mean']:.3f} (n={r746['n_pairs']['same_leaf_rv']}, p=0.0406*)", "#059669"),
+        ("Facing Spread", r746["facing_spread_mean"], f"d2D={r746['facing_spread_mean']:.3f} (n={r746['n_pairs']['facing_spread']}, p=0.389 NULL)", "#dc2626"),
+        ("Same-Q Distant", r746["distant_mean"], f"d2D={r746['distant_mean']:.3f} (n={r746['n_pairs']['same_quire_distant']}, baseline)", "#94a3b8"),
+    ]
+    for idx, (lbl, dv, txt, col) in enumerate(a_rows):
+        yc = 120 + idx * 34
+        bw = min(max(dv * 85.0, 10.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="246" class="axis" style="font-size:7.1px;fill:#059669">Open two-page facing spreads do NOT cohere (p=0.39); signal is leaf-specific (R/V).</text>')
+
+    # Panel B (Bottom-Left): Exp747 Line-Edge-Only (w_0 & W_last) 16D Botanical Visual Scan
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp747: Herbal-A Line-Edge (w_0 &amp; W_last) 16D Visuals</text>')
+    bx0 = 166.0
+    t_w0 = r747["w_0"]["top3"][0]
+    t_wl = r747["W_last"]["top3"][0]
+    b_rows = [
+        (f"w_0 (n={r747['w_0']['n_folios']})", abs(t_w0["partial_r"]), f"0/32 FDR | top r={t_w0['partial_r']:+.3f} (q={t_w0['partial_q']:.2f} NULL)", "#dc2626"),
+        (f"W_last (n={r747['W_last']['n_folios']})", abs(t_wl["partial_r"]), f"0/32 FDR | top r={t_wl['partial_r']:+.3f} (q={t_wl['partial_q']:.2f} NULL)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 334 + idx * 38
+        bw = min(max(rv * 300.0, 10.0), 95.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="424" class="axis" style="font-size:7.0px;fill:#334155">w_0 top: {escape(t_w0["feature"])} | W_last top: {escape(t_wl["feature"])}.</text>')
+    lines.append('  <text x="40" y="446" class="axis" style="font-size:7.1px;fill:#dc2626">Even isolating line edges (w_0 / W_last) yields 0/64 BH-FDR hits vs 16D visuals.</text>')
+
+    # Panel C (Right): Exp748 235-Figure Milestone 6-Wall 2-Family Origin Scorecard
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp748 (235-Fig): 6-Wall 2-Family Origin Scorecard</text>')
+    fam_col = {
+        "Family_A_StructuredCode": "#059669",
+        "Family_B_ProceduralSelfEcho": "#d97706",
+        "Hybrid_SemiProcedural": "#2563eb",
+    }
+    fam_tag = {
+        "Family_A_StructuredCode": "FAM-A",
+        "Family_B_ProceduralSelfEcho": "FAM-B",
+        "Hybrid_SemiProcedural": "HYBRID",
+    }
+    for idx, wl in enumerate(r748["walls"]):
+        yc = 114 + idx * 42
+        col = fam_col.get(wl["favors"], "#64748b")
+        tag = fam_tag.get(wl["favors"], "?")
+        wtitle = wl["wall"].replace("_", " ")[:38]
+        lines.append(f'  <rect x="480" y="{yc - 9}" width="46" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="503" y="{yc + 1}" text-anchor="middle" class="val" style="font-size:6.6px;fill:#ffffff">{tag}</text>')
+        lines.append(f'  <text x="534" y="{yc + 1}" class="val" style="font-size:7.1px;fill:#0f172a">{escape(wtitle)}</text>')
+        lines.append(f'  <text x="534" y="{yc + 15}" class="axis" style="font-size:6.5px;fill:#475569">{escape(wl["metric"][:62])}</text>')
+
+    lines.append('  <line x1="480" y1="370" x2="882" y2="370" stroke="#cbd5e1" stroke-width="1"/>')
+    s48 = r748["summary"]
+    lines.append(f'  <text x="482" y="394" class="subtitle" style="font-size:9px;fill:#2563eb">Final Score: Fam A={s48["family_A_structured_code_walls"]}/6 | Fam B={s48["family_B_procedural_selfecho_walls"]}/6 | Hybrid={s48["hybrid_walls"]}/6</text>')
+    lines.append('  <text x="482" y="416" class="axis" style="font-size:7.1px;fill:#059669">• Family A (Diagram-Anchored Code): W1 Solstice, W2 Pharma/W_last, W3 Zero-Shot.</text>')
+    lines.append('  <text x="482" y="434" class="axis" style="font-size:7.1px;fill:#d97706">• Family B (Procedural Self-Echo): W4 8/8 Hoax5, W5 NoTop20 Repeat + Null Skew.</text>')
+    lines.append('  <text x="482" y="454" class="axis" style="font-size:7.0px;fill:#1e293b">• Verdict: HYBRID SEMI-PROCEDURAL DIAGRAM-REFERENCED (0 words claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.115.0 (235-Fig Milestone, Exp746-748): Facing spread 2D NULL; Herbal-A edge 16D NULL; 6-Wall Scorecard splits 3A / 2B / 1 Hybrid.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22009,6 +22088,9 @@ def generate_figures() -> list[Path]:
     r743 = json.loads((RESULTS_DIR / "exp743_conjoint_bifolio_vs_reading_adjacent_2d_axis_coherence.json").read_text(encoding="utf-8"))
     r744 = json.loads((RESULTS_DIR / "exp744_notop20_content_stem_repeats_diagram_label_vs_prose_only.json").read_text(encoding="utf-8"))
     r745 = json.loads((RESULTS_DIR / "exp745_745exp_milestone_herbalA_folio_2d_coordinate_vs_16d_botanical_visuals.json").read_text(encoding="utf-8"))
+    r746 = json.loads((RESULTS_DIR / "exp746_facing_spread_vs_same_leaf_2d_axis_coherence.json").read_text(encoding="utf-8"))
+    r747 = json.loads((RESULTS_DIR / "exp747_line_edge_w0_and_wlast_16d_visual_scan_herbalA.json").read_text(encoding="utf-8"))
+    r748 = json.loads((RESULTS_DIR / "exp748_235fig_milestone_final_2family_origin_scorecard_6_walls.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22245,6 +22327,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig232_exp737_739_freqmatch_wlast_repeat_and_2x2plane.svg", build_fig232_exp737_739(r737, r738, r739)),
         (FIGURES_DIR / "fig233_exp740_742_740exp_milestone_notop20_folio2x2_and_skew.svg", build_fig233_exp740_742(r740, r741, r742)),
         (FIGURES_DIR / "fig234_exp743_745_745exp_milestone_conjoint_repeat_and_16dnull.svg", build_fig234_exp743_745(r743, r744, r745)),
+        (FIGURES_DIR / "fig235_exp746_748_235fig_milestone_spread_edge16d_and_2family.svg", build_fig235_exp746_748(r746, r747, r748)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,49 @@
+{
+  "experiment": "Exp748_235Fig_Milestone_Final_2Family_Origin_Scorecard_6_Walls",
+  "milestone": "235-Figure Milestone",
+  "walls": [
+    {
+      "wall": "W1_Zodiac_Solstice_SingleScribe",
+      "metric": "Hand-4 Zodiac Pre/Post-Solstice OR=12.38, p=5.16e-12",
+      "favors": "Family_A_StructuredCode",
+      "reason": "Continuous 12-month astronomical boundary inside 1 scribe resists diagram-blind procedural drift."
+    },
+    {
+      "wall": "W2_Pharma_LfLc_and_FreqMatched_Wlast",
+      "metric": "Lf/Lc prose OR=12.47; strict 5..50 W_last OR=2.63 (p=1.01e-12)",
+      "favors": "Family_A_StructuredCode",
+      "reason": "Same-folio object contrast (plants vs jars) + intrinsic frequency-matched nominal slot."
+    },
+    {
+      "wall": "W3_ZeroShot_Unseen_Diagram_Transfer",
+      "metric": "Frozen label grammar -> Astro Stars 0.679, Cosmo 0.703, Q20 W_last 0.672",
+      "favors": "Family_A_StructuredCode",
+      "reason": "Codex-wide label grammar transfers zero-shot across unseen sections & scribes."
+    },
+    {
+      "wall": "W4_8of8_TextGate_Hoax5_Saturation",
+      "metric": "Zero-meaning Hoax5 passes 8/8 text gates (StInt~0, Wrap~0%, sdL1/sdL2/Fano/Echo)",
+      "favors": "Family_B_ProceduralSelfEcho",
+      "reason": "Line interior has zero stem order & 100% affix-driven transitions reproducible with zero meaning."
+    },
+    {
+      "wall": "W5_NoTop20_Repeat_and_Zero_AffixSkew",
+      "metric": "NoTop20 repeat z=+5.95 (vs Latin -5.48) + O->E affix skew NULL (r=+0.24, p=0.44)",
+      "favors": "Family_B_ProceduralSelfEcho",
+      "reason": "Pure content stems repeat on the same line with undirected affix changes, opposite to natural prose."
+    },
+    {
+      "wall": "W6_Leaf2D_Reliability_vs_0of32_HerbalVisuals",
+      "metric": "173 folios V:a r=+0.769 (p=4.1e-35) YET Herbal-A 2D vs 16D visuals=0/32 BH-FDR",
+      "favors": "Hybrid_SemiProcedural",
+      "reason": "Strong leaf-specific register without global botanical captioning points to a hybrid system."
+    }
+  ],
+  "summary": {
+    "family_A_structured_code_walls": 3,
+    "family_B_procedural_selfecho_walls": 2,
+    "hybrid_walls": 1,
+    "verdict": "HYBRID_SEMI_PROCEDURAL_DIAGRAM_REFERENCED"
+  },
+  "historical_plaintext_words_claimed": 0
+}

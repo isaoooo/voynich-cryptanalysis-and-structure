@@ -1,5 +1,5 @@
 {
-  "version": "15.114.0",
+  "version": "15.115.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -933,6 +933,9 @@
     "exp742_curB_oe_skew_r": 0.237,
     "exp743_conj_2d_p": 0.754,
     "exp744_or_ge1": 1.5,
-    "exp745_n_fdr_partial": 0
+    "exp745_n_fdr_partial": 0,
+    "exp746_facing_vs_dist_p": 0.3889,
+    "exp747_w0_n_fdr": 0,
+    "exp748_family_A_walls": 3
   }
 }

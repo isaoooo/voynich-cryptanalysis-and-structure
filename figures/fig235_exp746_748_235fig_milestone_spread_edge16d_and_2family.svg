@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 235 (235-Figure Milestone): Facing Spread 2D Null (Exp746), Line-Edge 16D Visual Null (Exp747) &amp; Final 6-Wall 2-Family Origin Scorecard (Exp748)">
+  <title>Figure 235 (235-Figure Milestone): Facing Spread 2D Null (Exp746), Line-Edge 16D Visual Null (Exp747) &amp; Final 6-Wall 2-Family Origin Scorecard (Exp748)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 235 (235-Fig Milestone) — Facing Spread Null (Exp746), Edge 16D Null (Exp747) &amp; 6-Wall Origin Scorecard (Exp748)</text>
+  <text x="28" y="53" class="note">2D coordinate is leaf-specific (R/V p=0.041 vs facing spread p=0.39 NULL); Herbal-A w_0 &amp; W_last 16D visuals 0/32 FDR; 6-Wall Verdict: 3A / 2B / 1 Hybrid.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp746: Folio 2D (V:a, -l) — Same-Leaf vs Facing Spread</text>
+  <text x="144.0" y="124" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Same-Leaf R/V</text>
+  <rect x="152.0" y="115" width="90.7" height="10" rx="2" fill="#059669"/>
+  <text x="247.7" y="124" class="val" style="font-size:6.9px">d2D=1.067 (n=81, p=0.0406*)</text>
+  <text x="144.0" y="158" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Facing Spread</text>
+  <rect x="152.0" y="149" width="99.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="256.4" y="158" class="val" style="font-size:6.9px">d2D=1.170 (n=50, p=0.389 NULL)</text>
+  <text x="144.0" y="192" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Same-Q Distant</text>
+  <rect x="152.0" y="183" width="104.2" height="10" rx="2" fill="#94a3b8"/>
+  <text x="261.2" y="192" class="val" style="font-size:6.9px">d2D=1.226 (n=851, baseline)</text>
+  <text x="40" y="246" class="axis" style="font-size:7.1px;fill:#059669">Open two-page facing spreads do NOT cohere (p=0.39); signal is leaf-specific (R/V).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp747: Herbal-A Line-Edge (w_0 &amp; W_last) 16D Visuals</text>
+  <text x="158.0" y="338" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">w_0 (n=46)</text>
+  <rect x="166.0" y="329" width="78.3" height="10" rx="2" fill="#dc2626"/>
+  <text x="249.3" y="338" class="val" style="font-size:6.8px">0/32 FDR | top r=-0.261 (q=0.83 NULL)</text>
+  <text x="158.0" y="376" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">W_last (n=52)</text>
+  <rect x="166.0" y="367" width="62.5" height="10" rx="2" fill="#dc2626"/>
+  <text x="233.5" y="376" class="val" style="font-size:6.8px">0/32 FDR | top r=-0.208 (q=0.91 NULL)</text>
+  <text x="40" y="424" class="axis" style="font-size:7.0px;fill:#334155">w_0 top: green_foliage_pct | W_last top: leaf_edge_serration_ratio.</text>
+  <text x="40" y="446" class="axis" style="font-size:7.1px;fill:#dc2626">Even isolating line edges (w_0 / W_last) yields 0/64 BH-FDR hits vs 16D visuals.</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp748 (235-Fig): 6-Wall 2-Family Origin Scorecard</text>
+  <rect x="480" y="105" width="46" height="14" rx="3" fill="#059669"/>
+  <text x="503" y="115" text-anchor="middle" class="val" style="font-size:6.6px;fill:#ffffff">FAM-A</text>
+  <text x="534" y="115" class="val" style="font-size:7.1px;fill:#0f172a">W1 Zodiac Solstice SingleScribe</text>
+  <text x="534" y="129" class="axis" style="font-size:6.5px;fill:#475569">Hand-4 Zodiac Pre/Post-Solstice OR=12.38, p=5.16e-12</text>
+  <rect x="480" y="147" width="46" height="14" rx="3" fill="#059669"/>
+  <text x="503" y="157" text-anchor="middle" class="val" style="font-size:6.6px;fill:#ffffff">FAM-A</text>
+  <text x="534" y="157" class="val" style="font-size:7.1px;fill:#0f172a">W2 Pharma LfLc and FreqMatched Wlast</text>
+  <text x="534" y="171" class="axis" style="font-size:6.5px;fill:#475569">Lf/Lc prose OR=12.47; strict 5..50 W_last OR=2.63 (p=1.01e-12)</text>
+  <rect x="480" y="189" width="46" height="14" rx="3" fill="#059669"/>
+  <text x="503" y="199" text-anchor="middle" class="val" style="font-size:6.6px;fill:#ffffff">FAM-A</text>
+  <text x="534" y="199" class="val" style="font-size:7.1px;fill:#0f172a">W3 ZeroShot Unseen Diagram Transfer</text>
+  <text x="534" y="213" class="axis" style="font-size:6.5px;fill:#475569">Frozen label grammar -&gt; Astro Stars 0.679, Cosmo 0.703, Q20 W_</text>
+  <rect x="480" y="231" width="46" height="14" rx="3" fill="#d97706"/>
+  <text x="503" y="241" text-anchor="middle" class="val" style="font-size:6.6px;fill:#ffffff">FAM-B</text>
+  <text x="534" y="241" class="val" style="font-size:7.1px;fill:#0f172a">W4 8of8 TextGate Hoax5 Saturation</text>
+  <text x="534" y="255" class="axis" style="font-size:6.5px;fill:#475569">Zero-meaning Hoax5 passes 8/8 text gates (StInt~0, Wrap~0%, sd</text>
+  <rect x="480" y="273" width="46" height="14" rx="3" fill="#d97706"/>
+  <text x="503" y="283" text-anchor="middle" class="val" style="font-size:6.6px;fill:#ffffff">FAM-B</text>
+  <text x="534" y="283" class="val" style="font-size:7.1px;fill:#0f172a">W5 NoTop20 Repeat and Zero AffixSkew</text>
+  <text x="534" y="297" class="axis" style="font-size:6.5px;fill:#475569">NoTop20 repeat z=+5.95 (vs Latin -5.48) + O-&gt;E affix skew NULL</text>
+  <rect x="480" y="315" width="46" height="14" rx="3" fill="#2563eb"/>
+  <text x="503" y="325" text-anchor="middle" class="val" style="font-size:6.6px;fill:#ffffff">HYBRID</text>
+  <text x="534" y="325" class="val" style="font-size:7.1px;fill:#0f172a">W6 Leaf2D Reliability vs 0of32 HerbalV</text>
+  <text x="534" y="339" class="axis" style="font-size:6.5px;fill:#475569">173 folios V:a r=+0.769 (p=4.1e-35) YET Herbal-A 2D vs 16D vis</text>
+  <line x1="480" y1="370" x2="882" y2="370" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="394" class="subtitle" style="font-size:9px;fill:#2563eb">Final Score: Fam A=3/6 | Fam B=2/6 | Hybrid=1/6</text>
+  <text x="482" y="416" class="axis" style="font-size:7.1px;fill:#059669">• Family A (Diagram-Anchored Code): W1 Solstice, W2 Pharma/W_last, W3 Zero-Shot.</text>
+  <text x="482" y="434" class="axis" style="font-size:7.1px;fill:#d97706">• Family B (Procedural Self-Echo): W4 8/8 Hoax5, W5 NoTop20 Repeat + Null Skew.</text>
+  <text x="482" y="454" class="axis" style="font-size:7.0px;fill:#1e293b">• Verdict: HYBRID SEMI-PROCEDURAL DIAGRAM-REFERENCED (0 words claimed).</text>
+  <text x="28" y="498" class="note">v15.115.0 (235-Fig Milestone, Exp746-748): Facing spread 2D NULL; Herbal-A edge 16D NULL; 6-Wall Scorecard splits 3A / 2B / 1 Hybrid.</text>
+</svg>

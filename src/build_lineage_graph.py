@@ -362,6 +362,11 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (741, 743, "derived_from", "Conjoint bifolio vs same-leaf R/V 2D coherence: folio 2D (V:a, -l) coordinate is leaf-specific (same-leaf R/V p=0.0384) and NOT a conjoint parchment-sheet artifact (p=0.754 NULL)"),
     (740, 744, "derived_from", "Frequency-matched (5..50, len>=3) same-line repeating NoTop20 content stems are not preferentially diagram labels (33.3% vs 25.0%, OR=1.50, p=0.447 NULL)"),
     (741, 745, "narrows", "745-Exp Milestone Herbal-A 2D vs 16D botanical visuals: 0/32 raw and 0/32 partial BH-FDR survivors across 85 Scribe-1 Herbal-A folios (min q=0.300; V:a q=0.627), keeping visual-text coupling localized to specific physical locks"),
+    (743, 746, "derived_from", "Facing spread (fNv <-> f(N+1)r) vs same-leaf R/V 2D coherence: open spreads do NOT cohere (d2D=1.170 vs distant 1.226, p=0.389 NULL), confirming leaf-specific R/V coherence (p=0.0406)"),
+    (745, 747, "derived_from", "Line-edge-only (w_0 & W_last) 16D botanical visual scan in Scribe-1 Herbal-A: 0/32 raw and 0/32 partial BH-FDR survivors on BOTH edges (min q=0.829 / 0.907)"),
+    (730, 748, "synthesizes", "235-Fig Milestone Final 6-Wall 2-Family Origin Scorecard: Family A (Diagram-Anchored Structured Code) 3/6 vs Family B (Procedural Self-Echo) 2/6 vs Hybrid 1/6 -> HYBRID_SEMI_PROCEDURAL_DIAGRAM_REFERENCED"),
+    (742, 748, "synthesizes", "Feeds Wall 5 (NoTop20 repeat + null O->E affix skew) into 235-Fig Milestone 6-Wall Origin Scorecard"),
+    (745, 748, "synthesizes", "Feeds Wall 6 (leaf 2D reliability vs 0/32 Herbal-A 16D visual null) into 235-Fig Milestone 6-Wall Origin Scorecard"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

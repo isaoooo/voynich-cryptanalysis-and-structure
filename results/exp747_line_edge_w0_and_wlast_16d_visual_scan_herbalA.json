@@ -1,0 +1,86 @@
+{
+  "experiment": "Exp747_LineEdge_w0_and_Wlast_16D_Visual_Scan_HerbalA",
+  "w_0": {
+    "slot": "w_0",
+    "n_folios": 46,
+    "n_fdr_raw": 0,
+    "n_fdr_partial": 0,
+    "top3": [
+      {
+        "axis": "Axis2_L",
+        "feature": "green_foliage_pct",
+        "raw_r": -0.2699,
+        "raw_p": 0.0697275401174203,
+        "partial_r": -0.2611,
+        "partial_p": 0.07971193093205363,
+        "raw_q": 0.9254,
+        "partial_q": 0.829
+      },
+      {
+        "axis": "Axis1_Va",
+        "feature": "red_crimson_pct",
+        "raw_r": 0.121,
+        "raw_p": 0.42294042996737713,
+        "partial_r": 0.2534,
+        "partial_p": 0.08927147368253363,
+        "raw_q": 0.9254,
+        "partial_q": 0.829
+      },
+      {
+        "axis": "Axis1_Va",
+        "feature": "pigment_hue_entropy_bits",
+        "raw_r": 0.1365,
+        "raw_p": 0.3656227858798279,
+        "partial_r": 0.2257,
+        "partial_p": 0.1315869080713777,
+        "raw_q": 0.9254,
+        "partial_q": 0.829
+      }
+    ]
+  },
+  "W_last": {
+    "slot": "W_last",
+    "n_folios": 52,
+    "n_fdr_raw": 0,
+    "n_fdr_partial": 0,
+    "top3": [
+      {
+        "axis": "Axis1_Va",
+        "feature": "leaf_edge_serration_ratio",
+        "raw_r": -0.2007,
+        "raw_p": 0.15366842440521447,
+        "partial_r": -0.2082,
+        "partial_p": 0.1385107738459944,
+        "raw_q": 0.8821,
+        "partial_q": 0.9069
+      },
+      {
+        "axis": "Axis1_Va",
+        "feature": "vertical_paint_centroid",
+        "raw_r": -0.0776,
+        "raw_p": 0.5843390779581673,
+        "partial_r": -0.2078,
+        "partial_p": 0.13933965204257112,
+        "raw_q": 0.961,
+        "partial_q": 0.9069
+      },
+      {
+        "axis": "Axis2_L",
+        "feature": "vertical_paint_centroid",
+        "raw_r": -0.2385,
+        "raw_p": 0.08856704526628953,
+        "partial_r": -0.1622,
+        "partial_p": 0.2505857595508783,
+        "raw_q": 0.8821,
+        "partial_q": 0.9069
+      }
+    ]
+  },
+  "summary": {
+    "w0_n_fdr_partial": 0,
+    "w0_min_partial_q": 0.829,
+    "wlast_n_fdr_partial": 0,
+    "wlast_min_partial_q": 0.9069
+  },
+  "historical_plaintext_words_claimed": 0
+}

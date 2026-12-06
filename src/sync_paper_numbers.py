@@ -623,6 +623,9 @@ def sync_paper_numbers() -> Path:
     r743 = load("exp743_conjoint_bifolio_vs_reading_adjacent_2d_axis_coherence.json")
     r744 = load("exp744_notop20_content_stem_repeats_diagram_label_vs_prose_only.json")
     r745 = load("exp745_745exp_milestone_herbalA_folio_2d_coordinate_vs_16d_botanical_visuals.json")
+    r746 = load("exp746_facing_spread_vs_same_leaf_2d_axis_coherence.json")
+    r747 = load("exp747_line_edge_w0_and_wlast_16d_visual_scan_herbalA.json")
+    r748 = load("exp748_235fig_milestone_final_2family_origin_scorecard_6_walls.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1413,6 +1416,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenFourThreeConjP}}{{{r743['summary']['conj_2d_p']:.3f}}}",
         f"\\newcommand{{\\ExpSevenFourFourOrOne}}{{{r744['summary']['or_ge1']:.2f}}}",
         f"\\newcommand{{\\ExpSevenFourFiveNFdr}}{{{r745['summary']['n_fdr_partial']}}}",
+        f"\\newcommand{{\\ExpSevenFourSixFaceP}}{{{r746['summary']['facing_vs_distant_p']:.3f}}}",
+        f"\\newcommand{{\\ExpSevenFourSevenWZeroFdr}}{{{r747['summary']['w0_n_fdr_partial']}}}",
+        f"\\newcommand{{\\ExpSevenFourEightFamA}}{{{r748['summary']['family_A_structured_code_walls']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

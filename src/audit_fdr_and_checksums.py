@@ -694,6 +694,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r743 = load("exp743_conjoint_bifolio_vs_reading_adjacent_2d_axis_coherence.json")
     r744 = load("exp744_notop20_content_stem_repeats_diagram_label_vs_prose_only.json")
     r745 = load("exp745_745exp_milestone_herbalA_folio_2d_coordinate_vs_16d_botanical_visuals.json")
+    r746 = load("exp746_facing_spread_vs_same_leaf_2d_axis_coherence.json")
+    r747 = load("exp747_line_edge_w0_and_wlast_16d_visual_scan_herbalA.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2011,6 +2013,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp743_conjoint_bifolio_2d_null", "null_control", float(r743["summary"]["conj_2d_p"])),
         ("exp744_repeating_notop20_diagram_null", "null_control", float(r744["summary"]["p_ge1"])),
         ("exp745_herbalA_2d_vs_16d_visual_null", "null_control", float(r745["summary"]["min_partial_q"])),
+        ("exp746_same_leaf_rv_2d_mw", "positive_claim", float(r746["summary"]["rv_vs_distant_p"])),
+        ("exp746_facing_spread_2d_null", "null_control", float(r746["summary"]["facing_vs_distant_p"])),
+        ("exp747_w0_16d_visual_null", "null_control", float(r747["summary"]["w0_min_partial_q"])),
+        ("exp747_wlast_16d_visual_null", "null_control", float(r747["summary"]["wlast_min_partial_q"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Facing_Spread_vs_SameLeaf_2D_Axis_Coherence",
-        "title_ja": "疑問1：【堅実1・`Exp743` で葉単位（`R/V p=0.038`）と判明した2D座標（`V:a, -l`）は「見開き対向ページ（`fNv`↔`f(N+1)r`）」でも揃うか？・W3/W4】共役バイフォリオでは帰無（`p=0.75`）だった2D座標が、開いた見開き2ページで連続するのか、1葉ごとに独立なのかを切り分ける。（W3/W4）",
-        "why_new_ja": "執筆時の物理的な見開き単位の連続性か、1葉1テーマの独立性かを確定できる。",
+        "id": "Q1_Section_Stratified_SameLeaf_RV_2D_Coherence",
+        "title_ja": "疑問1：【堅実1・`Exp746` の同一葉表裏（`R/V p=0.041`）の2D一致は、連続章（浴場・星付き）由来か、1ページ1植物の薬草Aでも起きているか？・W3/W4】全81葉をセクション別（薬草A・浴場・星付き・薬草B）に分解し、表裏一致が連続記述の持ち越しか、薬草Aの葉単位構造かを切り分ける。（W3/W4）",
+        "why_new_ja": "薬草Aの1葉表裏が独立な植物ページなのか、同一葉で2Dレジスタを共有するのかを直接確定できる。",
     },
     {
-        "id": "Q2_LineEdge_w0_and_Wlast_Only_16D_Visual_Scan_in_HerbalA",
-        "title_ja": "疑問2：【堅実2・`Exp745` でページ全体では0/32帰無だった16D植物視覚相関は、行端（`w_0` と `W_last`）だけに絞ると現れるか？・W3/W4】本文全体では行内語に埋もれて0/32帰無だった `V:a/-l` と16D視覚特徴を、行頭 `w_0`（`Exp446` の緑葉アンカー）と行末 `W_last`（`Exp737` のラベルスロット）に限定して再検証する。（W3/W4）",
-        "why_new_ja": "視覚情報が本文全体ではなく行頭・行末の枠スロットだけに局在しているかを直接検証できる。",
+        "id": "Q2_Strict_FreqMatched_Wlast_Lock_By_6_Diagram_Classes",
+        "title_ja": "疑問2：【堅実2・750実験節目 — `Exp737` の厳格頻度統制（`5..50`）行末 `W_last` ロックは、6図版クラス（`Lf/Lc/Lt/Ln/Lz/Ls`）のそれぞれ単独でも成立するか？・W3/W4】合算では `OR=2.63 (p=1.0e-12)` だった厳格頻度統制ロックを6クラス個別に検証し、薬学 `Lf/Lc` だけの効果か全図版共通の規則かを確定する。（W3/W4）",
+        "why_new_ja": "`Exp734` で見つかった頻度下限交絡を完全に除いた状態で、6図版クラス個別の行末ロック成立数を確定できる。",
     },
     {
-        "id": "Q3_235Fig_Milestone_Final_2Family_Origin_Scorecard_6_Empirical_Walls",
-        "title_ja": "疑問3：【本丸・235図表節目（750実験準備） — 生き残った最終2陣営（`陣営A：図版連動・構造化非散文コード` vs `陣営B：図版参照つき無意味手続き生成`）を6大経験的防壁で最終対決させる・W1/W3/W4】黄道12ヶ月至点反転・薬学 `Lf/Lc` 移行＆頻度統制行末ロック・浴場管 `-al`・未知図版ゼロショット転移・純粋内容語幹同一行反復＆接辞非対称帰無・葉固有2D座標と薬草視覚帰無の6防壁を一斉採点する。（W1/W3/W4）",
-        "why_new_ja": "750実験の大節目に向けて、これまでの全証拠が最終2陣営のどちらをどれだけ支持・反証するかを1枚の表に確定できる。",
+        "id": "Q3_750Exp_Milestone_Hoax7_Hybrid_Adversarial_StressTest_vs_MS408",
+        "title_ja": "疑問3：【本丸・750実験大節目 — 最強の無意味ハイブリッド生成器（`Hoax7`: 葉2D座標＋図版参照行末プール＋4状態繋ぎ目＋同一行反復）は `Exp748` の6防壁すべてを突破できるか、それとも MS 408 の物理アンカーに真の残差が残るか？・W1/W3/W4】無意味ハイブリッド生成器を実装し、黄道12ヶ月連続位相・薬学 `Lf→薬草A/Q20` 頻度相関・未知図版ゼロショット転移の3つの未調整テストで MS 408 と直接対決させる。（W1/W3/W4）",
+        "why_new_ja": "「図版参照つき無意味手続き生成（陣営B）」の到達上限を実際に作って測り、真の意味的・構造的残差の有無を厳密に境界づけられる。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
+        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
     },
 ]
 
@@ -380,6 +380,8 @@ EXPLICIT_STATUS = {
     742: ("refuted", "Directed affix progression on same-line exact stem repeats is refuted as Latin-like grammatical case/tense skew (CurA z=+0.24 NULL, CurB blind O->E r=+0.237 p=0.436 NULL, Hoax6 exceeds MS408 at z=+5.96 from 4-state drift)"),
     744: ("null", "Frequency-matched (5..50, len>=3) repeating NoTop20 content stems are not enriched in physical diagram labels (33.3% vs 25.0%, OR=1.50, p=0.447 NULL)"),
     745: ("null", "Scribe-1 Herbal-A folio-level 2D (V:a, -l) coordinates show 0/32 raw and 0/32 partial BH-FDR survivors against 16D botanical visual features (n=85 folios, min q=0.300)"),
+    746: ("null", "Open two-page facing spreads (fNv <-> f(N+1)r, n=50) show NULL 2D (V:a, -l) coherence (d2D=1.170 vs distant 1.226, MW p=0.389), confirming coherence is leaf-specific (R/V p=0.0406)"),
+    747: ("null", "Line-edge-only (w_0 n=46 & W_last n=52) 16D botanical visual scan in Scribe-1 Herbal-A yields 0/32 raw and 0/32 partial BH-FDR survivors on BOTH edges (min q=0.829 / 0.907)"),
 }
 
 
