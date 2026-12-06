@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 248 (785-Experiment Milestone): Closed Mutational Branching (Exp785), Balneo Saturation Ceiling (Exp786) &amp; Closed-Repertoire Hoax9 10-Wall Test (Exp787)">
+  <title>Figure 248 (785-Experiment Milestone): Closed Mutational Branching (Exp785), Balneo Saturation Ceiling (Exp786) &amp; Closed-Repertoire Hoax9 10-Wall Test (Exp787)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 248 (785-Experiment Milestone) — Branching (Exp785), Balneo Ceiling (Exp786) &amp; Hoax9 10-Wall (Exp787)</text>
+  <text x="28" y="53" class="note">MS408 branches tightly (11.1 vs Hoax8 19.1, p=1.1e-8); Balneo is #2 in PF (+5.2pp) &amp; Cos (+16.9%); Hoax9 hits 5/10 vs MS408 10/10.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp785 (785-Exp): Per-Parent Lev==1 Branching &amp; Reuse</text>
+  <text x="144.0" y="126" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">MS 408</text>
+  <rect x="152.0" y="117" width="48.0" height="10" rx="2" fill="#059669"/>
+  <text x="205.0" y="126" class="val" style="font-size:6.3px">11.1 ch/par | Top3=61.2% | O-&gt;E=72.8%</text>
+  <text x="144.0" y="162" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Abjad Latin</text>
+  <rect x="152.0" y="153" width="59.9" height="10" rx="2" fill="#0284c7"/>
+  <text x="216.9" y="162" class="val" style="font-size:6.3px">13.9 ch/par | Top3=62.5% | O-&gt;E=85.0%</text>
+  <text x="144.0" y="198" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Hoax8 (0.25)</text>
+  <rect x="152.0" y="189" width="82.5" height="10" rx="2" fill="#dc2626"/>
+  <text x="239.5" y="198" class="val" style="font-size:6.3px">19.1 ch/par | Top3=50.4% | V=5765 (2.4x)</text>
+  <text x="40" y="250" class="axis" style="font-size:6.9px;fill:#059669">MS408 &lt; Hoax8 branching (MW p=1.09e-08), yet keeps 27% O-&gt;E hapax novelty.</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp786: Section Saturation Ceiling vs Within-Folio Engine</text>
+  <text x="132.0" y="328" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Stars</text>
+  <rect x="140.0" y="319" width="80.0" height="10" rx="2" fill="#059669"/>
+  <text x="225.0" y="328" class="val" style="font-size:6.2px">PF=+7.4pp | r2Cos=+37.2% | LineZ=+2.19 | Null=39%</text>
+  <text x="132.0" y="354" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Balneo</text>
+  <rect x="140.0" y="345" width="60.9" height="10" rx="2" fill="#059669"/>
+  <text x="205.9" y="354" class="val" style="font-size:6.2px">PF=+5.2pp | r2Cos=+16.9% | LineZ=+2.42 | Null=26%</text>
+  <text x="132.0" y="380" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Pharma</text>
+  <rect x="140.0" y="371" width="26.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="171.0" y="380" class="val" style="font-size:6.2px">PF=+1.1pp | r2Cos=-13.1% | LineZ=+2.49 | Null=20%</text>
+  <text x="132.0" y="406" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Herbal_A</text>
+  <rect x="140.0" y="397" width="10.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="155.0" y="406" class="val" style="font-size:6.2px">PF=-1.5pp | r2Cos=-7.9% | LineZ=-0.16 | Null=11%</text>
+  <text x="132.0" y="432" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Herbal_B</text>
+  <rect x="140.0" y="423" width="17.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="162.0" y="432" class="val" style="font-size:6.2px">PF=+0.0pp | r2Cos=-25.9% | LineZ=+0.76 | Null=12%</text>
+  <text x="40" y="464" class="axis" style="font-size:6.9px;fill:#0284c7">Balneo low folio-alpha was saturation (Null 25.9%): within-folio PF (+5.2pp) &amp; Cos (+16.9%) rank #2!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp787: Hoax9 Closed-Table (MS408 10/10 vs Hoax9 5/10)</text>
+  <text x="592.0" y="122" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W2/W3 CoOcc+PF</text>
+  <rect x="600.0" y="113" width="82.0" height="10" rx="2" fill="#059669"/>
+  <text x="687.0" y="122" class="val" style="font-size:6.2px">H9 W2=+8.1pp, W3=+8.8pp (BOTH PASS!)</text>
+  <text x="592.0" y="158" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W5/W7/W8 Text</text>
+  <rect x="600.0" y="149" width="82.0" height="10" rx="2" fill="#059669"/>
+  <text x="687.0" y="158" class="val" style="font-size:6.2px">H9 Ord=-1.13b, Ret=-0.2%, d1z=+21.9 (PASS)</text>
+  <text x="592.0" y="194" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W6/W1 Hapax</text>
+  <rect x="600.0" y="185" width="74.0" height="10" rx="2" fill="#d97706"/>
+  <text x="679.0" y="194" class="val" style="font-size:6.2px">H9 V=1886 OK, BUT Hap=0.5% vs 69.9% (FAIL!)</text>
+  <text x="592.0" y="230" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W9 Herbal R/V</text>
+  <rect x="600.0" y="221" width="88.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="693.0" y="230" class="val" style="font-size:6.2px">MS p=0.0027 (PASS) | H9 p=0.231 (NULL FAIL!)</text>
+  <text x="592.0" y="266" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W10 Zodiac</text>
+  <rect x="600.0" y="257" width="88.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="693.0" y="266" class="val" style="font-size:6.2px">MS r=+0.837 (PASS) | H9 r=-0.288 (NULL FAIL!)</text>
+  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="334" class="subtitle" style="font-size:8.6px">785-Exp Milestone Synthesis (Hoax8 vs Hoax9 vs MS 408):</text>
+  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#d97706">• MS 408 is NEITHER free mutation (Hoax8: V=5,765 explodes)</text>
+  <text x="482" y="378" class="axis" style="font-size:7.1px;fill:#1e293b">  NOR a fixed table (Hoax9: Hapax=0.5% collapses vs 69.9%).</text>
+  <text x="482" y="400" class="val" style="font-size:7.1px;fill:#dc2626">• Physical W9 (Herbal R/V) &amp; W10 (Zodiac Solar) remain 0/2</text>
+  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">  unbroken across EVERY zero-meaning generator tested.</text>
+  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 787 experiments.</text>
+  <text x="28" y="498" class="note">v15.128.0 (785-Exp Milestone, Exp785-787): Tight branching (11.1); Balneo #2 CurB mutation engine; Hoax9 5/10 exposes Hapax+Physical core.</text>
+</svg>

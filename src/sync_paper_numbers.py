@@ -662,6 +662,9 @@ def sync_paper_numbers() -> Path:
     r782 = load("exp782_calibrated_hoax8_local_mutation_mixing_fraction_alpha.json")
     r783 = load("exp783_pharma_lc_container_labels_51pct_s3_forensic_audit.json")
     r784 = load("exp784_calibrated_hoax8_10wall_unified_layer1to4_stress_test.json")
+    r785 = load("exp785_785exp_milestone_closed_mutational_branching_factor_v2441.json")
+    r786 = load("exp786_balneo_hand2_low_alpha_saturation_vs_true_difference.json")
+    r787 = load("exp787_closed_repertoire_hoax9_vs_ms408_10wall_irreducible_core.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1491,6 +1494,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenEightTwoAlphaStar}}{{{r782['best_alpha']:.2f}}}",
         f"\\newcommand{{\\ExpSevenEightThreeLcP}}{{{r783['length_matched_s3_test']['prose_len_matched_p']:.4f}}}",
         f"\\newcommand{{\\ExpSevenEightFourHoaxTen}}{{{r784['hoax8_pass_of_10']}}}",
+        f"\\newcommand{{\\ExpSevenEightFiveChildPar}}{{{r785['ms408']['mean_children_per_parent']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenEightSixBalCos}}{{{r786['by_section']['Balneo']['r2_cos_gain_pct']:+.1f}\\%}}",
+        f"\\newcommand{{\\ExpSevenEightSevenHoaxNine}}{{{r787['hoax9_pass_of_10']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

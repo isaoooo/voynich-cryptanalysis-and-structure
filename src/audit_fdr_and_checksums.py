@@ -732,6 +732,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r782 = load("exp782_calibrated_hoax8_local_mutation_mixing_fraction_alpha.json")
     r783 = load("exp783_pharma_lc_container_labels_51pct_s3_forensic_audit.json")
     r784 = load("exp784_calibrated_hoax8_10wall_unified_layer1to4_stress_test.json")
+    r785 = load("exp785_785exp_milestone_closed_mutational_branching_factor_v2441.json")
+    r786 = load("exp786_balneo_hand2_low_alpha_saturation_vs_true_difference.json")
+    r787 = load("exp787_closed_repertoire_hoax9_vs_ms408_10wall_irreducible_core.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2111,6 +2114,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp783_lc_s3_vs_len_matched_lf_boot", "positive_claim", float(r783["length_matched_s3_test"]["lf_len_matched_p"])),
         ("exp784_ms408_herbalA_rv_jacc_mw", "positive_claim", float(r784["ms408_metrics"]["W9_herbalA_rv_p"])),
         ("exp784_hoax8_herbalA_rv_jacc_null", "null_control", float(r784["hoax8_metrics"]["W9_herbalA_rv_p"])),
+        ("exp785_ms408_branching_less_than_hoax8_mw", "positive_claim", float(r785["mw_p_ms_less_than_hoax8"])),
+        ("exp787_hoax9_herbalA_rv_jacc_null", "null_control", float(r787["hoax9_metrics"]["W9_herbalA_rv_p"])),
+        ("exp787_hoax9_zodiac_solar_null", "null_control", float(r787["hoax9_metrics"]["W10_zodiac_solar_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

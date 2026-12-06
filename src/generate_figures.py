@@ -22311,6 +22311,79 @@ def build_fig247_exp782_784(r782: dict, r783: dict, r784: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig248_exp785_787(r785: dict, r786: dict, r787: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 248 (785-Experiment Milestone): Closed Mutational Branching (Exp785), Balneo Saturation Ceiling (Exp786) & Closed-Repertoire Hoax9 10-Wall Test (Exp787)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 248 (785-Experiment Milestone) — Branching (Exp785), Balneo Ceiling (Exp786) &amp; Hoax9 10-Wall (Exp787)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS408 branches tightly (11.1 vs Hoax8 19.1, p=1.1e-8); Balneo is #2 in PF (+5.2pp) &amp; Cos (+16.9%); Hoax9 hits 5/10 vs MS408 10/10.</text>')
+
+    # Panel A (Top-Left): Exp785 785-Exp Milestone Branching Factor & O->E Child Coverage
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp785 (785-Exp): Per-Parent Lev==1 Branching &amp; Reuse</text>')
+    ax0 = 152.0
+    m85, h85, l85 = r785["ms408"], r785["hoax8_025"], r785["abjad_latin"]
+    a_rows = [
+        ("MS 408", m85["mean_children_per_parent"], f"{m85['mean_children_per_parent']:.1f} ch/par | Top3={m85['top3_child_token_share_pct']:.1f}% | O->E={m85['odd_to_even_child_token_cov_pct']:.1f}%", "#059669"),
+        ("Abjad Latin", l85["mean_children_per_parent"], f"{l85['mean_children_per_parent']:.1f} ch/par | Top3={l85['top3_child_token_share_pct']:.1f}% | O->E={l85['odd_to_even_child_token_cov_pct']:.1f}%", "#0284c7"),
+        ("Hoax8 (0.25)", h85["mean_children_per_parent"], f"{h85['mean_children_per_parent']:.1f} ch/par | Top3={h85['top3_child_token_share_pct']:.1f}% | V={h85['vocab_V']} (2.4x)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 122 + idx * 36
+        bw = min(max((rv / 22.0) * 95.0, 12.0), 95.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="250" class="axis" style="font-size:6.9px;fill:#059669">MS408 &lt; Hoax8 branching (MW p={r785["mw_p_ms_less_than_hoax8"]:.2e}), yet keeps 27% O-&gt;E hapax novelty.</text>')
+
+    # Panel B (Bottom-Left): Exp786 Balneo Saturation Ceiling vs Long-Folio Currier B Engine
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp786: Section Saturation Ceiling vs Within-Folio Engine</text>')
+    bx0 = 140.0
+    s86 = r786["by_section"]
+    for idx, sec in enumerate(("Stars", "Balneo", "Pharma", "Herbal_A", "Herbal_B")):
+        v = s86[sec]
+        yc = 324 + idx * 26
+        bw = min(max(((v["parent_first_delta_pp"] + 2.0) / 10.0) * 85.0, 10.0), 85.0)
+        col = "#059669" if sec in ("Stars", "Balneo") else "#94a3b8"
+        txt = f"PF={v['parent_first_delta_pp']:+.1f}pp | r2Cos={v['r2_cos_gain_pct']:+.1f}% | LineZ={v['exp773_same_line_z']:+.2f} | Null={v['exp773_folio_null_pct']:.0f}%"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(sec)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="464" class="axis" style="font-size:6.9px;fill:#0284c7">Balneo low folio-alpha was saturation (Null 25.9%): within-folio PF (+5.2pp) &amp; Cos (+16.9%) rank #2!</text>')
+
+    # Panel C (Right): Exp787 Hoax9 Closed-Repertoire 10-Wall Test
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append(f'  <text x="482" y="90" class="subtitle">C. Exp787: Hoax9 Closed-Table (MS408 {r787["ms408_pass_of_10"]}/10 vs Hoax9 {r787["hoax9_pass_of_10"]}/10)</text>')
+    m87, h87 = r787["ms408_metrics"], r787["hoax9_metrics"]
+    cx0 = 600.0
+    c_rows = [
+        ("W2/W3 CoOcc+PF", f"H9 W2={h87['W2_s2_parent_coocc_delta_pp']:+.1f}pp, W3={h87['W3_parent_first_delta_pp']:+.1f}pp (BOTH PASS!)", "#059669", 82.0),
+        ("W5/W7/W8 Text", f"H9 Ord={h87['W5_demutated_interior_order_bits']:+.2f}b, Ret={h87['W7_wrap_ret_pct']:.1f}%, d1z={h87['W8_adj_line_rep_z']:+.1f} (PASS)", "#059669", 82.0),
+        ("W6/W1 Hapax", f"H9 V={h87['W6_vocab_V']} OK, BUT Hap={h87['W6_hapax_pct']:.1f}% vs 69.9% (FAIL!)", "#d97706", 74.0),
+        ("W9 Herbal R/V", f"MS p={m87['W9_herbalA_rv_p']:.4f} (PASS) | H9 p={h87['W9_herbalA_rv_p']:.3f} (NULL FAIL!)", "#dc2626", 88.0),
+        ("W10 Zodiac", f"MS r={m87['W10_zodiac_solar_r']:+.3f} (PASS) | H9 r={h87['W10_zodiac_solar_r']:+.3f} (NULL FAIL!)", "#dc2626", 88.0),
+    ]
+    for idx, (lbl, txt, col, bw) in enumerate(c_rows):
+        yc = 118 + idx * 36
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="334" class="subtitle" style="font-size:8.6px">785-Exp Milestone Synthesis (Hoax8 vs Hoax9 vs MS 408):</text>')
+    lines.append('  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#d97706">• MS 408 is NEITHER free mutation (Hoax8: V=5,765 explodes)</text>')
+    lines.append('  <text x="482" y="378" class="axis" style="font-size:7.1px;fill:#1e293b">  NOR a fixed table (Hoax9: Hapax=0.5% collapses vs 69.9%).</text>')
+    lines.append('  <text x="482" y="400" class="val" style="font-size:7.1px;fill:#dc2626">• Physical W9 (Herbal R/V) &amp; W10 (Zodiac Solar) remain 0/2</text>')
+    lines.append('  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">  unbroken across EVERY zero-meaning generator tested.</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 787 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.128.0 (785-Exp Milestone, Exp785-787): Tight branching (11.1); Balneo #2 CurB mutation engine; Hoax9 5/10 exposes Hapax+Physical core.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23084,6 +23157,9 @@ def generate_figures() -> list[Path]:
     r782 = json.loads((RESULTS_DIR / "exp782_calibrated_hoax8_local_mutation_mixing_fraction_alpha.json").read_text(encoding="utf-8"))
     r783 = json.loads((RESULTS_DIR / "exp783_pharma_lc_container_labels_51pct_s3_forensic_audit.json").read_text(encoding="utf-8"))
     r784 = json.loads((RESULTS_DIR / "exp784_calibrated_hoax8_10wall_unified_layer1to4_stress_test.json").read_text(encoding="utf-8"))
+    r785 = json.loads((RESULTS_DIR / "exp785_785exp_milestone_closed_mutational_branching_factor_v2441.json").read_text(encoding="utf-8"))
+    r786 = json.loads((RESULTS_DIR / "exp786_balneo_hand2_low_alpha_saturation_vs_true_difference.json").read_text(encoding="utf-8"))
+    r787 = json.loads((RESULTS_DIR / "exp787_closed_repertoire_hoax9_vs_ms408_10wall_irreducible_core.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -23333,6 +23409,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig245_exp776_778_245fig_milestone_mut_alpha_radius_and_demut_order.svg", build_fig245_exp776_778(r776, r777, r778)),
         (FIGURES_DIR / "fig246_exp779_781_780exp_milestone_dag_mut_labels_and_hoax8.svg", build_fig246_exp779_781(r779, r780, r781)),
         (FIGURES_DIR / "fig247_exp782_784_alpha_calib_lc_s3_and_10wall_hoax8.svg", build_fig247_exp782_784(r782, r783, r784)),
+        (FIGURES_DIR / "fig248_exp785_787_785exp_milestone_branching_balneo_and_hoax9.svg", build_fig248_exp785_787(r785, r786, r787)),
     ]
     written = []
     for path, content in outputs:

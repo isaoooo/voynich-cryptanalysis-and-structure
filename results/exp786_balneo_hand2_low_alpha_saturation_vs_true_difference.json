@@ -1,0 +1,80 @@
+{
+  "experiment": "Exp786_Balneo_Hand2_Low_Alpha_Saturation_vs_True_Difference",
+  "by_section": {
+    "Herbal_A": {
+      "n_folios": 95,
+      "mean_active_r31_parents": 3.8,
+      "pairwise_parent_jacc": 0.048,
+      "exp773_folio_obs_pct": 18.0,
+      "exp773_folio_null_pct": 10.91,
+      "ceiling_adj_excess_pct": 7.96,
+      "exp773_same_line_z": -0.16,
+      "r0_cos": 0.0189,
+      "r2_cos": 0.0174,
+      "r2_cos_gain_pct": -7.9,
+      "r2_vs_r1_p": 0.3125,
+      "parent_first_n": 135,
+      "parent_first_delta_pp": -1.54
+    },
+    "Herbal_B": {
+      "n_folios": 33,
+      "mean_active_r31_parents": 4.2,
+      "pairwise_parent_jacc": 0.044,
+      "exp773_folio_obs_pct": 15.68,
+      "exp773_folio_null_pct": 12.46,
+      "ceiling_adj_excess_pct": 3.68,
+      "exp773_same_line_z": 0.76,
+      "r0_cos": 0.0282,
+      "r2_cos": 0.0209,
+      "r2_cos_gain_pct": -25.9,
+      "r2_vs_r1_p": 1.0,
+      "parent_first_n": 33,
+      "parent_first_delta_pp": 0.0
+    },
+    "Balneo": {
+      "n_folios": 19,
+      "mean_active_r31_parents": 7.7,
+      "pairwise_parent_jacc": 0.127,
+      "exp773_folio_obs_pct": 27.5,
+      "exp773_folio_null_pct": 25.91,
+      "ceiling_adj_excess_pct": 2.15,
+      "exp773_same_line_z": 2.42,
+      "r0_cos": 0.0911,
+      "r2_cos": 0.1065,
+      "r2_cos_gain_pct": 16.9,
+      "r2_vs_r1_p": 0.5625,
+      "parent_first_n": 79,
+      "parent_first_delta_pp": 5.17
+    },
+    "Pharma": {
+      "n_folios": 16,
+      "mean_active_r31_parents": 6.2,
+      "pairwise_parent_jacc": 0.087,
+      "exp773_folio_obs_pct": 23.76,
+      "exp773_folio_null_pct": 19.73,
+      "ceiling_adj_excess_pct": 5.02,
+      "exp773_same_line_z": 2.49,
+      "r0_cos": 0.0525,
+      "r2_cos": 0.0456,
+      "r2_cos_gain_pct": -13.1,
+      "r2_vs_r1_p": 1.0,
+      "parent_first_n": 47,
+      "parent_first_delta_pp": 1.06
+    },
+    "Stars": {
+      "n_folios": 25,
+      "mean_active_r31_parents": 17.0,
+      "pairwise_parent_jacc": 0.16,
+      "exp773_folio_obs_pct": 48.67,
+      "exp773_folio_null_pct": 38.54,
+      "ceiling_adj_excess_pct": 16.48,
+      "exp773_same_line_z": 2.19,
+      "r0_cos": 0.1294,
+      "r2_cos": 0.1775,
+      "r2_cos_gain_pct": 37.2,
+      "r2_vs_r1_p": 0.9578450322151184,
+      "parent_first_n": 376,
+      "parent_first_delta_pp": 7.41
+    }
+  }
+}

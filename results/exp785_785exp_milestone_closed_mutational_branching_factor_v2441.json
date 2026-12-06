@@ -1,0 +1,34 @@
+{
+  "experiment": "Exp785_785Exp_Milestone_Closed_Mutational_Branching_Factor_V2441",
+  "ms408": {
+    "vocab_V": 2441,
+    "n_s2_lev1_types": 778,
+    "mean_children_per_parent": 11.11,
+    "median_children_per_parent": 11.0,
+    "mean_tok_per_child_type": 2.56,
+    "top3_child_token_share_pct": 61.2,
+    "odd_to_even_child_token_cov_pct": 72.8,
+    "cross_folio_df2_child_types_pct": 52.3
+  },
+  "hoax8_025": {
+    "vocab_V": 5765,
+    "n_s2_lev1_types": 1338,
+    "mean_children_per_parent": 19.11,
+    "median_children_per_parent": 19.0,
+    "mean_tok_per_child_type": 4.75,
+    "top3_child_token_share_pct": 50.4,
+    "odd_to_even_child_token_cov_pct": 87.2,
+    "cross_folio_df2_child_types_pct": 63.3
+  },
+  "abjad_latin": {
+    "vocab_V": 4766,
+    "n_s2_lev1_types": 957,
+    "mean_children_per_parent": 13.87,
+    "median_children_per_parent": 12.0,
+    "mean_tok_per_child_type": 4.69,
+    "top3_child_token_share_pct": 62.5,
+    "odd_to_even_child_token_cov_pct": 85.0,
+    "cross_folio_df2_child_types_pct": 63.8
+  },
+  "mw_p_ms_less_than_hoax8": 1.0907769916900774e-08
+}

@@ -1,5 +1,5 @@
 {
-  "version": "15.127.0",
+  "version": "15.128.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -972,6 +972,9 @@
     "exp781_hoax8_pass_count": 5,
     "exp782_best_alpha": 0.25,
     "exp783_lc_len_matched_p": 0.001,
-    "exp784_hoax8_pass_of_10": 3
+    "exp784_hoax8_pass_of_10": 3,
+    "exp785_ms408_child_per_parent": 11.11,
+    "exp786_balneo_r2_cos_gain": 16.9,
+    "exp787_hoax9_pass_of_10": 5
   }
 }

@@ -404,6 +404,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (781, 782, "derived_from", "Hoax8(alpha) sweep calibrates MS 408 local-mutation share to alpha*=0.15-0.25 (Stars 31.5%, Herbal_A 22.0%, Balneo 4.9%; Hand_3 32.0%, Hand_1 22.3%)"),
     (780, 783, "derived_from", "@Lc Pharma jar labels 51.7% S3 survives exact length-matching (vs Prose 24.6% p=0.0010, @Lf 32.5% p=0.0040) yet has 0/15 repeats anywhere in MS 408 (unique elaborated coinages on Herbal_A 4-char cores)"),
     (782, 784, "synthesizes", "Unified 10-wall Layer 1-4 stress-test (MS 408 9/10 vs Calibrated Hoax8 3/10) pinpoints two failure walls: W6 vocabulary explosion (5898 vs 2441, 2.42x) and W9/W10 physical continuity (Herbal_A R/V & Zodiac Solar NULL)"),
+    (784, 785, "derived_from", "785-Exp Milestone mutational branching factor: MS 408 spawns 11.11 Lev==1 children/parent (Top-3=61.2%) vs unconstrained Hoax8 19.11 (MW p=1.09e-8), yet retains 27.2% Odd->Even hapax novelty"),
+    (782, 786, "narrows", "Resolves Balneo low implied alpha (0.049) as parent-pool saturation (Null 25.9%, PJacc 0.127): on saturation-immune within-folio metrics Balneo ranks #2 behind Stars (LineZ=+2.42, r0->r2 Cos +16.9%, PF +5.17pp)"),
+    (785, 787, "synthesizes", "Closed-repertoire Hoax9 vs MS 408 on 10 Layer 1-4 walls (MS 408 10/10 vs Hoax9 5/10): Hoax9 closes W2/W3/W5/W7/W8 and caps V=1886, yet fixed-pool cycling crashes Hapax% (0.5% vs 69.9%) while W9/W10 stay 0/2 unbroken"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

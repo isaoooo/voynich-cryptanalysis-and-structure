@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 784,
-  "n_edges": 1141,
+  "n_nodes": 787,
+  "n_edges": 1147,
   "status_counts": {
     "refuted": 42,
-    "supported": 642,
+    "supported": 645,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 910,
+    "derived_from": 914,
     "refutes": 18,
-    "synthesizes": 175,
-    "narrows": 38
+    "synthesizes": 176,
+    "narrows": 39
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -24711,6 +24711,11 @@
           "exp_id": "Exp735",
           "exp_num": 735,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp787",
+          "exp_num": 787,
+          "relation": "derived_from"
         }
       ]
     },
@@ -26073,6 +26078,11 @@
           "exp_id": "Exp781",
           "exp_num": 781,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp786",
+          "exp_num": 786,
+          "relation": "derived_from"
         }
       ]
     },
@@ -26349,6 +26359,11 @@
           "exp_id": "Exp784",
           "exp_num": 784,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp786",
+          "exp_num": 786,
+          "relation": "narrows"
         }
       ]
     },
@@ -26398,6 +26413,107 @@
         {
           "exp_id": "Exp782",
           "exp_num": 782,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp785",
+          "exp_num": 785,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp787",
+          "exp_num": 787,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp785",
+      "exp_num": 785,
+      "title": "Exp785_785Exp_Milestone_Closed_Mutational_Branching_Factor_V2441",
+      "headline": "Exp785 (Solid 1 — 785-Experiment Milestone): Closed Mutational Branching Factor & Odd->Even Child-Table Reuse — Why MS 408 Stays Bounded at V=2,441 vs Hoax8 5,898",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 248",
+      "script": "src/exp785_785exp_milestone_closed_mutational_branching_factor_v2441.py",
+      "parents": [
+        {
+          "exp_id": "Exp784",
+          "exp_num": 784,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp787",
+          "exp_num": 787,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp786",
+      "exp_num": 786,
+      "title": "Exp786_Balneo_Hand2_Low_Alpha_Saturation_vs_True_Difference",
+      "headline": "Exp786 (Solid 2): Why Does Balneo (Hand-2) Show Low Implied alpha (0.049)? Parent-Pool Saturation (Ceiling Effect) vs True Generative Difference",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 248",
+      "script": "src/exp786_balneo_hand2_low_alpha_saturation_vs_true_difference.py",
+      "parents": [
+        {
+          "exp_id": "Exp774",
+          "exp_num": 774,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp782",
+          "exp_num": 782,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp787",
+      "exp_num": 787,
+      "title": "Exp787_Closed_Repertoire_Hoax9_vs_MS408_10Wall_Irreducible_Core",
+      "headline": "Exp787 (Core Bet): Closed-Repertoire Zero-Meaning Generator (Hoax9) vs MS 408 on All 10 Layer 1-4 Walls — Isolating the Irreducible Physical Core",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 248",
+      "script": "src/exp787_closed_repertoire_hoax9_vs_ms408_10wall_irreducible_core.py",
+      "parents": [
+        {
+          "exp_id": "Exp732",
+          "exp_num": 732,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp784",
+          "exp_num": 784,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp785",
+          "exp_num": 785,
           "relation": "synthesizes"
         }
       ],
@@ -36099,6 +36215,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp732",
+      "target": "Exp787",
+      "source_num": 732,
+      "target_num": 787,
+      "relation": "derived_from",
+      "note": "Cited in Exp787 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp733",
       "target": "Exp751",
       "source_num": 733,
@@ -36585,6 +36710,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp774",
+      "target": "Exp786",
+      "source_num": 774,
+      "target_num": 786,
+      "relation": "derived_from",
+      "note": "Cited in Exp786 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp775",
       "target": "Exp777",
       "source_num": 775,
@@ -36672,6 +36806,42 @@
       "target_num": 784,
       "relation": "synthesizes",
       "note": "Unified 10-wall Layer 1-4 stress-test (MS 408 9/10 vs Calibrated Hoax8 3/10) pinpoints two failure walls: W6 vocabulary explosion (5898 vs 2441, 2.42x) and W9/W10 physical continuity (Herbal_A R/V & Zodiac Solar NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp782",
+      "target": "Exp786",
+      "source_num": 782,
+      "target_num": 786,
+      "relation": "narrows",
+      "note": "Resolves Balneo low implied alpha (0.049) as parent-pool saturation (Null 25.9%, PJacc 0.127): on saturation-immune within-folio metrics Balneo ranks #2 behind Stars (LineZ=+2.42, r0->r2 Cos +16.9%, PF +5.17pp)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp784",
+      "target": "Exp785",
+      "source_num": 784,
+      "target_num": 785,
+      "relation": "derived_from",
+      "note": "785-Exp Milestone mutational branching factor: MS 408 spawns 11.11 Lev==1 children/parent (Top-3=61.2%) vs unconstrained Hoax8 19.11 (MW p=1.09e-8), yet retains 27.2% Odd->Even hapax novelty",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp784",
+      "target": "Exp787",
+      "source_num": 784,
+      "target_num": 787,
+      "relation": "derived_from",
+      "note": "Cited in Exp787 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp785",
+      "target": "Exp787",
+      "source_num": 785,
+      "target_num": 787,
+      "relation": "synthesizes",
+      "note": "Closed-repertoire Hoax9 vs MS 408 on 10 Layer 1-4 walls (MS 408 10/10 vs Hoax9 5/10): Hoax9 closes W2/W3/W5/W7/W8 and caps V=1886, yet fixed-pool cycling crashes Hapax% (0.5% vs 69.9%) while W9/W10 stay 0/2 unbroken",
       "evidence_source": "curated"
     }
   ]
