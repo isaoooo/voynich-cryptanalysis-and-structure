@@ -1,0 +1,420 @@
+{
+  "experiment": "Exp649 (勝負手): Complete Morphological Anatomy of Lc Pharma Jars vs Lf Plants & Full-MS Prose",
+  "counts": {
+    "n_Lc_tokens": 36,
+    "n_Lc_types": 36,
+    "n_Lf_tokens": 205,
+    "n_Lf_types": 192,
+    "Lc_mean_len": 6.944,
+    "Lf_mean_len": 5.668,
+    "len_mw_p": 1.29e-05
+  },
+  "feature_scan_Lc_vs_Lf": {
+    "n_features_tested": 19,
+    "n_surviving_bh_fdr_005": 3,
+    "features": [
+      {
+        "feature": "suf_ol_ar_or",
+        "Lc_cnt": 0,
+        "Lc_pct": 0.0,
+        "Lf_cnt": 54,
+        "Lf_pct": 26.34,
+        "diff_pp": -26.34,
+        "fisher_or": 0.0,
+        "fisher_p": 5.876e-05,
+        "bh_q": 0.001116
+      },
+      {
+        "feature": "len_ge_7",
+        "Lc_cnt": 22,
+        "Lc_pct": 61.11,
+        "Lf_cnt": 57,
+        "Lf_pct": 27.8,
+        "diff_pp": 33.31,
+        "fisher_or": 4.08,
+        "fisher_p": 0.0001818,
+        "bh_q": 0.001727
+      },
+      {
+        "feature": "suf_any_liquid",
+        "Lc_cnt": 3,
+        "Lc_pct": 8.33,
+        "Lf_cnt": 61,
+        "Lf_pct": 29.76,
+        "diff_pp": -21.42,
+        "fisher_or": 0.215,
+        "fisher_p": 0.006996,
+        "bh_q": 0.04431
+      },
+      {
+        "feature": "has_G_k",
+        "Lc_cnt": 17,
+        "Lc_pct": 47.22,
+        "Lf_cnt": 54,
+        "Lf_pct": 26.34,
+        "diff_pp": 20.88,
+        "fisher_or": 2.502,
+        "fisher_p": 0.01658,
+        "bh_q": 0.07715
+      },
+      {
+        "feature": "len_ge_8",
+        "Lc_cnt": 12,
+        "Lc_pct": 33.33,
+        "Lf_cnt": 33,
+        "Lf_pct": 16.1,
+        "diff_pp": 17.24,
+        "fisher_or": 2.606,
+        "fisher_p": 0.0203,
+        "bh_q": 0.07715
+      },
+      {
+        "feature": "has_any_gallows",
+        "Lc_cnt": 27,
+        "Lc_pct": 75.0,
+        "Lf_cnt": 117,
+        "Lf_pct": 57.07,
+        "diff_pp": 17.93,
+        "fisher_or": 2.256,
+        "fisher_p": 0.04486,
+        "bh_q": 0.1421
+      },
+      {
+        "feature": "starts_ch_sh",
+        "Lc_cnt": 1,
+        "Lc_pct": 2.78,
+        "Lf_cnt": 27,
+        "Lf_pct": 13.17,
+        "diff_pp": -10.39,
+        "fisher_or": 0.188,
+        "fisher_p": 0.09051,
+        "bh_q": 0.2457
+      },
+      {
+        "feature": "ends_s_or_d",
+        "Lc_cnt": 6,
+        "Lc_pct": 16.67,
+        "Lf_cnt": 17,
+        "Lf_pct": 8.29,
+        "diff_pp": 8.37,
+        "fisher_or": 2.212,
+        "fisher_p": 0.1261,
+        "bh_q": 0.2994
+      },
+      {
+        "feature": "starts_p_or_f",
+        "Lc_cnt": 1,
+        "Lc_pct": 2.78,
+        "Lf_cnt": 0,
+        "Lf_pct": 0.0,
+        "diff_pp": 2.78,
+        "fisher_or": 999.0,
+        "fisher_p": 0.1494,
+        "bh_q": 0.3154
+      },
+      {
+        "feature": "suf_y_bare",
+        "Lc_cnt": 13,
+        "Lc_pct": 36.11,
+        "Lf_cnt": 51,
+        "Lf_pct": 24.88,
+        "diff_pp": 11.23,
+        "fisher_or": 1.707,
+        "fisher_p": 0.2183,
+        "bh_q": 0.4148
+      },
+      {
+        "feature": "has_ch_or_sh",
+        "Lc_cnt": 6,
+        "Lc_pct": 16.67,
+        "Lf_cnt": 54,
+        "Lf_pct": 26.34,
+        "diff_pp": -9.67,
+        "fisher_or": 0.559,
+        "fisher_p": 0.296,
+        "bh_q": 0.5114
+      },
+      {
+        "feature": "has_oo_or_ee",
+        "Lc_cnt": 3,
+        "Lc_pct": 8.33,
+        "Lf_cnt": 10,
+        "Lf_pct": 4.88,
+        "diff_pp": 3.46,
+        "fisher_or": 1.773,
+        "fisher_p": 0.419,
+        "bh_q": 0.6634
+      },
+      {
+        "feature": "suf_OTHER_cons",
+        "Lc_cnt": 11,
+        "Lc_pct": 30.56,
+        "Lf_cnt": 52,
+        "Lf_pct": 25.37,
+        "diff_pp": 5.19,
+        "fisher_or": 1.295,
+        "fisher_p": 0.5395,
+        "bh_q": 0.7587
+      },
+      {
+        "feature": "has_G_p_or_f",
+        "Lc_cnt": 5,
+        "Lc_pct": 13.89,
+        "Lf_cnt": 21,
+        "Lf_pct": 10.24,
+        "diff_pp": 3.64,
+        "fisher_or": 1.413,
+        "fisher_p": 0.559,
+        "bh_q": 0.7587
+      },
+      {
+        "feature": "ends_o_or_e",
+        "Lc_cnt": 0,
+        "Lc_pct": 0.0,
+        "Lf_cnt": 8,
+        "Lf_pct": 3.9,
+        "diff_pp": -3.9,
+        "fisher_or": 0.0,
+        "fisher_p": 0.6096,
+        "bh_q": 0.7721
+      },
+      {
+        "feature": "has_G_t",
+        "Lc_cnt": 7,
+        "Lc_pct": 19.44,
+        "Lf_cnt": 49,
+        "Lf_pct": 23.9,
+        "diff_pp": -4.46,
+        "fisher_or": 0.768,
+        "fisher_p": 0.6715,
+        "bh_q": 0.7974
+      },
+      {
+        "feature": "ends_hy_ky_ty",
+        "Lc_cnt": 4,
+        "Lc_pct": 11.11,
+        "Lf_cnt": 19,
+        "Lf_pct": 9.27,
+        "diff_pp": 1.84,
+        "fisher_or": 1.224,
+        "fisher_p": 0.7581,
+        "bh_q": 0.8473
+      },
+      {
+        "feature": "starts_d_s_y",
+        "Lc_cnt": 9,
+        "Lc_pct": 25.0,
+        "Lf_cnt": 58,
+        "Lf_pct": 28.29,
+        "diff_pp": -3.29,
+        "fisher_or": 0.845,
+        "fisher_p": 0.8406,
+        "bh_q": 0.8573
+      },
+      {
+        "feature": "starts_o",
+        "Lc_cnt": 19,
+        "Lc_pct": 52.78,
+        "Lf_cnt": 103,
+        "Lf_pct": 50.24,
+        "diff_pp": 2.53,
+        "fisher_or": 1.107,
+        "fisher_p": 0.8573,
+        "bh_q": 0.8573
+      }
+    ]
+  },
+  "sub_suffix_anatomy": {
+    "Lc_OTHER_cons_final_char": {
+      "d": 4,
+      "m": 1,
+      "g": 3,
+      "s": 2,
+      "h": 1
+    },
+    "Lf_OTHER_cons_final_char": {
+      "d": 5,
+      "m": 17,
+      "a": 3,
+      "o": 8,
+      "s": 12,
+      "r": 2,
+      "t": 1,
+      "c": 1,
+      "h": 1,
+      "p": 1,
+      "g": 1
+    },
+    "Lc_ybare_last2": {
+      "ty": 1,
+      "hy": 2,
+      "ry": 3,
+      "ny": 1,
+      "sy": 1,
+      "my": 2,
+      "ly": 2,
+      "ky": 1
+    },
+    "Lf_ybare_last2": {
+      "ky": 8,
+      "ly": 9,
+      "ry": 15,
+      "hy": 10,
+      "sy": 5,
+      "ny": 1,
+      "ty": 1,
+      "cy": 1
+    }
+  },
+  "compound_extension_test": {
+    "obs_Lc_contains_Lf_sub_pct": 75.0,
+    "null_len_matched_HerbalA_pct": 69.94,
+    "perm1000_p": 0.3327,
+    "Lc_starts_with_Lf_sub_pct": 52.78,
+    "Lc_ends_with_Lf_sub_pct": 27.78
+  },
+  "full_manuscript_prose_reverse_lookup": {
+    "Lc_attested_in_any_prose_pct": 8.33,
+    "Lf_attested_in_any_prose_pct": 53.12,
+    "Lc_vs_Lf_prose_attestation_or": 0.08,
+    "Lc_vs_Lf_prose_attestation_p": 2.561e-07,
+    "Lc_words_in_prose": [
+      {
+        "word": "okain",
+        "prose_count": 136
+      },
+      {
+        "word": "otaldy",
+        "prose_count": 4
+      },
+      {
+        "word": "otory",
+        "prose_count": 1
+      }
+    ],
+    "by_section": {
+      "H_A": {
+        "n_prose_tokens": 7967,
+        "Lc_exact_types_found": 1,
+        "Lc_exact_type_pct": 2.78,
+        "Lf_exact_types_found": 63,
+        "Lf_exact_type_pct": 32.81,
+        "Lc_exact_tok_pct": 0.05,
+        "Lf_exact_tok_pct": 16.33,
+        "Lc_core4_tok_pct": 3.69,
+        "Lf_core4_tok_pct": 29.26
+      },
+      "P": {
+        "n_prose_tokens": 2306,
+        "Lc_exact_types_found": 0,
+        "Lc_exact_type_pct": 0.0,
+        "Lf_exact_types_found": 48,
+        "Lf_exact_type_pct": 25.0,
+        "Lc_exact_tok_pct": 0.0,
+        "Lf_exact_tok_pct": 14.527,
+        "Lc_core4_tok_pct": 4.03,
+        "Lf_core4_tok_pct": 34.0
+      },
+      "H_B": {
+        "n_prose_tokens": 3462,
+        "Lc_exact_types_found": 2,
+        "Lc_exact_type_pct": 5.56,
+        "Lf_exact_types_found": 63,
+        "Lf_exact_type_pct": 32.81,
+        "Lc_exact_tok_pct": 0.462,
+        "Lf_exact_tok_pct": 13.663,
+        "Lc_core4_tok_pct": 5.86,
+        "Lf_core4_tok_pct": 21.43
+      },
+      "B": {
+        "n_prose_tokens": 6240,
+        "Lc_exact_types_found": 3,
+        "Lc_exact_type_pct": 8.33,
+        "Lf_exact_types_found": 50,
+        "Lf_exact_type_pct": 26.04,
+        "Lc_exact_tok_pct": 0.657,
+        "Lf_exact_tok_pct": 8.045,
+        "Lc_core4_tok_pct": 3.35,
+        "Lf_core4_tok_pct": 13.73
+      },
+      "S": {
+        "n_prose_tokens": 11586,
+        "Lc_exact_types_found": 2,
+        "Lc_exact_type_pct": 5.56,
+        "Lf_exact_types_found": 78,
+        "Lf_exact_type_pct": 40.62,
+        "Lc_exact_tok_pct": 0.621,
+        "Lf_exact_tok_pct": 9.218,
+        "Lc_core4_tok_pct": 4.85,
+        "Lf_core4_tok_pct": 22.0
+      },
+      "A": {
+        "n_prose_tokens": 279,
+        "Lc_exact_types_found": 0,
+        "Lc_exact_type_pct": 0.0,
+        "Lf_exact_types_found": 24,
+        "Lf_exact_type_pct": 12.5,
+        "Lc_exact_tok_pct": 0.0,
+        "Lf_exact_tok_pct": 14.337,
+        "Lc_core4_tok_pct": 5.73,
+        "Lf_core4_tok_pct": 25.45
+      },
+      "C": {
+        "n_prose_tokens": 657,
+        "Lc_exact_types_found": 0,
+        "Lc_exact_type_pct": 0.0,
+        "Lf_exact_types_found": 31,
+        "Lf_exact_type_pct": 16.15,
+        "Lc_exact_tok_pct": 0.0,
+        "Lf_exact_tok_pct": 12.329,
+        "Lc_core4_tok_pct": 3.2,
+        "Lf_core4_tok_pct": 20.85
+      }
+    }
+  },
+  "lofo_container_vs_plant_classifier": {
+    "n_pharma_folios": 15,
+    "n_eval_tokens": 241,
+    "lofo_auroc": 0.7226,
+    "perm2000_p": 0.0005
+  },
+  "all_36_Lc_words": [
+    "choeesy",
+    "daarod",
+    "daramdal",
+    "darolaly",
+    "ddardsh",
+    "keoraiiin",
+    "kodaiig",
+    "koeeorain",
+    "korainy",
+    "loeekadag",
+    "odory",
+    "ofyskydal",
+    "okain",
+    "okalyd",
+    "okaradag",
+    "okaramy",
+    "okchshy",
+    "okolaly",
+    "okoldody",
+    "okolky",
+    "okoraldy",
+    "opaloiiry",
+    "oparal",
+    "oralas",
+    "otaldy",
+    "otold",
+    "otoram",
+    "otorchety",
+    "otory",
+    "porshols",
+    "soaimy",
+    "tsholdy",
+    "ykocfhy",
+    "ykyd",
+    "yorain",
+    "yteoldy"
+  ],
+  "historical_plaintext_words_claimed": 0
+}

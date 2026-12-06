@@ -1,0 +1,365 @@
+{
+  "experiment": "Exp648: Single-Scribe Cosmo Reversals (Hand-2 Balneo<->Q14 & Hand-4 f70r1/r2->Zodiac)",
+  "part_A_hand2_single_scribe": {
+    "Balneo_Prose": {
+      "n_tokens": 6240,
+      "n_liquid": 1620,
+      "liquid_pct": 25.96,
+      "counts": {
+        "al": 383,
+        "ol": 702,
+        "ar": 309,
+        "or": 226
+      },
+      "L_cnt": 1085,
+      "R_cnt": 535,
+      "Va_cnt": 692,
+      "Vo_cnt": 928,
+      "L_pct": 66.98,
+      "R_pct": 33.02,
+      "Va_pct": 42.72
+    },
+    "Balneo_Labels": {
+      "n_tokens": 126,
+      "n_liquid": 42,
+      "liquid_pct": 33.33,
+      "counts": {
+        "al": 19,
+        "ol": 12,
+        "ar": 6,
+        "or": 5
+      },
+      "L_cnt": 31,
+      "R_cnt": 11,
+      "Va_cnt": 25,
+      "Vo_cnt": 17,
+      "L_pct": 73.81,
+      "R_pct": 26.19,
+      "Va_pct": 59.52
+    },
+    "HerbalB_Prose": {
+      "n_tokens": 2351,
+      "n_liquid": 553,
+      "liquid_pct": 23.52,
+      "counts": {
+        "al": 83,
+        "ol": 99,
+        "ar": 263,
+        "or": 108
+      },
+      "L_cnt": 182,
+      "R_cnt": 371,
+      "Va_cnt": 346,
+      "Vo_cnt": 207,
+      "L_pct": 32.91,
+      "R_pct": 67.09,
+      "Va_pct": 62.57
+    },
+    "Q14_Cosmo_All": {
+      "n_tokens": 620,
+      "n_liquid": 153,
+      "liquid_pct": 24.68,
+      "counts": {
+        "al": 12,
+        "ol": 32,
+        "ar": 69,
+        "or": 40
+      },
+      "L_cnt": 44,
+      "R_cnt": 109,
+      "Va_cnt": 81,
+      "Vo_cnt": 72,
+      "L_pct": 28.76,
+      "R_pct": 71.24,
+      "Va_pct": 52.94
+    },
+    "Q14_Cosmo_ProseOnly": {
+      "n_tokens": 433,
+      "n_liquid": 103,
+      "liquid_pct": 23.79,
+      "counts": {
+        "al": 11,
+        "ol": 26,
+        "ar": 39,
+        "or": 27
+      },
+      "L_cnt": 37,
+      "R_cnt": 66,
+      "Va_cnt": 50,
+      "Vo_cnt": 53,
+      "L_pct": 35.92,
+      "R_pct": 64.08,
+      "Va_pct": 48.54
+    },
+    "Q14_Cosmo_NonProse": {
+      "n_tokens": 187,
+      "n_liquid": 50,
+      "liquid_pct": 26.74,
+      "counts": {
+        "al": 1,
+        "ol": 6,
+        "ar": 30,
+        "or": 13
+      },
+      "L_cnt": 7,
+      "R_cnt": 43,
+      "Va_cnt": 31,
+      "Vo_cnt": 19,
+      "L_pct": 14.0,
+      "R_pct": 86.0,
+      "Va_pct": 62.0
+    },
+    "tests": {
+      "Q14_All_vs_Balneo_Prose_R_over_L": {
+        "or": 5.024,
+        "p": 4.375e-20
+      },
+      "Q14_All_vs_Balneo_Prose_Va_over_Vo": {
+        "or": 1.509,
+        "p": 0.01681
+      },
+      "Q14_Prose_vs_Balneo_Prose_R_over_L": {
+        "or": 3.618,
+        "p": 7.224e-10
+      },
+      "Q14_Prose_vs_NonProse_R_over_L": {
+        "or": 0.29,
+        "p": 0.004567
+      },
+      "Q14_All_vs_HerbalB_Prose_R_over_L": {
+        "or": 1.215,
+        "p": 0.3783
+      }
+    },
+    "same_stem_tracking": {
+      "n_shared_stems": 8,
+      "n_stems_higher_R_in_Q14": 5,
+      "mean_balneo_R_pct": 40.47,
+      "mean_q14_R_pct": 58.33,
+      "wilcoxon_p": 0.3125,
+      "pooled_shared_R_over_L_or": 2.707,
+      "pooled_shared_R_over_L_p": 0.01033,
+      "stems": [
+        {
+          "stem": "qot",
+          "balneo_R": 17,
+          "balneo_L": 32,
+          "balneo_R_pct": 34.7,
+          "q14_R": 3,
+          "q14_L": 0,
+          "q14_R_pct": 100.0,
+          "delta_R_pp": 65.3
+        },
+        {
+          "stem": "ot",
+          "balneo_R": 24,
+          "balneo_L": 31,
+          "balneo_R_pct": 43.6,
+          "q14_R": 4,
+          "q14_L": 0,
+          "q14_R_pct": 100.0,
+          "delta_R_pp": 56.4
+        },
+        {
+          "stem": "olk",
+          "balneo_R": 6,
+          "balneo_L": 7,
+          "balneo_R_pct": 46.2,
+          "q14_R": 3,
+          "q14_L": 0,
+          "q14_R_pct": 100.0,
+          "delta_R_pp": 53.8
+        },
+        {
+          "stem": "sh",
+          "balneo_R": 9,
+          "balneo_L": 19,
+          "balneo_R_pct": 32.1,
+          "q14_R": 4,
+          "q14_L": 2,
+          "q14_R_pct": 66.7,
+          "delta_R_pp": 34.5
+        },
+        {
+          "stem": "qok",
+          "balneo_R": 49,
+          "balneo_L": 124,
+          "balneo_R_pct": 28.3,
+          "q14_R": 2,
+          "q14_L": 4,
+          "q14_R_pct": 33.3,
+          "delta_R_pp": 5.0
+        },
+        {
+          "stem": "chd",
+          "balneo_R": 3,
+          "balneo_L": 1,
+          "balneo_R_pct": 75.0,
+          "q14_R": 2,
+          "q14_L": 1,
+          "q14_R_pct": 66.7,
+          "delta_R_pp": -8.3
+        },
+        {
+          "stem": "ch",
+          "balneo_R": 5,
+          "balneo_L": 16,
+          "balneo_R_pct": 23.8,
+          "q14_R": 0,
+          "q14_L": 4,
+          "q14_R_pct": 0.0,
+          "delta_R_pp": -23.8
+        },
+        {
+          "stem": "ok",
+          "balneo_R": 20,
+          "balneo_L": 30,
+          "balneo_R_pct": 40.0,
+          "q14_R": 0,
+          "q14_L": 2,
+          "q14_R_pct": 0.0,
+          "delta_R_pp": -40.0
+        }
+      ]
+    }
+  },
+  "part_B_hand4_single_scribe": {
+    "Early_Cosmo_f67_f69": {
+      "n_tokens": 1394,
+      "n_liquid": 353,
+      "liquid_pct": 25.32,
+      "counts": {
+        "al": 76,
+        "ol": 102,
+        "ar": 126,
+        "or": 49
+      },
+      "L_cnt": 178,
+      "R_cnt": 175,
+      "Va_cnt": 202,
+      "Vo_cnt": 151,
+      "L_pct": 50.42,
+      "R_pct": 49.58,
+      "Va_pct": 57.22
+    },
+    "Late_Cosmo_f70r1_r2": {
+      "n_tokens": 357,
+      "n_liquid": 124,
+      "liquid_pct": 34.73,
+      "counts": {
+        "al": 58,
+        "ol": 26,
+        "ar": 37,
+        "or": 3
+      },
+      "L_cnt": 84,
+      "R_cnt": 40,
+      "Va_cnt": 95,
+      "Vo_cnt": 29,
+      "L_pct": 67.74,
+      "R_pct": 32.26,
+      "Va_pct": 76.61
+    },
+    "Zodiac_Pre_Rings": {
+      "n_tokens": 586,
+      "n_liquid": 185,
+      "liquid_pct": 31.57,
+      "counts": {
+        "al": 67,
+        "ol": 41,
+        "ar": 56,
+        "or": 21
+      },
+      "L_cnt": 108,
+      "R_cnt": 77,
+      "Va_cnt": 123,
+      "Vo_cnt": 62,
+      "L_pct": 58.38,
+      "R_pct": 41.62,
+      "Va_pct": 66.49
+    },
+    "Zodiac_Post_Rings": {
+      "n_tokens": 361,
+      "n_liquid": 88,
+      "liquid_pct": 24.38,
+      "counts": {
+        "al": 24,
+        "ol": 15,
+        "ar": 39,
+        "or": 10
+      },
+      "L_cnt": 39,
+      "R_cnt": 49,
+      "Va_cnt": 63,
+      "Vo_cnt": 25,
+      "L_pct": 44.32,
+      "R_pct": 55.68,
+      "Va_pct": 71.59
+    },
+    "Zodiac_Pre_Lz": {
+      "n_tokens": 191,
+      "n_liquid": 58,
+      "liquid_pct": 30.37,
+      "counts": {
+        "al": 24,
+        "ol": 3,
+        "ar": 30,
+        "or": 1
+      },
+      "L_cnt": 27,
+      "R_cnt": 31,
+      "Va_cnt": 54,
+      "Vo_cnt": 4,
+      "L_pct": 46.55,
+      "R_pct": 53.45,
+      "Va_pct": 93.1
+    },
+    "Zodiac_Post_Lz": {
+      "n_tokens": 153,
+      "n_liquid": 22,
+      "liquid_pct": 14.38,
+      "counts": {
+        "al": 9,
+        "ol": 5,
+        "ar": 6,
+        "or": 2
+      },
+      "L_cnt": 14,
+      "R_cnt": 8,
+      "Va_cnt": 15,
+      "Vo_cnt": 7,
+      "L_pct": 63.64,
+      "R_pct": 36.36,
+      "Va_pct": 68.18
+    },
+    "tests": {
+      "f70r_vs_Early_Cosmo_L_over_R": {
+        "or": 2.065,
+        "p": 0.001097
+      },
+      "f70r_vs_Zodiac_Pre_Rings_L_over_R": {
+        "or": 1.497,
+        "p": 0.1197
+      },
+      "f70r_vs_Zodiac_Post_Rings_L_over_R": {
+        "or": 2.638,
+        "p": 0.0007373
+      },
+      "same_stem_f70r_vs_Early_Cosmo_L": {
+        "n_shared_stems": 27,
+        "f70r_L": 42,
+        "f70r_R": 15,
+        "early_L": 69,
+        "early_R": 47,
+        "or": 1.907,
+        "p": 0.0912
+      }
+    },
+    "f70r_stem_overlap": {
+      "n_f70r_liquid_stems": 46,
+      "overlap_with_early_cosmo": 27,
+      "overlap_with_zodiac": 22
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -595,6 +595,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r644 = load("exp644_currier_ab_shared_stem_4liquid_conversion_and_slot_attenuation.json")
     r645 = load("exp645_full_100pct_6label_by_10suffix_physical_classification_matrix.json")
     r646 = load("exp646_zeroshot_physical_classifier_projection_rosettes_and_cosmo.json")
+    r647 = load("exp647_rosettes_9discs_individual_4liquid_and_10suffix_physical_map.json")
+    r648 = load("exp648_hand2_cosmo_vs_balneo_LR_flip_and_hand4_f70r_zodiac_bridge.json")
+    r649 = load("exp649_lc_pharma_jars_container_grammar_and_lf_prose_contrast.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1716,6 +1719,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp645_all_6label_by_10suffix_chi2", "positive_claim", float(r645["global_6x10_all_labels"]["p"])),
         ("exp645_strictly_nonliquid_6x6_chi2", "positive_claim", float(r645["strictly_nonliquid_6x6"]["p"])),
         ("exp646_cosmo_plus_fros_11units_4liquid_heterogeneity_chi2", "positive_claim", float(r646["cosmo_plus_fros_4liquid_heterogeneity"]["p"])),
+        ("exp647_fros_9disc_4liquid_homogeneity_null", "null_result", float(r647["global_heterogeneity"]["9disc_x_4liquid"]["p"])),
+        ("exp647_fros_3x3_spatial_mantel_null", "null_result", float(r647["spatial_3x3_mantel_5000x"]["4liquid_mantel_p"])),
+        ("exp648_hand2_q14_vs_balneo_R_over_L_fisher", "positive_claim", float(r648["part_A_hand2_single_scribe"]["tests"]["Q14_All_vs_Balneo_Prose_R_over_L"]["p"])),
+        ("exp648_hand2_q14_prose_vs_balneo_prose_R_fisher", "positive_claim", float(r648["part_A_hand2_single_scribe"]["tests"]["Q14_Prose_vs_Balneo_Prose_R_over_L"]["p"])),
+        ("exp648_hand4_f70r_vs_early_cosmo_L_fisher", "positive_claim", float(r648["part_B_hand4_single_scribe"]["tests"]["f70r_vs_Early_Cosmo_L_over_R"]["p"])),
+        ("exp649_lc_jars_vs_lf_plants_ban_ol_ar_or_fisher", "positive_claim", float(r649["feature_scan_Lc_vs_Lf"]["features"][0]["fisher_p"])),
+        ("exp649_lc_jars_global_prose_ban_fisher", "positive_claim", float(r649["full_manuscript_prose_reverse_lookup"]["Lc_vs_Lf_prose_attestation_p"])),
+        ("exp649_lc_vs_lf_lofo_classifier_perm", "positive_claim", float(r649["lofo_container_vs_plant_classifier"]["perm2000_p"])),
+        ("exp649_lc_compound_extension_null_check", "null_result", float(r649["compound_extension_test"]["perm1000_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

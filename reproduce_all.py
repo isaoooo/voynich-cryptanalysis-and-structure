@@ -662,6 +662,9 @@ from exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown import run_e
 from exp644_currier_ab_shared_stem_4liquid_conversion_and_slot_attenuation import run_exp644
 from exp645_full_100pct_6label_by_10suffix_physical_classification_matrix import run_exp645
 from exp646_zeroshot_physical_classifier_projection_rosettes_and_cosmo import run_exp646
+from exp647_rosettes_9discs_individual_4liquid_and_10suffix_physical_map import run_exp647
+from exp648_hand2_cosmo_vs_balneo_LR_flip_and_hand4_f70r_zodiac_bridge import run_exp648
+from exp649_lc_pharma_jars_container_grammar_and_lf_prose_contrast import run_exp649
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -671,7 +674,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.81.0 — 646 Experiments, 201 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.82.0 — 649 Experiments, 202 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1335,6 +1338,9 @@ def main():
     r644 = run_exp644()
     r645 = run_exp645()
     r646 = run_exp646()
+    r647 = run_exp647()
+    r648 = run_exp648()
+    r649 = run_exp649()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2186,6 +2192,9 @@ def main():
             "exp644_ab_shared_Va_or": r644["suffix_migration_on_identical_stems"]["B_vs_A_Va_over_Vo_fisher_or"],
             "exp645_6x10_labels_cramers_v": r645["global_6x10_all_labels"]["cramers_v"],
             "exp646_cosmo_fros_chi2": r646["cosmo_plus_fros_4liquid_heterogeneity"]["chi2"],
+            "exp647_fros_9disc_4liq_p": r647["global_heterogeneity"]["9disc_x_4liquid"]["p"],
+            "exp648_hand2_q14_vs_balneo_R_or": r648["part_A_hand2_single_scribe"]["tests"]["Q14_All_vs_Balneo_Prose_R_over_L"]["or"],
+            "exp649_lc_vs_lf_lofo_auroc": r649["lofo_container_vs_plant_classifier"]["lofo_auroc"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

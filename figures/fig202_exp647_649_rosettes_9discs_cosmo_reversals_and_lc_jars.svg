@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 202 (v15.82.0): Rosettes 9-Disc Homogeneity (exp647), Single-Scribe Cosmo Reversals (exp648) &amp; Lc Pharma Jars Anatomy (exp649)">
+  <title>Figure 202 (v15.82.0): Rosettes 9-Disc Homogeneity (exp647), Single-Scribe Cosmo Reversals (exp648) &amp; Lc Pharma Jars Anatomy (exp649)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 202 — Rosettes 9-Disc Map (exp647), Hand-2/4 Cosmo Reversals (exp648) &amp; Lc Jars Container Code (exp649)</text>
+  <text x="28" y="53" class="note">9 Rosettes discs are homogeneous (p=0.35; 8/9 Ls/Lz); Hand-2 Q14 Cosmo flips 5.02x to -r vs Balneo (p=4.4e-20); Lc Jars ban -ol/-ar/-or (0%, LOFO AUROC=0.723)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp647: &lt;fRos&gt; 3×3 9-Disc Map (Homogeneous Null p=0.35)</text>
+  <rect x="42" y="102" width="122" height="36" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="48" y="116" class="val" style="font-size:6.8px;fill:#2563eb">D1 (Corn): #Ls (0.98)</text>
+  <text x="48" y="130" class="axis" style="font-size:6.0px;fill:#334155">n=46 | Va=53% -l=47%</text>
+  <rect x="42" y="146" width="122" height="36" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="48" y="160" class="val" style="font-size:6.8px;fill:#2563eb">D2 (Card): #Ls (0.93)</text>
+  <text x="48" y="174" class="axis" style="font-size:6.0px;fill:#334155">n=37 | Va=64% -l=29%</text>
+  <rect x="42" y="190" width="122" height="36" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="48" y="204" class="val" style="font-size:6.8px;fill:#2563eb">D3 (Corn): #Ls (0.93)</text>
+  <text x="48" y="218" class="axis" style="font-size:6.0px;fill:#334155">n=56 | Va=67% -l=24%</text>
+  <rect x="174" y="102" width="122" height="36" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.6"/>
+  <text x="180" y="116" class="val" style="font-size:6.8px;fill:#0f766e">D4 (Card): #Ln (1.00)</text>
+  <text x="180" y="130" class="axis" style="font-size:6.0px;fill:#334155">n=51 | Va=67% -l=62%</text>
+  <rect x="174" y="146" width="122" height="36" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="180" y="160" class="val" style="font-size:6.8px;fill:#2563eb">D5 (Cent): #Ls (0.94)</text>
+  <text x="180" y="174" class="axis" style="font-size:6.0px;fill:#334155">n=65 | Va=65% -l=30%</text>
+  <rect x="174" y="190" width="122" height="36" rx="5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+  <text x="180" y="204" class="val" style="font-size:6.8px;fill:#7c3aed">D6 (Card): #Lz (0.90)</text>
+  <text x="180" y="218" class="axis" style="font-size:6.0px;fill:#334155">n=42 | Va=80% -l=33%</text>
+  <rect x="306" y="102" width="122" height="36" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="312" y="116" class="val" style="font-size:6.8px;fill:#2563eb">D7 (Corn): #Ls (0.92)</text>
+  <text x="312" y="130" class="axis" style="font-size:6.0px;fill:#334155">n=67 | Va=52% -l=13%</text>
+  <rect x="306" y="146" width="122" height="36" rx="5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+  <text x="312" y="160" class="val" style="font-size:6.8px;fill:#7c3aed">D8 (Card): #Lz (0.95)</text>
+  <text x="312" y="174" class="axis" style="font-size:6.0px;fill:#334155">n=37 | Va=80% -l=40%</text>
+  <rect x="306" y="190" width="122" height="36" rx="5" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+  <text x="312" y="204" class="val" style="font-size:6.8px;fill:#7c3aed">D9 (Corn): #Lz (0.98)</text>
+  <text x="312" y="218" class="axis" style="font-size:6.0px;fill:#334155">n=31 | Va=75% -l=50%</text>
+  <text x="40" y="254" class="axis" style="font-size:6.1px;fill:#475569">9×4 chi2=26.1 (p=0.35), Mantel r=+0.10 (p=0.26), Ring=Label (p=0.38): 1 unified celestial register (8/9 Ls/Lz)!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp648: Single-Scribe Hand-2 &amp; Hand-4 Liquid Reversals</text>
+  <text x="155" y="324" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">H2 Balneo Prose (-r%)</text>
+  <rect x="160" y="314" width="41.3" height="12" rx="2" fill="#0f766e"/>
+  <text x="206.3" y="324" class="val" style="font-size:6.0px;fill:#0f172a">33.0% -r (67% -l)</text>
+  <text x="155" y="348" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">H2 Q14 Cosmo @P (-r%)</text>
+  <rect x="160" y="338" width="80.1" height="12" rx="2" fill="#2563eb"/>
+  <text x="245.1" y="348" class="val" style="font-size:6.0px;fill:#0f172a">64.1% (OR=3.62, p=7e-10)</text>
+  <text x="155" y="372" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">H2 Q14 Diagrams (-r%)</text>
+  <rect x="160" y="362" width="107.5" height="12" rx="2" fill="#dc2626"/>
+  <text x="272.5" y="372" class="val" style="font-size:6.0px;fill:#0f172a">86.0% (vs @P p=0.0046)</text>
+  <text x="155" y="396" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">H4 Early Cosmo (-l%)</text>
+  <rect x="160" y="386" width="63.0" height="12" rx="2" fill="#64748b"/>
+  <text x="228.0" y="396" class="val" style="font-size:6.0px;fill:#0f172a">50.4% -l (f67-f69)</text>
+  <text x="155" y="420" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">H4 f70r1/r2 (-l%)</text>
+  <rect x="160" y="410" width="84.7" height="12" rx="2" fill="#7c3aed"/>
+  <text x="249.7" y="420" class="val" style="font-size:6.0px;fill:#0f172a">67.7% (OR=2.07, p=0.0011)</text>
+  <text x="155" y="444" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">H4 Zodiac Pre/Post (-l%)</text>
+  <rect x="160" y="434" width="73.0" height="12" rx="2" fill="#d97706"/>
+  <text x="238.0" y="444" class="val" style="font-size:6.0px;fill:#0f172a">Pre 58.4% -> Post 44.3%</text>
+  <text x="40" y="472" class="axis" style="font-size:5.9px;fill:#475569">H2 same-stem flip OR=2.71 (p=0.010); H4 f70r1/r2 matches Zodiac Pre (p=0.12) &amp; beats Post (p=7.4e-4)!</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp649 (勝負手): Lc Pharma Jars (n=36) vs Lf Plants (n=205)</text>
+  <text x="482" y="108" class="axis" style="font-size:6.2px;fill:#64748b">Red = Lc Pharma Jars (mean 6.94c) | Blue = Same-Folio Lf Plants (mean 5.67c, MW p=1.3e-5)</text>
+  <text x="482" y="132" class="val" style="font-size:6.6px;fill:#0f172a">No -ol/-ar/-or (Ban)</text>
+  <text x="884" y="132" text-anchor="end" class="axis" style="font-size:6.0px;fill:#475569">0% vs 26.3% (q=0.0011)</text>
+  <rect x="482" y="136" width="260.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="746.0" y="143" class="axis" style="font-size:5.8px;fill:#dc2626">Lc 100.0%</text>
+  <rect x="482" y="146" width="191.5" height="8" rx="2" fill="#2563eb"/>
+  <text x="677.5" y="153" class="axis" style="font-size:5.8px;fill:#2563eb">Lf 73.7%</text>
+  <text x="482" y="170" class="val" style="font-size:6.6px;fill:#0f172a">Word Len >= 7 chars</text>
+  <text x="884" y="170" text-anchor="end" class="axis" style="font-size:6.0px;fill:#475569">OR=4.08 (q=0.0017)</text>
+  <rect x="482" y="174" width="158.9" height="8" rx="2" fill="#dc2626"/>
+  <text x="644.9" y="181" class="axis" style="font-size:5.8px;fill:#dc2626">Lc 61.1%</text>
+  <rect x="482" y="184" width="72.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="558.3" y="191" class="axis" style="font-size:5.8px;fill:#2563eb">Lf 27.8%</text>
+  <text x="482" y="208" class="val" style="font-size:6.6px;fill:#0f172a">Any Liquid Suffix</text>
+  <text x="884" y="208" text-anchor="end" class="axis" style="font-size:6.0px;fill:#475569">OR=0.22 (q=0.044)</text>
+  <rect x="482" y="212" width="21.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="507.7" y="219" class="axis" style="font-size:5.8px;fill:#dc2626">Lc 8.3%</text>
+  <rect x="482" y="222" width="77.4" height="8" rx="2" fill="#2563eb"/>
+  <text x="563.4" y="229" class="axis" style="font-size:5.8px;fill:#2563eb">Lf 29.8%</text>
+  <text x="482" y="246" class="val" style="font-size:6.6px;fill:#0f172a">Contains G:k</text>
+  <text x="884" y="246" text-anchor="end" class="axis" style="font-size:6.0px;fill:#475569">OR=2.50 (p=0.017)</text>
+  <rect x="482" y="250" width="122.8" height="8" rx="2" fill="#dc2626"/>
+  <text x="608.8" y="257" class="axis" style="font-size:5.8px;fill:#dc2626">Lc 47.2%</text>
+  <rect x="482" y="260" width="68.5" height="8" rx="2" fill="#2563eb"/>
+  <text x="554.5" y="267" class="axis" style="font-size:5.8px;fill:#2563eb">Lf 26.3%</text>
+  <text x="482" y="284" class="val" style="font-size:6.6px;fill:#0f172a">Any Gallows (ktpf)</text>
+  <text x="884" y="284" text-anchor="end" class="axis" style="font-size:6.0px;fill:#475569">OR=2.26 (p=0.045)</text>
+  <rect x="482" y="288" width="195.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="681.0" y="295" class="axis" style="font-size:5.8px;fill:#dc2626">Lc 75.0%</text>
+  <rect x="482" y="298" width="148.4" height="8" rx="2" fill="#2563eb"/>
+  <text x="634.4" y="305" class="axis" style="font-size:5.8px;fill:#2563eb">Lf 57.1%</text>
+  <text x="482" y="322" class="val" style="font-size:6.6px;fill:#0f172a">Attested in ANY Prose</text>
+  <text x="884" y="322" text-anchor="end" class="axis" style="font-size:6.0px;fill:#475569">OR=0.08 (p=2.6e-7!)</text>
+  <rect x="482" y="326" width="21.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="507.7" y="333" class="axis" style="font-size:5.8px;fill:#dc2626">Lc 8.3%</text>
+  <rect x="482" y="336" width="138.1" height="8" rx="2" fill="#2563eb"/>
+  <text x="624.1" y="343" class="axis" style="font-size:5.8px;fill:#2563eb">Lf 53.1%</text>
+  <line x1="480" y1="364" x2="884" y2="364" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="384" class="val" style="font-size:7.0px;fill:#059669">Strict Unseen-Folio LOFO Classifier (Lc vs Lf): AUROC = 0.7226 (perm p = 0.0005)</text>
+  <text x="482" y="404" class="axis" style="font-size:6.1px;fill:#1e293b">• Compound-extension [Lf+ext] REFUTED: obs 75.0% vs len-matched null 69.9% (p=0.333).</text>
+  <text x="482" y="422" class="axis" style="font-size:6.1px;fill:#1e293b">• Lc Jars = diagram-exclusive (91.7% absent from prose), long, non-liquid container class!</text>
+  <text x="482" y="440" class="axis" style="font-size:5.9px;fill:#64748b">• OTHER_cons terminals: d(4), g(3), s(2), m(1), h(1). 0 unproven historical plaintext words.</text>
+  <text x="28" y="498" class="note">v15.82.0 (Exp647-649): &lt;fRos&gt; 9 discs unified (p=0.35); Hand-2 Q14 flips 5.02x to -r (p=4.4e-20) &amp; Hand-4 f70r bridges Zodiac; Lc Jars LOFO AUROC=0.723 (p=0.0005).</text>
+</svg>

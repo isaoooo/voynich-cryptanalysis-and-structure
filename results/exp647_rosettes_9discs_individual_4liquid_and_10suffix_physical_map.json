@@ -1,0 +1,701 @@
+{
+  "experiment": "Exp647: Individual 9-Disc Spatial & Physical-Classifier Map of the Rosettes Foldout (<fRos>)",
+  "global_heterogeneity": {
+    "9disc_x_4liquid": {
+      "n_liquid": 163,
+      "chi2": 26.116,
+      "dof": 24,
+      "p": 0.3473,
+      "perm2000_p": 0.3428,
+      "cramers_v": 0.2311
+    },
+    "9disc_x_10suffix": {
+      "n_tokens": 432,
+      "chi2": 75.736,
+      "dof": 72,
+      "p": 0.3589,
+      "cramers_v": 0.148
+    }
+  },
+  "best_match_counts": {
+    "by_4liq": {
+      "Ls": 5,
+      "Ln": 1,
+      "Lz": 3
+    },
+    "by_10suf": {
+      "Lf": 1,
+      "Ls": 5,
+      "Lt": 2,
+      "Lz": 1
+    }
+  },
+  "spatial_3x3_mantel_5000x": {
+    "4liquid_cosine_vs_proximity_r": 0.1016,
+    "4liquid_mantel_p": 0.2599,
+    "10suffix_cosine_vs_proximity_r": -0.049,
+    "10suffix_mantel_p": 0.6083
+  },
+  "geometric_contrasts": {
+    "groups": {
+      "Center_5": {
+        "n_tokens": 65,
+        "n_liquid": 23,
+        "Va_pct": 65.22,
+        "L_pct": 30.43,
+        "edy_pct": 9.23,
+        "best_4liq": "Ls",
+        "best_cos_4liq": 0.9358,
+        "liq_counts": {
+          "al": 5,
+          "ol": 2,
+          "ar": 10,
+          "or": 6
+        }
+      },
+      "Cardinals_2468": {
+        "n_tokens": 167,
+        "n_liquid": 65,
+        "Va_pct": 72.31,
+        "L_pct": 43.08,
+        "edy_pct": 11.38,
+        "best_4liq": "Lz",
+        "best_cos_4liq": 0.9636,
+        "liq_counts": {
+          "al": 19,
+          "ol": 9,
+          "ar": 28,
+          "or": 9
+        }
+      },
+      "Corners_1379": {
+        "n_tokens": 200,
+        "n_liquid": 75,
+        "Va_pct": 60.0,
+        "L_pct": 30.67,
+        "edy_pct": 8.5,
+        "best_4liq": "Ls",
+        "best_cos_4liq": 0.9733,
+        "liq_counts": {
+          "al": 12,
+          "ol": 11,
+          "ar": 33,
+          "or": 19
+        }
+      },
+      "TopRow_147": {
+        "n_tokens": 164,
+        "n_liquid": 63,
+        "Va_pct": 57.14,
+        "L_pct": 39.68,
+        "edy_pct": 9.15,
+        "best_4liq": "Ls",
+        "best_cos_4liq": 0.9715,
+        "liq_counts": {
+          "al": 14,
+          "ol": 11,
+          "ar": 22,
+          "or": 16
+        }
+      },
+      "MidRow_258": {
+        "n_tokens": 139,
+        "n_liquid": 52,
+        "Va_pct": 69.23,
+        "L_pct": 32.69,
+        "edy_pct": 10.79,
+        "best_4liq": "Ls",
+        "best_cos_4liq": 0.9291,
+        "liq_counts": {
+          "al": 12,
+          "ol": 5,
+          "ar": 24,
+          "or": 11
+        }
+      },
+      "BotRow_369": {
+        "n_tokens": 129,
+        "n_liquid": 48,
+        "Va_pct": 72.92,
+        "L_pct": 33.33,
+        "edy_pct": 9.3,
+        "best_4liq": "Ls",
+        "best_cos_4liq": 0.9193,
+        "liq_counts": {
+          "al": 10,
+          "ol": 6,
+          "ar": 25,
+          "or": 7
+        }
+      },
+      "LeftCol_123": {
+        "n_tokens": 139,
+        "n_liquid": 54,
+        "Va_pct": 61.11,
+        "L_pct": 33.33,
+        "edy_pct": 10.79,
+        "best_4liq": "Ls",
+        "best_cos_4liq": 0.9714,
+        "liq_counts": {
+          "al": 10,
+          "ol": 8,
+          "ar": 23,
+          "or": 13
+        }
+      },
+      "MidCol_456": {
+        "n_tokens": 158,
+        "n_liquid": 59,
+        "Va_pct": 69.49,
+        "L_pct": 42.37,
+        "edy_pct": 10.13,
+        "best_4liq": "Lz",
+        "best_cos_4liq": 0.9527,
+        "liq_counts": {
+          "al": 17,
+          "ol": 8,
+          "ar": 24,
+          "or": 10
+        }
+      },
+      "RightCol_789": {
+        "n_tokens": 135,
+        "n_liquid": 50,
+        "Va_pct": 66.0,
+        "L_pct": 30.0,
+        "edy_pct": 8.15,
+        "best_4liq": "Ls",
+        "best_cos_4liq": 0.9501,
+        "liq_counts": {
+          "al": 9,
+          "ol": 6,
+          "ar": 24,
+          "or": 11
+        }
+      }
+    },
+    "Cross_vs_Corners_L": {
+      "or": 1.493,
+      "p": 0.2531
+    },
+    "Cross_vs_Corners_Va": {
+      "or": 1.59,
+      "p": 0.187
+    },
+    "TopRow_vs_BotRow_L": {
+      "or": 1.316,
+      "p": 0.5544
+    },
+    "TopRow_vs_BotRow_Va": {
+      "or": 0.495,
+      "p": 0.1111
+    },
+    "LeftCol_vs_RightCol_L": {
+      "or": 1.167,
+      "p": 0.8335
+    },
+    "LeftCol_vs_RightCol_Va": {
+      "or": 0.81,
+      "p": 0.6852
+    }
+  },
+  "within_disc_ring_vs_label_paired": {
+    "n_discs_tested": 7,
+    "mean_ring_Va": 0.5775,
+    "mean_label_Va": 0.7679,
+    "Va_wilcoxon_p": 0.375,
+    "mean_ring_L": 0.3586,
+    "mean_label_L": 0.256,
+    "L_wilcoxon_p": 0.375
+  },
+  "corner_pb_control": {
+    "n_tokens": 39,
+    "n_liquid": 11,
+    "Va_within_liq_pct": 27.27,
+    "L_within_liq_pct": 54.55,
+    "best_match_4liq": "Lf",
+    "best_cos_4liq": 0.9737,
+    "best_match_10suf": "Lf",
+    "best_cos_10suf": 0.9242
+  },
+  "discs": {
+    "Disc_1": {
+      "disc_id": 1,
+      "grid_col_row": [
+        0,
+        0
+      ],
+      "geometric_role": "Corner",
+      "n_tokens": 46,
+      "n_ring": 33,
+      "n_label": 13,
+      "n_liquid": 19,
+      "liquid_pct": 41.3,
+      "Va_within_liq_pct": 52.63,
+      "L_within_liq_pct": 47.37,
+      "liq_counts": {
+        "al": 4,
+        "ol": 5,
+        "ar": 6,
+        "or": 4
+      },
+      "suf10_counts": {
+        "al": 4,
+        "ol": 5,
+        "ar": 6,
+        "or": 4,
+        "edy": 5,
+        "ey": 1,
+        "dy_other": 0,
+        "y_bare": 3,
+        "in_n": 6,
+        "OTHER_cons": 12
+      },
+      "best_match_4liq": "Ls",
+      "best_cos_4liq": 0.9776,
+      "all_cos_4liq": {
+        "Lc": 0.4148,
+        "Lf": 0.949,
+        "Lz": 0.8404,
+        "Ln": 0.8939,
+        "Lt": 0.7372,
+        "Ls": 0.9776
+      },
+      "best_match_10suf": "Lf",
+      "best_cos_10suf": 0.7949,
+      "all_cos_10suf": {
+        "Lc": 0.6397,
+        "Lf": 0.7949,
+        "Lz": 0.7667,
+        "Ln": 0.6144,
+        "Lt": 0.7576,
+        "Ls": 0.781
+      }
+    },
+    "Disc_2": {
+      "disc_id": 2,
+      "grid_col_row": [
+        0,
+        1
+      ],
+      "geometric_role": "Cardinal",
+      "n_tokens": 37,
+      "n_ring": 26,
+      "n_label": 11,
+      "n_liquid": 14,
+      "liquid_pct": 37.84,
+      "Va_within_liq_pct": 64.29,
+      "L_within_liq_pct": 28.57,
+      "liq_counts": {
+        "al": 3,
+        "ol": 1,
+        "ar": 6,
+        "or": 4
+      },
+      "suf10_counts": {
+        "al": 3,
+        "ol": 1,
+        "ar": 6,
+        "or": 4,
+        "edy": 4,
+        "ey": 1,
+        "dy_other": 4,
+        "y_bare": 4,
+        "in_n": 8,
+        "OTHER_cons": 2
+      },
+      "best_match_4liq": "Ls",
+      "best_cos_4liq": 0.928,
+      "all_cos_4liq": {
+        "Lc": 0.381,
+        "Lf": 0.8038,
+        "Lz": 0.8502,
+        "Ln": 0.8029,
+        "Lt": 0.5067,
+        "Ls": 0.928
+      },
+      "best_match_10suf": "Ls",
+      "best_cos_10suf": 0.7263,
+      "all_cos_10suf": {
+        "Lc": 0.5472,
+        "Lf": 0.6391,
+        "Lz": 0.6779,
+        "Ln": 0.7157,
+        "Lt": 0.6853,
+        "Ls": 0.7263
+      }
+    },
+    "Disc_3": {
+      "disc_id": 3,
+      "grid_col_row": [
+        0,
+        2
+      ],
+      "geometric_role": "Corner",
+      "n_tokens": 56,
+      "n_ring": 33,
+      "n_label": 21,
+      "n_liquid": 21,
+      "liquid_pct": 37.5,
+      "Va_within_liq_pct": 66.67,
+      "L_within_liq_pct": 23.81,
+      "liq_counts": {
+        "al": 3,
+        "ol": 2,
+        "ar": 11,
+        "or": 5
+      },
+      "suf10_counts": {
+        "al": 3,
+        "ol": 2,
+        "ar": 11,
+        "or": 5,
+        "edy": 6,
+        "ey": 2,
+        "dy_other": 7,
+        "y_bare": 4,
+        "in_n": 8,
+        "OTHER_cons": 8
+      },
+      "best_match_4liq": "Ls",
+      "best_cos_4liq": 0.9346,
+      "all_cos_4liq": {
+        "Lc": 0.2379,
+        "Lf": 0.7824,
+        "Lz": 0.8256,
+        "Ln": 0.7368,
+        "Lt": 0.4027,
+        "Ls": 0.9346
+      },
+      "best_match_10suf": "Ls",
+      "best_cos_10suf": 0.8223,
+      "all_cos_10suf": {
+        "Lc": 0.5917,
+        "Lf": 0.7303,
+        "Lz": 0.758,
+        "Ln": 0.6999,
+        "Lt": 0.657,
+        "Ls": 0.8223
+      }
+    },
+    "Disc_4": {
+      "disc_id": 4,
+      "grid_col_row": [
+        1,
+        0
+      ],
+      "geometric_role": "Cardinal",
+      "n_tokens": 51,
+      "n_ring": 41,
+      "n_label": 10,
+      "n_liquid": 21,
+      "liquid_pct": 41.18,
+      "Va_within_liq_pct": 66.67,
+      "L_within_liq_pct": 61.9,
+      "liq_counts": {
+        "al": 9,
+        "ol": 4,
+        "ar": 5,
+        "or": 3
+      },
+      "suf10_counts": {
+        "al": 9,
+        "ol": 4,
+        "ar": 5,
+        "or": 3,
+        "edy": 4,
+        "ey": 0,
+        "dy_other": 4,
+        "y_bare": 6,
+        "in_n": 5,
+        "OTHER_cons": 11
+      },
+      "best_match_4liq": "Ln",
+      "best_cos_4liq": 0.9959,
+      "all_cos_4liq": {
+        "Lc": 0.7863,
+        "Lf": 0.7481,
+        "Lz": 0.9292,
+        "Ln": 0.9959,
+        "Lt": 0.9001,
+        "Ls": 0.7825
+      },
+      "best_match_10suf": "Lt",
+      "best_cos_10suf": 0.8942,
+      "all_cos_10suf": {
+        "Lc": 0.7767,
+        "Lf": 0.8441,
+        "Lz": 0.8727,
+        "Ln": 0.8005,
+        "Lt": 0.8942,
+        "Ls": 0.8453
+      }
+    },
+    "Disc_5": {
+      "disc_id": 5,
+      "grid_col_row": [
+        1,
+        1
+      ],
+      "geometric_role": "Center",
+      "n_tokens": 65,
+      "n_ring": 39,
+      "n_label": 26,
+      "n_liquid": 23,
+      "liquid_pct": 35.38,
+      "Va_within_liq_pct": 65.22,
+      "L_within_liq_pct": 30.43,
+      "liq_counts": {
+        "al": 5,
+        "ol": 2,
+        "ar": 10,
+        "or": 6
+      },
+      "suf10_counts": {
+        "al": 5,
+        "ol": 2,
+        "ar": 10,
+        "or": 6,
+        "edy": 6,
+        "ey": 0,
+        "dy_other": 7,
+        "y_bare": 6,
+        "in_n": 7,
+        "OTHER_cons": 16
+      },
+      "best_match_4liq": "Ls",
+      "best_cos_4liq": 0.9358,
+      "all_cos_4liq": {
+        "Lc": 0.3892,
+        "Lf": 0.8091,
+        "Lz": 0.8697,
+        "Ln": 0.8202,
+        "Lt": 0.5252,
+        "Ls": 0.9358
+      },
+      "best_match_10suf": "Ls",
+      "best_cos_10suf": 0.8669,
+      "all_cos_10suf": {
+        "Lc": 0.7406,
+        "Lf": 0.8481,
+        "Lz": 0.8554,
+        "Ln": 0.7237,
+        "Lt": 0.7168,
+        "Ls": 0.8669
+      }
+    },
+    "Disc_6": {
+      "disc_id": 6,
+      "grid_col_row": [
+        1,
+        2
+      ],
+      "geometric_role": "Cardinal",
+      "n_tokens": 42,
+      "n_ring": 30,
+      "n_label": 12,
+      "n_liquid": 15,
+      "liquid_pct": 35.71,
+      "Va_within_liq_pct": 80.0,
+      "L_within_liq_pct": 33.33,
+      "liq_counts": {
+        "al": 3,
+        "ol": 2,
+        "ar": 9,
+        "or": 1
+      },
+      "suf10_counts": {
+        "al": 3,
+        "ol": 2,
+        "ar": 9,
+        "or": 1,
+        "edy": 6,
+        "ey": 0,
+        "dy_other": 3,
+        "y_bare": 2,
+        "in_n": 12,
+        "OTHER_cons": 4
+      },
+      "best_match_4liq": "Lz",
+      "best_cos_4liq": 0.8981,
+      "all_cos_4liq": {
+        "Lc": 0.3078,
+        "Lf": 0.6875,
+        "Lz": 0.8981,
+        "Ln": 0.7763,
+        "Lt": 0.4466,
+        "Ls": 0.8706
+      },
+      "best_match_10suf": "Lt",
+      "best_cos_10suf": 0.5919,
+      "all_cos_10suf": {
+        "Lc": 0.4417,
+        "Lf": 0.525,
+        "Lz": 0.5875,
+        "Ln": 0.5626,
+        "Lt": 0.5919,
+        "Ls": 0.5868
+      }
+    },
+    "Disc_7": {
+      "disc_id": 7,
+      "grid_col_row": [
+        2,
+        0
+      ],
+      "geometric_role": "Corner",
+      "n_tokens": 67,
+      "n_ring": 48,
+      "n_label": 13,
+      "n_liquid": 23,
+      "liquid_pct": 34.33,
+      "Va_within_liq_pct": 52.17,
+      "L_within_liq_pct": 13.04,
+      "liq_counts": {
+        "al": 1,
+        "ol": 2,
+        "ar": 11,
+        "or": 9
+      },
+      "suf10_counts": {
+        "al": 1,
+        "ol": 2,
+        "ar": 11,
+        "or": 9,
+        "edy": 6,
+        "ey": 2,
+        "dy_other": 7,
+        "y_bare": 9,
+        "in_n": 7,
+        "OTHER_cons": 13
+      },
+      "best_match_4liq": "Ls",
+      "best_cos_4liq": 0.9174,
+      "all_cos_4liq": {
+        "Lc": 0.0695,
+        "Lf": 0.8108,
+        "Lz": 0.6458,
+        "Ln": 0.5925,
+        "Lt": 0.2824,
+        "Ls": 0.9174
+      },
+      "best_match_10suf": "Ls",
+      "best_cos_10suf": 0.9128,
+      "all_cos_10suf": {
+        "Lc": 0.7248,
+        "Lf": 0.8661,
+        "Lz": 0.8428,
+        "Ln": 0.75,
+        "Lt": 0.673,
+        "Ls": 0.9128
+      }
+    },
+    "Disc_8": {
+      "disc_id": 8,
+      "grid_col_row": [
+        2,
+        1
+      ],
+      "geometric_role": "Cardinal",
+      "n_tokens": 37,
+      "n_ring": 31,
+      "n_label": 6,
+      "n_liquid": 15,
+      "liquid_pct": 40.54,
+      "Va_within_liq_pct": 80.0,
+      "L_within_liq_pct": 40.0,
+      "liq_counts": {
+        "al": 4,
+        "ol": 2,
+        "ar": 8,
+        "or": 1
+      },
+      "suf10_counts": {
+        "al": 4,
+        "ol": 2,
+        "ar": 8,
+        "or": 1,
+        "edy": 5,
+        "ey": 1,
+        "dy_other": 6,
+        "y_bare": 3,
+        "in_n": 1,
+        "OTHER_cons": 6
+      },
+      "best_match_4liq": "Lz",
+      "best_cos_4liq": 0.9495,
+      "all_cos_4liq": {
+        "Lc": 0.4339,
+        "Lf": 0.6999,
+        "Lz": 0.9495,
+        "Ln": 0.8519,
+        "Lt": 0.5508,
+        "Ls": 0.8692
+      },
+      "best_match_10suf": "Ls",
+      "best_cos_10suf": 0.8268,
+      "all_cos_10suf": {
+        "Lc": 0.5895,
+        "Lf": 0.7024,
+        "Lz": 0.7698,
+        "Ln": 0.7621,
+        "Lt": 0.691,
+        "Ls": 0.8268
+      }
+    },
+    "Disc_9": {
+      "disc_id": 9,
+      "grid_col_row": [
+        2,
+        2
+      ],
+      "geometric_role": "Corner",
+      "n_tokens": 31,
+      "n_ring": 29,
+      "n_label": 2,
+      "n_liquid": 12,
+      "liquid_pct": 38.71,
+      "Va_within_liq_pct": 75.0,
+      "L_within_liq_pct": 50.0,
+      "liq_counts": {
+        "al": 4,
+        "ol": 2,
+        "ar": 5,
+        "or": 1
+      },
+      "suf10_counts": {
+        "al": 4,
+        "ol": 2,
+        "ar": 5,
+        "or": 1,
+        "edy": 0,
+        "ey": 2,
+        "dy_other": 1,
+        "y_bare": 2,
+        "in_n": 5,
+        "OTHER_cons": 9
+      },
+      "best_match_4liq": "Lz",
+      "best_cos_4liq": 0.9837,
+      "all_cos_4liq": {
+        "Lc": 0.5898,
+        "Lf": 0.7456,
+        "Lz": 0.9837,
+        "Ln": 0.9462,
+        "Lt": 0.7167,
+        "Ls": 0.8688
+      },
+      "best_match_10suf": "Lz",
+      "best_cos_10suf": 0.8197,
+      "all_cos_10suf": {
+        "Lc": 0.6924,
+        "Lf": 0.7896,
+        "Lz": 0.8197,
+        "Ln": 0.5614,
+        "Lt": 0.6961,
+        "Ls": 0.7709
+      }
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

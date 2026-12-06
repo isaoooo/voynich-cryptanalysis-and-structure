@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Rosettes_9Discs_Individual_Disc_by_Disc_Physical_Classifier_Map",
-        "title_ja": "疑問1：【物理アンカー空間展開・W3】Exp646でロゼッタ地図全体（`<fRos>`, `n=482`）はゼロショットで **1位 `Lz`黄道（`cos=0.931`、`L0`ラベルと円環が完全一致 `p=0.995`）** へ射影された。では `<fRos>` を **9枚の円盤・通路（`@Cc/@Ro/@L0` の各ディスク単位）へ個別に分解** すると、中心円盤・四隅円盤・連絡通路ごとに「星（`-r`）」「水路（`-l`）」「黄道（`V:a`）」「植物（`V:o`）」の物理機能地図が浮かび上がるのか？（W3）",
-        "why_new_ja": "Exp646は`<fRos>`全体と`L0` vs 円環の2分割までであり、9円盤それぞれの個別ディスク・通路の4流音＋10語尾物理分類はまだ未検証。",
+        "id": "Q1_650Exp_Milestone_Unified_Physical_Anchor_Atlas_and_NonLiquid_Prose_Grammar",
+        "title_ja": "疑問1：【650実験マイルストーン本丸・W3/W4】Exp634–649で全789物理図版ラベル（`Lc/Lf/Lz/Ln/Lt/Ls`）＋ロゼッタ9円盤＋宇宙論10葉の **4流音（`-al/-ol/-ar/-or`）および10語尾の完全物理分類体系** が完成し、単一書記統制（Hand-2浴場↔Q14宇宙論 `OR=5.02`、Hand-4星`-or` `12.8x`・`f70r1/r2→f70v2`接続）も突破した。では **`Exp650`（650実験マイルストーン）として、全6物理対象＋宇宙論/ロゼッタ＋全7本文セクションを単一の2D/10語尾座標系へ統合し、未知フォリオ・未知ラベルの盲検予測精度と『物理コードの統一設計図』を確定** できるか？（W3/W4）",
+        "why_new_ja": "個別に確立した4流音2D文法・非流音6×6・Hand-2/Hand-4単一書記反転・`Lc`容器コードを1つの統合検証ベンチマークへ束ね、全手稿の物理・文法対応を一望する。",
     },
     {
-        "id": "Q2_Scribe2_Quire14_Cosmo_vs_Balneo_L_to_R_Flip_and_f70r_Zodiac_Bridge",
-        "title_ja": "疑問2：【書記完全統制の劇的反転・W3】Exp646で **同一書記Hand-2** が書いているのに、Quire 14宇宙論3面（`f85r2/f86v3/f86v4`）は **65–78% `-r`（1位 `Ls`星, `cos=0.908–0.989`）** へ振り切れ、同じHand-2のBalneo（`65% -l`）と真逆になった。さらにHand-4宇宙論の末尾 `f70r1/f70r2` が直後の黄道`f70v2`の手前で突如 **`64–74% -l`（`Ln/Lt`, `cos=0.980–0.986`）** へ急転換する。同一語幹上で Hand-2（Balneo `-l` ↔ Cosmo `-r`）および `f70r1/r2 -> f70v2` がどう切り替わっているか？（W3）",
-        "why_new_ja": "書記交絡ゼロ（Hand-2単独・Hand-4単独）で `-l` ↔ `-r` が真逆に反転する物理図版の決定的な対照実験になる。",
+        "id": "Q2_Balneo_L_Outlier_Inside_Hand2_and_Scribe3_Q20_Compare",
+        "title_ja": "疑問2：【Hand-2の唯一の`-l`特異点＝浴場・W3】Exp648で同一書記Hand-2の3セクションを比較した結果、**Herbal-B（`-r` 67.1%）とQuire-14宇宙論（`-r` 71.2%）は一致し、浴場Balneo（`-l` 67.0%）だけが唯一の`-l`極端領域** だった。では同じCurrier-Bの **Scribe-3（Q20レシピ vs Herbal-B）および全5書記×全セクション** で `-l / -r` 軸を分解すると、`-l`（`-al/-ol`）は「浴場・水管・黄道Pre-Solstice」に特有の液体／流動標識なのか？（W3）",
+        "why_new_ja": "Hand-2の3セクション比較（Exp648）を全5書記×全7セクションへ拡張し、書記差とセクション（物理領域）差を完全に直交分解する。",
     },
     {
-        "id": "Q3_Lc_Pharma_Jars_Container_Grammar_y_bare_and_OTHER_cons_Anatomy",
-        "title_ja": "疑問3：【薬壺 `Lc` の容器コード解剖・W3】Exp645で全789個の物理ラベルを100%分類した結果、薬壺 `Lc`（`n=36`）だけは **`-ol/-ar/-or/-edy/-ey` が全て0%** で **`-y_bare`（36.1%）＋`OTHER_cons`（30.6%）** に集中する異質な構造を持つことが確定した。薬壺 `Lc` の接頭辞・語根・`-y_bare`/`OTHER_cons` 構造を植物`Lf`やHerbal-A/Pharma-A本文と対照し、「容器（vessel）」を符号化する正確な文法標識を特定できるか？（W3）",
-        "why_new_ja": "Exp645で10語尾の完全分布が確定したため、次は最も異質な物理対象（薬壺`Lc`）の内部形態素解剖で「容器 vs 植物材料」の物理コード差を直接切り出せる。",
+        "id": "Q3_Lc_Container_Code_vs_HerbalA_P0_and_External_Apothecary_Vessel_Nomenclature",
+        "title_ja": "疑問3：【薬壺 `Lc` の孤立性・W3】Exp649で薬壺 `Lc`（`n=36`）は本文出現率わずか`8.3%`（`Lf` 53.1%, `OR=0.080`）・`-ol/-ar/-or` 0%・長語（6.94文字）と判明し、単純な`[Lf+接尾]`合成も否定された（`p=0.333`）。では **`Lc` の36語は薬学図版以外の特殊ラベル（`f57v`・`f66r`・段落冒頭`@P0`の見出し語）や中世薬局の容器語（*vas, ampulla, olla, pixis* 等）の構造特性** とどう対応するか？（W3）",
+        "why_new_ja": "`Lc`が本文から91.7%排除される特殊語彙であるため、他の非本文・見出し特殊語彙（`@P0`・`f66r`・`f57v`）との照合で「見出し／容器ラベル専用語彙」の正体を突ける。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586/625/640/643が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp644–646で統一されたA/B共通4流音文法と100%物理ラベル分類表をロゼッタ9円盤・Hand-2宇宙論反転・薬壺`Lc`容器コードへ拡張しつつ、外部対訳手がかりとの照合を継続する。",
+        "why_new_ja": "Exp134/142/520/568A/586/625/640/643が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp647–649で確立した単一書記統制の物理アンカー（Hand-2浴場`-l` vs 宇宙論`-r`、Hand-4星`-or` vs 黄道`V:a`、薬壺`Lc`容器コード）を650実験マイルストーンへ統合しつつ、外部対訳手がかりとの照合を継続する。",
     },
 ]
 
@@ -374,6 +374,7 @@ EXPLICIT_STATUS = {
     570: ("partial", "Strictly holding 38 shared Balneo stems constant confirms -edy->-y flip on @Ln labels (OR=3.52, p=0.002, Odd/Even replicated), while same-folio label-to-prose stem matching is null (p=0.662)"),
     586: ("null", "Zero-shot projection of Exp583 dual Zodiac solstice anchor (V:e x -edy) onto 17 unseen Astro/Cosmo/f57v folios is null (r=+0.096, p=0.713; Astro vs Cosmo p=0.645), proving lock is Zodiac-specific"),
     633: ("null", "Currier-A multi-paragraph folios (n=81) completely lack Currier-B's Line-0 W1..end within-folio register preview across all 6 axes (composite p=0.292, perm p=0.816), proving Exp630's Line-0 preview is strictly Currier-B-specific"),
+    647: ("null", "All 9 individual Rosettes (<fRos>) discs on the 3x3 grid are statistically homogeneous in 4-liquid (p=0.347) and 10-suffix (p=0.359) profiles with zero spatial Mantel gradient (p=0.260) and 8/9 discs projecting to Ls/Lz, proving <fRos> uses one unified celestial register"),
 }
 
 

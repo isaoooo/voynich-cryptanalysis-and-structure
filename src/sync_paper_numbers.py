@@ -524,6 +524,9 @@ def sync_paper_numbers() -> Path:
     r644 = load("exp644_currier_ab_shared_stem_4liquid_conversion_and_slot_attenuation.json")
     r645 = load("exp645_full_100pct_6label_by_10suffix_physical_classification_matrix.json")
     r646 = load("exp646_zeroshot_physical_classifier_projection_rosettes_and_cosmo.json")
+    r647 = load("exp647_rosettes_9discs_individual_4liquid_and_10suffix_physical_map.json")
+    r648 = load("exp648_hand2_cosmo_vs_balneo_LR_flip_and_hand4_f70r_zodiac_bridge.json")
+    r649 = load("exp649_lc_pharma_jars_container_grammar_and_lf_prose_contrast.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1215,6 +1218,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixFourFourVaOr}}{{{r644['suffix_migration_on_identical_stems']['B_vs_A_Va_over_Vo_fisher_or']:.2f}}}",
         f"\\newcommand{{\\ExpSixFourFiveSixTenV}}{{{r645['global_6x10_all_labels']['cramers_v']:.3f}}}",
         f"\\newcommand{{\\ExpSixFourSixCosmoChi}}{{{r646['cosmo_plus_fros_4liquid_heterogeneity']['chi2']:.2f}}}",
+        f"\\newcommand{{\\ExpSixFourSevenFrosNineP}}{{{r647['global_heterogeneity']['9disc_x_4liquid']['p']:.3f}}}",
+        f"\\newcommand{{\\ExpSixFourEightHandTwoROr}}{{{r648['part_A_hand2_single_scribe']['tests']['Q14_All_vs_Balneo_Prose_R_over_L']['or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixFourNineLcLofoAuroc}}{{{r649['lofo_container_vs_plant_classifier']['lofo_auroc']:.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

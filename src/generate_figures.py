@@ -18645,6 +18645,88 @@ def build_fig201_exp644_646(r644: dict, r645: dict, r646: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig202_exp647_649(r647: dict, r648: dict, r649: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 202 (v15.82.0): Rosettes 9-Disc Homogeneity (exp647), Single-Scribe Cosmo Reversals (exp648) & Lc Pharma Jars Anatomy (exp649)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 202 — Rosettes 9-Disc Map (exp647), Hand-2/4 Cosmo Reversals (exp648) &amp; Lc Jars Container Code (exp649)</text>')
+    lines.append('  <text x="28" y="53" class="note">9 Rosettes discs are homogeneous (p=0.35; 8/9 Ls/Lz); Hand-2 Q14 Cosmo flips 5.02x to -r vs Balneo (p=4.4e-20); Lc Jars ban -ol/-ar/-or (0%, LOFO AUROC=0.723)!</text>')
+
+    # Panel A (Top-Left): Exp647 3x3 Rosettes 9-Disc Grid
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp647: &lt;fRos&gt; 3×3 9-Disc Map (Homogeneous Null p=0.35)</text>')
+    cls_col = {"Ls": "#2563eb", "Lz": "#7c3aed", "Ln": "#0f766e", "Lt": "#059669", "Lf": "#d97706"}
+    for c in range(1, 10):
+        d = r647["discs"][f"Disc_{c}"]
+        col_i, row_i = d["grid_col_row"]
+        bx = 42 + col_i * 132
+        by = 102 + row_i * 44
+        best = d["best_match_4liq"]
+        fill = cls_col.get(best, "#64748b")
+        lines.append(f'  <rect x="{bx}" y="{by}" width="122" height="36" rx="5" fill="#ffffff" stroke="{fill}" stroke-width="1.6"/>')
+        lines.append(f'  <text x="{bx + 6}" y="{by + 14}" class="val" style="font-size:6.8px;fill:{fill}">D{c} ({d["geometric_role"][:4]}): #{best} ({d["best_cos_4liq"]:.2f})</text>')
+        lines.append(f'  <text x="{bx + 6}" y="{by + 28}" class="axis" style="font-size:6.0px;fill:#334155">n={d["n_tokens"]} | Va={d["Va_within_liq_pct"]:.0f}% -l={d["L_within_liq_pct"]:.0f}%</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.1px;fill:#475569">9×4 chi2=26.1 (p=0.35), Mantel r=+0.10 (p=0.26), Ring=Label (p=0.38): 1 unified celestial register (8/9 Ls/Lz)!</text>')
+
+    # Panel B (Bottom-Left): Exp648 Single-Scribe Hand-2 & Hand-4 Reversals
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp648: Single-Scribe Hand-2 &amp; Hand-4 Liquid Reversals</text>')
+    h2 = r648["part_A_hand2_single_scribe"]
+    h4 = r648["part_B_hand4_single_scribe"]
+    bars_b = [
+        ("H2 Balneo Prose (-r%)", h2["Balneo_Prose"]["R_pct"], "#0f766e", f"{h2['Balneo_Prose']['R_pct']:.1f}% -r (67% -l)"),
+        ("H2 Q14 Cosmo @P (-r%)", h2["Q14_Cosmo_ProseOnly"]["R_pct"], "#2563eb", f"{h2['Q14_Cosmo_ProseOnly']['R_pct']:.1f}% (OR=3.62, p=7e-10)"),
+        ("H2 Q14 Diagrams (-r%)", h2["Q14_Cosmo_NonProse"]["R_pct"], "#dc2626", f"{h2['Q14_Cosmo_NonProse']['R_pct']:.1f}% (vs @P p=0.0046)"),
+        ("H4 Early Cosmo (-l%)", h4["Early_Cosmo_f67_f69"]["L_pct"], "#64748b", f"{h4['Early_Cosmo_f67_f69']['L_pct']:.1f}% -l (f67-f69)"),
+        ("H4 f70r1/r2 (-l%)", h4["Late_Cosmo_f70r1_r2"]["L_pct"], "#7c3aed", f"{h4['Late_Cosmo_f70r1_r2']['L_pct']:.1f}% (OR=2.07, p=0.0011)"),
+        ("H4 Zodiac Pre/Post (-l%)", h4["Zodiac_Pre_Rings"]["L_pct"], "#d97706", f"Pre {h4['Zodiac_Pre_Rings']['L_pct']:.1f}% -> Post {h4['Zodiac_Post_Rings']['L_pct']:.1f}%"),
+    ]
+    for i, (lbl, pct, col, note) in enumerate(bars_b):
+        yc = 320 + i * 24
+        bw = max(4.0, (pct / 100.0) * 125.0)
+        lines.append(f'  <text x="155" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="160" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{165 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:#0f172a">{note}</text>')
+    lines.append('  <text x="40" y="472" class="axis" style="font-size:5.9px;fill:#475569">H2 same-stem flip OR=2.71 (p=0.010); H4 f70r1/r2 matches Zodiac Pre (p=0.12) &amp; beats Post (p=7.4e-4)!</text>')
+
+    # Panel C (Right): Exp649 Lc Pharma Jars Container Grammar vs Lf Plants
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp649 (勝負手): Lc Pharma Jars (n=36) vs Lf Plants (n=205)</text>')
+    f_map = {r["feature"]: r for r in r649["feature_scan_Lc_vs_Lf"]["features"]}
+    c_rows = [
+        ("No -ol/-ar/-or (Ban)", 100.0 - f_map["suf_ol_ar_or"]["Lc_pct"], 100.0 - f_map["suf_ol_ar_or"]["Lf_pct"], "0% vs 26.3% (q=0.0011)"),
+        ("Word Len >= 7 chars", f_map["len_ge_7"]["Lc_pct"], f_map["len_ge_7"]["Lf_pct"], "OR=4.08 (q=0.0017)"),
+        ("Any Liquid Suffix", f_map["suf_any_liquid"]["Lc_pct"], f_map["suf_any_liquid"]["Lf_pct"], "OR=0.22 (q=0.044)"),
+        ("Contains G:k", f_map["has_G_k"]["Lc_pct"], f_map["has_G_k"]["Lf_pct"], "OR=2.50 (p=0.017)"),
+        ("Any Gallows (ktpf)", f_map["has_any_gallows"]["Lc_pct"], f_map["has_any_gallows"]["Lf_pct"], "OR=2.26 (p=0.045)"),
+        ("Attested in ANY Prose", r649["full_manuscript_prose_reverse_lookup"]["Lc_attested_in_any_prose_pct"], r649["full_manuscript_prose_reverse_lookup"]["Lf_attested_in_any_prose_pct"], "OR=0.08 (p=2.6e-7!)"),
+    ]
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:6.2px;fill:#64748b">Red = Lc Pharma Jars (mean 6.94c) | Blue = Same-Folio Lf Plants (mean 5.67c, MW p=1.3e-5)</text>')
+    for i, (lbl, lcv, lfv, note) in enumerate(c_rows):
+        yc = 132 + i * 38
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:6.6px;fill:#0f172a">{lbl}</text>')
+        lines.append(f'  <text x="884" y="{yc}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#475569">{note}</text>')
+        bw1 = max(2.0, (lcv / 100.0) * 260.0)
+        bw2 = max(2.0, (lfv / 100.0) * 260.0)
+        lines.append(f'  <rect x="482" y="{yc + 4}" width="{bw1:.1f}" height="8" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{486 + bw1:.1f}" y="{yc + 11}" class="axis" style="font-size:5.8px;fill:#dc2626">Lc {lcv:.1f}%</text>')
+        lines.append(f'  <rect x="482" y="{yc + 14}" width="{bw2:.1f}" height="8" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{486 + bw2:.1f}" y="{yc + 21}" class="axis" style="font-size:5.8px;fill:#2563eb">Lf {lfv:.1f}%</text>')
+    lofo = r649["lofo_container_vs_plant_classifier"]
+    comp = r649["compound_extension_test"]
+    lines.append('  <line x1="480" y1="364" x2="884" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="384" class="val" style="font-size:7.0px;fill:#059669">Strict Unseen-Folio LOFO Classifier (Lc vs Lf): AUROC = {lofo["lofo_auroc"]:.4f} (perm p = {lofo["perm2000_p"]:.4f})</text>')
+    lines.append(f'  <text x="482" y="404" class="axis" style="font-size:6.1px;fill:#1e293b">• Compound-extension [Lf+ext] REFUTED: obs {comp["obs_Lc_contains_Lf_sub_pct"]:.1f}% vs len-matched null {comp["null_len_matched_HerbalA_pct"]:.1f}% (p={comp["perm1000_p"]:.3f}).</text>')
+    lines.append('  <text x="482" y="422" class="axis" style="font-size:6.1px;fill:#1e293b">• Lc Jars = diagram-exclusive (91.7% absent from prose), long, non-liquid container class!</text>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:5.9px;fill:#64748b">• OTHER_cons terminals: d(4), g(3), s(2), m(1), h(1). 0 unproven historical plaintext words.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.82.0 (Exp647-649): &lt;fRos&gt; 9 discs unified (p=0.35); Hand-2 Q14 flips 5.02x to -r (p=4.4e-20) &amp; Hand-4 f70r bridges Zodiac; Lc Jars LOFO AUROC=0.723 (p=0.0005).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19280,6 +19362,9 @@ def generate_figures() -> list[Path]:
     r644 = json.loads((RESULTS_DIR / "exp644_currier_ab_shared_stem_4liquid_conversion_and_slot_attenuation.json").read_text(encoding="utf-8"))
     r645 = json.loads((RESULTS_DIR / "exp645_full_100pct_6label_by_10suffix_physical_classification_matrix.json").read_text(encoding="utf-8"))
     r646 = json.loads((RESULTS_DIR / "exp646_zeroshot_physical_classifier_projection_rosettes_and_cosmo.json").read_text(encoding="utf-8"))
+    r647 = json.loads((RESULTS_DIR / "exp647_rosettes_9discs_individual_4liquid_and_10suffix_physical_map.json").read_text(encoding="utf-8"))
+    r648 = json.loads((RESULTS_DIR / "exp648_hand2_cosmo_vs_balneo_LR_flip_and_hand4_f70r_zodiac_bridge.json").read_text(encoding="utf-8"))
+    r649 = json.loads((RESULTS_DIR / "exp649_lc_pharma_jars_container_grammar_and_lf_prose_contrast.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -19483,6 +19568,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig199_exp638_640_640exp_milestone_zodiac_12m_2d_lr_and_external_4ending.svg", build_fig199_exp638_640(r638, r639, r640)),
         (FIGURES_DIR / "fig200_exp641_643_200fig_grand_milestone_stemmed_4liquid_zodiac_and_15corpora.svg", build_fig200_exp641_643(r641, r642, r643)),
         (FIGURES_DIR / "fig201_exp644_646_ab_shared_stems_6x10_labels_and_zeroshot_rosettes_cosmo.svg", build_fig201_exp644_646(r644, r645, r646)),
+        (FIGURES_DIR / "fig202_exp647_649_rosettes_9discs_cosmo_reversals_and_lc_jars.svg", build_fig202_exp647_649(r647, r648, r649)),
     ]
     written = []
     for path, content in outputs:
