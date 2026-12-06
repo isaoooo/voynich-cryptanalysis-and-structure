@@ -2628,3 +2628,25 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - In a strict **Leave-One-Month-Out (LOO)** model-selection showdown on Pooled Zodiac `-edy%`, **`#1 M2 Binary Solstice Step (Pre m<=6 vs Post m>=7)` wins decisively (`LOO R^2 = +0.5709, RMSE = 3.688, AICc = 35.95`)**, beating both `M3 Circular Sinusoid` (`+0.5055, AICc = 39.84`) and `M1 Monotonic Linear` (`+0.3722, AICc = 40.31`, `delta AICc = -4.36`), directly aligning with `Exp327/485`'s physical Summer Solstice boundary (`0` historical plaintext words claimed).
 
 ![Figure 179 — 580-Exp Milestone: Verso Sawtooth Anatomy, Isolated -in Closed Class & Zodiac Solstice-Step Showdown](../figures/fig179_exp578_580_580exp_milestone_verso_sawtooth_in_class_and_zodiac_step.svg)
+
+
+---
+
+## 177. 180-Figure Milestone: Closed-Class `-in` Top-5 Grammar, Verso 4-Feature Sawtooth Register & Dual Zodiac Solstice Anchor vs Latin (`exp581`–`exp583`, `Fig. 180`, `v15.60.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp327`, `Exp336`, `Exp434`, `Exp485`, `Exp578`, `Exp579`, `Exp580`):
+
+1. **Syntactic & Contextual Dissection of the Closed-Class `-in` Top-5 Function Words (`exp581`)**:
+   - The 5 closed-class `-in` words (`saiin, oiin, daiin, kaiin, aiin`, `91.7%` of `-in`) split into sharp, non-overlapping syntactic slots (**`Kruskal p = 4.96e-15`**, **blind Odd→Even position `r = +1.000` (5/5 exact rank match!)**, section `chi2 = 313.2, p = 4.79e-57`):
+     - **`saiin`**: `52.1%` line-initial (`pos 0.296`) — line-opening initiator.
+     - **`daiin`**: `27.0%` line-initial (`pos 0.416`) — clause connector (`chedy/qokeey -> daiin -> chey/chedy/shey`).
+     - **`aiin`**: **`0.0%` line-initial** (`pos 0.551`) — strictly post-particle second element, preceded by `or/ol/ar/al` **`21.14%` vs `3.19%` for `daiin` (`OR = 8.12, p = 6.69e-14`)** (`or aiin 52x`, `s aiin 49x`, `ar aiin 25x`).
+     - **`kaiin`**: `1.6%` line-initial (`pos 0.533`), preceded by `ol/l/o`.
+2. **Full 12-Feature Top→Bottom Co-Variation Scan on Verso vs Recto Pages (`exp582`)**:
+   - Across `178` Verso paragraphs in Q20 + Balneo, **`4/12` features survive BH-FDR < 0.05**: **`+ey_pct` (`r = +0.375, p = 2.54e-7`)**, **`-edy_pct` (`-0.336, p = 4.41e-6`)**, **`-mean_word_len` (`-0.275, p = 2.08e-4`)**, and **`-qo_pct` (`-0.236, p = 0.00151`)**, while `-ol, -or, -y, -in` stay flat (`q = 0.44..0.80`).
+   - Crucially, **Q20 (Scribe 3) and Balneo (Scribe 2) share the exact same 12-feature Verso vertical profile (`r = +0.7063, p = 0.0102`)**, confirming a cross-scribe shift from a long-word `qo- + -edy` top register to a shorter-word `-ey` bottom register on Verso pages.
+3. **180-Figure Milestone (`exp583` — Dual Zodiac Solstice Physical Anchors & External Latin Regime Contrast)**:
+   - On the 12 single-scribe-4 Zodiac folios (`f70v2`–`f73v`), **Anchor 1 (`@Lz` core vowel `V:e%`)** and **Anchor 2 (pooled `-edy%`)** lock together at **`r = +0.8877 (p = 1.16e-4)`** and achieve **`11/12 (91.7%)` blind LOFO solstice classification** (`Anchor 1: 10/12`, `Anchor 2: 11/12`, `Combined: 11/12`).
+   - Contrasting effect sizes against authentic Medieval Latin 12-block binary splits reveals MS 408 flips **BOTH stem vowel (`d = +2.74`) and suffix (`d = +2.80`)** at ~`2.8 SD`, far sharper than *Macer* (`Ending d = +0.67, Vowel d = -0.39, r = -0.126 NULL`) or *Apicius* (`Ending d = -1.84, Vowel d = -1.42, r = +0.587`) (`0` historical plaintext words claimed).
+
+![Figure 180 — 180-Fig Milestone: Closed-Class -in Top-5 Grammar, Verso 4-Feature Sawtooth & Dual Zodiac Solstice Anchor vs Latin](../figures/fig180_exp581_583_180fig_milestone_in_top5_verso_4feat_and_dual_solstice.svg)

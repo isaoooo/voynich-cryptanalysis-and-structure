@@ -16815,6 +16815,88 @@ def build_fig179_exp578_580(r578: dict, r579: dict, r580: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig180_exp581_583(r581: dict, r582: dict, r583: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 180: 180-Figure Milestone — Closed-Class -in Top-5 Grammar (Exp581), Verso 4-Feature Sawtooth Register (Exp582) & Dual Zodiac Solstice Anchor vs Latin (Exp583)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 180 — 180-Fig Milestone: -in Top-5 Grammar (Exp581), Verso 4-Feature Register (Exp582) &amp; Dual Zodiac Solstice Anchor (Exp583)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">saiin (52% init) / daiin (27%) / aiin (0%, 8.1x post-or/ol) O-&gt;E r=+1.000; Verso shifts +ey/-edy/-len/-qo (Q20&lt;-&gt;Bal r=+0.706); Dual Solstice LOFO 11/12 (91.7%, d=+2.80)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp581 Closed-Class -in Top-5 Function Words
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Closed-Class -in Top-5 Function Words (Exp581, O-&gt;E r=+1.00)</text>')
+    wp = r581["word_profiles"]
+    for idx, word in enumerate(["saiin", "oiin", "daiin", "kaiin", "aiin"]):
+        yc = 114 + idx * 24
+        d = wp[word]
+        bw = min(max((d["mean_pos"] / 0.65) * 110.0, 6.0), 110.0)
+        col = "#dc2626" if word == "saiin" else ("#2563eb" if word == "daiin" else ("#059669" if word == "aiin" else "#64748b"))
+        lines.append(f'  <text x="86" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{word}</text>')
+        lines.append(f'  <rect x="92" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{92 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">pos={d["mean_pos"]:.3f} | init={d["line_init_pct"]:.1f}% | prev or/ol={d["prev_or_ol_ar_al_pct"]:.1f}%</text>')
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">KW p={r581["kruskal_line_pos_p"]} | aiin vs daiin post-or/ol OR={r581["aiin_vs_daiin_preceded_by_or_ol_ar_al"]["fisher_or"]} (p=6.7e-14)!</text>')
+
+    # Panel B (Bottom-Left): Exp582 Verso 12-Feature Top->Bottom Scan (Top 4 FDR Survivors)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Verso 4-Feature Register Shift (Exp582, Q20&lt;-&gt;Bal r=+0.71)</text>')
+    for idx, row in enumerate(r582["feature_scan_ranked"][:4]):
+        yc = 326 + idx * 27
+        rv = row["verso_r"]
+        bw = min(max((abs(rv) / 0.42) * 115.0, 6.0), 115.0)
+        col = "#059669" if rv > 0 else "#dc2626"
+        lines.append(f'  <text x="128" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{row["feature"]}</text>')
+        lines.append(f'  <rect x="134" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{134 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">r={rv:+.3f} (q={row["verso_bh_q"]:.4f} | Q20 {row["q20_verso_r"]:+.2f}, Bal {row["balneo_verso_r"]:+.2f})</text>')
+    lines.append('  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#2563eb">Verso shifts top-&gt;bot from long qo-/-edy to shorter -ey; -ol/-or/-y/-in stay flat!</text>')
+
+    # Panel C (Right): Exp583 180-Fig Milestone — Dual Zodiac Solstice Anchor vs External Latin
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 180-Fig Milestone: Dual Solstice Anchor vs Latin (Exp583)</text>')
+    pa = r583["part_a_zodiac_dual_solstice_anchors"]
+    pb = r583["part_b_external_latin_regime_contrast"]
+    lines.append('  <text x="482" y="114" class="val" style="font-size:6.8px;fill:#2563eb">Blind LOFO 12-Folio Zodiac Solstice Accuracy:</text>')
+    lofo_rows = [
+        ("Anchor 1 (Vowel V:e)", pa["lofo_12folio_anchor1_vowel_only"]["acc_pct"], f'{pa["lofo_12folio_anchor1_vowel_only"]["correct"]}/12 ({pa["lofo_12folio_anchor1_vowel_only"]["acc_pct"]}%)', "#2563eb"),
+        ("Anchor 2 (Suffix -edy)", pa["lofo_12folio_anchor2_edy_only"]["acc_pct"], f'{pa["lofo_12folio_anchor2_edy_only"]["correct"]}/12 ({pa["lofo_12folio_anchor2_edy_only"]["acc_pct"]}%)', "#059669"),
+        ("Combined Dual Anchor", pa["lofo_12folio_combined_dual_anchor"]["acc_pct"], f'{pa["lofo_12folio_combined_dual_anchor"]["correct"]}/12 ({pa["lofo_12folio_combined_dual_anchor"]["acc_pct"]}%)', "#dc2626"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(lofo_rows):
+        yc = 136 + idx * 28
+        bw = min(max((pct / 100.0) * 140.0, 6.0), 140.0)
+        lines.append(f'  <text x="612" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="618" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{618 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px;fill:{col}">{txt}</text>')
+    lines.append(f'  <text x="482" y="226" class="val" style="font-size:6.5px;fill:#059669">Anchor 1 &lt;-&gt; Anchor 2 lock across 12 months: r = {pa["anchor1_ve_vs_anchor2_edy_spearman_r"]:+.4f} (p = {pa["anchor1_ve_vs_anchor2_edy_p"]})!</text>')
+
+    lines.append('  <line x1="482" y1="244" x2="880" y2="244" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="268" class="val" style="font-size:6.8px;fill:#7c3aed">Part B: Effect Size |Cohen d| — MS 408 Solstice vs Latin Regimes:</text>')
+    comp_rows = [
+        ("MS 408 Suffix -edy", abs(pa["ms408_solstice_cohens_d_suffix_edy"]), f'd = {pa["ms408_solstice_cohens_d_suffix_edy"]:+.2f}', "#dc2626"),
+        ("MS 408 Stem Vowel V:e", abs(pa["ms408_solstice_cohens_d_vowel_Ve"]), f'd = {pa["ms408_solstice_cohens_d_vowel_Ve"]:+.2f}', "#d97706"),
+        ("Apicius Latin Ending", abs(pb["Apicius_Recipes_12blocks"]["d_ending_first6_vs_last6"]), f'd = {pb["Apicius_Recipes_12blocks"]["d_ending_first6_vs_last6"]:+.2f} (r=+0.59)', "#2563eb"),
+        ("Macer Latin Ending", abs(pb["Macer_Floridus_11c_12blocks"]["d_ending_first6_vs_last6"]), f'd = {pb["Macer_Floridus_11c_12blocks"]["d_ending_first6_vs_last6"]:+.2f} (r=-0.13 NULL)', "#94a3b8"),
+    ]
+    for idx, (lbl, dv, txt, col) in enumerate(comp_rows):
+        yc = 294 + idx * 30
+        bw = min(max((dv / 3.2) * 140.0, 6.0), 140.0)
+        lines.append(f'  <text x="614" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="620" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{620 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="482" y="432" class="val" style="font-size:6.4px;fill:#059669">MS 408 Zodiac Solstice flips BOTH stem vowel &amp; suffix at d~+2.8</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:6.3px;fill:#1e293b">(far sharper than Latin chapter drift); 0 historical plaintext words.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.60.0 (Exp581-583, 180-Fig Milestone): -in top-5 O-&gt;E r=+1.000; Verso 4-feature shift (Q20&lt;-&gt;Bal r=+0.71); Dual Zodiac Solstice LOFO 11/12 (91.7%, d=+2.80); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17384,6 +17466,9 @@ def generate_figures() -> list[Path]:
     r578 = json.loads((RESULTS_DIR / "exp578_verso_vs_recto_sawtooth_edy_ey_drift_opening_and_layout_audit.json").read_text(encoding="utf-8"))
     r579 = json.loads((RESULTS_DIR / "exp579_in_suffix_isolated_stem_family_and_syntactic_role_anatomy.json").read_text(encoding="utf-8"))
     r580 = json.loads((RESULTS_DIR / "exp580_580exp_milestone_zodiac_12month_full_scan_linear_vs_solstice_step.json").read_text(encoding="utf-8"))
+    r581 = json.loads((RESULTS_DIR / "exp581_closed_class_in_top5_function_words_syntactic_dissection.json").read_text(encoding="utf-8"))
+    r582 = json.loads((RESULTS_DIR / "exp582_verso_sawtooth_full_feature_covary_scan_q20_and_balneo.json").read_text(encoding="utf-8"))
+    r583 = json.loads((RESULTS_DIR / "exp583_180fig_milestone_zodiac_dual_solstice_anchor_and_external_latin_regime.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17565,6 +17650,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig177_exp572_574_register_drivers_same_stem_y_olor_and_zodiac_rings.svg", build_fig177_exp572_574(r572, r573, r574)),
         (FIGURES_DIR / "fig178_exp575_577_sawtooth_drift_6suffix_table_and_zodiac_12month_edy.svg", build_fig178_exp575_577(r575, r576, r577)),
         (FIGURES_DIR / "fig179_exp578_580_580exp_milestone_verso_sawtooth_in_class_and_zodiac_step.svg", build_fig179_exp578_580(r578, r579, r580)),
+        (FIGURES_DIR / "fig180_exp581_583_180fig_milestone_in_top5_verso_4feat_and_dual_solstice.svg", build_fig180_exp581_583(r581, r582, r583)),
     ]
     written = []
     for path, content in outputs:

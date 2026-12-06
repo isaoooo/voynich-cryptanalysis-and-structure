@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 180: 180-Figure Milestone — Closed-Class -in Top-5 Grammar (Exp581), Verso 4-Feature Sawtooth Register (Exp582) &amp; Dual Zodiac Solstice Anchor vs Latin (Exp583)">
+  <title>Figure 180: 180-Figure Milestone — Closed-Class -in Top-5 Grammar (Exp581), Verso 4-Feature Sawtooth Register (Exp582) &amp; Dual Zodiac Solstice Anchor vs Latin (Exp583)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 180 — 180-Fig Milestone: -in Top-5 Grammar (Exp581), Verso 4-Feature Register (Exp582) &amp; Dual Zodiac Solstice Anchor (Exp583)</text>
+  <text x="28" y="51" class="note">saiin (52% init) / daiin (27%) / aiin (0%, 8.1x post-or/ol) O-&gt;E r=+1.000; Verso shifts +ey/-edy/-len/-qo (Q20&lt;-&gt;Bal r=+0.706); Dual Solstice LOFO 11/12 (91.7%, d=+2.80)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Closed-Class -in Top-5 Function Words (Exp581, O-&gt;E r=+1.00)</text>
+  <text x="86" y="118" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">saiin</text>
+  <rect x="92" y="109" width="50.1" height="8" rx="2" fill="#dc2626"/>
+  <text x="147.1" y="118" class="val" style="font-size:6.0px;fill:#dc2626">pos=0.296 | init=52.1% | prev or/ol=2.2%</text>
+  <text x="86" y="142" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">oiin</text>
+  <rect x="92" y="133" width="61.9" height="8" rx="2" fill="#64748b"/>
+  <text x="158.9" y="142" class="val" style="font-size:6.0px;fill:#64748b">pos=0.366 | init=0.0% | prev or/ol=17.4%</text>
+  <text x="86" y="166" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">daiin</text>
+  <rect x="92" y="157" width="70.4" height="8" rx="2" fill="#2563eb"/>
+  <text x="167.4" y="166" class="val" style="font-size:6.0px;fill:#2563eb">pos=0.416 | init=27.0% | prev or/ol=3.2%</text>
+  <text x="86" y="190" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">kaiin</text>
+  <rect x="92" y="181" width="90.3" height="8" rx="2" fill="#64748b"/>
+  <text x="187.3" y="190" class="val" style="font-size:6.0px;fill:#64748b">pos=0.533 | init=1.6% | prev or/ol=18.3%</text>
+  <text x="86" y="214" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">aiin</text>
+  <rect x="92" y="205" width="93.3" height="8" rx="2" fill="#059669"/>
+  <text x="190.3" y="214" class="val" style="font-size:6.0px;fill:#059669">pos=0.551 | init=0.0% | prev or/ol=21.1%</text>
+  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">KW p=4.96e-15 | aiin vs daiin post-or/ol OR=8.123 (p=6.7e-14)!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Verso 4-Feature Register Shift (Exp582, Q20&lt;-&gt;Bal r=+0.71)</text>
+  <text x="128" y="330" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">ey_pct</text>
+  <rect x="134" y="321" width="102.6" height="8" rx="2" fill="#059669"/>
+  <text x="241.6" y="330" class="val" style="font-size:6.0px;fill:#059669">r=+0.375 (q=0.0000 | Q20 +0.42, Bal +0.26)</text>
+  <text x="128" y="357" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">edy_pct</text>
+  <rect x="134" y="348" width="92.1" height="8" rx="2" fill="#dc2626"/>
+  <text x="231.1" y="357" class="val" style="font-size:6.0px;fill:#dc2626">r=-0.336 (q=0.0000 | Q20 -0.30, Bal -0.41)</text>
+  <text x="128" y="384" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">mean_word_len</text>
+  <rect x="134" y="375" width="75.2" height="8" rx="2" fill="#dc2626"/>
+  <text x="214.2" y="384" class="val" style="font-size:6.0px;fill:#dc2626">r=-0.275 (q=0.0008 | Q20 -0.26, Bal -0.32)</text>
+  <text x="128" y="411" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">qo_pct</text>
+  <rect x="134" y="402" width="64.6" height="8" rx="2" fill="#dc2626"/>
+  <text x="203.6" y="411" class="val" style="font-size:6.0px;fill:#dc2626">r=-0.236 (q=0.0045 | Q20 -0.17, Bal -0.43)</text>
+  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#2563eb">Verso shifts top-&gt;bot from long qo-/-edy to shorter -ey; -ol/-or/-y/-in stay flat!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 180-Fig Milestone: Dual Solstice Anchor vs Latin (Exp583)</text>
+  <text x="482" y="114" class="val" style="font-size:6.8px;fill:#2563eb">Blind LOFO 12-Folio Zodiac Solstice Accuracy:</text>
+  <text x="612" y="140" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Anchor 1 (Vowel V:e)</text>
+  <rect x="618" y="131" width="116.6" height="8" rx="2" fill="#2563eb"/>
+  <text x="739.6" y="140" class="val" style="font-size:6.2px;fill:#2563eb">10/12 (83.3%)</text>
+  <text x="612" y="168" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Anchor 2 (Suffix -edy)</text>
+  <rect x="618" y="159" width="128.4" height="8" rx="2" fill="#059669"/>
+  <text x="751.4" y="168" class="val" style="font-size:6.2px;fill:#059669">11/12 (91.7%)</text>
+  <text x="612" y="196" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Combined Dual Anchor</text>
+  <rect x="618" y="187" width="128.4" height="8" rx="2" fill="#dc2626"/>
+  <text x="751.4" y="196" class="val" style="font-size:6.2px;fill:#dc2626">11/12 (91.7%)</text>
+  <text x="482" y="226" class="val" style="font-size:6.5px;fill:#059669">Anchor 1 &lt;-&gt; Anchor 2 lock across 12 months: r = +0.8877 (p = 0.000116)!</text>
+  <line x1="482" y1="244" x2="880" y2="244" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="268" class="val" style="font-size:6.8px;fill:#7c3aed">Part B: Effect Size |Cohen d| — MS 408 Solstice vs Latin Regimes:</text>
+  <text x="614" y="298" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">MS 408 Suffix -edy</text>
+  <rect x="620" y="289" width="122.5" height="8" rx="2" fill="#dc2626"/>
+  <text x="747.5" y="298" class="val" style="font-size:6.1px;fill:#dc2626">d = +2.80</text>
+  <text x="614" y="328" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">MS 408 Stem Vowel V:e</text>
+  <rect x="620" y="319" width="119.9" height="8" rx="2" fill="#d97706"/>
+  <text x="744.9" y="328" class="val" style="font-size:6.1px;fill:#d97706">d = +2.74</text>
+  <text x="614" y="358" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">Apicius Latin Ending</text>
+  <rect x="620" y="349" width="80.5" height="8" rx="2" fill="#2563eb"/>
+  <text x="705.5" y="358" class="val" style="font-size:6.1px;fill:#2563eb">d = -1.84 (r=+0.59)</text>
+  <text x="614" y="388" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">Macer Latin Ending</text>
+  <rect x="620" y="379" width="29.3" height="8" rx="2" fill="#94a3b8"/>
+  <text x="654.3" y="388" class="val" style="font-size:6.1px;fill:#94a3b8">d = +0.67 (r=-0.13 NULL)</text>
+  <text x="482" y="432" class="val" style="font-size:6.4px;fill:#059669">MS 408 Zodiac Solstice flips BOTH stem vowel &amp; suffix at d~+2.8</text>
+  <text x="482" y="450" class="axis" style="font-size:6.3px;fill:#1e293b">(far sharper than Latin chapter drift); 0 historical plaintext words.</text>
+  <text x="28" y="498" class="note">v15.60.0 (Exp581-583, 180-Fig Milestone): -in top-5 O-&gt;E r=+1.000; Verso 4-feature shift (Q20&lt;-&gt;Bal r=+0.71); Dual Zodiac Solstice LOFO 11/12 (91.7%, d=+2.80); 0 plaintext.</text>
+</svg>

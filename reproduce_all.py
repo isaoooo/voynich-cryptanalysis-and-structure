@@ -596,6 +596,9 @@ from exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit
 from exp578_verso_vs_recto_sawtooth_edy_ey_drift_opening_and_layout_audit import run_exp578
 from exp579_in_suffix_isolated_stem_family_and_syntactic_role_anatomy import run_exp579
 from exp580_580exp_milestone_zodiac_12month_full_scan_linear_vs_solstice_step import run_exp580
+from exp581_closed_class_in_top5_function_words_syntactic_dissection import run_exp581
+from exp582_verso_sawtooth_full_feature_covary_scan_q20_and_balneo import run_exp582
+from exp583_180fig_milestone_zodiac_dual_solstice_anchor_and_external_latin_regime import run_exp583
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -605,7 +608,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.59.0 — 580 Experiments, 179 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.60.0 — 583 Experiments, 180 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1203,6 +1206,9 @@ def main():
     r578 = run_exp578()
     r579 = run_exp579()
     r580 = run_exp580()
+    r581 = run_exp581()
+    r582 = run_exp582()
+    r583 = run_exp583()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1988,6 +1994,9 @@ def main():
             "exp578_q20_verso_r": r578["section_x_side_2x2"]["Q20_Verso"]["r"],
             "exp579_in_stem_cos": r579["stem_cosine_isolation_test"]["in_mean_cos_to_other5"],
             "exp580_solstice_step_pooled_loo_r2": r580["part_b_model_showdown_pooled_edy"]["M2_Binary_Solstice_Step"]["loo_r2"],
+            "exp581_aiin_post_particle_or": r581["aiin_vs_daiin_preceded_by_or_ol_ar_al"]["fisher_or"],
+            "exp582_verso_q20_balneo_12feat_r": r582["q20_vs_balneo_verso_12feat_spearman_r"],
+            "exp583_zodiac_dual_lofo_acc_pct": r583["part_a_zodiac_dual_solstice_anchors"]["lofo_12folio_combined_dual_anchor"]["acc_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -458,6 +458,9 @@ def sync_paper_numbers() -> Path:
     r578 = load("exp578_verso_vs_recto_sawtooth_edy_ey_drift_opening_and_layout_audit.json")
     r579 = load("exp579_in_suffix_isolated_stem_family_and_syntactic_role_anatomy.json")
     r580 = load("exp580_580exp_milestone_zodiac_12month_full_scan_linear_vs_solstice_step.json")
+    r581 = load("exp581_closed_class_in_top5_function_words_syntactic_dissection.json")
+    r582 = load("exp582_verso_sawtooth_full_feature_covary_scan_q20_and_balneo.json")
+    r583 = load("exp583_180fig_milestone_zodiac_dual_solstice_anchor_and_external_latin_regime.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1083,6 +1086,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveSevenEightQTwoVersoR}}{{{r578['section_x_side_2x2']['Q20_Verso']['r']:+.4f}}}",
         f"\\newcommand{{\\ExpFiveSevenNineInCos}}{{{r579['stem_cosine_isolation_test']['in_mean_cos_to_other5']:.4f}}}",
         f"\\newcommand{{\\ExpFiveEightZeroStepRTwo}}{{{r580['part_b_model_showdown_pooled_edy']['M2_Binary_Solstice_Step']['loo_r2']:+.4f}}}",
+        f"\\newcommand{{\\ExpFiveEightOneAiinOr}}{{{r581['aiin_vs_daiin_preceded_by_or_ol_ar_al']['fisher_or']:.2f}}}",
+        f"\\newcommand{{\\ExpFiveEightTwoQbR}}{{{r582['q20_vs_balneo_verso_12feat_spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpFiveEightThreeLofoAcc}}{{{r583['part_a_zodiac_dual_solstice_anchors']['lofo_12folio_combined_dual_anchor']['acc_pct']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

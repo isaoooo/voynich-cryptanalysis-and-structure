@@ -193,6 +193,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (575, 578, "derived_from", "Both Q20 Verso (-0.460) & Balneo Verso (-0.439) show sawtooth drift + facing-opening reset (p=0.036)"),
     (576, 579, "derived_from", "-in is an isolated closed-class function-word family (cos 0.002 vs 0.662, 91.7% in 5 stems, next qo- 2.3%)"),
     (577, 580, "synthesizes", "580-Exp Milestone: -y mirrors -edy drop (r=-0.817); Sharp Solstice Step wins Pooled LOO (R^2=+0.571, delta AICc=-4.4)"),
+    (579, 581, "derived_from", "Closed-class -in top-5 split sharply (saiin 52% init, daiin 27%, aiin 0% & 8.1x post-or/ol; O->E r=+1.000)"),
+    (578, 582, "derived_from", "Verso sawtooth is a 4-feature shift (+ey, -edy, -word_len, -qo) shared across Q20 & Balneo (r=+0.706)"),
+    (580, 583, "synthesizes", "180-Fig Milestone: Dual Zodiac Solstice anchors (V:e + -edy) lock r=+0.888, LOFO 11/12 (91.7%, d~+2.8 vs Latin)"),
+    (485, 583, "synthesizes", "Integrates V:a/V:e Zodiac solstice anchor with -y/-edy step into dual-anchor model"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

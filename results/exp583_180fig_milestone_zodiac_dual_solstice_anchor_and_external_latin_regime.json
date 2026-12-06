@@ -1,0 +1,133 @@
+{
+  "experiment": "Exp583 (180-Figure Milestone): Dual Zodiac Solstice Physical Anchors & External Latin Regime Contrast",
+  "part_a_zodiac_dual_solstice_anchors": {
+    "anchor1_ve_vs_anchor2_edy_spearman_r": 0.8877,
+    "anchor1_ve_vs_anchor2_edy_p": 0.000116,
+    "lofo_12folio_anchor1_vowel_only": {
+      "correct": 10,
+      "acc_pct": 83.3
+    },
+    "lofo_12folio_anchor2_edy_only": {
+      "correct": 11,
+      "acc_pct": 91.7
+    },
+    "lofo_12folio_combined_dual_anchor": {
+      "correct": 11,
+      "acc_pct": 91.7
+    },
+    "ms408_solstice_cohens_d_vowel_Ve": 2.74,
+    "ms408_solstice_cohens_d_suffix_edy": 2.8,
+    "twelve_folio_table": [
+      {
+        "month": 1,
+        "folio": "f70v2",
+        "sign": "Pisces",
+        "post": 0,
+        "anchor1_ve_pct": 13.04,
+        "anchor2_edy_pct": 7.89
+      },
+      {
+        "month": 2,
+        "folio": "f70v1",
+        "sign": "Aries1",
+        "post": 0,
+        "anchor1_ve_pct": 16.67,
+        "anchor2_edy_pct": 4.17
+      },
+      {
+        "month": 3,
+        "folio": "f71r",
+        "sign": "Aries2",
+        "post": 0,
+        "anchor1_ve_pct": 40.0,
+        "anchor2_edy_pct": 5.13
+      },
+      {
+        "month": 4,
+        "folio": "f71v",
+        "sign": "Taurus1",
+        "post": 0,
+        "anchor1_ve_pct": 0.0,
+        "anchor2_edy_pct": 0.0
+      },
+      {
+        "month": 5,
+        "folio": "f72r1",
+        "sign": "Taurus2",
+        "post": 0,
+        "anchor1_ve_pct": 5.88,
+        "anchor2_edy_pct": 7.32
+      },
+      {
+        "month": 6,
+        "folio": "f72r2",
+        "sign": "Gemini",
+        "post": 0,
+        "anchor1_ve_pct": 8.0,
+        "anchor2_edy_pct": 0.0
+      },
+      {
+        "month": 7,
+        "folio": "f72r3",
+        "sign": "Cancer",
+        "post": 1,
+        "anchor1_ve_pct": 25.93,
+        "anchor2_edy_pct": 8.7
+      },
+      {
+        "month": 8,
+        "folio": "f72v3",
+        "sign": "Leo",
+        "post": 1,
+        "anchor1_ve_pct": 52.0,
+        "anchor2_edy_pct": 12.9
+      },
+      {
+        "month": 9,
+        "folio": "f72v2",
+        "sign": "Virgo",
+        "post": 1,
+        "anchor1_ve_pct": 76.0,
+        "anchor2_edy_pct": 14.29
+      },
+      {
+        "month": 10,
+        "folio": "f72v1",
+        "sign": "Libra",
+        "post": 1,
+        "anchor1_ve_pct": 75.0,
+        "anchor2_edy_pct": 14.29
+      },
+      {
+        "month": 11,
+        "folio": "f73r",
+        "sign": "Scorpio",
+        "post": 1,
+        "anchor1_ve_pct": 70.37,
+        "anchor2_edy_pct": 12.2
+      },
+      {
+        "month": 12,
+        "folio": "f73v",
+        "sign": "Sagittarius",
+        "post": 1,
+        "anchor1_ve_pct": 86.36,
+        "anchor2_edy_pct": 18.75
+      }
+    ]
+  },
+  "part_b_external_latin_regime_contrast": {
+    "Macer_Floridus_11c_12blocks": {
+      "d_ending_first6_vs_last6": 0.67,
+      "d_stem_vowel_first6_vs_last6": -0.39,
+      "ending_vs_stem_vowel_12blk_r": -0.126,
+      "ending_vs_stem_vowel_12blk_p": 0.6967
+    },
+    "Apicius_Recipes_12blocks": {
+      "d_ending_first6_vs_last6": -1.84,
+      "d_stem_vowel_first6_vs_last6": -1.42,
+      "ending_vs_stem_vowel_12blk_r": 0.587,
+      "ending_vs_stem_vowel_12blk_p": 0.04461
+    }
+  }
+}

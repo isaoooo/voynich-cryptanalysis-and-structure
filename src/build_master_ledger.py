@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Closed_Class_In_Function_Words_Syntactic_Grammar",
-        "title_ja": "疑問1：Exp579で `-in` が「上位5語（`aiin, daiin, saiin, kaiin, oiin`）で91.7%を占め、他5接尾辞と語幹一致0.002、次語`qo-`率2.3%」という完全な閉じた機能語クラスと確定した。この閉じた `-in` 機能語（特に `daiin` vs `aiin` vs `saiin`）は、文中でどのような前後スロット・節境界の役割（接続詞・前置詞・区切り語）を担っているのか？（W4）",
-        "why_new_ja": "Exp579は `-in` が活用語尾ではなく独立した閉じた機能語クラスであることを証明した。次は `daiin/aiin/saiin` 同士の前後文脈・行内位置の差を精密解体する。",
+        "id": "Q1_TwoWord_Particle_Phrases_Or_Ol_Ar_Al_Plus_Aiin",
+        "title_ja": "疑問1：Exp581で `aiin` は行頭 `0.0%` かつ直前が `or/ol/ar/al` である率が `daiin` の `8.12倍 (p=6.7e-14)` と判明した。では `or aiin / ar aiin / s aiin / ol kaiin` のような「2語セット機能句」は、1語の前置詞＋名詞なのか、それとも `daiin` の分割形（複合語）なのか？（W4）",
+        "why_new_ja": "Exp581は `saiin / daiin / aiin / kaiin` の完璧な役割分担（Odd→Even r=+1.000）を確定させた。次は `or/ar/s + aiin` の2語セットが単一語 `daiin` と同じ前後文脈に入るか（等価置換テスト）を検証する。",
     },
     {
-        "id": "Q2_Verso_Sawtooth_Physical_Ink_or_Content_Cause",
-        "title_ja": "疑問2：Exp578で Q20書記3（`-0.460`）と浴場書記2（`-0.439`）の2人の別書記が揃って「裏面（Verso）だけ強い上→下 `-edy→-ey` ノコギリ波」を持つと確定した。裏面では `-edy` 以外にどの接頭辞・語根・語長も上→下へ動いているのか？（W4）",
-        "why_new_ja": "異なる2書記・2章で全く同じ Verso 特化の `-0.45` 縦勾配が出る理由は極めて謎深い。`-edy→-ey` 単独の現象か、他の文法特徴・行長・段落長も連動するかで正体（原本レイアウトか書写姿勢か）を絞れる。",
+        "id": "Q2_Verso_Top_Bottom_Visual_or_Codicological_Driver",
+        "title_ja": "疑問2：Exp582で「裏面（Verso）の上→下で長い `qo- + -edy` から短い `-ey` へ移る4特徴連動」が Q20（書記3）と浴場（書記2）の両方で `r=+0.706` 一致すると確定した。なぜ裏面だけで起きるのか — 表面と裏面の1行目見出し・星印/挿絵配置・折丁内位置（外葉 vs 内葉）で差が出るか？（W4）",
+        "why_new_ja": "Q20と浴場という全く別の2章・2書記で同じVerso特化4特徴シフトが出る物理・構造的原因（製本折丁の外/内、あるいは見開き左ページの開始・終了設計）を特定する。",
     },
     {
-        "id": "Q3_External_Zodiac_Solstice_Dual_Anchor_Combined_Model",
-        "title_ja": "疑問3：【外部勝負手枠】Exp580で黄道帯全体の `-edy` 急増は「単調な書写順（`LOO R^2=+0.372`）」ではなく「物理的な夏至2値ステップ（`LOO R^2=+0.571, ΔAICc=-4.4`）」が圧勝し、しかもラベルでは `-y`（`r=-0.817`）と鏡像交代すると確定した。これを既知の夏至母音反転（`Exp327/485` `V:a <-> V:e`）と統合し、**黄道帯12ヶ月の全語幹・全接尾辞の「夏至前（春・魚〜双子）vs 夏至後（夏秋・蟹〜射手）」2大レジームの完全対応表を作り、中世ラテン語12ヶ月暦／薬草採取・調合暦の2期構造と直接対照できるか**？（W3）",
-        "why_new_ja": "黄道帯の夏至境界は「母音 `V:a↔V:e`（ラベルのみ）」＋「接尾辞 `-y↔-edy`（ラベル＋円環の両方）」の2重物理アンカーが揃った。両者の結合度・独立性と外部中世暦との構造対応を直接検証する。",
+        "id": "Q3_External_Zodiac_Dual_Solstice_Anchor_Cross_Section_Transfer",
+        "title_ja": "疑問3：【外部勝負手枠】Exp583で黄道帯の夏至境界が「母音 `V:a↔V:e`（`d=+2.74`）＋接尾辞 `-y↔-edy`（`d=+2.80`）」の2重物理アンカー（LOFO `11/12 = 91.7%`）として確定した。この**黄道夏至の2重軸（`V:e` × `-edy`）を、薬草A・薬学・浴場・Q20の全ページへゼロショット投影**したとき、他章の物理特徴（例：薬草Aの緑葉率・根冠比、浴場の水路/人物配置、Q20のレシピ類型）と連動するか？（W3）",
+        "why_new_ja": "Exp365/368では母音 `V:a/V:e` 単独の7章投影を検証済みだが、今回新確定した「`V:e` × `-edy` の2重夏至アンカー」を使った他章・物理特徴へのゼロショット橋渡しは未検証。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568Aが示した通り、内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない。黄道夏至ダブルアンカー（Exp485/580）や物理ラベル（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。",
+        "why_new_ja": "Exp134/142/520/568Aが示した通り、内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない。黄道2重夏至アンカー（Exp583）や物理ラベル（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。",
     },
 ]
 
@@ -522,7 +522,7 @@ def build_ledger() -> dict:
         })
 
     ledger = {
-        "version": "15.59.0",
+        "version": "15.60.0",
         "n_experiments_indexed": len(exp_records),
         "historical_plaintext_words_claimed": 0,
         "unsolved_decipherment_walls": UNSOLVED_DECIPHERMENT_WALLS,

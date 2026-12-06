@@ -1,0 +1,277 @@
+{
+  "experiment": "Exp581: Syntactic & Contextual Dissection of the Closed-Class -in Top-5 Function Words",
+  "kruskal_line_pos_stat": 73.13,
+  "kruskal_line_pos_p": 4.96e-15,
+  "blind_odd_even_pos_r": 1.0,
+  "blind_odd_even_pos_p": 1.404e-24,
+  "section_5x5_chi2": 313.15,
+  "section_5x5_p": 4.792e-57,
+  "aiin_vs_daiin_preceded_by_or_ol_ar_al": {
+    "aiin_pct": 21.14,
+    "daiin_pct": 3.19,
+    "fisher_or": 8.123,
+    "fisher_p": 6.69e-14
+  },
+  "word_profiles": {
+    "aiin": {
+      "n_currierB": 421,
+      "mean_pos": 0.5514,
+      "odd_pos": 0.5683,
+      "even_pos": 0.5331,
+      "line_init_pct": 0.0,
+      "line_final_pct": 6.41,
+      "prev_or_ol_ar_al_pct": 21.14,
+      "top4_prev_words": [
+        [
+          "or",
+          52
+        ],
+        [
+          "s",
+          49
+        ],
+        [
+          "ar",
+          25
+        ],
+        [
+          "r",
+          20
+        ]
+      ],
+      "top4_next_words": [
+        [
+          "okal",
+          10
+        ],
+        [
+          "ol",
+          10
+        ],
+        [
+          "chey",
+          10
+        ],
+        [
+          "otar",
+          9
+        ]
+      ],
+      "sec_counts": {
+        "Q20": 216,
+        "Balneo": 35,
+        "HerbalB": 71,
+        "HerbalA": 38,
+        "Other": 99
+      }
+    },
+    "daiin": {
+      "n_currierB": 429,
+      "mean_pos": 0.4159,
+      "odd_pos": 0.421,
+      "even_pos": 0.4105,
+      "line_init_pct": 27.04,
+      "line_final_pct": 7.69,
+      "prev_or_ol_ar_al_pct": 3.19,
+      "top4_prev_words": [
+        [
+          "chedy",
+          10
+        ],
+        [
+          "qokeey",
+          10
+        ],
+        [
+          "qoky",
+          8
+        ],
+        [
+          "ol",
+          7
+        ]
+      ],
+      "top4_next_words": [
+        [
+          "chey",
+          10
+        ],
+        [
+          "chedy",
+          10
+        ],
+        [
+          "shey",
+          10
+        ],
+        [
+          "dal",
+          7
+        ]
+      ],
+      "sec_counts": {
+        "Q20": 129,
+        "Balneo": 81,
+        "HerbalB": 73,
+        "HerbalA": 383,
+        "Other": 146
+      }
+    },
+    "saiin": {
+      "n_currierB": 96,
+      "mean_pos": 0.2963,
+      "odd_pos": 0.3159,
+      "even_pos": 0.279,
+      "line_init_pct": 52.08,
+      "line_final_pct": 4.17,
+      "prev_or_ol_ar_al_pct": 2.17,
+      "top4_prev_words": [
+        [
+          "qoky",
+          3
+        ],
+        [
+          "qokeedy",
+          2
+        ],
+        [
+          "qokaiin",
+          2
+        ],
+        [
+          "cheol",
+          2
+        ]
+      ],
+      "top4_next_words": [
+        [
+          "or",
+          4
+        ],
+        [
+          "shey",
+          4
+        ],
+        [
+          "shedy",
+          3
+        ],
+        [
+          "chedy",
+          3
+        ]
+      ],
+      "sec_counts": {
+        "Q20": 37,
+        "Balneo": 30,
+        "HerbalB": 12,
+        "HerbalA": 22,
+        "Other": 17
+      }
+    },
+    "kaiin": {
+      "n_currierB": 61,
+      "mean_pos": 0.5333,
+      "odd_pos": 0.5489,
+      "even_pos": 0.5123,
+      "line_init_pct": 1.64,
+      "line_final_pct": 1.64,
+      "prev_or_ol_ar_al_pct": 18.33,
+      "top4_prev_words": [
+        [
+          "ol",
+          9
+        ],
+        [
+          "l",
+          4
+        ],
+        [
+          "o",
+          3
+        ],
+        [
+          "cho",
+          2
+        ]
+      ],
+      "top4_next_words": [
+        [
+          "chey",
+          3
+        ],
+        [
+          "otaiin",
+          2
+        ],
+        [
+          "shey",
+          2
+        ],
+        [
+          "ol",
+          2
+        ]
+      ],
+      "sec_counts": {
+        "Q20": 36,
+        "Balneo": 7,
+        "HerbalB": 8,
+        "HerbalA": 16,
+        "Other": 10
+      }
+    },
+    "oiin": {
+      "n_currierB": 23,
+      "mean_pos": 0.3656,
+      "odd_pos": 0.4107,
+      "even_pos": 0.2953,
+      "line_init_pct": 0.0,
+      "line_final_pct": 0.0,
+      "prev_or_ol_ar_al_pct": 17.39,
+      "top4_prev_words": [
+        [
+          "ol",
+          3
+        ],
+        [
+          "dain",
+          1
+        ],
+        [
+          "qot",
+          1
+        ],
+        [
+          "yteos",
+          1
+        ]
+      ],
+      "top4_next_words": [
+        [
+          "cheey",
+          2
+        ],
+        [
+          "chol",
+          1
+        ],
+        [
+          "okal",
+          1
+        ],
+        [
+          "og",
+          1
+        ]
+      ],
+      "sec_counts": {
+        "Q20": 9,
+        "Balneo": 6,
+        "HerbalB": 0,
+        "HerbalA": 7,
+        "Other": 8
+      }
+    }
+  }
+}

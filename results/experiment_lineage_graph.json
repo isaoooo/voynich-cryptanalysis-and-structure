@@ -1,18 +1,18 @@
 {
-  "version": "15.59.0",
+  "version": "15.60.0",
   "is_dag_verified": true,
-  "n_nodes": 580,
-  "n_edges": 835,
+  "n_nodes": 583,
+  "n_edges": 842,
   "status_counts": {
     "refuted": 40,
-    "supported": 453,
+    "supported": 456,
     "null": 69,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 696,
+    "derived_from": 698,
     "refutes": 15,
-    "synthesizes": 101,
+    "synthesizes": 106,
     "narrows": 23
   },
   "theme_labels_ja": {
@@ -10870,6 +10870,11 @@
           "exp_id": "Exp574",
           "exp_num": 574,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp583",
+          "exp_num": 583,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -11183,6 +11188,11 @@
         {
           "exp_id": "Exp574",
           "exp_num": 574,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp583",
+          "exp_num": 583,
           "relation": "synthesizes"
         }
       ]
@@ -15980,6 +15990,11 @@
           "exp_id": "Exp571",
           "exp_num": 571,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp583",
+          "exp_num": 583,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -19273,6 +19288,11 @@
           "exp_id": "Exp577",
           "exp_num": 577,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp583",
+          "exp_num": 583,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -19395,7 +19415,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp582",
+          "exp_num": 582,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp579",
@@ -19418,7 +19444,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp581",
+          "exp_num": 581,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp580",
@@ -19438,6 +19470,103 @@
         {
           "exp_id": "Exp577",
           "exp_num": 577,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp583",
+          "exp_num": 583,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp581",
+      "exp_num": 581,
+      "title": "Exp581: Syntactic & Contextual Dissection of the Closed-Class -in Top-5 Function Words",
+      "headline": "Exp581: Syntactic & Contextual Dissection of the Closed-Class `-in` Top-5 Function Words (`aiin`, `daiin`, `saiin`, `kaiin`, `oiin` — 91.7% of all `-in` tokens).",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 180",
+      "script": "src/exp581_closed_class_in_top5_function_words_syntactic_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp579",
+          "exp_num": 579,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp582",
+      "exp_num": 582,
+      "title": "Exp582: Full 12-Feature Top-to-Bottom Co-Variation Scan on Verso vs Recto Pages (Q20 & Balneo)",
+      "headline": "Exp582: Full 12-Feature Top-to-Bottom Co-Variation Scan on Verso vs Recto Pages (Q20 & Balneo). Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 180",
+      "script": "src/exp582_verso_sawtooth_full_feature_covary_scan_q20_and_balneo.py",
+      "parents": [
+        {
+          "exp_id": "Exp578",
+          "exp_num": 578,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp583",
+      "exp_num": 583,
+      "title": "Exp583 (180-Figure Milestone): Dual Zodiac Solstice Physical Anchors & External Latin Regime Contrast",
+      "headline": "Exp583 (180-Figure Milestone / External Physical-Anchor Synthesis — 勝負手) Integrating MS 408's Dual Zodiac Solstice Physical Anchors (`V:a <-> V:e` + `-y <-> -edy`)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 180",
+      "script": "src/exp583_180fig_milestone_zodiac_dual_solstice_anchor_and_external_latin_regime.py",
+      "parents": [
+        {
+          "exp_id": "Exp327",
+          "exp_num": 327,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp336",
+          "exp_num": 336,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp485",
+          "exp_num": 485,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp574",
+          "exp_num": 574,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp580",
+          "exp_num": 580,
           "relation": "synthesizes"
         }
       ],
@@ -23802,6 +23931,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp327",
+      "target": "Exp583",
+      "source_num": 327,
+      "target_num": 583,
+      "relation": "synthesizes",
+      "note": "Cited in Exp583 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp328",
       "target": "Exp331",
       "source_num": 328,
@@ -23962,6 +24100,15 @@
       "relation": "synthesizes",
       "note": "Contrasts Zodiac ring -edy surge (p=0.0066) vs Exp336 ring V:a/V:e null (p=0.282)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp336",
+      "target": "Exp583",
+      "source_num": 336,
+      "target_num": 583,
+      "relation": "synthesizes",
+      "note": "Cited in Exp583 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp338",
@@ -25674,6 +25821,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp485",
+      "target": "Exp583",
+      "source_num": 485,
+      "target_num": 583,
+      "relation": "synthesizes",
+      "note": "Integrates V:a/V:e Zodiac solstice anchor with -y/-edy step into dual-anchor model",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp486",
       "target": "Exp489",
       "source_num": 486,
@@ -26934,6 +27090,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp574",
+      "target": "Exp583",
+      "source_num": 574,
+      "target_num": 583,
+      "relation": "synthesizes",
+      "note": "Cited in Exp583 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp575",
       "target": "Exp578",
       "source_num": 575,
@@ -26958,6 +27123,33 @@
       "target_num": 580,
       "relation": "synthesizes",
       "note": "580-Exp Milestone: -y mirrors -edy drop (r=-0.817); Sharp Solstice Step wins Pooled LOO (R^2=+0.571, delta AICc=-4.4)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp578",
+      "target": "Exp582",
+      "source_num": 578,
+      "target_num": 582,
+      "relation": "derived_from",
+      "note": "Verso sawtooth is a 4-feature shift (+ey, -edy, -word_len, -qo) shared across Q20 & Balneo (r=+0.706)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp579",
+      "target": "Exp581",
+      "source_num": 579,
+      "target_num": 581,
+      "relation": "derived_from",
+      "note": "Closed-class -in top-5 split sharply (saiin 52% init, daiin 27%, aiin 0% & 8.1x post-or/ol; O->E r=+1.000)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp580",
+      "target": "Exp583",
+      "source_num": 580,
+      "target_num": 583,
+      "relation": "synthesizes",
+      "note": "180-Fig Milestone: Dual Zodiac Solstice anchors (V:e + -edy) lock r=+0.888, LOFO 11/12 (91.7%, d~+2.8 vs Latin)",
       "evidence_source": "curated"
     }
   ]

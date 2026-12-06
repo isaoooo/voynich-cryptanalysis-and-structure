@@ -529,6 +529,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r578 = load("exp578_verso_vs_recto_sawtooth_edy_ey_drift_opening_and_layout_audit.json")
     r579 = load("exp579_in_suffix_isolated_stem_family_and_syntactic_role_anatomy.json")
     r580 = load("exp580_580exp_milestone_zodiac_12month_full_scan_linear_vs_solstice_step.json")
+    r581 = load("exp581_closed_class_in_top5_function_words_syntactic_dissection.json")
+    r582 = load("exp582_verso_sawtooth_full_feature_covary_scan_q20_and_balneo.json")
+    r583 = load("exp583_180fig_milestone_zodiac_dual_solstice_anchor_and_external_latin_regime.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1503,6 +1506,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp578_facing_opening_verso_bot_to_recto_top_wilcoxon", "positive_claim", float(r578["facing_opening_verso_bot_to_next_recto_top"]["wilcoxon_p"])),
         ("exp579_in_suffix_stem_cosine_isolation_mwu", "positive_claim", float(r579["stem_cosine_isolation_test"]["mwu_p_in_less"])),
         ("exp580_zodiac_12month_label_y_drop_spearman", "positive_claim", float(r580["part_a_6suffix_12month_scan"]["y"]["label_p"])),
+        ("exp581_top5_in_words_line_pos_kruskal", "positive_claim", float(r581["kruskal_line_pos_p"])),
+        ("exp581_aiin_vs_daiin_prev_particle_fisher", "positive_claim", float(r581["aiin_vs_daiin_preceded_by_or_ol_ar_al"]["fisher_p"])),
+        ("exp582_verso_ey_rise_spearman", "positive_claim", float(r582["feature_scan_ranked"][0]["verso_p"])),
+        ("exp582_verso_q20_balneo_12feat_spearman", "positive_claim", float(r582["q20_vs_balneo_verso_12feat_p"])),
+        ("exp583_zodiac_dual_solstice_anchor_spearman", "positive_claim", float(r583["part_a_zodiac_dual_solstice_anchors"]["anchor1_ve_vs_anchor2_edy_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
