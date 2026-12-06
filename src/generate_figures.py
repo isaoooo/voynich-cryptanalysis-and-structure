@@ -18903,6 +18903,102 @@ def build_fig204_exp653_655(r653: dict, r654: dict, r655: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig205_exp656_658(r656: dict, r657: dict, r658: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 205 (v15.85.0): -in_n Sub-Variants (exp656), ok-/ot- 2x4 W_last Factorial (exp657) & LOSO Unseen-Scribe Double Dissociation (exp658)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 205 — -in_n Scribe Dissection (exp656), ok-/ot- Pure -y_bare W_last (exp657) &amp; Unseen-Scribe LOSO (exp658)</text>')
+    lines.append('  <text x="28" y="53" class="note">Herbal-B -in_n H3 23.1%&gt;H2 14.8%&gt;H5 7.8% (p=6e-12); Pure -y_bare W_last 3.8x/3.6x (zero -m); LOSO H2-&gt;H3 AUROC=0.986, H3-&gt;H2=0.937 (Complete Double Dissociation)!</text>')
+
+    # Panel A (Top-Left): Exp656 Same-Section Herbal-B -in_n (H2 vs H3 vs H5) + CurB Sub-Variant ANOVA
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp656: Same-Section Herbal-B -in_n Split &amp; aiin/(aiin+ain) Twist</text>')
+    hb = r656["same_section_herbalB_control"]["by_scribe"]
+    bars_a = [
+        ("H3 Herbal-B (n=532)", hb["H3"]["in_n_pct"], "#dc2626", f"{hb['H3']['in_n_pct']:.1f}% (-aiin {hb['H3']['aiin_pct_of_all']:.1f}%, -ain {hb['H3']['ain_pct_of_all']:.1f}%)"),
+        ("H2 Herbal-B (n=2351)", hb["H2"]["in_n_pct"], "#2563eb", f"{hb['H2']['in_n_pct']:.1f}% (-aiin {hb['H2']['aiin_pct_of_all']:.1f}%, -ain {hb['H2']['ain_pct_of_all']:.1f}%)"),
+        ("H5 Herbal-B (n=580)", hb["H5"]["in_n_pct"], "#059669", f"{hb['H5']['in_n_pct']:.1f}% (-aiin {hb['H5']['aiin_pct_of_all']:.1f}%, -ain {hb['H5']['ain_pct_of_all']:.1f}%)"),
+    ]
+    for i, (lbl, pct, col, note) in enumerate(bars_a):
+        yc = 114 + i * 26
+        bw = max(4.0, (pct / 28.0) * 125.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="155" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{160 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px;fill:#0f172a">{note}</text>')
+    lines.append('  <line x1="38" y1="194" x2="440" y2="194" stroke="#cbd5e1" stroke-width="1"/>')
+    sa = r656["currier_b_subvariant_anova"]
+    lines.append('  <text x="40" y="212" class="val" style="font-size:6.3px;fill:#0f172a">3-Scribe Same-Section chi2 p = 5.95e-12 (Total -in_n = Scribe Volume Dial!)</text>')
+    lines.append(f'  <text x="40" y="230" class="axis" style="font-size:6.0px;fill:#059669">• Twist: aiin/(aiin+ain) ratio is PURE_DOMAIN (Sec|Scr +{sa["aiin_ratio"]["unique_section_pct"]:.1f}% p=4.5e-6 vs Scr p=0.30)!</text>')
+    lines.append('  <text x="40" y="248" class="axis" style="font-size:5.9px;fill:#475569">• 24 shared stems H2 vs H3 aiin%: 64.0% vs 62.0% (Wilcoxon p=0.944 NULL).</text>')
+
+    # Panel B (Bottom-Left): Exp657 2x4 Factorial W_last (ok- vs ot- x m_g / y_bare / OTHER_non_m / Liquid)
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp657: ok- vs ot- 2×4 Factorial W_last (Zero -m Confound)</text>')
+    c57 = r657["cells"]
+    rows_b = [
+        ("ok- + m_g (ref)", c57["ok_m_g"]["wlast_pct"], "#64748b", f"{c57['ok_m_g']['wlast_pct']:.1f}% (n={c57['ok_m_g']['n']})"),
+        ("ot- + m_g (ref)", c57["ot_m_g"]["wlast_pct"], "#94a3b8", f"{c57['ot_m_g']['wlast_pct']:.1f}% (n={c57['ot_m_g']['n']})"),
+        ("ok- + y_bare (NO -m)", c57["ok_y_bare"]["wlast_pct"], "#dc2626", f"{c57['ok_y_bare']['wlast_pct']:.1f}% (OR=3.82 vs Liq, p=1.9e-10)"),
+        ("ot- + y_bare (NO -m)", c57["ot_y_bare"]["wlast_pct"], "#ea580c", f"{c57['ot_y_bare']['wlast_pct']:.1f}% (OR=3.55 vs Liq, p=1.9e-7)"),
+        ("ok- + Liquid", c57["ok_Liquid"]["wlast_pct"], "#2563eb", f"{c57['ok_Liquid']['wlast_pct']:.1f}% (n={c57['ok_Liquid']['n']})"),
+        ("ot- + Liquid", c57["ot_Liquid"]["wlast_pct"], "#3b82f6", f"{c57['ot_Liquid']['wlast_pct']:.1f}% (n={c57['ot_Liquid']['n']})"),
+    ]
+    for i, (lbl, pct, col, note) in enumerate(rows_b):
+        yc = 320 + i * 23
+        bw = max(4.0, (pct / 80.0) * 125.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="155" y="{yc - 5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{160 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px;fill:#0f172a">{note}</text>')
+    lines.append('  <text x="40" y="472" class="axis" style="font-size:5.8px;fill:#475569">Pure -y_bare replicates Odd/Even (ok 25.7/23.0%, ot 23.2/16.9%); ok==ot on -y_bare (p=0.27).</text>')
+
+    # Panel C (Right): Exp658 LOSO Unseen-Scribe Transfer & Complete Double Dissociation
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp658 (勝負手): Unseen-Scribe Transfer &amp; Double Dissociation</text>')
+    ta = r658["test_A_H2_to_H3_unseen_scribe"]
+    tb = r658["test_B_H3_to_H2_unseen_scribe"]
+    tc = r658["test_C_double_dissociation"]
+    lines.append('  <text x="482" y="112" class="val" style="font-size:6.8px;fill:#059669">1. Zero-Scribe-Leakage Transfer (PureDomain 5 Suffixes ONLY):</text>')
+    t_bars = [
+        ("Train H2 -> Test H3", ta["auroc"], "#059669", f"AUROC={ta['auroc']:.4f} (p=6.7e-6) | H5: {ta['unseen_H5_HB_hits']}/{ta['unseen_H5_HB_total']}"),
+        ("Train H3 -> Test H2", tb["auroc"], "#0f766e", f"AUROC={tb['auroc']:.4f} (p=1.7e-6)"),
+    ]
+    for i, (lbl, val, col, note) in enumerate(t_bars):
+        yc = 134 + i * 28
+        bw = max(6.0, val * 155.0)
+        lines.append(f'  <text x="585" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="590" y="{yc - 6}" width="{bw:.1f}" height="13" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{595 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.9px;fill:#0f172a">{note}</text>')
+
+    lines.append('  <line x1="480" y1="194" x2="884" y2="194" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="216" class="val" style="font-size:6.8px;fill:#2563eb">2. Textbook Double Dissociation (Section vs Same-Sec Scribe):</text>')
+    lines.append('  <text x="482" y="234" class="axis" style="font-size:6.0px;fill:#64748b">Green = CurB 3-Section LOFO (%) | Red = Same-Sec Herbal-B Scribe H2 vs H3 AUROC (%)</text>')
+    dd_rows = [
+        ("All_10Suf", tc["All_10Suf"]["curB_3sec_lofo_pct"], 100.0 * tc["All_10Suf"]["herbalB_H2_vs_H3_scribe_auroc"], "p=0.013"),
+        ("PureDomain_5Suf", tc["PureDomain_5Suf"]["curB_3sec_lofo_pct"], 100.0 * tc["PureDomain_5Suf"]["herbalB_H2_vs_H3_scribe_auroc"], "NULL p=0.18!"),
+        ("PureScribe_in_n", tc["PureScribe_in_n"]["curB_3sec_lofo_pct"], 100.0 * tc["PureScribe_in_n"]["herbalB_H2_vs_H3_scribe_auroc"], "p=0.033!"),
+    ]
+    for i, (lbl, sec_pct, scr_pct, snote) in enumerate(dd_rows):
+        yc = 262 + i * 48
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:6.7px;fill:#0f172a">{lbl}</text>')
+        bw1 = max(4.0, (sec_pct / 100.0) * 240.0)
+        bw2 = max(4.0, (scr_pct / 100.0) * 240.0)
+        lines.append(f'  <rect x="482" y="{yc + 5}" width="{bw1:.1f}" height="10" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{487 + bw1:.1f}" y="{yc + 13}" class="val" style="font-size:5.9px;fill:#059669">CurB 3-Sec: {sec_pct:.1f}%</text>')
+        lines.append(f'  <rect x="482" y="{yc + 18}" width="{bw2:.1f}" height="10" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{487 + bw2:.1f}" y="{yc + 26}" class="val" style="font-size:5.9px;fill:#dc2626">H2 vs H3 Scribe: {scr_pct:.1f}% ({snote})</text>')
+
+    lines.append('  <line x1="480" y1="412" x2="884" y2="412" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="432" class="val" style="font-size:6.3px;fill:#059669">Verdict: Domain grammar (-dy/-ol/-edy/-ey/-y) transfers across unseen scribes</text>')
+    lines.append('  <text x="482" y="448" class="axis" style="font-size:6.0px;fill:#1e293b">at 0.94-0.99 AUROC, cleanly orthogonal to scribal -in_n (10.2% 5-sec, 0.79 scribe).</text>')
+    lines.append('  <text x="482" y="466" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 658 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.85.0 (Exp656-658): Herbal-B -in_n separates 3 scribes (p=6e-12); Pure -y_bare W_last 3.8x/3.6x; LOSO unseen-scribe transfer AUROC 0.986 &amp; 0.937!</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19547,6 +19643,9 @@ def generate_figures() -> list[Path]:
     r653 = json.loads((RESULTS_DIR / "exp653_all_10suffixes_5scribes_by_7sections_orthogonal_anova.json").read_text(encoding="utf-8"))
     r654 = json.loads((RESULTS_DIR / "exp654_lc_container_frame_o_gk_nonliquid_prose_reverse_search.json").read_text(encoding="utf-8"))
     r655 = json.loads((RESULTS_DIR / "exp655_external_5genre_latin_italian_10suffix_lofo_domain_showdown.json").read_text(encoding="utf-8"))
+    r656 = json.loads((RESULTS_DIR / "exp656_in_n_sole_pure_scribe_marker_subvariants_and_same_stem_audit.json").read_text(encoding="utf-8"))
+    r657 = json.loads((RESULTS_DIR / "exp657_ok_vs_ot_2x3_factorial_wlast_m_vs_ybare_dissection.json").read_text(encoding="utf-8"))
+    r658 = json.loads((RESULTS_DIR / "exp658_loso_unseen_scribe_pure_domain_5suffixes_cross_scribe_generalization.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -19753,6 +19852,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig202_exp647_649_rosettes_9discs_cosmo_reversals_and_lc_jars.svg", build_fig202_exp647_649(r647, r648, r649)),
         (FIGURES_DIR / "fig203_exp650_652_650exp_milestone_unified_atlas_5x7_anova_and_lc_headers.svg", build_fig203_exp650_652(r650, r651, r652)),
         (FIGURES_DIR / "fig204_exp653_655_10suffix_anova_lc_frame_and_external_5genre_lofo.svg", build_fig204_exp653_655(r653, r654, r655)),
+        (FIGURES_DIR / "fig205_exp656_658_in_n_subvariants_ok_ot_factorial_and_loso_double_dissociation.svg", build_fig205_exp656_658(r656, r657, r658)),
     ]
     written = []
     for path, content in outputs:

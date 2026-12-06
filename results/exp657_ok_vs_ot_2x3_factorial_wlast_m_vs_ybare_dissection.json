@@ -1,0 +1,171 @@
+{
+  "experiment": "Exp657: 2×4 Factorial Dissection of ok- vs ot- × (-m / -y_bare / OTHER_non_m / Liquid)",
+  "cells": {
+    "ok_m_g": {
+      "n": 81,
+      "wlast_cnt": 56,
+      "wlast_pct": 69.14,
+      "w0_pct": 3.7,
+      "mean_rel_pos": 0.8415,
+      "odd_wlast_pct": 70.59,
+      "even_wlast_pct": 68.09,
+      "odd_pos": 0.8053,
+      "even_pos": 0.8676
+    },
+    "ok_y_bare": {
+      "n": 257,
+      "wlast_cnt": 62,
+      "wlast_pct": 24.12,
+      "w0_pct": 7.0,
+      "mean_rel_pos": 0.5987,
+      "odd_wlast_pct": 25.69,
+      "even_wlast_pct": 22.97,
+      "odd_pos": 0.6054,
+      "even_pos": 0.5937
+    },
+    "ok_OTHER_non_m": {
+      "n": 180,
+      "wlast_cnt": 8,
+      "wlast_pct": 4.44,
+      "w0_pct": 13.33,
+      "mean_rel_pos": 0.4558,
+      "odd_wlast_pct": 2.88,
+      "even_wlast_pct": 6.58,
+      "odd_pos": 0.4344,
+      "even_pos": 0.4851
+    },
+    "ok_Liquid": {
+      "n": 625,
+      "wlast_cnt": 48,
+      "wlast_pct": 7.68,
+      "w0_pct": 6.4,
+      "mean_rel_pos": 0.5202,
+      "odd_wlast_pct": 8.31,
+      "even_wlast_pct": 7.1,
+      "odd_pos": 0.524,
+      "even_pos": 0.5167
+    },
+    "ot_m_g": {
+      "n": 80,
+      "wlast_cnt": 58,
+      "wlast_pct": 72.5,
+      "w0_pct": 0.0,
+      "mean_rel_pos": 0.9107,
+      "odd_wlast_pct": 75.0,
+      "even_wlast_pct": 70.0,
+      "odd_pos": 0.9313,
+      "even_pos": 0.8901
+    },
+    "ot_y_bare": {
+      "n": 223,
+      "wlast_cnt": 44,
+      "wlast_pct": 19.73,
+      "w0_pct": 5.83,
+      "mean_rel_pos": 0.6444,
+      "odd_wlast_pct": 23.23,
+      "even_wlast_pct": 16.94,
+      "odd_pos": 0.6605,
+      "even_pos": 0.6315
+    },
+    "ot_OTHER_non_m": {
+      "n": 161,
+      "wlast_cnt": 22,
+      "wlast_pct": 13.66,
+      "w0_pct": 9.94,
+      "mean_rel_pos": 0.5243,
+      "odd_wlast_pct": 13.48,
+      "even_wlast_pct": 13.89,
+      "odd_pos": 0.5265,
+      "even_pos": 0.5215
+    },
+    "ot_Liquid": {
+      "n": 541,
+      "wlast_cnt": 35,
+      "wlast_pct": 6.47,
+      "w0_pct": 7.76,
+      "mean_rel_pos": 0.5554,
+      "odd_wlast_pct": 8.05,
+      "even_wlast_pct": 5.0,
+      "odd_pos": 0.5717,
+      "even_pos": 0.5403
+    }
+  },
+  "tests": {
+    "ok_ybare_vs_ok_Liquid_Wlast": {
+      "pct1": 24.12,
+      "pct2": 7.68,
+      "or": 3.822,
+      "p": 1.924e-10
+    },
+    "ot_ybare_vs_ot_Liquid_Wlast": {
+      "pct1": 19.73,
+      "pct2": 6.47,
+      "or": 3.554,
+      "p": 1.876e-07
+    },
+    "ok_OTHER_non_m_vs_ok_Liquid_Wlast": {
+      "pct1": 4.44,
+      "pct2": 7.68,
+      "or": 0.559,
+      "p": 0.182
+    },
+    "ot_OTHER_non_m_vs_ot_Liquid_Wlast": {
+      "pct1": 13.66,
+      "pct2": 6.47,
+      "or": 2.288,
+      "p": 0.005058
+    },
+    "ok_vs_ot_within_ybare_Wlast": {
+      "pct1": 24.12,
+      "pct2": 19.73,
+      "or": 1.293,
+      "p": 0.2707
+    },
+    "ok_vs_ot_within_Liquid_Wlast": {
+      "pct1": 7.68,
+      "pct2": 6.47,
+      "or": 1.203,
+      "p": 0.4935
+    },
+    "ok_ybare_vs_ok_Liquid_pos_mwu_p": 0.0004041,
+    "ot_ybare_vs_ot_Liquid_pos_mwu_p": 0.0001029,
+    "ok_vs_ot_within_ybare_pos_mwu_p": 0.1934
+  },
+  "physical_labels_ok_vs_ot": {
+    "by_class": {
+      "Lc": {
+        "ok": 10,
+        "ot": 5,
+        "ok_share_pct": 66.7
+      },
+      "Lf": {
+        "ok": 33,
+        "ot": 31,
+        "ok_share_pct": 51.6
+      },
+      "Lz": {
+        "ok": 82,
+        "ot": 86,
+        "ok_share_pct": 48.8
+      },
+      "Ln": {
+        "ok": 21,
+        "ot": 8,
+        "ok_share_pct": 72.4
+      },
+      "Lt": {
+        "ok": 15,
+        "ot": 14,
+        "ok_share_pct": 51.7
+      },
+      "Ls": {
+        "ok": 15,
+        "ot": 20,
+        "ok_share_pct": 42.9
+      }
+    },
+    "Lc_vs_Lz_ok_or": 2.098,
+    "Lc_vs_Lz_ok_p": 0.281
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 655,
-  "n_edges": 953,
+  "n_nodes": 658,
+  "n_edges": 956,
   "status_counts": {
     "refuted": 40,
-    "supported": 523,
+    "supported": 526,
     "null": 74,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 777,
+    "derived_from": 780,
     "refutes": 15,
     "synthesizes": 129,
     "narrows": 32
@@ -22004,7 +22004,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp656",
+          "exp_num": 656,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp658",
+          "exp_num": 658,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp654",
@@ -22032,7 +22043,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp657",
+          "exp_num": 657,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp655",
@@ -22054,6 +22071,79 @@
           "exp_id": "Exp650",
           "exp_num": 650,
           "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp656",
+      "exp_num": 656,
+      "title": "Exp656: Dissecting -in_n (Sole Pure-Scribe Marker) by Sub-Variant (-aiin/-ain/-in/-n) & Same-Stem Switching",
+      "headline": "Exp656 (堅実1・W4): Dissecting `-in_n` — The SOLE Pure-Scribe Suffix Marker in Currier-B ========================================================================================",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 205",
+      "script": "src/exp656_in_n_sole_pure_scribe_marker_subvariants_and_same_stem_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp653",
+          "exp_num": 653,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp657",
+      "exp_num": 657,
+      "title": "Exp657: 2×4 Factorial Dissection of ok- vs ot- × (-m / -y_bare / OTHER_non_m / Liquid)",
+      "headline": "Exp657 (堅実2・W3/W4): 2×3 Factorial Dissection of `ok-` vs `ot-` × (`-m` vs `-y_bare` vs `OTHER_non_m` vs `Liquid`) =====================================================================================================================",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 205",
+      "script": "src/exp657_ok_vs_ot_2x3_factorial_wlast_m_vs_ybare_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp654",
+          "exp_num": 654,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp658",
+      "exp_num": 658,
+      "title": "Exp658 (勝負手): LOSO Unseen-Scribe Domain Transfer & Complete PureDomain-vs-PureScribe Double Dissociation",
+      "headline": "Exp658 (勝負手・W4): Leave-One-Scribe-Out (LOSO) Cross-Scribe Domain Generalization & Complete Double Dissociation =================================================================================================================",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 205",
+      "script": "src/exp658_loso_unseen_scribe_pure_domain_5suffixes_cross_scribe_generalization.py",
+      "parents": [
+        {
+          "exp_id": "Exp653",
+          "exp_num": 653,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -30635,6 +30725,33 @@
       "target_num": 654,
       "relation": "derived_from",
       "note": "Reverse-searching Lc container frame (o- + G:k + NonLiq, n=532 prose) reveals a sharp late/line-final anchor (pos=0.591, W_last 24.4% = 3.75x liquid control p=1.1e-14 & 1.92x non-o control p=9.6e-8; suppresses right S:edy OR=0.35 p=2.3e-5)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp653",
+      "target": "Exp656",
+      "source_num": 653,
+      "target_num": 656,
+      "relation": "derived_from",
+      "note": "Sub-variant dissection of -in_n (sole pure-scribe marker): same-section Herbal-B separates H3 23.1% > H2 14.8% > H5 7.8% (p=5.95e-12), while its internal aiin/(aiin+ain) ratio flips to PURE_DOMAIN (Sec|Scr +32.7% p=4.5e-6 vs Scr p=0.30 NULL; 24 shared stems H2==H3 p=0.944)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp653",
+      "target": "Exp658",
+      "source_num": 653,
+      "target_num": 658,
+      "relation": "derived_from",
+      "note": "Unseen-Scribe LOSO transfer using ONLY PureDomain_5Suf (-dy/-ol/-edy/-ey/-y): H2->H3 AUROC=0.9861 (p=6.7e-6, 5/6 unseen H5) and H3->H2 AUROC=0.9368 (p=1.7e-6), completing a textbook double dissociation vs PureScribe_in_n (10.2% 5-sec, 0.792 Herbal-B scribe p=0.033)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp654",
+      "target": "Exp657",
+      "source_num": 654,
+      "target_num": 657,
+      "relation": "derived_from",
+      "note": "2x4 factorial dissection of ok- vs ot- x (-m / -y_bare / OTHER_non_m / Liquid): removing 100% of -m tokens, pure -y_bare alone surges 3.82x at W_last on ok- (p=1.9e-10) and 3.55x on ot- (p=1.9e-7, Odd/Even replicated), with ok-==ot- on -y_bare (p=0.27)",
       "evidence_source": "curated"
     }
   ]

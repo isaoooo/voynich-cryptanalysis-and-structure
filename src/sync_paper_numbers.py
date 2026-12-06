@@ -533,6 +533,9 @@ def sync_paper_numbers() -> Path:
     r653 = load("exp653_all_10suffixes_5scribes_by_7sections_orthogonal_anova.json")
     r654 = load("exp654_lc_container_frame_o_gk_nonliquid_prose_reverse_search.json")
     r655 = load("exp655_external_5genre_latin_italian_10suffix_lofo_domain_showdown.json")
+    r656 = load("exp656_in_n_sole_pure_scribe_marker_subvariants_and_same_stem_audit.json")
+    r657 = load("exp657_ok_vs_ot_2x3_factorial_wlast_m_vs_ybare_dissection.json")
+    r658 = load("exp658_loso_unseen_scribe_pure_domain_5suffixes_cross_scribe_generalization.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1233,6 +1236,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixFiveThreeCurBSecPct}}{{{r653['within_currier_b_only']['mean_unique_section_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpSixFiveFourLcWlastOr}}{{{r654['line_position_and_boundary']['wlast_LcFrame_vs_Ctrl1']['or']:.2f}}}",
         f"\\newcommand{{\\ExpSixFiveFiveLatDiffPp}}{{{r655['key_ratios']['MS408_5sec_vs_Latin5Authors_Top10_acc_diff_pp']:+.1f}}}",
+        f"\\newcommand{{\\ExpSixFiveSixAiinSecPct}}{{{r656['currier_b_subvariant_anova']['aiin_ratio']['unique_section_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSixFiveSevenOkYbareOr}}{{{r657['tests']['ok_ybare_vs_ok_Liquid_Wlast']['or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixFiveEightLosoAuroc}}{{{r658['test_A_H2_to_H3_unseen_scribe']['auroc']:.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

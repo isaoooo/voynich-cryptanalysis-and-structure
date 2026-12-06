@@ -604,6 +604,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r653 = load("exp653_all_10suffixes_5scribes_by_7sections_orthogonal_anova.json")
     r654 = load("exp654_lc_container_frame_o_gk_nonliquid_prose_reverse_search.json")
     r655 = load("exp655_external_5genre_latin_italian_10suffix_lofo_domain_showdown.json")
+    r656 = load("exp656_in_n_sole_pure_scribe_marker_subvariants_and_same_stem_audit.json")
+    r657 = load("exp657_ok_vs_ot_2x3_factorial_wlast_m_vs_ybare_dissection.json")
+    r658 = load("exp658_loso_unseen_scribe_pure_domain_5suffixes_cross_scribe_generalization.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1748,6 +1751,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp654_lc_frame_prose_wlast_vs_ctrl1_fisher", "positive_claim", float(r654["line_position_and_boundary"]["wlast_LcFrame_vs_Ctrl1"]["p"])),
         ("exp654_lc_frame_5section_chi2", "positive_claim", float(r654["prose_section_distribution"]["5section_p"])),
         ("exp655_ms408_5sec_10suf_odd_even_spearman", "positive_claim", float(r655["benchmarks"][0]["odd_even_p"])),
+        ("exp656_herbalB_3scribes_total_in_n_chi2", "positive_claim", float(r656["same_section_herbalB_control"]["3scribe_total_in_n_p"])),
+        ("exp656_curB_aiin_ratio_unique_section_anova", "positive_claim", float(r656["currier_b_subvariant_anova"]["aiin_ratio"]["unique_section_p"])),
+        ("exp656_curB_aiin_ratio_unique_scribe_null_check", "null_result", float(r656["currier_b_subvariant_anova"]["aiin_ratio"]["unique_scribe_p"])),
+        ("exp657_ok_pure_ybare_vs_liquid_wlast_fisher", "positive_claim", float(r657["tests"]["ok_ybare_vs_ok_Liquid_Wlast"]["p"])),
+        ("exp657_ot_pure_ybare_vs_liquid_wlast_fisher", "positive_claim", float(r657["tests"]["ot_ybare_vs_ot_Liquid_Wlast"]["p"])),
+        ("exp658_loso_unseen_scribe_H2_to_H3_mwu", "positive_claim", float(r658["test_A_H2_to_H3_unseen_scribe"]["mw_p_one_sided"])),
+        ("exp658_loso_unseen_scribe_H3_to_H2_mwu", "positive_claim", float(r658["test_B_H3_to_H2_unseen_scribe"]["mw_p_one_sided"])),
+        ("exp658_pure_domain5_herbalB_scribe_null_check", "null_result", float(r658["test_C_double_dissociation"]["PureDomain_5Suf"]["herbalB_H2_vs_H3_scribe_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

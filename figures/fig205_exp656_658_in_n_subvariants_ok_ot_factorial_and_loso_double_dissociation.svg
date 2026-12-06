@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 205 (v15.85.0): -in_n Sub-Variants (exp656), ok-/ot- 2x4 W_last Factorial (exp657) &amp; LOSO Unseen-Scribe Double Dissociation (exp658)">
+  <title>Figure 205 (v15.85.0): -in_n Sub-Variants (exp656), ok-/ot- 2x4 W_last Factorial (exp657) &amp; LOSO Unseen-Scribe Double Dissociation (exp658)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 205 — -in_n Scribe Dissection (exp656), ok-/ot- Pure -y_bare W_last (exp657) &amp; Unseen-Scribe LOSO (exp658)</text>
+  <text x="28" y="53" class="note">Herbal-B -in_n H3 23.1%&gt;H2 14.8%&gt;H5 7.8% (p=6e-12); Pure -y_bare W_last 3.8x/3.6x (zero -m); LOSO H2-&gt;H3 AUROC=0.986, H3-&gt;H2=0.937 (Complete Double Dissociation)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp656: Same-Section Herbal-B -in_n Split &amp; aiin/(aiin+ain) Twist</text>
+  <text x="150" y="118" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">H3 Herbal-B (n=532)</text>
+  <rect x="155" y="108" width="103.2" height="12" rx="2" fill="#dc2626"/>
+  <text x="263.2" y="118" class="val" style="font-size:5.8px;fill:#0f172a">23.1% (-aiin 14.8%, -ain 7.3%)</text>
+  <text x="150" y="144" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">H2 Herbal-B (n=2351)</text>
+  <rect x="155" y="134" width="66.1" height="12" rx="2" fill="#2563eb"/>
+  <text x="226.1" y="144" class="val" style="font-size:5.8px;fill:#0f172a">14.8% (-aiin 11.3%, -ain 2.7%)</text>
+  <text x="150" y="170" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">H5 Herbal-B (n=580)</text>
+  <rect x="155" y="160" width="34.6" height="12" rx="2" fill="#059669"/>
+  <text x="194.6" y="170" class="val" style="font-size:5.8px;fill:#0f172a">7.8% (-aiin 5.7%, -ain 2.1%)</text>
+  <line x1="38" y1="194" x2="440" y2="194" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="212" class="val" style="font-size:6.3px;fill:#0f172a">3-Scribe Same-Section chi2 p = 5.95e-12 (Total -in_n = Scribe Volume Dial!)</text>
+  <text x="40" y="230" class="axis" style="font-size:6.0px;fill:#059669">• Twist: aiin/(aiin+ain) ratio is PURE_DOMAIN (Sec|Scr +32.7% p=4.5e-6 vs Scr p=0.30)!</text>
+  <text x="40" y="248" class="axis" style="font-size:5.9px;fill:#475569">• 24 shared stems H2 vs H3 aiin%: 64.0% vs 62.0% (Wilcoxon p=0.944 NULL).</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp657: ok- vs ot- 2×4 Factorial W_last (Zero -m Confound)</text>
+  <text x="150" y="324" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">ok- + m_g (ref)</text>
+  <rect x="155" y="315" width="108.0" height="11" rx="2" fill="#64748b"/>
+  <text x="268.0" y="324" class="val" style="font-size:5.8px;fill:#0f172a">69.1% (n=81)</text>
+  <text x="150" y="347" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">ot- + m_g (ref)</text>
+  <rect x="155" y="338" width="113.3" height="11" rx="2" fill="#94a3b8"/>
+  <text x="273.3" y="347" class="val" style="font-size:5.8px;fill:#0f172a">72.5% (n=80)</text>
+  <text x="150" y="370" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">ok- + y_bare (NO -m)</text>
+  <rect x="155" y="361" width="37.7" height="11" rx="2" fill="#dc2626"/>
+  <text x="197.7" y="370" class="val" style="font-size:5.8px;fill:#0f172a">24.1% (OR=3.82 vs Liq, p=1.9e-10)</text>
+  <text x="150" y="393" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">ot- + y_bare (NO -m)</text>
+  <rect x="155" y="384" width="30.8" height="11" rx="2" fill="#ea580c"/>
+  <text x="190.8" y="393" class="val" style="font-size:5.8px;fill:#0f172a">19.7% (OR=3.55 vs Liq, p=1.9e-7)</text>
+  <text x="150" y="416" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">ok- + Liquid</text>
+  <rect x="155" y="407" width="12.0" height="11" rx="2" fill="#2563eb"/>
+  <text x="172.0" y="416" class="val" style="font-size:5.8px;fill:#0f172a">7.7% (n=625)</text>
+  <text x="150" y="439" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">ot- + Liquid</text>
+  <rect x="155" y="430" width="10.1" height="11" rx="2" fill="#3b82f6"/>
+  <text x="170.1" y="439" class="val" style="font-size:5.8px;fill:#0f172a">6.5% (n=541)</text>
+  <text x="40" y="472" class="axis" style="font-size:5.8px;fill:#475569">Pure -y_bare replicates Odd/Even (ok 25.7/23.0%, ot 23.2/16.9%); ok==ot on -y_bare (p=0.27).</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp658 (勝負手): Unseen-Scribe Transfer &amp; Double Dissociation</text>
+  <text x="482" y="112" class="val" style="font-size:6.8px;fill:#059669">1. Zero-Scribe-Leakage Transfer (PureDomain 5 Suffixes ONLY):</text>
+  <text x="585" y="138" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">Train H2 -> Test H3</text>
+  <rect x="590" y="128" width="152.8" height="13" rx="2" fill="#059669"/>
+  <text x="747.8" y="138" class="val" style="font-size:5.9px;fill:#0f172a">AUROC=0.9861 (p=6.7e-6) | H5: 5/6</text>
+  <text x="585" y="166" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">Train H3 -> Test H2</text>
+  <rect x="590" y="156" width="145.2" height="13" rx="2" fill="#0f766e"/>
+  <text x="740.2" y="166" class="val" style="font-size:5.9px;fill:#0f172a">AUROC=0.9368 (p=1.7e-6)</text>
+  <line x1="480" y1="194" x2="884" y2="194" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="216" class="val" style="font-size:6.8px;fill:#2563eb">2. Textbook Double Dissociation (Section vs Same-Sec Scribe):</text>
+  <text x="482" y="234" class="axis" style="font-size:6.0px;fill:#64748b">Green = CurB 3-Section LOFO (%) | Red = Same-Sec Herbal-B Scribe H2 vs H3 AUROC (%)</text>
+  <text x="482" y="262" class="val" style="font-size:6.7px;fill:#0f172a">All_10Suf</text>
+  <rect x="482" y="267" width="195.8" height="10" rx="2" fill="#059669"/>
+  <text x="682.8" y="275" class="val" style="font-size:5.9px;fill:#059669">CurB 3-Sec: 81.6%</text>
+  <rect x="482" y="280" width="200.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="687.0" y="288" class="val" style="font-size:5.9px;fill:#dc2626">H2 vs H3 Scribe: 83.3% (p=0.013)</text>
+  <text x="482" y="310" class="val" style="font-size:6.7px;fill:#0f172a">PureDomain_5Suf</text>
+  <rect x="482" y="315" width="192.6" height="10" rx="2" fill="#059669"/>
+  <text x="679.6" y="323" class="val" style="font-size:5.9px;fill:#059669">CurB 3-Sec: 80.3%</text>
+  <rect x="482" y="328" width="166.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="653.0" y="336" class="val" style="font-size:5.9px;fill:#dc2626">H2 vs H3 Scribe: 69.2% (NULL p=0.18!)</text>
+  <text x="482" y="358" class="val" style="font-size:6.7px;fill:#0f172a">PureScribe_in_n</text>
+  <rect x="482" y="363" width="60.0" height="10" rx="2" fill="#059669"/>
+  <text x="547.0" y="371" class="val" style="font-size:5.9px;fill:#059669">CurB 3-Sec: 25.0%</text>
+  <rect x="482" y="376" width="190.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="677.0" y="384" class="val" style="font-size:5.9px;fill:#dc2626">H2 vs H3 Scribe: 79.2% (p=0.033!)</text>
+  <line x1="480" y1="412" x2="884" y2="412" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="432" class="val" style="font-size:6.3px;fill:#059669">Verdict: Domain grammar (-dy/-ol/-edy/-ey/-y) transfers across unseen scribes</text>
+  <text x="482" y="448" class="axis" style="font-size:6.0px;fill:#1e293b">at 0.94-0.99 AUROC, cleanly orthogonal to scribal -in_n (10.2% 5-sec, 0.79 scribe).</text>
+  <text x="482" y="466" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 658 experiments.</text>
+  <text x="28" y="498" class="note">v15.85.0 (Exp656-658): Herbal-B -in_n separates 3 scribes (p=6e-12); Pure -y_bare W_last 3.8x/3.6x; LOSO unseen-scribe transfer AUROC 0.986 &amp; 0.937!</text>
+</svg>

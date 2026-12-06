@@ -1,0 +1,340 @@
+{
+  "experiment": "Exp656: Dissecting -in_n (Sole Pure-Scribe Marker) by Sub-Variant (-aiin/-ain/-in/-n) & Same-Stem Switching",
+  "all_5_scribes": {
+    "H1": {
+      "n_tokens": 10927,
+      "n_in_n": 1708,
+      "in_n_pct_of_all": 15.63,
+      "sub_pct_of_all": {
+        "aiin": 11.31,
+        "ain": 2.12,
+        "iin_in": 1.5,
+        "n_other": 0.7
+      },
+      "sub_counts": {
+        "aiin": 1236,
+        "ain": 232,
+        "iin_in": 164,
+        "n_other": 76
+      },
+      "aiin_over_aiin_plus_ain_pct": 84.2
+    },
+    "H2": {
+      "n_tokens": 11128,
+      "n_in_n": 1644,
+      "in_n_pct_of_all": 14.77,
+      "sub_pct_of_all": {
+        "aiin": 8.42,
+        "ain": 5.33,
+        "iin_in": 0.87,
+        "n_other": 0.15
+      },
+      "sub_counts": {
+        "aiin": 937,
+        "ain": 593,
+        "iin_in": 97,
+        "n_other": 17
+      },
+      "aiin_over_aiin_plus_ain_pct": 61.24
+    },
+    "H3": {
+      "n_tokens": 11708,
+      "n_in_n": 2256,
+      "in_n_pct_of_all": 19.27,
+      "sub_pct_of_all": {
+        "aiin": 11.68,
+        "ain": 6.53,
+        "iin_in": 0.81,
+        "n_other": 0.24
+      },
+      "sub_counts": {
+        "aiin": 1368,
+        "ain": 765,
+        "iin_in": 95,
+        "n_other": 28
+      },
+      "aiin_over_aiin_plus_ain_pct": 64.14
+    },
+    "H4": {
+      "n_tokens": 3042,
+      "n_in_n": 263,
+      "in_n_pct_of_all": 8.65,
+      "sub_pct_of_all": {
+        "aiin": 7.0,
+        "ain": 0.95,
+        "iin_in": 0.43,
+        "n_other": 0.26
+      },
+      "sub_counts": {
+        "aiin": 213,
+        "ain": 29,
+        "iin_in": 13,
+        "n_other": 8
+      },
+      "aiin_over_aiin_plus_ain_pct": 88.02
+    },
+    "H5": {
+      "n_tokens": 925,
+      "n_in_n": 65,
+      "in_n_pct_of_all": 7.03,
+      "sub_pct_of_all": {
+        "aiin": 5.73,
+        "ain": 1.3,
+        "iin_in": 0.0,
+        "n_other": 0.0
+      },
+      "sub_counts": {
+        "aiin": 53,
+        "ain": 12,
+        "iin_in": 0,
+        "n_other": 0
+      },
+      "aiin_over_aiin_plus_ain_pct": 81.54
+    }
+  },
+  "same_section_herbalB_control": {
+    "by_scribe": {
+      "H2": {
+        "n_tokens": 2351,
+        "n_in_n": 348,
+        "in_n_pct": 14.8,
+        "aiin_cnt": 265,
+        "ain_cnt": 63,
+        "aiin_pct_of_all": 11.27,
+        "ain_pct_of_all": 2.68,
+        "aiin_share_pct": 80.79
+      },
+      "H3": {
+        "n_tokens": 532,
+        "n_in_n": 123,
+        "in_n_pct": 23.12,
+        "aiin_cnt": 79,
+        "ain_cnt": 39,
+        "aiin_pct_of_all": 14.85,
+        "ain_pct_of_all": 7.33,
+        "aiin_share_pct": 66.95
+      },
+      "H5": {
+        "n_tokens": 580,
+        "n_in_n": 45,
+        "in_n_pct": 7.76,
+        "aiin_cnt": 33,
+        "ain_cnt": 12,
+        "aiin_pct_of_all": 5.69,
+        "ain_pct_of_all": 2.07,
+        "aiin_share_pct": 73.33
+      }
+    },
+    "3scribe_total_in_n_chi2": 51.696,
+    "3scribe_total_in_n_p": 5.948e-12,
+    "3scribe_aiin_vs_ain_chi2": 9.659,
+    "3scribe_aiin_vs_ain_p": 0.007989,
+    "H2_vs_H3_total_in_n": {
+      "or": 0.578,
+      "p": 6.724e-06
+    },
+    "H2_vs_H3_aiin_vs_ain": {
+      "or": 2.077,
+      "p": 0.003146
+    }
+  },
+  "currier_b_subvariant_anova": {
+    "aiin": {
+      "n_folios": 81,
+      "unique_section_pct": 21.41,
+      "unique_section_p": 0.0002355,
+      "unique_scribe_pct": 12.58,
+      "unique_scribe_p": 0.001304
+    },
+    "ain": {
+      "n_folios": 81,
+      "unique_section_pct": 11.81,
+      "unique_section_p": 0.02493,
+      "unique_scribe_pct": 11.27,
+      "unique_scribe_p": 0.00516
+    },
+    "iin_in": {
+      "n_folios": 81,
+      "unique_section_pct": 4.62,
+      "unique_section_p": 0.414,
+      "unique_scribe_pct": 9.18,
+      "unique_scribe_p": 0.02296
+    },
+    "n_other": {
+      "n_folios": 81,
+      "unique_section_pct": 7.64,
+      "unique_section_p": 0.1737,
+      "unique_scribe_pct": 11.44,
+      "unique_scribe_p": 0.009992
+    },
+    "aiin_ratio": {
+      "n_folios": 80,
+      "unique_section_pct": 32.68,
+      "unique_section_p": 4.455e-06,
+      "unique_scribe_pct": 2.19,
+      "unique_scribe_p": 0.2975
+    }
+  },
+  "same_stem_H2_vs_H3_aiin_vs_ain": {
+    "n_shared_stems": 24,
+    "n_stems_H3_gt_H2_aiin": 11,
+    "mean_H2_aiin_pct": 64.01,
+    "mean_H3_aiin_pct": 61.99,
+    "wilcoxon_p": 0.9441,
+    "pooled_H3_over_H2_or": 1.199,
+    "pooled_H3_over_H2_p": 0.03055,
+    "stems": [
+      {
+        "stem": "shed",
+        "H2_aiin": 11,
+        "H2_ain": 1,
+        "H2_aiin_pct": 91.7,
+        "H3_aiin": 1,
+        "H3_ain": 11,
+        "H3_aiin_pct": 8.3,
+        "H3_minus_H2_pp": -83.3
+      },
+      {
+        "stem": "chd",
+        "H2_aiin": 2,
+        "H2_ain": 3,
+        "H2_aiin_pct": 40.0,
+        "H3_aiin": 14,
+        "H3_ain": 4,
+        "H3_aiin_pct": 77.8,
+        "H3_minus_H2_pp": 37.8
+      },
+      {
+        "stem": "chek",
+        "H2_aiin": 3,
+        "H2_ain": 2,
+        "H2_aiin_pct": 60.0,
+        "H3_aiin": 2,
+        "H3_ain": 5,
+        "H3_aiin_pct": 28.6,
+        "H3_minus_H2_pp": -31.4
+      },
+      {
+        "stem": "olk",
+        "H2_aiin": 14,
+        "H2_ain": 26,
+        "H2_aiin_pct": 35.0,
+        "H3_aiin": 15,
+        "H3_ain": 8,
+        "H3_aiin_pct": 65.2,
+        "H3_minus_H2_pp": 30.2
+      },
+      {
+        "stem": "l",
+        "H2_aiin": 6,
+        "H2_ain": 1,
+        "H2_aiin_pct": 85.7,
+        "H3_aiin": 6,
+        "H3_ain": 3,
+        "H3_aiin_pct": 66.7,
+        "H3_minus_H2_pp": -19.0
+      },
+      {
+        "stem": "qok",
+        "H2_aiin": 116,
+        "H2_ain": 172,
+        "H2_aiin_pct": 40.3,
+        "H3_aiin": 126,
+        "H3_ain": 98,
+        "H3_aiin_pct": 56.2,
+        "H3_minus_H2_pp": 16.0
+      },
+      {
+        "stem": "yt",
+        "H2_aiin": 19,
+        "H2_ain": 6,
+        "H2_aiin_pct": 76.0,
+        "H3_aiin": 8,
+        "H3_ain": 5,
+        "H3_aiin_pct": 61.5,
+        "H3_minus_H2_pp": -14.5
+      },
+      {
+        "stem": "ched",
+        "H2_aiin": 9,
+        "H2_ain": 3,
+        "H2_aiin_pct": 75.0,
+        "H3_aiin": 23,
+        "H3_ain": 14,
+        "H3_aiin_pct": 62.2,
+        "H3_minus_H2_pp": -12.8
+      },
+      {
+        "stem": "ot",
+        "H2_aiin": 29,
+        "H2_ain": 34,
+        "H2_aiin_pct": 46.0,
+        "H3_aiin": 79,
+        "H3_ain": 57,
+        "H3_aiin_pct": 58.1,
+        "H3_minus_H2_pp": 12.1
+      },
+      {
+        "stem": "qod",
+        "H2_aiin": 9,
+        "H2_ain": 1,
+        "H2_aiin_pct": 90.0,
+        "H3_aiin": 19,
+        "H3_ain": 5,
+        "H3_aiin_pct": 79.2,
+        "H3_minus_H2_pp": -10.8
+      },
+      {
+        "stem": "k",
+        "H2_aiin": 22,
+        "H2_ain": 20,
+        "H2_aiin_pct": 52.4,
+        "H3_aiin": 36,
+        "H3_ain": 22,
+        "H3_aiin_pct": 62.1,
+        "H3_minus_H2_pp": 9.7
+      },
+      {
+        "stem": "yk",
+        "H2_aiin": 25,
+        "H2_ain": 9,
+        "H2_aiin_pct": 73.5,
+        "H3_aiin": 9,
+        "H3_ain": 2,
+        "H3_aiin_pct": 81.8,
+        "H3_minus_H2_pp": 8.3
+      },
+      {
+        "stem": "chk",
+        "H2_aiin": 3,
+        "H2_ain": 4,
+        "H2_aiin_pct": 42.9,
+        "H3_aiin": 6,
+        "H3_ain": 6,
+        "H3_aiin_pct": 50.0,
+        "H3_minus_H2_pp": 7.1
+      },
+      {
+        "stem": "ol",
+        "H2_aiin": 18,
+        "H2_ain": 7,
+        "H2_aiin_pct": 72.0,
+        "H3_aiin": 15,
+        "H3_ain": 4,
+        "H3_aiin_pct": 78.9,
+        "H3_minus_H2_pp": 6.9
+      },
+      {
+        "stem": "qot",
+        "H2_aiin": 23,
+        "H2_ain": 24,
+        "H2_aiin_pct": 48.9,
+        "H3_aiin": 40,
+        "H3_ain": 32,
+        "H3_aiin_pct": 55.6,
+        "H3_minus_H2_pp": 6.6
+      }
+    ]
+  },
+  "historical_plaintext_words_claimed": 0
+}

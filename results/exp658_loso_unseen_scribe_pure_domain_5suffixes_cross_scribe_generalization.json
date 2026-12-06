@@ -1,0 +1,42 @@
+{
+  "experiment": "Exp658 (勝負手): LOSO Unseen-Scribe Domain Transfer & Complete PureDomain-vs-PureScribe Double Dissociation",
+  "test_A_H2_to_H3_unseen_scribe": {
+    "n_train_H2_HB": 20,
+    "n_train_H2_B": 19,
+    "n_test_H3_HB": 6,
+    "n_test_H3_Q20": 24,
+    "auroc": 0.9861,
+    "mw_p_one_sided": 6.737e-06,
+    "unseen_H5_HB_hits": 5,
+    "unseen_H5_HB_total": 6
+  },
+  "test_B_H3_to_H2_unseen_scribe": {
+    "n_train_H3_HB": 6,
+    "n_train_H3_Q20": 24,
+    "n_test_H2_HB": 20,
+    "n_test_H2_B": 19,
+    "auroc": 0.9368,
+    "mw_p_one_sided": 1.658e-06
+  },
+  "test_C_double_dissociation": {
+    "All_10Suf": {
+      "5sec_lofo_pct": 80.21,
+      "curB_3sec_lofo_pct": 81.58,
+      "herbalB_H2_vs_H3_scribe_auroc": 0.8333,
+      "herbalB_H2_vs_H3_scribe_p": 0.01314
+    },
+    "PureDomain_5Suf": {
+      "5sec_lofo_pct": 76.47,
+      "curB_3sec_lofo_pct": 80.26,
+      "herbalB_H2_vs_H3_scribe_auroc": 0.6917,
+      "herbalB_H2_vs_H3_scribe_p": 0.1756
+    },
+    "PureScribe_in_n": {
+      "5sec_lofo_pct": 10.16,
+      "curB_3sec_lofo_pct": 25.0,
+      "herbalB_H2_vs_H3_scribe_auroc": 0.7917,
+      "herbalB_H2_vs_H3_scribe_p": 0.03307
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

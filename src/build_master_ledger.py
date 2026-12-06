@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_In_N_Sole_Pure_Scribe_Marker_Dissection_aiin_vs_ain_vs_in_Across_H2_H3_H5",
-        "title_ja": "疑問1：【Exp653の衝撃発見・W4】Currier-B内10語尾の直交ANOVAで、5語尾が純粋ドメイン標識だったのに対し、**`-in_n` だけが全言語で唯一の純粋書記標識（`Scribe|Section +22.7%, p=2.0e-5` vs `Section|Scribe p=0.139` 完全Null！）** と確定した。では `-in_n` を細分化（`-aiin` vs `-ain` vs `-iin` vs `-n` および `daiin / qokaiin / okaiin` 等の個別語）すると、どの書記（H2 vs H3 vs H5）がどの `-in_n` 変種を好むのか？ そして同一語幹上で `-in_n` は他の語尾（`-edy/-ey/-ar`）と置き換わっているのか？（W4）",
-        "why_new_ja": "全10語尾の中で唯一「書記癖」に純粋分離された `-in_n` の内部変種と置換先を解剖すれば、Davis 5書記の正書法変換ルール（書記ノイズ）を本文から完全に剥がせる。",
+        "id": "Q1_660Exp_Milestone_DeScribalized_Domain_Grammar_and_Pure_Prefix_5x7_ANOVA",
+        "title_ja": "疑問1：【660実験マイルストーン本丸・W4】Exp653–658で全10語尾の「純粋ドメイン5語尾 vs 純粋書記`-in_n`」完全二重乖離（未見書記LOSO `AUROC=0.986 / 0.937`！）が確定した。では **接頭辞（`qo-, ch-, sh-, d-, o-, s-, l-, y-, p/f-, NONE`）と語根内装飾（`G:k, G:t, G:p, G:f, ee`）** にも同じ5書記×9セクション直交ANOVAを適用すると、接頭辞側でも「純粋ドメイン標識 vs 純粋書記標識」の二重乖離と未見書記LOSO転送が成立するのか？（W4）",
+        "why_new_ja": "語尾側（10語尾）で完成した直交ANOVA＋未見書記LOSOを接頭辞・語根内スロットへ拡張すれば、全単語構造の「書記ノイズ vs 純粋ドメイン意味」の完全分離地図（660実験マイルストーン）が完成する。",
     },
     {
-        "id": "Q2_Pure_Domain_5_Suffixes_CurB_LOFO_Zero_Scribe_Leakage",
-        "title_ja": "疑問2：【書記ノイズ除去後の純粋ドメイン分類・W4】Exp653で純粋ドメイン標識5語尾（`-dy_other`, `-ol`, `-edy`, `-ey`, `-y_bare`）が確定した。では **書記依存語尾（`-in_n`等）を完全除外し、純粋ドメイン5語尾だけ** を使って「**未見の書記（Leave-One-Scribe-Out: LOSO）**」で未知フォリオのセクション（Herbal-B / Balneo / Q20）を当てられるのか？（W4）",
-        "why_new_ja": "LOFO（未見葉）からさらに厳しいLOSO（未見書記）で純粋ドメイン5語尾を検証すれば、語尾のドメイン符号化が書記交代を完全に越えて成立する決定的証明になる。",
+        "id": "Q2_Why_aiin_over_aiin_plus_ain_Ratio_Is_Pure_Domain_Across_CurrierB",
+        "title_ja": "疑問2：【Exp656の意外なねじれ・W4】`-in_n` の総量は純粋書記標識（`H3 23.1% > H2 14.8% > H5 7.8%`）だったのに、その内部比 **`aiin / (aiin + ain)` は逆に純粋ドメイン標識（`Sec|Scr +32.7%, p=4.5e-6` vs `Scr p=0.30` Null！）** だった。この `aiin` vs `ain` 比率はどのセクション（Balneo vs Herbal-B vs Q20）とどの行位置・前後文脈（`daiin` vs `dain`, `qokaiin` vs `qokain`）で切り替わっているのか？（W4）",
+        "why_new_ja": "文字の重複（`ii` vs `i`）が単なる書記の気まぐれではなく、ドメインと統語スロットで厳密に制御されているかを同一語幹（`d-, qok-, ok-, ot-`）上で検証する。",
     },
     {
-        "id": "Q3_Why_Lc_Frame_o_Gk_NonLiq_Anchors_Line_Final_W_last_3_75x",
-        "title_ja": "疑問3：【Exp654の行末アンカー発見・W3/W4】薬壺 `Lc` の容器枠（`o- + G:k + 非流音`）を本文へ逆探知したところ、`W_last`（行末）率が **24.44%（流音対照の3.75倍 `p=1.1e-14`）** に跳ね上がり、直後の `S:edy` を強く抑圧した（`OR=0.35`）。この行末集中は `o-` 接頭辞一般の性質か、それとも `G:k`（`ok-`）と `G:t`（`ot-`）で異なるのか？ `ok-` vs `ot-` × 非流音（`-y_bare` vs `-m` vs `OTHER_cons`）の2×3要因分解で正体を確定できるか？（W3/W4）",
-        "why_new_ja": "上位語に `oky(91), okam(29), okchy(23), olky(20)` が並ぶため、`-m`行末効果と純粋な `-y_bare` 行末効果を分離し、`ok-` vs `ot-` の機能差を明確化する。",
+        "id": "Q3_Pure_y_bare_Line_Final_Mechanism_Beyond_ok_ot",
+        "title_ja": "疑問3：【Exp657の行末 `-y_bare` 普遍性・W4】`ok-` と `ot-` の両方で `-m` を100%除いても純粋な `-y_bare` が `W_last`（行末）で **3.6–3.8倍** に跳ねた（`p=1.9e-10 / 1.9e-7`）。この純粋 `-y_bare` の行末急増は `ch-/sh-/d-/s-/qok-` など **他の全接頭辞でも普遍的な第2の行末終止標識** なのか、そして `-m` と同じ「次行頭 `qo-` 抑圧」を引き起こすのか？（W4）",
+        "why_new_ja": "`-m` 以外の行末終止メカニズム（`-y_bare`）が全接頭辞に共通するか、また改行を跨ぐ次行頭 `qo-` への作用が `-m` と同じか異なるかを直接検証できる。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp653–655で分離した純粋ドメイン5語尾・純粋書記`-in_n`・外部5ジャンルラテン語比較を土台に、外部対訳手がかりとの照合を継続する。",
+        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp656–658で確立した書記ノイズ除去（`-in_n`）と未見書記0.986転送の純粋ドメイン語尾群を土台に、外部対訳手がかりとの照合を継続する。",
     },
 ]
 

@@ -671,6 +671,9 @@ from exp652_lc_pharma_jars_vs_special_nonprose_headers_p0_f66r_f57v import run_e
 from exp653_all_10suffixes_5scribes_by_7sections_orthogonal_anova import run_exp653
 from exp654_lc_container_frame_o_gk_nonliquid_prose_reverse_search import run_exp654
 from exp655_external_5genre_latin_italian_10suffix_lofo_domain_showdown import run_exp655
+from exp656_in_n_sole_pure_scribe_marker_subvariants_and_same_stem_audit import run_exp656
+from exp657_ok_vs_ot_2x3_factorial_wlast_m_vs_ybare_dissection import run_exp657
+from exp658_loso_unseen_scribe_pure_domain_5suffixes_cross_scribe_generalization import run_exp658
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -680,7 +683,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.84.0 — 655 Experiments, 204 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.85.0 — 658 Experiments, 205 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1353,6 +1356,9 @@ def main():
     r653 = run_exp653()
     r654 = run_exp654()
     r655 = run_exp655()
+    r656 = run_exp656()
+    r657 = run_exp657()
+    r658 = run_exp658()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2213,6 +2219,9 @@ def main():
             "exp653_curB_mean_sec_given_scr_pct": r653["within_currier_b_only"]["mean_unique_section_pct"],
             "exp654_lc_frame_wlast_vs_ctrl1_or": r654["line_position_and_boundary"]["wlast_LcFrame_vs_Ctrl1"]["or"],
             "exp655_ms408_vs_lat5_acc_diff_pp": r655["key_ratios"]["MS408_5sec_vs_Latin5Authors_Top10_acc_diff_pp"],
+            "exp656_curB_aiin_ratio_sec_pct": r656["currier_b_subvariant_anova"]["aiin_ratio"]["unique_section_pct"],
+            "exp657_ok_ybare_wlast_or": r657["tests"]["ok_ybare_vs_ok_Liquid_Wlast"]["or"],
+            "exp658_loso_h2_to_h3_auroc": r658["test_A_H2_to_H3_unseen_scribe"]["auroc"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
