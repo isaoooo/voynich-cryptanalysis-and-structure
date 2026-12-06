@@ -485,6 +485,9 @@ def sync_paper_numbers() -> Path:
     r605 = load("exp605_currier_b_rl_constituent_4word_frame_anatomy.json")
     r606 = load("exp606_verso_page_drift_quintile_curve_linear_ramp_vs_bottom_step.json")
     r607 = load("exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown.json")
+    r608 = load("exp608_unified_qo_blocker_audit_inline_vs_crossline.json")
+    r609 = load("exp609_verso_vs_recto_q1_top_and_q5_bottom_seesaw_redistribution_test.json")
+    r610 = load("exp610_external_pure_antisymmetric_directed_flow_qap_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1137,6 +1140,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixZeroFiveQoOr}}{{{r605['full_currier_b']['right_outer_W_plus_2'][-1]['fisher_or']:.3f}}}",
         f"\\newcommand{{\\ExpSixZeroSixEyIntR}}{{{r606['currier_b_q20_balneo_ey']['verso']['interior_Q1_to_Q4_excl_bottom20_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixZeroSevenFwdEuroZ}}{{{r607['group_mean_blind_even_z']['Forward_European_mean_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSixZeroEightQoProfileR}}{{{r608['blind_odd_vs_even_trigger_profile_replication']['spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixZeroNineCurAQFiveP}}{{{r609['analyses'][3]['all_paired_leaves']['Q5_bottom20_pct']['wilcoxon_p']:.4f}}}",
+        f"\\newcommand{{\\ExpSixOneZeroMsAntiPct}}{{{r610['antisymmetric_variance_pct_of_M']['MS408_Currier_B']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

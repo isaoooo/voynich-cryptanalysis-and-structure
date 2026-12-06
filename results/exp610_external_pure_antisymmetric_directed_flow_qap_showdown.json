@@ -1,0 +1,176 @@
+{
+  "experiment": "Exp610 (External Decipherment Confrontation): Orthogonal Symmetric (`S`) vs Pure Antisymmetric Directed Flow (`A`) Top-15 QAP Showdown",
+  "antisymmetric_variance_pct_of_M": {
+    "MS408_Currier_B": 36.19,
+    "Latin_Macer": 57.47,
+    "Old_Italian": 50.69,
+    "Latin_Celsus": 61.26,
+    "Classical_Chinese_Bencao": 61.95,
+    "Classical_Chinese_Shennong": 54.66,
+    "Shuffled_MS408": 35.75
+  },
+  "group_mean_blind_even_z": {
+    "pure_antisymmetric_A": {
+      "Forward_European_mean_z": 2.07,
+      "MirrorReversed_European_mean_z": 3.03,
+      "NonEuropean_ClassicalChinese_mean_z": 2.34
+    },
+    "pure_symmetric_S": {
+      "Forward_European_mean_z": 2.99,
+      "MirrorReversed_European_mean_z": 3.58,
+      "NonEuropean_ClassicalChinese_mean_z": 3.64
+    }
+  },
+  "comparisons": [
+    {
+      "label": "PosCtrl_Encrypted_Macer_vs_Macer",
+      "pure_antisymmetric_A": {
+        "train_odd_r": 0.7202,
+        "blind_even_r": 0.3277,
+        "blind_even_z": 3.19,
+        "blind_even_perm_p": 0.003
+      },
+      "pure_symmetric_S": {
+        "train_odd_r": 0.6431,
+        "blind_even_r": 0.1757,
+        "blind_even_z": 1.67,
+        "blind_even_perm_p": 0.0589
+      }
+    },
+    {
+      "label": "Fwd_Latin_Macer",
+      "pure_antisymmetric_A": {
+        "train_odd_r": 0.5865,
+        "blind_even_r": 0.2318,
+        "blind_even_z": 2.24,
+        "blind_even_perm_p": 0.008
+      },
+      "pure_symmetric_S": {
+        "train_odd_r": 0.6379,
+        "blind_even_r": 0.2308,
+        "blind_even_z": 2.27,
+        "blind_even_perm_p": 0.017
+      }
+    },
+    {
+      "label": "Rev_Latin_Macer_Mirror",
+      "pure_antisymmetric_A": {
+        "train_odd_r": 0.6192,
+        "blind_even_r": 0.2549,
+        "blind_even_z": 2.43,
+        "blind_even_perm_p": 0.003
+      },
+      "pure_symmetric_S": {
+        "train_odd_r": 0.6251,
+        "blind_even_r": 0.3066,
+        "blind_even_z": 3.03,
+        "blind_even_perm_p": 0.002
+      }
+    },
+    {
+      "label": "Fwd_Old_Italian",
+      "pure_antisymmetric_A": {
+        "train_odd_r": 0.602,
+        "blind_even_r": 0.1654,
+        "blind_even_z": 1.64,
+        "blind_even_perm_p": 0.041
+      },
+      "pure_symmetric_S": {
+        "train_odd_r": 0.6285,
+        "blind_even_r": 0.4752,
+        "blind_even_z": 4.52,
+        "blind_even_perm_p": 0.001
+      }
+    },
+    {
+      "label": "Rev_Old_Italian_Mirror",
+      "pure_antisymmetric_A": {
+        "train_odd_r": 0.5746,
+        "blind_even_r": 0.295,
+        "blind_even_z": 2.73,
+        "blind_even_perm_p": 0.002
+      },
+      "pure_symmetric_S": {
+        "train_odd_r": 0.6029,
+        "blind_even_r": 0.4654,
+        "blind_even_z": 4.25,
+        "blind_even_perm_p": 0.001
+      }
+    },
+    {
+      "label": "Fwd_Latin_Celsus",
+      "pure_antisymmetric_A": {
+        "train_odd_r": 0.6446,
+        "blind_even_r": 0.2529,
+        "blind_even_z": 2.33,
+        "blind_even_perm_p": 0.012
+      },
+      "pure_symmetric_S": {
+        "train_odd_r": 0.5809,
+        "blind_even_r": 0.2272,
+        "blind_even_z": 2.19,
+        "blind_even_perm_p": 0.019
+      }
+    },
+    {
+      "label": "Rev_Latin_Celsus_Mirror",
+      "pure_antisymmetric_A": {
+        "train_odd_r": 0.637,
+        "blind_even_r": 0.3896,
+        "blind_even_z": 3.93,
+        "blind_even_perm_p": 0.001
+      },
+      "pure_symmetric_S": {
+        "train_odd_r": 0.5759,
+        "blind_even_r": 0.3584,
+        "blind_even_z": 3.45,
+        "blind_even_perm_p": 0.001
+      }
+    },
+    {
+      "label": "NonEuro_Classical_Chinese_Bencao",
+      "pure_antisymmetric_A": {
+        "train_odd_r": 0.6539,
+        "blind_even_r": 0.2386,
+        "blind_even_z": 2.13,
+        "blind_even_perm_p": 0.017
+      },
+      "pure_symmetric_S": {
+        "train_odd_r": 0.6596,
+        "blind_even_r": 0.4422,
+        "blind_even_z": 4.39,
+        "blind_even_perm_p": 0.001
+      }
+    },
+    {
+      "label": "NonEuro_Classical_Chinese_Shennong",
+      "pure_antisymmetric_A": {
+        "train_odd_r": 0.5482,
+        "blind_even_r": 0.267,
+        "blind_even_z": 2.55,
+        "blind_even_perm_p": 0.005
+      },
+      "pure_symmetric_S": {
+        "train_odd_r": 0.5773,
+        "blind_even_r": 0.3048,
+        "blind_even_z": 2.89,
+        "blind_even_perm_p": 0.004
+      }
+    },
+    {
+      "label": "NegCtrl_Shuffled_MS408_vs_Macer",
+      "pure_antisymmetric_A": {
+        "train_odd_r": 0.569,
+        "blind_even_r": 0.0098,
+        "blind_even_z": 0.09,
+        "blind_even_perm_p": 0.4715
+      },
+      "pure_symmetric_S": {
+        "train_odd_r": 0.5875,
+        "blind_even_r": 0.0845,
+        "blind_even_z": 0.82,
+        "blind_even_perm_p": 0.2128
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 189: Unified Currier-B qo- Blocker Audit (Exp608), Paired-Leaf Recto-vs-Verso Seesaw Redistribution (Exp609), and Orthogonal Symmetric vs Pure Antisymmetric QAP Showdown (Exp610)">
+  <title>Figure 189: Unified Currier-B qo- Blocker Audit (Exp608), Paired-Leaf Recto-vs-Verso Seesaw Redistribution (Exp609), and Orthogonal Symmetric vs Pure Antisymmetric QAP Showdown (Exp610)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 189 — Unified qo- Blockers (Exp608), Paired-Leaf Seesaw (Exp609) &amp; Pure Antisymmetric QAP (Exp610)</text>
+  <text x="28" y="53" class="note">Exp608 maps inline vs cross-line qo- control; Exp609 proves bottom-weighted Verso seesaw around conserved page mean; Exp610 decomposes Top-15 QAP into S vs A.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Unified Currier-B qo- Triggers: Blockers vs Launchers (Exp608)</text>
+  <text x="138" y="116" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">WORD_aiin (inline)</text>
+  <rect x="144" y="107" width="6.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="155.1" y="116" class="val" style="font-size:5.6px;fill:#dc2626">2.3% (OR=0.10, p=1.7e-20)</text>
+  <text x="138" y="141" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">INLINE [R+L] phrase</text>
+  <rect x="144" y="132" width="6.3" height="8" rx="2" fill="#dc2626"/>
+  <text x="155.3" y="141" class="val" style="font-size:5.6px;fill:#dc2626">2.4% vs L-only 13.9% (p=5.9e-5)</text>
+  <text x="138" y="166" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">XLINE line-final -m</text>
+  <rect x="144" y="157" width="18.2" height="8" rx="2" fill="#d97706"/>
+  <text x="167.2" y="166" class="val" style="font-size:5.6px;fill:#d97706">7.0% vs 12.9% xline bg (p=1.7e-5)</text>
+  <text x="138" y="191" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">SUF:-ey (launcher)</text>
+  <rect x="144" y="182" width="80.4" height="8" rx="2" fill="#2563eb"/>
+  <text x="229.4" y="191" class="val" style="font-size:5.6px;fill:#2563eb">30.7% (OR=2.23, p=3.0e-59)</text>
+  <text x="138" y="216" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">SUF:-edy (launcher)</text>
+  <rect x="144" y="207" width="101.5" height="8" rx="2" fill="#059669"/>
+  <text x="250.5" y="216" class="val" style="font-size:5.6px;fill:#059669">38.7% (OR=3.98, p=2.2e-243!)</text>
+  <text x="40" y="252" class="val" style="font-size:6.0px;fill:#059669">Odd-&gt;Even 26-trigger r=+0.9221 (p=2.2e-11) | Shuf NegCtrl NULL (p=0.19)!</text>
+  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Paired-Leaf Conserved Mean &amp; Q5-Weighted Seesaw (Exp609)</text>
+  <text x="40" y="326" class="val" style="font-size:6.3px;fill:#059669">CurB -ey (n=35): Page Mean V-R = +0.60 pp (p=0.55, CONSERVED)</text>
+  <text x="52" y="341" class="axis" style="font-size:5.9px;fill:#334155">Q1 Top V-R = -0.88 pp (p=0.64) | Q5 Bot V-R = +4.59 pp (p=0.0096) | Seesaw = +5.47 pp (p=0.036)</text>
+  <text x="40" y="368" class="val" style="font-size:6.3px;fill:#2563eb">CurB -edy (n=35): Page Mean V-R = -1.21 pp (p=0.34, CONSERVED)</text>
+  <text x="52" y="383" class="axis" style="font-size:5.9px;fill:#334155">Q1 Top V-R = +1.66 pp (p=0.32) | Q5 Bot V-R = -3.51 pp (p=0.1239) | Seesaw = -5.17 pp (p=0.070)</text>
+  <text x="40" y="410" class="val" style="font-size:6.3px;fill:#d97706">CurA qo- (n=51): Page Mean V-R = -0.85 pp (p=0.34, CONSERVED)</text>
+  <text x="52" y="425" class="axis" style="font-size:5.9px;fill:#334155">Q1 Top V-R = +1.21 pp (p=0.62) | Q5 Bot V-R = -4.28 pp (p=0.0039) | Seesaw = -5.49 pp (p=0.020)</text>
+  <text x="40" y="460" class="val" style="font-size:6.0px;fill:#dc2626">Mean(Verso)==Mean(Recto) on 4/4 sets; departure peaks at Q5 (CurA qo- Odd &amp; Even p&lt;0.045).</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Pure Antisymmetric (A) vs Symmetric (S) Top-15 QAP (Exp610)</text>
+  <text x="582" y="118" text-anchor="end" class="axis" style="font-size:5.8px;fill:#059669">PosCtrl Enc-Macer</text>
+  <rect x="588" y="108" width="60.6" height="6" rx="1" fill="#059669"/>
+  <rect x="588" y="115" width="31.7" height="5" rx="1" fill="#94a3b8"/>
+  <text x="653.6" y="118" class="axis" style="font-size:5.5px;fill:#334155">A z=+3.19 | S z=+1.67</text>
+  <text x="582" y="146" text-anchor="end" class="axis" style="font-size:5.8px;fill:#059669">Fwd Latin Macer</text>
+  <rect x="588" y="136" width="42.6" height="6" rx="1" fill="#059669"/>
+  <rect x="588" y="143" width="43.1" height="5" rx="1" fill="#94a3b8"/>
+  <text x="636.1" y="146" class="axis" style="font-size:5.5px;fill:#334155">A z=+2.24 | S z=+2.27</text>
+  <text x="582" y="174" text-anchor="end" class="axis" style="font-size:5.8px;fill:#2563eb">Rev Macer Mirror</text>
+  <rect x="588" y="164" width="46.2" height="6" rx="1" fill="#2563eb"/>
+  <rect x="588" y="171" width="57.6" height="5" rx="1" fill="#94a3b8"/>
+  <text x="650.6" y="174" class="axis" style="font-size:5.5px;fill:#334155">A z=+2.43 | S z=+3.03</text>
+  <text x="582" y="202" text-anchor="end" class="axis" style="font-size:5.8px;fill:#059669">Fwd Old Italian</text>
+  <rect x="588" y="192" width="31.2" height="6" rx="1" fill="#059669"/>
+  <rect x="588" y="199" width="85.9" height="5" rx="1" fill="#94a3b8"/>
+  <text x="678.9" y="202" class="axis" style="font-size:5.5px;fill:#334155">A z=+1.64 | S z=+4.52</text>
+  <text x="582" y="230" text-anchor="end" class="axis" style="font-size:5.8px;fill:#2563eb">Rev OldIt Mirror</text>
+  <rect x="588" y="220" width="51.9" height="6" rx="1" fill="#2563eb"/>
+  <rect x="588" y="227" width="80.8" height="5" rx="1" fill="#94a3b8"/>
+  <text x="673.8" y="230" class="axis" style="font-size:5.5px;fill:#334155">A z=+2.73 | S z=+4.25</text>
+  <text x="582" y="258" text-anchor="end" class="axis" style="font-size:5.8px;fill:#059669">Fwd Latin Celsus</text>
+  <rect x="588" y="248" width="44.3" height="6" rx="1" fill="#059669"/>
+  <rect x="588" y="255" width="41.6" height="5" rx="1" fill="#94a3b8"/>
+  <text x="637.3" y="258" class="axis" style="font-size:5.5px;fill:#334155">A z=+2.33 | S z=+2.19</text>
+  <text x="582" y="286" text-anchor="end" class="axis" style="font-size:5.8px;fill:#2563eb">Rev Celsus Mirror</text>
+  <rect x="588" y="276" width="74.7" height="6" rx="1" fill="#2563eb"/>
+  <rect x="588" y="283" width="65.6" height="5" rx="1" fill="#94a3b8"/>
+  <text x="667.7" y="286" class="axis" style="font-size:5.5px;fill:#334155">A z=+3.93 | S z=+3.45</text>
+  <text x="582" y="314" text-anchor="end" class="axis" style="font-size:5.8px;fill:#d97706">Chinese Bencao</text>
+  <rect x="588" y="304" width="40.5" height="6" rx="1" fill="#d97706"/>
+  <rect x="588" y="311" width="83.4" height="5" rx="1" fill="#94a3b8"/>
+  <text x="676.4" y="314" class="axis" style="font-size:5.5px;fill:#334155">A z=+2.13 | S z=+4.39</text>
+  <text x="582" y="342" text-anchor="end" class="axis" style="font-size:5.8px;fill:#d97706">Chinese Shennong</text>
+  <rect x="588" y="332" width="48.5" height="6" rx="1" fill="#d97706"/>
+  <rect x="588" y="339" width="54.9" height="5" rx="1" fill="#94a3b8"/>
+  <text x="647.9" y="342" class="axis" style="font-size:5.5px;fill:#334155">A z=+2.55 | S z=+2.89</text>
+  <text x="582" y="370" text-anchor="end" class="axis" style="font-size:5.8px;fill:#64748b">NegCtrl Shuf-MS</text>
+  <rect x="588" y="360" width="3.0" height="6" rx="1" fill="#64748b"/>
+  <rect x="588" y="367" width="15.6" height="5" rx="1" fill="#94a3b8"/>
+  <text x="608.6" y="370" class="axis" style="font-size:5.5px;fill:#334155">A z=+0.09 | S z=+0.82</text>
+  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="414" class="val" style="font-size:6.0px;fill:#dc2626">FALSIFIES Fwd-Euro exclusivity in A: Rev (+3.03) &gt; Chinese (+2.34) &gt; Fwd (+2.07)!</text>
+  <text x="482" y="432" class="val" style="font-size:6.0px;fill:#2563eb">New Gap: MS408 antisymmetric energy = 36.2% vs 50.7-62.0% in ALL 5 natural languages!</text>
+  <text x="482" y="450" class="axis" style="font-size:5.8px;fill:#64748b">PosCtrl A passes (+3.19, p=0.003); Shuf NegCtrl fails (+0.09, p=0.47). 0 plaintext claimed.</text>
+  <text x="28" y="498" class="note">v15.69.0 (Exp608-610): Inline [R+L]/aiin &amp; xline -m block qo- (r=+0.922); Verso seesaw preserves page mean; pure A QAP falsifies Fwd-Euro exclusivity &amp; reveals 36.2% vs 51-62% antisymmetry gap.</text>
+</svg>

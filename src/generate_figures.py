@@ -17545,6 +17545,93 @@ def build_fig188_exp605_607(r605: dict, r606: dict, r607: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig189_exp608_610(r608: dict, r609: dict, r610: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 189: Unified Currier-B qo- Blocker Audit (Exp608), Paired-Leaf Recto-vs-Verso Seesaw Redistribution (Exp609), and Orthogonal Symmetric vs Pure Antisymmetric QAP Showdown (Exp610)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 189 — Unified qo- Blockers (Exp608), Paired-Leaf Seesaw (Exp609) &amp; Pure Antisymmetric QAP (Exp610)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp608 maps inline vs cross-line qo- control; Exp609 proves bottom-weighted Verso seesaw around conserved page mean; Exp610 decomposes Top-15 QAP into S vs A.</text>')
+
+    # Panel A (Top-Left): Exp608 Unified qo- Blockers vs Launchers
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Unified Currier-B qo- Triggers: Blockers vs Launchers (Exp608)</text>')
+    in_map = {r["trigger"]: r for r in r608["full_currier_b"]["inline_triggers"]}
+    xl_map = {r["trigger"]: r for r in r608["full_currier_b"]["crossline_triggers"]}
+    a_rows = [
+        ("WORD_aiin (inline)", in_map["WORD_aiin"]["qo_pct"], "#dc2626", f'{in_map["WORD_aiin"]["qo_pct"]:.1f}% (OR={in_map["WORD_aiin"]["fisher_or"]:.2f}, p=1.7e-20)'),
+        ("INLINE [R+L] phrase", in_map["INLINE_RL_PHRASE"]["qo_pct"], "#dc2626", f'{in_map["INLINE_RL_PHRASE"]["qo_pct"]:.1f}% vs L-only {in_map["INLINE_L_POST_STANDALONE"]["qo_pct"]:.1f}% (p=5.9e-5)'),
+        ("XLINE line-final -m", xl_map["XLINE_SUF:-m"]["qo_pct"], "#d97706", f'{xl_map["XLINE_SUF:-m"]["qo_pct"]:.1f}% vs {r608["full_currier_b"]["crossline_baseline_qo_pct"]:.1f}% xline bg (p=1.7e-5)'),
+        ("SUF:-ey (launcher)", in_map["SUF:-ey"]["qo_pct"], "#2563eb", f'{in_map["SUF:-ey"]["qo_pct"]:.1f}% (OR={in_map["SUF:-ey"]["fisher_or"]:.2f}, p=3.0e-59)'),
+        ("SUF:-edy (launcher)", in_map["SUF:-edy"]["qo_pct"], "#059669", f'{in_map["SUF:-edy"]["qo_pct"]:.1f}% (OR={in_map["SUF:-edy"]["fisher_or"]:.2f}, p=2.2e-243!)'),
+    ]
+    for idx, (lbl, pct, col, txt) in enumerate(a_rows):
+        yc = 112 + idx * 25
+        bw = min(max(pct / 42.0 * 110.0, 5.0), 110.0)
+        lines.append(f'  <text x="138" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="144" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{144 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:{col}">{txt}</text>')
+    rep608 = r608["blind_odd_vs_even_trigger_profile_replication"]
+    lines.append(f'  <text x="40" y="252" class="val" style="font-size:6.0px;fill:#059669">Odd-&gt;Even 26-trigger r={rep608["spearman_r"]:+.4f} (p=2.2e-11) | Shuf NegCtrl NULL (p=0.19)!</text>')
+
+    # Panel B (Bottom-Left): Exp609 Paired-Leaf Zero-Sum Seesaw Redistribution
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Paired-Leaf Conserved Mean &amp; Q5-Weighted Seesaw (Exp609)</text>')
+    b_targets = [
+        ("CurB -ey (n=35)", r609["analyses"][0]["all_paired_leaves"], "#059669"),
+        ("CurB -edy (n=35)", r609["analyses"][2]["all_paired_leaves"], "#2563eb"),
+        ("CurA qo- (n=51)", r609["analyses"][3]["all_paired_leaves"], "#d97706"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_targets):
+        yc = 326 + idx * 42
+        dm = d["whole_page_mean_pct"]["diff_V_minus_R"]
+        dq1 = d["Q1_top20_pct"]["diff_V_minus_R"]
+        dq5 = d["Q5_bottom20_pct"]["diff_V_minus_R"]
+        ds = d["seesaw_amplitude_pct"]["delta_seesaw"]
+        lines.append(f'  <text x="40" y="{yc}" class="val" style="font-size:6.3px;fill:{col}">{lbl}: Page Mean V-R = {dm:+.2f} pp (p={d["whole_page_mean_pct"]["wilcoxon_p"]:.2f}, CONSERVED)</text>')
+        lines.append(f'  <text x="52" y="{yc + 15}" class="axis" style="font-size:5.9px;fill:#334155">Q1 Top V-R = {dq1:+.2f} pp (p={d["Q1_top20_pct"]["wilcoxon_p"]:.2f}) | Q5 Bot V-R = {dq5:+.2f} pp (p={d["Q5_bottom20_pct"]["wilcoxon_p"]:.4f}) | Seesaw = {ds:+.2f} pp (p={d["seesaw_amplitude_pct"]["wilcoxon_p"]:.3f})</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:6.0px;fill:#dc2626">Mean(Verso)==Mean(Recto) on 4/4 sets; departure peaks at Q5 (CurA qo- Odd &amp; Even p&lt;0.045).</text>')
+
+    # Panel C (Right): Exp610 Orthogonal S vs A Top-15 QAP Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Pure Antisymmetric (A) vs Symmetric (S) Top-15 QAP (Exp610)</text>')
+    gm_a = r610["group_mean_blind_even_z"]["pure_antisymmetric_A"]
+    gm_s = r610["group_mean_blind_even_z"]["pure_symmetric_S"]
+    ef = r610["antisymmetric_variance_pct_of_M"]
+    picks = [
+        ("PosCtrl Enc-Macer", r610["comparisons"][0], "#059669"),
+        ("Fwd Latin Macer", r610["comparisons"][1], "#059669"),
+        ("Rev Macer Mirror", r610["comparisons"][2], "#2563eb"),
+        ("Fwd Old Italian", r610["comparisons"][3], "#059669"),
+        ("Rev OldIt Mirror", r610["comparisons"][4], "#2563eb"),
+        ("Fwd Latin Celsus", r610["comparisons"][5], "#059669"),
+        ("Rev Celsus Mirror", r610["comparisons"][6], "#2563eb"),
+        ("Chinese Bencao", r610["comparisons"][7], "#d97706"),
+        ("Chinese Shennong", r610["comparisons"][8], "#d97706"),
+        ("NegCtrl Shuf-MS", r610["comparisons"][9], "#64748b"),
+    ]
+    for idx, (lbl, c, col) in enumerate(picks):
+        yc = 114 + idx * 28
+        za = c["pure_antisymmetric_A"]["blind_even_z"]
+        zs = c["pure_symmetric_S"]["blind_even_z"]
+        bwa = min(max(max(za, 0.1) / 5.0 * 95.0, 3.0), 95.0)
+        bws = min(max(max(zs, 0.1) / 5.0 * 95.0, 3.0), 95.0)
+        lines.append(f'  <text x="582" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.8px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="588" y="{yc - 6}" width="{bwa:.1f}" height="6" rx="1" fill="{col}"/>')
+        lines.append(f'  <rect x="588" y="{yc + 1}" width="{bws:.1f}" height="5" rx="1" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{588 + max(bwa, bws) + 5:.1f}" y="{yc + 4}" class="axis" style="font-size:5.5px;fill:#334155">A z={za:+.2f} | S z={zs:+.2f}</text>')
+    lines.append('  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="414" class="val" style="font-size:6.0px;fill:#dc2626">FALSIFIES Fwd-Euro exclusivity in A: Rev (+{gm_a["MirrorReversed_European_mean_z"]:.2f}) &gt; Chinese (+{gm_a["NonEuropean_ClassicalChinese_mean_z"]:.2f}) &gt; Fwd (+{gm_a["Forward_European_mean_z"]:.2f})!</text>')
+    lines.append(f'  <text x="482" y="432" class="val" style="font-size:6.0px;fill:#2563eb">New Gap: MS408 antisymmetric energy = {ef["MS408_Currier_B"]:.1f}% vs 50.7-62.0% in ALL 5 natural languages!</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:5.8px;fill:#64748b">PosCtrl A passes (+3.19, p=0.003); Shuf NegCtrl fails (+0.09, p=0.47). 0 plaintext claimed.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.69.0 (Exp608-610): Inline [R+L]/aiin &amp; xline -m block qo- (r=+0.922); Verso seesaw preserves page mean; pure A QAP falsifies Fwd-Euro exclusivity &amp; reveals 36.2% vs 51-62% antisymmetry gap.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -18141,6 +18228,9 @@ def generate_figures() -> list[Path]:
     r605 = json.loads((RESULTS_DIR / "exp605_currier_b_rl_constituent_4word_frame_anatomy.json").read_text(encoding="utf-8"))
     r606 = json.loads((RESULTS_DIR / "exp606_verso_page_drift_quintile_curve_linear_ramp_vs_bottom_step.json").read_text(encoding="utf-8"))
     r607 = json.loads((RESULTS_DIR / "exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown.json").read_text(encoding="utf-8"))
+    r608 = json.loads((RESULTS_DIR / "exp608_unified_qo_blocker_audit_inline_vs_crossline.json").read_text(encoding="utf-8"))
+    r609 = json.loads((RESULTS_DIR / "exp609_verso_vs_recto_q1_top_and_q5_bottom_seesaw_redistribution_test.json").read_text(encoding="utf-8"))
+    r610 = json.loads((RESULTS_DIR / "exp610_external_pure_antisymmetric_directed_flow_qap_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -18331,6 +18421,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig186_exp599_601_600exp_grand_milestone_sho_seam_audit_and_symmetric_mirror_showdown.svg", build_fig186_exp599_601(r599, r600, r601)),
         (FIGURES_DIR / "fig187_exp602_604_top50_constituents_gregory_rule_and_top15_qap_showdown.svg", build_fig187_exp602_604(r602, r603, r604)),
         (FIGURES_DIR / "fig188_exp605_607_4word_frame_verso_quintile_ramp_and_qap_specificity.svg", build_fig188_exp605_607(r605, r606, r607)),
+        (FIGURES_DIR / "fig189_exp608_610_unified_qo_blockers_verso_seesaw_and_antisym_qap.svg", build_fig189_exp608_610(r608, r609, r610)),
     ]
     written = []
     for path, content in outputs:

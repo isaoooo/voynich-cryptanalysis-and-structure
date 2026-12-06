@@ -556,6 +556,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r605 = load("exp605_currier_b_rl_constituent_4word_frame_anatomy.json")
     r606 = load("exp606_verso_page_drift_quintile_curve_linear_ramp_vs_bottom_step.json")
     r607 = load("exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown.json")
+    r608 = load("exp608_unified_qo_blocker_audit_inline_vs_crossline.json")
+    r609 = load("exp609_verso_vs_recto_q1_top_and_q5_bottom_seesaw_redistribution_test.json")
+    r610 = load("exp610_external_pure_antisymmetric_directed_flow_qap_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1594,6 +1597,16 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp607_fwd_latin_celsus_top15_qap_perm", "positive_claim", float(r607["comparisons"][5]["blind_even_perm_p"])),
         ("exp607_chinese_bencao_top15_qap_null_check", "null_result", float(r607["comparisons"][7]["blind_even_perm_p"])),
         ("exp607_negctrl_shuffled_ms408_vs_macer_null_check", "null_result", float(r607["comparisons"][9]["blind_even_perm_p"])),
+        ("exp608_rl_vs_standalone_lpost_qo_ablation_fisher", "positive_claim", float(r608["full_currier_b"]["direct_ablation_RL_vs_standalone_L_POST"]["fisher_p"])),
+        ("exp608_xline_m_qo_blocker_fisher", "positive_claim", float(r608["full_currier_b"]["crossline_triggers"][0]["fisher_p"])),
+        ("exp608_odd_even_26trigger_qo_profile_spearman", "positive_claim", float(r608["blind_odd_vs_even_trigger_profile_replication"]["spearman_p"])),
+        ("exp608_negctrl_shuffled_rl_qo_null_check", "null_result", float(r608["shuffled_negative_control"]["INLINE_RL_PHRASE"]["fisher_p"])),
+        ("exp609_currier_b_ey_paired_leaf_q5_verso_overshoot_wilcoxon", "positive_claim", float(r609["analyses"][0]["all_paired_leaves"]["Q5_bottom20_pct"]["wilcoxon_p"])),
+        ("exp609_currier_a_qo_paired_leaf_q5_verso_undershoot_wilcoxon", "positive_claim", float(r609["analyses"][3]["all_paired_leaves"]["Q5_bottom20_pct"]["wilcoxon_p"])),
+        ("exp609_currier_b_ey_whole_page_mean_conserved_null_check", "null_result", float(r609["analyses"][0]["all_paired_leaves"]["whole_page_mean_pct"]["wilcoxon_p"])),
+        ("exp610_posctrl_encrypted_macer_pure_antisym_qap_perm", "positive_claim", float(r610["comparisons"][0]["pure_antisymmetric_A"]["blind_even_perm_p"])),
+        ("exp610_rev_celsus_mirror_pure_antisym_qap_perm", "positive_claim", float(r610["comparisons"][6]["pure_antisymmetric_A"]["blind_even_perm_p"])),
+        ("exp610_negctrl_shuffled_ms408_pure_antisym_null_check", "null_result", float(r610["comparisons"][9]["pure_antisymmetric_A"]["blind_even_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

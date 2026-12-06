@@ -623,6 +623,9 @@ from exp604_external_top15_function_word_transition_network_qap_showdown import 
 from exp605_currier_b_rl_constituent_4word_frame_anatomy import run_exp605
 from exp606_verso_page_drift_quintile_curve_linear_ramp_vs_bottom_step import run_exp606
 from exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown import run_exp607
+from exp608_unified_qo_blocker_audit_inline_vs_crossline import run_exp608
+from exp609_verso_vs_recto_q1_top_and_q5_bottom_seesaw_redistribution_test import run_exp609
+from exp610_external_pure_antisymmetric_directed_flow_qap_showdown import run_exp610
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -632,7 +635,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.68.0 — 607 Experiments, 188 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.69.0 — 610 Experiments, 189 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1257,6 +1260,9 @@ def main():
     r605 = run_exp605()
     r606 = run_exp606()
     r607 = run_exp607()
+    r608 = run_exp608()
+    r609 = run_exp609()
+    r610 = run_exp610()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2069,6 +2075,9 @@ def main():
             "exp605_rl_right_qo_blocker_or": r605["full_currier_b"]["right_outer_W_plus_2"][-1]["fisher_or"],
             "exp606_verso_ey_interior_q1q4_p": r606["currier_b_q20_balneo_ey"]["verso"]["interior_Q1_to_Q4_excl_bottom20_p"],
             "exp607_fwd_euro_mean_z": r607["group_mean_blind_even_z"]["Forward_European_mean_z"],
+            "exp608_odd_even_26trigger_qo_r": r608["blind_odd_vs_even_trigger_profile_replication"]["spearman_r"],
+            "exp609_curA_qo_paired_q5_p": r609["analyses"][3]["all_paired_leaves"]["Q5_bottom20_pct"]["wilcoxon_p"],
+            "exp610_ms408_antisym_var_pct": r610["antisymmetric_variance_pct_of_M"]["MS408_Currier_B"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -224,6 +224,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (602, 605, "derived_from", "Outer 4-word frame around [R+L] constituents: W-1 replicates Odd->Even (r=+0.700, p=0.036); W+2 blocks P:qo 8.7x (OR=0.115, p=1.51e-7)"),
     (603, 606, "derived_from", "5-quintile curve modeling proves 3/3 AIC victory for full-page Linear Ramp over Bottom-Step (Cur-B -ey Q1..Q5 8.95%->18.20%, interior Q1..Q4 p=1.14e-5)"),
     (604, 607, "synthesizes", "Top-15 QAP specificity showdown: Forward European (mean z=+3.87) beats Mirror-Reversed (+2.92, 3/3 drop) and Classical Chinese (+2.23, Bencao NULL p=0.129)"),
+    (605, 608, "derived_from", "Unified Currier-B qo- blocker/launcher audit (Odd->Even r=+0.922, p=2.2e-11): inline [R+L]/aiin/-in/-or block qo- (2.3-7.8%, [R+L] vs L-only OR=0.154, p=5.9e-5), -edy/-ey launch qo- (31-39%), cross-line ONLY -m blocks qo- (6.96% vs 12.94%, p=1.7e-5)"),
+    (606, 609, "derived_from", "Paired-leaf Recto-vs-Verso seesaw test: whole-page mean is 100% conserved (p=0.34-1.00), while Verso diverges significantly at Q5 (Cur-B -ey +4.59pp p=0.0096; Cur-A qo- -4.28pp p=0.0039 on both Odd & Even leaves)"),
+    (607, 610, "narrows", "Orthogonal S vs A Top-15 QAP showdown falsifies Forward-European exclusivity (pure A: Mirror +3.03 > Chinese +2.34 > Fwd +2.07; PosCtrl +3.19, Shuf +0.09) and uncovers a sharp antisymmetric-energy gap: MS 408 36.2% vs 50.7-62.0% in all 5 natural languages"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

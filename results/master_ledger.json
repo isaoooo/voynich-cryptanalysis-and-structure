@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 607,
+  "n_experiments_indexed": 610,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Hard_Qo_Blocker_Mechanism_RL_Phrases_vs_LineEnd_m_Unified_Rule",
-      "title_ja": "疑問1：Exp605で `[R-Head + L-Postpos]` 句の直後が **`P:qo` を8.7倍遮断（`2.2% vs 16.4%, p=1.5e-7`）** することが判明した（一方 Exp548/551 では行末 `-m` が改行後の次行頭 `qo-` を2.5倍遮断）。では **`qo-` を遮断する全条件（`[R+L]`・単独 `aiin/al/daiin`・語尾 `-in/-m`）を1つの統一文法規則に統合できるか**？（W4）",
-      "why_new_ja": "行内での `qo-` 遮断（`[R+L]` 8.7倍）と改行跨ぎの `qo-` 遮断（`-m` 2.5倍）が同じ「節終結／名詞句終端」メカニズムなのか別規則なのかを切り分ければ、`qo-` の文法的正体（動詞／接続詞／主題標識）が一段と絞り込まれる。"
+      "id": "Q1_MS408_Low_Antisymmetry_36pct_vs_Natural_51to62pct_Root_Cause",
+      "title_ja": "疑問1：Exp610でMS 408 Currier-Bの上位15機能語PMI行列における**純粋な反対称（一方向フロー）エネルギー比率がわずか `36.2%`** であり、欧州・漢文の全5自然言語（`50.7%–62.0%`）を大きく下回ることが判明した。この「異常に高い対称共起（`63.8%`）」は **語順自由度・セクション混在・それとも局所スロット反復／テンプレート構造** のどれに由来するのか？（W4）",
+      "why_new_ja": "自然言語の全5コーパスが `51%–62%` の反対称比率を示すのに MS 408 だけ `36.2%` という明確な構造ギャップは、MS 408 の上位語が「一方向統語」以上に「双方向的な共起ペア／枠組み」に支配されている可能性を示す新指標である。"
     },
     {
-      "id": "Q2_Verso_FullPage_Linear_Ramp_Why_LeftPage_Only_Text_vs_Codicology",
-      "title_ja": "疑問2：Exp606で3書記共通の裏面専用ドリフトが「ページ下端の詰め込み」ではなく**ページ上端から下端への均等線形ランプ（`Q1..Q4` のみでも `p=1.14e-5`）**と確定した。では、**裏面の1行目（`Q1`）と表面の1行目（`Q1`）を直接比べると最初からズレているのか、それとも `Q1` は表裏一致して `Q2..Q5` で裏面だけ枝分かれしていくのか**？（W4）",
-      "why_new_ja": "表裏の `Q1` 始点が一致して途中から分岐するのか、最初から反転して始まるのか（例：`Verso Q1 -ey = 8.95% < Recto Q1 = 11.41%`）を統計検定すれば、裏面だけの執筆開始条件（見開き左頁の冒頭リセット）が直接見える。"
+      "id": "Q2_Unified_Qo_Launcher_Blocker_Clause_Boundary_Architecture",
+      "title_ja": "疑問2：Exp608で Currier-B の `qo-` が「`-edy/-ey` で起動（`31–39%`）し、行内 `[R+L]/aiin/-in/-or` で遮断（`2–7%`）、改行跨ぎでは行末 `-m` のみが遮断（`7.0% vs 12.9%, p=1.7e-5`）」という二層制御に従うことが奇偶 `r=+0.922` で確定した。では **行末 `-m` の直前にある行内構造（`-edy` との共起や節長）と、`qo-` の後続語（述語か名詞句か）** を繋いで1本の完全な節境界モデルを組めるか？（W4）",
+      "why_new_ja": "行内の `qo-` 起動/遮断と改行跨ぎの `-m` 遮断が連動するなら、物理的な行境界を越えて機能する数少ない統語・談話境界（節の切れ目）を直接同定できる。"
     },
     {
-      "id": "Q3_External_Forward_European_Directed_Asymmetry_Delta_QAP_Showdown",
-      "title_ja": "疑問3：【外部勝負手枠】Exp607で欧州順方向（`z=+3.87`）が3/3すべてで反転ミラー（`+2.92`）を上回った一方、反転でも `+2.92` の対称ハブ成分が残った。そこで **遷移行列から対称成分 `(M + M^T)/2` を完全に引き算した「純粋な反対称（有向フロー）行列 `(M - M^T)/2`」だけの QAP** で MS 408 を欧州順方向・反転ミラー・漢文と対決させ、対称ハブ錯覚をゼロにした純粋な有向文法の一致度を検証する。（W3）",
-      "why_new_ja": "反対称行列 `(M - M^T)/2` なら反転ミラーは数学的に必ず符号反転（マイナス）になるため、「自然言語一般の対称ハブ」を100%除去した純粋な語順・有向統語だけで外部言語と勝負できる。"
+      "id": "Q3_External_Controlled_NonLinear_and_Template_Antisymmetry_Showdown",
+      "title_ja": "疑問3：【外部勝負手枠】Exp610で純粋反対称 `A` のQAPが欧州順方向特異性を反証した（反転欧州 `+3.03` > 漢文 `+2.34` > 順方向欧州 `+2.07`）。そこで次は **「同じ `36%` 級の低反対称エネルギー」を生む外部実文書ジャンル（箇条書きレシピ・薬局方リスト・表形式目録・中世暗号文・語順シャッフル混合）** を対決させ、MS 408 の上位15語 `A/S` 比率と節境界の物理的起源を突き止める。（W3）",
+      "why_new_ja": "連続散文の欧州語・漢文がいずれも `51–62%` 反対称であるなら、どの外部実文書形式・符号化形式が `36%` の低反対称と高い `S` ハブ構造を同時再現できるかを検証するのが最も直接的な外部対決になる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・`[R+L]` 構成素＆有向 QAP（Exp602/605/607）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/610が示した通り、内部統計や上位15語QAPのみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・`qo-` 起動/遮断＆低反対称 `36.2%` 指標（Exp608/610）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -17279,6 +17279,117 @@
           "test_id": "exp607_negctrl_shuffled_ms408_vs_macer_null_check",
           "role": "null_result",
           "raw_p": 0.0789,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 608,
+      "exp_id": "Exp608",
+      "script": "src/exp608_unified_qo_blocker_audit_inline_vs_crossline.py",
+      "result_json": "results/exp608_unified_qo_blocker_audit_inline_vs_crossline.json",
+      "figure": "Fig. 189",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (3/3) alongside 1 negative/null control(s)",
+      "title": "Exp608: Unified Currier-B `qo-` Blocker Audit (Inline `[R+L]` vs Standalone `L_POST` vs Suffixes vs Cross-Line `-m`)",
+      "headline": "Exp608: Unified `qo-` Blocker Audit in Currier-B — Inline `[R-Head + L-Postpos]` vs Standalone `L-Postpos`, Suffix Classes, and Cross-Line Line-Final Triggers (incl. `-m`),",
+      "fdr_tests": [
+        {
+          "test_id": "exp608_rl_vs_standalone_lpost_qo_ablation_fisher",
+          "role": "positive_claim",
+          "raw_p": 5.85e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp608_xline_m_qo_blocker_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.67e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp608_odd_even_26trigger_qo_profile_spearman",
+          "role": "positive_claim",
+          "raw_p": 2.221e-11,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp608_negctrl_shuffled_rl_qo_null_check",
+          "role": "null_result",
+          "raw_p": 0.1862,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 609,
+      "exp_id": "Exp609",
+      "script": "src/exp609_verso_vs_recto_q1_top_and_q5_bottom_seesaw_redistribution_test.py",
+      "result_json": "results/exp609_verso_vs_recto_q1_top_and_q5_bottom_seesaw_redistribution_test.json",
+      "figure": "Fig. 189",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp609: Paired-Leaf Recto-vs-Verso Zero-Sum Seesaw Redistribution Test (`Q1` Top vs `Q5` Bottom Around Conserved Page Mean)",
+      "headline": "Exp609: Paired-Leaf Recto-vs-Verso Zero-Sum Seesaw Redistribution Test Direct `Q1` (Top 20%) Undershoot vs `Q5` (Bottom 20%) Overshoot Around an Identical Page Mean.",
+      "fdr_tests": [
+        {
+          "test_id": "exp609_currier_b_ey_paired_leaf_q5_verso_overshoot_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.009625,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp609_currier_a_qo_paired_leaf_q5_verso_undershoot_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.003934,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp609_currier_b_ey_whole_page_mean_conserved_null_check",
+          "role": "null_result",
+          "raw_p": 0.5545,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 610,
+      "exp_id": "Exp610",
+      "script": "src/exp610_external_pure_antisymmetric_directed_flow_qap_showdown.py",
+      "result_json": "results/exp610_external_pure_antisymmetric_directed_flow_qap_showdown.json",
+      "figure": "Fig. 189",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp610 (External Decipherment Confrontation): Orthogonal Symmetric (`S`) vs Pure Antisymmetric Directed Flow (`A`) Top-15 QAP Showdown",
+      "headline": "Exp610 (External Decipherment Confrontation / 勝負手) Orthogonal Symmetric-vs-Antisymmetric Decomposition of Top-15 Function-Word QAP",
+      "fdr_tests": [
+        {
+          "test_id": "exp610_posctrl_encrypted_macer_pure_antisym_qap_perm",
+          "role": "positive_claim",
+          "raw_p": 0.003,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp610_rev_celsus_mirror_pure_antisym_qap_perm",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp610_negctrl_shuffled_ms408_pure_antisym_null_check",
+          "role": "null_result",
+          "raw_p": 0.4715,
           "survives_fdr_005": false
         }
       ]

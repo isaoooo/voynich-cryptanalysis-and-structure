@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 607,
-  "n_edges": 875,
+  "n_nodes": 610,
+  "n_edges": 878,
   "status_counts": {
     "refuted": 40,
-    "supported": 478,
+    "supported": 481,
     "null": 71,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 720,
+    "derived_from": 722,
     "refutes": 15,
     "synthesizes": 114,
-    "narrows": 26
+    "narrows": 27
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -20310,7 +20310,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp608",
+          "exp_num": 608,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp606",
@@ -20333,7 +20339,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp609",
+          "exp_num": 609,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp607",
@@ -20354,6 +20366,81 @@
           "exp_id": "Exp604",
           "exp_num": 604,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp610",
+          "exp_num": 610,
+          "relation": "narrows"
+        }
+      ]
+    },
+    {
+      "id": "Exp608",
+      "exp_num": 608,
+      "title": "Exp608: Unified Currier-B `qo-` Blocker Audit (Inline `[R+L]` vs Standalone `L_POST` vs Suffixes vs Cross-Line `-m`)",
+      "headline": "Exp608: Unified `qo-` Blocker Audit in Currier-B — Inline `[R-Head + L-Postpos]` vs Standalone `L-Postpos`, Suffix Classes, and Cross-Line Line-Final Triggers (incl. `-m`),",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (3/3) alongside 1 negative/null control(s)",
+      "figure": "Fig. 189",
+      "script": "src/exp608_unified_qo_blocker_audit_inline_vs_crossline.py",
+      "parents": [
+        {
+          "exp_id": "Exp605",
+          "exp_num": 605,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp609",
+      "exp_num": 609,
+      "title": "Exp609: Paired-Leaf Recto-vs-Verso Zero-Sum Seesaw Redistribution Test (`Q1` Top vs `Q5` Bottom Around Conserved Page Mean)",
+      "headline": "Exp609: Paired-Leaf Recto-vs-Verso Zero-Sum Seesaw Redistribution Test Direct `Q1` (Top 20%) Undershoot vs `Q5` (Bottom 20%) Overshoot Around an Identical Page Mean.",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 189",
+      "script": "src/exp609_verso_vs_recto_q1_top_and_q5_bottom_seesaw_redistribution_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp606",
+          "exp_num": 606,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp610",
+      "exp_num": 610,
+      "title": "Exp610 (External Decipherment Confrontation): Orthogonal Symmetric (`S`) vs Pure Antisymmetric Directed Flow (`A`) Top-15 QAP Showdown",
+      "headline": "Exp610 (External Decipherment Confrontation / 勝負手) Orthogonal Symmetric-vs-Antisymmetric Decomposition of Top-15 Function-Word QAP",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 189",
+      "script": "src/exp610_external_pure_antisymmetric_directed_flow_qap_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp607",
+          "exp_num": 607,
+          "relation": "narrows"
         }
       ],
       "children": []
@@ -28233,6 +28320,33 @@
       "target_num": 607,
       "relation": "synthesizes",
       "note": "Top-15 QAP specificity showdown: Forward European (mean z=+3.87) beats Mirror-Reversed (+2.92, 3/3 drop) and Classical Chinese (+2.23, Bencao NULL p=0.129)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp605",
+      "target": "Exp608",
+      "source_num": 605,
+      "target_num": 608,
+      "relation": "derived_from",
+      "note": "Unified Currier-B qo- blocker/launcher audit (Odd->Even r=+0.922, p=2.2e-11): inline [R+L]/aiin/-in/-or block qo- (2.3-7.8%, [R+L] vs L-only OR=0.154, p=5.9e-5), -edy/-ey launch qo- (31-39%), cross-line ONLY -m blocks qo- (6.96% vs 12.94%, p=1.7e-5)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp606",
+      "target": "Exp609",
+      "source_num": 606,
+      "target_num": 609,
+      "relation": "derived_from",
+      "note": "Paired-leaf Recto-vs-Verso seesaw test: whole-page mean is 100% conserved (p=0.34-1.00), while Verso diverges significantly at Q5 (Cur-B -ey +4.59pp p=0.0096; Cur-A qo- -4.28pp p=0.0039 on both Odd & Even leaves)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp607",
+      "target": "Exp610",
+      "source_num": 607,
+      "target_num": 610,
+      "relation": "narrows",
+      "note": "Orthogonal S vs A Top-15 QAP showdown falsifies Forward-European exclusivity (pure A: Mirror +3.03 > Chinese +2.34 > Fwd +2.07; PosCtrl +3.19, Shuf +0.09) and uncovers a sharp antisymmetric-energy gap: MS 408 36.2% vs 50.7-62.0% in all 5 natural languages",
       "evidence_source": "curated"
     }
   ]
