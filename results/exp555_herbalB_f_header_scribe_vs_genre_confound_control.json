@@ -1,0 +1,111 @@
+{
+  "experiment": "Exp555",
+  "title": "Herbal-B 2.2x Line-0 f-Header Anomaly \u2014 2x2 Davis Scribe vs Section Genre Confound Control",
+  "prior_check": [
+    "Exp27",
+    "Exp31",
+    "Exp549",
+    "Exp552"
+  ],
+  "factorial_2x2_cells": {
+    "Herbal_B_Scribe2": {
+      "p": 70,
+      "f": 36,
+      "f_share_pct": 33.96
+    },
+    "Balneo_Scribe2": {
+      "p": 135,
+      "f": 26,
+      "f_share_pct": 16.15
+    },
+    "Herbal_B_Scribe3": {
+      "p": 11,
+      "f": 12,
+      "f_share_pct": 52.17
+    },
+    "Q20_Scribe3": {
+      "p": 395,
+      "f": 76,
+      "f_share_pct": 16.14
+    },
+    "Herbal_A_Scribe1": {
+      "p": 237,
+      "f": 65,
+      "f_share_pct": 21.52
+    }
+  },
+  "controlled_contrasts": {
+    "same_scribe2_HerbalB_vs_Balneo": {
+      "group1": "Herbal_B_S2",
+      "group1_f_pct": 33.96,
+      "group1_n": 106,
+      "group2": "Balneo_S2",
+      "group2_f_pct": 16.15,
+      "group2_n": 161,
+      "fisher_or": 2.67,
+      "fisher_p": 0.00105
+    },
+    "same_scribe3_HerbalB_vs_Q20": {
+      "group1": "Herbal_B_S3",
+      "group1_f_pct": 52.17,
+      "group1_n": 23,
+      "group2": "Q20_S3",
+      "group2_f_pct": 16.14,
+      "group2_n": 471,
+      "fisher_or": 5.67,
+      "fisher_p": 0.00013
+    },
+    "same_genre_HerbalB_S2_vs_S3": {
+      "group1": "Herbal_B_S2",
+      "group1_f_pct": 33.96,
+      "group1_n": 106,
+      "group2": "Herbal_B_S3",
+      "group2_f_pct": 52.17,
+      "group2_n": 23,
+      "fisher_or": 0.471,
+      "fisher_p": 0.15206
+    },
+    "HerbalB_S2_vs_HerbalA_S1": {
+      "group1": "Herbal_B_S2",
+      "group1_f_pct": 33.96,
+      "group1_n": 106,
+      "group2": "Herbal_A_S1",
+      "group2_f_pct": 21.52,
+      "group2_n": 302,
+      "fisher_or": 1.875,
+      "fisher_p": 0.01297
+    }
+  },
+  "all_scribes_line0_f_share": {
+    "Scribe_1": {
+      "p": 302,
+      "f": 90,
+      "f_share_pct": 22.96
+    },
+    "Scribe_2": {
+      "p": 272,
+      "f": 81,
+      "f_share_pct": 22.95
+    },
+    "Scribe_3": {
+      "p": 429,
+      "f": 98,
+      "f_share_pct": 18.6
+    },
+    "Scribe_4": {
+      "p": 11,
+      "f": 2,
+      "f_share_pct": 15.38
+    },
+    "Scribe_5": {
+      "p": 36,
+      "f": 18,
+      "f_share_pct": 33.33
+    },
+    "Scribe_@": {
+      "p": 15,
+      "f": 3,
+      "f_share_pct": 16.67
+    }
+  }
+}

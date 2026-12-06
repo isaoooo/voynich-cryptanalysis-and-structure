@@ -1,0 +1,83 @@
+{
+  "experiment": "Exp556",
+  "title": "4-Layer Within-Folio Paragraph Retrieval Ablation (68 Roots, 29 Modifiers, Outer Affixes, Line-0 Non-p/f)",
+  "prior_check": [
+    "Exp539",
+    "Exp545",
+    "Exp550",
+    "Exp553"
+  ],
+  "n_paragraphs": 468,
+  "chance_baseline_pct": 19.87,
+  "layer_results": {
+    "L1_Roots68_only": {
+      "top1_all_pct": 29.49,
+      "top1_odd_pct": 29.44,
+      "top1_even_pct": 29.55,
+      "mean_cos_lift": 0.055,
+      "wilcoxon_p": 1.735e-08
+    },
+    "L2_Mods29_only": {
+      "top1_all_pct": 27.99,
+      "top1_odd_pct": 26.21,
+      "top1_even_pct": 30.0,
+      "mean_cos_lift": 0.055,
+      "wilcoxon_p": 1.908e-05
+    },
+    "L3_Affixes_only": {
+      "top1_all_pct": 32.69,
+      "top1_odd_pct": 32.66,
+      "top1_even_pct": 32.73,
+      "mean_cos_lift": 0.053,
+      "wilcoxon_p": 8.593e-17
+    },
+    "L4_Line0_nonpf_only": {
+      "top1_all_pct": 20.51,
+      "top1_odd_pct": 20.16,
+      "top1_even_pct": 20.91,
+      "mean_cos_lift": 0.0226,
+      "wilcoxon_p": 0.02288
+    },
+    "ALL_4_LAYERS": {
+      "top1_all_pct": 29.49,
+      "top1_odd_pct": 29.84,
+      "top1_even_pct": 29.09,
+      "mean_cos_lift": 0.0464,
+      "wilcoxon_p": 1.019e-14
+    },
+    "ABL_minus_Roots68": {
+      "top1_all_pct": 28.85,
+      "top1_odd_pct": 28.23,
+      "top1_even_pct": 29.55,
+      "mean_cos_lift": 0.0435,
+      "wilcoxon_p": 3.481e-12
+    },
+    "ABL_minus_Mods29": {
+      "top1_all_pct": 30.77,
+      "top1_odd_pct": 30.24,
+      "top1_even_pct": 31.36,
+      "mean_cos_lift": 0.0435,
+      "wilcoxon_p": 1.131e-12
+    },
+    "ABL_minus_Affixes": {
+      "top1_all_pct": 31.41,
+      "top1_odd_pct": 30.65,
+      "top1_even_pct": 32.27,
+      "mean_cos_lift": 0.0442,
+      "wilcoxon_p": 1.105e-10
+    },
+    "ABL_minus_Line0": {
+      "top1_all_pct": 33.55,
+      "top1_odd_pct": 32.66,
+      "top1_even_pct": 34.55,
+      "mean_cos_lift": 0.0544,
+      "wilcoxon_p": 2.661e-15
+    }
+  },
+  "ablation_marginal_drops_pp": {
+    "drop_without_Roots68_pp": 0.64,
+    "drop_without_Mods29_pp": -1.28,
+    "drop_without_Affixes_pp": -1.92,
+    "drop_without_Line0_pp": -4.06
+  }
+}

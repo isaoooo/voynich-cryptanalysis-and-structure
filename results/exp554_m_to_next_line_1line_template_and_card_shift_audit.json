@@ -1,0 +1,27 @@
+{
+  "experiment": "Exp554",
+  "title": "Does an -m Line-End Shift the Next Line's Canonical 1-Line Template or Topic Continuity?",
+  "prior_check": [
+    "Exp13",
+    "Exp525",
+    "Exp546",
+    "Exp548",
+    "Exp551"
+  ],
+  "n_continuing_lines_8_to_12w": 1323,
+  "next_line_template_distribution": {
+    "jsd_bits": 0.02069,
+    "length_stratified_perm_p_500x": 0.0579
+  },
+  "template_switch_rate": {
+    "after_m_switch_pct": 97.79,
+    "after_nonm_switch_pct": 97.15,
+    "fisher_or": 1.303,
+    "fisher_p": 0.67861
+  },
+  "cur_to_next_line_root_cosine": {
+    "after_m_mean_cos": 0.3206,
+    "after_nonm_mean_cos": 0.3445,
+    "mw_p": 0.15832
+  }
+}

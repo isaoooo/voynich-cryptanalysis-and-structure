@@ -502,6 +502,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r551 = load("exp551_m_to_next_qo_scope_endings_and_cross_section_audit.json")
     r552 = load("exp552_line0_p_vs_f_partners_and_body_contrast.json")
     r553 = load("exp553_within_folio_68roots_vs_29modifiers_orthogonal_channel_audit.json")
+    r554 = load("exp554_m_to_next_line_1line_template_and_card_shift_audit.json")
+    r555 = load("exp555_herbalB_f_header_scribe_vs_genre_confound_control.json")
+    r556 = load("exp556_within_folio_4layer_paragraph_retrieval_ablation.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1413,6 +1416,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp552_section_p_vs_f_chi2", "positive_claim", float(r552["section_p_vs_f_distribution"]["p_value"])),
         ("exp552_p_only_vs_f_only_body_null_check", "null_result", float(r552["p_only_vs_f_only_tests"]["body_roots_perm_p_500x"])),
         ("exp553_roots68_vs_mods29_lift_spearman", "positive_claim", float(r553["lift_correlation"]["p_value"])),
+        ("exp554_m_next_line_template_null_check", "null_result", float(r554["next_line_template_distribution"]["length_stratified_perm_p_500x"])),
+        ("exp555_same_scribe2_herbalB_vs_balneo_f_fisher", "positive_claim", float(r555["controlled_contrasts"]["same_scribe2_HerbalB_vs_Balneo"]["fisher_p"])),
+        ("exp555_same_scribe3_herbalB_vs_q20_f_fisher", "positive_claim", float(r555["controlled_contrasts"]["same_scribe3_HerbalB_vs_Q20"]["fisher_p"])),
+        ("exp555_same_genre_herbalB_s2_vs_s3_null_check", "null_result", float(r555["controlled_contrasts"]["same_genre_HerbalB_S2_vs_S3"]["fisher_p"])),
+        ("exp556_outer_affixes_only_para_retrieval_wilcoxon", "positive_claim", float(r556["layer_results"]["L3_Affixes_only"]["wilcoxon_p"])),
+        ("exp556_body_3layer_stack_para_retrieval_wilcoxon", "positive_claim", float(r556["layer_results"]["ABL_minus_Line0"]["wilcoxon_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

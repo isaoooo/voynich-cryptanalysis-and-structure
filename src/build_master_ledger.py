@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_M_Next_Line_NonQO_Replacement_And_Card_Shift",
-        "title_ja": "疑問1：Exp551で `[-m] → [改行] → [qo-]` 回避が全4章で一貫し、5語尾階段（`-m < -n < -y < -l < -r`）が再現する（r=+0.90）と確定したが、`-m` の次行は `qo-` を避ける代わりに「どの1行テンプレート（Exp525）」や「どの段落内位置」へ切り替わっているのか？（W4）",
-        "why_new_ja": "Exp548・551は次行頭 `qo-` 率の急落を特定したが、それが次行全体の1行テンプレート骨格（Exp525の上位16テンプレート）の切り替わり（例：句の区切り・別カード種別への移行）を伴うかは未検証。",
+        "id": "Q1_Outer_Affix_Paragraph_Register_Drivers",
+        "title_ja": "疑問1：Exp556で「外側の接頭辞・接尾辞だけ」が68純語根を上回り同一ページ内段落識別の1位（32.7%, p=8.6e-17）となったが、具体的にどの接頭辞（qo-/ch-/sh-等）とどの接尾辞（-edy/-in/-ol/-ar等）が段落を分けているのか？（W1/W2/W4）",
+        "why_new_ja": "Exp556は外側接辞の合算が最強であることを初めて発見したが、接頭辞単独 vs 接尾辞単独の寄与度分解と、どの具体的接辞がページ内段落切り替えの主役か（奇数→偶数再現）は未検証。",
     },
     {
-        "id": "Q2_Full_Stack_Paragraph_Retrieval_Ceiling",
-        "title_ja": "疑問2：Exp553で68純語根＋29修飾ブロックの相補統合により同一ページ内段落的中率が32.1%へ上がったが、さらに「外側接頭辞/接尾辞」と「Line 0 非p/f見出し」を加えた全層統合でどこまで段落を識別でき、どの層が最大の情報源か？（W1/W2）",
-        "why_new_ja": "W1/W2（同一ページ内5.705ビット/語）の直接分解。Exp553は本文の68純語根と29修飾ブロックの2層のみを比較したが、外側接辞（qo/ch/sh/-edy/-in等）とLine 0見出しを含めた4層アブレーション（寄与度順位付け）は未実施。",
+        "id": "Q2_HerbalB_F_Header_Vocabulary_Content",
+        "title_ja": "疑問2：Exp555で薬草Bの `f` 見出し急増（S2: 34.0%, S3: 52.2%）が100%原本・ジャンル由来だと証明されたが、薬草Bで多用される `f` 単語は浴場・Q20と「同じ `f` 語彙の頻度増」なのか、「薬草B専用の植物見出し `f` 語彙」なのか？（W4）",
+        "why_new_ja": "Exp555は書記交絡を完全排除してジャンル規約を証明したが、薬草Bの `f` 語彙の中身（`fch` 等が共通か、薬草B固有語彙か、薬草Aの `f` と繋がるか）は未検証。",
     },
     {
-        "id": "Q3_HerbalB_F_Header_Anomaly_vs_Scribe_Dialects",
-        "title_ja": "疑問3：Exp552で薬草Bだけ1行目の `f` 比率が35.1%（Q20・浴場の16.2%の2.2倍, p=3.1e-7）と突出していたが、これは書記（Davis Scribe 2 vs 3）の違いか、薬草Bというジャンル固有の見出し規約か？（W4/E）",
-        "why_new_ja": "Exp27/31は書記ごとの表記癖とセクション原稿の分離を示したが、1行目の `p` vs `f` の2.2倍差が書記帰属で説明できるか、同一書記（Scribe 2の浴場 vs 薬草B）でも残るかは未検証。",
+        "id": "Q3_Within_Folio_Paragraph_Register_Clustering",
+        "title_ja": "疑問3：同一ページ内の段落が「外側の接辞レジスタ」で強く分かれる（Exp556）なら、Q20や浴場の段落は「接辞レジスタによる明確な数タイプ（操作モード）」に分かれるのか、それとも滑らかな連続体なのか？（W1/W2）",
+        "why_new_ja": "Exp318はQ20の5スロット全体で3類型を抽出したが、外側接辞レジスタ（Exp556の最強チャネル）だけで浴場・Q20共通の段落モードが盲検再現するかは未検証。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーと今回切り出した独立情報層との厳密照合が必要。",
+        "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーと今回切り出した最強チャネルとの厳密照合が必要。",
     },
 ]
 
@@ -368,6 +368,7 @@ EXPLICIT_STATUS = {
     543: ("refuted", "Line-0 Words 1..end p/f stripping collapses less than body k/t control (63.9% vs 69.7%) and yields null own-body echo (p=0.209), refuting cosmetic-wrapper hypothesis"),
     544: ("partial", "Dominant Line-0 Top-6 framing root weakly coheres body root profiles (p=0.001, blind p=0.024) but is null for paragraph length (p=0.493) and Q20-only (p=0.094)"),
     547: ("null", "Within-folio paragraph dispersion ranking of pure-68 roots fails blind Odd->Even (r=-0.032, p=0.833) and Q20<->Balneo (p=0.871) replication"),
+    554: ("null", "Next-line canonical 1-line template shift after -m is null/borderline (p=0.058, switch p=0.679, root cosine p=0.158)"),
 }
 
 
@@ -518,7 +519,7 @@ def build_ledger() -> dict:
         })
 
     ledger = {
-        "version": "15.50.0",
+        "version": "15.51.0",
         "n_experiments_indexed": len(exp_records),
         "historical_plaintext_words_claimed": 0,
         "unsolved_decipherment_walls": UNSOLVED_DECIPHERMENT_WALLS,

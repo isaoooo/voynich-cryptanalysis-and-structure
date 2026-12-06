@@ -1,19 +1,19 @@
 {
-  "version": "15.50.0",
+  "version": "15.51.0",
   "is_dag_verified": true,
-  "n_nodes": 553,
-  "n_edges": 781,
+  "n_nodes": 556,
+  "n_edges": 792,
   "status_counts": {
     "refuted": 39,
-    "supported": 431,
-    "null": 67,
+    "supported": 433,
+    "null": 68,
     "partial": 16
   },
   "edge_relation_counts": {
-    "derived_from": 657,
+    "derived_from": 666,
     "refutes": 13,
-    "synthesizes": 90,
-    "narrows": 21
+    "synthesizes": 91,
+    "narrows": 22
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -469,6 +469,11 @@
         {
           "exp_id": "Exp551",
           "exp_num": 551,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp554",
+          "exp_num": 554,
           "relation": "derived_from"
         }
       ]
@@ -989,6 +994,11 @@
           "exp_id": "Exp42",
           "exp_num": 42,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp555",
+          "exp_num": 555,
+          "relation": "derived_from"
         }
       ]
     },
@@ -1157,7 +1167,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp555",
+          "exp_num": 555,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp32",
@@ -17244,6 +17260,11 @@
           "exp_id": "Exp529",
           "exp_num": 529,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp554",
+          "exp_num": 554,
+          "relation": "derived_from"
         }
       ]
     },
@@ -17772,6 +17793,11 @@
           "exp_id": "Exp547",
           "exp_num": 547,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp556",
+          "exp_num": 556,
+          "relation": "derived_from"
         }
       ]
     },
@@ -18090,6 +18116,11 @@
           "exp_id": "Exp548",
           "exp_num": 548,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp554",
+          "exp_num": 554,
+          "relation": "derived_from"
         }
       ]
     },
@@ -18228,6 +18259,11 @@
           "exp_id": "Exp552",
           "exp_num": 552,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp555",
+          "exp_num": 555,
+          "relation": "derived_from"
         }
       ]
     },
@@ -18266,6 +18302,11 @@
         {
           "exp_id": "Exp553",
           "exp_num": 553,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp556",
+          "exp_num": 556,
           "relation": "derived_from"
         }
       ]
@@ -18306,7 +18347,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp554",
+          "exp_num": 554,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp552",
@@ -18344,7 +18391,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp555",
+          "exp_num": 555,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp553",
@@ -18374,6 +18427,124 @@
         {
           "exp_id": "Exp550",
           "exp_num": 550,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp556",
+          "exp_num": 556,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp554",
+      "exp_num": 554,
+      "title": "Does an -m Line-End Shift the Next Line's Canonical 1-Line Template or Topic Continuity?",
+      "headline": "Exp554: Does an -m Continuing Line-End Shift the Next Line's 1-Line Canonical Template or Topic? Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "null",
+      "status_reason": "Next-line canonical 1-line template shift after -m is null/borderline (p=0.058, switch p=0.679, root cosine p=0.158)",
+      "figure": "Fig. 171",
+      "script": "src/exp554_m_to_next_line_1line_template_and_card_shift_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp13",
+          "exp_num": 13,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp525",
+          "exp_num": 525,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp546",
+          "exp_num": 546,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp551",
+          "exp_num": 551,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp555",
+      "exp_num": 555,
+      "title": "Herbal-B 2.2x Line-0 f-Header Anomaly — 2x2 Davis Scribe vs Section Genre Confound Control",
+      "headline": "Exp555: Herbal-B 2.2x Line-0 f-Header Anomaly — Davis Scribe Effect vs Section Genre Confound Control. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 171",
+      "script": "src/exp555_herbalB_f_header_scribe_vs_genre_confound_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp27",
+          "exp_num": 27,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp31",
+          "exp_num": 31,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp549",
+          "exp_num": 549,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp552",
+          "exp_num": 552,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp556",
+      "exp_num": 556,
+      "title": "4-Layer Within-Folio Paragraph Retrieval Ablation (68 Roots, 29 Modifiers, Outer Affixes, Line-0 Non-p/f)",
+      "headline": "Exp556: 4-Layer Within-Folio Paragraph Retrieval Ablation (68 Roots, 29 Modifiers, Outer Affixes, Line-0 Non-p/f). Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 171",
+      "script": "src/exp556_within_folio_4layer_paragraph_retrieval_ablation.py",
+      "parents": [
+        {
+          "exp_id": "Exp539",
+          "exp_num": 539,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp550",
+          "exp_num": 550,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp553",
+          "exp_num": 553,
           "relation": "derived_from"
         }
       ],
@@ -18676,6 +18847,15 @@
       "target_num": 551,
       "relation": "derived_from",
       "note": "Cited in Exp551 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp13",
+      "target": "Exp554",
+      "source_num": 13,
+      "target_num": 554,
+      "relation": "derived_from",
+      "note": "Cited in Exp554 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -18985,6 +19165,15 @@
       "evidence_source": "theme_chain"
     },
     {
+      "source": "Exp27",
+      "target": "Exp555",
+      "source_num": 27,
+      "target_num": 555,
+      "relation": "derived_from",
+      "note": "Cited in Exp555 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp28",
       "target": "Exp29",
       "source_num": 28,
@@ -19072,6 +19261,15 @@
       "target_num": 541,
       "relation": "synthesizes",
       "note": "Integrates L-1 -m step into para-final vs body line-final test",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp31",
+      "target": "Exp555",
+      "source_num": 31,
+      "target_num": 555,
+      "relation": "synthesizes",
+      "note": "Applies Exp31 same-section Scribe 2 vs Scribe 3 framework to Line-0 p/f headers",
       "evidence_source": "curated"
     },
     {
@@ -25024,6 +25222,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp525",
+      "target": "Exp554",
+      "source_num": 525,
+      "target_num": 554,
+      "relation": "derived_from",
+      "note": "Cited in Exp554 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp526",
       "target": "Exp529",
       "source_num": 526,
@@ -25249,6 +25456,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp539",
+      "target": "Exp556",
+      "source_num": 539,
+      "target_num": 556,
+      "relation": "derived_from",
+      "note": "Cited in Exp556 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp540",
       "target": "Exp543",
       "source_num": 540,
@@ -25366,6 +25582,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp546",
+      "target": "Exp554",
+      "source_num": 546,
+      "target_num": 554,
+      "relation": "derived_from",
+      "note": "Cited in Exp554 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp547",
       "target": "Exp550",
       "source_num": 547,
@@ -25402,12 +25627,57 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp549",
+      "target": "Exp555",
+      "source_num": 549,
+      "target_num": 555,
+      "relation": "derived_from",
+      "note": "Cited in Exp555 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp550",
       "target": "Exp553",
       "source_num": 550,
       "target_num": 553,
       "relation": "derived_from",
       "note": "Proves 68 roots & 29 modifiers are largely non-redundant (r=+0.144) and combine to 32.05% Top-1 retrieval",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp550",
+      "target": "Exp556",
+      "source_num": 550,
+      "target_num": 556,
+      "relation": "derived_from",
+      "note": "Cited in Exp556 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp551",
+      "target": "Exp554",
+      "source_num": 551,
+      "target_num": 554,
+      "relation": "narrows",
+      "note": "Shows -m forward effect is localized to next w0 qo-, NOT whole 1-line template switching (p=0.058/0.679)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp552",
+      "target": "Exp555",
+      "source_num": 552,
+      "target_num": 555,
+      "relation": "derived_from",
+      "note": "2x2 Davis Scribe x Genre control proves Herbal-B f-header surge is 100% genre-driven across S2 & S3",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp553",
+      "target": "Exp556",
+      "source_num": 553,
+      "target_num": 556,
+      "relation": "derived_from",
+      "note": "4-layer ablation reveals Outer Affixes ALONE win #1 (32.69%, p=8.6e-17); Body 3-layer stack hits 33.55%",
       "evidence_source": "curated"
     }
   ]

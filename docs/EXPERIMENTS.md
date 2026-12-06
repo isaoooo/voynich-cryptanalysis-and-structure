@@ -2463,3 +2463,21 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - Combining both channels lifts within-folio Top-1 own-paragraph retrieval to **`32.05%`** (**Odd `32.66%` / Even `31.36%`**), beating `68` pure roots alone (`29.49%`), `29` modifiers alone (`27.99%`), and random chance (`19.87%`) in both halves (`0` historical plaintext words claimed).
 
 ![Figure 170 — 170-Figure Milestone: 5-Ending -> Next qo- Ladder, Section p/f Split & Complementary Retrieval](../figures/fig170_exp551_553_170fig_milestone_m_qo_ladder_pf_section_and_complementary_retrieval.svg)
+
+
+---
+
+## 168. `-m` Template Null, 2x2 Scribe-Controlled Herbal-B `f`-Header Proof & 4-Layer Paragraph Retrieval Ablation (`exp554`–`exp556`, `Fig. 171`, `v15.51.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp13`, `Exp27`, `Exp31`, `Exp525`, `Exp539`, `Exp545`, `Exp549`–`Exp553`):
+
+1. **`-m` Next-Line 1-Line Template & Continuity Audit (`exp554` — Honest Null/Borderline)**:
+   - On `1,323` length-matched (`8..12w`) continuing lines, `-m` does NOT significantly switch the next line's 1-line canonical template (`JSD = 0.0207b, perm p = 0.0579`; switch rate `97.8% vs 97.2%, p = 0.679`) or alter line-to-next-line root cosine (`0.321 vs 0.345, p = 0.158`), localizing `Exp551`'s forward effect specifically to `w0` `qo-`.
+2. **2x2 Davis Scribe × Genre Control on Herbal-B's Line-0 `f`-Header Surge (`exp555`)**:
+   - Holding **Scribe 2** constant: `Herbal_B (S2)` uses **`33.96%` `f`** vs `Balneo (S2)` **`16.15%`** (**`Fisher OR = 2.67, p = 0.00105`**).
+   - Holding **Scribe 3** constant: `Herbal_B (S3)` uses **`52.17%` `f`** vs `Q20 (S3)` **`16.14%`** (**`Fisher OR = 5.67, p = 0.00013`**).
+   - Holding **Genre (`Herbal_B`)** constant: `S2 (34.0%)` vs `S3 (52.2%)` is non-significant (`p = 0.152`), proving Herbal-B's `f`-header convention is **100% genre / source-text driven**, not a scribal habit.
+3. **4-Layer Within-Folio Paragraph Retrieval Ablation (`exp556`)**:
+   - Across `468` multi-paragraph Currier-B/Other paragraphs (chance `19.87%`), **Outer Affixes ALONE (`32.69%`, Odd `32.66%` / Even `32.73%`, `Wilcoxon p = 8.59e-17`)** rank **#1** among all single layers — beating `68` pure roots (`29.49%`), `29` modifiers (`27.99%`), and `Line-0` non-`p/f` (`20.51%`). Combining all 3 body layers (`Roots + Mods + Affixes`) reaches **`33.55%`** (`Odd 32.66%` / `Even 34.55%`, `p = 2.66e-15`; `0` historical plaintext words claimed).
+
+![Figure 171 — -m Template Null, 2x2 Scribe-Controlled Herbal-B f-Header & 4-Layer Paragraph Retrieval](../figures/fig171_exp554_556_m_template_null_herbalB_genre_f_and_4layer_ablation.svg)

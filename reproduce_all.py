@@ -569,6 +569,9 @@ from exp550_550exp_milestone_within_folio_bigram_and_modifier_channel_audit impo
 from exp551_m_to_next_qo_scope_endings_and_cross_section_audit import run_exp551
 from exp552_line0_p_vs_f_partners_and_body_contrast import run_exp552
 from exp553_within_folio_68roots_vs_29modifiers_orthogonal_channel_audit import run_exp553
+from exp554_m_to_next_line_1line_template_and_card_shift_audit import run_exp554
+from exp555_herbalB_f_header_scribe_vs_genre_confound_control import run_exp555
+from exp556_within_folio_4layer_paragraph_retrieval_ablation import run_exp556
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -578,7 +581,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.50.0 — 553 Experiments, 170 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.51.0 — 556 Experiments, 171 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1149,6 +1152,9 @@ def main():
     r551 = run_exp551()
     r552 = run_exp552()
     r553 = run_exp553()
+    r554 = run_exp554()
+    r555 = run_exp555()
+    r556 = run_exp556()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1165,7 +1171,7 @@ def main():
     build_viewer()
 
     manifest = {
-        "version": "15.50.0",
+        "version": "15.51.0",
         "mode": "ci_fast_verified" if args.ci_fast else ("fast_structural_cached_cryptanalysis" if args.ci_fast is False and args.fast_structural_only else "full_from_scratch"),
         "runtime_sec": round(time.time() - t0, 1),
         "headline_summary": {
@@ -1907,6 +1913,9 @@ def main():
             "exp551_five_endings_oe_r": r551["five_endings_to_next_w0_qo"]["blind_odd_even_spearman_r"],
             "exp552_herbalB_f_share_pct": r552["section_p_vs_f_distribution"]["by_section"]["Herbal_B"]["f_share_pct"],
             "exp553_combined_top1_ret_pct": r553["within_folio_top1_retrieval_pct"]["combined_all"],
+            "exp554_next_tpl_perm_p": r554["next_line_template_distribution"]["length_stratified_perm_p_500x"],
+            "exp555_s3_herbalB_vs_q20_or": r555["controlled_contrasts"]["same_scribe3_HerbalB_vs_Q20"]["fisher_or"],
+            "exp556_affixes_only_top1_pct": r556["layer_results"]["L3_Affixes_only"]["top1_all_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

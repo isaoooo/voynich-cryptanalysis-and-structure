@@ -1,5 +1,5 @@
 {
-  "version": "15.50.0",
+  "version": "15.51.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -741,6 +741,9 @@
     "exp550_modifiers29_para_delta": 0.055,
     "exp551_five_endings_oe_r": 0.9,
     "exp552_herbalB_f_share_pct": 35.12,
-    "exp553_combined_top1_ret_pct": 32.05
+    "exp553_combined_top1_ret_pct": 32.05,
+    "exp554_next_tpl_perm_p": 0.0579,
+    "exp555_s3_herbalB_vs_q20_or": 5.67,
+    "exp556_affixes_only_top1_pct": 32.69
   }
 }

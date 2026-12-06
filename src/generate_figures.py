@@ -16082,6 +16082,88 @@ def build_fig170_exp551_553(r551: dict, r552: dict, r553: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig171_exp554_556(r554: dict, r555: dict, r556: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 171: -m Next-Line Template Null (Exp554), 2x2 Scribe-Controlled Herbal-B f-Header Proof (Exp555) & 4-Layer Paragraph Retrieval Ablation (Exp556)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 171 — -m Template Null (Exp554), 2x2 Scribe-Controlled Herbal-B f-Header (Exp555) &amp; 4-Layer Retrieval (Exp556)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">-m does not switch 1-line template (p=0.058); BOTH Scribe 2 &amp; Scribe 3 double/triple f in Herbal-B (p=0.001 / 0.00013); Outer Affixes ALONE win #1 (32.7%, p=8.6e-17)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp554 -m Next-Line Template & Continuity Null
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. -m Next-Line 1-Line Template &amp; Continuity (Exp554)</text>')
+    nt = r554["next_line_template_distribution"]
+    sw = r554["template_switch_rate"]
+    cc = r554["cur_to_next_line_root_cosine"]
+    a_rows = [
+        ("Template Switch (-m)", sw["after_m_switch_pct"] / 100.0, f'{sw["after_m_switch_pct"]:.1f}% vs {sw["after_nonm_switch_pct"]:.1f}% (p={sw["fisher_p"]} NULL)', "#64748b"),
+        ("Cur-&gt;Next Cosine", cc["after_m_mean_cos"], f'{cc["after_m_mean_cos"]:.3f} vs {cc["after_nonm_mean_cos"]:.3f} (p={cc["mw_p"]} NULL)', "#94a3b8"),
+        ("Next-Template JSD", 1.0 - nt["length_stratified_perm_p_500x"], f'JSD={nt["jsd_bits"]:.4f}b (perm p={nt["length_stratified_perm_p_500x"]} borderline)', "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 122 + idx * 36
+        bw = min(max(rv * 120.0, 6.0), 120.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="154" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="254" class="val" style="font-size:6.4px;fill:#1e293b">Narrows Exp551: -m targets next-line w0 qo- specifically, NOT whole-template switching.</text>')
+
+    # Panel B (Bottom-Left): Exp555 2x2 Scribe vs Genre Factorial on Line-0 f-Share
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. 2x2 Scribe vs Genre Control on Line-0 f-Share (Exp555)</text>')
+    fc = r555["factorial_2x2_cells"]
+    b_rows = [
+        ("Herbal_B (Scribe 3)", fc["Herbal_B_Scribe3"], "#dc2626"),
+        ("Herbal_B (Scribe 2)", fc["Herbal_B_Scribe2"], "#ea580c"),
+        ("Herbal_A (Scribe 1)", fc["Herbal_A_Scribe1"], "#94a3b8"),
+        ("Balneo (Scribe 2)", fc["Balneo_Scribe2"], "#2563eb"),
+        ("Q20 (Scribe 3)", fc["Q20_Scribe3"], "#059669"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 324 + idx * 24
+        bw = min(max((d["f_share_pct"] / 58.0) * 140.0, 6.0), 140.0)
+        lines.append(f'  <text x="140" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="146" y="{yc - 5}" width="{bw:.1f}" height="7.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{146 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">{d["f_share_pct"]:.1f}% f ({d["f"]}f/{d["p"]}p)</text>')
+    ct = r555["controlled_contrasts"]
+    lines.append(f'  <text x="40" y="458" class="val" style="font-size:6.3px;fill:#059669">Same S2 OR={ct["same_scribe2_HerbalB_vs_Balneo"]["fisher_or"]:.2f} (p=0.001) | Same S3 OR={ct["same_scribe3_HerbalB_vs_Q20"]["fisher_or"]:.2f} (p=0.00013) -&gt; 100% GENRE!</text>')
+
+    # Panel C (Right): Exp556 4-Layer Within-Folio Paragraph Retrieval Ablation
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 4-Layer Within-Folio Paragraph Retrieval (Exp556)</text>')
+    lr = r556["layer_results"]
+    c_rows = [
+        ("Body 3-Layer (R+M+Affix)", lr["ABL_minus_Line0"], "#059669"),
+        ("Outer Affixes ONLY (#1!)", lr["L3_Affixes_only"], "#2563eb"),
+        ("68 Pure Roots ONLY", lr["L1_Roots68_only"], "#7c3aed"),
+        ("29 Modifiers ONLY", lr["L2_Mods29_only"], "#d97706"),
+        ("Line-0 Non-p/f ONLY", lr["L4_Line0_nonpf_only"], "#64748b"),
+    ]
+    for idx, (lbl, d, col) in enumerate(c_rows):
+        yc = 122 + idx * 42
+        bw = min(max((d["top1_all_pct"] / 40.0) * 165.0, 6.0), 165.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.0px;fill:#0f172a">{lbl}</text>')
+        lines.append(f'  <rect x="482" y="{yc + 7}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{482 + bw + 6:.1f}" y="{yc + 15}" class="val" style="font-size:6.3px;fill:{col}">{d["top1_all_pct"]:.2f}% (O {d["top1_odd_pct"]:.1f}% / E {d["top1_even_pct"]:.1f}%)</text>')
+    lines.append('  <line x1="482" y1="336" x2="880" y2="336" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="362" class="val" style="font-size:7.1px;fill:#0f172a">Key Discovery (Chance = {r556["chance_baseline_pct"]}%):</text>')
+    lines.append('  <text x="482" y="388" class="axis" style="font-size:6.6px;fill:#2563eb">• Outer Affixes ALONE (32.69%, p=8.6e-17) beat 68 pure roots (29.49%)</text>')
+    lines.append('  <text x="482" y="406" class="axis" style="font-size:6.6px;fill:#2563eb">  and 29 modifiers (27.99%) inside the SAME folio!</text>')
+    lines.append('  <text x="482" y="430" class="axis" style="font-size:6.6px;fill:#059669">• Combining Body 3 Layers reaches 33.55% (Odd 32.7% / Even 34.6%).</text>')
+    lines.append('  <text x="482" y="448" class="axis" style="font-size:6.6px;fill:#1e293b">• Same-folio paragraphs differ strongly in grammatical/affix register!</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.51.0 (Exp554-556): -m template switch NULL (p=0.058); Herbal-B f-header is 100% genre across S2 &amp; S3 (p=0.00013); Outer Affixes #1 (32.7%, p=8.6e-17); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16624,6 +16706,9 @@ def generate_figures() -> list[Path]:
     r551 = json.loads((RESULTS_DIR / "exp551_m_to_next_qo_scope_endings_and_cross_section_audit.json").read_text(encoding="utf-8"))
     r552 = json.loads((RESULTS_DIR / "exp552_line0_p_vs_f_partners_and_body_contrast.json").read_text(encoding="utf-8"))
     r553 = json.loads((RESULTS_DIR / "exp553_within_folio_68roots_vs_29modifiers_orthogonal_channel_audit.json").read_text(encoding="utf-8"))
+    r554 = json.loads((RESULTS_DIR / "exp554_m_to_next_line_1line_template_and_card_shift_audit.json").read_text(encoding="utf-8"))
+    r555 = json.loads((RESULTS_DIR / "exp555_herbalB_f_header_scribe_vs_genre_confound_control.json").read_text(encoding="utf-8"))
+    r556 = json.loads((RESULTS_DIR / "exp556_within_folio_4layer_paragraph_retrieval_ablation.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16796,6 +16881,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig168_exp545_547_nonpf_preview_m_nextline_and_para_dispersion.svg", build_fig168_exp545_547(r545, r546, r547)),
         (FIGURES_DIR / "fig169_exp548_550_550exp_milestone_m_qo_drop_pf_lexicon_and_4channel_split.svg", build_fig169_exp548_550(r548, r549, r550)),
         (FIGURES_DIR / "fig170_exp551_553_170fig_milestone_m_qo_ladder_pf_section_and_complementary_retrieval.svg", build_fig170_exp551_553(r551, r552, r553)),
+        (FIGURES_DIR / "fig171_exp554_556_m_template_null_herbalB_genre_f_and_4layer_ablation.svg", build_fig171_exp554_556(r554, r555, r556)),
     ]
     written = []
     for path, content in outputs:

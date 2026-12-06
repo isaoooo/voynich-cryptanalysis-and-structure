@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 171: -m Next-Line Template Null (Exp554), 2x2 Scribe-Controlled Herbal-B f-Header Proof (Exp555) &amp; 4-Layer Paragraph Retrieval Ablation (Exp556)">
+  <title>Figure 171: -m Next-Line Template Null (Exp554), 2x2 Scribe-Controlled Herbal-B f-Header Proof (Exp555) &amp; 4-Layer Paragraph Retrieval Ablation (Exp556)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 171 — -m Template Null (Exp554), 2x2 Scribe-Controlled Herbal-B f-Header (Exp555) &amp; 4-Layer Retrieval (Exp556)</text>
+  <text x="28" y="51" class="note">-m does not switch 1-line template (p=0.058); BOTH Scribe 2 &amp; Scribe 3 double/triple f in Herbal-B (p=0.001 / 0.00013); Outer Affixes ALONE win #1 (32.7%, p=8.6e-17)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. -m Next-Line 1-Line Template &amp; Continuity (Exp554)</text>
+  <text x="148" y="126" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Template Switch (-m)</text>
+  <rect x="154" y="117" width="117.3" height="8" rx="2" fill="#64748b"/>
+  <text x="276.3" y="126" class="val" style="font-size:6.1px;fill:#64748b">97.8% vs 97.2% (p=0.67861 NULL)</text>
+  <text x="148" y="162" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Cur-&gt;Next Cosine</text>
+  <rect x="154" y="153" width="38.5" height="8" rx="2" fill="#94a3b8"/>
+  <text x="197.5" y="162" class="val" style="font-size:6.1px;fill:#94a3b8">0.321 vs 0.344 (p=0.15832 NULL)</text>
+  <text x="148" y="198" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Next-Template JSD</text>
+  <rect x="154" y="189" width="113.1" height="8" rx="2" fill="#d97706"/>
+  <text x="272.1" y="198" class="val" style="font-size:6.1px;fill:#d97706">JSD=0.0207b (perm p=0.0579 borderline)</text>
+  <text x="40" y="254" class="val" style="font-size:6.4px;fill:#1e293b">Narrows Exp551: -m targets next-line w0 qo- specifically, NOT whole-template switching.</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. 2x2 Scribe vs Genre Control on Line-0 f-Share (Exp555)</text>
+  <text x="140" y="328" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Herbal_B (Scribe 3)</text>
+  <rect x="146" y="319" width="125.9" height="7.5" rx="2" fill="#dc2626"/>
+  <text x="276.9" y="328" class="val" style="font-size:6.1px;fill:#dc2626">52.2% f (12f/11p)</text>
+  <text x="140" y="352" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Herbal_B (Scribe 2)</text>
+  <rect x="146" y="343" width="82.0" height="7.5" rx="2" fill="#ea580c"/>
+  <text x="233.0" y="352" class="val" style="font-size:6.1px;fill:#ea580c">34.0% f (36f/70p)</text>
+  <text x="140" y="376" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Herbal_A (Scribe 1)</text>
+  <rect x="146" y="367" width="51.9" height="7.5" rx="2" fill="#94a3b8"/>
+  <text x="202.9" y="376" class="val" style="font-size:6.1px;fill:#94a3b8">21.5% f (65f/237p)</text>
+  <text x="140" y="400" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Balneo (Scribe 2)</text>
+  <rect x="146" y="391" width="39.0" height="7.5" rx="2" fill="#2563eb"/>
+  <text x="190.0" y="400" class="val" style="font-size:6.1px;fill:#2563eb">16.1% f (26f/135p)</text>
+  <text x="140" y="424" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Q20 (Scribe 3)</text>
+  <rect x="146" y="415" width="39.0" height="7.5" rx="2" fill="#059669"/>
+  <text x="190.0" y="424" class="val" style="font-size:6.1px;fill:#059669">16.1% f (76f/395p)</text>
+  <text x="40" y="458" class="val" style="font-size:6.3px;fill:#059669">Same S2 OR=2.67 (p=0.001) | Same S3 OR=5.67 (p=0.00013) -&gt; 100% GENRE!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 4-Layer Within-Folio Paragraph Retrieval (Exp556)</text>
+  <text x="482" y="122" class="val" style="font-size:7.0px;fill:#0f172a">Body 3-Layer (R+M+Affix)</text>
+  <rect x="482" y="129" width="138.4" height="9" rx="2" fill="#059669"/>
+  <text x="626.4" y="137" class="val" style="font-size:6.3px;fill:#059669">33.55% (O 32.7% / E 34.5%)</text>
+  <text x="482" y="164" class="val" style="font-size:7.0px;fill:#0f172a">Outer Affixes ONLY (#1!)</text>
+  <rect x="482" y="171" width="134.8" height="9" rx="2" fill="#2563eb"/>
+  <text x="622.8" y="179" class="val" style="font-size:6.3px;fill:#2563eb">32.69% (O 32.7% / E 32.7%)</text>
+  <text x="482" y="206" class="val" style="font-size:7.0px;fill:#0f172a">68 Pure Roots ONLY</text>
+  <rect x="482" y="213" width="121.6" height="9" rx="2" fill="#7c3aed"/>
+  <text x="609.6" y="221" class="val" style="font-size:6.3px;fill:#7c3aed">29.49% (O 29.4% / E 29.6%)</text>
+  <text x="482" y="248" class="val" style="font-size:7.0px;fill:#0f172a">29 Modifiers ONLY</text>
+  <rect x="482" y="255" width="115.5" height="9" rx="2" fill="#d97706"/>
+  <text x="603.5" y="263" class="val" style="font-size:6.3px;fill:#d97706">27.99% (O 26.2% / E 30.0%)</text>
+  <text x="482" y="290" class="val" style="font-size:7.0px;fill:#0f172a">Line-0 Non-p/f ONLY</text>
+  <rect x="482" y="297" width="84.6" height="9" rx="2" fill="#64748b"/>
+  <text x="572.6" y="305" class="val" style="font-size:6.3px;fill:#64748b">20.51% (O 20.2% / E 20.9%)</text>
+  <line x1="482" y1="336" x2="880" y2="336" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="362" class="val" style="font-size:7.1px;fill:#0f172a">Key Discovery (Chance = 19.87%):</text>
+  <text x="482" y="388" class="axis" style="font-size:6.6px;fill:#2563eb">• Outer Affixes ALONE (32.69%, p=8.6e-17) beat 68 pure roots (29.49%)</text>
+  <text x="482" y="406" class="axis" style="font-size:6.6px;fill:#2563eb">  and 29 modifiers (27.99%) inside the SAME folio!</text>
+  <text x="482" y="430" class="axis" style="font-size:6.6px;fill:#059669">• Combining Body 3 Layers reaches 33.55% (Odd 32.7% / Even 34.6%).</text>
+  <text x="482" y="448" class="axis" style="font-size:6.6px;fill:#1e293b">• Same-folio paragraphs differ strongly in grammatical/affix register!</text>
+  <text x="28" y="498" class="note">v15.51.0 (Exp554-556): -m template switch NULL (p=0.058); Herbal-B f-header is 100% genre across S2 &amp; S3 (p=0.00013); Outer Affixes #1 (32.7%, p=8.6e-17); 0 plaintext.</text>
+</svg>
