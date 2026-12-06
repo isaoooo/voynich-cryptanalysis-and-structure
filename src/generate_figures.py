@@ -17470,6 +17470,81 @@ def build_fig187_exp602_604(r602: dict, r603: dict, r604: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig188_exp605_607(r605: dict, r606: dict, r607: dict) -> str:
+    """Fig. 188 (v15.68.0): 4-Word Constituent Frame (qo- Blocker), Verso 5-Quintile Linear Ramp & Top-15 QAP Specificity Showdown."""
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 188 (v15.68.0): 4-Word Constituent Frame (Exp605), Verso 5-Quintile Linear Ramp (Exp606) & Top-15 QAP Specificity (Exp607)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 188 (v15.68.0) — 4-Word Frame qo- Blocker (Exp605), Verso 5-Quintile Ramp (Exp606) &amp; QAP Specificity (Exp607)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="note">[R+L] blocks right P:qo 8.7x (p=1.5e-7) | Verso -ey rises monotonically Q1-&gt;Q5 (8.9-&gt;18.2%, Q1..Q4 p=1.1e-5) | Fwd Euro (+3.87) &gt; Mirror (+2.92) &gt; Chinese (+2.23)</text>'
+    )
+
+    # Panel A (Top-Left): Exp605 Outer 4-Word Frame Around [R-Head + L-Postpos]
+    lines.append('  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Outer 4-Word Frame: W-1 + [R-Head + L-Postpos] + W+2 (Exp605)</text>')
+    w_m1 = r605["full_currier_b"]["left_outer_W_minus_1"]
+    w_p2 = r605["full_currier_b"]["right_outer_W_plus_2"]
+    a_rows = [
+        ("W-1: S:ol/al", w_m1[0]["pct_rl"] / 20.0, f'{w_m1[0]["pct_rl"]:.1f}% vs {w_m1[0]["pct_bg"]:.1f}% bg (OR={w_m1[0]["fisher_or"]:.2f}, p=0.028)', "#059669"),
+        ("W-1: LINE_START", w_m1[-1]["pct_rl"] / 20.0, f'{w_m1[-1]["pct_rl"]:.1f}% vs {w_m1[-1]["pct_bg"]:.1f}% bg (OR={w_m1[-1]["fisher_or"]:.2f}, p=0.011)', "#d97706"),
+        ("W+2: S:ey", w_p2[0]["pct_rl"] / 20.0, f'{w_p2[0]["pct_rl"]:.1f}% vs {w_p2[0]["pct_bg"]:.1f}% bg (OR={w_p2[0]["fisher_or"]:.2f}, p=0.066)', "#2563eb"),
+        ("W+2: P:qo BLOCK!", 0.12, f'{w_p2[-1]["pct_rl"]:.2f}% vs {w_p2[-1]["pct_bg"]:.2f}% bg (OR={w_p2[-1]["fisher_or"]:.3f}, p=1.5e-7!)', "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 30
+        bw = min(max(rv * 85.0, 6.0), 85.0)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="138" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{col}">{txt}</text>')
+    rep_l = r605["blind_odd_even_replication"]["left_outer_W_minus_1"]
+    lines.append(f'  <text x="40" y="252" class="val" style="font-size:6.0px;fill:#dc2626">Left W-1 Odd-&gt;Even r={rep_l["spearman_r"]:+.3f} (p=0.036) | [R+L] acts as a hard 8.7x right qo- blocker!</text>')
+
+    # Panel B (Bottom-Left): Exp606 5-Quintile Vertical Curve Shape (Verso vs Recto)
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Verso 5-Quintile Curve: Linear Ramp vs Bottom Step (Exp606)</text>')
+    qv = r606["currier_b_q20_balneo_ey"]["verso"]["quintile_means_pct_Q1_to_Q5"]
+    qr = r606["currier_b_q20_balneo_ey"]["recto"]["quintile_means_pct_Q1_to_Q5"]
+    for idx in range(5):
+        yc = 320 + idx * 25
+        bw_v = min(max(qv[idx] / 20.0 * 110.0, 5.0), 110.0)
+        bw_r = min(max(qr[idx] / 20.0 * 110.0, 5.0), 110.0)
+        lines.append(f'  <text x="86" y="{yc + 5}" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">Q{idx + 1} ({"Top" if idx == 0 else ("Bot" if idx == 4 else "Mid")})</text>')
+        lines.append(f'  <rect x="92" y="{yc - 6}" width="{bw_v:.1f}" height="7" rx="1.5" fill="#059669"/>')
+        lines.append(f'  <rect x="92" y="{yc + 2}" width="{bw_r:.1f}" height="6" rx="1.5" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{92 + max(bw_v, bw_r) + 6:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#059669">Verso {qv[idx]:.1f}% | Recto {qr[idx]:.1f}%</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:6.0px;fill:#059669">3/3 Linear Ramp wins AIC (dAIC=+4.3..+12.1) | Q1..Q4 excl. bottom 20%: -ey p=1.1e-5!</text>')
+
+    # Panel C (Right): Exp607 Top-15 QAP Specificity (Forward Euro vs Mirror vs Chinese)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Top-15 QAP Specificity: Fwd Euro vs Mirror vs Chinese (Exp607)</text>')
+    picks = [c for c in r607["comparisons"] if not c["label"].startswith("PosCtrl")]
+    for idx, c in enumerate(picks):
+        yc = 118 + idx * 31
+        zv = c["blind_even_z"]
+        bw = min(max(max(zv, 0.1) / 5.0 * 140.0, 4.0), 140.0)
+        col = "#059669" if c["label"].startswith("Fwd_") else (
+            "#2563eb" if c["label"].startswith("Rev_") else ("#d97706" if c["label"].startswith("NonEuro_") else "#64748b")
+        )
+        lines.append(f'  <text x="482" y="{yc - 2}" class="val" style="font-size:6.0px;fill:{col}">{c["label"]}</text>')
+        lines.append(f'  <rect x="482" y="{yc + 2}" width="{bw:.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{482 + bw + 6:.1f}" y="{yc + 8}" class="axis" style="font-size:5.7px;fill:#334155">Even r={c["blind_even_qap_r"]:+.3f} | z={zv:+.2f} | p={c["blind_even_perm_p"]:.3f}</text>')
+    gm = r607["group_mean_blind_even_z"]
+    lines.append('  <line x1="482" y1="406" x2="880" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="424" class="val" style="font-size:6.2px;fill:#059669">Fwd Euro mean z=+{gm["Forward_European_mean_z"]:.2f} &gt; Mirror +{gm["MirrorReversed_European_mean_z"]:.2f} (3/3!) &gt; Chinese +{gm["NonEuropean_ClassicalChinese_mean_z"]:.2f}</text>')
+    lines.append('  <text x="482" y="442" class="val" style="font-size:6.1px;fill:#2563eb">Bencao NULL (p=0.129) &amp; Shuf-MS408 NULL (p=0.079); Shennong +3.28 (universal hubs).</text>')
+    lines.append('  <text x="482" y="460" class="axis" style="font-size:5.9px;fill:#64748b">Directional preference for Forward European syntax; 0 historical plaintext claimed.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.68.0 (Exp605-607): [R+L] blocks right qo- 8.7x (p=1.5e-7); Verso drift is a full-page linear ramp (Q1..Q4 p=1.1e-5); QAP Fwd Euro (+3.87) &gt; Mirror (+2.92) &gt; Chinese (+2.23); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -18063,6 +18138,9 @@ def generate_figures() -> list[Path]:
     r602 = json.loads((RESULTS_DIR / "exp602_currier_b_top50_symmetric_wholeword_constituent_network.json").read_text(encoding="utf-8"))
     r603 = json.loads((RESULTS_DIR / "exp603_verso_page_drift_bifolium_position_and_scribe_dissection.json").read_text(encoding="utf-8"))
     r604 = json.loads((RESULTS_DIR / "exp604_external_top15_function_word_transition_network_qap_showdown.json").read_text(encoding="utf-8"))
+    r605 = json.loads((RESULTS_DIR / "exp605_currier_b_rl_constituent_4word_frame_anatomy.json").read_text(encoding="utf-8"))
+    r606 = json.loads((RESULTS_DIR / "exp606_verso_page_drift_quintile_curve_linear_ramp_vs_bottom_step.json").read_text(encoding="utf-8"))
+    r607 = json.loads((RESULTS_DIR / "exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -18252,6 +18330,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig185_exp596_598_curA_atlas_verso_trigger_ols_and_6corpora_showdown.svg", build_fig185_exp596_598(r596, r597, r598)),
         (FIGURES_DIR / "fig186_exp599_601_600exp_grand_milestone_sho_seam_audit_and_symmetric_mirror_showdown.svg", build_fig186_exp599_601(r599, r600, r601)),
         (FIGURES_DIR / "fig187_exp602_604_top50_constituents_gregory_rule_and_top15_qap_showdown.svg", build_fig187_exp602_604(r602, r603, r604)),
+        (FIGURES_DIR / "fig188_exp605_607_4word_frame_verso_quintile_ramp_and_qap_specificity.svg", build_fig188_exp605_607(r605, r606, r607)),
     ]
     written = []
     for path, content in outputs:

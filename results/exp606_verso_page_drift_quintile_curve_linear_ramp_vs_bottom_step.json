@@ -1,0 +1,228 @@
+{
+  "experiment": "Exp606: 5-Quintile Vertical Curve Shape of Universal Verso-Only Page Drift (Linear Ramp vs Bottom Step)",
+  "currier_a_qo": {
+    "target": "Currier-A qo- prefix",
+    "recto": {
+      "n_lines": 665,
+      "quintile_means_pct_Q1_to_Q5": [
+        9.56,
+        10.61,
+        7.89,
+        9.76,
+        8.45
+      ],
+      "quintile_counts": [
+        144,
+        124,
+        120,
+        124,
+        153
+      ],
+      "full_page_spearman_r": -0.0722,
+      "full_page_spearman_p": 0.06281,
+      "interior_Q1_to_Q4_excl_bottom20_r": -0.03,
+      "interior_Q1_to_Q4_excl_bottom20_p": 0.4988,
+      "models_r2_and_delta_aic": {
+        "M1_Linear_Ramp": {
+          "r2": 0.0012,
+          "delta_aic_vs_best": 0.0
+        },
+        "M2_Bottom_Step_Q5": {
+          "r2": 0.0011,
+          "delta_aic_vs_best": 0.07
+        },
+        "M3_Top_Step_Q1": {
+          "r2": 0.0002,
+          "delta_aic_vs_best": 0.67
+        },
+        "best_model_by_aic": "M1_Linear_Ramp"
+      }
+    },
+    "verso": {
+      "n_lines": 634,
+      "quintile_means_pct_Q1_to_Q5": [
+        11.96,
+        10.39,
+        10.56,
+        9.3,
+        5.02
+      ],
+      "quintile_counts": [
+        137,
+        115,
+        122,
+        115,
+        145
+      ],
+      "full_page_spearman_r": -0.2057,
+      "full_page_spearman_p": 1.739e-07,
+      "interior_Q1_to_Q4_excl_bottom20_r": -0.0764,
+      "interior_Q1_to_Q4_excl_bottom20_p": 0.09166,
+      "models_r2_and_delta_aic": {
+        "M1_Linear_Ramp": {
+          "r2": 0.0397,
+          "delta_aic_vs_best": 0.0
+        },
+        "M2_Bottom_Step_Q5": {
+          "r2": 0.0332,
+          "delta_aic_vs_best": 4.29
+        },
+        "M3_Top_Step_Q1": {
+          "r2": 0.0114,
+          "delta_aic_vs_best": 18.43
+        },
+        "best_model_by_aic": "M1_Linear_Ramp"
+      }
+    }
+  },
+  "currier_b_q20_balneo_ey": {
+    "target": "Currier-B Q20/Balneo -ey suffix",
+    "recto": {
+      "n_lines": 957,
+      "quintile_means_pct_Q1_to_Q5": [
+        11.41,
+        12.77,
+        11.69,
+        13.0,
+        12.86
+      ],
+      "quintile_counts": [
+        195,
+        188,
+        188,
+        188,
+        198
+      ],
+      "full_page_spearman_r": 0.0093,
+      "full_page_spearman_p": 0.7737,
+      "interior_Q1_to_Q4_excl_bottom20_r": 0.0112,
+      "interior_Q1_to_Q4_excl_bottom20_p": 0.7582,
+      "models_r2_and_delta_aic": {
+        "M1_Linear_Ramp": {
+          "r2": 0.0008,
+          "delta_aic_vs_best": 0.4
+        },
+        "M2_Bottom_Step_Q5": {
+          "r2": 0.0004,
+          "delta_aic_vs_best": 0.81
+        },
+        "M3_Top_Step_Q1": {
+          "r2": 0.0012,
+          "delta_aic_vs_best": 0.0
+        },
+        "best_model_by_aic": "M3_Top_Step_Q1"
+      }
+    },
+    "verso": {
+      "n_lines": 894,
+      "quintile_means_pct_Q1_to_Q5": [
+        8.95,
+        10.66,
+        12.63,
+        13.45,
+        18.2
+      ],
+      "quintile_counts": [
+        181,
+        173,
+        178,
+        173,
+        189
+      ],
+      "full_page_spearman_r": 0.2276,
+      "full_page_spearman_p": 5.689e-12,
+      "interior_Q1_to_Q4_excl_bottom20_r": 0.1645,
+      "interior_Q1_to_Q4_excl_bottom20_p": 1.137e-05,
+      "models_r2_and_delta_aic": {
+        "M1_Linear_Ramp": {
+          "r2": 0.0543,
+          "delta_aic_vs_best": 0.0
+        },
+        "M2_Bottom_Step_Q5": {
+          "r2": 0.0414,
+          "delta_aic_vs_best": 12.1
+        },
+        "M3_Top_Step_Q1": {
+          "r2": 0.0207,
+          "delta_aic_vs_best": 31.24
+        },
+        "best_model_by_aic": "M1_Linear_Ramp"
+      }
+    }
+  },
+  "currier_b_q20_balneo_edy": {
+    "target": "Currier-B Q20/Balneo -edy suffix",
+    "recto": {
+      "n_lines": 957,
+      "quintile_means_pct_Q1_to_Q5": [
+        22.24,
+        18.69,
+        19.85,
+        18.31,
+        16.1
+      ],
+      "quintile_counts": [
+        195,
+        188,
+        188,
+        188,
+        198
+      ],
+      "full_page_spearman_r": -0.1315,
+      "full_page_spearman_p": 4.487e-05,
+      "interior_Q1_to_Q4_excl_bottom20_r": -0.0811,
+      "interior_Q1_to_Q4_excl_bottom20_p": 0.02543,
+      "models_r2_and_delta_aic": {
+        "M1_Linear_Ramp": {
+          "r2": 0.0104,
+          "delta_aic_vs_best": 0.0
+        },
+        "M2_Bottom_Step_Q5": {
+          "r2": 0.0067,
+          "delta_aic_vs_best": 3.49
+        },
+        "M3_Top_Step_Q1": {
+          "r2": 0.0079,
+          "delta_aic_vs_best": 2.35
+        },
+        "best_model_by_aic": "M1_Linear_Ramp"
+      }
+    },
+    "verso": {
+      "n_lines": 894,
+      "quintile_means_pct_Q1_to_Q5": [
+        22.85,
+        19.71,
+        17.29,
+        18.34,
+        12.49
+      ],
+      "quintile_counts": [
+        181,
+        173,
+        178,
+        173,
+        189
+      ],
+      "full_page_spearman_r": -0.1772,
+      "full_page_spearman_p": 9.592e-08,
+      "interior_Q1_to_Q4_excl_bottom20_r": -0.092,
+      "interior_Q1_to_Q4_excl_bottom20_p": 0.01454,
+      "models_r2_and_delta_aic": {
+        "M1_Linear_Ramp": {
+          "r2": 0.0383,
+          "delta_aic_vs_best": 0.0
+        },
+        "M2_Bottom_Step_Q5": {
+          "r2": 0.0297,
+          "delta_aic_vs_best": 7.95
+        },
+        "M3_Top_Step_Q1": {
+          "r2": 0.0207,
+          "delta_aic_vs_best": 16.25
+        },
+        "best_model_by_aic": "M1_Linear_Ramp"
+      }
+    }
+  }
+}

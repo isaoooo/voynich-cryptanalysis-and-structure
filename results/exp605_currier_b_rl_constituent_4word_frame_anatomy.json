@@ -1,0 +1,187 @@
+{
+  "experiment": "Exp605: Outer 4-Word Constituent Frame Anatomy Around Currier-B R-Head -> L-Postpos Bigrams",
+  "full_currier_b": {
+    "n_rl": 136,
+    "mean_pos_rl": 0.5136,
+    "mean_pos_bg": 0.4999,
+    "pos_mwu_p": 0.6226,
+    "left_outer_W_minus_1": [
+      {
+        "cat": "S:ol/al",
+        "n_rl": 21,
+        "pct_rl": 15.44,
+        "pct_bg": 9.6,
+        "fisher_or": 1.719,
+        "log2_or": 0.708,
+        "fisher_p": 0.02797
+      },
+      {
+        "cat": "S:ey",
+        "n_rl": 18,
+        "pct_rl": 13.24,
+        "pct_bg": 8.66,
+        "fisher_or": 1.609,
+        "log2_or": 0.641,
+        "fisher_p": 0.06593
+      },
+      {
+        "cat": "OTHER",
+        "n_rl": 18,
+        "pct_rl": 13.24,
+        "pct_bg": 9.06,
+        "fisher_or": 1.53,
+        "log2_or": 0.575,
+        "fisher_p": 0.0986
+      },
+      {
+        "cat": "S:or/ar",
+        "n_rl": 18,
+        "pct_rl": 13.24,
+        "pct_bg": 9.38,
+        "fisher_or": 1.474,
+        "log2_or": 0.526,
+        "fisher_p": 0.1382
+      },
+      {
+        "cat": "S:y",
+        "n_rl": 17,
+        "pct_rl": 12.5,
+        "pct_bg": 11.1,
+        "fisher_or": 1.145,
+        "log2_or": 0.203,
+        "fisher_p": 0.5836
+      },
+      {
+        "cat": "P:qo",
+        "n_rl": 17,
+        "pct_rl": 12.5,
+        "pct_bg": 16.48,
+        "fisher_or": 0.724,
+        "log2_or": -0.368,
+        "fisher_p": 0.2459
+      },
+      {
+        "cat": "S:in",
+        "n_rl": 11,
+        "pct_rl": 8.09,
+        "pct_bg": 11.88,
+        "fisher_or": 0.653,
+        "log2_or": -0.501,
+        "fisher_p": 0.229
+      },
+      {
+        "cat": "S:edy",
+        "n_rl": 9,
+        "pct_rl": 6.62,
+        "pct_bg": 11.93,
+        "fisher_or": 0.523,
+        "log2_or": -0.783,
+        "fisher_p": 0.06167
+      },
+      {
+        "cat": "LINE_START",
+        "n_rl": 7,
+        "pct_rl": 5.15,
+        "pct_bg": 11.9,
+        "fisher_or": 0.402,
+        "log2_or": -1.121,
+        "fisher_p": 0.01115
+      }
+    ],
+    "right_outer_W_plus_2": [
+      {
+        "cat": "S:ey",
+        "n_rl": 16,
+        "pct_rl": 11.76,
+        "pct_bg": 7.32,
+        "fisher_or": 1.689,
+        "log2_or": 0.718,
+        "fisher_p": 0.06641
+      },
+      {
+        "cat": "S:ol/al",
+        "n_rl": 18,
+        "pct_rl": 13.24,
+        "pct_bg": 9.21,
+        "fisher_or": 1.503,
+        "log2_or": 0.552,
+        "fisher_p": 0.1345
+      },
+      {
+        "cat": "S:y",
+        "n_rl": 24,
+        "pct_rl": 17.65,
+        "pct_bg": 13.18,
+        "fisher_or": 1.411,
+        "log2_or": 0.44,
+        "fisher_p": 0.1274
+      },
+      {
+        "cat": "OTHER",
+        "n_rl": 19,
+        "pct_rl": 13.97,
+        "pct_bg": 10.61,
+        "fisher_or": 1.368,
+        "log2_or": 0.423,
+        "fisher_p": 0.208
+      },
+      {
+        "cat": "S:in",
+        "n_rl": 20,
+        "pct_rl": 14.71,
+        "pct_bg": 11.17,
+        "fisher_or": 1.371,
+        "log2_or": 0.421,
+        "fisher_p": 0.2173
+      },
+      {
+        "cat": "S:or/ar",
+        "n_rl": 13,
+        "pct_rl": 9.56,
+        "pct_bg": 8.7,
+        "fisher_or": 1.109,
+        "log2_or": 0.18,
+        "fisher_p": 0.6487
+      },
+      {
+        "cat": "LINE_END",
+        "n_rl": 12,
+        "pct_rl": 8.82,
+        "pct_bg": 11.88,
+        "fisher_or": 0.718,
+        "log2_or": -0.381,
+        "fisher_p": 0.3502
+      },
+      {
+        "cat": "S:edy",
+        "n_rl": 11,
+        "pct_rl": 8.09,
+        "pct_bg": 11.54,
+        "fisher_or": 0.674,
+        "log2_or": -0.46,
+        "fisher_p": 0.2791
+      },
+      {
+        "cat": "P:qo",
+        "n_rl": 3,
+        "pct_rl": 2.21,
+        "pct_bg": 16.39,
+        "fisher_or": 0.115,
+        "log2_or": -2.681,
+        "fisher_p": 1.512e-07
+      }
+    ]
+  },
+  "blind_odd_even_replication": {
+    "left_outer_W_minus_1": {
+      "n_cats": 9,
+      "spearman_r": 0.7,
+      "spearman_p": 0.03577
+    },
+    "right_outer_W_plus_2": {
+      "n_cats": 9,
+      "spearman_r": 0.4333,
+      "spearman_p": 0.244
+    }
+  }
+}

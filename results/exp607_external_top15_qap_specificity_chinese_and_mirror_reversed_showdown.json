@@ -1,0 +1,320 @@
+{
+  "experiment": "Exp607 (External Decipherment Confrontation): Language-Typology Specificity of Top-15 Function-Word QAP (Forward Euro vs Mirror-Reversed vs Classical Chinese)",
+  "group_mean_blind_even_z": {
+    "Forward_European_mean_z": 3.87,
+    "MirrorReversed_European_mean_z": 2.92,
+    "NonEuropean_ClassicalChinese_mean_z": 2.23
+  },
+  "comparisons": [
+    {
+      "label": "PosCtrl_Encrypted_Macer_vs_Macer",
+      "src_odd_even_self_r": 0.6718,
+      "tgt_odd_even_self_r": 0.5765,
+      "odd_fit_qap_r": 0.518,
+      "blind_even_qap_r": 0.1264,
+      "blind_even_z": 1.71,
+      "blind_even_perm_p": 0.0509,
+      "top5_aligned_pairs": [
+        [
+          "vino",
+          "et"
+        ],
+        [
+          "ejus",
+          "illius"
+        ],
+        [
+          "sic",
+          "si"
+        ],
+        [
+          "dicitur",
+          "est"
+        ],
+        [
+          "si",
+          "dicunt"
+        ]
+      ]
+    },
+    {
+      "label": "Fwd_Latin_Macer",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.6561,
+      "odd_fit_qap_r": 0.4361,
+      "blind_even_qap_r": 0.257,
+      "blind_even_z": 3.53,
+      "blind_even_perm_p": 0.001,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "sic"
+        ],
+        [
+          "ol",
+          "et"
+        ],
+        [
+          "shedy",
+          "dicunt"
+        ],
+        [
+          "aiin",
+          "vino"
+        ],
+        [
+          "qokeedy",
+          "non"
+        ]
+      ]
+    },
+    {
+      "label": "Rev_Latin_Macer_Mirror",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.6561,
+      "odd_fit_qap_r": 0.4409,
+      "blind_even_qap_r": 0.1999,
+      "blind_even_z": 2.59,
+      "blind_even_perm_p": 0.007,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "in"
+        ],
+        [
+          "ol",
+          "sic"
+        ],
+        [
+          "shedy",
+          "et"
+        ],
+        [
+          "aiin",
+          "vino"
+        ],
+        [
+          "qokeedy",
+          "dicitur"
+        ]
+      ]
+    },
+    {
+      "label": "Fwd_Old_Italian",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.9267,
+      "odd_fit_qap_r": 0.4623,
+      "blind_even_qap_r": 0.2783,
+      "blind_even_z": 3.75,
+      "blind_even_perm_p": 0.001,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "in"
+        ],
+        [
+          "ol",
+          "e"
+        ],
+        [
+          "shedy",
+          "si"
+        ],
+        [
+          "aiin",
+          "mi"
+        ],
+        [
+          "qokeedy",
+          "che"
+        ]
+      ]
+    },
+    {
+      "label": "Rev_Old_Italian_Mirror",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.9267,
+      "odd_fit_qap_r": 0.4478,
+      "blind_even_qap_r": 0.2271,
+      "blind_even_z": 3.17,
+      "blind_even_perm_p": 0.001,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "con"
+        ],
+        [
+          "ol",
+          "la"
+        ],
+        [
+          "shedy",
+          "in"
+        ],
+        [
+          "aiin",
+          "ch"
+        ],
+        [
+          "qokeedy",
+          "di"
+        ]
+      ]
+    },
+    {
+      "label": "Fwd_Latin_Celsus",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.8113,
+      "odd_fit_qap_r": 0.4709,
+      "blind_even_qap_r": 0.3217,
+      "blind_even_z": 4.32,
+      "blind_even_perm_p": 0.001,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "sunt"
+        ],
+        [
+          "ol",
+          "vel"
+        ],
+        [
+          "shedy",
+          "ex"
+        ],
+        [
+          "aiin",
+          "id"
+        ],
+        [
+          "qokeedy",
+          "et"
+        ]
+      ]
+    },
+    {
+      "label": "Rev_Latin_Celsus_Mirror",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.8113,
+      "odd_fit_qap_r": 0.4533,
+      "blind_even_qap_r": 0.2163,
+      "blind_even_z": 3.0,
+      "blind_even_perm_p": 0.002,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "est"
+        ],
+        [
+          "ol",
+          "ut"
+        ],
+        [
+          "shedy",
+          "quod"
+        ],
+        [
+          "aiin",
+          "quae"
+        ],
+        [
+          "qokeedy",
+          "non"
+        ]
+      ]
+    },
+    {
+      "label": "NonEuro_Classical_Chinese_Bencao",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.6431,
+      "odd_fit_qap_r": 0.4226,
+      "blind_even_qap_r": 0.0867,
+      "blind_even_z": 1.18,
+      "blind_even_perm_p": 0.1289,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "风"
+        ],
+        [
+          "ol",
+          "不"
+        ],
+        [
+          "shedy",
+          "也"
+        ],
+        [
+          "aiin",
+          "一"
+        ],
+        [
+          "qokeedy",
+          "有"
+        ]
+      ]
+    },
+    {
+      "label": "NonEuro_Classical_Chinese_Shennong",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.8288,
+      "odd_fit_qap_r": 0.4363,
+      "blind_even_qap_r": 0.2476,
+      "blind_even_z": 3.28,
+      "blind_even_perm_p": 0.002,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "石"
+        ],
+        [
+          "ol",
+          "不"
+        ],
+        [
+          "shedy",
+          "云"
+        ],
+        [
+          "aiin",
+          "目"
+        ],
+        [
+          "qokeedy",
+          "上"
+        ]
+      ]
+    },
+    {
+      "label": "NegCtrl_Shuffled_MS408_vs_Macer",
+      "src_odd_even_self_r": 0.1382,
+      "tgt_odd_even_self_r": 0.6561,
+      "odd_fit_qap_r": 0.4154,
+      "blind_even_qap_r": 0.1026,
+      "blind_even_z": 1.4,
+      "blind_even_perm_p": 0.0789,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "cum"
+        ],
+        [
+          "ol",
+          "sic"
+        ],
+        [
+          "shedy",
+          "non"
+        ],
+        [
+          "aiin",
+          "illius"
+        ],
+        [
+          "qokeedy",
+          "si"
+        ]
+      ]
+    }
+  ]
+}

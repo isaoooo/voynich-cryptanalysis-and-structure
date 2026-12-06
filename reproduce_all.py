@@ -620,6 +620,9 @@ from exp601_external_postpositional_mirror_latin_italian_and_symmetric_word_jsd_
 from exp602_currier_b_top50_symmetric_wholeword_constituent_network import run_exp602
 from exp603_verso_page_drift_bifolium_position_and_scribe_dissection import run_exp603
 from exp604_external_top15_function_word_transition_network_qap_showdown import run_exp604
+from exp605_currier_b_rl_constituent_4word_frame_anatomy import run_exp605
+from exp606_verso_page_drift_quintile_curve_linear_ramp_vs_bottom_step import run_exp606
+from exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown import run_exp607
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -629,7 +632,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.67.0 — 604 Experiments, 187 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.68.0 — 607 Experiments, 188 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1251,6 +1254,9 @@ def main():
     r602 = run_exp602()
     r603 = run_exp603()
     r604 = run_exp604()
+    r605 = run_exp605()
+    r606 = run_exp606()
+    r607 = run_exp607()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2060,6 +2066,9 @@ def main():
             "exp602_right_to_left_constituent_or": r602["constituent_coupling_R_to_L"]["fisher_or"],
             "exp603_scribe3_q20_ey_paired_p": r603["per_scribe_paired_leaves"]["Scribe3_Q20_ey"]["paired_p"],
             "exp604_ms408_vs_macer_top15_z": r604["comparisons"][3]["blind_even_z"],
+            "exp605_rl_right_qo_blocker_or": r605["full_currier_b"]["right_outer_W_plus_2"][-1]["fisher_or"],
+            "exp606_verso_ey_interior_q1q4_p": r606["currier_b_q20_balneo_ey"]["verso"]["interior_Q1_to_Q4_excl_bottom20_p"],
+            "exp607_fwd_euro_mean_z": r607["group_mean_blind_even_z"]["Forward_European_mean_z"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

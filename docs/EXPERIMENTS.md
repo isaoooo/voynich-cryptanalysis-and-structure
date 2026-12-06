@@ -2787,3 +2787,26 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
      - **MS 408 Currier-B Top-15** aligns significantly above both shuffled controls with **11c Latin *Macer* (`#1: r = +0.3430, z = +4.61, p = 0.001`)**, ***Old Italian* (`+0.2984, z = +3.97, p = 0.001`)**, and ***Celsus* (`+0.2676, z = +3.78, p = 0.001`)** (*Apicius* NULL `z = +1.28, p = 0.107`), demonstrating shared European closed-class syntax topology without unique single-language lexical identification (`0` historical plaintext words claimed).
 
 ![Figure 187 — Top-50 Constituent Network, Gregory's Rule Hair/Flesh Falsification & Top-15 Function-Word QAP Showdown](../figures/fig187_exp602_604_top50_constituents_gregory_rule_and_top15_qap_showdown.svg)
+
+
+---
+
+## 185. 4-Word Constituent Frame (`qo-` Blocker), Verso 5-Quintile Linear Ramp & Top-15 QAP Specificity Showdown (`exp605`–`exp607`, `Fig. 188`, `v15.68.0`)
+
+1. **Outer 4-Word Constituent Frame Around Currier-B `R-Head -> L-Postpos` Bigrams (`exp605`)**:
+   - Around all `n = 136` `[R-Head + L-Postpos]` constituent bigrams (`s/or/ol/chol + ain/aiin/al/...`, neutral mid-line position `0.514 vs 0.500, p = 0.623`):
+     - **Left Outer Slot (`W_{-1}`)**: Replicates blind Odd→Even at **`Spearman r = +0.7000 (p = 0.0358)`**, enriched in `S:ol/al` (`15.4% vs 9.6%, OR = 1.72, p = 0.028`) and avoiding `LINE_START` (`5.2% vs 11.9%, OR = 0.402, p = 0.011`).
+     - **Right Outer Slot (`W_{+2}`)**: Imposes a **hard `8.7x` block on `P:qo` (`2.21% vs 16.39% bg, Fisher OR = 0.115, p = 1.51e-7`)**, proving `[R + L]` phrases terminate or block `qo-` clauses immediately to their right.
+2. **5-Quintile Vertical Curve Shape of Universal Verso-Only Page Drift (`exp606`)**:
+   - Binning body lines into 5 equal vertical quintiles (`Q1 Top .. Q5 Bottom`) yields a **3/3 unanimous AIC victory for `M1_Linear_Ramp`** over `M2_Bottom_Step_Q5` and `M3_Top_Step_Q1`:
+     - **Currier-B Q20/Balneo Verso `-ey` (`n = 894`)**: monotonic staircase **`8.95% -> 10.66% -> 12.63% -> 13.45% -> 18.20%`** (`r = +0.2276, p = 5.69e-12`; `ΔAIC = +12.10` vs `Bottom_Step`; Recto flat `p = 0.774`). Crucially, **strictly interior `Q1..Q4` (100% excluding bottom 20%) STILL rises strongly (`r = +0.1645, p = 1.14e-5`)**!
+     - **Currier-B Verso `-edy`**: monotonic drop **`22.85% -> 19.71% -> 17.29% -> 18.34% -> 12.49%`** (`p = 9.59e-8`, `ΔAIC = +7.95`, interior `Q1..Q4` `p = 0.0145`).
+     - **Currier-A Verso `qo-`**: monotonic drop **`11.96% -> 10.39% -> 10.56% -> 9.30% -> 5.02%`** (`p = 1.74e-7`, `ΔAIC = +4.29`, Recto NS `p = 0.063`).
+   - Falsifies bottom-of-page crowding and confirms a continuous full-page Verso pacing ramp across all 3/3 scribes.
+3. **External Decipherment Confrontation (`exp607` — Language-Typology Specificity of Top-15 Function-Word QAP)**:
+   - Confronting MS 408 Currier-B Top-15 against Forward European, Mirror-Reversed European, and Non-European Classical Chinese under `Exp604`'s exact hardened `15x15` QAP:
+     - **`Forward_European_mean_z = +3.87`** (`Celsus +4.32`, `Old Italian +3.75`, `Macer +3.53`) — **3/3 beat their own Mirror-Reversed counterparts (`mean z = +2.92`, `-0.95 SD` drop on every corpus)**!
+     - **`NonEuropean_ClassicalChinese_mean_z = +2.23`** (*Bencao* NULL `z = +1.18, p = 0.129`; *Shennong* `+3.28, p = 0.002`), while `NegCtrl_Shuffled_MS408_vs_Macer` stays NULL (`z = +1.40, p = 0.079`).
+   - Confirms both a genuine **Forward-European directional preference (`+0.95 SD` over Mirror, `+1.64 SD` over Chinese)** and a universal natural-language hub baseline (`0` historical plaintext words claimed).
+
+![Figure 188 — 4-Word Constituent Frame (qo- Blocker), Verso 5-Quintile Linear Ramp & Top-15 QAP Specificity](../figures/fig188_exp605_607_4word_frame_verso_quintile_ramp_and_qap_specificity.svg)

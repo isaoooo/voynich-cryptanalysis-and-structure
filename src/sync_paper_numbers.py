@@ -482,6 +482,9 @@ def sync_paper_numbers() -> Path:
     r602 = load("exp602_currier_b_top50_symmetric_wholeword_constituent_network.json")
     r603 = load("exp603_verso_page_drift_bifolium_position_and_scribe_dissection.json")
     r604 = load("exp604_external_top15_function_word_transition_network_qap_showdown.json")
+    r605 = load("exp605_currier_b_rl_constituent_4word_frame_anatomy.json")
+    r606 = load("exp606_verso_page_drift_quintile_curve_linear_ramp_vs_bottom_step.json")
+    r607 = load("exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1131,6 +1134,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixZeroTwoRLOr}}{{{r602['constituent_coupling_R_to_L']['fisher_or']:.2f}}}",
         f"\\newcommand{{\\ExpSixZeroThreeScribeThreeP}}{{{r603['per_scribe_paired_leaves']['Scribe3_Q20_ey']['paired_p']:.4f}}}",
         f"\\newcommand{{\\ExpSixZeroFourMacerZ}}{{{r604['comparisons'][3]['blind_even_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSixZeroFiveQoOr}}{{{r605['full_currier_b']['right_outer_W_plus_2'][-1]['fisher_or']:.3f}}}",
+        f"\\newcommand{{\\ExpSixZeroSixEyIntR}}{{{r606['currier_b_q20_balneo_ey']['verso']['interior_Q1_to_Q4_excl_bottom20_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixZeroSevenFwdEuroZ}}{{{r607['group_mean_blind_even_z']['Forward_European_mean_z']:+.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

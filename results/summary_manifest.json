@@ -1,5 +1,5 @@
 {
-  "version": "15.67.0",
+  "version": "15.68.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -792,6 +792,9 @@
     "exp601_italian_mirror_flip_asym": 0.0185,
     "exp602_right_to_left_constituent_or": 2.763,
     "exp603_scribe3_q20_ey_paired_p": 0.01221,
-    "exp604_ms408_vs_macer_top15_z": 4.61
+    "exp604_ms408_vs_macer_top15_z": 4.61,
+    "exp605_rl_right_qo_blocker_or": 0.115,
+    "exp606_verso_ey_interior_q1q4_p": 1.137e-05,
+    "exp607_fwd_euro_mean_z": 3.87
   }
 }

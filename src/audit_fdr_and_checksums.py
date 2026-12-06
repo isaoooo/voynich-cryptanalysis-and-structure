@@ -553,6 +553,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r602 = load("exp602_currier_b_top50_symmetric_wholeword_constituent_network.json")
     r603 = load("exp603_verso_page_drift_bifolium_position_and_scribe_dissection.json")
     r604 = load("exp604_external_top15_function_word_transition_network_qap_showdown.json")
+    r605 = load("exp605_currier_b_rl_constituent_4word_frame_anatomy.json")
+    r606 = load("exp606_verso_page_drift_quintile_curve_linear_ramp_vs_bottom_step.json")
+    r607 = load("exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1583,6 +1586,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp604_posctrl_encrypted_celsus_top15_qap_perm", "positive_claim", float(r604["comparisons"][0]["blind_even_perm_p"])),
         ("exp604_ms408_vs_latin_macer_top15_qap_perm", "positive_claim", float(r604["comparisons"][3]["blind_even_perm_p"])),
         ("exp604_negctrl2_shuffled_ms408_vs_celsus_null_check", "null_result", float(r604["comparisons"][6]["blind_even_perm_p"])),
+        ("exp605_rl_constituent_right_outer_qo_blocker_fisher", "positive_claim", float(r605["full_currier_b"]["right_outer_W_plus_2"][-1]["fisher_p"])),
+        ("exp605_rl_constituent_left_outer_odd_even_spearman", "positive_claim", float(r605["blind_odd_even_replication"]["left_outer_W_minus_1"]["spearman_p"])),
+        ("exp606_verso_ey_interior_Q1_to_Q4_excl_bottom20_spearman", "positive_claim", float(r606["currier_b_q20_balneo_ey"]["verso"]["interior_Q1_to_Q4_excl_bottom20_p"])),
+        ("exp606_verso_qo_full_page_spearman", "positive_claim", float(r606["currier_a_qo"]["verso"]["full_page_spearman_p"])),
+        ("exp606_recto_ey_full_page_null_check", "null_result", float(r606["currier_b_q20_balneo_ey"]["recto"]["full_page_spearman_p"])),
+        ("exp607_fwd_latin_celsus_top15_qap_perm", "positive_claim", float(r607["comparisons"][5]["blind_even_perm_p"])),
+        ("exp607_chinese_bencao_top15_qap_null_check", "null_result", float(r607["comparisons"][7]["blind_even_perm_p"])),
+        ("exp607_negctrl_shuffled_ms408_vs_macer_null_check", "null_result", float(r607["comparisons"][9]["blind_even_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

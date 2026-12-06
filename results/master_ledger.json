@@ -1,6 +1,6 @@
 {
-  "version": "15.67.0",
-  "n_experiments_indexed": 604,
+  "version": "15.68.0",
+  "n_experiments_indexed": 607,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Top50_Constituent_Phrases_Internal_3Word_Template_and_Left_Right_Slots",
-      "title_ja": "疑問1：Exp602でCurrier-B上位50語から **4つの右支配ヘッド（`s, or, ol, chol`）→ 8つの左誘発後置小辞（`ain, aiin, al, ...`）** の即時結合（`OR=2.76, p=5.9e-21`）が確定した。では、これら `R->L` 2語句の **さらに左（`W_{-1}`）と右（`W_{+2}`）に何が接続し、1行の中で3〜4語の閉クラス句構造（例：`[V/N] + [or/ol/s] + [aiin/al] + [qo-]`）を形成しているのか**？（W4）",
-      "why_new_ja": "2語構成素（`R->L`）の外側スロットまで拡張することで、MS 408の1行文法を「単語列」ではなく「句構造木（Constituent Tree）」として記述できる段階に入った。"
+      "id": "Q1_Hard_Qo_Blocker_Mechanism_RL_Phrases_vs_LineEnd_m_Unified_Rule",
+      "title_ja": "疑問1：Exp605で `[R-Head + L-Postpos]` 句の直後が **`P:qo` を8.7倍遮断（`2.2% vs 16.4%, p=1.5e-7`）** することが判明した（一方 Exp548/551 では行末 `-m` が改行後の次行頭 `qo-` を2.5倍遮断）。では **`qo-` を遮断する全条件（`[R+L]`・単独 `aiin/al/daiin`・語尾 `-in/-m`）を1つの統一文法規則に統合できるか**？（W4）",
+      "why_new_ja": "行内での `qo-` 遮断（`[R+L]` 8.7倍）と改行跨ぎの `qo-` 遮断（`-m` 2.5倍）が同じ「節終結／名詞句終端」メカニズムなのか別規則なのかを切り分ければ、`qo-` の文法的正体（動詞／接続詞／主題標識）が一段と絞り込まれる。"
     },
     {
-      "id": "Q2_Verso_Universal_LeftPage_Pacing_Law_Quire_Order_and_Bottom_Reset",
-      "title_ja": "疑問2：Exp603で羊皮紙の毛側/肉側説が完全棄却され、3/3独立書記（S1/S2/S3）すべてで「左ページ（Verso）だけ上→下に語彙が変化する」ことが確定した。では、**なぜ3人の異なる書記が全員、右ページ（Recto）では平坦なのに左ページ（Verso）だけ下に向かって変化するのか** — ページの最終行付近（ページめくり直前）の加速なのか、それともページ1行目から最終行まで均等な線形ドリフトなのか？（W4）",
-      "why_new_ja": "物理的材質・挿絵幅・段落数・見開きの4交絡がすべて排除された今、裏面ページ内部の「線形ドリフト vs 下端（ページめくり前）ステップ変化」を曲線形状で切り分ければ、書記の執筆プロセスが直接見える。"
+      "id": "Q2_Verso_FullPage_Linear_Ramp_Why_LeftPage_Only_Text_vs_Codicology",
+      "title_ja": "疑問2：Exp606で3書記共通の裏面専用ドリフトが「ページ下端の詰め込み」ではなく**ページ上端から下端への均等線形ランプ（`Q1..Q4` のみでも `p=1.14e-5`）**と確定した。では、**裏面の1行目（`Q1`）と表面の1行目（`Q1`）を直接比べると最初からズレているのか、それとも `Q1` は表裏一致して `Q2..Q5` で裏面だけ枝分かれしていくのか**？（W4）",
+      "why_new_ja": "表裏の `Q1` 始点が一致して途中から分岐するのか、最初から反転して始まるのか（例：`Verso Q1 -ey = 8.95% < Recto Q1 = 11.41%`）を統計検定すれば、裏面だけの執筆開始条件（見開き左頁の冒頭リセット）が直接見える。"
     },
     {
-      "id": "Q3_External_Top15_QAP_CrossLanguage_Specificity_vs_NonEuropean_Control",
-      "title_ja": "疑問3：【外部勝負手枠】Exp604でMS 408の上位15機能語ネットワークが欧州3コーパス（Macer `z=+4.61`, Old Italian `+3.97`, Celsus `+3.78`）と強く一致した。では、同じ `Exp604` の厳格QAPを **非欧州言語（漢文『本草綱目』『神農本草経』）および反転ミラー・ラテン語（後置詞型）** にも適用したとき、MS 408は本当に「欧州語（順方向）＞漢文・反転言語」という言語類型特異性を持つのか？（W3）",
-      "why_new_ja": "Exp604で欧州3コーパスがいずれも `z=+3.8〜+4.6` を出したため、「任意の自然言語なら何でも `+4` が出るのか、それとも欧州語順方向に特異的なのか」を非欧州語＋反転対照で即座に検証する必要がある。"
+      "id": "Q3_External_Forward_European_Directed_Asymmetry_Delta_QAP_Showdown",
+      "title_ja": "疑問3：【外部勝負手枠】Exp607で欧州順方向（`z=+3.87`）が3/3すべてで反転ミラー（`+2.92`）を上回った一方、反転でも `+2.92` の対称ハブ成分が残った。そこで **遷移行列から対称成分 `(M + M^T)/2` を完全に引き算した「純粋な反対称（有向フロー）行列 `(M - M^T)/2`」だけの QAP** で MS 408 を欧州順方向・反転ミラー・漢文と対決させ、対称ハブ錯覚をゼロにした純粋な有向文法の一致度を検証する。（W3）",
+      "why_new_ja": "反対称行列 `(M - M^T)/2` なら反転ミラーは数学的に必ず符号反転（マイナス）になるため、「自然言語一般の対称ハブ」を100%除去した純粋な語順・有向統語だけで外部言語と勝負できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・閉クラス構成素ネットワーク（Exp602/604）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・`[R+L]` 構成素＆有向 QAP（Exp602/605/607）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -17180,6 +17180,105 @@
           "test_id": "exp604_negctrl2_shuffled_ms408_vs_celsus_null_check",
           "role": "null_result",
           "raw_p": 0.5824,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 605,
+      "exp_id": "Exp605",
+      "script": "src/exp605_currier_b_rl_constituent_4word_frame_anatomy.py",
+      "result_json": "results/exp605_currier_b_rl_constituent_4word_frame_anatomy.json",
+      "figure": "Fig. 188",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/2)",
+      "title": "Exp605: Outer 4-Word Constituent Frame Anatomy Around Currier-B R-Head -> L-Postpos Bigrams",
+      "headline": "Exp605: Outer 4-Word Constituent Frame Anatomy Around Currier-B `R-Head -> L-Postpos` Bigrams (`W_{-1} + [s/or/ol/chol] + [ain/aiin/al/chckhy/chdy/daiin/qokeey/lchedy] + W_{+2}`).",
+      "fdr_tests": [
+        {
+          "test_id": "exp605_rl_constituent_right_outer_qo_blocker_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.512e-07,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp605_rl_constituent_left_outer_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.03577,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 606,
+      "exp_id": "Exp606",
+      "script": "src/exp606_verso_page_drift_quintile_curve_linear_ramp_vs_bottom_step.py",
+      "result_json": "results/exp606_verso_page_drift_quintile_curve_linear_ramp_vs_bottom_step.json",
+      "figure": "Fig. 188",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp606: 5-Quintile Vertical Curve Shape of Universal Verso-Only Page Drift (Linear Ramp vs Bottom Step)",
+      "headline": "Exp606: Exact Vertical Curve Shape of the Universal 3/3-Scribe Verso-Only Page Drift 5-Quintile Profile (`Q1 Top .. Q5 Bottom`), Linear Ramp vs Bottom-Step (Pre-Page-Turn) Model Showdown,",
+      "fdr_tests": [
+        {
+          "test_id": "exp606_verso_ey_interior_Q1_to_Q4_excl_bottom20_spearman",
+          "role": "positive_claim",
+          "raw_p": 1.137e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp606_verso_qo_full_page_spearman",
+          "role": "positive_claim",
+          "raw_p": 1.739e-07,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp606_recto_ey_full_page_null_check",
+          "role": "null_result",
+          "raw_p": 0.7737,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 607,
+      "exp_id": "Exp607",
+      "script": "src/exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown.py",
+      "result_json": "results/exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown.json",
+      "figure": "Fig. 188",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 2 negative/null control(s)",
+      "title": "Exp607 (External Decipherment Confrontation): Language-Typology Specificity of Top-15 Function-Word QAP (Forward Euro vs Mirror-Reversed vs Classical Chinese)",
+      "headline": "Exp607 (External Decipherment Confrontation / 勝負手) Language-Typology Specificity of Exp604's Top-15 Function-Word QAP Alignment",
+      "fdr_tests": [
+        {
+          "test_id": "exp607_fwd_latin_celsus_top15_qap_perm",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp607_chinese_bencao_top15_qap_null_check",
+          "role": "null_result",
+          "raw_p": 0.1289,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp607_negctrl_shuffled_ms408_vs_macer_null_check",
+          "role": "null_result",
+          "raw_p": 0.0789,
           "survives_fdr_005": false
         }
       ]

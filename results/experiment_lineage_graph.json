@@ -1,18 +1,18 @@
 {
-  "version": "15.67.0",
+  "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 604,
-  "n_edges": 872,
+  "n_nodes": 607,
+  "n_edges": 875,
   "status_counts": {
     "refuted": 40,
-    "supported": 475,
+    "supported": 478,
     "null": 71,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 718,
+    "derived_from": 720,
     "refutes": 15,
-    "synthesizes": 113,
+    "synthesizes": 114,
     "narrows": 26
   },
   "theme_labels_ja": {
@@ -20217,7 +20217,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp605",
+          "exp_num": 605,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp603",
@@ -20241,7 +20247,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp606",
+          "exp_num": 606,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp604",
@@ -20266,6 +20278,81 @@
         {
           "exp_id": "Exp601",
           "exp_num": 601,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp607",
+          "exp_num": 607,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp605",
+      "exp_num": 605,
+      "title": "Exp605: Outer 4-Word Constituent Frame Anatomy Around Currier-B R-Head -> L-Postpos Bigrams",
+      "headline": "Exp605: Outer 4-Word Constituent Frame Anatomy Around Currier-B `R-Head -> L-Postpos` Bigrams (`W_{-1} + [s/or/ol/chol] + [ain/aiin/al/chckhy/chdy/daiin/qokeey/lchedy] + W_{+2}`).",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/2)",
+      "figure": "Fig. 188",
+      "script": "src/exp605_currier_b_rl_constituent_4word_frame_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp602",
+          "exp_num": 602,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp606",
+      "exp_num": 606,
+      "title": "Exp606: 5-Quintile Vertical Curve Shape of Universal Verso-Only Page Drift (Linear Ramp vs Bottom Step)",
+      "headline": "Exp606: Exact Vertical Curve Shape of the Universal 3/3-Scribe Verso-Only Page Drift 5-Quintile Profile (`Q1 Top .. Q5 Bottom`), Linear Ramp vs Bottom-Step (Pre-Page-Turn) Model Showdown,",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 188",
+      "script": "src/exp606_verso_page_drift_quintile_curve_linear_ramp_vs_bottom_step.py",
+      "parents": [
+        {
+          "exp_id": "Exp603",
+          "exp_num": 603,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp607",
+      "exp_num": 607,
+      "title": "Exp607 (External Decipherment Confrontation): Language-Typology Specificity of Top-15 Function-Word QAP (Forward Euro vs Mirror-Reversed vs Classical Chinese)",
+      "headline": "Exp607 (External Decipherment Confrontation / 勝負手) Language-Typology Specificity of Exp604's Top-15 Function-Word QAP Alignment",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 2 negative/null control(s)",
+      "figure": "Fig. 188",
+      "script": "src/exp607_external_top15_qap_specificity_chinese_and_mirror_reversed_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp604",
+          "exp_num": 604,
           "relation": "synthesizes"
         }
       ],
@@ -28119,6 +28206,33 @@
       "target_num": 604,
       "relation": "synthesizes",
       "note": "Exp568A-hardened Top-15 function-word QAP showdown: PosCtrl Encrypted-Celsus PASS (z=+5.90), Shuf-MS408 NULL (-0.17), MS 408 aligns with Macer (#1 z=+4.61), Old Italian (+3.97), Celsus (+3.78)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp602",
+      "target": "Exp605",
+      "source_num": 602,
+      "target_num": 605,
+      "relation": "derived_from",
+      "note": "Outer 4-word frame around [R+L] constituents: W-1 replicates Odd->Even (r=+0.700, p=0.036); W+2 blocks P:qo 8.7x (OR=0.115, p=1.51e-7)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp603",
+      "target": "Exp606",
+      "source_num": 603,
+      "target_num": 606,
+      "relation": "derived_from",
+      "note": "5-quintile curve modeling proves 3/3 AIC victory for full-page Linear Ramp over Bottom-Step (Cur-B -ey Q1..Q5 8.95%->18.20%, interior Q1..Q4 p=1.14e-5)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp604",
+      "target": "Exp607",
+      "source_num": 604,
+      "target_num": 607,
+      "relation": "synthesizes",
+      "note": "Top-15 QAP specificity showdown: Forward European (mean z=+3.87) beats Mirror-Reversed (+2.92, 3/3 drop) and Classical Chinese (+2.23, Bencao NULL p=0.129)",
       "evidence_source": "curated"
     }
   ]

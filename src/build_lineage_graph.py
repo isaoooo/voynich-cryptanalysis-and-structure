@@ -221,6 +221,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (600, 602, "derived_from", "Top-50 symmetric Whole-Word atlas (Odd->Even r=+0.676, p=7.0e-8): 4 R-heads (s,or,ol,chol) lock onto 8 L-postpositives (ain,aiin,al,...) at OR=2.76 (p=5.9e-21, shuf NS)"),
     (597, 603, "derived_from", "Gregory's Rule Hair-vs-Flesh falsification: Verso-only drift holds identically on BOTH Odd & Even leaves and across 3/3 independent Davis scribes (S1/S2/S3)"),
     (601, 604, "synthesizes", "Exp568A-hardened Top-15 function-word QAP showdown: PosCtrl Encrypted-Celsus PASS (z=+5.90), Shuf-MS408 NULL (-0.17), MS 408 aligns with Macer (#1 z=+4.61), Old Italian (+3.97), Celsus (+3.78)"),
+    (602, 605, "derived_from", "Outer 4-word frame around [R+L] constituents: W-1 replicates Odd->Even (r=+0.700, p=0.036); W+2 blocks P:qo 8.7x (OR=0.115, p=1.51e-7)"),
+    (603, 606, "derived_from", "5-quintile curve modeling proves 3/3 AIC victory for full-page Linear Ramp over Bottom-Step (Cur-B -ey Q1..Q5 8.95%->18.20%, interior Q1..Q4 p=1.14e-5)"),
+    (604, 607, "synthesizes", "Top-15 QAP specificity showdown: Forward European (mean z=+3.87) beats Mirror-Reversed (+2.92, 3/3 drop) and Classical Chinese (+2.23, Bencao NULL p=0.129)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
