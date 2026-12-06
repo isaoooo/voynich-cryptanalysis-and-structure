@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 706,
-  "n_edges": 1031,
+  "n_nodes": 709,
+  "n_edges": 1036,
   "status_counts": {
     "refuted": 40,
-    "supported": 573,
+    "supported": 576,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 838,
+    "derived_from": 840,
     "refutes": 15,
-    "synthesizes": 145,
+    "synthesizes": 148,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -23648,6 +23648,11 @@
           "exp_id": "Exp703",
           "exp_num": 703,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp709",
+          "exp_num": 709,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -23760,7 +23765,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp709",
+          "exp_num": 709,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp705",
@@ -23783,7 +23794,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp708",
+          "exp_num": 708,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp706",
@@ -23803,6 +23820,97 @@
         {
           "exp_id": "Exp703",
           "exp_num": 703,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp707",
+          "exp_num": 707,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp709",
+          "exp_num": 709,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp707",
+      "exp_num": 707,
+      "title": "Exp707_MS408_Stem_Order_Edge_vs_Interior_Decomposition",
+      "headline": "Exp707 (Solid 1): Where Does MS 408's Remaining +0.160 Bits of Stem Order Live Line Edges (<BOS>/<EOS>) or Strictly Line-Interior Stem Pairs (w_1..w_{L-2})?",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 222",
+      "script": "src/exp707_ms408_stem_order_edge_vs_interior_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp706",
+          "exp_num": 706,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp708",
+      "exp_num": 708,
+      "title": "Exp708_Currier_AB_Seam_Shifts_on_Shared_Stems",
+      "headline": "Exp708 (Solid 2): Do Currier A vs. B Seam Shifts Persist on IDENTICAL Shared Stems? ===================================================================================",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 222",
+      "script": "src/exp708_currier_ab_seam_shifts_on_shared_stems.py",
+      "parents": [
+        {
+          "exp_id": "Exp705",
+          "exp_num": 705,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp709",
+      "exp_num": 709,
+      "title": "Exp709_12System_Offline_Showdown_on_Stem_vs_Affix_Order_Plane",
+      "headline": "Exp709 (Core Decipherment/Origin Bet) 12-System Offline Showdown on the Newly Discovered (Affix > Stem) Order-Bit & Asymmetry Plane",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 222",
+      "script": "src/exp709_12system_offline_showdown_on_stem_vs_affix_order_plane.py",
+      "parents": [
+        {
+          "exp_id": "Exp700",
+          "exp_num": 700,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp704",
+          "exp_num": 704,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp706",
+          "exp_num": 706,
           "relation": "synthesizes"
         }
       ],
@@ -33063,6 +33171,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp700",
+      "target": "Exp709",
+      "source_num": 700,
+      "target_num": 709,
+      "relation": "synthesizes",
+      "note": "Cited in Exp709 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp701",
       "target": "Exp705",
       "source_num": 701,
@@ -33087,6 +33204,42 @@
       "target_num": 706,
       "relation": "synthesizes",
       "note": "Blind Odd->Even stem-vs-affix order-bit decomposition: MS408 is the sole corpus where Affix order (+0.246b) beats Stem order (+0.160b, StemShare 39.4% vs natural languages 75.5-98.8% & Encrypted Latin +0.661b), while beating pure unordered bag (+0.038b)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp704",
+      "target": "Exp709",
+      "source_num": 704,
+      "target_num": 709,
+      "relation": "synthesizes",
+      "note": "Cited in Exp709 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp705",
+      "target": "Exp708",
+      "source_num": 705,
+      "target_num": 708,
+      "relation": "derived_from",
+      "note": "Shared-stem Currier A/B seam shift control: 104 shared stems reproduce full ΔPMI (B-A) at r=+0.8987 (p=4.0e-45, 87.0% same direction)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp706",
+      "target": "Exp707",
+      "source_num": 706,
+      "target_num": 707,
+      "relation": "derived_from",
+      "note": "Edge vs strictly interior stem order: removing w_0/w_{L-1} collapses MS408 interior stem order to -0.035b (0% vs Euro4 +0.62..+0.95b), while interior Affix order survives (+0.100b, CurB +0.167b)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp706",
+      "target": "Exp709",
+      "source_num": 706,
+      "target_num": 709,
+      "relation": "synthesizes",
+      "note": "12-system offline showdown on 4D (StemOrder, AffixOrder, StemShare, Antisym) plane: Timm-Schinner (0.379) & Greshko Naibbe (0.775) sit closest on stem-order collapse while all 5 natural languages sit at d4D=2.02-3.56",
       "evidence_source": "curated"
     }
   ]

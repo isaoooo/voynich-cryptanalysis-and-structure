@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 706,
+  "n_experiments_indexed": 709,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Where_Does_MS408_Remaining_0160b_Stem_Order_Live",
-      "title_ja": "疑問1：【堅実1・MS 408 の語幹に残った `+0.160` ビットの語順情報は「行頭・行末だけ」か「行の途中にもある」か？・W1/W2】`Exp706` で MS 408 の語幹語順はラテン語の4〜6分の1（`+0.160b`）だが完全な無作為集合（`+0.038b`）よりは大きいと判明した。行頭・行末を除いた「純粋な行の途中」で測ると語幹語順がゼロへ落ちるかを検証する。（W1/W2）",
-      "why_new_ja": "語幹にわずかに残る順番が「行の端の定型語だけ」なのか「行内部の配列規則」なのかを切り分けられる。"
+      "id": "Q1_Why_CurrierA_Interior_Stem_Order_Is_Negative_AntiRepetition",
+      "title_ja": "疑問1：【堅実1・Currier A の行内語幹語順が負（`-0.275b`）になる原因の特定・W1/W2】`Exp707` で MS 408 の行の途中の語幹語順は全体で `-0.035b`（A方言 `-0.275b`、B方言 `+0.051b`）だった。A方言で負になるのが「同じ語幹の隣接反復回避」によるものか「未知語スパース性」によるものかを切り分ける。（W1/W2）",
+      "why_new_ja": "行内部の語幹配列が「完全ランダム」なのか「反復回避つき配列」なのかを正確に確定できる。"
     },
     {
-      "id": "Q2_Currier_AB_Seam_Shifts_on_Shared_Stems",
-      "title_ja": "疑問2：【堅実2・Currier A と B の継ぎ目ルール差（`r = +0.547`）は共通語幹上でも起きるか？・W1/W4】`Exp705` で特定された `in->qo`（A優勢）や `ly->ch`（B優勢）などの境界差が、語彙の違いではなく「同じ語幹」の前後でも起きているかを確認する。（W1/W4）",
-      "why_new_ja": "A/B の境界差が語彙の偏りなのか、書記法・方言の文法切り替えなのかを確定できる。"
+      "id": "Q2_Edge_Stems_w0_and_wLast_Driving_All_Stem_Order",
+      "title_ja": "疑問2：【堅実2・行頭 `w_0` と行末 `w_{L-1}` だけで全語幹語順（`+0.150b`）が生まれている仕組みの解剖・W1/W2】`Exp707` で行の端を除くと語幹語順がゼロへ落ちた。具体的に行頭専用・行末専用のどの語幹群がこの `+0.150b` を生んでいるかを特定する。（W1/W2）",
+      "why_new_ja": "行の端と行の途中で語幹の役割がどう分かれているかを明確にできる。"
     },
     {
-      "id": "Q3_Real_NonProse_Notations_on_Stem_vs_Affix_Order_Plane",
-      "title_ja": "疑問3：【核心検証・「飾りの語順 > 芯の語順（StemShare 39%）」を生む実在の人間記法は何か？・W1/W3】`Exp706` で自然言語5種はすべて「芯の語順が75〜99%」だったのに対し、MS 408 だけが「飾りの語順（`+0.246b`）> 芯の語順（`+0.160b`）」だった。実在の非散文記法（楽譜ABC記法・化学SMILES・中世の定型処方表・語彙コード表）を同じ基準で直接比較し、MS 408 と同じ座標に入る記法系統を特定する。（W1/W3）",
-      "why_new_ja": "自然言語の文章ではないという証拠の先へ踏み込み、具体的にどの種類の人間記法と同じ情報構造なのかを直接突き止められる。"
+      "id": "Q3_710Exp_Paradox_Test_How_Can_Zero_Interior_Stem_Order_Coexist_With_Topic_LOFO_and_AdjLen",
+      "title_ja": "疑問3：【核心検証・710実験節目 — 「行内の語幹語順ゼロ（`Exp707`）」と「5章トピック分離 `88%`＋改行リセット＋正の語長相関」を同時に生み出す生成原理の検証・W1/W3】`Exp709` で、ラテン語の語幹語順（`+0.66b`）をゼロ近く（`+0.023b`）へ消したのは Naibbe 型の「語境界またぎ再分割・同音多対一化」と Timm-Schinner 型の「自己引用」だけだった。実ラテン語を①同音多対一・再分割暗号化した場合、②自己引用＋改行リセットした場合、③ページ内トピック語彙からの無順サンプリング＋状態遷移接辞で書いた場合の3つを、全8指標（行内語幹語順・接辞語順・改行リセット・語長相関・5章トピックLOFO・Fano）で直接対決させる。（W1/W3）",
+      "why_new_ja": "「なぜ語幹に行内語順がないのに、ページごとのトピックや接辞の強い規則が存在するのか」というヴォイニッチ最大の矛盾に直接切り込める。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706が示した通り、現時点で確定平文語は0語。記法系統の特定と並行して外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709が示した通り、現時点で確定平文語は0語。矛盾を解く生成原理を絞り込みつつ、外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -20336,6 +20336,68 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp706_OrderFree_StemSet_vs_Ordered_Affix_Information_Test",
       "headline": "Exp706 (Core Decipherment/Origin Bet) Order-Free Root Set vs. Ordered Affix Grammar — Blind Bit-Level Decomposition of MS 408 vs.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 707,
+      "exp_id": "Exp707",
+      "script": "src/exp707_ms408_stem_order_edge_vs_interior_decomposition.py",
+      "result_json": "results/exp707_ms408_stem_order_edge_vs_interior_decomposition.json",
+      "figure": "Fig. 222",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp707_MS408_Stem_Order_Edge_vs_Interior_Decomposition",
+      "headline": "Exp707 (Solid 1): Where Does MS 408's Remaining +0.160 Bits of Stem Order Live Line Edges (<BOS>/<EOS>) or Strictly Line-Interior Stem Pairs (w_1..w_{L-2})?",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 708,
+      "exp_id": "Exp708",
+      "script": "src/exp708_currier_ab_seam_shifts_on_shared_stems.py",
+      "result_json": "results/exp708_currier_ab_seam_shifts_on_shared_stems.json",
+      "figure": "Fig. 222",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp708_Currier_AB_Seam_Shifts_on_Shared_Stems",
+      "headline": "Exp708 (Solid 2): Do Currier A vs. B Seam Shifts Persist on IDENTICAL Shared Stems? ===================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp708_shared_stems_A_vs_B_seam_pmi_spearman",
+          "role": "positive_claim",
+          "raw_p": 2.835923242326096e-11,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp708_delta_pmi_full_vs_shared_stems_spearman",
+          "role": "positive_claim",
+          "raw_p": 4.0052548815015166e-45,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 709,
+      "exp_id": "Exp709",
+      "script": "src/exp709_12system_offline_showdown_on_stem_vs_affix_order_plane.py",
+      "result_json": "results/exp709_12system_offline_showdown_on_stem_vs_affix_order_plane.json",
+      "figure": "Fig. 222",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp709_12System_Offline_Showdown_on_Stem_vs_Affix_Order_Plane",
+      "headline": "Exp709 (Core Decipherment/Origin Bet) 12-System Offline Showdown on the Newly Discovered (Affix > Stem) Order-Bit & Asymmetry Plane",
       "fdr_tests": []
     }
   ]

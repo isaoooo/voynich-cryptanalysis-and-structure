@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 222: Edge vs Strictly Interior Stem Order (exp707), Shared-Stem Currier A/B Seam Shift (exp708) &amp; 12-System Offline Showdown on (Affix &gt; Stem) Plane (exp709)">
+  <title>Figure 222: Edge vs Strictly Interior Stem Order (exp707), Shared-Stem Currier A/B Seam Shift (exp708) &amp; 12-System Offline Showdown on (Affix &gt; Stem) Plane (exp709)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 222 — Interior Stem Order (exp707), Shared-Stem A/B Shift (exp708) &amp; 12-System Map (exp709)</text>
+  <text x="28" y="53" class="note">MS 408 interior stem order collapses to -0.035b (vs Latin +0.62..+0.95b); A/B seam shifts hold on 104 shared stems (r=+0.899); Timm-Schinner &amp; Naibbe sit closest on 4D.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp707: Strictly Interior Stem Order (w1..wL-2, No Edges)</text>
+  <text x="124.0" y="116" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Latin Celsus</text>
+  <rect x="132.0" y="107" width="137.3" height="9" rx="2" fill="#2563eb"/>
+  <text x="274.3" y="116" class="val" style="font-size:7.2px">+0.947 b/word</text>
+  <text x="124.0" y="137" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Latin Macer</text>
+  <rect x="132.0" y="128" width="101.7" height="9" rx="2" fill="#2563eb"/>
+  <text x="238.7" y="137" class="val" style="font-size:7.2px">+0.702 b/word</text>
+  <text x="124.0" y="158" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Italian Dante</text>
+  <rect x="132.0" y="149" width="91.5" height="9" rx="2" fill="#0284c7"/>
+  <text x="228.5" y="158" class="val" style="font-size:7.2px">+0.631 b/word</text>
+  <text x="124.0" y="179" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Latin Apicius</text>
+  <rect x="132.0" y="170" width="90.2" height="9" rx="2" fill="#0284c7"/>
+  <text x="227.2" y="179" class="val" style="font-size:7.2px">+0.622 b/word</text>
+  <text x="124.0" y="200" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">MS408 CurB</text>
+  <rect x="132.0" y="191" width="7.4" height="9" rx="2" fill="#dc2626"/>
+  <text x="144.4" y="200" class="val" style="font-size:7.2px">+0.051 b/word</text>
+  <text x="124.0" y="221" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">MS408 All</text>
+  <rect x="132.0" y="212" width="4.0" height="9" rx="2" fill="#dc2626"/>
+  <text x="141.0" y="221" class="val" style="font-size:7.2px">-0.035 b/word</text>
+  <text x="40" y="254" class="val" style="font-size:7.4px;fill:#dc2626">MS408 interior stem = -0.035b (0%) vs Affix interior = +0.100b (CurB +0.167b)</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp708: Currier A/B Seam Shifts on 104 Identical Stems</text>
+  <text x="144.0" y="336" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">ΔPMI Full vs Shared</text>
+  <rect x="152.0" y="327" width="121.3" height="10" rx="2" fill="#059669"/>
+  <text x="278.3" y="336" class="val" style="font-size:7.2px">r=+0.8987 (p=4.0e-45)</text>
+  <text x="144.0" y="364" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Same Direction %</text>
+  <rect x="152.0" y="355" width="117.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="274.4" y="364" class="val" style="font-size:7.2px">86.99% of 123 cells</text>
+  <text x="144.0" y="392" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Shared A vs B PMI</text>
+  <rect x="152.0" y="383" width="74.1" height="10" rx="2" fill="#7c3aed"/>
+  <text x="231.1" y="392" class="val" style="font-size:7.2px">r=+0.5489 (126 cells)</text>
+  <text x="40" y="438" class="axis" style="font-size:7.3px;fill:#334155">Holding 104 shared stems 100% constant preserves 87.0% of A/B seam shifts</text>
+  <text x="40" y="454" class="axis" style="font-size:7.3px;fill:#334155">(r=+0.8987) =&gt; true dialect boundary-rule shift, not a topic/vocab artifact.</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp709: 12-System 4D Distance to MS 408 (Lower = Closer)</text>
+  <text x="482" y="106" class="axis" style="font-size:7.1px;fill:#64748b">4D = (StemOrder, AffixOrder, StemShare%, Matched-N Stem Antisymmetry):</text>
+  <text x="600.0" y="130" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Timm-Schinner</text>
+  <rect x="608.0" y="121" width="12.9" height="10" rx="2" fill="#059669"/>
+  <text x="625.9" y="130" class="val" style="font-size:6.8px">d=0.38 | St=+0.09 Af=+0.10</text>
+  <text x="600.0" y="157" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Greshko Naibbe</text>
+  <rect x="608.0" y="148" width="26.4" height="10" rx="2" fill="#059669"/>
+  <text x="639.4" y="157" class="val" style="font-size:6.8px">d=0.78 | St=+0.02 Af=+0.02</text>
+  <text x="600.0" y="184" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">ABC Music Bars</text>
+  <rect x="608.0" y="175" width="40.9" height="10" rx="2" fill="#d97706"/>
+  <text x="653.9" y="184" class="val" style="font-size:6.8px">d=1.20 | St=+0.01 Af=+0.42</text>
+  <text x="600.0" y="211" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Mandarin_Pinyin</text>
+  <rect x="608.0" y="202" width="68.6" height="10" rx="2" fill="#64748b"/>
+  <text x="681.6" y="211" class="val" style="font-size:6.8px">d=2.02 | St=+0.40 Af=+0.00</text>
+  <text x="600.0" y="238" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Stateful2Tab Lat</text>
+  <rect x="608.0" y="229" width="72.1" height="10" rx="2" fill="#64748b"/>
+  <text x="685.1" y="238" class="val" style="font-size:6.8px">d=2.12 | St=+0.81 Af=+0.49</text>
+  <text x="600.0" y="265" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin_Apicius</text>
+  <rect x="608.0" y="256" width="94.7" height="10" rx="2" fill="#64748b"/>
+  <text x="707.7" y="265" class="val" style="font-size:6.8px">d=2.79 | St=+0.66 Af=+0.20</text>
+  <text x="600.0" y="292" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Wilkins Code</text>
+  <rect x="608.0" y="283" width="95.8" height="10" rx="2" fill="#64748b"/>
+  <text x="708.8" y="292" class="val" style="font-size:6.8px">d=2.82 | St=-0.02 Af=+1.61</text>
+  <text x="600.0" y="319" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Apoth SlotTable</text>
+  <rect x="608.0" y="310" width="96.9" height="10" rx="2" fill="#64748b"/>
+  <text x="709.9" y="319" class="val" style="font-size:6.8px">d=2.85 | St=-0.02 Af=+1.63</text>
+  <text x="600.0" y="346" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Italian Dante</text>
+  <rect x="608.0" y="337" width="98.4" height="10" rx="2" fill="#64748b"/>
+  <text x="711.4" y="346" class="val" style="font-size:6.8px">d=2.89 | St=+0.68 Af=+0.22</text>
+  <text x="600.0" y="373" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin Macer</text>
+  <rect x="608.0" y="364" width="98.4" height="10" rx="2" fill="#64748b"/>
+  <text x="711.4" y="373" class="val" style="font-size:6.8px">d=2.90 | St=+0.92 Af=+0.25</text>
+  <text x="600.0" y="400" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin_Celsus</text>
+  <rect x="608.0" y="391" width="121.1" height="10" rx="2" fill="#64748b"/>
+  <text x="734.1" y="400" class="val" style="font-size:6.8px">d=3.56 | St=+0.93 Af=+0.11</text>
+  <line x1="480" y1="426" x2="882" y2="426" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="443" class="axis" style="font-size:7.1px;fill:#059669">• Timm-Schinner (0.38) &amp; Naibbe (0.78) sit closest on 4D stem-order loss,</text>
+  <text x="482" y="457" class="axis" style="font-size:7.1px;fill:#dc2626">  yet BOTH fail MS408 adj_len_r / wrap-reset (Exp687); all 5 nat langs d=2.0-3.6.</text>
+  <text x="482" y="471" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 709 experiments.</text>
+  <text x="28" y="498" class="note">v15.102.0 (Exp707-709): MS408 interior stem order is ~0 (-0.035b); A/B seam shifts survive on 104 shared stems (r=+0.899); Naibbe/TS show how stem order vanishes.</text>
+</svg>

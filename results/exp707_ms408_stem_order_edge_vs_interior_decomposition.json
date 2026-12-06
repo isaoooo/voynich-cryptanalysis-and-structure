@@ -1,0 +1,85 @@
+{
+  "experiment": "Exp707_MS408_Stem_Order_Edge_vs_Interior_Decomposition",
+  "corpora": [
+    {
+      "name": "MS408_All_SelFused",
+      "n_lines_ge5": 3143,
+      "stem_full_bits": 0.1499,
+      "stem_interior_only_bits": -0.0353,
+      "stem_interior_retention_pct": -23.5,
+      "affix_full_bits": 0.2571,
+      "affix_interior_only_bits": 0.0996,
+      "affix_interior_retention_pct": 38.7
+    },
+    {
+      "name": "MS408_Currier_A",
+      "n_lines_ge5": 1045,
+      "stem_full_bits": 0.0875,
+      "stem_interior_only_bits": -0.2752,
+      "stem_interior_retention_pct": -314.5,
+      "affix_full_bits": 0.1577,
+      "affix_interior_only_bits": 0.0765,
+      "affix_interior_retention_pct": 48.5
+    },
+    {
+      "name": "MS408_Currier_B",
+      "n_lines_ge5": 2057,
+      "stem_full_bits": 0.163,
+      "stem_interior_only_bits": 0.0509,
+      "stem_interior_retention_pct": 31.2,
+      "affix_full_bits": 0.2901,
+      "affix_interior_only_bits": 0.1667,
+      "affix_interior_retention_pct": 57.5
+    },
+    {
+      "name": "Latin_Macer_1Line",
+      "n_lines_ge5": 2246,
+      "stem_full_bits": 0.9783,
+      "stem_interior_only_bits": 0.7017,
+      "stem_interior_retention_pct": 71.7,
+      "affix_full_bits": 0.2698,
+      "affix_interior_only_bits": 0.2815,
+      "affix_interior_retention_pct": 104.3
+    },
+    {
+      "name": "Latin_Apicius",
+      "n_lines_ge5": 414,
+      "stem_full_bits": 0.6625,
+      "stem_interior_only_bits": 0.6224,
+      "stem_interior_retention_pct": 93.9,
+      "affix_full_bits": 0.215,
+      "affix_interior_only_bits": 0.3625,
+      "affix_interior_retention_pct": 168.6
+    },
+    {
+      "name": "Latin_Celsus",
+      "n_lines_ge5": 15000,
+      "stem_full_bits": 0.9315,
+      "stem_interior_only_bits": 0.9471,
+      "stem_interior_retention_pct": 101.7,
+      "affix_full_bits": 0.1148,
+      "affix_interior_only_bits": 0.1393,
+      "affix_interior_retention_pct": 121.3
+    },
+    {
+      "name": "OldItalian_Dante",
+      "n_lines_ge5": 1585,
+      "stem_full_bits": 0.6798,
+      "stem_interior_only_bits": 0.6313,
+      "stem_interior_retention_pct": 92.9,
+      "affix_full_bits": 0.2246,
+      "affix_interior_only_bits": 0.1191,
+      "affix_interior_retention_pct": 53.0
+    }
+  ],
+  "summary": {
+    "ms408_stem_full_bits": 0.1499,
+    "ms408_stem_interior_bits": -0.0353,
+    "ms408_stem_interior_retention_pct": -23.5,
+    "ms408_affix_interior_bits": 0.0996,
+    "ms408_affix_interior_retention_pct": 38.7,
+    "euro4_mean_stem_interior_bits": 0.7256,
+    "ratio_euro_over_ms408_interior_stem": 725.63
+  },
+  "historical_plaintext_words_claimed": 0
+}

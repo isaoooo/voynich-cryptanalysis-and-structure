@@ -655,6 +655,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r704 = load("exp704_section_stratified_peeled_stem_antisymmetry.json")
     r705 = load("exp705_currier_ab_seam_matrix_diff_anatomy.json")
     r706 = load("exp706_order_free_stem_set_vs_ordered_affix_information_test.json")
+    r707 = load("exp707_ms408_stem_order_edge_vs_interior_decomposition.json")
+    r708 = load("exp708_currier_ab_seam_shifts_on_shared_stems.json")
+    r709 = load("exp709_12system_offline_showdown_on_stem_vs_affix_order_plane.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1919,6 +1922,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp703_ms408_peeled_stems_vs_latin_macer_qap_null", "null_control", float(r703["partB_inverse_stem_showdown"]["blind_top20_qap_MS408_PeeledStems"]["Latin_Macer_1Line"]["perm_p"])),
         ("exp705_curA_vs_curB_seam_pmi_spearman", "positive_claim", float(r705["full_A_vs_B_p"])),
         ("exp705_blind_odd_even_delta_pmi_B_minus_A_spearman", "positive_claim", float(r705["blind_odd_even_delta_pmi_replication"]["p"])),
+        ("exp708_shared_stems_A_vs_B_seam_pmi_spearman", "positive_claim", float(r708["shared_stems_A_vs_B_pmi"]["p"])),
+        ("exp708_delta_pmi_full_vs_shared_stems_spearman", "positive_claim", float(r708["delta_pmi_full_vs_shared_stems"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

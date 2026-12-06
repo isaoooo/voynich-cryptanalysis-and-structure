@@ -1,0 +1,25 @@
+{
+  "experiment": "Exp708_Currier_AB_Seam_Shifts_on_Shared_Stems",
+  "n_shared_stems_ge5_both": 104,
+  "n_pairs_A_shared": 4793,
+  "n_pairs_B_shared": 10967,
+  "shared_stems_A_vs_B_pmi": {
+    "n_cells": 126,
+    "spearman_r": 0.5489,
+    "p": 2.835923242326096e-11
+  },
+  "delta_pmi_full_vs_shared_stems": {
+    "n_cells": 123,
+    "spearman_r": 0.8987,
+    "p": 4.0052548815015166e-45,
+    "direction_agreement_pct": 86.99
+  },
+  "summary": {
+    "n_shared_stems": 104,
+    "shared_ab_pmi_r": 0.5489,
+    "delta_full_vs_shared_r": 0.8987,
+    "delta_full_vs_shared_p": 4.0052548815015166e-45,
+    "direction_agreement_pct": 86.99
+  },
+  "historical_plaintext_words_claimed": 0
+}

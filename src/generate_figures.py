@@ -20312,6 +20312,91 @@ def build_fig221_exp704_706(r704: dict, r705: dict, r706: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig222_exp707_709(r707: dict, r708: dict, r709: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 222: Edge vs Strictly Interior Stem Order (exp707), Shared-Stem Currier A/B Seam Shift (exp708) & 12-System Offline Showdown on (Affix > Stem) Plane (exp709)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 222 — Interior Stem Order (exp707), Shared-Stem A/B Shift (exp708) &amp; 12-System Map (exp709)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 interior stem order collapses to -0.035b (vs Latin +0.62..+0.95b); A/B seam shifts hold on 104 shared stems (r=+0.899); Timm-Schinner &amp; Naibbe sit closest on 4D.</text>')
+
+    # Panel A (Top-Left): Exp707 Strictly Interior Stem Order Bits
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp707: Strictly Interior Stem Order (w1..wL-2, No Edges)</text>')
+    by707 = {c["name"]: c for c in r707["corpora"]}
+    a_rows = [
+        ("Latin Celsus", by707["Latin_Celsus"]["stem_interior_only_bits"], "#2563eb"),
+        ("Latin Macer", by707["Latin_Macer_1Line"]["stem_interior_only_bits"], "#2563eb"),
+        ("Italian Dante", by707["OldItalian_Dante"]["stem_interior_only_bits"], "#0284c7"),
+        ("Latin Apicius", by707["Latin_Apicius"]["stem_interior_only_bits"], "#0284c7"),
+        ("MS408 CurB", by707["MS408_Currier_B"]["stem_interior_only_bits"], "#dc2626"),
+        ("MS408 All", by707["MS408_All_SelFused"]["stem_interior_only_bits"], "#dc2626"),
+    ]
+    ax0 = 132.0
+    for idx, (lbl, bv, col) in enumerate(a_rows):
+        yc = 112 + idx * 21
+        bw = min(max(abs(bv) * 145.0, 4.0), 150.0) if bv > 0 else 4.0
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{bv:+.3f} b/word</text>')
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:7.4px;fill:#dc2626">MS408 interior stem = -0.035b (0%) vs Affix interior = +0.100b (CurB +0.167b)</text>')
+
+    # Panel B (Bottom-Left): Exp708 Shared-Stem Currier A vs B Seam Shift
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp708: Currier A/B Seam Shifts on 104 Identical Stems</text>')
+    s708 = r708["summary"]
+    b_rows = [
+        ("ΔPMI Full vs Shared", s708["delta_full_vs_shared_r"], f"r={s708['delta_full_vs_shared_r']:+.4f} (p={s708['delta_full_vs_shared_p']:.1e})", "#059669"),
+        ("Same Direction %", s708["direction_agreement_pct"] / 100.0, f"{s708['direction_agreement_pct']:.2f}% of 123 cells", "#2563eb"),
+        ("Shared A vs B PMI", s708["shared_ab_pmi_r"], f"r={s708['shared_ab_pmi_r']:+.4f} (126 cells)", "#7c3aed"),
+    ]
+    bx0 = 152.0
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 332 + idx * 28
+        bw = min(max(rv * 135.0, 5.0), 140.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="438" class="axis" style="font-size:7.3px;fill:#334155">Holding 104 shared stems 100% constant preserves 87.0% of A/B seam shifts</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:7.3px;fill:#334155">(r=+0.8987) =&gt; true dialect boundary-rule shift, not a topic/vocab artifact.</text>')
+
+    # Panel C (Right): Exp709 12-System 4D Distance Ranking
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp709: 12-System 4D Distance to MS 408 (Lower = Closer)</text>')
+    lines.append('  <text x="482" y="106" class="axis" style="font-size:7.1px;fill:#64748b">4D = (StemOrder, AffixOrder, StemShare%, Matched-N Stem Antisymmetry):</text>')
+    cx0 = 608.0
+    for idx, cr in enumerate(r709["ranked_closest_to_ms408"]):
+        yc = 126 + idx * 27
+        d = cr["dist_4d_to_ms408"]
+        bw = min(max(d * 34.0, 5.0), 130.0)
+        col = "#059669" if d < 1.0 else ("#d97706" if d < 1.5 else "#64748b")
+        snm = (
+            cr["name"]
+            .replace("TimmSchinner_Official", "Timm-Schinner")
+            .replace("Greshko_Naibbe_Official", "Greshko Naibbe")
+            .replace("Notation_ABC_Music_Bars", "ABC Music Bars")
+            .replace("Cipher_Stateful2Table_Latin", "Stateful2Tab Lat")
+            .replace("Notation_Taxonomic_WilkinsCode", "Wilkins Code")
+            .replace("Notation_Apothecary_SlotTable", "Apoth SlotTable")
+            .replace("OldItalian_Dante", "Italian Dante")
+            .replace("Latin_Macer_1Line", "Latin Macer")
+        )
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(snm)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        info = f"d={d:.2f} | St={cr['stem_order_bits']:+.2f} Af={cr['affix_order_bits']:+.2f}"
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(info)}</text>')
+
+    lines.append('  <line x1="480" y1="426" x2="882" y2="426" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="443" class="axis" style="font-size:7.1px;fill:#059669">• Timm-Schinner (0.38) &amp; Naibbe (0.78) sit closest on 4D stem-order loss,</text>')
+    lines.append('  <text x="482" y="457" class="axis" style="font-size:7.1px;fill:#dc2626">  yet BOTH fail MS408 adj_len_r / wrap-reset (Exp687); all 5 nat langs d=2.0-3.6.</text>')
+    lines.append('  <text x="482" y="471" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 709 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.102.0 (Exp707-709): MS408 interior stem order is ~0 (-0.035b); A/B seam shifts survive on 104 shared stems (r=+0.899); Naibbe/TS show how stem order vanishes.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21007,6 +21092,9 @@ def generate_figures() -> list[Path]:
     r704 = json.loads((RESULTS_DIR / "exp704_section_stratified_peeled_stem_antisymmetry.json").read_text(encoding="utf-8"))
     r705 = json.loads((RESULTS_DIR / "exp705_currier_ab_seam_matrix_diff_anatomy.json").read_text(encoding="utf-8"))
     r706 = json.loads((RESULTS_DIR / "exp706_order_free_stem_set_vs_ordered_affix_information_test.json").read_text(encoding="utf-8"))
+    r707 = json.loads((RESULTS_DIR / "exp707_ms408_stem_order_edge_vs_interior_decomposition.json").read_text(encoding="utf-8"))
+    r708 = json.loads((RESULTS_DIR / "exp708_currier_ab_seam_shifts_on_shared_stems.json").read_text(encoding="utf-8"))
+    r709 = json.loads((RESULTS_DIR / "exp709_12system_offline_showdown_on_stem_vs_affix_order_plane.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21230,6 +21318,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig219_exp698_700_700exp_milestone_seam_vocab_and_mechanisms.svg", build_fig219_exp698_700(r698, r699, r700)),
         (FIGURES_DIR / "fig220_exp701_703_220fig_milestone_scribe_seam_selective_and_peeled_stems.svg", build_fig220_exp701_703(r701, r702, r703)),
         (FIGURES_DIR / "fig221_exp704_706_section_asymmetry_ab_diff_and_stem_affix_bits.svg", build_fig221_exp704_706(r704, r705, r706)),
+        (FIGURES_DIR / "fig222_exp707_709_interior_stem_order_shared_ab_and_12sys_map.svg", build_fig222_exp707_709(r707, r708, r709)),
     ]
     written = []
     for path, content in outputs:
