@@ -350,6 +350,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (728, 731, "derived_from", "Strict suffix-controlled audit proves 5/5 non-m suffix strata retain the diagram-label W_last lock (MH Zero-m OR=2.737, p=1.14e-13), confirming it is 100% stem-intrinsic"),
     (729, 732, "derived_from", "Multi-line decay curves isolate 3 distinct memory timescales: affix reset (0.00L), 1-line orthographic stem echo (0.37-0.64L, d2 NULL), and multi-line exact stem repeat (1.30-2.49L, CurB d1-d3 z=+8.2/+5.2/+2.5)"),
     (730, 733, "synthesizes", "230-Fig Milestone zero-shot transfer: frozen Pharma/Balneo/Zodiac label model predicts UNSEEN Astro Stars vs Rings (AUROC=0.680, p=1.6e-8), Cosmo Labels (0.703, p=6.2e-8) & Q20 W_last (0.672, p=5.9e-81), dissociated from Q20 P0_w0 headers (0.512 NULL)"),
+    (731, 734, "narrows", "Unrestricted reverse-search of W_last diagram-label share across 5 prose sections is 0/5 significant (Balneo OR=1.60, Herbal_A 0.68, Stars 0.67), catching a frequency-floor (2-4 vs 5+) confound in Exp728/731"),
+    (732, 735, "derived_from", "3-timescale decay curve benchmark proves MS408 (d1 Rep z=+7.7, Close z=+3.7) cleanly separates from both Latin (Apicius/Macer d0 negative anti-repeat) and Timm-Schinner (flat folio NULL z=-0.2/+0.1)"),
+    (727, 736, "synthesizes", "10-gate grand showdown: MS408 9/10, Latin 1-Line SOV falsified 3/10 (StInt=+0.58, d1Rep=-0.23), Hoax5 Blind 6/10, Hoax6 Diagram-Aware 8/10 (missing positive d0 exact repeat -0.86 vs +0.49 & WParaZ +1.79)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

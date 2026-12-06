@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 733,
-  "n_edges": 1066,
+  "n_nodes": 736,
+  "n_edges": 1070,
   "status_counts": {
     "refuted": 41,
-    "supported": 599,
-    "null": 75,
+    "supported": 601,
+    "null": 76,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 859,
+    "derived_from": 861,
     "refutes": 16,
-    "synthesizes": 158,
-    "narrows": 33
+    "synthesizes": 159,
+    "narrows": 34
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -24023,6 +24023,11 @@
           "exp_id": "Exp721",
           "exp_num": 721,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp735",
+          "exp_num": 735,
+          "relation": "derived_from"
         }
       ]
     },
@@ -24516,6 +24521,11 @@
           "exp_id": "Exp730",
           "exp_num": 730,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp736",
+          "exp_num": 736,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -24631,7 +24641,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp734",
+          "exp_num": 734,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp732",
@@ -24655,7 +24671,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp735",
+          "exp_num": 735,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp733",
@@ -24675,6 +24697,81 @@
         {
           "exp_id": "Exp730",
           "exp_num": 730,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp734",
+      "exp_num": 734,
+      "title": "Exp734_Wlast_Diagram_Label_Share_Across_5_Prose_Sections",
+      "headline": "Exp734 (Solid 1): Reverse-Search of W_last Diagram-Label Share Across All 5 Prose Sections ==========================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "null",
+      "status_reason": "Unrestricted reverse-search of W_last diagram-label share across 5 prose sections is 0/5 significant (Balneo OR=1.60 p=0.068, Herbal_A 0.68, Stars 0.67), exposing a frequency-floor (2-4 vs 5+) confound in Exp728/731",
+      "figure": "Fig. 231",
+      "script": "src/exp734_wlast_diagram_label_share_across_5_prose_sections.py",
+      "parents": [
+        {
+          "exp_id": "Exp731",
+          "exp_num": 731,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp735",
+      "exp_num": 735,
+      "title": "Exp735_3Timescale_Decay_Curve_vs_Latin_and_TimmSchinner",
+      "headline": "Exp735 (Solid 2): 3-Timescale Decay Curve Benchmark — MS 408 vs Latin vs Timm-Schinner ======================================================================================",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 231",
+      "script": "src/exp735_3timescale_decay_curve_vs_latin_and_timm_schinner.py",
+      "parents": [
+        {
+          "exp_id": "Exp712",
+          "exp_num": 712,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp732",
+          "exp_num": 732,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp736",
+      "exp_num": 736,
+      "title": "Exp736_10Gate_Showdown_Structured_Latin_vs_DiagramAware_Hoax",
+      "headline": "Exp736 (Core Bet): 10-Gate Grand Showdown — 1-Line Structured Latin Record vs Diagram-Blind Hoax5 vs Diagram-Aware Hoax6 vs MS 408 Real",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 231",
+      "script": "src/exp736_1line_structured_latin_record_vs_diagram_aware_hoax_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp727",
+          "exp_num": 727,
           "relation": "synthesizes"
         }
       ],
@@ -34070,6 +34167,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp712",
+      "target": "Exp735",
+      "source_num": 712,
+      "target_num": 735,
+      "relation": "derived_from",
+      "note": "Cited in Exp735 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp714",
       "target": "Exp716",
       "source_num": 714,
@@ -34250,6 +34356,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp727",
+      "target": "Exp736",
+      "source_num": 727,
+      "target_num": 736,
+      "relation": "synthesizes",
+      "note": "10-gate grand showdown: MS408 9/10, Latin 1-Line SOV falsified 3/10 (StInt=+0.58, d1Rep=-0.23), Hoax5 Blind 6/10, Hoax6 Diagram-Aware 8/10 (missing positive d0 exact repeat -0.86 vs +0.49 & WParaZ +1.79)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp728",
       "target": "Exp731",
       "source_num": 728,
@@ -34274,6 +34389,24 @@
       "target_num": 733,
       "relation": "synthesizes",
       "note": "230-Fig Milestone zero-shot transfer: frozen Pharma/Balneo/Zodiac label model predicts UNSEEN Astro Stars vs Rings (AUROC=0.680, p=1.6e-8), Cosmo Labels (0.703, p=6.2e-8) & Q20 W_last (0.672, p=5.9e-81), dissociated from Q20 P0_w0 headers (0.512 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp731",
+      "target": "Exp734",
+      "source_num": 731,
+      "target_num": 734,
+      "relation": "narrows",
+      "note": "Unrestricted reverse-search of W_last diagram-label share across 5 prose sections is 0/5 significant (Balneo OR=1.60, Herbal_A 0.68, Stars 0.67), catching a frequency-floor (2-4 vs 5+) confound in Exp728/731",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp732",
+      "target": "Exp735",
+      "source_num": 732,
+      "target_num": 735,
+      "relation": "derived_from",
+      "note": "3-timescale decay curve benchmark proves MS408 (d1 Rep z=+7.7, Close z=+3.7) cleanly separates from both Latin (Apicius/Macer d0 negative anti-repeat) and Timm-Schinner (flat folio NULL z=-0.2/+0.1)",
       "evidence_source": "curated"
     }
   ]

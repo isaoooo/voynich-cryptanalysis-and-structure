@@ -1,0 +1,56 @@
+{
+  "experiment": "Exp734_Wlast_Diagram_Label_Share_Across_5_Prose_Sections",
+  "n_unique_label_stems_len3p": 287,
+  "sections": {
+    "Herbal_A": {
+      "wlast_lab_pct": 19.43,
+      "wlast_n": 247,
+      "interior_lab_pct": 26.09,
+      "interior_n": 1104,
+      "or": 0.683,
+      "p": 0.02814347438669744
+    },
+    "Balneo": {
+      "wlast_lab_pct": 23.08,
+      "wlast_n": 104,
+      "interior_lab_pct": 15.79,
+      "interior_n": 684,
+      "or": 1.6,
+      "p": 0.06786849416766318
+    },
+    "Stars": {
+      "wlast_lab_pct": 23.36,
+      "wlast_n": 214,
+      "interior_lab_pct": 31.23,
+      "interior_n": 1758,
+      "or": 0.671,
+      "p": 0.018166865011563026
+    },
+    "Herbal_B": {
+      "wlast_lab_pct": 20.0,
+      "wlast_n": 50,
+      "interior_lab_pct": 22.92,
+      "interior_n": 445,
+      "or": 0.841,
+      "p": 0.723995008097643
+    },
+    "Pharma": {
+      "wlast_lab_pct": 37.04,
+      "wlast_n": 54,
+      "interior_lab_pct": 34.71,
+      "interior_n": 314,
+      "or": 1.106,
+      "p": 0.7588708128477462
+    }
+  },
+  "summary": {
+    "n_sections_sig_of_5": 0,
+    "herbalA_or": 0.683,
+    "herbalA_p": 0.02814347438669744,
+    "balneo_or": 1.6,
+    "balneo_p": 0.06786849416766318,
+    "stars_or": 0.671,
+    "stars_p": 0.018166865011563026
+  },
+  "historical_plaintext_words_claimed": 0
+}

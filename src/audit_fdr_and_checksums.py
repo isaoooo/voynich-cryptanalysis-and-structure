@@ -682,6 +682,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r731 = load("exp731_suffix_controlled_6class_diagram_wlast_lock.json")
     r732 = load("exp732_multiline_decay_halflife_of_stem_echo_and_exact_repeat.json")
     r733 = load("exp733_230fig_milestone_zeroshot_physical_feature_transfer_to_unseen_diagrams.json")
+    r734 = load("exp734_wlast_diagram_label_share_across_5_prose_sections.json")
+    r735 = load("exp735_3timescale_decay_curve_vs_latin_and_timm_schinner.json")
+    r736 = load("exp736_1line_structured_latin_record_vs_diagram_aware_hoax_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1981,6 +1984,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp733_zeroshot_cosmo_labels_mw", "positive_claim", float(r733["summary"]["t2_cosmo_labels_vs_prose_p"])),
         ("exp733_zeroshot_q20_wlast_mw", "positive_claim", float(r733["summary"]["t4_q20_wlast_p"])),
         ("exp733_zeroshot_q20_p0w0_null", "null_control", float(r733["summary"]["t3_q20_p0w0_p"])),
+        ("exp734_unrestricted_balneo_wlast_null", "null_control", float(r734["summary"]["balneo_p"])),
+        ("exp735_ms408_d1_rep_perm", "positive_claim", float(r735["systems"]["MS408_CurB"]["lags"]["d1"]["rep_p"])),
+        ("exp735_timm_schinner_d1_rep_null", "null_control", float(r735["systems"]["TimmSchinner"]["lags"]["d1"]["rep_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

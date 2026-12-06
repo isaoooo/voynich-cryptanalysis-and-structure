@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Wlast_DiagramLabel_Share_Across_All_5_Prose_Sections",
-        "title_ja": "疑問1：【堅実1・`Exp731` で語幹固有の行末ロック（`MH OR=2.74`）が確定した今、全5章の本文行末 `W_last` はどれほど図版ラベル語幹で構成されているか？・W3/W4】薬草A・浴場・星章Q20などの行末語が図版ラベル語幹をどれだけ含み、`-m/-y` を除いても一貫した名詞スロットとして機能するかを解剖する。（W3/W4）",
-        "why_new_ja": "本文の「行末＝図版対象／名詞スロット」という構造が全章でどれほど普遍的かを定量化できる。",
+        "id": "Q1_Exact_FrequencyFloor_Matched_ReAudit_of_Diagram_Wlast_Lock",
+        "title_ja": "疑問1：【堅実1・`Exp734` で発覚した頻度下限交絡（`2〜4回` vs `5回以上`）を完全除去した `Exp728/731` の再検証・W3/W4】ラベル側も対照側も厳密に同じ頻度帯（`5〜10`, `11〜20`, `21〜50`）で層別比較し、図版ラベル語幹の行末ロックが真に生き残るのか、それとも希少語の行末偏りだったのかを即座に確定する。（W3/W4）",
+        "why_new_ja": "自分で発見した交絡を次サイクルで即座に決着させ、偽陽性をゼロに保つため。",
     },
     {
-        "id": "Q2_3Timescale_Decay_Curve_vs_Latin_and_TimmSchinner",
-        "title_ja": "疑問2：【堅実2・`Exp732` の3時間スケール（接辞0行・綴り反響0.4〜0.6行・同一反復1.3〜2.5行）はラテン語やTimm-Schinner自己引用とどう違うか？・W1/W2】同じ段落内減衰曲線測定を中世ラテン語（Apicius/Macer）と自己引用モデル（Timm-Schinner）へ適用し、MS 408 固有の「1行反響＋2.5行反復」がどの生成メカニズムと一致するかを直接比較する。（W1/W2）",
-        "why_new_ja": "自己引用モデルが同じ2重の半減期（0.6行 vs 2.5行）を出せるのか、それとも崩壊するのかを直接検証できる。",
+        "id": "Q2_Anatomy_of_MS408_Positive_SameLine_Exact_Stem_Repetition",
+        "title_ja": "疑問2：【堅実2・`Exp735/736` でラテン語も偽書6も再現できなかった「同一行内の完全同一語幹反復（`d0=+0.49pp`）」の正体・W1/W2】どの語幹が同じ行で繰り返され、隣接（距離1）か離散（距離2+）か、5書記すべてに共通するかを解剖する。（W1/W2）",
+        "why_new_ja": "自然言語（反復回避）とも単純偽書とも異なる MS 408 固有の局所反復メカニズムを特定できる。",
     },
     {
-        "id": "Q3_1Line_Structured_Record_Latin_vs_DiagramAware_Hoax_Showdown",
-        "title_ja": "疑問3：【本丸・1行定型ラテン薬草・レシピ記録（行末名詞スロット配置） vs 図版連動手続き偽書の直接対決・W1/W3】これまでの全制約（行内語幹語順ゼロ・改行接辞リセット・3時間スケール減衰・図版ラベル行末ロック・未知図版ゼロショット転移）を、1行定型ラテン記録と図版連動偽書で同時採点し、どちらが実物構造に近いかを検証する。（W1/W3）",
-        "why_new_ja": "「有意味な1行定型記録」と「挿絵を見た偽書」の直接比較に踏み込む核心テストになる。",
+        "id": "Q3_Unified_2x2_Elemental_Humoral_Axis_Test_Across_4_Physical_Locks",
+        "title_ja": "疑問3：【本丸・4大物理ロック（黄道至点 `V:a/V:e`・浴場/宇宙 `-l/-r`・薬学 `Lf/Lc`・薬草A `w0 S:ol`）は中世の「2軸分類体系（例：温冷×乾湿・四元素）」として全章で統一連動しているか？・W3/W4】バラバラに見えていた4つの物理図版ロックが、実は共通の2値接辞対立（`V:a vs V:e` および `-l vs -r`）で4章を横断する統一分類コードになっているかを直接検証する。（W3/W4）",
+        "why_new_ja": "もし4章の物理対立が共通の2軸に収束すれば、単なる装飾ではなく中世の体系的分類コード（四体液・四元素・薬性分類等）の有力な構造候補になる。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
+        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
     },
 ]
 
@@ -376,6 +376,7 @@ EXPLICIT_STATUS = {
     633: ("null", "Currier-A multi-paragraph folios (n=81) completely lack Currier-B's Line-0 W1..end within-folio register preview across all 6 axes (composite p=0.292, perm p=0.816), proving Exp630's Line-0 preview is strictly Currier-B-specific"),
     647: ("null", "All 9 individual Rosettes (<fRos>) discs on the 3x3 grid are statistically homogeneous in 4-liquid (p=0.347) and 10-suffix (p=0.359) profiles with zero spatial Mantel gradient (p=0.260) and 8/9 discs projecting to Ls/Lz, proving <fRos> uses one unified celestial register"),
     723: ("refuted", "Excluding orthographically close pairs (Lev<=2 or shared 2-char prefix) collapses Exp716 Currier-B within-paragraph same-line pairing from z=+4.81 to z=-0.41 (p=0.654 NULL), proving 100% of within-paragraph pairing was orthographic echo"),
+    734: ("null", "Unrestricted reverse-search of W_last diagram-label share across 5 prose sections is 0/5 significant (Balneo OR=1.60 p=0.068, Herbal_A 0.68, Stars 0.67), exposing a frequency-floor (2-4 vs 5+) confound in Exp728/731"),
 }
 
 

@@ -611,6 +611,9 @@ def sync_paper_numbers() -> Path:
     r731 = load("exp731_suffix_controlled_6class_diagram_wlast_lock.json")
     r732 = load("exp732_multiline_decay_halflife_of_stem_echo_and_exact_repeat.json")
     r733 = load("exp733_230fig_milestone_zeroshot_physical_feature_transfer_to_unseen_diagrams.json")
+    r734 = load("exp734_wlast_diagram_label_share_across_5_prose_sections.json")
+    r735 = load("exp735_3timescale_decay_curve_vs_latin_and_timm_schinner.json")
+    r736 = load("exp736_1line_structured_latin_record_vs_diagram_aware_hoax_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1389,6 +1392,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenThreeOneMhZeroM}}{{{r731['summary']['mh_zero_m_or']:.2f}}}",
         f"\\newcommand{{\\ExpSevenThreeTwoRepHL}}{{{r732['summary']['curB_halflife_rep_lines']:.2f}}}",
         f"\\newcommand{{\\ExpSevenThreeThreeCosmoAuc}}{{{r733['summary']['t2_cosmo_labels_vs_prose_auroc']:.4f}}}",
+        f"\\newcommand{{\\ExpSevenThreeFourNSig}}{{{r734['summary']['n_sections_sig_of_5']}}}",
+        f"\\newcommand{{\\ExpSevenThreeFiveRepZ}}{{{r735['summary']['ms408_d1_rep_z']:+.1f}}}",
+        f"\\newcommand{{\\ExpSevenThreeSixHoaxSix}}{{{r736['summary']['hoax6_aware_of_10']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 231: Unrestricted W_last Reverse-Search Catch (Exp734), 3-Timescale Decay vs Latin/Timm-Schinner (Exp735) &amp; 10-Gate Grand Showdown (Exp736)">
+  <title>Figure 231: Unrestricted W_last Reverse-Search Catch (Exp734), 3-Timescale Decay vs Latin/Timm-Schinner (Exp735) &amp; 10-Gate Grand Showdown (Exp736)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 231 — W_last Reverse-Search Catch (Exp734), Decay vs Latin/TS (Exp735) &amp; 10-Gate Showdown (Exp736)</text>
+  <text x="28" y="53" class="note">Unrestricted W_last reverse-search catches a freq-floor confound (0/5 sig); MS408 3-timescale decay beats Latin &amp; TS; Hoax6 hits 8/10 vs MS408 9/10 &amp; Latin 3/10.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp734: Unrestricted W_last Diagram-Label Share (Catch!)</text>
+  <text x="114.0" y="118" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Balneo</text>
+  <rect x="122.0" y="109" width="83.2" height="10" rx="2" fill="#d97706"/>
+  <text x="210.2" y="118" class="val" style="font-size:6.9px">23.1% vs 15.8% (OR=1.60, p=6.79e-02)</text>
+  <text x="114.0" y="143" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Pharma</text>
+  <rect x="122.0" y="134" width="57.5" height="10" rx="2" fill="#d97706"/>
+  <text x="184.5" y="143" class="val" style="font-size:6.9px">37.0% vs 34.7% (OR=1.11, p=7.59e-01)</text>
+  <text x="114.0" y="168" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Herbal_B</text>
+  <rect x="122.0" y="159" width="43.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="170.7" y="168" class="val" style="font-size:6.9px">20.0% vs 22.9% (OR=0.84, p=7.24e-01)</text>
+  <text x="114.0" y="193" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Herbal_A</text>
+  <rect x="122.0" y="184" width="35.5" height="10" rx="2" fill="#dc2626"/>
+  <text x="162.5" y="193" class="val" style="font-size:6.9px">19.4% vs 26.1% (OR=0.68, p=2.81e-02)</text>
+  <text x="114.0" y="218" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Stars</text>
+  <rect x="122.0" y="209" width="34.9" height="10" rx="2" fill="#dc2626"/>
+  <text x="161.9" y="218" class="val" style="font-size:6.9px">23.4% vs 31.2% (OR=0.67, p=1.82e-02)</text>
+  <text x="40" y="254" class="axis" style="font-size:7.1px;fill:#dc2626">CONFOUND CATCH: 0/5 sig unrestricted (W_last hapax &amp; Exp728/731 freq-floor 2-4 vs 5+!)</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp735: d1 Exact Repeat &amp; Ortho Echo z (MS408 vs Ext)</text>
+  <text x="134.0" y="330" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 CurB Rep</text>
+  <rect x="142.0" y="321" width="99.5" height="10" rx="2" fill="#059669"/>
+  <text x="246.4" y="330" class="val" style="font-size:6.8px">d1 Rep z=+7.7 | d1 Close z=+3.7 (2.49L/0.64L)</text>
+  <text x="134.0" y="357" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin Macer Rep</text>
+  <rect x="142.0" y="348" width="31.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="178.2" y="357" class="val" style="font-size:6.8px">d1 Rep z=+2.4 | d1 Close z=+0.1 (d0 NEG!)</text>
+  <text x="134.0" y="384" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin Apicius</text>
+  <rect x="142.0" y="375" width="19.2" height="10" rx="2" fill="#94a3b8"/>
+  <text x="166.2" y="384" class="val" style="font-size:6.8px">d1 Rep z=+1.5 | d1 Close z=-0.9 (NULL)</text>
+  <text x="134.0" y="411" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Timm-Schinner</text>
+  <rect x="142.0" y="402" width="8.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="155.0" y="411" class="val" style="font-size:6.8px">d1 Rep z=-0.2 | d1 Close z=+0.1 (FLAT NULL)</text>
+  <text x="40" y="454" class="axis" style="font-size:7.1px;fill:#059669">Neither Latin (d0 anti-repeat) nor Timm-Schinner (flat folio) matches MS408 decay!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp736 (Core): 10-Gate Showdown — Latin vs Hoax5/6</text>
+  <text x="604.0" y="132" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">MS408 Real CurB</text>
+  <rect x="612.0" y="122" width="103.5" height="12" rx="2" fill="#2563eb"/>
+  <text x="720.5" y="132" class="val" style="font-size:6.8px">9/10 | d1Rep=+9.6 | StInt=+0.05</text>
+  <text x="604.0" y="182" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Latin 1-Line SOV</text>
+  <rect x="612.0" y="172" width="34.5" height="12" rx="2" fill="#dc2626"/>
+  <text x="651.5" y="182" class="val" style="font-size:6.8px">3/10 | d1Rep=-0.2 | StInt=+0.58</text>
+  <text x="604.0" y="232" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Hoax5 Blind</text>
+  <rect x="612.0" y="222" width="69.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="686.0" y="232" class="val" style="font-size:6.8px">6/10 | d1Rep=+0.2 | StInt=+0.05</text>
+  <text x="604.0" y="282" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Hoax6 Aware</text>
+  <rect x="612.0" y="272" width="92.0" height="12" rx="2" fill="#d97706"/>
+  <text x="709.0" y="282" class="val" style="font-size:6.8px">8/10 | d1Rep=+9.2 | StInt=+0.02</text>
+  <line x1="480" y1="336" x2="882" y2="336" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="360" class="subtitle" style="font-size:9px">Honest 10-Gate Verdict (Exp734-736):</text>
+  <text x="482" y="384" class="axis" style="font-size:7.1px;fill:#dc2626">• Latin 1-Line SOV fails (3/10: StInt=+0.58, d1Rep=-0.23).</text>
+  <text x="482" y="404" class="axis" style="font-size:7.1px;fill:#d97706">• Hoax6_DiagramAware reaches 8/10 (d1Rep=+9.25) vs MS408 9/10,</text>
+  <text x="482" y="420" class="axis" style="font-size:7.1px;fill:#d97706">  yet misses positive d0 repeat (-0.86 vs +0.49) &amp; WParaZ (+1.79).</text>
+  <text x="482" y="446" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 736 experiments.</text>
+  <text x="28" y="498" class="note">v15.111.0 (Exp734-736): Unrestricted W_last catches freq-floor confound (0/5); MS408 decay separates from Latin &amp; TS; Hoax6 8/10 vs MS408 9/10 &amp; Latin 3/10.</text>
+</svg>

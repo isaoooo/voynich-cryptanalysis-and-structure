@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 733,
+  "n_experiments_indexed": 736,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Wlast_DiagramLabel_Share_Across_All_5_Prose_Sections",
-      "title_ja": "疑問1：【堅実1・`Exp731` で語幹固有の行末ロック（`MH OR=2.74`）が確定した今、全5章の本文行末 `W_last` はどれほど図版ラベル語幹で構成されているか？・W3/W4】薬草A・浴場・星章Q20などの行末語が図版ラベル語幹をどれだけ含み、`-m/-y` を除いても一貫した名詞スロットとして機能するかを解剖する。（W3/W4）",
-      "why_new_ja": "本文の「行末＝図版対象／名詞スロット」という構造が全章でどれほど普遍的かを定量化できる。"
+      "id": "Q1_Exact_FrequencyFloor_Matched_ReAudit_of_Diagram_Wlast_Lock",
+      "title_ja": "疑問1：【堅実1・`Exp734` で発覚した頻度下限交絡（`2〜4回` vs `5回以上`）を完全除去した `Exp728/731` の再検証・W3/W4】ラベル側も対照側も厳密に同じ頻度帯（`5〜10`, `11〜20`, `21〜50`）で層別比較し、図版ラベル語幹の行末ロックが真に生き残るのか、それとも希少語の行末偏りだったのかを即座に確定する。（W3/W4）",
+      "why_new_ja": "自分で発見した交絡を次サイクルで即座に決着させ、偽陽性をゼロに保つため。"
     },
     {
-      "id": "Q2_3Timescale_Decay_Curve_vs_Latin_and_TimmSchinner",
-      "title_ja": "疑問2：【堅実2・`Exp732` の3時間スケール（接辞0行・綴り反響0.4〜0.6行・同一反復1.3〜2.5行）はラテン語やTimm-Schinner自己引用とどう違うか？・W1/W2】同じ段落内減衰曲線測定を中世ラテン語（Apicius/Macer）と自己引用モデル（Timm-Schinner）へ適用し、MS 408 固有の「1行反響＋2.5行反復」がどの生成メカニズムと一致するかを直接比較する。（W1/W2）",
-      "why_new_ja": "自己引用モデルが同じ2重の半減期（0.6行 vs 2.5行）を出せるのか、それとも崩壊するのかを直接検証できる。"
+      "id": "Q2_Anatomy_of_MS408_Positive_SameLine_Exact_Stem_Repetition",
+      "title_ja": "疑問2：【堅実2・`Exp735/736` でラテン語も偽書6も再現できなかった「同一行内の完全同一語幹反復（`d0=+0.49pp`）」の正体・W1/W2】どの語幹が同じ行で繰り返され、隣接（距離1）か離散（距離2+）か、5書記すべてに共通するかを解剖する。（W1/W2）",
+      "why_new_ja": "自然言語（反復回避）とも単純偽書とも異なる MS 408 固有の局所反復メカニズムを特定できる。"
     },
     {
-      "id": "Q3_1Line_Structured_Record_Latin_vs_DiagramAware_Hoax_Showdown",
-      "title_ja": "疑問3：【本丸・1行定型ラテン薬草・レシピ記録（行末名詞スロット配置） vs 図版連動手続き偽書の直接対決・W1/W3】これまでの全制約（行内語幹語順ゼロ・改行接辞リセット・3時間スケール減衰・図版ラベル行末ロック・未知図版ゼロショット転移）を、1行定型ラテン記録と図版連動偽書で同時採点し、どちらが実物構造に近いかを検証する。（W1/W3）",
-      "why_new_ja": "「有意味な1行定型記録」と「挿絵を見た偽書」の直接比較に踏み込む核心テストになる。"
+      "id": "Q3_Unified_2x2_Elemental_Humoral_Axis_Test_Across_4_Physical_Locks",
+      "title_ja": "疑問3：【本丸・4大物理ロック（黄道至点 `V:a/V:e`・浴場/宇宙 `-l/-r`・薬学 `Lf/Lc`・薬草A `w0 S:ol`）は中世の「2軸分類体系（例：温冷×乾湿・四元素）」として全章で統一連動しているか？・W3/W4】バラバラに見えていた4つの物理図版ロックが、実は共通の2値接辞対立（`V:a vs V:e` および `-l vs -r`）で4章を横断する統一分類コードになっているかを直接検証する。（W3/W4）",
+      "why_new_ja": "もし4章の物理対立が共通の2軸に収束すれば、単なる装飾ではなく中世の体系的分類コード（四体液・四元素・薬性分類等）の有力な構造候補になる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -21009,6 +21009,75 @@
           "survives_fdr_005": false
         }
       ]
+    },
+    {
+      "exp_num": 734,
+      "exp_id": "Exp734",
+      "script": "src/exp734_wlast_diagram_label_share_across_5_prose_sections.py",
+      "result_json": "results/exp734_wlast_diagram_label_share_across_5_prose_sections.json",
+      "figure": "Fig. 231",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "null",
+      "status_reason": "Unrestricted reverse-search of W_last diagram-label share across 5 prose sections is 0/5 significant (Balneo OR=1.60 p=0.068, Herbal_A 0.68, Stars 0.67), exposing a frequency-floor (2-4 vs 5+) confound in Exp728/731",
+      "title": "Exp734_Wlast_Diagram_Label_Share_Across_5_Prose_Sections",
+      "headline": "Exp734 (Solid 1): Reverse-Search of W_last Diagram-Label Share Across All 5 Prose Sections ==========================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp734_unrestricted_balneo_wlast_null",
+          "role": "null_control",
+          "raw_p": 0.06786849416766318,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 735,
+      "exp_id": "Exp735",
+      "script": "src/exp735_3timescale_decay_curve_vs_latin_and_timm_schinner.py",
+      "result_json": "results/exp735_3timescale_decay_curve_vs_latin_and_timm_schinner.json",
+      "figure": "Fig. 231",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp735_3Timescale_Decay_Curve_vs_Latin_and_TimmSchinner",
+      "headline": "Exp735 (Solid 2): 3-Timescale Decay Curve Benchmark — MS 408 vs Latin vs Timm-Schinner ======================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp735_ms408_d1_rep_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0164,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp735_timm_schinner_d1_rep_null",
+          "role": "null_control",
+          "raw_p": 0.5574,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 736,
+      "exp_id": "Exp736",
+      "script": "src/exp736_1line_structured_latin_record_vs_diagram_aware_hoax_showdown.py",
+      "result_json": "results/exp736_1line_structured_latin_record_vs_diagram_aware_hoax_showdown.json",
+      "figure": "Fig. 231",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp736_10Gate_Showdown_Structured_Latin_vs_DiagramAware_Hoax",
+      "headline": "Exp736 (Core Bet): 10-Gate Grand Showdown — 1-Line Structured Latin Record vs Diagram-Blind Hoax5 vs Diagram-Aware Hoax6 vs MS 408 Real",
+      "fdr_tests": []
     }
   ]
 }

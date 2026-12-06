@@ -20994,6 +20994,73 @@ def build_fig230_exp731_733(r731: dict, r732: dict, r733: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig231_exp734_736(r734: dict, r735: dict, r736: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 231: Unrestricted W_last Reverse-Search Catch (Exp734), 3-Timescale Decay vs Latin/Timm-Schinner (Exp735) & 10-Gate Grand Showdown (Exp736)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 231 — W_last Reverse-Search Catch (Exp734), Decay vs Latin/TS (Exp735) &amp; 10-Gate Showdown (Exp736)</text>')
+    lines.append('  <text x="28" y="53" class="note">Unrestricted W_last reverse-search catches a freq-floor confound (0/5 sig); MS408 3-timescale decay beats Latin &amp; TS; Hoax6 hits 8/10 vs MS408 9/10 &amp; Latin 3/10.</text>')
+
+    # Panel A (Top-Left): Exp734 Unrestricted W_last Reverse-Search Across 5 Sections
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp734: Unrestricted W_last Diagram-Label Share (Catch!)</text>')
+    ax0 = 122.0
+    for idx, sec in enumerate(["Balneo", "Pharma", "Herbal_B", "Herbal_A", "Stars"]):
+        sr = r734["sections"][sec]
+        yc = 114 + idx * 25
+        bw = min(max(sr["or"] * 52.0, 10.0), 115.0)
+        col = "#d97706" if sr["or"] > 1.0 else "#dc2626"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(sec)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{sr["wlast_lab_pct"]:.1f}% vs {sr["interior_lab_pct"]:.1f}% (OR={sr["or"]:.2f}, p={sr["p"]:.2e})</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:7.1px;fill:#dc2626">CONFOUND CATCH: 0/5 sig unrestricted (W_last hapax &amp; Exp728/731 freq-floor 2-4 vs 5+!)</text>')
+
+    # Panel B (Bottom-Left): Exp735 3-Timescale Decay vs Latin & Timm-Schinner
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp735: d1 Exact Repeat &amp; Ortho Echo z (MS408 vs Ext)</text>')
+    s5 = r735["systems"]
+    bx0 = 142.0
+    b_rows = [
+        ("MS408 CurB Rep", s5["MS408_CurB"]["lags"]["d1"]["rep_z"], f"d1 Rep z={s5['MS408_CurB']['lags']['d1']['rep_z']:+.1f} | d1 Close z={s5['MS408_CurB']['lags']['d1']['close_z']:+.1f} (2.49L/0.64L)", "#059669"),
+        ("Latin Macer Rep", s5["Latin_Macer"]["lags"]["d1"]["rep_z"], f"d1 Rep z={s5['Latin_Macer']['lags']['d1']['rep_z']:+.1f} | d1 Close z={s5['Latin_Macer']['lags']['d1']['close_z']:+.1f} (d0 NEG!)", "#2563eb"),
+        ("Latin Apicius", max(s5["Latin_Apicius"]["lags"]["d1"]["rep_z"], 0.0), f"d1 Rep z={s5['Latin_Apicius']['lags']['d1']['rep_z']:+.1f} | d1 Close z={s5['Latin_Apicius']['lags']['d1']['close_z']:+.1f} (NULL)", "#94a3b8"),
+        ("Timm-Schinner", max(s5["TimmSchinner"]["lags"]["d1"]["rep_z"], 0.0), f"d1 Rep z={s5['TimmSchinner']['lags']['d1']['rep_z']:+.1f} | d1 Close z={s5['TimmSchinner']['lags']['d1']['close_z']:+.1f} (FLAT NULL)", "#dc2626"),
+    ]
+    for idx, (lbl, zv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max(zv * 13.0, 8.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:7.1px;fill:#059669">Neither Latin (d0 anti-repeat) nor Timm-Schinner (flat folio) matches MS408 decay!</text>')
+
+    # Panel C (Right): Exp736 10-Gate Grand Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp736 (Core): 10-Gate Showdown — Latin vs Hoax5/6</text>')
+    cx0 = 612.0
+    for idx, sr in enumerate(r736["systems"]):
+        yc = 128 + idx * 50
+        ng = sr["n_gates_passed_of_10"]
+        bw = (ng / 10.0) * 115.0
+        col = "#2563eb" if "MS408" in sr["name"] else ("#d97706" if "Hoax6" in sr["name"] else "#dc2626")
+        snm = sr["name"].replace("MS408_Real_CurB", "MS408 Real CurB").replace("Latin_1Line_SOV_Rec", "Latin 1-Line SOV").replace("Hoax5_DiagramBlind", "Hoax5 Blind").replace("Hoax6_DiagramAware", "Hoax6 Aware")
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(snm)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{ng}/10 | d1Rep={sr["d1_rep_z"]:+.1f} | StInt={sr["StInt"]:+.2f}</text>')
+
+    lines.append('  <line x1="480" y1="336" x2="882" y2="336" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="360" class="subtitle" style="font-size:9px">Honest 10-Gate Verdict (Exp734-736):</text>')
+    lines.append('  <text x="482" y="384" class="axis" style="font-size:7.1px;fill:#dc2626">• Latin 1-Line SOV fails (3/10: StInt=+0.58, d1Rep=-0.23).</text>')
+    lines.append('  <text x="482" y="404" class="axis" style="font-size:7.1px;fill:#d97706">• Hoax6_DiagramAware reaches 8/10 (d1Rep=+9.25) vs MS408 9/10,</text>')
+    lines.append('  <text x="482" y="420" class="axis" style="font-size:7.1px;fill:#d97706">  yet misses positive d0 repeat (-0.86 vs +0.49) &amp; WParaZ (+1.79).</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 736 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.111.0 (Exp734-736): Unrestricted W_last catches freq-floor confound (0/5); MS408 decay separates from Latin &amp; TS; Hoax6 8/10 vs MS408 9/10 &amp; Latin 3/10.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21716,6 +21783,9 @@ def generate_figures() -> list[Path]:
     r731 = json.loads((RESULTS_DIR / "exp731_suffix_controlled_6class_diagram_wlast_lock.json").read_text(encoding="utf-8"))
     r732 = json.loads((RESULTS_DIR / "exp732_multiline_decay_halflife_of_stem_echo_and_exact_repeat.json").read_text(encoding="utf-8"))
     r733 = json.loads((RESULTS_DIR / "exp733_230fig_milestone_zeroshot_physical_feature_transfer_to_unseen_diagrams.json").read_text(encoding="utf-8"))
+    r734 = json.loads((RESULTS_DIR / "exp734_wlast_diagram_label_share_across_5_prose_sections.json").read_text(encoding="utf-8"))
+    r735 = json.loads((RESULTS_DIR / "exp735_3timescale_decay_curve_vs_latin_and_timm_schinner.json").read_text(encoding="utf-8"))
+    r736 = json.loads((RESULTS_DIR / "exp736_1line_structured_latin_record_vs_diagram_aware_hoax_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21948,6 +22018,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig228_exp725_727_725exp_milestone_echo_lenctrl_and_8of8_hoax.svg", build_fig228_exp725_727(r725, r726, r727)),
         (FIGURES_DIR / "fig229_exp728_730_730exp_milestone_6class_echo_and_5locks.svg", build_fig229_exp728_730(r728, r729, r730)),
         (FIGURES_DIR / "fig230_exp731_733_230fig_milestone_sufctrl_decay_and_zeroshot.svg", build_fig230_exp731_733(r731, r732, r733)),
+        (FIGURES_DIR / "fig231_exp734_736_wlast_catch_decay_ext_and_10gate.svg", build_fig231_exp734_736(r734, r735, r736)),
     ]
     written = []
     for path, content in outputs:
