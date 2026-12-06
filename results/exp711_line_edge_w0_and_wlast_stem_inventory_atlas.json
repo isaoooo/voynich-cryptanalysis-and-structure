@@ -1,0 +1,124 @@
+{
+  "experiment": "Exp711_Line_Edge_w0_and_wLast_Stem_Inventory_Atlas",
+  "ablation_order_bits": {
+    "Full": 0.1477,
+    "Drop_w0": 0.085,
+    "Drop_wLast": 0.1213,
+    "Drop_Both": 0.0374
+  },
+  "blind_odd_even_edge_enrichment": {
+    "n_stems_ge25": 89,
+    "w0_spearman_r": 0.7419,
+    "w0_p": 9.050004187937368e-17,
+    "wLast_spearman_r": 0.4896,
+    "wLast_p": 1.1205573273322997e-06
+  },
+  "top8_w0_enriched_stems": [
+    {
+      "stem": "cheo",
+      "w0_n": 20,
+      "int_n": 6,
+      "log2_or": 4.4
+    },
+    {
+      "stem": "tsh",
+      "w0_n": 24,
+      "int_n": 12,
+      "log2_or": 3.71
+    },
+    {
+      "stem": "she",
+      "w0_n": 41,
+      "int_n": 23,
+      "log2_or": 3.56
+    },
+    {
+      "stem": "che",
+      "w0_n": 70,
+      "int_n": 41,
+      "log2_or": 3.51
+    },
+    {
+      "stem": "ched",
+      "w0_n": 15,
+      "int_n": 12,
+      "log2_or": 3.05
+    },
+    {
+      "stem": "pched",
+      "w0_n": 15,
+      "int_n": 13,
+      "log2_or": 2.94
+    },
+    {
+      "stem": "sh",
+      "w0_n": 80,
+      "int_n": 77,
+      "log2_or": 2.8
+    },
+    {
+      "stem": "tch",
+      "w0_n": 63,
+      "int_n": 72,
+      "log2_or": 2.55
+    }
+  ],
+  "top8_wLast_enriched_stems": [
+    {
+      "stem": "lo",
+      "wLast_n": 13,
+      "int_n": 13,
+      "log2_or": 2.74
+    },
+    {
+      "stem": "an",
+      "wLast_n": 14,
+      "int_n": 22,
+      "log2_or": 2.11
+    },
+    {
+      "stem": "ld",
+      "wLast_n": 17,
+      "int_n": 31,
+      "log2_or": 1.9
+    },
+    {
+      "stem": "l",
+      "wLast_n": 148,
+      "int_n": 276,
+      "log2_or": 1.85
+    },
+    {
+      "stem": "ls",
+      "wLast_n": 13,
+      "int_n": 28,
+      "log2_or": 1.67
+    },
+    {
+      "stem": "r",
+      "wLast_n": 96,
+      "int_n": 235,
+      "log2_or": 1.46
+    },
+    {
+      "stem": "a",
+      "wLast_n": 290,
+      "int_n": 741,
+      "log2_or": 1.39
+    },
+    {
+      "stem": "y",
+      "wLast_n": 35,
+      "int_n": 93,
+      "log2_or": 1.35
+    }
+  ],
+  "summary": {
+    "full_bits": 0.1477,
+    "drop_w0_bits": 0.085,
+    "drop_wLast_bits": 0.1213,
+    "w0_oe_r": 0.7419,
+    "wLast_oe_r": 0.4896
+  },
+  "historical_plaintext_words_claimed": 0
+}

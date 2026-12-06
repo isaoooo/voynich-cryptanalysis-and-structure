@@ -1,0 +1,46 @@
+{
+  "experiment": "Exp710_CurrierA_Negative_Interior_Stem_Order_Cause",
+  "results": {
+    "MS408_All": {
+      "name": "MS408_All",
+      "n_lines": 3143,
+      "adj_same_stem_obs_pct": 7.87,
+      "adj_same_stem_shuf_pct": 7.65,
+      "adj_same_stem_ratio": 1.029,
+      "adj_same_stem_z": 1.67,
+      "full_vocab_asym_order_bits": 0.0068,
+      "top50_sym_order_bits": 0.0263,
+      "top50_asym_order_bits": 0.0424
+    },
+    "MS408_Currier_A": {
+      "name": "MS408_Currier_A",
+      "n_lines": 1045,
+      "adj_same_stem_obs_pct": 5.77,
+      "adj_same_stem_shuf_pct": 5.65,
+      "adj_same_stem_ratio": 1.022,
+      "adj_same_stem_z": 0.44,
+      "full_vocab_asym_order_bits": -0.0391,
+      "top50_sym_order_bits": 0.028,
+      "top50_asym_order_bits": 0.0305
+    },
+    "MS408_Currier_B": {
+      "name": "MS408_Currier_B",
+      "n_lines": 2057,
+      "adj_same_stem_obs_pct": 8.7,
+      "adj_same_stem_shuf_pct": 8.41,
+      "adj_same_stem_ratio": 1.035,
+      "adj_same_stem_z": 1.54,
+      "full_vocab_asym_order_bits": 0.0539,
+      "top50_sym_order_bits": 0.0127,
+      "top50_asym_order_bits": 0.0282
+    }
+  },
+  "summary": {
+    "curA_adj_rep_ratio": 1.022,
+    "curA_adj_rep_z": 0.44,
+    "curA_top50_sym_bits": 0.028,
+    "curB_top50_sym_bits": 0.0127,
+    "all_top50_sym_bits": 0.0263
+  },
+  "historical_plaintext_words_claimed": 0
+}

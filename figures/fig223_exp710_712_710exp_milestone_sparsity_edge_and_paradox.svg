@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 223 (710-Experiment Milestone): Currier A Sparsity Diagnosis (exp710), Line-Edge Stem Atlas (exp711) &amp; Zero-Interior-Order Paradox Showdown (exp712)">
+  <title>Figure 223 (710-Experiment Milestone): Currier A Sparsity Diagnosis (exp710), Line-Edge Stem Atlas (exp711) &amp; Zero-Interior-Order Paradox Showdown (exp712)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 223 (710-Exp Milestone) — Interior Sparsity (exp710), Edge Stems (exp711) &amp; Paradox Showdown (exp712)</text>
+  <text x="28" y="53" class="note">Top-50 interior stem order is +0.013..+0.028b (~0); w_0 drives most edge order (r=+0.742); TopicBag+StatefulSeam hits 5/6 &amp; matches MS408 Fano/Wrap/sdL1/sdL2.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp710: Currier A Negative Order Diagnosis (Sparsity, Not Anti-Rep)</text>
+  <text x="128.0" y="122" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">All Top-50 Int</text>
+  <rect x="136.0" y="113" width="47.3" height="10" rx="2" fill="#2563eb"/>
+  <text x="188.3" y="122" class="val" style="font-size:7.1px">+0.0263b (adjRep 1.03x z=+1.7)</text>
+  <text x="128.0" y="150" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">CurA Top-50 Int</text>
+  <rect x="136.0" y="141" width="50.4" height="10" rx="2" fill="#059669"/>
+  <text x="191.4" y="150" class="val" style="font-size:7.1px">+0.0280b (adjRep 1.02x z=+0.4)</text>
+  <text x="128.0" y="178" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">CurB Top-50 Int</text>
+  <rect x="136.0" y="169" width="22.9" height="10" rx="2" fill="#7c3aed"/>
+  <text x="163.9" y="178" class="val" style="font-size:7.1px">+0.0127b (adjRep 1.03x z=+1.5)</text>
+  <text x="40" y="218" class="axis" style="font-size:7.3px;fill:#334155">Removing rare/OOV stems erases CurA -0.275b -&gt; +0.028b (~0);</text>
+  <text x="40" y="236" class="axis" style="font-size:7.3px;fill:#334155">adjacent same-stem repetition matches random shuffle (1.02-1.03x, NULL).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp711: Line-Edge (w_0 vs w_Last) Stem Order &amp; Blind O-&gt;E</text>
+  <text x="124.0" y="328" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Full Line</text>
+  <rect x="132.0" y="319" width="125.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="262.5" y="328" class="val" style="font-size:7.1px">+0.1477b (100%)</text>
+  <text x="124.0" y="351" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Drop w_Last</text>
+  <rect x="132.0" y="342" width="103.1" height="10" rx="2" fill="#0284c7"/>
+  <text x="240.1" y="351" class="val" style="font-size:7.1px">+0.1213b (keeps w_0)</text>
+  <text x="124.0" y="374" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Drop w_0</text>
+  <rect x="132.0" y="365" width="72.2" height="10" rx="2" fill="#d97706"/>
+  <text x="209.2" y="374" class="val" style="font-size:7.1px">+0.0850b (loses 42%)</text>
+  <text x="124.0" y="397" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Drop Both</text>
+  <rect x="132.0" y="388" width="31.8" height="10" rx="2" fill="#dc2626"/>
+  <text x="168.8" y="397" class="val" style="font-size:7.1px">+0.0374b (edges removed)</text>
+  <text x="40" y="438" class="val" style="font-size:7.3px;fill:#059669">Blind O-&gt;E (89 stems): w_0 r=+0.742 (cheo/tsh/she) | w_Last r=+0.490 (lo/an/ld)</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp712 (710-Exp): 6-Gate Zero-Interior-Order Paradox</text>
+  <text x="482" y="106" class="axis" style="font-size:7.1px;fill:#64748b">Joint gates: StInt&lt;=0.10, AfInt&gt;=0.06, Wrap&lt;=20%, sdL1&gt;=4, sdL2&lt;=2.5, Fano&gt;=1.10:</text>
+  <text x="602.0" y="136" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">MS408 Real</text>
+  <rect x="610.0" y="126" width="86.0" height="12" rx="2" fill="#059669"/>
+  <text x="701.0" y="136" class="val" style="font-size:6.9px">6/6 | StInt=-0.04 W=1% F=1.21</text>
+  <text x="602.0" y="178" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Latin Macer</text>
+  <rect x="610.0" y="168" width="43.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="658.0" y="178" class="val" style="font-size:6.9px">3/6 | StInt=+0.74 W=0% F=1.06</text>
+  <text x="602.0" y="220" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Mech1 RechunkLat</text>
+  <rect x="610.0" y="210" width="28.7" height="12" rx="2" fill="#dc2626"/>
+  <text x="643.7" y="220" class="val" style="font-size:6.9px">2/6 | StInt=+0.07 W=792% F=1.00</text>
+  <text x="602.0" y="262" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Mech2 SelfCite</text>
+  <rect x="610.0" y="252" width="71.7" height="12" rx="2" fill="#d97706"/>
+  <text x="686.7" y="262" class="val" style="font-size:6.9px">5/6 | StInt=-0.23 W=382% F=7.13</text>
+  <text x="602.0" y="304" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Mech3 TopicBag</text>
+  <rect x="610.0" y="294" width="71.7" height="12" rx="2" fill="#2563eb"/>
+  <text x="686.7" y="304" class="val" style="font-size:6.9px">5/6 | StInt=-0.02 W=0% F=1.17</text>
+  <text x="602.0" y="346" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Mech4 OrderLat</text>
+  <rect x="610.0" y="336" width="43.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="658.0" y="346" class="val" style="font-size:6.9px">3/6 | StInt=+0.86 W=0% F=1.00</text>
+  <line x1="480" y1="398" x2="882" y2="398" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="416" class="axis" style="font-size:7.1px;fill:#dc2626">• Mech1 (Rechunk Latin 2/6) &amp; Mech4 (Ordered Latin 3/6) FALSIFIED.</text>
+  <text x="482" y="432" class="axis" style="font-size:7.1px;fill:#d97706">• Mech2 (Self-Citation 5/6) fails Wrap (382%) &amp; explodes Fano (7.13).</text>
+  <text x="482" y="448" class="axis" style="font-size:7.1px;fill:#2563eb">• Mech3 (TopicBag + StatefulSeam 5/6) matches StInt/Wrap/sdL1/sdL2/Fano (1.17),</text>
+  <text x="482" y="462" class="axis" style="font-size:7.1px;fill:#2563eb">  missing only AfInt by 0.009b (+0.051b vs 0.060b). (0 plaintext words claimed)</text>
+  <text x="28" y="498" class="note">v15.103.0 (710-Exp Milestone, Exp710-712): Interior stem order is ~0 (+0.026b); TopicBag+StatefulSeam is the only tested mechanism matching MS408 Fano, Wrap, sdL1 &amp; StInt.</text>
+</svg>

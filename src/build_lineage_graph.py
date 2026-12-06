@@ -326,6 +326,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (706, 707, "derived_from", "Edge vs strictly interior stem order: removing w_0/w_{L-1} collapses MS408 interior stem order to -0.035b (0% vs Euro4 +0.62..+0.95b), while interior Affix order survives (+0.100b, CurB +0.167b)"),
     (705, 708, "derived_from", "Shared-stem Currier A/B seam shift control: 104 shared stems reproduce full ΔPMI (B-A) at r=+0.8987 (p=4.0e-45, 87.0% same direction)"),
     (706, 709, "synthesizes", "12-system offline showdown on 4D (StemOrder, AffixOrder, StemShare, Antisym) plane: Timm-Schinner (0.379) & Greshko Naibbe (0.775) sit closest on stem-order collapse while all 5 natural languages sit at d4D=2.02-3.56"),
+    (707, 710, "derived_from", "Currier A negative interior stem order diagnosis: rare-stem sparsity, NOT anti-repetition (adjRep 1.02-1.03x NULL; Top-50 interior stem order +0.013..+0.028b ~0)"),
+    (707, 711, "derived_from", "Line-edge w_0 vs w_Last stem inventory: dropping w_0 removes 42% of stem order; blind O->E w_0 r=+0.742 (cheo/tsh/she) & w_Last r=+0.490 (lo/an/ld)"),
+    (709, 712, "synthesizes", "710-Exp Milestone 6-gate paradox showdown: falsifies Homophonic Rechunk Latin (2/6) & Ordered Latin+Stateful (3/6); Self-Citation fails Wrap (382%) & Fano (7.13); TopicBag+StatefulSeam hits 5/6 matching StInt/Wrap/sdL1/sdL2/Fano"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

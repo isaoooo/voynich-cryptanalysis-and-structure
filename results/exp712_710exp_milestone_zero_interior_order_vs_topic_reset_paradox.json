@@ -1,0 +1,129 @@
+{
+  "experiment": "Exp712_710Exp_Milestone_ZeroInteriorOrder_vs_TopicReset_Paradox",
+  "milestone": "710-Experiment Milestone",
+  "systems": [
+    {
+      "name": "MS408_All_SelFused",
+      "stem_interior_bits": -0.0372,
+      "affix_interior_bits": 0.0972,
+      "wrap_ret_pct": 1.2,
+      "inline_mi_bits": 0.1777,
+      "sdL1_z": 15.01,
+      "sdL2_z": -0.5,
+      "fano": 1.214,
+      "gates": {
+        "G1_ZeroInteriorStem_le_010b": true,
+        "G2_PosInteriorAffix_ge_006b": true,
+        "G3_WrapReset_le_20pct": true,
+        "G4_SlotDemeanedLag1_z_ge_4": true,
+        "G5_Lag2Null_le_25": true,
+        "G6_TopicFano_ge_110": true
+      },
+      "n_gates_passed": 6
+    },
+    {
+      "name": "Real_Latin_Macer_1Line",
+      "stem_interior_bits": 0.7387,
+      "affix_interior_bits": 0.29,
+      "wrap_ret_pct": 0.0,
+      "inline_mi_bits": 0.2132,
+      "sdL1_z": -6.15,
+      "sdL2_z": 1.11,
+      "fano": 1.058,
+      "gates": {
+        "G1_ZeroInteriorStem_le_010b": false,
+        "G2_PosInteriorAffix_ge_006b": true,
+        "G3_WrapReset_le_20pct": true,
+        "G4_SlotDemeanedLag1_z_ge_4": false,
+        "G5_Lag2Null_le_25": true,
+        "G6_TopicFano_ge_110": false
+      },
+      "n_gates_passed": 3
+    },
+    {
+      "name": "Mech1_Homophonic_Rechunk_Latin",
+      "stem_interior_bits": 0.0671,
+      "affix_interior_bits": 0.0058,
+      "wrap_ret_pct": 792.5,
+      "inline_mi_bits": 0.0014,
+      "sdL1_z": 3.18,
+      "sdL2_z": -6.86,
+      "fano": 1.002,
+      "gates": {
+        "G1_ZeroInteriorStem_le_010b": true,
+        "G2_PosInteriorAffix_ge_006b": false,
+        "G3_WrapReset_le_20pct": false,
+        "G4_SlotDemeanedLag1_z_ge_4": false,
+        "G5_Lag2Null_le_25": true,
+        "G6_TopicFano_ge_110": false
+      },
+      "n_gates_passed": 2
+    },
+    {
+      "name": "Mech2_SelfCitation_LineReset",
+      "stem_interior_bits": -0.2318,
+      "affix_interior_bits": 0.0792,
+      "wrap_ret_pct": 382.0,
+      "inline_mi_bits": 0.0047,
+      "sdL1_z": 5.18,
+      "sdL2_z": 1.64,
+      "fano": 7.135,
+      "gates": {
+        "G1_ZeroInteriorStem_le_010b": true,
+        "G2_PosInteriorAffix_ge_006b": true,
+        "G3_WrapReset_le_20pct": false,
+        "G4_SlotDemeanedLag1_z_ge_4": true,
+        "G5_Lag2Null_le_25": true,
+        "G6_TopicFano_ge_110": true
+      },
+      "n_gates_passed": 5
+    },
+    {
+      "name": "Mech3_TopicBag_StatefulSeam",
+      "stem_interior_bits": -0.0245,
+      "affix_interior_bits": 0.0514,
+      "wrap_ret_pct": 0.0,
+      "inline_mi_bits": 0.0522,
+      "sdL1_z": 23.63,
+      "sdL2_z": -0.65,
+      "fano": 1.17,
+      "gates": {
+        "G1_ZeroInteriorStem_le_010b": true,
+        "G2_PosInteriorAffix_ge_006b": false,
+        "G3_WrapReset_le_20pct": true,
+        "G4_SlotDemeanedLag1_z_ge_4": true,
+        "G5_Lag2Null_le_25": true,
+        "G6_TopicFano_ge_110": true
+      },
+      "n_gates_passed": 5
+    },
+    {
+      "name": "Mech4_OrderedLatin_StatefulSeam",
+      "stem_interior_bits": 0.8615,
+      "affix_interior_bits": 0.0096,
+      "wrap_ret_pct": 0.0,
+      "inline_mi_bits": 0.0452,
+      "sdL1_z": 10.92,
+      "sdL2_z": -0.09,
+      "fano": 0.997,
+      "gates": {
+        "G1_ZeroInteriorStem_le_010b": false,
+        "G2_PosInteriorAffix_ge_006b": false,
+        "G3_WrapReset_le_20pct": true,
+        "G4_SlotDemeanedLag1_z_ge_4": true,
+        "G5_Lag2Null_le_25": true,
+        "G6_TopicFano_ge_110": false
+      },
+      "n_gates_passed": 3
+    }
+  ],
+  "summary": {
+    "ms408_gates_of_6": 6,
+    "macer_gates_of_6": 3,
+    "mech1_homophonic_rechunk_gates_of_6": 2,
+    "mech2_selfcitation_gates_of_6": 5,
+    "mech3_topicbag_stateful_gates_of_6": 5,
+    "mech4_orderedlatin_stateful_gates_of_6": 3
+  },
+  "historical_plaintext_words_claimed": 0
+}

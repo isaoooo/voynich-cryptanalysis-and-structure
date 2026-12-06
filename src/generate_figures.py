@@ -20397,6 +20397,89 @@ def build_fig222_exp707_709(r707: dict, r708: dict, r709: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig223_exp710_712(r710: dict, r711: dict, r712: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 223 (710-Experiment Milestone): Currier A Sparsity Diagnosis (exp710), Line-Edge Stem Atlas (exp711) & Zero-Interior-Order Paradox Showdown (exp712)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 223 (710-Exp Milestone) — Interior Sparsity (exp710), Edge Stems (exp711) &amp; Paradox Showdown (exp712)</text>')
+    lines.append('  <text x="28" y="53" class="note">Top-50 interior stem order is +0.013..+0.028b (~0); w_0 drives most edge order (r=+0.742); TopicBag+StatefulSeam hits 5/6 &amp; matches MS408 Fano/Wrap/sdL1/sdL2.</text>')
+
+    # Panel A (Top-Left): Exp710 Interior Stem Sparsity & Repetition
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp710: Currier A Negative Order Diagnosis (Sparsity, Not Anti-Rep)</text>')
+    res710 = r710["results"]
+    a_rows = [
+        ("All Top-50 Int", res710["MS408_All"]["top50_sym_order_bits"], f"{res710['MS408_All']['top50_sym_order_bits']:+.4f}b (adjRep {res710['MS408_All']['adj_same_stem_ratio']:.2f}x z={res710['MS408_All']['adj_same_stem_z']:+.1f})", "#2563eb"),
+        ("CurA Top-50 Int", res710["MS408_Currier_A"]["top50_sym_order_bits"], f"{res710['MS408_Currier_A']['top50_sym_order_bits']:+.4f}b (adjRep {res710['MS408_Currier_A']['adj_same_stem_ratio']:.2f}x z={res710['MS408_Currier_A']['adj_same_stem_z']:+.1f})", "#059669"),
+        ("CurB Top-50 Int", res710["MS408_Currier_B"]["top50_sym_order_bits"], f"{res710['MS408_Currier_B']['top50_sym_order_bits']:+.4f}b (adjRep {res710['MS408_Currier_B']['adj_same_stem_ratio']:.2f}x z={res710['MS408_Currier_B']['adj_same_stem_z']:+.1f})", "#7c3aed"),
+    ]
+    ax0 = 136.0
+    for idx, (lbl, bv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 28
+        bw = min(max(bv * 1800.0, 5.0), 80.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="218" class="axis" style="font-size:7.3px;fill:#334155">Removing rare/OOV stems erases CurA -0.275b -&gt; +0.028b (~0);</text>')
+    lines.append('  <text x="40" y="236" class="axis" style="font-size:7.3px;fill:#334155">adjacent same-stem repetition matches random shuffle (1.02-1.03x, NULL).</text>')
+
+    # Panel B (Bottom-Left): Exp711 Line-Edge Stem Order Decomposition
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp711: Line-Edge (w_0 vs w_Last) Stem Order &amp; Blind O-&gt;E</text>')
+    ab711 = r711["ablation_order_bits"]
+    b_rows = [
+        ("Full Line", ab711["Full"], f"{ab711['Full']:+.4f}b (100%)", "#2563eb"),
+        ("Drop w_Last", ab711["Drop_wLast"], f"{ab711['Drop_wLast']:+.4f}b (keeps w_0)", "#0284c7"),
+        ("Drop w_0", ab711["Drop_w0"], f"{ab711['Drop_w0']:+.4f}b (loses 42%)", "#d97706"),
+        ("Drop Both", ab711["Drop_Both"], f"{ab711['Drop_Both']:+.4f}b (edges removed)", "#dc2626"),
+    ]
+    bx0 = 132.0
+    for idx, (lbl, bv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 23
+        bw = min(max(bv * 850.0, 5.0), 140.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    oe711 = r711["blind_odd_even_edge_enrichment"]
+    lines.append(f'  <text x="40" y="438" class="val" style="font-size:7.3px;fill:#059669">Blind O-&gt;E (89 stems): w_0 r={oe711["w0_spearman_r"]:+.3f} (cheo/tsh/she) | w_Last r={oe711["wLast_spearman_r"]:+.3f} (lo/an/ld)</text>')
+
+    # Panel C (Right): Exp712 6-Gate Core Paradox Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp712 (710-Exp): 6-Gate Zero-Interior-Order Paradox</text>')
+    lines.append('  <text x="482" y="106" class="axis" style="font-size:7.1px;fill:#64748b">Joint gates: StInt&lt;=0.10, AfInt&gt;=0.06, Wrap&lt;=20%, sdL1&gt;=4, sdL2&lt;=2.5, Fano&gt;=1.10:</text>')
+    cx0 = 610.0
+    for idx, sr in enumerate(r712["systems"]):
+        yc = 132 + idx * 42
+        g = sr["n_gates_passed"]
+        bw = max(8.0, (g / 6.0) * 86.0)
+        col = "#059669" if g == 6 else ("#2563eb" if "TopicBag" in sr["name"] else ("#d97706" if g >= 5 else "#dc2626"))
+        snm = (
+            sr["name"]
+            .replace("MS408_All_SelFused", "MS408 Real")
+            .replace("Real_Latin_Macer_1Line", "Latin Macer")
+            .replace("Mech1_Homophonic_Rechunk_Latin", "Mech1 RechunkLat")
+            .replace("Mech2_SelfCitation_LineReset", "Mech2 SelfCite")
+            .replace("Mech3_TopicBag_StatefulSeam", "Mech3 TopicBag")
+            .replace("Mech4_OrderedLatin_StatefulSeam", "Mech4 OrderLat")
+        )
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">{escape(snm)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        info = f"{g}/6 | StInt={sr['stem_interior_bits']:+.2f} W={sr['wrap_ret_pct']:.0f}% F={sr['fano']:.2f}"
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(info)}</text>')
+
+    lines.append('  <line x1="480" y1="398" x2="882" y2="398" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="416" class="axis" style="font-size:7.1px;fill:#dc2626">• Mech1 (Rechunk Latin 2/6) &amp; Mech4 (Ordered Latin 3/6) FALSIFIED.</text>')
+    lines.append('  <text x="482" y="432" class="axis" style="font-size:7.1px;fill:#d97706">• Mech2 (Self-Citation 5/6) fails Wrap (382%) &amp; explodes Fano (7.13).</text>')
+    lines.append('  <text x="482" y="448" class="axis" style="font-size:7.1px;fill:#2563eb">• Mech3 (TopicBag + StatefulSeam 5/6) matches StInt/Wrap/sdL1/sdL2/Fano (1.17),</text>')
+    lines.append('  <text x="482" y="462" class="axis" style="font-size:7.1px;fill:#2563eb">  missing only AfInt by 0.009b (+0.051b vs 0.060b). (0 plaintext words claimed)</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.103.0 (710-Exp Milestone, Exp710-712): Interior stem order is ~0 (+0.026b); TopicBag+StatefulSeam is the only tested mechanism matching MS408 Fano, Wrap, sdL1 &amp; StInt.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21095,6 +21178,9 @@ def generate_figures() -> list[Path]:
     r707 = json.loads((RESULTS_DIR / "exp707_ms408_stem_order_edge_vs_interior_decomposition.json").read_text(encoding="utf-8"))
     r708 = json.loads((RESULTS_DIR / "exp708_currier_ab_seam_shifts_on_shared_stems.json").read_text(encoding="utf-8"))
     r709 = json.loads((RESULTS_DIR / "exp709_12system_offline_showdown_on_stem_vs_affix_order_plane.json").read_text(encoding="utf-8"))
+    r710 = json.loads((RESULTS_DIR / "exp710_currierA_negative_interior_stem_order_cause.json").read_text(encoding="utf-8"))
+    r711 = json.loads((RESULTS_DIR / "exp711_line_edge_w0_and_wlast_stem_inventory_atlas.json").read_text(encoding="utf-8"))
+    r712 = json.loads((RESULTS_DIR / "exp712_710exp_milestone_zero_interior_order_vs_topic_reset_paradox.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21319,6 +21405,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig220_exp701_703_220fig_milestone_scribe_seam_selective_and_peeled_stems.svg", build_fig220_exp701_703(r701, r702, r703)),
         (FIGURES_DIR / "fig221_exp704_706_section_asymmetry_ab_diff_and_stem_affix_bits.svg", build_fig221_exp704_706(r704, r705, r706)),
         (FIGURES_DIR / "fig222_exp707_709_interior_stem_order_shared_ab_and_12sys_map.svg", build_fig222_exp707_709(r707, r708, r709)),
+        (FIGURES_DIR / "fig223_exp710_712_710exp_milestone_sparsity_edge_and_paradox.svg", build_fig223_exp710_712(r710, r711, r712)),
     ]
     written = []
     for path, content in outputs:

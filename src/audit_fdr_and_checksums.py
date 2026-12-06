@@ -658,6 +658,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r707 = load("exp707_ms408_stem_order_edge_vs_interior_decomposition.json")
     r708 = load("exp708_currier_ab_seam_shifts_on_shared_stems.json")
     r709 = load("exp709_12system_offline_showdown_on_stem_vs_affix_order_plane.json")
+    r710 = load("exp710_currierA_negative_interior_stem_order_cause.json")
+    r711 = load("exp711_line_edge_w0_and_wlast_stem_inventory_atlas.json")
+    r712 = load("exp712_710exp_milestone_zero_interior_order_vs_topic_reset_paradox.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1924,6 +1927,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp705_blind_odd_even_delta_pmi_B_minus_A_spearman", "positive_claim", float(r705["blind_odd_even_delta_pmi_replication"]["p"])),
         ("exp708_shared_stems_A_vs_B_seam_pmi_spearman", "positive_claim", float(r708["shared_stems_A_vs_B_pmi"]["p"])),
         ("exp708_delta_pmi_full_vs_shared_stems_spearman", "positive_claim", float(r708["delta_pmi_full_vs_shared_stems"]["p"])),
+        ("exp711_w0_stem_enrichment_odd_even_spearman", "positive_claim", float(r711["blind_odd_even_edge_enrichment"]["w0_p"])),
+        ("exp711_wlast_stem_enrichment_odd_even_spearman", "positive_claim", float(r711["blind_odd_even_edge_enrichment"]["wLast_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

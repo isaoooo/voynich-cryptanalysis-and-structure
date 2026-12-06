@@ -587,6 +587,9 @@ def sync_paper_numbers() -> Path:
     r707 = load("exp707_ms408_stem_order_edge_vs_interior_decomposition.json")
     r708 = load("exp708_currier_ab_seam_shifts_on_shared_stems.json")
     r709 = load("exp709_12system_offline_showdown_on_stem_vs_affix_order_plane.json")
+    r710 = load("exp710_currierA_negative_interior_stem_order_cause.json")
+    r711 = load("exp711_line_edge_w0_and_wlast_stem_inventory_atlas.json")
+    r712 = load("exp712_710exp_milestone_zero_interior_order_vs_topic_reset_paradox.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1341,6 +1344,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenZeroSevenIntSt}}{{{r707['summary']['ms408_stem_interior_bits']:+.3f}}}",
         f"\\newcommand{{\\ExpSevenZeroEightShR}}{{{r708['summary']['delta_full_vs_shared_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSevenZeroNineRankOneD}}{{{r709['summary']['rank1_d4d']:.3f}}}",
+        f"\\newcommand{{\\ExpSevenOneZeroTopFiftyB}}{{{r710['summary']['all_top50_sym_bits']:+.4f}}}",
+        f"\\newcommand{{\\ExpSevenOneOneWZeroR}}{{{r711['summary']['w0_oe_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSevenOneTwoTopicG}}{{{r712['summary']['mech3_topicbag_stateful_gates_of_6']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 709,
-  "n_edges": 1036,
+  "n_nodes": 712,
+  "n_edges": 1039,
   "status_counts": {
     "refuted": 40,
-    "supported": 576,
+    "supported": 579,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 840,
+    "derived_from": 842,
     "refutes": 15,
-    "synthesizes": 148,
+    "synthesizes": 149,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -23857,7 +23857,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp710",
+          "exp_num": 710,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp711",
+          "exp_num": 711,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp708",
@@ -23911,6 +23922,82 @@
         {
           "exp_id": "Exp706",
           "exp_num": 706,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp712",
+          "exp_num": 712,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp710",
+      "exp_num": 710,
+      "title": "Exp710_CurrierA_Negative_Interior_Stem_Order_Cause",
+      "headline": "Exp710 (Solid 1): Why Was Currier A's Strictly Interior Stem Order Negative (-0.275b) in Exp707? ================================================================================================",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 223",
+      "script": "src/exp710_currierA_negative_interior_stem_order_cause.py",
+      "parents": [
+        {
+          "exp_id": "Exp707",
+          "exp_num": 707,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp711",
+      "exp_num": 711,
+      "title": "Exp711_Line_Edge_w0_and_wLast_Stem_Inventory_Atlas",
+      "headline": "Exp711 (Solid 2): Line-Edge (w_0 vs w_{L-1}) Stem Inventory & Contribution Decomposition ======================================================================================",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 223",
+      "script": "src/exp711_line_edge_w0_and_wlast_stem_inventory_atlas.py",
+      "parents": [
+        {
+          "exp_id": "Exp707",
+          "exp_num": 707,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp712",
+      "exp_num": 712,
+      "title": "Exp712_710Exp_Milestone_ZeroInteriorOrder_vs_TopicReset_Paradox",
+      "headline": "Exp712 (710-Experiment Milestone — Core Paradox Showdown) Which Origin Mechanism Simultaneously Produces",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 223",
+      "script": "src/exp712_710exp_milestone_zero_interior_order_vs_topic_reset_paradox.py",
+      "parents": [
+        {
+          "exp_id": "Exp709",
+          "exp_num": 709,
           "relation": "synthesizes"
         }
       ],
@@ -33240,6 +33327,33 @@
       "target_num": 709,
       "relation": "synthesizes",
       "note": "12-system offline showdown on 4D (StemOrder, AffixOrder, StemShare, Antisym) plane: Timm-Schinner (0.379) & Greshko Naibbe (0.775) sit closest on stem-order collapse while all 5 natural languages sit at d4D=2.02-3.56",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp707",
+      "target": "Exp710",
+      "source_num": 707,
+      "target_num": 710,
+      "relation": "derived_from",
+      "note": "Currier A negative interior stem order diagnosis: rare-stem sparsity, NOT anti-repetition (adjRep 1.02-1.03x NULL; Top-50 interior stem order +0.013..+0.028b ~0)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp707",
+      "target": "Exp711",
+      "source_num": 707,
+      "target_num": 711,
+      "relation": "derived_from",
+      "note": "Line-edge w_0 vs w_Last stem inventory: dropping w_0 removes 42% of stem order; blind O->E w_0 r=+0.742 (cheo/tsh/she) & w_Last r=+0.490 (lo/an/ld)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp709",
+      "target": "Exp712",
+      "source_num": 709,
+      "target_num": 712,
+      "relation": "synthesizes",
+      "note": "710-Exp Milestone 6-gate paradox showdown: falsifies Homophonic Rechunk Latin (2/6) & Ordered Latin+Stateful (3/6); Self-Citation fails Wrap (382%) & Fano (7.13); TopicBag+StatefulSeam hits 5/6 matching StInt/Wrap/sdL1/sdL2/Fano",
       "evidence_source": "curated"
     }
   ]
