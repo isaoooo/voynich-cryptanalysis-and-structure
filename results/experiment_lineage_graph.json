@@ -1,18 +1,18 @@
 {
-  "version": "15.56.0",
+  "version": "15.57.0",
   "is_dag_verified": true,
-  "n_nodes": 571,
-  "n_edges": 821,
+  "n_nodes": 574,
+  "n_edges": 827,
   "status_counts": {
     "refuted": 40,
-    "supported": 444,
+    "supported": 447,
     "null": 69,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 686,
+    "derived_from": 691,
     "refutes": 15,
-    "synthesizes": 97,
+    "synthesizes": 98,
     "narrows": 23
   },
   "theme_labels_ja": {
@@ -10860,6 +10860,11 @@
           "exp_id": "Exp571",
           "exp_num": 571,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp574",
+          "exp_num": 574,
+          "relation": "derived_from"
         }
       ]
     },
@@ -11168,6 +11173,11 @@
         {
           "exp_id": "Exp359",
           "exp_num": 359,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp574",
+          "exp_num": 574,
           "relation": "synthesizes"
         }
       ]
@@ -18808,7 +18818,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp572",
+          "exp_num": 572,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp562",
@@ -19066,7 +19082,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp572",
+          "exp_num": 572,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp570",
@@ -19125,6 +19147,102 @@
         {
           "exp_id": "Exp568",
           "exp_num": 568,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp573",
+          "exp_num": 573,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp574",
+          "exp_num": 574,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp572",
+      "exp_num": 572,
+      "title": "Exp572: Decomposing Independent Drivers of Paragraph-Level -edy vs -ey Register Switching",
+      "headline": "Exp572: Decomposing the Independent Drivers of Paragraph-Level `-edy` vs `-ey` Register Switching. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 177",
+      "script": "src/exp572_edy_ey_paragraph_register_drivers_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp561",
+          "exp_num": 561,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp569",
+          "exp_num": 569,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp573",
+      "exp_num": 573,
+      "title": "Exp573: Same-Stem Minimal-Pair Control (X+y vs X+ol/or) for Pharma @Lf Line-Position Split",
+      "headline": "Exp573: Same-Stem Minimal-Pair Control (`X+y` vs `X+ol/or`) for Pharma `@Lf` Line-Position Split. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 177",
+      "script": "src/exp573_same_stem_minimal_pairs_y_vs_ol_or_line_position_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp571",
+          "exp_num": 571,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp574",
+      "exp_num": 574,
+      "title": "Exp574: Zodiac Solstice -edy Confound Control, Circular Rings & f116v Physical Anchor",
+      "headline": "Exp574 (External Physical-Anchor Audit / 勝負手 — Zodiac Solstice `-edy` Confound Control, Circular Rings & `f116v` Marginalia) Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 177",
+      "script": "src/exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor.py",
+      "parents": [
+        {
+          "exp_id": "Exp327",
+          "exp_num": 327,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp336",
+          "exp_num": 336,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp571",
+          "exp_num": 571,
           "relation": "derived_from"
         }
       ],
@@ -23471,6 +23589,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp327",
+      "target": "Exp574",
+      "source_num": 327,
+      "target_num": 574,
+      "relation": "derived_from",
+      "note": "Cited in Exp574 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp328",
       "target": "Exp331",
       "source_num": 328,
@@ -23622,6 +23749,15 @@
       "relation": "synthesizes",
       "note": "Cited in Exp359 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp336",
+      "target": "Exp574",
+      "source_num": 336,
+      "target_num": 574,
+      "relation": "synthesizes",
+      "note": "Contrasts Zodiac ring -edy surge (p=0.0066) vs Exp336 ring V:a/V:e null (p=0.282)",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp338",
@@ -26459,6 +26595,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp561",
+      "target": "Exp572",
+      "source_num": 561,
+      "target_num": 572,
+      "relation": "derived_from",
+      "note": "Cited in Exp572 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp562",
       "target": "Exp565",
       "source_num": 562,
@@ -26519,6 +26664,33 @@
       "target_num": 571,
       "relation": "derived_from",
       "note": "Zodiac Pre-Solstice 0% -edy vs Post 12.6% (OR=3.71) & Pharma @Lf -y vs -ol/-or Q20 pos split (p=2e-9)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp569",
+      "target": "Exp572",
+      "source_num": 569,
+      "target_num": 572,
+      "relation": "derived_from",
+      "note": "Decomposes -edy/-ey register into Folio + Line-0 + Top->Bottom page drift (OOS R^2 0.139->0.271)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp571",
+      "target": "Exp573",
+      "source_num": 571,
+      "target_num": 573,
+      "relation": "derived_from",
+      "note": "14/14 unanimous same-stem X+y > X+ol/or (bare stem null p=0.705) proves pure suffix operator",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp571",
+      "target": "Exp574",
+      "source_num": 571,
+      "target_num": 574,
+      "relation": "derived_from",
+      "note": "Zodiac Post-Solstice -edy confirmed in 5/6 vs 0/6 folios AND circular rings (OR=2.80, p=0.0066)",
       "evidence_source": "curated"
     }
   ]

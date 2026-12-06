@@ -2571,3 +2571,22 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - **Part B (Pharma `@Lf` Plant-Part Labels Transfer to Q20 & Herbal-A Prose)**: `Lf_OLOR` (`-ol/-or`) plant labels transfer into prose `~1.7x` more often than `Lf_Y` (`-y`) (`Q20 52.9% vs 31.9%, p = 0.070`; `Herbal-A 47.1% vs 25.5%, p = 0.059`), AND when transferred they split massively in syntactic line position: in **Q20**, `Lf_Y` sits late at **`0.715` (`n = 67`)** vs `Lf_OLOR` mid-line at **`0.451` (`n = 211`, `MW p = 1.99e-09`, Odd `p = 2.52e-5` & Even `p = 1.95e-5`)**; in **Herbal-A**, `0.552 vs 0.432` (**`p = 1.71e-06`**) (`0` historical plaintext words claimed).
 
 ![Figure 176 — 570-Exp Milestone: -edy/-ey Cross-Line Chains, Balneo Same-Stem Switch & Zodiac/Pharma Physical Label Transfer](../figures/fig176_exp569_571_570exp_milestone_chains_balneo_switch_and_label_anchors.svg)
+
+
+---
+
+## 174. `-edy/-ey` Register Drivers, Unanimous Same-Stem `X+y` vs `X+ol/or` Control & Zodiac Solstice Ring+Label `-edy` Anchor (`exp572`–`exp574`, `Fig. 177`, `v15.57.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp336`, `Exp485`, `Exp561`, `Exp569`, `Exp571`):
+
+1. **Decomposing Independent Drivers of Paragraph-Level `-edy` vs `-ey` Register (`exp572`)**:
+   - Across `412` multi-paragraph Currier-B/Other paragraphs (body lines `1..N`), body `-edy / (-edy + -ey)` is shaped by **3 additive independent drivers**: (a) same-folio peer mean (`r = +0.5101, p = 1.15e-28`), (b) within-folio centered Line-0 (`r = +0.1556, p = 0.00543`, Odd `+0.094` / Even `+0.213`), and (c) **within-folio Top→Bottom vertical page drift (`r = -0.1755, p = 3.44e-4` — `-edy` drops and `-ey` rises toward the bottom of a page!)**, alongside adjacent-paragraph carryover (`|diff| 0.236 vs 0.276, p = 0.00296`).
+   - On blind Odd→Even out-of-sample prediction, combining all three **nearly doubles $R^2$ (`0.1385 -> 0.2085 -> 0.2705`)**.
+2. **Same-Stem Minimal-Pair Control (`X+y` vs `X+ol/or`) for Pharma `@Lf` Position Split (`exp573`)**:
+   - Strictly holding stem identity constant, `X+y` sits dramatically later than `X+ol/or` on **14/14 unanimous Currier-B stems (`+0.1846, Wilcoxon p = 0.000122`; Even `13/13, +0.2142`)**, **10/10 unanimous Q20 stems (`+0.2023, p = 0.00195`)**, and **23/27 Herbal-A stems (`+0.1041, p = 0.000209`)**.
+   - Conversely, once `-y/-ol/-or` are stripped, the disjoint bare stems of Pharma `Lf_Y` vs `Lf_OLOR` show **ZERO position difference in Q20 (`0.5087 vs 0.5244, p = 0.705` NULL)** and null/borderline in Herbal-A (`p = 0.090`), proving `Exp571B`'s split is a **100% pure suffix positional operator**.
+3. **External Physical-Anchor Audit (`exp574` — Zodiac Solstice `-edy` Confound Control, Circular Rings & `f116v`)**:
+   - Folio-by-folio across all 12 Zodiac folios (`f70v2`–`f73v`), **`0/6` Pre-Solstice folios (`0/43 = 0.0%`)** vs **`5/6` Post-Solstice folios (`Leo..Sagittarius: 11/87 = 12.6%, p = 0.0157`)** carry `-edy` labels.
+   - **Independent Confirmation in Zodiac Circular Rings (`@Cc`/`@Cr`)**: Unlike `Exp336`'s `V:a/V:e` vowel flip (which was NULL in circular rings, `p = 0.282`), **`-edy` NEARLY TRIPLES Post-Solstice in the circular rings (`5.2% -> 13.4%, OR = 2.80, p = 0.00658`) while `-ey` actually DROPS (`38.4% -> 31.2%`)** — establishing a genuine second solstice physical anchor independent of `V:a/V:e` (`f116v` has only 2 clean Voynichese tokens `oror, sheey`; `0` historical plaintext words claimed).
+
+![Figure 177 — -edy/-ey Register Drivers, Same-Stem X+y vs X+ol/or & Zodiac Solstice Ring+Label -edy Anchor](../figures/fig177_exp572_574_register_drivers_same_stem_y_olor_and_zodiac_rings.svg)

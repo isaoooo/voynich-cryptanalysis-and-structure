@@ -1,5 +1,5 @@
 {
-  "version": "15.56.0",
+  "version": "15.57.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -759,6 +759,9 @@
     "exp568_labels_edy_collapse_or": 0.1645,
     "exp569_linewrap_edy_ey_or": 2.4866,
     "exp570_balneo_shared_stem_y_or": 3.52,
-    "exp571_q20_lf_y_vs_olor_pos_p": 1.99e-09
+    "exp571_q20_lf_y_vs_olor_pos_p": 1.99e-09,
+    "exp572_oos_r2_folio_l0_vpos": 0.2705,
+    "exp573_same_stem_cb_y_vs_olor_diff": 0.1846,
+    "exp574_zodiac_ring_post_edy_or": 2.80
   }
 }

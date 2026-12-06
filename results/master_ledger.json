@@ -1,6 +1,6 @@
 {
-  "version": "15.56.0",
-  "n_experiments_indexed": 571,
+  "version": "15.57.0",
+  "n_experiments_indexed": 574,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Edy_Ey_Paragraph_Register_vs_Line0_Trigger",
-      "title_ja": "疑問1：Exp569で `-edy`/`-ey` 粘着連鎖は改行を跨いで段落単位のレジスタで持続し、行内の1語スイッチ語はないと判明した。では段落内で `-edy` 優位と `-ey` 優位を切り替えている主因は「1行目見出し（Exp561）」か「語幹・接頭辞の選択」か？（W4）",
-      "why_new_ja": "Exp569は改行跨ぎの持続（OR=2.49）と1語トリガー不在（p=0.175）を確定させた。次は段落全体の `-edy`/`-ey` 比率を最も強く説明する独立要因（1行目・直前段落・セクション内位置）を切り分ける。"
+      "id": "Q1_Page_Top_to_Bottom_Edy_to_Ey_Drift_Section_and_Scribe",
+      "title_ja": "疑問1：Exp572で新発見した「同一ページ内で上の段落ほど `-edy`、下の段落ほど `-ey` へ寄る縦ドリフト（r=-0.176, p=3.4e-4）」は、Q20・Balneo・Herbal-B のどの章・どの書記でも起きるのか？また表（recto）と裏（verso）で連続するか（疲労・インク・構造の切り分け）？（W4）",
+      "why_new_ja": "Exp52/465は文字誤記や左余白ループにページ上下の疲労がないと証明済み。にもかかわらず段落の `-edy -> -ey` 比率だけがページ上から下へ有意に傾く原因（章構造か、見開き進行か）は未解明。"
     },
     {
-      "id": "Q2_Pharma_Lf_Y_vs_OLOR_Same_Stem_Minimal_Pairs",
-      "title_ja": "疑問2：Exp571後半で薬学植物ラベル `@Lf` の `-y` 語はQ20本文の終盤（0.715）、`-ol/-or` 語は中盤（0.451, p=2e-9）へ分離すると確定した。これは語幹の違いではなく「同じ語幹に `-y` vs `-ol/-or` が付いたときの位置差」か、それとも別語幹（異なる植物部位・役割）か？（W3/W4）",
-      "why_new_ja": "Exp571は薬学ラベルの `-y` 対 `-ol/-or` がQ20・薬草Aの両方で明確に行位置を分けることを証明したが、同一語幹統制（最小対）で接尾辞自身の位置効果と語幹の性質を切り分ける検証は未実施。"
+      "id": "Q2_Complete_6Suffix_Same_Stem_Positional_Ladder",
+      "title_ja": "疑問2：Exp563（`-edy > -ey`）と Exp573（14/14全勝 `-y > -ol/-or`）で、同一語幹最小対による純粋な接尾辞位置文法が次々確定した。6大接尾辞（`-edy, -ey, -in, -or, -ol, -y`）の全15ペアを同一語幹最小対だけで完全統合し、行内位置・次語 `qo-`・直前語の完全な「6接尾辞最小対文法表」を構築できるか？（W4）",
+      "why_new_ja": "これまで個別の2組ずつ（`-edy vs -ey`, `-y vs -ol/-or`）を最小対で確定させたが、6接尾辞すべての同一語幹最小対を一括統合した決定版テーブル（Odd→Even再現付き）は未構築。"
     },
     {
-      "id": "Q3_External_Zodiac_Solstice_Edy_vs_VaVe_and_f116v_Anchor",
-      "title_ja": "疑問3：【外部勝負手枠】Exp571前半で黄道帯 `@Lz` の夏至前 `-edy 0.0%` vs 夏至後 `12.6%`（OR=3.71, p=0.015）を発見した。これは `Exp327/485` の夏至/冬至 `V:a <-> V:e` 反転と独立の第2物理アンカーか、それとも同じ書記・方言（Currier A/B）切替の反映か？さらに黄道12ヶ月の円環テキスト（`@Cc`/`@Cr`）と `f116v` 欄外語を直接照合して実体を見極める。（W3）",
-      "why_new_ja": "黄道帯の夏至境界はMS 408で最も確実な物理・暦アンカーの一つ。夏至後の `-edy` 急増が `V:a/V:e` 反転や書記切替と独立かを厳密統制し、円環本文（`@Cc`/`@Cr`）とも対照する。"
+      "id": "Q3_External_Zodiac_Solstice_Edy_Ring_vs_Scribe_and_Medieval_Almanac",
+      "title_ja": "疑問3：【外部勝負手枠】Exp574で黄道帯の夏至後 `-edy` 急増がラベル（0/6 vs 5/6葉）と円環本文（5.2%→13.4%, OR=2.80, p=0.0066）の両方で独立再現し、しかも `-ey` は逆に減少した。これは Davis 書記交替（Scribe 4等）や言語（Currier A/B）の切り替わりなのか、それとも同一書記内でも夏至を跨いで起きる純粋な暦・季節内容の切り替わりなのか？さらに実在の中世ラテン語黄道暦・月別農事／養生暦の「夏至前（春・種まき／採集）vs 夏至後（夏秋・収穫／調理）」の語彙・動詞比シフトと直接対照できるか？（W3）",
+      "why_new_ja": "Exp574が確立した第2夏至物理アンカーが「書記・方言境界」か「暦内容境界」かを決着させ、中世暦テクストとの外部対照へ繋ぐ最重要の一手。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568Aが示した通り、内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない。物理ラベルアンカー（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568Aが示した通り、内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない。黄道夏至ダブルアンカー（Exp485/574）や物理ラベル（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -16147,6 +16147,106 @@
           "test_id": "exp571_pharma_lf_y_vs_olor_herbalA_line_pos_mwu",
           "role": "positive_claim",
           "raw_p": 1.711e-06,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 572,
+      "exp_id": "Exp572",
+      "script": "src/exp572_edy_ey_paragraph_register_drivers_decomposition.py",
+      "result_json": "results/exp572_edy_ey_paragraph_register_drivers_decomposition.json",
+      "figure": "Fig. 177",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp572: Decomposing Independent Drivers of Paragraph-Level -edy vs -ey Register Switching",
+      "headline": "Exp572: Decomposing the Independent Drivers of Paragraph-Level `-edy` vs `-ey` Register Switching. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp572_edy_ey_centered_line0_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.005432,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp572_edy_ey_vertical_page_drift_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.0003441,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp572_edy_ey_adjacent_para_carryover_mwu",
+          "role": "positive_claim",
+          "raw_p": 0.002959,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 573,
+      "exp_id": "Exp573",
+      "script": "src/exp573_same_stem_minimal_pairs_y_vs_ol_or_line_position_control.py",
+      "result_json": "results/exp573_same_stem_minimal_pairs_y_vs_ol_or_line_position_control.json",
+      "figure": "Fig. 177",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp573: Same-Stem Minimal-Pair Control (X+y vs X+ol/or) for Pharma @Lf Line-Position Split",
+      "headline": "Exp573: Same-Stem Minimal-Pair Control (`X+y` vs `X+ol/or`) for Pharma `@Lf` Line-Position Split. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp573_same_stem_y_vs_olor_currierB_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.0001221,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp573_same_stem_y_vs_olor_herbalA_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.0002089,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp573_pharma_lf_bare_stem_q20_null_check",
+          "role": "null_result",
+          "raw_p": 0.7046,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 574,
+      "exp_id": "Exp574",
+      "script": "src/exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor.py",
+      "result_json": "results/exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor.json",
+      "figure": "Fig. 177",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp574: Zodiac Solstice -edy Confound Control, Circular Rings & f116v Physical Anchor",
+      "headline": "Exp574 (External Physical-Anchor Audit / 勝負手 — Zodiac Solstice `-edy` Confound Control, Circular Rings & `f116v` Marginalia) Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp574_zodiac_rings_post_solstice_edy_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.006581,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp574_zodiac_lz_post_solstice_edy_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.01571,
           "survives_fdr_005": true
         }
       ]

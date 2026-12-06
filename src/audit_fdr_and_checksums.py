@@ -520,6 +520,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r569 = load("exp569_edy_ey_self_chain_inline_vs_linewrap_and_switch_triggers.json")
     r570 = load("exp570_570exp_milestone_balneo_label_vs_prose_same_stem_y_vs_edy_pairs.json")
     r571 = load("exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer.json")
+    r572 = load("exp572_edy_ey_paragraph_register_drivers_decomposition.json")
+    r573 = load("exp573_same_stem_minimal_pairs_y_vs_ol_or_line_position_control.json")
+    r574 = load("exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1472,6 +1475,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp571_zodiac_solstice_y_vs_edyey_fisher", "positive_claim", float(r571["part_a_zodiac_solstice_6suffix"]["y_vs_edyey_pre_vs_post_p"])),
         ("exp571_pharma_lf_y_vs_olor_q20_line_pos_mwu", "positive_claim", float(r571["part_b_pharma_lf_y_vs_olor_prose_transfer"]["q20_line_pos_mwu_p"])),
         ("exp571_pharma_lf_y_vs_olor_herbalA_line_pos_mwu", "positive_claim", float(r571["part_b_pharma_lf_y_vs_olor_prose_transfer"]["herbalA_line_pos_mwu_p"])),
+        ("exp572_edy_ey_centered_line0_spearman", "positive_claim", float(r572["driver2_within_folio_line0_centered"]["all_p"])),
+        ("exp572_edy_ey_vertical_page_drift_spearman", "positive_claim", float(r572["driver4_vertical_page_order_centered"]["all_p"])),
+        ("exp572_edy_ey_adjacent_para_carryover_mwu", "positive_claim", float(r572["driver3_within_folio_adjacent_vs_nonadjacent_para_diff"]["mwu_p_less"])),
+        ("exp573_same_stem_y_vs_olor_currierB_wilcoxon", "positive_claim", float(r573["part1_same_stem_minimal_pairs_y_vs_olor"]["currier_b_all"]["wilcoxon_p"])),
+        ("exp573_same_stem_y_vs_olor_herbalA_wilcoxon", "positive_claim", float(r573["part1_same_stem_minimal_pairs_y_vs_olor"]["herbal_a_only"]["wilcoxon_p"])),
+        ("exp573_pharma_lf_bare_stem_q20_null_check", "null_result", float(r573["part2_bare_stem_control_excluding_y_ol_or_suffixes"]["q20_other_suffix_mwu_p"])),
+        ("exp574_zodiac_rings_post_solstice_edy_fisher", "positive_claim", float(r574["part3_zodiac_circular_rings"]["ring_edy_pre_vs_post_p"])),
+        ("exp574_zodiac_lz_post_solstice_edy_fisher", "positive_claim", float(r574["part2_vowel_confound_control"]["edy_vs_all_other_pre_vs_post_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

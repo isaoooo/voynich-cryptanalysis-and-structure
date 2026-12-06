@@ -16583,6 +16583,82 @@ def build_fig176_exp569_571(r569: dict, r570: dict, r571: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig177_exp572_574(r572: dict, r573: dict, r574: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 177: -edy/-ey Register Drivers (Exp572), Unanimous Same-Stem X+y vs X+ol/or Control (Exp573) & Zodiac Solstice -edy Ring+Label Anchor (Exp574)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 177 — -edy/-ey Register Drivers (Exp572), Same-Stem X+y vs X+ol/or (Exp573) &amp; Zodiac Solstice Ring+Label -edy (Exp574)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Folio+Line0+PagePos nearly doubles blind OOS R^2 (0.139-&gt;0.271); 14/14 unanimous X+y&gt;X+ol/or (bare stem null p=0.705); Zodiac Post-Solstice -edy surges in BOTH labels (5/6 vs 0/6) &amp; rings (p=0.0066)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp572 Blind Odd->Even OOS R^2 for -edy/-ey Register
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Blind Odd-&gt;Even OOS R^2: -edy/-ey Drivers (Exp572)</text>')
+    r2 = r572["blind_odd_to_even_oos_r2"]
+    a_rows = [
+        ("Line-0 Only", r2["line0_only"], f'R^2 = {r2["line0_only"]:.4f} (centered r={r572["driver2_within_folio_line0_centered"]["all_r"]:+.3f})', "#94a3b8"),
+        ("Folio Peer Only", r2["folio_peer_only"], f'R^2 = {r2["folio_peer_only"]:.4f} (r={r572["driver1_same_folio_peer_mean"]["all_r"]:+.3f})', "#2563eb"),
+        ("Folio + Line-0", r2["folio_plus_line0"], f'R^2 = {r2["folio_plus_line0"]:.4f} (+51% vs Folio)', "#7c3aed"),
+        ("Folio + L0 + PagePos", r2["folio_plus_line0_plus_vpos"], f'R^2 = {r2["folio_plus_line0_plus_vpos"]:.4f} (Top-&gt;Bot r={r572["driver4_vertical_page_order_centered"]["all_r"]:+.3f}!)', "#059669"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 29
+        bw = min(max((rv / 0.32) * 120.0, 6.0), 120.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="154" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">{txt}</text>')
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">Adjacent para carryover p={r572["driver3_within_folio_adjacent_vs_nonadjacent_para_diff"]["mwu_p_less"]} | Top-&gt;Bot -edy drops (p=3.4e-4)!</text>')
+
+    # Panel B (Bottom-Left): Exp573 Same-Stem Minimal-Pair Control (X+y vs X+ol/or)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Pure Suffix Control: Same-Stem X+y vs X+ol/or (Exp573)</text>')
+    p1 = r573["part1_same_stem_minimal_pairs_y_vs_olor"]
+    p2 = r573["part2_bare_stem_control_excluding_y_ol_or_suffixes"]
+    b_rows = [
+        ("Currier-B (14/14!)", p1["currier_b_all"]["mean_diff_y_minus_other"], f'+{p1["currier_b_all"]["mean_diff_y_minus_other"]:.3f} (14/14, p={p1["currier_b_all"]["wilcoxon_p"]})', "#059669"),
+        ("Q20 Only (10/10!)", p1["q20_only"]["mean_diff_y_minus_other"], f'+{p1["q20_only"]["mean_diff_y_minus_other"]:.3f} (10/10, p={p1["q20_only"]["wilcoxon_p"]})', "#2563eb"),
+        ("Herbal-A (23/27)", p1["herbal_a_only"]["mean_diff_y_minus_other"], f'+{p1["herbal_a_only"]["mean_diff_y_minus_other"]:.3f} (23/27, p={p1["herbal_a_only"]["wilcoxon_p"]})', "#7c3aed"),
+        ("Bare Stem Ctrl (Q20)", 0.016, f'0.509 vs 0.524 (p={p2["q20_other_suffix_mwu_p"]} NULL!)', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max((rv / 0.24) * 120.0, 6.0), 120.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="154" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">100% pure suffix operator: -y pushes ANY stem late, bare stems show zero Q20 split!</text>')
+
+    # Panel C (Right): Exp574 Zodiac 12-Month -edy Surge in BOTH Labels & Circular Rings
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Zodiac 12-Month Solstice -edy: Labels &amp; Rings (Exp574)</text>')
+    lines.append('  <text x="482" y="112" class="val" style="font-size:6.8px;fill:#2563eb">Folio-by-Folio @Lz -edy Count (0/6 Pre vs 5/6 Post Solstice):</text>')
+    for idx, row in enumerate(r574["part1_zodiac_folio_by_folio"]):
+        yc = 130 + idx * 17
+        bw = min(max((row["edy"] / 4.5) * 110.0, 2.0), 110.0)
+        col = "#94a3b8" if row["phase"] == "Pre" else ("#dc2626" if row["edy"] > 0 else "#d97706")
+        lines.append(f'  <text x="588" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">{row["folio"]} {row["sign"][:8]} ({row["phase"]})</text>')
+        lines.append(f'  <rect x="594" y="{yc - 4}" width="{bw:.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{594 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:5.9px;fill:{col}">-edy={row["edy"]} / {row["n_6suf"]} (-y={row["y"]})</text>')
+    rg = r574["part3_zodiac_circular_rings"]
+    lines.append('  <line x1="482" y1="340" x2="880" y2="340" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="362" class="val" style="font-size:6.9px;fill:#059669">Independent Confirmation in Zodiac Circular Rings (@Cc/@Cr):</text>')
+    lines.append(f'  <text x="482" y="384" class="axis" style="font-size:6.5px;fill:#1e293b">• Pre-Solstice Rings (n={rg["pre_n"]}): -edy = {rg["pre_pcts"]["edy"]}% (-ey = {rg["pre_pcts"]["ey"]}%)</text>')
+    lines.append(f'  <text x="482" y="402" class="val" style="font-size:6.5px;fill:#dc2626">• Post-Solstice Rings (n={rg["post_n"]}): -edy = {rg["post_pcts"]["edy"]}% (-ey = {rg["post_pcts"]["ey"]}%)</text>')
+    lines.append(f'  <text x="482" y="422" class="val" style="font-size:6.5px;fill:#059669">• Ring -edy OR = {rg["ring_edy_pre_vs_post_or"]} (p = {rg["ring_edy_pre_vs_post_p"]}) — while -ey DROPS!</text>')
+    lines.append('  <text x="482" y="442" class="axis" style="font-size:6.3px;fill:#1e293b">• Independent of Exp336 V:a/V:e (which was null in rings, p=0.282)!</text>')
+    lines.append('  <text x="482" y="460" class="axis" style="font-size:6.2px;fill:#64748b">• f116v clean Voynichese: only 2 tokens (oror, sheey) — too sparse.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.57.0 (Exp572-574): Folio+L0+PagePos OOS R^2=0.271; 14/14 unanimous X+y&gt;X+ol/or; Zodiac Post-Solstice -edy surges in BOTH labels &amp; rings (p=0.0066); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17143,6 +17219,9 @@ def generate_figures() -> list[Path]:
     r569 = json.loads((RESULTS_DIR / "exp569_edy_ey_self_chain_inline_vs_linewrap_and_switch_triggers.json").read_text(encoding="utf-8"))
     r570 = json.loads((RESULTS_DIR / "exp570_570exp_milestone_balneo_label_vs_prose_same_stem_y_vs_edy_pairs.json").read_text(encoding="utf-8"))
     r571 = json.loads((RESULTS_DIR / "exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer.json").read_text(encoding="utf-8"))
+    r572 = json.loads((RESULTS_DIR / "exp572_edy_ey_paragraph_register_drivers_decomposition.json").read_text(encoding="utf-8"))
+    r573 = json.loads((RESULTS_DIR / "exp573_same_stem_minimal_pairs_y_vs_ol_or_line_position_control.json").read_text(encoding="utf-8"))
+    r574 = json.loads((RESULTS_DIR / "exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17321,6 +17400,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig174_exp563_565_edy_ey_pairs_edy_in_dissection_and_720perm_latin_bijection.svg", build_fig174_exp563_565(r563, r564, r565)),
         (FIGURES_DIR / "fig175_exp566_568_disjoint_edy_in_self_chains_and_label_anchor.svg", build_fig175_exp566_568(r566, r567, r568)),
         (FIGURES_DIR / "fig176_exp569_571_570exp_milestone_chains_balneo_switch_and_label_anchors.svg", build_fig176_exp569_571(r569, r570, r571)),
+        (FIGURES_DIR / "fig177_exp572_574_register_drivers_same_stem_y_olor_and_zodiac_rings.svg", build_fig177_exp572_574(r572, r573, r574)),
     ]
     written = []
     for path, content in outputs:

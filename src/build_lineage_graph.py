@@ -182,6 +182,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (568, 570, "derived_from", "570-Exp Milestone: 38 shared Balneo stems flip -edy->-y on @Ln labels (OR=3.52, p=0.002); same-folio null"),
     (568, 571, "derived_from", "Zodiac Pre-Solstice 0% -edy vs Post 12.6% (OR=3.71) & Pharma @Lf -y vs -ol/-or Q20 pos split (p=2e-9)"),
     (485, 571, "synthesizes", "Extends Zodiac solstice anchor from V:a/V:e vowels to 6-suffix register"),
+    (569, 572, "derived_from", "Decomposes -edy/-ey register into Folio + Line-0 + Top->Bottom page drift (OOS R^2 0.139->0.271)"),
+    (571, 573, "derived_from", "14/14 unanimous same-stem X+y > X+ol/or (bare stem null p=0.705) proves pure suffix operator"),
+    (571, 574, "derived_from", "Zodiac Post-Solstice -edy confirmed in 5/6 vs 0/6 folios AND circular rings (OR=2.80, p=0.0066)"),
+    (336, 574, "synthesizes", "Contrasts Zodiac ring -edy surge (p=0.0066) vs Exp336 ring V:a/V:e null (p=0.282)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

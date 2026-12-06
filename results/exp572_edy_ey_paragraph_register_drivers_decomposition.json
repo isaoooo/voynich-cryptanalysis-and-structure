@@ -1,0 +1,38 @@
+{
+  "experiment": "Exp572: Decomposing Independent Drivers of Paragraph-Level -edy vs -ey Register Switching",
+  "n_paragraphs": 412,
+  "n_with_line0_ge2": 318,
+  "driver1_same_folio_peer_mean": {
+    "all_r": 0.5101,
+    "all_p": 1.146e-28,
+    "odd_r": 0.5219,
+    "even_r": 0.4009
+  },
+  "driver2_within_folio_line0_centered": {
+    "all_r": 0.1556,
+    "all_p": 0.005432,
+    "odd_r": 0.0937,
+    "odd_p": 0.2271,
+    "even_r": 0.2132,
+    "even_p": 0.0088
+  },
+  "driver3_within_folio_adjacent_vs_nonadjacent_para_diff": {
+    "n_adj": 297,
+    "n_nonadj": 949,
+    "adj_mean_abs_diff": 0.2363,
+    "nonadj_mean_abs_diff": 0.2756,
+    "mwu_p_less": 0.002959
+  },
+  "driver4_vertical_page_order_centered": {
+    "all_r": -0.1755,
+    "all_p": 0.0003441
+  },
+  "blind_odd_to_even_oos_r2": {
+    "n_train_odd": 168,
+    "n_test_even": 150,
+    "folio_peer_only": 0.1385,
+    "line0_only": 0.0637,
+    "folio_plus_line0": 0.2085,
+    "folio_plus_line0_plus_vpos": 0.2705
+  }
+}

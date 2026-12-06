@@ -587,6 +587,9 @@ from exp568_cross_language_720bijection_and_physical_label_suffix_anchor import 
 from exp569_edy_ey_self_chain_inline_vs_linewrap_and_switch_triggers import run_exp569
 from exp570_570exp_milestone_balneo_label_vs_prose_same_stem_y_vs_edy_pairs import run_exp570
 from exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer import run_exp571
+from exp572_edy_ey_paragraph_register_drivers_decomposition import run_exp572
+from exp573_same_stem_minimal_pairs_y_vs_ol_or_line_position_control import run_exp573
+from exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor import run_exp574
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -596,7 +599,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.56.0 — 571 Experiments, 176 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.57.0 — 574 Experiments, 177 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1185,6 +1188,9 @@ def main():
     r569 = run_exp569()
     r570 = run_exp570()
     r571 = run_exp571()
+    r572 = run_exp572()
+    r573 = run_exp573()
+    r574 = run_exp574()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1961,6 +1967,9 @@ def main():
             "exp569_linewrap_edy_ey_or": r569["line_wrap_last_edy_ey_to_next_first_edy_ey"]["all"]["fisher_or"],
             "exp570_balneo_shared_stem_y_or": r570["shared_stem_controlled_y_vs_edy_shift"]["fisher_or_y_over_edy_in_labels"],
             "exp571_q20_lf_y_vs_olor_pos_p": r571["part_b_pharma_lf_y_vs_olor_prose_transfer"]["q20_line_pos_mwu_p"],
+            "exp572_oos_r2_folio_l0_vpos": r572["blind_odd_to_even_oos_r2"]["folio_plus_line0_plus_vpos"],
+            "exp573_same_stem_cb_y_vs_olor_diff": r573["part1_same_stem_minimal_pairs_y_vs_olor"]["currier_b_all"]["mean_diff_y_minus_other"],
+            "exp574_zodiac_ring_post_edy_or": r574["part3_zodiac_circular_rings"]["ring_edy_pre_vs_post_or"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

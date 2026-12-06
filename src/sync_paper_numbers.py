@@ -449,6 +449,9 @@ def sync_paper_numbers() -> Path:
     r569 = load("exp569_edy_ey_self_chain_inline_vs_linewrap_and_switch_triggers.json")
     r570 = load("exp570_570exp_milestone_balneo_label_vs_prose_same_stem_y_vs_edy_pairs.json")
     r571 = load("exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer.json")
+    r572 = load("exp572_edy_ey_paragraph_register_drivers_decomposition.json")
+    r573 = load("exp573_same_stem_minimal_pairs_y_vs_ol_or_line_position_control.json")
+    r574 = load("exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1065,6 +1068,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveSixNineWrapOr}}{{{r569['line_wrap_last_edy_ey_to_next_first_edy_ey']['all']['fisher_or']:.2f}}}",
         f"\\newcommand{{\\ExpFiveSevenZeroShOr}}{{{r570['shared_stem_controlled_y_vs_edy_shift']['fisher_or_y_over_edy_in_labels']:.2f}}}",
         f"\\newcommand{{\\ExpFiveSevenOneQTwoYPos}}{{{r571['part_b_pharma_lf_y_vs_olor_prose_transfer']['q20_line_pos_lf_y_mean']:.3f}}}",
+        f"\\newcommand{{\\ExpFiveSevenTwoOosRTwo}}{{{r572['blind_odd_to_even_oos_r2']['folio_plus_line0_plus_vpos']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveSevenThreeCbDiff}}{{{r573['part1_same_stem_minimal_pairs_y_vs_olor']['currier_b_all']['mean_diff_y_minus_other']:+.4f}}}",
+        f"\\newcommand{{\\ExpFiveSevenFourRingOr}}{{{r574['part3_zodiac_circular_rings']['ring_edy_pre_vs_post_or']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,174 @@
+{
+  "experiment": "Exp574: Zodiac Solstice -edy Confound Control, Circular Rings & f116v Physical Anchor",
+  "part1_zodiac_folio_by_folio": [
+    {
+      "folio": "f70v2",
+      "sign": "Pisces",
+      "phase": "Pre",
+      "n_6suf": 8,
+      "edy": 0,
+      "ey": 0,
+      "y": 8,
+      "ol_or": 0
+    },
+    {
+      "folio": "f70v1",
+      "sign": "Aries1",
+      "phase": "Pre",
+      "n_6suf": 7,
+      "edy": 0,
+      "ey": 2,
+      "y": 5,
+      "ol_or": 0
+    },
+    {
+      "folio": "f71r",
+      "sign": "Aries2",
+      "phase": "Pre",
+      "n_6suf": 7,
+      "edy": 0,
+      "ey": 1,
+      "y": 5,
+      "ol_or": 1
+    },
+    {
+      "folio": "f71v",
+      "sign": "Taurus1",
+      "phase": "Pre",
+      "n_6suf": 4,
+      "edy": 0,
+      "ey": 0,
+      "y": 3,
+      "ol_or": 1
+    },
+    {
+      "folio": "f72r1",
+      "sign": "Taurus2",
+      "phase": "Pre",
+      "n_6suf": 7,
+      "edy": 0,
+      "ey": 1,
+      "y": 5,
+      "ol_or": 1
+    },
+    {
+      "folio": "f72r2",
+      "sign": "Gemini",
+      "phase": "Pre",
+      "n_6suf": 10,
+      "edy": 0,
+      "ey": 1,
+      "y": 9,
+      "ol_or": 0
+    },
+    {
+      "folio": "f72r3",
+      "sign": "Cancer",
+      "phase": "Post",
+      "n_6suf": 11,
+      "edy": 0,
+      "ey": 3,
+      "y": 6,
+      "ol_or": 1
+    },
+    {
+      "folio": "f72v3",
+      "sign": "Leo",
+      "phase": "Post",
+      "n_6suf": 20,
+      "edy": 1,
+      "ey": 4,
+      "y": 14,
+      "ol_or": 1
+    },
+    {
+      "folio": "f72v2",
+      "sign": "Virgo",
+      "phase": "Post",
+      "n_6suf": 12,
+      "edy": 2,
+      "ey": 2,
+      "y": 6,
+      "ol_or": 2
+    },
+    {
+      "folio": "f72v1",
+      "sign": "Libra",
+      "phase": "Post",
+      "n_6suf": 16,
+      "edy": 2,
+      "ey": 2,
+      "y": 11,
+      "ol_or": 1
+    },
+    {
+      "folio": "f73r",
+      "sign": "Scorpio",
+      "phase": "Post",
+      "n_6suf": 16,
+      "edy": 4,
+      "ey": 3,
+      "y": 9,
+      "ol_or": 0
+    },
+    {
+      "folio": "f73v",
+      "sign": "Sagittarius",
+      "phase": "Post",
+      "n_6suf": 12,
+      "edy": 2,
+      "ey": 2,
+      "y": 5,
+      "ol_or": 3
+    }
+  ],
+  "n_post_solstice_folios_with_edy": 5,
+  "part2_vowel_confound_control": {
+    "pre_edy_vs_ey": [
+      0,
+      5
+    ],
+    "post_edy_vs_ey": [
+      11,
+      16
+    ],
+    "within_e_vowel_edy_vs_ey_or": "inf",
+    "within_e_vowel_edy_vs_ey_p": 0.1378,
+    "edy_vs_all_other_pre_vs_post_p": 0.01571
+  },
+  "part3_zodiac_circular_rings": {
+    "pre_n": 172,
+    "post_n": 224,
+    "pre_pcts": {
+      "edy": 5.2,
+      "ey": 38.4,
+      "in": 8.1,
+      "or": 7.6,
+      "ol": 15.1,
+      "y": 25.6
+    },
+    "post_pcts": {
+      "edy": 13.4,
+      "ey": 31.2,
+      "in": 5.4,
+      "or": 6.7,
+      "ol": 12.1,
+      "y": 31.2
+    },
+    "ring_edy_pre_vs_post_or": 2.801,
+    "ring_edy_pre_vs_post_p": 0.006581,
+    "ring_y_vs_edyey_pre_vs_post_or": 0.838,
+    "ring_y_vs_edyey_pre_vs_post_p": 0.5411
+  },
+  "part4_f116v_anchor": {
+    "n_tokens": 2,
+    "words": [
+      "oror",
+      "sheey"
+    ],
+    "suffix_counts": {
+      "or": 1,
+      "ey": 1
+    }
+  }
+}
