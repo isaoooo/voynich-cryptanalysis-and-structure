@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 637,
+  "n_experiments_indexed": 640,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_6x4_Physical_Object_Liquid_Suffix_vs_Historical_Latin_Italian_Gender_Case_Endings",
-      "title_ja": "疑問1：【外部言語対決・W3】Exp634/636/637で4つの流音名詞語尾（`-al/-ol/-ar/-or`）が **物理図版ラベルでは純粋な対象分類（Hand-4同頁対照で星`Ls`は`-or` 12.8倍/`-r` 7.9倍、黄道`Lz`は`V:a` 3.3倍、水管`Lt`は`-l` 86%、植物`Lf`は`V:o` 64%）、本文でも同一語幹上で厳密な2D位置・文法差（CurA `13/13 ar>or`, `26/31 ol>or`, CurB `O->E r=+0.926`）** を持つことが確定した！ では **実際の15世紀ラテン語・古イタリア語・中高ドイツ語の4名詞格／性語尾（例：`-a/-o/-e/-i`, `-us/-a/-um/-is`）** で同じ「2×2位置差×次語接続×ラベル対本文の語尾切替」が再現できるのか、それとも人工的2D分類符号なのか？（W3）",
-      "why_new_ja": "4流音語尾の2D構造（`a/o` × `l/r`）が自然言語の屈折体系（格・性・数）の写像なのか、それとも2次元属性コード（Wilkins/Llull型分類子）なのかを外部コーパスとの直接定量対決で切り分けられる。"
+      "id": "Q1_Right_Governing_200Fig_Showdown_Postpositional_Agglutinative_Languages",
+      "title_ja": "疑問1：【200図マイルストーン勝負手・W3】Exp640でMS 408の4流音語尾は **ラテン語・古イタリア語・ダンテ韻文（すべて左側優位 `Left JSD 3.8x > Right`）と真逆の「1行スロット固定＋右側優位（`Right JSD 2.0–2.5x > Left`）」** を示した！ では **後置詞・膠着語・表形式（例：ラテン語／イタリア語の鏡像反転、あるいは本物の構造化表・薬局方リスト）** と同じ土俵で対決させたとき、MS 408の「スロット固定＋右側優位」は何と一致するのか？（W3）",
+      "why_new_ja": "前置詞言語（左優位）が退けられた今、後置構造・語順反転言語・構造化1行レコードとの直接対決が次の決定打になる。"
     },
     {
-      "id": "Q2_Zodiac_Pre_vs_Post_Solstice_R_to_L_Liquid_Shift_Audit",
-      "title_ja": "疑問2：Exp637で黄道ニンフラベル`Lz`は夏至の前後とも`V:a`優勢（`92.7%`・`75.0%`）を保ちつつ、**夏至前で`-r`優勢（`58.5%`）→夏至後で`-l`優勢（`68.8%`, `p=0.033`）へ切り替わる** 兆候が出た。この12ヶ月を通じた`-r -> -l`シフトは、Exp577/583の夏至`-edy`・`V:e`アンカーや黄道円環`@RC`とも連動しているのか？（W3）",
-      "why_new_ja": "もし`-r -> -l`が黄道12ヶ月の季節軸とも連動していれば、物理分類（星`-r` vs 水管`-l`）と季節軸（夏至前`-r` vs 夏至後`-l`）が1つの属性対（例：乾/湿・熱/冷）へ統合される可能性がある。"
+      "id": "Q2_Why_CurB_Liquid_Right_JSD_Is_Driven_By_L_Launching_edy_and_qo",
+      "title_ja": "疑問2：Exp639でCurrier-Bの4流音語尾は **左側＝`V:a/V:o`（`2.22x`）、右側＝`-l/-r`（`1.90x`, `O->E r=+0.810`）** へ綺麗に役割分担し、`-l`（`-al/-ol`）が次語`-edy`（`+6.67pp`）と`qo-`（`+3.94pp`）を呼ぶことが確定した。この **「`-l`語尾が述語`-edy`/`qo-`を呼ぶ」規則は、単独機能語 `ol`/`al` を除いた長語幹名詞（`X+ol/al` vs `X+or/ar`）でも同じように成り立つのか**？（W4）",
+      "why_new_ja": "高頻度の単独機能語`ol/al`と一般名詞語尾`-ol/-al`を切り分ければ、右側支配が語尾一般の文法規則か特定機能語の局所構文かが確定する。"
     },
     {
-      "id": "Q3_Why_HerbalB_Recto_Flips_Minus41pp_Shared_Stem_ey_Share",
-      "title_ja": "疑問3：Exp635で26共有語幹の裏ページ`-ey`急増がScribe 2（Balneo）とScribe 3（Q20）で独立再現（`r=+0.470, p=0.016`）し行内部に集中する一方、**Herbal-B表ページでは共有語幹`-ol/al`が`+4.80pp (p=0.0049)`急増して`ey`比率が`-41.3pp (p=0.014)`反転する** 強い信号が出た。Currier-B全頁の表裏反転を駆動する最小の語幹・書記・レイアウト条件は何か？（W4）",
-      "why_new_ja": "Scribe 2/3を跨ぐ共通機構とHerbal-B特有の表ページ反転を統合すれば、写本全体の表裏ページ構成ルールが完成する。"
+      "id": "Q3_Why_Zodiac_Labels_and_Rings_Diverge_In_Opposite_L_Directions_Across_12_Months",
+      "title_ja": "疑問3：Exp638で黄道12ヶ月の`-l`比率が **ニンフラベル`Lz`（`r=+0.59, p=0.043`）と円環`@RC`（`r=-0.68, p=0.016`）で真逆に動く** ことが判明した。これは **円環の`-al/-ar`とラベルの`-al/-ar`が同じ語幹上で入れ替わっている** のか、それとも夏至前後の物理レイアウト（内外円環・語数）と連動しているのか？（W3）",
+      "why_new_ja": "同一黄道ページ内のラベルと円環が補完的（相補的）に`-l/-r`を交換しているなら、天体図版の記述フォーマットの具体構造が絞り込める。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Hand-4同頁統制を突破した天体星`Ls`（`-or` 12.8倍）vs 黄道`Lz`（`V:a` 3.3倍）vs 水管`Lt`（`-al` 3.7倍）vs 植物`Lf`（`-or/-ol`）の4流音語尾2D物理アンカー（Exp631/634/637）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Hand-4同頁統制を突破した天体星`Ls`（`-or` 12.8倍）vs 黄道`Lz`（`V:a` 3.3倍）vs 水管`Lt`（`-al` 3.7倍）vs 植物`Lf`（`-or/-ol`）の4流音語尾2D物理アンカー（Exp631/634/637/638/640）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -18183,6 +18183,93 @@
           "test_id": "exp637_hand4_astro_rings_vs_zodiac_rings_4liquid_null_check",
           "role": "null_result",
           "raw_p": 0.1231,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 638,
+      "exp_id": "Exp638",
+      "script": "src/exp638_zodiac_12month_liquid_suffix_trajectory_vs_solstice_anchors.py",
+      "result_json": "results/exp638_zodiac_12month_liquid_suffix_trajectory_vs_solstice_anchors.json",
+      "figure": "Fig. 199",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/2)",
+      "title": "Exp638: Zodiac 12-Month Liquid-Suffix Trajectory (`-r -> -l` & `V:a -> V:o`) vs Solstice Anchors (`-edy` & `V:e`)",
+      "headline": "Exp638: Zodiac 12-Month Liquid-Suffix Trajectory (`-al, -ol, -ar, -or`: `-r -> -l` & `V:a -> V:o`) Across All 12 Single-Scribe (Hand 4) Zodiac Folios (Labels `Lz` & Circular Rings `@RC`) vs.",
+      "fdr_tests": [
+        {
+          "test_id": "exp638_zodiac_lz_12month_L_share_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.04322,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp638_zodiac_rc_rings_12month_L_share_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.01581,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 639,
+      "exp_id": "Exp639",
+      "script": "src/exp639_prose_4liquid_10class_left_right_neighbor_grammar_atlas.py",
+      "result_json": "results/exp639_prose_4liquid_10class_left_right_neighbor_grammar_atlas.json",
+      "figure": "Fig. 199",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp639: Full 10-Class Left & Right Neighbor Context Atlas of the 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`)",
+      "headline": "Exp639: Full 10-Class Left & Right Neighbor Context Atlas of the 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`) in Currier-B & Currier-A Prose — Pinning Down the Exact Grammatical",
+      "fdr_tests": [
+        {
+          "test_id": "exp639_currier_b_4liquid_right_neighbor_chi2",
+          "role": "positive_claim",
+          "raw_p": 1.877e-23,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp639_currier_b_4liquid_right_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 2.37e-10,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 640,
+      "exp_id": "Exp640",
+      "script": "src/exp640_640exp_milestone_external_4ending_latin_italian_showdown.py",
+      "result_json": "results/exp640_640exp_milestone_external_4ending_latin_italian_showdown.json",
+      "figure": "Fig. 199",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Exp640 (640-Exp Milestone / 勝負手): Direct External Showdown — MS 408 4 Liquid Suffixes vs Latin 4 Cases & Old Italian 4 Gender/Number Endings",
+      "headline": "Exp640 (640-Experiment Milestone / External Real-Language Showdown — 勝負手, W3) Direct Confrontation of MS 408's 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`) Against",
+      "fdr_tests": [
+        {
+          "test_id": "exp640_ms408_curA_4liquid_pos_kruskal",
+          "role": "positive_claim",
+          "raw_p": 2.032e-20,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp640_old_italian_prose_4ending_pos_null_check",
+          "role": "null_result",
+          "raw_p": 0.9762,
           "survives_fdr_005": false
         }
       ]

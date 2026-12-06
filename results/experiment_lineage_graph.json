@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 637,
-  "n_edges": 922,
+  "n_nodes": 640,
+  "n_edges": 929,
   "status_counts": {
     "refuted": 40,
-    "supported": 507,
+    "supported": 510,
     "null": 72,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 751,
+    "derived_from": 757,
     "refutes": 15,
-    "synthesizes": 125,
+    "synthesizes": 126,
     "narrows": 31
   },
   "theme_labels_ja": {
@@ -11214,6 +11214,11 @@
           "exp_id": "Exp637",
           "exp_num": 637,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp638",
+          "exp_num": 638,
+          "relation": "derived_from"
         }
       ]
     },
@@ -19421,6 +19426,11 @@
           "exp_id": "Exp580",
           "exp_num": 580,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp638",
+          "exp_num": 638,
+          "relation": "derived_from"
         }
       ]
     },
@@ -19830,6 +19840,11 @@
         {
           "exp_id": "Exp637",
           "exp_num": 637,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp638",
+          "exp_num": 638,
           "relation": "derived_from"
         }
       ]
@@ -21315,6 +21330,11 @@
           "exp_id": "Exp637",
           "exp_num": 637,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp640",
+          "exp_num": 640,
+          "relation": "derived_from"
         }
       ]
     },
@@ -21364,7 +21384,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp639",
+          "exp_num": 639,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp637",
@@ -21400,6 +21426,107 @@
           "exp_id": "Exp634",
           "exp_num": 634,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp638",
+          "exp_num": 638,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp638",
+      "exp_num": 638,
+      "title": "Exp638: Zodiac 12-Month Liquid-Suffix Trajectory (`-r -> -l` & `V:a -> V:o`) vs Solstice Anchors (`-edy` & `V:e`)",
+      "headline": "Exp638: Zodiac 12-Month Liquid-Suffix Trajectory (`-al, -ol, -ar, -or`: `-r -> -l` & `V:a -> V:o`) Across All 12 Single-Scribe (Hand 4) Zodiac Folios (Labels `Lz` & Circular Rings `@RC`) vs.",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/2)",
+      "figure": "Fig. 199",
+      "script": "src/exp638_zodiac_12month_liquid_suffix_trajectory_vs_solstice_anchors.py",
+      "parents": [
+        {
+          "exp_id": "Exp336",
+          "exp_num": 336,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp577",
+          "exp_num": 577,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp589",
+          "exp_num": 589,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp637",
+          "exp_num": 637,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp639",
+      "exp_num": 639,
+      "title": "Exp639: Full 10-Class Left & Right Neighbor Context Atlas of the 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`)",
+      "headline": "Exp639: Full 10-Class Left & Right Neighbor Context Atlas of the 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`) in Currier-B & Currier-A Prose — Pinning Down the Exact Grammatical",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 199",
+      "script": "src/exp639_prose_4liquid_10class_left_right_neighbor_grammar_atlas.py",
+      "parents": [
+        {
+          "exp_id": "Exp636",
+          "exp_num": 636,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp640",
+          "exp_num": 640,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp640",
+      "exp_num": 640,
+      "title": "Exp640 (640-Exp Milestone / 勝負手): Direct External Showdown — MS 408 4 Liquid Suffixes vs Latin 4 Cases & Old Italian 4 Gender/Number Endings",
+      "headline": "Exp640 (640-Experiment Milestone / External Real-Language Showdown — 勝負手, W3) Direct Confrontation of MS 408's 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`) Against",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 199",
+      "script": "src/exp640_640exp_milestone_external_4ending_latin_italian_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp634",
+          "exp_num": 634,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp639",
+          "exp_num": 639,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -25979,6 +26106,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp336",
+      "target": "Exp638",
+      "source_num": 336,
+      "target_num": 638,
+      "relation": "derived_from",
+      "note": "Cited in Exp638 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp338",
       "target": "Exp343",
       "source_num": 338,
@@ -29012,6 +29148,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp577",
+      "target": "Exp638",
+      "source_num": 577,
+      "target_num": 638,
+      "relation": "derived_from",
+      "note": "Cited in Exp638 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp578",
       "target": "Exp582",
       "source_num": 578,
@@ -29162,6 +29307,15 @@
       "target_num": 637,
       "relation": "derived_from",
       "note": "Cited in Exp637 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp589",
+      "target": "Exp638",
+      "source_num": 589,
+      "target_num": 638,
+      "relation": "derived_from",
+      "note": "Cited in Exp638 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -29702,6 +29856,42 @@
       "target_num": 637,
       "relation": "derived_from",
       "note": "100% single-scribe Hand-4 celestial double dissociation: Astro vs Zodiac Rings NULL (p=0.123), while same-folio (f68r1-r3) Ls Stars enrich -or 12.8x (p=0.0048) & -r/-l 7.88x (p=0.0051) vs own rings, and Lz Zodiac suppresses V:o 3.3x vs Zodiac rings (p=4.4e-4)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp634",
+      "target": "Exp640",
+      "source_num": 634,
+      "target_num": 640,
+      "relation": "derived_from",
+      "note": "Cited in Exp640 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp636",
+      "target": "Exp639",
+      "source_num": 636,
+      "target_num": 639,
+      "relation": "derived_from",
+      "note": "10-class Left & Right neighbor atlas of -al/-ol/-ar/-or establishes a clean Currier-B division of labor: V:a/V:o governs LEFT (2.22x, p=3.8e-13), while -l/-r governs RIGHT (1.90x, p=1.9e-23, O->E r=+0.810; -l launches -edy +6.7pp & qo- +3.9pp)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp637",
+      "target": "Exp638",
+      "source_num": 637,
+      "target_num": 638,
+      "relation": "derived_from",
+      "note": "Zodiac 12-month liquid trajectory reveals opposite -l trends in Lz Labels (r=+0.591, p=0.043; Pre 41.5%->Post 68.8%) vs Circular Rings @RC (r=-0.676, p=0.016; Pre 61.2%->Post 47.5%; Ring V:a vs V:e r=-0.713, p=0.0092)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp639",
+      "target": "Exp640",
+      "source_num": 639,
+      "target_num": 640,
+      "relation": "synthesizes",
+      "note": "640-Exp Milestone external 4-ending showdown vs Latin (Celsus/Macer/Apicius) & Old Italian (Prose/Dante Verse): wrapped Latin/Italian has zero slot spread (p=0.56-0.98 NULL), Dante Verse has 0/6 same-stem pairs & 3.8x Left-JSD, while MS 408 alone combines slot-locking (4/6 same-stem in CurA, O->E r=+0.89..+0.95) with 2.0-2.5x Right-JSD",
       "evidence_source": "curated"
     }
   ]

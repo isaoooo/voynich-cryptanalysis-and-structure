@@ -18378,6 +18378,93 @@ def build_fig198_exp635_637(r635: dict, r636: dict, r637: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig199_exp638_640(r638: dict, r639: dict, r640: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 199: 640-Experiment Milestone — Zodiac 12-Month Liquid Divergence (Exp638), 10-Class Left/Right Grammar Split (Exp639) & External 4-Ending Showdown (Exp640)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 199 — 640-Exp Milestone: Zodiac 12-Month Liquids (Exp638), 2D Left/Right Grammar (Exp639) &amp; External 4-Ending Showdown (Exp640)</text>')
+    lines.append('  <text x="28" y="53" class="note">Zodiac Lz (+0.59) vs Rings (-0.68) diverge in -l across 12 months; CurB Left=V:a/V:o (2.2x) vs Right=-l/-r (1.9x); MS 408 is Right-JSD + Slot-Locked vs Left-JSD Latin/Italian!</text>')
+
+    # Panel A (Top-Left): Exp638 Zodiac 12-Month -l Share (Lz Labels vs RC Rings)
+    lines.append('  <rect x="24" y="68" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Zodiac 12-Month -l Share: Labels vs Rings Diverge (Exp638)</text>')
+    s38 = r638["streams"]
+    a_rows = [
+        ("Lz Labels Pre-&gt;Post -l", s38["Lz_Labels"]["post_L_pct"], "#dc2626", f'41.5% -&gt; 68.8% (OR=3.11, p=0.033; r=+0.59)'),
+        ("RC Rings Pre-&gt;Post -l", s38["RC_Rings"]["post_L_pct"], "#2563eb", f'61.2% -&gt; 47.5% (OR=0.58, p=0.044; r=-0.68!)'),
+        ("Pooled Lz+RC (Cancels)", s38["Pooled_Lz_plus_RC"]["post_L_pct"], "#64748b", f'56.2% -&gt; 52.6% (p=0.56 NS — opposite trends)'),
+        ("RC Rings V:a vs V:e", 71.3, "#059669", f'r=-0.713 (p=0.0092) across 12 Zodiac folios'),
+        ("Lz Labels -l vs -edy", 56.4, "#7c3aed", f'r=+0.564 (p=0.056) &amp; vs V:e r=+0.538'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(a_rows):
+        yc = 114 + idx * 26
+        bw = min(max(val / 80.0 * 78.0, 5.0), 78.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.3px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="250" class="val" style="font-size:5.6px;fill:#dc2626">Labels (+0.59, p=0.043) &amp; Rings (-0.68, p=0.016) shift in OPPOSITE -r/-l directions over 12 months!</text>')
+
+    # Panel B (Bottom-Left): Exp639 10-Class Left vs Right Neighbor JSD Division of Labor
+    lines.append('  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="296" class="subtitle">B. 4-Liquid Left vs Right Grammar Division of Labor (Exp639)</text>')
+    cb_l = r639["Currier_B"]["left_neighbors"]
+    cb_r = r639["Currier_B"]["right_neighbors"]
+    ca_r = r639["Currier_A"]["right_neighbors"]
+    b_rows = [
+        ("CurB LEFT: V:a vs V:o", cb_l["jsd_bits"]["Va_vs_Vo"] * 1000, "#dc2626", f'10.5mb (2.22x L/R! V:o BOUND, V:a post-in)'),
+        ("CurB LEFT: -l vs -r", cb_l["jsd_bits"]["L_vs_R"] * 1000, "#94a3b8", f'4.7mb (O-&gt;E 40-cell r=+0.579, p=9.0e-5)'),
+        ("CurB RIGHT: -l vs -r", cb_r["jsd_bits"]["L_vs_R"] * 1000, "#2563eb", f'15.6mb (1.90x a/o! -l launches -edy +6.7pp/qo)'),
+        ("CurB RIGHT: V:a vs V:o", cb_r["jsd_bits"]["Va_vs_Vo"] * 1000, "#94a3b8", f'8.2mb (O-&gt;E 40-cell r=+0.810, p=2.4e-10!)'),
+        ("CurA RIGHT: V:a vs V:o", ca_r["jsd_bits"]["Va_vs_Vo"] * 1000, "#059669", f'44.9mb (3.64x L/R! V:a EOS +12.8pp, O-&gt;E +0.77)'),
+        ("CurA RIGHT: -l vs -r", ca_r["jsd_bits"]["L_vs_R"] * 1000, "#7c3aed", f'12.3mb (-l-&gt;ol/al +6.6pp, -r-&gt;or/ar +5.8pp)'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(b_rows):
+        yc = 318 + idx * 23
+        bw = min(max(val / 46.0 * 78.0, 5.0), 78.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.6px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="154" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{154 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.2px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="464" class="val" style="font-size:5.6px;fill:#2563eb">CurB: V:a/V:o governs LEFT (2.2x), while -l/-r governs RIGHT (1.9x; chi2=174.1, p=1.9e-23)!</text>')
+
+    # Panel C (Right): Exp640 640-Exp Milestone External 4-Ending Showdown (Pos Spread vs Left/Right Lexical JSD)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 640-Exp External 4-Ending Showdown vs Latin &amp; Italian (Exp640)</text>')
+    c_cols = {
+        "MS408": "#dc2626",
+        "Italian_Verse": "#7c3aed",
+        "Latin": "#2563eb",
+        "Latin_Verse": "#0284c7",
+        "Latin_Recipes": "#0d9488",
+        "Italian": "#d97706",
+        "NegCtrl": "#94a3b8",
+    }
+    for idx, c in enumerate(r640["corpora"]):
+        yc = 116 + idx * 32
+        col = c_cols.get(c["family"], "#64748b")
+        nm = c["label"].replace("_4Liquids", "").replace("_4Cases", "").replace("_4Endings", "").replace("NegCtrl_", "")[:22]
+        ps = c["pos_spread"]
+        bw = min(max(ps / 0.20 * 92.0, 4.0), 92.0)
+        lines.append(f'  <text x="594" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.6px;fill:{col}">{nm}</text>')
+        lines.append(f'  <rect x="600" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lj = c["mean_lexical_left_jsd_bits"] * 1000
+        rj = c["mean_lexical_right_jsd_bits"] * 1000
+        txt = f'Δpos={ps:.3f} | L={lj:.0f}/R={rj:.0f}mb | O/E={c["blind_odd_even_pos12_r"]:+.2f}'
+        lines.append(f'  <text x="{600 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.1px;fill:{col}">{txt}</text>')
+
+    lines.append('  <line x1="482" y1="368" x2="880" y2="368" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="388" class="val" style="font-size:6.0px;fill:#dc2626">640-Exp Milestone Verdict — Unique MS 408 Quadrant:</text>')
+    lines.append('  <text x="482" y="406" class="axis" style="font-size:5.6px;fill:#1e293b">• 4 Wrapped Latin/Italian Corpora: ZERO slot spread (0.004-0.047, p=0.56-0.98 NULL)!</text>')
+    lines.append('  <text x="482" y="423" class="axis" style="font-size:5.6px;fill:#1e293b">• Dante Real Verse matches slot spread (0.152) BUT has 0/6 same-stem pairs &amp; 3.8x LEFT-JSD!</text>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:5.6px;fill:#1e293b">• MS 408 ALONE combines Slot-Locking (4/6 same-stem in CurA) + 2.0-2.5x RIGHT-JSD!</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:5.5px;fill:#64748b">Shuffled NegCtrl collapses Right-JSD 3.2x (38.8-&gt;12.3mb) &amp; O-&gt;E NS. 0 plaintext claimed.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.79.0 (640-Exp Milestone, Exp638-640): Zodiac Lz vs Rings -l divergence; CurB Left=a/o vs Right=l/r; MS 408 Slot-Locked + Right-JSD vs Latin/Italian; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19004,6 +19091,9 @@ def generate_figures() -> list[Path]:
     r635 = json.loads((RESULTS_DIR / "exp635_shared_stems_recto_verso_switch_by_scribe_and_lineslot.json").read_text(encoding="utf-8"))
     r636 = json.loads((RESULTS_DIR / "exp636_prose_2d_factorial_anatomy_4liquid_suffixes.json").read_text(encoding="utf-8"))
     r637 = json.loads((RESULTS_DIR / "exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit.json").read_text(encoding="utf-8"))
+    r638 = json.loads((RESULTS_DIR / "exp638_zodiac_12month_liquid_suffix_trajectory_vs_solstice_anchors.json").read_text(encoding="utf-8"))
+    r639 = json.loads((RESULTS_DIR / "exp639_prose_4liquid_10class_left_right_neighbor_grammar_atlas.json").read_text(encoding="utf-8"))
+    r640 = json.loads((RESULTS_DIR / "exp640_640exp_milestone_external_4ending_latin_italian_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -19204,6 +19294,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig196_exp629_631_630exp_milestone_zerosum_budget_line0_w1end_and_balneo_Lt_al.svg", build_fig196_exp629_631(r629, r630, r631)),
         (FIGURES_DIR / "fig197_exp632_634_same_stem_switch_curA_line0_null_and_6x4_label_matrix.svg", build_fig197_exp632_634(r632, r633, r634)),
         (FIGURES_DIR / "fig198_exp635_637_cross_scribe_switch_prose_4liquid_and_hand4_celestial.svg", build_fig198_exp635_637(r635, r636, r637)),
+        (FIGURES_DIR / "fig199_exp638_640_640exp_milestone_zodiac_12m_2d_lr_and_external_4ending.svg", build_fig199_exp638_640(r638, r639, r640)),
     ]
     written = []
     for path, content in outputs:

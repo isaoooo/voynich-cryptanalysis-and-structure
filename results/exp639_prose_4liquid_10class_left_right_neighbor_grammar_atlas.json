@@ -1,0 +1,539 @@
+{
+  "experiment": "Exp639: Full 10-Class Left & Right Neighbor Context Atlas of the 4 Liquid Nominal Suffixes (`-al, -ol, -ar, -or`)",
+  "Currier_B": {
+    "left_neighbors": {
+      "n_tokens": 4552,
+      "chi2_4x10": 116.86,
+      "p_4x10": 3.768e-13,
+      "cramers_v": 0.0925,
+      "jsd_bits": {
+        "Va_vs_Vo": 0.01052,
+        "L_vs_R": 0.00474,
+        "ratio_VaVo_over_LR": 2.219,
+        "al_vs_ol": 0.02097,
+        "ar_vs_or": 0.00828,
+        "al_vs_ar": 0.01149,
+        "ol_vs_or": 0.00581
+      },
+      "blind_odd_even_40cell_dev": {
+        "spearman_r": 0.5792,
+        "spearman_p": 9.017e-05
+      },
+      "top5_Va_vs_Vo_drivers": [
+        {
+          "cat": "BOUNDARY",
+          "Va_pct": 10.84,
+          "Vo_pct": 17.75,
+          "Va_minus_Vo_pp": -6.91
+        },
+        {
+          "cat": "S:in",
+          "Va_pct": 13.82,
+          "Vo_pct": 9.28,
+          "Va_minus_Vo_pp": 4.53
+        },
+        {
+          "cat": "S:y_other",
+          "Va_pct": 13.74,
+          "Vo_pct": 11.58,
+          "Va_minus_Vo_pp": 2.17
+        },
+        {
+          "cat": "S:ey",
+          "Va_pct": 8.27,
+          "Vo_pct": 9.5,
+          "Va_minus_Vo_pp": -1.23
+        },
+        {
+          "cat": "S:or/ar",
+          "Va_pct": 8.2,
+          "Vo_pct": 7.43,
+          "Va_minus_Vo_pp": 0.77
+        }
+      ],
+      "top5_L_vs_R_drivers": [
+        {
+          "cat": "BOUNDARY",
+          "L_pct": 12.21,
+          "R_pct": 15.14,
+          "L_minus_R_pp": -2.93
+        },
+        {
+          "cat": "S:edy",
+          "L_pct": 13.61,
+          "R_pct": 10.7,
+          "L_minus_R_pp": 2.9
+        },
+        {
+          "cat": "P:qo",
+          "L_pct": 17.84,
+          "R_pct": 15.1,
+          "L_minus_R_pp": 2.74
+        },
+        {
+          "cat": "S:or/ar",
+          "L_pct": 6.72,
+          "R_pct": 9.15,
+          "L_minus_R_pp": -2.43
+        },
+        {
+          "cat": "S:ey",
+          "L_pct": 9.04,
+          "R_pct": 8.46,
+          "L_minus_R_pp": 0.58
+        }
+      ],
+      "pct_matrix": {
+        "-al": {
+          "BOUNDARY": 7.59,
+          "P:qo": 17.86,
+          "S:edy": 14.32,
+          "S:ey": 8.63,
+          "S:in": 15.27,
+          "S:ol/al": 9.49,
+          "S:or/ar": 6.56,
+          "S:y_other": 14.75,
+          "P:ch/sh_other": 1.55,
+          "OTHER": 3.97
+        },
+        "-ol": {
+          "BOUNDARY": 16.65,
+          "P:qo": 17.81,
+          "S:edy": 12.92,
+          "S:ey": 9.44,
+          "S:in": 8.86,
+          "S:ol/al": 10.44,
+          "S:or/ar": 6.88,
+          "S:y_other": 11.18,
+          "P:ch/sh_other": 1.49,
+          "OTHER": 4.31
+        },
+        "-ar": {
+          "BOUNDARY": 13.25,
+          "P:qo": 15.69,
+          "S:edy": 10.88,
+          "S:ey": 8.0,
+          "S:in": 12.74,
+          "S:ol/al": 10.63,
+          "S:or/ar": 9.41,
+          "S:y_other": 13.0,
+          "P:ch/sh_other": 1.47,
+          "OTHER": 4.93
+        },
+        "-or": {
+          "BOUNDARY": 19.87,
+          "P:qo": 13.62,
+          "S:edy": 10.26,
+          "S:ey": 9.62,
+          "S:in": 10.1,
+          "S:ol/al": 9.94,
+          "S:or/ar": 8.49,
+          "S:y_other": 12.34,
+          "P:ch/sh_other": 2.08,
+          "OTHER": 3.69
+        }
+      }
+    },
+    "right_neighbors": {
+      "n_tokens": 4552,
+      "chi2_4x10": 174.109,
+      "p_4x10": 1.877e-23,
+      "cramers_v": 0.1129,
+      "jsd_bits": {
+        "Va_vs_Vo": 0.00819,
+        "L_vs_R": 0.01558,
+        "ratio_VaVo_over_LR": 0.526,
+        "al_vs_ol": 0.01674,
+        "ar_vs_or": 0.00778,
+        "al_vs_ar": 0.01588,
+        "ol_vs_or": 0.02807
+      },
+      "blind_odd_even_40cell_dev": {
+        "spearman_r": 0.8103,
+        "spearman_p": 2.37e-10
+      },
+      "top5_Va_vs_Vo_drivers": [
+        {
+          "cat": "P:qo",
+          "Va_pct": 6.65,
+          "Vo_pct": 9.99,
+          "Va_minus_Vo_pp": -3.34
+        },
+        {
+          "cat": "S:y_other",
+          "Va_pct": 15.77,
+          "Vo_pct": 12.94,
+          "Va_minus_Vo_pp": 2.82
+        },
+        {
+          "cat": "OTHER",
+          "Va_pct": 8.2,
+          "Vo_pct": 5.63,
+          "Va_minus_Vo_pp": 2.57
+        },
+        {
+          "cat": "S:ey",
+          "Va_pct": 6.91,
+          "Vo_pct": 9.34,
+          "Va_minus_Vo_pp": -2.43
+        },
+        {
+          "cat": "S:edy",
+          "Va_pct": 14.92,
+          "Vo_pct": 17.15,
+          "Va_minus_Vo_pp": -2.23
+        }
+      ],
+      "top5_L_vs_R_drivers": [
+        {
+          "cat": "S:edy",
+          "L_pct": 19.02,
+          "R_pct": 12.35,
+          "L_minus_R_pp": 6.67
+        },
+        {
+          "cat": "P:qo",
+          "L_pct": 9.89,
+          "R_pct": 5.95,
+          "L_minus_R_pp": 3.94
+        },
+        {
+          "cat": "S:or/ar",
+          "L_pct": 9.89,
+          "R_pct": 13.77,
+          "L_minus_R_pp": -3.88
+        },
+        {
+          "cat": "OTHER",
+          "L_pct": 5.79,
+          "R_pct": 8.65,
+          "L_minus_R_pp": -2.86
+        },
+        {
+          "cat": "S:in",
+          "L_pct": 10.82,
+          "R_pct": 13.45,
+          "L_minus_R_pp": -2.63
+        }
+      ],
+      "pct_matrix": {
+        "-al": {
+          "BOUNDARY": 11.04,
+          "P:qo": 7.51,
+          "S:edy": 18.03,
+          "S:ey": 5.61,
+          "S:in": 11.04,
+          "S:ol/al": 10.87,
+          "S:or/ar": 9.84,
+          "S:y_other": 15.19,
+          "P:ch/sh_other": 3.62,
+          "OTHER": 7.25
+        },
+        "-ol": {
+          "BOUNDARY": 6.3,
+          "P:qo": 12.18,
+          "S:edy": 19.97,
+          "S:ey": 9.28,
+          "S:in": 10.6,
+          "S:ol/al": 11.76,
+          "S:or/ar": 9.94,
+          "S:y_other": 13.42,
+          "P:ch/sh_other": 2.15,
+          "OTHER": 4.39
+        },
+        "-ar": {
+          "BOUNDARY": 5.7,
+          "P:qo": 6.02,
+          "S:edy": 12.61,
+          "S:ey": 7.87,
+          "S:in": 12.93,
+          "S:ol/al": 11.59,
+          "S:or/ar": 14.21,
+          "S:y_other": 16.2,
+          "P:ch/sh_other": 3.97,
+          "OTHER": 8.9
+        },
+        "-or": {
+          "BOUNDARY": 9.78,
+          "P:qo": 5.77,
+          "S:edy": 11.7,
+          "S:ey": 9.46,
+          "S:in": 14.74,
+          "S:ol/al": 12.18,
+          "S:or/ar": 12.66,
+          "S:y_other": 12.02,
+          "P:ch/sh_other": 3.69,
+          "OTHER": 8.01
+        }
+      }
+    }
+  },
+  "Currier_A": {
+    "left_neighbors": {
+      "n_tokens": 3359,
+      "chi2_4x10": 166.884,
+      "p_4x10": 4.123e-22,
+      "cramers_v": 0.1287,
+      "jsd_bits": {
+        "Va_vs_Vo": 0.01353,
+        "L_vs_R": 0.02296,
+        "ratio_VaVo_over_LR": 0.589,
+        "al_vs_ol": 0.02085,
+        "ar_vs_or": 0.01438,
+        "al_vs_ar": 0.02778,
+        "ol_vs_or": 0.02556
+      },
+      "blind_odd_even_40cell_dev": {
+        "spearman_r": 0.7767,
+        "spearman_p": 3.835e-09
+      },
+      "top5_Va_vs_Vo_drivers": [
+        {
+          "cat": "BOUNDARY",
+          "Va_pct": 11.53,
+          "Vo_pct": 18.0,
+          "Va_minus_Vo_pp": -6.47
+        },
+        {
+          "cat": "S:in",
+          "Va_pct": 14.32,
+          "Vo_pct": 9.32,
+          "Va_minus_Vo_pp": 5.0
+        },
+        {
+          "cat": "S:y_other",
+          "Va_pct": 18.39,
+          "Vo_pct": 14.2,
+          "Va_minus_Vo_pp": 4.19
+        },
+        {
+          "cat": "S:ol/al",
+          "Va_pct": 15.72,
+          "Vo_pct": 17.52,
+          "Va_minus_Vo_pp": -1.8
+        },
+        {
+          "cat": "P:ch/sh_other",
+          "Va_pct": 2.91,
+          "Vo_pct": 4.64,
+          "Va_minus_Vo_pp": -1.73
+        }
+      ],
+      "top5_L_vs_R_drivers": [
+        {
+          "cat": "BOUNDARY",
+          "L_pct": 11.92,
+          "R_pct": 21.86,
+          "L_minus_R_pp": -9.94
+        },
+        {
+          "cat": "S:ol/al",
+          "L_pct": 20.45,
+          "R_pct": 12.83,
+          "L_minus_R_pp": 7.62
+        },
+        {
+          "cat": "S:or/ar",
+          "L_pct": 11.22,
+          "R_pct": 15.17,
+          "L_minus_R_pp": -3.96
+        },
+        {
+          "cat": "P:qo",
+          "L_pct": 11.06,
+          "R_pct": 7.89,
+          "L_minus_R_pp": 3.17
+        },
+        {
+          "cat": "S:ey",
+          "L_pct": 7.46,
+          "R_pct": 5.08,
+          "L_minus_R_pp": 2.38
+        }
+      ],
+      "pct_matrix": {
+        "-al": {
+          "BOUNDARY": 6.19,
+          "P:qo": 10.82,
+          "S:edy": 0.26,
+          "S:ey": 6.7,
+          "S:in": 17.01,
+          "S:ol/al": 19.33,
+          "S:or/ar": 10.82,
+          "S:y_other": 17.78,
+          "P:ch/sh_other": 3.35,
+          "OTHER": 7.73
+        },
+        "-ol": {
+          "BOUNDARY": 13.42,
+          "P:qo": 11.12,
+          "S:edy": 0.14,
+          "S:ey": 7.66,
+          "S:in": 9.22,
+          "S:ol/al": 20.75,
+          "S:or/ar": 11.32,
+          "S:y_other": 14.58,
+          "P:ch/sh_other": 4.81,
+          "OTHER": 6.98
+        },
+        "-ar": {
+          "BOUNDARY": 15.92,
+          "P:qo": 9.13,
+          "S:edy": 0.21,
+          "S:ey": 4.88,
+          "S:in": 12.1,
+          "S:ol/al": 12.74,
+          "S:or/ar": 14.65,
+          "S:y_other": 18.9,
+          "P:ch/sh_other": 2.55,
+          "OTHER": 8.92
+        },
+        "-or": {
+          "BOUNDARY": 24.59,
+          "P:qo": 7.32,
+          "S:edy": 0.1,
+          "S:ey": 5.17,
+          "S:in": 9.46,
+          "S:ol/al": 12.88,
+          "S:or/ar": 15.41,
+          "S:y_other": 13.66,
+          "P:ch/sh_other": 4.39,
+          "OTHER": 7.02
+        }
+      }
+    },
+    "right_neighbors": {
+      "n_tokens": 3359,
+      "chi2_4x10": 267.271,
+      "p_4x10": 2.218e-41,
+      "cramers_v": 0.1629,
+      "jsd_bits": {
+        "Va_vs_Vo": 0.04489,
+        "L_vs_R": 0.01234,
+        "ratio_VaVo_over_LR": 3.637,
+        "al_vs_ol": 0.06711,
+        "ar_vs_or": 0.03442,
+        "al_vs_ar": 0.01751,
+        "ol_vs_or": 0.01575
+      },
+      "blind_odd_even_40cell_dev": {
+        "spearman_r": 0.7737,
+        "spearman_p": 4.789e-09
+      },
+      "top5_Va_vs_Vo_drivers": [
+        {
+          "cat": "BOUNDARY",
+          "Va_pct": 16.76,
+          "Vo_pct": 3.96,
+          "Va_minus_Vo_pp": 12.8
+        },
+        {
+          "cat": "S:in",
+          "Va_pct": 9.2,
+          "Vo_pct": 14.92,
+          "Va_minus_Vo_pp": -5.72
+        },
+        {
+          "cat": "S:ol/al",
+          "Va_pct": 14.9,
+          "Vo_pct": 19.92,
+          "Va_minus_Vo_pp": -5.02
+        },
+        {
+          "cat": "OTHER",
+          "Va_pct": 12.69,
+          "Vo_pct": 9.32,
+          "Va_minus_Vo_pp": 3.37
+        },
+        {
+          "cat": "S:ey",
+          "Va_pct": 3.96,
+          "Vo_pct": 7.24,
+          "Va_minus_Vo_pp": -3.28
+        }
+      ],
+      "top5_L_vs_R_drivers": [
+        {
+          "cat": "S:ol/al",
+          "L_pct": 21.58,
+          "R_pct": 14.97,
+          "L_minus_R_pp": 6.6
+        },
+        {
+          "cat": "S:or/ar",
+          "L_pct": 10.79,
+          "R_pct": 16.58,
+          "L_minus_R_pp": -5.79
+        },
+        {
+          "cat": "P:qo",
+          "L_pct": 7.19,
+          "R_pct": 4.88,
+          "L_minus_R_pp": 2.31
+        },
+        {
+          "cat": "S:ey",
+          "L_pct": 5.53,
+          "R_pct": 7.49,
+          "L_minus_R_pp": -1.96
+        },
+        {
+          "cat": "S:y_other",
+          "L_pct": 18.04,
+          "R_pct": 19.59,
+          "L_minus_R_pp": -1.55
+        }
+      ],
+      "pct_matrix": {
+        "-al": {
+          "BOUNDARY": 19.07,
+          "P:qo": 7.47,
+          "S:edy": 0.52,
+          "S:ey": 2.32,
+          "S:in": 6.44,
+          "S:ol/al": 16.24,
+          "S:or/ar": 11.34,
+          "S:y_other": 17.78,
+          "P:ch/sh_other": 5.41,
+          "OTHER": 13.4
+        },
+        "-ol": {
+          "BOUNDARY": 4.07,
+          "P:qo": 7.12,
+          "S:edy": 0.2,
+          "S:ey": 6.37,
+          "S:in": 16.14,
+          "S:ol/al": 22.98,
+          "S:or/ar": 10.64,
+          "S:y_other": 18.1,
+          "P:ch/sh_other": 4.95,
+          "OTHER": 9.42
+        },
+        "-ar": {
+          "BOUNDARY": 14.86,
+          "P:qo": 4.67,
+          "S:edy": 0.42,
+          "S:ey": 5.31,
+          "S:in": 11.46,
+          "S:ol/al": 13.8,
+          "S:or/ar": 15.29,
+          "S:y_other": 15.29,
+          "P:ch/sh_other": 6.79,
+          "OTHER": 12.1
+        },
+        "-or": {
+          "BOUNDARY": 3.8,
+          "P:qo": 4.98,
+          "S:edy": 0.29,
+          "S:ey": 8.49,
+          "S:in": 13.17,
+          "S:ol/al": 15.51,
+          "S:or/ar": 17.17,
+          "S:y_other": 21.56,
+          "P:ch/sh_other": 5.85,
+          "OTHER": 9.17
+        }
+      }
+    }
+  }
+}

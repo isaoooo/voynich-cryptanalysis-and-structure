@@ -586,6 +586,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r635 = load("exp635_shared_stems_recto_verso_switch_by_scribe_and_lineslot.json")
     r636 = load("exp636_prose_2d_factorial_anatomy_4liquid_suffixes.json")
     r637 = load("exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit.json")
+    r638 = load("exp638_zodiac_12month_liquid_suffix_trajectory_vs_solstice_anchors.json")
+    r639 = load("exp639_prose_4liquid_10class_left_right_neighbor_grammar_atlas.json")
+    r640 = load("exp640_640exp_milestone_external_4ending_latin_italian_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1689,6 +1692,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp636_currier_b_odd_even_20cell_4liquid_spearman", "positive_claim", float(r636["Currier_B_prose"]["blind_odd_even_20cell_profile"]["spearman_p"])),
         ("exp637_same_folio_astro_Ls_stars_vs_rings_or_fisher", "positive_claim", float(r637["key_comparisons"]["All_Ls_Stars_vs_SameFolio_Rings"]["suffix_or_all_tokens_p"])),
         ("exp637_hand4_astro_rings_vs_zodiac_rings_4liquid_null_check", "null_result", float(r637["key_comparisons"]["H4_Astro_Rings_vs_H4_Zodiac_Rings"]["chi2_4liq_p"])),
+        ("exp638_zodiac_lz_12month_L_share_spearman", "positive_claim", float(r638["streams"]["Lz_Labels"]["month_1to12_vs_L_spearman_p"])),
+        ("exp638_zodiac_rc_rings_12month_L_share_spearman", "positive_claim", float(r638["streams"]["RC_Rings"]["month_1to12_vs_L_spearman_p"])),
+        ("exp639_currier_b_4liquid_right_neighbor_chi2", "positive_claim", float(r639["Currier_B"]["right_neighbors"]["p_4x10"])),
+        ("exp639_currier_b_4liquid_right_odd_even_spearman", "positive_claim", float(r639["Currier_B"]["right_neighbors"]["blind_odd_even_40cell_dev"]["spearman_p"])),
+        ("exp640_ms408_curA_4liquid_pos_kruskal", "positive_claim", float(r640["corpora"][0]["kruskal_p"])),
+        ("exp640_old_italian_prose_4ending_pos_null_check", "null_result", float(r640["corpora"][5]["kruskal_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -515,6 +515,9 @@ def sync_paper_numbers() -> Path:
     r635 = load("exp635_shared_stems_recto_verso_switch_by_scribe_and_lineslot.json")
     r636 = load("exp636_prose_2d_factorial_anatomy_4liquid_suffixes.json")
     r637 = load("exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit.json")
+    r638 = load("exp638_zodiac_12month_liquid_suffix_trajectory_vs_solstice_anchors.json")
+    r639 = load("exp639_prose_4liquid_10class_left_right_neighbor_grammar_atlas.json")
+    r640 = load("exp640_640exp_milestone_external_4ending_latin_italian_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1197,6 +1200,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixThreeFiveXscribeR}}{{{r635['cross_scribe_26stem_verso_ey_replication']['balneo_S2_vs_q20_S3_spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixThreeSixCurBOeR}}{{{r636['Currier_B_prose']['blind_odd_even_20cell_profile']['spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixThreeSevenSameFolOr}}{{{r637['key_comparisons']['All_Ls_Stars_vs_SameFolio_Rings']['suffix_or_all_tokens_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixThreeEightRcLR}}{{{r638['streams']['RC_Rings']['month_1to12_vs_L_spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixThreeNineRightOeR}}{{{r639['Currier_B']['right_neighbors']['blind_odd_even_40cell_dev']['spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixFourZeroPosSpreadRatio}}{{{r640['summary_ms408_vs_natural_languages']['ms408_over_natlang_pos_spread_ratio']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

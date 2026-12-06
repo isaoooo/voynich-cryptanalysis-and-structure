@@ -653,6 +653,9 @@ from exp634_full_manuscript_6label_by_4liquid_suffix_matrix import run_exp634
 from exp635_shared_stems_recto_verso_switch_by_scribe_and_lineslot import run_exp635
 from exp636_prose_2d_factorial_anatomy_4liquid_suffixes import run_exp636
 from exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit import run_exp637
+from exp638_zodiac_12month_liquid_suffix_trajectory_vs_solstice_anchors import run_exp638
+from exp639_prose_4liquid_10class_left_right_neighbor_grammar_atlas import run_exp639
+from exp640_640exp_milestone_external_4ending_latin_italian_showdown import run_exp640
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -662,7 +665,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.78.0 — 637 Experiments, 198 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.79.0 — 640 Experiments, 199 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1317,6 +1320,9 @@ def main():
     r635 = run_exp635()
     r636 = run_exp636()
     r637 = run_exp637()
+    r638 = run_exp638()
+    r639 = run_exp639()
+    r640 = run_exp640()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2159,6 +2165,9 @@ def main():
             "exp635_balneo_q20_26stem_r": r635["cross_scribe_26stem_verso_ey_replication"]["balneo_S2_vs_q20_S3_spearman_r"],
             "exp636_curB_odd_even_4liq_r": r636["Currier_B_prose"]["blind_odd_even_20cell_profile"]["spearman_r"],
             "exp637_same_folio_Ls_vs_ring_or_or": r637["key_comparisons"]["All_Ls_Stars_vs_SameFolio_Rings"]["suffix_or_all_tokens_or"],
+            "exp638_zodiac_rc_rings_12m_L_r": r638["streams"]["RC_Rings"]["month_1to12_vs_L_spearman_r"],
+            "exp639_curB_right_4liq_oe_r": r639["Currier_B"]["right_neighbors"]["blind_odd_even_40cell_dev"]["spearman_r"],
+            "exp640_ms408_curA_pos_spread": r640["corpora"][0]["pos_spread"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 199: 640-Experiment Milestone — Zodiac 12-Month Liquid Divergence (Exp638), 10-Class Left/Right Grammar Split (Exp639) &amp; External 4-Ending Showdown (Exp640)">
+  <title>Figure 199: 640-Experiment Milestone — Zodiac 12-Month Liquid Divergence (Exp638), 10-Class Left/Right Grammar Split (Exp639) &amp; External 4-Ending Showdown (Exp640)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 199 — 640-Exp Milestone: Zodiac 12-Month Liquids (Exp638), 2D Left/Right Grammar (Exp639) &amp; External 4-Ending Showdown (Exp640)</text>
+  <text x="28" y="53" class="note">Zodiac Lz (+0.59) vs Rings (-0.68) diverge in -l across 12 months; CurB Left=V:a/V:o (2.2x) vs Right=-l/-r (1.9x); MS 408 is Right-JSD + Slot-Locked vs Left-JSD Latin/Italian!</text>
+  <rect x="24" y="68" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Zodiac 12-Month -l Share: Labels vs Rings Diverge (Exp638)</text>
+  <text x="150" y="118" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Lz Labels Pre-&gt;Post -l</text>
+  <rect x="156" y="109" width="67.0" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="228.0" y="118" class="val" style="font-size:5.3px;fill:#dc2626">41.5% -&gt; 68.8% (OR=3.11, p=0.033; r=+0.59)</text>
+  <text x="150" y="144" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">RC Rings Pre-&gt;Post -l</text>
+  <rect x="156" y="135" width="46.3" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="207.3" y="144" class="val" style="font-size:5.3px;fill:#2563eb">61.2% -&gt; 47.5% (OR=0.58, p=0.044; r=-0.68!)</text>
+  <text x="150" y="170" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Pooled Lz+RC (Cancels)</text>
+  <rect x="156" y="161" width="51.3" height="8" rx="1.5" fill="#64748b"/>
+  <text x="212.3" y="170" class="val" style="font-size:5.3px;fill:#64748b">56.2% -&gt; 52.6% (p=0.56 NS — opposite trends)</text>
+  <text x="150" y="196" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">RC Rings V:a vs V:e</text>
+  <rect x="156" y="187" width="69.5" height="8" rx="1.5" fill="#059669"/>
+  <text x="230.5" y="196" class="val" style="font-size:5.3px;fill:#059669">r=-0.713 (p=0.0092) across 12 Zodiac folios</text>
+  <text x="150" y="222" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Lz Labels -l vs -edy</text>
+  <rect x="156" y="213" width="55.0" height="8" rx="1.5" fill="#7c3aed"/>
+  <text x="216.0" y="222" class="val" style="font-size:5.3px;fill:#7c3aed">r=+0.564 (p=0.056) &amp; vs V:e r=+0.538</text>
+  <text x="40" y="250" class="val" style="font-size:5.6px;fill:#dc2626">Labels (+0.59, p=0.043) &amp; Rings (-0.68, p=0.016) shift in OPPOSITE -r/-l directions over 12 months!</text>
+  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="296" class="subtitle">B. 4-Liquid Left vs Right Grammar Division of Labor (Exp639)</text>
+  <text x="148" y="322" text-anchor="end" class="axis" style="font-size:5.6px;fill:#dc2626">CurB LEFT: V:a vs V:o</text>
+  <rect x="154" y="313" width="17.8" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="176.8" y="322" class="val" style="font-size:5.2px;fill:#dc2626">10.5mb (2.22x L/R! V:o BOUND, V:a post-in)</text>
+  <text x="148" y="345" text-anchor="end" class="axis" style="font-size:5.6px;fill:#94a3b8">CurB LEFT: -l vs -r</text>
+  <rect x="154" y="336" width="8.0" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="167.0" y="345" class="val" style="font-size:5.2px;fill:#94a3b8">4.7mb (O-&gt;E 40-cell r=+0.579, p=9.0e-5)</text>
+  <text x="148" y="368" text-anchor="end" class="axis" style="font-size:5.6px;fill:#2563eb">CurB RIGHT: -l vs -r</text>
+  <rect x="154" y="359" width="26.4" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="185.4" y="368" class="val" style="font-size:5.2px;fill:#2563eb">15.6mb (1.90x a/o! -l launches -edy +6.7pp/qo)</text>
+  <text x="148" y="391" text-anchor="end" class="axis" style="font-size:5.6px;fill:#94a3b8">CurB RIGHT: V:a vs V:o</text>
+  <rect x="154" y="382" width="13.9" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="172.9" y="391" class="val" style="font-size:5.2px;fill:#94a3b8">8.2mb (O-&gt;E 40-cell r=+0.810, p=2.4e-10!)</text>
+  <text x="148" y="414" text-anchor="end" class="axis" style="font-size:5.6px;fill:#059669">CurA RIGHT: V:a vs V:o</text>
+  <rect x="154" y="405" width="76.1" height="8" rx="1.5" fill="#059669"/>
+  <text x="235.1" y="414" class="val" style="font-size:5.2px;fill:#059669">44.9mb (3.64x L/R! V:a EOS +12.8pp, O-&gt;E +0.77)</text>
+  <text x="148" y="437" text-anchor="end" class="axis" style="font-size:5.6px;fill:#7c3aed">CurA RIGHT: -l vs -r</text>
+  <rect x="154" y="428" width="20.9" height="8" rx="1.5" fill="#7c3aed"/>
+  <text x="179.9" y="437" class="val" style="font-size:5.2px;fill:#7c3aed">12.3mb (-l-&gt;ol/al +6.6pp, -r-&gt;or/ar +5.8pp)</text>
+  <text x="40" y="464" class="val" style="font-size:5.6px;fill:#2563eb">CurB: V:a/V:o governs LEFT (2.2x), while -l/-r governs RIGHT (1.9x; chi2=174.1, p=1.9e-23)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 640-Exp External 4-Ending Showdown vs Latin &amp; Italian (Exp640)</text>
+  <text x="594" y="120" text-anchor="end" class="axis" style="font-size:5.6px;fill:#dc2626">MS408_Currier_A</text>
+  <rect x="600" y="111" width="85.9" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="690.9" y="120" class="val" style="font-size:5.1px;fill:#dc2626">Δpos=0.187 | L=20/R=40mb | O/E=+0.95</text>
+  <text x="594" y="152" text-anchor="end" class="axis" style="font-size:5.6px;fill:#dc2626">MS408_Currier_B</text>
+  <rect x="600" y="143" width="46.9" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="651.9" y="152" class="val" style="font-size:5.1px;fill:#dc2626">Δpos=0.102 | L=15/R=39mb | O/E=+0.89</text>
+  <text x="594" y="184" text-anchor="end" class="axis" style="font-size:5.6px;fill:#2563eb">Latin_Celsus_9w</text>
+  <rect x="600" y="175" width="6.4" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="611.4" y="184" class="val" style="font-size:5.1px;fill:#2563eb">Δpos=0.014 | L=24/R=32mb | O/E=+0.29</text>
+  <text x="594" y="216" text-anchor="end" class="axis" style="font-size:5.6px;fill:#0284c7">Latin_Macer_Hexameter7</text>
+  <rect x="600" y="207" width="7.4" height="8" rx="1.5" fill="#0284c7"/>
+  <text x="612.4" y="216" class="val" style="font-size:5.1px;fill:#0284c7">Δpos=0.016 | L=32/R=37mb | O/E=-0.64</text>
+  <text x="594" y="248" text-anchor="end" class="axis" style="font-size:5.6px;fill:#0d9488">Latin_Apicius_9w</text>
+  <rect x="600" y="239" width="21.7" height="8" rx="1.5" fill="#0d9488"/>
+  <text x="626.7" y="248" class="val" style="font-size:5.1px;fill:#0d9488">Δpos=0.047 | L=109/R=63mb | O/E=-0.38</text>
+  <text x="594" y="280" text-anchor="end" class="axis" style="font-size:5.6px;fill:#d97706">Old_Italian_Prose_9w</text>
+  <rect x="600" y="271" width="4.0" height="8" rx="1.5" fill="#d97706"/>
+  <text x="609.0" y="280" class="val" style="font-size:5.1px;fill:#d97706">Δpos=0.004 | L=106/R=17mb | O/E=-0.57</text>
+  <text x="594" y="312" text-anchor="end" class="axis" style="font-size:5.6px;fill:#7c3aed">Italian_Dante_Verse</text>
+  <rect x="600" y="303" width="70.0" height="8" rx="1.5" fill="#7c3aed"/>
+  <text x="675.0" y="312" class="val" style="font-size:5.1px;fill:#7c3aed">Δpos=0.152 | L=107/R=28mb | O/E=+0.94</text>
+  <text x="594" y="344" text-anchor="end" class="axis" style="font-size:5.6px;fill:#94a3b8">Shuffled_MS408_CurB</text>
+  <rect x="600" y="335" width="23.6" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="628.6" y="344" class="val" style="font-size:5.1px;fill:#94a3b8">Δpos=0.051 | L=18/R=12mb | O/E=+0.56</text>
+  <line x1="482" y1="368" x2="880" y2="368" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="388" class="val" style="font-size:6.0px;fill:#dc2626">640-Exp Milestone Verdict — Unique MS 408 Quadrant:</text>
+  <text x="482" y="406" class="axis" style="font-size:5.6px;fill:#1e293b">• 4 Wrapped Latin/Italian Corpora: ZERO slot spread (0.004-0.047, p=0.56-0.98 NULL)!</text>
+  <text x="482" y="423" class="axis" style="font-size:5.6px;fill:#1e293b">• Dante Real Verse matches slot spread (0.152) BUT has 0/6 same-stem pairs &amp; 3.8x LEFT-JSD!</text>
+  <text x="482" y="440" class="axis" style="font-size:5.6px;fill:#1e293b">• MS 408 ALONE combines Slot-Locking (4/6 same-stem in CurA) + 2.0-2.5x RIGHT-JSD!</text>
+  <text x="482" y="458" class="axis" style="font-size:5.5px;fill:#64748b">Shuffled NegCtrl collapses Right-JSD 3.2x (38.8-&gt;12.3mb) &amp; O-&gt;E NS. 0 plaintext claimed.</text>
+  <text x="28" y="498" class="note">v15.79.0 (640-Exp Milestone, Exp638-640): Zodiac Lz vs Rings -l divergence; CurB Left=a/o vs Right=l/r; MS 408 Slot-Locked + Right-JSD vs Latin/Italian; 0 plaintext.</text>
+</svg>
