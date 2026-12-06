@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 226 (720-Experiment Milestone): Currier B Same-Line Pairs (Exp719), 24 Pharma @Lf Bridge Stems (Exp720) &amp; 7-Gate Adversarial Hoax Showdown (Exp721)">
+  <title>Figure 226 (720-Experiment Milestone): Currier B Same-Line Pairs (Exp719), 24 Pharma @Lf Bridge Stems (Exp720) &amp; 7-Gate Adversarial Hoax Showdown (Exp721)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 226 (720-Exp Milestone) — CurB Pairs (Exp719), 24 Pharma Bridge Stems (Exp720) &amp; 7-Gate Hoax Showdown (Exp721)</text>
+  <text x="28" y="53" class="note">CurB same-line pairs replicate blind (r=+0.273, p=6.9e-14); 24 Pharma Lf bridges span 5.3 vs 1.3 Herbal-A folios (p=7.3e-10); adversarial hoaxes reach 6/7 vs MS408 7/7.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp719: CurB Top Same-Line Stem Pairs (O-&gt;E r=+0.273)</text>
+  <text x="124.0" y="118" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">pch+p</text>
+  <rect x="132.0" y="109" width="119.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="256.1" y="118" class="val" style="font-size:7.0px">+1.92 (Odd +1.29 | Even +0.00)</text>
+  <text x="124.0" y="143" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">pch+fch</text>
+  <rect x="132.0" y="134" width="119.0" height="10" rx="2" fill="#2563eb"/>
+  <text x="256.0" y="143" class="val" style="font-size:7.0px">+1.92 (Odd +0.00 | Even +1.40)</text>
+  <text x="124.0" y="168" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">o+kch</text>
+  <rect x="132.0" y="159" width="85.3" height="10" rx="2" fill="#059669"/>
+  <text x="222.3" y="168" class="val" style="font-size:7.0px">+1.38 (Odd +0.62 | Even +0.00)</text>
+  <text x="124.0" y="193" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">or+aii</text>
+  <rect x="132.0" y="184" width="77.6" height="10" rx="2" fill="#059669"/>
+  <text x="214.6" y="193" class="val" style="font-size:7.0px">+1.25 (Odd +0.68 | Even +1.52)</text>
+  <text x="124.0" y="218" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">lke+eeo</text>
+  <rect x="132.0" y="209" width="76.0" height="10" rx="2" fill="#059669"/>
+  <text x="212.9" y="218" class="val" style="font-size:7.0px">+1.23 (Odd +1.46 | Even +0.73)</text>
+  <text x="40" y="252" class="axis" style="font-size:7.2px;fill:#059669">Blind Odd-&gt;Even across 727 pairs: r=+0.273 (p=6.9e-14).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp720: 24 Pharma @Lf Pure-Content Bridge Stems</text>
+  <text x="144.0" y="334" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Bridge Herbal-A Fol</text>
+  <rect x="152.0" y="325" width="36.6" height="10" rx="2" fill="#059669"/>
+  <text x="193.6" y="334" class="val" style="font-size:7.0px">5.33 vs 1.33 (MW p=7.3e-10)</text>
+  <text x="144.0" y="366" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Bridge Total Folios</text>
+  <rect x="152.0" y="357" width="103.1" height="10" rx="2" fill="#2563eb"/>
+  <text x="260.1" y="366" class="val" style="font-size:7.0px">15.00 vs 5.31 (MW p=2.0e-10)</text>
+  <text x="144.0" y="398" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Freq-Matched &gt;=10</text>
+  <rect x="152.0" y="389" width="57.2" height="10" rx="2" fill="#7c3aed"/>
+  <text x="214.2" y="398" class="val" style="font-size:7.0px">HA folios MW p=0.0032 (survives!)</text>
+  <text x="40" y="446" class="axis" style="font-size:7.0px;fill:#334155">Broadest hubs: ls(10HA/8Q), ld(7HA/5Q), an(19HA/4Q), tc(21HA/3Q) (broad general ingredients, not 1:1 plants).</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp721 (720-Exp): Zero-Meaning Adversarial Hoax (7 Gates)</text>
+  <text x="604.0" y="128" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Real CurB</text>
+  <rect x="612.0" y="118" width="115.0" height="12" rx="2" fill="#059669"/>
+  <text x="732.0" y="128" class="val" style="font-size:6.8px">7/7 | Fano=1.19 WParaZ=+4.68</text>
+  <text x="604.0" y="170" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Hoax1 FlatZipf Seam</text>
+  <rect x="612.0" y="160" width="82.1" height="12" rx="2" fill="#dc2626"/>
+  <text x="699.1" y="170" class="val" style="font-size:6.8px">5/7 | Fano=1.01 WParaZ=+2.95</text>
+  <text x="604.0" y="212" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Hoax2 TopicBag Seam</text>
+  <rect x="612.0" y="202" width="82.1" height="12" rx="2" fill="#dc2626"/>
+  <text x="699.1" y="212" class="val" style="font-size:6.8px">5/7 | Fano=0.99 WParaZ=-1.10</text>
+  <text x="604.0" y="254" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Hoax3 PairSeed Seam</text>
+  <rect x="612.0" y="244" width="98.6" height="12" rx="2" fill="#d97706"/>
+  <text x="715.6" y="254" class="val" style="font-size:6.8px">6/7 | Fano=1.00 WParaZ=+10.82</text>
+  <text x="604.0" y="296" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Hoax4 RegimePair Max</text>
+  <rect x="612.0" y="286" width="98.6" height="12" rx="2" fill="#d97706"/>
+  <text x="715.6" y="296" class="val" style="font-size:6.8px">6/7 | Fano=1.28 WParaZ=+0.89</text>
+  <line x1="480" y1="340" x2="882" y2="340" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="362" class="subtitle" style="font-size:9px">720-Experiment Milestone Strategic Verdict:</text>
+  <text x="482" y="384" class="axis" style="font-size:7.1px;fill:#059669">• MS408_Real_CurB passes 7/7; FlatZipf/TopicBag cap at 5/7; Pair/Regime reach 6/7.</text>
+  <text x="482" y="404" class="axis" style="font-size:7.1px;fill:#d97706">• WARNING: Single-knob hoaxes miss Fano or WParaZ, yet a 2-knob hoax nears 7/7.</text>
+  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#2563eb">• PIVOT: Statistical gates are nearly saturated; only physical/cross-section anchors</text>
+  <text x="482" y="440" class="axis" style="font-size:7.1px;fill:#2563eb">  (like Exp720's 24 Pharma Lf bridge hubs) can decisively separate hoax vs meaning.</text>
+  <text x="28" y="498" class="note">v15.106.0 (720-Exp Milestone, Exp719-721): CurB pairs replicate (p=6.9e-14); 24 Pharma Lf bridges are broad Herbal-A hubs (p=7.3e-10); hoaxes reach 6/7 vs MS408 7/7.</text>
+</svg>

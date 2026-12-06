@@ -335,6 +335,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (714, 716, "derived_from", "Within-paragraph control of unordered same-line stem pairing: survives strictly within paragraphs in Currier B (z=+4.81, p=0.012; All z=+3.91) while Currier A is null (p=0.086)"),
     (715, 717, "derived_from", "Top-30 function-stem stripped content-bag network: pulls Real Latin 5-Works to #2 (1.785 ahead of Self-Citation 1.873), while MS408 Br=98.8% stays closest to FlatZipf (1.356)"),
     (717, 718, "synthesizes", "225-Fig Milestone pure content-stem physical anchor test: Pharma @Lf pure content stems bridge Herbal-A & Q20 (OR=4.51, p=2.6e-5), while 1:1 Pharma->Herbal folio match (p=0.55) & Zodiac @Lz calendar/solstice (p=0.77-0.78) are null"),
+    (716, 719, "derived_from", "Currier B within-paragraph same-line stem pairs replicate blind Odd->Even across 727 pairs (r=+0.273, p=6.9e-14; top pch+p, pch+fch, o+kch)"),
+    (718, 720, "derived_from", "Anatomy of the 24 Pharma @Lf pure-content bridge stems: span 5.33 vs 1.33 Herbal-A folios (MW p=7.3e-10; freq-matched p=0.0032), acting as broad shared hubs (ls/ld/an/tc/pc/ock) rather than 1:1 plant species"),
+    (712, 721, "synthesizes", "720-Exp Milestone 7-gate adversarial hoax showdown: MS408_Real_CurB 7/7, FlatZipf/TopicBag 5/7, PairSeed/RegimePair hoaxes reach 6/7, proving statistical gates are nearly saturated and cross-section physical anchors are needed"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

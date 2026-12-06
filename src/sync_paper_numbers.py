@@ -596,6 +596,9 @@ def sync_paper_numbers() -> Path:
     r716 = load("exp716_within_paragraph_control_of_sameline_stem_cooccurrence.json")
     r717 = load("exp717_top30_function_stem_stripped_content_bag_network.json")
     r718 = load("exp718_pure_content_stem_physical_anchor_test_pharma_and_zodiac.json")
+    r719 = load("exp719_currierB_within_para_sameline_top_stem_pairs.json")
+    r720 = load("exp720_anatomy_of_24_pharma_lf_pure_content_bridge_stems.json")
+    r721 = load("exp721_720exp_milestone_adversarial_hoax_vs_shared_lexicon_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1359,6 +1362,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenOneSixCurBZ}}{{{r716['summary']['curB_within_para_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSevenOneSevenLatD}}{{{r717['summary']['latin_5works_d4d']:.3f}}}",
         f"\\newcommand{{\\ExpSevenOneEightTriOr}}{{{r718['summary']['pharma_triangle_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenOneNineOeR}}{{{r719['summary']['oe_sameline_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSevenTwoZeroHaFol}}{{{r720['bridge_mean_herbalA_folios']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenTwoOneHoaxMax}}{{{max(r721['summary']['hoax3_pair_gates_of_7'], r721['summary']['hoax4_regime_pair_max_gates_of_7'])}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

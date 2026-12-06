@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 718,
-  "n_edges": 1045,
+  "n_nodes": 721,
+  "n_edges": 1049,
   "status_counts": {
     "refuted": 40,
-    "supported": 585,
+    "supported": 588,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 846,
+    "derived_from": 849,
     "refutes": 15,
-    "synthesizes": 151,
+    "synthesizes": 152,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -24018,6 +24018,11 @@
           "exp_id": "Exp715",
           "exp_num": 715,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp721",
+          "exp_num": 721,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -24124,7 +24129,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp719",
+          "exp_num": 719,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp721",
+          "exp_num": 721,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp717",
@@ -24174,6 +24190,88 @@
           "exp_id": "Exp717",
           "exp_num": 717,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp720",
+          "exp_num": 720,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp719",
+      "exp_num": 719,
+      "title": "Exp719_CurrierB_WithinPara_SameLine_Top_Stem_Pairs",
+      "headline": "Exp719 (Solid 1): What Exact Interior Stem Pairs Drive Currier B's Within-Paragraph Same-Line Co-Occurrence (z = +4.81), and Do They Replicate Blind Odd->Even?",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 226",
+      "script": "src/exp719_currierB_within_para_sameline_top_stem_pairs.py",
+      "parents": [
+        {
+          "exp_id": "Exp716",
+          "exp_num": 716,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp720",
+      "exp_num": 720,
+      "title": "Exp720_Anatomy_of_24_Pharma_Lf_Pure_Content_Bridge_Stems",
+      "headline": "Exp720 (Solid 2): Anatomy of the 24 Pharma @Lf Pure-Content Bridge Stems (OR = 4.51) ====================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 226",
+      "script": "src/exp720_anatomy_of_24_pharma_lf_pure_content_bridge_stems.py",
+      "parents": [
+        {
+          "exp_id": "Exp718",
+          "exp_num": 718,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp721",
+      "exp_num": 721,
+      "title": "Exp721_720Exp_Milestone_Adversarial_Hoax_vs_MS408_7Gate_Showdown",
+      "headline": "Exp721 (720-Experiment Milestone — Core Hoax vs. Structured Record Showdown) Can a Zero-Meaning Adversarial Procedural Hoax Simultaneously Satisfy ALL 7 Joint Gates",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 226",
+      "script": "src/exp721_720exp_milestone_adversarial_hoax_vs_shared_lexicon_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp712",
+          "exp_num": 712,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp716",
+          "exp_num": 716,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -33559,6 +33657,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp712",
+      "target": "Exp721",
+      "source_num": 712,
+      "target_num": 721,
+      "relation": "synthesizes",
+      "note": "720-Exp Milestone 7-gate adversarial hoax showdown: MS408_Real_CurB 7/7, FlatZipf/TopicBag 5/7, PairSeed/RegimePair hoaxes reach 6/7, proving statistical gates are nearly saturated and cross-section physical anchors are needed",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp714",
       "target": "Exp716",
       "source_num": 714,
@@ -33577,12 +33684,39 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp716",
+      "target": "Exp719",
+      "source_num": 716,
+      "target_num": 719,
+      "relation": "derived_from",
+      "note": "Currier B within-paragraph same-line stem pairs replicate blind Odd->Even across 727 pairs (r=+0.273, p=6.9e-14; top pch+p, pch+fch, o+kch)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp716",
+      "target": "Exp721",
+      "source_num": 716,
+      "target_num": 721,
+      "relation": "derived_from",
+      "note": "Cited in Exp721 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp717",
       "target": "Exp718",
       "source_num": 717,
       "target_num": 718,
       "relation": "synthesizes",
       "note": "225-Fig Milestone pure content-stem physical anchor test: Pharma @Lf pure content stems bridge Herbal-A & Q20 (OR=4.51, p=2.6e-5), while 1:1 Pharma->Herbal folio match (p=0.55) & Zodiac @Lz calendar/solstice (p=0.77-0.78) are null",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp718",
+      "target": "Exp720",
+      "source_num": 718,
+      "target_num": 720,
+      "relation": "derived_from",
+      "note": "Anatomy of the 24 Pharma @Lf pure-content bridge stems: span 5.33 vs 1.33 Herbal-A folios (MW p=7.3e-10; freq-matched p=0.0032), acting as broad shared hubs (ls/ld/an/tc/pc/ock) rather than 1:1 plant species",
       "evidence_source": "curated"
     }
   ]

@@ -1,0 +1,191 @@
+{
+  "experiment": "Exp720_Anatomy_of_24_Pharma_Lf_Pure_Content_Bridge_Stems",
+  "n_bridge_stems": 24,
+  "bridge_mean_herbalA_folios": 5.33,
+  "non_lf_mean_herbalA_folios": 1.33,
+  "mw_p_herbalA_folios": 7.2848476073495e-10,
+  "bridge_mean_total_folios": 15.0,
+  "non_lf_mean_total_folios": 5.31,
+  "mw_p_total_folios": 1.988448855038631e-10,
+  "freq_matched_ge10_ha_folios_p": 0.0031630422118206817,
+  "bridge_mean_freq": 18.17,
+  "non_lf_mean_freq": 6.07,
+  "all_24_bridge_stems": [
+    {
+      "stem": "ls",
+      "prose_n": 45,
+      "herbalA_folios": 10,
+      "q20_folios": 8,
+      "total_folios": 35
+    },
+    {
+      "stem": "ld",
+      "prose_n": 50,
+      "herbalA_folios": 7,
+      "q20_folios": 5,
+      "total_folios": 34
+    },
+    {
+      "stem": "an",
+      "prose_n": 42,
+      "herbalA_folios": 19,
+      "q20_folios": 4,
+      "total_folios": 32
+    },
+    {
+      "stem": "tc",
+      "prose_n": 36,
+      "herbalA_folios": 21,
+      "q20_folios": 3,
+      "total_folios": 30
+    },
+    {
+      "stem": "pc",
+      "prose_n": 33,
+      "herbalA_folios": 11,
+      "q20_folios": 7,
+      "total_folios": 23
+    },
+    {
+      "stem": "ock",
+      "prose_n": 23,
+      "herbalA_folios": 5,
+      "q20_folios": 9,
+      "total_folios": 22
+    },
+    {
+      "stem": "so",
+      "prose_n": 23,
+      "herbalA_folios": 6,
+      "q20_folios": 5,
+      "total_folios": 22
+    },
+    {
+      "stem": "old",
+      "prose_n": 21,
+      "herbalA_folios": 11,
+      "q20_folios": 1,
+      "total_folios": 21
+    },
+    {
+      "stem": "ec",
+      "prose_n": 22,
+      "herbalA_folios": 2,
+      "q20_folios": 10,
+      "total_folios": 17
+    },
+    {
+      "stem": "als",
+      "prose_n": 19,
+      "herbalA_folios": 3,
+      "q20_folios": 5,
+      "total_folios": 15
+    },
+    {
+      "stem": "aiin",
+      "prose_n": 16,
+      "herbalA_folios": 3,
+      "q20_folios": 5,
+      "total_folios": 13
+    },
+    {
+      "stem": "ockh",
+      "prose_n": 13,
+      "herbalA_folios": 3,
+      "q20_folios": 5,
+      "total_folios": 12
+    },
+    {
+      "stem": "sar",
+      "prose_n": 14,
+      "herbalA_folios": 1,
+      "q20_folios": 6,
+      "total_folios": 11
+    },
+    {
+      "stem": "por",
+      "prose_n": 11,
+      "herbalA_folios": 3,
+      "q20_folios": 4,
+      "total_folios": 10
+    },
+    {
+      "stem": "cphe",
+      "prose_n": 10,
+      "herbalA_folios": 3,
+      "q20_folios": 2,
+      "total_folios": 8
+    },
+    {
+      "stem": "olo",
+      "prose_n": 8,
+      "herbalA_folios": 6,
+      "q20_folios": 1,
+      "total_folios": 8
+    },
+    {
+      "stem": "sa",
+      "prose_n": 9,
+      "herbalA_folios": 1,
+      "q20_folios": 4,
+      "total_folios": 8
+    },
+    {
+      "stem": "alo",
+      "prose_n": 8,
+      "herbalA_folios": 1,
+      "q20_folios": 3,
+      "total_folios": 7
+    },
+    {
+      "stem": "ols",
+      "prose_n": 7,
+      "herbalA_folios": 4,
+      "q20_folios": 2,
+      "total_folios": 7
+    },
+    {
+      "stem": "pa",
+      "prose_n": 6,
+      "herbalA_folios": 1,
+      "q20_folios": 2,
+      "total_folios": 6
+    },
+    {
+      "stem": "sod",
+      "prose_n": 6,
+      "herbalA_folios": 3,
+      "q20_folios": 2,
+      "total_folios": 6
+    },
+    {
+      "stem": "arsh",
+      "prose_n": 6,
+      "herbalA_folios": 2,
+      "q20_folios": 1,
+      "total_folios": 5
+    },
+    {
+      "stem": "qk",
+      "prose_n": 5,
+      "herbalA_folios": 1,
+      "q20_folios": 2,
+      "total_folios": 5
+    },
+    {
+      "stem": "eys",
+      "prose_n": 3,
+      "herbalA_folios": 1,
+      "q20_folios": 2,
+      "total_folios": 3
+    }
+  ],
+  "summary": {
+    "n_bridge_stems": 24,
+    "bridge_mean_ha_folios": 5.33,
+    "non_lf_mean_ha_folios": 1.33,
+    "mw_p_ha_folios": 7.2848476073495e-10,
+    "freq_matched_ha_p": 0.0031630422118206817
+  },
+  "historical_plaintext_words_claimed": 0
+}

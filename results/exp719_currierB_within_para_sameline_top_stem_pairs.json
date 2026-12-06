@@ -1,0 +1,79 @@
+{
+  "experiment": "Exp719_CurrierB_WithinPara_SameLine_Top_Stem_Pairs",
+  "n_curB_lines": 2057,
+  "blind_odd_even_replication": {
+    "n_shared_pairs": 727,
+    "spearman_r": 0.273,
+    "p": 6.857180065803572e-14
+  },
+  "top10_sameline_pairs": [
+    {
+      "pair": "pch+p",
+      "log2_lift": 1.921,
+      "odd": 1.29,
+      "even": 0.0
+    },
+    {
+      "pair": "pch+fch",
+      "log2_lift": 1.919,
+      "odd": 0.0,
+      "even": 1.396
+    },
+    {
+      "pair": "o+kch",
+      "log2_lift": 1.376,
+      "odd": 0.621,
+      "even": 0.0
+    },
+    {
+      "pair": "or+aii",
+      "log2_lift": 1.252,
+      "odd": 0.676,
+      "even": 1.524
+    },
+    {
+      "pair": "lke+eeo",
+      "log2_lift": 1.225,
+      "odd": 1.459,
+      "even": 0.732
+    },
+    {
+      "pair": "pch+sh",
+      "log2_lift": 1.185,
+      "odd": 0.441,
+      "even": 1.582
+    },
+    {
+      "pair": "ee+eo",
+      "log2_lift": 1.155,
+      "odd": 1.299,
+      "even": 0.778
+    },
+    {
+      "pair": "pch+te",
+      "log2_lift": 1.12,
+      "odd": 1.11,
+      "even": 0.0
+    },
+    {
+      "pair": "r+eo",
+      "log2_lift": 1.07,
+      "odd": 0.792,
+      "even": 1.301
+    },
+    {
+      "pair": "s+aii",
+      "log2_lift": 1.025,
+      "odd": 1.637,
+      "even": -0.109
+    }
+  ],
+  "summary": {
+    "n_shared_pairs": 727,
+    "oe_sameline_r": 0.273,
+    "oe_sameline_p": 6.857180065803572e-14,
+    "top1_pair": "pch+p",
+    "top1_log2_lift": 1.921
+  },
+  "historical_plaintext_words_claimed": 0
+}

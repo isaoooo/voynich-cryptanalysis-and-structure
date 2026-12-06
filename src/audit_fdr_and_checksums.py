@@ -667,6 +667,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r716 = load("exp716_within_paragraph_control_of_sameline_stem_cooccurrence.json")
     r717 = load("exp717_top30_function_stem_stripped_content_bag_network.json")
     r718 = load("exp718_pure_content_stem_physical_anchor_test_pharma_and_zodiac.json")
+    r719 = load("exp719_currierB_within_para_sameline_top_stem_pairs.json")
+    r720 = load("exp720_anatomy_of_24_pharma_lf_pure_content_bridge_stems.json")
+    r721 = load("exp721_720exp_milestone_adversarial_hoax_vs_shared_lexicon_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1942,6 +1945,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp718_pharma_lf_pure_content_3sec_bridge_fisher", "positive_claim", float(r718["summary"]["pharma_triangle_p"])),
         ("exp718_pharma_folio_1to1_match_null", "null_control", float(r718["summary"]["pharma_folio_match_p"])),
         ("exp718_zodiac_adj_month_content_null", "null_control", float(r718["summary"]["zodiac_adj_month_p"])),
+        ("exp719_curB_sameline_pair_oe_spearman", "positive_claim", float(r719["summary"]["oe_sameline_p"])),
+        ("exp720_24pharma_lf_bridge_herbalA_folios_mw", "positive_claim", float(r720["mw_p_herbalA_folios"])),
+        ("exp720_24pharma_lf_bridge_total_folios_mw", "positive_claim", float(r720["mw_p_total_folios"])),
+        ("exp720_24pharma_lf_freq_matched_herbalA_mw", "positive_claim", float(r720["freq_matched_ge10_ha_folios_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

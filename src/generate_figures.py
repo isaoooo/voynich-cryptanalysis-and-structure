@@ -20636,6 +20636,72 @@ def build_fig225_exp716_718(r716: dict, r717: dict, r718: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig226_exp719_721(r719: dict, r720: dict, r721: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 226 (720-Experiment Milestone): Currier B Same-Line Pairs (Exp719), 24 Pharma @Lf Bridge Stems (Exp720) & 7-Gate Adversarial Hoax Showdown (Exp721)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 226 (720-Exp Milestone) — CurB Pairs (Exp719), 24 Pharma Bridge Stems (Exp720) &amp; 7-Gate Hoax Showdown (Exp721)</text>')
+    lines.append('  <text x="28" y="53" class="note">CurB same-line pairs replicate blind (r=+0.273, p=6.9e-14); 24 Pharma Lf bridges span 5.3 vs 1.3 Herbal-A folios (p=7.3e-10); adversarial hoaxes reach 6/7 vs MS408 7/7.</text>')
+
+    # Panel A (Top-Left): Exp719 Top Currier B Same-Line Stem Pairs
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp719: CurB Top Same-Line Stem Pairs (O-&gt;E r=+0.273)</text>')
+    ax0 = 132.0
+    for idx, pr in enumerate(r719["top10_sameline_pairs"][:5]):
+        yc = 114 + idx * 25
+        lv = pr["log2_lift"]
+        bw = min(max(lv * 62.0, 6.0), 140.0)
+        col = "#2563eb" if idx < 2 else "#059669"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(pr["pair"])}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">+{lv:.2f} (Odd {pr["odd"]:+.2f} | Even {pr["even"]:+.2f})</text>')
+    lines.append(f'  <text x="40" y="252" class="axis" style="font-size:7.2px;fill:#059669">Blind Odd-&gt;Even across {r719["summary"]["n_shared_pairs"]} pairs: r={r719["summary"]["oe_sameline_r"]:+.3f} (p=6.9e-14).</text>')
+
+    # Panel B (Bottom-Left): Exp720 Anatomy of 24 Pharma @Lf Bridge Stems
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp720: 24 Pharma @Lf Pure-Content Bridge Stems</text>')
+    bx0 = 152.0
+    b_rows = [
+        ("Bridge Herbal-A Fol", r720["bridge_mean_herbalA_folios"] / 16.0, f"{r720['bridge_mean_herbalA_folios']:.2f} vs {r720['non_lf_mean_herbalA_folios']:.2f} (MW p=7.3e-10)", "#059669"),
+        ("Bridge Total Folios", r720["bridge_mean_total_folios"] / 16.0, f"{r720['bridge_mean_total_folios']:.2f} vs {r720['non_lf_mean_total_folios']:.2f} (MW p=2.0e-10)", "#2563eb"),
+        ("Freq-Matched >=10", 0.52, f"HA folios MW p={r720['freq_matched_ge10_ha_folios_p']:.4f} (survives!)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 330 + idx * 32
+        bw = min(max(rv * 110.0, 8.0), 120.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{escape(txt)}</text>')
+    top6_s = ", ".join(f"{x['stem']}({x['herbalA_folios']}HA/{x['q20_folios']}Q)" for x in r720["all_24_bridge_stems"][:4])
+    lines.append(f'  <text x="40" y="446" class="axis" style="font-size:7.0px;fill:#334155">Broadest hubs: {escape(top6_s)} (broad general ingredients, not 1:1 plants).</text>')
+
+    # Panel C (Right): Exp721 720-Exp Milestone 7-Gate Adversarial Hoax Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp721 (720-Exp): Zero-Meaning Adversarial Hoax (7 Gates)</text>')
+    cx0 = 612.0
+    for idx, sys_r in enumerate(r721["systems"]):
+        yc = 124 + idx * 42
+        ng = sys_r["n_gates_passed"]
+        bw = (ng / 7.0) * 115.0
+        col = "#059669" if ng == 7 else ("#d97706" if ng == 6 else "#dc2626")
+        snm = sys_r["name"].replace("MS408_Real_CurB", "MS408 Real CurB").replace("_", " ")
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(snm)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{ng}/7 | Fano={sys_r["Fano"]:.2f} WParaZ={sys_r["WithinPara_z"]:+.2f}</text>')
+
+    lines.append('  <line x1="480" y1="340" x2="882" y2="340" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="362" class="subtitle" style="font-size:9px">720-Experiment Milestone Strategic Verdict:</text>')
+    lines.append('  <text x="482" y="384" class="axis" style="font-size:7.1px;fill:#059669">• MS408_Real_CurB passes 7/7; FlatZipf/TopicBag cap at 5/7; Pair/Regime reach 6/7.</text>')
+    lines.append('  <text x="482" y="404" class="axis" style="font-size:7.1px;fill:#d97706">• WARNING: Single-knob hoaxes miss Fano or WParaZ, yet a 2-knob hoax nears 7/7.</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#2563eb">• PIVOT: Statistical gates are nearly saturated; only physical/cross-section anchors</text>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:7.1px;fill:#2563eb">  (like Exp720\'s 24 Pharma Lf bridge hubs) can decisively separate hoax vs meaning.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.106.0 (720-Exp Milestone, Exp719-721): CurB pairs replicate (p=6.9e-14); 24 Pharma Lf bridges are broad Herbal-A hubs (p=7.3e-10); hoaxes reach 6/7 vs MS408 7/7.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21343,6 +21409,9 @@ def generate_figures() -> list[Path]:
     r716 = json.loads((RESULTS_DIR / "exp716_within_paragraph_control_of_sameline_stem_cooccurrence.json").read_text(encoding="utf-8"))
     r717 = json.loads((RESULTS_DIR / "exp717_top30_function_stem_stripped_content_bag_network.json").read_text(encoding="utf-8"))
     r718 = json.loads((RESULTS_DIR / "exp718_pure_content_stem_physical_anchor_test_pharma_and_zodiac.json").read_text(encoding="utf-8"))
+    r719 = json.loads((RESULTS_DIR / "exp719_currierB_within_para_sameline_top_stem_pairs.json").read_text(encoding="utf-8"))
+    r720 = json.loads((RESULTS_DIR / "exp720_anatomy_of_24_pharma_lf_pure_content_bridge_stems.json").read_text(encoding="utf-8"))
+    r721 = json.loads((RESULTS_DIR / "exp721_720exp_milestone_adversarial_hoax_vs_shared_lexicon_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21570,6 +21639,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig223_exp710_712_710exp_milestone_sparsity_edge_and_paradox.svg", build_fig223_exp710_712(r710, r711, r712)),
         (FIGURES_DIR / "fig224_exp713_715_edge_univ_sameline_and_bag_network.svg", build_fig224_exp713_715(r713, r714, r715)),
         (FIGURES_DIR / "fig225_exp716_718_225fig_milestone_para_notop30_and_anchors.svg", build_fig225_exp716_718(r716, r717, r718)),
+        (FIGURES_DIR / "fig226_exp719_721_720exp_milestone_pairs_bridge_and_hoax_7gate.svg", build_fig226_exp719_721(r719, r720, r721)),
     ]
     written = []
     for path, content in outputs:
