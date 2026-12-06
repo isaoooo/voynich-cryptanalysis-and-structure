@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 204 (v15.84.0): 10-Suffix Orthogonal ANOVA (exp653), Lc Container Frame in Prose (exp654) &amp; External 5-Genre Latin LOFO Showdown (exp655)">
+  <title>Figure 204 (v15.84.0): 10-Suffix Orthogonal ANOVA (exp653), Lc Container Frame in Prose (exp654) &amp; External 5-Genre Latin LOFO Showdown (exp655)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 204 — All 10 Suffixes Domain vs Scribe ANOVA (exp653), Lc Frame in Prose (exp654) &amp; 5-Genre Latin LOFO (exp655)</text>
+  <text x="28" y="53" class="note">CurB ANOVA: 5/10 suffixes PURE_DOMAIN vs -in_n SOLE PURE_SCRIBE (p=2e-5); Lc_Frame W_last 3.75x (p=1.1e-14); MS408 5-sec LOFO 80.2% beats 5 Latin authors 56.1%!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp653: Within-Currier-B 10-Suffix ANOVA (Green=Domain, Red=Scribe)</text>
+  <text x="104" y="110" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">dy_other</text>
+  <rect x="108" y="102" width="132.1" height="5" rx="1" fill="#059669"/>
+  <rect x="108" y="108" width="8.4" height="5" rx="1" fill="#dc2626"/>
+  <text x="262" y="110" class="val" style="font-size:5.7px;fill:#059669">Sec+47.4% | Scr+ 3.0% (DOM)</text>
+  <text x="104" y="125" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">ol</text>
+  <rect x="108" y="117" width="126.5" height="5" rx="1" fill="#059669"/>
+  <rect x="108" y="123" width="1.8" height="5" rx="1" fill="#dc2626"/>
+  <text x="262" y="125" class="val" style="font-size:5.7px;fill:#059669">Sec+45.4% | Scr+ 0.6% (DOM)</text>
+  <text x="104" y="140" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">ar</text>
+  <rect x="108" y="132" width="119.7" height="5" rx="1" fill="#059669"/>
+  <rect x="108" y="138" width="57.1" height="5" rx="1" fill="#dc2626"/>
+  <text x="262" y="140" class="val" style="font-size:5.7px;fill:#059669">Sec+42.9% | Scr+20.5% (DOM)</text>
+  <text x="104" y="155" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">OTHER_cons</text>
+  <rect x="108" y="147" width="112.6" height="5" rx="1" fill="#059669"/>
+  <rect x="108" y="153" width="31.9" height="5" rx="1" fill="#dc2626"/>
+  <text x="262" y="155" class="val" style="font-size:5.7px;fill:#059669">Sec+40.4% | Scr+11.4% (DOM)</text>
+  <text x="104" y="170" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">edy</text>
+  <rect x="108" y="162" width="89.5" height="5" rx="1" fill="#059669"/>
+  <rect x="108" y="168" width="12.0" height="5" rx="1" fill="#dc2626"/>
+  <text x="262" y="170" class="val" style="font-size:5.7px;fill:#059669">Sec+32.1% | Scr+ 4.3% (DOM)</text>
+  <text x="104" y="185" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">ey</text>
+  <rect x="108" y="177" width="87.5" height="5" rx="1" fill="#059669"/>
+  <rect x="108" y="183" width="14.8" height="5" rx="1" fill="#dc2626"/>
+  <text x="262" y="185" class="val" style="font-size:5.7px;fill:#059669">Sec+31.4% | Scr+ 5.3% (DOM)</text>
+  <text x="104" y="200" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">or</text>
+  <rect x="108" y="192" width="50.7" height="5" rx="1" fill="#059669"/>
+  <rect x="108" y="198" width="36.7" height="5" rx="1" fill="#dc2626"/>
+  <text x="262" y="200" class="val" style="font-size:5.7px;fill:#059669">Sec+18.2% | Scr+13.2% (DOM)</text>
+  <text x="104" y="215" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">y_bare</text>
+  <rect x="108" y="207" width="50.2" height="5" rx="1" fill="#059669"/>
+  <rect x="108" y="213" width="2.3" height="5" rx="1" fill="#dc2626"/>
+  <text x="262" y="215" class="val" style="font-size:5.7px;fill:#059669">Sec+18.0% | Scr+ 0.8% (DOM)</text>
+  <text x="104" y="230" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">al</text>
+  <rect x="108" y="222" width="43.0" height="5" rx="1" fill="#059669"/>
+  <rect x="108" y="228" width="25.5" height="5" rx="1" fill="#dc2626"/>
+  <text x="262" y="230" class="val" style="font-size:5.7px;fill:#64748b">Sec+15.4% | Scr+ 9.2% (MIX)</text>
+  <text x="104" y="245" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">in_n</text>
+  <rect x="108" y="237" width="14.1" height="5" rx="1" fill="#059669"/>
+  <rect x="108" y="243" width="63.4" height="5" rx="1" fill="#dc2626"/>
+  <text x="262" y="245" class="val" style="font-size:5.7px;fill:#dc2626">Sec+ 5.1% | Scr+22.7% (SCR)</text>
+  <text x="40" y="264" class="axis" style="font-size:5.8px;fill:#475569">Full MS mean Sec|Scr +13.5% vs Scr|Sec +4.6% (2.9x); CurB +29.6% vs +9.1% (3.3x); -in_n SOLE scribe marker!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp654: Lc Container Frame (o-+G:k+NonLiq, n=532) in Prose</text>
+  <text x="156" y="330" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">Lc_Frame (o+k+NonLiq)</text>
+  <rect x="160" y="320" width="97.8" height="12" rx="2" fill="#dc2626"/>
+  <text x="262.8" y="330" class="val" style="font-size:6.0px;fill:#0f172a">W_last=24.4%, pos=0.591</text>
+  <text x="156" y="358" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">Ctrl1 (o+k+Liquid)</text>
+  <rect x="160" y="348" width="31.8" height="12" rx="2" fill="#2563eb"/>
+  <text x="196.8" y="358" class="val" style="font-size:6.0px;fill:#0f172a">W_last=7.9% (3.75x, p=1e-14)</text>
+  <text x="156" y="386" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">Ctrl2 (No-o+k+NonLiq)</text>
+  <rect x="160" y="376" width="57.7" height="12" rx="2" fill="#64748b"/>
+  <text x="222.7" y="386" class="val" style="font-size:6.0px;fill:#0f172a">W_last=14.4% (1.92x, p=1e-7)</text>
+  <line x1="38" y1="406" x2="440" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="424" class="val" style="font-size:6.3px;fill:#0f172a">Section Peak: Herbal-B 2.92% &gt; Pharma 1.60% &gt; Balneo 0.95% (chi2=59.5, p=3.6e-12)</text>
+  <text x="40" y="442" class="axis" style="font-size:6.0px;fill:#1e293b">• Odd/Even line pos: 0.567 / 0.612 (late slot); Right S:edy suppressed (OR=0.35, p=2.3e-5).</text>
+  <text x="40" y="460" class="axis" style="font-size:5.9px;fill:#475569">• Top prose words: oky(91), okam(29), okchy(23), olky(20), okair(18), okeeo(16).</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp655 (勝負手): Zero-Stem 10-Suffix LOFO Showdown (n=187 fols)</text>
+  <text x="482" y="108" class="axis" style="font-size:6.1px;fill:#64748b">Exact folio-count &amp; token-length matched pseudo-manuscripts (Top-1% &amp; Cramér V)</text>
+  <text x="614" y="136" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">MS408 Real 5Sections 10</text>
+  <rect x="618" y="126" width="132.3" height="13" rx="2" fill="#059669"/>
+  <text x="755.3" y="136" class="val" style="font-size:5.9px;fill:#0f172a">80.2% (V=0.209)</text>
+  <text x="614" y="168" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">MS408 CurrierB Only 3Se</text>
+  <rect x="618" y="158" width="134.6" height="13" rx="2" fill="#059669"/>
+  <text x="757.6" y="168" class="val" style="font-size:5.9px;fill:#0f172a">81.6% (V=0.192)</text>
+  <text x="614" y="200" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">Lat 5Authors 5Genres To</text>
+  <rect x="618" y="190" width="92.6" height="13" rx="2" fill="#2563eb"/>
+  <text x="715.6" y="200" class="val" style="font-size:5.9px;fill:#0f172a">56.1% (V=0.092)</text>
+  <text x="614" y="232" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">Lat 5Authors 5Genres Ca</text>
+  <rect x="618" y="222" width="75.9" height="13" rx="2" fill="#2563eb"/>
+  <text x="698.9" y="232" class="val" style="font-size:5.9px;fill:#0f172a">46.0% (V=0.084)</text>
+  <text x="614" y="264" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">Lat 3MedAuthors Matched</text>
+  <rect x="618" y="254" width="143.3" height="13" rx="2" fill="#7c3aed"/>
+  <text x="766.3" y="264" class="val" style="font-size:5.9px;fill:#0f172a">86.8% (V=0.202)</text>
+  <text x="614" y="296" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">Lat SingleAuthor Celsus</text>
+  <rect x="618" y="286" width="60.0" height="13" rx="2" fill="#94a3b8"/>
+  <text x="683.0" y="296" class="val" style="font-size:5.9px;fill:#0f172a">36.4% (V=0.088)</text>
+  <text x="614" y="328" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">OldItalian 5Contiguous </text>
+  <rect x="618" y="318" width="32.7" height="13" rx="2" fill="#94a3b8"/>
+  <text x="655.7" y="328" class="val" style="font-size:5.9px;fill:#0f172a">19.8% (V=0.025)</text>
+  <text x="614" y="360" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">MS408 Shuffled Labels N</text>
+  <rect x="618" y="350" width="35.3" height="13" rx="2" fill="#94a3b8"/>
+  <text x="658.3" y="360" class="val" style="font-size:5.9px;fill:#0f172a">21.4% (V=0.053)</text>
+  <line x1="480" y1="392" x2="884" y2="392" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="412" class="val" style="font-size:6.7px;fill:#059669">MS 408 5-Sec (80.2%, V=0.209) beats 5 Latin Authors by +24.1pp (2.27x V)!</text>
+  <text x="482" y="430" class="axis" style="font-size:6.0px;fill:#1e293b">• Beats single-author Celsus (36.4%) by +43.8pp &amp; Old Italian (19.8%) by +60.4pp.</text>
+  <text x="482" y="448" class="axis" style="font-size:6.0px;fill:#7c3aed">• Honest Nuance: CurB 3-Sec (81.6%, V=0.192) matches 3 distinct medical Latin genres (86.8%).</text>
+  <text x="482" y="466" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 655 experiments.</text>
+  <text x="28" y="498" class="note">v15.84.0 (Exp653-655): 8/10 suffixes Domain-driven (-in_n sole CurB scribe marker); Lc_Frame late/W_last 3.75x; MS408 5-sec LOFO beats 5 Latin authors +24.1pp.</text>
+</svg>

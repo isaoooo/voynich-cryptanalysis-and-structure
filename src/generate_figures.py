@@ -18822,6 +18822,87 @@ def build_fig203_exp650_652(r650: dict, r651: dict, r652: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig204_exp653_655(r653: dict, r654: dict, r655: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 204 (v15.84.0): 10-Suffix Orthogonal ANOVA (exp653), Lc Container Frame in Prose (exp654) & External 5-Genre Latin LOFO Showdown (exp655)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 204 — All 10 Suffixes Domain vs Scribe ANOVA (exp653), Lc Frame in Prose (exp654) &amp; 5-Genre Latin LOFO (exp655)</text>')
+    lines.append('  <text x="28" y="53" class="note">CurB ANOVA: 5/10 suffixes PURE_DOMAIN vs -in_n SOLE PURE_SCRIBE (p=2e-5); Lc_Frame W_last 3.75x (p=1.1e-14); MS408 5-sec LOFO 80.2% beats 5 Latin authors 56.1%!</text>')
+
+    # Panel A (Top-Left): Exp653 Strictly Within Currier-B 10-Suffix Orthogonal ANOVA (Sec|Scr vs Scr|Sec)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp653: Within-Currier-B 10-Suffix ANOVA (Green=Domain, Red=Scribe)</text>')
+    cb = r653["within_currier_b_only"]["suffixes"]
+    suf_order = ["dy_other", "ol", "ar", "OTHER_cons", "edy", "ey", "or", "y_bare", "al", "in_n"]
+    for i, s in enumerate(suf_order):
+        v = cb[s]
+        yc = 106 + i * 15
+        bw_sec = max(1.5, (v["unique_section_given_scribe_pct"] / 52.0) * 145.0)
+        bw_scr = max(1.5, (v["unique_scribe_given_section_pct"] / 52.0) * 145.0)
+        tag = "SCR" if v["verdict"] == "PURE_SCRIBE" else ("DOM" if "DOMAIN" in v["verdict"] else "MIX")
+        tcol = "#dc2626" if tag == "SCR" else ("#059669" if tag == "DOM" else "#64748b")
+        lines.append(f'  <text x="104" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">{s}</text>')
+        lines.append(f'  <rect x="108" y="{yc - 4}" width="{bw_sec:.1f}" height="5" rx="1" fill="#059669"/>')
+        lines.append(f'  <rect x="108" y="{yc + 2}" width="{bw_scr:.1f}" height="5" rx="1" fill="#dc2626"/>')
+        lines.append(f'  <text x="262" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{tcol}">Sec+{v["unique_section_given_scribe_pct"]:4.1f}% | Scr+{v["unique_scribe_given_section_pct"]:4.1f}% ({tag})</text>')
+    lines.append('  <text x="40" y="264" class="axis" style="font-size:5.8px;fill:#475569">Full MS mean Sec|Scr +13.5% vs Scr|Sec +4.6% (2.9x); CurB +29.6% vs +9.1% (3.3x); -in_n SOLE scribe marker!</text>')
+
+    # Panel B (Bottom-Left): Exp654 Lc Container Frame (o- + G:k + NonLiq) in Prose
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp654: Lc Container Frame (o-+G:k+NonLiq, n=532) in Prose</text>')
+    p_all = r654["line_position_and_boundary"]["all_prose"]
+    bars_b = [
+        ("Lc_Frame (o+k+NonLiq)", p_all["Lc_Frame_o_Gk_NonLiq"]["wlast_pct"], "#dc2626", f"W_last={p_all['Lc_Frame_o_Gk_NonLiq']['wlast_pct']:.1f}%, pos=0.591"),
+        ("Ctrl1 (o+k+Liquid)", p_all["Ctrl1_o_Gk_Liquid"]["wlast_pct"], "#2563eb", f"W_last={p_all['Ctrl1_o_Gk_Liquid']['wlast_pct']:.1f}% (3.75x, p=1e-14)"),
+        ("Ctrl2 (No-o+k+NonLiq)", p_all["Ctrl2_NonO_Gk_NonLiq"]["wlast_pct"], "#64748b", f"W_last={p_all['Ctrl2_NonO_Gk_NonLiq']['wlast_pct']:.1f}% (1.92x, p=1e-7)"),
+    ]
+    for i, (lbl, pct, col, note) in enumerate(bars_b):
+        yc = 326 + i * 28
+        bw = max(4.0, (pct / 30.0) * 120.0)
+        lines.append(f'  <text x="156" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="160" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{165 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:#0f172a">{note}</text>')
+    lines.append('  <line x1="38" y1="406" x2="440" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="424" class="val" style="font-size:6.3px;fill:#0f172a">Section Peak: Herbal-B 2.92% &gt; Pharma 1.60% &gt; Balneo 0.95% (chi2=59.5, p=3.6e-12)</text>')
+    lines.append('  <text x="40" y="442" class="axis" style="font-size:6.0px;fill:#1e293b">• Odd/Even line pos: 0.567 / 0.612 (late slot); Right S:edy suppressed (OR=0.35, p=2.3e-5).</text>')
+    lines.append('  <text x="40" y="460" class="axis" style="font-size:5.9px;fill:#475569">• Top prose words: oky(91), okam(29), okchy(23), olky(20), okair(18), okeeo(16).</text>')
+
+    # Panel C (Right): Exp655 External 5-Genre Latin & Old Italian 10-Suffix LOFO Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp655 (勝負手): Zero-Stem 10-Suffix LOFO Showdown (n=187 fols)</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:6.1px;fill:#64748b">Exact folio-count &amp; token-length matched pseudo-manuscripts (Top-1% &amp; Cramér V)</text>')
+    for i, b in enumerate(r655["benchmarks"]):
+        yc = 132 + i * 32
+        nm = b["corpus"]
+        acc = b["top1_acc_pct"]
+        cv = b["cramers_v"]
+        bw = max(4.0, (acc / 100.0) * 165.0)
+        if nm.startswith("MS408_Real") or nm.startswith("MS408_Cur"):
+            col = "#059669"
+        elif "Latin_3Med" in nm:
+            col = "#7c3aed"
+        elif "Latin_5Auth" in nm:
+            col = "#2563eb"
+        else:
+            col = "#94a3b8"
+        short = nm.replace("MS408_", "MS408 ").replace("Latin_", "Lat ").replace("_", " ")[:23]
+        lines.append(f'  <text x="614" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">{short}</text>')
+        lines.append(f'  <rect x="618" y="{yc - 6}" width="{bw:.1f}" height="13" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{623 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.9px;fill:#0f172a">{acc:4.1f}% (V={cv:.3f})</text>')
+    kr = r655["key_ratios"]
+    lines.append('  <line x1="480" y1="392" x2="884" y2="392" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="412" class="val" style="font-size:6.7px;fill:#059669">MS 408 5-Sec (80.2%, V=0.209) beats 5 Latin Authors by +{kr["MS408_5sec_vs_Latin5Authors_Top10_acc_diff_pp"]:.1f}pp ({kr["MS408_5sec_vs_Latin5Authors_CramersV_ratio"]:.2f}x V)!</text>')
+    lines.append('  <text x="482" y="430" class="axis" style="font-size:6.0px;fill:#1e293b">• Beats single-author Celsus (36.4%) by +43.8pp &amp; Old Italian (19.8%) by +60.4pp.</text>')
+    lines.append('  <text x="482" y="448" class="axis" style="font-size:6.0px;fill:#7c3aed">• Honest Nuance: CurB 3-Sec (81.6%, V=0.192) matches 3 distinct medical Latin genres (86.8%).</text>')
+    lines.append('  <text x="482" y="466" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 655 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.84.0 (Exp653-655): 8/10 suffixes Domain-driven (-in_n sole CurB scribe marker); Lc_Frame late/W_last 3.75x; MS408 5-sec LOFO beats 5 Latin authors +24.1pp.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19463,6 +19544,9 @@ def generate_figures() -> list[Path]:
     r650 = json.loads((RESULTS_DIR / "exp650_650exp_milestone_unified_2d_10suffix_physical_and_prose_atlas.json").read_text(encoding="utf-8"))
     r651 = json.loads((RESULTS_DIR / "exp651_5scribes_by_7sections_orthogonal_variance_decomposition_4liquids.json").read_text(encoding="utf-8"))
     r652 = json.loads((RESULTS_DIR / "exp652_lc_pharma_jars_vs_special_nonprose_headers_p0_f66r_f57v.json").read_text(encoding="utf-8"))
+    r653 = json.loads((RESULTS_DIR / "exp653_all_10suffixes_5scribes_by_7sections_orthogonal_anova.json").read_text(encoding="utf-8"))
+    r654 = json.loads((RESULTS_DIR / "exp654_lc_container_frame_o_gk_nonliquid_prose_reverse_search.json").read_text(encoding="utf-8"))
+    r655 = json.loads((RESULTS_DIR / "exp655_external_5genre_latin_italian_10suffix_lofo_domain_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -19668,6 +19752,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig201_exp644_646_ab_shared_stems_6x10_labels_and_zeroshot_rosettes_cosmo.svg", build_fig201_exp644_646(r644, r645, r646)),
         (FIGURES_DIR / "fig202_exp647_649_rosettes_9discs_cosmo_reversals_and_lc_jars.svg", build_fig202_exp647_649(r647, r648, r649)),
         (FIGURES_DIR / "fig203_exp650_652_650exp_milestone_unified_atlas_5x7_anova_and_lc_headers.svg", build_fig203_exp650_652(r650, r651, r652)),
+        (FIGURES_DIR / "fig204_exp653_655_10suffix_anova_lc_frame_and_external_5genre_lofo.svg", build_fig204_exp653_655(r653, r654, r655)),
     ]
     written = []
     for path, content in outputs:

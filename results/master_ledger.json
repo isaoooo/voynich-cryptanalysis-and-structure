@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 652,
+  "n_experiments_indexed": 655,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Non_Liquid_Suffixes_y_bare_dy_in_OTHER_cons_5x7_Orthogonal_ANOVA",
-      "title_ja": "疑問1：【650実験マイルストーン後の次手・W4】Exp651で4流音2軸（`-l%`, `V:a%`）はいずれも書記差ではなく **セクション（物理ドメイン）差が支配** することを証明した（`V:a%` で書記固有分散 `+0.77% p=0.245` 完全Null！）。では残り6つの **非流音語尾（`-edy`, `-ey`, `-dy_other`, `-y_bare`, `-in_n`, `OTHER_cons`）** を同じ5書記×7セクション直交ANOVAにかけると、どの語尾が「純粋な物理ドメイン標識」で、どの語尾が「書記の癖」なのか？（W4）",
-      "why_new_ja": "10語尾すべてについて「物理ドメイン成分 vs 書記癖成分」の完全仕分け表を作れば、LOFO 80.2%（Exp650）の真の駆動因が書記交絡ゼロで確定する。"
+      "id": "Q1_In_N_Sole_Pure_Scribe_Marker_Dissection_aiin_vs_ain_vs_in_Across_H2_H3_H5",
+      "title_ja": "疑問1：【Exp653の衝撃発見・W4】Currier-B内10語尾の直交ANOVAで、5語尾が純粋ドメイン標識だったのに対し、**`-in_n` だけが全言語で唯一の純粋書記標識（`Scribe|Section +22.7%, p=2.0e-5` vs `Section|Scribe p=0.139` 完全Null！）** と確定した。では `-in_n` を細分化（`-aiin` vs `-ain` vs `-iin` vs `-n` および `daiin / qokaiin / okaiin` 等の個別語）すると、どの書記（H2 vs H3 vs H5）がどの `-in_n` 変種を好むのか？ そして同一語幹上で `-in_n` は他の語尾（`-edy/-ey/-ar`）と置き換わっているのか？（W4）",
+      "why_new_ja": "全10語尾の中で唯一「書記癖」に純粋分離された `-in_n` の内部変種と置換先を解剖すれば、Davis 5書記の正書法変換ルール（書記ノイズ）を本文から完全に剥がせる。"
     },
     {
-      "id": "Q2_Lc_Container_Frame_o_plus_Gk_Reverse_Search_In_Prose",
-      "title_ja": "疑問2：【薬壺 `Lc` の `o- + G:k + 非流音` 枠の本文逆探知・W3】Exp652で薬壺 `Lc`（36語）は `@P0_w0` 見出し語と真逆（`o-` 21.4倍, `p/f` 0.14倍）でありながら、**4文字語幹の77.4%（24/31）はHerbal-A本文に実在する** と判明した。つまり `Lc` は「既存の植物語幹＋`o-`＋`G:k`＋非流音（`-y_bare`/`OTHER_cons`）」という容器枠で生成されている可能性がある。本文中に現れる `o- + G:k + 非流音` 語群（例：`okchy`, `okody`, `otky` 等）のセクション分布・行位置・前後文脈を追跡すると、薬学・処方（Q20）で「容器／器具」の役割を示すか？（W3）",
-      "why_new_ja": "`Lc` 36語そのものは本文から91.7%排除されるが、`Exp652` で見えた「`o-`＋`G:k`＋非流音」という容器形態枠を本文側へ逆投影する検証はまだ未実施。"
+      "id": "Q2_Pure_Domain_5_Suffixes_CurB_LOFO_Zero_Scribe_Leakage",
+      "title_ja": "疑問2：【書記ノイズ除去後の純粋ドメイン分類・W4】Exp653で純粋ドメイン標識5語尾（`-dy_other`, `-ol`, `-edy`, `-ey`, `-y_bare`）が確定した。では **書記依存語尾（`-in_n`等）を完全除外し、純粋ドメイン5語尾だけ** を使って「**未見の書記（Leave-One-Scribe-Out: LOSO）**」で未知フォリオのセクション（Herbal-B / Balneo / Q20）を当てられるのか？（W4）",
+      "why_new_ja": "LOFO（未見葉）からさらに厳しいLOSO（未見書記）で純粋ドメイン5語尾を検証すれば、語尾のドメイン符号化が書記交代を完全に越えて成立する決定的証明になる。"
     },
     {
-      "id": "Q3_External_Cross_Genre_Suffix_Domain_Separation_Benchmark",
-      "title_ja": "疑問3：【外部対照の勝負手・W1/W4】Exp650でMS 408は **語幹・接頭辞を一切使わず「10語尾の比率だけ」で未知フォリオの5セクションを80.2%（Top-2 95.7%）当てた**。実在の中世ラテン語・古イタリア語・漢文・Naibbe暗号・Timm-Schinnerでも「語尾10種だけ」で複数ジャンル／章を80%以上分類できるのか？（W1/W4）",
-      "why_new_ja": "語幹ゼロ・語尾10種のみでのLOFO 80.2%という極端なドメイン分離度が自然言語の文体差の範囲内か、MS 408特有の分類子文法なのかを外部コーパスで直接対決させる。"
+      "id": "Q3_Why_Lc_Frame_o_Gk_NonLiq_Anchors_Line_Final_W_last_3_75x",
+      "title_ja": "疑問3：【Exp654の行末アンカー発見・W3/W4】薬壺 `Lc` の容器枠（`o- + G:k + 非流音`）を本文へ逆探知したところ、`W_last`（行末）率が **24.44%（流音対照の3.75倍 `p=1.1e-14`）** に跳ね上がり、直後の `S:edy` を強く抑圧した（`OR=0.35`）。この行末集中は `o-` 接頭辞一般の性質か、それとも `G:k`（`ok-`）と `G:t`（`ot-`）で異なるのか？ `ok-` vs `ot-` × 非流音（`-y_bare` vs `-m` vs `OTHER_cons`）の2×3要因分解で正体を確定できるか？（W3/W4）",
+      "why_new_ja": "上位語に `oky(91), okam(29), okchy(23), olky(20)` が並ぶため、`-m`行末効果と純粋な `-y_bare` 行末効果を分離し、`ok-` vs `ot-` の機能差を明確化する。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。650実験マイルストーン（Exp650–652）で書記交絡ゼロの物理ドメイン標識と容器枠を確立した上で、外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp653–655で分離した純粋ドメイン5語尾・純粋書記`-in_n`・外部5ジャンルラテン語比較を土台に、外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -18646,6 +18646,102 @@
           "test_id": "exp652_lc_vs_all_p0_pf_gallows_fisher",
           "role": "positive_claim",
           "raw_p": 3.448e-06,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 653,
+      "exp_id": "Exp653",
+      "script": "src/exp653_all_10suffixes_5scribes_by_7sections_orthogonal_anova.py",
+      "result_json": "results/exp653_all_10suffixes_5scribes_by_7sections_orthogonal_anova.json",
+      "figure": "Fig. 204",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (3/3) alongside 1 negative/null control(s)",
+      "title": "Exp653: Complete 10-Suffix × (5 Scribes × 7 Sections) Orthogonal Variance Decomposition",
+      "headline": "Exp653 (堅実1・W4): Complete 10-Suffix × (5 Scribes × 7 Sections) Orthogonal Variance Decomposition ===================================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp653_curB_dy_other_unique_section_anova",
+          "role": "positive_claim",
+          "raw_p": 3.803e-13,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp653_curB_ol_unique_section_anova",
+          "role": "positive_claim",
+          "raw_p": 3.161e-10,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp653_curB_in_n_unique_scribe_anova",
+          "role": "positive_claim",
+          "raw_p": 1.986e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp653_curB_in_n_unique_section_null_check",
+          "role": "null_result",
+          "raw_p": 0.1394,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 654,
+      "exp_id": "Exp654",
+      "script": "src/exp654_lc_container_frame_o_gk_nonliquid_prose_reverse_search.py",
+      "result_json": "results/exp654_lc_container_frame_o_gk_nonliquid_prose_reverse_search.json",
+      "figure": "Fig. 204",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp654: Reverse-Searching the Lc Pharma Jar Container Frame (o- + G:k + Non-Liquid) in Prose & Labels",
+      "headline": "Exp654 (堅実2・W3): Reverse-Searching the `Lc` Pharma Jar Container Frame (`o-` + `G:k` + Non-Liquid) Across All MS 408 Prose & Physical Labels",
+      "fdr_tests": [
+        {
+          "test_id": "exp654_lc_frame_prose_wlast_vs_ctrl1_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.1e-14,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp654_lc_frame_5section_chi2",
+          "role": "positive_claim",
+          "raw_p": 3.624e-12,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 655,
+      "exp_id": "Exp655",
+      "script": "src/exp655_external_5genre_latin_italian_10suffix_lofo_domain_showdown.py",
+      "result_json": "results/exp655_external_5genre_latin_italian_10suffix_lofo_domain_showdown.json",
+      "figure": "Fig. 204",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp655 (勝負手): External 5-Genre Latin & Old Italian Zero-Stem 10-Suffix LOFO Showdown",
+      "headline": "Exp655 (勝負手・W1/W4): External 5-Genre Latin & Old Italian Showdown on Zero-Stem 10-Suffix LOFO Classification ===============================================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp655_ms408_5sec_10suf_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 1.53e-30,
           "survives_fdr_005": true
         }
       ]

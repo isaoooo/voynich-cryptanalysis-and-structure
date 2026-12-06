@@ -1,0 +1,103 @@
+{
+  "experiment": "Exp655 (勝負手): External 5-Genre Latin & Old Italian Zero-Stem 10-Suffix LOFO Showdown",
+  "benchmarks": [
+    {
+      "corpus": "MS408_Real_5Sections_10Suf",
+      "n_sections": 5,
+      "n_folios": 187,
+      "top1_acc_pct": 80.21,
+      "top2_acc_pct": 95.72,
+      "macro_f1_pct": 76.83,
+      "cramers_v": 0.2094,
+      "odd_even_r": 0.9682,
+      "odd_even_p": 1.53e-30
+    },
+    {
+      "corpus": "MS408_CurrierB_Only_3Sections",
+      "n_sections": 3,
+      "n_folios": 76,
+      "top1_acc_pct": 81.58,
+      "top2_acc_pct": 98.68,
+      "macro_f1_pct": 81.68,
+      "cramers_v": 0.1919,
+      "odd_even_r": 0.9617,
+      "odd_even_p": 2.795e-17
+    },
+    {
+      "corpus": "Latin_5Authors_5Genres_Top10End",
+      "n_sections": 5,
+      "n_folios": 187,
+      "top1_acc_pct": 56.15,
+      "top2_acc_pct": 82.35,
+      "macro_f1_pct": 57.54,
+      "cramers_v": 0.0924,
+      "odd_even_r": 0.9747,
+      "odd_even_p": 6.608e-33
+    },
+    {
+      "corpus": "Latin_5Authors_5Genres_Canon10",
+      "n_sections": 5,
+      "n_folios": 187,
+      "top1_acc_pct": 45.99,
+      "top2_acc_pct": 77.01,
+      "macro_f1_pct": 49.04,
+      "cramers_v": 0.084,
+      "odd_even_r": 0.9377,
+      "odd_even_p": 1.13e-23
+    },
+    {
+      "corpus": "Latin_3MedAuthors_MatchedCurB",
+      "n_sections": 3,
+      "n_folios": 76,
+      "top1_acc_pct": 86.84,
+      "top2_acc_pct": 100.0,
+      "macro_f1_pct": 86.83,
+      "cramers_v": 0.2022,
+      "odd_even_r": 0.9781,
+      "odd_even_p": 1.263e-20
+    },
+    {
+      "corpus": "Latin_SingleAuthor_Celsus_5Blk",
+      "n_sections": 5,
+      "n_folios": 187,
+      "top1_acc_pct": 36.36,
+      "top2_acc_pct": 59.36,
+      "macro_f1_pct": 37.47,
+      "cramers_v": 0.0885,
+      "odd_even_r": 0.9354,
+      "odd_even_p": 2.634e-23
+    },
+    {
+      "corpus": "OldItalian_5Contiguous_Blocks",
+      "n_sections": 5,
+      "n_folios": 187,
+      "top1_acc_pct": 19.79,
+      "top2_acc_pct": 44.39,
+      "macro_f1_pct": 19.54,
+      "cramers_v": 0.0246,
+      "odd_even_r": 0.8541,
+      "odd_even_p": 3.128e-15
+    },
+    {
+      "corpus": "MS408_Shuffled_Labels_Null",
+      "n_sections": 5,
+      "n_folios": 187,
+      "top1_acc_pct": 21.39,
+      "top2_acc_pct": 40.64,
+      "macro_f1_pct": 15.75,
+      "cramers_v": 0.053,
+      "odd_even_r": 0.6988,
+      "odd_even_p": 1.664e-08
+    }
+  ],
+  "key_ratios": {
+    "MS408_5sec_vs_Latin5Authors_Top10_acc_diff_pp": 24.06,
+    "MS408_5sec_vs_Latin5Authors_Canon10_acc_diff_pp": 34.22,
+    "MS408_5sec_vs_Latin5Authors_CramersV_ratio": 2.27,
+    "MS408_CurB3_vs_Latin3Med_acc_diff_pp": -5.26,
+    "MS408_CurB3_vs_Latin3Med_CramersV_ratio": 0.95,
+    "MS408_5sec_vs_SingleAuthorCelsus_acc_diff_pp": 43.85,
+    "MS408_5sec_vs_OldItalian_acc_diff_pp": 60.42
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,0 +1,345 @@
+{
+  "experiment": "Exp654: Reverse-Searching the Lc Pharma Jar Container Frame (o- + G:k + Non-Liquid) in Prose & Labels",
+  "physical_label_crosscheck": {
+    "by_class": {
+      "Lc": {
+        "hits": 6,
+        "total": 36,
+        "pct": 16.67
+      },
+      "Lf": {
+        "hits": 17,
+        "total": 205,
+        "pct": 8.29
+      },
+      "Lz": {
+        "hits": 41,
+        "total": 344,
+        "pct": 11.92
+      },
+      "Ln": {
+        "hits": 9,
+        "total": 64,
+        "pct": 14.06
+      },
+      "Lt": {
+        "hits": 6,
+        "total": 56,
+        "pct": 10.71
+      },
+      "Ls": {
+        "hits": 7,
+        "total": 84,
+        "pct": 8.33
+      }
+    },
+    "Lc_vs_other5_or": 1.683,
+    "Lc_vs_other5_p": 0.2687
+  },
+  "prose_section_distribution": {
+    "n_Lc_Frame_prose": 532,
+    "5section_chi2": 59.54,
+    "5section_p": 3.624e-12,
+    "CurrierA_vs_CurrierB_or": 0.985,
+    "CurrierA_vs_CurrierB_p": 0.9219,
+    "by_frame_and_section": {
+      "Lc_Frame_o_Gk_NonLiq": {
+        "H_A": {
+          "hits": 118,
+          "total": 7967,
+          "pct": 1.48
+        },
+        "P": {
+          "hits": 37,
+          "total": 2306,
+          "pct": 1.6
+        },
+        "H_B": {
+          "hits": 101,
+          "total": 3462,
+          "pct": 2.92
+        },
+        "B": {
+          "hits": 59,
+          "total": 6240,
+          "pct": 0.95
+        },
+        "S": {
+          "hits": 166,
+          "total": 11586,
+          "pct": 1.43
+        }
+      },
+      "Ctrl1_o_Gk_Liquid": {
+        "H_A": {
+          "hits": 117,
+          "total": 7967,
+          "pct": 1.47
+        },
+        "P": {
+          "hits": 95,
+          "total": 2306,
+          "pct": 4.12
+        },
+        "H_B": {
+          "hits": 77,
+          "total": 3462,
+          "pct": 2.22
+        },
+        "B": {
+          "hits": 78,
+          "total": 6240,
+          "pct": 1.25
+        },
+        "S": {
+          "hits": 205,
+          "total": 11586,
+          "pct": 1.77
+        }
+      },
+      "Ctrl2_NonO_Gk_NonLiq": {
+        "H_A": {
+          "hits": 602,
+          "total": 7967,
+          "pct": 7.56
+        },
+        "P": {
+          "hits": 135,
+          "total": 2306,
+          "pct": 5.85
+        },
+        "H_B": {
+          "hits": 265,
+          "total": 3462,
+          "pct": 7.65
+        },
+        "B": {
+          "hits": 339,
+          "total": 6240,
+          "pct": 5.43
+        },
+        "S": {
+          "hits": 652,
+          "total": 11586,
+          "pct": 5.63
+        }
+      }
+    }
+  },
+  "line_position_and_boundary": {
+    "all_prose": {
+      "Lc_Frame_o_Gk_NonLiq": {
+        "n": 532,
+        "mean_rel_pos": 0.5905,
+        "w0_pct": 8.46,
+        "wlast_pct": 24.44,
+        "line0_pct": 16.73,
+        "odd_mean_pos": 0.5666,
+        "even_mean_pos": 0.6124
+      },
+      "Ctrl1_o_Gk_Liquid": {
+        "n": 630,
+        "mean_rel_pos": 0.5219,
+        "w0_pct": 6.51,
+        "wlast_pct": 7.94,
+        "line0_pct": 13.02,
+        "odd_mean_pos": 0.5275,
+        "even_mean_pos": 0.5166
+      },
+      "Ctrl2_NonO_Gk_NonLiq": {
+        "n": 2150,
+        "mean_rel_pos": 0.5089,
+        "w0_pct": 9.3,
+        "wlast_pct": 14.42,
+        "line0_pct": 17.58,
+        "odd_mean_pos": 0.5024,
+        "even_mean_pos": 0.5151
+      }
+    },
+    "currier_A": {
+      "Lc_Frame_o_Gk_NonLiq": {
+        "n": 182,
+        "mean_rel_pos": 0.564,
+        "w0_pct": 13.19,
+        "wlast_pct": 21.43,
+        "line0_pct": 9.34,
+        "odd_mean_pos": 0.5401,
+        "even_mean_pos": 0.5864
+      },
+      "Ctrl1_o_Gk_Liquid": {
+        "n": 246,
+        "mean_rel_pos": 0.4915,
+        "w0_pct": 11.38,
+        "wlast_pct": 6.91,
+        "line0_pct": 5.69,
+        "odd_mean_pos": 0.4986,
+        "even_mean_pos": 0.4838
+      },
+      "Ctrl2_NonO_Gk_NonLiq": {
+        "n": 806,
+        "mean_rel_pos": 0.4864,
+        "w0_pct": 13.9,
+        "wlast_pct": 14.89,
+        "line0_pct": 12.53,
+        "odd_mean_pos": 0.4739,
+        "even_mean_pos": 0.4967
+      }
+    },
+    "currier_B": {
+      "Lc_Frame_o_Gk_NonLiq": {
+        "n": 342,
+        "mean_rel_pos": 0.6061,
+        "w0_pct": 5.85,
+        "wlast_pct": 26.02,
+        "line0_pct": 20.47,
+        "odd_mean_pos": 0.5808,
+        "even_mean_pos": 0.6286
+      },
+      "Ctrl1_o_Gk_Liquid": {
+        "n": 374,
+        "mean_rel_pos": 0.5383,
+        "w0_pct": 3.21,
+        "wlast_pct": 7.75,
+        "line0_pct": 17.38,
+        "odd_mean_pos": 0.546,
+        "even_mean_pos": 0.5318
+      },
+      "Ctrl2_NonO_Gk_NonLiq": {
+        "n": 1314,
+        "mean_rel_pos": 0.5243,
+        "w0_pct": 6.24,
+        "wlast_pct": 14.16,
+        "line0_pct": 20.55,
+        "odd_mean_pos": 0.5198,
+        "even_mean_pos": 0.5289
+      }
+    },
+    "pos_LcFrame_vs_Ctrl1_mw_p": 7.74e-05,
+    "pos_LcFrame_vs_Ctrl2_mw_p": 2.455e-07,
+    "wlast_LcFrame_vs_Ctrl1": {
+      "or": 3.751,
+      "p": 1.1e-14
+    },
+    "wlast_LcFrame_vs_Ctrl2": {
+      "or": 1.919,
+      "p": 9.628e-08
+    }
+  },
+  "currier_b_neighbors": {
+    "Lc_Frame_left": {
+      "BOUNDARY": 5.85,
+      "P:qo": 13.45,
+      "S:edy": 11.11,
+      "S:ey": 8.77,
+      "S:in": 19.01,
+      "S:al_ol": 9.65,
+      "S:ar_or": 12.57,
+      "P:ch_sh": 6.43,
+      "OTHER": 13.16
+    },
+    "Lc_Frame_right": {
+      "BOUNDARY": 26.02,
+      "P:qo": 12.57,
+      "S:edy": 6.43,
+      "S:ey": 4.68,
+      "S:in": 10.23,
+      "S:al_ol": 7.31,
+      "S:ar_or": 8.77,
+      "P:ch_sh": 8.48,
+      "OTHER": 15.5
+    },
+    "Ctrl1_right": {
+      "BOUNDARY": 7.75,
+      "P:qo": 7.75,
+      "S:edy": 16.58,
+      "S:ey": 5.88,
+      "S:in": 11.23,
+      "S:al_ol": 11.5,
+      "S:ar_or": 13.1,
+      "P:ch_sh": 8.82,
+      "OTHER": 17.38
+    },
+    "Ctrl2_right": {
+      "BOUNDARY": 14.16,
+      "P:qo": 15.53,
+      "S:edy": 9.28,
+      "S:ey": 6.47,
+      "S:in": 10.96,
+      "S:al_ol": 9.82,
+      "S:ar_or": 8.68,
+      "P:ch_sh": 8.68,
+      "OTHER": 16.44
+    },
+    "right_P_qo_vs_Ctrl1": {
+      "or": 1.711,
+      "p": 0.03477
+    },
+    "right_S_edy_vs_Ctrl1": {
+      "or": 0.346,
+      "p": 2.312e-05
+    }
+  },
+  "top15_prose_words": [
+    {
+      "word": "oky",
+      "count": 91
+    },
+    {
+      "word": "okam",
+      "count": 29
+    },
+    {
+      "word": "okchy",
+      "count": 23
+    },
+    {
+      "word": "olky",
+      "count": 20
+    },
+    {
+      "word": "okair",
+      "count": 18
+    },
+    {
+      "word": "okeeo",
+      "count": 16
+    },
+    {
+      "word": "okaly",
+      "count": 16
+    },
+    {
+      "word": "olkam",
+      "count": 11
+    },
+    {
+      "word": "ockhy",
+      "count": 10
+    },
+    {
+      "word": "okshy",
+      "count": 9
+    },
+    {
+      "word": "okees",
+      "count": 9
+    },
+    {
+      "word": "okcho",
+      "count": 8
+    },
+    {
+      "word": "ok",
+      "count": 7
+    },
+    {
+      "word": "okeo",
+      "count": 7
+    },
+    {
+      "word": "okaiir",
+      "count": 6
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

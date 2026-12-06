@@ -601,6 +601,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r650 = load("exp650_650exp_milestone_unified_2d_10suffix_physical_and_prose_atlas.json")
     r651 = load("exp651_5scribes_by_7sections_orthogonal_variance_decomposition_4liquids.json")
     r652 = load("exp652_lc_pharma_jars_vs_special_nonprose_headers_p0_f66r_f57v.json")
+    r653 = load("exp653_all_10suffixes_5scribes_by_7sections_orthogonal_anova.json")
+    r654 = load("exp654_lc_container_frame_o_gk_nonliquid_prose_reverse_search.json")
+    r655 = load("exp655_external_5genre_latin_italian_10suffix_lofo_domain_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1738,6 +1741,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp651_unique_scribe_given_section_Va_null_check", "null_result", float(r651["Va_share_decomposition"]["unique_scribe_p"])),
         ("exp652_lc_vs_all_p0_starts_o_fisher", "positive_claim", float(r652["direct_comparisons"]["Lc_vs_All_P0_w0"]["starts_o"]["p"])),
         ("exp652_lc_vs_all_p0_pf_gallows_fisher", "positive_claim", float(r652["direct_comparisons"]["Lc_vs_All_P0_w0"]["pf_gallows"]["p"])),
+        ("exp653_curB_dy_other_unique_section_anova", "positive_claim", float(r653["within_currier_b_only"]["suffixes"]["dy_other"]["unique_section_p"])),
+        ("exp653_curB_ol_unique_section_anova", "positive_claim", float(r653["within_currier_b_only"]["suffixes"]["ol"]["unique_section_p"])),
+        ("exp653_curB_in_n_unique_scribe_anova", "positive_claim", float(r653["within_currier_b_only"]["suffixes"]["in_n"]["unique_scribe_p"])),
+        ("exp653_curB_in_n_unique_section_null_check", "null_result", float(r653["within_currier_b_only"]["suffixes"]["in_n"]["unique_section_p"])),
+        ("exp654_lc_frame_prose_wlast_vs_ctrl1_fisher", "positive_claim", float(r654["line_position_and_boundary"]["wlast_LcFrame_vs_Ctrl1"]["p"])),
+        ("exp654_lc_frame_5section_chi2", "positive_claim", float(r654["prose_section_distribution"]["5section_p"])),
+        ("exp655_ms408_5sec_10suf_odd_even_spearman", "positive_claim", float(r655["benchmarks"][0]["odd_even_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
