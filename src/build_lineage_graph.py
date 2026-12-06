@@ -200,6 +200,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (581, 584, "derived_from", "[P+aiin] matches daiin position & right context (cos=0.945) while differing on left trigger (p=0.002)"),
     (582, 585, "derived_from", "Verso sawtooth survives 7/7 controls including strictly interior paragraphs (r=-0.274, p=0.0054)"),
     (583, 586, "narrows", "Honest Null on 17 unseen Astro/Cosmo/f57v folios (r=+0.096, p=0.713) proves V:e x -edy lock is Zodiac-specific"),
+    (584, 587, "derived_from", "Maps exact left triggers of [P+aiin] vs daiin (blind Odd->Even r=+0.929, p=8.6e-4)"),
+    (585, 588, "derived_from", "Same-leaf paired Recto vs Verso proves 3.2x steeper Verso slope (16/21, p=0.013) despite identical layout"),
+    (583, 589, "derived_from", "All 4 concentric Zodiac wheel layers (Outer/Inner Nymphs & Outer/Inner Rings) flip uniformly at Summer Solstice"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

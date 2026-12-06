@@ -1,0 +1,85 @@
+{
+  "experiment": "Exp588: Same-Leaf Paired Recto vs Verso Physical & Register Audit (Q20 & Balneo)",
+  "n_paired_leaves": 21,
+  "n_q20_leaves": 12,
+  "n_balneo_leaves": 9,
+  "paired_recto_vs_verso": {
+    "edy_slope": {
+      "recto_mean": -0.079,
+      "verso_mean": -0.255,
+      "diff_verso_minus_recto": -0.176,
+      "n_verso_gt_recto": 5,
+      "wilcoxon_p": 0.01269
+    },
+    "top_edy": {
+      "recto_mean": 0.641,
+      "verso_mean": 0.694,
+      "diff_verso_minus_recto": 0.054,
+      "n_verso_gt_recto": 10,
+      "wilcoxon_p": 0.5459
+    },
+    "bot_edy": {
+      "recto_mean": 0.527,
+      "verso_mean": 0.402,
+      "diff_verso_minus_recto": -0.125,
+      "n_verso_gt_recto": 6,
+      "wilcoxon_p": 0.08743
+    },
+    "n_paragraphs": {
+      "recto_mean": 8.857,
+      "verso_mean": 8.476,
+      "diff_verso_minus_recto": -0.381,
+      "n_verso_gt_recto": 7,
+      "wilcoxon_p": 0.7512
+    },
+    "total_tokens": {
+      "recto_mean": 409.381,
+      "verso_mean": 390.667,
+      "diff_verso_minus_recto": -18.714,
+      "n_verso_gt_recto": 8,
+      "wilcoxon_p": 0.1305
+    },
+    "mean_words_per_line": {
+      "recto_mean": 9.209,
+      "verso_mean": 9.355,
+      "diff_verso_minus_recto": 0.146,
+      "n_verso_gt_recto": 12,
+      "wilcoxon_p": 0.4733
+    },
+    "mean_word_len": {
+      "recto_mean": 5.163,
+      "verso_mean": 5.095,
+      "diff_verso_minus_recto": -0.068,
+      "n_verso_gt_recto": 5,
+      "wilcoxon_p": 0.05951
+    },
+    "edy_pct": {
+      "recto_mean": 19.261,
+      "verso_mean": 17.295,
+      "diff_verso_minus_recto": -1.966,
+      "n_verso_gt_recto": 7,
+      "wilcoxon_p": 0.03844
+    },
+    "ey_pct": {
+      "recto_mean": 11.463,
+      "verso_mean": 12.182,
+      "diff_verso_minus_recto": 0.72,
+      "n_verso_gt_recto": 13,
+      "wilcoxon_p": 0.4319
+    },
+    "line_final_m_pct": {
+      "recto_mean": 16.09,
+      "verso_mean": 16.676,
+      "diff_verso_minus_recto": 0.586,
+      "n_verso_gt_recto": 13,
+      "wilcoxon_p": 0.5854
+    },
+    "line0_pf_pct": {
+      "recto_mean": 23.14,
+      "verso_mean": 20.938,
+      "diff_verso_minus_recto": -2.202,
+      "n_verso_gt_recto": 7,
+      "wilcoxon_p": 0.3038
+    }
+  }
+}

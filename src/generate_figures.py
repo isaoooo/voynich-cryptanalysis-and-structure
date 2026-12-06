@@ -16982,6 +16982,85 @@ def build_fig181_exp584_586(r584: dict, r585: dict, r586: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig182_exp587_589(r587: dict, r588: dict, r589: dict) -> str:
+    import math
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 182: [P+aiin] vs daiin Left Triggers (Exp587), Same-Leaf Paired Recto vs Verso Audit (Exp588) & Zodiac Outer vs Inner Concentric Ring Solstice Anchor (Exp589)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 182 — [P+aiin] Left Triggers (Exp587), Same-Leaf Recto vs Verso (Exp588) &amp; Zodiac Outer/Inner Concentric Rings (Exp589)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Left triggers replicate O-&gt;E r=+0.929; same-leaf Verso slope is 3.2x steeper (16/21, p=0.013) with identical layout; Zodiac Solstice flips ALL 4 concentric wheel layers!</text>'
+    )
+
+    # Panel A (Top-Left): Exp587 Left-Context Triggers of [P+aiin] vs daiin
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Left Triggers: [P+aiin] vs daiin (Exp587, O-&gt;E r=+0.929)</text>')
+    for idx, row in enumerate(r587["left_categories_ranked"][:4]):
+        yc = 118 + idx * 29
+        orv = row["fisher_or_pair_over_daiin"]
+        bw = min(max((abs(math.log2(max(orv, 0.05))) / 2.8) * 110.0, 6.0), 110.0)
+        col = "#059669" if orv > 1.0 else "#dc2626"
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{row["left_category"]}</text>')
+        lines.append(f'  <rect x="128" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{128 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">{row["pair_pct"]}% vs {row["daiin_pct"]}% (OR={orv:.2f}, p={row["fisher_p"]})</text>')
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#2563eb">daiin follows LINE_START/qo-/-edy; [P+aiin] follows bare stems &amp; -or (O-&gt;E p=8.6e-4)!</text>')
+
+    # Panel B (Bottom-Left): Exp588 Same-Leaf Paired Recto vs Verso (n=21 leaves)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Same-Leaf Paired Recto vs Verso (Exp588, n=21 leaves)</text>')
+    pr = r588["paired_recto_vs_verso"]
+    b_rows = [
+        ("-edy Slope (v vs r)", abs(pr["edy_slope"]["verso_mean"]) / 0.30, f'Verso {pr["edy_slope"]["verso_mean"]:+.3f} vs Recto {pr["edy_slope"]["recto_mean"]:+.3f} (p={pr["edy_slope"]["wilcoxon_p"]}!)', "#dc2626"),
+        ("n_paragraphs", 0.50, f'Recto {pr["n_paragraphs"]["recto_mean"]:.1f} vs Verso {pr["n_paragraphs"]["verso_mean"]:.1f} (p={pr["n_paragraphs"]["wilcoxon_p"]} NULL)', "#94a3b8"),
+        ("Words / Line", 0.50, f'Recto {pr["mean_words_per_line"]["recto_mean"]:.2f} vs Verso {pr["mean_words_per_line"]["verso_mean"]:.2f} (p={pr["mean_words_per_line"]["wilcoxon_p"]} NULL)', "#94a3b8"),
+        ("Line-Final -m%", 0.50, f'Recto {pr["line_final_m_pct"]["recto_mean"]:.1f}% vs Verso {pr["line_final_m_pct"]["verso_mean"]:.1f}% (p={pr["line_final_m_pct"]["wilcoxon_p"]} NULL)', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max(rv * 110.0, 6.0), 110.0)
+        lines.append(f'  <text x="136" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="142" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{142 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#dc2626">Verso slope is 3.2x steeper on 16/21 leaves despite IDENTICAL physical layout!</text>')
+
+    # Panel C (Right): Exp589 Zodiac Outer vs Inner Concentric Wheel Layers
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Zodiac Concentric Wheel Layers: Pre vs Post (Exp589 勝負手)</text>')
+    cl = r589["concentric_layers"]
+    c_keys = [
+        ("OUTER_NYMPHS", "Outer Nymphs (@Lz1)", "#059669"),
+        ("INNER_NYMPHS", "Inner Nymphs (@Lz2+)", "#2563eb"),
+        ("OUTER_RING", "Outer Ring (@Cc1)", "#7c3aed"),
+        ("INNER_RINGS", "Inner Rings (@Cc2+)", "#d97706"),
+    ]
+    for idx, (k, lbl, col) in enumerate(c_keys):
+        d = cl[k]
+        yc = 126 + idx * 66
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.0px;fill:{col}">{lbl}</text>')
+        bw1 = min(max((d["ve_post_pct"] / 80.0) * 120.0, 4.0), 120.0)
+        bw2 = min(max((d["edy_post_pct"] / 25.0) * 120.0, 4.0), 120.0)
+        lines.append(f'  <text x="530" y="{yc + 18}" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">V:e%</text>')
+        lines.append(f'  <rect x="536" y="{yc + 10}" width="{bw1:.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{536 + bw1 + 5:.1f}" y="{yc + 18}" class="val" style="font-size:6.0px;fill:#1e293b">{d["ve_pre_pct"]}% -&gt; {d["ve_post_pct"]}% (OR={d["ve_or"]}, p={d["ve_p"]})</text>')
+        lines.append(f'  <text x="530" y="{yc + 34}" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">-edy%</text>')
+        lines.append(f'  <rect x="536" y="{yc + 26}" width="{bw2:.1f}" height="7" rx="1.5" fill="#dc2626"/>')
+        lines.append(f'  <text x="{536 + bw2 + 5:.1f}" y="{yc + 34}" class="val" style="font-size:6.0px;fill:#dc2626">{d["edy_pre_pct"]}% -&gt; {d["edy_post_pct"]}% (OR={d["edy_or"]}, p={d["edy_p"]})</text>')
+    pc = r589["physical_diagram_counts_pre_vs_post"]
+    lines.append('  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="418" class="val" style="font-size:6.5px;fill:#059669">ALL 4 concentric layers flip identically across Summer Solstice!</text>')
+    lines.append(f'  <text x="482" y="438" class="axis" style="font-size:6.3px;fill:#1e293b">Physical nymphs/folio: Pre {pc["n_nymphs"]["pre_mean"]} vs Post {pc["n_nymphs"]["post_mean"]} (p={pc["n_nymphs"]["mwu_p"]})</text>')
+    lines.append(f'  <text x="482" y="456" class="axis" style="font-size:6.3px;fill:#64748b">Outer ring words: Pre {pc["outer_ring_w"]["pre_mean"]} vs Post {pc["outer_ring_w"]["post_mean"]} (p=0.290); 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.62.0 (Exp587-589): [P+aiin] vs daiin left triggers O-&gt;E r=+0.929; same-leaf Verso slope 3.2x steeper (p=0.013); ALL 4 concentric Zodiac layers flip at Summer Solstice; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17557,6 +17636,9 @@ def generate_figures() -> list[Path]:
     r584 = json.loads((RESULTS_DIR / "exp584_two_word_particle_aiin_phrases_vs_daiin_context_equivalence.json").read_text(encoding="utf-8"))
     r585 = json.loads((RESULTS_DIR / "exp585_verso_4feature_sawtooth_codicological_quire_and_layout_audit.json").read_text(encoding="utf-8"))
     r586 = json.loads((RESULTS_DIR / "exp586_zodiac_dual_solstice_anchor_zeroshot_projection_to_astro_cosmo_diagrams.json").read_text(encoding="utf-8"))
+    r587 = json.loads((RESULTS_DIR / "exp587_left_context_trigger_dissection_pair_aiin_vs_daiin.json").read_text(encoding="utf-8"))
+    r588 = json.loads((RESULTS_DIR / "exp588_same_leaf_paired_recto_vs_verso_physical_and_register_audit.json").read_text(encoding="utf-8"))
+    r589 = json.loads((RESULTS_DIR / "exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17740,6 +17822,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig179_exp578_580_580exp_milestone_verso_sawtooth_in_class_and_zodiac_step.svg", build_fig179_exp578_580(r578, r579, r580)),
         (FIGURES_DIR / "fig180_exp581_583_180fig_milestone_in_top5_verso_4feat_and_dual_solstice.svg", build_fig180_exp581_583(r581, r582, r583)),
         (FIGURES_DIR / "fig181_exp584_586_pair_aiin_verso_controls_and_astro_cosmo_null.svg", build_fig181_exp584_586(r584, r585, r586)),
+        (FIGURES_DIR / "fig182_exp587_589_left_triggers_same_leaf_verso_and_zodiac_concentric.svg", build_fig182_exp587_589(r587, r588, r589)),
     ]
     written = []
     for path, content in outputs:

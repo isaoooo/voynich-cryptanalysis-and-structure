@@ -1,16 +1,16 @@
 {
-  "version": "15.61.0",
+  "version": "15.62.0",
   "is_dag_verified": true,
-  "n_nodes": 586,
-  "n_edges": 846,
+  "n_nodes": 589,
+  "n_edges": 851,
   "status_counts": {
     "refuted": 40,
-    "supported": 458,
+    "supported": 461,
     "null": 70,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 701,
+    "derived_from": 706,
     "refutes": 15,
     "synthesizes": 106,
     "narrows": 24
@@ -19425,6 +19425,11 @@
           "exp_id": "Exp582",
           "exp_num": 582,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp588",
+          "exp_num": 588,
+          "relation": "derived_from"
         }
       ]
     },
@@ -19592,6 +19597,11 @@
           "exp_id": "Exp586",
           "exp_num": 586,
           "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp589",
+          "exp_num": 589,
+          "relation": "derived_from"
         }
       ]
     },
@@ -19616,7 +19626,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp587",
+          "exp_num": 587,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp585",
@@ -19639,7 +19655,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp588",
+          "exp_num": 588,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp586",
@@ -19665,6 +19687,91 @@
           "exp_id": "Exp583",
           "exp_num": 583,
           "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp589",
+          "exp_num": 589,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp587",
+      "exp_num": 587,
+      "title": "Exp587: Left-Context Trigger Dissection of [or/ar/ol/al/s + aiin] vs Single-Word daiin",
+      "headline": "Exp587: Left-Context Trigger Dissection of `[or/ar/ol/al/s + aiin]` vs Single-Word `daiin`. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 182",
+      "script": "src/exp587_left_context_trigger_dissection_pair_aiin_vs_daiin.py",
+      "parents": [
+        {
+          "exp_id": "Exp584",
+          "exp_num": 584,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp588",
+      "exp_num": 588,
+      "title": "Exp588: Same-Leaf Paired Recto vs Verso Physical & Register Audit (Q20 & Balneo)",
+      "headline": "Exp588: Same-Leaf Paired Recto vs Verso Physical & Structural Audit (Q20 & Balneo). Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 182",
+      "script": "src/exp588_same_leaf_paired_recto_vs_verso_physical_and_register_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp578",
+          "exp_num": 578,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp585",
+          "exp_num": 585,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp589",
+      "exp_num": 589,
+      "title": "Exp589: Outer vs Inner Concentric Ring Dissection of Zodiac Dual Solstice Anchor",
+      "headline": "Exp589 (External Physical-Diagram Geometry Probe / 勝負手) Outer vs Inner Concentric Ring Dissection of MS 408's Dual Zodiac Solstice Anchor (`V:e` x `-edy`)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 182",
+      "script": "src/exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor.py",
+      "parents": [
+        {
+          "exp_id": "Exp583",
+          "exp_num": 583,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp586",
+          "exp_num": 586,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -27241,6 +27348,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp578",
+      "target": "Exp588",
+      "source_num": 578,
+      "target_num": 588,
+      "relation": "derived_from",
+      "note": "Cited in Exp588 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp579",
       "target": "Exp581",
       "source_num": 579,
@@ -27284,6 +27400,42 @@
       "relation": "narrows",
       "note": "Honest Null on 17 unseen Astro/Cosmo/f57v folios (r=+0.096, p=0.713) proves V:e x -edy lock is Zodiac-specific",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp583",
+      "target": "Exp589",
+      "source_num": 583,
+      "target_num": 589,
+      "relation": "derived_from",
+      "note": "All 4 concentric Zodiac wheel layers (Outer/Inner Nymphs & Outer/Inner Rings) flip uniformly at Summer Solstice",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp584",
+      "target": "Exp587",
+      "source_num": 584,
+      "target_num": 587,
+      "relation": "derived_from",
+      "note": "Maps exact left triggers of [P+aiin] vs daiin (blind Odd->Even r=+0.929, p=8.6e-4)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp585",
+      "target": "Exp588",
+      "source_num": 585,
+      "target_num": 588,
+      "relation": "derived_from",
+      "note": "Same-leaf paired Recto vs Verso proves 3.2x steeper Verso slope (16/21, p=0.013) despite identical layout",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp586",
+      "target": "Exp589",
+      "source_num": 586,
+      "target_num": 589,
+      "relation": "derived_from",
+      "note": "Cited in Exp589 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

@@ -602,6 +602,9 @@ from exp583_180fig_milestone_zodiac_dual_solstice_anchor_and_external_latin_regi
 from exp584_two_word_particle_aiin_phrases_vs_daiin_context_equivalence import run_exp584
 from exp585_verso_4feature_sawtooth_codicological_quire_and_layout_audit import run_exp585
 from exp586_zodiac_dual_solstice_anchor_zeroshot_projection_to_astro_cosmo_diagrams import run_exp586
+from exp587_left_context_trigger_dissection_pair_aiin_vs_daiin import run_exp587
+from exp588_same_leaf_paired_recto_vs_verso_physical_and_register_audit import run_exp588
+from exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor import run_exp589
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -611,7 +614,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.61.0 — 586 Experiments, 181 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.62.0 — 589 Experiments, 182 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1215,6 +1218,9 @@ def main():
     r584 = run_exp584()
     r585 = run_exp585()
     r586 = run_exp586()
+    r587 = run_exp587()
+    r588 = run_exp588()
+    r589 = run_exp589()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2006,6 +2012,9 @@ def main():
             "exp584_pair_aiin_right_cos": r584["right_context_prefix_comparison"]["pair_vs_daiin"]["cosine"],
             "exp585_verso_interior_r": r585["endpoint_removal_controls"]["strictly_interior_paragraphs_only"]["r"],
             "exp586_astro_cosmo_ve_edy_p": r586["oos_dual_anchor_ve_vs_edy_lock"]["p"],
+            "exp587_left_trigger_oe_r": r587["blind_odd_even_left_log_or_r"],
+            "exp588_same_leaf_slope_p": r588["paired_recto_vs_verso"]["edy_slope"]["wilcoxon_p"],
+            "exp589_outer_nymphs_ve_or": r589["concentric_layers"]["OUTER_NYMPHS"]["ve_or"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

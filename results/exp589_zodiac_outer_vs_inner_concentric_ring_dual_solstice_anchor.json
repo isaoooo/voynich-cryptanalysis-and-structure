@@ -1,0 +1,75 @@
+{
+  "experiment": "Exp589: Outer vs Inner Concentric Ring Dissection of Zodiac Dual Solstice Anchor",
+  "concentric_layers": {
+    "OUTER_NYMPHS": {
+      "pre_n6": 27,
+      "post_n6": 38,
+      "edy_pre_pct": 0.0,
+      "edy_post_pct": 7.89,
+      "edy_or": "inf",
+      "edy_p": 0.2601,
+      "ve_pre_pct": 8.47,
+      "ve_post_pct": 66.67,
+      "ve_or": 21.6,
+      "ve_p": 7.191e-12
+    },
+    "INNER_NYMPHS": {
+      "pre_n6": 16,
+      "post_n6": 49,
+      "edy_pre_pct": 0.0,
+      "edy_post_pct": 16.33,
+      "edy_or": "inf",
+      "edy_p": 0.1837,
+      "ve_pre_pct": 15.69,
+      "ve_post_pct": 60.71,
+      "ve_or": 8.307,
+      "ve_p": 3.063e-07
+    },
+    "OUTER_RING": {
+      "pre_n6": 88,
+      "post_n6": 107,
+      "edy_pre_pct": 5.68,
+      "edy_post_pct": 14.95,
+      "edy_or": 2.919,
+      "edy_p": 0.0612,
+      "ve_pre_pct": 60.25,
+      "ve_post_pct": 72.39,
+      "ve_or": 1.73,
+      "ve_p": 0.02536
+    },
+    "INNER_RINGS": {
+      "pre_n6": 84,
+      "post_n6": 117,
+      "edy_pre_pct": 4.76,
+      "edy_post_pct": 11.97,
+      "edy_or": 2.718,
+      "edy_p": 0.08585,
+      "ve_pre_pct": 50.56,
+      "ve_post_pct": 60.33,
+      "ve_or": 1.487,
+      "ve_p": 0.07289
+    }
+  },
+  "physical_diagram_counts_pre_vs_post": {
+    "n_nymphs": {
+      "pre_mean": 19.67,
+      "post_mean": 29.33,
+      "mwu_p": 0.02391
+    },
+    "n_cc_rings": {
+      "pre_mean": 2.83,
+      "post_mean": 3.17,
+      "mwu_p": 0.2184
+    },
+    "outer_ring_w": {
+      "pre_mean": 39.17,
+      "post_mean": 37.83,
+      "mwu_p": 0.2902
+    },
+    "inner_ring_w": {
+      "pre_mean": 38.33,
+      "post_mean": 42.5,
+      "mwu_p": 0.9356
+    }
+  }
+}

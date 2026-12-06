@@ -535,6 +535,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r584 = load("exp584_two_word_particle_aiin_phrases_vs_daiin_context_equivalence.json")
     r585 = load("exp585_verso_4feature_sawtooth_codicological_quire_and_layout_audit.json")
     r586 = load("exp586_zodiac_dual_solstice_anchor_zeroshot_projection_to_astro_cosmo_diagrams.json")
+    r587 = load("exp587_left_context_trigger_dissection_pair_aiin_vs_daiin.json")
+    r588 = load("exp588_same_leaf_paired_recto_vs_verso_physical_and_register_audit.json")
+    r589 = load("exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1520,6 +1523,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp585_verso_outer_bifolia_spearman", "positive_claim", float(r585["quire_codicology_controls"]["outer_bifolia"]["p"])),
         ("exp586_oos_astro_cosmo_ve_edy_lock_null_check", "null_result", float(r586["oos_dual_anchor_ve_vs_edy_lock"]["p"])),
         ("exp586_astro_vs_cosmo_solstice_score_null_check", "null_result", float(r586["section_A_astro_vs_section_C_cosmo"]["mwu_p"])),
+        ("exp587_pair_aiin_vs_daiin_left_odd_even_spearman", "positive_claim", float(r587["blind_odd_even_left_log_or_p"])),
+        ("exp587_pair_aiin_vs_daiin_line_start_fisher", "positive_claim", float(r587["left_categories_ranked"][0]["fisher_p"])),
+        ("exp588_same_leaf_verso_vs_recto_edy_slope_wilcoxon", "positive_claim", float(r588["paired_recto_vs_verso"]["edy_slope"]["wilcoxon_p"])),
+        ("exp588_same_leaf_recto_vs_verso_n_paras_null_check", "null_result", float(r588["paired_recto_vs_verso"]["n_paragraphs"]["wilcoxon_p"])),
+        ("exp589_zodiac_outer_nymphs_ve_solstice_fisher", "positive_claim", float(r589["concentric_layers"]["OUTER_NYMPHS"]["ve_p"])),
+        ("exp589_zodiac_inner_nymphs_ve_solstice_fisher", "positive_claim", float(r589["concentric_layers"]["INNER_NYMPHS"]["ve_p"])),
+        ("exp589_zodiac_outer_ring_ve_solstice_fisher", "positive_claim", float(r589["concentric_layers"]["OUTER_RING"]["ve_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

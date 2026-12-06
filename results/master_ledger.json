@@ -1,6 +1,6 @@
 {
-  "version": "15.61.0",
-  "n_experiments_indexed": 586,
+  "version": "15.62.0",
+  "n_experiments_indexed": 589,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Left_Trigger_of_Pair_Aiin_vs_Daiin",
-      "title_ja": "疑問1：Exp584で `[or/ar/ol/al/s + aiin]` と `daiin` は同じ位置・同じ右続き（cos=0.945）を共有しつつ、左の直前語だけが明確に違う（p=0.002）と判明した。具体的にどの直前語尾・品詞が `daiin` ではなく `or/ar/s + aiin` を選ぶのか？（W4）",
-      "why_new_ja": "Exp584は `[P+aiin]` vs `daiin` の左文脈差（JSD=0.103b, p=0.002）を証明した。次は具体的な左文脈トリガー（例：`-edy` 直後は `daiin`、`-y/-ol` 直後は `or aiin` か？）を奇数→偶数で特定する。"
+      "id": "Q1_Closed_Class_In_Role_Across_CurrierA_vs_CurrierB",
+      "title_ja": "疑問1：Exp581/584/587でCurrier-Bの閉じた `-in` 機能語（`saiin / daiin / [P+aiin]`）の完璧な文法地図（左トリガー `O->E r=+0.929`）が確定した。では **Currier-A（薬草A）** の `daiin / [or/ar/s + aiin]` でもまったく同じ左トリガー・位置文法が成り立つか、それともA/Bで機能語の使い方が違うのか？（W4）",
+      "why_new_ja": "Currier AとBは同じ語根・5スロット骨格を共有する（A_EST_02）が、閉じた機能語クラス（`daiin` vs `[P+aiin]`）の左トリガーと行内スロットまでA/Bで完全一致するかは未検証。"
     },
     {
-      "id": "Q2_Why_Verso_Only_Continuous_Gradient",
-      "title_ja": "疑問2：Exp585で裏面（Verso）の上→下 `-edy→-ey` 勾配は中央段落のみ・外/内葉・折丁前後半の全7統制を突破した。では「同じ1枚の葉の表（Recto）と裏（Verso）」の物理的違い（行幅・余白・段落数・インク濃淡・テキスト密度）で何が裏面だけに特有なのか？（W4）",
-      "why_new_ja": "Exp585で上下端や折丁位置の錯覚は完全否定された。次は同一リーフ内の表vs裏ペア比較で、裏面だけに `-edy→-ey` 連続勾配を生む物理・レイアウト要因を切り分ける。"
+      "id": "Q2_Verso_Only_Gradient_In_HerbalA_and_Other_Sections",
+      "title_ja": "疑問2：Exp588で同一リーフの表裏レイアウトは完全同一なのに、Q20とBalneoの裏面（Verso）だけ上→下の `-edy→-ey` 勾配が3.2倍急（16/21葉, p=0.0127）と確定した。この「裏面だけの縦勾配」は、Currier-Aの薬草Aや薬学など他章の裏面でも（別の接尾辞・語長等で）起きるのか、それともQ20/Balneo固有か？（W4）",
+      "why_new_ja": "同一リーフ内の表裏レイアウト同一性が確定した今、他章（Herbal-A/B・Pharma）での表裏縦勾配の有無を調べれば「書記の物理的書写姿勢（全巻共通）」か「Q20/Balneoの文書構成」かを一発で切り分けられる。"
     },
     {
-      "id": "Q3_External_Zodiac_Specific_Dual_Anchor_vs_Physical_Illustrations_and_External_Texts",
-      "title_ja": "疑問3：【外部勝負手枠】Exp586で `V:e × -edy` 2重夏至アンカーが他天文図版では不発（p=0.713）と判明し、**12ヶ月黄道暦固有の現象**だと確定した。では黄道12ヶ月の物理図版要素（12星座の**ニンフ数・星数・樽/壺の有無・リング数**）および中世ラテン語の**12ヶ月養生・農事暦（月別テキスト長・動詞比）**と直接照合したとき、黄道固有の2重アンカーと連動する物理要素はあるか？（W3）",
-      "why_new_ja": "Exp586の正直な不発により、探索範囲が12ヶ月黄道暦内部の物理特徴＋外部中世暦との直接照合へ鋭く絞られた。"
+      "id": "Q3_External_Zodiac_590Exp_Milestone_Complete_Calendar_Code_Synthesis",
+      "title_ja": "疑問3：【外部勝負手枠・590実験節目】Exp589で黄道12葉の全4同心円層が一斉に夏至反転すると確定した。次は **590実験マイルストーン** として、黄道帯12ヶ月の全語幹（`294` ニンフラベル＋`36` 円環本文）から「夏至前専用語幹 vs 夏至後専用語幹」の完全辞書を抽出し、**Q20レシピ集・薬草A・薬学 `@Lf` ラベルでの出現先（夏至前語幹 vs 夏至後語幹は他章の別々のページ群・操作モードへ転移するか？）**を直接検証する。（W3）",
+      "why_new_ja": "黄道帯の夏至前（魚〜双子）と夏至後（蟹〜射手）で分かれた実在の暦語彙が、他章（薬草・薬学・Q20レシピ）の特定ページ群へそのまま橋渡しされるかを見れば、暦→薬学/レシピの意味的リンクの有無に決着がつく。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月固有の2重夏至アンカー（Exp583/586）や物理ラベル（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）や物理ラベル（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -16605,6 +16605,99 @@
           "role": "null_result",
           "raw_p": 0.6454,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 587,
+      "exp_id": "Exp587",
+      "script": "src/exp587_left_context_trigger_dissection_pair_aiin_vs_daiin.py",
+      "result_json": "results/exp587_left_context_trigger_dissection_pair_aiin_vs_daiin.json",
+      "figure": "Fig. 182",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp587: Left-Context Trigger Dissection of [or/ar/ol/al/s + aiin] vs Single-Word daiin",
+      "headline": "Exp587: Left-Context Trigger Dissection of `[or/ar/ol/al/s + aiin]` vs Single-Word `daiin`. Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp587_pair_aiin_vs_daiin_left_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.000863,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp587_pair_aiin_vs_daiin_line_start_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.321e-08,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 588,
+      "exp_id": "Exp588",
+      "script": "src/exp588_same_leaf_paired_recto_vs_verso_physical_and_register_audit.py",
+      "result_json": "results/exp588_same_leaf_paired_recto_vs_verso_physical_and_register_audit.json",
+      "figure": "Fig. 182",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Exp588: Same-Leaf Paired Recto vs Verso Physical & Register Audit (Q20 & Balneo)",
+      "headline": "Exp588: Same-Leaf Paired Recto vs Verso Physical & Structural Audit (Q20 & Balneo). Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp588_same_leaf_verso_vs_recto_edy_slope_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.01269,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp588_same_leaf_recto_vs_verso_n_paras_null_check",
+          "role": "null_result",
+          "raw_p": 0.7512,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 589,
+      "exp_id": "Exp589",
+      "script": "src/exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor.py",
+      "result_json": "results/exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor.json",
+      "figure": "Fig. 182",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp589: Outer vs Inner Concentric Ring Dissection of Zodiac Dual Solstice Anchor",
+      "headline": "Exp589 (External Physical-Diagram Geometry Probe / 勝負手) Outer vs Inner Concentric Ring Dissection of MS 408's Dual Zodiac Solstice Anchor (`V:e` x `-edy`)",
+      "fdr_tests": [
+        {
+          "test_id": "exp589_zodiac_outer_nymphs_ve_solstice_fisher",
+          "role": "positive_claim",
+          "raw_p": 7.191e-12,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp589_zodiac_inner_nymphs_ve_solstice_fisher",
+          "role": "positive_claim",
+          "raw_p": 3.063e-07,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp589_zodiac_outer_ring_ve_solstice_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.02536,
+          "survives_fdr_005": true
         }
       ]
     }

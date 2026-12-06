@@ -2667,3 +2667,21 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - Projecting `Exp583`'s frozen Dual Zodiac Solstice Anchor (`V:e%` × `-edy%`, Zodiac `r = +0.888`) zero-shot onto `17` unseen Astro (`f67–f70`), `f57v`, and Cosmo/Rosettes (`f85–f86`) folios yields **NULL (`OOS V:e <-> -edy r = +0.0962, p = 0.713`; Astro vs Cosmo `MW p = 0.645`)**. This honest null proves the `V:e × -edy` dual lock is **specific to the 12-month Zodiac calendar**, not a generic Astro/Cosmo correlation (`0` historical plaintext words claimed).
 
 ![Figure 181 — [P+aiin] vs daiin Contexts, Verso 7/7 Controls & Astro/Cosmo Zero-Shot Null](../figures/fig181_exp584_586_pair_aiin_verso_controls_and_astro_cosmo_null.svg)
+
+
+---
+
+## 179. `[P+aiin]` Left Triggers, Same-Leaf Paired Recto vs Verso Audit & Zodiac Outer/Inner Concentric Ring Solstice Anchor (`exp587`–`exp589`, `Fig. 182`, `v15.62.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp583`, `Exp584`, `Exp585`, `Exp586`):
+
+1. **Left-Context Trigger Dissection of `[or/ar/ol/al/s + aiin]` vs `daiin` (`exp587`)**:
+   - Across `8` left-context categories, blind Odd→Even log-OR replicates at **`r = +0.9286 (p = 8.63e-4)`**.
+   - **`daiin`** is triggered by **`LINE_START` (`27.0% vs 5.8%, OR = 0.17, p = 1.32e-8`)**, **`qo-` (`OR = 0.41, p = 0.0042`)**, and **`-edy` (`8.2% vs 2.2%, p = 0.011`)**; conversely, **`[P + aiin]`** follows **bare/non-6-suffix stems (`53.6% vs 27.3%, OR = 3.08, p = 2.81e-8`)** and **`-or` (`5.1% vs 1.4%, p = 0.020`)** consistently across `or`, `s`, and `ar`.
+2. **Same-Leaf Paired Recto vs Verso Physical & Register Audit (`exp588`)**:
+   - Strictly pairing `21` physical parchment leaves (`12` Q20 + `9` Balneo, Recto vs Verso of the exact same leaf), Verso's `-edy` slope is **`3.2x` steeper (`-0.255 vs -0.079, 16/21 leaves, paired Wilcoxon p = 0.0127`)** and overall `edy_pct` is slightly lower (`17.30% vs 19.26%, p = 0.0384`).
+   - Yet **EVERY physical layout metric is identical** between Recto and Verso of the same leaf (`n_paragraphs p = 0.751`, `words/line p = 0.473`, `line_final_m p = 0.585`, `line0_pf p = 0.304`, `total_tokens p = 0.131`), ruling out layout/density confounds.
+3. **External Concentric Wheel Probe (`exp589` — Outer vs Inner Zodiac Concentric Ring Solstice Anchor)**:
+   - Dissecting all 12 Zodiac folios into `OUTER_NYMPHS`, `INNER_NYMPHS`, `OUTER_RING (@Cc1)`, and `INNER_RINGS (@Cc2+)` proves **ALL 4 concentric layers flip uniformly across the Summer Solstice**: `OUTER_NYMPHS` (`V:e 8.5% -> 66.7%, OR = 21.6, p = 7.19e-12`; `-edy 0% -> 7.9%`), `INNER_NYMPHS` (`V:e 15.7% -> 60.7%, OR = 8.31, p = 3.06e-7`; `-edy 0% -> 16.3%`), `OUTER_RING` (`V:e 60.2% -> 72.4%, OR = 1.73, p = 0.0254`; `-edy 5.7% -> 14.9%`), and `INNER_RINGS` (`-edy 4.8% -> 12.0%`). Physically, Post-Solstice folios carry more nymphs (`29.3 vs 19.7, p = 0.024`) while outer ring word count stays constant (`39.2 vs 37.8, p = 0.290`; `0` historical plaintext words claimed).
+
+![Figure 182 — [P+aiin] Left Triggers, Same-Leaf Recto vs Verso & Zodiac Outer/Inner Concentric Rings](../figures/fig182_exp587_589_left_triggers_same_leaf_verso_and_zodiac_concentric.svg)

@@ -464,6 +464,9 @@ def sync_paper_numbers() -> Path:
     r584 = load("exp584_two_word_particle_aiin_phrases_vs_daiin_context_equivalence.json")
     r585 = load("exp585_verso_4feature_sawtooth_codicological_quire_and_layout_audit.json")
     r586 = load("exp586_zodiac_dual_solstice_anchor_zeroshot_projection_to_astro_cosmo_diagrams.json")
+    r587 = load("exp587_left_context_trigger_dissection_pair_aiin_vs_daiin.json")
+    r588 = load("exp588_same_leaf_paired_recto_vs_verso_physical_and_register_audit.json")
+    r589 = load("exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1095,6 +1098,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveEightFourRightCos}}{{{r584['right_context_prefix_comparison']['pair_vs_daiin']['cosine']:.4f}}}",
         f"\\newcommand{{\\ExpFiveEightFiveIntR}}{{{r585['endpoint_removal_controls']['strictly_interior_paragraphs_only']['r']:+.4f}}}",
         f"\\newcommand{{\\ExpFiveEightSixOosP}}{{{r586['oos_dual_anchor_ve_vs_edy_lock']['p']:.3f}}}",
+        f"\\newcommand{{\\ExpFiveEightSevenOeR}}{{{r587['blind_odd_even_left_log_or_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpFiveEightEightSlopeP}}{{{r588['paired_recto_vs_verso']['edy_slope']['wilcoxon_p']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveEightNineOutVeOr}}{{{r589['concentric_layers']['OUTER_NYMPHS']['ve_or']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

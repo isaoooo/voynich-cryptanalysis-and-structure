@@ -1,0 +1,113 @@
+{
+  "experiment": "Exp587: Left-Context Trigger Dissection of [or/ar/ol/al/s + aiin] vs Single-Word daiin",
+  "n_pair_aiin": 138,
+  "n_daiin": 429,
+  "blind_odd_even_left_log_or_r": 0.9286,
+  "blind_odd_even_left_log_or_p": 0.000863,
+  "preceding_qo_pair_vs_daiin": {
+    "pair_pct": 10.0,
+    "daiin_pct": 21.41,
+    "fisher_or": 0.408,
+    "fisher_p": 0.004235
+  },
+  "left_categories_ranked": [
+    {
+      "left_category": "LINE_START",
+      "pair_pct": 5.8,
+      "daiin_pct": 27.04,
+      "pair_n": 8,
+      "daiin_n": 116,
+      "fisher_or_pair_over_daiin": 0.166,
+      "fisher_p": 1.321e-08
+    },
+    {
+      "left_category": "other",
+      "pair_pct": 53.62,
+      "daiin_pct": 27.27,
+      "pair_n": 74,
+      "daiin_n": 117,
+      "fisher_or_pair_over_daiin": 3.083,
+      "fisher_p": 2.807e-08
+    },
+    {
+      "left_category": "edy",
+      "pair_pct": 2.17,
+      "daiin_pct": 8.16,
+      "pair_n": 3,
+      "daiin_n": 35,
+      "fisher_or_pair_over_daiin": 0.25,
+      "fisher_p": 0.01101
+    },
+    {
+      "left_category": "or",
+      "pair_pct": 5.07,
+      "daiin_pct": 1.4,
+      "pair_n": 7,
+      "daiin_n": 6,
+      "fisher_or_pair_over_daiin": 3.767,
+      "fisher_p": 0.01975
+    },
+    {
+      "left_category": "in",
+      "pair_pct": 2.9,
+      "daiin_pct": 0.7,
+      "pair_n": 4,
+      "daiin_n": 3,
+      "fisher_or_pair_over_daiin": 4.239,
+      "fisher_p": 0.06342
+    },
+    {
+      "left_category": "ol",
+      "pair_pct": 5.8,
+      "daiin_pct": 9.32,
+      "pair_n": 8,
+      "daiin_n": 40,
+      "fisher_or_pair_over_daiin": 0.598,
+      "fisher_p": 0.2223
+    },
+    {
+      "left_category": "y",
+      "pair_pct": 10.14,
+      "daiin_pct": 13.99,
+      "pair_n": 14,
+      "daiin_n": 60,
+      "fisher_or_pair_over_daiin": 0.694,
+      "fisher_p": 0.3089
+    },
+    {
+      "left_category": "ey",
+      "pair_pct": 14.49,
+      "daiin_pct": 12.12,
+      "pair_n": 20,
+      "daiin_n": 52,
+      "fisher_or_pair_over_daiin": 1.229,
+      "fisher_p": 0.4647
+    }
+  ],
+  "by_particle_consistency": {
+    "or": {
+      "n": 52,
+      "line_start_pct": 9.6,
+      "edy_pct": 1.9,
+      "y_pct": 7.7
+    },
+    "s": {
+      "n": 49,
+      "line_start_pct": 2.0,
+      "edy_pct": 2.0,
+      "y_pct": 12.2
+    },
+    "ar": {
+      "n": 25,
+      "line_start_pct": 4.0,
+      "edy_pct": 0.0,
+      "y_pct": 12.0
+    },
+    "ol_al": {
+      "n": 12,
+      "line_start_pct": 8.3,
+      "edy_pct": 8.3,
+      "y_pct": 8.3
+    }
+  }
+}

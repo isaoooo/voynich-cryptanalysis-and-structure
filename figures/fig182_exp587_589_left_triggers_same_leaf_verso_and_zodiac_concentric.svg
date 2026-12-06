@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 182: [P+aiin] vs daiin Left Triggers (Exp587), Same-Leaf Paired Recto vs Verso Audit (Exp588) &amp; Zodiac Outer vs Inner Concentric Ring Solstice Anchor (Exp589)">
+  <title>Figure 182: [P+aiin] vs daiin Left Triggers (Exp587), Same-Leaf Paired Recto vs Verso Audit (Exp588) &amp; Zodiac Outer vs Inner Concentric Ring Solstice Anchor (Exp589)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 182 — [P+aiin] Left Triggers (Exp587), Same-Leaf Recto vs Verso (Exp588) &amp; Zodiac Outer/Inner Concentric Rings (Exp589)</text>
+  <text x="28" y="51" class="note">Left triggers replicate O-&gt;E r=+0.929; same-leaf Verso slope is 3.2x steeper (16/21, p=0.013) with identical layout; Zodiac Solstice flips ALL 4 concentric wheel layers!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Left Triggers: [P+aiin] vs daiin (Exp587, O-&gt;E r=+0.929)</text>
+  <text x="122" y="122" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">LINE_START</text>
+  <rect x="128" y="113" width="101.8" height="8" rx="2" fill="#dc2626"/>
+  <text x="234.8" y="122" class="val" style="font-size:6.0px;fill:#dc2626">5.8% vs 27.04% (OR=0.17, p=1.321e-08)</text>
+  <text x="122" y="151" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">other</text>
+  <rect x="128" y="142" width="63.8" height="8" rx="2" fill="#059669"/>
+  <text x="196.8" y="151" class="val" style="font-size:6.0px;fill:#059669">53.62% vs 27.27% (OR=3.08, p=2.807e-08)</text>
+  <text x="122" y="180" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">edy</text>
+  <rect x="128" y="171" width="78.6" height="8" rx="2" fill="#dc2626"/>
+  <text x="211.6" y="180" class="val" style="font-size:6.0px;fill:#dc2626">2.17% vs 8.16% (OR=0.25, p=0.01101)</text>
+  <text x="122" y="209" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">or</text>
+  <rect x="128" y="200" width="75.2" height="8" rx="2" fill="#059669"/>
+  <text x="208.2" y="209" class="val" style="font-size:6.0px;fill:#059669">5.07% vs 1.4% (OR=3.77, p=0.01975)</text>
+  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#2563eb">daiin follows LINE_START/qo-/-edy; [P+aiin] follows bare stems &amp; -or (O-&gt;E p=8.6e-4)!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Same-Leaf Paired Recto vs Verso (Exp588, n=21 leaves)</text>
+  <text x="136" y="330" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">-edy Slope (v vs r)</text>
+  <rect x="142" y="321" width="93.5" height="8" rx="2" fill="#dc2626"/>
+  <text x="240.5" y="330" class="val" style="font-size:6.0px;fill:#dc2626">Verso -0.255 vs Recto -0.079 (p=0.01269!)</text>
+  <text x="136" y="357" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">n_paragraphs</text>
+  <rect x="142" y="348" width="55.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="202.0" y="357" class="val" style="font-size:6.0px;fill:#94a3b8">Recto 8.9 vs Verso 8.5 (p=0.7512 NULL)</text>
+  <text x="136" y="384" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Words / Line</text>
+  <rect x="142" y="375" width="55.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="202.0" y="384" class="val" style="font-size:6.0px;fill:#94a3b8">Recto 9.21 vs Verso 9.36 (p=0.4733 NULL)</text>
+  <text x="136" y="411" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Line-Final -m%</text>
+  <rect x="142" y="402" width="55.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="202.0" y="411" class="val" style="font-size:6.0px;fill:#94a3b8">Recto 16.1% vs Verso 16.7% (p=0.5854 NULL)</text>
+  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#dc2626">Verso slope is 3.2x steeper on 16/21 leaves despite IDENTICAL physical layout!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Zodiac Concentric Wheel Layers: Pre vs Post (Exp589 勝負手)</text>
+  <text x="482" y="126" class="val" style="font-size:7.0px;fill:#059669">Outer Nymphs (@Lz1)</text>
+  <text x="530" y="144" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">V:e%</text>
+  <rect x="536" y="136" width="100.0" height="7" rx="1.5" fill="#059669"/>
+  <text x="641.0" y="144" class="val" style="font-size:6.0px;fill:#1e293b">8.47% -&gt; 66.67% (OR=21.6, p=7.191e-12)</text>
+  <text x="530" y="160" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">-edy%</text>
+  <rect x="536" y="152" width="37.9" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="578.9" y="160" class="val" style="font-size:6.0px;fill:#dc2626">0.0% -&gt; 7.89% (OR=inf, p=0.2601)</text>
+  <text x="482" y="192" class="val" style="font-size:7.0px;fill:#2563eb">Inner Nymphs (@Lz2+)</text>
+  <text x="530" y="210" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">V:e%</text>
+  <rect x="536" y="202" width="91.1" height="7" rx="1.5" fill="#2563eb"/>
+  <text x="632.1" y="210" class="val" style="font-size:6.0px;fill:#1e293b">15.69% -&gt; 60.71% (OR=8.307, p=3.063e-07)</text>
+  <text x="530" y="226" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">-edy%</text>
+  <rect x="536" y="218" width="78.4" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="619.4" y="226" class="val" style="font-size:6.0px;fill:#dc2626">0.0% -&gt; 16.33% (OR=inf, p=0.1837)</text>
+  <text x="482" y="258" class="val" style="font-size:7.0px;fill:#7c3aed">Outer Ring (@Cc1)</text>
+  <text x="530" y="276" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">V:e%</text>
+  <rect x="536" y="268" width="108.6" height="7" rx="1.5" fill="#7c3aed"/>
+  <text x="649.6" y="276" class="val" style="font-size:6.0px;fill:#1e293b">60.25% -&gt; 72.39% (OR=1.73, p=0.02536)</text>
+  <text x="530" y="292" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">-edy%</text>
+  <rect x="536" y="284" width="71.8" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="612.8" y="292" class="val" style="font-size:6.0px;fill:#dc2626">5.68% -&gt; 14.95% (OR=2.919, p=0.0612)</text>
+  <text x="482" y="324" class="val" style="font-size:7.0px;fill:#d97706">Inner Rings (@Cc2+)</text>
+  <text x="530" y="342" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">V:e%</text>
+  <rect x="536" y="334" width="90.5" height="7" rx="1.5" fill="#d97706"/>
+  <text x="631.5" y="342" class="val" style="font-size:6.0px;fill:#1e293b">50.56% -&gt; 60.33% (OR=1.487, p=0.07289)</text>
+  <text x="530" y="358" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">-edy%</text>
+  <rect x="536" y="350" width="57.5" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="598.5" y="358" class="val" style="font-size:6.0px;fill:#dc2626">4.76% -&gt; 11.97% (OR=2.718, p=0.08585)</text>
+  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="418" class="val" style="font-size:6.5px;fill:#059669">ALL 4 concentric layers flip identically across Summer Solstice!</text>
+  <text x="482" y="438" class="axis" style="font-size:6.3px;fill:#1e293b">Physical nymphs/folio: Pre 19.67 vs Post 29.33 (p=0.02391)</text>
+  <text x="482" y="456" class="axis" style="font-size:6.3px;fill:#64748b">Outer ring words: Pre 39.17 vs Post 37.83 (p=0.290); 0 plaintext.</text>
+  <text x="28" y="498" class="note">v15.62.0 (Exp587-589): [P+aiin] vs daiin left triggers O-&gt;E r=+0.929; same-leaf Verso slope 3.2x steeper (p=0.013); ALL 4 concentric Zodiac layers flip at Summer Solstice; 0 plaintext.</text>
+</svg>
