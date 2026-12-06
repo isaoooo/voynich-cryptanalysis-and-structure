@@ -380,6 +380,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (755, 758, "derived_from", "Vowel-neutral base audit proves exact same bases (77.4% shared with @Cc) flip V:a +21.5pp Summer vs Winter (6/6 nz, OR=12.0, p=1.3e-7) and +28.0pp @Lz vs @Cc in Summer (OR=8.79, p=4.2e-8) while Winter @Lz==@Cc (OR=1.03, p=1.00 NULL)"),
     (756, 759, "derived_from", "Herbal-A same-leaf R/V sharing is concentrated 5.85x in HerbalA-Exclusive local stems (p=1.1e-5, OR=4.27 p=0.0065, mean df 32.6 vs 37.2 p=0.014), whereas Pharma @Lf bridges are NULL (p=0.208)"),
     (758, 760, "synthesizes", "760-Exp Milestone cross-section V:a dial audit: Zodiac->Prose base r=+0.757 (p=0.011), CurA same-base V:a shifts W_last (+10.5pp, p=4.1e-5), CurB suppresses right qo- (-18.5pp, p=4.0e-5, pos NULL), @L vs Prose OR=2.13 (p=4.9e-9), and folio topic | order is modest (+0.09..+0.18 in 3/4 sections, Balneo NULL)"),
+    (759, 761, "narrows", "Removing stems within Lev<=2 of Top-100 common stems collapses Herbal-A R/V HerbalA-Exclusive sharing from 5.37x to 0.00x (0/45 pairs, p=0.643 NULL), proving R/V exclusive sharing consists of local ortho-variants of common stems"),
+    (758, 762, "derived_from", "Spatial resolution of Zodiac @Lz: BOTH Outer (r=+0.917, p=2.7e-5) and Inner (r=+0.769, p=0.0034) concentric nymph rings track Solar Declination in lockstep (r=+0.853, diff -1.5pp NULL), while within-month decan slope is NULL (r=-0.396, p=0.203)"),
+    (760, 763, "synthesizes", "240-Figure Milestone 6-Dial x 4-Physical-Domain BH-FDR census: ONLY 2/24 cells pass BH-FDR < 0.05 and BOTH are Zodiac @Lz Solar Declination (D1 V:a/V:e r=+0.837 q=0.017; D6 -edy/-ey r=-0.925 q=0.034), while Pharma Lf/Lc (0/6), Balneo Lt/Ln (0/6) & Herbal-A Green (0/6) are ALL NULL"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

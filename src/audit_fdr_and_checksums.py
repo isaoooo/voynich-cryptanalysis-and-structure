@@ -708,6 +708,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r758 = load("exp758_zodiac_lz_vs_cc_same_folio_stem_vowel_flip_audit.json")
     r759 = load("exp759_herbalA_same_leaf_rv_shared_content_stem_anatomy.json")
     r760 = load("exp760_760exp_milestone_zodiac_va_dial_cross_section_semantic_vs_phonetic_test.json")
+    r761 = load("exp761_herbalA_exclusive_rv_stems_ortho_echo_vs_distinct_vocab.json")
+    r762 = load("exp762_zodiac_summer_va_flip_outer_vs_inner_ring_and_decan_angle.json")
+    r763 = load("exp763_240fig_milestone_6dial_x_4domain_productive_parameter_census.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2054,6 +2057,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp760_zodiac_to_prose_base_va_spearman", "positive_claim", float(r760["summary"]["t1_zod_prose_p"])),
         ("exp760_curB_same_base_va_right_qo_wilcoxon", "positive_claim", float(r760["test2_same_base_minimal_pairs"]["currier_B"]["right_qo_pp"]["p"])),
         ("exp760_curA_same_base_va_wlast_wilcoxon", "positive_claim", float(r760["test2_same_base_minimal_pairs"]["currier_A"]["wlast_pp"]["p"])),
+        ("exp761_herbalA_ortho_distant_rv_null", "null_control", float(r761["summary"]["ortho_distant_p"])),
+        ("exp762_zodiac_outer_ring_solar_decl_spearman", "positive_claim", float(r762["summary"]["outer_p"])),
+        ("exp762_zodiac_inner_ring_solar_decl_spearman", "positive_claim", float(r762["summary"]["inner_p"])),
+        ("exp762_zodiac_within_month_decan_null", "null_control", float(r762["summary"]["decan_p"])),
+        ("exp763_census_zodiac_edy_ey_solar_decl_spearman", "positive_claim", float(next(c["p"] for c in r763["cells"] if c["domain"] == "P1_Zodiac_SolarDecl" and c["dial"] == "D6_Edy_vs_Ey"))),
     ]
 
     def _assign_claim_family(tid: str) -> str:

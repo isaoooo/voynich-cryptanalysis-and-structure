@@ -1,0 +1,170 @@
+{
+  "experiment": "Exp762_Zodiac_Summer_Va_Flip_Outer_vs_Inner_Ring_and_Decan_Angle",
+  "outer_ring": {
+    "n_months": 12,
+    "r": 0.9168,
+    "p": 2.7226143737193212e-05
+  },
+  "inner_ring": {
+    "n_months": 12,
+    "r": 0.7694,
+    "p": 0.0034371986976352627
+  },
+  "outer_vs_inner_sync": {
+    "n_months": 12,
+    "r": 0.8531,
+    "p": 0.0004186241137908366,
+    "mean_outer_minus_inner_pp": -1.5,
+    "wilcoxon_p": 0.810546875
+  },
+  "within_month_decan_gradient": {
+    "spearman_r_vs_decl_slope": -0.3958,
+    "p": 0.20283826324287593,
+    "rising_months_d3_minus_d1_pp": -6.67,
+    "falling_months_d3_minus_d1_pp": 7.36
+  },
+  "months": [
+    {
+      "folio": "f70v2",
+      "sign": "Pisces",
+      "decl": -6.07,
+      "n_blocks": 3,
+      "outer_va": 90.91,
+      "inner_va": 100.0,
+      "d1_va": 100.0,
+      "d2_va": 87.5,
+      "d3_va": 100.0
+    },
+    {
+      "folio": "f70v1",
+      "sign": "Aries",
+      "decl": 6.07,
+      "n_blocks": 2,
+      "outer_va": 90.0,
+      "inner_va": 87.5,
+      "d1_va": 83.3,
+      "d2_va": 100.0,
+      "d3_va": 83.3
+    },
+    {
+      "folio": "f71r",
+      "sign": "Taurus",
+      "decl": 16.57,
+      "n_blocks": 2,
+      "outer_va": 90.0,
+      "inner_va": 66.67,
+      "d1_va": 100.0,
+      "d2_va": 75.0,
+      "d3_va": 80.0
+    },
+    {
+      "folio": "f71v",
+      "sign": "Gemini",
+      "decl": 22.64,
+      "n_blocks": 2,
+      "outer_va": 100.0,
+      "inner_va": 100.0,
+      "d1_va": 100.0,
+      "d2_va": 100.0,
+      "d3_va": 100.0
+    },
+    {
+      "folio": "f72r1",
+      "sign": "Cancer",
+      "decl": 22.64,
+      "n_blocks": 2,
+      "outer_va": 100.0,
+      "inner_va": 80.0,
+      "d1_va": 100.0,
+      "d2_va": 100.0,
+      "d3_va": 85.7
+    },
+    {
+      "folio": "f72r2",
+      "sign": "Leo",
+      "decl": 16.57,
+      "n_blocks": 3,
+      "outer_va": 100.0,
+      "inner_va": 94.44,
+      "d1_va": 100.0,
+      "d2_va": 85.7,
+      "d3_va": 100.0
+    },
+    {
+      "folio": "f72r3",
+      "sign": "Virgo",
+      "decl": 6.07,
+      "n_blocks": 3,
+      "outer_va": 80.0,
+      "inner_va": 93.75,
+      "d1_va": 87.5,
+      "d2_va": 77.8,
+      "d3_va": 100.0
+    },
+    {
+      "folio": "f72v3",
+      "sign": "Libra",
+      "decl": -6.07,
+      "n_blocks": 2,
+      "outer_va": 53.85,
+      "inner_va": 62.5,
+      "d1_va": 42.9,
+      "d2_va": 57.1,
+      "d3_va": 71.4
+    },
+    {
+      "folio": "f72v2",
+      "sign": "Scorpio",
+      "decl": -16.57,
+      "n_blocks": 2,
+      "outer_va": 50.0,
+      "inner_va": 62.5,
+      "d1_va": 50.0,
+      "d2_va": 60.0,
+      "d3_va": 60.0
+    },
+    {
+      "folio": "f72v1",
+      "sign": "Sagittarius",
+      "decl": -22.64,
+      "n_blocks": 2,
+      "outer_va": 40.0,
+      "inner_va": 16.67,
+      "d1_va": 20.0,
+      "d2_va": 60.0,
+      "d3_va": 16.7
+    },
+    {
+      "folio": "f73r",
+      "sign": "Capricorn",
+      "decl": -22.64,
+      "n_blocks": 3,
+      "outer_va": 33.33,
+      "inner_va": 42.11,
+      "d1_va": 28.6,
+      "d2_va": 42.9,
+      "d3_va": 50.0
+    },
+    {
+      "folio": "f73v",
+      "sign": "Aquarius",
+      "decl": -16.57,
+      "n_blocks": 3,
+      "outer_va": 0.0,
+      "inner_va": 40.0,
+      "d1_va": 20.0,
+      "d2_va": 50.0,
+      "d3_va": 33.3
+    }
+  ],
+  "summary": {
+    "outer_r": 0.9168,
+    "outer_p": 2.7226143737193212e-05,
+    "inner_r": 0.7694,
+    "inner_p": 0.0034371986976352627,
+    "outer_inner_sync_r": 0.8531,
+    "outer_inner_sync_p": 0.0004186241137908366,
+    "decan_r": -0.3958,
+    "decan_p": 0.20283826324287593
+  }
+}

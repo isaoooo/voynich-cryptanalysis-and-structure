@@ -1,0 +1,261 @@
+{
+  "experiment": "Exp763_240Fig_Milestone_6Dial_x_4Domain_Productive_Parameter_Census",
+  "n_cells": 24,
+  "n_fdr_survivors": 2,
+  "survivors_by_domain": {
+    "P1_Zodiac_SolarDecl": 2
+  },
+  "survivors_by_dial": {
+    "D1_Va_vs_Ve": 1,
+    "D6_Edy_vs_Ey": 1
+  },
+  "cells": [
+    {
+      "domain": "P1_Zodiac_SolarDecl",
+      "dial": "D1_Va_vs_Ve",
+      "stat_type": "spearman_r",
+      "effect": 0.8366,
+      "p": 0.0006933663849484285,
+      "n": 12,
+      "q_fdr": 0.016641,
+      "survives_fdr_005": true
+    },
+    {
+      "domain": "P1_Zodiac_SolarDecl",
+      "dial": "D2_L_vs_R",
+      "stat_type": "spearman_r",
+      "effect": -0.5458,
+      "p": 0.06642023972600296,
+      "n": 12,
+      "q_fdr": 0.265681,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P1_Zodiac_SolarDecl",
+      "dial": "D3_O_vs_ChSh",
+      "stat_type": "spearman_r",
+      "effect": -0.0491,
+      "p": 0.8794992069651514,
+      "n": 12,
+      "q_fdr": 1.0,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P1_Zodiac_SolarDecl",
+      "dial": "D4_K_vs_T",
+      "stat_type": "spearman_r",
+      "effect": -0.593,
+      "p": 0.042135624143856104,
+      "n": 12,
+      "q_fdr": 0.202251,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P1_Zodiac_SolarDecl",
+      "dial": "D5_Aiin_vs_Ain",
+      "stat_type": "spearman_r",
+      "effect": -0.5314,
+      "p": 0.27796339331848685,
+      "n": 6,
+      "q_fdr": 0.606466,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P1_Zodiac_SolarDecl",
+      "dial": "D6_Edy_vs_Ey",
+      "stat_type": "spearman_r",
+      "effect": -0.9252,
+      "p": 0.002823325923758516,
+      "n": 7,
+      "q_fdr": 0.03388,
+      "survives_fdr_005": true
+    },
+    {
+      "domain": "P2_Pharma_Lf_vs_Lc",
+      "dial": "D1_Va_vs_Ve",
+      "stat_type": "fisher_or",
+      "effect": 0.953,
+      "p": 1.0,
+      "n": 110,
+      "q_fdr": 1.0,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P2_Pharma_Lf_vs_Lc",
+      "dial": "D2_L_vs_R",
+      "stat_type": "fisher_or",
+      "effect": 1.0,
+      "p": 1.0,
+      "n": 66,
+      "q_fdr": 1.0,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P2_Pharma_Lf_vs_Lc",
+      "dial": "D3_O_vs_ChSh",
+      "stat_type": "fisher_or",
+      "effect": 0.201,
+      "p": 0.12500185266741531,
+      "n": 150,
+      "q_fdr": 0.375006,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P2_Pharma_Lf_vs_Lc",
+      "dial": "D4_K_vs_T",
+      "stat_type": "fisher_or",
+      "effect": 0.459,
+      "p": 0.16524826730413616,
+      "n": 117,
+      "q_fdr": 0.440662,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P2_Pharma_Lf_vs_Lc",
+      "dial": "D5_Aiin_vs_Ain",
+      "stat_type": "fisher_or",
+      "effect": 1.0,
+      "p": 1.0,
+      "n": 14,
+      "q_fdr": 1.0,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P2_Pharma_Lf_vs_Lc",
+      "dial": "D6_Edy_vs_Ey",
+      "stat_type": "fisher_or",
+      "effect": 1.0,
+      "p": 1.0,
+      "n": 4,
+      "q_fdr": 1.0,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P3_Balneo_Lt_vs_Ln",
+      "dial": "D1_Va_vs_Ve",
+      "stat_type": "fisher_or",
+      "effect": 1.074,
+      "p": 1.0,
+      "n": 64,
+      "q_fdr": 1.0,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P3_Balneo_Lt_vs_Ln",
+      "dial": "D2_L_vs_R",
+      "stat_type": "fisher_or",
+      "effect": 3.288,
+      "p": 0.10750852951647054,
+      "n": 45,
+      "q_fdr": 0.368601,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P3_Balneo_Lt_vs_Ln",
+      "dial": "D3_O_vs_ChSh",
+      "stat_type": "fisher_or",
+      "effect": 1.114,
+      "p": 1.0,
+      "n": 78,
+      "q_fdr": 1.0,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P3_Balneo_Lt_vs_Ln",
+      "dial": "D4_K_vs_T",
+      "stat_type": "fisher_or",
+      "effect": 0.337,
+      "p": 0.03281874328843141,
+      "n": 74,
+      "q_fdr": 0.196912,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P3_Balneo_Lt_vs_Ln",
+      "dial": "D5_Aiin_vs_Ain",
+      "stat_type": "fisher_or",
+      "effect": 1.0,
+      "p": 1.0,
+      "n": 7,
+      "q_fdr": 1.0,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P3_Balneo_Lt_vs_Ln",
+      "dial": "D6_Edy_vs_Ey",
+      "stat_type": "fisher_or",
+      "effect": 0.0,
+      "p": 0.4666666666666667,
+      "n": 16,
+      "q_fdr": 0.933333,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P4_HerbalA_GreenPct",
+      "dial": "D1_Va_vs_Ve",
+      "stat_type": "partial_r",
+      "effect": -0.052,
+      "p": 0.6325494360139776,
+      "n": 87,
+      "q_fdr": 1.0,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P4_HerbalA_GreenPct",
+      "dial": "D2_L_vs_R",
+      "stat_type": "partial_r",
+      "effect": -0.2432,
+      "p": 0.02321847165446421,
+      "n": 87,
+      "q_fdr": 0.185748,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P4_HerbalA_GreenPct",
+      "dial": "D3_O_vs_ChSh",
+      "stat_type": "partial_r",
+      "effect": -0.0482,
+      "p": 0.6576009001593048,
+      "n": 87,
+      "q_fdr": 1.0,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P4_HerbalA_GreenPct",
+      "dial": "D4_K_vs_T",
+      "stat_type": "partial_r",
+      "effect": 0.0698,
+      "p": 0.5204689239956746,
+      "n": 87,
+      "q_fdr": 0.960866,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P4_HerbalA_GreenPct",
+      "dial": "D5_Aiin_vs_Ain",
+      "stat_type": "partial_r",
+      "effect": -0.1433,
+      "p": 0.1935159132428539,
+      "n": 84,
+      "q_fdr": 0.464438,
+      "survives_fdr_005": false
+    },
+    {
+      "domain": "P4_HerbalA_GreenPct",
+      "dial": "D6_Edy_vs_Ey",
+      "stat_type": "partial_r",
+      "effect": 0.0057,
+      "p": 0.9657153046175619,
+      "n": 60,
+      "q_fdr": 1.0,
+      "survives_fdr_005": false
+    }
+  ],
+  "summary": {
+    "n_fdr_survivors_of_24": 2,
+    "n_domains_with_survivor": 1,
+    "n_dials_with_survivor": 2,
+    "min_p": 0.0006933663849484285,
+    "herbalA_n_survivors": 0
+  }
+}

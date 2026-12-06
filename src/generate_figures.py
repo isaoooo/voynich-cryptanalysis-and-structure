@@ -21679,6 +21679,84 @@ def build_fig239_exp758_760(r758: dict, r759: dict, r760: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig240_exp761_763(r761: dict, r762: dict, r763: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 240 (240-Figure Milestone): Herbal-A R/V Ortho-Variant Collapse (Exp761), Zodiac Outer/Inner Ring Sync (Exp762) & 6-Dial x 4-Domain Parameter Census (Exp763)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 240 (240-Figure Milestone) — Herbal-A R/V Collapse (Exp761), Zodiac Ring Sync (Exp762) &amp; 6x4 Parameter Census (Exp763)</text>')
+    lines.append('  <text x="28" y="53" class="note">Herbal-A R/V collapses to 0.00x when Top-100 Lev&lt;=2 variants removed; Zodiac Outer r=+0.917 &amp; Inner +0.769 (decan NULL); ONLY 2/24 cells pass BH-FDR (both Zodiac)!</text>')
+
+    # Panel A (Top-Left): Exp761 Herbal-A Exclusive R/V Dissection
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp761: Herbal-A Exclusive R/V Stems Dissection</text>')
+    ax0 = 158.0
+    a61 = r761["all_herbalA_exclusive"]
+    o61 = r761["ortho_distant_gt2_from_top100"]
+    l61 = r761["distinct_stem_lev1_echo"]
+    t61 = r761["leaf_turn_spatial_test"]
+    a_rows = [
+        ("All HerbalA-Excl", a61["ratio"], f"{a61['ratio']:.2f}x (p={a61['p']:.1e}*)", "#059669"),
+        ("Ortho-Dist (Lev>2)", o61["ratio"], f"{o61['ratio']:.2f}x (0/45 pairs, p={o61['p']:.3f} NULL!)", "#dc2626"),
+        ("Distinct Lev==1", l61["ratio"], f"{l61['ratio']:.2f}x (p={l61['p']:.3f} NULL)", "#94a3b8"),
+        ("Leaf-Turn R-V y", 1.5, f"R={t61['mean_recto_y']:.2f} vs V={t61['mean_verso_y']:.2f} (p={t61['wilcoxon_p_recto_gt_verso']:.3f} ns)", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 32
+        bw = min(max((rv / 5.5) * 110.0, 8.0), 110.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="256" class="axis" style="font-size:7.0px;fill:#dc2626">All 7 shared HerbalA-Excl stems are Lev&lt;=2 local variants of Top-100 stems!</text>')
+
+    # Panel B (Bottom-Left): Exp762 Zodiac Outer vs Inner Ring & Decan Resolution
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp762: Zodiac Outer/Inner Ring Sync &amp; Decan Null</text>')
+    bx0 = 158.0
+    s62 = r762["summary"]
+    b_rows = [
+        ("Outer Ring vs Decl", s62["outer_r"], f"r={s62['outer_r']:+.3f} (p={s62['outer_p']:.1e}*)", "#059669"),
+        ("Inner Ring vs Decl", s62["inner_r"], f"r={s62['inner_r']:+.3f} (p={s62['inner_p']:.4f}*)", "#0284c7"),
+        ("Outer-Inner Sync", s62["outer_inner_sync_r"], f"r={s62['outer_inner_sync_r']:+.3f} (p={s62['outer_inner_sync_p']:.4f}, diff=-1.5pp)", "#7c3aed"),
+        ("Within-Mo Decan", abs(s62["decan_r"]), f"r={s62['decan_r']:+.3f} (p={s62['decan_p']:.3f} NULL)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max(rv * 110.0, 10.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#059669">Whole-month wheel setting synced across Outer &amp; Inner rings; zero sub-month decan.</text>')
+
+    # Panel C (Right): Exp763 240-Fig Milestone 6-Dial x 4-Physical-Domain BH-FDR Census
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp763 (240-Fig Milestone): 6-Dial x 4-Domain BH-FDR Census</text>')
+    top_cells = sorted(r763["cells"], key=lambda x: x["p"])[:7]
+    import math
+    cx0 = 642.0
+    for idx, c in enumerate(top_cells):
+        yc = 118 + idx * 30
+        neglogq = min(-math.log10(max(c["q_fdr"], 1e-4)), 3.0)
+        bw = max((neglogq / 3.0) * 105.0, 8.0)
+        col = "#059669" if c["survives_fdr_005"] else "#94a3b8"
+        lbl = f"{c['domain'].split('_')[1]} x {c['dial'].split('_')[1]}"
+        tag = f"q={c['q_fdr']:.4f}*" if c["survives_fdr_005"] else f"q={c['q_fdr']:.3f} null"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(tag)}</text>')
+
+    lines.append('  <line x1="480" y1="334" x2="882" y2="334" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="358" class="subtitle" style="font-size:8.6px">24-Cell Layer 3-4 Parameter Census Verdict:</text>')
+    lines.append('  <text x="482" y="382" class="val" style="font-size:7.2px;fill:#059669">• ONLY 2/24 cells survive BH-FDR &lt; 0.05 — BOTH in Zodiac @Lz:</text>')
+    lines.append('  <text x="482" y="400" class="axis" style="font-size:7.1px;fill:#1e293b">  D1 V:a/V:e (r=+0.837, q=0.017) &amp; D6 -edy/-ey (r=-0.925, q=0.034).</text>')
+    lines.append('  <text x="482" y="422" class="axis" style="font-size:7.1px;fill:#dc2626">• Pharma Lf/Lc (0/6), Balneo Lt/Ln (0/6) &amp; Herbal-A Green (0/6) ALL NULL.</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 763 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.120.0 (240-Figure Milestone, Exp761-763): Herbal-A R/V = Top-100 Lev&lt;=2 variants; Zodiac Outer/Inner sync; 2/24 BH-FDR parameter census.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22428,6 +22506,9 @@ def generate_figures() -> list[Path]:
     r758 = json.loads((RESULTS_DIR / "exp758_zodiac_lz_vs_cc_same_folio_stem_vowel_flip_audit.json").read_text(encoding="utf-8"))
     r759 = json.loads((RESULTS_DIR / "exp759_herbalA_same_leaf_rv_shared_content_stem_anatomy.json").read_text(encoding="utf-8"))
     r760 = json.loads((RESULTS_DIR / "exp760_760exp_milestone_zodiac_va_dial_cross_section_semantic_vs_phonetic_test.json").read_text(encoding="utf-8"))
+    r761 = json.loads((RESULTS_DIR / "exp761_herbalA_exclusive_rv_stems_ortho_echo_vs_distinct_vocab.json").read_text(encoding="utf-8"))
+    r762 = json.loads((RESULTS_DIR / "exp762_zodiac_summer_va_flip_outer_vs_inner_ring_and_decan_angle.json").read_text(encoding="utf-8"))
+    r763 = json.loads((RESULTS_DIR / "exp763_240fig_milestone_6dial_x_4domain_productive_parameter_census.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22669,6 +22750,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig237_exp752_754_herbal_rv_decomp_pharma_ctrl_and_solar_decl.svg", build_fig237_exp752_754(r752, r753, r754)),
         (FIGURES_DIR / "fig238_exp755_757_zodiac_jackknife_herbal_leaf_and_linear_ctrl.svg", build_fig238_exp755_757(r755, r756, r757)),
         (FIGURES_DIR / "fig239_exp758_760_760exp_milestone_zodiac_flip_herbal_excl_and_va_dial.svg", build_fig239_exp758_760(r758, r759, r760)),
+        (FIGURES_DIR / "fig240_exp761_763_240fig_milestone_herbal_ortho_zodiac_rings_and_6x4_census.svg", build_fig240_exp761_763(r761, r762, r763)),
     ]
     written = []
     for path, content in outputs:

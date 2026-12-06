@@ -638,6 +638,9 @@ def sync_paper_numbers() -> Path:
     r758 = load("exp758_zodiac_lz_vs_cc_same_folio_stem_vowel_flip_audit.json")
     r759 = load("exp759_herbalA_same_leaf_rv_shared_content_stem_anatomy.json")
     r760 = load("exp760_760exp_milestone_zodiac_va_dial_cross_section_semantic_vs_phonetic_test.json")
+    r761 = load("exp761_herbalA_exclusive_rv_stems_ortho_echo_vs_distinct_vocab.json")
+    r762 = load("exp762_zodiac_summer_va_flip_outer_vs_inner_ring_and_decan_angle.json")
+    r763 = load("exp763_240fig_milestone_6dial_x_4domain_productive_parameter_census.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1443,6 +1446,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenFiveEightBaseOr}}{{{r758['summary']['within_base_season_or']:.2f}}}",
         f"\\newcommand{{\\ExpSevenFiveNineExclRatio}}{{{r759['by_hub_class']['HerbalA_Exclusive']['ratio']:.2f}}}",
         f"\\newcommand{{\\ExpSevenSixZeroZodProseR}}{{{r760['summary']['t1_zod_prose_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSevenSixOneOrthoP}}{{{r761['summary']['ortho_distant_p']:.3f}}}",
+        f"\\newcommand{{\\ExpSevenSixTwoOuterR}}{{{r762['summary']['outer_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSevenSixThreeNFdr}}{{{r763['summary']['n_fdr_survivors_of_24']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

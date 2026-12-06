@@ -1,0 +1,81 @@
+{
+  "experiment": "Exp761_HerbalA_Exclusive_RV_Stems_Ortho_Echo_vs_Distinct_Vocab",
+  "n_rv_pairs": 45,
+  "n_dist_pairs": 352,
+  "all_herbalA_exclusive": {
+    "rv_mean": 0.01306,
+    "dist_mean": 0.00243,
+    "ratio": 5.369,
+    "p": 4.055918034056331e-05
+  },
+  "ortho_distant_gt2_from_top100": {
+    "rv_mean": 0.0,
+    "dist_mean": 0.00071,
+    "ratio": 0.0,
+    "p": 0.6426286548177247
+  },
+  "distinct_stem_lev1_echo": {
+    "rv_mean": 0.004299,
+    "dist_mean": 0.005637,
+    "ratio": 0.763,
+    "p": 0.23224956496431354
+  },
+  "leaf_turn_spatial_test": {
+    "n_shared_excl_stems": 7,
+    "mean_recto_y": 0.5155,
+    "mean_verso_y": 0.3103,
+    "mean_recto_minus_verso": 0.2052,
+    "wilcoxon_p_recto_gt_verso": 0.109375,
+    "sample_shared": [
+      {
+        "leaf": "f25",
+        "stem": "sos",
+        "recto_y": 0.0,
+        "verso_y": 0.0
+      },
+      {
+        "leaf": "f4",
+        "stem": "choi",
+        "recto_y": 0.833,
+        "verso_y": 0.308
+      },
+      {
+        "leaf": "f5",
+        "stem": "ots",
+        "recto_y": 0.833,
+        "verso_y": 0.2
+      },
+      {
+        "leaf": "f87",
+        "stem": "cthod",
+        "recto_y": 0.067,
+        "verso_y": 0.467
+      },
+      {
+        "leaf": "f8",
+        "stem": "ean",
+        "recto_y": 0.8,
+        "verso_y": 0.188
+      },
+      {
+        "leaf": "f93",
+        "stem": "choct",
+        "recto_y": 0.742,
+        "verso_y": 0.556
+      },
+      {
+        "leaf": "f9",
+        "stem": "cthod",
+        "recto_y": 0.333,
+        "verso_y": 0.455
+      }
+    ]
+  },
+  "summary": {
+    "ortho_distant_ratio": 0.0,
+    "ortho_distant_p": 0.6426286548177247,
+    "lev1_echo_ratio": 0.763,
+    "lev1_echo_p": 0.23224956496431354,
+    "leaf_turn_p": 0.109375
+  }
+}

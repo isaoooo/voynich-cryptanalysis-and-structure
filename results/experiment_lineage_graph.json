@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 760,
-  "n_edges": 1104,
+  "n_nodes": 763,
+  "n_edges": 1109,
   "status_counts": {
     "refuted": 42,
-    "supported": 618,
+    "supported": 621,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 886,
+    "derived_from": 887,
     "refutes": 17,
-    "synthesizes": 165,
-    "narrows": 36
+    "synthesizes": 168,
+    "narrows": 37
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -25528,6 +25528,16 @@
           "exp_id": "Exp760",
           "exp_num": 760,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp762",
+          "exp_num": 762,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp763",
+          "exp_num": 763,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -25553,7 +25563,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp761",
+          "exp_num": 761,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp763",
+          "exp_num": 763,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp760",
@@ -25573,6 +25594,93 @@
         {
           "exp_id": "Exp758",
           "exp_num": 758,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp763",
+          "exp_num": 763,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp761",
+      "exp_num": 761,
+      "title": "Exp761_HerbalA_Exclusive_RV_Stems_Ortho_Echo_vs_Distinct_Vocab",
+      "headline": "Exp761 (Solid 1): Herbal-A Exclusive R/V Shared Content Stems Ortho-Echo / Leaf-Turn Cache vs Independent Full-Page Local Vocabulary",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 240",
+      "script": "src/exp761_herbalA_exclusive_rv_stems_ortho_echo_vs_distinct_vocab.py",
+      "parents": [
+        {
+          "exp_id": "Exp759",
+          "exp_num": 759,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp762",
+      "exp_num": 762,
+      "title": "Exp762_Zodiac_Summer_Va_Flip_Outer_vs_Inner_Ring_and_Decan_Angle",
+      "headline": "Exp762 (Solid 2): Spatial Resolution of Zodiac @Lz Summer V:a Flip Outer vs Inner Concentric Nymph Rings & Within-Month Decan Gradient",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 240",
+      "script": "src/exp762_zodiac_summer_va_flip_outer_vs_inner_ring_and_decan_angle.py",
+      "parents": [
+        {
+          "exp_id": "Exp758",
+          "exp_num": 758,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp763",
+      "exp_num": 763,
+      "title": "Exp763_240Fig_Milestone_6Dial_x_4Domain_Productive_Parameter_Census",
+      "headline": "Exp763 (Core Bet — 240-Figure Milestone): Exhaustive 6-Dial x 4-Physical-Domain Productive Parameter Census (Layer 3-4 Direct Audit)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 240",
+      "script": "src/exp763_240fig_milestone_6dial_x_4domain_productive_parameter_census.py",
+      "parents": [
+        {
+          "exp_id": "Exp758",
+          "exp_num": 758,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp759",
+          "exp_num": 759,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp760",
+          "exp_num": 760,
           "relation": "synthesizes"
         }
       ],
@@ -35514,6 +35622,51 @@
       "target_num": 760,
       "relation": "synthesizes",
       "note": "760-Exp Milestone cross-section V:a dial audit: Zodiac->Prose base r=+0.757 (p=0.011), CurA same-base V:a shifts W_last (+10.5pp, p=4.1e-5), CurB suppresses right qo- (-18.5pp, p=4.0e-5, pos NULL), @L vs Prose OR=2.13 (p=4.9e-9), and folio topic | order is modest (+0.09..+0.18 in 3/4 sections, Balneo NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp758",
+      "target": "Exp762",
+      "source_num": 758,
+      "target_num": 762,
+      "relation": "derived_from",
+      "note": "Spatial resolution of Zodiac @Lz: BOTH Outer (r=+0.917, p=2.7e-5) and Inner (r=+0.769, p=0.0034) concentric nymph rings track Solar Declination in lockstep (r=+0.853, diff -1.5pp NULL), while within-month decan slope is NULL (r=-0.396, p=0.203)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp758",
+      "target": "Exp763",
+      "source_num": 758,
+      "target_num": 763,
+      "relation": "synthesizes",
+      "note": "Cited in Exp763 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp759",
+      "target": "Exp761",
+      "source_num": 759,
+      "target_num": 761,
+      "relation": "narrows",
+      "note": "Removing stems within Lev<=2 of Top-100 common stems collapses Herbal-A R/V HerbalA-Exclusive sharing from 5.37x to 0.00x (0/45 pairs, p=0.643 NULL), proving R/V exclusive sharing consists of local ortho-variants of common stems",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp759",
+      "target": "Exp763",
+      "source_num": 759,
+      "target_num": 763,
+      "relation": "synthesizes",
+      "note": "Cited in Exp763 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp760",
+      "target": "Exp763",
+      "source_num": 760,
+      "target_num": 763,
+      "relation": "synthesizes",
+      "note": "240-Figure Milestone 6-Dial x 4-Physical-Domain BH-FDR census: ONLY 2/24 cells pass BH-FDR < 0.05 and BOTH are Zodiac @Lz Solar Declination (D1 V:a/V:e r=+0.837 q=0.017; D6 -edy/-ey r=-0.925 q=0.034), while Pharma Lf/Lc (0/6), Balneo Lt/Ln (0/6) & Herbal-A Green (0/6) are ALL NULL",
       "evidence_source": "curated"
     }
   ]

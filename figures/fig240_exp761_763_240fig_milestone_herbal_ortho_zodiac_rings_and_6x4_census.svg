@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 240 (240-Figure Milestone): Herbal-A R/V Ortho-Variant Collapse (Exp761), Zodiac Outer/Inner Ring Sync (Exp762) &amp; 6-Dial x 4-Domain Parameter Census (Exp763)">
+  <title>Figure 240 (240-Figure Milestone): Herbal-A R/V Ortho-Variant Collapse (Exp761), Zodiac Outer/Inner Ring Sync (Exp762) &amp; 6-Dial x 4-Domain Parameter Census (Exp763)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 240 (240-Figure Milestone) — Herbal-A R/V Collapse (Exp761), Zodiac Ring Sync (Exp762) &amp; 6x4 Parameter Census (Exp763)</text>
+  <text x="28" y="53" class="note">Herbal-A R/V collapses to 0.00x when Top-100 Lev&lt;=2 variants removed; Zodiac Outer r=+0.917 &amp; Inner +0.769 (decan NULL); ONLY 2/24 cells pass BH-FDR (both Zodiac)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp761: Herbal-A Exclusive R/V Stems Dissection</text>
+  <text x="150.0" y="122" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">All HerbalA-Excl</text>
+  <rect x="158.0" y="113" width="107.4" height="10" rx="2" fill="#059669"/>
+  <text x="270.4" y="122" class="val" style="font-size:6.6px">5.37x (p=4.1e-05*)</text>
+  <text x="150.0" y="154" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Ortho-Dist (Lev&gt;2)</text>
+  <rect x="158.0" y="145" width="8.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="171.0" y="154" class="val" style="font-size:6.6px">0.00x (0/45 pairs, p=0.643 NULL!)</text>
+  <text x="150.0" y="186" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Distinct Lev==1</text>
+  <rect x="158.0" y="177" width="15.3" height="10" rx="2" fill="#94a3b8"/>
+  <text x="178.3" y="186" class="val" style="font-size:6.6px">0.76x (p=0.232 NULL)</text>
+  <text x="150.0" y="218" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Leaf-Turn R-V y</text>
+  <rect x="158.0" y="209" width="30.0" height="10" rx="2" fill="#d97706"/>
+  <text x="193.0" y="218" class="val" style="font-size:6.6px">R=0.52 vs V=0.31 (p=0.109 ns)</text>
+  <text x="40" y="256" class="axis" style="font-size:7.0px;fill:#dc2626">All 7 shared HerbalA-Excl stems are Lev&lt;=2 local variants of Top-100 stems!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp762: Zodiac Outer/Inner Ring Sync &amp; Decan Null</text>
+  <text x="150.0" y="328" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Outer Ring vs Decl</text>
+  <rect x="158.0" y="319" width="100.8" height="10" rx="2" fill="#059669"/>
+  <text x="263.8" y="328" class="val" style="font-size:6.6px">r=+0.917 (p=2.7e-05*)</text>
+  <text x="150.0" y="358" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Inner Ring vs Decl</text>
+  <rect x="158.0" y="349" width="84.6" height="10" rx="2" fill="#0284c7"/>
+  <text x="247.6" y="358" class="val" style="font-size:6.6px">r=+0.769 (p=0.0034*)</text>
+  <text x="150.0" y="388" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Outer-Inner Sync</text>
+  <rect x="158.0" y="379" width="93.8" height="10" rx="2" fill="#7c3aed"/>
+  <text x="256.8" y="388" class="val" style="font-size:6.6px">r=+0.853 (p=0.0004, diff=-1.5pp)</text>
+  <text x="150.0" y="418" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Within-Mo Decan</text>
+  <rect x="158.0" y="409" width="43.5" height="10" rx="2" fill="#dc2626"/>
+  <text x="206.5" y="418" class="val" style="font-size:6.6px">r=-0.396 (p=0.203 NULL)</text>
+  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#059669">Whole-month wheel setting synced across Outer &amp; Inner rings; zero sub-month decan.</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp763 (240-Fig Milestone): 6-Dial x 4-Domain BH-FDR Census</text>
+  <text x="634.0" y="122" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Zodiac x Va</text>
+  <rect x="642.0" y="113" width="62.3" height="10" rx="2" fill="#059669"/>
+  <text x="709.3" y="122" class="val" style="font-size:6.5px">q=0.0166*</text>
+  <text x="634.0" y="152" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Zodiac x Edy</text>
+  <rect x="642.0" y="143" width="51.5" height="10" rx="2" fill="#059669"/>
+  <text x="698.5" y="152" class="val" style="font-size:6.5px">q=0.0339*</text>
+  <text x="634.0" y="182" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">HerbalA x L</text>
+  <rect x="642.0" y="173" width="25.6" height="10" rx="2" fill="#94a3b8"/>
+  <text x="672.6" y="182" class="val" style="font-size:6.5px">q=0.186 null</text>
+  <text x="634.0" y="212" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Balneo x K</text>
+  <rect x="642.0" y="203" width="24.7" height="10" rx="2" fill="#94a3b8"/>
+  <text x="671.7" y="212" class="val" style="font-size:6.5px">q=0.197 null</text>
+  <text x="634.0" y="242" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Zodiac x K</text>
+  <rect x="642.0" y="233" width="24.3" height="10" rx="2" fill="#94a3b8"/>
+  <text x="671.3" y="242" class="val" style="font-size:6.5px">q=0.202 null</text>
+  <text x="634.0" y="272" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Zodiac x L</text>
+  <rect x="642.0" y="263" width="20.1" height="10" rx="2" fill="#94a3b8"/>
+  <text x="667.1" y="272" class="val" style="font-size:6.5px">q=0.266 null</text>
+  <text x="634.0" y="302" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Balneo x L</text>
+  <rect x="642.0" y="293" width="15.2" height="10" rx="2" fill="#94a3b8"/>
+  <text x="662.2" y="302" class="val" style="font-size:6.5px">q=0.369 null</text>
+  <line x1="480" y1="334" x2="882" y2="334" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="358" class="subtitle" style="font-size:8.6px">24-Cell Layer 3-4 Parameter Census Verdict:</text>
+  <text x="482" y="382" class="val" style="font-size:7.2px;fill:#059669">• ONLY 2/24 cells survive BH-FDR &lt; 0.05 — BOTH in Zodiac @Lz:</text>
+  <text x="482" y="400" class="axis" style="font-size:7.1px;fill:#1e293b">  D1 V:a/V:e (r=+0.837, q=0.017) &amp; D6 -edy/-ey (r=-0.925, q=0.034).</text>
+  <text x="482" y="422" class="axis" style="font-size:7.1px;fill:#dc2626">• Pharma Lf/Lc (0/6), Balneo Lt/Ln (0/6) &amp; Herbal-A Green (0/6) ALL NULL.</text>
+  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 763 experiments.</text>
+  <text x="28" y="498" class="note">v15.120.0 (240-Figure Milestone, Exp761-763): Herbal-A R/V = Top-100 Lev&lt;=2 variants; Zodiac Outer/Inner sync; 2/24 BH-FDR parameter census.</text>
+</svg>

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 760,
+  "n_experiments_indexed": 763,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_HerbalA_Exclusive_RV_Stems_Ortho_Echo_vs_Distinct_Vocab",
-      "title_ja": "疑問1：【堅実1・`Exp759` で見えた薬草A表裏の `HerbalA-Exclusive` 語幹 `5.85倍` 共有（`p=1.1e-5`）は、葉の裏返しをまたいだ書記の短期綴り反響（`Lev<=2`）か、それとも綴りが離れた独立な局所植物語彙か？・W3/W4】薬草A 45葉で共有される `HerbalA-Exclusive` 語幹を近傍綴り対と遠方綴り対に分解し、表裏一致が「書記の短期記憶キャッシュ」か「近縁植物・局所語彙」かを切り分ける。（W3/W4）",
-      "why_new_ja": "1ページ1植物の薬草Aで「なぜ表裏だけ固有語幹が5.85倍も揃うのか」という生成機構（層3）と植物対応（層2）の境界を直接切り分けられる。"
+      "id": "Q1_Zodiac_Va_vs_Edy_Independence_Zero_Edy_Control",
+      "title_ja": "疑問1：【堅実1・`Exp763` で BH-FDR を通過した黄道 `@Lz` の2本柱 `D1 V:a/V:e (r=+0.837)` と `D6 -edy/-ey (r=-0.925)` は独立か、それとも冬の `-edy` 急増という単一要因の表裏か？・W3/W4】`-edy` 語を100%除外した `V:a` vs 純 `-ey/-ee` で太陽赤緯相関と同一語基反転が生存するかを検証する。（W3/W4）",
+      "why_new_ja": "黄道信号が「2本の独立な季節パラメータ」なのか「1本の `-edy` 切替」なのかを正確に切り分けられる。"
     },
     {
-      "id": "Q2_Zodiac_Summer_Va_Flip_Outer_vs_Inner_Ring_and_Decan_Angle",
-      "title_ja": "疑問2：【堅実2・`Exp758` で確定した黄道 `@Lz` の夏限定 `V:a` 反転（同一語基で対 `@Cc` `+28.0pp, OR=8.79`、冬は完全一致 `OR=1.03`）は、各月の外環・内環ニンフで均一か、それとも環や角度（デカン）ごとに偏るか？・W3/W4】12ヶ月の `@Lz` を外環／内環および30度内の角度（前半・中盤・後半）に分解し、太陽赤緯信号の空間解像度を特定する。（W3/W4）",
-      "why_new_ja": "黄道ラベルの `V:a` 変調が月単位の単一パラメータか、各月内の位置・環構造まで反映しているかを確定できる。"
+      "id": "Q2_HerbalA_Full_Content_Vocab_RV_Survival_After_Top100_Lev2_Filter",
+      "title_ja": "疑問2：【堅実2・`Exp761` で薬草A固有語幹の表裏共有は上位100語幹の近傍変種（`Lev<=2`）を除くと `0.00倍` に崩壊したが、薬草A全内容語幹の表裏共有（`Exp756 p=0.0115`）も同様に局所変種キャッシュで説明できるか？・W3/W4】全内容語幹から上位100語幹の `Lev<=2` 変種を除外し、表裏一致が完全に消えるか残るかを検証する。（W3/W4）",
+      "why_new_ja": "薬草Aの葉単位語彙一致が「独立した植物語彙」か「書記の短期的な綴り変種キャッシュ」かを最終確定できる。"
     },
     {
-      "id": "Q3_Exhaustive_6Dial_x_4PhysicalDomain_Productive_Parameter_Census",
-      "title_ja": "疑問3：【本丸・MS 408 の生産的接辞・母音ダイヤル（`V:a/e`, `-l/-r`, `o-/ch-/sh-`, `k/t`, `aiin/ain`, `-edy/-ey` の全6軸）のうち、同一語基統制下で「現実の物理・図版量」に連動する軸は黄道 `V:a` 以外にも何本存在するか？・W1/W3/W4】黄道・薬学・浴場・薬草Aの4領域×全6ダイヤルを同一語基・多重検定（BH-FDR）で一斉監査し、MS 408 の文法が現実の何個のパラメータを符号化しているかを総点検する。（W1/W3/W4）",
-      "why_new_ja": "黄道 `V:a` が「写本唯一の物理パラメータ」なのか「複数軸の体系的符号化の一部」なのかを層3〜4の核心として直接判定できる。"
+      "id": "Q3_Zodiac_12Month_Scalar_Declination_vs_Historical_Calendar_and_Planetary_Tables",
+      "title_ja": "疑問3：【本丸・`Exp763` で写本唯一の物理パラメータ候補に絞られた黄道 `@Lz` の12ヶ月波形は、中世・ルネサンスの具体的な天文学・暦表（惑星支配星・昼夜宮・月名/星座名の母音構造）に一致するか、それとも純粋な1次元スカラー（日照/赤緯）符号化か？・W1/W3/W4】欧州主要6言語の12月名/12星座名の母音・語尾プロファイルおよび中世占星術の「昼の宮/夜の宮・惑星支配・太陽赤緯」と12ヶ月 `@Lz` 波形を直接対決させる。（W1/W3/W4）",
+      "why_new_ja": "写本に残った唯一の強固な物理連動信号が「自然言語の月名・星座名由来（層4）」か「非言語的な天文スカラー符号化（層3）」かを正面から検証できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -21753,6 +21753,89 @@
           "test_id": "exp760_curA_same_base_va_wlast_wilcoxon",
           "role": "positive_claim",
           "raw_p": 4.093348979949951e-05,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 761,
+      "exp_id": "Exp761",
+      "script": "src/exp761_herbalA_exclusive_rv_stems_ortho_echo_vs_distinct_vocab.py",
+      "result_json": "results/exp761_herbalA_exclusive_rv_stems_ortho_echo_vs_distinct_vocab.json",
+      "figure": "Fig. 240",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp761_HerbalA_Exclusive_RV_Stems_Ortho_Echo_vs_Distinct_Vocab",
+      "headline": "Exp761 (Solid 1): Herbal-A Exclusive R/V Shared Content Stems Ortho-Echo / Leaf-Turn Cache vs Independent Full-Page Local Vocabulary",
+      "fdr_tests": [
+        {
+          "test_id": "exp761_herbalA_ortho_distant_rv_null",
+          "role": "null_control",
+          "raw_p": 0.6426286548177247,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 762,
+      "exp_id": "Exp762",
+      "script": "src/exp762_zodiac_summer_va_flip_outer_vs_inner_ring_and_decan_angle.py",
+      "result_json": "results/exp762_zodiac_summer_va_flip_outer_vs_inner_ring_and_decan_angle.json",
+      "figure": "Fig. 240",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp762_Zodiac_Summer_Va_Flip_Outer_vs_Inner_Ring_and_Decan_Angle",
+      "headline": "Exp762 (Solid 2): Spatial Resolution of Zodiac @Lz Summer V:a Flip Outer vs Inner Concentric Nymph Rings & Within-Month Decan Gradient",
+      "fdr_tests": [
+        {
+          "test_id": "exp762_zodiac_outer_ring_solar_decl_spearman",
+          "role": "positive_claim",
+          "raw_p": 2.7226143737193212e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp762_zodiac_inner_ring_solar_decl_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.0034371986976352627,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp762_zodiac_within_month_decan_null",
+          "role": "null_control",
+          "raw_p": 0.20283826324287593,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 763,
+      "exp_id": "Exp763",
+      "script": "src/exp763_240fig_milestone_6dial_x_4domain_productive_parameter_census.py",
+      "result_json": "results/exp763_240fig_milestone_6dial_x_4domain_productive_parameter_census.json",
+      "figure": "Fig. 240",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp763_240Fig_Milestone_6Dial_x_4Domain_Productive_Parameter_Census",
+      "headline": "Exp763 (Core Bet — 240-Figure Milestone): Exhaustive 6-Dial x 4-Physical-Domain Productive Parameter Census (Layer 3-4 Direct Audit)",
+      "fdr_tests": [
+        {
+          "test_id": "exp763_census_zodiac_edy_ey_solar_decl_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.002823325923758516,
           "survives_fdr_005": true
         }
       ]
