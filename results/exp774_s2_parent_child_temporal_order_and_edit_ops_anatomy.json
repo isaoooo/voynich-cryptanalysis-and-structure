@@ -1,0 +1,38 @@
+{
+  "experiment": "Exp774_S2_Parent_Child_Temporal_Order_and_Edit_Ops_Anatomy",
+  "ms408_peeled": {
+    "n_coocc_pairs": 670,
+    "parent_first_obs_pct": 59.25,
+    "parent_first_null_pct": 55.24,
+    "parent_first_excess_pp": 4.01,
+    "parent_first_z": 1.91,
+    "parent_first_p": 0.03482587064676617,
+    "edit_ops_pct": {
+      "SUB": 55.8,
+      "INS": 39.7,
+      "DEL": 4.5
+    }
+  },
+  "abjad_latin_control": {
+    "n_coocc_pairs": 1561,
+    "parent_first_obs_pct": 53.43,
+    "parent_first_null_pct": 53.73,
+    "parent_first_excess_pp": -0.3,
+    "parent_first_z": -0.21,
+    "parent_first_p": 0.5970149253731343,
+    "edit_ops_pct": {
+      "SUB": 67.3,
+      "INS": 29.8,
+      "DEL": 2.9
+    }
+  },
+  "summary": {
+    "ms408_pf_z": 1.91,
+    "ms408_pf_p": 0.03482587064676617,
+    "ms408_sub_pct": 55.8,
+    "ms408_ins_pct": 39.7,
+    "ms408_del_pct": 4.5,
+    "latin_sub_pct": 67.3,
+    "latin_ins_pct": 29.8
+  }
+}

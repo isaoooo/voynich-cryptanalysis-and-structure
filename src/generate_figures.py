@@ -21989,6 +21989,87 @@ def build_fig243_exp770_772(r770: dict, r771: dict, r772: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig244_exp773_775(r773: dict, r774: dict, r775: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 244 (775-Exp Milestone): S2 Parent Co-Occurrence by Section & Scribe (Exp773), Parent-First Temporal Causality (Exp774) & Reverse-Collapse Double Dissociation (Exp775)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 244 (775-Exp Milestone) — S2 Cross-Scribe Audit (Exp773), Parent-First Order (Exp774) &amp; Reverse-Collapse Test (Exp775)</text>')
+    lines.append('  <text x="28" y="53" class="note">Both Hand-1 &amp; Hand-3 hit z&gt;+5.4; MS 408 Parent appears BEFORE Child (+4.0pp, p=0.035 vs Latin NULL); Reverse-Collapse boosts MS408 Top1 (+1.6pp) while CRUSHING Latin (-10.6pp)!</text>')
+
+    # Panel A (Top-Left): Exp773 S2 Parent Co-Occurrence by Section & Scribe
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp773: S2 Same-Folio Parent Co-Occurrence (z-Score)</text>')
+    ax0 = 152.0
+    bs = r773["by_section"]
+    bh = r773["by_scribe"]
+    a_rows = [
+        ("Stars (CurB)", bs["Stars"]["same_folio_z"], f"+{bs['Stars']['same_folio_excess_pp']:.1f}pp (z=+{bs['Stars']['same_folio_z']:.2f}, p=0.005*)", "#059669"),
+        ("Herbal_A (CurA)", bs["Herbal_A"]["same_folio_z"], f"+{bs['Herbal_A']['same_folio_excess_pp']:.1f}pp (z=+{bs['Herbal_A']['same_folio_z']:.2f}, p=0.005*)", "#059669"),
+        ("Hand_1 (CurA)", bh["Hand_1"]["same_folio_z"], f"+{bh['Hand_1']['same_folio_excess_pp']:.1f}pp (z=+{bh['Hand_1']['same_folio_z']:.2f}, p=0.005*)", "#0284c7"),
+        ("Hand_3 (CurB)", bh["Hand_3"]["same_folio_z"], f"+{bh['Hand_3']['same_folio_excess_pp']:.1f}pp (z=+{bh['Hand_3']['same_folio_z']:.2f}, p=0.005*)", "#0284c7"),
+        ("Balneo/Pharma", bs["Pharma"]["same_folio_z"], f"Fol z=+0.5..+1.2 | Line z=+2.42/+2.49*", "#7c3aed"),
+    ]
+    for idx, (lbl, zv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 28
+        bw = min(max((zv / 6.0) * 105.0, 10.0), 105.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="258" class="axis" style="font-size:7.0px;fill:#059669">Cross-dialect (A &amp; B) &amp; cross-scribe (Hand-1 &amp; Hand-3) core mechanism.</text>')
+
+    # Panel B (Bottom-Left): Exp774 Parent-First Temporal Order & Insertion Excess
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp774: Parent-First Order &amp; 1-Char Edit Ops</text>')
+    bx0 = 162.0
+    m74 = r774["ms408_peeled"]
+    l74 = r774["abjad_latin_control"]
+    b_rows = [
+        ("MS408 Parent-1st", m74["parent_first_excess_pp"], f"+{m74['parent_first_excess_pp']:.2f}pp (z=+{m74['parent_first_z']:.2f}, p={m74['parent_first_p']:.3f}*)", "#7c3aed"),
+        ("Latin Parent-1st", max(l74["parent_first_excess_pp"], 0.0), f"{l74['parent_first_excess_pp']:+.2f}pp (z={l74['parent_first_z']:+.2f}, p={l74['parent_first_p']:.3f} NULL)", "#94a3b8"),
+        ("MS408 1-ch INS%", m74["edit_ops_pct"]["INS"] / 10.0, f"INS {m74['edit_ops_pct']['INS']:.1f}% | SUB {m74['edit_ops_pct']['SUB']:.1f}% | DEL {m74['edit_ops_pct']['DEL']:.1f}%", "#0284c7"),
+        ("Latin 1-ch INS%", l74["edit_ops_pct"]["INS"] / 10.0, f"INS {l74['edit_ops_pct']['INS']:.1f}% | SUB {l74['edit_ops_pct']['SUB']:.1f}% | DEL {l74['edit_ops_pct']['DEL']:.1f}%", "#059669"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 4.5) * 100.0, 10.0), 100.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#7c3aed">Scribes write Top-100 parent FIRST, then mutate (+1ch INS 39.7%) down the page.</text>')
+
+    # Panel C (Right): Exp775 Zero-Leakage Reverse-Collapse Double Dissociation
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp775 (775-Exp Core): Zero-Leakage Reverse-Collapse Test</text>')
+    cx0 = 626.0
+    m75 = r775["ms408_peeled"]
+    l75 = r775["abjad_latin_control"]
+    c_rows = [
+        ("MS408 O->E Cos", m75["odd_even_cos_delta"] * 1000.0, f"{m75['odd_even_cos_raw']:.4f} -> {m75['odd_even_cos_col']:.4f} (+31.2%, p=0.0033*)", "#059669"),
+        ("MS408 O->E Top1", 16.0, f"{m75['odd_even_top1_raw_pct']:.2f}% -> {m75['odd_even_top1_col_pct']:.2f}% (+1.60pp, 1.60x UP!)", "#059669"),
+        ("Latin O->E Cos", l75["odd_even_cos_delta"] * 1000.0, f"{l75['odd_even_cos_raw']:.4f} -> {l75['odd_even_cos_col']:.4f} (+6.2% only)", "#d97706"),
+        ("Latin O->E Top1", 106.2, f"{l75['odd_even_top1_raw_pct']:.2f}% -> {l75['odd_even_top1_col_pct']:.2f}% (-10.62pp CRUSHED!)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 124 + idx * 42
+        bw = min(max((rv / 110.0) * 105.0, 14.0), 105.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="332" class="subtitle" style="font-size:8.6px">775-Exp Milestone Layer 3-4 Double Dissociation:</text>')
+    lines.append('  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#059669">• MS 408: Independently collapsing Odd &amp; Even S2-&gt;Parent BOOSTS</text>')
+    lines.append('  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  blind Odd-&gt;Even cosine (+31.2%, p=0.0033) &amp; Top-1 retrieval (1.60x).</text>')
+    lines.append('  <text x="482" y="398" class="val" style="font-size:7.1px;fill:#dc2626">• Abjad Latin: Exact same collapse DESTROYS Top-1 retrieval (-10.6pp)</text>')
+    lines.append('  <text x="482" y="416" class="axis" style="font-size:7.1px;fill:#1e293b">  because Latin Lev==1 words are distinct lexical entries, NOT mutations!</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 775 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.124.0 (775-Exp Milestone, Exp773-775): H1 &amp; H3 z&gt;+5.4; Parent-First p=0.035 (Latin NULL); Reverse-Collapse MS408 +1.6pp vs Latin -10.6pp!</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22750,6 +22831,9 @@ def generate_figures() -> list[Path]:
     r770 = json.loads((RESULTS_DIR / "exp770_770exp_milestone_length_matched_abjad_latin_and_lev1_control.json").read_text(encoding="utf-8"))
     r771 = json.loads((RESULTS_DIR / "exp771_zodiac_unified_final_y_vs_va_12month_compression.json").read_text(encoding="utf-8"))
     r772 = json.loads((RESULTS_DIR / "exp772_ms408_s2_levle2_parent_cooccurrence_lexicon_vs_mutation.json").read_text(encoding="utf-8"))
+    r773 = json.loads((RESULTS_DIR / "exp773_s2_parent_cooccurrence_by_5sections_and_5scribes.json").read_text(encoding="utf-8"))
+    r774 = json.loads((RESULTS_DIR / "exp774_s2_parent_child_temporal_order_and_edit_ops_anatomy.json").read_text(encoding="utf-8"))
+    r775 = json.loads((RESULTS_DIR / "exp775_775exp_milestone_reverse_collapse_s2_to_active_parent_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22995,6 +23079,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig241_exp764_766_zero_edy_herbal_closure_and_6lang_zodiac.svg", build_fig241_exp764_766(r764, r765, r766)),
         (FIGURES_DIR / "fig242_exp767_769_decouple_nonae_and_whole_ms_lexicon_collapse.svg", build_fig242_exp767_769(r767, r768, r769)),
         (FIGURES_DIR / "fig243_exp770_772_770exp_milestone_lenctrl_zodiac_y_and_s2_parent.svg", build_fig243_exp770_772(r770, r771, r772)),
+        (FIGURES_DIR / "fig244_exp773_775_775exp_milestone_scribes_parent_first_and_collapse.svg", build_fig244_exp773_775(r773, r774, r775)),
     ]
     written = []
     for path, content in outputs:

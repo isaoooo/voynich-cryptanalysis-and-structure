@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 244 (775-Exp Milestone): S2 Parent Co-Occurrence by Section &amp; Scribe (Exp773), Parent-First Temporal Causality (Exp774) &amp; Reverse-Collapse Double Dissociation (Exp775)">
+  <title>Figure 244 (775-Exp Milestone): S2 Parent Co-Occurrence by Section &amp; Scribe (Exp773), Parent-First Temporal Causality (Exp774) &amp; Reverse-Collapse Double Dissociation (Exp775)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 244 (775-Exp Milestone) — S2 Cross-Scribe Audit (Exp773), Parent-First Order (Exp774) &amp; Reverse-Collapse Test (Exp775)</text>
+  <text x="28" y="53" class="note">Both Hand-1 &amp; Hand-3 hit z&gt;+5.4; MS 408 Parent appears BEFORE Child (+4.0pp, p=0.035 vs Latin NULL); Reverse-Collapse boosts MS408 Top1 (+1.6pp) while CRUSHING Latin (-10.6pp)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp773: S2 Same-Folio Parent Co-Occurrence (z-Score)</text>
+  <text x="144.0" y="118" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Stars (CurB)</text>
+  <rect x="152.0" y="109" width="96.8" height="10" rx="2" fill="#059669"/>
+  <text x="253.8" y="118" class="val" style="font-size:6.5px">+10.1pp (z=+5.53, p=0.005*)</text>
+  <text x="144.0" y="146" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Herbal_A (CurA)</text>
+  <rect x="152.0" y="137" width="90.3" height="10" rx="2" fill="#059669"/>
+  <text x="247.3" y="146" class="val" style="font-size:6.5px">+7.1pp (z=+5.16, p=0.005*)</text>
+  <text x="144.0" y="174" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Hand_1 (CurA)</text>
+  <rect x="152.0" y="165" width="95.2" height="10" rx="2" fill="#0284c7"/>
+  <text x="252.2" y="174" class="val" style="font-size:6.5px">+7.2pp (z=+5.44, p=0.005*)</text>
+  <text x="144.0" y="202" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Hand_3 (CurB)</text>
+  <rect x="152.0" y="193" width="95.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="252.0" y="202" class="val" style="font-size:6.5px">+10.3pp (z=+5.43, p=0.005*)</text>
+  <text x="144.0" y="230" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Balneo/Pharma</text>
+  <rect x="152.0" y="221" width="20.5" height="10" rx="2" fill="#7c3aed"/>
+  <text x="177.5" y="230" class="val" style="font-size:6.5px">Fol z=+0.5..+1.2 | Line z=+2.42/+2.49*</text>
+  <text x="40" y="258" class="axis" style="font-size:7.0px;fill:#059669">Cross-dialect (A &amp; B) &amp; cross-scribe (Hand-1 &amp; Hand-3) core mechanism.</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp774: Parent-First Order &amp; 1-Char Edit Ops</text>
+  <text x="154.0" y="328" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">MS408 Parent-1st</text>
+  <rect x="162.0" y="319" width="89.1" height="10" rx="2" fill="#7c3aed"/>
+  <text x="256.1" y="328" class="val" style="font-size:6.5px">+4.01pp (z=+1.91, p=0.035*)</text>
+  <text x="154.0" y="358" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Latin Parent-1st</text>
+  <rect x="162.0" y="349" width="10.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="177.0" y="358" class="val" style="font-size:6.5px">-0.30pp (z=-0.21, p=0.597 NULL)</text>
+  <text x="154.0" y="388" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">MS408 1-ch INS%</text>
+  <rect x="162.0" y="379" width="88.2" height="10" rx="2" fill="#0284c7"/>
+  <text x="255.2" y="388" class="val" style="font-size:6.5px">INS 39.7% | SUB 55.8% | DEL 4.5%</text>
+  <text x="154.0" y="418" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Latin 1-ch INS%</text>
+  <rect x="162.0" y="409" width="66.2" height="10" rx="2" fill="#059669"/>
+  <text x="233.2" y="418" class="val" style="font-size:6.5px">INS 29.8% | SUB 67.3% | DEL 2.9%</text>
+  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#7c3aed">Scribes write Top-100 parent FIRST, then mutate (+1ch INS 39.7%) down the page.</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp775 (775-Exp Core): Zero-Leakage Reverse-Collapse Test</text>
+  <text x="618.0" y="128" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">MS408 O-&gt;E Cos</text>
+  <rect x="626.0" y="119" width="14.3" height="10" rx="2" fill="#059669"/>
+  <text x="645.3" y="128" class="val" style="font-size:6.5px">0.0481 -&gt; 0.0631 (+31.2%, p=0.0033*)</text>
+  <text x="618.0" y="170" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">MS408 O-&gt;E Top1</text>
+  <rect x="626.0" y="161" width="15.3" height="10" rx="2" fill="#059669"/>
+  <text x="646.3" y="170" class="val" style="font-size:6.5px">2.66% -&gt; 4.26% (+1.60pp, 1.60x UP!)</text>
+  <text x="618.0" y="212" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Latin O-&gt;E Cos</text>
+  <rect x="626.0" y="203" width="14.0" height="10" rx="2" fill="#d97706"/>
+  <text x="645.0" y="212" class="val" style="font-size:6.5px">0.1472 -&gt; 0.1563 (+6.2% only)</text>
+  <text x="618.0" y="254" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Latin O-&gt;E Top1</text>
+  <rect x="626.0" y="245" width="101.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="732.4" y="254" class="val" style="font-size:6.5px">32.74% -&gt; 22.12% (-10.62pp CRUSHED!)</text>
+  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="332" class="subtitle" style="font-size:8.6px">775-Exp Milestone Layer 3-4 Double Dissociation:</text>
+  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#059669">• MS 408: Independently collapsing Odd &amp; Even S2-&gt;Parent BOOSTS</text>
+  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  blind Odd-&gt;Even cosine (+31.2%, p=0.0033) &amp; Top-1 retrieval (1.60x).</text>
+  <text x="482" y="398" class="val" style="font-size:7.1px;fill:#dc2626">• Abjad Latin: Exact same collapse DESTROYS Top-1 retrieval (-10.6pp)</text>
+  <text x="482" y="416" class="axis" style="font-size:7.1px;fill:#1e293b">  because Latin Lev==1 words are distinct lexical entries, NOT mutations!</text>
+  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 775 experiments.</text>
+  <text x="28" y="498" class="note">v15.124.0 (775-Exp Milestone, Exp773-775): H1 &amp; H3 z&gt;+5.4; Parent-First p=0.035 (Latin NULL); Reverse-Collapse MS408 +1.6pp vs Latin -10.6pp!</text>
+</svg>

@@ -392,6 +392,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (769, 770, "derived_from", "770-Exp Milestone length-matched Abjad & Trunc-5 Latin control refutes length confound: at matched 4.2c Lev<=1, MS 408 S3 repeat is 9.9x below Abjad Latin (0.81% vs 8.02%, LOFO 38.8% vs 100.0%)"),
     (768, 771, "refutes", "Unifying all -y endings into AnyY halves Zodiac LOMO R^2 (0.696->0.346) and leaks into @Cc rings (p=0.031), confirming V:a vs V:e is the sharp dial"),
     (770, 772, "synthesizes", "S2 (Lev==1) Top-100 parent co-occurrence audit: MS 408 S2 tokens co-occur with their exact Top-100 1-edit parent on the SAME FOLIO at 4.1x Abjad Latin (+7.20pp, z=+7.19, p=0.0050) and SAME LINE (z=+2.09, p=0.035 vs Latin NULL p=0.139)"),
+    (772, 773, "derived_from", "Cross-section & cross-scribe stratification: 5/5 sections positive led by CurA Herbal_A (z=+5.16, p=0.005) & CurB Stars (z=+5.53, p=0.005), and both Hand-1 (z=+5.44) & Hand-3 (z=+5.43) independently"),
+    (772, 774, "derived_from", "Frequency-controlled temporal causality: MS 408 Top-100 parent appears BEFORE its S2 (Lev==1) child (+4.01pp above 200x folio shuffle, z=+1.91, p=0.035; 39.7% 1-char insertions) vs Abjad Latin NULL (-0.30pp, p=0.597)"),
+    (772, 775, "synthesizes", "775-Exp Milestone zero-leakage reverse-collapse double dissociation: independently collapsing Odd & Even S2->active parent BOOSTS MS 408 blind Odd->Even cosine (+31.2%, p=0.0033) & Top-1 retrieval (2.66%->4.26%, 1.60x) while CRUSHING Abjad Latin Top-1 (32.74%->22.12%, -10.62pp)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

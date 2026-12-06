@@ -788,6 +788,9 @@ from exp769_whole_ms_nontop100_orthodist_topic_and_latin_control import run_exp7
 from exp770_770exp_milestone_length_matched_abjad_latin_and_lev1_control import run_exp770
 from exp771_zodiac_unified_final_y_vs_va_12month_compression import run_exp771
 from exp772_ms408_s2_levle2_parent_cooccurrence_lexicon_vs_mutation import run_exp772
+from exp773_s2_parent_cooccurrence_by_5sections_and_5scribes import run_exp773
+from exp774_s2_parent_child_temporal_order_and_edit_ops_anatomy import run_exp774
+from exp775_775exp_milestone_reverse_collapse_s2_to_active_parent_test import run_exp775
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -797,7 +800,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.123.0 — 772 Experiments, 243 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.124.0 — 775 Experiments, 244 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1587,6 +1590,9 @@ def main():
     r770 = run_exp770()
     r771 = run_exp771()
     r772 = run_exp772()
+    r773 = run_exp773()
+    r774 = run_exp774()
+    r775 = run_exp775()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2569,6 +2575,9 @@ def main():
             "exp770_abjad_r1_lofo": r770["summary"]["abjad_r1_lofo"],
             "exp771_m2_lomo_r2": r771["summary"]["m2_lomo_r2"],
             "exp772_ms408_fol_z": r772["summary"]["ms408_fol_z"],
+            "exp773_hand1_z": r773["summary"]["hand1_z"],
+            "exp774_ms408_pf_p": r774["summary"]["ms408_pf_p"],
+            "exp775_ms408_cos_p": r775["summary"]["ms408_cos_p"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -720,6 +720,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r770 = load("exp770_770exp_milestone_length_matched_abjad_latin_and_lev1_control.json")
     r771 = load("exp771_zodiac_unified_final_y_vs_va_12month_compression.json")
     r772 = load("exp772_ms408_s2_levle2_parent_cooccurrence_lexicon_vs_mutation.json")
+    r773 = load("exp773_s2_parent_cooccurrence_by_5sections_and_5scribes.json")
+    r774 = load("exp774_s2_parent_child_temporal_order_and_edit_ops_anatomy.json")
+    r775 = load("exp775_775exp_milestone_reverse_collapse_s2_to_active_parent_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2084,6 +2087,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp772_ms408_s2_lev1_same_folio_parent_perm", "positive_claim", float(r772["summary"]["ms408_fol_p"])),
         ("exp772_ms408_s2_lev1_same_line_parent_perm", "positive_claim", float(r772["summary"]["ms408_line_p"])),
         ("exp772_abjad_latin_same_line_parent_null", "null_control", float(r772["abjad_latin_control"]["same_line_p"])),
+        ("exp773_hand1_s2_parent_coocc_perm", "positive_claim", float(r773["by_scribe"]["Hand_1"]["same_folio_p"])),
+        ("exp773_hand3_s2_parent_coocc_perm", "positive_claim", float(r773["by_scribe"]["Hand_3"]["same_folio_p"])),
+        ("exp774_ms408_parent_first_order_perm", "positive_claim", float(r774["summary"]["ms408_pf_p"])),
+        ("exp774_latin_parent_first_order_null", "null_control", float(r774["abjad_latin_control"]["parent_first_p"])),
+        ("exp775_ms408_reverse_collapse_cos_wilcoxon", "positive_claim", float(r775["summary"]["ms408_cos_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

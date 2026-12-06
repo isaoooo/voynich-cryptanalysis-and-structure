@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 772,
-  "n_edges": 1121,
+  "n_nodes": 775,
+  "n_edges": 1124,
   "status_counts": {
     "refuted": 42,
-    "supported": 630,
+    "supported": 633,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 894,
+    "derived_from": 896,
     "refutes": 18,
-    "synthesizes": 171,
+    "synthesizes": 172,
     "narrows": 38
   },
   "theme_labels_ja": {
@@ -25975,6 +25975,92 @@
           "relation": "synthesizes"
         }
       ],
+      "children": [
+        {
+          "exp_id": "Exp773",
+          "exp_num": 773,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp774",
+          "exp_num": 774,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp775",
+          "exp_num": 775,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp773",
+      "exp_num": 773,
+      "title": "Exp773_S2_Parent_Cooccurrence_by_5Sections_and_5Scribes",
+      "headline": "Exp773 (Solid 1): Stratifying Exp772's S2 (Lev==1) Top-100 Parent Co-Occurrence Across All 5 Prose Sections & All 4 Major Scribes (H1, H2, H3, H5)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 244",
+      "script": "src/exp773_s2_parent_cooccurrence_by_5sections_and_5scribes.py",
+      "parents": [
+        {
+          "exp_id": "Exp772",
+          "exp_num": 772,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp774",
+      "exp_num": 774,
+      "title": "Exp774_S2_Parent_Child_Temporal_Order_and_Edit_Ops_Anatomy",
+      "headline": "Exp774 (Solid 2): Temporal Order (Parent-First vs Child-First) & 1-Char Edit Operation Anatomy of Same-Folio Co-Occurring (Top-100 Parent, S2 Child) Pairs",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 244",
+      "script": "src/exp774_s2_parent_child_temporal_order_and_edit_ops_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp772",
+          "exp_num": 772,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp775",
+      "exp_num": 775,
+      "title": "Exp775_775Exp_Milestone_Reverse_Collapse_S2_to_Active_Parent_Test",
+      "headline": "Exp775 (Core Bet — 775-Experiment Milestone): Zero-Leakage Reverse-Collapse Test (S2 Lev==1 -> Active Same-Half Top-100 Parent) on MS 408 vs Abjad Latin",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 244",
+      "script": "src/exp775_775exp_milestone_reverse_collapse_s2_to_active_parent_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp772",
+          "exp_num": 772,
+          "relation": "synthesizes"
+        }
+      ],
       "children": []
     }
   ],
@@ -36066,6 +36152,33 @@
       "target_num": 772,
       "relation": "synthesizes",
       "note": "S2 (Lev==1) Top-100 parent co-occurrence audit: MS 408 S2 tokens co-occur with their exact Top-100 1-edit parent on the SAME FOLIO at 4.1x Abjad Latin (+7.20pp, z=+7.19, p=0.0050) and SAME LINE (z=+2.09, p=0.035 vs Latin NULL p=0.139)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp772",
+      "target": "Exp773",
+      "source_num": 772,
+      "target_num": 773,
+      "relation": "derived_from",
+      "note": "Cross-section & cross-scribe stratification: 5/5 sections positive led by CurA Herbal_A (z=+5.16, p=0.005) & CurB Stars (z=+5.53, p=0.005), and both Hand-1 (z=+5.44) & Hand-3 (z=+5.43) independently",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp772",
+      "target": "Exp774",
+      "source_num": 772,
+      "target_num": 774,
+      "relation": "derived_from",
+      "note": "Frequency-controlled temporal causality: MS 408 Top-100 parent appears BEFORE its S2 (Lev==1) child (+4.01pp above 200x folio shuffle, z=+1.91, p=0.035; 39.7% 1-char insertions) vs Abjad Latin NULL (-0.30pp, p=0.597)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp772",
+      "target": "Exp775",
+      "source_num": 772,
+      "target_num": 775,
+      "relation": "synthesizes",
+      "note": "775-Exp Milestone zero-leakage reverse-collapse double dissociation: independently collapsing Odd & Even S2->active parent BOOSTS MS 408 blind Odd->Even cosine (+31.2%, p=0.0033) & Top-1 retrieval (2.66%->4.26%, 1.60x) while CRUSHING Abjad Latin Top-1 (32.74%->22.12%, -10.62pp)",
       "evidence_source": "curated"
     }
   ]

@@ -1,0 +1,143 @@
+{
+  "experiment": "Exp773_S2_Parent_Cooccurrence_by_5Sections_and_5Scribes",
+  "by_section": {
+    "Herbal_A": {
+      "n_folios": 95,
+      "n_s2_lev1_tokens": 511,
+      "same_folio_obs_pct": 18.0,
+      "same_folio_null_pct": 10.91,
+      "same_folio_excess_pp": 7.09,
+      "same_folio_z": 5.16,
+      "same_folio_p": 0.004975124378109453,
+      "same_line_obs_pct": 1.37,
+      "same_line_null_pct": 1.45,
+      "same_line_excess_pp": -0.08,
+      "same_line_z": -0.16,
+      "same_line_p": 0.6169154228855721
+    },
+    "Herbal_B": {
+      "n_folios": 33,
+      "n_s2_lev1_tokens": 185,
+      "same_folio_obs_pct": 15.68,
+      "same_folio_null_pct": 12.46,
+      "same_folio_excess_pp": 3.21,
+      "same_folio_z": 1.29,
+      "same_folio_p": 0.14427860696517414,
+      "same_line_obs_pct": 2.16,
+      "same_line_null_pct": 1.52,
+      "same_line_excess_pp": 0.65,
+      "same_line_z": 0.76,
+      "same_line_p": 0.3283582089552239
+    },
+    "Balneo": {
+      "n_folios": 19,
+      "n_s2_lev1_tokens": 200,
+      "same_folio_obs_pct": 27.5,
+      "same_folio_null_pct": 25.91,
+      "same_folio_excess_pp": 1.59,
+      "same_folio_z": 0.5,
+      "same_folio_p": 0.3333333333333333,
+      "same_line_obs_pct": 2.5,
+      "same_line_null_pct": 0.93,
+      "same_line_excess_pp": 1.57,
+      "same_line_z": 2.42,
+      "same_line_p": 0.03482587064676617
+    },
+    "Pharma": {
+      "n_folios": 16,
+      "n_s2_lev1_tokens": 101,
+      "same_folio_obs_pct": 23.76,
+      "same_folio_null_pct": 19.73,
+      "same_folio_excess_pp": 4.03,
+      "same_folio_z": 1.17,
+      "same_folio_p": 0.14925373134328357,
+      "same_line_obs_pct": 5.94,
+      "same_line_null_pct": 2.38,
+      "same_line_excess_pp": 3.56,
+      "same_line_z": 2.49,
+      "same_line_p": 0.04477611940298507
+    },
+    "Stars": {
+      "n_folios": 25,
+      "n_s2_lev1_tokens": 826,
+      "same_folio_obs_pct": 48.67,
+      "same_folio_null_pct": 38.54,
+      "same_folio_excess_pp": 10.13,
+      "same_folio_z": 5.53,
+      "same_folio_p": 0.004975124378109453,
+      "same_line_obs_pct": 3.03,
+      "same_line_null_pct": 1.92,
+      "same_line_excess_pp": 1.11,
+      "same_line_z": 2.19,
+      "same_line_p": 0.029850746268656716
+    }
+  },
+  "by_scribe": {
+    "Hand_1": {
+      "n_folios": 111,
+      "n_s2_lev1_tokens": 649,
+      "same_folio_obs_pct": 20.49,
+      "same_folio_null_pct": 13.3,
+      "same_folio_excess_pp": 7.19,
+      "same_folio_z": 5.44,
+      "same_folio_p": 0.004975124378109453,
+      "same_line_obs_pct": 2.62,
+      "same_line_null_pct": 1.74,
+      "same_line_excess_pp": 0.88,
+      "same_line_z": 1.89,
+      "same_line_p": 0.03980099502487562
+    },
+    "Hand_2": {
+      "n_folios": 39,
+      "n_s2_lev1_tokens": 351,
+      "same_folio_obs_pct": 25.07,
+      "same_folio_null_pct": 22.67,
+      "same_folio_excess_pp": 2.4,
+      "same_folio_z": 1.09,
+      "same_folio_p": 0.16417910447761194,
+      "same_line_obs_pct": 2.28,
+      "same_line_null_pct": 1.33,
+      "same_line_excess_pp": 0.95,
+      "same_line_z": 1.7,
+      "same_line_p": 0.0945273631840796
+    },
+    "Hand_3": {
+      "n_folios": 31,
+      "n_s2_lev1_tokens": 822,
+      "same_folio_obs_pct": 47.69,
+      "same_folio_null_pct": 37.39,
+      "same_folio_excess_pp": 10.3,
+      "same_folio_z": 5.43,
+      "same_folio_p": 0.004975124378109453,
+      "same_line_obs_pct": 2.92,
+      "same_line_null_pct": 1.96,
+      "same_line_excess_pp": 0.96,
+      "same_line_z": 2.12,
+      "same_line_p": 0.03980099502487562
+    },
+    "Hand_5": {
+      "n_folios": 6,
+      "n_s2_lev1_tokens": 25,
+      "same_folio_obs_pct": 20.0,
+      "same_folio_null_pct": 24.02,
+      "same_folio_excess_pp": -4.02,
+      "same_folio_z": -0.39,
+      "same_folio_p": 0.7014925373134329,
+      "same_line_obs_pct": 0.0,
+      "same_line_null_pct": 1.94,
+      "same_line_excess_pp": -1.94,
+      "same_line_z": -0.76,
+      "same_line_p": 1.0
+    }
+  },
+  "summary": {
+    "n_sections_sig_of_5": 2,
+    "n_scribes_sig_of_4": 2,
+    "herbalA_z": 5.16,
+    "stars_z": 5.53,
+    "balneo_z": 0.5,
+    "hand1_z": 5.44,
+    "hand2_z": 1.09,
+    "hand3_z": 5.43
+  }
+}

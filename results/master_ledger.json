@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 772,
+  "n_experiments_indexed": 775,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_S2_Parent_Cooccurrence_Stratified_by_5Sections_and_5Scribes",
-      "title_ja": "疑問1：【堅実1・`Exp772` の `S2 (Lev==1)` 同一葉親語幹共起（`+7.20pp, z=+7.19`、ラテン語の `4.1倍`）は、全5章・全5書記に普遍的か、それとも特定の方言・書記に偏るか？・W1/W2】5章別・5書記別に `S2` 親語幹共起の超過量と `z` 値を分解し、写本共通の生成機構か個別書記の癖かを特定する。（W1/W2）",
-      "why_new_ja": "局所変異生成が写本全体の共通ルールか特定書記（例：書記1や書記2）固有の現象かを直接切り分けられる。"
+      "id": "Q1_S2_Mutation_Character_Alphabet_Hand1_vs_Hand3",
+      "title_ja": "疑問1：【堅実1・`Exp774` で判明した親→子1文字変異（挿入 `39.7%`・置換 `55.8%`）はどの文字（`e/o/c/h/k/t/l/r` 等）の挿入・置換に偏っており、書記1（Currier A）と書記3（Currier B）で同じ変異規則を共有するか？・W2/W4】同一葉で共起する親→子ペアの具体的な文字編集テーブルを抽出し、書記1 vs 書記3 の一致度を測る。（W2/W4）",
+      "why_new_ja": "局所変異生成の具体的な文字操作ルール（挿入・置換の頻度表）と書記間の共通性を特定できる。"
     },
     {
-      "id": "Q2_S2_Parent_Child_Temporal_Order_and_Edit_Operation_Anatomy",
-      "title_ja": "疑問2：【堅実2・同一葉で共起する `Top-100 親語幹` と `S2 (Lev==1) 子語幹` には「親が先に出て子が後に出る」時間的方向性（前→後）や、特定の1文字変異操作（置換 vs 挿入 vs 削除・どの文字ペア）の偏りがあるか？・W2/W4】ページ上の初出順（親先 vs 子先）と1文字編集操作の内訳をラテン語対照と比較する。（W2/W4）",
-      "why_new_ja": "書記がページを書き進めながら親語幹を1文字変異させているのか、静的な共通語彙テンプレートから引いているのかを直接判定できる。"
+      "id": "Q2_Reverse_Collapse_Radius_Lev1_vs_Lev2_Saturation_Test",
+      "title_ja": "疑問2：【堅実2・`Exp775` のゼロリーク逆還元（`Lev==1` で MS 408 Top-1 `1.60倍` 上昇 vs ラテン語 `-10.6pp` 崩壊）を `Lev<=2`（内容語幹の `54.9%`）まで広げると MS 408 の再現性はさらに伸びるか、それとも `Lev==1` が真の変異半径か？・W1/W2】`Lev==1` と `Lev<=2` の2水準でゼロリーク Odd→Even 検索と LOFO を直接比較する。（W1/W2）",
+      "why_new_ja": "局所変異の有効半径が1文字操作に限定されるか2文字操作まで及ぶかを確定できる。"
     },
     {
-      "id": "Q3_Reverse_Collapse_S2_to_Active_SameFolio_Parent_Topic_Test",
-      "title_ja": "疑問3：【本丸・`S2 (Lev==1)` 語幹を「同一葉に実在する最近傍 Top-100 親語幹」へ逆還元（修復）したとき、MS 408 の章分類精度・A↔B共通語彙・トピック再現性は向上するか、それともラテン語のように別単語を潰して劣化するのか？・W1/W2/W4】同一葉親語幹への逆還元前後で5章LOFO・Odd→Even共起・A↔B重なりを計測し、アブジャドラテン語対照と直接比較する。（W1/W2/W4）",
-      "why_new_ja": "もし逆還元で MS 408 の構造が浄化・向上しラテン語が劣化するなら、`S2` 語幹が独立語彙（層4）ではなく親語幹の局所変種（層3）である決定的裏付けになる。"
+      "id": "Q3_DeMutated_Core_Lexicon_Order_Bits_and_CrossSection_Bridge_Test",
+      "title_ja": "疑問3：【本丸・`Exp775` の逆還元で局所変異ノイズを取り除いた「脱変異（De-Mutated）MS 408」では、隠れていた行内語幹語順（`Exp707`）や薬学 `@Lf` ↔ 薬草A・Q20 の具体的結合（`Exp724`）が浮かび上がるのか、それとも依然としてコンパクトな約100語幹の半手続き体系のままか？・W1/W2/W4】脱変異前後の MS 408 で行内語幹語順ビット・実質語彙サイズ（Chao1）・3章接続リフトを一斉再計測する。（W1/W2/W4）",
+      "why_new_ja": "層3の変異ノイズを剥がしたあとに層4の自然言語的な語順・語彙結合が現れるか否かを正面から判定できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -22067,6 +22067,88 @@
           "role": "null_control",
           "raw_p": 0.13930348258706468,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 773,
+      "exp_id": "Exp773",
+      "script": "src/exp773_s2_parent_cooccurrence_by_5sections_and_5scribes.py",
+      "result_json": "results/exp773_s2_parent_cooccurrence_by_5sections_and_5scribes.json",
+      "figure": "Fig. 244",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp773_S2_Parent_Cooccurrence_by_5Sections_and_5Scribes",
+      "headline": "Exp773 (Solid 1): Stratifying Exp772's S2 (Lev==1) Top-100 Parent Co-Occurrence Across All 5 Prose Sections & All 4 Major Scribes (H1, H2, H3, H5)",
+      "fdr_tests": [
+        {
+          "test_id": "exp773_hand1_s2_parent_coocc_perm",
+          "role": "positive_claim",
+          "raw_p": 0.004975124378109453,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp773_hand3_s2_parent_coocc_perm",
+          "role": "positive_claim",
+          "raw_p": 0.004975124378109453,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 774,
+      "exp_id": "Exp774",
+      "script": "src/exp774_s2_parent_child_temporal_order_and_edit_ops_anatomy.py",
+      "result_json": "results/exp774_s2_parent_child_temporal_order_and_edit_ops_anatomy.json",
+      "figure": "Fig. 244",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp774_S2_Parent_Child_Temporal_Order_and_Edit_Ops_Anatomy",
+      "headline": "Exp774 (Solid 2): Temporal Order (Parent-First vs Child-First) & 1-Char Edit Operation Anatomy of Same-Folio Co-Occurring (Top-100 Parent, S2 Child) Pairs",
+      "fdr_tests": [
+        {
+          "test_id": "exp774_ms408_parent_first_order_perm",
+          "role": "positive_claim",
+          "raw_p": 0.03482587064676617,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp774_latin_parent_first_order_null",
+          "role": "null_control",
+          "raw_p": 0.5970149253731343,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 775,
+      "exp_id": "Exp775",
+      "script": "src/exp775_775exp_milestone_reverse_collapse_s2_to_active_parent_test.py",
+      "result_json": "results/exp775_775exp_milestone_reverse_collapse_s2_to_active_parent_test.json",
+      "figure": "Fig. 244",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp775_775Exp_Milestone_Reverse_Collapse_S2_to_Active_Parent_Test",
+      "headline": "Exp775 (Core Bet — 775-Experiment Milestone): Zero-Leakage Reverse-Collapse Test (S2 Lev==1 -> Active Same-Half Top-100 Parent) on MS 408 vs Abjad Latin",
+      "fdr_tests": [
+        {
+          "test_id": "exp775_ms408_reverse_collapse_cos_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.003314269102988364,
+          "survives_fdr_005": true
         }
       ]
     }
