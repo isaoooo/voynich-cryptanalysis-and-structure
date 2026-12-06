@@ -665,6 +665,9 @@ def sync_paper_numbers() -> Path:
     r785 = load("exp785_785exp_milestone_closed_mutational_branching_factor_v2441.json")
     r786 = load("exp786_balneo_hand2_low_alpha_saturation_vs_true_difference.json")
     r787 = load("exp787_closed_repertoire_hoax9_vs_ms408_10wall_irreducible_core.json")
+    r788 = load("exp788_anatomy_of_ms408_69pct_stem_hapax_tail.json")
+    r789 = load("exp789_length_controlled_currierB_vs_currierA_mutation_engine.json")
+    r790 = load("exp790_790exp_milestone_hoax10_pitman_yor_vs_ms408_10walls.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1497,6 +1500,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenEightFiveChildPar}}{{{r785['ms408']['mean_children_per_parent']:.2f}}}",
         f"\\newcommand{{\\ExpSevenEightSixBalCos}}{{{r786['by_section']['Balneo']['r2_cos_gain_pct']:+.1f}\\%}}",
         f"\\newcommand{{\\ExpSevenEightSevenHoaxNine}}{{{r787['hoax9_pass_of_10']}}}",
+        f"\\newcommand{{\\ExpSevenEightEightHapZ}}{{{r788['ms408']['same_folio_lev1_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSevenEightNineCurBPf}}{{{r789['short_scale_80tok']['stars_balneo_chunked']['w3_parent_first_delta_pp']:+.2f}}}",
+        f"\\newcommand{{\\ExpSevenNineZeroHoaxTen}}{{{r790['hoax10_pass_of_10']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

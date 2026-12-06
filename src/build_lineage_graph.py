@@ -407,6 +407,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (784, 785, "derived_from", "785-Exp Milestone mutational branching factor: MS 408 spawns 11.11 Lev==1 children/parent (Top-3=61.2%) vs unconstrained Hoax8 19.11 (MW p=1.09e-8), yet retains 27.2% Odd->Even hapax novelty"),
     (782, 786, "narrows", "Resolves Balneo low implied alpha (0.049) as parent-pool saturation (Null 25.9%, PJacc 0.127): on saturation-immune within-folio metrics Balneo ranks #2 behind Stars (LineZ=+2.42, r0->r2 Cos +16.9%, PF +5.17pp)"),
     (785, 787, "synthesizes", "Closed-repertoire Hoax9 vs MS 408 on 10 Layer 1-4 walls (MS 408 10/10 vs Hoax9 5/10): Hoax9 closes W2/W3/W5/W7/W8 and caps V=1886, yet fixed-pool cycling crashes Hapax% (0.5% vs 69.9%) while W9/W10 stay 0/2 unbroken"),
+    (785, 788, "derived_from", "MS 408 1,706 stem hapaxes (69.9% of V) sit +4.21pp (z=+6.00, p=0.0050) at Lev==1 from a same-folio active stem, anchoring 2.0x more to Top-100 cores (58.4%) than Abjad Latin (29.6%)"),
+    (786, 789, "derived_from", "Folio-length-controlled Currier A vs B comparison: W4 r0->r2 cosine gain is a folio-length effect (+17.8% in 4-folio Herbal_A), whereas W3 Parent-First order is genuinely Currier-B-specific (+5.78pp even in 83-tok chunks vs Herbal_A -1.54pp/-1.09pp)"),
+    (787, 790, "synthesizes", "790-Exp Milestone Pitman-Yor Hoax10 hits 6/10 closing W6 (V=2827, Hap=75.8% matching MS 408 2441/69.9%), while W1 exposes Lev==1-only recurrence in MS 408 and physical W9/W10 remain 0/2 unbroken"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

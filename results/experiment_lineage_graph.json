@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 787,
-  "n_edges": 1147,
+  "n_nodes": 790,
+  "n_edges": 1152,
   "status_counts": {
     "refuted": 42,
-    "supported": 645,
+    "supported": 648,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 914,
+    "derived_from": 918,
     "refutes": 18,
-    "synthesizes": 176,
+    "synthesizes": 177,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -26426,6 +26426,11 @@
           "exp_id": "Exp787",
           "exp_num": 787,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp790",
+          "exp_num": 790,
+          "relation": "derived_from"
         }
       ]
     },
@@ -26455,6 +26460,11 @@
           "exp_id": "Exp787",
           "exp_num": 787,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp788",
+          "exp_num": 788,
+          "relation": "derived_from"
         }
       ]
     },
@@ -26484,7 +26494,13 @@
           "relation": "narrows"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp789",
+          "exp_num": 789,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp787",
@@ -26514,6 +26530,96 @@
         {
           "exp_id": "Exp785",
           "exp_num": 785,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp788",
+          "exp_num": 788,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp790",
+          "exp_num": 790,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp788",
+      "exp_num": 788,
+      "title": "Exp788_Anatomy_of_MS408_69pct_Stem_Hapax_Tail",
+      "headline": "Exp788 (Solid 1): Anatomy of MS 408's 69.9% Stem Hapax Tail — Are Manuscript-Wide Hapaxes One-Off Local Mutations of Active Same-Folio Stems?",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 249",
+      "script": "src/exp788_anatomy_of_ms408_69pct_stem_hapax_tail.py",
+      "parents": [
+        {
+          "exp_id": "Exp785",
+          "exp_num": 785,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp787",
+          "exp_num": 787,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp789",
+      "exp_num": 789,
+      "title": "Exp789_Length_Controlled_CurrierB_vs_CurrierA_Mutation_Engine",
+      "headline": "Exp789 (Solid 2): Folio-Length-Controlled Currier B (Stars/Balneo) vs Currier A (Herbal_A) Mutation Engine Comparison",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 249",
+      "script": "src/exp789_length_controlled_currierB_vs_currierA_mutation_engine.py",
+      "parents": [
+        {
+          "exp_id": "Exp786",
+          "exp_num": 786,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp790",
+      "exp_num": 790,
+      "title": "Exp790_790Exp_Milestone_Hoax10_PitmanYor_vs_MS408_10Walls",
+      "headline": "Exp790 (Core Bet — 790-Experiment Milestone): Pitman-Yor Heavy-Tail Generator (Hoax10) vs MS 408 on All 10 Layer 1-4 Walls — Isolating the 2 Physical Walls",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 249",
+      "script": "src/exp790_790exp_milestone_hoax10_pitman_yor_vs_ms408_10walls.py",
+      "parents": [
+        {
+          "exp_id": "Exp784",
+          "exp_num": 784,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp787",
+          "exp_num": 787,
           "relation": "synthesizes"
         }
       ],
@@ -36836,12 +36942,57 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp784",
+      "target": "Exp790",
+      "source_num": 784,
+      "target_num": 790,
+      "relation": "derived_from",
+      "note": "Cited in Exp790 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp785",
       "target": "Exp787",
       "source_num": 785,
       "target_num": 787,
       "relation": "synthesizes",
       "note": "Closed-repertoire Hoax9 vs MS 408 on 10 Layer 1-4 walls (MS 408 10/10 vs Hoax9 5/10): Hoax9 closes W2/W3/W5/W7/W8 and caps V=1886, yet fixed-pool cycling crashes Hapax% (0.5% vs 69.9%) while W9/W10 stay 0/2 unbroken",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp785",
+      "target": "Exp788",
+      "source_num": 785,
+      "target_num": 788,
+      "relation": "derived_from",
+      "note": "MS 408 1,706 stem hapaxes (69.9% of V) sit +4.21pp (z=+6.00, p=0.0050) at Lev==1 from a same-folio active stem, anchoring 2.0x more to Top-100 cores (58.4%) than Abjad Latin (29.6%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp786",
+      "target": "Exp789",
+      "source_num": 786,
+      "target_num": 789,
+      "relation": "derived_from",
+      "note": "Folio-length-controlled Currier A vs B comparison: W4 r0->r2 cosine gain is a folio-length effect (+17.8% in 4-folio Herbal_A), whereas W3 Parent-First order is genuinely Currier-B-specific (+5.78pp even in 83-tok chunks vs Herbal_A -1.54pp/-1.09pp)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp787",
+      "target": "Exp788",
+      "source_num": 787,
+      "target_num": 788,
+      "relation": "derived_from",
+      "note": "Cited in Exp788 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp787",
+      "target": "Exp790",
+      "source_num": 787,
+      "target_num": 790,
+      "relation": "synthesizes",
+      "note": "790-Exp Milestone Pitman-Yor Hoax10 hits 6/10 closing W6 (V=2827, Hap=75.8% matching MS 408 2441/69.9%), while W1 exposes Lev==1-only recurrence in MS 408 and physical W9/W10 remain 0/2 unbroken",
       "evidence_source": "curated"
     }
   ]

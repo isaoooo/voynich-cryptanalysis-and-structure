@@ -1,0 +1,35 @@
+{
+  "experiment": "Exp788_Anatomy_of_MS408_69pct_Stem_Hapax_Tail",
+  "ms408": {
+    "n_hapaxes": 1706,
+    "hapax_pct_of_V": 69.9,
+    "tier_pct": {
+      "S2_L1": 25.8,
+      "S2_L2": 43.3,
+      "S3": 30.8
+    },
+    "same_folio_lev1_obs_pct": 18.46,
+    "same_folio_lev1_null_pct": 14.26,
+    "same_folio_lev1_excess_pp": 4.21,
+    "same_folio_lev1_z": 6.0,
+    "same_folio_lev1_p": 0.005,
+    "hit_neighbor_top100_pct": 58.4,
+    "hit_neighbor_rec_s2_only_pct": 41.6
+  },
+  "abjad_latin": {
+    "n_hapaxes": 2531,
+    "hapax_pct_of_V": 53.1,
+    "tier_pct": {
+      "S2_L1": 17.1,
+      "S2_L2": 43.1,
+      "S3": 39.7
+    },
+    "same_folio_lev1_obs_pct": 22.13,
+    "same_folio_lev1_null_pct": 17.89,
+    "same_folio_lev1_excess_pp": 4.24,
+    "same_folio_lev1_z": 7.4,
+    "same_folio_lev1_p": 0.005,
+    "hit_neighbor_top100_pct": 29.6,
+    "hit_neighbor_rec_s2_only_pct": 70.4
+  }
+}

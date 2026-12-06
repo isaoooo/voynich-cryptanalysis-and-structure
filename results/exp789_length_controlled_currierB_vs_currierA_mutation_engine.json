@@ -1,0 +1,51 @@
+{
+  "experiment": "Exp789_Length_Controlled_CurrierB_vs_CurrierA_Mutation_Engine",
+  "short_scale_80tok": {
+    "herbal_A_raw": {
+      "n_blocks": 95,
+      "mean_tokens": 83.9,
+      "w2_coocc_delta_pp": 8.0,
+      "w2_coocc_z": 5.34,
+      "w3_parent_first_n": 135,
+      "w3_parent_first_delta_pp": -1.54,
+      "w4_r0_cos": 0.0189,
+      "w4_r2_cos": 0.0174,
+      "w4_r2_cos_gain_pct": -7.9
+    },
+    "stars_balneo_chunked": {
+      "n_blocks": 206,
+      "mean_tokens": 82.7,
+      "w2_coocc_delta_pp": 6.03,
+      "w2_coocc_z": 6.79,
+      "w3_parent_first_n": 164,
+      "w3_parent_first_delta_pp": 5.78,
+      "w4_r0_cos": 0.0282,
+      "w4_r2_cos": 0.0266,
+      "w4_r2_cos_gain_pct": -5.7
+    }
+  },
+  "long_scale_320tok": {
+    "herbal_A_4fol_pooled": {
+      "n_blocks": 23,
+      "mean_tokens": 336.6,
+      "w2_coocc_delta_pp": 3.1,
+      "w2_coocc_z": 1.4,
+      "w3_parent_first_n": 258,
+      "w3_parent_first_delta_pp": -1.09,
+      "w4_r0_cos": 0.0832,
+      "w4_r2_cos": 0.098,
+      "w4_r2_cos_gain_pct": 17.8
+    },
+    "stars_balneo_raw": {
+      "n_blocks": 44,
+      "mean_tokens": 405.1,
+      "w2_coocc_delta_pp": 13.99,
+      "w2_coocc_z": 7.42,
+      "w3_parent_first_n": 455,
+      "w3_parent_first_delta_pp": 6.81,
+      "w4_r0_cos": 0.1055,
+      "w4_r2_cos": 0.1294,
+      "w4_r2_cos_gain_pct": 22.7
+    }
+  }
+}

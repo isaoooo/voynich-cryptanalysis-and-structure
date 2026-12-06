@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 249 (790-Experiment Milestone): Stem Hapax Tail Anatomy (Exp788), Length-Controlled Currier A vs B Engine (Exp789) &amp; Pitman-Yor Hoax10 10-Wall Test (Exp790)">
+  <title>Figure 249 (790-Experiment Milestone): Stem Hapax Tail Anatomy (Exp788), Length-Controlled Currier A vs B Engine (Exp789) &amp; Pitman-Yor Hoax10 10-Wall Test (Exp790)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 249 (790-Experiment Milestone) — Hapax Tail (Exp788), Length-Ctrl A vs B (Exp789) &amp; Hoax10 10-Wall (Exp790)</text>
+  <text x="28" y="53" class="note">MS408 hapaxes anchor 2.0x more to Top-100 (58.4% vs Latin 29.6%); CurB stays Parent-First (+5.8pp) at 83t vs CurA (-1.5pp); Hoax10 hits 6/10.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp788: 69.9% Stem Hapax Tail — MS 408 vs Abjad Latin</text>
+  <text x="150.0" y="120" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">MS408 Hapax%</text>
+  <rect x="158.0" y="111" width="83.9" height="10" rx="2" fill="#059669"/>
+  <text x="246.9" y="120" class="val" style="font-size:6.3px">69.9% (n=1706) | L1/L2/S3=25.8/43.3/30.8%</text>
+  <text x="150.0" y="150" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Latin Hapax%</text>
+  <rect x="158.0" y="141" width="63.7" height="10" rx="2" fill="#94a3b8"/>
+  <text x="226.7" y="150" class="val" style="font-size:6.3px">53.1% (n=2531) | L1/L2/S3=17.1/43.1/39.7%</text>
+  <text x="150.0" y="180" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">MS408 Top100 Nbr</text>
+  <rect x="158.0" y="171" width="70.1" height="10" rx="2" fill="#7c3aed"/>
+  <text x="233.1" y="180" class="val" style="font-size:6.3px">58.4% Top-100 (SameFol +4.21pp, z=+6.0)</text>
+  <text x="150.0" y="210" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Latin Top100 Nbr</text>
+  <rect x="158.0" y="201" width="35.5" height="10" rx="2" fill="#0284c7"/>
+  <text x="198.5" y="210" class="val" style="font-size:6.3px">29.6% Top-100 (70.4% non-Top100 topic words)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#7c3aed">MS 408 hapaxes anchor 2.0x more to Top-100 cores (58.4%) than Latin (29.6%).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp789: Length-Controlled Currier A vs B (80t vs 320t)</text>
+  <text x="152.0" y="328" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">CurA Raw (~84t)</text>
+  <rect x="160.0" y="319" width="11.3" height="10" rx="2" fill="#94a3b8"/>
+  <text x="176.3" y="328" class="val" style="font-size:6.2px">W2=+8.0pp | PF=-1.5pp | Cos=-7.9%</text>
+  <text x="152.0" y="358" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">CurB Chunk (~83t)</text>
+  <rect x="160.0" y="349" width="67.8" height="10" rx="2" fill="#059669"/>
+  <text x="232.8" y="358" class="val" style="font-size:6.2px">W2=+6.0pp | PF=+5.8pp! | Cos=-5.7%</text>
+  <text x="152.0" y="388" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">CurA 4Fol (~337t)</text>
+  <rect x="160.0" y="379" width="14.8" height="10" rx="2" fill="#0284c7"/>
+  <text x="179.8" y="388" class="val" style="font-size:6.2px">W2=+3.1pp | PF=-1.1pp | Cos=+17.8%!</text>
+  <text x="152.0" y="418" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">CurB Raw (~405t)</text>
+  <rect x="160.0" y="409" width="75.8" height="10" rx="2" fill="#059669"/>
+  <text x="240.8" y="418" class="val" style="font-size:6.2px">W2=+14.0pp | PF=+6.8pp! | Cos=+22.7%!</text>
+  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#059669">Cos gain = length effect (+17.8% in 4Fol CurA); Parent-First = genuine CurB law!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp790 (790-Exp): Hoax10 (MS408 10/10 vs Hoax10 6/10)</text>
+  <text x="594.0" y="122" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W6 Vocab+Hapax</text>
+  <rect x="602.0" y="113" width="84.0" height="10" rx="2" fill="#059669"/>
+  <text x="691.0" y="122" class="val" style="font-size:6.2px">H10 V=2827 (Hap 75.8%) vs MS 2441 (69.9%) PASS!</text>
+  <text x="594.0" y="158" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W2/W3/W5/W7/W8</text>
+  <rect x="602.0" y="149" width="84.0" height="10" rx="2" fill="#059669"/>
+  <text x="691.0" y="158" class="val" style="font-size:6.2px">H10 W2=+9.6pp, W3=+8.3pp, Ret=0% (ALL PASS)</text>
+  <text x="594.0" y="194" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W1 S3 Repeat</text>
+  <rect x="602.0" y="185" width="74.0" height="10" rx="2" fill="#d97706"/>
+  <text x="681.0" y="194" class="val" style="font-size:6.2px">H10 7.48% (L2 recurring!) vs MS 0.81% (FAIL)</text>
+  <text x="594.0" y="230" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W9 Herbal R/V</text>
+  <rect x="602.0" y="221" width="88.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="695.0" y="230" class="val" style="font-size:6.2px">MS p=0.0027 (PASS) | H10 p=0.423 (NULL FAIL!)</text>
+  <text x="594.0" y="266" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">W10 Zodiac</text>
+  <rect x="602.0" y="257" width="88.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="695.0" y="266" class="val" style="font-size:6.2px">MS r=+0.837 (PASS) | H10 r=+0.130 (NULL FAIL!)</text>
+  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="334" class="subtitle" style="font-size:8.6px">790-Exp Milestone Synthesis (Hoax8 3 -&gt; Hoax9 5 -&gt; Hoax10 6/10):</text>
+  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#059669">• Pitman-Yor Hoax10 closes W6 (V=2,827, Hap=75.8% matching</text>
+  <text x="482" y="378" class="axis" style="font-size:7.1px;fill:#1e293b">  MS408 V=2,441, 69.9%), hitting 6/8 text walls.</text>
+  <text x="482" y="400" class="val" style="font-size:7.1px;fill:#d97706">• W1 reveals a sharp rule: in MS408 ONLY Lev==1 recurs, while</text>
+  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">  Lev&gt;=2 rarely repeats (0.81%); W9/W10 physical locks stay 0/2.</text>
+  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 790 experiments.</text>
+  <text x="28" y="498" class="note">v15.129.0 (790-Exp Milestone, Exp788-790): Hapax Top-100 anchor 2.0x Latin; CurB-specific Parent-First; Hoax10 closes W6 (6/10).</text>
+</svg>

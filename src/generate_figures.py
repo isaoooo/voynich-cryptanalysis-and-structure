@@ -22384,6 +22384,86 @@ def build_fig248_exp785_787(r785: dict, r786: dict, r787: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig249_exp788_790(r788: dict, r789: dict, r790: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 249 (790-Experiment Milestone): Stem Hapax Tail Anatomy (Exp788), Length-Controlled Currier A vs B Engine (Exp789) & Pitman-Yor Hoax10 10-Wall Test (Exp790)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 249 (790-Experiment Milestone) — Hapax Tail (Exp788), Length-Ctrl A vs B (Exp789) &amp; Hoax10 10-Wall (Exp790)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS408 hapaxes anchor 2.0x more to Top-100 (58.4% vs Latin 29.6%); CurB stays Parent-First (+5.8pp) at 83t vs CurA (-1.5pp); Hoax10 hits 6/10.</text>')
+
+    # Panel A (Top-Left): Exp788 Hapax Tail Anatomy MS 408 vs Abjad Latin
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp788: 69.9% Stem Hapax Tail — MS 408 vs Abjad Latin</text>')
+    ax0 = 158.0
+    m88, l88 = r788["ms408"], r788["abjad_latin"]
+    a_rows = [
+        ("MS408 Hapax%", m88["hapax_pct_of_V"], f"{m88['hapax_pct_of_V']:.1f}% (n={m88['n_hapaxes']}) | L1/L2/S3={m88['tier_pct']['S2_L1']}/{m88['tier_pct']['S2_L2']}/{m88['tier_pct']['S3']}%", "#059669"),
+        ("Latin Hapax%", l88["hapax_pct_of_V"], f"{l88['hapax_pct_of_V']:.1f}% (n={l88['n_hapaxes']}) | L1/L2/S3={l88['tier_pct']['S2_L1']}/{l88['tier_pct']['S2_L2']}/{l88['tier_pct']['S3']}%", "#94a3b8"),
+        ("MS408 Top100 Nbr", m88["hit_neighbor_top100_pct"], f"{m88['hit_neighbor_top100_pct']:.1f}% Top-100 (SameFol +{m88['same_folio_lev1_excess_pp']:.2f}pp, z={m88['same_folio_lev1_z']:+.1f})", "#7c3aed"),
+        ("Latin Top100 Nbr", l88["hit_neighbor_top100_pct"], f"{l88['hit_neighbor_top100_pct']:.1f}% Top-100 (70.4% non-Top100 topic words)", "#0284c7"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 30
+        bw = min(max((rv / 75.0) * 90.0, 12.0), 90.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#7c3aed">MS 408 hapaxes anchor 2.0x more to Top-100 cores (58.4%) than Latin (29.6%).</text>')
+
+    # Panel B (Bottom-Left): Exp789 Length-Controlled Currier A vs Currier B
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp789: Length-Controlled Currier A vs B (80t vs 320t)</text>')
+    bx0 = 160.0
+    s_ha = r789["short_scale_80tok"]["herbal_A_raw"]
+    s_sb = r789["short_scale_80tok"]["stars_balneo_chunked"]
+    l_ha = r789["long_scale_320tok"]["herbal_A_4fol_pooled"]
+    l_sb = r789["long_scale_320tok"]["stars_balneo_raw"]
+    b_rows = [
+        ("CurA Raw (~84t)", s_ha["w3_parent_first_delta_pp"] + 3.0, f"W2={s_ha['w2_coocc_delta_pp']:+.1f}pp | PF={s_ha['w3_parent_first_delta_pp']:+.1f}pp | Cos={s_ha['w4_r2_cos_gain_pct']:+.1f}%", "#94a3b8"),
+        ("CurB Chunk (~83t)", s_sb["w3_parent_first_delta_pp"] + 3.0, f"W2={s_sb['w2_coocc_delta_pp']:+.1f}pp | PF={s_sb['w3_parent_first_delta_pp']:+.1f}pp! | Cos={s_sb['w4_r2_cos_gain_pct']:+.1f}%", "#059669"),
+        ("CurA 4Fol (~337t)", l_ha["w3_parent_first_delta_pp"] + 3.0, f"W2={l_ha['w2_coocc_delta_pp']:+.1f}pp | PF={l_ha['w3_parent_first_delta_pp']:+.1f}pp | Cos={l_ha['w4_r2_cos_gain_pct']:+.1f}%!", "#0284c7"),
+        ("CurB Raw (~405t)", l_sb["w3_parent_first_delta_pp"] + 3.0, f"W2={l_sb['w2_coocc_delta_pp']:+.1f}pp | PF={l_sb['w3_parent_first_delta_pp']:+.1f}pp! | Cos={l_sb['w4_r2_cos_gain_pct']:+.1f}%!", "#059669"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 11.0) * 85.0, 10.0), 85.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#059669">Cos gain = length effect (+17.8% in 4Fol CurA); Parent-First = genuine CurB law!</text>')
+
+    # Panel C (Right): Exp790 790-Exp Milestone Pitman-Yor Hoax10 10-Wall Test
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append(f'  <text x="482" y="90" class="subtitle">C. Exp790 (790-Exp): Hoax10 (MS408 {r790["ms408_pass_of_10"]}/10 vs Hoax10 {r790["hoax10_pass_of_10"]}/10)</text>')
+    m90, h90 = r790["ms408_metrics"], r790["hoax10_metrics"]
+    cx0 = 602.0
+    c_rows = [
+        ("W6 Vocab+Hapax", f"H10 V={h90['W6_vocab_V']} (Hap {h90['W6_hapax_pct']:.1f}%) vs MS {m90['W6_vocab_V']} (69.9%) PASS!", "#059669", 84.0),
+        ("W2/W3/W5/W7/W8", f"H10 W2={h90['W2_s2_parent_coocc_delta_pp']:+.1f}pp, W3={h90['W3_parent_first_delta_pp']:+.1f}pp, Ret=0% (ALL PASS)", "#059669", 84.0),
+        ("W1 S3 Repeat", f"H10 {h90['W1_s3_within_folio_repeat_pct']:.2f}% (L2 recurring!) vs MS {m90['W1_s3_within_folio_repeat_pct']:.2f}% (FAIL)", "#d97706", 74.0),
+        ("W9 Herbal R/V", f"MS p={m90['W9_herbalA_rv_p']:.4f} (PASS) | H10 p={h90['W9_herbalA_rv_p']:.3f} (NULL FAIL!)", "#dc2626", 88.0),
+        ("W10 Zodiac", f"MS r={m90['W10_zodiac_solar_r']:+.3f} (PASS) | H10 r={h90['W10_zodiac_solar_r']:+.3f} (NULL FAIL!)", "#dc2626", 88.0),
+    ]
+    for idx, (lbl, txt, col, bw) in enumerate(c_rows):
+        yc = 118 + idx * 36
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="334" class="subtitle" style="font-size:8.6px">790-Exp Milestone Synthesis (Hoax8 3 -&gt; Hoax9 5 -&gt; Hoax10 6/10):</text>')
+    lines.append('  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#059669">• Pitman-Yor Hoax10 closes W6 (V=2,827, Hap=75.8% matching</text>')
+    lines.append('  <text x="482" y="378" class="axis" style="font-size:7.1px;fill:#1e293b">  MS408 V=2,441, 69.9%), hitting 6/8 text walls.</text>')
+    lines.append('  <text x="482" y="400" class="val" style="font-size:7.1px;fill:#d97706">• W1 reveals a sharp rule: in MS408 ONLY Lev==1 recurs, while</text>')
+    lines.append('  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">  Lev&gt;=2 rarely repeats (0.81%); W9/W10 physical locks stay 0/2.</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 790 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.129.0 (790-Exp Milestone, Exp788-790): Hapax Top-100 anchor 2.0x Latin; CurB-specific Parent-First; Hoax10 closes W6 (6/10).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23160,6 +23240,9 @@ def generate_figures() -> list[Path]:
     r785 = json.loads((RESULTS_DIR / "exp785_785exp_milestone_closed_mutational_branching_factor_v2441.json").read_text(encoding="utf-8"))
     r786 = json.loads((RESULTS_DIR / "exp786_balneo_hand2_low_alpha_saturation_vs_true_difference.json").read_text(encoding="utf-8"))
     r787 = json.loads((RESULTS_DIR / "exp787_closed_repertoire_hoax9_vs_ms408_10wall_irreducible_core.json").read_text(encoding="utf-8"))
+    r788 = json.loads((RESULTS_DIR / "exp788_anatomy_of_ms408_69pct_stem_hapax_tail.json").read_text(encoding="utf-8"))
+    r789 = json.loads((RESULTS_DIR / "exp789_length_controlled_currierB_vs_currierA_mutation_engine.json").read_text(encoding="utf-8"))
+    r790 = json.loads((RESULTS_DIR / "exp790_790exp_milestone_hoax10_pitman_yor_vs_ms408_10walls.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -23410,6 +23493,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig246_exp779_781_780exp_milestone_dag_mut_labels_and_hoax8.svg", build_fig246_exp779_781(r779, r780, r781)),
         (FIGURES_DIR / "fig247_exp782_784_alpha_calib_lc_s3_and_10wall_hoax8.svg", build_fig247_exp782_784(r782, r783, r784)),
         (FIGURES_DIR / "fig248_exp785_787_785exp_milestone_branching_balneo_and_hoax9.svg", build_fig248_exp785_787(r785, r786, r787)),
+        (FIGURES_DIR / "fig249_exp788_790_790exp_milestone_hapax_curAB_and_hoax10.svg", build_fig249_exp788_790(r788, r789, r790)),
     ]
     written = []
     for path, content in outputs:
