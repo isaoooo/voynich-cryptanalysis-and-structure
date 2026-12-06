@@ -1,5 +1,5 @@
 {
-  "version": "15.86.0",
+  "version": "15.87.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -849,6 +849,9 @@
     "exp658_loso_h2_to_h3_auroc": 0.9861,
     "exp659_aiin_8sec_chi2": 452.2,
     "exp660_combined_5sec_lofo_pct": 81.7,
-    "exp661_ybare_7pref_wlast_or": 2.366
+    "exp661_ybare_7pref_wlast_or": 2.366,
+    "exp662_ybare_complete_lrn_or": 6.028,
+    "exp663_hand2_balneo_vs_hb_ain_or": 4.853,
+    "exp664_12d_5sec_lofo_pct": 82.35
   }
 }

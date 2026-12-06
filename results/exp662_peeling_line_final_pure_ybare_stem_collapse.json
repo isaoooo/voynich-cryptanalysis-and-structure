@@ -1,0 +1,421 @@
+{
+  "experiment": "Exp662: Peeling Line-Final Pure -y_bare — Stem-Collapse vs Independent Lexical Class",
+  "peel_collapse_rates": {
+    "wlast_ybare": {
+      "n_tokens": 705,
+      "collapse_hits": 479,
+      "collapse_pct": 67.94,
+      "collapse_freq5_pct": 47.66,
+      "n_types": 332,
+      "type_collapse_pct": 42.17,
+      "odd_cross_pct": 60.58,
+      "even_cross_pct": 60.56
+    },
+    "interior_ybare": {
+      "n_tokens": 3142,
+      "collapse_hits": 1833,
+      "collapse_pct": 58.34,
+      "collapse_freq5_pct": 27.37,
+      "n_types": 906,
+      "type_collapse_pct": 25.17,
+      "odd_cross_pct": 50.17,
+      "even_cross_pct": 41.51
+    },
+    "wlast_m_ref": {
+      "n_tokens": 551,
+      "collapse_hits": 276,
+      "collapse_pct": 50.09,
+      "collapse_freq5_pct": 25.05,
+      "n_types": 247,
+      "type_collapse_pct": 27.13,
+      "odd_cross_pct": 38.11,
+      "even_cross_pct": 45.6
+    },
+    "wlast_dyey_ctrl": {
+      "n_tokens": 732,
+      "collapse_hits": 380,
+      "collapse_pct": 51.91,
+      "collapse_freq5_pct": 19.13,
+      "n_types": 333,
+      "type_collapse_pct": 26.43,
+      "odd_cross_pct": 42.43,
+      "even_cross_pct": 40.88
+    },
+    "wlast_vs_interior_ybare": {
+      "or": 1.514,
+      "p": 2.24e-06
+    },
+    "wlast_ybare_vs_dyey": {
+      "or": 1.963,
+      "p": 5.732e-10
+    }
+  },
+  "pre_y_groups": {
+    "complete_lrn": {
+      "wlast_n": 266,
+      "wlast_pct": 37.73,
+      "int_n": 287,
+      "int_pct": 9.13,
+      "or": 6.028,
+      "p": 6.449e-70,
+      "wlast_collapse_pct": 87.97
+    },
+    "gallows_kt": {
+      "wlast_n": 195,
+      "wlast_pct": 27.66,
+      "int_n": 830,
+      "int_pct": 26.42,
+      "or": 1.065,
+      "p": 0.5094,
+      "wlast_collapse_pct": 66.67
+    },
+    "vowel_oa": {
+      "wlast_n": 7,
+      "wlast_pct": 0.99,
+      "int_n": 80,
+      "int_pct": 2.55,
+      "or": 0.384,
+      "p": 0.0109,
+      "wlast_collapse_pct": 71.43
+    },
+    "other_char": {
+      "wlast_n": 237,
+      "wlast_pct": 33.62,
+      "int_n": 1945,
+      "int_pct": 61.9,
+      "or": 0.312,
+      "p": 1.592e-42,
+      "wlast_collapse_pct": 46.41
+    }
+  },
+  "pre_y_chars": {
+    "l": {
+      "wlast_n": 144,
+      "wlast_pct": 20.43,
+      "int_n": 214,
+      "int_pct": 6.81,
+      "or": 3.512,
+      "p": 1.525e-24
+    },
+    "r": {
+      "wlast_n": 113,
+      "wlast_pct": 16.03,
+      "int_n": 70,
+      "int_pct": 2.23,
+      "or": 8.377,
+      "p": 5.413e-41
+    },
+    "n": {
+      "wlast_n": 9,
+      "wlast_pct": 1.28,
+      "int_n": 3,
+      "int_pct": 0.1,
+      "or": 13.53,
+      "p": 2.885e-05
+    },
+    "k": {
+      "wlast_n": 116,
+      "wlast_pct": 16.45,
+      "int_n": 524,
+      "int_pct": 16.68,
+      "or": 0.984,
+      "p": 0.911
+    },
+    "t": {
+      "wlast_n": 79,
+      "wlast_pct": 11.21,
+      "int_n": 306,
+      "int_pct": 9.74,
+      "or": 1.17,
+      "p": 0.2384
+    },
+    "o": {
+      "wlast_n": 6,
+      "wlast_pct": 0.85,
+      "int_n": 75,
+      "int_pct": 2.39,
+      "or": 0.351,
+      "p": 0.008347
+    },
+    "a": {
+      "wlast_n": 1,
+      "wlast_pct": 0.14,
+      "int_n": 5,
+      "int_pct": 0.16,
+      "or": 0.891,
+      "p": 1.0
+    },
+    "h": {
+      "wlast_n": 199,
+      "wlast_pct": 28.23,
+      "int_n": 1851,
+      "int_pct": 58.91,
+      "or": 0.274,
+      "p": 4.257e-50
+    },
+    "s": {
+      "wlast_n": 15,
+      "wlast_pct": 2.13,
+      "int_n": 37,
+      "int_pct": 1.18,
+      "or": 1.824,
+      "p": 0.06827
+    }
+  },
+  "paired_complete_stems": {
+    "n_stems": 27,
+    "n_enriched_at_wlast": 24,
+    "pct_enriched": 88.89,
+    "wilcoxon_p": 1.311e-06,
+    "pooled_xy_wlast_pct": 31.08,
+    "pooled_x_wlast_pct": 7.99,
+    "pooled_or": 5.191,
+    "pooled_p": 2.324e-57,
+    "odd_even_r": 0.4309,
+    "odd_even_p": 0.03554,
+    "odd_even_n": 24,
+    "top_pairs": [
+      {
+        "stem": "qok",
+        "xy": "qoky",
+        "pre_ch": "k",
+        "x_wlast_pct": 0.0,
+        "xy_wlast_pct": 19.86,
+        "delta_pp": 19.86,
+        "x_n": 14,
+        "xy_n": 146,
+        "or": Infinity,
+        "p": 0.07547
+      },
+      {
+        "stem": "ot",
+        "xy": "oty",
+        "pre_ch": "t",
+        "x_wlast_pct": 8.33,
+        "xy_wlast_pct": 23.53,
+        "delta_pp": 15.2,
+        "x_n": 12,
+        "xy_n": 102,
+        "or": 3.385,
+        "p": 0.4591
+      },
+      {
+        "stem": "sh",
+        "xy": "shy",
+        "pre_ch": "h",
+        "x_wlast_pct": 0.0,
+        "xy_wlast_pct": 10.64,
+        "delta_pp": 10.64,
+        "x_n": 18,
+        "xy_n": 94,
+        "or": Infinity,
+        "p": 0.3608
+      },
+      {
+        "stem": "qot",
+        "xy": "qoty",
+        "pre_ch": "t",
+        "x_wlast_pct": 7.69,
+        "xy_wlast_pct": 22.09,
+        "delta_pp": 14.4,
+        "x_n": 13,
+        "xy_n": 86,
+        "or": 3.403,
+        "p": 0.4569
+      },
+      {
+        "stem": "ol",
+        "xy": "oly",
+        "pre_ch": "l",
+        "x_wlast_pct": 7.74,
+        "xy_wlast_pct": 69.64,
+        "delta_pp": 61.91,
+        "x_n": 530,
+        "xy_n": 56,
+        "or": 27.362,
+        "p": 2.326e-25
+      },
+      {
+        "stem": "shek",
+        "xy": "sheky",
+        "pre_ch": "k",
+        "x_wlast_pct": 0.0,
+        "xy_wlast_pct": 3.23,
+        "delta_pp": 3.23,
+        "x_n": 10,
+        "xy_n": 31,
+        "or": Infinity,
+        "p": 1.0
+      },
+      {
+        "stem": "dal",
+        "xy": "daly",
+        "pre_ch": "l",
+        "x_wlast_pct": 22.43,
+        "xy_wlast_pct": 50.0,
+        "delta_pp": 27.57,
+        "x_n": 214,
+        "xy_n": 26,
+        "or": 3.458,
+        "p": 0.004041
+      },
+      {
+        "stem": "al",
+        "xy": "aly",
+        "pre_ch": "l",
+        "x_wlast_pct": 12.96,
+        "xy_wlast_pct": 47.37,
+        "delta_pp": 34.41,
+        "x_n": 216,
+        "xy_n": 19,
+        "or": 6.043,
+        "p": 0.0006729
+      },
+      {
+        "stem": "ar",
+        "xy": "ary",
+        "pre_ch": "r",
+        "x_wlast_pct": 7.27,
+        "xy_wlast_pct": 88.89,
+        "delta_pp": 81.62,
+        "x_n": 330,
+        "xy_n": 18,
+        "or": 102.0,
+        "p": 5.359e-15
+      },
+      {
+        "stem": "qokal",
+        "xy": "qokaly",
+        "pre_ch": "l",
+        "x_wlast_pct": 7.33,
+        "xy_wlast_pct": 17.65,
+        "delta_pp": 10.32,
+        "x_n": 191,
+        "xy_n": 17,
+        "or": 2.709,
+        "p": 0.1499
+      },
+      {
+        "stem": "dar",
+        "xy": "dary",
+        "pre_ch": "r",
+        "x_wlast_pct": 15.03,
+        "xy_wlast_pct": 68.75,
+        "delta_pp": 53.72,
+        "x_n": 286,
+        "xy_n": 16,
+        "or": 12.433,
+        "p": 5.07e-06
+      },
+      {
+        "stem": "okal",
+        "xy": "okaly",
+        "pre_ch": "l",
+        "x_wlast_pct": 9.7,
+        "xy_wlast_pct": 37.5,
+        "delta_pp": 27.8,
+        "x_n": 134,
+        "xy_n": 16,
+        "or": 5.585,
+        "p": 0.006684
+      },
+      {
+        "stem": "or",
+        "xy": "ory",
+        "pre_ch": "r",
+        "x_wlast_pct": 4.64,
+        "xy_wlast_pct": 64.29,
+        "delta_pp": 59.64,
+        "x_n": 366,
+        "xy_n": 14,
+        "or": 36.953,
+        "p": 1.223e-08
+      },
+      {
+        "stem": "chol",
+        "xy": "choly",
+        "pre_ch": "l",
+        "x_wlast_pct": 1.06,
+        "xy_wlast_pct": 23.08,
+        "delta_pp": 22.02,
+        "x_n": 378,
+        "xy_n": 13,
+        "or": 28.05,
+        "p": 0.0009364
+      },
+      {
+        "stem": "chor",
+        "xy": "chory",
+        "pre_ch": "r",
+        "x_wlast_pct": 3.37,
+        "xy_wlast_pct": 63.64,
+        "delta_pp": 60.27,
+        "x_n": 208,
+        "xy_n": 11,
+        "or": 50.25,
+        "p": 2.313e-07
+      },
+      {
+        "stem": "otal",
+        "xy": "otaly",
+        "pre_ch": "l",
+        "x_wlast_pct": 8.8,
+        "xy_wlast_pct": 22.22,
+        "delta_pp": 13.42,
+        "x_n": 125,
+        "xy_n": 9,
+        "or": 2.961,
+        "p": 0.2118
+      },
+      {
+        "stem": "cho",
+        "xy": "choy",
+        "pre_ch": "o",
+        "x_wlast_pct": 1.39,
+        "xy_wlast_pct": 0.0,
+        "delta_pp": -1.39,
+        "x_n": 72,
+        "xy_n": 9,
+        "or": 0.0,
+        "p": 1.0
+      },
+      {
+        "stem": "qo",
+        "xy": "qoy",
+        "pre_ch": "o",
+        "x_wlast_pct": 1.92,
+        "xy_wlast_pct": 12.5,
+        "delta_pp": 10.58,
+        "x_n": 52,
+        "xy_n": 8,
+        "or": 7.286,
+        "p": 0.2508
+      },
+      {
+        "stem": "qol",
+        "xy": "qoly",
+        "pre_ch": "l",
+        "x_wlast_pct": 6.34,
+        "xy_wlast_pct": 71.43,
+        "delta_pp": 65.09,
+        "x_n": 142,
+        "xy_n": 7,
+        "or": 36.944,
+        "p": 6.604e-05
+      },
+      {
+        "stem": "okar",
+        "xy": "okary",
+        "pre_ch": "r",
+        "x_wlast_pct": 2.48,
+        "xy_wlast_pct": 83.33,
+        "delta_pp": 80.85,
+        "x_n": 121,
+        "xy_n": 6,
+        "or": 196.667,
+        "p": 1.295e-06
+      }
+    ]
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -610,6 +610,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r659 = load("exp659_aiin_vs_ain_minimal_pairs_domain_position_and_syntax.json")
     r660 = load("exp660_660exp_milestone_prefix_and_gallows_5x9_anova_and_loso.json")
     r661 = load("exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test.json")
+    r662 = load("exp662_peeling_line_final_pure_ybare_stem_collapse.json")
+    r663 = load("exp663_hand2_single_scribe_balneo_ain_surge_control.json")
+    r664 = load("exp664_zeroshot_12d_pure_domain_boundary_folios.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1770,6 +1773,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp661_pure_ybare_7prefix_pooled_wlast_fisher", "positive_claim", float(r661["prefix_by_prefix_wlast"]["pooled_p"])),
         ("exp661_ybare_vs_mg_next_qo_fisher", "positive_claim", float(r661["next_line_w0_qo_ladder_curB"]["ybare_vs_mg_p"])),
         ("exp661_ybare_cont_vs_parafinal_null_check", "null_result", float(r661["continuing_vs_parafinal_line"]["y_bare_p"])),
+        ("exp662_ybare_wlast_complete_lrn_prechar_fisher", "positive_claim", float(r662["pre_y_groups"]["complete_lrn"]["p"])),
+        ("exp662_ybare_paired_27stems_wlast_wilcoxon", "positive_claim", float(r662["paired_complete_stems"]["wilcoxon_p"])),
+        ("exp662_ybare_gallows_kt_prechar_null_check", "null_result", float(r662["pre_y_groups"]["gallows_kt"]["p"])),
+        ("exp663_hand2_balneo_vs_herbalB_ain_fisher", "positive_claim", float(r663["hand2_3section"]["B_vs_HB_all"]["p"])),
+        ("exp663_hand2_12shared_stems_balneo_ain_wilcoxon", "positive_claim", float(r663["shared_stem_paired_h2"]["wilcoxon_p"])),
+        ("exp663_hand3_stars_vs_herbalB_ain_null_check", "null_result", float(r663["hand3_control"]["p"])),
+        ("exp664_12d_odd_even_centroid_spearman", "positive_claim", float(r664["training_5sec"]["odd_even_centroid_p"])),
+        ("exp664_target_group_12d_coherence_perm", "positive_claim", float(r664["target_projection_summary"]["group_coherence_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

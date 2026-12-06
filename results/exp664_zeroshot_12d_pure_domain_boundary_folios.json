@@ -1,0 +1,873 @@
+{
+  "experiment": "Exp664 (勝負手): Zero-Shot De-Scribalized 12D Pure-Domain Projection of All Boundary & Enigmatic Folios",
+  "training_5sec": {
+    "n_folios": 187,
+    "lofo_zcos_pct": 82.35,
+    "odd_even_centroid_r": 0.9389,
+    "odd_even_centroid_p": 1.53e-28
+  },
+  "target_projection_summary": {
+    "n_targets": 39,
+    "oe_agreement_n": 28,
+    "oe_agreement_pct": 71.79,
+    "group_coherence_delta_cos": 0.2044,
+    "group_coherence_perm_p": 0.0004998,
+    "group_predictions": {
+      "LANDMARK": {
+        "H_A": 2,
+        "H_B": 3,
+        "B": 1
+      },
+      "ASTRO": {
+        "S": 1,
+        "H_B": 2,
+        "P": 5
+      },
+      "COSMO_OTHER": {
+        "H_B": 3,
+        "P": 1,
+        "H_A": 2
+      },
+      "ZODIAC": {
+        "P": 4,
+        "S": 3,
+        "H_A": 2,
+        "H_B": 3
+      },
+      "Q14_TEXT_H2": {
+        "H_B": 2,
+        "S": 1
+      },
+      "Q14_COSMO_H2": {
+        "S": 1,
+        "H_B": 1,
+        "B": 1
+      },
+      "ROSETTES": {
+        "H_B": 1
+      }
+    }
+  },
+  "folio_projections": [
+    {
+      "folio": "f1r",
+      "group": "LANDMARK",
+      "sec_meta": "T",
+      "hand": "1",
+      "dial": "A",
+      "n_tokens": 208,
+      "pred1": "H_A",
+      "sim1": 0.5077,
+      "pred2": "H_B",
+      "sim2": 0.0138,
+      "margin": 0.4939,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.5077,
+        "P": -0.2083,
+        "H_B": 0.0138,
+        "B": -0.6899,
+        "S": -0.2784
+      }
+    },
+    {
+      "folio": "f49v",
+      "group": "LANDMARK",
+      "sec_meta": "H",
+      "hand": "1",
+      "dial": "A",
+      "n_tokens": 162,
+      "pred1": "H_A",
+      "sim1": 0.6874,
+      "pred2": "P",
+      "sim2": 0.2117,
+      "margin": 0.4757,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.6874,
+        "P": 0.2117,
+        "H_B": -0.3572,
+        "B": -0.4952,
+        "S": -0.6605
+      }
+    },
+    {
+      "folio": "f57v",
+      "group": "LANDMARK",
+      "sec_meta": "C",
+      "hand": "1",
+      "dial": "?",
+      "n_tokens": 178,
+      "pred1": "H_B",
+      "sim1": 0.2525,
+      "pred2": "H_A",
+      "sim2": 0.188,
+      "margin": 0.0645,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.188,
+        "P": -0.4786,
+        "H_B": 0.2525,
+        "B": -0.4803,
+        "S": 0.0547
+      }
+    },
+    {
+      "folio": "f66r",
+      "group": "LANDMARK",
+      "sec_meta": "T",
+      "hand": "5",
+      "dial": "B",
+      "n_tokens": 345,
+      "pred1": "H_B",
+      "sim1": 0.6426,
+      "pred2": "B",
+      "sim2": 0.1447,
+      "margin": 0.4979,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.4499,
+        "P": -0.0789,
+        "H_B": 0.6426,
+        "B": 0.1447,
+        "S": 0.1419
+      }
+    },
+    {
+      "folio": "f66v",
+      "group": "LANDMARK",
+      "sec_meta": "H",
+      "hand": "5",
+      "dial": "B",
+      "n_tokens": 114,
+      "pred1": "H_B",
+      "sim1": 0.8719,
+      "pred2": "P",
+      "sim2": 0.0141,
+      "margin": 0.8578,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.2656,
+        "P": 0.0141,
+        "H_B": 0.8719,
+        "B": -0.2407,
+        "S": -0.1477
+      }
+    },
+    {
+      "folio": "f67r1",
+      "group": "ASTRO",
+      "sec_meta": "A",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 167,
+      "pred1": "S",
+      "sim1": 0.2233,
+      "pred2": "P",
+      "sim2": 0.0477,
+      "margin": 0.1756,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.0236,
+        "P": 0.0477,
+        "H_B": -0.0097,
+        "B": -0.2777,
+        "S": 0.2233
+      }
+    },
+    {
+      "folio": "f67r2",
+      "group": "ASTRO",
+      "sec_meta": "A",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 190,
+      "pred1": "H_B",
+      "sim1": 0.4616,
+      "pred2": "H_A",
+      "sim2": 0.3166,
+      "margin": 0.145,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.3166,
+        "P": -0.2449,
+        "H_B": 0.4616,
+        "B": -0.656,
+        "S": -0.3794
+      }
+    },
+    {
+      "folio": "f67v1",
+      "group": "ASTRO",
+      "sec_meta": "A",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 73,
+      "pred1": "P",
+      "sim1": 0.3951,
+      "pred2": "S",
+      "sim2": 0.3531,
+      "margin": 0.042,
+      "oe_agree": false,
+      "sims": {
+        "H_A": -0.333,
+        "P": 0.3951,
+        "H_B": 0.1552,
+        "B": -0.0096,
+        "S": 0.3531
+      }
+    },
+    {
+      "folio": "f67v2",
+      "group": "COSMO_OTHER",
+      "sec_meta": "C",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 59,
+      "pred1": "H_B",
+      "sim1": 0.3107,
+      "pred2": "H_A",
+      "sim2": 0.2536,
+      "margin": 0.0571,
+      "oe_agree": false,
+      "sims": {
+        "H_A": 0.2536,
+        "P": -0.2091,
+        "H_B": 0.3107,
+        "B": -0.5657,
+        "S": -0.1917
+      }
+    },
+    {
+      "folio": "f68r1",
+      "group": "ASTRO",
+      "sec_meta": "A",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 63,
+      "pred1": "H_B",
+      "sim1": 0.4826,
+      "pred2": "P",
+      "sim2": 0.3696,
+      "margin": 0.113,
+      "oe_agree": false,
+      "sims": {
+        "H_A": -0.2529,
+        "P": 0.3696,
+        "H_B": 0.4826,
+        "B": -0.1184,
+        "S": -0.0495
+      }
+    },
+    {
+      "folio": "f68r2",
+      "group": "ASTRO",
+      "sec_meta": "A",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 80,
+      "pred1": "P",
+      "sim1": 0.6415,
+      "pred2": "B",
+      "sim2": 0.077,
+      "margin": 0.5645,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.0543,
+        "P": 0.6415,
+        "H_B": -0.1765,
+        "B": 0.077,
+        "S": -0.0856
+      }
+    },
+    {
+      "folio": "f68r3",
+      "group": "ASTRO",
+      "sec_meta": "A",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 104,
+      "pred1": "P",
+      "sim1": 0.522,
+      "pred2": "B",
+      "sim2": 0.2064,
+      "margin": 0.3156,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.2131,
+        "P": 0.522,
+        "H_B": -0.0863,
+        "B": 0.2064,
+        "S": 0.0779
+      }
+    },
+    {
+      "folio": "f68v1",
+      "group": "ASTRO",
+      "sec_meta": "A",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 96,
+      "pred1": "P",
+      "sim1": 0.4217,
+      "pred2": "S",
+      "sim2": 0.192,
+      "margin": 0.2297,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.1087,
+        "P": 0.4217,
+        "H_B": -0.0136,
+        "B": -0.1485,
+        "S": 0.192
+      }
+    },
+    {
+      "folio": "f68v2",
+      "group": "ASTRO",
+      "sec_meta": "A",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 102,
+      "pred1": "P",
+      "sim1": 0.3778,
+      "pred2": "H_B",
+      "sim2": 0.2286,
+      "margin": 0.1492,
+      "oe_agree": false,
+      "sims": {
+        "H_A": -0.2141,
+        "P": 0.3778,
+        "H_B": 0.2286,
+        "B": -0.0733,
+        "S": 0.0949
+      }
+    },
+    {
+      "folio": "f68v3",
+      "group": "COSMO_OTHER",
+      "sec_meta": "C",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 167,
+      "pred1": "P",
+      "sim1": 0.7637,
+      "pred2": "B",
+      "sim2": -0.0298,
+      "margin": 0.7935,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.0871,
+        "P": 0.7637,
+        "H_B": -0.1109,
+        "B": -0.0298,
+        "S": -0.0374
+      }
+    },
+    {
+      "folio": "f69r",
+      "group": "COSMO_OTHER",
+      "sec_meta": "C",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 157,
+      "pred1": "H_A",
+      "sim1": 0.3261,
+      "pred2": "H_B",
+      "sim2": 0.0582,
+      "margin": 0.2679,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.3261,
+        "P": -0.0615,
+        "H_B": 0.0582,
+        "B": -0.5562,
+        "S": -0.1518
+      }
+    },
+    {
+      "folio": "f69v",
+      "group": "COSMO_OTHER",
+      "sec_meta": "C",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 136,
+      "pred1": "H_B",
+      "sim1": 0.364,
+      "pred2": "P",
+      "sim2": 0.219,
+      "margin": 0.145,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.0071,
+        "P": 0.219,
+        "H_B": 0.364,
+        "B": -0.2971,
+        "S": -0.1835
+      }
+    },
+    {
+      "folio": "f70r1",
+      "group": "COSMO_OTHER",
+      "sec_meta": "C",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 111,
+      "pred1": "H_B",
+      "sim1": 0.5463,
+      "pred2": "H_A",
+      "sim2": 0.2751,
+      "margin": 0.2712,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.2751,
+        "P": 0.0238,
+        "H_B": 0.5463,
+        "B": -0.6453,
+        "S": -0.5264
+      }
+    },
+    {
+      "folio": "f70r2",
+      "group": "COSMO_OTHER",
+      "sec_meta": "C",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 246,
+      "pred1": "H_A",
+      "sim1": 0.2743,
+      "pred2": "S",
+      "sim2": 0.0395,
+      "margin": 0.2348,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.2743,
+        "P": -0.0192,
+        "H_B": -0.1369,
+        "B": -0.4486,
+        "S": 0.0395
+      }
+    },
+    {
+      "folio": "f70v1",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 85,
+      "pred1": "P",
+      "sim1": 0.1487,
+      "pred2": "H_B",
+      "sim2": 0.1291,
+      "margin": 0.0196,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.0833,
+        "P": 0.1487,
+        "H_B": 0.1291,
+        "B": -0.2887,
+        "S": -0.0928
+      }
+    },
+    {
+      "folio": "f70v2",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 127,
+      "pred1": "S",
+      "sim1": 0.0919,
+      "pred2": "H_A",
+      "sim2": 0.0892,
+      "margin": 0.0027,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.0892,
+        "P": 0.009,
+        "H_B": 0.0607,
+        "B": -0.3414,
+        "S": 0.0919
+      }
+    },
+    {
+      "folio": "f71r",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 90,
+      "pred1": "P",
+      "sim1": 0.3691,
+      "pred2": "H_B",
+      "sim2": 0.159,
+      "margin": 0.2101,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.1816,
+        "P": 0.3691,
+        "H_B": 0.159,
+        "B": -0.1099,
+        "S": 0.1439
+      }
+    },
+    {
+      "folio": "f71v",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 99,
+      "pred1": "S",
+      "sim1": 0.1288,
+      "pred2": "H_B",
+      "sim2": 0.0841,
+      "margin": 0.0447,
+      "oe_agree": false,
+      "sims": {
+        "H_A": 0.0782,
+        "P": 0.0385,
+        "H_B": 0.0841,
+        "B": -0.3934,
+        "S": 0.1288
+      }
+    },
+    {
+      "folio": "f72r1",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 104,
+      "pred1": "H_A",
+      "sim1": 0.248,
+      "pred2": "H_B",
+      "sim2": 0.1121,
+      "margin": 0.1359,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.248,
+        "P": 0.027,
+        "H_B": 0.1121,
+        "B": -0.5247,
+        "S": -0.1207
+      }
+    },
+    {
+      "folio": "f72r2",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 112,
+      "pred1": "H_A",
+      "sim1": 0.1531,
+      "pred2": "H_B",
+      "sim2": 0.022,
+      "margin": 0.1311,
+      "oe_agree": false,
+      "sims": {
+        "H_A": 0.1531,
+        "P": 0.0183,
+        "H_B": 0.022,
+        "B": -0.3465,
+        "S": -0.0007
+      }
+    },
+    {
+      "folio": "f72r3",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 160,
+      "pred1": "P",
+      "sim1": 0.1894,
+      "pred2": "H_B",
+      "sim2": 0.176,
+      "margin": 0.0134,
+      "oe_agree": false,
+      "sims": {
+        "H_A": 0.0264,
+        "P": 0.1894,
+        "H_B": 0.176,
+        "B": -0.3561,
+        "S": 0.0259
+      }
+    },
+    {
+      "folio": "f72v1",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 100,
+      "pred1": "H_B",
+      "sim1": 0.3318,
+      "pred2": "H_A",
+      "sim2": 0.2395,
+      "margin": 0.0923,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.2395,
+        "P": -0.208,
+        "H_B": 0.3318,
+        "B": -0.488,
+        "S": -0.2655
+      }
+    },
+    {
+      "folio": "f72v2",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 106,
+      "pred1": "H_B",
+      "sim1": 0.2283,
+      "pred2": "P",
+      "sim2": 0.1748,
+      "margin": 0.0535,
+      "oe_agree": false,
+      "sims": {
+        "H_A": -0.1298,
+        "P": 0.1748,
+        "H_B": 0.2283,
+        "B": -0.198,
+        "S": 0.1445
+      }
+    },
+    {
+      "folio": "f72v3",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 115,
+      "pred1": "P",
+      "sim1": 0.3559,
+      "pred2": "H_B",
+      "sim2": 0.2205,
+      "margin": 0.1354,
+      "oe_agree": false,
+      "sims": {
+        "H_A": -0.2911,
+        "P": 0.3559,
+        "H_B": 0.2205,
+        "B": -0.0043,
+        "S": 0.2066
+      }
+    },
+    {
+      "folio": "f73r",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 95,
+      "pred1": "S",
+      "sim1": 0.3103,
+      "pred2": "P",
+      "sim2": 0.1309,
+      "margin": 0.1794,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.1631,
+        "P": 0.1309,
+        "H_B": 0.0476,
+        "B": -0.0784,
+        "S": 0.3103
+      }
+    },
+    {
+      "folio": "f73v",
+      "group": "ZODIAC",
+      "sec_meta": "Z",
+      "hand": "4",
+      "dial": "?",
+      "n_tokens": 98,
+      "pred1": "H_B",
+      "sim1": 0.6077,
+      "pred2": "P",
+      "sim2": -0.0148,
+      "margin": 0.6225,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.0931,
+        "P": -0.0148,
+        "H_B": 0.6077,
+        "B": -0.2932,
+        "S": -0.1565
+      }
+    },
+    {
+      "folio": "f76r",
+      "group": "LANDMARK",
+      "sec_meta": "T",
+      "hand": "2",
+      "dial": "B",
+      "n_tokens": 569,
+      "pred1": "B",
+      "sim1": 0.8954,
+      "pred2": "S",
+      "sim2": 0.7785,
+      "margin": 0.1169,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.706,
+        "P": -0.1278,
+        "H_B": -0.1299,
+        "B": 0.8954,
+        "S": 0.7785
+      }
+    },
+    {
+      "folio": "f85r1",
+      "group": "Q14_TEXT_H2",
+      "sec_meta": "T",
+      "hand": "2",
+      "dial": "B",
+      "n_tokens": 346,
+      "pred1": "H_B",
+      "sim1": 0.6703,
+      "pred2": "B",
+      "sim2": 0.1206,
+      "margin": 0.5497,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.4352,
+        "P": -0.0632,
+        "H_B": 0.6703,
+        "B": 0.1206,
+        "S": 0.0974
+      }
+    },
+    {
+      "folio": "f85r2",
+      "group": "Q14_COSMO_H2",
+      "sec_meta": "C",
+      "hand": "2",
+      "dial": "B",
+      "n_tokens": 155,
+      "pred1": "S",
+      "sim1": 0.3163,
+      "pred2": "B",
+      "sim2": 0.3024,
+      "margin": 0.0139,
+      "oe_agree": false,
+      "sims": {
+        "H_A": -0.2838,
+        "P": -0.254,
+        "H_B": 0.0899,
+        "B": 0.3024,
+        "S": 0.3163
+      }
+    },
+    {
+      "folio": "f86v3",
+      "group": "Q14_COSMO_H2",
+      "sec_meta": "C",
+      "hand": "2",
+      "dial": "B",
+      "n_tokens": 278,
+      "pred1": "H_B",
+      "sim1": 0.3246,
+      "pred2": "S",
+      "sim2": 0.2429,
+      "margin": 0.0817,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.2676,
+        "P": -0.0021,
+        "H_B": 0.3246,
+        "B": -0.0281,
+        "S": 0.2429
+      }
+    },
+    {
+      "folio": "f86v4",
+      "group": "Q14_COSMO_H2",
+      "sec_meta": "C",
+      "hand": "2",
+      "dial": "B",
+      "n_tokens": 187,
+      "pred1": "B",
+      "sim1": 0.0957,
+      "pred2": "S",
+      "sim2": 0.0169,
+      "margin": 0.0788,
+      "oe_agree": false,
+      "sims": {
+        "H_A": -0.0157,
+        "P": -0.0351,
+        "H_B": -0.0595,
+        "B": 0.0957,
+        "S": 0.0169
+      }
+    },
+    {
+      "folio": "f86v5",
+      "group": "Q14_TEXT_H2",
+      "sec_meta": "T",
+      "hand": "2",
+      "dial": "B",
+      "n_tokens": 389,
+      "pred1": "H_B",
+      "sim1": 0.3382,
+      "pred2": "H_A",
+      "sim2": 0.1372,
+      "margin": 0.201,
+      "oe_agree": true,
+      "sims": {
+        "H_A": 0.1372,
+        "P": -0.2377,
+        "H_B": 0.3382,
+        "B": -0.445,
+        "S": -0.0852
+      }
+    },
+    {
+      "folio": "f86v6",
+      "group": "Q14_TEXT_H2",
+      "sec_meta": "T",
+      "hand": "2",
+      "dial": "B",
+      "n_tokens": 487,
+      "pred1": "S",
+      "sim1": 0.6123,
+      "pred2": "B",
+      "sim2": 0.4506,
+      "margin": 0.1617,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.5672,
+        "P": -0.2759,
+        "H_B": 0.239,
+        "B": 0.4506,
+        "S": 0.6123
+      }
+    },
+    {
+      "folio": "fRos",
+      "group": "ROSETTES",
+      "sec_meta": "C",
+      "hand": "2",
+      "dial": "?",
+      "n_tokens": 535,
+      "pred1": "H_B",
+      "sim1": 0.6098,
+      "pred2": "H_A",
+      "sim2": -0.0516,
+      "margin": 0.6614,
+      "oe_agree": true,
+      "sims": {
+        "H_A": -0.0516,
+        "P": -0.1997,
+        "H_B": 0.6098,
+        "B": -0.3086,
+        "S": -0.1406
+      }
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

@@ -19071,6 +19071,79 @@ def build_fig206_exp659_661(r659: dict, r660: dict, r661: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig207_exp662_664(r662: dict, r663: dict, r664: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 207 (v15.87.0): Enclitic Line-Final -y_bare Collapse (exp662), Hand-2 12/12 Stem-Wide Balneo -ain Flip (exp663) & Zero-Shot 12D Boundary Folio Map (exp664)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 207 — Enclitic -y_bare on -l/-r/-n Words (exp662), Hand-2 12/12 -ain Flip (exp663) &amp; 12D Boundary Map (exp664)</text>')
+    lines.append('  <text x="28" y="53" class="note">W_last -y_bare collapses 67.9% (complete -l/-r/-n 6.03x, ar-&gt;ary 88.9%!); Hand-2 Balneo flips 12/12 stems to -ain (p=1.4e-27); 12D Pure-Domain maps 39 boundary folios (p=0.0005)!</text>')
+
+    # Panel A (Top-Left): Exp662 Peeling Line-Final Pure -y_bare
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp662: Enclitic -y on Complete -l/-r/-n Words (24/27 Stems, OR=5.19)</text>')
+    pg = r662["pre_y_groups"]
+    p_rows = [
+        ("Complete -l/-r/-n", pg["complete_lrn"]["wlast_pct"], pg["complete_lrn"]["int_pct"], f"OR={pg['complete_lrn']['or']:.2f} (88% col)", "#dc2626"),
+        ("Gallows -k/-t", pg["gallows_kt"]["wlast_pct"], pg["gallows_kt"]["int_pct"], f"OR={pg['gallows_kt']['or']:.2f} (NULL)", "#64748b"),
+        ("Other pre-y", pg["other_char"]["wlast_pct"], pg["other_char"]["int_pct"], f"OR={pg['other_char']['or']:.2f}", "#94a3b8"),
+    ]
+    for i, (lbl, wp, ip, tag, col) in enumerate(p_rows):
+        yc = 114 + i * 28
+        bw1 = max(3.0, (wp / 65.0) * 145.0)
+        bw2 = max(3.0, (ip / 65.0) * 145.0)
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="126" y="{yc - 6}" width="{bw1:.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="126" y="{yc + 2}" width="{bw2:.1f}" height="6" rx="1.5" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="278" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">{wp:4.1f}% vs {ip:4.1f}% | {tag}</text>')
+    lines.append('  <line x1="36" y1="192" x2="442" y2="192" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="40" y="210" class="val" style="font-size:6.1px;fill:#dc2626">Top Enclitic Pairs: ar-&gt;ary 7.3%-&gt;88.9% (OR=102!) | ol-&gt;oly 7.7%-&gt;69.6% (OR=27.4)</text>')
+    lines.append('  <text x="40" y="228" class="axis" style="font-size:5.9px;fill:#0f172a">al-&gt;aly 13.0%-&gt;47.4% | dal-&gt;daly 22.4%-&gt;50.0% | Paired Wilcoxon p=1.31e-6 (24/27 stems)</text>')
+    lines.append('  <text x="40" y="246" class="axis" style="font-size:5.9px;fill:#475569">Direct peel collapse: W_last 67.9% vs Interior 58.3% (p=2.2e-6) &amp; -dy/-ey 51.9% (p=5.7e-10)</text>')
+
+    # Panel B (Bottom-Left): Exp663 Hand-2 Single-Scribe 12/12 Balneo -ain Flip
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp663: 100% Single-Scribe Hand-2 Balneo -ain Surge (12/12 Stems!)</text>')
+    h2_stems = r663["shared_stem_paired_h2"]["stems"][:7]
+    for i, st in enumerate(h2_stems):
+        yc = 322 + i * 19
+        bw_hb = max(3.0, (st["hb_aiin_pct"] / 100.0) * 155.0)
+        bw_b = max(3.0, (st["b_aiin_pct"] / 100.0) * 155.0)
+        lines.append(f'  <text x="86" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{escape(st["stem"])}-</text>')
+        lines.append(f'  <rect x="90" y="{yc - 5}" width="{bw_hb:.1f}" height="5.5" rx="1" fill="#2563eb"/>')
+        lines.append(f'  <rect x="90" y="{yc + 1.5}" width="{bw_b:.1f}" height="5.5" rx="1" fill="#dc2626"/>')
+        lines.append(f'  <text x="252" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">H_B {st["hb_aiin_pct"]:4.1f}% -&gt; B {st["b_aiin_pct"]:4.1f}% ({st["delta_aiin_pp"]:+5.1f} pp)</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:6.0px;fill:#059669">H2: B 46.4% vs H_B 80.8% (p=1.4e-27) &amp; Cosmo 81.1% (p=1.00!) | Drop Top-8: p=1.2e-5</text>')
+    lines.append('  <text x="40" y="473" class="axis" style="font-size:5.7px;fill:#475569">Blue=H2 Herbal-B aiin% | Red=H2 Balneo aiin% | H3 Control (Stars vs H_B): p=0.554 NULL!</text>')
+
+    # Panel C (Right): Exp664 Zero-Shot 12D Pure-Domain Boundary Folio Map
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp664 (勝負手): Zero-Shot 12D Pure-Domain Map (n=39 Folios)</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:6.0px;fill:#64748b">5-Sec LOFO=82.4% (O-&gt;E r=+0.939) | Group Coherence +0.204 (perm p=0.0005)</text>')
+    by_fol = {r["folio"]: r for r in r664["folio_projections"]}
+    show_fols = ["f76r", "f66v", "f68v3", "f49v", "f85r1", "f66r", "f86v6", "fRos", "f73v", "f70r1", "f1r", "f86v5", "f86v3", "f57v"]
+    col_map = {"H_A": "#16a34a", "P": "#d97706", "H_B": "#2563eb", "B": "#0891b2", "S": "#7c3aed"}
+    for i, f in enumerate(show_fols):
+        if f not in by_fol:
+            continue
+        r = by_fol[f]
+        yc = 128 + i * 21
+        bw = max(4.0, (max(0.0, r["sim1"]) / 0.95) * 165.0)
+        col = col_map.get(r["pred1"], "#475569")
+        lines.append(f'  <text x="536" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">{f} (H{r["hand"]})</text>')
+        lines.append(f'  <rect x="540" y="{yc - 5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{545 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px;fill:#0f172a">-&gt; {r["pred1"]} ({r["sim1"]:+.2f}, {r["group"][:8]})</text>')
+    lines.append('  <line x1="480" y1="422" x2="884" y2="422" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="440" class="val" style="font-size:6.2px;fill:#7c3aed">Key Zero-Shot Hits: fRos -&gt; H_B (+0.61) | H2 f86v6 (starred!) -&gt; S (+0.61)!</text>')
+    lines.append('  <text x="482" y="456" class="axis" style="font-size:5.9px;fill:#0f172a">f76r -&gt; B (+0.90) | f66r/v -&gt; H_B (+0.64/+0.87) | Astro 5/8 -&gt; P | O/E Agree 71.8%</text>')
+    lines.append('  <text x="482" y="472" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 664 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.87.0 (Exp662-664): Pure -y_bare is an enclitic closer on -l/-r/-n words; Hand-2 Balneo flips 12/12 stems to -ain; 12D Pure-Domain maps 39 boundary folios zero-shot.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19721,6 +19794,9 @@ def generate_figures() -> list[Path]:
     r659 = json.loads((RESULTS_DIR / "exp659_aiin_vs_ain_minimal_pairs_domain_position_and_syntax.json").read_text(encoding="utf-8"))
     r660 = json.loads((RESULTS_DIR / "exp660_660exp_milestone_prefix_and_gallows_5x9_anova_and_loso.json").read_text(encoding="utf-8"))
     r661 = json.loads((RESULTS_DIR / "exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test.json").read_text(encoding="utf-8"))
+    r662 = json.loads((RESULTS_DIR / "exp662_peeling_line_final_pure_ybare_stem_collapse.json").read_text(encoding="utf-8"))
+    r663 = json.loads((RESULTS_DIR / "exp663_hand2_single_scribe_balneo_ain_surge_control.json").read_text(encoding="utf-8"))
+    r664 = json.loads((RESULTS_DIR / "exp664_zeroshot_12d_pure_domain_boundary_folios.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -19929,6 +20005,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig204_exp653_655_10suffix_anova_lc_frame_and_external_5genre_lofo.svg", build_fig204_exp653_655(r653, r654, r655)),
         (FIGURES_DIR / "fig205_exp656_658_in_n_subvariants_ok_ot_factorial_and_loso_double_dissociation.svg", build_fig205_exp656_658(r656, r657, r658)),
         (FIGURES_DIR / "fig206_exp659_661_660exp_milestone_aiin_domain_wordwide_anova_and_ybare_closer.svg", build_fig206_exp659_661(r659, r660, r661)),
+        (FIGURES_DIR / "fig207_exp662_664_ybare_enclitic_hand2_ain_and_12d_boundary_map.svg", build_fig207_exp662_664(r662, r663, r664)),
     ]
     written = []
     for path, content in outputs:

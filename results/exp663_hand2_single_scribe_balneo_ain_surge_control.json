@@ -1,0 +1,378 @@
+{
+  "experiment": "Exp663: Single-Scribe Hand-2 Control on Balneo's Unique -ain Surge",
+  "hand2_3section": {
+    "all_tokens": {
+      "B": {
+        "aiin": 371,
+        "ain": 428,
+        "n": 799,
+        "aiin_pct": 46.43
+      },
+      "H_B": {
+        "aiin": 265,
+        "ain": 63,
+        "n": 328,
+        "aiin_pct": 80.79
+      },
+      "C": {
+        "aiin": 90,
+        "ain": 21,
+        "n": 111,
+        "aiin_pct": 81.08
+      }
+    },
+    "prose_only": {
+      "B": {
+        "aiin": 367,
+        "ain": 425,
+        "n": 792,
+        "aiin_pct": 46.34
+      },
+      "H_B": {
+        "aiin": 265,
+        "ain": 63,
+        "n": 328,
+        "aiin_pct": 80.79
+      },
+      "C": {
+        "aiin": 66,
+        "ain": 18,
+        "n": 84,
+        "aiin_pct": 78.57
+      }
+    },
+    "B_vs_HB_all": {
+      "ain_or": 4.853,
+      "p": 1.397e-27
+    },
+    "B_vs_HB_prose": {
+      "ain_or": 4.871,
+      "p": 1.194e-27
+    },
+    "B_vs_Cosmo_all": {
+      "ain_or": 4.944,
+      "p": 2.743e-12
+    },
+    "Cosmo_vs_HB_all": {
+      "ain_or": 0.981,
+      "p": 1.0
+    },
+    "odd_replication": {
+      "B": {
+        "aiin": 185,
+        "ain": 221,
+        "n": 406,
+        "aiin_pct": 45.57
+      },
+      "H_B": {
+        "aiin": 148,
+        "ain": 38,
+        "n": 186,
+        "aiin_pct": 79.57
+      },
+      "ain_or": 4.653,
+      "p": 3.202e-15
+    },
+    "even_replication": {
+      "B": {
+        "aiin": 186,
+        "ain": 207,
+        "n": 393,
+        "aiin_pct": 47.33
+      },
+      "H_B": {
+        "aiin": 117,
+        "ain": 25,
+        "n": 142,
+        "aiin_pct": 82.39
+      },
+      "ain_or": 5.208,
+      "p": 9.945e-14
+    }
+  },
+  "top_balneo_stems": [
+    "qok",
+    "d",
+    "ok",
+    "s",
+    "",
+    "ot",
+    "olk",
+    "qot",
+    "k",
+    "r"
+  ],
+  "leave_top_k_out": {
+    "all_stems": {
+      "dropped": [],
+      "balneo": {
+        "aiin": 371,
+        "ain": 428,
+        "n": 799,
+        "aiin_pct": 46.43
+      },
+      "herbal_b": {
+        "aiin": 265,
+        "ain": 63,
+        "n": 328,
+        "aiin_pct": 80.79
+      },
+      "ain_or": 4.853,
+      "p": 1.397e-27
+    },
+    "drop_top1_qok": {
+      "dropped": [
+        "qok"
+      ],
+      "balneo": {
+        "aiin": 290,
+        "ain": 268,
+        "n": 558,
+        "aiin_pct": 51.97
+      },
+      "herbal_b": {
+        "aiin": 253,
+        "ain": 60,
+        "n": 313,
+        "aiin_pct": 80.83
+      },
+      "ain_or": 3.897,
+      "p": 6.605e-18
+    },
+    "drop_top2": {
+      "dropped": [
+        "d",
+        "qok"
+      ],
+      "balneo": {
+        "aiin": 209,
+        "ain": 228,
+        "n": 437,
+        "aiin_pct": 47.83
+      },
+      "herbal_b": {
+        "aiin": 198,
+        "ain": 54,
+        "n": 252,
+        "aiin_pct": 78.57
+      },
+      "ain_or": 4.0,
+      "p": 8.624e-16
+    },
+    "drop_top3": {
+      "dropped": [
+        "d",
+        "ok",
+        "qok"
+      ],
+      "balneo": {
+        "aiin": 178,
+        "ain": 188,
+        "n": 366,
+        "aiin_pct": 48.63
+      },
+      "herbal_b": {
+        "aiin": 173,
+        "ain": 46,
+        "n": 219,
+        "aiin_pct": 79.0
+      },
+      "ain_or": 3.972,
+      "p": 1.501e-13
+    },
+    "drop_top5": {
+      "dropped": [
+        "",
+        "d",
+        "ok",
+        "qok",
+        "s"
+      ],
+      "balneo": {
+        "aiin": 113,
+        "ain": 152,
+        "n": 265,
+        "aiin_pct": 42.64
+      },
+      "herbal_b": {
+        "aiin": 103,
+        "ain": 35,
+        "n": 138,
+        "aiin_pct": 74.64
+      },
+      "ain_or": 3.959,
+      "p": 7.228e-10
+    },
+    "drop_top8": {
+      "dropped": [
+        "",
+        "d",
+        "ok",
+        "olk",
+        "ot",
+        "qok",
+        "qot",
+        "s"
+      ],
+      "balneo": {
+        "aiin": 81,
+        "ain": 83,
+        "n": 164,
+        "aiin_pct": 49.39
+      },
+      "herbal_b": {
+        "aiin": 96,
+        "ain": 32,
+        "n": 128,
+        "aiin_pct": 75.0
+      },
+      "ain_or": 3.074,
+      "p": 1.222e-05
+    }
+  },
+  "shared_stem_paired_h2": {
+    "n_stems": 12,
+    "n_shift_toward_ain": 12,
+    "mean_delta_aiin_pp": -36.19,
+    "wilcoxon_p": 0.0004883,
+    "stems": [
+      {
+        "stem": "qok",
+        "b_aiin_pct": 33.61,
+        "b_n": 241,
+        "hb_aiin_pct": 80.0,
+        "hb_n": 15,
+        "delta_aiin_pp": -46.39,
+        "ain_or": 7.901,
+        "p": 0.0004961
+      },
+      {
+        "stem": "d",
+        "b_aiin_pct": 66.94,
+        "b_n": 121,
+        "hb_aiin_pct": 90.16,
+        "hb_n": 61,
+        "delta_aiin_pp": -23.22,
+        "ain_or": 4.527,
+        "p": 0.0005352
+      },
+      {
+        "stem": "<bare>",
+        "b_aiin_pct": 70.0,
+        "b_n": 50,
+        "hb_aiin_pct": 84.51,
+        "hb_n": 71,
+        "delta_aiin_pp": -14.51,
+        "ain_or": 2.338,
+        "p": 0.07255
+      },
+      {
+        "stem": "ok",
+        "b_aiin_pct": 43.66,
+        "b_n": 71,
+        "hb_aiin_pct": 75.76,
+        "hb_n": 33,
+        "delta_aiin_pp": -32.1,
+        "ain_or": 4.032,
+        "p": 0.002937
+      },
+      {
+        "stem": "s",
+        "b_aiin_pct": 58.82,
+        "b_n": 51,
+        "hb_aiin_pct": 100.0,
+        "hb_n": 10,
+        "delta_aiin_pp": -41.18,
+        "ain_or": Infinity,
+        "p": 0.01129
+      },
+      {
+        "stem": "ot",
+        "b_aiin_pct": 34.29,
+        "b_n": 35,
+        "hb_aiin_pct": 57.14,
+        "hb_n": 7,
+        "delta_aiin_pp": -22.86,
+        "ain_or": 2.556,
+        "p": 0.3971
+      },
+      {
+        "stem": "olk",
+        "b_aiin_pct": 21.21,
+        "b_n": 33,
+        "hb_aiin_pct": 100.0,
+        "hb_n": 3,
+        "delta_aiin_pp": -78.79,
+        "ain_or": Infinity,
+        "p": 0.01681
+      },
+      {
+        "stem": "k",
+        "b_aiin_pct": 33.33,
+        "b_n": 21,
+        "hb_aiin_pct": 77.78,
+        "hb_n": 9,
+        "delta_aiin_pp": -44.44,
+        "ain_or": 7.0,
+        "p": 0.04568
+      },
+      {
+        "stem": "yk",
+        "b_aiin_pct": 40.0,
+        "b_n": 5,
+        "hb_aiin_pct": 63.64,
+        "hb_n": 11,
+        "delta_aiin_pp": -23.64,
+        "ain_or": 2.625,
+        "p": 0.5962
+      },
+      {
+        "stem": "ol",
+        "b_aiin_pct": 66.67,
+        "b_n": 9,
+        "hb_aiin_pct": 100.0,
+        "hb_n": 5,
+        "delta_aiin_pp": -33.33,
+        "ain_or": Infinity,
+        "p": 0.2582
+      },
+      {
+        "stem": "or",
+        "b_aiin_pct": 25.0,
+        "b_n": 4,
+        "hb_aiin_pct": 57.14,
+        "hb_n": 7,
+        "delta_aiin_pp": -32.14,
+        "ain_or": 4.0,
+        "p": 0.5455
+      },
+      {
+        "stem": "chk",
+        "b_aiin_pct": 25.0,
+        "b_n": 4,
+        "hb_aiin_pct": 66.67,
+        "hb_n": 3,
+        "delta_aiin_pp": -41.67,
+        "ain_or": 6.0,
+        "p": 0.4857
+      }
+    ]
+  },
+  "hand3_control": {
+    "S": {
+      "aiin": 1288,
+      "ain": 725,
+      "n": 2013,
+      "aiin_pct": 63.98
+    },
+    "H_B": {
+      "aiin": 79,
+      "ain": 39,
+      "n": 118,
+      "aiin_pct": 66.95
+    },
+    "ain_or": 1.14,
+    "p": 0.5543
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 661,
-  "n_edges": 963,
+  "n_nodes": 664,
+  "n_edges": 967,
   "status_counts": {
     "refuted": 40,
-    "supported": 529,
+    "supported": 532,
     "null": 74,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 784,
+    "derived_from": 788,
     "refutes": 15,
     "synthesizes": 132,
     "narrows": 32
@@ -15562,6 +15562,11 @@
           "exp_id": "Exp541",
           "exp_num": 541,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp662",
+          "exp_num": 662,
+          "relation": "derived_from"
         }
       ]
     },
@@ -22207,7 +22212,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp663",
+          "exp_num": 663,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp660",
@@ -22242,7 +22253,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp664",
+          "exp_num": 664,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp661",
@@ -22272,6 +22289,88 @@
         {
           "exp_id": "Exp657",
           "exp_num": 657,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp662",
+          "exp_num": 662,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp662",
+      "exp_num": 662,
+      "title": "Exp662: Peeling Line-Final Pure -y_bare — Stem-Collapse vs Independent Lexical Class",
+      "headline": "Exp662 (堅実1・W4): Peeling Line-Final Pure `-y_bare` — Stem-Collapse vs Independent Lexical Class ==================================================================================================",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 207",
+      "script": "src/exp662_peeling_line_final_pure_ybare_stem_collapse.py",
+      "parents": [
+        {
+          "exp_id": "Exp470",
+          "exp_num": 470,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp661",
+          "exp_num": 661,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp663",
+      "exp_num": 663,
+      "title": "Exp663: Single-Scribe Hand-2 Control on Balneo's Unique -ain Surge",
+      "headline": "Exp663 (堅実2・W3/W4): Single-Scribe Hand-2 Control on Balneo's Unique 53.6% `-ain` Surge (Exp659) ==================================================================================================",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 207",
+      "script": "src/exp663_hand2_single_scribe_balneo_ain_surge_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp659",
+          "exp_num": 659,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp664",
+      "exp_num": 664,
+      "title": "Exp664 (勝負手): Zero-Shot De-Scribalized 12D Pure-Domain Projection of All Boundary & Enigmatic Folios",
+      "headline": "Exp664 (勝負手・W3/W4): Zero-Shot De-Scribalized 12D Pure-Domain Classifier (Exp660) Projected Onto All Unmapped / Boundary / Diagram / Enigmatic Folios",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 207",
+      "script": "src/exp664_zeroshot_12d_pure_domain_boundary_folios.py",
+      "parents": [
+        {
+          "exp_id": "Exp660",
+          "exp_num": 660,
           "relation": "derived_from"
         }
       ],
@@ -28409,6 +28508,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp470",
+      "target": "Exp662",
+      "source_num": 470,
+      "target_num": 662,
+      "relation": "derived_from",
+      "note": "Cited in Exp662 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp471",
       "target": "Exp472",
       "source_num": 471,
@@ -30944,6 +31052,33 @@
       "target_num": 660,
       "relation": "synthesizes",
       "note": "660-Experiment Milestone: Word-wide 25-feature orthogonal ANOVA (10 prefixes + 5 internal + 10 suffixes) proves CurB Prefix+Int Sec|Scr 5.61x Scr|Sec (qo- +60.2% p=2.1e-15; 0/15 pure-scribe), making -in_n the SOLE pure-scribe feature word-wide (PureDomain_5Suf H2->H3=1.0000, Combined 5-Sec LOFO=81.7%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp659",
+      "target": "Exp663",
+      "source_num": 659,
+      "target_num": 663,
+      "relation": "derived_from",
+      "note": "100% single-scribe Hand-2 control proves Balneo's -ain surge flips 12/12 shared stems (Wilcoxon p=4.9e-4; Balneo 46.4% vs Herbal-B 80.8% p=1.4e-27 & Q14 Cosmo 81.1% p=1.00; holds after dropping Top-8 stems p=1.2e-5; Hand-3 Stars vs Herbal-B control p=0.55 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp660",
+      "target": "Exp664",
+      "source_num": 660,
+      "target_num": 664,
+      "relation": "derived_from",
+      "note": "Zero-shot projection of de-scribalized 12D Pure-Domain 5-section classifier (82.4% LOFO, O->E r=+0.939) onto 39 boundary/diagram/text-only folios shows strong group coherence (+0.204, perm p=0.0005, 71.8% O/E agreement): <fRos>->H_B (+0.61), Hand-2 starred f86v6->S (+0.61), f76r->B (+0.90), f66r/v->H_B (+0.64/+0.87), Astro 5/8->P",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp661",
+      "target": "Exp662",
+      "source_num": 661,
+      "target_num": 662,
+      "relation": "derived_from",
+      "note": "Peeling line-final pure -y_bare collapses 67.9% into attested interior words (OR=1.51 vs interior p=2.2e-6; OR=1.96 vs -dy/-ey p=5.7e-10), driven by a 6.03x surge of enclitic -y appended onto complete -l/-r/-n words (37.7% vs 9.1% p=6.5e-70; 24/27 paired stems OR=5.19 p=2.3e-57; ar->ary 88.9% OR=102, ol->oly 69.6% OR=27.4)",
       "evidence_source": "curated"
     }
   ]

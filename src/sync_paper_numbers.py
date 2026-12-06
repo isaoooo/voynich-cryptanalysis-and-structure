@@ -539,6 +539,9 @@ def sync_paper_numbers() -> Path:
     r659 = load("exp659_aiin_vs_ain_minimal_pairs_domain_position_and_syntax.json")
     r660 = load("exp660_660exp_milestone_prefix_and_gallows_5x9_anova_and_loso.json")
     r661 = load("exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test.json")
+    r662 = load("exp662_peeling_line_final_pure_ybare_stem_collapse.json")
+    r663 = load("exp663_hand2_single_scribe_balneo_ain_surge_control.json")
+    r664 = load("exp664_zeroshot_12d_pure_domain_boundary_folios.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1245,6 +1248,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixFiveNineAiinChi}}{{{r659['section_profile']['8section_chi2']:.1f}}}",
         f"\\newcommand{{\\ExpSixSixZeroCombLofo}}{{{r660['loso_and_lofo_benchmark']['Combined_WordWide_Domain']['5sec_lofo_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpSixSixOneYbareOr}}{{{r661['prefix_by_prefix_wlast']['pooled_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixSixTwoLrnOr}}{{{r662['pre_y_groups']['complete_lrn']['or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixSixThreeHtwoAinOr}}{{{r663['hand2_3section']['B_vs_HB_all']['ain_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixSixFourLofoPct}}{{{r664['training_5sec']['lofo_zcos_pct']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

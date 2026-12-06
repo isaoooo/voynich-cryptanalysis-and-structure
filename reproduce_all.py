@@ -677,6 +677,9 @@ from exp658_loso_unseen_scribe_pure_domain_5suffixes_cross_scribe_generalization
 from exp659_aiin_vs_ain_minimal_pairs_domain_position_and_syntax import run_exp659
 from exp660_660exp_milestone_prefix_and_gallows_5x9_anova_and_loso import run_exp660
 from exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test import run_exp661
+from exp662_peeling_line_final_pure_ybare_stem_collapse import run_exp662
+from exp663_hand2_single_scribe_balneo_ain_surge_control import run_exp663
+from exp664_zeroshot_12d_pure_domain_boundary_folios import run_exp664
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -686,7 +689,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.86.0 — 661 Experiments, 206 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.87.0 — 664 Experiments, 207 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1365,6 +1368,9 @@ def main():
     r659 = run_exp659()
     r660 = run_exp660()
     r661 = run_exp661()
+    r662 = run_exp662()
+    r663 = run_exp663()
+    r664 = run_exp664()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2231,6 +2237,9 @@ def main():
             "exp659_aiin_8sec_chi2": r659["section_profile"]["8section_chi2"],
             "exp660_combined_5sec_lofo_pct": r660["loso_and_lofo_benchmark"]["Combined_WordWide_Domain"]["5sec_lofo_pct"],
             "exp661_ybare_7pref_wlast_or": r661["prefix_by_prefix_wlast"]["pooled_or"],
+            "exp662_ybare_complete_lrn_or": r662["pre_y_groups"]["complete_lrn"]["or"],
+            "exp663_hand2_balneo_vs_hb_ain_or": r663["hand2_3section"]["B_vs_HB_all"]["ain_or"],
+            "exp664_12d_5sec_lofo_pct": r664["training_5sec"]["lofo_zcos_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
