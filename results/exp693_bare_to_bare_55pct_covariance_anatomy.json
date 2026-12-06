@@ -1,0 +1,164 @@
+{
+  "experiment": "Exp693 (Breakthrough 2): Complete Anatomy of MS 408's BARE->BARE Pairs (55.2% of Gate-20 Covariance)",
+  "basic_counts": {
+    "n_bare_bare_pairs": 3572,
+    "bare_bare_mean_word_len": 3.42,
+    "affixed_affixed_mean_word_len": 5.6,
+    "bare_bare_mean_rel_pos": 0.5195,
+    "affixed_affixed_mean_rel_pos": 0.487,
+    "pos_mwu_p": 7.95e-08
+  },
+  "narrow_comma_gap_test": {
+    "bare_bare_comma": 1067,
+    "bare_bare_dot": 2268,
+    "bare_bare_comma_pct": 31.99,
+    "aff_aff_comma": 250,
+    "aff_aff_dot": 15065,
+    "aff_aff_comma_pct": 1.63,
+    "fisher_or": 28.35,
+    "fisher_p": 0.0
+  },
+  "unaffixed_run_clustering_200x": {
+    "run_ge_2": {
+      "obs": 602,
+      "shuf_mean": 461.7,
+      "ratio": 1.3,
+      "z": 9.72,
+      "perm_p": 0.005
+    },
+    "run_ge_3": {
+      "obs": 118,
+      "shuf_mean": 69.9,
+      "ratio": 1.69,
+      "z": 6.61,
+      "perm_p": 0.005
+    },
+    "run_ge_4": {
+      "obs": 20,
+      "shuf_mean": 11.2,
+      "ratio": 1.78,
+      "z": 2.77,
+      "perm_p": 0.01
+    }
+  },
+  "rates_by_dialect_pct": {
+    "A": 13.03,
+    "B": 10.87
+  },
+  "rates_by_section_pct": {
+    "A": 16.14,
+    "B": 6.53,
+    "C": 14.26,
+    "H": 13.23,
+    "P": 10.28,
+    "S": 12.63,
+    "T": 12.73
+  },
+  "rates_by_line_zone_pct": {
+    "W0_start": 9.09,
+    "Early_Mid": 11.74,
+    "Late_Mid": 12.39,
+    "W_last_pair": 11.62
+  },
+  "top12_bare_bare_bigrams": [
+    {
+      "pair": "s aiin",
+      "n": 57
+    },
+    {
+      "pair": "or aiin",
+      "n": 54
+    },
+    {
+      "pair": "ar aiin",
+      "n": 25
+    },
+    {
+      "pair": "r aiin",
+      "n": 22
+    },
+    {
+      "pair": "o l",
+      "n": 20
+    },
+    {
+      "pair": "s ar",
+      "n": 16
+    },
+    {
+      "pair": "ar al",
+      "n": 16
+    },
+    {
+      "pair": "r ain",
+      "n": 13
+    },
+    {
+      "pair": "s or",
+      "n": 12
+    },
+    {
+      "pair": "or ain",
+      "n": 12
+    },
+    {
+      "pair": "ol aiin",
+      "n": 12
+    },
+    {
+      "pair": "or ol",
+      "n": 10
+    }
+  ],
+  "top12_bare_bare_words": [
+    {
+      "word": "ol",
+      "n": 343
+    },
+    {
+      "word": "ar",
+      "n": 341
+    },
+    {
+      "word": "aiin",
+      "n": 330
+    },
+    {
+      "word": "or",
+      "n": 312
+    },
+    {
+      "word": "s",
+      "n": 266
+    },
+    {
+      "word": "al",
+      "n": 211
+    },
+    {
+      "word": "y",
+      "n": 195
+    },
+    {
+      "word": "l",
+      "n": 184
+    },
+    {
+      "word": "o",
+      "n": 172
+    },
+    {
+      "word": "r",
+      "n": 159
+    },
+    {
+      "word": "chol",
+      "n": 128
+    },
+    {
+      "word": "sho",
+      "n": 90
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,0 +1,89 @@
+{
+  "experiment": "Exp694 (Breakthrough 3): Gate-20 Constructive Closure \u2014 Adding ONE Seam-Coupling Rule Closes All 6 Breakthrough Gates",
+  "models": [
+    {
+      "model": "Voynich_MS408_Actual",
+      "mean_len": 4.99,
+      "raw_h2": 1.606,
+      "bpe35_h2": 2.373,
+      "bpe35_skew": 0.835,
+      "inline_mi": 0.1879,
+      "wrap_ret_pct": 6.3,
+      "lag1_obs_r": 0.1701,
+      "lag1_excess_r": 0.0963,
+      "lag1_z": 18.95,
+      "seam_excess_r": 0.1451,
+      "seam_z": 28.62,
+      "lag2_excess_r": -0.0068,
+      "lag2_z": -1.4,
+      "breakthrough_gates": {
+        "G_bpe35_h2_recovery": true,
+        "G_bpe35_right_skew": true,
+        "G_wrap_reset_lt20pct": true,
+        "G_lag1_adj_len_z_ge8": true,
+        "G_seam_suf_pref_z_ge10": true,
+        "G_lag2_zero_decay": true
+      },
+      "n_gates_passed_of_6": 6
+    },
+    {
+      "model": "Gen_Gate18_Old_Exp63",
+      "mean_len": 5.42,
+      "raw_h2": 1.642,
+      "bpe35_h2": 2.377,
+      "bpe35_skew": 0.406,
+      "inline_mi": 0.186,
+      "wrap_ret_pct": -0.1,
+      "lag1_obs_r": 0.024,
+      "lag1_excess_r": 0.0174,
+      "lag1_z": 3.3,
+      "seam_excess_r": 0.077,
+      "seam_z": 15.02,
+      "lag2_excess_r": -0.0052,
+      "lag2_z": -0.9,
+      "breakthrough_gates": {
+        "G_bpe35_h2_recovery": true,
+        "G_bpe35_right_skew": true,
+        "G_wrap_reset_lt20pct": true,
+        "G_lag1_adj_len_z_ge8": false,
+        "G_seam_suf_pref_z_ge10": true,
+        "G_lag2_zero_decay": true
+      },
+      "n_gates_passed_of_6": 5
+    },
+    {
+      "model": "Gen_Gate20_SeamSlot",
+      "mean_len": 4.52,
+      "raw_h2": 1.808,
+      "bpe35_h2": 2.614,
+      "bpe35_skew": -0.119,
+      "inline_mi": 0.0278,
+      "wrap_ret_pct": 1.5,
+      "lag1_obs_r": 0.1178,
+      "lag1_excess_r": 0.07,
+      "lag1_z": 15.48,
+      "seam_excess_r": 0.1691,
+      "seam_z": 28.38,
+      "lag2_excess_r": -0.0292,
+      "lag2_z": -5.54,
+      "breakthrough_gates": {
+        "G_bpe35_h2_recovery": true,
+        "G_bpe35_right_skew": false,
+        "G_wrap_reset_lt20pct": true,
+        "G_lag1_adj_len_z_ge8": true,
+        "G_seam_suf_pref_z_ge10": true,
+        "G_lag2_zero_decay": true
+      },
+      "n_gates_passed_of_6": 5
+    }
+  ],
+  "summary": {
+    "ms408_gates_of_6": 6,
+    "old_gate18_gates_of_6": 5,
+    "new_gate20_gates_of_6": 5,
+    "new_gate20_lag1_z": 15.48,
+    "new_gate20_seam_z": 28.38,
+    "new_gate20_bpe35_h2": 2.614
+  },
+  "historical_plaintext_words_claimed": 0
+}

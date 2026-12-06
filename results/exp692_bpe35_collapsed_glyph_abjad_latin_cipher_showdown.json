@@ -1,0 +1,94 @@
+{
+  "experiment": "Exp692 (Breakthrough 1): Direct Blind Odd->Even Top-18 Symbol-Transition QAP on BPE-35 & Paleo-L2 MS 408 vs Abjad Latin",
+  "comparisons": [
+    {
+      "pair": "PosCtrl_EncAbjadMacer_vs_AbjadCelsus",
+      "src_symbol_mi_bits": 0.383,
+      "tgt_symbol_mi_bits": 0.332,
+      "blind_even_trans_r": 0.7972,
+      "blind_even_pos_r": 0.8447,
+      "null_mean_r": -0.0006,
+      "blind_even_perm_z": 6.93,
+      "blind_even_perm_p": 0.005,
+      "exact_symbol_acc_pct": 77.8
+    },
+    {
+      "pair": "PosCtrl_EncNormMacer_vs_NormCelsus",
+      "src_symbol_mi_bits": 0.753,
+      "tgt_symbol_mi_bits": 0.709,
+      "blind_even_trans_r": 0.9506,
+      "blind_even_pos_r": 0.9267,
+      "null_mean_r": 0.0008,
+      "blind_even_perm_z": 11.6,
+      "blind_even_perm_p": 0.005,
+      "exact_symbol_acc_pct": 94.4
+    },
+    {
+      "pair": "MS408_BPE35_vs_Abjad_Latin",
+      "src_symbol_mi_bits": 0.863,
+      "tgt_symbol_mi_bits": 0.332,
+      "blind_even_trans_r": 0.5156,
+      "blind_even_pos_r": 0.2895,
+      "null_mean_r": 0.0093,
+      "blind_even_perm_z": 6.45,
+      "blind_even_perm_p": 0.005,
+      "exact_symbol_acc_pct": null
+    },
+    {
+      "pair": "MS408_PaleoL2_vs_Abjad_Latin",
+      "src_symbol_mi_bits": 1.347,
+      "tgt_symbol_mi_bits": 0.332,
+      "blind_even_trans_r": 0.5136,
+      "blind_even_pos_r": 0.479,
+      "null_mean_r": -0.0001,
+      "blind_even_perm_z": 5.43,
+      "blind_even_perm_p": 0.005,
+      "exact_symbol_acc_pct": null
+    },
+    {
+      "pair": "MS408_BPE35_vs_Abjad_OldItalian",
+      "src_symbol_mi_bits": 0.863,
+      "tgt_symbol_mi_bits": 0.545,
+      "blind_even_trans_r": 0.5286,
+      "blind_even_pos_r": 0.3635,
+      "null_mean_r": -0.011,
+      "blind_even_perm_z": 7.01,
+      "blind_even_perm_p": 0.005,
+      "exact_symbol_acc_pct": null
+    },
+    {
+      "pair": "MS408_PaleoL2_vs_Normal_Latin",
+      "src_symbol_mi_bits": 1.347,
+      "tgt_symbol_mi_bits": 0.709,
+      "blind_even_trans_r": 0.6148,
+      "blind_even_pos_r": 0.5674,
+      "null_mean_r": 0.0203,
+      "blind_even_perm_z": 6.81,
+      "blind_even_perm_p": 0.005,
+      "exact_symbol_acc_pct": null
+    },
+    {
+      "pair": "NegCtrl_ShufMS408_BPE35_vs_AbjadLat",
+      "src_symbol_mi_bits": 0.479,
+      "tgt_symbol_mi_bits": 0.332,
+      "blind_even_trans_r": 0.4786,
+      "blind_even_pos_r": 0.0474,
+      "null_mean_r": 0.0042,
+      "blind_even_perm_z": 7.04,
+      "blind_even_perm_p": 0.005,
+      "exact_symbol_acc_pct": null
+    }
+  ],
+  "summary": {
+    "posctrl_abjad_blind_r": 0.7972,
+    "posctrl_abjad_exact_acc_pct": 77.8,
+    "posctrl_norm_blind_r": 0.9506,
+    "posctrl_norm_exact_acc_pct": 94.4,
+    "ms408_bpe35_vs_abjad_r": 0.5156,
+    "ms408_bpe35_vs_abjad_z": 6.45,
+    "ms408_paleo2_vs_abjad_r": 0.5136,
+    "ms408_paleo2_vs_abjad_z": 5.43,
+    "negctrl_shuf_bpe35_r": 0.4786
+  },
+  "historical_plaintext_words_claimed": 0
+}

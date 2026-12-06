@@ -19891,6 +19891,85 @@ def build_fig216_exp689_691(r689: dict, r690: dict, r691: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig217_exp692_694(r692: dict, r693: dict, r694: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 217: BPE-35/Paleo-L2 Direct Abjad Cipher Falsification (exp692), BARE->BARE 28.4x Narrow Comma Gap Discovery (exp693) & Gate-20 Closure (exp694)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 217 — BPE-35 Abjad Falsification (exp692), BARE-&gt;BARE 28.4x Comma Gap Discovery (exp693) &amp; Gate-20 Closure (exp694)</text>')
+    lines.append('  <text x="28" y="53" class="note">BPE-35 MS408 fails 1:1 Abjad QAP (+0.52 vs Shuf +0.48 vs PosCtrl +0.80..+0.95); 32.0% of BARE-&gt;BARE pairs are narrow comma `,` gaps (OR=28.35, p&lt;1e-300)!</text>')
+
+    # Panel A (Top-Left): Exp692 Direct Blind Top-18 Symbol QAP (PosCtrl vs MS408 vs NegCtrl)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp692: Blind Top-18 Symbol QAP on BPE-35 &amp; Paleo-L2</text>')
+    for i, c in enumerate(r692["comparisons"]):
+        yc = 110 + i * 20
+        rv = c["blind_even_trans_r"]
+        bw = max(4.0, rv * 160.0)
+        col = "#059669" if "PosCtrl" in c["pair"] else ("#94a3b8" if "NegCtrl" in c["pair"] else "#dc2626")
+        nm = c["pair"].replace("PosCtrl_", "Pos:").replace("NegCtrl_", "Neg:").replace("_vs_", " v ")
+        lines.append(f'  <text x="166" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.4px;fill:#1e293b">{nm[:25]}</text>')
+        lines.append(f'  <rect x="170" y="{yc - 4}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        acc_t = f" ({c['exact_symbol_acc_pct']:.0f}%)" if c["exact_symbol_acc_pct"] is not None else ""
+        lines.append(f'  <text x="{175 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px;fill:#0f172a">r={rv:+.3f} | Pos={c["blind_even_pos_r"]:+.2f}{acc_t}</text>')
+    lines.append('  <text x="40" y="261" class="val" style="font-size:5.6px;fill:#dc2626">Falsified: BPE-35 MS408 (+0.516) barely beats Shuf NegCtrl (+0.479) vs PosCtrl (+0.797..+0.951)!</text>')
+
+    # Panel B (Bottom-Left): Exp693 BARE->BARE 28.35x Narrow Comma Gap & Run Clustering
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp693: BARE-&gt;BARE Anatomy — 28.35x Narrow Comma `,` Gaps!</text>')
+    cm = r693["narrow_comma_gap_test"]
+    runs = r693["unaffixed_run_clustering_200x"]
+    rows_b = [
+        ("BARE-&gt;BARE `,` Gap", cm["bare_bare_comma_pct"], f"{cm['bare_bare_comma_pct']:.2f}% ({cm['bare_bare_comma']}/{cm['bare_bare_comma']+cm['bare_bare_dot']})", "#dc2626"),
+        ("Aff-&gt;Aff `,` Gap", cm["aff_aff_comma_pct"], f"{cm['aff_aff_comma_pct']:.2f}% ({cm['aff_aff_comma']}/{cm['aff_aff_comma']+cm['aff_aff_dot']}) | OR=28.35!", "#2563eb"),
+    ]
+    for i, (lbl, val, txt, col) in enumerate(rows_b):
+        yc = 328 + i * 26
+        bw = max(4.0, (val / 35.0) * 155.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="155" y="{yc - 5}" width="{bw:.1f}" height="10" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{160 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:#0f172a">{txt}</text>')
+    lines.append('  <line x1="38" y1="376" x2="440" y2="376" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="40" y="395" class="val" style="font-size:5.8px;fill:#dc2626">Unaffixed Run Clustering (200x Line Shuffle): 2+ ({runs["run_ge_2"]["ratio"]}x, z={runs["run_ge_2"]["z"]:+.1f}), 3+ ({runs["run_ge_3"]["ratio"]}x, z={runs["run_ge_3"]["z"]:+.1f}), 4+ ({runs["run_ge_4"]["ratio"]}x)!</text>')
+    lines.append('  <text x="40" y="414" class="axis" style="font-size:5.7px;fill:#0f172a">Top BARE-&gt;BARE bigrams: s aiin (57), or aiin (54), ar aiin (25), r aiin (22), o l (20).</text>')
+    lines.append('  <text x="40" y="432" class="axis" style="font-size:5.7px;fill:#0f172a">Mean length: BARE-&gt;BARE 3.42 ch vs Aff-&gt;Aff 5.60 ch | Late bias (0.520 vs 0.487, p=8e-8).</text>')
+    lines.append('  <text x="40" y="452" class="val" style="font-size:5.7px;fill:#059669">Breakthrough Lead: 1/3 of BARE-&gt;BARE pairs are narrow `,` internal word splits!</text>')
+    lines.append('  <text x="40" y="470" class="axis" style="font-size:5.6px;fill:#64748b">Next test (Exp695): Does fusing `,` gaps erase adj_len_r=+0.170 or does true signal remain?</text>')
+
+    # Panel C (Right): Exp694 Gate-20 Constructive Closure Table
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp694: Gate-20 Constructive Closure (Old G18 vs Seam G20)</text>')
+    lines.append('  <text x="482" y="109" class="axis" style="font-size:5.9px;fill:#64748b">Adding ONE Seam rule (Suf_i-&gt;Pref_{i+1}) lifts L1_z from +3.3 to +15.5!</text>')
+    lines.append('  <text x="482" y="134" class="val" style="font-size:5.7px;fill:#475569">Model                  Len    h2   BPEh2  Wrap%   L1_z   Sm_z  Gates</text>')
+    lines.append('  <line x1="480" y1="140" x2="884" y2="140" stroke="#cbd5e1" stroke-width="1"/>')
+    for i, m in enumerate(r694["models"]):
+        yc = 166 + i * 44
+        bg = "#fef2f2" if i == 0 else ("#f1f5f9" if i == 1 else "#ecfdf5")
+        col = "#dc2626" if i == 0 else ("#475569" if i == 1 else "#059669")
+        lines.append(f'  <rect x="480" y="{yc - 15}" width="404" height="32" rx="3" fill="{bg}" stroke="#e2e8f0" stroke-width="0.6"/>')
+        lines.append(f'  <text x="486" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{col}">{m["model"][:20]}</text>')
+        lines.append(f'  <text x="606" y="{yc + 4}" class="axis" style="font-size:5.6px;fill:#0f172a">{m["mean_len"]:4.2f}</text>')
+        lines.append(f'  <text x="638" y="{yc + 4}" class="axis" style="font-size:5.6px;fill:#0f172a">{m["raw_h2"]:4.2f}</text>')
+        lines.append(f'  <text x="674" y="{yc + 4}" class="val" style="font-size:5.6px;fill:{col}">{m["bpe35_h2"]:4.2f}</text>')
+        lines.append(f'  <text x="714" y="{yc + 4}" class="axis" style="font-size:5.6px;fill:#0f172a">{m["wrap_ret_pct"]:4.1f}%</text>')
+        lines.append(f'  <text x="756" y="{yc + 4}" class="val" style="font-size:5.6px;fill:{col}">{m["lag1_z"]:+5.1f}</text>')
+        lines.append(f'  <text x="798" y="{yc + 4}" class="val" style="font-size:5.6px;fill:{col}">{m["seam_z"]:+5.1f}</text>')
+        lines.append(f'  <text x="846" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{col}">{m["n_gates_passed_of_6"]}/6</text>')
+
+    lines.append('  <line x1="480" y1="306" x2="884" y2="306" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="330" class="val" style="font-size:6.0px;fill:#059669">Breakthrough Synthesis (Exp692–694):</text>')
+    lines.append('  <text x="482" y="352" class="axis" style="font-size:5.8px;fill:#0f172a">1. BPE-35 MS408 is NOT a 1:1 Abjad Latin cipher (+0.516 vs Shuf +0.479).</text>')
+    lines.append('  <text x="482" y="372" class="axis" style="font-size:5.8px;fill:#dc2626">2. 32.0% of BARE-&gt;BARE pairs are narrow `,` comma gaps (28.35x Aff-&gt;Aff)!</text>')
+    lines.append('  <text x="482" y="392" class="axis" style="font-size:5.8px;fill:#0f172a">3. Adding ONE Seam rule raises Gen L1_z from +3.3 -&gt; +15.5 (Sm_z +28.4).</text>')
+    lines.append('  <text x="482" y="412" class="axis" style="font-size:5.8px;fill:#2563eb">4. Immediate next step (Exp695): Fuse ALL `,` commas &amp; test IT2a-n!</text>')
+    lines.append('  <text x="482" y="470" class="axis" style="font-size:5.7px;fill:#64748b">0 unproven historical plaintext words claimed across all 694 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.97.0 (Exp692-694): BPE-35 Abjad 1:1 cipher falsified; 32% of BARE-&gt;BARE pairs are narrow comma `,` gaps (OR=28.35); Seam rule lifts L1_z +3.3-&gt;+15.5.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -20571,6 +20650,9 @@ def generate_figures() -> list[Path]:
     r689 = json.loads((RESULTS_DIR / "exp689_4channel_affix_length_coupling_and_top_drivers.json").read_text(encoding="utf-8"))
     r690 = json.loads((RESULTS_DIR / "exp690_690exp_milestone_bpe35_collapsed_ms408_rediagnosis.json").read_text(encoding="utf-8"))
     r691 = json.loads((RESULTS_DIR / "exp691_nonlinguistic_and_diverse_corpora_lag1_adj_len_showdown.json").read_text(encoding="utf-8"))
+    r692 = json.loads((RESULTS_DIR / "exp692_bpe35_collapsed_glyph_abjad_latin_cipher_showdown.json").read_text(encoding="utf-8"))
+    r693 = json.loads((RESULTS_DIR / "exp693_bare_to_bare_55pct_covariance_anatomy.json").read_text(encoding="utf-8"))
+    r694 = json.loads((RESULTS_DIR / "exp694_gate20_seam_coupled_slot_workshop_validation.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -20789,6 +20871,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig214_exp683_685_syllable_split_falsified_despacing_and_6lang_zodiac.svg", build_fig214_exp683_685(r683, r684, r685)),
         (FIGURES_DIR / "fig215_exp686_688_adj_len_lag1_9mech_showdown_and_bpe_collapse.svg", build_fig215_exp686_688(r686, r687, r688)),
         (FIGURES_DIR / "fig216_exp689_691_690exp_milestone_seam_coupling_bpe35_abjad_and_toy_proof.svg", build_fig216_exp689_691(r689, r690, r691)),
+        (FIGURES_DIR / "fig217_exp692_694_bpe35_abjad_falsified_bare_comma_28x_and_gate20.svg", build_fig217_exp692_694(r692, r693, r694)),
     ]
     written = []
     for path, content in outputs:

@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 691,
-  "n_edges": 1008,
+  "n_nodes": 694,
+  "n_edges": 1017,
   "status_counts": {
     "refuted": 40,
-    "supported": 558,
+    "supported": 561,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 821,
+    "derived_from": 827,
     "refutes": 15,
-    "synthesizes": 139,
+    "synthesizes": 142,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -109,6 +109,11 @@
           "exp_id": "Exp500",
           "exp_num": 500,
           "relation": "refutes"
+        },
+        {
+          "exp_id": "Exp692",
+          "exp_num": 692,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -2299,6 +2304,11 @@
           "exp_id": "Exp687",
           "exp_num": 687,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp694",
+          "exp_num": 694,
+          "relation": "derived_from"
         }
       ]
     },
@@ -15954,6 +15964,11 @@
           "exp_id": "Exp565",
           "exp_num": 565,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp692",
+          "exp_num": 692,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -23183,6 +23198,11 @@
           "exp_id": "Exp691",
           "exp_num": 691,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp694",
+          "exp_num": 694,
+          "relation": "derived_from"
         }
       ]
     },
@@ -23241,6 +23261,16 @@
           "exp_id": "Exp691",
           "exp_num": 691,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp693",
+          "exp_num": 693,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp694",
+          "exp_num": 694,
+          "relation": "derived_from"
         }
       ]
     },
@@ -23265,7 +23295,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp692",
+          "exp_num": 692,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp694",
+          "exp_num": 694,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp691",
@@ -23290,6 +23331,111 @@
         {
           "exp_id": "Exp689",
           "exp_num": 689,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp694",
+          "exp_num": 694,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp692",
+      "exp_num": 692,
+      "title": "Exp692 (Breakthrough 1): Direct Blind Odd->Even Top-18 Symbol-Transition QAP on BPE-35 & Paleo-L2 MS 408 vs Abjad Latin",
+      "headline": "Exp692 (Breakthrough 1): Direct Blind 1:1 Symbol-Transition QAP Showdown on BPE-35 & Paleo-L2 Collapsed MS 408 Alphabets vs Abjad Latin & Old Italian (With Cross-Author Positive Controls)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 217",
+      "script": "src/exp692_bpe35_collapsed_glyph_abjad_latin_cipher_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp1",
+          "exp_num": 1,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp482",
+          "exp_num": 482,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp690",
+          "exp_num": 690,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp693",
+      "exp_num": 693,
+      "title": "Exp693 (Breakthrough 2): Complete Anatomy of MS 408's BARE->BARE Pairs (55.2% of Gate-20 Covariance)",
+      "headline": "Exp693 (Breakthrough 2): Complete Anatomy of MS 408's BARE->BARE Pairs (55.2% of Gate-20 Word-Length Covariance, n = 3,572 Pairs)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "figure": "Fig. 217",
+      "script": "src/exp693_bare_to_bare_55pct_covariance_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp689",
+          "exp_num": 689,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp694",
+      "exp_num": 694,
+      "title": "Exp694 (Breakthrough 3): Gate-20 Constructive Closure — Adding ONE Seam-Coupling Rule Closes All 6 Breakthrough Gates",
+      "headline": "Exp694 (Breakthrough 3): Gate-20 Constructive Closure — Upgrading the Zero-MS408-Word Slot-Morpheme Generator With ONE Seam-Coupling Rule (Suf_i -> Pref_{i+1})",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 217",
+      "script": "src/exp694_gate20_seam_coupled_slot_workshop_validation.py",
+      "parents": [
+        {
+          "exp_id": "Exp63",
+          "exp_num": 63,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp687",
+          "exp_num": 687,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp689",
+          "exp_num": 689,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp690",
+          "exp_num": 690,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp691",
+          "exp_num": 691,
           "relation": "synthesizes"
         }
       ],
@@ -23421,6 +23567,15 @@
       "target_num": 500,
       "relation": "refutes",
       "note": "Cited in Exp500 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1",
+      "target": "Exp692",
+      "source_num": 1,
+      "target_num": 692,
+      "relation": "synthesizes",
+      "note": "Cited in Exp692 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -24465,6 +24620,15 @@
       "target_num": 687,
       "relation": "synthesizes",
       "note": "Cited in Exp687 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp63",
+      "target": "Exp694",
+      "source_num": 63,
+      "target_num": 694,
+      "relation": "derived_from",
+      "note": "Cited in Exp694 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -29607,6 +29771,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp482",
+      "target": "Exp692",
+      "source_num": 482,
+      "target_num": 692,
+      "relation": "synthesizes",
+      "note": "Cited in Exp692 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp484",
       "target": "Exp486",
       "source_num": 484,
@@ -32352,6 +32525,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp687",
+      "target": "Exp694",
+      "source_num": 687,
+      "target_num": 694,
+      "relation": "derived_from",
+      "note": "Cited in Exp694 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp688",
       "target": "Exp690",
       "source_num": 688,
@@ -32367,6 +32549,51 @@
       "target_num": 691,
       "relation": "synthesizes",
       "note": "Breakthrough 3: Cross-typology & constructive Seam-Only Toy showdown proves 0/7 diverse real corpora (Dante, Macer, Apicius, Pliny, Isidore, Vitruvius, Pinyin) match MS 408's lag-1 excess (z=+21.23), while a 1-parameter Seam-Only Toy reproduces L1 z=+12.22, L2 z=-3.51, Wrap p=0.74",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp689",
+      "target": "Exp693",
+      "source_num": 689,
+      "target_num": 693,
+      "relation": "derived_from",
+      "note": "Breakthrough 2: Anatomy of BARE->BARE pairs (55.2% of Gate-20 covariance, n=3572) uncovers a 28.35x narrow/uncertain comma `,` gap enrichment (31.99% vs Aff->Aff 1.63%, p<1e-300; top bigrams s aiin/or aiin/ar aiin/o l), plus 1.30x-1.78x unaffixed run clustering (z=+9.72)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp689",
+      "target": "Exp694",
+      "source_num": 689,
+      "target_num": 694,
+      "relation": "derived_from",
+      "note": "Cited in Exp694 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp690",
+      "target": "Exp692",
+      "source_num": 690,
+      "target_num": 692,
+      "relation": "derived_from",
+      "note": "Breakthrough 1: Direct blind Odd->Even Top-18 symbol-transition QAP on BPE-35 & Paleo-L2 collapsed MS 408 falsifies 1:1 Abjad Latin cipher (MS408 BPE-35 r=+0.516 barely above within-word Shuffled NegCtrl +0.479 vs Cross-Author PosCtrls +0.797 77.8% & +0.951 94.4%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp690",
+      "target": "Exp694",
+      "source_num": 690,
+      "target_num": 694,
+      "relation": "derived_from",
+      "note": "Cited in Exp694 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp691",
+      "target": "Exp694",
+      "source_num": 691,
+      "target_num": 694,
+      "relation": "synthesizes",
+      "note": "Breakthrough 3: Gate-20 constructive closure shows adding ONE Seam rule (Suf_i->Pref_{i+1}) to a zero-MS408-word slot generator lifts lag-1 adj_len z from +3.3 (Exp63) to +15.5 (Sm_z=+28.4, Wrap 1.5%)",
       "evidence_source": "curated"
     }
   ]

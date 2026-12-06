@@ -640,6 +640,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r689 = load("exp689_4channel_affix_length_coupling_and_top_drivers.json")
     r690 = load("exp690_690exp_milestone_bpe35_collapsed_ms408_rediagnosis.json")
     r691 = load("exp691_nonlinguistic_and_diverse_corpora_lag1_adj_len_showdown.json")
+    r692 = load("exp692_bpe35_collapsed_glyph_abjad_latin_cipher_showdown.json")
+    r693 = load("exp693_bare_to_bare_55pct_covariance_anatomy.json")
+    r694 = load("exp694_gate20_seam_coupled_slot_workshop_validation.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1877,6 +1880,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp689_outer_pref_to_next_suf_null_check", "null_result", float(r689["channels_full_ms408"]["Outer_Pref_to_NextSuf"]["perm_p"])),
         ("exp691_constructive_seam_toy_lag1_spearman", "positive_claim", float(r691["corpora"][1]["lag1_obs_p"])),
         ("exp691_constructive_seam_toy_wrap_null_check", "null_result", float(r691["corpora"][1]["wrap_obs_p"])),
+        ("exp692_posctrl_enc_abjad_macer_qap_perm", "positive_claim", float(r692["comparisons"][0]["blind_even_perm_p"])),
+        ("exp692_posctrl_enc_norm_macer_qap_perm", "positive_claim", float(r692["comparisons"][1]["blind_even_perm_p"])),
+        ("exp693_bare_to_bare_narrow_comma_gap_fisher", "positive_claim", max(float(r693["narrow_comma_gap_test"]["fisher_p"]), 1e-300)),
+        ("exp693_bare_to_bare_late_pos_mwu", "positive_claim", float(r693["basic_counts"]["pos_mwu_p"])),
+        ("exp693_unaffixed_run_ge2_perm", "positive_claim", float(r693["unaffixed_run_clustering_200x"]["run_ge_2"]["perm_p"])),
+        ("exp693_unaffixed_run_ge3_perm", "positive_claim", float(r693["unaffixed_run_clustering_200x"]["run_ge_3"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

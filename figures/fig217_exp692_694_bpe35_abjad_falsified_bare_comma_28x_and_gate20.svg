@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 217: BPE-35/Paleo-L2 Direct Abjad Cipher Falsification (exp692), BARE-&gt;BARE 28.4x Narrow Comma Gap Discovery (exp693) &amp; Gate-20 Closure (exp694)">
+  <title>Figure 217: BPE-35/Paleo-L2 Direct Abjad Cipher Falsification (exp692), BARE-&gt;BARE 28.4x Narrow Comma Gap Discovery (exp693) &amp; Gate-20 Closure (exp694)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 217 — BPE-35 Abjad Falsification (exp692), BARE-&gt;BARE 28.4x Comma Gap Discovery (exp693) &amp; Gate-20 Closure (exp694)</text>
+  <text x="28" y="53" class="note">BPE-35 MS408 fails 1:1 Abjad QAP (+0.52 vs Shuf +0.48 vs PosCtrl +0.80..+0.95); 32.0% of BARE-&gt;BARE pairs are narrow comma `,` gaps (OR=28.35, p&lt;1e-300)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp692: Blind Top-18 Symbol QAP on BPE-35 &amp; Paleo-L2</text>
+  <text x="166" y="114" text-anchor="end" class="axis" style="font-size:5.4px;fill:#1e293b">Pos:EncAbjadMacer v Abjad</text>
+  <rect x="170" y="106" width="127.6" height="8" rx="1.5" fill="#059669"/>
+  <text x="302.6" y="114" class="val" style="font-size:5.4px;fill:#0f172a">r=+0.797 | Pos=+0.84 (78%)</text>
+  <text x="166" y="134" text-anchor="end" class="axis" style="font-size:5.4px;fill:#1e293b">Pos:EncNormMacer v NormCe</text>
+  <rect x="170" y="126" width="152.1" height="8" rx="1.5" fill="#059669"/>
+  <text x="327.1" y="134" class="val" style="font-size:5.4px;fill:#0f172a">r=+0.951 | Pos=+0.93 (94%)</text>
+  <text x="166" y="154" text-anchor="end" class="axis" style="font-size:5.4px;fill:#1e293b">MS408_BPE35 v Abjad_Latin</text>
+  <rect x="170" y="146" width="82.5" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="257.5" y="154" class="val" style="font-size:5.4px;fill:#0f172a">r=+0.516 | Pos=+0.29</text>
+  <text x="166" y="174" text-anchor="end" class="axis" style="font-size:5.4px;fill:#1e293b">MS408_PaleoL2 v Abjad_Lat</text>
+  <rect x="170" y="166" width="82.2" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="257.2" y="174" class="val" style="font-size:5.4px;fill:#0f172a">r=+0.514 | Pos=+0.48</text>
+  <text x="166" y="194" text-anchor="end" class="axis" style="font-size:5.4px;fill:#1e293b">MS408_BPE35 v Abjad_OldIt</text>
+  <rect x="170" y="186" width="84.6" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="259.6" y="194" class="val" style="font-size:5.4px;fill:#0f172a">r=+0.529 | Pos=+0.36</text>
+  <text x="166" y="214" text-anchor="end" class="axis" style="font-size:5.4px;fill:#1e293b">MS408_PaleoL2 v Normal_La</text>
+  <rect x="170" y="206" width="98.4" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="273.4" y="214" class="val" style="font-size:5.4px;fill:#0f172a">r=+0.615 | Pos=+0.57</text>
+  <text x="166" y="234" text-anchor="end" class="axis" style="font-size:5.4px;fill:#1e293b">Neg:ShufMS408_BPE35 v Abj</text>
+  <rect x="170" y="226" width="76.6" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="251.6" y="234" class="val" style="font-size:5.4px;fill:#0f172a">r=+0.479 | Pos=+0.05</text>
+  <text x="40" y="261" class="val" style="font-size:5.6px;fill:#dc2626">Falsified: BPE-35 MS408 (+0.516) barely beats Shuf NegCtrl (+0.479) vs PosCtrl (+0.797..+0.951)!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp693: BARE-&gt;BARE Anatomy — 28.35x Narrow Comma `,` Gaps!</text>
+  <text x="150" y="332" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">BARE-&gt;BARE `,` Gap</text>
+  <rect x="155" y="323" width="141.7" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="301.7" y="332" class="val" style="font-size:5.6px;fill:#0f172a">31.99% (1067/3335)</text>
+  <text x="150" y="358" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Aff-&gt;Aff `,` Gap</text>
+  <rect x="155" y="349" width="7.2" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="167.2" y="358" class="val" style="font-size:5.6px;fill:#0f172a">1.63% (250/15315) | OR=28.35!</text>
+  <line x1="38" y1="376" x2="440" y2="376" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="395" class="val" style="font-size:5.8px;fill:#dc2626">Unaffixed Run Clustering (200x Line Shuffle): 2+ (1.3x, z=+9.7), 3+ (1.69x, z=+6.6), 4+ (1.78x)!</text>
+  <text x="40" y="414" class="axis" style="font-size:5.7px;fill:#0f172a">Top BARE-&gt;BARE bigrams: s aiin (57), or aiin (54), ar aiin (25), r aiin (22), o l (20).</text>
+  <text x="40" y="432" class="axis" style="font-size:5.7px;fill:#0f172a">Mean length: BARE-&gt;BARE 3.42 ch vs Aff-&gt;Aff 5.60 ch | Late bias (0.520 vs 0.487, p=8e-8).</text>
+  <text x="40" y="452" class="val" style="font-size:5.7px;fill:#059669">Breakthrough Lead: 1/3 of BARE-&gt;BARE pairs are narrow `,` internal word splits!</text>
+  <text x="40" y="470" class="axis" style="font-size:5.6px;fill:#64748b">Next test (Exp695): Does fusing `,` gaps erase adj_len_r=+0.170 or does true signal remain?</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp694: Gate-20 Constructive Closure (Old G18 vs Seam G20)</text>
+  <text x="482" y="109" class="axis" style="font-size:5.9px;fill:#64748b">Adding ONE Seam rule (Suf_i-&gt;Pref_{i+1}) lifts L1_z from +3.3 to +15.5!</text>
+  <text x="482" y="134" class="val" style="font-size:5.7px;fill:#475569">Model                  Len    h2   BPEh2  Wrap%   L1_z   Sm_z  Gates</text>
+  <line x1="480" y1="140" x2="884" y2="140" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="480" y="151" width="404" height="32" rx="3" fill="#fef2f2" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="170" class="val" style="font-size:5.7px;fill:#dc2626">Voynich_MS408_Actual</text>
+  <text x="606" y="170" class="axis" style="font-size:5.6px;fill:#0f172a">4.99</text>
+  <text x="638" y="170" class="axis" style="font-size:5.6px;fill:#0f172a">1.61</text>
+  <text x="674" y="170" class="val" style="font-size:5.6px;fill:#dc2626">2.37</text>
+  <text x="714" y="170" class="axis" style="font-size:5.6px;fill:#0f172a"> 6.3%</text>
+  <text x="756" y="170" class="val" style="font-size:5.6px;fill:#dc2626">+18.9</text>
+  <text x="798" y="170" class="val" style="font-size:5.6px;fill:#dc2626">+28.6</text>
+  <text x="846" y="170" class="val" style="font-size:5.7px;fill:#dc2626">6/6</text>
+  <rect x="480" y="195" width="404" height="32" rx="3" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="214" class="val" style="font-size:5.7px;fill:#475569">Gen_Gate18_Old_Exp63</text>
+  <text x="606" y="214" class="axis" style="font-size:5.6px;fill:#0f172a">5.42</text>
+  <text x="638" y="214" class="axis" style="font-size:5.6px;fill:#0f172a">1.64</text>
+  <text x="674" y="214" class="val" style="font-size:5.6px;fill:#475569">2.38</text>
+  <text x="714" y="214" class="axis" style="font-size:5.6px;fill:#0f172a">-0.1%</text>
+  <text x="756" y="214" class="val" style="font-size:5.6px;fill:#475569"> +3.3</text>
+  <text x="798" y="214" class="val" style="font-size:5.6px;fill:#475569">+15.0</text>
+  <text x="846" y="214" class="val" style="font-size:5.7px;fill:#475569">5/6</text>
+  <rect x="480" y="239" width="404" height="32" rx="3" fill="#ecfdf5" stroke="#e2e8f0" stroke-width="0.6"/>
+  <text x="486" y="258" class="val" style="font-size:5.7px;fill:#059669">Gen_Gate20_SeamSlot</text>
+  <text x="606" y="258" class="axis" style="font-size:5.6px;fill:#0f172a">4.52</text>
+  <text x="638" y="258" class="axis" style="font-size:5.6px;fill:#0f172a">1.81</text>
+  <text x="674" y="258" class="val" style="font-size:5.6px;fill:#059669">2.61</text>
+  <text x="714" y="258" class="axis" style="font-size:5.6px;fill:#0f172a"> 1.5%</text>
+  <text x="756" y="258" class="val" style="font-size:5.6px;fill:#059669">+15.5</text>
+  <text x="798" y="258" class="val" style="font-size:5.6px;fill:#059669">+28.4</text>
+  <text x="846" y="258" class="val" style="font-size:5.7px;fill:#059669">5/6</text>
+  <line x1="480" y1="306" x2="884" y2="306" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="330" class="val" style="font-size:6.0px;fill:#059669">Breakthrough Synthesis (Exp692–694):</text>
+  <text x="482" y="352" class="axis" style="font-size:5.8px;fill:#0f172a">1. BPE-35 MS408 is NOT a 1:1 Abjad Latin cipher (+0.516 vs Shuf +0.479).</text>
+  <text x="482" y="372" class="axis" style="font-size:5.8px;fill:#dc2626">2. 32.0% of BARE-&gt;BARE pairs are narrow `,` comma gaps (28.35x Aff-&gt;Aff)!</text>
+  <text x="482" y="392" class="axis" style="font-size:5.8px;fill:#0f172a">3. Adding ONE Seam rule raises Gen L1_z from +3.3 -&gt; +15.5 (Sm_z +28.4).</text>
+  <text x="482" y="412" class="axis" style="font-size:5.8px;fill:#2563eb">4. Immediate next step (Exp695): Fuse ALL `,` commas &amp; test IT2a-n!</text>
+  <text x="482" y="470" class="axis" style="font-size:5.7px;fill:#64748b">0 unproven historical plaintext words claimed across all 694 experiments.</text>
+  <text x="28" y="498" class="note">v15.97.0 (Exp692-694): BPE-35 Abjad 1:1 cipher falsified; 32% of BARE-&gt;BARE pairs are narrow comma `,` gaps (OR=28.35); Seam rule lifts L1_z +3.3-&gt;+15.5.</text>
+</svg>

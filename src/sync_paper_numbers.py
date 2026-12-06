@@ -569,6 +569,9 @@ def sync_paper_numbers() -> Path:
     r689 = load("exp689_4channel_affix_length_coupling_and_top_drivers.json")
     r690 = load("exp690_690exp_milestone_bpe35_collapsed_ms408_rediagnosis.json")
     r691 = load("exp691_nonlinguistic_and_diverse_corpora_lag1_adj_len_showdown.json")
+    r692 = load("exp692_bpe35_collapsed_glyph_abjad_latin_cipher_showdown.json")
+    r693 = load("exp693_bare_to_bare_55pct_covariance_anatomy.json")
+    r694 = load("exp694_gate20_seam_coupled_slot_workshop_validation.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1305,6 +1308,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixEightNineSeamZ}}{{{r689['summary']['seam_perm_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSixNineZeroAbjadDist}}{{{r690['summary']['closest_external_to_bpe35_dist']:.3f}}}",
         f"\\newcommand{{\\ExpSixNineOneToyZ}}{{{r691['summary']['toy_seam_lag1_perm_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSixNineTwoBpeAbjR}}{{{r692['summary']['ms408_bpe35_vs_abjad_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSixNineThreeCommaOr}}{{{r693['narrow_comma_gap_test']['fisher_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixNineFourSeamZ}}{{{r694['summary']['new_gate20_seam_z']:+.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)
