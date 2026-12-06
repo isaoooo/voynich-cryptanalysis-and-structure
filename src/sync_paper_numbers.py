@@ -500,6 +500,9 @@ def sync_paper_numbers() -> Path:
     r620 = load("exp620_620exp_milestone_within_line_shuffle_subtraction_pure_wordorder_pmi.json")
     r621 = load("exp621_two_register_line_score_autocorrelation_and_continuing_m_flip.json")
     r622 = load("exp622_external_2register_latin_line_mixture_3d_convergence_showdown.json")
+    r623 = load("exp623_four_level_hierarchical_variance_decomposition_2register_score.json")
+    r624 = load("exp624_verso_drift_and_2register_commA_to_commB_grand_unification.json")
+    r625 = load("exp625_external_deconfounded_pure_wordorder_M_pure_top15_qap_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1167,6 +1170,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixTwoZeroMsPureAntiPct}}{{{r620['corpora'][0]['pure_wordorder_M_obs_minus_M_shuf']['antisym_var_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpSixTwoOneRegLagOneZ}}{{{r621['within_paragraph_register_autocorrelation']['lag_1']['perm_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSixTwoTwoMixTwoD}}{{{r622['ranked_closest_to_ms408_3d'][1]['dist_3d_to_ms408']:.3f}}}",
+        f"\\newcommand{{\\ExpSixTwoThreeParaVarPct}}{{{r623['full_currier_b']['pct_var_between_paragraphs_in_folio']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSixTwoFourRectoR}}{{{r624['currier_b_all_quintiles']['r']['full_page_spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixTwoFiveMpureFwdZ}}{{{r625['group_mean_blind_even_z']['M_pure_wordorder']['Forward_European_mean_z']:+.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

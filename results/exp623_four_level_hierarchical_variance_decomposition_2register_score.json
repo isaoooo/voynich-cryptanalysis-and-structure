@@ -1,0 +1,49 @@
+{
+  "experiment": "Exp623: 4-Level Hierarchical Variance Decomposition of Currier-B 2-Register Line Score (`Section -> Folio -> Paragraph -> Line`)",
+  "full_currier_b": {
+    "n_lines": 2439,
+    "n_sections": 5,
+    "n_folios": 82,
+    "n_paragraphs": 480,
+    "pct_var_between_sections": 8.58,
+    "pct_var_between_folios_in_section": 9.72,
+    "pct_var_between_paragraphs_in_folio": 20.47,
+    "pct_var_within_paragraph_lines": 61.22
+  },
+  "odd_folios": {
+    "n_lines": 1245,
+    "n_sections": 5,
+    "n_folios": 40,
+    "n_paragraphs": 253,
+    "pct_var_between_sections": 11.59,
+    "pct_var_between_folios_in_section": 11.84,
+    "pct_var_between_paragraphs_in_folio": 18.59,
+    "pct_var_within_paragraph_lines": 57.98
+  },
+  "even_folios": {
+    "n_lines": 1194,
+    "n_sections": 5,
+    "n_folios": 42,
+    "n_paragraphs": 227,
+    "pct_var_between_sections": 6.56,
+    "pct_var_between_folios_in_section": 5.44,
+    "pct_var_between_paragraphs_in_folio": 22.73,
+    "pct_var_within_paragraph_lines": 65.28
+  },
+  "within_folio_paragraph_clustering_perm_200x": {
+    "obs_para_in_folio_pct": 20.47,
+    "within_folio_shuf_null_pct": 13.36,
+    "perm_z": 7.95,
+    "perm_p_200x": 0.005
+  },
+  "pure_register_subcorpus_antisymmetry": {
+    "CommA_Lines_Only_R_gt_0": {
+      "n_lines": 763,
+      "raw_antisym_var_pct": 43.02
+    },
+    "CommB_Lines_Only_R_lt_0": {
+      "n_lines": 1399,
+      "raw_antisym_var_pct": 44.26
+    }
+  }
+}

@@ -638,6 +638,9 @@ from exp619_external_local_parallel_window_swap_3d_convergence_showdown import r
 from exp620_620exp_milestone_within_line_shuffle_subtraction_pure_wordorder_pmi import run_exp620
 from exp621_two_register_line_score_autocorrelation_and_continuing_m_flip import run_exp621
 from exp622_external_2register_latin_line_mixture_3d_convergence_showdown import run_exp622
+from exp623_four_level_hierarchical_variance_decomposition_2register_score import run_exp623
+from exp624_verso_drift_and_2register_commA_to_commB_grand_unification import run_exp624
+from exp625_external_deconfounded_pure_wordorder_M_pure_top15_qap_showdown import run_exp625
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -647,7 +650,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.73.0 — 622 Experiments, 193 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.74.0 — 625 Experiments, 194 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1287,6 +1290,9 @@ def main():
     r620 = run_exp620()
     r621 = run_exp621()
     r622 = run_exp622()
+    r623 = run_exp623()
+    r624 = run_exp624()
+    r625 = run_exp625()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2114,6 +2120,9 @@ def main():
             "exp620_ms408_pure_wordorder_antisym_pct": r620["corpora"][0]["pure_wordorder_M_obs_minus_M_shuf"]["antisym_var_pct"],
             "exp621_within_para_reg_lag1_z": r621["within_paragraph_register_autocorrelation"]["lag_1"]["perm_z"],
             "exp622_mix_celsus_oldit_3d": r622["ranked_closest_to_ms408_3d"][1]["dist_3d_to_ms408"],
+            "exp623_para_in_folio_var_pct": r623["full_currier_b"]["pct_var_between_paragraphs_in_folio"],
+            "exp624_recto_commA_to_B_r": r624["currier_b_all_quintiles"]["r"]["full_page_spearman_r"],
+            "exp625_Mpure_fwd_euro_z": r625["group_mean_blind_even_z"]["M_pure_wordorder"]["Forward_European_mean_z"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

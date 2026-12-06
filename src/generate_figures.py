@@ -17952,6 +17952,80 @@ def build_fig193_exp620_622(r620: dict, r621: dict, r622: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig194_exp623_625(r623: dict, r624: dict, r625: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 194: 4-Level Hierarchical Variance Decomposition of 2-Register Score (Exp623), Both-Sides Comm A->B Page Drift Double Dissociation (Exp624), and Deconfounded Pure Word-Order M_pure Top-15 QAP Showdown (Exp625)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 194 — 4-Level Variance Split (Exp623), Both-Sides Comm A-&gt;B Drift (Exp624) &amp; Deconfounded M_pure QAP (Exp625)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp623 localizes 20.5% register variance to paragraphs-in-folio (z=+7.95); Exp624 finds universal both-sides Comm A-&gt;B drift; Exp625 closes Top-15 QAP cleanly.</text>')
+
+    # Panel A (Top-Left): Exp623 4-Level Hierarchical Variance Decomposition
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 4-Level Nested Variance Decomposition of 2-Register Score (Exp623)</text>')
+    f23 = r623["full_currier_b"]
+    a_rows = [
+        ("Between Sections", f23["pct_var_between_sections"], "#2563eb", f'{f23["pct_var_between_sections"]:.1f}% (Odd 11.6% / Even 6.6%)'),
+        ("Folios in Section", f23["pct_var_between_folios_in_section"], "#059669", f'{f23["pct_var_between_folios_in_section"]:.1f}% (82 folios)'),
+        ("Paras in Folio!", f23["pct_var_between_paragraphs_in_folio"], "#dc2626", f'{f23["pct_var_between_paragraphs_in_folio"]:.1f}% vs null 13.4% (z=+7.95, p=0.005!)'),
+        ("Lines in Para", f23["pct_var_within_paragraph_lines"], "#64748b", f'{f23["pct_var_within_paragraph_lines"]:.1f}% (480 paras / 2,439 lines)'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(a_rows):
+        yc = 114 + idx * 29
+        bw = min(max(val / 68.0 * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="128" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{128 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="252" class="val" style="font-size:5.8px;fill:#059669">Splitting pure Comm A (43.0%) &amp; Comm B (44.3%) lines immediately lifts antisymmetry from 36.2%!</text>')
+
+    # Panel B (Bottom-Left): Exp624 Both-Sides Comm A -> Comm B Page-Progress Drift
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Universal Both-Sides Comm A -&gt; Comm B Page Drift (Exp624)</text>')
+    ba = r624["currier_b_all_quintiles"]
+    bb = r624["currier_b_balneo_S2_quintiles"]
+    b_rows = [
+        ("Cur-B Recto R", abs(ba["r"]["full_page_spearman_r"]), "#2563eb", f'r={ba["r"]["full_page_spearman_r"]:+.3f} (p=3.1e-7, Q1..Q4 p=0.0017!)'),
+        ("Cur-B Verso R", abs(ba["v"]["full_page_spearman_r"]), "#059669", f'r={ba["v"]["full_page_spearman_r"]:+.3f} (p=5.0e-9, Q1..Q4 p=0.013!)'),
+        ("Balneo Recto R", abs(bb["r"]["full_page_spearman_r"]), "#2563eb", f'r={bb["r"]["full_page_spearman_r"]:+.3f} (p=4.8e-5, +0.21 -&gt; -0.16)'),
+        ("Balneo Verso R", abs(bb["v"]["full_page_spearman_r"]), "#059669", f'r={bb["v"]["full_page_spearman_r"]:+.3f} (p=1.8e-8, +0.23 -&gt; -0.14)'),
+        ("Paired V-R Seesaw", 0.02, "#64748b", f'NULL (p=0.716): Comm A-&gt;B is BOTH sides; -ey is Verso-only!'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(b_rows):
+        yc = 320 + idx * 25
+        bw = min(max(val / 0.32 * 100.0, 5.0), 100.0)
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="128" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{128 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:5.8px;fill:#dc2626">Double dissociation: universal BOTH-sides Comm A-&gt;B ramp vs Verso-specific -ey seesaw!</text>')
+
+    # Panel C (Right): Exp625 Deconfounded Pure Word-Order M_pure QAP Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Deconfounded Pure Word-Order M_pure Top-15 QAP (Exp625)</text>')
+    for idx, c in enumerate(r625["comparisons"]):
+        yc = 114 + idx * 28
+        zm = c["M_pure_wordorder"]["blind_even_z"]
+        za = c["A_pure_directed"]["blind_even_z"]
+        bwm = min(max(max(zm, 0.1) / 4.8 * 95.0, 3.0), 95.0)
+        bwa = min(max(max(za, 0.1) / 4.8 * 95.0, 3.0), 95.0)
+        col = "#059669" if c["label"].startswith(("PosCtrl", "Fwd_")) else ("#2563eb" if c["label"].startswith("Rev_") else ("#d97706" if c["label"].startswith("NonEuro_") else "#64748b"))
+        lbl = c["label"].replace("NonEuro_Classical_Chinese_", "Zh_").replace("PosCtrl_Encrypted_", "Pos_").replace("NegCtrl_Shuffled_", "Neg_")
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="594" y="{yc - 6}" width="{bwm:.1f}" height="6" rx="1" fill="{col}"/>')
+        lines.append(f'  <rect x="594" y="{yc + 1}" width="{bwa:.1f}" height="5" rx="1" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{594 + max(bwm, bwa) + 5:.1f}" y="{yc + 4}" class="axis" style="font-size:5.4px;fill:#334155">M z={zm:+.2f} | A z={za:+.2f}</text>')
+    gmm = r625["group_mean_blind_even_z"]["M_pure_wordorder"]
+    lines.append('  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="414" class="val" style="font-size:5.9px;fill:#2563eb">M_pure: PosCtrl +3.81 (p=0.002), NegCtrl -0.34 (p=0.63) | Fwd +{gmm["Forward_European_mean_z"]:.2f}, Rev +{gmm["MirrorReversed_European_mean_z"]:.2f}, Zh +{gmm["NonEuropean_ClassicalChinese_mean_z"]:.2f}</text>')
+    lines.append('  <text x="482" y="432" class="val" style="font-size:5.9px;fill:#059669">Clean closure: MS 408 shares universal natural-language pure word-order topology (~+2.0..+2.5 SD).</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:5.8px;fill:#64748b">No single language family is uniquely identified by Top-15 QAP alone. 0 plaintext claimed.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.74.0 (Exp623-625): 20.5% register var in paras-in-folio (z=+7.95); BOTH-sides Comm A-&gt;B page drift (p=3e-7/5e-9); M_pure QAP confirms universal natural topology; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -18563,6 +18637,9 @@ def generate_figures() -> list[Path]:
     r620 = json.loads((RESULTS_DIR / "exp620_620exp_milestone_within_line_shuffle_subtraction_pure_wordorder_pmi.json").read_text(encoding="utf-8"))
     r621 = json.loads((RESULTS_DIR / "exp621_two_register_line_score_autocorrelation_and_continuing_m_flip.json").read_text(encoding="utf-8"))
     r622 = json.loads((RESULTS_DIR / "exp622_external_2register_latin_line_mixture_3d_convergence_showdown.json").read_text(encoding="utf-8"))
+    r623 = json.loads((RESULTS_DIR / "exp623_four_level_hierarchical_variance_decomposition_2register_score.json").read_text(encoding="utf-8"))
+    r624 = json.loads((RESULTS_DIR / "exp624_verso_drift_and_2register_commA_to_commB_grand_unification.json").read_text(encoding="utf-8"))
+    r625 = json.loads((RESULTS_DIR / "exp625_external_deconfounded_pure_wordorder_M_pure_top15_qap_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -18758,6 +18835,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig191_exp614_616_allomorph_collapse_continuing_m_and_3d_split_showdown.svg", build_fig191_exp614_616(r614, r615, r616)),
         (FIGURES_DIR / "fig192_exp617_619_symmetric_S_communities_m_decay_and_local_swap_showdown.svg", build_fig192_exp617_619(r617, r618, r619)),
         (FIGURES_DIR / "fig193_exp620_622_620exp_milestone_pure_wordorder_pmi_register_flip_and_latin_mix.svg", build_fig193_exp620_622(r620, r621, r622)),
+        (FIGURES_DIR / "fig194_exp623_625_4level_variance_bothsides_drift_and_Mpure_qap.svg", build_fig194_exp623_625(r623, r624, r625)),
     ]
     written = []
     for path, content in outputs:

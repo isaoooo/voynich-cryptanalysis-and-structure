@@ -1,0 +1,167 @@
+{
+  "experiment": "Exp625 (External Decipherment Confrontation): Deconfounded Pure Word-Order `M_pure` & `A_pure` Top-15 QAP Showdown",
+  "group_mean_blind_even_z": {
+    "M_pure_wordorder": {
+      "Forward_European_mean_z": 1.98,
+      "MirrorReversed_European_mean_z": 2.41,
+      "NonEuropean_ClassicalChinese_mean_z": 2.47
+    },
+    "A_pure_directed": {
+      "Forward_European_mean_z": 2.89,
+      "MirrorReversed_European_mean_z": 2.59,
+      "NonEuropean_ClassicalChinese_mean_z": 1.8
+    }
+  },
+  "comparisons": [
+    {
+      "label": "PosCtrl_Encrypted_Macer_vs_Macer",
+      "M_pure_wordorder": {
+        "train_odd_r": 0.5318,
+        "blind_even_r": 0.312,
+        "blind_even_z": 3.81,
+        "blind_even_perm_p": 0.002
+      },
+      "A_pure_directed": {
+        "train_odd_r": 0.6395,
+        "blind_even_r": 0.4823,
+        "blind_even_z": 4.6,
+        "blind_even_perm_p": 0.001
+      }
+    },
+    {
+      "label": "Fwd_Latin_Macer",
+      "M_pure_wordorder": {
+        "train_odd_r": 0.4986,
+        "blind_even_r": 0.1468,
+        "blind_even_z": 1.81,
+        "blind_even_perm_p": 0.035
+      },
+      "A_pure_directed": {
+        "train_odd_r": 0.564,
+        "blind_even_r": 0.2257,
+        "blind_even_z": 2.07,
+        "blind_even_perm_p": 0.022
+      }
+    },
+    {
+      "label": "Rev_Latin_Macer_Mirror",
+      "M_pure_wordorder": {
+        "train_odd_r": 0.4579,
+        "blind_even_r": 0.0698,
+        "blind_even_z": 0.93,
+        "blind_even_perm_p": 0.1628
+      },
+      "A_pure_directed": {
+        "train_odd_r": 0.5906,
+        "blind_even_r": 0.272,
+        "blind_even_z": 2.72,
+        "blind_even_perm_p": 0.001
+      }
+    },
+    {
+      "label": "Fwd_Old_Italian",
+      "M_pure_wordorder": {
+        "train_odd_r": 0.4144,
+        "blind_even_r": 0.1599,
+        "blind_even_z": 2.16,
+        "blind_even_perm_p": 0.016
+      },
+      "A_pure_directed": {
+        "train_odd_r": 0.5799,
+        "blind_even_r": 0.3824,
+        "blind_even_z": 3.61,
+        "blind_even_perm_p": 0.001
+      }
+    },
+    {
+      "label": "Rev_Old_Italian_Mirror",
+      "M_pure_wordorder": {
+        "train_odd_r": 0.4557,
+        "blind_even_r": 0.2775,
+        "blind_even_z": 3.69,
+        "blind_even_perm_p": 0.001
+      },
+      "A_pure_directed": {
+        "train_odd_r": 0.5851,
+        "blind_even_r": 0.1711,
+        "blind_even_z": 1.64,
+        "blind_even_perm_p": 0.0579
+      }
+    },
+    {
+      "label": "Fwd_Latin_Celsus",
+      "M_pure_wordorder": {
+        "train_odd_r": 0.4774,
+        "blind_even_r": 0.1564,
+        "blind_even_z": 1.98,
+        "blind_even_perm_p": 0.017
+      },
+      "A_pure_directed": {
+        "train_odd_r": 0.6367,
+        "blind_even_r": 0.3156,
+        "blind_even_z": 2.99,
+        "blind_even_perm_p": 0.002
+      }
+    },
+    {
+      "label": "Rev_Latin_Celsus_Mirror",
+      "M_pure_wordorder": {
+        "train_odd_r": 0.4635,
+        "blind_even_r": 0.1932,
+        "blind_even_z": 2.62,
+        "blind_even_perm_p": 0.005
+      },
+      "A_pure_directed": {
+        "train_odd_r": 0.6285,
+        "blind_even_r": 0.3688,
+        "blind_even_z": 3.4,
+        "blind_even_perm_p": 0.002
+      }
+    },
+    {
+      "label": "NonEuro_Classical_Chinese_Bencao",
+      "M_pure_wordorder": {
+        "train_odd_r": 0.4506,
+        "blind_even_r": 0.1695,
+        "blind_even_z": 2.25,
+        "blind_even_perm_p": 0.015
+      },
+      "A_pure_directed": {
+        "train_odd_r": 0.6165,
+        "blind_even_r": 0.1158,
+        "blind_even_z": 1.1,
+        "blind_even_perm_p": 0.1409
+      }
+    },
+    {
+      "label": "NonEuro_Classical_Chinese_Shennong",
+      "M_pure_wordorder": {
+        "train_odd_r": 0.4228,
+        "blind_even_r": 0.198,
+        "blind_even_z": 2.69,
+        "blind_even_perm_p": 0.001
+      },
+      "A_pure_directed": {
+        "train_odd_r": 0.5672,
+        "blind_even_r": 0.2704,
+        "blind_even_z": 2.49,
+        "blind_even_perm_p": 0.007
+      }
+    },
+    {
+      "label": "NegCtrl_Shuffled_MS408_vs_Macer",
+      "M_pure_wordorder": {
+        "train_odd_r": 0.4325,
+        "blind_even_r": -0.0252,
+        "blind_even_z": -0.34,
+        "blind_even_perm_p": 0.6334
+      },
+      "A_pure_directed": {
+        "train_odd_r": 0.5605,
+        "blind_even_r": 0.2172,
+        "blind_even_z": 2.13,
+        "blind_even_perm_p": 0.017
+      }
+    }
+  ]
+}

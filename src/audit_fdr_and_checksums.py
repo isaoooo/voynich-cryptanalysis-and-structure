@@ -571,6 +571,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r620 = load("exp620_620exp_milestone_within_line_shuffle_subtraction_pure_wordorder_pmi.json")
     r621 = load("exp621_two_register_line_score_autocorrelation_and_continuing_m_flip.json")
     r622 = load("exp622_external_2register_latin_line_mixture_3d_convergence_showdown.json")
+    r623 = load("exp623_four_level_hierarchical_variance_decomposition_2register_score.json")
+    r624 = load("exp624_verso_drift_and_2register_commA_to_commB_grand_unification.json")
+    r625 = load("exp625_external_deconfounded_pure_wordorder_M_pure_top15_qap_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1643,6 +1646,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp621_within_para_register_lag1_autocorr_perm", "positive_claim", float(r621["within_paragraph_register_autocorrelation"]["lag_1"]["perm_p_200x"])),
         ("exp621_continuing_m_len_matched_next_w02_register_flip_mwu", "positive_claim", float(r621["continuing_m_register_flip"]["length_matched_8_to_12"]["next_line_W0_to_W2_reg"]["mwu_p"])),
         ("exp621_continuing_m_even_folios_next_w02_register_flip_mwu", "positive_claim", float(r621["continuing_m_register_flip"]["even_folios"]["next_line_W0_to_W2_reg"]["mwu_p"])),
+        ("exp623_para_in_folio_register_variance_perm", "positive_claim", float(r623["within_folio_paragraph_clustering_perm_200x"]["perm_p_200x"])),
+        ("exp624_recto_commA_to_commB_page_drift_spearman", "positive_claim", float(r624["currier_b_all_quintiles"]["r"]["full_page_spearman_p"])),
+        ("exp624_verso_commA_to_commB_page_drift_spearman", "positive_claim", float(r624["currier_b_all_quintiles"]["v"]["full_page_spearman_p"])),
+        ("exp624_paired_leaf_R_morph_seesaw_null_check", "null_result", float(r624["paired_leaf_R_morph_test"]["seesaw_wilcoxon_p"])),
+        ("exp625_posctrl_encrypted_macer_Mpure_qap_perm", "positive_claim", float(r625["comparisons"][0]["M_pure_wordorder"]["blind_even_perm_p"])),
+        ("exp625_negctrl_shuffled_ms408_Mpure_qap_null_check", "null_result", float(r625["comparisons"][9]["M_pure_wordorder"]["blind_even_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

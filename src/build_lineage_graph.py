@@ -239,6 +239,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (617, 620, "synthesizes", "620-Exp Milestone: subtracting within-line shuffled PMI (M_pure = M_obs - M_shuf) lifts MS 408 Currier-B antisymmetry by +23.28 pp straight from 36.19% to 59.47% (natural-language band 52-63%) and flips to r_A (+0.570) > r_S (+0.447), solving the Exp610-619 mystery"),
     (618, 621, "derived_from", "2-register line score clusters in multi-line blocks inside paragraphs (Lag-1 z=+5.12, p=0.005) while continuing -m flips next-line W0..W2 (-0.172, p=1.8e-4) and full-line (-0.113, p=7.3e-4; Odd & Even p<0.028) toward Comm B"),
     (619, 622, "synthesizes", "Authentic 2-register Latin/Romance line-mixture showdown: 2-text mixes yield +6.7..+12.6 pp line-level inflation vs MS 408's +23.3 pp (2x sharper segregation), leaving Raw Apicius #1 (d=0.916)"),
+    (620, 623, "derived_from", "4-level nested ANOVA of Currier-B 2-register score localizes 20.47% of variance to between-paragraphs-in-folio (vs 13.36% null, z=+7.95, p=0.005); pure Comm A & Comm B subcorpora jump to 43.0%/44.3% antisymmetry"),
+    (621, 624, "synthesizes", "Grand unification double dissociation: Comm A->B page-progress drift occurs on BOTH Recto (p=3.1e-7) and Verso (p=5.0e-9; paired seesaw NULL p=0.716), cleanly separating universal both-sides page progress from Verso-only -ey surge"),
+    (620, 625, "narrows", "Deconfounded pure word-order M_pure Top-15 QAP showdown cleanly closes the QAP arc: PosCtrl +3.81 (p=0.002), NegCtrl -0.34 (p=0.63), while Fwd Euro (+1.98), Mirror (+2.41), and Chinese (+2.47) confirm universal natural-language topology without single-family exclusivity"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 194: 4-Level Hierarchical Variance Decomposition of 2-Register Score (Exp623), Both-Sides Comm A-&gt;B Page Drift Double Dissociation (Exp624), and Deconfounded Pure Word-Order M_pure Top-15 QAP Showdown (Exp625)">
+  <title>Figure 194: 4-Level Hierarchical Variance Decomposition of 2-Register Score (Exp623), Both-Sides Comm A-&gt;B Page Drift Double Dissociation (Exp624), and Deconfounded Pure Word-Order M_pure Top-15 QAP Showdown (Exp625)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 194 — 4-Level Variance Split (Exp623), Both-Sides Comm A-&gt;B Drift (Exp624) &amp; Deconfounded M_pure QAP (Exp625)</text>
+  <text x="28" y="53" class="note">Exp623 localizes 20.5% register variance to paragraphs-in-folio (z=+7.95); Exp624 finds universal both-sides Comm A-&gt;B drift; Exp625 closes Top-15 QAP cleanly.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. 4-Level Nested Variance Decomposition of 2-Register Score (Exp623)</text>
+  <text x="122" y="118" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Between Sections</text>
+  <rect x="128" y="109" width="14.5" height="9" rx="2" fill="#2563eb"/>
+  <text x="147.5" y="118" class="val" style="font-size:5.6px;fill:#2563eb">8.6% (Odd 11.6% / Even 6.6%)</text>
+  <text x="122" y="147" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Folios in Section</text>
+  <rect x="128" y="138" width="16.4" height="9" rx="2" fill="#059669"/>
+  <text x="149.4" y="147" class="val" style="font-size:5.6px;fill:#059669">9.7% (82 folios)</text>
+  <text x="122" y="176" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Paras in Folio!</text>
+  <rect x="128" y="167" width="34.6" height="9" rx="2" fill="#dc2626"/>
+  <text x="167.6" y="176" class="val" style="font-size:5.6px;fill:#dc2626">20.5% vs null 13.4% (z=+7.95, p=0.005!)</text>
+  <text x="122" y="205" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Lines in Para</text>
+  <rect x="128" y="196" width="103.5" height="9" rx="2" fill="#64748b"/>
+  <text x="236.5" y="205" class="val" style="font-size:5.6px;fill:#64748b">61.2% (480 paras / 2,439 lines)</text>
+  <text x="40" y="252" class="val" style="font-size:5.8px;fill:#059669">Splitting pure Comm A (43.0%) &amp; Comm B (44.3%) lines immediately lifts antisymmetry from 36.2%!</text>
+  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Universal Both-Sides Comm A -&gt; Comm B Page Drift (Exp624)</text>
+  <text x="122" y="324" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Cur-B Recto R</text>
+  <rect x="128" y="315" width="47.0" height="8" rx="2" fill="#2563eb"/>
+  <text x="180.0" y="324" class="val" style="font-size:5.5px;fill:#2563eb">r=-0.150 (p=3.1e-7, Q1..Q4 p=0.0017!)</text>
+  <text x="122" y="349" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Cur-B Verso R</text>
+  <rect x="128" y="340" width="57.0" height="8" rx="2" fill="#059669"/>
+  <text x="190.0" y="349" class="val" style="font-size:5.5px;fill:#059669">r=-0.182 (p=5.0e-9, Q1..Q4 p=0.013!)</text>
+  <text x="122" y="374" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Balneo Recto R</text>
+  <rect x="128" y="365" width="66.8" height="8" rx="2" fill="#2563eb"/>
+  <text x="199.8" y="374" class="val" style="font-size:5.5px;fill:#2563eb">r=-0.214 (p=4.8e-5, +0.21 -&gt; -0.16)</text>
+  <text x="122" y="399" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Balneo Verso R</text>
+  <rect x="128" y="390" width="91.3" height="8" rx="2" fill="#059669"/>
+  <text x="224.3" y="399" class="val" style="font-size:5.5px;fill:#059669">r=-0.292 (p=1.8e-8, +0.23 -&gt; -0.14)</text>
+  <text x="122" y="424" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">Paired V-R Seesaw</text>
+  <rect x="128" y="415" width="6.2" height="8" rx="2" fill="#64748b"/>
+  <text x="139.2" y="424" class="val" style="font-size:5.5px;fill:#64748b">NULL (p=0.716): Comm A-&gt;B is BOTH sides; -ey is Verso-only!</text>
+  <text x="40" y="460" class="val" style="font-size:5.8px;fill:#dc2626">Double dissociation: universal BOTH-sides Comm A-&gt;B ramp vs Verso-specific -ey seesaw!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Deconfounded Pure Word-Order M_pure Top-15 QAP (Exp625)</text>
+  <text x="588" y="118" text-anchor="end" class="axis" style="font-size:5.7px;fill:#059669">Pos_Macer_vs_Macer</text>
+  <rect x="594" y="108" width="75.4" height="6" rx="1" fill="#059669"/>
+  <rect x="594" y="115" width="91.0" height="5" rx="1" fill="#94a3b8"/>
+  <text x="690.0" y="118" class="axis" style="font-size:5.4px;fill:#334155">M z=+3.81 | A z=+4.60</text>
+  <text x="588" y="146" text-anchor="end" class="axis" style="font-size:5.7px;fill:#059669">Fwd_Latin_Macer</text>
+  <rect x="594" y="136" width="35.8" height="6" rx="1" fill="#059669"/>
+  <rect x="594" y="143" width="41.0" height="5" rx="1" fill="#94a3b8"/>
+  <text x="640.0" y="146" class="axis" style="font-size:5.4px;fill:#334155">M z=+1.81 | A z=+2.07</text>
+  <text x="588" y="174" text-anchor="end" class="axis" style="font-size:5.7px;fill:#2563eb">Rev_Latin_Macer_Mirror</text>
+  <rect x="594" y="164" width="18.4" height="6" rx="1" fill="#2563eb"/>
+  <rect x="594" y="171" width="53.8" height="5" rx="1" fill="#94a3b8"/>
+  <text x="652.8" y="174" class="axis" style="font-size:5.4px;fill:#334155">M z=+0.93 | A z=+2.72</text>
+  <text x="588" y="202" text-anchor="end" class="axis" style="font-size:5.7px;fill:#059669">Fwd_Old_Italian</text>
+  <rect x="594" y="192" width="42.8" height="6" rx="1" fill="#059669"/>
+  <rect x="594" y="199" width="71.4" height="5" rx="1" fill="#94a3b8"/>
+  <text x="670.4" y="202" class="axis" style="font-size:5.4px;fill:#334155">M z=+2.16 | A z=+3.61</text>
+  <text x="588" y="230" text-anchor="end" class="axis" style="font-size:5.7px;fill:#2563eb">Rev_Old_Italian_Mirror</text>
+  <rect x="594" y="220" width="73.0" height="6" rx="1" fill="#2563eb"/>
+  <rect x="594" y="227" width="32.5" height="5" rx="1" fill="#94a3b8"/>
+  <text x="672.0" y="230" class="axis" style="font-size:5.4px;fill:#334155">M z=+3.69 | A z=+1.64</text>
+  <text x="588" y="258" text-anchor="end" class="axis" style="font-size:5.7px;fill:#059669">Fwd_Latin_Celsus</text>
+  <rect x="594" y="248" width="39.2" height="6" rx="1" fill="#059669"/>
+  <rect x="594" y="255" width="59.2" height="5" rx="1" fill="#94a3b8"/>
+  <text x="658.2" y="258" class="axis" style="font-size:5.4px;fill:#334155">M z=+1.98 | A z=+2.99</text>
+  <text x="588" y="286" text-anchor="end" class="axis" style="font-size:5.7px;fill:#2563eb">Rev_Latin_Celsus_Mirror</text>
+  <rect x="594" y="276" width="51.9" height="6" rx="1" fill="#2563eb"/>
+  <rect x="594" y="283" width="67.3" height="5" rx="1" fill="#94a3b8"/>
+  <text x="666.3" y="286" class="axis" style="font-size:5.4px;fill:#334155">M z=+2.62 | A z=+3.40</text>
+  <text x="588" y="314" text-anchor="end" class="axis" style="font-size:5.7px;fill:#d97706">Zh_Bencao</text>
+  <rect x="594" y="304" width="44.5" height="6" rx="1" fill="#d97706"/>
+  <rect x="594" y="311" width="21.8" height="5" rx="1" fill="#94a3b8"/>
+  <text x="643.5" y="314" class="axis" style="font-size:5.4px;fill:#334155">M z=+2.25 | A z=+1.10</text>
+  <text x="588" y="342" text-anchor="end" class="axis" style="font-size:5.7px;fill:#d97706">Zh_Shennong</text>
+  <rect x="594" y="332" width="53.2" height="6" rx="1" fill="#d97706"/>
+  <rect x="594" y="339" width="49.3" height="5" rx="1" fill="#94a3b8"/>
+  <text x="652.2" y="342" class="axis" style="font-size:5.4px;fill:#334155">M z=+2.69 | A z=+2.49</text>
+  <text x="588" y="370" text-anchor="end" class="axis" style="font-size:5.7px;fill:#64748b">Neg_MS408_vs_Macer</text>
+  <rect x="594" y="360" width="3.0" height="6" rx="1" fill="#64748b"/>
+  <rect x="594" y="367" width="42.2" height="5" rx="1" fill="#94a3b8"/>
+  <text x="641.2" y="370" class="axis" style="font-size:5.4px;fill:#334155">M z=-0.34 | A z=+2.13</text>
+  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="414" class="val" style="font-size:5.9px;fill:#2563eb">M_pure: PosCtrl +3.81 (p=0.002), NegCtrl -0.34 (p=0.63) | Fwd +1.98, Rev +2.41, Zh +2.47</text>
+  <text x="482" y="432" class="val" style="font-size:5.9px;fill:#059669">Clean closure: MS 408 shares universal natural-language pure word-order topology (~+2.0..+2.5 SD).</text>
+  <text x="482" y="450" class="axis" style="font-size:5.8px;fill:#64748b">No single language family is uniquely identified by Top-15 QAP alone. 0 plaintext claimed.</text>
+  <text x="28" y="498" class="note">v15.74.0 (Exp623-625): 20.5% register var in paras-in-folio (z=+7.95); BOTH-sides Comm A-&gt;B page drift (p=3e-7/5e-9); M_pure QAP confirms universal natural topology; 0 plaintext.</text>
+</svg>

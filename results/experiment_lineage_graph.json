@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 622,
-  "n_edges": 896,
+  "n_nodes": 625,
+  "n_edges": 904,
   "status_counts": {
     "refuted": 40,
-    "supported": 493,
+    "supported": 496,
     "null": 71,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 732,
+    "derived_from": 736,
     "refutes": 15,
-    "synthesizes": 120,
-    "narrows": 29
+    "synthesizes": 123,
+    "narrows": 30
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -20252,6 +20252,11 @@
           "exp_id": "Exp606",
           "exp_num": 606,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp624",
+          "exp_num": 624,
+          "relation": "derived_from"
         }
       ]
     },
@@ -20285,6 +20290,11 @@
         {
           "exp_id": "Exp607",
           "exp_num": 607,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp625",
+          "exp_num": 625,
           "relation": "synthesizes"
         }
       ]
@@ -20373,6 +20383,11 @@
           "exp_id": "Exp610",
           "exp_num": 610,
           "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp625",
+          "exp_num": 625,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -20698,6 +20713,11 @@
           "exp_id": "Exp622",
           "exp_num": 622,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp624",
+          "exp_num": 624,
+          "relation": "derived_from"
         }
       ]
     },
@@ -20792,7 +20812,18 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp623",
+          "exp_num": 623,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp625",
+          "exp_num": 625,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp621",
@@ -20820,7 +20851,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp624",
+          "exp_num": 624,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp622",
@@ -20851,6 +20888,106 @@
           "exp_id": "Exp619",
           "exp_num": 619,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp623",
+          "exp_num": 623,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp623",
+      "exp_num": 623,
+      "title": "Exp623: 4-Level Hierarchical Variance Decomposition of Currier-B 2-Register Line Score (`Section -> Folio -> Paragraph -> Line`)",
+      "headline": "Exp623: 4-Level Hierarchical Variance Decomposition of MS 408 Currier-B's 2-Register Line Score (`Section -> Folio -> Paragraph -> Within-Paragraph Line`) + Pure-Register Subcorpus Antisymmetry Test.",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 194",
+      "script": "src/exp623_four_level_hierarchical_variance_decomposition_2register_score.py",
+      "parents": [
+        {
+          "exp_id": "Exp620",
+          "exp_num": 620,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp622",
+          "exp_num": 622,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp624",
+      "exp_num": 624,
+      "title": "Exp624: Grand Unification Test — Verso-Only Top->Bottom Drift as a Page-Scale `Comm A -> Comm B` 2-Register Transition",
+      "headline": "Exp624: Grand Unification Test — Does the Universal Verso-Only Top->Bottom Drift (`Exp603/606/609`) Equal a Page-Scale `Comm A (-edy/qo-) -> Comm B (ol/ar/al/aiin/-ey)` 2-Register Transition?",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 194",
+      "script": "src/exp624_verso_drift_and_2register_commA_to_commB_grand_unification.py",
+      "parents": [
+        {
+          "exp_id": "Exp603",
+          "exp_num": 603,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp617",
+          "exp_num": 617,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp621",
+          "exp_num": 621,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp625",
+      "exp_num": 625,
+      "title": "Exp625 (External Decipherment Confrontation): Deconfounded Pure Word-Order `M_pure` & `A_pure` Top-15 QAP Showdown",
+      "headline": "Exp625 (External Decipherment Confrontation / 勝負手) Deconfounded Pure Word-Order `M_pure = M_obs - M_shuf` Top-15 Function-Word QAP Showdown",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 194",
+      "script": "src/exp625_external_deconfounded_pure_wordorder_M_pure_top15_qap_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp604",
+          "exp_num": 604,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp607",
+          "exp_num": 607,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp620",
+          "exp_num": 620,
+          "relation": "narrows"
         }
       ],
       "children": []
@@ -28724,6 +28861,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp603",
+      "target": "Exp624",
+      "source_num": 603,
+      "target_num": 624,
+      "relation": "derived_from",
+      "note": "Cited in Exp624 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp604",
       "target": "Exp607",
       "source_num": 604,
@@ -28731,6 +28877,15 @@
       "relation": "synthesizes",
       "note": "Top-15 QAP specificity showdown: Forward European (mean z=+3.87) beats Mirror-Reversed (+2.92, 3/3 drop) and Classical Chinese (+2.23, Bencao NULL p=0.129)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp604",
+      "target": "Exp625",
+      "source_num": 604,
+      "target_num": 625,
+      "relation": "synthesizes",
+      "note": "Cited in Exp625 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp605",
@@ -28758,6 +28913,15 @@
       "relation": "narrows",
       "note": "Orthogonal S vs A Top-15 QAP showdown falsifies Forward-European exclusivity (pure A: Mirror +3.03 > Chinese +2.34 > Fwd +2.07; PosCtrl +3.19, Shuf +0.09) and uncovers a sharp antisymmetric-energy gap: MS 408 36.2% vs 50.7-62.0% in all 5 natural languages",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp607",
+      "target": "Exp625",
+      "source_num": 607,
+      "target_num": 625,
+      "relation": "synthesizes",
+      "note": "Cited in Exp625 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp608",
@@ -28904,6 +29068,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp617",
+      "target": "Exp624",
+      "source_num": 617,
+      "target_num": 624,
+      "relation": "derived_from",
+      "note": "Cited in Exp624 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp618",
       "target": "Exp621",
       "source_num": 618,
@@ -28920,6 +29093,42 @@
       "relation": "synthesizes",
       "note": "Authentic 2-register Latin/Romance line-mixture showdown: 2-text mixes yield +6.7..+12.6 pp line-level inflation vs MS 408's +23.3 pp (2x sharper segregation), leaving Raw Apicius #1 (d=0.916)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp620",
+      "target": "Exp623",
+      "source_num": 620,
+      "target_num": 623,
+      "relation": "derived_from",
+      "note": "4-level nested ANOVA of Currier-B 2-register score localizes 20.47% of variance to between-paragraphs-in-folio (vs 13.36% null, z=+7.95, p=0.005); pure Comm A & Comm B subcorpora jump to 43.0%/44.3% antisymmetry",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp620",
+      "target": "Exp625",
+      "source_num": 620,
+      "target_num": 625,
+      "relation": "narrows",
+      "note": "Deconfounded pure word-order M_pure Top-15 QAP showdown cleanly closes the QAP arc: PosCtrl +3.81 (p=0.002), NegCtrl -0.34 (p=0.63), while Fwd Euro (+1.98), Mirror (+2.41), and Chinese (+2.47) confirm universal natural-language topology without single-family exclusivity",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp621",
+      "target": "Exp624",
+      "source_num": 621,
+      "target_num": 624,
+      "relation": "synthesizes",
+      "note": "Grand unification double dissociation: Comm A->B page-progress drift occurs on BOTH Recto (p=3.1e-7) and Verso (p=5.0e-9; paired seesaw NULL p=0.716), cleanly separating universal both-sides page progress from Verso-only -ey surge",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp622",
+      "target": "Exp623",
+      "source_num": 622,
+      "target_num": 623,
+      "relation": "derived_from",
+      "note": "Cited in Exp623 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }
