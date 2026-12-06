@@ -2499,3 +2499,21 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - Bridging `Exp557`'s top prose-switching suffixes to physical diagram labels (`@Lf` plants, `@Lc` jars, `@Lz` zodiac) reveals that **`S:edy` (`0.00% @Lf / 0.00% @Lc`) and `S:ey` (`1.21% @Lf / 0.00% @Lc`)** are virtually absent from physical object labels (`r = -0.374, p = 0.154`), proving MS 408's dominant paragraph-switching suffixes are **prose-only operational predicates**, not concrete object nouns (`0` historical plaintext words claimed).
 
 ![Figure 172 — Suffix Switching Hierarchy, Herbal-B f-Lexicon & External Latin/Diagram Showdown](../figures/fig172_exp557_559_suffix_switching_herbalB_f_and_external_latin_showdown.svg)
+
+
+---
+
+## 170. 560-Experiment Milestone: Within-Folio Suffix Trade-Offs, Line-0 Suffix Preview & External *Apicius*/Visual Probe (`exp560`–`exp562`, `Fig. 173`, `v15.53.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp302`, `Exp538`, `Exp539`, `Exp545`, `Exp556`, `Exp557`, `Exp559`):
+
+1. **560-Experiment Milestone — Folio-Centered Suffix-Register Trade-Off Matrix (`exp560`)**:
+   - Across `456` folio-centered Currier-B/Other paragraphs (body lines `1..N`), the 15-pair trade-off matrix among `-edy, -ey, -or, -ol, -in, -y` **replicates blind Odd→Even (`r = +0.5893, p = 0.0208`)**.
+   - Specifically, `-edy` and `-ey` trade off negatively inside the same folio (**`r = -0.1593, p = 0.00064`**), holding in BOTH **`Q20 (r = -0.198, p = 0.0025)`** and **`Balneo (r = -0.327, p = 0.0024)`**, alongside `-edy vs -in` (`r = -0.184, p = 8.1e-5`) and `-ey vs -y` (`r = -0.163`).
+2. **Line-0 Suffix Preview of Own-Body Suffix Register (`exp561`)**:
+   - Line-0 outer suffixes preview own-body outer suffixes above same-folio peers (**`cos 0.5943 vs 0.5629, delta = +0.0315, Wilcoxon p = 5.98e-7`; Odd `+0.0312` / Even `+0.0317`**), driven by non-`p/f` words (`p = 3.42e-6`) while `p/f`-only suffixes (`p = 0.078`) and `p/f` stem classes (`Kruskal p = 0.299`) are null.
+3. **External Decipherment Probe (`exp562` — Authentic Latin Verb/Noun Trade-Off & Physical Illustration Bridge)**:
+   - MS 408's folio-centered `-edy/-ey` vs `-or/-ol` trade-off (**`r = -0.2054, p = 9.82e-6`**) mirrors authentic ***Apicius* Recipes' Verb-vs-Noun trade-off (`r = -0.6460, p = 3.68e-5`)** rather than 11c *Macer* verse (`r = -0.063, p = 0.589` NULL).
+   - By contrast, the targeted physical illustration test on `19` Balneo folios (`blue_pigment p = 0.383`, `total_illustration p = 0.943`) and `24` Herbal-B folios (`green_foliage p = 0.777`, `root_to_canopy p = 0.388`) is **NULL** (`0` historical plaintext words claimed).
+
+![Figure 173 — 560-Experiment Milestone: Suffix Trade-Offs, Line-0 Suffix Preview & External Apicius/Visual Probe](../figures/fig173_exp560_562_560exp_milestone_suffix_tradeoff_line0_preview_and_apicius_probe.svg)

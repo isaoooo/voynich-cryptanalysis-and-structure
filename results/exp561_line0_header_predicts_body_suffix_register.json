@@ -1,0 +1,58 @@
+{
+  "experiment": "Exp561",
+  "title": "Does Line 0 Preview/Specify Its Paragraph Body's Suffix Register (-edy vs -ey vs -or/-ol)?",
+  "prior_check": [
+    "Exp539",
+    "Exp545",
+    "Exp557"
+  ],
+  "line0_suffix_to_body_suffix_preview": {
+    "l0_all": {
+      "n_paragraphs": 468,
+      "own_body_cos": 0.5943,
+      "same_folio_peer_cos": 0.5629,
+      "delta": 0.0315,
+      "wilcoxon_p": 5.981e-07,
+      "odd_delta": 0.0312,
+      "even_delta": 0.0317
+    },
+    "l0_nonpf": {
+      "n_paragraphs": 467,
+      "own_body_cos": 0.5493,
+      "same_folio_peer_cos": 0.5179,
+      "delta": 0.0313,
+      "wilcoxon_p": 3.419e-06,
+      "odd_delta": 0.0303,
+      "even_delta": 0.0326
+    },
+    "l0_pf": {
+      "n_paragraphs": 389,
+      "own_body_cos": 0.3766,
+      "same_folio_peer_cos": 0.3638,
+      "delta": 0.0128,
+      "wilcoxon_p": 0.07806,
+      "odd_delta": 0.0192,
+      "even_delta": 0.0059
+    }
+  },
+  "folio_centered_edy_ey_balance_link": {
+    "n_paragraphs": 401,
+    "spearman_r": 0.1511,
+    "p_value": 0.00241,
+    "odd_r": 0.0458,
+    "odd_p": 0.50269,
+    "even_r": 0.268,
+    "even_p": 0.00023
+  },
+  "pf_stem_vs_body_edy_ey_balance": {
+    "kruskal_p": 0.29941,
+    "mean_bal_by_pf_stem": {
+      "OTHER_OR_NONE": -0.059,
+      "cph": -0.205,
+      "fch": 0.101,
+      "pa": -0.083,
+      "pch": 0.035,
+      "po": -0.202
+    }
+  }
+}

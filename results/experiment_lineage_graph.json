@@ -1,18 +1,18 @@
 {
-  "version": "15.52.0",
+  "version": "15.53.0",
   "is_dag_verified": true,
-  "n_nodes": 559,
-  "n_edges": 799,
+  "n_nodes": 562,
+  "n_edges": 804,
   "status_counts": {
     "refuted": 39,
-    "supported": 435,
+    "supported": 438,
     "null": 69,
     "partial": 16
   },
   "edge_relation_counts": {
-    "derived_from": 670,
+    "derived_from": 674,
     "refutes": 13,
-    "synthesizes": 94,
+    "synthesizes": 95,
     "narrows": 22
   },
   "theme_labels_ja": {
@@ -17804,6 +17804,11 @@
           "exp_id": "Exp556",
           "exp_num": 556,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp561",
+          "exp_num": 561,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -18609,6 +18614,21 @@
           "exp_id": "Exp559",
           "exp_num": 559,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp560",
+          "exp_num": 560,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp561",
+          "exp_num": 561,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp562",
+          "exp_num": 562,
+          "relation": "derived_from"
         }
       ]
     },
@@ -18677,6 +18697,92 @@
           "exp_id": "Exp557",
           "exp_num": 557,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp562",
+          "exp_num": 562,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp560",
+      "exp_num": 560,
+      "title": "560-Experiment Milestone: Within-Folio Folio-Centered Suffix-Register Trade-Off Matrix",
+      "headline": "Exp560 (560-Experiment Milestone): Within-Folio Suffix-Register Trade-Off Matrix (-edy vs -ey vs -or/-ol). Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 173",
+      "script": "src/exp560_560exp_milestone_within_folio_suffix_register_tradeoff_modes.py",
+      "parents": [
+        {
+          "exp_id": "Exp557",
+          "exp_num": 557,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp561",
+      "exp_num": 561,
+      "title": "Does Line 0 Preview/Specify Its Paragraph Body's Suffix Register (-edy vs -ey vs -or/-ol)?",
+      "headline": "Exp561: Does Line 0 Preview/Specify Its Paragraph Body's Suffix Register (-edy vs -ey vs -or/-ol)? Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 173",
+      "script": "src/exp561_line0_header_predicts_body_suffix_register.py",
+      "parents": [
+        {
+          "exp_id": "Exp539",
+          "exp_num": 539,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp557",
+          "exp_num": 557,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp562",
+      "exp_num": 562,
+      "title": "External Probe: MS 408 (-edy/-ey vs -or/-ol) vs Latin Verb/Noun Trade-Off & Physical Illustration Descriptors",
+      "headline": "Exp562 (External Decipherment Probe / 勝負手): Confronting MS 408's Prose-Predicate (-edy/-ey) vs Diagram-Noun (-or/-ol) Split Against Authentic Latin Verb/Noun Inflections & Physical Illustration Features.",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 173",
+      "script": "src/exp562_external_latin_verb_noun_and_visual_predicate_ratio_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp557",
+          "exp_num": 557,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp559",
+          "exp_num": 559,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -25605,6 +25711,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp539",
+      "target": "Exp561",
+      "source_num": 539,
+      "target_num": 561,
+      "relation": "synthesizes",
+      "note": "Extends Line-0 own-body preview from pure-68 roots to body outer suffix registers",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp540",
       "target": "Exp543",
       "source_num": 540,
@@ -25872,6 +25987,42 @@
       "target_num": 559,
       "relation": "synthesizes",
       "note": "External probe: contrasts MS408 Affix>Stem (1.33x) vs Latin Macer (0.46x)/Apicius (0.25x) & shows -edy=0% on @Lf/@Lc",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp557",
+      "target": "Exp560",
+      "source_num": 557,
+      "target_num": 560,
+      "relation": "derived_from",
+      "note": "560-exp milestone: folio-centered 15-pair suffix trade-off matrix replicates O->E (r=+0.589), -edy vs -ey negative in Q20 & Balneo",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp557",
+      "target": "Exp561",
+      "source_num": 557,
+      "target_num": 561,
+      "relation": "derived_from",
+      "note": "Shows Line-0 non-p/f suffixes preview own-body suffix register (p=5.98e-7) while p/f stems are null (p=0.299)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp557",
+      "target": "Exp562",
+      "source_num": 557,
+      "target_num": 562,
+      "relation": "derived_from",
+      "note": "Cited in Exp562 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp559",
+      "target": "Exp562",
+      "source_num": 559,
+      "target_num": 562,
+      "relation": "derived_from",
+      "note": "External probe: MS408 -edy/-ey vs -or/-ol (-0.205) mirrors Apicius Verb/Noun (-0.646), while Balneo/Herbal-B visuals are null",
       "evidence_source": "curated"
     }
   ]

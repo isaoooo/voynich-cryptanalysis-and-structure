@@ -221,31 +221,31 @@ CURATED_CLAIMS = [
         "theme": "F_Illustrations_and_Anchors",
         "status": "FALSIFIED",
         "keywords": ["botanical visual", "pigment", "organ count", "zodiac 30-day", "plant id", "p0 visual", "16d visual", "herbal_a visual"],
-        "exps": ["Exp58", "Exp59", "Exp68", "Exp69", "Exp103", "Exp104", "Exp111", "Exp112", "Exp132", "Exp138", "Exp205", "Exp279", "Exp302", "Exp331", "Exp345", "Exp346", "Exp426", "Exp428", "Exp474", "Exp487", "Exp505", "Exp528"],
-        "summary_ja": "【否定済み・要注意】①全ページ・白黒葉形・DINOv2全体画像での遠隔ページ間視覚-語彙相関（Mantel p=0.084..0.778）、②植物器官数とテキスト（0/240, Exp111）・図要素数と語数（0/5, Exp487）、③Scribe-1 顔料パレット（0/50 FDR, Exp138A）・Balneo水色（0/50 FDR, Exp302）、④提案された12種の具体的な植物同定（Exp279 NULL）、⑤黄道30日の日別スロット対応や隣接ニンフ同語根（Exp112/345）、⑥Herbal-A P0純68語根・純Block Bと16D植物視覚のMantel相関（Exp505/528: 0/80 FDR NULL）。（注：局所根系/葉クロップや単語w0 S:olのような特定局所信号のみ生き残り、一般的な「挿絵＝その植物の具体的辞書説明」は成り立っていない）",
+        "exps": ["Exp58", "Exp59", "Exp68", "Exp69", "Exp103", "Exp104", "Exp111", "Exp112", "Exp132", "Exp138", "Exp205", "Exp279", "Exp302", "Exp331", "Exp345", "Exp346", "Exp426", "Exp428", "Exp474", "Exp487", "Exp505", "Exp528", "Exp562"],
+        "summary_ja": "【否定済み・要注意】①全ページ・白黒葉形・DINOv2全体画像での遠隔ページ間視覚-語彙相関（Mantel p=0.084..0.778）、②植物器官数とテキスト（0/240, Exp111）・図要素数と語数（0/5, Exp487）、③Scribe-1 顔料パレット（0/50 FDR, Exp138A）・Balneo水色（0/50 FDR, Exp302）・述語接尾辞比とBalneo/Herbal-B挿絵特徴（Exp562: p=0.38..0.94 NULL）、④提案された12種の具体的な植物同定（Exp279 NULL）、⑤黄道30日の日別スロット対応や隣接ニンフ同語根（Exp112/345）、⑥Herbal-A P0純68語根・純Block Bと16D植物視覚のMantel相関（Exp505/528: 0/80 FDR NULL）。（注：局所根系/葉クロップや単語w0 S:olのような特定局所信号のみ生き残り、一般的な「挿絵＝その植物の具体的辞書説明」は成り立っていない）",
     },
 ]
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Suffix_Register_Modes_edy_vs_ey_vs_or_ol",
-        "title_ja": "疑問1：Exp557で「接尾辞だけ」が32.7%で最強＆奇数→偶数順位再現（r=+0.651, p=0.001）し、Exp559で `-edy/-ey` が図版ラベルにほぼ0%の散文専用述語だと判明したが、同一ページ内の段落は `-edy` 優位型 vs `-ey` 優位型 vs `-or/-ol` 優位型の明確な操作モードに分かれるのか？（W1/W2）",
-        "why_new_ja": "Exp557で初めて盲検再現する段落切り替え軸（接尾辞）が確定した。段落同士が `-edy` と `-ey` で排他的に切り替わるのか（負相関か共存か）、Q20と浴場で同じ切り替わり方をするかは未検証。",
+        "id": "Q1_Edy_vs_Ey_Minimal_Pair_Semantic_Context",
+        "title_ja": "疑問1：Exp560で同一ページ内で排他的に切り替わると確定した `-edy` と `-ey`（Q20 r=-0.20, Balneo r=-0.33）は、同じ語幹に付いた最小対（例：`chedy` vs `chey`, `shedy` vs `shey`）で前後の文脈・行内位置がどう違うのか？（W4）",
+        "why_new_ja": "Exp560は段落レベルでの `-edy` vs `-ey` の負相関を確定させたが、同一語幹の `-edy` 語と `-ey` 語が「同じ動詞の時制・法の違い（例：命令形 vs 完了分詞）」のように文脈分離するかは未検証。",
     },
     {
-        "id": "Q2_Line0_Header_Predicts_Body_Suffix_Register",
-        "title_ja": "疑問2：1行目の見出し（`p/f`語彙および非`p/f`語根）は、その段落本文の「最強チャネルである接尾辞レジスタ（`-edy` 対 `-ey` 対 `-or/-ol`）」を予告しているのか？（W4）",
-        "why_new_ja": "Exp539/545はLine 0が本文の『純68語根』を予告すると証明したが、Exp557で段落差の主役が『接尾辞（-edy/-ey/-or/-ol）』だと判明した今、Line 0（特にp/f語彙）が本文の接尾辞モードを指定しているかは未検証。",
+        "id": "Q2_Edy_vs_In_Strongest_Negative_Tradeoff",
+        "title_ja": "疑問2：Exp560で実は `-edy` vs `-in` が全15組中もっとも強い負相関（r=-0.184, p=8.1e-5）を示したが、`-in` 優位段落（例：`daiin/aiin`系）は `-edy` 優位段落と何が違うのか？（W1/W2）",
+        "why_new_ja": "Exp541で `-in` と `-edy` はともに段落末で増える一方、Exp560では本文全体で強く反発することが判明。本文中の `-in` 優位モードと `-edy` 優位モードの語彙・長さ・位置の違いは未解体。",
     },
     {
-        "id": "Q3_External_Latin_Verb_Mood_And_Physical_Star_Anchor",
-        "title_ja": "疑問3：【外部勝負手枠】MS 408の散文専用述語接尾辞（`-edy`/`-ey`）と図版名詞接尾辞（`-or`/`-ol`）の比率・切り替わり方は、本物のラテン語手順書（Macer/Apicius）の『命令動詞 vs 名詞』対比や、Q20の星印（色・塗り潰し・尾の有無など物理図像特徴）と直接一致するか？（W3）",
-        "why_new_ja": "Exp559でラテン語薬草書・料理書は語幹優位（0.25〜0.46倍）vs MS 408は接尾辞優位（1.33倍）と判明した。次の一手として、Q20星印・黄道帯・薬学ラベル等の外部物理特徴と `-edy`/`-ey`/`-or`/`-ol` レジスタの直接対決が必要。",
+        "id": "Q3_External_Latin_Verb_Endings_vs_MS408_Edy_Ey_Direct_Map",
+        "title_ja": "疑問3：【外部勝負手枠】MS 408の6大接尾辞（`-edy, -ey, -in, -or, -ol, -y`）の「行内位置 × 段落間交代 × 遷移PMI」の3軸プロファイルを、本物のラテン語手順書『アピキウス』『ケルスス』の6大活用語尾（命令動詞・定形動詞・対格・奪格・属格等）と1対1直接照合できるか？（W3）",
+        "why_new_ja": "Exp562でMS 408の `-edy/-ey` vs `-or/-ol` が『アピキウス』の動詞 vs 名詞交代と一致する一方、挿絵色彩とは無相関と判明。次は外部ラテン手順書の具体的な活用語尾クラスとの1対1構造対応（全6!=720順列検定）で意味役割を直接絞り込む。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーと今回特定した散文述語 vs 図版名詞の対比を直接照合する枠組みが必要。",
+        "why_new_ja": "Exp134/142/520が示した通り統計構造のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lfラベル等の物理アンカーとの照合を継続する。",
     },
 ]
 
@@ -519,7 +519,7 @@ def build_ledger() -> dict:
         })
 
     ledger = {
-        "version": "15.52.0",
+        "version": "15.53.0",
         "n_experiments_indexed": len(exp_records),
         "historical_plaintext_words_claimed": 0,
         "unsolved_decipherment_walls": UNSOLVED_DECIPHERMENT_WALLS,

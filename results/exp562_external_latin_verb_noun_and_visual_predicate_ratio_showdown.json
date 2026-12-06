@@ -1,0 +1,75 @@
+{
+  "experiment": "Exp562",
+  "title": "External Probe: MS 408 (-edy/-ey vs -or/-ol) vs Latin Verb/Noun Trade-Off & Physical Illustration Descriptors",
+  "prior_check": [
+    "Exp302",
+    "Exp538",
+    "Exp557",
+    "Exp559"
+  ],
+  "partA_verb_vs_noun_tradeoff": {
+    "MS408_CurrierB_edyey_vs_orol": {
+      "n_paragraphs": 456,
+      "mean_edy_ey_pct": 25.22,
+      "mean_or_ol_pct": 7.7,
+      "folio_centered_r": -0.2054,
+      "p_value": 9.817e-06
+    },
+    "Latin_Macer_Floridus_11c": {
+      "n_paragraphs": 76,
+      "mean_verb_pct": 20.09,
+      "mean_noun_pct": 29.23,
+      "folio_centered_verb_vs_noun_r": -0.0629,
+      "p_value": 0.58934
+    },
+    "Latin_Apicius_Recipes": {
+      "n_paragraphs": 34,
+      "mean_verb_pct": 8.95,
+      "mean_noun_pct": 29.68,
+      "folio_centered_verb_vs_noun_r": -0.646,
+      "p_value": 3.679e-05
+    }
+  },
+  "partB_physical_illustration_bridge": {
+    "Balneo_folios": {
+      "n_folios": 19,
+      "tests": {
+        "blue_pigment_pct": {
+          "predicate_idx_r": -0.2123,
+          "predicate_idx_p": 0.38294,
+          "edy_over_edyey_r": -0.4368,
+          "edy_over_edyey_p": 0.06147
+        },
+        "total_illustration_pct": {
+          "predicate_idx_r": -0.0175,
+          "predicate_idx_p": 0.94317,
+          "edy_over_edyey_r": -0.2772,
+          "edy_over_edyey_p": 0.25059
+        }
+      }
+    },
+    "Herbal_B_folios": {
+      "n_folios": 24,
+      "tests": {
+        "green_foliage_pct": {
+          "predicate_idx_r": -0.0609,
+          "predicate_idx_p": 0.77743,
+          "edy_over_edyey_r": -0.0957,
+          "edy_over_edyey_p": 0.65661
+        },
+        "root_to_canopy_ratio": {
+          "predicate_idx_r": -0.1844,
+          "predicate_idx_p": 0.3883,
+          "edy_over_edyey_r": 0.0478,
+          "edy_over_edyey_p": 0.82438
+        },
+        "total_illustration_pct": {
+          "predicate_idx_r": -0.0548,
+          "predicate_idx_p": 0.79922,
+          "edy_over_edyey_r": 0.0278,
+          "edy_over_edyey_p": 0.8973
+        }
+      }
+    }
+  }
+}

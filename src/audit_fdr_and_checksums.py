@@ -508,6 +508,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r557 = load("exp557_outer_affix_prefix_vs_suffix_paragraph_register_drivers.json")
     r558 = load("exp558_herbalB_f_header_vocabulary_shared_vs_herbal_specific.json")
     r559 = load("exp559_external_latin_and_diagram_affix_vs_stem_showdown.json")
+    r560 = load("exp560_560exp_milestone_within_folio_suffix_register_tradeoff_modes.json")
+    r561 = load("exp561_line0_header_predicts_body_suffix_register.json")
+    r562 = load("exp562_external_latin_verb_noun_and_visual_predicate_ratio_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1431,6 +1434,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp559_latin_macer_stems_para_retrieval_wilcoxon", "positive_claim", float(r559["partA_external_latin_showdown"]["Latin_Macer_Floridus_11c"]["stems_wilcoxon_p"])),
         ("exp559_latin_apicius_stems_para_retrieval_wilcoxon", "positive_claim", float(r559["partA_external_latin_showdown"]["Latin_Apicius_Recipes"]["stems_wilcoxon_p"])),
         ("exp559_para_disp_vs_diagram_label_null_check", "null_result", float(r559["partB_physical_diagram_label_bridge"]["para_dispersion_vs_diagram_rate_p"])),
+        ("exp560_suffix_15pair_tradeoff_odd_even_spearman", "positive_claim", float(r560["matrix_15pair_replications"]["blind_odd_even_p"])),
+        ("exp560_within_folio_edy_vs_ey_tradeoff_spearman", "positive_claim", float(r560["edy_vs_ey_headline"]["all"]["p"])),
+        ("exp561_line0_suffix_to_body_suffix_preview_wilcoxon", "positive_claim", float(r561["line0_suffix_to_body_suffix_preview"]["l0_all"]["wilcoxon_p"])),
+        ("exp561_pf_stem_vs_body_edy_ey_null_check", "null_result", float(r561["pf_stem_vs_body_edy_ey_balance"]["kruskal_p"])),
+        ("exp562_ms408_edyey_vs_orol_tradeoff_spearman", "positive_claim", float(r562["partA_verb_vs_noun_tradeoff"]["MS408_CurrierB_edyey_vs_orol"]["p_value"])),
+        ("exp562_latin_apicius_verb_vs_noun_tradeoff_spearman", "positive_claim", float(r562["partA_verb_vs_noun_tradeoff"]["Latin_Apicius_Recipes"]["p_value"])),
+        ("exp562_balneo_visual_predicate_idx_null_check", "null_result", float(r562["partB_physical_illustration_bridge"]["Balneo_folios"]["tests"]["blue_pigment_pct"]["predicate_idx_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,5 +1,5 @@
 {
-  "version": "15.52.0",
+  "version": "15.53.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -747,6 +747,9 @@
     "exp556_affixes_only_top1_pct": 32.69,
     "exp557_per_affix_disp_oe_r": 0.651,
     "exp558_herbalB_qb_f_cos": 0.6415,
-    "exp559_macer_affix_stem_ratio": 0.462
+    "exp559_macer_affix_stem_ratio": 0.462,
+    "exp560_suffix_15pair_oe_r": 0.5893,
+    "exp561_line0_suf_delta": 0.0315,
+    "exp562_apicius_verb_noun_r": -0.646
   }
 }

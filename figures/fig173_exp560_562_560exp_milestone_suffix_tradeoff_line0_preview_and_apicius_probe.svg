@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 173 (560-Exp Milestone): Within-Folio Suffix Trade-Off Matrix (Exp560), Line-0 Suffix Preview (Exp561) &amp; External Apicius Verb/Noun vs Visual Probe (Exp562)">
+  <title>Figure 173 (560-Exp Milestone): Within-Folio Suffix Trade-Off Matrix (Exp560), Line-0 Suffix Preview (Exp561) &amp; External Apicius Verb/Noun vs Visual Probe (Exp562)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 173 (560-Exp Milestone) — Suffix Trade-Offs (Exp560), Line-0 Suffix Preview (Exp561) &amp; Apicius/Visual Probe (Exp562)</text>
+  <text x="28" y="51" class="note">-edy vs -ey trade off inside folios (Q20 r=-0.20, Balneo r=-0.33; 15-pair O-&gt;E r=+0.59); Line-0 previews body suffixes (p=6.0e-7); matches Apicius Verb/Noun (-0.65), visual NULL!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Folio-Centered Suffix Trade-Offs (Exp560)</text>
+  <text x="122" y="118" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-edy_vs_-in</text>
+  <rect x="128" y="109" width="106.4" height="8" rx="2" fill="#dc2626"/>
+  <text x="240.4" y="118" class="val" style="font-size:6.2px;fill:#dc2626">r=-0.183 (p=8.123e-05)</text>
+  <text x="122" y="142" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-ey_vs_-y</text>
+  <rect x="128" y="133" width="94.5" height="8" rx="2" fill="#dc2626"/>
+  <text x="228.5" y="142" class="val" style="font-size:6.2px;fill:#dc2626">r=-0.163 (p=0.00047)</text>
+  <text x="122" y="166" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-edy_vs_-ey</text>
+  <rect x="128" y="157" width="92.4" height="8" rx="2" fill="#dc2626"/>
+  <text x="226.4" y="166" class="val" style="font-size:6.2px;fill:#dc2626">r=-0.159 (p=0.00064)</text>
+  <text x="122" y="190" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-ey_vs_-ol</text>
+  <rect x="128" y="181" width="87.1" height="8" rx="2" fill="#dc2626"/>
+  <text x="221.1" y="190" class="val" style="font-size:6.2px;fill:#dc2626">r=-0.150 (p=0.00129)</text>
+  <text x="122" y="214" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-edy_vs_-or</text>
+  <rect x="128" y="205" width="68.1" height="8" rx="2" fill="#dc2626"/>
+  <text x="202.1" y="214" class="val" style="font-size:6.2px;fill:#dc2626">r=-0.117 (p=0.01201)</text>
+  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">15-pair O-&gt;E r=+0.589 (p=0.02079) | -edy vs -ey: Q20 -0.20, Balneo -0.33!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Line-0 Suffix -&gt; Own Body Suffix Preview (Exp561)</text>
+  <text x="136" y="334" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">All Line-0 Suffixes</text>
+  <rect x="142" y="324" width="114.3" height="6" rx="1.5" fill="#059669"/>
+  <rect x="142" y="331" width="108.2" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="261.3" y="334" class="val" style="font-size:6.1px;fill:#059669">+0.0315 (p=5.981e-07)</text>
+  <text x="136" y="366" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Non-p/f Line-0</text>
+  <rect x="142" y="356" width="105.6" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="142" y="363" width="99.6" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="252.6" y="366" class="val" style="font-size:6.1px;fill:#2563eb">+0.0313 (p=3.419e-06)</text>
+  <text x="136" y="398" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">p/f-Only Line-0</text>
+  <rect x="142" y="388" width="72.4" height="6" rx="1.5" fill="#94a3b8"/>
+  <rect x="142" y="395" width="70.0" height="5" rx="1.5" fill="#cbd5e1"/>
+  <text x="219.4" y="398" class="val" style="font-size:6.1px;fill:#94a3b8">+0.0128 (p=0.07806)</text>
+  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">Line-0 -&gt; Body (-edy/-ey) r=+0.151 (p=0.00241) | p/f stems NULL (p=0.29941).</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. External Verb/Noun &amp; Visual Bridge (Exp562 勝負手)</text>
+  <text x="482" y="128" class="val" style="font-size:7.2px;fill:#0f172a">Latin Apicius Recipes</text>
+  <rect x="482" y="136" width="133.8" height="10" rx="2" fill="#7c3aed"/>
+  <text x="621.8" y="145" class="val" style="font-size:6.3px;fill:#7c3aed">Verb vs Noun r=-0.646 (p=3.679e-05)</text>
+  <text x="482" y="182" class="val" style="font-size:7.2px;fill:#0f172a">MS 408 Currier-B</text>
+  <rect x="482" y="190" width="42.5" height="10" rx="2" fill="#059669"/>
+  <text x="530.5" y="199" class="val" style="font-size:6.3px;fill:#059669">-edy/-ey vs -or/-ol r=-0.205 (p=9.817e-06)</text>
+  <text x="482" y="236" class="val" style="font-size:7.2px;fill:#0f172a">Latin Macer Verse</text>
+  <rect x="482" y="244" width="13.0" height="10" rx="2" fill="#94a3b8"/>
+  <text x="501.0" y="253" class="val" style="font-size:6.3px;fill:#94a3b8">Verb vs Noun r=-0.063 (p=0.58934 NULL)</text>
+  <line x1="482" y1="306" x2="880" y2="306" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="334" class="val" style="font-size:7.1px;fill:#0f172a">External Verdict (Hit on Apicius, Null on Visuals):</text>
+  <text x="482" y="360" class="axis" style="font-size:6.6px;fill:#059669">• MS 408 (-edy/-ey vs -or/-ol r=-0.205, p=9.8e-6) mirrors Apicius</text>
+  <text x="482" y="378" class="axis" style="font-size:6.6px;fill:#059669">  procedural recipes (Verb vs Noun r=-0.646), NOT Macer verse (-0.063).</text>
+  <text x="482" y="404" class="axis" style="font-size:6.6px;fill:#dc2626">• Physical visuals NULL: Balneo blue p=0.38294 (edy p=0.06147),</text>
+  <text x="482" y="422" class="axis" style="font-size:6.6px;fill:#dc2626">  Herbal-B green p=0.77743, root/canopy p=0.3883.</text>
+  <text x="482" y="446" class="axis" style="font-size:6.6px;fill:#1e293b">• Procedural register varies by text instruction mode, not folio paint.</text>
+  <text x="28" y="498" class="note">v15.53.0 (560-Exp Milestone: Exp560-562): Suffix trade-offs replicate O-&gt;E (r=+0.59); Line-0 previews suffixes (p=6e-7); mirrors Apicius Verb/Noun, visual NULL; 0 plaintext.</text>
+</svg>

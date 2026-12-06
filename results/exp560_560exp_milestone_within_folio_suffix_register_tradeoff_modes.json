@@ -1,0 +1,104 @@
+{
+  "experiment": "Exp560",
+  "title": "560-Experiment Milestone: Within-Folio Folio-Centered Suffix-Register Trade-Off Matrix",
+  "prior_check": [
+    "Exp556",
+    "Exp557"
+  ],
+  "n_centered_paragraphs": 456,
+  "matrix_15pair_replications": {
+    "blind_odd_even_r": 0.5893,
+    "blind_odd_even_p": 0.02079,
+    "cross_section_q20_vs_balneo_r": 0.4607,
+    "cross_section_q20_vs_balneo_p": 0.08393
+  },
+  "edy_vs_ey_headline": {
+    "all": {
+      "r": -0.1593,
+      "p": 0.00064
+    },
+    "odd": {
+      "r": -0.0809,
+      "p": 0.2088
+    },
+    "even": {
+      "r": -0.2429,
+      "p": 0.00035
+    },
+    "q20": {
+      "r": -0.198,
+      "p": 0.00251
+    },
+    "balneo": {
+      "r": -0.3272,
+      "p": 0.00238
+    }
+  },
+  "most_negative_tradeoffs": [
+    [
+      "-edy_vs_-in",
+      {
+        "r": -0.1835,
+        "p": 8.123e-05
+      }
+    ],
+    [
+      "-ey_vs_-y",
+      {
+        "r": -0.163,
+        "p": 0.00047
+      }
+    ],
+    [
+      "-edy_vs_-ey",
+      {
+        "r": -0.1593,
+        "p": 0.00064
+      }
+    ],
+    [
+      "-ey_vs_-ol",
+      {
+        "r": -0.1502,
+        "p": 0.00129
+      }
+    ],
+    [
+      "-edy_vs_-or",
+      {
+        "r": -0.1175,
+        "p": 0.01201
+      }
+    ]
+  ],
+  "most_positive_cooccurrences": [
+    [
+      "-ey_vs_-in",
+      {
+        "r": -0.036,
+        "p": 0.44311
+      }
+    ],
+    [
+      "-or_vs_-ol",
+      {
+        "r": -0.0131,
+        "p": 0.78025
+      }
+    ],
+    [
+      "-or_vs_-y",
+      {
+        "r": 0.0163,
+        "p": 0.72843
+      }
+    ],
+    [
+      "-or_vs_-in",
+      {
+        "r": 0.0253,
+        "p": 0.58989
+      }
+    ]
+  ]
+}

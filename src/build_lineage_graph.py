@@ -87,6 +87,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (555, 558, "derived_from", "Maps Herbal-B genre f-header vocabulary (54.2% exclusive + 44.1% shared Currier-B)"),
     (557, 559, "synthesizes", "External probe: contrasts MS408 Affix>Stem (1.33x) vs Latin Macer (0.46x)/Apicius (0.25x) & shows -edy=0% on @Lf/@Lc"),
     (538, 559, "synthesizes", "Reuses authentic Macer/Apicius Latin chapters for external affix-vs-stem paragraph showdown"),
+    (557, 560, "derived_from", "560-exp milestone: folio-centered 15-pair suffix trade-off matrix replicates O->E (r=+0.589), -edy vs -ey negative in Q20 & Balneo"),
+    (557, 561, "derived_from", "Shows Line-0 non-p/f suffixes preview own-body suffix register (p=5.98e-7) while p/f stems are null (p=0.299)"),
+    (539, 561, "synthesizes", "Extends Line-0 own-body preview from pure-68 roots to body outer suffix registers"),
+    (559, 562, "derived_from", "External probe: MS408 -edy/-ey vs -or/-ol (-0.205) mirrors Apicius Verb/Noun (-0.646), while Balneo/Herbal-B visuals are null"),
     # Line-wrap reset & Zero-EVA lineage
     (13, 17, "derived_from", "Cross-line d=1 priming alongside line-wrap reset"),
     (13, 129, "derived_from", "Reproduces line-wrap reset on raw Zero-EVA DINOv2 pixels"),

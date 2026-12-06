@@ -16240,6 +16240,83 @@ def build_fig172_exp557_559(r557: dict, r558: dict, r559: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig173_exp560_562(r560: dict, r561: dict, r562: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 173 (560-Exp Milestone): Within-Folio Suffix Trade-Off Matrix (Exp560), Line-0 Suffix Preview (Exp561) & External Apicius Verb/Noun vs Visual Probe (Exp562)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 173 (560-Exp Milestone) — Suffix Trade-Offs (Exp560), Line-0 Suffix Preview (Exp561) &amp; Apicius/Visual Probe (Exp562)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">-edy vs -ey trade off inside folios (Q20 r=-0.20, Balneo r=-0.33; 15-pair O-&gt;E r=+0.59); Line-0 previews body suffixes (p=6.0e-7); matches Apicius Verb/Noun (-0.65), visual NULL!</text>'
+    )
+
+    # Panel A (Top-Left): Exp560 Top Within-Folio Negative Suffix Trade-Offs
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Folio-Centered Suffix Trade-Offs (Exp560)</text>')
+    for idx, (k, d) in enumerate(r560["most_negative_tradeoffs"][:5]):
+        yc = 114 + idx * 24
+        bw = min(max((abs(d["r"]) / 0.25) * 145.0, 6.0), 145.0)
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{k}</text>')
+        lines.append(f'  <rect x="128" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{128 + bw + 6:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px;fill:#dc2626">r={d["r"]:+.3f} (p={d["p"]})</text>')
+    rep = r560["matrix_15pair_replications"]
+    ed = r560["edy_vs_ey_headline"]
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">15-pair O-&gt;E r={rep["blind_odd_even_r"]:+.3f} (p={rep["blind_odd_even_p"]}) | -edy vs -ey: Q20 {ed["q20"]["r"]:+.2f}, Balneo {ed["balneo"]["r"]:+.2f}!</text>')
+
+    # Panel B (Bottom-Left): Exp561 Line-0 Suffix -> Own Body Suffix Preview
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Line-0 Suffix -&gt; Own Body Suffix Preview (Exp561)</text>')
+    pv = r561["line0_suffix_to_body_suffix_preview"]
+    b_rows = [
+        ("All Line-0 Suffixes", pv["l0_all"], "#059669"),
+        ("Non-p/f Line-0", pv["l0_nonpf"], "#2563eb"),
+        ("p/f-Only Line-0", pv["l0_pf"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 330 + idx * 32
+        bw1 = min(max((d["own_body_cos"] / 0.65) * 125.0, 6.0), 125.0)
+        bw2 = min(max((d["same_folio_peer_cos"] / 0.65) * 125.0, 6.0), 125.0)
+        lines.append(f'  <text x="136" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="142" y="{yc - 6}" width="{bw1:.1f}" height="6" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="142" y="{yc + 1}" width="{bw2:.1f}" height="5" rx="1.5" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{142 + max(bw1, bw2) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">+{d["delta"]:.4f} (p={d["wilcoxon_p"]})</text>')
+    bl = r561["folio_centered_edy_ey_balance_link"]
+    lines.append(f'  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">Line-0 -&gt; Body (-edy/-ey) r={bl["spearman_r"]:+.3f} (p={bl["p_value"]}) | p/f stems NULL (p={r561["pf_stem_vs_body_edy_ey_balance"]["kruskal_p"]}).</text>')
+
+    # Panel C (Right): Exp562 External Apicius/Macer Verb-vs-Noun Trade-Off & Visual Bridge
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. External Verb/Noun &amp; Visual Bridge (Exp562 勝負手)</text>')
+    pa = r562["partA_verb_vs_noun_tradeoff"]
+    c_rows = [
+        ("Latin Apicius Recipes", abs(pa["Latin_Apicius_Recipes"]["folio_centered_verb_vs_noun_r"]), f'Verb vs Noun r={pa["Latin_Apicius_Recipes"]["folio_centered_verb_vs_noun_r"]:+.3f} (p={pa["Latin_Apicius_Recipes"]["p_value"]})', "#7c3aed"),
+        ("MS 408 Currier-B", abs(pa["MS408_CurrierB_edyey_vs_orol"]["folio_centered_r"]), f'-edy/-ey vs -or/-ol r={pa["MS408_CurrierB_edyey_vs_orol"]["folio_centered_r"]:+.3f} (p={pa["MS408_CurrierB_edyey_vs_orol"]["p_value"]})', "#059669"),
+        ("Latin Macer Verse", abs(pa["Latin_Macer_Floridus_11c"]["folio_centered_verb_vs_noun_r"]), f'Verb vs Noun r={pa["Latin_Macer_Floridus_11c"]["folio_centered_verb_vs_noun_r"]:+.3f} (p={pa["Latin_Macer_Floridus_11c"]["p_value"]} NULL)', "#94a3b8"),
+    ]
+    for idx, (lbl, mag, txt, col) in enumerate(c_rows):
+        yc = 128 + idx * 54
+        bw = min(max((mag / 0.70) * 145.0, 6.0), 145.0)
+        lines.append(f'  <text x="482" y="{yc}" class="val" style="font-size:7.2px;fill:#0f172a">{lbl}</text>')
+        lines.append(f'  <rect x="482" y="{yc + 8}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{482 + bw + 6:.1f}" y="{yc + 17}" class="val" style="font-size:6.3px;fill:{col}">{txt}</text>')
+    lines.append('  <line x1="482" y1="306" x2="880" y2="306" stroke="#cbd5e1" stroke-width="1"/>')
+    bv = r562["partB_physical_illustration_bridge"]["Balneo_folios"]["tests"]
+    hv = r562["partB_physical_illustration_bridge"]["Herbal_B_folios"]["tests"]
+    lines.append('  <text x="482" y="334" class="val" style="font-size:7.1px;fill:#0f172a">External Verdict (Hit on Apicius, Null on Visuals):</text>')
+    lines.append('  <text x="482" y="360" class="axis" style="font-size:6.6px;fill:#059669">• MS 408 (-edy/-ey vs -or/-ol r=-0.205, p=9.8e-6) mirrors Apicius</text>')
+    lines.append('  <text x="482" y="378" class="axis" style="font-size:6.6px;fill:#059669">  procedural recipes (Verb vs Noun r=-0.646), NOT Macer verse (-0.063).</text>')
+    lines.append(f'  <text x="482" y="404" class="axis" style="font-size:6.6px;fill:#dc2626">• Physical visuals NULL: Balneo blue p={bv["blue_pigment_pct"]["predicate_idx_p"]} (edy p={bv["blue_pigment_pct"]["edy_over_edyey_p"]}),</text>')
+    lines.append(f'  <text x="482" y="422" class="axis" style="font-size:6.6px;fill:#dc2626">  Herbal-B green p={hv["green_foliage_pct"]["predicate_idx_p"]}, root/canopy p={hv["root_to_canopy_ratio"]["predicate_idx_p"]}.</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.6px;fill:#1e293b">• Procedural register varies by text instruction mode, not folio paint.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.53.0 (560-Exp Milestone: Exp560-562): Suffix trade-offs replicate O-&gt;E (r=+0.59); Line-0 previews suffixes (p=6e-7); mirrors Apicius Verb/Noun, visual NULL; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16788,6 +16865,9 @@ def generate_figures() -> list[Path]:
     r557 = json.loads((RESULTS_DIR / "exp557_outer_affix_prefix_vs_suffix_paragraph_register_drivers.json").read_text(encoding="utf-8"))
     r558 = json.loads((RESULTS_DIR / "exp558_herbalB_f_header_vocabulary_shared_vs_herbal_specific.json").read_text(encoding="utf-8"))
     r559 = json.loads((RESULTS_DIR / "exp559_external_latin_and_diagram_affix_vs_stem_showdown.json").read_text(encoding="utf-8"))
+    r560 = json.loads((RESULTS_DIR / "exp560_560exp_milestone_within_folio_suffix_register_tradeoff_modes.json").read_text(encoding="utf-8"))
+    r561 = json.loads((RESULTS_DIR / "exp561_line0_header_predicts_body_suffix_register.json").read_text(encoding="utf-8"))
+    r562 = json.loads((RESULTS_DIR / "exp562_external_latin_verb_noun_and_visual_predicate_ratio_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -16962,6 +17042,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig170_exp551_553_170fig_milestone_m_qo_ladder_pf_section_and_complementary_retrieval.svg", build_fig170_exp551_553(r551, r552, r553)),
         (FIGURES_DIR / "fig171_exp554_556_m_template_null_herbalB_genre_f_and_4layer_ablation.svg", build_fig171_exp554_556(r554, r555, r556)),
         (FIGURES_DIR / "fig172_exp557_559_suffix_switching_herbalB_f_and_external_latin_showdown.svg", build_fig172_exp557_559(r557, r558, r559)),
+        (FIGURES_DIR / "fig173_exp560_562_560exp_milestone_suffix_tradeoff_line0_preview_and_apicius_probe.svg", build_fig173_exp560_562(r560, r561, r562)),
     ]
     written = []
     for path, content in outputs:
