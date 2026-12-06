@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 712,
+  "n_experiments_indexed": 715,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Cross_Section_Universality_of_LineEdge_Stems",
-      "title_ja": "疑問1：【堅実1・行頭専用語幹（`cheo/tsh/she`）と行末専用語幹（`lo/an/ld`）は全5章共通か？・W1/W2】`Exp711` で行の端の語幹が行全体の語幹語順を担っていた。これらが全5章共通の定型見出し語なのか、章ごとに別の語幹が使われているのかを確認する。（W1/W2）",
-      "why_new_ja": "行頭・行末語幹が「共通の枠記号」か「章ごとの内容語」かを切り分けられる。"
+      "id": "Q1_Within_Paragraph_Control_of_SameLine_Stem_Cooccurrence",
+      "title_ja": "疑問1：【堅実1・`Exp714` の同一行語幹同居（`z=+3.51`）は段落単位の話題変化を統制しても残るか？・W1/W2】ページ内シャッフルではなく「同一段落内シャッフル」で再検証し、1行単位の語幹組み合わせが本物か段落話題の反映かを切り分ける。（W1/W2）",
+      "why_new_ja": "1行が独立した項目セットなのか、段落単位の語彙袋なのかを確定できる。"
     },
     {
-      "id": "Q2_Unordered_SameLine_Stem_Cooccurrence_Beyond_FolioBag",
-      "title_ja": "疑問2：【堅実2・行の途中の語幹に「語順はなくても、同じ行に一緒に出やすい組み合わせ（レシピの材料組など）」はあるか？・W1/W3】`Exp710` で隣接語順はゼロ（`+0.026b`）と確定した。同じページ内で行シャッフル対照と比べ、特定の語幹ペアが「順番はバラバラでも同じ行に同居しやすい」かを検証する。（W1/W3）",
-      "why_new_ja": "ページ袋からの単純な独立抽出か、1行単位の意味ある項目セットかを直接切り分けられる。"
+      "id": "Q2_Top30_FunctionStem_Stripped_Content_Bag_Network",
+      "title_ja": "疑問2：【堅実2・上位30個の機能語幹を除いた「純粋内容語幹」でページ間ネットワークを再測定・W1/W3】`Exp715` で MS 408 のページ類似度（`0.452`）と橋渡し率（`97.4%`）がラテン百科事典より高すぎた原因が上位30機能語幹の霧なのか、それとも内容語幹自体が手続き的かを確認する。（W1/W3）",
+      "why_new_ja": "高頻度機能語の霧を剥がしたあとに百科事典的な内容語ネットワークが現れるかを直接測れる。"
     },
     {
-      "id": "Q3_Meaningful_Encyclopedia_Bag_vs_Meaningless_Procedural_Bag_Test",
-      "title_ja": "疑問3：【核心検証・MS 408 の「ページ単位トピック語幹袋」は意味のある百科事典・処方集の語彙ネットワークか、無意味な手続き生成か？・W1/W3】`Exp712` で `TopicBag + StatefulSeam` が他系統を退けて最有力になった。MS 408 の純粋語幹のページ間ネットワーク構造（階層クラスタ性・小世界性・橋渡し語幹の分布・セクション横断共有率）を、実在ラテン語百科事典（*Macer*/*Apicius*/*Celsus* の無順語幹袋）および無意味な手続き生成トピック袋と直接比較し、意味内容の有無に踏み込む。（W1/W3）",
-      "why_new_ja": "「トピック袋＋状態遷移接辞」という枠組みの中で、中身が本当に意味のある知識記録か無意味生成かを直接検証できる。"
+      "id": "Q3_Pure_Content_Stem_Physical_Anchor_Test_Pharma_and_Zodiac",
+      "title_ja": "疑問3：【核心検証・選択的コンマ結合＋上位30機能語幹除去後の「純粋内容語幹」で図版ラベル（薬学 `Lf`・黄道 `Lz`）と本文の直接対応を再検証・W3/W4】高頻度機能語の霧と狭い空白ノイズを両方取り除いた純粋内容語幹で、薬学ミニチュア植物ラベル↔薬草ページ・レシピ段落の対応や、黄道ラベルの月順対応が浮上するかを直接テストする。（W3/W4）",
+      "why_new_ja": "ノイズと機能語の霧を剥がした一番きれいな内容語幹で、物理図版との意味対応（解読の入口）を直接叩ける。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -20460,6 +20460,74 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp712_710Exp_Milestone_ZeroInteriorOrder_vs_TopicReset_Paradox",
       "headline": "Exp712 (710-Experiment Milestone — Core Paradox Showdown) Which Origin Mechanism Simultaneously Produces",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 713,
+      "exp_id": "Exp713",
+      "script": "src/exp713_line_edge_stems_cross_section_universality.py",
+      "result_json": "results/exp713_line_edge_stems_cross_section_universality.json",
+      "figure": "Fig. 224",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp713_Line_Edge_Stems_Cross_Section_Universality",
+      "headline": "Exp713 (Solid 1): Are Line-Edge Stems (w_0 and w_{L-1}) Universal Across All 5 Sections, or Section-Specific Headers?",
+      "fdr_tests": [
+        {
+          "test_id": "exp713_balneo_vs_stars_w0_stem_spearman",
+          "role": "positive_claim",
+          "raw_p": 1.2328566834328948e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp713_herbalA_vs_stars_w0_stem_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.004271949611702917,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 714,
+      "exp_id": "Exp714",
+      "script": "src/exp714_unordered_same_line_stem_cooccurrence_beyond_folio_bag.py",
+      "result_json": "results/exp714_unordered_same_line_stem_cooccurrence_beyond_folio_bag.json",
+      "figure": "Fig. 224",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp714_Unordered_SameLine_Stem_Cooccurrence_Beyond_FolioBag",
+      "headline": "Exp714 (Solid 2): Do Interior Stems Co-Occur on the SAME Line Beyond Folio-Level Topic Bags (Unordered Same-Line Stem Pairing Test)?",
+      "fdr_tests": [
+        {
+          "test_id": "exp714_ms408_same_line_stem_coocc_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0123,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 715,
+      "exp_id": "Exp715",
+      "script": "src/exp715_meaningful_encyclopedia_bag_vs_procedural_bag_network.py",
+      "result_json": "results/exp715_meaningful_encyclopedia_bag_vs_procedural_bag_network.json",
+      "figure": "Fig. 224",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp715_Meaningful_Encyclopedia_Bag_vs_Procedural_Bag_Network",
+      "headline": "Exp715 (Core Decipherment/Origin Bet) Meaningful Encyclopedia Topic-Bag Network vs. Meaningless Procedural Topic-Bag Network",
       "fdr_tests": []
     }
   ]

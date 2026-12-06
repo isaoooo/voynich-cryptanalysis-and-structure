@@ -329,6 +329,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (707, 710, "derived_from", "Currier A negative interior stem order diagnosis: rare-stem sparsity, NOT anti-repetition (adjRep 1.02-1.03x NULL; Top-50 interior stem order +0.013..+0.028b ~0)"),
     (707, 711, "derived_from", "Line-edge w_0 vs w_Last stem inventory: dropping w_0 removes 42% of stem order; blind O->E w_0 r=+0.742 (cheo/tsh/she) & w_Last r=+0.490 (lo/an/ld)"),
     (709, 712, "synthesizes", "710-Exp Milestone 6-gate paradox showdown: falsifies Homophonic Rechunk Latin (2/6) & Ordered Latin+Stateful (3/6); Self-Citation fails Wrap (382%) & Fano (7.13); TopicBag+StatefulSeam hits 5/6 matching StInt/Wrap/sdL1/sdL2/Fano"),
+    (711, 713, "derived_from", "Cross-section universality of line-edge stems: 10-pair mean w_0 r=+0.528, w_Last r=+0.436 (Balneo vs Stars w_0 r=+0.580 p=1.2e-5)"),
+    (710, 714, "derived_from", "Unordered same-line interior stem co-occurrence above folio shuffle: real (exc=+0.066, z=+3.51, p=0.012) yet 5-13x weaker than Latin Apicius (+0.327) & Macer (+0.857)"),
+    (712, 715, "synthesizes", "Folio-bag network geometry showdown: MS408 matches Latin 5-Works on kNN_C (0.308 vs 0.301) & EffV (0.909), yet high NN_cos (0.452) & Bridge (97.4%) place it closer to Flat Zipf (1.074) & Self-Citation (1.467) than Latin (2.011)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

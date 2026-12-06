@@ -661,6 +661,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r710 = load("exp710_currierA_negative_interior_stem_order_cause.json")
     r711 = load("exp711_line_edge_w0_and_wlast_stem_inventory_atlas.json")
     r712 = load("exp712_710exp_milestone_zero_interior_order_vs_topic_reset_paradox.json")
+    r713 = load("exp713_line_edge_stems_cross_section_universality.json")
+    r714 = load("exp714_unordered_same_line_stem_cooccurrence_beyond_folio_bag.json")
+    r715 = load("exp715_meaningful_encyclopedia_bag_vs_procedural_bag_network.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1929,6 +1932,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp708_delta_pmi_full_vs_shared_stems_spearman", "positive_claim", float(r708["delta_pmi_full_vs_shared_stems"]["p"])),
         ("exp711_w0_stem_enrichment_odd_even_spearman", "positive_claim", float(r711["blind_odd_even_edge_enrichment"]["w0_p"])),
         ("exp711_wlast_stem_enrichment_odd_even_spearman", "positive_claim", float(r711["blind_odd_even_edge_enrichment"]["wLast_p"])),
+        ("exp713_balneo_vs_stars_w0_stem_spearman", "positive_claim", float(r713["summary"]["balneo_vs_stars_w0_p"])),
+        ("exp713_herbalA_vs_stars_w0_stem_spearman", "positive_claim", float(r713["summary"]["herbalA_vs_stars_w0_p"])),
+        ("exp714_ms408_same_line_stem_coocc_perm", "positive_claim", float(r714["summary"]["ms408_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

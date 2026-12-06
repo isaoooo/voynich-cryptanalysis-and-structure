@@ -1,0 +1,139 @@
+{
+  "experiment": "Exp714_Unordered_SameLine_Stem_Cooccurrence_Beyond_FolioBag",
+  "results": {
+    "MS408_InteriorStems": {
+      "name": "MS408_InteriorStems",
+      "n_folios": 205,
+      "n_valid_pairs": 1158,
+      "obs_coocc_score": 1.0486,
+      "folio_shuf_mean": 0.9824,
+      "excess_above_folio_bag": 0.0662,
+      "perm_z": 3.51,
+      "perm_p": 0.0123,
+      "top5_pairs": [
+        {
+          "pair": "pch+p",
+          "lift": 4.44,
+          "obs": 17,
+          "exp": 3.8
+        },
+        {
+          "pair": "q+lsh",
+          "lift": 2.9,
+          "obs": 9,
+          "exp": 3.1
+        },
+        {
+          "pair": "ed+eed",
+          "lift": 2.74,
+          "obs": 12,
+          "exp": 4.4
+        },
+        {
+          "pair": "lch+eck",
+          "lift": 2.59,
+          "obs": 12,
+          "exp": 4.6
+        },
+        {
+          "pair": "lch+eed",
+          "lift": 2.56,
+          "obs": 11,
+          "exp": 4.3
+        }
+      ]
+    },
+    "Latin_Macer_1Line": {
+      "name": "Latin_Macer_1Line",
+      "n_folios": 89,
+      "n_valid_pairs": 150,
+      "obs_coocc_score": 1.6393,
+      "folio_shuf_mean": 0.7822,
+      "excess_above_folio_bag": 0.8571,
+      "perm_z": 21.17,
+      "perm_p": 0.0123,
+      "top5_pairs": [
+        {
+          "pair": "cum+mel",
+          "lift": 7.79,
+          "obs": 44,
+          "exp": 5.6
+        },
+        {
+          "pair": "vi+sump",
+          "lift": 5.6,
+          "obs": 17,
+          "exp": 3.0
+        },
+        {
+          "pair": "cum+vi",
+          "lift": 5.52,
+          "obs": 69,
+          "exp": 12.5
+        },
+        {
+          "pair": "cum+sump",
+          "lift": 4.1,
+          "obs": 19,
+          "exp": 4.6
+        },
+        {
+          "pair": "si+sae",
+          "lift": 3.13,
+          "obs": 23,
+          "exp": 7.4
+        }
+      ]
+    },
+    "Latin_Apicius_Recipes": {
+      "name": "Latin_Apicius_Recipes",
+      "n_folios": 20,
+      "n_valid_pairs": 71,
+      "obs_coocc_score": 1.0363,
+      "folio_shuf_mean": 0.7093,
+      "excess_above_folio_bag": 0.327,
+      "perm_z": 5.03,
+      "perm_p": 0.0123,
+      "top5_pairs": [
+        {
+          "pair": "in+mitt",
+          "lift": 2.22,
+          "obs": 8,
+          "exp": 3.6
+        },
+        {
+          "pair": "et+infer",
+          "lift": 2.08,
+          "obs": 12,
+          "exp": 5.8
+        },
+        {
+          "pair": "et+aq",
+          "lift": 1.95,
+          "obs": 6,
+          "exp": 3.1
+        },
+        {
+          "pair": "et+ole",
+          "lift": 1.9,
+          "obs": 11,
+          "exp": 5.8
+        },
+        {
+          "pair": "et+liquam",
+          "lift": 1.73,
+          "obs": 18,
+          "exp": 10.4
+        }
+      ]
+    }
+  },
+  "summary": {
+    "ms408_excess": 0.0662,
+    "ms408_perm_z": 3.51,
+    "ms408_perm_p": 0.0123,
+    "macer_perm_z": 21.17,
+    "apicius_perm_z": 5.03
+  },
+  "historical_plaintext_words_claimed": 0
+}

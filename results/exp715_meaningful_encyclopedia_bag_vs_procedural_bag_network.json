@@ -1,0 +1,81 @@
+{
+  "experiment": "Exp715_Meaningful_Encyclopedia_Bag_vs_Procedural_Bag_Network",
+  "target_ms408": {
+    "name": "MS408_Folio_StemBags",
+    "n_pages": 198,
+    "vocab_V": 2709,
+    "knn5_clustering": 0.308,
+    "nn_max_cosine": 0.452,
+    "bridge_stem_pct": 97.4,
+    "idf_std": 0.986,
+    "eff_vocab_ratio": 0.909,
+    "dist_4d_to_ms408": 0.0
+  },
+  "ranked_closest_to_ms408": [
+    {
+      "name": "Procedural_Flat_GlobalZipfBag",
+      "n_pages": 198,
+      "vocab_V": 1964,
+      "knn5_clustering": 0.253,
+      "nn_max_cosine": 0.389,
+      "bridge_stem_pct": 100.0,
+      "idf_std": 1.002,
+      "eff_vocab_ratio": 0.999,
+      "dist_4d_to_ms408": 1.074
+    },
+    {
+      "name": "SelfCitation_TimmSchinner_Bags",
+      "n_pages": 68,
+      "vocab_V": 940,
+      "knn5_clustering": 0.362,
+      "nn_max_cosine": 0.562,
+      "bridge_stem_pct": 85.0,
+      "idf_std": 1.017,
+      "eff_vocab_ratio": 0.785,
+      "dist_4d_to_ms408": 1.467
+    },
+    {
+      "name": "Real_Latin_Encyclopedia_5Works",
+      "n_pages": 329,
+      "vocab_V": 9643,
+      "knn5_clustering": 0.301,
+      "nn_max_cosine": 0.245,
+      "bridge_stem_pct": 83.1,
+      "idf_std": 0.834,
+      "eff_vocab_ratio": 0.909,
+      "dist_4d_to_ms408": 2.011
+    },
+    {
+      "name": "Real_Latin_Macer_Only",
+      "n_pages": 88,
+      "vocab_V": 2981,
+      "knn5_clustering": 0.148,
+      "nn_max_cosine": 0.236,
+      "bridge_stem_pct": 0.0,
+      "idf_std": 0.686,
+      "eff_vocab_ratio": 0.971,
+      "dist_4d_to_ms408": 3.422
+    },
+    {
+      "name": "Procedural_5Sec_DirichletBag",
+      "n_pages": 198,
+      "vocab_V": 2528,
+      "knn5_clustering": 0.439,
+      "nn_max_cosine": 0.223,
+      "bridge_stem_pct": 90.1,
+      "idf_std": 0.757,
+      "eff_vocab_ratio": 0.632,
+      "dist_4d_to_ms408": 3.665
+    }
+  ],
+  "summary": {
+    "rank1_closest": "Procedural_Flat_GlobalZipfBag",
+    "rank1_d4d": 1.074,
+    "rank2_closest": "SelfCitation_TimmSchinner_Bags",
+    "rank2_d4d": 1.467,
+    "latin_5works_d4d": 2.011,
+    "procedural_5sec_d4d": 3.665,
+    "selfcitation_d4d": 1.467
+  },
+  "historical_plaintext_words_claimed": 0
+}

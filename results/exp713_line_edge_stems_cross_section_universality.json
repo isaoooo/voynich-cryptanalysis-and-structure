@@ -1,0 +1,117 @@
+{
+  "experiment": "Exp713_Line_Edge_Stems_Cross_Section_Universality",
+  "pairwise_w0": {
+    "Herbal_A_vs_Balneo": {
+      "n": 34,
+      "r": 0.603,
+      "p": 0.00016046181785140317
+    },
+    "Herbal_A_vs_Stars": {
+      "n": 49,
+      "r": 0.4012,
+      "p": 0.004271949611702917
+    },
+    "Herbal_A_vs_Herbal_B": {
+      "n": 33,
+      "r": 0.6653,
+      "p": 2.3998435242161444e-05
+    },
+    "Herbal_A_vs_Pharma": {
+      "n": 25,
+      "r": 0.6776,
+      "p": 0.00019840924377929772
+    },
+    "Balneo_vs_Stars": {
+      "n": 49,
+      "r": 0.5804,
+      "p": 1.2328566834328948e-05
+    },
+    "Balneo_vs_Herbal_B": {
+      "n": 35,
+      "r": 0.5603,
+      "p": 0.00046488301182087585
+    },
+    "Balneo_vs_Pharma": {
+      "n": 21,
+      "r": 0.3511,
+      "p": 0.11861561267713275
+    },
+    "Stars_vs_Herbal_B": {
+      "n": 37,
+      "r": 0.5603,
+      "p": 0.00031000505842575764
+    },
+    "Stars_vs_Pharma": {
+      "n": 26,
+      "r": 0.3514,
+      "p": 0.07838288182827194
+    },
+    "Herbal_B_vs_Pharma": {
+      "n": 23,
+      "r": 0.5239,
+      "p": 0.010290501114761093
+    }
+  },
+  "pairwise_wLast": {
+    "Herbal_A_vs_Balneo": {
+      "n": 34,
+      "r": 0.3809,
+      "p": 0.026246419658420242
+    },
+    "Herbal_A_vs_Stars": {
+      "n": 49,
+      "r": 0.2664,
+      "p": 0.06422992150935573
+    },
+    "Herbal_A_vs_Herbal_B": {
+      "n": 33,
+      "r": 0.4317,
+      "p": 0.01211228615966712
+    },
+    "Herbal_A_vs_Pharma": {
+      "n": 25,
+      "r": 0.6278,
+      "p": 0.0007799136858252271
+    },
+    "Balneo_vs_Stars": {
+      "n": 49,
+      "r": 0.532,
+      "p": 8.345917583076584e-05
+    },
+    "Balneo_vs_Herbal_B": {
+      "n": 35,
+      "r": 0.3663,
+      "p": 0.03043472250639442
+    },
+    "Balneo_vs_Pharma": {
+      "n": 21,
+      "r": 0.4403,
+      "p": 0.04578807772937215
+    },
+    "Stars_vs_Herbal_B": {
+      "n": 37,
+      "r": 0.3409,
+      "p": 0.038952802064299914
+    },
+    "Stars_vs_Pharma": {
+      "n": 26,
+      "r": 0.623,
+      "p": 0.000675255136276218
+    },
+    "Herbal_B_vs_Pharma": {
+      "n": 23,
+      "r": 0.351,
+      "p": 0.10058673085917391
+    }
+  },
+  "summary": {
+    "n_section_pairs": 10,
+    "mean_cross_sec_w0_r": 0.5275,
+    "mean_cross_sec_wLast_r": 0.436,
+    "balneo_vs_stars_w0_r": 0.5804,
+    "balneo_vs_stars_w0_p": 1.2328566834328948e-05,
+    "herbalA_vs_stars_w0_r": 0.4012,
+    "herbalA_vs_stars_w0_p": 0.004271949611702917
+  },
+  "historical_plaintext_words_claimed": 0
+}

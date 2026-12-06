@@ -1,5 +1,5 @@
 {
-  "version": "15.103.0",
+  "version": "15.104.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -900,6 +900,9 @@
     "exp709_rank1_d4d": 0.379,
     "exp710_all_top50_int_bits": 0.0263,
     "exp711_w0_oe_r": 0.7419,
-    "exp712_topicbag_gates": 5
+    "exp712_topicbag_gates": 5,
+    "exp713_mean_w0_cross_sec_r": 0.5275,
+    "exp714_ms408_sameline_z": 3.51,
+    "exp715_latin5_d4d": 2.011
   }
 }

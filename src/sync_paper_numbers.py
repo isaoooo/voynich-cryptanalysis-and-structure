@@ -590,6 +590,9 @@ def sync_paper_numbers() -> Path:
     r710 = load("exp710_currierA_negative_interior_stem_order_cause.json")
     r711 = load("exp711_line_edge_w0_and_wlast_stem_inventory_atlas.json")
     r712 = load("exp712_710exp_milestone_zero_interior_order_vs_topic_reset_paradox.json")
+    r713 = load("exp713_line_edge_stems_cross_section_universality.json")
+    r714 = load("exp714_unordered_same_line_stem_cooccurrence_beyond_folio_bag.json")
+    r715 = load("exp715_meaningful_encyclopedia_bag_vs_procedural_bag_network.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1347,6 +1350,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenOneZeroTopFiftyB}}{{{r710['summary']['all_top50_sym_bits']:+.4f}}}",
         f"\\newcommand{{\\ExpSevenOneOneWZeroR}}{{{r711['summary']['w0_oe_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSevenOneTwoTopicG}}{{{r712['summary']['mech3_topicbag_stateful_gates_of_6']}}}",
+        f"\\newcommand{{\\ExpSevenOneThreeWZeroR}}{{{r713['summary']['mean_cross_sec_w0_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSevenOneFourLineZ}}{{{r714['summary']['ms408_perm_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSevenOneFiveLatD}}{{{r715['summary']['latin_5works_d4d']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

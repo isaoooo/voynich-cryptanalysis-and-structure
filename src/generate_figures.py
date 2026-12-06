@@ -20480,6 +20480,89 @@ def build_fig223_exp710_712(r710: dict, r711: dict, r712: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig224_exp713_715(r713: dict, r714: dict, r715: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 224: Cross-Section Line-Edge Stems (exp713), Unordered Same-Line Stem Co-Occurrence (exp714) & Folio-Bag Network Geometry Showdown (exp715)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 224 — Edge Stem Universality (exp713), Same-Line Pairing (exp714) &amp; Folio-Bag Network (exp715)</text>')
+    lines.append('  <text x="28" y="53" class="note">Edge stems replicate across 10 section pairs (w_0 r=+0.528); same-line stem pairing is real (z=+3.51) but 5-13x weaker than Latin; folio bags sit closer to Zipf/SelfCite than Latin.</text>')
+
+    # Panel A (Top-Left): Exp713 Cross-Section Edge Stems
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp713: Line-Edge Stems Across All 10 Section Pairs</text>')
+    s713 = r713["summary"]
+    a_rows = [
+        ("Mean 10-Pair w_0", s713["mean_cross_sec_w0_r"], f"r={s713['mean_cross_sec_w0_r']:+.4f}", "#059669"),
+        ("Mean 10-Pair w_Last", s713["mean_cross_sec_wLast_r"], f"r={s713['mean_cross_sec_wLast_r']:+.4f}", "#2563eb"),
+        ("Balneo vs Stars w_0", s713["balneo_vs_stars_w0_r"], f"r={s713['balneo_vs_stars_w0_r']:+.4f} (p=1.2e-5)", "#0284c7"),
+        ("HerbalA vs Stars w_0", s713["herbalA_vs_stars_w0_r"], f"r={s713['herbalA_vs_stars_w0_r']:+.4f} (p=4.3e-3)", "#7c3aed"),
+    ]
+    ax0 = 154.0
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 26
+        bw = min(max(rv * 165.0, 5.0), 145.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="236" class="axis" style="font-size:7.3px;fill:#334155">Line-start &amp; line-end stems are codex-wide framing cues across all 5 sections.</text>')
+
+    # Panel B (Bottom-Left): Exp714 Unordered Same-Line Interior Stem Co-Occurrence
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp714: Unordered Same-Line Pairing Beyond Folio Bags</text>')
+    r714_res = r714["results"]
+    b_rows = [
+        ("Latin Macer 1L", r714_res["Latin_Macer_1Line"]["excess_above_folio_bag"], f"exc={r714_res['Latin_Macer_1Line']['excess_above_folio_bag']:+.3f} (z={r714_res['Latin_Macer_1Line']['perm_z']:+.1f})", "#2563eb"),
+        ("Latin Apicius", r714_res["Latin_Apicius_Recipes"]["excess_above_folio_bag"], f"exc={r714_res['Latin_Apicius_Recipes']['excess_above_folio_bag']:+.3f} (z={r714_res['Latin_Apicius_Recipes']['perm_z']:+.1f})", "#0284c7"),
+        ("MS408 Interior", r714_res["MS408_InteriorStems"]["excess_above_folio_bag"], f"exc={r714_res['MS408_InteriorStems']['excess_above_folio_bag']:+.3f} (z={r714_res['MS408_InteriorStems']['perm_z']:+.1f})", "#dc2626"),
+    ]
+    bx0 = 132.0
+    for idx, (lbl, ev, txt, col) in enumerate(b_rows):
+        yc = 332 + idx * 30
+        bw = min(max(ev * 165.0, 6.0), 150.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="446" class="axis" style="font-size:7.3px;fill:#334155">MS 408 interior stems co-occur above folio shuffle (z=+3.51),</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:7.3px;fill:#334155">but 5x weaker than Apicius (+0.327) &amp; 13x weaker than Macer (+0.857).</text>')
+
+    # Panel C (Right): Exp715 Folio-Bag Network Geometry Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp715: Folio-Bag Network 4D Distance to MS 408</text>')
+    lines.append('  <text x="482" y="106" class="axis" style="font-size:7.1px;fill:#64748b">4D = (kNN5 Clustering, NN Max Cosine, IDF Std, Effective Vocab Ratio):</text>')
+    cx0 = 622.0
+    for idx, cr in enumerate(r715["ranked_closest_to_ms408"]):
+        yc = 134 + idx * 42
+        d = cr["dist_4d_to_ms408"]
+        bw = min(max(d * 34.0, 6.0), 130.0)
+        col = "#d97706" if d < 1.5 else ("#2563eb" if "Latin" in cr["name"] else "#64748b")
+        snm = (
+            cr["name"]
+            .replace("Procedural_Flat_GlobalZipfBag", "Flat GlobalZipf")
+            .replace("SelfCitation_TimmSchinner_Bags", "Timm-Schinner")
+            .replace("Real_Latin_Encyclopedia_5Works", "Latin 5-Works")
+            .replace("Real_Latin_Macer_Only", "Latin Macer")
+            .replace("Procedural_5Sec_DirichletBag", "5Sec Dirichlet")
+        )
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">{escape(snm)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        info = f"d={d:.2f} | NN={cr['nn_max_cosine']:.2f} EffV={cr['eff_vocab_ratio']:.2f}"
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(info)}</text>')
+
+    lines.append('  <line x1="480" y1="360" x2="882" y2="360" stroke="#cbd5e1" stroke-width="1"/>')
+    ms715 = r715["target_ms408"]
+    lines.append(f'  <text x="482" y="382" class="val" style="font-size:7.3px;fill:#1e293b">MS408 Target: kNN_C={ms715["knn5_clustering"]:.3f} | NN_cos={ms715["nn_max_cosine"]:.3f} | EffV={ms715["eff_vocab_ratio"]:.3f} | Br={ms715["bridge_stem_pct"]:.1f}%</text>')
+    lines.append('  <text x="482" y="404" class="axis" style="font-size:7.2px;fill:#334155">• MS408 matches Latin 5-Works on kNN_C (0.308 vs 0.301) &amp; EffV (0.909),</text>')
+    lines.append('  <text x="482" y="420" class="axis" style="font-size:7.2px;fill:#dc2626">  but MS408 NN_cos (0.452) &amp; Bridge (97.4%) are far higher than Latin (0.245),</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:7.2px;fill:#dc2626">  placing MS408 closer to Flat Zipf (1.07) &amp; Self-Citation (1.47) than Latin (2.01).</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:7.0px;fill:#64748b">=&gt; Bag-of-stems geometry alone cannot prove encyclopedic meaning (0 plaintext).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.104.0 (Exp713-715): Edge stems are codex-wide; same-line stem pairing is 5-13x weaker than Latin; folio stem bags do not uniquely separate meaning from procedural Zipf.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21181,6 +21264,9 @@ def generate_figures() -> list[Path]:
     r710 = json.loads((RESULTS_DIR / "exp710_currierA_negative_interior_stem_order_cause.json").read_text(encoding="utf-8"))
     r711 = json.loads((RESULTS_DIR / "exp711_line_edge_w0_and_wlast_stem_inventory_atlas.json").read_text(encoding="utf-8"))
     r712 = json.loads((RESULTS_DIR / "exp712_710exp_milestone_zero_interior_order_vs_topic_reset_paradox.json").read_text(encoding="utf-8"))
+    r713 = json.loads((RESULTS_DIR / "exp713_line_edge_stems_cross_section_universality.json").read_text(encoding="utf-8"))
+    r714 = json.loads((RESULTS_DIR / "exp714_unordered_same_line_stem_cooccurrence_beyond_folio_bag.json").read_text(encoding="utf-8"))
+    r715 = json.loads((RESULTS_DIR / "exp715_meaningful_encyclopedia_bag_vs_procedural_bag_network.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21406,6 +21492,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig221_exp704_706_section_asymmetry_ab_diff_and_stem_affix_bits.svg", build_fig221_exp704_706(r704, r705, r706)),
         (FIGURES_DIR / "fig222_exp707_709_interior_stem_order_shared_ab_and_12sys_map.svg", build_fig222_exp707_709(r707, r708, r709)),
         (FIGURES_DIR / "fig223_exp710_712_710exp_milestone_sparsity_edge_and_paradox.svg", build_fig223_exp710_712(r710, r711, r712)),
+        (FIGURES_DIR / "fig224_exp713_715_edge_univ_sameline_and_bag_network.svg", build_fig224_exp713_715(r713, r714, r715)),
     ]
     written = []
     for path, content in outputs:
