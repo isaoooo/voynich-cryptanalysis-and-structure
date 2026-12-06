@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 640,
-  "n_edges": 929,
+  "n_nodes": 643,
+  "n_edges": 933,
   "status_counts": {
     "refuted": 40,
-    "supported": 510,
-    "null": 72,
+    "supported": 512,
+    "null": 73,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 757,
+    "derived_from": 760,
     "refutes": 15,
-    "synthesizes": 126,
+    "synthesizes": 127,
     "narrows": 31
   },
   "theme_labels_ja": {
@@ -19846,6 +19846,11 @@
           "exp_id": "Exp638",
           "exp_num": 638,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp642",
+          "exp_num": 642,
+          "relation": "derived_from"
         }
       ]
     },
@@ -21472,7 +21477,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp642",
+          "exp_num": 642,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp639",
@@ -21500,6 +21511,11 @@
           "exp_id": "Exp640",
           "exp_num": 640,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp641",
+          "exp_num": 641,
+          "relation": "derived_from"
         }
       ]
     },
@@ -21526,6 +21542,86 @@
         {
           "exp_id": "Exp639",
           "exp_num": 639,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp643",
+          "exp_num": 643,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp641",
+      "exp_num": 641,
+      "title": "Exp641: Standalone Particles (`ol, al, or, ar`) vs True Stemmed Nouns (`len >= 4`) Dissection of the 4-Liquid Left/Right Grammar",
+      "headline": "Exp641: Standalone Particles (`ol, al, or, ar`) vs True Stemmed Nouns (`len >= 4`, `X+ol/al/or/ar`) Dissection of the 4-Liquid 2D Left/Right Neighbor Grammar Split in Currier-B & Currier-A Prose!",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 200",
+      "script": "src/exp641_standalone_vs_stemmed_4liquid_left_right_grammar_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp639",
+          "exp_num": 639,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp642",
+      "exp_num": 642,
+      "title": "Exp642: Zodiac 12-Month Same-Folio `Lz` vs `@RC` Opposite `-l` Dissection (Concentric Layers, Stem Exchange & Confounds)",
+      "headline": "Exp642: Zodiac 12-Month Same-Folio `Lz` Labels vs `@RC` Rings Dissection — Why Do Labels (`r=+0.59`) and Circular Rings (`r=-0.68`) Move in Opposite `-l` Liquid Directions Across the 12 Months?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 200",
+      "script": "src/exp642_zodiac_12month_label_vs_ring_opposite_L_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp589",
+          "exp_num": 589,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp638",
+          "exp_num": 638,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp643",
+      "exp_num": 643,
+      "title": "Exp643 (200-Figure Grand Milestone / 勝負手): External 3D Quadrant Showdown — MS 408 vs Forward/Mirror Latin & Italian, Classical Chinese, Greshko Naibbe & Timm-Schinner",
+      "headline": "Exp643 (200-Figure Grand Milestone / External Postpositional, Mirror, Classical Chinese & Cipher/Generator Showdown — 勝負手, W3)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "null",
+      "status_reason": "Primary test(s) are null_result (1 null control(s))",
+      "figure": "Fig. 200",
+      "script": "src/exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp640",
+          "exp_num": 640,
           "relation": "synthesizes"
         }
       ],
@@ -29319,6 +29415,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp589",
+      "target": "Exp642",
+      "source_num": 589,
+      "target_num": 642,
+      "relation": "derived_from",
+      "note": "Cited in Exp642 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp591",
       "target": "Exp593",
       "source_num": 591,
@@ -29886,12 +29991,39 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp638",
+      "target": "Exp642",
+      "source_num": 638,
+      "target_num": 642,
+      "relation": "derived_from",
+      "note": "Zodiac opposite 12-month -l shifts peak in Outer Lz (31%->83%, OR=11.0, p=0.0093) vs Inner Rings (r=-0.603, p=0.038), with 9/14 shared same-folio stems flipping -l<->-r and zero length/count confounds",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp639",
       "target": "Exp640",
       "source_num": 639,
       "target_num": 640,
       "relation": "synthesizes",
       "note": "640-Exp Milestone external 4-ending showdown vs Latin (Celsus/Macer/Apicius) & Old Italian (Prose/Dante Verse): wrapped Latin/Italian has zero slot spread (p=0.56-0.98 NULL), Dante Verse has 0/6 same-stem pairs & 3.8x Left-JSD, while MS 408 alone combines slot-locking (4/6 same-stem in CurA, O->E r=+0.89..+0.95) with 2.0-2.5x Right-JSD",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp639",
+      "target": "Exp641",
+      "source_num": 639,
+      "target_num": 641,
+      "relation": "derived_from",
+      "note": "Standalone 2-char particles vs true stemmed nouns (len>=4) proves 2D Left/Right 4-liquid grammar holds productively on stemmed nouns (CurB Right chi2=139.2 p=4.6e-17, -l->qo OR=1.72 p=4.5e-6; CurA Left O->E r=+0.788)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp640",
+      "target": "Exp643",
+      "source_num": 640,
+      "target_num": 643,
+      "relation": "synthesizes",
+      "note": "200-Figure Grand Milestone 15-corpus 3D quadrant showdown: #1 Mirror Dante Real Verse (d3D=0.507, 3.2x closer than #2 Chinese Bencao) matches Slot+Right-JSD, while Greshko Naibbe (d=3.43) & Timm-Schinner (d=2.65) both fail slot-locking, and even Mirror Dante lacks CurA's 4/6 same-stem positional pairs",
       "evidence_source": "curated"
     }
   ]

@@ -589,6 +589,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r638 = load("exp638_zodiac_12month_liquid_suffix_trajectory_vs_solstice_anchors.json")
     r639 = load("exp639_prose_4liquid_10class_left_right_neighbor_grammar_atlas.json")
     r640 = load("exp640_640exp_milestone_external_4ending_latin_italian_showdown.json")
+    r641 = load("exp641_standalone_vs_stemmed_4liquid_left_right_grammar_dissection.json")
+    r642 = load("exp642_zodiac_12month_label_vs_ring_opposite_L_dissection.json")
+    r643 = load("exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1698,6 +1701,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp639_currier_b_4liquid_right_odd_even_spearman", "positive_claim", float(r639["Currier_B"]["right_neighbors"]["blind_odd_even_40cell_dev"]["spearman_p"])),
         ("exp640_ms408_curA_4liquid_pos_kruskal", "positive_claim", float(r640["corpora"][0]["kruskal_p"])),
         ("exp640_old_italian_prose_4ending_pos_null_check", "null_result", float(r640["corpora"][5]["kruskal_p"])),
+        ("exp641_curB_stemmed_ge4_right_4liquid_chi2", "positive_claim", float(r641["Currier_B"]["Stemmed_ge4char"]["right_neighbors"]["p_4x10"])),
+        ("exp641_curB_stemmed_ge4_L_launches_qo_fisher", "positive_claim", float(r641["Currier_B"]["Stemmed_ge4char"]["right_neighbors"]["L_vs_R_next_P_qo"]["fisher_p"])),
+        ("exp641_curA_stemmed_ge4_left_odd_even_spearman", "positive_claim", float(r641["Currier_A"]["Stemmed_ge4char"]["left_neighbors"]["odd_even_40cell_p"])),
+        ("exp642_zodiac_lz_outer_half_post_L_fisher", "positive_claim", float(r642["concentric_layer_breakdown"]["Lz_OuterHalf"]["post_vs_pre_p"])),
+        ("exp642_zodiac_lz_L_vs_word_len_null_check", "null_result", float(r642["confound_controls"]["Lz_L_vs_mean_word_len"]["p"])),
+        ("exp643_greshko_naibbe_4liquid_pos_null_check", "null_result", float(r643["all_15_corpora"][12]["kruskal_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

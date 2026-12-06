@@ -656,6 +656,9 @@ from exp637_hand4_celestial_stars_Ls_vs_zodiac_Lz_vs_rings_4liquid_audit import 
 from exp638_zodiac_12month_liquid_suffix_trajectory_vs_solstice_anchors import run_exp638
 from exp639_prose_4liquid_10class_left_right_neighbor_grammar_atlas import run_exp639
 from exp640_640exp_milestone_external_4ending_latin_italian_showdown import run_exp640
+from exp641_standalone_vs_stemmed_4liquid_left_right_grammar_dissection import run_exp641
+from exp642_zodiac_12month_label_vs_ring_opposite_L_dissection import run_exp642
+from exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown import run_exp643
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -665,7 +668,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.79.0 — 640 Experiments, 199 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.80.0 — 643 Experiments, 200 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1323,6 +1326,9 @@ def main():
     r638 = run_exp638()
     r639 = run_exp639()
     r640 = run_exp640()
+    r641 = run_exp641()
+    r642 = run_exp642()
+    r643 = run_exp643()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2168,6 +2174,9 @@ def main():
             "exp638_zodiac_rc_rings_12m_L_r": r638["streams"]["RC_Rings"]["month_1to12_vs_L_spearman_r"],
             "exp639_curB_right_4liq_oe_r": r639["Currier_B"]["right_neighbors"]["blind_odd_even_40cell_dev"]["spearman_r"],
             "exp640_ms408_curA_pos_spread": r640["corpora"][0]["pos_spread"],
+            "exp641_curB_stemmed_L_qo_or": r641["Currier_B"]["Stemmed_ge4char"]["right_neighbors"]["L_vs_R_next_P_qo"]["fisher_or"],
+            "exp642_zodiac_lz_outer_L_or": r642["concentric_layer_breakdown"]["Lz_OuterHalf"]["post_vs_pre_or"],
+            "exp643_rank1_mirror_dante_d3d": r643["ranked_closest_external_to_ms408_3d"][0]["dist_3d_to_ms408"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

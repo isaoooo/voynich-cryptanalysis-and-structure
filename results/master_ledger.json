@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 640,
+  "n_experiments_indexed": 643,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Right_Governing_200Fig_Showdown_Postpositional_Agglutinative_Languages",
-      "title_ja": "疑問1：【200図マイルストーン勝負手・W3】Exp640でMS 408の4流音語尾は **ラテン語・古イタリア語・ダンテ韻文（すべて左側優位 `Left JSD 3.8x > Right`）と真逆の「1行スロット固定＋右側優位（`Right JSD 2.0–2.5x > Left`）」** を示した！ では **後置詞・膠着語・表形式（例：ラテン語／イタリア語の鏡像反転、あるいは本物の構造化表・薬局方リスト）** と同じ土俵で対決させたとき、MS 408の「スロット固定＋右側優位」は何と一致するのか？（W3）",
-      "why_new_ja": "前置詞言語（左優位）が退けられた今、後置構造・語順反転言語・構造化1行レコードとの直接対決が次の決定打になる。"
+      "id": "Q1_Same_Stem_Positional_Suffixation_Why_CurA_Has_4_Of_6_Pairs_While_Mirror_Dante_Has_0",
+      "title_ja": "疑問1：【200図マイルストーン後の本丸・W4】Exp643で15コーパス3D対決の1位になった鏡像反転ダンテ韻文（`d3D=0.507`）ですら **同一語幹の位置移動ペアが`0/6`** なのに対し、**MS 408 Currier-A は`4/6`組の同一語幹が語尾切替（`-al/-ol/-ar/-or`）だけで行内位置を劇的に動かす（最大`0.192`）**。なぜ Currier-A では同一語幹の位置移動が極端に強く、Currier-B では `0/6` なのに次語接続（`-l -> -edy/qo-`, Exp641）が極端に強いのか？（W4）",
+      "why_new_ja": "Currier-A（行位置で語尾切替）とCurrier-B（次語接続で語尾切替）の正確な変換対応を同一語幹上で解けば、A/B双方の4流音語尾の統語機能が1つの文法へ統一される。"
     },
     {
-      "id": "Q2_Why_CurB_Liquid_Right_JSD_Is_Driven_By_L_Launching_edy_and_qo",
-      "title_ja": "疑問2：Exp639でCurrier-Bの4流音語尾は **左側＝`V:a/V:o`（`2.22x`）、右側＝`-l/-r`（`1.90x`, `O->E r=+0.810`）** へ綺麗に役割分担し、`-l`（`-al/-ol`）が次語`-edy`（`+6.67pp`）と`qo-`（`+3.94pp`）を呼ぶことが確定した。この **「`-l`語尾が述語`-edy`/`qo-`を呼ぶ」規則は、単独機能語 `ol`/`al` を除いた長語幹名詞（`X+ol/al` vs `X+or/ar`）でも同じように成り立つのか**？（W4）",
-      "why_new_ja": "高頻度の単独機能語`ol/al`と一般名詞語尾`-ol/-al`を切り分ければ、右側支配が語尾一般の文法規則か特定機能語の局所構文かが確定する。"
+      "id": "Q2_Non_Liquid_Suffixes_y_dy_in_m_On_The_Exact_Same_6_Physical_Label_Classes",
+      "title_ja": "疑問2：【物理アンカー拡張・W3】Exp634/637で4流音語尾（`-al/-ol/-ar/-or`）は全6種物理図版ラベルの27%（210/789語）を鮮やかに分類した（`chi2=60.14, p=2.4e-7`；Hand-4同頁対照で星`-or` 12.8倍）。では **残り73%（579語）の非流音ラベル語尾（`-y / -dy / -in / -n / -m / -s / -d`等）** を全6種ラベル×全語尾マトリクスで分解すると、薬壺`Lc`（92%非流音）や植物`Lf`・ニンフ`Ln`を決定づける物理分類子が現れるのか？（W3）",
+      "why_new_ja": "4流音語尾で成功した同一方言・同一書記対照マトリクスを残り73%のラベル語尾へ拡張すれば、全789個の物理図版ラベルを100%覆う完全な物理対象分類表が完成する。"
     },
     {
-      "id": "Q3_Why_Zodiac_Labels_and_Rings_Diverge_In_Opposite_L_Directions_Across_12_Months",
-      "title_ja": "疑問3：Exp638で黄道12ヶ月の`-l`比率が **ニンフラベル`Lz`（`r=+0.59, p=0.043`）と円環`@RC`（`r=-0.68, p=0.016`）で真逆に動く** ことが判明した。これは **円環の`-al/-ar`とラベルの`-al/-ar`が同じ語幹上で入れ替わっている** のか、それとも夏至前後の物理レイアウト（内外円環・語数）と連動しているのか？（W3）",
-      "why_new_ja": "同一黄道ページ内のラベルと円環が補完的（相補的）に`-l/-r`を交換しているなら、天体図版の記述フォーマットの具体構造が絞り込める。"
+      "id": "Q3_Rosettes_and_Cosmo_9Discs_4Liquid_and_NonLiquid_Physical_Mapping",
+      "title_ja": "疑問3：Exp637で天体星`Ls`・黄道`Lz`・円環`@RC`の4流音語尾が筆写者交絡ゼロで分離された。では **ロゼッタ9円盤（`f85v2/fRos`）および宇宙論ページ（`section == C`）の円環・ラベル** をこの同じ4流音分類器へ射影すると、どの円盤・領域が「星（`-r/-or`）」「水路（`-l/-al`）」「植物（`V:o`）」「黄道（`V:a`）」に対応するのか？（W3）",
+      "why_new_ja": "Hand-4で確立した物理分類器をロゼッタ地図・宇宙論図版へゼロショット射影する強力な外部空間検証になる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Hand-4同頁統制を突破した天体星`Ls`（`-or` 12.8倍）vs 黄道`Lz`（`V:a` 3.3倍）vs 水管`Lt`（`-al` 3.7倍）vs 植物`Lf`（`-or/-ol`）の4流音語尾2D物理アンカー（Exp631/634/637/638/640）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Hand-4同頁統制を突破した天体星`Ls`（`-or` 12.8倍）vs 黄道`Lz`（`V:a` 3.3倍）vs 水管`Lt`（`-al` 3.7倍）vs 植物`Lf`（`-or/-ol`）の物理アンカーを全ラベル語尾へ拡張しつつ、外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -18270,6 +18270,93 @@
           "test_id": "exp640_old_italian_prose_4ending_pos_null_check",
           "role": "null_result",
           "raw_p": 0.9762,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 641,
+      "exp_id": "Exp641",
+      "script": "src/exp641_standalone_vs_stemmed_4liquid_left_right_grammar_dissection.py",
+      "result_json": "results/exp641_standalone_vs_stemmed_4liquid_left_right_grammar_dissection.json",
+      "figure": "Fig. 200",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp641: Standalone Particles (`ol, al, or, ar`) vs True Stemmed Nouns (`len >= 4`) Dissection of the 4-Liquid Left/Right Grammar",
+      "headline": "Exp641: Standalone Particles (`ol, al, or, ar`) vs True Stemmed Nouns (`len >= 4`, `X+ol/al/or/ar`) Dissection of the 4-Liquid 2D Left/Right Neighbor Grammar Split in Currier-B & Currier-A Prose!",
+      "fdr_tests": [
+        {
+          "test_id": "exp641_curB_stemmed_ge4_right_4liquid_chi2",
+          "role": "positive_claim",
+          "raw_p": 4.581e-17,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp641_curB_stemmed_ge4_L_launches_qo_fisher",
+          "role": "positive_claim",
+          "raw_p": 4.499e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp641_curA_stemmed_ge4_left_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 1.646e-09,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 642,
+      "exp_id": "Exp642",
+      "script": "src/exp642_zodiac_12month_label_vs_ring_opposite_L_dissection.py",
+      "result_json": "results/exp642_zodiac_12month_label_vs_ring_opposite_L_dissection.json",
+      "figure": "Fig. 200",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Exp642: Zodiac 12-Month Same-Folio `Lz` vs `@RC` Opposite `-l` Dissection (Concentric Layers, Stem Exchange & Confounds)",
+      "headline": "Exp642: Zodiac 12-Month Same-Folio `Lz` Labels vs `@RC` Rings Dissection — Why Do Labels (`r=+0.59`) and Circular Rings (`r=-0.68`) Move in Opposite `-l` Liquid Directions Across the 12 Months?",
+      "fdr_tests": [
+        {
+          "test_id": "exp642_zodiac_lz_outer_half_post_L_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.009324,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp642_zodiac_lz_L_vs_word_len_null_check",
+          "role": "null_result",
+          "raw_p": 0.7114,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 643,
+      "exp_id": "Exp643",
+      "script": "src/exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown.py",
+      "result_json": "results/exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown.json",
+      "figure": "Fig. 200",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "null",
+      "status_reason": "Primary test(s) are null_result (1 null control(s))",
+      "title": "Exp643 (200-Figure Grand Milestone / 勝負手): External 3D Quadrant Showdown — MS 408 vs Forward/Mirror Latin & Italian, Classical Chinese, Greshko Naibbe & Timm-Schinner",
+      "headline": "Exp643 (200-Figure Grand Milestone / External Postpositional, Mirror, Classical Chinese & Cipher/Generator Showdown — 勝負手, W3)",
+      "fdr_tests": [
+        {
+          "test_id": "exp643_greshko_naibbe_4liquid_pos_null_check",
+          "role": "null_result",
+          "raw_p": 0.3758,
           "survives_fdr_005": false
         }
       ]

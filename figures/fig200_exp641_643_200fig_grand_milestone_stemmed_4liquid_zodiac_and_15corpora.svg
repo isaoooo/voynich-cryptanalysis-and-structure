@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 200: 200-Figure Grand Milestone — Stemmed 4-Liquid Grammar (Exp641), Zodiac Outer/Inner -l Split (Exp642) &amp; 15-Corpus 3D Quadrant Showdown (Exp643)">
+  <title>Figure 200: 200-Figure Grand Milestone — Stemmed 4-Liquid Grammar (Exp641), Zodiac Outer/Inner -l Split (Exp642) &amp; 15-Corpus 3D Quadrant Showdown (Exp643)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 200 — 200-Figure Grand Milestone: Stemmed 4-Liquids (Exp641), Zodiac Layers (Exp642) &amp; 15-Corpus 3D Showdown (Exp643)</text>
+  <text x="28" y="53" class="note">Stemmed nouns (len&gt;=4) preserve Left=a/o (2.3x) vs Right=l/r (-l-&gt;qo p=4.5e-6); Zodiac Outer Lz jumps 31%-&gt;83% -l; #1 Mirror Dante (d=0.51) beats Naibbe (3.43) &amp; Timm (2.65)!</text>
+  <rect x="24" y="68" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Standalone vs True Stemmed (&gt;=4ch) 4-Liquid Grammar (Exp641)</text>
+  <text x="150" y="118" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">CurB Stemmed(&gt;=4) RIGHT</text>
+  <rect x="156" y="109" width="54.8" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="215.8" y="118" class="val" style="font-size:5.2px;fill:#dc2626">chi2=139.2 (p=4.6e-17), -l-&gt;qo OR=1.72 (p=4.5e-6)</text>
+  <text x="150" y="144" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">CurB Stemmed(&gt;=4) LEFT</text>
+  <rect x="156" y="135" width="37.8" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="198.8" y="144" class="val" style="font-size:5.2px;fill:#2563eb">V:a/V:o 2.27x &gt; L/R (chi2=80.4, p=3.3e-7)</text>
+  <text x="150" y="170" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">CurB Standalone(2ch) LEFT</text>
+  <rect x="156" y="161" width="64.7" height="8" rx="1.5" fill="#059669"/>
+  <text x="225.7" y="170" class="val" style="font-size:5.2px;fill:#059669">V:a/V:o 6.69x &gt; L/R (O-&gt;E r=+0.744)</text>
+  <text x="150" y="196" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">CurA Stemmed(&gt;=4) LEFT</text>
+  <rect x="156" y="187" width="68.6" height="8" rx="1.5" fill="#7c3aed"/>
+  <text x="229.6" y="196" class="val" style="font-size:5.2px;fill:#7c3aed">chi2=142.5 (p=1.2e-17, O-&gt;E r=+0.788!)</text>
+  <text x="150" y="222" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">CurA Stemmed(&gt;=4) RIGHT</text>
+  <rect x="156" y="213" width="56.0" height="8" rx="1.5" fill="#d97706"/>
+  <text x="217.0" y="222" class="val" style="font-size:5.2px;fill:#d97706">chi2=167.6 (p=3.0e-22, -l-&gt;qo p=0.011)</text>
+  <text x="40" y="250" class="val" style="font-size:5.6px;fill:#dc2626">100% productive nominal-suffix grammar on true stemmed nouns (CurB n=3,514; CurA n=2,867)!</text>
+  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="296" class="subtitle">B. Zodiac Concentric Layers &amp; Same-Folio Stem Exchange (Exp642)</text>
+  <text x="150" y="322" text-anchor="end" class="axis" style="font-size:5.6px;fill:#dc2626">Lz Outer Half Pre-&gt;Post</text>
+  <rect x="156" y="313" width="68.5" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="229.5" y="322" class="val" style="font-size:5.2px;fill:#dc2626">31.3% -&gt; 83.3% -l (OR=11.0, p=0.0093!)</text>
+  <text x="150" y="345" text-anchor="end" class="axis" style="font-size:5.6px;fill:#d97706">Lz Inner Half Pre-&gt;Post</text>
+  <rect x="156" y="336" width="49.3" height="8" rx="1.5" fill="#d97706"/>
+  <text x="210.3" y="345" class="val" style="font-size:5.2px;fill:#d97706">48.0% -&gt; 60.0% -l (r=+0.33, same sign)</text>
+  <text x="150" y="368" text-anchor="end" class="axis" style="font-size:5.6px;fill:#2563eb">RC Inner Half Pre-&gt;Post</text>
+  <rect x="156" y="359" width="42.9" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="203.9" y="368" class="val" style="font-size:5.2px;fill:#2563eb">62.1% -&gt; 52.2% -l (12m r=-0.603, p=0.038!)</text>
+  <text x="150" y="391" text-anchor="end" class="axis" style="font-size:5.6px;fill:#0284c7">RC Outer Half Pre-&gt;Post</text>
+  <rect x="156" y="382" width="35.9" height="8" rx="1.5" fill="#0284c7"/>
+  <text x="196.9" y="391" class="val" style="font-size:5.2px;fill:#0284c7">60.0% -&gt; 43.6% -l (12m r=-0.36, same sign)</text>
+  <text x="150" y="414" text-anchor="end" class="axis" style="font-size:5.6px;fill:#059669">Same-Folio Stem Flip</text>
+  <rect x="156" y="405" width="52.9" height="8" rx="1.5" fill="#059669"/>
+  <text x="213.9" y="414" class="val" style="font-size:5.2px;fill:#059669">9/14 shared Lz&lt;-&gt;RC stems flip -l&lt;-&gt;-r!</text>
+  <text x="150" y="437" text-anchor="end" class="axis" style="font-size:5.6px;fill:#64748b">Word-Len / Count Ctrl</text>
+  <rect x="156" y="428" width="9.8" height="8" rx="1.5" fill="#64748b"/>
+  <text x="170.8" y="437" class="val" style="font-size:5.2px;fill:#64748b">NULL: word_len p=0.71, token_n p=0.17-0.53</text>
+  <text x="40" y="464" class="val" style="font-size:5.6px;fill:#2563eb">Opposite 12-month -l shifts peak in Outer Lz (+52pp) vs Inner Rings (-10pp); 0 confounds!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 200-Fig Milestone: 15-Corpus 3D Quadrant Showdown (Exp643)</text>
+  <text x="598" y="118" text-anchor="end" class="axis" style="font-size:5.5px;fill:#059669">#1 Mirror_Dante_Real_V</text>
+  <rect x="604" y="109" width="9.9" height="8" rx="1.5" fill="#059669"/>
+  <text x="618.9" y="118" class="val" style="font-size:5.1px;fill:#059669">d3D=0.51 | Δpos=0.152 | R/L=3.79x</text>
+  <text x="598" y="145" text-anchor="end" class="axis" style="font-size:5.5px;fill:#0d9488">#2 Chinese_Bencao_1Lin</text>
+  <rect x="604" y="136" width="31.8" height="8" rx="1.5" fill="#0d9488"/>
+  <text x="640.8" y="145" class="val" style="font-size:5.1px;fill:#0d9488">d3D=1.63 | Δpos=0.054 | R/L=3.56x</text>
+  <text x="598" y="172" text-anchor="end" class="axis" style="font-size:5.5px;fill:#2563eb">#3 Fwd_Dante_Real_Vers</text>
+  <rect x="604" y="163" width="40.0" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="649.0" y="172" class="val" style="font-size:5.1px;fill:#2563eb">d3D=2.04 | Δpos=0.152 | R/L=0.26x</text>
+  <text x="598" y="199" text-anchor="end" class="axis" style="font-size:5.5px;fill:#94a3b8">#4 NegCtrl_Shuffled_MS</text>
+  <rect x="604" y="190" width="40.3" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="649.3" y="199" class="val" style="font-size:5.1px;fill:#94a3b8">d3D=2.06 | Δpos=0.051 | R/L=0.68x</text>
+  <text x="598" y="226" text-anchor="end" class="axis" style="font-size:5.5px;fill:#059669">#5 Mirror_Latin_Apiciu</text>
+  <rect x="604" y="217" width="48.9" height="8" rx="1.5" fill="#059669"/>
+  <text x="657.9" y="226" class="val" style="font-size:5.1px;fill:#059669">d3D=2.50 | Δpos=0.047 | R/L=1.74x</text>
+  <text x="598" y="253" text-anchor="end" class="axis" style="font-size:5.5px;fill:#2563eb">#6 Fwd_Latin_Celsus</text>
+  <rect x="604" y="244" width="49.4" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="658.4" y="253" class="val" style="font-size:5.1px;fill:#2563eb">d3D=2.53 | Δpos=0.014 | R/L=1.33x</text>
+  <text x="598" y="280" text-anchor="end" class="axis" style="font-size:5.5px;fill:#dc2626">#7 Gen_Timm_Schinner</text>
+  <rect x="604" y="271" width="51.9" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="660.9" y="280" class="val" style="font-size:5.1px;fill:#dc2626">d3D=2.65 | Δpos=0.019 | R/L=6.86x</text>
+  <text x="598" y="307" text-anchor="end" class="axis" style="font-size:5.5px;fill:#059669">#8 Mirror_Latin_Celsus</text>
+  <rect x="604" y="298" width="53.2" height="8" rx="1.5" fill="#059669"/>
+  <text x="662.2" y="307" class="val" style="font-size:5.1px;fill:#059669">d3D=2.72 | Δpos=0.014 | R/L=0.75x</text>
+  <text x="598" y="334" text-anchor="end" class="axis" style="font-size:5.5px;fill:#2563eb">#9 Fwd_Latin_Apicius</text>
+  <rect x="604" y="325" width="59.0" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="668.0" y="334" class="val" style="font-size:5.1px;fill:#2563eb">d3D=3.02 | Δpos=0.047 | R/L=0.57x</text>
+  <line x1="482" y1="364" x2="880" y2="364" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="384" class="val" style="font-size:6.0px;fill:#059669">200-Figure Grand Milestone Synthesis (Exp1-Exp643):</text>
+  <text x="482" y="402" class="axis" style="font-size:5.6px;fill:#1e293b">• #1 Mirror Dante Real Verse (d3D=0.51, 3.2x closer than #2) matches Slot+Right-JSD!</text>
+  <text x="482" y="419" class="axis" style="font-size:5.6px;fill:#1e293b">• Official Greshko Naibbe (d=3.43, #11) &amp; Timm-Schinner (d=2.65, #7) BOTH FAIL slot!</text>
+  <text x="482" y="436" class="axis" style="font-size:5.6px;fill:#1e293b">• Even Mirror Dante has 0/6 same-stem pos pairs vs MS 408 Currier-A 4/6 pairs!</text>
+  <text x="482" y="454" class="axis" style="font-size:5.5px;fill:#64748b">MS 408 = right-governing 1-line structured system + productive stem suffixation. 0 plaintext.</text>
+  <text x="28" y="498" class="note">v15.80.0 (200-Fig Grand Milestone, Exp641-643): Stemmed 4-liquids preserve 2D L/R grammar; Zodiac Outer Lz 11x; #1 Mirror Dante (d=0.51) vs Naibbe/Timm FAIL; 0 plaintext.</text>
+</svg>

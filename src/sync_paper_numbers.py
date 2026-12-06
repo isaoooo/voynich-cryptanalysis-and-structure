@@ -518,6 +518,9 @@ def sync_paper_numbers() -> Path:
     r638 = load("exp638_zodiac_12month_liquid_suffix_trajectory_vs_solstice_anchors.json")
     r639 = load("exp639_prose_4liquid_10class_left_right_neighbor_grammar_atlas.json")
     r640 = load("exp640_640exp_milestone_external_4ending_latin_italian_showdown.json")
+    r641 = load("exp641_standalone_vs_stemmed_4liquid_left_right_grammar_dissection.json")
+    r642 = load("exp642_zodiac_12month_label_vs_ring_opposite_L_dissection.json")
+    r643 = load("exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1203,6 +1206,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixThreeEightRcLR}}{{{r638['streams']['RC_Rings']['month_1to12_vs_L_spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixThreeNineRightOeR}}{{{r639['Currier_B']['right_neighbors']['blind_odd_even_40cell_dev']['spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixFourZeroPosSpreadRatio}}{{{r640['summary_ms408_vs_natural_languages']['ms408_over_natlang_pos_spread_ratio']:.2f}}}",
+        f"\\newcommand{{\\ExpSixFourOneStemmedLQoOr}}{{{r641['Currier_B']['Stemmed_ge4char']['right_neighbors']['L_vs_R_next_P_qo']['fisher_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixFourTwoOuterLzLOr}}{{{r642['concentric_layer_breakdown']['Lz_OuterHalf']['post_vs_pre_or']:.1f}}}",
+        f"\\newcommand{{\\ExpSixFourThreeMirrorDanteD}}{{{r643['ranked_closest_external_to_ms408_3d'][0]['dist_3d_to_ms408']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

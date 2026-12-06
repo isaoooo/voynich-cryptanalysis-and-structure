@@ -1,0 +1,240 @@
+{
+  "experiment": "Exp642: Zodiac 12-Month Same-Folio `Lz` vs `@RC` Opposite `-l` Dissection (Concentric Layers, Stem Exchange & Confounds)",
+  "direct_12folio_Lz_vs_RC_L_correlation": {
+    "spearman_r": -0.4384,
+    "spearman_p": 0.154
+  },
+  "concentric_layer_breakdown": {
+    "Lz_InnerHalf": {
+      "pre_L_pct": 48.0,
+      "post_L_pct": 60.0,
+      "post_vs_pre_or": 1.625,
+      "post_vs_pre_p": 0.5503,
+      "month_1to12_r": 0.3269,
+      "month_1to12_p": 0.2997
+    },
+    "Lz_OuterHalf": {
+      "pre_L_pct": 31.25,
+      "post_L_pct": 83.33,
+      "post_vs_pre_or": 11.0,
+      "post_vs_pre_p": 0.009324,
+      "month_1to12_r": 0.5049,
+      "month_1to12_p": 0.09409
+    },
+    "RC_InnerHalf": {
+      "pre_L_pct": 62.12,
+      "post_L_pct": 52.17,
+      "post_vs_pre_or": 0.665,
+      "post_vs_pre_p": 0.3337,
+      "month_1to12_r": -0.6025,
+      "month_1to12_p": 0.03816
+    },
+    "RC_OuterHalf": {
+      "pre_L_pct": 60.0,
+      "post_L_pct": 43.64,
+      "post_vs_pre_or": 0.516,
+      "post_vs_pre_p": 0.1265,
+      "month_1to12_r": -0.3579,
+      "month_1to12_p": 0.2534
+    }
+  },
+  "same_folio_liquid_stem_overlap": {
+    "n_shared_stem_folio_hits": 14,
+    "same_coda_hits": 5,
+    "opposite_coda_hits": 9,
+    "examples": [
+      {
+        "folio": "f70v2",
+        "sign": "Pisces",
+        "phase": "Pre",
+        "stem": "ar",
+        "Lz_sufs": [
+          "ar"
+        ],
+        "RC_sufs": [
+          "al",
+          "ar"
+        ]
+      },
+      {
+        "folio": "f70v2",
+        "sign": "Pisces",
+        "phase": "Pre",
+        "stem": "ot",
+        "Lz_sufs": [
+          "al",
+          "ar"
+        ],
+        "RC_sufs": [
+          "al",
+          "ar"
+        ]
+      },
+      {
+        "folio": "f70v2",
+        "sign": "Pisces",
+        "phase": "Pre",
+        "stem": "otal",
+        "Lz_sufs": [
+          "ar"
+        ],
+        "RC_sufs": [
+          "al"
+        ]
+      },
+      {
+        "folio": "f70v1",
+        "sign": "Aries1",
+        "phase": "Pre",
+        "stem": "ot",
+        "Lz_sufs": [
+          "al"
+        ],
+        "RC_sufs": [
+          "or"
+        ]
+      },
+      {
+        "folio": "f71r",
+        "sign": "Aries2",
+        "phase": "Pre",
+        "stem": "otee",
+        "Lz_sufs": [
+          "ol"
+        ],
+        "RC_sufs": [
+          "ol"
+        ]
+      },
+      {
+        "folio": "f71v",
+        "sign": "Taurus1",
+        "phase": "Pre",
+        "stem": "ch",
+        "Lz_sufs": [
+          "ar"
+        ],
+        "RC_sufs": [
+          "al"
+        ]
+      },
+      {
+        "folio": "f71v",
+        "sign": "Taurus1",
+        "phase": "Pre",
+        "stem": "ot",
+        "Lz_sufs": [
+          "ar"
+        ],
+        "RC_sufs": [
+          "al",
+          "ar",
+          "or"
+        ]
+      },
+      {
+        "folio": "f72r1",
+        "sign": "Taurus2",
+        "phase": "Pre",
+        "stem": "ch",
+        "Lz_sufs": [
+          "ar"
+        ],
+        "RC_sufs": [
+          "al",
+          "ol"
+        ]
+      },
+      {
+        "folio": "f72r2",
+        "sign": "Gemini",
+        "phase": "Pre",
+        "stem": "ok",
+        "Lz_sufs": [
+          "al"
+        ],
+        "RC_sufs": [
+          "al"
+        ]
+      },
+      {
+        "folio": "f72r2",
+        "sign": "Gemini",
+        "phase": "Pre",
+        "stem": "oke",
+        "Lz_sufs": [
+          "al"
+        ],
+        "RC_sufs": [
+          "ol"
+        ]
+      },
+      {
+        "folio": "f72r2",
+        "sign": "Gemini",
+        "phase": "Pre",
+        "stem": "ot",
+        "Lz_sufs": [
+          "al"
+        ],
+        "RC_sufs": [
+          "ar"
+        ]
+      },
+      {
+        "folio": "f72r3",
+        "sign": "Cancer",
+        "phase": "Post",
+        "stem": "sh",
+        "Lz_sufs": [
+          "ar"
+        ],
+        "RC_sufs": [
+          "ol"
+        ]
+      },
+      {
+        "folio": "f72v3",
+        "sign": "Leo",
+        "phase": "Post",
+        "stem": "okee",
+        "Lz_sufs": [
+          "ol"
+        ],
+        "RC_sufs": [
+          "ol"
+        ]
+      },
+      {
+        "folio": "f73r",
+        "sign": "Scorpio",
+        "phase": "Post",
+        "stem": "ot",
+        "Lz_sufs": [
+          "al"
+        ],
+        "RC_sufs": [
+          "ar"
+        ]
+      }
+    ]
+  },
+  "confound_controls": {
+    "Lz_L_vs_mean_word_len": {
+      "r": -0.1195,
+      "p": 0.7114
+    },
+    "RC_L_vs_mean_word_len": {
+      "r": -0.1156,
+      "p": 0.7206
+    },
+    "Lz_L_vs_token_count": {
+      "r": 0.4258,
+      "p": 0.1676
+    },
+    "RC_L_vs_token_count": {
+      "r": 0.2011,
+      "p": 0.5309
+    }
+  }
+}

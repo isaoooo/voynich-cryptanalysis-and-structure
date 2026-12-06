@@ -1,0 +1,635 @@
+{
+  "experiment": "Exp643 (200-Figure Grand Milestone / 勝負手): External 3D Quadrant Showdown — MS 408 vs Forward/Mirror Latin & Italian, Classical Chinese, Greshko Naibbe & Timm-Schinner",
+  "ms408_targets": [
+    {
+      "label": "MS408_Currier_A",
+      "pos_spread": 0.1868,
+      "right_over_left_jsd_ratio": 2.036,
+      "blind_odd_even_pos12_r": 0.951,
+      "same_stem_n_sig_pairs_of_6": 4
+    },
+    {
+      "label": "MS408_Currier_B",
+      "pos_spread": 0.102,
+      "right_over_left_jsd_ratio": 2.517,
+      "blind_odd_even_pos12_r": 0.8881,
+      "same_stem_n_sig_pairs_of_6": 0
+    }
+  ],
+  "ranked_closest_external_to_ms408_3d": [
+    {
+      "label": "Mirror_Dante_Real_Verse",
+      "family": "Mirror_Postpos",
+      "dist_3d_to_ms408": 0.5068,
+      "pos_spread": 0.1521,
+      "right_over_left_jsd_ratio": 3.785,
+      "blind_odd_even_pos12_r": 0.9371,
+      "same_stem_n_sig_pairs_of_6": 0
+    },
+    {
+      "label": "Chinese_Bencao_1Line",
+      "family": "Chinese_Herbal",
+      "dist_3d_to_ms408": 1.6286,
+      "pos_spread": 0.0536,
+      "right_over_left_jsd_ratio": 3.564,
+      "blind_odd_even_pos12_r": 0.8811,
+      "same_stem_n_sig_pairs_of_6": 0
+    },
+    {
+      "label": "Fwd_Dante_Real_Verse",
+      "family": "Fwd_Euro",
+      "dist_3d_to_ms408": 2.0448,
+      "pos_spread": 0.1521,
+      "right_over_left_jsd_ratio": 0.264,
+      "blind_odd_even_pos12_r": 0.9441,
+      "same_stem_n_sig_pairs_of_6": 0
+    },
+    {
+      "label": "NegCtrl_Shuffled_MS408_B",
+      "family": "NegCtrl",
+      "dist_3d_to_ms408": 2.0596,
+      "pos_spread": 0.0512,
+      "right_over_left_jsd_ratio": 0.682,
+      "blind_odd_even_pos12_r": 0.5594,
+      "same_stem_n_sig_pairs_of_6": 2
+    },
+    {
+      "label": "Mirror_Latin_Apicius",
+      "family": "Mirror_Postpos",
+      "dist_3d_to_ms408": 2.4986,
+      "pos_spread": 0.0472,
+      "right_over_left_jsd_ratio": 1.741,
+      "blind_odd_even_pos12_r": -0.1958,
+      "same_stem_n_sig_pairs_of_6": 0
+    },
+    {
+      "label": "Fwd_Latin_Celsus",
+      "family": "Fwd_Euro",
+      "dist_3d_to_ms408": 2.5276,
+      "pos_spread": 0.014,
+      "right_over_left_jsd_ratio": 1.334,
+      "blind_odd_even_pos12_r": 0.2937,
+      "same_stem_n_sig_pairs_of_6": 1
+    },
+    {
+      "label": "Gen_Timm_Schinner",
+      "family": "Cipher_Gen",
+      "dist_3d_to_ms408": 2.6539,
+      "pos_spread": 0.0189,
+      "right_over_left_jsd_ratio": 6.862,
+      "blind_odd_even_pos12_r": 0.2448,
+      "same_stem_n_sig_pairs_of_6": 0
+    },
+    {
+      "label": "Mirror_Latin_Celsus",
+      "family": "Mirror_Postpos",
+      "dist_3d_to_ms408": 2.722,
+      "pos_spread": 0.014,
+      "right_over_left_jsd_ratio": 0.75,
+      "blind_odd_even_pos12_r": 0.2448,
+      "same_stem_n_sig_pairs_of_6": 1
+    },
+    {
+      "label": "Fwd_Latin_Apicius",
+      "family": "Fwd_Euro",
+      "dist_3d_to_ms408": 3.0185,
+      "pos_spread": 0.0472,
+      "right_over_left_jsd_ratio": 0.574,
+      "blind_odd_even_pos12_r": -0.3846,
+      "same_stem_n_sig_pairs_of_6": 0
+    },
+    {
+      "label": "Chinese_Shennong_1Line",
+      "family": "Chinese_Herbal",
+      "dist_3d_to_ms408": 3.2298,
+      "pos_spread": 0.0206,
+      "right_over_left_jsd_ratio": 0.785,
+      "blind_odd_even_pos12_r": -0.4196,
+      "same_stem_n_sig_pairs_of_6": 0
+    },
+    {
+      "label": "Cipher_Greshko_Naibbe",
+      "family": "Cipher_Gen",
+      "dist_3d_to_ms408": 3.4268,
+      "pos_spread": 0.0253,
+      "right_over_left_jsd_ratio": 1.195,
+      "blind_odd_even_pos12_r": -0.7063,
+      "same_stem_n_sig_pairs_of_6": 0
+    },
+    {
+      "label": "Mirror_Old_Italian_Prose",
+      "family": "Mirror_Postpos",
+      "dist_3d_to_ms408": 3.5278,
+      "pos_spread": 0.0039,
+      "right_over_left_jsd_ratio": 6.21,
+      "blind_odd_even_pos12_r": -0.5245,
+      "same_stem_n_sig_pairs_of_6": 0
+    },
+    {
+      "label": "Fwd_Old_Italian_Prose",
+      "family": "Fwd_Euro",
+      "dist_3d_to_ms408": 4.2614,
+      "pos_spread": 0.0039,
+      "right_over_left_jsd_ratio": 0.161,
+      "blind_odd_even_pos12_r": -0.5664,
+      "same_stem_n_sig_pairs_of_6": 0
+    }
+  ],
+  "all_15_corpora": [
+    {
+      "label": "MS408_Currier_A",
+      "family": "MS408",
+      "suffixes": [
+        "al",
+        "ol",
+        "ar",
+        "or"
+      ],
+      "n_lines": 1425,
+      "n_4ending_tokens": 2801,
+      "pos_spread": 0.1868,
+      "kruskal_H": 94.81,
+      "kruskal_p": 2.032e-20,
+      "w0_spread_pp": 16.93,
+      "wlast_spread_pp": 11.71,
+      "same_stem_max_abs_delta_pos": 0.1918,
+      "same_stem_n_sig_pairs_of_6": 4,
+      "same_stem_total_stem_pairs": 87,
+      "mean_lexical_left_jsd_bits": 0.01954,
+      "mean_lexical_right_jsd_bits": 0.03979,
+      "blind_odd_even_pos12_r": 0.951,
+      "blind_odd_even_pos12_p": 2.038e-06,
+      "per_suffix_mean_pos": {
+        "-al": 0.5501,
+        "-ol": 0.4373,
+        "-ar": 0.4873,
+        "-or": 0.3633
+      },
+      "right_over_left_jsd_ratio": 2.036,
+      "log2_right_over_left_jsd": 1.026,
+      "dist_3d_to_ms408_centroid": 0.7414
+    },
+    {
+      "label": "MS408_Currier_B",
+      "family": "MS408",
+      "suffixes": [
+        "al",
+        "ol",
+        "ar",
+        "or"
+      ],
+      "n_lines": 2405,
+      "n_4ending_tokens": 3494,
+      "pos_spread": 0.102,
+      "kruskal_H": 58.87,
+      "kruskal_p": 1.025e-12,
+      "w0_spread_pp": 8.71,
+      "wlast_spread_pp": 4.98,
+      "same_stem_max_abs_delta_pos": 0.0438,
+      "same_stem_n_sig_pairs_of_6": 0,
+      "same_stem_total_stem_pairs": 100,
+      "mean_lexical_left_jsd_bits": 0.01541,
+      "mean_lexical_right_jsd_bits": 0.03878,
+      "blind_odd_even_pos12_r": 0.8881,
+      "blind_odd_even_pos12_p": 0.0001141,
+      "per_suffix_mean_pos": {
+        "-al": 0.5177,
+        "-ol": 0.4157,
+        "-ar": 0.501,
+        "-or": 0.4623
+      },
+      "right_over_left_jsd_ratio": 2.517,
+      "log2_right_over_left_jsd": 1.3314,
+      "dist_3d_to_ms408_centroid": 0.7414
+    },
+    {
+      "label": "Fwd_Dante_Real_Verse",
+      "family": "Fwd_Euro",
+      "suffixes": [
+        "a",
+        "o",
+        "e",
+        "i"
+      ],
+      "n_lines": 1602,
+      "n_4ending_tokens": 5877,
+      "pos_spread": 0.1521,
+      "kruskal_H": 141.5,
+      "kruskal_p": 1.793e-30,
+      "w0_spread_pp": 9.76,
+      "wlast_spread_pp": 12.01,
+      "same_stem_max_abs_delta_pos": 0.102,
+      "same_stem_n_sig_pairs_of_6": 0,
+      "same_stem_total_stem_pairs": 56,
+      "mean_lexical_left_jsd_bits": 0.10741,
+      "mean_lexical_right_jsd_bits": 0.02838,
+      "blind_odd_even_pos12_r": 0.9441,
+      "blind_odd_even_pos12_p": 3.927e-06,
+      "per_suffix_mean_pos": {
+        "-a": 0.6476,
+        "-o": 0.6067,
+        "-e": 0.5454,
+        "-i": 0.4955
+      },
+      "right_over_left_jsd_ratio": 0.264,
+      "log2_right_over_left_jsd": -1.9202,
+      "dist_3d_to_ms408_centroid": 2.0448
+    },
+    {
+      "label": "Fwd_Old_Italian_Prose",
+      "family": "Fwd_Euro",
+      "suffixes": [
+        "a",
+        "o",
+        "e",
+        "i"
+      ],
+      "n_lines": 2500,
+      "n_4ending_tokens": 11169,
+      "pos_spread": 0.0039,
+      "kruskal_H": 0.21,
+      "kruskal_p": 0.9762,
+      "w0_spread_pp": 1.23,
+      "wlast_spread_pp": 1.35,
+      "same_stem_max_abs_delta_pos": 0.0507,
+      "same_stem_n_sig_pairs_of_6": 0,
+      "same_stem_total_stem_pairs": 123,
+      "mean_lexical_left_jsd_bits": 0.1055,
+      "mean_lexical_right_jsd_bits": 0.01699,
+      "blind_odd_even_pos12_r": -0.5664,
+      "blind_odd_even_pos12_p": 0.05484,
+      "per_suffix_mean_pos": {
+        "-a": 0.4993,
+        "-o": 0.499,
+        "-e": 0.4966,
+        "-i": 0.5005
+      },
+      "right_over_left_jsd_ratio": 0.161,
+      "log2_right_over_left_jsd": -2.6345,
+      "dist_3d_to_ms408_centroid": 4.2614
+    },
+    {
+      "label": "Fwd_Latin_Celsus",
+      "family": "Fwd_Euro",
+      "suffixes": [
+        "us",
+        "a",
+        "um",
+        "is"
+      ],
+      "n_lines": 2500,
+      "n_4ending_tokens": 5761,
+      "pos_spread": 0.014,
+      "kruskal_H": 1.73,
+      "kruskal_p": 0.6293,
+      "w0_spread_pp": 2.2,
+      "wlast_spread_pp": 2.85,
+      "same_stem_max_abs_delta_pos": 0.0671,
+      "same_stem_n_sig_pairs_of_6": 1,
+      "same_stem_total_stem_pairs": 80,
+      "mean_lexical_left_jsd_bits": 0.02385,
+      "mean_lexical_right_jsd_bits": 0.03181,
+      "blind_odd_even_pos12_r": 0.2937,
+      "blind_odd_even_pos12_p": 0.3541,
+      "per_suffix_mean_pos": {
+        "-us": 0.4927,
+        "-a": 0.4866,
+        "-um": 0.5006,
+        "-is": 0.4976
+      },
+      "right_over_left_jsd_ratio": 1.334,
+      "log2_right_over_left_jsd": 0.4155,
+      "dist_3d_to_ms408_centroid": 2.5276
+    },
+    {
+      "label": "Fwd_Latin_Apicius",
+      "family": "Fwd_Euro",
+      "suffixes": [
+        "us",
+        "a",
+        "um",
+        "is"
+      ],
+      "n_lines": 368,
+      "n_4ending_tokens": 859,
+      "pos_spread": 0.0472,
+      "kruskal_H": 2.08,
+      "kruskal_p": 0.5551,
+      "w0_spread_pp": 4.72,
+      "wlast_spread_pp": 7.16,
+      "same_stem_max_abs_delta_pos": 0.0,
+      "same_stem_n_sig_pairs_of_6": 0,
+      "same_stem_total_stem_pairs": 0,
+      "mean_lexical_left_jsd_bits": 0.10902,
+      "mean_lexical_right_jsd_bits": 0.06262,
+      "blind_odd_even_pos12_r": -0.3846,
+      "blind_odd_even_pos12_p": 0.217,
+      "per_suffix_mean_pos": {
+        "-us": 0.523,
+        "-a": 0.4758,
+        "-um": 0.4877,
+        "-is": 0.5158
+      },
+      "right_over_left_jsd_ratio": 0.574,
+      "log2_right_over_left_jsd": -0.7999,
+      "dist_3d_to_ms408_centroid": 3.0185
+    },
+    {
+      "label": "Mirror_Dante_Real_Verse",
+      "family": "Mirror_Postpos",
+      "suffixes": [
+        "a",
+        "o",
+        "e",
+        "i"
+      ],
+      "n_lines": 1602,
+      "n_4ending_tokens": 5877,
+      "pos_spread": 0.1521,
+      "kruskal_H": 141.5,
+      "kruskal_p": 1.793e-30,
+      "w0_spread_pp": 12.01,
+      "wlast_spread_pp": 9.76,
+      "same_stem_max_abs_delta_pos": 0.102,
+      "same_stem_n_sig_pairs_of_6": 0,
+      "same_stem_total_stem_pairs": 56,
+      "mean_lexical_left_jsd_bits": 0.02838,
+      "mean_lexical_right_jsd_bits": 0.10741,
+      "blind_odd_even_pos12_r": 0.9371,
+      "blind_odd_even_pos12_p": 6.993e-06,
+      "per_suffix_mean_pos": {
+        "-a": 0.3524,
+        "-o": 0.3933,
+        "-e": 0.4546,
+        "-i": 0.5045
+      },
+      "right_over_left_jsd_ratio": 3.785,
+      "log2_right_over_left_jsd": 1.9202,
+      "dist_3d_to_ms408_centroid": 0.5068
+    },
+    {
+      "label": "Mirror_Old_Italian_Prose",
+      "family": "Mirror_Postpos",
+      "suffixes": [
+        "a",
+        "o",
+        "e",
+        "i"
+      ],
+      "n_lines": 2500,
+      "n_4ending_tokens": 11169,
+      "pos_spread": 0.0039,
+      "kruskal_H": 0.21,
+      "kruskal_p": 0.9762,
+      "w0_spread_pp": 1.35,
+      "wlast_spread_pp": 1.23,
+      "same_stem_max_abs_delta_pos": 0.0507,
+      "same_stem_n_sig_pairs_of_6": 0,
+      "same_stem_total_stem_pairs": 123,
+      "mean_lexical_left_jsd_bits": 0.01699,
+      "mean_lexical_right_jsd_bits": 0.1055,
+      "blind_odd_even_pos12_r": -0.5245,
+      "blind_odd_even_pos12_p": 0.08002,
+      "per_suffix_mean_pos": {
+        "-a": 0.5007,
+        "-o": 0.501,
+        "-e": 0.5034,
+        "-i": 0.4995
+      },
+      "right_over_left_jsd_ratio": 6.21,
+      "log2_right_over_left_jsd": 2.6345,
+      "dist_3d_to_ms408_centroid": 3.5278
+    },
+    {
+      "label": "Mirror_Latin_Celsus",
+      "family": "Mirror_Postpos",
+      "suffixes": [
+        "us",
+        "a",
+        "um",
+        "is"
+      ],
+      "n_lines": 2500,
+      "n_4ending_tokens": 5761,
+      "pos_spread": 0.014,
+      "kruskal_H": 1.73,
+      "kruskal_p": 0.6293,
+      "w0_spread_pp": 2.85,
+      "wlast_spread_pp": 2.2,
+      "same_stem_max_abs_delta_pos": 0.0671,
+      "same_stem_n_sig_pairs_of_6": 1,
+      "same_stem_total_stem_pairs": 80,
+      "mean_lexical_left_jsd_bits": 0.03181,
+      "mean_lexical_right_jsd_bits": 0.02385,
+      "blind_odd_even_pos12_r": 0.2448,
+      "blind_odd_even_pos12_p": 0.4433,
+      "per_suffix_mean_pos": {
+        "-us": 0.5073,
+        "-a": 0.5134,
+        "-um": 0.4994,
+        "-is": 0.5024
+      },
+      "right_over_left_jsd_ratio": 0.75,
+      "log2_right_over_left_jsd": -0.4155,
+      "dist_3d_to_ms408_centroid": 2.722
+    },
+    {
+      "label": "Mirror_Latin_Apicius",
+      "family": "Mirror_Postpos",
+      "suffixes": [
+        "us",
+        "a",
+        "um",
+        "is"
+      ],
+      "n_lines": 368,
+      "n_4ending_tokens": 859,
+      "pos_spread": 0.0472,
+      "kruskal_H": 2.08,
+      "kruskal_p": 0.5551,
+      "w0_spread_pp": 7.16,
+      "wlast_spread_pp": 4.72,
+      "same_stem_max_abs_delta_pos": 0.0,
+      "same_stem_n_sig_pairs_of_6": 0,
+      "same_stem_total_stem_pairs": 0,
+      "mean_lexical_left_jsd_bits": 0.06262,
+      "mean_lexical_right_jsd_bits": 0.10902,
+      "blind_odd_even_pos12_r": -0.1958,
+      "blind_odd_even_pos12_p": 0.5419,
+      "per_suffix_mean_pos": {
+        "-us": 0.477,
+        "-a": 0.5242,
+        "-um": 0.5123,
+        "-is": 0.4842
+      },
+      "right_over_left_jsd_ratio": 1.741,
+      "log2_right_over_left_jsd": 0.7999,
+      "dist_3d_to_ms408_centroid": 2.4986
+    },
+    {
+      "label": "Chinese_Shennong_1Line",
+      "family": "Chinese_Herbal",
+      "suffixes": [
+        "名",
+        "一",
+        "云",
+        "生"
+      ],
+      "n_lines": 740,
+      "n_4ending_tokens": 733,
+      "pos_spread": 0.0206,
+      "kruskal_H": 0.34,
+      "kruskal_p": 0.9529,
+      "w0_spread_pp": 3.27,
+      "wlast_spread_pp": 4.09,
+      "same_stem_max_abs_delta_pos": 0.0,
+      "same_stem_n_sig_pairs_of_6": 0,
+      "same_stem_total_stem_pairs": 1,
+      "mean_lexical_left_jsd_bits": 0.07937,
+      "mean_lexical_right_jsd_bits": 0.06232,
+      "blind_odd_even_pos12_r": -0.4196,
+      "blind_odd_even_pos12_p": 0.1745,
+      "per_suffix_mean_pos": {
+        "-名": 0.4928,
+        "-一": 0.5,
+        "-云": 0.4794,
+        "-生": 0.4897
+      },
+      "right_over_left_jsd_ratio": 0.785,
+      "log2_right_over_left_jsd": -0.3489,
+      "dist_3d_to_ms408_centroid": 3.2298
+    },
+    {
+      "label": "Chinese_Bencao_1Line",
+      "family": "Chinese_Herbal",
+      "suffixes": [
+        "之",
+        "气",
+        "以",
+        "为"
+      ],
+      "n_lines": 2500,
+      "n_4ending_tokens": 1055,
+      "pos_spread": 0.0536,
+      "kruskal_H": 3.18,
+      "kruskal_p": 0.3643,
+      "w0_spread_pp": 4.69,
+      "wlast_spread_pp": 7.37,
+      "same_stem_max_abs_delta_pos": 0.0,
+      "same_stem_n_sig_pairs_of_6": 0,
+      "same_stem_total_stem_pairs": 0,
+      "mean_lexical_left_jsd_bits": 0.00845,
+      "mean_lexical_right_jsd_bits": 0.03012,
+      "blind_odd_even_pos12_r": 0.8811,
+      "blind_odd_even_pos12_p": 0.0001527,
+      "per_suffix_mean_pos": {
+        "-之": 0.5151,
+        "-气": 0.4764,
+        "-以": 0.53,
+        "-为": 0.5071
+      },
+      "right_over_left_jsd_ratio": 3.564,
+      "log2_right_over_left_jsd": 1.8337,
+      "dist_3d_to_ms408_centroid": 1.6286
+    },
+    {
+      "label": "Cipher_Greshko_Naibbe",
+      "family": "Cipher_Gen",
+      "suffixes": [
+        "al",
+        "ol",
+        "ar",
+        "or"
+      ],
+      "n_lines": 2500,
+      "n_4ending_tokens": 4138,
+      "pos_spread": 0.0253,
+      "kruskal_H": 3.1,
+      "kruskal_p": 0.3758,
+      "w0_spread_pp": 1.0,
+      "wlast_spread_pp": 2.3,
+      "same_stem_max_abs_delta_pos": 0.0457,
+      "same_stem_n_sig_pairs_of_6": 0,
+      "same_stem_total_stem_pairs": 124,
+      "mean_lexical_left_jsd_bits": 0.01487,
+      "mean_lexical_right_jsd_bits": 0.01777,
+      "blind_odd_even_pos12_r": -0.7063,
+      "blind_odd_even_pos12_p": 0.01025,
+      "per_suffix_mean_pos": {
+        "-al": 0.4986,
+        "-ol": 0.5154,
+        "-ar": 0.5001,
+        "-or": 0.4901
+      },
+      "right_over_left_jsd_ratio": 1.195,
+      "log2_right_over_left_jsd": 0.257,
+      "dist_3d_to_ms408_centroid": 3.4268
+    },
+    {
+      "label": "Gen_Timm_Schinner",
+      "family": "Cipher_Gen",
+      "suffixes": [
+        "al",
+        "ol",
+        "ar",
+        "or"
+      ],
+      "n_lines": 1217,
+      "n_4ending_tokens": 3736,
+      "pos_spread": 0.0189,
+      "kruskal_H": 1.77,
+      "kruskal_p": 0.6223,
+      "w0_spread_pp": 2.24,
+      "wlast_spread_pp": 1.01,
+      "same_stem_max_abs_delta_pos": 0.0415,
+      "same_stem_n_sig_pairs_of_6": 0,
+      "same_stem_total_stem_pairs": 202,
+      "mean_lexical_left_jsd_bits": 0.00883,
+      "mean_lexical_right_jsd_bits": 0.06059,
+      "blind_odd_even_pos12_r": 0.2448,
+      "blind_odd_even_pos12_p": 0.4433,
+      "per_suffix_mean_pos": {
+        "-al": 0.5039,
+        "-ol": 0.5023,
+        "-ar": 0.5026,
+        "-or": 0.5212
+      },
+      "right_over_left_jsd_ratio": 6.862,
+      "log2_right_over_left_jsd": 2.7786,
+      "dist_3d_to_ms408_centroid": 2.6539
+    },
+    {
+      "label": "NegCtrl_Shuffled_MS408_B",
+      "family": "NegCtrl",
+      "suffixes": [
+        "al",
+        "ol",
+        "ar",
+        "or"
+      ],
+      "n_lines": 2405,
+      "n_4ending_tokens": 3494,
+      "pos_spread": 0.0512,
+      "kruskal_H": 9.38,
+      "kruskal_p": 0.02463,
+      "w0_spread_pp": 3.27,
+      "wlast_spread_pp": 3.56,
+      "same_stem_max_abs_delta_pos": 0.0912,
+      "same_stem_n_sig_pairs_of_6": 2,
+      "same_stem_total_stem_pairs": 100,
+      "mean_lexical_left_jsd_bits": 0.01804,
+      "mean_lexical_right_jsd_bits": 0.01231,
+      "blind_odd_even_pos12_r": 0.5594,
+      "blind_odd_even_pos12_p": 0.05859,
+      "per_suffix_mean_pos": {
+        "-al": 0.5122,
+        "-ol": 0.5051,
+        "-ar": 0.5317,
+        "-or": 0.4805
+      },
+      "right_over_left_jsd_ratio": 0.682,
+      "log2_right_over_left_jsd": -0.5514,
+      "dist_3d_to_ms408_centroid": 2.0596
+    }
+  ]
+}

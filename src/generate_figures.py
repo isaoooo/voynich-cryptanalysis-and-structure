@@ -18465,6 +18465,89 @@ def build_fig199_exp638_640(r638: dict, r639: dict, r640: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig200_exp641_643(r641: dict, r642: dict, r643: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 200: 200-Figure Grand Milestone — Stemmed 4-Liquid Grammar (Exp641), Zodiac Outer/Inner -l Split (Exp642) & 15-Corpus 3D Quadrant Showdown (Exp643)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 200 — 200-Figure Grand Milestone: Stemmed 4-Liquids (Exp641), Zodiac Layers (Exp642) &amp; 15-Corpus 3D Showdown (Exp643)</text>')
+    lines.append('  <text x="28" y="53" class="note">Stemmed nouns (len&gt;=4) preserve Left=a/o (2.3x) vs Right=l/r (-l-&gt;qo p=4.5e-6); Zodiac Outer Lz jumps 31%-&gt;83% -l; #1 Mirror Dante (d=0.51) beats Naibbe (3.43) &amp; Timm (2.65)!</text>')
+
+    # Panel A (Top-Left): Exp641 Standalone vs Stemmed (>=4 char) 4-Liquid Grammar
+    lines.append('  <rect x="24" y="68" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Standalone vs True Stemmed (&gt;=4ch) 4-Liquid Grammar (Exp641)</text>')
+    b41 = r641["Currier_B"]
+    a41 = r641["Currier_A"]
+    a_rows = [
+        ("CurB Stemmed(&gt;=4) RIGHT", b41["Stemmed_ge4char"]["right_neighbors"]["odd_even_40cell_r"], "#dc2626", f'chi2=139.2 (p=4.6e-17), -l-&gt;qo OR=1.72 (p=4.5e-6)'),
+        ("CurB Stemmed(&gt;=4) LEFT", b41["Stemmed_ge4char"]["left_neighbors"]["odd_even_40cell_r"], "#2563eb", f'V:a/V:o 2.27x &gt; L/R (chi2=80.4, p=3.3e-7)'),
+        ("CurB Standalone(2ch) LEFT", b41["Standalone_2char"]["left_neighbors"]["odd_even_40cell_r"], "#059669", f'V:a/V:o 6.69x &gt; L/R (O-&gt;E r=+0.744)'),
+        ("CurA Stemmed(&gt;=4) LEFT", a41["Stemmed_ge4char"]["left_neighbors"]["odd_even_40cell_r"], "#7c3aed", f'chi2=142.5 (p=1.2e-17, O-&gt;E r=+0.788!)'),
+        ("CurA Stemmed(&gt;=4) RIGHT", a41["Stemmed_ge4char"]["right_neighbors"]["odd_even_40cell_r"], "#d97706", f'chi2=167.6 (p=3.0e-22, -l-&gt;qo p=0.011)'),
+    ]
+    for idx, (lbl, rv, col, txt) in enumerate(a_rows):
+        yc = 114 + idx * 26
+        bw = min(max(abs(rv) / 0.85 * 74.0, 5.0), 74.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.6px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.2px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="250" class="val" style="font-size:5.6px;fill:#dc2626">100% productive nominal-suffix grammar on true stemmed nouns (CurB n=3,514; CurA n=2,867)!</text>')
+
+    # Panel B (Bottom-Left): Exp642 Zodiac Concentric Layers & Same-Folio Stem Exchange
+    lines.append('  <rect x="24" y="274" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="296" class="subtitle">B. Zodiac Concentric Layers &amp; Same-Folio Stem Exchange (Exp642)</text>')
+    ly = r642["concentric_layer_breakdown"]
+    b_rows = [
+        ("Lz Outer Half Pre-&gt;Post", ly["Lz_OuterHalf"]["post_L_pct"], "#dc2626", f'31.3% -&gt; 83.3% -l (OR=11.0, p=0.0093!)'),
+        ("Lz Inner Half Pre-&gt;Post", ly["Lz_InnerHalf"]["post_L_pct"], "#d97706", f'48.0% -&gt; 60.0% -l (r=+0.33, same sign)'),
+        ("RC Inner Half Pre-&gt;Post", ly["RC_InnerHalf"]["post_L_pct"], "#2563eb", f'62.1% -&gt; 52.2% -l (12m r=-0.603, p=0.038!)'),
+        ("RC Outer Half Pre-&gt;Post", ly["RC_OuterHalf"]["post_L_pct"], "#0284c7", f'60.0% -&gt; 43.6% -l (12m r=-0.36, same sign)'),
+        ("Same-Folio Stem Flip", 64.3, "#059669", f'9/14 shared Lz&lt;-&gt;RC stems flip -l&lt;-&gt;-r!'),
+        ("Word-Len / Count Ctrl", 11.9, "#64748b", f'NULL: word_len p=0.71, token_n p=0.17-0.53'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(b_rows):
+        yc = 318 + idx * 23
+        bw = min(max(val / 90.0 * 74.0, 5.0), 74.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.6px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.2px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="464" class="val" style="font-size:5.6px;fill:#2563eb">Opposite 12-month -l shifts peak in Outer Lz (+52pp) vs Inner Rings (-10pp); 0 confounds!</text>')
+
+    # Panel C (Right): Exp643 200-Figure Grand Milestone 15-Corpus 3D Quadrant Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 200-Fig Milestone: 15-Corpus 3D Quadrant Showdown (Exp643)</text>')
+    fam_col = {
+        "Mirror_Postpos": "#059669",
+        "Chinese_Herbal": "#0d9488",
+        "Fwd_Euro": "#2563eb",
+        "Cipher_Gen": "#dc2626",
+        "NegCtrl": "#94a3b8",
+    }
+    top9 = r643["ranked_closest_external_to_ms408_3d"][:9]
+    for idx, r in enumerate(top9):
+        yc = 114 + idx * 27
+        col = fam_col.get(r["family"], "#64748b")
+        d3 = r["dist_3d_to_ms408"]
+        bw = min(max(d3 / 4.5 * 88.0, 6.0), 88.0)
+        nm = f"#{idx+1} {r['label'][:19]}"
+        lines.append(f'  <text x="598" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.5px;fill:{col}">{nm}</text>')
+        lines.append(f'  <rect x="604" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        txt = f'd3D={d3:.2f} | Δpos={r["pos_spread"]:.3f} | R/L={r["right_over_left_jsd_ratio"]:.2f}x'
+        lines.append(f'  <text x="{604 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.1px;fill:{col}">{txt}</text>')
+
+    lines.append('  <line x1="482" y1="364" x2="880" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="384" class="val" style="font-size:6.0px;fill:#059669">200-Figure Grand Milestone Synthesis (Exp1-Exp643):</text>')
+    lines.append('  <text x="482" y="402" class="axis" style="font-size:5.6px;fill:#1e293b">• #1 Mirror Dante Real Verse (d3D=0.51, 3.2x closer than #2) matches Slot+Right-JSD!</text>')
+    lines.append('  <text x="482" y="419" class="axis" style="font-size:5.6px;fill:#1e293b">• Official Greshko Naibbe (d=3.43, #11) &amp; Timm-Schinner (d=2.65, #7) BOTH FAIL slot!</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:5.6px;fill:#1e293b">• Even Mirror Dante has 0/6 same-stem pos pairs vs MS 408 Currier-A 4/6 pairs!</text>')
+    lines.append('  <text x="482" y="454" class="axis" style="font-size:5.5px;fill:#64748b">MS 408 = right-governing 1-line structured system + productive stem suffixation. 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.80.0 (200-Fig Grand Milestone, Exp641-643): Stemmed 4-liquids preserve 2D L/R grammar; Zodiac Outer Lz 11x; #1 Mirror Dante (d=0.51) vs Naibbe/Timm FAIL; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19094,6 +19177,9 @@ def generate_figures() -> list[Path]:
     r638 = json.loads((RESULTS_DIR / "exp638_zodiac_12month_liquid_suffix_trajectory_vs_solstice_anchors.json").read_text(encoding="utf-8"))
     r639 = json.loads((RESULTS_DIR / "exp639_prose_4liquid_10class_left_right_neighbor_grammar_atlas.json").read_text(encoding="utf-8"))
     r640 = json.loads((RESULTS_DIR / "exp640_640exp_milestone_external_4ending_latin_italian_showdown.json").read_text(encoding="utf-8"))
+    r641 = json.loads((RESULTS_DIR / "exp641_standalone_vs_stemmed_4liquid_left_right_grammar_dissection.json").read_text(encoding="utf-8"))
+    r642 = json.loads((RESULTS_DIR / "exp642_zodiac_12month_label_vs_ring_opposite_L_dissection.json").read_text(encoding="utf-8"))
+    r643 = json.loads((RESULTS_DIR / "exp643_200fig_milestone_mirror_chinese_cipher_4ending_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -19295,6 +19381,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig197_exp632_634_same_stem_switch_curA_line0_null_and_6x4_label_matrix.svg", build_fig197_exp632_634(r632, r633, r634)),
         (FIGURES_DIR / "fig198_exp635_637_cross_scribe_switch_prose_4liquid_and_hand4_celestial.svg", build_fig198_exp635_637(r635, r636, r637)),
         (FIGURES_DIR / "fig199_exp638_640_640exp_milestone_zodiac_12m_2d_lr_and_external_4ending.svg", build_fig199_exp638_640(r638, r639, r640)),
+        (FIGURES_DIR / "fig200_exp641_643_200fig_grand_milestone_stemmed_4liquid_zodiac_and_15corpora.svg", build_fig200_exp641_643(r641, r642, r643)),
     ]
     written = []
     for path, content in outputs:
