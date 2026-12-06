@@ -1,5 +1,5 @@
 {
-  "version": "15.106.0",
+  "version": "15.107.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -909,6 +909,9 @@
     "exp718_pharma_triangle_or": 4.51,
     "exp719_curB_sameline_oe_r": 0.273,
     "exp720_24bridge_herbalA_folios": 5.33,
-    "exp721_hoax_max_gates": 6
+    "exp721_hoax_max_gates": 6,
+    "exp722_24bridge_wlast_or": 3.0,
+    "exp723_distant_within_para_z": -0.41,
+    "exp724_ms408_df1_lift": 4.01
   }
 }

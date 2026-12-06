@@ -737,6 +737,9 @@ from exp718_pure_content_stem_physical_anchor_test_pharma_and_zodiac import run_
 from exp719_currierB_within_para_sameline_top_stem_pairs import run_exp719
 from exp720_anatomy_of_24_pharma_lf_pure_content_bridge_stems import run_exp720
 from exp721_720exp_milestone_adversarial_hoax_vs_shared_lexicon_showdown import run_exp721
+from exp722_24_pharma_bridge_hubs_position_and_affix_grammar import run_exp722
+from exp723_currierB_sameline_pairs_orthographic_echo_vs_lexical_audit import run_exp723
+from exp724_24_bridge_hubs_vs_medieval_latin_materia_medica_structure import run_exp724
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -746,7 +749,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.106.0 — 721 Experiments, 226 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.107.0 — 724 Experiments, 227 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1485,6 +1488,9 @@ def main():
     r719 = run_exp719()
     r720 = run_exp720()
     r721 = run_exp721()
+    r722 = run_exp722()
+    r723 = run_exp723()
+    r724 = run_exp724()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2416,6 +2422,9 @@ def main():
                 r721["summary"]["hoax3_pair_gates_of_7"],
                 r721["summary"]["hoax4_regime_pair_max_gates_of_7"],
             ),
+            "exp722_24bridge_wlast_or": r722["summary"]["all_wlast_or"],
+            "exp723_distant_within_para_z": r723["summary"]["distant_within_para_z"],
+            "exp724_ms408_df1_lift": r724["summary"]["ms408_df1_lift"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

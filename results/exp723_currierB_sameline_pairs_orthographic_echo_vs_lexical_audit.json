@@ -1,0 +1,65 @@
+{
+  "experiment": "Exp723_CurrierB_SameLine_Pairs_Orthographic_Echo_vs_Lexical_Audit",
+  "ortho_close_pairs": {
+    "n": 459,
+    "oe_r": 0.2304,
+    "oe_p": 6.068083135997395e-07
+  },
+  "strictly_distant_pairs": {
+    "n": 268,
+    "oe_r": 0.3208,
+    "oe_p": 7.84802095765158e-08
+  },
+  "within_para_strictly_distant_perm": {
+    "obs": -0.1981,
+    "null_mean": -0.1879,
+    "excess": -0.0103,
+    "perm_z": -0.41,
+    "perm_p": 0.6543
+  },
+  "top5_strictly_distant_pairs": [
+    {
+      "pair": "or+aii",
+      "lev": 3,
+      "log2_lift": 1.252,
+      "odd": 0.676,
+      "even": 1.524
+    },
+    {
+      "pair": "lke+eeo",
+      "lev": 3,
+      "log2_lift": 1.225,
+      "odd": 1.459,
+      "even": 0.732
+    },
+    {
+      "pair": "s+aii",
+      "lev": 3,
+      "log2_lift": 1.025,
+      "odd": 1.637,
+      "even": -0.109
+    },
+    {
+      "pair": "t+kch",
+      "lev": 3,
+      "log2_lift": 1.018,
+      "odd": 1.042,
+      "even": 0.85
+    },
+    {
+      "pair": "q+lsh",
+      "lev": 3,
+      "log2_lift": 1.002,
+      "odd": 0.855,
+      "even": 0.989
+    }
+  ],
+  "summary": {
+    "distant_n": 268,
+    "distant_oe_r": 0.3208,
+    "distant_oe_p": 7.84802095765158e-08,
+    "distant_within_para_z": -0.41,
+    "distant_within_para_p": 0.6543
+  },
+  "historical_plaintext_words_claimed": 0
+}

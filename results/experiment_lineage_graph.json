@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 721,
-  "n_edges": 1049,
+  "n_nodes": 724,
+  "n_edges": 1054,
   "status_counts": {
-    "refuted": 40,
-    "supported": 588,
+    "refuted": 41,
+    "supported": 590,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 849,
-    "refutes": 15,
-    "synthesizes": 152,
+    "derived_from": 852,
+    "refutes": 16,
+    "synthesizes": 153,
     "narrows": 33
   },
   "theme_labels_ja": {
@@ -24139,6 +24139,11 @@
           "exp_id": "Exp721",
           "exp_num": 721,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp723",
+          "exp_num": 723,
+          "relation": "derived_from"
         }
       ]
     },
@@ -24221,7 +24226,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp723",
+          "exp_num": 723,
+          "relation": "refutes"
+        }
+      ]
     },
     {
       "id": "Exp720",
@@ -24245,7 +24256,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp722",
+          "exp_num": 722,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp724",
+          "exp_num": 724,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp721",
@@ -24271,6 +24293,92 @@
         {
           "exp_id": "Exp716",
           "exp_num": 716,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp724",
+          "exp_num": 724,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp722",
+      "exp_num": 722,
+      "title": "Exp722_24_Pharma_Bridge_Hubs_Position_and_Affix_Grammar",
+      "headline": "Exp722 (Solid 1): Line-Position & Affix Grammar of the 24 Pharma @Lf Bridge Hubs ================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 227",
+      "script": "src/exp722_24_pharma_bridge_hubs_position_and_affix_grammar.py",
+      "parents": [
+        {
+          "exp_id": "Exp720",
+          "exp_num": 720,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp723",
+      "exp_num": 723,
+      "title": "Exp723_CurrierB_SameLine_Pairs_Orthographic_Echo_vs_Lexical_Audit",
+      "headline": "Exp723 (Solid 2): Are Currier-B Same-Line Stem Pairs Orthographic Echo or Lexical? ==================================================================================",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "refuted",
+      "status_reason": "Excluding orthographically close pairs (Lev<=2 or shared 2-char prefix) collapses Exp716 Currier-B within-paragraph same-line pairing from z=+4.81 to z=-0.41 (p=0.654 NULL), proving 100% of within-paragraph pairing was orthographic echo",
+      "figure": "Fig. 227",
+      "script": "src/exp723_currierB_sameline_pairs_orthographic_echo_vs_lexical_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp716",
+          "exp_num": 716,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp719",
+          "exp_num": 719,
+          "relation": "refutes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp724",
+      "exp_num": 724,
+      "title": "Exp724_24_Bridge_Hubs_vs_Medieval_Latin_Materia_Medica_Structure",
+      "headline": "Exp724 (Core Bet): 24 Pharma @Lf Bridge Hubs vs Authentic Medieval Latin Materia Medica =======================================================================================",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 227",
+      "script": "src/exp724_24_bridge_hubs_vs_medieval_latin_materia_medica_structure.py",
+      "parents": [
+        {
+          "exp_id": "Exp720",
+          "exp_num": 720,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp721",
+          "exp_num": 721,
           "relation": "derived_from"
         }
       ],
@@ -33702,6 +33810,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp716",
+      "target": "Exp723",
+      "source_num": 716,
+      "target_num": 723,
+      "relation": "derived_from",
+      "note": "Cited in Exp723 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp717",
       "target": "Exp718",
       "source_num": 717,
@@ -33718,6 +33835,42 @@
       "relation": "derived_from",
       "note": "Anatomy of the 24 Pharma @Lf pure-content bridge stems: span 5.33 vs 1.33 Herbal-A folios (MW p=7.3e-10; freq-matched p=0.0032), acting as broad shared hubs (ls/ld/an/tc/pc/ock) rather than 1:1 plant species",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp719",
+      "target": "Exp723",
+      "source_num": 719,
+      "target_num": 723,
+      "relation": "refutes",
+      "note": "Excluding orthographically close pairs (Lev<=2 or shared 2-char prefix) collapses Exp716 Currier-B within-paragraph same-line pairing from z=+4.81 to z=-0.41 (p=0.654 NULL), proving 100% of within-paragraph pairing was orthographic echo",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp720",
+      "target": "Exp722",
+      "source_num": 720,
+      "target_num": 722,
+      "relation": "derived_from",
+      "note": "24 Pharma @Lf bridge hubs occupy a dedicated late/W_last nominal slot (pos 0.591 vs 0.457 p=5.6e-14, W_last OR=3.00 p=4.4e-18) and repel -edy/-ey (OR=0.14 p=1.5e-27) across Herbal-A and Q20",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp720",
+      "target": "Exp724",
+      "source_num": 720,
+      "target_num": 724,
+      "relation": "synthesizes",
+      "note": "24 Pharma bridge hubs vs authentic Medieval Latin Macer-Apicius materia medica: MS408 matches Herbal-A lift (4.01x vs 4.18x, beating Zipf 1.50x) yet trails Latin recipe lift (2.18x vs 8.53x) and cross-sec r (+0.17 vs +0.41), sitting closer to NegCtrl Macer-Vitruvius (2.09 vs 3.26)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp721",
+      "target": "Exp724",
+      "source_num": 721,
+      "target_num": 724,
+      "relation": "derived_from",
+      "note": "Cited in Exp724 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

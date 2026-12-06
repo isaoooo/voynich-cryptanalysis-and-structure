@@ -1,0 +1,117 @@
+{
+  "experiment": "Exp722_24_Pharma_Bridge_Hubs_Position_and_Affix_Grammar",
+  "n_bridge_stems": 24,
+  "n_ctrl_stems_ge5": 268,
+  "sections": {
+    "All_Prose": {
+      "bridge24": {
+        "n_occ": 436,
+        "mean_pos": 0.5907,
+        "w0_pct": 12.39,
+        "wlast_pct": 28.21,
+        "qo_pct": 11.01,
+        "edy_ey_pct": 4.36,
+        "bare_pct": 6.88,
+        "liq_pct": 13.76
+      },
+      "ctrl_non_lf": {
+        "n_occ": 3270,
+        "mean_pos": 0.4565,
+        "w0_pct": 20.18,
+        "wlast_pct": 11.59,
+        "qo_pct": 7.65,
+        "edy_ey_pct": 24.53,
+        "bare_pct": 11.87,
+        "liq_pct": 17.0
+      },
+      "pos_mw_p": 5.587670369766656e-14,
+      "wlast_or": 2.998,
+      "wlast_p": 4.359504844954298e-18,
+      "qo_or": 1.494,
+      "qo_p": 0.01884665564634087,
+      "edy_ey_or": 0.14,
+      "edy_ey_p": 1.5364659034492275e-27,
+      "bare_or": 0.549,
+      "bare_p": 0.00159518907857086
+    },
+    "Herbal_A": {
+      "bridge24": {
+        "n_occ": 147,
+        "mean_pos": 0.5899,
+        "w0_pct": 9.52,
+        "wlast_pct": 26.53,
+        "qo_pct": 7.48,
+        "edy_ey_pct": 1.36,
+        "bare_pct": 4.08,
+        "liq_pct": 12.24
+      },
+      "ctrl_non_lf": {
+        "n_occ": 731,
+        "mean_pos": 0.4445,
+        "w0_pct": 22.98,
+        "wlast_pct": 12.72,
+        "qo_pct": 6.29,
+        "edy_ey_pct": 9.3,
+        "bare_pct": 12.72,
+        "liq_pct": 17.24
+      },
+      "pos_mw_p": 4.091928984974285e-06,
+      "wlast_or": 2.477,
+      "wlast_p": 6.798182506339851e-05,
+      "qo_or": 1.204,
+      "qo_p": 0.5830221398051771,
+      "edy_ey_or": 0.134,
+      "edy_ey_p": 0.0003458822725001941,
+      "bare_or": 0.292,
+      "bare_p": 0.0014879517714308226
+    },
+    "Stars_Q20": {
+      "bridge24": {
+        "n_occ": 129,
+        "mean_pos": 0.5497,
+        "w0_pct": 17.83,
+        "wlast_pct": 24.81,
+        "qo_pct": 13.95,
+        "edy_ey_pct": 5.43,
+        "bare_pct": 11.63,
+        "liq_pct": 10.85
+      },
+      "ctrl_non_lf": {
+        "n_occ": 1260,
+        "mean_pos": 0.4629,
+        "w0_pct": 18.02,
+        "wlast_pct": 10.24,
+        "qo_pct": 7.94,
+        "edy_ey_pct": 25.16,
+        "bare_pct": 13.49,
+        "liq_pct": 17.3
+      },
+      "pos_mw_p": 0.007395753035866435,
+      "wlast_or": 2.892,
+      "wlast_p": 8.432034989560055e-06,
+      "qo_or": 1.881,
+      "qo_p": 0.029380757701400712,
+      "edy_ey_or": 0.171,
+      "edy_ey_p": 2.15841229460144e-08,
+      "bare_or": 0.844,
+      "bare_p": 0.6828542169737901
+    }
+  },
+  "cross_section_pos_consistency": {
+    "n_stems": 24,
+    "spearman_r": 0.2603,
+    "p": 0.21920838489311165
+  },
+  "summary": {
+    "all_pos_mw_p": 5.587670369766656e-14,
+    "all_wlast_or": 2.998,
+    "all_wlast_p": 4.359504844954298e-18,
+    "all_qo_or": 1.494,
+    "all_qo_p": 0.01884665564634087,
+    "all_edy_ey_or": 0.14,
+    "all_edy_ey_p": 1.5364659034492275e-27,
+    "cross_sec_pos_r": 0.2603,
+    "cross_sec_pos_p": 0.21920838489311165
+  },
+  "historical_plaintext_words_claimed": 0
+}

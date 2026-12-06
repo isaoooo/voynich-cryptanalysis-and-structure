@@ -20702,6 +20702,80 @@ def build_fig226_exp719_721(r719: dict, r720: dict, r721: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig227_exp722_724(r722: dict, r723: dict, r724: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 227: 24 Pharma Bridge Hub Slot Grammar (Exp722), Currier-B Distant-Pair Echo Collapse (Exp723) & Bridge Hubs vs Latin Materia Medica (Exp724)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 227 — 24 Bridge Slot Grammar (Exp722), CurB Ortho-Echo Collapse (Exp723) &amp; Latin Materia Medica (Exp724)</text>')
+    lines.append('  <text x="28" y="53" class="note">24 Pharma bridges sit late/W_last (OR=3.00, p=4.4e-18) &amp; repel -edy/-ey (OR=0.14, p=1.5e-27); CurB within-para pairing collapses without Lev&lt;=2 echo (z=-0.41 NULL).</text>')
+
+    # Panel A (Top-Left): Exp722 24 Pharma Bridge Hub Slot Grammar
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp722: 24 Pharma Bridge Hubs — Late/Nominal Slot</text>')
+    s_all = r722["sections"]["All_Prose"]
+    s_ha = r722["sections"]["Herbal_A"]
+    s_q20 = r722["sections"]["Stars_Q20"]
+    a_rows = [
+        ("All W_last %", s_all["bridge24"]["wlast_pct"], f"{s_all['bridge24']['wlast_pct']:.1f}% vs {s_all['ctrl_non_lf']['wlast_pct']:.1f}% (OR={s_all['wlast_or']:.2f}, p=4.4e-18)", "#059669"),
+        ("Herbal-A W_last", s_ha["bridge24"]["wlast_pct"], f"{s_ha['bridge24']['wlast_pct']:.1f}% vs {s_ha['ctrl_non_lf']['wlast_pct']:.1f}% (OR={s_ha['wlast_or']:.2f}, p=6.8e-5)", "#2563eb"),
+        ("Q20 Stars W_last", s_q20["bridge24"]["wlast_pct"], f"{s_q20['bridge24']['wlast_pct']:.1f}% vs {s_q20['ctrl_non_lf']['wlast_pct']:.1f}% (OR={s_q20['wlast_or']:.2f}, p=8.4e-6)", "#2563eb"),
+        ("All -edy/-ey %", s_all["bridge24"]["edy_ey_pct"], f"{s_all['bridge24']['edy_ey_pct']:.1f}% vs {s_all['ctrl_non_lf']['edy_ey_pct']:.1f}% (OR={s_all['edy_ey_or']:.2f}, p=1.5e-27)", "#dc2626"),
+    ]
+    ax0 = 136.0
+    for idx, (lbl, pct, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 28
+        bw = min(max(pct * 3.6, 8.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="252" class="axis" style="font-size:7.1px;fill:#059669">Late pos 0.591 vs 0.457 (p=5.6e-14); dedicated nominal/object slot across Herbal &amp; Q20.</text>')
+
+    # Panel B (Bottom-Left): Exp723 Currier-B Orthographic Echo vs Strictly Distant Pairs
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp723: CurB Same-Line Pairs — Echo vs Distant Audit</text>')
+    oc = r723["ortho_close_pairs"]
+    dp = r723["strictly_distant_pairs"]
+    wp = r723["within_para_strictly_distant_perm"]
+    bx0 = 152.0
+    b_rows = [
+        ("Close O->E r", max(oc["oe_r"], 0.0) * 280.0, f"r={oc['oe_r']:+.3f} (n={oc['n']}, p=6.1e-7)", "#d97706"),
+        ("Distant O->E r", max(dp["oe_r"], 0.0) * 280.0, f"r={dp['oe_r']:+.3f} (n={dp['n']}, p=7.9e-8; folio topic)", "#2563eb"),
+        ("WithinPara Distant", 8.0, f"z={wp['perm_z']:+.2f} (exc={wp['excess']:+.4f}, p={wp['perm_p']:.2f} NULL!)", "#dc2626"),
+    ]
+    for idx, (lbl, bw, txt, col) in enumerate(b_rows):
+        yc = 330 + idx * 32
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{min(max(bw, 8.0), 115.0):.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + min(max(bw, 8.0), 115.0) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="446" class="axis" style="font-size:7.1px;fill:#dc2626">REFUTED: 100% of Exp716 CurB within-para pairing (z=+4.81) was Lev&lt;=2 ortho echo!</text>')
+
+    # Panel C (Right): Exp724 24 Bridge Hubs vs Medieval Latin Materia Medica
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp724 (Core): Bridge Hubs vs Latin Materia Medica</text>')
+    cx0 = 618.0
+    for idx, sr in enumerate(r724["systems"]):
+        yc = 128 + idx * 50
+        l1 = sr["df1_lift"]
+        bw = min(max(l1 * 24.0, 10.0), 110.0)
+        col = "#2563eb" if "MS408" in sr["name"] else ("#059669" if "Apicius" in sr["name"] else ("#d97706" if "Vitruvius" in sr["name"] else "#94a3b8"))
+        snm = sr["name"].replace("MS408_24_Pharma_Bridge", "MS408 24 Bridges").replace("Latin_Macer_Apicius_MateriaMedica", "Latin Herbal-Recipe").replace("NegCtrl_Macer_Vitruvius_Arch", "NegCtrl Macer-Vitr").replace("Null_FlatZipf_24RandomBridge", "Null FlatZipf 24")
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(snm)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">df1={l1:.2f}x | df2={sr["df2_lift"]:.2f}x | r={sr["cross_sec_tf_spearman_r"]:+.2f} | d={sr["dist_4d_to_ms408"]:.2f}</text>')
+
+    lines.append('  <line x1="480" y1="340" x2="882" y2="340" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="362" class="subtitle" style="font-size:9px">Core Physical-Anchor Verdict (Exp724):</text>')
+    lines.append('  <text x="482" y="384" class="axis" style="font-size:7.1px;fill:#059669">• MS408 Herbal-A lift (4.01x, p=7.3e-10) matches Latin Herbal (4.18x) &amp; beats Zipf (1.50x).</text>')
+    lines.append('  <text x="482" y="404" class="axis" style="font-size:7.1px;fill:#d97706">• YET MS408 Q20 lift (2.18x) &amp; cross-sec r (+0.17) are far weaker than Latin (8.53x, +0.41).</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#64748b">• In 4D, MS408 sits closer to NegCtrl Macer-Vitruvius (2.09) than Latin Recipes (3.26).</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 724 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.107.0 (Exp722-724): 24 Pharma bridges are late/W_last nominal hubs (OR=3.00); CurB within-para pairing is 100% ortho echo (z=-0.41); Q20 lift weaker than Latin.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21412,6 +21486,9 @@ def generate_figures() -> list[Path]:
     r719 = json.loads((RESULTS_DIR / "exp719_currierB_within_para_sameline_top_stem_pairs.json").read_text(encoding="utf-8"))
     r720 = json.loads((RESULTS_DIR / "exp720_anatomy_of_24_pharma_lf_pure_content_bridge_stems.json").read_text(encoding="utf-8"))
     r721 = json.loads((RESULTS_DIR / "exp721_720exp_milestone_adversarial_hoax_vs_shared_lexicon_showdown.json").read_text(encoding="utf-8"))
+    r722 = json.loads((RESULTS_DIR / "exp722_24_pharma_bridge_hubs_position_and_affix_grammar.json").read_text(encoding="utf-8"))
+    r723 = json.loads((RESULTS_DIR / "exp723_currierB_sameline_pairs_orthographic_echo_vs_lexical_audit.json").read_text(encoding="utf-8"))
+    r724 = json.loads((RESULTS_DIR / "exp724_24_bridge_hubs_vs_medieval_latin_materia_medica_structure.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21640,6 +21717,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig224_exp713_715_edge_univ_sameline_and_bag_network.svg", build_fig224_exp713_715(r713, r714, r715)),
         (FIGURES_DIR / "fig225_exp716_718_225fig_milestone_para_notop30_and_anchors.svg", build_fig225_exp716_718(r716, r717, r718)),
         (FIGURES_DIR / "fig226_exp719_721_720exp_milestone_pairs_bridge_and_hoax_7gate.svg", build_fig226_exp719_721(r719, r720, r721)),
+        (FIGURES_DIR / "fig227_exp722_724_bridge_slot_echo_collapse_and_latin_mm.svg", build_fig227_exp722_724(r722, r723, r724)),
     ]
     written = []
     for path, content in outputs:

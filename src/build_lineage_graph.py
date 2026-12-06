@@ -338,6 +338,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (716, 719, "derived_from", "Currier B within-paragraph same-line stem pairs replicate blind Odd->Even across 727 pairs (r=+0.273, p=6.9e-14; top pch+p, pch+fch, o+kch)"),
     (718, 720, "derived_from", "Anatomy of the 24 Pharma @Lf pure-content bridge stems: span 5.33 vs 1.33 Herbal-A folios (MW p=7.3e-10; freq-matched p=0.0032), acting as broad shared hubs (ls/ld/an/tc/pc/ock) rather than 1:1 plant species"),
     (712, 721, "synthesizes", "720-Exp Milestone 7-gate adversarial hoax showdown: MS408_Real_CurB 7/7, FlatZipf/TopicBag 5/7, PairSeed/RegimePair hoaxes reach 6/7, proving statistical gates are nearly saturated and cross-section physical anchors are needed"),
+    (720, 722, "derived_from", "24 Pharma @Lf bridge hubs occupy a dedicated late/W_last nominal slot (pos 0.591 vs 0.457 p=5.6e-14, W_last OR=3.00 p=4.4e-18) and repel -edy/-ey (OR=0.14 p=1.5e-27) across Herbal-A and Q20"),
+    (719, 723, "refutes", "Excluding orthographically close pairs (Lev<=2 or shared 2-char prefix) collapses Exp716 Currier-B within-paragraph same-line pairing from z=+4.81 to z=-0.41 (p=0.654 NULL), proving 100% of within-paragraph pairing was orthographic echo"),
+    (720, 724, "synthesizes", "24 Pharma bridge hubs vs authentic Medieval Latin Macer-Apicius materia medica: MS408 matches Herbal-A lift (4.01x vs 4.18x, beating Zipf 1.50x) yet trails Latin recipe lift (2.18x vs 8.53x) and cross-sec r (+0.17 vs +0.41), sitting closer to NegCtrl Macer-Vitruvius (2.09 vs 3.26)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

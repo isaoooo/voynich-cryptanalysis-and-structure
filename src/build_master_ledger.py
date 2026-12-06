@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Anatomy_and_Affix_Grammar_of_24_Pharma_Bridge_Hubs",
-        "title_ja": "疑問1：【堅実1・薬学 `@Lf` の橋渡し語幹24個（`ls/ld/an/tc/pc/ock`等）の章別接辞・行位置・植物部位プロファイル・W3/W4】`Exp720` で24語幹が個別植物名ではなく広域ハブ（平均5.33薬草Aページ）と判明した。これらが薬草A・薬学・レシピでどの接辞と行位置を取るかを解剖する。（W3/W4）",
-        "why_new_ja": "汎用素材語（根・葉・水・油・酒のような語）なら、章をまたいでも名詞的スロットに集中し、特定の植物部位特徴と偏る可能性がある。",
+        "id": "Q1_WithinLine_Orthographic_Stem_Echo_Spatial_Anatomy",
+        "title_ja": "疑問1：【堅実1・`Exp723` で判明した段落内同一行の綴り反響（`Lev<=2`）は「隣接語コピー」か「行内全域の反響」か？・W1/W2】`Exp723` でB方言の段落内同一行ペア（`z=+4.81`）が綴り類似（`Lev<=2`）を除くと完全にゼロ（`z=-0.41, p=0.65`）へ崩壊した。この綴り反響が隣接語（距離1）に集中するのか、同じ行の離れた位置（距離2+）にも広がるのかをA/B両方言で検証する。（W1/W2）",
+        "why_new_ja": "自己引用（直前の語を少し変えて書く）による機械的反響か、行全体の語彙共有かを切り分けられる。",
     },
     {
-        "id": "Q2_CurrierB_SameLine_Top_Pairs_Orthographic_vs_Lexical_Audit",
-        "title_ja": "疑問2：【堅実2・B方言の同一行ペア上位（`pch+p`, `pch+fch`, `o+kch`）は「綴り類似（書記の反響）」か「異語幹の共起」か？・W1/W2】`Exp719` でB方言の同一行ペアが未知ページでも再現（`r=+0.273, p=6.9e-14`）したが、上位に `pch+p` や `pch+fch` など綴りの似た組が並んだ。編集距離 `d<=2` を除外しても共起が残るかを検証する。（W1/W2）",
-        "why_new_ja": "もし綴り類似を除いて消えれば「意味ペア」ではなく「同一行内の書記コピー反響」と確定できる。",
+        "id": "Q2_Length_Matched_Control_of_24_Pharma_Bridge_Wlast_Lock",
+        "title_ja": "疑問2：【堅実2・薬学24橋渡し語幹の行末集中（`W_last OR=3.00`）は「2文字の短語幹だから」という語長交絡か？・W3/W4】`Exp722` で24語幹が行末へ3倍集中したが、上位に `ls/ld/an/tc/pc` のような2文字語幹が多い。語長を厳密に揃えた対照（`len==2` 同士、`len>=3` 同士）でも行末集中と `-edy/-ey` 回避が残るか検証する。（W3/W4）",
+        "why_new_ja": "音韻・語長による見かけの行末偏りか、真に薬学ラベル固有の名詞スロットかを確定できる。",
     },
     {
-        "id": "Q3_Bridge_Hubs_vs_Medieval_MateriaMedica_Core_Nouns",
-        "title_ja": "疑問3：【本丸・24橋渡し語幹の3章出現分布 vs 中世ラテン薬草・レシピの汎用素材語（根・葉・水・油・蜜等）・W3】`Exp721` で統計ゲートだけでは無意味手続き生成（6/7）と意味テキストを完全分離できない限界が見えた。そこで3章をまたぐ物理アンカー（24語幹）の分布構造が、中世ラテン薬草×レシピの「汎用素材名詞（radix/aqua/vinum/oleum等）」と一致するか、単なる無作為Zipf高頻度ハブと区別できるかを直接検証する。（W3）",
-        "why_new_ja": "統計ゲート飽和後の「偽書 vs 実用語彙」を分ける唯一の突破口である外部・物理アンカー構造の直接対決になる。",
+        "id": "Q3_725Exp_Milestone_SelfEcho_Hoax_7of7_vs_CrossSection_Anchor_Test",
+        "title_ja": "疑問3：【本丸・725実験節目 — 段落内ペアが綴り反響だけだった今、「綴り反響つき無意味偽書（`Regime + SelfEcho + StatefulSeam`）」は全7関門を7/7突破できるか？・W1/W3】`Exp723` で意味的同一行ペアが否定されたため、無意味な綴り反響（`Lev<=2`）を1つ足した手続き生成モデルが `Exp721` の全7関門（7/7）を完全突破できるか、そして「物理図版ラベルとの章横断アンカー（`Exp720/722`）」だけが偽書と実物を分ける最終防壁になるかを検証する。（W1/W3）",
+        "why_new_ja": "統計的特徴のすべてを無意味手続き生成が再現できるなら、解読・真偽判定の軸足を100%物理・外部アンカーへ移す確定的根拠になる。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
+        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
     },
 ]
 
@@ -375,6 +375,7 @@ EXPLICIT_STATUS = {
     586: ("null", "Zero-shot projection of Exp583 dual Zodiac solstice anchor (V:e x -edy) onto 17 unseen Astro/Cosmo/f57v folios is null (r=+0.096, p=0.713; Astro vs Cosmo p=0.645), proving lock is Zodiac-specific"),
     633: ("null", "Currier-A multi-paragraph folios (n=81) completely lack Currier-B's Line-0 W1..end within-folio register preview across all 6 axes (composite p=0.292, perm p=0.816), proving Exp630's Line-0 preview is strictly Currier-B-specific"),
     647: ("null", "All 9 individual Rosettes (<fRos>) discs on the 3x3 grid are statistically homogeneous in 4-liquid (p=0.347) and 10-suffix (p=0.359) profiles with zero spatial Mantel gradient (p=0.260) and 8/9 discs projecting to Ls/Lz, proving <fRos> uses one unified celestial register"),
+    723: ("refuted", "Excluding orthographically close pairs (Lev<=2 or shared 2-char prefix) collapses Exp716 Currier-B within-paragraph same-line pairing from z=+4.81 to z=-0.41 (p=0.654 NULL), proving 100% of within-paragraph pairing was orthographic echo"),
 }
 
 

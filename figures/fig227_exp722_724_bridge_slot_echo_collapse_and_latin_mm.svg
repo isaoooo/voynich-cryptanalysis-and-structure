@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 227: 24 Pharma Bridge Hub Slot Grammar (Exp722), Currier-B Distant-Pair Echo Collapse (Exp723) &amp; Bridge Hubs vs Latin Materia Medica (Exp724)">
+  <title>Figure 227: 24 Pharma Bridge Hub Slot Grammar (Exp722), Currier-B Distant-Pair Echo Collapse (Exp723) &amp; Bridge Hubs vs Latin Materia Medica (Exp724)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 227 — 24 Bridge Slot Grammar (Exp722), CurB Ortho-Echo Collapse (Exp723) &amp; Latin Materia Medica (Exp724)</text>
+  <text x="28" y="53" class="note">24 Pharma bridges sit late/W_last (OR=3.00, p=4.4e-18) &amp; repel -edy/-ey (OR=0.14, p=1.5e-27); CurB within-para pairing collapses without Lev&lt;=2 echo (z=-0.41 NULL).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp722: 24 Pharma Bridge Hubs — Late/Nominal Slot</text>
+  <text x="128.0" y="120" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">All W_last %</text>
+  <rect x="136.0" y="111" width="101.6" height="10" rx="2" fill="#059669"/>
+  <text x="242.6" y="120" class="val" style="font-size:6.9px">28.2% vs 11.6% (OR=3.00, p=4.4e-18)</text>
+  <text x="128.0" y="148" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Herbal-A W_last</text>
+  <rect x="136.0" y="139" width="95.5" height="10" rx="2" fill="#2563eb"/>
+  <text x="236.5" y="148" class="val" style="font-size:6.9px">26.5% vs 12.7% (OR=2.48, p=6.8e-5)</text>
+  <text x="128.0" y="176" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Q20 Stars W_last</text>
+  <rect x="136.0" y="167" width="89.3" height="10" rx="2" fill="#2563eb"/>
+  <text x="230.3" y="176" class="val" style="font-size:6.9px">24.8% vs 10.2% (OR=2.89, p=8.4e-6)</text>
+  <text x="128.0" y="204" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">All -edy/-ey %</text>
+  <rect x="136.0" y="195" width="15.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="156.7" y="204" class="val" style="font-size:6.9px">4.4% vs 24.5% (OR=0.14, p=1.5e-27)</text>
+  <text x="40" y="252" class="axis" style="font-size:7.1px;fill:#059669">Late pos 0.591 vs 0.457 (p=5.6e-14); dedicated nominal/object slot across Herbal &amp; Q20.</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp723: CurB Same-Line Pairs — Echo vs Distant Audit</text>
+  <text x="144.0" y="334" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Close O-&gt;E r</text>
+  <rect x="152.0" y="325" width="64.5" height="10" rx="2" fill="#d97706"/>
+  <text x="221.5" y="334" class="val" style="font-size:6.9px">r=+0.230 (n=459, p=6.1e-7)</text>
+  <text x="144.0" y="366" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Distant O-&gt;E r</text>
+  <rect x="152.0" y="357" width="89.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="246.8" y="366" class="val" style="font-size:6.9px">r=+0.321 (n=268, p=7.9e-8; folio topic)</text>
+  <text x="144.0" y="398" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">WithinPara Distant</text>
+  <rect x="152.0" y="389" width="8.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="165.0" y="398" class="val" style="font-size:6.9px">z=-0.41 (exc=-0.0103, p=0.65 NULL!)</text>
+  <text x="40" y="446" class="axis" style="font-size:7.1px;fill:#dc2626">REFUTED: 100% of Exp716 CurB within-para pairing (z=+4.81) was Lev&lt;=2 ortho echo!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp724 (Core): Bridge Hubs vs Latin Materia Medica</text>
+  <text x="610.0" y="132" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 24 Bridges</text>
+  <rect x="618.0" y="122" width="96.2" height="12" rx="2" fill="#2563eb"/>
+  <text x="719.2" y="132" class="val" style="font-size:6.8px">df1=4.01x | df2=2.18x | r=+0.17 | d=0.00</text>
+  <text x="610.0" y="182" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin Herbal-Recipe</text>
+  <rect x="618.0" y="172" width="100.3" height="12" rx="2" fill="#059669"/>
+  <text x="723.3" y="182" class="val" style="font-size:6.8px">df1=4.18x | df2=8.53x | r=+0.41 | d=3.26</text>
+  <text x="610.0" y="232" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">NegCtrl Macer-Vitr</text>
+  <rect x="618.0" y="222" width="92.6" height="12" rx="2" fill="#d97706"/>
+  <text x="715.6" y="232" class="val" style="font-size:6.8px">df1=3.86x | df2=2.98x | r=+0.14 | d=2.09</text>
+  <text x="610.0" y="282" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Null FlatZipf 24</text>
+  <rect x="618.0" y="272" width="36.0" height="12" rx="2" fill="#94a3b8"/>
+  <text x="659.0" y="282" class="val" style="font-size:6.8px">df1=1.50x | df2=1.56x | r=+0.69 | d=3.28</text>
+  <line x1="480" y1="340" x2="882" y2="340" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="362" class="subtitle" style="font-size:9px">Core Physical-Anchor Verdict (Exp724):</text>
+  <text x="482" y="384" class="axis" style="font-size:7.1px;fill:#059669">• MS408 Herbal-A lift (4.01x, p=7.3e-10) matches Latin Herbal (4.18x) &amp; beats Zipf (1.50x).</text>
+  <text x="482" y="404" class="axis" style="font-size:7.1px;fill:#d97706">• YET MS408 Q20 lift (2.18x) &amp; cross-sec r (+0.17) are far weaker than Latin (8.53x, +0.41).</text>
+  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#64748b">• In 4D, MS408 sits closer to NegCtrl Macer-Vitruvius (2.09) than Latin Recipes (3.26).</text>
+  <text x="482" y="446" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 724 experiments.</text>
+  <text x="28" y="498" class="note">v15.107.0 (Exp722-724): 24 Pharma bridges are late/W_last nominal hubs (OR=3.00); CurB within-para pairing is 100% ortho echo (z=-0.41); Q20 lift weaker than Latin.</text>
+</svg>

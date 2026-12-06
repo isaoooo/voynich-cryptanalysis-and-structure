@@ -670,6 +670,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r719 = load("exp719_currierB_within_para_sameline_top_stem_pairs.json")
     r720 = load("exp720_anatomy_of_24_pharma_lf_pure_content_bridge_stems.json")
     r721 = load("exp721_720exp_milestone_adversarial_hoax_vs_shared_lexicon_showdown.json")
+    r722 = load("exp722_24_pharma_bridge_hubs_position_and_affix_grammar.json")
+    r723 = load("exp723_currierB_sameline_pairs_orthographic_echo_vs_lexical_audit.json")
+    r724 = load("exp724_24_bridge_hubs_vs_medieval_latin_materia_medica_structure.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1949,6 +1952,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp720_24pharma_lf_bridge_herbalA_folios_mw", "positive_claim", float(r720["mw_p_herbalA_folios"])),
         ("exp720_24pharma_lf_bridge_total_folios_mw", "positive_claim", float(r720["mw_p_total_folios"])),
         ("exp720_24pharma_lf_freq_matched_herbalA_mw", "positive_claim", float(r720["freq_matched_ge10_ha_folios_p"])),
+        ("exp722_24bridge_late_pos_mw", "positive_claim", float(r722["summary"]["all_pos_mw_p"])),
+        ("exp722_24bridge_wlast_enrich_fisher", "positive_claim", float(r722["summary"]["all_wlast_p"])),
+        ("exp722_24bridge_repel_edy_ey_fisher", "positive_claim", float(r722["summary"]["all_edy_ey_p"])),
+        ("exp723_curB_distant_pairs_oe_spearman", "positive_claim", float(r723["summary"]["distant_oe_p"])),
+        ("exp723_curB_within_para_distant_null", "null_control", float(r723["summary"]["distant_within_para_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
