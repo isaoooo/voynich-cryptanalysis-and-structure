@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_NonTop10_ContentStem_SameLine_Exact_Repetition_Test",
-        "title_ja": "疑問1：【堅実1・`Exp738` の同一行反復は超高頻度語幹 `e`（1,971回）のせいか、上位10語幹を除いた内容語幹でも残るか？・W1/W2】`e/ai/ol/ar/al` 等の上位10語幹を除外しても同一行の完全同一語幹反復（`z=+3.8〜+5.8`）が正のまま残るのか、それともラテン語のようにゼロ／負へ転じるのかを検証する。（W1/W2）",
-        "why_new_ja": "機能語幹 `e` の連続による見かけの反復か、内容語幹自体の同一行反復かを切り分けられる。",
+        "id": "Q1_Conjoint_Bifolio_vs_ReadingAdjacent_2D_Axis_Coherence",
+        "title_ja": "疑問1：【堅実1・`Exp741` で全173ページに確定した2D座標（`V:a r=+0.77`, `-l r=+0.67`）は「同じ1枚の羊皮紙（共役バイフォリオ）」で揃うか、ページ独立の話題か？・W3/W4】同一クワイア・同一書記内で、共役バイフォリオ対と隣接ページ対の2D距離を直接比較し、書記の執筆セッション由来かページ内容由来かを切り分ける。（W3/W4）",
+        "why_new_ja": "もし共役バイフォリオで揃わずにページ独立なら「個別ページの内容座標」、揃うなら「執筆時の設定／セッション状態」と確定できる。",
     },
     {
-        "id": "Q2_FolioLevel_OddEvenLine_Reliability_of_2x2_Axes",
-        "title_ja": "疑問2：【堅実2・`Exp739` の2軸（`V:a/V:e` と `-l/-r`）はページ単位（奇数行 vs 偶数行）でどれほど安定して再現するか？・W3/W4】11ドメインでは `V:a` が `r=+0.77`、`-l` が `r=+0.44`（NS）だった。全200+ページの奇数行→偶数行で2軸の安定性と書記 vs 章の寄与を精密測定する。（W3/W4）",
-        "why_new_ja": "2軸がページ固有の安定した分類座標として本当に機能しているかを確定できる。",
+        "id": "Q2_NoTop20_ContentStem_Repeats_DiagramLabel_vs_ProseOnly",
+        "title_ja": "疑問2：【堅実2・`Exp740` で残った純粋内容語幹（`NoTop20`）の同一行反復（`z=+5.95 / +4.16`）は「図版ラベル語幹」に偏るか、本文専用語幹か？・W1/W2】薬草A・浴場・Q20で同じ行に2回以上出る純粋内容語幹の上位を抽出し、物理図版ラベルとの重なりを検証する。（W1/W2）",
+        "why_new_ja": "内容語幹の同一行反復が「対象物名の再言及」なのか「無差別な書記反復」なのかを切り分けられる。",
     },
     {
-        "id": "Q3_740Exp_Milestone_Directed_Paradigm_Progression_on_SameLine_Repeats",
-        "title_ja": "疑問3：【本丸・740実験節目 — 同じ行に2回出る同一語幹の87%が「別接辞」を伴う理由は、ラテン語的な「有向な格・活用変化」か、無秩序な接辞付け替えか？・W1/W2】同一行内の `(接辞1 -> 接辞2)` の非対称性（向き）を、ラテン語（Apicius/Macer）の同一語幹反復および `Hoax6` と直接比較する。（W1/W2）",
-        "why_new_ja": "同じ語幹を1行の中で別接辞に変えて書く現象に「文法的方向性（例：主格→対格・導入→操作）」があるかを直接判定できる。",
+        "id": "Q3_745Exp_Milestone_HerbalA_Folio_2D_Coordinate_vs_16D_Botanical_Visuals",
+        "title_ja": "疑問3：【本丸・745実験節目 — 単一書記薬草A（76ページ）で高信頼に再現したページ固有の2D座標（`V:a r=+0.63`, `-l r=+0.46`）は、16次元の植物挿絵特徴（根・緑葉・花・対称性・重心等）と連動しているか？・W3/W4】黄道帯で夏至/冬至を分けた `V:a/V:e` 軸と浴場管を分けた `-l/-r` 軸が、薬草Aの植物挿絵の物理特徴とも連動するかをページ順統制のもとで直接検証する。（W3/W4）",
+        "why_new_ja": "もし黄道帯と同じ `V:a/V:e` 軸が薬草の視覚特徴とも連動すれば、章をまたぐ共通の意味分類軸の直接証拠になる。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
+        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
     },
 ]
 
@@ -377,6 +377,7 @@ EXPLICIT_STATUS = {
     647: ("null", "All 9 individual Rosettes (<fRos>) discs on the 3x3 grid are statistically homogeneous in 4-liquid (p=0.347) and 10-suffix (p=0.359) profiles with zero spatial Mantel gradient (p=0.260) and 8/9 discs projecting to Ls/Lz, proving <fRos> uses one unified celestial register"),
     723: ("refuted", "Excluding orthographically close pairs (Lev<=2 or shared 2-char prefix) collapses Exp716 Currier-B within-paragraph same-line pairing from z=+4.81 to z=-0.41 (p=0.654 NULL), proving 100% of within-paragraph pairing was orthographic echo"),
     734: ("null", "Unrestricted reverse-search of W_last diagram-label share across 5 prose sections is 0/5 significant (Balneo OR=1.60 p=0.068, Herbal_A 0.68, Stars 0.67), exposing a frequency-floor (2-4 vs 5+) confound in Exp728/731"),
+    742: ("refuted", "Directed affix progression on same-line exact stem repeats is refuted as Latin-like grammatical case/tense skew (CurA z=+0.24 NULL, CurB blind O->E r=+0.237 p=0.436 NULL, Hoax6 exceeds MS408 at z=+5.96 from 4-state drift)"),
 }
 
 

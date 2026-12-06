@@ -356,6 +356,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (734, 737, "derived_from", "Strict frequency-matched re-audit (identical 5..50 BOTH sides) vindicates diagram-label W_last lock (OR=2.63, p=1.0e-12; strengthens with freq: f5_10 2.07 -> f11_20 3.04 -> f21_50 3.58; MH 5+ OR=2.754)"),
     (735, 738, "derived_from", "Anatomy of MS408 positive same-line exact stem repetition: both Lag-1 & Lag-2+ strongly positive across CurB (z=+5.31/+3.84), CurA (+3.97/+5.82) & H1-H3, with 80-89% carrying DIFFERENT affixes (paradigm variation)"),
     (730, 739, "synthesizes", "Unified 2x2 (V:a/V:e x -l/-r) orthogonal classifier plane across 11 physical/prose domains: 4/4 quadrants populated, orthogonal (r=-0.36, p=0.27), blind O->E strong on Axis 1 V:a (r=+0.770, p=0.0056) & moderate on Axis 2 -l (+0.436 ns)"),
+    (738, 740, "derived_from", "Pure content-stem same-line exact repetition survives removing Top-10 & Top-20 stems in both CurB (z=+5.95/+6.64) and CurA (+4.03/+4.16), opposite to Latin Apicius (+0.24 NULL) and Macer (-5.48)"),
+    (739, 741, "derived_from", "Folio-level Odd-vs-Even line reliability across 173 folios confirms BOTH Axis 1 V:a (r=+0.769, p=4.1e-35) and Axis 2 -l (r=+0.671, p=5.9e-24), holding strictly within Herbal_A, Stars, Herbal_B & Balneo"),
+    (738, 742, "refutes", "740-Exp Milestone directed affix progression audit refutes Latin-like grammatical case/tense skew on same-line stem repeats (CurA z=+0.24 NULL, CurB O->E r=+0.237 p=0.44 NULL, Hoax6 exceeds MS408 at z=+5.96)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

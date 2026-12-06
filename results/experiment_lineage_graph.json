@@ -1,17 +1,17 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 739,
-  "n_edges": 1074,
+  "n_nodes": 742,
+  "n_edges": 1077,
   "status_counts": {
-    "refuted": 41,
-    "supported": 604,
+    "refuted": 42,
+    "supported": 606,
     "null": 76,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 864,
-    "refutes": 16,
+    "derived_from": 866,
+    "refutes": 17,
     "synthesizes": 160,
     "narrows": 34
   },
@@ -24849,7 +24849,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp740",
+          "exp_num": 740,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp742",
+          "exp_num": 742,
+          "relation": "refutes"
+        }
+      ]
     },
     {
       "id": "Exp739",
@@ -24870,6 +24881,82 @@
           "exp_id": "Exp730",
           "exp_num": 730,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp741",
+          "exp_num": 741,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp740",
+      "exp_num": 740,
+      "title": "Exp740_NonTop10_ContentStem_SameLine_Exact_Repetition_Test",
+      "headline": "Exp740 (Solid 1): Does Same-Line Exact Stem Repetition Survive Removing Top-10 / Top-20 Stems? ==============================================================================================",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 233",
+      "script": "src/exp740_nontop10_content_stem_sameline_exact_repetition_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp738",
+          "exp_num": 738,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp741",
+      "exp_num": 741,
+      "title": "Exp741_Folio_Level_OddEven_Line_Reliability_of_2x2_Axes",
+      "headline": "Exp741 (Solid 2): Folio-Level Odd-vs-Even Line Split-Half Reliability of the 2x2 Axes =====================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 233",
+      "script": "src/exp741_folio_level_odd_even_line_reliability_of_2x2_axes.py",
+      "parents": [
+        {
+          "exp_id": "Exp739",
+          "exp_num": 739,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp742",
+      "exp_num": 742,
+      "title": "Exp742_740Exp_Milestone_Directed_Paradigm_Progression_on_SameLine_Repeats",
+      "headline": "Exp742 (Core Bet — 740-Experiment Milestone): Directed Affix-Progression Audit on Same-Line Exact Stem Repeats (MS 408 vs Latin vs Hoax6)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "refuted",
+      "status_reason": "Directed affix progression on same-line exact stem repeats is refuted as Latin-like grammatical case/tense skew (CurA z=+0.24 NULL, CurB blind O->E r=+0.237 p=0.436 NULL, Hoax6 exceeds MS408 at z=+5.96 from 4-state drift)",
+      "figure": "Fig. 233",
+      "script": "src/exp742_740exp_milestone_directed_paradigm_progression_on_sameline_repeats.py",
+      "parents": [
+        {
+          "exp_id": "Exp738",
+          "exp_num": 738,
+          "relation": "refutes"
         }
       ],
       "children": []
@@ -34540,6 +34627,33 @@
       "target_num": 738,
       "relation": "derived_from",
       "note": "Anatomy of MS408 positive same-line exact stem repetition: both Lag-1 & Lag-2+ strongly positive across CurB (z=+5.31/+3.84), CurA (+3.97/+5.82) & H1-H3, with 80-89% carrying DIFFERENT affixes (paradigm variation)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp738",
+      "target": "Exp740",
+      "source_num": 738,
+      "target_num": 740,
+      "relation": "derived_from",
+      "note": "Pure content-stem same-line exact repetition survives removing Top-10 & Top-20 stems in both CurB (z=+5.95/+6.64) and CurA (+4.03/+4.16), opposite to Latin Apicius (+0.24 NULL) and Macer (-5.48)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp738",
+      "target": "Exp742",
+      "source_num": 738,
+      "target_num": 742,
+      "relation": "refutes",
+      "note": "740-Exp Milestone directed affix progression audit refutes Latin-like grammatical case/tense skew on same-line stem repeats (CurA z=+0.24 NULL, CurB O->E r=+0.237 p=0.44 NULL, Hoax6 exceeds MS408 at z=+5.96)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp739",
+      "target": "Exp741",
+      "source_num": 739,
+      "target_num": 741,
+      "relation": "derived_from",
+      "note": "Folio-level Odd-vs-Even line reliability across 173 folios confirms BOTH Axis 1 V:a (r=+0.769, p=4.1e-35) and Axis 2 -l (r=+0.671, p=5.9e-24), holding strictly within Herbal_A, Stars, Herbal_B & Balneo",
       "evidence_source": "curated"
     }
   ]

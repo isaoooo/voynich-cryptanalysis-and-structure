@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 739,
+  "n_experiments_indexed": 742,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_NonTop10_ContentStem_SameLine_Exact_Repetition_Test",
-      "title_ja": "疑問1：【堅実1・`Exp738` の同一行反復は超高頻度語幹 `e`（1,971回）のせいか、上位10語幹を除いた内容語幹でも残るか？・W1/W2】`e/ai/ol/ar/al` 等の上位10語幹を除外しても同一行の完全同一語幹反復（`z=+3.8〜+5.8`）が正のまま残るのか、それともラテン語のようにゼロ／負へ転じるのかを検証する。（W1/W2）",
-      "why_new_ja": "機能語幹 `e` の連続による見かけの反復か、内容語幹自体の同一行反復かを切り分けられる。"
+      "id": "Q1_Conjoint_Bifolio_vs_ReadingAdjacent_2D_Axis_Coherence",
+      "title_ja": "疑問1：【堅実1・`Exp741` で全173ページに確定した2D座標（`V:a r=+0.77`, `-l r=+0.67`）は「同じ1枚の羊皮紙（共役バイフォリオ）」で揃うか、ページ独立の話題か？・W3/W4】同一クワイア・同一書記内で、共役バイフォリオ対と隣接ページ対の2D距離を直接比較し、書記の執筆セッション由来かページ内容由来かを切り分ける。（W3/W4）",
+      "why_new_ja": "もし共役バイフォリオで揃わずにページ独立なら「個別ページの内容座標」、揃うなら「執筆時の設定／セッション状態」と確定できる。"
     },
     {
-      "id": "Q2_FolioLevel_OddEvenLine_Reliability_of_2x2_Axes",
-      "title_ja": "疑問2：【堅実2・`Exp739` の2軸（`V:a/V:e` と `-l/-r`）はページ単位（奇数行 vs 偶数行）でどれほど安定して再現するか？・W3/W4】11ドメインでは `V:a` が `r=+0.77`、`-l` が `r=+0.44`（NS）だった。全200+ページの奇数行→偶数行で2軸の安定性と書記 vs 章の寄与を精密測定する。（W3/W4）",
-      "why_new_ja": "2軸がページ固有の安定した分類座標として本当に機能しているかを確定できる。"
+      "id": "Q2_NoTop20_ContentStem_Repeats_DiagramLabel_vs_ProseOnly",
+      "title_ja": "疑問2：【堅実2・`Exp740` で残った純粋内容語幹（`NoTop20`）の同一行反復（`z=+5.95 / +4.16`）は「図版ラベル語幹」に偏るか、本文専用語幹か？・W1/W2】薬草A・浴場・Q20で同じ行に2回以上出る純粋内容語幹の上位を抽出し、物理図版ラベルとの重なりを検証する。（W1/W2）",
+      "why_new_ja": "内容語幹の同一行反復が「対象物名の再言及」なのか「無差別な書記反復」なのかを切り分けられる。"
     },
     {
-      "id": "Q3_740Exp_Milestone_Directed_Paradigm_Progression_on_SameLine_Repeats",
-      "title_ja": "疑問3：【本丸・740実験節目 — 同じ行に2回出る同一語幹の87%が「別接辞」を伴う理由は、ラテン語的な「有向な格・活用変化」か、無秩序な接辞付け替えか？・W1/W2】同一行内の `(接辞1 -> 接辞2)` の非対称性（向き）を、ラテン語（Apicius/Macer）の同一語幹反復および `Hoax6` と直接比較する。（W1/W2）",
-      "why_new_ja": "同じ語幹を1行の中で別接辞に変えて書く現象に「文法的方向性（例：主格→対格・導入→操作）」があるかを直接判定できる。"
+      "id": "Q3_745Exp_Milestone_HerbalA_Folio_2D_Coordinate_vs_16D_Botanical_Visuals",
+      "title_ja": "疑問3：【本丸・745実験節目 — 単一書記薬草A（76ページ）で高信頼に再現したページ固有の2D座標（`V:a r=+0.63`, `-l r=+0.46`）は、16次元の植物挿絵特徴（根・緑葉・花・対称性・重心等）と連動しているか？・W3/W4】黄道帯で夏至/冬至を分けた `V:a/V:e` 軸と浴場管を分けた `-l/-r` 軸が、薬草Aの植物挿絵の物理特徴とも連動するかをページ順統制のもとで直接検証する。（W3/W4）",
+      "why_new_ja": "もし黄道帯と同じ `V:a/V:e` 軸が薬草の視覚特徴とも連動すれば、章をまたぐ共通の意味分類軸の直接証拠になる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -21163,6 +21163,88 @@
           "test_id": "exp739_axis2_l_domain_oe_null",
           "role": "null_control",
           "raw_p": 0.17966487658001123,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 740,
+      "exp_id": "Exp740",
+      "script": "src/exp740_nontop10_content_stem_sameline_exact_repetition_test.py",
+      "result_json": "results/exp740_nontop10_content_stem_sameline_exact_repetition_test.json",
+      "figure": "Fig. 233",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp740_NonTop10_ContentStem_SameLine_Exact_Repetition_Test",
+      "headline": "Exp740 (Solid 1): Does Same-Line Exact Stem Repetition Survive Removing Top-10 / Top-20 Stems? ==============================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp740_curB_notop20_sameline_rep_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0123,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp740_curA_notop10_sameline_rep_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0123,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 741,
+      "exp_id": "Exp741",
+      "script": "src/exp741_folio_level_odd_even_line_reliability_of_2x2_axes.py",
+      "result_json": "results/exp741_folio_level_odd_even_line_reliability_of_2x2_axes.json",
+      "figure": "Fig. 233",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp741_Folio_Level_OddEven_Line_Reliability_of_2x2_Axes",
+      "headline": "Exp741 (Solid 2): Folio-Level Odd-vs-Even Line Split-Half Reliability of the 2x2 Axes =====================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp741_codex_folio_axis1_va_spearman",
+          "role": "positive_claim",
+          "raw_p": 4.085648595455706e-35,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp741_codex_folio_axis2_l_spearman",
+          "role": "positive_claim",
+          "raw_p": 5.8645759549284496e-24,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 742,
+      "exp_id": "Exp742",
+      "script": "src/exp742_740exp_milestone_directed_paradigm_progression_on_sameline_repeats.py",
+      "result_json": "results/exp742_740exp_milestone_directed_paradigm_progression_on_sameline_repeats.json",
+      "figure": "Fig. 233",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "refuted",
+      "status_reason": "Directed affix progression on same-line exact stem repeats is refuted as Latin-like grammatical case/tense skew (CurA z=+0.24 NULL, CurB blind O->E r=+0.237 p=0.436 NULL, Hoax6 exceeds MS408 at z=+5.96 from 4-state drift)",
+      "title": "Exp742_740Exp_Milestone_Directed_Paradigm_Progression_on_SameLine_Repeats",
+      "headline": "Exp742 (Core Bet — 740-Experiment Milestone): Directed Affix-Progression Audit on Same-Line Exact Stem Repeats (MS 408 vs Latin vs Hoax6)",
+      "fdr_tests": [
+        {
+          "test_id": "exp742_curB_sameline_affix_oe_skew_null",
+          "role": "null_control",
+          "raw_p": 0.4364341210425443,
           "survives_fdr_005": false
         }
       ]

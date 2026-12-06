@@ -1,0 +1,49 @@
+{
+  "experiment": "Exp741_Folio_Level_OddEven_Line_Reliability_of_2x2_Axes",
+  "n_folios_codex": 173,
+  "codex_wide": {
+    "axis1_va_r": 0.7694,
+    "axis1_va_p": 4.085648595455706e-35,
+    "axis2_l_r": 0.6707,
+    "axis2_l_p": 5.8645759549284496e-24
+  },
+  "within_section": {
+    "Herbal_A": {
+      "n_folios": 76,
+      "axis1_va_r": 0.6329,
+      "axis1_va_p": 8.590206953101917e-10,
+      "axis2_l_r": 0.4582,
+      "axis2_l_p": 3.156210457240894e-05
+    },
+    "Balneo": {
+      "n_folios": 19,
+      "axis1_va_r": 0.6421,
+      "axis1_va_p": 0.0030353655986325584,
+      "axis2_l_r": 0.378,
+      "axis2_l_p": 0.11054013717147368
+    },
+    "Stars": {
+      "n_folios": 25,
+      "axis1_va_r": 0.8323,
+      "axis1_va_p": 2.483367511114886e-07,
+      "axis2_l_r": 0.572,
+      "axis2_l_p": 0.002810830103409656
+    },
+    "Herbal_B": {
+      "n_folios": 26,
+      "axis1_va_r": 0.7591,
+      "axis1_va_p": 6.932503126515155e-06,
+      "axis2_l_r": 0.4652,
+      "axis2_l_p": 0.01663157044694197
+    }
+  },
+  "summary": {
+    "codex_axis1_r": 0.7694,
+    "codex_axis1_p": 4.085648595455706e-35,
+    "codex_axis2_r": 0.6707,
+    "codex_axis2_p": 5.8645759549284496e-24,
+    "balneo_axis1_r": 0.6421,
+    "herbalA_axis1_r": 0.6329
+  },
+  "historical_plaintext_words_claimed": 0
+}

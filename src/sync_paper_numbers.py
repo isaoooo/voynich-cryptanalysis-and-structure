@@ -617,6 +617,9 @@ def sync_paper_numbers() -> Path:
     r737 = load("exp737_strict_freq_matched_reaudit_of_diagram_wlast_lock.json")
     r738 = load("exp738_anatomy_of_ms408_same_line_exact_stem_repetition.json")
     r739 = load("exp739_unified_2x2_elemental_humoral_axis_test_across_4_sections.json")
+    r740 = load("exp740_nontop10_content_stem_sameline_exact_repetition_test.json")
+    r741 = load("exp741_folio_level_odd_even_line_reliability_of_2x2_axes.json")
+    r742 = load("exp742_740exp_milestone_directed_paradigm_progression_on_sameline_repeats.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1401,6 +1404,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenThreeSevenMhFive}}{{{r737['summary']['mh_wlast_5p']:.2f}}}",
         f"\\newcommand{{\\ExpSevenThreeEightDiffAf}}{{{r738['summary']['curB_diff_affix_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpSevenThreeNineAxOneR}}{{{r739['summary']['axis1_oe_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSevenFourZeroNoTopZ}}{{{r740['summary']['curB_notop20_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSevenFourOneCodexR}}{{{r741['summary']['codex_axis1_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSevenFourTwoOeR}}{{{r742['summary']['curB_oe_skew_r']:+.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -688,6 +688,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r737 = load("exp737_strict_freq_matched_reaudit_of_diagram_wlast_lock.json")
     r738 = load("exp738_anatomy_of_ms408_same_line_exact_stem_repetition.json")
     r739 = load("exp739_unified_2x2_elemental_humoral_axis_test_across_4_sections.json")
+    r740 = load("exp740_nontop10_content_stem_sameline_exact_repetition_test.json")
+    r741 = load("exp741_folio_level_odd_even_line_reliability_of_2x2_axes.json")
+    r742 = load("exp742_740exp_milestone_directed_paradigm_progression_on_sameline_repeats.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1996,6 +1999,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp738_curA_lag2plus_exact_rep_perm", "positive_claim", float(r738["summary"]["curA_lag2plus_p"])),
         ("exp739_axis1_va_domain_oe_spearman", "positive_claim", float(r739["summary"]["axis1_oe_p"])),
         ("exp739_axis2_l_domain_oe_null", "null_control", float(r739["summary"]["axis2_oe_p"])),
+        ("exp740_curB_notop20_sameline_rep_perm", "positive_claim", float(r740["summary"]["curB_notop20_p"])),
+        ("exp740_curA_notop10_sameline_rep_perm", "positive_claim", float(r740["summary"]["curA_notop10_p"])),
+        ("exp741_codex_folio_axis1_va_spearman", "positive_claim", float(r741["summary"]["codex_axis1_p"])),
+        ("exp741_codex_folio_axis2_l_spearman", "positive_claim", float(r741["summary"]["codex_axis2_p"])),
+        ("exp742_curB_sameline_affix_oe_skew_null", "null_control", float(r742["summary"]["curB_oe_skew_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

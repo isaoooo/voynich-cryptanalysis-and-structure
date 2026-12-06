@@ -21131,6 +21131,79 @@ def build_fig232_exp737_739(r737: dict, r738: dict, r739: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig233_exp740_742(r740: dict, r741: dict, r742: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 233 (740-Experiment Milestone): Pure Content-Stem Same-Line Repeat (Exp740), Folio-Level 2x2 Reliability (Exp741) & Directed Affix Progression Null (Exp742)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 233 (740-Exp Milestone) — NoTop20 Repeat (Exp740), Folio 2x2 Reliability (Exp741) &amp; Affix Asymmetry (Exp742)</text>')
+    lines.append('  <text x="28" y="53" class="note">Pure content stems (NoTop20) still repeat on same line (z=+5.95/+4.16 vs Latin -5.48); 173 folios replicate 2x2 axes (p=4e-35/6e-24); same-stem affix skew is NULL O-&gt;E!</text>')
+
+    # Panel A (Top-Left): Exp740 Non-Top-10 / Non-Top-20 Content-Stem Same-Line Repeat
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp740: Pure Content-Stem Same-Line Repeat (No Top-10/20)</text>')
+    r0 = r740["results"]
+    ax0 = 148.0
+    a_rows = [
+        ("CurB NoTop10", r0["CurB_NoTop10"]["all_sameline"]["z"], f"z={r0['CurB_NoTop10']['all_sameline']['z']:+.2f} (+0.77pp, L1 +4.2 / L2+ +4.9)", "#2563eb"),
+        ("CurB NoTop20", r0["CurB_NoTop20"]["all_sameline"]["z"], f"z={r0['CurB_NoTop20']['all_sameline']['z']:+.2f} (+0.79pp, p=0.012)", "#2563eb"),
+        ("CurA NoTop10", r0["CurA_NoTop10"]["all_sameline"]["z"], f"z={r0['CurA_NoTop10']['all_sameline']['z']:+.2f} (+0.78pp, p=0.012)", "#059669"),
+        ("Latin Apicius", max(r0["Latin_Apicius_NoTop10"]["all_sameline"]["z"], 0.0), f"z={r0['Latin_Apicius_NoTop10']['all_sameline']['z']:+.2f} (p=0.42 NULL)", "#94a3b8"),
+        ("Latin Macer", 0.0, f"z={r0['Latin_Macer_NoTop10']['all_sameline']['z']:+.2f} (anti-repetition!)", "#dc2626"),
+    ]
+    for idx, (lbl, zv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 25
+        bw = min(max(zv * 16.0, 8.0), 115.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:7.1px;fill:#2563eb">Survives removing Top-20 stems in A &amp; B (NOT just function stem e)!</text>')
+
+    # Panel B (Bottom-Left): Exp741 Folio-Level Odd-vs-Even Line Reliability of 2x2 Axes
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp741: Folio-Level Odd-vs-Even Line Reliability (173 Folios)</text>')
+    ws = r741["within_section"]
+    bx0 = 136.0
+    b_rows = [
+        ("Codex V:a (173)", r741["codex_wide"]["axis1_va_r"], f"r={r741['codex_wide']['axis1_va_r']:+.3f} (p=4.1e-35) | -l r={r741['codex_wide']['axis2_l_r']:+.3f} (p=5.9e-24)", "#059669"),
+        ("Stars Q20 (25)", ws["Stars"]["axis1_va_r"], f"V:a r={ws['Stars']['axis1_va_r']:+.3f} (p=2.5e-7) | -l r={ws['Stars']['axis2_l_r']:+.3f} (p=2.8e-3)", "#2563eb"),
+        ("Herbal-B (26)", ws["Herbal_B"]["axis1_va_r"], f"V:a r={ws['Herbal_B']['axis1_va_r']:+.3f} (p=6.9e-6) | -l r={ws['Herbal_B']['axis2_l_r']:+.3f} (p=1.7e-2)", "#2563eb"),
+        ("Herbal-A (76)", ws["Herbal_A"]["axis1_va_r"], f"V:a r={ws['Herbal_A']['axis1_va_r']:+.3f} (p=8.6e-10) | -l r={ws['Herbal_A']['axis2_l_r']:+.3f} (p=3.2e-5)", "#2563eb"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max(rv * 125.0, 8.0), 115.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:7.1px;fill:#059669">Every folio carries its own stable 2D (V:a, -l) coordinate within sections!</text>')
+
+    # Panel C (Right): Exp742 740-Exp Milestone Directed Affix Progression on Same-Line Repeats
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp742 (740-Exp): Directed Affix Skew on Same-Line Repeats</text>')
+    cx0 = 612.0
+    for idx, sr in enumerate(r742["systems"]):
+        yc = 124 + idx * 40
+        zv = max(sr["asym_z"], 0.0)
+        bw = min(max(zv * 18.0, 8.0), 115.0)
+        col = "#d97706" if "Hoax6" in sr["name"] else ("#2563eb" if "Currier_B" in sr["name"] else "#94a3b8")
+        snm = sr["name"].replace("MS408_Currier_", "MS408 Cur").replace("Hoax6_DiagramAware", "Hoax6 Aware")
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(snm)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.7px">n={sr["n_diff_affix_repeat_pairs"]:4d} | z={sr["asym_z"]:+.2f} | O-&gt;E r={sr["oe_skew_r"]:+.2f} (p={sr["oe_skew_p"]:.2f})</text>')
+
+    lines.append('  <line x1="480" y1="332" x2="882" y2="332" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="356" class="subtitle" style="font-size:9px">740-Experiment Milestone Paradigm Verdict:</text>')
+    lines.append('  <text x="482" y="380" class="axis" style="font-size:7.1px;fill:#dc2626">• REFUTED: Same-line different-affix repeats are NOT directed Latin-like</text>')
+    lines.append('  <text x="482" y="396" class="axis" style="font-size:7.1px;fill:#dc2626">  case/tense progressions (CurA z=+0.24 NULL; CurB O-&gt;E r=+0.24 p=0.44 NULL).</text>')
+    lines.append('  <text x="482" y="420" class="axis" style="font-size:7.1px;fill:#d97706">• Latin rarely repeats stems on 1 line (n=1-3 vs MS408 2,942), while Hoax6</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#d97706">  produces even stronger affix skew (z=+5.96) purely from 4-state drift.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.113.0 (740-Exp Milestone, Exp740-742): NoTop20 content stems repeat on 1 line; 173 folios hold 2x2 axes (p=4e-35); same-stem affix skew is NULL O-&gt;E.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21859,6 +21932,9 @@ def generate_figures() -> list[Path]:
     r737 = json.loads((RESULTS_DIR / "exp737_strict_freq_matched_reaudit_of_diagram_wlast_lock.json").read_text(encoding="utf-8"))
     r738 = json.loads((RESULTS_DIR / "exp738_anatomy_of_ms408_same_line_exact_stem_repetition.json").read_text(encoding="utf-8"))
     r739 = json.loads((RESULTS_DIR / "exp739_unified_2x2_elemental_humoral_axis_test_across_4_sections.json").read_text(encoding="utf-8"))
+    r740 = json.loads((RESULTS_DIR / "exp740_nontop10_content_stem_sameline_exact_repetition_test.json").read_text(encoding="utf-8"))
+    r741 = json.loads((RESULTS_DIR / "exp741_folio_level_odd_even_line_reliability_of_2x2_axes.json").read_text(encoding="utf-8"))
+    r742 = json.loads((RESULTS_DIR / "exp742_740exp_milestone_directed_paradigm_progression_on_sameline_repeats.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22093,6 +22169,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig230_exp731_733_230fig_milestone_sufctrl_decay_and_zeroshot.svg", build_fig230_exp731_733(r731, r732, r733)),
         (FIGURES_DIR / "fig231_exp734_736_wlast_catch_decay_ext_and_10gate.svg", build_fig231_exp734_736(r734, r735, r736)),
         (FIGURES_DIR / "fig232_exp737_739_freqmatch_wlast_repeat_and_2x2plane.svg", build_fig232_exp737_739(r737, r738, r739)),
+        (FIGURES_DIR / "fig233_exp740_742_740exp_milestone_notop20_folio2x2_and_skew.svg", build_fig233_exp740_742(r740, r741, r742)),
     ]
     written = []
     for path, content in outputs:

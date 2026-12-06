@@ -1,5 +1,5 @@
 {
-  "version": "15.112.0",
+  "version": "15.113.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -927,6 +927,9 @@
     "exp736_hoax6_of_10": 8,
     "exp737_mh_wlast_5p": 2.754,
     "exp738_curB_diff_affix_pct": 86.9,
-    "exp739_axis1_oe_r": 0.7699
+    "exp739_axis1_oe_r": 0.7699,
+    "exp740_curB_notop20_z": 5.95,
+    "exp741_codex_axis1_r": 0.7694,
+    "exp742_curB_oe_skew_r": 0.237
   }
 }
