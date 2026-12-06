@@ -190,6 +190,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (573, 576, "synthesizes", "Complete 6-suffix same-stem minimal-pair grammar table (9/10 transitive, Odd->Even Pos r=+0.830, qo r=+0.818)"),
     (563, 576, "synthesizes", "Integrates -edy/-ey minimal pairs into unified 6-suffix table"),
     (574, 577, "derived_from", "Single-Scribe-4 Zodiac 12-month -edy progression (Labels r=+0.871, p=2.2e-4; f72 foldout p=0.047; qo-/-in flat)"),
+    (575, 578, "derived_from", "Both Q20 Verso (-0.460) & Balneo Verso (-0.439) show sawtooth drift + facing-opening reset (p=0.036)"),
+    (576, 579, "derived_from", "-in is an isolated closed-class function-word family (cos 0.002 vs 0.662, 91.7% in 5 stems, next qo- 2.3%)"),
+    (577, 580, "synthesizes", "580-Exp Milestone: -y mirrors -edy drop (r=-0.817); Sharp Solstice Step wins Pooled LOO (R^2=+0.571, delta AICc=-4.4)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

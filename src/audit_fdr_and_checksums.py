@@ -526,6 +526,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r575 = load("exp575_page_top_to_bottom_edy_to_ey_drift_section_scribe_and_recto_verso.json")
     r576 = load("exp576_complete_6suffix_same_stem_minimal_pair_grammar_table.json")
     r577 = load("exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit.json")
+    r578 = load("exp578_verso_vs_recto_sawtooth_edy_ey_drift_opening_and_layout_audit.json")
+    r579 = load("exp579_in_suffix_isolated_stem_family_and_syntactic_role_anatomy.json")
+    r580 = load("exp580_580exp_milestone_zodiac_12month_full_scan_linear_vs_solstice_step.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1495,6 +1498,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp577_zodiac_12month_pooled_edy_spearman", "positive_claim", float(r577["monotonic_12month_progression"]["pooled_edy_p"])),
         ("exp577_zodiac_within_f72_foldout_edy_fisher", "positive_claim", float(r577["physical_confound_controls"]["within_f72_foldout_p"])),
         ("exp577_zodiac_12month_qo_dialect_null_check", "null_result", float(r577["dialect_independence_controls_12month"]["pooled_qo_p"])),
+        ("exp578_q20_verso_top_to_bottom_edy_ey_spearman", "positive_claim", float(r578["section_x_side_2x2"]["Q20_Verso"]["p"])),
+        ("exp578_balneo_verso_top_to_bottom_edy_ey_spearman", "positive_claim", float(r578["section_x_side_2x2"]["Balneo_Verso"]["p"])),
+        ("exp578_facing_opening_verso_bot_to_recto_top_wilcoxon", "positive_claim", float(r578["facing_opening_verso_bot_to_next_recto_top"]["wilcoxon_p"])),
+        ("exp579_in_suffix_stem_cosine_isolation_mwu", "positive_claim", float(r579["stem_cosine_isolation_test"]["mwu_p_in_less"])),
+        ("exp580_zodiac_12month_label_y_drop_spearman", "positive_claim", float(r580["part_a_6suffix_12month_scan"]["y"]["label_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

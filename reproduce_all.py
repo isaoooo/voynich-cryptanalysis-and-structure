@@ -593,6 +593,9 @@ from exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor import r
 from exp575_page_top_to_bottom_edy_to_ey_drift_section_scribe_and_recto_verso import run_exp575
 from exp576_complete_6suffix_same_stem_minimal_pair_grammar_table import run_exp576
 from exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit import run_exp577
+from exp578_verso_vs_recto_sawtooth_edy_ey_drift_opening_and_layout_audit import run_exp578
+from exp579_in_suffix_isolated_stem_family_and_syntactic_role_anatomy import run_exp579
+from exp580_580exp_milestone_zodiac_12month_full_scan_linear_vs_solstice_step import run_exp580
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -602,7 +605,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.58.0 — 577 Experiments, 178 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.59.0 — 580 Experiments, 179 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1197,6 +1200,9 @@ def main():
     r575 = run_exp575()
     r576 = run_exp576()
     r577 = run_exp577()
+    r578 = run_exp578()
+    r579 = run_exp579()
+    r580 = run_exp580()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1979,6 +1985,9 @@ def main():
             "exp575_q20_top_to_bottom_r": r575["by_section"]["Q20"]["r"],
             "exp576_6suffix_pos_odd_even_r": r576["blind_odd_even_replication"]["pos_spearman_r"],
             "exp577_zodiac_12month_label_edy_r": r577["monotonic_12month_progression"]["label_edy_spearman_r"],
+            "exp578_q20_verso_r": r578["section_x_side_2x2"]["Q20_Verso"]["r"],
+            "exp579_in_stem_cos": r579["stem_cosine_isolation_test"]["in_mean_cos_to_other5"],
+            "exp580_solstice_step_pooled_loo_r2": r580["part_b_model_showdown_pooled_edy"]["M2_Binary_Solstice_Step"]["loo_r2"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

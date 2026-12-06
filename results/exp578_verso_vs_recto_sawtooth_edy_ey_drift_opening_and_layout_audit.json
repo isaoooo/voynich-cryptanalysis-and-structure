@@ -1,0 +1,58 @@
+{
+  "experiment": "Exp578: Why Verso Pages Drive the Top-to-Bottom -edy -> -ey Sawtooth Drift",
+  "section_x_side_2x2": {
+    "Q20_Recto": {
+      "n": 122,
+      "r": -0.1896,
+      "p": 0.03646
+    },
+    "Q20_Verso": {
+      "n": 102,
+      "r": -0.4599,
+      "p": 1.155e-06
+    },
+    "Balneo_Recto": {
+      "n": 37,
+      "r": -0.0025,
+      "p": 0.9882
+    },
+    "Balneo_Verso": {
+      "n": 44,
+      "r": -0.4391,
+      "p": 0.002866
+    }
+  },
+  "facing_opening_verso_bot_to_next_recto_top": {
+    "n_openings": 21,
+    "mean_verso_bot": 0.436,
+    "mean_next_recto_top": 0.6328,
+    "mean_jump": 0.1969,
+    "n_upward": 14,
+    "wilcoxon_p": 0.03623
+  },
+  "recto_vs_verso_endpoint_levels": {
+    "recto_top_mean": 0.528,
+    "recto_bot_mean": 0.4907,
+    "verso_top_mean": 0.6269,
+    "verso_bot_mean": 0.44,
+    "verso_top_vs_recto_top_mwu_p": 0.2483,
+    "verso_bot_vs_recto_bot_mwu_p": 0.4045,
+    "mean_n_paras_recto_vs_verso": [
+      5.26,
+      5.18
+    ],
+    "n_paras_mwu_p": 1.0
+  },
+  "line0_header_top_to_bottom_drift": {
+    "Recto": {
+      "n": 162,
+      "r": -0.0138,
+      "p": 0.8617
+    },
+    "Verso": {
+      "n": 137,
+      "r": -0.1654,
+      "p": 0.05338
+    }
+  }
+}

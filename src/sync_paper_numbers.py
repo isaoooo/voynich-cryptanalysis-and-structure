@@ -455,6 +455,9 @@ def sync_paper_numbers() -> Path:
     r575 = load("exp575_page_top_to_bottom_edy_to_ey_drift_section_scribe_and_recto_verso.json")
     r576 = load("exp576_complete_6suffix_same_stem_minimal_pair_grammar_table.json")
     r577 = load("exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit.json")
+    r578 = load("exp578_verso_vs_recto_sawtooth_edy_ey_drift_opening_and_layout_audit.json")
+    r579 = load("exp579_in_suffix_isolated_stem_family_and_syntactic_role_anatomy.json")
+    r580 = load("exp580_580exp_milestone_zodiac_12month_full_scan_linear_vs_solstice_step.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1077,6 +1080,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveSevenFiveQTwoR}}{{{r575['by_section']['Q20']['r']:+.4f}}}",
         f"\\newcommand{{\\ExpFiveSevenSixPosOeR}}{{{r576['blind_odd_even_replication']['pos_spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpFiveSevenSevenZodR}}{{{r577['monotonic_12month_progression']['label_edy_spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpFiveSevenEightQTwoVersoR}}{{{r578['section_x_side_2x2']['Q20_Verso']['r']:+.4f}}}",
+        f"\\newcommand{{\\ExpFiveSevenNineInCos}}{{{r579['stem_cosine_isolation_test']['in_mean_cos_to_other5']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveEightZeroStepRTwo}}{{{r580['part_b_model_showdown_pooled_edy']['M2_Binary_Solstice_Step']['loo_r2']:+.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

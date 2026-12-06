@@ -2609,3 +2609,22 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - Crucially, non-`-edy` Currier-B dialect markers stay **100% FLAT** across the 12 months (**`qo- r = +0.196, p = 0.542`**, **`-in r = -0.294, p = 0.354`**), ruling out a generic Currier-A→B drift (`0` historical plaintext words claimed).
 
 ![Figure 178 — Sawtooth Page Drift, Complete 6-Suffix Same-Stem Table & Single-Scribe-4 Zodiac 12-Month Solar -edy Progression](../figures/fig178_exp575_577_sawtooth_drift_6suffix_table_and_zodiac_12month_edy.svg)
+
+
+---
+
+## 176. 580-Experiment Milestone: Verso Sawtooth Anatomy, Isolated `-in` Closed Class & Zodiac 12-Month Solstice-Step Showdown (`exp578`–`exp580`, `Fig. 179`, `v15.59.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp327`, `Exp485`, `Exp575`, `Exp576`, `Exp577`):
+
+1. **Why Verso Pages Drive the Top→Bottom `-edy → -ey` Sawtooth Drift (`exp578`)**:
+   - In a `Section x Side 2x2` breakdown, **BOTH Q20 Verso (`Scribe 3: r = -0.4599, p = 1.16e-6`) and Balneo Verso (`Scribe 2: r = -0.4391, p = 0.00287`)** exhibit nearly identical `r ~ -0.45` Top→Bottom `-edy → -ey` gradients (vs `Q20 Recto -0.190, p = 0.036`; `Balneo Recto -0.003, p = 0.988` NULL).
+   - Across **facing 2-page openings (`fNv` bottom → facing `f(N+1)r` top)**, `-edy` ALSO resets sharply upward (**`0.436 -> 0.633, jump +0.197, Wilcoxon p = 0.036`**), confirming a per-page sawtooth concentrated on Verso across two independent scribes.
+2. **Anatomy of the Isolated `-in` Closed-Class Stem Family vs the 5-Suffix Productive Paradigm (`exp579`)**:
+   - Quantifying the `6 x 6` stem-vocabulary cosine matrix proves **`-in` is 99.8% stem-disjoint (`mean_cos = 0.0021`)** from the 5 productive suffixes (`-ol/-or/-ey/-edy/-y`, **`mean_cos = 0.6617`, `MW p = 0.00134`** — `315x` higher!).
+   - `-in` attaches to only `22` unique stems across `737` tokens, with **Top-5 stems (`ai-, da-, sa-, ka-, oi-` → `aiin, daiin, saiin, kaiin, oiin`) accounting for `91.7%`** of all occurrences, and strongly repels following `qo-` (**`2.3%` vs `-edy 39.1%`** — a `17x` drop!). MS 408's 6 major suffixes thus divide cleanly into **5 open-class inflectional suffixes (`V = 248–826`) + 1 closed-class function-word family (`-in`)**.
+3. **580-Experiment Milestone (`exp580` — Zodiac 12-Month Full Scan & Linear vs Solstice-Step vs Solar-Cycle Showdown)**:
+   - Scanning all 6 suffixes across the 12 Zodiac months proves **`-y` is the exact mirror-image drop (`Label r = -0.817, p = 0.00118`, `81.4% -> 58.6%`)** opposite `-edy`'s climb (`+0.871, p = 2.23e-4`), while the other 4 suffixes are null on labels (`p > 0.28`; top shifting stems `ta -0.624`, `sh -0.585`).
+   - In a strict **Leave-One-Month-Out (LOO)** model-selection showdown on Pooled Zodiac `-edy%`, **`#1 M2 Binary Solstice Step (Pre m<=6 vs Post m>=7)` wins decisively (`LOO R^2 = +0.5709, RMSE = 3.688, AICc = 35.95`)**, beating both `M3 Circular Sinusoid` (`+0.5055, AICc = 39.84`) and `M1 Monotonic Linear` (`+0.3722, AICc = 40.31`, `delta AICc = -4.36`), directly aligning with `Exp327/485`'s physical Summer Solstice boundary (`0` historical plaintext words claimed).
+
+![Figure 179 — 580-Exp Milestone: Verso Sawtooth Anatomy, Isolated -in Closed Class & Zodiac Solstice-Step Showdown](../figures/fig179_exp578_580_580exp_milestone_verso_sawtooth_in_class_and_zodiac_step.svg)

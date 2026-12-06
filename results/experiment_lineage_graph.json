@@ -1,18 +1,18 @@
 {
-  "version": "15.58.0",
+  "version": "15.59.0",
   "is_dag_verified": true,
-  "n_nodes": 577,
-  "n_edges": 832,
+  "n_nodes": 580,
+  "n_edges": 835,
   "status_counts": {
     "refuted": 40,
-    "supported": 450,
+    "supported": 453,
     "null": 69,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 694,
+    "derived_from": 696,
     "refutes": 15,
-    "synthesizes": 100,
+    "synthesizes": 101,
     "narrows": 23
   },
   "theme_labels_ja": {
@@ -19303,7 +19303,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp578",
+          "exp_num": 578,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp576",
@@ -19331,7 +19337,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp579",
+          "exp_num": 579,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp577",
@@ -19352,6 +19364,81 @@
           "exp_id": "Exp574",
           "exp_num": 574,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp580",
+          "exp_num": 580,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp578",
+      "exp_num": 578,
+      "title": "Exp578: Why Verso Pages Drive the Top-to-Bottom -edy -> -ey Sawtooth Drift",
+      "headline": "Exp578: Why Is the Top-to-Bottom `-edy -> -ey` Sawtooth Drift 7x Stronger on Verso Pages? (Facing-Opening Continuity, Section x Recto/Verso, Paragraph Count & Line-0 Audit).",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/3)",
+      "figure": "Fig. 179",
+      "script": "src/exp578_verso_vs_recto_sawtooth_edy_ey_drift_opening_and_layout_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp575",
+          "exp_num": 575,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp579",
+      "exp_num": 579,
+      "title": "Exp579: Anatomy of the Isolated -in Suffix Stem Family vs the 5-Suffix Productive Paradigm",
+      "headline": "Exp579: Anatomy of the Isolated `-in` Suffix Stem Family vs the 5-Suffix Productive Paradigm (-ol/-or/-ey/-edy/-y). Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 179",
+      "script": "src/exp579_in_suffix_isolated_stem_family_and_syntactic_role_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp576",
+          "exp_num": 576,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp580",
+      "exp_num": 580,
+      "title": "Exp580 (580-Exp Milestone): Zodiac 12-Month Full Suffix/Stem Scan & Linear vs Solstice-Step vs Solar-Cycle Showdown",
+      "headline": "Exp580 (580-Experiment Milestone / 勝負手 — Zodiac 12-Month Full Suffix & Root Scan + Linear vs Solstice-Step vs Solar-Cycle Showdown) Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 179",
+      "script": "src/exp580_580exp_milestone_zodiac_12month_full_scan_linear_vs_solstice_step.py",
+      "parents": [
+        {
+          "exp_id": "Exp577",
+          "exp_num": 577,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -26844,6 +26931,33 @@
       "target_num": 577,
       "relation": "derived_from",
       "note": "Single-Scribe-4 Zodiac 12-month -edy progression (Labels r=+0.871, p=2.2e-4; f72 foldout p=0.047; qo-/-in flat)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp575",
+      "target": "Exp578",
+      "source_num": 575,
+      "target_num": 578,
+      "relation": "derived_from",
+      "note": "Both Q20 Verso (-0.460) & Balneo Verso (-0.439) show sawtooth drift + facing-opening reset (p=0.036)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp576",
+      "target": "Exp579",
+      "source_num": 576,
+      "target_num": 579,
+      "relation": "derived_from",
+      "note": "-in is an isolated closed-class function-word family (cos 0.002 vs 0.662, 91.7% in 5 stems, next qo- 2.3%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp577",
+      "target": "Exp580",
+      "source_num": 577,
+      "target_num": 580,
+      "relation": "synthesizes",
+      "note": "580-Exp Milestone: -y mirrors -edy drop (r=-0.817); Sharp Solstice Step wins Pooled LOO (R^2=+0.571, delta AICc=-4.4)",
       "evidence_source": "curated"
     }
   ]

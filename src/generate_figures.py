@@ -16732,6 +16732,89 @@ def build_fig178_exp575_577(r575: dict, r576: dict, r577: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig179_exp578_580(r578: dict, r579: dict, r580: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 179: 580-Experiment Milestone — Verso Sawtooth Anatomy (Exp578), Isolated -in Closed Class (Exp579) & Zodiac 12-Month Solstice-Step Showdown (Exp580)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 179 — 580-Exp Milestone: Verso Sawtooth (Exp578), Isolated -in Class (Exp579) &amp; Zodiac Solstice-Step Showdown (Exp580)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Both Q20 (-0.460) &amp; Balneo (-0.439) show Verso sawtooth + opening reset; -in is a closed class (cos 0.002 vs 0.662, 91.7% top-5); Solstice Step wins Pooled Zodiac LOO (R^2=+0.571)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp578 Section x Side 2x2 Verso Sawtooth
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Section x Side 2x2: Verso Sawtooth (Exp578)</text>')
+    s2 = r578["section_x_side_2x2"]
+    a_rows = [
+        ("Q20 Verso (S3)", abs(s2["Q20_Verso"]["r"]), f'r = {s2["Q20_Verso"]["r"]:+.3f} (p={s2["Q20_Verso"]["p"]})', "#dc2626"),
+        ("Balneo Verso (S2)", abs(s2["Balneo_Verso"]["r"]), f'r = {s2["Balneo_Verso"]["r"]:+.3f} (p={s2["Balneo_Verso"]["p"]})', "#d97706"),
+        ("Q20 Recto (S3)", abs(s2["Q20_Recto"]["r"]), f'r = {s2["Q20_Recto"]["r"]:+.3f} (p={s2["Q20_Recto"]["p"]})', "#2563eb"),
+        ("Balneo Recto (S2)", abs(s2["Balneo_Recto"]["r"]), f'r = {s2["Balneo_Recto"]["r"]:+.3f} (p={s2["Balneo_Recto"]["p"]} NULL)', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 29
+        bw = min(max((rv / 0.50) * 125.0, 5.0), 125.0)
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="154" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">{txt}</text>')
+    fo = r578["facing_opening_verso_bot_to_next_recto_top"]
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">Facing Opening Verso-Bot-&gt;Recto-Top resets UP: {fo["mean_verso_bot"]:.3f}-&gt;{fo["mean_next_recto_top"]:.3f} (p={fo["wilcoxon_p"]})!</text>')
+
+    # Panel B (Bottom-Left): Exp579 Isolated -in Closed Class vs 5 Productive Suffixes
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. -in Closed Class vs 5 Productive Suffixes (Exp579)</text>')
+    sc = r579["stem_concentration_and_top5"]
+    sy = r579["syntactic_profiles_6suffix"]
+    for idx, s in enumerate(["ol", "or", "edy", "ey", "y", "in"]):
+        yc = 322 + idx * 21
+        mc = sc[s]["mean_cos_to_other5"]
+        bw = min(max((mc / 0.65) * 105.0, 3.0), 105.0)
+        col = "#dc2626" if s == "in" else "#2563eb"
+        lines.append(f'  <text x="72" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-{s}</text>')
+        lines.append(f'  <rect x="78" y="{yc - 4}" width="{bw:.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{78 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.9px;fill:{col}">cos={mc:.3f} | V={sc[s]["n_unique_stems"]} | top5={sc[s]["top5_share_pct"]:.0f}% | nqo={sy[s]["next_qo_pct"]:.1f}%</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:6.2px;fill:#dc2626">-in: cos=0.002 vs 0.662 (p=0.0013), 91.7% in 5 stems (ai/da/sa/ka/oi), next qo- 2.3%!</text>')
+
+    # Panel C (Right): Exp580 580-Exp Milestone — Zodiac 12-Month Model Showdown & -y Mirror Drop
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 580-Exp Milestone: Zodiac Model Showdown (Exp580 勝負手)</text>')
+    lines.append('  <text x="482" y="114" class="val" style="font-size:6.8px;fill:#2563eb">Leave-One-Month-Out (LOO) R^2 on Pooled Zodiac -edy%:</text>')
+    sp = r580["part_b_model_showdown_pooled_edy"]
+    c_rows = [
+        ("M2: Binary Solstice Step", sp["M2_Binary_Solstice_Step"], "#059669"),
+        ("M3: Circular Solar Sinusoid", sp["M3_Circular_Solar_Sinusoid"], "#2563eb"),
+        ("M1: Monotonic Linear 1..12", sp["M1_Monotonic_Linear_1to12"], "#d97706"),
+        ("M0: Constant Null", sp["M0_Constant_Null"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(c_rows):
+        yc = 136 + idx * 32
+        r2v = max(d["loo_r2"], 0.0)
+        bw = min(max((r2v / 0.65) * 140.0, 4.0), 140.0)
+        lines.append(f'  <text x="614" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="620" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{620 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">LOO R^2={d["loo_r2"]:+.3f} (AICc={d["aicc"]:.1f})</text>')
+
+    lines.append('  <line x1="482" y1="274" x2="880" y2="274" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="298" class="val" style="font-size:6.8px;fill:#dc2626">Part A: Exact Mirror-Image Trade-Off on Zodiac Labels (@Lz):</text>')
+    ss = r580["part_a_6suffix_12month_scan"]
+    lines.append(f'  <text x="482" y="322" class="val" style="font-size:6.5px;fill:#059669">• -edy CLIMBS: Label r = {ss["edy"]["label_r"]:+.3f} (p = {ss["edy"]["label_p"]}) | Pooled +0.768</text>')
+    lines.append(f'  <text x="482" y="342" class="val" style="font-size:6.5px;fill:#dc2626">• -y   DROPS : Label r = {ss["y"]["label_r"]:+.3f} (p = {ss["y"]["label_p"]}) | {ss["y"]["pre_mean_lab_pct"]}% -&gt; {ss["y"]["post_mean_lab_pct"]}%</text>')
+    lines.append('  <text x="482" y="362" class="axis" style="font-size:6.4px;fill:#1e293b">• Other 4 suffixes (-ey, -in, -or, -ol): all NULL on labels (p&gt;0.28)</text>')
+    lines.append('  <text x="482" y="384" class="axis" style="font-size:6.4px;fill:#1e293b">• Top shifting stems: ta (r=-0.624, p=0.030), sh (r=-0.585, p=0.046)</text>')
+    lines.append('  <text x="482" y="410" class="val" style="font-size:6.5px;fill:#059669">Verdict: Sharp Summer Solstice Step wins Pooled LOO (delta AICc=-4.4</text>')
+    lines.append('  <text x="482" y="428" class="val" style="font-size:6.5px;fill:#059669">vs Linear) — aligning with Exp327/485 physical solstice boundary!</text>')
+    lines.append('  <text x="482" y="452" class="axis" style="font-size:6.2px;fill:#64748b">Labels-only LOO: Linear +0.559 &gt; Sinusoid +0.476 &gt; Step +0.342; 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.59.0 (Exp578-580, 580-Exp Milestone): Q20 &amp; Balneo Verso sawtooth; -in closed class (cos 0.002); Zodiac Solstice Step wins Pooled LOO (R^2=+0.571) &amp; -y drops (r=-0.817); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17298,6 +17381,9 @@ def generate_figures() -> list[Path]:
     r575 = json.loads((RESULTS_DIR / "exp575_page_top_to_bottom_edy_to_ey_drift_section_scribe_and_recto_verso.json").read_text(encoding="utf-8"))
     r576 = json.loads((RESULTS_DIR / "exp576_complete_6suffix_same_stem_minimal_pair_grammar_table.json").read_text(encoding="utf-8"))
     r577 = json.loads((RESULTS_DIR / "exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit.json").read_text(encoding="utf-8"))
+    r578 = json.loads((RESULTS_DIR / "exp578_verso_vs_recto_sawtooth_edy_ey_drift_opening_and_layout_audit.json").read_text(encoding="utf-8"))
+    r579 = json.loads((RESULTS_DIR / "exp579_in_suffix_isolated_stem_family_and_syntactic_role_anatomy.json").read_text(encoding="utf-8"))
+    r580 = json.loads((RESULTS_DIR / "exp580_580exp_milestone_zodiac_12month_full_scan_linear_vs_solstice_step.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17478,6 +17564,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig176_exp569_571_570exp_milestone_chains_balneo_switch_and_label_anchors.svg", build_fig176_exp569_571(r569, r570, r571)),
         (FIGURES_DIR / "fig177_exp572_574_register_drivers_same_stem_y_olor_and_zodiac_rings.svg", build_fig177_exp572_574(r572, r573, r574)),
         (FIGURES_DIR / "fig178_exp575_577_sawtooth_drift_6suffix_table_and_zodiac_12month_edy.svg", build_fig178_exp575_577(r575, r576, r577)),
+        (FIGURES_DIR / "fig179_exp578_580_580exp_milestone_verso_sawtooth_in_class_and_zodiac_step.svg", build_fig179_exp578_580(r578, r579, r580)),
     ]
     written = []
     for path, content in outputs:

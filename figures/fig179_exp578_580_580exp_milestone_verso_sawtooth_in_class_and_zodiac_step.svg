@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 179: 580-Experiment Milestone — Verso Sawtooth Anatomy (Exp578), Isolated -in Closed Class (Exp579) &amp; Zodiac 12-Month Solstice-Step Showdown (Exp580)">
+  <title>Figure 179: 580-Experiment Milestone — Verso Sawtooth Anatomy (Exp578), Isolated -in Closed Class (Exp579) &amp; Zodiac 12-Month Solstice-Step Showdown (Exp580)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 179 — 580-Exp Milestone: Verso Sawtooth (Exp578), Isolated -in Class (Exp579) &amp; Zodiac Solstice-Step Showdown (Exp580)</text>
+  <text x="28" y="51" class="note">Both Q20 (-0.460) &amp; Balneo (-0.439) show Verso sawtooth + opening reset; -in is a closed class (cos 0.002 vs 0.662, 91.7% top-5); Solstice Step wins Pooled Zodiac LOO (R^2=+0.571)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Section x Side 2x2: Verso Sawtooth (Exp578)</text>
+  <text x="148" y="122" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Q20 Verso (S3)</text>
+  <rect x="154" y="113" width="115.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="274.0" y="122" class="val" style="font-size:6.0px;fill:#dc2626">r = -0.460 (p=1.155e-06)</text>
+  <text x="148" y="151" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Balneo Verso (S2)</text>
+  <rect x="154" y="142" width="109.8" height="8" rx="2" fill="#d97706"/>
+  <text x="268.8" y="151" class="val" style="font-size:6.0px;fill:#d97706">r = -0.439 (p=0.002866)</text>
+  <text x="148" y="180" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Q20 Recto (S3)</text>
+  <rect x="154" y="171" width="47.4" height="8" rx="2" fill="#2563eb"/>
+  <text x="206.4" y="180" class="val" style="font-size:6.0px;fill:#2563eb">r = -0.190 (p=0.03646)</text>
+  <text x="148" y="209" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Balneo Recto (S2)</text>
+  <rect x="154" y="200" width="5.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="164.0" y="209" class="val" style="font-size:6.0px;fill:#94a3b8">r = -0.003 (p=0.9882 NULL)</text>
+  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">Facing Opening Verso-Bot-&gt;Recto-Top resets UP: 0.436-&gt;0.633 (p=0.03623)!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. -in Closed Class vs 5 Productive Suffixes (Exp579)</text>
+  <text x="72" y="326" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-ol</text>
+  <rect x="78" y="318" width="95.9" height="7" rx="1.5" fill="#2563eb"/>
+  <text x="178.9" y="326" class="val" style="font-size:5.9px;fill:#2563eb">cos=0.594 | V=286 | top5=40% | nqo=14.5%</text>
+  <text x="72" y="347" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-or</text>
+  <rect x="78" y="339" width="93.9" height="7" rx="1.5" fill="#2563eb"/>
+  <text x="176.9" y="347" class="val" style="font-size:5.9px;fill:#2563eb">cos=0.582 | V=248 | top5=29% | nqo=7.1%</text>
+  <text x="72" y="368" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-edy</text>
+  <rect x="78" y="360" width="94.0" height="7" rx="1.5" fill="#2563eb"/>
+  <text x="177.0" y="368" class="val" style="font-size:5.9px;fill:#2563eb">cos=0.582 | V=372 | top5=42% | nqo=39.1%</text>
+  <text x="72" y="389" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-ey</text>
+  <rect x="78" y="381" width="93.7" height="7" rx="1.5" fill="#2563eb"/>
+  <text x="176.7" y="389" class="val" style="font-size:5.9px;fill:#2563eb">cos=0.580 | V=511 | top5=36% | nqo=28.6%</text>
+  <text x="72" y="410" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-y</text>
+  <rect x="78" y="402" width="50.4" height="7" rx="1.5" fill="#2563eb"/>
+  <text x="133.4" y="410" class="val" style="font-size:5.9px;fill:#2563eb">cos=0.312 | V=826 | top5=17% | nqo=19.8%</text>
+  <text x="72" y="431" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-in</text>
+  <rect x="78" y="423" width="3.0" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="86.0" y="431" class="val" style="font-size:5.9px;fill:#dc2626">cos=0.002 | V=22 | top5=92% | nqo=2.3%</text>
+  <text x="40" y="460" class="val" style="font-size:6.2px;fill:#dc2626">-in: cos=0.002 vs 0.662 (p=0.0013), 91.7% in 5 stems (ai/da/sa/ka/oi), next qo- 2.3%!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 580-Exp Milestone: Zodiac Model Showdown (Exp580 勝負手)</text>
+  <text x="482" y="114" class="val" style="font-size:6.8px;fill:#2563eb">Leave-One-Month-Out (LOO) R^2 on Pooled Zodiac -edy%:</text>
+  <text x="614" y="140" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">M2: Binary Solstice Step</text>
+  <rect x="620" y="131" width="123.0" height="8" rx="2" fill="#059669"/>
+  <text x="748.0" y="140" class="val" style="font-size:6.0px;fill:#059669">LOO R^2=+0.571 (AICc=36.0)</text>
+  <text x="614" y="172" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">M3: Circular Solar Sinusoid</text>
+  <rect x="620" y="163" width="108.9" height="8" rx="2" fill="#2563eb"/>
+  <text x="733.9" y="172" class="val" style="font-size:6.0px;fill:#2563eb">LOO R^2=+0.505 (AICc=39.8)</text>
+  <text x="614" y="204" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">M1: Monotonic Linear 1..12</text>
+  <rect x="620" y="195" width="80.2" height="8" rx="2" fill="#d97706"/>
+  <text x="705.2" y="204" class="val" style="font-size:6.0px;fill:#d97706">LOO R^2=+0.372 (AICc=40.3)</text>
+  <text x="614" y="236" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">M0: Constant Null</text>
+  <rect x="620" y="227" width="4.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="629.0" y="236" class="val" style="font-size:6.0px;fill:#94a3b8">LOO R^2=-0.190 (AICc=46.8)</text>
+  <line x1="482" y1="274" x2="880" y2="274" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="298" class="val" style="font-size:6.8px;fill:#dc2626">Part A: Exact Mirror-Image Trade-Off on Zodiac Labels (@Lz):</text>
+  <text x="482" y="322" class="val" style="font-size:6.5px;fill:#059669">• -edy CLIMBS: Label r = +0.871 (p = 0.0002226) | Pooled +0.768</text>
+  <text x="482" y="342" class="val" style="font-size:6.5px;fill:#dc2626">• -y   DROPS : Label r = -0.817 (p = 0.001181) | 79.9% -&gt; 56.9%</text>
+  <text x="482" y="362" class="axis" style="font-size:6.4px;fill:#1e293b">• Other 4 suffixes (-ey, -in, -or, -ol): all NULL on labels (p&gt;0.28)</text>
+  <text x="482" y="384" class="axis" style="font-size:6.4px;fill:#1e293b">• Top shifting stems: ta (r=-0.624, p=0.030), sh (r=-0.585, p=0.046)</text>
+  <text x="482" y="410" class="val" style="font-size:6.5px;fill:#059669">Verdict: Sharp Summer Solstice Step wins Pooled LOO (delta AICc=-4.4</text>
+  <text x="482" y="428" class="val" style="font-size:6.5px;fill:#059669">vs Linear) — aligning with Exp327/485 physical solstice boundary!</text>
+  <text x="482" y="452" class="axis" style="font-size:6.2px;fill:#64748b">Labels-only LOO: Linear +0.559 &gt; Sinusoid +0.476 &gt; Step +0.342; 0 plaintext.</text>
+  <text x="28" y="498" class="note">v15.59.0 (Exp578-580, 580-Exp Milestone): Q20 &amp; Balneo Verso sawtooth; -in closed class (cos 0.002); Zodiac Solstice Step wins Pooled LOO (R^2=+0.571) &amp; -y drops (r=-0.817); 0 plaintext.</text>
+</svg>

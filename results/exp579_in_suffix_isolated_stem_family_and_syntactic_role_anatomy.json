@@ -1,0 +1,360 @@
+{
+  "experiment": "Exp579: Anatomy of the Isolated -in Suffix Stem Family vs the 5-Suffix Productive Paradigm",
+  "stem_cosine_isolation_test": {
+    "in_mean_cos_to_other5": 0.0021,
+    "other5_pairwise_mean_cos": 0.6617,
+    "mwu_p_in_less": 0.001335
+  },
+  "stem_concentration_and_top5": {
+    "edy": {
+      "n_tokens": 3905,
+      "n_unique_stems": 372,
+      "top5_share_pct": 41.87,
+      "top5_stems": [
+        [
+          "ch",
+          493
+        ],
+        [
+          "sh",
+          423
+        ],
+        [
+          "qoke",
+          307
+        ],
+        [
+          "qok",
+          273
+        ],
+        [
+          "ot",
+          139
+        ]
+      ],
+      "mean_cos_to_other5": 0.5817
+    },
+    "ey": {
+      "n_tokens": 3106,
+      "n_unique_stems": 511,
+      "top5_share_pct": 35.74,
+      "top5_stems": [
+        [
+          "qoke",
+          290
+        ],
+        [
+          "ch",
+          277
+        ],
+        [
+          "sh",
+          234
+        ],
+        [
+          "che",
+          157
+        ],
+        [
+          "oke",
+          152
+        ]
+      ],
+      "mean_cos_to_other5": 0.5802
+    },
+    "in": {
+      "n_tokens": 737,
+      "n_unique_stems": 22,
+      "top5_share_pct": 91.72,
+      "top5_stems": [
+        [
+          "ai",
+          421
+        ],
+        [
+          "da",
+          130
+        ],
+        [
+          "sa",
+          60
+        ],
+        [
+          "ka",
+          42
+        ],
+        [
+          "oi",
+          23
+        ]
+      ],
+      "mean_cos_to_other5": 0.0021
+    },
+    "or": {
+      "n_tokens": 714,
+      "n_unique_stems": 248,
+      "top5_share_pct": 28.71,
+      "top5_stems": [
+        [
+          "ch",
+          59
+        ],
+        [
+          "che",
+          55
+        ],
+        [
+          "sh",
+          33
+        ],
+        [
+          "she",
+          33
+        ],
+        [
+          "ol",
+          25
+        ]
+      ],
+      "mean_cos_to_other5": 0.5815
+    },
+    "ol": {
+      "n_tokens": 1350,
+      "n_unique_stems": 286,
+      "top5_share_pct": 39.7,
+      "top5_stems": [
+        [
+          "ch",
+          161
+        ],
+        [
+          "che",
+          138
+        ],
+        [
+          "she",
+          87
+        ],
+        [
+          "sh",
+          77
+        ],
+        [
+          "qok",
+          73
+        ]
+      ],
+      "mean_cos_to_other5": 0.5936
+    },
+    "y": {
+      "n_tokens": 2539,
+      "n_unique_stems": 826,
+      "top5_share_pct": 16.86,
+      "top5_stems": [
+        [
+          "chckh",
+          124
+        ],
+        [
+          "qok",
+          122
+        ],
+        [
+          "ot",
+          63
+        ],
+        [
+          "chcth",
+          61
+        ],
+        [
+          "qot",
+          58
+        ]
+      ],
+      "mean_cos_to_other5": 0.3118
+    }
+  },
+  "herbalA_in_top5": {
+    "n_tokens": 136,
+    "top5_share_pct": 96.32,
+    "top5_stems": [
+      [
+        "da",
+        80
+      ],
+      [
+        "ai",
+        38
+      ],
+      [
+        "oi",
+        7
+      ],
+      [
+        "sa",
+        4
+      ],
+      [
+        "oa",
+        2
+      ]
+    ]
+  },
+  "syntactic_profiles_6suffix": {
+    "edy": {
+      "mean_pos": 0.4831,
+      "odd_pos": 0.4897,
+      "even_pos": 0.4772,
+      "line_init_pct": 9.35,
+      "line_final_pct": 5.66,
+      "next_qo_pct": 39.14,
+      "prev_qo_pct": 23.84
+    },
+    "ey": {
+      "mean_pos": 0.4313,
+      "odd_pos": 0.4326,
+      "even_pos": 0.4299,
+      "line_init_pct": 10.24,
+      "line_final_pct": 4.09,
+      "next_qo_pct": 28.63,
+      "prev_qo_pct": 17.11
+    },
+    "in": {
+      "mean_pos": 0.4871,
+      "odd_pos": 0.4947,
+      "even_pos": 0.479,
+      "line_init_pct": 11.94,
+      "line_final_pct": 6.92,
+      "next_qo_pct": 2.33,
+      "prev_qo_pct": 7.4
+    },
+    "or": {
+      "mean_pos": 0.4469,
+      "odd_pos": 0.4789,
+      "even_pos": 0.4198,
+      "line_init_pct": 16.67,
+      "line_final_pct": 7.42,
+      "next_qo_pct": 7.11,
+      "prev_qo_pct": 14.45
+    },
+    "ol": {
+      "mean_pos": 0.4254,
+      "odd_pos": 0.4297,
+      "even_pos": 0.4208,
+      "line_init_pct": 11.41,
+      "line_final_pct": 4.3,
+      "next_qo_pct": 14.47,
+      "prev_qo_pct": 18.56
+    },
+    "y": {
+      "mean_pos": 0.5811,
+      "odd_pos": 0.584,
+      "even_pos": 0.5786,
+      "line_init_pct": 5.59,
+      "line_final_pct": 20.13,
+      "next_qo_pct": 19.82,
+      "prev_qo_pct": 19.02
+    }
+  },
+  "cosine_matrix_6x6": {
+    "edy": {
+      "edy": 1.0,
+      "ey": 0.9098,
+      "in": 0.0,
+      "or": 0.7558,
+      "ol": 0.7981,
+      "y": 0.445
+    },
+    "ey": {
+      "edy": 0.9098,
+      "ey": 1.0,
+      "in": 0.0,
+      "or": 0.8065,
+      "ol": 0.8557,
+      "y": 0.3291
+    },
+    "in": {
+      "edy": 0.0,
+      "ey": 0.0,
+      "in": 1.0,
+      "or": 0.0029,
+      "ol": 0.0001,
+      "y": 0.0077
+    },
+    "or": {
+      "edy": 0.7558,
+      "ey": 0.8065,
+      "in": 0.0029,
+      "or": 1.0,
+      "ol": 0.9397,
+      "y": 0.4028
+    },
+    "ol": {
+      "edy": 0.7981,
+      "ey": 0.8557,
+      "in": 0.0001,
+      "or": 0.9397,
+      "ol": 1.0,
+      "y": 0.3743
+    },
+    "y": {
+      "edy": 0.445,
+      "ey": 0.3291,
+      "in": 0.0077,
+      "or": 0.4028,
+      "ol": 0.3743,
+      "y": 1.0
+    }
+  },
+  "jaccard_ge3_matrix_6x6": {
+    "edy": {
+      "edy": 1.0,
+      "ey": 0.5521,
+      "in": 0.0,
+      "or": 0.2214,
+      "ol": 0.3429,
+      "y": 0.2233
+    },
+    "ey": {
+      "edy": 0.5521,
+      "ey": 1.0,
+      "in": 0.0,
+      "or": 0.2081,
+      "ol": 0.3401,
+      "y": 0.2308
+    },
+    "in": {
+      "edy": 0.0,
+      "ey": 0.0,
+      "in": 1.0,
+      "or": 0.0,
+      "ol": 0.0,
+      "y": 0.0
+    },
+    "or": {
+      "edy": 0.2214,
+      "ey": 0.2081,
+      "in": 0.0,
+      "or": 1.0,
+      "ol": 0.4557,
+      "y": 0.1585
+    },
+    "ol": {
+      "edy": 0.3429,
+      "ey": 0.3401,
+      "in": 0.0,
+      "or": 0.4557,
+      "ol": 1.0,
+      "y": 0.1629
+    },
+    "y": {
+      "edy": 0.2233,
+      "ey": 0.2308,
+      "in": 0.0,
+      "or": 0.1585,
+      "ol": 0.1629,
+      "y": 1.0
+    }
+  }
+}

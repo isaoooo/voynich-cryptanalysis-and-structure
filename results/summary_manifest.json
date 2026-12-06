@@ -1,5 +1,5 @@
 {
-  "version": "15.58.0",
+  "version": "15.59.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -765,6 +765,9 @@
     "exp574_zodiac_ring_post_edy_or": 2.80,
     "exp575_q20_top_to_bottom_r": -0.3204,
     "exp576_6suffix_pos_odd_even_r": 0.8303,
-    "exp577_zodiac_12month_label_edy_r": 0.8714
+    "exp577_zodiac_12month_label_edy_r": 0.8714,
+    "exp578_q20_verso_r": -0.4599,
+    "exp579_in_stem_cos": 0.0021,
+    "exp580_solstice_step_pooled_loo_r2": 0.5709
   }
 }
