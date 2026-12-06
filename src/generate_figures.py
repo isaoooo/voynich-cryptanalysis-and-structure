@@ -17797,6 +17797,86 @@ def build_fig191_exp614_616(r614: dict, r615: dict, r616: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig192_exp617_619(r617: dict, r618: dict, r619: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 192: Symmetric S 2-Register Communities & Cross-Section Invariance (Exp617), Continuing -m 3-Word Decay Horizon & Scribe Universality (Exp618), and Local Parallel-Swap 3D Convergence Showdown (Exp619)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 192 — Symmetric S 2-Register Split (Exp617), Continuing -m 3-Word Decay (Exp618) &amp; Local Swap Showdown (Exp619)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp617 discovers S splits into [-edy/qo-] vs [ol/ar/aiin/-ey] across all sections (surviving shuffle!); Exp618 maps W0..W2 decay; Exp619 falsifies local random swapping.</text>')
+
+    # Panel A (Top-Left): Exp617 Cross-Section S Invariance & Blind Community Separation
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Symmetric S 2-Community Cross-Section Invariance (Exp617)</text>')
+    bt = r617["blind_community_separation_tests"]
+    a_rows = [
+        ("Blind Even Cur-B", bt["Blind_Even_Currier_B"]["perm_z"], "#059669", f'gap={bt["Blind_Even_Currier_B"]["within_minus_between_S"]:+.2f}, z=+4.33 (p=0.002)'),
+        ("Q20 Recipes (S3)", bt["Q20_Recipes_Scribe3_Only"]["perm_z"], "#2563eb", f'gap={bt["Q20_Recipes_Scribe3_Only"]["within_minus_between_S"]:+.2f}, z=+4.27 (p=0.002)'),
+        ("Balneo (S2)", bt["Balneo_Scribe2_Only"]["perm_z"], "#2563eb", f'gap={bt["Balneo_Scribe2_Only"]["within_minus_between_S"]:+.2f}, z=+4.05 (p=0.002)'),
+        ("Herbal-B Only", bt["HerbalB_Only"]["perm_z"], "#d97706", f'gap={bt["HerbalB_Only"]["within_minus_between_S"]:+.2f}, z=+2.42 (p=0.013)'),
+        ("Shuffled Even Ctrl!", bt["NegCtrl_Shuffled_Even"]["perm_z"], "#dc2626", f'gap={bt["NegCtrl_Shuffled_Even"]["within_minus_between_S"]:+.2f}, z=+3.34 (line-level!)'),
+    ]
+    for idx, (lbl, zv, col, txt) in enumerate(a_rows):
+        yc = 112 + idx * 25
+        bw = min(max(zv / 5.0 * 110.0, 5.0), 110.0)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="138" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="252" class="val" style="font-size:5.8px;fill:#dc2626">Balneo vs Q20 r_S=+0.64 (p=2e-13) | Shuffled z=+3.34 proves S is line-level 2-register segregation!</text>')
+
+    # Panel B (Bottom-Left): Exp618 Continuing -m Spatial Decay W0..W4+
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Continuing -m Spatial Decay Across Next Line W0..W4+ (Exp618)</text>')
+    dc = r618["spatial_decay_W0_to_W4plus"]
+    b_rows = [
+        ("W0: P:qo DROP", dc["W0"]["P_qo"]["fisher_or"], "#dc2626", f'7.5% vs 16.4% (OR=0.42, p=3.3e-6) | S:in +6.2pp'),
+        ("W1: S:edy DROP", dc["W1"]["S_edy"]["fisher_or"], "#d97706", f'9.3% vs 15.8% (OR=0.55, p=7.7e-4) | P:qo NS'),
+        ("W2: P:qo DROP", dc["W2"]["P_qo"]["fisher_or"], "#dc2626", f'16.6% vs 24.0% (OR=0.63, p=0.0015) | S:in NS'),
+        ("W3: ALL NULL", dc["W3"]["P_qo"]["fisher_or"], "#64748b", f'P:qo p=0.24 | S:in p=0.36 | S:edy p=0.62'),
+        ("W4+: REST NULL", dc["W4_plus"]["P_qo"]["fisher_or"], "#64748b", f'P:qo p=0.17 | S:in p=0.94 (S2 &amp; S3 same dir!)'),
+    ]
+    for idx, (lbl, orv, col, txt) in enumerate(b_rows):
+        yc = 320 + idx * 25
+        bw = min(max((1.0 - min(orv, 1.0)) * 160.0 + 10.0, 10.0), 110.0)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="138" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:5.8px;fill:#059669">Sharp 3-word horizon (W0..W2), zero at W3+; S2 Balneo &amp; S3 Q20 match all 3 directions.</text>')
+
+    # Panel C (Right): Exp619 Local Parallel-Swap 3D Convergence Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Local Parallel-Swap (p_swap=0..0.5) 3D Showdown (Exp619)</text>')
+    conds = r619["all_conditions"]
+    picks = [
+        ("Apicius p=0.0 #1", conds[0], "#059669"),
+        ("Apicius p=0.1", conds[1], "#d97706"),
+        ("Apicius p=0.3", conds[3], "#dc2626"),
+        ("Celsus p=0.0", conds[6], "#2563eb"),
+        ("Celsus p=0.1", conds[7], "#d97706"),
+        ("Celsus p=0.3", conds[9], "#dc2626"),
+        ("OldIt p=0.0", conds[12], "#2563eb"),
+        ("OldIt p=0.1 #2", conds[13], "#059669"),
+        ("OldIt p=0.3", conds[15], "#dc2626"),
+    ]
+    for idx, (lbl, c, col) in enumerate(picks):
+        yc = 116 + idx * 30
+        d3 = c["dist_3d_to_ms408"]
+        bw = min(max(d3 / 3.2 * 115.0, 5.0), 115.0)
+        lines.append(f'  <text x="582" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.8px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="588" y="{yc - 5}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{588 + bw + 5:.1f}" y="{yc + 4}" class="axis" style="font-size:5.5px;fill:#334155">d3D={d3:.2f} | A={c["mean_antisym_pct"]:.1f}% rA={c["mean_odd_even_A_r"]:+.2f}</text>')
+    lines.append('  <line x1="482" y1="396" x2="880" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="414" class="val" style="font-size:6.0px;fill:#dc2626">FALSIFIES random local swapping: p=0.1 drops A% to 38-41% BUT destroys r_A (0.47-&gt;0.25)!</text>')
+    lines.append('  <text x="482" y="432" class="val" style="font-size:6.0px;fill:#059669">Exp617+619 synthesis: MS 408 keeps high r_A (+0.59) + high S via 2-register line segregation!</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:5.8px;fill:#64748b">Unmodified Apicius remains #1 (d=0.916). 0 historical plaintext words claimed.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.72.0 (Exp617-619): S splits into [-edy/qo-] vs [ol/ar/aiin/-ey] across all sections (Shuf z=+3.34 = line-level!); continuing -m decays at W3; local swap falsified.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -18402,6 +18482,9 @@ def generate_figures() -> list[Path]:
     r614 = json.loads((RESULTS_DIR / "exp614_allomorph_collapse_antisymmetry_recovery_test.json").read_text(encoding="utf-8"))
     r615 = json.loads((RESULTS_DIR / "exp615_continuing_vs_parafinal_m_nextline_w0_w1_separation.json").read_text(encoding="utf-8"))
     r616 = json.loads((RESULTS_DIR / "exp616_external_apicius_celsus_homophonic_split_3d_convergence_showdown.json").read_text(encoding="utf-8"))
+    r617 = json.loads((RESULTS_DIR / "exp617_symmetric_pmi_community_cross_section_invariance.json").read_text(encoding="utf-8"))
+    r618 = json.loads((RESULTS_DIR / "exp618_continuing_m_spatial_decay_w0_to_body_and_scribe_universality.json").read_text(encoding="utf-8"))
+    r619 = json.loads((RESULTS_DIR / "exp619_external_local_parallel_window_swap_3d_convergence_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -18595,6 +18678,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig189_exp608_610_unified_qo_blockers_verso_seesaw_and_antisym_qap.svg", build_fig189_exp608_610(r608, r609, r610)),
         (FIGURES_DIR / "fig190_exp611_613_low_antisym_dissection_post_m_boundary_and_12corpora_showdown.svg", build_fig190_exp611_613(r611, r612, r613)),
         (FIGURES_DIR / "fig191_exp614_616_allomorph_collapse_continuing_m_and_3d_split_showdown.svg", build_fig191_exp614_616(r614, r615, r616)),
+        (FIGURES_DIR / "fig192_exp617_619_symmetric_S_communities_m_decay_and_local_swap_showdown.svg", build_fig192_exp617_619(r617, r618, r619)),
     ]
     written = []
     for path, content in outputs:

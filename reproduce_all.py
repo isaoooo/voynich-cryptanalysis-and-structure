@@ -632,6 +632,9 @@ from exp613_external_12corpora_genre_and_cipher_antisymmetry_showdown import run
 from exp614_allomorph_collapse_antisymmetry_recovery_test import run_exp614
 from exp615_continuing_vs_parafinal_m_nextline_w0_w1_separation import run_exp615
 from exp616_external_apicius_celsus_homophonic_split_3d_convergence_showdown import run_exp616
+from exp617_symmetric_pmi_community_cross_section_invariance import run_exp617
+from exp618_continuing_m_spatial_decay_w0_to_body_and_scribe_universality import run_exp618
+from exp619_external_local_parallel_window_swap_3d_convergence_showdown import run_exp619
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -641,7 +644,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.71.0 — 616 Experiments, 191 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.72.0 — 619 Experiments, 192 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1275,6 +1278,9 @@ def main():
     r614 = run_exp614()
     r615 = run_exp615()
     r616 = run_exp616()
+    r617 = run_exp617()
+    r618 = run_exp618()
+    r619 = run_exp619()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2096,6 +2102,9 @@ def main():
             "exp614_L3_allomorph_antisym_pct": r614["collapse_levels"]["L3_Collapse_L2_plus_aral_orol"]["antisym_var_pct"],
             "exp615_continuing_m_len_w1_edy_p": r615["within_paragraph_continuing_len8_to_12"]["W1_S_edy"]["fisher_p"],
             "exp616_apicius_raw_rank1_3d": r616["top5_closest_to_ms408_3d"][0]["dist_3d_to_ms408"],
+            "exp617_balneo_q20_S_r": r617["cross_section_matrix_correlations"]["Balneo_vs_Q20_S"]["pearson_r"],
+            "exp618_continuing_m_w2_qo_p": r618["spatial_decay_W0_to_W4plus"]["W2"]["P_qo"]["fisher_p"],
+            "exp619_apicius_raw_beats_swap_3d": r619["top5_closest_to_ms408_3d"][0]["dist_3d_to_ms408"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

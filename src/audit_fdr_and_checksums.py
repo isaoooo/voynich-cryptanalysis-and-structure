@@ -565,6 +565,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r614 = load("exp614_allomorph_collapse_antisymmetry_recovery_test.json")
     r615 = load("exp615_continuing_vs_parafinal_m_nextline_w0_w1_separation.json")
     r616 = load("exp616_external_apicius_celsus_homophonic_split_3d_convergence_showdown.json")
+    r617 = load("exp617_symmetric_pmi_community_cross_section_invariance.json")
+    r618 = load("exp618_continuing_m_spatial_decay_w0_to_body_and_scribe_universality.json")
+    r619 = load("exp619_external_local_parallel_window_swap_3d_convergence_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1627,6 +1630,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp615_continuing_m_len_matched_w0_qo_drop_fisher", "positive_claim", float(r615["within_paragraph_continuing_len8_to_12"]["W0_P_qo"]["fisher_p"])),
         ("exp615_continuing_m_len_matched_w1_edy_drop_fisher", "positive_claim", float(r615["within_paragraph_continuing_len8_to_12"]["W1_S_edy"]["fisher_p"])),
         ("exp615_cross_para_m_w0_qo_null_check", "null_result", float(r615["cross_paragraph_boundary_new_para_Line0"]["W0_P_qo"]["fisher_p"])),
+        ("exp617_balneo_vs_q20_symmetric_S_pearson", "positive_claim", float(r617["cross_section_matrix_correlations"]["Balneo_vs_Q20_S"]["p"])),
+        ("exp617_blind_even_2community_S_perm", "positive_claim", float(r617["blind_community_separation_tests"]["Blind_Even_Currier_B"]["perm_p_1000x"])),
+        ("exp617_shuffled_even_line_register_S_perm", "positive_claim", float(r617["blind_community_separation_tests"]["NegCtrl_Shuffled_Even"]["perm_p_1000x"])),
+        ("exp618_continuing_m_w2_qo_drop_fisher", "positive_claim", float(r618["spatial_decay_W0_to_W4plus"]["W2"]["P_qo"]["fisher_p"])),
+        ("exp618_continuing_m_w3_qo_decay_null_check", "null_result", float(r618["spatial_decay_W0_to_W4plus"]["W3"]["P_qo"]["fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

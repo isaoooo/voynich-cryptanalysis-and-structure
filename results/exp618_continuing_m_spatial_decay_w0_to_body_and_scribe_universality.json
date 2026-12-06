@@ -1,0 +1,208 @@
+{
+  "experiment": "Exp618: Spatial Decay (`W_0..W_4+`) & Cross-Scribe (`S2 Balneo` vs `S3 Q20`) Universality of Continuing `-m`'s Cross-Line Switch",
+  "n_all_continuing_pairs": 1959,
+  "spatial_decay_W0_to_W4plus": {
+    "W0": {
+      "P_qo": {
+        "n_m": 398,
+        "n_non_m": 1561,
+        "pct_after_m": 7.54,
+        "pct_after_non_m": 16.4,
+        "fisher_or": 0.416,
+        "fisher_p": 3.321e-06
+      },
+      "S_in": {
+        "n_m": 398,
+        "n_non_m": 1561,
+        "pct_after_m": 25.38,
+        "pct_after_non_m": 19.15,
+        "fisher_or": 1.435,
+        "fisher_p": 0.008013
+      },
+      "S_edy": {
+        "n_m": 398,
+        "n_non_m": 1561,
+        "pct_after_m": 9.55,
+        "pct_after_non_m": 12.3,
+        "fisher_or": 0.753,
+        "fisher_p": 0.1384
+      }
+    },
+    "W1": {
+      "P_qo": {
+        "n_m": 398,
+        "n_non_m": 1561,
+        "pct_after_m": 16.33,
+        "pct_after_non_m": 17.17,
+        "fisher_or": 0.942,
+        "fisher_p": 0.7649
+      },
+      "S_in": {
+        "n_m": 398,
+        "n_non_m": 1561,
+        "pct_after_m": 15.58,
+        "pct_after_non_m": 12.81,
+        "fisher_or": 1.256,
+        "fisher_p": 0.1606
+      },
+      "S_edy": {
+        "n_m": 398,
+        "n_non_m": 1561,
+        "pct_after_m": 9.3,
+        "pct_after_non_m": 15.82,
+        "fisher_or": 0.545,
+        "fisher_p": 0.000774
+      }
+    },
+    "W2": {
+      "P_qo": {
+        "n_m": 398,
+        "n_non_m": 1561,
+        "pct_after_m": 16.58,
+        "pct_after_non_m": 23.96,
+        "fisher_or": 0.631,
+        "fisher_p": 0.001535
+      },
+      "S_in": {
+        "n_m": 398,
+        "n_non_m": 1561,
+        "pct_after_m": 13.82,
+        "pct_after_non_m": 13.45,
+        "fisher_or": 1.032,
+        "fisher_p": 0.8696
+      },
+      "S_edy": {
+        "n_m": 398,
+        "n_non_m": 1561,
+        "pct_after_m": 10.8,
+        "pct_after_non_m": 14.09,
+        "fisher_or": 0.738,
+        "fisher_p": 0.09917
+      }
+    },
+    "W3": {
+      "P_qo": {
+        "n_m": 393,
+        "n_non_m": 1534,
+        "pct_after_m": 19.34,
+        "pct_after_non_m": 22.23,
+        "fisher_or": 0.839,
+        "fisher_p": 0.2431
+      },
+      "S_in": {
+        "n_m": 393,
+        "n_non_m": 1534,
+        "pct_after_m": 14.5,
+        "pct_after_non_m": 12.65,
+        "fisher_or": 1.172,
+        "fisher_p": 0.3553
+      },
+      "S_edy": {
+        "n_m": 393,
+        "n_non_m": 1534,
+        "pct_after_m": 12.98,
+        "pct_after_non_m": 14.15,
+        "fisher_or": 0.905,
+        "fisher_p": 0.624
+      }
+    },
+    "W4_plus": {
+      "P_qo": {
+        "n_m": 2272,
+        "n_non_m": 8104,
+        "pct_after_m": 15.54,
+        "pct_after_non_m": 16.77,
+        "fisher_or": 0.913,
+        "fisher_p": 0.1691
+      },
+      "S_in": {
+        "n_m": 2272,
+        "n_non_m": 8104,
+        "pct_after_m": 13.6,
+        "pct_after_non_m": 13.55,
+        "fisher_or": 1.004,
+        "fisher_p": 0.9447
+      },
+      "S_edy": {
+        "n_m": 2272,
+        "n_non_m": 8104,
+        "pct_after_m": 11.36,
+        "pct_after_non_m": 13.18,
+        "fisher_or": 0.844,
+        "fisher_p": 0.02086
+      }
+    }
+  },
+  "by_scribe_continuing_pairs": {
+    "Scribe2_Balneo": {
+      "n_continuing_pairs": 634,
+      "W0_P_qo": {
+        "n_m": 54,
+        "n_non_m": 580,
+        "pct_after_m": 20.37,
+        "pct_after_non_m": 27.76,
+        "fisher_or": 0.666,
+        "fisher_p": 0.2671
+      },
+      "W0_S_in": {
+        "n_m": 54,
+        "n_non_m": 580,
+        "pct_after_m": 12.96,
+        "pct_after_non_m": 11.03,
+        "fisher_or": 1.201,
+        "fisher_p": 0.652
+      },
+      "W1_S_edy": {
+        "n_m": 54,
+        "n_non_m": 580,
+        "pct_after_m": 11.11,
+        "pct_after_non_m": 22.41,
+        "fisher_or": 0.433,
+        "fisher_p": 0.05669
+      },
+      "W4_plus_P_qo": {
+        "n_m": 297,
+        "n_non_m": 2587,
+        "pct_after_m": 20.2,
+        "pct_after_non_m": 22.42,
+        "fisher_or": 0.876,
+        "fisher_p": 0.4176
+      }
+    },
+    "Scribe3_Q20_Recipes": {
+      "n_continuing_pairs": 795,
+      "W0_P_qo": {
+        "n_m": 223,
+        "n_non_m": 572,
+        "pct_after_m": 4.93,
+        "pct_after_non_m": 8.04,
+        "fisher_or": 0.593,
+        "fisher_p": 0.1675
+      },
+      "W0_S_in": {
+        "n_m": 223,
+        "n_non_m": 572,
+        "pct_after_m": 30.49,
+        "pct_after_non_m": 26.75,
+        "fisher_or": 1.201,
+        "fisher_p": 0.2917
+      },
+      "W1_S_edy": {
+        "n_m": 223,
+        "n_non_m": 572,
+        "pct_after_m": 8.97,
+        "pct_after_non_m": 10.84,
+        "fisher_or": 0.81,
+        "fisher_p": 0.5166
+      },
+      "W4_plus_P_qo": {
+        "n_m": 1331,
+        "n_non_m": 3294,
+        "pct_after_m": 16.98,
+        "pct_after_non_m": 15.91,
+        "fisher_or": 1.081,
+        "fisher_p": 0.3783
+      }
+    }
+  }
+}

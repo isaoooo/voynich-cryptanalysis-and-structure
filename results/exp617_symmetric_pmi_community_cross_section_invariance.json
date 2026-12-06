@@ -1,0 +1,95 @@
+{
+  "experiment": "Exp617: Symmetric Co-Occurrence Network `S` Community Structure & Cross-Section Invariance (Balneo S2 vs Q20 S3 vs Herbal-B)",
+  "top15_vocab": [
+    "chedy",
+    "ol",
+    "shedy",
+    "aiin",
+    "qokeedy",
+    "daiin",
+    "qokain",
+    "qokedy",
+    "ar",
+    "qokeey",
+    "or",
+    "chey",
+    "qokaiin",
+    "shey",
+    "al"
+  ],
+  "cross_section_matrix_correlations": {
+    "Balneo_vs_Q20_S": {
+      "pearson_r": 0.6398,
+      "p": 2.02e-13
+    },
+    "Balneo_vs_Q20_A": {
+      "pearson_r": 0.4848,
+      "p": 1.6e-07
+    },
+    "Balneo_vs_HerbalB_S": {
+      "pearson_r": 0.3871,
+      "p": 4.516e-05
+    },
+    "Q20_vs_HerbalB_S": {
+      "pearson_r": 0.5118,
+      "p": 2.407e-08
+    },
+    "Odd_vs_Even_S": {
+      "pearson_r": 0.7357,
+      "p": 3.918e-19
+    },
+    "Odd_vs_Even_A": {
+      "pearson_r": 0.5951,
+      "p": 2.153e-11
+    }
+  },
+  "odd_trained_spectral_communities": {
+    "top_eigenvalue_S_odd": 6.666,
+    "community_A_pos": [
+      "chedy",
+      "shedy",
+      "qokeedy",
+      "qokain",
+      "qokedy",
+      "qokeey"
+    ],
+    "community_B_neg": [
+      "ol",
+      "aiin",
+      "daiin",
+      "ar",
+      "or",
+      "chey",
+      "qokaiin",
+      "shey",
+      "al"
+    ]
+  },
+  "blind_community_separation_tests": {
+    "Blind_Even_Currier_B": {
+      "within_minus_between_S": 0.7245,
+      "perm_z": 4.33,
+      "perm_p_1000x": 0.002
+    },
+    "Balneo_Scribe2_Only": {
+      "within_minus_between_S": 0.6462,
+      "perm_z": 4.05,
+      "perm_p_1000x": 0.002
+    },
+    "Q20_Recipes_Scribe3_Only": {
+      "within_minus_between_S": 0.684,
+      "perm_z": 4.27,
+      "perm_p_1000x": 0.002
+    },
+    "HerbalB_Only": {
+      "within_minus_between_S": 0.3546,
+      "perm_z": 2.42,
+      "perm_p_1000x": 0.013
+    },
+    "NegCtrl_Shuffled_Even": {
+      "within_minus_between_S": 0.5305,
+      "perm_z": 3.34,
+      "perm_p_1000x": 0.002
+    }
+  }
+}

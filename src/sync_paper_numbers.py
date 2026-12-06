@@ -494,6 +494,9 @@ def sync_paper_numbers() -> Path:
     r614 = load("exp614_allomorph_collapse_antisymmetry_recovery_test.json")
     r615 = load("exp615_continuing_vs_parafinal_m_nextline_w0_w1_separation.json")
     r616 = load("exp616_external_apicius_celsus_homophonic_split_3d_convergence_showdown.json")
+    r617 = load("exp617_symmetric_pmi_community_cross_section_invariance.json")
+    r618 = load("exp618_continuing_m_spatial_decay_w0_to_body_and_scribe_universality.json")
+    r619 = load("exp619_external_local_parallel_window_swap_3d_convergence_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1155,6 +1158,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixOneFourLThreeAntiPct}}{{{r614['collapse_levels']['L3_Collapse_L2_plus_aral_orol']['antisym_var_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpSixOneFiveContWOneEdyOr}}{{{r615['within_paragraph_continuing_len8_to_12']['W1_S_edy']['fisher_or']:.2f}}}",
         f"\\newcommand{{\\ExpSixOneSixApicRawThreeD}}{{{r616['top5_closest_to_ms408_3d'][0]['dist_3d_to_ms408']:.3f}}}",
+        f"\\newcommand{{\\ExpSixOneSevenBalQTwoSR}}{{{r617['cross_section_matrix_correlations']['Balneo_vs_Q20_S']['pearson_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixOneEightWTwoQoOr}}{{{r618['spatial_decay_W0_to_W4plus']['W2']['P_qo']['fisher_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixOneNineApicSwapOneD}}{{{r619['all_conditions'][1]['dist_3d_to_ms408']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

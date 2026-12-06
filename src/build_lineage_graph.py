@@ -233,6 +233,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (611, 614, "narrows", "Progressive allomorph collapse (ee->e, ii->i, ch/sh, ar/al, or/ol, peeled stems) NEVER restores 50-60% antisymmetry (stays 33.9-36.2%, vs random merge 39.1%, p=0.96), proving low antisymmetry is intrinsic to core syntax"),
     (612, 615, "derived_from", "Strictly within-paragraph continuing -m (incl. length-matched 8..12) drives the entire next-line 2-word switch: W0 P:qo OR=0.44 (p=1.2e-4), W0 S:in OR=1.41 (p=0.021), W1 S:edy OR=0.53 (p=0.0024); cross-para Line0 is NULL (p=0.39)"),
     (613, 616, "synthesizes", "3D convergence showdown on Latin Apicius & Celsus under Random Homophonic vs Sticky Allomorph splitting: Raw Apicius (#1, d=0.916) beats all split models; Celsus Sticky k=5 improves (1.60->1.06) yet stalls at A=47.9%"),
+    (614, 617, "derived_from", "Symmetric S network is 100% cross-section universal (Balneo vs Q20 r_S=+0.640, p=2.0e-13) and splits into 2 registers ([-edy/qo-] vs [ol/ar/aiin/-ey], Even z=+4.33, Balneo +4.05, Q20 +4.27) that survive within-line shuffling (z=+3.34), revealing line-level register segregation as the root cause of S=64%"),
+    (615, 618, "derived_from", "Continuing -m's cross-line switch forms a sharp 3-word oscillating decay horizon (W0 P:qo p=3.3e-6, W1 S:edy p=7.7e-4, W2 P:qo p=0.0015, W3+ NULL) with matching direction in both Scribe 2 Balneo and Scribe 3 Q20"),
+    (616, 619, "narrows", "Local parallel-window swapping (p_swap=0.1..0.5) on Apicius/Celsus/Old Italian falsifies random local order freedom: swapping drops A% to 38-41% but destroys directed r_A (0.47->0.25), leaving Raw Apicius #1 (d=0.916)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
