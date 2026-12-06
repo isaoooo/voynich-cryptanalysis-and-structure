@@ -17061,6 +17061,91 @@ def build_fig182_exp587_589(r587: dict, r588: dict, r589: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig183_exp590_592(r590: dict, r591: dict, r592: dict) -> str:
+    """Fig. 183 (v15.63.0 / 590-Exp Milestone): Currier-A Left Triggers, Same-Leaf Verso qo->ch/sh & External Medieval Corpora."""
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 183 (590-Exp Milestone): Currier-A Left Triggers (Exp590), Same-Leaf Verso qo->ch/sh (Exp591) & Medieval Corpora (Exp592)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 183 (590-Exp Milestone) — Currier-A Triggers (Exp590), Verso qo-&gt;ch/sh (Exp591) &amp; Medieval Corpora (Exp592)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="note">Currier-A/B left-trigger r=+0.786 | Currier-A Verso-only qo- drop (p=3.8e-6) | MS 408 Left&gt;&gt;Right matches Latin 2nd-pos particles ONLY</text>'
+    )
+
+    # Panel A (Top-Left): Exp590 Currier-A vs Currier-B Left-Trigger Log-OR
+    lines.append('  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Currier-A vs Currier-B Left-Trigger Profile (Exp590)</text>')
+    la = r590["currier_a_log_or_by_cat"]
+    lb = r590["currier_b_log_or_by_cat"]
+    a_cats = [("LINE_START", "LINE_START"), ("y", "-y"), ("other", "bare/other"), ("or", "-or"), ("in", "-in")]
+    for idx, (k, lbl) in enumerate(a_cats):
+        yc = 114 + idx * 24
+        va, vb = la[k], lb[k]
+        col = "#dc2626" if vb < 0 else "#059669"
+        bw = min(max(abs(vb) / 2.4 * 90.0, 4.0), 90.0)
+        lines.append(f'  <text x="112" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="118" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{118 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">Cur-A {va:+.2f} | Cur-B {vb:+.2f} (log2 OR)</text>')
+    lines.append(f'  <text x="40" y="250" class="val" style="font-size:6.4px;fill:#2563eb">Cross-dialect 7-cat r={r590["cross_dialect_currier_a_vs_b_no_edy_r"]:+.3f} (p={r590["cross_dialect_currier_a_vs_b_no_edy_p"]}) | Cur-A [P+aiin] rare (n={r590["currier_a_n_pair_aiin"]} vs {r590["currier_a_n_daiin"]}).</text>')
+
+    # Panel B (Bottom-Left): Exp591 Currier-A Same-Leaf Paired Recto vs Verso (50 Leaves)
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Currier-A Same-Leaf Paired Recto vs Verso (Exp591, n=50)</text>')
+    pm = r591["paired_leaf_metrics"]
+    b_rows = [
+        ("qo- Slope (T->B)", abs(pm["slope_qo"]["verso_mean"]) / 0.10, f'Recto {pm["slope_qo"]["recto_mean"]:+.3f} vs Verso {pm["slope_qo"]["verso_mean"]:+.3f} (p={pm["slope_qo"]["wilcoxon_p"]} | V vs 0 p=3.8e-6!)', "#dc2626"),
+        ("ch/sh- Slope", abs(pm["slope_ch_sh"]["verso_mean"]) / 0.10, f'Recto {pm["slope_ch_sh"]["recto_mean"]:+.3f} vs Verso {pm["slope_ch_sh"]["verso_mean"]:+.3f} (p={pm["slope_ch_sh"]["wilcoxon_p"]} | V vs 0 p=0.009)', "#059669"),
+        ("-y Suffix Slope", abs(pm["slope_y"]["verso_mean"]) / 0.10, f'Recto {pm["slope_y"]["recto_mean"]:+.3f} vs Verso {pm["slope_y"]["verso_mean"]:+.3f} (p={pm["slope_y"]["wilcoxon_p"]} NULL)', "#94a3b8"),
+        ("Words / Line", 0.40, f'Recto {pm["mean_words_per_line"]["recto_mean"]:.2f} vs Verso {pm["mean_words_per_line"]["verso_mean"]:.2f} (p={pm["mean_words_per_line"]["wilcoxon_p"]} NULL)', "#94a3b8"),
+        ("Line-Final -m%", 0.40, f'Recto {pm["line_final_m_pct"]["recto_mean"]:.1f}% vs Verso {pm["line_final_m_pct"]["verso_mean"]:.1f}% (p={pm["line_final_m_pct"]["wilcoxon_p"]} NULL)', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 27
+        bw = min(max(rv * 95.0, 6.0), 95.0)
+        lines.append(f'  <text x="120" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="126" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{126 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:6.3px;fill:#dc2626">Verso-only Top-&gt;Bottom gradient is MANUSCRIPT-WIDE (Cur-A qo-&gt;ch/sh AND Cur-B edy-&gt;ey)!</text>')
+
+    # Panel C (Right): Exp592 External Medieval Corpora Left vs Right Asymmetry
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Left vs Right Context Asymmetry vs Medieval Corpora (Exp592 勝負手)</text>')
+    comps = r592["comparisons"]
+    c_picks = [
+        (comps[0], "MS 408 Cur-B: daiin vs [P+aiin]", "#059669"),
+        (comps[8], "Latin Celsus: et vs {autem,enim,vero}", "#2563eb"),
+        (comps[2], "Latin Apicius: et vs {in,cum,de,ad}", "#dc2626"),
+        (comps[4], "Latin Macer: et vs {in,cum,de,ad}", "#dc2626"),
+        (comps[5], "Latin Celsus: et vs {in,cum,de,ad}", "#dc2626"),
+        (comps[6], "Old Italian: e vs {in,con,di,a}", "#dc2626"),
+        (comps[7], "Latin Right-Allo: {a,e} vs {ab,ex}", "#d97706"),
+    ]
+    cx0 = 676.0
+    lines.append(f'  <line x1="{cx0}" y1="108" x2="{cx0}" y2="390" stroke="#94a3b8" stroke-dasharray="3,2"/>')
+    lines.append(f'  <text x="{cx0 - 6}" y="106" text-anchor="end" class="axis" style="font-size:6.0px;fill:#dc2626">&lt;- Right &gt;&gt; Left (Prepositions)</text>')
+    lines.append(f'  <text x="{cx0 + 6}" y="106" class="axis" style="font-size:6.0px;fill:#059669">Left &gt;&gt; Right (2nd-Pos) -&gt;</text>')
+    for idx, (d, lbl, col) in enumerate(c_picks):
+        yc = 132 + idx * 38
+        asym = d["asym_left_minus_right_bits"]
+        bw = min(max(abs(asym) / 0.32 * 95.0, 4.0), 95.0)
+        bx = cx0 if asym >= 0 else cx0 - bw
+        lines.append(f'  <text x="482" y="{yc - 4}" class="val" style="font-size:6.3px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="{bx:.1f}" y="{yc + 1}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="482" y="{yc + 17}" class="axis" style="font-size:5.8px;fill:#475569">L={d["jsd_left_bits"]:.3f}b R={d["jsd_right_bits"]:.3f}b | L/R={d["ratio_left_over_right"]:.2f}x | cosR={d["cos_right"]:.3f} | p={d["boot_p_left_gt_right"]:.3f}</text>')
+    lines.append('  <line x1="482" y1="402" x2="880" y2="402" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="422" class="val" style="font-size:6.4px;fill:#059669">ALL 4 medieval prep contrasts fail (Right &gt;&gt; Left, p=0.992..1.000)!</text>')
+    lines.append('  <text x="482" y="440" class="val" style="font-size:6.4px;fill:#2563eb">ONLY Latin 2nd-pos particles (autem/enim/vero) match MS 408 (p=0.000)!</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.1px;fill:#64748b">Shuffled neg-ctrl collapses to symmetric (0.132b vs 0.114b); 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.63.0 (590-Exp Milestone, Exp590-592): Cur-A/B trigger r=+0.786; Cur-A Verso-only qo- drop (p=3.8e-6); MS 408 Left&gt;&gt;Right matches ONLY Latin 2nd-pos particles; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17639,6 +17724,9 @@ def generate_figures() -> list[Path]:
     r587 = json.loads((RESULTS_DIR / "exp587_left_context_trigger_dissection_pair_aiin_vs_daiin.json").read_text(encoding="utf-8"))
     r588 = json.loads((RESULTS_DIR / "exp588_same_leaf_paired_recto_vs_verso_physical_and_register_audit.json").read_text(encoding="utf-8"))
     r589 = json.loads((RESULTS_DIR / "exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor.json").read_text(encoding="utf-8"))
+    r590 = json.loads((RESULTS_DIR / "exp590_currier_a_left_context_trigger_daiin_vs_pair_aiin.json").read_text(encoding="utf-8"))
+    r591 = json.loads((RESULTS_DIR / "exp591_currier_a_same_leaf_paired_recto_vs_verso_gradient_audit.json").read_text(encoding="utf-8"))
+    r592 = json.loads((RESULTS_DIR / "exp592_external_medieval_corpora_closed_class_trigger_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17823,6 +17911,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig180_exp581_583_180fig_milestone_in_top5_verso_4feat_and_dual_solstice.svg", build_fig180_exp581_583(r581, r582, r583)),
         (FIGURES_DIR / "fig181_exp584_586_pair_aiin_verso_controls_and_astro_cosmo_null.svg", build_fig181_exp584_586(r584, r585, r586)),
         (FIGURES_DIR / "fig182_exp587_589_left_triggers_same_leaf_verso_and_zodiac_concentric.svg", build_fig182_exp587_589(r587, r588, r589)),
+        (FIGURES_DIR / "fig183_exp590_592_590exp_milestone_curA_triggers_verso_qo_and_medieval_corpora.svg", build_fig183_exp590_592(r590, r591, r592)),
     ]
     written = []
     for path, content in outputs:

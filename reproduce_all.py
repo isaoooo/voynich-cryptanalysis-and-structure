@@ -605,6 +605,9 @@ from exp586_zodiac_dual_solstice_anchor_zeroshot_projection_to_astro_cosmo_diagr
 from exp587_left_context_trigger_dissection_pair_aiin_vs_daiin import run_exp587
 from exp588_same_leaf_paired_recto_vs_verso_physical_and_register_audit import run_exp588
 from exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor import run_exp589
+from exp590_currier_a_left_context_trigger_daiin_vs_pair_aiin import run_exp590
+from exp591_currier_a_same_leaf_paired_recto_vs_verso_gradient_audit import run_exp591
+from exp592_external_medieval_corpora_closed_class_trigger_showdown import run_exp592
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -614,7 +617,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.62.0 — 589 Experiments, 182 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.63.0 — 592 Experiments, 183 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1221,6 +1224,9 @@ def main():
     r587 = run_exp587()
     r588 = run_exp588()
     r589 = run_exp589()
+    r590 = run_exp590()
+    r591 = run_exp591()
+    r592 = run_exp592()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2015,6 +2021,9 @@ def main():
             "exp587_left_trigger_oe_r": r587["blind_odd_even_left_log_or_r"],
             "exp588_same_leaf_slope_p": r588["paired_recto_vs_verso"]["edy_slope"]["wilcoxon_p"],
             "exp589_outer_nymphs_ve_or": r589["concentric_layers"]["OUTER_NYMPHS"]["ve_or"],
+            "exp590_curA_vs_B_no_edy_r": r590["cross_dialect_currier_a_vs_b_no_edy_r"],
+            "exp591_curA_verso_qo_slope": r591["paired_leaf_metrics"]["slope_qo"]["verso_mean"],
+            "exp592_ms408_left_minus_right_bits": r592["comparisons"][0]["asym_left_minus_right_bits"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

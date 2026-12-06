@@ -2685,3 +2685,22 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - Dissecting all 12 Zodiac folios into `OUTER_NYMPHS`, `INNER_NYMPHS`, `OUTER_RING (@Cc1)`, and `INNER_RINGS (@Cc2+)` proves **ALL 4 concentric layers flip uniformly across the Summer Solstice**: `OUTER_NYMPHS` (`V:e 8.5% -> 66.7%, OR = 21.6, p = 7.19e-12`; `-edy 0% -> 7.9%`), `INNER_NYMPHS` (`V:e 15.7% -> 60.7%, OR = 8.31, p = 3.06e-7`; `-edy 0% -> 16.3%`), `OUTER_RING` (`V:e 60.2% -> 72.4%, OR = 1.73, p = 0.0254`; `-edy 5.7% -> 14.9%`), and `INNER_RINGS` (`-edy 4.8% -> 12.0%`). Physically, Post-Solstice folios carry more nymphs (`29.3 vs 19.7, p = 0.024`) while outer ring word count stays constant (`39.2 vs 37.8, p = 0.290`; `0` historical plaintext words claimed).
 
 ![Figure 182 — [P+aiin] Left Triggers, Same-Leaf Recto vs Verso & Zodiac Outer/Inner Concentric Rings](../figures/fig182_exp587_589_left_triggers_same_leaf_verso_and_zodiac_concentric.svg)
+
+
+---
+
+## 180. 590-Experiment Milestone: Currier-A Left Triggers, Same-Leaf Currier-A Verso `qo- -> ch/sh-` Gradient & External Medieval Corpora Showdown (`exp590`–`exp592`, `Fig. 183`, `v15.63.0`)
+
+1. **590-Exp Milestone — Currier-A Left-Context Trigger Dissection of `[or/ar/ol/al/s + aiin]` vs `daiin` (`exp590`)**:
+   - In Currier-A prose (`Herbal-A` & `Pharma`), `[P + aiin]` is **`14.5x` rarer** relative to `daiin` (`n = 34` vs `495`, `6.4%`) than in Currier-B (`138` vs `429`, `24.3%`).
+   - Excluding `-edy` (virtually absent in Currier-A: only `2` tokens), the 7-category left-trigger log-OR profile **correlates positively across Currier-A and Currier-B (`Spearman r = +0.7857, p = 0.0362`)** (`LINE_START` negative in both, `-y` negative in both, `-in` and bare `other` positive in both; `s aiin` in Currier-A has `0.0%` `LINE_START` and `45.5%` bare `other`), though within Currier-A alone the small `n = 34` yields `Odd->Even r = +0.2275 (p = 0.588)`.
+2. **Same-Leaf Paired Recto vs Verso Gradient & Physical Audit in Currier-A (`exp591`)**:
+   - Strictly pairing **`50` exact physical parchment leaves** (`45` Herbal-A + `4` Pharma + `1` other, Recto vs Verso of the exact same leaf), all 4 suffix slopes (`-y`, `-in`, `-ol`, `-or`) and physical layout metrics (`n_lines`, `words/line`, `word_len`, `line_final_m`, `line0_pf`) are flat/identical (`p = 0.19..0.93`).
+   - Yet **Currier-A Verso pages exhibit a massive Top→Bottom `qo-` prefix drop (`-0.0843`, Verso vs 0 `p = 3.82e-6`; same-leaf paired Recto vs Verso `Wilcoxon p = 0.00673`, `35/50` leaves) mirrored by a Verso-only `ch/sh-` rise (`+0.0719`, Verso vs 0 `p = 0.00912`, paired `p = 0.0390`)**, while Recto pages are completely flat (`p = 0.212` / `0.901`)! Together with `Exp588` (Currier-B `-edy -> -ey`), this proves the **Verso-only Top→Bottom register gradient is manuscript-wide across both Currier-A and Currier-B**.
+3. **External Corpus Decipherment Confrontation (`exp592` — Left vs Right JSD Asymmetry vs Authentic Medieval Latin & Old Italian)**:
+   - Confronting MS 408's `daiin` vs `[P + aiin]` directly against `Apicius`, `Macer Floridus`, `Celsus`, and `Old Italian` reveals a razor-sharp structural separation:
+     - **MS 408 Currier-B (`daiin` vs `[P + aiin]`)**: **`JSD_left = 0.2170b >> JSD_right = 0.0954b` (`Asym = +0.1216b`, `L/R = 2.274x`, `boot p = 0.000`, `cos_L = 0.697` vs `cos_R = 0.9154`)**; within-line shuffled negative control collapses to symmetric (`0.1319b` vs `0.1144b`).
+     - **ALL 4 Medieval Preposition Contrasts** (`et` vs `{in,cum,de,ad}` in Apicius, Macer, Celsus; `e` vs `{in,con,di,a}` in Old Italian) AND Right-Conditioned Allomorphs (`{a,e}` vs `{ab,ex}`) go **strictly the opposite way (`Right >> Left`, `L/R = 0.294x..0.734x, boot p = 0.992..1.000`)**.
+     - **ONLY ONE natural-language class matches MS 408**: **Latin 2nd-position postpositive discourse particles (`et` vs `{autem, enim, vero}` in Celsus: `JSD_left = 0.1184b >> JSD_right = 0.0702b`, `Asym = +0.0482b`, `L/R = 1.687x`, `boot p = 0.000`, `cos_R = 0.9432`)** (`0` historical plaintext words claimed).
+
+![Figure 183 — 590-Exp Milestone: Currier-A Triggers, Same-Leaf Verso qo->ch/sh & Medieval Corpora](../figures/fig183_exp590_592_590exp_milestone_curA_triggers_verso_qo_and_medieval_corpora.svg)

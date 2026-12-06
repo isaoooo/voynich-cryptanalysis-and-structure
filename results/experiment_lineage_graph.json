@@ -1,18 +1,18 @@
 {
-  "version": "15.62.0",
+  "version": "15.63.0",
   "is_dag_verified": true,
-  "n_nodes": 589,
-  "n_edges": 851,
+  "n_nodes": 592,
+  "n_edges": 855,
   "status_counts": {
     "refuted": 40,
-    "supported": 461,
-    "null": 70,
+    "supported": 463,
+    "null": 71,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 706,
+    "derived_from": 709,
     "refutes": 15,
-    "synthesizes": 106,
+    "synthesizes": 107,
     "narrows": 24
   },
   "theme_labels_ja": {
@@ -19631,6 +19631,11 @@
           "exp_id": "Exp587",
           "exp_num": 587,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp592",
+          "exp_num": 592,
+          "relation": "derived_from"
         }
       ]
     },
@@ -19718,7 +19723,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp590",
+          "exp_num": 590,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp592",
+          "exp_num": 592,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp588",
@@ -19746,7 +19762,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp591",
+          "exp_num": 591,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp589",
@@ -19772,6 +19794,80 @@
           "exp_id": "Exp586",
           "exp_num": 586,
           "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp590",
+      "exp_num": 590,
+      "title": "Exp590: 590-Exp Milestone — Currier-A Left-Context Trigger Dissection of [or/ar/ol/al/s + aiin] vs daiin",
+      "headline": "Exp590: 590-EXPERIMENT MILESTONE — Currier-A Left-Context Trigger Dissection of `[or/ar/ol/al/s + aiin]` vs Single-Word `daiin` (Cross-Dialect Test of Exp587).",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "null",
+      "status_reason": "Primary positive claim(s) did not survive BH-FDR < 0.05 (0/1)",
+      "figure": "Fig. 183",
+      "script": "src/exp590_currier_a_left_context_trigger_daiin_vs_pair_aiin.py",
+      "parents": [
+        {
+          "exp_id": "Exp587",
+          "exp_num": 587,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp591",
+      "exp_num": 591,
+      "title": "Exp591: Same-Leaf Paired Recto vs Verso Gradient & Physical Audit in Currier-A (Herbal-A & Pharma)",
+      "headline": "Exp591: Same-Leaf Paired Recto vs Verso Gradient & Physical Audit in Currier-A (Herbal-A & Pharma). Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/3) alongside 1 negative/null control(s)",
+      "figure": "Fig. 183",
+      "script": "src/exp591_currier_a_same_leaf_paired_recto_vs_verso_gradient_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp588",
+          "exp_num": 588,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp592",
+      "exp_num": 592,
+      "title": "Exp592 (External Decipherment Confrontation): MS 408 Closed-Class Left>>Right Asymmetry vs Authentic Medieval Latin & Old Italian",
+      "headline": "Exp592 (External Corpus Decipherment Confrontation / 勝負手) Direct Head-to-Head Confrontation of MS 408's Closed-Class Function-Word Split",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 183",
+      "script": "src/exp592_external_medieval_corpora_closed_class_trigger_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp584",
+          "exp_num": 584,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp587",
+          "exp_num": 587,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -27420,6 +27516,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp584",
+      "target": "Exp592",
+      "source_num": 584,
+      "target_num": 592,
+      "relation": "derived_from",
+      "note": "Cited in Exp592 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp585",
       "target": "Exp588",
       "source_num": 585,
@@ -27436,6 +27541,33 @@
       "relation": "derived_from",
       "note": "Cited in Exp589 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp587",
+      "target": "Exp590",
+      "source_num": 587,
+      "target_num": 590,
+      "relation": "derived_from",
+      "note": "590-Exp Milestone: Currier-A [P+aiin] is 14.5x rarer (n=34 vs 495) yet non-edy left triggers correlate with Currier-B (r=+0.786, p=0.036)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp587",
+      "target": "Exp592",
+      "source_num": 587,
+      "target_num": 592,
+      "relation": "synthesizes",
+      "note": "External Medieval Corpora Confrontation: MS 408 Left>>Right JSD asymmetry (2.27x, p=0.000) refutes 4/4 Latin/Italian prep contrasts and matches ONLY Latin 2nd-pos particles (autem/enim/vero, 1.69x)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp588",
+      "target": "Exp591",
+      "source_num": 588,
+      "target_num": 591,
+      "relation": "derived_from",
+      "note": "50 same-leaf Currier-A pairs reveal manuscript-wide Verso-only Top->Bottom qo- drop (p=3.8e-6, paired p=0.0067) & ch/sh- rise (p=0.039)",
+      "evidence_source": "curated"
     }
   ]
 }

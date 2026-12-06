@@ -1,0 +1,139 @@
+{
+  "experiment": "Exp591: Same-Leaf Paired Recto vs Verso Gradient & Physical Audit in Currier-A (Herbal-A & Pharma)",
+  "n_paired_leaves": 50,
+  "n_herbal_a_leaves": 45,
+  "n_pharma_leaves": 4,
+  "paired_leaf_metrics": {
+    "slope_y": {
+      "recto_mean": -0.0255,
+      "verso_mean": -0.0526,
+      "diff_verso_minus_recto": -0.0272,
+      "n_verso_gt_recto": 22,
+      "wilcoxon_p": 0.5086,
+      "recto_vs_zero_p": 0.3137,
+      "verso_vs_zero_p": 0.1876
+    },
+    "slope_in": {
+      "recto_mean": 0.0004,
+      "verso_mean": 0.0175,
+      "diff_verso_minus_recto": 0.0171,
+      "n_verso_gt_recto": 25,
+      "wilcoxon_p": 0.5786,
+      "recto_vs_zero_p": 1.0,
+      "verso_vs_zero_p": 0.4295
+    },
+    "slope_ol": {
+      "recto_mean": 0.025,
+      "verso_mean": 0.0122,
+      "diff_verso_minus_recto": -0.0128,
+      "n_verso_gt_recto": 23,
+      "wilcoxon_p": 0.5918,
+      "recto_vs_zero_p": 0.2551,
+      "verso_vs_zero_p": 0.7018
+    },
+    "slope_or": {
+      "recto_mean": -0.0173,
+      "verso_mean": -0.0171,
+      "diff_verso_minus_recto": 0.0002,
+      "n_verso_gt_recto": 23,
+      "wilcoxon_p": 0.7304,
+      "recto_vs_zero_p": 0.3847,
+      "verso_vs_zero_p": 0.5315
+    },
+    "slope_qo": {
+      "recto_mean": -0.0168,
+      "verso_mean": -0.0843,
+      "diff_verso_minus_recto": -0.0675,
+      "n_verso_gt_recto": 15,
+      "wilcoxon_p": 0.00673,
+      "recto_vs_zero_p": 0.2115,
+      "verso_vs_zero_p": 3.821e-06
+    },
+    "slope_ch_sh": {
+      "recto_mean": -0.0092,
+      "verso_mean": 0.0719,
+      "diff_verso_minus_recto": 0.0811,
+      "n_verso_gt_recto": 31,
+      "wilcoxon_p": 0.03902,
+      "recto_vs_zero_p": 0.901,
+      "verso_vs_zero_p": 0.009117
+    },
+    "n_lines": {
+      "recto_mean": 13.8,
+      "verso_mean": 13.5,
+      "diff_verso_minus_recto": -0.3,
+      "n_verso_gt_recto": 20,
+      "wilcoxon_p": 0.7302
+    },
+    "n_paragraphs": {
+      "recto_mean": 2.16,
+      "verso_mean": 1.86,
+      "diff_verso_minus_recto": -0.3,
+      "n_verso_gt_recto": 7,
+      "wilcoxon_p": 0.02021
+    },
+    "total_tokens": {
+      "recto_mean": 97.98,
+      "verso_mean": 91.72,
+      "diff_verso_minus_recto": -6.26,
+      "n_verso_gt_recto": 17,
+      "wilcoxon_p": 0.06404
+    },
+    "mean_words_per_line": {
+      "recto_mean": 7.3072,
+      "verso_mean": 7.0208,
+      "diff_verso_minus_recto": -0.2863,
+      "n_verso_gt_recto": 19,
+      "wilcoxon_p": 0.1876
+    },
+    "mean_word_len": {
+      "recto_mean": 4.7722,
+      "verso_mean": 4.7558,
+      "diff_verso_minus_recto": -0.0164,
+      "n_verso_gt_recto": 24,
+      "wilcoxon_p": 0.6051
+    },
+    "line_final_m_pct": {
+      "recto_mean": 10.479,
+      "verso_mean": 9.0184,
+      "diff_verso_minus_recto": -1.4605,
+      "n_verso_gt_recto": 14,
+      "wilcoxon_p": 0.3458
+    },
+    "line0_pf_pct": {
+      "recto_mean": 23.4716,
+      "verso_mean": 24.693,
+      "diff_verso_minus_recto": 1.2215,
+      "n_verso_gt_recto": 22,
+      "wilcoxon_p": 0.7428
+    },
+    "y_pct": {
+      "recto_mean": 30.7145,
+      "verso_mean": 28.505,
+      "diff_verso_minus_recto": -2.2095,
+      "n_verso_gt_recto": 19,
+      "wilcoxon_p": 0.2491
+    },
+    "in_pct": {
+      "recto_mean": 15.4205,
+      "verso_mean": 16.2255,
+      "diff_verso_minus_recto": 0.805,
+      "n_verso_gt_recto": 26,
+      "wilcoxon_p": 0.4772
+    },
+    "ol_pct": {
+      "recto_mean": 12.6626,
+      "verso_mean": 12.7859,
+      "diff_verso_minus_recto": 0.1234,
+      "n_verso_gt_recto": 27,
+      "wilcoxon_p": 0.9314
+    },
+    "or_pct": {
+      "recto_mean": 10.081,
+      "verso_mean": 9.9229,
+      "diff_verso_minus_recto": -0.1582,
+      "n_verso_gt_recto": 23,
+      "wilcoxon_p": 0.6501
+    }
+  }
+}

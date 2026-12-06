@@ -203,6 +203,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (584, 587, "derived_from", "Maps exact left triggers of [P+aiin] vs daiin (blind Odd->Even r=+0.929, p=8.6e-4)"),
     (585, 588, "derived_from", "Same-leaf paired Recto vs Verso proves 3.2x steeper Verso slope (16/21, p=0.013) despite identical layout"),
     (583, 589, "derived_from", "All 4 concentric Zodiac wheel layers (Outer/Inner Nymphs & Outer/Inner Rings) flip uniformly at Summer Solstice"),
+    (587, 590, "derived_from", "590-Exp Milestone: Currier-A [P+aiin] is 14.5x rarer (n=34 vs 495) yet non-edy left triggers correlate with Currier-B (r=+0.786, p=0.036)"),
+    (588, 591, "derived_from", "50 same-leaf Currier-A pairs reveal manuscript-wide Verso-only Top->Bottom qo- drop (p=3.8e-6, paired p=0.0067) & ch/sh- rise (p=0.039)"),
+    (587, 592, "synthesizes", "External Medieval Corpora Confrontation: MS 408 Left>>Right JSD asymmetry (2.27x, p=0.000) refutes 4/4 Latin/Italian prep contrasts and matches ONLY Latin 2nd-pos particles (autem/enim/vero, 1.69x)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

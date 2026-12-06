@@ -467,6 +467,9 @@ def sync_paper_numbers() -> Path:
     r587 = load("exp587_left_context_trigger_dissection_pair_aiin_vs_daiin.json")
     r588 = load("exp588_same_leaf_paired_recto_vs_verso_physical_and_register_audit.json")
     r589 = load("exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor.json")
+    r590 = load("exp590_currier_a_left_context_trigger_daiin_vs_pair_aiin.json")
+    r591 = load("exp591_currier_a_same_leaf_paired_recto_vs_verso_gradient_audit.json")
+    r592 = load("exp592_external_medieval_corpora_closed_class_trigger_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1101,6 +1104,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveEightSevenOeR}}{{{r587['blind_odd_even_left_log_or_r']:+.4f}}}",
         f"\\newcommand{{\\ExpFiveEightEightSlopeP}}{{{r588['paired_recto_vs_verso']['edy_slope']['wilcoxon_p']:.4f}}}",
         f"\\newcommand{{\\ExpFiveEightNineOutVeOr}}{{{r589['concentric_layers']['OUTER_NYMPHS']['ve_or']:.1f}}}",
+        f"\\newcommand{{\\ExpFiveNineZeroABNoEdyR}}{{{r590['cross_dialect_currier_a_vs_b_no_edy_r']:.3f}}}",
+        f"\\newcommand{{\\ExpFiveNineOneVersoQoSlope}}{{{r591['paired_leaf_metrics']['slope_qo']['verso_mean']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveNineTwoMsAsym}}{{{r592['comparisons'][0]['asym_left_minus_right_bits']:.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

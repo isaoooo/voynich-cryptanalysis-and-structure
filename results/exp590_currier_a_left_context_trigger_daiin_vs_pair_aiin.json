@@ -1,0 +1,143 @@
+{
+  "experiment": "Exp590: 590-Exp Milestone — Currier-A Left-Context Trigger Dissection of [or/ar/ol/al/s + aiin] vs daiin",
+  "currier_a_n_pair_aiin": 34,
+  "currier_a_n_daiin": 495,
+  "currier_a_blind_odd_even_r": 0.2275,
+  "currier_a_blind_odd_even_p": 0.5878,
+  "cross_dialect_currier_a_vs_b_all8_r": 0.4762,
+  "cross_dialect_currier_a_vs_b_all8_p": 0.2329,
+  "cross_dialect_currier_a_vs_b_no_edy_r": 0.7857,
+  "cross_dialect_currier_a_vs_b_no_edy_p": 0.03624,
+  "currier_a_log_or_by_cat": {
+    "LINE_START": -0.397,
+    "edy": 1.393,
+    "ey": -0.048,
+    "in": 1.599,
+    "or": 0.182,
+    "ol": 0.068,
+    "y": -0.752,
+    "other": 0.277
+  },
+  "currier_b_log_or_by_cat": {
+    "LINE_START": -2.168,
+    "edy": -1.734,
+    "ey": 0.252,
+    "in": 1.971,
+    "or": 1.815,
+    "ol": -0.644,
+    "y": -0.452,
+    "other": 0.951
+  },
+  "currier_a_preceding_qo": {
+    "pair_pct": 16.13,
+    "daiin_pct": 11.72,
+    "fisher_or": 1.448,
+    "fisher_p": 0.4022
+  },
+  "currier_a_preceding_ch_sh": {
+    "pair_pct": 35.48,
+    "daiin_pct": 33.1,
+    "fisher_or": 1.111,
+    "fisher_p": 0.8441
+  },
+  "currier_a_left_trigger_table": [
+    {
+      "left_category": "other",
+      "pair_pct": 35.29,
+      "daiin_pct": 27.27,
+      "pair_n": 12,
+      "daiin_n": 135,
+      "fisher_or_pair_over_daiin": 1.455,
+      "fisher_p": 0.3251
+    },
+    {
+      "left_category": "y",
+      "pair_pct": 11.76,
+      "daiin_pct": 20.0,
+      "pair_n": 4,
+      "daiin_n": 99,
+      "fisher_or_pair_over_daiin": 0.533,
+      "fisher_p": 0.3686
+    },
+    {
+      "left_category": "in",
+      "pair_pct": 2.94,
+      "daiin_pct": 1.21,
+      "pair_n": 1,
+      "daiin_n": 6,
+      "fisher_or_pair_over_daiin": 2.47,
+      "fisher_p": 0.3736
+    },
+    {
+      "left_category": "or",
+      "pair_pct": 8.82,
+      "daiin_pct": 8.08,
+      "pair_n": 3,
+      "daiin_n": 40,
+      "fisher_or_pair_over_daiin": 1.101,
+      "fisher_p": 0.75
+    },
+    {
+      "left_category": "LINE_START",
+      "pair_pct": 8.82,
+      "daiin_pct": 12.12,
+      "pair_n": 3,
+      "daiin_n": 60,
+      "fisher_or_pair_over_daiin": 0.702,
+      "fisher_p": 0.7852
+    },
+    {
+      "left_category": "ol",
+      "pair_pct": 23.53,
+      "daiin_pct": 21.41,
+      "pair_n": 8,
+      "daiin_n": 106,
+      "fisher_or_pair_over_daiin": 1.129,
+      "fisher_p": 0.8292
+    },
+    {
+      "left_category": "edy",
+      "pair_pct": 0.0,
+      "daiin_pct": 0.4,
+      "pair_n": 0,
+      "daiin_n": 2,
+      "fisher_or_pair_over_daiin": 0.0,
+      "fisher_p": 1.0
+    },
+    {
+      "left_category": "ey",
+      "pair_pct": 8.82,
+      "daiin_pct": 9.49,
+      "pair_n": 3,
+      "daiin_n": 47,
+      "fisher_or_pair_over_daiin": 0.922,
+      "fisher_p": 1.0
+    }
+  ],
+  "currier_a_particle_breakdown": {
+    "or": {
+      "n": 10,
+      "line_start_pct": 30.0,
+      "other_pct": 10.0,
+      "y_pct": 10.0
+    },
+    "s": {
+      "n": 22,
+      "line_start_pct": 0.0,
+      "other_pct": 45.5,
+      "y_pct": 13.6
+    },
+    "ar": {
+      "n": 1,
+      "line_start_pct": 0.0,
+      "other_pct": 0.0,
+      "y_pct": 0.0
+    },
+    "ol_al": {
+      "n": 1,
+      "line_start_pct": 0.0,
+      "other_pct": 100.0,
+      "y_pct": 0.0
+    }
+  }
+}

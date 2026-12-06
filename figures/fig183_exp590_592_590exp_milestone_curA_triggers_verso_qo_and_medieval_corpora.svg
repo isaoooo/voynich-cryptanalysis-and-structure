@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 183 (590-Exp Milestone): Currier-A Left Triggers (Exp590), Same-Leaf Verso qo-&gt;ch/sh (Exp591) &amp; Medieval Corpora (Exp592)">
+  <title>Figure 183 (590-Exp Milestone): Currier-A Left Triggers (Exp590), Same-Leaf Verso qo-&gt;ch/sh (Exp591) &amp; Medieval Corpora (Exp592)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 183 (590-Exp Milestone) — Currier-A Triggers (Exp590), Verso qo-&gt;ch/sh (Exp591) &amp; Medieval Corpora (Exp592)</text>
+  <text x="28" y="54" class="note">Currier-A/B left-trigger r=+0.786 | Currier-A Verso-only qo- drop (p=3.8e-6) | MS 408 Left&gt;&gt;Right matches Latin 2nd-pos particles ONLY</text>
+  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Currier-A vs Currier-B Left-Trigger Profile (Exp590)</text>
+  <text x="112" y="118" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">LINE_START</text>
+  <rect x="118" y="109" width="81.3" height="8" rx="2" fill="#dc2626"/>
+  <text x="204.3" y="118" class="val" style="font-size:6.1px;fill:#dc2626">Cur-A -0.40 | Cur-B -2.17 (log2 OR)</text>
+  <text x="112" y="142" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-y</text>
+  <rect x="118" y="133" width="17.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="139.9" y="142" class="val" style="font-size:6.1px;fill:#dc2626">Cur-A -0.75 | Cur-B -0.45 (log2 OR)</text>
+  <text x="112" y="166" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">bare/other</text>
+  <rect x="118" y="157" width="35.7" height="8" rx="2" fill="#059669"/>
+  <text x="158.7" y="166" class="val" style="font-size:6.1px;fill:#059669">Cur-A +0.28 | Cur-B +0.95 (log2 OR)</text>
+  <text x="112" y="190" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-or</text>
+  <rect x="118" y="181" width="68.1" height="8" rx="2" fill="#059669"/>
+  <text x="191.1" y="190" class="val" style="font-size:6.1px;fill:#059669">Cur-A +0.18 | Cur-B +1.81 (log2 OR)</text>
+  <text x="112" y="214" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">-in</text>
+  <rect x="118" y="205" width="73.9" height="8" rx="2" fill="#059669"/>
+  <text x="196.9" y="214" class="val" style="font-size:6.1px;fill:#059669">Cur-A +1.60 | Cur-B +1.97 (log2 OR)</text>
+  <text x="40" y="250" class="val" style="font-size:6.4px;fill:#2563eb">Cross-dialect 7-cat r=+0.786 (p=0.03624) | Cur-A [P+aiin] rare (n=34 vs 495).</text>
+  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Currier-A Same-Leaf Paired Recto vs Verso (Exp591, n=50)</text>
+  <text x="120" y="326" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">qo- Slope (T->B)</text>
+  <rect x="126" y="317" width="80.1" height="8" rx="2" fill="#dc2626"/>
+  <text x="211.1" y="326" class="val" style="font-size:5.8px;fill:#dc2626">Recto -0.017 vs Verso -0.084 (p=0.00673 | V vs 0 p=3.8e-6!)</text>
+  <text x="120" y="353" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">ch/sh- Slope</text>
+  <rect x="126" y="344" width="68.3" height="8" rx="2" fill="#059669"/>
+  <text x="199.3" y="353" class="val" style="font-size:5.8px;fill:#059669">Recto -0.009 vs Verso +0.072 (p=0.03902 | V vs 0 p=0.009)</text>
+  <text x="120" y="380" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">-y Suffix Slope</text>
+  <rect x="126" y="371" width="50.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="181.0" y="380" class="val" style="font-size:5.8px;fill:#94a3b8">Recto -0.025 vs Verso -0.053 (p=0.5086 NULL)</text>
+  <text x="120" y="407" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">Words / Line</text>
+  <rect x="126" y="398" width="38.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="169.0" y="407" class="val" style="font-size:5.8px;fill:#94a3b8">Recto 7.31 vs Verso 7.02 (p=0.1876 NULL)</text>
+  <text x="120" y="434" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">Line-Final -m%</text>
+  <rect x="126" y="425" width="38.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="169.0" y="434" class="val" style="font-size:5.8px;fill:#94a3b8">Recto 10.5% vs Verso 9.0% (p=0.3458 NULL)</text>
+  <text x="40" y="458" class="val" style="font-size:6.3px;fill:#dc2626">Verso-only Top-&gt;Bottom gradient is MANUSCRIPT-WIDE (Cur-A qo-&gt;ch/sh AND Cur-B edy-&gt;ey)!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Left vs Right Context Asymmetry vs Medieval Corpora (Exp592 勝負手)</text>
+  <line x1="676.0" y1="108" x2="676.0" y2="390" stroke="#94a3b8" stroke-dasharray="3,2"/>
+  <text x="670.0" y="106" text-anchor="end" class="axis" style="font-size:6.0px;fill:#dc2626">&lt;- Right &gt;&gt; Left (Prepositions)</text>
+  <text x="682.0" y="106" class="axis" style="font-size:6.0px;fill:#059669">Left &gt;&gt; Right (2nd-Pos) -&gt;</text>
+  <text x="482" y="128" class="val" style="font-size:6.3px;fill:#059669">MS 408 Cur-B: daiin vs [P+aiin]</text>
+  <rect x="676.0" y="133" width="36.1" height="8" rx="1.5" fill="#059669"/>
+  <text x="482" y="149" class="axis" style="font-size:5.8px;fill:#475569">L=0.217b R=0.095b | L/R=2.27x | cosR=0.915 | p=0.000</text>
+  <text x="482" y="166" class="val" style="font-size:6.3px;fill:#2563eb">Latin Celsus: et vs {autem,enim,vero}</text>
+  <rect x="676.0" y="171" width="14.3" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="482" y="187" class="axis" style="font-size:5.8px;fill:#475569">L=0.118b R=0.070b | L/R=1.69x | cosR=0.943 | p=0.000</text>
+  <text x="482" y="204" class="val" style="font-size:6.3px;fill:#dc2626">Latin Apicius: et vs {in,cum,de,ad}</text>
+  <rect x="649.6" y="209" width="26.4" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="482" y="225" class="axis" style="font-size:5.8px;fill:#475569">L=0.246b R=0.335b | L/R=0.73x | cosR=0.709 | p=0.992</text>
+  <text x="482" y="242" class="val" style="font-size:6.3px;fill:#dc2626">Latin Macer: et vs {in,cum,de,ad}</text>
+  <rect x="584.0" y="247" width="92.0" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="482" y="263" class="axis" style="font-size:5.8px;fill:#475569">L=0.129b R=0.439b | L/R=0.29x | cosR=0.502 | p=1.000</text>
+  <text x="482" y="280" class="val" style="font-size:6.3px;fill:#dc2626">Latin Celsus: et vs {in,cum,de,ad}</text>
+  <rect x="663.7" y="285" width="12.3" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="482" y="301" class="axis" style="font-size:5.8px;fill:#475569">L=0.100b R=0.141b | L/R=0.71x | cosR=0.872 | p=1.000</text>
+  <text x="482" y="318" class="val" style="font-size:6.3px;fill:#dc2626">Old Italian: e vs {in,con,di,a}</text>
+  <rect x="632.0" y="323" width="44.0" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="482" y="339" class="axis" style="font-size:5.8px;fill:#475569">L=0.106b R=0.254b | L/R=0.42x | cosR=0.498 | p=1.000</text>
+  <text x="482" y="356" class="val" style="font-size:6.3px;fill:#d97706">Latin Right-Allo: {a,e} vs {ab,ex}</text>
+  <rect x="653.7" y="361" width="22.3" height="8" rx="1.5" fill="#d97706"/>
+  <text x="482" y="377" class="axis" style="font-size:5.8px;fill:#475569">L=0.089b R=0.164b | L/R=0.54x | cosR=0.900 | p=1.000</text>
+  <line x1="482" y1="402" x2="880" y2="402" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="422" class="val" style="font-size:6.4px;fill:#059669">ALL 4 medieval prep contrasts fail (Right &gt;&gt; Left, p=0.992..1.000)!</text>
+  <text x="482" y="440" class="val" style="font-size:6.4px;fill:#2563eb">ONLY Latin 2nd-pos particles (autem/enim/vero) match MS 408 (p=0.000)!</text>
+  <text x="482" y="458" class="axis" style="font-size:6.1px;fill:#64748b">Shuffled neg-ctrl collapses to symmetric (0.132b vs 0.114b); 0 plaintext.</text>
+  <text x="28" y="498" class="note">v15.63.0 (590-Exp Milestone, Exp590-592): Cur-A/B trigger r=+0.786; Cur-A Verso-only qo- drop (p=3.8e-6); MS 408 Left&gt;&gt;Right matches ONLY Latin 2nd-pos particles; 0 plaintext.</text>
+</svg>

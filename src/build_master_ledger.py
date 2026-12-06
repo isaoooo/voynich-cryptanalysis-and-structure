@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Closed_Class_In_Role_Across_CurrierA_vs_CurrierB",
-        "title_ja": "疑問1：Exp581/584/587でCurrier-Bの閉じた `-in` 機能語（`saiin / daiin / [P+aiin]`）の完璧な文法地図（左トリガー `O->E r=+0.929`）が確定した。では **Currier-A（薬草A）** の `daiin / [or/ar/s + aiin]` でもまったく同じ左トリガー・位置文法が成り立つか、それともA/Bで機能語の使い方が違うのか？（W4）",
-        "why_new_ja": "Currier AとBは同じ語根・5スロット骨格を共有する（A_EST_02）が、閉じた機能語クラス（`daiin` vs `[P+aiin]`）の左トリガーと行内スロットまでA/Bで完全一致するかは未検証。",
+        "id": "Q1_Verso_Only_Gradient_Root_Cause_Physical_Bifolium_vs_Visual_Cutout",
+        "title_ja": "疑問1：Exp588（Q20/Balneo `-edy→-ey`）とExp591（Herbal-A/Pharma `qo-→ch/sh-`, `p=3.8e-6`）の両方で**表（Recto）は平坦なのに裏（Verso）だけ上→下の語彙勾配が生じる**という全巻横断現象が確定した。では、Herbal-BやAstroでも同じ裏面勾配が出るのか、そして**二つ折り（Bifolium）の左ページ（Verso）と右ページ（Recto）の物理的見開き（Opening）で挿絵位置や書写順と連動しているのか**？（W4）",
+        "why_new_ja": "Currier-A（接頭辞 `qo-→ch/sh-`）とCurrier-B（接尾辞 `-edy→-ey`）の異種方言・異種書記の両方で「裏面だけ縦勾配」が出たため、方言固有の現象ではなく全手稿共通の物理的・編集的メカニズム（見開き左頁の執筆ルールや段落配置）を突き止める必要がある。",
     },
     {
-        "id": "Q2_Verso_Only_Gradient_In_HerbalA_and_Other_Sections",
-        "title_ja": "疑問2：Exp588で同一リーフの表裏レイアウトは完全同一なのに、Q20とBalneoの裏面（Verso）だけ上→下の `-edy→-ey` 勾配が3.2倍急（16/21葉, p=0.0127）と確定した。この「裏面だけの縦勾配」は、Currier-Aの薬草Aや薬学など他章の裏面でも（別の接尾辞・語長等で）起きるのか、それともQ20/Balneo固有か？（W4）",
-        "why_new_ja": "同一リーフ内の表裏レイアウト同一性が確定した今、他章（Herbal-A/B・Pharma）での表裏縦勾配の有無を調べれば「書記の物理的書写姿勢（全巻共通）」か「Q20/Balneoの文書構成」かを一発で切り分けられる。",
+        "id": "Q2_Closed_Class_2ndPos_Particles_Full_Inventory_Beyond_Aiin",
+        "title_ja": "疑問2：Exp592でMS 408の `daiin` vs `[P+aiin]` が「前置詞」ではなくラテン語2番目位置後置小辞（`autem/enim/vero`）型の `Left >> Right` 非対称性を持つことが判明した。では **`saiin / kaiin / oiin` や他の高頻度2語連鎖（`ol chedy`, `or aiin` 等）**にも同じ `Left >> Right` 非対称（後置小辞文法）が成り立つか？（W4）",
+        "why_new_ja": "機能語クラス全体の統語役割（節頭接続詞 vs 2番目位置後置小辞 vs 格前置詞）を `Left >> Right` 非対称スコアで一斉分類すれば、MS 408の文法骨格を外部言語類型と1対1対応させられる。",
     },
     {
-        "id": "Q3_External_Zodiac_590Exp_Milestone_Complete_Calendar_Code_Synthesis",
-        "title_ja": "疑問3：【外部勝負手枠・590実験節目】Exp589で黄道12葉の全4同心円層が一斉に夏至反転すると確定した。次は **590実験マイルストーン** として、黄道帯12ヶ月の全語幹（`294` ニンフラベル＋`36` 円環本文）から「夏至前専用語幹 vs 夏至後専用語幹」の完全辞書を抽出し、**Q20レシピ集・薬草A・薬学 `@Lf` ラベルでの出現先（夏至前語幹 vs 夏至後語幹は他章の別々のページ群・操作モードへ転移するか？）**を直接検証する。（W3）",
-        "why_new_ja": "黄道帯の夏至前（魚〜双子）と夏至後（蟹〜射手）で分かれた実在の暦語彙が、他章（薬草・薬学・Q20レシピ）の特定ページ群へそのまま橋渡しされるかを見れば、暦→薬学/レシピの意味的リンクの有無に決着がつく。",
+        "id": "Q3_External_Medieval_Wackernagel_and_Herbal_Discourse_Particles_Showdown",
+        "title_ja": "疑問3：【外部勝負手枠】Exp592で浮上した「節頭接続詞（`daiin`）vs 左トリガー後置小辞（`[P+aiin]`）」仮説を、**中世ラテン語薬草・医学散文（Celsus・Apicius・Macer）の節頭語 vs 後置小辞（`autem/enim/vero/igitur/quidem`）の精密な左トリガー分布・行頭率・文内位置・反復間隔**と正面照合し、単なる `Left >> Right` の一致を超えて微細統語まで再現するかを厳しく検証する。（W3）",
+        "why_new_ja": "Exp592で4/4の中世前置詞対照が棄却され、2番目位置後置小辞だけが生き残った。この唯一の生き残り候補を微細統語指標と負対照で徹底的に絞り込むことが解読の壁を破る最短ルートとなる。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）や物理ラベル（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。",
+        "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・2番目位置小辞アンカー（Exp592）を起点に外部対訳手がかりとの照合を継続する。",
     },
 ]
 
@@ -523,7 +523,7 @@ def build_ledger() -> dict:
         })
 
     ledger = {
-        "version": "15.62.0",
+        "version": "15.63.0",
         "n_experiments_indexed": len(exp_records),
         "historical_plaintext_words_claimed": 0,
         "unsolved_decipherment_walls": UNSOLVED_DECIPHERMENT_WALLS,

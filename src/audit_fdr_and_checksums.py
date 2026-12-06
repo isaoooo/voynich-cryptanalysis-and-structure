@@ -538,6 +538,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r587 = load("exp587_left_context_trigger_dissection_pair_aiin_vs_daiin.json")
     r588 = load("exp588_same_leaf_paired_recto_vs_verso_physical_and_register_audit.json")
     r589 = load("exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor.json")
+    r590 = load("exp590_currier_a_left_context_trigger_daiin_vs_pair_aiin.json")
+    r591 = load("exp591_currier_a_same_leaf_paired_recto_vs_verso_gradient_audit.json")
+    r592 = load("exp592_external_medieval_corpora_closed_class_trigger_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1530,6 +1533,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp589_zodiac_outer_nymphs_ve_solstice_fisher", "positive_claim", float(r589["concentric_layers"]["OUTER_NYMPHS"]["ve_p"])),
         ("exp589_zodiac_inner_nymphs_ve_solstice_fisher", "positive_claim", float(r589["concentric_layers"]["INNER_NYMPHS"]["ve_p"])),
         ("exp589_zodiac_outer_ring_ve_solstice_fisher", "positive_claim", float(r589["concentric_layers"]["OUTER_RING"]["ve_p"])),
+        ("exp590_currier_a_vs_b_no_edy_left_trigger_spearman", "positive_claim", float(r590["cross_dialect_currier_a_vs_b_no_edy_p"])),
+        ("exp590_currier_a_odd_even_small_n_null_check", "null_result", float(r590["currier_a_blind_odd_even_p"])),
+        ("exp591_currier_a_verso_qo_slope_vs_zero_wilcoxon", "positive_claim", float(r591["paired_leaf_metrics"]["slope_qo"]["verso_vs_zero_p"])),
+        ("exp591_currier_a_same_leaf_verso_vs_recto_qo_slope_wilcoxon", "positive_claim", float(r591["paired_leaf_metrics"]["slope_qo"]["wilcoxon_p"])),
+        ("exp591_currier_a_same_leaf_verso_vs_recto_ch_sh_slope_wilcoxon", "positive_claim", float(r591["paired_leaf_metrics"]["slope_ch_sh"]["wilcoxon_p"])),
+        ("exp591_currier_a_same_leaf_y_slope_null_check", "null_result", float(r591["paired_leaf_metrics"]["slope_y"]["wilcoxon_p"])),
+        ("exp592_ms408_currierB_left_gt_right_asym_boot", "positive_claim", max(float(r592["comparisons"][0]["boot_p_left_gt_right"]), 1.0 / 501.0)),
+        ("exp592_latin_celsus_2ndpos_left_gt_right_asym_boot", "positive_claim", max(float(r592["comparisons"][8]["boot_p_left_gt_right"]), 1.0 / 501.0)),
+        ("exp592_latin_apicius_et_vs_prep_left_gt_right_null_check", "null_result", float(r592["comparisons"][2]["boot_p_left_gt_right"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
