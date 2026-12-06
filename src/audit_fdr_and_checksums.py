@@ -607,6 +607,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r656 = load("exp656_in_n_sole_pure_scribe_marker_subvariants_and_same_stem_audit.json")
     r657 = load("exp657_ok_vs_ot_2x3_factorial_wlast_m_vs_ybare_dissection.json")
     r658 = load("exp658_loso_unseen_scribe_pure_domain_5suffixes_cross_scribe_generalization.json")
+    r659 = load("exp659_aiin_vs_ain_minimal_pairs_domain_position_and_syntax.json")
+    r660 = load("exp660_660exp_milestone_prefix_and_gallows_5x9_anova_and_loso.json")
+    r661 = load("exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1759,6 +1762,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp658_loso_unseen_scribe_H2_to_H3_mwu", "positive_claim", float(r658["test_A_H2_to_H3_unseen_scribe"]["mw_p_one_sided"])),
         ("exp658_loso_unseen_scribe_H3_to_H2_mwu", "positive_claim", float(r658["test_B_H3_to_H2_unseen_scribe"]["mw_p_one_sided"])),
         ("exp658_pure_domain5_herbalB_scribe_null_check", "null_result", float(r658["test_C_double_dissociation"]["PureDomain_5Suf"]["herbalB_H2_vs_H3_scribe_p"])),
+        ("exp659_aiin_ratio_8section_chi2", "positive_claim", float(r659["section_profile"]["8section_p"])),
+        ("exp659_aiin_vs_ain_22stems_pos_null_check", "null_result", float(r659["same_stem_minimal_pairs"]["pos_wilcoxon_p"])),
+        ("exp660_curB_qo_prefix_unique_section_anova", "positive_claim", float(r660["within_currier_b_anova"]["features"]["qo"]["unique_section_p"])),
+        ("exp660_loso_domain_prefixes_H2_to_H3_mwu", "positive_claim", float(r660["loso_and_lofo_benchmark"]["Domain_Prefixes_Int"]["H2_to_H3_p"])),
+        ("exp660_loso_pure_domain5_alltok_H2_to_H3_mwu", "positive_claim", float(r660["loso_and_lofo_benchmark"]["PureDomain_5Suffixes"]["H2_to_H3_p"])),
+        ("exp661_pure_ybare_7prefix_pooled_wlast_fisher", "positive_claim", float(r661["prefix_by_prefix_wlast"]["pooled_p"])),
+        ("exp661_ybare_vs_mg_next_qo_fisher", "positive_claim", float(r661["next_line_w0_qo_ladder_curB"]["ybare_vs_mg_p"])),
+        ("exp661_ybare_cont_vs_parafinal_null_check", "null_result", float(r661["continuing_vs_parafinal_line"]["y_bare_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

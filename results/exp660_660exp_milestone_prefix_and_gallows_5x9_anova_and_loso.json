@@ -1,0 +1,281 @@
+{
+  "experiment": "Exp660 (660-Experiment Milestone): Word-Wide Prefix & Internal Orthogonal ANOVA + Combined Unseen-Scribe LOSO",
+  "full_manuscript_anova": {
+    "n_folios": 217,
+    "features": {
+      "qo": {
+        "unique_section_pct": 23.21,
+        "unique_section_p": 4.377e-17,
+        "unique_scribe_pct": 2.7,
+        "unique_scribe_p": 0.009347,
+        "verdict": "DOMAIN_DOMINANT"
+      },
+      "ch": {
+        "unique_section_pct": 5.1,
+        "unique_section_p": 0.1584,
+        "unique_scribe_pct": 1.92,
+        "unique_scribe_p": 0.3426,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "sh": {
+        "unique_section_pct": 6.91,
+        "unique_section_p": 0.04815,
+        "unique_scribe_pct": 1.28,
+        "unique_scribe_p": 0.5638,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "d": {
+        "unique_section_pct": 6.82,
+        "unique_section_p": 0.005571,
+        "unique_scribe_pct": 0.71,
+        "unique_scribe_p": 0.672,
+        "verdict": "PURE_DOMAIN"
+      },
+      "o": {
+        "unique_section_pct": 11.09,
+        "unique_section_p": 8.121e-08,
+        "unique_scribe_pct": 1.37,
+        "unique_scribe_p": 0.1606,
+        "verdict": "PURE_DOMAIN"
+      },
+      "s": {
+        "unique_section_pct": 5.06,
+        "unique_section_p": 0.1572,
+        "unique_scribe_pct": 1.1,
+        "unique_scribe_p": 0.624,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "l": {
+        "unique_section_pct": 19.02,
+        "unique_section_p": 2.667e-13,
+        "unique_scribe_pct": 2.58,
+        "unique_scribe_p": 0.01684,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "y": {
+        "unique_section_pct": 11.5,
+        "unique_section_p": 0.0007093,
+        "unique_scribe_pct": 2.17,
+        "unique_scribe_p": 0.2554,
+        "verdict": "PURE_DOMAIN"
+      },
+      "pf": {
+        "unique_section_pct": 6.61,
+        "unique_section_p": 0.01688,
+        "unique_scribe_pct": 5.15,
+        "unique_scribe_p": 0.005826,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "OTHER": {
+        "unique_section_pct": 26.48,
+        "unique_section_p": 1.749e-11,
+        "unique_scribe_pct": 7.64,
+        "unique_scribe_p": 0.0002497,
+        "verdict": "DOMAIN_DOMINANT"
+      },
+      "G_k": {
+        "unique_section_pct": 15.22,
+        "unique_section_p": 1.125e-07,
+        "unique_scribe_pct": 2.86,
+        "unique_scribe_p": 0.04469,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "G_t": {
+        "unique_section_pct": 22.47,
+        "unique_section_p": 9.326e-11,
+        "unique_scribe_pct": 4.58,
+        "unique_scribe_p": 0.005852,
+        "verdict": "DOMAIN_DOMINANT"
+      },
+      "G_p": {
+        "unique_section_pct": 9.52,
+        "unique_section_p": 0.004242,
+        "unique_scribe_pct": 3.63,
+        "unique_scribe_p": 0.0682,
+        "verdict": "PURE_DOMAIN"
+      },
+      "G_f": {
+        "unique_section_pct": 22.34,
+        "unique_section_p": 5.269e-09,
+        "unique_scribe_pct": 4.36,
+        "unique_scribe_p": 0.01943,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "ee_dbl": {
+        "unique_section_pct": 16.49,
+        "unique_section_p": 1.298e-09,
+        "unique_scribe_pct": 2.89,
+        "unique_scribe_p": 0.02382,
+        "verdict": "SHARED_OR_WEAK"
+      }
+    },
+    "verdict_counts": {
+      "DOMAIN_DOMINANT": 3,
+      "SHARED_OR_WEAK": 8,
+      "PURE_DOMAIN": 4
+    },
+    "mean_sec_pct": 13.86,
+    "mean_scr_pct": 3.0
+  },
+  "within_currier_b_anova": {
+    "n_folios": 76,
+    "features": {
+      "qo": {
+        "unique_section_pct": 60.24,
+        "unique_section_p": 2.1e-15,
+        "unique_scribe_pct": 1.77,
+        "unique_scribe_p": 0.1721,
+        "verdict": "PURE_DOMAIN"
+      },
+      "ch": {
+        "unique_section_pct": 13.67,
+        "unique_section_p": 0.01169,
+        "unique_scribe_pct": 0.73,
+        "unique_scribe_p": 0.7311,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "sh": {
+        "unique_section_pct": 9.37,
+        "unique_section_p": 0.0645,
+        "unique_scribe_pct": 0.5,
+        "unique_scribe_p": 0.8161,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "d": {
+        "unique_section_pct": 6.76,
+        "unique_section_p": 0.07565,
+        "unique_scribe_pct": 2.56,
+        "unique_scribe_p": 0.2631,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "o": {
+        "unique_section_pct": 8.36,
+        "unique_section_p": 0.1002,
+        "unique_scribe_pct": 4.85,
+        "unique_scribe_p": 0.1596,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "s": {
+        "unique_section_pct": 5.21,
+        "unique_section_p": 0.2175,
+        "unique_scribe_pct": 2.93,
+        "unique_scribe_p": 0.2847,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "l": {
+        "unique_section_pct": 33.32,
+        "unique_section_p": 1.119e-07,
+        "unique_scribe_pct": 0.36,
+        "unique_scribe_p": 0.7849,
+        "verdict": "PURE_DOMAIN"
+      },
+      "y": {
+        "unique_section_pct": 26.18,
+        "unique_section_p": 4.314e-06,
+        "unique_scribe_pct": 7.68,
+        "unique_scribe_p": 0.009888,
+        "verdict": "DOMAIN_DOMINANT"
+      },
+      "pf": {
+        "unique_section_pct": 9.87,
+        "unique_section_p": 0.04942,
+        "unique_scribe_pct": 0.92,
+        "unique_scribe_p": 0.6819,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "OTHER": {
+        "unique_section_pct": 42.91,
+        "unique_section_p": 2.986e-09,
+        "unique_scribe_pct": 2.9,
+        "unique_scribe_p": 0.1475,
+        "verdict": "PURE_DOMAIN"
+      },
+      "G_k": {
+        "unique_section_pct": 21.87,
+        "unique_section_p": 0.0005024,
+        "unique_scribe_pct": 0.61,
+        "unique_scribe_p": 0.7559,
+        "verdict": "PURE_DOMAIN"
+      },
+      "G_t": {
+        "unique_section_pct": 11.86,
+        "unique_section_p": 0.01658,
+        "unique_scribe_pct": 15.93,
+        "unique_scribe_p": 0.001262,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "G_p": {
+        "unique_section_pct": 13.14,
+        "unique_section_p": 0.008069,
+        "unique_scribe_pct": 7.1,
+        "unique_scribe_p": 0.03728,
+        "verdict": "SHARED_OR_WEAK"
+      },
+      "G_f": {
+        "unique_section_pct": 33.53,
+        "unique_section_p": 7.92e-07,
+        "unique_scribe_pct": 1.27,
+        "unique_scribe_p": 0.4825,
+        "verdict": "PURE_DOMAIN"
+      },
+      "ee_dbl": {
+        "unique_section_pct": 30.84,
+        "unique_section_p": 1.283e-06,
+        "unique_scribe_pct": 8.21,
+        "unique_scribe_p": 0.009533,
+        "verdict": "DOMAIN_DOMINANT"
+      }
+    },
+    "verdict_counts": {
+      "PURE_DOMAIN": 5,
+      "SHARED_OR_WEAK": 8,
+      "DOMAIN_DOMINANT": 2
+    },
+    "mean_sec_pct": 21.81,
+    "mean_scr_pct": 3.89
+  },
+  "domain_prefix_int_selected": [
+    "qo",
+    "l",
+    "y",
+    "OTHER",
+    "G_k",
+    "G_f",
+    "ee_dbl"
+  ],
+  "loso_and_lofo_benchmark": {
+    "All_10Prefixes": {
+      "n_features": 10,
+      "H2_to_H3_auroc": 0.7879,
+      "H2_to_H3_p": 0.01656,
+      "H3_to_H2_auroc": 0.8868,
+      "H3_to_H2_p": 1.925e-05,
+      "5sec_lofo_pct": 67.74
+    },
+    "Domain_Prefixes_Int": {
+      "n_features": 7,
+      "H2_to_H3_auroc": 0.9242,
+      "H2_to_H3_p": 0.0003318,
+      "H3_to_H2_auroc": 0.8763,
+      "H3_to_H2_p": 3.115e-05,
+      "5sec_lofo_pct": 67.74
+    },
+    "PureDomain_5Suffixes": {
+      "n_features": 5,
+      "H2_to_H3_auroc": 1.0,
+      "H2_to_H3_p": 2.654e-06,
+      "H3_to_H2_auroc": 0.9289,
+      "H3_to_H2_p": 2.487e-06,
+      "5sec_lofo_pct": 75.27
+    },
+    "Combined_WordWide_Domain": {
+      "n_features": 12,
+      "H2_to_H3_auroc": 0.9697,
+      "H2_to_H3_p": 3.185e-05,
+      "H3_to_H2_auroc": 0.9132,
+      "H3_to_H2_p": 5.481e-06,
+      "5sec_lofo_pct": 81.72
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

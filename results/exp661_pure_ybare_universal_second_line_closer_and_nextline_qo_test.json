@@ -1,0 +1,124 @@
+{
+  "experiment": "Exp661 (勝負手): Pure -y_bare Universal Line-Closing Audit Across All 7 Prefixes & Next-Line qo- Ladder",
+  "prefix_by_prefix_wlast": {
+    "by_prefix": {
+      "o": {
+        "n_ybare": 673,
+        "ybare_wlast_pct": 29.12,
+        "other_wlast_pct": 9.16,
+        "odd_ybare_wlast_pct": 31.3,
+        "even_ybare_wlast_pct": 27.4,
+        "fisher_or": 4.073,
+        "fisher_p": 1.29e-42
+      },
+      "ch": {
+        "n_ybare": 1025,
+        "ybare_wlast_pct": 11.8,
+        "other_wlast_pct": 7.89,
+        "odd_ybare_wlast_pct": 12.4,
+        "even_ybare_wlast_pct": 11.3,
+        "fisher_or": 1.563,
+        "fisher_p": 9.7e-05
+      },
+      "sh": {
+        "n_ybare": 495,
+        "ybare_wlast_pct": 7.88,
+        "other_wlast_pct": 4.48,
+        "odd_ybare_wlast_pct": 9.2,
+        "even_ybare_wlast_pct": 6.7,
+        "fisher_or": 1.823,
+        "fisher_p": 0.003214
+      },
+      "d": {
+        "n_ybare": 187,
+        "ybare_wlast_pct": 32.09,
+        "other_wlast_pct": 17.54,
+        "odd_ybare_wlast_pct": 35.6,
+        "even_ybare_wlast_pct": 28.9,
+        "fisher_or": 2.222,
+        "fisher_p": 3.51e-06
+      },
+      "s": {
+        "n_ybare": 86,
+        "ybare_wlast_pct": 38.37,
+        "other_wlast_pct": 10.62,
+        "odd_ybare_wlast_pct": 36.8,
+        "even_ybare_wlast_pct": 39.6,
+        "fisher_or": 5.238,
+        "fisher_p": 1.997e-10
+      },
+      "qo": {
+        "n_ybare": 565,
+        "ybare_wlast_pct": 14.87,
+        "other_wlast_pct": 4.61,
+        "odd_ybare_wlast_pct": 16.8,
+        "even_ybare_wlast_pct": 13.0,
+        "fisher_or": 3.611,
+        "fisher_p": 9.127e-18
+      },
+      "OTHER": {
+        "n_ybare": 1197,
+        "ybare_wlast_pct": 20.89,
+        "other_wlast_pct": 9.2,
+        "odd_ybare_wlast_pct": 19.3,
+        "even_ybare_wlast_pct": 22.3,
+        "fisher_or": 2.606,
+        "fisher_p": 6.89e-29
+      }
+    },
+    "n_prefixes_sig_enriched": 7,
+    "pooled_ybare_wlast_pct": 18.52,
+    "pooled_other_wlast_pct": 8.76,
+    "pooled_or": 2.366,
+    "pooled_p": 4.002e-74
+  },
+  "continuing_vs_parafinal_line": {
+    "y_bare_cont_pct": 19.52,
+    "y_bare_pfin_pct": 17.39,
+    "y_bare_or": 1.153,
+    "y_bare_p": 0.1972,
+    "m_g_cont_pct": 19.13,
+    "m_g_pfin_pct": 10.51,
+    "m_g_or": 2.014,
+    "m_g_p": 5.335e-09
+  },
+  "next_line_w0_qo_ladder_curB": {
+    "by_ending": {
+      "m_g": {
+        "qo_hits": 35,
+        "n_lines": 435,
+        "next_qo_pct": 8.05
+      },
+      "in_n": {
+        "qo_hits": 26,
+        "n_lines": 201,
+        "next_qo_pct": 12.94
+      },
+      "y_bare": {
+        "qo_hits": 60,
+        "n_lines": 383,
+        "next_qo_pct": 15.67
+      },
+      "dy_ey": {
+        "qo_hits": 70,
+        "n_lines": 415,
+        "next_qo_pct": 16.87
+      },
+      "liq_L": {
+        "qo_hits": 42,
+        "n_lines": 221,
+        "next_qo_pct": 19.0
+      },
+      "liq_R": {
+        "qo_hits": 26,
+        "n_lines": 135,
+        "next_qo_pct": 19.26
+      }
+    },
+    "ybare_vs_mg_or": 2.123,
+    "ybare_vs_mg_p": 0.0009554,
+    "ybare_vs_liqR_or": 0.779,
+    "ybare_vs_liqR_p": 0.3477
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -674,6 +674,9 @@ from exp655_external_5genre_latin_italian_10suffix_lofo_domain_showdown import r
 from exp656_in_n_sole_pure_scribe_marker_subvariants_and_same_stem_audit import run_exp656
 from exp657_ok_vs_ot_2x3_factorial_wlast_m_vs_ybare_dissection import run_exp657
 from exp658_loso_unseen_scribe_pure_domain_5suffixes_cross_scribe_generalization import run_exp658
+from exp659_aiin_vs_ain_minimal_pairs_domain_position_and_syntax import run_exp659
+from exp660_660exp_milestone_prefix_and_gallows_5x9_anova_and_loso import run_exp660
+from exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test import run_exp661
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -683,7 +686,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.85.0 — 658 Experiments, 205 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.86.0 — 661 Experiments, 206 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1359,6 +1362,9 @@ def main():
     r656 = run_exp656()
     r657 = run_exp657()
     r658 = run_exp658()
+    r659 = run_exp659()
+    r660 = run_exp660()
+    r661 = run_exp661()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2222,6 +2228,9 @@ def main():
             "exp656_curB_aiin_ratio_sec_pct": r656["currier_b_subvariant_anova"]["aiin_ratio"]["unique_section_pct"],
             "exp657_ok_ybare_wlast_or": r657["tests"]["ok_ybare_vs_ok_Liquid_Wlast"]["or"],
             "exp658_loso_h2_to_h3_auroc": r658["test_A_H2_to_H3_unseen_scribe"]["auroc"],
+            "exp659_aiin_8sec_chi2": r659["section_profile"]["8section_chi2"],
+            "exp660_combined_5sec_lofo_pct": r660["loso_and_lofo_benchmark"]["Combined_WordWide_Domain"]["5sec_lofo_pct"],
+            "exp661_ybare_7pref_wlast_or": r661["prefix_by_prefix_wlast"]["pooled_or"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

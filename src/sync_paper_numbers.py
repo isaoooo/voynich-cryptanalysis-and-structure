@@ -536,6 +536,9 @@ def sync_paper_numbers() -> Path:
     r656 = load("exp656_in_n_sole_pure_scribe_marker_subvariants_and_same_stem_audit.json")
     r657 = load("exp657_ok_vs_ot_2x3_factorial_wlast_m_vs_ybare_dissection.json")
     r658 = load("exp658_loso_unseen_scribe_pure_domain_5suffixes_cross_scribe_generalization.json")
+    r659 = load("exp659_aiin_vs_ain_minimal_pairs_domain_position_and_syntax.json")
+    r660 = load("exp660_660exp_milestone_prefix_and_gallows_5x9_anova_and_loso.json")
+    r661 = load("exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1239,6 +1242,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixFiveSixAiinSecPct}}{{{r656['currier_b_subvariant_anova']['aiin_ratio']['unique_section_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpSixFiveSevenOkYbareOr}}{{{r657['tests']['ok_ybare_vs_ok_Liquid_Wlast']['or']:.2f}}}",
         f"\\newcommand{{\\ExpSixFiveEightLosoAuroc}}{{{r658['test_A_H2_to_H3_unseen_scribe']['auroc']:.4f}}}",
+        f"\\newcommand{{\\ExpSixFiveNineAiinChi}}{{{r659['section_profile']['8section_chi2']:.1f}}}",
+        f"\\newcommand{{\\ExpSixSixZeroCombLofo}}{{{r660['loso_and_lofo_benchmark']['Combined_WordWide_Domain']['5sec_lofo_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSixSixOneYbareOr}}{{{r661['prefix_by_prefix_wlast']['pooled_or']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

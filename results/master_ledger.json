@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 658,
+  "n_experiments_indexed": 661,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_660Exp_Milestone_DeScribalized_Domain_Grammar_and_Pure_Prefix_5x7_ANOVA",
-      "title_ja": "疑問1：【660実験マイルストーン本丸・W4】Exp653–658で全10語尾の「純粋ドメイン5語尾 vs 純粋書記`-in_n`」完全二重乖離（未見書記LOSO `AUROC=0.986 / 0.937`！）が確定した。では **接頭辞（`qo-, ch-, sh-, d-, o-, s-, l-, y-, p/f-, NONE`）と語根内装飾（`G:k, G:t, G:p, G:f, ee`）** にも同じ5書記×9セクション直交ANOVAを適用すると、接頭辞側でも「純粋ドメイン標識 vs 純粋書記標識」の二重乖離と未見書記LOSO転送が成立するのか？（W4）",
-      "why_new_ja": "語尾側（10語尾）で完成した直交ANOVA＋未見書記LOSOを接頭辞・語根内スロットへ拡張すれば、全単語構造の「書記ノイズ vs 純粋ドメイン意味」の完全分離地図（660実験マイルストーン）が完成する。"
+      "id": "Q1_Pure_y_bare_Line_Final_Allomorph_Peeling_Does_Stripping_y_Recover_Interior_Stems",
+      "title_ja": "疑問1：【Exp661後の最重要検証・W4】Exp661で純粋 `-y_bare`（`-m/-g` 0%）が **7/7接頭辞すべてで普遍的な第2の行末終止標識（`OR=2.37, p=4.0e-74`）** であり、`-m`（継続行専用・次行 `qo-` 抑圧）とは独立した「全行共通の中立終止」と確定した。では `W_last` に出現する純粋 `-y_bare` 語（`oky, oty, daiiny, sory, choky` 等）から末尾 `-y` を剥がすと、`-m`（Exp470で66.0%崩壊）と同様に**行内部の既知語根へ崩壊するのか、それとも `-y_bare` 固有の独立語彙なのか**？（W4）",
+      "why_new_ja": "`-m` の行末変形（Exp470）と新発見の普遍行末 `-y_bare` の語幹崩壊率を直接対決させれば、「行末だけ語尾 `-y` を付ける規則」か「行末専用の語類」かが1発で決着する。"
     },
     {
-      "id": "Q2_Why_aiin_over_aiin_plus_ain_Ratio_Is_Pure_Domain_Across_CurrierB",
-      "title_ja": "疑問2：【Exp656の意外なねじれ・W4】`-in_n` の総量は純粋書記標識（`H3 23.1% > H2 14.8% > H5 7.8%`）だったのに、その内部比 **`aiin / (aiin + ain)` は逆に純粋ドメイン標識（`Sec|Scr +32.7%, p=4.5e-6` vs `Scr p=0.30` Null！）** だった。この `aiin` vs `ain` 比率はどのセクション（Balneo vs Herbal-B vs Q20）とどの行位置・前後文脈（`daiin` vs `dain`, `qokaiin` vs `qokain`）で切り替わっているのか？（W4）",
-      "why_new_ja": "文字の重複（`ii` vs `i`）が単なる書記の気まぐれではなく、ドメインと統語スロットで厳密に制御されているかを同一語幹（`d-, qok-, ok-, ot-`）上で検証する。"
+      "id": "Q2_DeScribalized_WordWide_Domain_Map_on_Unmapped_Diagrams_and_Single_Folios",
+      "title_ja": "疑問2：【Exp660後のゼロショット応用・W3/W4】Exp660で全25単語特徴（接頭辞10＋語根内5＋語尾10）のうち **書記癖は `-in_n` ただ1つだけ**、残り12個の純粋ドメイン特徴だけで **未見書記LOSO `0.970/0.913`・5セクションLOFO `81.7%`** に達した。ではこの「書記ノイズ除去済み12次元純粋ドメイン分類器」を **未分類の折込・宇宙論・天体・薬学・異常葉（`f57v, f66r, f116v, fRos, f67-f70, f85-f86`）** へゼロショット射影すると、どのフォリオがどのセクションへ帰属するか？（W3/W4）",
+      "why_new_ja": "書記交絡を完全に除去した12次元ドメイン空間で未知・境界フォリオを地図化することで、手稿の物理編成と欠落・再製本の境界をノイズゼロで照らせる。"
     },
     {
-      "id": "Q3_Pure_y_bare_Line_Final_Mechanism_Beyond_ok_ot",
-      "title_ja": "疑問3：【Exp657の行末 `-y_bare` 普遍性・W4】`ok-` と `ot-` の両方で `-m` を100%除いても純粋な `-y_bare` が `W_last`（行末）で **3.6–3.8倍** に跳ねた（`p=1.9e-10 / 1.9e-7`）。この純粋 `-y_bare` の行末急増は `ch-/sh-/d-/s-/qok-` など **他の全接頭辞でも普遍的な第2の行末終止標識** なのか、そして `-m` と同じ「次行頭 `qo-` 抑圧」を引き起こすのか？（W4）",
-      "why_new_ja": "`-m` 以外の行末終止メカニズム（`-y_bare`）が全接頭辞に共通するか、また改行を跨ぐ次行頭 `qo-` への作用が `-m` と同じか異なるかを直接検証できる。"
+      "id": "Q3_Why_Balneo_Alone_Flips_to_53_6pct_ain_While_All_Other_7_Sections_Use_aiin",
+      "title_ja": "疑問3：【Exp659の浴場 `-ain` 特異点・W3/W4】Exp659で `aiin/(aiin+ain)` は全8セクションで強烈に分かれ（`p=1.5e-93`）、**浴場Balneoだけが `46.4% -aiin / 53.6% -ain` と唯一 `-ain` 過半数** だった（黄道 `93.8%`, 本草A `85.0%`, Herbal-B `76.8%`）。これは浴場の `qokain / dain / okain` 等の特定高頻度語だけの偏りか、それとも **同一書記Hand-2のBalneo vs Herbal-B/Q14宇宙論で全語幹一斉に `-aiin → -ain` が起きているのか**？（W3/W4）",
+      "why_new_ja": "Exp648で浴場だけがHand-2内で `-l` 特異点だったのと同様、`-ain` も浴場固有の流体/水レジスタ標識か、特定2-3語の語彙差かを単一書記Hand-2統制で切り分けられる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。Exp656–658で確立した書記ノイズ除去（`-in_n`）と未見書記0.986転送の純粋ドメイン語尾群を土台に、外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。660実験マイルストーン（Exp659–661）で確定した全25特徴の書記/ドメイン分離と2種の独立行末終止（`-m` vs `-y_bare`）を土台に、外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -18845,6 +18845,107 @@
           "test_id": "exp658_pure_domain5_herbalB_scribe_null_check",
           "role": "null_result",
           "raw_p": 0.1756,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 659,
+      "exp_id": "Exp659",
+      "script": "src/exp659_aiin_vs_ain_minimal_pairs_domain_position_and_syntax.py",
+      "result_json": "results/exp659_aiin_vs_ain_minimal_pairs_domain_position_and_syntax.json",
+      "figure": "Fig. 206",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Exp659: Pure-Domain aiin/(aiin+ain) Ratio Across Sections, Same-Stem Minimal Pairs & Syntax",
+      "headline": "Exp659 (堅実1・W4): Dissecting the Pure-Domain `aiin / (aiin + ain)` Ratio Across Sections, Same-Stem Minimal Pairs, Line Position & Neighbor Syntax",
+      "fdr_tests": [
+        {
+          "test_id": "exp659_aiin_ratio_8section_chi2",
+          "role": "positive_claim",
+          "raw_p": 1.501e-93,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp659_aiin_vs_ain_22stems_pos_null_check",
+          "role": "null_result",
+          "raw_p": 0.7745,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 660,
+      "exp_id": "Exp660",
+      "script": "src/exp660_660exp_milestone_prefix_and_gallows_5x9_anova_and_loso.py",
+      "result_json": "results/exp660_660exp_milestone_prefix_and_gallows_5x9_anova_and_loso.json",
+      "figure": "Fig. 206",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp660 (660-Experiment Milestone): Word-Wide Prefix & Internal Orthogonal ANOVA + Combined Unseen-Scribe LOSO",
+      "headline": "Exp660 (660-Experiment Milestone — W4): Complete Word-Wide Orthogonal ANOVA (10 Prefixes + 5 Internal Features × 5 Scribes × 9 Sections) & Combined Pure-Domain Unseen-Scribe LOSO Benchmark",
+      "fdr_tests": [
+        {
+          "test_id": "exp660_curB_qo_prefix_unique_section_anova",
+          "role": "positive_claim",
+          "raw_p": 2.1e-15,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp660_loso_domain_prefixes_H2_to_H3_mwu",
+          "role": "positive_claim",
+          "raw_p": 0.0003318,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp660_loso_pure_domain5_alltok_H2_to_H3_mwu",
+          "role": "positive_claim",
+          "raw_p": 2.654e-06,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 661,
+      "exp_id": "Exp661",
+      "script": "src/exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test.py",
+      "result_json": "results/exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test.json",
+      "figure": "Fig. 206",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp661 (勝負手): Pure -y_bare Universal Line-Closing Audit Across All 7 Prefixes & Next-Line qo- Ladder",
+      "headline": "Exp661 (勝負手・W4): Is Pure `-y_bare` a Universal Second Line-Closing Suffix Across ALL Prefixes, and Does It Suppress Next-Line `W_0 P:qo` Like `-m`?",
+      "fdr_tests": [
+        {
+          "test_id": "exp661_pure_ybare_7prefix_pooled_wlast_fisher",
+          "role": "positive_claim",
+          "raw_p": 4.002e-74,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp661_ybare_vs_mg_next_qo_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0009554,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp661_ybare_cont_vs_parafinal_null_check",
+          "role": "null_result",
+          "raw_p": 0.1972,
           "survives_fdr_005": false
         }
       ]

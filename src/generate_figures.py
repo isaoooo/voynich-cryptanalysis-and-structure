@@ -18999,6 +18999,78 @@ def build_fig205_exp656_658(r656: dict, r657: dict, r658: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig206_exp659_661(r659: dict, r660: dict, r661: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 206 (660-Exp Milestone, v15.86.0): aiin/(aiin+ain) Pure Domain (exp659), Word-Wide 25-Feature ANOVA+LOSO (exp660) & 7/7 Pure -y_bare Line-Closer (exp661)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 206 (660-Exp Milestone) — aiin/ain Domain Ratio (exp659), Word-Wide ANOVA+LOSO (exp660) &amp; 7/7 -y_bare Closer (exp661)</text>')
+    lines.append('  <text x="28" y="53" class="note">aiin% Balneo 46.4% vs Zodiac 93.8% (p=1.5e-93, zero pos shift); CurB Prefix+Int Sec|Scr 5.6x Scr|Sec (0/15 scribe, LOSO=1.000); Pure -y_bare 7/7 W_last (p=4e-74)!</text>')
+
+    # Panel A (Top-Left): Exp659 aiin/(aiin+ain) across 8 sections
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp659: Pure-Domain aiin/(aiin+ain) Across 8 Sections (O-&gt;E r=+0.81)</text>')
+    sec_d = r659["section_profile"]["by_section"]
+    s_ord = ["Z", "H_A", "C", "P", "A", "H_B", "S", "B"]
+    for i, s in enumerate(s_ord):
+        pct = sec_d[s]["aiin_pct"]
+        yc = 108 + i * 18
+        bw = max(4.0, (pct / 100.0) * 195.0)
+        col = "#dc2626" if s == "B" else ("#7c3aed" if s == "Z" else "#2563eb")
+        lines.append(f'  <text x="72" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">{s}</text>')
+        lines.append(f'  <rect x="78" y="{yc - 5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{83 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.9px;fill:#0f172a">{pct:4.1f}% (n={sec_d[s]["total"]})</text>')
+    lines.append('  <text x="40" y="262" class="axis" style="font-size:5.8px;fill:#475569">8-Sec chi2=452.2 (p=1.5e-93); 22 minimal pairs identical line pos (0.499 vs 0.500, p=0.77 NULL)!</text>')
+
+    # Panel B (Bottom-Left): Exp660 Word-Wide CurB Prefix+Internal Orthogonal ANOVA & LOSO
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp660: CurB Prefix+Internal ANOVA (Sec|Scr 5.6x Scr|Sec; 0/15 Scribe!)</text>')
+    cb60 = r660["within_currier_b_anova"]["features"]
+    top_k = ["qo", "OTHER", "G_f", "l", "ee_dbl", "y", "G_k"]
+    for i, k in enumerate(top_k):
+        v = cb60[k]
+        yc = 320 + i * 18
+        bw_sec = max(2.0, (v["unique_section_pct"] / 65.0) * 155.0)
+        bw_scr = max(1.5, (v["unique_scribe_pct"] / 65.0) * 155.0)
+        lines.append(f'  <text x="86" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">{k}</text>')
+        lines.append(f'  <rect x="90" y="{yc - 4}" width="{bw_sec:.1f}" height="5" rx="1" fill="#059669"/>')
+        lines.append(f'  <rect x="90" y="{yc + 2}" width="{bw_scr:.1f}" height="5" rx="1" fill="#dc2626"/>')
+        lines.append(f'  <text x="252" y="{yc + 4}" class="val" style="font-size:5.7px;fill:#0f172a">Sec+{v["unique_section_pct"]:4.1f}% | Scr+{v["unique_scribe_pct"]:3.1f}% ({v["verdict"][:4]})</text>')
+    lb = r660["loso_and_lofo_benchmark"]
+    lines.append(f'  <text x="40" y="454" class="val" style="font-size:6.1px;fill:#059669">LOSO: PureDom5Suf H2-&gt;H3=1.000! | DomPref=0.924 | Combined 5-Sec LOFO={lb["Combined_WordWide_Domain"]["5sec_lofo_pct"]:.1f}%</text>')
+    lines.append('  <text x="40" y="470" class="axis" style="font-size:5.7px;fill:#475569">Across ALL 25 word-wide features (10 pref + 5 int + 10 suf), -in_n is the SOLE pure-scribe marker!</text>')
+
+    # Panel C (Right): Exp661 Pure -y_bare 7/7 Unanimous Line-Closer & Dissociation from -m
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp661 (勝負手): 7/7 Unanimous Pure -y_bare Line-Closer vs -m</text>')
+    lines.append('  <text x="482" y="108" class="axis" style="font-size:6.0px;fill:#64748b">100% -m/-g excluded! Red = Pure -y_bare W_last% | Gray = Other Non-m W_last%</text>')
+    pb = r661["prefix_by_prefix_wlast"]["by_prefix"]
+    for i, pf in enumerate(["s", "d", "o", "OTHER", "qo", "ch", "sh"]):
+        d = pb[pf]
+        yc = 130 + i * 28
+        bw1 = max(3.0, (d["ybare_wlast_pct"] / 45.0) * 160.0)
+        bw2 = max(3.0, (d["other_wlast_pct"] / 45.0) * 160.0)
+        lines.append(f'  <text x="524" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">{pf}-</text>')
+        lines.append(f'  <rect x="528" y="{yc - 6}" width="{bw1:.1f}" height="7" rx="1.5" fill="#dc2626"/>')
+        lines.append(f'  <rect x="528" y="{yc + 2}" width="{bw2:.1f}" height="6" rx="1.5" fill="#94a3b8"/>')
+        lines.append(f'  <text x="696" y="{yc + 4}" class="val" style="font-size:5.8px;fill:#0f172a">{d["ybare_wlast_pct"]:4.1f}% vs {d["other_wlast_pct"]:4.1f}% (OR={d["fisher_or"]:.2f})</text>')
+    lines.append('  <line x1="480" y1="328" x2="884" y2="328" stroke="#cbd5e1" stroke-width="1"/>')
+    cp = r661["continuing_vs_parafinal_line"]
+    ld = r661["next_line_w0_qo_ladder_curB"]["by_ending"]
+    lines.append('  <text x="482" y="348" class="val" style="font-size:6.8px;fill:#dc2626">POOLED 7/7 Prefixes: 18.52% vs 8.76% (OR = 2.37, p = 4.0e-74!)</text>')
+    lines.append('  <text x="482" y="368" class="val" style="font-size:6.4px;fill:#2563eb">Two Distinct Line-Closing Mechanisms in MS 408:</text>')
+    lines.append(f'  <text x="482" y="388" class="axis" style="font-size:6.0px;fill:#0f172a">1. -m/-g: Continuing-Line ONLY ({cp["m_g_cont_pct"]:.1f}% vs {cp["m_g_pfin_pct"]:.1f}%, OR=2.01, p=5.3e-9)</text>')
+    lines.append(f'  <text x="492" y="404" class="axis" style="font-size:6.0px;fill:#0f172a">-&gt; Strongly suppresses next-line W_0 P:qo ({ld["m_g"]["next_qo_pct"]:.2f}% vs -r {ld["liq_R"]["next_qo_pct"]:.2f}%)</text>')
+    lines.append(f'  <text x="482" y="424" class="axis" style="font-size:6.0px;fill:#059669">2. Pure -y_bare: Universal ALL-Line ({cp["y_bare_cont_pct"]:.1f}% vs {cp["y_bare_pfin_pct"]:.1f}%, p=0.20 NULL)</text>')
+    lines.append(f'  <text x="492" y="440" class="axis" style="font-size:6.0px;fill:#059669">-&gt; Neutral on next-line W_0 P:qo ({ld["y_bare"]["next_qo_pct"]:.2f}%, vs -m OR=2.12 p=9.6e-4!)</text>')
+    lines.append('  <text x="482" y="464" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 661 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.86.0 (660-Exp Milestone, Exp659-661): aiin/ain=domain ratio (p=1.5e-93); 25-feat ANOVA proves -in_n sole scribe marker (LOSO 1.000); 2 distinct line-closers (-m vs -y_bare).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -19646,6 +19718,9 @@ def generate_figures() -> list[Path]:
     r656 = json.loads((RESULTS_DIR / "exp656_in_n_sole_pure_scribe_marker_subvariants_and_same_stem_audit.json").read_text(encoding="utf-8"))
     r657 = json.loads((RESULTS_DIR / "exp657_ok_vs_ot_2x3_factorial_wlast_m_vs_ybare_dissection.json").read_text(encoding="utf-8"))
     r658 = json.loads((RESULTS_DIR / "exp658_loso_unseen_scribe_pure_domain_5suffixes_cross_scribe_generalization.json").read_text(encoding="utf-8"))
+    r659 = json.loads((RESULTS_DIR / "exp659_aiin_vs_ain_minimal_pairs_domain_position_and_syntax.json").read_text(encoding="utf-8"))
+    r660 = json.loads((RESULTS_DIR / "exp660_660exp_milestone_prefix_and_gallows_5x9_anova_and_loso.json").read_text(encoding="utf-8"))
+    r661 = json.loads((RESULTS_DIR / "exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -19853,6 +19928,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig203_exp650_652_650exp_milestone_unified_atlas_5x7_anova_and_lc_headers.svg", build_fig203_exp650_652(r650, r651, r652)),
         (FIGURES_DIR / "fig204_exp653_655_10suffix_anova_lc_frame_and_external_5genre_lofo.svg", build_fig204_exp653_655(r653, r654, r655)),
         (FIGURES_DIR / "fig205_exp656_658_in_n_subvariants_ok_ot_factorial_and_loso_double_dissociation.svg", build_fig205_exp656_658(r656, r657, r658)),
+        (FIGURES_DIR / "fig206_exp659_661_660exp_milestone_aiin_domain_wordwide_anova_and_ybare_closer.svg", build_fig206_exp659_661(r659, r660, r661)),
     ]
     written = []
     for path, content in outputs:

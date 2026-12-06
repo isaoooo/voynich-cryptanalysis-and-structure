@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 658,
-  "n_edges": 956,
+  "n_nodes": 661,
+  "n_edges": 963,
   "status_counts": {
     "refuted": 40,
-    "supported": 526,
+    "supported": 529,
     "null": 74,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 780,
+    "derived_from": 784,
     "refutes": 15,
-    "synthesizes": 129,
+    "synthesizes": 132,
     "narrows": 32
   },
   "theme_labels_ja": {
@@ -18061,6 +18061,11 @@
           "exp_id": "Exp551",
           "exp_num": 551,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp661",
+          "exp_num": 661,
+          "relation": "derived_from"
         }
       ]
     },
@@ -18329,6 +18334,11 @@
         {
           "exp_id": "Exp551",
           "exp_num": 551,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp661",
+          "exp_num": 661,
           "relation": "derived_from"
         }
       ]
@@ -21948,6 +21958,11 @@
           "exp_id": "Exp653",
           "exp_num": 653,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp660",
+          "exp_num": 660,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -22014,6 +22029,11 @@
           "exp_id": "Exp658",
           "exp_num": 658,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp660",
+          "exp_num": 660,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -22098,7 +22118,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp659",
+          "exp_num": 659,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp657",
@@ -22121,7 +22147,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp661",
+          "exp_num": 661,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp658",
@@ -22143,6 +22175,103 @@
         {
           "exp_id": "Exp653",
           "exp_num": 653,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp660",
+          "exp_num": 660,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp659",
+      "exp_num": 659,
+      "title": "Exp659: Pure-Domain aiin/(aiin+ain) Ratio Across Sections, Same-Stem Minimal Pairs & Syntax",
+      "headline": "Exp659 (堅実1・W4): Dissecting the Pure-Domain `aiin / (aiin + ain)` Ratio Across Sections, Same-Stem Minimal Pairs, Line Position & Neighbor Syntax",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 206",
+      "script": "src/exp659_aiin_vs_ain_minimal_pairs_domain_position_and_syntax.py",
+      "parents": [
+        {
+          "exp_id": "Exp656",
+          "exp_num": 656,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp660",
+      "exp_num": 660,
+      "title": "Exp660 (660-Experiment Milestone): Word-Wide Prefix & Internal Orthogonal ANOVA + Combined Unseen-Scribe LOSO",
+      "headline": "Exp660 (660-Experiment Milestone — W4): Complete Word-Wide Orthogonal ANOVA (10 Prefixes + 5 Internal Features × 5 Scribes × 9 Sections) & Combined Pure-Domain Unseen-Scribe LOSO Benchmark",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 206",
+      "script": "src/exp660_660exp_milestone_prefix_and_gallows_5x9_anova_and_loso.py",
+      "parents": [
+        {
+          "exp_id": "Exp651",
+          "exp_num": 651,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp653",
+          "exp_num": 653,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp658",
+          "exp_num": 658,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp661",
+      "exp_num": 661,
+      "title": "Exp661 (勝負手): Pure -y_bare Universal Line-Closing Audit Across All 7 Prefixes & Next-Line qo- Ladder",
+      "headline": "Exp661 (勝負手・W4): Is Pure `-y_bare` a Universal Second Line-Closing Suffix Across ALL Prefixes, and Does It Suppress Next-Line `W_0 P:qo` Like `-m`?",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "figure": "Fig. 206",
+      "script": "src/exp661_pure_ybare_universal_second_line_closer_and_nextline_qo_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp542",
+          "exp_num": 542,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp548",
+          "exp_num": 548,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp657",
+          "exp_num": 657,
           "relation": "derived_from"
         }
       ],
@@ -29333,6 +29462,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp542",
+      "target": "Exp661",
+      "source_num": 542,
+      "target_num": 661,
+      "relation": "derived_from",
+      "note": "Cited in Exp661 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp543",
       "target": "Exp545",
       "source_num": 543,
@@ -29421,6 +29559,15 @@
       "relation": "derived_from",
       "note": "Confirms [-m]->[newline]->[qo-] avoidance in 4/4 sections & Odd/Even with 5-ending ladder (r=+0.90)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp548",
+      "target": "Exp661",
+      "source_num": 548,
+      "target_num": 661,
+      "relation": "derived_from",
+      "note": "Cited in Exp661 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp549",
@@ -30719,6 +30866,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp651",
+      "target": "Exp660",
+      "source_num": 651,
+      "target_num": 660,
+      "relation": "synthesizes",
+      "note": "Cited in Exp660 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp652",
       "target": "Exp654",
       "source_num": 652,
@@ -30746,12 +30902,48 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp653",
+      "target": "Exp660",
+      "source_num": 653,
+      "target_num": 660,
+      "relation": "synthesizes",
+      "note": "Cited in Exp660 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp654",
       "target": "Exp657",
       "source_num": 654,
       "target_num": 657,
       "relation": "derived_from",
       "note": "2x4 factorial dissection of ok- vs ot- x (-m / -y_bare / OTHER_non_m / Liquid): removing 100% of -m tokens, pure -y_bare alone surges 3.82x at W_last on ok- (p=1.9e-10) and 3.55x on ot- (p=1.9e-7, Odd/Even replicated), with ok-==ot- on -y_bare (p=0.27)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp656",
+      "target": "Exp659",
+      "source_num": 656,
+      "target_num": 659,
+      "relation": "derived_from",
+      "note": "Pure-domain aiin/(aiin+ain) ratio across 8 sections (chi2=452.2 p=1.5e-93, O->E r=+0.81): Balneo is the unique -ain outlier (46.4% aiin vs Zodiac 93.8%, Herbal-B 76.8% OR=3.82 p=1.1e-27), with zero same-stem line-position shift across 22 minimal pairs (p=0.775 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp657",
+      "target": "Exp661",
+      "source_num": 657,
+      "target_num": 661,
+      "relation": "derived_from",
+      "note": "Pure -y_bare (100% -m/-g excluded) is a 7/7 unanimous universal second line-closer across all prefix families (18.5% vs 8.8%, OR=2.37, p=4.0e-74), cleanly dissociated from -m: equal on Continuing vs ParaFinal lines (p=0.20 NULL) and neutral on next-line W_0 P:qo (15.7% vs -m 8.1%, p=9.6e-4)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp658",
+      "target": "Exp660",
+      "source_num": 658,
+      "target_num": 660,
+      "relation": "synthesizes",
+      "note": "660-Experiment Milestone: Word-wide 25-feature orthogonal ANOVA (10 prefixes + 5 internal + 10 suffixes) proves CurB Prefix+Int Sec|Scr 5.61x Scr|Sec (qo- +60.2% p=2.1e-15; 0/15 pure-scribe), making -in_n the SOLE pure-scribe feature word-wide (PureDomain_5Suf H2->H3=1.0000, Combined 5-Sec LOFO=81.7%)",
       "evidence_source": "curated"
     }
   ]

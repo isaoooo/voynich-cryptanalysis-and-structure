@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 206 (660-Exp Milestone, v15.86.0): aiin/(aiin+ain) Pure Domain (exp659), Word-Wide 25-Feature ANOVA+LOSO (exp660) &amp; 7/7 Pure -y_bare Line-Closer (exp661)">
+  <title>Figure 206 (660-Exp Milestone, v15.86.0): aiin/(aiin+ain) Pure Domain (exp659), Word-Wide 25-Feature ANOVA+LOSO (exp660) &amp; 7/7 Pure -y_bare Line-Closer (exp661)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 206 (660-Exp Milestone) — aiin/ain Domain Ratio (exp659), Word-Wide ANOVA+LOSO (exp660) &amp; 7/7 -y_bare Closer (exp661)</text>
+  <text x="28" y="53" class="note">aiin% Balneo 46.4% vs Zodiac 93.8% (p=1.5e-93, zero pos shift); CurB Prefix+Int Sec|Scr 5.6x Scr|Sec (0/15 scribe, LOSO=1.000); Pure -y_bare 7/7 W_last (p=4e-74)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp659: Pure-Domain aiin/(aiin+ain) Across 8 Sections (O-&gt;E r=+0.81)</text>
+  <text x="72" y="112" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">Z</text>
+  <rect x="78" y="103" width="183.0" height="11" rx="2" fill="#7c3aed"/>
+  <text x="266.0" y="112" class="val" style="font-size:5.9px;fill:#0f172a">93.8% (n=130)</text>
+  <text x="72" y="130" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">H_A</text>
+  <rect x="78" y="121" width="165.7" height="11" rx="2" fill="#2563eb"/>
+  <text x="248.7" y="130" class="val" style="font-size:5.9px;fill:#0f172a">85.0% (n=1126)</text>
+  <text x="72" y="148" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">C</text>
+  <rect x="78" y="139" width="162.9" height="11" rx="2" fill="#2563eb"/>
+  <text x="245.9" y="148" class="val" style="font-size:5.9px;fill:#0f172a">83.5% (n=158)</text>
+  <text x="72" y="166" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">P</text>
+  <rect x="78" y="157" width="162.6" height="11" rx="2" fill="#2563eb"/>
+  <text x="245.6" y="166" class="val" style="font-size:5.9px;fill:#0f172a">83.4% (n=295)</text>
+  <text x="72" y="184" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">A</text>
+  <rect x="78" y="175" width="151.7" height="11" rx="2" fill="#2563eb"/>
+  <text x="234.7" y="184" class="val" style="font-size:5.9px;fill:#0f172a">77.8% (n=72)</text>
+  <text x="72" y="202" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">H_B</text>
+  <rect x="78" y="193" width="149.7" height="11" rx="2" fill="#2563eb"/>
+  <text x="232.7" y="202" class="val" style="font-size:5.9px;fill:#0f172a">76.8% (n=491)</text>
+  <text x="72" y="220" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">S</text>
+  <rect x="78" y="211" width="124.8" height="11" rx="2" fill="#2563eb"/>
+  <text x="207.8" y="220" class="val" style="font-size:5.9px;fill:#0f172a">64.0% (n=2071)</text>
+  <text x="72" y="238" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">B</text>
+  <rect x="78" y="229" width="90.5" height="11" rx="2" fill="#dc2626"/>
+  <text x="173.5" y="238" class="val" style="font-size:5.9px;fill:#0f172a">46.4% (n=799)</text>
+  <text x="40" y="262" class="axis" style="font-size:5.8px;fill:#475569">8-Sec chi2=452.2 (p=1.5e-93); 22 minimal pairs identical line pos (0.499 vs 0.500, p=0.77 NULL)!</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp660: CurB Prefix+Internal ANOVA (Sec|Scr 5.6x Scr|Sec; 0/15 Scribe!)</text>
+  <text x="86" y="324" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">qo</text>
+  <rect x="90" y="316" width="143.6" height="5" rx="1" fill="#059669"/>
+  <rect x="90" y="322" width="4.2" height="5" rx="1" fill="#dc2626"/>
+  <text x="252" y="324" class="val" style="font-size:5.7px;fill:#0f172a">Sec+60.2% | Scr+1.8% (PURE)</text>
+  <text x="86" y="342" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">OTHER</text>
+  <rect x="90" y="334" width="102.3" height="5" rx="1" fill="#059669"/>
+  <rect x="90" y="340" width="6.9" height="5" rx="1" fill="#dc2626"/>
+  <text x="252" y="342" class="val" style="font-size:5.7px;fill:#0f172a">Sec+42.9% | Scr+2.9% (PURE)</text>
+  <text x="86" y="360" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">G_f</text>
+  <rect x="90" y="352" width="80.0" height="5" rx="1" fill="#059669"/>
+  <rect x="90" y="358" width="3.0" height="5" rx="1" fill="#dc2626"/>
+  <text x="252" y="360" class="val" style="font-size:5.7px;fill:#0f172a">Sec+33.5% | Scr+1.3% (PURE)</text>
+  <text x="86" y="378" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">l</text>
+  <rect x="90" y="370" width="79.5" height="5" rx="1" fill="#059669"/>
+  <rect x="90" y="376" width="1.5" height="5" rx="1" fill="#dc2626"/>
+  <text x="252" y="378" class="val" style="font-size:5.7px;fill:#0f172a">Sec+33.3% | Scr+0.4% (PURE)</text>
+  <text x="86" y="396" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">ee_dbl</text>
+  <rect x="90" y="388" width="73.5" height="5" rx="1" fill="#059669"/>
+  <rect x="90" y="394" width="19.6" height="5" rx="1" fill="#dc2626"/>
+  <text x="252" y="396" class="val" style="font-size:5.7px;fill:#0f172a">Sec+30.8% | Scr+8.2% (DOMA)</text>
+  <text x="86" y="414" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">y</text>
+  <rect x="90" y="406" width="62.4" height="5" rx="1" fill="#059669"/>
+  <rect x="90" y="412" width="18.3" height="5" rx="1" fill="#dc2626"/>
+  <text x="252" y="414" class="val" style="font-size:5.7px;fill:#0f172a">Sec+26.2% | Scr+7.7% (DOMA)</text>
+  <text x="86" y="432" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">G_k</text>
+  <rect x="90" y="424" width="52.2" height="5" rx="1" fill="#059669"/>
+  <rect x="90" y="430" width="1.5" height="5" rx="1" fill="#dc2626"/>
+  <text x="252" y="432" class="val" style="font-size:5.7px;fill:#0f172a">Sec+21.9% | Scr+0.6% (PURE)</text>
+  <text x="40" y="454" class="val" style="font-size:6.1px;fill:#059669">LOSO: PureDom5Suf H2-&gt;H3=1.000! | DomPref=0.924 | Combined 5-Sec LOFO=81.7%</text>
+  <text x="40" y="470" class="axis" style="font-size:5.7px;fill:#475569">Across ALL 25 word-wide features (10 pref + 5 int + 10 suf), -in_n is the SOLE pure-scribe marker!</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp661 (勝負手): 7/7 Unanimous Pure -y_bare Line-Closer vs -m</text>
+  <text x="482" y="108" class="axis" style="font-size:6.0px;fill:#64748b">100% -m/-g excluded! Red = Pure -y_bare W_last% | Gray = Other Non-m W_last%</text>
+  <text x="524" y="134" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">s-</text>
+  <rect x="528" y="124" width="136.4" height="7" rx="1.5" fill="#dc2626"/>
+  <rect x="528" y="132" width="37.8" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="696" y="134" class="val" style="font-size:5.8px;fill:#0f172a">38.4% vs 10.6% (OR=5.24)</text>
+  <text x="524" y="162" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">d-</text>
+  <rect x="528" y="152" width="114.1" height="7" rx="1.5" fill="#dc2626"/>
+  <rect x="528" y="160" width="62.4" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="696" y="162" class="val" style="font-size:5.8px;fill:#0f172a">32.1% vs 17.5% (OR=2.22)</text>
+  <text x="524" y="190" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">o-</text>
+  <rect x="528" y="180" width="103.5" height="7" rx="1.5" fill="#dc2626"/>
+  <rect x="528" y="188" width="32.6" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="696" y="190" class="val" style="font-size:5.8px;fill:#0f172a">29.1% vs  9.2% (OR=4.07)</text>
+  <text x="524" y="218" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">OTHER-</text>
+  <rect x="528" y="208" width="74.3" height="7" rx="1.5" fill="#dc2626"/>
+  <rect x="528" y="216" width="32.7" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="696" y="218" class="val" style="font-size:5.8px;fill:#0f172a">20.9% vs  9.2% (OR=2.61)</text>
+  <text x="524" y="246" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">qo-</text>
+  <rect x="528" y="236" width="52.9" height="7" rx="1.5" fill="#dc2626"/>
+  <rect x="528" y="244" width="16.4" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="696" y="246" class="val" style="font-size:5.8px;fill:#0f172a">14.9% vs  4.6% (OR=3.61)</text>
+  <text x="524" y="274" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">ch-</text>
+  <rect x="528" y="264" width="42.0" height="7" rx="1.5" fill="#dc2626"/>
+  <rect x="528" y="272" width="28.1" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="696" y="274" class="val" style="font-size:5.8px;fill:#0f172a">11.8% vs  7.9% (OR=1.56)</text>
+  <text x="524" y="302" text-anchor="end" class="axis" style="font-size:6.2px;fill:#1e293b">sh-</text>
+  <rect x="528" y="292" width="28.0" height="7" rx="1.5" fill="#dc2626"/>
+  <rect x="528" y="300" width="15.9" height="6" rx="1.5" fill="#94a3b8"/>
+  <text x="696" y="302" class="val" style="font-size:5.8px;fill:#0f172a"> 7.9% vs  4.5% (OR=1.82)</text>
+  <line x1="480" y1="328" x2="884" y2="328" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="348" class="val" style="font-size:6.8px;fill:#dc2626">POOLED 7/7 Prefixes: 18.52% vs 8.76% (OR = 2.37, p = 4.0e-74!)</text>
+  <text x="482" y="368" class="val" style="font-size:6.4px;fill:#2563eb">Two Distinct Line-Closing Mechanisms in MS 408:</text>
+  <text x="482" y="388" class="axis" style="font-size:6.0px;fill:#0f172a">1. -m/-g: Continuing-Line ONLY (19.1% vs 10.5%, OR=2.01, p=5.3e-9)</text>
+  <text x="492" y="404" class="axis" style="font-size:6.0px;fill:#0f172a">-&gt; Strongly suppresses next-line W_0 P:qo (8.05% vs -r 19.26%)</text>
+  <text x="482" y="424" class="axis" style="font-size:6.0px;fill:#059669">2. Pure -y_bare: Universal ALL-Line (19.5% vs 17.4%, p=0.20 NULL)</text>
+  <text x="492" y="440" class="axis" style="font-size:6.0px;fill:#059669">-&gt; Neutral on next-line W_0 P:qo (15.67%, vs -m OR=2.12 p=9.6e-4!)</text>
+  <text x="482" y="464" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 661 experiments.</text>
+  <text x="28" y="498" class="note">v15.86.0 (660-Exp Milestone, Exp659-661): aiin/ain=domain ratio (p=1.5e-93); 25-feat ANOVA proves -in_n sole scribe marker (LOSO 1.000); 2 distinct line-closers (-m vs -y_bare).</text>
+</svg>
