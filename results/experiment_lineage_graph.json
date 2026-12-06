@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 775,
-  "n_edges": 1124,
+  "n_nodes": 778,
+  "n_edges": 1128,
   "status_counts": {
     "refuted": 42,
-    "supported": 633,
+    "supported": 636,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 896,
+    "derived_from": 899,
     "refutes": 18,
-    "synthesizes": 172,
+    "synthesizes": 173,
     "narrows": 38
   },
   "theme_labels_ja": {
@@ -23872,6 +23872,11 @@
           "exp_id": "Exp711",
           "exp_num": 711,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp778",
+          "exp_num": 778,
+          "relation": "derived_from"
         }
       ]
     },
@@ -26038,7 +26043,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp776",
+          "exp_num": 776,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp775",
@@ -26058,6 +26069,91 @@
         {
           "exp_id": "Exp772",
           "exp_num": 772,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp777",
+          "exp_num": 777,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp778",
+          "exp_num": 778,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp776",
+      "exp_num": 776,
+      "title": "Exp776_S2_Mutation_Character_Alphabet_Hand1_vs_Hand3",
+      "headline": "Exp776 (Solid 1): Exact 1-Char Mutation Alphabet of MS 408 S2 (Lev==1) Parent->Child Pairs — Character Enrichment & Hand-1 vs Hand-3 Agreement",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 245",
+      "script": "src/exp776_s2_mutation_character_alphabet_hand1_vs_hand3.py",
+      "parents": [
+        {
+          "exp_id": "Exp774",
+          "exp_num": 774,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp777",
+      "exp_num": 777,
+      "title": "Exp777_Reverse_Collapse_Radius_Lev1_vs_Lev2_Saturation_Test",
+      "headline": "Exp777 (Solid 2): Zero-Leakage Reverse-Collapse Radius Sweep (r=0 Raw vs r=1 Lev==1 vs r=2 Lev<=2) on MS 408 vs Abjad Medieval Latin",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 245",
+      "script": "src/exp777_reverse_collapse_radius_lev1_vs_lev2_saturation_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp775",
+          "exp_num": 775,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp778",
+      "exp_num": 778,
+      "title": "Exp778_245Fig_Milestone_DeMutated_Core_Lexicon_Order_Bits_and_Bridge",
+      "headline": "Exp778 (Core Bet — 245-Figure Milestone): De-Mutated MS 408 Core Lexicon Audit — Does Removing Local Page-Mutations Reveal Hidden Layer-4 Order?",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 245",
+      "script": "src/exp778_245fig_milestone_demutated_core_lexicon_order_bits_and_bridge.py",
+      "parents": [
+        {
+          "exp_id": "Exp707",
+          "exp_num": 707,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp775",
+          "exp_num": 775,
           "relation": "synthesizes"
         }
       ],
@@ -35417,6 +35513,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp707",
+      "target": "Exp778",
+      "source_num": 707,
+      "target_num": 778,
+      "relation": "derived_from",
+      "note": "Cited in Exp778 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp709",
       "target": "Exp712",
       "source_num": 709,
@@ -36179,6 +36284,33 @@
       "target_num": 775,
       "relation": "synthesizes",
       "note": "775-Exp Milestone zero-leakage reverse-collapse double dissociation: independently collapsing Odd & Even S2->active parent BOOSTS MS 408 blind Odd->Even cosine (+31.2%, p=0.0033) & Top-1 retrieval (2.66%->4.26%, 1.60x) while CRUSHING Abjad Latin Top-1 (32.74%->22.12%, -10.62pp)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp774",
+      "target": "Exp776",
+      "source_num": 774,
+      "target_num": 776,
+      "relation": "derived_from",
+      "note": "1-char mutation alphabet: +e/+o/+l/+d carry 60.0% of insertions (1.52-1.81x bg) shared across Hand-1 & Hand-3 (r=+0.683, p=0.0025), with top swaps c->s and k->t/f/p",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp775",
+      "target": "Exp777",
+      "source_num": 775,
+      "target_num": 777,
+      "relation": "derived_from",
+      "note": "Zero-leakage radius sweep r=0->1->2 monotonically DOUBLES MS 408 blind Odd->Even Top-1 (2.66%->4.26%->5.32%, 2.00x; cosine +53%, r2>r1 p=0.0011) while CRUSHING Abjad Latin -62.2% (32.74%->12.39%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp775",
+      "target": "Exp778",
+      "source_num": 775,
+      "target_num": 778,
+      "relation": "synthesizes",
+      "note": "245-Fig Milestone de-mutated core lexicon audit: de-mutation lifts Currier A<->B r (+0.680->+0.725) & Jacc (0.460->0.471), YET blind within-line interior stem order remains -0.655b vs Abjad Latin +0.861b (1.52-bit chasm)",
       "evidence_source": "curated"
     }
   ]

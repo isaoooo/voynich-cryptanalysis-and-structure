@@ -653,6 +653,9 @@ def sync_paper_numbers() -> Path:
     r773 = load("exp773_s2_parent_cooccurrence_by_5sections_and_5scribes.json")
     r774 = load("exp774_s2_parent_child_temporal_order_and_edit_ops_anatomy.json")
     r775 = load("exp775_775exp_milestone_reverse_collapse_s2_to_active_parent_test.json")
+    r776 = load("exp776_s2_mutation_character_alphabet_hand1_vs_hand3.json")
+    r777 = load("exp777_reverse_collapse_radius_lev1_vs_lev2_saturation_test.json")
+    r778 = load("exp778_245fig_milestone_demutated_core_lexicon_order_bits_and_bridge.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1473,6 +1476,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenSevenThreeHOneZ}}{{{r773['summary']['hand1_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSevenSevenFourPfP}}{{{r774['summary']['ms408_pf_p']:.4f}}}",
         f"\\newcommand{{\\ExpSevenSevenFiveCosP}}{{{r775['summary']['ms408_cos_p']:.4f}}}",
+        f"\\newcommand{{\\ExpSevenSevenSixInsR}}{{{r776['summary']['h1_vs_h3_ins_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSevenSevenSevenRTwoTop}}{{{r777['summary']['ms408_r2_top1']:.2f}\\%}}",
+        f"\\newcommand{{\\ExpSevenSevenEightDemB}}{{{r778['summary']['ms408_dem_int_bits']:+.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,33 @@
+{
+  "experiment": "Exp778_245Fig_Milestone_DeMutated_Core_Lexicon_Order_Bits_and_Bridge",
+  "ms408_raw": {
+    "n_tokens": 31606,
+    "vocab_V": 2622,
+    "hapax_pct": 66.7,
+    "chao1_V": 8045.8,
+    "interior_order_bits": -0.6737,
+    "ab_top100_jacc": 0.4599,
+    "ab_top100_r": 0.68
+  },
+  "ms408_demutated": {
+    "n_tokens": 31606,
+    "vocab_V": 2504,
+    "hapax_pct": 69.21,
+    "chao1_V": 8086.3,
+    "interior_order_bits": -0.6547,
+    "ab_top100_jacc": 0.4706,
+    "ab_top100_r": 0.7251
+  },
+  "abjad_latin_control": {
+    "raw_interior_order_bits": 0.861,
+    "demutated_interior_order_bits": 0.5592
+  },
+  "summary": {
+    "ms408_vocab_drop_pct": 4.5,
+    "ms408_raw_int_bits": -0.6737,
+    "ms408_dem_int_bits": -0.6547,
+    "latin_raw_int_bits": 0.861,
+    "ab_jacc_raw": 0.4599,
+    "ab_jacc_dem": 0.4706
+  }
+}

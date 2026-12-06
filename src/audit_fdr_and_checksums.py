@@ -723,6 +723,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r773 = load("exp773_s2_parent_cooccurrence_by_5sections_and_5scribes.json")
     r774 = load("exp774_s2_parent_child_temporal_order_and_edit_ops_anatomy.json")
     r775 = load("exp775_775exp_milestone_reverse_collapse_s2_to_active_parent_test.json")
+    r776 = load("exp776_s2_mutation_character_alphabet_hand1_vs_hand3.json")
+    r777 = load("exp777_reverse_collapse_radius_lev1_vs_lev2_saturation_test.json")
+    r778 = load("exp778_245fig_milestone_demutated_core_lexicon_order_bits_and_bridge.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2092,6 +2095,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp774_ms408_parent_first_order_perm", "positive_claim", float(r774["summary"]["ms408_pf_p"])),
         ("exp774_latin_parent_first_order_null", "null_control", float(r774["abjad_latin_control"]["parent_first_p"])),
         ("exp775_ms408_reverse_collapse_cos_wilcoxon", "positive_claim", float(r775["summary"]["ms408_cos_p"])),
+        ("exp776_hand1_vs_hand3_ins_alphabet_spearman", "positive_claim", float(r776["summary"]["h1_vs_h3_ins_p"])),
+        ("exp777_ms408_r2_vs_r1_collapse_cos_wilcoxon", "positive_claim", float(r777["summary"]["ms408_r2_vs_r1_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

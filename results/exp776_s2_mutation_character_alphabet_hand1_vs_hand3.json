@@ -1,0 +1,160 @@
+{
+  "experiment": "Exp776_S2_Mutation_Character_Alphabet_Hand1_vs_Hand3",
+  "counts": {
+    "INS": 267,
+    "SUB": 373,
+    "DEL": 30
+  },
+  "top_insertions": [
+    {
+      "char": "e",
+      "count": 68,
+      "share_pct": 25.5,
+      "bg_pct": 14.6,
+      "enrichment": 1.74
+    },
+    {
+      "char": "o",
+      "count": 39,
+      "share_pct": 14.6,
+      "bg_pct": 9.6,
+      "enrichment": 1.52
+    },
+    {
+      "char": "l",
+      "count": 33,
+      "share_pct": 12.4,
+      "bg_pct": 7.0,
+      "enrichment": 1.77
+    },
+    {
+      "char": "d",
+      "count": 20,
+      "share_pct": 7.5,
+      "bg_pct": 4.1,
+      "enrichment": 1.81
+    },
+    {
+      "char": "k",
+      "count": 19,
+      "share_pct": 7.1,
+      "bg_pct": 7.2,
+      "enrichment": 0.99
+    },
+    {
+      "char": "t",
+      "count": 18,
+      "share_pct": 6.7,
+      "bg_pct": 4.9,
+      "enrichment": 1.38
+    },
+    {
+      "char": "s",
+      "count": 17,
+      "share_pct": 6.4,
+      "bg_pct": 5.9,
+      "enrichment": 1.08
+    },
+    {
+      "char": "p",
+      "count": 10,
+      "share_pct": 3.7,
+      "bg_pct": 3.2,
+      "enrichment": 1.17
+    },
+    {
+      "char": "c",
+      "count": 9,
+      "share_pct": 3.4,
+      "bg_pct": 13.5,
+      "enrichment": 0.25
+    },
+    {
+      "char": "i",
+      "count": 9,
+      "share_pct": 3.4,
+      "bg_pct": 4.1,
+      "enrichment": 0.82
+    },
+    {
+      "char": "a",
+      "count": 6,
+      "share_pct": 2.2,
+      "bg_pct": 5.1,
+      "enrichment": 0.44
+    },
+    {
+      "char": "h",
+      "count": 5,
+      "share_pct": 1.9,
+      "bg_pct": 14.6,
+      "enrichment": 0.13
+    }
+  ],
+  "top_substitutions": [
+    {
+      "pair": "c->s",
+      "count": 29
+    },
+    {
+      "pair": "k->t",
+      "count": 15
+    },
+    {
+      "pair": "k->f",
+      "count": 12
+    },
+    {
+      "pair": "k->p",
+      "count": 11
+    },
+    {
+      "pair": "k->r",
+      "count": 11
+    },
+    {
+      "pair": "l->r",
+      "count": 9
+    },
+    {
+      "pair": "p->t",
+      "count": 9
+    },
+    {
+      "pair": "t->p",
+      "count": 9
+    },
+    {
+      "pair": "t->e",
+      "count": 7
+    },
+    {
+      "pair": "o->y",
+      "count": 7
+    },
+    {
+      "pair": "e->o",
+      "count": 6
+    },
+    {
+      "pair": "s->o",
+      "count": 6
+    }
+  ],
+  "hand1_vs_hand3": {
+    "ins_chars_n": 17,
+    "ins_chars_r": 0.6832,
+    "ins_chars_p": 0.0025005711797069408,
+    "all_ops_n": 83,
+    "all_ops_r": -0.0131,
+    "all_ops_p": 0.9067632382546622
+  },
+  "summary": {
+    "top_ins_char": "e",
+    "top_ins_enrichment": 1.74,
+    "h1_vs_h3_ins_r": 0.6832,
+    "h1_vs_h3_ins_p": 0.0025005711797069408,
+    "h1_vs_h3_ops_r": -0.0131,
+    "h1_vs_h3_ops_p": 0.9067632382546622
+  }
+}

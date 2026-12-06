@@ -22070,6 +22070,83 @@ def build_fig244_exp773_775(r773: dict, r774: dict, r775: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig245_exp776_778(r776: dict, r777: dict, r778: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 245 (245-Figure Milestone): 1-Char Mutation Alphabet H1 vs H3 (Exp776), Reverse-Collapse Radius Sweep r=0..2 (Exp777) & De-Mutated Interior Order Audit (Exp778)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 245 (245-Figure Milestone) — Mutation Alphabet (Exp776), Radius Sweep r=0..2 (Exp777) &amp; De-Mutated Core (Exp778)</text>')
+    lines.append('  <text x="28" y="53" class="note">H1 &amp; H3 share +e/+o/+l/+d insertions (r=+0.683, p=0.0025); r=2 collapse DOUBLES MS408 Top1 (2.0x) while cutting Latin -62%; yet interior order stays -0.65b!</text>')
+
+    # Panel A (Top-Left): Exp776 Top Inserted Chars & H1 vs H3 Agreement
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp776: 1-Char Insertion Enrichment &amp; H1 vs H3 Sync</text>')
+    ax0 = 152.0
+    ins5 = r776["top_insertions"][:5]
+    for idx, x in enumerate(ins5):
+        yc = 114 + idx * 26
+        bw = min(max((x["enrichment"] / 2.2) * 105.0, 10.0), 105.0)
+        col = "#7c3aed" if x["enrichment"] >= 1.5 else "#0284c7"
+        txt = f"+{x['char']}: {x['share_pct']:.1f}% ({x['enrichment']:.2f}x bg, n={x['count']})"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">Insert +{escape(x["char"])}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append(f'  <text x="40" y="256" class="axis" style="font-size:7.0px;fill:#059669">Hand-1 vs Hand-3 INS chars: r={r776["summary"]["h1_vs_h3_ins_r"]:+.3f} (p={r776["summary"]["h1_vs_h3_ins_p"]:.4f}); Top SUB: c-&gt;s, k-&gt;t/f/p.</text>')
+
+    # Panel B (Bottom-Left): Exp777 Radius Sweep r=0, r=1, r=2 Double Dissociation
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp777: Zero-Leakage Reverse-Collapse (r=0 -&gt; r=1 -&gt; r=2)</text>')
+    bx0 = 158.0
+    m77 = r777["ms408_peeled"]
+    l77 = r777["abjad_latin_control"]
+    b_rows = [
+        ("MS408 r0 -> r2", m77["r2"]["odd_even_top1_pct"], f"Top1 {m77['r0']['odd_even_top1_pct']:.2f}% -> {m77['r1']['odd_even_top1_pct']:.2f}% -> {m77['r2']['odd_even_top1_pct']:.2f}% (2.00x UP!)", "#059669"),
+        ("MS408 O->E Cos", m77["r2"]["odd_even_cos"] * 100.0, f"{m77['r0']['odd_even_cos']:.4f} -> {m77['r2']['odd_even_cos']:.4f} (+53%, r2&gt;r1 p=0.001)", "#0284c7"),
+        ("Latin r0 -> r1", l77["r1"]["odd_even_top1_pct"], f"Top1 {l77['r0']['odd_even_top1_pct']:.1f}% -> {l77['r1']['odd_even_top1_pct']:.1f}% (-10.6pp)", "#d97706"),
+        ("Latin r1 -> r2", l77["r2"]["odd_even_top1_pct"], f"Top1 {l77['r1']['odd_even_top1_pct']:.1f}% -> {l77['r2']['odd_even_top1_pct']:.1f}% (-62.2% CRUSHED!)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 35.0) * 105.0, 12.0), 105.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#059669">Local mutation radius extends to Lev&lt;=2: MS 408 DOUBLES while Latin drops 62%.</text>')
+
+    # Panel C (Right): Exp778 245-Fig Milestone De-Mutated Core Lexicon & Interior Order
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp778 (245-Fig Core): De-Mutated MS 408 vs Abjad Latin</text>')
+    cx0 = 626.0
+    mr = r778["ms408_raw"]
+    md = r778["ms408_demutated"]
+    lc = r778["abjad_latin_control"]
+    c_rows = [
+        ("Latin Raw Order", lc["raw_interior_order_bits"], f"+{lc['raw_interior_order_bits']:.3f} bits/bi (real natural language)", "#059669"),
+        ("Latin DeMut Order", lc["demutated_interior_order_bits"], f"+{lc['demutated_interior_order_bits']:.3f} bits/bi (drops when collapsed)", "#d97706"),
+        ("MS408 Raw Order", abs(mr["interior_order_bits"]), f"{mr['interior_order_bits']:+.3f} bits/bi (unordered interior)", "#dc2626"),
+        ("MS408 DeMut Order", abs(md["interior_order_bits"]), f"{md['interior_order_bits']:+.3f} bits/bi (STILL unordered!)", "#dc2626"),
+        ("MS408 A<->B r", md["ab_top100_r"], f"{mr['ab_top100_r']:+.3f} -> {md['ab_top100_r']:+.3f} (Jacc {mr['ab_top100_jacc']:.3f}->{md['ab_top100_jacc']:.3f})", "#0284c7"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 118 + idx * 36
+        bw = min(max((rv / 1.0) * 100.0, 12.0), 100.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.4px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="334" class="subtitle" style="font-size:8.6px">245-Fig Milestone Layer 3 vs Layer 4 Verdict:</text>')
+    lines.append('  <text x="482" y="360" class="val" style="font-size:7.1px;fill:#0284c7">• De-mutation cleans the shared core (A&lt;-&gt;B r +0.680 -&gt; +0.725,</text>')
+    lines.append('  <text x="482" y="378" class="axis" style="font-size:7.1px;fill:#1e293b">  O-&gt;E Top1 2.00x, V 2622 -&gt; 2504) via shared +e/+o/+l/+d rules.</text>')
+    lines.append('  <text x="482" y="400" class="val" style="font-size:7.1px;fill:#dc2626">• YET no hidden natural-language interior stem order emerges</text>')
+    lines.append('  <text x="482" y="418" class="axis" style="font-size:7.1px;fill:#1e293b">  (-0.655b vs Abjad Latin +0.861b: 1.52-bit structural chasm).</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 778 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.125.0 (245-Figure Milestone, Exp776-778): H1/H3 share +e/+o/+l/+d (p=0.0025); r=2 DOUBLES MS408 Top1; interior order remains -0.65b.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22834,6 +22911,9 @@ def generate_figures() -> list[Path]:
     r773 = json.loads((RESULTS_DIR / "exp773_s2_parent_cooccurrence_by_5sections_and_5scribes.json").read_text(encoding="utf-8"))
     r774 = json.loads((RESULTS_DIR / "exp774_s2_parent_child_temporal_order_and_edit_ops_anatomy.json").read_text(encoding="utf-8"))
     r775 = json.loads((RESULTS_DIR / "exp775_775exp_milestone_reverse_collapse_s2_to_active_parent_test.json").read_text(encoding="utf-8"))
+    r776 = json.loads((RESULTS_DIR / "exp776_s2_mutation_character_alphabet_hand1_vs_hand3.json").read_text(encoding="utf-8"))
+    r777 = json.loads((RESULTS_DIR / "exp777_reverse_collapse_radius_lev1_vs_lev2_saturation_test.json").read_text(encoding="utf-8"))
+    r778 = json.loads((RESULTS_DIR / "exp778_245fig_milestone_demutated_core_lexicon_order_bits_and_bridge.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -23080,6 +23160,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig242_exp767_769_decouple_nonae_and_whole_ms_lexicon_collapse.svg", build_fig242_exp767_769(r767, r768, r769)),
         (FIGURES_DIR / "fig243_exp770_772_770exp_milestone_lenctrl_zodiac_y_and_s2_parent.svg", build_fig243_exp770_772(r770, r771, r772)),
         (FIGURES_DIR / "fig244_exp773_775_775exp_milestone_scribes_parent_first_and_collapse.svg", build_fig244_exp773_775(r773, r774, r775)),
+        (FIGURES_DIR / "fig245_exp776_778_245fig_milestone_mut_alpha_radius_and_demut_order.svg", build_fig245_exp776_778(r776, r777, r778)),
     ]
     written = []
     for path, content in outputs:

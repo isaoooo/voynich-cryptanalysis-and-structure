@@ -395,6 +395,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (772, 773, "derived_from", "Cross-section & cross-scribe stratification: 5/5 sections positive led by CurA Herbal_A (z=+5.16, p=0.005) & CurB Stars (z=+5.53, p=0.005), and both Hand-1 (z=+5.44) & Hand-3 (z=+5.43) independently"),
     (772, 774, "derived_from", "Frequency-controlled temporal causality: MS 408 Top-100 parent appears BEFORE its S2 (Lev==1) child (+4.01pp above 200x folio shuffle, z=+1.91, p=0.035; 39.7% 1-char insertions) vs Abjad Latin NULL (-0.30pp, p=0.597)"),
     (772, 775, "synthesizes", "775-Exp Milestone zero-leakage reverse-collapse double dissociation: independently collapsing Odd & Even S2->active parent BOOSTS MS 408 blind Odd->Even cosine (+31.2%, p=0.0033) & Top-1 retrieval (2.66%->4.26%, 1.60x) while CRUSHING Abjad Latin Top-1 (32.74%->22.12%, -10.62pp)"),
+    (774, 776, "derived_from", "1-char mutation alphabet: +e/+o/+l/+d carry 60.0% of insertions (1.52-1.81x bg) shared across Hand-1 & Hand-3 (r=+0.683, p=0.0025), with top swaps c->s and k->t/f/p"),
+    (775, 777, "derived_from", "Zero-leakage radius sweep r=0->1->2 monotonically DOUBLES MS 408 blind Odd->Even Top-1 (2.66%->4.26%->5.32%, 2.00x; cosine +53%, r2>r1 p=0.0011) while CRUSHING Abjad Latin -62.2% (32.74%->12.39%)"),
+    (775, 778, "synthesizes", "245-Fig Milestone de-mutated core lexicon audit: de-mutation lifts Currier A<->B r (+0.680->+0.725) & Jacc (0.460->0.471), YET blind within-line interior stem order remains -0.655b vs Abjad Latin +0.861b (1.52-bit chasm)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

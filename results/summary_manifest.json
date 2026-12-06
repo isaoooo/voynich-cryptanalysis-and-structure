@@ -1,5 +1,5 @@
 {
-  "version": "15.124.0",
+  "version": "15.125.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -963,6 +963,9 @@
     "exp772_ms408_fol_z": 7.19,
     "exp773_hand1_z": 5.44,
     "exp774_ms408_pf_p": 0.0348,
-    "exp775_ms408_cos_p": 0.00331
+    "exp775_ms408_cos_p": 0.00331,
+    "exp776_h1_h3_ins_r": 0.6832,
+    "exp777_ms408_r2_top1": 5.32,
+    "exp778_ms408_dem_bits": -0.6547
   }
 }

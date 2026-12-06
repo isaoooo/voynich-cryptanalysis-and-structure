@@ -791,6 +791,9 @@ from exp772_ms408_s2_levle2_parent_cooccurrence_lexicon_vs_mutation import run_e
 from exp773_s2_parent_cooccurrence_by_5sections_and_5scribes import run_exp773
 from exp774_s2_parent_child_temporal_order_and_edit_ops_anatomy import run_exp774
 from exp775_775exp_milestone_reverse_collapse_s2_to_active_parent_test import run_exp775
+from exp776_s2_mutation_character_alphabet_hand1_vs_hand3 import run_exp776
+from exp777_reverse_collapse_radius_lev1_vs_lev2_saturation_test import run_exp777
+from exp778_245fig_milestone_demutated_core_lexicon_order_bits_and_bridge import run_exp778
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -800,7 +803,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.124.0 — 775 Experiments, 244 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.125.0 — 778 Experiments, 245 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1593,6 +1596,9 @@ def main():
     r773 = run_exp773()
     r774 = run_exp774()
     r775 = run_exp775()
+    r776 = run_exp776()
+    r777 = run_exp777()
+    r778 = run_exp778()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2578,6 +2584,9 @@ def main():
             "exp773_hand1_z": r773["summary"]["hand1_z"],
             "exp774_ms408_pf_p": r774["summary"]["ms408_pf_p"],
             "exp775_ms408_cos_p": r775["summary"]["ms408_cos_p"],
+            "exp776_h1_h3_ins_r": r776["summary"]["h1_vs_h3_ins_r"],
+            "exp777_ms408_r2_top1": r777["summary"]["ms408_r2_top1"],
+            "exp778_ms408_dem_bits": r778["summary"]["ms408_dem_int_bits"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
