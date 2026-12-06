@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 766,
-  "n_edges": 1113,
+  "n_nodes": 769,
+  "n_edges": 1116,
   "status_counts": {
     "refuted": 42,
-    "supported": 624,
+    "supported": 627,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 890,
+    "derived_from": 891,
     "refutes": 17,
-    "synthesizes": 169,
-    "narrows": 37
+    "synthesizes": 170,
+    "narrows": 38
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -25729,7 +25729,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp768",
+          "exp_num": 768,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp765",
@@ -25757,7 +25763,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp769",
+          "exp_num": 769,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp766",
@@ -25777,6 +25789,82 @@
         {
           "exp_id": "Exp763",
           "exp_num": 763,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp767",
+          "exp_num": 767,
+          "relation": "narrows"
+        }
+      ]
+    },
+    {
+      "id": "Exp767",
+      "exp_num": 767,
+      "title": "Exp767_Zodiac_Decouple_LatinSigns_Hebrew_vs_SolarDeclination",
+      "headline": "Exp767 (Solid 1): Decoupling Exp766's n=12 Collinearity Catch Latin Signs (r=-0.890 Inverted) & Hebrew Months (+0.761) vs Solar Declination",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 242",
+      "script": "src/exp767_zodiac_decouple_latin_signs_hebrew_vs_solar_declination.py",
+      "parents": [
+        {
+          "exp_id": "Exp766",
+          "exp_num": 766,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp768",
+      "exp_num": 768,
+      "title": "Exp768_Zodiac_Non_AE_Residual_Tokens_12Month_Scan",
+      "headline": "Exp768 (Solid 2): Zodiac @Lz Strictly Non-A/E Residual Tokens 12-Month Scan ===========================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 242",
+      "script": "src/exp768_zodiac_non_ae_residual_tokens_12month_scan.py",
+      "parents": [
+        {
+          "exp_id": "Exp764",
+          "exp_num": 764,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp769",
+      "exp_num": 769,
+      "title": "Exp769_Whole_MS_NonTop100_OrthoDist_Topic_and_Latin_Control",
+      "headline": "Exp769 (Core Bet — Layer 3 vs Layer 4 Whole-Manuscript Lexicon Audit) Does MS 408's Ortho-Distant Non-Top-100 Vocabulary (Lev>2 from Top-100)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 242",
+      "script": "src/exp769_whole_ms_nontop100_orthodist_topic_and_latin_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp765",
+          "exp_num": 765,
           "relation": "synthesizes"
         }
       ],
@@ -35799,6 +35887,33 @@
       "target_num": 766,
       "relation": "synthesizes",
       "note": "17-model Zodiac 12-month showdown: Astronomical 2/2 BH-FDR (Solar Decl +0.837, Daylight +0.795), Medieval Astrology 0/3 NULL, and catches n=12 seasonal collinearity where inverted Latin Signs (r=-0.890) & Hebrew Months (+0.761) also fire",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp764",
+      "target": "Exp768",
+      "source_num": 764,
+      "target_num": 768,
+      "relation": "derived_from",
+      "note": "Strictly non-A/E residual @Lz tokens (31.1%) show 2/6 BH-FDR survivors: Winter also boosts -y_bare (r=-0.782, q=0.016) and non-A/E share (r=-0.685, q=0.042)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp765",
+      "target": "Exp769",
+      "source_num": 765,
+      "target_num": 769,
+      "relation": "synthesizes",
+      "note": "Whole-MS 3-stratum lexicon audit vs 3-genre Medieval Latin: 90.9% of MS 408 content stems sit inside Top-100 + Lev<=2, leaving S3 (Lev>2) at 9.1% share, 11.7% LOFO (<20% chance) & 0.28% repeat vs Latin S3 63.5% (7.0x), 100.0% LOFO & 6.90% repeat (24.6x)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp766",
+      "target": "Exp767",
+      "source_num": 766,
+      "target_num": 767,
+      "relation": "narrows",
+      "note": "Decouples Exp766 n=12 collinearity: Hebrew|Decl collapses (p=0.202) while Decl|Hebrew survives (p=0.034), and 4/4 non-a/e lexical controls (len & l/r for Latin/Hebrew) are NULL (p=0.41..0.81)",
       "evidence_source": "curated"
     }
   ]

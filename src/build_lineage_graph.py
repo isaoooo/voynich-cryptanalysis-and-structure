@@ -386,6 +386,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (763, 764, "derived_from", "Zero-edy control proves Zodiac @Lz V:a/(V:a+ey/ee) survives 100% -edy removal (r=+0.832, p=0.0008, 12/12 JK, Same-Base OR=8.36 p=2.6e-5), with all 3 components (V:a +0.875, -ey/-ee -0.839, -edy -0.896) moving independently"),
     (761, 765, "derived_from", "Full Herbal-A content-stem R/V closure: Ranks 31..100 (1.22x, p=0.024) + NonTop100 Lev<=2 (1.84x, p=0.031) account for 100% of R/V sharing while NonTop100 Lev>2 collapses to 0.00x (p=0.643 NULL)"),
     (763, 766, "synthesizes", "17-model Zodiac 12-month showdown: Astronomical 2/2 BH-FDR (Solar Decl +0.837, Daylight +0.795), Medieval Astrology 0/3 NULL, and catches n=12 seasonal collinearity where inverted Latin Signs (r=-0.890) & Hebrew Months (+0.761) also fire"),
+    (766, 767, "narrows", "Decouples Exp766 n=12 collinearity: Hebrew|Decl collapses (p=0.202) while Decl|Hebrew survives (p=0.034), and 4/4 non-a/e lexical controls (len & l/r for Latin/Hebrew) are NULL (p=0.41..0.81)"),
+    (764, 768, "derived_from", "Strictly non-A/E residual @Lz tokens (31.1%) show 2/6 BH-FDR survivors: Winter also boosts -y_bare (r=-0.782, q=0.016) and non-A/E share (r=-0.685, q=0.042)"),
+    (765, 769, "synthesizes", "Whole-MS 3-stratum lexicon audit vs 3-genre Medieval Latin: 90.9% of MS 408 content stems sit inside Top-100 + Lev<=2, leaving S3 (Lev>2) at 9.1% share, 11.7% LOFO (<20% chance) & 0.28% repeat vs Latin S3 63.5% (7.0x), 100.0% LOFO & 6.90% repeat (24.6x)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

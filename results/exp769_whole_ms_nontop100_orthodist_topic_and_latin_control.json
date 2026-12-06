@@ -1,0 +1,69 @@
+{
+  "experiment": "Exp769_Whole_MS_NonTop100_OrthoDist_Topic_and_Latin_Control",
+  "ms408_5sec": {
+    "n_folios": 188,
+    "n_classes": 5,
+    "total_content_tokens": 7746,
+    "strata": {
+      "S1_Ranks31_100": {
+        "token_share_pct": 35.99,
+        "n_tokens": 2788,
+        "nonempty_folios_pct": 100.0,
+        "within_folio_repeat_type_pct": 33.45,
+        "lofo_acc_pct": 76.06
+      },
+      "S2_NonTop100_LevLE2": {
+        "token_share_pct": 54.87,
+        "n_tokens": 4250,
+        "nonempty_folios_pct": 100.0,
+        "within_folio_repeat_type_pct": 5.22,
+        "lofo_acc_pct": 66.49
+      },
+      "S3_NonTop100_OrthoDist": {
+        "token_share_pct": 9.14,
+        "n_tokens": 708,
+        "nonempty_folios_pct": 89.9,
+        "within_folio_repeat_type_pct": 0.28,
+        "lofo_acc_pct": 11.7
+      }
+    }
+  },
+  "latin_3genre": {
+    "n_folios": 140,
+    "n_classes": 3,
+    "total_content_tokens": 17335,
+    "strata": {
+      "S1_Ranks31_100": {
+        "token_share_pct": 14.21,
+        "n_tokens": 2463,
+        "nonempty_folios_pct": 100.0,
+        "within_folio_repeat_type_pct": 29.71,
+        "lofo_acc_pct": 99.29
+      },
+      "S2_NonTop100_LevLE2": {
+        "token_share_pct": 22.26,
+        "n_tokens": 3858,
+        "nonempty_folios_pct": 100.0,
+        "within_folio_repeat_type_pct": 8.18,
+        "lofo_acc_pct": 98.57
+      },
+      "S3_NonTop100_OrthoDist": {
+        "token_share_pct": 63.54,
+        "n_tokens": 11014,
+        "nonempty_folios_pct": 100.0,
+        "within_folio_repeat_type_pct": 6.9,
+        "lofo_acc_pct": 100.0
+      }
+    }
+  },
+  "summary": {
+    "ms408_s3_share_pct": 9.14,
+    "latin_s3_share_pct": 63.54,
+    "latin_over_ms408_s3_share_ratio": 6.95,
+    "ms408_s3_lofo_pct": 11.7,
+    "latin_s3_lofo_pct": 100.0,
+    "ms408_s3_folrep_pct": 0.28,
+    "latin_s3_folrep_pct": 6.9,
+    "ms408_s2_lofo_pct": 66.49
+  }
+}

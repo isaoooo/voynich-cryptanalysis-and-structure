@@ -644,6 +644,9 @@ def sync_paper_numbers() -> Path:
     r764 = load("exp764_zodiac_va_vs_edy_independence_zero_edy_control.json")
     r765 = load("exp765_herbalA_full_content_vocab_rv_after_top100_lev2_filter.json")
     r766 = load("exp766_zodiac_12month_declination_vs_6lang_months_and_medieval_astrology.json")
+    r767 = load("exp767_zodiac_decouple_latin_signs_hebrew_vs_solar_declination.json")
+    r768 = load("exp768_zodiac_non_ae_residual_tokens_12month_scan.json")
+    r769 = load("exp769_whole_ms_nontop100_orthodist_topic_and_latin_control.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1455,6 +1458,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenSixFourZeroEdyR}}{{{r764['summary']['zero_edy_r']:+.3f}}}",
         f"\\newcommand{{\\ExpSevenSixFiveOrthoP}}{{{r765['summary']['nontop100_orthodist_p']:.3f}}}",
         f"\\newcommand{{\\ExpSevenSixSixTopR}}{{{r766['summary']['top_model_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpSevenSixSevenDeclHebP}}{{{r767['summary']['decl_given_hebrew_p']:.4f}}}",
+        f"\\newcommand{{\\ExpSevenSixEightYbareQ}}{{{next(m['q_fdr'] for m in r768['metrics'] if m['metric'] == 'ends_y_bare_pct'):.4f}}}",
+        f"\\newcommand{{\\ExpSevenSixNineMsLofo}}{{{r769['summary']['ms408_s3_lofo_pct']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 766,
+  "n_experiments_indexed": 769,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Zodiac_Decouple_LatinSigns_HebrewMonths_vs_SolarDecl_Partial_and_NonAE",
-      "title_ja": "疑問1：【堅実1・`Exp766` で見えた `Latin_Signs (r=-0.890 逆符号)` と `Hebrew_Months (+0.761)` のヒットは `n=12` 季節共線性による錯覚か？・W3/W4】`Solar Declination` を統制した偏相関と、`a/e` 以外の言語特徴（語長・音節数・`r/l` 比・`i/o/u` 比）で直接切り分ける。（W3/W4）",
-      "why_new_ja": "12点相関の偶然一致（共線性）を偏相関と独立特徴で厳密に排除できる。"
+      "id": "Q1_Length_Matched_RawWord_and_Abjad_Latin_Control_for_Exp769",
+      "title_ja": "疑問1：【堅実1（770実験節目）・`Exp769` の MS 408 `S3 (Lev>2)` 崩壊（`9.1%`, LOFO `11.7%`, 反復 `0.28%` vs ラテン語 `63.5%`, `100%`, `6.90%`）は、語幹長の差による交絡ではないか？・W1/W2】語長を厳密に揃えた「MS 408 生単語 vs 語長一致・アブジャドラテン語」および `Lev<=1` 基準でも同じ格差が残るかを検証する。（W1/W2）",
+      "why_new_ja": "語長差による編集距離の交絡を完全排除し、MS 408 の希少語彙構造が自然言語と本質的に異なるかを確定できる。"
     },
     {
-      "id": "Q2_Zodiac_NonAE_Residual_Tokens_12Month_Scan",
-      "title_ja": "疑問2：【堅実2・`Exp764` で `V:a`, `-ey/-ee`, `-edy` の3成分すべてが独立に太陽赤緯と連動したが、`V:a/V:e` を含まない残り全語（`-ol/-or/-y_bare/-in_n` 等）にも12ヶ月季節波はあるか？・W3/W4】黄道 `@Lz` の非 `a/e` 残差語群で語長・語頭・`-ol/-or` 比・語彙多様度の12ヶ月変動を検証する。（W3/W4）",
-      "why_new_ja": "黄道季節波が `V:a↔V:e` 枠だけの局所操作か、単語全体へ波及する現象かを確定できる。"
+      "id": "Q2_Zodiac_Unified_Final_Y_vs_Va_12Month_Compression_Audit",
+      "title_ja": "疑問2：【堅実2・`Exp764`/`Exp768` で黄道 `@Lz` の冬に同時急増した `-edy`, `-ey`, `-y_bare` の3語尾は、実は単一の「語末 `-y` vs `V:a`」二項切替で100%統合できるか？・W3/W4】全 `@Lz` 語を語末 `-y` 群 vs `V:a` 群に統合し、太陽赤緯との相関・AICc・同一語基反転を検証する。（W3/W4）",
+      "why_new_ja": "黄道12ヶ月の複数語尾変動が1本の単純ルール（`-y` 対 `V:a`）に還元できるかを確定できる。"
     },
     {
-      "id": "Q3_Whole_Manuscript_NonTop100_OrthoDist_Topic_Information_Test",
-      "title_ja": "疑問3：【本丸・`Exp765` で薬草Aの表裏語彙一致は100%「上位100語幹＋`Lev<=2` 変種」由来だった。写本全体のトピック・章構造も上位100語幹＋近傍変種だけで決まり、`Lev>2` の希少・中頻度語彙は実在言語（ラテン語 *Macer*/*Celsus*）のような独立した意味トピックを持たないのか？・W1/W2/W4】MS 408 全224葉の語彙を「上位100語幹」「`Lev<=2` 変種」「`Lev>2` 独立語幹」の3層に分解し、章分類精度（LOFO）と葉内反復・トピック凝集をラテン語陽性対照と直接比較する。（W1/W2/W4）",
-      "why_new_ja": "MS 408 の膨大な希少語彙（語彙の大部分）が「独立した意味語（層4）」なのか「上位100語幹の局所変種生成（層3）」なのかを写本全体で直接判定できる。"
+      "id": "Q3_MS408_S2_LevLE2_Stems_Parent_Cooccurrence_Real_Lexicon_vs_Mutation",
+      "title_ja": "疑問3：【本丸・MS 408 の内容語幹の `54.9%` を占める `S2 (Lev<=2)` 語幹は、独立した別単語（層4）なのか、それとも同一葉に出現する「上位100親語幹の局所的な綴り変異（層3）」なのか？・W1/W2/W4】各 `S2` 語幹の最近傍 Top-100 親語幹が「同じ葉（および同じ行）」に偶然以上に共起するかを、語長・文字組成を揃えたラテン語陽性対照と直接比較する。（W1/W2/W4）",
+      "why_new_ja": "MS 408 の中核を占める `54.9%` の語幹群が「独立した語彙（層4）」か「約100個の親語幹からの局所変異生成（層3）」かを直接判定できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -21920,6 +21920,81 @@
           "survives_fdr_005": true
         }
       ]
+    },
+    {
+      "exp_num": 767,
+      "exp_id": "Exp767",
+      "script": "src/exp767_zodiac_decouple_latin_signs_hebrew_vs_solar_declination.py",
+      "result_json": "results/exp767_zodiac_decouple_latin_signs_hebrew_vs_solar_declination.json",
+      "figure": "Fig. 242",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp767_Zodiac_Decouple_LatinSigns_Hebrew_vs_SolarDeclination",
+      "headline": "Exp767 (Solid 1): Decoupling Exp766's n=12 Collinearity Catch Latin Signs (r=-0.890 Inverted) & Hebrew Months (+0.761) vs Solar Declination",
+      "fdr_tests": [
+        {
+          "test_id": "exp767_zodiac_decl_given_hebrew_partial",
+          "role": "positive_claim",
+          "raw_p": 0.03353433157653828,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp767_zodiac_hebrew_given_decl_null",
+          "role": "null_control",
+          "raw_p": 0.20208722579711696,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp767_zodiac_latin_len_null",
+          "role": "null_control",
+          "raw_p": 0.450300879899572,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 768,
+      "exp_id": "Exp768",
+      "script": "src/exp768_zodiac_non_ae_residual_tokens_12month_scan.py",
+      "result_json": "results/exp768_zodiac_non_ae_residual_tokens_12month_scan.json",
+      "figure": "Fig. 242",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp768_Zodiac_Non_AE_Residual_Tokens_12Month_Scan",
+      "headline": "Exp768 (Solid 2): Zodiac @Lz Strictly Non-A/E Residual Tokens 12-Month Scan ===========================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp768_zodiac_nonae_ybare_solar_decl_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.0026495451793846947,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 769,
+      "exp_id": "Exp769",
+      "script": "src/exp769_whole_ms_nontop100_orthodist_topic_and_latin_control.py",
+      "result_json": "results/exp769_whole_ms_nontop100_orthodist_topic_and_latin_control.json",
+      "figure": "Fig. 242",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp769_Whole_MS_NonTop100_OrthoDist_Topic_and_Latin_Control",
+      "headline": "Exp769 (Core Bet — Layer 3 vs Layer 4 Whole-Manuscript Lexicon Audit) Does MS 408's Ortho-Distant Non-Top-100 Vocabulary (Lev>2 from Top-100)",
+      "fdr_tests": []
     }
   ]
 }

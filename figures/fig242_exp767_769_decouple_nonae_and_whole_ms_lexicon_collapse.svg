@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 242: Decoupling Latin/Hebrew vs Solar Declination (Exp767), Zodiac Non-A/E Residual Scan (Exp768) &amp; Whole-MS Ortho-Distant Lexicon Audit vs Latin (Exp769)">
+  <title>Figure 242: Decoupling Latin/Hebrew vs Solar Declination (Exp767), Zodiac Non-A/E Residual Scan (Exp768) &amp; Whole-MS Ortho-Distant Lexicon Audit vs Latin (Exp769)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 242 — Latin/Hebrew Decoupling (Exp767), Zodiac Non-A/E Scan (Exp768) &amp; Whole-MS Lexicon Collapse vs Latin (Exp769)</text>
+  <text x="28" y="53" class="note">Non-a/e controls 0/4 NULL; Zodiac Winter also boosts -y_bare (r=-0.782); MS 408 Lev&gt;2 tail is 9.1% (LOFO 11.7%, FolRep 0.28%) vs Latin 63.5% (100%, 6.90%).</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp767: Decoupling Latin/Hebrew vs Solar Declination</text>
+  <text x="158.0" y="118" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Decl | Hebrew</text>
+  <rect x="166.0" y="109" width="64.1" height="10" rx="2" fill="#059669"/>
+  <text x="235.1" y="118" class="val" style="font-size:6.5px">r=+0.641 (p=0.034*)</text>
+  <text x="158.0" y="146" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Hebrew | Decl</text>
+  <rect x="166.0" y="137" width="41.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="212.7" y="146" class="val" style="font-size:6.5px">r=+0.417 (p=0.202 NULL)</text>
+  <text x="158.0" y="174" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Decl | LatinSigns</text>
+  <rect x="166.0" y="165" width="77.9" height="10" rx="2" fill="#0284c7"/>
+  <text x="248.9" y="174" class="val" style="font-size:6.5px">r=+0.779 (p=0.0047*)</text>
+  <text x="158.0" y="202" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Latin len / l-r</text>
+  <rect x="166.0" y="193" width="24.1" height="10" rx="2" fill="#94a3b8"/>
+  <text x="195.1" y="202" class="val" style="font-size:6.5px">len p=0.45 | l/r p=0.75 (BOTH NULL)</text>
+  <text x="158.0" y="230" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">Hebrew len / l-r</text>
+  <rect x="166.0" y="221" width="26.5" height="10" rx="2" fill="#94a3b8"/>
+  <text x="197.5" y="230" class="val" style="font-size:6.5px">len p=0.81 | l/r p=0.41 (BOTH NULL)</text>
+  <text x="40" y="258" class="axis" style="font-size:7.0px;fill:#059669">Hebrew collapses (p=0.20); 4/4 non-a/e lexical controls NULL (p=0.41..0.81).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp768: Zodiac Non-A/E Residual Tokens (31.1% of @Lz)</text>
+  <text x="158.0" y="328" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">ends_y_bare_pct</text>
+  <rect x="166.0" y="319" width="82.1" height="10" rx="2" fill="#059669"/>
+  <text x="253.1" y="328" class="val" style="font-size:6.6px">r=-0.782 (q=0.0159*)</text>
+  <text x="158.0" y="358" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">non_ae_share_pct</text>
+  <rect x="166.0" y="349" width="72.0" height="10" rx="2" fill="#059669"/>
+  <text x="243.0" y="358" class="val" style="font-size:6.6px">r=-0.685 (q=0.0417*)</text>
+  <text x="158.0" y="388" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">mean_word_len</text>
+  <rect x="166.0" y="379" width="41.3" height="10" rx="2" fill="#94a3b8"/>
+  <text x="212.3" y="388" class="val" style="font-size:6.6px">r=+0.393 (q=0.41 null)</text>
+  <text x="158.0" y="418" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">ttr</text>
+  <rect x="166.0" y="409" width="35.8" height="10" rx="2" fill="#94a3b8"/>
+  <text x="206.8" y="418" class="val" style="font-size:6.6px">r=+0.341 (q=0.42 null)</text>
+  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#059669">Winter @Lz shifts into -y_bare (r=-0.782, q=0.016) as well as -ey/-edy.</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp769 (Core): Whole-MS 3-Stratum Lexicon vs Medieval Latin</text>
+  <text x="618.0" y="122" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">MS408 S1 R31..100</text>
+  <rect x="626.0" y="113" width="72.3" height="10" rx="2" fill="#0284c7"/>
+  <text x="703.3" y="122" class="val" style="font-size:6.2px">share 36.0% | LOFO 76.1% | Rep 33.5%</text>
+  <text x="618.0" y="156" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">MS408 S2 Lev&lt;=2</text>
+  <rect x="626.0" y="147" width="63.2" height="10" rx="2" fill="#7c3aed"/>
+  <text x="694.2" y="156" class="val" style="font-size:6.2px">share 54.9% | LOFO 66.5% | Rep 5.2%</text>
+  <text x="618.0" y="190" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">MS408 S3 Lev&gt;2</text>
+  <rect x="626.0" y="181" width="11.1" height="10" rx="2" fill="#dc2626"/>
+  <text x="642.1" y="190" class="val" style="font-size:6.2px">share 9.1% | LOFO 11.7% | Rep 0.28%!</text>
+  <text x="618.0" y="224" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin S1 R31..100</text>
+  <rect x="626.0" y="215" width="94.3" height="10" rx="2" fill="#059669"/>
+  <text x="725.3" y="224" class="val" style="font-size:6.2px">share 14.2% | LOFO 99.3% | Rep 29.7%</text>
+  <text x="618.0" y="258" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin S2 Lev&lt;=2</text>
+  <rect x="626.0" y="249" width="93.6" height="10" rx="2" fill="#059669"/>
+  <text x="724.6" y="258" class="val" style="font-size:6.2px">share 22.3% | LOFO 98.6% | Rep 8.2%</text>
+  <text x="618.0" y="292" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Latin S3 Lev&gt;2</text>
+  <rect x="626.0" y="283" width="95.0" height="10" rx="2" fill="#059669"/>
+  <text x="726.0" y="292" class="val" style="font-size:6.2px">share 63.5% | LOFO 100.0% | Rep 6.90%</text>
+  <line x1="480" y1="330" x2="882" y2="330" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="354" class="subtitle" style="font-size:8.6px">Layer 3 vs Layer 4 Whole-Manuscript Finding:</text>
+  <text x="482" y="378" class="val" style="font-size:7.1px;fill:#dc2626">• 90.9% of MS 408 content stems sit inside Top-100 + Lev&lt;=2 variants.</text>
+  <text x="482" y="396" class="axis" style="font-size:7.1px;fill:#1e293b">• MS 408 S3 (Lev&gt;2) = 9.1% share, 11.7% LOFO (&lt;20% chance), 0.28% repeat;</text>
+  <text x="482" y="414" class="val" style="font-size:7.1px;fill:#059669">  Latin S3 = 63.5% share (7.0x), 100.0% LOFO, 6.90% repeat (24.6x)!</text>
+  <text x="482" y="434" class="axis" style="font-size:6.9px;fill:#64748b">Caveat: stem-length matched Latin/Abjad control needed next (Exp770).</text>
+  <text x="28" y="498" class="note">v15.122.0 (Exp767-769): Non-a/e controls NULL; Zodiac Winter -y_bare (q=0.016); MS 408 Lev&gt;2 tail collapses (11.7% LOFO, 0.28% repeat).</text>
+</svg>

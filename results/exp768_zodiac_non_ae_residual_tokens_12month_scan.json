@@ -1,0 +1,55 @@
+{
+  "experiment": "Exp768_Zodiac_Non_AE_Residual_Tokens_12Month_Scan",
+  "n_non_ae_tokens": 107,
+  "n_all_lz_tokens": 344,
+  "non_ae_pct_total": 31.1,
+  "metrics": [
+    {
+      "metric": "non_ae_share_pct",
+      "r": -0.6854,
+      "p": 0.013886631339955479,
+      "q_fdr": 0.0417,
+      "survives_fdr_005": true
+    },
+    {
+      "metric": "mean_word_len",
+      "r": 0.393,
+      "p": 0.2063274012889209,
+      "q_fdr": 0.4127,
+      "survives_fdr_005": false
+    },
+    {
+      "metric": "ol_vs_or_pct",
+      "r": -0.1342,
+      "p": 0.6775359756353834,
+      "q_fdr": 0.6775,
+      "survives_fdr_005": false
+    },
+    {
+      "metric": "starts_o_pct",
+      "r": 0.243,
+      "p": 0.4467234558891011,
+      "q_fdr": 0.5361,
+      "survives_fdr_005": false
+    },
+    {
+      "metric": "ends_y_bare_pct",
+      "r": -0.7821,
+      "p": 0.0026495451793846947,
+      "q_fdr": 0.0159,
+      "survives_fdr_005": true
+    },
+    {
+      "metric": "ttr",
+      "r": 0.3408,
+      "p": 0.2783266024094512,
+      "q_fdr": 0.4175,
+      "survives_fdr_005": false
+    }
+  ],
+  "summary": {
+    "n_fdr_survivors_of_6": 2,
+    "min_p": 0.0026495451793846947,
+    "min_q": 0.0159
+  }
+}

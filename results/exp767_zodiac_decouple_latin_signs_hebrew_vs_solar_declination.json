@@ -1,0 +1,55 @@
+{
+  "experiment": "Exp767_Zodiac_Decouple_LatinSigns_Hebrew_vs_SolarDeclination",
+  "collinearity_with_solar_decl": {
+    "latin_signs_r": -0.6299,
+    "latin_signs_p": 0.028161514125077388,
+    "hebrew_months_r": 0.7201,
+    "hebrew_months_p": 0.00826345316309609
+  },
+  "partial_correlations": {
+    "decl_given_latin": {
+      "r": 0.7792,
+      "p": 0.004699527438442188
+    },
+    "latin_given_decl": {
+      "r": -0.8531,
+      "p": 0.000841087684389927
+    },
+    "decl_given_hebrew": {
+      "r": 0.6411,
+      "p": 0.03353433157653828
+    },
+    "hebrew_given_decl": {
+      "r": 0.4169,
+      "p": 0.20208722579711696
+    }
+  },
+  "non_ae_lexical_controls": {
+    "latin_len": {
+      "r": -0.2411,
+      "p": 0.450300879899572
+    },
+    "latin_lr": {
+      "r": -0.1012,
+      "p": 0.7543012860646834
+    },
+    "hebrew_len": {
+      "r": 0.0786,
+      "p": 0.8081800831673069
+    },
+    "hebrew_lr": {
+      "r": 0.265,
+      "p": 0.40509427007194576
+    }
+  },
+  "summary": {
+    "latin_decl_collin_r": -0.6299,
+    "hebrew_decl_collin_r": 0.7201,
+    "decl_given_hebrew_p": 0.03353433157653828,
+    "hebrew_given_decl_p": 0.20208722579711696,
+    "latin_len_p": 0.450300879899572,
+    "latin_lr_p": 0.7543012860646834,
+    "hebrew_len_p": 0.8081800831673069,
+    "hebrew_lr_p": 0.40509427007194576
+  }
+}

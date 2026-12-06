@@ -714,6 +714,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r764 = load("exp764_zodiac_va_vs_edy_independence_zero_edy_control.json")
     r765 = load("exp765_herbalA_full_content_vocab_rv_after_top100_lev2_filter.json")
     r766 = load("exp766_zodiac_12month_declination_vs_6lang_months_and_medieval_astrology.json")
+    r767 = load("exp767_zodiac_decouple_latin_signs_hebrew_vs_solar_declination.json")
+    r768 = load("exp768_zodiac_non_ae_residual_tokens_12month_scan.json")
+    r769 = load("exp769_whole_ms_nontop100_orthodist_topic_and_latin_control.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2070,6 +2073,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp765_herbalA_nontop100_levle2_rv_mw", "positive_claim", float(r765["summary"]["nontop100_levle2_p"])),
         ("exp765_herbalA_nontop100_orthodist_rv_null", "null_control", float(r765["summary"]["nontop100_orthodist_p"])),
         ("exp766_zodiac_posctrl_latin_italian_months", "positive_claim", float(r766["summary"]["posctrl_p"])),
+        ("exp767_zodiac_decl_given_hebrew_partial", "positive_claim", float(r767["summary"]["decl_given_hebrew_p"])),
+        ("exp767_zodiac_hebrew_given_decl_null", "null_control", float(r767["summary"]["hebrew_given_decl_p"])),
+        ("exp767_zodiac_latin_len_null", "null_control", float(r767["summary"]["latin_len_p"])),
+        ("exp768_zodiac_nonae_ybare_solar_decl_spearman", "positive_claim", float(next(m["p"] for m in r768["metrics"] if m["metric"] == "ends_y_bare_pct"))),
     ]
 
     def _assign_claim_family(tid: str) -> str:

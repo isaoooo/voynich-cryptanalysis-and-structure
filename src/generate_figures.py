@@ -21831,6 +21831,83 @@ def build_fig241_exp764_766(r764: dict, r765: dict, r766: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig242_exp767_769(r767: dict, r768: dict, r769: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 242: Decoupling Latin/Hebrew vs Solar Declination (Exp767), Zodiac Non-A/E Residual Scan (Exp768) & Whole-MS Ortho-Distant Lexicon Audit vs Latin (Exp769)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 242 — Latin/Hebrew Decoupling (Exp767), Zodiac Non-A/E Scan (Exp768) &amp; Whole-MS Lexicon Collapse vs Latin (Exp769)</text>')
+    lines.append('  <text x="28" y="53" class="note">Non-a/e controls 0/4 NULL; Zodiac Winter also boosts -y_bare (r=-0.782); MS 408 Lev&gt;2 tail is 9.1% (LOFO 11.7%, FolRep 0.28%) vs Latin 63.5% (100%, 6.90%).</text>')
+
+    # Panel A (Top-Left): Exp767 Decoupling Partial & Non-a/e Controls
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp767: Decoupling Latin/Hebrew vs Solar Declination</text>')
+    ax0 = 166.0
+    p67 = r767["partial_correlations"]
+    n67 = r767["non_ae_lexical_controls"]
+    a_rows = [
+        ("Decl | Hebrew", abs(p67["decl_given_hebrew"]["r"]), f"r={p67['decl_given_hebrew']['r']:+.3f} (p={p67['decl_given_hebrew']['p']:.3f}*)", "#059669"),
+        ("Hebrew | Decl", abs(p67["hebrew_given_decl"]["r"]), f"r={p67['hebrew_given_decl']['r']:+.3f} (p={p67['hebrew_given_decl']['p']:.3f} NULL)", "#dc2626"),
+        ("Decl | LatinSigns", abs(p67["decl_given_latin"]["r"]), f"r={p67['decl_given_latin']['r']:+.3f} (p={p67['decl_given_latin']['p']:.4f}*)", "#0284c7"),
+        ("Latin len / l-r", abs(n67["latin_len"]["r"]), f"len p={n67['latin_len']['p']:.2f} | l/r p={n67['latin_lr']['p']:.2f} (BOTH NULL)", "#94a3b8"),
+        ("Hebrew len / l-r", abs(n67["hebrew_lr"]["r"]), f"len p={n67['hebrew_len']['p']:.2f} | l/r p={n67['hebrew_lr']['p']:.2f} (BOTH NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 28
+        bw = min(max(rv * 100.0, 10.0), 100.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="258" class="axis" style="font-size:7.0px;fill:#059669">Hebrew collapses (p=0.20); 4/4 non-a/e lexical controls NULL (p=0.41..0.81).</text>')
+
+    # Panel B (Bottom-Left): Exp768 Zodiac Non-A/E Residual 12-Month Scan
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp768: Zodiac Non-A/E Residual Tokens (31.1% of @Lz)</text>')
+    bx0 = 166.0
+    m68 = sorted(r768["metrics"], key=lambda x: x["p"])[:4]
+    for idx, row in enumerate(m68):
+        yc = 324 + idx * 30
+        bw = min(max(abs(row["r"]) * 105.0, 10.0), 105.0)
+        col = "#059669" if row["survives_fdr_005"] else "#94a3b8"
+        tag = f"r={row['r']:+.3f} (q={row['q_fdr']:.4f}*)" if row["survives_fdr_005"] else f"r={row['r']:+.3f} (q={row['q_fdr']:.2f} null)"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.1px;fill:#1e293b">{escape(row["metric"])}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.6px">{escape(tag)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:7.0px;fill:#059669">Winter @Lz shifts into -y_bare (r=-0.782, q=0.016) as well as -ey/-edy.</text>')
+
+    # Panel C (Right): Exp769 Whole-MS 3-Stratum Lexicon Audit vs Medieval Latin
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp769 (Core): Whole-MS 3-Stratum Lexicon vs Medieval Latin</text>')
+    cx0 = 626.0
+    ms = r769["ms408_5sec"]["strata"]
+    lt = r769["latin_3genre"]["strata"]
+    c_rows = [
+        ("MS408 S1 R31..100", ms["S1_Ranks31_100"]["lofo_acc_pct"], f"share {ms['S1_Ranks31_100']['token_share_pct']:.1f}% | LOFO {ms['S1_Ranks31_100']['lofo_acc_pct']:.1f}% | Rep {ms['S1_Ranks31_100']['within_folio_repeat_type_pct']:.1f}%", "#0284c7"),
+        ("MS408 S2 Lev<=2", ms["S2_NonTop100_LevLE2"]["lofo_acc_pct"], f"share {ms['S2_NonTop100_LevLE2']['token_share_pct']:.1f}% | LOFO {ms['S2_NonTop100_LevLE2']['lofo_acc_pct']:.1f}% | Rep {ms['S2_NonTop100_LevLE2']['within_folio_repeat_type_pct']:.1f}%", "#7c3aed"),
+        ("MS408 S3 Lev>2", ms["S3_NonTop100_OrthoDist"]["lofo_acc_pct"], f"share {ms['S3_NonTop100_OrthoDist']['token_share_pct']:.1f}% | LOFO {ms['S3_NonTop100_OrthoDist']['lofo_acc_pct']:.1f}% | Rep {ms['S3_NonTop100_OrthoDist']['within_folio_repeat_type_pct']:.2f}%!", "#dc2626"),
+        ("Latin S1 R31..100", lt["S1_Ranks31_100"]["lofo_acc_pct"], f"share {lt['S1_Ranks31_100']['token_share_pct']:.1f}% | LOFO {lt['S1_Ranks31_100']['lofo_acc_pct']:.1f}% | Rep {lt['S1_Ranks31_100']['within_folio_repeat_type_pct']:.1f}%", "#059669"),
+        ("Latin S2 Lev<=2", lt["S2_NonTop100_LevLE2"]["lofo_acc_pct"], f"share {lt['S2_NonTop100_LevLE2']['token_share_pct']:.1f}% | LOFO {lt['S2_NonTop100_LevLE2']['lofo_acc_pct']:.1f}% | Rep {lt['S2_NonTop100_LevLE2']['within_folio_repeat_type_pct']:.1f}%", "#059669"),
+        ("Latin S3 Lev>2", lt["S3_NonTop100_OrthoDist"]["lofo_acc_pct"], f"share {lt['S3_NonTop100_OrthoDist']['token_share_pct']:.1f}% | LOFO {lt['S3_NonTop100_OrthoDist']['lofo_acc_pct']:.1f}% | Rep {lt['S3_NonTop100_OrthoDist']['within_folio_repeat_type_pct']:.2f}%", "#059669"),
+    ]
+    for idx, (lbl, acc, txt, col) in enumerate(c_rows):
+        yc = 118 + idx * 34
+        bw = min(max((acc / 100.0) * 95.0, 8.0), 95.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="330" x2="882" y2="330" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="354" class="subtitle" style="font-size:8.6px">Layer 3 vs Layer 4 Whole-Manuscript Finding:</text>')
+    lines.append('  <text x="482" y="378" class="val" style="font-size:7.1px;fill:#dc2626">• 90.9% of MS 408 content stems sit inside Top-100 + Lev&lt;=2 variants.</text>')
+    lines.append('  <text x="482" y="396" class="axis" style="font-size:7.1px;fill:#1e293b">• MS 408 S3 (Lev&gt;2) = 9.1% share, 11.7% LOFO (&lt;20% chance), 0.28% repeat;</text>')
+    lines.append('  <text x="482" y="414" class="val" style="font-size:7.1px;fill:#059669">  Latin S3 = 63.5% share (7.0x), 100.0% LOFO, 6.90% repeat (24.6x)!</text>')
+    lines.append('  <text x="482" y="434" class="axis" style="font-size:6.9px;fill:#64748b">Caveat: stem-length matched Latin/Abjad control needed next (Exp770).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.122.0 (Exp767-769): Non-a/e controls NULL; Zodiac Winter -y_bare (q=0.016); MS 408 Lev&gt;2 tail collapses (11.7% LOFO, 0.28% repeat).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -22586,6 +22663,9 @@ def generate_figures() -> list[Path]:
     r764 = json.loads((RESULTS_DIR / "exp764_zodiac_va_vs_edy_independence_zero_edy_control.json").read_text(encoding="utf-8"))
     r765 = json.loads((RESULTS_DIR / "exp765_herbalA_full_content_vocab_rv_after_top100_lev2_filter.json").read_text(encoding="utf-8"))
     r766 = json.loads((RESULTS_DIR / "exp766_zodiac_12month_declination_vs_6lang_months_and_medieval_astrology.json").read_text(encoding="utf-8"))
+    r767 = json.loads((RESULTS_DIR / "exp767_zodiac_decouple_latin_signs_hebrew_vs_solar_declination.json").read_text(encoding="utf-8"))
+    r768 = json.loads((RESULTS_DIR / "exp768_zodiac_non_ae_residual_tokens_12month_scan.json").read_text(encoding="utf-8"))
+    r769 = json.loads((RESULTS_DIR / "exp769_whole_ms_nontop100_orthodist_topic_and_latin_control.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22829,6 +22909,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig239_exp758_760_760exp_milestone_zodiac_flip_herbal_excl_and_va_dial.svg", build_fig239_exp758_760(r758, r759, r760)),
         (FIGURES_DIR / "fig240_exp761_763_240fig_milestone_herbal_ortho_zodiac_rings_and_6x4_census.svg", build_fig240_exp761_763(r761, r762, r763)),
         (FIGURES_DIR / "fig241_exp764_766_zero_edy_herbal_closure_and_6lang_zodiac.svg", build_fig241_exp764_766(r764, r765, r766)),
+        (FIGURES_DIR / "fig242_exp767_769_decouple_nonae_and_whole_ms_lexicon_collapse.svg", build_fig242_exp767_769(r767, r768, r769)),
     ]
     written = []
     for path, content in outputs:
