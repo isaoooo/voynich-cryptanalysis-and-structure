@@ -452,6 +452,9 @@ def sync_paper_numbers() -> Path:
     r572 = load("exp572_edy_ey_paragraph_register_drivers_decomposition.json")
     r573 = load("exp573_same_stem_minimal_pairs_y_vs_ol_or_line_position_control.json")
     r574 = load("exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor.json")
+    r575 = load("exp575_page_top_to_bottom_edy_to_ey_drift_section_scribe_and_recto_verso.json")
+    r576 = load("exp576_complete_6suffix_same_stem_minimal_pair_grammar_table.json")
+    r577 = load("exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1071,6 +1074,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveSevenTwoOosRTwo}}{{{r572['blind_odd_to_even_oos_r2']['folio_plus_line0_plus_vpos']:.4f}}}",
         f"\\newcommand{{\\ExpFiveSevenThreeCbDiff}}{{{r573['part1_same_stem_minimal_pairs_y_vs_olor']['currier_b_all']['mean_diff_y_minus_other']:+.4f}}}",
         f"\\newcommand{{\\ExpFiveSevenFourRingOr}}{{{r574['part3_zodiac_circular_rings']['ring_edy_pre_vs_post_or']:.2f}}}",
+        f"\\newcommand{{\\ExpFiveSevenFiveQTwoR}}{{{r575['by_section']['Q20']['r']:+.4f}}}",
+        f"\\newcommand{{\\ExpFiveSevenSixPosOeR}}{{{r576['blind_odd_even_replication']['pos_spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpFiveSevenSevenZodR}}{{{r577['monotonic_12month_progression']['label_edy_spearman_r']:+.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

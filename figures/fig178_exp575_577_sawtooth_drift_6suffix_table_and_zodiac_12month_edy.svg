@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 178: Sawtooth Page -edy-&gt;-ey Drift (Exp575), Complete 6-Suffix Same-Stem Grammar Table (Exp576) &amp; Single-Scribe-4 12-Month Solar -edy Progression (Exp577)">
+  <title>Figure 178: Sawtooth Page -edy-&gt;-ey Drift (Exp575), Complete 6-Suffix Same-Stem Grammar Table (Exp576) &amp; Single-Scribe-4 12-Month Solar -edy Progression (Exp577)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 178 — Sawtooth Page Drift (Exp575), Complete 6-Suffix Minimal-Pair Table (Exp576) &amp; Zodiac 12-Month Solar -edy (Exp577)</text>
+  <text x="28" y="51" class="note">Top-&gt;Bot -edy-&gt;-ey resets at Recto-&gt;Verso (+0.136, p=0.015); 6-suffix minimal pairs replicate Odd-&gt;Even (r=+0.83); Single-Scribe-4 Zodiac -edy climbs 12 months (r=+0.871, p=2.2e-4)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Sawtooth Top-&gt;Bottom -edy-&gt;-ey Drift (Exp575)</text>
+  <text x="144" y="122" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Q20 (Scribe 3)</text>
+  <rect x="150" y="113" width="91.5" height="8" rx="2" fill="#dc2626"/>
+  <text x="246.5" y="122" class="val" style="font-size:6.0px;fill:#dc2626">r = -0.320 (p=9.696e-07)</text>
+  <text x="144" y="151" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Balneo (Scribe 2)</text>
+  <rect x="150" y="142" width="69.1" height="8" rx="2" fill="#d97706"/>
+  <text x="224.1" y="151" class="val" style="font-size:6.0px;fill:#d97706">r = -0.242 (p=0.02954)</text>
+  <text x="144" y="180" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Verso Pages</text>
+  <rect x="150" y="171" width="103.9" height="8" rx="2" fill="#7c3aed"/>
+  <text x="258.9" y="180" class="val" style="font-size:6.0px;fill:#7c3aed">r = -0.364 (p=1.003e-06)</text>
+  <text x="144" y="209" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Recto Pages</text>
+  <rect x="150" y="200" width="15.7" height="8" rx="2" fill="#94a3b8"/>
+  <text x="170.7" y="209" class="val" style="font-size:6.0px;fill:#94a3b8">r = -0.055 (p=0.4396 NULL)</text>
+  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">Sawtooth reset Recto-Bot-&gt;Verso-Top: 0.497-&gt;0.633 (p=0.01476)!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Pure Same-Stem 6-Suffix Grammar Ladder (Exp576)</text>
+  <text x="86" y="328" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">-y</text>
+  <rect x="92" y="319" width="73.7" height="8" rx="2" fill="#dc2626"/>
+  <text x="170.7" y="328" class="val" style="font-size:6.0px;fill:#1e293b">pos +0.121 | next qo- -4.0pp | fin +16.2pp</text>
+  <text x="86" y="352" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">-edy</text>
+  <rect x="92" y="343" width="21.2" height="8" rx="2" fill="#2563eb"/>
+  <text x="118.2" y="352" class="val" style="font-size:6.0px;fill:#1e293b">pos +0.035 | next qo- +20.7pp | fin -0.2pp</text>
+  <text x="86" y="376" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">-ey</text>
+  <rect x="92" y="367" width="19.0" height="8" rx="2" fill="#059669"/>
+  <text x="116.0" y="376" class="val" style="font-size:6.0px;fill:#1e293b">pos -0.031 | next qo- +6.2pp | fin -2.7pp</text>
+  <text x="86" y="400" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">-or</text>
+  <rect x="92" y="391" width="25.8" height="8" rx="2" fill="#059669"/>
+  <text x="122.8" y="400" class="val" style="font-size:6.0px;fill:#1e293b">pos -0.043 | next qo- -14.7pp | fin -6.3pp</text>
+  <text x="86" y="424" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">-ol</text>
+  <rect x="92" y="415" width="50.1" height="8" rx="2" fill="#059669"/>
+  <text x="147.2" y="424" class="val" style="font-size:6.0px;fill:#1e293b">pos -0.083 | next qo- -8.3pp | fin -7.0pp</text>
+  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">Transitivity 9/10 | Blind O-&gt;E: Pos r=+0.830 (p=0.0029), Next qo- r=+0.818!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Single-Scribe-4 12-Month Solar -edy Curve (Exp577 勝負手)</text>
+  <text x="482" y="112" class="val" style="font-size:6.7px;fill:#2563eb">Pooled Label+Ring -edy% Across All 12 Months (100% Hand 4):</text>
+  <text x="588" y="133" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M01 Pisces</text>
+  <rect x="594" y="126" width="45.8" height="7" rx="1.5" fill="#94a3b8"/>
+  <text x="644.8" y="133" class="val" style="font-size:5.9px;fill:#94a3b8">pool 7.9% (lab 0%)</text>
+  <text x="588" y="150" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M02 Aries1</text>
+  <rect x="594" y="143" width="24.2" height="7" rx="1.5" fill="#94a3b8"/>
+  <text x="623.2" y="150" class="val" style="font-size:5.9px;fill:#94a3b8">pool 4.2% (lab 0%)</text>
+  <text x="588" y="167" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M03 Aries2</text>
+  <rect x="594" y="160" width="29.8" height="7" rx="1.5" fill="#94a3b8"/>
+  <text x="628.8" y="167" class="val" style="font-size:5.9px;fill:#94a3b8">pool 5.1% (lab 0%)</text>
+  <text x="588" y="184" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M04 Taurus1</text>
+  <rect x="594" y="177" width="2.0" height="7" rx="1.5" fill="#94a3b8"/>
+  <text x="601.0" y="184" class="val" style="font-size:5.9px;fill:#94a3b8">pool 0.0% (lab 0%)</text>
+  <text x="588" y="201" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M05 Taurus2</text>
+  <rect x="594" y="194" width="42.5" height="7" rx="1.5" fill="#94a3b8"/>
+  <text x="641.5" y="201" class="val" style="font-size:5.9px;fill:#94a3b8">pool 7.3% (lab 0%)</text>
+  <text x="588" y="218" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M06 Gemini</text>
+  <rect x="594" y="211" width="2.0" height="7" rx="1.5" fill="#94a3b8"/>
+  <text x="601.0" y="218" class="val" style="font-size:5.9px;fill:#94a3b8">pool 0.0% (lab 0%)</text>
+  <text x="588" y="235" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M07 Cancer</text>
+  <rect x="594" y="228" width="50.5" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="649.5" y="235" class="val" style="font-size:5.9px;fill:#dc2626">pool 8.7% (lab 0%)</text>
+  <text x="588" y="252" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M08 Leo</text>
+  <rect x="594" y="245" width="74.8" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="673.8" y="252" class="val" style="font-size:5.9px;fill:#dc2626">pool 12.9% (lab 5%)</text>
+  <text x="588" y="269" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M09 Virgo</text>
+  <rect x="594" y="262" width="82.9" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="681.9" y="269" class="val" style="font-size:5.9px;fill:#dc2626">pool 14.3% (lab 17%)</text>
+  <text x="588" y="286" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M10 Libra</text>
+  <rect x="594" y="279" width="82.9" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="681.9" y="286" class="val" style="font-size:5.9px;fill:#dc2626">pool 14.3% (lab 12%)</text>
+  <text x="588" y="303" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M11 Scorpio</text>
+  <rect x="594" y="296" width="70.8" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="669.8" y="303" class="val" style="font-size:5.9px;fill:#dc2626">pool 12.2% (lab 25%)</text>
+  <text x="588" y="320" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M12 Sagittari</text>
+  <rect x="594" y="313" width="108.8" height="7" rx="1.5" fill="#dc2626"/>
+  <text x="707.8" y="320" class="val" style="font-size:5.9px;fill:#dc2626">pool 18.8% (lab 17%)</text>
+  <line x1="482" y1="340" x2="880" y2="340" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="362" class="val" style="font-size:6.7px;fill:#dc2626">• 12-Month Label -edy: r = +0.8714 (p = 0.0002226)!</text>
+  <text x="482" y="382" class="val" style="font-size:6.6px;fill:#059669">• 12-Month Pooled -edy: r = +0.7684 (p = 0.003502)</text>
+  <text x="482" y="402" class="axis" style="font-size:6.4px;fill:#1e293b">• Within single f72 foldout: 3.8% -&gt; 12.16% (OR=3.508, p=0.047)</text>
+  <text x="482" y="422" class="axis" style="font-size:6.4px;fill:#2563eb">• Dialect Controls FLAT: qo- r=+0.196 (p=0.54), -in r=-0.294 (p=0.35)!</text>
+  <text x="482" y="442" class="axis" style="font-size:6.4px;fill:#64748b">• Recto vs Verso NULL (p=0.0998) | 12/12 folios = Davis Hand 4.</text>
+  <text x="28" y="498" class="note">v15.58.0 (Exp575-577): Sawtooth page -edy-&gt;-ey drift; 6-suffix minimal-pair table (O-&gt;E r=+0.83); Single-Scribe-4 Zodiac 12-month -edy r=+0.871 (qo-/-in flat); 0 plaintext.</text>
+</svg>

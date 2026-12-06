@@ -186,6 +186,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (571, 573, "derived_from", "14/14 unanimous same-stem X+y > X+ol/or (bare stem null p=0.705) proves pure suffix operator"),
     (571, 574, "derived_from", "Zodiac Post-Solstice -edy confirmed in 5/6 vs 0/6 folios AND circular rings (OR=2.80, p=0.0066)"),
     (336, 574, "synthesizes", "Contrasts Zodiac ring -edy surge (p=0.0066) vs Exp336 ring V:a/V:e null (p=0.282)"),
+    (572, 575, "derived_from", "Sawtooth Top->Bot -edy->-ey drift in Q20 (-0.320) & Balneo (-0.242), Verso-concentrated & resets Recto->Verso"),
+    (573, 576, "synthesizes", "Complete 6-suffix same-stem minimal-pair grammar table (9/10 transitive, Odd->Even Pos r=+0.830, qo r=+0.818)"),
+    (563, 576, "synthesizes", "Integrates -edy/-ey minimal pairs into unified 6-suffix table"),
+    (574, 577, "derived_from", "Single-Scribe-4 Zodiac 12-month -edy progression (Labels r=+0.871, p=2.2e-4; f72 foldout p=0.047; qo-/-in flat)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

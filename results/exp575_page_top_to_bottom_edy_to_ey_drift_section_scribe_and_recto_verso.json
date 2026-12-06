@@ -1,0 +1,67 @@
+{
+  "experiment": "Exp575: Dissecting Within-Folio Top-to-Bottom -edy -> -ey Drift by Section, Recto/Verso & Sawtooth Reset",
+  "overall_all": {
+    "n": 412,
+    "r": -0.1755,
+    "p": 0.0003441
+  },
+  "by_section": {
+    "Q20": {
+      "n": 224,
+      "r": -0.3204,
+      "p": 9.696e-07
+    },
+    "Balneo": {
+      "n": 81,
+      "r": -0.242,
+      "p": 0.02954
+    },
+    "HerbalB": {
+      "n": 42,
+      "r": 0.1092,
+      "p": 0.4911
+    },
+    "Other": {
+      "n": 65,
+      "r": 0.1959,
+      "p": 0.1177
+    }
+  },
+  "by_odd_even": {
+    "Odd": {
+      "n": 210,
+      "r": -0.1395,
+      "p": 0.04344
+    },
+    "Even": {
+      "n": 202,
+      "r": -0.2142,
+      "p": 0.002205
+    }
+  },
+  "by_recto_verso": {
+    "Recto": {
+      "n": 200,
+      "r": -0.0549,
+      "p": 0.4396
+    },
+    "Verso": {
+      "n": 171,
+      "r": -0.3638,
+      "p": 1.003e-06
+    }
+  },
+  "sawtooth_recto_bottom_to_verso_top": {
+    "n_leaves": 31,
+    "mean_recto_bot": 0.497,
+    "mean_verso_top": 0.6328,
+    "mean_jump_vtop_minus_rbot": 0.1359,
+    "n_upward_reset": 19,
+    "wilcoxon_p": 0.01476
+  },
+  "within_paragraph_line_level_drift": {
+    "n_lines": 1021,
+    "r": -0.0933,
+    "p": 0.002833
+  }
+}

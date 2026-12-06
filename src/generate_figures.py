@@ -16659,6 +16659,79 @@ def build_fig177_exp572_574(r572: dict, r573: dict, r574: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig178_exp575_577(r575: dict, r576: dict, r577: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 178: Sawtooth Page -edy->-ey Drift (Exp575), Complete 6-Suffix Same-Stem Grammar Table (Exp576) & Single-Scribe-4 12-Month Solar -edy Progression (Exp577)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 178 — Sawtooth Page Drift (Exp575), Complete 6-Suffix Minimal-Pair Table (Exp576) &amp; Zodiac 12-Month Solar -edy (Exp577)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Top-&gt;Bot -edy-&gt;-ey resets at Recto-&gt;Verso (+0.136, p=0.015); 6-suffix minimal pairs replicate Odd-&gt;Even (r=+0.83); Single-Scribe-4 Zodiac -edy climbs 12 months (r=+0.871, p=2.2e-4)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp575 Top->Bottom -edy->-ey Drift by Section & Recto/Verso
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Sawtooth Top-&gt;Bottom -edy-&gt;-ey Drift (Exp575)</text>')
+    a_rows = [
+        ("Q20 (Scribe 3)", abs(r575["by_section"]["Q20"]["r"]), f'r = {r575["by_section"]["Q20"]["r"]:+.3f} (p={r575["by_section"]["Q20"]["p"]})', "#dc2626"),
+        ("Balneo (Scribe 2)", abs(r575["by_section"]["Balneo"]["r"]), f'r = {r575["by_section"]["Balneo"]["r"]:+.3f} (p={r575["by_section"]["Balneo"]["p"]})', "#d97706"),
+        ("Verso Pages", abs(r575["by_recto_verso"]["Verso"]["r"]), f'r = {r575["by_recto_verso"]["Verso"]["r"]:+.3f} (p={r575["by_recto_verso"]["Verso"]["p"]})', "#7c3aed"),
+        ("Recto Pages", abs(r575["by_recto_verso"]["Recto"]["r"]), f'r = {r575["by_recto_verso"]["Recto"]["r"]:+.3f} (p={r575["by_recto_verso"]["Recto"]["p"]} NULL)', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 29
+        bw = min(max((rv / 0.42) * 120.0, 6.0), 120.0)
+        lines.append(f'  <text x="144" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="150" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{150 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:{col}">{txt}</text>')
+    st = r575["sawtooth_recto_bottom_to_verso_top"]
+    lines.append(f'  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">Sawtooth reset Recto-Bot-&gt;Verso-Top: {st["mean_recto_bot"]:.3f}-&gt;{st["mean_verso_top"]:.3f} (p={st["wilcoxon_p"]})!</text>')
+
+    # Panel B (Bottom-Left): Exp576 Complete 6-Suffix Same-Stem Minimal-Pair Ladder
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Pure Same-Stem 6-Suffix Grammar Ladder (Exp576)</text>')
+    ladder = [d for d in r576["consensus_6suffix_ladder_latest_to_earliest"] if d["suffix"] != "in"]
+    for idx, d in enumerate(ladder):
+        yc = 324 + idx * 24
+        ps = d["mean_pos_shift"]
+        bw = min(max((abs(ps) / 0.14) * 85.0, 6.0), 85.0)
+        col = "#dc2626" if ps > 0.05 else ("#2563eb" if ps > 0 else "#059669")
+        lines.append(f'  <text x="86" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">-{d["suffix"]}</text>')
+        lines.append(f'  <rect x="92" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{92 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:#1e293b">pos {ps:+.3f} | next qo- {d["mean_next_qo_shift_pp"]:+.1f}pp | fin {d["mean_final_shift_pp"]:+.1f}pp</text>')
+    oe = r576["blind_odd_even_replication"]
+    lines.append(f'  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">Transitivity {r576["transitivity_agreement"]} | Blind O-&gt;E: Pos r={oe["pos_spearman_r"]:+.3f} (p=0.0029), Next qo- r={oe["next_qo_spearman_r"]:+.3f}!</text>')
+
+    # Panel C (Right): Exp577 Single-Scribe-4 12-Month Solar -edy Progression vs Flat Dialect Controls
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Single-Scribe-4 12-Month Solar -edy Curve (Exp577 勝負手)</text>')
+    lines.append('  <text x="482" y="112" class="val" style="font-size:6.7px;fill:#2563eb">Pooled Label+Ring -edy% Across All 12 Months (100% Hand 4):</text>')
+    for idx, row in enumerate(r577["twelve_month_table"]):
+        yc = 130 + idx * 17
+        bw = min(max((row["pool_edy_pct"] / 25.0) * 145.0, 2.0), 145.0)
+        col = "#94a3b8" if row["phase"] == "Pre" else "#dc2626"
+        lines.append(f'  <text x="588" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">M{row["month"]:02d} {row["sign"][:9]}</text>')
+        lines.append(f'  <rect x="594" y="{yc - 4}" width="{bw:.1f}" height="7" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{594 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:5.9px;fill:{col}">pool {row["pool_edy_pct"]:.1f}% (lab {row["lab_edy_pct"]:.0f}%)</text>')
+    mp = r577["monotonic_12month_progression"]
+    dc = r577["dialect_independence_controls_12month"]
+    pc = r577["physical_confound_controls"]
+    lines.append('  <line x1="482" y1="340" x2="880" y2="340" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="362" class="val" style="font-size:6.7px;fill:#dc2626">• 12-Month Label -edy: r = {mp["label_edy_spearman_r"]:+.4f} (p = {mp["label_edy_p"]})!</text>')
+    lines.append(f'  <text x="482" y="382" class="val" style="font-size:6.6px;fill:#059669">• 12-Month Pooled -edy: r = {mp["pooled_edy_spearman_r"]:+.4f} (p = {mp["pooled_edy_p"]})</text>')
+    lines.append(f'  <text x="482" y="402" class="axis" style="font-size:6.4px;fill:#1e293b">• Within single f72 foldout: {pc["within_f72_foldout_pre_vs_post_edy_pct"][0]}% -&gt; {pc["within_f72_foldout_pre_vs_post_edy_pct"][1]}% (OR={pc["within_f72_foldout_or"]}, p=0.047)</text>')
+    lines.append(f'  <text x="482" y="422" class="axis" style="font-size:6.4px;fill:#2563eb">• Dialect Controls FLAT: qo- r={dc["pooled_qo_spearman_r"]:+.3f} (p=0.54), -in r={dc["pooled_in_spearman_r"]:+.3f} (p=0.35)!</text>')
+    lines.append(f'  <text x="482" y="442" class="axis" style="font-size:6.4px;fill:#64748b">• Recto vs Verso NULL (p={pc["recto_vs_verso_p"]}) | 12/12 folios = Davis Hand 4.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.58.0 (Exp575-577): Sawtooth page -edy-&gt;-ey drift; 6-suffix minimal-pair table (O-&gt;E r=+0.83); Single-Scribe-4 Zodiac 12-month -edy r=+0.871 (qo-/-in flat); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17222,6 +17295,9 @@ def generate_figures() -> list[Path]:
     r572 = json.loads((RESULTS_DIR / "exp572_edy_ey_paragraph_register_drivers_decomposition.json").read_text(encoding="utf-8"))
     r573 = json.loads((RESULTS_DIR / "exp573_same_stem_minimal_pairs_y_vs_ol_or_line_position_control.json").read_text(encoding="utf-8"))
     r574 = json.loads((RESULTS_DIR / "exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor.json").read_text(encoding="utf-8"))
+    r575 = json.loads((RESULTS_DIR / "exp575_page_top_to_bottom_edy_to_ey_drift_section_scribe_and_recto_verso.json").read_text(encoding="utf-8"))
+    r576 = json.loads((RESULTS_DIR / "exp576_complete_6suffix_same_stem_minimal_pair_grammar_table.json").read_text(encoding="utf-8"))
+    r577 = json.loads((RESULTS_DIR / "exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17401,6 +17477,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig175_exp566_568_disjoint_edy_in_self_chains_and_label_anchor.svg", build_fig175_exp566_568(r566, r567, r568)),
         (FIGURES_DIR / "fig176_exp569_571_570exp_milestone_chains_balneo_switch_and_label_anchors.svg", build_fig176_exp569_571(r569, r570, r571)),
         (FIGURES_DIR / "fig177_exp572_574_register_drivers_same_stem_y_olor_and_zodiac_rings.svg", build_fig177_exp572_574(r572, r573, r574)),
+        (FIGURES_DIR / "fig178_exp575_577_sawtooth_drift_6suffix_table_and_zodiac_12month_edy.svg", build_fig178_exp575_577(r575, r576, r577)),
     ]
     written = []
     for path, content in outputs:

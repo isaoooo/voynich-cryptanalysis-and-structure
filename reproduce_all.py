@@ -590,6 +590,9 @@ from exp571_physical_label_suffixes_zodiac_solstice_and_pharma_prose_transfer im
 from exp572_edy_ey_paragraph_register_drivers_decomposition import run_exp572
 from exp573_same_stem_minimal_pairs_y_vs_ol_or_line_position_control import run_exp573
 from exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor import run_exp574
+from exp575_page_top_to_bottom_edy_to_ey_drift_section_scribe_and_recto_verso import run_exp575
+from exp576_complete_6suffix_same_stem_minimal_pair_grammar_table import run_exp576
+from exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit import run_exp577
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -599,7 +602,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.57.0 — 574 Experiments, 177 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.58.0 — 577 Experiments, 178 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1191,6 +1194,9 @@ def main():
     r572 = run_exp572()
     r573 = run_exp573()
     r574 = run_exp574()
+    r575 = run_exp575()
+    r576 = run_exp576()
+    r577 = run_exp577()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1970,6 +1976,9 @@ def main():
             "exp572_oos_r2_folio_l0_vpos": r572["blind_odd_to_even_oos_r2"]["folio_plus_line0_plus_vpos"],
             "exp573_same_stem_cb_y_vs_olor_diff": r573["part1_same_stem_minimal_pairs_y_vs_olor"]["currier_b_all"]["mean_diff_y_minus_other"],
             "exp574_zodiac_ring_post_edy_or": r574["part3_zodiac_circular_rings"]["ring_edy_pre_vs_post_or"],
+            "exp575_q20_top_to_bottom_r": r575["by_section"]["Q20"]["r"],
+            "exp576_6suffix_pos_odd_even_r": r576["blind_odd_even_replication"]["pos_spearman_r"],
+            "exp577_zodiac_12month_label_edy_r": r577["monotonic_12month_progression"]["label_edy_spearman_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

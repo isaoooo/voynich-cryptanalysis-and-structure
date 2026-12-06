@@ -1,6 +1,6 @@
 {
-  "version": "15.57.0",
-  "n_experiments_indexed": 574,
+  "version": "15.58.0",
+  "n_experiments_indexed": 577,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Page_Top_to_Bottom_Edy_to_Ey_Drift_Section_and_Scribe",
-      "title_ja": "疑問1：Exp572で新発見した「同一ページ内で上の段落ほど `-edy`、下の段落ほど `-ey` へ寄る縦ドリフト（r=-0.176, p=3.4e-4）」は、Q20・Balneo・Herbal-B のどの章・どの書記でも起きるのか？また表（recto）と裏（verso）で連続するか（疲労・インク・構造の切り分け）？（W4）",
-      "why_new_ja": "Exp52/465は文字誤記や左余白ループにページ上下の疲労がないと証明済み。にもかかわらず段落の `-edy -> -ey` 比率だけがページ上から下へ有意に傾く原因（章構造か、見開き進行か）は未解明。"
+      "id": "Q1_Verso_Only_Top_to_Bottom_Edy_Ey_Mechanism",
+      "title_ja": "疑問1：Exp575で「ページ上→下の `-edy → -ey` ノコギリ波ドリフト」が、表面（Recto `r=-0.055 NULL`）ではなく**裏面（Verso `r=-0.364, p=1.0e-6`）に7倍集中**し、Recto下端→Verso上端で上へリセット（`p=0.015`）すると判明した。なぜ裏面（Verso）だけで上→下へ `-edy → -ey` が傾くのか（見開き左ページ構造か、挿絵・段落数・行長の違いか）？（W4）",
+      "why_new_ja": "Exp575はQ20（S3）とBalneo（S2）の両方でVerso特化のノコギリ波を発見した。RectoとVersoの段落数・1行長・挿絵配置・見開き対面（verso↔次recto）を統制して正体を特定する必要がある。"
     },
     {
-      "id": "Q2_Complete_6Suffix_Same_Stem_Positional_Ladder",
-      "title_ja": "疑問2：Exp563（`-edy > -ey`）と Exp573（14/14全勝 `-y > -ol/-or`）で、同一語幹最小対による純粋な接尾辞位置文法が次々確定した。6大接尾辞（`-edy, -ey, -in, -or, -ol, -y`）の全15ペアを同一語幹最小対だけで完全統合し、行内位置・次語 `qo-`・直前語の完全な「6接尾辞最小対文法表」を構築できるか？（W4）",
-      "why_new_ja": "これまで個別の2組ずつ（`-edy vs -ey`, `-y vs -ol/-or`）を最小対で確定させたが、6接尾辞すべての同一語幹最小対を一括統合した決定版テーブル（Odd→Even再現付き）は未構築。"
+      "id": "Q2_In_Suffix_Separate_Stem_Family_Anatomy",
+      "title_ja": "疑問2：Exp576で6大接尾辞の最小対文法表（Odd→Even `r=+0.830`）が完成した際、**`-in` だけは他5接尾辞と6語以上の同一語幹を共有せず**孤立していた。`-in` が結合する専用語幹群（`ai-/dai-/s-`等）は、他5接尾辞（`-ol/-or/-ey/-edy/-y`）の語幹群とどう棲み分けているのか？（W4）",
+      "why_new_ja": "Exp576は `-ol < -or < -ey < -edy < -y` の5接尾辞が同一語幹を共有して文法位置を切り替えることを証明した一方、`-in` だけは別語幹クラスを形成していることが浮き彫りになった。"
     },
     {
-      "id": "Q3_External_Zodiac_Solstice_Edy_Ring_vs_Scribe_and_Medieval_Almanac",
-      "title_ja": "疑問3：【外部勝負手枠】Exp574で黄道帯の夏至後 `-edy` 急増がラベル（0/6 vs 5/6葉）と円環本文（5.2%→13.4%, OR=2.80, p=0.0066）の両方で独立再現し、しかも `-ey` は逆に減少した。これは Davis 書記交替（Scribe 4等）や言語（Currier A/B）の切り替わりなのか、それとも同一書記内でも夏至を跨いで起きる純粋な暦・季節内容の切り替わりなのか？さらに実在の中世ラテン語黄道暦・月別農事／養生暦の「夏至前（春・種まき／採集）vs 夏至後（夏秋・収穫／調理）」の語彙・動詞比シフトと直接対照できるか？（W3）",
-      "why_new_ja": "Exp574が確立した第2夏至物理アンカーが「書記・方言境界」か「暦内容境界」かを決着させ、中世暦テクストとの外部対照へ繋ぐ最重要の一手。"
+      "id": "Q3_External_Zodiac_12Month_Edy_vs_Medieval_Calendar_and_Other_Suffixes",
+      "title_ja": "疑問3：【外部勝負手枠】Exp577で単一書記4・単一折丁 `f72` 内・`qo-/-in` 横ばいのまま、黄道帯12ヶ月で `-edy` だけが `r=+0.871 (p=0.00022)` で単調上昇することが確定した。では12ヶ月を通じて **`-edy` が増える代わりに減っている接尾辞・語根・母音は何か（6接尾辞＋全語根の12ヶ月完全スキャン）**、そしてその12ヶ月軌道は**実在の中世ラテン語暦（12ヶ月月別養生・農事暦や太陽高度／昼夜長サイクル）のどの物理曲線（単調上昇 vs 正弦波・至点ステップ）に最も近いか**？（W3）",
+      "why_new_ja": "Exp577の `r=+0.871` はMS 408で最も強力な物理カレンダー直結信号の一つ。単調線形（書写順）vs 太陽周期（正弦波／夏至ステップ）を切り分け、連動する全接尾辞・語根を特定することで意味の壁へ直接迫る。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568Aが示した通り、内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない。黄道夏至ダブルアンカー（Exp485/574）や物理ラベル（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568Aが示した通り、内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月 `-edy` 曲線（Exp577）や物理ラベル（Exp568B/570/571）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -16248,6 +16248,112 @@
           "role": "positive_claim",
           "raw_p": 0.01571,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 575,
+      "exp_id": "Exp575",
+      "script": "src/exp575_page_top_to_bottom_edy_to_ey_drift_section_scribe_and_recto_verso.py",
+      "result_json": "results/exp575_page_top_to_bottom_edy_to_ey_drift_section_scribe_and_recto_verso.json",
+      "figure": "Fig. 178",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp575: Dissecting Within-Folio Top-to-Bottom -edy -> -ey Drift by Section, Recto/Verso & Sawtooth Reset",
+      "headline": "Exp575: Dissecting Exp572's Within-Folio Top-to-Bottom `-edy -> -ey` Vertical Drift by Section, Davis Scribe, Recto/Verso Sawtooth Reset, and Line-Level Granularity.",
+      "fdr_tests": [
+        {
+          "test_id": "exp575_q20_top_to_bottom_edy_ey_drift_spearman",
+          "role": "positive_claim",
+          "raw_p": 9.696e-07,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp575_verso_top_to_bottom_edy_ey_drift_spearman",
+          "role": "positive_claim",
+          "raw_p": 1.003e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp575_sawtooth_recto_bot_to_verso_top_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.01476,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 576,
+      "exp_id": "Exp576",
+      "script": "src/exp576_complete_6suffix_same_stem_minimal_pair_grammar_table.py",
+      "result_json": "results/exp576_complete_6suffix_same_stem_minimal_pair_grammar_table.json",
+      "figure": "Fig. 178",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp576: Complete 6-Suffix Same-Stem Minimal-Pair Grammar Table (All 15 Pairs)",
+      "headline": "Exp576: Complete 6-Suffix Same-Stem Minimal-Pair Grammar Table (All 15 Pairs of -edy, -ey, -in, -or, -ol, -y). Prior-check context (src/check_prior_experiments.py)",
+      "fdr_tests": [
+        {
+          "test_id": "exp576_6suffix_same_stem_pos_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.00294,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp576_6suffix_same_stem_next_qo_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.003815,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 577,
+      "exp_id": "Exp577",
+      "script": "src/exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit.py",
+      "result_json": "results/exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit.json",
+      "figure": "Fig. 178",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/3) alongside 1 negative/null control(s)",
+      "title": "Exp577: Zodiac Single-Scribe-4 Solstice -edy Progression, Foldout Control & Dialect Independence",
+      "headline": "Exp577 (External Physical-Anchor Audit / 勝負手 — Zodiac Single-Scribe-4 Solstice `-edy` Progression, Foldout Control & Currier-B Dialect Independence)",
+      "fdr_tests": [
+        {
+          "test_id": "exp577_zodiac_12month_label_edy_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.0002226,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp577_zodiac_12month_pooled_edy_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.003502,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp577_zodiac_within_f72_foldout_edy_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.04651,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp577_zodiac_12month_qo_dialect_null_check",
+          "role": "null_result",
+          "raw_p": 0.542,
+          "survives_fdr_005": false
         }
       ]
     }

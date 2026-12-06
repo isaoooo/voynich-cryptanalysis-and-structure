@@ -1,18 +1,18 @@
 {
-  "version": "15.57.0",
+  "version": "15.58.0",
   "is_dag_verified": true,
-  "n_nodes": 574,
-  "n_edges": 827,
+  "n_nodes": 577,
+  "n_edges": 832,
   "status_counts": {
     "refuted": 40,
-    "supported": 447,
+    "supported": 450,
     "null": 69,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 691,
+    "derived_from": 694,
     "refutes": 15,
-    "synthesizes": 98,
+    "synthesizes": 100,
     "narrows": 23
   },
   "theme_labels_ja": {
@@ -1910,6 +1910,11 @@
         {
           "exp_id": "Exp53",
           "exp_num": 53,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp575",
+          "exp_num": 575,
           "relation": "derived_from"
         }
       ]
@@ -18891,6 +18896,11 @@
           "exp_id": "Exp567",
           "exp_num": 567,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp576",
+          "exp_num": 576,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -19189,7 +19199,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp575",
+          "exp_num": 575,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp573",
@@ -19213,7 +19229,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp576",
+          "exp_num": 576,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp574",
@@ -19243,6 +19265,92 @@
         {
           "exp_id": "Exp571",
           "exp_num": 571,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp577",
+          "exp_num": 577,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp575",
+      "exp_num": 575,
+      "title": "Exp575: Dissecting Within-Folio Top-to-Bottom -edy -> -ey Drift by Section, Recto/Verso & Sawtooth Reset",
+      "headline": "Exp575: Dissecting Exp572's Within-Folio Top-to-Bottom `-edy -> -ey` Vertical Drift by Section, Davis Scribe, Recto/Verso Sawtooth Reset, and Line-Level Granularity.",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 178",
+      "script": "src/exp575_page_top_to_bottom_edy_to_ey_drift_section_scribe_and_recto_verso.py",
+      "parents": [
+        {
+          "exp_id": "Exp52",
+          "exp_num": 52,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp572",
+          "exp_num": 572,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp576",
+      "exp_num": 576,
+      "title": "Exp576: Complete 6-Suffix Same-Stem Minimal-Pair Grammar Table (All 15 Pairs)",
+      "headline": "Exp576: Complete 6-Suffix Same-Stem Minimal-Pair Grammar Table (All 15 Pairs of -edy, -ey, -in, -or, -ol, -y). Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 178",
+      "script": "src/exp576_complete_6suffix_same_stem_minimal_pair_grammar_table.py",
+      "parents": [
+        {
+          "exp_id": "Exp563",
+          "exp_num": 563,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp573",
+          "exp_num": 573,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp577",
+      "exp_num": 577,
+      "title": "Exp577: Zodiac Single-Scribe-4 Solstice -edy Progression, Foldout Control & Dialect Independence",
+      "headline": "Exp577 (External Physical-Anchor Audit / 勝負手 — Zodiac Single-Scribe-4 Solstice `-edy` Progression, Foldout Control & Currier-B Dialect Independence)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/3) alongside 1 negative/null control(s)",
+      "figure": "Fig. 178",
+      "script": "src/exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp574",
+          "exp_num": 574,
           "relation": "derived_from"
         }
       ],
@@ -20238,6 +20346,15 @@
       "target_num": 53,
       "relation": "derived_from",
       "note": "Cited in Exp53 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp52",
+      "target": "Exp575",
+      "source_num": 52,
+      "target_num": 575,
+      "relation": "derived_from",
+      "note": "Cited in Exp575 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -26622,6 +26739,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp563",
+      "target": "Exp576",
+      "source_num": 563,
+      "target_num": 576,
+      "relation": "synthesizes",
+      "note": "Integrates -edy/-ey minimal pairs into unified 6-suffix table",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp564",
       "target": "Exp566",
       "source_num": 564,
@@ -26691,6 +26817,33 @@
       "target_num": 574,
       "relation": "derived_from",
       "note": "Zodiac Post-Solstice -edy confirmed in 5/6 vs 0/6 folios AND circular rings (OR=2.80, p=0.0066)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp572",
+      "target": "Exp575",
+      "source_num": 572,
+      "target_num": 575,
+      "relation": "derived_from",
+      "note": "Sawtooth Top->Bot -edy->-ey drift in Q20 (-0.320) & Balneo (-0.242), Verso-concentrated & resets Recto->Verso",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp573",
+      "target": "Exp576",
+      "source_num": 573,
+      "target_num": 576,
+      "relation": "synthesizes",
+      "note": "Complete 6-suffix same-stem minimal-pair grammar table (9/10 transitive, Odd->Even Pos r=+0.830, qo r=+0.818)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp574",
+      "target": "Exp577",
+      "source_num": 574,
+      "target_num": 577,
+      "relation": "derived_from",
+      "note": "Single-Scribe-4 Zodiac 12-month -edy progression (Labels r=+0.871, p=2.2e-4; f72 foldout p=0.047; qo-/-in flat)",
       "evidence_source": "curated"
     }
   ]

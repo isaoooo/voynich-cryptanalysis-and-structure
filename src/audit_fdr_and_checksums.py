@@ -523,6 +523,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r572 = load("exp572_edy_ey_paragraph_register_drivers_decomposition.json")
     r573 = load("exp573_same_stem_minimal_pairs_y_vs_ol_or_line_position_control.json")
     r574 = load("exp574_zodiac_solstice_edy_confound_control_rings_and_f116v_anchor.json")
+    r575 = load("exp575_page_top_to_bottom_edy_to_ey_drift_section_scribe_and_recto_verso.json")
+    r576 = load("exp576_complete_6suffix_same_stem_minimal_pair_grammar_table.json")
+    r577 = load("exp577_zodiac_solstice_edy_single_scribe4_foldout_and_cyclic_calendar_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1483,6 +1486,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp573_pharma_lf_bare_stem_q20_null_check", "null_result", float(r573["part2_bare_stem_control_excluding_y_ol_or_suffixes"]["q20_other_suffix_mwu_p"])),
         ("exp574_zodiac_rings_post_solstice_edy_fisher", "positive_claim", float(r574["part3_zodiac_circular_rings"]["ring_edy_pre_vs_post_p"])),
         ("exp574_zodiac_lz_post_solstice_edy_fisher", "positive_claim", float(r574["part2_vowel_confound_control"]["edy_vs_all_other_pre_vs_post_p"])),
+        ("exp575_q20_top_to_bottom_edy_ey_drift_spearman", "positive_claim", float(r575["by_section"]["Q20"]["p"])),
+        ("exp575_verso_top_to_bottom_edy_ey_drift_spearman", "positive_claim", float(r575["by_recto_verso"]["Verso"]["p"])),
+        ("exp575_sawtooth_recto_bot_to_verso_top_wilcoxon", "positive_claim", float(r575["sawtooth_recto_bottom_to_verso_top"]["wilcoxon_p"])),
+        ("exp576_6suffix_same_stem_pos_odd_even_spearman", "positive_claim", float(r576["blind_odd_even_replication"]["pos_p"])),
+        ("exp576_6suffix_same_stem_next_qo_odd_even_spearman", "positive_claim", float(r576["blind_odd_even_replication"]["next_qo_p"])),
+        ("exp577_zodiac_12month_label_edy_spearman", "positive_claim", float(r577["monotonic_12month_progression"]["label_edy_p"])),
+        ("exp577_zodiac_12month_pooled_edy_spearman", "positive_claim", float(r577["monotonic_12month_progression"]["pooled_edy_p"])),
+        ("exp577_zodiac_within_f72_foldout_edy_fisher", "positive_claim", float(r577["physical_confound_controls"]["within_f72_foldout_p"])),
+        ("exp577_zodiac_12month_qo_dialect_null_check", "null_result", float(r577["dialect_independence_controls_12month"]["pooled_qo_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

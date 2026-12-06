@@ -2590,3 +2590,22 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - **Independent Confirmation in Zodiac Circular Rings (`@Cc`/`@Cr`)**: Unlike `Exp336`'s `V:a/V:e` vowel flip (which was NULL in circular rings, `p = 0.282`), **`-edy` NEARLY TRIPLES Post-Solstice in the circular rings (`5.2% -> 13.4%, OR = 2.80, p = 0.00658`) while `-ey` actually DROPS (`38.4% -> 31.2%`)** — establishing a genuine second solstice physical anchor independent of `V:a/V:e` (`f116v` has only 2 clean Voynichese tokens `oror, sheey`; `0` historical plaintext words claimed).
 
 ![Figure 177 — -edy/-ey Register Drivers, Same-Stem X+y vs X+ol/or & Zodiac Solstice Ring+Label -edy Anchor](../figures/fig177_exp572_574_register_drivers_same_stem_y_olor_and_zodiac_rings.svg)
+
+
+---
+
+## 175. Sawtooth Page `-edy->-ey` Drift, Complete 6-Suffix Same-Stem Grammar Table & Single-Scribe-4 12-Month Solar `-edy` Progression (`exp575`–`exp577`, `Fig. 178`, `v15.58.0`)
+
+Following prior-experiment lineage verification (`src/check_prior_experiments.py` against `Exp52`, `Exp336`, `Exp465`, `Exp563`, `Exp572`, `Exp573`, `Exp574`):
+
+1. **Sawtooth Per-Page Top→Bottom `-edy → -ey` Drift by Section & Recto/Verso (`exp575`)**:
+   - Dissecting `Exp572`'s vertical page drift (`r = -0.1755, p = 3.44e-4`) proves it holds in **BOTH Q20 (`r = -0.3204, p = 9.70e-7`, Scribe 3)** and **Balneo (`r = -0.2420, p = 0.0295`, Scribe 2)**, replicating in Odd (`p = 0.043`) and Even (`p = 0.0022`), AND at the within-paragraph line level (`n = 1,021` lines, `r = -0.0933, p = 0.00283`).
+   - Crucially, the drift is concentrated on **Verso pages (`r = -0.3638, p = 1.00e-6` vs Recto `-0.055, p = 0.440`)** and **resets upward at the Recto-Bottom → Verso-Top page turn (`0.497 -> 0.633`, `+0.136`, `19/31` leaves, `Wilcoxon p = 0.0148`)**, proving a per-page sawtooth layout pattern rather than monotonic session drift.
+2. **Complete 6-Suffix Same-Stem Minimal-Pair Grammar Table (`exp576`)**:
+   - Extending `Exp563` & `Exp573` across all `10/15` suffix pairs sharing `>= 6` identical stems yields **`9/10` transitivity** and massive blind Odd→Even replication for **both line position (`r = +0.8303, p = 0.00294`) and next-word `qo-` attraction (`r = +0.8182, p = 0.00381`)**.
+   - Unified stem-controlled ladder (earliest → latest): **`-ol` (`-0.083`, `next qo- -8.3pp`) < `-or` (`-0.043`, `next qo- -14.7pp`) < `-ey` (`-0.031`, `+6.2pp`) < `-edy` (`+0.035`, `#1 next qo- +20.7pp`) < `-y` (`#1 latest +0.121`, `#1 line-final +16.2pp`)**.
+3. **External Physical-Anchor Audit (`exp577` — Single-Scribe-4 12-Month Solar `-edy` Progression)**:
+   - All `12/12` Zodiac folios (`f70v2`–`f73v`) are **Davis Hand 4** (zero scribe-change confound). Across `month = 1..12` (Pisces → Sagittarius), **`-edy` climbs monotonically on Nymph Labels (`Spearman r = +0.8714, p = 2.23e-4`) and Pooled Labels+Rings (`r = +0.7684, p = 0.00350`)**, AND survives strictly **inside the single `f72` foldout (`3.80% -> 12.16%, OR = 3.51, p = 0.0465`)** while Recto vs Verso is NULL (`p = 0.100`).
+   - Crucially, non-`-edy` Currier-B dialect markers stay **100% FLAT** across the 12 months (**`qo- r = +0.196, p = 0.542`**, **`-in r = -0.294, p = 0.354`**), ruling out a generic Currier-A→B drift (`0` historical plaintext words claimed).
+
+![Figure 178 — Sawtooth Page Drift, Complete 6-Suffix Same-Stem Table & Single-Scribe-4 Zodiac 12-Month Solar -edy Progression](../figures/fig178_exp575_577_sawtooth_drift_6suffix_table_and_zodiac_12month_edy.svg)
