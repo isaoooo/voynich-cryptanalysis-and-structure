@@ -1,0 +1,84 @@
+{
+  "experiment": "Exp683 (Breakthrough 1): Testing the Syllable-Split Natural Language Hypothesis Across 6 Simultaneous Fingerprints",
+  "corpora": [
+    {
+      "corpus": "Voynich_MS408_Actual",
+      "n_lines": 4092,
+      "mean_tok_len": 4.99,
+      "h2_bits": 1.611,
+      "inline_excess_mi": 0.1791,
+      "wrap_excess_mi": 0.0108,
+      "wrap_retention_pct": 6.0,
+      "max_wlast_or": 27.35,
+      "max_wlast_end": "g",
+      "adj_len_r": 0.1556,
+      "adj_len_p": 3.445e-135
+    },
+    {
+      "corpus": "SyllableSplit_Latin",
+      "n_lines": 6249,
+      "mean_tok_len": 2.57,
+      "h2_bits": 1.691,
+      "inline_excess_mi": 0.3637,
+      "wrap_excess_mi": 0.0301,
+      "wrap_retention_pct": 8.3,
+      "max_wlast_or": 2.65,
+      "max_wlast_end": "t",
+      "adj_len_r": -0.0556,
+      "adj_len_p": 1.411e-18
+    },
+    {
+      "corpus": "SyllableSplit_Italian",
+      "n_lines": 6249,
+      "mean_tok_len": 2.49,
+      "h2_bits": 1.708,
+      "inline_excess_mi": 0.3831,
+      "wrap_excess_mi": 0.0601,
+      "wrap_retention_pct": 15.7,
+      "max_wlast_or": 2.07,
+      "max_wlast_end": "h",
+      "adj_len_r": -0.1199,
+      "adj_len_p": 9.902e-81
+    },
+    {
+      "corpus": "Normal_Latin_Celsus",
+      "n_lines": 3124,
+      "mean_tok_len": 5.57,
+      "h2_bits": 2.409,
+      "inline_excess_mi": 0.0373,
+      "wrap_excess_mi": 0.0273,
+      "wrap_retention_pct": 73.2,
+      "max_wlast_or": 1.09,
+      "max_wlast_end": "o",
+      "adj_len_r": -0.0327,
+      "adj_len_p": 1.318e-06
+    },
+    {
+      "corpus": "Normal_Old_Italian",
+      "n_lines": 3124,
+      "mean_tok_len": 4.26,
+      "h2_bits": 2.285,
+      "inline_excess_mi": 0.0567,
+      "wrap_excess_mi": 0.0473,
+      "wrap_retention_pct": 83.3,
+      "max_wlast_or": 1.31,
+      "max_wlast_end": "t",
+      "adj_len_r": -0.0887,
+      "adj_len_p": 1.964e-39
+    },
+    {
+      "corpus": "Mandarin_Pinyin",
+      "n_lines": 2247,
+      "mean_tok_len": 2.44,
+      "h2_bits": 0.861,
+      "inline_excess_mi": 0.0514,
+      "wrap_excess_mi": 0.0444,
+      "wrap_retention_pct": 86.4,
+      "max_wlast_or": 1.12,
+      "max_wlast_end": "e",
+      "adj_len_r": 0.0247,
+      "adj_len_p": 0.001967
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

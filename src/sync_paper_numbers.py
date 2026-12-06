@@ -560,6 +560,9 @@ def sync_paper_numbers() -> Path:
     r680 = load("exp680_680exp_milestone_line1_o_surge_curA_scope_and_lexicon.json")
     r681 = load("exp681_line1_o_surge_line0_pf_loop_confound_control.json")
     r682 = load("exp682_external_benchmark_3stage_paragraph_opening.json")
+    r683 = load("exp683_syllable_split_natural_language_6fingerprint_showdown.json")
+    r684 = load("exp684_reverse_despacing_pmi_merge_audit.json")
+    r685 = load("exp685_6lang_10month_zodiac_blind_alignment.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1287,6 +1290,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixEightZeroCurBLineOneOOr}}{{{r680['w0_o_surge']['Dial_B']['or']:.2f}}}",
         f"\\newcommand{{\\ExpSixEightOneNonPfOOr}}{{{r681['results']['Currier_B']['o_after_nonpf']['vs_l2_or']:.2f}}}",
         f"\\newcommand{{\\ExpSixEightTwoLOneRatio}}{{{r682['summary']['L1_ratio_vs_max_ext']:.1f}}}",
+        f"\\newcommand{{\\ExpSixEightThreeAdjLenR}}{{{r683['corpora'][0]['adj_len_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixEightFourMergePct}}{{{r684['corpora'][0]['merge_curve']['K1000']['merge_rate_pct']:.2f}\\%}}",
+        f"\\newcommand{{\\ExpSixEightFiveBonfHits}}{{{r685['n_surviving_bonferroni_0042']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

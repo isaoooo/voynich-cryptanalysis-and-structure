@@ -1,5 +1,5 @@
 {
-  "version": "15.93.0",
+  "version": "15.94.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -870,6 +870,9 @@
     "exp679_f86v6_codex_rank": 1,
     "exp680_curB_line1_w0_o_or": 3.631,
     "exp681_curB_line1_o_nonpf_or": 4.08,
-    "exp682_L1_jsd_ratio_vs_ext": 15.83
+    "exp682_L1_jsd_ratio_vs_ext": 15.83,
+    "exp683_ms408_adj_len_r": 0.1556,
+    "exp684_ms408_k1000_merge_pct": 4.44,
+    "exp685_n_bonferroni_hits": 0
   }
 }

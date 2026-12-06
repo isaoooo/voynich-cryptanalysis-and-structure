@@ -631,6 +631,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r680 = load("exp680_680exp_milestone_line1_o_surge_curA_scope_and_lexicon.json")
     r681 = load("exp681_line1_o_surge_line0_pf_loop_confound_control.json")
     r682 = load("exp682_external_benchmark_3stage_paragraph_opening.json")
+    r683 = load("exp683_syllable_split_natural_language_6fingerprint_showdown.json")
+    r684 = load("exp684_reverse_despacing_pmi_merge_audit.json")
+    r685 = load("exp685_6lang_10month_zodiac_blind_alignment.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1850,6 +1853,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp682_curB_L1_vs_L2p_w0_chi2", "positive_claim", float(r682["corpora"][0]["L1_vs_L2p_p"])),
         ("exp682_curA_L1_vs_L2p_w0_chi2", "positive_claim", float(r682["corpora"][1]["L1_vs_L2p_p"])),
         ("exp682_celsus_L1_vs_L2p_w0_null_check", "null_result", float(r682["corpora"][3]["L1_vs_L2p_p"])),
+        ("exp683_ms408_positive_adj_len_spearman", "positive_claim", float(r683["corpora"][0]["adj_len_p"])),
+        ("exp683_sylsplit_latin_negative_adj_len_spearman", "positive_claim", float(r683["corpora"][1]["adj_len_p"])),
+        ("exp685_posctrl_latin_vs_italian_months_mantel", "positive_claim", float(r685["positive_control_latin_vs_italian_months"]["mantel_p"])),
+        ("exp685_ms408_vs_latin_months_mantel_null_check", "null_result", float(r685["candidates"]["Latin_Months"]["mantel_p"])),
+        ("exp685_ms408_vs_italian_months_mantel_null_check", "null_result", float(r685["candidates"]["Italian_Months"]["mantel_p"])),
+        ("exp685_ms408_vs_french_zodiac_best_mantel_null_check", "null_result", float(r685["candidates"]["French_Zodiac"]["mantel_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

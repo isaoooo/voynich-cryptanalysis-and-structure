@@ -1,0 +1,111 @@
+{
+  "experiment": "Exp685 (Breakthrough 3): 6-Language 10-Month & 10-Zodiac Blind Alignment Against MS 408 Zodiac",
+  "positive_control_latin_vs_italian_months": {
+    "mantel_r": 0.8243,
+    "mantel_p": 0.0002,
+    "length_r": 0.6605,
+    "length_p": 0.0232
+  },
+  "ms408_10month_unique_mean_lens": [
+    6.11,
+    6.56,
+    6.13,
+    6.02,
+    6.18,
+    6.75,
+    6.47,
+    6.17,
+    6.75,
+    6.0
+  ],
+  "candidates": {
+    "Latin_Months": {
+      "mantel_r": 0.0453,
+      "mantel_p": 0.3418,
+      "length_r": 0.3927,
+      "length_p": 0.131
+    },
+    "Italian_Months": {
+      "mantel_r": 0.0551,
+      "mantel_p": 0.2734,
+      "length_r": 0.1946,
+      "length_p": 0.3035
+    },
+    "French_Months": {
+      "mantel_r": -0.0679,
+      "mantel_p": 0.6723,
+      "length_r": 0.2284,
+      "length_p": 0.2631
+    },
+    "German_Months": {
+      "mantel_r": -0.012,
+      "mantel_p": 0.5174,
+      "length_r": 0.3323,
+      "length_p": 0.1734
+    },
+    "Occitan_Months": {
+      "mantel_r": -0.0243,
+      "mantel_p": 0.5352,
+      "length_r": 0.3116,
+      "length_p": 0.1832
+    },
+    "Spanish_Months": {
+      "mantel_r": 0.0223,
+      "mantel_p": 0.3644,
+      "length_r": 0.2572,
+      "length_p": 0.2347
+    },
+    "Latin_Zodiac": {
+      "mantel_r": -0.2219,
+      "mantel_p": 0.8874,
+      "length_r": -0.4561,
+      "length_p": 0.9101
+    },
+    "Italian_Zodiac": {
+      "mantel_r": 0.0269,
+      "mantel_p": 0.4261,
+      "length_r": -0.0856,
+      "length_p": 0.5974
+    },
+    "French_Zodiac": {
+      "mantel_r": 0.1671,
+      "mantel_p": 0.09219,
+      "length_r": -0.5485,
+      "length_p": 0.9532
+    },
+    "German_Zodiac": {
+      "mantel_r": -0.1066,
+      "mantel_p": 0.6926,
+      "length_r": -0.2037,
+      "length_p": 0.7216
+    },
+    "Occitan_Zodiac": {
+      "mantel_r": 0.0506,
+      "mantel_p": 0.329,
+      "length_r": -0.349,
+      "length_p": 0.8477
+    },
+    "Spanish_Zodiac": {
+      "mantel_r": -0.0535,
+      "mantel_p": 0.6068,
+      "length_r": -0.4391,
+      "length_p": 0.9003
+    }
+  },
+  "best_mantel": {
+    "name": "French_Zodiac",
+    "mantel_r": 0.1671,
+    "mantel_p": 0.09219,
+    "length_r": -0.5485,
+    "length_p": 0.9532
+  },
+  "best_length": {
+    "name": "Latin_Months",
+    "mantel_r": 0.0453,
+    "mantel_p": 0.3418,
+    "length_r": 0.3927,
+    "length_p": 0.131
+  },
+  "n_surviving_bonferroni_0042": 0,
+  "historical_plaintext_words_claimed": 0
+}

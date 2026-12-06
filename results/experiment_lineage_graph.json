@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 682,
-  "n_edges": 995,
+  "n_nodes": 685,
+  "n_edges": 998,
   "status_counts": {
     "refuted": 40,
-    "supported": 549,
+    "supported": 552,
     "null": 75,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 813,
+    "derived_from": 816,
     "refutes": 15,
     "synthesizes": 134,
     "narrows": 33
@@ -485,6 +485,11 @@
           "exp_id": "Exp600",
           "exp_num": 600,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp683",
+          "exp_num": 683,
+          "relation": "derived_from"
         }
       ]
     },
@@ -19677,6 +19682,11 @@
           "exp_id": "Exp589",
           "exp_num": 589,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp685",
+          "exp_num": 685,
+          "relation": "derived_from"
         }
       ]
     },
@@ -22996,6 +23006,81 @@
         }
       ],
       "children": []
+    },
+    {
+      "id": "Exp683",
+      "exp_num": 683,
+      "title": "Exp683 (Breakthrough 1): Testing the Syllable-Split Natural Language Hypothesis Across 6 Simultaneous Fingerprints",
+      "headline": "Exp683 (ブレイクスルー1・仮説破壊テスト): Could Voynich Spaces Be Syllable/Morpheme Breaks Inside Natural-Language Words? Direct 6-Fingerprint Showdown vs Syllable-Split Latin & Old Italian",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 214",
+      "script": "src/exp683_syllable_split_natural_language_6fingerprint_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp13",
+          "exp_num": 13,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp684",
+          "exp_num": 684,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp684",
+      "exp_num": 684,
+      "title": "Exp684 (Breakthrough 2): Reverse De-Spacing Audit — Greedy PMI Space-Removal vs Syllable-Split Latin Positive Control",
+      "headline": "Exp684 (ブレイクスルー2・逆方向スペース結合テスト): Reverse De-Spacing Audit Inside MS 408 Does Merging High-PMI Adjacent Pairs Recover Natural-Language Word Statistics?",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 214",
+      "script": "src/exp684_reverse_despacing_pmi_merge_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp683",
+          "exp_num": 683,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp685",
+      "exp_num": 685,
+      "title": "Exp685 (Breakthrough 3): 6-Language 10-Month & 10-Zodiac Blind Alignment Against MS 408 Zodiac",
+      "headline": "Exp685 (ブレイクスルー3・外部物理アンカー直撃): 6-Language 12-Month & 12-Zodiac Blind Alignment Against MS 408's 10 Surviving Zodiac Months (`f70v2`–`f73v`) With 10,000x Permutation Controls",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 3 negative/null control(s)",
+      "figure": "Fig. 214",
+      "script": "src/exp685_6lang_10month_zodiac_blind_alignment.py",
+      "parents": [
+        {
+          "exp_id": "Exp583",
+          "exp_num": 583,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
     }
   ],
   "edges": [
@@ -23322,6 +23407,15 @@
       "relation": "synthesizes",
       "note": "Cited in Exp600 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp13",
+      "target": "Exp683",
+      "source_num": 13,
+      "target_num": 683,
+      "relation": "derived_from",
+      "note": "Breakthrough 1: Syllable-Split Latin/Italian falsified across 6 fingerprints — although SylSplit mimics h2 (1.69 vs 1.61) & wrap reset (8.3% vs 6.0%), it has OPPOSITE-SIGN adjacent word-length r (-0.056/-0.120 vs MS 408 +0.1556 p=3.45e-135) and 10.3x weaker W_last lock (2.65 vs 27.35)",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp14",
@@ -30767,6 +30861,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp583",
+      "target": "Exp685",
+      "source_num": 583,
+      "target_num": 685,
+      "relation": "derived_from",
+      "note": "Breakthrough 3: 6-language 10-month/sign blind Zodiac alignment — positive control (Latin<->Italian Months) fires at Mantel r=+0.824 (p=0.0002) & Length r=+0.661 (p=0.023), while MS 408 vs ALL 12 European candidates scores 0/12 surviving Bonferroni (p=0.092..0.953)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp584",
       "target": "Exp587",
       "source_num": 584,
@@ -31952,6 +32055,15 @@
       "target_num": 682,
       "relation": "synthesizes",
       "note": "External cross-linguistic benchmark of MS 408's 3-stage paragraph opening (L0 != L1 != L2+ at W_0): MS 408 beats Celsus & Old Italian by 103.2x on Stage-1 L0 JSD and 15.8x on Stage-2 L1 JSD (CurB p=3.2e-21, CurA p=6.1e-11; Celsus p=0.99 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp683",
+      "target": "Exp684",
+      "source_num": 683,
+      "target_num": 684,
+      "relation": "derived_from",
+      "note": "Breakthrough 2: Reverse de-spacing greedy PMI merge (K=1000) proves MS 408 spaces are TRUE word boundaries (merge 4.44%, dH2 +0.030b, repeat5 8.50%, TTR 0.201) matching Normal Latin (4.41%, +0.036b) and 6.7x-13.7x away from SylSplit Latin (29.56%, +0.412b)",
       "evidence_source": "curated"
     }
   ]

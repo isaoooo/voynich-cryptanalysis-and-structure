@@ -1,0 +1,211 @@
+{
+  "experiment": "Exp684 (Breakthrough 2): Reverse De-Spacing Audit — Greedy PMI Space-Removal vs Syllable-Split Latin Positive Control",
+  "corpora": [
+    {
+      "corpus": "Voynich_MS408_Actual",
+      "n_tokens": 34799,
+      "base_mean_len": 4.99,
+      "base_h2": 1.611,
+      "base_ttr": 0.2012,
+      "n_bigrams_freq5": 326,
+      "repeat_bigram_freq5_pct": 8.5,
+      "mean_pmi_top200_pmi": 2.786,
+      "mean_pmi_top200_freq": 2.207,
+      "top5_merges": [
+        "s+aiin (n=57, PMI=3.98)",
+        "or+aiin (n=54, PMI=3.66)",
+        "chol+daiin (n=33, PMI=2.08)",
+        "ar+aiin (n=25, PMI=2.70)",
+        "chol+chol (n=24, PMI=2.73)"
+      ],
+      "merge_curve": {
+        "K200": {
+          "n_merges": 1362,
+          "merge_rate_pct": 4.44,
+          "mean_len": 5.19,
+          "h2_bits": 1.642,
+          "delta_h2": 0.03
+        },
+        "K500": {
+          "n_merges": 1362,
+          "merge_rate_pct": 4.44,
+          "mean_len": 5.19,
+          "h2_bits": 1.642,
+          "delta_h2": 0.03
+        },
+        "K1000": {
+          "n_merges": 1362,
+          "merge_rate_pct": 4.44,
+          "mean_len": 5.19,
+          "h2_bits": 1.642,
+          "delta_h2": 0.03
+        }
+      }
+    },
+    {
+      "corpus": "SyllableSplit_Latin",
+      "n_tokens": 54218,
+      "base_mean_len": 2.57,
+      "base_h2": 1.691,
+      "base_ttr": 0.0246,
+      "n_bigrams_freq5": 2034,
+      "repeat_bigram_freq5_pct": 54.46,
+      "mean_pmi_top200_pmi": 8.569,
+      "mean_pmi_top200_freq": 4.703,
+      "top5_merges": [
+        "ne+que (n=222, PMI=4.11)",
+        "e+tiam (n=191, PMI=6.97)",
+        "a+li (n=168, PMI=4.78)",
+        "es+se (n=160, PMI=6.72)",
+        "quo+que (n=150, PMI=4.95)"
+      ],
+      "merge_curve": {
+        "K200": {
+          "n_merges": 7821,
+          "merge_rate_pct": 16.3,
+          "mean_len": 3.0,
+          "h2_bits": 1.898,
+          "delta_h2": 0.207
+        },
+        "K500": {
+          "n_merges": 11286,
+          "merge_rate_pct": 23.53,
+          "mean_len": 3.24,
+          "h2_bits": 2.007,
+          "delta_h2": 0.316
+        },
+        "K1000": {
+          "n_merges": 14180,
+          "merge_rate_pct": 29.56,
+          "mean_len": 3.48,
+          "h2_bits": 2.103,
+          "delta_h2": 0.412
+        }
+      }
+    },
+    {
+      "corpus": "SyllableSplit_Italian",
+      "n_tokens": 42824,
+      "base_mean_len": 2.49,
+      "base_h2": 1.708,
+      "base_ttr": 0.034,
+      "n_bigrams_freq5": 1582,
+      "repeat_bigram_freq5_pct": 45.31,
+      "mean_pmi_top200_pmi": 7.805,
+      "mean_pmi_top200_freq": 4.239,
+      "top5_merges": [
+        "co+me (n=140, PMI=4.67)",
+        "di+il (n=104, PMI=2.78)",
+        "dis+se (n=94, PMI=4.81)",
+        "quan+do (n=81, PMI=5.89)",
+        "vi+di (n=72, PMI=3.31)"
+      ],
+      "merge_curve": {
+        "K200": {
+          "n_merges": 4914,
+          "merge_rate_pct": 13.44,
+          "mean_len": 2.81,
+          "h2_bits": 1.889,
+          "delta_h2": 0.181
+        },
+        "K500": {
+          "n_merges": 7388,
+          "merge_rate_pct": 20.2,
+          "mean_len": 3.01,
+          "h2_bits": 2.006,
+          "delta_h2": 0.298
+        },
+        "K1000": {
+          "n_merges": 8924,
+          "merge_rate_pct": 24.4,
+          "mean_len": 3.14,
+          "h2_bits": 2.08,
+          "delta_h2": 0.371
+        }
+      }
+    },
+    {
+      "corpus": "Normal_Latin_Celsus",
+      "n_tokens": 24992,
+      "base_mean_len": 5.57,
+      "base_h2": 2.409,
+      "base_ttr": 0.2463,
+      "n_bigrams_freq5": 190,
+      "repeat_bigram_freq5_pct": 7.03,
+      "mean_pmi_top200_pmi": 3.749,
+      "mean_pmi_top200_freq": 3.749,
+      "top5_merges": [
+        "est+si (n=43, PMI=1.61)",
+        "est+et (n=23, PMI=0.46)",
+        "est+in (n=21, PMI=0.51)",
+        "aut+si (n=20, PMI=2.21)",
+        "non+est (n=19, PMI=1.32)"
+      ],
+      "merge_curve": {
+        "K200": {
+          "n_merges": 964,
+          "merge_rate_pct": 4.41,
+          "mean_len": 5.8,
+          "h2_bits": 2.445,
+          "delta_h2": 0.036
+        },
+        "K500": {
+          "n_merges": 964,
+          "merge_rate_pct": 4.41,
+          "mean_len": 5.8,
+          "h2_bits": 2.445,
+          "delta_h2": 0.036
+        },
+        "K1000": {
+          "n_merges": 964,
+          "merge_rate_pct": 4.41,
+          "mean_len": 5.8,
+          "h2_bits": 2.445,
+          "delta_h2": 0.036
+        }
+      }
+    },
+    {
+      "corpus": "Normal_Old_Italian",
+      "n_tokens": 24992,
+      "base_mean_len": 4.26,
+      "base_h2": 2.285,
+      "base_ttr": 0.2219,
+      "n_bigrams_freq5": 297,
+      "repeat_bigram_freq5_pct": 14.52,
+      "mean_pmi_top200_pmi": 4.338,
+      "mean_pmi_top200_freq": 3.487,
+      "top5_merges": [
+        "di+il (n=122, PMI=3.02)",
+        "in+il (n=78, PMI=3.32)",
+        "de+la (n=68, PMI=4.04)",
+        "da+il (n=50, PMI=3.34)",
+        "ch+io (n=49, PMI=3.56)"
+      ],
+      "merge_curve": {
+        "K200": {
+          "n_merges": 1982,
+          "merge_rate_pct": 9.06,
+          "mean_len": 4.63,
+          "h2_bits": 2.38,
+          "delta_h2": 0.095
+        },
+        "K500": {
+          "n_merges": 2087,
+          "merge_rate_pct": 9.54,
+          "mean_len": 4.65,
+          "h2_bits": 2.386,
+          "delta_h2": 0.101
+        },
+        "K1000": {
+          "n_merges": 2087,
+          "merge_rate_pct": 9.54,
+          "mean_len": 4.65,
+          "h2_bits": 2.386,
+          "delta_h2": 0.101
+        }
+      }
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

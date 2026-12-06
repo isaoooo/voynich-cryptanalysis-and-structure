@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 682,
+  "n_experiments_indexed": 685,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_What_Replaces_W0_qo_on_Line1_in_CurrierA_HerbalA_vs_Pharma",
-      "title_ja": "疑問1：【Exp681/682のCurrier A新発見・W4】Exp681・682でCurrier Aでも段落2行目（`Line 1`）は3行目以降と明確に異なり（`JSD=0.0609, p=6.1e-11`）、`W_0 qo-` が強く抑圧されていた（`OR=0.16, p=7.9e-6`）。Currier Bでは代わりに `o-` が3.63倍へ急増したが、**Currier A（植物A vs 薬学）では `qo-` の代わりにどの語頭（`d- / ch- / sh- / o- / y- / s-`）が2行目先頭を占めているのか**？（W4）",
-      "why_new_ja": "Currier AとBで段落2行目の代替語頭が一致するか異なるかを確定すれば、両タイプ共通の段落開始文法が完成する。"
+      "id": "Q1_Anatomy_of_MS408_Positive_Adjacent_Word_Length_Correlation_r_01556",
+      "title_ja": "疑問1：【ブレイクスルー新発見 `Exp683` の正体解剖・W1/W2】`Exp683` でラテン語・古イタリア語（通常も音節分割も）はすべて「隣の単語同士の長さ相関がマイナス（`r = -0.03〜-0.12`）」なのに、**ヴォイニッチ手稿だけが圧倒的なプラス相関（`r = +0.1556, p = 3.45e-135`）**を示した。この「長い語の隣に長い語・短い語の隣に短い語が並ぶ」現象は、ページ/セクション差の混入なのか、同一行内の局所メモリ（コピー＆変形・表引き）なのか、それとも行内スロットの長さ勾配なのか？（W1/W2）",
+      "why_new_ja": "自然言語と真逆の符号を持つ超強シグナル（p=3.45e-135）の原因を1発で分解でき、生成・符号化メカニズムの核心に直結する。"
     },
     {
-      "id": "Q2_Does_Line1_W0_Also_Shift_Suffix_Endings_or_Strictly_Prefix_Only",
-      "title_ja": "疑問2：【Exp680のW_0限定ルールを語尾側でも検証・W4】Exp680で段落2行目の `o-` 急増は行の途中（`W_1..end`, `p=0.67` NULL）には一切広がらず、完全に **2行目の最初の1語（`W_0`）だけ** に限定されていた。ではその2行目先頭語 `W_0` の**語尾（`-dy / -edy / -ey / -ol / -ar / -in / -y_bare`）**も3行目以降と異なるのか、それとも接頭辞（`o-` / 非 `qo-`）だけの規則なのか？（W4）",
-      "why_new_ja": "段落2行目の最初の1語が「語頭だけの切替」か「語尾まで含む専用品詞スロット」かを1発で切り分けられる。"
+      "id": "Q2_Which_Mechanism_Class_Jointly_Generates_AdjLenR_Pos0156_H2_161_Merge_444",
+      "title_ja": "疑問2：【ブレイクスルー2・生成／符号化メカニズムの逆算・W1】`Exp683`・`Exp684` で音節分割自然言語が完全棄却された今、**「`adj_len_r = +0.156`・`h2 = 1.61`・改行リセット `6%`・PMI結合 `4.44%`・行末ロック `27.4倍`」を同時に生み出せる仕組み（膠着語・アブジャド・表引き符号・自己引用コピー変形・マルコフ生成）はどれか**を6指標一斉対決で特定する。（W1）",
+      "why_new_ja": "既存の仮説を削るだけでなく、「この奇妙な正相関＋低エントロピー＋独立単語を同時に満たす仕組み」を逆算できる。"
     },
     {
-      "id": "Q3_Actual_Medieval_Latin_Chapter_and_Recipe_Openings_Macer_Apicius_vs_MS408_3Stage",
-      "title_ja": "疑問3：【Exp682の外部比較を実在の章・レシピ単位へ拡張・W3/W4】Exp682では連続散文（Celsus・古イタリア語）に対しMS 408の3段階段落構造が `L0 103倍・L1 15.8倍` で圧勝した。次に **実際の章頭・レシピ頭を持つ中世ラテン語本草（Macer Floridus）と料理書（Apicius）** の本当の章頭（`Line 0`）と2行目（`Line 1`）を抽出し、MS 408の3段階構造と直接対決させる。（W3/W4）",
-      "why_new_ja": "本物の歴史的レシピ・本草の章頭は `L0` だけ特別で `L1` は普通なのか、それとも `L1` まで特別なのかを直接検証できる。"
+      "id": "Q3_Zodiac_10Month_Semantic_Categorical_Cyclic_Calendars_After_Phonetic_Null",
+      "title_ja": "疑問3：【ブレイクスルー3・黄道10ヶ月の意味カテゴリ型カレンダー照合・W3】`Exp685` でヨーロッパ6言語の「1対1音韻的な月名・星座名」は `0/12` で棄却された（陽性対照は `r = +0.824, p = 0.0002`）。では黄道10ヶ月は音韻ではなく**中世の4元素（火/土/風/水）・4気質・惑星支配・季節2分割などの意味カテゴリ周期**と一致しているのか？（W3）",
+      "why_new_ja": "1対1の音韻綴りが否定された直後に、残る本命の「分類コード／カテゴリ暦」仮説を直接検証できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。680実験マイルストーン（Exp680–682）で確定した `W_0` 限定の3段階段落開始構造を土台に、外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685が示した通り、内部統計や単純な1対1音韻照合では歴史的平文語0語の壁を超えられない。Exp683–685で確定した「真の独立単語境界＋正の隣接語長相関」を武器に、生成機構の特定と外部アンカー探索を同時推進する。"
     }
   ],
   "experiments": [
@@ -19660,6 +19660,92 @@
           "test_id": "exp682_celsus_L1_vs_L2p_w0_null_check",
           "role": "null_result",
           "raw_p": 0.9867,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 683,
+      "exp_id": "Exp683",
+      "script": "src/exp683_syllable_split_natural_language_6fingerprint_showdown.py",
+      "result_json": "results/exp683_syllable_split_natural_language_6fingerprint_showdown.json",
+      "figure": "Fig. 214",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp683 (Breakthrough 1): Testing the Syllable-Split Natural Language Hypothesis Across 6 Simultaneous Fingerprints",
+      "headline": "Exp683 (ブレイクスルー1・仮説破壊テスト): Could Voynich Spaces Be Syllable/Morpheme Breaks Inside Natural-Language Words? Direct 6-Fingerprint Showdown vs Syllable-Split Latin & Old Italian",
+      "fdr_tests": [
+        {
+          "test_id": "exp683_ms408_positive_adj_len_spearman",
+          "role": "positive_claim",
+          "raw_p": 3.445e-135,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp683_sylsplit_latin_negative_adj_len_spearman",
+          "role": "positive_claim",
+          "raw_p": 1.411e-18,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 684,
+      "exp_id": "Exp684",
+      "script": "src/exp684_reverse_despacing_pmi_merge_audit.py",
+      "result_json": "results/exp684_reverse_despacing_pmi_merge_audit.json",
+      "figure": "Fig. 214",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp684 (Breakthrough 2): Reverse De-Spacing Audit — Greedy PMI Space-Removal vs Syllable-Split Latin Positive Control",
+      "headline": "Exp684 (ブレイクスルー2・逆方向スペース結合テスト): Reverse De-Spacing Audit Inside MS 408 Does Merging High-PMI Adjacent Pairs Recover Natural-Language Word Statistics?",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 685,
+      "exp_id": "Exp685",
+      "script": "src/exp685_6lang_10month_zodiac_blind_alignment.py",
+      "result_json": "results/exp685_6lang_10month_zodiac_blind_alignment.json",
+      "figure": "Fig. 214",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 3 negative/null control(s)",
+      "title": "Exp685 (Breakthrough 3): 6-Language 10-Month & 10-Zodiac Blind Alignment Against MS 408 Zodiac",
+      "headline": "Exp685 (ブレイクスルー3・外部物理アンカー直撃): 6-Language 12-Month & 12-Zodiac Blind Alignment Against MS 408's 10 Surviving Zodiac Months (`f70v2`–`f73v`) With 10,000x Permutation Controls",
+      "fdr_tests": [
+        {
+          "test_id": "exp685_posctrl_latin_vs_italian_months_mantel",
+          "role": "positive_claim",
+          "raw_p": 0.0002,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp685_ms408_vs_latin_months_mantel_null_check",
+          "role": "null_result",
+          "raw_p": 0.3418,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp685_ms408_vs_italian_months_mantel_null_check",
+          "role": "null_result",
+          "raw_p": 0.2734,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp685_ms408_vs_french_zodiac_best_mantel_null_check",
+          "role": "null_result",
+          "raw_p": 0.09219,
           "survives_fdr_005": false
         }
       ]

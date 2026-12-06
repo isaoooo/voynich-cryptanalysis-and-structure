@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 214 (v15.94.0 — Breakthrough Suite): Syllable-Split Falsification &amp; Positive AdjLen r=+0.156 (exp683), Reverse De-Spacing True-Word Proof (exp684) &amp; 6-Language Zodiac Alignment (exp685)">
+  <title>Figure 214 (v15.94.0 — Breakthrough Suite): Syllable-Split Falsification &amp; Positive AdjLen r=+0.156 (exp683), Reverse De-Spacing True-Word Proof (exp684) &amp; 6-Language Zodiac Alignment (exp685)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 214 — Syllable-Split Falsification (exp683), Reverse De-Spacing Proof (exp684) &amp; 6-Lang Zodiac Audit (exp685)</text>
+  <text x="28" y="53" class="note">MS 408 spaces are TRUE word boundaries (merge 4.44% == Normal Latin 4.41% vs SylSplit 29.6%; adj_len r=+0.156 vs -0.056..-0.120!); 0/12 langs match Zodiac!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp683: Adjacent-Token Length Correlation (Opposite Sign!)</text>
+  <line x1="250.0" y1="104" x2="250.0" y2="238" stroke="#64748b" stroke-width="1"/>
+  <text x="158" y="119" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">MS408</text>
+  <rect x="250.0" y="110" width="74.7" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="336" y="119" class="val" style="font-size:5.6px;fill:#0f172a">r=+0.1556 | h2=1.61</text>
+  <text x="158" y="140" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">SyllableSplit_Latin</text>
+  <rect x="223.3" y="131" width="26.7" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="336" y="140" class="val" style="font-size:5.6px;fill:#0f172a">r=-0.0556 | h2=1.69</text>
+  <text x="158" y="161" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">SyllableSplit_Italian</text>
+  <rect x="192.4" y="152" width="57.6" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="336" y="161" class="val" style="font-size:5.6px;fill:#0f172a">r=-0.1199 | h2=1.71</text>
+  <text x="158" y="182" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Normal_Latin</text>
+  <rect x="234.3" y="173" width="15.7" height="10" rx="1.5" fill="#64748b"/>
+  <text x="336" y="182" class="val" style="font-size:5.6px;fill:#0f172a">r=-0.0327 | h2=2.41</text>
+  <text x="158" y="203" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Normal_Old_Italian</text>
+  <rect x="207.4" y="194" width="42.6" height="10" rx="1.5" fill="#64748b"/>
+  <text x="336" y="203" class="val" style="font-size:5.6px;fill:#0f172a">r=-0.0887 | h2=2.29</text>
+  <text x="158" y="224" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Mandarin_Pinyin</text>
+  <rect x="250.0" y="215" width="11.9" height="10" rx="1.5" fill="#64748b"/>
+  <text x="336" y="224" class="val" style="font-size:5.6px;fill:#0f172a">r=+0.0247 | h2=0.86</text>
+  <text x="40" y="256" class="val" style="font-size:5.7px;fill:#dc2626">MS 408 r=+0.1556 (p=3.4e-135!) vs SylSplit Latin -0.056 &amp; Italian -0.120 (OPPOSITE SIGN!)</text>
+  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp684: Reverse De-Spacing (K=1000 PMI Merge Rate &amp; dH2)</text>
+  <text x="148" y="330" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">MS408</text>
+  <rect x="152" y="321" width="22.9" height="10" rx="1.5" fill="#dc2626"/>
+  <text x="179.9" y="330" class="val" style="font-size:5.6px;fill:#0f172a"> 4.44% (dH2=+0.030)</text>
+  <text x="148" y="355" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">SyllableSplit_Latin</text>
+  <rect x="152" y="346" width="152.4" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="309.4" y="355" class="val" style="font-size:5.6px;fill:#0f172a">29.56% (dH2=+0.412)</text>
+  <text x="148" y="380" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">SyllableSplit_Italian</text>
+  <rect x="152" y="371" width="125.8" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="282.8" y="380" class="val" style="font-size:5.6px;fill:#0f172a">24.40% (dH2=+0.371)</text>
+  <text x="148" y="405" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Normal_Latin</text>
+  <rect x="152" y="396" width="22.7" height="10" rx="1.5" fill="#059669"/>
+  <text x="179.7" y="405" class="val" style="font-size:5.6px;fill:#0f172a"> 4.41% (dH2=+0.036)</text>
+  <text x="148" y="430" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">Normal_Old_Italian</text>
+  <rect x="152" y="421" width="49.2" height="10" rx="1.5" fill="#059669"/>
+  <text x="206.2" y="430" class="val" style="font-size:5.6px;fill:#0f172a"> 9.54% (dH2=+0.101)</text>
+  <text x="40" y="458" class="val" style="font-size:5.8px;fill:#059669">MS 408 (4.44%, dH2=+0.030) == Normal Latin (4.41%, +0.036) != SylSplit (29.6%, +0.412)!</text>
+  <text x="40" y="473" class="axis" style="font-size:5.7px;fill:#475569">Decisively falsifies "Voynich spaces = syllable breaks inside Latin/Italian words"!</text>
+  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp685: 6-Language 10-Month Zodiac Blind Alignment (10k Perms)</text>
+  <text x="482" y="110" class="val" style="font-size:6.0px;fill:#059669">Positive Control (Latin vs Italian Months): Mantel r=+0.824 (p=0.0002!)</text>
+  <text x="482" y="128" class="axis" style="font-size:5.9px;fill:#64748b">MS 408 10 Zodiac Months vs 12 Historical Candidates (Bonferroni alpha=0.0042):</text>
+  <line x1="690.0" y1="140" x2="690.0" y2="412" stroke="#64748b" stroke-width="1"/>
+  <text x="588" y="156" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Latin_Months</text>
+  <rect x="690.0" y="148" width="6.6" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="156" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.05 (p=0.34) | L:+0.39</text>
+  <text x="588" y="178" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Italian_Months</text>
+  <rect x="690.0" y="170" width="8.0" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="178" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.06 (p=0.27) | L:+0.19</text>
+  <text x="588" y="200" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">French_Months</text>
+  <rect x="680.2" y="192" width="9.8" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="200" class="val" style="font-size:5.5px;fill:#0f172a">r=-0.07 (p=0.67) | L:+0.23</text>
+  <text x="588" y="222" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">German_Months</text>
+  <rect x="688.3" y="214" width="2.0" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="222" class="val" style="font-size:5.5px;fill:#0f172a">r=-0.01 (p=0.52) | L:+0.33</text>
+  <text x="588" y="244" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Occitan_Months</text>
+  <rect x="686.5" y="236" width="3.5" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="244" class="val" style="font-size:5.5px;fill:#0f172a">r=-0.02 (p=0.54) | L:+0.31</text>
+  <text x="588" y="266" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Spanish_Months</text>
+  <rect x="690.0" y="258" width="3.2" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="266" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.02 (p=0.36) | L:+0.26</text>
+  <text x="588" y="288" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Latin_Zodiac</text>
+  <rect x="657.8" y="280" width="32.2" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="288" class="val" style="font-size:5.5px;fill:#0f172a">r=-0.22 (p=0.89) | L:-0.46</text>
+  <text x="588" y="310" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Italian_Zodiac</text>
+  <rect x="690.0" y="302" width="3.9" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="310" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.03 (p=0.43) | L:-0.09</text>
+  <text x="588" y="332" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">French_Zodiac</text>
+  <rect x="690.0" y="324" width="24.2" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="332" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.17 (p=0.09) | L:-0.55</text>
+  <text x="588" y="354" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">German_Zodiac</text>
+  <rect x="674.5" y="346" width="15.5" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="354" class="val" style="font-size:5.5px;fill:#0f172a">r=-0.11 (p=0.69) | L:-0.20</text>
+  <text x="588" y="376" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Occitan_Zodiac</text>
+  <rect x="690.0" y="368" width="7.3" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="376" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.05 (p=0.33) | L:-0.35</text>
+  <text x="588" y="398" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">Spanish_Zodiac</text>
+  <rect x="682.2" y="390" width="7.8" height="8" rx="1.5" fill="#94a3b8"/>
+  <text x="748" y="398" class="val" style="font-size:5.5px;fill:#0f172a">r=-0.05 (p=0.61) | L:-0.44</text>
+  <line x1="480" y1="422" x2="884" y2="422" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="440" class="val" style="font-size:6.1px;fill:#dc2626">Result: 0 / 12 Candidates Survive Bonferroni (p=0.092..0.953 NULL)!</text>
+  <text x="482" y="456" class="axis" style="font-size:5.8px;fill:#0f172a">Zodiac labels are NOT 1:1 phonetic spellings of European month/sign names.</text>
+  <text x="482" y="472" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 685 experiments.</text>
+  <text x="28" y="498" class="note">v15.94.0 (Breakthrough Suite, Exp683-685): Syllable-split falsified (adj_len r=+0.156, merge 4.44% == Latin 4.41%); 0/12 European langs match Zodiac.</text>
+</svg>

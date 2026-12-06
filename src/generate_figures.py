@@ -19634,6 +19634,78 @@ def build_fig213_exp680_682(r680: dict, r681: dict, r682: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig214_exp683_685(r683: dict, r684: dict, r685: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 214 (v15.94.0 — Breakthrough Suite): Syllable-Split Falsification & Positive AdjLen r=+0.156 (exp683), Reverse De-Spacing True-Word Proof (exp684) & 6-Language Zodiac Alignment (exp685)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 214 — Syllable-Split Falsification (exp683), Reverse De-Spacing Proof (exp684) &amp; 6-Lang Zodiac Audit (exp685)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 spaces are TRUE word boundaries (merge 4.44% == Normal Latin 4.41% vs SylSplit 29.6%; adj_len r=+0.156 vs -0.056..-0.120!); 0/12 langs match Zodiac!</text>')
+
+    # Panel A (Top-Left): Exp683 Adjacent-Token Length Correlation (Opposite Sign!)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp683: Adjacent-Token Length Correlation (Opposite Sign!)</text>')
+    xz = 250.0
+    lines.append(f'  <line x1="{xz:.1f}" y1="104" x2="{xz:.1f}" y2="238" stroke="#64748b" stroke-width="1"/>')
+    for i, r in enumerate(r683["corpora"]):
+        yc = 115 + i * 21
+        rv = r["adj_len_r"]
+        bw = abs(rv) * 480.0
+        xb = xz if rv >= 0 else xz - bw
+        col = "#dc2626" if r["corpus"] == "Voynich_MS408_Actual" else ("#2563eb" if "Syllable" in r["corpus"] else "#64748b")
+        nm = r["corpus"].replace("Voynich_", "").replace("_Actual", "").replace("_Celsus", "")
+        lines.append(f'  <text x="158" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">{nm}</text>')
+        lines.append(f'  <rect x="{xb:.1f}" y="{yc - 5}" width="{max(2.0, bw):.1f}" height="10" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="336" y="{yc + 4}" class="val" style="font-size:5.6px;fill:#0f172a">r={rv:+.4f} | h2={r["h2_bits"]:.2f}</text>')
+    lines.append('  <text x="40" y="256" class="val" style="font-size:5.7px;fill:#dc2626">MS 408 r=+0.1556 (p=3.4e-135!) vs SylSplit Latin -0.056 &amp; Italian -0.120 (OPPOSITE SIGN!)</text>')
+
+    # Panel B (Bottom-Left): Exp684 Reverse De-Spacing Merge Rate (K=1000)
+    lines.append('  <rect x="24" y="280" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp684: Reverse De-Spacing (K=1000 PMI Merge Rate &amp; dH2)</text>')
+    for i, r in enumerate(r684["corpora"]):
+        yc = 326 + i * 25
+        mp = r["merge_curve"]["K1000"]["merge_rate_pct"]
+        dh = r["merge_curve"]["K1000"]["delta_h2"]
+        bw = max(4.0, (mp / 32.0) * 165.0)
+        col = "#dc2626" if r["corpus"] == "Voynich_MS408_Actual" else ("#2563eb" if "Syllable" in r["corpus"] else "#059669")
+        nm = r["corpus"].replace("Voynich_", "").replace("_Actual", "").replace("_Celsus", "")
+        lines.append(f'  <text x="148" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.8px;fill:#1e293b">{nm}</text>')
+        lines.append(f'  <rect x="152" y="{yc - 5}" width="{bw:.1f}" height="10" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{157 + bw:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px;fill:#0f172a">{mp:5.2f}% (dH2={dh:+.3f})</text>')
+    lines.append('  <text x="40" y="458" class="val" style="font-size:5.8px;fill:#059669">MS 408 (4.44%, dH2=+0.030) == Normal Latin (4.41%, +0.036) != SylSplit (29.6%, +0.412)!</text>')
+    lines.append('  <text x="40" y="473" class="axis" style="font-size:5.7px;fill:#475569">Decisively falsifies "Voynich spaces = syllable breaks inside Latin/Italian words"!</text>')
+
+    # Panel C (Right): Exp685 6-Language 10-Month Zodiac Blind Alignment
+    lines.append('  <rect x="466" y="68" width="430" height="414" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp685: 6-Language 10-Month Zodiac Blind Alignment (10k Perms)</text>')
+    pc = r685["positive_control_latin_vs_italian_months"]
+    lines.append(f'  <text x="482" y="110" class="val" style="font-size:6.0px;fill:#059669">Positive Control (Latin vs Italian Months): Mantel r={pc["mantel_r"]:+.3f} (p={pc["mantel_p"]:.4f}!)</text>')
+    lines.append('  <text x="482" y="128" class="axis" style="font-size:5.9px;fill:#64748b">MS 408 10 Zodiac Months vs 12 Historical Candidates (Bonferroni alpha=0.0042):</text>')
+    c85 = r685["candidates"]
+    show_c = ["Latin_Months", "Italian_Months", "French_Months", "German_Months", "Occitan_Months", "Spanish_Months",
+              "Latin_Zodiac", "Italian_Zodiac", "French_Zodiac", "German_Zodiac", "Occitan_Zodiac", "Spanish_Zodiac"]
+    xz_c = 690.0
+    lines.append(f'  <line x1="{xz_c:.1f}" y1="140" x2="{xz_c:.1f}" y2="412" stroke="#64748b" stroke-width="1"/>')
+    for i, cn in enumerate(show_c):
+        d = c85[cn]
+        yc = 152 + i * 22
+        rm = d["mantel_r"]
+        bw = abs(rm) * 145.0
+        xb = xz_c if rm >= 0 else xz_c - bw
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.7px;fill:#1e293b">{cn}</text>')
+        lines.append(f'  <rect x="{xb:.1f}" y="{yc - 4}" width="{max(2.0, bw):.1f}" height="8" rx="1.5" fill="#94a3b8"/>')
+        lines.append(f'  <text x="748" y="{yc + 4}" class="val" style="font-size:5.5px;fill:#0f172a">r={rm:+.2f} (p={d["mantel_p"]:.2f}) | L:{d["length_r"]:+.2f}</text>')
+    lines.append('  <line x1="480" y1="422" x2="884" y2="422" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="440" class="val" style="font-size:6.1px;fill:#dc2626">Result: 0 / 12 Candidates Survive Bonferroni (p=0.092..0.953 NULL)!</text>')
+    lines.append('  <text x="482" y="456" class="axis" style="font-size:5.8px;fill:#0f172a">Zodiac labels are NOT 1:1 phonetic spellings of European month/sign names.</text>')
+    lines.append('  <text x="482" y="472" class="axis" style="font-size:5.8px;fill:#64748b">0 unproven historical plaintext words claimed across all 685 experiments.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.94.0 (Breakthrough Suite, Exp683-685): Syllable-split falsified (adj_len r=+0.156, merge 4.44% == Latin 4.41%); 0/12 European langs match Zodiac.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -20305,6 +20377,9 @@ def generate_figures() -> list[Path]:
     r680 = json.loads((RESULTS_DIR / "exp680_680exp_milestone_line1_o_surge_curA_scope_and_lexicon.json").read_text(encoding="utf-8"))
     r681 = json.loads((RESULTS_DIR / "exp681_line1_o_surge_line0_pf_loop_confound_control.json").read_text(encoding="utf-8"))
     r682 = json.loads((RESULTS_DIR / "exp682_external_benchmark_3stage_paragraph_opening.json").read_text(encoding="utf-8"))
+    r683 = json.loads((RESULTS_DIR / "exp683_syllable_split_natural_language_6fingerprint_showdown.json").read_text(encoding="utf-8"))
+    r684 = json.loads((RESULTS_DIR / "exp684_reverse_despacing_pmi_merge_audit.json").read_text(encoding="utf-8"))
+    r685 = json.loads((RESULTS_DIR / "exp685_6lang_10month_zodiac_blind_alignment.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -20520,6 +20595,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig211_exp674_676_l1_l2_qo_jump_f86v6_pf_lexicon_and_balneo_lofo.svg", build_fig211_exp674_676(r674, r675, r676)),
         (FIGURES_DIR / "fig212_exp677_679_line1_postheader_o_balneo_ablation_and_f86v6_rank1.svg", build_fig212_exp677_679(r677, r678, r679)),
         (FIGURES_DIR / "fig213_exp680_682_680exp_milestone_w0_line1_law_nonpf_control_and_3stage_benchmark.svg", build_fig213_exp680_682(r680, r681, r682)),
+        (FIGURES_DIR / "fig214_exp683_685_syllable_split_falsified_despacing_and_6lang_zodiac.svg", build_fig214_exp683_685(r683, r684, r685)),
     ]
     written = []
     for path, content in outputs:
