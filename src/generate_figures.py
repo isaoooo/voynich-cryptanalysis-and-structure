@@ -20563,6 +20563,79 @@ def build_fig224_exp713_715(r713: dict, r714: dict, r715: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig225_exp716_718(r716: dict, r717: dict, r718: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 225 (225-Figure Milestone): Within-Paragraph Same-Line Pairing (exp716), Top-30 Stripped Content-Bag Network (exp717) & Pure Content-Stem Physical Anchor Test (exp718)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 225 (225-Fig Milestone) — Within-Para Pairing (exp716), NoTop30 Network (exp717) &amp; Physical Anchors (exp718)</text>')
+    lines.append('  <text x="28" y="53" class="note">CurB same-line pairing survives within-paragraph (z=+4.81, CurA null); NoTop30 pulls Latin #2 above SelfCite; Pharma Lf 3-sec bridge holds (OR=4.51) while 1:1 folio &amp; Zodiac calendar are null.</text>')
+
+    # Panel A (Top-Left): Exp716 Within-Paragraph Same-Line Pairing
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp716: Within-Paragraph Same-Line Stem Pairing (z)</text>')
+    r716_res = r716["results"]
+    a_rows = [
+        ("Currier B (94p)", r716_res["Currier_B"]["perm_z"], f"z={r716_res['Currier_B']['perm_z']:+.2f} (exc {r716_res['Currier_B']['excess_above_folio_bag']:+.3f}, p=0.012)", "#059669"),
+        ("All MS408 (236p)", r716_res["All"]["perm_z"], f"z={r716_res['All']['perm_z']:+.2f} (exc {r716_res['All']['excess_above_folio_bag']:+.3f}, p=0.012)", "#2563eb"),
+        ("Currier A (133p)", r716_res["Currier_A"]["perm_z"], f"z={r716_res['Currier_A']['perm_z']:+.2f} (p=0.086 NULL)", "#64748b"),
+    ]
+    ax0 = 140.0
+    for idx, (lbl, zv, txt, col) in enumerate(a_rows):
+        yc = 122 + idx * 32
+        bw = min(max(zv * 24.0, 6.0), 140.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="236" class="axis" style="font-size:7.3px;fill:#334155">Unordered same-line stem pairing is Currier-B-specific within paragraphs (CurA NULL).</text>')
+
+    # Panel B (Bottom-Left): Exp717 NoTop30 Content-Bag 4D Distance
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp717: Top-30 Stripped Content-Bag 4D Distance</text>')
+    bx0 = 148.0
+    for idx, cr in enumerate(r717["ranked_closest_to_ms408"][:4]):
+        yc = 326 + idx * 25
+        d = cr["dist_4d_to_ms408"]
+        bw = min(max(d * 38.0, 6.0), 130.0)
+        col = "#d97706" if "FlatZipf" in cr["name"] else ("#2563eb" if "Latin_5Works" in cr["name"] else "#64748b")
+        snm = cr["name"].replace("_NoTop30", "").replace("Procedural_", "").replace("Real_", "").replace("SelfCitation_", "")
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">{escape(snm)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">d={d:.2f} | NN={cr["nn_max_cosine"]:.2f} Br={cr["bridge_stem_pct"]:.0f}%</text>')
+    lines.append('  <text x="40" y="446" class="axis" style="font-size:7.2px;fill:#334155">NoTop30 pulls Latin 5-Works to #2 (1.79 &lt; TS 1.87), yet MS408 Br=98.8% stays near Zipf.</text>')
+
+    # Panel C (Right): Exp718 Pure Content-Stem Physical Anchors
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp718 (225-Fig): Pure Content Stems on Physical Anchors</text>')
+    tA = r718["testA_pharma_lf_pure_content"]
+    tB = r718["testB_zodiac_lz_pure_content"]
+    c_rows = [
+        ("Pharma Lf 3-Sec Bridge", tA["lf_both_pct"] / 100.0, f"{tA['lf_both_pct']:.1f}% vs {tA['non_lf_both_pct']:.1f}% (OR={tA['triangle_fisher_or']:.2f}, p=2.6e-5)", "#059669"),
+        ("Pharma->Herbal 1:1 Folio", tA["folio_match_obs_jacc"] * 5.0, f"obs={tA['folio_match_obs_jacc']:.4f} vs null={tA['folio_match_null_jacc']:.4f} (p=0.55 NULL)", "#dc2626"),
+        ("Zodiac Adj-Month Share", max(tB["adj_month_obs_jacc"] * 10.0, 0.05), f"obs={tB['adj_month_obs_jacc']:.4f} vs null={tB['adj_month_null_jacc']:.4f} (p=0.78 NULL)", "#dc2626"),
+        ("Zodiac Solstice Split", 0.05, f"gap={tB['solstice_gap']:+.4f} (perm p={tB['solstice_perm_p']:.2f} NULL)", "#dc2626"),
+    ]
+    cx0 = 626.0
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 132 + idx * 46
+        bw = min(max(rv * 110.0, 6.0), 115.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="330" x2="882" y2="330" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="352" class="subtitle" style="font-size:9px">225-Figure Milestone Physical-Anchor Verdict:</text>')
+    lines.append('  <text x="482" y="374" class="axis" style="font-size:7.2px;fill:#059669">• CONFIRMED: Pharma @Lf pure content stems strongly bridge Herbal-A &amp; Q20 (OR=4.51).</text>')
+    lines.append('  <text x="482" y="394" class="axis" style="font-size:7.2px;fill:#dc2626">• FALSIFIED: 1-to-1 Pharma-&gt;Herbal folio species matching is NULL (p=0.55).</text>')
+    lines.append('  <text x="482" y="414" class="axis" style="font-size:7.2px;fill:#dc2626">• FALSIFIED: Zodiac @Lz pure content stems show zero calendar/solstice structure (p=0.77).</text>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 718 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.105.0 (225-Fig Milestone, Exp716-718): CurB same-line pairing survives within-para; Pharma Lf bridges Herbal/Q20 as shared core vocab, not 1:1 folio plant names.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21267,6 +21340,9 @@ def generate_figures() -> list[Path]:
     r713 = json.loads((RESULTS_DIR / "exp713_line_edge_stems_cross_section_universality.json").read_text(encoding="utf-8"))
     r714 = json.loads((RESULTS_DIR / "exp714_unordered_same_line_stem_cooccurrence_beyond_folio_bag.json").read_text(encoding="utf-8"))
     r715 = json.loads((RESULTS_DIR / "exp715_meaningful_encyclopedia_bag_vs_procedural_bag_network.json").read_text(encoding="utf-8"))
+    r716 = json.loads((RESULTS_DIR / "exp716_within_paragraph_control_of_sameline_stem_cooccurrence.json").read_text(encoding="utf-8"))
+    r717 = json.loads((RESULTS_DIR / "exp717_top30_function_stem_stripped_content_bag_network.json").read_text(encoding="utf-8"))
+    r718 = json.loads((RESULTS_DIR / "exp718_pure_content_stem_physical_anchor_test_pharma_and_zodiac.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -21493,6 +21569,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig222_exp707_709_interior_stem_order_shared_ab_and_12sys_map.svg", build_fig222_exp707_709(r707, r708, r709)),
         (FIGURES_DIR / "fig223_exp710_712_710exp_milestone_sparsity_edge_and_paradox.svg", build_fig223_exp710_712(r710, r711, r712)),
         (FIGURES_DIR / "fig224_exp713_715_edge_univ_sameline_and_bag_network.svg", build_fig224_exp713_715(r713, r714, r715)),
+        (FIGURES_DIR / "fig225_exp716_718_225fig_milestone_para_notop30_and_anchors.svg", build_fig225_exp716_718(r716, r717, r718)),
     ]
     written = []
     for path, content in outputs:

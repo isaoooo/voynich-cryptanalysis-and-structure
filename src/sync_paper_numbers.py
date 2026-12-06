@@ -593,6 +593,9 @@ def sync_paper_numbers() -> Path:
     r713 = load("exp713_line_edge_stems_cross_section_universality.json")
     r714 = load("exp714_unordered_same_line_stem_cooccurrence_beyond_folio_bag.json")
     r715 = load("exp715_meaningful_encyclopedia_bag_vs_procedural_bag_network.json")
+    r716 = load("exp716_within_paragraph_control_of_sameline_stem_cooccurrence.json")
+    r717 = load("exp717_top30_function_stem_stripped_content_bag_network.json")
+    r718 = load("exp718_pure_content_stem_physical_anchor_test_pharma_and_zodiac.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1353,6 +1356,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenOneThreeWZeroR}}{{{r713['summary']['mean_cross_sec_w0_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSevenOneFourLineZ}}{{{r714['summary']['ms408_perm_z']:+.2f}}}",
         f"\\newcommand{{\\ExpSevenOneFiveLatD}}{{{r715['summary']['latin_5works_d4d']:.3f}}}",
+        f"\\newcommand{{\\ExpSevenOneSixCurBZ}}{{{r716['summary']['curB_within_para_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpSevenOneSevenLatD}}{{{r717['summary']['latin_5works_d4d']:.3f}}}",
+        f"\\newcommand{{\\ExpSevenOneEightTriOr}}{{{r718['summary']['pharma_triangle_or']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

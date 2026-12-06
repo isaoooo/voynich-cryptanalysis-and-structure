@@ -664,6 +664,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r713 = load("exp713_line_edge_stems_cross_section_universality.json")
     r714 = load("exp714_unordered_same_line_stem_cooccurrence_beyond_folio_bag.json")
     r715 = load("exp715_meaningful_encyclopedia_bag_vs_procedural_bag_network.json")
+    r716 = load("exp716_within_paragraph_control_of_sameline_stem_cooccurrence.json")
+    r717 = load("exp717_top30_function_stem_stripped_content_bag_network.json")
+    r718 = load("exp718_pure_content_stem_physical_anchor_test_pharma_and_zodiac.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1935,6 +1938,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp713_balneo_vs_stars_w0_stem_spearman", "positive_claim", float(r713["summary"]["balneo_vs_stars_w0_p"])),
         ("exp713_herbalA_vs_stars_w0_stem_spearman", "positive_claim", float(r713["summary"]["herbalA_vs_stars_w0_p"])),
         ("exp714_ms408_same_line_stem_coocc_perm", "positive_claim", float(r714["summary"]["ms408_perm_p"])),
+        ("exp716_curB_within_para_sameline_coocc_perm", "positive_claim", float(r716["results"]["Currier_B"]["perm_p"])),
+        ("exp718_pharma_lf_pure_content_3sec_bridge_fisher", "positive_claim", float(r718["summary"]["pharma_triangle_p"])),
+        ("exp718_pharma_folio_1to1_match_null", "null_control", float(r718["summary"]["pharma_folio_match_p"])),
+        ("exp718_zodiac_adj_month_content_null", "null_control", float(r718["summary"]["zodiac_adj_month_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

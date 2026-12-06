@@ -332,6 +332,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (711, 713, "derived_from", "Cross-section universality of line-edge stems: 10-pair mean w_0 r=+0.528, w_Last r=+0.436 (Balneo vs Stars w_0 r=+0.580 p=1.2e-5)"),
     (710, 714, "derived_from", "Unordered same-line interior stem co-occurrence above folio shuffle: real (exc=+0.066, z=+3.51, p=0.012) yet 5-13x weaker than Latin Apicius (+0.327) & Macer (+0.857)"),
     (712, 715, "synthesizes", "Folio-bag network geometry showdown: MS408 matches Latin 5-Works on kNN_C (0.308 vs 0.301) & EffV (0.909), yet high NN_cos (0.452) & Bridge (97.4%) place it closer to Flat Zipf (1.074) & Self-Citation (1.467) than Latin (2.011)"),
+    (714, 716, "derived_from", "Within-paragraph control of unordered same-line stem pairing: survives strictly within paragraphs in Currier B (z=+4.81, p=0.012; All z=+3.91) while Currier A is null (p=0.086)"),
+    (715, 717, "derived_from", "Top-30 function-stem stripped content-bag network: pulls Real Latin 5-Works to #2 (1.785 ahead of Self-Citation 1.873), while MS408 Br=98.8% stays closest to FlatZipf (1.356)"),
+    (717, 718, "synthesizes", "225-Fig Milestone pure content-stem physical anchor test: Pharma @Lf pure content stems bridge Herbal-A & Q20 (OR=4.51, p=2.6e-5), while 1:1 Pharma->Herbal folio match (p=0.55) & Zodiac @Lz calendar/solstice (p=0.77-0.78) are null"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

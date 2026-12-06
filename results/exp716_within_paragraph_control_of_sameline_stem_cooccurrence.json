@@ -1,0 +1,139 @@
+{
+  "experiment": "Exp716_Within_Paragraph_Control_of_SameLine_Stem_Cooccurrence",
+  "results": {
+    "All": {
+      "name": "MS408_WithinPara_All",
+      "n_folios": 236,
+      "n_valid_pairs": 1158,
+      "obs_coocc_score": 1.0488,
+      "folio_shuf_mean": 0.9857,
+      "excess_above_folio_bag": 0.0631,
+      "perm_z": 3.91,
+      "perm_p": 0.0123,
+      "top5_pairs": [
+        {
+          "pair": "pch+p",
+          "lift": 4.44,
+          "obs": 17,
+          "exp": 3.8
+        },
+        {
+          "pair": "q+lsh",
+          "lift": 2.9,
+          "obs": 9,
+          "exp": 3.1
+        },
+        {
+          "pair": "ed+eed",
+          "lift": 2.73,
+          "obs": 12,
+          "exp": 4.4
+        },
+        {
+          "pair": "lch+eck",
+          "lift": 2.59,
+          "obs": 12,
+          "exp": 4.6
+        },
+        {
+          "pair": "lch+eed",
+          "lift": 2.55,
+          "obs": 11,
+          "exp": 4.3
+        }
+      ]
+    },
+    "Currier_A": {
+      "name": "MS408_WithinPara_CurA",
+      "n_folios": 133,
+      "n_valid_pairs": 479,
+      "obs_coocc_score": 0.8844,
+      "folio_shuf_mean": 0.8527,
+      "excess_above_folio_bag": 0.0317,
+      "perm_z": 1.34,
+      "perm_p": 0.0864,
+      "top5_pairs": [
+        {
+          "pair": "al+air",
+          "lift": 3.35,
+          "obs": 13,
+          "exp": 3.9
+        },
+        {
+          "pair": "t+kch",
+          "lift": 2.73,
+          "obs": 12,
+          "exp": 4.4
+        },
+        {
+          "pair": "a+ck",
+          "lift": 2.52,
+          "obs": 8,
+          "exp": 3.2
+        },
+        {
+          "pair": "o+eod",
+          "lift": 2.51,
+          "obs": 8,
+          "exp": 3.2
+        },
+        {
+          "pair": "al+l",
+          "lift": 2.44,
+          "obs": 8,
+          "exp": 3.3
+        }
+      ]
+    },
+    "Currier_B": {
+      "name": "MS408_WithinPara_CurB",
+      "n_folios": 94,
+      "n_valid_pairs": 997,
+      "obs_coocc_score": 0.9007,
+      "folio_shuf_mean": 0.811,
+      "excess_above_folio_bag": 0.0897,
+      "perm_z": 4.81,
+      "perm_p": 0.0123,
+      "top5_pairs": [
+        {
+          "pair": "pch+fch",
+          "lift": 4.23,
+          "obs": 13,
+          "exp": 3.1
+        },
+        {
+          "pair": "pch+p",
+          "lift": 4.17,
+          "obs": 15,
+          "exp": 3.6
+        },
+        {
+          "pair": "o+kch",
+          "lift": 2.84,
+          "obs": 9,
+          "exp": 3.2
+        },
+        {
+          "pair": "lke+eeo",
+          "lift": 2.55,
+          "obs": 8,
+          "exp": 3.1
+        },
+        {
+          "pair": "or+aii",
+          "lift": 2.51,
+          "obs": 13,
+          "exp": 5.2
+        }
+      ]
+    }
+  },
+  "summary": {
+    "all_within_para_exc": 0.0631,
+    "all_within_para_z": 3.91,
+    "all_within_para_p": 0.0123,
+    "curA_within_para_z": 1.34,
+    "curB_within_para_z": 4.81
+  },
+  "historical_plaintext_words_claimed": 0
+}

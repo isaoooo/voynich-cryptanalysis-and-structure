@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 715,
+  "n_experiments_indexed": 718,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Within_Paragraph_Control_of_SameLine_Stem_Cooccurrence",
-      "title_ja": "疑問1：【堅実1・`Exp714` の同一行語幹同居（`z=+3.51`）は段落単位の話題変化を統制しても残るか？・W1/W2】ページ内シャッフルではなく「同一段落内シャッフル」で再検証し、1行単位の語幹組み合わせが本物か段落話題の反映かを切り分ける。（W1/W2）",
-      "why_new_ja": "1行が独立した項目セットなのか、段落単位の語彙袋なのかを確定できる。"
+      "id": "Q1_CurrierB_WithinPara_SameLine_Top_Stem_Pairs_OddEven",
+      "title_ja": "疑問1：【堅実1・Currier B の段落内同一行ペア（`z=+4.81`）を生む具体的な語幹ペア上位10組と奇数→偶数再現性・W1/W2】`Exp716` でB方言にのみ段落内の同一行語幹ペアが残った。どの語幹ペアが駆動しており、未知ページでも再現するかを確認する。（W1/W2）",
+      "why_new_ja": "1行の中に一緒に書かれやすい具体的な語幹セットの正体を特定できる。"
     },
     {
-      "id": "Q2_Top30_FunctionStem_Stripped_Content_Bag_Network",
-      "title_ja": "疑問2：【堅実2・上位30個の機能語幹を除いた「純粋内容語幹」でページ間ネットワークを再測定・W1/W3】`Exp715` で MS 408 のページ類似度（`0.452`）と橋渡し率（`97.4%`）がラテン百科事典より高すぎた原因が上位30機能語幹の霧なのか、それとも内容語幹自体が手続き的かを確認する。（W1/W3）",
-      "why_new_ja": "高頻度機能語の霧を剥がしたあとに百科事典的な内容語ネットワークが現れるかを直接測れる。"
+      "id": "Q2_Anatomy_of_24_Pharma_Lf_Pure_Content_Bridge_Stems",
+      "title_ja": "疑問2：【堅実2・薬学 `@Lf` の純粋内容語幹24個（3セクション橋渡し `OR=4.51`）は「汎用カテゴリ語」か「希少種名」か？・W3/W4】`Exp718` で `@Lf` が薬草AとQ20を強く橋渡しする一方、1対1ページ一致はゼロだった。24個の語幹の出現ページ数と役割を解剖し、なぜ1対1にならないのかを確定する。（W3/W4）",
+      "why_new_ja": "薬学ラベルが「個別植物名」ではなく「共通の部位・分類語」である仮説を直接検証できる。"
     },
     {
-      "id": "Q3_Pure_Content_Stem_Physical_Anchor_Test_Pharma_and_Zodiac",
-      "title_ja": "疑問3：【核心検証・選択的コンマ結合＋上位30機能語幹除去後の「純粋内容語幹」で図版ラベル（薬学 `Lf`・黄道 `Lz`）と本文の直接対応を再検証・W3/W4】高頻度機能語の霧と狭い空白ノイズを両方取り除いた純粋内容語幹で、薬学ミニチュア植物ラベル↔薬草ページ・レシピ段落の対応や、黄道ラベルの月順対応が浮上するかを直接テストする。（W3/W4）",
-      "why_new_ja": "ノイズと機能語の霧を剥がした一番きれいな内容語幹で、物理図版との意味対応（解読の入口）を直接叩ける。"
+      "id": "Q3_720Exp_Adversarial_Hoax_vs_SharedLexicon_Architecture_Showdown",
+      "title_ja": "疑問3：【核心検証・720実験節目 — 最強の無意味手続き生成（Hoax）は `Exp712`＋`Exp716`＋`Exp718` の全6条件を同時に再現できるか？・W1/W3】これまでの検証で判明した全6制約（改行リセット・語長連動・行内語幹語順ゼロ・B方言段落内同一行ペア `z=+4.81`・薬学 `@Lf` 3セクション橋渡し `OR=4.51`・書記横断共通性）に対し、無意味な手続き生成モデルと「共有語彙参照つきの構造化記録」を真っ向対決させる。（W1/W3）",
+      "why_new_ja": "「意味のない巧妙な偽書・手続き生成」でどこまで説明でき、どこから説明不能になるかの境界線を確定できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -20529,6 +20529,81 @@
       "title": "Exp715_Meaningful_Encyclopedia_Bag_vs_Procedural_Bag_Network",
       "headline": "Exp715 (Core Decipherment/Origin Bet) Meaningful Encyclopedia Topic-Bag Network vs. Meaningless Procedural Topic-Bag Network",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 716,
+      "exp_id": "Exp716",
+      "script": "src/exp716_within_paragraph_control_of_sameline_stem_cooccurrence.py",
+      "result_json": "results/exp716_within_paragraph_control_of_sameline_stem_cooccurrence.json",
+      "figure": "Fig. 225",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp716_Within_Paragraph_Control_of_SameLine_Stem_Cooccurrence",
+      "headline": "Exp716 (Solid 1): Does Exp714's Weak Same-Line Interior Stem Pairing (z = +3.51) Survive Strictly WITHIN-PARAGRAPH Re-Dealing?",
+      "fdr_tests": [
+        {
+          "test_id": "exp716_curB_within_para_sameline_coocc_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0123,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 717,
+      "exp_id": "Exp717",
+      "script": "src/exp717_top30_function_stem_stripped_content_bag_network.py",
+      "result_json": "results/exp717_top30_function_stem_stripped_content_bag_network.json",
+      "figure": "Fig. 225",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp717_Top30_FunctionStem_Stripped_Content_Bag_Network",
+      "headline": "Exp717 (Solid 2): Does Stripping Top-30 Function Stems Reveal an Encyclopedia-Like Content-Stem Network in MS 408?",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 718,
+      "exp_id": "Exp718",
+      "script": "src/exp718_pure_content_stem_physical_anchor_test_pharma_and_zodiac.py",
+      "result_json": "results/exp718_pure_content_stem_physical_anchor_test_pharma_and_zodiac.json",
+      "figure": "Fig. 225",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp718_Pure_Content_Stem_Physical_Anchor_Test_Pharma_and_Zodiac",
+      "headline": "Exp718 (225-Figure Milestone — Core Physical-Anchor Test on Pure Content Stems) After Removing BOTH Narrow-Comma Noise (Selective-ZL Fusion) AND Top-30 Function-Stem Fog,",
+      "fdr_tests": [
+        {
+          "test_id": "exp718_pharma_lf_pure_content_3sec_bridge_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.630639390983331e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp718_pharma_folio_1to1_match_null",
+          "role": "null_control",
+          "raw_p": 0.5469,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp718_zodiac_adj_month_content_null",
+          "role": "null_control",
+          "raw_p": 0.7841,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

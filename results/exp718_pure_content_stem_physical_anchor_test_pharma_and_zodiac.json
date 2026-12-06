@@ -1,0 +1,34 @@
+{
+  "experiment": "Exp718_Pure_Content_Stem_Physical_Anchor_Test_Pharma_and_Zodiac",
+  "testA_pharma_lf_pure_content": {
+    "n_lf_pure_stems_in_univ": 36,
+    "lf_in_both_herbalA_and_q20": 24,
+    "lf_both_pct": 66.67,
+    "non_lf_both_pct": 30.71,
+    "triangle_fisher_or": 4.51,
+    "triangle_fisher_p": 2.630639390983331e-05,
+    "folio_match_obs_jacc": 0.0722,
+    "folio_match_null_jacc": 0.073,
+    "folio_match_z": -0.18,
+    "folio_match_p": 0.5469
+  },
+  "testB_zodiac_lz_pure_content": {
+    "n_months": 10,
+    "adj_month_obs_jacc": 0.0128,
+    "adj_month_null_jacc": 0.0203,
+    "adj_month_z": -0.85,
+    "adj_month_p": 0.7841,
+    "solstice_gap": -0.0059,
+    "solstice_perm_p": 0.7676
+  },
+  "summary": {
+    "pharma_triangle_or": 4.51,
+    "pharma_triangle_p": 2.630639390983331e-05,
+    "pharma_folio_match_z": -0.18,
+    "pharma_folio_match_p": 0.5469,
+    "zodiac_adj_month_z": -0.85,
+    "zodiac_adj_month_p": 0.7841,
+    "zodiac_solstice_p": 0.7676
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,0 +1,80 @@
+{
+  "experiment": "Exp717_Top30_FunctionStem_Stripped_Content_Bag_Network",
+  "target_ms408": {
+    "name": "MS408_ContentStems_NoTop30",
+    "n_pages": 111,
+    "vocab_V": 2192,
+    "knn5_clustering": 0.305,
+    "nn_max_cosine": 0.323,
+    "bridge_stem_pct": 98.8,
+    "idf_std": 0.685,
+    "eff_vocab_ratio": 0.916,
+    "dist_4d_to_ms408": 0.0
+  },
+  "ranked_closest_to_ms408": [
+    {
+      "name": "Procedural_FlatZipf_NoTop30",
+      "n_pages": 87,
+      "vocab_V": 1709,
+      "knn5_clustering": 0.206,
+      "nn_max_cosine": 0.265,
+      "bridge_stem_pct": 99.6,
+      "idf_std": 0.697,
+      "eff_vocab_ratio": 0.991,
+      "dist_4d_to_ms408": 1.356
+    },
+    {
+      "name": "Real_Latin_5Works_NoTop30",
+      "n_pages": 329,
+      "vocab_V": 9613,
+      "knn5_clustering": 0.286,
+      "nn_max_cosine": 0.218,
+      "bridge_stem_pct": 83.1,
+      "idf_std": 0.757,
+      "eff_vocab_ratio": 0.914,
+      "dist_4d_to_ms408": 1.785
+    },
+    {
+      "name": "SelfCitation_TS_NoTop30",
+      "n_pages": 62,
+      "vocab_V": 883,
+      "knn5_clustering": 0.345,
+      "nn_max_cosine": 0.415,
+      "bridge_stem_pct": 84.6,
+      "idf_std": 0.74,
+      "eff_vocab_ratio": 0.775,
+      "dist_4d_to_ms408": 1.873
+    },
+    {
+      "name": "Real_Latin_Macer_NoTop30",
+      "n_pages": 88,
+      "vocab_V": 2951,
+      "knn5_clustering": 0.111,
+      "nn_max_cosine": 0.196,
+      "bridge_stem_pct": 0.0,
+      "idf_std": 0.574,
+      "eff_vocab_ratio": 0.969,
+      "dist_4d_to_ms408": 3.11
+    },
+    {
+      "name": "Procedural_5Sec_NoTop30",
+      "n_pages": 193,
+      "vocab_V": 2497,
+      "knn5_clustering": 0.435,
+      "nn_max_cosine": 0.19,
+      "bridge_stem_pct": 92.0,
+      "idf_std": 0.652,
+      "eff_vocab_ratio": 0.621,
+      "dist_4d_to_ms408": 3.151
+    }
+  ],
+  "summary": {
+    "rank1_closest": "Procedural_FlatZipf_NoTop30",
+    "rank1_d4d": 1.356,
+    "latin_5works_d4d": 1.785,
+    "flat_zipf_d4d": 1.356,
+    "ms408_nn_cos_notop30": 0.323,
+    "ms408_bridge_pct_notop30": 98.8
+  },
+  "historical_plaintext_words_claimed": 0
+}

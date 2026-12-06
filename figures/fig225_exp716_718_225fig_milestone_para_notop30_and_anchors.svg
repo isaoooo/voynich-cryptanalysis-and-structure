@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 225 (225-Figure Milestone): Within-Paragraph Same-Line Pairing (exp716), Top-30 Stripped Content-Bag Network (exp717) &amp; Pure Content-Stem Physical Anchor Test (exp718)">
+  <title>Figure 225 (225-Figure Milestone): Within-Paragraph Same-Line Pairing (exp716), Top-30 Stripped Content-Bag Network (exp717) &amp; Pure Content-Stem Physical Anchor Test (exp718)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 225 (225-Fig Milestone) — Within-Para Pairing (exp716), NoTop30 Network (exp717) &amp; Physical Anchors (exp718)</text>
+  <text x="28" y="53" class="note">CurB same-line pairing survives within-paragraph (z=+4.81, CurA null); NoTop30 pulls Latin #2 above SelfCite; Pharma Lf 3-sec bridge holds (OR=4.51) while 1:1 folio &amp; Zodiac calendar are null.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp716: Within-Paragraph Same-Line Stem Pairing (z)</text>
+  <text x="132.0" y="126" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Currier B (94p)</text>
+  <rect x="140.0" y="117" width="115.4" height="11" rx="2" fill="#059669"/>
+  <text x="260.4" y="126" class="val" style="font-size:7.2px">z=+4.81 (exc +0.090, p=0.012)</text>
+  <text x="132.0" y="158" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">All MS408 (236p)</text>
+  <rect x="140.0" y="149" width="93.8" height="11" rx="2" fill="#2563eb"/>
+  <text x="238.8" y="158" class="val" style="font-size:7.2px">z=+3.91 (exc +0.063, p=0.012)</text>
+  <text x="132.0" y="190" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">Currier A (133p)</text>
+  <rect x="140.0" y="181" width="32.2" height="11" rx="2" fill="#64748b"/>
+  <text x="177.2" y="190" class="val" style="font-size:7.2px">z=+1.34 (p=0.086 NULL)</text>
+  <text x="40" y="236" class="axis" style="font-size:7.3px;fill:#334155">Unordered same-line stem pairing is Currier-B-specific within paragraphs (CurA NULL).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp717: Top-30 Stripped Content-Bag 4D Distance</text>
+  <text x="140.0" y="330" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">FlatZipf</text>
+  <rect x="148.0" y="321" width="51.5" height="10" rx="2" fill="#d97706"/>
+  <text x="204.5" y="330" class="val" style="font-size:7.1px">d=1.36 | NN=0.27 Br=100%</text>
+  <text x="140.0" y="355" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Latin_5Works</text>
+  <rect x="148.0" y="346" width="67.8" height="10" rx="2" fill="#2563eb"/>
+  <text x="220.8" y="355" class="val" style="font-size:7.1px">d=1.78 | NN=0.22 Br=83%</text>
+  <text x="140.0" y="380" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">TS</text>
+  <rect x="148.0" y="371" width="71.2" height="10" rx="2" fill="#64748b"/>
+  <text x="224.2" y="380" class="val" style="font-size:7.1px">d=1.87 | NN=0.41 Br=85%</text>
+  <text x="140.0" y="405" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Latin_Macer</text>
+  <rect x="148.0" y="396" width="118.2" height="10" rx="2" fill="#64748b"/>
+  <text x="271.2" y="405" class="val" style="font-size:7.1px">d=3.11 | NN=0.20 Br=0%</text>
+  <text x="40" y="446" class="axis" style="font-size:7.2px;fill:#334155">NoTop30 pulls Latin 5-Works to #2 (1.79 &lt; TS 1.87), yet MS408 Br=98.8% stays near Zipf.</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp718 (225-Fig): Pure Content Stems on Physical Anchors</text>
+  <text x="618.0" y="136" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Pharma Lf 3-Sec Bridge</text>
+  <rect x="626.0" y="126" width="73.3" height="12" rx="2" fill="#059669"/>
+  <text x="704.3" y="136" class="val" style="font-size:6.8px">66.7% vs 30.7% (OR=4.51, p=2.6e-5)</text>
+  <text x="618.0" y="182" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Pharma-&gt;Herbal 1:1 Folio</text>
+  <rect x="626.0" y="172" width="39.7" height="12" rx="2" fill="#dc2626"/>
+  <text x="670.7" y="182" class="val" style="font-size:6.8px">obs=0.0722 vs null=0.0730 (p=0.55 NULL)</text>
+  <text x="618.0" y="228" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Zodiac Adj-Month Share</text>
+  <rect x="626.0" y="218" width="14.1" height="12" rx="2" fill="#dc2626"/>
+  <text x="645.1" y="228" class="val" style="font-size:6.8px">obs=0.0128 vs null=0.0203 (p=0.78 NULL)</text>
+  <text x="618.0" y="274" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Zodiac Solstice Split</text>
+  <rect x="626.0" y="264" width="6.0" height="12" rx="2" fill="#dc2626"/>
+  <text x="637.0" y="274" class="val" style="font-size:6.8px">gap=-0.0059 (perm p=0.77 NULL)</text>
+  <line x1="480" y1="330" x2="882" y2="330" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="352" class="subtitle" style="font-size:9px">225-Figure Milestone Physical-Anchor Verdict:</text>
+  <text x="482" y="374" class="axis" style="font-size:7.2px;fill:#059669">• CONFIRMED: Pharma @Lf pure content stems strongly bridge Herbal-A &amp; Q20 (OR=4.51).</text>
+  <text x="482" y="394" class="axis" style="font-size:7.2px;fill:#dc2626">• FALSIFIED: 1-to-1 Pharma-&gt;Herbal folio species matching is NULL (p=0.55).</text>
+  <text x="482" y="414" class="axis" style="font-size:7.2px;fill:#dc2626">• FALSIFIED: Zodiac @Lz pure content stems show zero calendar/solstice structure (p=0.77).</text>
+  <text x="482" y="440" class="axis" style="font-size:7.0px;fill:#64748b">0 historical plaintext words claimed across all 718 experiments.</text>
+  <text x="28" y="498" class="note">v15.105.0 (225-Fig Milestone, Exp716-718): CurB same-line pairing survives within-para; Pharma Lf bridges Herbal/Q20 as shared core vocab, not 1:1 folio plant names.</text>
+</svg>
