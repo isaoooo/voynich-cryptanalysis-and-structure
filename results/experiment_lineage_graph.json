@@ -1,19 +1,19 @@
 {
-  "version": "15.54.0",
+  "version": "15.55.0",
   "is_dag_verified": true,
-  "n_nodes": 565,
-  "n_edges": 810,
+  "n_nodes": 568,
+  "n_edges": 814,
   "status_counts": {
-    "refuted": 39,
-    "supported": 440,
+    "refuted": 40,
+    "supported": 442,
     "null": 69,
     "partial": 17
   },
   "edge_relation_counts": {
-    "derived_from": 679,
-    "refutes": 13,
+    "derived_from": 680,
+    "refutes": 15,
     "synthesizes": 96,
-    "narrows": 22
+    "narrows": 23
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -12917,6 +12917,11 @@
           "exp_id": "Exp402",
           "exp_num": 402,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp568",
+          "exp_num": 568,
+          "relation": "derived_from"
         }
       ]
     },
@@ -15796,7 +15801,7 @@
         {
           "exp_id": "Exp565",
           "exp_num": 565,
-          "relation": "derived_from"
+          "relation": "refutes"
         }
       ]
     },
@@ -18845,7 +18850,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp567",
+          "exp_num": 567,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp564",
@@ -18868,7 +18879,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp566",
+          "exp_num": 566,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp565",
@@ -18881,15 +18898,15 @@
         "A_Cipher_and_Language",
         "D_Word_Anatomy"
       ],
-      "status": "partial",
-      "status_reason": "Double-centered zero-diag 6!=720 bijection hits blind Even on Apicius (r=+0.542, p=0.0125), Macer (+0.547), AND Vitruvius NegCtrl (+0.546, p=0.011) equally — generic Latin Verb/Noun flow, not recipe-specific",
+      "status": "refuted",
+      "status_reason": "REFUTED by Exp568 Part A: Shuffled Italian NegCtrl scores blind Even r=+0.678 (rank 2/720, p=0.0028) due to Laplace-smoothed 6x6 frequency-hierarchy alignment transferring Odd->Even",
       "figure": "Fig. 174",
       "script": "src/exp565_torture_tested_6suffix_to_latin_inflection_720bijection.py",
       "parents": [
         {
           "exp_id": "Exp480",
           "exp_num": 480,
-          "relation": "derived_from"
+          "relation": "refutes"
         },
         {
           "exp_id": "Exp482",
@@ -18900,6 +18917,88 @@
           "exp_id": "Exp562",
           "exp_num": 562,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp568",
+          "exp_num": 568,
+          "relation": "refutes"
+        }
+      ]
+    },
+    {
+      "id": "Exp566",
+      "exp_num": 566,
+      "title": "Exp566: Pure-68 Root Inventory & Strict Suffix-Disjoint Control for EDY_HIGH vs IN_HIGH Paragraphs",
+      "headline": "Exp566: Pure-68 Root Inventory & Strict Suffix-Disjoint Control for EDY_HIGH vs IN_HIGH Paragraphs. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "partial",
+      "status_reason": "Strict suffix-disjoint control confirms non-edy/in qo- surge (16.6% vs 13.2%, p=8.5e-4) and root JSD (p=0.002), while narrowing Exp564 individual root ranking to Odd->Even null (r=+0.212, p=0.188)",
+      "figure": "Fig. 175",
+      "script": "src/exp566_edy_vs_in_pure68_root_inventory_and_section_consistency.py",
+      "parents": [
+        {
+          "exp_id": "Exp564",
+          "exp_num": 564,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp567",
+      "exp_num": 567,
+      "title": "Exp567: Section-by-Section Invariance & Left-Context Anatomy of Same-Stem -edy vs -ey Minimal Pairs",
+      "headline": "Exp567: Section-by-Section Invariance & Left-Context (Preceding Word) Anatomy of Same-Stem -edy vs -ey Minimal Pairs. Prior-check context (src/check_prior_experiments.py)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 175",
+      "script": "src/exp567_edy_vs_ey_minimal_pair_section_invariance_and_left_context.py",
+      "parents": [
+        {
+          "exp_id": "Exp563",
+          "exp_num": 563,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp568",
+      "exp_num": 568,
+      "title": "Exp568: Cross-Language 720-Bijection (Celsus Latin vs Old Italian) & Physical Label Suffix Anchor",
+      "headline": "Exp568 (External Decipherment Probe / 勝負手 — Cross-Language 720-Bijection & Physical Label Anchor) 1. Part A (Language Specificity Torture Test)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 175",
+      "script": "src/exp568_cross_language_720bijection_and_physical_label_suffix_anchor.py",
+      "parents": [
+        {
+          "exp_id": "Exp388",
+          "exp_num": 388,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp565",
+          "exp_num": 565,
+          "relation": "refutes"
         }
       ],
       "children": []
@@ -24037,6 +24136,15 @@
       "evidence_source": "theme_chain"
     },
     {
+      "source": "Exp388",
+      "target": "Exp568",
+      "source_num": 388,
+      "target_num": 568,
+      "relation": "derived_from",
+      "note": "Dialect-controlled physical diagram label anchor (-edy collapse OR=0.165, within-Balneo -y OR=4.30)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp389",
       "target": "Exp390",
       "source_num": 389,
@@ -25013,7 +25121,7 @@
       "target": "Exp565",
       "source_num": 480,
       "target_num": 565,
-      "relation": "derived_from",
+      "relation": "refutes",
       "note": "Cited in Exp565 docstring",
       "evidence_source": "docstring"
     },
@@ -26194,6 +26302,33 @@
       "target_num": 565,
       "relation": "derived_from",
       "note": "Torture-tested 6!=720 bijection of 6 suffixes to Latin inflection classes",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp563",
+      "target": "Exp567",
+      "source_num": 563,
+      "target_num": 567,
+      "relation": "derived_from",
+      "note": "Left-context self-chains (23/24 prev -edy/+9.7pp, prev -ey/-12.7pp) & section breakdown",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp564",
+      "target": "Exp566",
+      "source_num": 564,
+      "target_num": 566,
+      "relation": "narrows",
+      "note": "Strict suffix-disjoint control keeps qo- surge (p=8.5e-4) but narrows root O->E to null (p=0.188)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp565",
+      "target": "Exp568",
+      "source_num": 565,
+      "target_num": 568,
+      "relation": "refutes",
+      "note": "Shuffled Italian NegCtrl (r=+0.678, rank 2/720) refutes Exp565 6!=720 bijection as frequency mirage",
       "evidence_source": "curated"
     }
   ]

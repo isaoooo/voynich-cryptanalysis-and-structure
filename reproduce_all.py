@@ -581,6 +581,9 @@ from exp562_external_latin_verb_noun_and_visual_predicate_ratio_showdown import 
 from exp563_edy_vs_ey_same_stem_minimal_pair_anatomy import run_exp563
 from exp564_edy_vs_in_strongest_paragraph_tradeoff_dissection import run_exp564
 from exp565_torture_tested_6suffix_to_latin_inflection_720bijection import run_exp565
+from exp566_edy_vs_in_pure68_root_inventory_and_section_consistency import run_exp566
+from exp567_edy_vs_ey_minimal_pair_section_invariance_and_left_context import run_exp567
+from exp568_cross_language_720bijection_and_physical_label_suffix_anchor import run_exp568
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -590,7 +593,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.54.0 — 565 Experiments, 174 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.55.0 — 568 Experiments, 175 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1173,6 +1176,9 @@ def main():
     r563 = run_exp563()
     r564 = run_exp564()
     r565 = run_exp565()
+    r566 = run_exp566()
+    r567 = run_exp567()
+    r568 = run_exp568()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -1943,6 +1949,9 @@ def main():
             "exp563_edy_ey_pos_delta": r563["line_position_edy_minus_ey"]["mean_delta"],
             "exp564_edy_in_root_oe_r": r564["body_pure68_root_contrast"]["blind_odd_even_root_lor_r"],
             "exp565_apicius_blind_even_r": r565["corpora_blind_even_720perm"]["Apicius_Recipes_Target"]["blind_even_frozen_r"],
+            "exp566_disjoint_qo_mwu_p": r566["disjoint_qo_mwu_p"],
+            "exp567_prev_edy_self_chain_pp": r567["all_currier_b"]["prev_suffix_diff_pp"]["edy"]["mean_diff_pp"],
+            "exp568_labels_edy_collapse_or": r568["part_b_physical_label_anchor"]["edy_collapse_all_labels_vs_prose_or"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

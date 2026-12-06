@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 175: Suffix-Disjoint -edy vs -in Roots (Exp566), -edy/-ey Left-Context Self-Chains (Exp567) &amp; Shuffled-720 Refutation + Physical Label Anchor (Exp568)">
+  <title>Figure 175: Suffix-Disjoint -edy vs -in Roots (Exp566), -edy/-ey Left-Context Self-Chains (Exp567) &amp; Shuffled-720 Refutation + Physical Label Anchor (Exp568)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 175 — Disjoint -edy/-in Roots (Exp566), -edy/-ey Self-Chains (Exp567) &amp; Shuffled-720 Refutation + Label Anchor (Exp568)</text>
+  <text x="28" y="51" class="note">Disjoint qo- persists (p=8.5e-4) while root O-&gt;E narrows (p=0.188); -edy/-ey form 23/24 self-chains; Shuffled NegCtrl refutes Exp565 (r=+0.678), while physical labels collapse -edy (OR=0.165)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Strict Suffix-Disjoint Control: EDY_HIGH vs IN_HIGH (Exp566)</text>
+  <text x="142" y="122" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Disjoint Roots JSD</text>
+  <rect x="148" y="113" width="114.8" height="8" rx="2" fill="#059669"/>
+  <text x="267.8" y="122" class="val" style="font-size:6.1px;fill:#059669">JSD=0.0093b (perm p=0.002)</text>
+  <text x="142" y="151" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Disjoint qo- Prefix</text>
+  <rect x="148" y="142" width="76.3" height="8" rx="2" fill="#2563eb"/>
+  <text x="229.3" y="151" class="val" style="font-size:6.1px;fill:#2563eb">16.59% vs 13.2% (p=0.0008499)</text>
+  <text x="142" y="180" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Disjoint O-&gt;E Roots</text>
+  <rect x="148" y="171" width="24.4" height="8" rx="2" fill="#94a3b8"/>
+  <text x="177.4" y="180" class="val" style="font-size:6.1px;fill:#94a3b8">r=+0.212 (p=0.1885 NULL)</text>
+  <text x="142" y="209" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Q20 vs Balneo Roots</text>
+  <rect x="148" y="200" width="10.3" height="8" rx="2" fill="#94a3b8"/>
+  <text x="163.3" y="209" class="val" style="font-size:6.1px;fill:#94a3b8">r=-0.092 (p=0.5724 NULL)</text>
+  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">Non-edy/in tokens still shift qo- (+3.4pp, p=8.5e-4), but fixed root ranking narrows!</text>
+  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Left-Context Self-Chains on 24 -edy/-ey Pairs (Exp567)</text>
+  <text x="150" y="330" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Prev -edy (after -edy)</text>
+  <rect x="156" y="321" width="74.2" height="8" rx="2" fill="#059669"/>
+  <text x="235.2" y="330" class="val" style="font-size:6.1px;fill:#059669">+9.68pp (23/24, p=2e-05)</text>
+  <text x="150" y="357" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Prev -ey  (after -ey!)</text>
+  <rect x="156" y="348" width="97.0" height="8" rx="2" fill="#dc2626"/>
+  <text x="258.0" y="357" class="val" style="font-size:6.1px;fill:#dc2626">-12.65pp (23/24, p=0.0)</text>
+  <text x="150" y="384" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Prev qo-  (before -edy)</text>
+  <rect x="156" y="375" width="41.2" height="8" rx="2" fill="#2563eb"/>
+  <text x="202.2" y="384" class="val" style="font-size:6.1px;fill:#2563eb">+5.38pp (p=0.00345)</text>
+  <text x="150" y="411" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Q20 Only Pos &amp; Next qo-</text>
+  <rect x="156" y="402" width="95.1" height="8" rx="2" fill="#7c3aed"/>
+  <text x="256.1" y="411" class="val" style="font-size:6.1px;fill:#7c3aed">pos +0.096 | +qo +12.4pp</text>
+  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">-edy and -ey form sticky local chains (23/24 stems, p&lt;2e-5), strongest in Q20!</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Shuffled-720 Refutation &amp; Physical Label Anchor (Exp568)</text>
+  <text x="482" y="114" class="val" style="font-size:6.9px;fill:#dc2626">Part A: Shuffled NegCtrl Refutes Exp565 720-Bijection Mirage!</text>
+  <text x="612" y="138" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Old Italian (Even r)</text>
+  <rect x="618" y="129" width="125.5" height="8" rx="2" fill="#2563eb"/>
+  <text x="748.5" y="138" class="val" style="font-size:6.2px;fill:#2563eb">r=+0.717</text>
+  <text x="612" y="162" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">SHUFFLED Ita NegCtrl!</text>
+  <rect x="618" y="153" width="118.6" height="8" rx="2" fill="#dc2626"/>
+  <text x="741.6" y="162" class="val" style="font-size:6.2px;fill:#dc2626">r=+0.678</text>
+  <text x="612" y="186" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Celsus Latin (Even r)</text>
+  <rect x="618" y="177" width="98.1" height="8" rx="2" fill="#64748b"/>
+  <text x="721.1" y="186" class="val" style="font-size:6.2px;fill:#64748b">r=+0.561</text>
+  <line x1="482" y1="212" x2="880" y2="212" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="234" class="val" style="font-size:6.9px;fill:#059669">Part B: Physical Diagram Labels Collapse -edy &amp; Surge -y!</text>
+  <text x="588" y="260" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">Currier-B Prose</text>
+  <rect x="594" y="250" width="25.7" height="6" rx="1.5" fill="#64748b"/>
+  <rect x="594" y="257" width="39.5" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="638.5" y="260" class="val" style="font-size:6.0px;fill:#1e293b">-y 20.6% | -edy 31.6%</text>
+  <text x="588" y="288" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">All Labels (n=382)</text>
+  <rect x="594" y="278" width="74.6" height="6" rx="1.5" fill="#059669"/>
+  <rect x="594" y="285" width="8.8" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="673.6" y="288" class="val" style="font-size:6.0px;fill:#1e293b">-y 59.7% | -edy 7.1%</text>
+  <text x="588" y="316" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">Pharma @Lf Plant</text>
+  <rect x="594" y="306" width="67.2" height="6" rx="1.5" fill="#2563eb"/>
+  <rect x="594" y="313" width="2.0" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="666.2" y="316" class="val" style="font-size:6.0px;fill:#1e293b">-y 53.8% | -edy 0.0%</text>
+  <text x="588" y="344" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">Pharma @Lc Jar</text>
+  <rect x="594" y="334" width="125.0" height="6" rx="1.5" fill="#7c3aed"/>
+  <rect x="594" y="341" width="2.0" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="724.0" y="344" class="val" style="font-size:6.0px;fill:#1e293b">-y 100.0% | -edy 0.0%</text>
+  <text x="588" y="372" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">Zodiac @Lz Nymph</text>
+  <rect x="594" y="362" width="82.7" height="6" rx="1.5" fill="#0891b2"/>
+  <rect x="594" y="369" width="10.6" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="681.7" y="372" class="val" style="font-size:6.0px;fill:#1e293b">-y 66.2% | -edy 8.5%</text>
+  <text x="588" y="400" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">Balneo @Ln Nymph</text>
+  <rect x="594" y="390" width="62.5" height="6" rx="1.5" fill="#d97706"/>
+  <rect x="594" y="397" width="28.2" height="5" rx="1.5" fill="#dc2626"/>
+  <text x="661.5" y="400" class="val" style="font-size:6.0px;fill:#1e293b">-y 50.0% | -edy 22.6%</text>
+  <text x="482" y="438" class="val" style="font-size:6.3px;fill:#059669">Within-Balneo @Ln vs Prose: -edy OR=0.35 (p=2.7e-4), -y OR=4.2951 (p=4.7e-8)</text>
+  <text x="482" y="456" class="axis" style="font-size:6.3px;fill:#1e293b">4-Label-Type x 6-Suffix chi2=70.3 (p=3.951e-09); 0 plaintext words.</text>
+  <text x="28" y="498" class="note">v15.55.0 (Exp566-568): Disjoint qo- persists; -edy/-ey form 23/24 self-chains; Shuffled NegCtrl refutes Exp565 (r=+0.678); physical labels prove -edy collapse &amp; -y surge (within-Balneo p=4.7e-8)!</text>
+</svg>

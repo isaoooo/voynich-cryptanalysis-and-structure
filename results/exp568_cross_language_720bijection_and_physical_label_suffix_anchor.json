@@ -1,0 +1,150 @@
+{
+  "experiment": "Exp568: Cross-Language 720-Bijection (Celsus Latin vs Old Italian) & Physical Label Suffix Anchor",
+  "part_a_external_720_bijection": {
+    "celsus_latin_medicine": {
+      "odd_train_best_r": 0.6907,
+      "blind_even_frozen_r": 0.5608,
+      "blind_even_rank_of_720": 5,
+      "blind_even_exact_720perm_p": 0.00694,
+      "even_null_mean_r": -0.0,
+      "even_null_sd_r": 0.2584,
+      "blind_even_z": 2.17,
+      "frozen_odd_mapping": {
+        "edy": "V_ACT",
+        "in": "V_IMP_INF",
+        "or": "N_NOM_US",
+        "y": "N_ACC_UM",
+        "ol": "N_GEN_DAT_IS",
+        "ey": "N_ABL_PL"
+      }
+    },
+    "old_italian_non_latin": {
+      "odd_train_best_r": 0.7202,
+      "blind_even_frozen_r": 0.717,
+      "blind_even_rank_of_720": 1,
+      "blind_even_exact_720perm_p": 0.00139,
+      "even_null_mean_r": 0.0,
+      "even_null_sd_r": 0.2455,
+      "blind_even_z": 2.92,
+      "frozen_odd_mapping": {
+        "edy": "ITA_V_INF_GER",
+        "in": "ITA_V_FIN_PART",
+        "ey": "ITA_N_MASC_SG",
+        "ol": "ITA_N_FEM_SG",
+        "y": "ITA_N_MASC_PL",
+        "or": "ITA_N_FEM_PL_E"
+      }
+    },
+    "shuffled_italian_negctrl": {
+      "odd_train_best_r": 0.6637,
+      "blind_even_frozen_r": 0.6776,
+      "blind_even_rank_of_720": 2,
+      "blind_even_exact_720perm_p": 0.00278,
+      "even_null_mean_r": 0.0,
+      "even_null_sd_r": 0.2392,
+      "blind_even_z": 2.83,
+      "frozen_odd_mapping": {
+        "in": "ITA_V_INF_GER",
+        "ey": "ITA_V_FIN_PART",
+        "edy": "ITA_N_MASC_SG",
+        "ol": "ITA_N_FEM_SG",
+        "or": "ITA_N_MASC_PL",
+        "y": "ITA_N_FEM_PL_E"
+      }
+    }
+  },
+  "part_b_physical_label_anchor": {
+    "prose_n": 12351,
+    "prose_pcts": {
+      "edy": 31.62,
+      "ey": 25.15,
+      "in": 5.97,
+      "or": 5.78,
+      "ol": 10.93,
+      "y": 20.56
+    },
+    "balneo_prose_pcts": {
+      "edy": 45.45,
+      "ey": 21.37,
+      "in": 3.64,
+      "or": 3.18,
+      "ol": 7.48,
+      "y": 18.89
+    },
+    "currierA_prose_pcts": {
+      "edy": 0.11,
+      "ey": 14.47,
+      "in": 3.71,
+      "or": 19.1,
+      "ol": 24.5,
+      "y": 38.12
+    },
+    "labels_n": {
+      "Lf_Plant": 93,
+      "Lc_Jar": 13,
+      "Lz_Zodiac": 130,
+      "Ln_Balneo": 62,
+      "All_Labels": 382
+    },
+    "labels_pcts": {
+      "Lf_Plant": {
+        "edy": 0.0,
+        "ey": 4.3,
+        "in": 0.0,
+        "or": 19.35,
+        "ol": 22.58,
+        "y": 53.76
+      },
+      "Lc_Jar": {
+        "edy": 0.0,
+        "ey": 0.0,
+        "in": 0.0,
+        "or": 0.0,
+        "ol": 0.0,
+        "y": 100.0
+      },
+      "Lz_Zodiac": {
+        "edy": 8.46,
+        "ey": 16.15,
+        "in": 0.77,
+        "or": 2.31,
+        "ol": 6.15,
+        "y": 66.15
+      },
+      "Ln_Balneo": {
+        "edy": 22.58,
+        "ey": 3.23,
+        "in": 0.0,
+        "or": 6.45,
+        "ol": 17.74,
+        "y": 50.0
+      },
+      "All_Labels": {
+        "edy": 7.07,
+        "ey": 9.95,
+        "in": 0.26,
+        "or": 9.16,
+        "ol": 13.87,
+        "y": 59.69
+      }
+    },
+    "edy_collapse_all_labels_vs_prose_or": 0.1645,
+    "edy_collapse_all_labels_vs_prose_p": 1.344e-30,
+    "edy_collapse_odd_or": 0.2031,
+    "edy_collapse_odd_p": 4.044e-15,
+    "edy_collapse_even_or": 0.1212,
+    "edy_collapse_even_p": 1.356e-16,
+    "within_balneo_ln_vs_prose_edy_or": 0.35,
+    "within_balneo_ln_vs_prose_edy_p": 0.0002664,
+    "within_balneo_ln_vs_prose_y_or": 4.2951,
+    "within_balneo_ln_vs_prose_y_p": 4.739e-08,
+    "within_currierA_lf_vs_prose_y_or": 1.8876,
+    "within_currierA_lf_vs_prose_y_p": 0.003349,
+    "within_currierA_lf_vs_prose_in_or": 0.0,
+    "within_currierA_lf_vs_prose_in_p": 0.04938,
+    "label_4type_x_6suffix_chi2": 70.3,
+    "label_4type_x_6suffix_p": 3.951e-09,
+    "pharma_lf_vs_lc_6suffix_chi2": 9.28,
+    "pharma_lf_vs_lc_6suffix_p": 0.09836
+  }
+}

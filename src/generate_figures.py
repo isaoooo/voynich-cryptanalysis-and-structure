@@ -16393,6 +16393,99 @@ def build_fig174_exp563_565(r563: dict, r564: dict, r565: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig175_exp566_568(r566: dict, r567: dict, r568: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 175: Suffix-Disjoint -edy vs -in Roots (Exp566), -edy/-ey Left-Context Self-Chains (Exp567) & Shuffled-720 Refutation + Physical Label Anchor (Exp568)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 175 — Disjoint -edy/-in Roots (Exp566), -edy/-ey Self-Chains (Exp567) &amp; Shuffled-720 Refutation + Label Anchor (Exp568)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="51" class="note">Disjoint qo- persists (p=8.5e-4) while root O-&gt;E narrows (p=0.188); -edy/-ey form 23/24 self-chains; Shuffled NegCtrl refutes Exp565 (r=+0.678), while physical labels collapse -edy (OR=0.165)!</text>'
+    )
+
+    # Panel A (Top-Left): Exp566 Strict Suffix-Disjoint Control on EDY_HIGH vs IN_HIGH
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Strict Suffix-Disjoint Control: EDY_HIGH vs IN_HIGH (Exp566)</text>')
+    a_rows = [
+        ("Disjoint Roots JSD", 1.0 - r566["strict_disjoint_within_folio_perm_p"], f'JSD={r566["strict_disjoint_root_jsd_bits"]:.4f}b (perm p={r566["strict_disjoint_within_folio_perm_p"]})', "#059669"),
+        ("Disjoint qo- Prefix", r566["disjoint_qo_pct_edy_high"] / 25.0, f'{r566["disjoint_qo_pct_edy_high"]}% vs {r566["disjoint_qo_pct_in_high"]}% (p={r566["disjoint_qo_mwu_p"]})', "#2563eb"),
+        ("Disjoint O-&gt;E Roots", max(r566["strict_disjoint_odd_even_spearman_r"], 0.05), f'r={r566["strict_disjoint_odd_even_spearman_r"]:+.3f} (p={r566["strict_disjoint_odd_even_p"]} NULL)', "#94a3b8"),
+        ("Q20 vs Balneo Roots", 0.09, f'r={r566["strict_disjoint_q20_vs_balneo_spearman_r"]:+.3f} (p={r566["strict_disjoint_q20_vs_balneo_p"]} NULL)', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 118 + idx * 29
+        bw = min(max(rv * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="142" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="254" class="val" style="font-size:6.3px;fill:#059669">Non-edy/in tokens still shift qo- (+3.4pp, p=8.5e-4), but fixed root ranking narrows!</text>')
+
+    # Panel B (Bottom-Left): Exp567 Same-Stem -edy vs -ey Left-Context Self-Chains (24 stems)
+    lines.append('  <rect x="24" y="280" width="430" height="196" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Left-Context Self-Chains on 24 -edy/-ey Pairs (Exp567)</text>')
+    ps = r567["all_currier_b"]["prev_suffix_diff_pp"]
+    b_rows = [
+        ("Prev -edy (after -edy)", ps["edy"]["mean_diff_pp"], f'{ps["edy"]["mean_diff_pp"]:+.2f}pp (23/24, p={ps["edy"]["wilcoxon_p"]})', "#059669"),
+        ("Prev -ey  (after -ey!)", abs(ps["ey"]["mean_diff_pp"]), f'{ps["ey"]["mean_diff_pp"]:+.2f}pp (23/24, p={ps["ey"]["wilcoxon_p"]})', "#dc2626"),
+        ("Prev qo-  (before -edy)", r567["all_currier_b"]["prev_qo_mean_diff_pp"], f'{r567["all_currier_b"]["prev_qo_mean_diff_pp"]:+.2f}pp (p={r567["all_currier_b"]["prev_qo_wilcoxon_p"]})', "#2563eb"),
+        ("Q20 Only Pos &amp; Next qo-", r567["by_section"]["Q20"]["next_qo_mean_diff_pp"], f'pos {r567["by_section"]["Q20"]["pos_mean_diff"]:+.3f} | +qo {r567["by_section"]["Q20"]["next_qo_mean_diff_pp"]:+.1f}pp', "#7c3aed"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max((val / 15.0) * 115.0, 6.0), 115.0)
+        lines.append(f'  <text x="150" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="456" class="val" style="font-size:6.3px;fill:#059669">-edy and -ey form sticky local chains (23/24 stems, p&lt;2e-5), strongest in Q20!</text>')
+
+    # Panel C (Right): Exp568 Part A (Shuffled 720 Refutation) + Part B (Physical Label Anchor)
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Shuffled-720 Refutation &amp; Physical Label Anchor (Exp568)</text>')
+    pa = r568["part_a_external_720_bijection"]
+    pb = r568["part_b_physical_label_anchor"]
+    lines.append('  <text x="482" y="114" class="val" style="font-size:6.9px;fill:#dc2626">Part A: Shuffled NegCtrl Refutes Exp565 720-Bijection Mirage!</text>')
+    pa_rows = [
+        ("Old Italian (Even r)", pa["old_italian_non_latin"]["blind_even_frozen_r"], "#2563eb"),
+        ("SHUFFLED Ita NegCtrl!", pa["shuffled_italian_negctrl"]["blind_even_frozen_r"], "#dc2626"),
+        ("Celsus Latin (Even r)", pa["celsus_latin_medicine"]["blind_even_frozen_r"], "#64748b"),
+    ]
+    for idx, (lbl, rv, col) in enumerate(pa_rows):
+        yc = 134 + idx * 24
+        bw = min(max((rv / 0.80) * 140.0, 6.0), 140.0)
+        lines.append(f'  <text x="612" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="618" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{618 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px;fill:{col}">r={rv:+.3f}</text>')
+
+    lines.append('  <line x1="482" y1="212" x2="880" y2="212" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="234" class="val" style="font-size:6.9px;fill:#059669">Part B: Physical Diagram Labels Collapse -edy &amp; Surge -y!</text>')
+    pb_rows = [
+        ("Currier-B Prose", pb["prose_pcts"]["edy"], pb["prose_pcts"]["y"], "#64748b"),
+        ("All Labels (n=382)", pb["labels_pcts"]["All_Labels"]["edy"], pb["labels_pcts"]["All_Labels"]["y"], "#059669"),
+        ("Pharma @Lf Plant", pb["labels_pcts"]["Lf_Plant"]["edy"], pb["labels_pcts"]["Lf_Plant"]["y"], "#2563eb"),
+        ("Pharma @Lc Jar", pb["labels_pcts"]["Lc_Jar"]["edy"], pb["labels_pcts"]["Lc_Jar"]["y"], "#7c3aed"),
+        ("Zodiac @Lz Nymph", pb["labels_pcts"]["Lz_Zodiac"]["edy"], pb["labels_pcts"]["Lz_Zodiac"]["y"], "#0891b2"),
+        ("Balneo @Ln Nymph", pb["labels_pcts"]["Ln_Balneo"]["edy"], pb["labels_pcts"]["Ln_Balneo"]["y"], "#d97706"),
+    ]
+    for idx, (lbl, edy_p, y_p, col) in enumerate(pb_rows):
+        yc = 256 + idx * 28
+        bw_y = min(max((y_p / 100.0) * 125.0, 2.0), 125.0)
+        bw_e = min(max((edy_p / 100.0) * 125.0, 2.0), 125.0)
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="594" y="{yc - 6}" width="{bw_y:.1f}" height="6" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <rect x="594" y="{yc + 1}" width="{bw_e:.1f}" height="5" rx="1.5" fill="#dc2626"/>')
+        lines.append(f'  <text x="{594 + max(bw_y, bw_e) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px;fill:#1e293b">-y {y_p:.1f}% | -edy {edy_p:.1f}%</text>')
+    lines.append(f'  <text x="482" y="438" class="val" style="font-size:6.3px;fill:#059669">Within-Balneo @Ln vs Prose: -edy OR={pb["within_balneo_ln_vs_prose_edy_or"]} (p=2.7e-4), -y OR={pb["within_balneo_ln_vs_prose_y_or"]} (p=4.7e-8)</text>')
+    lines.append(f'  <text x="482" y="456" class="axis" style="font-size:6.3px;fill:#1e293b">4-Label-Type x 6-Suffix chi2={pb["label_4type_x_6suffix_chi2"]} (p={pb["label_4type_x_6suffix_p"]}); 0 plaintext words.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.55.0 (Exp566-568): Disjoint qo- persists; -edy/-ey form 23/24 self-chains; Shuffled NegCtrl refutes Exp565 (r=+0.678); physical labels prove -edy collapse &amp; -y surge (within-Balneo p=4.7e-8)!</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -16947,6 +17040,9 @@ def generate_figures() -> list[Path]:
     r563 = json.loads((RESULTS_DIR / "exp563_edy_vs_ey_same_stem_minimal_pair_anatomy.json").read_text(encoding="utf-8"))
     r564 = json.loads((RESULTS_DIR / "exp564_edy_vs_in_strongest_paragraph_tradeoff_dissection.json").read_text(encoding="utf-8"))
     r565 = json.loads((RESULTS_DIR / "exp565_torture_tested_6suffix_to_latin_inflection_720bijection.json").read_text(encoding="utf-8"))
+    r566 = json.loads((RESULTS_DIR / "exp566_edy_vs_in_pure68_root_inventory_and_section_consistency.json").read_text(encoding="utf-8"))
+    r567 = json.loads((RESULTS_DIR / "exp567_edy_vs_ey_minimal_pair_section_invariance_and_left_context.json").read_text(encoding="utf-8"))
+    r568 = json.loads((RESULTS_DIR / "exp568_cross_language_720bijection_and_physical_label_suffix_anchor.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17123,6 +17219,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig172_exp557_559_suffix_switching_herbalB_f_and_external_latin_showdown.svg", build_fig172_exp557_559(r557, r558, r559)),
         (FIGURES_DIR / "fig173_exp560_562_560exp_milestone_suffix_tradeoff_line0_preview_and_apicius_probe.svg", build_fig173_exp560_562(r560, r561, r562)),
         (FIGURES_DIR / "fig174_exp563_565_edy_ey_pairs_edy_in_dissection_and_720perm_latin_bijection.svg", build_fig174_exp563_565(r563, r564, r565)),
+        (FIGURES_DIR / "fig175_exp566_568_disjoint_edy_in_self_chains_and_label_anchor.svg", build_fig175_exp566_568(r566, r567, r568)),
     ]
     written = []
     for path, content in outputs:

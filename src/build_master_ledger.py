@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Edy_vs_In_Pure68_Root_Inventory",
-        "title_ja": "疑問1：Exp564で確定した「`-edy`優位段落 vs `-in`優位段落の本文純68語根の差」（同一ページ内JSD p=0.002・奇数→偶数 r=+0.443）は、具体的にどの語根群（例：`daiin/aiin`系の枠語か、材料・操作語根か）が駆動しているのか？（W4）",
-        "why_new_ja": "Exp564は2モード間で本文語根構成と `qo-` 率（17.9% vs 14.6%）が分離することを証明したが、各モードを駆動する個別語根リストと章ごとの共通性（Q20/Balneo/Herbal-B）は未解体。",
+        "id": "Q1_Edy_Ey_Local_Chain_RunLength_and_Boundary",
+        "title_ja": "疑問1：Exp567で発見した同一語幹 `-edy`→`-edy` / `-ey`→`-ey` の粘着連鎖（23/24組, p<2e-5）は、行内だけの局所連鎖か、改行を跨いでも続くのか？また連鎖の長さ（ラン長）と切り替わり地点にどの語・接頭辞が挟まるのか？（W4）",
+        "why_new_ja": "Exp567は直前語レベルでの強力な自己連鎖を確定させたが、改行跨ぎリセット（Exp13）との関係や、`-edy`連鎖から`-ey`連鎖へ切り替える境界トリガー語は未解明。",
     },
     {
-        "id": "Q2_Edy_vs_Ey_Minimal_Pair_Section_and_LeftContext",
-        "title_ja": "疑問2：Exp563で確定した同一語幹 `-edy` vs `-ey` の最小対差（`-edy`が+0.060後ろ・次語`qo-`を+8.5pp誘発）は、Q20・Balneo・Herbal-Bの各章単独でも不変か？また直前語（左文脈）は `-ey` と `-edy` をどう選別するか？（W4）",
-        "why_new_ja": "Exp563はCurrier-B全体で24最小対の右側・位置差を確定させたが、章別不変性と左文脈（何が来ると `-ey` でなく `-edy` になるか）は未検証。",
+        "id": "Q2_Within_Section_Label_vs_Prose_Y_vs_Edy_Stem_Overlap",
+        "title_ja": "疑問2：Exp568後半で確定した「浴場内部の物理ラベル`@Ln`での`-y` 4.30倍急増＆`-edy` 0.35倍激減」は、ラベルと本文で同じ語幹を共有しつつ語尾だけ`-y`へ付け替えているのか、それとも別語幹なのか？（W3/W4）",
+        "why_new_ja": "Exp568は同じ浴場ページ内でも物理ラベルが`-y`へ強く偏り`-edy`が落ちることを確定させたが、同一語幹の最小対（例：ラベル`X+y` vs 本文`X+edy`）として対応するかは未検証。",
     },
     {
-        "id": "Q3_Cross_Language_and_Physical_Anchor_Suffix_Test",
-        "title_ja": "疑問3：【外部勝負手枠】Exp565の6×6接尾辞遷移対応（r=+0.545）は、アピキウスだけでなく負対照ウィトルウィウス建築論でも全く同等に成立し「ラテン語固有のレシピ特異性」ではなく「汎用的な動詞／名詞フロー」と判明した。古イタリア語など非ラテン語中世コーパスや、薬学`@Lf`植物 vs `@Lc`薬瓶・黄道帯・`f116v`物理アンカーに直接ぶつけると差がつくか？（W3）",
-        "why_new_ja": "Exp565の厳密検証（対角除外・二重中心化・負対照）で汎用ラテン語構文フローまでは確認されたが、言語特異性（ラテン語 vs 古イタリア語）と物理アンカー上での接尾辞6種の役割差は未検証。",
+        "id": "Q3_External_Physical_Label_Noun_Suffix_vs_Medieval_Illustrated_Glosses",
+        "title_ja": "疑問3：【外部勝負手枠】Exp568でシャッフル負対照により6!=720遷移照合の錯覚（Exp565）を完全排除できた一方、物理ラベル上の`-y`急増（薬瓶`@Lc` 100%・黄道`@Lz` 66%・植物`@Lf` 54%・浴場`@Ln` 50%）という確固たる物理アンカーを得た。これを**`f116v`欄外・黄道帯12ヶ月サイクル・薬学`@Lf`/`@Lc`の物理配置（棚段・絵の大きさ・繰り返し率）**と直接照合し、`-y`/`-ol`/`-or`が具体物カテゴリを分けるか検証できるか？（W3）",
+        "why_new_ja": "Exp568後半で4種類の物理ラベル間で6接尾辞分布が強く異なる（chi2=70.3, p=3.95e-9）ことが確定。次は物理ラベル自身の空間配置・繰り返し・外部中世図版ラベル（植物名・容器名）の構造と直接照合して意味の壁に迫る。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/565が示した通り内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない。f116v欄外・黄道帯月名・薬学Lf/Lcラベル等の物理アンカーとの照合を継続する。",
+        "why_new_ja": "Exp134/142/520/568Aが示した通り、内部・汎用遷移統計のみでは歴史的平文語0語の壁を超えられない（シャッフル負対照での厳格検証が必須）。物理ラベルアンカー（Exp568B）を起点に外部対訳手がかりとの照合を継続する。",
     },
 ]
 
@@ -369,7 +369,8 @@ EXPLICIT_STATUS = {
     544: ("partial", "Dominant Line-0 Top-6 framing root weakly coheres body root profiles (p=0.001, blind p=0.024) but is null for paragraph length (p=0.493) and Q20-only (p=0.094)"),
     547: ("null", "Within-folio paragraph dispersion ranking of pure-68 roots fails blind Odd->Even (r=-0.032, p=0.833) and Q20<->Balneo (p=0.871) replication"),
     554: ("null", "Next-line canonical 1-line template shift after -m is null/borderline (p=0.058, switch p=0.679, root cosine p=0.158)"),
-    565: ("partial", "Double-centered zero-diag 6!=720 bijection hits blind Even on Apicius (r=+0.542, p=0.0125), Macer (+0.547), AND Vitruvius NegCtrl (+0.546, p=0.011) equally — generic Latin Verb/Noun flow, not recipe-specific"),
+    565: ("refuted", "REFUTED by Exp568 Part A: Shuffled Italian NegCtrl scores blind Even r=+0.678 (rank 2/720, p=0.0028) due to Laplace-smoothed 6x6 frequency-hierarchy alignment transferring Odd->Even"),
+    566: ("partial", "Strict suffix-disjoint control confirms non-edy/in qo- surge (16.6% vs 13.2%, p=8.5e-4) and root JSD (p=0.002), while narrowing Exp564 individual root ranking to Odd->Even null (r=+0.212, p=0.188)"),
 }
 
 
@@ -520,7 +521,7 @@ def build_ledger() -> dict:
         })
 
     ledger = {
-        "version": "15.54.0",
+        "version": "15.55.0",
         "n_experiments_indexed": len(exp_records),
         "historical_plaintext_words_claimed": 0,
         "unsolved_decipherment_walls": UNSOLVED_DECIPHERMENT_WALLS,

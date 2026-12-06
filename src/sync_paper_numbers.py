@@ -443,6 +443,9 @@ def sync_paper_numbers() -> Path:
     r563 = load("exp563_edy_vs_ey_same_stem_minimal_pair_anatomy.json")
     r564 = load("exp564_edy_vs_in_strongest_paragraph_tradeoff_dissection.json")
     r565 = load("exp565_torture_tested_6suffix_to_latin_inflection_720bijection.json")
+    r566 = load("exp566_edy_vs_in_pure68_root_inventory_and_section_consistency.json")
+    r567 = load("exp567_edy_vs_ey_minimal_pair_section_invariance_and_left_context.json")
+    r568 = load("exp568_cross_language_720bijection_and_physical_label_suffix_anchor.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1053,6 +1056,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveSixThreePosDelta}}{{{r563['line_position_edy_minus_ey']['mean_delta']:+.4f}}}",
         f"\\newcommand{{\\ExpFiveSixFourRootOeR}}{{{r564['body_pure68_root_contrast']['blind_odd_even_root_lor_r']:+.3f}}}",
         f"\\newcommand{{\\ExpFiveSixFiveApicEvenR}}{{{r565['corpora_blind_even_720perm']['Apicius_Recipes_Target']['blind_even_frozen_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpFiveSixSixDisjQoEdy}}{{{r566['disjoint_qo_pct_edy_high']:.2f}\\%}}",
+        f"\\newcommand{{\\ExpFiveSixSevenPrevEdyPp}}{{{r567['all_currier_b']['prev_suffix_diff_pp']['edy']['mean_diff_pp']:+.2f}}}",
+        f"\\newcommand{{\\ExpFiveSixEightLabEdyOr}}{{{r568['part_b_physical_label_anchor']['edy_collapse_all_labels_vs_prose_or']:.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

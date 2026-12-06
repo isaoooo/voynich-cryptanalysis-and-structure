@@ -174,6 +174,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (560, 564, "derived_from", "Within-folio dissection of EDY_HIGH vs IN_HIGH paragraphs (pure-68 root r=+0.443)"),
     (562, 565, "derived_from", "Torture-tested 6!=720 bijection of 6 suffixes to Latin inflection classes"),
     (482, 565, "synthesizes", "Applies double-centered zero-diagonal + NegCtrl safeguard (Vitruvius matches Apicius)"),
+    (564, 566, "narrows", "Strict suffix-disjoint control keeps qo- surge (p=8.5e-4) but narrows root O->E to null (p=0.188)"),
+    (563, 567, "derived_from", "Left-context self-chains (23/24 prev -edy/+9.7pp, prev -ey/-12.7pp) & section breakdown"),
+    (565, 568, "refutes", "Shuffled Italian NegCtrl (r=+0.678, rank 2/720) refutes Exp565 6!=720 bijection as frequency mirage"),
+    (388, 568, "derived_from", "Dialect-controlled physical diagram label anchor (-edy collapse OR=0.165, within-Balneo -y OR=4.30)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

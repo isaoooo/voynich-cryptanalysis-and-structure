@@ -514,6 +514,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r563 = load("exp563_edy_vs_ey_same_stem_minimal_pair_anatomy.json")
     r564 = load("exp564_edy_vs_in_strongest_paragraph_tradeoff_dissection.json")
     r565 = load("exp565_torture_tested_6suffix_to_latin_inflection_720bijection.json")
+    r566 = load("exp566_edy_vs_in_pure68_root_inventory_and_section_consistency.json")
+    r567 = load("exp567_edy_vs_ey_minimal_pair_section_invariance_and_left_context.json")
+    r568 = load("exp568_cross_language_720bijection_and_physical_label_suffix_anchor.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1450,6 +1453,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp564_edy_vs_in_para_roots_odd_even_spearman", "positive_claim", float(r564["body_pure68_root_contrast"]["blind_odd_even_root_lor_p"])),
         ("exp565_apicius_6suffix_blind_even_720perm", "positive_claim", float(r565["corpora_blind_even_720perm"]["Apicius_Recipes_Target"]["blind_even_exact_720perm_p"])),
         ("exp565_vitruvius_negctrl_6suffix_blind_even_720perm", "exploratory", float(r565["corpora_blind_even_720perm"]["Vitruvius_Architecture_NegCtrl"]["blind_even_exact_720perm_p"])),
+        ("exp566_disjoint_edy_vs_in_roots_perm", "positive_claim", float(r566["strict_disjoint_within_folio_perm_p"])),
+        ("exp566_disjoint_edy_vs_in_qo_mwu", "positive_claim", float(r566["disjoint_qo_mwu_p"])),
+        ("exp566_disjoint_edy_vs_in_odd_even_null_check", "null_result", float(r566["strict_disjoint_odd_even_p"])),
+        ("exp567_edy_vs_ey_prev_edy_self_chain_wilcoxon", "positive_claim", float(r567["all_currier_b"]["prev_suffix_diff_pp"]["edy"]["wilcoxon_p"])),
+        ("exp567_edy_vs_ey_prev_ey_self_chain_wilcoxon", "positive_claim", float(r567["all_currier_b"]["prev_suffix_diff_pp"]["ey"]["wilcoxon_p"])),
+        ("exp568_physical_labels_edy_collapse_fisher", "positive_claim", float(r568["part_b_physical_label_anchor"]["edy_collapse_all_labels_vs_prose_p"])),
+        ("exp568_within_balneo_labels_y_surge_fisher", "positive_claim", float(r568["part_b_physical_label_anchor"]["within_balneo_ln_vs_prose_y_p"])),
+        ("exp568_4label_types_6suffix_chi2", "positive_claim", float(r568["part_b_physical_label_anchor"]["label_4type_x_6suffix_p"])),
+        ("exp568_shuffled_italian_720perm_mirage_check", "exploratory", float(r568["part_a_external_720_bijection"]["shuffled_italian_negctrl"]["blind_even_exact_720perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
