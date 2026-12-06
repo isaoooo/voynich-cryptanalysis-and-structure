@@ -353,6 +353,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (731, 734, "narrows", "Unrestricted reverse-search of W_last diagram-label share across 5 prose sections is 0/5 significant (Balneo OR=1.60, Herbal_A 0.68, Stars 0.67), catching a frequency-floor (2-4 vs 5+) confound in Exp728/731"),
     (732, 735, "derived_from", "3-timescale decay curve benchmark proves MS408 (d1 Rep z=+7.7, Close z=+3.7) cleanly separates from both Latin (Apicius/Macer d0 negative anti-repeat) and Timm-Schinner (flat folio NULL z=-0.2/+0.1)"),
     (727, 736, "synthesizes", "10-gate grand showdown: MS408 9/10, Latin 1-Line SOV falsified 3/10 (StInt=+0.58, d1Rep=-0.23), Hoax5 Blind 6/10, Hoax6 Diagram-Aware 8/10 (missing positive d0 exact repeat -0.86 vs +0.49 & WParaZ +1.79)"),
+    (734, 737, "derived_from", "Strict frequency-matched re-audit (identical 5..50 BOTH sides) vindicates diagram-label W_last lock (OR=2.63, p=1.0e-12; strengthens with freq: f5_10 2.07 -> f11_20 3.04 -> f21_50 3.58; MH 5+ OR=2.754)"),
+    (735, 738, "derived_from", "Anatomy of MS408 positive same-line exact stem repetition: both Lag-1 & Lag-2+ strongly positive across CurB (z=+5.31/+3.84), CurA (+3.97/+5.82) & H1-H3, with 80-89% carrying DIFFERENT affixes (paradigm variation)"),
+    (730, 739, "synthesizes", "Unified 2x2 (V:a/V:e x -l/-r) orthogonal classifier plane across 11 physical/prose domains: 4/4 quadrants populated, orthogonal (r=-0.36, p=0.27), blind O->E strong on Axis 1 V:a (r=+0.770, p=0.0056) & moderate on Axis 2 -l (+0.436 ns)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

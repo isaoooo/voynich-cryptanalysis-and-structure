@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 736,
+  "n_experiments_indexed": 739,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Exact_FrequencyFloor_Matched_ReAudit_of_Diagram_Wlast_Lock",
-      "title_ja": "疑問1：【堅実1・`Exp734` で発覚した頻度下限交絡（`2〜4回` vs `5回以上`）を完全除去した `Exp728/731` の再検証・W3/W4】ラベル側も対照側も厳密に同じ頻度帯（`5〜10`, `11〜20`, `21〜50`）で層別比較し、図版ラベル語幹の行末ロックが真に生き残るのか、それとも希少語の行末偏りだったのかを即座に確定する。（W3/W4）",
-      "why_new_ja": "自分で発見した交絡を次サイクルで即座に決着させ、偽陽性をゼロに保つため。"
+      "id": "Q1_NonTop10_ContentStem_SameLine_Exact_Repetition_Test",
+      "title_ja": "疑問1：【堅実1・`Exp738` の同一行反復は超高頻度語幹 `e`（1,971回）のせいか、上位10語幹を除いた内容語幹でも残るか？・W1/W2】`e/ai/ol/ar/al` 等の上位10語幹を除外しても同一行の完全同一語幹反復（`z=+3.8〜+5.8`）が正のまま残るのか、それともラテン語のようにゼロ／負へ転じるのかを検証する。（W1/W2）",
+      "why_new_ja": "機能語幹 `e` の連続による見かけの反復か、内容語幹自体の同一行反復かを切り分けられる。"
     },
     {
-      "id": "Q2_Anatomy_of_MS408_Positive_SameLine_Exact_Stem_Repetition",
-      "title_ja": "疑問2：【堅実2・`Exp735/736` でラテン語も偽書6も再現できなかった「同一行内の完全同一語幹反復（`d0=+0.49pp`）」の正体・W1/W2】どの語幹が同じ行で繰り返され、隣接（距離1）か離散（距離2+）か、5書記すべてに共通するかを解剖する。（W1/W2）",
-      "why_new_ja": "自然言語（反復回避）とも単純偽書とも異なる MS 408 固有の局所反復メカニズムを特定できる。"
+      "id": "Q2_FolioLevel_OddEvenLine_Reliability_of_2x2_Axes",
+      "title_ja": "疑問2：【堅実2・`Exp739` の2軸（`V:a/V:e` と `-l/-r`）はページ単位（奇数行 vs 偶数行）でどれほど安定して再現するか？・W3/W4】11ドメインでは `V:a` が `r=+0.77`、`-l` が `r=+0.44`（NS）だった。全200+ページの奇数行→偶数行で2軸の安定性と書記 vs 章の寄与を精密測定する。（W3/W4）",
+      "why_new_ja": "2軸がページ固有の安定した分類座標として本当に機能しているかを確定できる。"
     },
     {
-      "id": "Q3_Unified_2x2_Elemental_Humoral_Axis_Test_Across_4_Physical_Locks",
-      "title_ja": "疑問3：【本丸・4大物理ロック（黄道至点 `V:a/V:e`・浴場/宇宙 `-l/-r`・薬学 `Lf/Lc`・薬草A `w0 S:ol`）は中世の「2軸分類体系（例：温冷×乾湿・四元素）」として全章で統一連動しているか？・W3/W4】バラバラに見えていた4つの物理図版ロックが、実は共通の2値接辞対立（`V:a vs V:e` および `-l vs -r`）で4章を横断する統一分類コードになっているかを直接検証する。（W3/W4）",
-      "why_new_ja": "もし4章の物理対立が共通の2軸に収束すれば、単なる装飾ではなく中世の体系的分類コード（四体液・四元素・薬性分類等）の有力な構造候補になる。"
+      "id": "Q3_740Exp_Milestone_Directed_Paradigm_Progression_on_SameLine_Repeats",
+      "title_ja": "疑問3：【本丸・740実験節目 — 同じ行に2回出る同一語幹の87%が「別接辞」を伴う理由は、ラテン語的な「有向な格・活用変化」か、無秩序な接辞付け替えか？・W1/W2】同一行内の `(接辞1 -> 接辞2)` の非対称性（向き）を、ラテン語（Apicius/Macer）の同一語幹反復および `Hoax6` と直接比較する。（W1/W2）",
+      "why_new_ja": "同じ語幹を1行の中で別接辞に変えて書く現象に「文法的方向性（例：主格→対格・導入→操作）」があるかを直接判定できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -21078,6 +21078,94 @@
       "title": "Exp736_10Gate_Showdown_Structured_Latin_vs_DiagramAware_Hoax",
       "headline": "Exp736 (Core Bet): 10-Gate Grand Showdown — 1-Line Structured Latin Record vs Diagram-Blind Hoax5 vs Diagram-Aware Hoax6 vs MS 408 Real",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 737,
+      "exp_id": "Exp737",
+      "script": "src/exp737_strict_freq_matched_reaudit_of_diagram_wlast_lock.py",
+      "result_json": "results/exp737_strict_freq_matched_reaudit_of_diagram_wlast_lock.json",
+      "figure": "Fig. 232",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp737_Strict_Freq_Matched_ReAudit_of_Diagram_Wlast_Lock",
+      "headline": "Exp737 (Solid 1): Strict Frequency-Matched Re-Audit of the Diagram-Label W_last Lock ====================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp737_strict_5_50_wlast_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.0075123222743023e-12,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp737_strict_5_50_edy_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.1328471705194026e-08,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 738,
+      "exp_id": "Exp738",
+      "script": "src/exp738_anatomy_of_ms408_same_line_exact_stem_repetition.py",
+      "result_json": "results/exp738_anatomy_of_ms408_same_line_exact_stem_repetition.json",
+      "figure": "Fig. 232",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp738_Anatomy_of_MS408_SameLine_Exact_Stem_Repetition",
+      "headline": "Exp738 (Solid 2): Anatomy of MS 408's Positive Same-Line Exact Stem Repetition (d0 = +0.49pp) =============================================================================================",
+      "fdr_tests": [
+        {
+          "test_id": "exp738_curB_lag2plus_exact_rep_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0123,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp738_curA_lag2plus_exact_rep_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0123,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 739,
+      "exp_id": "Exp739",
+      "script": "src/exp739_unified_2x2_elemental_humoral_axis_test_across_4_sections.py",
+      "result_json": "results/exp739_unified_2x2_elemental_humoral_axis_test_across_4_sections.json",
+      "figure": "Fig. 232",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp739_Unified_2x2_Elemental_Humoral_Axis_Test_Across_4_Sections",
+      "headline": "Exp739 (Core Bet): Do the 4 Physical Locks Form One Unified Orthogonal 2x2 Classifier (Axis 1: V:a vs V:e x Axis 2: -l vs -r) Across All Illustrated Domains?",
+      "fdr_tests": [
+        {
+          "test_id": "exp739_axis1_va_domain_oe_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.005574581301564025,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp739_axis2_l_domain_oe_null",
+          "role": "null_control",
+          "raw_p": 0.17966487658001123,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

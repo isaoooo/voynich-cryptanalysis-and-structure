@@ -614,6 +614,9 @@ def sync_paper_numbers() -> Path:
     r734 = load("exp734_wlast_diagram_label_share_across_5_prose_sections.json")
     r735 = load("exp735_3timescale_decay_curve_vs_latin_and_timm_schinner.json")
     r736 = load("exp736_1line_structured_latin_record_vs_diagram_aware_hoax_showdown.json")
+    r737 = load("exp737_strict_freq_matched_reaudit_of_diagram_wlast_lock.json")
+    r738 = load("exp738_anatomy_of_ms408_same_line_exact_stem_repetition.json")
+    r739 = load("exp739_unified_2x2_elemental_humoral_axis_test_across_4_sections.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1395,6 +1398,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenThreeFourNSig}}{{{r734['summary']['n_sections_sig_of_5']}}}",
         f"\\newcommand{{\\ExpSevenThreeFiveRepZ}}{{{r735['summary']['ms408_d1_rep_z']:+.1f}}}",
         f"\\newcommand{{\\ExpSevenThreeSixHoaxSix}}{{{r736['summary']['hoax6_aware_of_10']}}}",
+        f"\\newcommand{{\\ExpSevenThreeSevenMhFive}}{{{r737['summary']['mh_wlast_5p']:.2f}}}",
+        f"\\newcommand{{\\ExpSevenThreeEightDiffAf}}{{{r738['summary']['curB_diff_affix_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSevenThreeNineAxOneR}}{{{r739['summary']['axis1_oe_r']:+.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

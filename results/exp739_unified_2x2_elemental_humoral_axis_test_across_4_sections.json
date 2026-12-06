@@ -1,0 +1,131 @@
+{
+  "experiment": "Exp739_Unified_2x2_Elemental_Humoral_Axis_Test_Across_4_Sections",
+  "domains": [
+    {
+      "domain": "Diag_Astro_Stars",
+      "va_pct": 71.88,
+      "l_pct": 38.24,
+      "n_ae": 32,
+      "n_lr": 34
+    },
+    {
+      "domain": "Diag_Balneo_Nymphs",
+      "va_pct": 75.86,
+      "l_pct": 59.09,
+      "n_ae": 29,
+      "n_lr": 22
+    },
+    {
+      "domain": "Diag_Balneo_Tubes",
+      "va_pct": 77.14,
+      "l_pct": 82.61,
+      "n_ae": 35,
+      "n_lr": 23
+    },
+    {
+      "domain": "Diag_Pharma_Plants",
+      "va_pct": 89.01,
+      "l_pct": 44.44,
+      "n_ae": 91,
+      "n_lr": 63
+    },
+    {
+      "domain": "Diag_Zodiac_PostSol",
+      "va_pct": 54.31,
+      "l_pct": 64.86,
+      "n_ae": 116,
+      "n_lr": 37
+    },
+    {
+      "domain": "Diag_Zodiac_PreSol",
+      "va_pct": 93.64,
+      "l_pct": 37.5,
+      "n_ae": 110,
+      "n_lr": 48
+    },
+    {
+      "domain": "Prose_Balneo",
+      "va_pct": 39.63,
+      "l_pct": 65.52,
+      "n_ae": 4047,
+      "n_lr": 1743
+    },
+    {
+      "domain": "Prose_Herbal_A",
+      "va_pct": 70.15,
+      "l_pct": 50.84,
+      "n_ae": 2526,
+      "n_lr": 2626
+    },
+    {
+      "domain": "Prose_Herbal_B",
+      "va_pct": 58.39,
+      "l_pct": 35.75,
+      "n_ae": 1906,
+      "n_lr": 898
+    },
+    {
+      "domain": "Prose_Pharma",
+      "va_pct": 50.05,
+      "l_pct": 60.11,
+      "n_ae": 951,
+      "n_lr": 910
+    },
+    {
+      "domain": "Prose_Stars",
+      "va_pct": 54.17,
+      "l_pct": 48.44,
+      "n_ae": 7570,
+      "n_lr": 3404
+    }
+  ],
+  "blind_odd_even_domain_stability": {
+    "axis1_va_r": 0.7699,
+    "axis1_va_p": 0.005574581301564025,
+    "axis2_l_r": 0.4364,
+    "axis2_l_p": 0.17966487658001123
+  },
+  "cross_domain_orthogonality": {
+    "spearman_r": -0.3636,
+    "p": 0.2716375409938228,
+    "quadrants_populated_of_4": 4,
+    "quadrant_counts": {
+      "HighVa_LowL": 3,
+      "HighVa_HighL": 3,
+      "LowVa_HighL": 3,
+      "LowVa_LowL": 2
+    }
+  },
+  "within_section_orthogonality": {
+    "Herbal_A": {
+      "n_folios": 92,
+      "orth_r": -0.321,
+      "p": 0.0018076144995227625
+    },
+    "Balneo": {
+      "n_folios": 19,
+      "orth_r": 0.407,
+      "p": 0.08371897139062268
+    },
+    "Stars": {
+      "n_folios": 25,
+      "orth_r": -0.2623,
+      "p": 0.20525778741208972
+    },
+    "Herbal_B": {
+      "n_folios": 31,
+      "orth_r": -0.3219,
+      "p": 0.0774307325273682
+    }
+  },
+  "summary": {
+    "axis1_oe_r": 0.7699,
+    "axis1_oe_p": 0.005574581301564025,
+    "axis2_oe_r": 0.4364,
+    "axis2_oe_p": 0.17966487658001123,
+    "cross_domain_orth_r": -0.3636,
+    "cross_domain_orth_p": 0.2716375409938228,
+    "quadrants_populated": 4
+  },
+  "historical_plaintext_words_claimed": 0
+}

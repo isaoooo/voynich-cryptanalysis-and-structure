@@ -685,6 +685,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r734 = load("exp734_wlast_diagram_label_share_across_5_prose_sections.json")
     r735 = load("exp735_3timescale_decay_curve_vs_latin_and_timm_schinner.json")
     r736 = load("exp736_1line_structured_latin_record_vs_diagram_aware_hoax_showdown.json")
+    r737 = load("exp737_strict_freq_matched_reaudit_of_diagram_wlast_lock.json")
+    r738 = load("exp738_anatomy_of_ms408_same_line_exact_stem_repetition.json")
+    r739 = load("exp739_unified_2x2_elemental_humoral_axis_test_across_4_sections.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1987,6 +1990,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp734_unrestricted_balneo_wlast_null", "null_control", float(r734["summary"]["balneo_p"])),
         ("exp735_ms408_d1_rep_perm", "positive_claim", float(r735["systems"]["MS408_CurB"]["lags"]["d1"]["rep_p"])),
         ("exp735_timm_schinner_d1_rep_null", "null_control", float(r735["systems"]["TimmSchinner"]["lags"]["d1"]["rep_p"])),
+        ("exp737_strict_5_50_wlast_fisher", "positive_claim", float(r737["summary"]["pooled_5_50_wlast_p"])),
+        ("exp737_strict_5_50_edy_fisher", "positive_claim", float(r737["summary"]["pooled_5_50_edy_p"])),
+        ("exp738_curB_lag2plus_exact_rep_perm", "positive_claim", float(r738["summary"]["curB_lag2plus_p"])),
+        ("exp738_curA_lag2plus_exact_rep_perm", "positive_claim", float(r738["summary"]["curA_lag2plus_p"])),
+        ("exp739_axis1_va_domain_oe_spearman", "positive_claim", float(r739["summary"]["axis1_oe_p"])),
+        ("exp739_axis2_l_domain_oe_null", "null_control", float(r739["summary"]["axis2_oe_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

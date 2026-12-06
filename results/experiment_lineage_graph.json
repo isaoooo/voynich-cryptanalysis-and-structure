@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 736,
-  "n_edges": 1070,
+  "n_nodes": 739,
+  "n_edges": 1074,
   "status_counts": {
     "refuted": 41,
-    "supported": 601,
+    "supported": 604,
     "null": 76,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 861,
+    "derived_from": 864,
     "refutes": 16,
-    "synthesizes": 159,
+    "synthesizes": 160,
     "narrows": 34
   },
   "theme_labels_ja": {
@@ -24555,6 +24555,11 @@
           "exp_id": "Exp731",
           "exp_num": 731,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp737",
+          "exp_num": 737,
+          "relation": "derived_from"
         }
       ]
     },
@@ -24614,6 +24619,11 @@
         {
           "exp_id": "Exp733",
           "exp_num": 733,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp739",
+          "exp_num": 739,
           "relation": "synthesizes"
         }
       ]
@@ -24723,7 +24733,13 @@
           "relation": "narrows"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp737",
+          "exp_num": 737,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp735",
@@ -24751,7 +24767,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp738",
+          "exp_num": 738,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp736",
@@ -24772,6 +24794,81 @@
         {
           "exp_id": "Exp727",
           "exp_num": 727,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp737",
+      "exp_num": 737,
+      "title": "Exp737_Strict_Freq_Matched_ReAudit_of_Diagram_Wlast_Lock",
+      "headline": "Exp737 (Solid 1): Strict Frequency-Matched Re-Audit of the Diagram-Label W_last Lock ====================================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 232",
+      "script": "src/exp737_strict_freq_matched_reaudit_of_diagram_wlast_lock.py",
+      "parents": [
+        {
+          "exp_id": "Exp728",
+          "exp_num": 728,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp734",
+          "exp_num": 734,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp738",
+      "exp_num": 738,
+      "title": "Exp738_Anatomy_of_MS408_SameLine_Exact_Stem_Repetition",
+      "headline": "Exp738 (Solid 2): Anatomy of MS 408's Positive Same-Line Exact Stem Repetition (d0 = +0.49pp) =============================================================================================",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 232",
+      "script": "src/exp738_anatomy_of_ms408_same_line_exact_stem_repetition.py",
+      "parents": [
+        {
+          "exp_id": "Exp735",
+          "exp_num": 735,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp739",
+      "exp_num": 739,
+      "title": "Exp739_Unified_2x2_Elemental_Humoral_Axis_Test_Across_4_Sections",
+      "headline": "Exp739 (Core Bet): Do the 4 Physical Locks Form One Unified Orthogonal 2x2 Classifier (Axis 1: V:a vs V:e x Axis 2: -l vs -r) Across All Illustrated Domains?",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 232",
+      "script": "src/exp739_unified_2x2_elemental_humoral_axis_test_across_4_sections.py",
+      "parents": [
+        {
+          "exp_id": "Exp730",
+          "exp_num": 730,
           "relation": "synthesizes"
         }
       ],
@@ -34374,6 +34471,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp728",
+      "target": "Exp737",
+      "source_num": 728,
+      "target_num": 737,
+      "relation": "derived_from",
+      "note": "Cited in Exp737 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp729",
       "target": "Exp732",
       "source_num": 729,
@@ -34392,6 +34498,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp730",
+      "target": "Exp739",
+      "source_num": 730,
+      "target_num": 739,
+      "relation": "synthesizes",
+      "note": "Unified 2x2 (V:a/V:e x -l/-r) orthogonal classifier plane across 11 physical/prose domains: 4/4 quadrants populated, orthogonal (r=-0.36, p=0.27), blind O->E strong on Axis 1 V:a (r=+0.770, p=0.0056) & moderate on Axis 2 -l (+0.436 ns)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp731",
       "target": "Exp734",
       "source_num": 731,
@@ -34407,6 +34522,24 @@
       "target_num": 735,
       "relation": "derived_from",
       "note": "3-timescale decay curve benchmark proves MS408 (d1 Rep z=+7.7, Close z=+3.7) cleanly separates from both Latin (Apicius/Macer d0 negative anti-repeat) and Timm-Schinner (flat folio NULL z=-0.2/+0.1)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp734",
+      "target": "Exp737",
+      "source_num": 734,
+      "target_num": 737,
+      "relation": "derived_from",
+      "note": "Strict frequency-matched re-audit (identical 5..50 BOTH sides) vindicates diagram-label W_last lock (OR=2.63, p=1.0e-12; strengthens with freq: f5_10 2.07 -> f11_20 3.04 -> f21_50 3.58; MH 5+ OR=2.754)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp735",
+      "target": "Exp738",
+      "source_num": 735,
+      "target_num": 738,
+      "relation": "derived_from",
+      "note": "Anatomy of MS408 positive same-line exact stem repetition: both Lag-1 & Lag-2+ strongly positive across CurB (z=+5.31/+3.84), CurA (+3.97/+5.82) & H1-H3, with 80-89% carrying DIFFERENT affixes (paradigm variation)",
       "evidence_source": "curated"
     }
   ]

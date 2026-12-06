@@ -21061,6 +21061,76 @@ def build_fig231_exp734_736(r734: dict, r735: dict, r736: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig232_exp737_739(r737: dict, r738: dict, r739: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 232: Strict Freq-Matched W_last Survival (Exp737), Same-Line Inflected Stem Repetition (Exp738) & Unified 2x2 Classifier Plane (Exp739)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 232 — Freq-Matched W_last (Exp737), Same-Line Stem Repeat (Exp738) &amp; 2x2 Classifier Plane (Exp739)</text>')
+    lines.append('  <text x="28" y="53" class="note">Strict freq-matching vindicates W_last (MH OR=2.75, p=1.0e-12); same-line repeat is 80-89% diff-affix in H1-H3; 2x2 (V:a x -l) populates 4/4 quadrants (orth p=0.27).</text>')
+
+    # Panel A (Top-Left): Exp737 Strict Frequency-Matched W_last Survival
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp737: Strict Freq-Matched Diagram W_last (Vindicated!)</text>')
+    st7 = r737["strata"]
+    ax0 = 122.0
+    for idx, (bk, lbl) in enumerate([("f2_4", "Freq 2..4"), ("f5_10", "Freq 5..10"), ("f11_20", "Freq 11..20"), ("f21_50", "Freq 21..50")]):
+        sr = st7[bk]
+        yc = 116 + idx * 28
+        bw = min(max(sr["wlast_or"] * 28.0, 10.0), 115.0)
+        col = "#059669" if sr["wlast_p"] < 0.005 else "#d97706"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{sr["lab_wlast_pct"]:.1f}% vs {sr["ctrl_wlast_pct"]:.1f}% (OR={sr["wlast_or"]:.2f}, p={sr["wlast_p"]:.1e})</text>')
+    lines.append(f'  <text x="40" y="252" class="axis" style="font-size:7.1px;fill:#059669">Strict 5..50 BOTH sides: OR={r737["summary"]["pooled_5_50_wlast_or"]:.2f} (p=1.0e-12); MH 5+ OR={r737["mh_wlast_5p"]:.2f}!</text>')
+
+    # Panel B (Bottom-Left): Exp738 Same-Line Exact Stem Repetition Anatomy
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp738: Same-Line Exact Stem Repeat (Lag-1 &amp; Lag-2+ z)</text>')
+    bx0 = 122.0
+    b_rows = [
+        ("Currier B", r738["Currier_B"]["lag1_exact_rep"]["z"], f"Lag1 z={r738['Currier_B']['lag1_exact_rep']['z']:+.2f} | Lag2+ {r738['Currier_B']['lag2plus_exact_rep']['z']:+.2f} | DiffAff={r738['Currier_B']['diff_affix_pct']:.0f}%", "#2563eb"),
+        ("Currier A", r738["Currier_A"]["lag2plus_exact_rep"]["z"], f"Lag1 z={r738['Currier_A']['lag1_exact_rep']['z']:+.2f} | Lag2+ {r738['Currier_A']['lag2plus_exact_rep']['z']:+.2f} | DiffAff={r738['Currier_A']['diff_affix_pct']:.0f}%", "#059669"),
+        ("Hand 1 (A)", r738["by_scribe"]["Hand_1"]["lag2plus_exact_rep"]["z"], f"Lag1 z={r738['by_scribe']['Hand_1']['lag1_exact_rep']['z']:+.2f} | Lag2+ {r738['by_scribe']['Hand_1']['lag2plus_exact_rep']['z']:+.2f}", "#059669"),
+        ("Hand 3 (B)", r738["by_scribe"]["Hand_3"]["lag1_exact_rep"]["z"], f"Lag1 z={r738['by_scribe']['Hand_3']['lag1_exact_rep']['z']:+.2f} | Lag2+ {r738['by_scribe']['Hand_3']['lag2plus_exact_rep']['z']:+.2f} | DiffAff=89%", "#2563eb"),
+    ]
+    for idx, (lbl, zv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 27
+        bw = min(max(zv * 14.0, 8.0), 110.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:7.1px;fill:#2563eb">80-89% carry DIFFERENT affixes (paradigm variation: e/ai/ol/ar/al), universal H1-H3!</text>')
+
+    # Panel C (Right): Exp739 Unified 2x2 Classifier Plane (V:a vs -l)
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp739 (Core): 2x2 Physical Plane (V:a/V:e x -l/-r)</text>')
+    # Scatter plot box: x = V:a (30..100 -> 510..860), y = -l (30..90 -> 310..115)
+    lines.append('  <rect x="510" y="112" width="350" height="200" fill="#ffffff" stroke="#cbd5e1"/>')
+    lines.append('  <line x1="685" y1="112" x2="685" y2="312" stroke="#e2e8f0" stroke-dasharray="4,3"/>')
+    lines.append('  <line x1="510" y1="212" x2="860" y2="212" stroke="#e2e8f0" stroke-dasharray="4,3"/>')
+    for dr in r739["domains"]:
+        px = 510.0 + ((dr["va_pct"] - 30.0) / 70.0) * 340.0
+        py = 310.0 - ((dr["l_pct"] - 30.0) / 60.0) * 192.0
+        px = min(max(px, 518.0), 852.0)
+        py = min(max(py, 120.0), 304.0)
+        is_diag = dr["domain"].startswith("Diag_")
+        col = "#059669" if is_diag else "#2563eb"
+        snm = dr["domain"].replace("Diag_", "").replace("Prose_", "P:").replace("Zodiac_", "Z:").replace("Balneo_", "B:").replace("Pharma_", "Ph:").replace("Astro_", "A:")
+        lines.append(f'  <circle cx="{px:.1f}" cy="{py:.1f}" r="4.2" fill="{col}"/>')
+        lines.append(f'  <text x="{px + 6:.1f}" y="{py + 3:.1f}" class="axis" style="font-size:6.4px;fill:{col}">{escape(snm)}</text>')
+    lines.append('  <text x="685" y="326" text-anchor="middle" class="axis" style="font-size:7.0px;fill:#475569">Axis 1: V:a / (V:a + V:e) % (30% -&gt; 100%)</text>')
+    lines.append('  <line x1="480" y1="338" x2="882" y2="338" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="362" class="subtitle" style="font-size:9px">Unified 2x2 Classifier Verdict (Exp739):</text>')
+    lines.append(f'  <text x="482" y="384" class="axis" style="font-size:7.1px;fill:#059669">• 4/4 quadrants populated; Axis 1 &amp; Axis 2 orthogonal (r={r739["summary"]["cross_domain_orth_r"]:+.2f}, p=0.27).</text>')
+    lines.append(f'  <text x="482" y="404" class="axis" style="font-size:7.1px;fill:#2563eb">• Blind O-&gt;E stability: Axis 1 V:a r={r739["summary"]["axis1_oe_r"]:+.3f} (p=0.0056); Axis 2 -l r={r739["summary"]["axis2_oe_r"]:+.3f} (ns).</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#64748b">• Green = Physical Diagrams, Blue = Prose. 0 historical plaintext words claimed.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.112.0 (Exp737-739): Strict freq-matching vindicates W_last (OR=2.63, p=1.0e-12); same-line repeat is 80-89% diff-affix; 2x2 plane populates 4/4 quadrants.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -21786,6 +21856,9 @@ def generate_figures() -> list[Path]:
     r734 = json.loads((RESULTS_DIR / "exp734_wlast_diagram_label_share_across_5_prose_sections.json").read_text(encoding="utf-8"))
     r735 = json.loads((RESULTS_DIR / "exp735_3timescale_decay_curve_vs_latin_and_timm_schinner.json").read_text(encoding="utf-8"))
     r736 = json.loads((RESULTS_DIR / "exp736_1line_structured_latin_record_vs_diagram_aware_hoax_showdown.json").read_text(encoding="utf-8"))
+    r737 = json.loads((RESULTS_DIR / "exp737_strict_freq_matched_reaudit_of_diagram_wlast_lock.json").read_text(encoding="utf-8"))
+    r738 = json.loads((RESULTS_DIR / "exp738_anatomy_of_ms408_same_line_exact_stem_repetition.json").read_text(encoding="utf-8"))
+    r739 = json.loads((RESULTS_DIR / "exp739_unified_2x2_elemental_humoral_axis_test_across_4_sections.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -22019,6 +22092,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig229_exp728_730_730exp_milestone_6class_echo_and_5locks.svg", build_fig229_exp728_730(r728, r729, r730)),
         (FIGURES_DIR / "fig230_exp731_733_230fig_milestone_sufctrl_decay_and_zeroshot.svg", build_fig230_exp731_733(r731, r732, r733)),
         (FIGURES_DIR / "fig231_exp734_736_wlast_catch_decay_ext_and_10gate.svg", build_fig231_exp734_736(r734, r735, r736)),
+        (FIGURES_DIR / "fig232_exp737_739_freqmatch_wlast_repeat_and_2x2plane.svg", build_fig232_exp737_739(r737, r738, r739)),
     ]
     written = []
     for path, content in outputs:

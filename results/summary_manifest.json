@@ -1,5 +1,5 @@
 {
-  "version": "15.111.0",
+  "version": "15.112.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -924,6 +924,9 @@
     "exp733_zeroshot_cosmo_auroc": 0.7029,
     "exp734_n_sections_sig_wlast": 0,
     "exp735_ms408_d1_rep_z": 7.7,
-    "exp736_hoax6_of_10": 8
+    "exp736_hoax6_of_10": 8,
+    "exp737_mh_wlast_5p": 2.754,
+    "exp738_curB_diff_affix_pct": 86.9,
+    "exp739_axis1_oe_r": 0.7699
   }
 }
