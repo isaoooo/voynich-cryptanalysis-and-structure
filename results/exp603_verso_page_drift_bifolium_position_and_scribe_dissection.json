@@ -1,0 +1,106 @@
+{
+  "experiment": "Exp603: Gregory's Rule Hair-vs-Flesh Falsification & Per-Scribe Dissection of Verso-Only Page Drift",
+  "gregorys_rule_odd_vs_even_leaves": {
+    "currier_a_qo_odd_leaves": {
+      "n_leaves": 25,
+      "recto_mean": -0.0223,
+      "verso_mean": -0.0943,
+      "diff_v_minus_r": -0.072,
+      "paired_p": 0.01874,
+      "recto_vs_zero_p": 0.3957,
+      "verso_vs_zero_p": 0.0004299
+    },
+    "currier_a_qo_even_leaves": {
+      "n_leaves": 25,
+      "recto_mean": -0.0112,
+      "verso_mean": -0.0742,
+      "diff_v_minus_r": -0.063,
+      "paired_p": 0.1563,
+      "recto_vs_zero_p": 0.3666,
+      "verso_vs_zero_p": 0.003088
+    },
+    "currier_b_ey_odd_leaves": {
+      "n_leaves": 11,
+      "recto_mean": -0.0112,
+      "verso_mean": 0.1139,
+      "diff_v_minus_r": 0.1252,
+      "paired_p": 0.02441,
+      "recto_vs_zero_p": 0.6377,
+      "verso_vs_zero_p": 0.0009766
+    },
+    "currier_b_ey_even_leaves": {
+      "n_leaves": 10,
+      "recto_mean": 0.0218,
+      "verso_mean": 0.1012,
+      "diff_v_minus_r": 0.0793,
+      "paired_p": 0.08398,
+      "recto_vs_zero_p": 0.5566,
+      "verso_vs_zero_p": 0.03711
+    },
+    "currier_b_edy_odd_leaves": {
+      "n_leaves": 11,
+      "recto_mean": -0.0626,
+      "verso_mean": -0.0863,
+      "diff_v_minus_r": -0.0237,
+      "paired_p": 0.8984,
+      "recto_vs_zero_p": 0.3203,
+      "verso_vs_zero_p": 0.06738
+    },
+    "currier_b_edy_even_leaves": {
+      "n_leaves": 10,
+      "recto_mean": -0.0402,
+      "verso_mean": -0.1348,
+      "diff_v_minus_r": -0.0947,
+      "paired_p": 0.1309,
+      "recto_vs_zero_p": 0.3223,
+      "verso_vs_zero_p": 0.01953
+    }
+  },
+  "per_scribe_paired_leaves": {
+    "Scribe1_HerbalA_qo": {
+      "n_leaves": 45,
+      "recto_mean": -0.0122,
+      "verso_mean": -0.0811,
+      "diff_v_minus_r": -0.0689,
+      "paired_p": 0.009789,
+      "recto_vs_zero_p": 0.2917,
+      "verso_vs_zero_p": 3.328e-05
+    },
+    "Scribe2_Balneo_ey": {
+      "n_leaves": 9,
+      "recto_mean": 0.003,
+      "verso_mean": 0.0701,
+      "diff_v_minus_r": 0.0672,
+      "paired_p": 0.1641,
+      "recto_vs_zero_p": 1.0,
+      "verso_vs_zero_p": 0.02734
+    },
+    "Scribe2_Balneo_edy": {
+      "n_leaves": 9,
+      "recto_mean": -0.0588,
+      "verso_mean": -0.1611,
+      "diff_v_minus_r": -0.1023,
+      "paired_p": 0.3594,
+      "recto_vs_zero_p": 0.4961,
+      "verso_vs_zero_p": 0.02734
+    },
+    "Scribe3_Q20_ey": {
+      "n_leaves": 12,
+      "recto_mean": 0.0057,
+      "verso_mean": 0.1362,
+      "diff_v_minus_r": 0.1305,
+      "paired_p": 0.01221,
+      "recto_vs_zero_p": 0.8501,
+      "verso_vs_zero_p": 0.002441
+    },
+    "Scribe3_Q20_edy": {
+      "n_leaves": 12,
+      "recto_mean": -0.0468,
+      "verso_mean": -0.0706,
+      "diff_v_minus_r": -0.0239,
+      "paired_p": 0.5186,
+      "recto_vs_zero_p": 0.07715,
+      "verso_vs_zero_p": 0.02686
+    }
+  }
+}

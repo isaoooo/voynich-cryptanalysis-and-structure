@@ -617,6 +617,9 @@ from exp598_external_5lang_6corpora_top20_function_words_left_vs_right_atlas_sho
 from exp599_currier_a_right_governing_sho_o_syntax_and_currier_b_correspondence import run_exp599
 from exp600_600exp_milestone_currier_b_16L_0R_domino_vs_pure_stem_decomposition import run_exp600
 from exp601_external_postpositional_mirror_latin_italian_and_symmetric_word_jsd_showdown import run_exp601
+from exp602_currier_b_top50_symmetric_wholeword_constituent_network import run_exp602
+from exp603_verso_page_drift_bifolium_position_and_scribe_dissection import run_exp603
+from exp604_external_top15_function_word_transition_network_qap_showdown import run_exp604
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -626,7 +629,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.66.0 — 601 Experiments, 186 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.67.0 — 604 Experiments, 187 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1245,6 +1248,9 @@ def main():
     r599 = run_exp599()
     r600 = run_exp600()
     r601 = run_exp601()
+    r602 = run_exp602()
+    r603 = run_exp603()
+    r604 = run_exp604()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2051,6 +2057,9 @@ def main():
             "exp599_sho_gallows_or": r599["sho_currier_a_right_profile"]["next_prefix_enrichment"][0]["fisher_or"],
             "exp600_wholeword_sym_mean_asym": r600["summary"][4]["mean_asym"],
             "exp601_italian_mirror_flip_asym": r601["corpora"][9]["whole_word_symmetric"]["mean_asym"],
+            "exp602_right_to_left_constituent_or": r602["constituent_coupling_R_to_L"]["fisher_or"],
+            "exp603_scribe3_q20_ey_paired_p": r603["per_scribe_paired_leaves"]["Scribe3_Q20_ey"]["paired_p"],
+            "exp604_ms408_vs_macer_top15_z": r604["comparisons"][3]["blind_even_z"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

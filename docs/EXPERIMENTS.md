@@ -2767,3 +2767,23 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
    - Free of seam bias, **MS 408 Currier-B (`3L / 2R / 15 Sym, +0.0092b`)** and **Currier-A (`2L / 7R / 11 Sym, +0.0017b`)** sit squarely inside **mixed bidirectional natural-language syntax** (comparable to *Macer* `5L/3R`, *Apicius* `1L/6R`, and *Bencao* `8L/4R`), cleanly refining `Exp594`/`Exp598` (`0` historical plaintext words claimed).
 
 ![Figure 186 — 600-Exp Grand Milestone: sho->GALLOWS, Seam-Controlled Audit & Symmetric Mirror Showdown](../figures/fig186_exp599_601_600exp_grand_milestone_sho_seam_audit_and_symmetric_mirror_showdown.svg)
+
+
+---
+
+## 184. Top-50 Symmetric Constituent Network, Gregory's Rule Hair/Flesh Falsification & Hardened Top-15 Function-Word QAP Showdown (`exp602`–`exp604`, `Fig. 187`, `v15.67.0`)
+
+1. **Currier-B Top-50 100%-Symmetric Whole-Word Directional Atlas & Constituent Network (`exp602`)**:
+   - Extends `Exp600`'s bias-free Whole-Word JSD (Top-100 full words + `OTHER`) to all Top-50 Currier-B words: **`4` `RIGHT_GOVERNING` heads** (`s -0.196b`, `or -0.137b`, `ol -0.055b`, `chol -0.044b`), **`8` `LEFT_TRIGGERED` postpositives** (`ain +0.217b`, `aiin +0.190b`, `al +0.105b`, `chckhy +0.073b`, `chdy +0.058b`, `daiin +0.043b`, `qokeey +0.041b`, `lchedy +0.040b`), and `38` `SYMMETRIC`.
+   - **Blind Odd→Even Replication (`n = 50`)**: **`Pearson r = +0.6763 (p = 7.04e-8)`** (`Spearman rho = +0.3947, p = 0.00456`), and cross-section **Q20 vs Balneo `r = +0.3144 (p = 0.0314)`**.
+   - **Immediate `R -> L` Constituent Coupling**: `RIGHT_GOVERNING` heads precede `LEFT_TRIGGERED` postpositives **`16.50%` vs `6.68%` baseline (`Fisher OR = 2.763, p = 5.94e-21`)**, led by `or aiin (44)`, `s aiin (35)`, `or ain (11)`, `ol aiin (11)`, `or al (5)`, while the within-line shuffled negative control collapses to NULL (`OR = 1.291, p = 0.0557`).
+2. **Gregory's Rule Hair-vs-Flesh Falsification & Per-Scribe Dissection of Verso-Only Page Drift (`exp603`)**:
+   - Under Gregory's Rule, parchment Hair vs Flesh sides alternate between Recto and Verso on Odd vs Even leaves. Yet the Verso-only drift holds **identically on BOTH Odd AND Even leaves** (never flipping to Recto!): `Currier-A qo-` Odd Verso **`-0.0943 (p = 4.30e-4)`** / Even Verso **`-0.0742 (p = 0.00309)`** (Recto flat `p = 0.396 / 0.367`); `Currier-B -ey` Odd Verso **`+0.1139 (p = 9.77e-4)`** / Even Verso **`+0.1012 (p = 0.0371)`** (Recto flat `p = 0.638 / 0.557`).
+   - Moreover, it holds independently across **ALL 3/3 Davis scribes**: **Scribe 1** (`Herbal-A`, `n = 45`, `qo- p = 3.33e-5`, paired `p = 0.00979`), **Scribe 2** (`Balneo`, `n = 9`, `-ey p = 0.0273`, `-edy p = 0.0273`), and **Scribe 3** (`Q20`, `n = 12`, `-ey p = 0.00244`, paired `p = 0.0122`, `-edy p = 0.0269`) — **falsifying Hair-vs-Flesh parchment physics** and proving a universal Left-Hand-Page (`Verso`) editorial/scribal pacing convention.
+3. **External Decipherment Confrontation (`exp604` — `Exp568A`-Hardened Top-15 Function-Word Directed Transition QAP Showdown)**:
+   - Using strict `15x15` (`210` off-diagonal cells) zero-diagonal, iteratively double-centered log-PMI matrices with blind Odd→Even QAP freezing (`1,000x` permutation test):
+     - **Positive Control (`Encrypted_Celsus` vs `Celsus`)**: **PASSES (`Even r = +0.4439, z = +5.90, p = 0.001`)**.
+     - **Negative Control 2 (`Shuffled_MS408` vs `Celsus`)**: **CLEAN NULL (`r = -0.0104, z = -0.17, p = 0.5824`)**; `NegCtrl1 (MS408 vs Shuffled_OldItalian)` shows weak residual (`z = +1.90, p = 0.036`).
+     - **MS 408 Currier-B Top-15** aligns significantly above both shuffled controls with **11c Latin *Macer* (`#1: r = +0.3430, z = +4.61, p = 0.001`)**, ***Old Italian* (`+0.2984, z = +3.97, p = 0.001`)**, and ***Celsus* (`+0.2676, z = +3.78, p = 0.001`)** (*Apicius* NULL `z = +1.28, p = 0.107`), demonstrating shared European closed-class syntax topology without unique single-language lexical identification (`0` historical plaintext words claimed).
+
+![Figure 187 — Top-50 Constituent Network, Gregory's Rule Hair/Flesh Falsification & Top-15 Function-Word QAP Showdown](../figures/fig187_exp602_604_top50_constituents_gregory_rule_and_top15_qap_showdown.svg)

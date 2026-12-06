@@ -1,0 +1,239 @@
+{
+  "experiment": "Exp604 (External Decipherment Confrontation): Top-15 Function-Word Directed Transition Network QAP Showdown (Exp568A-Hardened)",
+  "ms408_top15": [
+    "chedy",
+    "ol",
+    "shedy",
+    "aiin",
+    "qokeedy",
+    "daiin",
+    "qokain",
+    "qokedy",
+    "ar",
+    "qokeey",
+    "or",
+    "chey",
+    "qokaiin",
+    "shey",
+    "al"
+  ],
+  "comparisons": [
+    {
+      "label": "PosCtrl_Encrypted_Celsus_vs_Celsus",
+      "src_odd_even_self_r": 0.7273,
+      "tgt_odd_even_self_r": 0.8381,
+      "odd_fit_qap_r": 0.5541,
+      "blind_even_qap_r": 0.4439,
+      "blind_even_z": 5.9,
+      "blind_even_perm_p": 0.001,
+      "top5_aligned_pairs": [
+        [
+          "in",
+          "id"
+        ],
+        [
+          "quae",
+          "in"
+        ],
+        [
+          "sunt",
+          "sunt"
+        ],
+        [
+          "aut",
+          "aut"
+        ],
+        [
+          "vel",
+          "vel"
+        ]
+      ]
+    },
+    {
+      "label": "MS408_CurrierB_vs_Latin_Celsus",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.8113,
+      "odd_fit_qap_r": 0.4297,
+      "blind_even_qap_r": 0.2676,
+      "blind_even_z": 3.78,
+      "blind_even_perm_p": 0.001,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "et"
+        ],
+        [
+          "ol",
+          "id"
+        ],
+        [
+          "shedy",
+          "quoque"
+        ],
+        [
+          "aiin",
+          "est"
+        ],
+        [
+          "qokeedy",
+          "quod"
+        ]
+      ]
+    },
+    {
+      "label": "MS408_CurrierB_vs_Latin_Apicius",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.5392,
+      "odd_fit_qap_r": 0.4394,
+      "blind_even_qap_r": 0.0963,
+      "blind_even_z": 1.28,
+      "blind_even_perm_p": 0.1069,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "in"
+        ],
+        [
+          "ol",
+          "ex"
+        ],
+        [
+          "shedy",
+          "liquamine"
+        ],
+        [
+          "aiin",
+          "aliter"
+        ],
+        [
+          "qokeedy",
+          "liquamen"
+        ]
+      ]
+    },
+    {
+      "label": "MS408_CurrierB_vs_Latin_Macer",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.6561,
+      "odd_fit_qap_r": 0.4522,
+      "blind_even_qap_r": 0.343,
+      "blind_even_z": 4.61,
+      "blind_even_perm_p": 0.001,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "est"
+        ],
+        [
+          "ol",
+          "non"
+        ],
+        [
+          "shedy",
+          "dicitur"
+        ],
+        [
+          "aiin",
+          "si"
+        ],
+        [
+          "qokeedy",
+          "ejus"
+        ]
+      ]
+    },
+    {
+      "label": "MS408_CurrierB_vs_Old_Italian",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.9267,
+      "odd_fit_qap_r": 0.4612,
+      "blind_even_qap_r": 0.2984,
+      "blind_even_z": 3.97,
+      "blind_even_perm_p": 0.001,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "a"
+        ],
+        [
+          "ol",
+          "e"
+        ],
+        [
+          "shedy",
+          "con"
+        ],
+        [
+          "aiin",
+          "mi"
+        ],
+        [
+          "qokeedy",
+          "l"
+        ]
+      ]
+    },
+    {
+      "label": "NegCtrl1_MS408_vs_Shuffled_OldItalian",
+      "src_odd_even_self_r": 0.6849,
+      "tgt_odd_even_self_r": 0.4079,
+      "odd_fit_qap_r": 0.4576,
+      "blind_even_qap_r": 0.1492,
+      "blind_even_z": 1.9,
+      "blind_even_perm_p": 0.036,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "ch"
+        ],
+        [
+          "ol",
+          "io"
+        ],
+        [
+          "shedy",
+          "il"
+        ],
+        [
+          "aiin",
+          "e"
+        ],
+        [
+          "qokeedy",
+          "di"
+        ]
+      ]
+    },
+    {
+      "label": "NegCtrl2_Shuffled_MS408_vs_Latin_Celsus",
+      "src_odd_even_self_r": 0.1382,
+      "tgt_odd_even_self_r": 0.8113,
+      "odd_fit_qap_r": 0.4248,
+      "blind_even_qap_r": -0.0104,
+      "blind_even_z": -0.17,
+      "blind_even_perm_p": 0.5824,
+      "top5_aligned_pairs": [
+        [
+          "chedy",
+          "quod"
+        ],
+        [
+          "ol",
+          "sed"
+        ],
+        [
+          "shedy",
+          "ex"
+        ],
+        [
+          "aiin",
+          "ut"
+        ],
+        [
+          "qokeedy",
+          "aut"
+        ]
+      ]
+    }
+  ]
+}

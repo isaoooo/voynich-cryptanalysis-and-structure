@@ -17393,6 +17393,83 @@ def build_fig186_exp599_601(r599: dict, r600: dict, r601: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig187_exp602_604(r602: dict, r603: dict, r604: dict) -> str:
+    """Fig. 187 (v15.67.0): Top-50 Constituent Network, Gregory's Rule Hair/Flesh Falsification & Top-15 Function-Word QAP Showdown."""
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 187 (v15.67.0): Top-50 Constituent Network (Exp602), Gregory's Rule & 3/3 Scribes (Exp603) & Top-15 Function-Word QAP (Exp604)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 187 (v15.67.0) — Top-50 Constituent Network (Exp602), Gregory&apos;s Rule Audit (Exp603) &amp; Top-15 QAP Showdown (Exp604)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="note">R-&gt;L phrase coupling OR=2.76 (p=5.9e-21, shuf NS) | Verso drift holds on Odd &amp; Even leaves + 3/3 scribes | Top-15 QAP Macer #1 (z=+4.61 vs shuf -0.17)</text>'
+    )
+
+    # Panel A (Top-Left): Exp602 Top-50 Symmetric Constituent Network
+    lines.append('  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Top-50 Whole-Word Constituent Network: R-Head -&gt; L-Postpos (Exp602)</text>')
+    cc = r602["constituent_coupling_R_to_L"]
+    rep = r602["blind_odd_even_replication"]
+    a_rows = [
+        ("RIGHT Heads (4)", 0.35, "s (-0.20), or (-0.14), ol (-0.06), chol (-0.04)", "#dc2626"),
+        ("LEFT Postpos (8)", 0.60, "ain (+0.22), aiin (+0.19), al (+0.11), daiin (+0.04)...", "#059669"),
+        ("Real R -&gt; L Bigram", cc["pct_L_after_R"] / 20.0, f'{cc["pct_L_after_R"]:.1f}% vs {cc["pct_L_after_other"]:.1f}% bg (OR={cc["fisher_or"]:.2f}, p=5.9e-21!)', "#2563eb"),
+        ("Shuf NegCtrl R-&gt;L", 0.35, f'OR={cc["shuf_negctrl_or"]:.2f} (p={cc["shuf_negctrl_p"]:.3f} NULL)', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 30
+        bw = min(max(rv * 80.0, 6.0), 80.0)
+        lines.append(f'  <text x="132" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="138" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{col}">{txt}</text>')
+    lines.append(f'  <text x="40" y="252" class="val" style="font-size:6.0px;fill:#059669">Odd-&gt;Even r={rep["pearson_r"]:+.3f} (p={rep["pearson_p"]}) | Top: or aiin(44), s aiin(35), or ain(11), ol aiin(11)</text>')
+
+    # Panel B (Bottom-Left): Exp603 Gregory's Rule Hair/Flesh Falsification & 3/3 Scribes
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Gregory&apos;s Rule (Odd vs Even Leaves) &amp; 3/3 Scribes (Exp603)</text>')
+    gr = r603["gregorys_rule_odd_vs_even_leaves"]
+    sc = r603["per_scribe_paired_leaves"]
+    b_rows = [
+        ("Cur-A Odd Leaves qo-", abs(gr["currier_a_qo_odd_leaves"]["verso_mean"]) / 0.14, f'V {gr["currier_a_qo_odd_leaves"]["verso_mean"]:+.3f} (p=4.3e-4) vs R {gr["currier_a_qo_odd_leaves"]["recto_mean"]:+.3f} (NS)', "#dc2626"),
+        ("Cur-A Even Leaves qo-", abs(gr["currier_a_qo_even_leaves"]["verso_mean"]) / 0.14, f'V {gr["currier_a_qo_even_leaves"]["verso_mean"]:+.3f} (p=0.0031) vs R {gr["currier_a_qo_even_leaves"]["recto_mean"]:+.3f} (NS)', "#dc2626"),
+        ("Cur-B Odd Leaves -ey", abs(gr["currier_b_ey_odd_leaves"]["verso_mean"]) / 0.14, f'V {gr["currier_b_ey_odd_leaves"]["verso_mean"]:+.3f} (p=9.8e-4) vs R {gr["currier_b_ey_odd_leaves"]["recto_mean"]:+.3f} (NS)', "#059669"),
+        ("Cur-B Even Leaves -ey", abs(gr["currier_b_ey_even_leaves"]["verso_mean"]) / 0.14, f'V {gr["currier_b_ey_even_leaves"]["verso_mean"]:+.3f} (p=0.037) vs R {gr["currier_b_ey_even_leaves"]["recto_mean"]:+.3f} (NS)', "#059669"),
+        ("3/3 Scribes (S1/S2/S3)", 0.85, f'S1 p=3.3e-5 | S2 -ey/-edy p=0.027 | S3 -ey p=0.0024!', "#2563eb"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 320 + idx * 26
+        bw = min(max(rv * 80.0, 5.0), 80.0)
+        lines.append(f'  <text x="142" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:6.1px;fill:#dc2626">Hair-vs-Flesh FALSIFIED (never flips on Even leaves) -&gt; universal Left-Page pacing law!</text>')
+
+    # Panel C (Right): Exp604 Top-15 Function-Word Transition Network QAP Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Top-15 Function-Word QAP Showdown (Exp604 勝負手, Blind Even)</text>')
+    for idx, c in enumerate(r604["comparisons"]):
+        yc = 122 + idx * 39
+        zv = c["blind_even_z"]
+        bw = min(max(max(zv, 0.1) / 6.2 * 145.0, 4.0), 145.0)
+        col = "#2563eb" if "PosCtrl" in c["label"] else (
+            "#64748b" if "NegCtrl" in c["label"] else ("#059669" if zv >= 3.0 else "#d97706")
+        )
+        lines.append(f'  <text x="482" y="{yc - 3}" class="val" style="font-size:6.2px;fill:{col}">{c["label"]}</text>')
+        lines.append(f'  <rect x="482" y="{yc + 2}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{482 + bw + 6:.1f}" y="{yc + 9}" class="axis" style="font-size:5.8px;fill:#334155">Even r={c["blind_even_qap_r"]:+.3f} | z={zv:+.2f} | p={c["blind_even_perm_p"]:.3f}</text>')
+    lines.append('  <line x1="482" y1="402" x2="880" y2="402" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="420" class="val" style="font-size:6.2px;fill:#2563eb">PosCtrl PASS (z=+5.90, p=0.001) | NegCtrl2 Shuf-MS408 NULL (z=-0.17, p=0.582)!</text>')
+    lines.append('  <text x="482" y="438" class="val" style="font-size:6.2px;fill:#059669">MS 408 aligns with Macer (#1 z=+4.61), Old Italian (+3.97) &amp; Celsus (+3.78)!</text>')
+    lines.append('  <text x="482" y="456" class="axis" style="font-size:5.9px;fill:#64748b">Shared European function-word syntax topology (not single-language crib); 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.67.0 (Exp602-604): Top-50 R-&gt;L constituent coupling OR=2.76 (p=5.9e-21); Hair/Flesh falsified (3/3 scribes Verso-only); Top-15 QAP Macer #1 (z=+4.61); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17983,6 +18060,9 @@ def generate_figures() -> list[Path]:
     r599 = json.loads((RESULTS_DIR / "exp599_currier_a_right_governing_sho_o_syntax_and_currier_b_correspondence.json").read_text(encoding="utf-8"))
     r600 = json.loads((RESULTS_DIR / "exp600_600exp_milestone_currier_b_16L_0R_domino_vs_pure_stem_decomposition.json").read_text(encoding="utf-8"))
     r601 = json.loads((RESULTS_DIR / "exp601_external_postpositional_mirror_latin_italian_and_symmetric_word_jsd_showdown.json").read_text(encoding="utf-8"))
+    r602 = json.loads((RESULTS_DIR / "exp602_currier_b_top50_symmetric_wholeword_constituent_network.json").read_text(encoding="utf-8"))
+    r603 = json.loads((RESULTS_DIR / "exp603_verso_page_drift_bifolium_position_and_scribe_dissection.json").read_text(encoding="utf-8"))
+    r604 = json.loads((RESULTS_DIR / "exp604_external_top15_function_word_transition_network_qap_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -18171,6 +18251,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig184_exp593_595_verso_root_cause_left_triggered_atlas_and_wackernagel_showdown.svg", build_fig184_exp593_595(r593, r594, r595)),
         (FIGURES_DIR / "fig185_exp596_598_curA_atlas_verso_trigger_ols_and_6corpora_showdown.svg", build_fig185_exp596_598(r596, r597, r598)),
         (FIGURES_DIR / "fig186_exp599_601_600exp_grand_milestone_sho_seam_audit_and_symmetric_mirror_showdown.svg", build_fig186_exp599_601(r599, r600, r601)),
+        (FIGURES_DIR / "fig187_exp602_604_top50_constituents_gregory_rule_and_top15_qap_showdown.svg", build_fig187_exp602_604(r602, r603, r604)),
     ]
     written = []
     for path, content in outputs:

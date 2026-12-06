@@ -479,6 +479,9 @@ def sync_paper_numbers() -> Path:
     r599 = load("exp599_currier_a_right_governing_sho_o_syntax_and_currier_b_correspondence.json")
     r600 = load("exp600_600exp_milestone_currier_b_16L_0R_domino_vs_pure_stem_decomposition.json")
     r601 = load("exp601_external_postpositional_mirror_latin_italian_and_symmetric_word_jsd_showdown.json")
+    r602 = load("exp602_currier_b_top50_symmetric_wholeword_constituent_network.json")
+    r603 = load("exp603_verso_page_drift_bifolium_position_and_scribe_dissection.json")
+    r604 = load("exp604_external_top15_function_word_transition_network_qap_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1125,6 +1128,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveNineNineShoGalOr}}{{{r599['sho_currier_a_right_profile']['next_prefix_enrichment'][0]['fisher_or']:.2f}}}",
         f"\\newcommand{{\\ExpSixZeroZeroWholeWordAsym}}{{{r600['summary'][4]['mean_asym']:.4f}}}",
         f"\\newcommand{{\\ExpSixZeroOneItMirrorAsym}}{{{r601['corpora'][9]['whole_word_symmetric']['mean_asym']:.4f}}}",
+        f"\\newcommand{{\\ExpSixZeroTwoRLOr}}{{{r602['constituent_coupling_R_to_L']['fisher_or']:.2f}}}",
+        f"\\newcommand{{\\ExpSixZeroThreeScribeThreeP}}{{{r603['per_scribe_paired_leaves']['Scribe3_Q20_ey']['paired_p']:.4f}}}",
+        f"\\newcommand{{\\ExpSixZeroFourMacerZ}}{{{r604['comparisons'][3]['blind_even_z']:+.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

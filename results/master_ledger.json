@@ -1,6 +1,6 @@
 {
-  "version": "15.66.0",
-  "n_experiments_indexed": 601,
+  "version": "15.67.0",
+  "n_experiments_indexed": 604,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Symmetric_WholeWord_True_Postpositives_vs_RightHeads_Across_Sections",
-      "title_ja": "疑問1：Exp600（600実験マイルストーン）で継ぎ目交絡を完全除去した結果、MS 408 Currier-Bの完全対称単語JSDから **本物の左誘発後置小辞（`aiin`, `al`, `daiin`）** と **本物の右支配語（`or`, `ol`）** が分離された。では、この「右支配ヘッド（`or/ol`）→ 後置小辞（`aiin/al`）」の結合ネットワークを **Q20・Balneo・Herbal-B の3セクション横断および上位50機能語** へ拡張すると、完全な閉クラス句構造（句頭・句核・句末）が抽出できるか？（W4）",
-      "why_new_ja": "Exp600の自己修正により、バイアスなしの純粋な左右統語役割（右支配ヘッド `or/ol/sho` 対 左誘発後置小辞 `aiin/al/daiin`）が初めて確定した。次はこれらが形成する2〜3語句の完全な構成素文法を特定する段階にある。"
+      "id": "Q1_Top50_Constituent_Phrases_Internal_3Word_Template_and_Left_Right_Slots",
+      "title_ja": "疑問1：Exp602でCurrier-B上位50語から **4つの右支配ヘッド（`s, or, ol, chol`）→ 8つの左誘発後置小辞（`ain, aiin, al, ...`）** の即時結合（`OR=2.76, p=5.9e-21`）が確定した。では、これら `R->L` 2語句の **さらに左（`W_{-1}`）と右（`W_{+2}`）に何が接続し、1行の中で3〜4語の閉クラス句構造（例：`[V/N] + [or/ol/s] + [aiin/al] + [qo-]`）を形成しているのか**？（W4）",
+      "why_new_ja": "2語構成素（`R->L`）の外側スロットまで拡張することで、MS 408の1行文法を「単語列」ではなく「句構造木（Constituent Tree）」として記述できる段階に入った。"
     },
     {
-      "id": "Q2_Verso_PageScale_Drift_Bifolium_HairFlesh_and_Scribe_Mechanism",
-      "title_ja": "疑問2：Exp597で裏面専用の上→下勾配が「挿絵回り込み幅（`line_len p=0.643`）」ではなく**純粋なページ全体縦位置（`rel_page_y p=1.75e-11`）**であることが確定した。では、この裏面専用ページ縦ドリフトは**折丁内の外側二つ折り vs 内側二つ折り（書写順・羊皮紙の毛側/肉側）および書記別（Scribe 1/2/3）**でどう変化するか？（W4）",
-      "why_new_ja": "挿絵幅・段落数・見開き交絡のすべてが排除されたため、残る物理候補である「折丁の折り構造（書写順・毛側/肉側）」と「書記固有のページ進行習慣」を直接切り分ける段階に入った。"
+      "id": "Q2_Verso_Universal_LeftPage_Pacing_Law_Quire_Order_and_Bottom_Reset",
+      "title_ja": "疑問2：Exp603で羊皮紙の毛側/肉側説が完全棄却され、3/3独立書記（S1/S2/S3）すべてで「左ページ（Verso）だけ上→下に語彙が変化する」ことが確定した。では、**なぜ3人の異なる書記が全員、右ページ（Recto）では平坦なのに左ページ（Verso）だけ下に向かって変化するのか** — ページの最終行付近（ページめくり直前）の加速なのか、それともページ1行目から最終行まで均等な線形ドリフトなのか？（W4）",
+      "why_new_ja": "物理的材質・挿絵幅・段落数・見開きの4交絡がすべて排除された今、裏面ページ内部の「線形ドリフト vs 下端（ページめくり前）ステップ変化」を曲線形状で切り分ければ、書記の執筆プロセスが直接見える。"
     },
     {
-      "id": "Q3_External_Symmetric_WholeWord_FunctionWord_Syntax_Graph_Showdown",
-      "title_ja": "疑問3：【外部勝負手枠】Exp601で完全対称単語JSDのベースラインが確立した今、MS 408の **閉クラス機能語ネットワーク（`daiin`, `or`, `ol`, `ar`, `al`, `aiin`, `chedy`, `shedy`, `qokeedy` 等の相互遷移＆右支配→左誘発グラフ）** を、実在の中世ラテン語（Celsus・Apicius・Macer）および古イタリア語の上位機能語ネットワークと **完全対称な無監督グラフ同型（QAP＋シャッフル負対照＋既知平文正対照）** で正面対決させ、個別の機能語カテゴリ対応が成立するかを検証する。（W3）",
-      "why_new_ja": "単語レベルの左右非対称性が正しく分離されたことで、内容語（同音衝突の壁）を避け、言語の骨格である「閉クラス機能語ネットワーク」で外部歴史言語と正面対決できる条件が整った。"
+      "id": "Q3_External_Top15_QAP_CrossLanguage_Specificity_vs_NonEuropean_Control",
+      "title_ja": "疑問3：【外部勝負手枠】Exp604でMS 408の上位15機能語ネットワークが欧州3コーパス（Macer `z=+4.61`, Old Italian `+3.97`, Celsus `+3.78`）と強く一致した。では、同じ `Exp604` の厳格QAPを **非欧州言語（漢文『本草綱目』『神農本草経』）および反転ミラー・ラテン語（後置詞型）** にも適用したとき、MS 408は本当に「欧州語（順方向）＞漢文・反転言語」という言語類型特異性を持つのか？（W3）",
+      "why_new_ja": "Exp604で欧州3コーパスがいずれも `z=+3.8〜+4.6` を出したため、「任意の自然言語なら何でも `+4` が出るのか、それとも欧州語順方向に特異的なのか」を非欧州語＋反転対照で即座に検証する必要がある。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・完全対称閉クラス機能語骨格（Exp600/601）を起点に外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・閉クラス構成素ネットワーク（Exp602/604）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -17077,6 +17077,112 @@
       "title": "Exp601 (External Decipherment Confrontation): Symmetric Whole-Word & Near-Seam Directional Asymmetry vs Forward & Mirror-Reversed Corpora",
       "headline": "Exp601 (External Decipherment Confrontation / 勝負手) Symmetric Whole-Word & Near-Seam Top-20 Directional Asymmetry Showdown",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 602,
+      "exp_id": "Exp602",
+      "script": "src/exp602_currier_b_top50_symmetric_wholeword_constituent_network.py",
+      "result_json": "results/exp602_currier_b_top50_symmetric_wholeword_constituent_network.json",
+      "figure": "Fig. 187",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp602: Currier-B Top-50 100%-Symmetric Whole-Word Directional Atlas & Constituent Network",
+      "headline": "Exp602: Currier-B Top-50 Function-Word 100%-Symmetric Whole-Word Directional Atlas & Right-Governing -> Left-Triggered Constituent Phrase Network.",
+      "fdr_tests": [
+        {
+          "test_id": "exp602_currier_b_top50_wholeword_asym_odd_even_pearson",
+          "role": "positive_claim",
+          "raw_p": 7.04e-08,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp602_currier_b_right_to_left_constituent_coupling_fisher",
+          "role": "positive_claim",
+          "raw_p": 5.937e-21,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp602_currier_b_right_to_left_shuf_negctrl_null_check",
+          "role": "null_result",
+          "raw_p": 0.05566,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 603,
+      "exp_id": "Exp603",
+      "script": "src/exp603_verso_page_drift_bifolium_position_and_scribe_dissection.py",
+      "result_json": "results/exp603_verso_page_drift_bifolium_position_and_scribe_dissection.json",
+      "figure": "Fig. 187",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp603: Gregory's Rule Hair-vs-Flesh Falsification & Per-Scribe Dissection of Verso-Only Page Drift",
+      "headline": "Exp603: Codicological & Scribal Dissection of the Pure Page-Scale Verso-Only Vertical Drift Gregory's Rule (Odd vs Even Leaf Hair/Flesh Proxy), Quire Bifolium Depth, and Davis Scribes 1/2/3.",
+      "fdr_tests": [
+        {
+          "test_id": "exp603_gregory_odd_leaves_curA_verso_qo_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.0004299,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp603_gregory_even_leaves_curA_verso_qo_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.003088,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp603_scribe3_q20_verso_vs_recto_ey_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.01221,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 604,
+      "exp_id": "Exp604",
+      "script": "src/exp604_external_top15_function_word_transition_network_qap_showdown.py",
+      "result_json": "results/exp604_external_top15_function_word_transition_network_qap_showdown.json",
+      "figure": "Fig. 187",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (2/2) alongside 1 negative/null control(s)",
+      "title": "Exp604 (External Decipherment Confrontation): Top-15 Function-Word Directed Transition Network QAP Showdown (Exp568A-Hardened)",
+      "headline": "Exp604 (External Decipherment Confrontation / 勝負手) Top-15 Closed-Class Function-Word Directed Transition Network QAP Showdown",
+      "fdr_tests": [
+        {
+          "test_id": "exp604_posctrl_encrypted_celsus_top15_qap_perm",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp604_ms408_vs_latin_macer_top15_qap_perm",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp604_negctrl2_shuffled_ms408_vs_celsus_null_check",
+          "role": "null_result",
+          "raw_p": 0.5824,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,294 @@
+{
+  "experiment": "Exp602: Currier-B Top-50 100%-Symmetric Whole-Word Directional Atlas & Constituent Network",
+  "role_counts": {
+    "SYMMETRIC": 38,
+    "RIGHT_GOVERNING": 4,
+    "LEFT_TRIGGERED": 8
+  },
+  "left_triggered_words": [
+    "ain",
+    "aiin",
+    "al",
+    "chckhy",
+    "chdy",
+    "daiin",
+    "qokeey",
+    "lchedy"
+  ],
+  "right_governing_words": [
+    "s",
+    "or",
+    "ol",
+    "chol"
+  ],
+  "blind_odd_even_replication": {
+    "n_words": 50,
+    "pearson_r": 0.6763,
+    "pearson_p": 7.04e-08,
+    "spearman_rho": 0.3947,
+    "spearman_p": 0.004563
+  },
+  "cross_section_q20_vs_balneo": {
+    "n_words": 47,
+    "pearson_r": 0.3144,
+    "pearson_p": 0.03135,
+    "spearman_rho": 0.1123,
+    "spearman_p": 0.4522
+  },
+  "constituent_coupling_R_to_L": {
+    "obs_R_to_L": 136,
+    "obs_R_total": 824,
+    "pct_L_after_R": 16.5,
+    "pct_L_after_other": 6.68,
+    "fisher_or": 2.763,
+    "fisher_p": 5.937e-21,
+    "shuf_negctrl_or": 1.291,
+    "shuf_negctrl_p": 0.05566,
+    "top10_R_to_L_bigrams": [
+      [
+        "or aiin",
+        44
+      ],
+      [
+        "s aiin",
+        35
+      ],
+      [
+        "or ain",
+        11
+      ],
+      [
+        "ol aiin",
+        11
+      ],
+      [
+        "or al",
+        5
+      ],
+      [
+        "ol daiin",
+        4
+      ],
+      [
+        "ol chdy",
+        4
+      ],
+      [
+        "s ain",
+        4
+      ],
+      [
+        "ol lchedy",
+        3
+      ],
+      [
+        "or chdy",
+        3
+      ]
+    ]
+  },
+  "top10_left_triggered": [
+    {
+      "word": "ain",
+      "n": 95,
+      "jsd_l": 0.4007,
+      "jsd_r": 0.1836,
+      "asym": 0.2171,
+      "boot_p_l": 0.0,
+      "boot_p_r": 1.0,
+      "role": "LEFT_TRIGGERED"
+    },
+    {
+      "word": "aiin",
+      "n": 367,
+      "jsd_l": 0.333,
+      "jsd_r": 0.1426,
+      "asym": 0.1904,
+      "boot_p_l": 0.0,
+      "boot_p_r": 1.0,
+      "role": "LEFT_TRIGGERED"
+    },
+    {
+      "word": "al",
+      "n": 185,
+      "jsd_l": 0.2619,
+      "jsd_r": 0.1568,
+      "asym": 0.1051,
+      "boot_p_l": 0.0,
+      "boot_p_r": 1.0,
+      "role": "LEFT_TRIGGERED"
+    },
+    {
+      "word": "chckhy",
+      "n": 121,
+      "jsd_l": 0.2437,
+      "jsd_r": 0.1708,
+      "asym": 0.0729,
+      "boot_p_l": 0.0067,
+      "boot_p_r": 0.9933,
+      "role": "LEFT_TRIGGERED"
+    },
+    {
+      "word": "chdy",
+      "n": 128,
+      "jsd_l": 0.2317,
+      "jsd_r": 0.1739,
+      "asym": 0.0578,
+      "boot_p_l": 0.0033,
+      "boot_p_r": 0.9967,
+      "role": "LEFT_TRIGGERED"
+    },
+    {
+      "word": "okal",
+      "n": 96,
+      "jsd_l": 0.2512,
+      "jsd_r": 0.2043,
+      "asym": 0.0469,
+      "boot_p_l": 0.0833,
+      "boot_p_r": 0.9167,
+      "role": "SYMMETRIC"
+    },
+    {
+      "word": "daiin",
+      "n": 305,
+      "jsd_l": 0.1573,
+      "jsd_r": 0.1144,
+      "asym": 0.0429,
+      "boot_p_l": 0.0067,
+      "boot_p_r": 0.9933,
+      "role": "LEFT_TRIGGERED"
+    },
+    {
+      "word": "qokey",
+      "n": 89,
+      "jsd_l": 0.2599,
+      "jsd_r": 0.2175,
+      "asym": 0.0424,
+      "boot_p_l": 0.37,
+      "boot_p_r": 0.63,
+      "role": "SYMMETRIC"
+    },
+    {
+      "word": "qokeey",
+      "n": 262,
+      "jsd_l": 0.164,
+      "jsd_r": 0.1232,
+      "asym": 0.0407,
+      "boot_p_l": 0.0367,
+      "boot_p_r": 0.9633,
+      "role": "LEFT_TRIGGERED"
+    },
+    {
+      "word": "qotedy",
+      "n": 87,
+      "jsd_l": 0.265,
+      "jsd_r": 0.2243,
+      "asym": 0.0407,
+      "boot_p_l": 0.2467,
+      "boot_p_r": 0.7533,
+      "role": "SYMMETRIC"
+    }
+  ],
+  "top10_right_governing": [
+    {
+      "word": "s",
+      "n": 102,
+      "jsd_l": 0.2055,
+      "jsd_r": 0.4019,
+      "asym": -0.1964,
+      "boot_p_l": 1.0,
+      "boot_p_r": 0.0,
+      "role": "RIGHT_GOVERNING"
+    },
+    {
+      "word": "or",
+      "n": 259,
+      "jsd_l": 0.1107,
+      "jsd_r": 0.2476,
+      "asym": -0.1369,
+      "boot_p_l": 1.0,
+      "boot_p_r": 0.0,
+      "role": "RIGHT_GOVERNING"
+    },
+    {
+      "word": "ol",
+      "n": 422,
+      "jsd_l": 0.0785,
+      "jsd_r": 0.1338,
+      "asym": -0.0553,
+      "boot_p_l": 1.0,
+      "boot_p_r": 0.0,
+      "role": "RIGHT_GOVERNING"
+    },
+    {
+      "word": "chol",
+      "n": 99,
+      "jsd_l": 0.174,
+      "jsd_r": 0.2176,
+      "asym": -0.0436,
+      "boot_p_l": 0.9567,
+      "boot_p_r": 0.0433,
+      "role": "RIGHT_GOVERNING"
+    },
+    {
+      "word": "oteedy",
+      "n": 88,
+      "jsd_l": 0.1941,
+      "jsd_r": 0.2363,
+      "asym": -0.0422,
+      "boot_p_l": 0.9,
+      "boot_p_r": 0.1,
+      "role": "SYMMETRIC"
+    },
+    {
+      "word": "okaiin",
+      "n": 168,
+      "jsd_l": 0.1332,
+      "jsd_r": 0.1726,
+      "asym": -0.0394,
+      "boot_p_l": 0.88,
+      "boot_p_r": 0.12,
+      "role": "SYMMETRIC"
+    },
+    {
+      "word": "sheey",
+      "n": 98,
+      "jsd_l": 0.21,
+      "jsd_r": 0.2437,
+      "asym": -0.0337,
+      "boot_p_l": 0.8433,
+      "boot_p_r": 0.1567,
+      "role": "SYMMETRIC"
+    },
+    {
+      "word": "otaiin",
+      "n": 109,
+      "jsd_l": 0.1954,
+      "jsd_r": 0.2206,
+      "asym": -0.0252,
+      "boot_p_l": 0.6067,
+      "boot_p_r": 0.3933,
+      "role": "SYMMETRIC"
+    },
+    {
+      "word": "qol",
+      "n": 136,
+      "jsd_l": 0.2349,
+      "jsd_r": 0.2597,
+      "asym": -0.0248,
+      "boot_p_l": 0.8833,
+      "boot_p_r": 0.1167,
+      "role": "SYMMETRIC"
+    },
+    {
+      "word": "qokar",
+      "n": 141,
+      "jsd_l": 0.1859,
+      "jsd_r": 0.2104,
+      "asym": -0.0245,
+      "boot_p_l": 0.8467,
+      "boot_p_r": 0.1533,
+      "role": "SYMMETRIC"
+    }
+  ]
+}

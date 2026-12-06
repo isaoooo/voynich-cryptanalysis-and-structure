@@ -218,6 +218,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (594, 600, "narrows", "600-Exp Milestone self-correction: 5 seam ablations prove Exp594's 16L/0R was inflated by Ending_vs_Ending domino seam; symmetric Whole-Word yields 4L(aiin/al/daiin) + 2R(or/ol)"),
     (598, 600, "narrows", "Resolves Ending_vs_Ending seam bias in Exp598 by flipping to Onset_vs_Onset (1L/10R) and 100%-symmetric WholeWord_Top60 (4L/2R)"),
     (600, 601, "synthesizes", "Symmetric Whole-Word external showdown vs Forward & Mirror-Reversed Latin/Italian & Chinese: Shuffled=0L/0R, Mirror flips Italian 7L/12R->12L/7R, MS 408 matches mixed bidirectional syntax"),
+    (600, 602, "derived_from", "Top-50 symmetric Whole-Word atlas (Odd->Even r=+0.676, p=7.0e-8): 4 R-heads (s,or,ol,chol) lock onto 8 L-postpositives (ain,aiin,al,...) at OR=2.76 (p=5.9e-21, shuf NS)"),
+    (597, 603, "derived_from", "Gregory's Rule Hair-vs-Flesh falsification: Verso-only drift holds identically on BOTH Odd & Even leaves and across 3/3 independent Davis scribes (S1/S2/S3)"),
+    (601, 604, "synthesizes", "Exp568A-hardened Top-15 function-word QAP showdown: PosCtrl Encrypted-Celsus PASS (z=+5.90), Shuf-MS408 NULL (-0.17), MS 408 aligns with Macer (#1 z=+4.61), Old Italian (+3.97), Celsus (+3.78)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

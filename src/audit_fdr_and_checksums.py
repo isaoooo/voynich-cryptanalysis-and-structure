@@ -550,6 +550,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r599 = load("exp599_currier_a_right_governing_sho_o_syntax_and_currier_b_correspondence.json")
     r600 = load("exp600_600exp_milestone_currier_b_16L_0R_domino_vs_pure_stem_decomposition.json")
     r601 = load("exp601_external_postpositional_mirror_latin_italian_and_symmetric_word_jsd_showdown.json")
+    r602 = load("exp602_currier_b_top50_symmetric_wholeword_constituent_network.json")
+    r603 = load("exp603_verso_page_drift_bifolium_position_and_scribe_dissection.json")
+    r604 = load("exp604_external_top15_function_word_transition_network_qap_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1571,6 +1574,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp599_currier_a_sho_avoids_right_da_fisher", "positive_claim", float(r599["sho_currier_a_right_profile"]["next_prefix_enrichment"][-1]["fisher_p"])),
         ("exp599_sho_currier_a_vs_b_freq_drop_fisher", "positive_claim", float(r599["currier_a_vs_b_frequency_shift"][0]["fisher_p"])),
         ("exp599_sho_12cat_prefix_odd_even_null_check", "null_result", float(r599["sho_blind_odd_even_replication"]["prefix_spearman_p"])),
+        ("exp602_currier_b_top50_wholeword_asym_odd_even_pearson", "positive_claim", float(r602["blind_odd_even_replication"]["pearson_p"])),
+        ("exp602_currier_b_right_to_left_constituent_coupling_fisher", "positive_claim", float(r602["constituent_coupling_R_to_L"]["fisher_p"])),
+        ("exp602_currier_b_right_to_left_shuf_negctrl_null_check", "null_result", float(r602["constituent_coupling_R_to_L"]["shuf_negctrl_p"])),
+        ("exp603_gregory_odd_leaves_curA_verso_qo_wilcoxon", "positive_claim", float(r603["gregorys_rule_odd_vs_even_leaves"]["currier_a_qo_odd_leaves"]["verso_vs_zero_p"])),
+        ("exp603_gregory_even_leaves_curA_verso_qo_wilcoxon", "positive_claim", float(r603["gregorys_rule_odd_vs_even_leaves"]["currier_a_qo_even_leaves"]["verso_vs_zero_p"])),
+        ("exp603_scribe3_q20_verso_vs_recto_ey_wilcoxon", "positive_claim", float(r603["per_scribe_paired_leaves"]["Scribe3_Q20_ey"]["paired_p"])),
+        ("exp604_posctrl_encrypted_celsus_top15_qap_perm", "positive_claim", float(r604["comparisons"][0]["blind_even_perm_p"])),
+        ("exp604_ms408_vs_latin_macer_top15_qap_perm", "positive_claim", float(r604["comparisons"][3]["blind_even_perm_p"])),
+        ("exp604_negctrl2_shuffled_ms408_vs_celsus_null_check", "null_result", float(r604["comparisons"][6]["blind_even_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
