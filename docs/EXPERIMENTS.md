@@ -2704,3 +2704,22 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
      - **ONLY ONE natural-language class matches MS 408**: **Latin 2nd-position postpositive discourse particles (`et` vs `{autem, enim, vero}` in Celsus: `JSD_left = 0.1184b >> JSD_right = 0.0702b`, `Asym = +0.0482b`, `L/R = 1.687x`, `boot p = 0.000`, `cos_R = 0.9432`)** (`0` historical plaintext words claimed).
 
 ![Figure 183 — 590-Exp Milestone: Currier-A Triggers, Same-Leaf Verso qo->ch/sh & Medieval Corpora](../figures/fig183_exp590_592_590exp_milestone_curA_triggers_verso_qo_and_medieval_corpora.svg)
+
+
+---
+
+## 181. Verso-Only Gradient Root Cause, 15/22 Left-Triggered Closed-Class Atlas & External Latin Wackernagel Micro-Syntax Showdown (`exp593`–`exp595`, `Fig. 184`, `v15.64.0`)
+
+1. **Root-Cause Dissection of the Manuscript-Wide Verso-Only Top→Bottom Gradient (`exp593`)**:
+   - Extends `Exp588` (Currier-B `-edy -> -ey`) and `Exp591` (Currier-A `qo- -> ch/sh-`) to **Herbal-B** (`13` same-leaf pairs: Verso `qo-` slope `-0.0670, vs 0 p = 0.0171` vs Recto NS `p = 0.216`), **physical facing openings (`fNv` left page vs `f(N+1)r` right page)** (`18` Q20/Balneo spreads: Verso `-ey` rises steeper than its facing Recto `+0.0957 vs +0.0108, paired Wilcoxon p = 0.0342`, `13/18` spreads; `34` Currier-A spreads: Verso `qo-` `-0.0872, p = 1.21e-4` vs facing Recto NS `p = 0.203`), and **single-paragraph vs multi-paragraph Verso pages** (Currier-A `qo-` drops on BOTH single-paragraph Verso `p = 0.0110` and multi-paragraph Verso `p = 1.22e-4`, paired `p = 0.00471`).
+   - **Within-Paragraph Smoking Gun & Line-Shuffle Negative Control**: Measuring strictly **within individual paragraphs** (`49` Currier-A leaves), Verso paragraphs STILL drop `qo-` significantly steeper than Recto paragraphs (**`-0.0814 vs -0.0231, paired Wilcoxon p = 0.0360`, Verso vs 0 `p = 1.75e-5`**), and a 200x within-page line-order shuffle collapses both Currier-A `qo-` (`perm p = 0.000`) and Currier-B `-edy` (`perm p = 0.015`) Verso-minus-Recto differences to zero.
+2. **Currier-B Closed-Class Function-Word Left vs Right JSD Asymmetry Atlas (`exp594`)**:
+   - Evaluates all top-20 high-frequency Currier-B function words plus 4 key 2-word particle pairs (`n = 24` targets, `22` powered) on exact `JSD_left` vs `JSD_right` (2-char endings + `LINE_START`/`LINE_END`) against the Currier-B background.
+   - **Striking Typological Discovery**: **`15 / 22` powered targets are significantly `LEFT_TRIGGERED`** (`JSD_L >> JSD_R, boot p < 0.05`) — led by `aiin` (`L/R = 7.35x, +0.371b, 0.0%` line-start), `al` (`4.27x, +0.250b, 0.0%` line-start), `saiin` (`2.64x, 56.5%` line-start), `ar` (`2.60x`), `chedy` (`2.83x`), `qokeey` (`2.59x`), `daiin` (`2.07x`), and **even `ol` (`n = 422, L/R = 2.36x, boot p = 0.000`)** — while **`0 / 22` (ZERO!) are `RIGHT_GOVERNING`**.
+   - **Blind Odd→Even Folio Replication**: Across all `22` powered targets, the `Asym = JSD_L - JSD_R` vector replicates at **`Pearson r = +0.8922 (p = 2.43e-8)` / `Spearman rho = +0.7866 (p = 1.42e-5)`**, and real mean `|Asym|` (`0.0770b`) exceeds the within-line shuffled negative control (`0.0117b`) by **`6.57x`**.
+3. **External Decipherment Confrontation (`exp595` — MS 408 vs Authentic Latin Wackernagel 2nd-Position Micro-Syntax)**:
+   - Confronts MS 408's `daiin` vs `[P+aiin]` head-to-head against Latin clause-initial `et` vs 2nd-position Wackernagel particles (`autem, enim, vero, igitur, quidem, quoque, tamen`) across *Celsus*, *Macer Floridus*, and *Apicius*, plus Latin/Italian prepositions, Latin right-allomorphs, and a shuffled negative control on 5 fine micro-syntactic axes (`asym_l_minus_r`, `cos_r_minus_l`, `slot1_diff`, `h_drop_b`, `gap_cv_b`).
+   - **`Latin_Macer_Wackernagel` ranks `#1` closest to MS 408 (`z_dist = 2.513`, `asym = +0.1624b`, `cos_R - cos_L = +0.1884`, `slot2 = 16.22%`, `gap_cv = 1.230`)**, and **`3/3` Latin Wackernagel groups** share MS 408's `Left > Right` + `cos_R > cos_L` sign (vs `0/5` Latin/Italian prepositions & right-allomorphs).
+   - **Honest Micro-Syntax Gap**: Unlike chunked Latin prose (`slot1_diff = +0.41pp`), MS 408's `daiin` (`27.04%` at Slot #1) vs `[P+aiin]` (`5.80%` at Slot #1, jumping to `16.67%` at Slot #2; `diff = -21.24pp`) is hard-locked to **physical line boundaries** (`0` historical plaintext words claimed).
+
+![Figure 184 — Verso Root Cause, 15/22 Left-Triggered Atlas & Latin Wackernagel Micro-Syntax Showdown](../figures/fig184_exp593_595_verso_root_cause_left_triggered_atlas_and_wackernagel_showdown.svg)

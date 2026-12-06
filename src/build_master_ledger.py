@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Verso_Only_Gradient_Root_Cause_Physical_Bifolium_vs_Visual_Cutout",
-        "title_ja": "疑問1：Exp588（Q20/Balneo `-edy→-ey`）とExp591（Herbal-A/Pharma `qo-→ch/sh-`, `p=3.8e-6`）の両方で**表（Recto）は平坦なのに裏（Verso）だけ上→下の語彙勾配が生じる**という全巻横断現象が確定した。では、Herbal-BやAstroでも同じ裏面勾配が出るのか、そして**二つ折り（Bifolium）の左ページ（Verso）と右ページ（Recto）の物理的見開き（Opening）で挿絵位置や書写順と連動しているのか**？（W4）",
-        "why_new_ja": "Currier-A（接頭辞 `qo-→ch/sh-`）とCurrier-B（接尾辞 `-edy→-ey`）の異種方言・異種書記の両方で「裏面だけ縦勾配」が出たため、方言固有の現象ではなく全手稿共通の物理的・編集的メカニズム（見開き左頁の執筆ルールや段落配置）を突き止める必要がある。",
+        "id": "Q1_Zero_Right_Governing_Words_CurrierA_and_Suffix_Markov_Origin",
+        "title_ja": "疑問1：Exp594でCurrier-B上位機能語22語中「左誘発15語・右支配0語」（`r=+0.892, p=2.4e-8`、`ol`すら左誘発2.36倍）という衝撃の非対称性が判明した。では **Currier-A（Herbal-A/Pharma）の上位機能語20語でも「右支配ゼロ・左誘発のみ」が成立するのか**？それとも接頭辞優位のCurrier-Aには右支配語が存在するのか？（W4）",
+        "why_new_ja": "前置詞型言語（ラテン語・イタリア語等）なら必ず高頻度機能語に右支配語が現れる。Currier-Aでも右支配がゼロなら、MS 408全体の統語が「左→右の連鎖誘発（または後置詞・主要部終端型）」であることが方言横断で確定する。",
     },
     {
-        "id": "Q2_Closed_Class_2ndPos_Particles_Full_Inventory_Beyond_Aiin",
-        "title_ja": "疑問2：Exp592でMS 408の `daiin` vs `[P+aiin]` が「前置詞」ではなくラテン語2番目位置後置小辞（`autem/enim/vero`）型の `Left >> Right` 非対称性を持つことが判明した。では **`saiin / kaiin / oiin` や他の高頻度2語連鎖（`ol chedy`, `or aiin` 等）**にも同じ `Left >> Right` 非対称（後置小辞文法）が成り立つか？（W4）",
-        "why_new_ja": "機能語クラス全体の統語役割（節頭接続詞 vs 2番目位置後置小辞 vs 格前置詞）を `Left >> Right` 非対称スコアで一斉分類すれば、MS 408の文法骨格を外部言語類型と1対1対応させられる。",
+        "id": "Q2_Verso_Within_Paragraph_Gradient_Physical_Line_vs_Visual_Cutout_Trigger",
+        "title_ja": "疑問2：Exp593で裏面専用の上→下勾配が「単一段落内（`p=1.75e-5`）」でも「物理見開き（`p=0.034`）」でも成立することが確定した。では、なぜ裏面（Verso）だけ段落内で `qo-` や `-edy` が低下するのか — **物理的な行番号・語数変化・挿絵回り込み（Cutout）** と **書写疲労／ページ境界リセット** のどちらが真の原因か？（W4）",
+        "why_new_ja": "段落数や見開き交絡はExp593で排除された。次は各行の語数・挿絵幅・行位置を厳密制御して、裏面だけの「段落内ドリフト」を引き起こす物理的・認知的トリガーを特定する段階にある。",
     },
     {
-        "id": "Q3_External_Medieval_Wackernagel_and_Herbal_Discourse_Particles_Showdown",
-        "title_ja": "疑問3：【外部勝負手枠】Exp592で浮上した「節頭接続詞（`daiin`）vs 左トリガー後置小辞（`[P+aiin]`）」仮説を、**中世ラテン語薬草・医学散文（Celsus・Apicius・Macer）の節頭語 vs 後置小辞（`autem/enim/vero/igitur/quidem`）の精密な左トリガー分布・行頭率・文内位置・反復間隔**と正面照合し、単なる `Left >> Right` の一致を超えて微細統語まで再現するかを厳しく検証する。（W3）",
-        "why_new_ja": "Exp592で4/4の中世前置詞対照が棄却され、2番目位置後置小辞だけが生き残った。この唯一の生き残り候補を微細統語指標と負対照で徹底的に絞り込むことが解読の壁を破る最短ルートとなる。",
+        "id": "Q3_External_HeadFinal_Postpositional_and_LineBound_Corpora_Showdown",
+        "title_ja": "疑問3：【外部勝負手枠】Exp594（右支配0/22・左誘発15/22）とExp595（ラテン語ワッカーナーゲルは方向一致するが物理行頭ロック `-21.2pp` が不一致）の結果を受け、**外部の「主要部終端・後置詞型言語／1行完結型レシピ・漢文（本草綱目・神農本草経）＋ラテン語六歩格詩行（Macer）」** に対し、`Exp594` と同一の「上位20機能語 Left vs Right JSD アトラス」を直接ぶつけ、どの実在言語・記録形式が「右支配ゼロ・左誘発優位」を再現するかを検証する。（W3）",
+        "why_new_ja": "「上位20機能語すべてで右支配がゼロ」という極めて強い構造指紋が得られたことで、前置詞型印欧語散文と後置詞型・1行完結型テキストを正面から一刀両断できる。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・2番目位置小辞アンカー（Exp592）を起点に外部対訳手がかりとの照合を継続する。",
+        "why_new_ja": "Exp134/142/520/568A/586が示した通り、内部統計のみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月全4層の夏至アンカー（Exp583/589）・物理ラベル（Exp568B/570/571）・左誘発機能語アトラス（Exp592/594/595）を起点に外部対訳手がかりとの照合を継続する。",
     },
 ]
 
@@ -523,7 +523,7 @@ def build_ledger() -> dict:
         })
 
     ledger = {
-        "version": "15.63.0",
+        "version": "15.64.0",
         "n_experiments_indexed": len(exp_records),
         "historical_plaintext_words_claimed": 0,
         "unsolved_decipherment_walls": UNSOLVED_DECIPHERMENT_WALLS,

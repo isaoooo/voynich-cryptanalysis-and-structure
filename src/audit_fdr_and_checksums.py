@@ -541,6 +541,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r590 = load("exp590_currier_a_left_context_trigger_daiin_vs_pair_aiin.json")
     r591 = load("exp591_currier_a_same_leaf_paired_recto_vs_verso_gradient_audit.json")
     r592 = load("exp592_external_medieval_corpora_closed_class_trigger_showdown.json")
+    r593 = load("exp593_verso_only_gradient_root_cause_herbalB_astro_and_facing_opening.json")
+    r594 = load("exp594_closed_class_function_words_left_vs_right_jsd_asymmetry_atlas.json")
+    r595 = load("exp595_external_latin_wackernagel_2ndpos_microsyntax_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1542,6 +1545,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp592_ms408_currierB_left_gt_right_asym_boot", "positive_claim", max(float(r592["comparisons"][0]["boot_p_left_gt_right"]), 1.0 / 501.0)),
         ("exp592_latin_celsus_2ndpos_left_gt_right_asym_boot", "positive_claim", max(float(r592["comparisons"][8]["boot_p_left_gt_right"]), 1.0 / 501.0)),
         ("exp592_latin_apicius_et_vs_prep_left_gt_right_null_check", "null_result", float(r592["comparisons"][2]["boot_p_left_gt_right"])),
+        ("exp593_currier_a_within_para_verso_qo_vs_zero_wilcoxon", "positive_claim", float(r593["within_paragraph_slope_paired"]["currier_a_within_para_qo"]["b_vs_zero_p"])),
+        ("exp593_currier_a_within_para_verso_vs_recto_qo_wilcoxon", "positive_claim", float(r593["within_paragraph_slope_paired"]["currier_a_within_para_qo"]["wilcoxon_p"])),
+        ("exp593_currier_b_facing_opening_verso_vs_recto_ey_wilcoxon", "positive_claim", float(r593["physical_facing_opening_fNv_vs_fN1r"]["currier_b_q20_balneo"]["slope_ey"]["wilcoxon_p"])),
+        ("exp593_currier_a_line_shuffle_perm", "positive_claim", max(float(r593["line_shuffle_negative_control_200x"]["currier_a_qo_perm_p"]), 1.0 / 201.0)),
+        ("exp593_herbal_b_same_leaf_edy_null_check", "null_result", float(r593["herbal_b_same_leaf"]["metrics"]["slope_edy"]["wilcoxon_p"])),
+        ("exp594_closed_class_22target_asym_odd_even_pearson", "positive_claim", float(r594["blind_odd_even_replication"]["pearson_p"])),
+        ("exp594_closed_class_22target_asym_odd_even_spearman", "positive_claim", float(r594["blind_odd_even_replication"]["spearman_p"])),
+        ("exp594_ol_left_triggered_boot", "positive_claim", max(float(next(x["boot_p_l_gt_r"] for x in r594["atlas_sorted_by_asym"] if x["target"] == "ol")), 1.0 / 401.0)),
     ]
 
     def _assign_claim_family(tid: str) -> str:

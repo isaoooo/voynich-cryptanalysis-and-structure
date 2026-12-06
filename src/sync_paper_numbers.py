@@ -470,6 +470,9 @@ def sync_paper_numbers() -> Path:
     r590 = load("exp590_currier_a_left_context_trigger_daiin_vs_pair_aiin.json")
     r591 = load("exp591_currier_a_same_leaf_paired_recto_vs_verso_gradient_audit.json")
     r592 = load("exp592_external_medieval_corpora_closed_class_trigger_showdown.json")
+    r593 = load("exp593_verso_only_gradient_root_cause_herbalB_astro_and_facing_opening.json")
+    r594 = load("exp594_closed_class_function_words_left_vs_right_jsd_asymmetry_atlas.json")
+    r595 = load("exp595_external_latin_wackernagel_2ndpos_microsyntax_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1107,6 +1110,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpFiveNineZeroABNoEdyR}}{{{r590['cross_dialect_currier_a_vs_b_no_edy_r']:.3f}}}",
         f"\\newcommand{{\\ExpFiveNineOneVersoQoSlope}}{{{r591['paired_leaf_metrics']['slope_qo']['verso_mean']:.4f}}}",
         f"\\newcommand{{\\ExpFiveNineTwoMsAsym}}{{{r592['comparisons'][0]['asym_left_minus_right_bits']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveNineThreeWithinParaQo}}{{{r593['within_paragraph_slope_paired']['currier_a_within_para_qo']['b_mean']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveNineFourOeR}}{{{r594['blind_odd_even_replication']['pearson_r']:.4f}}}",
+        f"\\newcommand{{\\ExpFiveNineFiveMacerDist}}{{{r595['closest_external_class_ranking'][0]['z_dist_to_ms408']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

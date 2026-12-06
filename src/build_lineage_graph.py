@@ -206,6 +206,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (587, 590, "derived_from", "590-Exp Milestone: Currier-A [P+aiin] is 14.5x rarer (n=34 vs 495) yet non-edy left triggers correlate with Currier-B (r=+0.786, p=0.036)"),
     (588, 591, "derived_from", "50 same-leaf Currier-A pairs reveal manuscript-wide Verso-only Top->Bottom qo- drop (p=3.8e-6, paired p=0.0067) & ch/sh- rise (p=0.039)"),
     (587, 592, "synthesizes", "External Medieval Corpora Confrontation: MS 408 Left>>Right JSD asymmetry (2.27x, p=0.000) refutes 4/4 Latin/Italian prep contrasts and matches ONLY Latin 2nd-pos particles (autem/enim/vero, 1.69x)"),
+    (588, 593, "derived_from", "Verso-only gradient root cause: persists within individual paragraphs (p=1.75e-5, paired p=0.036) and across physical facing spreads (fNv vs fN+1r -ey p=0.034); line-shuffle p=0.000"),
+    (591, 593, "derived_from", "Extends Currier-A Verso qo- gradient to within-paragraph, facing-opening, Herbal-B, and 200x line-shuffle controls"),
+    (592, 594, "derived_from", "Closed-class Left vs Right JSD atlas across top-24 Currier-B function words: 15/22 LEFT_TRIGGERED (even ol 2.36x, p=0.000), 0/22 RIGHT_GOVERNING; Odd->Even r=+0.892 (p=2.4e-8)"),
+    (592, 595, "synthesizes", "External micro-syntax showdown: Latin Macer Wackernagel ranks #1 (z=2.51) and 3/3 Wackernagel groups match Left>Right vs 0/5 preps, while exposing MS 408's unique physical line-start lock (-21.2pp)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

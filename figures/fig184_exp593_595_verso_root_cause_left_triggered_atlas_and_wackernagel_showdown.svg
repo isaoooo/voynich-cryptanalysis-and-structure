@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 184 (v15.64.0): Verso Root Cause (Exp593), Closed-Class Left-Triggered Atlas (Exp594) &amp; Latin Wackernagel Micro-Syntax (Exp595)">
+  <title>Figure 184 (v15.64.0): Verso Root Cause (Exp593), Closed-Class Left-Triggered Atlas (Exp594) &amp; Latin Wackernagel Micro-Syntax (Exp595)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 184 (v15.64.0) — Verso Root Cause (Exp593), 15/22 Left-Triggered Atlas (Exp594) &amp; Latin Wackernagel Showdown (Exp595)</text>
+  <text x="28" y="54" class="note">Verso gradient holds within paragraphs &amp; facing spreads | 15/22 function words Left-Triggered, 0 Right-Governing (r=+0.892) | Macer Wackernagel #1 closest</text>
+  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Verso-Only Gradient Root Cause (Exp593)</text>
+  <text x="138" y="118" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">Cur-A Within-Para qo-</text>
+  <rect x="144" y="109" width="73.3" height="8" rx="2" fill="#dc2626"/>
+  <text x="222.3" y="118" class="val" style="font-size:5.7px;fill:#dc2626">V -0.081 vs R -0.023 (p=0.03604 | V vs 0 p=1.8e-5)</text>
+  <text x="138" y="145" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">Cur-B Facing Spread -ey</text>
+  <rect x="144" y="136" width="86.1" height="8" rx="2" fill="#059669"/>
+  <text x="235.1" y="145" class="val" style="font-size:5.7px;fill:#059669">fNv +0.096 vs fN+1r +0.011 (p=0.03423)</text>
+  <text x="138" y="172" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">Cur-A Facing Spread qo-</text>
+  <rect x="144" y="163" width="78.5" height="8" rx="2" fill="#2563eb"/>
+  <text x="227.5" y="172" class="val" style="font-size:5.7px;fill:#2563eb">fNv -0.087 (p=1.2e-4) vs fN+1r -0.029 (NS)</text>
+  <text x="138" y="199" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">Herbal-B Verso qo-</text>
+  <rect x="144" y="190" width="60.3" height="8" rx="2" fill="#7c3aed"/>
+  <text x="209.3" y="199" class="val" style="font-size:5.7px;fill:#7c3aed">V -0.067 (p=0.017) vs R -0.054 (n=13)</text>
+  <text x="138" y="226" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">Line-Shuffle NegCtrl</text>
+  <rect x="144" y="217" width="5.0" height="8" rx="2" fill="#94a3b8"/>
+  <text x="154.0" y="226" class="val" style="font-size:5.7px;fill:#94a3b8">Cur-A perm p=0.000 | Cur-B perm p=0.015 (collapses to 0)</text>
+  <text x="40" y="254" class="val" style="font-size:6.2px;fill:#dc2626">Holds within single paragraphs &amp; facing spreads -&gt; physical Verso-page writing law!</text>
+  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Currier-B Closed-Class JSD_L - JSD_R Atlas (Exp594)</text>
+  <text x="86" y="324" text-anchor="end" class="val" style="font-size:6.4px;fill:#1e293b">aiin</text>
+  <rect x="92" y="315" width="106.7" height="8" rx="2" fill="#059669"/>
+  <text x="203.7" y="324" class="val" style="font-size:5.9px;fill:#059669">+0.371b (L/R=7.35x | LS=0% | LEFT_TRIGGERED)</text>
+  <text x="86" y="346" text-anchor="end" class="val" style="font-size:6.4px;fill:#1e293b">al</text>
+  <rect x="92" y="337" width="71.8" height="8" rx="2" fill="#059669"/>
+  <text x="168.8" y="346" class="val" style="font-size:5.9px;fill:#059669">+0.250b (L/R=4.27x | LS=0% | LEFT_TRIGGERED)</text>
+  <text x="86" y="368" text-anchor="end" class="val" style="font-size:6.4px;fill:#1e293b">saiin</text>
+  <rect x="92" y="359" width="46.3" height="8" rx="2" fill="#059669"/>
+  <text x="143.3" y="368" class="val" style="font-size:5.9px;fill:#059669">+0.161b (L/R=2.64x | LS=56% | LEFT_TRIGGERED)</text>
+  <text x="86" y="390" text-anchor="end" class="val" style="font-size:6.4px;fill:#1e293b">ar</text>
+  <rect x="92" y="381" width="40.2" height="8" rx="2" fill="#059669"/>
+  <text x="137.2" y="390" class="val" style="font-size:5.9px;fill:#059669">+0.140b (L/R=2.60x | LS=2% | LEFT_TRIGGERED)</text>
+  <text x="86" y="412" text-anchor="end" class="val" style="font-size:6.4px;fill:#1e293b">qokeey</text>
+  <rect x="92" y="403" width="31.0" height="8" rx="2" fill="#059669"/>
+  <text x="128.0" y="412" class="val" style="font-size:5.9px;fill:#059669">+0.108b (L/R=2.59x | LS=10% | LEFT_TRIGGERED)</text>
+  <text x="86" y="434" text-anchor="end" class="val" style="font-size:6.4px;fill:#1e293b">chedy</text>
+  <rect x="92" y="425" width="20.0" height="8" rx="2" fill="#059669"/>
+  <text x="117.0" y="434" class="val" style="font-size:5.9px;fill:#059669">+0.070b (L/R=2.83x | LS=1% | LEFT_TRIGGERED)</text>
+  <text x="40" y="458" class="val" style="font-size:6.2px;fill:#059669">15 LEFT_TRIGGERED, 0 RIGHT_GOVERNING! Odd-&gt;Even r=+0.892 (p=2.428e-08) | 6.57x vs shuf</text>
+  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. 5-Axis Micro-Syntax Distance to MS 408 (Exp595 勝負手)</text>
+  <text x="482" y="116" class="val" style="font-size:6.2px;fill:#059669">#1 Latin_Macer_Wackernagel: et vs {autem,enim,vero</text>
+  <rect x="482" y="121" width="70.4" height="8" rx="1.5" fill="#059669"/>
+  <text x="558.4" y="128" class="axis" style="font-size:5.8px;fill:#334155">z=2.51 | asym=+0.162b | dCos=+0.188 | S1=+1.0pp</text>
+  <text x="482" y="152" class="val" style="font-size:6.2px;fill:#64748b">#2 MS408_NegCtrl_Shuffled: daiin vs [P+aiin]</text>
+  <rect x="482" y="157" width="74.7" height="8" rx="1.5" fill="#64748b"/>
+  <text x="562.7" y="164" class="axis" style="font-size:5.8px;fill:#334155">z=2.67 | asym=+0.018b | dCos=-0.055 | S1=-0.1pp</text>
+  <text x="482" y="188" class="val" style="font-size:6.2px;fill:#dc2626">#3 Latin_Celsus_RightAllomorph: {a,e} vs {ab,ex}</text>
+  <rect x="482" y="193" width="80.0" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="568.0" y="200" class="axis" style="font-size:5.8px;fill:#334155">z=2.86 | asym=-0.075b | dCos=-0.040 | S1=-1.6pp</text>
+  <text x="482" y="224" class="val" style="font-size:6.2px;fill:#dc2626">#4 Latin_Celsus_Preps: et vs {in,cum,de,ad}</text>
+  <rect x="482" y="229" width="81.7" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="569.7" y="236" class="axis" style="font-size:5.8px;fill:#334155">z=2.92 | asym=-0.041b | dCos=-0.013 | S1=-0.0pp</text>
+  <text x="482" y="260" class="val" style="font-size:6.2px;fill:#dc2626">#5 Latin_Apicius_Preps: et vs {in,cum,de,ad}</text>
+  <rect x="482" y="265" width="86.0" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="574.0" y="272" class="axis" style="font-size:5.8px;fill:#334155">z=3.07 | asym=-0.089b | dCos=-0.098 | S1=-7.3pp</text>
+  <text x="482" y="296" class="val" style="font-size:6.2px;fill:#059669">#6 Latin_Celsus_Wackernagel: et vs autem</text>
+  <rect x="482" y="301" width="90.2" height="8" rx="1.5" fill="#059669"/>
+  <text x="578.2" y="308" class="axis" style="font-size:5.8px;fill:#334155">z=3.22 | asym=+0.047b | dCos=+0.033 | S1=+0.5pp</text>
+  <text x="482" y="332" class="val" style="font-size:6.2px;fill:#059669">#7 Latin_Celsus_Wackernagel: et vs {autem,enim,vero</text>
+  <rect x="482" y="337" width="94.7" height="8" rx="1.5" fill="#059669"/>
+  <text x="582.7" y="344" class="axis" style="font-size:5.8px;fill:#334155">z=3.38 | asym=+0.048b | dCos=+0.062 | S1=+0.4pp</text>
+  <text x="482" y="368" class="val" style="font-size:6.2px;fill:#dc2626">#8 OldItalian_Discourse: e vs {poi,anche,dunque</text>
+  <rect x="482" y="373" width="103.1" height="8" rx="1.5" fill="#dc2626"/>
+  <text x="591.1" y="380" class="axis" style="font-size:5.8px;fill:#334155">z=3.68 | asym=-0.023b | dCos=+0.002 | S1=+1.2pp</text>
+  <line x1="482" y1="408" x2="880" y2="408" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="426" class="val" style="font-size:6.3px;fill:#059669">3/3 Latin Wackernagel groups match Left&gt;Right &amp; cosR&gt;cosL (Macer #1: z=2.51).</text>
+  <text x="482" y="444" class="val" style="font-size:6.3px;fill:#dc2626">ALL 5 Latin/Italian Prep &amp; Allomorph groups fail (asym&lt;0, cosR&lt;cosL).</text>
+  <text x="482" y="462" class="axis" style="font-size:6.0px;fill:#64748b">Key gap: MS 408 slot1_diff=-21.2pp (line=clause!) vs Latin prose +0.4pp; 0 plaintext.</text>
+  <text x="28" y="498" class="note">v15.64.0 (Exp593-595): Verso gradient is within-paragraph &amp; facing-spread robust; 15/22 function words Left-Triggered (0 Right-Governing); Macer Wackernagel #1; 0 plaintext.</text>
+</svg>

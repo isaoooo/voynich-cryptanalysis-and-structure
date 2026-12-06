@@ -608,6 +608,9 @@ from exp589_zodiac_outer_vs_inner_concentric_ring_dual_solstice_anchor import ru
 from exp590_currier_a_left_context_trigger_daiin_vs_pair_aiin import run_exp590
 from exp591_currier_a_same_leaf_paired_recto_vs_verso_gradient_audit import run_exp591
 from exp592_external_medieval_corpora_closed_class_trigger_showdown import run_exp592
+from exp593_verso_only_gradient_root_cause_herbalB_astro_and_facing_opening import run_exp593
+from exp594_closed_class_function_words_left_vs_right_jsd_asymmetry_atlas import run_exp594
+from exp595_external_latin_wackernagel_2ndpos_microsyntax_showdown import run_exp595
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -617,7 +620,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.63.0 — 592 Experiments, 183 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.64.0 — 595 Experiments, 184 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1227,6 +1230,9 @@ def main():
     r590 = run_exp590()
     r591 = run_exp591()
     r592 = run_exp592()
+    r593 = run_exp593()
+    r594 = run_exp594()
+    r595 = run_exp595()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2024,6 +2030,9 @@ def main():
             "exp590_curA_vs_B_no_edy_r": r590["cross_dialect_currier_a_vs_b_no_edy_r"],
             "exp591_curA_verso_qo_slope": r591["paired_leaf_metrics"]["slope_qo"]["verso_mean"],
             "exp592_ms408_left_minus_right_bits": r592["comparisons"][0]["asym_left_minus_right_bits"],
+            "exp593_curA_within_para_verso_qo_p": r593["within_paragraph_slope_paired"]["currier_a_within_para_qo"]["b_vs_zero_p"],
+            "exp594_closed_class_22target_oe_r": r594["blind_odd_even_replication"]["pearson_r"],
+            "exp595_macer_wackernagel_z_dist": r595["closest_external_class_ranking"][0]["z_dist_to_ms408"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

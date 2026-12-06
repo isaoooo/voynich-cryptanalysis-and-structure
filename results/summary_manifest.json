@@ -1,5 +1,5 @@
 {
-  "version": "15.63.0",
+  "version": "15.64.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -780,6 +780,9 @@
     "exp589_outer_nymphs_ve_or": 21.6,
     "exp590_curA_vs_B_no_edy_r": 0.7857,
     "exp591_curA_verso_qo_slope": -0.0843,
-    "exp592_ms408_left_minus_right_bits": 0.1216
+    "exp592_ms408_left_minus_right_bits": 0.1216,
+    "exp593_curA_within_para_verso_qo_p": 1.754e-05,
+    "exp594_closed_class_22target_oe_r": 0.8922,
+    "exp595_macer_wackernagel_z_dist": 2.513
   }
 }

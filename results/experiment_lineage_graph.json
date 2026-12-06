@@ -1,18 +1,18 @@
 {
-  "version": "15.63.0",
+  "version": "15.64.0",
   "is_dag_verified": true,
-  "n_nodes": 592,
-  "n_edges": 855,
+  "n_nodes": 595,
+  "n_edges": 859,
   "status_counts": {
     "refuted": 40,
-    "supported": 463,
+    "supported": 466,
     "null": 71,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 709,
+    "derived_from": 712,
     "refutes": 15,
-    "synthesizes": 107,
+    "synthesizes": 108,
     "narrows": 24
   },
   "theme_labels_ja": {
@@ -19767,6 +19767,11 @@
           "exp_id": "Exp591",
           "exp_num": 591,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp593",
+          "exp_num": 593,
+          "relation": "derived_from"
         }
       ]
     },
@@ -19842,7 +19847,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp593",
+          "exp_num": 593,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp592",
@@ -19867,6 +19878,93 @@
         {
           "exp_id": "Exp587",
           "exp_num": 587,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp594",
+          "exp_num": 594,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp595",
+          "exp_num": 595,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp593",
+      "exp_num": 593,
+      "title": "Exp593: Root-Cause Dissection of Manuscript-Wide Verso-Only Top->Bottom Gradient",
+      "headline": "Exp593: Root-Cause Dissection of the Manuscript-Wide Verso-Only Top->Bottom Gradient (Herbal-B & Astro Same-Leaf Extension, Physical Facing-Opening vs Same-Leaf Test,",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (3/4) alongside 1 negative/null control(s)",
+      "figure": "Fig. 184",
+      "script": "src/exp593_verso_only_gradient_root_cause_herbalB_astro_and_facing_opening.py",
+      "parents": [
+        {
+          "exp_id": "Exp588",
+          "exp_num": 588,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp591",
+          "exp_num": 591,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp594",
+      "exp_num": 594,
+      "title": "Exp594: Currier-B Closed-Class Function-Word Left vs Right JSD Asymmetry Atlas",
+      "headline": "Exp594: Closed-Class Function-Word Inventory Atlas — Left vs Right Context JSD Asymmetry Across All Top-20 High-Frequency Currier-B Function Words & Particle Pairs.",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 184",
+      "script": "src/exp594_closed_class_function_words_left_vs_right_jsd_asymmetry_atlas.py",
+      "parents": [
+        {
+          "exp_id": "Exp592",
+          "exp_num": 592,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp595",
+      "exp_num": 595,
+      "title": "Exp595 (External Decipherment Confrontation): MS 408 vs Latin Wackernagel 2nd-Position Micro-Syntax Showdown",
+      "headline": "Exp595 (External Decipherment Confrontation / 勝負手) Fine-Grained Micro-Syntactic Showdown — MS 408 `daiin` vs `[P+aiin]` Against",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 184",
+      "script": "src/exp595_external_latin_wackernagel_2ndpos_microsyntax_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp592",
+          "exp_num": 592,
           "relation": "synthesizes"
         }
       ],
@@ -27567,6 +27665,42 @@
       "target_num": 591,
       "relation": "derived_from",
       "note": "50 same-leaf Currier-A pairs reveal manuscript-wide Verso-only Top->Bottom qo- drop (p=3.8e-6, paired p=0.0067) & ch/sh- rise (p=0.039)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp588",
+      "target": "Exp593",
+      "source_num": 588,
+      "target_num": 593,
+      "relation": "derived_from",
+      "note": "Verso-only gradient root cause: persists within individual paragraphs (p=1.75e-5, paired p=0.036) and across physical facing spreads (fNv vs fN+1r -ey p=0.034); line-shuffle p=0.000",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp591",
+      "target": "Exp593",
+      "source_num": 591,
+      "target_num": 593,
+      "relation": "derived_from",
+      "note": "Extends Currier-A Verso qo- gradient to within-paragraph, facing-opening, Herbal-B, and 200x line-shuffle controls",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp592",
+      "target": "Exp594",
+      "source_num": 592,
+      "target_num": 594,
+      "relation": "derived_from",
+      "note": "Closed-class Left vs Right JSD atlas across top-24 Currier-B function words: 15/22 LEFT_TRIGGERED (even ol 2.36x, p=0.000), 0/22 RIGHT_GOVERNING; Odd->Even r=+0.892 (p=2.4e-8)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp592",
+      "target": "Exp595",
+      "source_num": 592,
+      "target_num": 595,
+      "relation": "synthesizes",
+      "note": "External micro-syntax showdown: Latin Macer Wackernagel ranks #1 (z=2.51) and 3/3 Wackernagel groups match Left>Right vs 0/5 preps, while exposing MS 408's unique physical line-start lock (-21.2pp)",
       "evidence_source": "curated"
     }
   ]

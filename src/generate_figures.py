@@ -17146,6 +17146,83 @@ def build_fig183_exp590_592(r590: dict, r591: dict, r592: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig184_exp593_595(r593: dict, r594: dict, r595: dict) -> str:
+    """Fig. 184 (v15.64.0): Verso Root Cause, 15/22 Left-Triggered Atlas (0 Right-Governing), & Latin Wackernagel Micro-Syntax."""
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 184 (v15.64.0): Verso Root Cause (Exp593), Closed-Class Left-Triggered Atlas (Exp594) & Latin Wackernagel Micro-Syntax (Exp595)",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 184 (v15.64.0) — Verso Root Cause (Exp593), 15/22 Left-Triggered Atlas (Exp594) &amp; Latin Wackernagel Showdown (Exp595)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="note">Verso gradient holds within paragraphs &amp; facing spreads | 15/22 function words Left-Triggered, 0 Right-Governing (r=+0.892) | Macer Wackernagel #1 closest</text>'
+    )
+
+    # Panel A (Top-Left): Exp593 Verso Gradient Root Cause
+    lines.append('  <rect x="24" y="68" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Verso-Only Gradient Root Cause (Exp593)</text>')
+    wp = r593["within_paragraph_slope_paired"]
+    fo = r593["physical_facing_opening_fNv_vs_fN1r"]
+    sh = r593["line_shuffle_negative_control_200x"]
+    a_rows = [
+        ("Cur-A Within-Para qo-", abs(wp["currier_a_within_para_qo"]["b_mean"]) / 0.10, f'V {wp["currier_a_within_para_qo"]["b_mean"]:+.3f} vs R {wp["currier_a_within_para_qo"]["a_mean"]:+.3f} (p={wp["currier_a_within_para_qo"]["wilcoxon_p"]} | V vs 0 p=1.8e-5)', "#dc2626"),
+        ("Cur-B Facing Spread -ey", abs(fo["currier_b_q20_balneo"]["slope_ey"]["b_mean"]) / 0.10, f'fNv {fo["currier_b_q20_balneo"]["slope_ey"]["b_mean"]:+.3f} vs fN+1r {fo["currier_b_q20_balneo"]["slope_ey"]["a_mean"]:+.3f} (p={fo["currier_b_q20_balneo"]["slope_ey"]["wilcoxon_p"]})', "#059669"),
+        ("Cur-A Facing Spread qo-", abs(fo["currier_a"]["slope_qo"]["b_mean"]) / 0.10, f'fNv {fo["currier_a"]["slope_qo"]["b_mean"]:+.3f} (p=1.2e-4) vs fN+1r {fo["currier_a"]["slope_qo"]["a_mean"]:+.3f} (NS)', "#2563eb"),
+        ("Herbal-B Verso qo-", abs(r593["herbal_b_same_leaf"]["metrics"]["slope_qo"]["b_mean"]) / 0.10, f'V {r593["herbal_b_same_leaf"]["metrics"]["slope_qo"]["b_mean"]:+.3f} (p=0.017) vs R {r593["herbal_b_same_leaf"]["metrics"]["slope_qo"]["a_mean"]:+.3f} (n=13)', "#7c3aed"),
+        ("Line-Shuffle NegCtrl", 0.05, f'Cur-A perm p={sh["currier_a_qo_perm_p"]:.3f} | Cur-B perm p={sh["currier_b_edy_perm_p"]:.3f} (collapses to 0)', "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 27
+        bw = min(max(rv * 90.0, 5.0), 90.0)
+        lines.append(f'  <text x="138" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.1px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="144" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{144 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px;fill:{col}">{txt}</text>')
+    lines.append('  <text x="40" y="254" class="val" style="font-size:6.2px;fill:#dc2626">Holds within single paragraphs &amp; facing spreads -&gt; physical Verso-page writing law!</text>')
+
+    # Panel B (Bottom-Left): Exp594 Top Closed-Class Left-Triggered Atlas
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Currier-B Closed-Class JSD_L - JSD_R Atlas (Exp594)</text>')
+    top_pick_names = ["aiin", "al", "saiin", "ar", "qokeey", "chedy", "daiin", "ol", "or"]
+    by_name = {x["target"]: x for x in r594["atlas_sorted_by_asym"]}
+    for idx, nm in enumerate(top_pick_names[:6]):
+        row = by_name[nm]
+        yc = 320 + idx * 22
+        av = row["asym_l_minus_r"]
+        bw = min(max(abs(av) / 0.40 * 115.0, 4.0), 115.0)
+        col = "#059669" if row["role"] == "LEFT_TRIGGERED" else "#94a3b8"
+        lines.append(f'  <text x="86" y="{yc + 4}" text-anchor="end" class="val" style="font-size:6.4px;fill:#1e293b">{nm}</text>')
+        lines.append(f'  <rect x="92" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{92 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.9px;fill:{col}">{av:+.3f}b (L/R={row["ratio_lr"]:.2f}x | LS={row["line_start_pct"]:.0f}% | {row["role"]})</text>')
+    rep = r594["blind_odd_even_replication"]
+    shuf594 = r594["shuffled_negative_control_summary"]
+    lines.append(f'  <text x="40" y="458" class="val" style="font-size:6.2px;fill:#059669">15 LEFT_TRIGGERED, 0 RIGHT_GOVERNING! Odd-&gt;Even r={rep["pearson_r"]:+.3f} (p={rep["pearson_p"]}) | {shuf594["ratio_real_over_shuf"]}x vs shuf</text>')
+
+    # Panel C (Right): Exp595 External Latin Wackernagel Micro-Syntax Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. 5-Axis Micro-Syntax Distance to MS 408 (Exp595 勝負手)</text>')
+    rk = r595["closest_external_class_ranking"]
+    for idx, item in enumerate(rk[:8]):
+        yc = 118 + idx * 36
+        zd = item["z_dist_to_ms408"]
+        bw = min(max(zd / 5.0 * 140.0, 6.0), 140.0)
+        lbl = item["label"].split(":")[0] + ": " + item["label"].split(":")[1].strip()[:22]
+        col = "#059669" if "Wackernagel" in item["label"] else ("#64748b" if "Shuffled" in item["label"] else "#dc2626")
+        lines.append(f'  <text x="482" y="{yc - 2}" class="val" style="font-size:6.2px;fill:{col}">#{idx + 1} {lbl}</text>')
+        lines.append(f'  <rect x="482" y="{yc + 3}" width="{bw:.1f}" height="8" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{482 + bw + 6:.1f}" y="{yc + 10}" class="axis" style="font-size:5.8px;fill:#334155">z={zd:.2f} | asym={item["asym_l_minus_r"]:+.3f}b | dCos={item["cos_r_minus_l"]:+.3f} | S1={item["slot1_diff_pp"]:+.1f}pp</text>')
+    lines.append('  <line x1="482" y1="408" x2="880" y2="408" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="426" class="val" style="font-size:6.3px;fill:#059669">3/3 Latin Wackernagel groups match Left&gt;Right &amp; cosR&gt;cosL (Macer #1: z=2.51).</text>')
+    lines.append('  <text x="482" y="444" class="val" style="font-size:6.3px;fill:#dc2626">ALL 5 Latin/Italian Prep &amp; Allomorph groups fail (asym&lt;0, cosR&lt;cosL).</text>')
+    lines.append('  <text x="482" y="462" class="axis" style="font-size:6.0px;fill:#64748b">Key gap: MS 408 slot1_diff=-21.2pp (line=clause!) vs Latin prose +0.4pp; 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.64.0 (Exp593-595): Verso gradient is within-paragraph &amp; facing-spread robust; 15/22 function words Left-Triggered (0 Right-Governing); Macer Wackernagel #1; 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -17727,6 +17804,9 @@ def generate_figures() -> list[Path]:
     r590 = json.loads((RESULTS_DIR / "exp590_currier_a_left_context_trigger_daiin_vs_pair_aiin.json").read_text(encoding="utf-8"))
     r591 = json.loads((RESULTS_DIR / "exp591_currier_a_same_leaf_paired_recto_vs_verso_gradient_audit.json").read_text(encoding="utf-8"))
     r592 = json.loads((RESULTS_DIR / "exp592_external_medieval_corpora_closed_class_trigger_showdown.json").read_text(encoding="utf-8"))
+    r593 = json.loads((RESULTS_DIR / "exp593_verso_only_gradient_root_cause_herbalB_astro_and_facing_opening.json").read_text(encoding="utf-8"))
+    r594 = json.loads((RESULTS_DIR / "exp594_closed_class_function_words_left_vs_right_jsd_asymmetry_atlas.json").read_text(encoding="utf-8"))
+    r595 = json.loads((RESULTS_DIR / "exp595_external_latin_wackernagel_2ndpos_microsyntax_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -17912,6 +17992,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig181_exp584_586_pair_aiin_verso_controls_and_astro_cosmo_null.svg", build_fig181_exp584_586(r584, r585, r586)),
         (FIGURES_DIR / "fig182_exp587_589_left_triggers_same_leaf_verso_and_zodiac_concentric.svg", build_fig182_exp587_589(r587, r588, r589)),
         (FIGURES_DIR / "fig183_exp590_592_590exp_milestone_curA_triggers_verso_qo_and_medieval_corpora.svg", build_fig183_exp590_592(r590, r591, r592)),
+        (FIGURES_DIR / "fig184_exp593_595_verso_root_cause_left_triggered_atlas_and_wackernagel_showdown.svg", build_fig184_exp593_595(r593, r594, r595)),
     ]
     written = []
     for path, content in outputs:
