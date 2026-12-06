@@ -1,0 +1,51 @@
+{
+  "experiment": "Exp630 (630-Experiment Milestone): Line-0 `W_0` vs `W_1..end` Dissection of Within-Folio Paragraph 2-Register Preview",
+  "n_paragraphs": 401,
+  "predictors": {
+    "W0_only_reg_vs_body_reg": {
+      "all_spearman_r": 0.0175,
+      "all_spearman_p": 0.7261,
+      "within_folio_shuf_perm_p_200x": 0.403,
+      "odd_r": 0.1259,
+      "odd_p": 0.06532,
+      "even_r": -0.0887,
+      "even_p": 0.2287
+    },
+    "W1_to_end_reg_vs_body_reg": {
+      "all_spearman_r": 0.1908,
+      "all_spearman_p": 0.0001208,
+      "within_folio_shuf_perm_p_200x": 0.01,
+      "odd_r": 0.0816,
+      "odd_p": 0.2333,
+      "even_r": 0.3008,
+      "even_p": 3.019e-05
+    },
+    "Non_pf_W1_to_end_reg_vs_body_reg": {
+      "all_spearman_r": 0.1677,
+      "all_spearman_p": 0.0007465,
+      "within_folio_shuf_perm_p_200x": 0.005,
+      "odd_r": 0.0679,
+      "odd_p": 0.3217,
+      "even_r": 0.262,
+      "even_p": 0.0003036
+    },
+    "W1_to_end_CommA_rate_vs_body_CommA": {
+      "all_spearman_r": 0.2063,
+      "all_spearman_p": 3.14e-05,
+      "within_folio_shuf_perm_p_200x": 0.005,
+      "odd_r": 0.0993,
+      "odd_p": 0.1469,
+      "even_r": 0.3114,
+      "even_p": 1.515e-05
+    },
+    "W1_to_end_CommB_rate_vs_body_CommB": {
+      "all_spearman_r": 0.1483,
+      "all_spearman_p": 0.002903,
+      "within_folio_shuf_perm_p_200x": 0.0149,
+      "odd_r": 0.0992,
+      "odd_p": 0.1472,
+      "even_r": 0.2099,
+      "even_p": 0.004026
+    }
+  }
+}

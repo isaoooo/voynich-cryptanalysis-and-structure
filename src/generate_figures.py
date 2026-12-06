@@ -18107,6 +18107,86 @@ def build_fig195_exp626_628(r626: dict, r627: dict, r628: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig196_exp629_631(r629: dict, r630: dict, r631: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w,
+        h,
+        "Figure 196 (630-Experiment Milestone): 100%-Closed Zero-Sum Recto vs Verso Page Budget (Exp629), Line-0 W0 vs W1..end 2-Register Preview (Exp630), and Same-Page Scribe-2 Balneo Water-Tubes Lt (-al 3.7x) vs Nymphs Ln Physical Anchor (Exp631)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 196 — 630-Exp Milestone: Zero-Sum Page Budget (Exp629), Line-0 W1..end Preview (Exp630) &amp; Balneo Lt -al 3.7x (Exp631)</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp629 closes the Recto (+ol/al,+in) vs Verso (+ey,+in) zero-sum budget; Exp630 localizes preview to W1..end; Exp631 isolates -al (3.7x, p=5.8e-4) on Balneo Tubes.</text>')
+
+    # Panel A (Top-Left): Exp629 Zero-Sum Recto vs Verso Q5-Q1 Delta
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. 100%-Closed Zero-Sum Page Budget: Q5 - Q1 pp (Exp629)</text>')
+    rmap = {c["cat"]: c for c in r629["recto"]["classes_sorted_by_delta"]}
+    vmap = {c["cat"]: c for c in r629["verso"]["classes_sorted_by_delta"]}
+    for idx, cat in enumerate(["S:ey", "S:ol/al", "S:in", "S:edy", "P:qo"]):
+        yc = 112 + idx * 25
+        dr = rmap[cat]["Q5_minus_Q1_pp"]
+        dv = vmap[cat]["Q5_minus_Q1_pp"]
+        bwr = min(max(abs(dr) / 7.5 * 85.0, 3.0), 85.0)
+        bwv = min(max(abs(dv) / 7.5 * 85.0, 3.0), 85.0)
+        col = "#dc2626" if cat == "S:ey" else ("#059669" if dr > 0 else "#2563eb")
+        lines.append(f'  <text x="90" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:{col}">{cat}</text>')
+        lines.append(f'  <rect x="96" y="{yc - 6}" width="{bwr:.1f}" height="5" rx="1" fill="#94a3b8"/>')
+        lines.append(f'  <rect x="96" y="{yc + 0}" width="{bwv:.1f}" height="6" rx="1" fill="{col}"/>')
+        lines.append(f'  <text x="{96 + max(bwr, bwv) + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">Recto {dr:+.2f} pp | Verso {dv:+.2f} pp</text>')
+    lines.append('  <text x="40" y="252" class="val" style="font-size:5.8px;fill:#059669">Zero-sum exact 0.00 pp! Both drop P:qo+S:edy; Recto -&gt; S:ol/al+S:in, Verso -&gt; S:ey+S:in!</text>')
+
+    # Panel B (Bottom-Left): Exp630 Line-0 W0 vs W1..end Dissection
+    lines.append('  <rect x="24" y="276" width="430" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Line-0 W0 vs W1..end 2-Register Preview (Exp630)</text>')
+    pr = r630["predictors"]
+    b_rows = [
+        ("W0 Only -&gt; Body", pr["W0_only_reg_vs_body_reg"], "#64748b"),
+        ("W1..end -&gt; Body", pr["W1_to_end_reg_vs_body_reg"], "#059669"),
+        ("Non-p/f W1..end", pr["Non_pf_W1_to_end_reg_vs_body_reg"], "#2563eb"),
+        ("W1..end CommA", pr["W1_to_end_CommA_rate_vs_body_CommA"], "#059669"),
+        ("W1..end CommB", pr["W1_to_end_CommB_rate_vs_body_CommB"], "#2563eb"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 320 + idx * 25
+        rv = d["all_spearman_r"]
+        bw = min(max(abs(rv) / 0.25 * 95.0, 4.0), 95.0)
+        lines.append(f'  <text x="122" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.0px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="128" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{128 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">r={rv:+.3f} (p={d["all_spearman_p"]:.1e}, shuf p={d["within_folio_shuf_perm_p_200x"]:.3f})</text>')
+    lines.append('  <text x="40" y="460" class="val" style="font-size:5.8px;fill:#059669">W0 is NULL (p=0.73); W1..end carries 100% of both Comm A (p=3.1e-5) &amp; Comm B (p=0.0029) preview!</text>')
+
+    # Panel C (Right): Exp631 Same-Page Scribe-2 Balneo Lt Tubes vs Ln Nymphs
+    lines.append('  <rect x="466" y="68" width="430" height="408" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Same-Page Balneo Lt Tubes vs Ln Nymphs Audit (Exp631)</text>')
+    st = r631["suffix_enrichment_tests"]
+    c_rows = [
+        ("Lt Tubes: -al ONLY", st["Lt_vs_BalneoProse_S_al_only"]["pct1"], "#dc2626", f'19.6% vs 6.1% prose (OR=3.74, p=5.8e-4!)'),
+        ("Lt Tubes: -ol ONLY", st["Lt_vs_BalneoProse_S_ol_only"]["pct1"], "#64748b", f'14.3% vs 11.3% prose (OR=1.32, p=0.52 NS)'),
+        ("Lt Tubes: -ol/-al", st["Lt_vs_BalneoProse_S_ol_al"]["pct1"], "#059669", f'33.9% vs 17.4% prose (OR=2.44, p=0.0039)'),
+        ("Ln Nymphs: -ol/-al", st["Ln_vs_BalneoProse_S_ol_al"]["pct1"], "#64748b", f'18.8% vs 17.4% prose (OR=1.10, p=0.74 NS)'),
+    ]
+    for idx, (lbl, pct, col, txt) in enumerate(c_rows):
+        yc = 118 + idx * 32
+        bw = min(max(pct / 38.0 * 110.0, 5.0), 110.0)
+        lines.append(f'  <text x="588" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:5.9px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="594" y="{yc - 5}" width="{bw:.1f}" height="9" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{594 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px;fill:{col}">{txt}</text>')
+    lines.append('  <line x1="482" y1="252" x2="880" y2="252" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="274" class="val" style="font-size:6.1px;fill:#1e293b">Same-Stem Switches (Lt Tube Label -&gt; Balneo Prose):</text>')
+    lines.append('  <text x="492" y="294" class="axis" style="font-size:5.8px;fill:#334155">• olkal / olkol (Tube) &lt;-&gt; olkedy (19x Balneo prose) / olkey (4x)</text>')
+    lines.append('  <text x="492" y="312" class="axis" style="font-size:5.8px;fill:#334155">• otal / otol (Tube) &lt;-&gt; otedy (45x Balneo prose) / otey (14x)</text>')
+    lines.append('  <text x="492" y="330" class="axis" style="font-size:5.8px;fill:#334155">• Also: olkeedal, otedal, orchedal, okaral, ololal, sasoldal</text>')
+    lines.append('  <line x1="482" y1="348" x2="880" y2="348" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="370" class="val" style="font-size:6.1px;fill:#2563eb">Cross-Section Prose Slot Tracking (Ln Nymphs vs Lt Tubes):</text>')
+    lines.append('  <text x="492" y="390" class="axis" style="font-size:5.8px;fill:#059669">• Ln Nymph words sit LATE in prose: Balneo 0.539 (p=0.0049) &amp; Q20 0.558 (p=2.6e-5!)</text>')
+    lines.append('  <text x="492" y="408" class="axis" style="font-size:5.8px;fill:#64748b">• Lt Tube words sit MID-LINE: Balneo 0.513 (p=0.29) &amp; Q20 0.505 (p=0.66)</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:5.7px;fill:#64748b">Same-scribe Balneo -al (3.7x) anchors physical tube/conduit morphology. 0 plaintext.</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.76.0 (630-Exp Milestone, Exp629-631): Zero-sum budget closes; W1..end drives Line-0 preview (W0 NULL); Balneo Lt Tubes enrich -al 3.74x (p=5.8e-4); 0 plaintext.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -18724,6 +18804,9 @@ def generate_figures() -> list[Path]:
     r626 = json.loads((RESULTS_DIR / "exp626_six_class_bothsides_vs_verso_only_page_progress_dissection.json").read_text(encoding="utf-8"))
     r627 = json.loads((RESULTS_DIR / "exp627_line0_header_predicts_within_folio_paragraph_2register_body.json").read_text(encoding="utf-8"))
     r628 = json.loads((RESULTS_DIR / "exp628_physical_diagram_labels_mapped_onto_currier_b_2register_axis.json").read_text(encoding="utf-8"))
+    r629 = json.loads((RESULTS_DIR / "exp629_exhaustive_mutually_exclusive_recto_vs_verso_page_budget.json").read_text(encoding="utf-8"))
+    r630 = json.loads((RESULTS_DIR / "exp630_630exp_milestone_line0_w0_vs_w1end_paragraph_2register_preview.json").read_text(encoding="utf-8"))
+    r631 = json.loads((RESULTS_DIR / "exp631_balneo_tubes_Lt_vs_nymphs_Ln_same_page_olal_and_stem_switch_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -18921,6 +19004,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig193_exp620_622_620exp_milestone_pure_wordorder_pmi_register_flip_and_latin_mix.svg", build_fig193_exp620_622(r620, r621, r622)),
         (FIGURES_DIR / "fig194_exp623_625_4level_variance_bothsides_drift_and_Mpure_qap.svg", build_fig194_exp623_625(r623, r624, r625)),
         (FIGURES_DIR / "fig195_exp626_628_6class_recto_verso_line0_preview_and_physical_label_2register.svg", build_fig195_exp626_628(r626, r627, r628)),
+        (FIGURES_DIR / "fig196_exp629_631_630exp_milestone_zerosum_budget_line0_w1end_and_balneo_Lt_al.svg", build_fig196_exp629_631(r629, r630, r631)),
     ]
     written = []
     for path, content in outputs:

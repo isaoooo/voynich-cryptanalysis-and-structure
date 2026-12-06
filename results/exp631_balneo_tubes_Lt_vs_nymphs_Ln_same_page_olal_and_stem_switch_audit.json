@@ -1,0 +1,172 @@
+{
+  "experiment": "Exp631 (Physical-Anchor Confrontation): Same-Page Scribe-2 Balneo Water-Tubes (`Lt`) vs Nymphs (`Ln`) `S:ol/al` & Stem-Switch Audit",
+  "counts": {
+    "Lt_tokens": 56,
+    "Lt_unique": 54,
+    "Lt_exact_match_in_balneo_prose_pct": 46.43,
+    "Ln_tokens": 64,
+    "Ln_unique": 60,
+    "Ln_exact_match_in_balneo_prose_pct": 56.25
+  },
+  "suffix_enrichment_tests": {
+    "Lt_vs_BalneoProse_S_ol_al": {
+      "n1": 56,
+      "pct1": 33.93,
+      "n2": 6240,
+      "pct2": 17.39,
+      "fisher_or": 2.44,
+      "fisher_p": 0.003875
+    },
+    "Lt_vs_BalneoProse_S_ol_only": {
+      "n1": 56,
+      "pct1": 14.29,
+      "n2": 6240,
+      "pct2": 11.25,
+      "fisher_or": 1.315,
+      "fisher_p": 0.521
+    },
+    "Lt_vs_BalneoProse_S_al_only": {
+      "n1": 56,
+      "pct1": 19.64,
+      "n2": 6240,
+      "pct2": 6.14,
+      "fisher_or": 3.738,
+      "fisher_p": 0.0005769
+    },
+    "Lt_vs_Ln_S_ol_al": {
+      "n1": 56,
+      "pct1": 33.93,
+      "n2": 64,
+      "pct2": 18.75,
+      "fisher_or": 2.225,
+      "fisher_p": 0.06392
+    },
+    "Lt_vs_Ln_S_ol_only": {
+      "n1": 56,
+      "pct1": 14.29,
+      "n2": 64,
+      "pct2": 6.25,
+      "fisher_or": 2.5,
+      "fisher_p": 0.2221
+    },
+    "Ln_vs_BalneoProse_S_ol_al": {
+      "n1": 64,
+      "pct1": 18.75,
+      "n2": 6240,
+      "pct2": 17.39,
+      "fisher_or": 1.096,
+      "fisher_p": 0.7411
+    }
+  },
+  "lt_olal_words_list": [
+    "chtorol",
+    "darol",
+    "kal",
+    "lol",
+    "okaral",
+    "olkal",
+    "olkeedal",
+    "olkol",
+    "olol",
+    "ololal",
+    "opal",
+    "orchedal",
+    "otal",
+    "otedal",
+    "otedol",
+    "otol",
+    "sasoldal",
+    "soral"
+  ],
+  "lt_olal_same_stem_switches_in_balneo_prose": [
+    {
+      "lt_word": "kal",
+      "stem": "kal",
+      "balneo_prose_exact": 2,
+      "balneo_prose_stem_plus_edy": 0,
+      "balneo_prose_stem_plus_ey": 0
+    },
+    {
+      "lt_word": "lol",
+      "stem": "lol",
+      "balneo_prose_exact": 20,
+      "balneo_prose_stem_plus_edy": 0,
+      "balneo_prose_stem_plus_ey": 0
+    },
+    {
+      "lt_word": "olkal",
+      "stem": "olk",
+      "balneo_prose_exact": 5,
+      "balneo_prose_stem_plus_edy": 19,
+      "balneo_prose_stem_plus_ey": 4
+    },
+    {
+      "lt_word": "olkol",
+      "stem": "olk",
+      "balneo_prose_exact": 2,
+      "balneo_prose_stem_plus_edy": 19,
+      "balneo_prose_stem_plus_ey": 4
+    },
+    {
+      "lt_word": "olol",
+      "stem": "ol",
+      "balneo_prose_exact": 8,
+      "balneo_prose_stem_plus_edy": 0,
+      "balneo_prose_stem_plus_ey": 0
+    },
+    {
+      "lt_word": "otal",
+      "stem": "ot",
+      "balneo_prose_exact": 21,
+      "balneo_prose_stem_plus_edy": 45,
+      "balneo_prose_stem_plus_ey": 14
+    },
+    {
+      "lt_word": "otol",
+      "stem": "ot",
+      "balneo_prose_exact": 10,
+      "balneo_prose_stem_plus_edy": 45,
+      "balneo_prose_stem_plus_ey": 14
+    }
+  ],
+  "prose_tracking_in_balneo": {
+    "Lt_words_in_Balneo_prose": {
+      "n_occ": 652,
+      "mean_line_pos": 0.5127,
+      "bg_line_pos": 0.4985,
+      "pos_mwu_p": 0.2934,
+      "mean_host_line_reg": 0.0745,
+      "bg_host_line_reg": 0.0387,
+      "host_reg_mwu_p": 0.04263
+    },
+    "Ln_words_in_Balneo_prose": {
+      "n_occ": 513,
+      "mean_line_pos": 0.5385,
+      "bg_line_pos": 0.4965,
+      "pos_mwu_p": 0.004863,
+      "mean_host_line_reg": 0.0407,
+      "bg_host_line_reg": 0.0427,
+      "host_reg_mwu_p": 0.6613
+    }
+  },
+  "prose_tracking_in_q20": {
+    "Lt_words_in_Q20_prose": {
+      "n_occ": 904,
+      "mean_line_pos": 0.5047,
+      "bg_line_pos": 0.4996,
+      "pos_mwu_p": 0.6585,
+      "mean_host_line_reg": -0.2632,
+      "bg_host_line_reg": -0.2514,
+      "host_reg_mwu_p": 0.4212
+    },
+    "Ln_words_in_Q20_prose": {
+      "n_occ": 507,
+      "mean_line_pos": 0.5584,
+      "bg_line_pos": 0.4971,
+      "pos_mwu_p": 2.57e-05,
+      "mean_host_line_reg": -0.243,
+      "bg_host_line_reg": -0.2529,
+      "host_reg_mwu_p": 0.5632
+    }
+  }
+}

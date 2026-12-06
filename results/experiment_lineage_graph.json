@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 628,
-  "n_edges": 909,
+  "n_nodes": 631,
+  "n_edges": 913,
   "status_counts": {
     "refuted": 40,
-    "supported": 499,
+    "supported": 502,
     "null": 71,
     "partial": 18
   },
   "edge_relation_counts": {
-    "derived_from": 740,
+    "derived_from": 744,
     "refutes": 15,
     "synthesizes": 124,
     "narrows": 30
@@ -10146,6 +10146,11 @@
         {
           "exp_id": "Exp310",
           "exp_num": 310,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp631",
+          "exp_num": 631,
           "relation": "derived_from"
         }
       ]
@@ -21046,7 +21051,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp629",
+          "exp_num": 629,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp627",
@@ -21069,7 +21080,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp630",
+          "exp_num": 630,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp628",
@@ -21095,6 +21112,87 @@
           "exp_id": "Exp625",
           "exp_num": 625,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp631",
+          "exp_num": 631,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp629",
+      "exp_num": 629,
+      "title": "Exp629: Exhaustive 100%-Closed Zero-Sum Page-Budget Audit of Recto vs Verso Drift in Currier-B",
+      "headline": "Exp629: Exhaustive 100%-Closed Zero-Sum Page-Budget Audit of Recto vs Verso Vertical Drift in Currier-B — Pinpointing the Exact Compensating Receivers When `P:qo + S:edy` Drop!",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 196",
+      "script": "src/exp629_exhaustive_mutually_exclusive_recto_vs_verso_page_budget.py",
+      "parents": [
+        {
+          "exp_id": "Exp626",
+          "exp_num": 626,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp630",
+      "exp_num": 630,
+      "title": "Exp630 (630-Experiment Milestone): Line-0 `W_0` vs `W_1..end` Dissection of Within-Folio Paragraph 2-Register Preview",
+      "headline": "Exp630 (630-Experiment Milestone): Line-0 `W_0` vs `W_1..end` Dissection of Within-Folio Paragraph 2-Register Preview (`Comm A` vs `Comm B`), With Blind Odd->Even Replication and",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "figure": "Fig. 196",
+      "script": "src/exp630_630exp_milestone_line0_w0_vs_w1end_paragraph_2register_preview.py",
+      "parents": [
+        {
+          "exp_id": "Exp627",
+          "exp_num": 627,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp631",
+      "exp_num": 631,
+      "title": "Exp631 (Physical-Anchor Confrontation): Same-Page Scribe-2 Balneo Water-Tubes (`Lt`) vs Nymphs (`Ln`) `S:ol/al` & Stem-Switch Audit",
+      "headline": "Exp631 (Physical-Anchor Confrontation / 勝負手) Same-Page Scribe-2 Balneo Physical-Object Dissection — Water-Tubes/Pipes (`Lt`, `S:ol/al = 33.9%`)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 196",
+      "script": "src/exp631_balneo_tubes_Lt_vs_nymphs_Ln_same_page_olal_and_stem_switch_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp305",
+          "exp_num": 305,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp628",
+          "exp_num": 628,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -25167,6 +25265,15 @@
       "target_num": 310,
       "relation": "derived_from",
       "note": "Cited in Exp310 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp305",
+      "target": "Exp631",
+      "source_num": 305,
+      "target_num": 631,
+      "relation": "derived_from",
+      "note": "Cited in Exp631 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -29280,6 +29387,33 @@
       "target_num": 628,
       "relation": "synthesizes",
       "note": "Physical diagram labels (all 6 classes, n=789) anchor overwhelmingly to Comm B (90.6%, OR=0.146, p=6.0e-38; Lf/Lc=100% Comm B), confirmed on exact same-page Scribe-2 Balneo control (Labels 75.8% vs Prose 47.3%, p=4.6e-6; Lt Tubes S:ol/al 33.9%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp626",
+      "target": "Exp629",
+      "source_num": 626,
+      "target_num": 629,
+      "relation": "derived_from",
+      "note": "100%-closed zero-sum page budget (exact 0.00 pp): P:qo+S:edy drop on both sides (-8.2/-10.8 pp) and S:in rises universally (+3.2/+2.7 pp), while secondary receiver bifurcates into S:ol/al on Recto (+3.91 pp, p=0.022) vs S:ey on Verso (+6.67 pp, p=3.6e-11)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp627",
+      "target": "Exp630",
+      "source_num": 627,
+      "target_num": 630,
+      "relation": "derived_from",
+      "note": "630-Exp Milestone: Line-0 W0 alone is NULL (p=0.726); W1..end carries 100% of within-folio 2-register preview (Comm A r=+0.206 p=3.1e-5; Comm B r=+0.148 p=0.0029; non-p/f perm p=0.005)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp628",
+      "target": "Exp631",
+      "source_num": 628,
+      "target_num": 631,
+      "relation": "derived_from",
+      "note": "Same-page Scribe-2 Balneo physical anchor: Lt Tubes enrich -al ONLY by 3.74x vs Balneo prose (19.6% vs 6.1%, p=5.8e-4; -ol NS p=0.52), switch olkal/otal <-> olkedy(19x)/otedy(45x), while Ln Nymph words sit LATE in both Balneo (p=0.0049) & Q20 prose (p=2.6e-5)",
       "evidence_source": "curated"
     }
   ]

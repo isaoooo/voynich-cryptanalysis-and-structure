@@ -506,6 +506,9 @@ def sync_paper_numbers() -> Path:
     r626 = load("exp626_six_class_bothsides_vs_verso_only_page_progress_dissection.json")
     r627 = load("exp627_line0_header_predicts_within_folio_paragraph_2register_body.json")
     r628 = load("exp628_physical_diagram_labels_mapped_onto_currier_b_2register_axis.json")
+    r629 = load("exp629_exhaustive_mutually_exclusive_recto_vs_verso_page_budget.json")
+    r630 = load("exp630_630exp_milestone_line0_w0_vs_w1end_paragraph_2register_preview.json")
+    r631 = load("exp631_balneo_tubes_Lt_vs_nymphs_Ln_same_page_olal_and_stem_switch_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1179,6 +1182,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSixTwoSixVersoEyR}}{{{r626['classes'][2]['verso']['spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixTwoSevenDmLZeroR}}{{{r627['all_multi_para_folios']['within_folio_demeaned_l0_reg_vs_body_reg']['spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpSixTwoEightLblCommBPct}}{{{r628['diagram_labels_vs_currier_b_prose']['ALL_6_Physical_Labels_Pooled']['commB_share_of_AB_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpSixTwoNineVersoEyDq}}{{{r629['verso']['classes_sorted_by_delta'][0]['Q5_minus_Q1_pp']:+.2f}}}",
+        f"\\newcommand{{\\ExpSixThreeZeroWOneEndAR}}{{{r630['predictors']['W1_to_end_CommA_rate_vs_body_CommA']['all_spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpSixThreeOneLtAlOr}}{{{r631['suffix_enrichment_tests']['Lt_vs_BalneoProse_S_al_only']['fisher_or']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

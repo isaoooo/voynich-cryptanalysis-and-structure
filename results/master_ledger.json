@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 628,
+  "n_experiments_indexed": 631,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Balneo_Tubes_Lt_34pct_ol_al_vs_Nymphs_Ln_Physical_Label_Subdivision",
-      "title_ja": "疑問1：【物理アンカー直結】Exp628で全6種の図版ラベルが **`Comm B`（名詞・対象レジスタ：`90.6%`, `p=6.0e-38`）** へ圧倒的に集中し、同一ページ・同一書記S2のBalneo統制でもラベル群が **`75.8% Comm B` vs 本文 `47.3%`（`p=4.6e-6`, `P:qo` が10分の1へ激減）** と確定した。さらに注目すべきことに、**Balneoの配管/水路ラベル `Lt` だけは `S:ol/al` が `33.9%`（本文 `17.4%` の約2倍！）** に突出していた。では **Balneoの配管 `Lt` とニンフ `Ln` で同じ語幹が別の語尾を取っているのか、それとも `Lt` 特有の「水・管・液体」語彙群が本文のどの位置に出ているのか**？（W3）",
-      "why_new_ja": "同一書記・同一ページ上の2種の異なる物理対象（配管 `Lt` vs ニンフ `Ln`）が明確に異なる形態比率（`S:ol/al 33.9%` vs `18.8%`）を示すなら、物理対象カテゴリと形態素の直接対応を1段深く切り込める。"
+      "id": "Q1_Codex_Wide_al_vs_ol_Physical_Anchor_Audit_All_6_Label_Classes",
+      "title_ja": "疑問1：【物理アンカー直結】Exp631で同一ページ・同一書記S2のBalneo配管`Lt`ラベルだけが **`-al`語尾を`3.74倍`濃縮（`19.6% vs 6.1%, p=5.8e-4`、`-ol`は`p=0.52`無差）** し、しかも`olkal/otal`が本文で`olkedy(19x)/otedy(45x)`へ切り替わることが判明した！ では **全6種の図版ラベル（薬学容器`Lc`・植物`Lf`・黄道`Lz`・浴場ニンフ`Ln`・配管`Lt`・星`Ls`）すべてで `-al` vs `-ol` vs `-ar` vs `-or` の4語尾マトリクス** を組むと、物理対象カテゴリごとに明確な語尾棲み分けが現れるのか？（W3）",
+      "why_new_ja": "配管`Lt`での`-al` 3.74倍濃縮が偶然か、それとも`-al / -ol / -ar / -or`の4つの名詞語尾が全6種の物理図版カテゴリ（容器・植物・水路・人物・天体）を系統的に分類しているのかを一発で検証できる。"
     },
     {
-      "id": "Q2_Why_Does_P_qo_and_S_edy_Drop_On_BOTH_Sides_While_S_ey_Surges_ONLY_On_Verso",
-      "title_ja": "疑問2：Exp626で **表裏両面で共通に減る `P:qo`（`-5.5/-5.8 pp`）・`S:edy`（`-4.9/-9.6 pp`）** と、**裏面（Verso）だけで急増する `S:ey`（`V: +7.9 pp, p=1.0e-10` vs `R: p=0.93` NULL）** の完全3分離が確定した。では **表面（Recto）で `P:qo` と `S:edy` が減った分の語彙枠は、`-ey` 以外のどの語尾・語類（`-in`? `-y`? `OTHER`?）に吸収されているのか**？（W4）",
-      "why_new_ja": "表面では `Comm A` の減少分が別語尾へ流れ、裏面では `-ey` へ集中するという非対称の「受け皿」を特定すれば、なぜ裏面（左頁）だけで `-ey` が選ばれるのかが直接見えてくる。"
+      "id": "Q2_Why_Recto_Receives_S_olal_While_Verso_Receives_S_ey_Same_Leaf_Tradeoff",
+      "title_ja": "疑問2：Exp629の100%ゼロサム収支で、表裏共通の`P:qo+S:edy`減少分（`-8〜-11pp`）の受け皿が **表面では`S:ol/al`（`+3.91pp`）＋`S:in`（`+3.17pp`）、裏面では`S:ey`（`+6.67pp, p=3.6e-11`）＋`S:in`（`+2.65pp`）** へ綺麗に二股分岐することが確定した。では **同一語幹上で表面下端の`X+ol/al`と裏面下端の`X+ey`が直接入れ替わっているのか**、それとも別々の語幹が増えているのか？（W4）",
+      "why_new_ja": "表面の`S:ol/al`増と裏面の`S:ey`増が同じ語幹の屈折切替なのか別語彙の増減なのかを切り分ければ、左右ページで受け皿が変わる正確な言語的・編集的理由が絞れる。"
     },
     {
-      "id": "Q3_Within_Folio_Line0_Register_Preview_Word0_vs_Words1_End",
-      "title_ja": "疑問3：Exp627で段落1行目（Line 0）のレジスタスコアが同一フォリオ内の自段落本文レジスタを盲検予測する（`r=+0.198, p=6.7e-5, perm p=0.005`；`p/f` 飾り文字は無関係 `p=0.535`）ことが確定した。これは **Line 0 の最初の1語（`W_0`）だけで起きているのか、それとも Line 0 の `W_1..end` 全体が本文の2レジスタ（手順型 vs 対象記述型）を予告しているのか**？（W4）",
-      "why_new_ja": "Exp540/545の「1行まるごと見出しモード」とExp627の「2レジスタ予告」を結合し、段落冒頭のどの位置で本文レジスタが宣言されているかを確定する。"
+      "id": "Q3_Line0_W1end_Register_Preview_Which_Exact_Words_and_Does_It_Hold_In_Currier_A",
+      "title_ja": "疑問3：Exp630（630実験マイルストーン）でLine 0の同フォリオ内2レジスタ予告は`W_0`ゼロ（`p=0.726`）・**`W_1..end`が100%担う（`Comm A p=3.1e-5`, `Comm B p=0.0029`, `Non-p/f p=7.5e-4`）** ことが確定した。この「`W_0`除外の`W_1..end`段落モード宣言」は **Currier-Aの複数段落フォリオでも同じように成立するのか**？（W4）",
+      "why_new_ja": "Currier-AとBで「`W_0`は独立タイトル、`W_1..end`が段落本文モードを宣言」という2層構造が共通するかを検証すれば、手稿全体の段落設計原理が統一される。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625が示した通り、内部統計や上位15語QAPのみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月夏至アンカー（Exp583/589）および物理図版ラベル6類の `Comm B` アンカー（Exp628: `90.6%, p=6.0e-38`, Balneo S2 `p=4.6e-6`）を起点に、外部対訳手がかりとの照合を継続する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625が示した通り、内部統計や上位15語QAPのみでは歴史的平文語0語の壁を超えられない。黄道12ヶ月夏至アンカー（Exp583/589）・物理ラベル全6類の`Comm B`アンカー（Exp628）・Balneo配管`Lt`の`-al` 3.74倍濃縮＆`Ln`ニンフの本文後半スロット（Exp631）を起点に外部対訳手がかりとの照合を継続する。"
     }
   ],
   "experiments": [
@@ -17918,6 +17918,94 @@
           "test_id": "exp628_same_page_scribe2_balneo_labels_vs_prose_commB_fisher",
           "role": "positive_claim",
           "raw_p": 4.606e-06,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 629,
+      "exp_id": "Exp629",
+      "script": "src/exp629_exhaustive_mutually_exclusive_recto_vs_verso_page_budget.py",
+      "result_json": "results/exp629_exhaustive_mutually_exclusive_recto_vs_verso_page_budget.json",
+      "figure": "Fig. 196",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp629: Exhaustive 100%-Closed Zero-Sum Page-Budget Audit of Recto vs Verso Drift in Currier-B",
+      "headline": "Exp629: Exhaustive 100%-Closed Zero-Sum Page-Budget Audit of Recto vs Verso Vertical Drift in Currier-B — Pinpointing the Exact Compensating Receivers When `P:qo + S:edy` Drop!",
+      "fdr_tests": [
+        {
+          "test_id": "exp629_recto_in_compensating_rise_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.0006311,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp629_verso_ey_compensating_rise_spearman",
+          "role": "positive_claim",
+          "raw_p": 3.579e-11,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 630,
+      "exp_id": "Exp630",
+      "script": "src/exp630_630exp_milestone_line0_w0_vs_w1end_paragraph_2register_preview.py",
+      "result_json": "results/exp630_630exp_milestone_line0_w0_vs_w1end_paragraph_2register_preview.json",
+      "figure": "Fig. 196",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Positive claim(s) survive BH-FDR < 0.05 (1/1) alongside 1 negative/null control(s)",
+      "title": "Exp630 (630-Experiment Milestone): Line-0 `W_0` vs `W_1..end` Dissection of Within-Folio Paragraph 2-Register Preview",
+      "headline": "Exp630 (630-Experiment Milestone): Line-0 `W_0` vs `W_1..end` Dissection of Within-Folio Paragraph 2-Register Preview (`Comm A` vs `Comm B`), With Blind Odd->Even Replication and",
+      "fdr_tests": [
+        {
+          "test_id": "exp630_line0_w1end_commA_preview_spearman",
+          "role": "positive_claim",
+          "raw_p": 3.14e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp630_line0_w0_only_preview_null_check",
+          "role": "null_result",
+          "raw_p": 0.7261,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 631,
+      "exp_id": "Exp631",
+      "script": "src/exp631_balneo_tubes_Lt_vs_nymphs_Ln_same_page_olal_and_stem_switch_audit.py",
+      "result_json": "results/exp631_balneo_tubes_Lt_vs_nymphs_Ln_same_page_olal_and_stem_switch_audit.json",
+      "figure": "Fig. 196",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp631 (Physical-Anchor Confrontation): Same-Page Scribe-2 Balneo Water-Tubes (`Lt`) vs Nymphs (`Ln`) `S:ol/al` & Stem-Switch Audit",
+      "headline": "Exp631 (Physical-Anchor Confrontation / 勝負手) Same-Page Scribe-2 Balneo Physical-Object Dissection — Water-Tubes/Pipes (`Lt`, `S:ol/al = 33.9%`)",
+      "fdr_tests": [
+        {
+          "test_id": "exp631_balneo_Lt_tubes_al_only_vs_prose_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0005769,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp631_balneo_Ln_nymphs_late_slot_q20_prose_mwu",
+          "role": "positive_claim",
+          "raw_p": 2.57e-05,
           "survives_fdr_005": true
         }
       ]

@@ -577,6 +577,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r626 = load("exp626_six_class_bothsides_vs_verso_only_page_progress_dissection.json")
     r627 = load("exp627_line0_header_predicts_within_folio_paragraph_2register_body.json")
     r628 = load("exp628_physical_diagram_labels_mapped_onto_currier_b_2register_axis.json")
+    r629 = load("exp629_exhaustive_mutually_exclusive_recto_vs_verso_page_budget.json")
+    r630 = load("exp630_630exp_milestone_line0_w0_vs_w1end_paragraph_2register_preview.json")
+    r631 = load("exp631_balneo_tubes_Lt_vs_nymphs_Ln_same_page_olal_and_stem_switch_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -1662,6 +1665,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp627_l0_pf_rate_body_register_null_check", "null_result", float(r627["all_multi_para_folios"]["within_folio_demeaned_l0_pf_rate_vs_body_reg"]["spearman_p"])),
         ("exp628_all6_physical_labels_commB_anchor_fisher", "positive_claim", float(r628["diagram_labels_vs_currier_b_prose"]["ALL_6_Physical_Labels_Pooled"]["fisher_p_vs_ref"])),
         ("exp628_same_page_scribe2_balneo_labels_vs_prose_commB_fisher", "positive_claim", float(r628["same_page_scribe2_balneo_control"]["Balneo_Labels_Ln_plus_Lt_S2"]["fisher_p_vs_ref"])),
+        ("exp629_recto_in_compensating_rise_spearman", "positive_claim", float(r629["recto"]["classes_sorted_by_delta"][1]["spearman_p"])),
+        ("exp629_verso_ey_compensating_rise_spearman", "positive_claim", float(r629["verso"]["classes_sorted_by_delta"][0]["spearman_p"])),
+        ("exp630_line0_w1end_commA_preview_spearman", "positive_claim", float(r630["predictors"]["W1_to_end_CommA_rate_vs_body_CommA"]["all_spearman_p"])),
+        ("exp630_line0_w0_only_preview_null_check", "null_result", float(r630["predictors"]["W0_only_reg_vs_body_reg"]["all_spearman_p"])),
+        ("exp631_balneo_Lt_tubes_al_only_vs_prose_fisher", "positive_claim", float(r631["suffix_enrichment_tests"]["Lt_vs_BalneoProse_S_al_only"]["fisher_p"])),
+        ("exp631_balneo_Ln_nymphs_late_slot_q20_prose_mwu", "positive_claim", float(r631["prose_tracking_in_q20"]["Ln_words_in_Q20_prose"]["pos_mwu_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

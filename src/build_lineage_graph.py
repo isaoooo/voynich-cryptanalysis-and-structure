@@ -245,6 +245,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (624, 626, "derived_from", "6-class Recto vs Verso dissection proves P:qo (-5.5/-5.8pp) and S:edy (-4.9/-9.6pp) drop universally on BOTH sides (p<6e-5), whereas ONLY S:ey is Verso-specific (Verso +7.9pp p=1.0e-10 vs Recto p=0.929)"),
     (623, 627, "derived_from", "Line-0 register score predicts its own paragraph body's 2-register mode strictly within the same folio (demeaned r=+0.198, p=6.7e-5; 200x shuffle p=0.005; Even r=+0.275, p=1.5e-4), while decorative p/f headers are orthogonal (p=0.535)"),
     (625, 628, "synthesizes", "Physical diagram labels (all 6 classes, n=789) anchor overwhelmingly to Comm B (90.6%, OR=0.146, p=6.0e-38; Lf/Lc=100% Comm B), confirmed on exact same-page Scribe-2 Balneo control (Labels 75.8% vs Prose 47.3%, p=4.6e-6; Lt Tubes S:ol/al 33.9%)"),
+    (626, 629, "derived_from", "100%-closed zero-sum page budget (exact 0.00 pp): P:qo+S:edy drop on both sides (-8.2/-10.8 pp) and S:in rises universally (+3.2/+2.7 pp), while secondary receiver bifurcates into S:ol/al on Recto (+3.91 pp, p=0.022) vs S:ey on Verso (+6.67 pp, p=3.6e-11)"),
+    (627, 630, "derived_from", "630-Exp Milestone: Line-0 W0 alone is NULL (p=0.726); W1..end carries 100% of within-folio 2-register preview (Comm A r=+0.206 p=3.1e-5; Comm B r=+0.148 p=0.0029; non-p/f perm p=0.005)"),
+    (628, 631, "derived_from", "Same-page Scribe-2 Balneo physical anchor: Lt Tubes enrich -al ONLY by 3.74x vs Balneo prose (19.6% vs 6.1%, p=5.8e-4; -ol NS p=0.52), switch olkal/otal <-> olkedy(19x)/otedy(45x), while Ln Nymph words sit LATE in both Balneo (p=0.0049) & Q20 prose (p=2.6e-5)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

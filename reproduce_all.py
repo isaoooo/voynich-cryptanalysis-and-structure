@@ -644,6 +644,9 @@ from exp625_external_deconfounded_pure_wordorder_M_pure_top15_qap_showdown impor
 from exp626_six_class_bothsides_vs_verso_only_page_progress_dissection import run_exp626
 from exp627_line0_header_predicts_within_folio_paragraph_2register_body import run_exp627
 from exp628_physical_diagram_labels_mapped_onto_currier_b_2register_axis import run_exp628
+from exp629_exhaustive_mutually_exclusive_recto_vs_verso_page_budget import run_exp629
+from exp630_630exp_milestone_line0_w0_vs_w1end_paragraph_2register_preview import run_exp630
+from exp631_balneo_tubes_Lt_vs_nymphs_Ln_same_page_olal_and_stem_switch_audit import run_exp631
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -653,7 +656,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.75.0 — 628 Experiments, 195 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.76.0 — 631 Experiments, 196 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1299,6 +1302,9 @@ def main():
     r626 = run_exp626()
     r627 = run_exp627()
     r628 = run_exp628()
+    r629 = run_exp629()
+    r630 = run_exp630()
+    r631 = run_exp631()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2132,6 +2138,9 @@ def main():
             "exp626_verso_ey_spearman_r": r626["classes"][2]["verso"]["spearman_r"],
             "exp627_within_folio_l0_body_r": r627["all_multi_para_folios"]["within_folio_demeaned_l0_reg_vs_body_reg"]["spearman_r"],
             "exp628_all6_labels_commB_pct": r628["diagram_labels_vs_currier_b_prose"]["ALL_6_Physical_Labels_Pooled"]["commB_share_of_AB_pct"],
+            "exp629_verso_ey_q5_minus_q1_pp": r629["verso"]["classes_sorted_by_delta"][0]["Q5_minus_Q1_pp"],
+            "exp630_line0_w1end_commA_r": r630["predictors"]["W1_to_end_CommA_rate_vs_body_CommA"]["all_spearman_r"],
+            "exp631_balneo_Lt_al_or": r631["suffix_enrichment_tests"]["Lt_vs_BalneoProse_S_al_only"]["fisher_or"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

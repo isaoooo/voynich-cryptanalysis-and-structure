@@ -1,0 +1,175 @@
+{
+  "experiment": "Exp629: Exhaustive 100%-Closed Zero-Sum Page-Budget Audit of Recto vs Verso Drift in Currier-B",
+  "recto": {
+    "n_lines": 1147,
+    "zero_sum_check_pp": 0.0,
+    "classes_sorted_by_delta": [
+      {
+        "cat": "S:ol/al",
+        "Q1_pct": 8.74,
+        "Q5_pct": 12.65,
+        "Q5_minus_Q1_pp": 3.91,
+        "spearman_r": 0.0675,
+        "spearman_p": 0.02227,
+        "odd_r": 0.0979,
+        "even_r": 0.0373
+      },
+      {
+        "cat": "S:in",
+        "Q1_pct": 10.26,
+        "Q5_pct": 13.42,
+        "Q5_minus_Q1_pp": 3.17,
+        "spearman_r": 0.1008,
+        "spearman_p": 0.0006311,
+        "odd_r": 0.0668,
+        "even_r": 0.1364
+      },
+      {
+        "cat": "S:or/ar",
+        "Q1_pct": 8.86,
+        "Q5_pct": 10.18,
+        "Q5_minus_Q1_pp": 1.32,
+        "spearman_r": 0.0154,
+        "spearman_p": 0.6016,
+        "odd_r": -0.0381,
+        "even_r": 0.0675
+      },
+      {
+        "cat": "S:ey",
+        "Q1_pct": 8.57,
+        "Q5_pct": 9.25,
+        "Q5_minus_Q1_pp": 0.68,
+        "spearman_r": -0.0054,
+        "spearman_p": 0.8563,
+        "odd_r": -0.0708,
+        "even_r": 0.0653
+      },
+      {
+        "cat": "S:y_other",
+        "Q1_pct": 14.42,
+        "Q5_pct": 14.21,
+        "Q5_minus_Q1_pp": -0.21,
+        "spearman_r": -0.0119,
+        "spearman_p": 0.686,
+        "odd_r": -0.0171,
+        "even_r": -0.0065
+      },
+      {
+        "cat": "OTHER",
+        "Q1_pct": 12.26,
+        "Q5_pct": 11.56,
+        "Q5_minus_Q1_pp": -0.7,
+        "spearman_r": -0.0308,
+        "spearman_p": 0.298,
+        "odd_r": -0.0234,
+        "even_r": -0.0394
+      },
+      {
+        "cat": "S:edy",
+        "Q1_pct": 15.26,
+        "Q5_pct": 12.59,
+        "Q5_minus_Q1_pp": -2.67,
+        "spearman_r": -0.091,
+        "spearman_p": 0.002024,
+        "odd_r": -0.0683,
+        "even_r": -0.1146
+      },
+      {
+        "cat": "P:qo",
+        "Q1_pct": 21.63,
+        "Q5_pct": 16.13,
+        "Q5_minus_Q1_pp": -5.5,
+        "spearman_r": -0.1251,
+        "spearman_p": 2.16e-05,
+        "odd_r": -0.1321,
+        "even_r": -0.1149
+      }
+    ]
+  },
+  "verso": {
+    "n_lines": 1012,
+    "zero_sum_check_pp": 0.0,
+    "classes_sorted_by_delta": [
+      {
+        "cat": "S:ey",
+        "Q1_pct": 6.56,
+        "Q5_pct": 13.23,
+        "Q5_minus_Q1_pp": 6.67,
+        "spearman_r": 0.2061,
+        "spearman_p": 3.579e-11,
+        "odd_r": 0.2437,
+        "even_r": 0.1674
+      },
+      {
+        "cat": "S:in",
+        "Q1_pct": 12.99,
+        "Q5_pct": 15.64,
+        "Q5_minus_Q1_pp": 2.65,
+        "spearman_r": 0.0839,
+        "spearman_p": 0.00761,
+        "odd_r": 0.1114,
+        "even_r": 0.0564
+      },
+      {
+        "cat": "S:ol/al",
+        "Q1_pct": 11.05,
+        "Q5_pct": 12.38,
+        "Q5_minus_Q1_pp": 1.33,
+        "spearman_r": 0.0218,
+        "spearman_p": 0.4876,
+        "odd_r": 0.0191,
+        "even_r": 0.0256
+      },
+      {
+        "cat": "OTHER",
+        "Q1_pct": 10.68,
+        "Q5_pct": 11.3,
+        "Q5_minus_Q1_pp": 0.61,
+        "spearman_r": -0.0149,
+        "spearman_p": 0.6369,
+        "odd_r": -0.0777,
+        "even_r": 0.0489
+      },
+      {
+        "cat": "S:or/ar",
+        "Q1_pct": 8.2,
+        "Q5_pct": 8.42,
+        "Q5_minus_Q1_pp": 0.23,
+        "spearman_r": 0.0076,
+        "spearman_p": 0.8102,
+        "odd_r": -0.0347,
+        "even_r": 0.0504
+      },
+      {
+        "cat": "S:y_other",
+        "Q1_pct": 14.34,
+        "Q5_pct": 13.67,
+        "Q5_minus_Q1_pp": -0.68,
+        "spearman_r": 0.0128,
+        "spearman_p": 0.6836,
+        "odd_r": 0.0318,
+        "even_r": -0.0036
+      },
+      {
+        "cat": "S:edy",
+        "Q1_pct": 15.8,
+        "Q5_pct": 10.76,
+        "Q5_minus_Q1_pp": -5.05,
+        "spearman_r": -0.1171,
+        "spearman_p": 0.0001884,
+        "odd_r": -0.0843,
+        "even_r": -0.1514
+      },
+      {
+        "cat": "P:qo",
+        "Q1_pct": 20.38,
+        "Q5_pct": 14.62,
+        "Q5_minus_Q1_pp": -5.77,
+        "spearman_r": -0.1357,
+        "spearman_p": 1.479e-05,
+        "odd_r": -0.1353,
+        "even_r": -0.1359
+      }
+    ]
+  }
+}
