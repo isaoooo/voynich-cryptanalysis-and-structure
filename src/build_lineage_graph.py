@@ -588,6 +588,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (962, 965, "narrows", "[Hole L2-1] Final joint confound check on Pharma @Lf->W_last: survives Multivariate Logistic (Len+LogFreq+Vowel+End Adj OR=2.80, z=+2.53, p=0.0115), while Stem-Level MW (n=57 vs 7) is underpowered (32.1% vs 12.5%, p=0.185)"),
     (964, 966, "derived_from", "[Hole L4-2] Scaling Seeded QAP from 13x13 to 29x29 on Celsus PosCtrl boosts crib power dramatically: blind k=0 stays NULL (z=-0.37), while k=5 hits 100% power@p<.05 (32.3% = 7.75x chance) and k=7 hits 41.7% (9.17x, z=+3.78)"),
     (953, 967, "derived_from", "[Hole L3-1/L4-1] Physical Leaf-Cliff Spatial Closure of Unified 4-Comp Model on Stars: reproduces all 4 zones (d1 1.54x vs 1.43x, d>=3 1.26x vs 1.62x, Same-Leaf R/V 1.16x vs 1.35x, Facing-Spread Cliff 0.98x vs 0.96x)"),
+    (966, 968, "narrows", "[Hole L4-2] Real MS 408 29x29 Blind QAP vs Celsus 29 Stems: apparent global perm p=0.0385 collapses to honest NULL under Section-Stratified Folio-Perm control (r=0.6461 vs 0.6259, z=+1.24, p=0.1154); random k=5 seeds stay low (0.522)"),
+    (961, 969, "narrows", "[Hole L4-2] Marginalia Audit (all 3 @Lx lines f17r/f66r/f116v + f66r key column): honest NULL for Anchor33 enrichment (0/9 @Lx p=0.622; 3/27 combined 11.1% vs bg 14.2%, OR=0.75, p=1.00; 0/27 Dual5)"),
+    (967, 970, "synthesizes", "[970-Exp Milestone] 90-Experiment Post-Reset Synthesis (Exp881-Exp970): freezes 3-axis structural closure (H+V 9/9, 8D 10.05x, Spatial 4/4), 7-item self-correction ledger & Road to Exp1000 (0 plaintext words claimed)"),
+    (968, 970, "synthesizes", "Feeds real MS 408 29x29 section-controlled QAP NULL & marginalia NULL into Exp970 970-Experiment Milestone synthesis"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

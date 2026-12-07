@@ -983,6 +983,9 @@ from exp964_33anchor_cross_channel_folio_cooccurrence_integration_vs_segregation
 from exp965_pharma_lf_wlast_joint_multivariate_and_stemlevel_confound_check import run_exp965
 from exp966_29x29_seeded_qap_scaling_test_celsus_posctrl import run_exp966
 from exp967_physical_leaf_cliff_spatial_closure_of_unified_4comp_model import run_exp967
+from exp968_real_ms408_29x29_blind_qap_vs_celsus_29_stems import run_exp968
+from exp969_marginalia_folios_lx_and_f66r_keycolumn_audit_vs_33_anchors import run_exp969
+from exp970_970exp_milestone_90exp_post_reset_synthesis_and_road_to_1000 import run_exp970
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1977,6 +1980,9 @@ def main():
     r965 = run_exp965()
     r966 = run_exp966()
     r967 = run_exp967()
+    r968 = run_exp968()
+    r969 = run_exp969()
+    r970 = run_exp970()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3154,6 +3160,9 @@ def main():
             "exp965_pharma_adj_or": r965["multivariate_logistic_regression"]["adjusted_or"],
             "exp966_29x29_k5_lift": r966["crib_power_curve_29x29"][2]["acc_lift_over_chance"],
             "exp967_4comp_facing_ratio": r967["leaf_locked_4comp_model"]["facing_spread_ratio"],
+            "exp968_29x29_section_null_p": r968["blind_k0_qap"]["p_vs_section_null"],
+            "exp969_marginalia_comb_p": r969["summaries"]["combined_marginalia_24"]["exact_p"],
+            "exp970_970exp_plaintext_words": r970["plaintext_words_claimed"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 967,
-  "n_edges": 1447,
+  "n_nodes": 970,
+  "n_edges": 1453,
   "status_counts": {
     "refuted": 48,
-    "supported": 817,
+    "supported": 820,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1116,
+    "derived_from": 1118,
     "refutes": 22,
-    "synthesizes": 261,
-    "narrows": 48
+    "synthesizes": 263,
+    "narrows": 50
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -30023,6 +30023,11 @@
           "exp_id": "Exp958",
           "exp_num": 958,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp970",
+          "exp_num": 970,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32765,6 +32770,11 @@
           "exp_id": "Exp964",
           "exp_num": 964,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp969",
+          "exp_num": 969,
+          "relation": "narrows"
         }
       ]
     },
@@ -32852,6 +32862,11 @@
           "exp_id": "Exp966",
           "exp_num": 966,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp968",
+          "exp_num": 968,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32905,7 +32920,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp968",
+          "exp_num": 968,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp967",
@@ -32931,6 +32952,104 @@
           "exp_id": "Exp953",
           "exp_num": 953,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp970",
+          "exp_num": 970,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp968",
+      "exp_num": 968,
+      "title": "Exp968_Real_MS408_29x29_Blind_QAP_vs_Celsus_29_Stems",
+      "headline": "Exp968 ([Hole L4-2]): Real MS 408 29x29 Blind & Random-Seeded QAP vs Celsus 29 Medical Stems",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 309",
+      "script": "src/exp968_real_ms408_29x29_blind_qap_vs_celsus_29_stems.py",
+      "parents": [
+        {
+          "exp_id": "Exp964",
+          "exp_num": 964,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp966",
+          "exp_num": 966,
+          "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp970",
+          "exp_num": 970,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp969",
+      "exp_num": 969,
+      "title": "Exp969_Marginalia_Folios_Lx_and_f66r_KeyColumn_Audit_vs_33_Anchors",
+      "headline": "Exp969 ([Hole L4-2]): Direct Audit of Marginalia Folios (`f17r`, `f66r`, `f116v`) and `f66r` Key-Column Words vs the 33 Priority Physical Anchors",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 309",
+      "script": "src/exp969_marginalia_folios_lx_and_f66r_keycolumn_audit_vs_33_anchors.py",
+      "parents": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp970",
+      "exp_num": 970,
+      "title": "Exp970_970Exp_Milestone_90Exp_Post_Reset_Synthesis_and_Road_to_1000",
+      "headline": "Exp970 (970-Experiment Milestone): 90-Experiment Post-Reset (`Exp881`-`Exp970`) Zero-Inflation Synthesis, 7-Item Self-Correction Ledger & Roadmap to `Exp1000`",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 309",
+      "script": "src/exp970_970exp_milestone_90exp_post_reset_synthesis_and_road_to_1000.py",
+      "parents": [
+        {
+          "exp_id": "Exp881",
+          "exp_num": 881,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp967",
+          "exp_num": 967,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp968",
+          "exp_num": 968,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -44854,6 +44973,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp881",
+      "target": "Exp970",
+      "source_num": 881,
+      "target_num": 970,
+      "relation": "derived_from",
+      "note": "Cited in Exp970 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp882",
       "target": "Exp885",
       "source_num": 882,
@@ -45943,6 +46071,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp961",
+      "target": "Exp969",
+      "source_num": 961,
+      "target_num": 969,
+      "relation": "narrows",
+      "note": "[Hole L4-2] Marginalia Audit (all 3 @Lx lines f17r/f66r/f116v + f66r key column): honest NULL for Anchor33 enrichment (0/9 @Lx p=0.622; 3/27 combined 11.1% vs bg 14.2%, OR=0.75, p=1.00; 0/27 Dual5)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp962",
       "target": "Exp965",
       "source_num": 962,
@@ -45958,6 +46095,42 @@
       "target_num": 966,
       "relation": "derived_from",
       "note": "[Hole L4-2] Scaling Seeded QAP from 13x13 to 29x29 on Celsus PosCtrl boosts crib power dramatically: blind k=0 stays NULL (z=-0.37), while k=5 hits 100% power@p<.05 (32.3% = 7.75x chance) and k=7 hits 41.7% (9.17x, z=+3.78)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp964",
+      "target": "Exp968",
+      "source_num": 964,
+      "target_num": 968,
+      "relation": "derived_from",
+      "note": "Cited in Exp968 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp966",
+      "target": "Exp968",
+      "source_num": 966,
+      "target_num": 968,
+      "relation": "narrows",
+      "note": "[Hole L4-2] Real MS 408 29x29 Blind QAP vs Celsus 29 Stems: apparent global perm p=0.0385 collapses to honest NULL under Section-Stratified Folio-Perm control (r=0.6461 vs 0.6259, z=+1.24, p=0.1154); random k=5 seeds stay low (0.522)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp967",
+      "target": "Exp970",
+      "source_num": 967,
+      "target_num": 970,
+      "relation": "synthesizes",
+      "note": "[970-Exp Milestone] 90-Experiment Post-Reset Synthesis (Exp881-Exp970): freezes 3-axis structural closure (H+V 9/9, 8D 10.05x, Spatial 4/4), 7-item self-correction ledger & Road to Exp1000 (0 plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp968",
+      "target": "Exp970",
+      "source_num": 968,
+      "target_num": 970,
+      "relation": "synthesizes",
+      "note": "Feeds real MS 408 29x29 section-controlled QAP NULL & marginalia NULL into Exp970 970-Experiment Milestone synthesis",
       "evidence_source": "curated"
     }
   ]

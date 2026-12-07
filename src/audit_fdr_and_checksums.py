@@ -863,6 +863,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r962 = load("exp962_cmh_vowel_x_ending_confound_control_of_pharma_and_zodiac_dissociations.json")
     r964 = load("exp964_33anchor_cross_channel_folio_cooccurrence_integration_vs_segregation.json")
     r965 = load("exp965_pharma_lf_wlast_joint_multivariate_and_stemlevel_confound_check.json")
+    r968 = load("exp968_real_ms408_29x29_blind_qap_vs_celsus_29_stems.json")
+    r969 = load("exp969_marginalia_folios_lx_and_f66r_keycolumn_audit_vs_33_anchors.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2499,6 +2501,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp964_33anchor_pharma_zodiac_segregation_null", "null_control", float(r964["segregation_test"]["perm_p_segregation"])),
         ("exp965_pharma_lf_wlast_multivariate_logistic_wald", "positive_claim", float(r965["multivariate_logistic_regression"]["wald_p"])),
         ("exp965_pharma_lf_wlast_stem_level_mw_null", "null_control", float(r965["stem_level_test"]["mannwhitney_p"])),
+        ("exp968_ms408_29x29_blind_qap_section_strat_null", "null_control", float(r968["blind_k0_qap"]["p_vs_section_null"])),
+        ("exp969_marginalia_lx_exact_anchor33_null", "null_control", float(r969["summaries"]["all_lx_marginalia"]["exact_p"])),
+        ("exp969_marginalia_combined27_exact_anchor33_null", "null_control", float(r969["summaries"]["combined_marginalia_24"]["exact_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

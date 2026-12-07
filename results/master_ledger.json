@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 967,
+  "n_experiments_indexed": 970,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26996,6 +26996,76 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp967_Physical_Leaf_Cliff_Spatial_Closure_of_Unified_4Comp_Model",
       "headline": "Exp967 ([Hole L3-1 / L4-1]): Physical Leaf-Cliff Spatial Closure Test of the Unified 4-Component Model on Stars (Same-Page d1/d3+, Same-Leaf R/V, Facing",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 968,
+      "exp_id": "Exp968",
+      "script": "src/exp968_real_ms408_29x29_blind_qap_vs_celsus_29_stems.py",
+      "result_json": "results/exp968_real_ms408_29x29_blind_qap_vs_celsus_29_stems.json",
+      "figure": "Fig. 309",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp968_Real_MS408_29x29_Blind_QAP_vs_Celsus_29_Stems",
+      "headline": "Exp968 ([Hole L4-2]): Real MS 408 29x29 Blind & Random-Seeded QAP vs Celsus 29 Medical Stems",
+      "fdr_tests": [
+        {
+          "test_id": "exp968_ms408_29x29_blind_qap_section_strat_null",
+          "role": "null_control",
+          "raw_p": 0.1154,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 969,
+      "exp_id": "Exp969",
+      "script": "src/exp969_marginalia_folios_lx_and_f66r_keycolumn_audit_vs_33_anchors.py",
+      "result_json": "results/exp969_marginalia_folios_lx_and_f66r_keycolumn_audit_vs_33_anchors.json",
+      "figure": "Fig. 309",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp969_Marginalia_Folios_Lx_and_f66r_KeyColumn_Audit_vs_33_Anchors",
+      "headline": "Exp969 ([Hole L4-2]): Direct Audit of Marginalia Folios (`f17r`, `f66r`, `f116v`) and `f66r` Key-Column Words vs the 33 Priority Physical Anchors",
+      "fdr_tests": [
+        {
+          "test_id": "exp969_marginalia_lx_exact_anchor33_null",
+          "role": "null_control",
+          "raw_p": 0.6224,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp969_marginalia_combined27_exact_anchor33_null",
+          "role": "null_control",
+          "raw_p": 1.0,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 970,
+      "exp_id": "Exp970",
+      "script": "src/exp970_970exp_milestone_90exp_post_reset_synthesis_and_road_to_1000.py",
+      "result_json": "results/exp970_970exp_milestone_90exp_post_reset_synthesis_and_road_to_1000.json",
+      "figure": "Fig. 309",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp970_970Exp_Milestone_90Exp_Post_Reset_Synthesis_and_Road_to_1000",
+      "headline": "Exp970 (970-Experiment Milestone): 90-Experiment Post-Reset (`Exp881`-`Exp970`) Zero-Inflation Synthesis, 7-Item Self-Correction Ledger & Roadmap to `Exp1000`",
       "fdr_tests": []
     }
   ]

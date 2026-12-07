@@ -1,0 +1,133 @@
+{
+  "experiment": "Exp970_970Exp_Milestone_90Exp_Post_Reset_Synthesis_and_Road_to_1000",
+  "post_reset_span": "Exp881-Exp970 (90 experiments)",
+  "three_axis_closure": {
+    "horizontal_vertical_9of9_exp953": {
+      "passed": 9,
+      "total": 9,
+      "oos_left_prefix_pct": 66.54,
+      "ms408_left_prefix_pct": 62.5
+    },
+    "external_8d_showdown_exp954": {
+      "unified_4comp_d8d": 0.539,
+      "nearest_external_name": "Apicius_Recipe_Latin",
+      "nearest_external_d8d": 5.415,
+      "margin_ratio": 10.05
+    },
+    "untuned_oos_stress_tests_exp956": {
+      "rare_clump_or": 1.218,
+      "cross_para_l0_pp": -17.21,
+      "cross_para_l1_pp": -7.28
+    },
+    "spatial_leaf_cliff_4zones_exp967": {
+      "zones_passed": 4,
+      "same_leaf_rv_probe": 1.163,
+      "facing_spread_probe": 0.984
+    },
+    "origin_scorecard_exp958": [
+      {
+        "hypothesis": "H1_Natural_or_Abbreviated_Prose",
+        "exemplars": "Apicius, Pliny, Celsus, Macer, Old Italian",
+        "d_8D_best": 5.415,
+        "C1_online_LR_circumfix_reset": "FAIL (Wrap 64-99%, Exp916 50+ orders away)",
+        "C2_compressed_1D_slot_core": "FAIL (Local +53-63pp vs +11.6pp, 1D-Slot ~0%)",
+        "C3_folio_locked_bursty_topic": "PASS (Celsus ingredients Fano=1.52 matches MS408 1.31)",
+        "C4_vertical_M5_L0_and_echo": "FAIL (L0-Body -0.27..+1.06pp vs -6.47pp)",
+        "components_score_of_4": 1.0
+      },
+      {
+        "hypothesis": "H2_Classical_Cipher_on_Prose",
+        "exemplars": "Greshko Naibbe, Homophonic, Nomenclator",
+        "d_8D_best": 7.228,
+        "C1_online_LR_circumfix_reset": "FAIL (Naibbe Wrap 100.0%; fails Exp882 gap reset 0.5%)",
+        "C2_compressed_1D_slot_core": "PARTIAL (Local +8.3pp OK, fails Top50 36.5% & 1D-Slot 3.8%)",
+        "C3_folio_locked_bursty_topic": "PASS (inherits plaintext topic & diagram anchors)",
+        "C4_vertical_M5_L0_and_echo": "FAIL (Naibbe L0-Body +0.26pp, Echo +0.66pp)",
+        "components_score_of_4": 1.5
+      },
+      {
+        "hypothesis": "H3_Pure_Asemic_Generator",
+        "exemplars": "Timm-Schinner Self-Citation, Cardan Grille, FST",
+        "d_8D_best": 7.277,
+        "C1_online_LR_circumfix_reset": "PARTIAL (Timm-Schinner fails Wrap -97.5% & circumfix)",
+        "C2_compressed_1D_slot_core": "PARTIAL (hits 1D-Slot 10.8% & Local +13.5pp; fails Top50/Zipf)",
+        "C3_folio_locked_bursty_topic": "FAIL (misses Pharma 12 bridges OR=27.7, Stars 3.93x, Zodiac r=0.80)",
+        "C4_vertical_M5_L0_and_echo": "PARTIAL (hits Echo +2.63pp; misses L0-Body -2.32pp vs -6.47pp)",
+        "components_score_of_4": 1.5
+      },
+      {
+        "hypothesis": "H4_Hybrid_4Component_Structured_Encoding",
+        "exemplars": "Exp953 Unified 4-Component Probe (Formal Class)",
+        "d_8D_best": 0.539,
+        "C1_online_LR_circumfix_reset": "PASS (Wrap -0.06%, OOS LeftPre 66.54%)",
+        "C2_compressed_1D_slot_core": "PASS (9/9 H+V targets, OOS Rare->Rare OR 1.218)",
+        "C3_folio_locked_bursty_topic": "PASS (Stars Topic 1.46x p=0.005)",
+        "C4_vertical_M5_L0_and_echo": "PASS (Echo +2.47pp, L0 -7.48pp, OOS ParaReset -17.21pp)",
+        "components_score_of_4": 4.0
+      }
+    ]
+  },
+  "self_correction_ledger": [
+    {
+      "exp": "Exp889",
+      "initial_claim": "Full 12-month circular zodiac wave",
+      "correction": "Pisces f70v2 stays at 96.0% (no winter wrap-back)"
+    },
+    {
+      "exp": "Exp897",
+      "initial_claim": "Herbal-A P0_w0 as plant-name title",
+      "correction": "Identical P0_w0 deviation occurs in plant-free Stars (+0.78b) and Balneo (+0.60b)"
+    },
+    {
+      "exp": "Exp923",
+      "initial_claim": "Bare-core line-break retention +21.6%",
+      "correction": "Within-folio de-meaning collapses retention to NULL (p=0.157); dialect-mixing confound"
+    },
+    {
+      "exp": "Exp935",
+      "initial_claim": "Atomic stems 1.98x denser Lev=1 mesh than Latin",
+      "correction": "Palaeographic 1-glyph encoding matches Latin exactly (65.7% vs 65.6%, OR=1.00)"
+    },
+    {
+      "exp": "Exp962",
+      "initial_claim": "Zodiac Early/Warm vs Late/Cool prose dissociation",
+      "correction": "Collapses to NULL under CMH VowelxEnding control (W_last p=0.436, CurA p=0.148); only Pharma @Lf->W_last survives (CMH p=0.0405, Logistic Adj OR=2.80 p=0.0115 in Exp965)"
+    },
+    {
+      "exp": "Exp968",
+      "initial_claim": "29x29 blind QAP vs Celsus global folio-perm p=0.0385",
+      "correction": "Collapses to honest NULL under Section-Stratified folio-perm control (r=0.6461 vs 0.6259, z=+1.24, p=0.1154)"
+    },
+    {
+      "exp": "Exp969",
+      "initial_claim": "Potential marginalia shortcut on f17r/f66r/f116v",
+      "correction": "Honest NULL: 0/9 @Lx exact Anchor33 hits (p=0.622), 3/27 combined (11.1% vs bg 14.2%, OR=0.75, p=1.00)"
+    }
+  ],
+  "layer4_operational_boundary": {
+    "plaintext_words_claimed": 0,
+    "integrated_anchor_network_nodes": 29,
+    "union_anchor_benchmark": 33,
+    "dual_channel_overlap_stems": [
+      "ees",
+      "eod",
+      "eol",
+      "eos",
+      "kee"
+    ],
+    "cross_channel_segregation_p": 0.2349,
+    "pharma_lf_wlast_multivariate_adj_or": 2.796,
+    "pharma_lf_wlast_multivariate_p": 0.01153,
+    "celsus_29x29_k5_power_pct": 100.0,
+    "celsus_29x29_k5_acc_lift": 7.75,
+    "celsus_29x29_k7_acc_lift": 9.17,
+    "ms408_29x29_blind_section_p": 0.1154,
+    "marginalia_combined_exact_p": 1.0
+  },
+  "roadmap_exp971_to_exp1000": [
+    "1. (Exp971-980) Direct Botanical-Morphology & Pharma-Container Visual Feature Matrix vs the 12 Pharma Bridges and 5 Dual-Channel Anchors (testing whether non-textual visual traits like root/leaf/flower/jar-tier predict anchor identity).",
+    "2. (Exp981-990) Historical 15c Northern-Italian / Alpine Medical-Botanical Lexicon & Zodiac-Melothesia Constraint Tables (testing constrained 5-to-7-crib hypotheses inside the 29x29 Seeded QAP engine with strict permutation FDR).",
+    "3. (Exp991-1000) Final 1,000-Experiment Comprehensive Release & Publication-Ready Complete Synthesis (freezing the definitive Layers 1-3 closure and the exact Layer-4 verdict with zero inflation)."
+  ],
+  "plaintext_words_claimed": 0
+}

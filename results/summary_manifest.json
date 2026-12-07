@@ -1,5 +1,5 @@
 {
-  "version": "15.188.0",
+  "version": "15.189.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1155,6 +1155,9 @@
     "exp965_pharma_adj_or": 2.796,
     "exp966_29x29_k5_lift": 7.75,
     "exp967_4comp_facing_ratio": 0.984,
+    "exp968_29x29_section_null_p": 0.1154,
+    "exp969_marginalia_comb_p": 1.0,
+    "exp970_970exp_plaintext_words": 0,
     "audit_positive_claims_surviving_bh_fdr_005": 1147
   }
 }

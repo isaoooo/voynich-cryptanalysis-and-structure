@@ -1,0 +1,465 @@
+{
+  "experiment": "Exp969_Marginalia_Folios_Lx_and_f66r_KeyColumn_Audit_vs_33_Anchors",
+  "background_label_tokens": 906,
+  "summaries": {
+    "all_lx_marginalia": {
+      "n_tokens": 9,
+      "exact_anchor33_hits": 0,
+      "exact_anchor33_pct": 0.0,
+      "bg_exact_anchor33_pct": 14.24,
+      "exact_or": 0.0,
+      "exact_p": 0.6224,
+      "exact_dual5_hits": 0,
+      "exact_dual5_pct": 0.0,
+      "bg_dual5_pct": 2.65,
+      "dual5_p": 1.0,
+      "lev_le_1_hits": 2,
+      "lev_le_1_pct": 22.22,
+      "bg_lev_le_1_pct": 55.85,
+      "lev_le_1_p": 0.0862
+    },
+    "f66r_key_column": {
+      "n_tokens": 18,
+      "exact_anchor33_hits": 3,
+      "exact_anchor33_pct": 16.67,
+      "bg_exact_anchor33_pct": 14.24,
+      "exact_or": 1.205,
+      "exact_p": 0.7332,
+      "exact_dual5_hits": 0,
+      "exact_dual5_pct": 0.0,
+      "bg_dual5_pct": 2.65,
+      "dual5_p": 1.0,
+      "lev_le_1_hits": 14,
+      "lev_le_1_pct": 77.78,
+      "bg_lev_le_1_pct": 55.85,
+      "lev_le_1_p": 0.0909
+    },
+    "combined_marginalia_24": {
+      "n_tokens": 27,
+      "exact_anchor33_hits": 3,
+      "exact_anchor33_pct": 11.11,
+      "bg_exact_anchor33_pct": 14.24,
+      "exact_or": 0.753,
+      "exact_p": 1.0,
+      "exact_dual5_hits": 0,
+      "exact_dual5_pct": 0.0,
+      "bg_dual5_pct": 2.65,
+      "dual5_p": 1.0,
+      "lev_le_1_hits": 16,
+      "lev_le_1_pct": 59.26,
+      "bg_lev_le_1_pct": 55.85,
+      "lev_le_1_p": 0.8448
+    }
+  },
+  "lx_tokens": [
+    {
+      "folio": "f17r",
+      "locus_type": "@Lx",
+      "word": "oteeeon",
+      "core_stem": "eeeo",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [],
+      "has_lev_le_1": false,
+      "prose_word_freq": 0,
+      "prose_stem_freq": 5
+    },
+    {
+      "folio": "f17r",
+      "locus_type": "@Lx",
+      "word": "oiil",
+      "core_stem": "ii",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [],
+      "has_lev_le_1": false,
+      "prose_word_freq": 0,
+      "prose_stem_freq": 62
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "@Lx",
+      "word": "otcheo",
+      "core_stem": "cheo",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [],
+      "has_lev_le_1": false,
+      "prose_word_freq": 0,
+      "prose_stem_freq": 36
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "@Lx",
+      "word": "daiin",
+      "core_stem": "i",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [],
+      "has_lev_le_1": false,
+      "prose_word_freq": 816,
+      "prose_stem_freq": 1909
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "@Lx",
+      "word": "chty",
+      "core_stem": "t",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [],
+      "has_lev_le_1": false,
+      "prose_word_freq": 12,
+      "prose_stem_freq": 1245
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "@Lx",
+      "word": "ykees",
+      "core_stem": "kees",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ees",
+        "kee"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 2,
+      "prose_stem_freq": 6
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "@Lx",
+      "word": "cheg",
+      "core_stem": "g",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [],
+      "has_lev_le_1": false,
+      "prose_word_freq": 2,
+      "prose_stem_freq": 26
+    },
+    {
+      "folio": "f116v",
+      "locus_type": "@Lx",
+      "word": "oror",
+      "core_stem": "r",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ar",
+        "or"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 5,
+      "prose_stem_freq": 1646
+    },
+    {
+      "folio": "f116v",
+      "locus_type": "@Lx",
+      "word": "sheey",
+      "core_stem": "e",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [],
+      "has_lev_le_1": false,
+      "prose_word_freq": 144,
+      "prose_stem_freq": 2772
+    }
+  ],
+  "f66r_key_column_tokens": [
+    {
+      "folio": "f66r",
+      "locus_type": "@L0",
+      "word": "rary",
+      "core_stem": "rar",
+      "exact_anchor33": true,
+      "anchor_channel": "Zodiac_26",
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ar",
+        "ral"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 2,
+      "prose_stem_freq": 5
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "rals",
+      "core_stem": "rals",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "als",
+        "lals",
+        "ral"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 0,
+      "prose_stem_freq": 0
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "qor",
+      "core_stem": "r",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ar",
+        "or"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 20,
+      "prose_stem_freq": 1646
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "dary",
+      "core_stem": "r",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ar",
+        "or"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 17,
+      "prose_stem_freq": 1646
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "ykeol",
+      "core_stem": "ke",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "kee"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 14,
+      "prose_stem_freq": 176
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "saly",
+      "core_stem": "al",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ala",
+        "ald",
+        "als",
+        "ar",
+        "eal"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 2,
+      "prose_stem_freq": 112
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "salf",
+      "core_stem": "alf",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ala",
+        "ald",
+        "als"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 0,
+      "prose_stem_freq": 0
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "fary",
+      "core_stem": "far",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ar",
+        "rar"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 0,
+      "prose_stem_freq": 1
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "qotesy",
+      "core_stem": "tes",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ees"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 0,
+      "prose_stem_freq": 3
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "ykaly",
+      "core_stem": "kal",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "eal",
+        "kam",
+        "lal",
+        "pal",
+        "ral"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 4,
+      "prose_stem_freq": 16
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "doly",
+      "core_stem": "ol",
+      "exact_anchor33": true,
+      "anchor_channel": "Zodiac_26",
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "eol",
+        "ols",
+        "or"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 3,
+      "prose_stem_freq": 72
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "saiin",
+      "core_stem": "a",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ar",
+        "pa"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 122,
+      "prose_stem_freq": 2853
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "qokal",
+      "core_stem": "a",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ar",
+        "pa"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 191,
+      "prose_stem_freq": 2853
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "qolsa",
+      "core_stem": "lsa",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [],
+      "has_lev_le_1": false,
+      "prose_word_freq": 0,
+      "prose_stem_freq": 2
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "raral",
+      "core_stem": "rar",
+      "exact_anchor33": true,
+      "anchor_channel": "Zodiac_26",
+      "exact_dual5": false,
+      "lev1_anchor33": [
+        "ar",
+        "ral"
+      ],
+      "has_lev_le_1": true,
+      "prose_word_freq": 0,
+      "prose_stem_freq": 5
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "sh",
+      "core_stem": "h",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [],
+      "has_lev_le_1": false,
+      "prose_word_freq": 18,
+      "prose_stem_freq": 29
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "air",
+      "core_stem": "i",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [],
+      "has_lev_le_1": false,
+      "prose_word_freq": 64,
+      "prose_stem_freq": 1909
+    },
+    {
+      "folio": "f66r",
+      "locus_type": "+L0",
+      "word": "sh",
+      "core_stem": "h",
+      "exact_anchor33": false,
+      "anchor_channel": null,
+      "exact_dual5": false,
+      "lev1_anchor33": [],
+      "has_lev_le_1": false,
+      "prose_word_freq": 18,
+      "prose_stem_freq": 29
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

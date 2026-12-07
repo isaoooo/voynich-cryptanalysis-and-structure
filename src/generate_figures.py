@@ -27150,6 +27150,83 @@ def build_fig308_exp965_967(r965: dict, r966: dict, r967: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig309_exp968_970(r968: dict, r969: dict, r970: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 309 (970-Experiment Milestone): Real MS 408 29x29 Blind QAP Null, Marginalia Audit & 90-Exp Post-Reset Synthesis (Exp968-970)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.6px">Fig. 309 (970-Exp Milestone) — Real 29x29 Blind QAP Null, Marginalia Audit &amp; 90-Exp Synthesis</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp968: Section-controlled 29x29 blind QAP NULL (p=0.115) | Exp969: Marginalia @Lx/f66r NULL (p=1.00) | Exp970: 3-axis closure &amp; Road to 1000.</text>')
+
+    # Panel A (Left Top): Exp968 Real MS 408 29x29 Blind & Random-Seeded QAP vs Celsus
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp968: Real MS 408 29x29 QAP vs Celsus (Section Control)</text>')
+    bq = r968["blind_k0_qap"]
+    rk5 = r968["random_k5_seeds_ms408_vs_celsus"]
+    rows_a = [
+        ("MS408<->Celsus k=0", bq["r_obs"], "#2563eb", f"r={bq['r_obs']:.4f} (n_rest=8)"),
+        ("Global Perm Null", bq["global_folio_perm_null_mean"], "#94a3b8", f"r={bq['global_folio_perm_null_mean']:.4f} (z={bq['z_vs_global_null']:+.2f}, p={bq['p_vs_global_null']:.3f} confound)"),
+        ("Section-Strat Null", bq["section_stratified_null_mean"], "#d97706", f"r={bq['section_stratified_null_mean']:.4f} (z={bq['z_vs_section_null']:+.2f}, p={bq['p_vs_section_null']:.3f} NULL)"),
+        ("MS408 Rand k=5", rk5["mean_r"], "#dc2626", f"r={rk5['mean_r']:.4f} (vs PosCtrl k=5 {rk5['celsus_posctrl_k5_r']:.4f})"),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(rows_a):
+        yb = 112 + idx * 32
+        bw = max(8, min(145, int(val / 0.75 * 145)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.4px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="132" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138+bw}" y="{yb+10}" class="val" style="font-size:6.1px;fill:#0f172a">{escape(txt)}</text>')
+    lines.append('  <text x="38" y="254" class="note" style="font-size:6.3px">Honest catch: global p=0.039 vanishes under section control (p=0.115 NULL).</text>')
+
+    # Panel B (Left Bottom): Exp969 Marginalia (@Lx + f66r Key-Column) vs 33 Anchors
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp969: Marginalia (@Lx + f66r Col) vs 33 Anchors</text>')
+    sm = r969["summaries"]
+    rows_b = [
+        ("All @Lx (f17r/66r/116v)", sm["all_lx_marginalia"]["exact_anchor33_pct"], "#dc2626", f"0/9 (0.0%, p={sm['all_lx_marginalia']['exact_p']:.3f} NULL)"),
+        ("f66r Key-Col (@L0)", sm["f66r_key_column"]["exact_anchor33_pct"], "#2563eb", f"3/18 (16.7%, OR={sm['f66r_key_column']['exact_or']:.2f}, p={sm['f66r_key_column']['exact_p']:.3f})"),
+        ("Combined Marg (n=27)", sm["combined_marginalia_24"]["exact_anchor33_pct"], "#d97706", f"3/27 (11.1%, OR={sm['combined_marginalia_24']['exact_or']:.2f}, p={sm['combined_marginalia_24']['exact_p']:.3f})"),
+        ("Codex Labels Baseline", sm["combined_marginalia_24"]["bg_exact_anchor33_pct"], "#64748b", f"{sm['combined_marginalia_24']['bg_exact_anchor33_pct']:.1f}% (n={r969['background_label_tokens']} labels)"),
+    ]
+    for idx, (lbl, pct, col, txt) in enumerate(rows_b):
+        yb = 320 + idx * 32
+        bw = max(6, min(145, int(pct / 25.0 * 145)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.4px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+10}" class="val" style="font-size:6.2px;fill:#0f172a">{escape(txt)}</text>')
+    lines.append('  <text x="38" y="458" class="note" style="font-size:6.3px">0/27 Dual5 hits (p=1.00); only 3 Zodiac_26 hits in f66r col (rary, doly, raral).</text>')
+    lines.append('  <text x="38" y="474" class="note" style="font-size:6.3px">Verdict: Famous marginalia folios do NOT give a free Anchor33 shortcut.</text>')
+
+    # Panel C (Right): Exp970 90-Exp Post-Reset Synthesis & Roadmap to Exp1000
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp970 (970-Exp Milestone): 90-Exp Synthesis &amp; Road to 1000</text>')
+    cl = r970["three_axis_closure"]
+    l4 = r970["layer4_operational_boundary"]
+    lines.append('  <text x="482" y="118" class="val" style="font-size:7.2px;fill:#16a34a">1. Layers 1-3 Complete 3-Axis Closure (Exp881-Exp970):</text>')
+    lines.append(f'  <text x="488" y="136" class="axis" style="font-size:6.5px;fill:#0f172a">• Horizontal + Vertical: {cl["horizontal_vertical_9of9_exp953"]["passed"]}/9 targets + 3 untuned OOS stress tests.</text>')
+    lines.append(f'  <text x="488" y="152" class="axis" style="font-size:6.5px;fill:#0f172a">• External 8D Showdown: {cl["external_8d_showdown_exp954"]["margin_ratio"]}x closer than all 7 corpora/ciphers.</text>')
+    lines.append(f'  <text x="488" y="168" class="axis" style="font-size:6.5px;fill:#0f172a">• Spatial Leaf-Cliff: {cl["spatial_leaf_cliff_4zones_exp967"]["zones_passed"]}/4 Stars zones (R/V {cl["spatial_leaf_cliff_4zones_exp967"]["same_leaf_rv_probe"]:.2f}x, Cliff {cl["spatial_leaf_cliff_4zones_exp967"]["facing_spread_probe"]:.2f}x).</text>')
+
+    lines.append('  <line x1="482" y1="184" x2="882" y2="184" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="204" class="val" style="font-size:7.2px;fill:#d97706">2. 7 Honest Self-Corrections Logged (Zero-Inflation Rigor):</text>')
+    lines.append('  <text x="488" y="222" class="axis" style="font-size:6.4px;fill:#0f172a">• Exp889 Pisces non-wrap | Exp897 P0_w0 non-plant | Exp923 dialect wrap</text>')
+    lines.append('  <text x="488" y="238" class="axis" style="font-size:6.4px;fill:#0f172a">• Exp935 1-glyph OR=1.00 | Exp962 Zodiac CMH NULL (p=0.436)</text>')
+    lines.append('  <text x="488" y="254" class="axis" style="font-size:6.4px;fill:#0f172a">• Exp968 29x29 Section-Strat NULL (p=0.115) | Exp969 Marginalia NULL</text>')
+
+    lines.append('  <line x1="482" y1="270" x2="882" y2="270" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="290" class="val" style="font-size:7.2px;fill:#2563eb">3. Layer-4 Operational Boundary (0 Plaintext Words Claimed):</text>')
+    lines.append(f'  <text x="488" y="308" class="axis" style="font-size:6.5px;fill:#0f172a">• {l4["integrated_anchor_network_nodes"]}x{l4["integrated_anchor_network_nodes"]} integrated Pharma+Zodiac graph (p_seg={l4["cross_channel_segregation_p"]:.3f}; 5 dual stems).</text>')
+    lines.append(f'  <text x="488" y="324" class="axis" style="font-size:6.5px;fill:#0f172a">• Pharma @Lf-&gt;W_last survives multivariate control (OR={l4["pharma_lf_wlast_multivariate_adj_or"]:.2f}, p={l4["pharma_lf_wlast_multivariate_p"]:.3f}).</text>')
+    lines.append(f'  <text x="488" y="340" class="axis" style="font-size:6.5px;fill:#0f172a">• Minimum breakthrough threshold: k&gt;=5 verified external cribs ({l4["celsus_29x29_k5_power_pct"]:.0f}% power).</text>')
+
+    lines.append('  <line x1="482" y1="356" x2="882" y2="356" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="376" class="val" style="font-size:7.2px;fill:#7c3aed">4. Final 30-Experiment Roadmap (Exp971-Exp1000):</text>')
+    lines.append('  <text x="488" y="396" class="axis" style="font-size:6.4px;fill:#0f172a">• Exp971-980: Botanical/Pharma visual traits vs 12 Bridges &amp; 5 Dual stems.</text>')
+    lines.append('  <text x="488" y="414" class="axis" style="font-size:6.4px;fill:#0f172a">• Exp981-990: 15c Alpine/Italian medical-botanical 5-7 crib QAP tests.</text>')
+    lines.append('  <text x="488" y="432" class="axis" style="font-size:6.4px;fill:#0f172a">• Exp991-1000: 1,000-Experiment definitive closure &amp; publication freeze.</text>')
+    lines.append('  <text x="488" y="460" class="val" style="font-size:6.8px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 970 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.189.0 (970-Exp Milestone · Exp968-970, Fig. 309): Real 29x29 QAP Control, Marginalia Audit &amp; 90-Exp Post-Reset Synthesis.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28106,6 +28183,9 @@ def generate_figures() -> list[Path]:
     r965 = json.loads((RESULTS_DIR / "exp965_pharma_lf_wlast_joint_multivariate_and_stemlevel_confound_check.json").read_text(encoding="utf-8"))
     r966 = json.loads((RESULTS_DIR / "exp966_29x29_seeded_qap_scaling_test_celsus_posctrl.json").read_text(encoding="utf-8"))
     r967 = json.loads((RESULTS_DIR / "exp967_physical_leaf_cliff_spatial_closure_of_unified_4comp_model.json").read_text(encoding="utf-8"))
+    r968 = json.loads((RESULTS_DIR / "exp968_real_ms408_29x29_blind_qap_vs_celsus_29_stems.json").read_text(encoding="utf-8"))
+    r969 = json.loads((RESULTS_DIR / "exp969_marginalia_folios_lx_and_f66r_keycolumn_audit_vs_33_anchors.json").read_text(encoding="utf-8"))
+    r970 = json.loads((RESULTS_DIR / "exp970_970exp_milestone_90exp_post_reset_synthesis_and_road_to_1000.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28416,6 +28496,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig306_exp959_961_960exp_milestone_pharma_zodiac_dissociation_and_33anchors.svg", build_fig306_exp959_961(r959, r960, r961)),
         (FIGURES_DIR / "fig307_exp962_964_cmh_confound_audit_dual5_dossiers_and_crosschannel_integration.svg", build_fig307_exp962_964(r962, r963, r964)),
         (FIGURES_DIR / "fig308_exp965_967_pharma_logistic_29x29_qap_scaling_and_leaf_cliff_closure.svg", build_fig308_exp965_967(r965, r966, r967)),
+        (FIGURES_DIR / "fig309_exp968_970_29x29_blind_qap_marginalia_audit_and_970exp_milestone.svg", build_fig309_exp968_970(r968, r969, r970)),
     ]
     written = []
     for path, content in outputs:
