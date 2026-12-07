@@ -27805,6 +27805,88 @@ def build_fig317_exp992_994(r992: dict, r993: dict, r994: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig318_exp995_997(r995: dict, r996: dict, r997: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 318: Herbal-A Mode 2 CurB/Pharma-12 Bridge, Codex-Wide 88.3% Bifolium Lock (p=1.9e-13) & Para-Dedup RareSide Ablation (Exp995-997)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.0px">Fig. 318 — Herbal-A Mode 2 Bridge, Codex 88.3% Bifolium Law (p=1.9e-13) &amp; Para-Dedup Ablation</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp995: HA Mode 2 closer to CurB (p=1.4e-4) + 2.8x Pharma-12 | Exp996: Bifolium 88.3% == R/V 88.5% vs Facing NULL! | Exp997: ParaDedup -&gt; 0.000b!</text>')
+
+    # Panel A (Left Top): Exp995 Herbal-A Mode 1 vs Mode 2 CurB Proximity & Physical Anchors
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp995: Herbal-A Mode 2 = CurB-Leaning &amp; Pharma-12 Hub</text>')
+    at = r995["anchor_tests"]
+    cp = r995["currierB_proximity"]
+    rows_a = [
+        ("CurB Cos", cp["mode1_mean_cos"] * 100.0, cp["mode2_mean_cos"] * 100.0, cp["mw_p"], 80.0, "%"),
+        ("All-33 Anc", at["All_33_Anchors"]["m1_rate_pct"], at["All_33_Anchors"]["m2_rate_pct"], at["All_33_Anchors"]["fisher_p"], 2.5, "%"),
+        ("Pharma-12", at["Pharma_12"]["m1_rate_pct"], at["Pharma_12"]["m2_rate_pct"], at["Pharma_12"]["fisher_p"], 2.5, "%"),
+        ("Dual-5 Anc", at["Dual_5"]["m1_rate_pct"], at["Dual_5"]["m2_rate_pct"], at["Dual_5"]["fisher_p"], 1.2, "%"),
+    ]
+    for idx, (lbl, m1, m2, pv, mx, unit) in enumerate(rows_a):
+        yb = 108 + idx * 32
+        b1 = max(6, min(115, int(m1 / mx * 115)))
+        b2 = max(6, min(115, int(m2 / mx * 115)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.1px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="114" y="{yb}" width="{b1}" height="8" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{120+b1}" y="{yb+7}" class="val" style="font-size:5.7px;fill:#2563eb">M1={m1:.2f}{unit}</text>')
+        lines.append(f'  <rect x="114" y="{yb+10}" width="{b2}" height="8" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{120+b2}" y="{yb+17}" class="val" style="font-size:5.7px;fill:#dc2626">M2={m2:.2f}{unit} (p={pv:.4g})</text>')
+    lines.append('  <text x="38" y="254" class="note" style="font-size:6.1px">Scribe 1 Mode 2 (23 fols) tilts toward CurB (+0.071) &amp; carries 2.8x Pharma-12 / 3.8x Dual-5!</text>')
+
+    # Panel B (Left Bottom): Exp997 Within-Paragraph Deduplication Ablation
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp997: Within-Leaf RareSide MI — Raw vs Para-Dedup</text>')
+    for idx, row in enumerate(r997["results"]):
+        yb = 316 + idx * 29
+        b_raw = max(4, min(135, int(row["raw_rare_side_bits"] / 0.06 * 135)))
+        b_ded = max(2, min(135, int(row["para_dedup_rare_side_bits"] / 0.06 * 135)))
+        short = row["name"].replace("MS408_", "").replace("Ctrl_", "Ctrl ")
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.1px">{escape(short[:15])}</text>')
+        lines.append(f'  <rect x="122" y="{yb}" width="{b_raw}" height="8" rx="2" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{128+b_raw}" y="{yb+7}" class="axis" style="font-size:5.6px">Raw={row["raw_rare_side_bits"]:.4f}b (z={row["raw_z"]:+.1f})</text>')
+        col_d = "#16a34a" if row["para_dedup_z"] >= 2.0 else "#dc2626"
+        lines.append(f'  <rect x="122" y="{yb+10}" width="{b_ded}" height="8" rx="2" fill="{col_d}"/>')
+        lines.append(f'  <text x="{128+b_ded}" y="{yb+17}" class="val" style="font-size:5.6px;fill:{col_d}">Dedup={row["para_dedup_rare_side_bits"]:.4f}b (z={row["para_dedup_z"]:+.1f}, {row["retention_pct"]:.0f}%)</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:6.0px">All 3 MS 408 sections collapse to NULL after Para-Dedup (Celsus survives z=+3.9; Macer also NULL).</text>')
+
+    # Panel C (Right): Exp996 Codex-Wide 3-Tier Physical Unit Mode Lock Hierarchy
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp996: Codex-Wide 3-Tier Physical Unit Mode Lock</text>')
+    lines.append('  <text x="482" y="114" class="val" style="font-size:7.0px;fill:#16a34a">Pooled Across Stars + Herbal-A + Herbal-B + Balneo:</text>')
+    ph = r996["pooled_codex_hierarchy"]
+    tiers = [
+        ("Same-Leaf (R/V)", ph["same_leaf_rv"], "#16a34a"),
+        ("Conjoint Bifolium", ph["conjoint_bif"], "#16a34a"),
+        ("Facing Spread", ph["facing_spread"], "#d97706"),
+        ("Baseline Diff-Leaf", ph["baseline_diff"], "#94a3b8"),
+    ]
+    for idx, (lbl, row, col) in enumerate(tiers):
+        yb = 128 + idx * 34
+        bw = max(8, int(row["pct"] / 100.0 * 155))
+        lines.append(f'  <text x="484" y="{yb+11}" class="axis" style="font-size:6.2px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="598" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        ptxt = f'p={row["fisher_p_vs_baseline"]:.3g}' if lbl != "Baseline Diff-Leaf" else "ref"
+        lines.append(f'  <text x="{604+bw}" y="{yb+10}" class="val" style="font-size:6.0px;fill:#0f172a">{row["pct"]:.1f}% ({row["match"]}/{row["total"]}, {ptxt})</text>')
+
+    lines.append('  <line x1="482" y1="274" x2="882" y2="274" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="296" class="val" style="font-size:7.0px;fill:#0f172a">Section-by-Section Conjoint Bifolium Concordance:</text>')
+    for idx, row in enumerate(r996["by_section"]):
+        yb = 314 + idx * 20
+        sn = row["section"].replace("MS408_", "")
+        lines.append(
+            f'  <text x="488" y="{yb}" class="axis" style="font-size:6.3px;fill:#0f172a">• {sn:9s}: R/V {row["same_leaf_rv"]["pct"]:5.1f}% | Bifolium {row["conjoint_bif"]["pct"]:5.1f}% ({row["conjoint_bif"]["match"]}/{row["conjoint_bif"]["total"]}) | Facing {row["facing_spread"]["pct"]:4.1f}%</text>'
+        )
+
+    lines.append('  <line x1="482" y1="398" x2="882" y2="398" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="418" class="val" style="font-size:7.0px;fill:#16a34a">Definitive Codicological Finding (Exp996):</text>')
+    lines.append('  <text x="488" y="436" class="axis" style="font-size:6.3px;fill:#0f172a">• Conjoint Bifolium (88.3%, p=1.9e-13) == Same-Leaf R/V (88.5%, p=7.1e-9)!</text>')
+    lines.append('  <text x="488" y="452" class="axis" style="font-size:6.3px;fill:#0f172a">• Facing Spreads (65.1%, p=0.23) are NULL -&gt; 4-page parchment sheet is the unit!</text>')
+    lines.append('  <text x="488" y="472" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 997 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.198.0 (Exp995-997, Fig. 318): Herbal-A Mode 2 Bridge, Codex 88.3% Bifolium Lock &amp; Para-Dedup RareSide Ablation.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28788,6 +28870,9 @@ def generate_figures() -> list[Path]:
     r992 = json.loads((RESULTS_DIR / "exp992_herbalA_95pct_rv_mode_anatomy_quire_bifolio_scribe_and_visual16d.json").read_text(encoding="utf-8"))
     r993 = json.loads((RESULTS_DIR / "exp993_within_leaf_r_vs_v_residual_page_specific_topic_mi_vs_latin.json").read_text(encoding="utf-8"))
     r994 = json.loads((RESULTS_DIR / "exp994_stars_mode1_vs_mode2_33_physical_anchors_distribution_audit.json").read_text(encoding="utf-8"))
+    r995 = json.loads((RESULTS_DIR / "exp995_herbalA_mode1_vs_mode2_currierB_proximity_and_33_anchors.json").read_text(encoding="utf-8"))
+    r996 = json.loads((RESULTS_DIR / "exp996_codex_wide_3tier_physical_unit_mode_lock_leaf_bifolio_facing.json").read_text(encoding="utf-8"))
+    r997 = json.loads((RESULTS_DIR / "exp997_herbalA_residual_within_leaf_rare_mi_paragraph_echo_ablation.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29107,6 +29192,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig315_exp986_988_curB_pc123_3d_parametric_showdown_and_stars_100pct_rv_bimodality.svg", build_fig315_exp986_988(r986, r987, r988)),
         (FIGURES_DIR / "fig316_exp989_991_990exp_milestone_mode_anatomy_rv_census_and_11d_closure.svg", build_fig316_exp989_991(r989, r990, r991)),
         (FIGURES_DIR / "fig317_exp992_994_herbalA_bifolium_lock_within_leaf_mi_and_stars_anchors.svg", build_fig317_exp992_994(r992, r993, r994)),
+        (FIGURES_DIR / "fig318_exp995_997_herbalA_mode2_bridge_codex_bifolium_lock_and_paradedup.svg", build_fig318_exp995_997(r995, r996, r997)),
     ]
     written = []
     for path, content in outputs:

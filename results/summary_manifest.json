@@ -1,5 +1,5 @@
 {
-  "version": "15.197.0",
+  "version": "15.198.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1182,6 +1182,9 @@
     "exp992_herbalA_bif_pct": 100.0,
     "exp993_herbalB_rareside_b": 0.0,
     "exp994_stars_all33_mode_or": 0.59,
-    "audit_positive_claims_surviving_bh_fdr_005": 1162
+    "exp995_herbalA_m2_pharma_p": 3.925e-05,
+    "exp996_codex_bif_lock_pct": 88.3,
+    "exp997_herbalA_dedup_bits": 0.0,
+    "audit_positive_claims_surviving_bh_fdr_005": 1167
   }
 }

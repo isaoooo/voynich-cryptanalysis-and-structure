@@ -876,6 +876,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r990 = load("exp990_990exp_milestone_all_sections_discrete_sheet_modes_and_rv_lock_census.json")
     r992 = load("exp992_herbalA_95pct_rv_mode_anatomy_quire_bifolio_scribe_and_visual16d.json")
     r994 = load("exp994_stars_mode1_vs_mode2_33_physical_anchors_distribution_audit.json")
+    r995 = load("exp995_herbalA_mode1_vs_mode2_currierB_proximity_and_33_anchors.json")
+    r996 = load("exp996_codex_wide_3tier_physical_unit_mode_lock_leaf_bifolio_facing.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2538,6 +2540,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp994_stars_all33_anchors_mode2_fisher", "positive_claim", float(r994["group_tests"]["All_33_Anchors"]["fisher_p"])),
         ("exp994_stars_zodiac26_anchors_mode2_fisher", "positive_claim", float(r994["group_tests"]["Zodiac_26"]["fisher_p"])),
         ("exp994_stars_pharma12_anchors_mode2_fisher", "positive_claim", float(r994["group_tests"]["Pharma_12"]["fisher_p"])),
+        ("exp995_herbalA_mode2_curB_cosine_mw", "positive_claim", float(r995["currierB_proximity"]["mw_p"])),
+        ("exp995_herbalA_mode2_pharma12_anchors_fisher", "positive_claim", float(r995["anchor_tests"]["Pharma_12"]["fisher_p"])),
+        ("exp995_herbalA_mode2_dual5_anchors_fisher", "positive_claim", float(r995["anchor_tests"]["Dual_5"]["fisher_p"])),
+        ("exp996_codex_same_leaf_rv_mode_lock_fisher", "positive_claim", float(r996["pooled_codex_hierarchy"]["same_leaf_rv"]["fisher_p_vs_baseline"])),
+        ("exp996_codex_conjoint_bifolium_mode_lock_fisher", "positive_claim", float(r996["pooled_codex_hierarchy"]["conjoint_bif"]["fisher_p_vs_baseline"])),
+        ("exp996_codex_facing_spread_mode_lock_null", "null_control", float(r996["pooled_codex_hierarchy"]["facing_spread"]["fisher_p_vs_baseline"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

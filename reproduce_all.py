@@ -1010,6 +1010,9 @@ from exp991_leaf_mode_coupled_4comp_model_joint_8d_and_3d_parametric_closure imp
 from exp992_herbalA_95pct_rv_mode_anatomy_quire_bifolio_scribe_and_visual16d import run_exp992
 from exp993_within_leaf_r_vs_v_residual_page_specific_topic_mi_vs_latin import run_exp993
 from exp994_stars_mode1_vs_mode2_33_physical_anchors_distribution_audit import run_exp994
+from exp995_herbalA_mode1_vs_mode2_currierB_proximity_and_33_anchors import run_exp995
+from exp996_codex_wide_3tier_physical_unit_mode_lock_leaf_bifolio_facing import run_exp996
+from exp997_herbalA_residual_within_leaf_rare_mi_paragraph_echo_ablation import run_exp997
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2031,6 +2034,9 @@ def main():
     r992 = run_exp992()
     r993 = run_exp993()
     r994 = run_exp994()
+    r995 = run_exp995()
+    r996 = run_exp996()
+    r997 = run_exp997()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3235,6 +3241,9 @@ def main():
             "exp992_herbalA_bif_pct": r992["conjoint_bifolium_test"]["bif_pct"],
             "exp993_herbalB_rareside_b": r993["results"][2]["rare_mi_side_given_leaf_bits"],
             "exp994_stars_all33_mode_or": r994["group_tests"]["All_33_Anchors"]["or_m1_vs_m2"],
+            "exp995_herbalA_m2_pharma_p": r995["anchor_tests"]["Pharma_12"]["fisher_p"],
+            "exp996_codex_bif_lock_pct": r996["pooled_codex_hierarchy"]["conjoint_bif"]["pct"],
+            "exp997_herbalA_dedup_bits": r997["results"][0]["para_dedup_rare_side_bits"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

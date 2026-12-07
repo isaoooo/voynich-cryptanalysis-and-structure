@@ -1,0 +1,53 @@
+{
+  "experiment": "Exp995_HerbalA_Mode1_vs_Mode2_CurrierB_Proximity_and_33_Anchors",
+  "mode1_n_folios": 67,
+  "mode2_n_folios": 23,
+  "currierB_proximity": {
+    "mode1_mean_cos": 0.584,
+    "mode2_mean_cos": 0.6549,
+    "mw_p": 0.0001383
+  },
+  "polarity_check": {
+    "va_m1_mean": 78.64,
+    "va_m2_mean": 74.42,
+    "va_mw_p": 0.192,
+    "edy_m1_mean": 0.06,
+    "edy_m2_mean": 0.09,
+    "edy_mw_p": 0.4845
+  },
+  "anchor_tests": {
+    "All_33_Anchors": {
+      "m1_count": 67,
+      "m1_rate_pct": 1.196,
+      "m2_count": 41,
+      "m2_rate_pct": 1.926,
+      "or_m1_vs_m2": 0.616,
+      "fisher_p": 0.01694
+    },
+    "Pharma_12": {
+      "m1_count": 32,
+      "m1_rate_pct": 0.571,
+      "m2_count": 34,
+      "m2_rate_pct": 1.597,
+      "or_m1_vs_m2": 0.354,
+      "fisher_p": 3.925e-05
+    },
+    "Zodiac_26": {
+      "m1_count": 46,
+      "m1_rate_pct": 0.821,
+      "m2_count": 23,
+      "m2_rate_pct": 1.08,
+      "or_m1_vs_m2": 0.758,
+      "fisher_p": 0.2804
+    },
+    "Dual_5": {
+      "m1_count": 11,
+      "m1_rate_pct": 0.196,
+      "m2_count": 16,
+      "m2_rate_pct": 0.752,
+      "or_m1_vs_m2": 0.26,
+      "fisher_p": 0.0006908
+    }
+  },
+  "plaintext_words_claimed": 0
+}

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 994,
+  "n_experiments_indexed": 997,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27605,6 +27605,93 @@
           "survives_fdr_005": true
         }
       ]
+    },
+    {
+      "exp_num": 995,
+      "exp_id": "Exp995",
+      "script": "src/exp995_herbalA_mode1_vs_mode2_currierB_proximity_and_33_anchors.py",
+      "result_json": "results/exp995_herbalA_mode1_vs_mode2_currierB_proximity_and_33_anchors.json",
+      "figure": "Fig. 318",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp995_HerbalA_Mode1_vs_Mode2_CurrierB_Proximity_and_33_Anchors",
+      "headline": "Exp995 ([Hole L4-1 / L4-2]): Herbal-A Mode 1 (67) vs Mode 2 (23) — Currier-B Proximity, V:a/V:e Polarity & 33 Physical Anchors Segregation Test",
+      "fdr_tests": [
+        {
+          "test_id": "exp995_herbalA_mode2_curB_cosine_mw",
+          "role": "positive_claim",
+          "raw_p": 0.0001383,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp995_herbalA_mode2_pharma12_anchors_fisher",
+          "role": "positive_claim",
+          "raw_p": 3.925e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp995_herbalA_mode2_dual5_anchors_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0006908,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 996,
+      "exp_id": "Exp996",
+      "script": "src/exp996_codex_wide_3tier_physical_unit_mode_lock_leaf_bifolio_facing.py",
+      "result_json": "results/exp996_codex_wide_3tier_physical_unit_mode_lock_leaf_bifolio_facing.json",
+      "figure": "Fig. 318",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp996_Codex_Wide_3Tier_Physical_Unit_Mode_Lock_Leaf_Bifolium_Facing",
+      "headline": "Exp996 ([Hole L4-1 / L3-2]): Codex-Wide 3-Tier Physical Unit Hierarchy of Discrete K=2 Mode Locking — Same-Leaf (R/V) vs Conjoint Bifolium vs Facing Spread",
+      "fdr_tests": [
+        {
+          "test_id": "exp996_codex_same_leaf_rv_mode_lock_fisher",
+          "role": "positive_claim",
+          "raw_p": 7.07e-09,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp996_codex_conjoint_bifolium_mode_lock_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.928e-13,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp996_codex_facing_spread_mode_lock_null",
+          "role": "null_control",
+          "raw_p": 0.2275,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 997,
+      "exp_id": "Exp997",
+      "script": "src/exp997_herbalA_residual_within_leaf_rare_mi_paragraph_echo_ablation.py",
+      "result_json": "results/exp997_herbalA_residual_within_leaf_rare_mi_paragraph_echo_ablation.json",
+      "figure": "Fig. 318",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp997_HerbalA_Residual_Within_Leaf_Rare_MI_Paragraph_Echo_Ablation",
+      "headline": "Exp997 ([Hole L4-1 Decisive Ablation]): Does Herbal-A's Residual Within-Leaf RareSide MI (0.0111b) Survive Within-Paragraph Deduplication?",
+      "fdr_tests": []
     }
   ]
 }

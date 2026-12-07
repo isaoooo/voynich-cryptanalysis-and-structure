@@ -1,0 +1,128 @@
+{
+  "experiment": "Exp996_Codex_Wide_3Tier_Physical_Unit_Mode_Lock_Leaf_Bifolium_Facing",
+  "by_section": [
+    {
+      "section": "MS408_Stars",
+      "same_leaf_rv": {
+        "match": 12,
+        "total": 12,
+        "pct": 100.0
+      },
+      "conjoint_bif": {
+        "match": 18,
+        "total": 22,
+        "pct": 81.8
+      },
+      "facing_spread": {
+        "match": 6,
+        "total": 10,
+        "pct": 60.0
+      },
+      "baseline_diff": {
+        "match": 120,
+        "total": 256,
+        "pct": 46.9
+      }
+    },
+    {
+      "section": "MS408_Herbal_A",
+      "same_leaf_rv": {
+        "match": 40,
+        "total": 42,
+        "pct": 95.2
+      },
+      "conjoint_bif": {
+        "match": 60,
+        "total": 64,
+        "pct": 93.8
+      },
+      "facing_spread": {
+        "match": 16,
+        "total": 23,
+        "pct": 69.6
+      },
+      "baseline_diff": {
+        "match": 2348,
+        "total": 3876,
+        "pct": 60.6
+      }
+    },
+    {
+      "section": "MS408_Herbal_B",
+      "same_leaf_rv": {
+        "match": 12,
+        "total": 15,
+        "pct": 80.0
+      },
+      "conjoint_bif": {
+        "match": 22,
+        "total": 24,
+        "pct": 91.7
+      },
+      "facing_spread": {
+        "match": 2,
+        "total": 3,
+        "pct": 66.7
+      },
+      "baseline_diff": {
+        "match": 205,
+        "total": 454,
+        "pct": 45.2
+      }
+    },
+    {
+      "section": "MS408_Balneo",
+      "same_leaf_rv": {
+        "match": 5,
+        "total": 9,
+        "pct": 55.6
+      },
+      "conjoint_bif": {
+        "match": 13,
+        "total": 18,
+        "pct": 72.2
+      },
+      "facing_spread": {
+        "match": 4,
+        "total": 7,
+        "pct": 57.1
+      },
+      "baseline_diff": {
+        "match": 79,
+        "total": 137,
+        "pct": 57.7
+      }
+    }
+  ],
+  "pooled_codex_hierarchy": {
+    "same_leaf_rv": {
+      "match": 69,
+      "total": 78,
+      "pct": 88.5,
+      "or_vs_baseline": 5.49,
+      "fisher_p_vs_baseline": 7.07e-09
+    },
+    "conjoint_bif": {
+      "match": 113,
+      "total": 128,
+      "pct": 88.3,
+      "or_vs_baseline": 5.4,
+      "fisher_p_vs_baseline": 1.928e-13
+    },
+    "facing_spread": {
+      "match": 28,
+      "total": 43,
+      "pct": 65.1,
+      "or_vs_baseline": 1.34,
+      "fisher_p_vs_baseline": 0.2275
+    },
+    "baseline_diff": {
+      "match": 2752,
+      "total": 4723,
+      "pct": 58.3,
+      "or_vs_baseline": 1.0,
+      "fisher_p_vs_baseline": 1.0
+    }
+  },
+  "plaintext_words_claimed": 0
+}

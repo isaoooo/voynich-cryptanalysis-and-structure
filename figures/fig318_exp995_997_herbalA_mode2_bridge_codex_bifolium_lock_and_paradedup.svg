@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 318: Herbal-A Mode 2 CurB/Pharma-12 Bridge, Codex-Wide 88.3% Bifolium Lock (p=1.9e-13) &amp; Para-Dedup RareSide Ablation (Exp995-997)">
+  <title>Figure 318: Herbal-A Mode 2 CurB/Pharma-12 Bridge, Codex-Wide 88.3% Bifolium Lock (p=1.9e-13) &amp; Para-Dedup RareSide Ablation (Exp995-997)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:12.0px">Fig. 318 — Herbal-A Mode 2 Bridge, Codex 88.3% Bifolium Law (p=1.9e-13) &amp; Para-Dedup Ablation</text>
+  <text x="28" y="53" class="note">Exp995: HA Mode 2 closer to CurB (p=1.4e-4) + 2.8x Pharma-12 | Exp996: Bifolium 88.3% == R/V 88.5% vs Facing NULL! | Exp997: ParaDedup -&gt; 0.000b!</text>
+  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp995: Herbal-A Mode 2 = CurB-Leaning &amp; Pharma-12 Hub</text>
+  <text x="38" y="119" class="axis" style="font-size:6.1px">CurB Cos</text>
+  <rect x="114" y="108" width="83" height="8" rx="2" fill="#2563eb"/>
+  <text x="203" y="115" class="val" style="font-size:5.7px;fill:#2563eb">M1=58.40%</text>
+  <rect x="114" y="118" width="94" height="8" rx="2" fill="#dc2626"/>
+  <text x="214" y="125" class="val" style="font-size:5.7px;fill:#dc2626">M2=65.49% (p=0.0001383)</text>
+  <text x="38" y="151" class="axis" style="font-size:6.1px">All-33 Anc</text>
+  <rect x="114" y="140" width="55" height="8" rx="2" fill="#2563eb"/>
+  <text x="175" y="147" class="val" style="font-size:5.7px;fill:#2563eb">M1=1.20%</text>
+  <rect x="114" y="150" width="88" height="8" rx="2" fill="#dc2626"/>
+  <text x="208" y="157" class="val" style="font-size:5.7px;fill:#dc2626">M2=1.93% (p=0.01694)</text>
+  <text x="38" y="183" class="axis" style="font-size:6.1px">Pharma-12</text>
+  <rect x="114" y="172" width="26" height="8" rx="2" fill="#2563eb"/>
+  <text x="146" y="179" class="val" style="font-size:5.7px;fill:#2563eb">M1=0.57%</text>
+  <rect x="114" y="182" width="73" height="8" rx="2" fill="#dc2626"/>
+  <text x="193" y="189" class="val" style="font-size:5.7px;fill:#dc2626">M2=1.60% (p=3.925e-05)</text>
+  <text x="38" y="215" class="axis" style="font-size:6.1px">Dual-5 Anc</text>
+  <rect x="114" y="204" width="18" height="8" rx="2" fill="#2563eb"/>
+  <text x="138" y="211" class="val" style="font-size:5.7px;fill:#2563eb">M1=0.20%</text>
+  <rect x="114" y="214" width="72" height="8" rx="2" fill="#dc2626"/>
+  <text x="192" y="221" class="val" style="font-size:5.7px;fill:#dc2626">M2=0.75% (p=0.0006908)</text>
+  <text x="38" y="254" class="note" style="font-size:6.1px">Scribe 1 Mode 2 (23 fols) tilts toward CurB (+0.071) &amp; carries 2.8x Pharma-12 / 3.8x Dual-5!</text>
+  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp997: Within-Leaf RareSide MI — Raw vs Para-Dedup</text>
+  <text x="38" y="327" class="axis" style="font-size:6.1px">Herbal_A</text>
+  <rect x="122" y="316" width="28" height="8" rx="2" fill="#94a3b8"/>
+  <text x="156" y="323" class="axis" style="font-size:5.6px">Raw=0.0125b (z=+2.3)</text>
+  <rect x="122" y="326" width="2" height="8" rx="2" fill="#dc2626"/>
+  <text x="130" y="333" class="val" style="font-size:5.6px;fill:#dc2626">Dedup=0.0000b (z=-1.5, 0%)</text>
+  <text x="38" y="356" class="axis" style="font-size:6.1px">Stars</text>
+  <rect x="122" y="345" width="57" height="8" rx="2" fill="#94a3b8"/>
+  <text x="185" y="352" class="axis" style="font-size:5.6px">Raw=0.0256b (z=+3.3)</text>
+  <rect x="122" y="355" width="9" height="8" rx="2" fill="#dc2626"/>
+  <text x="137" y="362" class="val" style="font-size:5.6px;fill:#dc2626">Dedup=0.0042b (z=+0.6, 16%)</text>
+  <text x="38" y="385" class="axis" style="font-size:6.1px">Balneo</text>
+  <rect x="122" y="374" width="42" height="8" rx="2" fill="#94a3b8"/>
+  <text x="170" y="381" class="axis" style="font-size:5.6px">Raw=0.0189b (z=+1.4)</text>
+  <rect x="122" y="384" width="2" height="8" rx="2" fill="#dc2626"/>
+  <text x="130" y="391" class="val" style="font-size:5.6px;fill:#dc2626">Dedup=0.0000b (z=-0.6, 0%)</text>
+  <text x="38" y="414" class="axis" style="font-size:6.1px">Ctrl Celsus_12L</text>
+  <rect x="122" y="403" width="119" height="8" rx="2" fill="#94a3b8"/>
+  <text x="247" y="410" class="axis" style="font-size:5.6px">Raw=0.0530b (z=+7.9)</text>
+  <rect x="122" y="413" width="44" height="8" rx="2" fill="#16a34a"/>
+  <text x="172" y="420" class="val" style="font-size:5.6px;fill:#16a34a">Dedup=0.0199b (z=+3.9, 38%)</text>
+  <text x="38" y="443" class="axis" style="font-size:6.1px">Ctrl Macer_12L</text>
+  <rect x="122" y="432" width="59" height="8" rx="2" fill="#94a3b8"/>
+  <text x="187" y="439" class="axis" style="font-size:5.6px">Raw=0.0263b (z=+4.5)</text>
+  <rect x="122" y="442" width="2" height="8" rx="2" fill="#dc2626"/>
+  <text x="130" y="449" class="val" style="font-size:5.6px;fill:#dc2626">Dedup=0.0000b (z=-0.4, 0%)</text>
+  <text x="38" y="476" class="note" style="font-size:6.0px">All 3 MS 408 sections collapse to NULL after Para-Dedup (Celsus survives z=+3.9; Macer also NULL).</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp996: Codex-Wide 3-Tier Physical Unit Mode Lock</text>
+  <text x="482" y="114" class="val" style="font-size:7.0px;fill:#16a34a">Pooled Across Stars + Herbal-A + Herbal-B + Balneo:</text>
+  <text x="484" y="139" class="axis" style="font-size:6.2px">Same-Leaf (R/V)</text>
+  <rect x="598" y="128" width="137" height="14" rx="2" fill="#16a34a"/>
+  <text x="741" y="138" class="val" style="font-size:6.0px;fill:#0f172a">88.5% (69/78, p=7.07e-09)</text>
+  <text x="484" y="173" class="axis" style="font-size:6.2px">Conjoint Bifolium</text>
+  <rect x="598" y="162" width="136" height="14" rx="2" fill="#16a34a"/>
+  <text x="740" y="172" class="val" style="font-size:6.0px;fill:#0f172a">88.3% (113/128, p=1.93e-13)</text>
+  <text x="484" y="207" class="axis" style="font-size:6.2px">Facing Spread</text>
+  <rect x="598" y="196" width="100" height="14" rx="2" fill="#d97706"/>
+  <text x="704" y="206" class="val" style="font-size:6.0px;fill:#0f172a">65.1% (28/43, p=0.228)</text>
+  <text x="484" y="241" class="axis" style="font-size:6.2px">Baseline Diff-Leaf</text>
+  <rect x="598" y="230" width="90" height="14" rx="2" fill="#94a3b8"/>
+  <text x="694" y="240" class="val" style="font-size:6.0px;fill:#0f172a">58.3% (2752/4723, ref)</text>
+  <line x1="482" y1="274" x2="882" y2="274" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="296" class="val" style="font-size:7.0px;fill:#0f172a">Section-by-Section Conjoint Bifolium Concordance:</text>
+  <text x="488" y="314" class="axis" style="font-size:6.3px;fill:#0f172a">• Stars    : R/V 100.0% | Bifolium  81.8% (18/22) | Facing 60.0%</text>
+  <text x="488" y="334" class="axis" style="font-size:6.3px;fill:#0f172a">• Herbal_A : R/V  95.2% | Bifolium  93.8% (60/64) | Facing 69.6%</text>
+  <text x="488" y="354" class="axis" style="font-size:6.3px;fill:#0f172a">• Herbal_B : R/V  80.0% | Bifolium  91.7% (22/24) | Facing 66.7%</text>
+  <text x="488" y="374" class="axis" style="font-size:6.3px;fill:#0f172a">• Balneo   : R/V  55.6% | Bifolium  72.2% (13/18) | Facing 57.1%</text>
+  <line x1="482" y1="398" x2="882" y2="398" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="418" class="val" style="font-size:7.0px;fill:#16a34a">Definitive Codicological Finding (Exp996):</text>
+  <text x="488" y="436" class="axis" style="font-size:6.3px;fill:#0f172a">• Conjoint Bifolium (88.3%, p=1.9e-13) == Same-Leaf R/V (88.5%, p=7.1e-9)!</text>
+  <text x="488" y="452" class="axis" style="font-size:6.3px;fill:#0f172a">• Facing Spreads (65.1%, p=0.23) are NULL -&gt; 4-page parchment sheet is the unit!</text>
+  <text x="488" y="472" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 997 experiments).</text>
+  <text x="28" y="505" class="note">v15.198.0 (Exp995-997, Fig. 318): Herbal-A Mode 2 Bridge, Codex 88.3% Bifolium Lock &amp; Para-Dedup RareSide Ablation.</text>
+</svg>

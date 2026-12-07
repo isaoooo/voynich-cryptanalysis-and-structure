@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 994,
-  "n_edges": 1495,
+  "n_nodes": 997,
+  "n_edges": 1502,
   "status_counts": {
     "refuted": 48,
-    "supported": 844,
+    "supported": 847,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1152,
+    "derived_from": 1158,
     "refutes": 22,
     "synthesizes": 268,
-    "narrows": 53
+    "narrows": 54
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -30214,6 +30214,11 @@
           "exp_id": "Exp956",
           "exp_num": 956,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp997",
+          "exp_num": 997,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32815,6 +32820,11 @@
           "exp_id": "Exp994",
           "exp_num": 994,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp995",
+          "exp_num": 995,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33814,6 +33824,11 @@
           "exp_id": "Exp993",
           "exp_num": 993,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp996",
+          "exp_num": 996,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33868,7 +33883,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp995",
+          "exp_num": 995,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp996",
+          "exp_num": 996,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp993",
@@ -33891,7 +33917,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp997",
+          "exp_num": 997,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp994",
@@ -33922,6 +33954,102 @@
           "exp_id": "Exp989",
           "exp_num": 989,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp995",
+          "exp_num": 995,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp995",
+      "exp_num": 995,
+      "title": "Exp995_HerbalA_Mode1_vs_Mode2_CurrierB_Proximity_and_33_Anchors",
+      "headline": "Exp995 ([Hole L4-1 / L4-2]): Herbal-A Mode 1 (67) vs Mode 2 (23) — Currier-B Proximity, V:a/V:e Polarity & 33 Physical Anchors Segregation Test",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 318",
+      "script": "src/exp995_herbalA_mode1_vs_mode2_currierB_proximity_and_33_anchors.py",
+      "parents": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp992",
+          "exp_num": 992,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp994",
+          "exp_num": 994,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp996",
+      "exp_num": 996,
+      "title": "Exp996_Codex_Wide_3Tier_Physical_Unit_Mode_Lock_Leaf_Bifolium_Facing",
+      "headline": "Exp996 ([Hole L4-1 / L3-2]): Codex-Wide 3-Tier Physical Unit Hierarchy of Discrete K=2 Mode Locking — Same-Leaf (R/V) vs Conjoint Bifolium vs Facing Spread",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 318",
+      "script": "src/exp996_codex_wide_3tier_physical_unit_mode_lock_leaf_bifolio_facing.py",
+      "parents": [
+        {
+          "exp_id": "Exp990",
+          "exp_num": 990,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp992",
+          "exp_num": 992,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp997",
+      "exp_num": 997,
+      "title": "Exp997_HerbalA_Residual_Within_Leaf_Rare_MI_Paragraph_Echo_Ablation",
+      "headline": "Exp997 ([Hole L4-1 Decisive Ablation]): Does Herbal-A's Residual Within-Leaf RareSide MI (0.0111b) Survive Within-Paragraph Deduplication?",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 318",
+      "script": "src/exp997_herbalA_residual_within_leaf_rare_mi_paragraph_echo_ablation.py",
+      "parents": [
+        {
+          "exp_id": "Exp886",
+          "exp_num": 886,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp993",
+          "exp_num": 993,
+          "relation": "narrows"
         }
       ],
       "children": []
@@ -45971,6 +46099,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp886",
+      "target": "Exp997",
+      "source_num": 886,
+      "target_num": 997,
+      "relation": "derived_from",
+      "note": "Cited in Exp997 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp887",
       "target": "Exp893",
       "source_num": 887,
@@ -47024,6 +47161,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp961",
+      "target": "Exp995",
+      "source_num": 961,
+      "target_num": 995,
+      "relation": "derived_from",
+      "note": "Cited in Exp995 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp962",
       "target": "Exp965",
       "source_num": 962,
@@ -47382,6 +47528,51 @@
       "relation": "derived_from",
       "note": "[Hole L4-1] Within-Leaf R-vs-V Residual Page-Specific Topic MI: Herbal-B is 97.4% sheet-level (Side|Leaf z=+1.1 NULL, RareSide 0.000b!), Stars 93.7% (0.021b), Herbal-A 88.5% (RareSide 0.011b vs Macer 0.030b & Celsus 0.053b)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp990",
+      "target": "Exp996",
+      "source_num": 990,
+      "target_num": 996,
+      "relation": "derived_from",
+      "note": "Cited in Exp996 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp992",
+      "target": "Exp995",
+      "source_num": 992,
+      "target_num": 995,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Herbal-A Mode 2 (23 folios, Scribe 1) is significantly closer to Currier B (cos 0.655 vs 0.584, p=1.4e-4) and enriched 2.8x in Pharma-12 (p=3.9e-5) & 3.8x in Dual-5 anchors (p=6.9e-4)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp992",
+      "target": "Exp996",
+      "source_num": 992,
+      "target_num": 996,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L3-2 Codicological Law] Pooled 3-tier hierarchy across 4 sections: Conjoint Bifolium (113/128 = 88.3%, OR=5.40, p=1.93e-13) == Same-Leaf R/V (69/78 = 88.5%, p=7.07e-9), while Facing Spreads are NULL (28/43 = 65.1%, p=0.228)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp993",
+      "target": "Exp997",
+      "source_num": 993,
+      "target_num": 997,
+      "relation": "narrows",
+      "note": "[Hole L4-1 Ablation] Within-paragraph rare-stem deduplication collapses Herbal-A (0.0000b z=-1.5), Stars (0.0042b z=+0.6) & Balneo (0.0000b) within-leaf RareSide MI to NULL (Celsus survives z=+3.9; Macer also NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp994",
+      "target": "Exp995",
+      "source_num": 994,
+      "target_num": 995,
+      "relation": "derived_from",
+      "note": "Cited in Exp995 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

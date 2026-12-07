@@ -618,6 +618,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (990, 993, "derived_from", "[Hole L4-1] Within-Leaf R-vs-V Residual Page-Specific Topic MI: Herbal-B is 97.4% sheet-level (Side|Leaf z=+1.1 NULL, RareSide 0.000b!), Stars 93.7% (0.021b), Herbal-A 88.5% (RareSide 0.011b vs Macer 0.030b & Celsus 0.053b)"),
     (989, 994, "derived_from", "[Hole L4-1/L4-2] 33 Physical Anchors segregate into Stars Mode 2 (V:a/-a): All-33 2.25% vs 1.33% (OR=0.59, p=3.5e-4), Zodiac-26 p=0.0086, Pharma-12 p=0.0226; top anchor 'pa' 14 vs 0 (BH-FDR q=0.031)"),
     (961, 994, "derived_from", "Maps Exp961 frozen 33-anchor benchmark onto Stars Mode 1 vs Mode 2"),
+    (992, 995, "derived_from", "[Hole L4-1/L4-2] Herbal-A Mode 2 (23 folios, Scribe 1) is significantly closer to Currier B (cos 0.655 vs 0.584, p=1.4e-4) and enriched 2.8x in Pharma-12 (p=3.9e-5) & 3.8x in Dual-5 anchors (p=6.9e-4)"),
+    (992, 996, "derived_from", "[Hole L4-1/L3-2 Codicological Law] Pooled 3-tier hierarchy across 4 sections: Conjoint Bifolium (113/128 = 88.3%, OR=5.40, p=1.93e-13) == Same-Leaf R/V (69/78 = 88.5%, p=7.07e-9), while Facing Spreads are NULL (28/43 = 65.1%, p=0.228)"),
+    (993, 997, "narrows", "[Hole L4-1 Ablation] Within-paragraph rare-stem deduplication collapses Herbal-A (0.0000b z=-1.5), Stars (0.0042b z=+0.6) & Balneo (0.0000b) within-leaf RareSide MI to NULL (Celsus survives z=+3.9; Macer also NULL)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

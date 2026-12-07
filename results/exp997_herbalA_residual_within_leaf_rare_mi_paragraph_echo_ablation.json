@@ -1,0 +1,51 @@
+{
+  "experiment": "Exp997_HerbalA_Residual_Within_Leaf_Rare_MI_Paragraph_Echo_Ablation",
+  "results": [
+    {
+      "name": "MS408_Herbal_A",
+      "n_leaves": 45,
+      "raw_rare_side_bits": 0.0125,
+      "raw_z": 2.29,
+      "para_dedup_rare_side_bits": 0.0,
+      "para_dedup_z": -1.52,
+      "retention_pct": 0.0
+    },
+    {
+      "name": "MS408_Stars",
+      "n_leaves": 12,
+      "raw_rare_side_bits": 0.0256,
+      "raw_z": 3.27,
+      "para_dedup_rare_side_bits": 0.0042,
+      "para_dedup_z": 0.58,
+      "retention_pct": 16.4
+    },
+    {
+      "name": "MS408_Balneo",
+      "n_leaves": 9,
+      "raw_rare_side_bits": 0.0189,
+      "raw_z": 1.4,
+      "para_dedup_rare_side_bits": 0.0,
+      "para_dedup_z": -0.63,
+      "retention_pct": 0.0
+    },
+    {
+      "name": "Ctrl_Celsus_12L",
+      "n_leaves": 12,
+      "raw_rare_side_bits": 0.053,
+      "raw_z": 7.94,
+      "para_dedup_rare_side_bits": 0.0199,
+      "para_dedup_z": 3.88,
+      "retention_pct": 37.5
+    },
+    {
+      "name": "Ctrl_Macer_12L",
+      "n_leaves": 12,
+      "raw_rare_side_bits": 0.0263,
+      "raw_z": 4.52,
+      "para_dedup_rare_side_bits": 0.0,
+      "para_dedup_z": -0.43,
+      "retention_pct": 0.0
+    }
+  ],
+  "plaintext_words_claimed": 0
+}
