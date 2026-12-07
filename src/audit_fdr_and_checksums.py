@@ -881,6 +881,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r998 = load("exp998_bifolium_locked_4comp_model_12d_spatial_and_parametric_closure.json")
     r1001 = load("exp1001_untested_codex_frontiers_pharma_astro_rosettes_bifolium_mode_audit.json")
     r1003 = load("exp1003_external_medieval_functional_class_screening_of_33_physical_anchors.json")
+    r1004 = load("exp1004_astro_zodiac_16vs4_and_cosmo_rosettes_7vs3_mode_anatomy.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2556,6 +2557,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1001_cosmo_rosettes_k2_silhouette_perm", "positive_claim", float(r1001["frontiers"][3]["sil_p"])),
         ("exp1001_pharma_all_k2_silhouette_null", "null_control", float(r1001["frontiers"][0]["sil_p"])),
         ("exp1003_anchor33_vs_latin_base_materia_fano_mw", "positive_claim", float(r1003["ranked_matches_to_anchor33"][-1]["mw_p_vs_anchor33"])),
+        ("exp1004_astro_zodiac_section_a_vs_z_cluster_fisher", "positive_claim", float(r1004["astro_zodiac"]["section_a_vs_z_fisher_p"])),
+        ("exp1004_astro_zodiac_top_stem_i_mw", "positive_claim", float(r1004["astro_zodiac"]["top6_stems"][0]["mw_p"])),
+        ("exp1004_cosmo_rosettes_top_stem_lk_mw", "positive_claim", float(r1004["cosmo_rosettes"]["top6_stems"][0]["mw_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

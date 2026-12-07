@@ -628,6 +628,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (996, 1001, "derived_from", "[Hole L4-1/L3-2] Completes 7/7 codex sections: Astro/Zodiac shows sharp K=2 Same-Leaf lock (27/31=87.1%, p=0.0047), Cosmo/Rosettes is bimodal (Sil z=+4.81, p=0.005), while Pharma is unimodal NULL (Sil z=-0.45, p=0.682)"),
     (987, 1002, "derived_from", "[Hole L4-1/L4-2] Extends 3D parametric plane to 7 authentic historical corpora (adding Pliny, Apicius, Vitruvius, Isidore): 7/7 have Atomic Rare 38.0%-70.4% & PR60 22.6-29.9 (0/7 match MS 408 <=0.6% / 16.82; Apicius #1 at d3D=1.418)"),
     (961, 1003, "derived_from", "[Hole L4-2] Screens 33 physical anchors against 4 authentic medieval Latin functional classes (Celsus+Macer+Apicius): Anchor-33 MedFano=1.227 is flatter than all 4 Latin classes (1.72-3.82, p<0.005), while Top-50 Core (2.435) carries burstiness"),
+    (1001, 1004, "derived_from", "[Hole L4-1/L2-3] Dissects Astro/Zodiac (16 vs 4, all Scribe 4: C2 is 4/4 Astro f67/f68v1, Fisher p=0.0145) & Cosmo/Rosettes (7 vs 3: 100% Scribe 4/1 vs Scribe 2 Currier-B Q14 split)"),
+    (1002, 1005, "derived_from", "[Hole L4-1/L4-2] Even Classical Chinese Bencao (2-char herbal) puts 34.1% Topic MI in Atomic Rare (0/8 natural corpora match MS 408 <=0.6%), while Closed Apothecary Ledger Probe wins #1 (d3D=0.633, At=0.0%) beating Timm-Schinner"),
+    (1000, 1006, "synthesizes", "[Archive Integrity] Post-1,000 complete repository verification: 63/63 SHA-256 data files, 1005/1005 script+JSON parity, 20/20 Frozen Core, DAG=True, 0 path leaks & HTML viewers synced"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

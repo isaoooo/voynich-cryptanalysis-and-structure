@@ -1,0 +1,13 @@
+{
+  "experiment": "Exp1006_Post_1000_Full_Archive_Integrity_and_Viewer_Sync_Audit",
+  "sha256_verified": 63,
+  "sha256_total": 63,
+  "scripts_1_to_1005": 1005,
+  "jsons_1_to_1005": 1005,
+  "svg_figures_on_disk": 320,
+  "frozen_core_pass": 20,
+  "frozen_core_total": 20,
+  "dag_verified": true,
+  "local_path_leaks": 0,
+  "plaintext_words_claimed": 0
+}

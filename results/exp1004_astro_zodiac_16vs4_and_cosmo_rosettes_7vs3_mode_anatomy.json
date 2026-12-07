@@ -1,0 +1,176 @@
+{
+  "experiment": "Exp1004_Astro_Zodiac_16vs4_and_Cosmo_Rosettes_7vs3_Mode_Anatomy",
+  "astro_zodiac": {
+    "c1_folios": [
+      "f68r1",
+      "f68r2",
+      "f68r3",
+      "f68v2",
+      "f70v1",
+      "f70v2",
+      "f71r",
+      "f71v",
+      "f72r1",
+      "f72r2",
+      "f72r3",
+      "f72v1",
+      "f72v2",
+      "f72v3",
+      "f73r",
+      "f73v"
+    ],
+    "c2_folios": [
+      "f67r1",
+      "f67r2",
+      "f67v1",
+      "f68v1"
+    ],
+    "c1_meta": {
+      "section": {
+        "A": 4,
+        "Z": 12
+      },
+      "hand": {
+        "4": 16
+      },
+      "language": {
+        "?": 16
+      }
+    },
+    "c2_meta": {
+      "section": {
+        "A": 4
+      },
+      "hand": {
+        "4": 4
+      },
+      "language": {
+        "?": 4
+      }
+    },
+    "va_c1_mean": 60.65,
+    "va_c2_mean": 59.22,
+    "va_mw_p": 0.9247,
+    "section_a_vs_z_fisher_p": 0.01445,
+    "top6_stems": [
+      {
+        "stem": "i",
+        "c1_pct": 3.17,
+        "c2_pct": 7.05,
+        "mw_p": 0.004954
+      },
+      {
+        "stem": "eos",
+        "c1_pct": 1.42,
+        "c2_pct": 0.0,
+        "mw_p": 0.008429
+      },
+      {
+        "stem": "e",
+        "c1_pct": 7.69,
+        "c2_pct": 3.97,
+        "mw_p": 0.0297
+      },
+      {
+        "stem": "ck",
+        "c1_pct": 0.36,
+        "c2_pct": 1.7,
+        "mw_p": 0.02978
+      },
+      {
+        "stem": "s",
+        "c1_pct": 1.61,
+        "c2_pct": 5.68,
+        "mw_p": 0.03323
+      },
+      {
+        "stem": "kc",
+        "c1_pct": 0.12,
+        "c2_pct": 0.94,
+        "mw_p": 0.04017
+      }
+    ]
+  },
+  "cosmo_rosettes": {
+    "c1_folios": [
+      "f57v",
+      "f67v2",
+      "f68v3",
+      "f69r",
+      "f69v",
+      "f70r1",
+      "f70r2"
+    ],
+    "c2_folios": [
+      "f85r2",
+      "f86v3",
+      "f86v4"
+    ],
+    "c1_meta": {
+      "section": {
+        "C": 7
+      },
+      "hand": {
+        "1": 1,
+        "4": 6
+      },
+      "language": {
+        "?": 7
+      }
+    },
+    "c2_meta": {
+      "section": {
+        "C": 3
+      },
+      "hand": {
+        "2": 3
+      },
+      "language": {
+        "B": 3
+      }
+    },
+    "va_c1_mean": 72.18,
+    "va_c2_mean": 58.65,
+    "va_mw_p": 0.1167,
+    "section_a_vs_z_fisher_p": 1.0,
+    "top6_stems": [
+      {
+        "stem": "lk",
+        "c1_pct": 0.0,
+        "c2_pct": 1.09,
+        "mw_p": 0.005044
+      },
+      {
+        "stem": "tch",
+        "c1_pct": 0.17,
+        "c2_pct": 2.08,
+        "mw_p": 0.01504
+      },
+      {
+        "stem": "d",
+        "c1_pct": 2.43,
+        "c2_pct": 7.15,
+        "mw_p": 0.01667
+      },
+      {
+        "stem": "da",
+        "c1_pct": 0.31,
+        "c2_pct": 2.47,
+        "mw_p": 0.01869
+      },
+      {
+        "stem": "o",
+        "c1_pct": 6.14,
+        "c2_pct": 3.07,
+        "mw_p": 0.03333
+      },
+      {
+        "stem": "i",
+        "c1_pct": 3.56,
+        "c2_pct": 6.87,
+        "mw_p": 0.03333
+      }
+    ]
+  },
+  "plaintext_words_claimed": 0
+}

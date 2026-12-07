@@ -1,0 +1,88 @@
+{
+  "experiment": "Exp1005_NonEuro_Bencao_and_Structured_Notation_3D_Parametric_Showdown",
+  "evaluated": [
+    {
+      "name": "Chinese_Bencao_2Char_Herbal",
+      "top50_topic_share_pct": 22.4,
+      "atomic_topic_share_pct": 34.1,
+      "svd_pr_60": 8.48,
+      "total_topic_mi_bits": 0.226,
+      "d_3d": 1.549
+    },
+    {
+      "name": "Probe_15c_Tabular_Almanac",
+      "top50_topic_share_pct": 99.8,
+      "atomic_topic_share_pct": 0.0,
+      "svd_pr_60": 10.28,
+      "total_topic_mi_bits": 0.1503,
+      "d_3d": 0.883
+    },
+    {
+      "name": "Probe_Closed_Apoth_Ledger",
+      "top50_topic_share_pct": 100.6,
+      "atomic_topic_share_pct": 0.0,
+      "svd_pr_60": 13.75,
+      "total_topic_mi_bits": 0.1191,
+      "d_3d": 0.633
+    }
+  ],
+  "comparison_leaderboard": [
+    {
+      "d_3d": 0.0,
+      "name": "MS408_CurrierB_Target",
+      "top50_topic_share_pct": 73.5,
+      "atomic_topic_share_pct": 0.6,
+      "svd_pr_60": 16.82,
+      "total_topic_mi_bits": 0.1478
+    },
+    {
+      "name": "Probe_Closed_Apoth_Ledger",
+      "top50_topic_share_pct": 100.6,
+      "atomic_topic_share_pct": 0.0,
+      "svd_pr_60": 13.75,
+      "total_topic_mi_bits": 0.1191,
+      "d_3d": 0.633
+    },
+    {
+      "d_3d": 0.672,
+      "name": "Timm_Schinner_SelfCit",
+      "top50_topic_share_pct": 78.7,
+      "atomic_topic_share_pct": 2.7,
+      "svd_pr_60": 22.9,
+      "total_topic_mi_bits": 0.3132
+    },
+    {
+      "name": "Probe_15c_Tabular_Almanac",
+      "top50_topic_share_pct": 99.8,
+      "atomic_topic_share_pct": 0.0,
+      "svd_pr_60": 10.28,
+      "total_topic_mi_bits": 0.1503,
+      "d_3d": 0.883
+    },
+    {
+      "name": "Chinese_Bencao_2Char_Herbal",
+      "top50_topic_share_pct": 22.4,
+      "atomic_topic_share_pct": 34.1,
+      "svd_pr_60": 8.48,
+      "total_topic_mi_bits": 0.226,
+      "d_3d": 1.549
+    },
+    {
+      "d_3d": 1.818,
+      "name": "Celsus_Medical_Latin",
+      "top50_topic_share_pct": 28.2,
+      "atomic_topic_share_pct": 58.1,
+      "svd_pr_60": 25.47,
+      "total_topic_mi_bits": 0.2871
+    },
+    {
+      "d_3d": 2.335,
+      "name": "Greshko_Naibbe_Cipher",
+      "top50_topic_share_pct": -10.7,
+      "atomic_topic_share_pct": 6.5,
+      "svd_pr_60": 31.75,
+      "total_topic_mi_bits": 0.0024
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

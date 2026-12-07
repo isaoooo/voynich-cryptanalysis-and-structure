@@ -1,5 +1,5 @@
 {
-  "version": "15.200.0",
+  "version": "15.201.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1191,6 +1191,9 @@
     "exp1001_astro_zodiac_rv_pct": 87.1,
     "exp1002_apicius_d3d": 1.418,
     "exp1003_anchor33_med_fano": 1.227,
-    "audit_positive_claims_surviving_bh_fdr_005": 1172
+    "exp1004_astro_sec_a_vs_z_p": 0.01445,
+    "exp1005_apoth_ledger_d3d": 0.633,
+    "exp1006_sha256_verified": 63,
+    "audit_positive_claims_surviving_bh_fdr_005": 1175
   }
 }

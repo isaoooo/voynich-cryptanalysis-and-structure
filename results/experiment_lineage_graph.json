@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1003,
-  "n_edges": 1516,
+  "n_nodes": 1006,
+  "n_edges": 1521,
   "status_counts": {
     "refuted": 48,
-    "supported": 853,
+    "supported": 856,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1170,
+    "derived_from": 1174,
     "refutes": 22,
-    "synthesizes": 270,
+    "synthesizes": 271,
     "narrows": 54
   },
   "theme_labels_ja": {
@@ -133,6 +133,11 @@
         {
           "exp_id": "Exp1000",
           "exp_num": 1000,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1006",
+          "exp_num": 1006,
           "relation": "derived_from"
         }
       ]
@@ -34221,6 +34226,11 @@
           "exp_id": "Exp1003",
           "exp_num": 1003,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1006",
+          "exp_num": 1006,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -34250,7 +34260,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1004",
+          "exp_num": 1004,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1002",
@@ -34280,7 +34296,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1005",
+          "exp_num": 1005,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1003",
@@ -34305,6 +34327,91 @@
         {
           "exp_id": "Exp1000",
           "exp_num": 1000,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1004",
+      "exp_num": 1004,
+      "title": "Exp1004_Astro_Zodiac_16vs4_and_Cosmo_Rosettes_7vs3_Mode_Anatomy",
+      "headline": "Exp1004 ([Hole L4-1 / L2-3]): Physical, Scribal & Lexical Anatomy of Astro/Zodiac (16 vs 4, 87.1% R/V Lock) and Cosmo/Rosettes (7 vs 3) Modes",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 321",
+      "script": "src/exp1004_astro_zodiac_16vs4_and_cosmo_rosettes_7vs3_mode_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp1001",
+          "exp_num": 1001,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1005",
+      "exp_num": 1005,
+      "title": "Exp1005_NonEuro_Bencao_and_Structured_Notation_3D_Parametric_Showdown",
+      "headline": "Exp1005 ([Hole L4-1 / L4-2]): Non-European Herbal (Classical Chinese Bencao 2-Char Words) & Structured 15c Tabular Notation Probes on the 3D Parametric Plane",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 321",
+      "script": "src/exp1005_non_euro_bencao_and_structured_notation_3d_parametric_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp1002",
+          "exp_num": 1002,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1006",
+          "exp_num": 1006,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1006",
+      "exp_num": 1006,
+      "title": "Exp1006_Post_1000_Full_Archive_Integrity_and_Viewer_Sync_Audit",
+      "headline": "Exp1006 ([Archive Integrity & Reproducibility Audit]): Post-1,000 Complete Repository Verification — SHA-256 Data Integrity, 1,000+ JSON Parity,",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 321",
+      "script": "src/exp1006_post_1000_full_archive_integrity_and_viewer_sync_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1",
+          "exp_num": 1,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1000",
+          "exp_num": 1000,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1005",
+          "exp_num": 1005,
           "relation": "derived_from"
         }
       ],
@@ -34481,6 +34588,15 @@
       "target_num": 1000,
       "relation": "derived_from",
       "note": "Cited in Exp1000 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1",
+      "target": "Exp1006",
+      "source_num": 1,
+      "target_num": 1006,
+      "relation": "derived_from",
+      "note": "Cited in Exp1006 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -47954,6 +48070,42 @@
       "target_num": 1003,
       "relation": "derived_from",
       "note": "Cited in Exp1003 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1000",
+      "target": "Exp1006",
+      "source_num": 1000,
+      "target_num": 1006,
+      "relation": "synthesizes",
+      "note": "[Archive Integrity] Post-1,000 complete repository verification: 63/63 SHA-256 data files, 1005/1005 script+JSON parity, 20/20 Frozen Core, DAG=True, 0 path leaks & HTML viewers synced",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1001",
+      "target": "Exp1004",
+      "source_num": 1001,
+      "target_num": 1004,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L2-3] Dissects Astro/Zodiac (16 vs 4, all Scribe 4: C2 is 4/4 Astro f67/f68v1, Fisher p=0.0145) & Cosmo/Rosettes (7 vs 3: 100% Scribe 4/1 vs Scribe 2 Currier-B Q14 split)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1002",
+      "target": "Exp1005",
+      "source_num": 1002,
+      "target_num": 1005,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Even Classical Chinese Bencao (2-char herbal) puts 34.1% Topic MI in Atomic Rare (0/8 natural corpora match MS 408 <=0.6%), while Closed Apothecary Ledger Probe wins #1 (d3D=0.633, At=0.0%) beating Timm-Schinner",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1005",
+      "target": "Exp1006",
+      "source_num": 1005,
+      "target_num": 1006,
+      "relation": "derived_from",
+      "note": "Cited in Exp1006 docstring",
       "evidence_source": "docstring"
     }
   ]

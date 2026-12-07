@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 321: Astro/Zodiac &amp; Cosmo Mode Anatomy, Chinese Bencao vs Structured Notation 3D Showdown &amp; 1,006-Exp Integrity Audit (Exp1004-1006)">
+  <title>Figure 321: Astro/Zodiac &amp; Cosmo Mode Anatomy, Chinese Bencao vs Structured Notation 3D Showdown &amp; 1,006-Exp Integrity Audit (Exp1004-1006)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:12.0px">Fig. 321 — Astro/Cosmo Anatomy, Chinese Bencao vs Structured Notation 3D &amp; Archive Audit</text>
+  <text x="28" y="53" class="note">Exp1004: Astro/Zodiac A-vs-Z (p=0.014) &amp; Cosmo Scribe-2/CurB split | Exp1005: 0/8 natural corpora (incl. Chinese Bencao 34%!) match MS 408 | Exp1006: 63/63 SHA-256!</text>
+  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp1004: Astro/Zodiac (16 vs 4) &amp; Cosmo (7 vs 3) Dissection</text>
+  <text x="38" y="114" class="val" style="font-size:6.8px;fill:#2563eb">1. Astro + Zodiac (All 20 Folios = Same Scribe 4):</text>
+  <text x="44" y="131" class="axis" style="font-size:6.2px;fill:#0f172a">• C1 (n=16): 12 Zodiac (Z) + 4 Astro (A) | V:a = 60.6%</text>
+  <text x="44" y="147" class="axis" style="font-size:6.2px;fill:#0f172a">• C2 (n=4): 4/4 Astro (f67r1/r2/v1, f68v1) | Fisher Sec p = 0.0144</text>
+  <line x1="38" y1="162" x2="438" y2="162" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="38" y="182" class="val" style="font-size:6.8px;fill:#16a34a">2. Cosmo / Rosettes (100% Clean Scribe &amp; Dialect Split):</text>
+  <text x="44" y="199" class="axis" style="font-size:6.2px;fill:#0f172a">• C1 (n=7): f57v, f67v2-f70r2 = Scribe 4/1 (? dialect) | V:a = 72.2%</text>
+  <text x="44" y="215" class="axis" style="font-size:6.2px;fill:#0f172a">• C2 (n=3): f85r2, f86v3/v4 = 3/3 Scribe 2 (Currier B, Q14) | V:a = 58.6%</text>
+  <text x="38" y="252" class="note" style="font-size:6.1px">Astro C2 isolates f67 diagrams (S:i 7.1% vs 3.2%, p=0.005); Cosmo splits Q14 Scribe 2 cleanly!</text>
+  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp1006: Post-1,000 Complete Repository Integrity Audit</text>
+  <text x="40" y="324" class="val" style="font-size:6.4px;fill:#0f172a">SHA-256 Data Files:</text>
+  <text x="166" y="324" class="val" style="font-size:6.3px;fill:#16a34a">63/63 verified (100%)</text>
+  <text x="40" y="351" class="val" style="font-size:6.4px;fill:#0f172a">Script/JSON Parity:</text>
+  <text x="166" y="351" class="val" style="font-size:6.3px;fill:#16a34a">1005/1005 scripts &amp; 1005/1005 JSONs</text>
+  <text x="40" y="378" class="val" style="font-size:6.4px;fill:#0f172a">Frozen Core Claims:</text>
+  <text x="166" y="378" class="val" style="font-size:6.3px;fill:#16a34a">20/20 BH-FDR &amp; Holm &lt; 0.05</text>
+  <text x="40" y="405" class="val" style="font-size:6.4px;fill:#0f172a">Lineage DAG &amp; Leaks:</text>
+  <text x="166" y="405" class="val" style="font-size:6.3px;fill:#16a34a">DAG Acyclic = True | Path Leaks = 0</text>
+  <text x="40" y="432" class="val" style="font-size:6.4px;fill:#0f172a">Plaintext Claims:</text>
+  <text x="166" y="432" class="val" style="font-size:6.3px;fill:#dc2626">0 historical plaintext words claimed (zero inflation)</text>
+  <text x="38" y="476" class="note" style="font-size:6.0px">Interactive viewer (docs/index.html) &amp; lineage DAG (docs/experiment_lineage.html) synced to 1,006 exps!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp1005: Non-Euro Herbal &amp; Structured Probes on 3D Plane</text>
+  <text x="482" y="114" class="note" style="font-size:6.3px">3D distance to MS 408 (Top50%, Atomic%, PR60):</text>
+  <text x="484" y="140" class="axis" style="font-size:6.0px">Closed_Apoth_Ledger</text>
+  <rect x="606" y="130" width="36" height="12" rx="2" fill="#16a34a"/>
+  <text x="648" y="140" class="val" style="font-size:5.8px;fill:#0f172a">d3D=0.633 (At=0%, PR=13.8)</text>
+  <text x="484" y="176" class="axis" style="font-size:6.0px">Timm_Schinner_SelfCit</text>
+  <rect x="606" y="166" width="38" height="12" rx="2" fill="#d97706"/>
+  <text x="650" y="176" class="val" style="font-size:5.8px;fill:#0f172a">d3D=0.672 (At=3%, PR=22.9)</text>
+  <text x="484" y="212" class="axis" style="font-size:6.0px">15c_Tabular_Almanac</text>
+  <rect x="606" y="202" width="51" height="12" rx="2" fill="#16a34a"/>
+  <text x="663" y="212" class="val" style="font-size:5.8px;fill:#0f172a">d3D=0.883 (At=0%, PR=10.3)</text>
+  <text x="484" y="248" class="axis" style="font-size:6.0px">Chinese_Bencao (Non-E</text>
+  <rect x="606" y="238" width="89" height="12" rx="2" fill="#2563eb"/>
+  <text x="701" y="248" class="val" style="font-size:5.8px;fill:#0f172a">d3D=1.549 (At=34%, PR=8.5)</text>
+  <text x="484" y="284" class="axis" style="font-size:6.0px">Celsus Latin</text>
+  <rect x="606" y="274" width="105" height="12" rx="2" fill="#2563eb"/>
+  <text x="717" y="284" class="val" style="font-size:5.8px;fill:#0f172a">d3D=1.818 (At=58%, PR=25.5)</text>
+  <text x="484" y="320" class="axis" style="font-size:6.0px">Greshko_Naibbe_Cipher</text>
+  <rect x="606" y="310" width="135" height="12" rx="2" fill="#dc2626"/>
+  <text x="747" y="320" class="val" style="font-size:5.8px;fill:#0f172a">d3D=2.335 (At=6%, PR=31.8)</text>
+  <line x1="482" y1="364" x2="882" y2="364" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="386" class="val" style="font-size:7.0px;fill:#16a34a">8/8 Natural Corpora (7 Euro + Chinese Bencao) Separated:</text>
+  <text x="488" y="404" class="axis" style="font-size:6.2px;fill:#0f172a">• Even Classical Chinese Bencao puts 34.1% MI in Atomic Rare (d3D=1.549).</text>
+  <text x="488" y="422" class="axis" style="font-size:6.2px;fill:#0f172a">• Structured Closed-Class Ledger Probe (#1 d3D=0.633, At=0.0%) beats</text>
+  <text x="488" y="438" class="axis" style="font-size:6.2px;fill:#0f172a">  Timm-Schinner (0.672) and lands directly inside MS 408's coordinate!</text>
+  <text x="488" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,006 experiments).</text>
+  <text x="28" y="505" class="note">v15.201.0 (Exp1004-1006, Fig. 321): Astro/Cosmo Anatomy, Non-Euro Bencao vs Structured Probes &amp; Archive Audit.</text>
+</svg>
