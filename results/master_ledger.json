@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1036,
+  "n_experiments_indexed": 1039,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -28742,6 +28742,92 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Cross-Section MS 408 vs Authentic Latin Recipes: Lag-1..4 AR(1) Half-Life & Top-50 BH-FDR Chaining Showdown",
       "headline": "Exp1036 (Layer-4 Pivot — Cross-Section MS 408 vs Authentic Latin Recipes Lag-1..4 AR(1) Half-Life phi & Identical Top-50 Individual Stem BH-FDR Chaining Showdown)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1037,
+      "exp_id": "Exp1037",
+      "script": "src/exp1037_left18_and_right18_individual_affix_ar1_persistence_ranking.py",
+      "result_json": "results/exp1037_left18_and_right18_individual_affix_ar1_persistence_ranking.json",
+      "figure": "Fig. 332",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Left-18 Prefix & Right-18 Suffix Individual AR(1) Persistence Ranking (Stars Full Leaves)",
+      "headline": "Exp1037 (Layer-4 Pivot — Individual Affix AR(1) Persistence Ranking: Left-18 Prefixes & Right-18 Suffixes) In Exp1034 & Exp1036, MS 408 Stars' longest paragraph-to-paragraph memory lived in the affix dials",
+      "fdr_tests": [
+        {
+          "test_id": "exp1037_left18_null_prefix_lag1_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1037_right18_r_suffix_lag1_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1038,
+      "exp_id": "Exp1038",
+      "script": "src/exp1038_3way_latent_ar1_coupling_and_word_vs_entry_clock_decider.py",
+      "result_json": "results/exp1038_3way_latent_ar1_coupling_and_word_vs_entry_clock_decider.json",
+      "figure": "Fig. 332",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "3-Way Latent AR(1) Coupling (Left-18 x Top-50 x Right-18) & Word-Count vs Paragraph-Entry Clock Decider",
+      "headline": "Exp1038 (Layer-4 Pivot — 3-Way Latent State Coupling [Left-18 x Top-50 x Right-18] & Physical Word-Count Clock vs Discrete Paragraph-Entry Clock Decider)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1038_3way_r18_t50_mantel_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1038_3way_l18_t50_mantel_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1038_3way_l18_r18_mantel_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1038_clock_86d_wordlen_null",
+          "role": "null_control",
+          "raw_p": 0.49374,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1039,
+      "exp_id": "Exp1039",
+      "script": "src/exp1039_calibrated_m5b_leaf_reset_ar1_3dial_10d_closure_and_residuals.py",
+      "result_json": "results/exp1039_calibrated_m5b_leaf_reset_ar1_3dial_10d_closure_and_residuals.json",
+      "figure": "Fig. 332",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Calibrated M5b Leaf-Reset AR(1) 3-Dial 10D Closure (5-Seed Mean) & Residual Audit",
+      "headline": "Exp1039 (Layer-4 Pivot — Calibrated M5b Leaf-Reset AR(1) 3-Dial Closure & Residual Audit) In Exp1034, M5_LeafReset_AR1_3Dial won #1 on 10D (d_10D=1.074), with two remaining calibration",
       "fdr_tests": []
     }
   ]

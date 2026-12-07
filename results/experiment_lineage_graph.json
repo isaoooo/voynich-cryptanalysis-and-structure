@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1036,
-  "n_edges": 1565,
+  "n_nodes": 1039,
+  "n_edges": 1569,
   "status_counts": {
     "refuted": 48,
-    "supported": 885,
+    "supported": 888,
     "null": 84,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1205,
+    "derived_from": 1208,
     "refutes": 22,
-    "synthesizes": 280,
+    "synthesizes": 281,
     "narrows": 58
   },
   "theme_labels_ja": {
@@ -35385,7 +35385,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1037",
+          "exp_num": 1037,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1039",
+          "exp_num": 1039,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp1035",
@@ -35430,6 +35441,92 @@
           "exp_id": "Exp1032",
           "exp_num": 1032,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1037",
+          "exp_num": 1037,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1037",
+      "exp_num": 1037,
+      "title": "Left-18 Prefix & Right-18 Suffix Individual AR(1) Persistence Ranking (Stars Full Leaves)",
+      "headline": "Exp1037 (Layer-4 Pivot — Individual Affix AR(1) Persistence Ranking: Left-18 Prefixes & Right-18 Suffixes) In Exp1034 & Exp1036, MS 408 Stars' longest paragraph-to-paragraph memory lived in the affix dials",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 332",
+      "script": "src/exp1037_left18_and_right18_individual_affix_ar1_persistence_ranking.py",
+      "parents": [
+        {
+          "exp_id": "Exp1034",
+          "exp_num": 1034,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1036",
+          "exp_num": 1036,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1038",
+          "exp_num": 1038,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1038",
+      "exp_num": 1038,
+      "title": "3-Way Latent AR(1) Coupling (Left-18 x Top-50 x Right-18) & Word-Count vs Paragraph-Entry Clock Decider",
+      "headline": "Exp1038 (Layer-4 Pivot — 3-Way Latent State Coupling [Left-18 x Top-50 x Right-18] & Physical Word-Count Clock vs Discrete Paragraph-Entry Clock Decider)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 332",
+      "script": "src/exp1038_3way_latent_ar1_coupling_and_word_vs_entry_clock_decider.py",
+      "parents": [
+        {
+          "exp_id": "Exp1037",
+          "exp_num": 1037,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1039",
+      "exp_num": 1039,
+      "title": "Calibrated M5b Leaf-Reset AR(1) 3-Dial 10D Closure (5-Seed Mean) & Residual Audit",
+      "headline": "Exp1039 (Layer-4 Pivot — Calibrated M5b Leaf-Reset AR(1) 3-Dial Closure & Residual Audit) In Exp1034, M5_LeafReset_AR1_3Dial won #1 on 10D (d_10D=1.074), with two remaining calibration",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 332",
+      "script": "src/exp1039_calibrated_m5b_leaf_reset_ar1_3dial_10d_closure_and_residuals.py",
+      "parents": [
+        {
+          "exp_id": "Exp1034",
+          "exp_num": 1034,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -49519,6 +49616,42 @@
       "target_num": 1034,
       "relation": "derived_from",
       "note": "[Layer-4 Pivot] Direct Stars full-leaf Lag-1..4 exponential decay (86D: z=+9.4/+4.5/+3.0/+2.3 -> phi=0.639, half-life=1.55 paras; R18 phi=0.770) & M5_LeafReset_AR1_3Dial wins #1 on 10D (d=1.074, matching RV=+0.069, Spread=+0.015 & NMI=0.114)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1034",
+      "target": "Exp1037",
+      "source_num": 1034,
+      "target_num": 1037,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Individual affix AR(1) persistence ranking: Left-18 has 8/18 BH-FDR<0.05 (meanZ=+1.77 = 10x Top-50: NULL/cho/qok/sh/ok/ch/ot/she) & Right-18 has 4/18 (meanZ=+1.58 = 9x Top-50: r/ey/edy/in), proving AR(1) memory lives overwhelmingly in affixes",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1034",
+      "target": "Exp1039",
+      "source_num": 1034,
+      "target_num": 1039,
+      "relation": "synthesizes",
+      "note": "[Layer-4 Pivot Closure] Calibrated 5-seed M5b_Calibrated_AR1_3Dial breaks d_10D<1.00 (#1 at 0.996, matching RV=+0.062, Spread=0.000, RVconc=76%, NMI=0.113), pointing to coupled 3-way latent AR(1) as the final micro-residual",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1036",
+      "target": "Exp1037",
+      "source_num": 1036,
+      "target_num": 1037,
+      "relation": "derived_from",
+      "note": "Cited in Exp1037 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1037",
+      "target": "Exp1038",
+      "source_num": 1037,
+      "target_num": 1038,
+      "relation": "derived_from",
+      "note": "[3-Way Coupling & Entry Clock] All 3 dial pairs sync partially within leaves (R18<->T50 z=+16.8, L18<->T50 z=+9.3, L18<->R18 z=+4.7) while keeping ~80-90% dial-specific variance; Lag-2 decay is 100% invariant to intervening paragraph length (4/4 MW p=0.57..0.90, partial p=0.41..0.83) -> discrete paragraph-entry clock",
       "evidence_source": "curated"
     }
   ]

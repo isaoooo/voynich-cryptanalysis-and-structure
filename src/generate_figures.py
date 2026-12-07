@@ -28871,6 +28871,78 @@ def build_fig331_exp1034_1036(r1034: dict, r1035: dict, r1036: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig332_exp1037_1039(r1037: dict, r1038: dict, r1039: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 332: Left/Right Affix AR(1) Persistence (exp1037), 3-Way Latent Coupling & Entry-Clock Decider (exp1038) & M5b 10D Closure (exp1039)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 332 — Affix AR(1) BH-FDR (exp1037), 3-Way Coupling &amp; Entry Clock (exp1038) &amp; M5b Closure (exp1039)</text>')
+    lines.append('  <text x="28" y="53" class="note">Left-18 (8/18 BH-FDR, meanZ=+1.77) &amp; Right-18 (4/18, +1.58) are 9-10x stronger than Top-50; AR(1) ticks by PARAGRAPH COUNT (p=0.41..0.90 NULL on word len)!</text>')
+
+    # Panel A (Top-Left): Exp1037 Individual Affix Persistence (Left-18 vs Right-18 vs Top-50)
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1037: Persistent AR(1) Affixes (BH-FDR &lt; 0.05)</text>')
+    l18 = r1037["left_18_persistence"]
+    r18 = r1037["right_18_persistence"]
+    lines.append(f'  <text x="38" y="108" class="val" style="font-size:5.9px;fill:#2563eb">Left-18: {l18["n_lag1_bh_fdr_005"]}/18 BH-FDR (meanZ={l18["mean_lag1_z"]:+.2f}) | Right-18: {r18["n_lag1_bh_fdr_005"]}/18 ({r18["mean_lag1_z"]:+.2f}) vs Top50 +0.18!</text>')
+    top_aff = [(f"L:{r['affix']}", r["lag1_z"], "#2563eb") for r in l18["ranked"][:4]] + [(f"R:{r['affix']}", r["lag1_z"], "#d97706") for r in r18["ranked"][:3]]
+    for idx, (lbl, zv, col) in enumerate(top_aff):
+        yb = 118 + idx * 20
+        bw = max(6, min(145, int(zv / 4.0 * 145)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.8px">{lbl}</text>')
+        lines.append(f'  <rect x="98" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{104+bw}" y="{yb+9}" class="val" style="font-size:5.6px;fill:#0f172a">Lag-1 z={zv:+.2f} (BH-FDR &lt; 0.05)</text>')
+    lines.append('  <text x="38" y="264" class="note" style="font-size:5.8px">Affixes carry 9-10x stronger individual AR(1) persistence than Top-50 stems!</text>')
+
+    # Panel B (Bottom-Left): Exp1038 3-Way Latent Coupling & Word-Count vs Paragraph-Entry Clock
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1038: 3-Way Coupling &amp; Word vs Entry Clock</text>')
+    cp = r1038["three_way_latent_coupling"]
+    c_rows = [
+        ("R18 &lt;-&gt; T50 Mantel", cp["R18_vs_T50"]["mantel_perm_z"], f"r={cp['R18_vs_T50']['within_leaf_mantel_r']:+.3f} (z=+{cp['R18_vs_T50']['mantel_perm_z']:.1f}, PC1 |r|={cp['R18_vs_T50']['mean_abs_leaf_pc1_r']:.2f})", "#16a34a"),
+        ("L18 &lt;-&gt; T50 Mantel", cp["L18_vs_T50"]["mantel_perm_z"], f"r={cp['L18_vs_T50']['within_leaf_mantel_r']:+.3f} (z=+{cp['L18_vs_T50']['mantel_perm_z']:.1f}, Step r=+{cp['L18_vs_T50']['adj_step_spearman_r']:.2f})", "#2563eb"),
+        ("L18 &lt;-&gt; R18 Mantel", cp["L18_vs_R18"]["mantel_perm_z"], f"r={cp['L18_vs_R18']['within_leaf_mantel_r']:+.3f} (z=+{cp['L18_vs_R18']['mantel_perm_z']:.1f}, PC1 |r|={cp['L18_vs_R18']['mean_abs_leaf_pc1_r']:.2f})", "#d97706"),
+    ]
+    for idx, (lbl, zv, txt, col) in enumerate(c_rows):
+        yb = 318 + idx * 24
+        bw = max(6, min(110, int(zv / 18.0 * 110)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:5.9px">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+10}" class="val" style="font-size:5.5px;fill:#0f172a">{txt}</text>')
+    ck = r1038["word_count_vs_entry_clock"]
+    lines.append('  <line x1="38" y1="396" x2="440" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="38" y="414" class="val" style="font-size:6.2px;fill:#dc2626">Clock Test (Lag-2 cos vs Intervening Para Length):</text>')
+    lines.append(f'  <text x="38" y="432" class="axis" style="font-size:5.7px;fill:#0f172a">• L18: MW p={ck["L18"]["short_vs_long_mw_p"]:.2f} | T50: p={ck["T50"]["short_vs_long_mw_p"]:.2f} | R18: p={ck["R18"]["short_vs_long_mw_p"]:.2f} | 86D: p={ck["C86"]["short_vs_long_mw_p"]:.2f}</text>')
+    lines.append(f'  <text x="38" y="449" class="axis" style="font-size:5.7px;fill:#0f172a">• Partial rho(tokens): L18={ck["L18"]["partial_rho_tokens_ctrl_endlen"]:+.3f} (p={ck["L18"]["partial_p_tokens"]:.2f}), 86D={ck["C86"]["partial_rho_tokens_ctrl_endlen"]:+.3f} (p={ck["C86"]["partial_p_tokens"]:.2f})</text>')
+    lines.append('  <text x="38" y="468" class="val" style="font-size:5.8px;fill:#16a34a">4/4 NULL on word count -&gt; AR(1) ticks by DISCRETE PARAGRAPH ENTRY!</text>')
+
+    # Panel C (Right): Exp1039 Calibrated M5b 5-Seed 10D Closure
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1039: Calibrated M5b 10D Closure (5-Seed)</text>')
+    rk = r1039["ranked_systems_10d_final"][:6]
+    for idx, r in enumerate(rk):
+        yc = 116 + idx * 34
+        d10 = r["d_10d"]
+        bw = max(6, min(145, int(d10 / 1.7 * 145)))
+        col = "#0f172a" if idx == 0 else ("#16a34a" if idx == 1 else ("#2563eb" if idx == 2 else "#94a3b8"))
+        m = r["metrics"]
+        lines.append(f'  <text x="486" y="{yc}" class="val" style="font-size:6.0px;fill:{col}">#{idx} {r["system"]} (d_10D={d10:.3f})</text>')
+        lines.append(f'  <rect x="486" y="{yc+4}" width="{bw}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{492+bw}" y="{yc+12}" class="axis" style="font-size:5.3px;fill:#334155">RV={m["rv_boundary_exc"]:+.3f} Sp={m["spread_boundary_exc"]:+.3f} Conc={m["rv_mode_conc_pct"]:.0f}% NMI={m["pref_suf_nmi"]:.3f}</text>')
+    lines.append('  <line x1="482" y1="328" x2="882" y2="328" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="348" class="val" style="font-size:6.5px;fill:#16a34a">Key Synthesis (Exp1037-1039):</text>')
+    lines.append('  <text x="486" y="368" class="axis" style="font-size:5.9px;fill:#0f172a">1. M5b breaks d_10D &lt; 1.00 (0.996): RV=+0.062, Sp=0.000, Conc=76%,</text>')
+    lines.append('  <text x="486" y="383" class="axis" style="font-size:5.9px;fill:#0f172a">   NMI=0.113 vs MS 408 (+0.078, +0.020, 73%, 0.109).</text>')
+    lines.append('  <text x="486" y="401" class="axis" style="font-size:5.9px;fill:#0f172a">2. 3 dials share a partial latent state (R18&lt;-&gt;T50 z=+16.8) yet keep</text>')
+    lines.append('  <text x="486" y="416" class="axis" style="font-size:5.9px;fill:#0f172a">   ~80-90% dial-specific variance (L18&lt;-&gt;R18 r=+0.082).</text>')
+    lines.append('  <text x="486" y="434" class="axis" style="font-size:5.9px;fill:#0f172a">3. Memory decays per DISCRETE PARAGRAPH, NOT per elapsed word!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,039 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.212.0 (Exp1037-1039, Fig. 332): Affix AR(1) BH-FDR, 3-Way Latent Coupling, Entry-Count Clock &amp; M5b Closure.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29896,6 +29968,9 @@ def generate_figures() -> list[Path]:
     r1034 = json.loads((RESULTS_DIR / "exp1034_leaf_reset_ar1_3dial_10d_closure_and_half_life_phi.json").read_text(encoding="utf-8"))
     r1035 = json.loads((RESULTS_DIR / "exp1035_quire20_conjoint_bifolium_vs_same_leaf_ar1_memory_scope.json").read_text(encoding="utf-8"))
     r1036 = json.loads((RESULTS_DIR / "exp1036_cross_section_and_latin_lag1to4_phi_and_top50_bhfdr_showdown.json").read_text(encoding="utf-8"))
+    r1037 = json.loads((RESULTS_DIR / "exp1037_left18_and_right18_individual_affix_ar1_persistence_ranking.json").read_text(encoding="utf-8"))
+    r1038 = json.loads((RESULTS_DIR / "exp1038_3way_latent_ar1_coupling_and_word_vs_entry_clock_decider.json").read_text(encoding="utf-8"))
+    r1039 = json.loads((RESULTS_DIR / "exp1039_calibrated_m5b_leaf_reset_ar1_3dial_10d_closure_and_residuals.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -30229,6 +30304,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig329_exp1028_1030_1030exp_milestone_chaining_detrend_spread_and_w0_tag.svg", build_fig329_exp1028_1030(r1028, r1029, r1030)),
         (FIGURES_DIR / "fig330_exp1031_1033_330fig_milestone_smooth_vs_step_top50_and_10d_ar1.svg", build_fig330_exp1031_1033(r1031, r1032, r1033)),
         (FIGURES_DIR / "fig331_exp1034_1036_ar1_halflife_bifolium_scope_and_latin_top50_contrast.svg", build_fig331_exp1034_1036(r1034, r1035, r1036)),
+        (FIGURES_DIR / "fig332_exp1037_1039_affix_ar1_3way_coupling_entry_clock_and_m5b.svg", build_fig332_exp1037_1039(r1037, r1038, r1039)),
     ]
     written = []
     for path, content in outputs:

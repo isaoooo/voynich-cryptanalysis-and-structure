@@ -905,6 +905,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r1032 = load("exp1032_stars_top50_stem_lag1_chaining_anchors_vs_operators.json")
     r1034 = load("exp1034_leaf_reset_ar1_3dial_10d_closure_and_half_life_phi.json")
     r1035 = load("exp1035_quire20_conjoint_bifolium_vs_same_leaf_ar1_memory_scope.json")
+    r1037 = load("exp1037_left18_and_right18_individual_affix_ar1_persistence_ranking.json")
+    r1038 = load("exp1038_3way_latent_ar1_coupling_and_word_vs_entry_clock_decider.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2637,6 +2639,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1034_stars_full_leaf_86d_lag3_perm", "positive_claim", float(r1034["stars_lag1_to_lag4_decay"]["Combined_86D"]["lags"]["lag_3"]["p_greater"])),
         ("exp1035_stars_rv_gt_conjoint_same_mode_mw", "positive_claim", float(r1035["within_same_mode_86d_similarity"]["mw_p_rv_gt_conjoint"])),
         ("exp1035_stars_conjoint_vs_nonconjoint_same_mode_null", "null_control", float(r1035["within_same_mode_86d_similarity"]["mw_p_conjoint_vs_nonconjoint"])),
+        ("exp1037_left18_null_prefix_lag1_perm", "positive_claim", float(r1037["left_18_persistence"]["ranked"][0]["lag1_p"])),
+        ("exp1037_right18_r_suffix_lag1_perm", "positive_claim", float(r1037["right_18_persistence"]["ranked"][0]["lag1_p"])),
+        ("exp1038_3way_r18_t50_mantel_perm", "positive_claim", float(r1038["three_way_latent_coupling"]["R18_vs_T50"]["mantel_perm_p"])),
+        ("exp1038_3way_l18_t50_mantel_perm", "positive_claim", float(r1038["three_way_latent_coupling"]["L18_vs_T50"]["mantel_perm_p"])),
+        ("exp1038_3way_l18_r18_mantel_perm", "positive_claim", float(r1038["three_way_latent_coupling"]["L18_vs_R18"]["mantel_perm_p"])),
+        ("exp1038_clock_86d_wordlen_null", "null_control", float(r1038["word_count_vs_entry_clock"]["C86"]["partial_p_tokens"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

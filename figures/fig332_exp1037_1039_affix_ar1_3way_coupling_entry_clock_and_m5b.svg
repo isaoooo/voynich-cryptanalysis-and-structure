@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 332: Left/Right Affix AR(1) Persistence (exp1037), 3-Way Latent Coupling &amp; Entry-Clock Decider (exp1038) &amp; M5b 10D Closure (exp1039)">
+  <title>Figure 332: Left/Right Affix AR(1) Persistence (exp1037), 3-Way Latent Coupling &amp; Entry-Clock Decider (exp1038) &amp; M5b 10D Closure (exp1039)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 332 — Affix AR(1) BH-FDR (exp1037), 3-Way Coupling &amp; Entry Clock (exp1038) &amp; M5b Closure (exp1039)</text>
+  <text x="28" y="53" class="note">Left-18 (8/18 BH-FDR, meanZ=+1.77) &amp; Right-18 (4/18, +1.58) are 9-10x stronger than Top-50; AR(1) ticks by PARAGRAPH COUNT (p=0.41..0.90 NULL on word len)!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1037: Persistent AR(1) Affixes (BH-FDR &lt; 0.05)</text>
+  <text x="38" y="108" class="val" style="font-size:5.9px;fill:#2563eb">Left-18: 8/18 BH-FDR (meanZ=+1.77) | Right-18: 4/18 (+1.58) vs Top50 +0.18!</text>
+  <text x="38" y="127" class="axis" style="font-size:5.8px">L:NULL</text>
+  <rect x="98" y="118" width="138" height="10" rx="2" fill="#2563eb"/>
+  <text x="242" y="127" class="val" style="font-size:5.6px;fill:#0f172a">Lag-1 z=+3.82 (BH-FDR &lt; 0.05)</text>
+  <text x="38" y="147" class="axis" style="font-size:5.8px">L:cho</text>
+  <rect x="98" y="138" width="110" height="10" rx="2" fill="#2563eb"/>
+  <text x="214" y="147" class="val" style="font-size:5.6px;fill:#0f172a">Lag-1 z=+3.05 (BH-FDR &lt; 0.05)</text>
+  <text x="38" y="167" class="axis" style="font-size:5.8px">L:qok</text>
+  <rect x="98" y="158" width="110" height="10" rx="2" fill="#2563eb"/>
+  <text x="214" y="167" class="val" style="font-size:5.6px;fill:#0f172a">Lag-1 z=+3.04 (BH-FDR &lt; 0.05)</text>
+  <text x="38" y="187" class="axis" style="font-size:5.8px">L:sh</text>
+  <rect x="98" y="178" width="106" height="10" rx="2" fill="#2563eb"/>
+  <text x="210" y="187" class="val" style="font-size:5.6px;fill:#0f172a">Lag-1 z=+2.95 (BH-FDR &lt; 0.05)</text>
+  <text x="38" y="207" class="axis" style="font-size:5.8px">R:r</text>
+  <rect x="98" y="198" width="123" height="10" rx="2" fill="#d97706"/>
+  <text x="227" y="207" class="val" style="font-size:5.6px;fill:#0f172a">Lag-1 z=+3.41 (BH-FDR &lt; 0.05)</text>
+  <text x="38" y="227" class="axis" style="font-size:5.8px">R:ey</text>
+  <rect x="98" y="218" width="122" height="10" rx="2" fill="#d97706"/>
+  <text x="226" y="227" class="val" style="font-size:5.6px;fill:#0f172a">Lag-1 z=+3.38 (BH-FDR &lt; 0.05)</text>
+  <text x="38" y="247" class="axis" style="font-size:5.8px">R:edy</text>
+  <rect x="98" y="238" width="109" height="10" rx="2" fill="#d97706"/>
+  <text x="213" y="247" class="val" style="font-size:5.6px;fill:#0f172a">Lag-1 z=+3.01 (BH-FDR &lt; 0.05)</text>
+  <text x="38" y="264" class="note" style="font-size:5.8px">Affixes carry 9-10x stronger individual AR(1) persistence than Top-50 stems!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1038: 3-Way Coupling &amp; Word vs Entry Clock</text>
+  <text x="38" y="328" class="axis" style="font-size:5.9px">R18 &lt;-&gt; T50 Mantel</text>
+  <rect x="148" y="318" width="102" height="10" rx="2" fill="#16a34a"/>
+  <text x="256" y="328" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.287 (z=+16.8, PC1 |r|=0.42)</text>
+  <text x="38" y="352" class="axis" style="font-size:5.9px">L18 &lt;-&gt; T50 Mantel</text>
+  <rect x="148" y="342" width="56" height="10" rx="2" fill="#2563eb"/>
+  <text x="210" y="352" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.167 (z=+9.3, Step r=+0.29)</text>
+  <text x="38" y="376" class="axis" style="font-size:5.9px">L18 &lt;-&gt; R18 Mantel</text>
+  <rect x="148" y="366" width="28" height="10" rx="2" fill="#d97706"/>
+  <text x="182" y="376" class="val" style="font-size:5.5px;fill:#0f172a">r=+0.082 (z=+4.7, PC1 |r|=0.31)</text>
+  <line x1="38" y1="396" x2="440" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="38" y="414" class="val" style="font-size:6.2px;fill:#dc2626">Clock Test (Lag-2 cos vs Intervening Para Length):</text>
+  <text x="38" y="432" class="axis" style="font-size:5.7px;fill:#0f172a">• L18: MW p=0.90 | T50: p=0.66 | R18: p=0.57 | 86D: p=0.88</text>
+  <text x="38" y="449" class="axis" style="font-size:5.7px;fill:#0f172a">• Partial rho(tokens): L18=+0.052 (p=0.41), 86D=+0.043 (p=0.49)</text>
+  <text x="38" y="468" class="val" style="font-size:5.8px;fill:#16a34a">4/4 NULL on word count -&gt; AR(1) ticks by DISCRETE PARAGRAPH ENTRY!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1039: Calibrated M5b 10D Closure (5-Seed)</text>
+  <text x="486" y="116" class="val" style="font-size:6.0px;fill:#0f172a">#0 MS408_Real_Stars (d_10D=0.000)</text>
+  <rect x="486" y="120" width="6" height="9" rx="2" fill="#0f172a"/>
+  <text x="498" y="128" class="axis" style="font-size:5.3px;fill:#334155">RV=+0.078 Sp=+0.020 Conc=73% NMI=0.109</text>
+  <text x="486" y="150" class="val" style="font-size:6.0px;fill:#16a34a">#1 M5b_Calibrated_AR1_3Dial (d_10D=0.996)</text>
+  <rect x="486" y="154" width="84" height="9" rx="2" fill="#16a34a"/>
+  <text x="576" y="162" class="axis" style="font-size:5.3px;fill:#334155">RV=+0.062 Sp=+0.000 Conc=76% NMI=0.113</text>
+  <text x="486" y="184" class="val" style="font-size:6.0px;fill:#2563eb">#2 M5_LeafReset_AR1_3Dial (d_10D=1.115)</text>
+  <rect x="486" y="188" width="95" height="9" rx="2" fill="#2563eb"/>
+  <text x="587" y="196" class="axis" style="font-size:5.3px;fill:#334155">RV=+0.069 Sp=+0.015 Conc=36% NMI=0.114</text>
+  <text x="486" y="218" class="val" style="font-size:6.0px;fill:#94a3b8">#3 M4_Null_OpenSpread_Drift (d_10D=1.146)</text>
+  <rect x="486" y="222" width="97" height="9" rx="2" fill="#94a3b8"/>
+  <text x="589" y="230" class="axis" style="font-size:5.3px;fill:#334155">RV=+0.060 Sp=+0.061 Conc=73% NMI=0.007</text>
+  <text x="486" y="252" class="val" style="font-size:6.0px;fill:#94a3b8">#4 M1_Unified_3Dial_LeafTraj (d_10D=1.332)</text>
+  <rect x="486" y="256" width="113" height="9" rx="2" fill="#94a3b8"/>
+  <text x="605" y="264" class="axis" style="font-size:5.3px;fill:#334155">RV=+0.056 Sp=-0.025 Conc=36% NMI=0.005</text>
+  <text x="486" y="286" class="val" style="font-size:6.0px;fill:#94a3b8">#5 M2_Null_IndepParas_ModeLock (d_10D=1.412)</text>
+  <rect x="486" y="290" width="120" height="9" rx="2" fill="#94a3b8"/>
+  <text x="612" y="298" class="axis" style="font-size:5.3px;fill:#334155">RV=+0.028 Sp=-0.004 Conc=73% NMI=0.005</text>
+  <line x1="482" y1="328" x2="882" y2="328" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="348" class="val" style="font-size:6.5px;fill:#16a34a">Key Synthesis (Exp1037-1039):</text>
+  <text x="486" y="368" class="axis" style="font-size:5.9px;fill:#0f172a">1. M5b breaks d_10D &lt; 1.00 (0.996): RV=+0.062, Sp=0.000, Conc=76%,</text>
+  <text x="486" y="383" class="axis" style="font-size:5.9px;fill:#0f172a">   NMI=0.113 vs MS 408 (+0.078, +0.020, 73%, 0.109).</text>
+  <text x="486" y="401" class="axis" style="font-size:5.9px;fill:#0f172a">2. 3 dials share a partial latent state (R18&lt;-&gt;T50 z=+16.8) yet keep</text>
+  <text x="486" y="416" class="axis" style="font-size:5.9px;fill:#0f172a">   ~80-90% dial-specific variance (L18&lt;-&gt;R18 r=+0.082).</text>
+  <text x="486" y="434" class="axis" style="font-size:5.9px;fill:#0f172a">3. Memory decays per DISCRETE PARAGRAPH, NOT per elapsed word!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,039 experiments).</text>
+  <text x="28" y="505" class="note">v15.212.0 (Exp1037-1039, Fig. 332): Affix AR(1) BH-FDR, 3-Way Latent Coupling, Entry-Count Clock &amp; M5b Closure.</text>
+</svg>
