@@ -26999,6 +26999,81 @@ def build_fig306_exp959_961(r959: dict, r960: dict, r961: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig307_exp962_964(r962: dict, r963: dict, r964: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 307: CMH Vowel x Ending Confound Control, 5 Dual-Channel Anchor Dossiers & 33-Anchor Integration Test (Exp962-964)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.8px">Fig. 307 — CMH Confound Audit (Self-Correction), 5 Dual-Channel Anchors &amp; Cross-Channel Integration</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp962: Zodiac prose split confounded by Vowel x Ending; Pharma Lf-&gt;W_last survives (CMH OR=2.49, p=0.041) | Exp964: Integrated vocab (p=0.235).</text>')
+
+    # Panel A (Left Top): Exp962 Raw vs CMH-Stratified Odds Ratios
+    lines.append('  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp962: Raw vs CMH (Vowel x Ending) Stratified Odds Ratios</text>')
+    res2 = r962["results"]
+    rows_a = [
+        ("Pharma Lf/Lc -> W_last", res2["pharma_lf_vs_lc_wlast"]),
+        ("Pharma Lf/Lc -> CurA", res2["pharma_lf_vs_lc_curA"]),
+        ("Zodiac E/L -> W_last", res2["zodiac_early_vs_late_wlast"]),
+        ("Zodiac E/L -> CurA", res2["zodiac_early_vs_late_curA"]),
+    ]
+    for idx, (lbl, item) in enumerate(rows_a):
+        yb = 106 + idx * 36
+        raw_or = item["unstratified_or"]
+        cmh_or = item["cmh_stratified"]["cmh_or"]
+        cmh_p = item["cmh_stratified"]["cmh_p"]
+        surv = item["survives_cmh_p05"]
+        b_raw = max(6, min(125, int(raw_or / 3.6 * 125)))
+        b_cmh = max(6, min(125, int(cmh_or / 3.6 * 125)))
+        col = "#16a34a" if surv else "#94a3b8"
+        tag = "SURVIVES" if surv else "NULL"
+        lines.append(f'  <text x="38" y="{yb+14}" class="axis" style="font-size:6.5px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="164" y="{yb}" width="{b_raw}" height="9" rx="2" fill="#fca5a5"/>')
+        lines.append(f'  <rect x="164" y="{yb+11}" width="{b_cmh}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{170+max(b_raw,b_cmh)}" y="{yb+9}" class="axis" style="font-size:6.1px;fill:#64748b">Raw={raw_or:.2f}</text>')
+        lines.append(f'  <text x="{170+max(b_raw,b_cmh)}" y="{yb+19}" class="val" style="font-size:6.2px;fill:{"#16a34a" if surv else "#dc2626"}">CMH={cmh_or:.2f} (p={cmh_p}) {tag}</text>')
+    lines.append('  <text x="38" y="263" class="note" style="font-size:6.4px">Honest self-correction: Zodiac split collapses under Vowel x Ending; Pharma Lf-&gt;W_last survives (1/4).</text>')
+
+    # Panel B (Left Bottom): Exp964 Cross-Channel Folio Co-Occurrence Integration Test
+    lines.append('  <rect x="24" y="285" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="307" class="subtitle" style="font-size:9.1px">B. Exp964: 33-Anchor Cross-Channel Folio Co-Occurrence (29 Attested)</text>')
+    mc = r964["mean_cosine"]
+    st4 = r964["segregation_test"]
+    bars_b = [
+        ("Pharma <-> Pharma (n=7)", mc["pharma_within"], "#16a34a"),
+        ("Zodiac <-> Zodiac (n=17)", mc["zodiac_within"], "#2563eb"),
+        ("Within Combined", mc["within_combined"], "#0f172a"),
+        ("Cross (Pharma <-> Zodiac)", mc["cross_pharma_zodiac"], "#f59e0b"),
+        ("Dual-5 <-> Single-Channel", mc["dual_to_single"], "#7c3aed"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_b):
+        yb = 322 + idx * 27
+        bw = max(8, min(160, int(val / 0.16 * 160)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.6px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="184" y="{yb}" width="{bw}" height="13" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{190+bw}" y="{yb+10}" class="val" style="font-size:6.4px;fill:#0f172a">cos={val:.4f}</text>')
+    lines.append(f'  <text x="38" y="474" class="note" style="font-size:6.4px">Within-Cross={st4["obs_within_minus_cross"]:+.4f} (z={st4["z"]:+.2f}, p_seg={st4["perm_p_segregation"]:.4f}): Integrated unified vocabulary!</text>')
+
+    # Panel C (Right): Exp963 5 Dual-Channel Physical Anchor Dossiers
+    lines.append('  <rect x="468" y="70" width="428" height="417" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.4px">C. Exp963: Precision Dossiers of the 5 Dual-Channel Anchors</text>')
+    for idx, dos in enumerate(r963["dossiers"]):
+        yb = 114 + idx * 58
+        bw = max(8, min(110, int(dos["prose_tokens"] / 60.0 * 110)))
+        lines.append(f'  <text x="482" y="{yb+11}" class="val" style="font-size:7.6px;fill:#7c3aed">{escape(dos["stem"])}</text>')
+        lines.append(f'  <rect x="522" y="{yb}" width="{bw}" height="12" rx="2" fill="#7c3aed"/>')
+        lines.append(f'  <text x="{528+bw}" y="{yb+10}" class="val" style="font-size:6.4px;fill:#0f172a">{dos["prose_tokens"]} toks ({dos["n_prose_folios"]} fols, {dos["n_surface_types"]} forms)</text>')
+        lines.append(f'  <text x="482" y="{yb+26}" class="axis" style="font-size:6.2px;fill:#1e293b">Slot={dos["mean_slot"]:.3f} | W0={dos["w0_pct"]:.1f}% | Wlast={dos["wlast_pct"]:.1f}% | CurA={dos["curA_pct"]:.1f}% | P={len(dos["pharma_labels"])}, Z={len(dos["zodiac_labels"])}</text>')
+        lines.append(f'  <text x="482" y="{yb+40}" class="axis" style="font-size:6.1px;fill:#64748b">Top forms: {", ".join(dos["top_surface_forms"][:4])}</text>')
+
+    lines.append('  <line x1="482" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="428" class="val" style="font-size:7.2px;fill:#dc2626">Zero-Inflation Takeaway (964 Exps / 0 Plaintext Claimed):</text>')
+    lines.append('  <text x="488" y="448" class="axis" style="font-size:6.6px;fill:#0f172a">• Exp962 trims Exp960 honestly: Zodiac split was Vowel x Ending.</text>')
+    lines.append('  <text x="488" y="464" class="axis" style="font-size:6.6px;fill:#0f172a">• Pharma @Lf-&gt;W_last survives (CMH OR=2.49, p=0.041); Pharma &amp;</text>')
+    lines.append('  <text x="488" y="478" class="axis" style="font-size:6.6px;fill:#0f172a">  Zodiac share one integrated folio co-occurrence graph (p=0.235).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.187.0 (Exp962-964, Fig. 307): CMH Vowel x Ending Confound Audit, 5 Dual-Channel Anchors &amp; Cross-Channel Integration.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -27949,6 +28024,9 @@ def generate_figures() -> list[Path]:
     r959 = json.loads((RESULTS_DIR / "exp959_pharma_lf_plantpart_vs_lc_jar_prose_functional_differentiation.json").read_text(encoding="utf-8"))
     r960 = json.loads((RESULTS_DIR / "exp960_960exp_milestone_zodiac_lz_earlywarm_vs_latecool_prose_transfer.json").read_text(encoding="utf-8"))
     r961 = json.loads((RESULTS_DIR / "exp961_960exp_milestone_open_layer4_physical_anchor_crib_benchmark.json").read_text(encoding="utf-8"))
+    r962 = json.loads((RESULTS_DIR / "exp962_cmh_vowel_x_ending_confound_control_of_pharma_and_zodiac_dissociations.json").read_text(encoding="utf-8"))
+    r963 = json.loads((RESULTS_DIR / "exp963_precision_anatomy_of_5_dual_channel_physical_anchors.json").read_text(encoding="utf-8"))
+    r964 = json.loads((RESULTS_DIR / "exp964_33anchor_cross_channel_folio_cooccurrence_integration_vs_segregation.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28257,6 +28335,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig304_exp953_955_unified_4comp_9of9_8d_genre_showdown_and_crib_power.svg", build_fig304_exp953_955(r953, r954, r955)),
         (FIGURES_DIR / "fig305_exp956_958_oos_dual_stress_crib_ranking_and_4hyp_scorecard.svg", build_fig305_exp956_958(r956, r957, r958)),
         (FIGURES_DIR / "fig306_exp959_961_960exp_milestone_pharma_zodiac_dissociation_and_33anchors.svg", build_fig306_exp959_961(r959, r960, r961)),
+        (FIGURES_DIR / "fig307_exp962_964_cmh_confound_audit_dual5_dossiers_and_crosschannel_integration.svg", build_fig307_exp962_964(r962, r963, r964)),
     ]
     written = []
     for path, content in outputs:

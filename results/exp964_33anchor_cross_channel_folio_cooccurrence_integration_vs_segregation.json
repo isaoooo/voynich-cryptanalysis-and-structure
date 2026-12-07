@@ -1,0 +1,26 @@
+{
+  "experiment": "Exp964_33Anchor_Cross_Channel_Folio_CoOccurrence_Integration_vs_Segregation",
+  "counts_in_prose": {
+    "pharma_only": 7,
+    "zodiac_only": 17,
+    "dual_channel": 5,
+    "total": 29
+  },
+  "mean_cosine": {
+    "pharma_within": 0.1348,
+    "zodiac_within": 0.1227,
+    "within_combined": 0.1243,
+    "cross_pharma_zodiac": 0.1113,
+    "dual_to_single": 0.119
+  },
+  "segregation_test": {
+    "obs_within_minus_cross": 0.0131,
+    "null_mean": 0.0001,
+    "null_sd": 0.0182,
+    "z": 0.71,
+    "perm_p_segregation": 0.2349,
+    "perm_p_two_sided": 0.4888,
+    "verdict": "INTEGRATED_UNIFIED_VOCAB (NULL segregation)"
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,0 +1,296 @@
+{
+  "experiment": "Exp963_Precision_Anatomy_of_5_Dual_Channel_Physical_Anchors",
+  "dual5_stems": [
+    "ees",
+    "eod",
+    "eol",
+    "eos",
+    "kee"
+  ],
+  "dossiers": [
+    {
+      "stem": "ees",
+      "prose_tokens": 43,
+      "n_prose_folios": 33,
+      "n_surface_types": 14,
+      "n_prefixes": 10,
+      "n_suffixes": 4,
+      "curA_pct": 23.3,
+      "mean_slot": 0.393,
+      "w0_pct": 25.6,
+      "wlast_pct": 2.3,
+      "l0_pct": 7.0,
+      "sections": {
+        "H": 16,
+        "T": 6,
+        "B": 2,
+        "C": 2,
+        "P": 1,
+        "S": 16
+      },
+      "top_prefixes": {
+        "ok": 12,
+        "o": 9,
+        "qok": 9,
+        "ot": 4
+      },
+      "top_suffixes": {
+        "BARE": 38,
+        "hy": 3,
+        "y": 1,
+        "hey": 1
+      },
+      "top_surface_forms": [
+        "oees",
+        "okees",
+        "qokees",
+        "otees",
+        "choees"
+      ],
+      "top_left_neighbors": [
+        "or",
+        "sheey",
+        "cheey"
+      ],
+      "top_right_neighbors": [
+        "aiin",
+        "al",
+        "cheol"
+      ],
+      "pharma_labels": [
+        "f89v2:@Lc:choeesy"
+      ],
+      "zodiac_labels": [
+        "f70v2:okees",
+        "f72v1:oees"
+      ]
+    },
+    {
+      "stem": "eod",
+      "prose_tokens": 27,
+      "n_prose_folios": 22,
+      "n_surface_types": 15,
+      "n_prefixes": 6,
+      "n_suffixes": 6,
+      "curA_pct": 44.4,
+      "mean_slot": 0.444,
+      "w0_pct": 11.1,
+      "wlast_pct": 3.7,
+      "l0_pct": 14.8,
+      "sections": {
+        "H": 9,
+        "P": 6,
+        "S": 12
+      },
+      "top_prefixes": {
+        "ot": 8,
+        "qok": 8,
+        "she": 5,
+        "ok": 4
+      },
+      "top_suffixes": {
+        "BARE": 13,
+        "ar": 5,
+        "ain": 4,
+        "al": 3
+      },
+      "top_surface_forms": [
+        "qokeod",
+        "oteodar",
+        "oteod",
+        "sheeod",
+        "okeodain"
+      ],
+      "top_left_neighbors": [
+        "k",
+        "qoteol",
+        "ochor"
+      ],
+      "top_right_neighbors": [
+        "s",
+        "aldydy",
+        "orain"
+      ],
+      "pharma_labels": [
+        "f99v:@Lf:okeodor"
+      ],
+      "zodiac_labels": [
+        "f72v2:oteodar",
+        "f72v1:oteod",
+        "f73v:okeod"
+      ]
+    },
+    {
+      "stem": "eol",
+      "prose_tokens": 11,
+      "n_prose_folios": 10,
+      "n_surface_types": 9,
+      "n_prefixes": 5,
+      "n_suffixes": 3,
+      "curA_pct": 36.4,
+      "mean_slot": 0.582,
+      "w0_pct": 0.0,
+      "wlast_pct": 18.2,
+      "l0_pct": 0.0,
+      "sections": {
+        "H": 2,
+        "S": 2,
+        "T": 2,
+        "B": 2,
+        "P": 3
+      },
+      "top_prefixes": {
+        "ok": 5,
+        "she": 2,
+        "ot": 2,
+        "qok": 1
+      },
+      "top_suffixes": {
+        "y": 6,
+        "dy": 4,
+        "or": 1
+      },
+      "top_surface_forms": [
+        "okeoly",
+        "sheeoly",
+        "oteoly",
+        "okeolor",
+        "sheeoldy"
+      ],
+      "top_left_neighbors": [
+        "sodaiin",
+        "oteol",
+        "qokeol"
+      ],
+      "top_right_neighbors": [
+        "qoor",
+        "ykeey",
+        "qokaly"
+      ],
+      "pharma_labels": [
+        "f99r:@Lf:okeoly"
+      ],
+      "zodiac_labels": [
+        "f70v2:okeoly",
+        "f71r:oteolar",
+        "f72v2:okeoldy",
+        "f72v1:oteoly",
+        "f72v1:okeoly",
+        "f73v:qokeoly"
+      ]
+    },
+    {
+      "stem": "eos",
+      "prose_tokens": 25,
+      "n_prose_folios": 21,
+      "n_surface_types": 6,
+      "n_prefixes": 6,
+      "n_suffixes": 1,
+      "curA_pct": 50.0,
+      "mean_slot": 0.462,
+      "w0_pct": 8.0,
+      "wlast_pct": 4.0,
+      "l0_pct": 12.0,
+      "sections": {
+        "T": 1,
+        "H": 10,
+        "S": 7,
+        "A": 1,
+        "P": 6
+      },
+      "top_prefixes": {
+        "ot": 7,
+        "che": 6,
+        "qok": 6,
+        "ok": 4
+      },
+      "top_suffixes": {
+        "BARE": 25
+      },
+      "top_surface_forms": [
+        "oteos",
+        "cheeos",
+        "qokeos",
+        "okeos",
+        "sheeos"
+      ],
+      "top_left_neighbors": [
+        "oteey",
+        "qotchol",
+        "okeeos"
+      ],
+      "top_right_neighbors": [
+        "aiin",
+        "roloty",
+        "sheey"
+      ],
+      "pharma_labels": [
+        "f102v2:@Lf:okeos"
+      ],
+      "zodiac_labels": [
+        "f70v2:oteosal",
+        "f71r:oteos",
+        "f72v3:sheeos",
+        "f73r:okeos",
+        "f73v:okeos"
+      ]
+    },
+    {
+      "stem": "kee",
+      "prose_tokens": 53,
+      "n_prose_folios": 36,
+      "n_surface_types": 11,
+      "n_prefixes": 3,
+      "n_suffixes": 6,
+      "curA_pct": 39.6,
+      "mean_slot": 0.422,
+      "w0_pct": 13.2,
+      "wlast_pct": 1.9,
+      "l0_pct": 13.2,
+      "sections": {
+        "H": 13,
+        "B": 5,
+        "T": 1,
+        "C": 1,
+        "P": 12,
+        "S": 21
+      },
+      "top_prefixes": {
+        "BARE": 32,
+        "y": 20,
+        "d": 1
+      },
+      "top_suffixes": {
+        "ol": 23,
+        "or": 12,
+        "edy": 10,
+        "ar": 6
+      },
+      "top_surface_forms": [
+        "keeol",
+        "ykeeol",
+        "keeor",
+        "keeedy",
+        "ykeeor"
+      ],
+      "top_left_neighbors": [
+        "o",
+        "ol",
+        "chey"
+      ],
+      "top_right_neighbors": [
+        "okeey",
+        "chedy",
+        "checkhy"
+      ],
+      "pharma_labels": [
+        "f99r:@Lf:skeeal"
+      ],
+      "zodiac_labels": [
+        "f72v2:ykeeor",
+        "f73v:ykeear"
+      ]
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

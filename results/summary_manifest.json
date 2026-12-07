@@ -1,5 +1,5 @@
 {
-  "version": "15.186.0",
+  "version": "15.187.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1149,6 +1149,9 @@
     "exp959_pharma_lf_wlast_or": 3.29,
     "exp960_zodiac_early_wlast_or": 2.821,
     "exp961_union_physical_anchors": 33,
+    "exp962_pharma_wlast_cmh_or": 2.491,
+    "exp963_dual5_kee_tokens": 53,
+    "exp964_cross_channel_seg_p": 0.2349,
     "audit_positive_claims_surviving_bh_fdr_005": 1146
   }
 }

@@ -839,6 +839,9 @@ def sync_paper_numbers() -> Path:
     r959 = load("exp959_pharma_lf_plantpart_vs_lc_jar_prose_functional_differentiation.json")
     r960 = load("exp960_960exp_milestone_zodiac_lz_earlywarm_vs_latecool_prose_transfer.json")
     r961 = load("exp961_960exp_milestone_open_layer4_physical_anchor_crib_benchmark.json")
+    r962 = load("exp962_cmh_vowel_x_ending_confound_control_of_pharma_and_zodiac_dissociations.json")
+    r963 = load("exp963_precision_anatomy_of_5_dual_channel_physical_anchors.json")
+    r964 = load("exp964_33anchor_cross_channel_folio_cooccurrence_integration_vs_segregation.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1845,6 +1848,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineFiveNineLfWlastOr}}{{{r959['tests_lf_vs_lc']['wlast_or']:.2f}}}",
         f"\\newcommand{{\\ExpNineSixZeroZodWlastOr}}{{{r960['tests_early_vs_late']['wlast_or']:.2f}}}",
         f"\\newcommand{{\\ExpNineSixOneUnionAnchors}}{{{r961['counts']['unique_union_anchors']}}}",
+        f"\\newcommand{{\\ExpNineSixTwoPharmaCmhOr}}{{{r962['results']['pharma_lf_vs_lc_wlast']['cmh_stratified']['cmh_or']:.2f}}}",
+        f"\\newcommand{{\\ExpNineSixThreeKeeTokens}}{{{r963['dossiers'][4]['prose_tokens']}}}",
+        f"\\newcommand{{\\ExpNineSixFourSegP}}{{{r964['segregation_test']['perm_p_segregation']:.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

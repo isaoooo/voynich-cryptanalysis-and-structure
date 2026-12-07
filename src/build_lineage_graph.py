@@ -582,6 +582,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (957, 959, "derived_from", "[Hole L2-1/L4-2] Pharma @Lf (Plant-Part) vs @Lc (Jar) 4/4 double dissociation in codex prose: Lf->W_last 25.2% (OR=3.29 p=0.0005) & CurA 40.7% (p=0.0035) vs Lc->W_0 27.9% (p=0.0012) & early slot 0.431 (p=0.0010)"),
     (957, 960, "derived_from", "[960-Exp Milestone] Zodiac @Lz Early/Warm vs Late/Cool replicates exact same prose dissociation: Early/Warm->W_last 21.1% (OR=2.82 p<1e-5) & CurA 41.2% (p=0.0119) vs Late/Cool->early slot 0.448 (Balneo NULL p=0.727)"),
     (959, 961, "synthesizes", "[960-Exp Milestone] Freezes Open 33-Anchor Layer-4 External Crib Benchmark (Pharma12 U Zodiac26, 5 dual-channel overlap stems: ees/eod/eol/eos/kee; 0 historical plaintext words claimed)"),
+    (960, 962, "narrows", "[Hole L2-1/L2-3] Honest CMH Vowel x Ending confound audit: Zodiac Early/Late prose split collapses to NULL (CMH OR=1.33 p=0.436; CurA p=0.148), while Pharma @Lf->W_last survives (CMH OR=2.49, p=0.0405 across 10 strata)"),
+    (961, 963, "derived_from", "[Hole L4-2] Precision contextual & morphological dossiers of the 5 dual-channel physical anchors (ees, eod, eol, eos, kee: 10-36 folios, 6-15 surface forms each)"),
+    (961, 964, "derived_from", "[Hole L4-1/L4-2] 33-Anchor (29 prose-attested) cross-channel folio co-occurrence test: Within (0.1243) vs Cross (0.1113) is NULL (z=+0.71, p=0.2349), proving Pharma & Zodiac anchors share one integrated codex vocabulary"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

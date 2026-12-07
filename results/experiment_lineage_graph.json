@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 961,
-  "n_edges": 1438,
+  "n_nodes": 964,
+  "n_edges": 1442,
   "status_counts": {
     "refuted": 48,
-    "supported": 812,
-    "null": 82,
+    "supported": 814,
+    "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1109,
+    "derived_from": 1112,
     "refutes": 22,
     "synthesizes": 261,
-    "narrows": 46
+    "narrows": 47
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -32657,6 +32657,11 @@
           "exp_id": "Exp961",
           "exp_num": 961,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp962",
+          "exp_num": 962,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32691,6 +32696,11 @@
           "exp_id": "Exp961",
           "exp_num": 961,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp962",
+          "exp_num": 962,
+          "relation": "narrows"
         }
       ]
     },
@@ -32728,6 +32738,92 @@
           "exp_id": "Exp960",
           "exp_num": 960,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp963",
+          "exp_num": 963,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp964",
+          "exp_num": 964,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp962",
+      "exp_num": 962,
+      "title": "Exp962_CMH_Vowel_x_Ending_Confound_Control_of_Pharma_and_Zodiac_Dissociations",
+      "headline": "Exp962 ([Hole L2-1 / L2-3]): Honest Confound Control of Exp959/960's Parallel Pharma (@Lf/@Lc) & Zodiac (Early/Late) Dissociations via Stratified CMH",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "null",
+      "status_reason": "Primary positive claim(s) did not survive BH-FDR < 0.05 (0/1)",
+      "figure": "Fig. 307",
+      "script": "src/exp962_cmh_vowel_x_ending_confound_control_of_pharma_and_zodiac_dissociations.py",
+      "parents": [
+        {
+          "exp_id": "Exp959",
+          "exp_num": 959,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp960",
+          "exp_num": 960,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp963",
+      "exp_num": 963,
+      "title": "Exp963_Precision_Anatomy_of_5_Dual_Channel_Physical_Anchors",
+      "headline": "Exp963 ([Hole L4-2]): Precision Contextual & Morphological Anatomy of the 5 Dual-Channel Physical Anchor Stems (`ees, eod, eol, eos, kee`)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 307",
+      "script": "src/exp963_precision_anatomy_of_5_dual_channel_physical_anchors.py",
+      "parents": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp964",
+      "exp_num": 964,
+      "title": "Exp964_33Anchor_Cross_Channel_Folio_CoOccurrence_Integration_vs_Segregation",
+      "headline": "Exp964 ([Hole L4-1 / L4-2]): Cross-Channel Folio Co-Occurrence Graph Test on the 33-Anchor Layer-4 Benchmark (Pharma-Only vs Zodiac-Only Integration",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 307",
+      "script": "src/exp964_33anchor_cross_channel_folio_cooccurrence_integration_vs_segregation.py",
+      "parents": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -45668,6 +45764,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp959",
+      "target": "Exp962",
+      "source_num": 959,
+      "target_num": 962,
+      "relation": "derived_from",
+      "note": "Cited in Exp962 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp960",
       "target": "Exp961",
       "source_num": 960,
@@ -45675,6 +45780,33 @@
       "relation": "synthesizes",
       "note": "Cited in Exp961 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp960",
+      "target": "Exp962",
+      "source_num": 960,
+      "target_num": 962,
+      "relation": "narrows",
+      "note": "[Hole L2-1/L2-3] Honest CMH Vowel x Ending confound audit: Zodiac Early/Late prose split collapses to NULL (CMH OR=1.33 p=0.436; CurA p=0.148), while Pharma @Lf->W_last survives (CMH OR=2.49, p=0.0405 across 10 strata)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp961",
+      "target": "Exp963",
+      "source_num": 961,
+      "target_num": 963,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] Precision contextual & morphological dossiers of the 5 dual-channel physical anchors (ees, eod, eol, eos, kee: 10-36 folios, 6-15 surface forms each)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp961",
+      "target": "Exp964",
+      "source_num": 961,
+      "target_num": 964,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] 33-Anchor (29 prose-attested) cross-channel folio co-occurrence test: Within (0.1243) vs Cross (0.1113) is NULL (z=+0.71, p=0.2349), proving Pharma & Zodiac anchors share one integrated codex vocabulary",
+      "evidence_source": "curated"
     }
   ]
 }

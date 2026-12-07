@@ -1,0 +1,52 @@
+{
+  "experiment": "Exp962_CMH_Vowel_x_Ending_Confound_Control_of_Pharma_and_Zodiac_Dissociations",
+  "stratification": "Stem Vowel Class (V_e_only / V_ao_only / V_mixed / V_none) x Surface Ending (y / rl / nm / other)",
+  "results": {
+    "pharma_lf_vs_lc_wlast": {
+      "unstratified_or": 3.29,
+      "unstratified_p": 0.00049,
+      "cmh_stratified": {
+        "n_informative_strata": 10,
+        "cmh_or": 2.491,
+        "cmh_chi2": 4.195,
+        "cmh_p": 0.04054
+      },
+      "survives_cmh_p05": true
+    },
+    "pharma_lf_vs_lc_curA": {
+      "unstratified_or": 2.125,
+      "unstratified_p": 0.00355,
+      "cmh_stratified": {
+        "n_informative_strata": 10,
+        "cmh_or": 2.016,
+        "cmh_chi2": 3.657,
+        "cmh_p": 0.05582
+      },
+      "survives_cmh_p05": false
+    },
+    "zodiac_early_vs_late_wlast": {
+      "unstratified_or": 2.821,
+      "unstratified_p": 2.4563e-08,
+      "cmh_stratified": {
+        "n_informative_strata": 9,
+        "cmh_or": 1.33,
+        "cmh_chi2": 0.607,
+        "cmh_p": 0.43597
+      },
+      "survives_cmh_p05": false
+    },
+    "zodiac_early_vs_late_curA": {
+      "unstratified_or": 1.402,
+      "unstratified_p": 0.01191,
+      "cmh_stratified": {
+        "n_informative_strata": 9,
+        "cmh_or": 0.662,
+        "cmh_chi2": 2.09,
+        "cmh_p": 0.14824
+      },
+      "survives_cmh_p05": false
+    }
+  },
+  "n_surviving_of_4": 1,
+  "historical_plaintext_words_claimed": 0
+}

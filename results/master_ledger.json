@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 961,
+  "n_experiments_indexed": 964,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26866,6 +26866,75 @@
       "title": "Exp961_960Exp_Milestone_Open_Layer4_Physical_Anchor_Crib_Benchmark",
       "headline": "Exp961 ([960-Experiment Milestone — Hole L4-2]): Open 38-Anchor Layer-4 External Crib Verification Benchmark (`#1 Pharma 12` + `#2 Zodiac 26`)",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 962,
+      "exp_id": "Exp962",
+      "script": "src/exp962_cmh_vowel_x_ending_confound_control_of_pharma_and_zodiac_dissociations.py",
+      "result_json": "results/exp962_cmh_vowel_x_ending_confound_control_of_pharma_and_zodiac_dissociations.json",
+      "figure": "Fig. 307",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "null",
+      "status_reason": "Primary positive claim(s) did not survive BH-FDR < 0.05 (0/1)",
+      "title": "Exp962_CMH_Vowel_x_Ending_Confound_Control_of_Pharma_and_Zodiac_Dissociations",
+      "headline": "Exp962 ([Hole L2-1 / L2-3]): Honest Confound Control of Exp959/960's Parallel Pharma (@Lf/@Lc) & Zodiac (Early/Late) Dissociations via Stratified CMH",
+      "fdr_tests": [
+        {
+          "test_id": "exp962_pharma_lf_vs_lc_wlast_cmh_stratified",
+          "role": "positive_claim",
+          "raw_p": 0.04054,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp962_zodiac_early_vs_late_wlast_cmh_confound_null",
+          "role": "null_control",
+          "raw_p": 0.43597,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 963,
+      "exp_id": "Exp963",
+      "script": "src/exp963_precision_anatomy_of_5_dual_channel_physical_anchors.py",
+      "result_json": "results/exp963_precision_anatomy_of_5_dual_channel_physical_anchors.json",
+      "figure": "Fig. 307",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp963_Precision_Anatomy_of_5_Dual_Channel_Physical_Anchors",
+      "headline": "Exp963 ([Hole L4-2]): Precision Contextual & Morphological Anatomy of the 5 Dual-Channel Physical Anchor Stems (`ees, eod, eol, eos, kee`)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 964,
+      "exp_id": "Exp964",
+      "script": "src/exp964_33anchor_cross_channel_folio_cooccurrence_integration_vs_segregation.py",
+      "result_json": "results/exp964_33anchor_cross_channel_folio_cooccurrence_integration_vs_segregation.json",
+      "figure": "Fig. 307",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp964_33Anchor_Cross_Channel_Folio_CoOccurrence_Integration_vs_Segregation",
+      "headline": "Exp964 ([Hole L4-1 / L4-2]): Cross-Channel Folio Co-Occurrence Graph Test on the 33-Anchor Layer-4 Benchmark (Pharma-Only vs Zodiac-Only Integration",
+      "fdr_tests": [
+        {
+          "test_id": "exp964_33anchor_pharma_zodiac_segregation_null",
+          "role": "null_control",
+          "raw_p": 0.2349,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

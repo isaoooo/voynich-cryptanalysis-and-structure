@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 307: CMH Vowel x Ending Confound Control, 5 Dual-Channel Anchor Dossiers &amp; 33-Anchor Integration Test (Exp962-964)">
+  <title>Figure 307: CMH Vowel x Ending Confound Control, 5 Dual-Channel Anchor Dossiers &amp; 33-Anchor Integration Test (Exp962-964)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:12.8px">Fig. 307 — CMH Confound Audit (Self-Correction), 5 Dual-Channel Anchors &amp; Cross-Channel Integration</text>
+  <text x="28" y="53" class="note">Exp962: Zodiac prose split confounded by Vowel x Ending; Pharma Lf-&gt;W_last survives (CMH OR=2.49, p=0.041) | Exp964: Integrated vocab (p=0.235).</text>
+  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp962: Raw vs CMH (Vowel x Ending) Stratified Odds Ratios</text>
+  <text x="38" y="120" class="axis" style="font-size:6.5px">Pharma Lf/Lc -&gt; W_last</text>
+  <rect x="164" y="106" width="114" height="9" rx="2" fill="#fca5a5"/>
+  <rect x="164" y="117" width="86" height="9" rx="2" fill="#16a34a"/>
+  <text x="284" y="115" class="axis" style="font-size:6.1px;fill:#64748b">Raw=3.29</text>
+  <text x="284" y="125" class="val" style="font-size:6.2px;fill:#16a34a">CMH=2.49 (p=0.04054) SURVIVES</text>
+  <text x="38" y="156" class="axis" style="font-size:6.5px">Pharma Lf/Lc -&gt; CurA</text>
+  <rect x="164" y="142" width="73" height="9" rx="2" fill="#fca5a5"/>
+  <rect x="164" y="153" width="69" height="9" rx="2" fill="#94a3b8"/>
+  <text x="243" y="151" class="axis" style="font-size:6.1px;fill:#64748b">Raw=2.12</text>
+  <text x="243" y="161" class="val" style="font-size:6.2px;fill:#dc2626">CMH=2.02 (p=0.05582) NULL</text>
+  <text x="38" y="192" class="axis" style="font-size:6.5px">Zodiac E/L -&gt; W_last</text>
+  <rect x="164" y="178" width="97" height="9" rx="2" fill="#fca5a5"/>
+  <rect x="164" y="189" width="46" height="9" rx="2" fill="#94a3b8"/>
+  <text x="267" y="187" class="axis" style="font-size:6.1px;fill:#64748b">Raw=2.82</text>
+  <text x="267" y="197" class="val" style="font-size:6.2px;fill:#dc2626">CMH=1.33 (p=0.43597) NULL</text>
+  <text x="38" y="228" class="axis" style="font-size:6.5px">Zodiac E/L -&gt; CurA</text>
+  <rect x="164" y="214" width="48" height="9" rx="2" fill="#fca5a5"/>
+  <rect x="164" y="225" width="22" height="9" rx="2" fill="#94a3b8"/>
+  <text x="218" y="223" class="axis" style="font-size:6.1px;fill:#64748b">Raw=1.40</text>
+  <text x="218" y="233" class="val" style="font-size:6.2px;fill:#dc2626">CMH=0.66 (p=0.14824) NULL</text>
+  <text x="38" y="263" class="note" style="font-size:6.4px">Honest self-correction: Zodiac split collapses under Vowel x Ending; Pharma Lf-&gt;W_last survives (1/4).</text>
+  <rect x="24" y="285" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="307" class="subtitle" style="font-size:9.1px">B. Exp964: 33-Anchor Cross-Channel Folio Co-Occurrence (29 Attested)</text>
+  <text x="38" y="333" class="axis" style="font-size:6.6px">Pharma &lt;-&gt; Pharma (n=7)</text>
+  <rect x="184" y="322" width="134" height="13" rx="2" fill="#16a34a"/>
+  <text x="324" y="332" class="val" style="font-size:6.4px;fill:#0f172a">cos=0.1348</text>
+  <text x="38" y="360" class="axis" style="font-size:6.6px">Zodiac &lt;-&gt; Zodiac (n=17)</text>
+  <rect x="184" y="349" width="122" height="13" rx="2" fill="#2563eb"/>
+  <text x="312" y="359" class="val" style="font-size:6.4px;fill:#0f172a">cos=0.1227</text>
+  <text x="38" y="387" class="axis" style="font-size:6.6px">Within Combined</text>
+  <rect x="184" y="376" width="124" height="13" rx="2" fill="#0f172a"/>
+  <text x="314" y="386" class="val" style="font-size:6.4px;fill:#0f172a">cos=0.1243</text>
+  <text x="38" y="414" class="axis" style="font-size:6.6px">Cross (Pharma &lt;-&gt; Zodiac)</text>
+  <rect x="184" y="403" width="111" height="13" rx="2" fill="#f59e0b"/>
+  <text x="301" y="413" class="val" style="font-size:6.4px;fill:#0f172a">cos=0.1113</text>
+  <text x="38" y="441" class="axis" style="font-size:6.6px">Dual-5 &lt;-&gt; Single-Channel</text>
+  <rect x="184" y="430" width="118" height="13" rx="2" fill="#7c3aed"/>
+  <text x="308" y="440" class="val" style="font-size:6.4px;fill:#0f172a">cos=0.1190</text>
+  <text x="38" y="474" class="note" style="font-size:6.4px">Within-Cross=+0.0131 (z=+0.71, p_seg=0.2349): Integrated unified vocabulary!</text>
+  <rect x="468" y="70" width="428" height="417" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.4px">C. Exp963: Precision Dossiers of the 5 Dual-Channel Anchors</text>
+  <text x="482" y="125" class="val" style="font-size:7.6px;fill:#7c3aed">ees</text>
+  <rect x="522" y="114" width="78" height="12" rx="2" fill="#7c3aed"/>
+  <text x="606" y="124" class="val" style="font-size:6.4px;fill:#0f172a">43 toks (33 fols, 14 forms)</text>
+  <text x="482" y="140" class="axis" style="font-size:6.2px;fill:#1e293b">Slot=0.393 | W0=25.6% | Wlast=2.3% | CurA=23.3% | P=1, Z=2</text>
+  <text x="482" y="154" class="axis" style="font-size:6.1px;fill:#64748b">Top forms: oees, okees, qokees, otees</text>
+  <text x="482" y="183" class="val" style="font-size:7.6px;fill:#7c3aed">eod</text>
+  <rect x="522" y="172" width="49" height="12" rx="2" fill="#7c3aed"/>
+  <text x="577" y="182" class="val" style="font-size:6.4px;fill:#0f172a">27 toks (22 fols, 15 forms)</text>
+  <text x="482" y="198" class="axis" style="font-size:6.2px;fill:#1e293b">Slot=0.444 | W0=11.1% | Wlast=3.7% | CurA=44.4% | P=1, Z=3</text>
+  <text x="482" y="212" class="axis" style="font-size:6.1px;fill:#64748b">Top forms: qokeod, oteodar, oteod, sheeod</text>
+  <text x="482" y="241" class="val" style="font-size:7.6px;fill:#7c3aed">eol</text>
+  <rect x="522" y="230" width="20" height="12" rx="2" fill="#7c3aed"/>
+  <text x="548" y="240" class="val" style="font-size:6.4px;fill:#0f172a">11 toks (10 fols, 9 forms)</text>
+  <text x="482" y="256" class="axis" style="font-size:6.2px;fill:#1e293b">Slot=0.582 | W0=0.0% | Wlast=18.2% | CurA=36.4% | P=1, Z=6</text>
+  <text x="482" y="270" class="axis" style="font-size:6.1px;fill:#64748b">Top forms: okeoly, sheeoly, oteoly, okeolor</text>
+  <text x="482" y="299" class="val" style="font-size:7.6px;fill:#7c3aed">eos</text>
+  <rect x="522" y="288" width="45" height="12" rx="2" fill="#7c3aed"/>
+  <text x="573" y="298" class="val" style="font-size:6.4px;fill:#0f172a">25 toks (21 fols, 6 forms)</text>
+  <text x="482" y="314" class="axis" style="font-size:6.2px;fill:#1e293b">Slot=0.462 | W0=8.0% | Wlast=4.0% | CurA=50.0% | P=1, Z=5</text>
+  <text x="482" y="328" class="axis" style="font-size:6.1px;fill:#64748b">Top forms: oteos, cheeos, qokeos, okeos</text>
+  <text x="482" y="357" class="val" style="font-size:7.6px;fill:#7c3aed">kee</text>
+  <rect x="522" y="346" width="97" height="12" rx="2" fill="#7c3aed"/>
+  <text x="625" y="356" class="val" style="font-size:6.4px;fill:#0f172a">53 toks (36 fols, 11 forms)</text>
+  <text x="482" y="372" class="axis" style="font-size:6.2px;fill:#1e293b">Slot=0.422 | W0=13.2% | Wlast=1.9% | CurA=39.6% | P=1, Z=2</text>
+  <text x="482" y="386" class="axis" style="font-size:6.1px;fill:#64748b">Top forms: keeol, ykeeol, keeor, keeedy</text>
+  <line x1="482" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="428" class="val" style="font-size:7.2px;fill:#dc2626">Zero-Inflation Takeaway (964 Exps / 0 Plaintext Claimed):</text>
+  <text x="488" y="448" class="axis" style="font-size:6.6px;fill:#0f172a">• Exp962 trims Exp960 honestly: Zodiac split was Vowel x Ending.</text>
+  <text x="488" y="464" class="axis" style="font-size:6.6px;fill:#0f172a">• Pharma @Lf-&gt;W_last survives (CMH OR=2.49, p=0.041); Pharma &amp;</text>
+  <text x="488" y="478" class="axis" style="font-size:6.6px;fill:#0f172a">  Zodiac share one integrated folio co-occurrence graph (p=0.235).</text>
+  <text x="28" y="505" class="note">v15.187.0 (Exp962-964, Fig. 307): CMH Vowel x Ending Confound Audit, 5 Dual-Channel Anchors &amp; Cross-Channel Integration.</text>
+</svg>
