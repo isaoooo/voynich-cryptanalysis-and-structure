@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1030,
+  "n_experiments_indexed": 1033,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -28588,6 +28588,80 @@
           "survives_fdr_005": false
         }
       ]
+    },
+    {
+      "exp_num": 1031,
+      "exp_id": "Exp1031",
+      "script": "src/exp1031_stars_12leaf_trajectory_smooth_drift_vs_step_changepoints.py",
+      "result_json": "results/exp1031_stars_12leaf_trajectory_smooth_drift_vs_step_changepoints.json",
+      "figure": "Fig. 330",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Stars Full-Leaf Recto->Verso Trajectory Anatomy: Smooth Linear Drift vs Piecewise Step Changepoints",
+      "headline": "Exp1031 (Layer-4 Pivot — Stars 12 Full Leaves Recto->Verso Trajectory Anatomy Smooth Linear Drift vs Piecewise-Constant Step/Changepoint Blocks)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1031_stars_lopo_step2_vs_linear_86d_null",
+          "role": "null_control",
+          "raw_p": 0.76465,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1031_stars_slope_consensus_86d_null",
+          "role": "null_control",
+          "raw_p": 0.08046,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1032,
+      "exp_id": "Exp1032",
+      "script": "src/exp1032_stars_top50_stem_lag1_chaining_anchors_vs_operators.py",
+      "result_json": "results/exp1032_stars_top50_stem_lag1_chaining_anchors_vs_operators.json",
+      "figure": "Fig. 330",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Top-50 Individual Stem Lag-1 Chaining Ranking in Stars (Chaining Anchors vs General Operators)",
+      "headline": "Exp1032 (Layer-4 Pivot — Dissecting Top-50 Stem Lag-1 Chaining z=+4.20 in Stars Which Concrete Stems Chain Across Adjacent Paragraphs vs Switch Freely?)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1032_stars_stem_e_lag1_chaining_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1032_stars_c4_vs_c5_chaining_null",
+          "role": "null_control",
+          "raw_p": 0.22476,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1033,
+      "exp_id": "Exp1033",
+      "script": "src/exp1033_330fig_milestone_unified_3dial_leaf_trajectory_10d_showdown.py",
+      "result_json": "results/exp1033_330fig_milestone_unified_3dial_leaf_trajectory_10d_showdown.json",
+      "figure": "Fig. 330",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Unified 3-Dial + Leaf-Trajectory + Bifolium-Mode Model 10D Showdown vs Real MS 408 Stars & Rivals",
+      "headline": "Exp1033 (330-Figure Milestone — Unified 3-Dial + Leaf-Trajectory + Bifolium-Mode Generative Model 10D Structural Showdown vs Real MS 408 Stars, Apicius, Celsus, Independent-Para & Universal-Drift Nulls)",
+      "fdr_tests": []
     }
   ]
 }

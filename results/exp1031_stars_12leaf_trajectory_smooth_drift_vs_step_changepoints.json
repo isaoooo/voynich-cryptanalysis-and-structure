@@ -1,0 +1,590 @@
+{
+  "experiment": "Exp1031",
+  "title": "Stars Full-Leaf Recto->Verso Trajectory Anatomy: Smooth Linear Drift vs Piecewise Step Changepoints",
+  "n_full_leaves": 11,
+  "lopo_smooth_vs_step_comparison": {
+    "Left_18": {
+      "n_leaves": 11,
+      "lopo_r2_M1_Linear_pct": 1.06,
+      "lopo_r2_M2_Step2Block_pct": 1.38,
+      "lopo_r2_M3_Step3Block_pct": -4.93,
+      "p_M1_beats_M0": 0.55078,
+      "p_M2_beats_M0": 0.44922,
+      "p_M2_vs_M1_two_sided": 0.83105,
+      "p_M3_vs_M1_two_sided": 0.024414,
+      "leaf_winner_counts": {
+        "M2_Step2Block": 4,
+        "M0_Const": 3,
+        "M1_Linear": 3,
+        "M3_Step3Block": 1
+      },
+      "mean_abs_cp1_to_rv_boundary": 0.151,
+      "per_leaf": [
+        {
+          "leaf": "f103",
+          "n_paras": 31,
+          "M0": 0.04035,
+          "M1_Linear": 0.04002,
+          "M2_Step2": 0.03797,
+          "M3_Step3": 0.03936,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.65,
+          "rv_boundary_pos": 0.583
+        },
+        {
+          "leaf": "f104",
+          "n_paras": 26,
+          "M0": 0.04599,
+          "M1_Linear": 0.04706,
+          "M2_Step2": 0.04679,
+          "M3_Step3": 0.04715,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.54,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f105",
+          "n_paras": 20,
+          "M0": 0.03783,
+          "M1_Linear": 0.0378,
+          "M2_Step2": 0.03881,
+          "M3_Step3": 0.04043,
+          "best_model": "M1_Linear",
+          "cp1_pos": 0.079,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f106",
+          "n_paras": 30,
+          "M0": 0.04643,
+          "M1_Linear": 0.04853,
+          "M2_Step2": 0.04994,
+          "M3_Step3": 0.05375,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.293,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f107",
+          "n_paras": 29,
+          "M0": 0.03964,
+          "M1_Linear": 0.03856,
+          "M2_Step2": 0.04192,
+          "M3_Step3": 0.04322,
+          "best_model": "M1_Linear",
+          "cp1_pos": 0.732,
+          "rv_boundary_pos": 0.482
+        },
+        {
+          "leaf": "f108",
+          "n_paras": 21,
+          "M0": 0.03777,
+          "M1_Linear": 0.03605,
+          "M2_Step2": 0.03531,
+          "M3_Step3": 0.04092,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.475,
+          "rv_boundary_pos": 0.675
+        },
+        {
+          "leaf": "f111",
+          "n_paras": 14,
+          "M0": 0.02663,
+          "M1_Linear": 0.028,
+          "M2_Step2": 0.02803,
+          "M3_Step3": 0.03611,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.654,
+          "rv_boundary_pos": 0.423
+        },
+        {
+          "leaf": "f112",
+          "n_paras": 24,
+          "M0": 0.04378,
+          "M1_Linear": 0.04613,
+          "M2_Step2": 0.04364,
+          "M3_Step3": 0.04269,
+          "best_model": "M3_Step3Block",
+          "cp1_pos": 0.543,
+          "rv_boundary_pos": 0.457
+        },
+        {
+          "leaf": "f113",
+          "n_paras": 31,
+          "M0": 0.04713,
+          "M1_Linear": 0.0461,
+          "M2_Step2": 0.04738,
+          "M3_Step3": 0.04986,
+          "best_model": "M1_Linear",
+          "cp1_pos": 0.517,
+          "rv_boundary_pos": 0.517
+        },
+        {
+          "leaf": "f114",
+          "n_paras": 25,
+          "M0": 0.04438,
+          "M1_Linear": 0.04451,
+          "M2_Step2": 0.04221,
+          "M3_Step3": 0.04556,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.438,
+          "rv_boundary_pos": 0.521
+        },
+        {
+          "leaf": "f115",
+          "n_paras": 26,
+          "M0": 0.04408,
+          "M1_Linear": 0.03642,
+          "M2_Step2": 0.03574,
+          "M3_Step3": 0.03734,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.58,
+          "rv_boundary_pos": 0.5
+        }
+      ]
+    },
+    "Top50_Stems": {
+      "n_leaves": 11,
+      "lopo_r2_M1_Linear_pct": -0.31,
+      "lopo_r2_M2_Step2Block_pct": 0.18,
+      "lopo_r2_M3_Step3Block_pct": -6.93,
+      "p_M1_beats_M0": 0.6499,
+      "p_M2_beats_M0": 0.48291,
+      "p_M2_vs_M1_two_sided": 0.83105,
+      "p_M3_vs_M1_two_sided": 0.0097656,
+      "leaf_winner_counts": {
+        "M2_Step2Block": 5,
+        "M1_Linear": 2,
+        "M0_Const": 4
+      },
+      "mean_abs_cp1_to_rv_boundary": 0.245,
+      "per_leaf": [
+        {
+          "leaf": "f103",
+          "n_paras": 31,
+          "M0": 0.03214,
+          "M1_Linear": 0.03278,
+          "M2_Step2": 0.03159,
+          "M3_Step3": 0.03564,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.917,
+          "rv_boundary_pos": 0.583
+        },
+        {
+          "leaf": "f104",
+          "n_paras": 26,
+          "M0": 0.03189,
+          "M1_Linear": 0.03137,
+          "M2_Step2": 0.03033,
+          "M3_Step3": 0.03588,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.5,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f105",
+          "n_paras": 20,
+          "M0": 0.02087,
+          "M1_Linear": 0.01981,
+          "M2_Step2": 0.01982,
+          "M3_Step3": 0.02076,
+          "best_model": "M1_Linear",
+          "cp1_pos": 0.395,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f106",
+          "n_paras": 30,
+          "M0": 0.02939,
+          "M1_Linear": 0.03011,
+          "M2_Step2": 0.03079,
+          "M3_Step3": 0.0317,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.845,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f107",
+          "n_paras": 29,
+          "M0": 0.03333,
+          "M1_Linear": 0.03508,
+          "M2_Step2": 0.0325,
+          "M3_Step3": 0.03381,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.911,
+          "rv_boundary_pos": 0.482
+        },
+        {
+          "leaf": "f108",
+          "n_paras": 21,
+          "M0": 0.03082,
+          "M1_Linear": 0.03076,
+          "M2_Step2": 0.0303,
+          "M3_Step3": 0.03064,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.325,
+          "rv_boundary_pos": 0.675
+        },
+        {
+          "leaf": "f111",
+          "n_paras": 14,
+          "M0": 0.02683,
+          "M1_Linear": 0.02564,
+          "M2_Step2": 0.02549,
+          "M3_Step3": 0.02906,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.346,
+          "rv_boundary_pos": 0.423
+        },
+        {
+          "leaf": "f112",
+          "n_paras": 24,
+          "M0": 0.03219,
+          "M1_Linear": 0.03196,
+          "M2_Step2": 0.03234,
+          "M3_Step3": 0.03628,
+          "best_model": "M1_Linear",
+          "cp1_pos": 0.848,
+          "rv_boundary_pos": 0.457
+        },
+        {
+          "leaf": "f113",
+          "n_paras": 31,
+          "M0": 0.02742,
+          "M1_Linear": 0.02774,
+          "M2_Step2": 0.02874,
+          "M3_Step3": 0.02949,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.683,
+          "rv_boundary_pos": 0.517
+        },
+        {
+          "leaf": "f114",
+          "n_paras": 25,
+          "M0": 0.02572,
+          "M1_Linear": 0.02613,
+          "M2_Step2": 0.02692,
+          "M3_Step3": 0.02736,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.896,
+          "rv_boundary_pos": 0.521
+        },
+        {
+          "leaf": "f115",
+          "n_paras": 26,
+          "M0": 0.02845,
+          "M1_Linear": 0.02867,
+          "M2_Step2": 0.02965,
+          "M3_Step3": 0.03055,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.38,
+          "rv_boundary_pos": 0.5
+        }
+      ]
+    },
+    "Right_18": {
+      "n_leaves": 11,
+      "lopo_r2_M1_Linear_pct": -1.56,
+      "lopo_r2_M2_Step2Block_pct": -2.25,
+      "lopo_r2_M3_Step3Block_pct": -3.87,
+      "p_M1_beats_M0": 0.96631,
+      "p_M2_beats_M0": 0.9126,
+      "p_M2_vs_M1_two_sided": 0.32031,
+      "p_M3_vs_M1_two_sided": 0.41309,
+      "leaf_winner_counts": {
+        "M0_Const": 7,
+        "M1_Linear": 2,
+        "M2_Step2Block": 2
+      },
+      "mean_abs_cp1_to_rv_boundary": 0.246,
+      "per_leaf": [
+        {
+          "leaf": "f103",
+          "n_paras": 31,
+          "M0": 0.04469,
+          "M1_Linear": 0.04587,
+          "M2_Step2": 0.04553,
+          "M3_Step3": 0.04654,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.883,
+          "rv_boundary_pos": 0.583
+        },
+        {
+          "leaf": "f104",
+          "n_paras": 26,
+          "M0": 0.03964,
+          "M1_Linear": 0.04096,
+          "M2_Step2": 0.04556,
+          "M3_Step3": 0.04346,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.94,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f105",
+          "n_paras": 20,
+          "M0": 0.03264,
+          "M1_Linear": 0.0294,
+          "M2_Step2": 0.0299,
+          "M3_Step3": 0.03079,
+          "best_model": "M1_Linear",
+          "cp1_pos": 0.395,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f106",
+          "n_paras": 30,
+          "M0": 0.04384,
+          "M1_Linear": 0.04416,
+          "M2_Step2": 0.0447,
+          "M3_Step3": 0.04428,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.259,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f107",
+          "n_paras": 29,
+          "M0": 0.0408,
+          "M1_Linear": 0.04281,
+          "M2_Step2": 0.03891,
+          "M3_Step3": 0.04015,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.911,
+          "rv_boundary_pos": 0.482
+        },
+        {
+          "leaf": "f108",
+          "n_paras": 21,
+          "M0": 0.04247,
+          "M1_Linear": 0.04344,
+          "M2_Step2": 0.04469,
+          "M3_Step3": 0.04274,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.475,
+          "rv_boundary_pos": 0.675
+        },
+        {
+          "leaf": "f111",
+          "n_paras": 14,
+          "M0": 0.03716,
+          "M1_Linear": 0.03673,
+          "M2_Step2": 0.03721,
+          "M3_Step3": 0.04137,
+          "best_model": "M1_Linear",
+          "cp1_pos": 0.346,
+          "rv_boundary_pos": 0.423
+        },
+        {
+          "leaf": "f112",
+          "n_paras": 24,
+          "M0": 0.04025,
+          "M1_Linear": 0.04121,
+          "M2_Step2": 0.0425,
+          "M3_Step3": 0.04233,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.326,
+          "rv_boundary_pos": 0.457
+        },
+        {
+          "leaf": "f113",
+          "n_paras": 31,
+          "M0": 0.03529,
+          "M1_Linear": 0.0365,
+          "M2_Step2": 0.03737,
+          "M3_Step3": 0.03561,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.15,
+          "rv_boundary_pos": 0.517
+        },
+        {
+          "leaf": "f114",
+          "n_paras": 25,
+          "M0": 0.03756,
+          "M1_Linear": 0.03965,
+          "M2_Step2": 0.03736,
+          "M3_Step3": 0.03801,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.854,
+          "rv_boundary_pos": 0.521
+        },
+        {
+          "leaf": "f115",
+          "n_paras": 26,
+          "M0": 0.04377,
+          "M1_Linear": 0.04422,
+          "M2_Step2": 0.04426,
+          "M3_Step3": 0.04981,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.42,
+          "rv_boundary_pos": 0.5
+        }
+      ]
+    },
+    "Combined_86D": {
+      "n_leaves": 11,
+      "lopo_r2_M1_Linear_pct": -0.25,
+      "lopo_r2_M2_Step2Block_pct": -0.43,
+      "lopo_r2_M3_Step3Block_pct": -3.85,
+      "p_M1_beats_M0": 0.76758,
+      "p_M2_beats_M0": 0.74023,
+      "p_M2_vs_M1_two_sided": 0.76465,
+      "p_M3_vs_M1_two_sided": 0.013672,
+      "leaf_winner_counts": {
+        "M0_Const": 5,
+        "M1_Linear": 3,
+        "M2_Step2Block": 3
+      },
+      "mean_abs_cp1_to_rv_boundary": 0.186,
+      "per_leaf": [
+        {
+          "leaf": "f103",
+          "n_paras": 31,
+          "M0": 0.11718,
+          "M1_Linear": 0.11868,
+          "M2_Step2": 0.11902,
+          "M3_Step3": 0.12486,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.917,
+          "rv_boundary_pos": 0.583
+        },
+        {
+          "leaf": "f104",
+          "n_paras": 26,
+          "M0": 0.11751,
+          "M1_Linear": 0.11939,
+          "M2_Step2": 0.11933,
+          "M3_Step3": 0.12763,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.54,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f105",
+          "n_paras": 20,
+          "M0": 0.09135,
+          "M1_Linear": 0.08701,
+          "M2_Step2": 0.08919,
+          "M3_Step3": 0.09378,
+          "best_model": "M1_Linear",
+          "cp1_pos": 0.395,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f106",
+          "n_paras": 30,
+          "M0": 0.11966,
+          "M1_Linear": 0.1228,
+          "M2_Step2": 0.12234,
+          "M3_Step3": 0.1283,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.259,
+          "rv_boundary_pos": 0.5
+        },
+        {
+          "leaf": "f107",
+          "n_paras": 29,
+          "M0": 0.11376,
+          "M1_Linear": 0.11645,
+          "M2_Step2": 0.11348,
+          "M3_Step3": 0.11633,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.911,
+          "rv_boundary_pos": 0.482
+        },
+        {
+          "leaf": "f108",
+          "n_paras": 21,
+          "M0": 0.11106,
+          "M1_Linear": 0.11025,
+          "M2_Step2": 0.10926,
+          "M3_Step3": 0.11272,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.475,
+          "rv_boundary_pos": 0.675
+        },
+        {
+          "leaf": "f111",
+          "n_paras": 14,
+          "M0": 0.09062,
+          "M1_Linear": 0.09037,
+          "M2_Step2": 0.0923,
+          "M3_Step3": 0.10037,
+          "best_model": "M1_Linear",
+          "cp1_pos": 0.346,
+          "rv_boundary_pos": 0.423
+        },
+        {
+          "leaf": "f112",
+          "n_paras": 24,
+          "M0": 0.11622,
+          "M1_Linear": 0.1193,
+          "M2_Step2": 0.12313,
+          "M3_Step3": 0.12482,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.848,
+          "rv_boundary_pos": 0.457
+        },
+        {
+          "leaf": "f113",
+          "n_paras": 31,
+          "M0": 0.10984,
+          "M1_Linear": 0.11034,
+          "M2_Step2": 0.11134,
+          "M3_Step3": 0.11191,
+          "best_model": "M0_Const",
+          "cp1_pos": 0.45,
+          "rv_boundary_pos": 0.517
+        },
+        {
+          "leaf": "f114",
+          "n_paras": 25,
+          "M0": 0.10766,
+          "M1_Linear": 0.11029,
+          "M2_Step2": 0.10734,
+          "M3_Step3": 0.10739,
+          "best_model": "M2_Step2Block",
+          "cp1_pos": 0.438,
+          "rv_boundary_pos": 0.521
+        },
+        {
+          "leaf": "f115",
+          "n_paras": 26,
+          "M0": 0.11629,
+          "M1_Linear": 0.10931,
+          "M2_Step2": 0.10959,
+          "M3_Step3": 0.10972,
+          "best_model": "M1_Linear",
+          "cp1_pos": 0.58,
+          "rv_boundary_pos": 0.5
+        }
+      ]
+    }
+  },
+  "cross_leaf_slope_alignment": {
+    "Left_18": {
+      "n_leaves": 11,
+      "mean_signed_cos": 0.0712,
+      "mean_abs_cos": 0.2425,
+      "directional_consensus_z": 1.86,
+      "directional_consensus_p": 0.051974,
+      "slope_pc1_var_pct": 26.24
+    },
+    "Right_18": {
+      "n_leaves": 11,
+      "mean_signed_cos": 0.0475,
+      "mean_abs_cos": 0.2754,
+      "directional_consensus_z": 1.15,
+      "directional_consensus_p": 0.13143,
+      "slope_pc1_var_pct": 32.59
+    },
+    "Combined_86D": {
+      "n_leaves": 11,
+      "mean_signed_cos": 0.0456,
+      "mean_abs_cos": 0.174,
+      "directional_consensus_z": 1.53,
+      "directional_consensus_p": 0.08046,
+      "slope_pc1_var_pct": 23.61
+    }
+  }
+}

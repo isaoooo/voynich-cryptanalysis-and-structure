@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1030,
-  "n_edges": 1556,
+  "n_nodes": 1033,
+  "n_edges": 1562,
   "status_counts": {
     "refuted": 48,
-    "supported": 880,
+    "supported": 883,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1198,
+    "derived_from": 1202,
     "refutes": 22,
-    "synthesizes": 279,
-    "narrows": 57
+    "synthesizes": 280,
+    "narrows": 58
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -32850,6 +32850,11 @@
           "exp_id": "Exp1003",
           "exp_num": 1003,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1032",
+          "exp_num": 1032,
+          "relation": "derived_from"
         }
       ]
     },
@@ -34483,6 +34488,11 @@
           "exp_id": "Exp1030",
           "exp_num": 1030,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1033",
+          "exp_num": 1033,
+          "relation": "derived_from"
         }
       ]
     },
@@ -35172,7 +35182,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1032",
+          "exp_num": 1032,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1029",
@@ -35195,7 +35211,13 @@
           "relation": "narrows"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1031",
+          "exp_num": 1031,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp1030",
@@ -35226,6 +35248,102 @@
           "exp_id": "Exp1026",
           "exp_num": 1026,
           "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1031",
+      "exp_num": 1031,
+      "title": "Stars Full-Leaf Recto->Verso Trajectory Anatomy: Smooth Linear Drift vs Piecewise Step Changepoints",
+      "headline": "Exp1031 (Layer-4 Pivot — Stars 12 Full Leaves Recto->Verso Trajectory Anatomy Smooth Linear Drift vs Piecewise-Constant Step/Changepoint Blocks)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 330",
+      "script": "src/exp1031_stars_12leaf_trajectory_smooth_drift_vs_step_changepoints.py",
+      "parents": [
+        {
+          "exp_id": "Exp1029",
+          "exp_num": 1029,
+          "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1033",
+          "exp_num": 1033,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp1032",
+      "exp_num": 1032,
+      "title": "Top-50 Individual Stem Lag-1 Chaining Ranking in Stars (Chaining Anchors vs General Operators)",
+      "headline": "Exp1032 (Layer-4 Pivot — Dissecting Top-50 Stem Lag-1 Chaining z=+4.20 in Stars Which Concrete Stems Chain Across Adjacent Paragraphs vs Switch Freely?)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 330",
+      "script": "src/exp1032_stars_top50_stem_lag1_chaining_anchors_vs_operators.py",
+      "parents": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1028",
+          "exp_num": 1028,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1033",
+          "exp_num": 1033,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1033",
+      "exp_num": 1033,
+      "title": "Unified 3-Dial + Leaf-Trajectory + Bifolium-Mode Model 10D Showdown vs Real MS 408 Stars & Rivals",
+      "headline": "Exp1033 (330-Figure Milestone — Unified 3-Dial + Leaf-Trajectory + Bifolium-Mode Generative Model 10D Structural Showdown vs Real MS 408 Stars, Apicius, Celsus, Independent-Para & Universal-Drift Nulls)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 330",
+      "script": "src/exp1033_330fig_milestone_unified_3dial_leaf_trajectory_10d_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp1007",
+          "exp_num": 1007,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1031",
+          "exp_num": 1031,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1032",
+          "exp_num": 1032,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -48391,6 +48509,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp961",
+      "target": "Exp1032",
+      "source_num": 961,
+      "target_num": 1032,
+      "relation": "derived_from",
+      "note": "Cited in Exp1032 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp962",
       "target": "Exp965",
       "source_num": 962,
@@ -48994,6 +49121,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1007",
+      "target": "Exp1033",
+      "source_num": 1007,
+      "target_num": 1033,
+      "relation": "derived_from",
+      "note": "Cited in Exp1033 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1008",
       "target": "Exp1011",
       "source_num": 1008,
@@ -49235,6 +49371,42 @@
       "relation": "synthesizes",
       "note": "[1,030-Exp Milestone] Stars W0 gallows tag tracks Folio Mode 1/2 (Chi2=23.81, p=8.7e-5: Mode 1 4.0x non-gallows, Mode 2 2.2x t-gallows) while Para-Len/Prev-m/Adj-Repeat are NULL; audits 24/24 Layer-4 Pivot exps (Exp1007-1030, 0 plaintext words claimed)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1028",
+      "target": "Exp1032",
+      "source_num": 1028,
+      "target_num": 1032,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Ranks all 50 individual stems on Stars Lag-1 chaining: only 1/50 survives BH-FDR (stem e z=+3.45, q=0.025) & 7/50 raw p<0.05 (e, ch, sh, i, lch, ed, t; mean z=+0.18), showing Top-50 chaining is driven by a handful of core carrier stems",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1029",
+      "target": "Exp1031",
+      "source_num": 1029,
+      "target_num": 1031,
+      "relation": "narrows",
+      "note": "[Smooth vs Step LOPO] On 11 full Recto+Verso Stars leaves, NEITHER smooth linear drift (LOPO R2=-1.6%..+1.1%) NOR 2/3-block step changepoints (-2.3%..+1.4%, M2vM1 p=0.32..0.83) beat constant leaf mean, pointing to local AR(1) random walk rather than fixed drift or rigid blocks",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1031",
+      "target": "Exp1033",
+      "source_num": 1031,
+      "target_num": 1033,
+      "relation": "synthesizes",
+      "note": "[330-Figure Milestone] 10D generative showdown vs Real MS 408 Stars: AR(1) local random walk wins #1 (d10D=1.172, Lz=+4.45/Rz=+5.88 matching MS408 +4.27/+4.34) beating straight-line leaf drift (1.475), Apicius (1.587), Universal Fatigue (1.636) & Indep Paras (1.666)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1032",
+      "target": "Exp1033",
+      "source_num": 1032,
+      "target_num": 1033,
+      "relation": "derived_from",
+      "note": "Cited in Exp1033 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

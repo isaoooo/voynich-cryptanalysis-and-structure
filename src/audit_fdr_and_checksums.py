@@ -901,6 +901,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r1028 = load("exp1028_cross_section_and_latin_recipe_3dial_paragraph_chaining_benchmark.json")
     r1029 = load("exp1029_stars_detrended_lag1_chaining_and_recto_verso_vs_facing_spread_boundary.json")
     r1030 = load("exp1030_1030exp_milestone_stars_w0_tag_anatomy_and_layer4_pivot_synthesis.json")
+    r1031 = load("exp1031_stars_12leaf_trajectory_smooth_drift_vs_step_changepoints.json")
+    r1032 = load("exp1032_stars_top50_stem_lag1_chaining_anchors_vs_operators.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2624,6 +2626,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1029_stars_open_facing_spread_boundary_null", "null_control", float(r1029["physical_boundary_hierarchy"]["open_facing_spread_all"]["Combined_42D"]["wilcoxon_p_two"])),
         ("exp1030_stars_w0_gallows_x_mode12_chi2", "positive_claim", float(r1030["w0_tests"]["w0_gallows_x_mode12_chi2"]["p"])),
         ("exp1030_stars_w0_adj_repeat_null", "null_control", float(r1030["w0_tests"]["adj_w0_gallows_repeat_perm"]["p_two"])),
+        ("exp1031_stars_lopo_step2_vs_linear_86d_null", "null_control", float(r1031["lopo_smooth_vs_step_comparison"]["Combined_86D"]["p_M2_vs_M1_two_sided"])),
+        ("exp1031_stars_slope_consensus_86d_null", "null_control", float(r1031["cross_leaf_slope_alignment"]["Combined_86D"]["directional_consensus_p"])),
+        ("exp1032_stars_stem_e_lag1_chaining_perm", "positive_claim", float(r1032["ranked_top50_stems"][0]["p_greater"])),
+        ("exp1032_stars_c4_vs_c5_chaining_null", "null_control", float(r1032["c4_vs_c5_mw_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

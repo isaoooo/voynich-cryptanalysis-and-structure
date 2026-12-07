@@ -1046,6 +1046,9 @@ from exp1027_herbal_ab_vs_stars_suffix_drivers_and_representative_folio_3dial_ca
 from exp1028_cross_section_and_latin_recipe_3dial_paragraph_chaining_benchmark import run_exp1028
 from exp1029_stars_detrended_lag1_chaining_and_recto_verso_vs_facing_spread_boundary import run_exp1029
 from exp1030_1030exp_milestone_stars_w0_tag_anatomy_and_layer4_pivot_synthesis import run_exp1030
+from exp1031_stars_12leaf_trajectory_smooth_drift_vs_step_changepoints import run_exp1031
+from exp1032_stars_top50_stem_lag1_chaining_anchors_vs_operators import run_exp1032
+from exp1033_330fig_milestone_unified_3dial_leaf_trajectory_10d_showdown import run_exp1033
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2103,6 +2106,9 @@ def main():
     r1028 = run_exp1028()
     r1029 = run_exp1029()
     r1030 = run_exp1030()
+    r1031 = run_exp1031()
+    r1032 = run_exp1032()
+    r1033 = run_exp1033()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3343,6 +3349,9 @@ def main():
             "exp1028_stars_top50_lag1_z": r1028["section_and_latin_results"]["MS408_Stars"]["Top50_Stem_Demeaned"]["perm_z"],
             "exp1029_right18_globpoly2_z": r1029["detrended_lag1_chaining"]["Right_18"]["global_poly2_pos_detrended"]["perm_z"],
             "exp1030_w0_mode12_p": r1030["w0_tests"]["w0_gallows_x_mode12_chi2"]["p"],
+            "exp1031_lopo_step2_vs_lin_p": r1031["lopo_smooth_vs_step_comparison"]["Combined_86D"]["p_M2_vs_M1_two_sided"],
+            "exp1032_stem_e_lag1_z": r1032["ranked_top50_stems"][0]["lag1_perm_z"],
+            "exp1033_top_model_d10d": r1033["ranked_systems_10d"][1]["d_10d"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

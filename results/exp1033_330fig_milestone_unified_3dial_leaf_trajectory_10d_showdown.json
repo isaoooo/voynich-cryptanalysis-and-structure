@@ -1,0 +1,116 @@
+{
+  "experiment": "Exp1033",
+  "milestone": "330-Figure Milestone",
+  "title": "Unified 3-Dial + Leaf-Trajectory + Bifolium-Mode Model 10D Showdown vs Real MS 408 Stars & Rivals",
+  "keys_10d": [
+    "lag1_left_z",
+    "lag1_top50_z",
+    "lag1_right_z",
+    "globpoly2_right_z",
+    "rv_boundary_exc",
+    "spread_boundary_exc",
+    "para_coherence_exc",
+    "rv_mode_conc_pct",
+    "pref_suf_nmi",
+    "leaf_r2_right18_pct"
+  ],
+  "ranked_systems_10d": [
+    {
+      "system": "MS408_Real_Stars",
+      "d_10d": 0.0,
+      "metrics": {
+        "lag1_left_z": 4.27,
+        "lag1_top50_z": 3.67,
+        "lag1_right_z": 4.34,
+        "globpoly2_right_z": 3.97,
+        "rv_boundary_exc": 0.0784,
+        "spread_boundary_exc": 0.0203,
+        "para_coherence_exc": 0.0522,
+        "rv_mode_conc_pct": 72.7,
+        "pref_suf_nmi": 0.1091,
+        "leaf_r2_right18_pct": 20.2
+      }
+    },
+    {
+      "system": "M4_Null_OpenSpread_Drift",
+      "d_10d": 1.172,
+      "metrics": {
+        "lag1_left_z": 4.45,
+        "lag1_top50_z": 4.57,
+        "lag1_right_z": 5.88,
+        "globpoly2_right_z": 5.44,
+        "rv_boundary_exc": 0.0598,
+        "spread_boundary_exc": 0.0615,
+        "para_coherence_exc": 0.0341,
+        "rv_mode_conc_pct": 72.7,
+        "pref_suf_nmi": 0.0071,
+        "leaf_r2_right18_pct": 29.2
+      }
+    },
+    {
+      "system": "M1_Unified_3Dial_LeafTraj",
+      "d_10d": 1.475,
+      "metrics": {
+        "lag1_left_z": 1.35,
+        "lag1_top50_z": 1.91,
+        "lag1_right_z": 1.87,
+        "globpoly2_right_z": 1.28,
+        "rv_boundary_exc": 0.0557,
+        "spread_boundary_exc": -0.0252,
+        "para_coherence_exc": 0.0361,
+        "rv_mode_conc_pct": 36.4,
+        "pref_suf_nmi": 0.0054,
+        "leaf_r2_right18_pct": 23.6
+      }
+    },
+    {
+      "system": "External_Apicius_Latin",
+      "d_10d": 1.587,
+      "metrics": {
+        "lag1_left_z": 2.48,
+        "lag1_top50_z": 1.98,
+        "lag1_right_z": 3.44,
+        "globpoly2_right_z": 3.41,
+        "rv_boundary_exc": 0.0564,
+        "spread_boundary_exc": -0.0138,
+        "para_coherence_exc": 0.0219,
+        "rv_mode_conc_pct": 33.3,
+        "pref_suf_nmi": 0.1633,
+        "leaf_r2_right18_pct": 29.8
+      }
+    },
+    {
+      "system": "M3_Null_UniversalFatigue",
+      "d_10d": 1.636,
+      "metrics": {
+        "lag1_left_z": 2.4,
+        "lag1_top50_z": 2.11,
+        "lag1_right_z": 1.52,
+        "globpoly2_right_z": -0.53,
+        "rv_boundary_exc": -0.027,
+        "spread_boundary_exc": -0.033,
+        "para_coherence_exc": 0.0368,
+        "rv_mode_conc_pct": 72.7,
+        "pref_suf_nmi": 0.0054,
+        "leaf_r2_right18_pct": 19.8
+      }
+    },
+    {
+      "system": "M2_Null_IndepParas_ModeLock",
+      "d_10d": 1.666,
+      "metrics": {
+        "lag1_left_z": 0.81,
+        "lag1_top50_z": -0.28,
+        "lag1_right_z": -0.01,
+        "globpoly2_right_z": -0.27,
+        "rv_boundary_exc": 0.0283,
+        "spread_boundary_exc": -0.0045,
+        "para_coherence_exc": 0.0463,
+        "rv_mode_conc_pct": 72.7,
+        "pref_suf_nmi": 0.0054,
+        "leaf_r2_right18_pct": 19.1
+      }
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

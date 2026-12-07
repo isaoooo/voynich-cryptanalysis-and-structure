@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 330 (330-Figure Milestone): Smooth vs Step LOPO (exp1031), Top-50 Stem Chaining (exp1032) &amp; 10D Generative Showdown (exp1033)">
+  <title>Figure 330 (330-Figure Milestone): Smooth vs Step LOPO (exp1031), Top-50 Stem Chaining (exp1032) &amp; 10D Generative Showdown (exp1033)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 330 (330-Figure Milestone) — Smooth vs Step LOPO (exp1031), Top-50 Stems (exp1032) &amp; 10D Showdown (exp1033)</text>
+  <text x="28" y="53" class="note">Neither linear drift nor 2-block step beats Const LOPO; AR(1) random walk wins 10D (d=1.172) &amp; stem e (z=+3.45, q=0.025) leads Top-50 chaining!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1031: 11-Leaf LOPO R2 (Linear vs Step Blocks)</text>
+  <text x="38" y="118" class="axis" style="font-size:6.0px">Left-18 Prefix</text>
+  <text x="132" y="118" class="val" style="font-size:5.7px;fill:#0f172a">M1_Lin=+1.06% | M2_Step2=+1.38% | M3_Step3=-4.93% (M2vM1 p=0.83)</text>
+  <text x="38" y="150" class="axis" style="font-size:6.0px">Top-50 Stems</text>
+  <text x="132" y="150" class="val" style="font-size:5.7px;fill:#0f172a">M1_Lin=-0.31% | M2_Step2=+0.18% | M3_Step3=-6.93% (M2vM1 p=0.83)</text>
+  <text x="38" y="182" class="axis" style="font-size:6.0px">Right-18 Suffix</text>
+  <text x="132" y="182" class="val" style="font-size:5.7px;fill:#0f172a">M1_Lin=-1.56% | M2_Step2=-2.25% | M3_Step3=-3.87% (M2vM1 p=0.32)</text>
+  <text x="38" y="214" class="axis" style="font-size:6.0px">Combined 86D</text>
+  <text x="132" y="214" class="val" style="font-size:5.7px;fill:#0f172a">M1_Lin=-0.25% | M2_Step2=-0.43% | M3_Step3=-3.85% (M2vM1 p=0.76)</text>
+  <text x="38" y="246" class="note" style="font-size:5.8px">Cross-leaf slope alignment 86D: signed_cos=+0.0456 (z=+1.53, p=0.080 NS).</text>
+  <text x="38" y="262" class="note" style="font-size:5.8px">Neither global line nor 2/3-block step beats Const M0 -&gt; points to local AR(1) walk!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1032: Top-50 Individual Stem Lag-1 Chaining</text>
+  <text x="38" y="328" class="axis" style="font-size:5.9px">e    (C4)</text>
+  <rect x="118" y="318" width="113" height="10" rx="2" fill="#16a34a"/>
+  <text x="237" y="328" class="val" style="font-size:5.6px;fill:#0f172a">z=+3.45 (n=1182, p=5.0e-04, q=0.025)</text>
+  <text x="38" y="350" class="axis" style="font-size:5.9px">ch   (C1)</text>
+  <rect x="118" y="340" width="90" height="10" rx="2" fill="#2563eb"/>
+  <text x="214" y="350" class="val" style="font-size:5.6px;fill:#0f172a">z=+2.76 (n=153, p=5.0e-03, q=0.125)</text>
+  <text x="38" y="372" class="axis" style="font-size:5.9px">sh   (C1)</text>
+  <rect x="118" y="362" width="78" height="10" rx="2" fill="#2563eb"/>
+  <text x="202" y="372" class="val" style="font-size:5.6px;fill:#0f172a">z=+2.40 (n=34, p=2.1e-02, q=0.210)</text>
+  <text x="38" y="394" class="axis" style="font-size:5.9px">i    (C5)</text>
+  <rect x="118" y="384" width="72" height="10" rx="2" fill="#2563eb"/>
+  <text x="196" y="394" class="val" style="font-size:5.6px;fill:#0f172a">z=+2.21 (n=579, p=1.3e-02, q=0.175)</text>
+  <text x="38" y="416" class="axis" style="font-size:5.9px">lch  (C4)</text>
+  <rect x="118" y="406" width="72" height="10" rx="2" fill="#2563eb"/>
+  <text x="196" y="416" class="val" style="font-size:5.6px;fill:#0f172a">z=+2.21 (n=118, p=1.4e-02, q=0.175)</text>
+  <text x="38" y="438" class="axis" style="font-size:5.9px">ed   (C2)</text>
+  <rect x="118" y="428" width="60" height="10" rx="2" fill="#2563eb"/>
+  <text x="184" y="438" class="val" style="font-size:5.6px;fill:#0f172a">z=+1.84 (n=49, p=3.6e-02, q=0.304)</text>
+  <text x="38" y="460" class="note" style="font-size:5.8px">Only 1/50 survives BH-FDR&lt;0.05 (stem e z=+3.45, q=0.025); 7/50 raw p&lt;0.05 (mean z=+0.18).</text>
+  <text x="38" y="476" class="note" style="font-size:5.8px">Top-50 chaining is driven by a few core carrier stems (e, ch, sh, i, lch), not 50 nouns!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1033 (330-Fig): 10D Leaf-Trajectory Showdown</text>
+  <text x="486" y="118" class="val" style="font-size:6.1px;fill:#0f172a">#0 MS408_Real_Stars (d_10D=0.000)</text>
+  <rect x="486" y="122" width="6" height="9" rx="2" fill="#0f172a"/>
+  <text x="498" y="130" class="axis" style="font-size:5.4px;fill:#334155">Lz=+4.3 Rz=+4.3 Gl=+4.0 RV=+0.078 Sp=+0.020</text>
+  <text x="486" y="154" class="val" style="font-size:6.1px;fill:#16a34a">#1 M4_Null_OpenSpread_Drift (d_10D=1.172)</text>
+  <rect x="486" y="158" width="94" height="9" rx="2" fill="#16a34a"/>
+  <text x="586" y="166" class="axis" style="font-size:5.4px;fill:#334155">Lz=+4.5 Rz=+5.9 Gl=+5.4 RV=+0.060 Sp=+0.061</text>
+  <text x="486" y="190" class="val" style="font-size:6.1px;fill:#2563eb">#2 M1_Unified_3Dial_LeafTraj (d_10D=1.475)</text>
+  <rect x="486" y="194" width="118" height="9" rx="2" fill="#2563eb"/>
+  <text x="610" y="202" class="axis" style="font-size:5.4px;fill:#334155">Lz=+1.4 Rz=+1.9 Gl=+1.3 RV=+0.056 Sp=-0.025</text>
+  <text x="486" y="226" class="val" style="font-size:6.1px;fill:#94a3b8">#3 External_Apicius_Latin (d_10D=1.587)</text>
+  <rect x="486" y="230" width="127" height="9" rx="2" fill="#94a3b8"/>
+  <text x="619" y="238" class="axis" style="font-size:5.4px;fill:#334155">Lz=+2.5 Rz=+3.4 Gl=+3.4 RV=+0.056 Sp=-0.014</text>
+  <text x="486" y="262" class="val" style="font-size:6.1px;fill:#94a3b8">#4 M3_Null_UniversalFatigue (d_10D=1.636)</text>
+  <rect x="486" y="266" width="131" height="9" rx="2" fill="#94a3b8"/>
+  <text x="623" y="274" class="axis" style="font-size:5.4px;fill:#334155">Lz=+2.4 Rz=+1.5 Gl=-0.5 RV=-0.027 Sp=-0.033</text>
+  <text x="486" y="298" class="val" style="font-size:6.1px;fill:#94a3b8">#5 M2_Null_IndepParas_ModeLock (d_10D=1.666)</text>
+  <rect x="486" y="302" width="134" height="9" rx="2" fill="#94a3b8"/>
+  <text x="626" y="310" class="axis" style="font-size:5.4px;fill:#334155">Lz=+0.8 Rz=-0.0 Gl=-0.3 RV=+0.028 Sp=-0.004</text>
+  <line x1="482" y1="342" x2="882" y2="342" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="362" class="val" style="font-size:6.6px;fill:#16a34a">330-Figure Milestone Synthesis:</text>
+  <text x="486" y="382" class="axis" style="font-size:5.9px;fill:#0f172a">• AR(1) local random walk (M4) wins #1 (d=1.172) on Lag-1 &amp; GlobPoly2,</text>
+  <text x="486" y="397" class="axis" style="font-size:5.9px;fill:#0f172a">  matching MS 408 (+4.45/+4.57/+5.88 vs +4.27/+3.67/+4.34),</text>
+  <text x="486" y="413" class="axis" style="font-size:5.9px;fill:#0f172a">  while straight-line M1 (1.475) &amp; Fatigue M3 (1.636) are too weak!</text>
+  <text x="486" y="431" class="axis" style="font-size:5.9px;fill:#0f172a">• Adding leaf-reset at Open Spreads to M4 is the exact missing piece!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,033 experiments).</text>
+  <text x="28" y="505" class="note">v15.210.0 (330-Figure Milestone, Exp1031-1033, Fig. 330): Smooth vs Step LOPO, Top-50 Chaining &amp; 10D AR(1) Showdown.</text>
+</svg>

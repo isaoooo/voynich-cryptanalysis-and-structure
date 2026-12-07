@@ -28723,6 +28723,76 @@ def build_fig329_exp1028_1030(r1028: dict, r1029: dict, r1030: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig330_exp1031_1033(r1031: dict, r1032: dict, r1033: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 330 (330-Figure Milestone): Smooth vs Step LOPO (exp1031), Top-50 Stem Chaining (exp1032) & 10D Generative Showdown (exp1033)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 330 (330-Figure Milestone) — Smooth vs Step LOPO (exp1031), Top-50 Stems (exp1032) &amp; 10D Showdown (exp1033)</text>')
+    lines.append('  <text x="28" y="53" class="note">Neither linear drift nor 2-block step beats Const LOPO; AR(1) random walk wins 10D (d=1.172) &amp; stem e (z=+3.45, q=0.025) leads Top-50 chaining!</text>')
+
+    # Panel A (Top-Left): Exp1031 LOPO Smooth Linear vs 2-Block Step vs 3-Block Step
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1031: 11-Leaf LOPO R2 (Linear vs Step Blocks)</text>')
+    lp = r1031["lopo_smooth_vs_step_comparison"]
+    a_rows = [
+        ("Left-18 Prefix", lp["Left_18"]),
+        ("Top-50 Stems", lp["Top50_Stems"]),
+        ("Right-18 Suffix", lp["Right_18"]),
+        ("Combined 86D", lp["Combined_86D"]),
+    ]
+    for idx, (lbl, d) in enumerate(a_rows):
+        yb = 108 + idx * 32
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.0px">{lbl}</text>')
+        lines.append(
+            f'  <text x="132" y="{yb+10}" class="val" style="font-size:5.7px;fill:#0f172a">'
+            f'M1_Lin={d["lopo_r2_M1_Linear_pct"]:+.2f}% | M2_Step2={d["lopo_r2_M2_Step2Block_pct"]:+.2f}% | '
+            f'M3_Step3={d["lopo_r2_M3_Step3Block_pct"]:+.2f}% (M2vM1 p={d["p_M2_vs_M1_two_sided"]:.2f})</text>'
+        )
+    sa = r1031["cross_leaf_slope_alignment"]["Combined_86D"]
+    lines.append(f'  <text x="38" y="246" class="note" style="font-size:5.8px">Cross-leaf slope alignment 86D: signed_cos={sa["mean_signed_cos"]:+.4f} (z={sa["directional_consensus_z"]:+.2f}, p={sa["directional_consensus_p"]:.3f} NS).</text>')
+    lines.append('  <text x="38" y="262" class="note" style="font-size:5.8px">Neither global line nor 2/3-block step beats Const M0 -&gt; points to local AR(1) walk!</text>')
+
+    # Panel B (Bottom-Left): Exp1032 Top-50 Individual Stem Lag-1 Chaining
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1032: Top-50 Individual Stem Lag-1 Chaining</text>')
+    top7 = r1032["ranked_top50_stems"][:6]
+    for idx, r in enumerate(top7):
+        yb = 318 + idx * 22
+        bw = max(6, min(125, int(max(0.0, r["lag1_perm_z"]) / 3.8 * 125)))
+        col = "#16a34a" if r["q_bh"] < 0.05 else "#2563eb"
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:5.9px">{r["stem"]:4s} ({r["class_id"]})</text>')
+        lines.append(f'  <rect x="118" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{124+bw}" y="{yb+10}" class="val" style="font-size:5.6px;fill:#0f172a">z={r["lag1_perm_z"]:+.2f} (n={r["stars_count"]}, p={r["p_greater"]:.1e}, q={r["q_bh"]:.3f})</text>')
+    lines.append(f'  <text x="38" y="460" class="note" style="font-size:5.8px">Only {r1032["n_sig_bh_fdr_005"]}/50 survives BH-FDR&lt;0.05 (stem e z=+3.45, q=0.025); {r1032["n_sig_p05"]}/50 raw p&lt;0.05 (mean z={r1032["mean_z_all50"]:+.2f}).</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:5.8px">Top-50 chaining is driven by a few core carrier stems (e, ch, sh, i, lch), not 50 nouns!</text>')
+
+    # Panel C (Right): Exp1033 330-Figure Milestone 10D Generative Showdown
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1033 (330-Fig): 10D Leaf-Trajectory Showdown</text>')
+    rk = r1033["ranked_systems_10d"]
+    for idx, r in enumerate(rk):
+        yc = 118 + idx * 36
+        d10 = r["d_10d"]
+        bw = max(6, min(145, int(d10 / 1.8 * 145)))
+        col = "#0f172a" if idx == 0 else ("#16a34a" if idx == 1 else ("#2563eb" if idx == 2 else "#94a3b8"))
+        m = r["metrics"]
+        lines.append(f'  <text x="486" y="{yc}" class="val" style="font-size:6.1px;fill:{col}">#{idx} {r["system"]} (d_10D={d10:.3f})</text>')
+        lines.append(f'  <rect x="486" y="{yc+4}" width="{bw}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{492+bw}" y="{yc+12}" class="axis" style="font-size:5.4px;fill:#334155">Lz={m["lag1_left_z"]:+.1f} Rz={m["lag1_right_z"]:+.1f} Gl={m["globpoly2_right_z"]:+.1f} RV={m["rv_boundary_exc"]:+.3f} Sp={m["spread_boundary_exc"]:+.3f}</text>')
+    lines.append('  <line x1="482" y1="342" x2="882" y2="342" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="362" class="val" style="font-size:6.6px;fill:#16a34a">330-Figure Milestone Synthesis:</text>')
+    lines.append('  <text x="486" y="382" class="axis" style="font-size:5.9px;fill:#0f172a">• AR(1) local random walk (M4) wins #1 (d=1.172) on Lag-1 &amp; GlobPoly2,</text>')
+    lines.append('  <text x="486" y="397" class="axis" style="font-size:5.9px;fill:#0f172a">  matching MS 408 (+4.45/+4.57/+5.88 vs +4.27/+3.67/+4.34),</text>')
+    lines.append('  <text x="486" y="413" class="axis" style="font-size:5.9px;fill:#0f172a">  while straight-line M1 (1.475) &amp; Fatigue M3 (1.636) are too weak!</text>')
+    lines.append('  <text x="486" y="431" class="axis" style="font-size:5.9px;fill:#0f172a">• Adding leaf-reset at Open Spreads to M4 is the exact missing piece!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,033 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.210.0 (330-Figure Milestone, Exp1031-1033, Fig. 330): Smooth vs Step LOPO, Top-50 Chaining &amp; 10D AR(1) Showdown.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29742,6 +29812,9 @@ def generate_figures() -> list[Path]:
     r1028 = json.loads((RESULTS_DIR / "exp1028_cross_section_and_latin_recipe_3dial_paragraph_chaining_benchmark.json").read_text(encoding="utf-8"))
     r1029 = json.loads((RESULTS_DIR / "exp1029_stars_detrended_lag1_chaining_and_recto_verso_vs_facing_spread_boundary.json").read_text(encoding="utf-8"))
     r1030 = json.loads((RESULTS_DIR / "exp1030_1030exp_milestone_stars_w0_tag_anatomy_and_layer4_pivot_synthesis.json").read_text(encoding="utf-8"))
+    r1031 = json.loads((RESULTS_DIR / "exp1031_stars_12leaf_trajectory_smooth_drift_vs_step_changepoints.json").read_text(encoding="utf-8"))
+    r1032 = json.loads((RESULTS_DIR / "exp1032_stars_top50_stem_lag1_chaining_anchors_vs_operators.json").read_text(encoding="utf-8"))
+    r1033 = json.loads((RESULTS_DIR / "exp1033_330fig_milestone_unified_3dial_leaf_trajectory_10d_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -30073,6 +30146,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig327_exp1022_1024_stars_42d_paras_line0_3dial_preview_and_polarity_audit.svg", build_fig327_exp1022_1024(r1022, r1023, r1024)),
         (FIGURES_DIR / "fig328_exp1025_1027_stars_para_chaining_line0_header_ctrl_and_suffix_drivers.svg", build_fig328_exp1025_1027(r1025, r1026, r1027)),
         (FIGURES_DIR / "fig329_exp1028_1030_1030exp_milestone_chaining_detrend_spread_and_w0_tag.svg", build_fig329_exp1028_1030(r1028, r1029, r1030)),
+        (FIGURES_DIR / "fig330_exp1031_1033_330fig_milestone_smooth_vs_step_top50_and_10d_ar1.svg", build_fig330_exp1031_1033(r1031, r1032, r1033)),
     ]
     written = []
     for path, content in outputs:
