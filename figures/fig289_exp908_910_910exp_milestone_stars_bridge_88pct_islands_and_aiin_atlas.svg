@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Fig. 289: 910-Exp Milestone — Stars 87.9% Cross-Sec Bridge, Leaf Islands &amp; -aiin Atlas (Exp908-910)">
+  <title>Fig. 289: 910-Exp Milestone — Stars 87.9% Cross-Sec Bridge, Leaf Islands &amp; -aiin Atlas (Exp908-910)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 289 — 910-Exp Milestone: Stars 87.9% Cross-Section Bridge (Exp908), Folio Islands (Exp909) &amp; -aiin Atlas (Exp910)</text>
+  <text x="28" y="54" class="subtitle">Stars Shared Rare Stems Are Real Cross-Section Vocabulary (Not Coinages), Self-Contained Sheets &amp; Strict W0 Split</text>
+  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.3px">A. Exp908: Stars Same-Folio Shared Rare Stems in Other Sections</text>
+  <text x="38" y="120" class="axis" style="font-size:7.1px">Lev&gt;=2 Shared (n=33)</text>
+  <rect x="166" y="108" width="175" height="15" rx="2" fill="#16a34a"/>
+  <text x="347" y="119" class="val" style="font-size:7.0px;fill:#16a34a">87.9%</text>
+  <text x="38" y="148" class="axis" style="font-size:7.1px">Lev&gt;=2 NonShared Ctrl</text>
+  <rect x="166" y="136" width="130" height="15" rx="2" fill="#64748b"/>
+  <text x="302" y="147" class="val" style="font-size:7.0px;fill:#64748b">65.4%</text>
+  <text x="38" y="176" class="axis" style="font-size:7.1px">Lev&gt;=3 Shared (n=6)</text>
+  <rect x="166" y="164" width="166" height="15" rx="2" fill="#2563eb"/>
+  <text x="338" y="175" class="val" style="font-size:7.0px;fill:#2563eb">83.3%</text>
+  <text x="38" y="204" class="axis" style="font-size:7.1px">Lev&gt;=3 NonShared Ctrl</text>
+  <rect x="166" y="192" width="102" height="15" rx="2" fill="#94a3b8"/>
+  <text x="274" y="203" class="val" style="font-size:7.0px;fill:#94a3b8">51.2%</text>
+  <text x="38" y="232" class="axis" style="font-size:7.1px">Lev&gt;=2 Trapped 1-Fol</text>
+  <rect x="166" y="220" width="6" height="15" rx="2" fill="#dc2626"/>
+  <text x="178" y="231" class="val" style="font-size:7.0px;fill:#dc2626">3.0%</text>
+  <text x="38" y="262" class="note" style="font-size:6.7px">87.9% of Stars Lev&gt;=2 shared stems bridge to HB/HA/Balneo (p=0.011; only 3% trapped)!</text>
+  <rect x="24" y="285" width="430" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="307" class="subtitle" style="font-size:9.3px">B. Exp909: Cross-Leaf Continuity (Stars 25 Folios vs Celsus Latin)</text>
+  <text x="38" y="336" class="axis" style="font-size:7.1px">Stars Adj/Dist Leaf</text>
+  <rect x="164" y="324" width="106" height="15" rx="2" fill="#64748b"/>
+  <text x="276" y="335" class="val" style="font-size:6.8px;fill:#64748b">1.15 (p=0.15 ns)</text>
+  <text x="38" y="368" class="axis" style="font-size:7.1px">Celsus Adj/Dist Leaf</text>
+  <rect x="164" y="356" width="156" height="15" rx="2" fill="#2563eb"/>
+  <text x="326" y="367" class="val" style="font-size:6.8px;fill:#2563eb">1.70 (p=4.9e-19)</text>
+  <text x="38" y="400" class="axis" style="font-size:7.1px">Stars |r(Dist,Jacc)|</text>
+  <rect x="164" y="388" width="16" height="15" rx="2" fill="#ea580c"/>
+  <text x="186" y="399" class="val" style="font-size:6.8px;fill:#ea580c">0.18 (r=-0.18)</text>
+  <text x="38" y="432" class="axis" style="font-size:7.1px">Celsus |r(Dist,Jacc)|</text>
+  <rect x="164" y="420" width="59" height="15" rx="2" fill="#16a34a"/>
+  <text x="229" y="431" class="val" style="font-size:6.8px;fill:#16a34a">0.65 (r=-0.65)</text>
+  <text x="38" y="466" class="note" style="font-size:6.7px">Stars is 3.7x more modular than Celsus (self-contained sheets, not long chapters).</text>
+  <rect x="468" y="70" width="428" height="410" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="92" class="subtitle" style="font-size:9.3px">C. Exp910: Clear-Dot `-aiin` Family Line-Initial W_0% &amp; Prev Ending</text>
+  <text x="482" y="120" class="axis" style="font-size:7.2px">saiin</text>
+  <rect x="546" y="108" width="141" height="14" rx="2" fill="#16a34a"/>
+  <text x="693" y="119" class="val" style="font-size:6.6px;fill:#16a34a">W0=39.9% (n=138, prev -y:58%/-r:8%)</text>
+  <text x="482" y="147" class="axis" style="font-size:7.2px">taiin</text>
+  <rect x="546" y="135" width="135" height="14" rx="2" fill="#16a34a"/>
+  <text x="687" y="146" class="val" style="font-size:6.6px;fill:#16a34a">W0=38.2% (n=34, prev -y:57%/-r:0%)</text>
+  <text x="482" y="174" class="axis" style="font-size:7.2px">daiin</text>
+  <rect x="546" y="162" width="73" height="14" rx="2" fill="#16a34a"/>
+  <text x="625" y="173" class="val" style="font-size:6.6px;fill:#16a34a">W0=20.8% (n=750, prev -y:49%/-r:11%)</text>
+  <text x="482" y="201" class="axis" style="font-size:7.2px">qokaiin</text>
+  <rect x="546" y="189" width="39" height="14" rx="2" fill="#2563eb"/>
+  <text x="591" y="200" class="val" style="font-size:6.6px;fill:#2563eb">W0=11.1% (n=261, prev -y:72%/-r:6%)</text>
+  <text x="482" y="228" class="axis" style="font-size:7.2px">or.aiin</text>
+  <rect x="546" y="216" width="39" height="14" rx="2" fill="#2563eb"/>
+  <text x="591" y="227" class="val" style="font-size:6.6px;fill:#2563eb">W0=11.1% (n=27, prev -y:33%/-r:42%)</text>
+  <text x="482" y="255" class="axis" style="font-size:7.2px">oraiin</text>
+  <rect x="546" y="243" width="31" height="14" rx="2" fill="#2563eb"/>
+  <text x="583" y="254" class="val" style="font-size:6.6px;fill:#2563eb">W0=8.8% (n=57, prev -y:29%/-r:25%)</text>
+  <text x="482" y="282" class="axis" style="font-size:7.2px">okaiin</text>
+  <rect x="546" y="270" width="26" height="14" rx="2" fill="#2563eb"/>
+  <text x="578" y="281" class="val" style="font-size:6.6px;fill:#2563eb">W0=7.4% (n=202, prev -y:30%/-r:17%)</text>
+  <text x="482" y="309" class="axis" style="font-size:7.2px">otaiin</text>
+  <rect x="546" y="297" width="10" height="14" rx="2" fill="#2563eb"/>
+  <text x="562" y="308" class="val" style="font-size:6.6px;fill:#2563eb">W0=2.9% (n=136, prev -y:39%/-r:16%)</text>
+  <text x="482" y="336" class="axis" style="font-size:7.2px">s.aiin</text>
+  <rect x="546" y="324" width="3" height="14" rx="2" fill="#dc2626"/>
+  <text x="555" y="335" class="val" style="font-size:6.6px;fill:#dc2626">W0=0.0% (n=25, prev -y:24%/-r:12%)</text>
+  <text x="482" y="363" class="axis" style="font-size:7.2px">aiin</text>
+  <rect x="546" y="351" width="3" height="14" rx="2" fill="#dc2626"/>
+  <text x="555" y="362" class="val" style="font-size:6.6px;fill:#dc2626">W0=0.0% (n=284, prev -y:6%/-r:48%)</text>
+  <line x1="482" y1="384" x2="882" y2="384" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="406" class="subtitle" style="font-size:8.4px">910-Experiment Milestone Takeaway:</text>
+  <text x="482" y="426" class="axis" style="font-size:7.0px;fill:#1e293b">• Stars shared rare stems (pcheda, pola, cheod, tsheod) bridge 87.9%</text>
+  <text x="488" y="442" class="axis" style="font-size:7.0px;fill:#1e293b">into other sections, organizing self-contained recipe sheets.</text>
+  <text x="482" y="460" class="axis" style="font-size:7.0px;fill:#1e293b">• saiin/daiin W0=23.8% vs bare aiin 0.0% (p=4.9e-29; 0 plaintext).</text>
+  <text x="28" y="498" class="note">v15.169.0 (910-Exp Milestone, Exp908-910): Stars 87.9% Bridge, Self-Contained Sheets &amp; -aiin W0 Atlas.</text>
+</svg>

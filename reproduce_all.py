@@ -923,6 +923,9 @@ from exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause import run_e
 from exp905_stars_leaf_cohesion_ortho_distant_lev3_vs_lev2_family_test import run_exp905
 from exp906_herbalA_different_plants_rv_vs_facing_spread_session_test import run_exp906
 from exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence import run_exp907
+from exp908_stars_lev3_459x_shared_rare_stems_actual_inventory_and_cross_section_bridge import run_exp908
+from exp909_stars_25folios_distant_rare_stem_topic_clustering_vs_celsus import run_exp909
+from exp910_910exp_milestone_aiin_family_split_vs_fused_role_grammar_atlas import run_exp910
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1857,6 +1860,9 @@ def main():
     r905 = run_exp905()
     r906 = run_exp906()
     r907 = run_exp907()
+    r908 = run_exp908()
+    r909 = run_exp909()
+    r910 = run_exp910()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2974,6 +2980,9 @@ def main():
             "exp905_stars_lev3_sameall_ratio": r905["ms408_stars_strata"]["Distant_Lev3plus"]["SameFolio_All_ratio"],
             "exp906_herbalA_lev2_rv_vs_spread_p": r906["results"]["Herbal_A"]["Distant_Lev2plus"]["p_rv_vs_spread"],
             "exp907_s_aiin_vs_saiin_pos_p": r907["pair_comparisons"]["s.aiin_vs_saiin"]["pos_mw_p"],
+            "exp908_stars_lev2_shared_other_sec_pct": r908["Lev2plus"]["shared_rates"]["in_any_other_sec_pct"],
+            "exp909_stars_crossleaf_spearman_r": r909["ms408_stars"]["cross_leaf_dist_spearman_r"],
+            "exp910_saiin_daiin_w0_pct": r910["key_contrasts"]["saiin_daiin_w0_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

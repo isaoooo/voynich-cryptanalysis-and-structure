@@ -528,6 +528,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (902, 905, "derived_from", "[Hole L4-1] Stars cross-paragraph cohesion escalates sharply on orthographically distant rare stems: Lev=1 1.33x -> Lev>=2 Dist3+ 2.60x (p=6.3e-6, beating Celsus 1.89x) -> Lev>=3 SameAll 4.59x (p=1.6e-5) / Dist3+ 4.37x vs Spread 0.40x"),
     (902, 906, "derived_from", "[Hole L4-1/L3-2] Acid test on Herbal-A (different plants on r/v): Herbal-A R/V is NULL on Drop Top-50 & Lev>=2 (p=0.31-0.61) while Stars R/V is sig (1.48x, p=0.017), ruling out generic 1-leaf session artifacts"),
     (903, 907, "derived_from", "[Hole L4-2] Clear-dot s.aiin (pos 0.584, W0 0.0% vs saiin 0.380, W0 39.9%, p=0.0079), or.aiin (p=0.037) & ar.aiin (p=0.011) occupy distinct line-position slots from fused forms"),
+    (905, 908, "derived_from", "[Hole L4-1] 29/33 (87.9%) of Stars same-folio shared Lev>=2 rare stems (22/25 folios) appear in other sections (HB 51.5%, HA 33.3%, B 30.3% vs ctrl 65.4%, p=0.0112; only 3.0% trapped)"),
+    (905, 909, "derived_from", "[Hole L4-1] Stars 25 folios are 3.7x more modular than Celsus Latin (cross-leaf dist r=-0.176 vs -0.651; adj/dist leaf 1.15x p=0.154), acting as self-contained recipe sheets"),
+    (907, 910, "derived_from", "[Hole L4-2 · 910-Exp Milestone] Complete 17-form clear-dot -aiin family role atlas: saiin/daiin W0=23.8% vs bare aiin 0.0% (0/284, p=4.9e-29) & s.aiin 0.0% (p=1.5e-5)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

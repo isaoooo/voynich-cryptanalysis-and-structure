@@ -1,0 +1,182 @@
+{
+  "experiment": "Exp910_910Exp_Milestone_aiin_Family_Split_vs_Fused_Role_Atlas",
+  "atlas": {
+    "saiin": {
+      "freq": 138,
+      "mean_pos": 0.38,
+      "w0_pct": 39.9,
+      "wlast_pct": 9.4,
+      "curB_pct": 71.7,
+      "prev_y_pct": 57.8,
+      "prev_r_pct": 8.4,
+      "prev_l_pct": 18.1
+    },
+    "daiin": {
+      "freq": 750,
+      "mean_pos": 0.497,
+      "w0_pct": 20.8,
+      "wlast_pct": 14.8,
+      "curB_pct": 38.2,
+      "prev_y_pct": 49.3,
+      "prev_r_pct": 10.8,
+      "prev_l_pct": 24.6
+    },
+    "qokaiin": {
+      "freq": 261,
+      "mean_pos": 0.457,
+      "w0_pct": 11.1,
+      "wlast_pct": 5.0,
+      "curB_pct": 91.6,
+      "prev_y_pct": 72.4,
+      "prev_r_pct": 6.0,
+      "prev_l_pct": 9.1
+    },
+    "okaiin": {
+      "freq": 202,
+      "mean_pos": 0.484,
+      "w0_pct": 7.4,
+      "wlast_pct": 6.4,
+      "curB_pct": 83.5,
+      "prev_y_pct": 30.5,
+      "prev_r_pct": 16.6,
+      "prev_l_pct": 16.6
+    },
+    "otaiin": {
+      "freq": 136,
+      "mean_pos": 0.595,
+      "w0_pct": 2.9,
+      "wlast_pct": 8.1,
+      "curB_pct": 80.0,
+      "prev_y_pct": 39.4,
+      "prev_r_pct": 15.9,
+      "prev_l_pct": 9.8
+    },
+    "kaiin": {
+      "freq": 41,
+      "mean_pos": 0.548,
+      "w0_pct": 2.4,
+      "wlast_pct": 2.4,
+      "curB_pct": 78.0,
+      "prev_y_pct": 32.5,
+      "prev_r_pct": 12.5,
+      "prev_l_pct": 45.0
+    },
+    "taiin": {
+      "freq": 34,
+      "mean_pos": 0.393,
+      "w0_pct": 38.2,
+      "wlast_pct": 5.9,
+      "curB_pct": 64.7,
+      "prev_y_pct": 57.1,
+      "prev_r_pct": 0.0,
+      "prev_l_pct": 28.6
+    },
+    "chaiin": {
+      "freq": 41,
+      "mean_pos": 0.543,
+      "w0_pct": 0.0,
+      "wlast_pct": 19.5,
+      "curB_pct": 24.4,
+      "prev_y_pct": 22.0,
+      "prev_r_pct": 24.4,
+      "prev_l_pct": 22.0
+    },
+    "shaiin": {
+      "freq": 18,
+      "mean_pos": 0.297,
+      "w0_pct": 11.1,
+      "wlast_pct": 0.0,
+      "curB_pct": 27.8,
+      "prev_y_pct": 6.2,
+      "prev_r_pct": 43.8,
+      "prev_l_pct": 6.2
+    },
+    "oraiin": {
+      "freq": 57,
+      "mean_pos": 0.56,
+      "w0_pct": 8.8,
+      "wlast_pct": 14.0,
+      "curB_pct": 82.5,
+      "prev_y_pct": 28.8,
+      "prev_r_pct": 25.0,
+      "prev_l_pct": 13.5
+    },
+    "olaiin": {
+      "freq": 46,
+      "mean_pos": 0.43,
+      "w0_pct": 8.7,
+      "wlast_pct": 4.3,
+      "curB_pct": 78.3,
+      "prev_y_pct": 21.4,
+      "prev_r_pct": 23.8,
+      "prev_l_pct": 28.6
+    },
+    "araiin": {
+      "freq": 17,
+      "mean_pos": 0.622,
+      "w0_pct": 0.0,
+      "wlast_pct": 17.6,
+      "curB_pct": 100.0,
+      "prev_y_pct": 29.4,
+      "prev_r_pct": 23.5,
+      "prev_l_pct": 17.6
+    },
+    "aiin": {
+      "freq": 284,
+      "mean_pos": 0.538,
+      "w0_pct": 0.0,
+      "wlast_pct": 7.0,
+      "curB_pct": 80.9,
+      "prev_y_pct": 5.6,
+      "prev_r_pct": 48.2,
+      "prev_l_pct": 7.0
+    },
+    "s.aiin": {
+      "freq": 25,
+      "mean_pos": 0.584,
+      "w0_pct": 0.0,
+      "wlast_pct": 8.0,
+      "curB_pct": 56.0,
+      "prev_y_pct": 24.0,
+      "prev_r_pct": 12.0,
+      "prev_l_pct": 48.0
+    },
+    "or.aiin": {
+      "freq": 27,
+      "mean_pos": 0.396,
+      "w0_pct": 11.1,
+      "wlast_pct": 0.0,
+      "curB_pct": 66.7,
+      "prev_y_pct": 33.3,
+      "prev_r_pct": 41.7,
+      "prev_l_pct": 8.3
+    },
+    "ar.aiin": {
+      "freq": 11,
+      "mean_pos": 0.336,
+      "w0_pct": 9.1,
+      "wlast_pct": 0.0,
+      "curB_pct": 100.0,
+      "prev_y_pct": 40.0,
+      "prev_r_pct": 30.0,
+      "prev_l_pct": 10.0
+    },
+    "ol.aiin": {
+      "freq": 5,
+      "mean_pos": 0.548,
+      "w0_pct": 20.0,
+      "wlast_pct": 20.0,
+      "curB_pct": 80.0,
+      "prev_y_pct": 25.0,
+      "prev_r_pct": 75.0,
+      "prev_l_pct": 0.0
+    }
+  },
+  "key_contrasts": {
+    "saiin_daiin_w0_pct": 23.76,
+    "bare_aiin_w0_pct": 0.0,
+    "saiin_daiin_vs_aiin_w0_p": 4.8971953919390147e-29,
+    "saiin_vs_s_aiin_w0_p": 1.4788360892130595e-05
+  },
+  "historical_plaintext_words_claimed": 0
+}

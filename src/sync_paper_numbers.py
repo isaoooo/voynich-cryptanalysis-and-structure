@@ -785,6 +785,9 @@ def sync_paper_numbers() -> Path:
     r905 = load("exp905_stars_leaf_cohesion_ortho_distant_lev3_vs_lev2_family_test.json")
     r906 = load("exp906_herbalA_different_plants_rv_vs_facing_spread_session_test.json")
     r907 = load("exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence.json")
+    r908 = load("exp908_stars_lev3_459x_shared_rare_stems_actual_inventory_and_cross_section_bridge.json")
+    r909 = load("exp909_stars_25folios_distant_rare_stem_topic_clustering_vs_celsus.json")
+    r910 = load("exp910_910exp_milestone_aiin_family_split_vs_fused_role_grammar_atlas.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1737,6 +1740,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineZeroFiveLevThree}}{{{r905['ms408_stars_strata']['Distant_Lev3plus']['SameFolio_All_ratio']:.2f}}}",
         f"\\newcommand{{\\ExpNineZeroSixStarsRv}}{{{r906['results']['Stars']['Distant_Lev2plus']['rv_ratio']:.2f}}}",
         f"\\newcommand{{\\ExpNineZeroSevenSaiinWZero}}{{{r907['pair_comparisons']['s.aiin_vs_saiin']['fused']['w0_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineZeroEightOtherSec}}{{{r908['Lev2plus']['shared_rates']['in_any_other_sec_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineZeroNineStarsR}}{{{r909['ms408_stars']['cross_leaf_dist_spearman_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpNineOneZeroWZero}}{{{r910['key_contrasts']['saiin_daiin_w0_pct']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

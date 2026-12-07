@@ -25592,6 +25592,80 @@ def build_fig288_exp905_907(r905: dict, r906: dict, r907: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig289_exp908_910(r908: dict, r909: dict, r910: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(w, h, "Fig. 289: 910-Exp Milestone — Stars 87.9% Cross-Sec Bridge, Leaf Islands & -aiin Atlas (Exp908-910)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 289 — 910-Exp Milestone: Stars 87.9% Cross-Section Bridge (Exp908), Folio Islands (Exp909) &amp; -aiin Atlas (Exp910)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">Stars Shared Rare Stems Are Real Cross-Section Vocabulary (Not Coinages), Self-Contained Sheets &amp; Strict W0 Split</text>'
+    )
+
+    # Panel A (Left Top): Exp908 Stars Lev>=2/3 Shared Rare Stems Cross-Section Presence
+    lines.append('  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.3px">A. Exp908: Stars Same-Folio Shared Rare Stems in Other Sections</text>')
+    s2 = r908["Lev2plus"]
+    s3 = r908["Lev3plus"]
+    bars_a = [
+        ("Lev&gt;=2 Shared (n=33)", s2["shared_rates"]["in_any_other_sec_pct"], "#16a34a"),
+        ("Lev&gt;=2 NonShared Ctrl", s2["control_freq2_nonshared_rates"]["in_any_other_sec_pct"], "#64748b"),
+        ("Lev&gt;=3 Shared (n=6)", s3["shared_rates"]["in_any_other_sec_pct"], "#2563eb"),
+        ("Lev&gt;=3 NonShared Ctrl", s3["control_freq2_nonshared_rates"]["in_any_other_sec_pct"], "#94a3b8"),
+        ("Lev&gt;=2 Trapped 1-Fol", s2["trapped_single_folio_pct"], "#dc2626"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_a):
+        yb = 108 + idx * 28
+        bw = max(4, min(200, int(val / 100.0 * 200)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:7.1px">{lbl}</text>')
+        lines.append(f'  <rect x="166" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{172+bw}" y="{yb+11}" class="val" style="font-size:7.0px;fill:{col}">{val:.1f}%</text>')
+    lines.append('  <text x="38" y="262" class="note" style="font-size:6.7px">87.9% of Stars Lev&gt;=2 shared stems bridge to HB/HA/Balneo (p=0.011; only 3% trapped)!</text>')
+
+    # Panel B (Left Bottom): Exp909 Stars 25 Folios vs Celsus 25 Pages
+    lines.append('  <rect x="24" y="285" width="430" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="307" class="subtitle" style="font-size:9.3px">B. Exp909: Cross-Leaf Continuity (Stars 25 Folios vs Celsus Latin)</text>')
+    ms9 = r909["ms408_stars"]
+    lt9 = r909["celsus_latin"]
+    bars_b = [
+        ("Stars Adj/Dist Leaf", ms9["adj_over_dist_ratio"], f"p={ms9['adj_vs_dist_p']:.2f} ns", "#64748b"),
+        ("Celsus Adj/Dist Leaf", lt9["adj_over_dist_ratio"], f"p={lt9['adj_vs_dist_p']:.1e}", "#2563eb"),
+        ("Stars |r(Dist,Jacc)|", abs(ms9["cross_leaf_dist_spearman_r"]), f"r={ms9['cross_leaf_dist_spearman_r']:+.2f}", "#ea580c"),
+        ("Celsus |r(Dist,Jacc)|", abs(lt9["cross_leaf_dist_spearman_r"]), f"r={lt9['cross_leaf_dist_spearman_r']:+.2f}", "#16a34a"),
+    ]
+    for idx, (lbl, val, note, col) in enumerate(bars_b):
+        yb = 324 + idx * 32
+        bw = max(6, min(175, int(val / 1.9 * 175)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:7.1px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="164" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{170+bw}" y="{yb+11}" class="val" style="font-size:6.8px;fill:{col}">{val:.2f} ({escape(note)})</text>')
+    lines.append('  <text x="38" y="466" class="note" style="font-size:6.7px">Stars is 3.7x more modular than Celsus (self-contained sheets, not long chapters).</text>')
+
+    # Panel C (Right): Exp910 Complete Clear-Space `-aiin` Family W_0% Atlas
+    lines.append('  <rect x="468" y="70" width="428" height="410" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.3px">C. Exp910: Clear-Dot `-aiin` Family Line-Initial W_0% &amp; Prev Ending</text>')
+    at = r910["atlas"]
+    order_c = ["saiin", "taiin", "daiin", "qokaiin", "or.aiin", "oraiin", "okaiin", "otaiin", "s.aiin", "aiin"]
+    for idx, k in enumerate(order_c):
+        obj = at[k]
+        yb = 108 + idx * 27
+        w0 = obj["w0_pct"]
+        bw = max(3, min(160, int(w0 / 45.0 * 160)))
+        col = "#16a34a" if w0 >= 20 else ("#2563eb" if w0 > 0 else "#dc2626")
+        lines.append(f'  <text x="482" y="{yb+12}" class="axis" style="font-size:7.2px">{escape(k)}</text>')
+        lines.append(f'  <rect x="546" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{552+bw}" y="{yb+11}" class="val" style="font-size:6.6px;fill:{col}">W0={w0:.1f}% (n={obj["freq"]}, prev -y:{obj["prev_y_pct"]:.0f}%/-r:{obj["prev_r_pct"]:.0f}%)</text>')
+
+    lines.append('  <line x1="482" y1="384" x2="882" y2="384" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="406" class="subtitle" style="font-size:8.4px">910-Experiment Milestone Takeaway:</text>')
+    lines.append('  <text x="482" y="426" class="axis" style="font-size:7.0px;fill:#1e293b">• Stars shared rare stems (pcheda, pola, cheod, tsheod) bridge 87.9%</text>')
+    lines.append('  <text x="488" y="442" class="axis" style="font-size:7.0px;fill:#1e293b">into other sections, organizing self-contained recipe sheets.</text>')
+    lines.append('  <text x="482" y="460" class="axis" style="font-size:7.0px;fill:#1e293b">• saiin/daiin W0=23.8% vs bare aiin 0.0% (p=4.9e-29; 0 plaintext).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.169.0 (910-Exp Milestone, Exp908-910): Stars 87.9% Bridge, Self-Contained Sheets &amp; -aiin W0 Atlas.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -26488,6 +26562,9 @@ def generate_figures() -> list[Path]:
     r905 = json.loads((RESULTS_DIR / "exp905_stars_leaf_cohesion_ortho_distant_lev3_vs_lev2_family_test.json").read_text(encoding="utf-8"))
     r906 = json.loads((RESULTS_DIR / "exp906_herbalA_different_plants_rv_vs_facing_spread_session_test.json").read_text(encoding="utf-8"))
     r907 = json.loads((RESULTS_DIR / "exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence.json").read_text(encoding="utf-8"))
+    r908 = json.loads((RESULTS_DIR / "exp908_stars_lev3_459x_shared_rare_stems_actual_inventory_and_cross_section_bridge.json").read_text(encoding="utf-8"))
+    r909 = json.loads((RESULTS_DIR / "exp909_stars_25folios_distant_rare_stem_topic_clustering_vs_celsus.json").read_text(encoding="utf-8"))
+    r910 = json.loads((RESULTS_DIR / "exp910_910exp_milestone_aiin_family_split_vs_fused_role_grammar_atlas.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26778,6 +26855,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig286_exp899_901_900exp_milestone_crosspara_cohesion_comma_ctrl_and_ledger.svg", build_fig286_exp899_901(r899, r900, r901)),
         (FIGURES_DIR / "fig287_exp902_904_stars_leaf_cliff_sor_aiin_frame_and_balneo_pool.svg", build_fig287_exp902_904(r902, r903, r904)),
         (FIGURES_DIR / "fig288_exp905_907_stars_lev3_459x_herbal_rv_null_and_split_vs_fused.svg", build_fig288_exp905_907(r905, r906, r907)),
+        (FIGURES_DIR / "fig289_exp908_910_910exp_milestone_stars_bridge_88pct_islands_and_aiin_atlas.svg", build_fig289_exp908_910(r908, r909, r910)),
     ]
     written = []
     for path, content in outputs:

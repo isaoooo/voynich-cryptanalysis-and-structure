@@ -1,0 +1,478 @@
+{
+  "experiment": "Exp908_Stars_Lev3_Shared_Rare_Stems_Inventory_and_CrossSection_Bridge",
+  "Lev3plus": {
+    "n_folios_contributing": 6,
+    "shared_rates": {
+      "n_stems": 6,
+      "mean_stars_freq": 4.33,
+      "mean_stars_folios": 2.67,
+      "single_stars_folio_pct": 16.7,
+      "in_any_other_sec_pct": 83.3,
+      "in_Herbal_A_pct": 33.3,
+      "in_Herbal_B_pct": 33.3,
+      "in_Pharma_All_pct": 16.7,
+      "in_Balneo_pct": 16.7
+    },
+    "control_freq2_nonshared_rates": {
+      "n_stems": 43,
+      "mean_stars_freq": 2.28,
+      "mean_stars_folios": 2.26,
+      "single_stars_folio_pct": 0.0,
+      "in_any_other_sec_pct": 51.2,
+      "in_Herbal_A_pct": 20.9,
+      "in_Herbal_B_pct": 16.3,
+      "in_Pharma_All_pct": 14.0,
+      "in_Balneo_pct": 14.0
+    },
+    "trapped_single_folio_pct": 0.0,
+    "ctrl_trapped_single_folio_pct": 0.0,
+    "trapped_fisher_p": 1.0,
+    "in_other_sec_fisher_p": 0.2043577375446016,
+    "top_examples": [
+      {
+        "stem": "pcheda",
+        "lev_from_top50": 3,
+        "stars_freq": 7,
+        "n_stars_folios": 4,
+        "shared_on_folios": [
+          "f105v",
+          "f108v"
+        ],
+        "in_other_secs": [
+          "Herbal_B",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "opchedaiin",
+          "pchedaiin",
+          "qopchedaiin"
+        ]
+      },
+      {
+        "stem": "pola",
+        "lev_from_top50": 3,
+        "stars_freq": 6,
+        "n_stars_folios": 3,
+        "shared_on_folios": [
+          "f113v"
+        ],
+        "in_other_secs": [
+          "Pharma_All",
+          "Balneo",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "polaiin",
+          "opolaiin"
+        ]
+      },
+      {
+        "stem": "cheod",
+        "lev_from_top50": 3,
+        "stars_freq": 5,
+        "n_stars_folios": 4,
+        "shared_on_folios": [
+          "f114r"
+        ],
+        "in_other_secs": [
+          "Herbal_A",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "ycheod",
+          "ycheodain",
+          "dcheod"
+        ]
+      },
+      {
+        "stem": "rodam",
+        "lev_from_top50": 3,
+        "stars_freq": 3,
+        "n_stars_folios": 2,
+        "shared_on_folios": [
+          "f115v"
+        ],
+        "in_other_secs": [],
+        "top_surface": [
+          "rodam",
+          "arodam"
+        ]
+      },
+      {
+        "stem": "tsheod",
+        "lev_from_top50": 3,
+        "stars_freq": 3,
+        "n_stars_folios": 2,
+        "shared_on_folios": [
+          "f104r"
+        ],
+        "in_other_secs": [
+          "Herbal_B"
+        ],
+        "top_surface": [
+          "qotsheod",
+          "tsheodl",
+          "tsheodar"
+        ]
+      },
+      {
+        "stem": "ctheo",
+        "lev_from_top50": 3,
+        "stars_freq": 2,
+        "n_stars_folios": 1,
+        "shared_on_folios": [
+          "f104r"
+        ],
+        "in_other_secs": [
+          "Herbal_A"
+        ],
+        "top_surface": [
+          "octheody",
+          "qoctheody"
+        ]
+      }
+    ]
+  },
+  "Lev2plus": {
+    "n_folios_contributing": 22,
+    "shared_rates": {
+      "n_stems": 33,
+      "mean_stars_freq": 7.09,
+      "mean_stars_folios": 4.7,
+      "single_stars_folio_pct": 12.1,
+      "in_any_other_sec_pct": 87.9,
+      "in_Herbal_A_pct": 33.3,
+      "in_Herbal_B_pct": 51.5,
+      "in_Pharma_All_pct": 27.3,
+      "in_Balneo_pct": 30.3
+    },
+    "control_freq2_nonshared_rates": {
+      "n_stems": 133,
+      "mean_stars_freq": 2.55,
+      "mean_stars_folios": 2.51,
+      "single_stars_folio_pct": 0.0,
+      "in_any_other_sec_pct": 65.4,
+      "in_Herbal_A_pct": 32.3,
+      "in_Herbal_B_pct": 24.1,
+      "in_Pharma_All_pct": 19.5,
+      "in_Balneo_pct": 21.1
+    },
+    "trapped_single_folio_pct": 3.0,
+    "ctrl_trapped_single_folio_pct": 0.0,
+    "trapped_fisher_p": 0.19879518072289157,
+    "in_other_sec_fisher_p": 0.011174217769685819,
+    "top_examples": [
+      {
+        "stem": "ched",
+        "lev_from_top50": 2,
+        "stars_freq": 14,
+        "n_stars_folios": 7,
+        "shared_on_folios": [
+          "f108r",
+          "f111r",
+          "f114r",
+          "f114v",
+          "f115r"
+        ],
+        "in_other_secs": [
+          "Balneo",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "ychedal",
+          "ychedar",
+          "ychedain"
+        ]
+      },
+      {
+        "stem": "cheo",
+        "lev_from_top50": 2,
+        "stars_freq": 19,
+        "n_stars_folios": 12,
+        "shared_on_folios": [
+          "f104v",
+          "f106r",
+          "f106v",
+          "f113v"
+        ],
+        "in_other_secs": [
+          "Herbal_A",
+          "Herbal_B",
+          "Pharma_All",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "ycheo",
+          "ycheody",
+          "dcheo"
+        ]
+      },
+      {
+        "stem": "aram",
+        "lev_from_top50": 2,
+        "stars_freq": 11,
+        "n_stars_folios": 7,
+        "shared_on_folios": [
+          "f106v",
+          "f107r",
+          "f108r",
+          "f113v"
+        ],
+        "in_other_secs": [
+          "Pharma_All",
+          "Pharma_Lf",
+          "Balneo",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "sharam",
+          "charam",
+          "otaram"
+        ]
+      },
+      {
+        "stem": "pched",
+        "lev_from_top50": 2,
+        "stars_freq": 15,
+        "n_stars_folios": 10,
+        "shared_on_folios": [
+          "f103r",
+          "f105v",
+          "f111r"
+        ],
+        "in_other_secs": [
+          "Herbal_B",
+          "Balneo",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "pchedal",
+          "pchedar",
+          "opched"
+        ]
+      },
+      {
+        "stem": "lkeeo",
+        "lev_from_top50": 2,
+        "stars_freq": 13,
+        "n_stars_folios": 8,
+        "shared_on_folios": [
+          "f107v",
+          "f113r",
+          "f115v"
+        ],
+        "in_other_secs": [
+          "Herbal_A",
+          "Herbal_B",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "lkeeody",
+          "olkeeody",
+          "olkeeo"
+        ]
+      },
+      {
+        "stem": "pcheo",
+        "lev_from_top50": 2,
+        "stars_freq": 11,
+        "n_stars_folios": 7,
+        "shared_on_folios": [
+          "f105v",
+          "f106r",
+          "f113r"
+        ],
+        "in_other_secs": [
+          "Herbal_A",
+          "Herbal_B",
+          "Pharma_All",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "pcheody",
+          "qopcheo",
+          "pcheo"
+        ]
+      },
+      {
+        "stem": "tched",
+        "lev_from_top50": 2,
+        "stars_freq": 11,
+        "n_stars_folios": 7,
+        "shared_on_folios": [
+          "f104v",
+          "f114v",
+          "f115v"
+        ],
+        "in_other_secs": [
+          "Herbal_B",
+          "Balneo",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "qotched",
+          "tchedor",
+          "tchedal"
+        ]
+      },
+      {
+        "stem": "cheeo",
+        "lev_from_top50": 2,
+        "stars_freq": 9,
+        "n_stars_folios": 6,
+        "shared_on_folios": [
+          "f104v",
+          "f105v",
+          "f106r"
+        ],
+        "in_other_secs": [
+          "Herbal_B",
+          "Pharma_All",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "ycheeo",
+          "ycheeoy",
+          "dcheeoy"
+        ]
+      },
+      {
+        "stem": "eeda",
+        "lev_from_top50": 2,
+        "stars_freq": 12,
+        "n_stars_folios": 8,
+        "shared_on_folios": [
+          "f104v",
+          "f114r"
+        ],
+        "in_other_secs": [
+          "Herbal_B"
+        ],
+        "top_surface": [
+          "qoeedaiin",
+          "oeedaiin",
+          "qoeeda"
+        ]
+      },
+      {
+        "stem": "teed",
+        "lev_from_top50": 2,
+        "stars_freq": 9,
+        "n_stars_folios": 7,
+        "shared_on_folios": [
+          "f108v",
+          "f111r"
+        ],
+        "in_other_secs": [
+          "Herbal_B",
+          "Balneo"
+        ],
+        "top_surface": [
+          "teedar",
+          "qoteedar",
+          "qoteed"
+        ]
+      },
+      {
+        "stem": "iin",
+        "lev_from_top50": 2,
+        "stars_freq": 8,
+        "n_stars_folios": 5,
+        "shared_on_folios": [
+          "f105r",
+          "f107r"
+        ],
+        "in_other_secs": [
+          "Herbal_A",
+          "Herbal_B",
+          "Pharma_All",
+          "Pharma_Lf",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "daiindy",
+          "aiinal",
+          "oiinol"
+        ]
+      },
+      {
+        "stem": "pol",
+        "lev_from_top50": 2,
+        "stars_freq": 8,
+        "n_stars_folios": 6,
+        "shared_on_folios": [
+          "f111v",
+          "f112v"
+        ],
+        "in_other_secs": [
+          "Pharma_All",
+          "Balneo",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "polal",
+          "poly",
+          "polar"
+        ]
+      },
+      {
+        "stem": "pcheda",
+        "lev_from_top50": 3,
+        "stars_freq": 7,
+        "n_stars_folios": 4,
+        "shared_on_folios": [
+          "f105v",
+          "f108v"
+        ],
+        "in_other_secs": [
+          "Herbal_B",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "opchedaiin",
+          "pchedaiin",
+          "qopchedaiin"
+        ]
+      },
+      {
+        "stem": "sheo",
+        "lev_from_top50": 2,
+        "stars_freq": 9,
+        "n_stars_folios": 7,
+        "shared_on_folios": [
+          "f113r"
+        ],
+        "in_other_secs": [
+          "Herbal_A",
+          "Pharma_All",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "dsheo",
+          "dsheoy",
+          "ysheody"
+        ]
+      },
+      {
+        "stem": "keed",
+        "lev_from_top50": 2,
+        "stars_freq": 7,
+        "n_stars_folios": 5,
+        "shared_on_folios": [
+          "f112v"
+        ],
+        "in_other_secs": [
+          "Herbal_B",
+          "Balneo",
+          "Zodiac_Astro"
+        ],
+        "top_surface": [
+          "keedal",
+          "keed",
+          "keedar"
+        ]
+      }
+    ]
+  },
+  "historical_plaintext_words_claimed": 0
+}

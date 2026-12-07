@@ -1,0 +1,27 @@
+{
+  "experiment": "Exp909_Stars_25Folios_Distant_RareStem_Chapters_vs_Leaf_Islands",
+  "ms408_stars": {
+    "n_folios": 25,
+    "nn_same_leaf_hits": 1,
+    "nn_same_leaf_total": 24,
+    "nn_same_leaf_pct": 4.2,
+    "chance_nn_pct": 4.2,
+    "mean_nn_jacc": 0.0655,
+    "mean_median_jacc": 0.0238,
+    "adj_leaf_mean_jacc": 0.0275,
+    "dist_leaf_mean_jacc": 0.0239,
+    "adj_over_dist_ratio": 1.152,
+    "adj_vs_dist_p": 0.15380597979586735,
+    "cross_leaf_dist_spearman_r": -0.176,
+    "cross_leaf_dist_spearman_p": 0.0027275054595115623
+  },
+  "celsus_latin": {
+    "adj_leaf_mean_jacc": 0.0797,
+    "dist_leaf_mean_jacc": 0.0468,
+    "adj_over_dist_ratio": 1.704,
+    "adj_vs_dist_p": 4.9295017910582225e-19,
+    "cross_leaf_dist_spearman_r": -0.6508,
+    "cross_leaf_dist_spearman_p": 4.4893285364859356e-36
+  },
+  "historical_plaintext_words_claimed": 0
+}

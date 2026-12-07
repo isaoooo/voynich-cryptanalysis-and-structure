@@ -1,5 +1,5 @@
 {
-  "version": "15.168.0",
+  "version": "15.169.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1095,6 +1095,9 @@
     "exp904_balneo_top20_rare_share_pct": 36.22,
     "exp905_stars_lev3_sameall_ratio": 4.594,
     "exp906_herbalA_lev2_rv_vs_spread_p": 0.3087,
-    "exp907_s_aiin_vs_saiin_pos_p": 0.0079
+    "exp907_s_aiin_vs_saiin_pos_p": 0.0079,
+    "exp908_stars_lev2_shared_other_sec_pct": 87.9,
+    "exp909_stars_crossleaf_spearman_r": -0.176,
+    "exp910_saiin_daiin_w0_pct": 23.76
   }
 }

@@ -506,6 +506,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             "figures/fig286_exp899_901_900exp_milestone_crosspara_cohesion_comma_ctrl_and_ledger.svg",
             "figures/fig287_exp902_904_stars_leaf_cliff_sor_aiin_frame_and_balneo_pool.svg",
             "figures/fig288_exp905_907_stars_lev3_459x_herbal_rv_null_and_split_vs_fused.svg",
+            "figures/fig289_exp908_910_910exp_milestone_stars_bridge_88pct_islands_and_aiin_atlas.svg",
         ]
         for rel_svg in expected_svgs:
             self.assertIn(rel_svg, doc_corpus)
@@ -1608,8 +1609,8 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
             self.assertNotIn(nickname, ml_txt)
             self.assertNotIn(nickname, ml_md)
         ml = json.loads(ml_txt)
-        self.assertEqual(ml["n_experiments_indexed"], 907)
-        self.assertEqual([e["exp_num"] for e in ml["experiments"]], list(range(1, 908)))
+        self.assertEqual(ml["n_experiments_indexed"], 910)
+        self.assertEqual([e["exp_num"] for e in ml["experiments"]], list(range(1, 911)))
         self.assertGreaterEqual(len(ml["unsolved_decipherment_walls"]), 4)
         by_num = {e["exp_num"]: e for e in ml["experiments"]}
         self.assertEqual(by_num[13]["figure"], "Fig. 1")
@@ -1634,10 +1635,10 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
         for nickname in ("外部レビュー", "AI1", "AI2", "AI3"):
             self.assertNotIn(nickname, lg_txt)
         lg = json.loads(lg_txt)
-        self.assertEqual(lg["n_nodes"], 907)
+        self.assertEqual(lg["n_nodes"], 910)
         self.assertTrue(lg["is_dag_verified"])
         node_nums = {n["exp_num"] for n in lg["nodes"]}
-        self.assertEqual(node_nums, set(range(1, 908)))
+        self.assertEqual(node_nums, set(range(1, 911)))
         indeg = {n: 0 for n in node_nums}
         adj = {n: [] for n in node_nums}
         for ed in lg["edges"]:
@@ -1658,7 +1659,7 @@ class TestRepositoryIntegrityAndInvariants(unittest.TestCase):
                 indeg[v] -= 1
                 if indeg[v] == 0:
                     q.append(v)
-        self.assertEqual(visited, 907, "Cycle detected in experiment_lineage_graph.json!")
+        self.assertEqual(visited, 910, "Cycle detected in experiment_lineage_graph.json!")
         # Verify lineage tracer extracts multi-parent synthesis (Exp541, Exp542) and refuted branches (Exp480, Exp540->543)
         tr541 = trace_lineage(541)
         anc541 = {a["exp_num"] for a in tr541["ancestors"]}

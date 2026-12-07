@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 907,
+  "n_experiments_indexed": 910,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -25603,6 +25603,82 @@
           "test_id": "exp907_ar_aiin_vs_araiin_pos_mw",
           "role": "positive_claim",
           "raw_p": 0.010849427704954744,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 908,
+      "exp_id": "Exp908",
+      "script": "src/exp908_stars_lev3_459x_shared_rare_stems_actual_inventory_and_cross_section_bridge.py",
+      "result_json": "results/exp908_stars_lev3_459x_shared_rare_stems_actual_inventory_and_cross_section_bridge.json",
+      "figure": "Fig. 289",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp908_Stars_Lev3_Shared_Rare_Stems_Inventory_and_CrossSection_Bridge",
+      "headline": "Exp908 ([Hole L4-1]): Actual Inventory & Cross-Section Bridge of Stars' 4.59x Ortho-Distant Rare Stems (Lev >= 3 & Lev >= 2 from Top-50)",
+      "fdr_tests": [
+        {
+          "test_id": "exp908_stars_lev2_shared_in_other_sec_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.011174217769685819,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 909,
+      "exp_id": "Exp909",
+      "script": "src/exp909_stars_25folios_distant_rare_stem_topic_clustering_vs_celsus.py",
+      "result_json": "results/exp909_stars_25folios_distant_rare_stem_topic_clustering_vs_celsus.json",
+      "figure": "Fig. 289",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp909_Stars_25Folios_Distant_RareStem_Chapters_vs_Leaf_Islands",
+      "headline": "Exp909 ([Hole L4-1]): Do Quire 20 Stars' 25 Folios Form Multi-Folio Topic Chapters in Ortho-Distant Rare-Stem Space (Lev >= 2), or Isolated 1-Leaf Islands?",
+      "fdr_tests": [
+        {
+          "test_id": "exp909_stars_crossleaf_adj_vs_dist_null",
+          "role": "null_control",
+          "raw_p": 0.15380597979586735,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 910,
+      "exp_id": "Exp910",
+      "script": "src/exp910_910exp_milestone_aiin_family_split_vs_fused_role_grammar_atlas.py",
+      "result_json": "results/exp910_910exp_milestone_aiin_family_split_vs_fused_role_grammar_atlas.json",
+      "figure": "Fig. 289",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp910_910Exp_Milestone_aiin_Family_Split_vs_Fused_Role_Atlas",
+      "headline": "Exp910 ([Hole L4-2 · 910-Exp Milestone]): Complete Clear-Space `-aiin` Family Role Atlas — Line-Initial Fused Starters vs Line-Medial Split Pairs",
+      "fdr_tests": [
+        {
+          "test_id": "exp910_saiin_daiin_vs_bare_aiin_w0_fisher",
+          "role": "positive_claim",
+          "raw_p": 4.8971953919390147e-29,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp910_saiin_vs_s_aiin_w0_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.4788360892130595e-05,
           "survives_fdr_005": true
         }
       ]

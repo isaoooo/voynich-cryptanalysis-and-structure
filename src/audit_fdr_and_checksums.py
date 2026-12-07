@@ -826,6 +826,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r905 = load("exp905_stars_leaf_cohesion_ortho_distant_lev3_vs_lev2_family_test.json")
     r906 = load("exp906_herbalA_different_plants_rv_vs_facing_spread_session_test.json")
     r907 = load("exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence.json")
+    r908 = load("exp908_stars_lev3_459x_shared_rare_stems_actual_inventory_and_cross_section_bridge.json")
+    r909 = load("exp909_stars_25folios_distant_rare_stem_topic_clustering_vs_celsus.json")
+    r910 = load("exp910_910exp_milestone_aiin_family_split_vs_fused_role_grammar_atlas.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2398,6 +2401,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp906_stars_drop50_rv_vs_spread_mw", "positive_claim", float(r906["results"]["Stars"]["Drop_Top50"]["p_rv_vs_spread"])),
         ("exp907_s_aiin_vs_saiin_pos_mw", "positive_claim", float(r907["pair_comparisons"]["s.aiin_vs_saiin"]["pos_mw_p"])),
         ("exp907_ar_aiin_vs_araiin_pos_mw", "positive_claim", float(r907["pair_comparisons"]["ar.aiin_vs_araiin"]["pos_mw_p"])),
+        ("exp908_stars_lev2_shared_in_other_sec_fisher", "positive_claim", float(r908["Lev2plus"]["in_other_sec_fisher_p"])),
+        ("exp909_stars_crossleaf_adj_vs_dist_null", "null_control", float(r909["ms408_stars"]["adj_vs_dist_p"])),
+        ("exp910_saiin_daiin_vs_bare_aiin_w0_fisher", "positive_claim", float(r910["key_contrasts"]["saiin_daiin_vs_aiin_w0_p"])),
+        ("exp910_saiin_vs_s_aiin_w0_fisher", "positive_claim", float(r910["key_contrasts"]["saiin_vs_s_aiin_w0_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
