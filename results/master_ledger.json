@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 823,
+  "n_experiments_indexed": 826,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_1Edit_Anatomy_of_75pct_Outside_Volvelle_Tail_and_Line0_Headers",
-      "title_ja": "疑問1：【堅実1・方針A】`Exp821` で108項目ボルベル圏外語の **`75.0%`** が1文字編集（`Lev==1`）で到達し写本全体の **`95.42%`** を覆う一方、圏外語は `p/f` 絞首台文字が9倍濃縮されることが判明した。この `75.0%` の1文字乖離が `Exp776` と同一の `+e/+o/+l/+d`・語端挿入則に従うのか、段落1行目（`Line-0`）の見出し装飾と本文内で規則が異なるのかを解剖する。（W3）",
-      "why_new_ja": "108項目円盤の95.4%カバーを実現する「1文字拡張規則」の exact な文字表と位置規則を確定できる。"
+      "id": "Q1_Anatomy_of_Final_4_6pct_Lev2Plus_Residual_and_Lc_Compounds",
+      "title_ja": "疑問1：【堅実1・方針A】108項目円盤＋1文字拡張で未知偶数散文の **`95.42%`** を覆った後に残る最終残差 **`4.58%`（`755` 語）** と `@Lc` 薬瓶ラベルの `61.1%` が、円盤の「2語幹結合・複合接頭辞（`p/f + Pre`）」で説明できるのか、それとも円盤外の真の固有名詞・借用語層が残っているのかを直接解剖する。（W3）",
+      "why_new_ja": "残り4.58%の中に円盤外の真の固有語（植物名・薬品名候補）が潜んでいるか否かを完全に切り分けられる。"
     },
     {
-      "id": "Q2_825Exp_Milestone_Folio_Level_2x2_Botanical_Compounding_Map_Pharma_Zodiac_Balneo",
-      "title_ja": "疑問2：【堅実2・825実験節目・方針A】`Exp822` で直交2×2平面（`D1 V:a/V:e` × `D2 ok-/ot-`）が「中世の薬草採取×調合加工マトリクス（`Joint r=+0.667, Y r=+0.839, p=0.0006`）」と一致した。これを薬学16葉・黄道12葉・浴場20葉の **葉単位** に落とし込み、同一葉の薬学散文と薬壺 `@Lc`・植物部品 `@Lf` ラベルが `D1×D2` 平面上で連動するかを検証する。（W3）",
-      "why_new_ja": "章レベルの2×2分類が、個々の葉の図版内容（薬壺・植物部品・季節）と葉単位でどこまで結びついているかを直接確かめられる。"
+      "id": "Q2_72_Ring2_Stem_Operational_Catalog_on_2x2_Botanical_Compounding_Plane",
+      "title_ja": "疑問2：【堅実2・方針A】`Exp817` の中核72語幹（Ring 2）を直交 `2×2` 薬草採取×調合加工平面（`D1 V:a/V:e` × `D2 ok-/ot-`）上に1語幹ずつ配置し、4象限（乾・調合 / 乾・未加工 / 湿・調合 / 湿・未加工）のそれぞれに特異的に固定される語幹群を網羅抽出し、中世薬学・植物学の操作語彙体系と比較可能な72語幹カタログを構築する。（W3）",
+      "why_new_ja": "72個の中核語幹それぞれの「図版・操作象限」を確定することで、外部の中世薬学クリブと照合すべき最優先ターゲットを絞り込める。"
     },
     {
-      "id": "Q3_Constructive_Simulation_of_V5_Hybrid_Llullian_Computus_Medical_Volvelle",
-      "title_ja": "疑問3：【本丸・方針B】`Exp823` で唯一 `7/7` を達成した歴史的類型「15世紀ハイブリッド・リュル×コンプトゥス医療ボルベル（1枚108項目3重円盤＋1文字拡張＋`D1/D2` 2ダイヤル）」の完全な紙とペン実装を動作させ、合成200葉コーパスが MS 408 の全7制約（`G1〜G7`）と `95.4% <=Lev1` カバー率を同時再現するかをブラインド検証する。（W2/W3）",
-      "why_new_ja": "歴史的類型比較（概念一致）から一歩踏み込み、15世紀の紙とペン手順だけで MS 408 の7大制約＋95.4%語彙構造が実際に生成できることを実演検証できる。"
+      "id": "Q3_15c_European_Folding_Medical_Almanac_Astronomical_Count_Confrontation",
+      "title_ja": "疑問3：【本丸・方針A＋B】MS 408 の天文図版群（`f57v` の `52/30`、`f67`〜`f70` 天体図の星・放射数、黄道12葉のニンフ数 `29.3 vs 19.7` と夏至 `84.5°`）を、14〜15世紀欧州の実在折りたたみ医療暦（*Vademecum*／ニコラス・オブ・リン／ジョン・ソーマーの28〜30日太陰暦・24時間・12星座・52週構造）と定量照合する。（W2/W3）",
+      "why_new_ja": "テキスト構造だけでなく天文図版の数値設計そのものが15世紀医療アルマナックの仕様と一致するかを直接検証できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -23382,6 +23382,99 @@
       "title": "Exp823_260Fig_Grand_Milestone_14_15c_European_Volvelle_Archetype_Showdown",
       "headline": "Exp823 (Core Bet — 260-Figure Grand Milestone, Track A + Track B) Direct Geometric & Functional Confrontation Against 14th-15th-Century",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 824,
+      "exp_id": "Exp824",
+      "script": "src/exp824_1edit_extension_grammar_of_outside_volvelle_tail_and_line0.py",
+      "result_json": "results/exp824_1edit_extension_grammar_of_outside_volvelle_tail_and_line0.json",
+      "figure": "Fig. 261",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp824_1Edit_Extension_Grammar_of_Outside_Volvelle_Tail_and_Line0",
+      "headline": "Exp824 (Solid 1 — Track A): Dissecting the 1-Edit (Lev==1) Extension Grammar of the Outside-108-Entry-Volvelle Tail & Line-0 Header Double Dissociation",
+      "fdr_tests": [
+        {
+          "test_id": "exp824_line0_vs_body_pf_1edit_fisher",
+          "role": "positive_claim",
+          "raw_p": 4.989507125264432e-16,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp824_1edit_ins_vs_exp776_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.00025727254844092154,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp824_cross_scribe_h1_vs_h3_1edit_spearman",
+          "role": "positive_claim",
+          "raw_p": 3.3489251204181457e-06,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 825,
+      "exp_id": "Exp825",
+      "script": "src/exp825_825exp_milestone_folio_level_2x2_botanical_compounding_map.py",
+      "result_json": "results/exp825_825exp_milestone_folio_level_2x2_botanical_compounding_map.json",
+      "figure": "Fig. 261",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp825_825Exp_Milestone_Folio_Level_2x2_Botanical_Compounding_Map",
+      "headline": "Exp825 (Solid 2 — 825-Experiment Milestone, Track A): Folio-Level 2x2 Botanical-Compounding Plane (D1 V:a/V:e x D2 ok-/ot-) Across Pharma 16,",
+      "fdr_tests": [
+        {
+          "test_id": "exp825_hand1_pharma_vs_ha_folio_d2_mw",
+          "role": "positive_claim",
+          "raw_p": 3.0040502704462357e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp825_hand2_hb_vs_balneo_folio_d2_mw",
+          "role": "positive_claim",
+          "raw_p": 0.002749598038510005,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp825_within_balneo_d1_d2_orthogonality_null",
+          "role": "null_control",
+          "raw_p": 0.36681232344252057,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 826,
+      "exp_id": "Exp826",
+      "script": "src/exp826_constructive_simulation_v5_hybrid_llullian_computus_volvelle.py",
+      "result_json": "results/exp826_constructive_simulation_v5_hybrid_llullian_computus_volvelle.json",
+      "figure": "Fig. 261",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp826_Constructive_Simulation_V5_Hybrid_Llullian_Computus_Volvelle",
+      "headline": "Exp826 (Core Bet — Track B): Constructive Pen-and-Paper Operational Simulation of V5 (15th-Century Hybrid Llullian-Computus Medical Volvelle)",
+      "fdr_tests": [
+        {
+          "test_id": "exp826_v5_live_sim_zodiac_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.00014954772373236447,
+          "survives_fdr_005": true
+        }
+      ]
     }
   ]
 }

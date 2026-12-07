@@ -770,6 +770,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r820 = load("exp820_820exp_grand_milestone_unified_15c_volvelle_2dial_synthesis.json")
     r821 = load("exp821_outside_108entry_volvelle_tail_and_lc_pharma_jar_dissection.json")
     r822 = load("exp822_2x2_orthogonal_d1_d2_plane_vs_medieval_knowledge_taxonomies.json")
+    r824 = load("exp824_1edit_extension_grammar_of_outside_volvelle_tail_and_line0.json")
+    r825 = load("exp825_825exp_milestone_folio_level_2x2_botanical_compounding_map.json")
+    r826 = load("exp826_constructive_simulation_v5_hybrid_llullian_computus_volvelle.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2208,6 +2211,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp822_d1_d2_folio_orthogonality_null", "null_control", float(r822["orthogonality"]["folios_p"])),
         ("exp822_t1_botanical_compounding_2d_perm", "positive_claim", float(r822["medieval_taxonomy_models"]["T1_Medieval_Botanical_Compounding"]["joint_perm_p"])),
         ("exp822_t2_galenic_hotcold_2d_null", "null_control", float(r822["medieval_taxonomy_models"]["T2_Galenic_HotCold_x_DryWet"]["joint_perm_p"])),
+        ("exp824_line0_vs_body_pf_1edit_fisher", "positive_claim", float(r824["line0_vs_body_pf_edit"]["p"])),
+        ("exp824_1edit_ins_vs_exp776_spearman", "positive_claim", float(r824["vs_exp776_ins_alphabet"]["p"])),
+        ("exp824_cross_scribe_h1_vs_h3_1edit_spearman", "positive_claim", float(r824["cross_scribe_alphabet_corrs"]["H1_vs_H3"]["p"])),
+        ("exp825_hand1_pharma_vs_ha_folio_d2_mw", "positive_claim", float(r825["within_scribe_folio_contrasts"]["H1_Pharma_vs_HerbalA"]["d2_mw_p"])),
+        ("exp825_hand2_hb_vs_balneo_folio_d2_mw", "positive_claim", float(r825["within_scribe_folio_contrasts"]["H2_HerbalB_vs_Balneo"]["d2_mw_p"])),
+        ("exp825_within_balneo_d1_d2_orthogonality_null", "null_control", float(r825["within_balneo_20"]["d1_vs_d2_p"])),
+        ("exp826_v5_live_sim_zodiac_spearman", "positive_claim", float(r826["metrics"]["g3_zodiac_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

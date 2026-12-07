@@ -1,5 +1,5 @@
 {
-  "version": "15.140.0",
+  "version": "15.141.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1011,6 +1011,9 @@
     "exp820_m1_volvelle_pass_of_7": 7,
     "exp821_even_total_cov_within_lev1": 95.42,
     "exp822_t1_botanical_compounding_r": 0.6672,
-    "exp823_hybrid_llull_computus_of_7": 7
+    "exp823_hybrid_llull_computus_of_7": 7,
+    "exp824_line0_pf_1edit_or": 3.751,
+    "exp825_h1_pharma_d2_mean": 73.8,
+    "exp826_v5_live_sim_pass_of_8": 8
   }
 }

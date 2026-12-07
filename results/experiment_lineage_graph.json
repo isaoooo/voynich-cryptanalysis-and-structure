@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 823,
-  "n_edges": 1209,
+  "n_nodes": 826,
+  "n_edges": 1215,
   "status_counts": {
     "refuted": 43,
-    "supported": 680,
+    "supported": 683,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 953,
+    "derived_from": 958,
     "refutes": 19,
-    "synthesizes": 198,
+    "synthesizes": 199,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -22618,6 +22618,11 @@
           "exp_id": "Exp676",
           "exp_num": 676,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp825",
+          "exp_num": 825,
+          "relation": "derived_from"
         }
       ]
     },
@@ -26176,6 +26181,11 @@
           "exp_id": "Exp800",
           "exp_num": 800,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp824",
+          "exp_num": 824,
+          "relation": "derived_from"
         }
       ]
     },
@@ -27580,6 +27590,11 @@
           "exp_id": "Exp821",
           "exp_num": 821,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp826",
+          "exp_num": 826,
+          "relation": "derived_from"
         }
       ]
     },
@@ -27738,7 +27753,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp824",
+          "exp_num": 824,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp822",
@@ -27771,7 +27792,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp825",
+          "exp_num": 825,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp823",
@@ -27822,6 +27849,96 @@
         {
           "exp_id": "Exp820",
           "exp_num": 820,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp826",
+          "exp_num": 826,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp824",
+      "exp_num": 824,
+      "title": "Exp824_1Edit_Extension_Grammar_of_Outside_Volvelle_Tail_and_Line0",
+      "headline": "Exp824 (Solid 1 — Track A): Dissecting the 1-Edit (Lev==1) Extension Grammar of the Outside-108-Entry-Volvelle Tail & Line-0 Header Double Dissociation",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 261",
+      "script": "src/exp824_1edit_extension_grammar_of_outside_volvelle_tail_and_line0.py",
+      "parents": [
+        {
+          "exp_id": "Exp776",
+          "exp_num": 776,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp821",
+          "exp_num": 821,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp825",
+      "exp_num": 825,
+      "title": "Exp825_825Exp_Milestone_Folio_Level_2x2_Botanical_Compounding_Map",
+      "headline": "Exp825 (Solid 2 — 825-Experiment Milestone, Track A): Folio-Level 2x2 Botanical-Compounding Plane (D1 V:a/V:e x D2 ok-/ot-) Across Pharma 16,",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 261",
+      "script": "src/exp825_825exp_milestone_folio_level_2x2_botanical_compounding_map.py",
+      "parents": [
+        {
+          "exp_id": "Exp668",
+          "exp_num": 668,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp822",
+          "exp_num": 822,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp826",
+      "exp_num": 826,
+      "title": "Exp826_Constructive_Simulation_V5_Hybrid_Llullian_Computus_Volvelle",
+      "headline": "Exp826 (Core Bet — Track B): Constructive Pen-and-Paper Operational Simulation of V5 (15th-Century Hybrid Llullian-Computus Medical Volvelle)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 261",
+      "script": "src/exp826_constructive_simulation_v5_hybrid_llullian_computus_volvelle.py",
+      "parents": [
+        {
+          "exp_id": "Exp817",
+          "exp_num": 817,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp823",
+          "exp_num": 823,
           "relation": "synthesizes"
         }
       ],
@@ -36758,6 +36875,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp668",
+      "target": "Exp825",
+      "source_num": 668,
+      "target_num": 825,
+      "relation": "derived_from",
+      "note": "Cited in Exp825 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp670",
       "target": "Exp673",
       "source_num": 670,
@@ -38108,6 +38234,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp776",
+      "target": "Exp824",
+      "source_num": 776,
+      "target_num": 824,
+      "relation": "derived_from",
+      "note": "Cited in Exp824 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp777",
       "target": "Exp781",
       "source_num": 777,
@@ -38666,6 +38801,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp817",
+      "target": "Exp826",
+      "source_num": 817,
+      "target_num": 826,
+      "relation": "derived_from",
+      "note": "Cited in Exp826 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp818",
       "target": "Exp822",
       "source_num": 818,
@@ -38708,6 +38852,33 @@
       "target_num": 823,
       "relation": "synthesizes",
       "note": "260-Fig Grand Milestone 14th-15th c. European Volvelle Archetype Showdown: confronting 4 historical archetypes on MS 408's 7 empirical constraints crowns Hybrid Llullian-Computus Medical Volvelle (7/7 PASS) over pure Llull (4/7), pure Computus (3/7), 72-Decan (1/7) & Alberti 1467 Cipher Disk (0/7)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp821",
+      "target": "Exp824",
+      "source_num": 821,
+      "target_num": 824,
+      "relation": "derived_from",
+      "note": "1-edit extension grammar of the 75.0% outside-volvelle tail: 68.9% INS led by +o/+e/+l/+d matching Exp776 (r=+0.759, p=2.6e-4), shared across all 3 scribes (H1-H3 r=+0.75..+0.87, p<=3.2e-4), while Line-0 adds p/f headers (31.3% vs 10.9%, OR=3.75, p=5.0e-16)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp822",
+      "target": "Exp825",
+      "source_num": 822,
+      "target_num": 825,
+      "relation": "derived_from",
+      "note": "825-Exp Milestone folio-level 2x2 Botanical-Compounding map: BOTH Hand-1 (Pharma vs Herbal_A: D1 p=3.5e-5, D2 p=3.0e-5) and Hand-2 (Herbal_B vs Balneo: D1 p=2.9e-4, D2 p=2.8e-3) separate cleanly on BOTH axes at individual folio level, while Zodiac D1 tracks Declination (r=+0.796, p=0.0034) and Balneo D1/D2 stay orthogonal (p=0.37)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp823",
+      "target": "Exp826",
+      "source_num": 823,
+      "target_num": 826,
+      "relation": "synthesizes",
+      "note": "Constructive pen-and-paper simulation of V5 Hybrid Llullian-Computus Medical Volvelle (1 sheet: 18x72x18 + 1-edit extension + D1/D2 dials generating 174 synthetic folios) passes ALL 8/8 blind quantitative gates (L5 OOV 71.6%, L6 OOV 58.1%, <=L1 100%, Zod r=+0.882, 2x2 Joint r=+0.941, CMH OR=5.43, Wrap 0%, S3 0%)",
       "evidence_source": "curated"
     }
   ]

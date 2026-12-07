@@ -23366,6 +23366,88 @@ def build_fig260_exp821_823(r821: dict, r822: dict, r823: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig261_exp824_826(r824: dict, r825: dict, r826: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 261 (825-Experiment Milestone): 1-Edit Extension Grammar & Line-0 p/f Split (Exp824), Folio-Level 2x2 Botanical-Compounding Map (Exp825) & Live V5 Hybrid Llullian-Computus Simulation (Exp826)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 261 (825-Exp Milestone) — 1-Edit Tail Grammar (Exp824), Folio 2x2 Map (Exp825) &amp; Live V5 Volvelle Sim (Exp826)</text>')
+    lines.append('  <text x="28" y="53" class="note">1-edit tail = 68.9% INS (+o/+e/+l/+d, H1-H3 r=+0.75..+0.87, Line-0 p/f OR=3.75 p=5e-16); Folio 2x2 splits H1 &amp; H2 on BOTH axes; Live V5 Sim = 8/8 PASS!</text>')
+
+    # Panel A (Top-Left): Exp824 1-Edit Extension Grammar & Cross-Scribe Alphabet
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp824: 1-Edit Tail Grammar (75.0% of Outside = Lev1)</text>')
+    ax0 = 152.0
+    cs24 = r824["cross_scribe_alphabet_corrs"]
+    l0_24 = r824["line0_vs_body_pf_edit"]
+    a_rows = [
+        ("H1 vs H3 Alpha", cs24["H1_vs_H3"]["r"], f"r=+{cs24['H1_vs_H3']['r']:.3f} (p={cs24['H1_vs_H3']['p']:.1e}) — shared +o/+e/+l/+d", "#059669"),
+        ("H2 vs H3 Alpha", cs24["H2_vs_H3"]["r"], f"r=+{cs24['H2_vs_H3']['r']:.3f} (p={cs24['H2_vs_H3']['p']:.1e})", "#059669"),
+        ("vs Exp776 INS", r824["vs_exp776_ins_alphabet"]["r"], f"r=+{r824['vs_exp776_ins_alphabet']['r']:.3f} (p={r824['vs_exp776_ins_alphabet']['p']:.1e}) — same alphabet!", "#0284c7"),
+        ("INS Operation", r824["op_pcts"]["INS"] / 100.0, f"INS {r824['op_pcts']['INS']:.1f}% | SUB {r824['op_pcts']['SUB']:.1f}% | DEL {r824['op_pcts']['DEL']:.1f}%", "#7c3aed"),
+        ("Line-0 p/f Edit", l0_24["line0_pf_pct"] / 100.0, f"Line-0 {l0_24['line0_pf_pct']:.1f}% vs Body {l0_24['body_pf_pct']:.1f}% (OR={l0_24['or']:.2f}, p=5e-16)", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 25
+        bw = min(max(rv * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">ALL 3 scribes share +o/+e/+l/+d 1-edit extension; Line-0 adds p/f headers (OR=3.75)!</text>')
+
+    # Panel B (Bottom-Left): Exp825 Folio-Level 2x2 Botanical-Compounding Map
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp825 (825-Exp Milestone): Folio-Level 2x2 Plane</text>')
+    bx0 = 152.0
+    c25 = r825["within_scribe_folio_contrasts"]
+    z25 = r825["within_zodiac_12"]
+    b_rows = [
+        ("H1 Pharma/HA D2", c25["H1_Pharma_vs_HerbalA"]["d2_a_mean"], f"D2 {c25['H1_Pharma_vs_HerbalA']['d2_a_mean']:.1f}% vs {c25['H1_Pharma_vs_HerbalA']['d2_b_mean']:.1f}% (p=3.0e-5) | D1 p=3.5e-5", "#059669"),
+        ("H2 HB/Balneo D2", c25["H2_HerbalB_vs_Balneo"]["d2_a_mean"], f"D2 {c25['H2_HerbalB_vs_Balneo']['d2_a_mean']:.1f}% vs {c25['H2_HerbalB_vs_Balneo']['d2_b_mean']:.1f}% (p=2.8e-3) | D1 p=2.9e-4", "#0284c7"),
+        ("H3 HB/Q20 D1", c25["H3_HerbalB_vs_Q20Stars"]["d1_a_mean"], f"D1 {c25['H3_HerbalB_vs_Q20Stars']['d1_a_mean']:.1f}% vs {c25['H3_HerbalB_vs_Q20Stars']['d1_b_mean']:.1f}% (p=0.015) | D2 ns", "#7c3aed"),
+        ("Zodiac 11-Fol D1", abs(z25["d1_vs_decl_r"]) * 100.0, f"D1 vs Decl r=+{z25['d1_vs_decl_r']:.3f} (p=0.0034) | D1 vs D2 ns", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.8px;fill:#0284c7">Both H1 &amp; H2 separate folios on BOTH D1 &amp; D2; Pharma Prose&lt;-&gt;@Lf trends +0.48/+0.66.</text>')
+
+    # Panel C (Right): Exp826 Constructive Pen-and-Paper Simulation of V5 Hybrid Volvelle (8/8 PASS)
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp826: Live V5 Hybrid Volvelle Sim (8/8 Gates PASS)</text>')
+    cx0 = 616.0
+    m26 = r826["metrics"]
+    c_rows = [
+        ("G1a L5 OOV Rec", m26["g1a_l5_oov_pct"], f"{m26['g1a_l5_oov_pct']:.1f}% (MS408 63.3%, target >=50%) PASS", "#059669"),
+        ("G1b L6 OOV Rec", m26["g1b_l6_oov_pct"], f"{m26['g1b_l6_oov_pct']:.1f}% (MS408 30.9%, target >=25%) PASS", "#059669"),
+        ("G2 <=L1 WheelCov", m26["g2_lev1_cov_pct"], f"Exact {m26['g2_exact_cov_pct']:.1f}% / <=L1 {m26['g2_lev1_cov_pct']:.1f}% (MS408 95.4%) PASS", "#10b981"),
+        ("G3 Zodiac 90deg", abs(m26["g3_zodiac_r"]) * 100.0, f"r=+{m26['g3_zodiac_r']:.3f} (p={m26['g3_zodiac_p']:.1e}) PASS", "#0284c7"),
+        ("G4 2x2 Bot-Comp", abs(m26["g4_2x2_joint_r"]) * 100.0, f"Joint r=+{m26['g4_2x2_joint_r']:.3f} (Orth r={m26['g4_orthogonality_r']:+.2f}) PASS", "#7c3aed"),
+        ("G5-G7 CMH/Rst/S3", 100.0, f"CMH OR={m26['g5_same_stem_d2_cmh_or']:.2f} | Wrap={m26['g6_wrap_same_pct']:.1f}% | S3={m26['g7_s3_repeat_pct']:.1f}% PASS", "#059669"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 116 + idx * 30
+        bw = min(max((rv / 100.0) * 85.0, 10.0), 85.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="332" class="subtitle" style="font-size:8.6px">825-Experiment Milestone Constructive Verdict:</text>')
+    lines.append('  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#059669">• Live 1-Sheet 15c V5 Volvelle (18x72x18 + 1-Edit + 2 Dials)</text>')
+    lines.append('  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  generates a full 174-folio codex passing ALL 8/8 blind gates,</text>')
+    lines.append('  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">  matching MS 408 (8/8) with ZERO external corpus leakage.</text>')
+    lines.append('  <text x="482" y="418" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer-4 Boundary: 0 historical plaintext words claimed;</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#1e293b">  external bilingual/historical cribs remain strictly required.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.141.0 (825-Exp Milestone, Exp824-826): 1-Edit INS=+o/+e/+l/+d (Line-0 p/f OR=3.75); Folio 2x2 H1/H2; Live V5 Volvelle = 8/8 PASS.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -24178,6 +24260,9 @@ def generate_figures() -> list[Path]:
     r821 = json.loads((RESULTS_DIR / "exp821_outside_108entry_volvelle_tail_and_lc_pharma_jar_dissection.json").read_text(encoding="utf-8"))
     r822 = json.loads((RESULTS_DIR / "exp822_2x2_orthogonal_d1_d2_plane_vs_medieval_knowledge_taxonomies.json").read_text(encoding="utf-8"))
     r823 = json.loads((RESULTS_DIR / "exp823_260fig_grand_milestone_14_15c_european_volvelle_archetype_showdown.json").read_text(encoding="utf-8"))
+    r824 = json.loads((RESULTS_DIR / "exp824_1edit_extension_grammar_of_outside_volvelle_tail_and_line0.json").read_text(encoding="utf-8"))
+    r825 = json.loads((RESULTS_DIR / "exp825_825exp_milestone_folio_level_2x2_botanical_compounding_map.json").read_text(encoding="utf-8"))
+    r826 = json.loads((RESULTS_DIR / "exp826_constructive_simulation_v5_hybrid_llullian_computus_volvelle.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -24440,6 +24525,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig258_exp815_817_815exp_milestone_ok_flip_5prefix_and_l3_8_volvelle_blueprint.svg", build_fig258_exp815_817(r815, r816, r817)),
         (FIGURES_DIR / "fig259_exp818_820_820exp_grand_milestone_ok_dial_rings_and_7pillar_synthesis.svg", build_fig259_exp818_820(r818, r819, r820)),
         (FIGURES_DIR / "fig260_exp821_823_260fig_grand_milestone_tail_2x2_plane_and_volvelle_archetypes.svg", build_fig260_exp821_823(r821, r822, r823)),
+        (FIGURES_DIR / "fig261_exp824_826_825exp_milestone_1edit_grammar_folio_2x2_and_v5_sim.svg", build_fig261_exp824_826(r824, r825, r826)),
     ]
     written = []
     for path, content in outputs:

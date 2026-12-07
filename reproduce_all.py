@@ -839,6 +839,9 @@ from exp820_820exp_grand_milestone_unified_15c_volvelle_2dial_synthesis import r
 from exp821_outside_108entry_volvelle_tail_and_lc_pharma_jar_dissection import run_exp821
 from exp822_2x2_orthogonal_d1_d2_plane_vs_medieval_knowledge_taxonomies import run_exp822
 from exp823_260fig_grand_milestone_14_15c_european_volvelle_archetype_showdown import run_exp823
+from exp824_1edit_extension_grammar_of_outside_volvelle_tail_and_line0 import run_exp824
+from exp825_825exp_milestone_folio_level_2x2_botanical_compounding_map import run_exp825
+from exp826_constructive_simulation_v5_hybrid_llullian_computus_volvelle import run_exp826
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -848,7 +851,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.140.0 — 823 Experiments, 260 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.141.0 — 826 Experiments, 261 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1689,6 +1692,9 @@ def main():
     r821 = run_exp821()
     r822 = run_exp822()
     r823 = run_exp823()
+    r824 = run_exp824()
+    r825 = run_exp825()
+    r826 = run_exp826()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2722,6 +2728,9 @@ def main():
             "exp821_even_total_cov_within_lev1": r821["even_prose"]["total_cov_within_lev1_pct"],
             "exp822_t1_botanical_compounding_r": r822["medieval_taxonomy_models"]["T1_Medieval_Botanical_Compounding"]["joint_2d_r"],
             "exp823_hybrid_llull_computus_of_7": r823["archetype_scorecard_7_constraints"]["V5_Hybrid_Llullian_Computus_Medical_Volvelle"]["pass_of_7"],
+            "exp824_line0_pf_1edit_or": r824["line0_vs_body_pf_edit"]["or"],
+            "exp825_h1_pharma_d2_mean": r825["within_scribe_folio_contrasts"]["H1_Pharma_vs_HerbalA"]["d2_a_mean"],
+            "exp826_v5_live_sim_pass_of_8": r826["v5_pass_of_8"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

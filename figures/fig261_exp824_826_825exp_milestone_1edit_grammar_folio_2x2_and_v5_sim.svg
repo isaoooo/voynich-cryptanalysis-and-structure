@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 261 (825-Experiment Milestone): 1-Edit Extension Grammar &amp; Line-0 p/f Split (Exp824), Folio-Level 2x2 Botanical-Compounding Map (Exp825) &amp; Live V5 Hybrid Llullian-Computus Simulation (Exp826)">
+  <title>Figure 261 (825-Experiment Milestone): 1-Edit Extension Grammar &amp; Line-0 p/f Split (Exp824), Folio-Level 2x2 Botanical-Compounding Map (Exp825) &amp; Live V5 Hybrid Llullian-Computus Simulation (Exp826)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 261 (825-Exp Milestone) — 1-Edit Tail Grammar (Exp824), Folio 2x2 Map (Exp825) &amp; Live V5 Volvelle Sim (Exp826)</text>
+  <text x="28" y="53" class="note">1-edit tail = 68.9% INS (+o/+e/+l/+d, H1-H3 r=+0.75..+0.87, Line-0 p/f OR=3.75 p=5e-16); Folio 2x2 splits H1 &amp; H2 on BOTH axes; Live V5 Sim = 8/8 PASS!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp824: 1-Edit Tail Grammar (75.0% of Outside = Lev1)</text>
+  <text x="144.0" y="116" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H1 vs H3 Alpha</text>
+  <rect x="152.0" y="107" width="69.3" height="9" rx="2" fill="#059669"/>
+  <text x="226.3" y="116" class="val" style="font-size:5.8px">r=+0.866 (p=3.3e-06) — shared +o/+e/+l/+d</text>
+  <text x="144.0" y="141" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H2 vs H3 Alpha</text>
+  <rect x="152.0" y="132" width="68.6" height="9" rx="2" fill="#059669"/>
+  <text x="225.6" y="141" class="val" style="font-size:5.8px">r=+0.857 (p=5.4e-06)</text>
+  <text x="144.0" y="166" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">vs Exp776 INS</text>
+  <rect x="152.0" y="157" width="60.7" height="9" rx="2" fill="#0284c7"/>
+  <text x="217.7" y="166" class="val" style="font-size:5.8px">r=+0.759 (p=2.6e-04) — same alphabet!</text>
+  <text x="144.0" y="191" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">INS Operation</text>
+  <rect x="152.0" y="182" width="55.1" height="9" rx="2" fill="#7c3aed"/>
+  <text x="212.1" y="191" class="val" style="font-size:5.8px">INS 68.9% | SUB 29.3% | DEL 1.9%</text>
+  <text x="144.0" y="216" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Line-0 p/f Edit</text>
+  <rect x="152.0" y="207" width="25.1" height="9" rx="2" fill="#d97706"/>
+  <text x="182.1" y="216" class="val" style="font-size:5.8px">Line-0 31.4% vs Body 10.9% (OR=3.75, p=5e-16)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">ALL 3 scribes share +o/+e/+l/+d 1-edit extension; Line-0 adds p/f headers (OR=3.75)!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp825 (825-Exp Milestone): Folio-Level 2x2 Plane</text>
+  <text x="144.0" y="328" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H1 Pharma/HA D2</text>
+  <rect x="152.0" y="319" width="59.0" height="10" rx="2" fill="#059669"/>
+  <text x="216.0" y="328" class="val" style="font-size:5.8px">D2 73.8% vs 47.5% (p=3.0e-5) | D1 p=3.5e-5</text>
+  <text x="144.0" y="358" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H2 HB/Balneo D2</text>
+  <rect x="152.0" y="349" width="55.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="212.0" y="358" class="val" style="font-size:5.8px">D2 68.8% vs 53.8% (p=2.8e-3) | D1 p=2.9e-4</text>
+  <text x="144.0" y="388" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H3 HB/Q20 D1</text>
+  <rect x="152.0" y="379" width="55.8" height="10" rx="2" fill="#7c3aed"/>
+  <text x="212.8" y="388" class="val" style="font-size:5.8px">D1 69.8% vs 55.6% (p=0.015) | D2 ns</text>
+  <text x="144.0" y="418" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Zodiac 11-Fol D1</text>
+  <rect x="152.0" y="409" width="63.7" height="10" rx="2" fill="#d97706"/>
+  <text x="220.7" y="418" class="val" style="font-size:5.8px">D1 vs Decl r=+0.796 (p=0.0034) | D1 vs D2 ns</text>
+  <text x="40" y="458" class="axis" style="font-size:6.8px;fill:#0284c7">Both H1 &amp; H2 separate folios on BOTH D1 &amp; D2; Pharma Prose&lt;-&gt;@Lf trends +0.48/+0.66.</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp826: Live V5 Hybrid Volvelle Sim (8/8 Gates PASS)</text>
+  <text x="608.0" y="120" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">G1a L5 OOV Rec</text>
+  <rect x="616.0" y="111" width="60.9" height="10" rx="2" fill="#059669"/>
+  <text x="681.9" y="120" class="val" style="font-size:5.8px">71.6% (MS408 63.3%, target &gt;=50%) PASS</text>
+  <text x="608.0" y="150" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">G1b L6 OOV Rec</text>
+  <rect x="616.0" y="141" width="49.3" height="10" rx="2" fill="#059669"/>
+  <text x="670.3" y="150" class="val" style="font-size:5.8px">58.0% (MS408 30.9%, target &gt;=25%) PASS</text>
+  <text x="608.0" y="180" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">G2 &lt;=L1 WheelCov</text>
+  <rect x="616.0" y="171" width="85.0" height="10" rx="2" fill="#10b981"/>
+  <text x="706.0" y="180" class="val" style="font-size:5.8px">Exact 84.8% / &lt;=L1 100.0% (MS408 95.4%) PASS</text>
+  <text x="608.0" y="210" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">G3 Zodiac 90deg</text>
+  <rect x="616.0" y="201" width="74.9" height="10" rx="2" fill="#0284c7"/>
+  <text x="695.9" y="210" class="val" style="font-size:5.8px">r=+0.882 (p=1.5e-04) PASS</text>
+  <text x="608.0" y="240" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">G4 2x2 Bot-Comp</text>
+  <rect x="616.0" y="231" width="80.0" height="10" rx="2" fill="#7c3aed"/>
+  <text x="701.0" y="240" class="val" style="font-size:5.8px">Joint r=+0.941 (Orth r=+0.09) PASS</text>
+  <text x="608.0" y="270" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">G5-G7 CMH/Rst/S3</text>
+  <rect x="616.0" y="261" width="85.0" height="10" rx="2" fill="#059669"/>
+  <text x="706.0" y="270" class="val" style="font-size:5.8px">CMH OR=5.43 | Wrap=0.0% | S3=0.0% PASS</text>
+  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="332" class="subtitle" style="font-size:8.6px">825-Experiment Milestone Constructive Verdict:</text>
+  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#059669">• Live 1-Sheet 15c V5 Volvelle (18x72x18 + 1-Edit + 2 Dials)</text>
+  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  generates a full 174-folio codex passing ALL 8/8 blind gates,</text>
+  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">  matching MS 408 (8/8) with ZERO external corpus leakage.</text>
+  <text x="482" y="418" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer-4 Boundary: 0 historical plaintext words claimed;</text>
+  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#1e293b">  external bilingual/historical cribs remain strictly required.</text>
+  <text x="28" y="498" class="note">v15.141.0 (825-Exp Milestone, Exp824-826): 1-Edit INS=+o/+e/+l/+d (Line-0 p/f OR=3.75); Folio 2x2 H1/H2; Live V5 Volvelle = 8/8 PASS.</text>
+</svg>

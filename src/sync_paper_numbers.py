@@ -701,6 +701,9 @@ def sync_paper_numbers() -> Path:
     r821 = load("exp821_outside_108entry_volvelle_tail_and_lc_pharma_jar_dissection.json")
     r822 = load("exp822_2x2_orthogonal_d1_d2_plane_vs_medieval_knowledge_taxonomies.json")
     r823 = load("exp823_260fig_grand_milestone_14_15c_european_volvelle_archetype_showdown.json")
+    r824 = load("exp824_1edit_extension_grammar_of_outside_volvelle_tail_and_line0.json")
+    r825 = load("exp825_825exp_milestone_folio_level_2x2_botanical_compounding_map.json")
+    r826 = load("exp826_constructive_simulation_v5_hybrid_llullian_computus_volvelle.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1569,6 +1572,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightTwoOneLevOneCov}}{{{r821['even_prose']['total_cov_within_lev1_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpEightTwoTwoBotR}}{{{r822['medieval_taxonomy_models']['T1_Medieval_Botanical_Compounding']['joint_2d_r']:+.3f}}}",
         f"\\newcommand{{\\ExpEightTwoThreeVFivePass}}{{{r823['archetype_scorecard_7_constraints']['V5_Hybrid_Llullian_Computus_Medical_Volvelle']['pass_of_7']}}}",
+        f"\\newcommand{{\\ExpEightTwoFourLineZeroOr}}{{{r824['line0_vs_body_pf_edit']['or']:.2f}}}",
+        f"\\newcommand{{\\ExpEightTwoFivePhDTwo}}{{{r825['within_scribe_folio_contrasts']['H1_Pharma_vs_HerbalA']['d2_a_mean']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpEightTwoSixSimPass}}{{{r826['v5_pass_of_8']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

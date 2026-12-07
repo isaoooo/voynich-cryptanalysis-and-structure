@@ -1,0 +1,65 @@
+{
+  "experiment": "Exp825_825Exp_Milestone_Folio_Level_2x2_Botanical_Compounding_Map",
+  "within_scribe_folio_contrasts": {
+    "H1_Pharma_vs_HerbalA": {
+      "n_a": 15,
+      "n_b": 72,
+      "d1_a_mean": 52.1,
+      "d1_b_mean": 73.6,
+      "d1_mw_p": 3.481488682758913e-05,
+      "d2_a_mean": 73.8,
+      "d2_b_mean": 47.5,
+      "d2_mw_p": 3.0040502704462357e-05
+    },
+    "H2_HerbalB_vs_Balneo": {
+      "n_a": 19,
+      "n_b": 19,
+      "d1_a_mean": 62.4,
+      "d1_b_mean": 41.1,
+      "d1_mw_p": 0.0002892181283037302,
+      "d2_a_mean": 68.8,
+      "d2_b_mean": 53.8,
+      "d2_mw_p": 0.002749598038510005
+    },
+    "H3_HerbalB_vs_Q20Stars": {
+      "n_a": 6,
+      "n_b": 22,
+      "d1_a_mean": 69.8,
+      "d1_b_mean": 55.6,
+      "d1_mw_p": 0.015178308281756559,
+      "d2_a_mean": 57.1,
+      "d2_b_mean": 47.5,
+      "d2_mw_p": 0.1533145098017515
+    }
+  },
+  "within_pharma_16": {
+    "n_folios": 16,
+    "with_lc_n": 11,
+    "with_lc_d2_mean": 74.9,
+    "no_lc_n": 4,
+    "no_lc_d2_mean": 70.9,
+    "lc_presence_d2_mw_p": 0.694780398604183,
+    "prose_vs_lf_d1_r": 0.4797,
+    "prose_vs_lf_d1_p": 0.09715472080973721,
+    "prose_vs_lf_d2_r": 0.6627,
+    "prose_vs_lf_d2_p": 0.07330582330837652
+  },
+  "within_zodiac_12": {
+    "n_folios": 11,
+    "d1_vs_decl_r": 0.7964,
+    "d1_vs_decl_p": 0.0033546387990050826,
+    "d2_vs_decl_r": -0.5355,
+    "d2_vs_decl_p": 0.08958119552348531,
+    "d1_vs_d2_r": -0.5,
+    "d1_vs_d2_p": 0.11730680301423815
+  },
+  "within_balneo_20": {
+    "n_folios": 19,
+    "d1_vs_aiin_r": -0.3175,
+    "d1_vs_aiin_p": 0.1852467926295408,
+    "d2_vs_aiin_r": 0.2247,
+    "d2_vs_aiin_p": 0.35512929342497845,
+    "d1_vs_d2_r": 0.2194,
+    "d1_vs_d2_p": 0.36681232344252057
+  }
+}
