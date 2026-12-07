@@ -907,6 +907,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1035 = load("exp1035_quire20_conjoint_bifolium_vs_same_leaf_ar1_memory_scope.json")
     r1037 = load("exp1037_left18_and_right18_individual_affix_ar1_persistence_ranking.json")
     r1038 = load("exp1038_3way_latent_ar1_coupling_and_word_vs_entry_clock_decider.json")
+    r1040 = load("exp1040_persistent_12affix_paragraph_update_rule_asymmetry_and_jump_vs_walk.json")
+    r1041 = load("exp1041_within_para_vs_cross_para_line_decay_and_balneo_entry_clock.json")
+    r1042 = load("exp1042_cross_section_persistent_12affix_and_entry_clock_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2645,6 +2648,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1038_3way_l18_t50_mantel_perm", "positive_claim", float(r1038["three_way_latent_coupling"]["L18_vs_T50"]["mantel_perm_p"])),
         ("exp1038_3way_l18_r18_mantel_perm", "positive_claim", float(r1038["three_way_latent_coupling"]["L18_vs_R18"]["mantel_perm_p"])),
         ("exp1038_clock_86d_wordlen_null", "null_control", float(r1038["word_count_vs_entry_clock"]["C86"]["partial_p_tokens"])),
+        ("exp1040_12affix_time_reversal_asym_null", "null_control", float(r1040["time_reversal_asymmetry"]["asym_frac_vs_leaf_reversal_flip"]["p_greater"])),
+        ("exp1040_12affix_step_kurtosis_vs_ar1_null", "null_control", float(r1040["continuous_walk_vs_discrete_jump"]["mean_excess_kurtosis_vs_ar1"]["p_two"])),
+        ("exp1041_stars_l18_within_para_decay_mw", "positive_claim", float(r1041["stars_line_level_decay"]["L18"]["p_within_lag1_vs_lag2plus"])),
+        ("exp1041_stars_l18_cross_para_drop_mw", "positive_claim", float(r1041["stars_line_level_decay"]["L18"]["p_within_lag1_vs_cross_lag1"])),
+        ("exp1041_balneo_86d_word_clock_partial", "positive_claim", float(r1041["balneo_entry_clock"]["C86"]["partial_p_tokens"])),
+        ("exp1042_pharma_p12_lag1_null", "null_control", float(r1042["section_persistent12_chaining"]["Pharma"]["persistent12_lag1_p"])),
+        ("exp1042_stars_vs_balneo_36affix_profile_null", "null_control", float(r1042["cross_section_36affix_profile_corr"]["Stars_vs_Balneo"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

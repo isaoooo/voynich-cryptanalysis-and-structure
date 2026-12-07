@@ -1055,6 +1055,9 @@ from exp1036_cross_section_and_latin_lag1to4_phi_and_top50_bhfdr_showdown import
 from exp1037_left18_and_right18_individual_affix_ar1_persistence_ranking import run_exp1037
 from exp1038_3way_latent_ar1_coupling_and_word_vs_entry_clock_decider import run_exp1038
 from exp1039_calibrated_m5b_leaf_reset_ar1_3dial_10d_closure_and_residuals import run_exp1039
+from exp1040_persistent_12affix_paragraph_update_rule_asymmetry_and_jump_vs_walk import run_exp1040
+from exp1041_within_para_vs_cross_para_line_decay_and_balneo_entry_clock import run_exp1041
+from exp1042_cross_section_persistent_12affix_and_entry_clock_audit import run_exp1042
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2121,6 +2124,9 @@ def main():
     r1037 = run_exp1037()
     r1038 = run_exp1038()
     r1039 = run_exp1039()
+    r1040 = run_exp1040()
+    r1041 = run_exp1041()
+    r1042 = run_exp1042()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3370,6 +3376,9 @@ def main():
             "exp1037_left18_n_bhfdr": r1037["left_18_persistence"]["n_lag1_bh_fdr_005"],
             "exp1038_clock_86d_p": r1038["word_count_vs_entry_clock"]["C86"]["partial_p_tokens"],
             "exp1039_m5b_d10d": r1039["ranked_systems_10d_final"][1]["d_10d"],
+            "exp1040_12affix_exkurt_p": r1040["continuous_walk_vs_discrete_jump"]["mean_excess_kurtosis_vs_ar1"]["p_two"],
+            "exp1041_balneo_word_clock_rho": r1041["balneo_entry_clock"]["C86"]["partial_rho_tokens"],
+            "exp1042_pharma_p12_z": r1042["section_persistent12_chaining"]["Pharma"]["persistent12_lag1_z"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

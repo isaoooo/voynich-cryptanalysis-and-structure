@@ -1,0 +1,82 @@
+{
+  "experiment": "Exp1042",
+  "title": "Cross-Section Persistent 12-Affix & Boundary Audit (Balneo, Pharma, Herbal-A/B vs Stars)",
+  "star_mark_metadata_check": "verified_absent_in_data_ZL3b_and_visual_descriptors_json_fallback_executed",
+  "section_persistent12_chaining": {
+    "Stars": {
+      "n_folios_ge3": 25,
+      "n_paras": 292,
+      "persistent12_lag1_excess": 0.1342,
+      "persistent12_lag1_z": 5.91,
+      "persistent12_lag1_p": 0.00049975,
+      "mean_z_stars12_affixes": 2.099,
+      "mean_z_other24_affixes": 0.785
+    },
+    "Balneo": {
+      "n_folios_ge3": 15,
+      "n_paras": 84,
+      "persistent12_lag1_excess": 0.0559,
+      "persistent12_lag1_z": 1.76,
+      "persistent12_lag1_p": 0.037481,
+      "mean_z_stars12_affixes": 0.507,
+      "mean_z_other24_affixes": 0.378
+    },
+    "Pharma": {
+      "n_folios_ge3": 11,
+      "n_paras": 35,
+      "persistent12_lag1_excess": 0.0423,
+      "persistent12_lag1_z": 0.39,
+      "persistent12_lag1_p": 0.35182,
+      "mean_z_stars12_affixes": -0.064,
+      "mean_z_other24_affixes": 0.411
+    },
+    "Herbal_A": {
+      "n_folios_ge3": 18,
+      "n_paras": 56,
+      "persistent12_lag1_excess": 0.0464,
+      "persistent12_lag1_z": 0.71,
+      "persistent12_lag1_p": 0.24138,
+      "mean_z_stars12_affixes": -0.007,
+      "mean_z_other24_affixes": -0.067
+    },
+    "Herbal_B": {
+      "n_folios_ge3": 8,
+      "n_paras": 27,
+      "persistent12_lag1_excess": 0.038,
+      "persistent12_lag1_z": 0.64,
+      "persistent12_lag1_p": 0.28036,
+      "mean_z_stars12_affixes": 0.165,
+      "mean_z_other24_affixes": -0.186
+    }
+  },
+  "cross_section_36affix_profile_corr": {
+    "Stars_vs_Balneo": {
+      "spearman_r": -0.1125,
+      "p": 0.51365
+    },
+    "Stars_vs_Pharma": {
+      "spearman_r": -0.3066,
+      "p": 0.068982
+    },
+    "Stars_vs_Herbal_A": {
+      "spearman_r": -0.1076,
+      "p": 0.53224
+    },
+    "Stars_vs_Herbal_B": {
+      "spearman_r": 0.0826,
+      "p": 0.63188
+    }
+  },
+  "balneo_boundary_36d": {
+    "same_leaf_rv": {
+      "n": 9,
+      "excess": -0.1032,
+      "wilcoxon_p": 0.054688
+    },
+    "open_facing_spread": {
+      "n": 8,
+      "excess": 0.0199,
+      "wilcoxon_p": 0.3125
+    }
+  }
+}

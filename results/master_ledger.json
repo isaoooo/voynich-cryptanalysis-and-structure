@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1039,
+  "n_experiments_indexed": 1042,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -28829,6 +28829,101 @@
       "title": "Calibrated M5b Leaf-Reset AR(1) 3-Dial 10D Closure (5-Seed Mean) & Residual Audit",
       "headline": "Exp1039 (Layer-4 Pivot — Calibrated M5b Leaf-Reset AR(1) 3-Dial Closure & Residual Audit) In Exp1034, M5_LeafReset_AR1_3Dial won #1 on 10D (d_10D=1.074), with two remaining calibration",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 1040,
+      "exp_id": "Exp1040",
+      "script": "src/exp1040_persistent_12affix_paragraph_update_rule_asymmetry_and_jump_vs_walk.py",
+      "result_json": "results/exp1040_persistent_12affix_paragraph_update_rule_asymmetry_and_jump_vs_walk.json",
+      "figure": "Fig. 333",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Persistent 12-Affix Paragraph Update Rule: Time-Reversal Asymmetry & Continuous Walk vs Discrete Jump",
+      "headline": "Exp1040 (Layer-4 Pivot — Persistent 12-Affix Paragraph Update Rule Time-Reversal Asymmetry & Continuous Walk vs Discrete Stay-and-Jump)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1040_12affix_time_reversal_asym_null",
+          "role": "null_control",
+          "raw_p": 0.85357,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1040_12affix_step_kurtosis_vs_ar1_null",
+          "role": "null_control",
+          "raw_p": 0.34663,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1041,
+      "exp_id": "Exp1041",
+      "script": "src/exp1041_within_para_vs_cross_para_line_decay_and_balneo_entry_clock.py",
+      "result_json": "results/exp1041_within_para_vs_cross_para_line_decay_and_balneo_entry_clock.json",
+      "figure": "Fig. 333",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Stars Within-Paragraph vs Cross-Paragraph Line-by-Line Decay & Balneo Entry-Count Clock",
+      "headline": "Exp1041 (Layer-4 Pivot — Within-Paragraph Line-by-Line Decay vs Cross-Paragraph Boundary Step & Balneo Entry-Count Clock Audit)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1041_stars_l18_within_para_decay_mw",
+          "role": "positive_claim",
+          "raw_p": 0.00031008,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1041_stars_l18_cross_para_drop_mw",
+          "role": "positive_claim",
+          "raw_p": 4.5423e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1041_balneo_86d_word_clock_partial",
+          "role": "positive_claim",
+          "raw_p": 0.0018117,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1042,
+      "exp_id": "Exp1042",
+      "script": "src/exp1042_cross_section_persistent_12affix_and_entry_clock_audit.py",
+      "result_json": "results/exp1042_cross_section_persistent_12affix_and_entry_clock_audit.json",
+      "figure": "Fig. 333",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Cross-Section Persistent 12-Affix & Boundary Audit (Balneo, Pharma, Herbal-A/B vs Stars)",
+      "headline": "Exp1042 (Layer-4 Pivot — Cross-Section Persistent 12-Affix & Entry-Clock Audit Balneo, Pharma, Herbal-A, Herbal-B vs Stars)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1042_pharma_p12_lag1_null",
+          "role": "null_control",
+          "raw_p": 0.35182,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1042_stars_vs_balneo_36affix_profile_null",
+          "role": "null_control",
+          "raw_p": 0.51365,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

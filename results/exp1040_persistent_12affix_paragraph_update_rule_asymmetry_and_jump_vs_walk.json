@@ -1,0 +1,106 @@
+{
+  "experiment": "Exp1040",
+  "title": "Persistent 12-Affix Paragraph Update Rule: Time-Reversal Asymmetry & Continuous Walk vs Discrete Jump",
+  "persistent_12_affixes": [
+    "L:NULL",
+    "L:cho",
+    "L:qok",
+    "L:sh",
+    "L:ok",
+    "L:ch",
+    "L:ot",
+    "L:she",
+    "R:r",
+    "R:ey",
+    "R:edy",
+    "R:in"
+  ],
+  "n_full_leaves": 11,
+  "time_reversal_asymmetry": {
+    "asym_frac_vs_matched_ar1": {
+      "obs": 0.3128,
+      "null_mean": 0.8062,
+      "null_sd": 0.1885,
+      "z": -2.62,
+      "p_greater": 1.0,
+      "p_two": 0.0049875
+    },
+    "asym_frac_vs_leaf_reversal_flip": {
+      "obs": 0.3128,
+      "null_mean": 0.3754,
+      "null_sd": 0.0592,
+      "z": -1.06,
+      "p_greater": 0.85357,
+      "p_two": 0.29935
+    },
+    "ramsey_rothman_skew3_vs_ar1": {
+      "obs": 0.1382,
+      "null_mean": 0.1393,
+      "null_sd": 0.034,
+      "z": -0.03,
+      "p_greater": 0.48379,
+      "p_two": 0.98254
+    },
+    "top5_directed_pairs": [
+      {
+        "from": "L:qok",
+        "to": "R:r",
+        "asym_cov": 0.000532
+      },
+      {
+        "from": "R:edy",
+        "to": "L:ch",
+        "asym_cov": 0.000445
+      },
+      {
+        "from": "L:NULL",
+        "to": "L:ot",
+        "asym_cov": 0.000407
+      },
+      {
+        "from": "L:she",
+        "to": "L:NULL",
+        "asym_cov": 0.000367
+      },
+      {
+        "from": "L:qok",
+        "to": "L:cho",
+        "asym_cov": 0.000357
+      }
+    ]
+  },
+  "continuous_walk_vs_discrete_jump": {
+    "mean_excess_kurtosis_vs_ar1": {
+      "obs": 1.3555,
+      "null_mean": 1.1037,
+      "null_sd": 0.2985,
+      "z": 0.84,
+      "p_greater": 0.16459,
+      "p_two": 0.34663
+    },
+    "step_norm_cv_vs_ar1": {
+      "obs": 0.2818,
+      "null_mean": 0.2962,
+      "null_sd": 0.0146,
+      "z": -0.98,
+      "p_greater": 0.83791,
+      "p_two": 0.32668
+    },
+    "top10_jump_energy_vs_ar1": {
+      "obs": 0.2269,
+      "null_mean": 0.2382,
+      "null_sd": 0.0115,
+      "z": -0.98,
+      "p_greater": 0.83042,
+      "p_two": 0.32918
+    },
+    "step_norm_lag1_r_vs_ar1": {
+      "obs": 0.2486,
+      "null_mean": 0.3378,
+      "null_sd": 0.0553,
+      "z": -1.61,
+      "p_greater": 0.94763,
+      "p_two": 0.11222
+    }
+  }
+}

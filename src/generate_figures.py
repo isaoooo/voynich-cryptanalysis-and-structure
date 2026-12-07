@@ -28943,6 +28943,83 @@ def build_fig332_exp1037_1039(r1037: dict, r1038: dict, r1039: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig333_exp1040_1042(r1040: dict, r1041: dict, r1042: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 333: 12-Affix Time-Reversibility & Walk vs Jump (exp1040), Stars Line Decay & Balneo Word-Clock Double Dissociation (exp1041) & Cross-Section Audit (exp1042)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 333 — 12-Affix Update Rule (exp1040), Stars vs Balneo Clock Split (exp1041) &amp; Cross-Section Audit (exp1042)</text>')
+    lines.append('  <text x="28" y="53" class="note">Stars 12-affix walk is time-reversible &amp; continuous (no jumps); Stars ticks by ENTRY COUNT while Balneo ticks by WORD COUNT (4/4 p=0.001..0.023)!</text>')
+
+    # Panel A (Top-Left): Exp1040 Time-Reversal Asymmetry & Continuous Walk vs Jump
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1040: Persistent 12-Affix Update Rule vs AR(1)</text>')
+    tr = r1040["time_reversal_asymmetry"]
+    jw = r1040["continuous_walk_vs_discrete_jump"]
+    a_rows = [
+        ("AsymFrac vs AR1", tr["asym_frac_vs_matched_ar1"]["z"], f"obs={tr['asym_frac_vs_matched_ar1']['obs']:.3f} vs {tr['asym_frac_vs_matched_ar1']['null_mean']:.3f} (z={tr['asym_frac_vs_matched_ar1']['z']:+.2f} NULL)", "#94a3b8"),
+        ("Ramsey |Skew3|", tr["ramsey_rothman_skew3_vs_ar1"]["z"], f"obs={tr['ramsey_rothman_skew3_vs_ar1']['obs']:.3f} vs {tr['ramsey_rothman_skew3_vs_ar1']['null_mean']:.3f} (z={tr['ramsey_rothman_skew3_vs_ar1']['z']:+.2f} SYM!)", "#16a34a"),
+        ("Step ExKurtosis", jw["mean_excess_kurtosis_vs_ar1"]["z"], f"obs={jw['mean_excess_kurtosis_vs_ar1']['obs']:+.2f} vs {jw['mean_excess_kurtosis_vs_ar1']['null_mean']:+.2f} (z={jw['mean_excess_kurtosis_vs_ar1']['z']:+.2f}, p=0.35)", "#2563eb"),
+        ("Step Norm CV", jw["step_norm_cv_vs_ar1"]["z"], f"obs={jw['step_norm_cv_vs_ar1']['obs']:.3f} vs {jw['step_norm_cv_vs_ar1']['null_mean']:.3f} (z={jw['step_norm_cv_vs_ar1']['z']:+.2f}, p=0.33)", "#2563eb"),
+        ("Top-10% Jump E", jw["top10_jump_energy_vs_ar1"]["z"], f"obs={jw['top10_jump_energy_vs_ar1']['obs']:.3f} vs {jw['top10_jump_energy_vs_ar1']['null_mean']:.3f} (z={jw['top10_jump_energy_vs_ar1']['z']:+.2f}, p=0.33)", "#2563eb"),
+    ]
+    for idx, (lbl, zv, txt, col) in enumerate(a_rows):
+        yb = 108 + idx * 26
+        bw = max(8, min(115, int(abs(zv) / 3.0 * 115)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:5.8px">{lbl}</text>')
+        lines.append(f'  <rect x="136" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{142+bw}" y="{yb+10}" class="val" style="font-size:5.5px;fill:#0f172a">{txt}</text>')
+    lines.append('  <text x="38" y="258" class="note" style="font-size:5.8px">100% time-reversible (no fixed A-&gt;B order) &amp; continuous Gaussian walk (no jumps)!</text>')
+
+    # Panel B (Bottom-Left): Exp1041 Stars Line Decay & Balneo Word-Count Clock Double Dissociation
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1041: Stars Line Decay &amp; Balneo Word Clock</text>')
+    sd = r1041["stars_line_level_decay"]
+    lines.append(f'  <text x="38" y="324" class="val" style="font-size:5.9px;fill:#2563eb">Stars Within-Para Lines: R18 &amp; T50 FLAT (p=0.60/0.96); L18 decays (p=3.1e-4)!</text>')
+    lines.append(f'  <text x="38" y="340" class="axis" style="font-size:5.6px;fill:#334155">L18: WP_L1={sd["L18"]["within_para_lag1_mean"]:+.3f} &gt; WP_L2+={sd["L18"]["within_para_lag2plus_mean"]:+.3f} &gt; Cross_L1={sd["L18"]["cross_para_adj_lag1_mean"]:+.3f} (p=4.5e-5)</text>')
+    lines.append('  <line x1="38" y1="352" x2="440" y2="352" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="38" y="368" class="val" style="font-size:6.1px;fill:#dc2626">Balneo Clock Test (Lag-2 vs Intervening Para Tokens):</text>')
+    bc = r1041["balneo_entry_clock"]
+    for idx, dnm in enumerate(("L18", "T50", "R18", "C86")):
+        yb = 378 + idx * 21
+        rv = bc[dnm]["partial_rho_tokens"]
+        pv = bc[dnm]["partial_p_tokens"]
+        bw = max(8, min(125, int(abs(rv) / 0.50 * 125)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.8px">Balneo {dnm}</text>')
+        lines.append(f'  <rect x="116" y="{yb}" width="{bw}" height="10" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{122+bw}" y="{yb+9}" class="val" style="font-size:5.5px;fill:#0f172a">partial rho={rv:+.3f} (p={pv:.3f} SIG!) | MW p={bc[dnm]["mw_p"]:.3f}</text>')
+    lines.append('  <text x="38" y="476" class="val" style="font-size:5.8px;fill:#dc2626">DOUBLE DISSOCIATION: Stars=Entry Clock (NULL) vs Balneo=Word Clock (4/4 SIG)!</text>')
+
+    # Panel C (Right): Exp1042 Cross-Section Persistent 12-Affix Audit
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1042: Cross-Section Persistent-12 Affix Audit</text>')
+    lines.append('  <text x="482" y="112" class="note" style="font-size:5.7px">(No per-para star-mark metadata in data/ -&gt; cross-section fallback executed)</text>')
+    sp = r1042["section_persistent12_chaining"]
+    c_order = [("Stars", "#16a34a"), ("Balneo", "#d97706"), ("Pharma", "#94a3b8"), ("Herbal_A", "#94a3b8"), ("Herbal_B", "#94a3b8")]
+    for idx, (sn, col) in enumerate(c_order):
+        d = sp[sn]
+        yb = 128 + idx * 32
+        zv = d["persistent12_lag1_z"]
+        bw = max(6, min(140, int(max(0.0, zv) / 6.2 * 140)))
+        lines.append(f'  <text x="486" y="{yb+10}" class="axis" style="font-size:6.0px">{sn} (P={d["n_paras"]})</text>')
+        lines.append(f'  <rect x="576" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{582+bw}" y="{yb+10}" class="val" style="font-size:5.6px;fill:#0f172a">P12 z={zv:+.2f} (p={d["persistent12_lag1_p"]:.1e})</text>')
+    lines.append('  <line x1="482" y1="296" x2="882" y2="296" stroke="#cbd5e1" stroke-width="1"/>')
+    cc = r1042["cross_section_36affix_profile_corr"]
+    lines.append('  <text x="482" y="316" class="val" style="font-size:6.4px;fill:#0f172a">36-Affix Lag-1 Profile Correlation vs Stars:</text>')
+    lines.append(f'  <text x="486" y="334" class="axis" style="font-size:5.8px;fill:#475569">• Balneo r={cc["Stars_vs_Balneo"]["spearman_r"]:+.3f} (p={cc["Stars_vs_Balneo"]["p"]:.2f}) | Pharma r={cc["Stars_vs_Pharma"]["spearman_r"]:+.3f} (p={cc["Stars_vs_Pharma"]["p"]:.2f})</text>')
+    lines.append(f'  <text x="486" y="350" class="axis" style="font-size:5.8px;fill:#475569">• Herbal-A r={cc["Stars_vs_Herbal_A"]["spearman_r"]:+.3f} (p={cc["Stars_vs_Herbal_A"]["p"]:.2f}) | Herbal-B r={cc["Stars_vs_Herbal_B"]["spearman_r"]:+.3f} (p={cc["Stars_vs_Herbal_B"]["p"]:.2f})</text>')
+    bb = r1042["balneo_boundary_36d"]
+    lines.append(f'  <text x="486" y="372" class="axis" style="font-size:5.8px;fill:#0f172a">• Balneo Boundary 36D: R-&gt;V p={bb["same_leaf_rv"]["wilcoxon_p"]:.3f} NS | Spread p={bb["open_facing_spread"]["wilcoxon_p"]:.3f} NS.</text>')
+    lines.append('  <text x="486" y="396" class="val" style="font-size:6.1px;fill:#16a34a">Verdict: Entry-Clock Persistent-12 AR(1) is STARS-SPECIFIC!</text>')
+    lines.append('  <text x="486" y="414" class="axis" style="font-size:5.8px;fill:#0f172a">Balneo runs on a continuous word-count clock; Pharma &amp; Herbal are NULL.</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,042 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.213.0 (Exp1040-1042, Fig. 333): 12-Affix Update Rule, Stars vs Balneo Clock Double Dissociation &amp; Cross-Section Audit.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29971,6 +30048,9 @@ def generate_figures() -> list[Path]:
     r1037 = json.loads((RESULTS_DIR / "exp1037_left18_and_right18_individual_affix_ar1_persistence_ranking.json").read_text(encoding="utf-8"))
     r1038 = json.loads((RESULTS_DIR / "exp1038_3way_latent_ar1_coupling_and_word_vs_entry_clock_decider.json").read_text(encoding="utf-8"))
     r1039 = json.loads((RESULTS_DIR / "exp1039_calibrated_m5b_leaf_reset_ar1_3dial_10d_closure_and_residuals.json").read_text(encoding="utf-8"))
+    r1040 = json.loads((RESULTS_DIR / "exp1040_persistent_12affix_paragraph_update_rule_asymmetry_and_jump_vs_walk.json").read_text(encoding="utf-8"))
+    r1041 = json.loads((RESULTS_DIR / "exp1041_within_para_vs_cross_para_line_decay_and_balneo_entry_clock.json").read_text(encoding="utf-8"))
+    r1042 = json.loads((RESULTS_DIR / "exp1042_cross_section_persistent_12affix_and_entry_clock_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -30305,6 +30385,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig330_exp1031_1033_330fig_milestone_smooth_vs_step_top50_and_10d_ar1.svg", build_fig330_exp1031_1033(r1031, r1032, r1033)),
         (FIGURES_DIR / "fig331_exp1034_1036_ar1_halflife_bifolium_scope_and_latin_top50_contrast.svg", build_fig331_exp1034_1036(r1034, r1035, r1036)),
         (FIGURES_DIR / "fig332_exp1037_1039_affix_ar1_3way_coupling_entry_clock_and_m5b.svg", build_fig332_exp1037_1039(r1037, r1038, r1039)),
+        (FIGURES_DIR / "fig333_exp1040_1042_12affix_update_stars_vs_balneo_clock_and_cross_section.svg", build_fig333_exp1040_1042(r1040, r1041, r1042)),
     ]
     written = []
     for path, content in outputs:

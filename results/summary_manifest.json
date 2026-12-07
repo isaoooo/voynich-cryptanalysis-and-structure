@@ -1,5 +1,5 @@
 {
-  "version": "15.212.0",
+  "version": "15.213.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1227,6 +1227,9 @@
     "exp1037_left18_n_bhfdr": 8,
     "exp1038_clock_86d_p": 0.494,
     "exp1039_m5b_d10d": 0.996,
-    "audit_positive_claims_surviving_bh_fdr_005": 1217
+    "exp1040_12affix_exkurt_p": 0.3466,
+    "exp1041_balneo_word_clock_rho": -0.4149,
+    "exp1042_pharma_p12_z": 0.39,
+    "audit_positive_claims_surviving_bh_fdr_005": 1220
   }
 }

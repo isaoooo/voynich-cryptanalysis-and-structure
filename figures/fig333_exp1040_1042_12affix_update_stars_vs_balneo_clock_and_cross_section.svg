@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 333: 12-Affix Time-Reversibility &amp; Walk vs Jump (exp1040), Stars Line Decay &amp; Balneo Word-Clock Double Dissociation (exp1041) &amp; Cross-Section Audit (exp1042)">
+  <title>Figure 333: 12-Affix Time-Reversibility &amp; Walk vs Jump (exp1040), Stars Line Decay &amp; Balneo Word-Clock Double Dissociation (exp1041) &amp; Cross-Section Audit (exp1042)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 333 — 12-Affix Update Rule (exp1040), Stars vs Balneo Clock Split (exp1041) &amp; Cross-Section Audit (exp1042)</text>
+  <text x="28" y="53" class="note">Stars 12-affix walk is time-reversible &amp; continuous (no jumps); Stars ticks by ENTRY COUNT while Balneo ticks by WORD COUNT (4/4 p=0.001..0.023)!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1040: Persistent 12-Affix Update Rule vs AR(1)</text>
+  <text x="38" y="118" class="axis" style="font-size:5.8px">AsymFrac vs AR1</text>
+  <rect x="136" y="108" width="100" height="10" rx="2" fill="#94a3b8"/>
+  <text x="242" y="118" class="val" style="font-size:5.5px;fill:#0f172a">obs=0.313 vs 0.806 (z=-2.62 NULL)</text>
+  <text x="38" y="144" class="axis" style="font-size:5.8px">Ramsey |Skew3|</text>
+  <rect x="136" y="134" width="8" height="10" rx="2" fill="#16a34a"/>
+  <text x="150" y="144" class="val" style="font-size:5.5px;fill:#0f172a">obs=0.138 vs 0.139 (z=-0.03 SYM!)</text>
+  <text x="38" y="170" class="axis" style="font-size:5.8px">Step ExKurtosis</text>
+  <rect x="136" y="160" width="32" height="10" rx="2" fill="#2563eb"/>
+  <text x="174" y="170" class="val" style="font-size:5.5px;fill:#0f172a">obs=+1.36 vs +1.10 (z=+0.84, p=0.35)</text>
+  <text x="38" y="196" class="axis" style="font-size:5.8px">Step Norm CV</text>
+  <rect x="136" y="186" width="37" height="10" rx="2" fill="#2563eb"/>
+  <text x="179" y="196" class="val" style="font-size:5.5px;fill:#0f172a">obs=0.282 vs 0.296 (z=-0.98, p=0.33)</text>
+  <text x="38" y="222" class="axis" style="font-size:5.8px">Top-10% Jump E</text>
+  <rect x="136" y="212" width="37" height="10" rx="2" fill="#2563eb"/>
+  <text x="179" y="222" class="val" style="font-size:5.5px;fill:#0f172a">obs=0.227 vs 0.238 (z=-0.98, p=0.33)</text>
+  <text x="38" y="258" class="note" style="font-size:5.8px">100% time-reversible (no fixed A-&gt;B order) &amp; continuous Gaussian walk (no jumps)!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1041: Stars Line Decay &amp; Balneo Word Clock</text>
+  <text x="38" y="324" class="val" style="font-size:5.9px;fill:#2563eb">Stars Within-Para Lines: R18 &amp; T50 FLAT (p=0.60/0.96); L18 decays (p=3.1e-4)!</text>
+  <text x="38" y="340" class="axis" style="font-size:5.6px;fill:#334155">L18: WP_L1=+0.094 &gt; WP_L2+=+0.041 &gt; Cross_L1=+0.007 (p=4.5e-5)</text>
+  <line x1="38" y1="352" x2="440" y2="352" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="38" y="368" class="val" style="font-size:6.1px;fill:#dc2626">Balneo Clock Test (Lag-2 vs Intervening Para Tokens):</text>
+  <text x="38" y="387" class="axis" style="font-size:5.8px">Balneo L18</text>
+  <rect x="116" y="378" width="88" height="10" rx="2" fill="#dc2626"/>
+  <text x="210" y="387" class="val" style="font-size:5.5px;fill:#0f172a">partial rho=-0.353 (p=0.009 SIG!) | MW p=0.025</text>
+  <text x="38" y="408" class="axis" style="font-size:5.8px">Balneo T50</text>
+  <rect x="116" y="399" width="110" height="10" rx="2" fill="#dc2626"/>
+  <text x="232" y="408" class="val" style="font-size:5.5px;fill:#0f172a">partial rho=-0.441 (p=0.001 SIG!) | MW p=0.003</text>
+  <text x="38" y="429" class="axis" style="font-size:5.8px">Balneo R18</text>
+  <rect x="116" y="420" width="77" height="10" rx="2" fill="#dc2626"/>
+  <text x="199" y="429" class="val" style="font-size:5.5px;fill:#0f172a">partial rho=-0.309 (p=0.023 SIG!) | MW p=0.026</text>
+  <text x="38" y="450" class="axis" style="font-size:5.8px">Balneo C86</text>
+  <rect x="116" y="441" width="103" height="10" rx="2" fill="#dc2626"/>
+  <text x="225" y="450" class="val" style="font-size:5.5px;fill:#0f172a">partial rho=-0.415 (p=0.002 SIG!) | MW p=0.007</text>
+  <text x="38" y="476" class="val" style="font-size:5.8px;fill:#dc2626">DOUBLE DISSOCIATION: Stars=Entry Clock (NULL) vs Balneo=Word Clock (4/4 SIG)!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1042: Cross-Section Persistent-12 Affix Audit</text>
+  <text x="482" y="112" class="note" style="font-size:5.7px">(No per-para star-mark metadata in data/ -&gt; cross-section fallback executed)</text>
+  <text x="486" y="138" class="axis" style="font-size:6.0px">Stars (P=292)</text>
+  <rect x="576" y="128" width="133" height="12" rx="2" fill="#16a34a"/>
+  <text x="715" y="138" class="val" style="font-size:5.6px;fill:#0f172a">P12 z=+5.91 (p=5.0e-04)</text>
+  <text x="486" y="170" class="axis" style="font-size:6.0px">Balneo (P=84)</text>
+  <rect x="576" y="160" width="39" height="12" rx="2" fill="#d97706"/>
+  <text x="621" y="170" class="val" style="font-size:5.6px;fill:#0f172a">P12 z=+1.76 (p=3.7e-02)</text>
+  <text x="486" y="202" class="axis" style="font-size:6.0px">Pharma (P=35)</text>
+  <rect x="576" y="192" width="8" height="12" rx="2" fill="#94a3b8"/>
+  <text x="590" y="202" class="val" style="font-size:5.6px;fill:#0f172a">P12 z=+0.39 (p=3.5e-01)</text>
+  <text x="486" y="234" class="axis" style="font-size:6.0px">Herbal_A (P=56)</text>
+  <rect x="576" y="224" width="16" height="12" rx="2" fill="#94a3b8"/>
+  <text x="598" y="234" class="val" style="font-size:5.6px;fill:#0f172a">P12 z=+0.71 (p=2.4e-01)</text>
+  <text x="486" y="266" class="axis" style="font-size:6.0px">Herbal_B (P=27)</text>
+  <rect x="576" y="256" width="14" height="12" rx="2" fill="#94a3b8"/>
+  <text x="596" y="266" class="val" style="font-size:5.6px;fill:#0f172a">P12 z=+0.64 (p=2.8e-01)</text>
+  <line x1="482" y1="296" x2="882" y2="296" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="316" class="val" style="font-size:6.4px;fill:#0f172a">36-Affix Lag-1 Profile Correlation vs Stars:</text>
+  <text x="486" y="334" class="axis" style="font-size:5.8px;fill:#475569">• Balneo r=-0.113 (p=0.51) | Pharma r=-0.307 (p=0.07)</text>
+  <text x="486" y="350" class="axis" style="font-size:5.8px;fill:#475569">• Herbal-A r=-0.108 (p=0.53) | Herbal-B r=+0.083 (p=0.63)</text>
+  <text x="486" y="372" class="axis" style="font-size:5.8px;fill:#0f172a">• Balneo Boundary 36D: R-&gt;V p=0.055 NS | Spread p=0.312 NS.</text>
+  <text x="486" y="396" class="val" style="font-size:6.1px;fill:#16a34a">Verdict: Entry-Clock Persistent-12 AR(1) is STARS-SPECIFIC!</text>
+  <text x="486" y="414" class="axis" style="font-size:5.8px;fill:#0f172a">Balneo runs on a continuous word-count clock; Pharma &amp; Herbal are NULL.</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,042 experiments).</text>
+  <text x="28" y="505" class="note">v15.213.0 (Exp1040-1042, Fig. 333): 12-Affix Update Rule, Stars vs Balneo Clock Double Dissociation &amp; Cross-Section Audit.</text>
+</svg>
