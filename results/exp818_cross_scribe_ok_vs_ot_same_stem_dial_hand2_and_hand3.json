@@ -1,0 +1,83 @@
+{
+  "experiment": "Exp818_Cross_Scribe_ok_vs_ot_Same_Stem_Dial_Hand2_and_Hand3",
+  "contrasts": {
+    "H1_Pharma_vs_HerbalA": {
+      "pool_k1_ok_pct": 78.5,
+      "pool_k2_ok_pct": 47.5,
+      "pool_or": 4.05,
+      "pool_p": 1.7369147698804533e-17,
+      "n_shared_x": 39,
+      "n_pos": 27,
+      "n_nz": 31,
+      "pos_pct": 87.1,
+      "mean_delta_ok_pp": 27.98,
+      "cmh_or": 4.087,
+      "cmh_p": 5.310449857631738e-10,
+      "wilcoxon_p": 7.831096480613444e-05,
+      "passes_cmh": true
+    },
+    "H2_HerbalB_vs_Balneo": {
+      "pool_k1_ok_pct": 69.5,
+      "pool_k2_ok_pct": 52.0,
+      "pool_or": 2.105,
+      "pool_p": 8.445172536310984e-07,
+      "n_shared_x": 33,
+      "n_pos": 26,
+      "n_nz": 29,
+      "pos_pct": 89.7,
+      "mean_delta_ok_pp": 34.75,
+      "cmh_or": 2.379,
+      "cmh_p": 1.781032901826407e-06,
+      "wilcoxon_p": 4.800806036415009e-06,
+      "passes_cmh": true
+    },
+    "H3_HerbalB_vs_Q20Stars": {
+      "pool_k1_ok_pct": 52.2,
+      "pool_k2_ok_pct": 48.7,
+      "pool_or": 1.15,
+      "pool_p": 0.5216075913710917,
+      "n_shared_x": 26,
+      "n_pos": 16,
+      "n_nz": 22,
+      "pos_pct": 72.7,
+      "mean_delta_ok_pp": 15.42,
+      "cmh_or": 1.425,
+      "cmh_p": 0.1699927322100574,
+      "wilcoxon_p": 0.0357383097335054,
+      "passes_cmh": false
+    },
+    "H3_f58rv_vs_Q20Stars": {
+      "pool_k1_ok_pct": 56.9,
+      "pool_k2_ok_pct": 48.7,
+      "pool_or": 1.389,
+      "pool_p": 0.12481406405626833,
+      "n_shared_x": 25,
+      "n_pos": 15,
+      "n_nz": 21,
+      "pos_pct": 71.4,
+      "mean_delta_ok_pp": 17.79,
+      "cmh_or": 1.928,
+      "cmh_p": 0.011981895048744695,
+      "wilcoxon_p": 0.03529698391664361,
+      "passes_cmh": true
+    },
+    "H4_Zodiac_Sum_vs_Win": {
+      "pool_k1_ok_pct": 38.4,
+      "pool_k2_ok_pct": 56.3,
+      "pool_or": 0.483,
+      "pool_p": 0.026879426676244756,
+      "n_shared_x": 14,
+      "n_pos": 5,
+      "n_nz": 10,
+      "pos_pct": 50.0,
+      "mean_delta_ok_pp": 4.39,
+      "cmh_or": 1.181,
+      "cmh_p": 0.9666769938716846,
+      "wilcoxon_p": 0.431640625,
+      "passes_cmh": false
+    }
+  },
+  "summary": {
+    "n_pass_cmh_of_5": 3
+  }
+}

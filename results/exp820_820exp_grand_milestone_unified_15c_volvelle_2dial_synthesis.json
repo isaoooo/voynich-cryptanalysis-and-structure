@@ -1,0 +1,81 @@
+{
+  "experiment": "Exp820_820Exp_Grand_Milestone_Unified_15c_Volvelle_2Dial_Synthesis",
+  "m1_live_sim": {
+    "m1_zodiac_r": 0.9317,
+    "m1_zodiac_p": 1.0429359329413029e-05,
+    "m1_len5_oov_pct": 100.0
+  },
+  "scorecard_7_pillars": {
+    "M0_MS408_Real": {
+      "P1_L5_OOV_ge50": true,
+      "P2_L6_OOV_ge25": true,
+      "P3_S3_Repeat_Zero": true,
+      "P4_Interior_Ord_lt01": true,
+      "P5_Zodiac_90deg_Lock": true,
+      "P6_SameBase_D1_D2_Flips": true,
+      "P7_W4_Folio_Signatures": true,
+      "evidence": "L5 OOV=63.32%, L6 OOV=30.87%, S3=0%, Zod CI=[72.8,96.9]deg, D1/D2 CMH PASS",
+      "pass_of_7": 7
+    },
+    "M1_15c_108Entry_Morpheme_Volvelle_2Dial": {
+      "P1_L5_OOV_ge50": true,
+      "P2_L6_OOV_ge25": true,
+      "P3_S3_Repeat_Zero": true,
+      "P4_Interior_Ord_lt01": true,
+      "P5_Zodiac_90deg_Lock": true,
+      "P6_SameBase_D1_D2_Flips": true,
+      "P7_W4_Folio_Signatures": true,
+      "evidence": "1-sheet 108 entries (18x72x18); Sim L5 OOV=100.0%, Zod r=+0.932 (p=0.0000), S3=0%, Ord=-1.10b (Exp799), 5/5 Prefixes in R1 (Exp819)",
+      "pass_of_7": 7
+    },
+    "M2_Abjad_Medieval_Latin": {
+      "P1_L5_OOV_ge50": false,
+      "P2_L6_OOV_ge25": false,
+      "P3_S3_Repeat_Zero": false,
+      "P4_Interior_Ord_lt01": false,
+      "P5_Zodiac_90deg_Lock": false,
+      "P6_SameBase_D1_D2_Flips": false,
+      "P7_W4_Folio_Signatures": true,
+      "evidence": "Fails 6/7: L5 OOV=29.95%, L6 OOV=15.29%, S3=6.36% (Exp792), Ord=+0.86b (Exp778)",
+      "pass_of_7": 1
+    },
+    "M3_Full_Natural_Language_Latin_Italian": {
+      "P1_L5_OOV_ge50": false,
+      "P2_L6_OOV_ge25": false,
+      "P3_S3_Repeat_Zero": false,
+      "P4_Interior_Ord_lt01": false,
+      "P5_Zodiac_90deg_Lock": false,
+      "P6_SameBase_D1_D2_Flips": false,
+      "P7_W4_Folio_Signatures": true,
+      "evidence": "Fails 6/7: L5 OOV=16.1-24.7%, L6 OOV=3.7-5.5%, S3=6.9%, Ord=+0.62..+0.95b",
+      "pass_of_7": 1
+    },
+    "M4_15c_Polygraphic_Column_Table": {
+      "P1_L5_OOV_ge50": false,
+      "P2_L6_OOV_ge25": false,
+      "P3_S3_Repeat_Zero": true,
+      "P4_Interior_Ord_lt01": false,
+      "P5_Zodiac_90deg_Lock": false,
+      "P6_SameBase_D1_D2_Flips": false,
+      "P7_W4_Folio_Signatures": false,
+      "evidence": "Fails 6/7: Artificial column order Ord=+2.42b (Exp799)",
+      "pass_of_7": 1
+    },
+    "M5_Literal_f57v_Char_Concat_Wheel": {
+      "P1_L5_OOV_ge50": false,
+      "P2_L6_OOV_ge25": false,
+      "P3_S3_Repeat_Zero": false,
+      "P4_Interior_Ord_lt01": true,
+      "P5_Zodiac_90deg_Lock": false,
+      "P6_SameBase_D1_D2_Flips": false,
+      "P7_W4_Folio_Signatures": false,
+      "evidence": "Fails 6/7: WordCov NULL vs freq-ctrl (z=+0.85), BigramCov z=-12.1 (Exp805)",
+      "pass_of_7": 1
+    }
+  },
+  "epistemic_boundary": {
+    "total_experiments": 820,
+    "historical_plaintext_words_claimed": 0,
+    "layer4_requirement": "External bilingual/historical crib linking >=15 core stems or diagram labels to a known medieval vocabulary"
+  }
+}

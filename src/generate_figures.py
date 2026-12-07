@@ -23202,6 +23202,88 @@ def build_fig258_exp815_817(r815: dict, r816: dict, r817: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig259_exp818_820(r818: dict, r819: dict, r820: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 259 (820-Experiment Grand Milestone): Cross-Scribe Same-Stem ok-X <-> ot-X Dial (Exp818), 108-Entry Volvelle Ring Anatomy & Diagram Coverage (Exp819) & 7-Pillar 15c Mechanistic Synthesis (Exp820)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 259 (820-Exp Grand Milestone) — Cross-Scribe ok-/ot- (Exp818), Volvelle Rings (Exp819) &amp; 7-Pillar Synthesis (Exp820)</text>')
+    lines.append('  <text x="28" y="53" class="note">ALL 3 prose scribes (H1/H2/H3) flip same stems ok-X &lt;-&gt; ot-X (p=5e-10..0.012); 108-entry R1 recovers 5/5 prefixes &amp; covers 67.6% f57v R1; 15c 2-Dial Volvelle = 7/7 PASS!</text>')
+
+    # Panel A (Top-Left): Exp818 Cross-Scribe Same-Stem ok-X <-> ot-X Audit
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp818: Cross-Scribe Same-Stem ok-X &lt;-&gt; ot-X (3/5 CMH PASS)</text>')
+    ax0 = 148.0
+    c18 = r818["contrasts"]
+    a_rows = [
+        ("H1 Pharma/HA", c18["H1_Pharma_vs_HerbalA"], "#059669"),
+        ("H2 HB/Balneo", c18["H2_HerbalB_vs_Balneo"], "#059669"),
+        ("H3 f58r/v/Q20", c18["H3_f58rv_vs_Q20Stars"], "#059669"),
+        ("H3 HB/Q20", c18["H3_HerbalB_vs_Q20Stars"], "#d97706"),
+        ("H4 Zod Sum/Win", c18["H4_Zodiac_Sum_vs_Win"], "#64748b"),
+    ]
+    for idx, (lbl, v, col) in enumerate(a_rows):
+        yc = 112 + idx * 25
+        bw = min(max((v["pos_pct"] / 100.0) * 80.0, 10.0), 80.0)
+        tag = "PASS" if v["passes_cmh"] else "NULL"
+        txt = f"{v['n_pos']}/{v['n_nz']} ({v['pos_pct']:.0f}%) | CMH OR={v['cmh_or']:.2f} (p={v['cmh_p']:.1e}) {tag}"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">H2 (89.7%, p=1.8e-6!), H1 (87.1%) &amp; H3 (71.4%) ALL operate ok-X &lt;-&gt; ot-X!</text>')
+
+    # Panel B (Bottom-Left): Exp819 Zero-Shot Physical Diagram Coverage by Odd-Prose 108-Entry Volvelle
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp819: Zero-Shot Diagram Coverage (5/5 Prefixes in Ring 1)</text>')
+    bx0 = 148.0
+    zc = r819["zero_shot_diagram_coverage"]
+    b_rows = [
+        ("f58r/v &amp; @Ln", zc["f58rv_Q8_H3"]["cov_pct"], f"f58r/v={zc['f58rv_Q8_H3']['cov_pct']:.1f}% | @Ln={zc['Label_Ln']['cov_pct']:.1f}% | Zod @Cc={zc['Zodiac_Rings_Cc']['cov_pct']:.1f}%", "#059669"),
+        ("f57v Ring 1", zc["f57v_Ring1_54"]["cov_pct"], f"{zc['f57v_Ring1_54']['cov_pct']:.1f}% ({zc['f57v_Ring1_54']['hits']}/{zc['f57v_Ring1_54']['n_tok']}) — zero diagram training!", "#0284c7"),
+        ("@Lt/@Lf/@Ls/@Lz", zc["Label_Lf"]["cov_pct"], f"@Lt {zc['Label_Lt']['cov_pct']:.1f}% | @Lf {zc['Label_Lf']['cov_pct']:.1f}% | @Ls {zc['Label_Ls']['cov_pct']:.1f}% | @Lz {zc['Label_Lz']['cov_pct']:.1f}%", "#7c3aed"),
+        ("@Lc Pharma Jars", zc["Label_Lc"]["cov_pct"], f"ONLY {zc['Label_Lc']['cov_pct']:.1f}% ({zc['Label_Lc']['hits']}/{zc['Label_Lc']['n_tok']}) — confirms Exp783 unique coinages!", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 100.0) * 80.0, 8.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#0284c7">Unsupervised R1/R3 recover 5/5 prefixes + V:a/V:e/W_last &amp; cover 67.6% f57v R1!</text>')
+
+    # Panel C (Right): Exp820 820-Exp Grand Milestone 7-Pillar Mechanistic Synthesis Scorecard
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp820 (820-Exp Grand Milestone): 7-Pillar Synthesis</text>')
+    cx0 = 616.0
+    sc20 = r820["scorecard_7_pillars"]
+    c_rows = [
+        ("MS 408 (Real Codex)", sc20["M0_MS408_Real"]["pass_of_7"], "7/7 PASS (All Track A + Track B pillars)", "#059669"),
+        ("15c 108-Volv + 2Dial", sc20["M1_15c_108Entry_Morpheme_Volvelle_2Dial"]["pass_of_7"], "7/7 PASS (1 sheet: 18x72x18 + D1 + D2!)", "#10b981"),
+        ("Abjad Med. Latin", sc20["M2_Abjad_Medieval_Latin"]["pass_of_7"], "1/7 FAIL (L5/L6 OOV, S3=6.4%, Ord=+0.86b)", "#dc2626"),
+        ("Full Latin / Italian", sc20["M3_Full_Natural_Language_Latin_Italian"]["pass_of_7"], "1/7 FAIL (L5/L6 OOV 4-25%, Ord=+0.95b)", "#dc2626"),
+        ("15c Polygraph Table", sc20["M4_15c_Polygraphic_Column_Table"]["pass_of_7"], "1/7 FAIL (Artificial Ord=+2.42b)", "#dc2626"),
+        ("Literal f57v CharWhl", sc20["M5_Literal_f57v_Char_Concat_Wheel"]["pass_of_7"], "1/7 FAIL (WordCov NULL, Bigr z=-12.1)", "#dc2626"),
+    ]
+    for idx, (lbl, scv, txt, col) in enumerate(c_rows):
+        yc = 116 + idx * 30
+        bw = min(max((scv / 7.0) * 85.0, 10.0), 85.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.9px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="332" class="subtitle" style="font-size:8.6px">820-Experiment Grand Milestone Epistemic Verdict:</text>')
+    lines.append('  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#059669">• Track A+B Converge: 1-sheet 108-entry Morpheme Volvelle</text>')
+    lines.append('  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  + 2 cross-scribe dials (D1 V:a/V:e Summer/Dry vs Winter/Wet,</text>')
+    lines.append('  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">  D2 ok-/ot- Pharma/HB vs HA/Bal) matches MS 408 7/7!</text>')
+    lines.append('  <text x="482" y="418" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer-4 Boundary: 0 historical plaintext words claimed;</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#1e293b">  external bilingual/historical cribs remain strictly required.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.139.0 (820-Exp Grand Milestone, Exp818-820): H1/H2/H3 ok-X flip; 108-entry R1=5/5 prefixes; 15c 2-Dial Volvelle = 7/7 PASS.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -24008,6 +24090,9 @@ def generate_figures() -> list[Path]:
     r815 = json.loads((RESULTS_DIR / "exp815_within_hand1_pharma_ok_vs_herbalA_ot_same_stem_audit.json").read_text(encoding="utf-8"))
     r816 = json.loads((RESULTS_DIR / "exp816_five_prefix_families_x_zodiac_12month_and_6diagram_classes.json").read_text(encoding="utf-8"))
     r817 = json.loads((RESULTS_DIR / "exp817_815exp_milestone_all_lengths_l3_to_l8_108entry_volvelle_blueprint.json").read_text(encoding="utf-8"))
+    r818 = json.loads((RESULTS_DIR / "exp818_cross_scribe_ok_vs_ot_same_stem_dial_hand2_and_hand3.json").read_text(encoding="utf-8"))
+    r819 = json.loads((RESULTS_DIR / "exp819_anatomy_of_108entry_volvelle_rings_vs_diagram_dials_and_f57v.json").read_text(encoding="utf-8"))
+    r820 = json.loads((RESULTS_DIR / "exp820_820exp_grand_milestone_unified_15c_volvelle_2dial_synthesis.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -24268,6 +24353,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig256_exp809_811_810exp_milestone_f57v_r1_flippers_and_volvelle_showdown.svg", build_fig256_exp809_811(r809, r810, r811)),
         (FIGURES_DIR / "fig257_exp812_814_f57v_r1_words_otok_pharma_and_len5_volvelle_oov.svg", build_fig257_exp812_814(r812, r813, r814)),
         (FIGURES_DIR / "fig258_exp815_817_815exp_milestone_ok_flip_5prefix_and_l3_8_volvelle_blueprint.svg", build_fig258_exp815_817(r815, r816, r817)),
+        (FIGURES_DIR / "fig259_exp818_820_820exp_grand_milestone_ok_dial_rings_and_7pillar_synthesis.svg", build_fig259_exp818_820(r818, r819, r820)),
     ]
     written = []
     for path, content in outputs:

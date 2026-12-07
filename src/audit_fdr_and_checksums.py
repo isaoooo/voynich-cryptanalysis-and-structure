@@ -765,6 +765,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r815 = load("exp815_within_hand1_pharma_ok_vs_herbalA_ot_same_stem_audit.json")
     r816 = load("exp816_five_prefix_families_x_zodiac_12month_and_6diagram_classes.json")
     r817 = load("exp817_815exp_milestone_all_lengths_l3_to_l8_108entry_volvelle_blueprint.json")
+    r818 = load("exp818_cross_scribe_ok_vs_ot_same_stem_dial_hand2_and_hand3.json")
+    r819 = load("exp819_anatomy_of_108entry_volvelle_rings_vs_diagram_dials_and_f57v.json")
+    r820 = load("exp820_820exp_grand_milestone_unified_15c_volvelle_2dial_synthesis.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2192,6 +2195,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp816_ot_internal_va_zodiac_12m_solar_spearman", "positive_claim", float(r816["zodiac_12m_by_prefix"]["ot"]["va_vs_decl_p"])),
         ("exp816_6labels_x_5prefixes_chi2", "positive_claim", float(r816["labels_6x5"]["p"])),
         ("exp817_len6_oov_volvelle_ms408_vs_abjad_fisher", "positive_claim", float(r817["summary"]["L6_oov_p"])),
+        ("exp818_hand2_herbalb_vs_balneo_same_stem_ok_cmh", "positive_claim", float(r818["contrasts"]["H2_HerbalB_vs_Balneo"]["cmh_p"])),
+        ("exp818_hand3_f58rv_vs_q20_same_stem_ok_cmh", "positive_claim", float(r818["contrasts"]["H3_f58rv_vs_Q20Stars"]["cmh_p"])),
+        ("exp818_hand4_zodiac_same_stem_ok_null", "null_control", float(r818["contrasts"]["H4_Zodiac_Sum_vs_Win"]["cmh_p"])),
+        ("exp818_hand3_herbalb_vs_q20_same_stem_ok_null", "null_control", float(r818["contrasts"]["H3_HerbalB_vs_Q20Stars"]["cmh_p"])),
+        ("exp820_m1_15c_volvelle_zodiac_sim_spearman", "positive_claim", float(r820["m1_live_sim"]["m1_zodiac_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

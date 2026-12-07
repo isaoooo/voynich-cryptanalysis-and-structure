@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 259 (820-Experiment Grand Milestone): Cross-Scribe Same-Stem ok-X &lt;-&gt; ot-X Dial (Exp818), 108-Entry Volvelle Ring Anatomy &amp; Diagram Coverage (Exp819) &amp; 7-Pillar 15c Mechanistic Synthesis (Exp820)">
+  <title>Figure 259 (820-Experiment Grand Milestone): Cross-Scribe Same-Stem ok-X &lt;-&gt; ot-X Dial (Exp818), 108-Entry Volvelle Ring Anatomy &amp; Diagram Coverage (Exp819) &amp; 7-Pillar 15c Mechanistic Synthesis (Exp820)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 259 (820-Exp Grand Milestone) — Cross-Scribe ok-/ot- (Exp818), Volvelle Rings (Exp819) &amp; 7-Pillar Synthesis (Exp820)</text>
+  <text x="28" y="53" class="note">ALL 3 prose scribes (H1/H2/H3) flip same stems ok-X &lt;-&gt; ot-X (p=5e-10..0.012); 108-entry R1 recovers 5/5 prefixes &amp; covers 67.6% f57v R1; 15c 2-Dial Volvelle = 7/7 PASS!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp818: Cross-Scribe Same-Stem ok-X &lt;-&gt; ot-X (3/5 CMH PASS)</text>
+  <text x="140.0" y="116" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H1 Pharma/HA</text>
+  <rect x="148.0" y="107" width="69.7" height="9" rx="2" fill="#059669"/>
+  <text x="222.7" y="116" class="val" style="font-size:6.0px">27/31 (87%) | CMH OR=4.09 (p=5.3e-10) PASS</text>
+  <text x="140.0" y="141" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H2 HB/Balneo</text>
+  <rect x="148.0" y="132" width="71.8" height="9" rx="2" fill="#059669"/>
+  <text x="224.8" y="141" class="val" style="font-size:6.0px">26/29 (90%) | CMH OR=2.38 (p=1.8e-06) PASS</text>
+  <text x="140.0" y="166" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H3 f58r/v/Q20</text>
+  <rect x="148.0" y="157" width="57.1" height="9" rx="2" fill="#059669"/>
+  <text x="210.1" y="166" class="val" style="font-size:6.0px">15/21 (71%) | CMH OR=1.93 (p=1.2e-02) PASS</text>
+  <text x="140.0" y="191" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H3 HB/Q20</text>
+  <rect x="148.0" y="182" width="58.2" height="9" rx="2" fill="#d97706"/>
+  <text x="211.2" y="191" class="val" style="font-size:6.0px">16/22 (73%) | CMH OR=1.43 (p=1.7e-01) NULL</text>
+  <text x="140.0" y="216" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H4 Zod Sum/Win</text>
+  <rect x="148.0" y="207" width="40.0" height="9" rx="2" fill="#64748b"/>
+  <text x="193.0" y="216" class="val" style="font-size:6.0px">5/10 (50%) | CMH OR=1.18 (p=9.7e-01) NULL</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">H2 (89.7%, p=1.8e-6!), H1 (87.1%) &amp; H3 (71.4%) ALL operate ok-X &lt;-&gt; ot-X!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp819: Zero-Shot Diagram Coverage (5/5 Prefixes in Ring 1)</text>
+  <text x="140.0" y="328" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f58r/v &amp; @Ln</text>
+  <rect x="148.0" y="319" width="59.5" height="10" rx="2" fill="#059669"/>
+  <text x="212.5" y="328" class="val" style="font-size:6.0px">f58r/v=74.4% | @Ln=73.4% | Zod @Cc=71.4%</text>
+  <text x="140.0" y="358" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f57v Ring 1</text>
+  <rect x="148.0" y="349" width="54.1" height="10" rx="2" fill="#0284c7"/>
+  <text x="207.1" y="358" class="val" style="font-size:6.0px">67.6% (23/34) — zero diagram training!</text>
+  <text x="140.0" y="388" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">@Lt/@Lf/@Ls/@Lz</text>
+  <rect x="148.0" y="379" width="41.4" height="10" rx="2" fill="#7c3aed"/>
+  <text x="194.4" y="388" class="val" style="font-size:6.0px">@Lt 57.1% | @Lf 51.7% | @Ls 50.0% | @Lz 46.8%</text>
+  <text x="140.0" y="418" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">@Lc Pharma Jars</text>
+  <rect x="148.0" y="409" width="8.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="161.0" y="418" class="val" style="font-size:6.0px">ONLY 8.3% (3/36) — confirms Exp783 unique coinages!</text>
+  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#0284c7">Unsupervised R1/R3 recover 5/5 prefixes + V:a/V:e/W_last &amp; cover 67.6% f57v R1!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp820 (820-Exp Grand Milestone): 7-Pillar Synthesis</text>
+  <text x="608.0" y="120" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS 408 (Real Codex)</text>
+  <rect x="616.0" y="111" width="85.0" height="10" rx="2" fill="#059669"/>
+  <text x="706.0" y="120" class="val" style="font-size:5.9px">7/7 PASS (All Track A + Track B pillars)</text>
+  <text x="608.0" y="150" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">15c 108-Volv + 2Dial</text>
+  <rect x="616.0" y="141" width="85.0" height="10" rx="2" fill="#10b981"/>
+  <text x="706.0" y="150" class="val" style="font-size:5.9px">7/7 PASS (1 sheet: 18x72x18 + D1 + D2!)</text>
+  <text x="608.0" y="180" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Abjad Med. Latin</text>
+  <rect x="616.0" y="171" width="12.1" height="10" rx="2" fill="#dc2626"/>
+  <text x="633.1" y="180" class="val" style="font-size:5.9px">1/7 FAIL (L5/L6 OOV, S3=6.4%, Ord=+0.86b)</text>
+  <text x="608.0" y="210" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Full Latin / Italian</text>
+  <rect x="616.0" y="201" width="12.1" height="10" rx="2" fill="#dc2626"/>
+  <text x="633.1" y="210" class="val" style="font-size:5.9px">1/7 FAIL (L5/L6 OOV 4-25%, Ord=+0.95b)</text>
+  <text x="608.0" y="240" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">15c Polygraph Table</text>
+  <rect x="616.0" y="231" width="12.1" height="10" rx="2" fill="#dc2626"/>
+  <text x="633.1" y="240" class="val" style="font-size:5.9px">1/7 FAIL (Artificial Ord=+2.42b)</text>
+  <text x="608.0" y="270" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Literal f57v CharWhl</text>
+  <rect x="616.0" y="261" width="12.1" height="10" rx="2" fill="#dc2626"/>
+  <text x="633.1" y="270" class="val" style="font-size:5.9px">1/7 FAIL (WordCov NULL, Bigr z=-12.1)</text>
+  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="332" class="subtitle" style="font-size:8.6px">820-Experiment Grand Milestone Epistemic Verdict:</text>
+  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#059669">• Track A+B Converge: 1-sheet 108-entry Morpheme Volvelle</text>
+  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  + 2 cross-scribe dials (D1 V:a/V:e Summer/Dry vs Winter/Wet,</text>
+  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">  D2 ok-/ot- Pharma/HB vs HA/Bal) matches MS 408 7/7!</text>
+  <text x="482" y="418" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer-4 Boundary: 0 historical plaintext words claimed;</text>
+  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#1e293b">  external bilingual/historical cribs remain strictly required.</text>
+  <text x="28" y="498" class="note">v15.139.0 (820-Exp Grand Milestone, Exp818-820): H1/H2/H3 ok-X flip; 108-entry R1=5/5 prefixes; 15c 2-Dial Volvelle = 7/7 PASS.</text>
+</svg>

@@ -1,0 +1,133 @@
+{
+  "experiment": "Exp819_Anatomy_of_108Entry_Volvelle_Rings_vs_Diagram_Dials_and_f57v",
+  "ring1_18_prefixes": [
+    "",
+    "c",
+    "o",
+    "q",
+    "ch",
+    "qo",
+    "s",
+    "d",
+    "qok",
+    "sh",
+    "che",
+    "ok",
+    "ot",
+    "da",
+    "y",
+    "she",
+    "k",
+    "a"
+  ],
+  "ring3_18_suffixes": [
+    "",
+    "y",
+    "n",
+    "in",
+    "l",
+    "r",
+    "dy",
+    "iin",
+    "ey",
+    "edy",
+    "hy",
+    "ol",
+    "ar",
+    "o",
+    "or",
+    "hey",
+    "m",
+    "s"
+  ],
+  "ring2_top20_stems": [
+    "a",
+    "o",
+    "e",
+    "i",
+    "d",
+    "t",
+    "l",
+    "k",
+    "ch",
+    "s",
+    "h",
+    "ta",
+    "ck",
+    "da",
+    "c",
+    "ee",
+    "r",
+    "y",
+    "te",
+    "lch"
+  ],
+  "dial_recovery": {
+    "thematic_pref5_in_r1": [
+      "ot",
+      "ok",
+      "ch",
+      "sh",
+      "qo"
+    ],
+    "n_pref5_recovered": 5,
+    "r3_va_nasal_sufs": [
+      "in",
+      "iin",
+      "ar"
+    ],
+    "r3_ve_pred_sufs": [
+      "y",
+      "dy",
+      "ey",
+      "edy"
+    ]
+  },
+  "zero_shot_diagram_coverage": {
+    "f57v_Ring1_54": {
+      "n_tok": 34,
+      "hits": 23,
+      "cov_pct": 67.6
+    },
+    "f58rv_Q8_H3": {
+      "n_tok": 750,
+      "hits": 558,
+      "cov_pct": 74.4
+    },
+    "Zodiac_Rings_Cc": {
+      "n_tok": 1946,
+      "hits": 1390,
+      "cov_pct": 71.4
+    },
+    "Label_Lz": {
+      "n_tok": 344,
+      "hits": 161,
+      "cov_pct": 46.8
+    },
+    "Label_Ls": {
+      "n_tok": 84,
+      "hits": 42,
+      "cov_pct": 50.0
+    },
+    "Label_Lf": {
+      "n_tok": 205,
+      "hits": 106,
+      "cov_pct": 51.7
+    },
+    "Label_Lc": {
+      "n_tok": 36,
+      "hits": 3,
+      "cov_pct": 8.3
+    },
+    "Label_Lt": {
+      "n_tok": 56,
+      "hits": 32,
+      "cov_pct": 57.1
+    },
+    "Label_Ln": {
+      "n_tok": 64,
+      "hits": 47,
+      "cov_pct": 73.4
+    }
+  }
+}

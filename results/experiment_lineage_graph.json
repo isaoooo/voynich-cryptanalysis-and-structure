@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 817,
-  "n_edges": 1188,
+  "n_nodes": 820,
+  "n_edges": 1197,
   "status_counts": {
     "refuted": 43,
-    "supported": 674,
+    "supported": 677,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 945,
+    "derived_from": 948,
     "refutes": 19,
-    "synthesizes": 185,
+    "synthesizes": 191,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -26953,6 +26953,11 @@
           "exp_id": "Exp805",
           "exp_num": 805,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp820",
+          "exp_num": 820,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -27147,6 +27152,11 @@
           "exp_id": "Exp808",
           "exp_num": 808,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp820",
+          "exp_num": 820,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -27212,6 +27222,11 @@
           "exp_id": "Exp810",
           "exp_num": 810,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp820",
+          "exp_num": 820,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -27426,6 +27441,11 @@
           "exp_id": "Exp817",
           "exp_num": 817,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp820",
+          "exp_num": 820,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -27451,7 +27471,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp818",
+          "exp_num": 818,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp816",
@@ -27475,7 +27501,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp818",
+          "exp_num": 818,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp817",
@@ -27495,6 +27527,124 @@
         {
           "exp_id": "Exp814",
           "exp_num": 814,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp819",
+          "exp_num": 819,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp820",
+          "exp_num": 820,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp818",
+      "exp_num": 818,
+      "title": "Exp818_Cross_Scribe_ok_vs_ot_Same_Stem_Dial_Hand2_and_Hand3",
+      "headline": "Exp818 (Solid 1 — Track A): Cross-Scribe Audit of the 2nd Productive Same-Stem Prefix Dial (ok-X <-> ot-X) Inside Hand 2, Hand 3 & Hand 4",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 259",
+      "script": "src/exp818_cross_scribe_ok_vs_ot_same_stem_dial_hand2_and_hand3.py",
+      "parents": [
+        {
+          "exp_id": "Exp815",
+          "exp_num": 815,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp816",
+          "exp_num": 816,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp819",
+      "exp_num": 819,
+      "title": "Exp819_Anatomy_of_108Entry_Volvelle_Rings_vs_Diagram_Dials_and_f57v",
+      "headline": "Exp819 (Solid 2 — Track A): Direct Anatomy of Exp817's Unsupervised 108-Entry 3-Ring Morpheme Volvelle vs Physical Diagram Dials & f57v",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 259",
+      "script": "src/exp819_anatomy_of_108entry_volvelle_rings_vs_diagram_dials_and_f57v.py",
+      "parents": [
+        {
+          "exp_id": "Exp817",
+          "exp_num": 817,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp820",
+          "exp_num": 820,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp820",
+      "exp_num": 820,
+      "title": "Exp820_820Exp_Grand_Milestone_Unified_15c_Volvelle_2Dial_Synthesis",
+      "headline": "Exp820 (Core Bet — 820-Experiment Grand Milestone, Track A + Track B) Unified 7-Pillar Mechanistic Synthesis — 15th-Century 1-Sheet 108-Entry",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 259",
+      "script": "src/exp820_820exp_grand_milestone_unified_15c_volvelle_2dial_synthesis.py",
+      "parents": [
+        {
+          "exp_id": "Exp799",
+          "exp_num": 799,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp805",
+          "exp_num": 805,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp807",
+          "exp_num": 807,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp814",
+          "exp_num": 814,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp817",
+          "exp_num": 817,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp819",
+          "exp_num": 819,
           "relation": "synthesizes"
         }
       ],
@@ -38042,6 +38192,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp799",
+      "target": "Exp820",
+      "source_num": 799,
+      "target_num": 820,
+      "relation": "synthesizes",
+      "note": "Cited in Exp820 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp800",
       "target": "Exp805",
       "source_num": 800,
@@ -38105,6 +38264,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp805",
+      "target": "Exp820",
+      "source_num": 805,
+      "target_num": 820,
+      "relation": "synthesizes",
+      "note": "Cited in Exp820 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp806",
       "target": "Exp809",
       "source_num": 806,
@@ -38121,6 +38289,15 @@
       "relation": "derived_from",
       "note": "Cross-scribe same-base flippers atlas: Hand 1 (@Lf/@Lc vs Herbal_A) and Hand 3 (f58r/v vs Q20) flip exact same bases in lockstep (Spearman r=+0.7171, p=0.0008), led by universal 4/4 flippers #1 otV (720t, Zod +42.9pp) & #2 okV (711t, Zod +40.0pp) with -ar always up & -edy/-ey down",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp807",
+      "target": "Exp820",
+      "source_num": 807,
+      "target_num": 820,
+      "relation": "synthesizes",
+      "note": "Cited in Exp820 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp808",
@@ -38193,6 +38370,60 @@
       "relation": "synthesizes",
       "note": "815-Exp Milestone full-spectrum L=3..8 exact-length-matched 108-entry volvelle showdown & 1-sheet blueprint: MS408 CurB wins ALL 5 non-trivial lengths (L=4..8) on OOV recall (L6 30.9% vs Abjad 15.3%, p=2.78e-7; 8.4x-17.4x Latin at L=6..8) with 81.03% all-length blind Even coverage",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp814",
+      "target": "Exp820",
+      "source_num": 814,
+      "target_num": 820,
+      "relation": "synthesizes",
+      "note": "Cited in Exp820 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp815",
+      "target": "Exp818",
+      "source_num": 815,
+      "target_num": 818,
+      "relation": "derived_from",
+      "note": "Cross-scribe same-stem ok-X <-> ot-X audit proves ALL 3 major prose scribes independently operate this 2nd productive prefix dial: H1 (87.1%, p=5.3e-10), H2 (Herbal_B vs Balneo 26/29=89.7%, CMH OR=2.38, p=1.8e-6) & H3 (f58r/v vs Q20 71.4%, p=0.012)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp816",
+      "target": "Exp818",
+      "source_num": 816,
+      "target_num": 818,
+      "relation": "derived_from",
+      "note": "Cited in Exp818 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp817",
+      "target": "Exp819",
+      "source_num": 817,
+      "target_num": 819,
+      "relation": "derived_from",
+      "note": "Anatomy of unsupervised Odd-prose 108-entry volvelle rings: Ring 1 automatically recovers 5/5 canonical thematic prefixes (ot/ok/ch/sh/qo) and achieves zero-shot diagram coverage of 74.4% f58r/v, 73.4% @Ln, 71.4% Zodiac @Cc & 67.6% f57v Ring 1, vs ONLY 8.3% @Lc Jars",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp817",
+      "target": "Exp820",
+      "source_num": 817,
+      "target_num": 820,
+      "relation": "synthesizes",
+      "note": "820-Exp Grand Milestone 7-pillar mechanistic synthesis: 15c 1-Sheet 108-Entry Morpheme Volvelle + 2 Diagram Dials (D1 V:a/V:e + D2 ok-/ot-) scores 7/7 PASS matching MS 408 (7/7), while Abjad Latin, Full Latin/Italian, Polygraphic Table & Literal f57v Char-Wheel all fail 1/7",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp819",
+      "target": "Exp820",
+      "source_num": 819,
+      "target_num": 820,
+      "relation": "synthesizes",
+      "note": "Cited in Exp820 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

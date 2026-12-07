@@ -833,6 +833,9 @@ from exp814_length_matched_5char_volvelle_and_slot_independence_vs_abjad import 
 from exp815_within_hand1_pharma_ok_vs_herbalA_ot_same_stem_audit import run_exp815
 from exp816_five_prefix_families_x_zodiac_12month_and_6diagram_classes import run_exp816
 from exp817_815exp_milestone_all_lengths_l3_to_l8_108entry_volvelle_blueprint import run_exp817
+from exp818_cross_scribe_ok_vs_ot_same_stem_dial_hand2_and_hand3 import run_exp818
+from exp819_anatomy_of_108entry_volvelle_rings_vs_diagram_dials_and_f57v import run_exp819
+from exp820_820exp_grand_milestone_unified_15c_volvelle_2dial_synthesis import run_exp820
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -842,7 +845,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.138.0 — 817 Experiments, 258 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.139.0 — 820 Experiments, 259 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1677,6 +1680,9 @@ def main():
     r815 = run_exp815()
     r816 = run_exp816()
     r817 = run_exp817()
+    r818 = run_exp818()
+    r819 = run_exp819()
+    r820 = run_exp820()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2704,6 +2710,9 @@ def main():
             "exp815_hand1_ok_cmh_or": r815["same_stem_control"]["cmh_or"],
             "exp816_ot_solar_r": r816["zodiac_12m_by_prefix"]["ot"]["va_vs_decl_r"],
             "exp817_ms408_oov_wins_of_6": r817["summary"]["ms408_wins_oov_of_6"],
+            "exp818_cross_scribe_ok_pass": r818["summary"]["n_pass_cmh_of_5"],
+            "exp819_f57v_r1_zero_shot_cov": r819["zero_shot_diagram_coverage"]["f57v_Ring1_54"]["cov_pct"],
+            "exp820_m1_volvelle_pass_of_7": r820["scorecard_7_pillars"]["M1_15c_108Entry_Morpheme_Volvelle_2Dial"]["pass_of_7"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

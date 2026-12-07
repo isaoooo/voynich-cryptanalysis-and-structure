@@ -695,6 +695,9 @@ def sync_paper_numbers() -> Path:
     r815 = load("exp815_within_hand1_pharma_ok_vs_herbalA_ot_same_stem_audit.json")
     r816 = load("exp816_five_prefix_families_x_zodiac_12month_and_6diagram_classes.json")
     r817 = load("exp817_815exp_milestone_all_lengths_l3_to_l8_108entry_volvelle_blueprint.json")
+    r818 = load("exp818_cross_scribe_ok_vs_ot_same_stem_dial_hand2_and_hand3.json")
+    r819 = load("exp819_anatomy_of_108entry_volvelle_rings_vs_diagram_dials_and_f57v.json")
+    r820 = load("exp820_820exp_grand_milestone_unified_15c_volvelle_2dial_synthesis.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1557,6 +1560,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightOneFiveCmhOr}}{{{r815['same_stem_control']['cmh_or']:.2f}}}",
         f"\\newcommand{{\\ExpEightOneSixOtSolR}}{{{r816['zodiac_12m_by_prefix']['ot']['va_vs_decl_r']:+.3f}}}",
         f"\\newcommand{{\\ExpEightOneSevenOovW}}{{{r817['summary']['ms408_wins_oov_of_6']}}}",
+        f"\\newcommand{{\\ExpEightOneEightOkPass}}{{{r818['summary']['n_pass_cmh_of_5']}}}",
+        f"\\newcommand{{\\ExpEightOneNineFfiveCov}}{{{r819['zero_shot_diagram_coverage']['f57v_Ring1_54']['cov_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpEightTwoZeroMOnePass}}{{{r820['scorecard_7_pillars']['M1_15c_108Entry_Morpheme_Volvelle_2Dial']['pass_of_7']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)
